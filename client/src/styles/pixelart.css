@@ -4550,6 +4550,21 @@ html:not([data-lang="zh"]) .bottom-nav__tab--active .bottom-nav__label { font-we
   color: var(--gold); font-family: var(--ui-font); font-size: 15px;
   -webkit-tap-highlight-color: transparent;
 }
+html .app-topbar__login {
+  position: absolute; right: 10px; top: 50%; translate: 0 -50%;
+  padding: 5px 9px; font-size: 13px !important; letter-spacing: 0 !important;
+  white-space: nowrap; -webkit-tap-highlight-color: transparent;
+}
+/* With it, the wordmark gives a little room on narrow phones (CZ's Přihlásit
+   is the widest), still centred. */
+@media (max-width: 400px) {
+  .app-topbar--login .app-topbar__logo { font-size: 26px !important; padding: 4px 2px; }
+  html .app-topbar__login { right: 8px; padding: 5px 7px; }
+}
+@media (max-width: 340px) {
+  .app-topbar--login .app-topbar__logo { font-size: 23px !important; }
+  html .app-topbar__login { font-size: 12px !important; padding: 4px 6px; }
+}
 
 /* Settings: language and theme rows (2026-11-26) may wrap on a phone. */
 .settings-row { flex-wrap: wrap; }

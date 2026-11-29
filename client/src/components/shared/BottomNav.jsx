@@ -55,7 +55,9 @@ export default function BottomNav() {
 // players, privacy) a Back button on its left, since
 // the installed app has no browser Back button. Back goes back if there is a
 // page to go back to inside the app, otherwise to the tab's own page. It
-// scrolls away with the page.
+// scrolls away with the page. A guest gets a Log in button on its right
+// (2026-11-29, user's call: the app had no way to sign in from the Dex), only
+// where there is no Back, so the two never crowd the wordmark on a small phone.
 export function AppTopBar() {
   const { user, guest } = useAuth();
   const { pathname } = useLocation();
@@ -63,12 +65,13 @@ export function AppTopBar() {
   const t = useT();
   const tab = tabOf(pathname);
   const showBack = (user || guest) && tab && pathname !== tab.to;
+  const showLogin = guest && !user && !showBack;
   const back = () => {
     if ((window.history.state?.idx ?? 0) > 0) navigate(-1);
     else navigate(tab.to, { replace: true, state: { turn: 'back' } });
   };
   return (
-    <header className="app-topbar">
+    <header className={`app-topbar${showLogin ? ' app-topbar--login' : ''}`}>
       {showBack && (
         <button type="button" className="app-topbar__back" onClick={back}>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -81,6 +84,11 @@ export function AppTopBar() {
         <span className="navbar__logo-mark app-topbar__mark" aria-hidden="true" />
         {t('appName')}
       </button>
+      {showLogin && (
+        <button type="button" className="px-btn px-btn--gold px-btn--sm app-topbar__login" onClick={() => navigate('/login')}>
+          {t('nav.login')}
+        </button>
+      )}
     </header>
   );
 }

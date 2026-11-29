@@ -54,6 +54,20 @@
       // Navy under the boot splash, also where the page doesn't reach (the
       // strip by the iPhone's home bar showed the page's cream before).
       document.documentElement.classList.add('booting');
+      // The installed app on a phone draws under the status bar and the home
+      // bar (viewport-fit=cover). Set here, before the first paint, with the
+      // same test as utils/appMode.js: added later by the bundle, it made the
+      // viewport taller while the splash was up, and the emblem and wordmark
+      // (sized and centred by the viewport) jumped (user's report, 2026-11-29).
+      try {
+        var ua = navigator.userAgent;
+        var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+        var handheld = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+        if (standalone && handheld && Math.min(screen.width, screen.height) < 600) {
+          var vp = document.querySelector('meta[name="viewport"]');
+          if (vp && !/viewport-fit/.test(vp.content)) vp.setAttribute('content', vp.content + ', viewport-fit=cover');
+        }
+      } catch (e) {}
       if (theme === 'light') {
         document.querySelector('meta[name="theme-color"]').setAttribute('content', '#9e1b1b');
       }
@@ -79,14 +93,16 @@
         box-shadow: 0 0 0 100vh #111428;
         transition: opacity 0.35s ease; }
       #boot-splash.is-hiding { opacity: 0; pointer-events: none; }
-      #boot-splash .boot-splash__emblem { width: min(52vw, 40vh, 340px); }
-      #boot-splash .boot-splash__wordmark { width: min(66vw, 46vh, 440px); }
+      /* width/height on the <img>s hold their space before they load, so the
+         wordmark doesn't sit alone in the middle and then drop. */
+      #boot-splash .boot-splash__emblem { width: min(52vw, 40vh, 340px); height: auto; }
+      #boot-splash .boot-splash__wordmark { width: min(66vw, 46vh, 440px); height: auto; }
     </style>
   </head>
   <body>
     <div id="boot-splash" aria-hidden="true">
-      <img class="boot-splash__emblem" src="/brand/splash-emblem.webp" alt="" />
-      <img class="boot-splash__wordmark" src="/brand/splash-wordmark.webp" alt="" />
+      <img class="boot-splash__emblem" src="/brand/splash-emblem.webp" width="400" height="400" fetchpriority="high" alt="" />
+      <img class="boot-splash__wordmark" src="/brand/splash-wordmark.webp" width="900" height="193" fetchpriority="high" alt="" />
     </div>
     <script>
       // Waits for anything start-up code put in window.bootSplashHolds (e.g.

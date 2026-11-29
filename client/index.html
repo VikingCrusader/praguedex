@@ -67,6 +67,18 @@
           var vp = document.querySelector('meta[name="viewport"]');
           if (vp && !/viewport-fit/.test(vp.content)) vp.setAttribute('content', vp.content + ', viewport-fit=cover');
         }
+        // An installed app's splash is laid out on the screen, not the
+        // viewport, exactly as the iOS launch images are: iOS starts the page
+        // in a viewport a little too short and corrects it a moment later,
+        // and the splash, centred in it, jumped (user's report, 2026-11-29).
+        if (standalone && handheld) {
+          var sw = Math.min(screen.width, screen.height), sh = Math.max(screen.width, screen.height);
+          if (window.innerWidth > window.innerHeight) { var t = sw; sw = sh; sh = t; }
+          var root = document.documentElement;
+          root.classList.add('boot-screen');
+          root.style.setProperty('--boot-w', sw + 'px');
+          root.style.setProperty('--boot-h', sh + 'px');
+        }
       } catch (e) {}
       if (theme === 'light') {
         document.querySelector('meta[name="theme-color"]').setAttribute('content', '#9e1b1b');
@@ -90,6 +102,10 @@
          flashed cream next to the still-navy splash (user's report, 2026-11-29). */
       html.booting, html.booting body { background: #111428; }
       html.unbooting, html.unbooting body { transition: background-color 0.35s ease; }
+      /* The page under the splash stays invisible until the fade starts (it
+         still lays out and loads): where the splash didn't reach, by the home
+         bar while the viewport was still short, its cream showed through. */
+      html.booting #root { visibility: hidden; }
       #boot-splash { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column;
         align-items: center; justify-content: center; gap: 4vh;
         background: radial-gradient(circle at 50% 44%, #1d2348 0%, #111428 62%);
@@ -100,6 +116,14 @@
          wordmark doesn't sit alone in the middle and then drop. */
       #boot-splash .boot-splash__emblem { width: min(52vw, 40vh, 340px); height: auto; }
       #boot-splash .boot-splash__wordmark { width: min(66vw, 46vh, 440px); height: auto; }
+      /* Installed app: the screen's size (set by the head script) instead of
+         the viewport's, so the splash matches the launch image and holds still. */
+      html.boot-screen #boot-splash { inset: auto; top: 0; left: 0;
+        width: var(--boot-w); height: var(--boot-h); gap: calc(var(--boot-h) * 0.04); }
+      html.boot-screen #boot-splash .boot-splash__emblem {
+        width: min(calc(var(--boot-w) * 0.52), calc(var(--boot-h) * 0.40), 340px); }
+      html.boot-screen #boot-splash .boot-splash__wordmark {
+        width: min(calc(var(--boot-w) * 0.66), calc(var(--boot-h) * 0.46), 440px); }
     </style>
   </head>
   <body>

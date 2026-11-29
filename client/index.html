@@ -85,8 +85,11 @@
       /* Navy wherever the splash might not reach: an installed app on iOS can
          leave a strip by the home bar outside the fixed splash, showing the
          page (cream) or the canvas behind it. The box-shadow paints past the
-         splash's own edges; the page goes back to its colour as the fade starts. */
+         splash's own edges. The page goes back to its colour over the same
+         time as the splash fades (`unbooting`): switched at once, that strip
+         flashed cream next to the still-navy splash (user's report, 2026-11-29). */
       html.booting, html.booting body { background: #111428; }
+      html.unbooting, html.unbooting body { transition: background-color 0.35s ease; }
       #boot-splash { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column;
         align-items: center; justify-content: center; gap: 4vh;
         background: radial-gradient(circle at 50% 44%, #1d2348 0%, #111428 62%);
@@ -116,8 +119,10 @@
         var el = document.getElementById('boot-splash');
         if (!el || el.classList.contains('is-hiding')) return;
         el.classList.add('is-hiding');
+        document.documentElement.classList.add('unbooting');
         document.documentElement.classList.remove('booting');
         setTimeout(function () {
+          document.documentElement.classList.remove('unbooting');
           if (el.parentNode) el.parentNode.removeChild(el);
           window.dispatchEvent(new Event('bootsplashdone'));
         }, 400);

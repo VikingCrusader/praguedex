@@ -87,8 +87,9 @@
 
 .pack-card .loc-card__banner { position: relative; }
 .pack-card .loc-card__body { position: relative; }
-/* Only the art: as much foil under it as over it. */
-.pack-card--art .loc-card__banner { padding-bottom: 20px; }
+/* Only the art: as much foil under it as over it. Doubled class so it wins over
+   the all-cards `.loc-card.loc-card .loc-card__banner` padding in pixelart.css. */
+.loc-card.pack-card--art.pack-card--art .loc-card__banner { padding-bottom: 20px; }
 /* The art sits in a gold frame, drawn outside it so nothing moves. */
 .pack-card .loc-card__banner > img:not(.pack-card__lock) {
   box-shadow: 0 0 0 1px var(--pack-gold), 0 0 0 3px rgba(0, 0, 0, 0.45), 0 0 0 4px color-mix(in srgb, var(--pack-gold) 55%, transparent), 0 6px 12px rgba(0, 0, 0, 0.45);

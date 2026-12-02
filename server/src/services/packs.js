@@ -100,7 +100,8 @@ export async function awardPacks(user) {
 // visit after packs arrived). Guarded updates, as in syncAchievements, so a
 // repeated request can't pay twice.
 export async function syncPacks(user) {
-  const awards = packAwards(await livePacks(), await collectedIds(user._id), user.packs);
+  const [live, collected] = await Promise.all([livePacks(), collectedIds(user._id)]);
+  const awards = packAwards(live, collected, user.packs);
   const paid = [];
   let gained = 0;
   const now = new Date();

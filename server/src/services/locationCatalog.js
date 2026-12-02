@@ -14,7 +14,9 @@ import { BIG_BATCH } from '../utils/dbBatch.js';
 // The objects are shared between requests: read them, never change them.
 
 // What any caller needs of a card; the story (description) is left out.
-export const CATALOG_FIELDS = 'slug name localizedNames labels addedBy quarter district xpReward rarity coordinates coverImage pixelArtKey';
+// wikipediaUrl and createdAt are for the card list (GET /api/locations, which
+// is served from here since 2026-12-02).
+export const CATALOG_FIELDS = 'slug name localizedNames labels addedBy quarter district xpReward rarity coordinates coverImage pixelArtKey wikipediaUrl createdAt';
 
 let cache = null;   // { version, ... }
 let loading = null; // { version, promise }

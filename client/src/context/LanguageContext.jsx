@@ -1,4 +1,5 @@
 import { createContext, useContext, useEffect, useState } from 'react';
+import { ensureFonts } from '../utils/fontLoader';
 
 const TW_OVERRIDES = [
   ['服務器', '伺服器'],
@@ -1576,6 +1577,9 @@ export function LanguageProvider({ children }) {
     loadTW().then(() => { if (live) setTwReady(true); }).catch(() => {});
     return () => { live = false; };
   }, [lang, zhVariant, twReady]);
+
+  // The Chinese web fonts load only for Chinese (utils/fontLoader.js).
+  useEffect(() => { ensureFonts(lang, zhVariant); }, [lang, zhVariant]);
 
   const changeZhVariant = (v) => {
     setZhVariant(v);

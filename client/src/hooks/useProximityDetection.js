@@ -73,15 +73,12 @@ export function useProximityDetection(enabled, { onNearby } = {}) {
     load();
     // The list is fetched once, so a card collected later (by a check-in
     // from up to 100 m away, or a treasure-hunt find) would still count as
-    // uncollected and trigger the alert on walking within 50 m. Mark it at
-    // once, then refetch so `unlocked` is right for everything.
+    // uncollected and trigger the alert on walking within 50 m. Dismiss it at
+    // once, then refetch so `unlocked` is right for everything. (The list is
+    // shared with the page through services/api.js: never change its cards.)
     const onCollected = e => {
       const slug = e.detail?.slug;
-      if (slug) {
-        dismissedRef.current.add(slug);
-        const loc = locationsRef.current.find(l => l.slug === slug);
-        if (loc) loc.unlocked = true;
-      }
+      if (slug) dismissedRef.current.add(slug);
       load();
     };
     window.addEventListener(COLLECTED_EVENT, onCollected);

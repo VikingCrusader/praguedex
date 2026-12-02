@@ -5,6 +5,8 @@ import multer from 'multer';
 import sharp from 'sharp';
 import Location from '../models/Location.js';
 import CheckIn from '../models/CheckIn.js';
+import { locationCatalog } from '../services/locationCatalog.js';
+import { BIG_BATCH } from '../utils/dbBatch.js';
 import { generateLocationDescription } from '../services/claudeService.js';
 import { RARITY_XP } from '../data/rarityMap.js';
 import { packsOfCard } from '../data/packs.js';
@@ -54,21 +56,26 @@ export const upload = multer({
   },
 });
 
+// The card list, from the in-memory catalog (2026-12-02): it used to read
+// every card from the database on each request (the stories too, on the
+// database's side, since a projection doesn't save reading them), then the
+// player's check-ins after that. Now the catalog's freshness check and the
+// check-ins go together. The catalog's objects are shared: copy, never change.
 export async function getLocations(req, res, next) {
   try {
     const { labels } = req.query;
-    const filter = {};
-    if (labels) {
-      const labelArr = labels.split(',').map(l => l.trim()).filter(Boolean);
-      if (labelArr.length > 0) filter.labels = { $in: labelArr };
-    }
+    const labelArr = labels ? labels.split(',').map(l => l.trim()).filter(Boolean) : [];
+    const [catalog, checkins] = await Promise.all([
+      locationCatalog(),
+      req.user
+        ? CheckIn.find({ user: req.user._id }).select('location checkedInAt guessAttempt').batchSize(BIG_BATCH).lean()
+        : null,
+    ]);
+    const locations = labelArr.length
+      ? catalog.docs.filter(loc => (loc.labels || []).some(l => labelArr.includes(l)))
+      : catalog.docs;
 
-    const locations = await Location.find(filter)
-      .select('-description')
-      .lean();
-
-    if (req.user) {
-      const checkins = await CheckIn.find({ user: req.user._id }).select('location checkedInAt guessAttempt').lean();
+    if (checkins) {
       const checkinMap = new Map(checkins.map(c => [c.location.toString(), c]));
       return res.json(locations.map(loc => {
         const ci = checkinMap.get(loc._id.toString());

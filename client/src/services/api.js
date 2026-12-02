@@ -35,6 +35,36 @@ api.interceptors.request.use(config => {
   return config;
 });
 
+// The full card list and the packs are asked for by several parts of a page
+// at once (2026-12-02: at start-up the Dex, the proximity alert and the pack
+// hook fetched /locations twice and /packs twice, 200 KB each time for the
+// cards). Callers within a few seconds of each other, for the same player,
+// share one answer. Any write (a check-in, a hunt find, an edit) clears it, so
+// what changed is fetched fresh. The data is shared: read it, never change it.
+const SHARE_MS = 15000;
+const shared = new Map(); // path → { token, at, promise }
+function clearShared() { shared.clear(); }
+function sharedGet(path) {
+  const token = localStorage.getItem('token');
+  const hit = shared.get(path);
+  if (hit && hit.token === token && Date.now() - hit.at < SHARE_MS) return hit.promise;
+  const promise = api.get(path);
+  shared.set(path, { token, at: Date.now(), promise });
+  promise.catch(() => { if (shared.get(path)?.promise === promise) shared.delete(path); });
+  return promise;
+}
+api.interceptors.request.use(config => {
+  if ((config.method || 'get').toLowerCase() !== 'get') clearShared();
+  return config;
+});
+api.interceptors.response.use(res => {
+  if ((res.config?.method || 'get').toLowerCase() !== 'get') clearShared();
+  return res;
+}, err => {
+  if ((err.config?.method || 'get').toLowerCase() !== 'get') clearShared();
+  return Promise.reject(err);
+});
+
 export const authAPI = {
   register: (data) => api.post('/auth/register', data),
   login:    (data) => api.post('/auth/login', data),
@@ -42,7 +72,7 @@ export const authAPI = {
 };
 
 export const locationAPI = {
-  getAll:       (params)       => api.get('/locations', { params }),
+  getAll:       (params)       => (params ? api.get('/locations', { params }) : sharedGet('/locations')),
   getOne:       (slug)         => api.get(`/locations/${slug}`),
   create:       (data)         => api.post('/locations', data),
   update:       (slug, data)   => api.put(`/locations/${slug}`, data),
@@ -69,7 +99,7 @@ export const checkinAPI = {
 };
 
 export const packAPI = {
-  getAll: ()     => api.get('/packs'),
+  getAll: ()     => sharedGet('/packs'),
   getOne: (slug) => api.get(`/packs/${slug}`),
 };
 

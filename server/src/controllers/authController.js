@@ -3,6 +3,7 @@ import User from '../models/User.js';
 import { parsePreferences } from '../utils/preferences.js';
 import { syncAchievements } from '../services/achievementStats.js';
 import { syncPacks } from '../services/packs.js';
+import { calculateLevel } from '../services/gamification.js';
 
 function signToken(userId) {
   return jwt.sign({ id: userId }, process.env.JWT_SECRET, {
@@ -54,22 +55,31 @@ export async function login(req, res, next) {
 
 // Also unlocks any achievement the user now qualifies for (app load is the
 // one request every visit makes). A failure there never blocks the login.
+// The achievement and pack checks run together (2026-12-02; one after the
+// other they were most of this request's ~300 ms). Each award is its own
+// guarded update, so neither can pay twice; only the level both set from
+// their own read of the XP is put right afterwards when both paid.
 export async function getMe(req, res) {
-  let newAchievements = [];
-  let achievementProgress = null;
-  try {
-    ({ newAchievements, progress: achievementProgress } = await syncAchievements(req.user));
-  } catch (err) {
-    console.error('achievement sync failed', err);
-  }
-  let newPacks = [];
-  try {
-    const packs = await syncPacks(req.user);
-    newPacks = packs.newPacks;
-    // Both paid: one level-up moment, from the level before the first of them.
-    if (packs.progress) achievementProgress = { ...packs.progress, levelBefore: achievementProgress?.levelBefore ?? packs.progress.levelBefore };
-  } catch (err) {
-    console.error('pack sync failed', err);
+  const startXP = req.user.totalXP || 0;
+  const [ach, packs] = await Promise.all([
+    syncAchievements(req.user).catch(err => { console.error('achievement sync failed', err); return null; }),
+    syncPacks(req.user).catch(err => { console.error('pack sync failed', err); return null; }),
+  ]);
+  const newAchievements = ach?.newAchievements ?? [];
+  const newPacks = packs?.newPacks ?? [];
+  let achievementProgress = ach?.progress ?? packs?.progress ?? null;
+  // Both paid: one level-up moment, from the level before the first of them.
+  if (ach?.progress && packs?.progress) {
+    try {
+      const fresh = await User.findById(req.user._id, 'totalXP').lean();
+      const levelInfo = calculateLevel(fresh.totalXP);
+      await User.updateOne({ _id: req.user._id }, { $set: { explorerLevel: levelInfo.level } });
+      req.user.totalXP = fresh.totalXP;
+      req.user.explorerLevel = levelInfo.level;
+      achievementProgress = { levelBefore: calculateLevel(startXP).level, levelInfo, totalXP: fresh.totalXP };
+    } catch (err) {
+      console.error('level fix-up failed', err);
+    }
   }
   res.json({ user: req.user.toPublicJSON(), newAchievements, achievementProgress, newPacks });
 }

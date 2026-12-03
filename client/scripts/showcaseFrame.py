@@ -1,7 +1,9 @@
 """Museum "showcase" frame for a real object image (rebuilt 2026-10-28 to match
 father-of-the-fatherland-1378-banknote.webp): dark wall with a soft vignette,
 object on a black velvet panel inside a thin gold double-line frame with small
-gold diamond corners. Usage: python client/scripts/showcaseFrame.py <in> <out.webp>"""
+gold diamond corners. Since 2026-12-03 (user's call) the output is cropped to
+the frame and everything outside it is transparent: the dark wall showed as a
+black box on the page. Usage: python client/scripts/showcaseFrame.py <in> <out.webp>"""
 import sys
 from PIL import Image, ImageDraw, ImageFilter
 
@@ -52,5 +54,15 @@ for cx, cy in ((px - 10, py - 10), (px + pw + 9, py - 10), (px - 10, py + ph + 9
     d.polygon([(cx, cy - r), (cx + r, cy), (cx, cy + r), (cx - r, cy)], fill=WALL, outline=GOLD)
     d.polygon([(cx, cy - r + 4), (cx + r - 4, cy), (cx, cy + r - 4), (cx - r + 4, cy)], outline=GOLD)
 
-wall.save(sys.argv[2], 'WEBP', quality=90, method=6)
-print(sys.argv[2], wall.size)
+# crop to the frame, transparent outside it (the diamonds reach 10 px past the outer line)
+box = (px - 20, py - 20, px + pw + 20, py + ph + 20)
+out = wall.crop(box)
+w, h = out.size
+mask = Image.new('L', (w, h), 0)
+m = ImageDraw.Draw(mask)
+m.rectangle((10, 10, w - 11, h - 11), fill=255)
+for cx, cy in ((10, 10), (w - 11, 10), (10, h - 11), (w - 11, h - 11)):
+    m.polygon([(cx, cy - r), (cx + r, cy), (cx, cy + r), (cx - r, cy)], fill=255)
+out.putalpha(mask)
+out.save(sys.argv[2], 'WEBP', quality=90, method=6)
+print(sys.argv[2], out.size)

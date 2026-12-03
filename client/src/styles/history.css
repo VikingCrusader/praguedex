@@ -403,9 +403,11 @@
 .history-event__artefact:hover { border-color: var(--gold); color: var(--gold); }
 .history-event__artefact img {
   display: block;
-  width: 100%;
+  width: auto;
   height: auto;
-  border-radius: 3px;
+  max-width: 100%;
+  max-height: 300px; /* a tall statue photo would otherwise run very long */
+  margin: 0 auto;
 }
 .history-event__artefact-caption { line-height: 1.6 !important; }
 /* Narrow screens outside the book view: not wider than a phone's column. */

@@ -323,13 +323,47 @@ export function EventImageCaptions({ event }) {
   );
 }
 
-export function EventReferences({ event }) {
+// Related reading: photos of real things first (artefacts), then the
+// reference links. With onOpenArtefact (the book view) an artefact opens in
+// the page's image window; elsewhere its caption shows in full and the
+// picture links to the file.
+export function EventReferences({ event, onOpenArtefact }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
 
   return (
     <>
+      {event.artefacts?.length > 0 && (
+        <div className={`history-event__artefacts${onOpenArtefact ? ' is-compact' : ''}`}>
+          <span className="history-event__reference-maps-label">{t('history.artefactsLabel')}</span>
+          {event.artefacts.map((artefact, i) => {
+            const caption = artefact.caption?.[lang] || artefact.caption?.en;
+            const inner = (
+              <>
+                <img
+                  src={artefact.src}
+                  alt=""
+                  loading="lazy"
+                  decoding="async"
+                  width={HISTORY_IMAGE_SIZES[artefact.src]?.[0]}
+                  height={HISTORY_IMAGE_SIZES[artefact.src]?.[1]}
+                />
+                {caption && <span className="history-event__artefact-caption">{convert(caption)}</span>}
+              </>
+            );
+            return onOpenArtefact ? (
+              <button key={artefact.src} type="button" className="history-event__artefact" onClick={() => onOpenArtefact(i)}>
+                {inner}
+              </button>
+            ) : (
+              <a key={artefact.src} className="history-event__artefact" href={artefact.src} target="_blank" rel="noopener noreferrer">
+                {inner}
+              </a>
+            );
+          })}
+        </div>
+      )}
       {event.referenceMaps?.links?.length > 0 && (
         <div className="history-event__reference-maps">
           <span className="history-event__reference-maps-label">{t('history.referenceMapsLabel')}</span>

@@ -175,23 +175,24 @@ function BackgroundWindow({ cards, openSlug, onOpen, onClose, onNavigateToEvent 
   );
 }
 
-// One of the page's images enlarged over the right column.
-function ImageWindow({ event, shown, onShow, onClose }) {
+// One of the page's images, or one of its artefacts, enlarged over the right
+// column. `items` are { src, caption }, the ones to switch between.
+function ImageWindow({ items, shown, onShow, onClose }) {
   const t = useT();
   const { lang } = useLang();
-  const caption = event.imageCaptions?.[shown];
+  const caption = items[shown]?.caption;
   return (
     <aside className="history-book__float history-book__float--image">
       <div className="history-book__float-bar">
         <div className="history-book__float-tabs">
-          {event.images.length > 1 && event.images.map((src, i) => (
+          {items.length > 1 && items.map(({ src }, i) => (
             <button key={src} type="button" className={i === shown ? 'is-active' : ''} onClick={() => onShow(i)}>{i + 1}</button>
           ))}
         </div>
         <button type="button" className="history-book__float-close" aria-label={t('history.collapseCard')} onClick={onClose}>×</button>
       </div>
       <div className="history-book__zoom">
-        <img src={event.images[shown]} alt="" />
+        <img src={items[shown].src} alt="" />
         {(caption?.[lang] || caption?.en) && (
           <div className="history-book__zoom-caption"><EventImageCaptions event={{ imageCaptions: [caption] }} /></div>
         )}
@@ -253,10 +254,12 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
 
   const [openBackground, setOpenBackground] = useState(null);
   const [zoomedImage, setZoomedImage] = useState(null); // index into the page's images
+  const [zoomedArtefact, setZoomedArtefact] = useState(null); // index into the page's artefacts
   const [shownImage, setShownImage] = useState({ slug: null, i: 0 }); // the image on show, any other page shows its first
   useEffect(() => {
     setOpenBackground(hostOf.has(activeSlug) ? activeSlug : null);
     setZoomedImage(null);
+    setZoomedArtefact(null);
   }, [activeSlug, hostOf]);
 
   // Fill the window below the navbar, whose height varies a little by language.
@@ -277,6 +280,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
       if (e.key === 'Escape') {
         setOpenBackground(null);
         setZoomedImage(null);
+        setZoomedArtefact(null);
       }
       if (e.target.closest?.('input, textarea, select, [contenteditable]')) return;
       if (e.key === 'ArrowRight' && next) onGo(next.slug);
@@ -292,6 +296,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
   const jump = (slug) => {
     if (hostOf.has(slug)) {
       setZoomedImage(null);
+      setZoomedArtefact(null);
       setOpenBackground(slug);
     } else onGo(slug, { push: true });
   };
@@ -302,7 +307,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
   const windowCards = linked ? [...ownBackgrounds, linked] : ownBackgrounds;
   // Everything to read on from a page: its background cards, references and
   // Wikipedia. Beside the image, otherwise beside the landmarks.
-  const hasMore = (page) => !!(backgrounds.get(page.slug) || page.referenceMaps?.links?.length || page.wikipediaUrl);
+  const hasMore = (page) => !!(backgrounds.get(page.slug) || page.artefacts?.length || page.referenceMaps?.links?.length || page.wikipediaUrl);
   const hasSidePanels = (page) => hasMore(page) || page.relatedAchievements?.length > 0;
   const morePanel = (page) => {
     if (!hasMore(page)) return null;
@@ -322,7 +327,10 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
             {convert(card.title[lang] || card.title.en)}
           </button>
         ))}
-        <EventReferences event={page} />
+        <EventReferences
+          event={page}
+          onOpenArtefact={(i) => { setOpenBackground(null); setZoomedImage(null); setZoomedArtefact(i); }}
+        />
         {page.wikipediaUrl && (
           <a className="history-book__wiki" href={page.wikipediaUrl} target="_blank" rel="noopener noreferrer">
             {wikipediaLabel(page.wikipediaUrl, t('history.wikipediaPrefix'))}
@@ -408,8 +416,8 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
                           style={{ gridColumn: 1, gridRow: 1 }}
                           role="button"
                           tabIndex={0}
-                          onClick={() => setZoomedImage(shown)}
-                          onKeyDown={(e) => { if (e.key === 'Enter' && e.target === e.currentTarget) setZoomedImage(shown); }}
+                          onClick={() => { setZoomedArtefact(null); setZoomedImage(shown); }}
+                          onKeyDown={(e) => { if (e.key === 'Enter' && e.target === e.currentTarget) { setZoomedArtefact(null); setZoomedImage(shown); } }}
                         >
                           <EventImages key={src} event={one} captions={false} />
                           {/* Marks the picture as one to open bigger, touch screens included;
@@ -449,7 +457,15 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
           </div>
           {current && backgroundWindow}
           {current && zoomedImage !== null && !openBackground && ev.images?.[zoomedImage] && (
-            <ImageWindow event={ev} shown={zoomedImage} onShow={(i) => { setZoomedImage(i); setShownImage({ slug: ev.slug, i }); }} onClose={() => setZoomedImage(null)} />
+            <ImageWindow
+              items={ev.images.map((src, i) => ({ src, caption: ev.imageCaptions?.[i] }))}
+              shown={zoomedImage}
+              onShow={(i) => { setZoomedImage(i); setShownImage({ slug: ev.slug, i }); }}
+              onClose={() => setZoomedImage(null)}
+            />
+          )}
+          {current && zoomedArtefact !== null && !openBackground && ev.artefacts?.[zoomedArtefact] && (
+            <ImageWindow items={ev.artefacts} shown={zoomedArtefact} onShow={setZoomedArtefact} onClose={() => setZoomedArtefact(null)} />
           )}
         </div>
       );

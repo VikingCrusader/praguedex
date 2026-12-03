@@ -94,6 +94,16 @@ const historyEventSchema = new mongoose.Schema({
   // frontend only renders a <figcaption> when text for the current
   // language (or its English fallback) is actually present.
   imageCaptions: { type: [localizedTextSchema], default: [] },
+  // Photos of real things (a statue, a painting, a banknote, a coat of arms),
+  // kept apart from the illustrations above: they're listed under related
+  // reading, not shown with the pictures (2026-12-03, user's call).
+  artefacts: {
+    type: [new mongoose.Schema({
+      src:     { type: String, required: true },
+      caption: { type: localizedTextSchema, default: () => ({}) },
+    }, { _id: false })],
+    default: [],
+  },
 }, { timestamps: true });
 
 historyEventSchema.index({ era: 1, startYear: 1 });

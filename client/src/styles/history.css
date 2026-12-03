@@ -369,6 +369,51 @@
 .history-event__reference-maps-desc {
   color: inherit;
 }
+/* Photos of real things under related reading (2026-12-03): a thumbnail
+   beside its caption, styled like the reference links. Compact in the book
+   view (the caption cut to two lines, the whole opens bigger on a click). */
+.history-event__artefacts {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+.history-event__artefacts .history-event__reference-maps-label { margin-bottom: 0; }
+.history-event__artefact {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px;
+  font: inherit;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: left;
+  color: var(--text-primary);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  text-decoration: none;
+  cursor: zoom-in;
+  transition: border-color 0.15s, color 0.15s;
+}
+.history-event__artefact:hover { border-color: var(--gold); color: var(--gold); }
+.history-event__artefact img {
+  flex: none;
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 3px;
+}
+.history-event__artefacts.is-compact .history-event__artefact-caption {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  line-height: 1.6 !important;
+}
 .history-event__landmarks-label {
   font-size: 16px;
   font-weight: 700;
@@ -699,9 +744,9 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 .history-book__bottom { flex: 1 1 0; min-height: 0; display: flex; gap: 12px; }
 .history-book__bottom > .history-book__links { min-width: 0; }
 .history-book__more-col { flex: 0 0 300px; min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 12px; }
-.history-book__more { flex: 0 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; padding: 12px 16px; }
+.history-book__more { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; gap: 10px; overflow-y: auto; padding: 12px 16px; }
 .history-book__more:only-child { flex: 1; }
-.history-book__ach { flex: 1 1 45%; min-height: 0; overflow-y: auto; padding: 12px 14px; }
+.history-book__ach { flex: 0 1 auto; min-height: 0; overflow-y: auto; padding: 12px 14px; }
 .history-book__more .history-event__landmarks-label { margin: 0; }
 .history-book__more .history-event__reference-maps { margin: 0; padding: 0; border: 0; }
 .history-book__page--overview .history-book__more { position: absolute; right: 0; bottom: 0; }

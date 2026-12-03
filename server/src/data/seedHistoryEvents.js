@@ -9677,7 +9677,6 @@ export const historyEvents = [
     startYear: 1378.9,
     images: [
       "/history/father-of-the-fatherland-1378.webp",
-      "/history/father-of-the-fatherland-1378-banknote.webp",
     ],
     imageCaptions: [
       {
@@ -9685,10 +9684,15 @@ export const historyEvents = [
         cz: "Žádná koruna, žádné klenoty, jen mnišský hábit, průvod svící a syn, který už nesl tíhu dvou titulů.",
         zh: "没有王冠，没有珠宝，只有一件僧袍、一支蜡烛送葬队伍，还有一个已经扛起两顶头衔重量的儿子。",
       },
+    ],
+    artefacts: [
       {
-        en: "Six hundred years later, his face still circulates through Czech hands, printed on the 100-koruna note issued in 1997.",
-        cz: "O šest set let později jeho tvář pořád koluje v českých rukou, vytištěná na stokorunové bankovce z roku 1997.",
-        zh: "六百多年后，他的面容依然在捷克人手中流通，就印在1997年发行的百元克朗纸币上。",
+        src: "/history/father-of-the-fatherland-1378-banknote.webp",
+        caption: {
+          en: "Six hundred years later, his face still circulates through Czech hands, printed on the 100-koruna note issued in 1997.",
+          cz: "O šest set let později jeho tvář pořád koluje v českých rukou, vytištěná na stokorunové bankovce z roku 1997.",
+          zh: "六百多年后，他的面容依然在捷克人手中流通，就印在1997年发行的百元克朗纸币上。",
+        },
       },
     ],
     year: {
@@ -12386,18 +12390,12 @@ export const historyEvents = [
     startYear: 1419.1,
     images: [
       "/history/the-first-defenestration-1419.webp",
-      "/history/the-first-defenestration-1419-councillor.webp",
     ],
     imageCaptions: [
       {
         en: "Jan Želivský directs the crowd outside as councillors are thrown from the windows above.",
         cz: "Jan Želivský venku řídí dav, zatímco jsou radní vyhazováni z oken nad ním.",
         zh: "扬·柴利夫斯基在楼外指挥人群，市议员们正被从楼上的窗口扔出。",
-      },
-      {
-        en: "Jan Žižka seizes a councillor inside the New Town Hall, moments before he goes out the window, 30 July 1419.",
-        cz: "Jan Žižka svírá radního uvnitř Novoměstské radnice, chvíli předtím, než letí z okna, 30. července 1419.",
-        zh: "1419年7月30日，扬·杰式卡在新市政厅内揪住一名市议员，几秒后他就会被扔出窗外。",
       },
     ],
     year: {
@@ -12588,7 +12586,6 @@ export const historyEvents = [
     startYear: 1419.2,
     images: [
       "/history/the-king-who-was-frightened-to-death-1419.webp",
-      "/history/the-king-who-was-frightened-to-death-1419-statue.webp",
     ],
     imageCaptions: [
       {
@@ -12596,10 +12593,15 @@ export const historyEvents = [
         cz: "Václav se zhroutí po vyslechnutí zprávy, srpen 1419.",
         zh: "1419年8月，瓦茨拉夫听到消息后倒下。",
       },
+    ],
+    artefacts: [
       {
-        en: "The young King Wenceslas IV, statue on the Old Town Bridge Tower, crown, scepter, and orb in hand. Source: Wikipedia.",
-        cz: "Mladý král Václav IV., socha na Staroměstské mostecké věži, s korunou, žezlem a jablkem v rukou. Zdroj: Wikipedie.",
-        zh: "旧城桥塔上的年轻瓦茨拉夫四世雕像，头戴王冠、手持权杖与宝珠。图片来源：维基百科。",
+        src: "/history/the-king-who-was-frightened-to-death-1419-statue.webp",
+        caption: {
+          en: "The young King Wenceslas IV, statue on the Old Town Bridge Tower, crown, scepter, and orb in hand. Source: Wikipedia.",
+          cz: "Mladý král Václav IV., socha na Staroměstské mostecké věži, s korunou, žezlem a jablkem v rukou. Zdroj: Wikipedie.",
+          zh: "旧城桥塔上的年轻瓦茨拉夫四世雕像，头戴王冠、手持权杖与宝珠。图片来源：维基百科。",
+        },
       },
     ],
     year: {
@@ -19317,7 +19319,10 @@ export const historyEvents = [
     // Artifact-frame image (deterministic Pillow frame matching
     // father-of-the-fatherland-1378-banknote.webp), added 2026-10-07 from a
     // reproduction of Luděk Marold's 1898 panorama supplied by the user.
-    images: ["/history/lipany-1434.webp", "/history/lipany-1434-2.webp", "/history/lipany-1434-painting.webp", "/history/lipany-1434-statue.webp"],
+    images: [
+      "/history/lipany-1434.webp",
+      "/history/lipany-1434-2.webp",
+    ],
     imageCaptions: [
       {
         en: "Lipany, 30 May 1434: inside the broken wagon fort, Prokop and the last of his men are surrounded by the lords' cavalry, while the field armies are ridden down in the valley below.",
@@ -19329,15 +19334,23 @@ export const historyEvents = [
         cz: "Ráno po bitvě: Prokop a Prokop Malý leží mezi svými padlými, panské vojsko odtahuje a stodoly v nedaleké vsi ještě doutnají.",
         zh: "战后的清晨：普罗科普和小普罗科普躺在阵亡的将士中间，贵族联军正在离去，附近村子的谷仓还冒着余烟。",
       },
+    ],
+    artefacts: [
       {
-        en: "Detail of Luděk Marold's panorama The Battle of Lipany (1898): the lords' troops break into the Hussite wagon fort. The full canvas hangs in its own pavilion at the Prague Exhibition Grounds. Source: Wikipedia.",
-        cz: "Detail Maroldova panoramatu Bitva u Lipan (1898): panská vojska pronikají do husitské vozové hradby. Celé plátno visí ve vlastním pavilonu na pražském Výstavišti. Zdroj: Wikipedia.",
-        zh: "卢德克·马罗尔德1898年的全景画《利帕尼战役》局部：贵族联军冲进了胡斯派的车阵。整幅画至今挂在布拉格展览中心的专门展馆里。来源：维基百科。",
+        src: "/history/lipany-1434-painting.webp",
+        caption: {
+          en: "Detail of Luděk Marold's panorama The Battle of Lipany (1898): the lords' troops break into the Hussite wagon fort. The full canvas hangs in its own pavilion at the Prague Exhibition Grounds. Source: Wikipedia.",
+          cz: "Detail Maroldova panoramatu Bitva u Lipan (1898): panská vojska pronikají do husitské vozové hradby. Celé plátno visí ve vlastním pavilonu na pražském Výstavišti. Zdroj: Wikipedia.",
+          zh: "卢德克·马罗尔德1898年的全景画《利帕尼战役》局部：贵族联军冲进了胡斯派的车阵。整幅画至今挂在布拉格展览中心的专门展馆里。来源：维基百科。",
+        },
       },
       {
-        en: "Prokop's monument on Husovo náměstí in Český Brod, a few kilometres from the battlefield, by the sculptor Karel Opatrný, completed in 1910. Source: pamatkovykatalog.cz.",
-        cz: "Pomník Prokopa Holého na Husově náměstí v Českém Brodě, několik kilometrů od bojiště, dílo sochaře Karla Opatrného dokončené roku 1910. Zdroj: pamatkovykatalog.cz.",
-        zh: "捷克布罗德胡斯广场上的普罗科普纪念像，离战场只有几公里，出自雕塑家卡雷尔·奥帕特尔尼之手，1910年落成。来源：pamatkovykatalog.cz。",
+        src: "/history/lipany-1434-statue.webp",
+        caption: {
+          en: "Prokop's monument on Husovo náměstí in Český Brod, a few kilometres from the battlefield, by the sculptor Karel Opatrný, completed in 1910. Source: pamatkovykatalog.cz.",
+          cz: "Pomník Prokopa Holého na Husově náměstí v Českém Brodě, několik kilometrů od bojiště, dílo sochaře Karla Opatrného dokončené roku 1910. Zdroj: pamatkovykatalog.cz.",
+          zh: "捷克布罗德胡斯广场上的普罗科普纪念像，离战场只有几公里，出自雕塑家卡雷尔·奥帕特尔尼之手，1910年落成。来源：pamatkovykatalog.cz。",
+        },
       },
     ],
     startYear: 1434.41,
@@ -30599,19 +30612,23 @@ export const historyEvents = [
       }
     ],
     "images": [
-      "/history/it-ended-where-it-began-1648.webp",
-      "/history/it-ended-where-it-began-1648-arms.webp"
+      "/history/it-ended-where-it-began-1648.webp"
     ],
     "imageCaptions": [
       {
         "en": "29 November 1648: Swedish and imperial officers sign the ceasefire in a wooden shed in the middle of Charles Bridge. Up on the castle hill, a single palace window catches the light.",
         "cz": "29. listopadu 1648: švédští a císařští důstojníci podepisují příměří v dřevěné boudě uprostřed Karlova mostu. Nahoře na hradě se v paláci rozsvítí jediné okno.",
         "zh": "1648年11月29日，瑞典和帝国的军官在查理大桥正中间的小木棚里签停战协议。远处城堡山上，宫殿的一扇窗户被阳光照亮。"
-      },
+      }
+    ],
+    "artefacts": [
       {
-        "en": "Prague's coat of arms today. The hand holding a sword in the open gate is the one Ferdinand III added to the Old Town's arms for the defence of 1648.",
-        "cz": "Dnešní znak hlavního města Prahy. Ruka s mečem v otevřené bráně je ta, kterou Ferdinand III. přidal do znaku Starého Města za obranu roku 1648.",
-        "zh": "今天的布拉格市徽。敞开的城门里那只握剑的手，就是斐迪南三世为表彰1648年守城，加进老城城徽里的。"
+        "src": "/history/it-ended-where-it-began-1648-arms.webp",
+        "caption": {
+          "en": "Prague's coat of arms today. The hand holding a sword in the open gate is the one Ferdinand III added to the Old Town's arms for the defence of 1648.",
+          "cz": "Dnešní znak hlavního města Prahy. Ruka s mečem v otevřené bráně je ta, kterou Ferdinand III. přidal do znaku Starého Města za obranu roku 1648.",
+          "zh": "今天的布拉格市徽。敞开的城门里那只握剑的手，就是斐迪南三世为表彰1648年守城，加进老城城徽里的。"
+        }
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Peace_of_Westphalia"
@@ -31371,19 +31388,23 @@ export const historyEvents = [
       ]
     },
     "images": [
-      "/history/comenius-last-years-1656.webp",
-      "/history/comenius-last-years-1656-banknote.webp"
+      "/history/comenius-last-years-1656.webp"
     ],
     "imageCaptions": [
       {
         "en": "Left: Leszno, spring 1656, the morning after the fire; Comenius and two of his followers among the ruins and scattered pages. Right: the Amsterdam harbour some twelve years later, the old Comenius showing a picture book to a group of Dutch children.",
         "cz": "Vlevo: Lešno na jaře 1656, ráno po požáru; Komenský a dva jeho žáci mezi troskami a rozházenými listy. Vpravo: amsterdamský přístav asi o dvanáct let později, starý Komenský ukazuje skupince holandských dětí obrázkovou knihu.",
         "zh": "左：1656年春天，大火之后的莱什诺，夸美纽斯和两位弟子站在废墟和散落的书页之间。右：大约十二年后的阿姆斯特丹港口，年迈的夸美纽斯给一群荷兰孩子看图画书。"
-      },
+      }
+    ],
+    "artefacts": [
       {
-        "en": "He never came home. Three centuries later his face did: Comenius has been on the Czech 200-koruna note since 1993.",
-        "cz": "Domů se už nikdy nevrátil. O tři sta let později se tam vrátila aspoň jeho tvář: Komenský je na české dvousetkorunové bankovce od roku 1993.",
-        "zh": "他再也没能回到故乡。三百多年后，回来的是他的面容：从1993年起，夸美纽斯就印在捷克的200克朗纸币上。"
+        "src": "/history/comenius-last-years-1656-banknote.webp",
+        "caption": {
+          "en": "He never came home. Three centuries later his face did: Comenius has been on the Czech 200-koruna note since 1993.",
+          "cz": "Domů se už nikdy nevrátil. O tři sta let později se tam vrátila aspoň jeho tvář: Komenský je na české dvousetkorunové bankovce od roku 1993.",
+          "zh": "他再也没能回到故乡。三百多年后，回来的是他的面容：从1993年起，夸美纽斯就印在捷克的200克朗纸币上。"
+        }
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Amos_Comenius"

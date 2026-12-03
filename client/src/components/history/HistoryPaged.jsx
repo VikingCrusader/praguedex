@@ -136,7 +136,7 @@ function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onOp
   );
 
   const hasAchievements = event.relatedAchievements?.length > 0;
-  const hasReading = ownBackgrounds.length > 0 || event.referenceMaps?.links?.length > 0 || !!event.wikipediaUrl;
+  const hasReading = ownBackgrounds.length > 0 || event.artefacts?.length > 0 || event.referenceMaps?.links?.length > 0 || !!event.wikipediaUrl;
   const hasLandmarks = event.relatedLandmarks?.length > 0;
   const hasImages = event.images?.length > 0;
   const hasSide = hasImages || hasLandmarks;

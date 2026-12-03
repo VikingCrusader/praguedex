@@ -367,6 +367,8 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
     const hasImages = ev.images?.length > 0;
     // The image (one shown at a time) leaves room beside it for the side panels.
     const moreBeside = ev.images?.length > 0 && hasSidePanels(ev);
+    // Artefacts need the room: the side panels then run down beside the landmarks too.
+    const tall = moreBeside && ev.artefacts?.length > 0;
     const hasLandmarks = ev.relatedLandmarks?.length > 0;
     const pageEra = eras.findIndex(e => e.key === ev.era);
     const turnClass = turn ? ` history-book__page--${current ? 'in' : 'out'}-${turn.dir > 0 ? 'next' : 'prev'}` : '';
@@ -398,7 +400,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
                 <EventSummary event={ev} onNavigateToEvent={jump} />
               </div>
             </div>
-            <div className="history-book__side">
+            <div className={`history-book__side${tall ? ' history-book__side--tall' : ''}`}>
               {hasImages && (() => {
                 // One image at a time, the first (the most telling) to start with,
                 // with ‹ 1 / 2 › to switch when there are more (2026-12-03, user's call:
@@ -439,7 +441,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
                             <EventImageCaptions key={src} event={one} />
                           </div>
                         )}
-                  {moreBeside && sidePanels(ev, { gridColumn: 2, gridRow: '1 / 3' })}
+                  {moreBeside && sidePanels(ev, { gridColumn: 2, gridRow: tall ? '1 / 4' : '1 / 3' })}
                 </div>
                 );
               })()}

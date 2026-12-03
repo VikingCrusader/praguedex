@@ -369,9 +369,10 @@
 .history-event__reference-maps-desc {
   color: inherit;
 }
-/* Photos of real things under related reading (2026-12-03): a thumbnail
-   beside its caption, styled like the reference links. Compact in the book
-   view (the caption cut to two lines, the whole opens bigger on a click). */
+/* Photos of real things under related reading (2026-12-03): each on a row
+   of its own, the picture across the full width and its caption under it
+   (a thumbnail beside the caption was too small, user's call), framed like
+   the reference links. In the book view a click opens it bigger. */
 .history-event__artefacts {
   display: flex;
   flex-direction: column;
@@ -381,15 +382,16 @@
 .history-event__artefacts .history-event__reference-maps-label { margin-bottom: 0; }
 .history-event__artefact {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
   width: 100%;
   box-sizing: border-box;
-  padding: 6px;
+  padding: 8px;
   font: inherit;
   font-size: 14px;
-  line-height: 1.45;
-  text-align: left;
+  line-height: 1.6;
+  text-align: center;
   color: var(--text-primary);
   background: transparent;
   border: 1px solid var(--border);
@@ -400,20 +402,14 @@
 }
 .history-event__artefact:hover { border-color: var(--gold); color: var(--gold); }
 .history-event__artefact img {
-  flex: none;
-  width: 64px;
-  height: 64px;
-  object-fit: cover;
+  display: block;
+  width: 100%;
+  height: auto;
   border-radius: 3px;
 }
-.history-event__artefacts.is-compact .history-event__artefact-caption {
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
-  overflow: hidden;
-  line-height: 1.6 !important;
-}
+.history-event__artefact-caption { line-height: 1.6 !important; }
+/* Narrow screens outside the book view: not wider than a phone's column. */
+.history-event__artefacts:not(.is-compact) .history-event__artefact { max-width: 420px; }
 .history-event__landmarks-label {
   font-size: 16px;
   font-weight: 700;
@@ -853,6 +849,18 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 .history-book__main { min-height: 0; display: flex; flex-direction: column; gap: 12px; }
 .history-book__text { flex: 1; overflow-y: auto; }
 .history-book__side { min-height: 0; display: flex; flex-direction: column; gap: 12px; }
+/* A page with artefacts (2026-12-03, user's call): the read-more column runs
+   on down beside the landmarks, which give up that width. The gallery and
+   the bottom row dissolve into one grid: image and caption, then the
+   landmarks, on the left; the side panels the full height on the right. */
+.history-book__side--tall {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-rows: auto auto minmax(0, 1fr);
+}
+.history-book__side--tall > .history-book__gallery,
+.history-book__side--tall > .history-book__bottom { display: contents; }
+.history-book__side--tall .history-book__links { grid-column: 1; grid-row: 3; min-height: 0; }
 .history-book__gallery { flex: none; display: grid; grid-auto-columns: minmax(0, 1fr); gap: 12px; }
 .history-book__gallery--side { grid-template-columns: auto minmax(0, 1fr); }
 .history-book__gallery--side .history-book__images .history-event__image { max-height: min(calc(45vh - 160px), 20vw); }

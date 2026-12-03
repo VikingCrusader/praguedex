@@ -1323,17 +1323,17 @@ export const historyEvents = [
       cz: "1003–1004",
       zh: "1003年－1004年",
     },
-    images: ["/history/vysehrad-massacre-1003.webp", "/history/poles-take-prague-1003.webp"],
+    images: ["/history/poles-take-prague-1003.webp", "/history/vysehrad-massacre-1003.webp"],
     imageCaptions: [
-      {
-        en: "A massacre erupts mid-feast at Vyšehrad, the guests cut down at the very table where they'd been dining moments before.",
-        cz: "Uprostřed hostiny na Vyšehradě propuká masakr, hosté padají přímo u stolu, u kterého ještě před chvílí hodovali.",
-        zh: "维谢赫拉德的一场宴席上突然爆发屠杀，宾客们就在自己刚刚还在举杯畅饮的餐桌旁，一个接一个倒下。",
-      },
       {
         en: "Bolesław the Brave rides through Prague's open gate under Polish banners, the city's own people bowing as he passes.",
         cz: "Boleslav Chrabrý vjíždí otevřenou pražskou branou pod polskými praporci, obyvatelé města se před ním sklánějí.",
         zh: "波列斯瓦夫一世在波兰旗帜的簇拥下，骑马穿过洞开的布拉格城门，城中百姓在他经过时躬身行礼。",
+      },
+      {
+        en: "A massacre erupts mid-feast at Vyšehrad, the guests cut down at the very table where they'd been dining moments before.",
+        cz: "Uprostřed hostiny na Vyšehradě propuká masakr, hosté padají přímo u stolu, u kterého ještě před chvílí hodovali.",
+        zh: "维谢赫拉德的一场宴席上突然爆发屠杀，宾客们就在自己刚刚还在举杯畅饮的餐桌旁，一个接一个倒下。",
       },
     ],
     tone: "humorous",
@@ -2191,19 +2191,19 @@ export const historyEvents = [
       zh: "1173年－1198年",
     },
     images: [
-      "/history/quarter-century-of-dukes-1173-frederick.webp",
       "/history/quarter-century-of-dukes-1173-otakar.webp",
+      "/history/quarter-century-of-dukes-1173-frederick.webp",
     ],
     imageCaptions: [
-      {
-        en: "Frederick rides at the head of his own returning troops, fighting his way back toward the castle across the snow.",
-        cz: "Fridrich jede v čele svých navracejících se vojsk a probíjí se sněhem zpátky k hradu.",
-        zh: "弗雷德里克率军归来，一路在雪地上浴血奋战，杀回城堡。",
-      },
       {
         en: "Otakar I hands the ducal sceptre to Vladislaus III, a wheel-of-fortune rose window watching from the wall behind them.",
         cz: "Otakar I. předává vévodské žezlo Vladislavu III., ze zdi za nimi na ně shlíží kolo štěstěny vyvedené v rozetovém okně.",
         zh: "奥托卡一世将公爵权杖交给弗拉季斯拉夫三世，身后墙上那扇命运之轮圆花窗静静俯视着这一幕。",
+      },
+      {
+        en: "Frederick rides at the head of his own returning troops, fighting his way back toward the castle across the snow.",
+        cz: "Fridrich jede v čele svých navracejících se vojsk a probíjí se sněhem zpátky k hradu.",
+        zh: "弗雷德里克率军归来，一路在雪地上浴血奋战，杀回城堡。",
       },
     ],
     tone: "humorous",
@@ -3111,19 +3111,19 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "Otakar leads Bohemian troops and Teutonic Knights against Prussian warriors defending their hillfort in the winter snow.",
-        cz: "Otakar vede české oddíly a řád německých rytířů proti pruským bojovníkům, kteří brání své hradiště ve sněhu.",
-        zh: "奥托卡率领波希米亚军队与条顿骑士团，在冬雪中向守卫自己城寨的普鲁士战士发起进攻。",
-      },
-      {
         en: "A Teutonic Order master gestures toward the new stronghold rising above the coast, named for Otakar standing beside him.",
         cz: "Velmistr řádu německých rytířů ukazuje na novou pevnost vyrůstající nad pobřežím, pojmenovanou po Otakarovi, který stojí vedle něj.",
         zh: "条顿骑士团的一位领袖，指向海岸上方正在兴建的新要塞，这座要塞正是以身旁的奥托卡之名命名的。",
       },
+      {
+        en: "Otakar leads Bohemian troops and Teutonic Knights against Prussian warriors defending their hillfort in the winter snow.",
+        cz: "Otakar vede české oddíly a řád německých rytířů proti pruským bojovníkům, kteří brání své hradiště ve sněhu.",
+        zh: "奥托卡率领波希米亚军队与条顿骑士团，在冬雪中向守卫自己城寨的普鲁士战士发起进攻。",
+      },
     ],
     images: [
-      "/history/konigsberg-1255-battle.webp",
       "/history/konigsberg-1255.webp",
+      "/history/konigsberg-1255-battle.webp",
     ],
     tone: "humorous",
     title: {
@@ -3313,19 +3313,19 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "Otakar rides up to Eger's own gate as the town's own people kneel to submit without a fight.",
-        cz: "Otakar přijíždí k bráně Chebu, zatímco obyvatelé města klečí a poddávají se bez boje.",
-        zh: "奥托卡骑马来到埃格尔城门前，城中百姓跪地归顺，未发一箭。",
-      },
-      {
         en: "Miners haul silver ore out of the ground on one side of Jihlava while, on the other, minters strike it into coin.",
         cz: "Na jedné straně Jihlavy horníci vytahují ze země stříbrnou rudu, na druhé ji mincíři razí do podoby mincí.",
         zh: "伊赫拉瓦的一侧，矿工们正把白银矿石从地下运出；另一侧，铸币工匠正把它铸成钱币。",
       },
+      {
+        en: "Otakar rides up to Eger's own gate as the town's own people kneel to submit without a fight.",
+        cz: "Otakar přijíždí k bráně Chebu, zatímco obyvatelé města klečí a poddávají se bez boje.",
+        zh: "奥托卡骑马来到埃格尔城门前，城中百姓跪地归顺，未发一箭。",
+      },
     ],
     images: [
-      "/history/iron-and-golden-king-1266-egerland.webp",
       "/history/iron-and-golden-king-1266-jihlava.webp",
+      "/history/iron-and-golden-king-1266-egerland.webp",
     ],
     tone: "humorous",
     title: {
@@ -3755,14 +3755,14 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "Three panels, three garrisons: separate lords hold Prague, Olomouc, and Čáslav, each answering to no one but himself.",
-        cz: "Tři výjevy, tři posádky: Prahu, Olomouc a Čáslav drží každou jiný pán, žádný z nich neodpovídá nikomu jinému než sám sobě.",
-        zh: "三幅画面，三处驻军：布拉格、奥洛穆茨与恰斯拉夫各自由不同的领主把持，谁也不听命于谁。",
-      },
-      {
         en: "The child king sits the throne with his mother beside him, while three rival guardians, none allied with the others, stand watch.",
         cz: "Dětský král sedí na trůně po boku matky, zatímco tři soupeřící poručníci, z nichž žádný není spojencem druhého, nad ním drží stráž.",
         zh: "年幼的国王坐在王座上，母亲陪伴在侧，三位互不结盟、彼此提防的监护人分立一旁看守着他。",
+      },
+      {
+        en: "Three panels, three garrisons: separate lords hold Prague, Olomouc, and Čáslav, each answering to no one but himself.",
+        cz: "Tři výjevy, tři posádky: Prahu, Olomouc a Čáslav drží každou jiný pán, žádný z nich neodpovídá nikomu jinému než sám sobě.",
+        zh: "三幅画面，三处驻军：布拉格、奥洛穆茨与恰斯拉夫各自由不同的领主把持，谁也不听命于谁。",
       },
       {
         en: "The boy king sits alone in his bare cell at Spandau, a single candle and a narrow window his only company.",
@@ -3771,8 +3771,8 @@ export const historyEvents = [
       },
     ],
     images: [
-      "/history/three-guardians-1279-triptych.webp",
       "/history/three-guardians-1279.webp",
+      "/history/three-guardians-1279-triptych.webp",
       "/history/three-guardians-1279-spandau.webp",
     ],
     tone: "humorous",
@@ -5026,19 +5026,19 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "Rival camps ring the castle hill, tents and banners from multiple competing claimants crowding the same siege.",
-        cz: "Kolem hradního kopce se rozkládají soupeřící tábory, stany a praporce několika soupeřících uchazečů se tísní na jednom a témže obležení.",
-        zh: "对立的营地环绕着城堡山丘，好几路互相竞争的王位觊觎者的帐篷与旗帜，挤在同一场围城战里。",
-      },
-      {
         en: "Henry of Carinthia kneels for a second coronation, the crowd around him celebrating as if the first had never happened.",
         cz: "Jindřich Korutanský klečí při své druhé korunovaci, dav kolem něj slaví, jako by ta první nikdy neproběhla.",
         zh: "克恩顿的海因里希跪地接受第二次加冕，周围的人群欢呼庆祝，仿佛第一次加冕从未发生过。",
       },
+      {
+        en: "Rival camps ring the castle hill, tents and banners from multiple competing claimants crowding the same siege.",
+        cz: "Kolem hradního kopce se rozkládají soupeřící tábory, stany a praporce několika soupeřících uchazečů se tísní na jednom a témže obležení.",
+        zh: "对立的营地环绕着城堡山丘，好几路互相竞争的王位觊觎者的帐篷与旗帜，挤在同一场围城战里。",
+      },
     ],
     images: [
-      "/history/crowned-twice-1307.webp",
       "/history/crowned-twice-1307-coronation.webp",
+      "/history/crowned-twice-1307.webp",
     ],
     tone: "humorous",
     title: {
@@ -5084,19 +5084,19 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "Armed riders ambush Albert I of Habsburg as he fords a river, swords already drawn against him.",
-        cz: "Ozbrojení jezdci přepadají Albrechta I. Habsburského, když přejíždí řeku, meče už tasené proti němu.",
-        zh: "武装骑手在阿尔布雷希特一世·哈布斯堡涉水过河时对他发起伏击，刀剑已经拔出，直指他而去。",
-      },
-      {
         en: "Armed raiders hold a young captive at knifepoint in the snow, a body already fallen and monks watching helpless nearby.",
         cz: "Ozbrojení nájezdníci drží ve sněhu mladého zajatce pod hrozbou nože, nedaleko už leží mrtvé tělo a bezmocně přihlížejí mniši.",
         zh: "武装劫掠者在雪地里持刀挟持一名年轻俘虏，一具尸体已经倒地，修士们在一旁束手无策地看着。",
       },
+      {
+        en: "Armed riders ambush Albert I of Habsburg as he fords a river, swords already drawn against him.",
+        cz: "Ozbrojení jezdci přepadají Albrechta I. Habsburského, když přejíždí řeku, meče už tasené proti němu.",
+        zh: "武装骑手在阿尔布雷希特一世·哈布斯堡涉水过河时对他发起伏击，刀剑已经拔出，直指他而去。",
+      },
     ],
     images: [
-      "/history/thoroughly-incompetent-king-1307.webp",
       "/history/thoroughly-incompetent-king-1307-sedlec.webp",
+      "/history/thoroughly-incompetent-king-1307.webp",
     ],
     tone: "humorous",
     title: {
@@ -5635,19 +5635,19 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "A lone knight stands ready in an empty tournament yard, its stands barely filled at all.",
-        cz: "Osamělý rytíř stojí připraven na prázdném turnajovém kolbišti, tribuny jsou téměř liduprázdné.",
-        zh: "一名孤零零的骑士站在空荡荡的比武场上整装待发，看台几乎空无一人。",
-      },
-      {
         en: "John rides away toward Luxembourg, his own retinue trailing behind him on a road leading out of Bohemia.",
         cz: "Jan odjíždí směrem k Lucembursku, jeho vlastní družina ho následuje po cestě vedoucí z Čech pryč.",
         zh: "约翰骑马离去，前往卢森堡，他自己的随从队伍跟在身后，沿着这条通往波希米亚境外的道路远去。",
       },
+      {
+        en: "A lone knight stands ready in an empty tournament yard, its stands barely filled at all.",
+        cz: "Osamělý rytíř stojí připraven na prázdném turnajovém kolbišti, tribuny jsou téměř liduprázdné.",
+        zh: "一名孤零零的骑士站在空荡荡的比武场上整装待发，看台几乎空无一人。",
+      },
     ],
     images: [
-      "/history/a-king-who-stopped-caring-1319.webp",
       "/history/a-king-who-stopped-caring-1319-luxembourg.webp",
+      "/history/a-king-who-stopped-caring-1319.webp",
     ],
     tone: "humorous",
     title: {
@@ -6354,19 +6354,19 @@ export const historyEvents = [
     startYear: 1344,
     imageCaptions: [
       {
-        en: "Charles, John, and John Henry stand together as Arnošt of Pardubice, Prague's own new archbishop, presents the founding charter.",
-        cz: "Karel, Jan a Jan Jindřich stojí pohromadě, zatímco Arnošt z Pardubic, nový pražský arcibiskup, předkládá zakládací listinu.",
-        zh: "查理、约翰与约翰·亨利三人并肩而立，布拉格新任大主教阿尔诺什特·冯·帕尔杜比采正在展示这份建教特许状。",
-      },
-      {
         en: "Charles and John kneel together to lay the cathedral's foundation stone as Arnošt blesses the site; beyond, the rest of the city rises in scaffolding too.",
         cz: "Karel a Jan klečí společně a pokládají základní kámen katedrály, zatímco Arnošt žehná místu; za nimi v lešení roste i zbytek města.",
         zh: "查理与约翰并肩跪地，为大教堂奠基，阿尔诺什特在一旁为这片场地祝圣；远处，这座城市的其余部分也正笼罩在脚手架中拔地而起。",
       },
+      {
+        en: "Charles, John, and John Henry stand together as Arnošt of Pardubice, Prague's own new archbishop, presents the founding charter.",
+        cz: "Karel, Jan a Jan Jindřich stojí pohromadě, zatímco Arnošt z Pardubic, nový pražský arcibiskup, předkládá zakládací listinu.",
+        zh: "查理、约翰与约翰·亨利三人并肩而立，布拉格新任大主教阿尔诺什特·冯·帕尔杜比采正在展示这份建教特许状。",
+      },
     ],
     images: [
-      "/history/dawn-over-prague-1344.webp",
       "/history/dawn-over-prague-1344-construction.webp",
+      "/history/dawn-over-prague-1344.webp",
     ],
     year: {
       en: "1344",
@@ -6761,19 +6761,19 @@ export const historyEvents = [
     era: "kingdom-golden-age",
     startYear: 1347.5,
     images: [
-      "/history/a-first-show-of-strength-1347-rival.webp",
       "/history/a-first-show-of-strength-1347-regensburg.webp",
+      "/history/a-first-show-of-strength-1347-rival.webp",
     ],
     imageCaptions: [
-      {
-        en: "A defeated rival kneels before Charles in the forest, his own army's Bohemian and imperial banners raised behind him.",
-        cz: "Poražený sok klečí před Karlem v lese, za jeho zády se zvedají české a říšské praporce jeho vojska.",
-        zh: "一位战败的对手在林中跪倒在查理面前，他自己军队的波希米亚狮旗与帝国鹰旗在身后高高飘扬。",
-      },
       {
         en: "Charles rides into Regensburg through cheering crowds, the city's own officials kneeling to receive him.",
         cz: "Karel vjíždí do Řezna mezi jásajícím davem, městští hodnostáři před ním poklekají na přivítanou.",
         zh: "查理骑马进入雷根斯堡，两旁挤满欢呼的人群，城中官员跪地相迎。",
+      },
+      {
+        en: "A defeated rival kneels before Charles in the forest, his own army's Bohemian and imperial banners raised behind him.",
+        cz: "Poražený sok klečí před Karlem v lese, za jeho zády se zvedají české a říšské praporce jeho vojska.",
+        zh: "一位战败的对手在林中跪倒在查理面前，他自己军队的波希米亚狮旗与帝国鹰旗在身后高高飘扬。",
       },
     ],
     year: {
@@ -9581,19 +9581,19 @@ export const historyEvents = [
     era: "kingdom-golden-age",
     startYear: 1377.9,
     images: [
-      "/history/three-kings-1378-paris-gate.webp",
       "/history/three-kings-1378.webp",
+      "/history/three-kings-1378-paris-gate.webp",
     ],
     imageCaptions: [
-      {
-        en: "Decades after he last saw these walls as a boy, Charles rode back through them as an old man near the end of his reign.",
-        cz: "Desítky let poté, co tyto hradby naposledy viděl jako chlapec, se do nich Karel vrátil jako stařec, blízko konce své vlády.",
-        zh: "距离他最后一次以少年之姿望见这道城墙，已经过去了几十年。如今查理再次穿过它时，已是统治将尽的暮年。",
-      },
       {
         en: "Epiphany, 1378: three kings under one roof, the emperor's own strength visibly running out.",
         cz: "Zjevení Páně, 1378: tři králové pod jednou střechou, císařovy vlastní síly viditelně docházely.",
         zh: "1378年主显节：三位国王同处一室，而这位皇帝自己的气力，已经肉眼可见地所剩无多。",
+      },
+      {
+        en: "Decades after he last saw these walls as a boy, Charles rode back through them as an old man near the end of his reign.",
+        cz: "Desítky let poté, co tyto hradby naposledy viděl jako chlapec, se do nich Karel vrátil jako stařec, blízko konce své vlády.",
+        zh: "距离他最后一次以少年之姿望见这道城墙，已经过去了几十年。如今查理再次穿过它时，已是统治将尽的暮年。",
       },
     ],
     year: {
@@ -10678,19 +10678,19 @@ export const historyEvents = [
     },
     imageCaptions: [
       {
-        en: "Cuman horsemen ride through a burning village in the winter of 1402–1403, while an elderly woman and her pig watch from an untouched doorway.",
-        cz: "Kumánští jezdci projíždějí hořící vesnicí v zimě 1402–1403, zatímco stará žena se svým prasetem sleduje dění z nedotčených dveří.",
-        zh: "1402到1403年的冬天，库曼骑兵策马穿过一座正在燃烧的村庄，一位老太太和她的猪，从一扇未被波及的门口看着这一切。",
-      },
-      {
         en: "Sigismund himself rides through the gate of the Italian Court in January 1403, watching from horseback as his soldiers haul out sacks and chests of Kutná Hora's silver.",
         cz: "Sám Zikmund projíždí v lednu 1403 branou Vlašského dvora a z koně sleduje, jak jeho vojáci vynášejí pytle a truhly s kutnohorským stříbrem.",
         zh: "1403年1月，西吉斯蒙德亲自骑马穿过意大利宫的大门，在马背上看着自己的士兵把一袋袋、一箱箱库特纳霍拉的白银搬运出来。",
       },
+      {
+        en: "Cuman horsemen ride through a burning village in the winter of 1402–1403, while an elderly woman and her pig watch from an untouched doorway.",
+        cz: "Kumánští jezdci projíždějí hořící vesnicí v zimě 1402–1403, zatímco stará žena se svým prasetem sleduje dění z nedotčených dveří.",
+        zh: "1402到1403年的冬天，库曼骑兵策马穿过一座正在燃烧的村庄，一位老太太和她的猪，从一扇未被波及的门口看着这一切。",
+      },
     ],
     images: [
-      "/history/the-siege-that-broke-kutna-hora-1402.webp",
       "/history/the-siege-that-broke-kutna-hora-1402-mint.webp",
+      "/history/the-siege-that-broke-kutna-hora-1402.webp",
     ],
     tone: "humorous",
     title: {
@@ -12385,19 +12385,19 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1419.1,
     images: [
-      "/history/the-first-defenestration-1419-councillor.webp",
       "/history/the-first-defenestration-1419.webp",
+      "/history/the-first-defenestration-1419-councillor.webp",
     ],
     imageCaptions: [
-      {
-        en: "Jan Žižka seizes a councillor inside the New Town Hall, moments before he goes out the window, 30 July 1419.",
-        cz: "Jan Žižka svírá radního uvnitř Novoměstské radnice, chvíli předtím, než letí z okna, 30. července 1419.",
-        zh: "1419年7月30日，扬·杰式卡在新市政厅内揪住一名市议员，几秒后他就会被扔出窗外。",
-      },
       {
         en: "Jan Želivský directs the crowd outside as councillors are thrown from the windows above.",
         cz: "Jan Želivský venku řídí dav, zatímco jsou radní vyhazováni z oken nad ním.",
         zh: "扬·柴利夫斯基在楼外指挥人群，市议员们正被从楼上的窗口扔出。",
+      },
+      {
+        en: "Jan Žižka seizes a councillor inside the New Town Hall, moments before he goes out the window, 30 July 1419.",
+        cz: "Jan Žižka svírá radního uvnitř Novoměstské radnice, chvíli předtím, než letí z okna, 30. července 1419.",
+        zh: "1419年7月30日，扬·杰式卡在新市政厅内揪住一名市议员，几秒后他就会被扔出窗外。",
       },
     ],
     year: {
@@ -15560,19 +15560,19 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1421.75,
     images: [
-      "/history/a-government-paid-in-blood-1421.webp",
       "/history/a-government-paid-in-blood-1421-council.webp",
+      "/history/a-government-paid-in-blood-1421.webp",
     ],
     imageCaptions: [
-      {
-        en: "The royal garrison marches out of Prague Castle under safe conduct as the chalice banner rises over its walls, 7 June 1421.",
-        cz: "Královská posádka odchází z Pražského hradu pod ochranou bezpečného průvodu, zatímco se nad hradbami zvedá korouhev s kalichem, 7. června 1421.",
-        zh: "1421年6月7日，王室守军在安全通行的保证下走出布拉格城堡，圣餐杯的旗帜升上了城头。",
-      },
       {
         en: "Čeněk of Vartenberk and young Oldřich II of Rožmberk sit at ease across the table from Žižka, who doesn't hide what he thinks of the arrangement.",
         cz: "Čeněk z Vartenberka a mladý Oldřich II. z Rožmberka sedí u stolu v pohodě naproti Žižkovi, který netají, co si o tom uspořádání myslí.",
         zh: "切涅克·冯·瓦滕贝格和年轻的奥尔德日赫二世·罗森贝格，隔着桌子对面轻松而坐，杰式卡则毫不掩饰自己对这份安排的看法。",
+      },
+      {
+        en: "The royal garrison marches out of Prague Castle under safe conduct as the chalice banner rises over its walls, 7 June 1421.",
+        cz: "Královská posádka odchází z Pražského hradu pod ochranou bezpečného průvodu, zatímco se nad hradbami zvedá korouhev s kalichem, 7. června 1421.",
+        zh: "1421年6月7日，王室守军在安全通行的保证下走出布拉格城堡，圣餐杯的旗帜升上了城头。",
       },
     ],
     year: {
@@ -16089,19 +16089,19 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1421.95,
     images: [
-      "/history/three-roads-to-prague-1421.webp",
       "/history/three-roads-to-prague-1421-zatec.webp",
+      "/history/three-roads-to-prague-1421.webp",
     ],
     imageCaptions: [
-      {
-        en: "Žižka, mounted, directs the siege of Rábí Castle as an arrow flies toward his one remaining good eye, July 1421.",
-        cz: "Žižka na koni řídí obléhání hradu Rábí, zatímco k jeho poslednímu zdravému oku letí šíp, červenec 1421.",
-        zh: "1421年7月，杰式卡骑马指挥围攻拉比城堡，一支箭正朝他仅剩的那只好眼飞去。",
-      },
       {
         en: "Hussite defenders laugh and point from Žatec's walls as the crusader camp burns below, 2 October 1421.",
         cz: "Husitští obránci se smějí a ukazují z žateckých hradeb, zatímco pod nimi hoří křižácký tábor, 2. října 1421.",
         zh: "1421年10月2日，扎泰茨城头的胡斯守军大笑着指向城下燃烧的十字军营地。",
+      },
+      {
+        en: "Žižka, mounted, directs the siege of Rábí Castle as an arrow flies toward his one remaining good eye, July 1421.",
+        cz: "Žižka na koni řídí obléhání hradu Rábí, zatímco k jeho poslednímu zdravému oku letí šíp, červenec 1421.",
+        zh: "1421年7月，杰式卡骑马指挥围攻拉比城堡，一支箭正朝他仅剩的那只好眼飞去。",
       },
     ],
     year: {
@@ -16377,19 +16377,19 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1422,
     images: [
-      "/history/a-second-crusade-a-second-disaster-1422.webp",
       "/history/a-second-crusade-a-second-disaster-1422-fire.webp",
+      "/history/a-second-crusade-a-second-disaster-1422.webp",
     ],
     imageCaptions: [
-      {
-        en: "Žižka's wagon fort holds against Sigismund's crusaders and their stampeding cattle outside Kutná Hora, 21 December 1421.",
-        cz: "Žižkova vozová hradba odolává Zikmundovým křižákům a jejich splašenému dobytku před Kutnou Horou, 21. prosince 1421.",
-        zh: "1421年12月21日，库特纳霍拉城外，杰式卡的战车阵顶住了西吉斯蒙德的十字军和被驱赶的牛群。",
-      },
       {
         en: "Sigismund and his crusaders flee Kutná Hora, setting it alight behind them, on the night of 6 January 1422.",
         cz: "Zikmund a jeho křižáci prchají z Kutné Hory a zapalují ji za sebou, v noci na 7. ledna 1422.",
         zh: "1422年1月6日夜里，西吉斯蒙德和他的十字军仓皇逃离库特纳霍拉，并在身后放火烧城。",
+      },
+      {
+        en: "Žižka's wagon fort holds against Sigismund's crusaders and their stampeding cattle outside Kutná Hora, 21 December 1421.",
+        cz: "Žižkova vozová hradba odolává Zikmundovým křižákům a jejich splašenému dobytku před Kutnou Horou, 21. prosince 1421.",
+        zh: "1421年12月21日，库特纳霍拉城外，杰式卡的战车阵顶住了西吉斯蒙德的十字军和被驱赶的牛群。",
       },
     ],
     year: {
@@ -16750,20 +16750,20 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1423,
     images: [
-      "/history/enemies-closer-to-home-1423-korybut.webp",
       "/history/enemies-closer-to-home-1423-leaving-tabor.webp",
+      "/history/enemies-closer-to-home-1423-korybut.webp",
       "/history/enemies-closer-to-home-1423-horice.webp",
     ],
     imageCaptions: [
       {
-        en: "Korybut orders the execution of rebels outside the Old Town Hall in October 1422, to the horror of his own Prague supporters.",
-        cz: "Korybutovič v říjnu 1422 nechává před Staroměstskou radnicí popravit vzbouřence, k hrůze svých vlastních pražských stoupenců.",
-        zh: "1422年10月，科里布特在老城市政厅前下令处决叛乱者，他自己在布拉格的支持者也被吓得不轻。",
-      },
-      {
         en: "In the spring of 1423 the blind Žižka breaks with Tábor's leadership and rides east with his followers.",
         cz: "Na jaře 1423 se slepý Žižka rozchází s táborským vedením a se svými věrnými odjíždí na východ.",
         zh: "1423年春，双目失明的杰式卡与塔博尔领导层决裂，带着追随者愤然离城东去。",
+      },
+      {
+        en: "Korybut orders the execution of rebels outside the Old Town Hall in October 1422, to the horror of his own Prague supporters.",
+        cz: "Korybutovič v říjnu 1422 nechává před Staroměstskou radnicí popravit vzbouřence, k hrůze svých vlastních pražských stoupenců.",
+        zh: "1422年10月，科里布特在老城市政厅前下令处决叛乱者，他自己在布拉格的支持者也被吓得不轻。",
       },
       {
         en: "Čeněk's dismounted knights climb Gothard hill near Hořice in late April 1423, against Žižka and the Orebites in their wagon fort.",
@@ -16870,19 +16870,19 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1423.6,
     images: [
-      "/history/the-enemy-of-my-enemy-1423-strachov.webp",
       "/history/the-enemy-of-my-enemy-1423-diet.webp",
+      "/history/the-enemy-of-my-enemy-1423-strachov.webp",
     ],
     imageCaptions: [
-      {
-        en: "Outside Hradec on 4 August 1423, the blind Žižka strikes down the priest carrying the Prague side's monstrance.",
-        cz: "U Hradce 4. srpna 1423 sráží slepý Žižka palcátem kněze, který nesl monstranci pražské strany.",
-        zh: "1423年8月4日，赫拉德茨城外，失明的杰式卡用狼牙棒击倒了布拉格一方抬着圣体匣的神父。",
-      },
       {
         en: "At the St. Gall diet in October 1423, Prague's Utraquist lords and the Catholic lords seal their alliance, aimed at Žižka in the east.",
         cz: "Na svatohavelském sněmu v říjnu 1423 uzavírají pražští kališničtí páni spojenectví s katolickými pány, namířené proti Žižkovi na východě.",
         zh: "1423年10月的圣加仑节国会上，布拉格的圣杯派贵族与天主教贵族握手结盟，矛头直指远在东边的杰式卡。",
+      },
+      {
+        en: "Outside Hradec on 4 August 1423, the blind Žižka strikes down the priest carrying the Prague side's monstrance.",
+        cz: "U Hradce 4. srpna 1423 sráží slepý Žižka palcátem kněze, který nesl monstranci pražské strany.",
+        zh: "1423年8月4日，赫拉德茨城外，失明的杰式卡用狼牙棒击倒了布拉格一方抬着圣体匣的神父。",
       },
     ],
     year: {
@@ -17285,20 +17285,20 @@ export const historyEvents = [
     era: "religious-turmoil",
     startYear: 1426.45,
     images: [
-      "/history/fifty-thousand-to-nineteen-1426-council.webp",
       "/history/fifty-thousand-to-nineteen-1426.webp",
+      "/history/fifty-thousand-to-nineteen-1426-council.webp",
       "/history/fifty-thousand-to-nineteen-1426-podebrady.webp",
     ],
     imageCaptions: [
       {
-        en: "June 1426, outside Ústí: with the relief army already raising dust in the valley, the Hussite leaders close ranks around a map, the priest Prokop and Jan Roháč of Dubá for the field armies, Korybut for Prague, Hynek of Poděbrady for the Utraquist lords and Jakoubek of Vřesovice, who had begun the siege.",
-        cz: "Červen 1426 u Ústí: zatímco v údolí už víří prach blížící se vojsko, husitští předáci se srocují nad mapou, kněz Prokop a Jan Roháč z Dubé za polní vojska, Korybut za Prahu, Hynek z Poděbrad za kališnické pány a Jakoubek z Vřesovic, který obléhání začal.",
-        zh: "1426年6月，乌斯季城外，援军扬起的尘土已经出现在河谷里，胡斯派各方首领围着一张地图站到了一起：代表野战军的神父普罗科普和杜巴的扬·罗哈奇，代表布拉格的科里布特，代表圣杯派贵族的波杰布拉迪的海涅克，还有最早围城的弗热索维采的雅库贝克。",
-      },
-      {
         en: "16 June 1426: the Saxon and Thuringian army charges the Hussite wagon fort on the hill near Předlice, breaks the outer row of wagons and runs into the fire of the second, while villages burn in the valley below Ústí.",
         cz: "16. června 1426: saské a durynské vojsko útočí na husitskou vozovou hradbu na návrší u Předlic, prolomí vnější řadu vozů a narazí na palbu z druhé, zatímco v údolí pod Ústím hoří vesnice.",
         zh: "1426年6月16日，萨克森与图林根联军冲击普雷德利采附近山头上的胡斯派车阵，冲垮了外面一排大车，却撞上了第二排的火力；山下乌斯季附近的河谷里，村庄正在燃烧。",
+      },
+      {
+        en: "June 1426, outside Ústí: with the relief army already raising dust in the valley, the Hussite leaders close ranks around a map, the priest Prokop and Jan Roháč of Dubá for the field armies, Korybut for Prague, Hynek of Poděbrady for the Utraquist lords and Jakoubek of Vřesovice, who had begun the siege.",
+        cz: "Červen 1426 u Ústí: zatímco v údolí už víří prach blížící se vojsko, husitští předáci se srocují nad mapou, kněz Prokop a Jan Roháč z Dubé za polní vojska, Korybut za Prahu, Hynek z Poděbrad za kališnické pány a Jakoubek z Vřesovic, který obléhání začal.",
+        zh: "1426年6月，乌斯季城外，援军扬起的尘土已经出现在河谷里，胡斯派各方首领围着一张地图站到了一起：代表野战军的神父普罗科普和杜巴的扬·罗哈奇，代表布拉格的科里布特，代表圣杯派贵族的波杰布拉迪的海涅克，还有最早围城的弗热索维采的雅库贝克。",
       },
       {
         en: "Autumn 1426, Poděbrady: the field armies besiege Hynek of Poděbrady, their comrade from Ústí. Prokop and Jan Roháč of Dubá look on in disbelief as Hynek leans on his battlements beside his new Catholic friends, while a new banner goes up on the tower.",
@@ -19106,19 +19106,19 @@ export const historyEvents = [
     slug: "the-camel-of-plzen-1433",
     era: "religious-turmoil",
     images: [
-      "/history/the-camel-of-plzen-1433.webp",
       "/history/the-camel-of-plzen-1433-2.webp",
+      "/history/the-camel-of-plzen-1433.webp",
     ],
     imageCaptions: [
-      {
-        en: "Plzeň, December 1433: the city's defenders sally out and carry off the camel the King of Poland gave Jan Čapek.",
-        cz: "Plzeň, prosinec 1433: obránci města vyrazí z hradeb a odvedou velblouda, kterého polský král daroval Janu Čapkovi.",
-        zh: "1433年12月，皮尔森：守军杀出城来，把波兰国王送给扬·恰佩克的那头骆驼牵回了城。",
-      },
       {
         en: "Around Plzeň, winter 1433–34: plundered peasants rise against the besiegers, deserters leave by the hundred, and the Táborite captain Přibík of Klenová smuggles food into the city.",
         cz: "Okolí Plzně, zima 1433–34: vydrancovaní sedláci se bouří proti obléhajícím, vojáci dezertují po stovkách a táborský hejtman Přibík z Klenové pašuje do města potraviny.",
         zh: "1433至1434年冬，皮尔森周边：被抢光的农民起来反抗围城部队，逃兵成百成百地离开，塔博尔派指挥官克莱诺瓦的普日比克却在往城里偷运粮食。",
+      },
+      {
+        en: "Plzeň, December 1433: the city's defenders sally out and carry off the camel the King of Poland gave Jan Čapek.",
+        cz: "Plzeň, prosinec 1433: obránci města vyrazí z hradeb a odvedou velblouda, kterého polský král daroval Janu Čapkovi.",
+        zh: "1433年12月，皮尔森：守军杀出城来，把波兰国王送给扬·恰佩克的那头骆驼牵回了城。",
       },
     ],
     // 1433.95 since 2026-10-05, when the autumn half was split off into
@@ -23197,19 +23197,19 @@ export const historyEvents = [
     slug: "a-dynasty-drowned-in-a-stream-1526",
     era: "rule-of-the-lords",
     images: [
-      "/history/a-dynasty-drowned-in-a-stream-1526.webp",
       "/history/a-dynasty-drowned-in-a-stream-1526-2.webp",
+      "/history/a-dynasty-drowned-in-a-stream-1526.webp",
     ],
     imageCaptions: [
-      {
-        en: "Mohács, 29 August 1526: under a sky hidden by gunpowder smoke, the Czech town infantry under Jakub Kyšperský hold out behind their wagons and pavises as the janissaries advance, with the Ottoman cannon line burning behind them.",
-        cz: "Moháč, 29. srpna 1526: pod oblohou zakrytou dýmem střelného prachu se čeští městští pěšáci Jakuba Kyšperského drží za vozy a pavézami, zatímco se blíží janičáři a za nimi hoří řada tureckých děl.",
-        zh: "1526年8月29日，莫哈奇：硝烟遮住了天空，基什佩尔斯基带着捷克的城市步兵守在战车和大盾后面；对面，土耳其近卫军正压上来，身后是一排冒着火的大炮。",
-      },
       {
         en: "The evening of 29 August 1526: fleeing the battlefield, twenty-year-old King Louis is thrown from his horse on the muddy bank of the Csele stream, wearing the locket Queen Mary gave him; his companions are too far behind to help.",
         cz: "Večer 29. srpna 1526: dvacetiletý král Ludvík na útěku z bojiště padá z koně na blátivém břehu potoka Csele, na krku medailonek od královny Marie; jeho průvodci jsou příliš daleko, aby mu pomohli.",
         zh: "1526年8月29日傍晚：从战场上逃出来的二十岁的路德维克，在切莱溪泥泞的岸边从马上摔了下来，脖子上还挂着王后玛丽亚送的挂坠盒；随从们远在坡顶，来不及救他。",
+      },
+      {
+        en: "Mohács, 29 August 1526: under a sky hidden by gunpowder smoke, the Czech town infantry under Jakub Kyšperský hold out behind their wagons and pavises as the janissaries advance, with the Ottoman cannon line burning behind them.",
+        cz: "Moháč, 29. srpna 1526: pod oblohou zakrytou dýmem střelného prachu se čeští městští pěšáci Jakuba Kyšperského drží za vozy a pavézami, zatímco se blíží janičáři a za nimi hoří řada tureckých děl.",
+        zh: "1526年8月29日，莫哈奇：硝烟遮住了天空，基什佩尔斯基带着捷克的城市步兵守在战车和大盾后面；对面，土耳其近卫军正压上来，身后是一排冒着火的大炮。",
       },
     ],
     quotes: [
@@ -23967,17 +23967,17 @@ export const historyEvents = [
   {
     slug: "the-bloody-diet-1547",
     era: "habsburgs-move-in",
-    images: ["/history/the-bloody-diet-1547.webp", "/history/the-bloody-diet-1547-2.webp"],
+    images: ["/history/the-bloody-diet-1547-2.webp", "/history/the-bloody-diet-1547.webp"],
     imageCaptions: [
-      {
-        en: "Hradčany, 22 August 1547: the seventy-year-old Old Town mayor Jakub Fikar is led up onto the scaffold in front of the castle; the townspeople bow their heads, and a group of lords stands in the shadow of the castle gate. Around the square, houses burned in 1541 and a new palace under scaffolding.",
-        cz: "Hradčany, 22. srpna 1547: sedmdesátiletého staroměstského primátora Jakuba Fikara vedou na popraviště před hradem; měšťané sklánějí hlavy a v stínu hradní brány stojí hlouček pánů. Kolem náměstí domy vyhořelé roku 1541 a nový palác v lešení.",
-        zh: "1547年8月22日，城堡广场：七十岁的老城市长雅库布·菲卡尔被押上城堡前的断头台；市民们低着头，一群贵族站在城堡大门的阴影里。广场四周，是1541年烧毁的房子和一座搭着脚手架的新宫殿。",
-      },
       {
         en: "The diet of 23 August 1547: one by one the estates come up to sign, a crown on a cushion beside the document; King Ferdinand watches from his throne with his eighteen-year-old son, while a clerk scrapes the spring's diets out of the Land Tables beside a pile of seals cut from the league charters.",
         cz: "Sněm 23. srpna 1547: stavové jeden po druhém přicházejí podepsat, vedle listiny leží na polštáři koruna; král Ferdinand přihlíží z trůnu se svým osmnáctiletým synem a písař vedle hromádky pečetí odřezaných z úmluv vyškrabuje z desk zemských jarní sněmy.",
         zh: "1547年8月23日的议会：等级们一个接一个上前签字，文书旁边的垫子上放着一顶王冠；斐迪南国王和十八岁的儿子在王座上看着，一旁的书记官守着一堆从盟约上割下来的蜡封，正把春天那两次议会从土地册上刮掉。",
+      },
+      {
+        en: "Hradčany, 22 August 1547: the seventy-year-old Old Town mayor Jakub Fikar is led up onto the scaffold in front of the castle; the townspeople bow their heads, and a group of lords stands in the shadow of the castle gate. Around the square, houses burned in 1541 and a new palace under scaffolding.",
+        cz: "Hradčany, 22. srpna 1547: sedmdesátiletého staroměstského primátora Jakuba Fikara vedou na popraviště před hradem; měšťané sklánějí hlavy a v stínu hradní brány stojí hlouček pánů. Kolem náměstí domy vyhořelé roku 1541 a nový palác v lešení.",
+        zh: "1547年8月22日，城堡广场：七十岁的老城市长雅库布·菲卡尔被押上城堡前的断头台；市民们低着头，一群贵族站在城堡大门的阴影里。广场四周，是1541年烧毁的房子和一座搭着脚手架的新宫殿。",
       },
     ],
     quotes: [
@@ -34224,19 +34224,19 @@ export const historyEvents = [
     ],
     "relatedLandmarks": [],
     "images": [
-      "/history/fire-on-every-side-1741.webp",
-      "/history/fire-on-every-side-1741-2.webp"
+      "/history/fire-on-every-side-1741-2.webp",
+      "/history/fire-on-every-side-1741.webp"
     ],
     "imageCaptions": [
-      {
-        "en": "Mollwitz, 10 April 1741: Frederick II sits on his white horse on a snowy rise, watching his cavalry being scattered by the Austrians; further off his infantry fires in a long line, and Field Marshal Schwerin raises his sword before it on a brown horse. Soon afterwards the king was persuaded to leave the field.",
-        "cz": "Molvice, 10. dubna 1741: Fridrich II. sedí na bílém koni na zasněženém pahorku a dívá se, jak Rakušané rozprášili jeho jízdu; o kus dál pálí jeho pěchota v dlouhé řadě a polní maršál Schwerin před ní na hnědém koni zvedá kord. Krátce nato krále přemluvili, aby bojiště opustil.",
-        "zh": "1741年4月10日，莫尔维茨：腓特烈二世立马在雪坡上，望着普鲁士骑兵被奥地利人冲散；远处，他的步兵排成一线开火，什未林元帅骑着枣红马在阵前举剑。不久，国王就被劝离了战场。"
-      },
       {
         "en": "An allegory: in a French salon, the envoys of the powers help themselves to a great cake iced with the Habsburg double-headed eagle. Marshal Belle-Isle serves it out like a head waiter while old Cardinal Fleury tugs at his coat to stop him; the Spaniard stretches for the far end of the cake, the Saxon cuts himself a long thin strip, and Frederick II, boots up on a chair, is already eating his piece. On the wall, Maria Theresa's portrait glares down at them.",
         "cz": "Alegorie: ve francouzském salonu si vyslanci mocností berou z velkého dortu zdobeného habsburskou dvouhlavou orlicí. Maršál Belle-Isle ho rozděluje jako vrchní číšník, zatímco starý kardinál Fleury ho tahá za kabát, aby ho zastavil; Španěl se natahuje pro vzdálený konec dortu, Sas si ukrajuje dlouhý tenký pruh a Fridrich II. s nohama na židli už ten svůj kus jí. Ze zdi na ně zlostně shlíží portrét Marie Terezie.",
         "zh": "寓意画：一间法式客厅里，各国代表围着一个画着哈布斯堡双头鹰的大蛋糕各取一块。法国元帅贝勒-伊勒像领班一样分蛋糕，年迈的弗勒里枢机主教拽着他的衣角想拦，西班牙人伸长了手去够蛋糕最远的一头，萨克森人细细切下一长条，腓特烈二世早已翘着脚吃上了自己那块；墙上，玛丽亚·特蕾莎的肖像怒目而视。"
+      },
+      {
+        "en": "Mollwitz, 10 April 1741: Frederick II sits on his white horse on a snowy rise, watching his cavalry being scattered by the Austrians; further off his infantry fires in a long line, and Field Marshal Schwerin raises his sword before it on a brown horse. Soon afterwards the king was persuaded to leave the field.",
+        "cz": "Molvice, 10. dubna 1741: Fridrich II. sedí na bílém koni na zasněženém pahorku a dívá se, jak Rakušané rozprášili jeho jízdu; o kus dál pálí jeho pěchota v dlouhé řadě a polní maršál Schwerin před ní na hnědém koni zvedá kord. Krátce nato krále přemluvili, aby bojiště opustil.",
+        "zh": "1741年4月10日，莫尔维茨：腓特烈二世立马在雪坡上，望着普鲁士骑兵被奥地利人冲散；远处，他的步兵排成一线开火，什未林元帅骑着枣红马在阵前举剑。不久，国王就被劝离了战场。"
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Mollwitz"

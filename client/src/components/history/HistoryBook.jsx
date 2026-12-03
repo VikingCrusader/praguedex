@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { useT, useLang, useConvert } from '../../context/LanguageContext';
 import HistoryEventSection, {
   EventTitle, EventHook, EventSummary, EventImages, EventImageCaptions, EventReferences, EventLandmarks, EventAchievements,
@@ -32,7 +32,7 @@ const TURN_MS = 500;
 // and a fixed height (history.css), so a long caption can't shrink anything.
 // A resize measures again.
 const MIN_LANDMARK_ZOOM = 0.55;
-const MAX_LANDMARK_ZOOM = 1.45;
+const MAX_LANDMARK_ZOOM = 1.1; // 1.45 until 2026-12-03: a few cards came out oversized
 const CAPTION_LINE = 20; // px, as in history.css
 
 function LandmarkPager({ event, onOpenLandmark }) {
@@ -244,15 +244,16 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
     return () => clearTimeout(timer);
   }, [turn]);
 
-  // The images of the pages either side, so they are there when turned to.
+  // The images of this page and the pages either side, so they are there when switched or turned to.
   useEffect(() => {
-    for (const page of [pages[index + 1], pages[index - 1]]) {
+    for (const page of [pages[index], pages[index + 1], pages[index - 1]]) {
       page?.images?.forEach((src) => { new Image().src = src; });
     }
   }, [index, pages]);
 
   const [openBackground, setOpenBackground] = useState(null);
   const [zoomedImage, setZoomedImage] = useState(null); // index into the page's images
+  const [shownImage, setShownImage] = useState({ slug: null, i: 0 }); // the image on show, any other page shows its first
   useEffect(() => {
     setOpenBackground(hostOf.has(activeSlug) ? activeSlug : null);
     setZoomedImage(null);
@@ -300,7 +301,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
     : null;
   const windowCards = linked ? [...ownBackgrounds, linked] : ownBackgrounds;
   // Everything to read on from a page: its background cards, references and
-  // Wikipedia. Beside a lone image, otherwise beside the landmarks.
+  // Wikipedia. Beside the image, otherwise beside the landmarks.
   const hasMore = (page) => !!(backgrounds.get(page.slug) || page.referenceMaps?.links?.length || page.wikipediaUrl);
   const hasSidePanels = (page) => hasMore(page) || page.relatedAchievements?.length > 0;
   const morePanel = (page) => {
@@ -356,8 +357,8 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
 
   const renderPage = (ev, current) => {
     const hasImages = ev.images?.length > 0;
-    // A lone image leaves room beside it for the side panels.
-    const moreBeside = ev.images?.length === 1 && hasSidePanels(ev);
+    // The image (one shown at a time) leaves room beside it for the side panels.
+    const moreBeside = ev.images?.length > 0 && hasSidePanels(ev);
     const hasLandmarks = ev.relatedLandmarks?.length > 0;
     const pageEra = eras.findIndex(e => e.key === ev.era);
     const turnClass = turn ? ` history-book__page--${current ? 'in' : 'out'}-${turn.dir > 0 ? 'next' : 'prev'}` : '';
@@ -390,41 +391,50 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
               </div>
             </div>
             <div className="history-book__side">
-              {hasImages && (
-                // One column per image, each with its caption in its own panel below.
+              {hasImages && (() => {
+                // One image at a time, the first (the most telling) to start with,
+                // with ‹ 1 / 2 › to switch when there are more (2026-12-03, user's call:
+                // side by side they came out too small).
+                const shown = shownImage.slug === ev.slug ? Math.min(shownImage.i, ev.images.length - 1) : 0;
+                const src = ev.images[shown];
+                const caption = ev.imageCaptions?.[shown];
+                const one = { images: [src], imageCaptions: [caption] };
+                const many = ev.images.length > 1;
+                const show = (i, e) => { e.stopPropagation(); setShownImage({ slug: ev.slug, i }); };
+                return (
                 <div className={`history-book__gallery${moreBeside ? ' history-book__gallery--side' : ''}`}>
-                  {ev.images.map((src, i) => {
-                    const caption = ev.imageCaptions?.[i];
-                    const one = { images: [src], imageCaptions: [caption] };
-                    return (
-                      <Fragment key={src}>
                         <div
                           className="history-book__panel history-book__images"
-                          style={{ gridColumn: i + 1, gridRow: 1 }}
+                          style={{ gridColumn: 1, gridRow: 1 }}
                           role="button"
                           tabIndex={0}
-                          onClick={() => setZoomedImage(i)}
-                          onKeyDown={(e) => { if (e.key === 'Enter') setZoomedImage(i); }}
+                          onClick={() => setZoomedImage(shown)}
+                          onKeyDown={(e) => { if (e.key === 'Enter' && e.target === e.currentTarget) setZoomedImage(shown); }}
                         >
-                          <EventImages event={one} captions={false} />
+                          <EventImages key={src} event={one} captions={false} />
                           {/* Marks the picture as one to open bigger, touch screens included;
                               only on the very first page (2026-11-14, user's call). */}
                           {ev.slug === pages[0]?.slug && <svg className="history-book__zoom-mark" viewBox="0 0 24 24" aria-hidden="true">
                             <circle cx="10" cy="10" r="6.5" />
                             <path d="M15 15l5.5 5.5M10 7v6M7 10h6" />
                           </svg>}
+                          {many && (
+                            <div className="history-book__image-pager">
+                              <button type="button" aria-label={t('history.prevPage')} disabled={shown === 0} onClick={(e) => show(shown - 1, e)}>‹</button>
+                              <span>{shown + 1} / {ev.images.length}</span>
+                              <button type="button" aria-label={t('history.nextPage')} disabled={shown === ev.images.length - 1} onClick={(e) => show(shown + 1, e)}>›</button>
+                            </div>
+                          )}
                         </div>
                         {(caption?.[lang] || caption?.en) && (
-                          <div className="history-book__panel history-book__captions" style={{ gridColumn: i + 1, gridRow: 2 }}>
-                            <EventImageCaptions event={one} />
+                          <div className="history-book__panel history-book__captions" style={{ gridColumn: 1, gridRow: 2 }}>
+                            <EventImageCaptions key={src} event={one} />
                           </div>
                         )}
-                      </Fragment>
-                    );
-                  })}
                   {moreBeside && sidePanels(ev, { gridColumn: 2, gridRow: '1 / 3' })}
                 </div>
-              )}
+                );
+              })()}
               <div className="history-book__bottom">
                 {hasLandmarks ? (
                   <LandmarkPager event={ev} onOpenLandmark={onOpenLandmark} />
@@ -439,7 +449,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
           </div>
           {current && backgroundWindow}
           {current && zoomedImage !== null && !openBackground && ev.images?.[zoomedImage] && (
-            <ImageWindow event={ev} shown={zoomedImage} onShow={setZoomedImage} onClose={() => setZoomedImage(null)} />
+            <ImageWindow event={ev} shown={zoomedImage} onShow={(i) => { setZoomedImage(i); setShownImage({ slug: ev.slug, i }); }} onClose={() => setZoomedImage(null)} />
           )}
         </div>
       );

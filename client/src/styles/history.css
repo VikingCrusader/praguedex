@@ -760,6 +760,19 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   opacity: 0.6; transition: opacity 0.15s ease; pointer-events: none;
 }
 .history-book__images:hover .history-book__zoom-mark, .history-book__images:focus-visible .history-book__zoom-mark { opacity: 1; }
+.history-book__image-pager {
+  position: absolute; left: 50%; top: 18px; transform: translateX(-50%); /* top: the plaque sits at the bottom */
+  display: flex; align-items: center; gap: 8px; padding: 2px 6px;
+  color: var(--gold); font-size: 15px; white-space: nowrap; cursor: default;
+  background: color-mix(in srgb, var(--bg-card) 88%, transparent);
+  border: 1px solid color-mix(in srgb, var(--gold) 50%, transparent); border-radius: 999px;
+}
+.history-book__image-pager button {
+  min-width: 28px; height: 26px; padding: 0; font: inherit; font-size: 20px; line-height: 1;
+  color: var(--gold); background: transparent; border: 0; border-radius: 50%; cursor: pointer;
+}
+.history-book__image-pager button:hover:not(:disabled) { background: color-mix(in srgb, var(--gold) 18%, transparent); }
+.history-book__image-pager button:disabled { opacity: 0.35; cursor: default; }
 /* A caption cut short: a dotted underline on hover says there is more. */
 .history-book__captions .history-landmark-caption.is-cut { cursor: pointer; }
 .history-book__captions .history-landmark-caption.is-cut:not(.is-open):not(:hover) { text-decoration: underline dotted color-mix(in srgb, var(--gold) 70%, transparent); text-underline-offset: 4px; }

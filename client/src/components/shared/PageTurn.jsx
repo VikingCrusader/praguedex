@@ -67,8 +67,9 @@ function useTurnAway(pageRef) {
 // only gives a little. Only transform and opacity move.
 //
 // Left alone, so their own gestures keep working: the map, anything that
-// scrolls sideways (History's axis, the hunt comic, card rows), form fields,
-// windows and sheets, and the page while pinch-zoomed. A mostly vertical
+// scrolls sideways (the hunt comic, card rows), anything marked
+// data-no-swipe (History's axis, which is dragged, not scrolled), form
+// fields, windows and sheets, and the page while pinch-zoomed. A mostly vertical
 // drag is a scroll and is never taken over.
 const SWIPE_LOCK = 10;          // px before the drag picks a direction
 const SWIPE_TURN = 0.3;         // of the screen width, to turn on release

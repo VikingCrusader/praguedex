@@ -167,7 +167,9 @@ export default function HistoryAxis({ pages, eras, index, onJump }) {
   };
 
   return (
-    <div className="history-axis">
+    // data-no-swipe: the bands are dragged with pointer events, not scrolled
+    // (overflow: clip), so the app-wide swipe-to-turn can't tell on its own.
+    <div className="history-axis" data-no-swipe>
       <div className="history-axis__eras" ref={eraBand.wrapRef} {...eraBand.handlers}>
         <div className="history-axis__eras-track" ref={eraTrackRef} style={{ gap: ERA_GAP }}>
         {segments.map(({ era, start, count }) => {

@@ -258,6 +258,76 @@ export const LABEL_BLURB = {
     cz: 'Postaveno, aby se nikdo nedostal dovnitř. Dnes se tam vybírá vstupné.',
     zh: '当年修来不让人进，如今收门票请人进。',
   },
+  chateau: {
+    en: 'Castles for people who had stopped expecting a siege.',
+    cz: 'Hrady pro ty, kdo už žádné obléhání nečekali.',
+    zh: '给不再担心被围城的贵族住的城堡。',
+  },
+  house: {
+    en: 'Before street numbers, a golden pear over the door was the address.',
+    cz: 'Než přišla čísla popisná, adresou byla zlatá hruška nad dveřmi.',
+    zh: '没有门牌号的年代，门楣上的金梨就是地址。',
+  },
+  commercial: {
+    en: 'Banks, shops and offices: the city at work, occasionally in marble.',
+    cz: 'Banky, obchody a kanceláře: město při práci, občas v mramoru.',
+    zh: '银行、商店和写字楼：上班中的城市，偶尔穿着大理石。',
+  },
+  cemetery: {
+    en: 'Where the city keeps its names.',
+    cz: 'Tady si město uchovává svá jména.',
+    zh: '这座城市安放名字的地方。',
+  },
+  viewpoint: {
+    en: 'Places to stop, catch your breath and count the spires.',
+    cz: 'Místa, kde se zastavíte, vydechnete a spočítáte věže.',
+    zh: '停下来，喘口气，数一数尖塔。',
+  },
+  underground: {
+    en: 'Tunnels, bunkers and cellars: the Prague you walk on without seeing.',
+    cz: 'Tunely, kryty a sklepy: Praha, po které chodíte, aniž byste ji viděli.',
+    zh: '隧道、地堡和地窖：你每天踩在脚下却从没见过的布拉格。',
+  },
+  theatre: {
+    en: 'Velvet seats, gilded boxes and a city that still dresses up for the opera.',
+    cz: 'Sametová křesla, zlacené lóže a město, které se do opery pořád svátečně obléká.',
+    zh: '丝绒座椅、镀金包厢，还有一座去看歌剧依然要盛装的城市。',
+  },
+  sports: {
+    en: 'Where Prague shouts, mostly at referees.',
+    cz: 'Tady Praha křičí, většinou na rozhodčí.',
+    zh: '布拉格放声大喊的地方，大多是冲着裁判。',
+  },
+  brewery: {
+    en: 'The national industry, practised with great seriousness since the Middle Ages.',
+    cz: 'Národní obor, provozovaný s velkou vážností už od středověku.',
+    zh: '国民产业，从中世纪起就被认真对待。',
+  },
+  hospital: {
+    en: 'Old walls that have seen more of the city at its worst, and its best, than any square.',
+    cz: 'Staré zdi, které viděly město v jeho nejhorších i nejlepších chvílích víc než kterékoli náměstí.',
+    zh: '这些老墙见过的人间悲喜，比哪个广场都多。',
+  },
+  mill: {
+    en: 'Every stream in Prague once had a job, and this was it.',
+    cz: 'Každý pražský potok kdysi chodil do práce. Tohle byla ta práce.',
+    zh: '布拉格的每条小溪当年都有份工作，就是这个。',
+  },
+  fountain: {
+    en: 'Water, stone and somebody mythological getting splashed.',
+    cz: 'Voda, kámen a nějaká mytologická postava, která je celá mokrá.',
+    zh: '水、石头，再加一位被溅了一身的神话人物。',
+  },
+  vineyard: {
+    en: 'Charles IV planted vines here, and Prague never quite gave them up.',
+    cz: 'Karel IV. tu sázel vinnou révu a Praha se jí nikdy úplně nevzdala.',
+    zh: '查理四世在这里种下葡萄，布拉格就再也没舍得拔掉。',
+  },
+  housing: {
+    en: 'Panel blocks by the thousand, and a third of the city calls them home.',
+    cz: 'Paneláky po tisících a třetina města jim říká domov.',
+    zh: '成千上万的板楼，三分之一的布拉格人管这里叫家。',
+  },
 };
 
 export const PACK_BLURB = {

@@ -205,6 +205,29 @@ export const LABEL_DEFINITIONS = {
     cz: "Hrad & Pevnost",
     zh: "城堡与要塞",
   },
+  // 2026-12-05: zámky split out of "castle and fortress" (hrad = castle,
+  // zámek = chateau); a castle later rebuilt as a chateau gets both only if
+  // both still stand (Český Krumlov, Jindřichův Hradec, Frýdlant).
+  chateau: { emoji: "⚜️", en: "Chateau", cz: "Zámek", zh: "宫邸" },
+  // Burgher and apartment houses (mostly the named "U …" houses), not villas or palaces
+  house: { emoji: "🏠", en: "Historic House", cz: "Měšťanský dům", zh: "老宅" },
+  // Offices, banks, insurance palaces, department stores, malls, arcades, hotels
+  commercial: { emoji: "🏬", en: "Commercial", cz: "Obchod a kanceláře", zh: "商业建筑" },
+  cemetery: { emoji: "🪦", en: "Cemetery", cz: "Hřbitov", zh: "墓地" },
+  viewpoint: { emoji: "🔭", en: "Viewpoint", cz: "Vyhlídka", zh: "观景点" },
+  // Bunkers, tunnels, adits, cellars, caves and metro stations below ground
+  underground: { emoji: "🕳️", en: "Underground", cz: "Podzemí", zh: "地下" },
+  // Round two, same day: cultural keeps theatres (Art Lover counts it); hospital
+  // replaces municipal; sports replaces the leisure label ("cafe") on grounds and halls
+  theatre: { emoji: "🎻", en: "Theatre & Concert Hall", cz: "Divadlo a koncertní síň", zh: "剧院与音乐厅" },
+  sports: { emoji: "⚽", en: "Sports", cz: "Sport", zh: "体育" },
+  brewery: { emoji: "🍺", en: "Brewery", cz: "Pivovar", zh: "啤酒厂" },
+  hospital: { emoji: "🏥", en: "Hospital", cz: "Nemocnice", zh: "医院" },
+  mill: { emoji: "⚙️", en: "Mill", cz: "Mlýn", zh: "磨坊" },
+  fountain: { emoji: "⛲", en: "Fountain", cz: "Kašna a fontána", zh: "喷泉" },
+  vineyard: { emoji: "🍇", en: "Vineyard", cz: "Vinice", zh: "葡萄园" },
+  // Panel housing estates (sídliště), not villa colonies like Baba
+  housing: { emoji: "🏢", en: "Housing Estate", cz: "Sídliště", zh: "住宅区" },
 };
 
 export const LABEL_COLORS = {
@@ -259,6 +282,20 @@ export const LABEL_COLORS = {
   island: "#2a6a5a",
   outside: "#4a4a5a",
   "castle and fortress": "#5a2a1a",
+  chateau: "#6a3a5a",
+  house: "#6a4a3a",
+  commercial: "#2a4a6a",
+  cemetery: "#3a3a3a",
+  viewpoint: "#2a5a6a",
+  underground: "#2a2a2a",
+  theatre: "#6a1a3a",
+  sports: "#1a5a3a",
+  brewery: "#7a5a10",
+  hospital: "#7a2a2a",
+  mill: "#5a4a2a",
+  fountain: "#1a4a6a",
+  vineyard: "#5a1a4a",
+  housing: "#4a4a5a",
 };
 
 // How the label filter groups its pills. Every LABEL_DEFINITIONS key should
@@ -275,16 +312,18 @@ export const LABEL_GROUPS = [
   },
   {
     key: "building", en: "Buildings", cz: "Stavby", zh: "建筑",
-    labels: ["church", "monastery", "castle and fortress", "palace", "villa", "homestead", "tower", "gate",
-      "bridge", "ruin", "museum", "academy", "municipal", "embassy", "factory"],
+    labels: ["church", "monastery", "castle and fortress", "chateau", "palace", "villa", "house", "homestead", "tower", "gate",
+      "bridge", "mill", "ruin", "museum", "theatre", "academy", "hospital", "municipal", "commercial", "embassy",
+      "factory", "brewery", "sports"],
   },
   {
     key: "place", en: "Places", cz: "Místa", zh: "地点",
-    labels: ["city", "village-and-town", "street", "square", "transport", "monument", "sculpture", "landmark"],
+    labels: ["city", "village-and-town", "street", "housing", "square", "fountain", "transport", "viewpoint", "underground", "monument", "sculpture",
+      "cemetery", "landmark"],
   },
   {
     key: "other", en: "Other", cz: "Ostatní", zh: "其他",
-    labels: ["park", "nature", "waterbody", "island", "geology", "cafe", "restaurants-and-cafes",
+    labels: ["park", "vineyard", "nature", "waterbody", "island", "geology", "cafe", "restaurants-and-cafes",
       "cultural", "jewish", "hidden-gem", "outside"],
   },
 ];

@@ -24,7 +24,6 @@ import {
   RARITY_LABEL, RARITY_ICON,
   lockClosedIcon,
   lockOpenIcon,
-  expeditionGem,
 } from "../../utils/rarity";
 import { playUnlockSound } from "../../utils/sound";
 
@@ -194,9 +193,7 @@ export default function LocationDetail({
       onClick={(e) => e.target === e.currentTarget && close()}
     >
       <div
-        className={`px-modal px-modal--detail${loc ? " detail-paper" : ""}`}
-        data-rarity={loc ? loc.rarity ?? "common" : undefined}
-        data-gem={loc?.rarity === "expedition" ? expeditionGem(loc.xpReward) : undefined}
+        className="px-modal px-modal--detail"
         ref={modalRef}
         style={
           loc

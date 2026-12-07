@@ -100,7 +100,7 @@ export default function ProfileGallery({ kind, achievements, paused, onClose, on
             cards.length > 0 && <FullCardGrid cards={cards} onOpen={onOpenCard} scrollRef={scrollRef} loadOnClick={isCollection} />
           ) : (
             <div className="profile-gallery__grid profile-gallery__grid--cards">
-              {cards.map(loc => <CardThumb key={loc.slug} location={loc} onOpen={onOpenCard} details={kind === 'treasure'} />)}
+              {cards.map(loc => <CardThumb key={loc.slug} location={loc} onOpen={onOpenCard} details={kind === 'treasure' ? true : kind === 'expedition' ? 'xp' : false} />)}
             </div>
           )}
         </div>

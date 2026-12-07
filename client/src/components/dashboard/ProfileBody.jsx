@@ -262,6 +262,7 @@ export default function ProfileBody({ progress, achievements, username, own = tr
               title={t('dashboard.expeditions')}
               data={firstFour(progress.recentFinds.expedition)}
               onSeeAll={own ? () => setGallery('expedition') : null}
+              details="xp"
               emptyText={t('dashboard.expeditionsEmpty')} emptyLinkText={t('dashboard.expeditionsLink')} emptyTo={own ? '/explore' : null} emptyState={{ showAll: true, rarity: 'expedition' }}
               onOpen={setOpenSlug}
             />

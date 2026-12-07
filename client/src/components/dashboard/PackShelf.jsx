@@ -17,6 +17,10 @@ const CARD_PAD_X = 40;
 const CARD_PAD_Y = 20;
 const HEAD_W = 140;
 const HEAD_H = 30;
+// Beside the map: how much smaller the packs may get to fill the column with
+// one more row, and the room kept free under it for the shadows.
+const SIDE_MIN = 0.8;
+const SIDE_SLACK = 6;
 
 // What the profile shows off: only packs already opened, finished ones first.
 export const openedPacks = packs => packs
@@ -76,12 +80,26 @@ export default function PackShelf({ layout, max = null, refresh, onOpen, onSeeAl
   const side = layout === 'side';
   const twoAcross = box ? (box.w - GAP) / (2 * PACK_W) : 1;
   // In the small slot the height alone would leave room for just one.
-  const zoom = !fits || !box ? 1 : side ? twoAcross : Math.min((box.h - CAPTION_H) / PACK_H, twoAcross);
+  let zoom = !fits || !box ? 1 : side ? twoAcross : Math.min((box.h - CAPTION_H) / PACK_H, twoAcross);
   let whole = max ?? packs.length;
-  if (fits && box) {
-    whole = side
-      ? 2 * Math.max(1, Math.floor((box.h + GAP) / (PACK_H * zoom + CAPTION_H + GAP)))
-      : Math.max(1, Math.floor((box.w + GAP) / (PACK_W * zoom + GAP)));
+  // Beside the map, rows left over at the bottom (2026-12-07, user's call: the
+  // column should be full): one more row with the packs a little smaller, if
+  // that keeps them at least SIDE_MIN of the two-across size; otherwise the
+  // rows spread over the height.
+  let spread = false;
+  if (fits && box && side) {
+    const rowsAt = z => Math.max(1, Math.floor((box.h + GAP) / (PACK_H * z + CAPTION_H + GAP)));
+    const zoomFor = rows => ((box.h - SIDE_SLACK + GAP) / rows - GAP - CAPTION_H) / PACK_H;
+    let rows = rowsAt(zoom);
+    const needed = Math.ceil(packs.length / 2);
+    if (rows < needed) {
+      const smaller = Math.min(zoomFor(rows + 1), twoAcross);
+      if (smaller >= SIDE_MIN * twoAcross) { zoom = smaller; rows += 1; }
+      spread = rows < needed;
+    }
+    whole = 2 * rows;
+  } else if (fits && box) {
+    whole = Math.max(1, Math.floor((box.w + GAP) / (PACK_W * zoom + GAP)));
   }
 
   useFitText(rowRef, '.card-strip__name, .card-strip__meta', [packs.length, lang, zoom], 8);
@@ -99,7 +117,7 @@ export default function PackShelf({ layout, max = null, refresh, onOpen, onSeeAl
       {packs.length === 0 ? (
         <p className="card-strip__empty pack-shelf__empty">{convert(t('pack.shelfEmpty'))}</p>
       ) : (
-        <div ref={rowRef} className="pack-shelf__row" style={{ gap: GAP }}>
+        <div ref={rowRef} className={`pack-shelf__row${spread ? ' pack-shelf__row--spread' : ''}`} style={{ gap: GAP }}>
           {packs.slice(0, whole).map(pack => (
             <div key={pack.slug} className="pack-shelf__item" style={fits ? { width: PACK_W * zoom } : undefined}>
               <div className="pack-shelf__art" style={fits ? { zoom, width: PACK_W, height: PACK_H } : undefined}>

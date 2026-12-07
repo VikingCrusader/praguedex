@@ -19,13 +19,16 @@ export function CardThumb({ location, onOpen, details }) {
   if (local && step === 0) src = toThumbPath(local);
   else if (local && step === 1) src = local;
   else if (location.coverImage && step <= 2) src = toCloudThumbUrl(location.coverImage);
+  // details === 'xp' (expedition cards, all one rarity): only the XP line.
+  const rarityLine = details && details !== 'xp';
+  const xp = location._xpEarned ?? (details === 'xp' ? location.xpReward : null);
   const next = () => setStep(s => (s < 1 && local ? s + 1 : location.coverImage && s < 2 ? 2 : 3));
   return (
     <button type="button" className="card-strip__item" data-rarity={location.rarity} onClick={() => onOpen(location.slug)}>
       {details && (
         <span className="card-strip__meta">
-          <span style={{ color: RARITY_VAR[rarity] }}>{convert(RARITY_LABEL[lang]?.[rarity] ?? RARITY_LABEL.en[rarity])}</span>
-          {location._xpEarned != null && <span className="card-strip__xp">+{location._xpEarned} XP</span>}
+          {rarityLine && <span style={{ color: RARITY_VAR[rarity] }}>{convert(RARITY_LABEL[lang]?.[rarity] ?? RARITY_LABEL.en[rarity])}</span>}
+          {xp != null ? <span className="card-strip__xp">+{xp} XP</span> : !rarityLine && ' '}
         </span>
       )}
       <span className="card-strip__cover">
@@ -33,7 +36,7 @@ export function CardThumb({ location, onOpen, details }) {
           ? <img src={src} alt={name} loading="lazy" decoding="async" width={480} height={480} onError={next} />
           : <span className="card-strip__emoji">{getArt(location.pixelArtKey, location.labels || [])}</span>}
       </span>
-      <span className="card-strip__name" style={details ? { color: RARITY_VAR[rarity] } : undefined}>{name}</span>
+      <span className="card-strip__name" style={rarityLine ? { color: RARITY_VAR[rarity] } : undefined}>{name}</span>
     </button>
   );
 }
@@ -48,6 +51,8 @@ export function CardThumb({ location, onOpen, details }) {
 // above the cover (2026-11-03, user's call: under the name it read as part
 // of it) with the rarity and the XP that find paid ("+200 XP", hunt
 // multiplier included; left out on old check-ins that didn't store it).
+// details="xp" (the expedition strip, 2026-12-07, user's call): the XP line
+// only, so its covers sit level with the treasure strip's beside it.
 export default function RecentCardStrip({ title, data, onSeeAll, emptyText, emptyLinkText, emptyTo, emptyState, onOpen, details = false }) {
   const t = useT();
   const convert = useConvert();

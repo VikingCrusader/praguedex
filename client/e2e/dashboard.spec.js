@@ -289,7 +289,7 @@ test.describe('Dashboard', () => {
 
   test('"All →" on the expedition strip opens a window with every expedition card, on a phone too', async ({ page }) => {
     const cards = Array.from({ length: 8 }, (_, i) => ({
-      slug: `out-${i}`, name: `Out ${i}`, localizedNames: { cz: `Out ${i}`, zh: `Out ${i}` }, labels: ['castle', 'outside'], rarity: 'expedition', coverImage: '', pixelArtKey: '',
+      slug: `out-${i}`, name: `Out ${i}`, localizedNames: { cz: `Out ${i}`, zh: `Out ${i}` }, labels: ['castle', 'outside'], rarity: 'expedition', xpReward: 60, coverImage: '', pixelArtKey: '',
     }));
     await page.route('**/api/user/expeditions', route => route.fulfill({ json: cards }));
     await page.setViewportSize({ width: 390, height: 844 });
@@ -297,7 +297,8 @@ test.describe('Dashboard', () => {
     await expect(page).toHaveURL(/\/dashboard/);
     const gallery = page.locator('.profile-gallery');
     await expect(gallery.locator('.card-strip__item:visible')).toHaveCount(8);
-    await expect(gallery.locator('.card-strip__meta')).toHaveCount(0);
+    // Expedition cards show only the XP above the cover, no rarity (2026-12-07).
+    await expect(gallery.locator('.card-strip__meta').first()).toHaveText('+60 XP');
 
     await page.route('**/api/locations/out-0', route => route.fulfill({ json: { ...cards[0], description: { en: 'A castle.' }, coordinates: { lat: 49.9, lng: 14.2 } } }));
     await gallery.locator('.card-strip__item').first().click();
@@ -518,7 +519,11 @@ test.describe('Dashboard', () => {
     await expect(page.locator('.card-strip').filter({ hasText: 'Expeditions' }).locator('.card-strip__name').first())
       .not.toHaveAttribute('style', /rarity/);
     await expect(page.locator('.card-strip').filter({ hasText: 'Treasure Hunt Finds' }).locator('.card-strip__meta')).toHaveText(/Rare\s*\+200 XP/);
-    await expect(page.locator('.card-strip').filter({ hasText: 'Expeditions' }).locator('.card-strip__meta')).toHaveCount(0);
+    // The expedition strip has the same line above its covers, empty here
+    // (the mock cards carry no XP), so the two rows of covers stand level.
+    await expect(page.locator('.card-strip').filter({ hasText: 'Expeditions' }).locator('.card-strip__meta')).toHaveCount(4);
+    const covers = page.locator('.profile-strips .card-strip__cover');
+    expect((await covers.first().boundingBox()).y).toBeCloseTo((await covers.last().boundingBox()).y, 0);
     await page.locator('.card-strip').filter({ hasText: 'Treasure Hunt Finds' }).getByRole('button', { name: 'All →' }).click();
     await expect(page).toHaveURL(/\/dashboard/);
     const gallery = page.locator('.profile-gallery');

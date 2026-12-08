@@ -2901,6 +2901,9 @@ html[data-lang="zh"] .detail-title-name {
 .privacy-consent p, .privacy-section p { font-size: 16px; line-height: 1.6; margin-bottom: 10px; }
 .privacy-consent .location-consent__actions .px-btn { flex: 0 1 auto; }
 .privacy-consent__hint { color: var(--text-muted); font-size: 14px !important; }
+/* The notice as a window over the profile (PrivacyWindow, from 601 px). */
+.px-modal.privacy-window { max-width: 820px; padding: 26px 30px 12px; }
+.privacy-window > .px-title { margin-right: 44px; }
 .guide-h2 {
   font-family: var(--ui-font-text);
   font-size: 18px;

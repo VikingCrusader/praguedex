@@ -86,7 +86,11 @@ const POLICY = {
   ],
 };
 
-export default function PrivacyPage() {
+// The notice itself, shared by the page (phones, links from the sign-in pages
+// and the consent dialog) and the window the profile's Privacy button opens
+// on wider screens (PrivacyWindow, 2026-12-08, user's call). `titleId` names
+// the title for the window's aria-labelledby.
+export function PrivacyContent({ titleId }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -101,41 +105,49 @@ export default function PrivacyPage() {
     : t('privacy.statusOff', { date: decidedOn });
 
   return (
+    <>
+      <h1 id={titleId} className="px-title" style={{ fontSize: 26, marginBottom: 6 }}>{t('privacy.title')}</h1>
+      <p className="guide-intro">{t('privacy.updated', { date: UPDATED })}</p>
+
+      <section className="privacy-consent" aria-labelledby="privacy-consent-title">
+        <h2 id="privacy-consent-title" className="guide-h2">📍 {t('privacy.consentTitle')}</h2>
+        <p>{status}</p>
+        {consent && <p className="privacy-consent__hint">{t('privacy.browserHint')}</p>}
+        <div className="location-consent__actions">
+          {consent?.granted ? (
+            <button type="button" className="px-btn px-btn--outline" onClick={() => setLocationConsent(false)}>
+              {t('privacy.withdraw')}
+            </button>
+          ) : (
+            <>
+              <button type="button" className="px-btn px-btn--outline" onClick={() => setLocationConsent(true)}>
+                {t('consent.allow')}
+              </button>
+              {!consent && (
+                <button type="button" className="px-btn px-btn--outline" onClick={() => setLocationConsent(false)}>
+                  {t('consent.deny')}
+                </button>
+              )}
+            </>
+          )}
+        </div>
+      </section>
+
+      {sections.map(s => (
+        <section key={s.h} className="guide-section privacy-section">
+          <h2 className="guide-h2">{convert(s.h)}</h2>
+          {s.ps.map((p, i) => <p key={i}>{convert(p)}</p>)}
+        </section>
+      ))}
+    </>
+  );
+}
+
+export default function PrivacyPage() {
+  return (
     <div className="guide-page privacy-page">
       <div className="guide-wrap">
-        <h1 className="px-title" style={{ fontSize: 26, marginBottom: 6 }}>{t('privacy.title')}</h1>
-        <p className="guide-intro">{t('privacy.updated', { date: UPDATED })}</p>
-
-        <section className="privacy-consent" aria-labelledby="privacy-consent-title">
-          <h2 id="privacy-consent-title" className="guide-h2">📍 {t('privacy.consentTitle')}</h2>
-          <p>{status}</p>
-          {consent && <p className="privacy-consent__hint">{t('privacy.browserHint')}</p>}
-          <div className="location-consent__actions">
-            {consent?.granted ? (
-              <button type="button" className="px-btn px-btn--outline" onClick={() => setLocationConsent(false)}>
-                {t('privacy.withdraw')}
-              </button>
-            ) : (
-              <>
-                <button type="button" className="px-btn px-btn--outline" onClick={() => setLocationConsent(true)}>
-                  {t('consent.allow')}
-                </button>
-                {!consent && (
-                  <button type="button" className="px-btn px-btn--outline" onClick={() => setLocationConsent(false)}>
-                    {t('consent.deny')}
-                  </button>
-                )}
-              </>
-            )}
-          </div>
-        </section>
-
-        {sections.map(s => (
-          <section key={s.h} className="guide-section privacy-section">
-            <h2 className="guide-h2">{convert(s.h)}</h2>
-            {s.ps.map((p, i) => <p key={i}>{convert(p)}</p>)}
-          </section>
-        ))}
+        <PrivacyContent />
       </div>
     </div>
   );

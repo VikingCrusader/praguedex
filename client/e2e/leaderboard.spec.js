@@ -58,12 +58,30 @@ test.describe('Leaderboard', () => {
     } }));
     await page.route('**/api/user/achievements', route => route.fulfill({ json: { achievements: [], levels: [] } }));
     await page.goto('/dashboard');
-    await expect(page.getByRole('link', { name: 'Privacy' })).toBeVisible();
+    await expect(page.getByRole('button', { name: 'Privacy' })).toBeVisible();
     await expect(page.getByRole('link', { name: 'Ranking' })).toHaveCount(0);
     await page.goto('/leaderboard');
     await expect(page).toHaveURL(/\/login$/);
     await page.goto('/explorer/ada');
     await expect(page).toHaveURL(/\/login$/);
+  });
+
+  test('on the desktop the profile Privacy button opens the notice as a window, not a page', async ({ page }) => {
+    await page.addInitScript(() => sessionStorage.setItem('guest', 'true'));
+    await page.route('**/api/locations', route => route.fulfill({ json: [] }));
+    await page.route('**/api/user/progress', route => route.fulfill({ json: {
+      totalCheckins: 0, presetCheckins: 0, totalPreset: 10, unlockPercent: 0, labelCount: {}, rarityCount: {},
+      levelInfo: { level: 1, title: 'Newcomer', progress: 0, nextLevelXP: 100 }, totalXP: 0,
+    } }));
+    await page.route('**/api/user/achievements', route => route.fulfill({ json: { achievements: [], levels: [] } }));
+    await page.goto('/dashboard');
+    await page.getByRole('button', { name: 'Privacy' }).click();
+    const win = page.getByRole('dialog', { name: 'Privacy' });
+    await expect(win).toBeVisible();
+    await expect(win.getByRole('heading', { name: 'Your location' })).toBeVisible();
+    await expect(page).toHaveURL(/\/dashboard$/);
+    await page.keyboard.press('Escape');
+    await expect(win).toHaveCount(0);
   });
 
   test('clicking a name opens that explorer\'s profile, laid out like your own, without their whole collection', async ({ page }) => {

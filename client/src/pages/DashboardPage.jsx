@@ -8,6 +8,8 @@ import ProfileBody from '../components/dashboard/ProfileBody';
 import { useWakeLock } from '../hooks/useWakeLock';
 import SettingsWindow from '../components/dashboard/SettingsWindow';
 import { PWA_LAYOUT } from '../utils/appMode';
+import PrivacyWindow from '../components/dashboard/PrivacyWindow';
+import { useMedia } from '../hooks/useMedia';
 
 export default function DashboardPage() {
   const { user, guest, logout } = useAuth();
@@ -16,6 +18,9 @@ export default function DashboardPage() {
   const convert          = useConvert();
   const wakeLock         = useWakeLock();
   const [settingsOpen, setSettingsOpen] = useState(false);
+  // From 601 px Privacy opens as a window over the profile; phones keep the page.
+  const privacyAsWindow = useMedia('(min-width: 601px)');
+  const [privacyOpen, setPrivacyOpen] = useState(false);
   const cacheKey = pageKey('dashboard', user?._id);
   const kept = pageCache.get(cacheKey);
   const [progress, setProgress] = useState(kept?.progress ?? null);
@@ -51,7 +56,11 @@ export default function DashboardPage() {
         {!PWA_LAYOUT && (
         <div className="dashboard-actions" style={{ display: 'flex', gap: 8, flex: '0 1 auto', minWidth: 0, flexWrap: 'wrap', justifyContent: 'flex-end' }}>
           {user && <Link to="/leaderboard" className="px-btn px-btn--dark px-btn--sm">{t('nav.leaderboard')}</Link>}
-          <Link to="/privacy" className="px-btn px-btn--dark px-btn--sm">{t('privacy.title')}</Link>
+          {privacyAsWindow ? (
+            <button type="button" className="px-btn px-btn--dark px-btn--sm" onClick={() => setPrivacyOpen(true)}>{t('privacy.title')}</button>
+          ) : (
+            <Link to="/privacy" className="px-btn px-btn--dark px-btn--sm">{t('privacy.title')}</Link>
+          )}
           <button type="button" className="px-btn px-btn--dark px-btn--sm dashboard-settings" onClick={() => setSettingsOpen(true)}>{convert(t('settings.title'))}</button>
           {user && (
             <button className="px-btn px-btn--dark px-btn--sm dashboard-logout" onClick={() => { logout(); navigate('/login'); }}>
@@ -69,6 +78,7 @@ export default function DashboardPage() {
         isGuest={guest && !user}
       />
 
+      {privacyOpen && <PrivacyWindow onClose={() => setPrivacyOpen(false)} />}
       {settingsOpen && <SettingsWindow wakeLock={wakeLock} onClose={() => setSettingsOpen(false)} />}
     </div>
   );

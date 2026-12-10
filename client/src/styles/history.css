@@ -816,9 +816,8 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 }
 .history-book__image-pager button:hover:not(:disabled) { background: color-mix(in srgb, var(--gold) 18%, transparent); }
 .history-book__image-pager button:disabled { opacity: 0.35; cursor: default; }
-/* A caption cut short: a dotted underline on hover says there is more. */
+/* A caption cut short opens on click (no underline: the user found it noisy). */
 .history-book__captions .history-landmark-caption.is-cut { cursor: pointer; }
-.history-book__captions .history-landmark-caption.is-cut:not(.is-open):not(:hover) { text-decoration: underline dotted color-mix(in srgb, var(--gold) 70%, transparent); text-underline-offset: 4px; }
 .history-book__zoom { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 8px 16px 14px; }
 .history-book__zoom img { flex: 0 1 auto; min-height: 0; width: 100%; height: auto; object-fit: contain; }
 .history-book__zoom-caption { flex: none; max-height: 34%; overflow-y: auto; padding: 0 12px; }

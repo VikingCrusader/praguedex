@@ -475,11 +475,9 @@ export default function ExplorePage() {
                 <span className="explore-level__head">
                   <span className="explore-level__lv">Lv {levelInfo.level}</span>
                   <span className="explore-level__title">{convert(levelTitleText)}</span>
-                </span>
-                <span className="explore-level__foot">
-                  <span className="explore-level__track"><span className="explore-level__fill" style={{ width: `${levelInfo.progress}%` }} /></span>
                   <span className="explore-level__left">{levelLeftText}</span>
                 </span>
+                <span className="explore-level__track"><span className="explore-level__fill" style={{ width: `${levelInfo.progress}%` }} /></span>
               </button>,
               topbarSlot,
             )}

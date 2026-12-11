@@ -2,6 +2,7 @@ import { pageCache, pageKey } from '../utils/pageCache';
 import { PWA_LAYOUT } from '../utils/appMode';
 import { useState, useEffect, useLayoutEffect, useCallback, useMemo, useRef, lazy, Suspense } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
+import { createPortal } from 'react-dom';
 import { locationAPI, userAPI } from '../services/api';
 import { takeEarlyLocations } from '../utils/earlyFetch';
 import { useT, useLang, useConvert } from '../context/LanguageContext';
@@ -55,6 +56,11 @@ export default function ExplorePage() {
   const wide = useMedia(EXPLORE_SIDE_QUERY);
   // Phones have no room beside the count: their level bar sits under the title.
   const notPhone = useMedia('(min-width: 601px)');
+  // The installed app's top row offers a slot for the level (AppTopBar).
+  const [topbarSlot, setTopbarSlot] = useState(null);
+  useEffect(() => {
+    if (PWA_LAYOUT) setTopbarSlot(document.getElementById('app-topbar-slot'));
+  }, []);
   // Below 2K the column scrolls and the map can be folded away.
   const belowTwoK = useMedia('(max-width: 2399px)');
   const [filterSlot, setFilterSlot] = useState(null);
@@ -422,6 +428,10 @@ export default function ExplorePage() {
     percent: Math.round(((xp - floor) / (levels[nextIndex].xpRequired - floor)) * 100),
   };
   const levelInfo = user?.levelInfo;
+  const levelTitleText = levelInfo && ((lang === 'zh' ? levelInfo.title_zh : lang === 'cz' ? levelInfo.title_cz : null) ?? levelInfo.title);
+  const levelLeftText = levelInfo?.nextLevelXP
+    ? convert(t('explore.levelLeft', { n: (levelInfo.nextLevelXP - (user.totalXP ?? 0)).toLocaleString(lang === 'cz' ? 'cs-CZ' : 'en-US') }))
+    : 'MAX';
 
   let nextUp = null;
   if (nextUpShown && user) {
@@ -451,12 +461,27 @@ export default function ExplorePage() {
             {!wide && isGuest && (
               <Link to="/guide" className="px-btn px-btn--gold explore-guide-btn explore-guide-btn--bar" data-guide-anchor="">{convert(t('explore.guideLink'))}</Link>
             )}
-            {!notPhone && levelInfo && (
+            {!notPhone && levelInfo && !topbarSlot && (
               <button type="button" className="explore-level" aria-label={t('explore.nextUp')} onClick={() => setDrawer('next')}>
                 <span className="explore-level__lv">Lv {levelInfo.level}</span>
                 <span className="explore-level__track"><span className="explore-level__fill" style={{ width: `${levelInfo.progress}%` }} /></span>
-                <span className="explore-level__left">{levelInfo.nextLevelXP ? convert(t('explore.levelLeft', { n: (levelInfo.nextLevelXP - (user.totalXP ?? 0)).toLocaleString(lang === 'cz' ? 'cs-CZ' : 'en-US') })) : 'MAX'}</span>
+                <span className="explore-level__left">{levelLeftText}</span>
               </button>
+            )}
+            {/* The installed app on a phone: the level sits in the top row, right of
+                the wordmark, with the level's title (user's call, 2026-12-11). */}
+            {!notPhone && levelInfo && topbarSlot && createPortal(
+              <button type="button" className="explore-level explore-level--topbar" aria-label={t('explore.nextUp')} onClick={() => setDrawer('next')}>
+                <span className="explore-level__head">
+                  <span className="explore-level__lv">Lv {levelInfo.level}</span>
+                  <span className="explore-level__title">{convert(levelTitleText)}</span>
+                </span>
+                <span className="explore-level__foot">
+                  <span className="explore-level__track"><span className="explore-level__fill" style={{ width: `${levelInfo.progress}%` }} /></span>
+                  <span className="explore-level__left">{levelLeftText}</span>
+                </span>
+              </button>,
+              topbarSlot,
             )}
             {areaActive && !wide
               // The short blurb (if the area has one) and the link to its guide.

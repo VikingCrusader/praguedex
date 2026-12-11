@@ -151,7 +151,7 @@ test('Privacy and Log out sit at the bottom of More', async ({ page }) => {
 test('signed out, language and theme sit above the log-in box', async ({ page }) => {
   await page.goto('/login?pwa=1');
   // The wordmark stays alone in the middle of the top row.
-  await expect(page.locator('.app-topbar > *')).toHaveCount(1);
+  await expect(page.locator('.app-topbar > :not(.app-topbar__slot:empty)')).toHaveCount(1);
   const prefs = page.locator('.auth-prefs');
   await expect(prefs).toBeVisible();
   const [p, box] = [await prefs.boundingBox(), await page.locator('.auth-box').boundingBox()];

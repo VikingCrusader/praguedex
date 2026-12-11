@@ -4569,6 +4569,23 @@ html .app-topbar__login {
   html .app-topbar__login { font-size: 12px !important; padding: 4px 6px; }
 }
 
+/* Explore in the app: the level sits in the top row (2026-12-11, user's call), the
+   wordmark moves to the left and the level, with its title, fills the rest. */
+.app-topbar__slot:empty { display: none; }
+.app-topbar:has(.app-topbar__slot:not(:empty)) { justify-content: flex-start; gap: 10px; padding: 0 12px 0 6px; }
+html .app-topbar:has(.app-topbar__slot:not(:empty)) .app-topbar__logo { flex: none; font-size: 26px !important; padding: 4px 2px; }
+.app-topbar__slot { flex: 1 1 0; min-width: 0; display: flex; }
+.explore-level--topbar { flex-direction: column; align-items: stretch; justify-content: center; gap: 5px; min-width: 0; min-height: 0; margin: 0; -webkit-tap-highlight-color: transparent; }
+.explore-level--topbar .explore-level__head,
+.explore-level--topbar .explore-level__foot { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.explore-level--topbar .explore-level__head { justify-content: flex-end; line-height: 1.15; }
+.explore-level--topbar .explore-level__title { font-size: 13px; color: var(--text-muted); }
+.explore-level--topbar .explore-level__track { min-width: 24px; height: 7px; }
+.explore-level--topbar .explore-level__left { font-size: 12px; line-height: 1; }
+@media (max-width: 360px) {
+  html .app-topbar:has(.app-topbar__slot:not(:empty)) .app-topbar__logo { font-size: 22px !important; }
+}
+
 /* Settings: language and theme rows (2026-11-26) may wrap on a phone. */
 .settings-row { flex-wrap: wrap; }
 .settings-row .lang-tabs { margin-bottom: 0; }

@@ -84,6 +84,8 @@ export function AppTopBar() {
         <span className="navbar__logo-mark app-topbar__mark" aria-hidden="true" />
         {t('appName')}
       </button>
+      {/* Explore portals the player's level in here. */}
+      <div id="app-topbar-slot" className="app-topbar__slot" />
       {showLogin && (
         <button type="button" className="px-btn px-btn--gold px-btn--sm app-topbar__login" onClick={() => navigate('/login')}>
           {t('nav.login')}

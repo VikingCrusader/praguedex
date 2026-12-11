@@ -4578,7 +4578,7 @@ html .app-topbar:has(.app-topbar__slot:not(:empty)) .app-topbar__logo { flex: no
 .explore-level--topbar { flex-direction: column; align-items: stretch; justify-content: center; gap: 5px; min-width: 0; min-height: 0; margin: 0; -webkit-tap-highlight-color: transparent; }
 /* First row: level, title and XP to go, spanning the bar's width; second row: the bar. */
 .explore-level--topbar .explore-level__head { display: flex; align-items: baseline; gap: 6px; min-width: 0; line-height: 1.15; }
-.explore-level--topbar .explore-level__title { flex: 1 1 auto; font-size: 13px; color: var(--text-muted); }
+.explore-level--topbar .explore-level__title { flex: 0 1 auto; text-align: left; font-size: 13px; color: var(--text-muted); }
 .explore-level--topbar .explore-level__left { margin-left: auto; font-size: 13px; }
 .explore-level--topbar .explore-level__track { flex: none; width: 100%; min-width: 0; height: 8px; box-sizing: border-box; }
 @media (max-width: 360px) {

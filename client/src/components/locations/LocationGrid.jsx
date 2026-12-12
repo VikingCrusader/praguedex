@@ -37,7 +37,7 @@ let firstScreenCards = 40;
 // for the filters that are on into `appliedSlot`.
 // `initialFilter` ({ rarity, label }) opens the grid already filtered, e.g. on
 // Expedition from the nudge on the profile's empty expedition strip.
-export default function LocationGrid({ locations: scopedLocations, collectionLocations, onCardClick, scopeToggle, hideOutsideLabel, onCollectionChange, onRarityChange, onPacksChange, initialFilter, wide = false, fitRows = 0, filterSlot = null, appliedSlot = null, exitSlot = null, loadTreasures = null, renderApplied, onCountChange, filtersFolded = false, onToggleFilters, filterExtraCount = 0, onClearFilters, onViewFilters, onFilterCount, toolbarExtra = null, packs = [], onPackClick, areaChosen = false, signedIn = false, nearPacksAsBanner = false }) {
+export default function LocationGrid({ locations: scopedLocations, collectionLocations, onCardClick, scopeToggle, hideOutsideLabel, onCollectionChange, onRarityChange, onPacksChange, initialFilter, wide = false, fitRows = 0, filterSlot = null, appliedSlot = null, exitSlot = null, exitInBar = false, loadTreasures = null, renderApplied, onCountChange, filtersFolded = false, onToggleFilters, filterExtraCount = 0, onClearFilters, onViewFilters, onFilterCount, toolbarExtra = null, packs = [], onPackClick, areaChosen = false, signedIn = false, nearPacksAsBanner = false }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -424,7 +424,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
           )}
         </div>
       </div>
-      {!wide && (filterCount > 0 || (discovered && !exitSlot)) && (
+      {!wide && (filterCount > 0 || (discovered && !exitInBar)) && (
         <div className="explore-filter-actions">
           {filterCount > 0 && (
             <>
@@ -436,7 +436,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
               </button>
             </>
           )}
-          {discovered && !exitSlot && (
+          {discovered && !exitInBar && (
             <button type="button" className="filter-btn explore-leave-collection" onClick={leaveCollection}>
               {t('explore.backToExplore')}
             </button>
@@ -470,9 +470,8 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
   return (
     <>
       {wide ? (filterSlot && createPortal(filterBar, filterSlot)) : !filtersFolded && filterBar}
-      {/* Under the map, so the map stays put when the collection opens; in the
-          installed app on a phone beside the My Collections title. */}
-      {discovered && exitSlot && createPortal(
+      {/* Under the map, so the map stays put when the collection opens. */}
+      {wide && discovered && exitSlot && createPortal(
         <button type="button" className="filter-btn explore-leave-collection" onClick={leaveCollection}>
           {t('explore.backToExplore')}
         </button>,
@@ -503,6 +502,12 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
         )}
         {toolbarExtra}
         <div className="explore-sortbar__actions">
+        {/* The installed app's way out of My Collections, beside Filters and the sort. */}
+        {exitInBar && discovered && (
+          <button type="button" className="filter-btn explore-leave-collection" onClick={leaveCollection}>
+            {t('explore.backToExplore')}
+          </button>
+        )}
         {!wide && onToggleFilters && (
           <button type="button" className={`filter-btn explore-filters-fold${filtersFolded && filterCount > 0 ? ' filter-btn--active' : ''}`} aria-expanded={!filtersFolded} onClick={onToggleFilters}>
             {filtersFolded ? `${t('explore.filtersUnfold')}${filterCount > 0 ? ` (${filterCount})` : ''}` : t('explore.filtersFold')} <span className="explore-caret">{filtersFolded ? '▼' : '▲'}</span>

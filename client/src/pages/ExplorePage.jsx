@@ -352,7 +352,7 @@ export default function ExplorePage() {
   // names are short, so they keep the base size and only ever shrink.
   const titleRef = useRef(null);
   // In the 2K side column the main title fills the column's width too.
-  useFitOneLine(titleRef, [titleText, pwaCollection, lang, loading, wide], { maxScale: areaActive ? 1 : wide ? 1.8 : 1.5, growBelow: wide ? Infinity : 600 });
+  useFitOneLine(titleRef, [titleText, pwaCollection, lang, loading, wide], { maxScale: areaActive ? 1 : pwaCollection ? (lang === 'zh' ? 0.85 : 1.5) : wide ? 1.8 : 1.5, growBelow: wide ? Infinity : 600 });
 
   // The opening animation (side column or stacked, by the layout at that moment).
   const pageRef = useRef(null);
@@ -459,13 +459,10 @@ export default function ExplorePage() {
             {/* The installed app on a phone leaves out the slogan ("Collect Every
                 Card in Prague" and its siblings) and keeps only a chosen area's name. */}
             {pwaCollection ? (
-              // The installed app inside My Collections: its name as the title and
-              // the way back to the Dex beside it (2026-12-12, user's call; the
-              // button is LocationGrid's, portalled into the slot).
-              <div className="explore-collection-head">
-                <h1 ref={titleRef} className="px-title explore-title explore-title--fit">{convert(t('explore.myCollection'))}</h1>
-                <div ref={setExitSlot} className="explore-collection-head__exit" />
-              </div>
+              // The installed app inside My Collections: its name as the title,
+              // centred (2026-12-12, user's call); the way back to the Dex sits in
+              // the toolbar with the filters and the sort.
+              <h1 ref={titleRef} className="px-title explore-title explore-title--fit explore-title--collection">{convert(t('explore.myCollection'))}</h1>
             ) : (!PWA_LAYOUT || areaActive) && <h1 ref={titleRef} className="px-title explore-title explore-title--fit">{titleText}</h1>}
             {!wide && isGuest && (
               <Link to="/guide" className="px-btn px-btn--gold explore-guide-btn explore-guide-btn--bar" data-guide-anchor="">{convert(t('explore.guideLink'))}</Link>
@@ -563,6 +560,7 @@ export default function ExplorePage() {
       filterSlot={filterSlot}
       appliedSlot={appliedSlot}
       exitSlot={exitSlot}
+      exitInBar={PWA_LAYOUT}
       loadTreasures={user ? userAPI.getTreasures : null}
       onCountChange={setShownCount}
       filtersFolded={!wide && filtersFolded}

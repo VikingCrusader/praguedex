@@ -2041,11 +2041,8 @@ button.level-badge--btn:hover { border-color: var(--gold); }
 .explore-header { margin-bottom: 20px; }
 .explore-header h1 { font-size: 13px; margin-bottom: 8px; }
 .explore-title--fit { white-space: nowrap; }
-/* The installed app's My Collections: the title with the way back beside it. */
-.explore-collection-head { display: flex; align-items: center; gap: 12px; }
-.explore-collection-head .explore-title { flex: 1 1 auto; min-width: 0; margin: 0; }
-.explore-collection-head__exit { flex: none; }
-.explore-collection-head__exit:empty { display: none; }
+/* The installed app's My Collections title. */
+.explore-title--collection { text-align: center; }
 .explore-blurb--narrow { display: none; }
 @media (max-width: 600px) {
   .explore-blurb--wide { display: none; }

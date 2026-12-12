@@ -326,6 +326,7 @@ export default function ExplorePage() {
   const rarityBlurb = wide ? null
     : packsShown ? (PACK_BLURB[lang] || PACK_BLURB.en)
     : rarity ? (RARITY_BLURB[lang] || RARITY_BLURB.en)[rarity] : null;
+  const pwaCollection = PWA_LAYOUT && inCollection;
   const titleText  = areaActive
     ? convert(beyondCity ? (RARITY_LABEL[lang]?.expedition ?? RARITY_LABEL.en.expedition) : area.kind === 'district' ? t('detail.district', { n: area.value.slice(6) }) : `${area.district ? `${t('detail.district', { n: area.district.slice(6) })}${lang === 'zh' ? '，' : ', '}` : ''}${quarterName(area.value, lang)}`)
     : t(guest ? 'explore.titleGuest' : packsShown ? 'explore.titlePacks' : inCollection ? 'explore.titleCollection' : cityOnly ? 'explore.titleCity' : 'explore.title');
@@ -351,7 +352,7 @@ export default function ExplorePage() {
   // names are short, so they keep the base size and only ever shrink.
   const titleRef = useRef(null);
   // In the 2K side column the main title fills the column's width too.
-  useFitOneLine(titleRef, [titleText, lang, loading, wide], { maxScale: areaActive ? 1 : wide ? 1.8 : 1.5, growBelow: wide ? Infinity : 600 });
+  useFitOneLine(titleRef, [titleText, pwaCollection, lang, loading, wide], { maxScale: areaActive ? 1 : wide ? 1.8 : 1.5, growBelow: wide ? Infinity : 600 });
 
   // The opening animation (side column or stacked, by the layout at that moment).
   const pageRef = useRef(null);
@@ -457,7 +458,15 @@ export default function ExplorePage() {
           <div style={{ flex: '1 1 320px', minWidth: 0 }}>
             {/* The installed app on a phone leaves out the slogan ("Collect Every
                 Card in Prague" and its siblings) and keeps only a chosen area's name. */}
-            {(!PWA_LAYOUT || areaActive) && <h1 ref={titleRef} className="px-title explore-title explore-title--fit">{titleText}</h1>}
+            {pwaCollection ? (
+              // The installed app inside My Collections: its name as the title and
+              // the way back to the Dex beside it (2026-12-12, user's call; the
+              // button is LocationGrid's, portalled into the slot).
+              <div className="explore-collection-head">
+                <h1 ref={titleRef} className="px-title explore-title explore-title--fit">{convert(t('explore.myCollection'))}</h1>
+                <div ref={setExitSlot} className="explore-collection-head__exit" />
+              </div>
+            ) : (!PWA_LAYOUT || areaActive) && <h1 ref={titleRef} className="px-title explore-title explore-title--fit">{titleText}</h1>}
             {!wide && isGuest && (
               <Link to="/guide" className="px-btn px-btn--gold explore-guide-btn explore-guide-btn--bar" data-guide-anchor="">{convert(t('explore.guideLink'))}</Link>
             )}
@@ -481,7 +490,9 @@ export default function ExplorePage() {
               </button>,
               topbarSlot,
             )}
-            {areaActive && !wide
+            {pwaCollection ? null
+              // In the app's My Collections neither where the player is nor the hint.
+              : areaActive && !wide
               // The short blurb (if the area has one) and the link to its guide.
               ? !rarityBlurb && (
                 <p className="explore-area-blurb">
@@ -527,7 +538,7 @@ export default function ExplorePage() {
                 // where the showcase hint below takes its place.
                 : !inCollection && <p className="explore-area-blurb">{convert(t('explore.allBlurb'))}</p>}
             {rarityBlurb && <p className="explore-rarity-blurb">{convert(rarityBlurb)}</p>}
-            {!wide && inCollection && hasCollected && !areaActive && !rarityBlurb && (
+            {!wide && !PWA_LAYOUT && inCollection && hasCollected && !areaActive && !rarityBlurb && (
               // Not shown under an area filter, where the area blurb has the space.
               <p className="explore-showcase-hint">{showcaseHint}</p>
             )}

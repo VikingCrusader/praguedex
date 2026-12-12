@@ -424,7 +424,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
           )}
         </div>
       </div>
-      {!wide && (filterCount > 0 || discovered) && (
+      {!wide && (filterCount > 0 || (discovered && !exitSlot)) && (
         <div className="explore-filter-actions">
           {filterCount > 0 && (
             <>
@@ -436,7 +436,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
               </button>
             </>
           )}
-          {discovered && (
+          {discovered && !exitSlot && (
             <button type="button" className="filter-btn explore-leave-collection" onClick={leaveCollection}>
               {t('explore.backToExplore')}
             </button>
@@ -470,8 +470,9 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
   return (
     <>
       {wide ? (filterSlot && createPortal(filterBar, filterSlot)) : !filtersFolded && filterBar}
-      {/* Under the map, so the map stays put when the collection opens. */}
-      {wide && discovered && exitSlot && createPortal(
+      {/* Under the map, so the map stays put when the collection opens; in the
+          installed app on a phone beside the My Collections title. */}
+      {discovered && exitSlot && createPortal(
         <button type="button" className="filter-btn explore-leave-collection" onClick={leaveCollection}>
           {t('explore.backToExplore')}
         </button>,

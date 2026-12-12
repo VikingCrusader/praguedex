@@ -2100,10 +2100,17 @@ button.level-badge--btn:hover { border-color: var(--gold); }
 }
 .explore-stats { font-size: 17px; color: var(--text-muted); }
 .explore-stats span { color: var(--gold); }
-/* The count opens My Collection (LocationGrid). */
-.explore-stats--link { cursor: pointer; -webkit-tap-highlight-color: transparent; }
-.explore-stats--link:hover { color: var(--text-primary); }
-.explore-stats__go { font-style: normal; margin-left: 6px; color: var(--gold); }
+/* The count opens My Collection (LocationGrid): framed like a filter button. */
+.explore-stats--link {
+  padding: 5px 10px;
+  border: 2px solid var(--border);
+  background: var(--bg-surface);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color 0.1s, color 0.1s;
+}
+.explore-stats--link:hover { border-color: var(--gold); color: var(--text-primary); }
+.explore-stats--link:active { background: color-mix(in srgb, var(--gold) 8%, var(--bg-surface)); }
 
 .filter-bar {
   display: flex;

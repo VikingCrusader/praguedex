@@ -450,7 +450,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
     <p className="explore-stats" style={{ margin: 0 }}>{convert(t('pack.count', { n: shownPacks.length, done: shownPacks.filter(p => p.completed).length }))}</p>
   ) : (
     // Outside the collection the count opens it (2026-12-12, user's call: on a
-    // phone the collection was two taps away, inside the filters).
+    // phone the collection was two taps away, inside the filters); a frame marks it as a button.
     <p
       className={`explore-stats${statsOpenCollection ? ' explore-stats--link' : ''}`}
       style={{ margin: 0 }}
@@ -464,7 +464,6 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
       <span>{unlocked}</span>{cityScoped && <> / <span>{total}</span></>} <em className="explore-stats__long">{t('explore.statsLabel')}</em><em className="explore-stats__short">{t('explore.statsLabelShort')}</em>
       {/* A total and a share only for the city: expedition cards are an extra, not the goal (user's call). */}
       {cityScoped && total > 0 && <>{' '}<br /><em className="explore-stats__label explore-stats__long">{t('explore.progress')} </em><em className="explore-stats__label explore-stats__short">{t('explore.progressShort')} </em><span>{(unlocked / total * 100).toFixed(1)}%</span></>}
-      {statsOpenCollection && <i className="explore-stats__go" aria-hidden="true">›</i>}
     </p>
   );
 

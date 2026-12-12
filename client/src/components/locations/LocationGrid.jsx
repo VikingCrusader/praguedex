@@ -319,6 +319,12 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
     setTreasureOnly(false);
     setDiscovered(false);
   };
+  // "My collection" opens sorted by most recently collected.
+  const enterCollection = () => {
+    setPacksOnly(false);
+    setSort('checkin');
+    setDiscovered(true);
+  };
   const togglePacks = () => {
     if (!packsOnly) {
       setActiveRarities(new Set());
@@ -349,9 +355,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
             // "My collection" opens sorted by most recently collected; leaving
             // it drops that sort, which only exists inside the collection.
             if (discovered) { leaveCollection(); return; }
-            setPacksOnly(false);
-            setSort('checkin');
-            setDiscovered(true);
+            enterCollection();
           }}
         >
           {t('grid.filterDiscovered')}
@@ -441,13 +445,26 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
       )}
     </div>
   );
+  const statsOpenCollection = !discovered && unlocked > 0;
   const stats = packsOnly ? (
     <p className="explore-stats" style={{ margin: 0 }}>{convert(t('pack.count', { n: shownPacks.length, done: shownPacks.filter(p => p.completed).length }))}</p>
   ) : (
-    <p className="explore-stats" style={{ margin: 0 }}>
+    // Outside the collection the count opens it (2026-12-12, user's call: on a
+    // phone the collection was two taps away, inside the filters).
+    <p
+      className={`explore-stats${statsOpenCollection ? ' explore-stats--link' : ''}`}
+      style={{ margin: 0 }}
+      {...(statsOpenCollection && {
+        role: 'button',
+        tabIndex: 0,
+        onClick: enterCollection,
+        onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); enterCollection(); } },
+      })}
+    >
       <span>{unlocked}</span>{cityScoped && <> / <span>{total}</span></>} <em className="explore-stats__long">{t('explore.statsLabel')}</em><em className="explore-stats__short">{t('explore.statsLabelShort')}</em>
       {/* A total and a share only for the city: expedition cards are an extra, not the goal (user's call). */}
       {cityScoped && total > 0 && <>{' '}<br /><em className="explore-stats__label explore-stats__long">{t('explore.progress')} </em><em className="explore-stats__label explore-stats__short">{t('explore.progressShort')} </em><span>{(unlocked / total * 100).toFixed(1)}%</span></>}
+      {statsOpenCollection && <i className="explore-stats__go" aria-hidden="true">›</i>}
     </p>
   );
 

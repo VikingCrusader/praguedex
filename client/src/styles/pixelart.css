@@ -2100,6 +2100,10 @@ button.level-badge--btn:hover { border-color: var(--gold); }
 }
 .explore-stats { font-size: 17px; color: var(--text-muted); }
 .explore-stats span { color: var(--gold); }
+/* The count opens My Collection (LocationGrid). */
+.explore-stats--link { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.explore-stats--link:hover { color: var(--text-primary); }
+.explore-stats__go { font-style: normal; margin-left: 6px; color: var(--gold); }
 
 .filter-bar {
   display: flex;

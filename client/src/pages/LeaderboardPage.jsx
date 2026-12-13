@@ -3,12 +3,13 @@ import { Link } from 'react-router-dom';
 import { userAPI } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { useT, useLang, useConvert } from '../context/LanguageContext';
+import { levelTitle, numberLocale } from '../utils/langLocale';
 
 // Gold, silver and bronze for the top three ranks.
 const MEDAL = { 1: 'leaderboard__rank--gold', 2: 'leaderboard__rank--silver', 3: 'leaderboard__rank--bronze' };
 
 function Row({ e, t, lang, convert }) {
-  const title = lang === 'zh' ? (e.title_zh ?? e.title) : lang === 'cz' ? (e.title_cz ?? e.title) : e.title;
+  const title = levelTitle(e, lang);
   return (
     <tr className={e.isMe ? 'leaderboard__me' : undefined}>
       <td className={`leaderboard__rank ${MEDAL[e.rank] || ''}`}>{e.rank}</td>
@@ -18,8 +19,8 @@ function Row({ e, t, lang, convert }) {
         {e.isMe && <span className="leaderboard__you">{t('leaderboard.you')}</span>}
       </td>
       <td className="leaderboard__level">Lv {e.level}<span className="leaderboard__title"> · {convert(title)}</span></td>
-      <td className="leaderboard__cards">{(e.cards ?? 0).toLocaleString(lang === 'cz' ? 'cs-CZ' : 'en-US')}</td>
-      <td className="leaderboard__xp">{e.totalXP.toLocaleString(lang === 'cz' ? 'cs-CZ' : 'en-US')}</td>
+      <td className="leaderboard__cards">{(e.cards ?? 0).toLocaleString(numberLocale(lang))}</td>
+      <td className="leaderboard__xp">{e.totalXP.toLocaleString(numberLocale(lang))}</td>
     </tr>
   );
 }

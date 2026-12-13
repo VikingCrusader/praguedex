@@ -12,6 +12,7 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
     name:         location.name                   || '',
     nameCz:       location.localizedNames?.cz     || '',
     nameZh:       location.localizedNames?.zh     || '',
+    nameDe:       location.localizedNames?.de     || '',
     coords:       `${location.coordinates?.lat ?? ''},${location.coordinates?.lng ?? ''}`,
     wikipediaUrl: location.wikipediaUrl           || '',
     rarity:       location.rarity || 'common',
@@ -72,7 +73,7 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
   };
 
   const getLabelName = (key, def) => {
-    return lang === 'zh' ? def.zh : lang === 'cz' ? def.cz : def.en;
+    return def[lang] ?? def.en;
   };
 
   const handleImage = e => {
@@ -98,7 +99,7 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
     try {
       const res = await locationAPI.update(location.slug, {
         name:           form.name,
-        localizedNames: { cz: form.nameCz, zh: form.nameZh },
+        localizedNames: { cz: form.nameCz, zh: form.nameZh, de: form.nameDe },
         labels:         orderedLabels,
         coordinates:    { lat, lng },
         wikipediaUrl:   form.wikipediaUrl,
@@ -149,6 +150,10 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
             <div className="form-group">
               <label className="form-label">Name (ZH)</label>
               <input className="px-input" name="nameZh" value={form.nameZh} onChange={handle} maxLength={100} />
+            </div>
+            <div className="form-group">
+              <label className="form-label">Name (DE)</label>
+              <input className="px-input" name="nameDe" value={form.nameDe} onChange={handle} maxLength={100} />
             </div>
 
             <div className="form-group">

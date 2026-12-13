@@ -19,6 +19,7 @@ const EXPEDITION_FRAME = {
   en: { 60: 'Silver', 120: 'Amber', 180: 'Platinum' },
   cz: { 60: 'stříbro', 120: 'jantar', 180: 'platina' },
   zh: { 60: '白银', 120: '琥珀', 180: '铂金' },
+  de: { 60: 'Silber', 120: 'Bernstein', 180: 'Platin' },
 };
 
 // Detail of one achievement: the one-line flavor, the exact requirement, the

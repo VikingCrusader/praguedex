@@ -29,7 +29,7 @@ export const PACKS = [
     slug: 'prague-castle',
     released: '2026-11-09T20:39:53+01:00',
     name: 'Prague Castle',
-    localizedNames: { cz: 'Pražský hrad', zh: '布拉格城堡' },
+    localizedNames: { cz: 'Pražský hrad', zh: '布拉格城堡', de: 'Prager Burg' },
     foil: '#7a1f2b',
     labels: ['castle and fortress', 'medieval', 'gothic', 'renaissance'],
     // Inside the walls plus the gardens on the southern ramparts; Hradčany Square
@@ -47,7 +47,7 @@ export const PACKS = [
     slug: 'vysehrad',
     released: '2026-11-09T20:39:53+01:00',
     name: 'Vyšehrad',
-    localizedNames: { cz: 'Vyšehrad', zh: '维谢赫拉德' },
+    localizedNames: { cz: 'Vyšehrad', zh: '维谢赫拉德', de: 'Vyšehrad' },
     foil: '#155e63',
     labels: ['castle and fortress', 'prehistory', 'medieval', 'baroque'],
     // Took over the whole-complex card of the same slug (2026-11-09, user's call).
@@ -62,7 +62,7 @@ export const PACKS = [
     slug: 'pankrac',
     released: '2026-11-09T22:24:57+01:00',
     name: 'Pankrác',
-    localizedNames: { cz: 'Pankrác', zh: '潘克拉茨' },
+    localizedNames: { cz: 'Pankrác', zh: '潘克拉茨', de: 'Pankrác' },
     foil: '#3b4a63',
     labels: ['contemporary', 'communism', 'world-wars', 'tower'],
     // The plateau's towers, prison and square; took over the one-point skyline card.
@@ -78,7 +78,7 @@ export const PACKS = [
     slug: 'letna',
     released: '2026-11-09T22:24:57+01:00',
     name: 'Letná',
-    localizedNames: { cz: 'Letná', zh: '莱特纳' },
+    localizedNames: { cz: 'Letná', zh: '莱特纳', de: 'Letná' },
     foil: '#2f5d3a',
     labels: ['park', 'communism'],
     members: [
@@ -92,7 +92,7 @@ export const PACKS = [
     slug: 'old-town-square',
     released: '2026-11-09T22:24:57+01:00',
     name: 'Old Town Square',
-    localizedNames: { cz: 'Staroměstské náměstí', zh: '老城广场' },
+    localizedNames: { cz: 'Staroměstské náměstí', zh: '老城广场', de: 'Altstädter Ring' },
     foil: '#8a3f1d',
     labels: ['square', 'medieval', 'gothic', 'baroque'],
     // The square and the houses right on it, as in the Starter Pack achievement.
@@ -113,7 +113,7 @@ export const PACKS = [
     slug: 'petrin',
     released: '2026-11-09T22:24:57+01:00',
     name: 'Petřín',
-    localizedNames: { cz: 'Petřín', zh: '佩特任' },
+    localizedNames: { cz: 'Petřín', zh: '佩特任', de: 'Petřín' },
     foil: '#5b3a6e',
     labels: ['nature', 'park', 'medieval', 'national-revival'],
     // The hill from the Seminary Garden over the top to the Kinský Garden.
@@ -130,7 +130,7 @@ export const PACKS = [
     slug: 'wenceslas-square',
     released: '2026-11-10T15:16:00+01:00',
     name: 'Wenceslas Square',
-    localizedNames: { cz: 'Václavské náměstí', zh: '瓦茨拉夫广场' },
+    localizedNames: { cz: 'Václavské náměstí', zh: '瓦茨拉夫广场', de: 'Wenzelsplatz' },
     foil: '#1f3f7a',
     labels: ['square', 'art-nouveau', 'functionalism', 'communism'],
     // The square from Můstek up to the two museum buildings, the houses right on
@@ -149,7 +149,7 @@ export const PACKS = [
     slug: 'namesti-republiky',
     released: '2026-11-10T15:16:00+01:00',
     name: 'Republic Square',
-    localizedNames: { cz: 'Náměstí Republiky', zh: '共和国广场' },
+    localizedNames: { cz: 'Náměstí Republiky', zh: '共和国广场', de: 'Platz der Republik' },
     foil: '#6b5a1e',
     labels: ['square', 'gothic', 'art-nouveau', 'brutalism'],
     // The square and what stands right on it or just off it, the King's Court's
@@ -165,7 +165,7 @@ export const PACKS = [
     slug: 'na-prikope',
     released: '2026-11-10T15:16:00+01:00',
     name: 'Na Příkopě',
-    localizedNames: { cz: 'Na Příkopě', zh: '护城河街' },
+    localizedNames: { cz: 'Na Příkopě', zh: '护城河街', de: 'Na Příkopě' },
     foil: '#2c5a52',
     labels: ['street', 'medieval', 'art-nouveau', 'historicism'],
     // The old moat from Můstek to the Powder Tower and the buildings on it. The
@@ -181,7 +181,7 @@ export const PACKS = [
     slug: 'kampa-island',
     released: '2026-11-10T15:16:00+01:00',
     name: 'Kampa',
-    localizedNames: { cz: 'Kampa', zh: '坎帕岛' },
+    localizedNames: { cz: 'Kampa', zh: '坎帕岛', de: 'Kampa' },
     foil: '#3d6b2a',
     labels: ['island', 'nature', 'park', 'cultural'],
     // The island between the Čertovka and the Vltava, and the stream that makes
@@ -195,7 +195,7 @@ export const PACKS = [
     slug: 'malostranske-namesti',
     released: '2026-11-10T15:16:00+01:00',
     name: 'Malostranské Square',
-    localizedNames: { cz: 'Malostranské náměstí', zh: '小城广场' },
+    localizedNames: { cz: 'Malostranské náměstí', zh: '小城广场', de: 'Kleinseitner Ring' },
     foil: '#5e2f4a',
     labels: ['square', 'baroque', 'early-modern', 'palace'],
     // The square round St. Nicholas and what stands on it, plus St. Thomas on
@@ -211,7 +211,7 @@ export const PACKS = [
     slug: 'prokopske-valley',
     released: '2026-11-10T15:16:00+01:00',
     name: 'Prokopské Valley',
-    localizedNames: { cz: 'Prokopské údolí', zh: '普罗科普斯克峡谷' },
+    localizedNames: { cz: 'Prokopské údolí', zh: '普罗科普斯克峡谷', de: 'Prokop-Tal' },
     foil: '#7a6a3c',
     labels: ['nature', 'geology', 'hidden-gem'],
     // The valley of the Dalejský stream from Hlubočepy at its mouth up through the
@@ -228,7 +228,7 @@ export const PACKS = [
     slug: 'evropska-trida',
     released: '2026-11-10T23:21:06+01:00',
     name: 'Evropská',
-    localizedNames: { cz: 'Evropská', zh: '欧罗巴大街' },
+    localizedNames: { cz: 'Evropská', zh: '欧罗巴大街', de: 'Evropská' },
     foil: '#4b5563',
     labels: ['street', 'contemporary', 'communism', 'brutalism'],
     // The buildings right on the avenue, from the west side of Vítězné náměstí out
@@ -245,7 +245,7 @@ export const PACKS = [
     slug: 'plzenska-ulice',
     released: '2026-11-10T23:21:06+01:00',
     name: 'Plzeňská',
-    localizedNames: { cz: 'Plzeňská', zh: '比尔森大街' },
+    localizedNames: { cz: 'Plzeňská', zh: '比尔森大街', de: 'Plzeňská' },
     foil: '#9a5b1e',
     labels: ['street', 'baroque', 'classicism', 'contemporary'],
     // The buildings along the street from Anděl to Motol, plus Sacré Coeur Park,
@@ -264,7 +264,7 @@ export const PACKS = [
     slug: 'dejvice',
     released: '2026-11-10T23:21:06+01:00',
     name: 'Dejvice',
-    localizedNames: { cz: 'Dejvice', zh: '德伊维采' },
+    localizedNames: { cz: 'Dejvice', zh: '德伊维采', de: 'Dejvice' },
     foil: '#2f6f8f',
     labels: ['square', 'academy', 'municipal'],
     // Antonín Engel's planned Dejvice of the 1920s, not the whole quarter (Baba,
@@ -284,7 +284,7 @@ export const PACKS = [
     slug: 'karlin',
     released: '2026-11-10T23:21:06+01:00',
     name: 'Karlín',
-    localizedNames: { cz: 'Karlín', zh: '卡林' },
+    localizedNames: { cz: 'Karlín', zh: '卡林', de: 'Karlín' },
     foil: '#5a6b2a',
     labels: ['contemporary', 'historicism', 'factory', 'national-revival'],
     // The katastrální území without Rohan Island, flat and walkable from Florenc
@@ -307,7 +307,7 @@ export const PACKS = [
     slug: 'rohan-and-liben-islands',
     released: '2026-11-10T23:21:06+01:00',
     name: 'Rohan and Libeň Islands',
-    localizedNames: { cz: 'Rohanský a Libeňský ostrov', zh: '罗汉岛和利本岛' },
+    localizedNames: { cz: 'Rohanský a Libeňský ostrov', zh: '罗汉岛和利本岛', de: 'Rohan- und Libeň-Insel' },
     foil: '#3b6f8f',
     labels: ['island', 'waterbody', 'nature', 'contemporary'],
     // The two former islands joined to the shore in the 1920s: River City and
@@ -325,7 +325,7 @@ export const PACKS = [
     slug: 'narodni-trida',
     released: '2026-11-11T12:59:55+01:00',
     name: 'Národní třída',
-    localizedNames: { cz: 'Národní třída', zh: '国家大道' },
+    localizedNames: { cz: 'Národní třída', zh: '国家大道', de: 'Národní třída' },
     foil: '#7a5a1f',
     labels: ['street', 'national-revival', 'communism', 'cultural'],
     // The avenue on the filled-in moat, from the National Theatre on the river
@@ -344,7 +344,7 @@ export const PACKS = [
     slug: 'holesovice',
     released: '2026-11-12T22:00:00+01:00',
     name: 'Holešovice',
-    localizedNames: { cz: 'Holešovice', zh: '霍莱绍维采' },
+    localizedNames: { cz: 'Holešovice', zh: '霍莱绍维采', de: 'Holešovice' },
     foil: '#a63d2f',
     labels: ['factory', 'contemporary', 'cultural', 'art-nouveau'],
     // Only the old industrial Holešovice: the factories, the slaughterhouse halls, the
@@ -365,7 +365,7 @@ export const PACKS = [
     slug: 'bubny',
     released: '2026-11-12T22:00:00+01:00',
     name: 'Bubny',
-    localizedNames: { cz: 'Bubny', zh: '布布尼' },
+    localizedNames: { cz: 'Bubny', zh: '布布尼', de: 'Bubny' },
     foil: '#6a5d78',
     labels: ['world-wars', 'jewish', 'transport', 'functionalism'],
     // The old village and the rail yard (2026-11-12, user's call): from the church of
@@ -382,7 +382,7 @@ export const PACKS = [
     slug: 'florenc',
     released: '2026-11-13T14:10:00+01:00',
     name: 'Florenc',
-    localizedNames: { cz: 'Florenc', zh: '弗洛伦茨' },
+    localizedNames: { cz: 'Florenc', zh: '弗洛伦茨', de: 'Florenc' },
     foil: '#2f5d8a',
     labels: ['transport', 'municipal', 'contemporary', 'communism'],
     // Florenc on both sides of the flyover (2026-11-13, user's call): Na Florenci
@@ -402,7 +402,7 @@ export const PACKS = [
     slug: 'kunratice',
     released: '2026-11-13T23:18:00+01:00',
     name: 'Kunratice',
-    localizedNames: { cz: 'Kunratice', zh: '昆拉蒂采' },
+    localizedNames: { cz: 'Kunratice', zh: '昆拉蒂采', de: 'Kunratice' },
     foil: '#24503a',
     labels: ['castle and fortress', 'medieval', 'baroque', 'nature'],
     // The old village of Kunratice with its chateau, church and legionnaire memorial,
@@ -420,7 +420,7 @@ export const PACKS = [
     slug: 'zbraslav',
     released: '2026-11-13T23:18:00+01:00',
     name: 'Zbraslav',
-    localizedNames: { cz: 'Zbraslav', zh: '兹布拉斯拉夫' },
+    localizedNames: { cz: 'Zbraslav', zh: '兹布拉斯拉夫', de: 'Zbraslav' },
     foil: '#6e3a3a',
     labels: ['palace', 'baroque', 'villa', 'medieval'],
     // Only the historic town (2026-11-14, user's call): the monastery and château
@@ -440,7 +440,7 @@ export const PACKS = [
     slug: 'podoli',
     released: '2026-11-14T00:02:00+01:00',
     name: 'Podolí',
-    localizedNames: { cz: 'Podolí', zh: '波多利' },
+    localizedNames: { cz: 'Podolí', zh: '波多利', de: 'Podolí' },
     foil: '#1f6e6a',
     labels: ['municipal', 'factory', 'geology', 'communism'],
     // Podolí along the river from the maternity hospital below Vyšehrad to the
@@ -456,7 +456,7 @@ export const PACKS = [
     slug: 'barrandov',
     released: '2026-11-14T00:02:00+01:00',
     name: 'Barrandov',
-    localizedNames: { cz: 'Barrandov', zh: '巴兰多夫' },
+    localizedNames: { cz: 'Barrandov', zh: '巴兰多夫', de: 'Barrandov' },
     foil: '#6b3f7a',
     labels: ['cultural', 'functionalism', 'geology', 'communism'],
     // The Barrandov hill (2026-11-14, user's call): the rocks and terraces, the film
@@ -474,7 +474,7 @@ export const PACKS = [
     slug: 'vrsovice',
     released: '2026-11-14T00:02:00+01:00',
     name: 'Vršovice',
-    localizedNames: { cz: 'Vršovice', zh: '弗尔绍维采' },
+    localizedNames: { cz: 'Vršovice', zh: '弗尔绍维采', de: 'Vršovice' },
     foil: '#2f6b3f',
     labels: ['church', 'functionalism', 'art-nouveau', 'factory'],
     // Only old Vršovice (2026-11-14, user's call): around Vršovické náměstí and
@@ -493,7 +493,7 @@ export const PACKS = [
     slug: 'jizni-mesto',
     released: '2026-11-14T00:02:00+01:00',
     name: 'Jižní Město',
-    localizedNames: { cz: 'Jižní Město', zh: '南城' },
+    localizedNames: { cz: 'Jižní Město', zh: '南城', de: 'Jižní Město' },
     foil: '#4f6d7a',
     labels: ['communism', 'brutalism', 'contemporary', 'castle and fortress'],
     // Háje and Chodov (2026-11-14): the estate from the Chodov fortress and
@@ -510,7 +510,7 @@ export const PACKS = [
     slug: 'porici',
     released: '2026-11-16T20:00:00+01:00',
     name: 'Poříčí',
-    localizedNames: { cz: 'Poříčí', zh: '波日奇' },
+    localizedNames: { cz: 'Poříčí', zh: '波日奇', de: 'Poříčí' },
     foil: '#5c4a2e',
     labels: ['medieval', 'church', 'functionalism', 'historicism'],
     // The vanished settlement of Poříčí (2026-11-16, user's call): between
@@ -530,7 +530,7 @@ export const PACKS = [
     slug: 'karlovo-namesti',
     released: '2026-11-16T22:00:00+01:00',
     name: 'Charles Square',
-    localizedNames: { cz: 'Karlovo náměstí', zh: '查理广场' },
+    localizedNames: { cz: 'Karlovo náměstí', zh: '查理广场', de: 'Karlsplatz' },
     foil: '#2e4f6b',
     labels: ['square', 'gothic', 'baroque', 'world-wars'],
     // Charles Square, the old Cattle Market, and what stands right by it
@@ -552,7 +552,7 @@ export const PACKS = [
     slug: 'josefov',
     released: '2026-11-16T21:40:00+01:00',
     name: 'Josefov',
-    localizedNames: { cz: 'Josefov', zh: '约瑟夫城' },
+    localizedNames: { cz: 'Josefov', zh: '约瑟夫城', de: 'Josefov' },
     foil: '#47406b',
     labels: ['jewish', 'medieval', 'historicism', 'art-nouveau'],
     // The old Jewish Town within its own katastrální území (2026-11-16, user's
@@ -571,7 +571,7 @@ export const PACKS = [
     slug: 'dvorakovo-nabrezi',
     released: '2026-11-17T17:40:00+01:00',
     name: 'Dvořák Embankment',
-    localizedNames: { cz: 'Dvořákovo nábřeží', zh: '德沃夏克河堤' },
+    localizedNames: { cz: 'Dvořákovo nábřeží', zh: '德沃夏克河堤', de: 'Dvořák-Ufer' },
     foil: '#2a5d73',
     labels: ['waterbody', 'bridge', 'brutalism', 'historicism'],
     // The buildings on the river itself, from the Faculty of Law to the Štefánik
@@ -594,7 +594,7 @@ export const PACKS = [
     slug: 'namesti-jana-palacha',
     released: '2026-11-17T19:30:00+01:00',
     name: 'Jan Palach Square',
-    localizedNames: { cz: 'Náměstí Jana Palacha', zh: '扬·帕拉赫广场' },
+    localizedNames: { cz: 'Náměstí Jana Palacha', zh: '扬·帕拉赫广场', de: 'Jan-Palach-Platz' },
     foil: '#6b2f3a',
     labels: ['square', 'cultural', 'communism', 'historicism'],
     // The square and what frames it (2026-11-17): the Rudolfinum with the Dvořák
@@ -612,7 +612,7 @@ export const PACKS = [
     slug: 'ujezd',
     released: '2026-11-17T20:30:00+01:00',
     name: 'Újezd',
-    localizedNames: { cz: 'Újezd', zh: '乌耶兹德' },
+    localizedNames: { cz: 'Újezd', zh: '乌耶兹德', de: 'Újezd' },
     foil: '#4f5d2f',
     labels: ['street', 'church', 'communism', 'early-modern'],
     // The street at the foot of Petřín and the old village it was named after
@@ -632,7 +632,7 @@ export const PACKS = [
     slug: 'maltezske-namesti',
     released: '2026-11-17T21:30:00+01:00',
     name: 'Malta Square',
-    localizedNames: { cz: 'Maltézské náměstí', zh: '马耳他广场' },
+    localizedNames: { cz: 'Maltézské náměstí', zh: '马耳他广场', de: 'Malteserplatz' },
     foil: '#8f2a2a',
     labels: ['square', 'church', 'palace', 'medieval'],
     // The Knights of St John's corner of the Lesser Town (2026-11-17): Our Lady
@@ -652,7 +652,7 @@ export const PACKS = [
     slug: 'andel',
     released: '2026-11-17T22:30:00+01:00',
     name: 'Anděl',
-    localizedNames: { cz: 'Anděl', zh: '安德尔' },
+    localizedNames: { cz: 'Anděl', zh: '安德尔', de: 'Anděl' },
     foil: '#3f6f7a',
     labels: ['contemporary', 'functionalism', 'transport', 'communism'],
     // The Smíchov crossroads and what grew around it (2026-11-17): Zlatý Anděl,
@@ -672,7 +672,7 @@ export const PACKS = [
     slug: 'stary-smichov',
     released: '2026-11-17T23:30:00+01:00',
     name: 'Old Smíchov',
-    localizedNames: { cz: 'Starý Smíchov', zh: '斯米霍夫老城中心' },
+    localizedNames: { cz: 'Starý Smíchov', zh: '斯米霍夫老城中心', de: 'Alt-Smíchov' },
     foil: '#7a4a2a',
     labels: ['square', 'historicism', 'art-nouveau', 'baroque'],
     // The old town centre of Smíchov (2026-11-17): Náměstí 14. října with St
@@ -694,7 +694,7 @@ export const PACKS = [
     slug: 'krizovnicke-namesti',
     released: '2026-11-18T12:00:00+01:00',
     name: 'Křižovnické Square',
-    localizedNames: { cz: 'Křižovnické náměstí', zh: '十字军骑士广场' },
+    localizedNames: { cz: 'Křižovnické náměstí', zh: '十字军骑士广场', de: 'Kreuzherrenplatz' },
     foil: '#3f6b5c',
     labels: ['square', 'baroque', 'church', 'gothic'],
     // The Old Town end of Charles Bridge (2026-11-18): the square itself (bridge
@@ -717,7 +717,7 @@ export const PACKS = [
     slug: 'mostecka',
     released: '2026-11-18T14:00:00+01:00',
     name: 'Mostecká',
-    localizedNames: { cz: 'Mostecká', zh: '大桥街' },
+    localizedNames: { cz: 'Mostecká', zh: '大桥街', de: 'Mostecká' },
     foil: '#7a3f4f',
     labels: ['street', 'baroque', 'gothic', 'palace'],
     // The Lesser Town bridgehead (2026-11-18): Mostecká from the bridge towers to
@@ -741,7 +741,7 @@ export const PACKS = [
     slug: 'vlasska',
     released: '2026-11-18T16:00:00+01:00',
     name: 'Vlašská',
-    localizedNames: { cz: 'Vlašská', zh: '意大利街' },
+    localizedNames: { cz: 'Vlašská', zh: '意大利街', de: 'Vlašská' },
     foil: '#8a5a2a',
     labels: ['street', 'embassy', 'baroque', 'communism'],
     // The street from Tržiště up to the Raoul Wallenberg promenade below Petřín
@@ -762,7 +762,7 @@ export const PACKS = [
     slug: 'nerudova',
     released: '2026-11-18T22:00:00+01:00',
     name: 'Nerudova',
-    localizedNames: { cz: 'Nerudova', zh: '聂鲁达街' },
+    localizedNames: { cz: 'Nerudova', zh: '聂鲁达街', de: 'Nerudova' },
     foil: '#4a5a8a',
     labels: ['street', 'embassy', 'baroque', 'palace'],
     // The steep street from Malostranské náměstí up to the bend into Ke Hradu
@@ -781,7 +781,7 @@ export const PACKS = [
     slug: 'male-namesti',
     released: '2026-11-19T00:50:00+01:00',
     name: 'Little Square',
-    localizedNames: { cz: 'Malé náměstí', zh: '小广场' },
+    localizedNames: { cz: 'Malé náměstí', zh: '小广场', de: 'Kleiner Ring' },
     foil: '#8a6a2a',
     labels: ['square', 'gothic', 'renaissance', 'historicism'],
     // The little triangular square beside the Old Town Hall, only what stands
@@ -799,7 +799,7 @@ export const PACKS = [
     slug: 'marianske-namesti',
     released: '2026-11-19T01:28:00+01:00',
     name: 'Marian Square',
-    localizedNames: { cz: 'Mariánské náměstí', zh: '圣母广场' },
+    localizedNames: { cz: 'Mariánské náměstí', zh: '圣母广场', de: 'Marienplatz' },
     foil: '#5a4a6e',
     labels: ['square', 'baroque', 'art-nouveau', 'sculpture'],
     // The square between the Klementinum and the New Town Hall (2026-11-19,
@@ -818,7 +818,7 @@ export const PACKS = [
     slug: 'ovocny-trh',
     released: '2026-11-19T01:40:00+01:00',
     name: 'Fruit Market',
-    localizedNames: { cz: 'Ovocný trh', zh: '水果市场' },
+    localizedNames: { cz: 'Ovocný trh', zh: '水果市场', de: 'Obstmarkt' },
     foil: '#8a4a3a',
     labels: ['square', 'medieval', 'classicism', 'cubism'],
     // The triangular square between Celetná and the Estates Theatre
@@ -836,7 +836,7 @@ export const PACKS = [
     slug: 'jindrisska',
     released: '2026-11-19T12:00:00+01:00',
     name: 'Jindřišská',
-    localizedNames: { cz: 'Jindřišská', zh: '圣亨利街' },
+    localizedNames: { cz: 'Jindřišská', zh: '圣亨利街', de: 'Jindřišská' },
     foil: '#5a6a3a',
     labels: ['street', 'gothic', 'art-nouveau', 'historicism'],
     // The street from Wenceslas Square to Senovážné náměstí (2026-11-19,
@@ -856,7 +856,7 @@ export const PACKS = [
     slug: 'celetna',
     released: '2026-11-19T19:00:00+01:00',
     name: 'Celetná',
-    localizedNames: { cz: 'Celetná', zh: '采列特纳街' },
+    localizedNames: { cz: 'Celetná', zh: '采列特纳街', de: 'Celetná' },
     foil: '#7a3a4a',
     labels: ['street', 'gothic', 'baroque', 'palace'],
     // The first stretch of the Royal Way, Old Town Square to the Powder Tower
@@ -878,7 +878,7 @@ export const PACKS = [
     slug: 'palackeho-namesti',
     released: '2026-11-20T12:00:00+01:00',
     name: 'Palacký Square',
-    localizedNames: { cz: 'Palackého náměstí', zh: '帕拉茨基广场' },
+    localizedNames: { cz: 'Palackého náměstí', zh: '帕拉茨基广场', de: 'Palacký-Platz' },
     foil: '#6b5a2e',
     labels: ['square', 'monument', 'national-revival', 'gothic'],
     // Where the New Town comes down to the river, on the site of old Podskalí
@@ -902,7 +902,7 @@ export const PACKS = [
     slug: 'branik',
     released: '2026-11-20T18:00:00+01:00',
     name: 'Braník',
-    localizedNames: { cz: 'Braník', zh: '布拉尼克' },
+    localizedNames: { cz: 'Braník', zh: '布拉尼克', de: 'Braník' },
     foil: '#3e6b5a',
     labels: ['village-and-town', 'factory', 'nature', 'baroque'],
     // Old Braník and what lies close by, not the whole katastrální území
@@ -923,7 +923,7 @@ export const PACKS = [
     slug: 'parizska',
     released: '2026-11-20T21:00:00+01:00',
     name: 'Pařížská',
-    localizedNames: { cz: 'Pařížská', zh: '巴黎大街' },
+    localizedNames: { cz: 'Pařížská', zh: '巴黎大街', de: 'Pařížská' },
     foil: '#6b4a5e',
     labels: ['street', 'art-nouveau', 'historicism', 'jewish'],
     // The boulevard cut through the Jewish Town around 1900, from Old Town
@@ -943,7 +943,7 @@ export const PACKS = [
     slug: 'nuselske-udoli',
     released: '2026-11-20T23:00:00+01:00',
     name: 'Nusle Valley',
-    localizedNames: { cz: 'Nuselské údolí', zh: '努斯莱山谷' },
+    localizedNames: { cz: 'Nuselské údolí', zh: '努斯莱山谷', de: 'Nusle-Tal' },
     foil: '#4a5a72',
     labels: ['bridge', 'communism', 'nature', 'gothic'],
     // The valley of the Botič under the Nusle Bridge and what stands on its
@@ -968,7 +968,7 @@ export const PACKS = [
     slug: 'namesti-miru',
     released: '2026-11-21T00:30:00+01:00',
     name: 'Náměstí Míru',
-    localizedNames: { cz: 'Náměstí Míru', zh: '和平广场' },
+    localizedNames: { cz: 'Náměstí Míru', zh: '和平广场', de: 'Náměstí Míru' },
     foil: '#7a5a3a',
     labels: ['square', 'church', 'historicism', 'art-nouveau'],
     // The heart of Vinohrady and the ring of buildings round it (2026-11-21,
@@ -988,7 +988,7 @@ export const PACKS = [
     slug: 'grebovka',
     released: '2026-11-21T02:00:00+01:00',
     name: 'Grébovka',
-    localizedNames: { cz: 'Grébovka (Havlíčkovy sady)', zh: '格雷波夫卡' },
+    localizedNames: { cz: 'Grébovka (Havlíčkovy sady)', zh: '格雷波夫卡', de: 'Grébovka' },
     foil: '#4a6b3a',
     labels: ['park', 'villa', 'historicism', 'nature'],
     // Moritz Gröbe's park, Havlíčkovy sady (2026-11-21, user's call): the villa,
@@ -1005,7 +1005,7 @@ export const PACKS = [
     slug: 'namesti-jiriho-z-podebrad',
     released: '2026-11-21T03:30:00+01:00',
     name: 'Jiřího z Poděbrad',
-    localizedNames: { cz: 'Jiřího z Poděbrad', zh: '伊日广场' },
+    localizedNames: { cz: 'Jiřího z Poděbrad', zh: '伊日广场', de: 'Jiřího z Poděbrad' },
     foil: '#5a3a5e',
     labels: ['square', 'church', 'communism', 'tower'],
     // The neighbourhood of Vinohrady and Žižkov around Jiřího z Poděbrad Square
@@ -1026,7 +1026,7 @@ export const PACKS = [
     slug: 'vitkov',
     released: '2026-11-21T12:00:00+01:00',
     name: 'Vítkov',
-    localizedNames: { cz: 'Vítkov', zh: '维特科夫山' },
+    localizedNames: { cz: 'Vítkov', zh: '维特科夫山', de: 'Vítkov' },
     foil: '#5e4a2a',
     labels: ['monument', 'medieval', 'world-wars', 'nature'],
     // Vítkov hill and a few cards at its foot (2026-11-21, user's call): the
@@ -1043,7 +1043,7 @@ export const PACKS = [
     slug: 'kralovska-zahrada',
     released: '2026-11-21T14:00:00+01:00',
     name: 'Royal Garden',
-    localizedNames: { cz: 'Královská zahrada', zh: '皇家花园' },
+    localizedNames: { cz: 'Královská zahrada', zh: '皇家花园', de: 'Königsgarten' },
     foil: '#3e6b4a',
     labels: ['park', 'renaissance', 'palace', 'monument'],
     // North of Prague Castle, across the Deer Moat (2026-11-21, user's call):
@@ -1067,7 +1067,7 @@ export const PACKS = [
     slug: 'dlouha',
     released: '2026-11-22T18:00:00+01:00',
     name: 'Dlouhá',
-    localizedNames: { cz: 'Dlouhá', zh: '长街' },
+    localizedNames: { cz: 'Dlouhá', zh: '长街', de: 'Dlouhá' },
     foil: '#8a4b2a',
     labels: ['street', 'medieval', 'renaissance', 'cultural'],
     // A street pack (2026-11-22, user's call): Old Town Square to Revoluční.
@@ -1084,7 +1084,7 @@ export const PACKS = [
     slug: 'klarov',
     released: '2026-11-22T21:00:00+01:00',
     name: 'Klárov',
-    localizedNames: { cz: 'Klárov', zh: '克拉洛夫' },
+    localizedNames: { cz: 'Klárov', zh: '克拉洛夫', de: 'Klárov' },
     foil: '#4a5a7a',
     labels: ['square', 'monument', 'world-wars', 'communism'],
     // The junction at the foot of the castle on the Malá Strana side
@@ -1109,7 +1109,7 @@ export const PACKS = [
     slug: 'stromovka-park',
     released: '2026-11-25T21:00:00+01:00',
     name: 'Stromovka',
-    localizedNames: { cz: 'Stromovka (Královská obora)', zh: '斯特罗莫夫卡' },
+    localizedNames: { cz: 'Stromovka (Královská obora)', zh: '斯特罗莫夫卡', de: 'Stromovka' },
     foil: '#2a5a40',
     labels: ['park', 'nature', 'early-modern', 'historicism'],
     // The Royal Game Reserve (2026-11-25, user's call): the park itself, the
@@ -1132,7 +1132,7 @@ export const PACKS = [
     slug: 'bubenec',
     released: '2026-11-25T23:00:00+01:00',
     name: 'Bubeneč',
-    localizedNames: { cz: 'Bubeneč', zh: '布贝内奇' },
+    localizedNames: { cz: 'Bubeneč', zh: '布贝内奇', de: 'Bubeneč' },
     foil: '#6b4a3a',
     labels: ['villa', 'embassy', 'square', 'world-wars'],
     // The villa and embassy quarter, the Prague 6 side of Bubeneč (2026-11-25,
@@ -1156,7 +1156,7 @@ export const PACKS = [
     slug: 'vystaviste-praha',
     released: '2026-11-25T23:30:00+01:00',
     name: 'Prague Exhibition Grounds',
-    localizedNames: { cz: 'Výstaviště Praha', zh: '布拉格展览中心' },
+    localizedNames: { cz: 'Výstaviště Praha', zh: '布拉格展览中心', de: 'Ausstellungsgelände Prag' },
     foil: '#7a3b52',
     labels: ['cultural', 'national-revival', 'historicism', 'communism'],
     // Výstaviště (2026-11-25, user's call): the 1891 exhibition grounds at
@@ -1174,7 +1174,7 @@ export const PACKS = [
     slug: 'troja',
     released: '2026-11-26T00:00:00+01:00',
     name: 'Troja',
-    localizedNames: { cz: 'Troja', zh: '特罗亚' },
+    localizedNames: { cz: 'Troja', zh: '特罗亚', de: 'Troja' },
     foil: '#5a6a2a',
     labels: ['park', 'nature', 'baroque', 'bridge'],
     // Troja (2026-11-26, user's call, new slug): the chateau and its garden,
@@ -1195,7 +1195,7 @@ export const PACKS = [
     slug: 'bohnice',
     released: '2026-11-26T01:00:00+01:00',
     name: 'Bohnice',
-    localizedNames: { cz: 'Bohnice', zh: '波赫尼采' },
+    localizedNames: { cz: 'Bohnice', zh: '波赫尼采', de: 'Bohnice' },
     foil: '#3e4a6b',
     labels: ['communism', 'municipal', 'nature', 'romanesque'],
     // Bohnice (2026-11-26, user's call): the old village, the psychiatric

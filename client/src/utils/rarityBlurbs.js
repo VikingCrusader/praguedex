@@ -32,4 +32,14 @@ export const RARITY_BLURB = {
     expedition: "布拉格市界以外的城堡、古镇和山野，近处的是银卡，稍远是琥珀卡，再远是铂金卡。离查理大桥越远，经验值越高，框上镶的石头会告诉你这一趟值多少：近处镶青铜，稍远一些镶珍珠，长途远行镶钻石。少数名气特别大的地方还会越级。",
     secret: "远方的一些地方，出名多半只因为一件历史事件，或者根本不在波希米亚。除了“城史”，它们哪儿都不露面，只站在所属的历史事件旁边，经验也比任何远征卡都多。",
   },
+  de: {
+    common: "Häufig nur für Prager Verhältnisse. Jede andere Stadt würde sie auf eine Postkarte drucken.",
+    rare: "Orte, nach denen du dich auf der Straße noch einmal umdrehst: Entweder haben sie eine ungewöhnliche Form, oder hinter ihnen steckt eine packende Geschichte.",
+    superior: "Eine Stufe über selten. Genauso auffällig, nur schwerer zu finden.",
+    epic: "Prachtvoll und üppig, meist eines der auffälligsten Gebäude im ganzen Viertel, mit einer Geschichte, die den Namen verdient.",
+    mythic: "Schwer zu finden, selten besucht und doch historisch oder kulturell bedeutend. Über diese Orte stolperst du nicht zufällig.",
+    legend: "Die prächtigsten Wahrzeichen Prags. Wer von einem beliebigen Aussichtspunkt über die Dächer schaut, sieht sie zuerst, und auf keiner Postkarte fehlen sie. Wer nicht hier war, war nicht wirklich in Prag.",
+    expedition: "Burgen, Altstädte und Landschaft jenseits der Stadtgrenze, in Silber, weiter draußen in Bernstein und noch weiter in Platin. Je weiter von der Karlsbrücke entfernt, desto mehr bringt die Karte, und der Stein im Rahmen verrät, was die Reise wert ist: Bronze für die nächsten, Perle etwas weiter, Diamant für die langen Fahrten. Ein paar besonders berühmte Orte springen eine Stufe vor.",
+    secret: "Ferne Orte, die vor allem wegen eines einzigen Ereignisses der Geschichte zählen oder außerhalb Böhmens liegen. Sie verstecken sich überall außer auf der Seite Geschichte, wo sie neben den Ereignissen stehen, zu denen sie gehören, und sie bringen mehr als jede Expedition.",
+  },
 };

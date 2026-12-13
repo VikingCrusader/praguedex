@@ -58,7 +58,7 @@ function Preview({ location, rect }) {
   const color = RARITY_VAR[rarity];
   const packs = full?.packs ?? [];
   const czech = lang !== 'cz' && location.localizedNames?.cz;
-  const labelName = (d) => convert(lang === 'zh' ? d.zh : lang === 'cz' ? d.cz : d.en);
+  const labelName = (d) => convert(d[lang] ?? d.en);
   const firstParagraph = description && (description[lang] || description.en || '').split('\n').map(p => p.trim()).find(Boolean);
 
   return createPortal(
@@ -137,7 +137,7 @@ function PackPreview({ pack, rect }) {
   const left = right + WIDTH <= window.innerWidth - EDGE ? right : Math.max(EDGE, rect.left - GAP - WIDTH);
 
   const czech = lang !== 'cz' && pack.localizedNames?.cz;
-  const labelName = (d) => convert(lang === 'zh' ? d.zh : lang === 'cz' ? d.cz : d.en);
+  const labelName = (d) => convert(d[lang] ?? d.en);
   const { total, collected = 0, unlocked, completed, unlockAt = 3, unlockXp, completeXp } = pack;
   const hint = total == null ? null
     : completed ? t('pack.hintDone')

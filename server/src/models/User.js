@@ -1,6 +1,6 @@
 import mongoose from 'mongoose';
 import bcrypt from 'bcryptjs';
-import { calculateLevel } from '../services/gamification.js';
+import { calculateLevel } from '../services/gamification.js';
 import { isAdmin } from '../utils/admin.js';
 
 const achievementSchema = new mongoose.Schema({
@@ -96,7 +96,7 @@ const userSchema = new mongoose.Schema({
   // follow the user to any device. null = never chosen.
   preferences: {
     theme:     { type: String, enum: ['dark', 'light', null], default: null },
-    lang:      { type: String, enum: ['en', 'cz', 'zh', null], default: null },
+    lang:      { type: String, enum: ['en', 'cz', 'zh', 'de', null], default: null },
     zhVariant: { type: String, enum: ['cn', 'tw', null], default: null },
     _id: false,
   },

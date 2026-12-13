@@ -8,7 +8,7 @@ export const locations = [
   {
     name: 'Chapel of St. Ludmila',
     slug: 'kaple-sv-ludmily',
-    localizedNames: { cz: 'Kaple sv. Ludmily', zh: '圣鲁德米拉小教堂' },
+    localizedNames: { cz: 'Kaple sv. Ludmily', zh: '圣鲁德米拉小教堂', de: "St.-Ludmila-Kapelle" },
     labels: ['church', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -37,7 +37,7 @@ Uvnitř stojí barokní pískovcová socha sv. Ludmily z let kolem 1710 až 1720
   {
     name: 'Chapel of St. Mary Magdalene',
     slug: 'kaple-sv-mari-magdaleny',
-    localizedNames: { cz: 'Kaple svaté Maří Magdaleny', zh: '圣玛利亚·玛达肋纳小教堂' },
+    localizedNames: { cz: 'Kaple svaté Maří Magdaleny', zh: '圣玛利亚·玛达肋纳小教堂', de: "St.-Maria-Magdalena-Kapelle" },
     labels: ['church'],
     district: 'Praha 1',
     quarter: 'Holešovice',
@@ -66,7 +66,7 @@ Všechna čtyři evangelia se shodují, že Marie Magdalská byla první svědky
   {
     name: 'Church of Our Lady on the Lawn',
     slug: 'church-of-our-lady-on-the-lawn',
-    localizedNames: { cz: 'Kostel Panny Marie Na trávníčku', zh: '草坪上的圣母教堂' },
+    localizedNames: { cz: 'Kostel Panny Marie Na trávníčku', zh: '草坪上的圣母教堂', de: "Liebfrauenkirche Na trávníčku" },
     labels: ['church', 'gothic'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -95,7 +95,7 @@ Založil ho Karel IV. roku 1360 spolu s klášterem servitů, řádu oddaného P
   {
     name: 'Prague Crossroads',
     slug: 'prague-crossroads',
-    localizedNames: { cz: 'Pražská křižovatka (Kostel sv. Anny)', zh: '布拉格十字路口（圣安妮教堂）' },
+    localizedNames: { cz: 'Pražská křižovatka (Kostel sv. Anny)', zh: '布拉格十字路口（圣安妮教堂）', de: "Pražská křižovatka" },
     labels: ['church', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -130,7 +130,7 @@ Holý gotický interiér s vysokými žebrovými klenbami a zlomky starých nás
   {
     name: 'Church of St. Cyril and St. Methodius',
     slug: 'church-st-cyril-methodius-karlin',
-    localizedNames: { cz: 'Kostel sv. Cyrila a Metoděje (Karlín)', zh: '圣西里尔和圣美多迪乌斯教堂（卡林）' },
+    localizedNames: { cz: 'Kostel sv. Cyrila a Metoděje (Karlín)', zh: '圣西里尔和圣美多迪乌斯教堂（卡林）', de: "St.-Kyrill-und-Method-Kirche" },
     labels: ['church', 'historicism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -159,7 +159,7 @@ Postaven byl v letech 1854 až 1863 podle návrhu Karla Rösnera a Vojtěcha Ign
   {
     name: 'Church of St. Ignatius',
     slug: 'kostel-sv-ignace',
-    localizedNames: { cz: 'Kostel sv. Ignáce', zh: '圣依纳爵教堂' },
+    localizedNames: { cz: 'Kostel sv. Ignáce', zh: '圣依纳爵教堂', de: "St.-Ignatius-Kirche" },
     labels: ['church', 'baroque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -188,7 +188,7 @@ Jezuité přišli do Prahy roku 1556 a brzy se stali hrotem katolické protirefo
   {
     name: 'Military Church of St. John of Nepomuk',
     slug: 'vojenskyy-kostel-sv-jana-nepomuckeho',
-    localizedNames: { cz: 'Vojenský kostel sv. Jana Nepomuckého', zh: '圣约翰·内波穆克军事教堂' },
+    localizedNames: { cz: 'Vojenský kostel sv. Jana Nepomuckého', zh: '圣约翰·内波穆克军事教堂', de: "Garnisonskirche St. Johann von Nepomuk" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -217,7 +217,7 @@ Postaven byl ve 20. letech 18. století, právě když úcta k Janu Nepomuckému
   {
     name: 'Church of St. Joseph (Náměstí Republiky)',
     slug: 'kostel-sv-josefa-namesti-republiky',
-    localizedNames: { cz: 'Kostel sv. Josefa (Náměstí Republiky)', zh: '圣约瑟夫教堂（共和国广场）' },
+    localizedNames: { cz: 'Kostel sv. Josefa (Náměstí Republiky)', zh: '圣约瑟夫教堂（共和国广场）', de: "St.-Josefs-Kirche (Josefsplatz)" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -246,7 +246,7 @@ Postaven byl v letech 1636 až 1653 pro kapucíny, přísné františkánské ř
   {
     name: 'Cathedral of St. Catherine of Alexandria',
     slug: 'chram-sv-kateriny',
-    localizedNames: { cz: 'Chrám sv. Kateřiny Alexandrijské', zh: '亚历山大的圣凯瑟琳大教堂' },
+    localizedNames: { cz: 'Chrám sv. Kateřiny Alexandrijské', zh: '亚历山大的圣凯瑟琳大教堂', de: "Katharinenkirche" },
     labels: ['church', 'baroque', 'gothic'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -281,7 +281,7 @@ Svatá Kateřina Alexandrijská byla podle legendy učená princezna, která v d
   {
     name: 'Church of St. Lawrence (Malá Strana)',
     slug: 'kostel-sv-vavrence-mala-strana',
-    localizedNames: { cz: 'Kostel sv. Vavřince (Malá Strana, Hellichova)', zh: '圣劳伦斯教堂（小城区）' },
+    localizedNames: { cz: 'Kostel sv. Vavřince (Malá Strana, Hellichova)', zh: '圣劳伦斯教堂（小城区）', de: "St.-Laurentius-Kirche (Kleinseite)" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -310,7 +310,7 @@ Kostel tu stál už ve středověku jako farní kostel malé osady Nebovidy pod 
   {
     name: 'Church of St. Matthias',
     slug: 'kostel-sv-mateje',
-    localizedNames: { cz: 'Kostel sv. Matěje', zh: '圣马提亚教堂' },
+    localizedNames: { cz: 'Kostel sv. Matěje', zh: '圣马提亚教堂', de: "St.-Matthias-Kirche" },
     labels: ['church', 'baroque'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -339,7 +339,7 @@ Podle pověsti tu kníže Boleslav II. založil roku 971 kostel poté, co ho v l
   {
     name: 'Church of St. Anne (Žižkov)',
     slug: 'kostel-sv-anny-zizkov',
-    localizedNames: { cz: 'Kostel sv. Anny (Žižkov)', zh: '圣安妮教堂（日什科夫）' },
+    localizedNames: { cz: 'Kostel sv. Anny (Žižkov)', zh: '圣安妮教堂（日什科夫）', de: "St.-Anna-Kirche (Žižkov)" },
     labels: ['church', 'art-nouveau'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -368,7 +368,7 @@ Podle pověsti tu kníže Boleslav II. založil roku 971 kostel poté, co ho v l
   {
     name: 'Church of St. Norbert',
     slug: 'kostel-sv-norberta',
-    localizedNames: { cz: 'Kostel sv. Norberta', zh: '圣诺伯特教堂' },
+    localizedNames: { cz: 'Kostel sv. Norberta', zh: '圣诺伯特教堂', de: "St.-Norbert-Kirche" },
     labels: ['church', 'historicism'],
     district: 'Praha 6',
     quarter: 'Střešovice',
@@ -403,7 +403,7 @@ Sám Norbert měl dramatický život. Narodil se kolem roku 1080 u Kolína nad R
   {
     name: 'Church of St. Procopius (Sladkovského náměstí)',
     slug: 'kostel-sv-prokopa-sladkovskeho',
-    localizedNames: { cz: 'Kostel sv. Prokopa (Sladkovského náměstí)', zh: '圣普罗科普教堂（斯拉德科夫斯凯广场）' },
+    localizedNames: { cz: 'Kostel sv. Prokopa (Sladkovského náměstí)', zh: '圣普罗科普教堂（斯拉德科夫斯凯广场）', de: "St.-Prokop-Kirche (Sladkovského náměstí)" },
     labels: ['church', 'historicism'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -432,7 +432,7 @@ Kostel navrhl Josef Mocker, architekt, který dostavoval katedrálu sv. Víta, a
   {
     name: 'Church of the Holy Spirit',
     slug: 'kostel-sv-ducha',
-    localizedNames: { cz: 'Kostel svatého Ducha', zh: '圣神教堂' },
+    localizedNames: { cz: 'Kostel svatého Ducha', zh: '圣神教堂', de: "Heilig-Geist-Kirche" },
     labels: ['church', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -461,7 +461,7 @@ Gotický kostel vznikl ve 14. století, kolem let 1346 až 1348, jako kostel kl�
   {
     name: 'Church of the Immaculate Conception',
     slug: 'kostel-neposkvrneneho-poceti',
-    localizedNames: { cz: 'Kostel Neposkvrněného početí Panny Marie', zh: '圣母无玷受孕教堂' },
+    localizedNames: { cz: 'Kostel Neposkvrněného početí Panny Marie', zh: '圣母无玷受孕教堂', de: "Kirche der Unbefleckten Empfängnis" },
     labels: ['church', 'contemporary'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -490,7 +490,7 @@ Strašnice jsou stará obec, ale až do vzniku Československa tu nebyla ani far
   {
     name: 'Monastery Church of Our Lady — U Kajetánů',
     slug: 'u-kajetanu',
-    localizedNames: { cz: 'Klášterní kostel Panny Marie — U Kajetánů', zh: '嘉耶当修道院圣母教堂' },
+    localizedNames: { cz: 'Klášterní kostel Panny Marie — U Kajetánů', zh: '嘉耶当修道院圣母教堂', de: "Klosterkirche Unserer Lieben Frau (Kajetaner)" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -519,7 +519,7 @@ Theatiny založili v Římě roku 1524 Gaetano da Thiene, později svatý Kajet�
   {
     name: 'Church of St. John of Nepomuk, Košíře',
     slug: 'kostel-sv-jana-nepomuckeho-kosire',
-    localizedNames: { cz: 'Kostel sv. Jana Nepomuckého (Košíře)', zh: '圣约翰·内波穆克教堂（科希热）' },
+    localizedNames: { cz: 'Kostel sv. Jana Nepomuckého (Košíře)', zh: '圣约翰·内波穆克教堂（科希热）', de: "St.-Johann-Nepomuk-Kirche (Košíře)" },
     labels: ['church', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Košíře',
@@ -548,7 +548,7 @@ Kostel navrhl architekt Jaroslav Čermák, kterého inspirovaly tehdejší nové
   {
     name: 'Folimanka Shelter',
     slug: 'kryt-folimanka',
-    localizedNames: { cz: 'Kryt Folimanka', zh: '弗利曼卡防空掩体' },
+    localizedNames: { cz: 'Kryt Folimanka', zh: '弗利曼卡防空掩体', de: "Schutzbunker Folimanka" },
     labels: ['underground', 'communism', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -577,7 +577,7 @@ V prvních letech studené války vybudovala komunistická vláda po celém Čes
   {
     name: 'Goethe-Institut Prag',
     slug: 'goethe-institut-prag',
-    localizedNames: { cz: 'Goethe-Institut Praha', zh: '布拉格歌德学院' },
+    localizedNames: { cz: 'Goethe-Institut Praha', zh: '布拉格歌德学院', de: "Goethe-Institut Prag" },
     labels: ['cultural'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -606,7 +606,7 @@ Ten příběh zahrnuje německy mluvící středověké osadníky a společnou, 
   {
     name: 'Grömling Palace',
     slug: 'palac-gromlingovsky',
-    localizedNames: { cz: 'Palác Grömlingovský', zh: '格罗姆林宫' },
+    localizedNames: { cz: 'Palác Grömlingovský', zh: '格罗姆林宫', de: "Palais Grömling" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -635,7 +635,7 @@ Palác byl postaven v 70. a 80. letech 18. století pro advokáta Karla Grömlin
   {
     name: 'Hagibor',
     slug: 'hagibor',
-    localizedNames: { cz: 'Hagibor', zh: '哈吉博尔' },
+    localizedNames: { cz: 'Hagibor', zh: '哈吉博尔', de: "Sozialzentrum Hagibor" },
     labels: ['world-wars', 'hidden-gem'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -664,7 +664,7 @@ Pražská židovská obec tu roku 1911 otevřela nemocnici a chorobinec. Vedle n
   {
     name: 'Hanavský Pavilon',
     slug: 'hanavsky-pavilon',
-    localizedNames: { cz: 'Hanavský Pavilon', zh: '哈纳夫斯基亭' },
+    localizedNames: { cz: 'Hanavský Pavilon', zh: '哈纳夫斯基亭', de: "Hanauer Pavillon" },
     labels: ['historicism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -699,7 +699,7 @@ Jubilejní výstava zanechala Praze i několik dalších trvalých darů, mezi n
   {
     name: 'Havlíčkovo náměstí',
     slug: 'havlickovo-namesti',
-    localizedNames: { cz: 'Havlíčkovo náměstí', zh: '哈夫利切科广场' },
+    localizedNames: { cz: 'Havlíčkovo náměstí', zh: '哈夫利切科广场', de: "Havlíček-Platz" },
     labels: ['square', 'national-revival'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -728,7 +728,7 @@ Havlíček byl nejvlivnějším českým novinářem revolučních let kolem rok
   {
     name: 'Holešovice Docks',
     slug: 'holesovice-docks',
-    localizedNames: { cz: 'Holešovické přístaviště', zh: '霍莱绍维采码头' },
+    localizedNames: { cz: 'Holešovické přístaviště', zh: '霍莱绍维采码头', de: "Hafen Holleschowitz" },
     labels: ['waterbody', 'national-revival'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -757,7 +757,7 @@ Přístavní bazén byl vyhlouben v 90. letech 19. století a na počátku 20. s
   {
     name: 'Holešovice Brewery',
     slug: 'holesovicky-pivovar',
-    localizedNames: { cz: 'Holešovický pivovar', zh: '霍莱绍维采啤酒厂' },
+    localizedNames: { cz: 'Holešovický pivovar', zh: '霍莱绍维采啤酒厂', de: "Brauerei Holleschowitz" },
     labels: ['brewery', 'factory', 'historicism', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -786,7 +786,7 @@ Založili ho roku 1895 majitelé starých pražských várečných práv, měš�
   {
     name: 'Hospital of the Sisters of Mercy of St. Charles Borromeo',
     slug: 'nemocnice-milosrdnych-sester',
-    localizedNames: { cz: 'Nemocnice Milosrdných sester sv. Karla Boromejského', zh: '圣博罗梅乌仁慈姐妹医院' },
+    localizedNames: { cz: 'Nemocnice Milosrdných sester sv. Karla Boromejského', zh: '圣博罗梅乌仁慈姐妹医院', de: "Krankenhaus der Barmherzigen Schwestern vom hl. Karl Borromäus" },
     labels: ['hospital', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -821,7 +821,7 @@ Svatý Karel Boromejský (1538–1584) byl milánským arcibiskupem, připomína
   {
     name: 'U Zlatého tygra',
     slug: 'u-zlateho-tygra',
-    localizedNames: { cz: 'U Zlatého tygra', zh: '金虎酒馆' },
+    localizedNames: { cz: 'U Zlatého tygra', zh: '金虎酒馆', de: "U Zlatého tygra" },
     labels: ['restaurants-and-cafes', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -850,7 +850,7 @@ Pivo se v tomto domě čepuje po staletí, ale novodobou slávu mu přinesl Hrab
   {
     name: 'Castle Square Viewpoint',
     slug: 'vyhlidka-hradcanske-namesti',
-    localizedNames: { cz: 'Vyhlídka na Hradčanském náměstí', zh: '城堡广场观景台' },
+    localizedNames: { cz: 'Vyhlídka na Hradčanském náměstí', zh: '城堡广场观景台', de: "Aussichtspunkt am Hradschiner Platz" },
     labels: ['viewpoint', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -885,7 +885,7 @@ Od zábradlí na okraji náměstí leží město u vašich nohou: zelená kupole
   {
     name: 'Hrzán Palace',
     slug: 'hrzansky-palac',
-    localizedNames: { cz: 'Hrzánský palác', zh: '赫尔赞斯基宫' },
+    localizedNames: { cz: 'Hrzánský palác', zh: '赫尔赞斯基宫', de: "Palais Hrzán" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -914,7 +914,7 @@ Na barokních Hradčanech nebyla blízkost Hradu jen otázkou vkusu, ale politik
   {
     name: 'Vršovice Hussite Hall',
     slug: 'husuv-sbor-vrsovice',
-    localizedNames: { cz: 'Husův sbor ve Vršovicích', zh: '弗尔绍维采胡斯集会堂' },
+    localizedNames: { cz: 'Husův sbor ve Vršovicích', zh: '弗尔绍维采胡斯集会堂', de: "Hussitisches Gemeindehaus Vršovice" },
     labels: ['church', 'functionalism'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -943,7 +943,7 @@ Církev československá husitská vznikla v lednu 1920, krátce po vzniku Česk
   {
     name: 'Theatre Hybernia',
     slug: 'divadlo-hybernia',
-    localizedNames: { cz: 'Divadlo Hybernia', zh: '希伯尼亚剧院' },
+    localizedNames: { cz: 'Divadlo Hybernia', zh: '希伯尼亚剧院', de: "Theater Hybernia" },
     labels: ['theatre', 'classicism', 'cultural'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -972,7 +972,7 @@ Za anglické protestantské vlády byly katolické řády v Irsku potlačovány 
   {
     name: 'Jan Palach Memorial — House of the Son and House of the Mother',
     slug: 'pamatnik-jana-palacha-sousosi',
-    localizedNames: { cz: 'Památník Jana Palacha — sousoší Dům syna a Dům matky', zh: '扬·帕拉赫纪念碑——子之家与母之家' },
+    localizedNames: { cz: 'Památník Jana Palacha — sousoší Dům syna a Dům matky', zh: '扬·帕拉赫纪念碑——子之家与母之家', de: "Jan-Palach-Denkmal – Haus des Sohnes und Haus der Mutter" },
     labels: ['monument', 'communism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1001,7 +1001,7 @@ On 16 January 1969, five months after Soviet-led armies had crushed the Prague S
   {
     name: 'Klausen Synagogue',
     slug: 'klausova-synagoga',
-    localizedNames: { cz: 'Klausová synagoga', zh: '克劳斯犹太会堂' },
+    localizedNames: { cz: 'Klausová synagoga', zh: '克劳斯犹太会堂', de: "Klausensynagoge" },
     labels: ['jewish', 'church', 'museum', 'baroque'],
     district: 'Praha 1',
     quarter: 'Josefov',
@@ -1030,7 +1030,7 @@ Jméno pochází z německého Klaus, malého domu modlitby a studia. Koncem 16.
   {
     name: 'Jindřišská Tower',
     slug: 'jindrisska-vez',
-    localizedNames: { cz: 'Jindřišská věž', zh: '圣亨利钟楼' },
+    localizedNames: { cz: 'Jindřišská věž', zh: '圣亨利钟楼', de: "Heinrichsturm" },
     labels: ['tower', 'gothic'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -1059,7 +1059,7 @@ Postavena byla ve druhé polovině 15. století, kdy kostel potřeboval pořádn
   {
     name: "Kafka's House",
     slug: 'kafkuv-dum',
-    localizedNames: { cz: 'Kafkův dům', zh: '卡夫卡故居' },
+    localizedNames: { cz: 'Kafkův dům', zh: '卡夫卡故居', de: "Kafka-Haus" },
     labels: ['house', 'cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1088,7 +1088,7 @@ Původní dům byl zbořen kolem roku 1897 při velké asanaci Josefova a přež
   {
     name: 'Kajetánka Park',
     slug: 'kajetanka-park',
-    localizedNames: { cz: 'Park Kajetánka a Nová Vila Kajetánka', zh: '卡耶坦卡公园' },
+    localizedNames: { cz: 'Park Kajetánka a Nová Vila Kajetánka', zh: '卡耶坦卡公园', de: "Park Kajetánka und Neue Villa Kajetánka" },
     labels: ['park', 'villa', 'cafe', 'nature', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -1117,7 +1117,7 @@ Theatini, řád kněží založený v Itálii v 16. století, přišli do Prahy 
   {
     name: 'Karolinum',
     slug: 'karolinum',
-    localizedNames: { cz: 'Karolinum', zh: '卡罗利努姆' },
+    localizedNames: { cz: 'Karolinum', zh: '卡罗利努姆', de: "Karolinum" },
     labels: ['academy', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1146,7 +1146,7 @@ Karel IV. získal souhlas papeže a roku 1348 založil univerzitu, která během
   {
     name: 'KodlContemporary',
     slug: 'kodl-contemporary',
-    localizedNames: { cz: 'KodlContemporary', zh: '科德尔当代艺术空间' },
+    localizedNames: { cz: 'KodlContemporary', zh: '科德尔当代艺术空间', de: "KodlContemporary" },
     labels: ['cultural', 'museum'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1175,7 +1175,7 @@ Kodlovi se po roce 1989 proslavili svou galerií a aukční síní, která pomá
   {
     name: 'KOH-I-NOOR',
     slug: 'koh-i-noor',
-    localizedNames: { cz: 'KOH-I-NOOR', zh: '光之山按扣厂' },
+    localizedNames: { cz: 'KOH-I-NOOR', zh: '光之山按扣厂', de: "KOH-I-NOOR" },
     labels: ['factory', 'hidden-gem'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -1204,7 +1204,7 @@ Firmu založil roku 1902 Jindřich Waldes, vynalézavý podnikatel, který zmech
   {
     name: 'Koruna Palace',
     slug: 'palac-koruna',
-    localizedNames: { cz: 'Palác Koruna', zh: '科鲁纳宫' },
+    localizedNames: { cz: 'Palác Koruna', zh: '科鲁纳宫', de: "Palais Koruna" },
     labels: ['cultural', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -1239,7 +1239,7 @@ V listopadu 1989 zaplnily davy sametové revoluce náměstí přímo před ním 
   {
     name: 'Residence of the Mayor of Prague',
     slug: 'rezidence-primatora',
-    localizedNames: { cz: 'Rezidence primátora hlavního města Prahy', zh: '布拉格市长官邸' },
+    localizedNames: { cz: 'Rezidence primátora hlavního města Prahy', zh: '布拉格市长官邸', de: "Residenz des Primators und Prager Stadtbibliothek" },
     labels: ['municipal'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1274,7 +1274,7 @@ Praha má jediného primátora teprve od roku 1784, kdy císař Josef II. spojil
   {
     name: 'City Gallery Prague — Bílek Villa',
     slug: 'bilkova-vila',
-    localizedNames: { cz: 'Galerie hlavního města Prahy – Bílkova vila', zh: '布拉格市立美术馆——比尔克别墅' },
+    localizedNames: { cz: 'Galerie hlavního města Prahy – Bílkova vila', zh: '布拉格市立美术馆——比尔克别墅', de: "Bílek-Villa" },
     labels: ['villa', 'cultural', 'museum', 'art-nouveau'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -1303,7 +1303,7 @@ František Bílek (1872–1941) byl sochař, grafik a architekt spojovaný s če
   {
     name: 'Strašnice Crematorium',
     slug: 'strasnice-crematorium',
-    localizedNames: { cz: 'Krematorium Strašnice', zh: '斯特拉什尼采火葬场' },
+    localizedNames: { cz: 'Krematorium Strašnice', zh: '斯特拉什尼采火葬场', de: "Krematorium Strašnice" },
     labels: ['cemetery', 'municipal', 'communism', 'functionalism', 'world-wars'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -1338,7 +1338,7 @@ Za nacistické okupace tu byla zpopelněna těla mnoha popravených odbojářů 
   {
     name: 'Dolní Počernice Chateau',
     slug: 'zamek-dolni-pocernice',
-    localizedNames: { cz: 'Zámek Dolní Počernice', zh: '多尔尼波切尔尼采城堡' },
+    localizedNames: { cz: 'Zámek Dolní Počernice', zh: '多尔尼波切尔尼采城堡', de: "Schloss Dolní Počernice" },
     labels: ['chateau', 'nature', 'renaissance'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -1367,7 +1367,7 @@ Začínal jako středověká tvrz, poprvé doložená roku 1401. Byl přestavěn
   {
     name: "Křižík's Fountain",
     slug: 'krizikova-fontana',
-    localizedNames: { cz: 'Křižíkova fontána', zh: '克日日克喷泉' },
+    localizedNames: { cz: 'Křižíkova fontána', zh: '克日日克喷泉', de: "Křižík-Fontäne" },
     labels: ['fountain', 'cafe', 'national-revival'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -1396,7 +1396,7 @@ Postavil ji pro Jubilejní výstavu roku 1891 František Křižík, vynálezce a
   {
     name: 'epet ARENA',
     slug: 'epet-arena',
-    localizedNames: { cz: 'epet ARENA', zh: 'epet竞技场' },
+    localizedNames: { cz: 'epet ARENA', zh: 'epet竞技场', de: "epet ARENA" },
     labels: ['sports', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -1425,7 +1425,7 @@ Sparta začala na Letné hrát na počátku 20. století a dřevěný stadion tu
   {
     name: 'Letná Chateau',
     slug: 'letensky-zamecek',
-    localizedNames: { cz: 'Letenský zámeček', zh: '莱特纳城堡' },
+    localizedNames: { cz: 'Letenský zámeček', zh: '莱特纳城堡', de: "Letná-Schlösschen" },
     labels: ['restaurants-and-cafes', 'historicism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -1454,7 +1454,7 @@ Budovu navrhl architekt Vojtěch Ignác Ullmann roku 1863 jako restauraci na nov
   {
     name: 'Letná Water Tower',
     slug: 'vodarenska-vez-letna',
-    localizedNames: { cz: 'Vodárenská věž na Letné', zh: '莱特纳水塔' },
+    localizedNames: { cz: 'Vodárenská věž na Letné', zh: '莱特纳水塔', de: "Wasserturm auf der Letná" },
     labels: ['tower', 'historicism'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -1483,7 +1483,7 @@ Věž navrhl Jindřich Fialka a pro město byla postavena v malebném novoromán
   {
     name: 'Lilith (David Černý)',
     slug: 'lilith-david-cerny',
-    localizedNames: { cz: 'Lilith (David Černý)', zh: '莉莉丝（大卫·切尔尼）' },
+    localizedNames: { cz: 'Lilith (David Černý)', zh: '莉莉丝（大卫·切尔尼）', de: "Lilith (David Černý)" },
     labels: ['sculpture'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -1518,7 +1518,7 @@ Dílo je pro Černého typické, jeho veřejné umění v Praze zahrnuje otočno
   {
     name: 'Lyčkovo Square (Intelligence Statue)',
     slug: 'lyckovo-namesti-inteligence',
-    localizedNames: { cz: 'Lyčkovo náměstí (Socha Inteligence)', zh: '利奇科夫广场（智慧雕像）' },
+    localizedNames: { cz: 'Lyčkovo náměstí (Socha Inteligence)', zh: '利奇科夫广场（智慧雕像）', de: "Lyčkovo-Platz (Statue der Intelligenz)" },
     labels: ['square', 'sculpture', 'park', 'world-wars', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -1547,7 +1547,7 @@ Sochu vytvořil kolem roku 1910 Josef Mařatka, jeden z předních českých soc
   {
     name: 'Museum of Literature',
     slug: 'muzeum-literatury',
-    localizedNames: { cz: 'Muzeum literatury – Památník národního písemnictví', zh: '文学博物馆——国家文学纪念馆' },
+    localizedNames: { cz: 'Muzeum literatury – Památník národního písemnictví', zh: '文学博物馆——国家文学纪念馆', de: "Literaturmuseum" },
     labels: ['museum', 'cultural', 'villa'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -1576,7 +1576,7 @@ Instituce vznikla na počátku 50. let, kdy komunistický stát převzal Strahov
   {
     name: 'Old Wastewater Treatment Plant (Bubeneč)',
     slug: 'stara-cistirna-odpadnich-vod',
-    localizedNames: { cz: 'Stará čistírna odpadních vod v Bubenči', zh: '布贝内奇老污水处理厂' },
+    localizedNames: { cz: 'Stará čistírna odpadních vod v Bubenči', zh: '布贝内奇老污水处理厂', de: "Alte Kläranlage (Bubentsch)" },
     labels: ['factory'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -1605,7 +1605,7 @@ The plant was built between 1901 and 1906 as the final piece of Prague's first m
   {
     name: 'Academy of Fine Arts in Prague',
     slug: 'akademie-vytvarnych-umeni',
-    localizedNames: { cz: 'Akademie výtvarných umění v Praze', zh: '布拉格美术学院' },
+    localizedNames: { cz: 'Akademie výtvarných umění v Praze', zh: '布拉格美术学院', de: "Akademie der Bildenden Künste Prag" },
     labels: ['academy', 'cultural', 'historicism'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -1634,7 +1634,7 @@ Akademie vznikla z podnětu Společnosti vlasteneckých přátel umění a výuk
   {
     name: 'Church of St. Gothard',
     slug: 'kostel-svateho-gotharda',
-    localizedNames: { cz: 'Kostel svatého Gotharda', zh: '圣哥达教堂' },
+    localizedNames: { cz: 'Kostel svatého Gotharda', zh: '圣哥达教堂', de: "St.-Gotthard-Kirche" },
     labels: ['church', 'classicism'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -1663,7 +1663,7 @@ Devotion to St. Gothard, an 11th-century Bavarian abbot, came to Bohemia with Be
   {
     name: 'Ministry of Education, Youth and Sports',
     slug: 'ministerstvo-skolstvi',
-    localizedNames: { cz: 'Ministerstvo školství, mládeže a tělovýchovy', zh: '捷克教育、青年和体育部' },
+    localizedNames: { cz: 'Ministerstvo školství, mládeže a tělovýchovy', zh: '捷克教育、青年和体育部', de: "Ministerium für Bildung, Jugend und Sport" },
     labels: ['palace', 'municipal', 'classicism'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -1692,7 +1692,7 @@ Na místě stály původně samostatné renesanční měšťanské domy. Kolem r
   {
     name: 'Modřany Vineyard',
     slug: 'modranska-vinice',
-    localizedNames: { cz: 'Modřanská vinice', zh: '摩德拉尼葡萄园' },
+    localizedNames: { cz: 'Modřanská vinice', zh: '摩德拉尼葡萄园', de: "Weinberg Modřany" },
     labels: ['vineyard', 'nature', 'cafe', 'hidden-gem'],
     district: 'Praha 12',
     quarter: 'Modřany',
@@ -1721,7 +1721,7 @@ Podle záznamů daroval vinici roku 1178 Vyšehradské kapitule kníže Soběsla
   {
     name: 'Strahov Dormitories',
     slug: 'koleje-strahov',
-    localizedNames: { cz: 'Koleje Strahov (ČVUT)', zh: '斯特拉霍夫学生宿舍（布拉格技术大学）' },
+    localizedNames: { cz: 'Koleje Strahov (ČVUT)', zh: '斯特拉霍夫学生宿舍（布拉格技术大学）', de: "Studentenwohnheime Strahov" },
     labels: ['academy', 'communism'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -1756,7 +1756,7 @@ Večer 31. října 1967, po dalším výpadku proudu, vyšlo z kolejí asi 1 500
   {
     name: 'House of the Black Madonna',
     slug: 'dum-u-cerne-matky-bozi',
-    localizedNames: { cz: 'Dům U Černé Matky Boží', zh: '黑圣母之屋' },
+    localizedNames: { cz: 'Dům U Černé Matky Boží', zh: '黑圣母之屋', de: "Haus zur Schwarzen Muttergottes" },
     labels: ['cubism', 'cultural', 'commercial', 'museum'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1785,7 +1785,7 @@ Navrhl ho mladý architekt Josef Gočár pro obchodníka jako obchodní dům. Ž
   {
     name: 'Josef Sudek Gallery',
     slug: 'galerie-josefa-sudka',
-    localizedNames: { cz: 'Galerie Josefa Sudka', zh: '约瑟夫·苏德克画廊' },
+    localizedNames: { cz: 'Galerie Josefa Sudka', zh: '约瑟夫·苏德克画廊', de: "Josef-Sudek-Galerie" },
     labels: ['museum', 'cultural', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -1814,7 +1814,7 @@ Ateliér se skleněnou střechou byl postaven v 19. století a na začátku 20. 
   {
     name: 'Ctěnice Chateau',
     slug: 'zamecky-areal-ctenice',
-    localizedNames: { cz: 'Zámecký areál Ctěnice', zh: '采特尼采城堡区' },
+    localizedNames: { cz: 'Zámecký areál Ctěnice', zh: '采特尼采城堡区', de: "Schloss Ctěnice" },
     labels: ['chateau', 'museum', 'classicism'],
     district: 'Praha 19',
     quarter: 'Vinoř',
@@ -1843,7 +1843,7 @@ Poprvé jsou doloženy roku 1372, kdy stávající gotickou tvrz koupil jeden pr
   {
     name: 'Podskalí Customs House at Výtoň',
     slug: 'podskalska-celnice-na-vytoni',
-    localizedNames: { cz: 'Podskalská celnice Na Výtoni', zh: '维托尼关税站' },
+    localizedNames: { cz: 'Podskalská celnice Na Výtoni', zh: '维托尼关税站', de: "Podskaler Zollhaus am Výtoň" },
     labels: ['museum', 'gothic'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -1872,7 +1872,7 @@ Podskalí, místo „pod skalou“, byla osada pod Vyšehradem poprvé zmíněn�
   {
     name: 'Villa Müller',
     slug: 'mullerova-vila',
-    localizedNames: { cz: 'Müllerova vila', zh: '穆勒别墅' },
+    localizedNames: { cz: 'Müllerova vila', zh: '穆勒别墅', de: "Villa Müller" },
     labels: ['villa', 'cultural', 'museum', 'functionalism'],
     district: 'Praha 6',
     quarter: 'Střešovice',
@@ -1901,7 +1901,7 @@ Loos navrhl dům pro Františka Müllera, spolumajitele velké stavební firmy, 
   {
     name: 'Villa Rothmayer',
     slug: 'rothmayerova-vila',
-    localizedNames: { cz: 'Rothmayerova vila', zh: '罗特迈耶别墅' },
+    localizedNames: { cz: 'Rothmayerova vila', zh: '罗特迈耶别墅', de: "Villa Rothmayer" },
     labels: ['villa', 'cultural', 'museum', 'functionalism', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -1930,7 +1930,7 @@ Rothmayer navrhl mnoho detailů Plečnikových prací na hradě, od schodišť p
   {
     name: 'Ministry of Industry and Trade',
     slug: 'ministerstvo-prumyslu-a-obchodu',
-    localizedNames: { cz: 'Ministerstvo průmyslu a obchodu České republiky', zh: '捷克工业与贸易部' },
+    localizedNames: { cz: 'Ministerstvo průmyslu a obchodu České republiky', zh: '捷克工业与贸易部', de: "Ministerium für Industrie und Handel" },
     labels: ['municipal'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1959,7 +1959,7 @@ Navrhl ji architekt Josef Fanta, známý hlavně secesním hlavním nádražím,
   {
     name: 'Fourteen Hearts Memorial',
     slug: 'pamatnik-ctrnact-srdci',
-    localizedNames: { cz: 'Památník Čtrnáct srdcí', zh: '十四颗心纪念碑' },
+    localizedNames: { cz: 'Památník Čtrnáct srdcí', zh: '十四颗心纪念碑', de: "Denkmal der Vierzehn Herzen" },
     labels: ['monument', 'square', 'communism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -1994,7 +1994,7 @@ Motiv střelce nebyl nikdy plně vysvětlen. Zůstal jen tento kámen, čtrnáct
   {
     name: 'Convent of St. Agnes of Bohemia',
     slug: 'klaster-sv-anezky-ceske',
-    localizedNames: { cz: 'Klášter sv. Anežky České', zh: '圣阿格尼丝修道院' },
+    localizedNames: { cz: 'Klášter sv. Anežky České', zh: '圣阿格尼丝修道院', de: "Agneskloster" },
     labels: ['monastery', 'museum', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -2023,7 +2023,7 @@ Anežka (1211–1282) byla nejmladší dcerou krále Přemysla Otakara I. a na p
   {
     name: 'Wallenstein Riding School',
     slug: 'valdstejnska-jizdarna',
-    localizedNames: { cz: 'Valdštejnská jízdárna', zh: '华伦斯坦骑术学校' },
+    localizedNames: { cz: 'Valdštejnská jízdárna', zh: '华伦斯坦骑术学校', de: "Wallenstein-Reitschule" },
     labels: ['museum', 'academy', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -2052,7 +2052,7 @@ Palác byl postaven ve 20. letech 17. století pro Albrechta z Valdštejna, čes
   {
     name: 'Mánes Gallery',
     slug: 'galerie-manes',
-    localizedNames: { cz: 'Galerie Mánes', zh: '马奈斯画廊' },
+    localizedNames: { cz: 'Galerie Mánes', zh: '马奈斯画廊', de: "Galerie Mánes" },
     labels: ['cultural', 'museum', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -2081,7 +2081,7 @@ Postavil ji v letech 1927 až 1930 architekt Otakar Novotný pro Spolek výtvarn
   {
     name: 'Sternberg Palace',
     slug: 'sternbersky-palac',
-    localizedNames: { cz: 'Šternberský palác', zh: '什切尔恩贝格宫' },
+    localizedNames: { cz: 'Šternberský palác', zh: '什切尔恩贝格宫', de: "Palais Sternberg" },
     labels: ['palace', 'museum', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -2110,7 +2110,7 @@ Palác byl postaven kolem roku 1700 pro hraběte Václava Vojtěcha ze Šternber
   {
     name: 'Antonín Dvořák Museum',
     slug: 'muzeum-antonina-dvoraka',
-    localizedNames: { cz: 'Muzeum Antonína Dvořáka', zh: '安东宁·德沃夏克博物馆' },
+    localizedNames: { cz: 'Muzeum Antonína Dvořáka', zh: '安东宁·德沃夏克博物馆', de: "Dvořák-Museum (Villa Amerika)" },
     labels: ['museum', 'villa', 'baroque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -2139,7 +2139,7 @@ Vilu postavil v letech 1717 až 1720 Kilián Ignác Dientzenhofer, největší p
   {
     name: 'National Museum Lapidarium',
     slug: 'lapidarium-narodniho-muzea',
-    localizedNames: { cz: 'Lapidárium Národního muzea', zh: '国家博物馆石雕陈列馆' },
+    localizedNames: { cz: 'Lapidárium Národního muzea', zh: '国家博物馆石雕陈列馆', de: "Lapidarium des Nationalmuseums" },
     labels: ['museum', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -2174,7 +2174,7 @@ Muzeum je malé a málokdy přeplněné a sochy si tu můžete prohlédnout mnoh
   {
     name: 'Nebozízek Restaurant',
     slug: 'restaurace-nebozizek',
-    localizedNames: { cz: 'Restaurace Nebozízek', zh: '内博济泽克餐厅' },
+    localizedNames: { cz: 'Restaurace Nebozízek', zh: '内博济泽克餐厅', de: "Restaurant Nebozízek" },
     labels: ['restaurants-and-cafes'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -2203,7 +2203,7 @@ Vinice se jmenovala Na Nebozezu, snad podle cesty, která se vinula do strmého 
   {
     name: 'Negrelli Viaduct',
     slug: 'negrelliho-viadukt',
-    localizedNames: { cz: 'Negrelliho viadukt', zh: '内格雷利高架桥' },
+    localizedNames: { cz: 'Negrelliho viadukt', zh: '内格雷利高架桥', de: "Negrelli-Viadukt" },
     labels: ['bridge', 'transport', 'national-revival'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -2232,7 +2232,7 @@ Postaven byl v letech 1846 až 1850 pro železnici z Vídně přes Prahu do Drá
   {
     name: 'Nikola Tesla Monument',
     slug: 'pomnik-nikoly-tesly',
-    localizedNames: { cz: 'Pomník Nikoly Tesly', zh: '尼古拉·特斯拉纪念碑' },
+    localizedNames: { cz: 'Pomník Nikoly Tesly', zh: '尼古拉·特斯拉纪念碑', de: "Nikola-Tesla-Denkmal" },
     labels: ['monument', 'sculpture'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -2261,7 +2261,7 @@ Tesla přijel do Prahy roku 1880 na naléhání svého strýce a jeden semestr n
   {
     name: 'Nová Spirála',
     slug: 'nova-spirala',
-    localizedNames: { cz: 'Nová Spirála', zh: '新螺旋剧院' },
+    localizedNames: { cz: 'Nová Spirála', zh: '新螺旋剧院', de: "Nová Spirála" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -2290,7 +2290,7 @@ Budova byla nejprve panoramatickým kinem na výstavišti. Pro Jubilejní výsta
   {
     name: 'Nusle Brewery',
     slug: 'nuselsky-pivovar',
-    localizedNames: { cz: 'Nuselský pivovar', zh: '努斯莱啤酒厂' },
+    localizedNames: { cz: 'Nuselský pivovar', zh: '努斯莱啤酒厂', de: "Brauerei Nusle" },
     labels: ['brewery', 'factory'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -2319,7 +2319,7 @@ Založil ho roku 1694 hrabě Jan Josef z Vrtby, majitel nuselského panství, a 
   {
     name: 'Mihulka Powder Tower',
     slug: 'prasna-vez-mihulka',
-    localizedNames: { cz: 'Prašná věž Mihulka', zh: '米胡尔卡火药塔' },
+    localizedNames: { cz: 'Prašná věž Mihulka', zh: '米胡尔卡火药塔', de: "Pulverturm Mihulka" },
     labels: ['tower', 'museum', 'gothic'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -2348,7 +2348,7 @@ Postavena byla koncem 15. století, když král Vladislav Jagellonský přenesl 
   {
     name: 'Church of the Most Holy Trinity',
     slug: 'kostel-nejsvetejsi-trojice-spalena',
-    localizedNames: { cz: 'Kostel Nejsvětější Trojice', zh: '至圣三一堂' },
+    localizedNames: { cz: 'Kostel Nejsvětější Trojice', zh: '至圣三一堂', de: "Kirche der Heiligsten Dreifaltigkeit" },
     labels: ['church', 'baroque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -2377,7 +2377,7 @@ Kostel tu stál už ve 14. století, pravděpodobně zasvěcený sv. Ondřeji. R
   {
     name: 'Prague Castle Riding School',
     slug: 'jizdarna-prazskeho-hradu',
-    localizedNames: { cz: 'Jízdárna Pražského hradu', zh: '布拉格城堡马术学校' },
+    localizedNames: { cz: 'Jízdárna Pražského hradu', zh: '布拉格城堡马术学校', de: "Reitschule der Prager Burg" },
     labels: ['cultural', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -2406,7 +2406,7 @@ Dnešní budova pochází z roku 1694, kdy nahradila starší jízdárnu. Navrhl
   {
     name: 'Rosenberg Palace — Institute of Noblewomen',
     slug: 'rozmbersky-palac-ustav-slechticen',
-    localizedNames: { cz: 'Rožmberský palác – Ústav šlechtičen', zh: '罗森贝格宫——贵族女子学院' },
+    localizedNames: { cz: 'Rožmberský palác – Ústav šlechtičen', zh: '罗森贝格宫——贵族女子学院', de: "Palais Rosenberg (Adeliges Damenstift)" },
     labels: ['palace', 'academy', 'museum', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -2435,7 +2435,7 @@ Renesanční palác vznikl v letech 1545 až 1574 pro mocné Rožmberky na půd�
   {
     name: 'Colloredo-Mansfeld Palace — Prague City Gallery',
     slug: 'colloredo-mansfeldsky-palac',
-    localizedNames: { cz: 'Colloredo-Mansfeldský palác – Galerie hlavního města Prahy', zh: '科洛雷多-曼斯费尔德宫——布拉格市立美术馆' },
+    localizedNames: { cz: 'Colloredo-Mansfeldský palác – Galerie hlavního města Prahy', zh: '科洛雷多-曼斯费尔德宫——布拉格市立美术馆', de: "Palais Colloredo-Mansfeld – Prager Stadtgalerie" },
     labels: ['cultural', 'museum', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -2464,7 +2464,7 @@ Na místě kdysi stály románské a gotické domy, kolem roku 1600 přestavěn�
   {
     name: 'Hlahol Choral Society Building',
     slug: 'zpevacky-spolek-hlahol',
-    localizedNames: { cz: 'Spolkový dům Hlahol', zh: '赫拉霍尔合唱协会大楼' },
+    localizedNames: { cz: 'Spolkový dům Hlahol', zh: '赫拉霍尔合唱协会大楼', de: "Vereinshaus Hlahol" },
     labels: ['cultural', 'art-nouveau', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -2493,7 +2493,7 @@ Hlahol, staroslověnské slovo pro zvučný zvuk, je jedním z nejstarších pra
   {
     name: 'Palác Akropolis',
     slug: 'palac-akropolis',
-    localizedNames: { cz: 'Palác Akropolis', zh: '阿克罗波利斯宫' },
+    localizedNames: { cz: 'Palác Akropolis', zh: '阿克罗波利斯宫', de: "Palác Akropolis" },
     labels: ['theatre', 'cultural', 'functionalism'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -2528,7 +2528,7 @@ Roku 1991 budovu koupila nová Žižkovská divadelní a hudební agentura, znov
   {
     name: 'Radost Building',
     slug: 'dum-radost',
-    localizedNames: { cz: 'Dům Radost', zh: '拉多斯特之家' },
+    localizedNames: { cz: 'Dům Radost', zh: '拉多斯特之家', de: "Haus Radost" },
     labels: ['functionalism', 'communism'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -2557,7 +2557,7 @@ Postaven byl v letech 1932 až 1934 pro Všeobecný penzijní ústav podle návr
   {
     name: 'Rotunda of St. Longinus',
     slug: 'rotunda-sv-longina',
-    localizedNames: { cz: 'Rotunda sv. Longina', zh: '圣朗基努斯圆形教堂' },
+    localizedNames: { cz: 'Rotunda sv. Longina', zh: '圣朗基努斯圆形教堂', de: "St.-Longinus-Rotunde" },
     labels: ['church', 'romanesque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -2586,7 +2586,7 @@ Je jednou z pouhých tří románských rotund, které v Praze dodnes stojí, a 
   {
     name: 'Rotunda of St. Martin',
     slug: 'rotunda-sv-martina',
-    localizedNames: { cz: 'Rotunda svatého Martina', zh: '圣马丁圆形教堂' },
+    localizedNames: { cz: 'Rotunda svatého Martina', zh: '圣马丁圆形教堂', de: "St.-Martins-Rotunde" },
     labels: ['church', 'romanesque'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -2615,7 +2615,7 @@ Postavena byla na konci 11. století, nejspíš za Vratislava II., prvního čes
   {
     name: 'Chapel of Our Lady of the Ramparts',
     slug: 'kaple-panny-marie-sancovske',
-    localizedNames: { cz: 'Kaple Panny Marie Šancovské', zh: '壁垒圣母小教堂' },
+    localizedNames: { cz: 'Kaple Panny Marie Šancovské', zh: '壁垒圣母小教堂', de: "Muttergotteskapelle an den Schanzen" },
     labels: ['church', 'baroque'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -2644,7 +2644,7 @@ Sochu vytvořil mladý kameník Michal Hoch a nejprve stála v nedalekém kostel
   {
     name: "St. Charles Borromeo's Home",
     slug: 'domov-sv-karla-boromejskeho',
-    localizedNames: { cz: 'Domov svatého Karla Boromejského', zh: '圣嘉禄·博罗梅奥之家' },
+    localizedNames: { cz: 'Domov svatého Karla Boromejského', zh: '圣嘉禄·博罗梅奥之家', de: "Heim St. Karl Borromäus" },
     labels: ['national-revival', 'hidden-gem'],
     district: 'Praha 17',
     quarter: 'Řepy',
@@ -2673,7 +2673,7 @@ Sestry, katolický ošetřovatelský řád, přišly do Prahy roku 1837 a roku 1
   {
     name: 'Smíchov Synagogue',
     slug: 'smichovska-synagoga',
-    localizedNames: { cz: 'Smíchovská synagoga', zh: '斯米霍夫犹太会堂' },
+    localizedNames: { cz: 'Smíchovská synagoga', zh: '斯米霍夫犹太会堂', de: "Smichower Synagoge" },
     labels: ['jewish', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -2702,7 +2702,7 @@ Dokončena byla roku 1863 na pozemku, který daroval Franz Ringhoffer, starosta 
   {
     name: 'Ládví Geodetic Tower',
     slug: 'geodeticka-vez-ladvi',
-    localizedNames: { cz: 'Geodetická věž Ládví', zh: '拉德维测量塔' },
+    localizedNames: { cz: 'Geodetická věž Ládví', zh: '拉德维测量塔', de: "Geodätischer Turm Ládví" },
     labels: ['tower'],
     district: 'Praha 8',
     quarter: 'Ďáblice',
@@ -2731,7 +2731,7 @@ Je jednou z devíti měřických věží postavených v českých zemích v lete
   {
     name: 'Admirál Botel',
     slug: 'botel-admiral',
-    localizedNames: { cz: 'Botel Admirál', zh: '阿德米拉尔船屋酒店' },
+    localizedNames: { cz: 'Botel Admirál', zh: '阿德米拉尔船屋酒店', de: "Botel Admirál" },
     labels: ['commercial', 'restaurants-and-cafes', 'communism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -2760,7 +2760,7 @@ Byl posledním ze tří botelů, tedy lodních hotelů, postavených pro Prahu n
   {
     name: 'Cibulka Lookout Tower',
     slug: 'rozhledna-cibulka',
-    localizedNames: { cz: 'Rozhledna Cibulka', zh: '齐布尔卡观景塔' },
+    localizedNames: { cz: 'Rozhledna Cibulka', zh: '齐布尔卡观景塔', de: "Aussichtsturm Cibulka" },
     labels: ['viewpoint', 'ruin', 'tower', 'nature'],
     district: 'Praha 5',
     quarter: 'Košíře',
@@ -2789,7 +2789,7 @@ Cibulka byla po staletí vinicí, pojmenovanou po měšťanovi Blažeji Cibulkov
   {
     name: 'Velká Chuchle',
     slug: 'velka-chuchle',
-    localizedNames: { cz: 'Velká Chuchle', zh: '大胡赫莱' },
+    localizedNames: { cz: 'Velká Chuchle', zh: '大胡赫莱', de: "Velká Chuchle" },
     labels: ['village-and-town', 'nature', 'street', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Velká Chuchle',
@@ -2824,7 +2824,7 @@ Staré jádro obce má barokní kostel, hřbitov a dvojici pozdně barokních us
   {
     name: 'Radotín Biotope',
     slug: 'biotop-radotin',
-    localizedNames: { cz: 'Biotop Radotín', zh: '拉多丁生态浴场' },
+    localizedNames: { cz: 'Biotop Radotín', zh: '拉多丁生态浴场', de: "Biotop Radotín" },
     labels: ['cafe', 'nature', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -2853,7 +2853,7 @@ The plant was taken out of service after the catastrophic floods of 2002 and lef
   {
     name: 'Golf Club Praha',
     slug: 'golf-club-praha',
-    localizedNames: { cz: 'Golf Club Praha', zh: '布拉格高尔夫俱乐部' },
+    localizedNames: { cz: 'Golf Club Praha', zh: '布拉格高尔夫俱乐部', de: "Golf Club Praha" },
     labels: ['sports', 'nature', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Motol',
@@ -2882,7 +2882,7 @@ Klub byl založen roku 1926 s Janem Masarykem, synem prvního československého
   {
     name: 'Prague Semmering (Hlubočepy Viaducts)',
     slug: 'hlubocepske-viadukty',
-    localizedNames: { cz: 'Pražský Semmering (Hlubočepské viadukty)', zh: '布拉格塞默灵（赫卢博切皮高架桥）' },
+    localizedNames: { cz: 'Pražský Semmering (Hlubočepské viadukty)', zh: '布拉格塞默灵（赫卢博切皮高架桥）', de: "Prager Semmering (Viadukte von Hlubočepy)" },
     labels: ['transport', 'national-revival'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -2911,7 +2911,7 @@ Trať postavila v letech 1870 až 1872 Buštěhradská dráha a viadukty navrhl 
   {
     name: 'Hlubočepy Chateau',
     slug: 'hlubocepsky-zamecek',
-    localizedNames: { cz: 'Hlubočepský zámeček', zh: '赫卢博切皮小城堡' },
+    localizedNames: { cz: 'Hlubočepský zámeček', zh: '赫卢博切皮小城堡', de: "Schlösschen Hlubočepy" },
     labels: ['chateau', 'classicism'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -2946,7 +2946,7 @@ Dnes je zámeček v soukromém vlastnictví a slouží svatbám a společenským
   {
     name: 'Barrandov Bridge',
     slug: 'barrandovsky-most',
-    localizedNames: { cz: 'Barrandovský most', zh: '巴兰多夫大桥' },
+    localizedNames: { cz: 'Barrandovský most', zh: '巴兰多夫大桥', de: "Barrandov-Brücke" },
     labels: ['bridge', 'communism', 'brutalism'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -2975,7 +2975,7 @@ People have crossed the river here for centuries, at first by a simple pontoon b
   {
     name: 'Dvorecký Bridge',
     slug: 'dvorecky-most',
-    localizedNames: { cz: 'Dvorecký most', zh: '德沃雷茨基大桥' },
+    localizedNames: { cz: 'Dvorecký most', zh: '德沃雷茨基大桥', de: "Dvorecký most" },
     labels: ['bridge', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Podolí',
@@ -3004,7 +3004,7 @@ Je to první nový most přes řeku ve městě od Trojského mostu z roku 2014, 
   {
     name: 'Barrandov Film Studios',
     slug: 'filmove-ateliery-barrandov',
-    localizedNames: { cz: 'Filmové ateliéry Barrandov', zh: '巴兰多夫电影制片厂' },
+    localizedNames: { cz: 'Filmové ateliéry Barrandov', zh: '巴兰多夫电影制片厂', de: "Filmstudios Barrandov" },
     labels: ['cultural', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -3033,7 +3033,7 @@ Ateliéry vyrostly z realitního podnikání. Na počátku 30. let stavěl Václ
   {
     name: 'Chaplin – Silent Film Sculpture',
     slug: 'plastika-chaplin-nemy-film',
-    localizedNames: { cz: 'Plastika Charlieho Chaplina a němého filmu', zh: '卓别林与默片雕塑' },
+    localizedNames: { cz: 'Plastika Charlieho Chaplina a němého filmu', zh: '卓别林与默片雕塑', de: "Chaplin- und Stummfilm-Skulptur" },
     labels: ['sculpture', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -3062,7 +3062,7 @@ Sochař Vladimír Preclík vyhrál na dílo soutěž a odhalil ho roku 1988. Spo
   {
     name: 'Barrandov Terraces',
     slug: 'barrandovske-terasy',
-    localizedNames: { cz: 'Barrandovské terasy', zh: '巴兰多夫平台餐厅' },
+    localizedNames: { cz: 'Barrandovské terasy', zh: '巴兰多夫平台餐厅', de: "Barrandov-Terrassen" },
     labels: ['restaurants-and-cafes', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -3091,7 +3091,7 @@ Stavěly se od roku 1928 z popudu podnikatele Václava M. Havla, který na cest�
   {
     name: 'Evangelical Church (Braník)',
     slug: 'evangelicky-kostel-branik',
-    localizedNames: { cz: 'Evangelický kostel (Braník)', zh: '布拉尼克福音教堂' },
+    localizedNames: { cz: 'Evangelický kostel (Braník)', zh: '布拉尼克福音教堂', de: "Evangelische Kirche (Braník)" },
     labels: ['church'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -3120,7 +3120,7 @@ Navrhl ho architekt Pavel Bareš v době poválečného nedostatku, inspirován 
   {
     name: 'Church of St. Prokop (Braník)',
     slug: 'kostel-sv-prokopa-branik',
-    localizedNames: { cz: 'Kostel svatého Prokopa (Braník)', zh: '布拉尼克圣普罗科普教堂' },
+    localizedNames: { cz: 'Kostel svatého Prokopa (Braník)', zh: '布拉尼克圣普罗科普教堂', de: "St.-Prokop-Kirche (Braník)" },
     labels: ['church', 'historicism'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -3155,7 +3155,7 @@ Svatý Prokop byl poustevník z 11. století a zakladatel Sázavského klášter
   {
     name: 'Dominican Courtyard',
     slug: 'dominikansky-dvur',
-    localizedNames: { cz: 'Dominikánský dvůr', zh: '多明我修道院庭院' },
+    localizedNames: { cz: 'Dominikánský dvůr', zh: '多明我修道院庭院', de: "Dominikanerhof" },
     labels: ['ruin', 'baroque'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -3190,7 +3190,7 @@ Dvůr dnes patří hlavnímu městu Praze. Objevilo se několik plánů na jeho 
   {
     name: 'Braník Ice Houses',
     slug: 'branicke-ledarny',
-    localizedNames: { cz: 'Branické ledárny', zh: '布拉尼克冰库' },
+    localizedNames: { cz: 'Branické ledárny', zh: '布拉尼克冰库', de: "Eishäuser Braník" },
     labels: ['ruin', 'factory', 'art-nouveau'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -3225,7 +3225,7 @@ Ledárny fungovaly do roku 1954, kdy nová Slapská přehrada proti proudu řeku
   {
     name: 'Braník Theatre',
     slug: 'branicke-divadlo',
-    localizedNames: { cz: 'Branické divadlo', zh: '布拉尼克剧院' },
+    localizedNames: { cz: 'Branické divadlo', zh: '布拉尼克剧院', de: "Theater Braník" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -3254,7 +3254,7 @@ Jeho kořeny sahají ke zdejšímu spolku tělocvikářů, hasičů a ochotník�
   {
     name: 'Old Town Weir',
     slug: 'staromestsky-jez',
-    localizedNames: { cz: 'Staroměstský jez', zh: '老城堰' },
+    localizedNames: { cz: 'Staroměstský jez', zh: '老城堰', de: "Altstädter Wehr" },
     labels: ['waterbody', 'medieval'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -3283,7 +3283,7 @@ Vznikl ve 13. století, aby zvedal hladinu pro mlýny a napájel městský pří
   {
     name: 'Braník Railway Bridge',
     slug: 'branicky-most',
-    localizedNames: { cz: 'Branický most', zh: '布拉尼克铁路桥' },
+    localizedNames: { cz: 'Branický most', zh: '布拉尼克铁路桥', de: "Eisenbahnbrücke Braník (Most Inteligence)" },
     labels: ['bridge', 'communism'],
     district: 'Praha 4',
     quarter: 'Hodkovičky',
@@ -3312,7 +3312,7 @@ Stavba trvala od roku 1949 do roku 1955 a hotový most, dlouhý asi 900 metrů a
   {
     name: 'The Park (Chodov)',
     slug: 'the-park-chodov',
-    localizedNames: { cz: 'The Park (Chodov)', zh: 'The Park（查多夫商务园区）' },
+    localizedNames: { cz: 'The Park (Chodov)', zh: 'The Park（查多夫商务园区）', de: "The Park (Chodov)" },
     labels: ['commercial', 'park', 'contemporary'],
     district: 'Praha 11',
     quarter: 'Chodov',
@@ -3341,7 +3341,7 @@ Postaven byl v letech 2003 až 2008 podle urbanistického plánu architekta Jaku
   {
     name: 'BB Centrum (Brumlovka)',
     slug: 'bb-centrum',
-    localizedNames: { cz: 'BB Centrum (Brumlovka)', zh: 'BB中心（布鲁姆洛夫卡）' },
+    localizedNames: { cz: 'BB Centrum (Brumlovka)', zh: 'BB中心（布鲁姆洛夫卡）', de: "BB Centrum (Brumlovka)" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -3370,7 +3370,7 @@ Developer Passerinvest v čele s Radimem Passerem tu staví od 90. let a postupn
   {
     name: 'Filadelfie Building',
     slug: 'budova-filadelfie',
-    localizedNames: { cz: 'Budova Filadelfie', zh: '非拉铁非大厦' },
+    localizedNames: { cz: 'Budova Filadelfie', zh: '非拉铁非大厦', de: "Filadelfie-Gebäude" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -3399,7 +3399,7 @@ Navrhl ji ateliér DaM pro developerskou skupinu Passerinvest a postavena byla v
   {
     name: 'Church of Jesus Christ of Latter-day Saints',
     slug: 'cirkev-lds-praha',
-    localizedNames: { cz: 'Církev Ježíše Krista Svatých posledních dnů', zh: '耶稣基督后期圣徒教会' },
+    localizedNames: { cz: 'Církev Ježíše Krista Svatých posledních dnů', zh: '耶稣基督后期圣徒教会', de: "Kirche Jesu Christi der Heiligen der Letzten Tage" },
     labels: ['church'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -3436,7 +3436,7 @@ Po sametové revoluci se misie znovu otevřela, roku 1994 byla koupena a zasvěc
   {
     name: 'Fidlovačka Theatre',
     slug: 'divadlo-na-fidlovacce',
-    localizedNames: { cz: 'Divadlo Na Fidlovačce', zh: '菲德洛瓦奇卡剧院' },
+    localizedNames: { cz: 'Divadlo Na Fidlovačce', zh: '菲德洛瓦奇卡剧院', de: "Theater Na Fidlovačce" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -3465,7 +3465,7 @@ Herec a ředitel Stanislav Langer ho postavil na vlastní náklady roku 1921 na 
   {
     name: 'Artistic Garden in Nusle',
     slug: 'umelecka-zahrada-nusle',
-    localizedNames: { cz: 'Umělecká zahrada v Nuslích', zh: '努斯莱艺术花园' },
+    localizedNames: { cz: 'Umělecká zahrada v Nuslích', zh: '努斯莱艺术花园', de: "Kunstgarten in Nusle" },
     labels: ['cultural', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nusle',
@@ -3494,7 +3494,7 @@ Sochař a kameník Karel Novák koupil pozemek roku 1924 a postavil tu dílnu se
   {
     name: 'Church of the Nativity of the Virgin Mary (Malá Chuchle)',
     slug: 'kostel-narozeni-panny-marie-mala-chuchle',
-    localizedNames: { cz: 'Kostel Narození Panny Marie (Malá Chuchle)', zh: '小胡赫莱圣母诞生堂' },
+    localizedNames: { cz: 'Kostel Narození Panny Marie (Malá Chuchle)', zh: '小胡赫莱圣母诞生堂', de: "Mariä-Geburt-Kirche (Malá Chuchle)" },
     labels: ['church', 'baroque'],
     district: 'Praha 16',
     quarter: 'Malá Chuchle',
@@ -3523,7 +3523,7 @@ Románský kostel tu stál už ve 12. století a ve 13. století byl farním. Ro
   {
     name: 'Malá Chuchle Mill and Sugar Factory',
     slug: 'mlyn-a-cukrovar-mala-chuchle',
-    localizedNames: { cz: 'Mlýn a cukrovar Malá Chuchle', zh: '小胡赫莱磨坊与制糖厂' },
+    localizedNames: { cz: 'Mlýn a cukrovar Malá Chuchle', zh: '小胡赫莱磨坊与制糖厂', de: "Mühle und Zuckerfabrik Malá Chuchle" },
     labels: ['mill', 'factory', 'ruin'],
     district: 'Praha 16',
     quarter: 'Malá Chuchle',
@@ -3552,7 +3552,7 @@ Už berní rula z roku 1654 popisuje zdejší mlýn jako pustý. Později byl ob
   {
     name: 'Chuchle Spa',
     slug: 'chuchelske-lazne',
-    localizedNames: { cz: 'Chuchelské lázně', zh: '胡赫莱温泉浴场' },
+    localizedNames: { cz: 'Chuchelské lázně', zh: '胡赫莱温泉浴场', de: "Kuchelbad" },
     labels: ['ruin', 'classicism', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Malá Chuchle',
@@ -3581,7 +3581,7 @@ Lázně vyrostly kolem vápníkem bohatého pramene vytékajícího z místního
   {
     name: 'Malá Chuchle Mini-Zoo',
     slug: 'zookoutek-mala-chuchle',
-    localizedNames: { cz: 'Zookoutek Malá Chuchle', zh: '小胡赫莱迷你动物园' },
+    localizedNames: { cz: 'Zookoutek Malá Chuchle', zh: '小胡赫莱迷你动物园', de: "Mini-Zoo Malá Chuchle" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Malá Chuchle',
@@ -3610,7 +3610,7 @@ Provozuje ho pražské středisko ekologické výchovy jako pobočku městské z
   {
     name: 'Chapel of Our Lady of Sorrows (Zlíchov)',
     slug: 'kaple-panny-marie-bolestne-zlichov',
-    localizedNames: { cz: 'Kaple Panny Marie Bolestné (Zlíchov)', zh: '兹利霍夫圣母悲苦小堂' },
+    localizedNames: { cz: 'Kaple Panny Marie Bolestné (Zlíchov)', zh: '兹利霍夫圣母悲苦小堂', de: "Schmerzensmutterkapelle (Zlíchov)" },
     labels: ['church', 'ruin', 'baroque'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -3639,7 +3639,7 @@ Budova byla postavena roku 1742 jako prachárna francouzskou armádou, která te
   {
     name: 'Velká Chuchle Racecourse',
     slug: 'dostihove-zavodiste-velka-chuchle',
-    localizedNames: { cz: 'Dostihové závodiště Velká Chuchle', zh: '大胡赫莱赛马场' },
+    localizedNames: { cz: 'Dostihové závodiště Velká Chuchle', zh: '大胡赫莱赛马场', de: "Pferderennbahn Velká Chuchle" },
     labels: ['sports', 'cultural'],
     district: 'Praha 16',
     quarter: 'Velká Chuchle',
@@ -3668,7 +3668,7 @@ První dostih se tu běžel 28. září 1906, jen pár týdnů poté, co povode�
   {
     name: 'Villa Lanna',
     slug: 'villa-lanna',
-    localizedNames: { cz: 'Lannova vila', zh: '兰纳别墅' },
+    localizedNames: { cz: 'Lannova vila', zh: '兰纳别墅', de: "Villa Lanna" },
     labels: ['villa', 'cultural', 'historicism'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -3697,7 +3697,7 @@ Vyrostla v letech 1868 až 1872 podle návrhu architekta Ignáce Vojtěcha Ullma
   {
     name: 'Škroup Square',
     slug: 'skroupovo-namesti',
-    localizedNames: { cz: 'Škroupovo náměstí', zh: '什克鲁普广场' },
+    localizedNames: { cz: 'Škroupovo náměstí', zh: '什克鲁普广场', de: "Škroup-Platz" },
     labels: ['square', 'communism', 'street'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -3726,7 +3726,7 @@ Náměstí bylo založeno kolem roku 1910 jako kruh o průměru asi 80 metrů, z
   {
     name: "Šaloun's Studio",
     slug: 'salounuv-atelier',
-    localizedNames: { cz: 'Šalounův ateliér', zh: '沙洛乌恩工作室' },
+    localizedNames: { cz: 'Šalounův ateliér', zh: '沙洛乌恩工作室', de: "Šaloun-Atelier" },
     labels: ['cultural', 'villa', 'art-nouveau'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -3755,7 +3755,7 @@ Když vyhrál soutěž na pomník Jana Husa na Staroměstském náměstí, uvěd
   {
     name: 'Tuscan Palace',
     slug: 'toskansky-palac',
-    localizedNames: { cz: 'Toskánský palác', zh: '托斯卡纳宫' },
+    localizedNames: { cz: 'Toskánský palác', zh: '托斯卡纳宫', de: "Toskanisches Palais" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -3784,7 +3784,7 @@ Hrabě Michael Osvald Thun-Hohenstein ho začal stavět kolem roku 1690 na míst
   {
     name: 'Astronomical Tower of the Klementinum',
     slug: 'astronomicka-vez-klementina',
-    localizedNames: { cz: 'Astronomická věž Klementina', zh: '克莱门蒂努姆天文塔' },
+    localizedNames: { cz: 'Astronomická věž Klementina', zh: '克莱门蒂努姆天文塔', de: "Astronomischer Turm des Klementinums" },
     labels: ['tower', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -3813,7 +3813,7 @@ Věž vznikla roku 1722 při jezuitském rozšiřování Klementina a od 50. let
   {
     name: 'Týn Court (Ungelt)',
     slug: 'tynsky-dvur-ungelt',
-    localizedNames: { cz: 'Týnský dvůr - Ungelt', zh: '提恩庭院——翁格尔特' },
+    localizedNames: { cz: 'Týnský dvůr - Ungelt', zh: '提恩庭院——翁格尔特', de: "Teynhof (Ungelt)" },
     labels: ['square', 'medieval', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -3842,7 +3842,7 @@ Archeologie klade počátky dvora do 12. století, kdy byl knížecí a později
   {
     name: 'Chapel of the Holy Family',
     slug: 'kaple-svate-rodiny-praha',
-    localizedNames: { cz: 'Kaple Svaté Rodiny (Praha)', zh: '布拉格圣家小堂' },
+    localizedNames: { cz: 'Kaple Svaté Rodiny (Praha)', zh: '布拉格圣家小堂', de: "Kapelle der Heiligen Familie" },
     labels: ['church', 'baroque'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -3871,7 +3871,7 @@ Ten kupec, městský radní Karel Leopold Bepta, kapli zaplatil sám a svěřil 
   {
     name: 'Capuchin Monastery (Hradčany)',
     slug: 'klaster-kapucinu-hradcany',
-    localizedNames: { cz: 'Klášter kapucínů Hradčany', zh: '赫拉德恰尼嘉布遣会修道院' },
+    localizedNames: { cz: 'Klášter kapucínů Hradčany', zh: '赫拉德恰尼嘉布遣会修道院', de: "Kapuzinerkloster (Hradschin)" },
     labels: ['monastery', 'church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -3912,7 +3912,7 @@ Dějiny řeholníky nenechaly na pokoji. Během pruského obléhání roku 1757 
   {
     name: 'Lumbe Garden',
     slug: 'lumbeho-zahrada',
-    localizedNames: { cz: 'Lumbeho zahrada', zh: '伦贝花园' },
+    localizedNames: { cz: 'Lumbeho zahrada', zh: '伦贝花园', de: "Lumbe-Garten" },
     labels: ['park', 'nature', 'classicism'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -3941,7 +3941,7 @@ Archeologický výzkum v 70. a 80. letech tu odkryl jedno z největších raně 
   {
     name: 'House at the Golden Pear & House at the Golden Grape',
     slug: 'dum-u-zlate-hrusky-a-u-zlateho-hroznu',
-    localizedNames: { cz: 'Dům U Zlaté hrušky a Dům U Zlatého hroznu', zh: '金梨之家与金葡萄之家' },
+    localizedNames: { cz: 'Dům U Zlaté hrušky a Dům U Zlatého hroznu', zh: '金梨之家与金葡萄之家', de: "Haus zur Goldenen Birne und zur Goldenen Traube" },
     labels: ['house', 'early-modern', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -3970,7 +3970,7 @@ Nový Svět začínal jako osada lidí, kteří sloužili na Pražském hradě, 
   {
     name: 'Pohořelec Barracks',
     slug: 'kasarna-na-pohorelci',
-    localizedNames: { cz: 'Kasárna na Pohořelci', zh: '波霍热莱茨兵营' },
+    localizedNames: { cz: 'Kasárna na Pohořelci', zh: '波霍热莱茨兵营', de: "Kaserne am Pohořelec" },
     labels: ['communism', 'historicism'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -4005,7 +4005,7 @@ Od 50. let měla kasárna méně bojovného nájemníka: Armádní umělecký so
   {
     name: 'Vyšehrad Wall Walkway and Viewpoint',
     slug: 'vysehrad-wall-walkway',
-    localizedNames: { cz: 'Vyšehradské hradby a vyhlídka (Leopoldova bašta)', zh: '维谢赫拉德城墙步道与观景台' },
+    localizedNames: { cz: 'Vyšehradské hradby a vyhlídka (Leopoldova bašta)', zh: '维谢赫拉德城墙步道与观景台', de: "Wyschehrader Festungsmauern und Aussichtspunkt" },
     labels: ['castle and fortress', 'viewpoint', 'baroque'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -4034,7 +4034,7 @@ Poté, co třicetiletá válka ukázala, jak zastaralé jsou středověké hradb
   {
     name: "St. Wenceslas's Vineyard",
     slug: 'svatovaclavska-vinice',
-    localizedNames: { cz: 'Svatováclavská vinice', zh: '圣瓦茨拉夫葡萄园' },
+    localizedNames: { cz: 'Svatováclavská vinice', zh: '圣瓦茨拉夫葡萄园', de: "St.-Wenzels-Weinberg" },
     labels: ['vineyard', 'park', 'cafe', 'nature', 'medieval'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -4063,7 +4063,7 @@ Podle české tradice tu kníže Václav na počátku 10. století založil a ob
   {
     name: 'Sídliště Velká Ohrada',
     slug: 'sidliste-velka-ohrada',
-    localizedNames: { cz: 'Sídliště Velká Ohrada', zh: '大欧赫拉达住宅区' },
+    localizedNames: { cz: 'Sídliště Velká Ohrada', zh: '大欧赫拉达住宅区', de: "Siedlung Velká Ohrada" },
     labels: ['housing', 'communism', 'street'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -4092,7 +4092,7 @@ Velká Ohrada byla poslední částí obrovského projektu Jihozápadní Město,
   {
     name: 'House at the Minute',
     slug: 'dum-u-minuty',
-    localizedNames: { cz: 'Dům U Minuty', zh: '明努蒂之家' },
+    localizedNames: { cz: 'Dům U Minuty', zh: '明努蒂之家', de: "Haus zur Minute" },
     labels: ['house', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4121,7 +4121,7 @@ Dům má pozdně gotické jádro z počátku 15. století a v 16. století byl r
   {
     name: 'Panorama Hotel',
     slug: 'panorama-hotel',
-    localizedNames: { cz: 'Hotel Panorama', zh: '全景酒店' },
+    localizedNames: { cz: 'Hotel Panorama', zh: '全景酒店', de: "Hotel Panorama" },
     labels: ['commercial', 'brutalism', 'communism'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -4150,7 +4150,7 @@ Vyrostl v letech 1979 až 1983 jako jedna z prvních výškových budov na Pankr
   {
     name: 'Statue of Přemysl and Libuše',
     slug: 'sousosi-premysl-a-libuse',
-    localizedNames: { cz: 'Sousoší Přemysl a Libuše', zh: '普热米斯尔与莉布谢雕像群' },
+    localizedNames: { cz: 'Sousoší Přemysl a Libuše', zh: '普热米斯尔与莉布谢雕像群', de: "Statue Přemysl und Libussa" },
     labels: ['sculpture', 'prehistory'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -4179,7 +4179,7 @@ Podle pověsti vládla moudrá kněžna Libuše Čechám z Vyšehradu, a když p
   {
     name: 'St. Nicholas Bell Tower',
     slug: 'svatomikulasska-zvonice',
-    localizedNames: { cz: 'Svatomikulášská městská zvonice', zh: '圣尼古拉市政钟楼' },
+    localizedNames: { cz: 'Svatomikulášská městská zvonice', zh: '圣尼古拉市政钟楼', de: "Glockenturm von St. Nikolaus" },
     labels: ['tower', 'viewpoint', 'baroque', 'communism'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -4208,7 +4208,7 @@ Věž byla dokončena v 50. letech 18. století spolu s kostelem, ale patřila m
   {
     name: 'Chapel of the Infant Jesus',
     slug: 'kaple-jezulatka-petrin',
-    localizedNames: { cz: 'Kaple Jezulátka (Seminářská zahrada)', zh: '耶稣圣婴小教堂（神学院花园）' },
+    localizedNames: { cz: 'Kaple Jezulátka (Seminářská zahrada)', zh: '耶稣圣婴小教堂（神学院花园）', de: "Jesulein-Kapelle" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -4237,7 +4237,7 @@ Kaple patřila malostranským bosým karmelitánům, řádu, který od roku 1628
   {
     name: 'Na Knížecí Bus Terminal',
     slug: 'na-knizeci-bus-terminal',
-    localizedNames: { cz: 'Autobusové nádraží Na Knížecí', zh: '克尼热齐巴士总站' },
+    localizedNames: { cz: 'Autobusové nádraží Na Knížecí', zh: '克尼热齐巴士总站', de: "Busbahnhof Na Knížecí" },
     labels: ['transport'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -4266,7 +4266,7 @@ Nádraží leží uprostřed bývalého velkého průmyslového předměstí Pra
   {
     name: 'Barrandov Rocks (Silurian–Devonian Boundary)',
     slug: 'barrandovske-skaly',
-    localizedNames: { cz: 'Barrandovské skály (Hranice silur-devon)', zh: '巴兰多夫岩层（志留纪-泥盆纪界线）' },
+    localizedNames: { cz: 'Barrandovské skály (Hranice silur-devon)', zh: '巴兰多夫岩层（志留纪-泥盆纪界线）', de: "Barrandov-Felsen (Silur-Devon-Grenze)" },
     labels: ['nature', 'geology', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -4295,7 +4295,7 @@ Zdejší vrstvy vznikly na dně teplého moře zhruba před 420 miliony let, kol
   {
     name: 'Bastion of the Wayside Shrine',
     slug: 'bastion-u-bozich-muk',
-    localizedNames: { cz: 'Bastion U Božích muk', zh: '路旁圣龛棱堡' },
+    localizedNames: { cz: 'Bastion U Božích muk', zh: '路旁圣龛棱堡', de: "Bastion U Božích muk" },
     labels: ['castle and fortress', 'baroque', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -4324,7 +4324,7 @@ Poté, co třicetiletá válka ukázala, jak zastaralé je středověké opevně
   {
     name: 'Albertov Campus',
     slug: 'kampus-albertov',
-    localizedNames: { cz: 'Kampus Albertov', zh: '阿尔贝托夫校区' },
+    localizedNames: { cz: 'Kampus Albertov', zh: '阿尔贝托夫校区', de: "Campus Albertov" },
     labels: ['academy', 'world-wars', 'communism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -4353,7 +4353,7 @@ V listopadu 1939, za nacistické okupace, se tu studenti sešli na pohřbu Jana 
   {
     name: 'Trmal Villa',
     slug: 'trmalova-vila',
-    localizedNames: { cz: 'Trmalova vila', zh: '特尔马尔别墅' },
+    localizedNames: { cz: 'Trmalova vila', zh: '特尔马尔别墅', de: "Trmal-Villa" },
     labels: ['villa', 'cultural', 'art-nouveau'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -4388,7 +4388,7 @@ Vila se dochovala ve velmi dobrém stavu včetně velké části původního ná
   {
     name: 'Topič Salon',
     slug: 'topicuv-salon',
-    localizedNames: { cz: 'Topičův salon', zh: '托皮奇沙龙' },
+    localizedNames: { cz: 'Topičův salon', zh: '托皮奇沙龙', de: "Topič-Salon" },
     labels: ['cultural', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4417,7 +4417,7 @@ Nakladatel František Topič, známý krásně vypravenými knihami, otevřel sa
   {
     name: 'Lucerna Cinema',
     slug: 'kino-lucerna',
-    localizedNames: { cz: 'Kino Lucerna', zh: '卢采尔纳电影院' },
+    localizedNames: { cz: 'Kino Lucerna', zh: '卢采尔纳电影院', de: "Palais Lucerna" },
     labels: ['cultural', 'commercial', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -4446,7 +4446,7 @@ Stavitel Vácslav Havel, dědeček pozdějšího prezidenta Václava Havla, ho d
   {
     name: 'Stýbl Palace',
     slug: 'palac-u-styblu',
-    localizedNames: { cz: 'Palác U Stýblů', zh: '斯蒂布尔宫' },
+    localizedNames: { cz: 'Palác U Stýblů', zh: '斯蒂布尔宫', de: "Palais Stýbl" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -4475,7 +4475,7 @@ Postaven byl v letech 1927 až 1929 podle návrhu Ludvíka Kysely, jednoho z pr�
   {
     name: 'House at the Little People',
     slug: 'dum-u-clovicku',
-    localizedNames: { cz: 'Dům U Človíčků', zh: '小人之家' },
+    localizedNames: { cz: 'Dům U Človíčků', zh: '小人之家', de: "Haus zu den Männlein" },
     labels: ['house', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4510,7 +4510,7 @@ Dokud reformy roku 1770 nezavedly v habsburských zemích čísla domů, oriento
     // check-ins.
     name: 'House at the Angel',
     slug: 'dum-u-zlateho-andela',
-    localizedNames: { cz: 'Dům U Anděla', zh: '天使之家' },
+    localizedNames: { cz: 'Dům U Anděla', zh: '天使之家', de: "Haus zum Engel" },
     labels: ['house', 'gothic', 'romanesque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4538,7 +4538,7 @@ Prameny z let 1374 až 1405 dům nazývají „domem lékárníka Angela“. Byl
   {
     name: 'Schier House',
     slug: 'schieruv-dum',
-    localizedNames: { cz: 'Schierův dům', zh: '希尔之家' },
+    localizedNames: { cz: 'Schierův dům', zh: '希尔之家', de: "Schier-Haus" },
     labels: ['house', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4567,7 +4567,7 @@ Jméno nese po svém majiteli, podnikateli jménem Schier, jednom z mnoha obchod
   {
     name: 'Prague Municipal Insurance Building',
     slug: 'prazska-mestska-pojistovna',
-    localizedNames: { cz: 'Pražská městská pojišťovna', zh: '布拉格市立保险公司大楼' },
+    localizedNames: { cz: 'Pražská městská pojišťovna', zh: '布拉格市立保险公司大楼', de: "Haus der Prager Städtischen Versicherung" },
     labels: ['municipal', 'commercial', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4596,7 +4596,7 @@ Navrhl ji kolem roku 1900 Osvald Polívka, spoluautor Obecního domu a autor Nov
   {
     name: 'Goltz-Kinský Palace',
     slug: 'palac-goltz-kinskych',
-    localizedNames: { cz: 'Palác Goltz-Kinských', zh: '戈尔兹-金斯基宫' },
+    localizedNames: { cz: 'Palác Goltz-Kinských', zh: '戈尔兹-金斯基宫', de: "Palais Goltz-Kinsky" },
     labels: ['palace', 'museum', 'baroque', 'communism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4631,7 +4631,7 @@ Postaven byl v letech 1755 až 1765 pro hraběte Jana Arnošta Goltze podle náv
     // kept for its check-ins.
     name: 'House at the Stone Ram',
     slug: 'dum-u-bileho-jednorozce',
-    localizedNames: { cz: 'Dům U Kamenného beránka', zh: '石羊之家' },
+    localizedNames: { cz: 'Dům U Kamenného beránka', zh: '石羊之家', de: "Haus zum Steinernen Lamm" },
     labels: ['house', 'renaissance', 'cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -4665,7 +4665,7 @@ Kolem roku 1900 patřila lékárna Maxi Fantovi a v patře pořádala jeho žena
   {
     name: 'Hilton Prague',
     slug: 'hilton-prague',
-    localizedNames: { cz: 'Hotel Hilton Praha', zh: '布拉格希尔顿酒店' },
+    localizedNames: { cz: 'Hotel Hilton Praha', zh: '布拉格希尔顿酒店', de: "Hilton Prague" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -4694,7 +4694,7 @@ Navrhl ho architekt Stanislav Franc a otevřen byl jako hotel Atrium, jeden z pr
   {
     name: 'Danube House',
     slug: 'danube-house',
-    localizedNames: { cz: 'Danube House', zh: '多瑙河大厦（Danube House）' },
+    localizedNames: { cz: 'Danube House', zh: '多瑙河大厦（Danube House）', de: "Danube House" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -4723,7 +4723,7 @@ Navrhla ji newyorská kancelář Kohn Pedersen Fox spolu s českým ateliérem A
   {
     name: 'Main Point Karlín',
     slug: 'main-point-karlin',
-    localizedNames: { cz: 'Main Point Karlín', zh: 'Main Point Karlín（卡林商务大厦）' },
+    localizedNames: { cz: 'Main Point Karlín', zh: 'Main Point Karlín（卡林商务大厦）', de: "Main Point Karlín" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -4752,7 +4752,7 @@ Navrhl ji český ateliér DAM architekti pro developera PSJ Invest a dokončena
   {
     name: 'Karlín Synagogue',
     slug: 'karlinska-synagoga',
-    localizedNames: { cz: 'Karlínská synagoga', zh: '卡林犹太会堂' },
+    localizedNames: { cz: 'Karlínská synagoga', zh: '卡林犹太会堂', de: "Karolinenthaler Synagoge" },
     labels: ['jewish', 'historicism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -4787,7 +4787,7 @@ Po válce byla budova vrácena silně zdecimované pražské židovské obci, kt
   {
     name: 'Karlín Musical Theatre',
     slug: 'hudebni-divadlo-karlin',
-    localizedNames: { cz: 'Hudební divadlo Karlín', zh: '卡林音乐剧院' },
+    localizedNames: { cz: 'Hudební divadlo Karlín', zh: '卡林音乐剧院', de: "Musiktheater Karlín" },
     labels: ['theatre', 'cultural', 'historicism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -4816,7 +4816,7 @@ Postavil ho podnikatel Eduard Tichý podle plánů německého architekta Otty E
   {
     name: 'Ferra Palace',
     slug: 'palac-ferra',
-    localizedNames: { cz: 'Palác Ferra', zh: '费拉宫' },
+    localizedNames: { cz: 'Palác Ferra', zh: '费拉宫', de: "Palais Ferra" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -4845,7 +4845,7 @@ Navrhl ji architekt Josef Karel Říha, žák velkého Jana Kotěry, jako sídlo
   {
     name: 'Masaryčka Building',
     slug: 'masarycka-building',
-    localizedNames: { cz: 'Masaryčka', zh: 'Masaryčka大楼' },
+    localizedNames: { cz: 'Masaryčka', zh: 'Masaryčka大楼', de: "Masaryčka" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -4874,7 +4874,7 @@ Zvedá se ve dvou propojených křídlech o sedmi a devíti podlažích s kancel
   {
     name: 'Nile House',
     slug: 'nile-house',
-    localizedNames: { cz: 'Nile House', zh: '尼罗河大厦（Nile House）' },
+    localizedNames: { cz: 'Nile House', zh: '尼罗河大厦（Nile House）', de: "Nile House" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -4909,7 +4909,7 @@ Stejně jako sousední Danube House a Amazon Court nese Nile House jméno slavn�
   {
     name: 'Chapel of the Assumption of the Virgin Mary (Klamovka)',
     slug: 'kaple-nanebevzeti-panny-marie-klamovka',
-    localizedNames: { cz: 'Kaple Nanebevzetí Panny Marie (Klamovka)', zh: '克拉莫夫卡圣母升天小教堂' },
+    localizedNames: { cz: 'Kaple Nanebevzetí Panny Marie (Klamovka)', zh: '克拉莫夫卡圣母升天小教堂', de: "Mariä-Himmelfahrt-Kapelle (Klamovka)" },
     labels: ['church', 'baroque'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -4938,7 +4938,7 @@ Kaple sahá do 17. století a dnešní podobu dostala roku 1752. Sloužila lidem
   {
     name: 'Golden Angel (Zlatý Anděl)',
     slug: 'zlaty-andel',
-    localizedNames: { cz: 'Zlatý Anděl', zh: '金天使大厦' },
+    localizedNames: { cz: 'Zlatý Anděl', zh: '金天使大厦', de: "Goldener Engel (Zlatý Anděl)" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -4967,7 +4967,7 @@ Anděl je na sklo zaobleného nároží natištěn drobnými tečkami, takže z 
   {
     name: 'Jirásek Bridge',
     slug: 'jiraskuv-most',
-    localizedNames: { cz: 'Jiráskův most', zh: '伊拉塞克桥' },
+    localizedNames: { cz: 'Jiráskův most', zh: '伊拉塞克桥', de: "Jirásek-Brücke" },
     labels: ['bridge'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -4996,7 +4996,7 @@ Most navrhli architekt Vlastislav Hofman a inženýr František Mencl a je pojme
   {
     name: 'Mánes Bridge',
     slug: 'manesuv-most',
-    localizedNames: { cz: 'Mánesův most', zh: '马内斯桥' },
+    localizedNames: { cz: 'Mánesův most', zh: '马内斯桥', de: "Mánes-Brücke" },
     labels: ['bridge'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -5025,7 +5025,7 @@ Navrhl ho architekt Mečislav Petrů s inženýry Františkem Menclem a Aloisem 
   {
     name: 'Musoleum (David Černý)',
     slug: 'musoleum-david-cerny',
-    localizedNames: { cz: 'Musoleum Davida Černého', zh: 'Musoleum（大卫·切尔尼美术馆）' },
+    localizedNames: { cz: 'Musoleum Davida Černého', zh: 'Musoleum（大卫·切尔尼美术馆）', de: "Musoleum (David Černý)" },
     labels: ['museum', 'cultural'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5060,7 +5060,7 @@ Budova má i sama neobvyklou minulost. Byla založena v 80. letech 19. století 
   {
     name: 'Sacré Coeur Park',
     slug: 'park-sacre-coeur',
-    localizedNames: { cz: 'Park Sacré Coeur', zh: '圣心公园（Sacré Coeur）' },
+    localizedNames: { cz: 'Park Sacré Coeur', zh: '圣心公园（Sacré Coeur）', de: "Park Sacré Coeur" },
     labels: ['park', 'cafe', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5089,7 +5089,7 @@ Roku 1872 tu francouzská kongregace sester Nejsvětějšího Srdce, řád věnu
   {
     name: 'Sacré Coeur Convent',
     slug: 'klaster-sacre-coeur',
-    localizedNames: { cz: 'Klášter Sacré Coeur', zh: '圣心女修院（Sacré Coeur）' },
+    localizedNames: { cz: 'Klášter Sacré Coeur', zh: '圣心女修院（Sacré Coeur）', de: "Kloster Sacré Coeur" },
     labels: ['monastery', 'historicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5118,7 +5118,7 @@ Společnost Srdce Ježíšova, založená ve Francii na počátku 19. století, 
   {
     name: 'Church of the Holy Trinity (Košíře)',
     slug: 'kostel-nejsvetejsi-trojice-kosire',
-    localizedNames: { cz: 'Kostel Nejsvětější Trojice', zh: '圣三一教堂（科希热）' },
+    localizedNames: { cz: 'Kostel Nejsvětější Trojice', zh: '圣三一教堂（科希热）', de: "Dreifaltigkeitskirche (Košíře)" },
     labels: ['church', 'classicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5147,7 +5147,7 @@ Postaven byl v letech 1831 až 1837, zčásti z kamene ze Strahova, a požehnán
   {
     name: 'Malá Strana Cemetery',
     slug: 'malostransky-hrbitov',
-    localizedNames: { cz: 'Malostranský hřbitov', zh: '马拉斯特拉纳公墓' },
+    localizedNames: { cz: 'Malostranský hřbitov', zh: '马拉斯特拉纳公墓', de: "Kleinseitner Friedhof" },
     labels: ['cemetery', 'cultural', 'classicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5176,7 +5176,7 @@ Hřbitov byl založen roku 1680 za morové epidemie jako pohřebiště obětí n
   {
     name: 'Kinský Summer Palace (Ethnographic Museum)',
     slug: 'letohradek-kinskych',
-    localizedNames: { cz: 'Letohrádek Kinských (Národopisné muzeum)', zh: '金斯基夏宫（国家博物馆民族志分馆）' },
+    localizedNames: { cz: 'Letohrádek Kinských (Národopisné muzeum)', zh: '金斯基夏宫（国家博物馆民族志分馆）', de: "Kinsky-Sommerpalais (Ethnographisches Museum)" },
     labels: ['museum', 'classicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5205,7 +5205,7 @@ Letohrádek byl postaven ve 20. a na počátku 30. let 19. století pro rod Kins
   {
     name: 'National House in Smíchov',
     slug: 'narodni-dum-na-smichove',
-    localizedNames: { cz: 'Národní dům na Smíchově', zh: '斯米霍夫国民会馆' },
+    localizedNames: { cz: 'Národní dům na Smíchově', zh: '斯米霍夫国民会馆', de: "Nationalhaus Smichow" },
     labels: ['cultural', 'art-nouveau'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5234,7 +5234,7 @@ Roku 1906 rozhodla městská rada postavit na náměstí velký společenský d�
   {
     name: "Švanda's Theatre in Smíchov",
     slug: 'svandovo-divadlo-smichov',
-    localizedNames: { cz: 'Švandovo divadlo na Smíchově', zh: '斯米霍夫施万达剧院' },
+    localizedNames: { cz: 'Švandovo divadlo na Smíchově', zh: '斯米霍夫施万达剧院', de: "Švanda-Theater (Smichow)" },
     labels: ['theatre', 'cultural', 'historicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5263,7 +5263,7 @@ Roku 1906 rozhodla městská rada postavit na náměstí velký společenský d�
   {
     name: 'Bear Fountain',
     slug: 'medvedi-kasna',
-    localizedNames: { cz: 'Medvědí kašna', zh: '熊喷泉' },
+    localizedNames: { cz: 'Medvědí kašna', zh: '熊喷泉', de: "Bärenbrunnen" },
     labels: ['fountain', 'sculpture', 'baroque'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5292,7 +5292,7 @@ Vytesal ji roku 1689 sochař Jeroným Kohl pro zahradu hraběte Jana Jiřího J�
   {
     name: 'Bořislavka Centrum',
     slug: 'borislavka-centrum',
-    localizedNames: { cz: 'Bořislavka Centrum', zh: '博尔什拉夫卡中心' },
+    localizedNames: { cz: 'Bořislavka Centrum', zh: '博尔什拉夫卡中心', de: "Bořislavka Centrum" },
     labels: ['commercial', 'cafe', 'contemporary'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -5327,7 +5327,7 @@ Před centrem stojí obří betonová socha Federica Díaze Na Horu, která vypa
   {
     name: 'Karlín Barracks',
     slug: 'karlinska-kasarna',
-    localizedNames: { cz: 'Karlínská kasárna', zh: '卡林兵营' },
+    localizedNames: { cz: 'Karlínská kasárna', zh: '卡林兵营', de: "Karolinenthaler Kaserne" },
     labels: ['classicism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5362,7 +5362,7 @@ Po odchodu armády bylo nádvoří roku 2017 otevřeno veřejnosti jako Kasárna
   {
     name: 'Hotel Olympik',
     slug: 'hotel-olympik',
-    localizedNames: { cz: 'Hotel Olympik', zh: '奥林匹克酒店' },
+    localizedNames: { cz: 'Hotel Olympik', zh: '奥林匹克酒店', de: "Hotel Olympik" },
     labels: ['commercial', 'brutalism', 'communism', 'tower'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5391,7 +5391,7 @@ Navrhl ho kolektiv vedený architektem Josefem Polákem v odvážném, prostém 
   {
     name: 'Amazon Court',
     slug: 'amazon-court',
-    localizedNames: { cz: 'Amazon Court', zh: '亚马逊苑（Amazon Court）' },
+    localizedNames: { cz: 'Amazon Court', zh: '亚马逊苑（Amazon Court）', de: "Amazon Court" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5420,7 +5420,7 @@ Navrhlo ji dánské studio Schmidt Hammer Lassen, autoři přístavby Královsk�
   {
     name: 'Karlín Palace',
     slug: 'palac-karlin',
-    localizedNames: { cz: 'Palác Karlín', zh: '卡林宫' },
+    localizedNames: { cz: 'Palác Karlín', zh: '卡林宫', de: "Palais Karlín" },
     labels: ['commercial', 'functionalism', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5449,7 +5449,7 @@ Postavena byla na přelomu 20. a 30. let a sloužila jako ústředí ČKD, Česk
   {
     name: 'River Diamond',
     slug: 'river-diamond',
-    localizedNames: { cz: 'River Diamond', zh: 'River Diamond（钻石苑）' },
+    localizedNames: { cz: 'River Diamond', zh: 'River Diamond（钻石苑）', de: "River Diamond" },
     labels: ['contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5478,7 +5478,7 @@ Nejdřív byla plánována jako uzavřený městský blok, ale návrh byl přepr
   {
     name: 'River Garden',
     slug: 'river-garden-office',
-    localizedNames: { cz: 'River Garden', zh: 'River Garden（河畔花园）' },
+    localizedNames: { cz: 'River Garden', zh: 'River Garden（河畔花园）', de: "River Garden" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5513,7 +5513,7 @@ Celé nábřeží tu bývalo průmyslovou a skladovou oblastí a povodně roku 2
   {
     name: 'Rohan Business Center',
     slug: 'rohan-business-center',
-    localizedNames: { cz: 'Rohan Business Center', zh: '罗汉商务中心' },
+    localizedNames: { cz: 'Rohan Business Center', zh: '罗汉商务中心', de: "Rohan Business Center" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5548,7 +5548,7 @@ Karlínské nábřeží tvrdě zasáhly povodně roku 2002 a nová kancelářsk�
   {
     name: 'River City Praha',
     slug: 'river-city-praha',
-    localizedNames: { cz: 'River City Praha', zh: 'River City Praha（河岸城区）' },
+    localizedNames: { cz: 'River City Praha', zh: 'River City Praha（河岸城区）', de: "River City Praha" },
     labels: ['street', 'commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5584,7 +5584,7 @@ Projekt začal koncem 90. let, když developeři pochopili, že rostoucí centru
     // from the removed rohansky-ostrov card.
     name: 'Gate to Rohan Island',
     slug: 'brana-na-rohansky-ostrov',
-    localizedNames: { cz: 'Brána na Rohanský ostrov', zh: '罗汉岛之门' },
+    localizedNames: { cz: 'Brána na Rohanský ostrov', zh: '罗汉岛之门', de: "Tor zur Rohaninsel" },
     labels: ['gate', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -5621,7 +5621,7 @@ A to území má svou minulost. Ostrov nese jméno po Josefu Rohanovi, truhlář
   {
     name: 'Libeň Chateau (Town Hall)',
     slug: 'libensky-zamek-radnice',
-    localizedNames: { cz: 'Libeňský zámek (radnice)', zh: '利本城堡（区政府）' },
+    localizedNames: { cz: 'Libeňský zámek (radnice)', zh: '利本城堡（区政府）', de: "Schloss Lieben (Rathaus)" },
     labels: ['chateau', 'municipal', 'baroque'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5650,7 +5650,7 @@ Tvrz je tu poprvé zmíněna roku 1363. Roku 1595 ji koupila Eliška Hoffmannov�
   {
     name: 'Libeň Lower Station',
     slug: 'praha-liben-dolni-nadrazi',
-    localizedNames: { cz: 'Praha-Libeň dolní nádraží', zh: '利本下站' },
+    localizedNames: { cz: 'Praha-Libeň dolní nádraží', zh: '利本下站', de: "Unterer Bahnhof Libeň" },
     labels: ['transport'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5679,7 +5679,7 @@ Stanice se otevřela roku 1873 na trati Severozápadní dráhy z Prahy směrem d
   {
     name: 'Rokoska Chateau',
     slug: 'zamecek-rokoska',
-    localizedNames: { cz: 'Zámeček Rokoska', zh: '罗科斯卡小城堡' },
+    localizedNames: { cz: 'Zámeček Rokoska', zh: '罗科斯卡小城堡', de: "Schlösschen Rokoska" },
     labels: ['chateau', 'baroque'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5708,7 +5708,7 @@ Návrší pokrývaly od 16. století vinice a v 17. století tu stál barokní v
   {
     name: 'Arbes Square',
     slug: 'arbesovo-namesti',
-    localizedNames: { cz: 'Arbesovo náměstí', zh: '阿尔贝斯广场' },
+    localizedNames: { cz: 'Arbesovo náměstí', zh: '阿尔贝斯广场', de: "Arbesplatz" },
     labels: ['square', 'monument'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5737,7 +5737,7 @@ Od 60. let 19. století to bylo prostě Kostelní náměstí, podle starého kos
   {
     name: 'Bank Building on Štefánikova Street',
     slug: 'budova-banky-stefanikova-smichov',
-    localizedNames: { cz: 'Budova banky ve Štefánikově ulici', zh: '施特凡尼科娃街银行大楼' },
+    localizedNames: { cz: 'Budova banky ve Štefánikově ulici', zh: '施特凡尼科娃街银行大楼', de: "Bankgebäude in der Štefánikova" },
     labels: ['commercial', 'communism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5766,7 +5766,7 @@ Architektem byl Karel Prager, autor skleněno-ocelové budovy Federálního shro
   {
     name: 'Staropramen Visitor Centre',
     slug: 'staropramen-navstevnicke-centrum',
-    localizedNames: { cz: 'Návštěvnické centrum Staropramen', zh: 'Staropramen参观中心' },
+    localizedNames: { cz: 'Návštěvnické centrum Staropramen', zh: 'Staropramen参观中心', de: "Besucherzentrum Staropramen" },
     labels: ['brewery', 'cultural'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -5795,7 +5795,7 @@ Pivovar byl založen roku 1869 a první pivo uvařil roku 1871. Rychle rostl spo
   {
     name: 'Bílý dům (White House)',
     slug: 'bily-dum-liben',
-    localizedNames: { cz: 'Bílý dům', zh: '白宫（利本）' },
+    localizedNames: { cz: 'Bílý dům', zh: '白宫（利本）', de: "Bílý dům (Weißes Haus)" },
     labels: ['communism', 'municipal'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5824,7 +5824,7 @@ Navrhli ji architekti Karel Koutský a Jan Kozel a měla být solidním, důstoj
   {
     name: 'Palác Svět (World Palace)',
     slug: 'palac-svet',
-    localizedNames: { cz: 'Palác Svět', zh: '世界宫' },
+    localizedNames: { cz: 'Palác Svět', zh: '世界宫', de: "Palais Svět" },
     labels: ['cultural', 'functionalism'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5859,7 +5859,7 @@ Po roce 1989 budovu opustilo štěstí. Plány prodat ji nájemníkům, kteří 
   {
     name: "Löwit's Mill",
     slug: 'lowituv-mlyn',
-    localizedNames: { cz: 'Löwitův mlýn', zh: '勒维特磨坊' },
+    localizedNames: { cz: 'Löwitův mlýn', zh: '勒维特磨坊', de: "Löwit-Mühle" },
     labels: ['mill', 'restaurants-and-cafes', 'cultural'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5888,7 +5888,7 @@ Poprvé je doložen roku 1530, kdy majitel libeňského panství rozšířil sta
   {
     name: 'Thomayer Gardens',
     slug: 'thomayerovy-sady',
-    localizedNames: { cz: 'Thomayerovy sady', zh: '托马耶尔花园' },
+    localizedNames: { cz: 'Thomayerovy sady', zh: '托马耶尔花园', de: "Thomayer-Park" },
     labels: ['park', 'cafe', 'nature', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5917,7 +5917,7 @@ Zámek i jeho zahrada mají dlouhou historii: ve středověku tu stála tvrz, ko
   {
     name: 'Libeň Sokol Hall',
     slug: 'libenska-sokolovna',
-    localizedNames: { cz: 'Libeňská sokolovna', zh: '利本索科尔运动馆' },
+    localizedNames: { cz: 'Libeňská sokolovna', zh: '利本索科尔运动馆', de: "Sokolhalle Lieben" },
     labels: ['sports', 'art-nouveau'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5946,7 +5946,7 @@ Sokolské hnutí, založené roku 1862, spojovalo tělocvik s českým národní
   {
     name: 'Grab Villa',
     slug: 'grabova-vila',
-    localizedNames: { cz: 'Grabova vila', zh: '格拉布别墅' },
+    localizedNames: { cz: 'Grabova vila', zh: '格拉布别墅', de: "Villa Grab" },
     labels: ['villa', 'historicism'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -5975,7 +5975,7 @@ Postavil ji karlínský stavitel Josef Blecha pro Hermanna Graba staršího. Rod
   {
     name: 'Hercovka Homestead',
     slug: 'usedlost-hercovka',
-    localizedNames: { cz: 'Usedlost Hercovka', zh: '赫尔佐夫卡庄园' },
+    localizedNames: { cz: 'Usedlost Hercovka', zh: '赫尔佐夫卡庄园', de: "Gehöft Hercovka" },
     labels: ['homestead', 'vineyard', 'baroque'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -6004,7 +6004,7 @@ Usedlost obklopovaly vinice a roku 1741 připadla Veronice Hubatiové, provdané
   {
     name: 'Mazanka Estate',
     slug: 'usedlost-vila-mazanka',
-    localizedNames: { cz: 'Usedlost Mazanka', zh: '玛藏卡庄园' },
+    localizedNames: { cz: 'Usedlost Mazanka', zh: '玛藏卡庄园', de: "Landgut Mazanka" },
     labels: ['homestead', 'historicism'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -6039,7 +6039,7 @@ Dnes se usedlost obnovuje a vzniká v ní kavárna a pivovar vařící nealkohol
   {
     name: 'Palmovka (Libeň Homestead)',
     slug: 'palmovka-usedlost-liben',
-    localizedNames: { cz: 'Palmovka (usedlost v Libni)', zh: '帕尔莫夫卡（利本庄园）' },
+    localizedNames: { cz: 'Palmovka (usedlost v Libni)', zh: '帕尔莫夫卡（利本庄园）', de: "Palmovka (Gehöft in Lieben)" },
     labels: ['ruin', 'homestead'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -6068,7 +6068,7 @@ Roku 1631 zdejší vinici koupil Adam Fridrich a později ji prodal novoměstsk�
   {
     name: "Women's Homes",
     slug: 'zenske-domovy',
-    localizedNames: { cz: 'Ženské domovy', zh: '女子公寓' },
+    localizedNames: { cz: 'Ženské domovy', zh: '女子公寓', de: "Frauenheime" },
     labels: ['municipal', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -6097,7 +6097,7 @@ Budovu navrhli architekti Vlastimil Lada a Josef Hlaváček a projekt podporoval
   {
     name: 'Nový Smíchov Shopping Centre',
     slug: 'oc-novy-smichov',
-    localizedNames: { cz: 'OC Nový Smíchov', zh: '新斯米霍夫购物中心' },
+    localizedNames: { cz: 'OC Nový Smíchov', zh: '新斯米霍夫购物中心', de: "Einkaufszentrum Nový Smíchov" },
     labels: ['commercial', 'cafe', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -6126,7 +6126,7 @@ Závody založila v polovině 19. století rodina Ringhofferů, která vyráběl
   {
     name: 'Smíchov GATE',
     slug: 'smichov-gate',
-    localizedNames: { cz: 'Smíchov GATE', zh: '斯米霍夫之门（Smíchov GATE）' },
+    localizedNames: { cz: 'Smíchov GATE', zh: '斯米霍夫之门（Smíchov GATE）', de: "Smíchov GATE" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -6161,7 +6161,7 @@ Kolem ní starý Smíchov továren a pivovarů z velké části ustoupil skleně
   {
     name: 'Green Point',
     slug: 'green-point-smichov',
-    localizedNames: { cz: 'Green Point', zh: '绿点大厦（Green Point）' },
+    localizedNames: { cz: 'Green Point', zh: '绿点大厦（Green Point）', de: "Green Point" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -6190,7 +6190,7 @@ Má osm nadzemních a tři podzemní podlaží a několik tisíc metrů čtvere�
   {
     name: 'RockOpera Praha',
     slug: 'rockopera-praha',
-    localizedNames: { cz: 'RockOpera Praha', zh: '摇滚歌剧院布拉格（RockOpera Praha）' },
+    localizedNames: { cz: 'RockOpera Praha', zh: '摇滚歌剧院布拉格（RockOpera Praha）', de: "RockOpera Praha" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6219,7 +6219,7 @@ Areál tržnice byl postaven v letech 1893 až 1895 jako ústřední městská j
   {
     name: 'Church of St. Clement (Bubny)',
     slug: 'kostel-sv-klimenta-bubny',
-    localizedNames: { cz: 'Kostel svatého Klimenta (Bubny)', zh: '圣克莱门特教堂（布布尼）' },
+    localizedNames: { cz: 'Kostel svatého Klimenta (Bubny)', zh: '圣克莱门特教堂（布布尼）', de: "St.-Klemens-Kirche (Bubny)" },
     labels: ['church', 'baroque'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6248,7 +6248,7 @@ Poprvé je zmíněn roku 1234 jako kostel vsi Bubny a jeho farnost kdysi zahrnov
   {
     name: 'Fortuna Sports Hall',
     slug: 'sportovni-hala-fortuna',
-    localizedNames: { cz: 'Sportovní hala Fortuna', zh: '福图纳体育馆' },
+    localizedNames: { cz: 'Sportovní hala Fortuna', zh: '福图纳体育馆', de: "Sporthalle Fortuna" },
     labels: ['sports'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -6277,7 +6277,7 @@ V 50. letech vláda rozhodla, že Praha potřebuje velkou krytou halu, a starý 
   {
     name: 'Malý Berlín',
     slug: 'maly-berlin',
-    localizedNames: { cz: 'Malý Berlín', zh: '小柏林（Malý Berlín）' },
+    localizedNames: { cz: 'Malý Berlín', zh: '小柏林（Malý Berlín）', de: "Malý Berlín" },
     labels: ['street', 'jewish', 'functionalism', 'world-wars', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6306,7 +6306,7 @@ Postaven byl v letech 1937 až 1940 bytovým družstvem bankovních a spořiteln
   {
     name: 'Prague-Holešovice Railway Station',
     slug: 'praha-holesovice-nadrazi',
-    localizedNames: { cz: 'Nádraží Praha-Holešovice', zh: '布拉格－霍勒绍维采火车站' },
+    localizedNames: { cz: 'Nádraží Praha-Holešovice', zh: '布拉格－霍勒绍维采火车站', de: "Bahnhof Prag-Holešovice" },
     labels: ['transport', 'communism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6335,7 +6335,7 @@ Plány na železniční trať obcházející přeplněné centrum Prahy sahají 
   {
     name: 'Letná Lake',
     slug: 'letenske-jezirko',
-    localizedNames: { cz: 'Jezírko na Letné', zh: '莱特纳湖' },
+    localizedNames: { cz: 'Jezírko na Letné', zh: '莱特纳湖', de: "Letná-Teich" },
     labels: ['park', 'nature', 'waterbody'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6364,7 +6364,7 @@ Vážné plánování začalo znovu až kolem roku 2010 a jezírko bylo konečn�
   {
     name: 'Kramář Villa',
     slug: 'kramarova-vila',
-    localizedNames: { cz: 'Kramářova vila', zh: '克拉马日别墅' },
+    localizedNames: { cz: 'Kramářova vila', zh: '克拉马日别墅', de: "Kramář-Villa" },
     labels: ['villa', 'historicism'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -6393,7 +6393,7 @@ Kramář koupil pozemek na starém bastionu městských hradeb roku 1911 a slíb
   {
     name: 'Letná Profile',
     slug: 'letensky-profil',
-    localizedNames: { cz: 'Letenský profil', zh: '莱特纳地质剖面' },
+    localizedNames: { cz: 'Letenský profil', zh: '莱特纳地质剖面', de: "Letná-Profil" },
     labels: ['nature', 'geology'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -6422,7 +6422,7 @@ Skála je tvořena ordovickými vrstvami břidlic, křemenců a křemitých pís
   {
     name: 'K111 (Klárov Ghost Station)',
     slug: 'k111-klarov',
-    localizedNames: { cz: 'K 111 (stanice metra Klárov)', zh: 'K111（克拉洛夫幽灵地铁站）' },
+    localizedNames: { cz: 'K 111 (stanice metra Klárov)', zh: 'K111（克拉洛夫幽灵地铁站）', de: "K111 (Geisterstation Klárov)" },
     labels: ['underground', 'communism', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -6451,7 +6451,7 @@ Razila se v letech 1952 až 1960: dva eskalátorové tunely vedou dolů do jedno
   {
     name: 'Letná Viewpoint',
     slug: 'vyhlidka-na-letne',
-    localizedNames: { cz: 'Vyhlídka na Letné', zh: '莱特纳观景台' },
+    localizedNames: { cz: 'Vyhlídka na Letné', zh: '莱特纳观景台', de: "Aussichtspunkt Letná" },
     labels: ['viewpoint', 'park', 'nature'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6480,7 +6480,7 @@ Plošina vznikla roku 2020 s vyvýšenou dřevěnou podlahou a zábradlím na hr
   {
     name: 'Expo 58 Pavilion',
     slug: 'pavilon-expo-58-vystaviste',
-    localizedNames: { cz: 'Pavilon Expo 58', zh: '1958年世博会展馆' },
+    localizedNames: { cz: 'Pavilon Expo 58', zh: '1958年世博会展馆', de: "Expo-58-Pavillon" },
     labels: ['communism', 'cultural', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6497,7 +6497,7 @@ Plošina vznikla roku 2020 s vyvýšenou dřevěnou podlahou a zábradlím na hr
   {
     name: "Workers' Accident Insurance Company Building",
     slug: 'delnicka-urazova-pojistovna',
-    localizedNames: { cz: 'Budova Dělnické úrazové pojišťovny', zh: '工人意外保险公司大楼' },
+    localizedNames: { cz: 'Budova Dělnické úrazové pojišťovny', zh: '工人意外保险公司大楼', de: "Gebäude der Arbeiter-Unfallversicherungsanstalt" },
     labels: ['municipal', 'functionalism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6526,7 +6526,7 @@ Postaven byl v letech 1926 až 1929 podle návrhu Jaroslava Rösslera, žáka ve
   {
     name: 'La Fabrika',
     slug: 'la-fabrika',
-    localizedNames: { cz: 'La Fabrika', zh: '拉法布里卡剧场（La Fabrika）' },
+    localizedNames: { cz: 'La Fabrika', zh: '拉法布里卡剧场（La Fabrika）', de: "La Fabrika" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6555,7 +6555,7 @@ Stojí mezi ulicemi starých průmyslových Holešovic na místě, kde kdysi st�
   {
     name: 'Holešovice Market Halls',
     slug: 'holesovicka-trznice',
-    localizedNames: { cz: 'Holešovická tržnice (Pražská tržnice)', zh: '霍勒绍维采市场' },
+    localizedNames: { cz: 'Holešovická tržnice (Pražská tržnice)', zh: '霍勒绍维采市场', de: "Markthallen Holleschowitz" },
     labels: ['cultural', 'historicism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6590,7 +6590,7 @@ Tržní hala uprostřed prodává ovoce a zeleninu po celý rok, zatímco v dal�
   {
     name: 'Art Gen',
     slug: 'art-gen-holesovice',
-    localizedNames: { cz: 'Art Gen', zh: '艺术基因大厦（Art Gen）' },
+    localizedNames: { cz: 'Art Gen', zh: '艺术基因大厦（Art Gen）', de: "Art Gen" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6619,7 +6619,7 @@ Komplex navrhli CMC Architects a postaven byl v letech 2012 až 2014 na bývalý
   {
     name: 'Dělnická',
     slug: 'delnicka-ulice',
-    localizedNames: { cz: 'Dělnická', zh: '杰尔尼茨卡街（Dělnická）' },
+    localizedNames: { cz: 'Dělnická', zh: '杰尔尼茨卡街（Dělnická）', de: "Rathaus Prag 7" },
     labels: ['municipal', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6648,7 +6648,7 @@ Radnice Prahy 7 léta sídlila ve státní budově na nábřeží Kapitána Jaro
   {
     name: 'Lighthouse Towers',
     slug: 'lighthouse-tower-holesovice',
-    localizedNames: { cz: 'Lighthouse Towers', zh: '灯塔大厦（Lighthouse Towers）' },
+    localizedNames: { cz: 'Lighthouse Towers', zh: '灯塔大厦（Lighthouse Towers）', de: "Lighthouse Towers" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6677,7 +6677,7 @@ Komplex byl postaven v letech 2001 až 2004 a tvoří ho devatenáctipodlažní 
   {
     name: 'The Wall (Artwise)',
     slug: 'artwise-the-wall',
-    localizedNames: { cz: 'The Wall (Artwise)', zh: '涂鸦墙 The Wall（Artwise）' },
+    localizedNames: { cz: 'The Wall (Artwise)', zh: '涂鸦墙 The Wall（Artwise）', de: "The Wall (Artwise)" },
     labels: ['cultural', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6706,7 +6706,7 @@ Artwise以把关于公共空间的想法变成实际项目而闻名，从霍莱�
   {
     name: 'The Chemistry Gallery',
     slug: 'chemistry-gallery',
-    localizedNames: { cz: 'The Chemistry Gallery', zh: '化学画廊（The Chemistry Gallery）' },
+    localizedNames: { cz: 'The Chemistry Gallery', zh: '化学画廊（The Chemistry Gallery）', de: "The Chemistry Gallery" },
     labels: ['cultural'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6737,7 +6737,7 @@ Právě otevřenost vůči obchodní stránce je hlavní myšlenkou galerie. Jej
   {
     name: 'Trafo Gallery',
     slug: 'trafo-gallery',
-    localizedNames: { cz: 'Trafo Gallery', zh: '特拉福画廊（Trafo Gallery）' },
+    localizedNames: { cz: 'Trafo Gallery', zh: '特拉福画廊（Trafo Gallery）', de: "Trafo Gallery" },
     labels: ['cultural'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6766,7 +6766,7 @@ Příběh začal roku 2006, kdy se umělci nastěhovali do bývalé transformovn
   {
     name: 'Police Presidium of the Czech Republic',
     slug: 'policejni-prezidium-cr',
-    localizedNames: { cz: 'Policejní prezidium České republiky', zh: '捷克共和国警察总局' },
+    localizedNames: { cz: 'Policejní prezidium České republiky', zh: '捷克共和国警察总局', de: "Polizeipräsidium der Tschechischen Republik" },
     labels: ['municipal', 'communism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6795,7 +6795,7 @@ Budova vznikla v 80. letech a obvykle se o ní mluví jako o funkčním, nikoli 
   {
     name: 'AVU Modern Gallery',
     slug: 'moderni-galerie-avu',
-    localizedNames: { cz: 'Moderní galerie AVU', zh: '布拉格艺术学院现代画廊' },
+    localizedNames: { cz: 'Moderní galerie AVU', zh: '布拉格艺术学院现代画廊', de: "Moderne Galerie der AVU" },
     labels: ['academy', 'world-wars'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -6824,7 +6824,7 @@ Navrhl ji architekt Antonín Wiehl a postavena byla roku 1891 pro velkou Jubilej
   {
     name: 'Mama Shelter Prague',
     slug: 'mama-shelter-praha',
-    localizedNames: { cz: 'Mama Shelter Prague', zh: '妈妈庇护所布拉格酒店（Mama Shelter Prague）' },
+    localizedNames: { cz: 'Mama Shelter Prague', zh: '妈妈庇护所布拉格酒店（Mama Shelter Prague）', de: "Mama Shelter Prague" },
     labels: ['commercial', 'communism', 'tower'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6853,7 +6853,7 @@ Parkhotel byl postaven roku 1967 podle návrhu architekta Zdeňka Edela s Jiří
   {
     name: 'EUSPA',
     slug: 'euspa-praha',
-    localizedNames: { cz: 'EUSPA', zh: '欧盟航天计划署（EUSPA）' },
+    localizedNames: { cz: 'EUSPA', zh: '欧盟航天计划署（EUSPA）', de: "EUSPA" },
     labels: ['contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6882,7 +6882,7 @@ Agentura vznikla roku 2004 jako Evropský dozorový úřad GNSS a roku 2010 byla
   {
     name: 'WPP Prague Campus',
     slug: 'wpp-praha-bubenska',
-    localizedNames: { cz: 'WPP Prague Campus (Bubenská 1)', zh: 'WPP布拉格园区（Bubenská 1）' },
+    localizedNames: { cz: 'WPP Prague Campus (Bubenská 1)', zh: 'WPP布拉格园区（Bubenská 1）', de: "WPP Prague Campus" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6911,7 +6911,7 @@ Navrhli ji architekti Adolf Benš a Josef Kříž a postavena byla v letech 1927
   {
     name: 'State Security (StB) Headquarters',
     slug: 'statni-bezpecnost-bartolomejska',
-    localizedNames: { cz: 'Sídlo Státní bezpečnosti (StB)', zh: '国家安全局（StB）总部' },
+    localizedNames: { cz: 'Sídlo Státní bezpečnosti (StB)', zh: '国家安全局（StB）总部', de: "Hauptquartier der Staatssicherheit (StB)" },
     labels: ['communism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -6940,7 +6940,7 @@ Domy čísla 5 a 7 vznikly v letech 1936 až 1942 podle návrhu Bohumíra Kozák
   {
     name: 'Central Wastewater Treatment Plant',
     slug: 'ustredni-cistirna-odpadnich-vod',
-    localizedNames: { cz: 'Ústřední čistírna odpadních vod', zh: '布拉格中央污水处理厂' },
+    localizedNames: { cz: 'Ústřední čistírna odpadních vod', zh: '布拉格中央污水处理厂', de: "Zentralkläranlage" },
     labels: ['municipal'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -6969,7 +6969,7 @@ Vznikla jako náhrada staré čistírny v Bubenči na druhé straně kanálu, kt
   {
     name: 'Visionary',
     slug: 'visionary-holesovice',
-    localizedNames: { cz: 'Visionary', zh: '远见大厦（Visionary）' },
+    localizedNames: { cz: 'Visionary', zh: '远见大厦（Visionary）', de: "Visionary" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -6998,7 +6998,7 @@ Budovu navrhl ateliér Jakub Cigler Architekti a stojí na rohu Plynární a Arg
   {
     name: 'Bio Oko',
     slug: 'bio-oko',
-    localizedNames: { cz: 'Bio Oko', zh: '奥科电影院（Bio Oko）' },
+    localizedNames: { cz: 'Bio Oko', zh: '奥科电影院（Bio Oko）', de: "Bio Oko" },
     labels: ['cultural', 'functionalism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7027,7 +7027,7 @@ Dům byl postaven v letech 1937 až 1940 podle návrhu architektů Josefa Šolce
   {
     name: "Šlechta's Restaurant",
     slug: 'slechtova-restaurace',
-    localizedNames: { cz: 'Šlechtova restaurace', zh: '什莱赫塔餐厅（Šlechtova restaurace）' },
+    localizedNames: { cz: 'Šlechtova restaurace', zh: '什莱赫塔餐厅（Šlechtova restaurace）', de: "Restaurant Šlechta" },
     labels: ['restaurants-and-cafes', 'historicism'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -7056,7 +7056,7 @@ Budova vznikla v letech 1689 až 1692 jako barokní letohrádek v královské ob
   {
     name: 'Rudolf Tunnel',
     slug: 'rudolfova-stola',
-    localizedNames: { cz: 'Rudolfova štola', zh: '鲁道夫水道（Rudolfova štola）' },
+    localizedNames: { cz: 'Rudolfova štola', zh: '鲁道夫水道（Rudolfova štola）', de: "Rudolfstollen" },
     labels: ['underground', 'early-modern', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -7085,7 +7085,7 @@ Císař Rudolf II. chtěl ve své oboře velký rybník a jeho inženýři našl
   {
     name: "Rudolf's Pond",
     slug: 'rudolfuv-rybnik',
-    localizedNames: { cz: 'Rudolfův rybník', zh: '鲁道夫池塘' },
+    localizedNames: { cz: 'Rudolfův rybník', zh: '鲁道夫池塘', de: "Rudolfsteich" },
     labels: ['waterbody', 'nature', 'early-modern'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -7114,7 +7114,7 @@ První rybník v královské oboře vznikl za Ferdinanda I. v polovině 16. stol
   {
     name: 'New Bridge to Imperial Island',
     slug: 'novy-most-cisarsky-ostrov',
-    localizedNames: { cz: 'Nový most na Císařský ostrov', zh: '通往皇帝岛新桥' },
+    localizedNames: { cz: 'Nový most na Císařský ostrov', zh: '通往皇帝岛新桥', de: "Neue Brücke zur Kaiserinsel" },
     labels: ['bridge'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -7149,7 +7149,7 @@ Ani tenhle most ale není posledním slovem. S podjezdnou výškou asi 5,4 metru
   {
     name: 'Teplárna Holešovice',
     slug: 'teplarna-holesovice',
-    localizedNames: { cz: 'Teplárna Holešovice', zh: '霍勒绍维采热电厂（Teplárna Holešovice）' },
+    localizedNames: { cz: 'Teplárna Holešovice', zh: '霍勒绍维采热电厂（Teplárna Holešovice）', de: "Heizkraftwerk Holešovice" },
     labels: ['factory'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7178,7 +7178,7 @@ Koncem 19. století se Praha rozhodla, že potřebuje jednu ústřední elektrá
   {
     name: 'Cross Club',
     slug: 'cross-club',
-    localizedNames: { cz: 'Cross Club', zh: 'Cross Club' },
+    localizedNames: { cz: 'Cross Club', zh: 'Cross Club', de: "Cross Club" },
     labels: ['cultural'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7219,7 +7219,7 @@ Socha je výsměchem režimu. Severní Korea je plná obřích soch Kimova děda
   {
     name: 'Akciové parní mlýny (Classic 7 Business Park)',
     slug: 'akciove-parni-mlyny',
-    localizedNames: { cz: 'Akciové parní mlýny (Classic 7 Business Park)', zh: '股份制蒸汽磨坊（Classic 7商务园区）' },
+    localizedNames: { cz: 'Akciové parní mlýny (Classic 7 Business Park)', zh: '股份制蒸汽磨坊（Classic 7商务园区）', de: "Akciové parní mlýny (Classic 7 Business Park)" },
     labels: ['mill', 'commercial', 'art-nouveau'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7248,7 +7248,7 @@ Společnost založila roku 1909 skupina mlynářů, kteří chtěli vlastní vel
   {
     name: 'Lávka HolKa',
     slug: 'stvanicka-lavka-holka',
-    localizedNames: { cz: 'Štvanická lávka (HolKa)', zh: 'HolKa人行桥（斯特瓦尼采）' },
+    localizedNames: { cz: 'Štvanická lávka (HolKa)', zh: 'HolKa人行桥（斯特瓦尼采）', de: "Steg HolKa" },
     labels: ['bridge', 'cafe', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7277,7 +7277,7 @@ Nápad se poprvé objevil roku 1999 jako součást plánů na oživení Štvanic
   {
     name: 'Hlávkův most',
     slug: 'hlavkuv-most',
-    localizedNames: { cz: 'Hlávkův most', zh: '赫拉夫卡大桥（Hlávkův most）' },
+    localizedNames: { cz: 'Hlávkův most', zh: '赫拉夫卡大桥（Hlávkův most）', de: "Hlávka-Brücke" },
     labels: ['bridge'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7308,7 +7308,7 @@ Nová městská jatka v Holešovicích, otevřená roku 1895, potřebovala lepš
     // `evropska-trida` on 2026-11-10 so the Evropská pack could take that slug.
     name: 'Building CUBE',
     slug: 'cube-vokovice',
-    localizedNames: { cz: 'Budova CUBE', zh: 'CUBE' },
+    localizedNames: { cz: 'Budova CUBE', zh: 'CUBE', de: "Gebäude CUBE" },
     labels: ['commercial', 'brutalism', 'communism'],
     district: 'Praha 6',
     quarter: 'Vokovice',
@@ -7337,7 +7337,7 @@ Dokončen byl roku 1977 podle návrhu Stanislava France, Jana Nováčka a Vladim
   {
     name: 'Jugoslávských partyzánů',
     slug: 'jugoslavskych-partyzanu',
-    localizedNames: { cz: 'Jugoslávských partyzánů', zh: '南斯拉夫游击队员街（Jugoslávských partyzánů）' },
+    localizedNames: { cz: 'Jugoslávských partyzánů', zh: '南斯拉夫游击队员街（Jugoslávských partyzánů）', de: "Jugoslávských partyzánů" },
     labels: ['street', 'transport'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -7366,7 +7366,7 @@ Ulice sleduje starou cestu do Velvar, která tudy vedla nejméně od 17. stolet�
   {
     name: 'Memorial to Czechoslovak Soldiers of the Second World War',
     slug: 'pamatnik-ceskoslovenskym-vojakum-2-svetove-valky',
-    localizedNames: { cz: 'Památník československým vojákům z II. světové války', zh: '第二次世界大战捷克斯洛伐克军人纪念碑' },
+    localizedNames: { cz: 'Památník československým vojákům z II. světové války', zh: '第二次世界大战捷克斯洛伐克军人纪念碑', de: "Denkmal für die tschechoslowakischen Soldaten des Zweiten Weltkriegs" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7401,7 +7401,7 @@ Po roce 1948 byla řada těchto vojáků, hlavně ti, kdo bojovali na Západě, 
   {
     name: 'Victoria Palace',
     slug: 'victoria-palace',
-    localizedNames: { cz: 'Victoria Palace', zh: '维多利亚宫（Victoria Palace）' },
+    localizedNames: { cz: 'Victoria Palace', zh: '维多利亚宫（Victoria Palace）', de: "Victoria Palace" },
     labels: ['contemporary'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -7430,7 +7430,7 @@ Engel navrhl Vítězné náměstí jako vznešené klasicistní centrum nové č
   {
     name: 'Prague 6 District Office',
     slug: 'urad-mestske-casti-praha-6',
-    localizedNames: { cz: 'Úřad městské části Praha 6', zh: '布拉格6区区政府大楼' },
+    localizedNames: { cz: 'Úřad městské části Praha 6', zh: '布拉格6区区政府大楼', de: "Bezirksamt Prag 6" },
     labels: ['municipal'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -7459,7 +7459,7 @@ Navrhl ji architekt Alois Krofta s plány z roku 1923 a stavební povolení bylo
   {
     name: 'Puškinovo náměstí Park',
     slug: 'puskinovo-namesti-park',
-    localizedNames: { cz: 'Park Puškinovo náměstí', zh: '普希金广场公园' },
+    localizedNames: { cz: 'Park Puškinovo náměstí', zh: '普希金广场公园', de: "Park am Puschkinplatz" },
     labels: ['park', 'monument'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -7488,7 +7488,7 @@ Náměstí bylo založeno roku 1925 a nejdřív se jmenovalo Uralské, podle Ura
   {
     name: 'Hanspaulka Chateau',
     slug: 'zamecek-hanspaulka',
-    localizedNames: { cz: 'Zámeček Hanspaulka', zh: '汉斯保尔卡小城堡' },
+    localizedNames: { cz: 'Zámeček Hanspaulka', zh: '汉斯保尔卡小城堡', de: "Schlösschen Hanspaulka" },
     labels: ['chateau', 'baroque'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7517,7 +7517,7 @@ Vinice pokrývaly tento svah už na počátku 16. století a roku 1584 tu stála
   {
     name: 'Chapel of St. Michael the Archangel (Dejvice)',
     slug: 'kaple-sv-michaela-archandela-dejvice',
-    localizedNames: { cz: 'Kaple svatého Michaela archanděla (Dejvice)', zh: '圣米迦勒天使长小教堂（德伊维采）' },
+    localizedNames: { cz: 'Kaple svatého Michaela archanděla (Dejvice)', zh: '圣米迦勒天使长小教堂（德伊维采）', de: "St.-Michaels-Kapelle (Dejwitz)" },
     labels: ['church', 'baroque'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7546,7 +7546,7 @@ V polovině 17. století koupil staroměstský měšťan Václav Doležal, povol
   {
     name: 'Vlčovka Homestead',
     slug: 'usedlost-vlcovka',
-    localizedNames: { cz: 'Usedlost Vlčovka', zh: '弗尔乔夫卡庄园' },
+    localizedNames: { cz: 'Usedlost Vlčovka', zh: '弗尔乔夫卡庄园', de: "Gehöft Vlčovka" },
     labels: ['homestead'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7575,7 +7575,7 @@ V polovině 19. století vlastnil Jan Wiltsch sousední usedlost Hercovku. Proda
   {
     name: 'Strakovka Homestead',
     slug: 'strakovka-usedlost',
-    localizedNames: { cz: 'Strakovka (usedlost)', zh: '斯特拉科夫卡庄园' },
+    localizedNames: { cz: 'Strakovka (usedlost)', zh: '斯特拉科夫卡庄园', de: "Hof Strakovka" },
     labels: ['homestead', 'classicism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7604,7 +7604,7 @@ Na počátku 17. století tu bylo několik malých vinic spojeno v jediný majet
   {
     name: 'Hadovka Homestead',
     slug: 'hadovka-usedlost',
-    localizedNames: { cz: 'Hadovka (usedlost)', zh: '哈多夫卡庄园' },
+    localizedNames: { cz: 'Hadovka (usedlost)', zh: '哈多夫卡庄园', de: "Gehöft Hadovka" },
     labels: ['homestead', 'historicism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7633,7 +7633,7 @@ V 16. století pokrývalo tento svah několik malých vinic, které byly pozděj
   {
     name: 'Zlatnice Homestead',
     slug: 'zlatnice-usedlost',
-    localizedNames: { cz: 'Zlatnice (pražská usedlost)', zh: '兹拉特尼采庄园' },
+    localizedNames: { cz: 'Zlatnice (pražská usedlost)', zh: '兹拉特尼采庄园', de: "Gehöft Zlatnice" },
     labels: ['homestead', 'ruin'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -7664,7 +7664,7 @@ Usedlost vyrostla na místě starého vinného lisu. Koncem 17. století patřil
   {
     name: 'Bohnice Viewpoint',
     slug: 'bohnicka-vyhlidka',
-    localizedNames: { cz: 'Bohnická vyhlídka', zh: '波赫尼采观景台' },
+    localizedNames: { cz: 'Bohnická vyhlídka', zh: '波赫尼采观景台', de: "Aussichtspunkt Bohnice" },
     labels: ['viewpoint', 'nature', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7693,7 +7693,7 @@ Z okraje louky se díváte do hlubokého údolí Vltavy, která opouští Prahu 
   {
     name: 'Trojan Horse',
     slug: 'trojsky-kun',
-    localizedNames: { cz: 'Trojský kůň', zh: '特洛伊木马' },
+    localizedNames: { cz: 'Trojský kůň', zh: '特洛伊木马', de: "Trojanisches Pferd" },
     labels: ['cultural', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7722,7 +7722,7 @@ Kůň byl osobním projektem výtvarníka a grafika Ivana Nacvalače, který ho 
   {
     name: "St. Clare's Vineyard and Chapel",
     slug: 'kaple-svate-klary-troja',
-    localizedNames: { cz: 'Vinice a kaple svaté Kláry', zh: '圣克拉拉葡萄园和小教堂' },
+    localizedNames: { cz: 'Vinice a kaple svaté Kláry', zh: '圣克拉拉葡萄园和小教堂', de: "Weinberg und Kapelle St. Klara" },
     labels: ['church', 'vineyard', 'baroque'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7757,7 +7757,7 @@ Svah pod ní je vinice svaté Kláry, jedna z nejstarších v Praze: réva tu na
   {
     name: 'Fata Morgana Greenhouse',
     slug: 'sklenik-fata-morgana',
-    localizedNames: { cz: 'Skleník Fata Morgana', zh: '法塔摩根纳热带温室' },
+    localizedNames: { cz: 'Skleník Fata Morgana', zh: '法塔摩根纳热带温室', de: "Gewächshaus Fata Morgana" },
     labels: ['nature', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7792,7 +7792,7 @@ Každé jaro skleník hostí i oblíbenou výstavu motýlů, kdy mezi návštěv
   {
     name: 'Japanese Garden (Troja)',
     slug: 'japonska-zahrada-troja',
-    localizedNames: { cz: 'Japonská zahrada', zh: '日本园（特罗亚）' },
+    localizedNames: { cz: 'Japonská zahrada', zh: '日本园（特罗亚）', de: "Japanischer Garten (Troja)" },
     labels: ['park', 'nature', 'cultural'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7821,7 +7821,7 @@ Práce na zahradě začaly roku 1995 a veřejnosti se otevřela roku 1997. Má d
   {
     name: 'Troja Garden Labyrinth',
     slug: 'labyrint-trojske-zahrady',
-    localizedNames: { cz: 'Labyrint v Trojských zahradách', zh: '特罗亚花园迷宫' },
+    localizedNames: { cz: 'Labyrint v Trojských zahradách', zh: '特罗亚花园迷宫', de: "Labyrinth der Trojaer Gärten" },
     labels: ['park', 'nature', 'baroque', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7850,7 +7850,7 @@ Zahrady byly založeny koncem 17. století pro hraběte Václava Vojtěcha ze Š
   {
     name: 'Podbaba–Podhoří Ferry',
     slug: 'privoz-podbaba-podhori',
-    localizedNames: { cz: 'Přívoz Podbaba – Podhoří', zh: '波德巴巴－波德霍日渡船' },
+    localizedNames: { cz: 'Přívoz Podbaba – Podhoří', zh: '波德巴巴－波德霍日渡船', de: "Fähre Podbaba–Podhoří" },
     labels: ['transport', 'nature'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -7885,7 +7885,7 @@ Na podhořské straně vedou cesty podél řeky k Troji, zoo a botanické zahrad
   {
     name: 'Velká Skála Meadow',
     slug: 'louka-velka-skala',
-    localizedNames: { cz: 'Louka Velká skála', zh: '大岩草甸' },
+    localizedNames: { cz: 'Louka Velká skála', zh: '大岩草甸', de: "Wiese Velká skála" },
     labels: ['nature', 'geology'],
     district: 'Praha 8',
     quarter: 'Troja',
@@ -7922,7 +7922,7 @@ Tenká půda a plné slunce na vrcholu udržují louku suchou a otevřenou, podo
   {
     name: 'Vraný Farmstead',
     slug: 'statek-vranych',
-    localizedNames: { cz: 'Statek Vraných', zh: '弗拉尼庄园' },
+    localizedNames: { cz: 'Statek Vraných', zh: '弗拉尼庄园', de: "Gutshof Vraný" },
     labels: ['homestead', 'baroque'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -7957,7 +7957,7 @@ Dnes statek patří městu a provozuje ho spolek Bohnice žijí jako sousedské 
   {
     name: 'Church of St. Wenceslas (Bohnice)',
     slug: 'kostel-svateho-vaclava-bohnice',
-    localizedNames: { cz: 'Kostel svatého Václava (Bohnice)', zh: '圣瓦茨拉夫教堂（波赫尼采）' },
+    localizedNames: { cz: 'Kostel svatého Václava (Bohnice)', zh: '圣瓦茨拉夫教堂（波赫尼采）', de: "St.-Wenzels-Kirche (Bohnice)" },
     labels: ['church', 'art-nouveau'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -7992,7 +7992,7 @@ Druhý život začal roku 1990, kdy první ředitel nemocnice po pádu komunismu
   {
     name: 'Bohnice Psychiatric Hospital',
     slug: 'psychiatricka-nemocnice-bohnice',
-    localizedNames: { cz: 'Psychiatrická nemocnice Bohnice', zh: '波赫尼采精神病院' },
+    localizedNames: { cz: 'Psychiatrická nemocnice Bohnice', zh: '波赫尼采精神病院', de: "Psychiatrische Klinik Bohnice" },
     labels: ['hospital', 'art-nouveau'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8027,7 +8027,7 @@ Dnes je areál veřejnosti přístupný a je oblíbeným místem procházek s di
   {
     name: 'Bohnice Chateau',
     slug: 'zamek-bohnice',
-    localizedNames: { cz: 'Zámek Bohnice', zh: '波赫尼采城堡' },
+    localizedNames: { cz: 'Zámek Bohnice', zh: '波赫尼采城堡', de: "Schloss Bohnice" },
     labels: ['chateau', 'baroque'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8056,7 +8056,7 @@ Ves má hluboké kořeny. Ve 13. století patřila benediktinkám od sv. Jiří 
   {
     name: 'Hospic Štrasburk',
     slug: 'hospic-strasburk',
-    localizedNames: { cz: 'Hospic Štrasburk', zh: '什特拉斯堡临终关怀院' },
+    localizedNames: { cz: 'Hospic Štrasburk', zh: '什特拉斯堡临终关怀院', de: "Hospiz Štrasburk" },
     labels: ['hospital', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8085,7 +8085,7 @@ Roku 1820 koupil anglický baron Isaac Osborne bohnický zámek a vesnické dvor
   {
     name: 'Church of St. Peter and Paul (Bohnice)',
     slug: 'kostel-svateho-petra-a-pavla-bohnice',
-    localizedNames: { cz: 'Kostel svatého Petra a Pavla (Bohnice)', zh: '圣伯多禄与圣保禄教堂（波赫尼采）' },
+    localizedNames: { cz: 'Kostel svatého Petra a Pavla (Bohnice)', zh: '圣伯多禄与圣保禄教堂（波赫尼采）', de: "St.-Peter-und-Paul-Kirche (Bohnice)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8114,7 +8114,7 @@ Původní románský kostel vysvětil 30. května 1158 pražský biskup Daniel z
   {
     name: 'Bohnice Dynamite Factory',
     slug: 'dynamitka-bohnice',
-    localizedNames: { cz: 'Dynamitka Bohnice', zh: '波赫尼采诺贝尔炸药厂' },
+    localizedNames: { cz: 'Dynamitka Bohnice', zh: '波赫尼采诺贝尔炸药厂', de: "Dynamitfabrik Bohnice" },
     labels: ['ruin', 'factory'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8149,7 +8149,7 @@ Po roce 1989 areál několikrát změnil majitele. Dnes z něj zbylo jen několi
   {
     name: 'Theatre Behind the Fence',
     slug: 'divadlo-za-plotem',
-    localizedNames: { cz: 'Divadlo Za plotem', zh: '"篱笆后"剧院' },
+    localizedNames: { cz: 'Divadlo Za plotem', zh: '"篱笆后"剧院', de: "Divadlo Za plotem" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8178,7 +8178,7 @@ Budova byla dokončena ve 20. letech a divadlo začalo fungovat roku 1932. Od za
   {
     name: 'Zelenohorská Panel House',
     slug: 'dum-zelenohorska',
-    localizedNames: { cz: 'Dům v ulici Zelenohorská', zh: '泽莱诺霍尔斯卡街板楼' },
+    localizedNames: { cz: 'Dům v ulici Zelenohorská', zh: '泽莱诺霍尔斯卡街板楼', de: "Plattenbau Zelenohorská" },
     labels: ['housing', 'street', 'communism'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -8207,7 +8207,7 @@ Je součástí obrovského sídliště Bohnice na severním okraji Prahy, postav
   {
     name: 'Krakov Shopping Centre',
     slug: 'oc-krakov',
-    localizedNames: { cz: 'OC Krakov', zh: '克拉科夫购物中心' },
+    localizedNames: { cz: 'OC Krakov', zh: '克拉科夫购物中心', de: "Einkaufszentrum Krakov" },
     labels: ['commercial', 'cafe', 'communism', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Troja',
@@ -8236,7 +8236,7 @@ Obchodní centrum tu stojí od dob výstavby sídliště. V 10. letech 21. stole
   {
     name: 'Lidice Memorial Museum',
     slug: 'muzeum-pamatniku-lidice',
-    localizedNames: { cz: 'Muzeum Památníku Lidice', zh: '利迪策纪念馆博物馆' },
+    localizedNames: { cz: 'Muzeum Památníku Lidice', zh: '利迪策纪念馆博物馆', de: "Museum der Gedenkstätte Lidice" },
     labels: ['museum', 'world-wars', 'hidden-gem', 'outside'],
     coordinates: { lat: 50.144365443101364, lng: 14.20042866042745 },
     rarity: 'epic',
@@ -8263,7 +8263,7 @@ Budova muzea byla poprvé otevřena roku 1962 jako součást památníku s kolon
   {
     name: 'Mass Grave of the Lidice Men',
     slug: 'hromadny-hrob-lidice',
-    localizedNames: { cz: 'Hromadný hrob zavražděných lidických mužů', zh: '利迪策遇难男性集体墓' },
+    localizedNames: { cz: 'Hromadný hrob zavražděných lidických mužů', zh: '利迪策遇难男性集体墓', de: "Massengrab der Männer von Lidice" },
     labels: ['monument', 'cemetery', 'world-wars', 'outside'],
     coordinates: { lat: 50.141592520971514, lng: 14.200777224060193 },
     rarity: 'epic',
@@ -8298,7 +8298,7 @@ Lidické ženy byly poslány do koncentračního tábora Ravensbrück a většin
   {
     name: 'Church of St. James the Greater (Petrovice)',
     slug: 'kostel-svateho-jakuba-starsiho-petrovice',
-    localizedNames: { cz: 'Kostel svatého Jakuba Staršího', zh: '圣雅各伯大教堂（彼得罗维采）' },
+    localizedNames: { cz: 'Kostel svatého Jakuba Staršího', zh: '圣雅各伯大教堂（彼得罗维采）', de: "St.-Jakobs-Kirche (Petrovice)" },
     labels: ['church', 'gothic'],
     district: 'Praha 15',
     quarter: 'Petrovice',
@@ -8327,7 +8327,7 @@ Stavebně historické průzkumy naznačují, že vznikl ve druhé polovině 13. 
   {
     name: 'Petrovice Chateau',
     slug: 'zamek-petrovice',
-    localizedNames: { cz: 'Zámek Petrovice', zh: '彼得罗维采城堡' },
+    localizedNames: { cz: 'Zámek Petrovice', zh: '彼得罗维采城堡', de: "Schloss Petrovice" },
     labels: ['ruin', 'chateau', 'baroque'],
     district: 'Praha 15',
     quarter: 'Petrovice',
@@ -8362,7 +8362,7 @@ Dnes je budova v soukromém vlastnictví, veřejnosti nepřístupná a ve špatn
   {
     name: "Krtek's World",
     slug: 'krtkuv-svet',
-    localizedNames: { cz: 'Krtkův svět', zh: '鼹鼠的世界' },
+    localizedNames: { cz: 'Krtkův svět', zh: '鼹鼠的世界', de: "Welt des kleinen Maulwurfs" },
     labels: ['cafe'],
     district: 'Praha 15',
     quarter: 'Horní Měcholupy',
@@ -8391,7 +8391,7 @@ Na jedno místo se tu vejde hodně: prolézačky, lanové mosty, houpačky a skl
   {
     name: 'Zoopark Milíčov',
     slug: 'zoopark-milicov',
-    localizedNames: { cz: 'Zoopark Milíčov', zh: '米利乔夫动物园' },
+    localizedNames: { cz: 'Zoopark Milíčov', zh: '米利乔夫动物园', de: "Zoopark Milíčov" },
     labels: ['nature', 'cafe', 'hidden-gem'],
     district: 'Praha 11',
     quarter: 'Háje',
@@ -8420,7 +8420,7 @@ Na tomto místě stál od středověku dvůr a v 19. století byla jeho hlavní 
   {
     name: 'Path of the 50th Parallel',
     slug: 'prubeh-50-rovnobezky',
-    localizedNames: { cz: 'Průběh 50. rovnoběžky', zh: '第50纬线之路' },
+    localizedNames: { cz: 'Průběh 50. rovnoběžky', zh: '第50纬线之路', de: "Denkmal des 50. Breitengrads" },
     labels: ['monument', 'hidden-gem'],
     district: 'Praha 12',
     quarter: 'Písnice',
@@ -8449,7 +8449,7 @@ Po většinu své cesty Prahou prochází 50. rovnoběžka neoznačená a nepov�
   {
     name: 'Mother Teresa Community Centre',
     slug: 'komunitni-centrum-matky-terezy',
-    localizedNames: { cz: 'Komunitní centrum Matky Terezy', zh: '德肋撒修女社区中心' },
+    localizedNames: { cz: 'Komunitní centrum Matky Terezy', zh: '德肋撒修女社区中心', de: "Gemeindezentrum Mutter Teresa" },
     labels: ['church', 'contemporary'],
     district: 'Praha 11',
     quarter: 'Chodov',
@@ -8480,7 +8480,7 @@ Sídliště, domov desítek tisíc lidí, vzniklo za komunismu bez vlastního ko
   {
     name: 'Church of the Beheading of St. John the Baptist (Hostivař)',
     slug: 'kostel-steti-sv-jana-krtitele-hostivar',
-    localizedNames: { cz: 'Kostel Stětí svatého Jana Křtitele', zh: '施洗约翰斩首教堂（霍斯蒂瓦日）' },
+    localizedNames: { cz: 'Kostel Stětí svatého Jana Křtitele', zh: '施洗约翰斩首教堂（霍斯蒂瓦日）', de: "Johannes-Enthauptung-Kirche (Hostivař)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8509,7 +8509,7 @@ Kostel nejspíš sahá do 11. nebo 12. století, zhruba do doby, kdy se Hostiva�
   {
     name: 'Bell Tower of the Church of St. John the Baptist',
     slug: 'zvonice-kostela-jana-krtitele-hostivar',
-    localizedNames: { cz: 'Zvonice kostela Jana Křtitele', zh: '施洗约翰教堂钟楼' },
+    localizedNames: { cz: 'Zvonice kostela Jana Křtitele', zh: '施洗约翰教堂钟楼', de: "Glockenturm der St.-Johannes-der-Täufer-Kirche" },
     labels: ['church'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8538,7 +8538,7 @@ Zvonice stojí u jižní zdi bývalého kostelního hřbitova. Její hranolová 
   {
     name: 'Hostivař Weir',
     slug: 'hostivarsky-jez',
-    localizedNames: { cz: 'Hostivařský jez', zh: '霍斯蒂瓦日水堰' },
+    localizedNames: { cz: 'Hostivařský jez', zh: '霍斯蒂瓦日水堰', de: "Wehr Hostivař" },
     labels: ['waterbody'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8567,7 +8567,7 @@ Po generace odváděl jez se svým malým rybníčkem vodu z Botiče do náhonu,
   {
     name: 'Toulcův dvůr',
     slug: 'toulcuv-dvur',
-    localizedNames: { cz: 'Toulcův dvůr', zh: '图尔采夫庄园' },
+    localizedNames: { cz: 'Toulcův dvůr', zh: '图尔采夫庄园', de: "Toulcův dvůr" },
     labels: ['homestead'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8596,7 +8596,7 @@ Dvůr je poprvé zmíněn roku 1362, kdy už patřil Sázavskému klášteru: to
   {
     name: 'VIVO! Hostivař',
     slug: 'vivo-hostivar',
-    localizedNames: { cz: 'VIVO! Hostivař', zh: 'VIVO! Hostivař购物中心' },
+    localizedNames: { cz: 'VIVO! Hostivař', zh: 'VIVO! Hostivař购物中心', de: "VIVO! Hostivař" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8625,7 +8625,7 @@ Vzniklo v letech 1998 až 2000 podle návrhu ateliéru GAMA pod vedením archite
   {
     name: 'Meanders of the Botič',
     slug: 'meandry-botice',
-    localizedNames: { cz: 'Meandry Botiče', zh: '博季奇河曲' },
+    localizedNames: { cz: 'Meandry Botiče', zh: '博季奇河曲', de: "Botič-Mäander" },
     labels: ['nature', 'waterbody'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8660,7 +8660,7 @@ Podél potoka vede cesta, takže celý úsek mezi přehradou a starými Záběhl
   {
     name: 'Upper Mill and Lower Mill (Hostivař)',
     slug: 'horejsi-a-dolejsi-mlyn-hostivar',
-    localizedNames: { cz: 'Hořejší mlýn a Dolejší mlýn', zh: '霍斯蒂瓦日上磨坊与下磨坊' },
+    localizedNames: { cz: 'Hořejší mlýn a Dolejší mlýn', zh: '霍斯蒂瓦日上磨坊与下磨坊', de: "Obere und Untere Mühle (Hostivař)" },
     labels: ['mill', 'baroque'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -8691,7 +8691,7 @@ Dolejší mlýn je nejspíš starší z obou a stál tu pravděpodobně už konc
   {
     name: 'Dačická Bell Tower (Horní Měcholupy)',
     slug: 'zvonicka-dacicka-horni-mecholupy',
-    localizedNames: { cz: 'Zvonička Dačická', zh: '达奇茨卡钟塔（上梅霍卢皮）' },
+    localizedNames: { cz: 'Zvonička Dačická', zh: '达奇茨卡钟塔（上梅霍卢皮）', de: "Glockentürmchen Dačická (Horní Měcholupy)" },
     labels: ['tower', 'communism'],
     district: 'Praha 15',
     quarter: 'Horní Měcholupy',
@@ -8720,7 +8720,7 @@ Rozhodnutí postavit tu novou zvonici padlo roku 1977, když kolem rostlo sídli
   {
     name: 'Dolní Měcholupy',
     slug: 'dolni-mecholupy',
-    localizedNames: { cz: 'Dolní Měcholupy', zh: '下梅霍卢皮' },
+    localizedNames: { cz: 'Dolní Měcholupy', zh: '下梅霍卢皮', de: "Dolní Měcholupy" },
     labels: ['village-and-town', 'street'],
     district: 'Praha 15',
     quarter: 'Dolní Měcholupy',
@@ -8757,7 +8757,7 @@ Dnes je to městská část s několika tisíci obyvateli, se starou návsí, no
   {
     name: 'Libuš Meteorological Tower',
     slug: 'meteorologicka-vez-libus',
-    localizedNames: { cz: 'Meteorologická věž Libuš', zh: '利布舍气象塔' },
+    localizedNames: { cz: 'Meteorologická věž Libuš', zh: '利布舍气象塔', de: "Wetterturm Libuš" },
     labels: ['tower', 'municipal', 'communism'],
     district: 'Praha 12',
     quarter: 'Kamýk',
@@ -8786,7 +8786,7 @@ Tím architektem byl Karel Hubáček, jehož Ještěd získal roku 1969 mezinár
   {
     name: 'Prague-Eden Train Station',
     slug: 'praha-eden-nadrazi',
-    localizedNames: { cz: 'Nádraží Praha-Eden', zh: '布拉格伊甸站' },
+    localizedNames: { cz: 'Nádraží Praha-Eden', zh: '布拉格伊甸站', de: "Bahnhof Prag-Eden" },
     labels: ['transport'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -8815,7 +8815,7 @@ Před stadionem a nákupním centrem tu byl Eden, lunapark s atrakcemi, hudbou a
   {
     name: 'Church of the Nativity of the Virgin Mary (Záběhlice)',
     slug: 'kostel-narozeni-panny-marie-zabehlice',
-    localizedNames: { cz: 'Kostel Narození Panny Marie (Záběhlice)', zh: '萨别赫利采圣母诞生堂' },
+    localizedNames: { cz: 'Kostel Narození Panny Marie (Záběhlice)', zh: '萨别赫利采圣母诞生堂', de: "Mariä-Geburt-Kirche (Záběhlice)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 10',
     quarter: 'Záběhlice',
@@ -8844,7 +8844,7 @@ První kostel tu nejspíš postavila vyšehradská kapitula, která ve 12. stole
   {
     name: 'Záběhlice Chateau',
     slug: 'zabehlicky-zamek',
-    localizedNames: { cz: 'Záběhlický zámek', zh: '萨别赫利采城堡' },
+    localizedNames: { cz: 'Záběhlický zámek', zh: '萨别赫利采城堡', de: "Schloss Záběhlice" },
     labels: ['chateau', 'historicism'],
     district: 'Praha 10',
     quarter: 'Záběhlice',
@@ -8873,7 +8873,7 @@ Záběhlice jsou poprvé zmíněny roku 1088 v zakládací listině Vyšehradsk�
   {
     name: 'Královice Fortress',
     slug: 'tvrz-kralovice',
-    localizedNames: { cz: 'Tvrz Královice', zh: '克拉洛维采要塞' },
+    localizedNames: { cz: 'Tvrz Královice', zh: '克拉洛维采要塞', de: "Feste Královice" },
     labels: ['ruin', 'castle and fortress', 'renaissance'],
     district: 'Praha 22',
     quarter: 'Královice',
@@ -8902,7 +8902,7 @@ Tvrz se v pramenech poprvé objevuje za jakéhosi Pešíka z Komárova, který j
   {
     name: 'Hamr Pond',
     slug: 'hamersky-rybnik',
-    localizedNames: { cz: 'Hamerský rybník', zh: '哈梅尔池塘' },
+    localizedNames: { cz: 'Hamerský rybník', zh: '哈梅尔池塘', de: "Hamr-Teich" },
     labels: ['waterbody', 'nature', 'medieval'],
     district: 'Praha 10',
     quarter: 'Záběhlice',
@@ -8931,7 +8931,7 @@ Rybník vznikl kolem roku 1770, aby poháněl měděný hamr, který mu dal jmé
   {
     name: 'Eden Cultural House',
     slug: 'kulturni-dum-eden',
-    localizedNames: { cz: 'Kulturní dům Eden', zh: '伊甸文化宫' },
+    localizedNames: { cz: 'Kulturní dům Eden', zh: '伊甸文化宫', de: "Kulturhaus Eden" },
     labels: ['brutalism', 'communism', 'ruin'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -8960,7 +8960,7 @@ Navrhli ho architekti Hana a Dalibor Peškovi a otevřen byl roku 1987 na míst�
   {
     name: 'Cukrák Transmitter',
     slug: 'vysilac-cukrak',
-    localizedNames: { cz: 'Vysílač Cukrák', zh: '楚克拉克电视塔' },
+    localizedNames: { cz: 'Vysílač Cukrák', zh: '楚克拉克电视塔', de: "Sender Cukrák" },
     labels: ['tower', 'communism', 'outside'],
     coordinates: { lat: 49.93602890555462, lng: 14.35637512280162 },
     rarity: 'epic',
@@ -8989,7 +8989,7 @@ Stavba začala roku 1959 a vysílač byl spuštěn 26. listopadu 1961. Do té do
   {
     name: 'Levý Hradec Hillfort',
     slug: 'levy-hradec',
-    localizedNames: { cz: 'Hradiště Levý Hradec', zh: '莱维赫拉德茨古城堡遗址' },
+    localizedNames: { cz: 'Hradiště Levý Hradec', zh: '莱维赫拉德茨古城堡遗址', de: "Burgwall Levý Hradec" },
     labels: ['prehistory', 'church', 'outside'],
     coordinates: { lat: 50.16906580766914, lng: 14.3739323106094 },
     rarity: 'epic',
@@ -9016,7 +9016,7 @@ V 9. století tu bylo opevněné sídlo prvních přemyslovských knížat. Kole
   {
     name: 'Czech Meat Processors Association',
     slug: 'cesky-svaz-zpracovatelu-masa',
-    localizedNames: { cz: 'Český svaz zpracovatelů masa', zh: '捷克肉类加工者协会' },
+    localizedNames: { cz: 'Český svaz zpracovatelů masa', zh: '捷克肉类加工者协会', de: "Tschechischer Fleischverarbeiterverband" },
     labels: ['communism', 'municipal'],
     district: 'Praha 12',
     quarter: 'Písnice',
@@ -9045,7 +9045,7 @@ Svaz byl založen roku 1991, v letech, kdy se centrálně řízený masný prům
   {
     name: 'Roztoky u Prahy',
     slug: 'roztoky-u-prahy',
-    localizedNames: { cz: 'Roztoky u Prahy', zh: '罗兹托基（近布拉格）' },
+    localizedNames: { cz: 'Roztoky u Prahy', zh: '罗兹托基（近布拉格）', de: "Roztoky bei Prag" },
     labels: ['village-and-town', 'outside'],
     coordinates: { lat: 50.159477177695074, lng: 14.398119321412423 },
     rarity: 'superior',
@@ -9080,7 +9080,7 @@ K Roztokám patří také Žalov a na kopci nad ním leží Levý Hradec, staré
   {
     name: 'Central Bohemian Museum Chateau',
     slug: 'zamek-stredoceskeho-muzea-roztoky',
-    localizedNames: { cz: 'Zámek Středočeského muzea v Roztokách u Prahy', zh: '罗兹托基中波希米亚博物馆城堡' },
+    localizedNames: { cz: 'Zámek Středočeského muzea v Roztokách u Prahy', zh: '罗兹托基中波希米亚博物馆城堡', de: "Schloss des Mittelböhmischen Museums" },
     labels: ['chateau', 'museum', 'renaissance', 'outside'],
     coordinates: { lat: 50.1588829920239, lng: 14.39895640788395 },
     rarity: 'superior',
@@ -9107,7 +9107,7 @@ Zámek vyrostl ze středověké tvrze, byl přestavěn na renesanční sídlo a 
   {
     name: 'Budeč Hillfort',
     slug: 'budec',
-    localizedNames: { cz: 'Hradiště Budeč', zh: '布杰奇古城堡遗址' },
+    localizedNames: { cz: 'Hradiště Budeč', zh: '布杰奇古城堡遗址', de: "Burgwall Budeč" },
     labels: ['ruin', 'church', 'castle and fortress', 'prehistory', 'romanesque', 'outside'],
     coordinates: { lat: 50.19127471563639, lng: 14.244832902928147 },
     rarity: 'epic',
@@ -9134,7 +9134,7 @@ Ve druhé polovině 9. století tu Přemyslovci postavili opevněné hradiště,
   {
     name: 'Červený Újezd Castle',
     slug: 'hrad-cerveny-ujezd',
-    localizedNames: { cz: 'Hrad Červený Újezd', zh: '切尔韦尼乌耶兹德城堡' },
+    localizedNames: { cz: 'Hrad Červený Újezd', zh: '切尔韦尼乌耶兹德城堡', de: "Burg Červený Újezd" },
     labels: ['castle and fortress', 'museum', 'renaissance', 'hidden-gem', 'outside'],
     coordinates: { lat: 50.07207404707788, lng: 14.165290306185387 },
     rarity: 'rare',
@@ -9161,7 +9161,7 @@ Opevněné sídlo tu stálo od středověku a mnohokrát se přestavovalo. Roku 
   {
     name: 'Kladno',
     slug: 'kladno',
-    localizedNames: { cz: 'Kladno', zh: '克拉德诺市' },
+    localizedNames: { cz: 'Kladno', zh: '克拉德诺市', de: "Kladno" },
     labels: ['city', 'outside'],
     coordinates: { lat: 50.12814119998502, lng: 14.113724447997715 },
     rarity: 'epic',
@@ -9188,7 +9188,7 @@ Objev uhlí kolem Kladna v 19. století město proměnil. Otevřely se železár
   {
     name: 'Old Town of Unhošť',
     slug: 'stare-mesto-unhost',
-    localizedNames: { cz: 'Staré město Unhošť', zh: '翁霍什特老城' },
+    localizedNames: { cz: 'Staré město Unhošť', zh: '翁霍什特老城', de: "Altstadt von Unhoscht" },
     labels: ['village-and-town', 'medieval', 'hidden-gem', 'outside'],
     coordinates: { lat: 50.08486040297185, lng: 14.131907738173409 },
     rarity: 'superior',
@@ -9215,7 +9215,7 @@ Město se v pramenech poprvé objevuje ve druhé polovině 13. století. Podle t
   {
     name: 'Melantrich',
     slug: 'melantrich',
-    localizedNames: { cz: 'Palác Hvězda (Melantrich)', zh: '梅兰特里赫大楼（星辰宫）' },
+    localizedNames: { cz: 'Palác Hvězda (Melantrich)', zh: '梅兰特里赫大楼（星辰宫）', de: "Melantrich" },
     labels: ['commercial', 'art-nouveau', 'communism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9244,7 +9244,7 @@ Budova vyrostla na začátku 10. let 20. století v pozdně secesním stylu. Des
   {
     name: 'Wiehl House',
     slug: 'wiehluv-dum',
-    localizedNames: { cz: 'Wiehlův dům', zh: '维赫尔之家' },
+    localizedNames: { cz: 'Wiehlův dům', zh: '维赫尔之家', de: "Wiehl-Haus" },
     labels: ['house', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9273,7 +9273,7 @@ Architekt Antonín Wiehl si ho postavil pro sebe v letech 1895 a 1896 v české 
   {
     name: 'Euro Palace',
     slug: 'palac-euro',
-    localizedNames: { cz: 'Palác Euro', zh: '欧罗宫' },
+    localizedNames: { cz: 'Palác Euro', zh: '欧罗宫', de: "Palais Euro" },
     labels: ['tower', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9302,7 +9302,7 @@ Proluka vznikla v 70. letech, kdy byl při stavbě stanice metra Můstek stržen
   {
     name: 'Generali Palace',
     slug: 'palac-generali',
-    localizedNames: { cz: 'Palác Generali', zh: '忠利宫' },
+    localizedNames: { cz: 'Palác Generali', zh: '忠利宫', de: "Palais Generali" },
     labels: ['commercial', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9331,7 +9331,7 @@ Palác byl postaven v letech 1895 až 1898 pro italskou pojišťovnu Assicurazio
   {
     name: 'Adam Pharmacy',
     slug: 'adamova-lekarna',
-    localizedNames: { cz: 'Adamova lékárna', zh: '亚当药房' },
+    localizedNames: { cz: 'Adamova lékárna', zh: '亚当药房', de: "Adam-Apotheke" },
     labels: ['commercial', 'art-nouveau', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9360,7 +9360,7 @@ Dům vyrostl v letech 1911 až 1913 s fasádou Emila Králíčka a firmy archite
   {
     name: 'Department Store of the Czech Union of Production Cooperatives',
     slug: 'obchodni-dum-ceskeho-svazu-vyrobnich-druzstev',
-    localizedNames: { cz: 'Obchodní dům Českého svazu výrobních družstev (Družba)', zh: '捷克生产合作社联盟百货公司（友谊商店）' },
+    localizedNames: { cz: 'Obchodní dům Českého svazu výrobních družstev (Družba)', zh: '捷克生产合作社联盟百货公司（友谊商店）', de: "Kaufhaus des Tschechischen Verbands der Produktionsgenossenschaften" },
     labels: ['commercial', 'communism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9389,7 +9389,7 @@ Postaven byl v letech 1971 až 1976 v dolní části Václavského náměstí po
   {
     name: 'Diamant House',
     slug: 'diamant-house',
-    localizedNames: { cz: 'Dům Diamant', zh: '钻石大厦' },
+    localizedNames: { cz: 'Dům Diamant', zh: '钻石大厦', de: "Diamant House" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9418,7 +9418,7 @@ Devítipodlažní budovu navrhl Studio Acht a nahradila historizující obchodn�
   {
     name: 'Hotel Juliš',
     slug: 'hotel-julis',
-    localizedNames: { cz: 'Hotel Juliš', zh: '尤利什酒店' },
+    localizedNames: { cz: 'Hotel Juliš', zh: '尤利什酒店', de: "Hotel Juliš" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9447,7 +9447,7 @@ Cukrář Karel Juliš léta bojoval s památkáři o povolení nahradit chráně
   {
     name: 'Darex',
     slug: 'darex',
-    localizedNames: { cz: 'Darex', zh: '达雷克斯大楼' },
+    localizedNames: { cz: 'Darex', zh: '达雷克斯大楼', de: "Darex" },
     labels: ['commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9482,7 +9482,7 @@ Takovýto způsob přestavby, kdy se zachová historické průčelí a vše za n
   {
     name: 'Fénix Palace',
     slug: 'palac-fenix',
-    localizedNames: { cz: 'Palác Fénix', zh: '凤凰宫' },
+    localizedNames: { cz: 'Palác Fénix', zh: '凤凰宫', de: "Palais Fénix" },
     labels: ['commercial', 'cultural', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9517,7 +9517,7 @@ Sál bez sloupů slouží divákům dodnes, nyní jako sídlo Divadla Studio DVA
   {
     name: 'Josef Jungmann Monument',
     slug: 'pomnik-josefa-jungmanna',
-    localizedNames: { cz: 'Pomník Josefa Jungmanna', zh: '约瑟夫·荣格曼纪念碑' },
+    localizedNames: { cz: 'Pomník Josefa Jungmanna', zh: '约瑟夫·荣格曼纪念碑', de: "Josef-Jungmann-Denkmal" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9546,7 +9546,7 @@ Josef Jungmann (1773–1847) byl učitel, překladatel a jazykovědec. V době, 
   {
     name: 'Adria Palace',
     slug: 'palac-adria',
-    localizedNames: { cz: 'Palác Adria', zh: '阿德里亚宫' },
+    localizedNames: { cz: 'Palác Adria', zh: '阿德里亚宫', de: "Palais Adria" },
     labels: ['commercial', 'cubism', 'communism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9581,7 +9581,7 @@ Podzemní sál má za sebou rušný život. Otevřel se 18. března 1925 jako ki
   {
     name: 'Bata Palace',
     slug: 'batuv-palac',
-    localizedNames: { cz: 'Baťův palác', zh: '巴塔宫' },
+    localizedNames: { cz: 'Baťův palác', zh: '巴塔宫', de: "Palais Baťa" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9610,7 +9610,7 @@ Zlínská firma Baťa vyrostla ve 20. letech v jednoho z největších výrobců
   {
     name: 'Mottl House',
     slug: 'mottluv-dum',
-    localizedNames: { cz: 'Mottlův dům', zh: '莫特尔之家' },
+    localizedNames: { cz: 'Mottlův dům', zh: '莫特尔之家', de: "Mottl-Haus" },
     labels: ['house', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9639,7 +9639,7 @@ Na místě kdysi stál dvoupatrový barokní nárožní dům U Zlatého věnce, 
   {
     name: 'Flower House',
     slug: 'kvetinovy-dum',
-    localizedNames: { cz: 'Květinový dům (The Flow Building)', zh: '花之屋（The Flow Building）' },
+    localizedNames: { cz: 'Květinový dům (The Flow Building)', zh: '花之屋（The Flow Building）', de: "Blumenhaus" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9668,7 +9668,7 @@ Na místě kdysi stál dům U Turků, postavený roku 1880 a v roce 1920 zvýše
   {
     name: 'House of the Diamond',
     slug: 'dum-diamant',
-    localizedNames: { cz: 'Dům Diamant', zh: '钻石之家' },
+    localizedNames: { cz: 'Dům Diamant', zh: '钻石之家', de: "Haus Diamant" },
     labels: ['house', 'cubism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9697,7 +9697,7 @@ Postaven byl v letech 1912 a 1913. První návrh Friedricha Ohmanna byl ve zdrž
   {
     name: 'Fountain with the Statue of St. Joseph',
     slug: 'kasna-se-sochou-svateho-josefa',
-    localizedNames: { cz: 'Kašna se sochou svatého Josefa', zh: '圣约瑟夫喷泉' },
+    localizedNames: { cz: 'Kašna se sochou svatého Josefa', zh: '圣约瑟夫喷泉', de: "Josefsbrunnen" },
     labels: ['fountain', 'sculpture', 'baroque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -9732,7 +9732,7 @@ V baroku stavěla řada českých měst morové sloupy a sochy jako tuto na pod�
   {
     name: 'Masaryk Embankment',
     slug: 'masarykovo-nabrezi',
-    localizedNames: { cz: 'Masarykovo nábřeží', zh: '马萨里克滨河大道' },
+    localizedNames: { cz: 'Masarykovo nábřeží', zh: '马萨里克滨河大道', de: "Masaryk-Kai" },
     labels: ['street', 'art-nouveau'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -9761,7 +9761,7 @@ Před 19. stoletím lemovaly tento úsek břehu mlýny, koželužny a dřevařsk
   {
     name: 'Alois Jirásek Monument',
     slug: 'pomnik-aloise-jiraska',
-    localizedNames: { cz: 'Pomník Aloise Jiráska', zh: '阿洛伊斯·伊拉塞克纪念碑' },
+    localizedNames: { cz: 'Pomník Aloise Jiráska', zh: '阿洛伊斯·伊拉塞克纪念碑', de: "Alois-Jirásek-Denkmal" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -9790,7 +9790,7 @@ Alois Jirásek (1851–1930) byl velkým historickým romanopiscem českého ná
   {
     name: 'Savarin Palace (Mucha Museum)',
     slug: 'palac-sylva-taroucca',
-    localizedNames: { cz: 'Palác Savarin (Muchovo muzeum)', zh: '萨瓦兰宫（慕夏博物馆）' },
+    localizedNames: { cz: 'Palác Savarin (Muchovo muzeum)', zh: '萨瓦兰宫（慕夏博物馆）', de: "Palais Savarin (Mucha-Museum)" },
     labels: ['palace', 'baroque', 'museum', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9831,7 +9831,7 @@ Uvnitř otevřela začátkem roku 2025 své muzeum Nadace Mucha, kterou vede mal
   {
     name: 'Slavonic House',
     slug: 'slovansky-dum',
-    localizedNames: { cz: 'Slovanský dům', zh: '斯拉夫大厦' },
+    localizedNames: { cz: 'Slovanský dům', zh: '斯拉夫大厦', de: "Slawisches Haus" },
     labels: ['palace', 'cultural', 'classicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9860,7 +9860,7 @@ Budova začínala jako barokní palác na konci 17. století a klidné klasicist
   {
     name: "Children's House",
     slug: 'detsky-dum-praha',
-    localizedNames: { cz: 'Dětský dům', zh: '儿童之家' },
+    localizedNames: { cz: 'Dětský dům', zh: '儿童之家', de: "Kinderhaus" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -9889,7 +9889,7 @@ Postaven byl v letech 1927 až 1929 podle vítězného soutěžního návrhu Lud
   {
     name: 'Vienna Banking Union',
     slug: 'videnska-bankovni-jednota',
-    localizedNames: { cz: 'Vídeňská bankovní jednota', zh: '维也纳银行联盟大楼' },
+    localizedNames: { cz: 'Vídeňská bankovní jednota', zh: '维也纳银行联盟大楼', de: "Wiener Bankverein" },
     labels: ['commercial', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -9924,7 +9924,7 @@ Na Příkopě, které sleduje linii starého příkopu Starého Města, lemovaly
   {
     name: 'Mango Building',
     slug: 'mango-building',
-    localizedNames: { cz: 'Mango Building', zh: '芒果大厦' },
+    localizedNames: { cz: 'Mango Building', zh: '芒果大厦', de: "Mango Building" },
     labels: ['commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9953,7 +9953,7 @@ Postaven byl v letech 1894 až 1896, v době, kdy se centrum Prahy přestavovalo
   {
     name: 'Black Rose House',
     slug: 'cerna-ruze',
-    localizedNames: { cz: 'Černá Růže (Dům U Černé růže)', zh: '黑玫瑰之家' },
+    localizedNames: { cz: 'Černá Růže (Dům U Černé růže)', zh: '黑玫瑰之家', de: "Haus zur Schwarzen Rose" },
     labels: ['commercial', 'classicism', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -9982,7 +9982,7 @@ Dům tohoto jména tu stál už roku 1377, ale dnešní klasicistní budova poch
   {
     name: 'Myslbek Palace',
     slug: 'palac-myslbek',
-    localizedNames: { cz: 'Palác Myslbek', zh: '米斯贝克宫' },
+    localizedNames: { cz: 'Palác Myslbek', zh: '米斯贝克宫', de: "Palais Myslbek" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10011,7 +10011,7 @@ Pozemek se uvolnil roku 1926, kdy byla zbořena stará bankovní budova. Od 30. 
   {
     name: 'Živnostenská Bank Palace (Nekázanka)',
     slug: 'palac-zivnostenske-banky-nekazanka',
-    localizedNames: { cz: 'Palác Živnostenské banky (Nekázanka)', zh: '实业银行宫（内卡赞卡街）' },
+    localizedNames: { cz: 'Palác Živnostenské banky (Nekázanka)', zh: '实业银行宫（内卡赞卡街）', de: "Palais der Gewerbebank (Nekázanka)" },
     labels: ['commercial', 'cultural', 'historicism', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10040,7 +10040,7 @@ Pozemek se uvolnil roku 1926, kdy byla zbořena stará bankovní budova. Od 30. 
   {
     name: 'Haas Department Store',
     slug: 'haasuv-obchodni-dum',
-    localizedNames: { cz: 'Haasův obchodní dům', zh: '哈斯百货公司' },
+    localizedNames: { cz: 'Haasův obchodní dům', zh: '哈斯百货公司', de: "Kaufhaus Haas" },
     labels: ['commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10069,7 +10069,7 @@ Rakouská firma Haas & Söhne koupila roku 1869 středověký dům na tomto mís
   {
     name: 'Czech Discount Bank',
     slug: 'ceska-eskomptni-banka',
-    localizedNames: { cz: 'Česká eskomptní banka (Budova Komerční banky)', zh: '捷克贴现银行（现捷克商业银行大楼）' },
+    localizedNames: { cz: 'Česká eskomptní banka (Budova Komerční banky)', zh: '捷克贴现银行（现捷克商业银行大楼）', de: "Böhmische Escompte-Bank" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10098,7 +10098,7 @@ The Czech Discount Bank was founded in 1863 to support Czech industry and trade.
   {
     name: 'Broadway Theatre',
     slug: 'divadlo-broadway',
-    localizedNames: { cz: 'Divadlo Broadway', zh: '百老汇剧院' },
+    localizedNames: { cz: 'Divadlo Broadway', zh: '百老汇剧院', de: "Theater Broadway" },
     labels: ['theatre', 'cultural', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10127,7 +10127,7 @@ Palác Broadway vznikl v letech 1936 až 1938 podle návrhu architektů Bohumír
   {
     name: "Men's Passage",
     slug: 'panska-pasaz',
-    localizedNames: { cz: 'Pánská pasáž', zh: '男士拱廊' },
+    localizedNames: { cz: 'Pánská pasáž', zh: '男士拱廊', de: "Herrenpassage" },
     labels: ['commercial', 'street'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10162,7 +10162,7 @@ Jako mnoho pasáží v centru Prahy nabízí tichou zkratku mezi dvěma rušným
   {
     name: 'House of the Two Golden Bears',
     slug: 'dum-u-dvou-zlatych-medvedu',
-    localizedNames: { cz: 'Dům U Dvou zlatých medvědů (Muzeum hlavního města Prahy)', zh: '双金熊之家（布拉格城市博物馆分馆）' },
+    localizedNames: { cz: 'Dům U Dvou zlatých medvědů (Muzeum hlavního města Prahy)', zh: '双金熊之家（布拉格城市博物馆分馆）', de: "Haus zu den Zwei Goldenen Bären" },
     labels: ['museum', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10191,7 +10191,7 @@ Dům vznikl ze dvou gotických domů a pivovaru, poprvé zmíněných roku 1403.
   {
     name: 'Melantrichova Street',
     slug: 'melantrichova',
-    localizedNames: { cz: 'Melantrichova', zh: '梅兰特里霍娃街' },
+    localizedNames: { cz: 'Melantrichova', zh: '梅兰特里霍娃街', de: "Melantrichgasse" },
     labels: ['street', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10220,7 +10220,7 @@ Ulice sahá do středověku a několikrát změnila jméno. Jedním ze staršíc
   {
     name: 'House of the Five Crowns',
     slug: 'dum-u-peti-korun',
-    localizedNames: { cz: 'Dům U Pěti Korun', zh: '五皇冠之家' },
+    localizedNames: { cz: 'Dům U Pěti Korun', zh: '五皇冠之家', de: "Haus zu den Fünf Kronen" },
     labels: ['house', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10255,7 +10255,7 @@ Domovní znamení jako tohle byla adresním systémem staré Prahy: než se v 18
   {
     name: 'House at the Three Jugs',
     slug: 'sex-machines-museum',
-    localizedNames: { cz: 'Dům U Tří konví', zh: '三只壶之家' },
+    localizedNames: { cz: 'Dům U Tří konví', zh: '三只壶之家', de: "Haus zu den Drei Kannen" },
     labels: ['museum', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10296,7 +10296,7 @@ Muzeum se otevřelo roku 2002. Brzy nato ho někteří městští činitelé ods
   {
     name: 'House at the Lazarus',
     slug: 'dum-u-lazara',
-    localizedNames: { cz: 'Dům U Lazara', zh: '拉扎尔之家' },
+    localizedNames: { cz: 'Dům U Lazara', zh: '拉扎尔之家', de: "Haus zum Lazarus" },
     labels: ['academy', 'house', 'medieval'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10325,7 +10325,7 @@ Dům stojí na románských základech z 12. století a později byl přestavěn
   {
     name: 'Havel Market',
     slug: 'havelske-trziste',
-    localizedNames: { cz: 'Havelské tržiště', zh: '哈维尔市场' },
+    localizedNames: { cz: 'Havelské tržiště', zh: '哈维尔市场', de: "Gallimarkt" },
     labels: ['square', 'medieval'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10354,7 +10354,7 @@ Trh vznikl kolem roku 1232 jako srdce Havelského města, nové kupecké čtvrti
   {
     name: 'Wimmer Fountain',
     slug: 'wimmerova-kasna',
-    localizedNames: { cz: 'Wimmerova kašna', zh: '维默尔喷泉' },
+    localizedNames: { cz: 'Wimmerova kašna', zh: '维默尔喷泉', de: "Wimmer-Brunnen" },
     labels: ['fountain', 'sculpture', 'classicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10383,7 +10383,7 @@ Vytesal ji z pískovce roku 1797 sochař František Xaver Lederer na objednávku
   {
     name: 'Church of St. Michael the Archangel',
     slug: 'kostel-svateho-michaela-archandela-stare-mesto',
-    localizedNames: { cz: 'Kostel svatého Michaela archanděla', zh: '圣米迦勒天使长教堂（老城）' },
+    localizedNames: { cz: 'Kostel svatého Michaela archanděla', zh: '圣米迦勒天使长教堂（老城）', de: "St.-Michaels-Kirche" },
     labels: ['church', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10412,7 +10412,7 @@ Postaven byl ve druhé polovině 12. století jako kamenný románský kostel, v
   {
     name: 'House of the Golden Melon',
     slug: 'dum-u-zlateho-melounu',
-    localizedNames: { cz: 'Dům U Zlatého melounu', zh: '金甜瓜之家' },
+    localizedNames: { cz: 'Dům U Zlatého melounu', zh: '金甜瓜之家', de: "Haus zur Goldenen Melone" },
     labels: ['house', 'cultural', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10441,7 +10441,7 @@ Začínal jako dva samostatné gotické domy, oba ze doby kolem roku 1320: dům 
   {
     name: 'Church of St. Ursula',
     slug: 'kostel-svate-vorsily',
-    localizedNames: { cz: 'Kostel svaté Voršily', zh: '圣吴尔苏拉教堂' },
+    localizedNames: { cz: 'Kostel svaté Voršily', zh: '圣吴尔苏拉教堂', de: "St.-Ursula-Kirche" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10470,7 +10470,7 @@ Voršilky, řád věnující se výchově dívek, přišly do Prahy v 17. stolet
   {
     name: 'Hollar Palace',
     slug: 'hollar',
-    localizedNames: { cz: 'Palác Hollar (Fakulta sociálních věd UK)', zh: '霍拉尔宫（查理大学社会科学学院）' },
+    localizedNames: { cz: 'Palác Hollar (Fakulta sociálních věd UK)', zh: '霍拉尔宫（查理大学社会科学学院）', de: "Palais Hollar" },
     labels: ['academy', 'cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10499,7 +10499,7 @@ Postavena byla roku 1846 jako jeden z elegantních domů, které lemovaly nové 
   {
     name: 'Church of St. Michael the Archangel (Podolí)',
     slug: 'kostel-svateho-michaela-archandela-podoli',
-    localizedNames: { cz: 'Kostel svatého Michaela archanděla (Podolí)', zh: '圣米迦勒天使长教堂（波多利）' },
+    localizedNames: { cz: 'Kostel svatého Michaela archanděla (Podolí)', zh: '圣米迦勒天使长教堂（波多利）', de: "St.-Michaels-Kirche (Podol)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 4',
     quarter: 'Podolí',
@@ -10528,7 +10528,7 @@ Kostel se v pramenech poprvé objevuje roku 1222 jako majetek vyšehradské kapi
   {
     name: 'House of the Golden Tree',
     slug: 'dum-u-zlateho-stromu',
-    localizedNames: { cz: 'Dům U Zlatého stromu', zh: '金树之家' },
+    localizedNames: { cz: 'Dům U Zlatého stromu', zh: '金树之家', de: "Haus zum Goldenen Baum" },
     labels: ['house', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10557,7 +10557,7 @@ Vznikl spojením dvou starších gotických domů a v letech 1586 až 1608 byl p
   {
     name: 'House of the Golden Cross',
     slug: 'dum-zlaty-kriz',
-    localizedNames: { cz: 'Dům Zlatý kříž', zh: '金十字之家' },
+    localizedNames: { cz: 'Dům Zlatý kříž', zh: '金十字之家', de: "Haus zum Goldenen Kreuz" },
     labels: ['house', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10586,7 +10586,7 @@ Na místě kdysi stály dva gotické domy, později s barokními průčelími, k
   {
     name: 'House of the Golden Elephant',
     slug: 'dum-u-zlateho-slona',
-    localizedNames: { cz: 'Dům U Zlatého slona', zh: '金象之家' },
+    localizedNames: { cz: 'Dům U Zlatého slona', zh: '金象之家', de: "Haus zum Goldenen Elefanten" },
     labels: ['house', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10615,7 +10615,7 @@ Dům na tomto místě je doložen už ve 14. století a později byl spojen se s
   {
     name: 'Merkur Trade Association House',
     slug: 'dum-obchodnickeho-spolku-merkur',
-    localizedNames: { cz: 'Dům obchodnického spolku Merkur', zh: '墨丘利商会大楼' },
+    localizedNames: { cz: 'Dům obchodnického spolku Merkur', zh: '墨丘利商会大楼', de: "Haus des Handelsvereins Merkur" },
     labels: ['jewish', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Josefov',
@@ -10644,7 +10644,7 @@ Budovu navrhl architekt Jan Vejrych a postavena byla v letech 1903 a 1904 jako s
   {
     name: 'Revoluční Street',
     slug: 'revolucni',
-    localizedNames: { cz: 'Revoluční', zh: '雷沃卢奇尼街' },
+    localizedNames: { cz: 'Revoluční', zh: '雷沃卢奇尼街', de: "Revolutionsstraße" },
     labels: ['street'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10673,7 +10673,7 @@ Ulice leží na stejné zakřivené linii jako Národní, Na Příkopě a 28. ř
   {
     name: 'Batex Palace',
     slug: 'palac-batex',
-    localizedNames: { cz: 'Palác Batex', zh: '巴泰克斯宫' },
+    localizedNames: { cz: 'Palác Batex', zh: '巴泰克斯宫', de: "Palais Batex" },
     labels: ['commercial', 'functionalism', 'cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10702,7 +10702,7 @@ Budovu navrhl architekt Max Spielmann na pozemku, kde byly zbořeny starší dom
   {
     name: 'Merkur Palace',
     slug: 'palac-merkur',
-    localizedNames: { cz: 'Palác Merkur', zh: '墨丘利保险大楼' },
+    localizedNames: { cz: 'Palác Merkur', zh: '墨丘利保险大楼', de: "Palais Merkur" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10731,7 +10731,7 @@ Vyrostl v letech 1934 až 1936 na místě pěti starších domů pro pojišťovn
   {
     name: 'Štefánik Bridge',
     slug: 'stefanikuv-most',
-    localizedNames: { cz: 'Štefánikův most', zh: '斯特凡尼克桥' },
+    localizedNames: { cz: 'Štefánikův most', zh: '斯特凡尼克桥', de: "Štefánik-Brücke" },
     labels: ['bridge'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -10760,7 +10760,7 @@ Prvním mostem tu byl elegantní řetězový most navržený dvěma mladými in�
   {
     name: 'Hotel Kings Court & Hilton Prague Old Town',
     slug: 'hotel-kings-court-hilton-old-town',
-    localizedNames: { cz: 'Hotel Kings Court / Hilton Prague Old Town', zh: '国王庭院酒店（布拉格老城希尔顿）' },
+    localizedNames: { cz: 'Hotel Kings Court / Hilton Prague Old Town', zh: '国王庭院酒店（布拉格老城希尔顿）', de: "Hotel Kings Court & Hilton Prague Old Town" },
     labels: ['commercial', 'cafe', 'restaurants-and-cafes', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10789,7 +10789,7 @@ Koncem 14. století tu král Václav IV. postavil královské sídlo, Králův d
   {
     name: 'Theatre in Dlouhá Street',
     slug: 'divadlo-v-dlouhe',
-    localizedNames: { cz: 'Divadlo v Dlouhé', zh: '德劳哈街剧院' },
+    localizedNames: { cz: 'Divadlo v Dlouhé', zh: '德劳哈街剧院', de: "Divadlo v Dlouhé" },
     labels: ['theatre', 'cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -10818,7 +10818,7 @@ Stavba začala roku 1927. Budova byla nejprve plánována jako kino, ale dokonč
   {
     name: 'Slavonic Island',
     slug: 'slovansky-ostrov',
-    localizedNames: { cz: 'Slovanský ostrov (Žofín)', zh: '斯拉夫岛（若芬岛）' },
+    localizedNames: { cz: 'Slovanský ostrov (Žofín)', zh: '斯拉夫岛（若芬岛）', de: "Sophieninsel" },
     labels: ['island', 'park', 'cultural', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10847,7 +10847,7 @@ Ostrov pomalu vznikal z říčních nánosů a na mapě z roku 1606 ještě ani 
   {
     name: 'Church of St. Michael in Jircháře',
     slug: 'kostel-sv-michala-v-jircharich',
-    localizedNames: { cz: 'Kostel svatého Michala v Jirchářích', zh: '吉尔哈日圣米迦勒教堂' },
+    localizedNames: { cz: 'Kostel svatého Michala v Jirchářích', zh: '吉尔哈日圣米迦勒教堂', de: "St.-Michaels-Kirche in Jircháře" },
     labels: ['church', 'gothic'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10876,7 +10876,7 @@ Kostel tu stál už ve 12. století v osadě spojené s benediktiny. Dnešní go
   {
     name: 'Velvet Revolution Memorial',
     slug: 'pamatnik-sametove-revoluce',
-    localizedNames: { cz: 'Památník sametové revoluce 17. listopadu 1989', zh: '天鹅绒革命纪念碑（1989年11月17日）' },
+    localizedNames: { cz: 'Památník sametové revoluce 17. listopadu 1989', zh: '天鹅绒革命纪念碑（1989年11月17日）', de: "Denkmal der Samtenen Revolution" },
     labels: ['monument', 'communism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10911,7 +10911,7 @@ Památník od sochaře Otakara Příhody byl odhalen roku 1990. Některé ruce u
   {
     name: 'Dunaj Palace',
     slug: 'palac-dunaj',
-    localizedNames: { cz: 'Palác Dunaj', zh: '多瑙宫（Palác Dunaj）' },
+    localizedNames: { cz: 'Palác Dunaj', zh: '多瑙宫（Palác Dunaj）', de: "Palais Dunaj" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -10940,7 +10940,7 @@ Palác vyrostl roku 1930 na místě starší klasicistní budovy. Navrhl ho Adol
   {
     name: 'Prague-Vršovice Railway Station',
     slug: 'praha-vrsovice-nadrazi',
-    localizedNames: { cz: 'Praha-Vršovice (nádraží)', zh: '布拉格-弗尔绍维采火车站' },
+    localizedNames: { cz: 'Praha-Vršovice (nádraží)', zh: '布拉格-弗尔绍维采火车站', de: "Bahnhof Prag-Vršovice" },
     labels: ['transport', 'historicism'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -10969,7 +10969,7 @@ Nádraží vzniklo v letech 1880 až 1882 na dráze císaře Františka Josefa a
   {
     name: 'Vršovice Savings Union',
     slug: 'vrsovicka-zalozna',
-    localizedNames: { cz: 'Vršovická záložna', zh: '弗尔绍维采信用社大楼' },
+    localizedNames: { cz: 'Vršovická záložna', zh: '弗尔绍维采信用社大楼', de: "Vorschusskasse Wrschowitz" },
     labels: ['commercial', 'art-nouveau'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11004,7 +11004,7 @@ Náměstí, do kterého hledí, Vršovické náměstí, je staré srdce vsi: Vr�
   {
     name: 'Church of St. Nicholas',
     slug: 'kostel-sv-mikulase-vrsovice',
-    localizedNames: { cz: 'Kostel svatého Mikuláše (Vršovice)', zh: '弗尔绍维采圣米库拉什教堂' },
+    localizedNames: { cz: 'Kostel svatého Mikuláše (Vršovice)', zh: '弗尔绍维采圣米库拉什教堂', de: "St.-Nikolaus-Kirche" },
     labels: ['church', 'baroque'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11033,7 +11033,7 @@ Ve středověku tu prý stála kaple a ve 14. století gotický kostel zasvěcen
   {
     name: 'Cuban Square',
     slug: 'kubanske-namesti',
-    localizedNames: { cz: 'Kubánské náměstí', zh: '古巴广场' },
+    localizedNames: { cz: 'Kubánské náměstí', zh: '古巴广场', de: "Kubanischer Platz" },
     labels: ['square', 'street', 'communism'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11062,7 +11062,7 @@ Náměstí bylo vyměřeno ve 30. letech na konci Vršovické ulice, nepravideln
   {
     name: 'Míčánky Judicial Complex',
     slug: 'justicni-areal-na-micankach',
-    localizedNames: { cz: 'Justiční areál Na Míčánkách', zh: 'Míčánky司法大楼' },
+    localizedNames: { cz: 'Justiční areál Na Míčánkách', zh: 'Míčánky司法大楼', de: "Justizareal Na Míčánkách" },
     labels: ['municipal', 'historicism'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11091,7 +11091,7 @@ Jméno Na Míčánkách pochází od Doroty Míčanové z rodu Míčanů, která
   {
     name: 'Vlasta Multifunctional Building',
     slug: 'multifunkcni-budova-vlasta-praha-10',
-    localizedNames: { cz: 'Multifunkční budova Vlasta (Úřad městské části Praha 10)', zh: 'Vlasta多功能大楼（布拉格10区区政府）' },
+    localizedNames: { cz: 'Multifunkční budova Vlasta (Úřad městské části Praha 10)', zh: 'Vlasta多功能大楼（布拉格10区区政府）', de: "Mehrzweckgebäude Vlasta (ehem. Bezirksamt Prag 10)" },
     labels: ['municipal', 'communism'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11126,7 +11126,7 @@ Po zhruba padesáti letech bez větších investic byla budova v tak špatném s
   {
     name: 'Vlasta Housing Estate',
     slug: 'sidliste-vlasta',
-    localizedNames: { cz: 'Sídliště Vlasta', zh: 'Vlasta住宅区' },
+    localizedNames: { cz: 'Sídliště Vlasta', zh: 'Vlasta住宅区', de: "Siedlung Vlasta" },
     labels: ['housing', 'communism'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11155,7 +11155,7 @@ Sídliště stojí na místě velkých kasáren z 19. století, bouraných postu
   {
     name: 'Ministry of the Environment of the Czech Republic',
     slug: 'ministerstvo-zivotniho-prostredi',
-    localizedNames: { cz: 'Ministerstvo životního prostředí ČR', zh: '捷克共和国环境部' },
+    localizedNames: { cz: 'Ministerstvo životního prostředí ČR', zh: '捷克共和国环境部', de: "Umweltministerium der Tschechischen Republik" },
     labels: ['municipal'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -11184,7 +11184,7 @@ Ministerstvo vzniklo 1. ledna 1990 na základě zákona přijatého 19. prosince
   {
     name: 'Malešice Housing Estate',
     slug: 'byty-malesice',
-    localizedNames: { cz: 'Byty Malešice', zh: '马莱谢采住宅区' },
+    localizedNames: { cz: 'Byty Malešice', zh: '马莱谢采住宅区', de: "Wohnsiedlung Malešice" },
     labels: ['housing', 'communism'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11219,7 +11219,7 @@ Když hudba naplno rozjela, vůdce Sovětského svazu tančil na střeše česko
   {
     name: 'Malešice Waste-to-Energy Plant',
     slug: 'spalovna-malesice',
-    localizedNames: { cz: 'Spalovna Malešice', zh: '马莱谢采垃圾焚烧发电厂' },
+    localizedNames: { cz: 'Spalovna Malešice', zh: '马莱谢采垃圾焚烧发电厂', de: "Müllverbrennungsanlage Malešice" },
     labels: ['factory'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11254,7 +11254,7 @@ Od té doby jen přibývalo možností. Kogenerační jednotka přidaná v letec
   {
     name: 'Malešice Park',
     slug: 'malesicky-park',
-    localizedNames: { cz: 'Malešický park', zh: '马莱谢采公园' },
+    localizedNames: { cz: 'Malešický park', zh: '马莱谢采公园', de: "Malešice-Park" },
     labels: ['park', 'nature'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11289,7 +11289,7 @@ Do roku 2000 si desetiletí užívání vybraly svou daň a město začalo plán
   {
     name: 'Jirásek Villa (Malešice Botanical Garden)',
     slug: 'jiraskova-vila-malesice',
-    localizedNames: { cz: 'Jiráskova vila (Botanická zahrada Malešice)', zh: '伊拉斯科别墅（马莱谢采植物园）' },
+    localizedNames: { cz: 'Jiráskova vila (Botanická zahrada Malešice)', zh: '伊拉斯科别墅（马莱谢采植物园）', de: "Jirásek-Villa (Botanischer Garten Malešice)" },
     labels: ['villa', 'park', 'historicism'],
     district: 'Praha 9',
     quarter: 'Malešice',
@@ -11324,7 +11324,7 @@ Toto vlastnictví skončilo s druhou světovou válkou: majetek byl v roce 1946 
   {
     name: 'Malešice Viaduct',
     slug: 'malesicky-viadukt',
-    localizedNames: { cz: 'Malešický Viadukt', zh: '马莱谢采高架桥' },
+    localizedNames: { cz: 'Malešický Viadukt', zh: '马莱谢采高架桥', de: "Malešice-Viadukt" },
     labels: ['bridge', 'ruin'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11359,7 +11359,7 @@ Přesně to dělal přes osmdesát let, dokud nedaleká nehoda nákladního vlak
   {
     name: "Milíč's Prayer House",
     slug: 'milicova-modlitebna',
-    localizedNames: { cz: 'Milíčova modlitebna - kaple Českobratrské církve evangelické', zh: '米利奇祈祷堂' },
+    localizedNames: { cz: 'Milíčova modlitebna - kaple Českobratrské církve evangelické', zh: '米利奇祈祷堂', de: "Milíč-Bethaus" },
     labels: ['church', 'communism'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11394,7 +11394,7 @@ Její strohý, neokázalý styl byl zcela záměrný: evangelická tradice žád
   {
     name: 'Chapel of St. Wenceslas (Malešice)',
     slug: 'kaple-sv-vaclava-malesice',
-    localizedNames: { cz: 'Kaple sv. Václava Malešice', zh: '马莱谢采圣瓦茨拉夫小教堂' },
+    localizedNames: { cz: 'Kaple sv. Václava Malešice', zh: '马莱谢采圣瓦茨拉夫小教堂', de: "Wenzelskapelle (Malešice)" },
     labels: ['church', 'cultural', 'baroque'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11429,7 +11429,7 @@ Kaple vznikla v roce 1765 v pozdně barokním slohu a v první třetině 19. sto
   {
     name: 'Baroque Niche Chapel (Battle of Štěrboholy Memorial)',
     slug: 'vyklenkova-kaple-malesice',
-    localizedNames: { cz: 'Barokní výklenková kaple Malešice, na paměť bitvy u Štěrbohol', zh: '马莱谢采巴洛克壁龛小教堂（什捷尔博霍利战役纪念）' },
+    localizedNames: { cz: 'Barokní výklenková kaple Malešice, na paměť bitvy u Štěrbohol', zh: '马莱谢采巴洛克壁龛小教堂（什捷尔博霍利战役纪念）', de: "Barocke Nischenkapelle (Schlacht bei Sterbohol)" },
     labels: ['church', 'monument', 'baroque', 'early-modern'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11464,7 +11464,7 @@ Architektonicky jde o studii barokní zdrženlivosti: půlkruhově klenutý výk
   {
     name: 'Homestead No. 11 (Hotel Baroko)',
     slug: 'usedlost-cp-11-malesice',
-    localizedNames: { cz: 'Usedlost čp. 11 (dnes hotel Baroko)', zh: '11号庄园（巴洛克酒店）' },
+    localizedNames: { cz: 'Usedlost čp. 11 (dnes hotel Baroko)', zh: '11号庄园（巴洛克酒店）', de: "Gehöft Nr. 11 (Hotel Baroko)" },
     labels: ['homestead', 'cafe', 'baroque'],
     district: 'Praha 10',
     quarter: 'Malešice',
@@ -11499,7 +11499,7 @@ Majetek byl v roce 1990 vrácen rodině Hovorkových (restituce tak jedním tahe
   {
     name: 'Libuš Reservoir',
     slug: 'libusska-prehrada',
-    localizedNames: { cz: 'Libušská přehrada', zh: '利布什水库' },
+    localizedNames: { cz: 'Libušská přehrada', zh: '利布什水库', de: "Libuš-Stausee" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 12',
     quarter: 'Cholupice',
@@ -11528,7 +11528,7 @@ Její zemní hráz, vysoká asi 11 metrů a dlouhá skoro 100 metrů, zadržuje 
   {
     name: 'Strašnice Theatre',
     slug: 'strasnicke-divadlo',
-    localizedNames: { cz: 'Strašnické divadlo', zh: '斯特拉什尼采剧院' },
+    localizedNames: { cz: 'Strašnické divadlo', zh: '斯特拉什尼采剧院', de: "Strašnice-Theater" },
     labels: ['theatre', 'cultural', 'communism'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11563,7 +11563,7 @@ Zlatá éra přišla od roku 1983, kdy se tu usadilo legendární Divadlo Járy 
   {
     name: 'Červenka Chapel',
     slug: 'cervenkova-kaple',
-    localizedNames: { cz: 'Červenkova kaple', zh: '切尔文卡小教堂' },
+    localizedNames: { cz: 'Červenkova kaple', zh: '切尔文卡小教堂', de: "Červenka-Kapelle" },
     labels: ['church', 'classicism'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11598,7 +11598,7 @@ Kaple samotná je studií zdrženlivého pozdního klasicismu: téměř čtverco
   {
     name: 'Bečvář Farmstead',
     slug: 'becvaruv-dvur',
-    localizedNames: { cz: 'Bečvářův dvůr', zh: '贝奇瓦日庄园' },
+    localizedNames: { cz: 'Bečvářův dvůr', zh: '贝奇瓦日庄园', de: "Bečvář-Hof" },
     labels: ['homestead', 'classicism'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11633,7 +11633,7 @@ Statek je chráněnou kulturní památkou od roku 1964, což mu o desetiletí po
   {
     name: 'V Olšinách Elementary School',
     slug: 'zakladni-skola-v-olsinach',
-    localizedNames: { cz: 'Základní škola V Olšinách', zh: '奥尔希纳赫小学' },
+    localizedNames: { cz: 'Základní škola V Olšinách', zh: '奥尔希纳赫小学', de: "Grundschule V Olšinách" },
     labels: ['academy', 'art-nouveau'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11668,7 +11668,7 @@ Historie budovy není jen architektonická: v květnu 1945, v posledních dnech 
   {
     name: 'Strašnická Metro Station',
     slug: 'strasnicka-stanice-metra',
-    localizedNames: { cz: 'Strašnická (stanice metra)', zh: '斯特拉什尼采地铁站' },
+    localizedNames: { cz: 'Strašnická (stanice metra)', zh: '斯特拉什尼采地铁站', de: "Metrostation Strašnická" },
     labels: ['transport', 'underground'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11703,7 +11703,7 @@ Obě její kuriozity přežily každé pozdější prodloužení trasy: schodiš
   {
     name: 'Gutova Elementary School',
     slug: 'zakladni-skola-gutova',
-    localizedNames: { cz: 'Základní škola Gutova', zh: '古托娃小学' },
+    localizedNames: { cz: 'Základní škola Gutova', zh: '古托娃小学', de: "Grundschule Gutova" },
     labels: ['academy', 'cultural'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11738,7 +11738,7 @@ V roce 2009 školu osobně navštívil prezident Václav Klaus a přímo na mís
   {
     name: 'Skalka Metro Station',
     slug: 'skalka-stanice-metra',
-    localizedNames: { cz: 'Skalka (stanice metra)', zh: '斯卡尔卡地铁站' },
+    localizedNames: { cz: 'Skalka (stanice metra)', zh: '斯卡尔卡地铁站', de: "Metrostation Skalka" },
     labels: ['transport', 'underground'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11773,7 +11773,7 @@ Ani dnes se Skalka úplně nevzdala své staré role: úsek dál k depu má niž
   {
     name: 'Berlin Wall Fragment, Strašnice',
     slug: 'fragment-berlinske-zdi-strasnice',
-    localizedNames: { cz: 'Fragment Berlínské zdi ve Strašnicích', zh: '斯特拉什尼采柏林墙残片' },
+    localizedNames: { cz: 'Fragment Berlínské zdi ve Strašnicích', zh: '斯特拉什尼采柏林墙残片', de: "Stück der Berliner Mauer, Strašnice" },
     labels: ['monument', 'communism'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -11808,7 +11808,7 @@ Genscherovo spojení není jen okrasná drobnost. V roce 1989 to byl právě Gen
   {
     name: 'Českomoravská Metro Station',
     slug: 'ceskomoravska-stanice-metra',
-    localizedNames: { cz: 'Českomoravská (stanice metra)', zh: '切斯科莫拉夫斯卡地铁站' },
+    localizedNames: { cz: 'Českomoravská (stanice metra)', zh: '切斯科莫拉夫斯卡地铁站', de: "Metrostation Českomoravská" },
     labels: ['transport', 'underground'],
     district: 'Praha 9',
     quarter: 'Libeň',
@@ -11843,7 +11843,7 @@ Když se stanice 20. března 2026 znovu otevřela, původní keramické obklady 
   {
     name: 'Vysočany People’s House (6th KSČ Congress)',
     slug: 'lidovy-dum-vysocany',
-    localizedNames: { cz: 'Lidový dům ve Vysočanech (VI. sjezd KSČ)', zh: '维索恰尼人民之家（捷共六大）' },
+    localizedNames: { cz: 'Lidový dům ve Vysočanech (VI. sjezd KSČ)', zh: '维索恰尼人民之家（捷共六大）', de: "Volkshaus Vysočany (VI. Parteitag der KSČ)" },
     labels: ['communism'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -11878,7 +11878,7 @@ Její nejvýznamnější okamžik jako komunistický majetek přišel o dekádu 
   {
     name: 'Vysočany Town Hall',
     slug: 'vysocanska-radnice',
-    localizedNames: { cz: 'Vysočanská radnice', zh: '维索恰尼市政厅' },
+    localizedNames: { cz: 'Vysočanská radnice', zh: '维索恰尼市政厅', de: "Rathaus Vysočany" },
     labels: ['municipal', 'historicism'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -11913,7 +11913,7 @@ Chybějící část zůstala chybět po většinu celého století (přes připo
   {
     name: 'Vysočany Railway Station',
     slug: 'praha-vysocany-nadrazi',
-    localizedNames: { cz: 'Vysočany nádraží', zh: '维索恰尼火车站' },
+    localizedNames: { cz: 'Vysočany nádraží', zh: '维索恰尼火车站', de: "Bahnhof Vysočany" },
     labels: ['transport'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -11948,7 +11948,7 @@ Na jejím místě dnes stojí stanice se dvěma ostrovními nástupišti a jedn�
   {
     name: 'Czech Telecommunication Office',
     slug: 'cesky-telekomunikacni-urad',
-    localizedNames: { cz: 'Český telekomunikační úřad', zh: '捷克电信管理局' },
+    localizedNames: { cz: 'Český telekomunikační úřad', zh: '捷克电信管理局', de: "Tschechisches Telekommunikationsamt" },
     labels: ['municipal'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -11983,7 +11983,7 @@ Jeho sídlo se nachází v památkově chráněné bývalé administrativní bud
   {
     name: 'Prague Social Security Administration',
     slug: 'prazska-sprava-socialniho-zabezpeceni',
-    localizedNames: { cz: 'Pražská správa sociálního zabezpečení', zh: '布拉格社会保障管理局' },
+    localizedNames: { cz: 'Pražská správa sociálního zabezpečení', zh: '布拉格社会保障管理局', de: "Prager Sozialversicherungsverwaltung" },
     labels: ['municipal'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -12018,7 +12018,7 @@ Její poloha je sama o sobě drobnou poznámkou pod čarou k historii Vysočan: 
   {
     name: 'Pragovka Art District',
     slug: 'pragovka-art-district',
-    localizedNames: { cz: 'Pragovka Art District (ČKD Kolbenova)', zh: 'Pragovka艺术区（ČKD科尔本诺瓦）' },
+    localizedNames: { cz: 'Pragovka Art District (ČKD Kolbenova)', zh: 'Pragovka艺术区（ČKD科尔本诺瓦）', de: "Pragovka Art District" },
     labels: ['factory', 'cultural'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -12053,7 +12053,7 @@ Hala E, budova v srdci dnešního uměleckého areálu, pochází z let 1931–1
   {
     name: 'Kolbenova Street',
     slug: 'kolbenova',
-    localizedNames: { cz: 'Kolbenova', zh: '科尔本诺瓦街' },
+    localizedNames: { cz: 'Kolbenova', zh: '科尔本诺瓦街', de: "Kolbenova-Straße" },
     labels: ['street', 'transport', 'factory'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -12088,7 +12088,7 @@ Toto spojení nabralo temný směr za nacistické okupace, kdy byla ulice přejm
   {
     name: 'Vysočany Sugar Refinery',
     slug: 'cukrovar-vysocany',
-    localizedNames: { cz: 'Cukrovar Vysočany', zh: '维索恰尼糖厂' },
+    localizedNames: { cz: 'Cukrovar Vysočany', zh: '维索恰尼糖厂', de: "Zuckerfabrik Vysočany" },
     labels: ['factory', 'ruin'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -12123,7 +12123,7 @@ Její nejpřekvapivější zápis do dějin ale nemá s cukrem nic společného:
   {
     name: 'AFI City Tower',
     slug: 'afi-city-tower',
-    localizedNames: { cz: 'AFI CITY TOWER', zh: 'AFI城市塔' },
+    localizedNames: { cz: 'AFI CITY TOWER', zh: 'AFI城市塔', de: "AFI City Tower" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -12158,7 +12158,7 @@ Uvnitř nabízí věž přes 17 300 metrů čtverečních pronajímatelných kan
   {
     name: 'ISCARE Clinical Centre',
     slug: 'klinicke-centrum-iscare',
-    localizedNames: { cz: 'Klinické centrum ISCARE', zh: 'ISCARE临床中心' },
+    localizedNames: { cz: 'Klinické centrum ISCARE', zh: 'ISCARE临床中心', de: "Klinikzentrum ISCARE" },
     labels: ['hospital', 'tower', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Libeň',
@@ -12193,7 +12193,7 @@ ISCARE于1994年开业，是捷克最早的私立试管婴儿中心之一，当�
   {
     name: 'Army Museum Žižkov',
     slug: 'armadni-muzeum-zizkov',
-    localizedNames: { cz: 'Armádní muzeum Žižkov', zh: '日什科夫军事博物馆' },
+    localizedNames: { cz: 'Armádní muzeum Žižkov', zh: '日什科夫军事博物馆', de: "Armeemuseum Žižkov" },
     labels: ['museum', 'world-wars'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -12228,7 +12228,7 @@ Dnes areál patří Vojenskému historickému ústavu Praha a mezi lety 2018 a 2
   {
     name: 'Military Technical Museum, Lešany',
     slug: 'vojenske-technicke-muzeum-lesany',
-    localizedNames: { cz: 'Vojenské technické muzeum Lešany', zh: '莱沙尼军事技术博物馆' },
+    localizedNames: { cz: 'Vojenské technické muzeum Lešany', zh: '莱沙尼军事技术博物馆', de: "Militärtechnisches Museum Lešany" },
     labels: ['museum', 'world-wars', 'outside'],
     coordinates: { lat: 49.855174185659365, lng: 14.543895085853304 },
     rarity: 'superior',
@@ -12261,7 +12261,7 @@ To vše je rozmístěno v deseti výstavních halách, pod šesti přístřešky
   {
     name: 'Aviation Museum Kbely',
     slug: 'letecke-muzeum-kbely',
-    localizedNames: { cz: 'Letecké muzeum Kbely', zh: '克贝利航空博物馆' },
+    localizedNames: { cz: 'Letecké muzeum Kbely', zh: '克贝利航空博物馆', de: "Luftfahrtmuseum Kbely" },
     labels: ['museum'],
     district: 'Praha 19',
     quarter: 'Kbely',
@@ -12296,7 +12296,7 @@ Expozice mapují historii československého a českého letectví, zejména jeh
   {
     name: 'Lofty Kolbenova',
     slug: 'lofty-kolbenova',
-    localizedNames: { cz: 'Lofty Kolbenova', zh: '洛夫蒂·科尔本诺瓦' },
+    localizedNames: { cz: 'Lofty Kolbenova', zh: '洛夫蒂·科尔本诺瓦', de: "Lofty Kolbenova" },
     labels: ['tower', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -12331,7 +12331,7 @@ Místo aby přestavba industriální charakter budovy setřela, záměrně jej z
   {
     name: 'Kolben Villa (Vinohrady)',
     slug: 'kolbenova-vila-vinohrady',
-    localizedNames: { cz: 'Kolbenova vila na Vinohradech', zh: '科尔本别墅（维诺赫拉迪）' },
+    localizedNames: { cz: 'Kolbenova vila na Vinohradech', zh: '科尔本别墅（维诺赫拉迪）', de: "Kolben-Villa (Königliche Weinberge)" },
     labels: ['villa', 'world-wars'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -12366,7 +12366,7 @@ Kolben tu žil až do roku 1943, kdy si pro něj navzdory vysokému věku a chat
   {
     name: 'Chapel of the Holy Cross (Letňany)',
     slug: 'kaple-svateho-krize-letnany',
-    localizedNames: { cz: 'Kaple svatého Kříže (Letňany)', zh: '莱特尼十字圣架小教堂' },
+    localizedNames: { cz: 'Kaple svatého Kříže (Letňany)', zh: '莱特尼十字圣架小教堂', de: "Heilig-Kreuz-Kapelle (Letňany)" },
     labels: ['church', 'classicism'],
     district: 'Praha 18',
     quarter: 'Letňany',
@@ -12401,7 +12401,7 @@ Kaple samotná byla postavena v roce 1865 na místě starší dřevěné zvonič
   {
     name: 'Church of St. Remigius (Čakovice)',
     slug: 'kostel-svateho-remigia-cakovice',
-    localizedNames: { cz: 'Kostel svatého Remigia (Čakovice)', zh: '查科维采圣雷米吉乌斯教堂' },
+    localizedNames: { cz: 'Kostel svatého Remigia (Čakovice)', zh: '查科维采圣雷米吉乌斯教堂', de: "St.-Remigius-Kirche (Čakovice)" },
     labels: ['church', 'historicism'],
     district: 'Praha 18',
     quarter: 'Čakovice',
@@ -12436,7 +12436,7 @@ Jeho skutečnou raritou je relikvie, kterou ukrývá: relikvie svatého Remigia,
   {
     name: 'Prague Fault',
     slug: 'prazsky-zlom',
-    localizedNames: { cz: 'Pražský zlom', zh: '布拉格断层' },
+    localizedNames: { cz: 'Pražský zlom', zh: '布拉格断层', de: "Prager Verwerfung" },
     labels: ['geology', 'nature'],
     district: 'Praha 14',
     quarter: 'Hloubětín',
@@ -12471,7 +12471,7 @@ Zlom samotný byl aktivní v ordoviku a siluru, přičemž jen během ordoviku s
   {
     name: 'Slaný',
     slug: 'slany',
-    localizedNames: { cz: 'Slaný', zh: '斯拉尼' },
+    localizedNames: { cz: 'Slaný', zh: '斯拉尼', de: "Schlan" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.230792006860035, lng: 14.087144508392937 },
     rarity: 'superior',
@@ -12504,7 +12504,7 @@ Plný statut města přišel někdy v desetiletí po roce 1295, kdy král Václa
   {
     name: 'Hloubětín Chateau',
     slug: 'hloubetinsky-zamek',
-    localizedNames: { cz: 'Hloubětínský zámek', zh: '赫罗贝京城堡' },
+    localizedNames: { cz: 'Hloubětínský zámek', zh: '赫罗贝京城堡', de: "Schloss Hloubětín" },
     labels: ['chateau', 'historicism'],
     district: 'Praha 14',
     quarter: 'Hloubětín',
@@ -12539,7 +12539,7 @@ Před druhou světovou válkou zámek patřil pražské židovské obci, která 
   {
     name: 'Čakovice District Office',
     slug: 'urad-mc-praha-cakovice',
-    localizedNames: { cz: 'Úřad Městské Části Praha-Čakovice', zh: '布拉格查科维采区政府办公楼' },
+    localizedNames: { cz: 'Úřad Městské Části Praha-Čakovice', zh: '布拉格查科维采区政府办公楼', de: "Bezirksamt Čakovice" },
     labels: ['municipal'],
     district: 'Praha 18',
     quarter: 'Čakovice',
@@ -12574,7 +12574,7 @@ Během následujícího století se účel budovy zcela proměnil, od péče o d
   {
     name: 'Čakovice Chateau',
     slug: 'zamek-cakovice',
-    localizedNames: { cz: 'Zámek Čakovice', zh: '查科维采城堡' },
+    localizedNames: { cz: 'Zámek Čakovice', zh: '查科维采城堡', de: "Schloss Čakovice" },
     labels: ['chateau', 'classicism'],
     district: 'Praha 18',
     quarter: 'Čakovice',
@@ -12609,7 +12609,7 @@ Definitivní klasicistní podobu získal zámek poté, co jej i s celou vesnicí
   {
     name: 'A&O Rhea Hotel Prague',
     slug: 'ao-rhea-hotel-prague',
-    localizedNames: { cz: 'A&O Rhea Hotel Prague', zh: '布拉格A&O Rhea酒店' },
+    localizedNames: { cz: 'A&O Rhea Hotel Prague', zh: '布拉格A&O Rhea酒店', de: "A&O Rhea Hotel Prague" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 10',
     quarter: 'Strašnice',
@@ -12644,7 +12644,7 @@ Ne všichni v okolí z ní byli nadšeni: místní politické komentáře ji ob�
   {
     name: 'Church of St. George (Hloubětín)',
     slug: 'kostel-svateho-jiri-hloubetin',
-    localizedNames: { cz: 'Kostel svatého Jiří (Hloubětín)', zh: '赫罗贝京圣乔治教堂' },
+    localizedNames: { cz: 'Kostel svatého Jiří (Hloubětín)', zh: '赫罗贝京圣乔治教堂', de: "St.-Georgs-Kirche (Hloubětín)" },
     labels: ['church', 'gothic'],
     district: 'Praha 14',
     quarter: 'Hloubětín',
@@ -12679,7 +12679,7 @@ Budova sama získala gotickou věž v roce 1355 za Karla IV. a její nejvýrazn�
   {
     name: "Crusaders' Court (Hloubětín)",
     slug: 'krizovnicky-dvur-hloubetin',
-    localizedNames: { cz: 'Křižovnický dvůr (Hloubětín)', zh: '赫罗贝京十字骑士团庄园' },
+    localizedNames: { cz: 'Křižovnický dvůr (Hloubětín)', zh: '赫罗贝京十字骑士团庄园', de: "Kreuzherrenhof (Hloubětín)" },
     labels: ['homestead', 'classicism'],
     district: 'Praha 14',
     quarter: 'Hloubětín',
@@ -12714,7 +12714,7 @@ V roce 1881 přešel nájem na Bedřicha Freye mladšího, téhož majitele cukr
   {
     name: 'Prague 18 (Letňany)',
     slug: 'mestska-cast-praha-18-letnany',
-    localizedNames: { cz: 'Městská část Praha 18 Letňany', zh: '布拉格18区（莱特尼）' },
+    localizedNames: { cz: 'Městská část Praha 18 Letňany', zh: '布拉格18区（莱特尼）', de: "Rathaus Prag 18" },
     labels: ['municipal'],
     district: 'Praha 18',
     quarter: 'Letňany',
@@ -12749,7 +12749,7 @@ Jejich charakter se zásadně proměnil za první republiky, kdy se tu usadily l
   {
     name: 'Hloubětín Hostel Complex (Former ČKD Dormitory)',
     slug: 'ubytovna-areal-hloubetin',
-    localizedNames: { cz: 'Ubytovna Areál Hloubětín (Bývalá Ubytovna ČKD)', zh: '赫罗贝京住宿区（前ČKD宿舍）' },
+    localizedNames: { cz: 'Ubytovna Areál Hloubětín (Bývalá Ubytovna ČKD)', zh: '赫罗贝京住宿区（前ČKD宿舍）', de: "Wohnheim Hloubětín (ehem. ČKD-Wohnheim)" },
     labels: ['communism'],
     district: 'Praha 14',
     quarter: 'Hloubětín',
@@ -12784,7 +12784,7 @@ Sedm budov sdílí stejný půdorys, liší se ale výškou, jsou propojeny chod
   {
     name: 'PVA EXPO PRAHA',
     slug: 'pva-expo-praha',
-    localizedNames: { cz: 'PVA EXPO PRAHA', zh: 'PVA EXPO PRAHA展览中心' },
+    localizedNames: { cz: 'PVA EXPO PRAHA', zh: 'PVA EXPO PRAHA展览中心', de: "PVA EXPO PRAHA" },
     labels: ['cafe'],
     district: 'Praha 18',
     quarter: 'Letňany',
@@ -12819,7 +12819,7 @@ Dnes areál tvoří osm moderních hal různých velikostí, navržených pro sk
   {
     name: 'Letňany Airport',
     slug: 'letiste-letnany',
-    localizedNames: { cz: 'Letiště Letňany', zh: '莱特尼机场' },
+    localizedNames: { cz: 'Letiště Letňany', zh: '莱特尼机场', de: "Flugplatz Letňany" },
     labels: ['transport'],
     district: 'Praha 18',
     quarter: 'Letňany',
@@ -12854,7 +12854,7 @@ Tahle koncentrace se stala přítěží po zahájení německé okupace v březn
   {
     name: 'Bažantnice Brickworks',
     slug: 'cihelna-v-bazantnici',
-    localizedNames: { cz: 'Cihelna v Bažantnici', zh: '巴让特尼采砖厂旧址' },
+    localizedNames: { cz: 'Cihelna v Bažantnici', zh: '巴让特尼采砖厂旧址', de: "Ziegelei Bažantnice" },
     labels: ['geology', 'nature'],
     district: 'Praha 14',
     quarter: 'Hloubětín',
@@ -12889,7 +12889,7 @@ Tím mohl příběh skončit, jenže v roce 1988 byl zbylý odkryv vyhlášen ch
   {
     name: 'Smetanka Nature Park',
     slug: 'prirodni-park-smetanka',
-    localizedNames: { cz: 'Přírodní park Smetanka', zh: '斯梅塔娜自然公园' },
+    localizedNames: { cz: 'Přírodní park Smetanka', zh: '斯梅塔娜自然公园', de: "Naturpark Smetanka" },
     labels: ['park', 'nature'],
     district: 'Praha 9',
     quarter: 'Hrdlořezy',
@@ -12924,7 +12924,7 @@ Západní polovina parku ukrývá jeho nejznámější místa: vrch Smetanka, ni
   {
     name: 'Kyje Pond',
     slug: 'kyjsky-rybnik',
-    localizedNames: { cz: 'Kyjský rybník', zh: '基耶池塘' },
+    localizedNames: { cz: 'Kyjský rybník', zh: '基耶池塘', de: "Kyje-Teich" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 14',
     quarter: 'Kyje',
@@ -12959,7 +12959,7 @@ Do roku 2006 se v rybníce nahromadilo přibližně 69 000 metrů krychlových s
   {
     name: 'Church of St. Bartholomew (Kyje)',
     slug: 'kostel-svateho-bartolomeje-kyje',
-    localizedNames: { cz: 'Kostel svatého Bartoloměje (Kyje)', zh: '基耶圣巴托洛梅乌斯教堂' },
+    localizedNames: { cz: 'Kostel svatého Bartoloměje (Kyje)', zh: '基耶圣巴托洛梅乌斯教堂', de: "St.-Bartholomäus-Kirche (Kyje)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 14',
     quarter: 'Kyje',
@@ -12994,7 +12994,7 @@ Budova má jednu obzvlášť hořkosladkou kapitolu: při restaurátorských pra
   {
     name: 'Praha-Kyje Railway Stop',
     slug: 'praha-kyje-zeleznicni-zastavka',
-    localizedNames: { cz: 'Praha-Kyje (železniční zastávka)', zh: '布拉格基耶火车站' },
+    localizedNames: { cz: 'Praha-Kyje (železniční zastávka)', zh: '布拉格基耶火车站', de: "Haltestelle Prag-Kyje" },
     labels: ['transport'],
     district: 'Praha 14',
     quarter: 'Kyje',
@@ -13029,7 +13029,7 @@ Samotná trať byla z dvoukolejné rozšířena na trojkolejnou někdy po 50. le
   {
     name: 'Žižkov Freight Station',
     slug: 'nakladove-nadrazi-zizkov',
-    localizedNames: { cz: 'Nákladové nádraží Žižkov', zh: '日什科夫货运站' },
+    localizedNames: { cz: 'Nákladové nádraží Žižkov', zh: '日什科夫货运站', de: "Güterbahnhof Žižkov" },
     labels: ['transport', 'factory', 'functionalism'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -13064,7 +13064,7 @@ V roce 2024 hlavní město Praha areál od Českých drah rovnou odkoupilo za 1,
   {
     name: 'Galerie Harfa',
     slug: 'galerie-harfa',
-    localizedNames: { cz: 'Galerie Harfa', zh: '哈尔法购物中心' },
+    localizedNames: { cz: 'Galerie Harfa', zh: '哈尔法购物中心', de: "Galerie Harfa" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Libeň',
@@ -13099,7 +13099,7 @@ Samotná Galerie Harfa byla otevřena 11. listopadu 2010 a zůstává největš�
   {
     name: 'Harfa Design Residence',
     slug: 'harfa-design-residence',
-    localizedNames: { cz: 'Harfa Design Residence', zh: '哈尔法设计公寓' },
+    localizedNames: { cz: 'Harfa Design Residence', zh: '哈尔法设计公寓', de: "Harfa Design Residence" },
     labels: ['tower', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Libeň',
@@ -13134,7 +13134,7 @@ Hotový projekt vyšel na 1,4 miliardy korun a přinesl 212 bytů v dispozicích
   {
     name: 'Harfa Business Center B',
     slug: 'harfa-business-center-b',
-    localizedNames: { cz: 'HARFA BUSINESS CENTER – B', zh: '哈尔法商务中心B座' },
+    localizedNames: { cz: 'HARFA BUSINESS CENTER – B', zh: '哈尔法商务中心B座', de: "Harfa Business Center B" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Libeň',
@@ -13169,7 +13169,7 @@ Hotová věž má deset nadzemních a dvě podzemní podlaží, nabízí přes 3
   {
     name: 'Stages Hotel Prague',
     slug: 'stages-hotel-prague',
-    localizedNames: { cz: 'Stages Hotel Prague', zh: '布拉格Stages酒店' },
+    localizedNames: { cz: 'Stages Hotel Prague', zh: '布拉格Stages酒店', de: "Stages Hotel Prague" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Libeň',
@@ -13198,7 +13198,7 @@ Hotel, součást sbírky Tribute Portfolio řetězce Marriott, stojící kousek 
   {
     name: 'Krejcárek Forest Park',
     slug: 'park-krejcarek',
-    localizedNames: { cz: 'Park Krejcárek (Železnice)', zh: '克莱采拉雷克森林公园' },
+    localizedNames: { cz: 'Park Krejcárek (Železnice)', zh: '克莱采拉雷克森林公园', de: "Waldpark Krejcárek" },
     labels: ['park'],
     district: 'Praha 8',
     quarter: 'Žižkov',
@@ -13233,7 +13233,7 @@ Na východním konci stezka dojde ke Krejcárku, malému lesu na severním svahu
   {
     name: 'Praha-Libeň Railway Station',
     slug: 'praha-liben-nadrazi',
-    localizedNames: { cz: 'Praha-Libeň (nádraží)', zh: '布拉格利本火车站' },
+    localizedNames: { cz: 'Praha-Libeň (nádraží)', zh: '布拉格利本火车站', de: "Bahnhof Prag-Libeň" },
     labels: ['transport'],
     district: 'Praha 9',
     quarter: 'Vysočany',
@@ -13268,7 +13268,7 @@ Původní staniční budova byla při bombardování průmyslových cílů v Lib
   {
     name: 'Brnky Chateau Ruin',
     slug: 'zamek-brnky',
-    localizedNames: { cz: 'Zámek Brnky (zřícenina)', zh: '布尔尼基城堡遗址' },
+    localizedNames: { cz: 'Zámek Brnky (zřícenina)', zh: '布尔尼基城堡遗址', de: "Schlossruine Brnky" },
     labels: ['ruin', 'chateau', 'renaissance', 'outside'],
     coordinates: { lat: 50.15653142524821, lng: 14.410656533751265 },
     rarity: 'epic',
@@ -13295,7 +13295,7 @@ Opevněná věž tu stála už na počátku 15. století, kdy odváděla poplatk
   {
     name: 'Chapel of St. Anne (Panenské Břežany)',
     slug: 'kaple-sv-anny-panenske-brezany',
-    localizedNames: { cz: 'Kaple svaté Anny, Panenské Břežany', zh: '帕年斯凯·布热扎尼圣安妮小教堂' },
+    localizedNames: { cz: 'Kaple svaté Anny, Panenské Břežany', zh: '帕年斯凯·布热扎尼圣安妮小教堂', de: "St.-Anna-Kapelle (Panenské Břežany)" },
     labels: ['church', 'baroque', 'outside'],
     coordinates: { lat: 50.2126673687778, lng: 14.438303385834418 },
     rarity: 'epic',
@@ -13322,7 +13322,7 @@ Postavena byla v letech 1705 až 1707 pro abatyši kláštera sv. Jiří na Pra�
   {
     name: 'Church of the Assumption of the Virgin Mary and St. Wenceslas (Kralupy nad Vltavou)',
     slug: 'kostel-nanebevzeti-p-marie-a-sv-vaclava-kralupy',
-    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie a svatého Václava, Kralupy nad Vltavou', zh: '克拉卢皮圣母升天暨圣瓦茨拉夫教堂' },
+    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie a svatého Václava, Kralupy nad Vltavou', zh: '克拉卢皮圣母升天暨圣瓦茨拉夫教堂', de: "Kirche Mariä Himmelfahrt und St. Wenzel (Kralup an der Moldau)" },
     labels: ['church', 'historicism', 'outside'],
     coordinates: { lat: 50.24065945526837, lng: 14.310506122383725 },
     rarity: 'rare',
@@ -13349,7 +13349,7 @@ Veřejná sbírka na stavbu kostela začala roku 1878 a táhla se deset let, ani
   {
     name: 'Veltrusy Chateau',
     slug: 'zamek-veltrusy',
-    localizedNames: { cz: 'Zámek Veltrusy', zh: '维尔特鲁西城堡' },
+    localizedNames: { cz: 'Zámek Veltrusy', zh: '维尔特鲁西城堡', de: "Schloss Weltrus" },
     labels: ['chateau', 'park', 'baroque', 'outside'],
     coordinates: { lat: 50.27756755278355, lng: 14.3298463756393 },
     rarity: 'mythic',
@@ -13376,7 +13376,7 @@ Hrabě Václav Antonín Chotek ho začal stavět kolem roku 1704 podle návrhu G
   {
     name: 'Nelahozeves Chateau',
     slug: 'zamek-nelahozeves',
-    localizedNames: { cz: 'Zámek Nelahozeves', zh: '内拉霍泽维斯城堡' },
+    localizedNames: { cz: 'Zámek Nelahozeves', zh: '内拉霍泽维斯城堡', de: "Schloss Mühlhausen" },
     labels: ['chateau', 'museum', 'renaissance', 'hidden-gem', 'outside'],
     coordinates: { lat: 50.26102101036471, lng: 14.301368546723038 },
     rarity: 'mythic',
@@ -13403,7 +13403,7 @@ Začal ho stavět roku 1553 Florián Gryspek z Gryspachu, rádce císaře Ferdin
   {
     name: 'Liběhrad Ruin',
     slug: 'libehrad',
-    localizedNames: { cz: 'Zřícenina hradu Liběhrad', zh: '利别赫拉德城堡遗址' },
+    localizedNames: { cz: 'Zřícenina hradu Liběhrad', zh: '利别赫拉德城堡遗址', de: "Burgruine Liběhrad" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 50.203922053035996, lng: 14.36242658555611 },
     rarity: 'superior',
@@ -13430,7 +13430,7 @@ Historici kladou skutečný hrad do 13. nebo 14. století, ale první písemná 
   {
     name: 'Klecany Chateau',
     slug: 'zamek-klecany',
-    localizedNames: { cz: 'Zámek Klecany', zh: '克莱查尼城堡' },
+    localizedNames: { cz: 'Zámek Klecany', zh: '克莱查尼城堡', de: "Schloss Klecany" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 50.17800039363315, lng: 14.410173219913203 },
     rarity: 'superior',
@@ -13457,7 +13457,7 @@ Klecany se v pramenech objevují od počátku 14. století a opevněná věž je
   {
     name: 'Church of the Assumption of the Virgin Mary (Klecany)',
     slug: 'kostel-nanebevzeti-p-marie-klecany',
-    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie, Klecany', zh: '克莱查尼圣母升天教堂' },
+    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie, Klecany', zh: '克莱查尼圣母升天教堂', de: "Mariä-Himmelfahrt-Kirche (Klecany)" },
     labels: ['church', 'historicism', 'outside'],
     coordinates: { lat: 50.17727213324827, lng: 14.410859449254424 },
     rarity: 'rare',
@@ -13484,7 +13484,7 @@ První kostel tu byl gotický ze 14. století a za třicetileté války byl tě�
   {
     name: 'Ohrada (Žižkov)',
     slug: 'ohrada-zizkov',
-    localizedNames: { cz: 'Ohrada (Žižkov)', zh: '奥赫拉达（日什科夫）' },
+    localizedNames: { cz: 'Ohrada (Žižkov)', zh: '奥赫拉达（日什科夫）', de: "Ohrada (Žižkov)" },
     labels: ['street', 'world-wars', 'hidden-gem'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -13513,7 +13513,7 @@ Viniční usedlost tu stála zhruba od roku 1400 a vystřídala řadu majitelů 
   {
     name: 'VŠE Dormitories (Jarov)',
     slug: 'koleje-vse-jarov',
-    localizedNames: { cz: 'Koleje Vysoké školy ekonomické, Jarov', zh: '布拉格经济大学宿舍（亚罗夫）' },
+    localizedNames: { cz: 'Koleje Vysoké školy ekonomické, Jarov', zh: '布拉格经济大学宿舍（亚罗夫）', de: "VŠE-Wohnheime (Jarov)" },
     labels: ['academy', 'communism'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -13542,7 +13542,7 @@ Jarov má jméno po stavebním družstvu, které tu roku 1914 postavilo kolonii 
   {
     name: 'Štěrboholy',
     slug: 'sterboholy',
-    localizedNames: { cz: 'Štěrboholy', zh: '什捷尔博霍利' },
+    localizedNames: { cz: 'Štěrboholy', zh: '什捷尔博霍利', de: "Štěrboholy" },
     labels: ['village-and-town', 'street', 'early-modern'],
     district: 'Praha 15',
     quarter: 'Štěrboholy',
@@ -13571,7 +13571,7 @@ Ves je poprvé zmíněna roku 1371 jako majetek pražských arcibiskupů. Roku 1
   {
     name: 'Slovak Embassy',
     slug: 'velvyslanectvi-slovenske-republiky',
-    localizedNames: { cz: 'Velvyslanectví Slovenské republiky', zh: '斯洛伐克大使馆' },
+    localizedNames: { cz: 'Velvyslanectví Slovenské republiky', zh: '斯洛伐克大使馆', de: "Slowakische Botschaft" },
     labels: ['embassy', 'villa'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -13600,7 +13600,7 @@ Sametový rozvod, jak se mu často říká, ukončil společný stát, který s 
   {
     name: 'Swedish Embassy',
     slug: 'svedske-velvyslanectvi',
-    localizedNames: { cz: 'Švédské velvyslanectví', zh: '瑞典大使馆' },
+    localizedNames: { cz: 'Švédské velvyslanectví', zh: '瑞典大使馆', de: "Schwedische Botschaft" },
     labels: ['embassy'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -13629,7 +13629,7 @@ Vila byla postavena koncem 20. let pro advokáta Josefa Růžičku. V letech 193
   {
     name: 'Neo-Gothic Gate to Stromovka',
     slug: 'novogoticka-brana-do-stromovky',
-    localizedNames: { cz: 'Novogotická vstupní brána do Stromovky', zh: '斯特罗莫夫卡新哥特式大门' },
+    localizedNames: { cz: 'Novogotická vstupní brána do Stromovky', zh: '斯特罗莫夫卡新哥特式大门', de: "Neugotisches Tor zum Baumgarten" },
     labels: ['gate', 'park', 'historicism'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -13658,7 +13658,7 @@ Stromovka vznikla ve 13. století jako královská obora, kterou dal ohradit kr�
   {
     name: 'Russian Embassy',
     slug: 'velvyslanectvi-ruske-federace',
-    localizedNames: { cz: 'Velvyslanectví Ruské federace', zh: '俄罗斯联邦大使馆' },
+    localizedNames: { cz: 'Velvyslanectví Ruské federace', zh: '俄罗斯联邦大使馆', de: "Russische Botschaft" },
     labels: ['embassy'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -13693,7 +13693,7 @@ Roku 2020 město pojmenovalo náměstí před velvyslanectvím po Borisi Němcov
   {
     name: 'Chinese Embassy',
     slug: 'velvyslanectvi-cinske-lidove-republiky',
-    localizedNames: { cz: 'Velvyslanectví Čínské lidové republiky', zh: '中国大使馆' },
+    localizedNames: { cz: 'Velvyslanectví Čínské lidové republiky', zh: '中国大使馆', de: "Chinesische Botschaft" },
     labels: ['embassy'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -13724,7 +13724,7 @@ Vztahy jsou ale starší. Čínská republika otevřela v Praze vyslanectví na 
   {
     name: 'Pankrác House and Sixty House',
     slug: 'pankrac-house-sixty-house',
-    localizedNames: { cz: 'Pankrác House a Sixty House', zh: 'Pankrác House与Sixty House' },
+    localizedNames: { cz: 'Pankrác House a Sixty House', zh: 'Pankrác House与Sixty House', de: "Pankrác House und Sixty House" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -13759,7 +13759,7 @@ Sixty House提供5,550平方米的办公面积和1,000平方米的商业面积�
   {
     name: 'Pankrác Prime Office Building',
     slug: 'pankrac-prime-office-building',
-    localizedNames: { cz: 'Pankrác Prime', zh: 'Pankrác Prime写字楼' },
+    localizedNames: { cz: 'Pankrác Prime', zh: 'Pankrác Prime写字楼', de: "Pankrác Prime" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -13788,7 +13788,7 @@ Budovu navrhla architektka Bára Škorpilová z pražského studia Mimolimit a v
   {
     name: 'Arkády Pankrác',
     slug: 'arkady-pankrac',
-    localizedNames: { cz: 'Arkády Pankrác', zh: 'Arkády Pankrác购物中心' },
+    localizedNames: { cz: 'Arkády Pankrác', zh: 'Arkády Pankrác购物中心', de: "Arkády Pankrác" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -13819,7 +13819,7 @@ Centrum postavil developer Unibail-Rodamco a otevřelo se s obchody jako Peek & 
   {
     name: 'Nový Dvůr Homestead',
     slug: 'novy-dvur-lhotka',
-    localizedNames: { cz: 'Nový dvůr (usedlost ve Lhotce)', zh: '诺维德武尔庄园' },
+    localizedNames: { cz: 'Nový dvůr (usedlost ve Lhotce)', zh: '诺维德武尔庄园', de: "Gehöft Nový Dvůr" },
     labels: ['homestead'],
     district: 'Praha 4',
     quarter: 'Lhotka',
@@ -13854,7 +13854,7 @@ To se změnilo večer 25. ledna 2006, kdy byl na parkovišti před hlavní budov
   {
     name: 'Vyšehrad Metro Station',
     slug: 'vysehrad-stanice-metra',
-    localizedNames: { cz: 'Vyšehrad (stanice metra)', zh: 'Vyšehrad地铁站' },
+    localizedNames: { cz: 'Vyšehrad (stanice metra)', zh: 'Vyšehrad地铁站', de: "Metrostation Vyšehrad" },
     labels: ['transport'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -13885,7 +13885,7 @@ Stanice byla otevřena 9. května 1974 jako součást první provozované trasy 
   {
     name: 'Hodkovičky Oak Avenue',
     slug: 'stromoradi-dubu-letnich-hodkovicky',
-    localizedNames: { cz: 'Stromořadí dubů letních v Hodkovičkách', zh: '霍德科维奇科栎树林荫道' },
+    localizedNames: { cz: 'Stromořadí dubů letních v Hodkovičkách', zh: '霍德科维奇科栎树林荫道', de: "Eichenallee Hodkovičky" },
     labels: ['nature'],
     district: 'Praha 12',
     quarter: 'Kamýk',
@@ -13914,7 +13914,7 @@ Alej byla vysazena kolem roku 1880 Hansem Erdmannem Kropfem, výrobcem, který p
   {
     name: 'TESLA Research Institute A. S. Popova',
     slug: 'tesla-vust-popova',
-    localizedNames: { cz: 'TESLA – Výzkumný ústav pro sdělovací techniku A. S. Popova', zh: 'TESLA波波夫通信技术研究所' },
+    localizedNames: { cz: 'TESLA – Výzkumný ústav pro sdělovací techniku A. S. Popova', zh: 'TESLA波波夫通信技术研究所', de: "TESLA-Forschungsinstitut A. S. Popov" },
     labels: ['academy', 'factory', 'communism'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -13951,7 +13951,7 @@ Svůj nejdramatičtější okamžik zažil v srpnu 1968, kdy ústav tiše udržo
   {
     name: 'Točná',
     slug: 'tocna',
-    localizedNames: { cz: 'Točná', zh: '托奇纳' },
+    localizedNames: { cz: 'Točná', zh: '托奇纳', de: "Točná" },
     labels: ['village-and-town', 'prehistory'],
     district: 'Praha 12',
     quarter: 'Točná',
@@ -13986,7 +13986,7 @@ Chráněný les táhnoucí se směrem k Vltavě skrývá pozůstatky keltského 
   {
     name: 'Cholupice Pheasantry',
     slug: 'cholupicka-bazantnice',
-    localizedNames: { cz: 'Cholupická bažantnice', zh: '霍卢皮采雉苑自然保护区' },
+    localizedNames: { cz: 'Cholupická bažantnice', zh: '霍卢皮采雉苑自然保护区', de: "Fasanerie Cholupice" },
     labels: ['nature'],
     district: 'Praha 12',
     quarter: 'Cholupice',
@@ -14015,7 +14015,7 @@ The site traces back to the hunting grounds of the Prague Archbishopric, which o
   {
     name: 'Cholupice',
     slug: 'cholupice',
-    localizedNames: { cz: 'Cholupice', zh: '霍卢皮采' },
+    localizedNames: { cz: 'Cholupice', zh: '霍卢皮采', de: "Cholupice" },
     labels: ['village-and-town'],
     district: 'Praha 12',
     quarter: 'Cholupice',
@@ -14052,7 +14052,7 @@ Druhou pevnou položkou v kalendáři jsou staročeské máje, tradice vítání
   {
     name: 'Šance Nature Reserve',
     slug: 'prirodni-rezervace-sance',
-    localizedNames: { cz: 'Přírodní rezervace Šance', zh: '尚采自然保护区' },
+    localizedNames: { cz: 'Přírodní rezervace Šance', zh: '尚采自然保护区', de: "Naturreservat Šance" },
     labels: ['nature', 'prehistory', 'hidden-gem'],
     district: 'Praha 12',
     quarter: 'Točná',
@@ -14081,7 +14081,7 @@ V roce 2013 se rezervace rozšířila o širší Břežanské údolí, hlavně k
   {
     name: 'Závist Celtic Oppidum',
     slug: 'keltske-oppidum-zavist',
-    localizedNames: { cz: 'Keltské oppidum hradiště Závist', zh: '扎维斯特凯尔特人山寨' },
+    localizedNames: { cz: 'Keltské oppidum hradiště Závist', zh: '扎维斯特凯尔特人山寨', de: "Keltisches Oppidum Závist" },
     labels: ['ruin', 'prehistory', 'outside'],
     coordinates: { lat: 49.9622814240384, lng: 14.407954472874536 },
     rarity: 'epic',
@@ -14114,7 +14114,7 @@ Moderní archeologie lokalitu dohnala až v roce 1943, kdy ji během války povr
   {
     name: 'Točná Havlíček Astronomical Clock',
     slug: 'tocensky-havlickuv-orloj',
-    localizedNames: { cz: 'Točenský Havlíčkův orloj', zh: '托奇纳哈夫利切克天文钟' },
+    localizedNames: { cz: 'Točenský Havlíčkův orloj', zh: '托奇纳哈夫利切克天文钟', de: "Havlíčeks Astronomische Uhr (Točná)" },
     labels: ['cultural', 'hidden-gem'],
     district: 'Praha 12',
     quarter: 'Točná',
@@ -14143,7 +14143,7 @@ Původní plán počítal s malou kapličkou, než ho kolegové z hodinářskéh
   {
     name: 'Vrané nad Vltavou',
     slug: 'vrane-nad-vltavou',
-    localizedNames: { cz: 'Vrané nad Vltavou', zh: '弗拉内河畔弗尔塔瓦' },
+    localizedNames: { cz: 'Vrané nad Vltavou', zh: '弗拉内河畔弗尔塔瓦', de: "Vrané nad Vltavou" },
     labels: ['village-and-town', 'outside'],
     coordinates: { lat: 49.93867093967366, lng: 14.381100460419658 },
     rarity: 'superior',
@@ -14176,7 +14176,7 @@ Skutečnou slávu v rámci celostátní infrastruktury si ale obec vysloužila p
   {
     name: 'Memorial to an Unknown Fallen Fighter, May 1945',
     slug: 'pomnik-neznamemu-padlemu-sance',
-    localizedNames: { cz: 'Pomník neznámému padlému v květnu 1945 v lese Šance u Komořan', zh: '1945年5月无名阵亡者纪念碑（尚采森林，科莫尔扎尼附近）' },
+    localizedNames: { cz: 'Pomník neznámému padlému v květnu 1945 v lese Šance u Komořan', zh: '1945年5月无名阵亡者纪念碑（尚采森林，科莫尔扎尼附近）', de: "Komořany-Tunnel" },
     labels: ['transport', 'underground', 'bridge'],
     district: 'Praha 12',
     quarter: 'Komořany',
@@ -14205,7 +14205,7 @@ Tunel, původně nazývaný Cholupický, je součástí jižní části okruhu m
   {
     name: 'Chapel of Our Lady of Zbraslav',
     slug: 'kaplicka-panny-marie-zbraslavske',
-    localizedNames: { cz: 'Kaplička Panny Marie Zbraslavské', zh: '兹布拉斯拉夫圣母小教堂' },
+    localizedNames: { cz: 'Kaplička Panny Marie Zbraslavské', zh: '兹布拉斯拉夫圣母小教堂', de: "Muttergotteskapelle von Königsaal" },
     labels: ['church'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14234,7 +14234,7 @@ Pod výklenkem se dodnes dochoval dvojjazyčný česko-německý nápis „Věř
   {
     name: 'Zbraslav Quarry',
     slug: 'lom-zbraslav',
-    localizedNames: { cz: 'Lom Zbraslav (KÁMEN Zbraslav)', zh: '兹布拉斯拉夫采石场' },
+    localizedNames: { cz: 'Lom Zbraslav (KÁMEN Zbraslav)', zh: '兹布拉斯拉夫采石场', de: "Steinbruch Königsaal" },
     labels: ['factory'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14263,7 +14263,7 @@ Mechanizované zpracování přišlo kolem roku 1920 a rozptýlené drobné prov
   {
     name: 'Zbraslav WWI Memorial',
     slug: 'pomnik-obetem-1-svetove-valky-zbraslav',
-    localizedNames: { cz: 'Pomník obětem 1. světové války Zbraslav', zh: '兹布拉斯拉夫第一次世界大战阵亡者纪念碑' },
+    localizedNames: { cz: 'Pomník obětem 1. světové války Zbraslav', zh: '兹布拉斯拉夫第一次世界大战阵亡者纪念碑', de: "Kriegerdenkmal Königsaal" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14292,7 +14292,7 @@ Hotové dílo akademického sochaře J. F. Žáka na sebe nenechalo dlouho čeka
   {
     name: 'Church of St. James the Greater (Zbraslav)',
     slug: 'kostel-svateho-jakuba-vetsiho-zbraslav',
-    localizedNames: { cz: 'Kostel svatého Jakuba Většího (Zbraslav)', zh: '兹布拉斯拉夫圣雅各伯大殿堂教堂' },
+    localizedNames: { cz: 'Kostel svatého Jakuba Většího (Zbraslav)', zh: '兹布拉斯拉夫圣雅各伯大殿堂教堂', de: "St.-Jakobs-Kirche (Königsaal)" },
     labels: ['church', 'baroque'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14321,7 +14321,7 @@ Král Václav II. založil zbraslavský cisterciácký klášter jako pokání z
   {
     name: 'Otto Villa (Zbraslav)',
     slug: 'ottova-vila-zbraslav',
-    localizedNames: { cz: 'Ottova vila (Zbraslav)', zh: '奥托别墅（兹布拉斯拉夫）' },
+    localizedNames: { cz: 'Ottova vila (Zbraslav)', zh: '奥托别墅（兹布拉斯拉夫）', de: "Otto-Villa (Königsaal)" },
     labels: ['villa', 'art-nouveau'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14350,7 +14350,7 @@ Historie samotné vily byla od té doby výrazně méně poklidná než její za
   {
     name: "Charles's Pavilion",
     slug: 'karluv-stanek',
-    localizedNames: { cz: 'Karlův stánek', zh: '卡尔观景亭' },
+    localizedNames: { cz: 'Karlův stánek', zh: '卡尔观景亭', de: "Karls-Pavillon" },
     labels: ['viewpoint', 'nature', 'historicism'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14379,7 +14379,7 @@ Podle místní pověsti se Karel na tomto přesném vrcholu zastavil, když se v
   {
     name: 'Church of St. Gall (Zbraslav)',
     slug: 'kostel-svateho-havla-zbraslav',
-    localizedNames: { cz: 'Kostel svatého Havla (Zbraslav)', zh: '兹布拉斯拉夫圣加卢斯教堂' },
+    localizedNames: { cz: 'Kostel svatého Havla (Zbraslav)', zh: '兹布拉斯拉夫圣加卢斯教堂', de: "St.-Gallus-Kirche (Königsaal)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14408,7 +14408,7 @@ Kostel založený zřejmě ve druhé čtvrtině 12. století přešel v roce 129
   {
     name: 'Vladislav Vančura Villa',
     slug: 'vila-vladislava-vancury',
-    localizedNames: { cz: 'Vila Vladislava Vančury', zh: '瓦迪斯拉夫·万楚拉别墅' },
+    localizedNames: { cz: 'Vila Vladislava Vančury', zh: '瓦迪斯拉夫·万楚拉别墅', de: "Vladislav-Vančura-Villa" },
     labels: ['villa', 'functionalism'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -14439,7 +14439,7 @@ První návrh vytvořil v roce 1924 architekt Jaromír Krejcar, Vančurův pří
   {
     name: 'Church of St. Wenceslas (Prosek)',
     slug: 'kostel-svateho-vaclava-prosek',
-    localizedNames: { cz: 'Kostel svatého Václava (Prosek)', zh: '普罗塞克圣瓦茨拉夫教堂' },
+    localizedNames: { cz: 'Kostel svatého Václava (Prosek)', zh: '普罗塞克圣瓦茨拉夫教堂', de: "St.-Wenzels-Kirche (Prosek)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 9',
     quarter: 'Prosek',
@@ -14474,7 +14474,7 @@ Fyzická historie kostela byla přinejmenším stejně turbulentní jako ta pís
   {
     name: "Winegrower's Column (Prosek)",
     slug: 'vinarsky-sloup-prosek',
-    localizedNames: { cz: 'Vinařský sloup na Proseku', zh: '普罗塞克酿酒人纪念柱' },
+    localizedNames: { cz: 'Vinařský sloup na Proseku', zh: '普罗塞克酿酒人纪念柱', de: "Winzersäule (Prosek)" },
     labels: ['monument', 'sculpture', 'baroque'],
     district: 'Praha 9',
     quarter: 'Prosek',
@@ -14509,7 +14509,7 @@ Konec samotného sloupu byl podstatně méně důstojný než jeho začátek. V 
   {
     name: 'Dolní Břežany Cemetery',
     slug: 'hrbitov-dolni-brezany',
-    localizedNames: { cz: 'Hřbitov Dolní Břežany', zh: '下布热扎尼公墓' },
+    localizedNames: { cz: 'Hřbitov Dolní Břežany', zh: '下布热扎尼公墓', de: "Friedhof Dolní Břežany" },
     labels: ['cemetery', 'contemporary', 'hidden-gem', 'outside'],
     coordinates: { lat: 49.96088244492854, lng: 14.446224068100708 },
     rarity: 'superior',
@@ -14536,7 +14536,7 @@ Hřbitov vznikl v květnu 2016 poté, co se počet obyvatel obce zečtyřnásobi
   {
     name: 'Komořany',
     slug: 'komorany',
-    localizedNames: { cz: 'Komořany', zh: '科莫尔扎尼' },
+    localizedNames: { cz: 'Komořany', zh: '科莫尔扎尼', de: "Komořany" },
     labels: ['village-and-town'],
     district: 'Praha 12',
     quarter: 'Komořany',
@@ -14565,7 +14565,7 @@ Vlastnictví se v následujících stoletích střídalo s téměř komickou pra
   {
     name: 'Veleslavín Chateau',
     slug: 'zamek-veleslavin',
-    localizedNames: { cz: 'Zámek Veleslavín', zh: '韦莱斯拉温城堡' },
+    localizedNames: { cz: 'Zámek Veleslavín', zh: '韦莱斯拉温城堡', de: "Schloss Veleslavín" },
     labels: ['chateau', 'baroque'],
     district: 'Praha 6',
     quarter: 'Veleslavín',
@@ -14600,7 +14600,7 @@ Právě sanatorní kapitola je na zámku nejpozoruhodnější. V roce 1910 nemov
   {
     name: 'Hvížďalka Quarry',
     slug: 'hvizdalka',
-    localizedNames: { cz: 'Lom Hvížďalka', zh: 'Hvížďalka采石场' },
+    localizedNames: { cz: 'Lom Hvížďalka', zh: 'Hvížďalka采石场', de: "Steinbruch Hvížďalka" },
     labels: ['geology', 'nature'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -14641,7 +14641,7 @@ Tento profil spolu s přilehlým svahem je od roku 1988 chráněn jako samostatn
   {
     name: 'Radotín Rocks',
     slug: 'radotinske-skaly',
-    localizedNames: { cz: 'Radotínské skály', zh: '拉多丁岩壁' },
+    localizedNames: { cz: 'Radotínské skály', zh: '拉多丁岩壁', de: "Radotíner Felsen" },
     labels: ['nature', 'geology'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -14676,7 +14676,7 @@ Nad odkrytou skálou se na horních svazích stále drží doubravy, zatímco be
   {
     name: 'Church of St. Cyril and Methodius (Nebušice)',
     slug: 'kostel-svateho-cyrila-a-metodeje-nebusice',
-    localizedNames: { cz: 'Kostel svatého Cyrila a Metoděje', zh: '内布希采圣西里尔与美多德教堂' },
+    localizedNames: { cz: 'Kostel svatého Cyrila a Metoděje', zh: '内布希采圣西里尔与美多德教堂', de: "St.-Kyrill-und-Method-Kirche (Nebušice)" },
     labels: ['church', 'historicism'],
     district: 'Praha 6',
     quarter: 'Nebušice',
@@ -14711,7 +14711,7 @@ Varhany, instalované v roce 1886, postavil uznávaný pražský varhanář Kare
   {
     name: 'Nebušice Eye',
     slug: 'nebusicke-oko',
-    localizedNames: { cz: 'Nebušické oko', zh: '内布希采之眼' },
+    localizedNames: { cz: 'Nebušické oko', zh: '内布希采之眼', de: "Auge von Nebušice" },
     labels: ['viewpoint', 'cafe', 'nature', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Nebušice',
@@ -14746,7 +14746,7 @@ Místní ji používají přesně tak, jak si tvůrci přáli: fotografové skrz
   {
     name: 'Okoř Castle Ruins',
     slug: 'zricenina-hradu-okor',
-    localizedNames: { cz: 'Zřícenina hradu Okoř', zh: '奥科日城堡遗迹' },
+    localizedNames: { cz: 'Zřícenina hradu Okoř', zh: '奥科日城堡遗迹', de: "Burgruine Okoř" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 50.1641589451214, lng: 14.25557029959438 },
     rarity: 'superior',
@@ -14779,7 +14779,7 @@ Třicetiletá válka zanechala Okoř zpustošený a v roce 1649 jej Jaroslav Bo�
   {
     name: 'Eden Shopping Centre',
     slug: 'nakupni-centrum-eden',
-    localizedNames: { cz: 'Nákupní centrum Eden', zh: '伊甸购物中心' },
+    localizedNames: { cz: 'Nákupní centrum Eden', zh: '伊甸购物中心', de: "Einkaufszentrum Eden" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -14814,7 +14814,7 @@ Místo pak desítky let chátralo, než v září 2005 otevřelo současné nák
   {
     name: 'Coypu and Ducks Spot',
     slug: 'coypu-and-ducks-spot',
-    localizedNames: { cz: 'Místo s nutriemi a kachnami', zh: '海狸鼠与鸭子观赏点' },
+    localizedNames: { cz: 'Místo s nutriemi a kachnami', zh: '海狸鼠与鸭子观赏点', de: "Nutrias und Enten" },
     labels: ['nature', 'hidden-gem', 'cafe'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -14849,7 +14849,7 @@ Jinde ve městě si řeku znovu podmaňuje i vzácnější a plašší soused: b
   {
     name: 'Terezín Concentration Camp',
     slug: 'koncentracni-tabor-terezin',
-    localizedNames: { cz: 'Koncentrační tábor Terezín', zh: '特雷津集中营' },
+    localizedNames: { cz: 'Koncentrační tábor Terezín', zh: '特雷津集中营', de: "Konzentrationslager Theresienstadt" },
     labels: ['world-wars', 'monument', 'museum', 'outside'],
     coordinates: { lat: 50.51377897536429, lng: 14.16441309262809 },
     rarity: 'mythic',
@@ -14882,7 +14882,7 @@ V červnu 1944 nacisté zinscenovali propracovaný podvod pro navštěvující d
   {
     name: 'Prague Towers (Stodůlky)',
     slug: 'prague-towers-stodulky',
-    localizedNames: { cz: 'Prague Towers (Stodůlky)', zh: '布拉格塔楼（斯托杜尔基）' },
+    localizedNames: { cz: 'Prague Towers (Stodůlky)', zh: '布拉格塔楼（斯托杜尔基）', de: "Prague Towers (Stodůlky)" },
     labels: ['tower', 'contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -14917,7 +14917,7 @@ Na dvojici budov, která si troufla vypůjčit jméno celé metropole, vedou ob�
   {
     name: 'Břevnov Windmill',
     slug: 'vetrny-mlyn-brevnov',
-    localizedNames: { cz: 'Větrný mlýn (Břevnov)', zh: '布热夫诺夫风车' },
+    localizedNames: { cz: 'Větrný mlýn (Břevnov)', zh: '布热夫诺夫风车', de: "Windmühle Brewnow" },
     labels: ['mill', 'baroque', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -14952,7 +14952,7 @@ V roce 1899 koupil mlýn jako ruinu známý pražský hostinský Jan Josef Čern
   {
     name: 'Libocká Gate',
     slug: 'libocka-brana',
-    localizedNames: { cz: 'Libocká brána', zh: '利博茨门' },
+    localizedNames: { cz: 'Libocká brána', zh: '利博茨门', de: "Liboc-Tor" },
     labels: ['gate', 'renaissance'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -14987,7 +14987,7 @@ Když jí dnes projdeš, jdeš přesně tou samou cestou, kterou kdysi habsbursk
   {
     name: 'Otto Wichterle Monument',
     slug: 'pomnik-otto-wichterle',
-    localizedNames: { cz: 'Pomník profesora Otto Wichterleho', zh: '奥托·维赫特勒教授纪念碑' },
+    localizedNames: { cz: 'Pomník profesora Otto Wichterleho', zh: '奥托·维赫特勒教授纪念碑', de: "Otto-Wichterle-Denkmal" },
     labels: ['monument'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -15022,7 +15022,7 @@ Skutečný příběh pomníku se ale odehrál o desítky let dřív a v mnohem m
   {
     name: 'Petřiny Housing Estate',
     slug: 'sidliste-petriny',
-    localizedNames: { cz: 'Sídliště Petřiny', zh: '佩特日尼住宅区' },
+    localizedNames: { cz: 'Sídliště Petřiny', zh: '佩特日尼住宅区', de: "Siedlung Petřiny" },
     labels: ['housing', 'communism'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -15058,7 +15058,7 @@ Nejnenápadnějším obyvatelem sídliště se přitom stal jeden z nejvýznamn�
   {
     name: 'Jenerálka Chateau',
     slug: 'jeneralka-zamek',
-    localizedNames: { cz: 'Zámek Jenerálka', zh: '热内拉尔卡城堡' },
+    localizedNames: { cz: 'Zámek Jenerálka', zh: '热内拉尔卡城堡', de: "Schloss Jenerálka" },
     labels: ['chateau', 'classicism', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -15093,7 +15093,7 @@ Nejtemnější kapitola přišla za nacistické okupace: po atentátu na Reinhar
   {
     name: 'Drahaň-Troja Nature Park',
     slug: 'prirodni-park-drahan-troja',
-    localizedNames: { cz: 'Přírodní park Drahaň-Troja', zh: '德拉哈涅-特罗亚自然公园' },
+    localizedNames: { cz: 'Přírodní park Drahaň-Troja', zh: '德拉哈涅-特罗亚自然公园', de: "Naturpark Drahaň-Troja" },
     labels: ['nature', 'park'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -15122,7 +15122,7 @@ The area was declared a protected zone in 1990 and became a nature park in 1992.
   {
     name: 'Jenštejn Castle Ruins',
     slug: 'zricenina-hradu-jenstejn',
-    localizedNames: { cz: 'Zřícenina hradu Jenštejn', zh: '延什捷因城堡遗迹' },
+    localizedNames: { cz: 'Zřícenina hradu Jenštejn', zh: '延什捷因城堡遗迹', de: "Burgruine Jenstein" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 50.15346725210644, lng: 14.611011494840978 },
     rarity: 'epic',
@@ -15149,7 +15149,7 @@ Poprvé je zmíněn roku 1341 a jméno má nejspíš po muži jménem Jenec z Ja
   {
     name: 'Šárka Hillfort',
     slug: 'hradiste-sarka',
-    localizedNames: { cz: 'Šárecké hradiště', zh: '沙尔卡古城堡遗址' },
+    localizedNames: { cz: 'Šárecké hradiště', zh: '沙尔卡古城堡遗址', de: "Burgwall Šárka" },
     labels: ['ruin', 'castle and fortress', 'prehistory'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -15178,7 +15178,7 @@ Místo se využívá skoro absurdně dlouho. Neolitická keramika nalezená neda
   {
     name: 'Nebušice Viewpoint',
     slug: 'nebusicka-vyhlidka',
-    localizedNames: { cz: 'Nebušická vyhlídka', zh: '内布希采观景台' },
+    localizedNames: { cz: 'Nebušická vyhlídka', zh: '内布希采观景台', de: "Aussichtspunkt Nebušice" },
     labels: ['viewpoint', 'nature', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -15207,7 +15207,7 @@ Výhled zahrnuje Prahu 6, sídliště Dědina a oboru Hvězda s renesančním le
   {
     name: 'Ruzyně Barracks',
     slug: 'kasarna-ruzyne',
-    localizedNames: { cz: 'Kasárna Ruzyně', zh: '鲁济涅兵营' },
+    localizedNames: { cz: 'Kasárna Ruzyně', zh: '鲁济涅兵营', de: "Kaserne Ruzyně" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Ruzyně',
@@ -15242,7 +15242,7 @@ Poté, co Reinhard Heydrich na podzim 1941 přijel do Prahy a vyhlásil stanné 
   {
     name: 'Ďáblice Observatory',
     slug: 'hvezdarna-dablice',
-    localizedNames: { cz: 'Hvězdárna Ďáblice', zh: '达布利采天文台' },
+    localizedNames: { cz: 'Hvězdárna Ďáblice', zh: '达布利采天文台', de: "Sternwarte Ďáblice" },
     labels: ['cultural', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Ďáblice',
@@ -15271,7 +15271,7 @@ V květnu 1952 měl místní učitel Zdeněk Corn veřejnou přednášku o vesm�
   {
     name: 'Petrified Farmhand Menhir',
     slug: 'zkamenely-slouha',
-    localizedNames: { cz: 'Zkamenělý slouha', zh: '石化长工巨石' },
+    localizedNames: { cz: 'Zkamenělý slouha', zh: '石化长工巨石', de: "Versteinerter Knecht (Menhir)" },
     labels: ['prehistory', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Dolní Chabry',
@@ -15300,7 +15300,7 @@ Kámen je podlouhlý blok tmavě šedého silicitu vysoký asi tři metry a vá�
   {
     name: 'Church of the Beheading of St. John the Baptist (Dolní Chabry)',
     slug: 'kostel-steti-sv-jana-krtitele-dolni-chabry',
-    localizedNames: { cz: 'Kostel Stětí svatého Jana Křtitele (Dolní Chabry)', zh: '施洗约翰斩首教堂（下哈布里）' },
+    localizedNames: { cz: 'Kostel Stětí svatého Jana Křtitele (Dolní Chabry)', zh: '施洗约翰斩首教堂（下哈布里）', de: "Johannes-Enthauptung-Kirche (Dolní Chabry)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 8',
     quarter: 'Dolní Chabry',
@@ -15329,7 +15329,7 @@ Vykopávky odhalily celou řadu staveb. Nejdřív dřevěná kaple z počátku 1
   {
     name: 'Folimanka Sports Hall',
     slug: 'sportovni-hala-folimanka',
-    localizedNames: { cz: 'Sportovní hala Folimanka', zh: '弗利曼卡体育馆' },
+    localizedNames: { cz: 'Sportovní hala Folimanka', zh: '弗利曼卡体育馆', de: "Sporthalle Folimanka" },
     labels: ['sports', 'communism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -15361,7 +15361,7 @@ Halu navrhl architekt Jiří Siegel, sám bývalý basketbalista, který s Česk
   {
     name: 'Vyšehrad Railway Stop',
     slug: 'nadrazi-vysehrad',
-    localizedNames: { cz: 'Železniční zastávka Praha-Vyšehrad', zh: '维谢赫拉德火车站' },
+    localizedNames: { cz: 'Železniční zastávka Praha-Vyšehrad', zh: '维谢赫拉德火车站', de: "Haltestelle Wyschehrad" },
     labels: ['transport', 'art-nouveau'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -15393,7 +15393,7 @@ Zastávka tu byla poprvé otevřena roku 1888 na trati spojující vršovickou a
   {
     name: 'National Pedagogical Museum and J. A. Comenius Library',
     slug: 'narodni-pedagogicke-muzeum-komenskeho',
-    localizedNames: { cz: 'Národní pedagogické muzeum a knihovna J. A. Komenského', zh: '国家教育学博物馆暨扬·阿莫斯·夸美纽斯图书馆' },
+    localizedNames: { cz: 'Národní pedagogické muzeum a knihovna J. A. Komenského', zh: '国家教育学博物馆暨扬·阿莫斯·夸美纽斯图书馆', de: "Pädagogisches Nationalmuseum und Comenius-Bibliothek" },
     labels: ['museum', 'academy', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -15423,7 +15423,7 @@ Muzeum založili roku 1892 čeští učitelé, kteří chtěli zachovat dějiny 
   {
     name: 'Memorial to the Czechoslovak RAF Airmen',
     slug: 'pamatnik-ceskoslovenskym-letcum-raf',
-    localizedNames: { cz: 'Památník československým letcům RAF', zh: '捷克斯洛伐克皇家空军飞行员纪念碑' },
+    localizedNames: { cz: 'Památník československým letcům RAF', zh: '捷克斯洛伐克皇家空军飞行员纪念碑', de: "Denkmal für die tschechoslowakischen RAF-Flieger" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -15454,7 +15454,7 @@ Památník, odhalený 17. června 2014, má podobu dvoumetrového bronzového Ok
   {
     name: 'Hostivice Chateau',
     slug: 'zamek-hostivice',
-    localizedNames: { cz: 'Zámek Hostivice', zh: '霍斯季维采城堡' },
+    localizedNames: { cz: 'Zámek Hostivice', zh: '霍斯季维采城堡', de: "Schloss Hostivice" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 50.08029000882746, lng: 14.255590942483856 },
     rarity: 'rare',
@@ -15482,7 +15482,7 @@ První zámek tu byl skromnou přízemní barokní stavbou z konce 17. století.
   {
     name: 'Church of St. Mary Magdalene (Přední Kopanina)',
     slug: 'kostel-svate-mari-magdaleny-predni-kopanina',
-    localizedNames: { cz: 'Kostel svaté Máří Magdaleny (Přední Kopanina)', zh: '普热德尼科帕尼纳圣玛利亚·玛达肋纳教堂' },
+    localizedNames: { cz: 'Kostel svaté Máří Magdaleny (Přední Kopanina)', zh: '普热德尼科帕尼纳圣玛利亚·玛达肋纳教堂', de: "St.-Maria-Magdalena-Kirche (Přední Kopanina)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 6',
     quarter: 'Přední Kopanina',
@@ -15512,7 +15512,7 @@ Vznikla kolem poloviny 12. století z malých, pečlivě opracovaných kvádří
   {
     name: 'Chapel of St. Wenceslas (Suchdol)',
     slug: 'kaple-svateho-vaclava-suchdol',
-    localizedNames: { cz: 'Kaple svatého Václava (Suchdol)', zh: '苏赫多尔圣瓦茨拉夫小教堂' },
+    localizedNames: { cz: 'Kaple svatého Václava (Suchdol)', zh: '苏赫多尔圣瓦茨拉夫小教堂', de: "Wenzelskapelle (Suchdol)" },
     labels: ['church', 'baroque'],
     district: 'Praha 6',
     quarter: 'Suchdol',
@@ -15542,7 +15542,7 @@ Roku 1704 postavil rychtář nad hřbitovem obětí moru z roku 1680 zvonici na 
   {
     name: 'Church of St. Fabian and St. Sebastian (Liboc)',
     slug: 'kostel-svateho-fabiana-a-sebestiana-liboc',
-    localizedNames: { cz: 'Kostel svatého Fabiána a Šebestiána (Liboc)', zh: '圣法比安与圣塞巴斯蒂安教堂（利博茨）' },
+    localizedNames: { cz: 'Kostel svatého Fabiána a Šebestiána (Liboc)', zh: '圣法比安与圣塞巴斯蒂安教堂（利博茨）', de: "St.-Fabian-und-Sebastian-Kirche (Liboc)" },
     labels: ['church', 'classicism'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -15572,7 +15572,7 @@ Podle pověsti, kterou vypráví kronikář Václav Hájek ze 16. století, tu r
   {
     name: 'Schubert Villa',
     slug: 'schubertova-vila',
-    localizedNames: { cz: 'Schubertova vila', zh: '舒伯特别墅' },
+    localizedNames: { cz: 'Schubertova vila', zh: '舒伯特别墅', de: "Schubert-Villa" },
     labels: ['villa', 'historicism'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -15602,7 +15602,7 @@ Navrhl ji roku 1871 architekt Zdenko Schubert von Soldern pro svého otce Eduard
   {
     name: 'Světluška Water Adit',
     slug: 'vodovodni-stola-svetluska',
-    localizedNames: { cz: 'Vodovodní štola Světluška', zh: '斯韦特卢什卡引水坑道' },
+    localizedNames: { cz: 'Vodovodní štola Světluška', zh: '斯韦特卢什卡引水坑道', de: "Wasserstollen Světluška" },
     labels: ['underground', 'early-modern'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -15632,7 +15632,7 @@ Práce na štole začaly roku 1603 za císaře Rudolfa II. jako pokračování s
   {
     name: 'Ministry of Finance',
     slug: 'ministerstvo-financi',
-    localizedNames: { cz: 'Ministerstvo financí', zh: '财政部' },
+    localizedNames: { cz: 'Ministerstvo financí', zh: '财政部', de: "Finanzministerium" },
     labels: ['municipal', 'baroque', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -15662,7 +15662,7 @@ Klášter se stavěl od roku 1663 podle návrhu architekta Carla Lurága a řeho
   {
     name: 'Malostranská Drinking Fountain',
     slug: 'pitko-malostranska',
-    localizedNames: { cz: 'Pítko Malostranská', zh: '马拉斯特拉纳饮水台' },
+    localizedNames: { cz: 'Pítko Malostranská', zh: '马拉斯特拉纳饮水台', de: "Trinkbrunnen Malostranská" },
     labels: ['fountain', 'street'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -15692,7 +15692,7 @@ Fontánku vytesal sochař M. Vystrčil ze sedlčanské žuly, skvrnitého porfyr
   {
     name: 'Hercules Fighting the Dragon Fountain',
     slug: 'herkulova-fontana-valdstejnska-zahrada',
-    localizedNames: { cz: 'Herkulova kašna – Herkules v boji s drakem', zh: '赫拉克勒斯战龙喷泉' },
+    localizedNames: { cz: 'Herkulova kašna – Herkules v boji s drakem', zh: '赫拉克勒斯战龙喷泉', de: "Brunnen Herkules im Kampf mit dem Drachen" },
     labels: ['fountain', 'park', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -15722,7 +15722,7 @@ Ve 20. letech 17. století založil Albrecht z Valdštejna, nesmírně bohatý v
   {
     name: 'Na Horu',
     slug: 'na-horu',
-    localizedNames: { cz: 'Na Horu', zh: 'Na Horu' },
+    localizedNames: { cz: 'Na Horu', zh: 'Na Horu', de: "Na Horu" },
     labels: ['sculpture'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -15752,7 +15752,7 @@ The Czech-Argentine artist Federico Díaz unveiled the work in 2021. It was made
   {
     name: 'PPF Gate',
     slug: 'ppf-gate',
-    localizedNames: { cz: 'PPF Gate', zh: 'PPF Gate' },
+    localizedNames: { cz: 'PPF Gate', zh: 'PPF Gate', de: "PPF Gate" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -15782,7 +15782,7 @@ Budova byla dokončena roku 2008 podle návrhu ateliéru 4A architekti. Má sedm
   {
     name: 'Diplomat Hotel Prague',
     slug: 'diplomat-hotel-prague',
-    localizedNames: { cz: 'Hotel Diplomat Praha', zh: 'Diplomat Hotel Prague' },
+    localizedNames: { cz: 'Hotel Diplomat Praha', zh: 'Diplomat Hotel Prague', de: "Hotel Diplomat Prag" },
     labels: ['commercial', 'communism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -15812,7 +15812,7 @@ Hotel byl plánován v posledních letech komunistického režimu a vybrán v ar
   {
     name: 'The Blox',
     slug: 'the-blox',
-    localizedNames: { cz: 'The Blox', zh: 'The Blox' },
+    localizedNames: { cz: 'The Blox', zh: 'The Blox', de: "The Blox" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -15842,7 +15842,7 @@ Navrhl ji pražský ateliér DAM architekti a postavena byla v letech 2013 až 2
   {
     name: 'AFI Vokovice',
     slug: 'afi-vokovice',
-    localizedNames: { cz: 'AFI Vokovice', zh: 'AFI Vokovice' },
+    localizedNames: { cz: 'AFI Vokovice', zh: 'AFI Vokovice', de: "AFI Vokovice" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 6',
     quarter: 'Vokovice',
@@ -15878,7 +15878,7 @@ Podél Evropské, dlouhé silnice z centra na letiště, v posledních letech vy
   {
     name: 'Ringhoffer Works',
     slug: 'ringhofferovy-zavody',
-    localizedNames: { cz: 'Ringhofferovy závody', zh: '林格霍费尔工厂' },
+    localizedNames: { cz: 'Ringhofferovy závody', zh: '林格霍费尔工厂', de: "Ringhoffer-Werke" },
     labels: ['factory'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -15908,7 +15908,7 @@ Příběh začal v 18. století, kdy se v Praze usadil rakouský měditepec Fran
   {
     name: 'House at the White Boot',
     slug: 'dum-u-bile-boty',
-    localizedNames: { cz: 'Dům U Bílé boty', zh: '白靴之家' },
+    localizedNames: { cz: 'Dům U Bílé boty', zh: '白靴之家', de: "Haus zum Weißen Stiefel" },
     labels: ['house', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -15938,7 +15938,7 @@ Dům vznikl v první třetině 17. století a později byl barokně upraven. Jeh
   {
     name: 'Hotel Krystal',
     slug: 'hotel-krystal',
-    localizedNames: { cz: 'Hotel Krystal', zh: '水晶酒店' },
+    localizedNames: { cz: 'Hotel Krystal', zh: '水晶酒店', de: "Hotel Krystal" },
     labels: ['commercial', 'brutalism', 'communism', 'tower'],
     district: 'Praha 6',
     quarter: 'Veleslavín',
@@ -15968,7 +15968,7 @@ Navrhli ji architekti Pavel Štěch a Zdeněk Volmann z Vojenského projektovéh
   {
     name: 'Zlenice Castle Ruin',
     slug: 'zricenina-hradu-zlenice',
-    localizedNames: { cz: 'Zřícenina hradu Zlenice', zh: '兹莱尼采城堡遗迹' },
+    localizedNames: { cz: 'Zřícenina hradu Zlenice', zh: '兹莱尼采城堡遗迹', de: "Burgruine Zlenice" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.882776418013165, lng: 14.730221556861183 },
     rarity: 'epic',
@@ -15996,7 +15996,7 @@ Hrad, místně zvaný Hláska, vznikl kolem roku 1300 nad soutokem Mnichovky se 
   {
     name: 'Sázava Monastery',
     slug: 'klaster-sazava',
-    localizedNames: { cz: 'Klášter Sázava', zh: '萨扎瓦修道院' },
+    localizedNames: { cz: 'Klášter Sázava', zh: '萨扎瓦修道院', de: "Kloster Sazau" },
     labels: ['monastery', 'gothic', 'outside'],
     coordinates: { lat: 49.87713053069005, lng: 14.897292670714831 },
     rarity: 'mythic',
@@ -16025,7 +16025,7 @@ Klášter vznikl kolem roku 1032 s podporou knížete Oldřicha kolem poustevní
   {
     name: 'Fashion Arena Prague Outlet',
     slug: 'fashion-arena-prague-outlet',
-    localizedNames: { cz: 'Fashion Arena Prague Outlet', zh: '布拉格时尚奥特莱斯' },
+    localizedNames: { cz: 'Fashion Arena Prague Outlet', zh: '布拉格时尚奥特莱斯', de: "Fashion Arena Prague Outlet" },
     labels: ['commercial', 'cafe'],
     district: 'Praha 15',
     quarter: 'Štěrboholy',
@@ -16055,7 +16055,7 @@ Centrum se otevřelo roku 2007 v Zamenhofově ulici v obchodní zóně na okraji
   {
     name: 'Max van der Stoel Monument',
     slug: 'pomnik-maxe-van-der-stoela',
-    localizedNames: { cz: 'Pomník Maxe van der Stoela', zh: '马克斯·范德斯托尔纪念碑' },
+    localizedNames: { cz: 'Pomník Maxe van der Stoela', zh: '马克斯·范德斯托尔纪念碑', de: "Max-van-der-Stoel-Denkmal" },
     labels: ['monument', 'park'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -16091,7 +16091,7 @@ Místo nich je tu ten stín: plochý betonový obrys stínu, který vrhá jeden 
   {
     name: 'Vrchlický Gardens',
     slug: 'vrchlickeho-sady',
-    localizedNames: { cz: 'Vrchlického sady', zh: '弗尔赫利茨基公园' },
+    localizedNames: { cz: 'Vrchlického sady', zh: '弗尔赫利茨基公园', de: "Vrchlický-Park" },
     labels: ['park', 'cafe', 'square'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -16121,7 +16121,7 @@ Park vyrostl z promenád vyměřených v první polovině 19. století na starý
   {
     name: 'Woodrow Wilson Statue',
     slug: 'wilsonova-socha-vrchlickeho-sady',
-    localizedNames: { cz: 'Wilsonova socha ve Vrchlického sadech', zh: '威尔逊总统雕像' },
+    localizedNames: { cz: 'Wilsonova socha ve Vrchlického sadech', zh: '威尔逊总统雕像', de: "Woodrow-Wilson-Denkmal" },
     labels: ['monument', 'sculpture', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -16151,7 +16151,7 @@ Sochu vytvořil česko-americký sochař Albín Polášek a odhalena byla 4. če
   {
     name: 'Ministry of Culture Office',
     slug: 'ministerstvo-kultury-kancelar',
-    localizedNames: { cz: 'Ministerstvo kultury (kancelář)', zh: '捷克文化部办公楼' },
+    localizedNames: { cz: 'Ministerstvo kultury (kancelář)', zh: '捷克文化部办公楼', de: "Kulturministerium (Büro)" },
     labels: ['municipal'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -16181,7 +16181,7 @@ Navrhl ji architekt Josef Rosipal a otevřena byla roku 1913 jako pražský měs
   {
     name: 'Maria Theresa Statue',
     slug: 'socha-marie-terezie',
-    localizedNames: { cz: 'Socha Marie Terezie', zh: '玛丽亚·特蕾莎雕像' },
+    localizedNames: { cz: 'Socha Marie Terezie', zh: '玛丽亚·特蕾莎雕像', de: "Maria-Theresia-Statue" },
     labels: ['monument', 'sculpture', 'early-modern'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -16217,7 +16217,7 @@ Marie Terezie vládla habsburským zemím čtyřicet let a zavedla dalekosáhlé
   {
     name: 'Jílové u Prahy',
     slug: 'jilove-u-prahy',
-    localizedNames: { cz: 'Jílové u Prahy', zh: '伊洛韦（近布拉格）' },
+    localizedNames: { cz: 'Jílové u Prahy', zh: '伊洛韦（近布拉格）', de: "Eule" },
     labels: ['village-and-town', 'outside'],
     coordinates: { lat: 49.89513557343566, lng: 14.49303259850209 },
     rarity: 'superior',
@@ -16252,7 +16252,7 @@ Kolem města leží zalesněná údolí Posázaví s železniční tratí a jej�
   {
     name: 'Lobkovice Chateau',
     slug: 'zamek-lobkovice',
-    localizedNames: { cz: 'Zámek Lobkovice', zh: '罗布科维茨城堡' },
+    localizedNames: { cz: 'Zámek Lobkovice', zh: '罗布科维茨城堡', de: "Schloss Lobkowitz" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 50.251732694670295, lng: 14.541370206790011 },
     rarity: 'superior',
@@ -16280,7 +16280,7 @@ Tvrz je tu poprvé doložena roku 1403. Roku 1409 připadla Mikuláši z Újezda
   {
     name: 'Český Brod',
     slug: 'cesky-brod',
-    localizedNames: { cz: 'Český Brod', zh: '捷克布罗德' },
+    localizedNames: { cz: 'Český Brod', zh: '捷克布罗德', de: "Böhmisch Brod" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 50.07395268646448, lng: 14.858585020718106 },
     rarity: 'superior',
@@ -16316,7 +16316,7 @@ Roku 1512 velkou část města zničil požár a za třicetileté války ho vojs
   {
     name: 'Kostelec nad Černými lesy Chateau',
     slug: 'zamek-kostelec-nad-cernymi-lesy',
-    localizedNames: { cz: 'Zámek Kostelec nad Černými lesy', zh: '黑林科斯特莱茨城堡' },
+    localizedNames: { cz: 'Zámek Kostelec nad Černými lesy', zh: '黑林科斯特莱茨城堡', de: "Schloss Schwarzkosteletz" },
     labels: ['chateau', 'renaissance', 'outside'],
     coordinates: { lat: 49.99551803564927, lng: 14.862735980676645 },
     rarity: 'superior',
@@ -16344,7 +16344,7 @@ Hrad byl založen ve druhé polovině 13. století a poprvé je písemně zmín�
   {
     name: 'Mělník Old Town',
     slug: 'melnik-stare-mesto',
-    localizedNames: { cz: 'Staré město Mělník', zh: '梅尔尼克老城' },
+    localizedNames: { cz: 'Staré město Mělník', zh: '梅尔尼克老城', de: "Altstadt Melnik" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.35256, lng: 14.474963 },
     rarity: 'superior',
@@ -16372,7 +16372,7 @@ Lidé na tomto návrší žili od pravěku. V 10. století byl Mělník důleži
   {
     name: 'Mělník Chateau',
     slug: 'zamek-melnik',
-    localizedNames: { cz: 'Zámek Mělník', zh: '梅尔尼克城堡' },
+    localizedNames: { cz: 'Zámek Mělník', zh: '梅尔尼克城堡', de: "Schloss Melnik" },
     labels: ['chateau', 'museum', 'baroque', 'outside'],
     coordinates: { lat: 50.350800918134134, lng: 14.473692974762697 },
     rarity: 'mythic',
@@ -16400,7 +16400,7 @@ Raně středověké hradiště tu stálo kolem roku 900. Koncem 10. století byl
   {
     name: 'Český Šternberk Castle',
     slug: 'hrad-cesky-sternberk',
-    localizedNames: { cz: 'Hrad Český Šternberk', zh: '切斯基什滕贝克城堡' },
+    localizedNames: { cz: 'Hrad Český Šternberk', zh: '切斯基什滕贝克城堡', de: "Burg Sternberg" },
     labels: ['castle and fortress', 'museum', 'gothic', 'outside'],
     coordinates: { lat: 49.80830600511665, lng: 14.926386387134862 },
     rarity: 'mythic',
@@ -16428,7 +16428,7 @@ Hrad založil roku 1241 Zdeslav z Divišova, jehož rod po něm převzal jméno:
   {
     name: 'Točník and Žebrák Castles',
     slug: 'hrady-tocnik-a-zebrak',
-    localizedNames: { cz: 'Hrady Točník a Žebrák', zh: '托奇尼克与热布拉克城堡' },
+    localizedNames: { cz: 'Hrady Točník a Žebrák', zh: '托奇尼克与热布拉克城堡', de: "Burgen Točník und Žebrák" },
     labels: ['castle and fortress', 'ruin', 'gothic', 'outside'],
     coordinates: { lat: 49.88726899690607, lng: 13.883243772188617 },
     rarity: 'epic',
@@ -16462,7 +16462,7 @@ Po jeho smrti roku 1419 koruna oba hrady znovu a znovu zastavovala a majitelé s
   {
     name: 'Fraternization Monument',
     slug: 'sbratreni-vrchlickeho-sady',
-    localizedNames: { cz: 'Sbratření (Vrchlického sady)', zh: '"兄弟情谊"纪念雕塑' },
+    localizedNames: { cz: 'Sbratření (Vrchlického sady)', zh: '"兄弟情谊"纪念雕塑', de: "Verbrüderungsdenkmal" },
     labels: ['monument', 'sculpture', 'communism', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -16498,7 +16498,7 @@ V dubnu 2024, po plném ruském vpádu na Ukrajinu, sochu vandalové polili čer
   {
     name: 'Europark Prague Shopping Centre',
     slug: 'europark-praha',
-    localizedNames: { cz: 'Obchodní centrum Europark Praha', zh: '布拉格欧洲公园购物中心' },
+    localizedNames: { cz: 'Obchodní centrum Europark Praha', zh: '布拉格欧洲公园购物中心', de: "Einkaufszentrum Europark Prag" },
     labels: ['commercial', 'cafe'],
     district: 'Praha 15',
     quarter: 'Štěrboholy',
@@ -16528,7 +16528,7 @@ Centrum postavila rakouská skupina SPAR a otevřelo se 25. září 2002 s hyper
   {
     name: 'Šárka Quartzite Cave',
     slug: 'sarecka-kremencova-jeskyne',
-    localizedNames: { cz: 'Šárecká Křemencová jeskyně', zh: '沙尔卡石英岩洞' },
+    localizedNames: { cz: 'Šárecká Křemencová jeskyně', zh: '沙尔卡石英岩洞', de: "Quarzithöhle in der Scharka" },
     labels: ['geology', 'underground', 'nature'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -16558,7 +16558,7 @@ Jeskyně vznikla podél puklin v buližníku, tmavé, nesmírně tvrdé starohor
   {
     name: 'Sídliště Červený Vrch',
     slug: 'sidliste-cerveny-vrch',
-    localizedNames: { cz: 'Sídliště Červený Vrch', zh: '红山住宅区' },
+    localizedNames: { cz: 'Sídliště Červený Vrch', zh: '红山住宅区', de: "Siedlung Červený Vrch" },
     labels: ['housing', 'communism', 'street'],
     district: 'Praha 6',
     quarter: 'Vokovice',
@@ -16588,7 +16588,7 @@ Vzniklo hlavně v 60. letech podle plánů architekta Milana Jarolíma, druhá e
   {
     name: 'The Powder Bridge',
     slug: 'prasny-most',
-    localizedNames: { cz: 'Prašný most', zh: '普拉什尼桥' },
+    localizedNames: { cz: 'Prašný most', zh: '普拉什尼桥', de: "Pulverbrücke" },
     labels: ['bridge', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -16618,7 +16618,7 @@ První most byl postaven v letech 1534 až 1538 pro Ferdinanda I. jako krytý d�
   {
     name: 'Újezd nad Lesy',
     slug: 'ujezd-nad-lesy',
-    localizedNames: { cz: 'Újezd nad Lesy', zh: '林畔乌耶日德' },
+    localizedNames: { cz: 'Újezd nad Lesy', zh: '林畔乌耶日德', de: "Újezd nad Lesy" },
     labels: ['village-and-town'],
     district: 'Praha 21',
     quarter: 'Újezd nad Lesy',
@@ -16648,7 +16648,7 @@ Ves je poprvé zmíněna roku 1309 a vznikla pravděpodobně ve druhé polovině
   {
     name: 'Church of St. Wenceslas (Nehvizdy)',
     slug: 'kostel-svateho-vaclava-nehvizdy',
-    localizedNames: { cz: 'Farní kostel svatého Václava (Nehvizdy)', zh: '内赫维兹迪圣瓦茨拉夫堂区教堂' },
+    localizedNames: { cz: 'Farní kostel svatého Václava (Nehvizdy)', zh: '内赫维兹迪圣瓦茨拉夫堂区教堂', de: "St.-Wenzels-Kirche (Nehvizdy)" },
     labels: ['church', 'gothic', 'outside'],
     coordinates: { lat: 50.13088476553646, lng: 14.729729231649973 },
     rarity: 'rare',
@@ -16676,7 +16676,7 @@ Kostel je starší než jeho první písemná zmínka z roku 1350: románská hl
   {
     name: 'Kouřim',
     slug: 'kourim',
-    localizedNames: { cz: 'Kouřim', zh: '库日姆' },
+    localizedNames: { cz: 'Kouřim', zh: '库日姆', de: "Kaurzim" },
     labels: ['village-and-town', 'prehistory', 'medieval', 'outside'],
     coordinates: { lat: 50.00350405860154, lng: 14.97675022583433 },
     rarity: 'epic',
@@ -16704,7 +16704,7 @@ Kilometr od města leží hradiště Stará Kouřim, osídlené už v pravěku a
   {
     name: 'Talmberk Castle',
     slug: 'hrad-talmberk',
-    localizedNames: { cz: 'Hrad Talmberk', zh: '塔尔姆贝克城堡' },
+    localizedNames: { cz: 'Hrad Talmberk', zh: '塔尔姆贝克城堡', de: "Burg Talmberg" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.86721074428375, lng: 14.956100221155907 },
     rarity: 'rare',
@@ -16732,7 +16732,7 @@ Hrad byl založen kolem roku 1300 a nejstarší nepřímý doklad pochází z ro
   {
     name: 'Stará Boleslav',
     slug: 'stara-boleslav',
-    localizedNames: { cz: 'Stará Boleslav', zh: '旧博莱斯拉夫' },
+    localizedNames: { cz: 'Stará Boleslav', zh: '旧博莱斯拉夫', de: "Altbunzlau" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.19589798660309, lng: 14.67606064527887 },
     rarity: 'mythic',
@@ -16765,7 +16765,7 @@ Každý rok 28. září, na Den české státnosti, se ve Staré Boleslavi koná
   {
     name: 'Mladá Boleslav Castle',
     slug: 'hrad-mlada-boleslav',
-    localizedNames: { cz: 'Hrad Mladá Boleslav', zh: '姆拉达-博莱斯拉夫城堡' },
+    localizedNames: { cz: 'Hrad Mladá Boleslav', zh: '姆拉达-博莱斯拉夫城堡', de: "Burg Jungbunzlau" },
     labels: ['castle and fortress', 'museum', 'renaissance', 'outside'],
     coordinates: { lat: 50.40911775903585, lng: 14.900889112607716 },
     rarity: 'superior',
@@ -16798,7 +16798,7 @@ Od roku 1752 sloužil hrad armádě jako kasárna, a to téměř dvě století. 
   {
     name: 'Škoda Museum',
     slug: 'skoda-museum',
-    localizedNames: { cz: 'Muzeum Škoda', zh: '斯柯达博物馆' },
+    localizedNames: { cz: 'Muzeum Škoda', zh: '斯柯达博物馆', de: "Škoda-Museum" },
     labels: ['factory', 'museum', 'outside'],
     coordinates: { lat: 50.418837196743084, lng: 14.913708439831735 },
     rarity: 'rare',
@@ -16825,7 +16825,7 @@ Roku 1895 založili mechanik Václav Laurin a knihkupec Václav Klement v Mladé
   {
     name: 'Stránov Chateau',
     slug: 'zamek-stranov',
-    localizedNames: { cz: 'Zámek Stránov', zh: '斯特拉诺夫城堡' },
+    localizedNames: { cz: 'Zámek Stránov', zh: '斯特拉诺夫城堡', de: "Schloss Stránov" },
     labels: ['chateau', 'historicism', 'outside'],
     coordinates: { lat: 50.3727213958518, lng: 14.855824466579948 },
     rarity: 'rare',
@@ -16852,7 +16852,7 @@ Dřevěná tvrz tu stála už roku 1429 a v 60. letech 15. století ji nahradil 
   {
     name: 'Benátky nad Jizerou Chateau',
     slug: 'zamek-benatky-nad-jizerou',
-    localizedNames: { cz: 'Zámek Benátky nad Jizerou', zh: '伊泽拉河畔贝纳特基城堡' },
+    localizedNames: { cz: 'Zámek Benátky nad Jizerou', zh: '伊泽拉河畔贝纳特基城堡', de: "Schloss Benatek" },
     labels: ['chateau', 'museum', 'renaissance', 'outside'],
     coordinates: { lat: 50.29056481297099, lng: 14.822684065296537 },
     rarity: 'epic',
@@ -16879,7 +16879,7 @@ Zámek vyrostl v 16. století ze staršího hradu a pozdější majitelé ho př
   {
     name: 'Mníšek pod Brdy Chateau',
     slug: 'zamek-mnisek-pod-brdy',
-    localizedNames: { cz: 'Zámek Mníšek pod Brdy', zh: '布尔迪山下姆尼舍克城堡' },
+    localizedNames: { cz: 'Zámek Mníšek pod Brdy', zh: '布尔迪山下姆尼舍克城堡', de: "Schloss Mnischek" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 49.86792759342003, lng: 14.25868271667706 },
     rarity: 'superior',
@@ -16906,7 +16906,7 @@ Mníšek je poprvé doložen ve 14. století a jeho hrad bděl nad cestou z Prah
   {
     name: 'Kutná Hora',
     slug: 'kutna-hora',
-    localizedNames: { cz: 'Kutná Hora', zh: '库特纳霍拉' },
+    localizedNames: { cz: 'Kutná Hora', zh: '库特纳霍拉', de: "Kuttenberg" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.949818406467344, lng: 15.265305843214952 },
     rarity: 'mythic',
@@ -16933,7 +16933,7 @@ Stříbro tu bylo nalezeno ve druhé polovině 13. století a město vyrostlo v 
   {
     name: 'Italian Court',
     slug: 'vlassky-dvur',
-    localizedNames: { cz: 'Vlašský dvůr', zh: '意大利宫' },
+    localizedNames: { cz: 'Vlašský dvůr', zh: '意大利宫', de: "Welscher Hof" },
     labels: ['palace', 'municipal', 'gothic', 'outside'],
     coordinates: { lat: 49.948347915379976, lng: 15.268973604724929 },
     rarity: 'epic',
@@ -16966,7 +16966,7 @@ Na počátku 15. století proměnil komplex v příležitostné královské síd
   {
     name: "St. Barbara's Cathedral",
     slug: 'kostel-svate-barbory',
-    localizedNames: { cz: 'Chrám svaté Barbory', zh: '圣芭芭拉大教堂' },
+    localizedNames: { cz: 'Chrám svaté Barbory', zh: '圣芭芭拉大教堂', de: "St.-Barbara-Dom" },
     labels: ['church', 'gothic', 'outside'],
     coordinates: { lat: 49.94495604537064, lng: 15.263117599093679 },
     rarity: 'legend',
@@ -16999,7 +16999,7 @@ Nejneobvyklejší rys katedrály není konstrukční. Je namalovaný. Dvě bočn
   {
     name: 'Sedlec Ossuary',
     slug: 'kostnice-sedlec',
-    localizedNames: { cz: 'Kostnice Sedlec', zh: '塞德莱茨藏骨堂' },
+    localizedNames: { cz: 'Kostnice Sedlec', zh: '塞德莱茨藏骨堂', de: "Beinhaus Sedletz" },
     labels: ['church', 'cemetery', 'gothic', 'outside'],
     coordinates: { lat: 49.96178835440518, lng: 15.287989694174698 },
     rarity: 'mythic',
@@ -17032,7 +17032,7 @@ Po celá staletí to byla vlastně hlavně skladovací místnost. Podle legendy 
   {
     name: 'Nymburk',
     slug: 'nymburk',
-    localizedNames: { cz: 'Nymburk', zh: '尼姆堡' },
+    localizedNames: { cz: 'Nymburk', zh: '尼姆堡', de: "Nimburg" },
     labels: ['castle and fortress', 'village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 50.185828388212165, lng: 15.043491422317972 },
     rarity: 'superior',
@@ -17059,7 +17059,7 @@ Založil ho král Přemysl Otakar II. kolem roku 1275 na křižovatce obchodníc
   {
     name: 'Poděbrady',
     slug: 'podebrady',
-    localizedNames: { cz: 'Poděbrady', zh: '波杰布拉迪' },
+    localizedNames: { cz: 'Poděbrady', zh: '波杰布拉迪', de: "Podiebrad" },
     labels: ['village-and-town', 'chateau', 'medieval', 'outside'],
     coordinates: { lat: 50.14225477282177, lng: 15.118249650333942 },
     rarity: 'superior',
@@ -17086,7 +17086,7 @@ Město se poprvé objevuje roku 1223. Král Přemysl Otakar II. tu ve 13. stolet
   {
     name: 'Kolín',
     slug: 'kolin',
-    localizedNames: { cz: 'Kolín', zh: '科林' },
+    localizedNames: { cz: 'Kolín', zh: '科林', de: "Kolin" },
     labels: ['village-and-town', 'church', 'medieval', 'outside'],
     coordinates: { lat: 50.02815207132286, lng: 15.201303198639373 },
     rarity: 'superior',
@@ -17119,7 +17119,7 @@ Nejslavnější den zažilo město 18. června 1757, kdy pruský král Fridrich 
   {
     name: 'Battle of Kolín Memorial',
     slug: 'pamatnik-bitvy-u-kolina',
-    localizedNames: { cz: 'Památník bitvy u Kolína', zh: '科林战役纪念碑' },
+    localizedNames: { cz: 'Památník bitvy u Kolína', zh: '科林战役纪念碑', de: "Denkmal der Schlacht bei Kolin" },
     labels: ['monument', 'early-modern', 'outside'],
     coordinates: { lat: 50.028794455659884, lng: 15.121826473658725 },
     rarity: 'epic',
@@ -17152,7 +17152,7 @@ Byla to Fridrichova první porážka v otevřené bitvě a přišla za otřesnou
   {
     name: 'Houska Castle',
     slug: 'hrad-houska',
-    localizedNames: { cz: 'Hrad Houska', zh: '霍乌斯卡城堡' },
+    localizedNames: { cz: 'Hrad Houska', zh: '霍乌斯卡城堡', de: "Burg Houska" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.49088051147091, lng: 14.623957913020746 },
     rarity: 'mythic',
@@ -17179,7 +17179,7 @@ Hrad vznikl nejspíš ve druhé polovině 13. století, za vlády Přemysla Otak
   {
     name: 'The Famous Log',
     slug: 'the-famous-log',
-    localizedNames: { cz: 'The Famous Log', zh: '著名圆木' },
+    localizedNames: { cz: 'The Famous Log', zh: '著名圆木', de: "The Famous Log" },
     labels: ['hidden-gem', 'nature'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -17214,7 +17214,7 @@ To ovšem nezabránilo internetovému stroji na cestovatelský obsah, aby to ml�
   {
     name: 'Zámek Lochkov',
     slug: 'zamek-lochkov',
-    localizedNames: { cz: 'Zámek Lochkov', zh: '洛赫科夫城堡' },
+    localizedNames: { cz: 'Zámek Lochkov', zh: '洛赫科夫城堡', de: "Schloss Lochkov" },
     labels: ['chateau'],
     district: 'Praha 16',
     quarter: 'Lochkov',
@@ -17251,7 +17251,7 @@ Do dnešní podoby malého zámku byla budova přestavěna v průběhu 19. stole
   {
     name: 'Řepora Medieval Open-Air Museum',
     slug: 'stredoveky-skanzen-repora',
-    localizedNames: { cz: 'Středověký skanzen Řepora', zh: '雷波拉中世纪露天博物馆' },
+    localizedNames: { cz: 'Středověký skanzen Řepora', zh: '雷波拉中世纪露天博物馆', de: "Mittelalterliches Freilichtmuseum Řepora" },
     labels: ['museum', 'ruin', 'village-and-town', 'medieval'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -17286,7 +17286,7 @@ Pak přišly požáry. Požáry v letech 2003, 2004, 2019 a 2020 postupně strá
   {
     name: 'Chrustenice Mine Exposition',
     slug: 'chrustenicka-sachta',
-    localizedNames: { cz: 'Důlní expozice Chrustenická šachta', zh: '赫鲁斯捷尼采矿井博物馆' },
+    localizedNames: { cz: 'Důlní expozice Chrustenická šachta', zh: '赫鲁斯捷尼采矿井博物馆', de: "Bergbauausstellung Chrustenice" },
     labels: ['factory', 'museum', 'outside'],
     coordinates: { lat: 50.00430311780366, lng: 14.165170631406308 },
     rarity: 'superior',
@@ -17319,7 +17319,7 @@ Důl pak tři desetiletí ležel zatopený a zapomenutý, dokud jej v roce 1995 
   {
     name: 'Solvay Quarries Open-Air Museum',
     slug: 'skanzen-solvayovy-lomy',
-    localizedNames: { cz: 'Skanzen Solvayovy lomy', zh: '索尔维采石场露天博物馆' },
+    localizedNames: { cz: 'Skanzen Solvayovy lomy', zh: '索尔维采石场露天博物馆', de: "Freilichtmuseum Solvay-Steinbrüche" },
     labels: ['factory', 'museum', 'outside'],
     coordinates: { lat: 49.97652075007121, lng: 14.148287781784953 },
     rarity: 'superior',
@@ -17352,7 +17352,7 @@ Solvay z těžby odešla v roce 1956, přesto Pražská správa silnic v těžb�
   {
     name: 'Karlík Castle Ruins',
     slug: 'zricenina-hradu-karlik',
-    localizedNames: { cz: 'Zřícenina hradu Karlík', zh: '卡尔利克城堡遗址' },
+    localizedNames: { cz: 'Zřícenina hradu Karlík', zh: '卡尔利克城堡遗址', de: "Burgruine Karlík" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'hidden-gem', 'outside'],
     coordinates: { lat: 49.94458340331533, lng: 14.254999543940329 },
     rarity: 'rare',
@@ -17385,7 +17385,7 @@ Ať už byl skutečný účel jakýkoli, Karlík dlouho nevydržel. K roku 1422 
   {
     name: 'Dobřichovice Chateau',
     slug: 'zamek-dobrichovice',
-    localizedNames: { cz: 'Zámek Dobřichovice', zh: '多布日霍维采城堡' },
+    localizedNames: { cz: 'Zámek Dobřichovice', zh: '多布日霍维采城堡', de: "Schloss Dobřichovice" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 49.92592216109166, lng: 14.274498764853412 },
     rarity: 'superior',
@@ -17418,7 +17418,7 @@ Křižovníci si Dobřichovice udrželi až do komunistického převratu v roce 
   {
     name: 'Botanical Garden of Charles University',
     slug: 'botanicka-zahrada-prf-uk',
-    localizedNames: { cz: 'Botanická zahrada Přírodovědecké fakulty UK', zh: '查理大学理学院植物园' },
+    localizedNames: { cz: 'Botanická zahrada Přírodovědecké fakulty UK', zh: '查理大学理学院植物园', de: "Botanischer Garten der Karlsuniversität" },
     labels: ['park', 'academy'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -17453,7 +17453,7 @@ Na dnešní adrese v Novém Městě, na svahu zvaném Slupská stráň, byla zah
   {
     name: 'Čech Bridge Boat Landing',
     slug: 'pristaviste-u-cechova-mostu',
-    localizedNames: { cz: 'Přístaviště u Čechova mostu', zh: '恰赫桥码头' },
+    localizedNames: { cz: 'Přístaviště u Čechova mostu', zh: '恰赫桥码头', de: "Anlegestelle an der Čech-Brücke" },
     labels: ['transport', 'waterbody'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -17488,7 +17488,7 @@ Táž společnost provozuje lodě dodnes, po sto šedesáti letech, a právě to
   {
     name: 'Building of the Former Czech Polytechnic',
     slug: 'budova-byvale-ceske-polytechniky',
-    localizedNames: { cz: 'Budova bývalé České polytechniky', zh: '前捷克理工学院大楼' },
+    localizedNames: { cz: 'Budova bývalé České polytechniky', zh: '前捷克理工学院大楼', de: "Ehemalige Tschechische Polytechnik" },
     labels: ['academy', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -17523,7 +17523,7 @@ Sochařská výzdoba fasády přibývala postupně: v roce 1879 vytvořil deset 
   {
     name: 'Former Imperial-Royal Criminal Court Building',
     slug: 'budova-byvaleho-ck-trestniho-soudu',
-    localizedNames: { cz: 'Budova bývalého c. k. trestního soudu', zh: '前皇家刑事法院大楼' },
+    localizedNames: { cz: 'Budova bývalého c. k. trestního soudu', zh: '前皇家刑事法院大楼', de: "Ehemaliges k. k. Strafgericht" },
     labels: ['municipal', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -17558,7 +17558,7 @@ Soudní síň zažila některé z nejdramatičtějších procesů českých děj
   {
     name: 'Vinohrady Theatre',
     slug: 'divadlo-na-vinohradech',
-    localizedNames: { cz: 'Divadlo na Vinohradech', zh: '维诺赫拉迪剧院' },
+    localizedNames: { cz: 'Divadlo na Vinohradech', zh: '维诺赫拉迪剧院', de: "Weinberger Theater" },
     labels: ['theatre', 'cultural', 'art-nouveau'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -17595,7 +17595,7 @@ Název budovy se v průběhu století měnil téměř stejně často jako vlády
   {
     name: 'Former Land Foundling House at Karlov',
     slug: 'detska-nemocnice-karlov',
-    localizedNames: { cz: 'Dětská nemocnice Karlov - budova zemského nalezince', zh: '卡尔洛夫原邦立弃婴收容所' },
+    localizedNames: { cz: 'Dětská nemocnice Karlov - budova zemského nalezince', zh: '卡尔洛夫原邦立弃婴收容所', de: "Ehemaliges Landesfindelhaus am Karlshof" },
     labels: ['hospital'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -17630,7 +17630,7 @@ Jeho soused měl úplně jiný osud. Dětská nemocnice císaře Františka Jose
   {
     name: 'Vinohrady Pavilon',
     slug: 'vinohradsky-pavilon',
-    localizedNames: { cz: 'Vinohradský Pavilon', zh: '维诺赫拉迪帕维隆' },
+    localizedNames: { cz: 'Vinohradský Pavilon', zh: '维诺赫拉迪帕维隆', de: "Weinberger Pavillon" },
     labels: ['cultural', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -17665,7 +17665,7 @@ Funkce tržnice v průběhu 20. století postupně vyprchala a budova se nakonec
   {
     name: 'Vinohrady Evangelical Church of the Czech Brethren',
     slug: 'ceskobratrska-cirkev-vinohrady',
-    localizedNames: { cz: 'Českobratrská církev evangelická Vinohrady', zh: '维诺赫拉迪捷克兄弟福音教会' },
+    localizedNames: { cz: 'Českobratrská církev evangelická Vinohrady', zh: '维诺赫拉迪捷克兄弟福音教会', de: "Evangelische Kirche (Königliche Weinberge)" },
     labels: ['church', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -17700,7 +17700,7 @@ Po více než sto letech je sbor stále aktivní na adrese Korunní 60 a koná b
   {
     name: 'Cihelná Gate',
     slug: 'cihelna-brana',
-    localizedNames: { cz: 'Cihelná Brána', zh: '齐赫尔纳城门' },
+    localizedNames: { cz: 'Cihelná Brána', zh: '齐赫尔纳城门', de: "Cihelná-Tor" },
     labels: ['gate', 'classicism'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -17735,7 +17735,7 @@ Stavebně se brána skládá z centrálního průjezdu lemovaného dvěma průch
   {
     name: 'Grébovka Vineyard Pavilion',
     slug: 'altan-grebovka',
-    localizedNames: { cz: 'Altán Grébovka', zh: '格雷波夫卡葡萄园凉亭' },
+    localizedNames: { cz: 'Altán Grébovka', zh: '格雷波夫卡葡萄园凉亭', de: "Weinbergpavillon Grébovka" },
     labels: ['restaurants-and-cafes', 'vineyard', 'park', 'cafe', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -17770,7 +17770,7 @@ Z přibližně 11 hektarů parku dodnes zůstává asi 1,7 hektaru činnou vinic
   {
     name: 'Grébovka Garden Pavilion',
     slug: 'pavilon-grebovka',
-    localizedNames: { cz: 'Pavilon Grébovka', zh: '格雷波夫卡花园馆' },
+    localizedNames: { cz: 'Pavilon Grébovka', zh: '格雷波夫卡花园馆', de: "Gartenpavillon Grébovka" },
     labels: ['park', 'cafe', 'restaurants-and-cafes', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -17805,7 +17805,7 @@ Budova v následujících desetiletích značně zchátrala a znovu se otevřela
   {
     name: 'Gunpowder Store and Gothic Cellar',
     slug: 'pracharna-goticky-sklep',
-    localizedNames: { cz: 'Prachárna a Gotický sklep', zh: '火药库与哥特式地窖' },
+    localizedNames: { cz: 'Prachárna a Gotický sklep', zh: '火药库与哥特式地窖', de: "Pulvermagazin und Gotischer Keller" },
     labels: ['underground', 'gothic', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -17840,7 +17840,7 @@ Kousek odtud stojí Prachárna, budova z druhé poloviny 17. století postavená
   {
     name: 'Ořechovka Central Building',
     slug: 'ustredni-budova-orechovka',
-    localizedNames: { cz: 'Ústřední budova Ořechovka', zh: '奥热霍夫卡中央大楼' },
+    localizedNames: { cz: 'Ústřední budova Ořechovka', zh: '奥热霍夫卡中央大楼', de: "Zentralgebäude Ořechovka" },
     labels: ['cubism', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Střešovice',
@@ -17875,7 +17875,7 @@ Kino zahájilo provoz v roce 1923 filmem s Charliem Chaplinem a do roku 1927 k n
   {
     name: 'Strahov Tunnel Ventilation Towers',
     slug: 'vetraci-veze-strahovskeho-tunelu',
-    localizedNames: { cz: 'Větrací věže strahovského tunelu', zh: '斯特拉霍夫隧道通风塔' },
+    localizedNames: { cz: 'Větrací věže strahovského tunelu', zh: '斯特拉霍夫隧道通风塔', de: "Lüftungstürme des Strahov-Tunnels" },
     labels: ['tower', 'communism'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -17904,7 +17904,7 @@ Tunel pod nimi má dlouhou předehru. Nápad se poprvé objevil v urbanistické 
   {
     name: 'Community Garden Suchdol',
     slug: 'komunitni-zahrada-suchdol',
-    localizedNames: { cz: 'Komunitní zahrada Suchdol', zh: '苏赫多尔社区花园' },
+    localizedNames: { cz: 'Komunitní zahrada Suchdol', zh: '苏赫多尔社区花园', de: "Gemeinschaftsgarten Suchdol" },
     labels: ['park', 'nature', 'cultural'],
     district: 'Praha 6',
     quarter: 'Suchdol',
@@ -17933,7 +17933,7 @@ Zahrada roste, v obou smyslech slova, od podzimu 2014 a budovali ji záhon po z�
   {
     name: 'Panská Garden',
     slug: 'panska-zahrada',
-    localizedNames: { cz: 'Panská zahrada', zh: '潘斯卡花园' },
+    localizedNames: { cz: 'Panská zahrada', zh: '潘斯卡花园', de: "Panská zahrada" },
     labels: ['park', 'nature', 'cultural'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -17968,7 +17968,7 @@ Rekonstrukce v letech 2009 až 2011 zahradu znovu zpřístupnila veřejnosti a s
   {
     name: 'Aviatica',
     slug: 'aviatica',
-    localizedNames: { cz: 'Aviatica', zh: 'Aviatica（航空大厦）' },
+    localizedNames: { cz: 'Aviatica', zh: 'Aviatica（航空大厦）', de: "Aviatica" },
     labels: ['commercial', 'factory', 'tower', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Jinonice',
@@ -17997,7 +17997,7 @@ Pozemek patřil Walterovým závodům, které roku 1911 založil Josef Walter a 
   {
     name: 'Winternitz Villa',
     slug: 'winternitzova-vila',
-    localizedNames: { cz: 'Winternitzova vila', zh: '温特尼茨别墅' },
+    localizedNames: { cz: 'Winternitzova vila', zh: '温特尼茨别墅', de: "Villa Winternitz" },
     labels: ['villa', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -18032,7 +18032,7 @@ Rodina si dům dlouho neužila. Jako Židé byli za nacistické okupace vyhnáni
   {
     name: 'Řepy Forest Park',
     slug: 'lesopark-repy',
-    localizedNames: { cz: 'Lesopark Řepy', zh: '热皮森林公园' },
+    localizedNames: { cz: 'Lesopark Řepy', zh: '热皮森林公园', de: "Waldpark Řepy" },
     labels: ['park', 'nature'],
     district: 'Praha 17',
     quarter: 'Řepy',
@@ -18067,7 +18067,7 @@ Stromy jsou na lesní poměry stále mladé, takže se park rok od roku viditeln
   {
     name: 'Hanging Sigmund Freud Statue (Viselec)',
     slug: 'viselec',
-    localizedNames: { cz: 'Socha zavěšeného Sigmunda Freuda „Viselec“', zh: '"缢死者"——弗洛伊德悬空雕像' },
+    localizedNames: { cz: 'Socha zavěšeného Sigmunda Freuda „Viselec“', zh: '"缢死者"——弗洛伊德悬空雕像', de: "Hängender Sigmund Freud (Viselec)" },
     labels: ['sculpture', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18096,7 +18096,7 @@ Socha se jmenuje Viselec a v roce 1996 ji vytvořil David Černý, autor mnoha n
   {
     name: 'Two-Headed Animal Sculpture',
     slug: 'dvouhlave-zvire',
-    localizedNames: { cz: 'Dvouhlavé zvíře', zh: '双头动物雕塑' },
+    localizedNames: { cz: 'Dvouhlavé zvíře', zh: '双头动物雕塑', de: "Zweiköpfiges Tier" },
     labels: ['sculpture', 'cultural', 'hidden-gem'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -18131,7 +18131,7 @@ Takové kousky se na turistických mapách objevují jen zřídka. Nemají cedul
   {
     name: 'Roubenka Villa',
     slug: 'roubenka-vila',
-    localizedNames: { cz: 'Roubenka (Vila Pod Zvonařkou)', zh: '罗本卡别墅' },
+    localizedNames: { cz: 'Roubenka (Vila Pod Zvonařkou)', zh: '罗本卡别墅', de: "Villa Roubenka" },
     labels: ['villa'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -18160,7 +18160,7 @@ Vila byla postavena v letech 1921 a 1922 pro Josefa Janečka, ředitele dolů z 
   {
     name: 'Černý Vrch',
     slug: 'cerny-vrch',
-    localizedNames: { cz: 'Černý vrch', zh: '黑山' },
+    localizedNames: { cz: 'Černý vrch', zh: '黑山', de: "Černý Vrch" },
     labels: ['nature', 'park', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -18189,7 +18189,7 @@ Kopci se dřív říkalo také Věneček a dnes tvoří vlastní malou základn�
   {
     name: 'U Čeňku Park',
     slug: 'park-u-cenku',
-    localizedNames: { cz: 'Park U Čeňku', zh: '切涅克公园' },
+    localizedNames: { cz: 'Park U Čeňku', zh: '切涅克公园', de: "Park U Čeňku" },
     labels: ['park', 'nature', 'hidden-gem'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -18218,7 +18218,7 @@ Rozkládá se mezi Černým Mostem, Horními a Dolními Počernicemi, Hostavicem
   {
     name: 'Hotel Pyramida Praha',
     slug: 'hotel-pyramida-praha',
-    localizedNames: { cz: 'Hotel Pyramida Praha', zh: '金字塔酒店' },
+    localizedNames: { cz: 'Hotel Pyramida Praha', zh: '金字塔酒店', de: "Hotel Pyramida Praha" },
     labels: ['commercial', 'brutalism', 'communism', 'tower'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -18247,7 +18247,7 @@ Roku 1967 vypsalo město soutěž na nový rekreační dům na pozemku u Pohoře
   {
     name: 'Rašínovo nábřeží',
     slug: 'rasinovo-nabrezi',
-    localizedNames: { cz: 'Rašínovo nábřeží', zh: '拉辛滨河大道' },
+    localizedNames: { cz: 'Rašínovo nábřeží', zh: '拉辛滨河大道', de: "Rašín-Kai" },
     labels: ['street', 'cafe', 'nature'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -18276,7 +18276,7 @@ Nábřeží vznikalo po etapách od 70. let 19. století a jeho jižní konec do
   {
     name: 'Richtrův dům',
     slug: 'richtruv-dum',
-    localizedNames: { cz: 'Richtrův dům', zh: '里赫特之家' },
+    localizedNames: { cz: 'Richtrův dům', zh: '里赫特之家', de: "Richter-Haus" },
     labels: ['house', 'romanesque', 'baroque', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18307,7 +18307,7 @@ Jeho jádro je románské z první poloviny 13. století a gotické zdivo dodnes
   {
     name: 'Coal Market',
     slug: 'uhelny-trh',
-    localizedNames: { cz: 'Uhelný trh', zh: '煤炭市场' },
+    localizedNames: { cz: 'Uhelný trh', zh: '煤炭市场', de: "Kohlmarkt" },
     labels: ['square', 'street', 'medieval'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18336,7 +18336,7 @@ Kdysi byl součástí mnohem většího tržiště, které se táhlo touto čás
   {
     name: 'Luxor Book Palace',
     slug: 'palac-knih-luxor',
-    localizedNames: { cz: 'Palác knih Luxor', zh: '卢克索书宫' },
+    localizedNames: { cz: 'Palác knih Luxor', zh: '卢克索书宫', de: "Bücherpalast Luxor" },
     labels: ['commercial', 'cultural', 'cafe'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -18365,7 +18365,7 @@ Postavena byla v letech 1925 až 1927 a otevřena jako palác Avion. V přízem�
   {
     name: 'Fountain on Malé náměstí',
     slug: 'kasna-na-malem-namesti',
-    localizedNames: { cz: 'Kašna na Malém náměstí', zh: '小广场喷泉' },
+    localizedNames: { cz: 'Kašna na Malém náměstí', zh: '小广场喷泉', de: "Brunnen am Kleinen Ring" },
     labels: ['fountain', 'monument', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18400,7 +18400,7 @@ Za kašnou stojí Rottův dům, bývalý obchod se železem, jehož novorenesan�
   {
     name: 'Smallest House in Prague',
     slug: 'smallest-house-in-prague',
-    localizedNames: { cz: 'Nejmenší dům v Praze', zh: '布拉格最小的房子' },
+    localizedNames: { cz: 'Nejmenší dům v Praze', zh: '布拉格最小的房子', de: "Kleinstes Haus Prags" },
     labels: ['house', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18429,7 +18429,7 @@ Postaven byl roku 1853, aby zaplnil nešikovnou mezeru, kudy kdysi vedla úzká 
   {
     name: 'Na Františku Hospital',
     slug: 'nemocnice-na-frantisku',
-    localizedNames: { cz: 'Nemocnice Na Františku', zh: 'Na Františku医院' },
+    localizedNames: { cz: 'Nemocnice Na Františku', zh: 'Na Františku医院', de: "Krankenhaus Na Františku" },
     labels: ['hospital', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18464,7 +18464,7 @@ Ve 20. století nemocnici za okupace zabrala německá armáda, po válce byla z
   {
     name: 'AFI Karlín (Butterfly)',
     slug: 'afi-karlin-butterfly',
-    localizedNames: { cz: 'Butterfly Karlín', zh: 'AFI Karlín Butterfly' },
+    localizedNames: { cz: 'Butterfly Karlín', zh: 'AFI Karlín Butterfly', de: "AFI Karlín (Butterfly)" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -18493,7 +18493,7 @@ Dokončena byla roku 2018 podle návrhu CMC Architects: čtyři propojené elips
   {
     name: 'Lyčkovo Square Elementary School',
     slug: 'zakladni-skola-lyckovo-namesti',
-    localizedNames: { cz: 'Základní škola a mateřská škola Lyčkovo náměstí', zh: '利奇科夫广场小学' },
+    localizedNames: { cz: 'Základní škola a mateřská škola Lyčkovo náměstí', zh: '利奇科夫广场小学', de: "Grundschule Lyčkovo náměstí" },
     labels: ['academy', 'municipal', 'art-nouveau'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -18524,7 +18524,7 @@ Architekt Josef Sakař ji navrhl v plné secesní výzdobě s rostlinnými reli�
   {
     name: 'Memorial to the Child Victims of War',
     slug: 'pamatnik-detskych-obeti-valky',
-    localizedNames: { cz: 'Památník dětských obětí války', zh: '战争儿童受难者纪念碑' },
+    localizedNames: { cz: 'Památník dětských obětí války', zh: '战争儿童受难者纪念碑', de: "Denkmal für die Kinderopfer des Krieges" },
     labels: ['monument', 'sculpture', 'world-wars', 'outside'],
     coordinates: { lat: 50.14260938809003, lng: 14.199620127061664 },
     rarity: 'epic',
@@ -18557,7 +18557,7 @@ Její manžel, sochař Jiří Václav Hampl, v díle pokračoval a sháněl pen�
   {
     name: 'Memorial to the Lidice Women — Woman with a Rose',
     slug: 'pamatnik-lidickych-zen-zena-s-ruzi',
-    localizedNames: { cz: 'Památník lidických žen - socha Žena s růží', zh: '利迪策妇女纪念碑——"持玫瑰的女人"雕像' },
+    localizedNames: { cz: 'Památník lidických žen - socha Žena s růží', zh: '利迪策妇女纪念碑——"持玫瑰的女人"雕像', de: "Denkmal der Frauen von Lidice – Frau mit Rose" },
     labels: ['monument', 'sculpture', 'world-wars', 'outside'],
     coordinates: { lat: 50.14163865209327, lng: 14.2011335209834 },
     rarity: 'epic',
@@ -18586,7 +18586,7 @@ Ráno 10. června 1942, zatímco byli muži z vesnice stříleni na Horákově s
   {
     name: 'Park at Old Town Square',
     slug: 'park-u-staromestskeho-namesti',
-    localizedNames: { cz: 'Park u Staroměstského náměstí', zh: '旧城广场公园' },
+    localizedNames: { cz: 'Park u Staroměstského náměstí', zh: '旧城广场公园', de: "Park am Altstädter Ring" },
     labels: ['park', 'cafe', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18621,7 +18621,7 @@ Za desítky let bylo navrženo mnoho projektů nové stavby na tomto místě, al
   {
     name: 'Monument to the Fallen of World War I, Střešovice',
     slug: 'pomnik-padlym-prvni-svetove-valky-stresovice',
-    localizedNames: { cz: 'Pomník padlým v první světové válce (Střešovice)', zh: '什特雷绍维采第一次世界大战阵亡将士纪念碑' },
+    localizedNames: { cz: 'Pomník padlým v první světové válce (Střešovice)', zh: '什特雷绍维采第一次世界大战阵亡将士纪念碑', de: "Denkmal für die Gefallenen des Ersten Weltkriegs (Střešovice)" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Střešovice',
@@ -18650,7 +18650,7 @@ Sochu vytvořil roku 1929 sochař Josef Franěk, žák Bohumila Kafky, a stupňo
   {
     name: 'Chasm of Time Fountain',
     slug: 'fontana-propadliste-casu',
-    localizedNames: { cz: 'Fontána Propadliště času', zh: '时间深渊喷泉' },
+    localizedNames: { cz: 'Fontána Propadliště času', zh: '时间深渊喷泉', de: "Brunnen Abgrund der Zeit" },
     labels: ['fountain', 'sculpture'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -18679,7 +18679,7 @@ Po roce 1945 tu byl na vysoký podstavec umístěn sovětský tank IS-2 jako pom
   {
     name: 'New Building of the National Museum',
     slug: 'nova-budova-narodniho-muzea',
-    localizedNames: { cz: 'Nová budova Národního muzea', zh: '国家博物馆新馆' },
+    localizedNames: { cz: 'Nová budova Národního muzea', zh: '国家博物馆新馆', de: "Neubau des Nationalmuseums" },
     labels: ['museum', 'communism', 'brutalism'],
     district: 'Praha 1',
     quarter: 'Vinohrady',
@@ -18714,7 +18714,7 @@ Potom našla prázdná budova podivně příhodného nájemníka. Od roku 1995 v
   {
     name: 'Church of Saints Philip and James at Malvazinky',
     slug: 'kostel-sv-filipa-a-jakuba-malvazinky',
-    localizedNames: { cz: 'Kostel svatého Filipa a Jakuba (Malvazinky)', zh: '马尔瓦济恩基圣斐理伯及圣雅各伯教堂' },
+    localizedNames: { cz: 'Kostel svatého Filipa a Jakuba (Malvazinky)', zh: '马尔瓦济恩基圣斐理伯及圣雅各伯教堂', de: "St.-Philipp-und-Jakob-Kirche (Malvazinky)" },
     labels: ['church', 'cemetery', 'historicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -18743,7 +18743,7 @@ Nahradil starší kostel téhož zasvěcení, který stál jinde na Smíchově a
   {
     name: 'Smallest Prague Lookout Tower',
     slug: 'nejmensi-prazska-rozhledna',
-    localizedNames: { cz: 'Nejmenší pražská rozhledna', zh: '布拉格最小观景塔' },
+    localizedNames: { cz: 'Nejmenší pražská rozhledna', zh: '布拉格最小观景塔', de: "Kleinster Prager Aussichtsturm" },
     labels: ['viewpoint', 'tower', 'nature', 'hidden-gem'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -18772,7 +18772,7 @@ Je středem malé geologické zahrady otevřené roku 2014 na rekultivované skl
   {
     name: 'Bulovka University Hospital',
     slug: 'fakultni-nemocnice-bulovka',
-    localizedNames: { cz: 'Fakultní nemocnice Bulovka', zh: '布洛夫卡大学医院' },
+    localizedNames: { cz: 'Fakultní nemocnice Bulovka', zh: '布洛夫卡大学医院', de: "Universitätsklinikum Bulovka" },
     labels: ['hospital', 'world-wars'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -18807,7 +18807,7 @@ Město vybralo pozemek ještě před první světovou válkou, ale nemocnice se 
   {
     name: 'Castle Guard Barracks',
     slug: 'kasarny-hradni-straze',
-    localizedNames: { cz: 'Kasárny Hradní stráže', zh: '城堡卫队营房' },
+    localizedNames: { cz: 'Kasárny Hradní stráže', zh: '城堡卫队营房', de: "Kaserne der Burgwache" },
     labels: ['palace', 'cultural', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -18837,7 +18837,7 @@ Budova začínala jako šlechtický palác. V 17. století tu pozemky skoupil ro
   {
     name: 'Genius Statues on Čech Bridge',
     slug: 'sochy-geniu-cechuv-most',
-    localizedNames: { cz: 'Sloupy se sochami Géniů na Čechově mostě', zh: '切赫桥天才雕像柱' },
+    localizedNames: { cz: 'Sloupy se sochami Géniů na Čechově mostě', zh: '切赫桥天才雕像柱', de: "Geniensäulen auf der Čech-Brücke" },
     labels: ['sculpture', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -18869,6 +18869,7 @@ Vytvořil je sochař Antonín Popp pro most postavený v letech 1905 až 1908, j
     localizedNames: {
       cz: 'Vychovatelna (Klinika pneumologie a hrudní chirurgie)',
       zh: '沃霍瓦特尔纳楼（肺科与胸外科诊所）',
+      de: "Vychovatelna (Klinik für Pneumologie und Thoraxchirurgie)",
     },
     labels: ['hospital', 'historicism', 'hidden-gem'],
     district: 'Praha 8',
@@ -18901,6 +18902,7 @@ Myšlenka polepšovny, kde by se z delikventních chlapců vzděláním a výcvi
     localizedNames: {
       cz: 'Knihovna Právnické fakulty Univerzity Karlovy',
       zh: '查理大学法学院图书馆',
+      de: "Bibliothek der Juristischen Fakultät der Karlsuniversität",
     },
     labels: ['academy'],
     district: 'Praha 1',
@@ -18939,6 +18941,7 @@ Nejtemnější kapitolu budovy představuje německá okupace, kdy sloužila jak
     localizedNames: {
       cz: 'Speculum Alchemiae (Alchymistická dílna)',
       zh: '炼金术之镜（炼金术工坊博物馆）',
+      de: "Speculum Alchemiae",
     },
     labels: ['museum', 'early-modern', 'hidden-gem'],
     district: 'Praha 1',
@@ -18979,6 +18982,7 @@ Při průzkumu se také našly tři samostatné tunely vedoucí ze sklepa, údaj
     localizedNames: {
       cz: 'Pomník obětem dvou totalitních režimů',
       zh: '两个极权政权受难者纪念碑',
+      de: "Denkmal für die Opfer zweier totalitärer Regime",
     },
     labels: ['monument', 'park', 'world-wars', 'communism'],
     district: 'Praha 2',
@@ -19018,6 +19022,7 @@ Horáková, právnička a političtka, strávila válečná léta v nacistickýc
     localizedNames: {
       cz: 'Kameny (Průhonický Stonehenge)',
       zh: '石头（普鲁霍尼采巨石阵）',
+      de: "Steine – Stonehenge von Průhonice",
     },
     labels: ['park', 'hidden-gem', 'nature'],
     district: 'Praha 11',
@@ -19056,6 +19061,7 @@ Bez jakékoli starověké astronomie na kontě si kruh nakonec osvojil neformál
     localizedNames: {
       cz: 'Lavička Václava Havla',
       zh: '瓦茨拉夫·哈维尔长椅',
+      de: "Václav-Havel-Bank",
     },
     labels: ['monument', 'hidden-gem'],
     district: 'Praha 1',
@@ -19091,7 +19097,7 @@ Celý projekt ale nezačal v Praze, nýbrž ve Washingtonu, kde velvyslanec Petr
   {
     name: 'Černošice',
     slug: 'cernosice',
-    localizedNames: { cz: 'Černošice', zh: '切尔诺希采' },
+    localizedNames: { cz: 'Černošice', zh: '切尔诺希采', de: "Černošice" },
     labels: ['village-and-town', 'outside'],
     coordinates: { lat: 49.96353304288509, lng: 14.322628806434512 },
     rarity: 'superior',
@@ -19124,7 +19130,7 @@ Nejstarší dochovanou stavbou je kostel Nanebevzetí Panny Marie, poprvé dolo�
   {
     name: 'Libušín Hillfort',
     slug: 'hradiste-libusin',
-    localizedNames: { cz: 'Hradiště Libušín', zh: '利布申城寨' },
+    localizedNames: { cz: 'Hradiště Libušín', zh: '利布申城寨', de: "Burgwall Libušín" },
     labels: ['prehistory', 'castle and fortress', 'nature', 'ruin', 'outside'],
     coordinates: { lat: 50.161903282947414, lng: 14.037134295151168 },
     rarity: 'epic',
@@ -19157,7 +19163,7 @@ Dnes je hradiště stejnou měrou přírodní rezervací jako historickou lokali
   {
     name: 'Battle of White Mountain Memorial Mound',
     slug: 'mohyla-bile-hory',
-    localizedNames: { cz: 'Mohyla bitvy na Bílé Hoře', zh: '白山之战纪念冢' },
+    localizedNames: { cz: 'Mohyla bitvy na Bílé Hoře', zh: '白山之战纪念冢', de: "Gedenkhügel der Schlacht am Weißen Berg" },
     labels: ['monument', 'early-modern'],
     district: 'Praha 6',
     quarter: 'Ruzyně',
@@ -19194,7 +19200,7 @@ Mohyla přišla mnohem později. Pomník byl poprvé navržen roku 1902 a Sokol 
   {
     name: 'Tetín Castle Ruins',
     slug: 'zricenina-hradu-tetin',
-    localizedNames: { cz: 'Pozůstatky hradu Tetína', zh: '泰钦城堡遗迹' },
+    localizedNames: { cz: 'Pozůstatky hradu Tetína', zh: '泰钦城堡遗迹', de: "Burgruine Tetín" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.949956692007355, lng: 14.106056016047125 },
     rarity: 'mythic',
@@ -19221,7 +19227,7 @@ Kamenný hrad přišel mnohem později, ve 13. století, postavený na místě s
   {
     name: "St. Ludmila's Cross",
     slug: 'kriz-svate-ludmily-tetin',
-    localizedNames: { cz: 'Kříž svaté Ludmily', zh: '圣鲁德米拉十字架' },
+    localizedNames: { cz: 'Kříž svaté Ludmily', zh: '圣鲁德米拉十字架', de: "St.-Ludmila-Kreuz" },
     labels: ['monument', 'medieval', 'outside'],
     coordinates: { lat: 49.94866271405735, lng: 14.112831280417199 },
     rarity: 'superior',
@@ -19248,7 +19254,7 @@ Místní tradice klade poslední zastávku vražedného spiknutí přesně sem, 
   {
     name: 'Church of St. John of Nepomuk (Tetín)',
     slug: 'kostel-sv-jana-nepomuckeho-tetin',
-    localizedNames: { cz: 'Kostel svatého Jana Nepomuckého', zh: '泰钦圣约翰·内波穆克教堂' },
+    localizedNames: { cz: 'Kostel svatého Jana Nepomuckého', zh: '泰钦圣约翰·内波穆克教堂', de: "St.-Johann-Nepomuk-Kirche (Tetín)" },
     labels: ['church', 'romanesque', 'outside'],
     coordinates: { lat: 49.95003975233794, lng: 14.103879793312684 },
     rarity: 'rare',
@@ -19275,7 +19281,7 @@ Po většinu svých dějin to byl kostel sv. Michala archanděla, poprvé pod t�
   {
     name: 'Church of St. Ludmila (Tetín)',
     slug: 'kostel-svate-ludmily-tetin',
-    localizedNames: { cz: 'Kostel svaté Ludmily', zh: '泰钦圣鲁德米拉教堂' },
+    localizedNames: { cz: 'Kostel svaté Ludmily', zh: '泰钦圣鲁德米拉教堂', de: "St.-Ludmila-Kirche (Tetín)" },
     labels: ['church', 'baroque', 'outside'],
     coordinates: { lat: 49.94896520748018, lng: 14.102703935310362 },
     rarity: 'epic',
@@ -19302,7 +19308,7 @@ Ludmila, manželka Bořivoje, prvního křesťanského knížete v Čechách, a 
   {
     name: 'Statue of St. Ludmila (Charles Bridge)',
     slug: 'socha-sv-ludmily-karluv-most',
-    localizedNames: { cz: 'Socha svaté Ludmily na Karlově mostě', zh: '查理大桥圣鲁德米拉像' },
+    localizedNames: { cz: 'Socha svaté Ludmily na Karlově mostě', zh: '查理大桥圣鲁德米拉像', de: "Statue der hl. Ludmila" },
     labels: ['sculpture', 'cultural', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -19331,7 +19337,7 @@ Socha vznikla kolem let 1720 až 1730, nejspíš v dílně Matyáše Bernarda Br
   {
     name: 'Calvary (Charles Bridge)',
     slug: 'kalvarie-karluv-most',
-    localizedNames: { cz: 'Sousoší sv. Kříže s Kalvárií', zh: '查理大桥圣十字架与各各他群像' },
+    localizedNames: { cz: 'Sousoší sv. Kříže s Kalvárií', zh: '查理大桥圣十字架与各各他群像', de: "Kreuzigungsgruppe (Karlsbrücke)" },
     labels: ['sculpture', 'cultural', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -19366,7 +19372,7 @@ Zlacená hebrejská písmena kolem Kristovy hlavy mají temnější příběh. R
   {
     name: 'Basilica of St. Ludmila',
     slug: 'bazilika-sv-ludmily',
-    localizedNames: { cz: 'Bazilika sv. Ludmily', zh: '圣鲁德米拉圣殿' },
+    localizedNames: { cz: 'Bazilika sv. Ludmily', zh: '圣鲁德米拉圣殿', de: "Ludmilakirche" },
     labels: ['church', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -19397,7 +19403,7 @@ Navrhl ji Josef Mocker, velký obnovitel gotické Prahy, který také dostavěl 
   {
     name: 'Cubist House on Neklanova Street',
     slug: 'kubisticky-dum-neklanova',
-    localizedNames: { cz: 'Kubistický dům v Neklanově ulici', zh: '涅克兰诺娃街立体主义公寓楼' },
+    localizedNames: { cz: 'Kubistický dům v Neklanově ulici', zh: '涅克兰诺娃街立体主义公寓楼', de: "Kubistisches Haus in der Neklanova" },
     labels: ['house', 'cubism'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -19426,7 +19432,7 @@ Postavil ho v letech 1913 a 1914 architekt Josef Chochol pro stavitele Františk
   {
     name: 'Krliš Hill',
     slug: 'pahorek-krlis',
-    localizedNames: { cz: 'Pahorek Krliš', zh: '克尔利什山丘' },
+    localizedNames: { cz: 'Pahorek Krliš', zh: '克尔利什山丘', de: "Hügel Krliš" },
     labels: ['prehistory', 'nature', 'outside'],
     coordinates: { lat: 50.187322538079606, lng: 14.327591476392469 },
     rarity: 'superior',
@@ -19461,7 +19467,7 @@ Výzkumy na pahorku ve 20. století odhalily skutečné pohřebiště ze slovans
   {
     name: 'Pičhora Cremation Cemetery',
     slug: 'zarove-pohrebiste-pichora',
-    localizedNames: { cz: 'Žárové pohřebiště Pičhora', zh: '皮赫拉火葬墓地' },
+    localizedNames: { cz: 'Žárové pohřebiště Pičhora', zh: '皮赫拉火葬墓地', de: "Brandgräberfeld Pičhora" },
     labels: ['ruin', 'cemetery', 'nature', 'prehistory', 'outside'],
     coordinates: { lat: 50.07391642590366, lng: 15.029879825289628 },
     rarity: 'epic',
@@ -19494,7 +19500,7 @@ Dnes je návrší součástí Stezky Markomanů, s naučnými panely, rekonstruk
   {
     name: 'Vinoř Rondel',
     slug: 'vinorsky-rondel',
-    localizedNames: { cz: 'Vinořský rondel', zh: '维诺日环形建筑' },
+    localizedNames: { cz: 'Vinořský rondel', zh: '维诺日环形建筑', de: "Kreisgrabenanlage Vinoř" },
     labels: ['ruin', 'prehistory'],
     district: 'Praha 19',
     quarter: 'Vinoř',
@@ -19529,7 +19535,7 @@ K čemu tyhle stavby skutečně sloužily, zůstává vážně nevyřešené: na
   {
     name: "Libuše's Bath",
     slug: 'libusina-lazen',
-    localizedNames: { cz: 'Libušina lázeň', zh: '莉布谢浴池' },
+    localizedNames: { cz: 'Libušina lázeň', zh: '莉布谢浴池', de: "Libussabad" },
     labels: ['ruin', 'medieval'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -19558,7 +19564,7 @@ Místní pověst tvrdí, že se tu Libuše koupala se svými milenci a jakmile s
   {
     name: 'Špička Gate',
     slug: 'brana-spicka',
-    localizedNames: { cz: 'Brána Špička', zh: '施皮奇卡门' },
+    localizedNames: { cz: 'Brána Špička', zh: '施皮奇卡门', de: "Špička-Tor" },
     labels: ['gate', 'ruin', 'gothic'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -19587,7 +19593,7 @@ Karel IV. ji dal postavit v letech 1348 až 1350, aby chránila jedinou cestu na
   {
     name: 'Romanesque Bridge at Vyšehrad',
     slug: 'romansky-most-vysehrad',
-    localizedNames: { cz: 'Románský most na Vyšehradě', zh: '维谢赫拉德罗马式桥' },
+    localizedNames: { cz: 'Románský most na Vyšehradě', zh: '维谢赫拉德罗马式桥', de: "Romanische Brücke am Wyschehrad" },
     labels: ['bridge', 'ruin', 'romanesque'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -19616,7 +19622,7 @@ Zhruba 23 metrů dlouhý a něco přes 5 metrů široký most sloužil k překon
   {
     name: 'Church of Our Lady (Prague Castle)',
     slug: 'church-of-our-lady-prague-castle',
-    localizedNames: { cz: 'Kostel Panny Marie (Pražský hrad)', zh: '圣母教堂（布拉格城堡）' },
+    localizedNames: { cz: 'Kostel Panny Marie (Pražský hrad)', zh: '圣母教堂（布拉格城堡）', de: "Marienkirche (Prager Burg)" },
     labels: ['ruin', 'church', 'prehistory'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -19651,7 +19657,7 @@ Archeolog Ivan Borkovský odkryl základy v letech 1950 a 1951. Našel také hro
   {
     name: 'Obelisk at Prague Castle',
     slug: 'obelisk-prague-castle',
-    localizedNames: { cz: 'Obelisk na Pražském hradě (Vrcholek Žiži)', zh: '布拉格城堡方尖碑（日日丘遗址）' },
+    localizedNames: { cz: 'Obelisk na Pražském hradě (Vrcholek Žiži)', zh: '布拉格城堡方尖碑（日日丘遗址）', de: "Obelisk auf der Prager Burg" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -19680,7 +19686,7 @@ Obelisk navrhl slovinský architekt Josip Plečnik, který ve 20. letech pro pre
   {
     name: 'Basilica of St. Wenceslas (Stará Boleslav)',
     slug: 'bazilika-sv-vaclava-stara-boleslav',
-    localizedNames: { cz: 'Bazilika svatého Václava', zh: '圣瓦茨拉夫圣殿（旧博莱斯拉夫）' },
+    localizedNames: { cz: 'Bazilika svatého Václava', zh: '圣瓦茨拉夫圣殿（旧博莱斯拉夫）', de: "St.-Wenzels-Basilika (Altbunzlau)" },
     labels: ['church', 'romanesque', 'outside'],
     coordinates: { lat: 50.19456732790267, lng: 14.672733725776945 },
     rarity: 'epic',
@@ -19707,7 +19713,7 @@ On 28 September in about 935, Duke Wenceslas came to Boleslav for a feast given 
   {
     name: 'Libice Hillfort (Slavník Stronghold)',
     slug: 'hradiste-libice',
-    localizedNames: { cz: 'Hradiště Libice', zh: '利比采要塞遗址' },
+    localizedNames: { cz: 'Hradiště Libice', zh: '利比采要塞遗址', de: "Burgwall Libice (Slavnikidenburg)" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 50.12713, lng: 15.174 },
     rarity: 'epic',
@@ -19740,7 +19746,7 @@ Stojící zdi tu dnes neuvidíte. Naleziště, národní kulturní památka, uka
   {
     name: 'Rotunda of St. George on Říp',
     slug: 'rotunda-svateho-jiri-rip',
-    localizedNames: { cz: 'Rotunda svatého Jiří na Řípu', zh: '日普山圣乔治圆形教堂' },
+    localizedNames: { cz: 'Rotunda svatého Jiří na Řípu', zh: '日普山圣乔治圆形教堂', de: "St.-Georgs-Rotunde auf dem Georgsberg" },
     labels: ['church', 'romanesque', 'outside'],
     coordinates: { lat: 50.38639, lng: 14.28833 },
     rarity: 'mythic',
@@ -19767,7 +19773,7 @@ Podle staré pověsti se z vrcholu Řípu praotec Čech, který vedl svůj lid o
   {
     name: 'Former Vyšehrad Town Hall',
     slug: 'byvala-vysehradska-radnice',
-    localizedNames: { cz: 'Bývalá vyšehradská radnice', zh: '维谢赫拉德旧市政厅' },
+    localizedNames: { cz: 'Bývalá vyšehradská radnice', zh: '维谢赫拉德旧市政厅', de: "Ehemaliges Wyschehrader Rathaus" },
     labels: ['municipal', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -19796,7 +19802,7 @@ Začínala jako přízemní dům vyšehradské kapituly, který místní obec ko
   {
     name: 'Statue of Saints Adalbert and Radim',
     slug: 'sousosi-sv-vojtecha-a-radima-libice',
-    localizedNames: { cz: 'Sousoší sv. Vojtěcha a sv. Radima z rodu Slavníkovců', zh: '阿达尔伯特与拉迪姆圣人雕像组' },
+    localizedNames: { cz: 'Sousoší sv. Vojtěcha a sv. Radima z rodu Slavníkovců', zh: '阿达尔伯特与拉迪姆圣人雕像组', de: "Statuengruppe der hll. Adalbert und Radim" },
     labels: ['monument', 'sculpture', 'medieval', 'outside'],
     coordinates: { lat: 50.127122528201184, lng: 15.172851205680642 },
     rarity: 'rare',
@@ -19825,7 +19831,7 @@ V 10. století vládli Slavníkovci z Libice východním Čechám a byli jediný
   {
     name: 'Statue of St. Adalbert (Charles Bridge)',
     slug: 'socha-sv-vojtecha-karluv-most',
-    localizedNames: { cz: 'Socha svatého Vojtěcha (Karlův most)', zh: '圣沃伊切赫雕像（查理大桥）' },
+    localizedNames: { cz: 'Socha svatého Vojtěcha (Karlův most)', zh: '圣沃伊切赫雕像（查理大桥）', de: "Statue des hl. Adalbert (Karlsbrücke)" },
     labels: ['sculpture', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -19855,7 +19861,7 @@ Socha pochází z roku 1709 z dílny Brokoffů, nejvytíženějších sochařů 
   {
     name: 'Peruc',
     slug: 'peruc',
-    localizedNames: { cz: 'Peruc', zh: '佩鲁茨' },
+    localizedNames: { cz: 'Peruc', zh: '佩鲁茨', de: "Peruc" },
     labels: ['village-and-town', 'nature', 'medieval', 'outside'],
     coordinates: { lat: 50.34431978473373, lng: 13.962220515153717 },
     rarity: 'mythic',
@@ -19889,7 +19895,7 @@ Sama Peruc se v pramenech objevuje roku 1170. Prošla rukama několika šlechtic
   {
     name: 'Lysá nad Labem',
     slug: 'lysa-nad-labem',
-    localizedNames: { cz: 'Lysá nad Labem', zh: '拉贝河畔利萨' },
+    localizedNames: { cz: 'Lysá nad Labem', zh: '拉贝河畔利萨', de: "Lissa an der Elbe" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 50.201815943641925, lng: 14.842028615245265 },
     rarity: 'mythic',
@@ -19923,7 +19929,7 @@ Hradiště později vyrostlo v hrad a v 16. století panství připadlo koruně 
   {
     name: 'Chrudim',
     slug: 'chrudim',
-    localizedNames: { cz: 'Chrudim', zh: '赫鲁季姆' },
+    localizedNames: { cz: 'Chrudim', zh: '赫鲁季姆', de: "Chrudim" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 49.95125250185877, lng: 15.794879162864053 },
     rarity: 'mythic',
@@ -19957,7 +19963,7 @@ Samotné město muselo na svou skutečnou existenci počkat ještě dvě stalet�
   {
     name: 'Přemysl the Ploughman Monument',
     slug: 'pomnik-premysla-orace',
-    localizedNames: { cz: 'Pomník Přemysla Oráče', zh: '犁田者普热米斯尔纪念碑' },
+    localizedNames: { cz: 'Pomník Přemysla Oráče', zh: '犁田者普热米斯尔纪念碑', de: "Denkmal Přemysls des Pflügers" },
     labels: ['monument', 'sculpture', 'prehistory', 'outside'],
     coordinates: { lat: 50.61460459444836, lng: 13.963234552261746 },
     rarity: 'mythic',
@@ -19984,7 +19990,7 @@ Tenhle kus polí u vesnice Stadice je tradičně ztotožňován s „Královský
   {
     name: 'Loket Castle',
     slug: 'loket-castle',
-    localizedNames: { cz: 'Hrad Loket', zh: '洛克特城堡' },
+    localizedNames: { cz: 'Hrad Loket', zh: '洛克特城堡', de: "Burg Elbogen" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.18697780996281, lng: 12.755027410001485 },
     rarity: 'mythic',
@@ -20033,7 +20039,7 @@ Nejdramatičtější okamžik zažil hrad roku 1319, kdy chtěl král Jan Lucemb
     // the slug already exists.
     name: 'Old Royal Palace',
     slug: 'old-royal-palace',
-    localizedNames: { cz: 'Starý královský palác', zh: '旧皇宫' },
+    localizedNames: { cz: 'Starý královský palác', zh: '旧皇宫', de: "Alter Königspalast" },
     labels: ['palace', 'museum', 'gothic'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -20079,7 +20085,7 @@ Nejslavnější sál paláce, Vladislavský sál, vzešel z poslední velké př
     // theme almost exactly.
     name: 'Zvíkov Castle',
     slug: 'zvikov-castle',
-    localizedNames: { cz: 'Hrad Zvíkov', zh: '兹维科夫城堡' },
+    localizedNames: { cz: 'Hrad Zvíkov', zh: '兹维科夫城堡', de: "Burg Klingenberg" },
     labels: ['castle and fortress', 'gothic', 'hidden-gem', 'outside'],
     coordinates: { lat: 49.43893789428742, lng: 14.192511415515343 },
     rarity: 'mythic',
@@ -20117,7 +20123,7 @@ Václavův syn Otakar II. šel ještě dál: poté, co roku 1250 jmenoval novéh
     // charters issued at the castle).
     name: 'Křivoklát Castle',
     slug: 'krivoklat-castle',
-    localizedNames: { cz: 'Hrad Křivoklát', zh: '克日沃克拉特城堡' },
+    localizedNames: { cz: 'Hrad Křivoklát', zh: '克日沃克拉特城堡', de: "Burg Pürglitz" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.03763235728728, lng: 13.872465444132173 },
     rarity: 'mythic',
@@ -20165,7 +20171,7 @@ Další pevná dokumentace přichází o skoro století později: dvě královsk
     // fixed to 1344 throughout, verified against Wikipedia/hrad.cz).
     name: 'St. Vitus Cathedral',
     slug: 'st-vitus-cathedral',
-    localizedNames: { cz: 'Katedrála sv. Víta', zh: '圣维特大教堂(布拉格城堡主建筑）' },
+    localizedNames: { cz: 'Katedrála sv. Víta', zh: '圣维特大教堂(布拉格城堡主建筑）', de: "Veitsdom" },
     labels: ['church', 'landmark', 'castle and fortress', 'gothic', 'historicism'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -20206,7 +20212,7 @@ Parléř zemřel v roce 1399 a jeho synové ve stavbě pokračovali ještě jedn
     // is precisely what makes its role in this event notable.
     name: 'Cheb Castle',
     slug: 'cheb-castle',
-    localizedNames: { cz: 'Chebský hrad', zh: '赫布城堡' },
+    localizedNames: { cz: 'Chebský hrad', zh: '赫布城堡', de: "Burg Eger" },
     labels: ['castle and fortress', 'romanesque', 'outside'],
     coordinates: { lat: 50.08076651912941, lng: 12.366425595481834 },
     rarity: 'legend',
@@ -20245,7 +20251,7 @@ Právě tenhle císařský charakter dělá roli hradu v českých dějinách ta
     // there — this location is the other half of that split burial).
     name: 'Králův Dvůr',
     slug: 'kraluv-dvur',
-    localizedNames: { cz: 'Králův Dvůr', zh: '国王庭院' },
+    localizedNames: { cz: 'Králův Dvůr', zh: '国王庭院', de: "Königshof" },
     labels: ['chateau', 'village-and-town', 'baroque', 'outside'],
     coordinates: { lat: 49.9470404782796, lng: 14.039324425293833 },
     rarity: 'mythic',
@@ -20287,7 +20293,7 @@ Místo ho přežilo o staletí. V roce 1585 nechal Jan mladší z Lobkovic přes
     // Karlovy Vary etc. when those get added.
     name: 'Jihlava',
     slug: 'jihlava',
-    localizedNames: { cz: 'Jihlava', zh: '伊赫拉瓦' },
+    localizedNames: { cz: 'Jihlava', zh: '伊赫拉瓦', de: "Iglau" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.39618188632705, lng: 15.590127178166764 },
     rarity: 'mythic',
@@ -20338,7 +20344,7 @@ Dnes je to právě to hornictví, které Jihlavu obohatilo, co sem táhne návš
     // a new distance-precedent ceiling above Přimda's ~150km.
     name: 'Cheb',
     slug: 'cheb',
-    localizedNames: { cz: 'Cheb', zh: '赫布' },
+    localizedNames: { cz: 'Cheb', zh: '赫布', de: "Eger" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.07780148319447, lng: 12.371485427613718 },
     rarity: 'mythic',
@@ -20391,7 +20397,7 @@ Nejfotografovanějším koutem starého města je Špalíček, hustý shluk goti
     // decades before his own assassination there.
     name: 'Bezděz Castle',
     slug: 'bezdez-castle',
-    localizedNames: { cz: 'Hrad Bezděz', zh: '贝兹杰兹城堡' },
+    localizedNames: { cz: 'Hrad Bezděz', zh: '贝兹杰兹城堡', de: "Burg Bösig" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.538958658343944, lng: 14.719838803719576 },
     rarity: 'mythic',
@@ -20440,7 +20446,7 @@ Do 15. století si Bezděz vybudoval pověst téměř nedobytné pevnosti, což 
     // building specifically is.
     name: 'Hluboká Castle',
     slug: 'zamek-hluboka-nad-vltavou',
-    localizedNames: { cz: 'Zámek Hluboká nad Vltavou', zh: '赫卢博卡城堡' },
+    localizedNames: { cz: 'Zámek Hluboká nad Vltavou', zh: '赫卢博卡城堡', de: "Schloss Frauenberg" },
     labels: ['chateau', 'historicism', 'outside'],
     coordinates: { lat: 49.05133208726549, lng: 14.441360991226407 },
     rarity: 'legend',
@@ -20489,7 +20495,7 @@ Mezi lety 1840 a 1871 nechal kníže Jan Adolf II. ze Schwarzenbergu, čerstvě 
     // asserted as fact.
     name: 'České Budějovice',
     slug: 'ceske-budejovice',
-    localizedNames: { cz: 'České Budějovice', zh: '捷克布杰约维采' },
+    localizedNames: { cz: 'České Budějovice', zh: '捷克布杰约维采', de: "Budweis" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 48.97454448451566, lng: 14.474327052355115 },
     rarity: 'legend',
@@ -20534,7 +20540,7 @@ Totéž náměstí patří dodnes k největším v Evropě, lemované podloubím
     // accordingly, not claimed as a clean Otakar foundation.
     name: 'Orlík Castle',
     slug: 'zamek-orlik',
-    localizedNames: { cz: 'Zámek Orlík', zh: '奥尔利克城堡' },
+    localizedNames: { cz: 'Zámek Orlík', zh: '奥尔利克城堡', de: "Schloss Worlik" },
     labels: ['chateau', 'historicism', 'outside'],
     coordinates: { lat: 49.51287015713782, lng: 14.17009290260618 },
     rarity: 'legend',
@@ -20573,7 +20579,7 @@ Velký požár hrad v roce 1508 vypálil, a páni ze Švamberka jej přestavěli
     // only briefly confiscated it in 1277, a year before his death.
     name: 'Jindřichův Hradec Castle',
     slug: 'jindrichuv-hradec',
-    localizedNames: { cz: 'Jindřichův Hradec', zh: '因德日赫城堡' },
+    localizedNames: { cz: 'Jindřichův Hradec', zh: '因德日赫城堡', de: "Schloss Neuhaus" },
     labels: ['castle and fortress', 'chateau', 'renaissance', 'outside'],
     coordinates: { lat: 49.14283346899373, lng: 15.0009513050739 },
     rarity: 'legend',
@@ -20610,7 +20616,7 @@ V roce 1277, rok před vlastní smrtí, Otakar II. hrad zabavil jeho pánovi, Ol
     // countering the Vítkovci/Rožmberk power base in South Bohemia.
     name: 'Zlatá Koruna Monastery',
     slug: 'klaster-zlata-koruna',
-    localizedNames: { cz: 'Klášter Zlatá Koruna', zh: '金冕修道院' },
+    localizedNames: { cz: 'Klášter Zlatá Koruna', zh: '金冕修道院', de: "Kloster Goldenkron" },
     labels: ['monastery', 'gothic', 'outside'],
     coordinates: { lat: 48.855166074750144, lng: 14.3705289874094 },
     rarity: 'legend',
@@ -20648,7 +20654,7 @@ Komplex je dnes považován za jeden z nejcennějších příkladů gotické arc
     // of the 13th century.
     name: 'Ústí nad Labem',
     slug: 'usti-nad-labem',
-    localizedNames: { cz: 'Ústí nad Labem', zh: '乌斯季' },
+    localizedNames: { cz: 'Ústí nad Labem', zh: '乌斯季', de: "Aussig" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.65938566695429, lng: 14.041880273817407 },
     rarity: 'mythic',
@@ -20691,7 +20697,7 @@ Dnešní Ústí staví hlavně na svém přírodním rámci, ne na starém měst
     // ran a royal mint too, before it also got absorbed into Kutná Hora.
     name: 'Písek',
     slug: 'pisek',
-    localizedNames: { cz: 'Písek', zh: '皮塞克' },
+    localizedNames: { cz: 'Písek', zh: '皮塞克', de: "Pisek" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.30749217902665, lng: 14.149048045999585 },
     rarity: 'mythic',
@@ -20738,7 +20744,7 @@ Barokní sochy svatých, přidané na zábradlí mostu v 18. století, ho zdobí
     // containment pattern behind Zlatá Koruna/České Budějovice/Písek).
     name: 'Statue of Přemysl Otakar II',
     slug: 'socha-premysla-otakara-ii',
-    localizedNames: { cz: 'Socha Přemysla Otakara II.', zh: '普热美斯尔·奥托卡二世雕像' },
+    localizedNames: { cz: 'Socha Přemysla Otakara II.', zh: '普热美斯尔·奥托卡二世雕像', de: "Statue Ottokars II." },
     labels: ['monument', 'sculpture', 'medieval', 'outside'],
     coordinates: { lat: 49.954613288005376, lng: 16.158424631179738 },
     rarity: 'rare',
@@ -20777,7 +20783,7 @@ Samotná socha je mnohem novější přírůstek. Byla slavnostně odhalena 8. z
     // ground he'd built.
     name: 'Čáslav',
     slug: 'caslav',
-    localizedNames: { cz: 'Čáslav', zh: '恰斯拉夫' },
+    localizedNames: { cz: 'Čáslav', zh: '恰斯拉夫', de: "Tschaslau" },
     labels: ['village-and-town', 'church', 'medieval', 'outside'],
     coordinates: { lat: 49.91006957630434, lng: 15.392092403515633 },
     rarity: 'epic',
@@ -20822,7 +20828,7 @@ Samotný kostel stojí za návštěvu i sám o sobě: románské jádro z 12. st
     // for the arrest itself happening on the very same ground.
     name: 'Svojanov Castle',
     slug: 'svojanov',
-    localizedNames: { cz: 'Hrad Svojanov', zh: '斯沃亚诺夫城堡' },
+    localizedNames: { cz: 'Hrad Svojanov', zh: '斯沃亚诺夫城堡', de: "Burg Svojanov" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 49.627239091284125, lng: 16.40830545418099 },
     rarity: 'mythic',
@@ -20872,7 +20878,7 @@ Svojanov přežil dost dlouho na to, aby ještě jednou získal na významu: Kar
     // untouched — only `description` changed.
     name: 'Zbraslav Chateau',
     slug: 'zbraslavsky-zamek',
-    localizedNames: { cz: 'Zbraslavský zámek', zh: '兹布拉斯拉夫宫' },
+    localizedNames: { cz: 'Zbraslavský zámek', zh: '兹布拉斯拉夫宫', de: "Schloss Königsaal" },
     labels: ['chateau', 'cultural', 'baroque'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -20917,7 +20923,7 @@ Ze středověké budovy se nedochovalo vůbec nic. Husitské války klášter v 
     // "city" label per the reuse note left on jihlava's own entry above.
     name: 'Plzeň',
     slug: 'plzen',
-    localizedNames: { cz: 'Plzeň', zh: '皮尔森' },
+    localizedNames: { cz: 'Plzeň', zh: '皮尔森', de: "Pilsen" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.74748331062555, lng: 13.377705513388227 },
     rarity: 'mythic',
@@ -20984,7 +20990,7 @@ A pivo se nezastavilo. Ten první písemný záznam o vaření z roku 1307 byl j
     // this one card rather than spinning out separate Location entries.
     name: 'Olomouc',
     slug: 'olomouc',
-    localizedNames: { cz: 'Olomouc', zh: '奥洛穆茨' },
+    localizedNames: { cz: 'Olomouc', zh: '奥洛穆茨', de: "Olmütz" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.594011798716544, lng: 17.251083320396166 },
     rarity: 'mythic',
@@ -21035,7 +21041,7 @@ Z toho všeho se dochovalo historické jádro dost velké na to, aby bylo třet�
   {
     name: 'Týřov Castle Ruin',
     slug: 'tyrov-castle',
-    localizedNames: { cz: 'Zřícenina hradu Týřov', zh: '蒂罗夫城堡遗址' },
+    localizedNames: { cz: 'Zřícenina hradu Týřov', zh: '蒂罗夫城堡遗址', de: "Burgruine Týřov" },
     labels: ['ruin', 'castle and fortress', 'nature', 'medieval', 'outside'],
     coordinates: { lat: 49.97345262781239, lng: 13.789903178427371 },
     rarity: 'superior',
@@ -21068,7 +21074,7 @@ Jeho druhý vězeň, který si tu na rozdíl od Otakara skutečně odseděl cel�
   {
     name: 'Domažlice',
     slug: 'domazlice',
-    localizedNames: { cz: 'Domažlice', zh: '多马日利采' },
+    localizedNames: { cz: 'Domažlice', zh: '多马日利采', de: "Taus" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 49.440247227956164, lng: 12.92978341763083 },
     rarity: 'mythic',
@@ -21110,7 +21116,7 @@ Podloubím lemované náměstí města, jedno z největších a nejlépe dochova
     // NOT built yet — revisit only once the Napoleonic era is reached.
     name: 'Brno',
     slug: 'brno',
-    localizedNames: { cz: 'Brno', zh: '布尔诺' },
+    localizedNames: { cz: 'Brno', zh: '布尔诺', de: "Brünn" },
     labels: ['city', 'medieval', 'early-modern', 'outside'],
     coordinates: { lat: 49.19505327466614, lng: 16.608310814204973 },
     rarity: 'legend',
@@ -21187,7 +21193,7 @@ Nejnečekanější brněnská památka patří 20., ne středověkému století.
     // was ever crowned king except Vratislav II.
     name: 'Znojmo',
     slug: 'znojmo',
-    localizedNames: { cz: 'Znojmo', zh: '兹诺伊莫' },
+    localizedNames: { cz: 'Znojmo', zh: '兹诺伊莫', de: "Znaim" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 48.85430998584812, lng: 16.04987811287341 },
     rarity: 'legend',
@@ -21237,7 +21243,7 @@ Dnes město těží z něčeho podstatně příjemnějšího: svého jihomoravsk
     // rebuild-1334 History Timeline card, which now links here.
     name: 'Veveří Castle',
     slug: 'veveri-castle',
-    localizedNames: { cz: 'Hrad Veveří', zh: '韦韦日城堡' },
+    localizedNames: { cz: 'Hrad Veveří', zh: '韦韦日城堡', de: "Burg Eichhorn" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 49.256780515775446, lng: 16.461753043689196 },
     rarity: 'epic',
@@ -21279,7 +21285,7 @@ Co následovalo, byl dlouhý a nijak slavný kolotoč majitelů: po husitských 
     // Eliška Rejčka held 1308-1318 (see the-two-queens-proxy-war-1315).
     name: 'Hradec Králové',
     slug: 'hradec-kralove',
-    localizedNames: { cz: 'Hradec Králové', zh: '赫拉德茨-克拉洛韦' },
+    localizedNames: { cz: 'Hradec Králové', zh: '赫拉德茨-克拉洛韦', de: "Königgrätz" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.209266045495596, lng: 15.832772852070368 },
     rarity: 'mythic',
@@ -21323,7 +21329,7 @@ Dvacáté století dalo městu úplně jinou pověst. Architekti Jan Kotěra a J
   {
     name: 'Karlovy Vary',
     slug: 'karlovy-vary',
-    localizedNames: { cz: 'Karlovy Vary', zh: '卡罗维发利' },
+    localizedNames: { cz: 'Karlovy Vary', zh: '卡罗维发利', de: "Karlsbad" },
     labels: ['city', 'outside'],
     coordinates: { lat: 50.229568978081105, lng: 12.86821490014565 },
     rarity: 'legend',
@@ -21356,7 +21362,7 @@ Lázeňská kultura, která kolem pramenů vznikla, je dodnes celou identitou m�
   {
     name: 'Kašperk Castle',
     slug: 'kasperk-castle',
-    localizedNames: { cz: 'Hrad Kašperk', zh: '卡什佩尔克城堡' },
+    localizedNames: { cz: 'Hrad Kašperk', zh: '卡什佩尔克城堡', de: "Burg Karlsberg" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 49.16608859426751, lng: 13.563807317883887 },
     rarity: 'epic',
@@ -21383,7 +21389,7 @@ Kašperk, založený roku 1356, ležel přímo na "Zlaté stezce", obchodní ces
   {
     name: 'Lake Mácha',
     slug: 'lake-macha',
-    localizedNames: { cz: 'Máchovo jezero', zh: '马哈湖' },
+    localizedNames: { cz: 'Máchovo jezero', zh: '马哈湖', de: "Hirschberger Großteich" },
     labels: ['nature', 'cafe', 'medieval', 'outside'],
     coordinates: { lat: 50.575453658104976, lng: 14.650995686278293 },
     rarity: 'superior',
@@ -21417,7 +21423,7 @@ Druhý život rybníka začal ve 30. letech 19. století, kdy ho mladý romantic
   {
     name: 'Peace Race Bridge',
     slug: 'most-zavodu-miru',
-    localizedNames: { cz: 'Most Závodu míru', zh: '和平赛桥' },
+    localizedNames: { cz: 'Most Závodu míru', zh: '和平赛桥', de: "Friedensfahrt-Brücke" },
     labels: ['bridge'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -21452,7 +21458,7 @@ Nový most se otevřel právě včas na etapu Závodu míru v roce 1964, velkéh
   {
     name: 'Prague 12 Town Hall',
     slug: 'radnice-prahy-12',
-    localizedNames: { cz: 'Radnice Prahy 12', zh: '布拉格12区区政府大楼' },
+    localizedNames: { cz: 'Radnice Prahy 12', zh: '布拉格12区区政府大楼', de: "Rathaus Prag 12" },
     labels: ['municipal', 'restaurants-and-cafes', 'contemporary'],
     district: 'Praha 12',
     quarter: 'Modřany',
@@ -21491,7 +21497,7 @@ Komplex ale nedělá jen papírování. Má obřadní síň pro svatby s terasou
     // has no card yet and this doesn't stand in for one.
     name: 'Ještěd Tower',
     slug: 'jested-tower',
-    localizedNames: { cz: 'Ještěd (hotel a vysílač)', zh: '耶什捷德塔' },
+    localizedNames: { cz: 'Ještěd (hotel a vysílač)', zh: '耶什捷德塔', de: "Jeschken-Turm" },
     labels: ['tower', 'viewpoint', 'communism', 'outside'],
     coordinates: { lat: 50.73257017040044, lng: 14.984653457381954 },
     rarity: 'legend',
@@ -21532,7 +21538,7 @@ Tvar budovy není jen nápaditý, je i funkční. Hladký, zaoblený hyperboloid
     // held back from `legend`.
     name: 'Kost Castle',
     slug: 'kost-castle',
-    localizedNames: { cz: 'Hrad Kost', zh: '科斯特城堡' },
+    localizedNames: { cz: 'Hrad Kost', zh: '科斯特城堡', de: "Burg Kost" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.49046683739204, lng: 15.13557355918016 },
     rarity: 'mythic',
@@ -21581,7 +21587,7 @@ Dvacáté století nakonec dokázalo to, co šest set let obléhání nedokázal
     // mid-tier ruins in this file.
     name: 'Rotštejn Castle Ruins',
     slug: 'zricenina-hradu-rotstejn',
-    localizedNames: { cz: 'Zřícenina hradu Rotštejn', zh: '罗特什捷因城堡遗迹' },
+    localizedNames: { cz: 'Zřícenina hradu Rotštejn', zh: '罗特什捷因城堡遗迹', de: "Burgruine Rotštejn" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 50.594402632976646, lng: 15.22514293322883 },
     rarity: 'epic',
@@ -21627,7 +21633,7 @@ Co z něj zůstalo dnes, je opravdový hybrid stavby a skalního podloží. Čá
     // this city's own skyline — mentioned in passing here, not re-described.
     name: 'Liberec',
     slug: 'liberec',
-    localizedNames: { cz: 'Liberec', zh: '利贝雷茨' },
+    localizedNames: { cz: 'Liberec', zh: '利贝雷茨', de: "Reichenberg" },
     labels: ['city', 'outside'],
     coordinates: { lat: 50.76933169888674, lng: 15.05802568523475 },
     rarity: 'mythic',
@@ -21687,7 +21693,7 @@ Nic z toho ale většina návštěvníků nezaregistruje jako první. Nad celým
     // per CLAUDE.md, not natural features.
     name: 'Hruboskalsko',
     slug: 'hruboskalsko',
-    localizedNames: { cz: 'Hruboskalsko', zh: '赫鲁博斯卡尔斯科' },
+    localizedNames: { cz: 'Hruboskalsko', zh: '赫鲁博斯卡尔斯科', de: "Hruboskalsko (Böhmisches Paradies)" },
     labels: ['nature', 'geology', 'outside'],
     coordinates: { lat: 50.54801566878645, lng: 15.19362837767325 },
     rarity: 'mythic',
@@ -21740,7 +21746,7 @@ Přímo na okraji skalního města se tyčí zámek Hrubá Skála, poprvé zmiň
   {
     name: 'Budějovické náměstí',
     slug: 'budejovicke-namesti',
-    localizedNames: { cz: 'Budějovické náměstí', zh: '布杰约维采广场' },
+    localizedNames: { cz: 'Budějovické náměstí', zh: '布杰约维采广场', de: "Budějovické náměstí" },
     labels: ['square', 'transport'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -21775,7 +21781,7 @@ Tramvaj sem dorazila v roce 1930 a do roku 1952 zde vznikla i řádná smyčka N
   {
     name: 'Lhotka Biotope',
     slug: 'koupaliste-lhotka',
-    localizedNames: { cz: 'Koupaliště Lhotka (biotop)', zh: 'Lhotka生态泳池' },
+    localizedNames: { cz: 'Koupaliště Lhotka (biotop)', zh: 'Lhotka生态泳池', de: "Naturbad Lhotka" },
     labels: ['nature', 'waterbody'],
     district: 'Praha 4',
     quarter: 'Lhotka',
@@ -21810,7 +21816,7 @@ Co se znovu otevřelo, nebyl starý chlorovaný bazén, ale skutečný biotop: n
   {
     name: 'Enterprise Building',
     slug: 'budova-enterprise',
-    localizedNames: { cz: 'Budova Enterprise', zh: '企业大厦' },
+    localizedNames: { cz: 'Budova Enterprise', zh: '企业大厦', de: "Enterprise-Gebäude" },
     labels: ['commercial', 'tower', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -21845,7 +21851,7 @@ Na konci roku 2016 budovu koupila společnost RSJ Investments společně s Eduar
   {
     name: 'Vestec Pond',
     slug: 'vestecky-rybnik',
-    localizedNames: { cz: 'Vestecký rybník', zh: '韦斯泰茨池塘' },
+    localizedNames: { cz: 'Vestecký rybník', zh: '韦斯泰茨池塘', de: "Teich Vestec" },
     labels: ['waterbody', 'nature', 'outside'],
     coordinates: { lat: 49.984694875931105, lng: 14.509951598064154 },
     rarity: 'common',
@@ -21899,7 +21905,7 @@ Dnešní rybník, o rozloze něco přes tři hektary, tvoří jádro rekreační
   {
     name: 'Roudnice Castle',
     slug: 'zamek-roudnice',
-    localizedNames: { cz: 'Zámek Roudnice nad Labem', zh: '罗乌德尼采城堡' },
+    localizedNames: { cz: 'Zámek Roudnice nad Labem', zh: '罗乌德尼采城堡', de: "Schloss Raudnitz" },
     labels: ['chateau', 'baroque', 'outside'],
     coordinates: { lat: 50.42525579856615, lng: 14.261713371764174 },
     rarity: 'epic',
@@ -21946,7 +21952,7 @@ V dalších dvou stoletích následovaly gotické a renesanční úpravy, ale z�
   {
     name: 'Old Town Bridge Tower',
     slug: 'staromestska-mostecka-vez',
-    localizedNames: { cz: 'Staroměstská mostecká věž', zh: '旧城桥塔' },
+    localizedNames: { cz: 'Staroměstská mostecká věž', zh: '旧城桥塔', de: "Altstädter Brückenturm" },
     labels: ['tower', 'gate', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -22012,7 +22018,7 @@ Sochařská výzdoba nad obloukem jasně říká, čí to bylo město. Nad každ
     // vltavou` for genuinely monumental buildings outside Prague.
     name: 'Kladruby Monastery',
     slug: 'kladrubsky-klaster',
-    localizedNames: { cz: 'Kladrubský klášter', zh: '克拉德鲁比修道院' },
+    localizedNames: { cz: 'Kladrubský klášter', zh: '克拉德鲁比修道院', de: "Kloster Kladrau" },
     labels: ['monastery', 'baroque', 'outside'],
     coordinates: { lat: 49.711877297549215, lng: 12.995684097656287 },
     rarity: 'legend',
@@ -22080,7 +22086,7 @@ Svůj dnešní nápadný vzhled vděčí velké barokní přestavbě dokončené
     // 1783353104539`, rated only `rare`).
     name: 'Statue of St. John of Nepomuk',
     slug: 'socha-svateho-jana-nepomuckeho',
-    localizedNames: { cz: 'Socha svatého Jana Nepomuckého', zh: '圣约翰·内波穆克雕像' },
+    localizedNames: { cz: 'Socha svatého Jana Nepomuckého', zh: '圣约翰·内波穆克雕像', de: "Statue des hl. Johannes von Nepomuk" },
     labels: ['sculpture', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -22141,7 +22147,7 @@ V podstavci vyprávějí dva bronzové reliéfy příběh ze dvou stran: jeden z
     // `chrudim`, `lysa-nad-labem`).
     name: 'Husinec',
     slug: 'husinec',
-    localizedNames: { cz: 'Husinec', zh: '胡西内茨' },
+    localizedNames: { cz: 'Husinec', zh: '胡西内茨', de: "Husinetz" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 49.052304018996715, lng: 13.985739131595327 },
     rarity: 'mythic',
@@ -22191,7 +22197,7 @@ Jeho skutečný rodný dům se dochoval: skromná gotická stavba zpřístupněn
     // town/site whose whole significance rests on one historical figure.
     name: 'Kozí Hrádek',
     slug: 'kozi-hradek',
-    localizedNames: { cz: 'Kozí Hrádek', zh: '山羊堡' },
+    localizedNames: { cz: 'Kozí Hrádek', zh: '山羊堡', de: "Kozí Hrádek" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.389915862510584, lng: 14.723175583932957 },
     rarity: 'mythic',
@@ -22243,7 +22249,7 @@ Hrad tohle století nepřežil. V roce 1438 ho vyplenili a vypálili žoldnéři
   {
     name: 'Tábor',
     slug: 'tabor',
-    localizedNames: { cz: 'Tábor', zh: '塔博尔' },
+    localizedNames: { cz: 'Tábor', zh: '塔博尔', de: "Tabor" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.41294480413716, lng: 14.668506344115208 },
     rarity: 'legend',
@@ -22276,7 +22282,7 @@ Opevnění města vydrželo přes tři desetiletí proti všemu, co na něj bylo
   {
     name: 'Žižka\'s Mound',
     slug: 'zizkova-mohyla',
-    localizedNames: { cz: 'Žižkova mohyla', zh: '杰式卡纪念冢' },
+    localizedNames: { cz: 'Žižkova mohyla', zh: '杰式卡纪念冢', de: "Žižka-Grabhügel" },
     labels: ['monument', 'medieval', 'outside'],
     coordinates: { lat: 49.24206841927199, lng: 14.064016526550002 },
     rarity: 'superior',
@@ -22330,7 +22336,7 @@ Myšlenka na památník vznikla u příležitosti 500. výročí bitvy v roce 19
   {
     name: 'Vítkov Vineyard Slope',
     slug: 'vinicni-svah-vitkov',
-    localizedNames: { cz: 'Viniční svah Vítkov', zh: '维特科夫葡萄园坡' },
+    localizedNames: { cz: 'Viniční svah Vítkov', zh: '维特科夫葡萄园坡', de: "Weinberghang am Vítkov" },
     labels: ['vineyard', 'nature', 'medieval'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -22374,7 +22380,7 @@ Réva tu rostla ještě 13. července 1420, v den, kdy se tudy pražské posily 
     // princezna filming) confirmed via WebSearch.
     name: 'Panská Skála',
     slug: 'panska-skala',
-    localizedNames: { cz: 'Panská skála', zh: '潘斯卡岩' },
+    localizedNames: { cz: 'Panská skála', zh: '潘斯卡岩', de: "Herrnhausfelsen" },
     labels: ['nature', 'geology', 'outside'],
     coordinates: { lat: 50.76946058332551, lng: 14.484789737353044 },
     rarity: 'mythic',
@@ -22417,7 +22423,7 @@ Vědecká hodnota lokality byla rozpoznána brzy: v roce 1895 se stala jednou z 
     // confirmed via WebSearch.
     name: 'Bezovka Shelter',
     slug: 'bunkr-bezovka',
-    localizedNames: { cz: 'Protiatomový bunkr Bezovka', zh: '贝佐夫卡防空掩体' },
+    localizedNames: { cz: 'Protiatomový bunkr Bezovka', zh: '贝佐夫卡防空掩体', de: "Bunker Bezovka" },
     labels: ['underground', 'communism', 'hidden-gem'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -22460,7 +22466,7 @@ Komplex vznikl v letech 1950 až 1955 jako součást československého systému
     // confirmed via WebSearch.
     name: 'Vinoř Chateau',
     slug: 'zamek-vinor',
-    localizedNames: { cz: 'Zámek Vinoř', zh: '维诺日城堡' },
+    localizedNames: { cz: 'Zámek Vinoř', zh: '维诺日城堡', de: "Schloss Vinoř" },
     labels: ['chateau', 'baroque'],
     district: 'Praha 19',
     quarter: 'Vinoř',
@@ -22506,7 +22512,7 @@ Když v roce 1918 vzniklo Československo, dlouhá éra Černínů skončila a z
     // inside an otherwise lighter-toned card.
     name: 'Monument to the Čapek Brothers',
     slug: 'pomnik-bratri-capku',
-    localizedNames: { cz: 'Pomník bratří Čapků', zh: '恰佩克兄弟纪念碑' },
+    localizedNames: { cz: 'Pomník bratří Čapků', zh: '恰佩克兄弟纪念碑', de: "Denkmal der Brüder Čapek" },
     labels: ['monument', 'sculpture'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -22556,7 +22562,7 @@ Samotnému pomníku trvalo desítky let, než vznikl. Společnost bratří Čapk
     // 20th-century tone pullback — not played for a joke.
     name: 'Děčín',
     slug: 'decin',
-    localizedNames: { cz: 'Děčín', zh: '杰钦' },
+    localizedNames: { cz: 'Děčín', zh: '杰钦', de: "Tetschen" },
     labels: ['city', 'outside'],
     coordinates: { lat: 50.77356263379112, lng: 14.200758316606665 },
     rarity: 'mythic',
@@ -22622,7 +22628,7 @@ Dnes slouží Děčín hlavně jako brána do Českého Švýcarska, pískovcov�
     // real, still-visible detail per visit.prachatice.eu.
     name: 'Prachatice',
     slug: 'prachatice',
-    localizedNames: { cz: 'Prachatice', zh: '普拉哈蒂采' },
+    localizedNames: { cz: 'Prachatice', zh: '普拉哈蒂采', de: "Prachatitz" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.01278421529971, lng: 13.99776105566003 },
     rarity: 'epic',
@@ -22662,7 +22668,7 @@ Ten blahobyt město neochránil před husitskými válkami. V dubnu 1420 dobyla 
     // once both men (and the actual working relationship) moved to Prague.
     name: 'Tycho Brahe and Johannes Kepler Monument',
     slug: 'tycho-brahe-kepler-monument',
-    localizedNames: { cz: 'Sousoší Tychona Brahe a Johanna Keplera', zh: '第谷·布拉赫与约翰内斯·开普勒纪念雕像' },
+    localizedNames: { cz: 'Sousoší Tychona Brahe a Johanna Keplera', zh: '第谷·布拉赫与约翰内斯·开普勒纪念雕像', de: "Denkmal für Tycho Brahe und Johannes Kepler" },
     labels: ['monument', 'sculpture', 'early-modern'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -22703,7 +22709,7 @@ Sousoší, které tu dnes stojí, je mnohem mladší než astronomové, jež zob
     // card, per the Location/Timeline separation rule.
     name: 'Palace of the Lords of Hradec',
     slug: 'palac-panu-z-hradce',
-    localizedNames: { cz: 'Palác pánů z Hradce', zh: '赫拉德茨领主宫' },
+    localizedNames: { cz: 'Palác pánů z Hradce', zh: '赫拉德茨领主宫', de: "Palais der Herren von Neuhaus" },
     labels: ['palace', 'embassy', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -22748,7 +22754,7 @@ Jeho nejslavnějším obyvatelem 20. století přitom nebyl žádný diplomat: m
     // WebSearch.
     name: 'Dlabačov Tram Turnaround',
     slug: 'tocna-dlabacov',
-    localizedNames: { cz: 'Točna Dlabačov', zh: '德拉巴乔夫电车总站' },
+    localizedNames: { cz: 'Točna Dlabačov', zh: '德拉巴乔夫电车总站', de: "Straßenbahnschleife Dlabačov" },
     labels: ['transport', 'communism', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -22796,7 +22802,7 @@ Po zákazu Sokola převzaly stejnou choreografii (i stejný stadion a stejnou tr
     // real context rather than overclaiming about the playground itself.
     name: 'Růžák Playground',
     slug: 'hriste-ruzak',
-    localizedNames: { cz: 'Hřiště Růžák', zh: '鲁扎克游乐场' },
+    localizedNames: { cz: 'Hřiště Růžák', zh: '鲁扎克游乐场', de: "Spielplatz Růžák" },
     labels: ['park', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -22846,7 +22852,7 @@ Ta módní idyla ale netrvala bez přerušení. Za nacistické okupace žil kous
     // humorous opening, given this is WWII fallen-defenders content.
     name: 'Memorial to the Fallen of Barikádníků Bridge',
     slug: 'pomnik-padlych-barikadniku',
-    localizedNames: { cz: 'Pomník padlým v květnu 1945 u mostu Barikádníků', zh: '街垒战士桥阵亡者纪念碑' },
+    localizedNames: { cz: 'Pomník padlým v květnu 1945 u mostu Barikádníků', zh: '街垒战士桥阵亡者纪念碑', de: "Denkmal für die Gefallenen an der Barikádníků-Brücke" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 7',
     quarter: 'Libeň',
@@ -22894,7 +22900,7 @@ Tento konkrétní pomník byl odhalen až o desetiletí později, 5. května 200
     // — no jokes, no landmark label, no humorous opening.
     name: 'Monument to the Prague Barricade Fighters',
     slug: 'socha-barikadniku',
-    localizedNames: { cz: 'Pomník pražských barikádníků', zh: '布拉格街垒战士纪念碑' },
+    localizedNames: { cz: 'Pomník pražských barikádníků', zh: '布拉格街垒战士纪念碑', de: "Denkmal der Prager Barrikadenkämpfer" },
     labels: ['monument', 'sculpture', 'world-wars'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -22967,7 +22973,7 @@ Most byl v roce 1946 na počest bojovníků přejmenován na most Barikádníků
   {
     name: 'Roztoky Grove – Silent Valley',
     slug: 'roztocky-haj-tiche-udoli',
-    localizedNames: { cz: 'Roztocký háj – Tiché údolí', zh: '罗兹托基树林-静谷' },
+    localizedNames: { cz: 'Roztocký háj – Tiché údolí', zh: '罗兹托基树林-静谷', de: "Hain von Roztoky – Stilles Tal" },
     labels: ['nature', 'hidden-gem', 'outside'],
     coordinates: { lat: 50.15258719825788, lng: 14.394862846430643 },
     rarity: 'epic',
@@ -23000,7 +23006,7 @@ Vykopávky na svazích odkryly přes sedmdesát hrobů z doby bronzové a poklad
   {
     name: 'Troja Bridge',
     slug: 'trojsky-most',
-    localizedNames: { cz: 'Trojský most', zh: '特罗亚桥' },
+    localizedNames: { cz: 'Trojský most', zh: '特罗亚桥', de: "Trojabrücke" },
     labels: ['bridge', 'contemporary'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -23040,7 +23046,7 @@ Elegance měla svou cenu: původně rozpočtovaný na půl miliardy korun nakone
     // card's own job is the bridge's naming/engineering history.
     name: 'Barikádníků Bridge',
     slug: 'most-barikadniku',
-    localizedNames: { cz: 'Most Barikádníků', zh: '街垒战士桥' },
+    localizedNames: { cz: 'Most Barikádníků', zh: '街垒战士桥', de: "Barikádníků-Brücke" },
     labels: ['bridge'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -23069,7 +23075,7 @@ Původní ocelový obloukový most na tomto místě vznikl v letech 1927–1928 
   {
     name: 'Xaverov Grove',
     slug: 'xaverovsky-haj',
-    localizedNames: { cz: 'Xaverovský háj', zh: '克萨韦罗夫树林' },
+    localizedNames: { cz: 'Xaverovský háj', zh: '克萨韦罗夫树林', de: "Xaverov-Hain" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -23104,7 +23110,7 @@ To, co všechny tyhle změny majitelů přežilo, je pro městský les opravdu n
   {
     name: 'Čimice Grove',
     slug: 'cimicky-haj',
-    localizedNames: { cz: 'Čimický háj', zh: '齐米采树林' },
+    localizedNames: { cz: 'Čimický háj', zh: '齐米采树林', de: "Čimice-Hain" },
     labels: ['nature', 'park'],
     district: 'Praha 8',
     quarter: 'Bohnice',
@@ -23172,7 +23178,7 @@ Dnes je to místo prostě příjemné, ne ponuré: dřevěná hájovna, pár pam
     // narratively significant but no-longer-standing ruin.
     name: 'Příběnice Castle Ruins',
     slug: 'zricenina-hradu-pribenice',
-    localizedNames: { cz: 'Zřícenina hradu Příběnice', zh: '普日贝尼采城堡遗迹' },
+    localizedNames: { cz: 'Zřícenina hradu Příběnice', zh: '普日贝尼采城堡遗迹', de: "Burgruine Příběnice" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.39290606196908, lng: 14.562409342501924 },
     rarity: 'epic',
@@ -23229,7 +23235,7 @@ Ta jistota vydržela do listopadu 1420, kdy se husitský kněz vězněný uvnit�
     // installation with a view, not a historic tower.
     name: 'Pinecone Lookout Tower',
     slug: 'rozhledna-siska',
-    localizedNames: { cz: 'Rozhledna Šiška', zh: '松果瞭望塔' },
+    localizedNames: { cz: 'Rozhledna Šiška', zh: '松果瞭望塔', de: "Aussichtsturm Zapfen" },
     labels: ['viewpoint', 'tower', 'nature', 'contemporary'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -23289,7 +23295,7 @@ Ta výpůjčka měla být od začátku jen zkouškou. V roce 2021 dala městská
     // scale, not a "legend"-tier monumental building.
     name: 'Church of the Brethren Prayer Hall',
     slug: 'modlitebna-cirkve-bratrske-cernosice',
-    localizedNames: { cz: 'Modlitebna Církve bratrské v Černošicích', zh: '切尔诺希采弟兄会祈祷堂' },
+    localizedNames: { cz: 'Modlitebna Církve bratrské v Černošicích', zh: '切尔诺希采弟兄会祈祷堂', de: "Bethaus der Brüderkirche" },
     labels: ['church', 'contemporary', 'outside'],
     coordinates: { lat: 49.950432718371914, lng: 14.316111082961605 },
     rarity: 'superior',
@@ -23353,7 +23359,7 @@ Samotný sbor patří k Církvi bratrské, malé evangelikální protestantské 
     // physically modest (a converted house), so short of 'legend'.
     name: 'Jan Palach Memorial, Všetaty',
     slug: 'pamatnik-jana-palacha-vsetaty',
-    localizedNames: { cz: 'Památník Jana Palacha (Všetaty)', zh: '扬·帕拉赫纪念馆（全塞塔蒂）' },
+    localizedNames: { cz: 'Památník Jana Palacha (Všetaty)', zh: '扬·帕拉赫纪念馆（全塞塔蒂）', de: "Jan-Palach-Gedenkstätte Všetaty" },
     labels: ['museum', 'monument', 'communism', 'outside'],
     coordinates: { lat: 50.28483066525128, lng: 14.591694201514633 },
     rarity: 'epic',
@@ -23397,7 +23403,7 @@ Po jeho smrti dům postupně chátral a zůstal v tomto stavu desítky let, doku
     // `['tower', 'historical']`, matching the existing `label.tower` key.
     name: 'Hněvín Castle',
     slug: 'hrad-hnevin',
-    localizedNames: { cz: 'Hrad Hněvín', zh: '赫涅温城堡' },
+    localizedNames: { cz: 'Hrad Hněvín', zh: '赫涅温城堡', de: "Burg Hněvín" },
     labels: ['castle and fortress', 'tower', 'historicism', 'outside'],
     coordinates: { lat: 50.52013523934548, lng: 13.633284790336921 },
     rarity: 'rare',
@@ -23450,7 +23456,7 @@ To, co dnes na kopci stojí, není středověké vůbec. Místní spolek přáte
     // cross-reference.
     name: 'Žatec',
     slug: 'zatec',
-    localizedNames: { cz: 'Žatec', zh: '扎泰茨' },
+    localizedNames: { cz: 'Žatec', zh: '扎泰茨', de: "Saaz" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 50.328985391919176, lng: 13.544729494858093 },
     rarity: 'mythic',
@@ -23497,7 +23503,7 @@ V září 1421 obklíčilo žatecké hradby katolické křižácké vojsko čít
     // separation rule — no "as already covered" cross-reference.
     name: 'Rábí Castle',
     slug: 'hrad-rabi',
-    localizedNames: { cz: 'Hrad Rábí', zh: '拉比城堡' },
+    localizedNames: { cz: 'Hrad Rábí', zh: '拉比城堡', de: "Burg Rabí" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.279782372202625, lng: 13.618921611115816 },
     rarity: 'mythic',
@@ -23546,7 +23552,7 @@ Právě tahle velikost stála za tím, proč se o hrad v červenci 1421 rvalo, k
     // Location-vs-Timeline separation rule.
     name: 'Rožmberk Castle',
     slug: 'hrad-rozmberk',
-    localizedNames: { cz: 'Hrad Rožmberk', zh: '罗森贝格城堡' },
+    localizedNames: { cz: 'Hrad Rožmberk', zh: '罗森贝格城堡', de: "Burg Rosenberg" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 48.65632030867973, lng: 14.365334835293574 },
     rarity: 'mythic',
@@ -23589,7 +23595,7 @@ Ničivý požár v roce 1522 zpustošil Horní hrad a z něj zůstala stát jen 
     // extinction in western Bohemia) confirmed via WebSearch.
     name: 'Krasíkov Castle',
     slug: 'krasikov-castle',
-    localizedNames: { cz: 'Hrad Švamberk (Krasíkov)', zh: '克拉西科夫城堡（什万贝格）' },
+    localizedNames: { cz: 'Hrad Švamberk (Krasíkov)', zh: '克拉西科夫城堡（什万贝格）', de: "Burg Schwanberg (Krasíkov)" },
     labels: ['ruin', 'castle and fortress', 'church', 'medieval', 'outside'],
     coordinates: { lat: 49.877796663848564, lng: 12.931114991477777 },
     rarity: 'rare',
@@ -23631,7 +23637,7 @@ V roce 1421 dobyly hrad síly Jana Žižky, který zde zajal jeho pána, Bohusla
     // WebSearch.
     name: 'Vladař',
     slug: 'hora-vladar',
-    localizedNames: { cz: 'Vladař', zh: '弗拉达尔山' },
+    localizedNames: { cz: 'Vladař', zh: '弗拉达尔山', de: "Vladař" },
     labels: ['prehistory', 'outside'],
     coordinates: { lat: 50.078589112544215, lng: 13.21305781309524 },
     rarity: 'epic',
@@ -23673,7 +23679,7 @@ Druhé setkání kopce s dějinami přišlo v listopadu 1421, kdy se na jeho vrc
     // official site (hrad-krakovec.cz).
     name: 'Krakovec Castle',
     slug: 'hrad-krakovec',
-    localizedNames: { cz: 'Hrad Krakovec', zh: '克拉科韦茨城堡' },
+    localizedNames: { cz: 'Hrad Krakovec', zh: '克拉科韦茨城堡', de: "Burg Krakovec" },
     labels: ['ruin', 'castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.017469710669104, lng: 13.638945673685939 },
     rarity: 'superior',
@@ -23716,7 +23722,7 @@ Skutečnou slávu si hrad vysloužil až za dalšího majitele, Jindřicha Lefla
     // Baba/Panna legend) confirmed via WebSearch.
     name: 'Trosky Castle',
     slug: 'hrad-trosky',
-    localizedNames: { cz: 'Státní hrad Trosky', zh: '特罗斯基城堡' },
+    localizedNames: { cz: 'Státní hrad Trosky', zh: '特罗斯基城堡', de: "Burg Trosky" },
     labels: ['ruin', 'castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 50.51659143376264, lng: 15.230771643283372 },
     rarity: 'epic',
@@ -23767,7 +23773,7 @@ Herní příběh podrobuje tu tvrdohlavost úplně jinému zážitku: ve vypráv
     // confirmed via WebSearch.
     name: 'Šaunštejn Castle',
     slug: 'saunstejn-castle',
-    localizedNames: { cz: 'Šaunštejn', zh: '绍恩施泰因城堡' },
+    localizedNames: { cz: 'Šaunštejn', zh: '绍恩施泰因城堡', de: "Burg Schauenstein" },
     labels: ['ruin', 'castle and fortress', 'nature', 'medieval', 'outside'],
     coordinates: { lat: 50.868554061299875, lng: 14.35183461822553 },
     rarity: 'epic',
@@ -23813,7 +23819,7 @@ To, co se dochovalo, nikdy pořádnou stavbou ani nebylo. Šaunštejn patří k 
     // cameo, the 2022 wildfire) all confirmed via WebSearch.
     name: 'Pravčice Gate & Falcon\'s Nest',
     slug: 'pravcicka-brana',
-    localizedNames: { cz: 'Pravčická brána - Sokolí hnízdo', zh: '普拉夫齐采石拱门与猎鹰之巢' },
+    localizedNames: { cz: 'Pravčická brána - Sokolí hnízdo', zh: '普拉夫齐采石拱门与猎鹰之巢', de: "Prebischtor und Falkennest" },
     labels: ['nature', 'geology', 'outside'],
     coordinates: { lat: 50.88375591079774, lng: 14.280540020571589 },
     rarity: 'mythic',
@@ -23866,7 +23872,7 @@ Chata hned vedle, Sokolí hnízdo, má skoro stejně dobrý příběh. V roce 18
     // changes" pattern already used for stefanikuv-most/evropska-trida.
     name: 'Turnov',
     slug: 'turnov',
-    localizedNames: { cz: 'Turnov', zh: '图尔诺夫' },
+    localizedNames: { cz: 'Turnov', zh: '图尔诺夫', de: "Turnau" },
     labels: ['city', 'outside'],
     coordinates: { lat: 50.58735590313354, lng: 15.157504771968416 },
     rarity: 'epic',
@@ -23922,7 +23928,7 @@ Skutečná sláva Turnova ale leží pod zemí. Císařovna Marie Terezie v roce
     // ownership by the town of Turnov.
     name: 'Valdštejn Castle',
     slug: 'hrad-valdstejn',
-    localizedNames: { cz: 'Hrad Valdštejn', zh: '瓦尔德什特因城堡' },
+    localizedNames: { cz: 'Hrad Valdštejn', zh: '瓦尔德什特因城堡', de: "Burg Waldstein" },
     labels: ['castle and fortress', 'ruin', 'gothic', 'outside'],
     coordinates: { lat: 50.56246730855667, lng: 15.166901150603227 }, // on the bridge before the gate, free without a ticket
     rarity: 'epic',
@@ -23976,7 +23982,7 @@ Co následovalo, bylo ještě horší. V letech 1438–39 hrad ovládli loupeži
     // sarecka-kremencova-jeskyne for the same reason.
     name: 'Bozkov Dolomite Caves',
     slug: 'bozkovske-dolomitove-jeskyne',
-    localizedNames: { cz: 'Bozkovské dolomitové jeskyně', zh: '博兹科夫白云岩洞' },
+    localizedNames: { cz: 'Bozkovské dolomitové jeskyně', zh: '博兹科夫白云岩洞', de: "Dolomithöhlen Bozkov" },
     labels: ['geology', 'underground', 'nature', 'outside'],
     coordinates: { lat: 50.64763076362222, lng: 15.338678373753261 },
     rarity: 'epic',
@@ -24038,7 +24044,7 @@ Na Bozkovu je skutečně neobvyklá samotná hornina: dolomit obvykle odolává 
     // subject matter, not something this card assumes the reader has met.
     name: 'Jičín',
     slug: 'jicin',
-    localizedNames: { cz: 'Jičín', zh: '伊欽' },
+    localizedNames: { cz: 'Jičín', zh: '伊欽', de: "Jitschin" },
     labels: ['city', 'early-modern', 'outside'],
     coordinates: { lat: 50.4368993707886, lng: 15.351659493400065 },
     rarity: 'mythic',
@@ -24107,7 +24113,7 @@ O tři století později si Jičín našel druhý, mírnější důvod ke sláv�
     // "Adding new locations" in CLAUDE.md re: name collisions).
     name: 'Suchdol Castle',
     slug: 'zamek-suchdol',
-    localizedNames: { cz: 'Zámek Suchdol', zh: '苏赫多尔城堡' },
+    localizedNames: { cz: 'Zámek Suchdol', zh: '苏赫多尔城堡', de: "Schloss Suchdol" },
     labels: ['chateau', 'renaissance', 'outside'],
     coordinates: { lat: 49.95310957237933, lng: 15.166678881264462 },
     rarity: 'epic',
@@ -24157,7 +24163,7 @@ Poprvé je Suchdol zmiňován v roce 1402 v držení kutnohorského měšťana P
     // site, below suchdol's tier.
     name: 'Pirkštejn Castle',
     slug: 'pirkstejn',
-    localizedNames: { cz: 'Hrad Pirkštejn', zh: '皮尔克斯坦城堡' },
+    localizedNames: { cz: 'Hrad Pirkštejn', zh: '皮尔克斯坦城堡', de: "Burg Pirkštejn" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 49.84128009924028, lng: 14.954946604764173 },
     rarity: 'superior',
@@ -24207,7 +24213,7 @@ Pirkštejn založil v první polovině 14. století mocný šlechtic Jindřich z
     // game's central hub town, not just one side location.
     name: 'Rataje nad Sázavou',
     slug: 'rataje-nad-sazavou',
-    localizedNames: { cz: 'Rataje nad Sázavou', zh: '萨扎瓦河畔拉塔耶' },
+    localizedNames: { cz: 'Rataje nad Sázavou', zh: '萨扎瓦河畔拉塔耶', de: "Rattay" },
     labels: ['village-and-town', 'renaissance', 'outside'],
     coordinates: { lat: 49.84205431431985, lng: 14.957686234845529 },
     rarity: 'epic',
@@ -24268,7 +24274,7 @@ Rataje jsou poprvé písemně zmíněny v roce 1156, byť jako pohraniční hrad
     // par with suchdol/rataje-nad-sazavou's tier rather than below it.
     name: 'Stříbrná Skalice',
     slug: 'stribrna-skalice',
-    localizedNames: { cz: 'Stříbrná Skalice', zh: '银矿斯卡利采' },
+    localizedNames: { cz: 'Stříbrná Skalice', zh: '银矿斯卡利采', de: "Stříbrná Skalice" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 49.89735127681432, lng: 14.846196716315417 },
     rarity: 'epic',
@@ -24329,7 +24335,7 @@ Jindřich přežije; Skalice na dlouhou dobu ne. Sám Radzig je nucen uprchnout 
     // government office rather than a monumental landmark.
     name: 'Central Bohemian Regional Authority',
     slug: 'krajsky-urad-stredoceskeho-kraje',
-    localizedNames: { cz: 'Krajský úřad Středočeského kraje', zh: '中波希米亚州政府大楼' },
+    localizedNames: { cz: 'Krajský úřad Středočeského kraje', zh: '中波希米亚州政府大楼', de: "Kreisamt Mittelböhmen" },
     labels: ['municipal', 'historicism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -24371,7 +24377,7 @@ Sama budova je mnohem starší než tahle byrokratická ironie. Postavena byla v
   {
     name: 'Sobín',
     slug: 'sobin',
-    localizedNames: { cz: 'Sobín', zh: '索宾' },
+    localizedNames: { cz: 'Sobín', zh: '索宾', de: "Sobín" },
     labels: ['village-and-town'],
     district: 'Praha 17',
     quarter: 'Sobín',
@@ -24407,7 +24413,7 @@ Titul "nejvyšší bod Prahy" patří vrchu Teleček, kousku země jižně od ve
   {
     name: 'Třebonice',
     slug: 'trebonice',
-    localizedNames: { cz: 'Třebonice', zh: '特热博尼采' },
+    localizedNames: { cz: 'Třebonice', zh: '特热博尼采', de: "Třebonice" },
     labels: ['village-and-town'],
     district: 'Praha 13',
     quarter: 'Třebonice',
@@ -24437,7 +24443,7 @@ Třebonice jsou opravdu stará osada: nejstarší archeologické nálezy odtud p
   {
     name: 'Monument to the Russian Liberation Army',
     slug: 'pomnik-ruske-osvobozenecke-armady-reporyje',
-    localizedNames: { cz: 'Pomník Ruské osvobozenecké armádě', zh: '俄罗斯解放军纪念碑' },
+    localizedNames: { cz: 'Pomník Ruské osvobozenecké armádě', zh: '俄罗斯解放军纪念碑', de: "Denkmal der Russischen Befreiungsarmee" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24467,7 +24473,7 @@ Pomník, odhalený 30. dubna 2020, připomíná epizodu Pražského povstání, 
   {
     name: 'Church of Saints Peter and Paul',
     slug: 'kostel-svateho-petra-a-pavla-reporyje',
-    localizedNames: { cz: 'Kostel svatého Petra a Pavla', zh: '圣彼得与圣保罗教堂' },
+    localizedNames: { cz: 'Kostel svatého Petra a Pavla', zh: '圣彼得与圣保罗教堂', de: "St.-Peter-und-Paul-Kirche" },
     labels: ['church', 'romanesque'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24503,7 +24509,7 @@ Ten původní centrální koncept se ale nedochoval celý. V roce 1772 zaplatil 
   {
     name: 'Řeporyje Railway Viaduct',
     slug: 'zeleznicni-viadukt-reporyje',
-    localizedNames: { cz: 'Železniční viadukt v Řeporyjích', zh: '热波里耶铁路高架桥' },
+    localizedNames: { cz: 'Železniční viadukt v Řeporyjích', zh: '热波里耶铁路高架桥', de: "Eisenbahnviadukt Řeporyje" },
     labels: ['transport'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24541,7 +24547,7 @@ Viadukt nese trať Praha – Rudná u Prahy – Beroun, otevřenou v roce 1873 j
   {
     name: 'Lány Chateau',
     slug: 'zamek-lany',
-    localizedNames: { cz: 'Zámek Lány', zh: '拉尼城堡' },
+    localizedNames: { cz: 'Zámek Lány', zh: '拉尼城堡', de: "Schloss Lana" },
     labels: ['chateau', 'outside'],
     coordinates: { lat: 50.12374319304659, lng: 13.956268649114007 },
     rarity: 'mythic',
@@ -24577,7 +24583,7 @@ Nic z toho ale nebylo zdaleka tak důležité jako to, co se stalo v roce 1921, 
   {
     name: 'Monument to the Heroes of the Jinonice Excise House',
     slug: 'pomnik-hrdinum-jinonickeho-akcizu',
-    localizedNames: { cz: 'Pomník hrdinům z jinonického akcízu', zh: '伊诺尼采关税站英雄纪念碑' },
+    localizedNames: { cz: 'Pomník hrdinům z jinonického akcízu', zh: '伊诺尼采关税站英雄纪念碑', de: "Denkmal für die Helden des Akzisehauses Jinonice" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -24613,7 +24619,7 @@ Gestapo pod velením SS důstojníka Dittmara Bingela vysílačku vypátralo a v
   {
     name: 'Prague Pasture',
     slug: 'prazska-pastvina',
-    localizedNames: { cz: 'Pražská pastvina', zh: '布拉格牧场' },
+    localizedNames: { cz: 'Pražská pastvina', zh: '布拉格牧场', de: "Prager Weide" },
     labels: ['nature'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -24649,7 +24655,7 @@ A přesně k tomu slouží zvířata. Od začátku 21. století provozuje komuni
   {
     name: 'Zadní Kopanina',
     slug: 'zadni-kopanina',
-    localizedNames: { cz: 'Zadní Kopanina', zh: '扎德尼·科帕尼纳' },
+    localizedNames: { cz: 'Zadní Kopanina', zh: '扎德尼·科帕尼纳', de: "Zadní Kopanina" },
     labels: ['village-and-town'],
     district: 'Praha 13',
     quarter: 'Zadní Kopanina',
@@ -24693,7 +24699,7 @@ Počet obyvatel Zadní Kopaniny se za posledních 150 let dramaticky měnil: 197
   {
     name: 'Řeporyje Substation',
     slug: 'rozvodna-reporyje',
-    localizedNames: { cz: 'Rozvodna Řeporyje', zh: '热波里耶变电站' },
+    localizedNames: { cz: 'Rozvodna Řeporyje', zh: '热波里耶变电站', de: "Umspannwerk Řeporyje" },
     labels: ['factory'],
     district: 'Praha 5',
     quarter: 'Slivenec',
@@ -24723,7 +24729,7 @@ Postavena byla v roce 1975 jako první rozvodna 400 kV v Praze a dodnes zůstáv
   {
     name: 'Biskup, Kvis & Kotrba Lime Works',
     slug: 'vapenka-biskup-kvis-kotrba',
-    localizedNames: { cz: 'Vápenka Biskup, Kvis a Kotrba', zh: '比斯库普-克维斯-科特尔巴石灰厂' },
+    localizedNames: { cz: 'Vápenka Biskup, Kvis a Kotrba', zh: '比斯库普-克维斯-科特尔巴石灰厂', de: "Kalkwerk Biskup, Kvis & Kotrba" },
     labels: ['ruin', 'factory'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24761,7 +24767,7 @@ Nic netrvá věčně. Kruhová pec byla po roce 1953 zbourána, areál začal v 
   {
     name: 'Požáry Nature Monument',
     slug: 'pozary',
-    localizedNames: { cz: 'Přírodní památka Požáry', zh: '波扎里自然纪念地' },
+    localizedNames: { cz: 'Přírodní památka Požáry', zh: '波扎里自然纪念地', de: "Naturdenkmal Požáry" },
     labels: ['geology', 'nature'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24797,7 +24803,7 @@ To, co po sobě horníci zanechali, se ukázalo jako mnohem důležitější ne�
   {
     name: 'Dalejský Profil',
     slug: 'dalejsky-profil',
-    localizedNames: { cz: 'Dalejský profil', zh: '达莱伊斯基地质剖面' },
+    localizedNames: { cz: 'Dalejský profil', zh: '达莱伊斯基地质剖面', de: "Dalejský profil" },
     labels: ['nature', 'geology'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24835,7 +24841,7 @@ Na těchto odkryvech pracovaly generace geologů, mezi nimi Joachim Barrande, Fe
   {
     name: 'Truneček Mill',
     slug: 'trunecku-mlyn',
-    localizedNames: { cz: 'Trunečkův mlýn', zh: '特鲁内切克磨坊' },
+    localizedNames: { cz: 'Trunečkův mlýn', zh: '特鲁内切克磨坊', de: "Truneček-Mühle" },
     labels: ['mill', 'ruin', 'communism'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -24871,7 +24877,7 @@ Byl jedním ze sedmi mlýnů, které kdysi pracovaly na krátkém Dalejském pot
   {
     name: 'Klukovice',
     slug: 'klukovice',
-    localizedNames: { cz: 'Klukovice', zh: '克鲁科维采' },
+    localizedNames: { cz: 'Klukovice', zh: '克鲁科维采', de: "Klukovice" },
     labels: ['village-and-town'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -24918,7 +24924,7 @@ V 19. století se ves administrativně spojila s Hlubočepy a Zlíchovem a měla
   {
     name: 'Zadní Kopanina Clay Pit',
     slug: 'lom-na-hlinu',
-    localizedNames: { cz: 'Lom na hlínu', zh: '扎德尼·科帕尼纳黏土采石坑' },
+    localizedNames: { cz: 'Lom na hlínu', zh: '扎德尼·科帕尼纳黏土采石坑', de: "Lehmgrube Zadní Kopanina" },
     labels: ['geology', 'waterbody'],
     district: 'Praha 13',
     quarter: 'Zadní Kopanina',
@@ -24953,7 +24959,7 @@ Lom je také vážným nalezištěm fosilních rostlin. Vydal složená květens
   {
     name: 'Lipence',
     slug: 'lipence',
-    localizedNames: { cz: 'Lipence', zh: '利彭采' },
+    localizedNames: { cz: 'Lipence', zh: '利彭采', de: "Lipence" },
     labels: ['village-and-town', 'nature'],
     district: 'Praha 16',
     quarter: 'Lipence',
@@ -24990,7 +24996,7 @@ Nejznámější zajímavostí v okolí je Kazín, skalní ostroh vysoký asi 233
   {
     name: 'Bluk Mill',
     slug: 'bluksky-mlyn',
-    localizedNames: { cz: 'Blukský mlýn', zh: '布卢克水磨坊' },
+    localizedNames: { cz: 'Blukský mlýn', zh: '布卢克水磨坊', de: "Bluk-Mühle" },
     labels: ['mill', 'factory', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Lipence',
@@ -25027,7 +25033,7 @@ Skutečný skok přišel v roce 1917, kdy mlýn koupil Jan Brož a začal z něj
   {
     name: 'Radotín Bridge',
     slug: 'radotinsky-most',
-    localizedNames: { cz: 'Radotínský most', zh: '拉多丁大桥' },
+    localizedNames: { cz: 'Radotínský most', zh: '拉多丁大桥', de: "Radotíner Brücke" },
     labels: ['bridge', 'contemporary'],
     district: 'Praha 16',
     quarter: 'Lahovice',
@@ -25064,7 +25070,7 @@ Pod vltavským mostem visí podvěšená lávka pro pěší a cyklisty spojujíc
   {
     name: 'Radotín Footbridge',
     slug: 'radotinska-lavka',
-    localizedNames: { cz: 'Radotínská lávka', zh: '拉多丁人行桥' },
+    localizedNames: { cz: 'Radotínská lávka', zh: '拉多丁人行桥', de: "Fußgängerbrücke Radotín" },
     labels: ['bridge', 'contemporary'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -25101,7 +25107,7 @@ Stěžeň nestárl důstojně. Povodně v letech 2002 a 2013 konstrukci opotřeb
   {
     name: 'Church of Saints Peter and Paul (Radotín)',
     slug: 'kostel-svateho-petra-a-pavla-radotin',
-    localizedNames: { cz: 'Kostel svatého Petra a Pavla (Radotín)', zh: '圣彼得与圣保罗教堂（拉多丁）' },
+    localizedNames: { cz: 'Kostel svatého Petra a Pavla (Radotín)', zh: '圣彼得与圣保罗教堂（拉多丁）', de: "St.-Peter-und-Paul-Kirche (Radotín)" },
     labels: ['church', 'baroque'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -25138,7 +25144,7 @@ Zvony to měly těžší. Tři byly odlity v letech 1707, 1765 a 1846, ten z rok
   {
     name: 'Former Janka Factory',
     slug: 'byvala-tovarna-janka',
-    localizedNames: { cz: 'Bývalá továrna Janka', zh: '前扬卡工厂' },
+    localizedNames: { cz: 'Bývalá továrna Janka', zh: '前扬卡工厂', de: "Ehemalige Janka-Fabrik" },
     labels: ['factory'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -25175,7 +25181,7 @@ Sám Janka zemřel roku 1912 a továrna přešla na dědice. V roce 1923 se rodi
   {
     name: 'Holyně',
     slug: 'holyne',
-    localizedNames: { cz: 'Holyně', zh: '霍利涅' },
+    localizedNames: { cz: 'Holyně', zh: '霍利涅', de: "Holyně" },
     labels: ['village-and-town'],
     district: 'Praha 5',
     quarter: 'Holyně',
@@ -25212,7 +25218,7 @@ Malou dominantou vsi je novorománská kaple svatého Jana Křtitele na návsi p
   {
     name: 'Prague Ring Road',
     slug: 'prazsky-okruh',
-    localizedNames: { cz: 'Pražský okruh', zh: '布拉格环城公路' },
+    localizedNames: { cz: 'Pražský okruh', zh: '布拉格环城公路', de: "Prager Ring" },
     labels: ['transport', 'hidden-gem'],
     district: 'Praha 13',
     quarter: 'Řeporyje',
@@ -25249,7 +25255,7 @@ Velký skok přišel 20. září 2010, kdy jihozápadní segment spojil západn�
   {
     name: 'Church of Saints John and Paul (Krteň)',
     slug: 'kostel-svateho-jana-a-pavla-krten',
-    localizedNames: { cz: 'Kostel svatého Jana a Pavla (Krteň)', zh: '圣约翰与圣保罗教堂（克尔泰尼）' },
+    localizedNames: { cz: 'Kostel svatého Jana a Pavla (Krteň)', zh: '圣约翰与圣保罗教堂（克尔泰尼）', de: "St.-Johann-und-Paul-Kirche (Krteň)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 13',
     quarter: 'Třebonice',
@@ -25286,7 +25292,7 @@ Druhá místní pověst se týká královny Elišky Pomořanské. Když Karel IV
   {
     name: 'Stone Table Dolmen Bel',
     slug: 'kamenny-stul-dolmen-bel',
-    localizedNames: { cz: 'Kamenný stůl Dolmen BEL', zh: '石桌石棚"Bel"' },
+    localizedNames: { cz: 'Kamenný stůl Dolmen BEL', zh: '石桌石棚"Bel"', de: "Steintisch Dolmen Bel" },
     labels: ['monument', 'hidden-gem'],
     district: 'Praha 13',
     quarter: 'Třebonice',
@@ -25323,7 +25329,7 @@ Místo si ho svým způsobem samo řeklo. Pověst klade kolem kostela a hřbitov
   {
     name: 'IKEA Zličín',
     slug: 'ikea-zlicin',
-    localizedNames: { cz: 'IKEA Zličín', zh: '宜家兹利钦店' },
+    localizedNames: { cz: 'IKEA Zličín', zh: '宜家兹利钦店', de: "IKEA Zličín" },
     labels: ['cafe'],
     district: 'Praha 13',
     quarter: 'Třebonice',
@@ -25360,7 +25366,7 @@ Nejlepším měřítkem toho, co se stalo, je malý stolek. Když se v roce 1996
   {
     name: 'Old Zličín',
     slug: 'stary-zlicin',
-    localizedNames: { cz: 'Starý Zličín', zh: '老兹利钦' },
+    localizedNames: { cz: 'Starý Zličín', zh: '老兹利钦', de: "Alt-Zličín" },
     labels: ['village-and-town'],
     district: 'Praha 17',
     quarter: 'Zličín',
@@ -25397,7 +25403,7 @@ Staré jádro je dodnes poznat podle statků a hospodářských budov kolem náv
   {
     name: 'Hajčí Farmstead',
     slug: 'hajci-dvur',
-    localizedNames: { cz: 'Hajčí dvůr', zh: '哈伊奇庄园' },
+    localizedNames: { cz: 'Hajčí dvůr', zh: '哈伊奇庄园', de: "Gutshof Hajčí" },
     labels: ['homestead', 'classicism'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -25434,7 +25440,7 @@ Výsledkem je klasicistní areál, v němž sýpka, stáje a stodola uzavírají
   {
     name: 'Hlubočepy Slabs',
     slug: 'hlubocepske-plotny',
-    localizedNames: { cz: 'Hlubočepské plotny', zh: '赫卢博切皮岩壁' },
+    localizedNames: { cz: 'Hlubočepské plotny', zh: '赫卢博切皮岩壁', de: "Platten von Hlubočepy" },
     labels: ['geology', 'nature', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -25471,7 +25477,7 @@ Horolezci přišli v osmdesátých a devadesátých letech, kdy tu vznikly prvn�
   {
     name: 'Hlubočepy Rock Garden',
     slug: 'skalnickova-zahrada-hlubocepy',
-    localizedNames: { cz: 'Skalničková zahrada Hlubočepy', zh: '赫卢博切皮岩石花园' },
+    localizedNames: { cz: 'Skalničková zahrada Hlubočepy', zh: '赫卢博切皮岩石花园', de: "Steingarten Hlubočepy" },
     labels: ['park', 'nature', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -25508,7 +25514,7 @@ Málem skončila jako vila. V roce 2016 se soukromý kupec pokusil pozemek koupi
   {
     name: 'Prokopské Pond',
     slug: 'prokopske-jezirko',
-    localizedNames: { cz: 'Prokopské jezírko', zh: '普罗科普斯克池塘' },
+    localizedNames: { cz: 'Prokopské jezírko', zh: '普罗科普斯克池塘', de: "Prokopteich" },
     labels: ['waterbody', 'nature', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -25545,7 +25551,7 @@ Dnes v něm žijí škeble říční přenesené z nádrže Džbán, raci, kteř
   {
     name: 'Book Box (Prokopské Valley)',
     slug: 'knihobudka-prokopske-udoli',
-    localizedNames: { cz: 'Knihobudka (Prokopské údolí)', zh: '图书交换亭（普罗科普斯克峡谷）' },
+    localizedNames: { cz: 'Knihobudka (Prokopské údolí)', zh: '图书交换亭（普罗科普斯克峡谷）', de: "Bücherbox (Prokopské údolí)" },
     labels: ['hidden-gem'],
     district: 'Praha 5',
     quarter: 'Jinonice',
@@ -25581,7 +25587,7 @@ Má se čeho držet. Údolí bylo prohlášeno přírodní rezervací 6. prosinc
   {
     name: 'Prokopské Valley Tunnel',
     slug: 'tunel-prokopske-udoli',
-    localizedNames: { cz: 'Tunel v Prokopském údolí', zh: '普罗科普斯克峡谷隧道' },
+    localizedNames: { cz: 'Tunel v Prokopském údolí', zh: '普罗科普斯克峡谷隧道', de: "Tunnel im Prokop-Tal" },
     labels: ['underground', 'nature', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Jinonice',
@@ -25618,7 +25624,7 @@ V zimě je průchod dost studený na to, aby prosakující voda tvořila rampouc
   {
     name: 'Malá Ohrada',
     slug: 'mala-ohrada',
-    localizedNames: { cz: 'Malá Ohrada', zh: '小欧赫拉达' },
+    localizedNames: { cz: 'Malá Ohrada', zh: '小欧赫拉达', de: "Malá Ohrada" },
     labels: ['village-and-town', 'hidden-gem'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -25655,7 +25661,7 @@ Obě Ohrady byly v roce 1974 připojeny k Praze spolu s Řeporyjemi a poté pře
   {
     name: 'Czech Photo Centre',
     slug: 'czech-photo-centre',
-    localizedNames: { cz: 'Czech Photo Centre', zh: '捷克摄影中心' },
+    localizedNames: { cz: 'Czech Photo Centre', zh: '捷克摄影中心', de: "Czech Photo Centre" },
     labels: ['cultural', 'contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -25692,7 +25698,7 @@ První výstava představila díla agentury VII Photo Agency včetně Antonína 
   {
     name: 'Mlejn Cultural House',
     slug: 'kulturni-dum-mlejn',
-    localizedNames: { cz: 'Kulturní dům Mlejn', zh: '姆莱因文化馆' },
+    localizedNames: { cz: 'Kulturní dům Mlejn', zh: '姆莱因文化馆', de: "Kulturhaus Mlejn" },
     labels: ['cultural', 'communism', 'municipal'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -25729,7 +25735,7 @@ Rekonstrukce financovaná z EU, dokončená v září 2010, mu dala divadelní s
   {
     name: 'Stodůlky House of Children and Youth',
     slug: 'ddm-stodulky',
-    localizedNames: { cz: 'Dům dětí a mládeže Stodůlky', zh: '斯托杜尔基儿童青少年之家' },
+    localizedNames: { cz: 'Dům dětí a mládeže Stodůlky', zh: '斯托杜尔基儿童青少年之家', de: "Haus der Kinder und Jugend Stodůlky" },
     labels: ['cultural'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -25766,7 +25772,7 @@ Růst byl rychlý. V roce 1996 tu bylo 360 účastníků ve 29 kroužcích, v ro
   {
     name: 'Holešovice Fire Station',
     slug: 'hasicska-stanice-holesovice',
-    localizedNames: { cz: 'Hasičská stanice Holešovice', zh: '霍莱绍维采消防站' },
+    localizedNames: { cz: 'Hasičská stanice Holešovice', zh: '霍莱绍维采消防站', de: "Feuerwache Holešovice" },
     labels: ['municipal'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -25803,7 +25809,7 @@ Náhrada v Argentinské ulici se připravovala od roku 2015 a stavba začala 1. 
   {
     name: 'Radotín Valley',
     slug: 'radotinske-udoli',
-    localizedNames: { cz: 'Radotínské údolí', zh: '拉多丁山谷' },
+    localizedNames: { cz: 'Radotínské údolí', zh: '拉多丁山谷', de: "Radotíner Tal" },
     labels: ['nature', 'geology', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -25840,7 +25846,7 @@ Podél Radotínského potoka, který teče 22,6 kilometru až do Berounky, stál
   {
     name: 'K Barrandovu Tram Stop',
     slug: 'tramvajova-zastavka-k-barrandovu',
-    localizedNames: { cz: 'Tramvajová zastávka K Barrandovu', zh: 'K Barrandovu电车站' },
+    localizedNames: { cz: 'Tramvajová zastávka K Barrandovu', zh: 'K Barrandovu电车站', de: "Straßenbahnhaltestelle K Barrandovu" },
     labels: ['transport'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -25877,7 +25883,7 @@ Střecha si zasloužila přívlastek futuristická. Architekt trati Patrik Kotas
   {
     name: 'Geologická Tram Stop',
     slug: 'tramvajova-zastavka-geologicka',
-    localizedNames: { cz: 'Tramvajová zastávka Geologická', zh: 'Geologická电车站' },
+    localizedNames: { cz: 'Tramvajová zastávka Geologická', zh: 'Geologická电车站', de: "Straßenbahnhaltestelle Geologická" },
     labels: ['transport', 'geology'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -25922,7 +25928,7 @@ Nedaleko, na levém břehu Vltavy mezi Malou Chuchlí a Zlíchovem, leží Barra
     // (epic) and Jihlava (mythic).
     name: 'Havlíčkův Brod',
     slug: 'havlickuv-brod',
-    localizedNames: { cz: 'Havlíčkův Brod', zh: '哈夫利奇库夫布罗德' },
+    localizedNames: { cz: 'Havlíčkův Brod', zh: '哈夫利奇库夫布罗德', de: "Deutschbrod" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.60695541339965, lng: 15.579395536763649 },
     rarity: 'epic',
@@ -25965,7 +25971,7 @@ K přejmenování došlo v roce 1945, s odsunem německy mluvícího obyvatelstv
     // (cs.wikipedia says early 1990s). Rarity 'superior' is my own pick.
     name: 'Masaryk Tower of Independence',
     slug: 'masarykova-vez-samostatnosti',
-    localizedNames: { cz: 'Masarykova věž samostatnosti', zh: '马萨里克独立塔' },
+    localizedNames: { cz: 'Masarykova věž samostatnosti', zh: '马萨里克独立塔', de: "Masaryk-Unabhängigkeitsturm" },
     labels: ['tower', 'viewpoint', 'monument', 'world-wars', 'outside'],
     coordinates: { lat: 50.37741872091571, lng: 15.638782978488235 },
     rarity: 'superior',
@@ -26009,7 +26015,7 @@ Kámen i kameníci pocházeli z města pod ní. Hořice žijí z pískovce už s
     // Hořic). Rarity 'epic' is my own pick.
     name: 'Gothard Hill',
     slug: 'vrch-gothard',
-    localizedNames: { cz: 'Vrch Gothard', zh: '戈塔德山' },
+    localizedNames: { cz: 'Vrch Gothard', zh: '戈塔德山', de: "Gothard-Hügel (Hořice)" },
     labels: ['monument', 'nature', 'park', 'church', 'medieval', 'outside'],
     coordinates: { lat: 50.36434036964036, lng: 15.644406238486999 },
     rarity: 'epic',
@@ -26044,7 +26050,7 @@ Zbytek vrchu patří hořickým kameníkům. Kostel svatého Gotharda, postaven�
   {
     name: 'Staré Stodůlky',
     slug: 'stare-stodulky',
-    localizedNames: { cz: 'Staré Stodůlky', zh: '老斯托杜尔基' },
+    localizedNames: { cz: 'Staré Stodůlky', zh: '老斯托杜尔基', de: "Alt-Stodůlky" },
     labels: ['village-and-town', 'hidden-gem'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26079,7 +26085,7 @@ Stačí zabloudit o jednu ulici dál a přechod je okamžitý: statné cihlové 
   {
     name: 'Luka Living',
     slug: 'luka-living',
-    localizedNames: { cz: 'Luka Living', zh: '卢卡公寓' },
+    localizedNames: { cz: 'Luka Living', zh: '卢卡公寓', de: "Luka Living" },
     labels: ['contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26108,7 +26114,7 @@ Věž navrhlo studio CAMA Architekti a postavena byla čistě jako nájemní kom
   {
     name: 'Obchodní centrum Luka',
     slug: 'obchodni-centrum-luka',
-    localizedNames: { cz: 'Obchodní centrum Luka', zh: '卢卡购物中心' },
+    localizedNames: { cz: 'Obchodní centrum Luka', zh: '卢卡购物中心', de: "Einkaufszentrum Luka" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26137,7 +26143,7 @@ Centrum stojí přímo na ulici Mukařovského nad stanicí metra Luka na lince 
   {
     name: 'Arcus City',
     slug: 'arcus-city',
-    localizedNames: { cz: 'Arcus City', zh: '阿库斯城' },
+    localizedNames: { cz: 'Arcus City', zh: '阿库斯城', de: "Arcus City" },
     labels: ['contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26166,7 +26172,7 @@ Projekt vyvíjí developer UBM Development ve třech etapách a přinesl už př
   {
     name: 'UPM Central Depository',
     slug: 'centralni-depozitar-upm',
-    localizedNames: { cz: 'Centrální depozitář UPM', zh: '工艺美术博物馆中央藏品库' },
+    localizedNames: { cz: 'Centrální depozitář UPM', zh: '工艺美术博物馆中央藏品库', de: "Zentraldepot des Kunstgewerbemuseums" },
     labels: ['museum', 'contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26195,7 +26201,7 @@ Depozitář, otevřený v dubnu 2016 po dvou letech výstavby, řeší problém,
   {
     name: 'Community Center of St. Procopius',
     slug: 'komunitni-centrum-svateho-prokopa',
-    localizedNames: { cz: 'Komunitní centrum svatého Prokopa', zh: '圣普罗科普社区中心' },
+    localizedNames: { cz: 'Komunitní centrum svatého Prokopa', zh: '圣普罗科普社区中心', de: "Gemeindezentrum St. Prokop" },
     labels: ['church', 'contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26224,7 +26230,7 @@ Návrh architekta Zdeňka Jirana byl dokončen v roce 2001 na východním okraji
   {
     name: 'Prague 13 Town Hall',
     slug: 'urad-mestske-casti-praha-13',
-    localizedNames: { cz: 'Úřad městské části Praha 13', zh: '布拉格13区区政府大楼' },
+    localizedNames: { cz: 'Úřad městské části Praha 13', zh: '布拉格13区区政府大楼', de: "Rathaus Prag 13" },
     labels: ['municipal', 'contemporary'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26259,7 +26265,7 @@ Praha 13 vznikla teprve v listopadu 1994 oddělením od Prahy 5 a postavit poř�
     // mentioned only as a family fact, with no History Timeline reference.
     name: 'Pardubice Castle',
     slug: 'zamek-pardubice',
-    localizedNames: { cz: 'Zámek Pardubice', zh: '帕尔杜比采城堡' },
+    localizedNames: { cz: 'Zámek Pardubice', zh: '帕尔杜比采城堡', de: "Schloss Pardubitz" },
     labels: ['chateau', 'museum', 'renaissance', 'outside'],
     coordinates: { lat: 50.04105532789652, lng: 15.777624331209761 },
     rarity: 'epic',
@@ -26299,7 +26305,7 @@ Pernštejnové pod zámkem přestavěli i město, v kameni a s renesančními š
     // tradition only; the card says so. Height not stated (no source found).
     name: 'Kunětická Hora Castle',
     slug: 'hrad-kuneticka-hora',
-    localizedNames: { cz: 'Státní hrad Kunětická hora', zh: '库涅蒂采山城堡' },
+    localizedNames: { cz: 'Státní hrad Kunětická hora', zh: '库涅蒂采山城堡', de: "Burg Kunětická hora" },
     labels: ['castle and fortress', 'museum', 'nature', 'gothic', 'outside'],
     coordinates: { lat: 50.08039851874566, lng: 15.813869213672419 },
     rarity: 'epic',
@@ -26337,7 +26343,7 @@ Na kopci žili lidé už v pravěku a od počátku 14. století tu stála tvrz, 
     // the user supplies the in-game context. Rarity 'superior' is my own pick.
     name: 'Malešov',
     slug: 'malesov',
-    localizedNames: { cz: 'Malešov', zh: '马莱绍夫' },
+    localizedNames: { cz: 'Malešov', zh: '马莱绍夫', de: "Maleschau" },
     labels: ['village-and-town', 'museum', 'medieval', 'outside'],
     coordinates: { lat: 49.91106135288211, lng: 15.221277242278205 },
     rarity: 'superior',
@@ -26379,7 +26385,7 @@ Malešov, poprvé zmíněný v roce 1303, vyrostl kolem své tvrze, doložené o
     // Rarity 'common' is my own pick.
     name: 'Woman with Flowers (Rusalka)',
     slug: 'socha-zena-s-kvety-rusalka',
-    localizedNames: { cz: 'Socha Žena s květy (Rusalka)', zh: '持花女子（水仙女）雕像' },
+    localizedNames: { cz: 'Socha Žena s květy (Rusalka)', zh: '持花女子（水仙女）雕像', de: "Frau mit Blumen (Rusalka)" },
     labels: ['sculpture', 'waterbody', 'hidden-gem'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26419,7 +26425,7 @@ Vytvořil ji v roce 1989 sochař Kurt Gebauer spolu s architektem Ivem Oberstein
     // (centralni-park-praha). Rarity 'rare' is my own pick.
     name: 'Hůrka–Lužiny Metro Bridge',
     slug: 'most-metra-hurka-luziny',
-    localizedNames: { cz: 'Most metra Hůrka–Lužiny', zh: '胡尔卡—卢日尼地铁桥' },
+    localizedNames: { cz: 'Most metra Hůrka–Lužiny', zh: '胡尔卡—卢日尼地铁桥', de: "Metrobrücke Hůrka–Lužiny" },
     labels: ['transport', 'bridge'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -26459,7 +26465,7 @@ Most byl uveden do provozu 11. listopadu 1994 spolu s celým úsekem linky B na 
     // free entry). Rarity 'common' is my own pick.
     name: 'Lysolaje Biotope Pond',
     slug: 'lysolajsky-biotop',
-    localizedNames: { cz: 'Lysolajský biotop', zh: '利索拉耶生态泳池' },
+    localizedNames: { cz: 'Lysolajský biotop', zh: '利索拉耶生态泳池', de: "Biotop Lysolaje" },
     labels: ['waterbody', 'nature', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Lysolaje',
@@ -26499,7 +26505,7 @@ Jezírko leží v horní části Lysolajského údolí, kousek pod pramenem, ze 
     // pick.
     name: 'Lysolaje Wayside Cross',
     slug: 'bozi-muka-lysolaje',
-    localizedNames: { cz: 'Lysolajská boží muka', zh: '利索拉耶路边十字碑' },
+    localizedNames: { cz: 'Lysolajská boží muka', zh: '利索拉耶路边十字碑', de: "Wegkreuz Lysolaje" },
     labels: ['monument', 'nature', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Lysolaje',
@@ -26542,7 +26548,7 @@ Po staletí stávala boží muka tam, kde se potkávaly polní cesty. Ukazovala 
     // 'rare' is my own pick.
     name: 'Šárka Valley',
     slug: 'sarecke-udoli',
-    localizedNames: { cz: 'Šárecké údolí', zh: '沙尔卡山谷' },
+    localizedNames: { cz: 'Šárecké údolí', zh: '沙尔卡山谷', de: "Scharkatal" },
     labels: ['nature', 'geology', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -26585,7 +26591,7 @@ The Šárka stream (called the Litovice stream in its upper course) has cut a na
     // own pick.
     name: 'Dominican Nuns\' Monastery (Lysolaje)',
     slug: 'klaster-dominikanek-lysolaje',
-    localizedNames: { cz: 'Klášter mnišek Kazatelského řádu (dominikánek)', zh: '利索拉耶多明我会修女院' },
+    localizedNames: { cz: 'Klášter mnišek Kazatelského řádu (dominikánek)', zh: '利索拉耶多明我会修女院', de: "Dominikanerinnenkloster (Lysolaje)" },
     labels: ['monastery', 'communism', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Lysolaje',
@@ -26631,7 +26637,7 @@ V roce 1977, kdy komunistické Československo už dávno zrušilo kláštery, d
     // demolition decided 1969, removed 1974). Rarity 'rare' is my own pick.
     name: 'V Sedlci Street (Old Sedlec)',
     slug: 'v-sedlci',
-    localizedNames: { cz: 'V Sedlci', zh: '塞德莱茨老村街' },
+    localizedNames: { cz: 'V Sedlci', zh: '塞德莱茨老村街', de: "Straße V Sedlci (Alt-Sedlec)" },
     labels: ['village-and-town', 'street'],
     district: 'Praha 6',
     quarter: 'Sedlec',
@@ -26672,7 +26678,7 @@ Sedlec je prastarý. Začínal jako přemyslovský majetek a kolem roku 1000 ho 
     // own pick.
     name: 'Praha-Sedlec Station',
     slug: 'nadrazi-praha-sedlec',
-    localizedNames: { cz: 'Nádraží Praha-Sedlec', zh: '布拉格-塞德莱茨火车站' },
+    localizedNames: { cz: 'Nádraží Praha-Sedlec', zh: '布拉格-塞德莱茨火车站', de: "Bahnhof Praha-Sedlec" },
     labels: ['transport', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Sedlec',
@@ -26716,7 +26722,7 @@ Zastávka byla otevřena v roce 1879 na Severní státní dráze, trati podél V
     // own pick.
     name: 'Praha-Podbaba Station',
     slug: 'nadrazi-praha-podbaba',
-    localizedNames: { cz: 'Nádraží Praha-Podbaba', zh: '布拉格-波德巴巴火车站' },
+    localizedNames: { cz: 'Nádraží Praha-Podbaba', zh: '布拉格-波德巴巴火车站', de: "Bahnhof Praha-Podbaba" },
     labels: ['transport'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -26759,7 +26765,7 @@ Trať podél Vltavy, bývalá Severní státní dráha do Drážďan a dnešní 
     // project). Rarity 'rare' is my own pick.
     name: 'Sklenářka Homestead',
     slug: 'usedlost-sklenarka',
-    localizedNames: { cz: 'Usedlost Sklenářka', zh: '斯克莱纳日卡庄园' },
+    localizedNames: { cz: 'Usedlost Sklenářka', zh: '斯克莱纳日卡庄园', de: "Gehöft Sklenářka" },
     labels: ['homestead', 'baroque'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -26803,7 +26809,7 @@ Sklenářka vznikla v pozdním 17. století jako viniční lis pro vinice, kter�
     // the card doesn't guess. Rarity 'rare' is my own pick.
     name: 'Czech Lion Statue',
     slug: 'socha-cesky-lev',
-    localizedNames: { cz: 'Socha Český lev', zh: '捷克狮子雕像' },
+    localizedNames: { cz: 'Socha Český lev', zh: '捷克狮子雕像', de: "Statue Tschechischer Löwe" },
     labels: ['sculpture', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -26847,7 +26853,7 @@ Lev je posledním dílem Josefa Maxe (1804–1855), jednoho z předních pražsk
     // Castle's own date). Rarity 'superior' is my own pick.
     name: 'Julius Zeyer Monument',
     slug: 'pomnik-julia-zeyera',
-    localizedNames: { cz: 'Pomník Julia Zeyera', zh: '尤利乌斯·泽耶尔纪念碑' },
+    localizedNames: { cz: 'Pomník Julia Zeyera', zh: '尤利乌斯·泽耶尔纪念碑', de: "Julius-Zeyer-Denkmal" },
     labels: ['monument', 'sculpture', 'park', 'national-revival', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -26892,7 +26898,7 @@ Julius Zeyer (1841–1901) patřil k velkým českým novoromantickým básník�
     // Rarity 'rare' is my own pick.
     name: 'New Orangery',
     slug: 'nova-oranzerie',
-    localizedNames: { cz: 'Nová oranžerie', zh: '新橘园温室' },
+    localizedNames: { cz: 'Nová oranžerie', zh: '新橘园温室', de: "Neue Orangerie" },
     labels: ['park', 'contemporary', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -26929,7 +26935,7 @@ Exotické rostliny se na tomhle místě pěstují už přes čtyři a půl stole
     // and kudyznudy.cz / tachov.cz on the walls.
     name: 'Tachov',
     slug: 'tachov',
-    localizedNames: { cz: 'Tachov', zh: '塔霍夫' },
+    localizedNames: { cz: 'Tachov', zh: '塔霍夫', de: "Tachau" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.795458939632475, lng: 12.633062789202977 },
     rarity: 'epic',
@@ -26968,7 +26974,7 @@ Pozdější staletí byla k městu krutější než jakákoli křížová výpra
     // (Stříbro (okres Tachov)).
     name: 'Stříbro',
     slug: 'stribro',
-    localizedNames: { cz: 'Stříbro', zh: '斯特日布罗' },
+    localizedNames: { cz: 'Stříbro', zh: '斯特日布罗', de: "Mies" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 49.75308463498012, lng: 13.005312687553849 },
     rarity: 'superior',
@@ -27016,7 +27022,7 @@ Pozdější staletí přinesla druhou těžební konjunkturu, tentokrát olova, 
     // the card says "about ten hectares". Rarity 'rare' is my own pick.
     name: 'Čimice Valley',
     slug: 'cimicke-udoli',
-    localizedNames: { cz: 'Přírodní památka Čimické údolí', zh: '奇米采谷自然保护地' },
+    localizedNames: { cz: 'Přírodní památka Čimické údolí', zh: '奇米采谷自然保护地', de: "Čimice-Tal" },
     labels: ['nature', 'geology', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Čimice',
@@ -27069,7 +27075,7 @@ Dnes pokrývají slunné skály stepní trávníky: trsy kostřavy, koniklec lu�
     // renames, not his street address. Rarity 'rare' is my own pick.
     name: 'Interbrigády Square',
     slug: 'namesti-interbrigady',
-    localizedNames: { cz: 'Náměstí Interbrigády', zh: '国际纵队广场' },
+    localizedNames: { cz: 'Náměstí Interbrigády', zh: '国际纵队广场', de: "Interbrigády-Platz" },
     labels: ['square', 'monument', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -27119,7 +27125,7 @@ Max Švabinský (1873–1962), rodák z Kroměříže, patřil k největším č
     // No Wikipedia article. Rarity 'common' is my own pick.
     name: 'Lotyšská Park',
     slug: 'park-lotysska',
-    localizedNames: { cz: 'Park Lotyšská', zh: '拉脱维亚街公园' },
+    localizedNames: { cz: 'Park Lotyšská', zh: '拉脱维亚街公园', de: "Park Lotyšská" },
     labels: ['park'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -27169,7 +27175,7 @@ Lotyšská ulice je dlouhá jen asi 175 metrů. Jméno dostala v roce 1928 podle
     // 'superior' is my own pick.
     name: 'Church of St. Adalbert (Dejvice)',
     slug: 'kostel-sv-vojtecha-dejvice',
-    localizedNames: { cz: 'Kostel sv. Vojtěcha (Dejvice)', zh: '圣沃伊捷赫教堂（德伊维采）' },
+    localizedNames: { cz: 'Kostel sv. Vojtěcha (Dejvice)', zh: '圣沃伊捷赫教堂（德伊维采）', de: "St.-Adalbert-Kirche (Dejwitz)" },
     labels: ['church', 'historicism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -27221,7 +27227,7 @@ Po roce 1989 se budova vrátila církvi. Kardinál František Tomášek kostel 1
     // pick.
     name: 'National Awakening Park',
     slug: 'park-narodniho-probuzeni',
-    localizedNames: { cz: 'Park Národního probuzení', zh: '民族复兴公园' },
+    localizedNames: { cz: 'Park Národního probuzení', zh: '民族复兴公园', de: "Park des Nationalen Erwachens" },
     labels: ['park', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -27266,7 +27272,7 @@ Park vznikl zároveň se samotným nábřežím. V letech 1841–45, po stavbě 
     // 2,100–2,700 trees), so the card rounds. Rarity 'rare' is my own pick.
     name: 'Seminary Garden',
     slug: 'seminarska-zahrada',
-    localizedNames: { cz: 'Seminářská zahrada', zh: '神学院花园' },
+    localizedNames: { cz: 'Seminářská zahrada', zh: '神学院花园', de: "Seminargarten" },
     labels: ['park', 'nature'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -27315,7 +27321,7 @@ Ve středověku tu byla vinice, založená z podnětu Karla IV. V první polovin
     // mentions the stripe. Rarity 'rare' is my own pick.
     name: 'Tank Torso',
     slug: 'torzo-tanku',
-    localizedNames: { cz: 'Plastika Torzo tanku', zh: '坦克残躯雕塑' },
+    localizedNames: { cz: 'Plastika Torzo tanku', zh: '坦克残躯雕塑', de: "Skulptur des rosa Panzerwracks" },
     labels: ['communism', 'sculpture'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -27363,7 +27369,7 @@ Tohle náměstí už mělo s tanky dlouhou historii. Dne 29. července 1945 tu n
     // 'rare' is my own pick.
     name: 'Bedřich Smetana Monument',
     slug: 'pomnik-bedricha-smetany',
-    localizedNames: { cz: 'Pomník Bedřicha Smetany', zh: '斯美塔那纪念像' },
+    localizedNames: { cz: 'Pomník Bedřicha Smetany', zh: '斯美塔那纪念像', de: "Smetana-Denkmal" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -27411,7 +27417,7 @@ Nápad vznikl v roce 1909, kdy se hudební odbor Umělecké besedy rozhodl uctí
     // 'rare' is my own pick.
     name: 'War Cemetery for the Victims of World War II',
     slug: 'valecny-hrbitov-olsany',
-    localizedNames: { cz: 'Válečný hřbitov obětem 2. světové války', zh: '二战遇难者战争公墓' },
+    localizedNames: { cz: 'Válečný hřbitov obětem 2. světové války', zh: '二战遇难者战争公墓', de: "Kriegsfriedhof für die Opfer des Zweiten Weltkriegs" },
     labels: ['cemetery', 'monument', 'world-wars'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -27456,7 +27462,7 @@ Na tomhle místě je několik samostatných čestných pohřebišť. Hned u vstu
     // is my own pick.
     name: 'Březiněves',
     slug: 'brezineves',
-    localizedNames: { cz: 'Březiněves', zh: '布热吉涅维斯' },
+    localizedNames: { cz: 'Březiněves', zh: '布热吉涅维斯', de: "Březiněves" },
     labels: ['village-and-town'],
     district: 'Praha 8',
     quarter: 'Březiněves',
@@ -27496,7 +27502,7 @@ Ves se poprvé objevuje v písemných pramenech roku 1140. Brzy patřila johanit
     // 'mythic' also matches that sibling so the poles stay one set.
     name: 'North Pole of Prague',
     slug: 'severni-pol-prahy',
-    localizedNames: { cz: 'Severní pól Prahy', zh: '布拉格北极' },
+    localizedNames: { cz: 'Severní pól Prahy', zh: '布拉格北极', de: "Nordpol von Prag" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 18',
     quarter: 'Třeboradice',
@@ -27539,7 +27545,7 @@ Je to jeden ze čtyř „pražských pólů“, nejsevernějšího, nejjižněj�
     // 'common' is my own pick, in line with other plain metro stations.
     name: 'Pražského povstání Metro Station',
     slug: 'stanice-metra-prazskeho-povstani',
-    localizedNames: { cz: 'Stanice metra Pražského povstání', zh: '布拉格起义地铁站' },
+    localizedNames: { cz: 'Stanice metra Pražského povstání', zh: '布拉格起义地铁站', de: "Metrostation Pražského povstání" },
     labels: ['transport', 'underground', 'world-wars'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -27583,7 +27589,7 @@ Povstání začalo 5. května 1945, kdy Český rozhlas ve 12:33 odvysílal výz
     // 'rare' is my own pick.
     name: 'Church of the Assumption of the Virgin Mary (Třeboradice)',
     slug: 'kostel-nanebevzeti-panny-marie-treboradice',
-    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie (Třeboradice)', zh: '特热博拉迪采圣母升天教堂' },
+    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie (Třeboradice)', zh: '特热博拉迪采圣母升天教堂', de: "Mariä-Himmelfahrt-Kirche (Třeboradice)" },
     labels: ['church', 'baroque', 'gothic'],
     district: 'Praha 18',
     quarter: 'Třeboradice',
@@ -27627,7 +27633,7 @@ O původní stavbě se nedochovaly žádné písemné zprávy, historici ji ale 
     // and 2020). Rarity 'common' is my own pick.
     name: 'Třeboradice Heating Plant',
     slug: 'teplarna-treboradice',
-    localizedNames: { cz: 'Teplárna Třeboradice', zh: '特热博拉迪采供热厂' },
+    localizedNames: { cz: 'Teplárna Třeboradice', zh: '特热博拉迪采供热厂', de: "Heizwerk Třeboradice" },
     labels: ['factory', 'municipal'],
     district: 'Praha 18',
     quarter: 'Třeboradice',
@@ -27667,7 +27673,7 @@ Teplárna vznikla v 70. letech, kdy byla její hlavní výtopna Třeboradice I p
     // Výtoň; Forest Research Institute across the river at Strnady).
     name: 'South Pole of Prague',
     slug: 'jizni-pol-prahy',
-    localizedNames: { cz: 'Jižní pól Prahy', zh: '布拉格南极' },
+    localizedNames: { cz: 'Jižní pól Prahy', zh: '布拉格南极', de: "Südpol von Prag" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -27700,7 +27706,7 @@ Pól leží na hranici pražské Zbraslavi a obce Zvole, asi 200 metrů od prvn�
   {
     name: "Teleček, Prague's Highest Point",
     slug: 'telecek-nejvyssi-bod-prahy',
-    localizedNames: { cz: 'Teleček – nejvyšší bod Prahy', zh: '布拉格最高点泰莱切克' },
+    localizedNames: { cz: 'Teleček – nejvyšší bod Prahy', zh: '布拉格最高点泰莱切克', de: "Teleček, Prags höchster Punkt" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 17',
     quarter: 'Sobín',
@@ -27745,7 +27751,7 @@ Teleček leží na hranici města jižně od Sobína, bývalé vsi, která dnes 
     // the model he had kept hidden).
     name: 'Olšany Cemeteries',
     slug: 'olsanske-hrbitovy',
-    localizedNames: { cz: 'Olšanské hřbitovy', zh: '奥尔萨内公墓' },
+    localizedNames: { cz: 'Olšanské hřbitovy', zh: '奥尔萨内公墓', de: "Wolschaner Friedhöfe" },
     labels: ['cemetery', 'early-modern', 'communism'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -27788,7 +27794,7 @@ Začalo to jako nouzové řešení. Když v roce 1680 zasáhl Prahu mor, potřeb
     // Passau, first 23 bells cast 1948). Rarity 'common' is my own pick.
     name: 'Church of St. Wenceslas (Nusle)',
     slug: 'kostel-sv-vaclava-nusle',
-    localizedNames: { cz: 'Kostel sv. Václava (Nusle)', zh: '圣瓦茨拉夫教堂（努斯莱）' },
+    localizedNames: { cz: 'Kostel sv. Václava (Nusle)', zh: '圣瓦茨拉夫教堂（努斯莱）', de: "St.-Wenzels-Kirche (Nusle)" },
     labels: ['church'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -27831,7 +27837,7 @@ Kaple vznikla v roce 1898, tedy ve stejném roce, kdy byly Nusle povýšeny na m
     // "suited", not stated as documented motive. Rarity 'common' is my pick.
     name: 'Jana Želivského Street',
     slug: 'ulice-jana-zelivskeho',
-    localizedNames: { cz: 'Ulice Jana Želivského', zh: '扬·柴利夫斯基街' },
+    localizedNames: { cz: 'Ulice Jana Želivského', zh: '扬·柴利夫斯基街', de: "Jan-Želivský-Straße" },
     labels: ['street', 'medieval'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -27876,7 +27882,7 @@ Ulice vede asi 1 350 metrů na jih od křižovatky Ohrada ke stanici metra Želi
     // Baroness Ryder of Warsaw 1978). Rarity 'rare' is my own pick.
     name: 'Michle Manor Farm (Sue Ryder Home)',
     slug: 'michelsky-dvur',
-    localizedNames: { cz: 'Michelský dvůr (Domov Sue Ryder)', zh: '米赫莱庄园（苏·赖德之家）' },
+    localizedNames: { cz: 'Michelský dvůr (Domov Sue Ryder)', zh: '米赫莱庄园（苏·赖德之家）', de: "Gutshof Michle (Sue-Ryder-Heim)" },
     labels: ['homestead', 'world-wars'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -27922,7 +27928,7 @@ Dvůr se poprvé objevuje v roce 1222 jako majetek vyšehradské kapituly a v ro
     // 'superior' is my own pick.
     name: 'Albert Schweitzer Hussite Congregation (Former Michle Synagogue)',
     slug: 'sbor-alberta-schweitzera-michle',
-    localizedNames: { cz: 'Sbor Alberta Schweitzera (bývalá Michelská synagoga)', zh: '阿尔贝特·施韦泽胡斯集会堂（原米赫莱犹太会堂）' },
+    localizedNames: { cz: 'Sbor Alberta Schweitzera (bývalá Michelská synagoga)', zh: '阿尔贝特·施韦泽胡斯集会堂（原米赫莱犹太会堂）', de: "Albert-Schweitzer-Gemeinde (ehemalige Synagoge Michle)" },
     labels: ['church', 'jewish', 'hidden-gem'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -27966,7 +27972,7 @@ Synagoga vznikla kolem roku 1730, přesné datum nikdo nezná, a možná vyrostl
     // Rarity 'rare' is my own pick.
     name: 'Church of the Nativity of the Virgin Mary (Michle)',
     slug: 'kostel-narozeni-panny-marie-michle',
-    localizedNames: { cz: 'Kostel Narození Panny Marie (Michle)', zh: '圣母诞辰教堂（米赫莱）' },
+    localizedNames: { cz: 'Kostel Narození Panny Marie (Michle)', zh: '圣母诞辰教堂（米赫莱）', de: "Mariä-Geburt-Kirche (Michle)" },
     labels: ['church', 'baroque'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -28008,7 +28014,7 @@ Kostel začínal jako soukromá fundace. Zakládací listinou z 8. července 172
     // nearby Baroque Nusle manor facilities). Rarity 'common' is my pick.
     name: 'National House in Nusle',
     slug: 'narodni-dum-v-nuslich',
-    localizedNames: { cz: 'Národní dům v Nuslích', zh: '努斯莱国民会馆' },
+    localizedNames: { cz: 'Národní dům v Nuslích', zh: '努斯莱国民会馆', de: "Nationalhaus Nusle" },
     labels: ['cultural', 'historicism'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -28053,7 +28059,7 @@ Na konci 19. století si skoro každé ambiciózní české město postavilo „
     // 'common' is my own pick.
     name: 'Gemini Office Complex',
     slug: 'gemini-pankrac',
-    localizedNames: { cz: 'Administrativní centrum Gemini', zh: '双子座办公园区' },
+    localizedNames: { cz: 'Administrativní centrum Gemini', zh: '双子座办公园区', de: "Bürokomplex Gemini" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -28095,7 +28101,7 @@ Autobusové nádraží Pankrác se otevřelo 7. července 1947, o rok dřív ne�
     // Rarity 'rare' is my own pick.
     name: 'Red Giraffe',
     slug: 'cervena-zirafa-pankrac',
-    localizedNames: { cz: 'Červená žirafa', zh: '红色长颈鹿' },
+    localizedNames: { cz: 'Červená žirafa', zh: '红色长颈鹿', de: "Rote Giraffe" },
     labels: ['cultural'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -28136,7 +28142,7 @@ Róna, narozený v roce 1957, patří k nejznámějším českým sochařům sv�
     // tvarchitect.com (only the chimney kept). Rarity 'common' is my pick.
     name: 'Nusle Dairy (Nová Nuselská)',
     slug: 'nuselska-mlekarna',
-    localizedNames: { cz: 'Nuselská mlékárna (Nová Nuselská)', zh: '努斯莱乳品厂（新努斯莱）' },
+    localizedNames: { cz: 'Nuselská mlékárna (Nová Nuselská)', zh: '努斯莱乳品厂（新努斯莱）', de: "Molkerei Nusle (Nová Nuselská)" },
     labels: ['factory'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -28179,7 +28185,7 @@ Mlékárna vznikla v roce 1901 pod hrdým jménem První česká akciová parní
     // card doesn't claim any. Rarity 'rare' is my own pick.
     name: 'Michle Gasworks',
     slug: 'plynarna-michle',
-    localizedNames: { cz: 'Plynárna Michle', zh: '米赫莱煤气厂' },
+    localizedNames: { cz: 'Plynárna Michle', zh: '米赫莱煤气厂', de: "Gaswerk Michle" },
     labels: ['factory', 'museum', 'municipal'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -28222,7 +28228,7 @@ Plynárna vznikla v letech 1925 až 1927 podle návrhu architekta Josefa Kalouse
     // 'common' is my own pick.
     name: 'Budějovická Alej Office Centre',
     slug: 'budejovicka-alej',
-    localizedNames: { cz: 'Budějovická alej', zh: '布杰约维采林荫道办公中心' },
+    localizedNames: { cz: 'Budějovická alej', zh: '布杰约维采林荫道办公中心', de: "Budějovická Alej" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -28261,7 +28267,7 @@ Budějovická a sousední Vídeňská ulice sledují dvě z nejstarších obchod
     // hedged as "about 130,000". Rarity 'common' is my own pick.
     name: 'Prague 4 District Office',
     slug: 'urad-mestske-casti-praha-4',
-    localizedNames: { cz: 'Úřad městské části Praha 4', zh: '布拉格4区区政府大楼' },
+    localizedNames: { cz: 'Úřad městské části Praha 4', zh: '布拉格4区区政府大楼', de: "Bezirksamt Prag 4" },
     labels: ['municipal'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -28305,7 +28311,7 @@ Praha 4 se táhne podél pravého břehu Vltavy jižně od Vyšehradu a patří 
     // Sýkorka not found, so not explained. Rarity 'common' is my own pick.
     name: 'Sýkorka Pond and Castle Pond',
     slug: 'rybnik-sykorka-a-zamecky-rybnik',
-    localizedNames: { cz: 'Rybník Sýkorka a Zámecký rybník', zh: '西科尔卡池塘与城堡池塘' },
+    localizedNames: { cz: 'Rybník Sýkorka a Zámecký rybník', zh: '西科尔卡池塘与城堡池塘', de: "Teich Sýkorka und Schlossteich" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -28354,7 +28360,7 @@ Oba rybníky leží na Kunratickém potoce, asi 11 kilometrů dlouhém toku, kte
     // mass-death rule. Rarity 'common' is my own pick.
     name: 'Memorial to the Victims of the Prague Uprising (Doudlebská)',
     slug: 'pomnik-obetem-prazskeho-povstani-doudlebska',
-    localizedNames: { cz: 'Pomník obětem Pražského povstání (Doudlebská)', zh: '布拉格起义遇难者纪念碑（杜德莱布斯卡街）' },
+    localizedNames: { cz: 'Pomník obětem Pražského povstání (Doudlebská)', zh: '布拉格起义遇难者纪念碑（杜德莱布斯卡街）', de: "Denkmal für die Opfer des Prager Aufstands (Doudlebská)" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -28391,7 +28397,7 @@ Když 5. května 1945 vypuklo Pražské povstání, staly se Pankrác a Nusle d�
     // válečnictví (1898) on the siege.
     name: 'Bechyně Chateau',
     slug: 'zamek-bechyne',
-    localizedNames: { cz: 'Zámek Bechyně', zh: '贝希涅城堡' },
+    localizedNames: { cz: 'Zámek Bechyně', zh: '贝希涅城堡', de: "Schloss Bechin" },
     labels: ['chateau', 'renaissance', 'outside'],
     coordinates: { lat: 49.29167274564841, lng: 14.469006931631561 },
     rarity: 'epic',
@@ -28431,7 +28437,7 @@ Roku 1569 panství koupil Petr Vok z Rožmberka, poslední svého rodu, a v lete
     // 1423 and 1425).
     name: 'Třeboň',
     slug: 'trebon',
-    localizedNames: { cz: 'Třeboň', zh: '特热邦' },
+    localizedNames: { cz: 'Třeboň', zh: '特热邦', de: "Wittingau" },
     labels: ['city', 'renaissance', 'outside'],
     coordinates: { lat: 49.003934061985106, lng: 14.771033147590137 },
     rarity: 'epic',
@@ -28474,7 +28480,7 @@ Poslední Rožmberk, Petr Vok, si roku 1602 zvolil zdejší zámek za sídlo a r
     // (Novoměstská radnice) and magicbohemia.com (the palindrome).
     name: 'New Town Hall',
     slug: 'novomestska-radnice',
-    localizedNames: { cz: 'Novoměstská radnice', zh: '新城市政厅' },
+    localizedNames: { cz: 'Novoměstská radnice', zh: '新城市政厅', de: "Neustädter Rathaus" },
     labels: ['municipal', 'gothic'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -28514,7 +28520,7 @@ Po sloučení čtyř pražských měst roku 1784 přišla budova o radu a stala 
     // Lipan, Maroldovo panorama).
     name: 'Lipany Memorial',
     slug: 'lipanska-mohyla',
-    localizedNames: { cz: 'Lipanská mohyla', zh: '利帕尼纪念丘' },
+    localizedNames: { cz: 'Lipanská mohyla', zh: '利帕尼纪念丘', de: "Lipan-Denkmal" },
     labels: ['monument', 'medieval', 'outside'],
     coordinates: { lat: 50.028578727830364, lng: 14.93703036012754 },
     rarity: 'superior',
@@ -28552,7 +28558,7 @@ V 19. století se Lipany staly poutním místem českého národního hnutí, kt
     // (hrad), Obléhání hradu Sion, Jan Roháč z Dubé).
     name: 'Sion Castle Ruins',
     slug: 'zricenina-hradu-sion',
-    localizedNames: { cz: 'Zřícenina hradu Sion', zh: '锡永城堡遗址' },
+    localizedNames: { cz: 'Zřícenina hradu Sion', zh: '锡永城堡遗址', de: "Burgruine Sion" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.88920113942844, lng: 15.210967842324614 },
     rarity: 'rare',
@@ -28598,7 +28604,7 @@ Pozdější majitelé pro něj neměli velké využití a roku 1581 se v pramene
     // planned for ~2028/29). Rarity 'rare' is my own pick.
     name: 'Kulaťák Farmers\' Market',
     slug: 'farmarske-trhy-na-kulataku',
-    localizedNames: { cz: 'Farmářské trhy na Kulaťáku', zh: '胜利广场农夫市集' },
+    localizedNames: { cz: 'Farmářské trhy na Kulaťáku', zh: '胜利广场农夫市集', de: "Bauernmarkt am Kulaťák" },
     labels: ['square', 'restaurants-and-cafes'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -28640,7 +28646,7 @@ Náměstí, ke kterému trh patří, je Vítězné náměstí, kterému celá Pr
     // machine are widely documented. Rarity 'rare' is my own pick.
     name: 'University of Chemistry and Technology',
     slug: 'vscht-praha',
-    localizedNames: { cz: 'Vysoká škola chemicko-technologická v Praze', zh: '布拉格化工大学' },
+    localizedNames: { cz: 'Vysoká škola chemicko-technologická v Praze', zh: '布拉格化工大学', de: "Universität für Chemie und Technologie Prag" },
     labels: ['academy'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -28683,7 +28689,7 @@ Chemie má v Praze mnohem delší historii než tahle budova. Když se roku 1806
     // Rarity 'rare' is my own pick.
     name: 'Vršovice Rail Depot',
     slug: 'depo-praha-vrsovice',
-    localizedNames: { cz: 'Depo kolejových vozidel Praha-Vršovice', zh: '布拉格-弗尔绍维采机务段' },
+    localizedNames: { cz: 'Depo kolejových vozidel Praha-Vršovice', zh: '布拉格-弗尔绍维采机务段', de: "Bahnbetriebswerk Wrschowitz" },
     labels: ['transport'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -28724,7 +28730,7 @@ Depo postavily v 80. letech 19. století c. k. rakouské státní dráhy spolu s
     // the nearest station by the coordinates. Rarity 'common' is my own pick.
     name: 'Jaroslav Heyrovský Grammar School',
     slug: 'gymnazium-jaroslava-heyrovskeho',
-    localizedNames: { cz: 'Gymnázium Jaroslava Heyrovského', zh: '雅罗斯拉夫·海罗夫斯基中学' },
+    localizedNames: { cz: 'Gymnázium Jaroslava Heyrovského', zh: '雅罗斯拉夫·海罗夫斯基中学', de: "Jaroslav-Heyrovský-Gymnasium" },
     labels: ['academy'],
     district: 'Praha 13',
     quarter: 'Stodůlky',
@@ -28768,7 +28774,7 @@ Na pražské poměry je škola mladá. Založilo ji ministerstvo školství v ú
     // Exhibition of Architectural Works, 2006 alterations).
     name: 'House of Living Culture',
     slug: 'dum-bytove-kultury',
-    localizedNames: { cz: 'Dům bytové kultury', zh: '居住文化之家' },
+    localizedNames: { cz: 'Dům bytové kultury', zh: '居住文化之家', de: "Haus der Wohnkultur" },
     labels: ['commercial', 'communism'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -28811,7 +28817,7 @@ Budova je dílem Věry Machoninové, jedné z nejvýznamnějších českých arc
     // stop 12 (robbers in Vidrholec from the 12th century).
     name: 'East Pole of Prague',
     slug: 'vychodni-pol-prahy',
-    localizedNames: { cz: 'Východní pól Prahy', zh: '布拉格东极' },
+    localizedNames: { cz: 'Východní pól Prahy', zh: '布拉格东极', de: "Ostpol Prags" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 21',
     quarter: 'Újezd nad Lesy',
@@ -28857,7 +28863,7 @@ Je to jeden ze čtyř „pražských pólů“, nejvzdálenějších bodů územ
     // Savoy).
     name: 'Kolovraty',
     slug: 'kolovraty',
-    localizedNames: { cz: 'Kolovraty', zh: '科洛夫拉蒂' },
+    localizedNames: { cz: 'Kolovraty', zh: '科洛夫拉蒂', de: "Kolovraty" },
     labels: ['village-and-town'],
     district: 'Praha 22',
     quarter: 'Kolovraty',
@@ -28900,7 +28906,7 @@ Název Kolovraty znamená prostě „ves Kolovratů“. Rod pánů z Kolowrat je
     // Nedvězí).
     name: 'Prague 22 Town Hall',
     slug: 'radnice-praha-22',
-    localizedNames: { cz: 'Radnice Prahy 22', zh: '布拉格22区政府大楼' },
+    localizedNames: { cz: 'Radnice Prahy 22', zh: '布拉格22区政府大楼', de: "Rathaus Prag 22" },
     labels: ['municipal'],
     district: 'Praha 22',
     quarter: 'Uhříněves',
@@ -28952,7 +28958,7 @@ Je to místo bývalého uhříněveského cukrovaru. Otevřel se roku 1868, v do
     // 1719, in the game park).
     name: 'Uhříněves',
     slug: 'uhrineves',
-    localizedNames: { cz: 'Uhříněves', zh: '乌赫日涅维斯' },
+    localizedNames: { cz: 'Uhříněves', zh: '乌赫日涅维斯', de: "Uhříněves" },
     labels: ['village-and-town', 'transport'],
     district: 'Praha 22',
     quarter: 'Uhříněves',
@@ -28996,7 +29002,7 @@ Poprvé se objevuje kolem roku 1227 jako ves kláštera sv. Jiří na Pražském
     // (1549) — widely documented.
     name: 'Church of All Saints (Uhříněves)',
     slug: 'kostel-vsech-svatych-uhrineves',
-    localizedNames: { cz: 'Kostel Všech svatých (Uhříněves)', zh: '乌赫日涅维斯万圣教堂' },
+    localizedNames: { cz: 'Kostel Všech svatých (Uhříněves)', zh: '乌赫日涅维斯万圣教堂', de: "Allerheiligenkirche (Uhříněves)" },
     labels: ['church', 'baroque'],
     district: 'Praha 22',
     quarter: 'Uhříněves',
@@ -29040,7 +29046,7 @@ Kostel vznikl v letech 1740 až 1743 na místě menšího staršího kostela pod
     // Lutheran and Reformed churches) — widely documented.
     name: 'Evangelical Church (Uhříněves)',
     slug: 'evangelicky-kostel-uhrineves',
-    localizedNames: { cz: 'Sbor ČCE Uhříněves', zh: '乌赫日涅维斯福音教会礼拜堂' },
+    localizedNames: { cz: 'Sbor ČCE Uhříněves', zh: '乌赫日涅维斯福音教会礼拜堂', de: "Evangelische Kirche (Uhříněves)" },
     labels: ['church'],
     district: 'Praha 22',
     quarter: 'Uhříněves',
@@ -29085,7 +29091,7 @@ Patří Českobratrské církvi evangelické, která vznikla v prosinci 1918, je
     // memorial box placed in the foundation).
     name: 'Hájek',
     slug: 'hajek-u-uhrinevsi',
-    localizedNames: { cz: 'Hájek u Uhříněvsi', zh: '哈耶克' },
+    localizedNames: { cz: 'Hájek u Uhříněvsi', zh: '哈耶克', de: "Hájek" },
     labels: ['village-and-town', 'nature'],
     district: 'Praha 22',
     quarter: 'Hájek u Uhříněvsi',
@@ -29134,7 +29140,7 @@ Ves se poprvé objevuje v písemnostech roku 1313 jako „in Hayka“. Od roku 1
     // with children in the 1980s; knight of the Order of Franz Joseph).
     name: 'Villa Na Zámečku',
     slug: 'vila-na-zamecku-uhrineves',
-    localizedNames: { cz: 'Vila Na Zámečku', zh: 'Na Zámečku别墅' },
+    localizedNames: { cz: 'Vila Na Zámečku', zh: 'Na Zámečku别墅', de: "Villa Na Zámečku" },
     labels: ['villa', 'historicism'],
     district: 'Praha 22',
     quarter: 'Uhříněves',
@@ -29175,7 +29181,7 @@ Lichtenštejnové vlastnili Uhříněves od roku 1622, knížata ale měla mnohe
     // installation, contradicting Wikipedia, so the card gives no date for it.
     name: 'West Pole of Prague',
     slug: 'zapadni-pol-prahy',
-    localizedNames: { cz: 'Západní pól Prahy', zh: '布拉格西极' },
+    localizedNames: { cz: 'Západní pól Prahy', zh: '布拉格西极', de: "Westpol Prags" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Ruzyně',
@@ -29225,7 +29231,7 @@ Je to jeden ze čtyř „pražských pólů“, nejvzdálenějších bodů územ
     // 1383) — widely documented.
     name: 'Koloděje Chateau',
     slug: 'zamek-kolodeje',
-    localizedNames: { cz: 'Zámek Koloděje', zh: '科洛杰耶城堡' },
+    localizedNames: { cz: 'Zámek Koloděje', zh: '科洛杰耶城堡', de: "Schloss Koloděje" },
     labels: ['chateau', 'classicism'],
     district: 'Praha 21',
     quarter: 'Koloděje',
@@ -29267,7 +29273,7 @@ Začínal jako tvrz, která hlídala starou cestu z Prahy na Moravu, a v písemn
     // church; cultural monument 41252/1-1985; repaired 2002–2003).
     name: 'Church of the Exaltation of the Holy Cross (Koloděje)',
     slug: 'kostel-povyseni-svateho-krize-kolodeje',
-    localizedNames: { cz: 'Kostel Povýšení svatého Kříže (Koloděje)', zh: '科洛杰耶圣十字架升高教堂' },
+    localizedNames: { cz: 'Kostel Povýšení svatého Kříže (Koloděje)', zh: '科洛杰耶圣十字架升高教堂', de: "Kreuzerhöhungskirche (Koloděje)" },
     labels: ['church', 'classicism'],
     district: 'Praha 21',
     quarter: 'Koloděje',
@@ -29313,7 +29319,7 @@ Příběh začíná v sousedním Újezdě nad Lesy. Jeho farní kostel sv. Barto
     // nearly 50,000 Jews to Łódź and Terezín; last transport Jan 1945).
     name: 'Gate of No Return',
     slug: 'brana-nenavratna',
-    localizedNames: { cz: 'Brána nenávratna', zh: '不归之门' },
+    localizedNames: { cz: 'Brána nenávratna', zh: '不归之门', de: "Tor ohne Wiederkehr" },
     labels: ['monument', 'world-wars'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -29358,7 +29364,7 @@ Od října 1941 do ledna 1945 odtud odjelo přes sedmdesát transportů, které 
     // showroom and a shop; corner of Komunardů and Přístavní).
     name: 'Jungle Terrace (Komunardů XXXV)',
     slug: 'komunardu-xxxv',
-    localizedNames: { cz: 'Komunardů XXXV', zh: '丛林露台' },
+    localizedNames: { cz: 'Komunardů XXXV', zh: '丛林露台', de: "Dschungelterrasse (Komunardů XXXV)" },
     labels: ['contemporary'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -29403,7 +29409,7 @@ Stojí na rohu ulic Komunardů a Přístavní a zaplňuje mezeru, kterou tu nech
     // en.wikipedia "Běchovice – Prague Race" (first run 27 May 1897).
     name: 'Na Staré poště Inn (Běchovice)',
     slug: 'hostinec-na-stare-poste-bechovice',
-    localizedNames: { cz: 'Hostinec Na Staré poště (Běchovice)', zh: '别霍维采老驿站客栈' },
+    localizedNames: { cz: 'Hostinec Na Staré poště (Běchovice)', zh: '别霍维采老驿站客栈', de: "Gasthaus Na Staré poště (Běchovice)" },
     labels: ['restaurants-and-cafes', 'cultural', 'classicism'],
     district: 'Praha 21',
     quarter: 'Běchovice',
@@ -29455,7 +29461,7 @@ Pak v polovině 19. století přijela železnice a čerstvé koně už nikdo nep
     // same name, not this one.
     name: 'Church of the Assumption of the Virgin Mary (Dolní Počernice)',
     slug: 'kostel-nanebevzeti-panny-marie-dolni-pocernice',
-    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie (Dolní Počernice)', zh: '多尔尼波切尔尼采圣母升天教堂' },
+    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie (Dolní Počernice)', zh: '多尔尼波切尔尼采圣母升天教堂', de: "Mariä-Himmelfahrt-Kirche (Dolní Počernice)" },
     labels: ['church', 'romanesque'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -29505,7 +29511,7 @@ V roce 2004 se pod pozdějšími vrstvami objevily nástěnné malby ze 13. stol
     // apart from the herd and defended even against passing birds).
     name: 'European Bison Enclosure (Dolní Počernice)',
     slug: 'vybeh-pro-zubry-dolni-pocernice',
-    localizedNames: { cz: 'Výběh pro zubry (Dolní Počernice)', zh: '多尔尼波切尔尼采欧洲野牛围场' },
+    localizedNames: { cz: 'Výběh pro zubry (Dolní Počernice)', zh: '多尔尼波切尔尼采欧洲野牛围场', de: "Wisentgehege (Dolní Počernice)" },
     labels: ['nature', 'park', 'hidden-gem'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -29550,7 +29556,7 @@ Dovnitř se nesmí, ale přes plot je vidět ze dvou vyhlídkových plošin na s
     // the-last-man-on-sion-1437.
     name: 'Statue of Jan Roháč of Dubá',
     slug: 'socha-jana-rohace-z-dube',
-    localizedNames: { cz: 'Socha Jana Roháče z Dubé', zh: '杜巴的扬·罗哈奇雕像' },
+    localizedNames: { cz: 'Socha Jana Roháče z Dubé', zh: '杜巴的扬·罗哈奇雕像', de: "Statue des Jan Roháč von Dubá" },
     labels: ['monument', 'sculpture', 'medieval', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Liboc',
@@ -29601,7 +29607,7 @@ Socha je dílem sochaře Aloise Sopra a pochází z roku 1960. Nejprve stála u 
     // the 1920s–40s).
     name: 'Klánovice',
     slug: 'klanovice',
-    localizedNames: { cz: 'Klánovice', zh: '克拉诺维采' },
+    localizedNames: { cz: 'Klánovice', zh: '克拉诺维采', de: "Klánovice" },
     labels: ['village-and-town', 'nature'],
     district: 'Praha 21',
     quarter: 'Klánovice',
@@ -29650,7 +29656,7 @@ Nejlepší léta zažily ve 20. a 30. letech. Architekt Rudolf Utěšil v roce 1
     // "kostelík").
     name: 'Church of the Assumption of the Virgin Mary (Klánovice)',
     slug: 'kostel-nanebevzeti-panny-marie-klanovice',
-    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie (Klánovice)', zh: '克拉诺维采圣母升天教堂' },
+    localizedNames: { cz: 'Kostel Nanebevzetí Panny Marie (Klánovice)', zh: '克拉诺维采圣母升天教堂', de: "Mariä-Himmelfahrt-Kirche (Klánovice)" },
     labels: ['church', 'historicism', 'hidden-gem'],
     district: 'Praha 21',
     quarter: 'Klánovice',
@@ -29690,7 +29696,7 @@ Vedle kostela stojí pomník s vlastním malým příběhem. Po roce 1918 tu vzn
     // Town folded into the castle card per the one-card-per-town rule.
     name: 'Strakonice Castle',
     slug: 'hrad-strakonice',
-    localizedNames: { cz: 'Hrad Strakonice', zh: '斯特拉科尼采城堡' },
+    localizedNames: { cz: 'Hrad Strakonice', zh: '斯特拉科尼采城堡', de: "Burg Strakonitz" },
     labels: ['castle and fortress', 'gothic', 'outside'],
     coordinates: { lat: 49.25837508169435, lng: 13.902722247302489 },
     rarity: 'superior',
@@ -29727,7 +29733,7 @@ Nejstarší části jsou románské. Kostel sv. Prokopa se začal stavět ve dva
     // link from the-hussite-regent-1450 (the battle of Rokycany, 4 June 1450).
     name: 'Rokycany',
     slug: 'rokycany',
-    localizedNames: { cz: 'Rokycany', zh: '罗基察尼' },
+    localizedNames: { cz: 'Rokycany', zh: '罗基察尼', de: "Rokitzan" },
     labels: ['village-and-town', 'medieval', 'outside'],
     coordinates: { lat: 49.74251395719867, lng: 13.59622032624864 },
     rarity: 'rare',
@@ -29761,7 +29767,7 @@ Rokycany se poprvé připomínají roku 1110 jako statek pražských biskupů a 
     // novinky.cz 25.7.2026.
     name: 'United Europe Fountain',
     slug: 'fontana-sjednocena-evropa',
-    localizedNames: { cz: 'Fontána Sjednocená Evropa', zh: '统一欧洲喷泉' },
+    localizedNames: { cz: 'Fontána Sjednocená Evropa', zh: '统一欧洲喷泉', de: "Brunnen Vereintes Europa" },
     labels: ['fountain', 'sculpture', 'communism'],
     district: 'Praha 3',
     quarter: 'Vinohrady',
@@ -29797,7 +29803,7 @@ Ne všichni byli spokojení. Šedivý řekl, že jeho větrací šachtu metra z 
     // user-supplied), for the Vladislaus II arc of rule-of-the-lords.
     name: 'Vladislav Hall',
     slug: 'vladislavsky-sal',
-    localizedNames: { cz: 'Vladislavský sál', zh: '弗拉迪斯拉夫大厅' },
+    localizedNames: { cz: 'Vladislavský sál', zh: '弗拉迪斯拉夫大厅', de: "Wladislawsaal" },
     labels: ['palace', 'gothic'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -29836,7 +29842,7 @@ Byl postaven pro okázalost a pro davy. Konaly se tu korunovační hostiny, ryt�
     // The former 1932 café of the Štvanice winter stadium, now a club.
     name: 'Fuchs2',
     slug: 'fuchs2',
-    localizedNames: { cz: 'Fuchs2', zh: 'Fuchs2俱乐部' },
+    localizedNames: { cz: 'Fuchs2', zh: 'Fuchs2俱乐部', de: "Fuchs2" },
     labels: ['cultural', 'functionalism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -29875,7 +29881,7 @@ Kavárna si mezitím našla druhou kariéru. Od 80. let byla diskotékou, v dob�
     // Prague's oldest protected area (1951), an 18th-century Černín pheasantry.
     name: 'Satalice Pheasantry',
     slug: 'bazantnice-v-satalicich',
-    localizedNames: { cz: 'Bažantnice v Satalicích', zh: '萨塔利采雉苑' },
+    localizedNames: { cz: 'Bažantnice v Satalicích', zh: '萨塔利采雉苑', de: "Fasanerie Satalice" },
     labels: ['nature', 'park'],
     district: 'Praha 19',
     quarter: 'Satalice',
@@ -29912,7 +29918,7 @@ Skutečným pokladem lesa je dnes jeho stáří. Na centrální louce stojí tř
   {
     name: '"Humanita" by Jan Štursa',
     slug: 'humanita-jan-stursa',
-    localizedNames: { cz: 'Humanita (Jan Štursa)', zh: '扬·什图尔萨《人道》' },
+    localizedNames: { cz: 'Humanita (Jan Štursa)', zh: '扬·什图尔萨《人道》', de: "Humanita (Jan Štursa)" },
     labels: ['sculpture', 'cultural'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -29947,7 +29953,7 @@ Most, pojmenovaný po staviteli a mecenáši Josefu Hlávkovi, byl otevřen roku
   {
     name: 'Kačina Chateau',
     slug: 'zamek-kacina',
-    localizedNames: { cz: 'Zámek Kačina', zh: '卡奇纳宫' },
+    localizedNames: { cz: 'Zámek Kačina', zh: '卡奇纳宫', de: "Schloss Kačina" },
     labels: ['chateau', 'museum', 'classicism', 'outside'],
     coordinates: { lat: 49.98178545680198, lng: 15.345857168482258 },
     rarity: 'epic',
@@ -29962,7 +29968,7 @@ Most, pojmenovaný po staviteli a mecenáši Josefu Hlávkovi, byl otevřen roku
   {
     name: 'Jáchymov',
     slug: 'jachymov',
-    localizedNames: { cz: 'Jáchymov', zh: '雅希莫夫' },
+    localizedNames: { cz: 'Jáchymov', zh: '雅希莫夫', de: "St. Joachimsthal" },
     labels: ['village-and-town', 'museum', 'early-modern', 'communism', 'outside'],
     coordinates: { lat: 50.371382099758314, lng: 12.913736139328154 },
     rarity: 'epic',
@@ -29981,7 +29987,7 @@ Most, pojmenovaný po staviteli a mecenáši Josefu Hlávkovi, byl otevřen roku
     // to the chapel itself.
     name: 'Chapel of St. Anne (Satalice)',
     slug: 'kaple-sv-anny-satalice',
-    localizedNames: { cz: 'Kaple svaté Anny (Satalice)', zh: '圣安娜小礼拜堂（萨塔利采）' },
+    localizedNames: { cz: 'Kaple svaté Anny (Satalice)', zh: '圣安娜小礼拜堂（萨塔利采）', de: "St.-Anna-Kapelle (Satalice)" },
     labels: ['church', 'baroque'],
     district: 'Praha 19',
     quarter: 'Satalice',
@@ -30021,7 +30027,7 @@ Dnešní kaple pochází asi z roku 1730 a připisuje se Kiliánu Ignáci Dientz
     // keeps to the town's story and only touches on those.
     name: 'Radotín',
     slug: 'radotin',
-    localizedNames: { cz: 'Radotín', zh: '拉多丁' },
+    localizedNames: { cz: 'Radotín', zh: '拉多丁', de: "Radotín" },
     labels: ['village-and-town'],
     district: 'Praha 16',
     quarter: 'Radotín',
@@ -30060,7 +30066,7 @@ Radotín se stal městem roku 1967 a 1. července 1974 byl připojen k Praze. Od
     // the village card.
     name: 'Church of the Beheading of St. John the Baptist (Ořech)',
     slug: 'kostel-steti-sv-jana-krtitele-orech',
-    localizedNames: { cz: 'Kostel Stětí sv. Jana Křtitele (Ořech)', zh: '施洗约翰斩首教堂（奥热赫）' },
+    localizedNames: { cz: 'Kostel Stětí sv. Jana Křtitele (Ořech)', zh: '施洗约翰斩首教堂（奥热赫）', de: "Johannes-Enthauptung-Kirche (Ořech)" },
     labels: ['church', 'baroque', 'outside'],
     coordinates: { lat: 50.02163389855663, lng: 14.296435771359716 },
     rarity: 'rare',
@@ -30095,7 +30101,7 @@ Proslavil farnost Jindřich Šimon Baar, který tu byl farářem v letech 1895�
     // also described on `park-krejcarek`; this card keeps to the tunnel.
     name: 'Old Vítkov Tunnel',
     slug: 'stary-vitkovsky-tunel',
-    localizedNames: { cz: 'Starý vítkovský tunel', zh: '老维特科夫隧道' },
+    localizedNames: { cz: 'Starý vítkovský tunel', zh: '老维特科夫隧道', de: "Alter Vítkov-Tunnel" },
     labels: ['transport', 'underground', 'hidden-gem'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -30134,7 +30140,7 @@ Původně se počítalo s tím, že se starý tunel prostě zazdí. Místo toho 
     // is the village core as a whole.
     name: 'Old Hostivař',
     slug: 'stara-hostivar',
-    localizedNames: { cz: 'Stará Hostivař', zh: '老霍斯蒂瓦日' },
+    localizedNames: { cz: 'Stará Hostivař', zh: '老霍斯蒂瓦日', de: "Alt-Hostivař" },
     labels: ['village-and-town'],
     district: 'Praha 15',
     quarter: 'Hostivař',
@@ -30169,7 +30175,7 @@ K Velké Praze byla Hostivař připojena 1. ledna 1922 a agrární politik Anton
   {
     name: 'Forum Karlín',
     slug: 'forum-karlin',
-    localizedNames: { cz: 'Forum Karlín', zh: '卡林论坛' },
+    localizedNames: { cz: 'Forum Karlín', zh: '卡林论坛', de: "Forum Karlín" },
     labels: ['cultural', 'factory', 'contemporary'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -30204,7 +30210,7 @@ Sál se otevřel roku 2014 koncertem Nine Inch Nails a od té doby tu hráli Kin
   {
     name: 'Czech Radio Central Bohemia',
     slug: 'cesky-rozhlas-stredni-cechy',
-    localizedNames: { cz: 'Český rozhlas Střední Čechy', zh: '捷克广播电台中波希米亚台' },
+    localizedNames: { cz: 'Český rozhlas Střední Čechy', zh: '捷克广播电台中波希米亚台', de: "Tschechischer Rundfunk Mittelböhmen" },
     labels: ['municipal', 'communism', 'art-nouveau'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -30239,7 +30245,7 @@ Budova byla otevřena 1. května 1911 jako karlínský Národní dům, společen
   {
     name: 'Kejř Mill',
     slug: 'kejruv-mlyn',
-    localizedNames: { cz: 'Kejřův mlýn', zh: '凯日磨坊' },
+    localizedNames: { cz: 'Kejřův mlýn', zh: '凯日磨坊', de: "Kejř-Mühle" },
     labels: ['mill', 'baroque', 'hidden-gem'],
     district: 'Praha 9',
     quarter: 'Hloubětín',
@@ -30274,7 +30280,7 @@ Jméno má po Josefu Kejřovi, který mlýn převzal roku 1912 a od roku 1917 ho
   {
     name: 'Chinese Pavilion at Cibulka',
     slug: 'cinsky-pavilon-cibulka',
-    localizedNames: { cz: 'Čínský pavilon', zh: '齐布尔卡中国亭' },
+    localizedNames: { cz: 'Čínský pavilon', zh: '齐布尔卡中国亭', de: "Chinesischer Pavillon (Cibulka)" },
     labels: ['park', 'classicism', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Košíře',
@@ -30309,7 +30315,7 @@ Biskup zemřel roku 1826 a usedlost brzy vyhořela a začala chátrat. Koncem 20
   {
     name: "Children's Island",
     slug: 'detsky-ostrov',
-    localizedNames: { cz: 'Dětský ostrov', zh: '儿童岛' },
+    localizedNames: { cz: 'Dětský ostrov', zh: '儿童岛', de: "Kinderinsel" },
     labels: ['island', 'park', 'nature'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -30344,7 +30350,7 @@ Dnešní velikosti, skoro 14 000 metrů čtverečních, dosáhl ostrov v letech 
   {
     name: 'Franciscan Garden',
     slug: 'frantiskanska-zahrada',
-    localizedNames: { cz: 'Františkánská zahrada', zh: '方济各会花园' },
+    localizedNames: { cz: 'Františkánská zahrada', zh: '方济各会花园', de: "Franziskanergarten" },
     labels: ['park', 'baroque', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30379,7 +30385,7 @@ Po roce 1989 se klášter vrátil františkánům, zahrada ale zůstala Praze 1,
   {
     name: 'Petrská Tower',
     slug: 'petrska-vez',
-    localizedNames: { cz: 'Petrská věž', zh: '圣彼得钟楼' },
+    localizedNames: { cz: 'Petrská věž', zh: '圣彼得钟楼', de: "Petersturm" },
     labels: ['tower', 'gothic'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30414,7 +30420,7 @@ Zvonice je středem Petrské čtvrti, tiché enklávy starých domů mezi Na Po�
   {
     name: 'Czech Musicians',
     slug: 'cesti-muzikanti',
-    localizedNames: { cz: 'Čeští muzikanti', zh: '捷克乐手' },
+    localizedNames: { cz: 'Čeští muzikanti', zh: '捷克乐手', de: "Tschechische Musikanten" },
     labels: ['sculpture', 'fountain', 'cultural'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30449,7 +30455,7 @@ Ne každého si získali. Roku 2003 je výtvarník Milan Knížák, tehdy ředit
   {
     name: 'Těšnov Park',
     slug: 'park-tesnov',
-    localizedNames: { cz: 'Park Těšnov', zh: '泰什诺夫公园' },
+    localizedNames: { cz: 'Park Těšnov', zh: '泰什诺夫公园', de: "Park Těšnov" },
     labels: ['park', 'communism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -30484,7 +30490,7 @@ Zbyl tento park, který je upřímně spíš prázdná parcela porostlá zelení
   {
     name: 'Bílá labuť Department Store',
     slug: 'bila-labut',
-    localizedNames: { cz: 'Obchodní dům Bílá labuť', zh: '白天鹅百货' },
+    localizedNames: { cz: 'Obchodní dům Bílá labuť', zh: '白天鹅百货', de: "Kaufhaus Bílá labuť" },
     labels: ['commercial', 'functionalism', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30519,7 +30525,7 @@ Otevřel se v březnu 1939, jen pár dní poté, co 15. března vstoupila do Pra
   {
     name: 'Sugar Industry Palace',
     slug: 'cukrovarnicky-palac',
-    localizedNames: { cz: 'Cukrovarnický palác', zh: '制糖业宫' },
+    localizedNames: { cz: 'Cukrovarnický palác', zh: '制糖业宫', de: "Palais der Zuckerindustrie" },
     labels: ['commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30554,7 +30560,7 @@ Po roce 1945 palác připadl ministerstvu výživy. Roku 1968 tu zasedalo Národ
   {
     name: 'North-South Arterial Road',
     slug: 'severojizni-magistrala',
-    localizedNames: { cz: 'Severojižní magistrála', zh: '南北干道' },
+    localizedNames: { cz: 'Severojižní magistrála', zh: '南北干道', de: "Nord-Süd-Magistrale (Wilsonova)" },
     labels: ['transport', 'communism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -30591,7 +30597,7 @@ Od té doby se město přou, co s ní. Studie dánského urbanisty Jana Gehla, s
   {
     name: 'Slavonic House Garden',
     slug: 'zahrada-slovanskeho-domu',
-    localizedNames: { cz: 'Zahrada Slovanského domu', zh: '斯拉夫大厦花园' },
+    localizedNames: { cz: 'Zahrada Slovanského domu', zh: '斯拉夫大厦花园', de: "Garten des Slawischen Hauses" },
     labels: ['park', 'baroque', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30626,7 +30632,7 @@ Palác mnohokrát změnil majitele. Roku 1799 v něm sídlil hlavní stan ruské
   {
     name: 'Statue of the Vltava',
     slug: 'socha-vltavy',
-    localizedNames: { cz: 'Socha Vltavy', zh: '伏尔塔瓦河雕像' },
+    localizedNames: { cz: 'Socha Vltavy', zh: '伏尔塔瓦河雕像', de: "Moldau-Statue" },
     labels: ['sculpture', 'national-revival'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -30661,7 +30667,7 @@ Kolem pilíře stojí čtyři menší dívky, které představují hlavní pří
   {
     name: "St. Hubert's Lane",
     slug: 'ulicka-sv-huberta',
-    localizedNames: { cz: 'Ulička sv. Huberta', zh: '圣胡贝特小巷' },
+    localizedNames: { cz: 'Ulička sv. Huberta', zh: '圣胡贝特小巷', de: "St.-Hubertus-Gasse" },
     labels: ['street', 'contemporary', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30696,7 +30702,7 @@ Jméno připomíná hraběte Františka Antonína Šporka, velkého barokního m
   {
     name: 'Premium Outlet Prague Airport',
     slug: 'premium-outlet-prague-airport',
-    localizedNames: { cz: 'Premium Outlet Prague Airport', zh: '布拉格机场高级奥特莱斯' },
+    localizedNames: { cz: 'Premium Outlet Prague Airport', zh: '布拉格机场高级奥特莱斯', de: "Premium Outlet Prague Airport" },
     labels: ['contemporary', 'outside'],
     coordinates: { lat: 50.12559265933989, lng: 14.280926360760667 },
     rarity: 'common',
@@ -30723,7 +30729,7 @@ Centrum postavil španělský developer Neinver a otevřelo se pod jménem Pragu
   {
     name: 'Prague Castle Touch Model',
     slug: 'hapticky-model-prazskeho-hradu',
-    localizedNames: { cz: 'Haptický model Pražského hradu', zh: '布拉格城堡触摸模型' },
+    localizedNames: { cz: 'Haptický model Pražského hradu', zh: '布拉格城堡触摸模型', de: "Tastmodell der Prager Burg" },
     labels: ['sculpture', 'contemporary', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -30752,7 +30758,7 @@ Model vznikl pro nevidomé a slabozraké, aby si mohli ohmatat tvar stavby, na k
   {
     name: 'Prosek Rocks Viewpoint',
     slug: 'prosecka-vyhlidka',
-    localizedNames: { cz: 'Prosecká vyhlídka', zh: '普罗塞克观景台' },
+    localizedNames: { cz: 'Prosecká vyhlídka', zh: '普罗塞克观景台', de: "Aussichtspunkt Proseker Felsen" },
     labels: ['viewpoint', 'nature', 'geology', 'hidden-gem'],
     district: 'Praha 9',
     quarter: 'Prosek',
@@ -30781,7 +30787,7 @@ Sráz tvoří Prosecké skály, přírodní památka od roku 1968. Pískovec se 
   {
     name: 'Štefánik Observatory',
     slug: 'stefanikova-hvezdarna',
-    localizedNames: { cz: 'Štefánikova hvězdárna', zh: '什特凡尼克天文台' },
+    localizedNames: { cz: 'Štefánikova hvězdárna', zh: '什特凡尼克天文台', de: "Štefánik-Sternwarte" },
     labels: ['cultural', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -30816,7 +30822,7 @@ V hlavní kopuli stojí Königův dvojitý astrograf, který vyrobila firma Zeis
   {
     name: 'Plečnik Viewpoint',
     slug: 'plecnikova-vyhlidka',
-    localizedNames: { cz: 'Plečnikova vyhlídka', zh: '普列赤尼克观景台' },
+    localizedNames: { cz: 'Plečnikova vyhlídka', zh: '普列赤尼克观景台', de: "Plečnik-Aussichtspunkt" },
     labels: ['viewpoint', 'nature', 'park', 'world-wars', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -30845,7 +30851,7 @@ Terasa patří k zahradě Na Valech, kterou ve 20. letech pro prezidenta Masaryk
   {
     name: 'Slavata Obelisk',
     slug: 'slavatuv-obelisk',
-    localizedNames: { cz: 'Slavatův obelisk', zh: '斯拉瓦塔方尖碑' },
+    localizedNames: { cz: 'Slavatův obelisk', zh: '斯拉瓦塔方尖碑', de: "Slavata-Obelisk" },
     labels: ['monument', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -30874,7 +30880,7 @@ Toho rána vtrhli protestantští stavové, rozzlobení, že Habsburkové poruš
   {
     name: 'Lázně Toušeň',
     slug: 'lazne-tousen',
-    localizedNames: { cz: 'Lázně Toušeň', zh: '图什尼温泉镇' },
+    localizedNames: { cz: 'Lázně Toušeň', zh: '图什尼温泉镇', de: "Lázně Toušeň" },
     labels: ['city', 'hidden-gem', 'outside'],
     coordinates: { lat: 50.169365013506074, lng: 14.716462889971236 },
     wikipediaUrl: 'https://cs.wikipedia.org/wiki/L%C3%A1zn%C4%9B_Tou%C5%A1e%C5%88',
@@ -30905,7 +30911,7 @@ Netrvalo to dlouho. Roku 1547 panství připadlo koruně a za třicetileté vál
   {
     name: 'Sternberg Palace (Malá Strana)',
     slug: 'sternbersky-palac-mala-strana',
-    localizedNames: { cz: 'Šternberský palác (Malá Strana)', zh: '什切尔恩贝格宫（小城）' },
+    localizedNames: { cz: 'Šternberský palác (Malá Strana)', zh: '什切尔恩贝格宫（小城）', de: "Palais Sternberg (Kleinseite)" },
     labels: ['palace', 'baroque', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -30941,7 +30947,7 @@ Koncem 18. století se palác stal místem učenců: roku 1770 tu vznikla soukro
   {
     name: 'Black Tower',
     slug: 'cerna-vez-prazsky-hrad',
-    localizedNames: { cz: 'Černá věž', zh: '黑塔' },
+    localizedNames: { cz: 'Černá věž', zh: '黑塔', de: "Schwarzer Turm" },
     labels: ['tower', 'romanesque', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -30976,7 +30982,7 @@ Věž je vysoká asi 26 metrů, zdi má silné až tři metry a je jedinou úpln
   {
     name: 'White Tower',
     slug: 'bila-vez-prazsky-hrad',
-    localizedNames: { cz: 'Bílá věž', zh: '白塔' },
+    localizedNames: { cz: 'Bílá věž', zh: '白塔', de: "Weißer Turm" },
     labels: ['tower', 'gothic', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31011,7 +31017,7 @@ Uvnitř byla v přízemí mučírna, ze které vedla šachta do dolního vězen�
   {
     name: 'Březnice Castle',
     slug: 'zamek-breznice',
-    localizedNames: { cz: 'Zámek Březnice', zh: '布热兹尼采城堡' },
+    localizedNames: { cz: 'Zámek Březnice', zh: '布热兹尼采城堡', de: "Schloss Bresnitz" },
     labels: ['chateau', 'renaissance', 'outside'],
     coordinates: { lat: 49.55763326583221, lng: 13.956413123396961 },
     wikipediaUrl: 'https://cs.wikipedia.org/wiki/B%C5%99eznice_(z%C3%A1mek)',
@@ -31042,7 +31048,7 @@ Od roku 1945 patří zámek státu a Národní památkový ústav ho obnovil sm�
   {
     name: 'Malostranská beseda (Old Lesser Town Hall)',
     slug: 'malostranska-beseda',
-    localizedNames: { cz: 'Malostranská beseda', zh: '小城议事厅（旧小城市政厅）' },
+    localizedNames: { cz: 'Malostranská beseda', zh: '小城议事厅（旧小城市政厅）', de: "Malostranská beseda (Altes Kleinseitner Rathaus)" },
     labels: ['theatre', 'renaissance', 'municipal', 'cultural'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -31091,7 +31097,7 @@ Od poloviny 19. století v ní sídlila Malostranská beseda, vlastenecký spole
   {
     name: 'Statue of Rabbi Löw',
     slug: 'socha-rabiho-lowa',
-    localizedNames: { cz: 'Socha rabiho Löwa', zh: '罗乌拉比像' },
+    localizedNames: { cz: 'Socha rabiho Löwa', zh: '罗乌拉比像', de: "Rabbi-Löw-Statue" },
     labels: ['monument', 'sculpture', 'art-nouveau', 'jewish'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -31135,7 +31141,7 @@ Rabi Löw, který zemřel roku 1609, byl velký učenec; císař Rudolf II. ho r
   {
     name: 'House at the French Crown',
     slug: 'dum-u-francouzske-koruny',
-    localizedNames: { cz: 'Dům U Francouzské koruny', zh: '法兰西王冠之家' },
+    localizedNames: { cz: 'Dům U Francouzské koruny', zh: '法兰西王冠之家', de: "Haus zur Französischen Krone" },
     labels: ['house', 'early-modern', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -31178,7 +31184,7 @@ Doma to byla těžká léta. Roku 1611 mu zemřel malý syn a pak i manželka. P
   {
     name: 'Matthias Gate',
     slug: 'matyasova-brana',
-    localizedNames: { cz: 'Matyášova brána', zh: '马蒂亚斯门' },
+    localizedNames: { cz: 'Matyášova brána', zh: '马蒂亚斯门', de: "Matthiastor" },
     labels: ['gate', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31223,7 +31229,7 @@ Matyáš měl dobrý důvod chtít mít své jméno nad vchodem. Roku 1611 vzal 
   {
     name: 'Český Krumlov',
     slug: 'cesky-krumlov',
-    localizedNames: { cz: 'Český Krumlov', zh: '克鲁姆洛夫' },
+    localizedNames: { cz: 'Český Krumlov', zh: '克鲁姆洛夫', de: "Krumau" },
     labels: ['city', 'castle and fortress', 'chateau', 'renaissance', 'outside'],
     coordinates: { lat: 48.81066678772401, lng: 14.315045243434646 },
     rarity: 'expedition',
@@ -31262,7 +31268,7 @@ Po většinu svých dějin byl Krumlov německy mluvícím městem. Roku 1911 se
   {
     name: 'Deer Moat',
     slug: 'jeleni-prikop',
-    localizedNames: { cz: 'Jelení příkop', zh: '鹿沟' },
+    localizedNames: { cz: 'Jelení příkop', zh: '鹿沟', de: "Hirschgraben" },
     labels: ['park', 'nature', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31297,7 +31303,7 @@ Roku 1771, za Marie Terezie, byl most zasypán zemním náspem, dnešním Prašn
   {
     name: 'Babies (David Černý)',
     slug: 'miminka-kampa',
-    localizedNames: { cz: 'Miminka (David Černý)', zh: '婴儿（大卫·切尔尼）' },
+    localizedNames: { cz: 'Miminka (David Černý)', zh: '婴儿（大卫·切尔尼）', de: "Babys (David Černý)" },
     labels: ['sculpture'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -31332,7 +31338,7 @@ Bronzové verze se na Kampu dostaly roku 2008, sem na trávník vedle Musea Kamp
   {
     name: 'Ladronka',
     slug: 'ladronka',
-    localizedNames: { cz: 'Ladronka', zh: '拉德龙卡' },
+    localizedNames: { cz: 'Ladronka', zh: '拉德龙卡', de: "Ladronka" },
     labels: ['park', 'homestead'],
     district: 'Praha 6',
     quarter: 'Břevnov',
@@ -31367,7 +31373,7 @@ Dvacáté století k němu bylo kruté. Roku 1964 se stal kulturní památkou, a
   {
     name: 'Clam-Gallas Palace',
     slug: 'clam-gallasuv-palac',
-    localizedNames: { cz: 'Clam-Gallasův palác', zh: '克拉姆-加拉斯宫' },
+    localizedNames: { cz: 'Clam-Gallasův palác', zh: '克拉姆-加拉斯宫', de: "Palais Clam-Gallas" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -31402,7 +31408,7 @@ Byl to i dům hudby. Roku 1796 tu vystoupil Beethoven a Mozart tu prý hrál v r
   {
     name: 'Quo Vadis (David Černý)',
     slug: 'quo-vadis-trabant',
-    localizedNames: { cz: 'Quo vadis (David Černý)', zh: 'Quo Vadis 长腿特拉比' },
+    localizedNames: { cz: 'Quo vadis (David Černý)', zh: 'Quo Vadis 长腿特拉比', de: "Quo Vadis (David Černý)" },
     labels: ['sculpture', 'communism', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -31437,7 +31443,7 @@ První verzi vytvořil Černý v roce 1990 ze sklolaminátu a kovu a byla vystav
   {
     name: '27 Crosses on Old Town Square',
     slug: '27-krizu-staromestske-namesti',
-    localizedNames: { cz: '27 křížů na Staroměstském náměstí', zh: '老城广场上的二十七个十字' },
+    localizedNames: { cz: '27 křížů na Staroměstském náměstí', zh: '老城广场上的二十七个十字', de: "27 Kreuze am Altstädter Ring" },
     labels: ['monument', 'early-modern'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -31472,7 +31478,7 @@ Bílé kříže byly do dlažby vsazeny po druhé světové válce při opravě 
   {
     name: 'Frýdlant Castle',
     slug: 'hrad-a-zamek-frydlant',
-    localizedNames: { cz: 'Hrad a zámek Frýdlant', zh: '弗里德兰城堡' },
+    localizedNames: { cz: 'Hrad a zámek Frýdlant', zh: '弗里德兰城堡', de: "Burg und Schloss Friedland" },
     labels: ['castle and fortress', 'chateau', 'gothic', 'renaissance', 'outside'],
     coordinates: { lat: 50.9155922, lng: 15.0835903 },
     rarity: 'expedition',
@@ -31504,7 +31510,7 @@ Roku 1801 zpřístupnili Clam-Gallasové část hradu veřejnosti, a tak je Frý
   {
     name: 'Hradčanská Metro Station',
     slug: 'hradcanska-stanice-metra',
-    localizedNames: { cz: 'Hradčanská (stanice metra)', zh: '城堡区地铁站' },
+    localizedNames: { cz: 'Hradčanská (stanice metra)', zh: '城堡区地铁站', de: "Metrostation Hradčanská" },
     labels: ['transport', 'underground', 'communism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -31539,7 +31545,7 @@ Zajímavější je ale vestibul. Jeho stěny jsou obložené žlutou opukou s re
   {
     name: 'Hradčanská Office Center',
     slug: 'hradcanska-office-center',
-    localizedNames: { cz: 'Hradčanská Office Center', zh: '城堡区办公中心' },
+    localizedNames: { cz: 'Hradčanská Office Center', zh: '城堡区办公中心', de: "Hradčanská Office Center" },
     labels: ['commercial', 'brutalism'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -31573,7 +31579,7 @@ Podívat se vzhůru stojí hlavně kvůli architektuře. Je to pozdní brutalism
   {
     name: 'Vinok Sculpture (Ukraine Mothers)',
     slug: 'vinok-sculpture',
-    localizedNames: { cz: 'Socha Vinok (ukrajinským matkám)', zh: '花冠雕塑（致乌克兰母亲）' },
+    localizedNames: { cz: 'Socha Vinok (ukrajinským matkám)', zh: '花冠雕塑（致乌克兰母亲）', de: "Skulptur Vinok (Den ukrainischen Müttern)" },
     labels: ['sculpture', 'contemporary', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -31607,7 +31613,7 @@ Samotný vinok vznikl jako pohanská jarní ozdoba, kterou nosily dívky a mlad�
   {
     name: "Sophie Chotek's Fan",
     slug: 'vejir-zofie-chotkove',
-    localizedNames: { cz: 'Vějíř Žofie Chotkové', zh: '索菲·霍泰克之扇' },
+    localizedNames: { cz: 'Vějíř Žofie Chotkové', zh: '索菲·霍泰克之扇', de: "Fächer der Sophie Chotek" },
     labels: ['sculpture', 'contemporary', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Hradčany',
@@ -31642,7 +31648,7 @@ Právě ten vějíř si vybrala sochařka Martina Hozová, spoluautorem je Jan P
   {
     name: "President's House",
     slug: 'prezidentsky-domek',
-    localizedNames: { cz: 'Prezidentský domek', zh: '总统小屋' },
+    localizedNames: { cz: 'Prezidentský domek', zh: '总统小屋', de: "Präsidentenhäuschen" },
     labels: ['villa', 'communism'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31677,7 +31683,7 @@ Po něm přišli Zápotocký, Novotný, Svoboda a Husák, jeden komunistický pr
   {
     name: 'Chapel of the Holy Cross (Prague Castle)',
     slug: 'kaple-sv-krize-prazsky-hrad',
-    localizedNames: { cz: 'Kaple sv. Kříže (Pražský hrad)', zh: '圣十字小教堂（布拉格城堡）' },
+    localizedNames: { cz: 'Kaple sv. Kříže (Pražský hrad)', zh: '圣十字小教堂（布拉格城堡）', de: "Heilig-Kreuz-Kapelle (Prager Burg)" },
     labels: ['church', 'classicism'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31712,7 +31718,7 @@ Po velkou část nedávné doby ale kaple jako kaple vůbec nesloužila. V letec
   {
     name: 'New Provost Residence',
     slug: 'nove-probostvi',
-    localizedNames: { cz: 'Nové proboštství', zh: '新教长府' },
+    localizedNames: { cz: 'Nové proboštství', zh: '新教长府', de: "Neue Propstei" },
     labels: ['historicism', 'cafe'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31747,7 +31753,7 @@ Roku 2016 se vrátilo Metropolitní kapitule u sv. Víta. Rekonstrukce ateliéru
   {
     name: 'Carthusian Monastery of St. Bruno, Valdice',
     slug: 'kartuziansky-klaster-valdice',
-    localizedNames: { cz: 'Kartuziánský klášter svatého Bruna (Valdice)', zh: '瓦尔迪采圣布鲁诺加尔都西会修道院' },
+    localizedNames: { cz: 'Kartuziánský klášter svatého Bruna (Valdice)', zh: '瓦尔迪采圣布鲁诺加尔都西会修道院', de: "Kartause Walditz" },
     labels: ['monastery', 'baroque', 'outside'],
     coordinates: { lat: 50.45540335486684, lng: 15.387930418171269 },
     rarity: 'expedition',
@@ -31792,7 +31798,7 @@ Věznice se brzy stala nejobávanější v zemi. Seděl tu slavný loupežník 1
     // reconstruction 2014–2019. Linked from the-peace-of-prague-1635.
     name: 'Trauttmansdorff Palace',
     slug: 'trauttmansdorffsky-palac',
-    localizedNames: { cz: 'Trauttmansdorffský palác', zh: '特劳特曼斯多夫宫' },
+    localizedNames: { cz: 'Trauttmansdorffský palác', zh: '特劳特曼斯多夫宫', de: "Palais Trauttmansdorff" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -31827,7 +31833,7 @@ Roku 1806 ho prodali a do dvaceti let z něj byla ruina. Roku 1833 tu stát otev
   {
     name: 'Battle of Jankov Memorial',
     slug: 'pamatnik-bitvy-u-jankova',
-    localizedNames: { cz: 'Památník bitvy u Jankova 1645', zh: '扬科夫之战纪念碑' },
+    localizedNames: { cz: 'Památník bitvy u Jankova 1645', zh: '扬科夫之战纪念碑', de: "Denkmal der Schlacht bei Jankau" },
     labels: ['monument', 'early-modern', 'outside'],
     coordinates: { lat: 49.647138379883, lng: 14.742665846434793 },
     rarity: 'expedition',
@@ -31859,7 +31865,7 @@ Památník s mohylou stojí zhruba tam, kde se císařští vzdali. K 350. výro
   {
     name: 'Mariánské hradby (Rošických)',
     slug: 'marianske-hradby-rosickych',
-    localizedNames: { cz: 'Mariánské hradby (Rošických)', zh: '玛利亚城墙（罗希茨基街段）' },
+    localizedNames: { cz: 'Mariánské hradby (Rošických)', zh: '玛利亚城墙（罗希茨基街段）', de: "Marienschanzen" },
     labels: ['castle and fortress', 'baroque'],
     district: 'Praha 5',
     quarter: 'Malá Strana',
@@ -31894,7 +31900,7 @@ Hradbám levého břehu se dnes často říká Mariánské hradby, podle kaple P
   {
     name: 'Lemberk Chateau',
     slug: 'zamek-lemberk',
-    localizedNames: { cz: 'Státní zámek Lemberk', zh: '莱姆贝克城堡' },
+    localizedNames: { cz: 'Státní zámek Lemberk', zh: '莱姆贝克城堡', de: "Schloss Lämberg" },
     labels: ['chateau', 'renaissance', 'baroque', 'outside'],
     coordinates: { lat: 50.77705947900219, lng: 14.7881950861111 },
     rarity: 'expedition',
@@ -31926,7 +31932,7 @@ Ze středověkého hradu zbylo málo, hlavně spodní zdivo a mohutná věž. V 
   {
     name: 'Litoměřice',
     slug: 'litomerice',
-    localizedNames: { cz: 'Litoměřice', zh: '利托梅日采' },
+    localizedNames: { cz: 'Litoměřice', zh: '利托梅日采', de: "Leitmeritz" },
     labels: ['city', 'medieval', 'outside'],
     coordinates: { lat: 50.53403741430198, lng: 14.131676622201876 },
     rarity: 'expedition',
@@ -31958,7 +31964,7 @@ Roku 1655 se Litoměřice staly sídlem nového biskupství, součásti habsburs
   {
     name: 'Ovčí vrch (Chapel of the Agony of Christ)',
     slug: 'ovci-vrch',
-    localizedNames: { cz: 'Ovčí vrch (Kaple Smrtelných úzkostí Krista)', zh: '奥夫奇山（基督临终痛苦小礼拜堂）' },
+    localizedNames: { cz: 'Ovčí vrch (Kaple Smrtelných úzkostí Krista)', zh: '奥夫奇山（基督临终痛苦小礼拜堂）', de: "Ovčí vrch (Todesangst-Christi-Kapelle)" },
     labels: ['monument', 'church', 'early-modern', 'outside'],
     coordinates: { lat: 49.887734647239085, lng: 12.93096247073168 },
     rarity: 'expedition',
@@ -31998,7 +32004,7 @@ Následovalo zatýkání a soudy. Heissensteinova manželka Marie Františka se 
     // Quarter/district from client/src/utils/pragueAreas.js.
     name: 'Chapel of the Holy Trinity (Sedlec)',
     slug: 'kaple-nejsvetejsi-trojice-sedlec',
-    localizedNames: { cz: 'Kaple Nejsvětější Trojice (Sedlec)', zh: '圣三一小礼拜堂（塞德莱茨）' },
+    localizedNames: { cz: 'Kaple Nejsvětější Trojice (Sedlec)', zh: '圣三一小礼拜堂（塞德莱茨）', de: "Dreifaltigkeitskapelle (Sedlec)" },
     labels: ['church', 'baroque'],
     district: 'Praha 6',
     quarter: 'Sedlec',
@@ -32039,7 +32045,7 @@ Kaple pak prožila pár těžkých století. Roku 1784 vyplavila povodeň na vlt
     // Quarter/district from client/src/utils/pragueAreas.js.
     name: 'Butovice Hillfort',
     slug: 'butovicke-hradiste',
-    localizedNames: { cz: 'Butovické hradiště', zh: '布托维采古城堡遗址' },
+    localizedNames: { cz: 'Butovické hradiště', zh: '布托维采古城堡遗址', de: "Burgwall Butovice" },
     labels: ['ruin', 'castle and fortress', 'prehistory', 'hidden-gem', 'geology'],
     district: 'Praha 5',
     quarter: 'Jinonice',
@@ -32082,7 +32088,7 @@ Stejnou výhodu viděli i Slované. Pravděpodobně v 8. století tu postavili h
     // demolished 1988 for the metro.
     name: "Hrabal's Wall",
     slug: 'hrabalova-zed',
-    localizedNames: { cz: 'Hrabalova zeď', zh: '赫拉巴尔墙' },
+    localizedNames: { cz: 'Hrabalova zeď', zh: '赫拉巴尔墙', de: "Hrabal-Mauer" },
     labels: ['monument', 'cultural'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -32123,7 +32129,7 @@ Zeď namalovala roku 1999 malířka Tatiana Svatošová. Má přes 300 metrů č
     // in 1880.
     name: 'Tesla Radio Stained Glass (Světozor)',
     slug: 'vitraz-tesla-radio-svetozor',
-    localizedNames: { cz: 'Vitráž Tesla Radio (Světozor)', zh: '特斯拉收音机彩色玻璃窗（斯维托佐尔）' },
+    localizedNames: { cz: 'Vitráž Tesla Radio (Světozor)', zh: '特斯拉收音机彩色玻璃窗（斯维托佐尔）', de: "Tesla-Radio-Glasfenster (Světozor)" },
     labels: ['communism', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -32162,7 +32168,7 @@ Samotná pasáž patří k síti průchodů, které vedou bloky kolem Václavsk�
     // 1960, The Garden Party 1963.
     name: 'Embryo (David Černý)',
     slug: 'embryo-david-cerny',
-    localizedNames: { cz: 'Embryo (David Černý)', zh: '胚胎（大卫·切尔尼）' },
+    localizedNames: { cz: 'Embryo (David Černý)', zh: '胚胎（大卫·切尔尼）', de: "Embryo (David Černý)" },
     labels: ['sculpture', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -32196,7 +32202,7 @@ Samotná pasáž patří k síti průchodů, které vedou bloky kolem Václavsk�
     // Praguers; whether the SMS still works is disputed).
     name: 'Piss (David Černý)',
     slug: 'curajici-postavy-david-cerny',
-    localizedNames: { cz: 'Čůrající postavy (David Černý)', zh: '撒尿的人（大卫·切尔尼）' },
+    localizedNames: { cz: 'Čůrající postavy (David Černý)', zh: '撒尿的人（大卫·切尔尼）', de: "Pinkelnde Figuren (David Černý)" },
     labels: ['sculpture'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -32240,7 +32246,7 @@ Nádvoří patří k Hergetově cihelně, pojmenované po rodině Hergetů, kde 
     // not open to the public).
     name: 'Motol Chateau',
     slug: 'zamek-motol',
-    localizedNames: { cz: 'Zámek Motol', zh: '莫托尔城堡' },
+    localizedNames: { cz: 'Zámek Motol', zh: '莫托尔城堡', de: "Schloss Motol" },
     labels: ['chateau', 'historicism'],
     district: 'Praha 5',
     quarter: 'Motol',
@@ -32285,7 +32291,7 @@ Kolem roku 1900 se z rytířského venkovského sídla stala kasárna: nejdřív
     // Maltese arms on the west front; Pivovarský rybník to the east).
     name: 'Motol Brewery',
     slug: 'motolsky-pivovar',
-    localizedNames: { cz: 'Motolský pivovar', zh: '莫托尔啤酒厂' },
+    localizedNames: { cz: 'Motolský pivovar', zh: '莫托尔啤酒厂', de: "Brauerei Motol" },
     labels: ['brewery', 'factory', 'baroque'],
     district: 'Praha 5',
     quarter: 'Motol',
@@ -32329,7 +32335,7 @@ Nejlepší léta přišla úplně na konci. Od roku 1900 ho měla v nájmu rodin
     // recorded 1574).
     name: 'Crucifix on the Motol Rock',
     slug: 'krucifix-motol',
-    localizedNames: { cz: 'Krucifix v Motole', zh: '莫托尔岩上的十字架' },
+    localizedNames: { cz: 'Krucifix v Motole', zh: '莫托尔岩上的十字架', de: "Kruzifix am Motoler Felsen" },
     labels: ['monument', 'nature', 'early-modern', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Motol',
@@ -32363,7 +32369,7 @@ V 19. století sem Pražané rádi chodili na výlet. Roku 1846 sem historik Vá
   {
     name: 'Academy of Arts, Architecture and Design (UMPRUM)',
     slug: 'vysoka-skola-umeleckoprumyslova',
-    localizedNames: { cz: 'Vysoká škola uměleckoprůmyslová', zh: '布拉格工艺美术学院' },
+    localizedNames: { cz: 'Vysoká škola uměleckoprůmyslová', zh: '布拉格工艺美术学院', de: "Akademie für Kunst, Architektur und Design (UMPRUM)" },
     labels: ['academy', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -32398,7 +32404,7 @@ Dvacáté století bylo méně vlídné. Když nacisté v roce 1939 zavřeli če
   {
     name: 'Secret Bench (Lea Vivot)',
     slug: 'tajemna-lavicka-lea-vivot',
-    localizedNames: { cz: 'Tajemná lavička (Lea Vivot)', zh: '莉娅·维沃特的秘密长椅' },
+    localizedNames: { cz: 'Tajemná lavička (Lea Vivot)', zh: '莉娅·维沃特的秘密长椅', de: "Geheimnisvolle Bank (Lea Vivot)" },
     labels: ['sculpture', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -32427,7 +32433,7 @@ Jde o odlitek Tajné lavičky od Ley Vivot, sochařky narozené v roce 1948 v Š
   {
     name: 'Tyršův vrch',
     slug: 'tyrsuv-vrch',
-    localizedNames: { cz: 'Tyršův vrch', zh: '蒂尔什山' },
+    localizedNames: { cz: 'Tyršův vrch', zh: '蒂尔什山', de: "Tyršův vrch" },
     labels: ['park', 'nature'],
     district: 'Praha 4',
     quarter: 'Michle',
@@ -32456,7 +32462,7 @@ Zhruba do roku 1930 tvořil tenhle kopec jeden celek se sousedním Bohdalcem a c
   {
     name: 'Maltese Mill',
     slug: 'maltezsky-mlyn',
-    localizedNames: { cz: 'Maltézský mlýn', zh: '马耳他磨坊' },
+    localizedNames: { cz: 'Maltézský mlýn', zh: '马耳他磨坊', de: "Malteser Mühle" },
     labels: ['mill', 'baroque'],
     district: 'Praha 5',
     quarter: 'Motol',
@@ -32491,7 +32497,7 @@ Dvacáté století ho zasypalo: rozšíření Plzeňské ulice nahrnulo kolem ml
   {
     name: 'Church of St Agnes of Bohemia (Spořilov)',
     slug: 'kostel-sv-anezky-ceske-sporilov',
-    localizedNames: { cz: 'Kostel sv. Anežky České', zh: '波希米亚圣阿涅什卡教堂（斯波日洛夫）' },
+    localizedNames: { cz: 'Kostel sv. Anežky České', zh: '波希米亚圣阿涅什卡教堂（斯波日洛夫）', de: "St.-Agnes-von-Böhmen-Kirche (Spořilov)" },
     labels: ['church', 'functionalism'],
     district: 'Praha 4',
     quarter: 'Záběhlice',
@@ -32520,7 +32526,7 @@ Samotný Spořilov založila banka. Městská spořitelna na Vinohradech (odtud 
   {
     name: 'Marian Plague Column (Hradčany Square)',
     slug: 'mariansky-morovy-sloup-hradcany',
-    localizedNames: { cz: 'Mariánský morový sloup', zh: '赫拉德恰尼广场马利亚瘟疫柱' },
+    localizedNames: { cz: 'Mariánský morový sloup', zh: '赫拉德恰尼广场马利亚瘟疫柱', de: "Marien-Pestsäule (Hradschiner Platz)" },
     labels: ['monument', 'sculpture', 'baroque'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -32555,7 +32561,7 @@ Sochy jsou dílem Ferdinanda Maxmiliána Brokoffa, který vytesal i některá z 
   {
     name: 'Kuks Hospital',
     slug: 'hospital-kuks',
-    localizedNames: { cz: 'Hospital Kuks', zh: '库克斯医院' },
+    localizedNames: { cz: 'Hospital Kuks', zh: '库克斯医院', de: "Hospital Kukus" },
     labels: ['hospital', 'baroque', 'church', 'museum', 'outside'],
     coordinates: { lat: 50.39734555340667, lng: 15.88933432221815 },
     rarity: 'expedition',
@@ -32587,7 +32593,7 @@ Lázně svého zakladatele skoro nepřežily. Roku 1740 odnesla velká povodeň 
   {
     name: 'Gröbe Villa',
     slug: 'grobova-vila',
-    localizedNames: { cz: 'Gröbova vila', zh: '格罗贝别墅' },
+    localizedNames: { cz: 'Gröbova vila', zh: '格罗贝别墅', de: "Gröbe-Villa" },
     labels: ['villa', 'historicism', 'park'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -32622,7 +32628,7 @@ Po Gröbeho smrti roku 1891 vybírali dědicové za vstup do parku vstupné, vil
   {
     name: 'Qubix',
     slug: 'qubix',
-    localizedNames: { cz: 'Qubix', zh: 'Qubix办公楼' },
+    localizedNames: { cz: 'Qubix', zh: 'Qubix办公楼', de: "Qubix" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 4',
     quarter: 'Nusle',
@@ -32657,7 +32663,7 @@ Výsledek se stal první rekonstruovanou kancelářskou budovou v Česku s certi
   {
     name: 'New Deanery at Vyšehrad',
     slug: 'nove-dekanstvi-vysehrad',
-    localizedNames: { cz: 'Nové děkanství', zh: '维谢赫拉德新教长府' },
+    localizedNames: { cz: 'Nové děkanství', zh: '维谢赫拉德新教长府', de: "Neue Dechantei (Wyschehrad)" },
     labels: ['house', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vyšehrad',
@@ -32692,7 +32698,7 @@ Uvnitř stoupá pod světlíkem třiramenné schodiště s fontánou mezi pilí�
   {
     name: 'Střížkov Metro Station',
     slug: 'stanice-metra-strizkov',
-    localizedNames: { cz: 'Stanice metra Střížkov', zh: '斯特日日科夫地铁站' },
+    localizedNames: { cz: 'Stanice metra Střížkov', zh: '斯特日日科夫地铁站', de: "Metrostation Střížkov" },
     labels: ['transport', 'contemporary'],
     district: 'Praha 9',
     quarter: 'Střížkov',
@@ -32727,7 +32733,7 @@ Autorem je architekt Patrik Kotas, který se dopravním stavbám věnuje velkou 
   {
     name: 'Šeberák Pond',
     slug: 'rybnik-seberak',
-    localizedNames: { cz: 'Rybník Šeberák', zh: '舍贝拉克池塘' },
+    localizedNames: { cz: 'Rybník Šeberák', zh: '舍贝拉克池塘', de: "Teich Šeberák" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 4',
     quarter: 'Kunratice',
@@ -32762,7 +32768,7 @@ Přírodní ovšem znamená, že příroda má slovo. Kvalita vody je dlouhodob�
   {
     name: 'Pitkovice Slope',
     slug: 'pitkovicka-stran',
-    localizedNames: { cz: 'Pitkovická stráň', zh: '皮特科维采山坡' },
+    localizedNames: { cz: 'Pitkovická stráň', zh: '皮特科维采山坡', de: "Hang von Pitkovice" },
     labels: ['nature', 'hidden-gem'],
     district: 'Praha 22',
     quarter: 'Pitkovice',
@@ -32797,7 +32803,7 @@ Svah utvářeli lidé stejně jako podnebí. Až do roku 1947 se na stráních p
   {
     name: 'Battle of Štěrboholy Memorial',
     slug: 'pamatnik-bitvy-u-sterbohol',
-    localizedNames: { cz: 'Památník bitvy u Štěrbohol', zh: '什捷尔博霍利战役纪念碑' },
+    localizedNames: { cz: 'Památník bitvy u Štěrbohol', zh: '什捷尔博霍利战役纪念碑', de: "Denkmal der Schlacht bei Sterbohol" },
     labels: ['monument', 'early-modern', 'hidden-gem'],
     district: 'Praha 15',
     quarter: 'Štěrboholy',
@@ -32832,7 +32838,7 @@ Na bojišti nejdřív stanul dřevěný sloup. Roku 1824 ho správce michelskéh
   {
     name: 'Ďáblice Cemetery',
     slug: 'dablicky-hrbitov',
-    localizedNames: { cz: 'Ďáblický hřbitov', zh: '达布利采公墓' },
+    localizedNames: { cz: 'Ďáblický hřbitov', zh: '达布利采公墓', de: "Friedhof Ďáblice" },
     labels: ['cemetery', 'monument', 'cubism', 'world-wars', 'communism'],
     district: 'Praha 8',
     quarter: 'Střížkov',
@@ -32867,7 +32873,7 @@ Od roku 1943 se do zdejších hromadných hrobů ukládala těla lidí popraven�
   {
     name: 'Počernice Pond',
     slug: 'pocernicky-rybnik',
-    localizedNames: { cz: 'Počernický rybník', zh: '波切尔尼采池塘' },
+    localizedNames: { cz: 'Počernický rybník', zh: '波切尔尼采池塘', de: "Teich Počernice" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 14',
     quarter: 'Dolní Počernice',
@@ -32902,7 +32908,7 @@ Rybí hospodářství je tu záměrně mírné. Město drží obsádku nízko kv
   {
     name: 'Motol Cemetery and Crematorium',
     slug: 'krematorium-motol',
-    localizedNames: { cz: 'Krematorium a hřbitov Motol', zh: '摩托尔公墓和火葬场' },
+    localizedNames: { cz: 'Krematorium a hřbitov Motol', zh: '摩托尔公墓和火葬场', de: "Friedhof und Krematorium Motol" },
     labels: ['cemetery', 'municipal', 'communism'],
     district: 'Praha 5',
     quarter: 'Motol',
@@ -32937,7 +32943,7 @@ V padesátých letech se komunistický režim zbavoval těl popravených kremac�
   {
     name: 'Juliska Stadium',
     slug: 'stadion-juliska',
-    localizedNames: { cz: 'Stadion Juliska', zh: '尤利斯卡球场' },
+    localizedNames: { cz: 'Stadion Juliska', zh: '尤利斯卡球场', de: "Stadion Juliska" },
     labels: ['sports', 'communism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -32972,7 +32978,7 @@ Největší návštěvu v historii zažil stadion 8. března 1967, kdy se na Aja
   {
     name: 'Ďolíček Stadium',
     slug: 'dolicek',
-    localizedNames: { cz: 'Ďolíček', zh: '德约利切克球场' },
+    localizedNames: { cz: 'Ďolíček', zh: '德约利切克球场', de: "Ďolíček-Stadion" },
     labels: ['sports'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -33007,7 +33013,7 @@ Jeho velký den přišel v roce 1983, kdy Bohemians jedinkrát vyhráli českosl
   {
     name: 'Viktoria Žižkov Stadium',
     slug: 'stadion-viktoria-zizkov',
-    localizedNames: { cz: 'Stadion FK Viktoria Žižkov', zh: '日什科夫维多利亚球场' },
+    localizedNames: { cz: 'Stadion FK Viktoria Žižkov', zh: '日什科夫维多利亚球场', de: "Stadion Viktoria Žižkov" },
     labels: ['sports'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -33042,7 +33048,7 @@ Stadion je malý, tribuny jsou blízko a do hry zaznívá zvonek tramvaje z ulic
   {
     name: 'Chapel of St. Wenceslas (Vinohrady Cemetery)',
     slug: 'kaple-sv-vaclava-vinohradsky-hrbitov',
-    localizedNames: { cz: 'Kaple sv. Václava (Vinohradský hřbitov)', zh: '圣瓦茨拉夫小教堂（维诺赫拉迪公墓）' },
+    localizedNames: { cz: 'Kaple sv. Václava (Vinohradský hřbitov)', zh: '圣瓦茨拉夫小教堂（维诺赫拉迪公墓）', de: "Wenzelskapelle (Weinberger Friedhof)" },
     labels: ['church', 'cemetery', 'historicism'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -33077,7 +33083,7 @@ Jedna z nich patří Havlům, zámožné pražské stavitelské rodině. Václav
   {
     name: 'Meanders of the Rokytka',
     slug: 'meandry-rokytky',
-    localizedNames: { cz: 'Meandry Rokytky', zh: '罗基特卡河曲' },
+    localizedNames: { cz: 'Meandry Rokytky', zh: '罗基特卡河曲', de: "Rokytka-Mäander" },
     labels: ['nature', 'waterbody'],
     district: 'Praha 9',
     quarter: 'Hrdlořezy',
@@ -33112,7 +33118,7 @@ Niva leží pod severním svahem vrchu Smetanka a patří do přírodního parku
   {
     name: 'Libeň Harbour',
     slug: 'libensky-pristav',
-    localizedNames: { cz: 'Libeňský přístav', zh: '利本河港' },
+    localizedNames: { cz: 'Libeňský přístav', zh: '利本河港', de: "Liebener Hafen" },
     labels: ['waterbody', 'factory', 'national-revival'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -33147,7 +33153,7 @@ Pak zvítězila konkurence. Protější holešovický přístav si vzal provoz a
   {
     name: 'New Libeň Synagogue',
     slug: 'nova-libenska-synagoga',
-    localizedNames: { cz: 'Nová libeňská synagoga', zh: '利本新犹太会堂' },
+    localizedNames: { cz: 'Nová libeňská synagoga', zh: '利本新犹太会堂', de: "Neue Synagoge Lieben" },
     labels: ['jewish', 'historicism'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -33182,7 +33188,7 @@ Obec, která ji postavila, 20. století nepřežila. Nacisté libeňské Židy d
   {
     name: 'Jarov (Dolní Břežany)',
     slug: 'jarov-dolni-brezany',
-    localizedNames: { cz: 'Jarov (Dolní Břežany)', zh: '亚罗夫（下布热扎尼）' },
+    localizedNames: { cz: 'Jarov (Dolní Břežany)', zh: '亚罗夫（下布热扎尼）', de: "Jarov (Dolní Břežany)" },
     labels: ['village-and-town', 'nature', 'outside'],
     coordinates: { lat: 49.947163954449294, lng: 14.396847252689328 },
     rarity: 'common',
@@ -33208,7 +33214,7 @@ Jarov je jednou ze čtyř částí Dolních Břežan, i když hlavní obec lež�
   {
     name: 'Modřany Station',
     slug: 'nadrazi-modrany',
-    localizedNames: { cz: 'Nádraží Modřany', zh: '莫德扎尼火车站' },
+    localizedNames: { cz: 'Nádraží Modřany', zh: '莫德扎尼火车站', de: "Bahnhof Modřany" },
     labels: ['transport', 'national-revival', 'hidden-gem'],
     district: 'Praha 12',
     quarter: 'Modřany',
@@ -33236,7 +33242,7 @@ The railway came here because of sugar. The new sugar factory in Modřany needed
   {
     name: 'Kovářský Pond',
     slug: 'kovarsky-rybnik',
-    localizedNames: { cz: 'Kovářský rybník', zh: '科瓦日斯基池塘' },
+    localizedNames: { cz: 'Kovářský rybník', zh: '科瓦日斯基池塘', de: "Kovářský rybník" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 11',
     quarter: 'Šeberov',
@@ -33264,7 +33270,7 @@ Rybníky kolem Šeberova jsou pozůstatkem rozsáhlé prameništní oblasti a Ko
   {
     name: 'Church of St. Martin (Lipany)',
     slug: 'kostel-svateho-martina-lipany',
-    localizedNames: { cz: 'Kostel svatého Martina (Lipany)', zh: '圣马丁教堂（利帕尼）' },
+    localizedNames: { cz: 'Kostel svatého Martina (Lipany)', zh: '圣马丁教堂（利帕尼）', de: "St.-Martins-Kirche (Lipany)" },
     labels: ['church', 'historicism'],
     district: 'Praha 22',
     quarter: 'Lipany',
@@ -33298,7 +33304,7 @@ Nejtěžší léta přišla ve 20. století. Za druhé světové války ztratily
   {
     name: 'Milíčov Forest and Ponds',
     slug: 'milicovsky-les-a-rybniky',
-    localizedNames: { cz: 'Milíčovský les a rybníky', zh: '米利乔夫森林与池塘' },
+    localizedNames: { cz: 'Milíčovský les a rybníky', zh: '米利乔夫森林与池塘', de: "Milíčover Wald und Teiche" },
     labels: ['nature', 'waterbody'],
     district: 'Praha 11',
     quarter: 'Újezd u Průhonic',
@@ -33333,7 +33339,7 @@ Pro obojživelníky je to jedno z nejlepších míst v Praze: žijí tu čolci, 
   {
     name: 'Nedvězí',
     slug: 'nedvezi-u-rican',
-    localizedNames: { cz: 'Nedvězí', zh: '内德维耶齐' },
+    localizedNames: { cz: 'Nedvězí', zh: '内德维耶齐', de: "Nedvězí" },
     labels: ['village-and-town'],
     district: 'Praha 22',
     quarter: 'Nedvězí u Říčan',
@@ -33362,7 +33368,7 @@ První zmínka o vsi pochází z roku 1313 ze soupisu majetku vyšehradské kapi
   {
     name: 'Miškovice',
     slug: 'miskovice',
-    localizedNames: { cz: 'Miškovice', zh: '米什科维采' },
+    localizedNames: { cz: 'Miškovice', zh: '米什科维采', de: "Miškovice" },
     labels: ['village-and-town'],
     district: 'Praha 18',
     quarter: 'Miškovice',
@@ -33391,7 +33397,7 @@ A přesto je toto malé místo na severním okraji města jedním z více než s
   {
     name: 'Hostavice',
     slug: 'hostavice',
-    localizedNames: { cz: 'Hostavice', zh: '霍斯塔维采' },
+    localizedNames: { cz: 'Hostavice', zh: '霍斯塔维采', de: "Hostavice" },
     labels: ['village-and-town'],
     district: 'Praha 14',
     quarter: 'Hostavice',
@@ -33420,7 +33426,7 @@ První písemné zprávy o Hostavicích pocházejí z roku 1432 a až do polovin
   {
     name: 'Benice',
     slug: 'benice-praha',
-    localizedNames: { cz: 'Benice', zh: '贝尼采' },
+    localizedNames: { cz: 'Benice', zh: '贝尼采', de: "Benice" },
     labels: ['village-and-town'],
     district: 'Praha 22',
     quarter: 'Benice',
@@ -33449,7 +33455,7 @@ První písemná zmínka o vsi pochází z roku 1356 a její starší jméno Zby
   {
     name: 'Praga Arena',
     slug: 'praga-arena',
-    localizedNames: { cz: 'Praga Arena', zh: '普拉加赛车馆' },
+    localizedNames: { cz: 'Praga Arena', zh: '普拉加赛车馆', de: "Praga Arena" },
     labels: ['sports', 'contemporary', 'restaurants-and-cafes'],
     district: 'Praha 20',
     quarter: 'Horní Počernice',
@@ -33477,7 +33483,7 @@ Hala má 17 000 metrů čtverečních a její trať měří až 930 metrů. Jej�
   {
     name: 'Praha-Horní Počernice Station',
     slug: 'nadrazi-praha-horni-pocernice',
-    localizedNames: { cz: 'Nádraží Praha-Horní Počernice', zh: '上波切尔尼采火车站' },
+    localizedNames: { cz: 'Nádraží Praha-Horní Počernice', zh: '上波切尔尼采火车站', de: "Bahnhof Praha-Horní Počernice" },
     labels: ['transport', 'national-revival'],
     district: 'Praha 20',
     quarter: 'Horní Počernice',
@@ -33506,7 +33512,7 @@ Otevřeno bylo 4. října 1873 se zahájením provozu celé trati Rakouské seve
   {
     name: 'Church of St. Ludmila (Chvaly)',
     slug: 'kostel-sv-ludmily-chvaly',
-    localizedNames: { cz: 'Kostel sv. Ludmily (Chvaly)', zh: '圣卢德米拉教堂（赫瓦利）' },
+    localizedNames: { cz: 'Kostel sv. Ludmily (Chvaly)', zh: '圣卢德米拉教堂（赫瓦利）', de: "St.-Ludmila-Kirche (Chvaly)" },
     labels: ['church', 'early-modern'],
     district: 'Praha 20',
     quarter: 'Horní Počernice',
@@ -33534,7 +33540,7 @@ Jezuité, kteří panství převzali roku 1652, tu v roce 1660 postavili hned ve
   {
     name: 'Říčany Castle Ruins',
     slug: 'zricenina-hradu-ricany',
-    localizedNames: { cz: 'Zřícenina Říčanského hradu', zh: '日查尼城堡遗迹' },
+    localizedNames: { cz: 'Zřícenina Říčanského hradu', zh: '日查尼城堡遗迹', de: "Burgruine Ritschan" },
     labels: ['ruin', 'castle and fortress', 'medieval', 'outside'],
     coordinates: { lat: 49.9915, lng: 14.6518 },
     rarity: 'expedition',
@@ -33566,7 +33572,7 @@ V rukou rodu zůstal až do listopadu 1420, kdy Diviše z Říčan, katolického
   {
     name: 'Footbridge from Nový Smíchov to Sacré Coeur Park',
     slug: 'lavka-novy-smichov-sacre-coeur',
-    localizedNames: { cz: 'Lávka z OC Nový Smíchov do parku Sacré Coeur', zh: '新斯米霍夫通往圣心公园的天桥' },
+    localizedNames: { cz: 'Lávka z OC Nový Smíchov do parku Sacré Coeur', zh: '新斯米霍夫通往圣心公园的天桥', de: "Steg vom Nový Smíchov zum Sacré-Cœur-Park" },
     labels: ['bridge', 'contemporary', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33594,7 +33600,7 @@ Lávka vychází z prvního patra obchodního centra Nový Smíchov a končí p�
   {
     name: 'Kinský Garden',
     slug: 'zahrada-kinskych',
-    localizedNames: { cz: 'Zahrada Kinských', zh: '金斯基花园' },
+    localizedNames: { cz: 'Zahrada Kinských', zh: '金斯基花园', de: "Kinsky-Garten" },
     labels: ['park', 'nature', 'national-revival'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33628,7 +33634,7 @@ Dnes má zahrada téměř 22 hektarů na jižním a jihovýchodním svahu vrchu,
   {
     name: 'London Plane in Kinský Garden',
     slug: 'platan-zahrada-kinskych',
-    localizedNames: { cz: 'Platan javorolistý v zahradě Kinských', zh: '金斯基花园的百年悬铃木' },
+    localizedNames: { cz: 'Platan javorolistý v zahradě Kinských', zh: '金斯基花园的百年悬铃木', de: "Platane im Kinsky-Garten" },
     labels: ['nature', 'national-revival', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33656,7 +33662,7 @@ Stojí osamoceně u hlavního vchodu od náměstí Kinských, v rovné dolní č
   {
     name: 'Hercules and the Hydra in Kinský Garden',
     slug: 'socha-herkula-s-hydrou-zahrada-kinskych',
-    localizedNames: { cz: 'Socha Herkula s Hydrou v dolním jezírku', zh: '下池中的赫拉克勒斯与九头蛇' },
+    localizedNames: { cz: 'Socha Herkula s Hydrou v dolním jezírku', zh: '下池中的赫拉克勒斯与九头蛇', de: "Herkules mit der Hydra im Kinsky-Garten" },
     labels: ['sculpture', 'baroque'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33684,7 +33690,7 @@ Barokní socha z konce 17. století tu nezačínala. Stála na Kampě až do rok
   {
     name: 'Petřín Viewing Terrace',
     slug: 'vyhlidkova-terasa-petrin',
-    localizedNames: { cz: 'Vyhlídková terasa (Vyhlídka)', zh: '佩特任观景台' },
+    localizedNames: { cz: 'Vyhlídková terasa (Vyhlídka)', zh: '佩特任观景台', de: "Aussichtsterrasse am Laurenziberg" },
     labels: ['viewpoint', 'nature', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33712,7 +33718,7 @@ Leží vysoko na smíchovské straně Petřína, kousek od Hladové zdi, a vedou
   {
     name: 'Upper Bastion of the Hunger Wall',
     slug: 'horni-bastion-hladova-zed',
-    localizedNames: { cz: 'Horní bastion (Hladová zeď)', zh: '饥饿之墙上层棱堡' },
+    localizedNames: { cz: 'Horní bastion (Hladová zeď)', zh: '饥饿之墙上层棱堡', de: "Obere Bastei der Hungermauer" },
     labels: ['castle and fortress', 'medieval'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -33740,7 +33746,7 @@ Karel IV. nechal zeď přes Petřín postavit v letech 1360 až 1362, aby chrán
   {
     name: 'Petřín Rocks',
     slug: 'petrinske-skalky',
-    localizedNames: { cz: 'Petřínské skalky', zh: '佩特任岩壁' },
+    localizedNames: { cz: 'Petřínské skalky', zh: '佩特任岩壁', de: "Laurenziberg-Felsen" },
     labels: ['geology', 'nature'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33768,7 +33774,7 @@ Výchozy a skalky v horní části vrchu jsou přírodní památkou kvůli tomu,
   {
     name: 'Petřín Pond',
     slug: 'petrinske-jezirko',
-    localizedNames: { cz: 'Petřínské jezírko', zh: '佩特任小池' },
+    localizedNames: { cz: 'Petřínské jezírko', zh: '佩特任小池', de: "Laurenziberg-Teich" },
     labels: ['waterbody', 'nature'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33796,7 +33802,7 @@ Patří k Zahradě Kinských, která dostala dvě okrasná jezírka a vodopád j
   {
     name: 'Květnice Garden',
     slug: 'zahrada-kvetnice',
-    localizedNames: { cz: 'Zahrada Květnice', zh: '克维特尼采花园' },
+    localizedNames: { cz: 'Zahrada Květnice', zh: '克维特尼采花园', de: "Garten Květnice" },
     labels: ['park', 'nature', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -33824,7 +33830,7 @@ Květnice vznikla v letech 1935 až 1937 jako součást Růžového sadu podle n
   {
     name: 'Magic Cave',
     slug: 'magicka-jeskyne',
-    localizedNames: { cz: 'Magická jeskyně', zh: '魔法洞穴' },
+    localizedNames: { cz: 'Magická jeskyně', zh: '魔法洞穴', de: "Magische Höhle" },
     labels: ['museum', 'cultural', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -33852,7 +33858,7 @@ Jejím autorem je Reon Argondian, vlastním jménem Jan Zahradník, který se vy
   {
     name: 'Ruins of the U Jezírka Restaurant',
     slug: 'ruiny-restaurace-u-jezirka',
-    localizedNames: { cz: 'Ruiny bývalé výletní restaurace U jezírka', zh: '池畔旅游餐厅废墟' },
+    localizedNames: { cz: 'Ruiny bývalé výletní restaurace U jezírka', zh: '池畔旅游餐厅废墟', de: "Ruine des Ausflugslokals U Jezírka" },
     labels: ['ruin', 'hidden-gem'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33880,7 +33886,7 @@ Restauraci v roce 2002 zničil požár a od té doby chátrá, zatímco zahrada 
   {
     name: 'Statue of Milan Rastislav Štefánik',
     slug: 'socha-milana-rastislava-stefanika',
-    localizedNames: { cz: 'Socha Milana Rastislava Štefánika', zh: '米兰·拉斯季斯拉夫·什特凡尼克雕像' },
+    localizedNames: { cz: 'Socha Milana Rastislava Štefánika', zh: '米兰·拉斯季斯拉夫·什特凡尼克雕像', de: "Milan-Rastislav-Štefánik-Statue" },
     labels: ['monument', 'sculpture', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -33909,7 +33915,7 @@ Born in 1880 in what is now Slovakia, Štefánik studied astronomy at Charles Un
   {
     name: 'Waterfalls in Kinský Garden',
     slug: 'vodopady-zahrada-kinskych',
-    localizedNames: { cz: 'Vodopády v zahradě Kinských', zh: '金斯基花园瀑布' },
+    localizedNames: { cz: 'Vodopády v zahradě Kinských', zh: '金斯基花园瀑布', de: "Wasserfälle im Kinsky-Garten" },
     labels: ['waterbody', 'nature', 'national-revival'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -33937,7 +33943,7 @@ Zahrada Kinských vznikala od dvacátých let až do roku 1861 jako romantické 
   {
     name: 'Love Statue (Petřín)',
     slug: 'socha-laska-petrin',
-    localizedNames: { cz: 'Socha Láska', zh: '爱情雕像' },
+    localizedNames: { cz: 'Socha Láska', zh: '爱情雕像', de: "Statue „Liebe“ (Laurenziberg)" },
     labels: ['sculpture', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -33965,7 +33971,7 @@ Petřín je tradiční pražský kopec zamilovaných. Na jaře rozkvétají jeho
   {
     name: 'Calvary Chapel (Petřín)',
     slug: 'kaple-kalvarie-petrin',
-    localizedNames: { cz: 'Kaple Kalvárie', zh: '佩特任受难堂' },
+    localizedNames: { cz: 'Kaple Kalvárie', zh: '佩特任受难堂', de: "Kalvarienkapelle (Laurenziberg)" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -33993,7 +33999,7 @@ Kaple pochází ze 30. let 18. století, kdy na Petříně vznikla první kří�
   {
     name: 'Chapel of the Holy Sepulchre (Petřín)',
     slug: 'kaple-boziho-hrobu-petrin',
-    localizedNames: { cz: 'Kaple Božího hrobu', zh: '佩特任圣墓礼拜堂' },
+    localizedNames: { cz: 'Kaple Božího hrobu', zh: '佩特任圣墓礼拜堂', de: "Heilig-Grab-Kapelle (Laurenziberg)" },
     labels: ['church', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -34021,7 +34027,7 @@ Postavena byla v roce 1737 a jako autoři se uvádějí kněz Norbert Saazer a m
   {
     name: 'Statue of Jaroslav Vrchlický',
     slug: 'socha-jaroslava-vrchlickeho-petrin',
-    localizedNames: { cz: 'Socha Jaroslava Vrchlického', zh: '雅罗斯拉夫·弗尔赫利茨基雕像' },
+    localizedNames: { cz: 'Socha Jaroslava Vrchlického', zh: '雅罗斯拉夫·弗尔赫利茨基雕像', de: "Jaroslav-Vrchlický-Statue" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -34049,7 +34055,7 @@ Narodil se roku 1853 jako Emil Frída, přijal pseudonym a pustil se do převád
   {
     name: 'Statue of Jan Neruda',
     slug: 'socha-jana-nerudy-petrin',
-    localizedNames: { cz: 'Socha Jana Nerudy', zh: '扬·聂鲁达雕像' },
+    localizedNames: { cz: 'Socha Jana Nerudy', zh: '扬·聂鲁达雕像', de: "Jan-Neruda-Statue" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -34078,7 +34084,7 @@ Neruda, který žil v letech 1834 až 1891, byl básník a novinář a jeho Pov�
   {
     name: 'Fountain with Sculptures of Boys',
     slug: 'fontana-s-plastikami-chlapcu',
-    localizedNames: { cz: 'Fontána s plastikami chlapců', zh: '男孩雕塑喷泉' },
+    localizedNames: { cz: 'Fontána s plastikami chlapců', zh: '男孩雕塑喷泉', de: "Brunnen mit Knabenfiguren" },
     labels: ['fountain', 'sculpture', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -34106,7 +34112,7 @@ Fontána stojí v dolní části petřínských sadů nedaleko lanovky, tam, kde
   {
     name: 'Werich Villa',
     slug: 'werichova-vila',
-    localizedNames: { cz: 'Werichova vila', zh: '韦里赫别墅' },
+    localizedNames: { cz: 'Werichova vila', zh: '韦里赫别墅', de: "Werich-Villa" },
     labels: ['museum', 'cultural', 'classicism'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -34146,7 +34152,7 @@ Werich se sem s rodinou nastěhoval roku 1945 a zůstal až do své smrti v roce
     // 1873 provisional terminus, Těšnov opened 10 May 1875, blown up 16 March 1985.
     name: 'North Western Railway Customs House',
     slug: 'celnice-severozapadni-drahy',
-    localizedNames: { cz: 'Celnice Severozápadní dráhy', zh: '西北铁路海关楼' },
+    localizedNames: { cz: 'Celnice Severozápadní dráhy', zh: '西北铁路海关楼', de: "Zollhaus der Nordwestbahn" },
     labels: ['transport', 'national-revival', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -34187,7 +34193,7 @@ Trať zanikla v osmdesátých letech. Těšnovské nádraží, hrdou konečnou, 
     // brana-na-rohansky-ostrov card (arm filled in the 1950s, Metrostav base 1967-2006).
     name: 'Rohan Island Meadow',
     slug: 'rohansky-ostrov',
-    localizedNames: { cz: 'Louka na Rohanském ostrově', zh: '罗汉岛草地' },
+    localizedNames: { cz: 'Louka na Rohanském ostrově', zh: '罗汉岛草地', de: "Wiese auf der Rohan-Insel" },
     labels: ['island', 'nature', 'park', 'waterbody'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -34228,7 +34234,7 @@ Zbytek měl drsnější století. V letech 1967 až 2006 tu měl Metrostav zákl
     // and the origin of its name could not be confirmed, so they are left out.
     name: 'U Budyho Pub',
     slug: 'hostinec-u-budyho',
-    localizedNames: { cz: 'Hostinec U Budyho', zh: '布迪酒馆' },
+    localizedNames: { cz: 'Hostinec U Budyho', zh: '布迪酒馆', de: "Gasthaus U Budyho" },
     labels: ['restaurants-and-cafes', 'hidden-gem', 'waterbody'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -34263,7 +34269,7 @@ Roku 2008 z ní režisér Jan Hřebejk udělal hlavní dějiště filmu U mě do
   {
     name: 'Czech Academy of Sciences Building',
     slug: 'budova-akademie-ved',
-    localizedNames: { cz: 'Budova Akademie věd České republiky', zh: '捷克科学院大楼' },
+    localizedNames: { cz: 'Budova Akademie věd České republiky', zh: '捷克科学院大楼', de: "Gebäude der Akademie der Wissenschaften" },
     labels: ['academy', 'commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -34298,7 +34304,7 @@ Spořitelna tu zůstala do roku 1952. O dva roky později se nastěhovala Česko
   {
     name: 'Schirding Palace',
     slug: 'schirdingovsky-palac',
-    localizedNames: { cz: 'Schirdingovský palác', zh: '席尔丁宫' },
+    localizedNames: { cz: 'Schirdingovský palác', zh: '席尔丁宫', de: "Palais Schirding (Tschechische Anwaltskammer)" },
     labels: ['palace', 'classicism', 'communism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34333,7 +34339,7 @@ Roku 1953 bylo přízemím proraženo podloubí do Národní. Večer 17. listopa
   {
     name: 'Praha Insurance Palace',
     slug: 'palac-pojistovny-praha',
-    localizedNames: { cz: 'Palác pojišťovny Praha', zh: '布拉格保险公司大楼' },
+    localizedNames: { cz: 'Palác pojišťovny Praha', zh: '布拉格保险公司大楼', de: "Palais der Versicherung Praha (Theater Viola)" },
     labels: ['commercial', 'theatre', 'art-nouveau', 'cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -34368,7 +34374,7 @@ Divadlo Viola zabírá sál ve dvorní přístavbě, kde bývala vinárna Viola.
   {
     name: 'Václav Špála Gallery',
     slug: 'galerie-vaclava-spaly',
-    localizedNames: { cz: 'Galerie Václava Špály', zh: '瓦茨拉夫·什帕拉画廊' },
+    localizedNames: { cz: 'Galerie Václava Špály', zh: '瓦茨拉夫·什帕拉画廊', de: "Václav-Špála-Galerie" },
     labels: ['cultural', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34403,7 +34409,7 @@ Po roce 1989 znovu ožila a od roku 1990 se v ní předává Cena Jindřicha Cha
   {
     name: 'Drn',
     slug: 'budova-drn',
-    localizedNames: { cz: 'Drn', zh: '草皮大楼' },
+    localizedNames: { cz: 'Drn', zh: '草皮大楼', de: "Drn" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34438,7 +34444,7 @@ Drn je propojený s barokním Schönkirchovským palácem za ním v Mikulandské
   {
     name: 'Porges of Portheim Palace',
     slug: 'palac-porgesu-z-portheimu',
-    localizedNames: { cz: 'Palác Porgesů z Portheimu', zh: '波尔格斯宫' },
+    localizedNames: { cz: 'Palác Porgesů z Portheimu', zh: '波尔格斯宫', de: "Palais Porges von Portheim" },
     labels: ['palace', 'classicism', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34473,7 +34479,7 @@ Suvorov tu pobýval od 22. prosince 1799 do 28. ledna 1800 a odpočíval po svý
   {
     name: 'Chicago Palace',
     slug: 'palac-chicago',
-    localizedNames: { cz: 'Palác Chicago', zh: '芝加哥宫' },
+    localizedNames: { cz: 'Palác Chicago', zh: '芝加哥宫', de: "Palais Chicago" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34508,7 +34514,7 @@ Mezi hlasitějšími památkami kolem je to tichý soused, ale připomíná chv�
   {
     name: 'House of Applied Arts',
     slug: 'dum-umeleckeho-prumyslu',
-    localizedNames: { cz: 'Dům uměleckého průmyslu', zh: '工艺美术之家' },
+    localizedNames: { cz: 'Dům uměleckého průmyslu', zh: '工艺美术之家', de: "Haus des Kunstgewerbes" },
     labels: ['commercial', 'functionalism', 'cultural'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34543,7 +34549,7 @@ Po válce v ní sídlilo i nakladatelství Odeon a krátce po roce 1989 tu hrál
   {
     name: 'Ursuline Convent',
     slug: 'klaster-vorsilek',
-    localizedNames: { cz: 'Klášter voršilek', zh: '乌尔苏拉修女会修道院' },
+    localizedNames: { cz: 'Klášter voršilek', zh: '乌尔苏拉修女会修道院', de: "Ursulinenkloster" },
     labels: ['monastery', 'baroque', 'restaurants-and-cafes'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34578,7 +34584,7 @@ Roku 1951 komunisté klášter zrušili a část jeho pozemků posloužila v sed
   {
     name: 'Platýz Palace',
     slug: 'palac-platyz',
-    localizedNames: { cz: 'Palác Platýz', zh: '普拉蒂兹宫' },
+    localizedNames: { cz: 'Palác Platýz', zh: '普拉蒂兹宫', de: "Palais Platteis" },
     labels: ['house', 'classicism', 'medieval'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -34613,7 +34619,7 @@ Roku 1797 ho koupil Jakub Wimmer a roku 1813 z něj František Daubek udělal ve
   {
     name: 'Máj Department Store',
     slug: 'obchodni-dum-maj',
-    localizedNames: { cz: 'Obchodní dům Máj', zh: '五月百货' },
+    localizedNames: { cz: 'Obchodní dům Máj', zh: '五月百货', de: "Kaufhaus Máj" },
     labels: ['commercial', 'brutalism', 'communism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34648,7 +34654,7 @@ Po roce 1989 se jména střídala rychle: od roku 1992 Kmart, od roku 1996 Tesco
   {
     name: 'Metro Palace',
     slug: 'palac-metro',
-    localizedNames: { cz: 'Palác Metro', zh: '梅特罗宫' },
+    localizedNames: { cz: 'Palác Metro', zh: '梅特罗宫', de: "Palais Metro" },
     labels: ['cultural', 'commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -34686,7 +34692,7 @@ Po roce 1989 přestěhoval mim a herec Boris Hybner do bývalého kinosálu své
     // on Kokoschka's studio (top floor, north wing, from summer 1934).
     name: 'Bellevue Palace',
     slug: 'palac-bellevue',
-    localizedNames: { cz: 'Palác Bellevue', zh: '美景宫' },
+    localizedNames: { cz: 'Palác Bellevue', zh: '美景宫', de: "Palais Bellevue" },
     labels: ['house', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -34723,7 +34729,7 @@ V létě 1934 si tu Oskar Kokoschka, který odešel z Vídně, pronajal ateliér
     // visitczechia.com (dance floors in the old bath pools), praha1.cz.
     name: 'Karlovy lázně',
     slug: 'karlovy-lazne',
-    localizedNames: { cz: 'Karlovy lázně', zh: '查理浴场' },
+    localizedNames: { cz: 'Karlovy lázně', zh: '查理浴场', de: "Karlovy lázně" },
     labels: ['cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -34760,7 +34766,7 @@ Každé patro hraje jiný druh hudby, od hitparád přes taneční hudbu až po 
     // (Kostel svatého Václava (Zderaz), Svatováclavská trestnice), novinky.cz.
     name: 'Church of St. Wenceslas at Zderaz',
     slug: 'kostel-sv-vaclava-na-zderaze',
-    localizedNames: { cz: 'Kostel sv. Václava na Zderaze', zh: '泽德拉兹圣瓦茨拉夫教堂' },
+    localizedNames: { cz: 'Kostel sv. Václava na Zderaze', zh: '泽德拉兹圣瓦茨拉夫教堂', de: "St. Wenzel am Zderaz" },
     labels: ['church', 'gothic', 'romanesque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -34798,7 +34804,7 @@ Roku 1809 se z prázdných budov stala Svatováclavská trestnice, otevřená s 
     // hrady.cz (1899 neo-Baroque building for the German state Realgymnasium).
     name: 'Academic Grammar School',
     slug: 'akademicke-gymnazium',
-    localizedNames: { cz: 'Akademické gymnázium', zh: '学院文理中学' },
+    localizedNames: { cz: 'Akademické gymnázium', zh: '学院文理中学', de: "Akademisches Gymnasium" },
     labels: ['academy', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34835,7 +34841,7 @@ Novobarokní dům ve Štěpánské vznikl kolem let 1899 až 1900 pro úplně ji
     // (Palác Rokoko), aoc.archi (2008–2012 theatre renovation).
     name: 'Rokoko Palace',
     slug: 'palac-rokoko',
-    localizedNames: { cz: 'Palác Rokoko', zh: '洛可可宫' },
+    localizedNames: { cz: 'Palác Rokoko', zh: '洛可可宫', de: "Palais Rokoko" },
     labels: ['commercial', 'art-nouveau', 'cubism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34872,7 +34878,7 @@ Divadlo Rokoko je v suterénu od samého začátku a vystřídala se v něm pozo
     // (Fara u svatého Štěpána v Praze), encyklopedie.praha2.cz (čp. 568/10).
     name: 'St. Stephen\'s Rectory',
     slug: 'fara-u-sv-stepana',
-    localizedNames: { cz: 'Fara u sv. Štěpána', zh: '圣斯德望堂区神父住宅' },
+    localizedNames: { cz: 'Fara u sv. Štěpána', zh: '圣斯德望堂区神父住宅', de: "Pfarrhaus St. Stephan" },
     labels: ['baroque', 'embassy', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -34910,7 +34916,7 @@ Farní úřad se mezitím přestěhoval o pár ulic dál do Ječné a barokní f
     // 1 Oct 1930, closed May 1951, reopened 9 Dec 1993 by Havel and Mitterrand).
     name: 'French Institute in Prague',
     slug: 'institut-francais-de-prague',
-    localizedNames: { cz: 'Francouzský institut v Praze', zh: '布拉格法国文化中心' },
+    localizedNames: { cz: 'Francouzský institut v Praze', zh: '布拉格法国文化中心', de: "Französisches Institut Prag" },
     labels: ['cultural', 'embassy'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -34947,7 +34953,7 @@ Po roce 1948 se nálada změnila. Udání z roku 1949 z něj udělalo špionáž
     // (Reálné gymnázium v Ječné).
     name: 'Former Real Gymnasium in Ječná',
     slug: 'realne-gymnazium-v-jecne',
-    localizedNames: { cz: 'Reálné gymnázium v Ječné', zh: '耶奇纳街实科中学旧址' },
+    localizedNames: { cz: 'Reálné gymnázium v Ječné', zh: '耶奇纳街实科中学旧址', de: "Ehemaliges Realgymnasium in der Gerstengasse" },
     labels: ['academy', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -34984,7 +34990,7 @@ Dvacáté století k ní laskavé nebylo. Za první světové války se část b
     // (Mariánský ústav Kongregace Dcer Božské lásky, Ječná čp. 527/33), cs.wikipedia.
     name: 'John Paul II Church Nursing School',
     slug: 'cirkevni-zdravotnicka-skola-jecna',
-    localizedNames: { cz: 'Církevní střední zdravotnická škola Jana Pavla II.', zh: '若望保禄二世教会护理学校' },
+    localizedNames: { cz: 'Církevní střední zdravotnická škola Jana Pavla II.', zh: '若望保禄二世教会护理学校', de: "Kirchliche Pflegeschule Johannes Paul II." },
     labels: ['academy', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35022,7 +35028,7 @@ Roku 1950 musely sestry z rozhodnutí komunistického státu odejít. Rok nato b
     // Jan Gerstl), mff.cuni.cz history, cs.wikipedia.
     name: 'Faculty of Mathematics and Physics, Charles University',
     slug: 'mff-uk-ke-karlovu',
-    localizedNames: { cz: 'Matematicko-fyzikální fakulta Univerzity Karlovy', zh: '查理大学数学物理学院' },
+    localizedNames: { cz: 'Matematicko-fyzikální fakulta Univerzity Karlovy', zh: '查理大学数学物理学院', de: "Mathematisch-Physikalische Fakultät der Karlsuniversität" },
     labels: ['academy'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35059,7 +35065,7 @@ Dnes je Karlov jedním z několika areálů fakulty, vedle starého jezuitského
     // (1. lékařská fakulta UK), centrumcarolina.cuni.cz (Kateřinská 32).
     name: 'First Faculty of Medicine, Charles University',
     slug: 'prvni-lekarska-fakulta-uk',
-    localizedNames: { cz: '1. lékařská fakulta Univerzity Karlovy', zh: '查理大学第一医学院' },
+    localizedNames: { cz: '1. lékařská fakulta Univerzity Karlovy', zh: '查理大学第一医学院', de: "1. Medizinische Fakultät der Karlsuniversität" },
     labels: ['academy'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35096,7 +35102,7 @@ Mezi jejími absolventy jsou Jan Janský, který objevil čtyři krevní skupiny
     // (Přírodovědecká fakulta UK, Hrdličkovo muzeum člověka).
     name: 'Faculty of Science, Charles University',
     slug: 'prirodovedecka-fakulta-uk',
-    localizedNames: { cz: 'Přírodovědecká fakulta Univerzity Karlovy', zh: '查理大学理学院' },
+    localizedNames: { cz: 'Přírodovědecká fakulta Univerzity Karlovy', zh: '查理大学理学院', de: "Naturwissenschaftliche Fakultät der Karlsuniversität" },
     labels: ['academy', 'museum'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35133,7 +35139,7 @@ V budově fakulty ve Viničné 7 sídlí Hrdličkovo muzeum člověka, založen�
     // (Kupecká nemocnice).
     name: 'Merchants\' Hospital',
     slug: 'kupecka-nemocnice',
-    localizedNames: { cz: 'Kupecká nemocnice', zh: '商人医院' },
+    localizedNames: { cz: 'Kupecká nemocnice', zh: '商人医院', de: "Kaufmannsspital" },
     labels: ['hospital', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35170,7 +35176,7 @@ Budova byla upravována v 10. a 20. letech 20. století a roku 1926 dostala podk
     // (Městská přečerpávací stanice v Praze): a water-supply pumping station.
     name: 'Karlov Waterworks Pumping Station',
     slug: 'mestska-precerpavaci-stanice',
-    localizedNames: { cz: 'Městská přečerpávací stanice', zh: '卡尔洛夫自来水泵站' },
+    localizedNames: { cz: 'Městská přečerpávací stanice', zh: '卡尔洛夫自来水泵站', de: "Pumpstation Karlshof" },
     labels: ['factory', 'historicism', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35207,7 +35213,7 @@ V 70. letech 19. století město konečně budovalo pořádný vodovod a na karl
     // (Sanatorium Ondřeje Schneidera).
     name: 'Ondřej Schneider Sanatorium',
     slug: 'sanatorium-ondreje-schneidera',
-    localizedNames: { cz: 'Sanatorium Ondřeje Schneidera', zh: '翁德雷·施奈德疗养院' },
+    localizedNames: { cz: 'Sanatorium Ondřeje Schneidera', zh: '翁德雷·施奈德疗养院', de: "Ondřej-Schneider-Sanatorium" },
     labels: ['hospital', 'historicism', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35244,7 +35250,7 @@ Jeho poklad je ve třetím patře: Keramický salonek, který kolem roku 1914 na
     // (Pivovarský dům, Lípová čp. 511/15), cs.wikipedia (VÚPS, Ječná).
     name: 'Brewers\' House (Research Institute of Brewing and Malting)',
     slug: 'pivovarsky-dum-vups',
-    localizedNames: { cz: 'Pivovarský dům (Výzkumný ústav pivovarský a sladařský)', zh: '啤酒之家（啤酒与麦芽研究所）' },
+    localizedNames: { cz: 'Pivovarský dům (Výzkumný ústav pivovarský a sladařský)', zh: '啤酒之家（啤酒与麦芽研究所）', de: "Brauhaus (Forschungsinstitut für Brauerei und Mälzerei)" },
     labels: ['brewery', 'functionalism', 'restaurants-and-cafes'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35282,7 +35288,7 @@ Od roku 1937 tu sídlí Výzkumný ústav pivovarský a sladařský, založený 
     // 1918), called U Dubánků in the 19th c., rebuilt 1875 by Jan Frisch.
     name: 'House at the Two Dragons',
     slug: 'dum-u-dvou-draku',
-    localizedNames: { cz: 'Dům U Dvou draků', zh: '双龙之家' },
+    localizedNames: { cz: 'Dům U Dvou draků', zh: '双龙之家', de: "Haus zu den Zwei Drachen" },
     labels: ['house', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35318,7 +35324,7 @@ Roku 1875 byl zbořen a nahrazen dnešním novorenesančním činžovním domem 
     // (Doprava a sklad dekorací Národního divadla) and the user's notes.
     name: 'National Theatre Scenery Workshops',
     slug: 'dilny-a-sklad-dekoraci-narodniho-divadla',
-    localizedNames: { cz: 'Doprava a sklad dekorací Národního divadla', zh: '国家剧院布景工场与仓库' },
+    localizedNames: { cz: 'Doprava a sklad dekorací Národního divadla', zh: '国家剧院布景工场与仓库', de: "Kulissenwerkstätten des Nationaltheaters" },
     labels: ['cultural', 'historicism', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35355,7 +35361,7 @@ Při náletu na Prahu 14. února 1945 byla budova zasažena a většina dekorac�
     // (Ministerstvo spravedlnosti ČR; Špitál a chudobinec svatého Bartoloměje).
     name: 'Ministry of Justice',
     slug: 'ministerstvo-spravedlnosti',
-    localizedNames: { cz: 'Ministerstvo spravedlnosti', zh: '捷克司法部' },
+    localizedNames: { cz: 'Ministerstvo spravedlnosti', zh: '捷克司法部', de: "Justizministerium" },
     labels: ['municipal', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35394,7 +35400,7 @@ Roku 1933 se sem nastěhovalo ministerstvo zdravotnictví, což budovu aspoň ud
     // the convent and hospital.
     name: 'Convent and Hospital of St. Elizabeth',
     slug: 'klaster-a-nemocnice-sv-alzbety',
-    localizedNames: { cz: 'Klášter a nemocnice sv. Alžběty', zh: '圣伊丽莎白修道院与医院' },
+    localizedNames: { cz: 'Klášter a nemocnice sv. Alžběty', zh: '圣伊丽莎白修道院与医院', de: "Elisabethinenkloster und -spital" },
     labels: ['monastery', 'hospital', 'baroque'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35431,7 +35437,7 @@ Za komunismu byla nemocnice roku 1948 znárodněna a 3. září 1957 byly sestry
     // (Všeobecná fakultní nemocnice v Praze).
     name: 'General University Hospital in Prague',
     slug: 'vseobecna-fakultni-nemocnice',
-    localizedNames: { cz: 'Všeobecná fakultní nemocnice v Praze', zh: '布拉格综合大学医院' },
+    localizedNames: { cz: 'Všeobecná fakultní nemocnice v Praze', zh: '布拉格综合大学医院', de: "Allgemeines Universitätskrankenhaus Prag" },
     labels: ['hospital', 'classicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35467,7 +35473,7 @@ Rozrostla se v celou lékařskou čtvrť. Bývalá jezuitská kolej na Karlově 
     // Added 2026-11-12 (coordinates user-supplied). Facts: cs.wikipedia (Braunův dům).
     name: 'Braun House',
     slug: 'brauniv-dum',
-    localizedNames: { cz: 'Braunův dům', zh: '布劳恩之家' },
+    localizedNames: { cz: 'Braunův dům', zh: '布劳恩之家', de: "Braun-Haus" },
     labels: ['house', 'baroque', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -35505,7 +35511,7 @@ Barokně byl dům přestavěn v 60. letech 18. století. V letech 1786 až 1831 
     // 1938/39 to widen Resslova).
     name: 'Charles Square Center',
     slug: 'charles-square-center',
-    localizedNames: { cz: 'Charles Square Center', zh: '查理广场中心' },
+    localizedNames: { cz: 'Charles Square Center', zh: '查理广场中心', de: "Charles Square Center" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35542,7 +35548,7 @@ Dnešní budova vyrostla až v letech 2000 až 2002 podle návrhu chicagské kan
     // (Pomník Karoliny Světlé; Českoslovanská akademie obchodní for Resslova 5).
     name: 'Karolina Světlá Monument',
     slug: 'pomnik-karoliny-svetle',
-    localizedNames: { cz: 'Pomník Karoliny Světlé', zh: '卡罗利娜·斯韦特拉纪念碑' },
+    localizedNames: { cz: 'Pomník Karoliny Světlé', zh: '卡罗利娜·斯韦特拉纪念碑', de: "Karolina-Světlá-Denkmal" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35580,7 +35586,7 @@ Busta stojí na šedém žulovém podstavci s černou mramorovou deskou s daty 2
     // denikn.cz and prazskyprehled.cz (two towers in police courtyards, not public).
     name: 'Old Town Fortification Towers',
     slug: 'staromestske-opevneni',
-    localizedNames: { cz: 'Staroměstské opevnění', zh: '老城城墙塔楼' },
+    localizedNames: { cz: 'Staroměstské opevnění', zh: '老城城墙塔楼', de: "Altstädter Befestigungstürme" },
     labels: ['castle and fortress', 'gothic', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -35617,7 +35623,7 @@ Několik věží přežilo právě proto, že byly pohlceny: zastavěné do dvor
     // (Českoslovanská akademie obchodní).
     name: 'Czechoslavonic Business Academy',
     slug: 'ceskoslovanska-akademie-obchodni',
-    localizedNames: { cz: 'Českoslovanská akademie obchodní', zh: '捷克斯拉夫商业学院' },
+    localizedNames: { cz: 'Českoslovanská akademie obchodní', zh: '捷克斯拉夫商业学院', de: "Tschechoslawische Handelsakademie" },
     labels: ['academy', 'historicism'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -35656,7 +35662,7 @@ Hašek tu studoval v letech 1899 až 1902 a část jeho vysvědčení se dochova
     // tower: 1898 demolition plan, 1903 restoration by Antonín Wiehl).
     name: 'Old Police Directorate ("Čtyřka")',
     slug: 'policejni-reditelstvi-bartolomejska',
-    localizedNames: { cz: 'Policejní ředitelství v Bartolomějské („Čtyřka“)', zh: '巴尔托洛梅斯卡街老警察总局（“四号”）' },
+    localizedNames: { cz: 'Policejní ředitelství v Bartolomějské („Čtyřka“)', zh: '巴尔托洛梅斯卡街老警察总局（“四号”）', de: "Alte Polizeidirektion („Čtyřka“)" },
     labels: ['municipal', 'national-revival', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -35698,7 +35704,7 @@ Jaroslav Hašek znal Čtyřku zevnitř. V prosinci 1914, kdy válka teprve zača
     // 1933/1938/1947/1959, first title 1947, monument 2000, demolished 2011).
     name: 'Štvanice Island',
     slug: 'stvanice',
-    localizedNames: { cz: 'Ostrov Štvanice', zh: '施特万尼采岛' },
+    localizedNames: { cz: 'Ostrov Štvanice', zh: '施特万尼采岛', de: "Hetzinsel" },
     labels: ['island', 'park', 'waterbody'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -35741,7 +35747,7 @@ Jeho nejslavnější stavba už nestojí. Zimní stadion Josefa Fuchse, otevřen
     // NKÚ at Jankovcova 1518/2 from 2007 (nku.cz).
     name: 'Tokovo (former Kovo Palace)',
     slug: 'tokovo',
-    localizedNames: { cz: 'Tokovo (bývalý palác Kovo)', zh: 'Tokovo大楼（原Kovo外贸大楼）' },
+    localizedNames: { cz: 'Tokovo (bývalý palác Kovo)', zh: 'Tokovo大楼（原Kovo外贸大楼）', de: "Tokovo (ehem. Kovo-Palast)" },
     labels: ['commercial', 'contemporary', 'communism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -35784,7 +35790,7 @@ Po roce 2000 byla budova důkladně přestavěna podle návrhu Víta Másla a Da
     // hospital as a Jew, died 1 Sep (cs.wikipedia "Jiří Orten").
     name: 'Masaryk Schools (Ortenovo náměstí)',
     slug: 'masarykovy-skoly-holesovice',
-    localizedNames: { cz: 'Masarykovy školy (Ortenovo náměstí)', zh: '马萨里克学校（奥尔滕广场）' },
+    localizedNames: { cz: 'Masarykovy školy (Ortenovo náměstí)', zh: '马萨里克学校（奥尔滕广场）', de: "Masaryk-Schulen (Ortenovo náměstí)" },
     labels: ['academy', 'square'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -35826,7 +35832,7 @@ Samo náměstí mělo šest jmen. Od roku 1903 se jmenovalo U Uranie podle dřev
     // guide 1906-1931, nationalised 1948, Vyšehrad tomb) and "Emil Králíček".
     name: 'Maribor House (Vaněk Seed Company)',
     slug: 'dum-maribor',
-    localizedNames: { cz: 'Dům Maribor (Vaňkovo semenářství)', zh: '马里博尔楼（瓦涅克种子公司）' },
+    localizedNames: { cz: 'Dům Maribor (Vaňkovo semenářství)', zh: '马里博尔楼（瓦涅克种子公司）', de: "Haus Maribor (Samenhandlung Vaněk)" },
     labels: ['commercial', 'art-nouveau', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -35870,7 +35876,7 @@ Vaněk, narozený roku 1869, založil firmu roku 1899 v domě na Václavském n�
     // 3 Apr 2024 (clock restored in 2023, Jan Poš's Synapse planned).
     name: 'Florenc Metro Station and Clock',
     slug: 'stanice-metra-florenc',
-    localizedNames: { cz: 'Stanice metra Florenc a hodiny', zh: '弗洛伦茨地铁站与钟柱' },
+    localizedNames: { cz: 'Stanice metra Florenc a hodiny', zh: '弗洛伦茨地铁站与钟柱', de: "Metrostation Florenc und Uhr" },
     labels: ['transport', 'underground', 'sculpture', 'communism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -35910,7 +35916,7 @@ C线在1974年5月9日通到这里，车站很浅，离地面只有九米左右�
     // sold there since 2013.
     name: 'Praha-Zbraslav Station',
     slug: 'praha-zbraslav-nadrazi',
-    localizedNames: { cz: 'Praha-Zbraslav nádraží', zh: '布拉格-兹布拉斯拉夫火车站' },
+    localizedNames: { cz: 'Praha-Zbraslav nádraží', zh: '布拉格-兹布拉斯拉夫火车站', de: "Bahnhof Prag-Zbraslav" },
     labels: ['transport', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -35948,7 +35954,7 @@ Po roce 1918 to byla Zbraslav-Závist, od roku 1937 prostě Zbraslav, a když se
     // the 2014 "Ruská?" signs).
     name: 'Krymská Street',
     slug: 'krymska-ulice',
-    localizedNames: { cz: 'Krymská ulice', zh: '克里姆斯卡街' },
+    localizedNames: { cz: 'Krymská ulice', zh: '克里姆斯卡街', de: "Krymská-Straße" },
     labels: ['street', 'restaurants-and-cafes'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -35987,7 +35993,7 @@ Pak, zhruba v letech 2005 až 2010, přišly kavárny: kavárna-knihkupectví Sh
     // cs.wikipedia "Barrandov" (heritage zone 1993).
     name: 'Barrandov Villa Quarter',
     slug: 'barrandovska-vilova-ctvrt',
-    localizedNames: { cz: 'Vilová kolonie na Barrandově', zh: '巴兰多夫别墅区' },
+    localizedNames: { cz: 'Vilová kolonie na Barrandově', zh: '巴兰多夫别墅区', de: "Villenkolonie Barrandov" },
     labels: ['villa', 'functionalism'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -36026,7 +36032,7 @@ Havlové o majetek po komunistickém převratu přišli. Starý Barrandov byl v 
     // differs (1935 / 1937), so the text says only "the 1930s".
     name: 'President Masaryk Square (Kunratice)',
     slug: 'namesti-prezidenta-masaryka-kunratice',
-    localizedNames: { cz: 'Náměstí Prezidenta Masaryka (Kunratice)', zh: '马萨里克总统广场（昆拉蒂采）' },
+    localizedNames: { cz: 'Náměstí Prezidenta Masaryka (Kunratice)', zh: '马萨里克总统广场（昆拉蒂采）', de: "Präsident-Masaryk-Platz (Kunratice)" },
     labels: ['square', 'monument'],
     district: 'Praha 4',
     quarter: 'Kunratice',
@@ -36064,7 +36070,7 @@ Vrátila se až po roce 1989: restaurovaná busta se na své náměstí vrátila
     // turistika.cz (red-marked trail and signposts on the square).
     name: 'Zbraslav Square',
     slug: 'zbraslavske-namesti',
-    localizedNames: { cz: 'Zbraslavské náměstí', zh: '兹布拉斯拉夫广场' },
+    localizedNames: { cz: 'Zbraslavské náměstí', zh: '兹布拉斯拉夫广场', de: "Marktplatz Königsaal" },
     labels: ['square'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -36104,7 +36110,7 @@ Náměstí je také místem, kde začínají procházky. Prochází jím červen
     // text does not say.
     name: 'Calvary "U Tří svatých"',
     slug: 'kalvarie-u-tri-svatych',
-    localizedNames: { cz: 'Sousoší kalvárie „U Tří svatých“', zh: '"三圣"骷髅地群像' },
+    localizedNames: { cz: 'Sousoší kalvárie „U Tří svatých“', zh: '"三圣"骷髅地群像', de: "Kalvarie „U Tří svatých“" },
     labels: ['sculpture', 'baroque', 'hidden-gem'],
     district: 'Praha 4',
     quarter: 'Kunratice',
@@ -36145,7 +36151,7 @@ Jméno sochy přežilo: šedesát let lidé říkali „U Tří svatých“ kři
     // on the walls), novinky.cz (over 150 million crowns).
     name: 'Church of Christ the Saviour (Barrandov)',
     slug: 'kostel-krista-spasitele-barrandov',
-    localizedNames: { cz: 'Kostel Krista Spasitele (Barrandov)', zh: '基督救世主教堂（巴兰多夫）' },
+    localizedNames: { cz: 'Kostel Krista Spasitele (Barrandov)', zh: '基督救世主教堂（巴兰多夫）', de: "Christus-Erlöser-Kirche (Barrandov)" },
     labels: ['church', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -36187,7 +36193,7 @@ V roce 2021 získal titul Stavba roku a porota ocenila, jak v moderní jednoduch
     // architect were not found, so the text gives neither.
     name: 'Nedvěd Square',
     slug: 'nedvedovo-namesti',
-    localizedNames: { cz: 'Nedvědovo náměstí', zh: '内德维德广场' },
+    localizedNames: { cz: 'Nedvědovo náměstí', zh: '内德维德广场', de: "Nedvěd-Platz und Denkmal für die Kämpfer des Prager Maiaufstands" },
     labels: ['square', 'monument', 'world-wars'],
     district: 'Praha 4',
     quarter: 'Podolí',
@@ -36231,7 +36237,7 @@ V květnu 1945 se Podolím bojovalo. Pomník před školou, nadživotní postava
     // Netherlands since 2002). The two dates (1658 / 1713) are both given as such.
     name: 'Manoušek Bell Foundry (Zbraslav)',
     slug: 'zvonarna-manousek-zbraslav',
-    localizedNames: { cz: 'Zvonařská dílna Manoušek (Zbraslav)', zh: '马努谢克铸钟作坊（兹布拉斯拉夫）' },
+    localizedNames: { cz: 'Zvonařská dílna Manoušek (Zbraslav)', zh: '马努谢克铸钟作坊（兹布拉斯拉夫）', de: "Glockengießerei Manoušek (Zbraslav)" },
     labels: ['museum', 'hidden-gem'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -36273,7 +36279,7 @@ V srpnu 2002 vystoupala povodeň v domě asi pět metrů, až do podkroví, a zn
     // offices, the largest office building in Prague built in one stage).
     name: 'Florentinum',
     slug: 'florentinum',
-    localizedNames: { cz: 'Florentinum', zh: 'Florentinum大楼' },
+    localizedNames: { cz: 'Florentinum', zh: 'Florentinum大楼', de: "Florentinum" },
     labels: ['commercial', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -36307,7 +36313,7 @@ Stojí na místě staré budovy České typografie, prosklené brutalistní stav
     // (rebuilt 1935-38 and 1994-97). Těšnov station 1875-1972 (Florenc pack text).
     name: 'Hotel Opera',
     slug: 'hotel-opera-tesnov',
-    localizedNames: { cz: 'Hotel Opera', zh: '歌剧酒店' },
+    localizedNames: { cz: 'Hotel Opera', zh: '歌剧酒店', de: "Hotel Opera" },
     labels: ['commercial', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -36343,7 +36349,7 @@ Dům na rohu Těšnova a Stárkovy ulice postavil kolem let 1890 až 1891 stavit
     // yellow and carmine facades are the user's own description.
     name: 'Hotel Opatov and Sandra',
     slug: 'hotel-opatov-a-sandra',
-    localizedNames: { cz: 'Hotel Opatov a Sandra', zh: '奥帕托夫酒店与桑德拉楼' },
+    localizedNames: { cz: 'Hotel Opatov a Sandra', zh: '奥帕托夫酒店与桑德拉楼', de: "Opatov" },
     labels: ['tower', 'communism'],
     district: 'Praha 11',
     quarter: 'Chodov',
@@ -36383,7 +36389,7 @@ Další léta byla méně laskavá. Ze Sandry se stala levná ubytovna se špatn
     // stage begun July 2025 for almost CZK 75 million, due by the end of 2026.
     name: 'Central Park of Jižní Město',
     slug: 'centralni-park-jizniho-mesta',
-    localizedNames: { cz: 'Centrální park Jižního Města', zh: '南城中央公园' },
+    localizedNames: { cz: 'Centrální park Jižního Města', zh: '南城中央公园', de: "Zentralpark Jižní Město" },
     labels: ['park'],
     district: 'Praha 11',
     quarter: 'Chodov',
@@ -36423,7 +36429,7 @@ Poslední etapa začala v červenci 2025 a má být hotová do konce roku 2026, 
     // 1948, Linden of the Republic 1998, a banana tree flowering in 1926.
     name: 'Herold Gardens',
     slug: 'heroldovy-sady',
-    localizedNames: { cz: 'Heroldovy sady', zh: '赫罗尔德公园' },
+    localizedNames: { cz: 'Heroldovy sady', zh: '赫罗尔德公园', de: "Herold-Park" },
     labels: ['park', 'national-revival'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -36464,7 +36470,7 @@ Tím starostou byl Josef Herold, narozený tu v roce 1850 jako syn řezníka, ad
     // war, Agrotechna after 1947, flats and offices after 1989.
     name: 'Vršovice Sugar Refinery',
     slug: 'cukrovar-vrsovice',
-    localizedNames: { cz: 'Cukrovar Vršovice', zh: '弗尔绍维采制糖厂' },
+    localizedNames: { cz: 'Cukrovar Vršovice', zh: '弗尔绍维采制糖厂', de: "Zuckerfabrik Wrschowitz" },
     labels: ['factory', 'hidden-gem'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -36505,7 +36511,7 @@ V roce 1939, za německé okupace, se výroba zastavila a firma byla arizována,
     // vineyard of Marlen and Madlen. The tvrz and the granary have their own card.
     name: 'Panská zahrada (Dubeč)',
     slug: 'panska-zahrada-dubec',
-    localizedNames: { cz: 'Panská zahrada (Dubeč)', zh: '杜贝奇领主花园' },
+    localizedNames: { cz: 'Panská zahrada (Dubeč)', zh: '杜贝奇领主花园', de: "Panská zahrada (Dubeč)" },
     labels: ['park', 'hidden-gem'],
     district: 'Praha 15',
     quarter: 'Dubeč',
@@ -36547,7 +36553,7 @@ V květnu 2009 se ji Dubeč pustila zachraňovat. Celý pozemek se vyčistil, te
     // 1681, stone given for the National Theatre, survey 2007–2008.
     name: 'Dubeč Granary and Fortress',
     slug: 'dubecky-spejchar',
-    localizedNames: { cz: 'Dubečský špejchar a tvrz', zh: '杜贝奇粮仓与要塞遗址' },
+    localizedNames: { cz: 'Dubečský špejchar a tvrz', zh: '杜贝奇粮仓与要塞遗址', de: "Speicher und Feste Dubeč" },
     labels: ['homestead', 'castle and fortress', 'baroque', 'ruin'],
     district: 'Praha 15',
     quarter: 'Dubeč',
@@ -36590,7 +36596,7 @@ Odtud už to šlo jen z kopce. Její pán Adam Zápský se přidal ke stavovské
     // emperor; popular with anglers, rarely visited by tourists.
     name: 'Lítožnice',
     slug: 'litoznice',
-    localizedNames: { cz: 'Přírodní památka Lítožnice', zh: '利托日尼采自然保护地' },
+    localizedNames: { cz: 'Přírodní památka Lítožnice', zh: '利托日尼采自然保护地', de: "Lítožnice" },
     labels: ['nature', 'waterbody', 'hidden-gem'],
     district: 'Praha 15',
     quarter: 'Dubeč',
@@ -36631,7 +36637,7 @@ Přírodní památkou je místo od 1. září 1988, má zhruba 28 hektarů a pat
     // cs.wikipedia (b. 1960, AVU 1980–87, Tvrdohlaví 1987, Chalupecký Prize 1995).
     name: 'Pegasus (Barrandov)',
     slug: 'pegas-barrandov',
-    localizedNames: { cz: 'Pegas (Barrandov)', zh: '巴兰多夫飞马' },
+    localizedNames: { cz: 'Pegas (Barrandov)', zh: '巴兰多夫飞马', de: "Pegasus (Barrandov)" },
     labels: ['sculpture', 'communism'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -36672,7 +36678,7 @@ Gabriel, narozený v Praze v roce 1960, tehdy právě dokončil Akademii výtvar
     // fits Jiří Trnka, as the user also assumed.
     name: 'Trnkovo náměstí',
     slug: 'trnkovo-namesti',
-    localizedNames: { cz: 'Trnkovo náměstí', zh: '特伦卡广场' },
+    localizedNames: { cz: 'Trnkovo náměstí', zh: '特伦卡广场', de: "Trnkovo náměstí" },
     labels: ['square', 'communism'],
     district: 'Praha 5',
     quarter: 'Hlubočepy',
@@ -36714,7 +36720,7 @@ Kaskáda dokončená v roce 2015 končí vysokým kovovým rámem, který měl p
     // to September), an intake for the Podolí waterworks, a 1929 advert.
     name: 'Rowing Island',
     slug: 'veslarsky-ostrov',
-    localizedNames: { cz: 'Veslařský ostrov', zh: '赛艇岛' },
+    localizedNames: { cz: 'Veslařský ostrov', zh: '赛艇岛', de: "Ruderinsel" },
     labels: ['island', 'nature'],
     district: 'Praha 4',
     quarter: 'Podolí',
@@ -36758,7 +36764,7 @@ Veslaři přišli s kluby konce 19. století, mezi nimi Český yacht klub, zalo
     // rode in; the driver badly wounded). The plaque is on no. 14.
     name: 'Podolí Embankment',
     slug: 'podolske-nabrezi',
-    localizedNames: { cz: 'Podolské nábřeží', zh: '波多利河堤' },
+    localizedNames: { cz: 'Podolské nábřeží', zh: '波多利河堤', de: "Podoler Kai" },
     labels: ['street', 'communism'],
     district: 'Praha 4',
     quarter: 'Podolí',
@@ -36802,7 +36808,7 @@ Na domě číslo 14 u vodárny připomíná deska se dvěma mladými tvářemi 2
     // Studio based there in 2026.
     name: 'Storch Villa',
     slug: 'storchova-vila',
-    localizedNames: { cz: 'Storchova vila', zh: '施托赫别墅' },
+    localizedNames: { cz: 'Storchova vila', zh: '施托赫别墅', de: "Storch-Villa" },
     labels: ['villa', 'historicism'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -36844,7 +36850,7 @@ Zlá léta přišla po roce 2010. Majitel, firma, jejíž vlastník žil v Moskv
     // cooling vessel still in use at U Fleků, listed 1964.
     name: 'Former Monastery Brewery (Zbraslav)',
     slug: 'klasterni-pivovar-zbraslav',
-    localizedNames: { cz: 'Bývalý klášterní pivovar Zbraslav', zh: '兹布拉斯拉夫修道院旧啤酒厂' },
+    localizedNames: { cz: 'Bývalý klášterní pivovar Zbraslav', zh: '兹布拉斯拉夫修道院旧啤酒厂', de: "Ehemalige Klosterbrauerei (Königsaal)" },
     labels: ['brewery', 'factory', 'baroque'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -36885,7 +36891,7 @@ V roce 1910 koupil textilní průmyslník Cyril Bartoň z Dobenína zámek i s p
     // restored 2012–2018, listed.
     name: "Gamekeeper's Lodge (Zbraslav)",
     slug: 'myslivna-zbraslav',
-    localizedNames: { cz: 'Myslivna Zbraslav', zh: '兹布拉斯拉夫猎人小屋' },
+    localizedNames: { cz: 'Myslivna Zbraslav', zh: '兹布拉斯拉夫猎人小屋', de: "Jägerhaus (Königsaal)" },
     labels: ['house', 'classicism', 'baroque'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -36927,7 +36933,7 @@ Noví páni Zbraslavi, knížata z Oettingen-Wallersteinu, ji používali při h
     // not in the sources, so the text doesn't guess.
     name: 'Planá růže Villa',
     slug: 'vila-plana-ruze',
-    localizedNames: { cz: 'Vila Planá růže', zh: '野玫瑰别墅' },
+    localizedNames: { cz: 'Vila Planá růže', zh: '野玫瑰别墅', de: "Villa Planá růže" },
     labels: ['villa', 'historicism', 'art-nouveau'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -36975,7 +36981,7 @@ Kdo ji postavil a proč nese jméno plané růže, prameny neříkají. Je to so
     // Van Helsing shoot and the 2024 sale from the chateau article.
     name: 'Kunratice Chateau Park and Pheasantry',
     slug: 'zamecky-park-kunratice',
-    localizedNames: { cz: 'Zámecký park a bažantnice Kunratice', zh: '昆拉蒂采城堡公园与野鸡林' },
+    localizedNames: { cz: 'Zámecký park a bažantnice Kunratice', zh: '昆拉蒂采城堡公园与野鸡林', de: "Schlosspark und Fasanerie Kunratice" },
     labels: ['park', 'baroque'],
     district: 'Praha 4',
     quarter: 'Kunratice',
@@ -37019,7 +37025,7 @@ Zámek sám vystřídal mnoho majitelů, od Šternberků přes hrabata z Goltze,
     // The text hedges as the sources do.
     name: 'Petrské Square',
     slug: 'petrske-namesti',
-    localizedNames: { cz: 'Petrské náměstí', zh: '彼得广场' },
+    localizedNames: { cz: 'Petrské náměstí', zh: '彼得广场', de: "Petersplatz" },
     labels: ['square', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37064,7 +37070,7 @@ Zhruba mezi lety 1880 a 1950 svedli kluci z Petrské čtvrti nejednu bitvu s klu
     // Kafka Suite (historichotels.org). The safety-helmet story is left out.
     name: "Workers' Accident Insurance Institute (Na Poříčí)",
     slug: 'delnicka-urazova-pojistovna-na-porici',
-    localizedNames: { cz: 'Dělnická úrazová pojišťovna (Na Poříčí)', zh: '工人意外保险局（波日奇街）' },
+    localizedNames: { cz: 'Dělnická úrazová pojišťovna (Na Poříčí)', zh: '工人意外保险局（波日奇街）', de: "Arbeiter-Unfallversicherungsanstalt (Poritsch)" },
     labels: ['historicism', 'cultural'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37108,7 +37114,7 @@ Proměnu, Ortel i první kapitoly Procesu napsal tenhle pojišťovací úřední
     // Solemn tone.
     name: 'Site of the 1928 Collapse (Na Poříčí 31)',
     slug: 'zriceni-domu-na-porici-1928',
-    localizedNames: { cz: 'Místo zřícení domu Na Poříčí (1928)', zh: '1928年波日奇街塌楼旧址' },
+    localizedNames: { cz: 'Místo zřícení domu Na Poříčí (1928)', zh: '1928年波日奇街塌楼旧址', de: "Ort des Hauseinsturzes von 1928 (Poritsch 31) (heute Hotel Harmony)" },
     labels: ['world-wars', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37151,7 +37157,7 @@ Oficiálně bylo příčinou přetížení nárožních pilířů; tehdy mnozí 
     // with tubular furniture again; listed 2014; returned in restitution.
     name: 'Hotel Axa',
     slug: 'hotel-axa',
-    localizedNames: { cz: 'Hotel Axa', zh: 'Axa酒店' },
+    localizedNames: { cz: 'Hotel Axa', zh: 'Axa酒店', de: "Hotel Axa" },
     labels: ['commercial', 'functionalism', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37194,7 +37200,7 @@ Po roce 1948 byl hotel znárodněn a trubkový nábytek zmizel, zatímco bazén 
     // 1847–1901 (Kněževes; died at Zvíkovec; Varieté in Karlín, Stýblův dům).
     name: 'Kindl House',
     slug: 'kindluv-dum',
-    localizedNames: { cz: 'Kindlův dům', zh: '金德尔之家' },
+    localizedNames: { cz: 'Kindlův dům', zh: '金德尔之家', de: "Kindl-Haus" },
     labels: ['house', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37236,7 +37242,7 @@ A chtěl síň slávy svého oboru. Patnáct bust vytvořil sochař Bohuslav Sch
     // Bishop's Court burned in 1420.
     name: "Biskupský dvůr (Bishop's Court)",
     slug: 'biskupsky-dvur',
-    localizedNames: { cz: 'Biskupský dvůr', zh: '主教庭院' },
+    localizedNames: { cz: 'Biskupský dvůr', zh: '主教庭院', de: "Bischofshof" },
     labels: ['street', 'medieval'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37284,7 +37290,7 @@ Biskupové přišli později, a to přes samotné křižovníky. V letech 1561 a
     // child centre on its ground floor in 1992; seat of YMCA ČR.
     name: 'YMCA Palace',
     slug: 'palac-ymca',
-    localizedNames: { cz: 'Palác YMCA', zh: 'YMCA宫' },
+    localizedNames: { cz: 'Palác YMCA', zh: 'YMCA宫', de: "Palais YMCA" },
     labels: ['functionalism', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -37326,7 +37332,7 @@ Pak přišly přestávky, jaké to století přinášelo. YMCA musela v říjnu 
     // lived here, not claims about which room they were written in.
     name: "Dvořák's House",
     slug: 'dvorakuv-dum-zitna',
-    localizedNames: { cz: 'Dvořákův dům', zh: '德沃夏克故居' },
+    localizedNames: { cz: 'Dvořákův dům', zh: '德沃夏克故居', de: "Dvořák-Haus" },
     labels: ['house', 'cultural', 'national-revival'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -37370,7 +37376,7 @@ Zemřel v Praze 1. května 1904 a pohřben byl na Vyšehradě. Byt je soukromý 
     // clinic, Institute of Haematology and Blood Transfusion).
     name: 'Jesuit College (Charles Square)',
     slug: 'jezuitska-kolej-karlovo-namesti',
-    localizedNames: { cz: 'Jezuitská kolej (Karlovo náměstí)', zh: '查理广场耶稣会学院' },
+    localizedNames: { cz: 'Jezuitská kolej (Karlovo náměstí)', zh: '查理广场耶稣会学院', de: "Jesuitenkolleg (Karlsplatz)" },
     labels: ['baroque', 'municipal'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -37412,7 +37418,7 @@ V roce 1773 papež jezuitský řád zrušil a kolej připadla armádě, nejprve 
     // water urns and two stone benches, in the north of the square; listed.
     name: 'Vítězslav Hálek Monument',
     slug: 'pomnik-vitezslava-halka',
-    localizedNames: { cz: 'Pomník Vítězslava Hálka', zh: '维捷斯拉夫·哈莱克纪念碑' },
+    localizedNames: { cz: 'Pomník Vítězslava Hálka', zh: '维捷斯拉夫·哈莱克纪念碑', de: "Vítězslav-Hálek-Denkmal" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -37455,7 +37461,7 @@ Je kulturní památkou a dělá přesně to, co jeho tvůrci zamýšleli: lidé 
     // is general knowledge.
     name: 'Jan Evangelista Purkyně Monument',
     slug: 'pomnik-jana-evangelisty-purkyne',
-    localizedNames: { cz: 'Pomník Jana Evangelisty Purkyně', zh: '扬·埃万盖利斯塔·浦肯野纪念碑' },
+    localizedNames: { cz: 'Pomník Jana Evangelisty Purkyně', zh: '扬·埃万盖利斯塔·浦肯野纪念碑', de: "Purkyně-Denkmal" },
     labels: ['monument', 'sculpture'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -37500,7 +37506,7 @@ Pomník vytvořili v roce 1961 Oskar Kozák a Vladimír Štrunc a stojí na pods
     // revitalisation planned after the 2020 traffic works.
     name: 'Charles Square Park',
     slug: 'park-karlovo-namesti',
-    localizedNames: { cz: 'Park na Karlově náměstí', zh: '查理广场公园' },
+    localizedNames: { cz: 'Park na Karlově náměstí', zh: '查理广场公园', de: "Park am Karlsplatz" },
     labels: ['park', 'national-revival'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -37539,7 +37545,7 @@ Park je také galerií národního obrození: mezi stromy stojí busty a sochy b
     // ccsh.cz (Martin Jindra, 2023), spol-fb.cz, umenipromesto.eu, JTA 1935/1937.
     name: "Statue of Moses",
     slug: 'socha-mojzise',
-    localizedNames: { cz: "Socha Mojžíše", zh: "摩西像" },
+    localizedNames: { cz: "Socha Mojžíše", zh: "摩西像", de: "Moses-Statue" },
     labels: ["sculpture", "world-wars", "art-nouveau"],
     district: 'Praha 1',
     quarter: 'Josefov',
@@ -37581,7 +37587,7 @@ Vydržel tu necelé tři roky. Za okupace ho městská správa pod německým ve
     // Wikipedia, goethe.de (Kafka's Prague), kafkamuseum.cz.
     name: "Fairmont Golden Prague (former InterContinental)",
     slug: 'fairmont-golden-prague',
-    localizedNames: { cz: "Fairmont Golden Prague (bývalý InterContinental)", zh: "费尔蒙金色布拉格酒店（原洲际酒店）" },
+    localizedNames: { cz: "Fairmont Golden Prague (bývalý InterContinental)", zh: "费尔蒙金色布拉格酒店（原洲际酒店）", de: "Fairmont Golden Prague (ehem. InterContinental)" },
     labels: ['commercial', 'brutalism', 'communism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -37620,7 +37626,7 @@ Pozemek má ale i starší příběh. Na tomhle rohu stával dům U Lodi, kde Fr
     // upm.cz, prague.eu, Wikipedia.
     name: "Museum of Decorative Arts in Prague",
     slug: 'umeleckoprumyslove-museum',
-    localizedNames: { cz: "Uměleckoprůmyslové museum v Praze", zh: "布拉格工艺美术博物馆" },
+    localizedNames: { cz: "Uměleckoprůmyslové museum v Praze", zh: "布拉格工艺美术博物馆", de: "Kunstgewerbemuseum Prag" },
     labels: ["museum", "historicism"],
     district: 'Praha 1',
     quarter: 'Josefov',
@@ -37659,7 +37665,7 @@ Uvnitř jsou jedny z nejlepších sbírek svého druhu ve střední Evropě: če
     // wall, so the text says the painting is the current one.
     name: 'Moskevská Street Art Wall',
     slug: 'zed-street-artu-moskevska',
-    localizedNames: { cz: 'Zeď se street artem v Moskevské', zh: '莫斯科街涂鸦墙' },
+    localizedNames: { cz: 'Zeď se street artem v Moskevské', zh: '莫斯科街涂鸦墙', de: "Street-Art-Wand in der Moskevská" },
     labels: ['cultural', 'contemporary'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -37700,7 +37706,7 @@ Malba obtáčí roh přes dvě fasády. Na jedné se na vás upřeně dívá dí
     // a monument), e15 (replacement in the early 2030s).
     name: 'Chemapol Building',
     slug: 'budova-chemapolu',
-    localizedNames: { cz: 'Budova Chemapolu', zh: '凯马波尔大楼' },
+    localizedNames: { cz: 'Budova Chemapolu', zh: '凯马波尔大楼', de: "Chemapol-Gebäude" },
     labels: ['commercial', 'communism', 'contemporary'],
     district: 'Praha 10',
     quarter: 'Vršovice',
@@ -37740,7 +37746,7 @@ Duha přišla při rekonstrukci v letech 2003 a 2004, kdy fasádu ve více než 
     // Sládek's Selské písně on the plaque), ČT24 (Akce Kulak, from 1951).
     name: 'Memorial to the Victims of Collectivisation',
     slug: 'pamatnik-obetem-kolektivizace',
-    localizedNames: { cz: 'Památník obětem kolektivizace v zemědělství', zh: '农业集体化受难者纪念碑' },
+    localizedNames: { cz: 'Památník obětem kolektivizace v zemědělství', zh: '农业集体化受难者纪念碑', de: "Denkmal für die Opfer der Kollektivierung" },
     labels: ['monument', 'communism'],
     district: 'Praha 8',
     quarter: 'Karlín',
@@ -37780,7 +37786,7 @@ Památník vznikl z podnětu Asociace soukromého zemědělství, tedy sedláků
     // complex plan and the residents' protest; outcome not stated on purpose).
     name: 'Litochlebské Square',
     slug: 'litochlebske-namesti',
-    localizedNames: { cz: 'Litochlebské náměstí', zh: '利托赫莱布广场' },
+    localizedNames: { cz: 'Litochlebské náměstí', zh: '利托赫莱布广场', de: "Litochlebské náměstí" },
     labels: ['square', 'communism'],
     district: 'Praha 11',
     quarter: 'Chodov',
@@ -37820,7 +37826,7 @@ Kousek staré vsi ji přežil: lipová alej vysazená mezi válkami a pomníky m
     // Street Art Cities. The ninth train of 1 September 1939: Winton's own account.
     name: 'Nicholas Winton Street',
     slug: 'ulice-nicholase-wintona',
-    localizedNames: { cz: 'Ulice Nicholase Wintona', zh: '尼古拉斯·温顿街' },
+    localizedNames: { cz: 'Ulice Nicholase Wintona', zh: '尼古拉斯·温顿街', de: "Nicholas-Winton-Straße" },
     labels: ['street', 'world-wars', 'jewish'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -37861,7 +37867,7 @@ Místo nebylo vybráno náhodou. Pár set metrů odtud, z nádraží Bubny, odj�
     // knighthood 2003, Order of the White Lion 2014, died 1 July 2015 at 106).
     name: 'Nicholas Winton Statue',
     slug: 'socha-nicholase-wintona',
-    localizedNames: { cz: 'Socha Nicholase Wintona', zh: '尼古拉斯·温顿雕像' },
+    localizedNames: { cz: 'Socha Nicholase Wintona', zh: '尼古拉斯·温顿雕像', de: "Nicholas-Winton-Statue" },
     labels: ['monument', 'sculpture', 'world-wars', 'jewish'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -37899,7 +37905,7 @@ Pak Winton skoro padesát let mlčel. V roce 1988 našla jeho žena na půdě al
     // the Prague Spring festival, "provisionally" on the lawn instead of the steps.
     name: 'Antonín Dvořák Statue',
     slug: 'socha-antonina-dvoraka',
-    localizedNames: { cz: 'Socha Antonína Dvořáka', zh: '德沃夏克雕像' },
+    localizedNames: { cz: 'Socha Antonína Dvořáka', zh: '德沃夏克雕像', de: "Antonín-Dvořák-Statue" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -37939,7 +37945,7 @@ Místo je to správné. Čtvrtého ledna 1896 tu Dvořák sám dirigoval první 
     // Klimeš's "Wing" on the frame; renovation finished 2016.
     name: 'Hotel President',
     slug: 'hotel-president',
-    localizedNames: { cz: 'Hotel President', zh: '总统酒店' },
+    localizedNames: { cz: 'Hotel President', zh: '总统酒店', de: "Hotel President" },
     labels: ['commercial', 'brutalism', 'communism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -37977,7 +37983,7 @@ Po roce 1989 se z budovy stal President a rekonstrukce dokončená v roce 2016 j
     // in 1960 after the Curies; KodlContemporary's glass pavilion since 2025.
     name: 'Curie Square',
     slug: 'namesti-curieovych',
-    localizedNames: { cz: 'Náměstí Curieových', zh: '居里夫妇广场' },
+    localizedNames: { cz: 'Náměstí Curieových', zh: '居里夫妇广场', de: "Curie-Platz" },
     labels: ['square', 'medieval'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38016,7 +38022,7 @@ Ta souvislost je skutečná. Ruda, z níž Curieovi roku 1898 izolovali polonium
     // Charles Bridge.
     name: "Grand Prior's Mill",
     slug: 'velkoprevorsky-mlyn',
-    localizedNames: { cz: 'Velkopřevorský mlýn', zh: '大修道院长磨坊' },
+    localizedNames: { cz: 'Velkopřevorský mlýn', zh: '大修道院长磨坊', de: "Großpriorsmühle" },
     labels: ['mill', 'renaissance', 'waterbody'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38048,7 +38054,7 @@ Rytíři tu postavili mlýn, když se ve 12. století usadili u konce Juditina m
     // František Xaver Turba; the Embassy of Japan, closed to visitors.
     name: 'Turba Palace (Embassy of Japan)',
     slug: 'turbovsky-palac',
-    localizedNames: { cz: 'Turbovský palác (Velvyslanectví Japonska)', zh: '图尔巴宫（日本大使馆）' },
+    localizedNames: { cz: 'Turbovský palác (Velvyslanectví Japonska)', zh: '图尔巴宫（日本大使馆）', de: "Palais Turba (Japanische Botschaft)" },
     labels: ['palace', 'embassy', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38086,7 +38092,7 @@ Dnes v paláci sídlí velvyslanectví Japonska a návštěvníkům otevřený n
     // bronze plaque with his relief from 1927, the centenary of his death.
     name: "House at the Golden Unicorn (Beethoven's Lodging)",
     slug: 'dum-u-zlateho-jednorozce-lazenska',
-    localizedNames: { cz: 'Dům U Zlatého jednorožce (Beethovenův pobyt)', zh: '金独角兽之家（贝多芬故居）' },
+    localizedNames: { cz: 'Dům U Zlatého jednorožce (Beethovenův pobyt)', zh: '金独角兽之家（贝多芬故居）', de: "Haus zum Goldenen Einhorn (Beethovens Quartier)" },
     labels: ['house', 'cultural', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38124,7 +38130,7 @@ Deska tu visí od roku 1927, sto let po jeho smrti. Hostinec je dávno pryč, al
     // Beethoven stayed.
     name: "House at the Golden Unicorn (Smetana's Music School)",
     slug: 'dum-u-zlateho-jednorozce-staromestske-namesti',
-    localizedNames: { cz: 'Dům U Zlatého jednorožce (Smetanův hudební ústav)', zh: '金独角兽之家（斯美塔那音乐学校）' },
+    localizedNames: { cz: 'Dům U Zlatého jednorožce (Smetanův hudební ústav)', zh: '金独角兽之家（斯美塔那音乐学校）', de: "Haus zum Goldenen Einhorn (Smetanas Musikinstitut)" },
     labels: ['house', 'cultural', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38164,7 +38170,7 @@ Smetanovi bylo čtyřiadvacet. Do Prahy přišel studovat, živil se jako učite
     // altering the work.
     name: 'Anděl Metro Station',
     slug: 'stanice-metra-andel',
-    localizedNames: { cz: 'Stanice metra Anděl', zh: '安德尔地铁站' },
+    localizedNames: { cz: 'Stanice metra Anděl', zh: '安德尔地铁站', de: "Metrostation Anděl" },
     labels: ['transport', 'underground', 'communism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -38203,7 +38209,7 @@ Bronz zůstal. O desítky let později navrhl náměstek primátora Zdeněk Hři
     // branch; a temporary use of a plot awaiting development.
     name: 'Manifesto Market Anděl',
     slug: 'manifesto-market-andel',
-    localizedNames: { cz: 'Manifesto Market Anděl', zh: '安德尔宣言市集' },
+    localizedNames: { cz: 'Manifesto Market Anděl', zh: '安德尔宣言市集', de: "Manifesto Market Anděl" },
     labels: ['restaurants-and-cafes', 'contemporary'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -38244,7 +38250,7 @@ Je to dočasné využití: pozemek patří developerovi a čeká na stavbu. Do t
     // statue Spring, pavilion demolished for the bridge; memorial oak since 2005.
     name: 'Dientzenhofer Gardens',
     slug: 'dienzenhoferovy-sady',
-    localizedNames: { cz: 'Dienzenhoferovy sady', zh: '迪恩岑霍费尔花园' },
+    localizedNames: { cz: 'Dienzenhoferovy sady', zh: '迪恩岑霍费尔花园', de: "Dientzenhofer-Gärten" },
     labels: ['park', 'nature'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -38286,7 +38292,7 @@ Když se univerzita roku 1882 rozdělila na českou a německou, připadla zahra
     // on the left bank.
     name: 'Lesser Town Water Tower',
     slug: 'malostranska-vodarenska-vez',
-    localizedNames: { cz: 'Malostranská vodárenská věž', zh: '小城水塔' },
+    localizedNames: { cz: 'Malostranská vodárenská věž', zh: '小城水塔', de: "Kleinseitner Wasserturm" },
     labels: ['tower', 'renaissance', 'waterbody'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -38329,7 +38335,7 @@ Pak věž stála bez užitku. Opravena byla v letech 1987–88, kdy ji lávka sp
     // hidden behind Mostecká 16, so it gets no card of its own (user's call).
     name: 'House at the Three Ostriches',
     slug: 'dum-u-tri-pstrosu',
-    localizedNames: { cz: 'Dům U Tří pštrosů', zh: '三只鸵鸟之家' },
+    localizedNames: { cz: 'Dům U Tří pštrosů', zh: '三只鸵鸟之家', de: "Haus zu den Drei Straußen" },
     labels: ['house', 'renaissance', 'restaurants-and-cafes'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38368,7 +38374,7 @@ Na části jeho místa vyrostl roku 1597 renesanční dům pro Jana Fuxe, obchod
     // 1891. Cobbles, lamps and an arch over the lane (fotopraha.com).
     name: 'Saská ulička',
     slug: 'saska-ulicka',
-    localizedNames: { cz: 'Saská ulička', zh: '萨克森小巷' },
+    localizedNames: { cz: 'Saská ulička', zh: '萨克森小巷', de: "Sächsisches Gässchen" },
     labels: ['street', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38404,7 +38410,7 @@ Ulička má jméno po Saském domě, starém domě na rohu u mosteckých věží
     // (Noc literatury 2022); a small family hotel today.
     name: 'House at the Great Shoe',
     slug: 'dum-u-velkeho-strevice',
-    localizedNames: { cz: 'Dům U Velkého střevíce', zh: '大鞋之家' },
+    localizedNames: { cz: 'Dům U Velkého střevíce', zh: '大鞋之家', de: "Haus zum Großen Schuh" },
     labels: ['house', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38438,7 +38444,7 @@ Dům sahá do 16. století, kdy se zahrada na tomto svahu rozdělila na parcely 
     // Thuns' from 1769 to 1924; Zítek's interiors 1869-1871; Italian state 1924.
     name: 'Thun-Hohenstein Palace (Italian Embassy)',
     slug: 'thun-hohenstejnsky-palac',
-    localizedNames: { cz: 'Thun-Hohenštejnský palác (Velvyslanectví Itálie)', zh: '图恩-霍恩施泰因宫（意大利大使馆）' },
+    localizedNames: { cz: 'Thun-Hohenštejnský palác (Velvyslanectví Itálie)', zh: '图恩-霍恩施泰因宫（意大利大使馆）', de: "Palais Thun-Hohenstein (Italienische Botschaft)" },
     labels: ['embassy', 'palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38473,7 +38479,7 @@ Pozemek patřil zvučným jménům dávno předtím, než tu palác stál: Jách
     // Pablo Neruda's pen name: told by pragitecture and others, kept as "said".
     name: 'House at the Two Suns',
     slug: 'dum-u-dvou-sluncu',
-    localizedNames: { cz: 'Dům U Dvou slunců', zh: '两个太阳之家' },
+    localizedNames: { cz: 'Dům U Dvou slunců', zh: '两个太阳之家', de: "Haus zu den Zwei Sonnen" },
     labels: ['house', 'cultural', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38508,7 +38514,7 @@ Dům sahá až kolem roku 1600 a v letech 1673 až 1690 byl barokně přestavěn
     // tradition); privately owned.
     name: 'Bretfeld Palace',
     slug: 'bretfelduv-palac',
-    localizedNames: { cz: 'Bretfeldovský palác', zh: '布雷特费尔德宫' },
+    localizedNames: { cz: 'Bretfeldovský palác', zh: '布雷特费尔德宫', de: "Palais Bretfeld" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38543,7 +38549,7 @@ Palác vyrostl ze staršího renesančního a raně barokního domu. 13. června
     // took over business and widow; Blesk 2016: the Paganini ghost legend.
     name: 'House at the Three Fiddles',
     slug: 'dum-u-tri-houslicek',
-    localizedNames: { cz: 'Dům U Tří housliček', zh: '三把小提琴之家' },
+    localizedNames: { cz: 'Dům U Tří housliček', zh: '三把小提琴之家', de: "Haus zu den Drei Geigen" },
     labels: ['house', 'cultural', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38578,7 +38584,7 @@ Znamení pochází z počátku 18. století a připomíná houslařské rodiny, 
     // horse's front leg to show the shoe. Hotel and restaurant today.
     name: 'House at the Golden Horseshoe',
     slug: 'dum-u-zlate-podkovy',
-    localizedNames: { cz: 'Dům U Zlaté podkovy', zh: '金马蹄铁之家' },
+    localizedNames: { cz: 'Dům U Zlaté podkovy', zh: '金马蹄铁之家', de: "Haus zum Goldenen Hufeisen" },
     labels: ['house', 'hidden-gem', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -38610,7 +38616,7 @@ Dům je renesanční, patrně postavený podle plánu Ulrica Aostalliho před ro
     // 1896-97, façade after Aleš by Hofbauer and Novák; cultural monument.
     name: 'Rott House',
     slug: 'rottuv-dum',
-    localizedNames: { cz: 'Rottův dům', zh: '罗特之家' },
+    localizedNames: { cz: 'Rottův dům', zh: '罗特之家', de: "Rott-Haus" },
     labels: ['house', 'historicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38642,7 +38648,7 @@ Dům je mnohem starší než malby. Sklepy má románské, z druhé poloviny 12.
     // claim from a blog, so hedged.
     name: 'House at the Golden Lily',
     slug: 'dum-u-zlate-lilie',
-    localizedNames: { cz: 'Dům U Zlaté lilie', zh: '金百合之家' },
+    localizedNames: { cz: 'Dům U Zlaté lilie', zh: '金百合之家', de: "Haus zur Goldenen Lilie" },
     labels: ['house', 'gothic', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38675,7 +38681,7 @@ Je to gotický dům z konce 14. století, poprvé zmíněný roku 1402 jako U Li
     // taught, Rejsek a pupil, Gothic arcade, Renaissance gables mid-16th c.
     name: 'Týn School',
     slug: 'tynska-skola',
-    localizedNames: { cz: 'Týnská škola', zh: '提恩学校' },
+    localizedNames: { cz: 'Týnská škola', zh: '提恩学校', de: "Teynschule" },
     labels: ['house', 'renaissance', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38710,7 +38716,7 @@ Vznikl ze dvou měšťanských domů, poprvé zmíněných v letech 1359 a 1363 
     // card is now the Stone Ram; its cover (this house) moved here.
     name: 'House at the White Unicorn',
     slug: 'trckovsky-dum',
-    localizedNames: { cz: 'Dům U Bílého jednorožce', zh: '白独角兽之家' },
+    localizedNames: { cz: 'Dům U Bílého jednorožce', zh: '白独角兽之家', de: "Haus zum Weißen Einhorn" },
     labels: ['house', 'baroque', 'gothic'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38743,7 +38749,7 @@ Vznikl ze dvou románských domů, upravených v gotice; přízemní podloubí s
     // captain's 10,000 gold legend.
     name: 'Terezka Fountain',
     slug: 'kasna-terezka',
-    localizedNames: { cz: 'Kašna Terezka (Vltava)', zh: '小特蕾莎喷泉' },
+    localizedNames: { cz: 'Kašna Terezka (Vltava)', zh: '小特蕾莎喷泉', de: "Terezka-Brunnen" },
     labels: ['fountain', 'sculpture', 'classicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38775,7 +38781,7 @@ Kašnu vytvořil roku 1812 sochař Václav Prachner podle návrhu bavorského ma
     // 1573 (old-prague.com); legend as in the New Town Hall card.
     name: 'Iron Man Statue',
     slug: 'socha-zelezny-muz',
-    localizedNames: { cz: 'Železný muž', zh: '铁人像' },
+    localizedNames: { cz: 'Železný muž', zh: '铁人像', de: "Eiserner Mann" },
     labels: ['sculpture', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38809,7 +38815,7 @@ Když v letech 1908–1911 rostla Nová radnice podle návrhu Osvalda Polívky, 
     // (the article says the theatre decided to leave in 2014, so past tense).
     name: 'Kolowrat Palace',
     slug: 'kolowratsky-palac-ovocny-trh',
-    localizedNames: { cz: 'Kolowratský palác', zh: '科洛夫拉特宫' },
+    localizedNames: { cz: 'Kolowratský palác', zh: '科洛夫拉特宫', de: "Palais Kolowrat (Obstmarkt)" },
     labels: ['baroque', 'palace'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -38847,7 +38853,7 @@ Palác vznikl ze dvou gotických domů. První, U Bílého medvěda, získali Ko
     // years and the famous-guest lists couldn't be checked, so left out.
     name: 'Hotel Palace',
     slug: 'hotel-palace-panska',
-    localizedNames: { cz: 'Hotel Palace', zh: '宫殿酒店' },
+    localizedNames: { cz: 'Hotel Palace', zh: '宫殿酒店', de: "Hotel Palace" },
     labels: ['commercial', 'art-nouveau'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -38893,7 +38899,7 @@ V 80. letech už byla budova opotřebovaná. 1. ledna 1986 se zavřela a přesta
     // by AV 19; offices, shops and the Museum of Senses. Cultural monument.
     name: 'Harrach Palace',
     slug: 'harrachovsky-palac-jindrisska',
-    localizedNames: { cz: 'Harrachovský palác', zh: '哈拉赫宫' },
+    localizedNames: { cz: 'Harrachovský palác', zh: '哈拉赫宫', de: "Palais Harrach" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -38938,7 +38944,7 @@ Roku 1856 palác koupil hrabě František Arnošt z Harrachu a jeho jméno už m
     // explanation of the name found, so neither is given.
     name: 'Rajská zahrada Park',
     slug: 'park-rajska-zahrada-zizkov',
-    localizedNames: { cz: 'Rajská zahrada', zh: '天堂花园公园' },
+    localizedNames: { cz: 'Rajská zahrada', zh: '天堂花园公园', de: "Park Rajská zahrada" },
     labels: ['park'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -38988,7 +38994,7 @@ Roku 2007 ho Praha 3 přestavěla na veřejný park za zhruba třicet milionů k
     // be right for a sculptor born in 1912, so the GHMP date is used.
     name: 'Freedom Square',
     slug: 'namesti-svobody-bubenec',
-    localizedNames: { cz: 'Náměstí Svobody', zh: '自由广场' },
+    localizedNames: { cz: 'Náměstí Svobody', zh: '自由广场', de: "Freiheitsplatz" },
     labels: ['square', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -39032,7 +39038,7 @@ Památník postavilo sdružení československých letců, kteří sloužili v z
     // relief of Hus taking leave of his friends by Josef Kotyza; listed 1990.
     name: 'Hussite Congregation Dejvice',
     slug: 'husuv-sbor-dejvice',
-    localizedNames: { cz: 'Husův sbor v Dejvicích', zh: '德伊维采胡斯集会堂' },
+    localizedNames: { cz: 'Husův sbor v Dejvicích', zh: '德伊维采胡斯集会堂', de: "Hussitische Gemeinde Dejvice" },
     labels: ['church', 'historicism'],
     district: 'Praha 6',
     quarter: 'Dejvice',
@@ -39074,7 +39080,7 @@ Církev vznikla v lednu 1920, v prvních měsících nové republiky, z katolick
     // conversion approved 2020, works from 2022.
     name: 'Sixt House',
     slug: 'sixtuv-dum',
-    localizedNames: { cz: 'Sixtův dům', zh: '西克斯特之家' },
+    localizedNames: { cz: 'Sixtův dům', zh: '西克斯特之家', de: "Sixt-Haus" },
     labels: ['house', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39115,7 +39121,7 @@ V letech 1888 a 1889 tu bydlela rodina Kafkových, v jednom z několika bytů, k
     // here 1896-1907.
     name: 'House at the Three Kings',
     slug: 'dum-u-tri-kralu',
-    localizedNames: { cz: 'Dům U Tří králů', zh: '三王之家' },
+    localizedNames: { cz: 'Dům U Tří králů', zh: '三王之家', de: "Haus zu den Drei Königen" },
     labels: ['house', 'gothic', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39153,7 +39159,7 @@ Dům je středověký, poprvé zmíněný roku 1365, a pod ním se dochovaly dva
     // after 1990, so the Dancing House was "very probably" designed here.
     name: 'Hrzán Palace (Celetná)',
     slug: 'palac-hrzanu-celetna',
-    localizedNames: { cz: 'Palác Hrzánů z Harasova', zh: '赫尔赞宫（采列特纳街）' },
+    localizedNames: { cz: 'Palác Hrzánů z Harasova', zh: '赫尔赞宫（采列特纳街）', de: "Palais Hrzan (Zeltnergasse)" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39195,7 +39201,7 @@ Po roce 1990 patřil mezi majitele americký architekt Frank Gehry a Tančící 
     // the 1970s; Charles University since 1990. Protected since 1964.
     name: 'Caretto-Millesimo Palace',
     slug: 'millesimovsky-palac',
-    localizedNames: { cz: 'Caretto-Millesimovský palác', zh: '卡雷托-米莱西莫宫' },
+    localizedNames: { cz: 'Caretto-Millesimovský palác', zh: '卡雷托-米莱西莫宫', de: "Palais Caretto-Millesimo" },
     labels: ['palace', 'baroque', 'academy'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39235,7 +39241,7 @@ V 70. letech 20. století v paláci sídlil Ústav marxismu-leninismu a od roku 
     // own; what stood here before and today's use weren't found, so left out.
     name: 'Former Baťa Store (Celetná)',
     slug: 'obchodni-dum-bata-celetna',
-    localizedNames: { cz: 'Bývalý obchodní dům Baťa', zh: '原巴塔百货（采列特纳街）' },
+    localizedNames: { cz: 'Bývalý obchodní dům Baťa', zh: '原巴塔百货（采列特纳街）', de: "Ehemaliges Baťa-Kaufhaus (Zeltnergasse)" },
     labels: ['commercial', 'functionalism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39273,7 +39279,7 @@ Zlínská obuvnická firma Baťa byla největším českým podnikatelským úsp
     // Arts and Theatre Institute. Protected since 1964.
     name: 'Menhart Palace',
     slug: 'menhartovsky-palac',
-    localizedNames: { cz: 'Menhartovský palác', zh: '门哈特宫' },
+    localizedNames: { cz: 'Menhartovský palác', zh: '门哈特宫', de: "Palais Menhart" },
     labels: ['cultural', 'theatre', 'palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39319,7 +39325,7 @@ Dnes v něm sídlí Divadlo v Celetné a Institut umění – Divadelní ústav.
     // card's pixel art, which showed this very angel.
     name: 'House at the Golden Angel',
     slug: 'dum-u-zlateho-andela-celetna',
-    localizedNames: { cz: 'Dům U Zlatého anděla', zh: '金天使之家' },
+    localizedNames: { cz: 'Dům U Zlatého anděla', zh: '金天使之家', de: "Haus zum Goldenen Engel" },
     labels: ['house', 'classicism'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39364,7 +39370,7 @@ Později tu až do druhé světové války sídlilo nakladatelství Brandeis, zn
     // (12 June); courts from 1849; today the District Court for Prague 1.
     name: 'Pachta Palace (New Mint)',
     slug: 'palac-pachtu-celetna',
-    localizedNames: { cz: 'Palác Pachtů z Rájova (Nová mincovna)', zh: '帕赫塔宫（新铸币厂）' },
+    localizedNames: { cz: 'Palác Pachtů z Rájova (Nová mincovna)', zh: '帕赫塔宫（新铸币厂）', de: "Palais Pachta (Neue Münze)" },
     labels: ['palace', 'baroque'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39402,7 +39408,7 @@ Od roku 1784 tu sídlilo zemské vojenské velitelství. V červnu 1848 tu se sv
     // square itself is the Ministry of Health and has no card.
     name: 'Ministry of Labour and Social Affairs',
     slug: 'ministerstvo-prace-a-socialnich-veci',
-    localizedNames: { cz: 'Ministerstvo práce a sociálních věcí', zh: '捷克劳动和社会事务部' },
+    localizedNames: { cz: 'Ministerstvo práce a sociálních věcí', zh: '捷克劳动和社会事务部', de: "Ministerium für Arbeit und Soziales" },
     labels: ['municipal'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -39441,7 +39447,7 @@ Hypšman, narozený roku 1878 v Praze jako Hübschmann, studoval ve Vídni u Ott
     // 1940, recast by Kateřina Amortová and unveiled again 28 Oct 1998.
     name: 'Monument to Prague\'s Victorious Sons',
     slug: 'pomnik-praha-svym-viteznym-synum',
-    localizedNames: { cz: 'Pomník Praha svým vítězným synům', zh: '布拉格献给胜利的儿子们纪念碑' },
+    localizedNames: { cz: 'Pomník Praha svým vítězným synům', zh: '布拉格献给胜利的儿子们纪念碑', de: "Denkmal „Prag seinen siegreichen Söhnen“" },
     labels: ['monument', 'sculpture', 'world-wars'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -39477,7 +39483,7 @@ Roku 1940 dali nacisté pomník strhnout a zničit jako připomínku českoslove
     // Jindřich Říha, unveiled 1905; May 1945 plaque in front (virtualni.praha.eu).
     name: 'Jan Hus Monument (Braník)',
     slug: 'pomnik-jana-husa-branik',
-    localizedNames: { cz: 'Pomník Jana Husa na Branickém náměstí', zh: '布拉尼克胡斯纪念碑' },
+    localizedNames: { cz: 'Pomník Jana Husa na Branickém náměstí', zh: '布拉尼克胡斯纪念碑', de: "Jan-Hus-Denkmal (Braník)" },
     labels: ['monument', 'sculpture', 'national-revival'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -39516,7 +39522,7 @@ Braník byl tehdy obcí dělníků z pivovaru a vápenek, v týchž letech si st
     // restored after 2003, offices today (cs.wikipedia, Commons).
     name: 'Na Křížku Château',
     slug: 'zamecek-na-krizku',
-    localizedNames: { cz: 'Zámeček Na Křížku', zh: '十字架小城堡' },
+    localizedNames: { cz: 'Zámeček Na Křížku', zh: '十字架小城堡', de: "Schlösschen Na Křížku" },
     labels: ['homestead', 'historicism', 'hidden-gem'],
     district: 'Praha 4',
     quarter: 'Braník',
@@ -39550,7 +39556,7 @@ Vinice na svahu pod ním vydržela do roku 1946. Zámeček je kulturní památko
   {
     name: 'Theatre Na Rejdišti',
     slug: 'divadlo-na-rejdisti',
-    localizedNames: { cz: 'Divadlo Na Rejdišti', zh: '雷伊季什捷剧院' },
+    localizedNames: { cz: 'Divadlo Na Rejdišti', zh: '雷伊季什捷剧院', de: "Theater Na Rejdišti" },
     labels: ['theatre', 'cultural', 'academy'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -39585,7 +39591,7 @@ Samotná scéna je mladá. Školní orchestrální sál byl přestavěn na divad
   {
     name: 'Smíchov Riverside Quay',
     slug: 'smichovska-naplavka',
-    localizedNames: { cz: 'Smíchovská náplavka', zh: '斯米霍夫河畔码头' },
+    localizedNames: { cz: 'Smíchovská náplavka', zh: '斯米霍夫河畔码头', de: "Smichower Uferkai" },
     labels: ['waterbody', 'cafe'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -39623,7 +39629,7 @@ Smíchov zůstal průmyslový až do počátku 80. let a z náplavky se promená
     // the two-regimes memorial stands on one of its terraces.
     name: 'Ztracenka Garden',
     slug: 'zahrada-ztracenka',
-    localizedNames: { cz: 'Zahrada Ztracenka', zh: '失落花园' },
+    localizedNames: { cz: 'Zahrada Ztracenka', zh: '失落花园', de: "Ztracenka-Garten" },
     labels: ['park', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -39660,7 +39666,7 @@ Roku 2010 ji podle návrhu architekta Michala Gavlase přestavěli na terasovou 
     // disagree on Popp's sculpture over the door (Palacký bust vs allegories).
     name: 'National House of Vinohrady',
     slug: 'narodni-dum-na-vinohradech',
-    localizedNames: { cz: 'Národní dům na Vinohradech', zh: '维诺赫拉迪国民会馆' },
+    localizedNames: { cz: 'Národní dům na Vinohradech', zh: '维诺赫拉迪国民会馆', de: "Weinberger Nationalhaus" },
     labels: ['cultural', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -39699,7 +39705,7 @@ Od roku 1955 dům patřil státním drahám jako kulturní dům železničářů
     // to the former savings bank in 2004-05.
     name: 'Vinohrady Town Hall',
     slug: 'vinohradska-radnice',
-    localizedNames: { cz: 'Vinohradská radnice', zh: '维诺赫拉迪市政厅' },
+    localizedNames: { cz: 'Vinohradská radnice', zh: '维诺赫拉迪市政厅', de: "Weinberger Rathaus" },
     labels: ['municipal'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -39728,7 +39734,7 @@ Radní Vinohrad, tehdy rychle rostoucí obce za pražskými hradbami, si vypůj�
     // Vinohrady (2026-11-21, user's call; coordinates from the user). Ladislav Machoň, 1923-24 (cs.wikipedia "Dvojdům bratří Čapků"); Praha 10 bought Karel's half in 2013 for a house museum (opening planned for early 2027, archiweb/ČTK Dec 2025); Josef's half still belongs to his descendants.
     name: "Čapek Brothers' Villa",
     slug: 'vila-bratri-capku',
-    localizedNames: { cz: "Dvojdům bratří Čapků", zh: "恰佩克兄弟别墅" },
+    localizedNames: { cz: "Dvojdům bratří Čapků", zh: "恰佩克兄弟别墅", de: "Doppelhaus der Brüder Čapek" },
     labels: ['villa', 'world-wars'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -39763,7 +39769,7 @@ Dům viděl konec obou bratrů. Karel tu zemřel na Boží hod vánoční 1938, 
     // Vinohrady (2026-11-21, user's call; coordinates from the user). Antonín Turek, 1882 (cs/en.wikipedia, pragitecture; 1891 is the reservoir and boiler house); out of service 1962; being turned into the Hydropolis water education centre (opening dates disagree, 2026-2028).
     name: "Vinohrady Water Tower",
     slug: 'vinohradska-vodarna',
-    localizedNames: { cz: "Vinohradská vodárenská věž", zh: "维诺赫拉迪水塔" },
+    localizedNames: { cz: "Vinohradská vodárenská věž", zh: "维诺赫拉迪水塔", de: "Weinberger Wasserturm" },
     labels: ['tower', 'historicism'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -39798,7 +39804,7 @@ Kulturní památkou je od roku 1991 a město z ní teď dělá Hydropolis, centr
     // Vinohrady (2026-11-21, user's call; coordinates from the user, second of two near-identical pairs). Kotěra's own house, 1908-09 (cs.wikipedia); sold 1927, bought 1939 by the present owners' forebears, confiscated 1948, returned after 1989; private, no tours (novinky.cz).
     name: "Kotěra Villa",
     slug: 'koterova-vila',
-    localizedNames: { cz: "Kotěrova vila", zh: "科捷拉别墅" },
+    localizedNames: { cz: "Kotěrova vila", zh: "科捷拉别墅", de: "Kotěra-Villa" },
     labels: ['villa', 'hidden-gem'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -39833,7 +39839,7 @@ Dům byl prodán roku 1927, pár let po Kotěrově smrti. Roku 1939 ho koupili p
     // Vinohrady (2026-11-21, user's call; coordinates from the user). cs.wikipedia "Pivovar Královské Vinohrady": burghers' brewery, built 1891-93 by Václav Nekvasil's firm, first beer 1894, brewing stopped in WWII, later maltings and stores, sold 1998, fire around 2000 (2000 vs 2001); today's brewpub in the old cellars (prague.eu), revival year not confirmed.
     name: "Vinohrady Brewery",
     slug: 'vinohradsky-pivovar',
-    localizedNames: { cz: "Vinohradský pivovar", zh: "维诺赫拉迪啤酒厂" },
+    localizedNames: { cz: "Vinohradský pivovar", zh: "维诺赫拉迪啤酒厂", de: "Weinberger Brauerei" },
     labels: ['brewery', 'factory', 'restaurants-and-cafes'],
     district: 'Praha 10',
     quarter: 'Vinohrady',
@@ -39862,7 +39868,7 @@ Měšťané Královských Vinohrad si roku 1893 založili vlastní pivovar, post
     // Náměstí Míru pack (2026-11-21, user's call; coordinates from the user). Slezská 9: built 1926-28 by Alois Dryák for the Czechoslovak Tobacco Administration, frieze by Josef Jiříkovský, sculpture by Jaroslav Horejc, a paternoster; protected since 2003; now the Municipal Court's commercial and administrative divisions (cs.wikipedia).
     name: "Municipal Court in Prague (Slezská)",
     slug: 'mestsky-soud-slezska',
-    localizedNames: { cz: "Městský soud v Praze (Slezská)", zh: "布拉格市法院（斯莱兹斯卡街）" },
+    localizedNames: { cz: "Městský soud v Praze (Slezská)", zh: "布拉格市法院（斯莱兹斯卡街）", de: "Stadtgericht Prag (Slezská)" },
     labels: ['municipal'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -39894,7 +39900,7 @@ Architekt Alois Dryák ji navrhl v letech 1926 až 1928 jako sídlo Českosloven
     // or Bohumil), Neptune or Triton; restored 2010-11, reopened September 2011.
     name: 'Grotta (Grébovka)',
     slug: 'grotta-grebovka',
-    localizedNames: { cz: 'Grotta v Havlíčkových sadech', zh: '格雷波夫卡人造岩洞' },
+    localizedNames: { cz: 'Grotta v Havlíčkových sadech', zh: '格雷波夫卡人造岩洞', de: "Grotte (Grébovka)" },
     labels: ['park', 'sculpture', 'historicism'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -39934,7 +39940,7 @@ Po otevření parku pro veřejnost roku 1906 měla jeskyně nějaký čas vlastn
     // Gröbe bought it in 1870 (encyklopedie) or the 1860s (cs.wikipedia).
     name: 'Dolní Landhauska',
     slug: 'dolni-landhauska',
-    localizedNames: { cz: 'Dolní Landhauska', zh: '下兰德豪斯卡庄园' },
+    localizedNames: { cz: 'Dolní Landhauska', zh: '下兰德豪斯卡庄园', de: "Dolní Landhauska" },
     labels: ['homestead', 'historicism', 'hidden-gem'],
     district: 'Praha 2',
     quarter: 'Vinohrady',
@@ -39973,7 +39979,7 @@ Kolem roku 1870 koupil průmyslník Moritz Gröbe obě usedlosti pro svůj park 
     // tower (1985-92), Jewish Museum since 1999, Ezekiel Landau (1713-1793).
     name: 'Old Jewish Cemetery (Žižkov)',
     slug: 'stary-zidovsky-hrbitov-zizkov',
-    localizedNames: { cz: 'Starý židovský hřbitov na Žižkově', zh: '日什科夫老犹太公墓' },
+    localizedNames: { cz: 'Starý židovský hřbitov na Žižkově', zh: '日什科夫老犹太公墓', de: "Alter Jüdischer Friedhof (Žižkov)" },
     labels: ['cemetery', 'jewish', 'early-modern'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -40012,7 +40018,7 @@ Roku 1960 byly asi tři čtvrtiny hřbitova zrušeny a proměněny ve veřejný 
     // closed Sundays (prague.eu).
     name: 'U Vystřelenýho oka',
     slug: 'u-vystreleneho-oka',
-    localizedNames: { cz: 'Hostinec U Vystřelenýho oka', zh: '“中箭之眼”酒馆' },
+    localizedNames: { cz: 'Hostinec U Vystřelenýho oka', zh: '“中箭之眼”酒馆', de: "U Vystřelenýho oka" },
     labels: ['restaurants-and-cafes', 'hidden-gem'],
     district: 'Praha 3',
     quarter: 'Žižkov',
@@ -40055,7 +40061,7 @@ Otevírá se v pozdním odpoledni a v neděli je zavřeno.
     // built the New York Roxy" story is unsupported, so the bonus doubts it.
     name: 'Roxy',
     slug: 'roxy-prague',
-    localizedNames: { cz: 'Roxy', zh: 'Roxy俱乐部' },
+    localizedNames: { cz: 'Roxy', zh: 'Roxy俱乐部', de: "Roxy" },
     labels: ['cultural'],
     district: 'Praha 1',
     quarter: 'Staré Město',
@@ -40099,7 +40105,7 @@ Roku 1992 vyhrála konkurz na budovu skupina kolem Linhartovy nadace a architekt
     // Smiřický Palace).
     name: 'Klar Institute for the Blind',
     slug: 'klaruv-ustav-slepcu',
-    localizedNames: { cz: 'Klarův ústav slepců', zh: '克拉尔盲人学院' },
+    localizedNames: { cz: 'Klarův ústav slepců', zh: '克拉尔盲人学院', de: "Klar’sches Blindeninstitut" },
     labels: ['academy', 'classicism'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40142,7 +40148,7 @@ Jejím srdcem je kaple sv. Rafaela, vysvěcená roku 1838. V knize Tobiáš je R
     // lost), forbes.cz (about CZK 800 million).
     name: 'Kunsthalle Praha',
     slug: 'kunsthalle-praha',
-    localizedNames: { cz: 'Kunsthalle Praha', zh: '布拉格艺术馆' },
+    localizedNames: { cz: 'Kunsthalle Praha', zh: '布拉格艺术馆', de: "Kunsthalle Praha" },
     labels: ['museum', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40184,7 +40190,7 @@ Když provozní technika odešla, sloužila budova pár let jako klub a roku 201
     // pametnimista.usd.cas.cz (plaque put back 16 Dec 1989).
     name: 'Memorial to Marie Charousková',
     slug: 'pomnik-marie-charouskove',
-    localizedNames: { cz: 'Pomník Marie Charouskové', zh: '玛丽·哈鲁斯科娃纪念碑' },
+    localizedNames: { cz: 'Pomník Marie Charouskové', zh: '玛丽·哈鲁斯科娃纪念碑', de: "Denkmal für Marie Charousková" },
     labels: ['monument', 'communism'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40228,7 +40234,7 @@ Po její smrti tu byla umístěna pamětní deska. Roku 1970, když nastupovala 
     // rebuild for the Government Office).
     name: 'House of Physical Culture',
     slug: 'dum-kultury-tela',
-    localizedNames: { cz: 'Dům kultury těla', zh: '体育文化之家' },
+    localizedNames: { cz: 'Dům kultury těla', zh: '体育文化之家', de: "Haus der Körperkultur" },
     labels: ['sports', 'historicism', 'art-nouveau', 'hidden-gem'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40271,7 +40277,7 @@ Později tu sídlilo obvodní státní zastupitelství, povodeň roku 2002 zatop
     // "Klárov" (the Krátký film building, demolished 1970 for the station).
     name: 'Malostranská Station Garden',
     slug: 'respirium-malostranska',
-    localizedNames: { cz: 'Respirium u stanice metra Malostranská', zh: '马拉斯特拉纳地铁站花园' },
+    localizedNames: { cz: 'Respirium u stanice metra Malostranská', zh: '马拉斯特拉纳地铁站花园', de: "Garten an der Station Malostranská" },
     labels: ['park', 'sculpture', 'communism'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40315,7 +40321,7 @@ Barokní téma pokračuje i uvnitř: ve vestibulu stojí kopie Naděje z proslul
     // bridge, today the Mánes Bridge). No toll amounts found, so none given.
     name: 'Toll House of the Rudolf Footbridge',
     slug: 'mytni-domek-rudolfovy-lavky',
-    localizedNames: { cz: 'Hrázděný mýtní domek čp. 554', zh: '鲁道夫人行桥收费小屋' },
+    localizedNames: { cz: 'Hrázděný mýtní domek čp. 554', zh: '鲁道夫人行桥收费小屋', de: "Zollhäuschen am Rudolfssteg" },
     labels: ['house', 'hidden-gem', 'national-revival'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40354,7 +40360,7 @@ Lávka sloužila bez větších oprav skoro půl století, až do roku 1914, kdy
     // Castle Conqueror and AEIOU.
     name: 'Singing Fountain',
     slug: 'zpivajici-fontana',
-    localizedNames: { cz: 'Zpívající fontána', zh: '歌唱喷泉' },
+    localizedNames: { cz: 'Zpívající fontána', zh: '歌唱喷泉', de: "Singende Fontäne" },
     labels: ['fountain', 'sculpture', 'renaissance'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -40394,7 +40400,7 @@ Zpěv je akustika, ne kouzlo: voda, která kape z horní mísy, dopadá na bronz
     // never approved); meant to link the Castle and the Kramář Villa.
     name: 'Bořek Šípek Footbridge',
     slug: 'lavka-borka-sipka',
-    localizedNames: { cz: 'Lávka Bořka Šípka', zh: '博雷克·希佩克人行桥' },
+    localizedNames: { cz: 'Lávka Bořka Šípka', zh: '博雷克·希佩克人行桥', de: "Bořek-Šípek-Steg" },
     labels: ['bridge', 'contemporary'],
     district: 'Praha 1',
     quarter: 'Hradčany',
@@ -40430,7 +40436,7 @@ Lávka spojuje hradní zahrady se sídlem českého premiéra v Kramářově vil
     // the Professed House (ms.mff.cuni.cz/tourist/ProfDum, mff.cuni.cz Malá Strana).
     name: 'Professed House',
     slug: 'profesni-dum',
-    localizedNames: { cz: 'Profesní dům', zh: '耶稣会宣誓会院' },
+    localizedNames: { cz: 'Profesní dům', zh: '耶稣会宣誓会院', de: "Jesuiten-Professhaus" },
     labels: ['academy', 'baroque'],
     district: 'Praha 1',
     quarter: 'Malá Strana',
@@ -40467,7 +40473,7 @@ Po zrušení řádu roku 1773 dům převzal stát a umístil do něj zemský sou
     // Charles University building. Sources: suz.cvut.cz, iforum.cuni.cz.
     name: 'Hlávka College',
     slug: 'hlavkova-kolej',
-    localizedNames: { cz: 'Hlávkova kolej', zh: '赫拉夫卡学生公寓' },
+    localizedNames: { cz: 'Hlávkova kolej', zh: '赫拉夫卡学生公寓', de: "Hlávka-Kolleg" },
     labels: ['academy', 'historicism', 'world-wars'],
     district: 'Praha 2',
     quarter: 'Nové Město',
@@ -40504,7 +40510,7 @@ Nejtemnější noc tu přišla roku 1939. Bydlel tu student medicíny Jan Opleta
     // original school houses is not in the sources, so the text doesn't name one.
     name: 'Faculty of Education, Charles University',
     slug: 'pedagogicka-fakulta-uk',
-    localizedNames: { cz: 'Pedagogická fakulta Univerzity Karlovy', zh: '查理大学教育学院' },
+    localizedNames: { cz: 'Pedagogická fakulta Univerzity Karlovy', zh: '查理大学教育学院', de: "Pädagogische Fakultät der Karlsuniversität" },
     labels: ['academy', 'historicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -40540,7 +40546,7 @@ Minervu založila roku 1890 spisovatelka Eliška Krásnohorská jako první dív
     // history page (kampushybernska.cz/en/o-nas/historie-kampusu-hybernska).
     name: 'Hybernská Campus',
     slug: 'kampus-hybernska',
-    localizedNames: { cz: 'Kampus Hybernská', zh: '希伯尼亚校园' },
+    localizedNames: { cz: 'Kampus Hybernská', zh: '希伯尼亚校园', de: "Campus Hybernská" },
     labels: ['academy', 'cultural', 'classicism'],
     district: 'Praha 1',
     quarter: 'Nové Město',
@@ -40577,7 +40583,7 @@ Po komunistickém převratu roku 1948 budovu zabrala StB a od roku 1952 patřila
     // found, so the text is about the faculty.
     name: 'Hussite Theological Faculty, Charles University',
     slug: 'husitska-teologicka-fakulta-uk',
-    localizedNames: { cz: 'Husitská teologická fakulta Univerzity Karlovy', zh: '查理大学胡斯派神学院' },
+    localizedNames: { cz: 'Husitská teologická fakulta Univerzity Karlovy', zh: '查理大学胡斯派神学院', de: "Hussitisch-Theologische Fakultät der Karlsuniversität" },
     labels: ['academy'],
     district: 'Praha 4',
     quarter: 'Krč',
@@ -40614,7 +40620,7 @@ Prvního prosince 1989, uprostřed sametové revoluce, napsal představený faku
     // Libeň. Sources: cs.wikipedia Kolej 17. listopadu, mff.cuni.cz Troja page.
     name: 'Troja Campus, Charles University',
     slug: 'kampus-troja-uk',
-    localizedNames: { cz: 'Kampus Troja Univerzity Karlovy', zh: '查理大学特罗亚校区' },
+    localizedNames: { cz: 'Kampus Troja Univerzity Karlovy', zh: '查理大学特罗亚校区', de: "Campus Troja der Karlsuniversität" },
     labels: ['academy', 'brutalism'],
     district: 'Praha 8',
     quarter: 'Libeň',
@@ -40645,7 +40651,7 @@ Areál navrhl roku 1965 pro Matematicko-fyzikální fakultu Karel Prager, autor 
     // weren't found, so the text gives none.
     name: 'Faculty of Physical Education and Sport, Charles University',
     slug: 'ftvs-uk',
-    localizedNames: { cz: 'Fakulta tělesné výchovy a sportu Univerzity Karlovy', zh: '查理大学体育学院' },
+    localizedNames: { cz: 'Fakulta tělesné výchovy a sportu Univerzity Karlovy', zh: '查理大学体育学院', de: "Sportfakultät der Karlsuniversität" },
     labels: ['academy', 'sports', 'communism'],
     district: 'Praha 6',
     quarter: 'Veleslavín',
@@ -40683,7 +40689,7 @@ Fakulta začala roku 1953 jako Institut tělesné výchovy a sportu v Tyršově 
     // some that live free in the zoo; a fishing ground.
     name: 'Malá říčka Backwater',
     slug: 'mala-ricka',
-    localizedNames: { cz: 'Malá říčka', zh: '小河故道' },
+    localizedNames: { cz: 'Malá říčka', zh: '小河故道', de: "Altwasser Malá říčka" },
     labels: ['waterbody', 'nature', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -40731,7 +40737,7 @@ Povodeň v srpnu 2002 zatopila celou Stromovku několika metry vody. Obnova vodn
     // Embassy of Georgia, an international kindergarten and a hotel.
     name: 'Imperial Mill',
     slug: 'cisarsky-mlyn',
-    localizedNames: { cz: 'Císařský mlýn', zh: '皇家磨坊' },
+    localizedNames: { cz: 'Císařský mlýn', zh: '皇家磨坊', de: "Kaisermühle" },
     labels: ['mill', 'renaissance', 'factory', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -40778,7 +40784,7 @@ Po Rudolfovi šlo s mlýnem z kopce: roku 1611 ho poničili Pasovští, roku 167
     // decree differs between sources (1 or 25 June), so no day given.
     name: 'Gotthardská Gate to Stromovka',
     slug: 'brana-kralovske-obory-gotthardska',
-    localizedNames: { cz: 'Brána do Královské obory v Gotthardské ulici', zh: '戈特哈德街园门' },
+    localizedNames: { cz: 'Brána do Královské obory v Gotthardské ulici', zh: '戈特哈德街园门', de: "Tor zum Baumgarten (Gotthardská)" },
     labels: ['gate', 'national-revival', 'park', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -40828,7 +40834,7 @@ Okázalejší novogotická brána u Místodržitelského letohrádku přibyla a�
     // Prague 6 wedding hall.
     name: 'Pellé Villa',
     slug: 'pelleova-vila',
-    localizedNames: { cz: 'Pelléova vila', zh: '佩莱别墅' },
+    localizedNames: { cz: 'Pelléova vila', zh: '佩莱别墅', de: "Villa Pellé" },
     labels: ['villa', 'historicism', 'cultural'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -40875,7 +40881,7 @@ Kulturní památkou se stala v roce 1958, což nezabránilo obecní mateřské �
     // gear rental); the painter Jiří Bouda worked here as a signalman from 1959.
     name: 'Stanice 6 (Old Bubeneč Station)',
     slug: 'nadrazi-praha-bubenec',
-    localizedNames: { cz: 'Stanice 6 (bývalé nádraží Praha-Bubeneč)', zh: '6号站（布贝内奇老火车站）' },
+    localizedNames: { cz: 'Stanice 6 (bývalé nádraží Praha-Bubeneč)', zh: '6号站（布贝内奇老火车站）', de: "Stanice 6 (ehem. Bahnhof Bubentsch)" },
     labels: ['transport', 'cafe', 'cultural', 'hidden-gem'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
@@ -40911,7 +40917,7 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
     // pack and the Lipany 1434 History event.
     name: 'Marold Panorama',
     slug: 'maroldovo-panorama',
-    localizedNames: { cz: 'Maroldovo panoráma', zh: '马罗尔德全景画馆' },
+    localizedNames: { cz: 'Maroldovo panoráma', zh: '马罗尔德全景画馆', de: "Marold-Panorama" },
     labels: ['cultural', 'medieval', 'national-revival', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Bubeneč',
@@ -40928,7 +40934,7 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
     // Salabka, the vineyard homestead above Troja (2026-11-26, user's call and coordinates).
     name: "Salabka Homestead",
     slug: 'usedlost-salabka',
-    localizedNames: { cz: "Usedlost Salabka", zh: "萨拉布卡庄园" },
+    localizedNames: { cz: "Usedlost Salabka", zh: "萨拉布卡庄园", de: "Gehöft Salabka" },
     labels: ['homestead', 'nature', 'renaissance', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -40945,7 +40951,7 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
     // The Troja weir of 1899–1902 and the slalom course in its old raft chute, one card (2026-11-26, user's call and coordinates). The lock of the same scheme is at Podbaba.
     name: "Troja Weir and Slalom Course",
     slug: 'trojsky-jez-slalomovy-kanal',
-    localizedNames: { cz: "Trojský jez a slalomový kanál", zh: "特罗亚堰和激流回旋赛道" },
+    localizedNames: { cz: "Trojský jez a slalomový kanál", zh: "特罗亚堰和激流回旋赛道", de: "Trojaer Wehr und Slalomkanal" },
     labels: ['waterbody', 'transport', 'historicism', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -40962,7 +40968,7 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
     // Podhoří, the hamlet at the Troja end of the Podbaba ferry (2026-11-26, user's call and coordinates).
     name: "Podhoří",
     slug: 'podhori-troja',
-    localizedNames: { cz: "Podhoří", zh: "波德霍日" },
+    localizedNames: { cz: "Podhoří", zh: "波德霍日", de: "Podhoří" },
     labels: ['village-and-town', 'nature', 'hidden-gem'],
     district: 'Praha 7',
     quarter: 'Troja',
@@ -40980,7 +40986,7 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
     // and coordinates); joins the Bohnice pack.
     name: 'Zámka Hillfort',
     slug: 'hradiste-zamka',
-    localizedNames: { cz: 'Hradiště Zámka', zh: '扎姆卡山堡' },
+    localizedNames: { cz: 'Hradiště Zámka', zh: '扎姆卡山堡', de: "Burgwall Zámka" },
     labels: ['prehistory', 'ruin', 'nature', 'hidden-gem'],
     district: 'Praha 8',
     quarter: 'Bohnice',

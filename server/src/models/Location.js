@@ -25,6 +25,7 @@ const locationSchema = new mongoose.Schema({
   localizedNames: {
     cz: { type: String, default: '' },
     zh: { type: String, default: '' },
+    de: { type: String, default: '' },
     _id: false,
   },
   wikipediaUrl: { type: String, default: '' },

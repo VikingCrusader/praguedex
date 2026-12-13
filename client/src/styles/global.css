@@ -899,11 +899,11 @@ html:not([data-lang="zh"]) .navbar__logo {
    its logout label and the Chinese 简/繁 tabs all need more room. */
 @media (max-width: 600px) {
   html[data-lang="en"] .navbar__logo { font-size: min(6.7vw, 30px); }
-  html[data-lang="cz"] .navbar__logo { font-size: min(6.7vw, 30px); }
+  :is(html[data-lang="cz"], html[data-lang="de"]) .navbar__logo { font-size: min(6.7vw, 30px); }
   /* Signed in, the cluster has no login/logout button (logout moved to
      the Profile page), so the wordmark can take more of the row. */
   html[data-lang="en"] .navbar--user .navbar__logo { font-size: min(7vw, 30px); }
-  html[data-lang="cz"] .navbar--user .navbar__logo { font-size: min(7vw, 30px); }
+  :is(html[data-lang="cz"], html[data-lang="de"]) .navbar--user .navbar__logo { font-size: min(7vw, 30px); }
   /* The language tabs share the logo's bottom edge and reach up to the
      cap height of the wordmark's P and S: 0.84 × the wordmark size,
      measured off the rendered Manufacturing Consent glyphs. */
@@ -915,7 +915,7 @@ html:not([data-lang="zh"]) .navbar__logo {
   }
   .navbar.navbar--user .navbar__right { align-items: center; }
   html[data-lang="en"] .navbar--user .navbar__right .lang-tabs { height: calc(min(7vw, 30px) * 0.84); }
-  html[data-lang="cz"] .navbar--user .navbar__right .lang-tabs { height: calc(min(7vw, 30px) * 0.84); }
+  :is(html[data-lang="cz"], html[data-lang="de"]) .navbar--user .navbar__right .lang-tabs { height: calc(min(7vw, 30px) * 0.84); }
   html[data-lang="zh"] .navbar--user .navbar__right .lang-tabs { height: calc(min(7vw, 30px) * 0.84); }
 }
 /* Chinese shows the English wordmark too (Navbar.jsx), so it needs the

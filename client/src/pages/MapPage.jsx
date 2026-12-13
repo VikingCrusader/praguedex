@@ -188,7 +188,7 @@ export default function MapPage() {
       const q = search.toLowerCase();
       list = list.filter(l =>
         l.name.toLowerCase().includes(q) ||
-        l.localizedNames?.cz?.toLowerCase().includes(q) ||
+        l.localizedNames?.cz?.toLowerCase().includes(q) || l.localizedNames?.de?.toLowerCase().includes(q) ||
         l.localizedNames?.zh?.includes(search.trim())
       );
     }
@@ -573,6 +573,12 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
       '🔒Soubor se zdá být uzamčený....Pokračování příště...',
       'Tento archiv zůstává utajen, dokud sem osobně nedorazíš. Zatím žádné spoilery.',
       '“Pojď, statečný dobrodruhu, budu na tebe čekat~”',
+    ],
+    de: [
+      '......',
+      '🔒Das Archiv scheint verschlossen zu sein … Fortsetzung folgt …',
+      'Dieser Ort wartet darauf, dass du sein ganzes Archiv persönlich freischaltest. Noch keine Spoiler.',
+      '„Komm schon, tapferer Abenteurer, ich warte auf dich~“',
     ],
   };
 

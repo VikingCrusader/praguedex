@@ -84,6 +84,29 @@ const POLICY = {
       `你有权访问自己的数据，要求更正或删除，限制或反对处理，以可携带的格式获取数据，并可随时撤回同意。请写信至 ${CONTROLLER_EMAIL}，我会在一个月内答复。你也可以向数据保护监管机构投诉，在捷克是个人数据保护办公室（uoou.gov.cz）。`,
     ] },
   ],
+  de: [
+    { h: 'Wer verantwortlich ist', ps: [
+      `Praguedex ist ein Hobbyprojekt, das von einer Privatperson betrieben wird, nicht von einem Unternehmen. Diese Person ist Verantwortlicher für deine personenbezogenen Daten im Sinne der EU-Datenschutz-Grundverordnung (DSGVO). Bei allen Fragen zu deinen Daten schreib an ${CONTROLLER_EMAIL}.`,
+    ] },
+    { h: 'Dein Standort', ps: [
+      'Die App liest den Standort deines Geräts erst, nachdem du eingewilligt hast, und nur, solange die App geöffnet ist. Er wird verwendet, um dich an einem Ort einzuchecken, für die Schatzsuche, um dich auf einen unentdeckten Ort in der Nähe hinzuweisen (wenn du angemeldet bist) und um deine Position auf der Karte anzuzeigen. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).',
+      'Beim Check-in oder bei einem Tipp in der Schatzsuche wird deine Position an unseren Server gesendet, um zu bestätigen, dass du vor Ort bist. Sie wird nicht zusammen mit dem Check-in gespeichert. Während einer Schatzsuche berechnet der Server die Hinweise aus deiner aktuellen Position und speichert einen Bezugspunkt für den Hinweis „wärmer / kälter“; dieser wird gelöscht, wenn die Suche endet oder du deine Einwilligung widerrufst. In welchem Bezirk und Viertel du dich befindest, wird auf deinem Gerät berechnet und nie übermittelt. Deine Position wird niemals verkauft, weitergegeben oder für Werbung verwendet.',
+      'Die Standortfreigabe ist freiwillig. Ohne sie kannst du weiterhin alle Karten, den Stadtplan und die Stadtgeschichte ansehen, aber keine Karten sammeln und keine Schatzsuche spielen. Du kannst deine Einwilligung jederzeit oben auf dieser Seite widerrufen; die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung bleibt davon unberührt. Wenn du jünger als 15 Jahre bist, frag bitte vorher deine Eltern.',
+    ] },
+    { h: 'Dein Konto', ps: [
+      'Wenn du dich registrierst, speichern wir deinen Benutzernamen, deine E-Mail-Adresse und ein gehashtes Passwort sowie deine Aktivitäten im Spiel: welche Orte du wann gesammelt hast, XP, Level, Erfolge, den Stand der Schatzsuche, deine Leseposition in der Stadtgeschichte und deine Anzeigeeinstellungen. Das ist zur Bereitstellung des Spiels erforderlich, für das du dich registriert hast (Art. 6 Abs. 1 lit. b DSGVO), und wird gespeichert, bis du uns bittest, dein Konto zu löschen.',
+      'Sobald du XP gesammelt hast, werden dein Benutzername, deine XP, dein Level, deine Erfolge und die gesammelten Orte (mit Datum) öffentlich in der Bestenliste und auf deiner Entdeckerseite angezeigt. Deine E-Mail-Adresse wird nie angezeigt.',
+    ] },
+    { h: 'Auf deinem Gerät', ps: [
+      'Die App speichert einige Angaben im lokalen Speicher deines Browsers, etwa dein Anmeldetoken, die Sprache, das Farbschema, deine Entscheidung zur Standortfreigabe und deine Leseposition in der Stadtgeschichte. Sie sind erforderlich, damit die App so funktioniert, wie du sie eingerichtet hast, und bleiben auf deinem Gerät. Es gibt keine Werbe- oder Analyse-Cookies.',
+    ] },
+    { h: 'Dienste, die wir nutzen', ps: [
+      'Die App läuft auf Vercel (Website) und Render (Server), speichert ihre Daten in MongoDB Atlas und liefert einige Bilder über Cloudinary aus. Die Kartenkacheln stammen von OpenStreetMap und die Schriftarten von Google Fonts; dein Browser verbindet sich daher mit diesen Diensten, und sie sehen deine IP-Adresse. Diese Anbieter verarbeiten Daten nur, um ihren Dienst zu erbringen, und Hosting-Anbieter können aus Sicherheitsgründen kurzzeitig technische Protokolle (etwa IP-Adressen) speichern. Einige von ihnen haben ihren Sitz in den USA; solche Übermittlungen stützen sich auf das EU-US Data Privacy Framework oder auf die Standardvertragsklauseln der Europäischen Kommission.',
+    ] },
+    { h: 'Deine Rechte', ps: [
+      `Du hast das Recht auf Auskunft über deine Daten, auf Berichtigung oder Löschung, auf Einschränkung der Verarbeitung, auf Widerspruch gegen die Verarbeitung, auf Datenübertragbarkeit und auf jederzeitigen Widerruf deiner Einwilligung. Schreib an ${CONTROLLER_EMAIL}, ich antworte innerhalb eines Monats. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren; in Tschechien ist das das Amt für den Schutz personenbezogener Daten (Úřad pro ochranu osobních údajů, uoou.gov.cz).`,
+    ] },
+  ],
 };
 
 // The notice itself, shared by the page (phones, links from the sign-in pages
@@ -98,7 +121,7 @@ export function PrivacyContent({ titleId }) {
   const sections = POLICY[lang] || POLICY.en;
 
   const decidedOn = consent
-    ? new Date(consent.at).toLocaleDateString(lang === 'cz' ? 'cs-CZ' : lang === 'zh' ? 'zh-CN' : 'en-GB')
+    ? new Date(consent.at).toLocaleDateString(lang === 'cz' ? 'cs-CZ' : lang === 'zh' ? 'zh-CN' : lang === 'de' ? 'de-DE' : 'en-GB')
     : null;
   const status = !consent ? t('privacy.statusNone')
     : consent.granted ? t('privacy.statusOn', { date: decidedOn })

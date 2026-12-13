@@ -16,7 +16,7 @@ export default function LabelEditorModal({ location, onClose, onUpdated }) {
   );
 
   const getLabelName = (key, def) => {
-    return lang === 'zh' ? def.zh : lang === 'cz' ? def.cz : def.en;
+    return def[lang] ?? def.en;
   };
 
   const save = async () => {

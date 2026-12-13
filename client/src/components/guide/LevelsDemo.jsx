@@ -2,8 +2,8 @@ import { useState } from 'react';
 import { useLang, useConvert } from '../../context/LanguageContext';
 import { useAuth } from '../../context/AuthContext';
 import { BOARD, fill } from '../../utils/guideBoard';
+import { levelTitle, numberLocale } from '../../utils/langLocale';
 
-const levelTitle = (lvl, lang) => (lang === 'zh' ? (lvl.title_zh ?? lvl.title) : lang === 'cz' ? (lvl.title_cz ?? lvl.title) : lvl.title);
 
 // The XP & Levels demo (2026-11-16, user's idea): a slider along all 100
 // levels, showing each one's title and the XP it takes, with the levels on
@@ -21,7 +21,7 @@ export default function LevelsDemo({ levels }) {
   const lvl = levels.find(l => l.level === at) ?? levels[0];
   const prev = levels.find(l => l.level === lvl.level - 1);
   const next = levels.find(l => l.level === lvl.level + 1);
-  const xp = n => n.toLocaleString(lang === 'zh' ? 'zh-CN' : lang === 'cz' ? 'cs-CZ' : 'en-US');
+  const xp = n => n.toLocaleString(numberLocale(lang));
 
   return (
     <div className="guide-levels">

@@ -2,10 +2,11 @@ import { AREA_GUIDE_KEYS, AREA_LANDMARKS } from '../utils/areaGuides/index.js';
 import en from '../utils/areaGuides/en.js';
 import cz from '../utils/areaGuides/cz.js';
 import zh from '../utils/areaGuides/zh.js';
+import de from '../utils/areaGuides/de.js';
 import { QUARTERS } from '../utils/pragueQuarters.js';
 import { QUARTER_DISTRICT } from '../utils/quarterDistricts.js';
 
-const langs = { en, cz, zh };
+const langs = { en, cz, zh, de };
 
 describe('area guides', () => {
   it('lists exactly the areas every language has a guide for', () => {

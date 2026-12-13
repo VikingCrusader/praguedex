@@ -40,7 +40,7 @@ describe('RARITY_COLOR', () => {
 
 describe('RARITY_LABEL', () => {
   test('has English, Czech, and Chinese entries', () => {
-    expect(Object.keys(RARITY_LABEL)).toEqual(expect.arrayContaining(['en', 'cz', 'zh']));
+    expect(Object.keys(RARITY_LABEL)).toEqual(expect.arrayContaining(['en', 'cz', 'zh', 'de']));
   });
 
   test('each language covers all six tiers, plus expedition and secret', () => {

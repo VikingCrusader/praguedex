@@ -6,6 +6,7 @@ import { getLocName } from '../../utils/locName';
 import AchievementIcon from '../achievements/AchievementIcon';
 import { getLocalCoverPath, toThumbPath } from '../../utils/localCover';
 import { lockClosedIcon } from '../../utils/rarity';
+import { levelTitle } from '../../utils/langLocale';
 
 // What a newly collected card brought (2026-11-14, user's call): the XP, and
 // beside it the achievements it moved on and the packs it adds to, from the
@@ -78,9 +79,7 @@ export default function CheckInReward() {
 
   if (!reward) return null;
   const { xpEarned, levelInfo, achievementGains = [], moreAchievementGains = 0, packProgress = [] } = reward;
-  const levelTitle = levelInfo
-    ? (lang === 'zh' ? levelInfo.title_zh : lang === 'cz' ? levelInfo.title_cz : null) ?? levelInfo.title
-    : null;
+  const levelTitleText = levelInfo ? levelTitle(levelInfo, lang) : null;
 
   return (
     <div className="ci-reward-wrap">
@@ -94,7 +93,7 @@ export default function CheckInReward() {
         <div className="ci-reward__head">
           <span className="ci-reward__xp">+{xpEarned} XP</span>
           {levelInfo && (
-            <span className="ci-reward__level">Lv {levelInfo.level} · {convert(levelTitle)}</span>
+            <span className="ci-reward__level">Lv {levelInfo.level} · {convert(levelTitleText)}</span>
           )}
         </div>
 

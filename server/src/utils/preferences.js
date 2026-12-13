@@ -1,7 +1,7 @@
 // Allowed values for User.preferences (see models/User.js).
 const ALLOWED = {
   theme:     ['dark', 'light'],
-  lang:      ['en', 'cz', 'zh'],
+  lang:      ['en', 'cz', 'zh', 'de'],
   zhVariant: ['cn', 'tw'],
 };
 

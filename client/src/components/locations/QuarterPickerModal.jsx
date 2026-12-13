@@ -5,6 +5,7 @@ import { useT, useLang, useConvert } from '../../context/LanguageContext';
 import { quarterName } from '../../utils/pragueQuarters';
 import { QUARTER_DISTRICT } from '../../utils/quarterDistricts';
 import { DISTRICT_COLORS } from './DistrictLine';
+import { collatorLocale } from '../../utils/langLocale';
 
 // Every katastrální území, grouped by the správní obvod it mainly belongs to
 // (utils/quarterDistricts.js), opened from "Show all" in the area filter's
@@ -26,7 +27,7 @@ export default function QuarterPickerModal({ current, onPick, onClose }) {
   const groups = useMemo(() => {
     const by = {};
     for (const [q, d] of Object.entries(QUARTER_DISTRICT)) (by[d.slice(6)] ||= []).push(q);
-    const collator = new Intl.Collator(lang === 'zh' ? 'zh' : lang === 'cz' ? 'cs' : 'en');
+    const collator = new Intl.Collator(collatorLocale(lang));
     for (const n of Object.keys(by)) by[n].sort((a, b) => collator.compare(quarterName(a, lang), quarterName(b, lang)));
     return by;
   }, [lang]);

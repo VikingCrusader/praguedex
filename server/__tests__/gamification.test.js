@@ -322,7 +322,7 @@ describe('evaluateAchievements', () => {
     expect(ns.check({ ...baseStats, saintCount: { vaclav: 5 } })).toBe(true);
     expect(ns.check({ ...baseStats, saintCount: { vaclav: 4, maria: 4 } })).toBe(false);
     expect(ns.progress({ ...baseStats, saintCount: { vaclav: 3, jakub: 1 } }))
-      .toEqual({ current: 3, target: 5, note: { en: 'St Wenceslas', cz: 'sv. Václav', zh: '圣瓦茨拉夫' } });
+      .toEqual({ current: 3, target: 5, note: { en: 'St Wenceslas', cz: 'sv. Václav', zh: '圣瓦茨拉夫', de: 'hl. Wenzel' } });
   });
 
   test('saintOf reads the saint from the Czech name', () => {

@@ -1,5 +1,5 @@
 // Chapter labels for the History page's era intros (2026-11-14): 第七章 in
-// Chinese, Chapter 7 / Kapitola 7 in English and Czech (Arabic numerals: Roman
+// Chinese, Chapter 7 / Kapitola 7 / Kapitel 7 in English, Czech and German (Arabic numerals: Roman
 // ones read as "VJJ" in the blackletter, user's call).
 const ZH_DIGITS = ['', '一', '二', '三', '四', '五', '六', '七', '八', '九'];
 export function zhNumber(n) {
@@ -15,7 +15,7 @@ export function roman(n) {
 }
 export function chapterLabel(n, lang) {
   if (lang === 'zh') return `第${zhNumber(n)}章`;
-  return `${lang === 'cz' ? 'Kapitola' : 'Chapter'} ${n}`;
+  return `${lang === 'cz' ? 'Kapitola' : lang === 'de' ? 'Kapitel' : 'Chapter'} ${n}`;
 }
 
 // The era the reader was last on. HistoryBook and HistoryPaged note it on

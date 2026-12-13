@@ -9,10 +9,10 @@ const UNGROUPED = Object.keys(LABEL_DEFINITIONS).filter(k => !GROUPED.has(k));
 export default function LabelFilterGroups({ activeLabels, onToggle, hidden = [] }) {
   const { lang } = useLang();
   const convert = useConvert();
-  const name = d => convert(lang === 'zh' ? d.zh : lang === 'cz' ? d.cz : d.en);
+  const name = d => convert(d[lang] ?? d.en);
 
   const groups = [...LABEL_GROUPS];
-  if (UNGROUPED.length) groups.push({ key: 'ungrouped', en: 'Other', cz: 'Ostatní', zh: '其他', labels: UNGROUPED });
+  if (UNGROUPED.length) groups.push({ key: 'ungrouped', en: 'Other', cz: 'Ostatní', zh: '其他', de: 'Sonstiges', labels: UNGROUPED });
 
   return groups.map(group => {
     const keys = group.labels.filter(k => LABEL_DEFINITIONS[k] && !hidden.includes(k));

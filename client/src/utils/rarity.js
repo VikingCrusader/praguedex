@@ -44,6 +44,7 @@ export const RARITY_LABEL = {
   en: { common: 'Common', rare: 'Rare', superior: 'Superior', epic: 'Epic', mythic: 'Mythic',     legend: 'Legendary',  expedition: 'Expedition', secret: 'Secret' },
   cz: { common: 'Běžné',  rare: 'Vzácné', superior: 'Výjimečné', epic: 'Epické', mythic: 'Mýtické', legend: 'Legendární', expedition: 'Výprava', secret: 'Tajné' },
   zh: { common: '常见',   rare: '稀有',   superior: '卓越',       epic: '史诗',   mythic: '神话',     legend: '传说',       expedition: '远征', secret: '秘藏' },
+  de: { common: 'Häufig', rare: 'Selten', superior: 'Erlesen', epic: 'Episch', mythic: 'Mythisch', legend: 'Legendär', expedition: 'Expedition', secret: 'Geheim' },
 };
 
 // Secret (秘藏 / Secret / Tajné, 2026-11-15, user's design): outside cards

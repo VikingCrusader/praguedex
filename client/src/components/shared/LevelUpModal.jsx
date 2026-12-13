@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import { useLang, useT, useConvert } from '../../context/LanguageContext';
 import { playLevelUpSound } from '../../utils/sound';
+import { levelTitle } from '../../utils/langLocale';
 
 const CONFETTI_COLORS = ['#ffd700', '#ff9500', '#8eff8e', '#7ec8e3', '#ff8ec4', '#fff'];
 const CONFETTI_COUNT = 24;
@@ -33,12 +34,7 @@ export default function LevelUpModal() {
 
   if (!levelUpEvent) return null;
 
-  const title =
-    lang === 'zh'
-      ? (levelUpEvent.title_zh ?? levelUpEvent.title)
-      : lang === 'cz'
-      ? (levelUpEvent.title_cz ?? levelUpEvent.title)
-      : levelUpEvent.title;
+  const title = levelTitle(levelUpEvent, lang);
 
   return (
     <div

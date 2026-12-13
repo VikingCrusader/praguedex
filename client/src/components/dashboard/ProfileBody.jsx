@@ -14,6 +14,7 @@ import LevelsModal from './LevelsModal';
 import LocationDetail from '../locations/LocationDetail';
 import RarestAchievements from '../achievements/RarestAchievements';
 import AchievementModal from '../achievements/AchievementModal';
+import { levelTitle } from '../../utils/langLocale';
 
 // The profile itself, below the page header: level and XP, the ring with the
 // rank and cards by rarity, achievements, the district map, and the newest
@@ -114,7 +115,7 @@ export default function ProfileBody({ progress, achievements, username, own = tr
           <span className="level-badge__num">LVL {levelInfo.level}</span>
           <div>
             <div className="level-badge__title">
-              {convert(lang === 'zh' ? (levelInfo.title_zh ?? levelInfo.title) : lang === 'cz' ? (levelInfo.title_cz ?? levelInfo.title) : levelInfo.title)}
+              {convert(levelTitle(levelInfo, lang))}
             </div>
             <div style={{ fontSize: 14, color: 'var(--text-muted)', fontWeight: 700 }}>
               {username}

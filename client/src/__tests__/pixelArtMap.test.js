@@ -52,12 +52,13 @@ describe('getArt', () => {
 });
 
 describe('LABEL_DEFINITIONS', () => {
-  test('every entry has emoji, en, cz, and zh fields', () => {
+  test('every entry has emoji, en, cz, zh and de fields', () => {
     for (const [key, def] of Object.entries(LABEL_DEFINITIONS)) {
       expect(typeof def.emoji).toBe('string');
       expect(typeof def.en).toBe('string');
       expect(typeof def.cz).toBe('string');
       expect(typeof def.zh).toBe('string');
+      expect(typeof def.de).toBe('string');
     }
   });
 

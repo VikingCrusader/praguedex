@@ -3513,7 +3513,7 @@ html[data-lang="zh"] .detail-title-name {
   }
   html:not([data-lang="zh"]) .navbar__links::-webkit-scrollbar { display: none; }
   /* Czech labels are the longest: a touch smaller on narrow phones. */
-  @media (max-width: 380px) { html[data-lang="cz"] .navbar__link { font-size: 11.2px; } }
+  @media (max-width: 380px) { :is(html[data-lang="cz"], html[data-lang="de"]) .navbar__link { font-size: 11.2px; } }
   .navbar__user { display: none; }
   .lang-tabs { margin-bottom: 0; }
   .lang-tab { padding: 7px 9px; font-size: 12px; }

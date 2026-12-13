@@ -259,10 +259,11 @@ const loaders = {
   en: () => import('./en.js'),
   cz: () => import('./cz.js'),
   zh: () => import('./zh.js'),
+  de: () => import('./de.js'),
 };
 const cache = {};
 
-// Resolves to the guide's sections, falling back to English (German has none).
+// Resolves to the guide's sections, falling back to English.
 export async function loadAreaGuide(lang, kind, value) {
   const load = async l => {
     cache[l] ||= loaders[l]().then(m => m.default);

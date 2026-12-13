@@ -210,6 +210,7 @@ export async function updateLocation(req, res, next) {
     if (localizedNames) {
       if (localizedNames.cz !== undefined) location.localizedNames.cz = localizedNames.cz;
       if (localizedNames.zh !== undefined) location.localizedNames.zh = localizedNames.zh;
+      if (localizedNames.de !== undefined) location.localizedNames.de = localizedNames.de;
       location.markModified('localizedNames');
     }
     if (description) {

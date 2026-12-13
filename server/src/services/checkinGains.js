@@ -23,7 +23,7 @@ export function achievementGains(before, after, unlockedIds) {
     const d = describeAchievement({ id: ach.id });
     gains.push({
       id: d.id, icon: d.icon, difficulty: d.difficulty,
-      name: d.name, name_cz: d.name_cz, name_zh: d.name_zh,
+      name: d.name, name_cz: d.name_cz, name_zh: d.name_zh, name_de: d.name_de,
       before: was.current, current: Math.min(now.current, target), target,
     });
   }

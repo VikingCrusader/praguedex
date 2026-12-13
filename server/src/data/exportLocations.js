@@ -40,8 +40,8 @@ async function run() {
       `    pixelArtKey: ${JSON.stringify(loc.pixelArtKey || '')}`,
       `    xpReward: ${loc.xpReward}, difficulty: ${loc.difficulty}`,
     ];
-    if (loc.localizedNames?.cz || loc.localizedNames?.zh) {
-      parts.push(`    localizedNames: { cz: ${JSON.stringify(loc.localizedNames.cz || '')}, zh: ${JSON.stringify(loc.localizedNames.zh || '')} }`);
+    if (loc.localizedNames?.cz || loc.localizedNames?.zh || loc.localizedNames?.de) {
+      parts.push(`    localizedNames: { cz: ${JSON.stringify(loc.localizedNames.cz || '')}, zh: ${JSON.stringify(loc.localizedNames.zh || '')}, de: ${JSON.stringify(loc.localizedNames.de || '')} }`);
     }
     return `  {\n${parts.join(',\n')},\n  }`;
   });
@@ -96,9 +96,9 @@ async function run() {
 
   // ── 3. seedLocalizedNames.js ─────────────────────────────────────────────────
   const nameEntries = locations
-    .filter(loc => loc.localizedNames?.cz || loc.localizedNames?.zh)
+    .filter(loc => loc.localizedNames?.cz || loc.localizedNames?.zh || loc.localizedNames?.de)
     .map(loc =>
-      `  { slug: ${JSON.stringify(loc.slug)}, cz: ${JSON.stringify(loc.localizedNames.cz || '')}, zh: ${JSON.stringify(loc.localizedNames.zh || '')} }`
+      `  { slug: ${JSON.stringify(loc.slug)}, cz: ${JSON.stringify(loc.localizedNames.cz || '')}, zh: ${JSON.stringify(loc.localizedNames.zh || '')}, de: ${JSON.stringify(loc.localizedNames.de || '')} }`
     );
 
   const seedNamesContent =
@@ -110,10 +110,10 @@ async function run() {
     `async function run() {\n` +
     `  await connectDB();\n` +
     `  let done = 0;\n` +
-    `  for (const { slug, cz, zh } of localizedNames) {\n` +
+    `  for (const { slug, cz, zh, de } of localizedNames) {\n` +
     `    const result = await Location.findOneAndUpdate(\n` +
     `      { slug },\n` +
-    `      { $set: { 'localizedNames.cz': cz, 'localizedNames.zh': zh } },\n` +
+    `      { $set: { 'localizedNames.cz': cz, 'localizedNames.zh': zh, 'localizedNames.de': de } },\n` +
     `      { new: true }\n` +
     `    );\n` +
     `    if (result) { done++; console.log(\`Updated: \${slug}\`); }\n` +

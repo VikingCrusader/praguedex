@@ -674,16 +674,20 @@ function achievementEntry(ach, earned, rates) {
     name:           ach.name,
     name_cz:        ach.name_cz,
     name_zh:        ach.name_zh,
+    name_de:        ach.name_de,
     flavor:         ach.flavor,
     flavor_cz:      ach.flavor_cz,
     flavor_zh:      ach.flavor_zh,
+    flavor_de:      ach.flavor_de,
     description:    ach.description,
     description_cz: ach.description_cz,
     description_zh: ach.description_zh,
+    description_de: ach.description_de,
     // The story behind it, for the few built on history or culture.
     story:          ACHIEVEMENT_STORIES[ach.id]?.en,
     story_cz:       ACHIEVEMENT_STORIES[ach.id]?.cz,
     story_zh:       ACHIEVEMENT_STORIES[ach.id]?.zh,
+    story_de:       ACHIEVEMENT_STORIES[ach.id]?.de,
     difficulty:     ach.difficulty,
     xp:             ACHIEVEMENT_XP[ach.difficulty] || 0,
     unlockRate:     rates[ach.id],
@@ -921,6 +925,7 @@ export async function getLeaderboard(req, res, next) {
         title: lvl.title,
         title_cz: lvl.title_cz,
         title_zh: lvl.title_zh,
+        title_de: lvl.title_de,
         isMe: u._id.toString() === meId,
       };
     };

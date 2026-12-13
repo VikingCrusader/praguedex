@@ -36,6 +36,7 @@ import LevelsModal from '../components/dashboard/LevelsModal';
 import { closestAchievements } from '../utils/achievementText';
 import { EXPLORE_SIDE_QUERY } from '../utils/exploreLayout';
 import { useMedia } from '../hooks/useMedia';
+import { levelTitle, numberLocale } from '../utils/langLocale';
 
 let toastId = 0;
 
@@ -424,14 +425,14 @@ export default function ExplorePage() {
   const floor = nextIndex > 0 ? levels[nextIndex - 1].xpRequired : 0;
   const nextLevel = nextIndex < 0 ? null : {
     next: levels[nextIndex].level,
-    name: (lang === 'zh' ? levels[nextIndex].title_zh : lang === 'cz' ? levels[nextIndex].title_cz : null) ?? levels[nextIndex].title,
+    name: levelTitle(levels[nextIndex], lang),
     left: levels[nextIndex].xpRequired - xp,
     percent: Math.round(((xp - floor) / (levels[nextIndex].xpRequired - floor)) * 100),
   };
   const levelInfo = user?.levelInfo;
-  const levelTitleText = levelInfo && ((lang === 'zh' ? levelInfo.title_zh : lang === 'cz' ? levelInfo.title_cz : null) ?? levelInfo.title);
+  const levelTitleText = levelInfo && levelTitle(levelInfo, lang);
   const levelLeftText = levelInfo?.nextLevelXP
-    ? convert(t('explore.levelLeft', { n: (levelInfo.nextLevelXP - (user.totalXP ?? 0)).toLocaleString(lang === 'cz' ? 'cs-CZ' : 'en-US') }))
+    ? convert(t('explore.levelLeft', { n: (levelInfo.nextLevelXP - (user.totalXP ?? 0)).toLocaleString(numberLocale(lang)) }))
     : 'MAX';
 
   let nextUp = null;
@@ -569,7 +570,7 @@ export default function ExplorePage() {
         <div className="explore-level-slot">
         <button type="button" className="explore-level explore-level--toolbar" title={wide ? t('nav.levelsHint') : t('explore.nextUp')} onClick={() => (wide ? setLevelsOpen(true) : setDrawer('next'))}>
           <span className="explore-level__lv">Lv {levelInfo.level}</span>
-          <span className="explore-level__title">{convert((lang === 'zh' ? levelInfo.title_zh : lang === 'cz' ? levelInfo.title_cz : null) ?? levelInfo.title)}</span>
+          <span className="explore-level__title">{convert(levelTitleText)}</span>
           <span className="explore-level__track"><span className="explore-level__fill" style={{ width: `${levelInfo.progress}%` }} /></span>
           <span className="explore-level__left">{levelInfo.nextLevelXP ? convert(t('nav.xpToLevelUp', { n: levelInfo.nextLevelXP - (user.totalXP ?? 0) })) : 'MAX'}</span>
         </button>

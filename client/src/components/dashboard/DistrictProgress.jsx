@@ -7,6 +7,7 @@ import AreaGuideModal from '../locations/AreaGuideModal';
 import { quarterName } from '../../utils/pragueQuarters';
 import { QUARTER_DISTRICT } from '../../utils/quarterDistricts';
 import DistrictMap from './DistrictMap';
+import { collatorLocale } from '../../utils/langLocale';
 
 // Profile (2026-11-03, user request): collected cards out of all cards in
 // each správní obvod, Praha 1 to 22, one short bar each in the district's
@@ -56,7 +57,7 @@ export default function DistrictProgress({ districts, quarters, own = false }) {
   const [listOpen, setListOpen] = useState(false);
 
   const quarterRows = useMemo(() => {
-    const collator = new Intl.Collator(lang === 'zh' ? 'zh' : lang === 'cz' ? 'cs' : 'en');
+    const collator = new Intl.Collator(collatorLocale(lang));
     const dn = q => Number((QUARTER_DISTRICT[q] || 'Praha 99').slice(6));
     return (quarters || [])
       .filter(q => q.total > 0)

@@ -28,6 +28,7 @@ import ExpeditionDemo from './ExpeditionDemo';
 import HistoryDemo from './HistoryDemo';
 import StartDemo from './StartDemo';
 import LevelsDemo from './LevelsDemo';
+import { levelTitle } from '../../utils/langLocale';
 
 // The tiles, in reading order. `span`: columns x rows on the six-column board.
 // Wide tiles (2 x 1) have a 4:3 picture on the left and the text beside it;
@@ -433,7 +434,7 @@ export default function GuideBoard({ c }) {
                 {mine[x.key] && <span className="guide-tile__mine">{mine[x.key]}</span>}
                 {x.mini && <TileMini kind={x.mini} level={x.mini === 'levels' ? levelInfo : null} />}
                 {x.mini === 'levels' && levelInfo && (
-                  <span className="guide-tile__mine">{convert(levelInfo[lang === 'zh' ? 'title_zh' : lang === 'cz' ? 'title_cz' : 'title'] || levelInfo.title)}</span>
+                  <span className="guide-tile__mine">{convert(levelTitle(levelInfo, lang))}</span>
                 )}
                 {x.key === 'what' && <span className="guide-tile__local">{c.localChallenge}</span>}
               </span>

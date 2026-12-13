@@ -6,6 +6,7 @@ import LanguageSwitcher from './LanguageSwitcher';
 import ThemeToggle from './ThemeToggle';
 import LevelsModal from '../dashboard/LevelsModal';
 import { useCountUp } from '../../hooks/useCountUp';
+import { numberLocale } from '../../utils/langLocale';
 
 // The XP figure runs up to its new total after a check-in (it starts at the
 // real total, so a page load doesn't count up from 0).
@@ -79,7 +80,7 @@ export default function Navbar() {
         <LanguageSwitcher />
         {user ? (
           <button type="button" className="navbar__user" onClick={() => setLevelsOpen(true)} title={t('nav.levelsHint')}>
-            <NavXP xp={user.totalXP ?? 0} locale={lang === 'cz' ? 'cs-CZ' : 'en-US'} /> XP · Lv {user.explorerLevel}
+            <NavXP xp={user.totalXP ?? 0} locale={numberLocale(lang)} /> XP · Lv {user.explorerLevel}
           </button>
         ) : guest ? (
           <button className="px-btn px-btn--gold px-btn--sm" onClick={() => navigate('/login')}>{t('nav.login')}</button>

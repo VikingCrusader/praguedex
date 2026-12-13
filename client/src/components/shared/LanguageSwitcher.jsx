@@ -3,6 +3,7 @@ import { useLang } from '../../context/LanguageContext';
 const LANGS = [
   { code: 'en', label: 'EN' },
   { code: 'cz', label: 'CZ' },
+  { code: 'de', label: 'DE' },
   { code: 'zh', label: '中文' },
 ];
 

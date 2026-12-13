@@ -1,23 +1,24 @@
+import { numberLocale, dateLocale } from './langLocale';
+
 // Helpers shared by the achievement list, its detail modal and the
 // dashboard's rarest-achievements row.
 
 // An achievement's text field in the current language (`name`, `flavor`,
 // `description`), falling back to English.
 export function achField(ach, field, lang) {
-  const local = lang === 'zh' ? ach[`${field}_zh`] : lang === 'cz' ? ach[`${field}_cz`] : null;
+  const local = lang !== 'en' ? ach[`${field}_${lang}`] : null;
   return local ?? ach[field] ?? '';
 }
 
 // 12.5 → "12.5", 50 → "50" ("12,5" in Czech).
 export function formatPercent(n, lang) {
   const v = Math.round((n ?? 0) * 10) / 10;
-  return v.toLocaleString(lang === 'cz' ? 'cs-CZ' : 'en-US', { maximumFractionDigits: 1 });
+  return v.toLocaleString(numberLocale(lang), { maximumFractionDigits: 1 });
 }
 
 export function formatAchDate(d, lang) {
   if (!d) return '';
-  const locale = lang === 'cz' ? 'cs-CZ' : lang === 'zh' ? 'zh-CN' : 'en-GB';
-  return new Date(d).toLocaleDateString(locale, { year: 'numeric', month: 'short', day: 'numeric' });
+  return new Date(d).toLocaleDateString(dateLocale(lang), { year: 'numeric', month: 'short', day: 'numeric' });
 }
 
 // Steam-like order: unlocked first (newest first), then locked by how far

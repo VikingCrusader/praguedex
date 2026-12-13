@@ -4,7 +4,7 @@ import { AREA_BLURBS } from '../utils/areaBlurbs';
 import { QUARTER_DISTRICT } from '../utils/quarterDistricts';
 import { LABEL_BLURB, RARITY_QUIP, EXPLORE_TIPS, GUEST_INTRO } from '../utils/filterBlurbs';
 
-const complete = (entry) => ['en', 'cz', 'zh'].every(lang => entry?.[lang]?.trim());
+const complete = (entry) => ['en', 'cz', 'zh', 'de'].every(lang => entry?.[lang]?.trim());
 
 describe('filter blurbs', () => {
   it('has a line in every language for every label', () => {

@@ -17,6 +17,7 @@ const NOTIF_STRINGS = {
   en: { title: '★ Discovery!', body: (name) => `You found ${name}! Tap to collect.` },
   cz: { title: '★ Objev!',    body: (name) => `Našli jste ${name}! Klepnutím sesbírejte.` },
   zh: { title: '★ 发现！',     body: (name) => `你发现了${name}！点击打卡。` },
+  de: { title: '★ Entdeckt!', body: (name) => `Du hast ${name} gefunden! Tippe, um die Karte zu sammeln.` },
 };
 
 async function fireNotification(location) {

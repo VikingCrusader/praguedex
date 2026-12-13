@@ -1,5 +1,6 @@
 import { createContext, useContext, useEffect, useState } from 'react';
 import { ensureFonts } from '../utils/fontLoader';
+import DE_STRINGS from './deStrings';
 
 const TW_OVERRIDES = [
   ['服務器', '伺服器'],
@@ -1464,97 +1465,15 @@ const T = {
     'history.expandCard': '展开',
   },
   //german
-  de: {
-    appName: 'Praguedex',
-    'nav.explore': 'Dex',
-    'nav.map': 'Karte',
-    'nav.guide': 'Reiseführer',
-    'nav.dashboard': 'Profil',
-    'nav.logout': 'Abmelden',
-    'nav.themeLight': 'Heller Modus',
-    'nav.themeDark': 'Dunkler Modus',
-    'explore.title': 'Erkunde Prag',
-    'explore.titleCity': 'Sammle jede Karte Prags',
-    'explore.titleCollection': 'Deine bisherige Sammlung',
-    'explore.myCollection': 'Meine Sammlung',
-    'explore.titlePacks': 'Durchwandere jedes Viertel Prags',
-    'explore.titleGuest': 'Melde dich an, um Prag zu erkunden!',
-    'explore.statsLabel': 'gesammelte Standortkarten',
-    'explore.statsLabelShort': 'gesammelt',
-    'explore.progress': 'Erkundungsfortschritt:',
-    'explore.progressShort': 'Fortschritt:',
-    'explore.scopeCity': 'Prag',
-    'explore.scopeCityShort': 'Prag',
-    'explore.scopeAll': 'Alle (auch außerhalb)',
-    'explore.scopeAllShort': 'Alle',
-    'area.button': 'Bezirk',
-    'area.modern': 'Moderne Gliederung',
-    'area.historical': 'Historische Gliederung',
-    'detail.district': 'Prag {n}',
-    'detail.outside': 'Außerhalb Prags',
-    'areaGuide.more': 'Mehr über diese Gegend ›',
-    'areaGuide.open': 'Über diese Gegend lesen',
-    'areaGuide.close': 'Schließen',
-    'area.showAll': 'Alle anzeigen ›',
-    'area.allQuarters': 'Alle historischen Viertel',
-    'areaGuide.comingSoon': 'Der Text zu dieser Gegend ist noch in Arbeit.',
-    'areaGuide.landmarkCollected': 'Gesammelt',
-    'areaGuide.collected': 'Gesammelte Karten hier: {collected} / {total}',
-    'areaGuide.total': 'Karten zum Sammeln hier: {total}',
-    'grid.searchPlaceholder': 'Standorte suchen...',
-    'grid.filterDiscovered': 'Meine Sammlungen',
-    'grid.filterLabels': 'Etiketten',
-    'grid.filterRarity': 'Seltenheit',
-    'grid.clearLabels': 'Löschen',
-    'grid.showing': 'anzeigen',
-    'grid.noResults': 'Keine Standorte gefunden.',
-    'grid.sortDistance': 'Entfernung',
-    'grid.sortNewest': 'Neueste',
-    'grid.sortRarity': 'Seltenheit',
-    'grid.sortCheckin': 'Zuletzt gesammelt',
-    'label.historical': 'Historisch',
-    'label.modern': 'Modern',
-    'label.cultural': 'Kultur & Kunst',
-    'label.museum': 'Museum',
-    'label.monument': 'Denkmal & Statue',
-    'label.communism': 'Kommunismus (Brutalismus)',
-    'label.church': 'Kirche & Kathedrale',
-    'label.bridge': 'Brücke',
-    'label.academy': 'Akademie',
-    'label.architecture': 'Architektur',
-    'label.landmark': 'Wahrzeichen',
-    'label.palace': 'Palast',
-    'label.villa': 'Villa',
-    'label.basilica': 'Basilika',
-    'label.monastery': 'Kloster',
-    'label.village-and-town': 'Dorf & Stadt',
-    'label.city': 'Großstadt',
-    'label.park': 'Park & Garten',
-    'label.nature': 'Natur und Landschaft',
-    'label.restaurants-and-cafes': 'Restaurants und Cafés',
-    'label.cafe': 'Café & Restaurant',
-    'label.hidden-gem': 'Verstecktes Juwel',
-    'label.square': 'Platz',
-    'label.transport': 'Transport',
-    'label.tower': 'Turm',
-    'label.street': 'Straße & Nachbarschaft',
-    'label.municipal': 'Kommunal',
-    'label.factory': 'Industrie',
-    'label.embassy': 'Botschaft',
-    'label.ruin': 'Ruine',
-    'label.jewish': 'Jüdisch',
-    'label.waterbody': 'Gewässer',
-    'label.geology': 'Geografie',
-    'label.homestead': 'Gehöft',
-    'label.outside': 'Außerhalb Prags',
-  },
+  // German (2026-12-12): its own file, it's long.
+  de: DE_STRINGS,
 };
 
 const LanguageContext = createContext(null);
 
 // BCP 47 codes for <html lang>, so the browser hyphenates with the right
 // dictionary (Czech is "cs", not the app's own "cz" key).
-const HTML_LANG = { en: 'en', cz: 'cs', zh: 'zh' };
+const HTML_LANG = { en: 'en', cz: 'cs', zh: 'zh', de: 'de' };
 
 export function LanguageProvider({ children }) {
   const [lang, setLang] = useState(() => {

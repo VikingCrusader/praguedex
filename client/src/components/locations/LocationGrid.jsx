@@ -166,7 +166,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
       const q = deferredSearch.toLowerCase();
       list = list.filter(l =>
         l.name.toLowerCase().includes(q) ||
-        l.localizedNames?.cz?.toLowerCase().includes(q) ||
+        l.localizedNames?.cz?.toLowerCase().includes(q) || l.localizedNames?.de?.toLowerCase().includes(q) ||
         l.localizedNames?.zh?.includes(trimmed)
       );
     }

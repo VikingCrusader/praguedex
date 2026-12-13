@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useWindowEntrance } from '../../hooks/useModalEntrance';
 import { userAPI } from '../../services/api';
 import { useT, useLang, useConvert } from '../../context/LanguageContext';
+import { levelTitle } from '../../utils/langLocale';
 
 // Every explorer level with its title and XP threshold, the current one
 // highlighted. Opened from the XP · Lv figure in the navbar (it used to be an
@@ -49,7 +50,7 @@ export default function LevelsModal({ currentLevel, onClose }) {
                     LVL {lvl.level}
                   </div>
                   <div style={{ fontSize: 14, color: reached ? 'var(--text-primary)' : 'var(--text-dim, #555)' }}>
-                    {convert(lang === 'zh' ? (lvl.title_zh ?? lvl.title) : lang === 'cz' ? (lvl.title_cz ?? lvl.title) : lvl.title)}
+                    {convert(levelTitle(lvl, lang))}
                   </div>
                   <div style={{ fontSize: 12, color: 'var(--text-dim, #555)' }}>{lvl.xpRequired} XP</div>
                 </div>

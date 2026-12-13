@@ -164,6 +164,12 @@ export default function LocationDetail({
       "Tento archiv zůstává utajen, dokud sem osobně nedorazíš. Zatím žádné spoilery.",
       '"Pojď, statečný dobrodruhu, budu na tebe čekat~"',
     ],
+    de: [
+      "......",
+      "🔒Das Archiv scheint verschlossen zu sein … Fortsetzung folgt …",
+      "Dieser Ort wartet darauf, dass du sein ganzes Archiv persönlich freischaltest. Noch keine Spoiler.",
+      "„Komm schon, tapferer Abenteurer, ich warte auf dich~“",
+    ],
   };
   const locName = loc ? convert(getLocName(loc, lang)) : "";
   const art = loc ? getArt(loc.pixelArtKey, loc.labels) : "📍";

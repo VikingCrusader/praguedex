@@ -643,8 +643,8 @@ html:not([data-lang="zh"]) .ach-unlock__name {
   }
   .ach-filter__count { font-size: 11px; }
   /* Czech tier names are the longest (Diamantová). */
-  html[data-lang="cz"] .ach-filter__chip { font-size: 10.5px; padding: 5px 3px; gap: 2px; }
-  html[data-lang="cz"] .ach-filter__count { font-size: 10px; }
+  :is(html[data-lang="cz"], html[data-lang="de"]) .ach-filter__chip { font-size: 10.5px; padding: 5px 3px; gap: 2px; }
+  :is(html[data-lang="cz"], html[data-lang="de"]) .ach-filter__count { font-size: 10px; }
 }
 
 /* Difficulty in every row (2026-11-02, user request): a solid rectangular
@@ -704,10 +704,10 @@ html:not([data-lang="zh"]) .ach-badge-pill:not(.ach-badge-pill--xp) {
   text-align: center;
 }
 html[data-lang="en"] .ach-row__tier { width: 178px; }
-html[data-lang="cz"] .ach-row__tier { width: 200px; }
+:is(html[data-lang="cz"], html[data-lang="de"]) .ach-row__tier { width: 200px; }
 html[data-lang="zh"] .ach-row__tier { width: 92px; }
 html[data-lang="en"] .ach-badge-pill:not(.ach-badge-pill--xp) { width: 210px; }
-html[data-lang="cz"] .ach-badge-pill:not(.ach-badge-pill--xp) { width: 236px; }
+:is(html[data-lang="cz"], html[data-lang="de"]) .ach-badge-pill:not(.ach-badge-pill--xp) { width: 236px; }
 html[data-lang="zh"] .ach-badge-pill:not(.ach-badge-pill--xp) { width: 108px; }
 
 /* Every row's bar is the same length (2026-11-02, user request): the count
@@ -912,7 +912,7 @@ html .card-ach__head .ach-badge-pill.ach-badge-pill { flex: none; width: auto; j
 .card-ach__item .ach-progress { margin-top: 0; max-width: none; }
 /* Same width within a language, like every other difficulty badge. */
 html[data-lang="en"] .card-ach__head .ach-badge-pill.ach-badge-pill { min-width: 64px; }
-html[data-lang="cz"] .card-ach__head .ach-badge-pill.ach-badge-pill { min-width: 78px; }
+:is(html[data-lang="cz"], html[data-lang="de"]) .card-ach__head .ach-badge-pill.ach-badge-pill { min-width: 78px; }
 html[data-lang="zh"] .card-ach__head .ach-badge-pill.ach-badge-pill { min-width: 40px; }
 
 /* The story behind an achievement (2026-11-17): plain reading text, same size

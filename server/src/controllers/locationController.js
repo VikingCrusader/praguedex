@@ -104,7 +104,8 @@ const paras = text => (text || '').split('\n').filter(l => l.trim());
 export function storyTeaser(description = {}) {
   const firstEnWords = paras(description.en)[0]?.trim().split(/\s+/).length || 0;
   const out = {};
-  for (const lang of ['en', 'cz', 'zh']) {
+  for (const lang of ['en', 'cz', 'zh', 'de']) {
+    if (lang === 'de' && !description.de) continue; // no German yet: the client shows English
     const p = paras(description[lang]);
     out[lang] = p.slice(0, p.length <= 3 || firstEnWords > 20 ? 1 : 2).join('\n\n');
   }

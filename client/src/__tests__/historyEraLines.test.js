@@ -9,7 +9,7 @@ describe('history era lines', () => {
     for (const [i, e] of HISTORY_ERA_LINES.entries()) expect(e.title).toEqual(server[i].title);
   });
   it('has a line in every language', () => {
-    for (const e of HISTORY_ERA_LINES) for (const lang of ['en', 'cz', 'zh']) expect(e.line[lang]?.trim()).toBeTruthy();
+    for (const e of HISTORY_ERA_LINES) for (const lang of ['en', 'cz', 'zh', 'de']) expect(e.line[lang]?.trim()).toBeTruthy();
   });
   it('marks as written exactly the eras the server has content for', () => {
     expect([...WRITTEN_ERAS].sort()).toEqual(historyEras.filter(e => e.hasContent).map(e => e.key).sort());

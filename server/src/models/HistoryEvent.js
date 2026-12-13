@@ -4,6 +4,8 @@ const localizedTextSchema = new mongoose.Schema({
   en: { type: String, default: '' },
   cz: { type: String, default: '' },
   zh: { type: String, default: '' },
+  // German: no default, so a field without it stays missing and falls back to English.
+  de: { type: String },
 }, { _id: false });
 
 const relatedLandmarkSchema = new mongoose.Schema({

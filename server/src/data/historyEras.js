@@ -386,16 +386,19 @@ export const HISTORY_ERAS = [
       en: 'Legends & Origins',
       cz: 'Legendy a počátky',
       zh: '传说溯源',
+      de: "Legenden und Ursprünge",
     },
     yearRange: {
       en: 'Prehistory – c. AD 800',
       cz: 'Pravěk – kolem roku 800',
       zh: '史前 – 约公元800年',
+      de: "Vorgeschichte – um 800 n. Chr.",
     },
     tagline: {
       en: "Where the sourcing is shaky, the drama is not — and at least one of these dukes may never have existed at all.",
       cz: "Kde jsou prameny vratké, drama rozhodně ne — a přinejmenším jedno z těchhle knížat možná nikdy neexistovalo.",
       zh: "史料摇摇欲坠，戏剧性却毫不含糊——这些公爵里，至少有一位很可能压根就没存在过。",
+      de: "Die Quellenlage ist wackelig, das Drama keineswegs. Und mindestens einer dieser Herzöge hat womöglich nie existiert.",
     },
   },
   {
@@ -407,16 +410,19 @@ export const HISTORY_ERAS = [
       en: 'The Scramble for the Throne',
       cz: 'Boje o knížecí stolec',
       zh: '群公逐鹿',
+      de: "Das Gerangel um den Thron",
     },
     yearRange: {
       en: '870–1198',
       cz: '870–1198',
       zh: '870年－1198年',
+      de: "870–1198",
     },
     tagline: {
       en: "Real names, real dates, and remarkably little improvement in how this family settles an argument.",
       cz: "Skutečná jména, skutečná data — a překvapivě žádné zlepšení v tom, jak si tahle rodina řeší spory.",
       zh: "有了真实的姓名和真实的年代——可这个家族解决分歧的方式，却丝毫没有长进。",
+      de: "Echte Namen, echte Jahreszahlen und bemerkenswert wenig Fortschritt darin, wie diese Familie einen Streit beilegt.",
     },
   },
   {
@@ -428,16 +434,19 @@ export const HISTORY_ERAS = [
       en: 'Rises and Falls',
       cz: 'Vzestupy a pády',
       zh: '兴衰迭起',
+      de: "Aufstieg und Fall",
     },
     yearRange: {
       en: '1199–1306',
       cz: '1199–1306',
       zh: '1199年－1306年',
+      de: "1199–1306",
     },
     tagline: {
       en: "The crown finally stays put, silver turns up in the hills, and one king rides as far as the Adriatic. Then a dynasty four centuries old ends in a single afternoon in Olomouc.",
       cz: "Koruna konečně drží, v kopcích se najde stříbro a jeden král dojede až k Jadranu. Pak čtyři sta let starý rod skončí během jediného odpoledne v Olomouci.",
       zh: "王冠终于戴稳了，山里挖出了白银，一位国王一路打到了亚得里亚海边。然后，一个延续了四百年的王朝，在奥洛穆茨的一个下午突然断了。",
+      de: "Die Krone bleibt endlich, wo sie ist, in den Bergen taucht Silber auf, und ein König reitet bis an die Adria. Dann endet eine vier Jahrhunderte alte Dynastie an einem einzigen Nachmittag in Olomouc.",
     },
   },
   {
@@ -449,16 +458,19 @@ export const HISTORY_ERAS = [
       en: 'The Crown Changes Hands',
       cz: 'Koruna mění majitele',
       zh: '王冠易主',
+      de: "Die Krone wechselt den Besitzer",
     },
     yearRange: {
       en: '1306–1346',
       cz: '1306–1346',
       zh: '1306年－1346年',
+      de: "1306–1346",
     },
     tagline: {
       en: "Foreign claimants take turns on an empty throne, a civil war or two later a family arrives from Luxembourg, and its blind king spends his whole reign setting up his son's punchline.",
       cz: "Cizí uchazeči se střídají na prázdném trůnu, o občanskou válku či dvě později přichází rod z Lucemburska a jeho slepý král celou svou vládu stráví přípravou vtipu, jehož pointu pronese až jeho syn.",
       zh: "外来的竞争者轮流坐上空出来的王位，打了一两场内战之后，一个家族从卢森堡来到了这里；它那位失明的国王，耗尽整个统治期，只为给儿子的黄金时代当垫脚石。",
+      de: "Ausländische Anwärter wechseln sich auf einem leeren Thron ab, ein, zwei Bürgerkriege später kommt eine Familie aus Luxemburg, und ihr blinder König verbringt seine ganze Regierungszeit damit, die Pointe seines Sohnes vorzubereiten.",
     },
   },
   {
@@ -470,16 +482,19 @@ export const HISTORY_ERAS = [
       en: 'The Golden Age',
       cz: 'Zlatý věk',
       zh: '黄金时代',
+      de: "Das Goldene Zeitalter",
     },
     yearRange: {
       en: '1346–1378',
       cz: '1346–1378',
       zh: '1346年－1378年',
+      de: "1346–1378",
     },
     tagline: {
       en: "The one stretch where nearly everything Bohemia built is still standing — try not to get used to it.",
       cz: "Ten jeden úsek, kdy skoro všechno, co Čechy postavily, ještě stále stojí — na to si radši nezvykejte.",
       zh: "波希米亚建的东西，罕见地大部分都保留至今——可别太习惯了。",
+      de: "Die eine Epoche, aus der fast alles, was Böhmen gebaut hat, noch steht. Gewöhn dich besser nicht daran.",
     },
   },
   {
@@ -491,16 +506,19 @@ export const HISTORY_ERAS = [
       en: 'On the Eve of the Storm',
       cz: 'Před bouří',
       zh: '风暴前夕',
+      de: "Am Vorabend des Sturms",
     },
     yearRange: {
       en: '1378–1419',
       cz: '1378–1419',
       zh: '1378年－1419年',
+      de: "1378–1419",
     },
     tagline: {
       en: "The Church splits in two, the king is locked up twice, once by his own lords and once by his own brother, and a preacher in a Prague chapel starts saying out loud what everyone has been thinking. Then he goes to the stake, and Prague does not forget.",
       cz: "Církev se rozštěpí vedví, krále dvakrát zavřou, jednou vlastní páni a jednou vlastní bratr, a kazatel v jedné pražské kapli začne nahlas říkat, co si všichni myslí. Pak skončí na hranici a Praha nezapomene.",
       zh: "教会一分为二，国王被关过两次，一次是被自己的贵族，一次是被自己的亲弟弟。布拉格一座礼拜堂里的一位布道者，开始把大家心里想的话大声说出来。后来他被烧死在火刑柱上，而布拉格没有忘记。",
+      de: "Die Kirche spaltet sich in zwei, der König wird zweimal eingesperrt, einmal von seinen eigenen Herren und einmal von seinem eigenen Bruder, und ein Prediger in einer Prager Kapelle spricht laut aus, was alle denken. Dann kommt er auf den Scheiterhaufen, und Prag vergisst es nicht.",
     },
   },
   {
@@ -512,16 +530,19 @@ export const HISTORY_ERAS = [
       en: 'Chalice and Turmoil',
       cz: 'Kalich a nepokoje',
       zh: '圣杯乱世',
+      de: "Kelch und Aufruhr",
     },
     yearRange: {
       en: '1419–1437',
       cz: '1419–1437',
       zh: '1419年－1437年',
+      de: "1419–1437",
     },
     tagline: {
       en: "Prague founds a new local tradition: councillors, out of the window. Eighteen years of war later, the cup of wine is still there, and almost everyone who fought over it is gone.",
       cz: "Praha založí novou místní tradici: konšely z okna. Po osmnácti letech války kalich vína pořád stojí, ale skoro nikdo z těch, kdo o něj bojovali, už ne.",
       zh: "布拉格开创了一项地方新传统：把议员扔出窗外。打了十八年仗之后，那杯葡萄酒还在，为它而战的人却几乎都不在了。",
+      de: "Prag begründet eine neue Lokaltradition: Ratsherren, raus aus dem Fenster. Achtzehn Kriegsjahre später ist der Kelch mit dem Wein immer noch da, und fast alle, die um ihn gekämpft haben, sind fort.",
     },
   },
   {
@@ -533,16 +554,19 @@ export const HISTORY_ERAS = [
       en: 'The Lone King',
       cz: 'Osamělý král',
       zh: '孤王守国',
+      de: "Der einsame König",
     },
     yearRange: {
       en: '1437–1471',
       cz: '1437–1471',
       zh: '1437年－1471年',
+      de: "1437–1471",
     },
     tagline: {
       en: "The Luxembourgs are gone and the next kings do not last long, so the Czechs end up choosing one of their own. The pope calls him a heretic, a crusade comes for him, and he holds on anyway.",
       cz: "Lucemburkové jsou pryč a další králové dlouho nevydrží, a tak si Češi nakonec zvolí krále z vlastních řad. Papež ho prohlásí za kacíře, přitáhne na něj křížová výprava, a on přesto vydrží.",
       zh: "卢森堡王朝没了，后来的国王一个个都坐不长，捷克人最后选了一位自己人当国王。教皇说他是异端，十字军打上门来，他照样守住了。",
+      de: "Die Luxemburger sind fort, und die nächsten Könige halten nicht lange, also wählen die Tschechen am Ende einen der ihren. Der Papst nennt ihn einen Ketzer, ein Kreuzzug zieht gegen ihn, und er hält sich trotzdem.",
     },
   },
   {
@@ -554,16 +578,19 @@ export const HISTORY_ERAS = [
       en: 'Rule of the Lords',
       cz: 'Vláda pánů',
       zh: '贵族之治',
+      de: "Die Herrschaft der Herren",
     },
     yearRange: {
       en: '1471–1526',
       cz: '1471–1526',
       zh: '1471年－1526年',
+      de: "1471–1526",
     },
     tagline: {
       en: "The new kings are polite, foreign and mostly somewhere else. The lords of Bohemia run the country, and Prague, just to stay in practice, throws its councillors out of a window again.",
       cz: "Noví králové jsou zdvořilí, cizí a většinou někde jinde. Zemi vládnou čeští páni a Praha, jen aby nevyšla ze cviku, znovu vyhodí konšely z okna.",
       zh: "新来的国王们彬彬有礼，来自外国，而且大多不在家。波希米亚由贵族们说了算，布拉格为了手艺不生疏，又把议员扔出了一回窗外。",
+      de: "Die neuen Könige sind höflich, ausländisch und meistens woanders. Die böhmischen Herren regieren das Land, und Prag wirft, nur um in Übung zu bleiben, wieder einmal seine Ratsherren aus dem Fenster.",
     },
   },
   {
@@ -575,16 +602,19 @@ export const HISTORY_ERAS = [
       en: 'Under the Double-Headed Eagle',
       cz: 'Pod dvouhlavým orlem',
       zh: '双头鹰下',
+      de: "Unter dem Doppeladler",
     },
     yearRange: {
       en: '1526–1583',
       cz: '1526–1583',
       zh: '1526年－1583年',
+      de: "1526–1583",
     },
     tagline: {
       en: "In 1526 the Bohemian estates elect a Habsburg, and the new house settles in for a long stay. The castle burns, the estates rebel and lose, the Jesuits arrive, and a summer palace in the Italian style goes up in the royal garden.",
       cz: "Roku 1526 zvolí čeští stavové Habsburka a nový rod se tu zabydlí nadlouho. Hrad vyhoří, stavové se vzbouří a prohrají, přijdou jezuité a v Královské zahradě vyroste letohrádek v italském stylu.",
       zh: "1526年，波希米亚的等级们选了一位哈布斯堡家的人当国王，这一家就此住了下来，一住就是很久。城堡烧了一回，等级们造了一回反又输了，耶稣会来了，王家花园里盖起了一座意大利式的夏宫。",
+      de: "1526 wählen die böhmischen Stände einen Habsburger, und das neue Haus richtet sich auf einen langen Aufenthalt ein. Die Burg brennt, die Stände rebellieren und verlieren, die Jesuiten kommen, und im Königsgarten entsteht ein Lustschloss im italienischen Stil.",
     },
   },
   {
@@ -596,16 +626,19 @@ export const HISTORY_ERAS = [
       en: 'An Age of Wonders',
       cz: 'Věk divů',
       zh: '奇珍盛世',
+      de: "Ein Zeitalter der Wunder",
     },
     yearRange: {
       en: '1583–1618',
       cz: '1583–1618',
       zh: '1583年－1618年',
+      de: "1583–1618",
     },
     tagline: {
       en: "An emperor who would rather collect than govern moves his court to Prague and fills the castle with astronomers, alchemists, painters and curiosities from across the world. Then the brothers fall out, the emperor dies, and Prague's oldest political tradition, the window, gets one more memorable encore.",
       cz: "Císař, který raději sbírá, než vládne, přestěhuje dvůr do Prahy a zaplní hrad astronomy, alchymisty, malíři a kuriozitami z celého světa. Pak se bratři pohádají, císař umře a nejstarší pražská politická tradice, okno, zažije ještě jeden nezapomenutelný přídavek.",
       zh: "一位爱收藏胜过爱治国的皇帝，把宫廷搬到了布拉格，让城堡里挤满了天文学家、炼金术士、画家，还有从世界各地搜罗来的奇珍异宝。然后兄弟反目，皇帝去世，布拉格最古老的政治传统，也就是那扇窗户，又迎来一次令人难忘的加演。",
+      de: "Ein Kaiser, der lieber sammelt als regiert, verlegt seinen Hof nach Prag und füllt die Burg mit Astronomen, Alchemisten, Malern und Kuriositäten aus aller Welt. Dann zerstreiten sich die Brüder, der Kaiser stirbt, und Prags älteste politische Tradition, das Fenster, bekommt noch eine denkwürdige Zugabe.",
     },
   },
   {
@@ -617,16 +650,19 @@ export const HISTORY_ERAS = [
       en: 'Fire and Ashes',
       cz: 'Oheň a popel',
       zh: '战火与灰烬',
+      de: "Feuer und Asche",
     },
     yearRange: {
       en: '1618–1648',
       cz: '1618–1648',
       zh: '1618年－1648年',
+      de: "1618–1648",
     },
     tagline: {
       en: "White Mountain ends Bohemian self-rule in a single afternoon. The war grinds on for another twenty-eight years without it, and ends where it began: in Prague, with Swedish soldiers held off on the stone bridge.",
       cz: "Bílá hora ukončí českou samosprávu za jediné odpoledne. Válka bez ní táhne dál ještě osmadvacet let a skončí tam, kde začala: v Praze, se švédskými vojáky zastavenými na kamenném mostě.",
       zh: "白山一役，一个下午就终结了波希米亚的自治。战争在那之后又拖了二十八年，最后在它开始的地方收场：布拉格，瑞典兵被挡在了石桥上。",
+      de: "Der Weiße Berg beendet die böhmische Selbstbestimmung an einem einzigen Nachmittag. Der Krieg schleppt sich ohne sie noch achtundzwanzig Jahre hin und endet, wo er begann: in Prag, wo schwedische Soldaten auf der steinernen Brücke aufgehalten werden.",
     },
   },
   {
@@ -638,16 +674,19 @@ export const HISTORY_ERAS = [
       en: 'The Voiceless Years',
       cz: 'Oněmělá léta',
       zh: '失语的岁月',
+      de: "Die verstummten Jahre",
     },
     yearRange: {
       en: '1648–1689',
       cz: '1648–1689',
       zh: '1648年－1689年',
+      de: "1648–1689",
     },
     tagline: {
       en: "Those who will not convert slip into exile, the lords learn to speak German, and Czech retreats to the villages. Prague slowly heals its war wounds, until in 1689 a great fire burns much of it down again.",
       cz: "Kdo nechce konvertovat, odchází do exilu, páni se učí mluvit německy a čeština ustupuje na venkov. Praha si pomalu léčí válečné rány, až ji roku 1689 velký požár z velké části znovu spálí.",
       zh: "不肯改宗的人流亡他乡，贵族们学起了德语，捷克语退回了乡间。布拉格慢慢养着战争留下的伤，直到1689年，一场大火又把它烧掉了一大片。",
+      de: "Wer nicht konvertieren will, geht ins Exil, die Herren lernen Deutsch, und das Tschechische zieht sich in die Dörfer zurück. Prag heilt langsam seine Kriegswunden, bis 1689 ein großer Brand einen guten Teil davon wieder niederbrennt.",
     },
   },
   {
@@ -659,16 +698,19 @@ export const HISTORY_ERAS = [
       en: 'Splendour in the Dark',
       cz: 'Nádhera v temnotě',
       zh: '暗夜华章',
+      de: "Glanz im Dunkel",
     },
     yearRange: {
       en: '1689–1740',
       cz: '1689–1740',
       zh: '1689年－1740年',
+      de: "1689–1740",
     },
     tagline: {
       en: "Prague rebuilds itself in gold and stone and turns the man once thrown off its bridge into a saint, while Czech stays out in the villages. Light and shadow, just as the Baroque painters liked it.",
       cz: "Praha se přestaví ve zlatě a kameni a z muže, kterého kdysi shodili z jejího mostu, udělá světce, zatímco čeština zůstává na venkově. Světlo a stín, přesně jak to měli rádi barokní malíři.",
       zh: "布拉格用黄金和石头把自己重建了一遍，还把当年从桥上被扔下河的那个人封成了圣人，捷克语却仍待在乡间。光与影，正合巴洛克画家的口味。",
+      de: "Prag baut sich in Gold und Stein neu und macht den Mann, den man einst von seiner Brücke stürzte, zum Heiligen, während das Tschechische draußen in den Dörfern bleibt. Licht und Schatten, ganz wie die Barockmaler es mochten.",
     },
   },
   {
@@ -680,16 +722,19 @@ export const HISTORY_ERAS = [
       en: 'Enemy at the Gates',
       cz: 'Nepřítel u bran',
       zh: '兵临城下',
+      de: "Der Feind vor den Toren",
     },
     yearRange: {
       en: '1740–1763',
       cz: '1740–1763',
       zh: '1740年－1763年',
+      de: "1740–1763",
     },
     tagline: {
       en: "A twenty-three-year-old queen inherits everything, and half of Europe turns up to claim a share. One army after another arrives beneath Prague's walls, and the city gates open and shut, and open again.",
       cz: "Třiadvacetiletá královna zdědí všechno a půl Evropy se přijde přihlásit o svůj díl. Pod pražské hradby přitahuje jedno vojsko za druhým a městské brány se otevírají a zavírají a zase otevírají.",
       zh: "一位二十三岁的女王继承了全部家业，半个欧洲都赶来想分一杯羹。军队一支接一支开到布拉格城下，城门开了又关，关了又开。",
+      de: "Eine dreiundzwanzigjährige Königin erbt alles, und halb Europa erscheint, um seinen Anteil zu fordern. Ein Heer nach dem anderen rückt vor Prags Mauern an, und die Stadttore öffnen und schließen sich und öffnen sich wieder.",
     },
   },
   {
@@ -701,16 +746,19 @@ export const HISTORY_ERAS = [
       en: 'Enlightened Absolutism',
       cz: 'Osvícenský absolutismus',
       zh: '开明专制',
+      de: "Aufgeklärter Absolutismus",
     },
     yearRange: {
       en: '1763–1790',
       cz: '1763–1790',
       zh: '1763年－1790年',
+      de: "1763–1790",
     },
     tagline: {
       en: "First a mother, then her son, run Bohemia from Vienna by decree: school for everyone, fewer monasteries, an end to serfdom, and German in every office, whether Bohemia asked for it or not.",
       cz: "Napřed matka, po ní syn řídí Čechy z Vídně dekrety: škola pro všechny, méně klášterů, konec nevolnictví a němčina v každém úřadě, ať o to Čechy stály, nebo ne.",
       zh: "先是母亲，后是儿子，从维也纳用一纸纸诏令治理波希米亚：人人都要上学，修道院少了，农奴制没了，每个衙门都得说德语，不管波希米亚愿不愿意。",
+      de: "Erst eine Mutter, dann ihr Sohn regieren Böhmen per Dekret aus Wien: Schule für alle, weniger Klöster, ein Ende der Leibeigenschaft und Deutsch in jeder Amtsstube, ob Böhmen darum gebeten hat oder nicht.",
     },
   },
   {
@@ -722,16 +770,19 @@ export const HISTORY_ERAS = [
       en: 'The National Revival',
       cz: 'Národní obrození',
       zh: '民族复兴',
+      de: "Die nationale Wiedergeburt",
     },
     yearRange: {
       en: '1790–1848',
       cz: '1790–1848',
       zh: '1790年－1848年',
+      de: "1790–1848",
     },
     tagline: {
       en: "A handful of scholars set out to rescue a language the cities have nearly forgotten: dictionaries, grammars, a history of the nation and a song that will one day be the anthem. Then, in 1848, revolution reaches Prague, and the cannon on the heights across the river settle it in a few days.",
       cz: "Hrstka učenců se pustí do záchrany jazyka, který města skoro zapomněla: slovníky, mluvnice, dějiny národa a písnička, ze které jednou bude hymna. Pak roku 1848 dorazí do Prahy revoluce a děla z výšin za řekou ji během pár dní vyřídí.",
       zh: "几个学者着手抢救一门城里人快要忘掉的语言：词典、语法书、一部民族的历史，还有一首将来会成为国歌的歌。然后，1848年，革命来到了布拉格，河对岸高地上的大炮几天就把它摆平了。",
+      de: "Eine Handvoll Gelehrter macht sich daran, eine Sprache zu retten, die die Städte fast vergessen haben: Wörterbücher, Grammatiken, eine Geschichte der Nation und ein Lied, das eines Tages die Hymne sein wird. Dann erreicht 1848 die Revolution Prag, und die Kanonen auf den Höhen jenseits des Flusses entscheiden sie in wenigen Tagen.",
     },
   },
   {
@@ -743,16 +794,19 @@ export const HISTORY_ERAS = [
       en: 'Smokestacks and Songs',
       cz: 'Komíny a písně',
       zh: '烟囱与歌',
+      de: "Schlote und Lieder",
     },
     yearRange: {
       en: '1848–1918',
       cz: '1848–1918',
       zh: '1848年－1918年',
+      de: "1848–1918",
     },
     tagline: {
       en: "Serfdom ends, the villages pour into the factories, and Prague, run in German at the start, ends up run in Czech. Railways, chimneys, several very long operas, and, when the empire finally falls apart, a country of its own.",
       cz: "Nevolnictví skončí, venkov se nahrne do továren a Praha, kde zpočátku vládla němčina, nakonec mluví česky. Železnice, komíny, několik pořádně dlouhých oper a nakonec, když se říše rozpadne, i vlastní stát.",
       zh: "农奴制废除了，乡下人涌进了工厂，布拉格从一座德语说了算的城市，变成了捷克语说了算的城市。铁路，烟囱，好几部超长的歌剧，最后，帝国散了架，捷克人有了自己的国家。",
+      de: "Die Leibeigenschaft endet, die Dörfer strömen in die Fabriken, und Prag, anfangs auf Deutsch verwaltet, wird am Ende auf Tschechisch verwaltet. Eisenbahnen, Schornsteine, mehrere sehr lange Opern und, als das Kaiserreich endlich zerfällt, ein eigener Staat.",
     },
   },
   {
@@ -764,16 +818,19 @@ export const HISTORY_ERAS = [
       en: 'The First Republic',
       cz: 'První republika',
       zh: '第一共和',
+      de: "Die Erste Republik",
     },
     yearRange: {
       en: '1918–1938',
       cz: '1918–1938',
       zh: '1918年－1938年',
+      de: "1918–1938",
     },
     tagline: {
       en: "Czechoslovakia builds one of interwar Europe's few real democracies — and watches its own allies hand it over to appease the neighbor next door.",
       cz: "Československo si vybuduje jednu z mála skutečných demokracií meziválečné Evropy — a sleduje, jak ho vlastní spojenci vydají, aby usmířili souseda za humny.",
       zh: "捷克斯洛伐克建起了两战之间的欧洲少有的真正民主国家——却眼睁睁看着自己的盟友把它双手奉上，去讨好隔壁那个邻居。",
+      de: "Die Tschechoslowakei baut eine der wenigen echten Demokratien im Europa der Zwischenkriegszeit auf und muss zusehen, wie ihre eigenen Verbündeten sie preisgeben, um den Nachbarn zu beschwichtigen.",
     },
   },
   {
@@ -785,16 +842,19 @@ export const HISTORY_ERAS = [
       en: 'Occupation and Resistance',
       cz: 'Okupace a odboj',
       zh: '沦陷与抵抗',
+      de: "Besatzung und Widerstand",
     },
     yearRange: {
       en: '1938–1945',
       cz: '1938–1945',
       zh: '1938年－1945年',
+      de: "1938–1945",
     },
     tagline: {
       en: "Six years under occupation — the Czech lands forced to arm the war machine tearing Europe apart, and terrorized worst of all under the man Prague came to know as its butcher.",
       cz: "Šest let okupace — české země donucené vyzbrojovat válečný stroj, který trhal Evropu na kusy, a nejhůř terorizované za vlády muže, kterého Praha znala jako svého řezníka.",
       zh: "六年占领——波希米亚被迫为那台正在把欧洲撕碎的战争机器打造武器，而恐怖统治的顶点，落在了那个被布拉格称为“屠夫”的人手里。",
+      de: "Sechs Jahre Besatzung: Die böhmischen Länder müssen die Kriegsmaschine bewaffnen, die Europa zerreißt, und am schlimmsten wütet der Terror unter dem Mann, den Prag als seinen Henker kennenlernte.",
     },
   },
   {
@@ -806,16 +866,19 @@ export const HISTORY_ERAS = [
       en: 'From Liberation to the Iron Curtain',
       cz: 'Od osvobození k železné oponě',
       zh: '从解放到铁幕',
+      de: "Von der Befreiung zum Eisernen Vorhang",
     },
     yearRange: {
       en: '1945–1948',
       cz: '1945–1948',
       zh: '1945年－1948年',
+      de: "1945–1948",
     },
     tagline: {
       en: "Liberation comes in May 1945, the Germans of Bohemia are driven out, and a free election puts the communists in first place. Three years later they take everything else, and a foreign minister falls from a window.",
       cz: "V květnu 1945 přijde osvobození, čeští Němci jsou vyhnáni a svobodné volby vynesou komunisty na první místo. O tři roky později si vezmou i všechno ostatní a ministr zahraničí vypadne z okna.",
       zh: "1945年5月，解放来了，波希米亚的德意志人被赶走，一场自由选举把共产党推到了第一。三年后，他们拿走了剩下的一切，一位外交部长从窗口坠落。",
+      de: "Im Mai 1945 kommt die Befreiung, die Deutschen Böhmens werden vertrieben, und eine freie Wahl bringt die Kommunisten auf den ersten Platz. Drei Jahre später nehmen sie sich alles andere, und ein Außenminister stürzt aus einem Fenster.",
     },
   },
   {
@@ -827,16 +890,19 @@ export const HISTORY_ERAS = [
       en: 'From February to Spring',
       cz: 'Od Února k jaru',
       zh: '从二月到春天',
+      de: "Vom Februar zum Frühling",
     },
     yearRange: {
       en: '1948–1968',
       cz: '1948–1968',
       zh: '1948年－1968年',
+      de: "1948–1968",
     },
     tagline: {
       en: "From February 1948 the party runs everything. Show trials, a giant Stalin on the hill above the river, and then, slowly, a thaw, until in 1968 Prague starts to believe that socialism could have a human face.",
       cz: "Od února 1948 rozhoduje o všem strana. Politické procesy, obří Stalin na pláni nad řekou a pak pomalé tání, až Praha v roce 1968 uvěří, že socialismus může mít lidskou tvář.",
       zh: "1948年二月以后，一切都由党说了算。政治审判，河边山坡上巨大的斯大林像，再然后，冰慢慢化了，直到1968年，布拉格开始相信，社会主义也可以有一张人的面孔。",
+      de: "Ab Februar 1948 bestimmt die Partei über alles. Schauprozesse, ein riesiger Stalin auf dem Hügel über dem Fluss und dann, langsam, ein Tauwetter, bis Prag 1968 zu glauben beginnt, der Sozialismus könne ein menschliches Antlitz haben.",
     },
   },
   {
@@ -848,16 +914,19 @@ export const HISTORY_ERAS = [
       en: 'From Tanks to Velvet',
       cz: 'Od tanků k sametu',
       zh: '从坦克到丝绒',
+      de: "Von Panzern zu Samt",
     },
     yearRange: {
       en: '1968–1989',
       cz: '1968–1989',
       zh: '1968年－1989年',
+      de: "1968–1989",
     },
     tagline: {
       en: "In August 1968 the tanks come, and this time they stay. Twenty years of \"normalization\" follow: quiet conformity, a student who sets himself on fire in protest, a charter with a few hundred signatures, and at last, in November 1989, a whole city jingling its keys at a regime that leaves remarkably politely.",
       cz: "V srpnu 1968 přijedou tanky a tentokrát zůstanou. Následuje dvacet let „normalizace“: tiché přizpůsobení, student, který se na protest zapálí, charta s několika sty podpisy a nakonec, v listopadu 1989, celé město, které zvoní klíči na režim, jenž odejde nápadně slušně.",
       zh: "1968年8月，坦克开了进来，而且这一回没有走。接下来是二十年的“正常化”：沉默的顺从，一个为抗议而自焚的学生，一份只有几百人签名的宪章；最后，1989年11月，整座城市冲着政权摇响钥匙，而那个政权，出奇有礼貌地退了场。",
+      de: "Im August 1968 kommen die Panzer, und diesmal bleiben sie. Es folgen zwanzig Jahre „Normalisierung“: stille Anpassung, ein Student, der sich aus Protest selbst verbrennt, eine Charta mit ein paar hundert Unterschriften und schließlich, im November 1989, eine ganze Stadt, die mit ihren Schlüsseln einem Regime zuklimpert, das bemerkenswert höflich abtritt.",
     },
   },
   {
@@ -869,16 +938,19 @@ export const HISTORY_ERAS = [
       en: 'Freedom Regained',
       cz: 'Znovu nabytá svoboda',
       zh: '重获自由',
+      de: "Die wiedergewonnene Freiheit",
     },
     yearRange: {
       en: '1989–present',
       cz: '1989–dnes',
       zh: '1989年－至今',
+      de: "1989 – heute",
     },
     tagline: {
       en: "Communism falls, the country solves its biggest new problem by splitting in two, and the Czech Republic joins NATO and the EU. Not everything goes well: the Vltava still floods, and some years are hard to live through. But for the first time in a long while, Prague gets to face them free.",
       cz: "Komunismus padne, země vyřeší svůj největší nový problém tím, že se rozdělí na dva státy, a Česká republika vstoupí do NATO a EU. Ne všechno se daří: Vltava se dál rozlévá a některé roky se snášejí těžko. Ale poprvé po dlouhé době jim Praha může čelit svobodná.",
       zh: "共产主义倒台，这个国家靠分成两个国家解决了自己最大的新麻烦，捷克共和国加入了北约和欧盟。不是每件事都顺心：伏尔塔瓦河照样会涨水，有些年份也很难熬。但这是很久以来的第一次，布拉格可以自由地去面对它们。",
+      de: "Der Kommunismus fällt, das Land löst sein größtes neues Problem, indem es sich in zwei teilt, und Tschechien tritt der NATO und der EU bei. Nicht alles läuft gut: Die Moldau tritt noch immer über die Ufer, und manche Jahre sind schwer zu überstehen. Aber zum ersten Mal seit Langem darf Prag ihnen in Freiheit begegnen.",
     },
   },
 ];

@@ -60,7 +60,8 @@ async function run() {
       const en = esc(loc.description?.en || '');
       const cz = esc(loc.description?.cz || '');
       const zh = esc(loc.description?.zh || '');
-      return `  ${JSON.stringify(loc.slug)}: {\n    en: \`${en}\`,\n    cz: \`${cz}\`,\n    zh: \`${zh}\`,\n  }`;
+      const de = loc.description?.de ? `    de: \`${esc(loc.description.de)}\`,\n` : '';
+      return `  ${JSON.stringify(loc.slug)}: {\n    en: \`${en}\`,\n    cz: \`${cz}\`,\n    zh: \`${zh}\`,\n${de}  }`;
     });
 
   const seedDescContent =

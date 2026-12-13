@@ -26,7 +26,8 @@ import { BACKGROUND_HOSTS } from '../data/backgroundHosts.js';
 // client passes `?lang=` and gets only that language: every `{ en, cz, zh }`
 // object is collapsed to `{ [lang]: value }`, pre-applying the frontend's own
 // `x[lang] || x.en` fallback. Without `lang`, all languages are returned.
-// German has no History text yet: each field falls back to English (2026-12-12).
+// German: eras and the era-overview cards have it (2026-12-13); event cards do
+// not yet, so each of their fields falls back to English.
 const LANGS = ['en', 'cz', 'zh', 'de'];
 
 // Only the fields LocationCard renders; LocationDetail fetches the full doc

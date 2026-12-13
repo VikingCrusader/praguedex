@@ -5,6 +5,8 @@ const descriptionSchema = new mongoose.Schema({
   en: { type: String, default: '' },
   cz: { type: String, default: '' },
   zh: { type: String, default: '' },
+  // German: written card by card, no default; without it the card shows English.
+  de: { type: String },
 }, { _id: false });
 
 const locationSchema = new mongoose.Schema({

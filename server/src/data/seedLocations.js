@@ -32,6 +32,11 @@ Uvnitř stojí barokní pískovcová socha sv. Ludmily z let kolem 1710 až 1720
 里面立着一尊巴洛克砂岩圣鲁德米拉像，大约雕于1710年到1720年间，出自布罗科夫家族的工坊，查理大桥上好几尊雕像也是这家人的作品。雕像是老城议员马雷克·贝尔纳德·约阿内利订制的，最初立在维谢赫拉德脚下纳斯卢皮的一座花园里。外面这座小礼拜堂则是安东宁·鲍姆在1880年设计的。鲁德米拉手里拿着一条头巾，整个故事的关键就在这条头巾上。她是波西米亚第一位基督徒公爵博日沃伊的妻子，也是圣瓦茨拉夫的祖母。921年，她在泰廷被人勒死，按传统说法用的正是她自己的头纱，下令的是她的儿媳德拉霍米拉，两人当时正为谁能左右年少的瓦茨拉夫而明争暗斗。
 
 🎁 彩蛋：这出家庭大戏并没有就此落幕。935年，瓦茨拉夫本人又被弟弟波列斯拉夫杀害，此人后来被称为“残忍者”。十四年里，一个家族出了两位圣人和一桩弑兄案，鲁德米拉也成了捷克的第一位圣人和殉道者。`,
+      de: `Die St.-Ludmila-Kapelle übersieht man leicht. Sie ist eine kleine neuromanische Kapelle, versteckt in einer Ecke des Wyschehrader Friedhofs nahe der Basilika St. Peter und Paul, und was sie beherbergt, ist älter und interessanter als die Kapelle selbst.
+
+Darin steht eine barocke Sandsteinstatue der heiligen Ludmila aus der Zeit um 1710 bis 1720, gemeißelt in der Werkstatt der Brokoffs, derselben Familie, die mehrere Statuen der Karlsbrücke schuf. In Auftrag gab sie Mark Bernard Joanelli, ein Altstädter Ratsherr, und zuerst stand sie in einem Garten in Na Slupi unterhalb des Wyschehrad. Die kleine Kapelle drumherum entwarf 1880 Antonín Baum. Ludmila ist mit einem Schleiertuch dargestellt, und um genau dieses Tuch geht es in der Geschichte. Sie war die Frau Bořivojs, des ersten christlichen Herzogs von Böhmen, und die Großmutter des heiligen Wenzel. 921 wurde sie in Tetín erdrosselt, der Überlieferung nach mit ihrem eigenen Schleier, im Auftrag ihrer Schwiegertochter Drahomíra, die mit ihr um Einfluss auf den jungen Wenzel rang.
+
+🎁 Bonus: Damit war das Familiendrama nicht vorbei. 935 wurde Wenzel selbst von seinem jüngeren Bruder Boleslaw ermordet, der später „der Grausame“ hieß. Das ergab für eine einzige Familie zwei Heilige und einen Brudermord in vierzehn Jahren, und Ludmila wurde die erste tschechische Heilige und Märtyrerin.`,
     },
   },
   {
@@ -61,6 +66,11 @@ Všechna čtyři evangelia se shodují, že Marie Magdalská byla první svědky
 四部福音书都认同，抹大拉的玛利亚是耶稣复活的第一位见证人。可一千多年来，人们记住的她却是一个悔改的妓女，因为591年教宗大格列高利在一次讲道中把她和福音书里的其他几位女子混为一谈，其中包括一个没有名字的罪妇。直到1969年修订礼仪年历时，教会才悄悄纠正了这个错误，2016年教宗方济各又把她的瞻礼提升到与宗徒同等的级别，称她为“宗徒中的宗徒”。一路下来，她成了悔罪者、香料商、手套匠，还有理发师的主保圣人。
 
 🎁 彩蛋：理发师们的理由其实比听起来充分。福音书里，玛达肋纳和珍贵的香膏联系在一起，她就是那个用昂贵的香油为基督敷抹的女子，所以中世纪和油膏打交道的香料商和理发匠行会，都奉她为主保。下次坐进理发椅时，向玛达肋纳致个意，在历史上完全说得通。`,
+      de: `Die St.-Maria-Magdalena-Kapelle ist eine kleine, bescheidene Kapelle von der Sorte, an der man hundertmal vorbeigeht, bevor man auf die Idee kommt, die Tür aufzudrücken. Ihre Patronin aber gehört zu den faszinierendsten und am meisten missverstandenen Heiligen der christlichen Geschichte.
+
+Alle vier Evangelien sind sich einig, dass Maria Magdalena die erste Zeugin der Auferstehung war. Trotzdem galt sie mehr als tausend Jahre lang als reuige Prostituierte, weil Papst Gregor der Große sie 591 in einer Predigt mit anderen Frauen aus den Evangelien zusammenwarf, darunter eine namenlose Sünderin. Die Kirche korrigierte das erst 1969 stillschweigend, bei der Reform des liturgischen Kalenders, und 2016 erhob Papst Franziskus ihren Gedenktag in den Rang der Apostelfeste und nannte sie „die Apostelin der Apostel“. Unterwegs wurde sie zur Patronin der Büßer, der Parfümmacher und Handschuhmacher und der Friseure.
+
+🎁 Bonus: Die Friseure haben einen besseren Grund, als man denkt. Maria Magdalena wird in den Evangelien mit kostbarer Salbe verbunden, als die Frau, die Christus mit teurem Öl salbte, und so wählten die mittelalterlichen Zünfte der Parfümmacher und Bader, die mit Ölen und Salben arbeiteten, sie zur Patronin. Wer also das nächste Mal beim Friseur im Stuhl sitzt, darf der Magdalena historisch völlig zu Recht zunicken.`,
     },
   },
   {
@@ -90,6 +100,11 @@ Založil ho Karel IV. roku 1360 spolu s klášterem servitů, řádu oddaného P
 它是查理四世在1360年和一座圣母忠仆会修道院一起创建的，这个修会专门敬奉圣母，教堂的正式名称是圣母领报堂。草坪是真的：教堂当年立在新城边缘的一块绿地上，附近还有一座更早的圣母小礼拜堂。可好运没持续多久。1419年和1420年，胡斯派把它严重毁坏，此后它荒废了两百年。白山战役后忠仆会回来了，结果1783年又被约瑟夫二世关掉了修道院。19世纪中叶，教堂为附近的一家疯人院重新启用，伯恩哈德·格鲁伯把它彻底改造成了哥特复兴风格。
 
 🎁 彩蛋：看看那座纤细的钟楼。它偏离垂直线大约63厘米，是布拉格倾斜得最厉害的塔之一。1995年起，教堂归东正教会所有。那片草坪早已埋在街道和楼房下面，但它的名字让草坪一直活着。`,
+      de: `Prag ist voller Marienkirchen mit großen Namen: Maria Schnee, Maria vom Siege, Maria vor dem Teyn. Diese hier, in der Neustadt gleich unterhalb des Wyschehrad, ist schlicht die Liebfrauenkirche Na trávníčku, Maria auf dem Rasen. Nicht auf einem Berg, nicht über dem Fluss. Auf einem netten kleinen Rasen.
+
+Karl IV. gründete sie 1360 zusammen mit einem Kloster für die Serviten, einen der Jungfrau Maria ergebenen Orden, und eigentlich ist sie Mariä Verkündigung geweiht. Den Rasen gab es wirklich: Die Kirche stand auf einem grünen Fleck am Rand der neuen Stadt, nahe einer älteren Marienkapelle. Ihr Glück hielt nicht lange. Die Hussiten beschädigten sie 1419 und 1420 schwer, und zwei Jahrhunderte lang stand sie verlassen. Die Serviten kehrten nach der Schlacht am Weißen Berg zurück, nur damit Joseph II. das Kloster 1783 aufhob. Mitte des 19. Jahrhunderts wurde die Kirche für eine nahe Irrenanstalt wiederbelebt und von Bernhard Grueber gründlich neugotisch umgestaltet.
+
+🎁 Bonus: Schauen Sie sich den schlanken Turm an. Er neigt sich etwa 63 Zentimeter aus dem Lot und gehört damit zu den schiefsten Türmen Prags. Seit 1995 gehört die Kirche der orthodoxen Kirche. Der Rasen ist längst unter Straßen und Häusern verschwunden, aber der Name hat ihn am Leben erhalten.`,
     },
   },
   {
@@ -125,6 +140,13 @@ Holý gotický interiér s vysokými žebrovými klenbami a zlomky starých nás
 空荡荡的哥特式内部，高高的肋拱和残存的古老壁画，给这里的每一场活动都带来一种很特别的氛围。
 
 🎁 彩蛋：这个名字既是“十字路口”，也是“交汇之地”，确实贴切：一座当过印刷厂、又成了爵士乐、诗歌和辩论舞台的中世纪修道院教堂，正是布拉格历史的许多条路交汇的地方。`,
+      de: `Pražská křižovatka ist ein Kulturzentrum in der ehemaligen Kirche St. Anna in der Altstadt. Unter ihren gotischen Gewölben, wo einst Nonnen beteten, finden heute Konzerte, Ausstellungen, Theater und Debatten statt.
+
+Die Kirche gehörte zu einem Kloster der Dominikanerinnen, die sich hier 1313 niederließen, und wurde im 14. Jahrhundert gotisch umgebaut. 1782 hob Kaiser Joseph II. das Kloster auf, und die Kirche begann ein langes weltliches Leben als Druckerei, Lager und Werkstätten. Nach und nach verlor sie ihre Ausstattung, behielt aber ihre mittelalterlichen Mauern und Gewölbe. Ende des 20. Jahrhunderts kaufte die Stiftung VIZE 97 von Václav und Dagmar Havel das Gebäude, ließ es instand setzen und eröffnete es 2004 als Pražská křižovatka, als Treffpunkt für Kultur, geistliches Leben und öffentliche Diskussion.
+
+Der kahle gotische Innenraum mit seinen hohen Rippengewölben und Resten alter Wandmalereien verleiht jeder Veranstaltung hier eine ganz eigene Atmosphäre.
+
+🎁 Bonus: Der Name bedeutet „Prager Kreuzung“ und zugleich Treffpunkt, und er passt: Eine mittelalterliche Klosterkirche, die zur Druckerei und dann zur Bühne für Jazz, Lyrik und Debatten wurde, ist ein Ort, an dem sich viele Wege der Prager Geschichte kreuzen.`,
     },
   },
   {
@@ -251,6 +273,11 @@ Postaven byl v letech 1636 až 1653 pro kapucíny, přísné františkánské ř
 它建于1636年至1653年，是为嘉布遣会修建的，这些严守会规的方济各会修士1599年来到布拉格，那时正是白山战役后天主教会努力重新争取波希米亚的年代。按照嘉布遣会守贫的会规，教堂外观朴素，只有一个简单的山墙，没有耶稣会教堂那种戏剧性的排场。里面平静的木祭坛和柔和的光线，使它成为市中心最安宁的室内空间之一。修士们至今仍住在隔壁的修道院里，离布拉格最繁忙的广场之一只有几步之遥。
 
 🎁 彩蛋：圣约瑟夫是天主教会里最忙碌的主保圣人之一，照管木匠、父亲、工人、移民和善终，从1870年起还照管整个教会。而这位圣人在福音书里一句话都没说过。对一位在沉默中担起这么多责任的圣人来说，一座位于喧嚣中心的安静的嘉布遣会教堂，似乎正是最合适的家。`,
+      de: `Die St.-Josefs-Kirche am Náměstí Republiky übersieht man leicht. Auf einem Platz, den das Jugendstil-Gemeindehaus, der gotische Pulverturm und die großen Kaufhäuser beherrschen, verbirgt sich fast unbemerkt eine vollständige Barockkirche aus dem 17. Jahrhundert, die zu einem Kapuzinerkloster gehört.
+
+Sie wurde zwischen 1636 und 1653 für die Kapuziner gebaut, die strengen Franziskanerbrüder, die 1599 nach Prag gekommen waren, in den Jahren, als die katholische Kirche nach der Schlacht am Weißen Berg daran arbeitete, Böhmen zurückzugewinnen. Getreu der Armutsregel der Kapuziner ist sie außen schlicht, mit einem einfachen Giebel und ohne das theatralische Gepränge der Jesuitenkirchen. Innen machen die ruhigen Holzaltäre und das gedämpfte Licht sie zu einem der friedlichsten Kirchenräume im Zentrum. Die Brüder leben bis heute im Kloster nebenan, ein paar Schritte von einem der belebtesten Plätze Prags entfernt.
+
+🎁 Bonus: Der heilige Josef ist einer der meistbeschäftigten Schutzheiligen der katholischen Kirche: Er kümmert sich um Zimmerleute, Väter, Arbeiter, Migranten und einen guten Tod und seit 1870 um die ganze Kirche selbst. Und das alles für einen Mann, der in den Evangelien kein einziges Wort sagt. Für einen Heiligen, der so viel Verantwortung schweigend gesammelt hat, scheint eine stille Kapuzinerkirche mitten im Trubel genau das richtige Zuhause.`,
     },
   },
   {
@@ -322,6 +349,11 @@ Kostel tu stál už ve středověku jako farní kostel malé osady Nebovidy pod 
 中世纪时这里就有一座教堂，是山下一个叫内博维迪的小聚落的堂区教堂。它现在的巴洛克面貌来自18世纪。约瑟夫二世改革后它被关闭，很长一段时间被当作仓库和作坊，直到老天主教会接手并修复了它，这是一个19世纪因为教宗无谬论的信条而脱离罗马的小教会。
 
 🎁 彩蛋：圣劳伦斯是罗马教会的一位执事，258年被放在铁架上烤死殉道。传说过了一会儿他对行刑者说：“把我翻个面吧，这一面已经烤好了。”所以他成了厨师的主保圣人，而且顺理成章地，也成了喜剧演员的主保圣人。他的瞻礼日8月10日正赶上英仙座流星雨最盛的时候，在中欧，人们至今有时把流星叫作“圣劳伦斯的眼泪”。`,
+      de: `Die St.-Laurentius-Kirche steht in der Hellichova-Straße auf der Kleinseite, am Fuß des Petřín. Zwischen den prächtigen Palästen der Kleinseite wirkt sie bescheiden, und seit 1994 ist sie die Kathedrale der Altkatholischen Kirche in der Tschechischen Republik.
+
+Schon im Mittelalter stand hier eine Kirche, als Pfarrkirche einer kleinen Siedlung namens Nebovidy unterhalb des Hügels. Ihre heutige barocke Gestalt stammt aus dem 18. Jahrhundert. Nach den Reformen Josephs II. wurde sie geschlossen und diente lange als Lager und Werkstatt, bis die Altkatholiken sie übernahmen und restaurierten, eine kleine Kirche, die sich im 19. Jahrhundert wegen des Dogmas der päpstlichen Unfehlbarkeit von Rom getrennt hatte.
+
+🎁 Bonus: Der heilige Laurentius, ein Diakon der römischen Kirche, erlitt 258 den Märtyrertod auf einem glühenden Rost. Der Legende nach sagte er nach einer Weile zu seinen Henkern: „Dreht mich um, auf dieser Seite bin ich fertig“, weshalb er zum Schutzpatron der Köche und, mit einer gewissen Logik, der Komiker wurde. Sein Festtag am 10. August fällt auf den Höhepunkt des Meteorstroms der Perseiden, und in Mitteleuropa nennt man die Sternschnuppen bis heute manchmal die Tränen des heiligen Laurentius.`,
     },
   },
   {
@@ -351,6 +383,11 @@ Podle pověsti tu kníže Boleslav II. založil roku 971 kostel poté, co ho v l
 据传说，971年博莱斯拉夫二世公爵在森林里遇险，被圣马提亚救下，于是在这里建了一座教堂，不过这只是个故事：关于这里有教堂的第一份可靠记载是1404年的。中世纪的教堂容纳不下成群的朝圣者，1770年和1771年被现在这座内部陈设珍贵的晚期巴洛克教堂取代。2月圣马提亚节向他朝圣，是布拉格一年中最早的春季朝圣，久而久之，宗教活动变成了一场有小摊和娱乐的热闹庙会。后来庙会规模大到不得不搬到展览中心，至今每年都在那里举行。
 
 🎁 彩蛋：每年圣诞节，教堂都会展出用姜饼做的耶稣诞生场景，这个传统从1972年延续至今。这座给了布拉格最大游乐庙会的教堂，至今仍然爱吃甜食。`,
+      de: `Die St.-Matthias-Kirche steht auf einer Anhöhe über dem Šárka-Tal in Dejvice, umgeben von ihrem alten Friedhof. Diese Kirche hat Prag sein ältestes erhaltenes Volksfest beschert, die Matějská pouť, die jedes Frühjahr das Ausstellungsgelände Výstaviště mit Fahrgeschäften und Buden füllt.
+
+Der Legende nach gründete Herzog Boleslaw II. hier 971 eine Kirche, nachdem ihn der heilige Matthias im Wald aus einer Gefahr gerettet hatte, doch das ist nur eine Geschichte: Die erste verlässliche Erwähnung einer Kirche an dieser Stelle stammt von 1404. Die mittelalterliche Kirche wurde für die Pilgerscharen zu klein, und 1770 und 1771 ersetzte man sie durch die heutige spätbarocke Kirche mit wertvoller Ausstattung. Die Wallfahrten zum heiligen Matthias an seinem Festtag im Februar waren die ersten des Frühjahrs in Prag, und mit der Zeit wurden aus den religiösen Anlässen ein lebhafter Jahrmarkt mit Buden und Vergnügungen. Schließlich wuchs das Fest so sehr, dass es nach Výstaviště umzog, wo es bis heute jedes Jahr stattfindet.
+
+🎁 Bonus: Jedes Jahr zu Weihnachten zeigt die Kirche Krippen aus Lebkuchen, eine Tradition, die seit 1972 besteht. Die Kirche, die Prag seinen größten Rummel beschert hat, ist also bis heute eine Naschkatze.`,
     },
   },
   {
@@ -380,6 +417,11 @@ Podle pověsti tu kníže Boleslav II. založil roku 971 kostel poté, co ho v l
 1900年前后，日什科夫从田野迅速变成了拥挤的工人街区，急需教堂。圣安妮教堂由博尼法斯协会出资，按建筑师爱德华·索霍尔的设计建造，1911年10月8日祝圣。它所遵循的博伊龙风格，来自德国的一座本笃会修道院，那里的修士从古埃及和早期基督教艺术中汲取灵感，发展出一种沉静、几何化的宗教艺术，在这里能看到它简洁的线条和平面化、程式化的装饰。教堂启用后不久，一个小小的加尔默罗会团体在这里落脚，不过只待了几年。
 
 🎁 彩蛋：按照传统，圣安妮是圣母玛利亚的母亲，她的节日是7月26日。捷克有句老话说，过了圣安妮节，早晨就开始转凉。在日什科夫，早晨转凉主要意味着小酒馆的露天花园散场得早一点。`,
+      de: `Die St.-Anna-Kirche in Žižkov steht an der Ecke der Straßen Jeseniova und Tovačovského, und auf den ersten Blick sieht sie kaum wie eine Kirche aus. Sie wurde 1911 in einem ungewöhnlichen Stil erbaut, Jugendstil gemischt mit der Kunst der Beuroner Benediktinerschule, und fügt sich in ihre Straße voller Mietshäuser ein wie ein Gebäude, das unbedingt modern sein wollte.
+
+Žižkov wuchs um 1900 rasend schnell, von Feldern zu einem dicht bevölkerten Arbeiterviertel, und brauchte dringend Kirchen. Die St.-Anna-Kirche wurde vom Verein Bonifác nach Plänen des Architekten Eduard Sochor errichtet und am 8. Oktober 1911 geweiht. Der Beuroner Stil, dem sie folgt, stammt aus einem Benediktinerkloster in Deutschland, dessen Mönche eine ruhige, geometrische Form religiöser Kunst entwickelten, inspiriert vom alten Ägypten und vom frühen Christentum, und ihre klaren Linien und flachen, stilisierten Ornamente sind hier gut zu sehen. Bald nach der Eröffnung ließ sich eine kleine Karmelitergemeinschaft an der Kirche nieder, blieb aber nur wenige Jahre.
+
+🎁 Bonus: Die heilige Anna ist der Überlieferung nach die Mutter der Jungfrau Maria, und ihr Fest fällt auf den 26. Juli. Ein altes tschechisches Sprichwort, „Svatá Anna, chladna z rána“, behauptet, dass vom Annatag an die Morgen kühler werden. In Žižkov bedeuten kühlere Morgen vor allem, dass sich die Biergärten der Kneipen etwas früher leeren.`,
     },
   },
   {
@@ -415,6 +457,13 @@ Sám Norbert měl dramatický život. Narodil se kolem roku 1080 u Kolína nad R
 诺伯特本人一生颇具戏剧性。他约1080年生于科隆附近，在克桑滕当咏礼司铎，日子过得舒舒服服，直到据他的传记记载，1115年一场暴风雨中他险些被雷劈死。他散尽家财，成了一名游方传道士，1120年在法国的普雷蒙特雷创立了自己的修会。普雷蒙特雷会1143年来到布拉格，建立了斯特拉霍夫修道院，至今仍住在那里。
 
 🎁 彩蛋：诺伯特1134年以马格德堡大主教的身份去世，葬在那里。马格德堡改信新教后，斯特拉霍夫的修士们设法把他的遗骨运到了布拉格，从1627年起它们就安放在斯特拉霍夫，离这座以他命名的教堂只有几步路。`,
+      de: `Die St.-Norbert-Kirche in Střešovice ist eine neuromanische Basilika, erbaut 1889 bis 1891, und die einzige Kirche Prags, die dem heiligen Norbert geweiht ist. Die Wahl des Heiligen war kein Zufall: Jahrhundertelang gehörte Střešovice dem Prämonstratenserkloster Strahov gleich oben am Hang, und Norbert war der Gründer ihres Ordens.
+
+Die Kirche wurde nach Plänen des Architekten František Rožánek vom örtlichen Baumeister Jaroslav Kuchta errichtet und ersetzte eine kleinere, ältere Kapelle. Sie ist eine dreischiffige gewölbte Basilika mit halbrunder Apsis, ein solider, ruhiger Bau, der gut zu dem Villenviertel passt, das in den folgenden Jahrzehnten um sie herum entstand. Sie steht als Kulturdenkmal unter Schutz.
+
+Norbert selbst führte ein dramatisches Leben. Um 1080 bei Köln geboren, lebte er bequem als Kanoniker in Xanten, bis ihn, so berichtet seine Lebensbeschreibung, 1115 bei einem Gewitter beinahe der Blitz erschlug. Er verschenkte seinen Besitz, wurde Wanderprediger und gründete 1120 in Prémontré in Frankreich seinen Orden. Die Prämonstratenser kamen 1143 nach Prag und gründeten Strahov, wo sie bis heute leben.
+
+🎁 Bonus: Norbert starb 1134 als Erzbischof von Magdeburg und wurde dort begraben. Als Magdeburg protestantisch wurde, sorgten die Strahover Chorherren dafür, dass seine Gebeine nach Prag gebracht wurden, und seit 1627 ruhen sie in Strahov, nur einen kurzen Spaziergang von der Kirche entfernt, die seinen Namen trägt.`,
     },
   },
   {
@@ -478,6 +527,11 @@ Gotický kostel vznikl ve 14. století, kolem let 1346 až 1348, jako kostel kl�
 这座哥特式教堂建于14世纪，约在1346年至1348年间，原是一座本笃会修女院的教堂，街名就来自它。修女院没能熬过此后几百年的动荡，1589年，鲁道夫二世皇帝把教堂交给老城市民作为堂区教堂。它在1689年的大火中被烧毁，后来修复，保留了哥特式的外形，里面换上了巴洛克式的陈设。布拉格很少有地方的历史层次叠得这么紧：几步之外就是约瑟夫城的犹太会堂、老犹太公墓和西班牙会堂，这座教堂在它们之间站过了每一次统治者和信仰的更替。
 
 🎁 彩蛋：教堂旁边，西班牙会堂的转角处，立着雅罗斯拉夫·罗纳创作的弗朗茨·卡夫卡雕像：作家骑在一套没有头的空西装肩上，灵感来自卡夫卡早期的一篇小说。圣灵、幽灵，还有扛着作家的空西装：布拉格的这个角落对它的“鬼魂”可是很认真的。`,
+      de: `Die Heilig-Geist-Kirche steht in der Dušní-Straße am Rand der Josefstadt, der alten Judenstadt. Im Tschechischen bedeutet „duch“ sowohl Geist als auch Gespenst, und so klingt der Straßenname in tschechischen Ohren ein wenig unheimlich, was zu dieser Ecke der Altstadt recht gut passt.
+
+Die gotische Kirche entstand im 14. Jahrhundert, um 1346 bis 1348, als Kirche eines Benediktinerinnenklosters, und die Straße ist nach ihr benannt. Das Kloster überstand die Umbrüche der folgenden Jahrhunderte nicht, und 1589 schenkte Kaiser Rudolf II. die Kirche den Bürgern der Altstadt als Pfarrkirche. Beim großen Brand von 1689 brannte sie aus und wurde wiederhergestellt; dabei behielt sie ihre gotische Gestalt mit barocker Ausstattung im Inneren. Kaum irgendwo in Prag liegen die Schichten so dicht beieinander: Ein paar Schritte entfernt liegen die Synagogen der Josefstadt, der Alte Jüdische Friedhof und die Spanische Synagoge, und die Kirche hat zwischen ihnen jeden Wechsel der Herrscher und Glaubensrichtungen erlebt.
+
+🎁 Bonus: Gleich neben der Kirche, an der Ecke bei der Spanischen Synagoge, steht Jaroslav Rónas Statue von Franz Kafka, der auf den Schultern eines leeren, kopflosen Anzugs reitet, inspiriert von einer von Kafkas frühen Erzählungen. Heiliger Geist, Gespenst und ein leerer Anzug mit einem Schriftsteller auf den Schultern: Diese Ecke Prags nimmt ihre Geister ernst.`,
     },
   },
   {
@@ -782,6 +836,11 @@ Havlíček byl nejvlivnějším českým novinářem revolučních let kolem rok
 哈夫利切克是1848年前后革命年代最有影响力的捷克记者。他在自己办的报纸上，用犀利的反讽和讽刺批评哈布斯堡当局，为捷克人的权利和宪政自由据理力争。政府查封了他的报纸，1851年警察把他押送到南蒂罗尔的布里克森流放。他在那里待了四年，其间他的妻子尤莉叶去世。1855年他回来时已身患重病，得了肺结核，次年去世，年仅34岁。当局想让他的葬礼悄无声息，人群还是来了，作家博任娜·聂姆佐娃在他的灵柩上放了一顶荆冠。
 
 🎁 彩蛋：流放期间，哈夫利切克写了《蒂罗尔哀歌》，一首关于自己被捕和押送的诗，既诙谐又苦涩，把警察挖苦得恰到好处，捷克人至今还在引用。它是捷克人用反讽熬过压迫这一传统的奠基之作之一。`,
+      de: `Der Havlíček-Platz ist ein Platz in Žižkov, benannt nach Karel Havlíček Borovský (1821–1856), dem Journalisten, Satiriker und Dichter, der zu einem der Helden der tschechischen nationalen Wiedergeburt wurde.
+
+Havlíček war der einflussreichste tschechische Journalist der Revolutionsjahre um 1848. In seinen Zeitungen kritisierte er mit scharfer Ironie und Satire die habsburgischen Behörden und trat für tschechische Rechte und verfassungsmäßige Freiheit ein. Die Regierung verbot seine Blätter, und 1851 brachte ihn die Polizei ins Exil nach Brixen in Südtirol. Dort verbrachte er vier Jahre, und während seiner Abwesenheit starb seine Frau Julie. 1855 kehrte er bereits schwer an Tuberkulose erkrankt zurück und starb im folgenden Jahr mit 34 Jahren. Die Behörden versuchten, sein Begräbnis geheim zu halten, doch die Menschen kamen trotzdem in Scharen, und die Schriftstellerin Božena Němcová legte ihm eine Dornenkrone auf den Sarg.
+
+🎁 Bonus: Im Exil schrieb Havlíček die „Tiroler Elegien“, ein witziges und bitteres Gedicht über seine eigene Verhaftung und Verbannung, das die Polizei so treffend verspottet, dass die Tschechen es bis heute zitieren. Es gehört zu den Gründungswerken der tschechischen Tradition, Unterdrückung mit Ironie zu überleben.`,
     },
   },
   {
@@ -811,6 +870,11 @@ Přístavní bazén byl vyhlouben v 90. letech 19. století a na počátku 20. s
 港池是在19世纪90年代和20世纪初挖成的，那时霍勒绍维采正被工厂、仓库、市屠宰场和煤气厂填满。码头边排满了起重机、仓库和铁路支线，港口是布拉格北部最繁忙的地方之一。20世纪下半叶河运货物衰落，港口也冷清下来。如今它周边正在迅速变化：老仓库正被改成办公楼和公寓，河岸渐渐变成了散步、骑车和居住的地方，整片区域都有了新的规划。
 
 🎁 彩蛋：铁路兴起之前，伏尔塔瓦河上漂着从南波希米亚森林里放下来的巨大木排，由放排工驾驭，他们有自己的传统和酒馆。他们的主保圣人是从查理大桥被扔进伏尔塔瓦河的内波穆克的圣约翰，人们相信他护佑着所有靠这条河谋生的人。`,
+      de: `Der Hafen Holleschowitz ist ein Flusshafen an der Moldau in Holešovice, angelegt Ende des 19. Jahrhunderts, als dies ein schnell wachsender Industrievorort war. Jahrzehntelang entluden hier Lastkähne Kohle, Holz, Sand und Getreide und verbanden Prag auf dem Wasserweg mit der Elbe und über die Elbe mit Hamburg und der Nordsee.
+
+Das Hafenbecken wurde in den 1890er-Jahren und im frühen 20. Jahrhundert ausgehoben, als sich Holešovice mit Fabriken, Lagerhäusern, dem städtischen Schlachthof und einem Gaswerk füllte. Kräne, Lagerhäuser und Gleisanschlüsse säumten die Kais, und der Hafen war einer der belebtesten Orte im Norden Prags. Mit dem Niedergang der Flussfrachtschifffahrt in der zweiten Hälfte des 20. Jahrhunderts wurde es still im Hafen. Heute verändert sich seine Umgebung rasch: Alte Lagerhäuser werden zu Büros und Wohnungen umgebaut, und das Ufer wird nach und nach zu einem Ort zum Spazierengehen, Radfahren und Wohnen, mit neuen Plänen für das ganze Gebiet.
+
+🎁 Bonus: Bevor die Eisenbahn übernahm, trug die Moldau riesige Flöße aus Baumstämmen, die aus den Wäldern Südböhmens herabgeflößt wurden, gesteuert von Flößern mit eigenen Traditionen und Wirtshäusern. Ihr Schutzpatron war der heilige Johannes von Nepomuk, der von der Karlsbrücke in die Moldau geworfen worden war und von dem man glaubte, dass er über alle wacht, deren Lebensunterhalt vom Fluss abhing.`,
     },
   },
   {
@@ -840,6 +904,11 @@ Založili ho roku 1895 majitelé starých pražských várečných práv, měš�
 它是1895年由布拉格老酿酒权的持有者，也就是城里那些有酿酒特权的市民宅邸，以股东身份联合创办的，在当时城市的工业边缘建起了一座现代化的机械化啤酒厂。在布拉格，酿酒长期是某些宅邸的特权，而到了大型工业啤酒厂的时代，这些小小的家庭酿酒坊必须抱团做大才能活下去。他们的答案就是这片厂区，融合了文艺复兴和哥特元素的浪漫主义风格，施工的技术水准也很高。这里酿了一百多年的啤酒，后期用的是“市民”品牌，直到1998年停产。
 
 🎁 彩蛋：这片厂区如今是受保护的文物，已经改造成了办公室和层高五米的复式公寓。创办者们当年也是在表明一种立场：民族复兴时期，捷克人自己开的银行、保险公司和啤酒厂，是证明捷克的布拉格能与德意志资本平起平坐的方式。啤酒是产品，啤酒厂是论据。`,
+      de: `Die Brauerei Holleschowitz, offiziell die Erste Prager Bürgerbrauerei, ist ein großer Industriekomplex aus rotem Backstein in Holešovice, mit Türmchen und Giebeln, die ihn eher wie eine Burg als wie eine Bierfabrik aussehen lassen.
+
+Gegründet wurde sie 1895 von den Inhabern der alten Prager Braurechte, den Bürgerhäusern der Stadt, die sich als Aktionäre zusammenschlossen, um am damaligen industriellen Stadtrand eine moderne Maschinenbrauerei zu bauen. Bierbrauen war in Prag lange ein Privileg bestimmter Bürgerhäuser gewesen, und im Zeitalter der großen Industriebrauereien brauchten die kleinen Hausbrauer Größe, um zu überleben. Ihre Antwort war dieser Komplex, errichtet in einer romantischen Mischung aus Renaissance- und gotischen Motiven und technisch auf hohem Niveau ausgeführt. Mehr als ein Jahrhundert lang wurde hier Bier gebraut, in den letzten Jahren unter der Marke Měšťan, bis die Produktion 1998 endete.
+
+🎁 Bonus: Der Komplex ist heute ein geschütztes Kulturdenkmal und wurde zu Büros und Loftwohnungen mit fünf Meter hohen Decken umgebaut. Die Gründer wollten damit auch etwas beweisen: In den Jahren der nationalen Wiedergeburt waren tschechische Banken, Versicherungen und Brauereien eine Möglichkeit zu zeigen, dass das tschechische Prag mit Unternehmen in deutscher Hand auf Augenhöhe konkurrieren konnte. Das Bier war das Produkt, die Brauerei das Argument.`,
     },
   },
   {
@@ -911,6 +980,11 @@ Pivo se v tomto domě čepuje po staletí, ale novodobou slávu mu přinesl Hrab
 这栋房子里卖啤酒已经好几百年了，但它在现代的名气来自赫拉巴尔，20世纪最伟大的捷克作家之一，《严密监视的列车》《我曾侍候过英国国王》和《过于喧嚣的孤独》的作者。几十年里他常来这里喝酒、听人说话、和人聊天，把普通人、酒馆哲学家和古怪邻居的故事写成了温暖而精准得少见的文学。这里卖的是皮尔森欧克啤酒，打得很用心，桌子常常为常客留着，所以初来乍到的人可能会被客客气气地请走。
 
 🎁 彩蛋：1994年1月，瓦茨拉夫·哈维尔总统在国事访问期间把美国总统比尔·克林顿带到这里来见赫拉巴尔。世界超级大国的领袖、一位从政治犯变成国家元首的人，还有在世的最伟大的捷克作家，就在这间小屋里端着皮尔森啤酒坐在一起。这也许是现代史上最地道的捷克场面。`,
+      de: `U Zlatého tygra, „Zum Goldenen Tiger“, ist eine kleine, verraucht wirkende Kneipe in der Husova-Straße in der Altstadt. Sie ist weniger Kneipe als tschechische Institution, mit eigenen ungeschriebenen Regeln, eigenen Stammgästen und einer Legende, die an einen Mann geknüpft ist: den Schriftsteller Bohumil Hrabal.
+
+Bier wird in diesem Haus seit Jahrhunderten ausgeschenkt, doch seinen modernen Ruhm verdankt es Hrabal, einem der größten tschechischen Schriftsteller des 20. Jahrhunderts, Autor von „Scharf beobachtete Züge“, „Ich habe den englischen König bedient“ und „Allzu laute Einsamkeit“. Jahrzehntelang kam er hierher, um zu trinken, zuzuhören und zu reden, und verwandelte die Geschichten gewöhnlicher Leute, Kneipenphilosophen und schrulliger Nachbarn in Literatur von seltener Wärme und Genauigkeit. Das Bier ist Pilsner Urquell, mit Sorgfalt gezapft, und die Tische sind oft für Stammgäste reserviert, sodass Neulinge mitunter höflich abgewiesen werden.
+
+🎁 Bonus: Im Januar 1994 brachte Präsident Václav Havel während eines Staatsbesuchs den amerikanischen Präsidenten Bill Clinton hierher, um Hrabal zu treffen. Der Anführer der Weltmacht, ein einstiger politischer Häftling, der Staatsoberhaupt geworden war, und der größte lebende tschechische Schriftsteller saßen gemeinsam in diesem kleinen Raum bei Gläsern Pilsner. Es ist vielleicht die vollkommenste tschechische Szene der neueren Geschichte.`,
     },
   },
   {
@@ -975,6 +1049,11 @@ Na barokních Hradčanech nebyla blízkost Hradu jen otázkou vkusu, ale politik
 在巴洛克时代的城堡区，离城堡近不只是品味问题，更是政治问题。住在这里的贵族能最先赶到王室和皇室的衙门，能在走廊里截住廷臣，保持一种任何书面请愿都买不来的非正式门路。宫殿的名字来自哈拉索夫的赫尔赞家族，一个古老的波希米亚贵族世家，它和邻居们一样，几百年来不断改建，换上了沉稳的巴洛克立面，随着家族的兴衰和联姻在不同主人之间流转。它所在的洛雷坦斯卡街夹在洛雷塔朝圣教堂和城堡之间，所以哪怕只是去做个晨祷，也得从城堡区上流社会的全体成员面前走过。
 
 🎁 彩蛋：城堡区和小城区的许多巴洛克宫殿，是由1620年白山战役后崛起的家族建造的，那时战败的新教贵族的庄园被没收，分给了忠诚的天主教徒。巴洛克布拉格的富丽堂皇，在一定程度上，正是欧洲历史上规模最大的财产转移之一留下的建筑签名。`,
+      de: `Das Palais Hrzán steht in der Loretánská-Straße auf dem Hradschin, ein paar Schritte von der Prager Burg entfernt. Heute nutzt die tschechische Regierung es für offizielle Treffen und Empfänge, als jüngste in einer langen Reihe von Eigentümern, denen eine Adresse neben der Burg gelegen kam.
+
+Auf dem barocken Hradschin war die Nähe zur Burg nicht nur eine Frage des Geschmacks, sondern der Politik. Die Adligen, die hier wohnten, waren als Erste in den königlichen und kaiserlichen Ämtern, konnten Höflinge auf den Gängen abfangen und sich jenen informellen Zugang bewahren, den keine schriftliche Bittschrift kaufen konnte. Das Palais ist nach der Familie Hrzán von Harasov benannt, einem alten böhmischen Adelsgeschlecht, und wie seine Nachbarn wurde es über die Jahrhunderte umgebaut, erhielt eine ruhige barocke Fassade und wechselte von einem Besitzer zum nächsten, während Familien aufstiegen, fielen und untereinander heirateten. Die Loretánská-Straße, an der es liegt, verläuft zwischen der Wallfahrtskirche Loreto und der Burg, sodass selbst der Weg zum Morgengebet an der gesamten Gesellschaft des Hradschin vorbeiführte.
+
+🎁 Bonus: Viele der barocken Paläste auf dem Hradschin und auf der Kleinseite wurden von Familien gebaut, die nach der Schlacht am Weißen Berg 1620 aufstiegen, als die Güter der besiegten protestantischen Adligen beschlagnahmt und an treue Katholiken verteilt wurden. Die Pracht des barocken Prag ist also zum Teil die architektonische Handschrift einer der größten Besitzumverteilungen der europäischen Geschichte.`,
     },
   },
   {
@@ -1004,6 +1083,11 @@ Církev československá husitská vznikla v lednu 1920, krátce po vzniku Česk
 捷克斯洛伐克胡斯派教会于1920年1月成立，就在捷克斯洛伐克独立后不久，一群倾向改革的天主教神父脱离了罗马。它用捷克语举行礼仪，允许神父结婚，以民主方式自我管理，发展得很快。20和30年代，它的会众在布拉格各处建起了一系列现代教堂，称为“sbor”，即聚会堂。弗尔绍维采这一座是一栋白色、朴素的建筑，有一座高高的钟楼，钟楼里设有骨灰龛，存放逝者的骨灰盒，因为新教会接受火葬，而天主教会当时还反对火葬。
 
 🎁 彩蛋：这些聚会堂以之命名的扬·胡斯，于1415年7月6日在康斯坦茨大公会议上被烧死，如今这一天是捷克的法定假日。一个世纪后，马丁·路德读了胡斯的著作，写道：我们不知不觉间“都是胡斯派”。`,
+      de: `Das Hussitische Gemeindehaus Vršovice ist eine Kirche der Tschechoslowakischen Hussitischen Kirche, 1930 nach Plänen des Architekten Pavel Janák erbaut. Mit seinem hohen, schlanken Turm und seinen klaren funktionalistischen Linien gehört es zu den eindrucksvollsten modernen Kirchenbauten Prags.
+
+Die Tschechoslowakische Hussitische Kirche wurde im Januar 1920 gegründet, kurz nach der Unabhängigkeit der Tschechoslowakei, als sich eine Gruppe reformgesinnter katholischer Priester von Rom löste. Sie feierte die Liturgie auf Tschechisch, erlaubte Priestern die Ehe und verwaltete sich demokratisch, und sie wuchs schnell. In den 1920er und 1930er Jahren bauten ihre Gemeinden in ganz Prag eine Reihe moderner Kirchen, „sbor“ genannt, also Gemeindehäuser. Das in Vršovice ist ein weißer, nüchterner Bau mit hohem Turm, in dem sich ein Kolumbarium befindet, ein Ort für die Urnen der Verstorbenen, denn die neue Kirche ließ die Feuerbestattung zu, gegen die sich die katholische Kirche damals noch stellte.
+
+🎁 Bonus: Jan Hus, nach dem diese Kirchen benannt sind, wurde am 6. Juli 1415 auf dem Konzil von Konstanz verbrannt, und dieser Tag ist heute in Tschechien ein Feiertag. Ein Jahrhundert später schrieb Martin Luther nach der Lektüre von Hus' Schriften, ohne es zu wissen seien „wir alle Hussiten“.`,
     },
   },
   {
@@ -1033,6 +1117,11 @@ Za anglické protestantské vlády byly katolické řády v Irsku potlačovány 
 在英格兰新教统治下，爱尔兰的天主教修会遭到镇压，爱尔兰的修士和神父纷纷到欧洲的天主教城市避难，鲁汶、罗马、维也纳和布拉格都在其中。爱尔兰方济各会士1629年来到布拉格，受到斐迪南二世皇帝的欢迎，他当时正在白山战役之后让波希米亚重新皈依天主教。他们在这里建了教堂和学院，一百五十年间为祖国培养神父和学者。1786年约瑟夫二世解散了这座修道院，19世纪初，教堂被改建成布拉格的海关总署，采用沉稳的帝政风格，也就是你今天看到的立面。此后近两百年里，它大部分时间是海关和展览馆，2006年作为上演音乐剧和大型演出的剧院重新开放。
 
 🎁 彩蛋：布拉格的爱尔兰学院属于遍布天主教欧洲的爱尔兰学院网络，在爱尔兰本土的学问被禁止时，是它们让它延续了下来。它们培养的神父秘密返回爱尔兰，其中一些人还致力于用文字抢救爱尔兰的语言和历史。要是那些修士知道自己的教堂如今在演音乐剧，想必会大吃一惊。`,
+      de: `Das Theater Hybernia steht am Náměstí Republiky gegenüber dem Gemeindehaus, hinter einer ruhigen Säulenfront. Hybernia ist das lateinische Wort für Irland, und das Gebäude begann sein Leben als Kirche irischer Franziskaner, die im 17. Jahrhundert als Flüchtlinge nach Prag kamen.
+
+Unter englischer protestantischer Herrschaft wurden die katholischen Orden in Irland unterdrückt, und irische Mönche und Priester fanden Zuflucht in den katholischen Städten Europas, darunter Löwen, Rom, Wien und Prag. Die irischen Franziskaner kamen 1629 nach Prag, willkommen geheißen von Kaiser Ferdinand II., der nach der Schlacht am Weißen Berg eifrig dabei war, Böhmen wieder katholisch zu machen. Sie bauten hier eine Kirche und ein Kolleg, und anderthalb Jahrhunderte lang bildeten sie Priester und Gelehrte für ihre Heimat aus. Joseph II. hob das Kloster 1786 auf, und Anfang des 19. Jahrhunderts wurde die Kirche im ruhigen Empirestil zum Hauptzollamt Prags umgebaut, und das ist die Fassade, die man heute sieht. Den größten Teil der folgenden zwei Jahrhunderte diente der Bau als Zollamt und Ausstellungshalle, und 2006 öffnete er als Theater für Musicals und große Shows wieder.
+
+🎁 Bonus: Das irische Kolleg in Prag gehörte zu einem Netz irischer Kollegien im katholischen Europa, die die irische Gelehrsamkeit am Leben hielten, während sie in der Heimat verboten war. Sie bildeten die Geistlichen aus, die heimlich nach Irland zurückkehrten, und einige von ihnen arbeiteten daran, die irische Sprache und Geschichte schriftlich zu retten. Die Mönche wären sicher überrascht, dass in ihrer Kirche heute Musicals laufen.`,
     },
   },
   {
@@ -1062,6 +1151,11 @@ On 16 January 1969, five months after Soviet-led armies had crushed the Prague S
 1969年1月16日，苏联领导的军队镇压布拉格之春五个月后，二十岁的文学院学生扬·帕拉赫在瓦茨拉夫广场的上端点燃了自己。三天后，他因烧伤去世。他想把社会从随着占领加深而蔓延的消沉中唤醒，他的葬礼变成了一场声势浩大的无声示威。纪念碑由捷克裔美国建筑师约翰·海杜克设计，灵感来自大卫·夏皮罗的诗《扬·帕拉赫的葬礼》。浅色的房子代表扬，深色的代表他的母亲。海杜克做过第一个版本，并在1991年把它赠给了布拉格。如今看到的这一组是按照他的图纸建造的，于2016年1月16日、也就是自焚纪念日那天揭幕。
 
 🎁 彩蛋：当局曾竭力抹去关于他的记忆。1973年，他的遗体被秘密挖出火化，骨灰盒交给了他的母亲。文学院前的广场1969年以他命名，不久又被改名，直到1989年以后才重新用上他的名字。文学院大楼上还嵌着一副他的死亡面具的青铜铸件，出自雕塑家奥尔布拉姆·祖贝克之手。`,
+      de: `Am Ufer beim Jan-Palach-Platz, gegenüber der Philosophischen Fakultät, an der er studierte, stehen zwei seltsame Metallbauten. Es sind das Haus des Sohnes und das Haus der Mutter, ein Denkmal für den Studenten, der sich im Januar 1969 aus Protest selbst verbrannte.
+
+Am 16. Januar 1969, fünf Monate nachdem von der Sowjetunion geführte Armeen den Prager Frühling niedergeschlagen hatten, zündete sich Jan Palach, ein zwanzigjähriger Student der Philosophischen Fakultät, am oberen Ende des Wenzelsplatzes an. Drei Tage später starb er an seinen Verbrennungen. Er wollte die Gesellschaft aus der Resignation reißen, die sich ausbreitete, während sich die Besatzung verhärtete, und sein Begräbnis wurde zu einer gewaltigen stillen Demonstration. Das Denkmal entwarf der amerikanische Architekt John Hejduk, dessen Eltern Tschechen waren, angeregt von dem Gedicht „The Funeral of Jan Palach“ von David Shapiro. Das hellere Haus steht für Jan, das dunklere für seine Mutter. Hejduk schuf eine erste Fassung und schenkte sie 1991 der Stadt Prag. Die heutige wurde nach seinen Zeichnungen gebaut und am 16. Januar 2016 enthüllt, am Jahrestag der Tat.
+
+🎁 Bonus: Das Regime setzte alles daran, die Erinnerung an ihn auszulöschen. 1973 wurde sein Leichnam heimlich exhumiert und eingeäschert, und seine Mutter bekam die Urne. Der Platz vor der Fakultät wurde 1969 nach ihm benannt, bald darauf wieder umbenannt und erhielt seinen Namen erst nach 1989 zurück. Am Fakultätsgebäude selbst ist ein Bronzeabguss seiner Totenmaske zu sehen, geschaffen vom Bildhauer Olbram Zoubek.`,
     },
   },
   {
@@ -1091,6 +1185,11 @@ Jméno pochází z německého Klaus, malého domu modlitby a studia. Koncem 16.
 它的名字来自德语“Klaus”，意思是祈祷和研习的小屋。16世纪末，这里有几座这样的小建筑，其中有一所学校，据说拉比犹大·勒夫·本·贝扎雷尔，人称“马哈拉尔”，曾在这里授课。1689年的大火把它们烧毁，现在的会堂就建在原址上。马哈拉尔（约1520–1609）是中欧犹太教最伟大的学者之一，一位哲学家和导师，他的著作至今仍有人研读。按照传说，他也是造出魔像的人，一个为保护布拉格犹太人而被赋予生命的黏土巨人。这个传说是在他死后几百年才成形的，布拉格却全心全意地接受了它，以至于这位真正的学者，有时很难盖过他自己那个黏土造物的风头。
 
 🎁 彩蛋：如今会堂里展出的是犹太人从出生到死亡的习俗和传统。犹太博物馆本身创立于1906年，是为了抢救约瑟夫城清理改造中被拆毁的会堂里的器物。纳粹占领期间，犹太裔的馆员们被迫为从波希米亚和摩拉维亚各地犹太社群没收来的物品编目；他们大多后来被遣送并杀害，但他们细心记录下来的藏品保存了下来，成了占领者企图毁灭的那些社群的记录。`,
+      de: `Die Klausensynagoge steht am Eingang zum Alten Jüdischen Friedhof in der Josefstadt. Sie ist die größte Synagoge der alten Judenstadt, ein barocker Saal von 1694, und heute Teil des Jüdischen Museums in Prag.
+
+Ihr Name kommt vom deutschen Wort Klaus, einem kleinen Bet- und Lehrhaus. Im späten 16. Jahrhundert standen hier mehrere solcher kleinen Gebäude, darunter eine Schule, an der Rabbi Juda Löw ben Bezalel, der Maharal, gelehrt haben soll. Der große Brand von 1689 zerstörte sie, und an ihrer Stelle entstand die heutige Synagoge. Der Maharal (etwa 1520 bis 1609) war einer der großen Gelehrten des mitteleuropäischen Judentums, ein Philosoph und Lehrer, dessen Schriften bis heute studiert werden. Der Legende nach ist er auch der Mann, der den Golem schuf, einen Riesen aus Lehm, der zum Leben erweckt wurde, um die Prager Juden zu beschützen. Die Legende nahm erst Jahrhunderte nach seinem Tod Gestalt an, doch Prag hat sie mit voller Begeisterung übernommen, und der echte Gelehrte hat es manchmal schwer, sich neben seinem eigenen Lehmgeschöpf Gehör zu verschaffen.
+
+🎁 Bonus: Heute zeigt die Synagoge eine Ausstellung über jüdische Bräuche und Traditionen von der Geburt bis zum Tod. Das Jüdische Museum selbst wurde 1906 gegründet, um Gegenstände aus den Synagogen zu retten, die bei der Sanierung der Josefstadt abgerissen wurden. Während der nationalsozialistischen Besatzung mussten jüdische Kuratoren Gegenstände katalogisieren, die jüdischen Gemeinden in ganz Böhmen und Mähren geraubt worden waren; die meisten von ihnen wurden später deportiert und ermordet, doch die Sammlungen, die sie so sorgfältig verzeichnet hatten, überdauerten als Zeugnis der Gemeinden, die die Besatzer vernichten wollten.`,
     },
   },
   {
@@ -1154,6 +1253,11 @@ Původní dům byl zbořen kolem roku 1897 při velké asanaci Josefova a přež
 原来的房子在1897年前后约瑟夫城的大清理中被拆除，只有石门框保留下来，砌进了原址上新盖的楼里。卡雷尔·赫拉迪克创作的半身像是1965年加上的，那时卡夫卡在共产党统治的捷克斯洛伐克短暂地被重新发现。卡夫卡几乎一辈子都住在离这里几条街的范围内，在老城的几处公寓之间搬来搬去。他在查理大学读法律，在工人意外保险局工作了多年，晚上用德语写作，那些小说和故事让他成为20世纪读者最多的作家之一。他生前发表得很少，还嘱咐朋友马克斯·布罗德在他死后把手稿全部烧掉。布罗德拒绝了，这或许是历史上最重要的一次文学上的违命之举。
 
 🎁 彩蛋：“布拉格不放人，”年轻的卡夫卡在1902年写信给朋友说，“这个小妈妈有爪子。”他梦想过柏林、维也纳和巴勒斯坦，却一直没有走。他的书里从未点出这座城市的名字，可读者总能在里面找到它：一座谁也走不到的山上城堡，还有一些谁也解释不清规矩的衙门。`,
+      de: `Franz Kafka wurde am 3. Juli 1883 in einem Haus an der Ecke der heutigen Maiselova und Kaprova geboren, am Rand der alten Judenstadt, gleich beim Altstädter Ring. Dieses Haus gibt es nicht mehr, aber das Gebäude, das an seine Stelle trat, trägt eine Büste des Schriftstellers, und der kleine Platz davor trägt heute seinen Namen.
+
+Das ursprüngliche Haus wurde um 1897 bei der großen Sanierung der Josefstadt abgerissen; nur sein steinernes Portal blieb erhalten und wurde in den Neubau an seiner Stelle eingesetzt. Die Büste von Karel Hladík kam 1965 hinzu, als Kafka in der kommunistischen Tschechoslowakei für kurze Zeit wiederentdeckt wurde. Kafka lebte fast sein ganzes Leben nur ein paar Straßen von hier entfernt und zog zwischen Wohnungen in der Altstadt hin und her. Er studierte Jura an der Karls-Universität, arbeitete jahrelang bei der Arbeiter-Unfall-Versicherungs-Anstalt und schrieb abends, auf Deutsch, die Romane und Erzählungen, die ihn zu einem der meistgelesenen Schriftsteller des 20. Jahrhunderts machten. Zu Lebzeiten veröffentlichte er wenig und bat seinen Freund Max Brod, seine Manuskripte nach seinem Tod zu verbrennen. Brod weigerte sich, und das ist vielleicht der wichtigste Akt literarischen Ungehorsams der Geschichte.
+
+🎁 Bonus: „Prag lässt nicht los“, schrieb der junge Kafka 1902 an einen Freund. „Dieses Mütterchen hat Krallen.“ Er träumte von Berlin, Wien und Palästina und ging doch nie fort. In seinen Büchern taucht die Stadt nie mit Namen auf, aber Leser finden sie dort immer wieder: ein Schloss auf einem Hügel, das niemand erreicht, und Ämter mit Regeln, die niemand erklären kann.`,
     },
   },
   {
@@ -1325,6 +1429,13 @@ V listopadu 1989 zaplnily davy sametové revoluce náměstí přímo před ním 
 1989年11月，天鹅绒革命的人潮就挤满了它门前的广场，这座宫殿从全城最好的位置目睹了整场革命。
 
 🎁 彩蛋：几十年里，它的底层是著名的科鲁纳自助快餐店，布拉格人从上班族到学生，都站在高桌旁吃饭。它是城里最热闹的吃饭地方之一，也是布拉格日常生活里的一个小传奇。`,
+      de: `Das Palais Koruna steht an der Ecke von Wenzelsplatz und Na Příkopě, der belebtesten Kreuzung im Zentrum Prags. Sein Eckturm wird von einer vergoldeten Krone gekrönt, auf Tschechisch „koruna“, und das Gebäude gehört zu den Wahrzeichen des Platzes.
+
+Es wurde 1911 bis 1914 als Geschäfts- und Bürohaus nach Entwürfen des Architekten Antonín Pfeiffer errichtet, mit Skulpturen von Stanislav Sucharda und anderen. Sein Stil steht zwischen spätem Jugendstil und früher Moderne, mit kräftigen Vertikalen und einem reich verzierten Turm. Drinnen gibt es eine Passage mit Geschäften, und im Lauf der Jahre beherbergte das Gebäude auch ein Kino und Büros. Das Wort koruna bedeutet sowohl „Krone“ als auch die tschechische Währung, ein glücklicher Doppelsinn für ein Geschäftshaus am Fuß des großen Boulevards der Stadt.
+
+Im November 1989 füllten die Menschenmassen der Samtenen Revolution den Platz direkt davor, und das Palais verfolgte die ganze Revolution vom besten Platz der Stadt aus.
+
+🎁 Bonus: Jahrzehntelang befand sich im Erdgeschoss der Automat Koruna, ein berühmtes Selbstbedienungsbüfett, in dem die Prager im Stehen an hohen Tischen aßen, vom Büroangestellten bis zum Studenten. Es war eines der meistbesuchten Lokale der Stadt und eine kleine Legende des Prager Alltags.`,
     },
   },
   {
@@ -1396,6 +1507,11 @@ František Bílek (1872–1941) byl sochař, grafik a architekt spojovaný s če
 弗朗蒂谢克·比尔克（1872–1941）是雕塑家、版画家和建筑师，与捷克象征主义和新艺术运动有关，但推动他创作的首先是他自己那种极为个人化的宗教愿景。别墅低矮而横向舒展，麦捆柱象征着生长、收获、死亡与新生的循环，这个主题贯穿了他的全部艺术。比尔克是象征主义诗人奥托卡尔·布热齐纳的朋友，一次又一次地回到扬·胡斯这个人物，把他视为捷克精神生活的先知。他不太在意艺术市场，一生大部分时间过得很清贫，靠一小群仰慕者接济。如今别墅属于布拉格市立美术馆，展出他的雕塑、素描，以及他为这栋房子亲手雕刻的家具。
 
 🎁 彩蛋：这里的一切都是比尔克亲自设计的，连家具也不例外，他希望整栋房子成为一件传达精神信息的完整艺术品。走在里面，与其说是参观博物馆，不如说是走进了一个人关于信仰与想象的私密世界。`,
+      de: `Die Bílek-Villa auf dem Hradschin ist das Haus, das der Bildhauer František Bílek 1911 für sich selbst entwarf: als Wohnhaus, Atelier und, nach seinem eigenen Verständnis, als eine Art Tempel. Ihre Front säumen Säulen in Form von Weizengarben, und nichts sonst in Prag gleicht ihr so recht.
+
+František Bílek (1872–1941) war Bildhauer, Grafiker und Architekt und wird mit dem tschechischen Symbolismus und dem Jugendstil verbunden, doch angetrieben wurde sein Werk vor allem von seiner eigenen, zutiefst persönlichen religiösen Vision. Die Villa ist niedrig und waagerecht gestreckt, und ihre Garbensäulen stehen für den Kreislauf von Wachstum, Ernte, Tod und Erneuerung, der seine ganze Kunst durchzieht. Bílek war mit dem symbolistischen Dichter Otokar Březina befreundet und kehrte immer wieder zur Gestalt des Jan Hus zurück, in dem er einen Propheten des tschechischen geistigen Lebens sah. Um den Kunstmarkt kümmerte er sich wenig und lebte einen Großteil seines Lebens bescheiden, unterstützt von einem kleinen Kreis von Bewunderern. Heute gehört die Villa der Galerie der Hauptstadt Prag und zeigt seine Skulpturen, Zeichnungen und die Möbel, die er für das Haus schnitzte.
+
+🎁 Bonus: Bílek entwarf hier alles selbst, bis hin zu den Möbeln, und wollte, dass das ganze Haus ein einziges Kunstwerk mit geistlicher Botschaft ist. Ein Rundgang fühlt sich weniger wie ein Museumsbesuch an als wie der Schritt in die private Welt des Glaubens und der Vorstellungskraft eines einzelnen Menschen.`,
     },
   },
   {
@@ -1501,6 +1617,11 @@ Postavil ji pro Jubilejní výstavu roku 1891 František Křižík, vynálezce a
 它是“捷克爱迪生”、发明家兼电气工程师弗朗蒂谢克·克日日克为1891年周年纪念博览会建造的。他把自己设计的弧光灯装在玻璃地板下面，让彩色的电光透过水柱照射上来，在电灯还是新鲜玩意儿的年代，这可是轰动一时的奇观。开放一百年后，喷泉为1991年的捷克斯洛伐克综合博览会彻底重建，如今有约三千个喷头、几十台水泵和一千多盏灯，经过编程，在晚间演出中随着音乐的节拍起舞。
 
 🎁 彩蛋：1891年对克日日克来说是忙碌的一年。在同一场博览会上，他还开通了布拉格第一条有轨电车线路，从莱特纳一直开到展览中心。一位工程师、一场博览会、两项发明，改变了布拉格的样子和它移动的方式。`,
+      de: `Die Křižík-Fontäne auf dem Ausstellungsgelände Výstaviště ist einer der ältesten Licht- und Wasserbrunnen Europas. Seit mehr als einem Jahrhundert begeistert sie ihr Publikum mit Wasserstrahlen in wechselnden Farben, und heute laufen ihre Shows zu Musik.
+
+Gebaut wurde sie für die Jubiläumsausstellung von 1891 von František Křižík, dem Erfinder und Elektroingenieur, den man manchmal den „tschechischen Edison“ nennt. Er setzte Bogenlampen eigener Konstruktion unter einen Glasboden, sodass farbiges elektrisches Licht durch die Strahlen nach oben schien, eine Sensation in einer Zeit, in der elektrisches Licht noch etwas Neues war. Zur Allgemeinen Tschechoslowakischen Ausstellung 1991, ein Jahrhundert nach der Eröffnung, wurde die Fontäne komplett neu gebaut und hat heute rund dreitausend Düsen, Dutzende Pumpen und über tausend Lichter, die so programmiert sind, dass sie bei den Abendshows im Takt der Musik tanzen.
+
+🎁 Bonus: 1891 war für Křižík ein volles Jahr. Auf derselben Ausstellung eröffnete er auch Prags erste elektrische Straßenbahnlinie, die von Letná hinauf zum Ausstellungsgelände fuhr. Ein Ingenieur, eine Ausstellung und zwei Erfindungen, die veränderten, wie Prag aussah und sich fortbewegte.`,
     },
   },
   {
@@ -1564,6 +1685,11 @@ Budovu navrhl architekt Vojtěch Ignác Ullmann roku 1863 jako restauraci na nov
 这栋楼由建筑师沃伊捷赫·伊格纳茨·乌尔曼在1863年设计，作为刚刚规划整理好的莱特纳平原上的一家餐厅，从那以后就一直供应吃喝。1891年周年纪念博览会期间，弗朗蒂谢克·克日日克修建的布拉格第一条有轨电车，就从这里开到展览中心。附近公园里有一座19世纪末的老旋转木马，木马都是手工雕刻的，是欧洲同类中最古老的之一。如今这里有一个大型露天啤酒花园、一家餐厅和举办活动的厅堂。
 
 🎁 彩蛋：点一杯啤酒，在长条凳上坐下，往山下看：河流、一座接一座的桥、老城的尖塔，全都铺展在你面前。世界上很少有啤酒花园能配上这样的风景。`,
+      de: `Das Letná-Schlösschen, Letenský zámeček, am Rand des Letná-Parks ist gar kein richtiges Schloss, sondern ein Restaurantgebäude im Stil der Neorenaissance von 1863. Sein großer Biergarten unter Kastanien bietet einen der schönsten Blicke auf die Prager Brücken und die Altstadt, und an Sommerabenden gehört er zu den beliebtesten Orten der Stadt.
+
+Der Architekt Vojtěch Ignác Ullmann entwarf das Gebäude 1863 als Restaurant auf der neu angelegten Letná-Ebene, und seitdem wird hier gegessen und getrunken. 1891, während der Jubiläumsausstellung, fuhr von hier aus Prags erste elektrische Straßenbahn, gebaut von František Křižík, zum Ausstellungsgelände. Ganz in der Nähe im Park steht ein historisches Karussell vom Ende des 19. Jahrhunderts mit handgeschnitzten Holzpferden, eines der ältesten seiner Art in Europa. Heute gehören zum Schlösschen ein großer Biergarten unter freiem Himmel, ein Restaurant und Räume für Veranstaltungen.
+
+🎁 Bonus: Bestellen Sie ein Bier, setzen Sie sich auf eine der langen Bänke und schauen Sie den Hang hinunter: Der Fluss, die Brücken eine nach der anderen und die Türme der Altstadt breiten sich vor Ihnen aus. Kaum ein Biergarten der Welt hat einen solchen Ausblick.`,
     },
   },
   {
@@ -1669,6 +1795,11 @@ Sochu vytvořil kolem roku 1910 Josef Mařatka, jeden z předních českých soc
 雕像大约在1910年由约瑟夫·马拉特卡创作，他是同代人中最杰出的捷克雕塑家之一，也是奥古斯特·罗丹的学生。雕像把智慧塑造成一位身着飘逸长袍的年轻女子，微微低着头，手持一本书：沉静而古典。广场最初以政治家弗朗蒂谢克·拉迪斯拉夫·里格尔命名，占领期间被改名，战后恢复了里格尔的名字，1948年改成现名，纪念布热蒂斯拉夫·利奇卡医生。他是卡尔林的一位医生，曾帮助1942年刺杀莱因哈德·海德里希的伞兵。盖世太保找到他时，他宁可自尽也不愿被捕。
 
 🎁 彩蛋：广场的名字属于一位宁死也不出卖抵抗运动的医生，中央立着的则是沉静深思的《智慧》。对卡尔林这个大多数游客从没见过的小角落来说，这是再合适不过的一对。`,
+      de: `Das Lyčkovo náměstí ist ein kleiner Platz in Karlín mit einem Schulgebäude und einem Garten, in dessen Mitte eine Bronzestatue namens Intelligenz steht. Während der Platz um sie herum mehrmals seinen Namen gewechselt hat, steht sie seit über einem Jahrhundert still mit ihrem Buch da.
+
+Die Statue schuf um 1910 Josef Mařatka, einer der führenden tschechischen Bildhauer seiner Generation und ein Schüler von Auguste Rodin. Sie zeigt die Intelligenz als junge Frau in fließendem Gewand, den Kopf leicht geneigt, ein Buch in der Hand: ruhig und klassisch. Der Platz war ursprünglich nach dem Politiker František Ladislav Rieger benannt, wurde während der Besatzung umbenannt, bekam nach dem Krieg Riegers Namen zurück und erhielt 1948 seinen heutigen Namen, nach Dr. Břetislav Lyčka, einem Arzt aus Karlín, der den Fallschirmjägern half, die 1942 das Attentat auf Reinhard Heydrich verübten. Als die Gestapo ihn aufspürte, nahm er sich das Leben, statt sich gefangen nehmen zu lassen.
+
+🎁 Bonus: Der Platz trägt den Namen eines Arztes, der lieber den Tod wählte, als den Widerstand zu verraten, und in seiner Mitte steht eine Statue der stillen, nachdenklichen Intelligenz. Ein passendes Paar für einen kleinen Winkel von Karlín, den die meisten Besucher nie zu sehen bekommen.`,
     },
   },
   {
@@ -1800,6 +1931,11 @@ Devotion to St. Gothard, an 11th-century Bavarian abbot, came to Bohemia with Be
 对圣哥达这位11世纪巴伐利亚修道院长的崇拜，是随尼德拉尔泰希的本笃会修士传到波希米亚的，他们参与创建了附近的布热夫诺夫修道院。这里的中世纪教堂一直存在到1420年，那年布拉格周边胡斯派交战，它和村子的大半一起被烧毁洗劫。1421年堂区被撤销，教堂一直是一片废墟。直到1786年堂区才恢复，现在这座古典主义教堂于1800年和1801年在旧地基上建成。地基不稳，没过多久就得修缮，塔楼的钟面直到1870年才装上，是建筑商小沃伊捷赫·兰纳出的钱。部分雕像出自伊格纳茨·米哈尔·普拉策的工坊。
 
 🎁 彩蛋：从1421年到1786年，这个堂区只在纸面上存在了365年，比整部美国历史还长。布贝内奇显然觉得没什么好着急的。`,
+      de: `Die St.-Gotthard-Kirche ist die kleine Pfarrkirche von Bubeneč. Ihr mittelalterlicher Vorgänger brannte in den Hussitenkriegen nieder, und die Pfarrei blieb danach mehr als 350 Jahre lang aufgehoben, bis sie wiederbelebt und um 1800 die heutige Kirche gebaut wurde.
+
+Die Verehrung des heiligen Gotthard, eines bayerischen Abtes aus dem 11. Jahrhundert, kam mit Benediktinern aus Niederaltaich nach Böhmen, die an der Gründung des nahen Klosters Břevnov mitwirkten. Eine mittelalterliche Kirche stand hier bis 1420, als sie bei den Hussitenkämpfen um Prag zusammen mit einem großen Teil des Dorfes niedergebrannt und geplündert wurde. 1421 wurde die Pfarrei aufgehoben, und die Kirche blieb eine Ruine. Erst 1786 wurde die Pfarrei wiederhergestellt, und die heutige klassizistische Kirche entstand 1800 und 1801 auf älteren Fundamenten. Der instabile Untergrund machte bald Reparaturen nötig, und der Turm bekam seine Zifferblätter erst 1870, bezahlt vom Bauunternehmer Vojtěch Lanna dem Jüngeren. Einige der Skulpturen stammen aus der Werkstatt von Ignác Michal Platzer.
+
+🎁 Bonus: Zwischen 1421 und 1786 existierte die Pfarrei 365 Jahre lang nur auf dem Papier, länger als die gesamte Geschichte der Vereinigten Staaten. Bubeneč sah offensichtlich keinen Grund zur Eile.`,
     },
   },
   {
@@ -1829,6 +1965,11 @@ Na místě stály původně samostatné renesanční měšťanské domy. Kolem r
 这里原本是几栋独立的文艺复兴时期市民住宅。约1700年前后，其中一栋曾一度用作剧场，为小城的贵族上演歌剧。18世纪末这些房子归切尔宁家族所有，他们在1796年的一次改建中把它们合并成一座宫殿。20世纪宫殿归了国家，自捷克教育部成立以来，这里一直是全国教育管理的总部，其中一项职责就是决定捷克孩子们学什么。
 
 🎁 彩蛋：一栋贵族们曾在里面听歌剧的楼，如今开的是关于课程大纲和体育经费的会议。三百年间，这座宫殿里最响亮的表演，从咏叹调变成了预算辩论。`,
+      de: `Das Ministerium für Bildung, Jugend und Sport hat seinen Sitz in einem stattlichen Palais auf der Kleinseite. Hinter der ruhigen klassizistischen Fassade verbergen sich mehrere ältere Häuser, die Ende des 18. Jahrhunderts zusammengelegt wurden, und das Gebäude hatte eine bewegte Geschichte, bevor es sich mit Beamten füllte.
+
+Ursprünglich standen hier einzelne Bürgerhäuser aus der Renaissance. Um 1700 diente eines davon eine Zeit lang als Theatersaal, in dem für den Adel der Kleinseite Opern gespielt wurden. Ende des 18. Jahrhunderts gehörten die Häuser der Familie Czernin, die sie bei einem Umbau 1796 zu einem einzigen Palais vereinen ließ. Im 20. Jahrhundert ging das Palais an den Staat über, und seit der Gründung des tschechischen Bildungsministeriums ist es die Zentrale der Schulverwaltung des Landes, die unter anderem darüber entscheidet, was tschechische Kinder lernen.
+
+🎁 Bonus: In einem Haus, in dem Aristokraten einst Opern lauschten, tagt man heute über Lehrpläne und Sportförderung. Die lautesten Auftritte in diesem Palais haben sich im Lauf von drei Jahrhunderten von Arien zu Haushaltsdebatten verlagert.`,
     },
   },
   {
@@ -1858,6 +1999,11 @@ Podle záznamů daroval vinici roku 1178 Vyšehradské kapitule kníže Soběsla
 据记载，1178年索别斯拉夫二世公爵把这片葡萄园赠给了维谢赫拉德教士团，此后几百年间它先后归教会和其他主人所有。18世纪它转归布拉格大主教区，被称为“大主教葡萄园”，19世纪初重新种植并扩大。20世纪20年代它被卖掉后荒废，1929年的严冬冻死了葡萄藤。它荒了将近六十年，直到1987年，当地园艺协会的成员们一块一块地把它恢复起来。如今这里是一片由小块地拼成的葡萄园，种着雷司令、黑皮诺、琼瑶浆等品种，还有一片果园和一座带餐厅的葡萄园小屋。
 
 🎁 彩蛋：一座由中世纪公爵建立的葡萄园，八百年后被业余园艺爱好者救活了。布拉格的葡萄园常常就是这样幸存下来的，靠的与其说是贵族，不如说是那些单纯热爱种葡萄的人。`,
+      de: `Der Weinberg Modřany ist der südlichste Weinberg Prags, auf einem sonnigen Hang über der Moldau in Modřany. Mit Unterbrechungen wachsen hier seit dem Mittelalter Reben, und heute wird der Weinberg von örtlichen Winzern gepflegt und hat ein kleines Restaurant.
+
+Den Aufzeichnungen nach schenkte Fürst Soběslav II. den Weinberg 1178 dem Wyschehrader Kapitel, und im Lauf der Jahrhunderte gehörte er der Kirche und anderen Besitzern. Im 18. Jahrhundert ging er an das Prager Erzbistum über und hieß Erzbischöflicher Weinberg, und Anfang des 19. Jahrhunderts wurde er neu bepflanzt und erweitert. In den 1920er Jahren wurde er verkauft und vernachlässigt, und der strenge Winter 1929 vernichtete die Reben. Fast sechzig Jahre lag er brach, bis 1987 Mitglieder eines örtlichen Gartenbauvereins begannen, ihn Parzelle für Parzelle wiederherzustellen. Heute ist er ein Flickenteppich kleiner Parzellen mit Sorten wie Riesling, Pinot Noir und Traminer, mit einem Obstgarten und einem Weinberghaus mit Restaurant.
+
+🎁 Bonus: Ein Weinberg, den ein mittelalterlicher Fürst gestiftet hatte, wurde acht Jahrhunderte später von Hobbygärtnern wieder zum Leben erweckt. Prags Weinberge haben oft auf diese Weise überlebt, weniger dank des Adels als dank Menschen, die einfach gern Trauben anbauen.`,
     },
   },
   {
@@ -1893,6 +2039,13 @@ Večer 31. října 1967, po dalším výpadku proudu, vyšlo z kolejí asi 1 500
 1967年10月31日晚，又一次停电之后，约1500名学生举着蜡烛走出宿舍，朝城堡方向行进，高喊“我们要光明！”警察用催泪瓦斯和警棍迎接他们。粗暴的镇压激起了公众愤怒，加大了压力，几个月后强硬派党魁安东宁·诺沃提尼下台，为布拉格之春的改革打开了道路。
 
 🎁 彩蛋：一场因为宿舍灯坏了而起的抗议，最后竟帮助改变了国家的领导层。在捷克历史上，“我们要光明！”这句口号的意义远远超出了电。`,
+      de: `Die Studentenwohnheime Strahov sind eine große Anlage von Studentenheimen auf dem Hügel oberhalb des Klosters Strahov, gebaut für die Tschechische Technische Universität. Tausende Studierende leben hier, und 1967 trug ein Protest, der hier wegen Stromausfällen begann, dazu bei, den Boden für den Prager Frühling zu bereiten.
+
+Die Anlage wuchs ab den 1960er Jahren neben dem großen Strahov-Stadion heran, ein Raster aus Betonblöcken für die wachsende Zahl von Studierenden der tschechoslowakischen Technischen Hochschule, und sie gehört bis heute zu den größten Studentenwohnheimen Mitteleuropas. Ihre Bewohner sind seit Langem für ein lebhaftes Gemeinschaftsleben bekannt, mit eigenen Clubs, Bars und in den 1990er Jahren einem der ersten studentischen Computernetzwerke des Landes.
+
+Am Abend des 31. Oktober 1967, nach einem weiteren Stromausfall, zogen etwa 1.500 Studierende mit Kerzen aus den Wohnheimen in Richtung Burg und riefen „Wir wollen Licht!“. Die Polizei empfing sie mit Tränengas und Schlagstöcken. Das brutale Vorgehen löste öffentliche Empörung aus und verstärkte den Druck, der wenige Monate später den Hardliner an der Parteispitze, Antonín Novotný, zu Fall brachte und den Weg für die Reformen des Prager Frühlings frei machte.
+
+🎁 Bonus: Ein Protest wegen defekter Beleuchtung in einem Studentenheim half am Ende mit, die Führung des Landes auszuwechseln. In der tschechischen Geschichte bedeutete die Forderung „Wir wollen Licht!“ weit mehr als Elektrizität.`,
     },
   },
   {
@@ -1922,6 +2075,11 @@ Navrhl ho mladý architekt Josef Gočár pro obchodníka jako obchodní dům. Ž
 年轻的建筑师约瑟夫·戈恰尔为一位商人设计了这栋百货大楼。钢筋混凝土框架让他可以自由塑造立面，棱角分明、多切面的窗户、檐口和阳台，呼应着立体主义绘画中那些破碎的平面。房子得名于一尊小小的巴洛克黑圣母像，它是从转角原来那栋旧房子上抢救下来，安放到新楼上的。二楼是东方大咖啡馆，世界上唯一一家立体主义咖啡馆，家具、灯具乃至挂衣钩都是立体主义的。它在20年代关门，2000年代经过忠实的修复重新开业。楼上几层是捷克立体主义展览。
 
 🎁 彩蛋：在东方大咖啡馆点一杯咖啡，你就能坐在立体主义的椅子上，头顶立体主义的吊灯，置身立体主义的建筑里。这大概是世界上唯一一个能通过屁股底下椅子的形状来体验一整场艺术运动的地方。`,
+      de: `Das Haus zur Schwarzen Muttergottes an der Ecke von Celetná-Straße und Ovocný trh ist der berühmteste kubistische Bau Prags. Errichtet 1911 und 1912, ist es ein seltenes Beispiel für eine Kunstrichtung, die fast nur in Böhmen den Sprung von der Malerei in die Architektur schaffte.
+
+Der junge Architekt Josef Gočár entwarf es für einen Kaufmann als Warenhaus. Dank des Stahlbetonskeletts konnte er die Fassade frei formen, mit kantigen, facettierten Fenstern, Gesimsen und Balkonen, die die gebrochenen Flächen kubistischer Malerei aufgreifen. Seinen Namen hat das Haus von einer kleinen barocken Statue der Schwarzen Muttergottes, die vom älteren Eckhaus gerettet und am Neubau angebracht wurde. Im ersten Stock lag das Grand Café Orient, das einzige je gebaute kubistische Café, mit kubistischen Möbeln, Lampen und sogar Garderobenhaken. In den 1920er-Jahren schloss es, wurde aber in den 2000er-Jahren originalgetreu restauriert und wiedereröffnet. In den oberen Stockwerken ist eine Ausstellung zum tschechischen Kubismus zu sehen.
+
+🎁 Bonus: Wer im Grand Café Orient einen Kaffee bestellt, sitzt auf einem kubistischen Stuhl unter einem kubistischen Kronleuchter in einem kubistischen Gebäude. Vielleicht ist es der einzige Ort der Welt, an dem man eine ganze Kunstrichtung über die Form der eigenen Sitzfläche erleben kann.`,
     },
   },
   {
@@ -1951,6 +2109,11 @@ Ateliér se skleněnou střechou byl postaven v 19. století a na začátku 20. 
 这间玻璃顶工作室建于19世纪，20世纪初被搬到这里，是布拉格同类花园摄影工作室中最后留存的几间之一。约瑟夫·苏德克在第一次世界大战中失去了右臂，1927年开始在这里工作，后来和帮他打理工作的妹妹博热娜一起住在这里。就在这一间小屋和它杂草丛生的花园里，他创作了一些最著名的系列：《我工作室的窗》《魔法花园漫步》，还有窗台上的静物，一次又一次回到同一个景致，在变幻的光线、雨水和霜冻中拍摄。1959年他搬到了乌沃兹街的一套公寓，但保留了工作室当暗房。原来的工作室在1985年被烧毁，如今这座忠实的复原建筑在2000年开放。
 
 🎁 彩蛋：苏德克多年来一直拍一扇窗上的水汽和一个小花园里的树，把它们变成了捷克艺术中最富诗意的影像。这很好地提醒我们：要找到值得一看的东西，并不需要走很远。`,
+      de: `Die Josef-Sudek-Galerie ist ein kleines hölzernes Gartenatelier in einem Hof an der Straße Újezd auf der Kleinseite, wo einer der größten Fotografen des 20. Jahrhunderts jahrzehntelang lebte und arbeitete. Heute ist sie eine Galerie für Fotografie.
+
+Das Atelier mit Glasdach wurde im 19. Jahrhundert gebaut und Anfang des 20. Jahrhunderts hierher versetzt, eines der letzten Gartenfotoateliers dieser Art in Prag. Josef Sudek, der im Ersten Weltkrieg seinen rechten Arm verloren hatte, begann hier 1927 zu arbeiten und lebte später hier mit seiner Schwester Božena, die ihm bei seiner Arbeit half. Aus diesem einen kleinen Raum und seinem verwilderten Garten heraus schuf er einige seiner berühmtesten Serien: Das Fenster meines Ateliers, Spaziergang im Zaubergarten und Stillleben auf dem Fensterbrett, und immer wieder kehrte er zum selben Ausblick zurück, bei wechselndem Licht, bei Regen und Frost. 1959 zog er in eine Wohnung in der Straße Úvoz, behielt das Atelier aber als Dunkelkammer. Das ursprüngliche Atelier brannte 1985 ab, und die originalgetreue Rekonstruktion, die heute hier steht, wurde 2000 eröffnet.
+
+🎁 Bonus: Sudek fotografierte jahrelang das Kondenswasser an einem einzigen Fenster und die Bäume in einem kleinen Garten und machte daraus einige der poetischsten Bilder der tschechischen Kunst. Eine schöne Erinnerung daran, dass man nicht weit reisen muss, um etwas zu finden, das einen Blick lohnt.`,
     },
   },
   {
@@ -2043,6 +2206,11 @@ Loos navrhl dům pro Františka Müllera, spolumajitele velké stavební firmy, 
 路斯为一家大型建筑公司的合伙人弗朗蒂谢克·穆勒和他的妻子米拉达设计了这栋房子。它是路斯“空间体量设计”理念的最佳范例：房子不是分成一层层平铺叠放的楼层，而是分成高度不同、位于不同标高的房间，每个房间的大小和位置都按其重要性来定，彼此用短短的楼梯相连。光秃秃的外立面体现了路斯著名的对立面装饰的厌恶，而室内却用绿色大理石、桃花心木和精美织物装修得十分华丽。穆勒夫妇一直住到共产党夺权，房子被收走。荒废几十年后，它得到修复，2000年作为布拉格城市博物馆的一部分向公众开放。
 
 🎁 彩蛋：因为房间分布在太多不同的标高上，参观者常常搞不清自己在第几层。路斯大概会很满意：他希望人们把这栋房子体验为一连串流动的空间，而不是一摞楼层。`,
+      de: `Die Villa Müller in Střešovice ist eines der Meisterwerke der modernen Architektur, entworfen vom Wiener Architekten Adolf Loos und 1930 vollendet. Von außen ist sie ein schlichter weißer Würfel, innen eine Abfolge von Räumen auf verschiedenen Ebenen, ausgekleidet mit Marmor, Holz und Seide.
+
+Loos entwarf das Haus für František Müller, Mitinhaber einer großen Baufirma, und seine Frau Milada. Es ist das schönste Beispiel für Loos' Idee des Raumplans, bei dem ein Haus nicht in flache, übereinander gestapelte Geschosse geteilt wird, sondern in Räume unterschiedlicher Höhe auf verschiedenen Ebenen, jeder nach seiner Bedeutung bemessen und platziert und durch kurze Treppenläufe verbunden. Das kahle Äußere spiegelt Loos' berühmte Abneigung gegen Schmuck an Fassaden, während das Innere reich mit grünem Marmor, Mahagoni und feinen Stoffen ausgestattet ist. Die Müllers lebten hier bis zur kommunistischen Machtübernahme, als ihnen das Haus genommen wurde. Nach Jahrzehnten der Vernachlässigung wurde es restauriert und im Jahr 2000 als Teil des Museums der Hauptstadt Prag für die Öffentlichkeit geöffnet.
+
+🎁 Bonus: Weil die Räume auf so vielen verschiedenen Ebenen liegen, verlieren Besucher oft den Überblick, in welchem Stockwerk sie gerade sind. Loos hätte das vermutlich gefreut: Er wollte, dass man das Haus als fließende Folge von Räumen erlebt und nicht als Stapel von Etagen.`,
     },
   },
   {
@@ -2211,6 +2379,11 @@ Palác byl postaven ve 20. letech 17. století pro Albrechta z Valdštejna, čes
 宫殿建于17世纪20年代，主人是阿尔布雷希特·冯·华伦斯坦，一位在三十年战争中统率帝国军队而暴富、权势熏天的波希米亚贵族。为了腾出地方，他拆掉了二十来栋房子、几座花园和一座砖窑，建起了一座意在与布拉格城堡一较高下的府邸，有规整的花园、鸟舍、一面奇特的钟乳石岩洞墙，还有这座供他的马使用的骑术学校。华伦斯坦的野心大到让斐迪南二世皇帝无法容忍，皇帝怀疑他在暗中与敌人谈判。1634年他奉皇帝之命在海布被杀，生前在布拉格的这座宫殿里几乎没住过多久。如今宫殿是捷克参议院所在地，骑术学校则举办国家美术馆的展览。
 
 🎁 彩蛋：华伦斯坦出了名的迷信，给他算星盘的不是别人，正是约翰内斯·开普勒。也许星辰许诺给他的太多了：他那个时代，很少有人升得那么高那么快，也很少有人倒得那么突然。`,
+      de: `Die Wallenstein-Reitschule ist die einstige Reithalle des riesigen Wallenstein-Palais auf der Kleinseite und heute ein Ausstellungsraum der Nationalgalerie. Unter dem hohen gewölbten Dach, wo früher die Pferde des Feldherrn trainierten, sieht man jetzt Gemälde und Skulpturen.
+
+Das Palais wurde in den 1620er-Jahren für Albrecht von Wallenstein gebaut, einen böhmischen Adligen, der als Befehlshaber der kaiserlichen Heere im Dreißigjährigen Krieg ungeheuer reich und mächtig wurde. Um Platz dafür zu schaffen, ließ er rund zwei Dutzend Häuser, mehrere Gärten und eine Ziegelei abreißen und errichtete eine Residenz, die mit der Prager Burg wetteifern sollte, mit Ziergärten, einer Voliere, einer seltsamen Tropfsteinwand und dieser Reitschule für seine Pferde. Wallensteins Ehrgeiz wurde Kaiser Ferdinand II. zu groß, der ihn geheimer Verhandlungen mit dem Feind verdächtigte. 1634 wurde er auf Befehl des Kaisers in Cheb ermordet, und in seinem Prager Palais hatte er nur sehr wenig Zeit verbracht. Heute sitzt im Palais der tschechische Senat, und die Reitschule beherbergt Ausstellungen der Nationalgalerie.
+
+🎁 Bonus: Wallenstein war bekanntermaßen abergläubisch und ließ sich sein Horoskop von keinem Geringeren als Johannes Kepler stellen. Vielleicht versprachen ihm die Sterne zu viel: Wenige Männer seiner Zeit stiegen so hoch und so schnell auf, und wenige stürzten so plötzlich.`,
     },
   },
   {
@@ -2240,6 +2413,11 @@ Postavil ji v letech 1927 až 1930 architekt Otakar Novotný pro Spolek výtvarn
 它由建筑师奥塔卡尔·诺沃特尼在1927年至1930年间为马奈斯美术家协会建造，这是捷克最重要的艺术家团体，以画家约瑟夫·马奈斯命名。修长轻盈的楼身架在水面上的混凝土墩柱上，一端连着希特科夫水塔，这座敦实的塔楼过去负责把河水抽到新城的喷泉里，从15世纪起就以这样那样的形式立在这里。一个朴素的白色现代主义方盒子，和一座顶着巴洛克洋葱顶的老塔相遇，这正是整栋建筑的要义所在。两次大战之间，画廊是捷克先锋艺术的中心，把布拉格的艺术家和整个欧洲的现代艺术连在了一起。
 
 🎁 彩蛋：直接把房子盖在河上自有它的麻烦。2002年的大洪水冲过了底层，画廊修好之后才得以重新开放。如今它仍在展出当代艺术，伏尔塔瓦河就从展厅正下方流过。`,
+      de: `Die Galerie Mánes ist ein weißer funktionalistischer Bau, der sich neben der Slawischen Insel über einen Seitenarm der Moldau spannt und sich um einen alten Renaissance-Wasserturm legt. Prags Architekten der Zwischenkriegszeit hatten offensichtlich keine Scheu, Jahrhunderte zu mischen.
+
+Erbaut wurde sie 1927 bis 1930 von dem Architekten Otakar Novotný für den Verein bildender Künstler Mánes, die führende tschechische Künstlervereinigung, benannt nach dem Maler Josef Mánes. Ihr langer, leichter Baukörper ruht auf Betonpfeilern über dem Wasser und schließt an einem Ende an den Šítkov-Wasserturm an, einen wuchtigen Turm, der einst Flusswasser zu den Brunnen der Neustadt pumpte und in der einen oder anderen Form seit dem 15. Jahrhundert hier steht. Die Begegnung einer schlichten weißen modernistischen Kiste mit einem alten Turm mit zwiebelförmiger Barockhaube ist der ganze Sinn des Gebäudes. Zwischen den Kriegen war die Galerie ein Zentrum der tschechischen Avantgarde und verband Prager Künstler mit der modernen Kunst in ganz Europa.
+
+🎁 Bonus: Direkt über einem Fluss zu bauen, hat seine Nachteile. Das große Hochwasser von 2002 fegte durch das Untergeschoss, und die Galerie musste repariert werden, bevor sie wieder öffnen konnte. Sie zeigt bis heute zeitgenössische Kunst, und die Moldau fließt direkt unter den Ausstellungsräumen hindurch.`,
     },
   },
   {
@@ -2269,6 +2447,11 @@ Palác byl postaven kolem roku 1700 pro hraběte Václava Vojtěcha ze Šternber
 宫殿约在1700年为什切尔恩贝格的瓦茨拉夫·沃伊捷赫伯爵而建，有一座优雅的椭圆形大厅和绘着壁画的天花板。1796年，一群波希米亚贵族和学者创立了“爱国艺术之友协会”，目标是把重要的艺术品留在国内并向公众开放，它的收藏成了今天国家美术馆的基础之一。从20世纪中叶起，宫殿展出从古代到巴洛克末期的欧洲艺术，包括克拉纳赫、埃尔·格列柯、戈雅和鲁本斯的作品。
 
 🎁 彩蛋：收藏中最有名的画是阿尔布雷希特·丢勒1506年在威尼斯画的《玫瑰花冠节》。鲁道夫二世皇帝想要它想得不得了，让人把它裹在地毯里，由人徒步扛着翻过阿尔卑斯山运到布拉格，而不肯冒险用马车拉。`,
+      de: `Das Palais Sternberg ist ein Barockpalast am Hradschiner Platz, versteckt in einem Hof direkt neben den Toren der Prager Burg. Es beherbergt die Sammlung europäischer Alter Meister der Nationalgalerie, und viele Menschen gehen daran vorbei, ohne es je zu bemerken.
+
+Das Palais wurde um 1700 für Graf Wenzel Adalbert von Sternberg erbaut, mit einem eleganten ovalen Saal und freskierten Decken. 1796 gründete eine Gruppe böhmischer Adliger und Gelehrter die Gesellschaft patriotischer Kunstfreunde, die bedeutende Kunstwerke im Land halten und der Öffentlichkeit zugänglich machen wollte, und ihre Sammlung wurde zu einem der Grundsteine der heutigen Nationalgalerie. Seit der Mitte des 20. Jahrhunderts zeigt das Palais europäische Kunst von der Antike bis zum Ende des Barock, darunter Werke von Cranach, El Greco, Goya und Rubens.
+
+🎁 Bonus: Das berühmteste Bild der Sammlung ist Albrecht Dürers Rosenkranzfest, 1506 in Venedig gemalt. Kaiser Rudolf II. wollte es so sehr, dass er es über die Alpen nach Prag bringen ließ, in Teppiche gewickelt und von Männern zu Fuß getragen, statt es einem Wagen anzuvertrauen.`,
     },
   },
   {
@@ -2471,6 +2654,11 @@ Budova byla nejprve panoramatickým kinem na výstavišti. Pro Jubilejní výsta
 这栋楼最初是博览会场里的一座全景电影院。为了1991年的周年纪念博览会，以金德日赫·斯美塔那为首的建筑师团队把它改造成了剧场，新名字“螺旋”来自那些带着观众环绕中央舞台的螺旋坡道。这次改造获得了建筑奖项，1992年它的第一部大戏是“魔灯剧院”的《浮士德》，这家捷克多媒体剧团曾在1958年布鲁塞尔世博会上以真人表演结合电影的形式惊艳世界。2002年的大洪水淹没了博览会场的下半部分，剧场也未能幸免，此后闲置多年。经过漫长的改建，它在2024年以“新螺旋”的名字重新开放，成为一个有环形观众席和旋转舞台的戏剧、音乐会和各类活动场所。
 
 🎁 彩蛋：一座螺旋形的剧场，开张时请来的正是一个以融合各种艺术形式为本的剧团，这与其说是巧合，不如说是布拉格让形式与内容配上了对。沉寂二十年后，这道螺旋又转起来了。`,
+      de: `Nová Spirála ist ein rundes Theater auf dem Messegelände Výstaviště in Holešovice, in dem man über spiralförmige Rampen zu seinem Platz hinabsteigt. Angefangen hat es als Rundkino, und seitdem hat es schon mehrere Leben hinter sich.
+
+Das Gebäude war zunächst ein Panoramakino auf dem Messegelände. Für die Jubiläumsausstellung 1991 baute es ein Architektenteam unter der Leitung von Jindřich Smetana zum Theater um, und seinen neuen Namen, Spirála, erhielt es von den spiralförmigen Rampen, die das Publikum um die zentrale Bühne herumführen. Der Umbau wurde mit Architekturpreisen ausgezeichnet, und die erste große Produktion war 1992 ein Faust der Laterna Magika, des tschechischen Multimediatheaters, das auf der Expo 58 in Brüssel die Welt verblüfft hatte, indem es Live-Darstellung mit Film verband. Das große Hochwasser von 2002 setzte den unteren Teil von Výstaviště unter Wasser, das Theater eingeschlossen, und danach stand es jahrelang leer. Nach einer langen Sanierung wurde es 2024 als Nová Spirála wiedereröffnet, als Spielstätte für Theater, Konzerte und andere Veranstaltungen, mit rundem Zuschauerraum und Drehbühne.
+
+🎁 Bonus: Ein spiralförmiger Saal, der mit einer Truppe eröffnet, deren ganzes Prinzip die Verbindung der Künste ist, wirkt weniger wie Zufall als wie Prag, das Form und Inhalt aufeinander abstimmt. Nach zwei Jahrzehnten Stille dreht sich die Spirale wieder.`,
     },
   },
   {
@@ -2534,6 +2722,11 @@ Postavena byla koncem 15. století, když král Vladislav Jagellonský přenesl 
 它建于15世纪末，当时国王弗拉迪斯拉夫·雅盖隆把宫廷迁回布拉格城堡，下令用一道新的城墙和塔楼加固城堡北侧。设计被归于王家建筑师贝内迪克特·里德，米胡尔卡是这道新防线上最坚固的炮塔。16世纪，铸钟匠托马什·亚罗什在这里开设作坊，为圣维特主教座堂铸造了巨钟“西吉斯蒙德”，还铸了王家花园里那座青铜“歌唱喷泉”。按照传统说法，鲁道夫二世时期宫廷炼金术士曾在这座塔里工作。后来它做了火药库，因此又叫“火药塔”，20世纪变成了博物馆。
 
 🎁 彩蛋：布拉格的炼金术士传说，通常都落在附近黄金巷那些小房子上，可那些房子其实是城堡守卫和工匠的住处。如果鲁道夫的炼金术士真在城堡里的什么地方干活，一座墙壁厚实、放得下炉子的塔楼，可比一间人都站不直的小屋靠谱得多。`,
+      de: `Die Mihulka ist der gedrungene Rundturm am Nordrand der Prager Burg, über der tiefen Schlucht des Hirschgrabens. Im Lauf der Jahrhunderte war sie Kanonenturm, Glockengießerei, Pulvermagazin und der Überlieferung nach auch ein Labor für die Alchemisten eines Kaisers.
+
+Erbaut wurde sie Ende des 15. Jahrhunderts, als König Wladislaw II. aus dem Haus der Jagiellonen seinen Hof auf die Prager Burg zurückverlegte und ihre Nordseite mit einer neuen Linie aus Mauern und Türmen verstärken ließ. Der Entwurf wird dem königlichen Baumeister Benedikt Ried zugeschrieben, und die Mihulka war der stärkste Artillerieturm dieser neuen Linie. Im 16. Jahrhundert hatte der Glockengießer Tomáš Jaroš hier seine Werkstatt und goss die große Glocke Sigismund für den Veitsdom sowie die bronzene Singende Fontäne im Königsgarten. Unter Rudolf II. nutzten den Turm der Überlieferung nach die Hofalchemisten. Später diente er als Pulvermagazin, daher sein anderer Name Pulverturm, und im 20. Jahrhundert wurde er zum Museum.
+
+🎁 Bonus: Prags Alchemistenlegenden landen meist in den winzigen Häuschen des nahen Goldenen Gässchens, doch dort wohnten in Wirklichkeit Burgwachen und Handwerker. Falls Rudolfs Alchemisten irgendwo auf der Burg gearbeitet haben, ist ein dickwandiger Turm mit Platz für Öfen ein weit wahrscheinlicherer Ort als ein Häuschen, in dem man kaum aufrecht stehen kann.`,
     },
   },
   {
@@ -2563,6 +2756,11 @@ Kostel tu stál už ve 14. století, pravděpodobně zasvěcený sv. Ondřeji. R
 早在14世纪这里就有一座教堂，可能是献给圣安德烈的。1420年胡斯战争中维谢赫拉德一带激战，它被焚毁。1476年，人们在废墟上建起了一座献给至圣三位一体的新教堂。1728年后，这座哥特式建筑被改建为巴洛克风格，18世纪后期又加以扩建，形成了今天的样子。教堂在70年代修复过，2002年大洪水中河水涌进了波德斯卡利的街道深处，教堂受损后又修复了一次。
 
 🎁 彩蛋：波德斯卡利从前是一个热闹的放排工村子，他们把木材顺伏尔塔瓦河漂下来，堆在这里的河岸上。他们的房子和木料场早已消失，取而代之的是公寓楼和滨河路，可他们当年做礼拜的这座小教堂，至今仍立在新街道中间，提醒着人们那个世界。`,
+      de: `Die Kirche der Heiligsten Dreifaltigkeit in der Trojická-Straße ist eine kleine Kirche in Podskalí, dem alten Flussviertel unterhalb des Wyschehrad. Sie gehört zu den ganz wenigen Bauten, die vom ursprünglichen Podskalí übrig sind, einem Dorf der Flößer, Holzhändler und Schiffer, das um die Wende zum 20. Jahrhundert fast vollständig abgerissen wurde.
+
+Schon im 14. Jahrhundert stand hier eine Kirche, wahrscheinlich dem heiligen Andreas geweiht. Sie wurde 1420 während der Kämpfe um den Wyschehrad in den Hussitenkriegen niedergebrannt und zerstört. 1476 entstand auf ihren Trümmern eine neue Kirche, die der Heiligen Dreifaltigkeit geweiht wurde. Nach 1728 baute man den gotischen Bau barock um und erweiterte ihn später im 18. Jahrhundert, wodurch er sein heutiges Aussehen erhielt. Restauriert wurde die Kirche in den 1970er-Jahren und erneut, nachdem das große Hochwasser von 2002 sie beschädigt hatte, als der Fluss tief in die Straßen von Podskalí stieg.
+
+🎁 Bonus: Podskalí war einst ein lebhaftes Dorf der Flößer, die Holz die Moldau hinabflößten und hier am Ufer aufstapelten. Ihre Häuser und Holzplätze sind längst verschwunden, ersetzt durch Wohnblöcke und Uferstraßen, doch dieses Kirchlein, in das sie einst gingen, steht noch immer zwischen den neueren Straßen als Erinnerung an ihre Welt.`,
     },
   },
   {
@@ -2592,6 +2790,11 @@ Dnešní budova pochází z roku 1694, kdy nahradila starší jízdárnu. Navrhl
 现在的建筑建于1694年，取代了一座更早的骑术厅。它由宫廷建筑师让-巴蒂斯特·马泰为利奥波德一世皇帝设计，是一座长长的大厅，立面朴素而高贵，贵族们在这里驯马，举办马术表演。后来这栋楼遭火灾受损后重建，很长一段时间被军队用作仓库。20世纪中叶它被改建成展厅，如今由布拉格城堡管理局管理，举办大型绘画、雕塑和摄影展。
 
 🎁 彩蛋：它在鹿沟这一侧的邻居有文艺复兴风格的球场馆和王家花园里的观景楼夏宫。散步一小段路，你就能走过哈布斯堡宫廷的三种消遣方式：骑马、打球和夏日花园聚会。`,
+      de: `Die Reitschule der Prager Burg ist eine lange barocke Halle auf der anderen Seite des Hirschgrabens, neben dem Königlichen Garten. Sie wurde für die Pferde und Reitvorführungen des kaiserlichen Hofes gebaut und zeigt heute große Kunstausstellungen.
+
+Das heutige Gebäude stammt von 1694, als es eine ältere Reithalle ersetzte. Entworfen hat es der Hofarchitekt Jean-Baptiste Mathey für Kaiser Leopold I.: eine lange Halle mit schlichter, aber vornehmer Fassade, in der Adlige ihre Pferde ausbildeten und Reitkunst vorführten. Später wurde das Gebäude durch einen Brand beschädigt und wiederaufgebaut, und lange nutzte es die Armee als Lager. Mitte des 20. Jahrhunderts wurde es zu einer Ausstellungshalle umgebaut, und heute finden hier unter der Verwaltung der Prager Burg große Ausstellungen von Malerei, Skulptur und Fotografie statt.
+
+🎁 Bonus: Zu ihren Nachbarn auf dieser Seite des Grabens gehören das Renaissance-Ballhaus und das Lustschloss Belvedere im Königlichen Garten. Ein kurzer Spaziergang führt so an drei verschiedenen Arten vorbei, wie sich der Habsburgerhof die Zeit vertrieb: Reiten, Ballspiele und sommerliche Gartenfeste.`,
     },
   },
   {
@@ -2655,6 +2858,11 @@ Na místě kdysi stály románské a gotické domy, kolem roku 1600 přestavěn�
 这里原先是罗马式和哥特式的房屋，约1600年改建成晚期文艺复兴风格。按照传统说法，1620年11月白山战役后的那天夜里，战败的“冬王”普法尔茨的腓特烈在逃离布拉格之前，在这里召开了最后一次会议。房子当时属于波希米亚起义的领袖之一约阿希姆·安德烈亚斯·施利克伯爵，第二年他成了在老城广场被处决的27人之一。此后一个世纪，这栋房子被改建成巴洛克宫殿，1735年后以晚期巴洛克风格完工。19世纪它归了科洛雷多-曼斯费尔德家族，他们给立面换上了现在这副新洛可可的模样，室内也按维也纳的时尚重新装修。从2010年起它归市立美术馆所有。
 
 🎁 彩蛋：老城广场地面上那27个纪念1621年处决的十字，离宫殿大门只有几分钟步行路程。从议事厅到刑场，这整场悲剧，你步行不到十分钟就能走完。`,
+      de: `Das Palais Colloredo-Mansfeld steht in der Karlova, der belebten Gasse, die von der Karlsbrücke in die Altstadt führt. Hinter seiner eleganten Fassade liegen prächtige Barock- und Rokokosäle, und heute gehört das Palais der Prager Stadtgalerie, die hier zeitgenössische Kunst zeigt.
+
+An dieser Stelle standen einst romanische und gotische Häuser, die um 1600 im Stil der Spätrenaissance umgebaut wurden. Der Überlieferung nach hielt der geschlagene „Winterkönig“ Friedrich von der Pfalz in der Nacht nach der Schlacht am Weißen Berg im November 1620 hier seinen letzten Rat ab, bevor er aus Prag floh. Das Haus gehörte damals Graf Joachim Andreas Schlick, einem der Anführer des böhmischen Ständeaufstands, der im folgenden Jahr unter den 27 Männern war, die auf dem Altstädter Ring hingerichtet wurden. Im Lauf des nächsten Jahrhunderts wurde das Haus zu einem Barockpalais umgebaut und nach 1735 im Stil des Spätbarocks vollendet. Im 19. Jahrhundert ging es an die Familie Colloredo-Mansfeld, die der Fassade ihr heutiges neorokokohaftes Aussehen gab und die Innenräume nach Wiener Mode neu gestaltete. Seit 2010 gehört es der Stadtgalerie.
+
+🎁 Bonus: Die 27 ins Pflaster des Altstädter Rings eingelassenen Kreuze, die an die Hinrichtungen von 1621 erinnern, sind von der Tür des Palais nur wenige Gehminuten entfernt. Die ganze Tragödie, vom Beratungssaal bis zur Richtstätte, lässt sich so in weniger als zehn Minuten zu Fuß nachgehen.`,
     },
   },
   {
@@ -2748,6 +2956,11 @@ Postaven byl v letech 1932 až 1934 pro Všeobecný penzijní ústav podle návr
 它在1932年至1934年间为“全民养老金局”而建，设计者是年轻的建筑师约瑟夫·哈夫利切克和卡雷尔·洪齐克。十字形平面受勒·柯布西耶启发，在当时是全国最高的办公楼之一，常被称为布拉格第一座真正的摩天楼。整个立面都贴着浅色瓷砖。共产党掌权后，这栋楼逐渐被中央工会理事会接管，四十年里一直是国家控制的工会总部。它从1964年起是受保护的文物。新业主接手并翻修之后，它以“拉多斯特”（意为“欢乐”）之名重新开放，集办公、住宅和文化空间于一体。
 
 🎁 彩蛋：屋顶露台如今就在当年工会官员办公的地方，能看到布拉格市中心最美的日落之一。这栋曾经装着国家工会那台灰色机器的楼，居然成了让人开心的去处。`,
+      de: `Das Haus Radost in Žižkov ist eines der Wahrzeichen des tschechischen Funktionalismus: ein hoher, kreuzförmiger Turm mit hellen Keramikfliesen, Anfang der 1930er-Jahre erbaut und heute voller Büros, Wohnungen, mit einem Theater, einem Café und einer öffentlichen Dachterrasse.
+
+Gebaut wurde es 1932 bis 1934 für die Allgemeine Pensionsanstalt nach Entwürfen der jungen Architekten Josef Havlíček und Karel Honzík. Sein kreuzförmiger Grundriss war von Le Corbusier inspiriert, und damals gehörte es zu den höchsten Bürogebäuden des Landes; oft wird es Prags erster echter Wolkenkratzer genannt. Die Fassade ist vollständig mit hellen Keramikfliesen verkleidet. Nach der kommunistischen Machtübernahme übernahm nach und nach der Zentralrat der Gewerkschaften das Gebäude, und vier Jahrzehnte lang diente es als Zentrale der staatlich gelenkten Gewerkschaften. Seit 1964 steht es als Kulturdenkmal unter Schutz. Nachdem neue Eigentümer es übernommen und renoviert hatten, öffnete es wieder unter dem Namen Radost (Freude), mit einer Mischung aus Büros, Wohnungen und Kulturräumen.
+
+🎁 Bonus: Die Dachterrasse liegt heute dort, wo einst Gewerkschaftsfunktionäre arbeiteten, und bietet einen der schönsten Sonnenuntergangsblicke über die Prager Innenstadt. Das Gebäude, in dem einst die graue Maschinerie der Staatsgewerkschaften saß, ist ausgerechnet zu einem Ort geworden, an dem man es sich gut gehen lässt.`,
     },
   },
   {
@@ -2840,6 +3053,11 @@ Sochu vytvořil mladý kameník Michal Hoch a nejprve stála v nedalekém kostel
 雕像出自年轻石匠米哈尔·霍赫之手，最初放在附近一座如今已不复存在的教堂里。它成了朝圣的对象，被称为“壁垒圣母”，名字来自环绕它的维谢赫拉德防御工事。1748年，维谢赫拉德教士兼教长扬·托马什·贝格豪尔为它建了这座小教堂，入口上方有镀金的“AVE MARIA”字样，铜顶下是一座八角形的采光亭。和哈布斯堡领地上的许多宗教建筑一样，它在1784年的约瑟夫改革中被关闭，交给军队使用，这倒也符合它身处一座现役要塞之中的位置。1882年维谢赫拉德教士团把它买了回来并加以修复。
 
 🎁 彩蛋：一个名字几乎没人记得的学徒雕的像，成了朝圣的中心，有了自己的礼拜堂，还比它周围作为军事要地的要塞活得更久。对一件新手作品来说，这结局相当不错。`,
+      de: `Die Muttergotteskapelle an den Schanzen ist eine kleine Barockkapelle innerhalb der Mauern des Wyschehrad. Sie wurde für eine Marienstatue gebaut, die 1725 ein Steinmetzgeselle gemeißelt hatte und die bald als wundertätig galt.
+
+Die Statue schuf ein junger Steinmetz namens Michal Hoch, und zunächst stand sie in einer nahen Kirche, die es heute nicht mehr gibt. Sie wurde zum Ziel von Wallfahrten und erhielt den Namen Panna Marie Šancovská, „von den Schanzen“, nach den Befestigungen des Wyschehrad rings um sie. 1748 ließ der Wyschehrader Kanoniker und Dekan Jan Tomáš Berghauer diese Kapelle für sie bauen, mit einer vergoldeten Inschrift „AVE MARIA“ über dem Eingang und einer achteckigen Laterne unter einer Kupferkuppel. Wie viele religiöse Bauten in den habsburgischen Ländern wurde sie 1784 im Zuge der Reformen Josephs II. geschlossen und vom Militär genutzt, was zu ihrer Lage mitten in einer aktiven Festung passte. 1882 kaufte das Wyschehrader Kapitel sie zurück und restaurierte sie.
+
+🎁 Bonus: Eine Statue, gemeißelt von einem Lehrling, an dessen Namen sich kaum jemand erinnert, wurde zum Herzstück einer Wallfahrt, bekam eine eigene Kapelle und überdauerte die Festung ringsum als aktive militärische Anlage. Nicht schlecht für ein Anfängerwerk.`,
     },
   },
   {
@@ -2932,6 +3150,11 @@ Je jednou z devíti měřických věží postavených v českých zemích v lete
 它是1936年至1942年间在捷克各地修建的九座测量塔之一，用来精确确定三角测量基准点。它守护的那个点比塔本身老得多：早在1862年，这座山上的一个标志就成了中欧弧度测量的一部分，用来测算地球的曲率。如今这个点属于捷克国家坐标系统背后的测量网，全国每一位土地测量员都在用这个系统，布拉格地铁的建设者们也靠它。
 
 🎁 彩蛋：塔门一直锁在围栏里，但从山边望出去景色很美，天晴的时候能一直看到日普山，按照传说，先祖切赫就是在那座孤山上第一次眺望这片新的土地。一个测量点和一个立国神话，共享着同一条地平线。`,
+      de: `Der Geodätische Turm Ládví ist ein fünfzehn Meter hoher Backsteinturm im Wald Ďáblický háj, auf einem der höchsten Hügel Prags. Er wurde 1936 für einen einzigen Zweck gebaut, nämlich um Landvermessern zu helfen, die Gestalt der Erde zu bestimmen, und er nimmt diese Aufgabe so ernst, dass Besucher nicht hinein dürfen.
+
+Er ist einer von neun Vermessungstürmen, die zwischen 1936 und 1942 in den böhmischen Ländern errichtet wurden, um trigonometrische Festpunkte mit großer Genauigkeit festzulegen. Der Punkt, den er schützt, ist viel älter als der Turm: Seit 1862 werden hier Messungen verankert, als eine Markierung auf diesem Hügel Teil der mitteleuropäischen Gradmessung wurde, die die Krümmung des Planeten bestimmte. Heute gehört der Punkt zu dem Netz, auf dem das tschechische Landeskoordinatensystem beruht, mit dem jeder Vermesser im Land arbeitet und auf das sich auch die Erbauer der Prager Metro verließen.
+
+🎁 Bonus: Der Turm bleibt hinter seinem Zaun verschlossen, aber vom Rand des Hügels hat man eine schöne Aussicht, und an klaren Tagen sieht man bis zum Říp, dem einsamen Berg, von dem aus der Sage nach Urvater Čech zum ersten Mal über das neue Land blickte. Ein Vermessungspunkt und ein Gründungsmythos teilen sich einen Horizont.`,
     },
   },
   {
@@ -2961,6 +3184,11 @@ Byl posledním ze tří botelů, tedy lodních hotelů, postavených pro Prahu n
 它是20世纪70年代初为布拉格建造的三艘“船屋酒店”中的最后一艘，这是共产主义时期一项有点奇特的旅游规划，从河岸上而不是拥挤的市中心挤出额外的酒店房间。1971年它被拖到这里，接上了城市的水、燃气和电，从此再没挪过窝，这个三层高的漂浮船体干的是酒店的活，而不是船的活。90年代它被私有化，由一家捷克家族企业买下，至今仍由他们经营。
 
 🎁 彩蛋：从甲板和客舱窗口望出去的景色，足以让大多数陆上酒店眼红：布拉格城堡、带着现代尖塔的艾玛乌斯修道院、国家剧院和维谢赫拉德，沿着河一字排开。它的两个姐妹“信天翁”和“海鸥”停在伏尔塔瓦河的别处，所以布拉格曾经拥有一整支小小的酒店舰队，它们和真正的船唯一的共同点，就是都浮在水上。`,
+      de: `Der Botel Admirál ist ein Hotelschiff, das am Moldauufer in Smíchov liegt, gleich unterhalb der Palacký-Brücke. Seit mehr als fünfzig Jahren ist er an derselben Stelle festgemacht, ohne je irgendwohin zu fahren: drei Stahldecks, rund achtzig Kabinen, ein Restaurant und keinerlei Absicht, in See zu stechen.
+
+Er war der letzte von drei „Botels“, Boothotels, die Anfang der 1970er Jahre für Prag gebaut wurden, ein kurioses Stück kommunistischer Tourismusplanung, das zusätzliche Hotelzimmer dem Flussufer statt dem überfüllten Zentrum abrang. 1971 an seinen Platz geschleppt, wurde er an Wasser, Gas und Strom der Stadt angeschlossen und liegt seitdem dort, ein schwimmender dreistöckiger Rumpf, der die Arbeit eines Hotels statt eines Schiffes erledigt. In den 1990er Jahren wurde er privatisiert und von einem tschechischen Familienunternehmen gekauft, das ihn bis heute betreibt.
+
+🎁 Bonus: Vom Deck und aus den Kabinenfenstern hat man einen Blick, um den ihn die meisten Hotels an Land beneiden würden: die Prager Burg, das Emmauskloster mit seinen modernen Turmspitzen, das Nationaltheater und der Wyschehrad, alle aufgereiht entlang des Flusses. Seine beiden Schwestern, Albatros und Racek, liegen an anderen Stellen der Moldau, und so besaß Prag einst eine ganze kleine Flotte von Hotels, die mit echten Schiffen nichts gemeinsam hatten außer der Tatsache, dass sie schwimmen.`,
     },
   },
   {
@@ -3174,6 +3402,13 @@ Dnes je zámeček v soukromém vlastnictví a slouží svatbám a společenským
 如今小城堡归私人所有，用于婚礼和社交活动。
 
 🎁 彩蛋：一栋当年为了替贵族还债而抵押给修会的房子，如今靠给别人办婚宴过日子。四百年过去了，还是有人在辛辛苦苦地让这栋房子自己挣钱养活自己。`,
+      de: `Das Schlösschen Hlubočepy ist ein kleiner Herrensitz im alten Ortskern von Hlubočepy, am Fuß des Kalksteintals des Dalejský potok. In vier Jahrhunderten ging es zwischen Adligen, den Jesuiten und dem Staat hin und her, und heute finden hier Hochzeiten und Kulturveranstaltungen statt.
+
+1571 errichtete Jan Kutovec von Úraz hier einen befestigten Herrensitz. 1623 ging er an Pavel Michna von Vacínov, einen kaiserlichen Rat, der nach der Schlacht am Weißen Berg reich geworden war, und dessen Sohn brauchte später so dringend Geld, dass er das Gut an die Jesuiten verpfändete. 1669 bauten die Jesuiten die alte Feste zu einem Schlösschen um und machten es zum Verwaltungszentrum ihres hiesigen Guts. So blieb es ein Jahrhundert lang, bis der Jesuitenorden 1773 aufgehoben wurde und der Besitz an einen staatlichen Studienfonds fiel. Die heutige klassizistische Fassade stammt von späteren Besitzern.
+
+Heute ist das Schlösschen in Privatbesitz und wird für Hochzeiten und gesellschaftliche Veranstaltungen genutzt.
+
+🎁 Bonus: Ein Haus, das einst einem Orden verpfändet wurde, um die Schulden eines Adligen zu bezahlen, verdient sich heute seinen Unterhalt mit den Hochzeiten anderer Leute. Vierhundert Jahre später arbeitet immer noch jemand hart daran, dass sich dieses Haus rechnet.`,
     },
   },
   {
@@ -3203,6 +3438,11 @@ People have crossed the river here for centuries, at first by a simple pontoon b
 几百年来人们一直在这里过河，起初靠的是一座简单的浮桥。1918年以后，工程师们设想过一对宏伟的双层桥，把赫卢博切佩和布拉尼克以及两岸的高地连起来。几十年过去，什么也没建成。现在这座桥直到1978年才终于开工。南半幅于1983年通车，北半幅于1988年通车。它一直以50年代的共产党总统安东宁·萨波托茨基命名，直到1990年，天鹅绒革命后这个名字被悄悄去掉了。这座清水混凝土立交由建筑师卡雷尔·菲尔萨克设计，桥头的大型混凝土浮雕装上去的时候，下令建造它们的政权正在崩塌。
 
 🎁 彩蛋：如今每天有十多万辆车从桥上驶过。2022年到2024年的大修让它能再撑一代人。它十年的工期几乎正好覆盖了捷克斯洛伐克共产主义的最后十年：在一种体制下开工，在那种体制瓦解时完工。`,
+      de: `Die Barrandov-Brücke ist eine riesige Straßenbrücke aus Beton über die Moldau im Süden Prags, Teil der wichtigsten Nord-Süd-Achse der Stadt. Ihr Bau dauerte zehn Jahre, eröffnet wurde sie unter dem Namen eines kommunistischen Präsidenten, und heute fahren täglich mehr Fahrzeuge über sie als über jede andere Brücke des Landes.
+
+Seit Jahrhunderten überquerten Menschen hier den Fluss, zunächst auf einer einfachen Pontonbrücke. Nach 1918 träumten Ingenieure von einem großartigen Brückenpaar auf zwei Ebenen, das Hlubočepy mit Braník und die Anhöhen beider Ufer verbinden sollte. Jahrzehntelang wurde nichts daraus. Der Bau der heutigen Brücke begann schließlich 1978. Die südliche Hälfte wurde 1983 für den Verkehr freigegeben, die nördliche 1988. Bis 1990 trug sie den Namen von Antonín Zápotocký, dem kommunistischen Präsidenten der 1950er Jahre, ein Name, der nach der Samtenen Revolution stillschweigend fallen gelassen wurde. Den Verkehrsknoten aus Sichtbeton entwarf der Architekt Karel Filsak, und große Betonreliefs kamen an die Brückenköpfe, gerade als das Regime, das sie bestellt hatte, zusammenbrach.
+
+🎁 Bonus: Heute fahren täglich weit über hunderttausend Fahrzeuge über sie. Eine große Sanierung zwischen 2022 und 2024 hat sie für die nächste Generation erhalten. Ihre zehnjährige Bauzeit deckt fast genau das letzte Jahrzehnt des tschechoslowakischen Kommunismus ab: begonnen unter einem System, fertiggestellt, als dieses System zerfiel.`,
     },
   },
   {
@@ -3232,6 +3472,11 @@ Je to první nový most přes řeku ve městě od Trojského mostu z roku 2014, 
 这是继2014年的特罗亚大桥之后，城里第一座新建的跨河大桥，一座长而低矮的混凝土桥，桥拱的设计向一个世纪前独具捷克特色的立体主义建筑风格致意。市政府在2021年批准了合同，2022年开工，河床下复杂的地质条件让最终造价大大超出原预算，几乎是最初估算的两倍。大桥于2026年春天通车。它忠于自己的定位，承载的是公共交通和行人，而不是私家车，把布拉格南部长期隔着一大段无桥可过的两岸连了起来。
 
 🎁 彩蛋：桥面下方，艺术家克里什托夫·金特拉用从世界几十个国家收集来的旧路灯打造了一座“光之花园”。在那片路灯森林的某处，立着一盏来自一个你从没想过会和布拉格扯上关系的国家的灯，这是一本藏在城里最新一座桥下、闪闪发光的世界街道设施小地图集。`,
+      de: `Der Dvorecký most ist Prags neueste Brücke über die Moldau und verbindet Podolí mit Smíchov. Er ist für Straßenbahnen, Busse, Fußgänger und Radfahrer gedacht; normale Autos dürfen gar nicht darauf.
+
+Es ist die erste neue Brücke über den Fluss in der Stadt seit dem Trojský most von 2014, eine lange, niedrige Betonbrücke, deren Bögen mit einem Augenzwinkern in Richtung des tschechischen Kubismus entworfen wurden, jenes ganz eigenen tschechischen Architekturstils von einem Jahrhundert zuvor. Die Stadt genehmigte den Auftrag 2021, die Arbeiten begannen 2022, und der schwierige Baugrund unter dem Flussbett trieb die Endkosten weit über das ursprüngliche Budget, auf etwa das Doppelte der ersten Schätzung. Eröffnet wurde die Brücke im Frühjahr 2026. Getreu ihrem Zweck trägt sie öffentlichen Verkehr und Menschen statt Privatautos und verbindet die beiden Ufer im Süden Prags, die lange durch eine weite Lücke ohne Übergang getrennt waren.
+
+🎁 Bonus: Unter der Fahrbahn hat der Künstler Krištof Kintera einen „Lichtgarten“ aus alten Straßenlaternen geschaffen, die in Dutzenden Ländern der Welt gesammelt wurden. Irgendwo in diesem Wald aus Laternenmasten steht eine Leuchte aus einem Land, das man nie mit Prag in Verbindung gebracht hätte, ein kleiner leuchtender Atlas des Stadtmobiliars der Welt, versteckt unter einem der neuesten Flussübergänge der Stadt.`,
     },
   },
   {
@@ -3261,6 +3506,11 @@ Ateliéry vyrostly z realitního podnikání. Na počátku 30. let stavěl Václ
 制片厂起源于一笔房地产生意。20世纪30年代初，后来的总统瓦茨拉夫·哈维尔的父亲瓦茨拉夫·M·哈维尔正在这座山上开发一片豪华别墅区，他的弟弟米洛什当时已是捷克斯洛伐克电影界的大人物，于是在规划里加上了一座现代化的电影制片厂。工程进展飞快：1931年11月开工，1933年1月就拍了第一个镜头，那时它是欧洲最现代化的制片厂之一。占领期间纳粹接管了控制权，米洛什·哈维尔被迫卖掉了自己的控股权。战后捷克斯洛伐克电影业被收归国有，米洛什最终在慕尼黑流亡度过余生。制片厂一直归国家所有，直到20世纪90年代初才私有化。如今巴兰多夫是全国最大、也是欧洲数一数二的影视基地，既拍捷克的电影和电视剧，也接待《碟中谍》《007：大战皇家赌场》这样的国际制作。
 
 🎁 彩蛋：整片地区得名于约阿希姆·巴兰德，一位19世纪的法国地质学家，他花了几十年研究这几座山上富含化石的岩层，尤其是三叶虫。欧洲的一大电影重镇，名字竟然不是来自哪位电影人，而是来自一个从没见过电影的人。`,
+      de: `Die Filmstudios Barrandov liegen auf einem Hügel über der Moldau im Süden Prags. Gegründet hat sie der Onkel eines späteren tschechischen Präsidenten, übernommen haben sie die Nazis, verstaatlicht die Kommunisten, und heute kommt Hollywood hierher, wenn es für einen Blockbuster Europa braucht.
+
+Die Studios sind aus einem Immobiliengeschäft hervorgegangen. Anfang der 1930er-Jahre erschloss Václav M. Havel, der Vater des späteren Präsidenten Václav Havel, auf dem Hügel ein luxuriöses Villenviertel, und sein Bruder Miloš, schon damals eine große Nummer im tschechoslowakischen Film, ergänzte den Plan um einen modernen Studiokomplex. Es ging schnell: Der Bau begann im November 1931, und die erste Szene wurde im Januar 1933 gedreht, in einem der damals modernsten Studios Europas. Während der Besatzung übernahmen die Nazis die Kontrolle, und Miloš Havel musste seine Mehrheitsbeteiligung abgeben. Nach dem Krieg wurde der tschechoslowakische Film verstaatlicht, und Miloš beschloss sein Leben im Exil in München. Die Studios blieben in staatlicher Hand, bis sie Anfang der 1990er-Jahre privatisiert wurden. Heute ist Barrandov der größte Studiokomplex des Landes und einer der größten Europas, genutzt für tschechische Filme und Fernsehproduktionen ebenso wie für internationale Produktionen wie Mission: Impossible und Casino Royale.
+
+🎁 Bonus: Das ganze Gebiet ist nach Joachim Barrande benannt, einem französischen Geologen des 19. Jahrhunderts, der jahrzehntelang das fossilreiche Gestein dieser Hügel erforschte, vor allem Trilobiten. Eines der großen Filmzentren Europas trägt also nicht den Namen eines Filmemachers, sondern den eines Mannes, der nie ein bewegtes Bild gesehen hat.`,
     },
   },
   {
@@ -3353,6 +3603,11 @@ Navrhl ho architekt Pavel Bareš v době poválečného nedostatku, inspirován 
 它由建筑师帕维尔·巴雷什在战后物资短缺的年代设计，灵感来自18世纪的“宽容教堂”：约瑟夫二世皇帝1781年颁布《宽容诏书》，允许新教徒公开聚会，但只能在没有钟楼、不能临街开门的建筑里，于是有了这些朴素的木制祈祷所。巴雷什以摩拉维亚瓦拉几亚地区韦尔卡洛塔的宽容教堂为蓝本。教堂从1947年9月建到1948年4月，当年5月祝圣，此后几年会众迅速增加。1989年和1990年加建了一座新的后殿，2022年和2023年的翻修恢复了原来的彩绘天花板。
 
 🎁 彩蛋：新后殿的建筑师是达维德·瓦夫拉，捷克人更熟悉他的身份是邪典剧团“地窖”的演员，以及长寿电视节目《美丽的城镇》的主持人，他在节目里走遍捷克各个城镇，用温和的幽默谈论那里的建筑。`,
+      de: `Die Evangelische Kirche in Braník ist eine kleine Holzkirche aus Fichtenholz, 1947 und 1948 als Provisorium gebaut. Die Gemeinde wollte sie binnen ein paar Jahrzehnten durch einen ordentlichen Steinbau ersetzen. Dazu kam es nie, und mehr als fünfundsiebzig Jahre später finden in der „provisorischen“ Kirche immer noch die Sonntagsgottesdienste statt.
+
+Der Architekt Pavel Bareš entwarf sie in der Mangelzeit nach dem Krieg, inspiriert von den „Toleranzkirchen“ des 18. Jahrhunderts: bescheidenen hölzernen Bethäusern, die Protestanten bauen durften, nachdem ihnen das Toleranzpatent Kaiser Josephs II. von 1781 erlaubt hatte, ihren Glauben offen auszuüben, allerdings nur in Gebäuden ohne Turm und ohne Eingang von der Straße. Als Vorbild nahm Bareš die Toleranzkirche in Velká Lhota in der Mährischen Walachei. Die Kirche wurde zwischen September 1947 und April 1948 gebaut und im Mai geweiht, und die Gemeinde wuchs in den folgenden Jahren schnell. 1989 und 1990 kam eine neue Apsis hinzu, und eine Renovierung 2022 und 2023 stellte die ursprüngliche bemalte Decke wieder her.
+
+🎁 Bonus: Der Architekt der neuen Apsis war David Vávra, den die Tschechen viel besser als Schauspieler der Kult-Theatergruppe Sklep kennen und als Moderator der langjährigen Fernsehreihe „Šumná města“, in der er durch tschechische Städte reiste und mit sanftem Humor über ihre Architektur sprach.`,
     },
   },
   {
@@ -3388,6 +3643,13 @@ Svatý Prokop byl poustevník z 11. století a zakladatel Sázavského klášter
 圣普罗科普是11世纪的隐修士，萨扎瓦修道院的创始人。传说他曾在河对岸山谷里的一个洞穴中住过一段时间，那条山谷如今以他命名，叫普罗科普山谷。
 
 🎁 彩蛋：教堂外那尊内波穆克的圣约翰砂岩像比教堂本身还老。它雕于18世纪，原本立在附近的多明我修道院庭院里，1950年才搬到这里。`,
+      de: `Die St.-Prokop-Kirche in Braník ist eine neuromanische Pfarrkirche aus rotem Backstein, erbaut um die Wende zum 20. Jahrhundert, und zwar nicht von einem Adligen oder einem Bischof, sondern von den Leuten aus Braník selbst, die über viele Jahre das Geld dafür sammelten.
+
+1892 gründeten Bewohner des Ortes einen Verein zum Bau und zur Ausstattung einer Kirche in Braník, und nach acht Jahren Spendensammeln wurde am 1. Juli 1900 der Grundstein gesegnet. Der Architekt Rudolf Vomáčka entwarf eine einschiffige neuromanische Kirche mit Apsis und einem kräftigen Turm an der Westseite; am 22. September 1901 wurde sie dem heiligen Prokop geweiht, die Abschlussarbeiten zogen sich bis 1904 hin. Die ursprünglichen Glocken wurden im Zweiten Weltkrieg beschlagnahmt und erst zu Beginn dieses Jahrhunderts ersetzt.
+
+Der heilige Prokop war ein Einsiedler des 11. Jahrhunderts und der Gründer des Klosters Sázava. Der Legende nach lebte er eine Zeit lang in einer Höhle im Tal jenseits des Flusses, das heute seinen Namen trägt, dem Prokopské údolí.
+
+🎁 Bonus: Die Sandsteinstatue des heiligen Johannes von Nepomuk vor der Kirche ist älter als die Kirche selbst. Im 18. Jahrhundert gemeißelt, stand sie ursprünglich im nahen Dominikanerhof und wurde 1950 hierher versetzt.`,
     },
   },
   {
@@ -3501,6 +3763,11 @@ Jeho kořeny sahají ke zdejšímu spolku tělocvikářů, hasičů a ochotník�
 它的根源可以追溯到19世纪60年代当地一个由体操爱好者、消防员和业余演员组成的协会，这在当时是一种非常典型的组合。协会仿照为国家剧院募捐的方式，公开募款盖一座像样的剧院，在志愿者们投入了成千上万个小时的劳动之后，由瓦茨拉夫·辛德拉日设计的剧院于1925年8月1日开幕。入口上方有两张戏剧面具俯视着街道。20世纪对它并不友善：二战时它被当作仓库，共产党上台后，建造它的协会失去了对剧院的控制权。80年代，它在哑剧艺术家鲍里斯·希布内尔的带领下成了哑剧和形体剧场的家。经过多年关闭和翻修，它在2016年重新开放。
 
 🎁 彩蛋：如今这座剧院是一个当代马戏团的大本营，于是一座由志愿消防员和体操爱好者建起来的舞台，一百年后挤满了杂技演员。想必当年的创办者们也会点头称是。`,
+      de: `Das Theater Braník ist ein klassizistisches Schauspielhaus in Braník, das sich das Viertel in den 1920er Jahren mit eigenen Händen gebaut hat, das es während eines Großteils des Kalten Krieges an die Behörden verlor und schließlich einer Truppe von Zirkusartisten übergab.
+
+Seine Wurzeln reichen zu einem örtlichen Verein von Turnern, Feuerwehrleuten und Laienschauspielern zurück, der in den 1860er Jahren gegründet wurde, eine für die Zeit sehr typische Kombination. Der Verein sammelte das Geld für ein richtiges Gebäude durch öffentliche Spenden, nach dem Vorbild der Sammlungen für das Nationaltheater selbst, und nach Tausenden Stunden ehrenamtlicher Arbeit öffnete das von Václav Šindelář entworfene Theater am 1. August 1925. Über seinem Eingang blicken zwei Theatermasken auf die Straße herab. Das 20. Jahrhundert meinte es nicht gut mit ihm: Im Zweiten Weltkrieg diente es als Lager, und nach der kommunistischen Machtübernahme verlor der Verein, der es gebaut hatte, die Kontrolle über das Gebäude. In den 1980er Jahren wurde es unter dem Pantomimen Boris Hybner zur Heimat für Pantomime und Bewegungstheater. Nach Jahren der Schließung und Renovierung öffnete es 2016 wieder.
+
+🎁 Bonus: Heute ist das Theater die Heimat einer Compagnie für zeitgenössischen Zirkus, und so ist eine Bühne, die freiwillige Feuerwehrleute und Turner gebaut haben, ein Jahrhundert später voller Akrobaten. Die Gründer hätten es vermutlich gutgeheißen.`,
     },
   },
   {
@@ -3564,6 +3831,11 @@ Stavba trvala od roku 1949 do roku 1955 a hotový most, dlouhý asi 900 metrů a
 工程从1949年持续到1955年，建成时大桥长约900米，高出河面19米，是欧洲最长的双线混凝土铁路桥之一。可之后它几乎闲置了九年，主要用来跑试验机车，直到1964年才开通正式列车。它是按双线设计的，却只铺了一条轨道，这一用就是几十年。它直到1969年才有了正式名称，那时“知识分子桥”这个外号早已深入人心。
 
 🎁 彩蛋：2023年到2024年，大桥终于得到改建，2024年10月，列车开始在两条轨道上运行，距它当初按双线设计已过去七十年。外号比对每一位建桥者的记忆都活得长：大多数布拉格人知道故事的大概，50年代知识分子被强迫劳动，却叫不出其中任何一个人的名字。`,
+      de: `Die Eisenbahnbrücke Braník ist ein langer Betonviadukt, der im Süden Prags auf fünfzehn Bögen über die Moldau schreitet. Die Einheimischen nennen sie die Brücke der Intelligenz, weil viele derer, die sie Anfang der 1950er Jahre bauten, Juristen, Lehrer, Priester und andere gebildete „Klassenfeinde“ waren, die das kommunistische Regime zur Handarbeit geschickt hatte.
+
+Gebaut wurde von 1949 bis 1955, und als sie fertig war, gehörte die Brücke, rund 900 Meter lang und 19 Meter über dem Fluss, zu den längsten zweigleisigen Eisenbahnbrücken aus Beton in Europa. Dann stand sie neun Jahre lang fast ungenutzt da und trug hauptsächlich Testlokomotiven, bis 1964 der reguläre Zugverkehr begann. Gebaut war sie für zwei Gleise, verlegt wurde aber nur eines, und so blieb es jahrzehntelang. Einen offiziellen Namen bekam sie erst 1969, als sich der Spitzname längst endgültig festgesetzt hatte.
+
+🎁 Bonus: 2023 und 2024 wurde die Brücke endlich umgebaut, und im Oktober 2024 begannen Züge auf zwei Gleisen zu fahren, siebzig Jahre nachdem sie dafür entworfen worden war. Der Spitzname hat jede Erinnerung an die einzelnen Erbauer überdauert: Die meisten Prager kennen die Geschichte in groben Zügen, Zwangsarbeit für Gebildete in den 1950er Jahren, ohne einen einzigen von ihnen nennen zu können.`,
     },
   },
   {
@@ -3593,6 +3865,11 @@ Postaven byl v letech 2003 až 2008 podle urbanistického plánu architekta Jaku
 园区建于2003年至2008年，总体规划出自建筑师雅库布·齐格勒之手，景观庭院和绿色走廊让它成了城里比较舒服的上班地点之一。如今它有十多万平方米的办公空间，外加餐厅、酒店、健身中心和幼儿园，许多大型跨国公司在这里租用办公室。它的转手价格也相当惊人：2013年美国投资商喜达屋资本买下整个园区，创下了当时捷克最大的单笔办公楼交易纪录，几年后一家德国基金又以更高的价格把它买了下来。
 
 🎁 彩蛋：因为查多夫Westfield就在隔壁，你可以在草坪和喷泉之间上完一整天班，然后走几百米就钻进中欧最大的购物中心之一，全程都没离开同一个邮编。`,
+      de: `The Park ist ein Bürocampus aus einem Dutzend Gebäuden in Chodov, neben der Autobahn D1 und dem riesigen Einkaufszentrum Westfield Chodov. Ungewöhnlich für ein Geschäftsviertel, gab man sich hier echte Mühe mit den Räumen zwischen den Gebäuden: Rasen, Bäume, Wasser und Wege, zu einer Zeit, als die meisten Prager Büroprojekte den Außenraum als übrig gebliebene Parkfläche behandelten.
+
+Errichtet wurde er zwischen 2003 und 2008 nach einem Masterplan des Architekten Jakub Cigler, und seine gestalteten Innenhöfe und grünen Korridore machten ihn zu einem der angenehmeren Arbeitsorte der Stadt. Heute bietet er mehr als hunderttausend Quadratmeter Büroflächen, dazu Restaurants, ein Hotel, ein Fitnessstudio und einen Kindergarten, und große internationale Firmen mieten sich hier ein. Er hat auch für verblüffende Summen den Besitzer gewechselt: 2013 kaufte der amerikanische Investor Starwood Capital den gesamten Komplex im damals größten Bürogeschäft, das je in Tschechien verzeichnet wurde, und wenige Jahre später kaufte ihn ein deutscher Fonds für noch mehr.
+
+🎁 Bonus: Weil Westfield Chodov direkt nebenan steht, kann man einen Arbeitstag zwischen Rasenflächen und Springbrunnen verbringen und dann ein paar hundert Meter weiter in eines der größten Einkaufszentren Mitteleuropas spazieren, ohne je die Postleitzahl zu wechseln.`,
     },
   },
   {
@@ -3734,6 +4011,11 @@ Herec a ředitel Stanislav Langer ho postavil na vlastní náklady roku 1921 na 
 演员兼经理斯坦尼斯拉夫·朗格尔在1921年自掏腰包，在溪边的一块地上建起了它，这是年轻的捷克斯洛伐克共和国最早的一批新剧院之一。1921年11月5日，剧院以约瑟夫·卡耶坦·蒂尔的《德拉霍米拉》开幕，第二天晚上上演的就是蒂尔的《菲德洛瓦奇卡》，这出民间喜剧里第一次唱响了《我的家乡在哪里》。此后几十年，剧院一次又一次改名，叫过蒂尔剧院、维谢赫拉德下剧院、菲德洛瓦奇卡剧院、努塞尔音乐剧院，直到1978年关门，荒废了二十年。20世纪90年代，演员托马什·特普费尔成立了一个基金会来挽救它，在布拉格第4区的帮助下，剧院于1998年10月28日以《屋顶上的提琴手》重新开张，这部戏后来一演就是好多年。2006年，剧院又在一座旧电影院里加了一个小剧场。
 
 🎁 彩蛋：“菲德洛瓦奇卡”是布拉格鞋匠们的春季节庆，就在努塞尔这里举行，所以蒂尔把他的戏放在了这片山谷。一首为一出讲本地庙会的喜剧写的小小插曲，如今在捷克每一场国家典礼和每一场冰球决赛上都会响起。`,
+      de: `Das Theater Na Fidlovačce in Nusle ist nach einem Theaterstück von 1834 benannt, und ein Lied aus diesem Stück wurde später zur Nationalhymne. Das ist eine Menge, woran sich ein Viertelstheater am Bach Botič messen lassen muss.
+
+Der Schauspieler und Theaterleiter Stanislav Langer baute es 1921 auf eigene Kosten auf einem Grundstück am Bach, als eines der ersten neuen Theater der jungen Tschechoslowakischen Republik. Eröffnet wurde es am 5. November 1921 mit Josef Kajetán Tyls „Drahomíra“, und gleich am nächsten Abend folgte Tyls „Fidlovačka“ selbst, die Volkskomödie, in der das Lied „Wo ist mein Heim“ zum ersten Mal erklang. In den folgenden Jahrzehnten wechselte das Theater immer wieder den Namen, Tyl-Theater, Theater unter dem Wyschehrad, Fidlovačka, Musiktheater in Nusle, bis es 1978 schloss und zwanzig Jahre lang verfiel. In den 1990er-Jahren gründete der Schauspieler Tomáš Töpfer eine Stiftung zu seiner Rettung, und mit Hilfe des Bezirks Prag 4 öffnete es am 28. Oktober 1998 wieder, mit „Anatevka“, das dann jahrelang lief. 2006 kam eine kleinere Kammerbühne in einem ehemaligen Kino hinzu.
+
+🎁 Bonus: Fidlovačka hieß ein Frühlingsfest der Prager Schuhmacher, das hier in Nusle stattfand, und deshalb siedelte Tyl sein Stück in diesem Tal an. Ein Lied, geschrieben als kleine Bühnenmusik für eine Komödie über ein örtliches Fest, wird heute bei jeder tschechischen Staatszeremonie und jedem Eishockeyfinale gesungen.`,
     },
   },
   {
@@ -3831,6 +4113,11 @@ Už berní rula z roku 1654 popisuje zdejší mlýn jako pustý. Později byl ob
 1654年的一份赋税记录就已经说这里的磨坊荒废了。后来它被重建，18世纪时与旁边的胡赫莱温泉共用水源。1831年，这里办起了一家甜菜制糖厂，是波希米亚最早的之一，可缺水和收成不好很快就让这桩生意停了，厂房出租给英国军火商用了几年。19世纪后期，建筑被改建用于加工糖，还被转了个方向，横跨在小溪上。50年代，附近修建铁路隧道，迫使小溪改道，经一道人工瀑布流走，此后这栋楼就一直空着，机器也没了。
 
 🎁 彩蛋：很少有建筑能理直气壮地说自己当过面粉磨坊、制糖厂和军火作坊。小溪边这片安静的废墟，换过的职业比大多数人都多。`,
+      de: `Die alte Mühle und Zuckerfabrik in Malá Chuchle ist ein verwittertes Gebäude an einem Bach am Südrand Prags. In rund vier Jahrhunderten war sie eine Getreidemühle, eine Ruine, ein Wasserlieferant für ein Bad, eine gescheiterte Zuckerfabrik, eine Werkstatt für Waffenmacher und wieder eine Zuckerfabrik.
+
+Schon eine Steuerrolle von 1654 beschreibt die Mühle hier als verlassen. Später wurde sie wieder aufgebaut, und im 18. Jahrhundert teilte sie ihr Wasser mit dem benachbarten Bad in Chuchle. 1831 entstand auf dem Gelände eine Rübenzuckerfabrik, eine der ersten in Böhmen, doch Wassermangel und schlechte Ernten beendeten das Unternehmen bald, und einige Jahre lang waren die Gebäude an englische Waffenmacher vermietet. Später im 19. Jahrhundert wurde das Gebäude für die Zuckerverarbeitung umgebaut und so gedreht, dass es den Bach überspannt. In den 1950er-Jahren zwang der Bau eines nahen Eisenbahntunnels den Bach in ein neues Bett über einen künstlichen Wasserfall, und seitdem steht das Gebäude leer, ohne seine Maschinen.
+
+🎁 Bonus: Nur wenige Gebäude können ehrlich behaupten, Getreidemühle, Zuckerfabrik und Waffenwerkstatt gewesen zu sein. Diese stille Ruine am Bach hatte mehr Karrieren als die meisten Menschen.`,
     },
   },
   {
@@ -3860,6 +4147,11 @@ Lázně vyrostly kolem vápníkem bohatého pramene vytékajícího z místního
 浴场是围着一眼从本地石灰岩里流出的富钙泉水发展起来的。18世纪初，泉边建起了一座小礼拜堂，后来泉水被围进一个石窟，里面嵌着一块圣母浮雕。1760年，扬·安东宁·斯克林奇教授化验了泉水，宣布它有疗效，游客们有的从斯米霍夫坐马车来，有的坐火车到附近一个如今已经消失的小站。1879年的一次翻修，给浴场大楼定下了晚期古典主义的最终面貌。这里也并非总是一片祥和：1881年6月28日，捷克学生和德意志学生在客栈的餐厅里大打出手，这场斗殴被人们记作“胡赫莱之战”，是那个年代民族矛盾的一个小小缩影。到1900年前后，泉水的名声消退，浴场也关门了。二战后有几栋楼被拆除，剩下的成了受保护的遗址。
 
 🎁 彩蛋：19世纪捷克文学的大诗人雅罗斯拉夫·弗尔赫利茨基曾在这里租了一栋别墅避暑，还写下了一首《胡赫莱传说》。他在这里的日子后来又启发弗朗蒂谢克·科日克写出了小说《为了一点爱》，这座荒废的浴场就这样悄悄引出了一小段捷克文学史。`,
+      de: `Das Kuchelbad in einem bewaldeten Tal am südlichen Stadtrand von Prag war einst ein modischer Ort, um zur Kur zu fahren. Niemand konnte je beweisen, dass die Quelle irgendetwas heilte, aber fast zwei Jahrhunderte lang kamen die Prager trotzdem, wegen des Wassers, der Grotte und eines schönen Ausflugs.
+
+Das Bad entstand rund um eine kalkreiche Quelle, die aus dem örtlichen Kalkstein fließt. Anfang des 18. Jahrhunderts wurde neben ihr eine Kapelle gebaut, und später wurde die Quelle in einer Grotte mit einem Relief der Jungfrau Maria gefasst. 1760 analysierte Professor Jan Antonín Scrinci das Wasser und erklärte es für heilkräftig, und die Besucher kamen mit der Kutsche aus Smíchov oder mit dem Zug zu einer örtlichen Haltestelle, die es inzwischen nicht mehr gibt. Ein Umbau im Jahr 1879 gab dem Badehaus sein endgültiges spätklassizistisches Aussehen. Friedlich ging es nicht immer zu: Am 28. Juni 1881 prügelten sich tschechische und deutsche Studenten im Restaurant des Gasthauses, eine Rauferei, die als Kuchelbader Schlacht in Erinnerung blieb, ein kleines Zeichen der nationalen Spannungen jener Zeit. Um 1900 war der Ruf des Wassers verblasst, und das Bad schloss. Mehrere Gebäude wurden nach dem Zweiten Weltkrieg abgerissen, und was übrig ist, ist eine geschützte Ruine.
+
+🎁 Bonus: Der Dichter Jaroslav Vrchlický, einer der großen Namen der tschechischen Literatur des 19. Jahrhunderts, verbrachte hier seine Sommer in einer gemieteten Villa und schrieb das Gedicht Legenda chuchelská. Seine Aufenthalte inspirierten später František Kožíks Roman Za trochu lásky, und so stieß das verlassene Bad ganz leise eine kleine Kette tschechischer Literaturgeschichte an.`,
     },
   },
   {
@@ -3923,6 +4215,11 @@ Budova byla postavena roku 1742 jako prachárna francouzskou armádou, která te
 这栋建筑在1742年由法国军队作为火药库建成，那时正值奥地利王位继承战争，法军占领着布拉格。后来它成了附近石灰岩采石场的仓库。1847年，采石场主赫尔格特把它改成了一座小礼拜堂。至于原因，说法不一：一说是为了纪念他的女儿玛丽，一说是为了纪念在工作中丧生的采石工人。1900年后，埃毛斯修道院的本笃会修士以独特的博伊龙风格重新装饰了内部，壁画和马赛克出自维克托·弗尔斯特之手，其中有一句取自《耶利米哀歌》、写给过路人的拉丁文铭文。小礼拜堂在1903年重新祝圣，但从50年代起就在慢慢破败。
 
 🎁 彩蛋：那句铭文是对路上行人说的：“你们一切过路的人哪，要观看，有像这临到我的痛苦没有？”一栋起初用来存放炸药的建筑，最后却请过路的人停下脚步，想一想哀伤。`,
+      de: `Die Schmerzensmutterkapelle steht an der Zbraslavská zwischen Zlíchov und Malá Chuchle, unter den Kalksteinfelsen des Moldautals. Ihre Geschichte ist ungewöhnlich: Sie begann als Pulvermagazin, das französische Truppen während einer Belagerung Prags errichteten.
+
+Das Gebäude wurde 1742 als Pulvermagazin von der französischen Armee gebaut, die Prag damals im Österreichischen Erbfolgekrieg besetzt hielt. Später diente es den nahen Kalksteinbrüchen als Lager. 1847 ließ der Steinbruchbesitzer, ein Mann namens Herget, es in eine Kapelle umbauen. Warum, darüber gehen die Berichte auseinander: Nach dem einen ehrte er damit seine Tochter Marie, nach dem anderen gedachte er der Steinbrucharbeiter, die bei der Arbeit ums Leben gekommen waren. Nach 1900 gestalteten Benediktiner des Emmausklosters das Innere im unverwechselbaren Beuroner Stil neu, mit Malereien und Mosaiken von Viktor Foerster, darunter eine lateinische Inschrift aus den Klageliedern, die sich an Vorübergehende richtet. 1903 wurde die Kapelle erneut geweiht, doch seit den 1950er Jahren verfällt sie langsam.
+
+🎁 Bonus: Die Inschrift spricht die Reisenden auf der Straße an: „Ihr alle, die ihr vorübergeht, schaut und seht, ob ein Schmerz ist wie mein Schmerz.“ Ein Bau, der als Lager für Sprengstoff begann, bittet die Vorbeikommenden am Ende, innezuhalten und über die Trauer nachzudenken.`,
     },
   },
   {
@@ -3986,6 +4283,11 @@ Vyrostla v letech 1868 až 1872 podle návrhu architekta Ignáce Vojtěcha Ullma
 别墅于1868年至1872年间按照建筑师伊格纳茨·沃伊捷赫·乌尔曼的设计建成，安东宁·巴尔维蒂乌斯协助设计，他的兄弟、画家维克托·巴尔维蒂乌斯负责装饰。业主是小沃伊捷赫·兰纳，一位企业家，也是19世纪布拉格最了不起的艺术收藏家之一。别墅遵循意大利郊外别墅的范式：一座带塔楼和柱廊凉廊的房子，坐落在精心布置的园林中。屋内的会客厅绘满了希腊罗马神话壁画，其间夹着颂扬兰纳本人成就的寓意画。
 
 🎁 彩蛋：家族的财富没能长久。兰纳那批著名的艺术藏品在1909年至1910年前后于柏林被一件件拍卖掉，几年后别墅也卖了。几经易手之后，它在1948年被收归国有，从50年代起归捷克科学院所有，用来举办会议、典礼和接待客人，所以它至今仍在履行建造者最喜欢的那项用途：让来客大开眼界。`,
+      de: `Die Villa Lanna ist ein Sommersitz der Neorenaissance in Bubeneč, oft als erster echter Neorenaissancebau in Böhmen bezeichnet. Gebaut wurde sie für einen Industriellen, der ein schönes Landhaus wollte und einen würdigen Ort, um seine Kunstsammlung zu zeigen.
+
+Sie entstand zwischen 1868 und 1872 nach einem Entwurf des Architekten Ignác Vojtěch Ullmann, mit Unterstützung von Antonín Barvitius, während dessen Bruder, der Maler Viktor Barvitius, an der Ausschmückung arbeitete. Bauherr war Vojtěch Lanna der Jüngere, Unternehmer und einer der großen Kunstsammler im Prag des 19. Jahrhunderts. Die Villa folgt dem italienischen Vorbild der Vorstadtvilla: ein Haus mit Turm und Säulenloggia in einem Landschaftsgarten. Innen bedecken Wandbilder griechischer und römischer Mythen die Repräsentationsräume, gemischt mit Allegorien, die Lannas eigene Leistungen feiern.
+
+🎁 Bonus: Das Familienvermögen hielt nicht. Lannas berühmte Kunstsammlung wurde um 1909 und 1910 in Berlin Stück für Stück versteigert, und die Villa wurde wenige Jahre später verkauft. Nach mehreren Besitzern wurde sie 1948 verstaatlicht, und seit den 1950er-Jahren gehört sie der Tschechischen Akademie der Wissenschaften, die sie für Konferenzen, Feierlichkeiten und Gäste nutzt. So dient sie noch immer dem Zweck, den ihr Erbauer so liebte: Besucher zu beeindrucken.`,
     },
   },
   {
@@ -4044,6 +4346,11 @@ Když vyhrál soutěž na pomník Jana Husa na Staroměstském náměstí, uvěd
 赢得老城广场扬·胡斯纪念碑的设计竞赛后，沙隆意识到自己的工作室根本放不下那么大的作品。于是他自己设计了一座，有一个挑高的工作大厅，旁边连着住宅，1908年至1910年建成，并用他雕塑中那种梦幻而富有象征意味的风格加以装饰。这间工作室成了当时捷克艺术界的聚会场所：画家阿尔丰斯·穆夏、歌剧演唱家埃玛·德斯丁诺娃、小提琴家扬·库贝利克、作家阿洛伊斯·伊拉塞克和雅罗斯拉夫·弗尔赫利茨基，还有雕塑家弗朗蒂谢克·比莱克都来过这里。很久以后，工作室和家宅分开，归了国家，2001年美术学院把它买下修复，如今用来接待来自国外的访问艺术家和教师。
 
 🎁 彩蛋：据艺术家约瑟夫·瓦哈尔的回忆录记载，沙隆的圈子也按当时的风尚在这里举行过招魂会。所以，布拉格那座最著名的改革家扬·胡斯纪念碑成形的地方，说不定顺带还请过几回鬼魂。`,
+      de: `Das Šaloun-Atelier ist eine Jugendstilvilla mit Werkstatt in der Straße Slovenská in Vinohrady, die der Bildhauer Ladislav Šaloun aus einem sehr praktischen Grund baute: Sein altes Atelier war für ein Nationaldenkmal zu klein.
+
+Nachdem er den Wettbewerb für das Jan-Hus-Denkmal auf dem Altstädter Ring gewonnen hatte, wurde Šaloun klar, dass sein Atelier ein Werk dieser Größe niemals fassen würde. Also entwarf er sich ein eigenes, mit einer hohen Werkhalle und angeschlossener Wohnung, baute es von 1908 bis 1910 und schmückte es im verträumten, symbolistischen Stil seiner Skulpturen. Das Atelier wurde zum Treffpunkt der damaligen tschechischen Kunstwelt: Der Maler Alfons Mucha, die Opernsängerin Ema Destinnová, der Geiger Jan Kubelík, die Schriftsteller Alois Jirásek und Jaroslav Vrchlický und der Bildhauer František Bílek kamen hierher. Viel später wurde das Atelier vom Wohnhaus der Familie getrennt und ging an den Staat; 2001 kaufte es die Akademie der Bildenden Künste, restaurierte es und nutzt es heute für Gastkünstler und Lehrende aus dem Ausland.
+
+🎁 Bonus: Den Erinnerungen des Künstlers Josef Váchal zufolge hielt Šalouns Kreis hier, ganz nach der Mode der Zeit, auch spiritistische Sitzungen ab. Das Gebäude, in dem Prags berühmtestes Denkmal für den Reformator Jan Hus Gestalt annahm, erlebte also nebenbei vielleicht auch Séancen.`,
     },
   },
   {
@@ -4107,6 +4414,11 @@ Věž vznikla roku 1722 při jezuitském rozšiřování Klementina a od 50. let
 这座塔建于1722年，是耶稣会扩建克莱门蒂努姆的一部分，从18世纪50年代起，塔里设了一座真正的天文台，最初由数学家约瑟夫·斯特普林主持。塔里有一间子午线厅，一束阳光从小孔射进来，正午那一刻恰好越过地上的一条线。从1842年起，每到这一刻就有人站在回廊上挥动旗子，让布拉格人校准时钟，有几年城堡上还会鸣炮配合。这项服务在20世纪20年代被广播报时取代而结束，天文观测也搬到了城外的新天文台。
 
 🎁 彩蛋：克莱门蒂努姆从1775年起就从未间断地记录天气，这是世界上持续时间最长的气温观测序列之一。捷克新闻里说“布拉格有记录以来的最高气温”时，指的通常就是这座塔上的温度计。`,
+      de: `Der Astronomische Turm erhebt sich über dem Klementinum, dem riesigen ehemaligen Jesuitenkolleg in der Altstadt, rund 68 Meter hoch und gekrönt von einer Statue des Atlas, der das Himmelsgewölbe trägt. Fast zwei Jahrhunderte lang sagte er ganz Prag, wie spät es war, mit einem Sonnenstrahl, einer Fahne und eine Zeit lang auch mit einer Kanone.
+
+Der Turm wurde 1722 im Zuge der Erweiterung des Klementinums durch die Jesuiten errichtet, und ab den 1750er-Jahren beherbergte er eine echte Sternwarte, die zunächst der Mathematiker Joseph Stepling leitete. Im Inneren liegt der Meridiansaal, in dem ein schmaler Sonnenstrahl durch eine kleine Öffnung fiel und genau im Moment des Mittags eine Linie auf dem Boden kreuzte. Ab 1842 stand in diesem Augenblick ein Mann auf der Galerie und schwenkte eine Fahne, damit die Prager ihre Uhren stellen konnten, und einige Jahre lang feuerte zur Bekräftigung eine Kanone auf der Burg. Der Dienst endete in den 1920er-Jahren, als Zeitzeichen im Rundfunk ihn ablösten, und die Astronomie zog in eine neue Sternwarte außerhalb der Stadt.
+
+🎁 Bonus: Im Klementinum werden seit 1775 ohne Unterbrechung Wetterdaten aufgezeichnet, eine der längsten ununterbrochenen Temperaturmessreihen der Welt. Wenn tschechische Nachrichten eine „Rekordhitze in Prag seit Beginn der Aufzeichnungen“ melden, sind meistens die Thermometer dieses Turms gemeint.`,
     },
   },
   {
@@ -4165,6 +4477,11 @@ Ten kupec, městský radní Karel Leopold Bepta, kapli zaplatil sám a svěřil 
 这位商人，市议员卡雷尔·莱奥波德·贝普塔，自掏腰包建了这座小堂，并把它交给伊万隐修会的隐士照管，这个小小的修会没能熬过约瑟夫二世在18世纪80年代关闭修道院的浪潮。没了看管人，小堂慢慢破败。到1892年，它已近乎废墟，被划入米赫勒堂区，1908年做过一次局部修缮，却还是继续垮下去，一度甚至被列入拆除名单。
 
 🎁 彩蛋：救星来自意想不到的方向。1970年，布拉格小小的老天主教会接手了这座被遗弃的建筑，主要靠志愿者出力修复，1992年完成了全面重建。如今它仍是这个小教会的礼拜场所。商人口中的“乌合之众”早已不在，小堂却依然立着。`,
+      de: `Die Kapelle der Heiligen Familie ist eine kleine Barockkapelle von 1755 zwischen den Straßen des oberen Vinohrady und von Nusle, einst von Weinbergen umgeben. Gebaut wurde sie, weil ein wohlhabender Prager Kaufmann die Leute, die sein Land bearbeiteten, nach eigenen Worten für ein zügelloses und undiszipliniertes Pack hielt, das regelmäßig in die Kirche gehen müsse.
+
+Dieser Kaufmann, der Stadtrat Karel Leopold Bepta, bezahlte die Kapelle selbst und vertraute sie Einsiedlern des Ivanitenordens an, einer kleinen Gemeinschaft, die die Klosteraufhebungen Kaiser Josephs II. in den 1780er-Jahren nicht überlebte. Ohne ihre Hüter verfiel die Kapelle langsam. 1892 war sie eine Beinahe-Ruine, die der Pfarrei Michle zugeschlagen wurde; 1908 wurde sie teilweise repariert und zerfiel trotzdem weiter, und zeitweise war sie sogar zum Abriss vorgesehen.
+
+🎁 Bonus: Die Rettung kam von unerwarteter Seite. 1970 übernahm die kleine Prager Altkatholische Kirche das verlassene Gebäude und restaurierte es größtenteils mit freiwilligen Helfern; 1992 war die vollständige Rekonstruktion abgeschlossen. Bis heute dient es derselben kleinen Kirche als Gotteshaus. Das Pack des Kaufmanns ist längst fort, die Kapelle steht noch.`,
     },
   },
   {
@@ -4278,6 +4595,11 @@ Nový Svět začínal jako osada lidí, kteří sloužili na Pražském hradě, 
 “新世界”最初是在布拉格城堡当差的人住的地方，后来又成了城堡区最穷的人的聚居地。这里的居民没什么钱，就给房子起了气派的名字：金梨、金葡萄、金橡子、金狮鹫。如今看到的房子大多建于17和18世纪，是火灾和战乱之后重建的，周围的宫殿越盖越大，它们却一直保持着小小的个头。天文学家第谷·布拉赫曾在隔几户的金狮鹫之家住过一阵子。
 
 🎁 彩蛋：二战以后，一批艺术家搬进了这里的小公寓，其中很多人游离在官方艺术圈之外，新世界街也因此有了“布拉格的蒙马特”之称。如今金梨之家里开着一家老字号餐厅，一栋当年属于城堡区穷人的房子，现在端出的晚餐在附近数一数二。`,
+      de: `Das Haus zur Goldenen Birne und das Haus zur Goldenen Traube stehen nebeneinander in Nový Svět, einem krummen Gässchen mit kleinen Häusern, versteckt hinter dem Loreto, gleich unterhalb der Prager Burg. Es ist einer der malerischsten Winkel des Hradschins und einer der stillsten.
+
+Nový Svět, „Neue Welt“, begann als Siedlung der Leute, die auf der Prager Burg dienten, und später der ärmsten Bewohner des Hradschins. Sie hatten wenig Geld, also gaben sie ihren Häusern stattdessen prächtige Namen: Zur Goldenen Birne, Zur Goldenen Traube, Zur Goldenen Eichel, Zum Goldenen Greif. Die Häuser, die man heute sieht, stammen meist aus dem 17. und 18. Jahrhundert, nach Bränden und Kriegen wieder aufgebaut, und sie behielten ihr bescheidenes Maß, auch als ringsum die Paläste wuchsen. Der Astronom Tycho Brahe wohnte eine Zeit lang ein paar Türen weiter im Haus Zum Goldenen Greif.
+
+🎁 Bonus: Nach dem Zweiten Weltkrieg zogen Künstler, viele von ihnen abseits der offiziellen Szene, in die kleinen Wohnungen hier, und Nový Svět bekam den Ruf eines Prager Montmartre. Heute beherbergt die Goldene Birne ein alteingesessenes Restaurant, und so serviert ein Haus, das einst den Armen des Hradschins gehörte, einige der besseren Abendessen der Gegend.`,
     },
   },
   {
@@ -4451,6 +4773,11 @@ Dům má pozdně gotické jádro z počátku 15. století a v 16. století byl r
 这栋房子的核心是15世纪初的晚期哥特式建筑，16世纪改建成文艺复兴风格。约1600年前后，墙面上布满了密密麻麻的黑白五彩拉毛画：圣经和古典传说里的场景、狩猎图，还有罗马英雄穆基乌斯·斯凯沃拉，他平静地把手伸进火里，向敌人表明自己毫不畏惧。后来的巴洛克审美嫌这些画太花哨，叫人用白灰刷掉了，直到20世纪初的一次修复，这些画才重见天日。
 
 🎁 彩蛋：弗朗茨·卡夫卡小时候，在19世纪80至90年代和家人住在这里，他的三个妹妹都出生在这栋房子里。至于这个名字，谁也说不准它从何而来：最流行的说法是这里曾有一家卖细切烟丝的烟草店，那种烟丝叫“一分钟”。不管来历如何，对一栋紧挨着布拉格最著名的钟的房子来说，这个名字再贴切不过。`,
+      de: `Das Haus zur Minute steht direkt neben dem Altstädter Rathaus und seiner Astronomischen Uhr, und so laufen die meisten daran vorbei, den Blick nach oben auf die Uhr gerichtet. Schade eigentlich, denn seine schwarz-weiße Fassade ist praktisch ein in den Putz gekratzter Comic.
+
+Das Haus hat einen spätgotischen Kern aus dem frühen 15. Jahrhundert und wurde im 16. Jahrhundert im Renaissancestil umgebaut. Um 1600 wurden seine Wände mit dichten schwarz-weißen Sgraffiti bedeckt: Szenen aus der Bibel und aus antiken Sagen, Jagdszenen und der römische Held Mucius Scaevola, der seelenruhig die Hand ins Feuer hält, um seinem Feind zu zeigen, dass er keine Angst hat. Später fand der barocke Geschmack das alles zu unruhig und ließ es übertünchen, und erst eine Restaurierung im frühen 20. Jahrhundert legte die Bilder wieder frei.
+
+🎁 Bonus: Franz Kafka wohnte hier als Junge mit seiner Familie, in den 1880er- und 1890er-Jahren, und seine drei Schwestern kamen in diesem Haus zur Welt. Woher der Name stammt, weiß niemand so genau: Die beliebteste Erklärung verbindet ihn mit einem Tabakladen, der fein geschnittenen „Minuten“-Tabak verkaufte. Wie auch immer, für ein Haus neben der berühmtesten Uhr Prags ist es ein passender Name.`,
     },
   },
   {
@@ -4543,6 +4870,11 @@ Věž byla dokončena v 50. letech 18. století spolu s kostelem, ale patřila m
 钟楼在18世纪50年代与教堂一同完工，但它属于市镇而不属于教堂：它是小城区的市政钟楼和火警瞭望塔，看守人住在屋顶之上的高处，留意拥挤的街区上空有没有冒烟。共产党时代，这一切变了。国家安全局在塔顶附近设了一个观察哨，多年来用它监视小城广场周围的外国使馆，尤其是美国使馆，记录谁进谁出，给来访者拍照。
 
 🎁 彩蛋：国家安全局在布拉格各处的阁楼、塔楼和公寓里藏了许多这样的秘密观察哨。1989年后大多数被清空或被遗忘，可圣尼古拉钟楼里的这间连家具和设备都保存了下来，如今游客可以参观，这座巴洛克火警塔就此意外地成了一件冷战历史的遗物。更高处看守人的住所，则展示了这座塔最早的守护者们是怎么生活的。`,
+      de: `Der Glockenturm von St. Nikolaus erhebt sich neben der großen Kuppel der Nikolauskirche auf der Kleinseite. Wer seine Stufen hinaufsteigt, bekommt einen weiten Blick über die roten Dächer der Kleinseite, denselben Blick, für dessen Anstarren kommunistische Geheimpolizisten einst bezahlt wurden, Schicht um Schicht.
+
+Der Turm wurde in den 1750er-Jahren zusammen mit der Kirche fertiggestellt, gehörte aber der Stadt, nicht der Kirche: Er war der städtische Glockenturm und Feuerwachturm der Kleinseite, wo ein Türmer hoch über den Dächern wohnte und nach Rauch über dem dicht bebauten Viertel Ausschau hielt. In der kommunistischen Zeit änderte sich das. Die Staatssicherheit, die StB, richtete nahe der Turmspitze einen Beobachtungsposten ein und nutzte ihn jahrelang, um die ausländischen Botschaften rund um den Malostranské náměstí zu überwachen, vor allem die amerikanische; sie notierte, wer kam und ging, und fotografierte Besucher.
+
+🎁 Bonus: Die StB hatte viele solcher geheimen Beobachtungsposten, versteckt auf Dachböden, in Türmen und Wohnungen überall in Prag. Die meisten wurden nach 1989 geräumt oder vergessen, aber der Raum im Nikolausturm blieb samt Möbeln und Ausrüstung erhalten, und heute können Besucher ihn sehen, was den barocken Feuerwachturm zu einem unerwarteten Stück Geschichte des Kalten Krieges macht. Die Türmerwohnung weiter oben zeigt, wie die ersten Hüter des Turms lebten.`,
     },
   },
   {
@@ -4572,6 +4904,11 @@ Kaple patřila malostranským bosým karmelitánům, řádu, který od roku 1628
 礼拜堂原属小城区的赤足加尔默罗会，自1628年起，这个修会就在胜利圣母堂里照管着著名的布拉格圣婴像。修士们从17世纪上半叶起就拥有山坡上的这片花园，大概在18世纪上半叶建了这座小礼拜堂，作为远离山下朝圣人群的一处安静私密的去处。20世纪的大部分时间里，它在已经变成公共公园的花园里被冷落，直到21世纪头十年的一次修复才让它恢复了模样。周围的花园曾是总主教神学院的果园，如今是佩特任最安静的绿地之一，处处是斜坡草地、果树和望向城堡的景致。
 
 🎁 彩蛋：山下那尊著名的圣婴像有自己的衣橱：几十件小小的袍子，由世界各地的信徒寄来，按照教会节期更换。这座礼拜堂既没有袍子也没有人潮，敬奉的却是同一个小小的身影，算是这份享誉世界的敬礼一个安静的“分号”。`,
+      de: `Am Hang des Petřín, im Seminargarten, steht eine kleine ovale Barockkapelle, an der die meisten Leute einfach vorbeigehen. Die Jesulein-Kapelle ist dem Jesuskind geweiht, derselben Verehrung, die eine kleine Statue auf der nahen Kleinseite weltberühmt gemacht hat.
+
+Die Kapelle gehörte den Unbeschuhten Karmeliten der Kleinseite, dem Orden, der seit 1628 in der Kirche Maria vom Siege über die berühmte Statue des Prager Jesuleins wacht. Die Brüder besaßen diesen Garten am Hang seit der ersten Hälfte des 17. Jahrhunderts und bauten hier die kleine Kapelle, wahrscheinlich in der ersten Hälfte des 18. Jahrhunderts, als stillen privaten Rückzugsort abseits der Pilger unten. Einen Großteil des 20. Jahrhunderts stand sie vernachlässigt in einem Garten, der inzwischen zum öffentlichen Park geworden war, bis eine Restaurierung in den 2000er-Jahren sie wieder in Form brachte. Der Garten ringsum, einst der Obstgarten des erzbischöflichen Seminars, ist heute eine der ruhigsten grünen Ecken des Petřín, lauter abfallende Wiesen, Obstbäume und Blicke auf die Burg.
+
+🎁 Bonus: Die berühmte Statue unten am Hang hat einen eigenen Kleiderschrank: Dutzende winziger Gewänder, die Verehrer aus aller Welt geschickt haben und die nach dem Kirchenjahr gewechselt werden. Diese Kapelle bekommt weder Gewänder noch Menschenmassen, ist aber genau derselben kleinen Figur geweiht, eine stille Zweigstelle einer weltberühmten Verehrung.`,
     },
   },
   {
@@ -4601,6 +4938,11 @@ Nádraží leží uprostřed bývalého velkého průmyslového předměstí Pra
 车站坐落在当年布拉格最大的工业郊区中央。19世纪，斯米霍夫遍布工厂、啤酒厂和工人住宅，成了全城最繁忙的工人街区之一。1989年以后，安德尔一带几乎被推倒重来，变成了购物中心和玻璃办公楼的集中地，老工业区斯米霍夫大部分消失了。汽车站却留了下来。如今，开往周边地区和长途的大巴都从这里出发，每天学生、通勤族和旅客经由这里进出城市，除了赶车的人，几乎没人注意到它。
 
 🎁 彩蛋：隔壁热闹的安德尔，得名于一块画着天使的老门牌。这座不起眼的车站所在的地方，几百年间从门牌和工厂，一路变成了时刻表和购物中心。`,
+      de: `Na Knížecí ist ein Busbahnhof in Smíchov, direkt neben Anděl. Ja, ein ganz normaler Busbahnhof hat seine eigene Karte, denn in Prag steht selbst der Ort, an dem Regionalbusse zwischen zwei Fahrten warten, auf einer guten Geschichte.
+
+Der Busbahnhof liegt mitten in Prags einstiger großer Industrievorstadt. Im 19. Jahrhundert füllte sich Smíchov mit Fabriken, Brauereien und Arbeiterhäusern und wurde zu einem der geschäftigsten Arbeiterviertel der Stadt. Nach 1989 wurde die Gegend um Anděl fast von Grund auf zu einem Knotenpunkt aus Einkaufszentren und gläsernen Bürobauten umgebaut, und das alte industrielle Smíchov verschwand größtenteils. Der Busbahnhof blieb. Heute fahren hier Regional- und Fernbusse ab, und jeden Tag strömen Studenten, Pendler und Reisende durch ihn in die Stadt hinein und hinaus, meist unbemerkt von allen, die nicht gerade einen Bus nehmen.
+
+🎁 Bonus: Anděl, das belebte Viertel nebenan, ist nach einem alten Hauszeichen mit einem Engel benannt. Dieser unscheinbare Busbahnhof steht also an einem Ort, der es in ein paar Jahrhunderten von Hauszeichen und Fabriken zu Busfahrplänen und Einkaufszentren gebracht hat.`,
     },
   },
   {
@@ -4698,6 +5040,11 @@ V listopadu 1939, za nacistické okupace, se tu studenti sešli na pohřbu Jana 
 1939年11月，纳粹占领期间，学生们聚集在这里为扬·奥普莱塔尔送葬，他是一名医学生，在一次反占领示威中受了致命伤，送葬队伍最后变成了一场抗议。11月17日，德国人展开报复：九名学生领袖被处决，一千多名学生被送进萨克森豪森集中营，所有捷克大学被关闭，直到战争结束。五十年后，1989年11月17日，学生们又在阿尔贝托夫集合，参加一场经官方批准、纪念1939年的游行。他们从这里出发前往市中心，在民族大道遭到防暴警察殴打，几周之内，共产党政权就倒台了。这就是天鹅绒革命的开端。
 
 🎁 彩蛋：11月17日如今是捷克和斯洛伐克的法定假日“为自由和民主而斗争日”，每年人们都会再来阿尔贝托夫聚会。如今匆匆赶去实验室的学生们，大多更操心的是考试，而这或许正是当年游行的人们为之奋斗的东西。`,
+      de: `Albertov ist eine steile Straße, gesäumt von naturwissenschaftlichen Gebäuden der Karls-Universität, in denen seit weit über einem Jahrhundert Chemiker, Biologen und Geologen studieren. Der Campus Albertov sieht aus wie ein ganz gewöhnlicher Campus, doch zweimal im 20. Jahrhundert veränderten die Menschenmengen, die sich hier versammelten, die Geschichte des Landes.
+
+Im November 1939, während der nationalsozialistischen Besatzung, kamen hier Studenten zur Beerdigung von Jan Opletal zusammen, einem Medizinstudenten, der bei einer Demonstration gegen die Besatzung tödlich verwundet worden war, und der Trauerzug wurde zum Protest. Am 17. November schlugen die Deutschen zurück: Neun Studentenführer wurden hingerichtet, mehr als tausend Studenten ins Konzentrationslager Sachsenhausen verschleppt und sämtliche tschechischen Hochschulen für den Rest des Krieges geschlossen. Fünfzig Jahre später, am 17. November 1989, versammelten sich Studenten erneut am Albertov, zu einem offiziell genehmigten Marsch zum Gedenken an 1939. Von hier zogen sie Richtung Innenstadt, wurden auf der Národní třída von der Bereitschaftspolizei niedergeknüppelt, und binnen weniger Wochen war das kommunistische Regime gestürzt. Es war der Beginn der Samtenen Revolution.
+
+🎁 Bonus: Der 17. November ist heute in Tschechien und der Slowakei ein Feiertag, der Tag des Kampfes für Freiheit und Demokratie, und jedes Jahr versammeln sich die Menschen wieder am Albertov. Die meisten Studenten, die heute hier zu ihren Laboren eilen, sorgen sich eher um ihre Prüfungen, und vielleicht ist genau das, wofür die Demonstranten damals kämpften.`,
     },
   },
   {
@@ -4861,6 +5208,11 @@ Dokud reformy roku 1770 nezavedly v habsburských zemích čísla domů, oriento
 直到1770年的改革在哈布斯堡领地推行门牌号之前，布拉格人都是靠这些标志认路的：这儿一个金天使，那儿一只黑鹰，巷子里再往前走是小人之家。找一个地址，就得记住哪个标志对应哪栋房子。在一个大多数人很少走出自己街区的城市里，这套办法还算好用，可对送信的人来说就麻烦多了。
 
 🎁 彩蛋：门牌号普及以后，许多标志被凿掉、刷掉，或者干脆被人遗忘了。留存下来的那些，成了一座座无心插柳的小博物馆，记录着官僚到来之前这座城市怎样认路，而且大多数房名至今仍和门牌号一起用着。`,
+      de: `Das Haus zu den Männlein verdankt seinen fröhlichen, leicht seltsamen Namen den kleinen Figuren auf seinem alten Hauszeichen. Es steht in den Gassen der Altstadt knapp südlich des Altstädter Rings, eines von vielen Häusern hier, die man an einem Bild erkannte, lange bevor sie eine Nummer bekamen.
+
+Bis die Reformen von 1770 in den habsburgischen Ländern Hausnummern einführten, orientierten sich die Prager an solchen Zeichen: hier ein goldener Engel, dort ein schwarzer Adler, die Männlein gleich ein Stück die Gasse hinunter. Eine Adresse zu finden hieß, sich zu merken, welches Zeichen zu welchem Haus gehörte. In einer Stadt, in der die meisten Menschen ihr eigenes Viertel selten verließen, klappte das ganz gut, deutlich weniger gut dagegen für jeden, der einen Brief zustellen wollte.
+
+🎁 Bonus: Als sich die Nummern durchsetzten, wurden viele Zeichen abgeschlagen, übermalt oder schlicht vergessen. Die erhaltenen sind kleine, zufällige Museen dafür, wie sich die Stadt zurechtfand, bevor die Bürokraten kamen, und die meisten Hausnamen sind neben den Nummern bis heute in Gebrauch.`,
     },
   },
   {
@@ -4895,6 +5247,11 @@ Prameny z let 1374 až 1405 dům nazývají „domem lékárníka Angela“. Byl
 1374年到1405年的文献把这栋房子叫作“药剂师安杰洛之家”。他是佛罗伦萨的植物学家和药剂师，为查理四世效力，据说新城一座有名的药草园也出自他手。房子本身比他还老：地窖是罗马式的，建于12世纪下半叶；哥特式的墙一直砌到二楼；院子里的侧翼有一座晚期哥特式星形拱顶，出自火药塔的建造者马捷·雷耶塞克之手。1994年，修复人员在一间大厅的墙上发现了14世纪40年代的壁画残片，画的是一个骑士故事。1482年到1891年间，这栋房子叫“天堂之家”，如今是波兰学院的所在地。
 
 🎁 彩蛋：有人喜欢把安杰洛和伏尼契手稿扯在一起，那本至今没人读懂的书后来出现在鲁道夫二世的宫廷里，不过谁也没能证明。确定的事情就没那么神秘了：几十年里，房子上一直挂着一块金色的“Ericsson”招牌，那是这家瑞典公司的布拉格代理在这里办公时留下的，在1978年的捷克电影里还能看到它。`,
+      de: `Jedes Haus am Malé náměstí hatte ein Zeichen, doch hinter dem Namen dieses Hauses steht ein echter Mensch. Der Engel war hier zunächst keine Gestalt mit Flügeln. Er war Angelo, ein Apotheker aus Florenz, der Arzneien für den Hof Karls IV. mischte.
+
+Urkunden von 1374 bis 1405 nennen das Gebäude „das Haus des Apothekers Angelo“. Er war ein florentinischer Botaniker und Apotheker im Dienst Karls IV., und ihm wird auch ein berühmter Kräutergarten in der Neustadt zugeschrieben. Das Haus ist älter als er. Seine Keller sind romanisch, aus der zweiten Hälfte des 12. Jahrhunderts, seine gotischen Mauern reichen bis ins zweite Obergeschoss, und der Hofflügel hat ein spätgotisches Sterngewölbe von Matěj Rejsek, dem Baumeister des Pulverturms. 1994 fanden Restauratoren an den Wänden eines Saals Fragmente von Wandmalereien aus den 1340er-Jahren, Szenen aus einer Rittergeschichte. Von 1482 bis 1891 hieß das Haus Zum Paradies, und heute hat dort das Polnische Institut seinen Sitz.
+
+🎁 Bonus: Manche bringen Angelo gern mit dem Voynich-Manuskript in Verbindung, dem unentzifferten Buch, das später am Hof Rudolfs II. auftauchte. Bewiesen hat das niemand. Sicher ist etwas weniger Geheimnisvolles: Jahrzehntelang hing am Haus ein goldener Ericsson-Schriftzug, ein Überbleibsel aus der Zeit, als hier die Prager Vertreter der schwedischen Firma arbeiteten, und man kann ihn noch in tschechischen Filmen von 1978 entdecken.`,
     },
   },
   {
@@ -5027,6 +5384,13 @@ Kolem roku 1900 patřila lékárna Maxi Fantovi a v patře pořádala jeho žena
 1900年前后，药房的主人是马克斯·范塔，他的妻子贝尔塔在楼上办了一个沙龙，布拉格说德语的知识分子在这里谈哲学、科学和艺术：弗朗茨·卡夫卡和马克斯·布罗德、弗朗茨·韦尔弗、胡戈·贝格曼，连鲁道夫·施泰纳都来过。1911到1912年，年轻的阿尔伯特·爱因斯坦在布拉格当了一年教授，他也来这里，和钢琴家奥蒂莉·纳格洛娃合奏小提琴二重奏；墙上有一块刻着他头像的纪念牌记着这件事。
 
 🎁 彩蛋：找找三楼阳台旁边的那个羊头。它断了一只角，有人说，这栋房子当初就是因此被错认成了独角兽。`,
+      de: `Das Haus zum Steinernen Lamm steht dort, wo die Celetná auf den Altstädter Ring trifft, und hat ein Namensproblem: Lange Zeit nannten es die meisten Leute „Zum Weißen Einhorn“. Hinter seiner Fassade lag im frühen 20. Jahrhundert eines der bemerkenswertesten Wohnzimmer Europas.
+
+Das Haus hat romanische Fundamente, und manche Historiker zählen es zu den ältesten Prags. Der Name „Zum Steinernen Lamm“ ist seit 1452 belegt, und das frühe Renaissanceportal stammt aus der Zeit um 1520. Im frühen 17. Jahrhundert gehörte es Václav Šťastný Pětipeský, einem der Direktoren, die Böhmen während des Aufstands gegen die Habsburger regierten; das dritte Stockwerk und der große Giebel stammen aus seiner Zeit. Später gab eine Apotheke, Zum Weißen Einhorn, dem Haus seinen zweiten Namen, und nach einem Brand im Mai 1945 mussten seine Innenräume neu aufgebaut werden.
+
+Um 1900 gehörte die Apotheke Max Fanta, und oben führte seine Frau Berta einen Salon, in dem Prags deutschsprachige Intellektuelle über Philosophie, Wissenschaft und Kunst diskutierten: Franz Kafka und Max Brod, Franz Werfel, Hugo Bergmann, sogar Rudolf Steiner. 1911 und 1912, während seines Jahres als Professor in Prag, kam auch der junge Albert Einstein und spielte Geigenduette mit der Pianistin Otýlie Nagelová; eine Gedenktafel mit seinem Kopf erinnert daran.
+
+🎁 Bonus: Suchen Sie den Widderkopf neben dem Balkon im zweiten Stock. Eines seiner Hörner ist abgebrochen, und manche sagen, genau deshalb habe man das Haus überhaupt erst für ein Einhorn gehalten.`,
     },
   },
   {
@@ -5164,6 +5528,13 @@ Po válce byla budova vrácena silně zdecimované pražské židovské obci, kt
 战后，大楼被归还给人数锐减的布拉格犹太社区，他们已经无力使用和维护它，于1950年把它卖给了捷克斯洛伐克胡斯派教会。此后它一直是一座胡斯派教堂，于是外墙上的大卫之星和里面的基督教礼拜，在一栋楼里讲完了整个20世纪的历史。
 
 🎁 彩蛋：大多数游客心目中的犹太布拉格，到约瑟夫城边上就止步了。卡林会堂提醒人们，犹太人的生活曾经遍布整座城市，一直延伸到郊区和工业城镇，那还是在这些地方成为布拉格之前很久的事。`,
+      de: `Die Karolinenthaler Synagoge steht in der Vítkova-Straße, ein romanisch-maurischer Bau von 1861, der den größten Teil seines Lebens unübersehbar und doch unbemerkt verbracht hat, weit weg von der Touristenroute der Synagogen in der Altstadt.
+
+Gebaut wurde sie für die jüdische Gemeinde von Karlín, damals eine selbständige Industriestadt mit Fabriken, Lagerhäusern und einem belebten Flusshafen, die erst 1922 Teil von Prag wurde. Viele der jüdischen Familien dort waren Kaufleute und Fabrikanten, denen es im Industrieboom von Karlín gut ergangen war. Um 1930 wurde das Innere im funktionalistischen Geist umgestaltet, und Gottesdienste fanden hier bis zum Zweiten Weltkrieg statt, der die Gemeinde vernichtete, die sie gebaut hatte.
+
+Nach dem Krieg wurde das Gebäude der stark geschrumpften Prager jüdischen Gemeinde zurückgegeben, die es weder nutzen noch erhalten konnte, und 1950 wurde es an die Tschechoslowakische Hussitische Kirche verkauft. Seitdem dient es als hussitische Kirche, und so erzählen der Davidstern außen und die christlichen Gottesdienste innen die ganze Geschichte des 20. Jahrhunderts in einem einzigen Gebäude.
+
+🎁 Bonus: Für die meisten Besucher endet das jüdische Prag am Rand der Josefstadt. Die Synagoge in Karlín erinnert daran, dass jüdisches Leben sich einst quer durch die ganze Stadt zog, bis in ihre Vororte und Industriestädte, lange bevor diese Städte zu Prag gehörten.`,
     },
   },
   {
@@ -5332,6 +5703,11 @@ Kaple sahá do 17. století a dnešní podobu dostala roku 1752. Sloužila lidem
 小教堂可以追溯到17世纪，1752年形成了现在的样子。它为周边居民服务，其中很多人在当时覆盖这片山坡的葡萄园里干活，大约一百年里它都是这一带唯一的教堂，直到1856年附近建起了更大的圣三一教堂。小教堂很朴素：长方形的殿堂，尽头是带小圣器室的后殿，简洁的立面两边是转角壁柱，山墙上开着一扇圆窗，屋顶上立着一座小钟塔。它在20世纪日渐破败，1999年经过精心修复，同年8月15日圣母升天节那天重新开放。
 
 🎁 彩蛋：早在克拉莫夫卡变成遛狗散步的公园之前，这片山坡上种满了葡萄。拐角处这座小教堂，是科希热当年那个葡萄酒村庄最后的见证之一。`,
+      de: `Die Mariä-Himmelfahrt-Kapelle ist eine kleine Barockkapelle an der Ecke der Straßen Plzeňská und Podbělohorská, am Rand des Parks Klamovka in Košíře. Sie ist das älteste Gotteshaus der Pfarrei Košíře.
+
+Die Kapelle reicht ins 17. Jahrhundert zurück und erhielt ihre heutige Gestalt 1752. Sie diente den Leuten der Umgebung, von denen viele in den Weinbergen arbeiteten, die damals diese Hänge bedeckten, und rund ein Jahrhundert lang war sie die einzige Kirche der Gegend, bis 1856 in der Nähe die größere Dreifaltigkeitskirche gebaut wurde. Die Kapelle ist bescheiden: ein rechteckiges Schiff mit einer Apsis und einer kleinen Sakristei, eine schlichte, von Eckpilastern gerahmte Fassade, ein Rundfenster im Giebel und ein kleiner Glockenturm auf dem Dach. Im 20. Jahrhundert verfiel sie, wurde 1999 sorgfältig restauriert und am 15. August desselben Jahres, dem Fest Mariä Himmelfahrt, wiedereröffnet.
+
+🎁 Bonus: Lange bevor die Klamovka ein Park für Hundebesitzer und Familien wurde, waren diese Hänge mit Reben bedeckt. Die kleine Kapelle an der Ecke ist eine der letzten Erinnerungen an das Weindorf, das Košíře einmal war.`,
     },
   },
   {
@@ -5395,6 +5771,11 @@ Most navrhli architekt Vlastislav Hofman a inženýr František Mencl a je pojme
 大桥由建筑师弗拉斯蒂斯拉夫·霍夫曼和工程师弗朗蒂谢克·门茨尔设计，以小说家阿洛伊斯·伊拉塞克命名，他就生活并逝世在桥头新城滨河路上的一栋房子里，如今他的雕像就立在那里。纳粹占领期间，大桥改以巴洛克建筑师丁岑霍费尔命名，战后恢复了伊拉塞克的名字。建桥时拆除了两岸一些较老的建筑，其中包括斯米霍夫一侧的一座巴洛克亭子。除了电车、汽车和行人，这座桥还载着过河的管道和电缆，是城市的市政管线通道之一。
 
 🎁 彩蛋：大桥新城一端立着跳舞的房子，那是弗兰克·盖里和弗拉多·米卢尼奇设计、1996年落成的扭动建筑，绰号“金格与弗雷德”。从斯米霍夫走过桥来，你能看到它最好的角度之一，背后山上就是布拉格城堡。`,
+      de: `Die Jirásek-Brücke überquert die Moldau zwischen dem Jiráskovo náměstí in der Neustadt und Smíchov, ein paar Schritte vom Tanzenden Haus entfernt. Sie ist eine nüchterne, elegante Betonbrücke mit sechs Bögen, erbaut zwischen 1929 und 1933.
+
+Entworfen haben sie der Architekt Vlastislav Hofman und der Ingenieur František Mencl, und benannt ist sie nach dem Romancier Alois Jirásek, der in einem Haus am Neustädter Ufer direkt an ihrem Ende lebte und starb; dort steht heute seine Statue. Während der NS-Besatzung wurde die Brücke nach dem Barockarchitekten Dientzenhofer umbenannt und erhielt nach dem Krieg Jiráseks Namen zurück. Für ihren Bau mussten ältere Gebäude an den Ufern weichen, darunter ein barocker Pavillon auf der Smíchover Seite. Neben Straßenbahnen, Autos und Fußgängern führt die Brücke auch Rohre und Kabel über den Fluss und dient als einer der Versorgungskorridore der Stadt.
+
+🎁 Bonus: Am Neustädter Ende der Brücke steht das Tanzende Haus, der geschwungene Bau von Frank Gehry und Vlado Milunić, 1996 fertiggestellt und „Ginger und Fred“ genannt. Wer von Smíchov herüberläuft, hat einen der besten Blicke darauf, mit der Prager Burg auf dem Hügel im Rücken.`,
     },
   },
   {
@@ -5424,6 +5805,11 @@ Navrhl ho architekt Mečislav Petrů s inženýry Františkem Menclem a Aloisem 
 大桥由建筑师梅奇斯拉夫·佩特鲁和工程师弗朗蒂谢克·门茨尔、阿洛伊斯·诺维设计。1911年开始修桥墩，1914年3月11日通车，收尾工程一直持续到1916年。它是以哈布斯堡皇位继承人弗朗茨·斐迪南大公命名的。通车还不到四个月，大公就在萨拉热窝遇刺，第一次世界大战随之爆发。整个战争期间，大桥一直顶着他的名字。直到1920年，在新成立的捷克斯洛伐克，它才改以画家约瑟夫·马内斯命名，这个选择安全多了。
 
 🎁 彩蛋：也就是说，有两年时间，工人们还在给一座以某人命名的桥收尾，而正是此人的死点燃了席卷欧洲的战火。如今从桥上能看到查理大桥和城堡最好的景色之一，却几乎没人记得它最初叫什么。`,
+      de: `Die Mánes-Brücke überquert die Moldau zwischen dem Rudolfinum auf der Altstädter Seite und der Kleinseite. Sie ist eine ansehnliche Betonbrücke mit vier Bögen, 1914 eröffnet, und sie begann ihr Leben mit einem der unglücklichsten Namen Prags.
+
+Entworfen wurde sie vom Architekten Mečislav Petrů gemeinsam mit den Ingenieuren František Mencl und Alois Nový. Die Arbeiten an den Pfeilern begannen 1911, am 11. März 1914 wurde die Brücke für den Verkehr freigegeben, und die letzten Arbeiten zogen sich bis 1916 hin. Benannt wurde sie nach Erzherzog Franz Ferdinand, dem Thronfolger der Habsburger. Keine vier Monate nach der Eröffnung wurde der Erzherzog in Sarajevo erschossen, und der Erste Weltkrieg begann. Die Brücke behielt seinen Namen den ganzen Krieg über. Erst 1920, in der neuen Tschechoslowakei, wurde sie nach dem Maler Josef Mánes umbenannt, eine weitaus sicherere Wahl.
+
+🎁 Bonus: Das heißt, dass Arbeiter zwei Jahre lang noch letzte Hand an eine Brücke legten, die nach dem Mann benannt war, dessen Tod den Krieg ausgelöst hatte, der gerade in ganz Europa tobte. Heute bietet sie einen der schönsten Blicke auf die Karlsbrücke und die Burg, und kaum jemand erinnert sich, nach wem sie zuerst benannt war.`,
     },
   },
   {
@@ -5529,6 +5915,11 @@ Společnost Srdce Ježíšova, založená ve Francii na počátku 19. století, 
 圣心会于19世纪初创立于法国，在欧洲各地开办精英女子学校，在斯米霍夫这里，她们教贵族和富裕人家的女儿学习宗教和语言。修院建于1882年至1884年，中央是一座新哥特式教堂。一战后修女们离开了，建筑归了国家，先后用作邮政管理机构和邮政博物馆。
 
 🎁 彩蛋：从90年代末起，这片建筑归私人所有，里面的空间出租给企业活动、拍卖会和时装秀。斯米霍夫的这类修道院多得出奇，本笃会的圣加百列修道院就在不远处，两者一起讲述了19世纪天主教复兴的故事，正是这场复兴把修会重新带进了这个蓬勃发展的工业郊区。`,
+      de: `Das Kloster Sacré Coeur ist eine klassizistische Anlage mit einer neugotischen Kirche am Hang von Smíchov, erbaut in den 1880er-Jahren von einem französischen Frauenorden, der sich der Mädchenbildung verschrieben hatte. Heute dient sie ausgerechnet Hochzeiten, Auktionen und Modenschauen.
+
+Die Gesellschaft vom Heiligsten Herzen Jesu, Anfang des 19. Jahrhunderts in Frankreich gegründet, führte in ganz Europa exklusive Mädchenschulen, und hier in Smíchov erzog sie die Töchter adliger und wohlhabender Familien in Religion und Sprachen. Das Kloster wurde zwischen 1882 und 1884 erbaut, mit einer Kirche im neugotischen Stil in seiner Mitte. Nach dem Ersten Weltkrieg zogen die Nonnen fort, und die Gebäude gingen an den Staat, der sie für die Postverwaltung und später für das Postmuseum nutzte.
+
+🎁 Bonus: Seit Ende der 1990er-Jahre ist die Anlage in privater Hand, und ihre Räume werden heute für Firmenveranstaltungen, Auktionen und Laufstegshows vermietet. Smíchov ist ungewöhnlich reich an solchen Klöstern, das benediktinische St. Gabriel liegt nur ein paar Schritte entfernt, und zusammen erzählen die beiden von der katholischen Erneuerung des 19. Jahrhunderts, die Orden zurück in diese boomende Industrievorstadt brachte.`,
     },
   },
   {
@@ -5592,6 +5983,11 @@ Hřbitov byl založen roku 1680 za morové epidemie jako pohřebiště obětí n
 公墓建于1680年瘟疫流行期间，用来安葬病死的人。18世纪80年代约瑟夫二世皇帝禁止在城内下葬后，它在1787年重新启用，成为小城、城堡区、斯米霍夫和科希热的主要公墓，为它们服务了大约一百年，直到1884年停止接收新的安葬。那些年里，这里葬满了市民、学者、艺术家和社会名流，还有古典主义和帝政风格的墓碑，本身就是艺术品。整个20世纪公墓都被冷落，但一个公民协会多年来一直在努力修复它。
 
 🎁 彩蛋：如今走在这里的小路上，与其说是参观旅游景点，不如说是无意中闯进了布拉格历史上被遗忘的一章。一个最初为瘟疫死者匆忙开辟的墓地，两个世纪后成了一座19世纪墓葬艺术的露天画廊。`,
+      de: `Der Kleinseitner Friedhof liegt in Smíchov, am Rand von Košíře, direkt neben einer verkehrsreichen Straße, und ist einer der stimmungsvollsten alten Friedhöfe Prags. Seine zugewachsenen Wege säumen schöne Grabsteine und Skulpturen des 19. Jahrhunderts, viele davon von führenden Künstlern ihrer Zeit.
+
+Der Friedhof wurde 1680 während einer Pestepidemie als Begräbnisplatz für die Opfer der Seuche angelegt. Nachdem Kaiser Joseph II. in den 1780er-Jahren Bestattungen innerhalb der Stadt verboten hatte, wurde er 1787 als Hauptfriedhof für Kleinseite, Hradschin, Smíchov und Košíře wiedereröffnet und diente ihnen rund ein Jahrhundert lang, bis er 1884 für neue Bestattungen geschlossen wurde. In diesen Jahren füllte er sich mit den Gräbern von Bürgern, Gelehrten, Künstlern und Persönlichkeiten des öffentlichen Lebens und mit Grabsteinen im Stil des Klassizismus und des Empire, die für sich genommen Kunstwerke sind. Im 20. Jahrhundert verwahrloste der Friedhof, doch ein Bürgerverein arbeitet seit Jahren an seiner Wiederherstellung.
+
+🎁 Bonus: Ein Spaziergang über seine Wege fühlt sich heute weniger wie der Besuch einer Sehenswürdigkeit an als wie das zufällige Stolpern in ein vergessenes Kapitel der Prager Geschichte. Ein Ort, der als hastig angelegter Begräbnisplatz für Pestopfer begann, wurde zwei Jahrhunderte später zu einer Freiluftgalerie der Grabkunst des 19. Jahrhunderts.`,
     },
   },
   {
@@ -5621,6 +6017,11 @@ Letohrádek byl postaven ve 20. a na počátku 30. let 19. století pro rod Kins
 夏宫在19世纪20年代到30年代初为金斯基家族建造，由维也纳建筑师海因里希·科赫设计，是一座带柱廊的单层建筑，坐落在顺山坡而上的风景园中。20世纪初它成了民族志藏品的家，这批藏品是欧洲同类收藏中最大的之一，涵盖了从17世纪到20世纪的捷克乡村生活。长期关闭之后，建筑在2005年以“缪斯殿”的名字重新开放。展览展示民族服饰、家具、农具，以及与风俗、节日和信仰有关的物件，夏天博物馆还在花园里举办民间手工艺集市和表演。
 
 🎁 彩蛋：这栋建筑里藏着一种淡淡的反讽：一座为波希米亚最显赫的贵族家族之一修建的夏宫，如今照看着的，却是曾在贵族庄园上劳作的乡民们的刺绣服饰、彩绘箱子和农具。历史总爱给建筑换上新的观众。`,
+      de: `Das Kinsky-Sommerpalais steht im Kinsky-Garten an den Hängen des Petřín in Smíchov. Es ist eine elegante Villa im Empirestil, in der heute das Ethnographische Museum des Nationalmuseums mit seinen Sammlungen tschechischer Volkskultur untergebracht ist.
+
+Das Sommerpalais wurde in den 1820er und frühen 1830er Jahren für die Familie Kinsky nach Plänen des Wiener Architekten Heinrich Koch errichtet, ein eingeschossiger Bau mit Säulenportikus in einem Landschaftsgarten, der den Hang hinaufsteigt. Anfang des 20. Jahrhunderts wurde es zur Heimat der ethnographischen Sammlungen, die zu den größten ihrer Art in Europa gehören und das tschechische Landleben vom 17. bis zum 20. Jahrhundert abdecken. Nach langer Schließung öffnete das Gebäude 2005 wieder unter dem Namen Musaion. Die Ausstellungen zeigen Trachten, Möbel, landwirtschaftliche Geräte und Gegenstände, die mit Bräuchen, Festen und Glauben verbunden sind, und im Sommer veranstaltet das Museum im Garten Volkshandwerksmärkte und Aufführungen.
+
+🎁 Bonus: In diesem Gebäude steckt eine leise Ironie: Ein Sommersitz, gebaut für eine der vornehmsten Adelsfamilien Böhmens, hütet heute die bestickten Trachten, bemalten Truhen und Werkzeuge der Landbevölkerung, die einst auf adligen Gütern arbeitete. Die Geschichte hat die Angewohnheit, Gebäuden ein neues Publikum zu verschaffen.`,
     },
   },
   {
@@ -5650,6 +6051,11 @@ Roku 1906 rozhodla městská rada postavit na náměstí velký společenský d�
 1906年，市议会决定在广场上盖一座宏伟的社交会馆，选址是一座旧植物园，它在1890年伏尔塔瓦河大洪水中被毁。建筑师阿洛伊斯·琴斯基设计了一栋专为社交而生的楼：两家餐厅、一家咖啡馆、一间台球室、几间供国际象棋和读书会使用的房间、一座举办舞会和音乐会的大厅，还有一条用电自动计瓶的保龄球道，在当时可是新鲜玩意儿。会馆于1908年开业。斯米霍夫这座繁荣的工业城市直到1922年才并入大布拉格，所以在最初那些年里，国民会馆是一座独立城市的骄傲，而那座城市很快就不再独立了。
 
 🎁 彩蛋：19、20世纪之交，捷克各地都建起了“国民会馆”，作为捷克社团聚会的地方，那时公共生活的很大一部分还是说德语的。斯米霍夫这座是其中最豪华的之一，自1958年起受文物保护。`,
+      de: `Das Nationalhaus Smichow ist ein prachtvoller Jugendstil-Gesellschaftspalast am Hauptplatz von Smíchov, dem heutigen Náměstí 14. října. Es entstand, als Smíchov noch eine stolze eigenständige Stadt war, und sollte genau das zeigen.
+
+1906 beschloss der Stadtrat, am Platz ein großes Gesellschaftshaus zu errichten, auf dem Gelände eines ehemaligen botanischen Gartens, den ein großes Moldauhochwasser 1890 verwüstet hatte. Der Architekt Alois Čenský lieferte ein Gebäude wie geschaffen für Geselligkeit: zwei Restaurants, ein Café, ein Billardzimmer, Räume für Schach- und Lesevereine, einen Saal für Bälle und Konzerte und eine Kegelbahn mit elektrischer Kegelzählung, damals eine echte Neuheit. Eröffnet wurde es 1908. Smíchov, eine aufstrebende Industriestadt, kam erst 1922 zu Groß-Prag, und so war das Nationalhaus in seinen ersten Jahren der Stolz einer unabhängigen Stadt, die als solche bald nicht mehr existierte.
+
+🎁 Bonus: „Nationalhäuser“ wurden um die Wende zum 20. Jahrhundert überall in den böhmischen Ländern gebaut, als Treffpunkte tschechischer Klubs und Vereine in einer Zeit, in der ein großer Teil des öffentlichen Lebens noch deutschsprachig war. Das in Smíchov gehört zu den prunkvollsten und steht seit 1958 unter Denkmalschutz.`,
     },
   },
   {
@@ -5708,6 +6114,11 @@ Vytesal ji roku 1689 sochař Jeroným Kohl pro zahradu hraběte Jana Jiřího J�
 喷泉由雕塑家耶罗尼姆·科尔在1689年为扬·伊日·约阿希姆·斯拉瓦塔伯爵的花园雕刻，三只熊直接取自斯拉瓦塔家族的纹章。喷泉不止搬过一次家。1894年它被安放在斯米霍夫的金斯基广场，可1945年后那个位置被苏军坦克纪念碑占了，喷泉只好再次搬到如今公园里的位置。1964年起它作为文物受到保护。这些年来它没少遭人破坏，2006年的一次修缮给尼普顿换了新的三叉戟，还在喷泉周围立起了带铁链的护栏桩。
 
 🎁 彩蛋：尼普顿占了最高处，名字却归了熊。这是很布拉格的安排：气派的神话人物站在聚光灯下，真正的故事，在这里是一个贵族家族的纹章，却藏在下面的细节里。`,
+      de: `Der Bärenbrunnen ist ein frühbarocker Brunnen im Park am Náměstí 14. října in Smíchov. Oben steht Neptun mit seinem Dreizack, doch benannt ist der Brunnen nach den drei Bären rund um die Mittelsäule, die aufrecht stehen und einander an den Tatzen halten.
+
+Der Bildhauer Jeroným Kohl schuf ihn 1689 für den Garten des Grafen Jan Jiří Jáchym Slawata, und die Bären stammen direkt aus dem Wappen der Slawata. Der Brunnen ist mehr als einmal umgezogen. 1894 wurde er am Náměstí Kinských in Smíchov aufgestellt, doch nach 1945 nahm diesen Platz das Panzerdenkmal der Sowjetarmee ein, und der Brunnen wurde erneut versetzt, an seinen heutigen Standort im Park. Seit 1964 steht er als Kulturdenkmal unter Schutz. Im Lauf der Jahre litt er unter Vandalismus, und bei einer Reparatur 2006 bekam Neptun einen neuen Dreizack, und der Brunnen wurde mit Schutzpfosten und Ketten umgeben.
+
+🎁 Bonus: Neptun bekommt den obersten Platz, die Bären bekommen den Namen. Eine sehr Prager Aufteilung: Die große mythologische Figur steht im Rampenlicht, während sich die eigentliche Geschichte, in diesem Fall das Wappen einer Adelsfamilie, in den Details weiter unten versteckt.`,
     },
   },
   {
@@ -5821,6 +6232,11 @@ Navrhl ho kolektiv vedený architektem Josefem Polákem v odvážném, prostém 
 它由建筑师约瑟夫·波拉克领导的团队设计，采用60年代末大胆而朴素的现代主义风格，二十多层的清水混凝土楼体高高矗立在卡林低矮的街道之上。这类酒店是为日益增多的外国游客而建的，国家很乐意招揽他们来赚取外汇，而它那个运动味十足的名字，正合它规划时那几年的乐观情绪。它的历史也有黑暗的一章：1995年酒店发生火灾，夺去了八条生命，是布拉格现代史上死亡最惨重的酒店火灾之一。经过彻底重建后，酒店重新开业，至今仍在营业。
 
 🎁 彩蛋：对许多布拉格人来说，奥林匹克酒店与其说是目的地，不如说是个地标，就是你从卡林高架桥或维特科夫山上看到的那栋高楼。在它朴素的立面后面，一代又一代的旅游团、运动队和商务旅客在布拉格度过了第一夜，大多对这栋楼的故事一无所知。`,
+      de: `Das Hotel Olympik ist eine hohe Betonscheibe von einem Hotel in Karlín, nahe der Metrostation Invalidovna. Ende der 1960er-Jahre gebaut und Anfang der 1970er-Jahre eröffnet, gehörte es eine Zeit lang zu den größten Hotels der Tschechoslowakei.
+
+Entworfen hat es ein Team unter Leitung des Architekten Josef Polák im kühnen, schlichten Stil der Moderne der späten 1960er-Jahre: ein roher Betonblock mit mehr als zwanzig Stockwerken, der sich über die niedrigen Straßen von Karlín erhebt. Hotels wie dieses wurden für die wachsende Zahl ausländischer Besucher gebaut, die der Staat wegen ihrer harten Devisen gern anlockte, und der sportliche Name passte zur optimistischen Stimmung der Jahre, in denen es geplant wurde. Seine Geschichte hat auch ein dunkles Kapitel: 1995 brach im Hotel ein Brand aus, der acht Menschenleben forderte, einer der verheerendsten Hotelbrände im modernen Prag. Nach einem gründlichen Umbau öffnete das Hotel wieder, und es ist bis heute in Betrieb.
+
+🎁 Bonus: Für viele Prager ist das Olympik weniger ein Ziel als ein Orientierungspunkt, der hohe Block, den man vom Karlíner Viadukt oder vom Vítkov aus sieht. Hinter seiner schlichten Fassade haben Generationen von Reisegruppen, Sportmannschaften und Geschäftsreisenden ihre erste Nacht in Prag verbracht, meist ohne etwas von der Geschichte des Gebäudes zu wissen.`,
     },
   },
   {
@@ -5850,6 +6266,11 @@ Navrhlo ji dánské studio Schmidt Hammer Lassen, autoři přístavby Královsk�
 大楼由丹麦的施密特·哈默·拉森事务所设计，哥本哈根皇家图书馆的扩建部分“黑钻石”就出自他们之手。外墙贴着白色花岗岩，有大约两万平方米的办公空间和几千平方米的商店与服务设施，全都围绕着带水景和绿植的中庭布置。部分办公楼层像阳台一样悬浮在空中。它获得了德国可持续建筑认证DGNB的最高级铂金认证，这项认证不只看能耗，还看整体设计的质量。
 
 🎁 彩蛋：它以世界上流量最大的河流命名，而窗外流过的伏尔塔瓦河，在这一点上完全望尘莫及。不过“河城”起名从来就不讲地理：街那头的多瑙河大厦和尼罗河大厦也有一模一样的问题，谁都没当回事。`,
+      de: `Amazon Court ist ein Bürogebäude in Karlín, das dritte fertiggestellte im Komplex River City Prague, eröffnet 2009. Es umschließt ein Atrium, so groß und grün, dass es weniger wie eine Eingangshalle wirkt als wie ein Park unter einem Glasdach, mit Gärten und Terrassen, die über dem offenen Raum hängen.
+
+Entworfen hat es das dänische Büro Schmidt Hammer Lassen, die Architekten des „Schwarzen Diamanten“, des Erweiterungsbaus der Königlichen Bibliothek in Kopenhagen. Das Gebäude ist mit weißem Granit verkleidet und hat rund 20.000 Quadratmeter Büros sowie ein paar tausend Quadratmeter für Geschäfte und Dienstleistungen, alles um das zentrale Atrium mit Wasserspielen und Grün angeordnet. Teile der Bürogeschosse scheinen wie Balkone über der Leere zu schweben. Es erhielt die höchste Auszeichnung in Platin der DGNB, der deutschen Nachhaltigkeitszertifizierung, die nicht nur den Energieverbrauch bewertet, sondern die Qualität des Entwurfs als Ganzes.
+
+🎁 Bonus: Benannt ist es nach dem wasserreichsten Fluss der Welt, ein Titel, auf den die Moldau direkt vor seinen Fenstern nicht im Entferntesten Anspruch erheben kann. Um Geografie ging es bei der Namensgebung von River City allerdings nie: Danube House und Nile House ein Stück die Straße hinunter haben genau dasselbe Problem, und keines von ihnen scheint sich daran zu stören.`,
     },
   },
   {
@@ -6070,6 +6491,13 @@ A to území má svou minulost. Ostrov nese jméno po Josefu Rohanovi, truhlář
 而这片场地有它的来历。岛名来自木匠约瑟夫·罗汉，1850年后这片地归他所有，当时隔壁的卡林港每年要停靠多达280艘船。1920年代伏尔塔瓦河整治时，它和相邻的利本岛连成了一片，旧河汊则在1950年代被填平。1967年到2006年，这里是地铁建设公司修建布拉格地铁的基地，有生产车间、混凝土搅拌站、锯木厂和工人宿舍，后来又成了非正式的垃圾场。如今一头的罗汉城街区正在拔地而起，其余地方规划了一座能容纳洪水的大公园，这正是这座门当初要让人看到的变化。
 
 🎁 彩蛋：这座门原本设计成临时的，是节日里只打算用一个夏天的道具。而它指向的那个街区，计划要建大约二十年。`,
+      de: `Willkommen am Tor zur Rohaninsel, einem hölzernen Torbau am Rand einer großen Flusswiese. Links und rechts davon gibt es keine Mauer und nichts zum Abschließen. Es ist eine Tür zu einem Viertel, das es, als das Tor aufgestellt wurde, noch gar nicht gab.
+
+Das Tor entstand im Juni 2018 für das Landscape Festival Praha, das in jenem Sommer Štvanice, Karlín und Žižkov mit temporären Installationen füllte. Die Architekten von H3T, einem Studio, das für seine temporären Bauten bekannt ist und sie oft mit eigenen Händen errichtet, nannten es das imaginäre Tor zur neuen Rohaninsel. Gebaut ist es in ihrem System Iva©: schlanke Holzteile, mit einfachen Verbindern zusammengefügt, leicht genug, um schnell aufgebaut und wieder abgebaut zu werden. Man kann auf eine Aussichtsplattform obendrauf steigen und das ganze Gelände überblicken.
+
+Und das Gelände hat eine Vergangenheit. Die Insel ist nach Josef Rohan benannt, einem Zimmermann, dem das Land nach 1850 gehörte, als der benachbarte Karlíner Flusshafen bis zu 280 Schiffe im Jahr abfertigte. Bei der Moldauregulierung in den 1920er-Jahren wurde sie mit der benachbarten Libeňer Insel verbunden, und der alte Flussarm wurde in den 1950er-Jahren zugeschüttet. Von 1967 bis 2006 diente das Gelände Metrostav als Basis für den Bau der Prager Metro, mit Produktionshallen, einem Betonwerk, einem Sägewerk und Arbeiterunterkünften, und später als inoffizielle Müllkippe. Jetzt wächst an einem Ende das Viertel Rohan City, und auf dem Rest ist ein großer, hochwassertauglicher Park geplant: genau der Wandel, den das Tor zeigen sollte.
+
+🎁 Bonus: Das Tor war als vorübergehend gedacht, als Festivalrequisite für einen einzigen Sommer. Für das Viertel, auf das es zeigte, waren rund zwanzig Jahre eingeplant.`,
     },
   },
   {
@@ -6196,6 +6624,11 @@ Od 60. let 19. století to bylo prostě Kostelní náměstí, podle starého kos
 从19世纪60年代起，它就叫“教堂广场”，得名于从中世纪起就立在这里的圣斐理伯及圣雅各伯老教堂，直到19世纪30年代，教堂周围还有自己的墓地。斯米霍夫发展成大工业城镇后，这座教堂太小了，1891年被拆除，最后一台弥撒在10月12日举行，两周后拆迁队就来了。取而代之的是一个带木头摊亭的市场。1895年广场改了名，1920年才用上现在的名字，纪念作家兼记者雅库布·阿尔贝斯。
 
 🎁 彩蛋：阿尔贝斯1840年生于斯米霍夫，一辈子都住在这里，写的是社会不公和穷人的艰辛生活。他还发明了自己的文体“罗曼内托”，一种篇幅短小的小说，情节神秘，看似超自然，最后却得到合乎理性的解释。他的纪念像从1964年起就立在这个广场上，就在他笔下的街区中央。`,
+      de: `Der Arbesplatz ist ein ruhiger, parkartiger Platz in Smíchov. Er hat in anderthalb Jahrhunderten dreimal den Namen gewechselt, die Kirche, die hier einst stand, ist längst verschwunden, und der Schriftsteller, nach dem er heute benannt ist, wurde nur ein paar Straßen entfernt geboren, lebte dort und starb dort.
+
+Ab den 1860er Jahren hieß er schlicht Kirchplatz, nach der alten Kirche St. Philipp und Jakob, die hier seit dem Mittelalter stand und bis in die 1830er Jahre von ihrem eigenen Friedhof umgeben war. Als Smíchov zu einer großen Industriestadt heranwuchs, wurde die Kirche zu klein, und 1891 riss man sie ab: Die letzte Messe wurde am 12. Oktober gelesen, zwei Wochen später rückten die Abrisstrupps an. An ihre Stelle trat ein Markt mit einem hölzernen Stand. 1895 wurde der Platz umbenannt, und 1920 erhielt er seinen heutigen Namen, nach dem Schriftsteller und Journalisten Jakub Arbes.
+
+🎁 Bonus: Arbes, 1840 in Smíchov geboren, verbrachte hier sein ganzes Leben und schrieb Geschichten über soziale Ungerechtigkeit und das harte Leben der Armen. Er erfand auch eine eigene Gattung, das Romaneto, einen kurzen Roman mit einer geheimnisvollen, scheinbar übernatürlichen Handlung, die am Ende rational aufgelöst wird. Seit 1964 steht auf dem Platz ein Denkmal für ihn, mitten in dem Viertel, über das er schrieb.`,
     },
   },
   {
@@ -6259,6 +6692,11 @@ Pivovar byl založen roku 1869 a první pivo uvařil roku 1871. Rychle rostl spo
 酒厂创立于1869年，1871年酿出第一批啤酒。它随着工业郊区斯米霍夫一起迅速壮大，到30年代末已是捷克斯洛伐克最大的啤酒厂之一。“斯塔罗普拉门”意为“老泉”，1911年注册为商标。战后酒厂被收归国有，1989年后私有化，成了大型国际啤酒集团的一部分。参观中心在2000年开放，2011年翻修。参观内容涵盖捷克酿酒史和酒厂本身的历史，有老设备、一辆老式送货卡车，还有一间复原的传统小酒馆。
 
 🎁 彩蛋：据酒厂的说法，1944年工人们一夜之间把一口崭新的铜制糖化锅砌进了墙里，让占领者没法把它运走。不管这个故事是真的还是添了油加了醋，它都很能说明捷克人对啤酒有多认真。`,
+      de: `Das Besucherzentrum Staropramen ist der Besuchereingang der Brauerei Staropramen in Smíchov, einer der größten Brauereien Tschechiens. Eine Führung durch die Geschichte der Brauerei endet, wie man es sich erhofft, mit einem Glas Bier.
+
+Die Brauerei wurde 1869 gegründet und braute 1871 ihr erstes Bier. Sie wuchs rasch mit dem Industrievorort Smíchov, und Ende der 1930er-Jahre gehörte sie zu den größten Brauereien der Tschechoslowakei. Der Name Staropramen, „alte Quelle“, wurde 1911 als Marke eingetragen. Nach dem Krieg wurde die Brauerei verstaatlicht, nach 1989 privatisiert, und sie wurde Teil großer internationaler Brauereikonzerne. Das Besucherzentrum öffnete 2000 und wurde 2011 renoviert. Die Führung erzählt die Geschichte des tschechischen Brauwesens und der Brauerei selbst, mit alten Gerätschaften, einem historischen Lieferwagen und einer nachgebauten traditionellen Kneipe.
+
+🎁 Bonus: Nach Brauereiüberlieferung mauerten die Arbeiter 1944 in einer einzigen Nacht eine fabrikneue kupferne Sudpfanne ein, damit die Besatzer sie nicht abtransportieren konnten. Ob wahr oder ausgeschmückt, die Geschichte sagt viel darüber, wie ernst die Tschechen ihr Bier nehmen.`,
     },
   },
   {
@@ -6288,6 +6726,11 @@ Navrhli ji architekti Karel Koutský a Jan Kozel a měla být solidním, důstoj
 它由建筑师卡雷尔·科乌茨基和扬·科泽尔设计，本该是地方党政权力的一座稳重体面的驻地。等到它完工时，为之而建的那个政权已经垮台了。有几年，这栋楼找到了一个快乐得多的用途：成了一所儿童艺术学校，楼里教的是画画和音乐，而不是安置党的干部。
 
 🎁 彩蛋：如今“白宫”是布拉格第8区区政府的所在地，民选的区议会也在楼里开会，地方民主就在一栋为截然相反的目的而设计的建筑里运转。它和布拉格好几栋共产主义晚期的建筑同命：为一个政权匆匆建成，可那个政权还没来得及搬进来，时间就用完了。`,
+      de: `Der Bílý dům, das Weiße Haus, ist ein Verwaltungsgebäude in Libeň, benannt nach dem hellen Stein, der seine Fassade verkleidet. Es entstand Ende der 1980er Jahre als Sitz des Bezirkskomitees der Kommunistischen Partei, und dann kam die Samtene Revolution, bevor die Partei es nutzen konnte.
+
+Entworfen von den Architekten Karel Koutský und Jan Kozel, sollte es ein solider, würdevoller Sitz der örtlichen Parteimacht werden. Als es fertig war, war das Regime, für das es gebaut wurde, bereits zusammengebrochen. Einige Jahre lang fand das Gebäude eine weit fröhlichere Verwendung als Kunstschule für Kinder, in der statt Parteifunktionären Zeichnen und Musik einzogen.
+
+🎁 Bonus: Heute ist der Bílý dům Sitz des Bezirksamts Prag 8, und drinnen tagt die gewählte Bezirksvertretung: lokale Demokratie bei der Arbeit, in einem Gebäude, das für das genaue Gegenteil entworfen wurde. Dieses Schicksal teilt es mit mehreren spätkommunistischen Bauten in Prag, die in aller Eile für ein Regime fertiggestellt wurden, dem die Zeit ausging, bevor es einziehen konnte.`,
     },
   },
   {
@@ -6359,6 +6802,11 @@ Poprvé je doložen roku 1530, kdy majitel libeňského panství rozšířil sta
 它最早见于1530年的记载，那一年利贝涅庄园的主人扩建了利贝涅要塞下方原有的磨坊，还加了一座用破布造纸的磨坊。庄园后来归了布拉格老城。这栋楼在18世纪中叶有了现在的模样，19世纪末河道整治让引水渠干涸，它作为磨坊的日子也就结束了。1883年，雅希姆·勒维特买下了闲置的房子，改成了面包房，磨坊至今用的就是他的名字。20世纪初市政府又把它买了回去，共产党时代，一家国营蔬菜公司用它来存放土豆。2002年的洪水让它严重受损，此后空置了好多年。
 
 🎁 彩蛋：最近的一次修复终于让这座老磨坊在2023年重新向公众开放，成了一家咖啡馆和市立图书馆的分馆。一栋花了五百年把破布变成纸、把谷物变成面粉、后来干脆只放土豆的房子，如今煮咖啡、借书，沿着“食物链”从纸浆一路爬到了文化。`,
+      de: `Die Löwit-Mühle steht am Bach Rokytka in Libeň, ein altes Mühlengebäude, das schon Papiermühle für Lumpen, Getreidemühle, Bäckerei und Kartoffellager war und nach Jahrzehnten der Vernachlässigung und einem Hochwasser zu einem Café mit öffentlicher Bibliothek geworden ist.
+
+Erstmals erwähnt wird sie 1530, als der Besitzer der Herrschaft Libeň eine bestehende Mühle unterhalb der Libeňer Feste erweiterte und eine Mühle zur Papierherstellung aus Lumpen hinzufügte. Die Herrschaft ging später an die Prager Altstadt über. Seine heutige Gestalt erhielt das Gebäude Mitte des 18. Jahrhunderts, und sein Arbeitsleben als Mühle endete im späten 19. Jahrhundert, als die Flussregulierung den Mühlgraben trockenlegte. 1883 kaufte Jáchym Löwit die stillstehenden Gebäude und machte daraus eine Bäckerei, die der Mühle ihren bis heute gebräuchlichen Namen gab. Anfang des 20. Jahrhunderts kaufte die Stadt sie zurück, und in der kommunistischen Zeit lagerte ein staatlicher Gemüsebetrieb hier Kartoffeln. Das Hochwasser von 2002 beschädigte sie schwer, und jahrelang stand sie leer.
+
+🎁 Bonus: Eine Sanierung hat die alte Mühle 2023 endlich wieder für die Öffentlichkeit geöffnet, als Café und Zweigstelle der Stadtbibliothek. Ein Gebäude, das fünf Jahrhunderte lang Lumpen zu Papier und Korn zu Mehl machte und dann nur noch Kartoffeln aufbewahrte, serviert heute Kaffee und verleiht Bücher und hat sich damit in der Nahrungskette vom Papierbrei zur Kultur hochgearbeitet.`,
     },
   },
   {
@@ -6422,6 +6870,11 @@ Sokolské hnutí, založené roku 1862, spojovalo tělocvik s českým národní
 创立于1862年的索科尔运动把体操和捷克民族自豪感结合在一起，每座城镇、每个街区都想有自己的运动馆。在利本，建筑师埃米尔·克拉利切克设计了一栋几何化晚期新艺术风格的建筑。1909年10月10日奠基，1910年8月14日以一场隆重的体操表演开馆。它的体育生涯屡屡被打断：一战时当过军医院，二战时当过军用仓库，1949年至1989年共产党解散索科尔之后，又由一家国营体育俱乐部和当地学校使用。1990年索科尔收回了这栋楼，2001年完成修复，它是受保护的文物。
 
 🎁 彩蛋：在头八十年里，这座运动馆有大约七十年被拿来干几乎所有事，就是不干它本来该干的事。从1990年起，它终于回到了本职，体操运动员们总算回家了。`,
+      de: `Die Sokolhalle Lieben gehört zu den schönsten Jugendstilbauten der äußeren Prager Stadtteile, eine Turnhalle mit zwei Türmen und einem Balkon, der von vier skulptierten Atlanten getragen wird. Gebaut wurde sie in nur zehn Monaten, großenteils mit Geld, das unter den Einwohnern von Libeň gesammelt worden war.
+
+Die 1862 gegründete Sokol-Bewegung verband Turnen mit tschechischem Nationalstolz, und jede Stadt und jeder Stadtteil wollte eine eigene Halle. In Libeň entwarf der Architekt Emil Králíček ein Gebäude im geometrischen späten Jugendstil. Der Grundstein wurde am 10. Oktober 1909 gelegt, und am 14. August 1910 wurde die Halle mit einer festlichen Turnvorführung eröffnet. Ihr sportliches Leben wurde oft unterbrochen: Im Ersten Weltkrieg diente sie als Militärlazarett, im Zweiten als Militärlager, und von 1949 bis 1989, nachdem die Kommunisten den Sokol aufgelöst hatten, nutzten sie ein staatlicher Sportverein und örtliche Schulen. 1990 bekam der Sokol das Gebäude zurück, 2001 wurde es restauriert, und es steht als Kulturdenkmal unter Schutz.
+
+🎁 Bonus: Rund siebzig ihrer ersten achtzig Jahre diente die Halle fast allem, nur nicht dem, wofür sie gebaut wurde. Seit 1990 tut sie wieder ihre ursprüngliche Arbeit, und die Turner sind endlich zu Hause.`,
     },
   },
   {
@@ -6485,6 +6938,11 @@ Usedlost obklopovaly vinice a roku 1741 připadla Veronice Hubatiové, provdané
 庄园四周曾是葡萄园，1741年归了维罗妮卡·胡巴蒂奥娃，她的夫姓是赫尔佐戈娃。她的姓氏在一代代当地人的口中被磨来磨去，给了庄园至今沿用的名字。19世纪庄园几度易主，建筑一度用作学校，1925年房子加高了一层，改成了别墅。诗人斯坦尼斯拉夫·科斯特卡·诺伊曼是20世纪初捷克诗坛的领军人物之一，他在这里度过了晚年，1947年去世，一块纪念牌记着他。如今别墅归私人所有，已经严重破败。
 
 🎁 彩蛋：“赫尔佐夫卡”这个名字是一场持续了三百年的传话游戏：一位已婚女子的德语姓氏赫尔佐戈娃，被捷克人的嘴慢慢变成了一个和出处几乎听不出关系的词。`,
+      de: `Die Hercovka ist ein altes Gehöft in Libeň am Hang über der Moldau, das im 18. Jahrhundert als Weingut begann. Bekannt ist es vor allem als letztes Zuhause des Dichters Stanislav Kostka Neumann, doch heute steht es vernachlässigt da und verfällt.
+
+Das Gut war von Weinbergen umgeben, und 1741 ging es an Veronika Hubatiová, verheiratete Herzogová. Ihr Nachname, über Generationen im örtlichen Sprachgebrauch abgeschliffen, gab dem Gehöft den Namen, den es bis heute trägt. Im 19. Jahrhundert wechselte es mehrmals den Besitzer, und die Gebäude dienten kurz als Schule, bevor das Haus 1925 um ein Stockwerk erhöht und zur Villa umgebaut wurde. Der Dichter Stanislav Kostka Neumann, eine führende Gestalt der tschechischen Lyrik im frühen 20. Jahrhundert, verbrachte hier seine letzten Jahre und starb 1947; eine Gedenktafel erinnert an ihn. Heute ist die Villa in Privatbesitz und in sehr schlechtem Zustand.
+
+🎁 Bonus: Der Name Hercovka ist eine dreihundert Jahre lange Stille Post: der deutsche Nachname einer verheirateten Frau, Herzogová, den tschechische Münder langsam in ein Wort verwandelten, das kaum noch nach seinem Ursprung klingt.`,
     },
   },
   {
@@ -6520,6 +6978,13 @@ Dnes se usedlost obnovuje a vzniká v ní kavárna a pivovar vařící nealkohol
 如今庄园正在修复，里面开了咖啡馆，还有一家酿无醇啤酒的酒厂。
 
 🎁 彩蛋：玛藏卡已经第二次做起了饮品生意，前后相隔三个世纪：第一次是酿葡萄酒的葡萄园，这一次，在学校和陶瓷厂之间兜了一大圈之后，成了一家酿无醇啤酒的酒厂的家。`,
+      de: `Die Mazanka ist ein altes Landgut am Hang über dem Střížkov-Tal in Libeň, eine Gruppe von Wirtschafts- und Wohngebäuden, deren Wurzeln in den Weinbergen liegen, die einst diesen Hang bedeckten. Nach Jahrzehnten der Vernachlässigung erwacht sie als Café und kleine Brauerei wieder zum Leben.
+
+Wein wuchs hier mindestens seit dem 17. Jahrhundert, und Mitte des 18. Jahrhunderts war das Anwesen ein kleiner Weinberg mit großem Garten. Das spätbarocke Gut entstand wohl um 1764. 1865 gehörte es Gräfin Valentina von Reichenbach, der Besitzerin des nahen Guts Střížkov, und Anfang des 20. Jahrhunderts errichtete der Gutsbesitzer Jindřich Heller das heutige Wohnhaus, das 1902 im Stil der Neorenaissance umgestaltet wurde. Die ältesten Teile der Anlage sind zwei gewölbte Keller, vermutlich aus dem 16. Jahrhundert. Im Zweiten Weltkrieg beschlagnahmten die Deutschen das Gut, und 1954 nahm der Staat es der Familie Heller weg und nutzte es als Schule und später als Musikschule. Nach 1987 verwaltete es ein Keramikbetrieb, dann überließ man es dem Verfall.
+
+Heute wird das Landgut restauriert, mit einem Café und einer Brauerei, die alkoholfreies Bier braut.
+
+🎁 Bonus: Die Mazanka ist nun schon zum zweiten Mal im Getränkegeschäft, im Abstand von drei Jahrhunderten: zuerst als Weinberg, der Wein lieferte, und jetzt, nach einem langen Umweg über Schulen und Keramik, als Heimat einer Brauerei, die Bier ohne Alkohol braut.`,
     },
   },
   {
@@ -6671,6 +7136,11 @@ Má osm nadzemních a tři podzemní podlaží a několik tisíc metrů čtvere�
 它地上八层、地下三层，几千平方米的办公空间围绕着一个明亮通透的中庭布置，全景电梯让你在上升时看着大堂一点点变小。凭借节能系统、高效的照明和空调，以及一个收集雨水的水箱，它获得了很高的BREEAM可持续评级，车库里还有电动车充电桩。它的位置是吸引力的一大来源：从安德尔出发，电车、公交和地铁B线通往全城各处。
 
 🎁 彩蛋：楼里风景最好的屋顶露台，正好压在三层地下车库和雨水箱的正上方，所以整栋楼最美的视野，就叠在它最不起眼的管道设施上面。你可以说这很有诗意，也可以说这只是对垂直空间的合理利用。`,
+      de: `Green Point ist ein modernes Bürogebäude in der Plzeňská-Straße in Smíchov, wenige Gehminuten von der belebten Kreuzung Anděl entfernt. Es sammelt Nachhaltigkeitszertifikate so, wie andere Gebäude Strafzettel sammeln, bis hin zu einer Dachterrasse mit Blick über Prag.
+
+Es hat acht oberirdische und drei unterirdische Geschosse, mit mehreren tausend Quadratmetern Büros rund um ein helles, luftiges Atrium mit Panoramaaufzügen, in denen man zusehen kann, wie die Lobby beim Hinauffahren immer kleiner wird. Dank energiesparender Systeme, effizienter Beleuchtung und Klimatisierung sowie eines Tanks, der Regenwasser sammelt, hat es eine hohe BREEAM-Nachhaltigkeitsbewertung, und in der Garage gibt es Ladestationen für Elektroautos. Die Lage macht einen großen Teil seines Reizes aus: Von Anděl aus fächern sich Straßenbahnen, Busse und die Metrolinie B über die ganze Stadt auf.
+
+🎁 Bonus: Die Dachterrasse, der schönste Platz im Haus, sitzt direkt über drei Etagen Tiefgarage und einem Regenwassertank, sodass die beste Aussicht des Hauses genau über seiner am wenigsten glamourösen Haustechnik gestapelt ist. Man kann das poetisch nennen oder einfach eine vernünftige Nutzung des vertikalen Raums.`,
     },
   },
   {
@@ -6729,6 +7199,11 @@ Poprvé je zmíněn roku 1234 jako kostel vsi Bubny a jeho farnost kdysi zahrnov
 它最早见于1234年的记载，是布布尼村的教堂，它的教区曾覆盖布布尼、霍勒绍维采和周围的葡萄园。1603年遭火灾后，马蒂尼采的马克西米利安·瓦伦丁伯爵在1659年至1677年间把它改建成早期巴洛克风格，保留了幸存的哥特式部分。1898年，更大的圣安东尼教堂接替它成为这个不断扩张的街区的主要教区教堂，圣克莱门特教堂则在屋脊上添了一座至今还在的方形小塔。从1964年起，它是受保护的文物。
 
 🎁 彩蛋：布布尼作为一个独立的村子早就消失了，它的名字如今主要留在一个火车站和一大片旧货运站的名字里。可它的教区教堂却比村子、工厂和蒸汽火车都活得长，现在正看着一个全新的城区在身边长起来。`,
+      de: `Die St.-Klemens-Kirche in Bubny ist eine kleine Kirche in der Kostelní-Straße und das älteste erhaltene Gebäude in Holešovice. Fabriken, ein Hafen, ein Schlachthof und inzwischen gläserne Bürotürme sind um sie herum gewachsen, während sie still an ihrem Platz geblieben ist.
+
+Erstmals erwähnt wird sie 1234 als Kirche des Dorfes Bubny, und ihre Pfarrei umfasste einst Bubny, Holešovice und die Weinberge ringsum. Nach einem Brand im Jahr 1603 ließ Graf Maxmilián Valentin von Martinic sie zwischen 1659 und 1677 frühbarock wieder aufbauen und bewahrte dabei die erhaltenen gotischen Teile. 1898, nachdem die größere St.-Antonius-Kirche die Rolle der Hauptpfarrkirche des wachsenden Viertels übernommen hatte, erhielt St. Klemens den kleinen viereckigen Dachreiter auf dem First, den sie bis heute trägt. Seit 1964 steht sie als Kulturdenkmal unter Schutz.
+
+🎁 Bonus: Bubny ist als eigenes Dorf längst verschwunden, und sein Name lebt heute vor allem in einem Bahnhof und einem riesigen ehemaligen Güterbahnhof fort. Seine Pfarrkirche aber hat das Dorf, die Fabriken und die Dampfzüge überdauert und sieht nun zu, wie um sie herum ein ganz neues Viertel entsteht.`,
     },
   },
   {
@@ -6850,6 +7325,11 @@ Vážné plánování začalo znovu až kolem roku 2010 a jezírko bylo konečn�
 直到2010年前后才重新认真规划，2022年湖终于在原斯大林纪念碑旧址附近建成。它最初灌的是伏尔塔瓦河水，经由鲁道夫隧道的一个竖井抽上来，这是16世纪鲁道夫二世皇帝下令凿穿山体、为斯特罗莫夫卡的池塘供水的引水工程。此后主要靠收集周围大片硬化地面的雨水来补水。湖面约6500平方米，最深约两米，还有一座由木栈桥连接的小岛。它也是一项气候工程，用来在炎热的日子里给公园降温，把雨水留在土地里，而不是让它流进下水道。
 
 🎁 彩蛋：让湖保持满水的一部分雨水，是从当年立着世界上最大的斯大林像的那片铺砌平台上流下来的。布拉格最臭名昭著的独裁者纪念碑的旧址，如今默默地帮一个公园池塘保持水满，供鸭子和孩子们嬉戏。`,
+      de: `Der kleine See auf der Letná gehört zu den jüngsten Sehenswürdigkeiten Prags, ein Teich im Letná-Park, auf den die Stadt mehr als ein Jahrhundert gewartet hat. Der Gartenarchitekt František Thomayer zeichnete im späten 19. Jahrhundert einen See in seine Pläne für den Park ein, und dann kam niemand dazu.
+
+Ernsthaft geplant wurde erst wieder um 2010, und 2022 war der Letná-Teich endlich fertig, unweit der Stelle des einstigen Stalin-Denkmals. Gefüllt wurde er zuerst mit Moldauwasser, hochgepumpt durch einen der Schächte des Rudolfstollens, jenes Wasserstollens aus dem 16. Jahrhundert, den Kaiser Rudolf II. durch den Hügel treiben ließ, um die Teiche der Stromovka zu speisen. Seitdem wird er vor allem mit Regenwasser nachgefüllt, das auf der großen gepflasterten Fläche ringsum gesammelt wird. Er ist etwa 6.500 Quadratmeter groß, bis zu zwei Meter tief und hat eine kleine Insel, zu der ein hölzerner Steg führt. Außerdem ist er ein Stück Klimatechnik: Er soll den Park an heißen Tagen kühlen und das Regenwasser in der Landschaft halten, statt es in die Kanalisation laufen zu lassen.
+
+🎁 Bonus: Ein Teil des Wassers, das den Teich gefüllt hält, fließt von dem gepflasterten Plateau ab, auf dem einst die größte Stalin-Statue der Welt stand. Der Ort von Prags berüchtigtstem Denkmal für einen Diktator hilft heute still und leise, einen Parkteich für Enten und Kinder voll zu halten.`,
     },
   },
   {
@@ -7062,6 +7542,11 @@ Stojí mezi ulicemi starých průmyslových Holešovic na místě, kde kdysi st�
 它位于老工业区霍莱绍维采的街巷之间，所在地过去是机械厂。名字是有意拼起来的：“La”借自纽约传奇实验剧场La MaMa，“Fabrika”则指它所脱胎的工厂建筑。主厅于2007年在一座旧机械厂房里开放，几年后，隔壁一家艺术青铜铸造厂的旧车间里又开了第二个厅。它的全部要义就是不肯只选一种艺术：戏剧、现场音乐、画展、电影、杂技、工作坊和讲座，全都共用同一个粗粝的工业外壳，这种空间适合各种不寻常的舞台呈现，是传统剧院永远做不到的。
 
 🎁 彩蛋：拉法布里卡的每一张海报，都在悄悄宣传两样纸面上毫不相干的东西的相遇：纽约的一家先锋剧场和布拉格的一间工厂车间。在霍莱绍维采这个几十年来一直把车间变成舞台的街区，这再合适不过了。`,
+      de: `La Fabrika ist ein Kulturort in Holešovice, der Theater, Konzerte, Filmvorführungen und Ausstellungen in zwei miteinander verbundene Fabrikhallen aus dem frühen 20. Jahrhundert packt, und ihr Name ist genau so wörtlich gemeint, wie er klingt.
+
+Sie steht zwischen den Straßen des alten Industrieviertels Holešovice, auf einem Gelände, auf dem einst Maschinenbaubetriebe lagen. Der Name ist eine bewusste Mischung: „La“ geliehen von La MaMa, dem legendären Experimentaltheater in New York, und „Fabrika“ für die Fabrikgebäude, aus denen sie hervorging. Der Hauptsaal eröffnete 2007 in einer ehemaligen Maschinenfabrik, und ein paar Jahre später kam ein zweiter Saal in der alten Werkstatt einer benachbarten Kunstbronzegießerei hinzu. Ihr ganzer Sinn liegt darin, sich nicht für eine Kunstform zu entscheiden: Theater, Livemusik, Ausstellungen, Film, Akrobatik, Workshops und Vorträge teilen sich dieselbe rohe Industriehülle, die sich für ungewöhnliche Inszenierungen eignet, wie es ein klassisches Theater nie könnte.
+
+🎁 Bonus: Jedes Plakat von La Fabrika wirbt still für die Begegnung zweier Dinge, die auf dem Papier nichts miteinander zu tun haben, eines Avantgarde-Theaters in New York und einer Prager Fabrikhalle. In Holešovice, einem Viertel, das seit Jahrzehnten Werkstätten in Bühnen verwandelt, passt das perfekt.`,
     },
   },
   {
@@ -7133,6 +7618,11 @@ Komplex navrhli CMC Architects a postaven byl v letech 2012 až 2014 na bývalý
 建筑群由CMC建筑事务所设计，2012年至2014年间建在原工业用地上。阿根廷街上的“Art”楼立面柔和弯曲，十层办公空间下面是商铺；“U Garáží”街上的“Gen”楼则是一个更沉稳的长方体，共七层。两栋楼共用地下车库，按很高的环保标准设计。从一开始，这个建筑群就不只是办公楼，还要展示艺术，这里举办过捷克和国际艺术家的展览，还有时装秀和开幕酒会。
 
 🎁 彩蛋：一栋因弧形外观而被叫作“Art”的楼，两次名副其实：一次靠建筑本身，一次靠在大堂里挂上真正的艺术品。去开会的上班族，就这样不知不觉成了画廊观众。`,
+      de: `Art Gen ist ein Paar von Bürogebäuden in Holešovice nahe den alten Markthallen, fertiggestellt 2014. Eines davon, das abgerundete Gebäude Art, ist zu einem der optischen Wahrzeichen des Viertels geworden, und der Komplex dient auch als Ausstellungsraum für Kunst.
+
+Entworfen wurde der Komplex von CMC Architects, gebaut zwischen 2012 und 2014 auf ehemaligem Industriegelände. Das Gebäude Art in der Argentinská-Straße hat mit seiner weichen, geschwungenen Fassade zehn Bürogeschosse über Läden; das Gebäude Gen in der Straße U Garáží ist ein ruhigerer, rechteckiger Block mit sieben Geschossen. Beide teilen sich eine Tiefgarage und wurden nach hohen Umweltstandards geplant. Von Anfang an sollte der Komplex nicht nur Büros beherbergen, sondern auch Kunst zeigen, und in seinen Räumen fanden Ausstellungen tschechischer und internationaler Künstler, Modenschauen und Vernissagen statt.
+
+🎁 Bonus: Ein Gebäude, das wegen seiner geschwungenen Form „Art“ heißt, wurde seinem Namen gleich zweimal gerecht: einmal mit seiner Architektur und noch einmal, indem in seinen Foyers echte Kunst hängt. Büroangestellte auf dem Weg zur Besprechung werden so, ohne es zu wollen, zum Galeriepublikum.`,
     },
   },
   {
@@ -7162,6 +7652,11 @@ Radnice Prahy 7 léta sídlila ve státní budově na nábřeží Kapitána Jaro
 多年来，7区政府一直在亚罗什上尉河堤上一栋国有建筑里办公，不得不搬走时，区里买下了普鲁洪街38号一栋现成的办公楼。2016年的国际建筑竞赛收到70份方案，由“点”建筑工作室（沃伊捷赫·索斯纳、雅库布·斯特拉卡和亚希姆·斯沃博达）胜出。他们保留了大楼的混凝土框架，把底层打通成设有办事窗口和咖啡馆的公共大厅，室内则以裸露的结构和朴素的材料重新设计。新市政厅于2020年启用，2021年入围捷克建筑大奖的候选名单。
 
 🎁 彩蛋：整个项目花了约3.62亿克朗，其中8900万是买楼的钱。7区算了一笔账，认为长远看自己拥有市政厅比租房便宜，这可不是市政府平常会因此受到表扬的那种决定。`,
+      de: `Das Rathaus Prag 7 in der Straße U Průhonu in Holešovice ist ein umgebauter Büroblock, den der Bezirk kaufte und in eines der offensten Rathäuser des Landes verwandelte. Statt eines abweisenden Empfangstresens betreten Besucher eine helle öffentliche Halle.
+
+Jahrelang arbeitete die Verwaltung von Prag 7 in einem staatlichen Gebäude am Kapitán-Jaroš-Ufer, und als sie ausziehen musste, kaufte der Bezirk ein bestehendes Bürogebäude in U Průhonu 38. Ein internationaler Architekturwettbewerb 2016 brachte 70 Entwürfe ein und wurde von Atelier bod architekti (Vojtěch Sosna, Jakub Straka und Jáchym Svoboda) gewonnen. Sie behielten das Betonskelett des Gebäudes, öffneten das Erdgeschoss zu einer öffentlichen Halle mit Schaltern und einem Café und gestalteten die Innenräume mit sichtbarer Konstruktion und einfachen Materialien neu. Das neue Rathaus wurde 2020 eröffnet und kam 2021 in die engere Auswahl des tschechischen Architekturpreises Grand Prix architektů.
+
+🎁 Bonus: Das ganze Projekt kostete rund 362 Millionen Kronen, davon 89 Millionen für das Gebäude selbst. Prag 7 kam zu dem Schluss, dass ein eigenes Rathaus auf lange Sicht billiger ist als ein gemietetes, und das ist nicht die Art von Entscheidung, für die Rathäuser normalerweise gelobt werden.`,
     },
   },
   {
@@ -7191,6 +7686,11 @@ Komplex byl postaven v letech 2001 až 2004 a tvoří ho devatenáctipodlažní 
 建筑群在2001年至2004年间建成，由一座十九层的塔楼和旁边一栋较矮的楼组成，共有约两万一千平方米的办公空间。从高层可以远眺伏尔塔瓦河、霍勒绍维采、利本和卡尔林。大厦所在的地方，从前是繁忙的霍勒绍维采港装卸煤炭、木材和粮食的地方，大厦落成后，周围整片河岸逐渐被新的办公楼和住宅填满。
 
 🎁 彩蛋：一栋名叫“灯塔”的楼，就立在老河港的入口处，那里当年的驳船需要引导才能进港。这个名字悄悄致敬了这个地方的劳作往事，尽管几十年来已经没有哪条船需要它了。`,
+      de: `Lighthouse Towers ist ein Bürokomplex am Rand des alten Hafens von Holešovice, nahe der Auffahrt zur Liebener Brücke. Sein gläserner Turm, etwa 80 Meter hoch, war eines der ersten Zeichen dafür, dass sich das alte Industriegebiet am Fluss in ein Geschäftsviertel verwandelt.
+
+Der Komplex entstand zwischen 2001 und 2004 und besteht aus einem neunzehngeschossigen Turm und einem niedrigeren Gebäude daneben, mit rund 21.000 Quadratmetern Bürofläche. Aus den oberen Etagen blickt man weit über die Moldau, Holešovice, Libeň und Karlín. Die Türme stehen dort, wo einst der geschäftige Hafen von Holešovice Kohle, Holz und Getreide umschlug, und seit ihrer Fertigstellung hat sich das ganze Ufer ringsum nach und nach mit neuen Büros und Wohnungen gefüllt.
+
+🎁 Bonus: Ein Gebäude namens „Leuchtturm“ steht genau an der Einfahrt des alten Flusshafens, wo Lastkähne einst den Weg in den Hafen finden mussten. Der Name ist eine stille Verbeugung vor der Arbeitsvergangenheit des Ortes, auch wenn ihn seit Jahrzehnten kein Schiff mehr gebraucht hat.`,
     },
   },
   {
@@ -7220,6 +7720,11 @@ Artwise je známý tím, že nápady o veřejném prostoru mění ve skutečné 
 Artwise以把关于公共空间的想法变成实际项目而闻名，从霍莱绍维采各处的壁画，到给地铁站增添生气的方案，他们把街头艺术看作一座活的公共画廊，而不是破坏行为。这段墙是轮换着用的：一幅作品画好、被拍照、被欣赏，然后被别人覆盖掉。你今天看到的，几乎肯定不是上个月的样子，也不会是下个月的样子。
 
 🎁 彩蛋：它很适合这个街区，这里过去几十年一直在把工业遗存改造成文化空间，只不过在这里，“翻新”用的是喷漆，大约一周一次，而且免费。这大概是游戏里唯一一张保证在你到达时图片就已经过时的卡片。`,
+      de: `The Wall ist eine legale Graffitiwand am Ende des Bubenské nábřeží in Holešovice, betreut vom Kollektiv Artwise, damit Prags Straßenkünstler einen Ort haben, an dem sie groß, kühn und legal malen können, ohne dass die Polizei dazwischenkommt.
+
+Artwise ist dafür bekannt, Ideen zum öffentlichen Raum in echte Projekte zu verwandeln, von Wandbildern quer durch Holešovice bis zu Plänen, Metrostationen freundlicher zu gestalten, und versteht Street Art weniger als Vandalismus denn als lebendige öffentliche Galerie. Dieser Mauerabschnitt funktioniert im fliegenden Wechsel: Ein Werk wird gemalt, fotografiert und bewundert, und dann malt jemand anderes darüber. Was man heute sieht, war mit ziemlicher Sicherheit letzten Monat noch nicht da und wird nächsten Monat auch nicht mehr da sein.
+
+🎁 Bonus: Das passt zu einem Viertel, das die letzten Jahrzehnte damit verbracht hat, seine industriellen Überbleibsel in Orte der Kultur zu verwandeln, nur dass die Renovierung hier mit der Sprühdose geschieht, ungefähr einmal pro Woche und kostenlos. Das ist vielleicht die einzige Karte im Spiel, deren Bild garantiert veraltet ist, wenn man ankommt.`,
     },
   },
   {
@@ -7251,6 +7756,11 @@ Právě otevřenost vůči obchodní stránce je hlavní myšlenkou galerie. Jej
 对生意这一面的坦率，正是这家画廊的核心理念。创办者们想做的是发掘有前途的年轻艺术家，帮他们真正靠作品养活自己。比起单纯把好看的东西挂上白墙，这个目标没那么浪漫，但可能更有用。从2016年起，画廊也带着旗下艺术家去参加国外的艺术博览会，这些年在国内外办了两百多场展览，把作品送进了捷克和国际的收藏。名字透露了它对艺术的理解：艺术家、观众和市场之间要发生对的反应，才能产生点什么。展览定期更换，免费参观，所以逛市场时顺路进去看看很方便。
 
 🎁 彩蛋：霍莱绍维采市场建于19世纪末，原本是布拉格的中央屠宰场。所以如今容纳画廊、工作室和小吃摊的这些大厅，当初处理的是牲畜。今天在40号厅里发生的“化学反应”，可要让人愉快得多了。`,
+      de: `The Chemistry Gallery ist eine kommerzielle Galerie für zeitgenössische Kunst in Halle 40 des Marktes in Holešovice, einer der lebendigsten Ecken der Prager Kunstszene. Die 2008 gegründete Galerie zeigt vor allem Malerei, Skulptur und Lichtinstallationen junger tschechischer und internationaler Künstler und macht kein Geheimnis daraus, dass sie deren Werke auch verkaufen will.
+
+Genau diese Offenheit für die geschäftliche Seite ist die Grundidee der Galerie. Ihre Gründer wollten vielversprechende junge Künstler finden und ihnen helfen, tatsächlich von ihrer Arbeit zu leben, ein weniger romantisches Ziel, als einfach schöne Dinge an weiße Wände zu hängen, aber wohl ein nützlicheres. Seit 2016 nimmt die Galerie ihre Künstler auch zu Kunstmessen im Ausland mit, und im Lauf der Jahre hat sie im In- und Ausland mehr als zweihundert Ausstellungen organisiert und Werke in tschechischen und internationalen Sammlungen untergebracht. Der Name deutet ihre Theorie an, wie Kunst funktioniert: Es braucht die richtige Reaktion zwischen Künstler, Publikum und Markt, damit überhaupt etwas entsteht. Die Ausstellungen wechseln regelmäßig, und der Eintritt ist frei, also ein bequemer Abstecher bei einem Spaziergang über das Marktgelände.
+
+🎁 Bonus: Der Markt in Holešovice wurde Ende des 19. Jahrhunderts als zentraler Schlachthof Prags gebaut, die Hallen, in denen heute Galerien, Ateliers und Essensstände sind, verarbeiteten also ursprünglich Vieh. Die chemischen Reaktionen, die heute in Halle 40 ablaufen, sind aus der Nähe deutlich angenehmer.`,
     },
   },
   {
@@ -7280,6 +7790,11 @@ Příběh začal roku 2006, kdy se umělci nastěhovali do bývalé transformovn
 故事始于2006年，艺术家们搬进了维索恰尼的一座旧变电站，那是ČKD机械厂在20世纪20年代初建的。八年间，直到2014年底，“变电站”一直是布拉格最活跃的另类文化中心之一，几十位艺术家在这座老工业建筑里有工作室，办过几百场展览、音乐会和派对。不得不搬走以后，这群人以“特拉福画廊”的名义继续运营，在另一个地址短暂落脚，2016年起就在霍莱绍维采市场的这个大厅里安了家。
 
 🎁 彩蛋：画廊的名字比它待过的每一栋楼都活得长：它至今还以一座变电站命名，尽管多年来早已和电毫无关系。它的第一个家转换的是电，现在这个家当年转换的是牲口，如今两者都在为当代艺术服务。`,
+      de: `Die Trafo Gallery ist eine Galerie für zeitgenössische Kunst in Halle 14 der Prager Markthalle in Holešovice, des alten städtischen Schlachthofs. Es ist das dritte Zuhause einer Institution, die als alternatives Künstlerkollektiv in einem echten Umspannwerk begann, daher auch ihr Name.
+
+Die Geschichte begann 2006, als Künstler in ein ehemaliges Umspannwerk in Vysočany zogen, das die Maschinenbaufirma ČKD Anfang der 1920er-Jahre errichtet hatte. Acht Jahre lang, bis Ende 2014, war die „Trafačka“ eines der lebendigsten Zentren alternativer Kultur in Prag, mit Ateliers für Dutzende Künstler und Hunderten von Ausstellungen, Konzerten und Partys im alten Industriegebäude. Als sie ausziehen musste, machte die Gruppe als Trafo Gallery weiter, zog kurz an eine andere Adresse und ist seit 2016 in dieser Halle des Holešovicer Marktes zu Hause.
+
+🎁 Bonus: Der Name der Galerie hat jedes Gebäude überlebt, in dem sie je war: Sie heißt noch immer nach einem Umspannwerk, Jahre nachdem sie zuletzt etwas mit Strom zu tun hatte. Ihr erstes Zuhause machte aus Elektrizität Kunstraum, ihr jetziges machte einst aus Vieh einen Markt, und beide dienen heute der zeitgenössischen Kunst.`,
     },
   },
   {
@@ -7309,6 +7824,11 @@ Budova vznikla v 80. letech a obvykle se o ní mluví jako o funkčním, nikoli 
 这栋楼建于80年代，通常被认为是那个年代讲求实用、谈不上野心的产物，这倒很配一个从来不需要好看的地方。总局在这里指挥和协调全国的警察。人们常把它和一个更阴暗的地址搞混：共产党时代秘密警察“国家安全局”的总部并不在这里，而是在河对岸老城的巴尔托洛梅伊斯卡街。
 
 🎁 彩蛋：寻找布拉格最臭名昭著的秘密警察大楼的游客，常以为一定是霍莱绍维采这栋戒备森严的楼。真正的那栋一直在河对岸，所以这栋楼严肃的样子，只是老老实实的警务管理，跟冷战恶名无关。`,
+      de: `Das Polizeipräsidium der Tschechischen Republik, die Zentrale der landesweiten Polizei, arbeitet in einem nüchternen Bürogebäude aus den 1980er-Jahren in der Strojnická-Straße in Holešovice. Es steht direkt neben dem Parkhotel, einem der bekanntesten modernistischen Hotels Prags, und lebt ein wenig in dessen architektonischem Schatten.
+
+Das Gebäude entstand in den 1980er-Jahren und wird meist als funktionales, nicht als ehrgeiziges Kind seiner Zeit beschrieben, was zu einem Ort passt, dessen Aufgabe es nie war, interessant auszusehen. Von hier aus leitet und koordiniert das Präsidium die Polizei des ganzen Landes. Oft wird es mit einer finstereren Adresse verwechselt: Die Zentrale der kommunistischen Geheimpolizei StB lag nicht hier, sondern in der Bartolomějská-Straße in der Altstadt, auf der anderen Seite des Flusses.
+
+🎁 Bonus: Wer Prags berüchtigtstes Geheimpolizeigebäude sucht, vermutet es oft in diesem schwer bewachten Block in Holešovice. Das echte lag die ganze Zeit auf der anderen Flussseite, der strenge Blick dieses Gebäudes ist also ehrliche Polizeiverwaltung und keine Kalte-Kriegs-Berüchtigtheit.`,
     },
   },
   {
@@ -7338,6 +7858,11 @@ Navrhl ji architekt Antonín Wiehl a postavena byla roku 1891 pro velkou Jubilej
 它由建筑师安东宁·维尔设计，1891年为盛大的周年纪念博览会而建，整个博览会场就是为那场展示捷克工业和文化的盛会规划的。美术学院不久就开始使用这栋楼，但直到1945年以后它才成为学院的固定场所。德国占领期间它被国防军当作仓库，1945年5月布拉格起义时，一群美术学生占领了它，要为学校夺回来。21世纪初的一次全面改造让这座受保护的建筑焕然一新，如今里面是版画工作室，以及学院修复绘画、雕塑和彩绘作品的修复工坊。
 
 🎁 彩蛋：如今在这里耐心修复古画的学生们，工作的房间正是他们的前辈在1945年从占领军手里夺回来的。两种截然不同的“修复”，发生在同一栋楼里，相隔八十年。`,
+      de: `Die Moderne Galerie der AVU ist ein Pavillon auf dem Ausstellungsgelände Výstaviště in Holešovice, auf der Seite zur Stromovka hin. Für eine Ausstellung des 19. Jahrhunderts gebaut, war sie seitdem Kunstgalerie, Lager der deutschen Armee, ein von Studenten während eines Aufstands besetztes Gebäude und ist heute eine Reihe von Ateliers der Akademie der Bildenden Künste.
+
+Entworfen vom Architekten Antonín Wiehl, wurde sie 1891 für die große Jubiläumsausstellung gebaut, die Leistungsschau der tschechischen Industrie und Kultur, für die das ganze Ausstellungsgelände angelegt wurde. Die Akademie der Bildenden Künste nutzte sie bald darauf, fester Teil der Akademie wurde sie aber erst nach 1945. Während der deutschen Besatzung diente sie der Wehrmacht als Lager, und beim Prager Aufstand im Mai 1945 besetzte eine Gruppe von Kunststudenten das Gebäude, um es für ihre Schule zurückzugewinnen. Eine gründliche Sanierung Anfang der 2000er-Jahre brachte das denkmalgeschützte Gebäude auf den neuesten Stand, und heute beherbergt es Druckgrafik-Ateliers sowie die Restaurierungswerkstätten der Akademie für Gemälde, Skulpturen und polychrome Werke.
+
+🎁 Bonus: Die Studierenden, die hier heute geduldig alte Gemälde restaurieren, arbeiten in denselben Räumen, die ihre Vorgänger 1945 einer Besatzungsarmee wieder abgerungen haben. Zwei sehr verschiedene Arten der Wiederherstellung, im selben Gebäude, achtzig Jahre auseinander.`,
     },
   },
   {
@@ -7367,6 +7892,11 @@ Parkhotel byl postaven roku 1967 podle návrhu architekta Zdeňka Edela s Jiří
 公园饭店在1967年建成，由建筑师兹德涅克·埃德尔和伊日·拉维奇卡设计，室内由阿莱娜·什拉姆科娃设计，靠近贸易博览宫和展览中心。它面向外国商人和访客，属于国营的国际饭店连锁，提供了一种难得的西式舒适体验。它简洁的晚期现代主义设计看得出勒·柯布西耶的影响。从2014年起，它经过精心翻修，恢复了1967年的原貌，后来由妈妈庇护所接手，在自己大胆的装饰旁边保留了接待台和捷克挂毯等元素。
 
 🎁 彩蛋：一家为了让外国贸易代表团对社会主义捷克斯洛伐克的成就刮目相看而建的酒店，如今属于一个以霓虹灯招牌和古怪内饰闻名的欢快法国品牌。布拉格很少有建筑能这样彻底地换了心情，却保住了自己的模样。`,
+      de: `Das Mama Shelter Prague ist ein Hotel in Holešovice im ehemaligen Parkhotel, einem der ersten modernen Luxushotels, die in der kommunistischen Tschechoslowakei gebaut wurden. Die französische Hotelkette hat das Gebäude aus den 1960er-Jahren mit ihren verspielten, bunten Interieurs gefüllt und dabei einige seiner schönsten ursprünglichen Elemente bewahrt.
+
+Das Parkhotel entstand 1967 nach Plänen des Architekten Zdeněk Edel mit Jiří Lavička, die Innenräume gestaltete Alena Šrámková, ganz in der Nähe des Messepalasts und des Ausstellungsgeländes Výstaviště. Es war für ausländische Geschäftsleute und Besucher gedacht, gehörte zur staatlichen Kette Interhotel und bot einen seltenen Vorgeschmack auf Komfort westlicher Art. Sein klares, spätmodernes Design verrät den Einfluss von Le Corbusier. Ab 2014 wurde es sorgfältig renoviert, um ihm sein ursprüngliches Aussehen von 1967 zurückzugeben, und später übernahm es Mama Shelter, das Elemente wie die Rezeptionstheke und tschechische Wandteppiche neben seiner eigenen kräftigen Ausstattung behielt.
+
+🎁 Bonus: Ein Hotel, das ausländische Handelsdelegationen mit den Errungenschaften der sozialistischen Tschechoslowakei beeindrucken sollte, gehört heute einer fröhlichen französischen Marke, die für Neonschriften und schrullige Interieurs bekannt ist. Kaum ein Gebäude in Prag hat seine Stimmung so gründlich gewechselt und dabei seine Form behalten.`,
     },
   },
   {
@@ -7430,6 +7960,11 @@ Navrhli ji architekti Adolf Benš a Josef Kříž a postavena byla v letech 1927
 它由建筑师阿道夫·本什和约瑟夫·克日日设计，1927年至1935年间建在一座旧帽子厂的原址上，1935年3月7日马萨里克总统85岁生日那天启用。大楼由几个相互咬合的体块组成，逐级升高到七层的中央部分，钢筋混凝土框架外面贴着浅色瓷砖。在当时它非常现代，配有热风供暖和通风系统，是全国最早的空调建筑之一。经过TaK建筑事务所的精心改造，它在2021年作为WPP园区重新开放，有办公室、咖啡馆和对公众开放的空间。
 
 🎁 彩蛋：这栋楼至今还保留着1935年的循环电梯，那种敞开的轿厢沿环路不停地转动，人们趁它经过时迈进迈出。将近一百年后，它们每天仍在载着上班族上上下下。`,
+      de: `Das Gebäude Bubenská 1 in Holešovice, am Fuß der Hlávka-Brücke, wurde in den 1920er- und 1930er-Jahren als Sitz der Prager Elektrizitätswerke gebaut. Mit seiner cremeweißen Keramikverkleidung und den langen Fensterbändern ist es eines der großen Wahrzeichen des tschechischen Funktionalismus, und seit 2021 hat hier die Werbe- und Kommunikationsgruppe WPP ihren Sitz.
+
+Entworfen von den Architekten Adolf Benš und Josef Kříž, entstand es zwischen 1927 und 1935 auf dem Gelände einer ehemaligen Hutfabrik. Eröffnet wurde es am 7. März 1935, dem 85. Geburtstag von Präsident Masaryk. Der Bau besteht aus mehreren ineinandergreifenden Blöcken, die zu einem siebengeschossigen Mittelteil ansteigen, mit einem Stahlbetonskelett, das mit hellen Keramikfliesen verkleidet ist. Für seine Zeit war er sehr modern, mit einer Warmluftheizung und Lüftung, die ihn zu einem der ersten klimatisierten Gebäude des Landes machte. Nach einer sorgfältigen Rekonstruktion durch TaK Architects wurde er 2021 als WPP-Campus wiedereröffnet, mit Büros, Cafés und öffentlich zugänglichen Räumen.
+
+🎁 Bonus: Das Gebäude hat noch immer seine Paternoster von 1935, offene Kabinen, die ununterbrochen im Kreis fahren und in die man während der Fahrt ein- und aussteigt. Fast ein Jahrhundert später befördern sie jeden Tag Büroangestellte hinauf und hinunter.`,
     },
   },
   {
@@ -7556,6 +8091,11 @@ Dům byl postaven v letech 1937 až 1940 podle návrhu architektů Josefa Šolce
 这栋楼在1937年至1940年间为捷克斯洛伐克国家银行职员养老基金而建，由建筑师约瑟夫·绍尔茨和雅罗斯拉夫·斯托卡尔-伯恩科普夫设计，地址原是一家内衣厂。楼里的电影院有七百多个座位，1940年8月30日以马丁·弗里奇的喜剧《克里斯蒂安》开业。立面把黑白瓷砖和朴素的抹灰墙结合在一起。几十年后影院关门，2007年经过改造重新开张，成了一家带咖啡馆的独立影院。此后它又几经现代化改造，最近一次在2025年，但一直保持着轻松随意的气质。
 
 🎁 彩蛋：在电影院和公寓出现之前，这块地上是一家内衣厂。一代又一代布拉格人，就在霍勒绍维采这同一小块地方，从买秋裤变成了看艺术片。`,
+      de: `Das Bio Oko ist ein unabhängiges Kino in Holešovice, untergebracht im Erdgeschoss eines funktionalistischen Wohnblocks aus den späten 1930er Jahren. Es gehört zu den beliebtesten Programmkinos Prags und ist unter anderem dafür bekannt, dass man Filme hier auf Sitzsäcken, Sofas und Liegestühlen ansehen kann.
+
+Das Gebäude entstand zwischen 1937 und 1940 nach Entwürfen der Architekten Josef Šolc und Jaroslav Stockar-Bernkopf für die Pensionskasse der Angestellten der Tschechoslowakischen Nationalbank, auf dem Gelände einer ehemaligen Wäschefabrik. Sein Kino mit mehr als siebenhundert Plätzen öffnete am 30. August 1940 mit Martin Fričs Komödie „Kristián“. Die Fassade verbindet schwarze und weiße Keramikfliesen mit schlichten verputzten Wänden. Nach vielen Jahrzehnten schloss das Kino und öffnete 2007 nach einer Renovierung wieder als unabhängiges Kino mit Café. Seitdem wurde es mehrmals modernisiert, zuletzt 2025, hat aber seinen entspannten, ungezwungenen Charakter bewahrt.
+
+🎁 Bonus: Bevor hier Kino und Wohnungen standen, gab es auf diesem Grundstück eine Wäschefabrik. Generationen von Pragern sind also auf demselben kleinen Fleck Holešovice vom Kauf langer Unterhosen zum Anschauen von Kunstfilmen übergegangen.`,
     },
   },
   {
@@ -7619,6 +8159,11 @@ Císař Rudolf II. chtěl ve své oboře velký rybník a jeho inženýři našl
 鲁道夫二世皇帝想在猎苑里修一个大池塘，他的工程师们想出了一个巧妙的蓄水办法。他们利用老城和猎苑之间河面的微小高差，在岩石里凿出一条隧道，让水完全靠重力自流。工程由采矿专家施雷肯费尔斯的拉扎尔·埃尔克和伊日·厄德主持，从1584年持续到1593年。隧道长约1100米，横截面呈蛋形，宽只有一米到一米半，全长的落差只有一米多。从那以后它几乎一直在运转，2002年洪水后清理过一次，至今仍为斯特罗莫夫卡的池塘供水。
 
 🎁 彩蛋：隧道偶尔会开放导览参观。弯着腰在岩石下穿行，脚边是流水，你会惊叹16世纪的矿工们只靠烛光和手工工具，是怎样在地下一公里的距离上把隧道的方向保持得如此精准的。`,
+      de: `Der Rudolfstollen ist ein mehr als einen Kilometer langer Wassertunnel, im 16. Jahrhundert von Hand durch den Hügel der Letná getrieben, um Wasser aus der Moldau zu den Teichen des königlichen Tiergartens zu leiten, der heutigen Stromovka. Mehr als vier Jahrhunderte später erfüllt er diese Aufgabe noch immer.
+
+Kaiser Rudolf II. wünschte sich in seinem Tiergarten einen großen Teich, und seine Ingenieure fanden einen raffinierten Weg, ihn zu füllen. Sie nutzten den kleinen Höhenunterschied des Flusses zwischen der Altstadt und dem Tiergarten und trieben einen Tunnel durch den Fels, sodass das Wasser allein durch die Schwerkraft fließen konnte. Geleitet wurden die Arbeiten von den Bergbaufachleuten Lazar Ercker von Schreckenfels und Jiří Oeder; sie dauerten von 1584 bis 1593. Der Stollen ist etwa 1.100 Meter lang, hat einen eiförmigen Querschnitt, ist nur einen bis anderthalb Meter breit, und sein Gefälle auf der ganzen Länge beträgt kaum mehr als einen Meter. Seitdem ist er fast ununterbrochen in Betrieb, und nach seiner Reinigung im Anschluss an das Hochwasser von 2002 speist er noch heute die Teiche der Stromovka.
+
+🎁 Bonus: Gelegentlich wird der Stollen für Führungen geöffnet. Wer ihn durchquert, gebückt unter dem Fels und mit dem Wasser zu Füßen, kann nur staunen, wie Bergleute des 16. Jahrhunderts bei Kerzenlicht und mit Handwerkzeug den Tunnel über einen Kilometer unter der Erde so genau auf Kurs hielten.`,
     },
   },
   {
@@ -7791,6 +8336,11 @@ Společnost založila roku 1909 skupina mlynářů, kteří chtěli vlastní vel
 1909年，一群磨坊主创办了这家公司，想拥有一座属于自己的大型现代磨坊。他们看中这里，是因为离伏尔塔瓦河上新建的霍勒绍维采港很近。建筑设计出自博胡米尔·希普什曼，他曾在维也纳师从奥托·瓦格纳，给这栋楼赋予了远超一座磨坊所需的优雅。磨坊在1910年9月投产，每天能磨约160吨小麦和50吨黑麦。90年代设备被拆走，粮仓和其他一些建筑被拆除。留存下来的磨坊和面粉库在2003年被定为文物，2006年至2008年改建成了办公楼。
 
 🎁 彩蛋：这座磨坊的存在要归功于一场贸易纷争：它是为了在同一个帝国内部保护捷克面粉、抵御更便宜的匈牙利货而建的。如今这栋曾经打过一场“粮食战争”的楼里，是安安静静的开放式办公室。`,
+      de: `Die Akciové parní mlýny, die Aktien-Dampfmühlen in Holešovice, sind ein Industriebau im Jugendstil am alten Flusshafen, heute als Classic 7 Business Park zu Büros umgebaut. Errichtet wurden sie, damit tschechische Müller gegen das billige Getreide bestehen konnten, das aus Ungarn hereinströmte.
+
+Die Gesellschaft wurde 1909 von einer Gruppe Müller gegründet, die eine eigene große, moderne Mühle haben wollten. Sie wählten diesen Standort wegen der Nähe zum neuen Hafen Holešovice an der Moldau. Der architektonische Entwurf stammte von Bohumil Hypšman, einem Schüler Otto Wagners in Wien, der dem Gebäude weit mehr Eleganz verlieh, als eine Mühle unbedingt brauchte. Die Mühle nahm im September 1910 den Betrieb auf und konnte täglich rund 160 Tonnen Weizen und 50 Tonnen Roggen mahlen. In den 1990er-Jahren wurden die Maschinen entfernt, das Silo und einige andere Gebäude abgerissen. Die erhaltene Mühle und das Mehllager wurden 2003 zum Kulturdenkmal erklärt und von 2006 bis 2008 zu Büros umgebaut.
+
+🎁 Bonus: Diese Mühle verdankt ihre Existenz einem Handelsstreit: Sie wurde gebaut, um tschechisches Mehl vor billigerer ungarischer Konkurrenz innerhalb desselben Reiches zu schützen. Heute sitzen in dem Gebäude, das einst einen Getreidekrieg führte, ruhige Großraumbüros.`,
     },
   },
   {
@@ -7820,6 +8370,11 @@ Nápad se poprvé objevil roku 1999 jako součást plánů na oživení Štvanic
 这个设想最早在1999年出现，是复兴斯特瓦尼采岛计划的一部分。2022年1月终于动工，通行后取代了多年来在这里摆渡的一条小渡船。桥由彼得·泰伊、马雷克·布兰克和扬·莫雷克设计，用超高性能混凝土建成，因此可以做得格外纤薄：四跨，最大跨度84米，行人和骑车人都能通行。青铜扶手上装饰着雕塑家阿莱什·赫维兹达尔做的小动物头像：朝斯特瓦尼采的一头是野兔，那里从前是狩猎场，岛名就来自“围猎”；朝霍勒绍维采的一头是公牛，那里有过屠宰场；朝卡尔林的一头是马。
 
 🎁 彩蛋：大多数人扶着栏杆却从不看它一眼，可上面的动物讲着一小段本地历史：野兔在哪儿被追猎，牛被赶去了哪儿，马又曾在哪儿干活。只要你停下来看看，这座桥会告诉你身在何处。`,
+      de: `HolKa ist der schlanke weiße Steg über die Moldau zwischen Holešovice und Karlín, über die Spitze der Hetzinsel (Štvanice) hinweg. Sein Spitzname verbindet die Namen der beiden Stadtteile, und eröffnet wurde er im Juli 2023 nach mehr als zwanzig Jahren Planung.
+
+Die Idee tauchte erstmals 1999 auf, als Teil der Pläne zur Wiederbelebung der Hetzinsel. Der Bau begann schließlich im Januar 2022, und mit seiner Eröffnung ersetzte der Steg eine kleine Fähre, die hier jahrelang Menschen übergesetzt hatte. Entworfen haben ihn Petr Tej, Marek Blank und Jan Mourek, gebaut ist er aus ultrahochfestem Beton, der ihn bemerkenswert dünn sein lässt: vier Felder mit bis zu 84 Metern Spannweite, offen für Fußgänger und Radfahrer. Sein bronzenes Geländer zieren kleine Tierköpfe des Bildhauers Aleš Hvízdal: Hasen in Richtung Hetzinsel, eines alten Jagdreviers, dessen Name von der Jagd kommt, Stiere in Richtung Holešovice mit seinem früheren Schlachthof und Pferde in Richtung Karlín.
+
+🎁 Bonus: Die meisten Leute halten sich am Geländer fest, ohne es anzusehen, doch die Tiere darauf erzählen ein kleines Stück Ortsgeschichte: wo die Hasen gejagt wurden, wohin das Vieh getrieben wurde und wo einst die Pferde arbeiteten. Ein Steg, der einem sagt, wo man ist, wenn man stehen bleibt und hinsieht.`,
     },
   },
   {
@@ -7849,6 +8404,11 @@ Nová městská jatka v Holešovicích, otevřená roku 1895, potřebovala lepš
 1895年启用的霍勒绍维采新市屠宰场，需要一条与市中心更好的连接。大桥南段跨过河上的船闸，在1908年至1910年间建成铁桁架结构；斯特瓦尼采和霍勒绍维采之间的一段则在1910年和1911年建成混凝土拱桥，由建筑师帕维尔·亚纳克和工程师弗朗蒂谢克·门茨尔设计。大桥以约瑟夫·赫拉夫卡（1831–1908）命名，他是建筑师、营造商，也是伟大的慈善家。雕塑家扬·什图尔萨在霍勒绍维采一端创作了“劳动”和“人道”两组雕像，博胡米尔·卡夫卡和拉迪斯拉夫·科弗拉内克为桥墩做了浮雕。1958年至1962年，大桥被大幅拓宽，以承载城市南北向的主干道。
 
 🎁 彩蛋：一座装饰着“劳动”和“人道”这样崇高寓意的大桥，建造的主要目的却是让工人和牲口能更方便地去屠宰场。布拉格最宏大的手笔，背后有时是最实际的理由。`,
+      de: `Die Hlávka-Brücke überquert die Moldau zwischen der Neustadt und Holešovice über die Insel Štvanice und ist eine der breitesten Brücken des Landes. Gebaut wurde sie Anfang des 20. Jahrhunderts, und zwar großenteils wegen eines Schlachthofs.
+
+Der neue städtische Schlachthof in Holešovice, 1895 eröffnet, brauchte eine bessere Verbindung ins Zentrum. Der südliche Teil der Brücke über die Schleusen des Flusses wurde 1908 bis 1910 als eiserne Fachwerkkonstruktion gebaut, der Teil zwischen Štvanice und Holešovice 1910 und 1911 als Betonbögen, nach Entwürfen des Architekten Pavel Janák und des Ingenieurs František Mencl. Benannt wurde sie nach Josef Hlávka (1831–1908), Architekt, Baumeister und großer Mäzen. Der Bildhauer Jan Štursa schuf am Holešovicer Ende die Figurengruppen Arbeit und Humanität, Bohumil Kafka und Ladislav Kofránek die Reliefs an den Pfeilern. Zwischen 1958 und 1962 wurde die Brücke stark verbreitert, damit sie die wichtigste Nord-Süd-Straße der Stadt aufnehmen konnte.
+
+🎁 Bonus: Eine Brücke, geschmückt mit edlen Allegorien der Arbeit und der Humanität, wurde vor allem gebaut, damit Arbeiter und Vieh leichter zum Schlachthof kamen. Hinter Prags großartigsten Gesten stecken manchmal die praktischsten Gründe.`,
     },
   },
   {
@@ -7880,6 +8440,11 @@ Dokončen byl roku 1977 podle návrhu Stanislava France, Jana Nováčka a Vladim
 大楼1977年完工，由斯坦尼斯拉夫·弗朗茨、扬·诺瓦切克和弗拉基米尔·芬茨尔设计，作为外贸企业科奥斯波尔的总部，这家公司原来的办公室在1974年贸易博览会宫的大火中被毁。在计划经济时代，科奥斯波尔这类公司负责国家的进出口，所以这栋楼要用不拘一格的造型和裸露的混凝土给外国生意伙伴留下深刻印象。共产主义倒台后科奥斯波尔解散。2000年前后大楼经过翻修，中庭盖上了玻璃金字塔屋顶，以“立方”之名成了商业办公中心。
 
 🎁 彩蛋：把科奥斯波尔赶到沃科维采的那场贸易博览会宫大火，最后也让艺术爱好者受了益：修复后的宫殿成了国家美术馆现代艺术藏品的家。`,
+      de: `The Cube ist ein großer Bürokomplex an der Evropská-Straße in Vokovice, an der Hauptstraße von der Stadt zum Flughafen. In den 1970er-Jahren für ein staatliches Außenhandelsunternehmen errichtet, gehört das Gebäude CUBE zu Prags bemerkenswerten spätmodernen Bauten in Sichtbeton.
+
+Es wurde 1977 nach Entwürfen von Stanislav Franc, Jan Nováček und Vladimír Fencl als Sitz von Koospol fertiggestellt, einem Außenhandelsunternehmen, das beim Brand des Messepalasts 1974 seine bisherigen Büros verloren hatte. In der Planwirtschaft wickelten Unternehmen wie Koospol die Ein- und Ausfuhren des Landes ab, und so sollte das Gebäude ausländische Geschäftspartner mit unkonventionellen Formen und nacktem Beton beeindrucken. Nach dem Ende des Kommunismus hörte Koospol auf zu existieren. Um 2000 wurde das Gebäude renoviert, sein Innenhof mit einem gläsernen Pyramidendach überdeckt, und es wurde unter dem Namen The Cube zu einem gewerblichen Bürozentrum.
+
+🎁 Bonus: Der Brand des Messepalasts, der Koospol nach Vokovice schickte, erwies sich auch für Kunstliebhaber als Glück im Unglück: Der wiederhergestellte Palast wurde zum Zuhause der Sammlung moderner Kunst der Nationalgalerie.`,
     },
   },
   {
@@ -7909,6 +8474,11 @@ Ulice sleduje starou cestu do Velvar, která tudy vedla nejméně od 17. stolet�
 这条街沿着通往韦尔瓦里的老路，这条路至少从17世纪起就从这里经过。1911年这一段以夸美纽斯命名，1934年改以南斯拉夫国王亚历山大命名，他刚刚遇刺身亡，他的国家是捷克斯洛伐克的盟友。1940年纳粹占领者把它改名为“航空街”。战后的1946年，它以南斯拉夫领导人的名字改叫“铁托街”，1948年改为现名，纪念二战中抗击纳粹的南斯拉夫游击队员。此后它一直沿用这个名字，就连铁托本人在莫斯科和布拉格失宠的那些年也没改。
 
 🎁 彩蛋：短短十四年间，这一条街先后致敬了一位南斯拉夫国王，又致敬了那批让南斯拉夫从此再也不会有国王的游击队员。很少有街道能把同一个国家革命的两方都敬了个遍。`,
+      de: `Jugoslávských partyzánů ist eine breite, rund einen Kilometer lange Straße, die vom Vítězné náměstí in Dejvice zum Hotel International führt, entlang der Grenze zwischen Dejvice und Bubeneč. Ihr Name hat sich in weniger als vierzig Jahren fünfmal geändert, und jedes neue Schild verrät etwas darüber, wer gerade an der Macht war.
+
+Die Straße folgt dem alten Weg nach Velvary, der mindestens seit dem 17. Jahrhundert hier entlangführte. 1911 wurde dieser Abschnitt nach Comenius benannt, und 1934 nach König Alexander von Jugoslawien, der gerade ermordet worden war und dessen Land ein Verbündeter der Tschechoslowakei war. Die NS-Besatzer benannten sie 1940 in Letecká (Fliegerstraße) um. Nach dem Krieg, 1946, wurde sie zur Titova, nach dem jugoslawischen Staatschef, und 1948 erhielt sie ihren heutigen Namen, zu Ehren der jugoslawischen Partisanen, die im Zweiten Weltkrieg gegen die Nazis kämpften. Diesen Namen trägt sie seitdem, selbst in den Jahren, als Tito persönlich in Moskau und Prag in Ungnade fiel.
+
+🎁 Bonus: In nur vierzehn Jahren ehrte diese eine Straße erst einen jugoslawischen König und dann die Partisanen, deren Sieg bedeutete, dass nie wieder ein König über Jugoslawien herrschen würde. Nur wenige Straßen haben es geschafft, beiden Seiten der Revolution ein und desselben Landes die Ehre zu erweisen.`,
     },
   },
   {
@@ -7973,6 +8543,11 @@ Engel navrhl Vítězné náměstí jako vznešené klasicistní centrum nové č
 恩格尔把胜利广场设计成新城区德伊维采庄重的古典主义中心，一圈纪念性建筑环绕着一个大圆环，但他的规划有一部分始终没有建成。维多利亚宫所在的地块空了几十年，一度还计划在这里建一座办公楼。最后开发商在这里建了约一百套公寓，配有商铺和地下停车场，由雅库布·齐格勒建筑事务所设计。这栋楼既没有模仿恩格尔的古典主义，也没有无视它，而是试图用现代的语言延续广场庄重、宫殿般的气质。
 
 🎁 彩蛋：广场在20年代被命名为胜利广场，纪念为捷克斯洛伐克带来独立的那场胜利。将近一百年后，终于有一栋建筑补上了它缺失的一角。`,
+      de: `Victoria Palace ist ein Luxus-Wohnhaus am Vítězné náměstí (Siegesplatz) in Dejvice, fertiggestellt in den 2010er-Jahren. Es war der erste völlig neue Bau am Platz seit mehr als achtzig Jahren und füllte eine Lücke im großen Plan, den der Architekt Antonín Engel in den 1920er-Jahren für den Platz entworfen hatte.
+
+Engel konzipierte das Vítězné náměstí als würdevolles, klassisches Zentrum des neuen Stadtteils Dejvice, einen Ring monumentaler Bauten um ein großes Rund, doch Teile seines Plans wurden nie verwirklicht. Das Grundstück des Victoria Palace lag jahrzehntelang brach, und zeitweise war hier ein Bürogebäude geplant. Stattdessen bauten die Investoren rund hundert Wohnungen mit Geschäften und Tiefgarage nach einem Entwurf des Büros Jakub Cigler Architekti. Das Gebäude versucht weder Engels Klassizismus zu kopieren noch ihn zu ignorieren, sondern den würdevollen, palastartigen Charakter des Platzes in moderner Sprache fortzuführen.
+
+🎁 Bonus: Der Platz wurde in den 1920er-Jahren Siegesplatz getauft, zu Ehren des Sieges, der der Tschechoslowakei die Unabhängigkeit brachte. Fast ein Jahrhundert später kam endlich ein Gebäude, das eine seiner fehlenden Ecken vervollständigte.`,
     },
   },
   {
@@ -8036,6 +8611,11 @@ Náměstí bylo založeno roku 1925 a nejdřív se jmenovalo Uralské, podle Ura
 广场建于1925年，最初叫乌拉尔广场，以乌拉尔山命名。德国占领期间，1940年到1945年，它叫玛丽亚·特蕾西亚广场。1952年起，它以俄国诗人亚历山大·普希金命名，这符合共产党执政初期向苏联看齐的文化政策。2011年，一个俄捷商会提议在这里立一尊三米高的普希金铜像，作者是格鲁吉亚出生的雕塑家格奥尔基·弗朗古良，但因当地居民反对，计划作罢。几年后，取而代之揭幕的是一尊朴素得多的诗人胸像。
 
 🎁 彩蛋：这是布拉格少数几个街坊们在“俄国诗人的纪念碑该有多大”这场公开争论中胜出的地方之一。不过在它大部分的岁月里，不管牌子上写着什么名字，这里不过是一座人们遛狗的安静公园。`,
+      de: `Das Puškinovo náměstí ist ein begrünter Platz von etwa 12.500 Quadratmetern im Villenviertel Bubeneč. Er wurde fast so oft umbenannt wie neu bepflanzt, und seine Namen lesen sich wie ein kurzer Überblick darüber, wer Prag gerade über die Schulter schaute.
+
+Der Platz wurde 1925 angelegt und hieß zunächst Uralské náměstí, nach dem Uralgebirge. Während der deutschen Besatzung, von 1940 bis 1945, war er der Maria-Theresien-Platz. Seit 1952 trägt er den Namen des russischen Dichters Alexander Puschkin, eine Wahl, die zur sowjetisch ausgerichteten Kulturpolitik der frühen kommunistischen Jahre passte. 2011 schlug eine russisch-tschechische Handelskammer eine drei Meter hohe Bronzestatue Puschkins des in Georgien geborenen Bildhauers Georgi Franguljan vor, doch nach Einwänden der Anwohner wurde der Plan fallen gelassen. Stattdessen wurde einige Jahre später eine viel bescheidenere Büste des Dichters enthüllt.
+
+🎁 Bonus: Es ist einer der wenigen Orte in Prag, an denen die Nachbarn einen öffentlichen Streit darüber gewonnen haben, wie groß das Denkmal eines russischen Dichters sein soll. Die meiste Zeit über war der Platz aber einfach ein ruhiger Park, in dem Leute ihre Hunde ausführen, ganz gleich, was auf dem Schild steht.`,
     },
   },
   {
@@ -8099,6 +8679,11 @@ V polovině 17. století koupil staroměstský měšťan Václav Doležal, povol
 17世纪中叶，老城商人、以做姜饼为业的瓦茨拉夫·多莱扎尔买下了这里原来的葡萄园和农庄，后来这里就被叫作“佩尼卡日卡”，取自捷克语的“姜饼匠”。此后又有几位姜饼师傅拥有过这处产业，1691年庄园里建起了一座巴洛克礼拜堂，1693年祝圣。它平面呈椭圆形，有一个祭坛壁龛、一个穹顶和顶上的小采光亭。后来由沙尔卡的圣马提亚堂区照管。从50年代起，庄园归科学院的一个研究所所有，礼拜堂渐渐破败。2008年它转归市政府，2009年和2010年修复后重新祝圣。
 
 🎁 彩蛋：这座礼拜堂的存在，要归功于一门17世纪的姜饼生意。布拉格那种淋着糖霜的蜂蜜姜饼是一门受人看重的手艺，在这里，它出钱建起了一座屹立了三百多年的小小祈祷之所。`,
+      de: `Die St.-Michaels-Kapelle ist eine kleine Barockkapelle in Dejvice, auf dem Gelände des alten Hofguts Pernikářka. Gebaut hat sie Ende des 17. Jahrhunderts eine Familie von Lebküchnern, und nach einer sorgfältigen Restaurierung ist sie wieder eine lebendige Kapelle.
+
+Mitte des 17. Jahrhunderts kaufte der Altstädter Kaufmann Václav Doležal, von Beruf Lebküchner, hier einen ehemaligen Weinberg mit Hof, der später Pernikářka genannt wurde, nach dem tschechischen Wort für Lebküchner. Noch mehrere Lebkuchenmeister besaßen das Anwesen, und 1691 wurde auf seinem Gelände eine Barockkapelle gebaut und 1693 geweiht. Sie hat einen ovalen Grundriss mit einer Altarnische, ein Kuppelgewölbe und obenauf eine kleine Laterne. Später betreute sie die Pfarrei St. Matthias in Šárka. Ab den 1950er-Jahren gehörte das Anwesen einem Institut der Akademie der Wissenschaften, und die Kapelle verfiel langsam. 2008 ging sie an die Stadt über und wurde nach der Rekonstruktion 2009 und 2010 erneut geweiht.
+
+🎁 Bonus: Diese Kapelle verdankt ihre Existenz den Gewinnen eines Lebkuchengeschäfts aus dem 17. Jahrhundert. Der berühmte Prager Honiglebkuchen mit Zuckerguss war ein geschätztes Handwerk, und hier bezahlte er ein kleines Gebetshaus, das mehr als drei Jahrhunderte überdauert hat.`,
     },
   },
   {
@@ -8128,6 +8713,11 @@ V polovině 19. století vlastnil Jan Wiltsch sousední usedlost Hercovku. Proda
 19世纪中叶，扬·维尔奇拥有隔壁的赫尔措夫卡庄园。他把那座庄园卖了，却留下了一部分地，大约在1855年，把这里原有的老房子改建成了这座庄园。新房子用了他姓氏的捷克化版本，叫“弗尔乔夫卡”。他死后，房子传给了亲戚，又在越来越多的继承人之间分割，一度多达十几人，对一栋朴素的乡间房子来说，这份遗产实在复杂。它自1958年起受文物保护，至今仍有人居住。
 
 🎁 彩蛋：杰维采过去散布着许多这样的庄园，农舍和葡萄园宅子，各有各的名字，零零星星地分布在山坡上，后来现代城区长过来盖住了它们。大多数已经消失了；弗尔乔夫卡是少数幸存下来的之一，提醒人们这片满是使馆和大学的热闹街区，不久以前还是农田。`,
+      de: `Die Vlčovka ist ein altes Gehöft in Dejvice, ein Landhaus mit Treppengiebel und einer Terrasse an der Südseite, heute ringsum von den Straßen der Stadt umgeben. Ihren Namen verdankt sie, fast im Ausschlussverfahren, dem Mann, der sie baute, nachdem er sein vorheriges Gut verkauft hatte.
+
+Mitte des 19. Jahrhunderts besaß Jan Wiltsch das benachbarte Gut Hercovka. Er verkaufte es, behielt aber einen Teil des Landes, und um 1855 baute er darauf dieses Gehöft, indem er ältere Gebäude umgestaltete, die hier bereits standen. Das neue Haus erhielt eine tschechisierte Form seines Nachnamens: Vlčovka. Nach seinem Tod ging es an seine Verwandten und wurde unter eine immer größere Schar von Erben aufgeteilt, zeitweise mehr als ein Dutzend, ein kompliziertes Erbe für ein einziges bescheidenes Landhaus. Seit 1958 steht es unter Denkmalschutz, und es wird bis heute bewohnt.
+
+🎁 Bonus: Dejvice war einst mit solchen Gehöften übersät, Bauernhöfen und Weingütern, jedes mit eigenem Namen, verstreut über die Hänge, bevor das moderne Viertel über sie hinwegwuchs. Die meisten sind verschwunden; die Vlčovka ist eines der wenigen, die überlebt haben und daran erinnern, dass dieses geschäftige Viertel der Botschaften und Universitäten vor gar nicht so langer Zeit Ackerland war.`,
     },
   },
   {
@@ -8524,6 +9114,13 @@ Tenká půda a plné slunce na vrcholu udržují louku suchou a otevřenou, podo
 顶上土层薄、阳光足，草甸干燥开阔，像一小片草原，喜热的植物和昆虫就在首都的正中间安家。一条有标识的小路环绕这片区域，布拉格植物园的自然科普步道也从附近经过。
 
 🎁 彩蛋：这片看起来普普通通的草地下面的岩石，比伏尔塔瓦河谷还老，比阿尔卑斯山还老，比山上其他一切都老得多。几亿年的领先优势，就静静地藏在一片草地底下。`,
+      de: `Die Wiese auf der Velká skála, dem Großen Felsen, liegt auf dem höchsten Punkt von Troja, auf einem der härtesten und ältesten Gesteine Prags. Von hier oben blickt man über das Moldautal, die Weinberge von Troja und die Dächer der nördlichen Vororte.
+
+Der Felsen ist ein Rücken aus Buližník, einem dunklen, äußerst harten Kieselgestein, etwa 500 Meter lang und 40 bis 50 Meter mächtig. Er entstand im Proterozoikum, vor mehr als einer halben Milliarde Jahren, aus kieselsäurereichen Ablagerungen am Grund eines urzeitlichen Meeres. Weil er so hart ist, verwitterte er viel langsamer als die weicheren Gesteine um ihn herum, und so ragt er heute als deutlicher Rücken aus der Landschaft. Er ist als Naturdenkmal geschützt.
+
+Die dünne Bodenschicht und die volle Sonne auf der Kuppe halten die Wiese trocken und offen, fast wie ein kleines Stück Steppe, und wärmeliebende Pflanzen und Insekten leben hier mitten in einer Hauptstadt. Ein markierter Weg führt um das Gebiet herum, und der Naturlehrpfad des Botanischen Gartens Prag verläuft in der Nähe.
+
+🎁 Bonus: Der Fels unter diesem gewöhnlich aussehenden Gras ist älter als das Moldautal, älter als die Alpen und ungleich älter als alles andere auf dem Hügel. Ein paar hundert Millionen Jahre Vorsprung, still unter einer Wiese versteckt.`,
     },
   },
 
@@ -8681,6 +9278,11 @@ Ves má hluboké kořeny. Ve 13. století patřila benediktinkám od sv. Jiří 
 这个村子渊源很深。13世纪时，它属于布拉格城堡圣乔治修女院的本笃会修女，后来又归老城的市民所有。城堡本身建于18世纪下半叶，是一组小型晚期巴洛克建筑，19世纪初正立面被改成了古典主义风格。1820年，英国男爵艾萨克·奥斯本买下了它，把村里的两座农庄合并，把城堡当作自己的住处，又把下面的农庄改成仆人住所，外号叫“施特拉斯堡”。1904年，两处产业都被当时正在波赫尼采兴建的大型精神病院吞并，城堡至今仍在医院院区内，供医院使用，不对游客开放。
 
 🎁 彩蛋：男爵家里人给老仆人住所起的外号“施特拉斯堡”，比男爵、比农庄，甚至可以说比城堡本身的名气都活得长。两百年后，波赫尼采人认得的仍然是这个名字。`,
+      de: `Schloss Bohnice ist ein bescheidener eingeschossiger Barockbau im alten Dorfkern von Bohnice, gegenüber der Kirche St. Peter und Paul. Sein letzter privater Besitzer war, recht unwahrscheinlich, ein englischer Baron.
+
+Das Dorf hat tiefe Wurzeln. Im 13. Jahrhundert gehörte es den Benediktinerinnen des Georgsklosters auf der Prager Burg, später Bürgern der Altstadt. Das Schloss selbst stammt aus der zweiten Hälfte des 18. Jahrhunderts, eine kleine spätbarocke Anlage, deren Fassade Anfang des 19. Jahrhunderts klassizistisch umgestaltet wurde. 1820 kaufte es ein englischer Baron, Isaac Osborne, der die beiden Höfe des Dorfes zusammenlegte, das Schloss zu seinem Wohnsitz machte und den unteren Hof in Unterkünfte für sein Personal umbaute, die den Spitznamen „Štrasburk“ bekamen. 1904 gingen beide Besitzungen in der riesigen neuen psychiatrischen Klinik auf, die in Bohnice entstand, und das Schloss gehört bis heute zum Klinikgelände, dient deren eigenen Zwecken und ist für Besucher geschlossen.
+
+🎁 Bonus: Der Spitzname, den der Haushalt des Barons den alten Dienstbotenunterkünften gab, Štrasburk, überlebte den Baron, den Hof und wohl auch den Ruhm des Schlosses selbst. Zwei Jahrhunderte später ist es noch immer der Name, den man in Bohnice kennt.`,
     },
   },
   {
@@ -8710,6 +9312,11 @@ Roku 1820 koupil anglický baron Isaac Osborne bohnický zámek a vesnické dvor
 1820年，英国男爵艾萨克·奥斯本买下了波赫尼采城堡和村里的农庄，原先的下农庄被改成他仆人的住处，从此被叫作“施特拉斯堡”。这个名字粘在了老波赫尼采的这个角落，后来又落到一家名叫“斯特拉斯堡城”的乡村酒馆上。1998年，这栋老房子被改建成临终关怀院，为重病晚期的人提供姑息照护。这里有二十来个房间，几乎都是单人间，每间都有独立浴室，全天候有护理人员照看。家属白天黑夜任何时候都可以来探望，这正是临终关怀的核心理念：没有人应该孤独地、痛苦地离世。
 
 🎁 彩蛋：波赫尼采的这个角落叫“施特拉斯堡”已经约两百年了，从男爵家里的私人玩笑，传到一家公共酒馆，再传到一座现代临终关怀院，却从来和真正的斯特拉斯堡毫无关系。`,
+      de: `Das Hospiz Štrasburk ist ein Hospiz im alten Dorfkern von Bohnice. Verfolgt man seinen Namen weit genug zurück, führt er überhaupt nicht nach Frankreich, sondern zu einem Spitznamen, den der Haushalt eines englischen Barons 1820 den Unterkünften seiner Dienerschaft gab, und der hat den Baron, ein Dorfwirtshaus und zwei Jahrhunderte Geschichte überlebt.
+
+1820 kaufte der englische Baron Isaac Osborne das Schloss Bohnice und die Höfe des Dorfes, und der frühere untere Hof, zu Wohnungen für sein Personal umgebaut, wurde fortan Štrasburk genannt. Der Name blieb an diesem Winkel des alten Bohnice hängen und später an einem Dorfwirtshaus namens „Zur Stadt Straßburg“. 1998 wurde das alte Gebäude zu einem Hospiz umgebaut, einem Ort der Palliativpflege für Menschen im letzten Stadium einer schweren Krankheit. Es hat rund zwei Dutzend Zimmer, fast alle Einzelzimmer, jedes mit eigenem Bad, und Pflege rund um die Uhr. Angehörige können zu jeder Stunde des Tages und der Nacht kommen, und genau das ist der Kern der Hospizidee: Niemand soll allein oder unter Schmerzen sterben müssen.
+
+🎁 Bonus: Dieser Winkel von Bohnice trägt den Namen Štrasburk seit rund zweihundert Jahren. Er wanderte vom privaten Scherz eines Barons zu einem öffentlichen Wirtshaus und weiter zu einem modernen Hospiz, ohne je etwas mit dem echten Straßburg zu tun gehabt zu haben.`,
     },
   },
   {
@@ -8739,6 +9346,11 @@ Původní románský kostel vysvětil 30. května 1158 pražský biskup Daniel z
 最初的罗马式教堂于1158年5月30日由布拉格主教丹尼尔祝圣，国王弗拉迪斯拉夫二世和王后尤迪特在场，那一年正是弗拉迪斯拉夫加冕为王的年份。18世纪末，工人们拆旧祭坛时发现了一个密封的铅匣。里面是教堂的建堂文书，丹尼尔主教在文书中记下自己把圣髑放进了祭坛石里，写明了在场的国王和王后，还写明维谢赫拉德教长格尔瓦修斯是教堂的建立者。教堂后来几经改建和改动，但骨子里依然是一座简朴的小村教堂。
 
 🎁 彩蛋：六百多年来，这座教堂一直把证明自己诞生的凭据封在自己的祭坛里。它最重要的历史文献，藏在一个不把家具拆开谁也不会去找的地方。`,
+      de: `Die St.-Peter-und-Paul-Kirche steht auf dem alten Dorfanger von Bohnice, heute umgeben von einer großen Plattenbausiedlung. Sie gehört zu den ältesten Kirchen Prags, deren Gründung sich genau datieren lässt, dank einer Urkunde, die versiegelt in ihrem Altar gefunden wurde.
+
+Die ursprüngliche romanische Kirche wurde am 30. Mai 1158 von Bischof Daniel von Prag geweiht, in Anwesenheit von König Wladislaw II. und Königin Judith, und zwar genau in dem Jahr, in dem Wladislaw zum König gekrönt wurde. Als Arbeiter Ende des 18. Jahrhunderts den alten Altar abbauten, fanden sie eine versiegelte Bleikapsel. Darin lag die Gründungsurkunde, in der Bischof Daniel festhielt, dass er heilige Reliquien in den Altarstein gelegt hatte, den anwesenden König und die Königin nannte und den Wyschehrader Propst Gervasius als Gründer der Kirche angab. Die Kirche wurde später mehrmals umgebaut und verändert, doch im Kern ist sie eine kleine, schlichte Dorfkirche geblieben.
+
+🎁 Bonus: Mehr als sechshundert Jahre lang trug die Kirche den Beweis ihrer eigenen Geburt versiegelt in ihrem Altar. Ihr wichtigstes historisches Dokument lag an dem einzigen Ort versteckt, an dem niemand nachsehen würde, ohne die Möbel auseinanderzunehmen.`,
     },
   },
   {
@@ -8810,6 +9422,11 @@ Budova byla dokončena ve 20. letech a divadlo začalo fungovat roku 1932. Od za
 剧院的楼在20世纪20年代建成，1932年开始演出。从一开始它就有两个用途：为病人提供娱乐和社交生活，后来又成了病人和医护人员同台演出的舞台，那是一种治疗，而不是表演。这项工作中断了几十年，1991年9月重新开始，剧院作为面向病人和公众的文化、社交和教育中心重新开放，放电影、办音乐会、演话剧。
 
 🎁 彩蛋：它最有名的活动是“篱笆之间”艺术节，从1992年起每年举办，融合音乐、戏剧和心理健康知识普及。它吸引成千上万的观众在一个周末里自愿走进精神病院的大门。一个当初为了让外界保持小心距离而建的地方，如今把外界请了进来，这恰恰就是它的用意。`,
+      de: `Das Divadlo Za plotem, das Theater hinter dem Zaun, steht auf dem Gelände der psychiatrischen Klinik Bohnice im Norden Prags. Es soll das einzige professionelle Theater im Land sein, das innerhalb einer psychiatrischen Klinik arbeitet, und seine größte jährliche Veranstaltung zieht Menschenmengen an, um die es manches gewöhnliche Theater beneiden würde.
+
+Das Gebäude wurde in den 1920er-Jahren fertiggestellt, und 1932 nahm das Theater seine Arbeit auf. Von Anfang an diente es zwei Zwecken: Unterhaltung und geselligem Leben für die Patienten und später als Bühne, auf der Patienten und Personal gemeinsam spielten, als Therapie und nicht als Spektakel. Diese Arbeit war jahrzehntelang unterbrochen und begann im September 1991 von Neuem, als das Theater als kulturelles, soziales und Bildungszentrum für Patienten und Öffentlichkeit gleichermaßen wiedereröffnet wurde, mit Filmen, Konzerten und Theaterstücken.
+
+🎁 Bonus: Seine bekannteste Veranstaltung ist das Festival Mezi ploty, „Zwischen den Zäunen“, das seit 1992 jedes Jahr stattfindet, eine Mischung aus Musik, Theater und Aufklärung über psychische Gesundheit. Es lockt Tausende von Besuchern an, die für ein Wochenende freiwillig durch die Tore einer psychiatrischen Klinik gehen. Ein Ort, der gebaut wurde, um die Welt auf vorsichtigem Abstand zu halten, lädt sie nun herein, und genau darum geht es.`,
     },
   },
   {
@@ -8964,6 +9581,11 @@ Stavebně historické průzkumy naznačují, že vznikl ve druhé polovině 13. 
 建筑调查显示，它建于13世纪下半叶，身上还留着更早的罗马式阶段的痕迹。关于这个堂区的文字记载可以追溯到查理四世时期：1355年2月5日的一份文书，确认一位名叫沃尔法德的神父接掌因马捷伊神父去世而空缺的堂区。最初，光线只能从南门和圣坛上唯一的一扇窗户照进来。如今那扇门已经被砖封住，只能看到它罗马式拱门的顶端。教堂内部在15世纪初绘上了壁画，18世纪又进行了扩建。到了1910年，埃恩斯特·埃马努埃尔·席尔瓦-塔鲁卡伯爵夫妇出资进行了第二次大改造，目标就是恢复它的哥特式面貌。
 
 🎁 彩蛋：席尔瓦-塔鲁卡最为人知的，是在布拉格城外普鲁霍尼采打造的大型风景园林，如今已列入联合国教科文组织世界遗产。他最著名的作品是一座设计得像完美自然风景的园林，而这件低调的作品，是一座被他刻意弄得比原本更显老的教堂。`,
+      de: `Die St.-Jakobs-Kirche, geweiht Jakobus dem Älteren, ist das älteste Bauwerk von Petrovice, eine kleine frühgotische Kirche am südöstlichen Rand Prags. Zu Beginn des 20. Jahrhunderts erlebte sie eine seltene Art von Renovierung, deren Ziel nicht war, sie zu modernisieren, sondern sie wieder überzeugend mittelalterlich aussehen zu lassen.
+
+Bauhistorische Untersuchungen deuten darauf hin, dass sie in der zweiten Hälfte des 13. Jahrhunderts entstand, und sie trägt noch Spuren einer noch älteren romanischen Phase. Schriftliche Nachrichten über die Pfarrei reichen bis in die Regierungszeit Karls IV. zurück: Eine Urkunde vom 5. Februar 1355 bestätigt einen Priester namens Volfard auf der Pfarrei, die durch den Tod des Priesters Matěj frei geworden war. Licht fiel ursprünglich nur durch eine Südtür und ein einziges Fenster im Chor herein. Die Tür ist heute zugemauert, und nur noch der Scheitel ihres romanischen Bogens ist zu sehen. Das Innere wurde Anfang des 15. Jahrhunderts ausgemalt, und im 18. Jahrhundert wurde die Kirche erweitert. 1910 bezahlten dann Graf Ernst Emanuel Silva-Tarouca und seine Frau einen zweiten großen Umbau, der ausdrücklich ihr gotisches Aussehen zurückbringen sollte.
+
+🎁 Bonus: Silva-Tarouca ist vor allem als Schöpfer des großen Landschaftsparks von Průhonice bekannt, gleich vor den Toren Prags und heute UNESCO-Welterbe. Sein berühmtestes Werk ist also ein Park, der wie perfekte natürliche Landschaft aussehen sollte, und dieses stillere eine Kirche, die er bewusst älter aussehen ließ, als sie ohnehin schon war.`,
     },
   },
   {
@@ -9035,6 +9657,11 @@ Na jedno místo se tu vejde hodně: prolézačky, lanové mosty, houpačky a skl
 这里一个园子装了很多东西：攀爬架、绳索桥、秋千和滑梯、脚踏卡丁车、蹦床、赤脚感官步道、一个小动物园，夏天还有戏水区。一座大温室在雨天兼作室内游戏室，整个园区离布拉格-霍尔尼·梅霍卢皮火车站只有几步路，不开车也很容易到。
 
 🎁 彩蛋：小鼹鼠本身是动画师兹德涅克·米莱尔在1956年创造的，据说他选中鼹鼠，是因为被一个鼹鼠丘绊了一跤。因为这些动画几乎没有对白，只有几声欢快的叫声，所以不用翻译就能在全世界播放，小鼹鼠从德国一路红到中国和日本。一个从没用任何语言说过一个字的角色，成了地球上最有名的捷克人之一。`,
+      de: `Krtkův svět, die Welt des kleinen Maulwurfs, ist ein Familien-Freizeitpark am südöstlichen Stadtrand von Prag, bei Horní Měcholupy. Er dreht sich ganz um einen kleinen Zeichentrick-Maulwurf, der nie ein Wort gesagt hat, und ist einer der lautesten und fröhlichsten Spielplätze auf dieser Seite der Stadt.
+
+Auf einem Gelände findet sich hier eine Menge: Klettergerüste, Seilbrücken, Schaukeln und Rutschen, Tretgokarts, Trampoline, ein Barfußpfad für die Sinne, ein kleiner Zoo und im Sommer ein Wasserspielplatz. Ein großes Gewächshaus dient an Regentagen als überdachtes Spielzimmer, und der ganze Park liegt nur ein paar Gehminuten vom Bahnhof Horní Měcholupy entfernt, man kommt also auch ohne Auto leicht hin.
+
+🎁 Bonus: Den Maulwurf selbst, Krtek, erfand 1956 der Trickfilmzeichner Zdeněk Miler, der sich angeblich für einen Maulwurf entschied, nachdem er über einen Maulwurfshügel gestolpert war. Weil die Filme fast ohne Dialoge auskommen, nur mit ein paar fröhlichen Lauten, konnten sie ohne Übersetzung in aller Welt gezeigt werden, und Krtek wurde von Deutschland bis China und Japan berühmt. Eine Figur, die in keiner Sprache je ein Wort gesagt hat, wurde zu einem der bekanntesten Tschechen der Welt.`,
     },
   },
   {
@@ -9064,6 +9691,11 @@ Na tomto místě stál od středověku dvůr a v 19. století byla jeho hlavní 
 从中世纪起这里就有一座农庄，到19世纪，它的主楼已经气派到被称作“小城堡”。近几十年里，这座老农庄变成了一个深受当地人喜爱的迷你动物园和亲子农场，这些年里住过马、牛、山羊、绵羊、猪、兔子、鸭子、鹅，还有几位更有异域风情的客人，比如一只鸵鸟和一只巴塔哥尼亚豚鼠，从地铁C线终点站走过来就到。它成了附近南城大型住宅区里许多家庭最爱的出游去处。
 
 🎁 彩蛋：最近这家动物园和主管部门起了纠纷，当局认定它是在没有相应许可证的情况下作为动物园经营，它只好对游客关门。于是布拉格的这一小块地方，相隔几百年，两次在官方记录里被它“不再是什么”来定义：一次是没有村民的村子，一次是不准当动物园的动物园。`,
+      de: `Der Zoopark Milíčov ist eine kleine Bauernhof-Menagerie am Rand des Milíčov-Waldes im Südosten Prags, nahe der Metrostation Háje. Er steht auf einem Boden mit einer unheimlichen Fußnote in der Geschichte: Das Dorf, das hier einst lag und ebenfalls Milíčov hieß, taucht in den Quellen vor allem auf, um festzuhalten, dass alle seine Bewohner verschwunden waren.
+
+Seit dem Mittelalter stand an dieser Stelle ein Gutshof, und im 19. Jahrhundert war sein Hauptgebäude stattlich genug, um als kleines Schloss zu gelten. In den letzten Jahrzehnten wurde das alte Hofgelände zu einem beliebten Mini-Zoo mit Streichelgehege, in dem über die Jahre Pferde, Kühe, Ziegen, Schafe, Schweine, Kaninchen, Enten, Gänse und ein paar exotischere Gäste lebten, etwa ein Strauß und ein Großer Pampashase, alles zu Fuß von der Endstation der Metrolinie C erreichbar. Für Familien aus den großen Plattenbausiedlungen von Jižní Město in der Nähe wurde er zu einem Lieblingsausflugsziel.
+
+🎁 Bonus: Vor Kurzem bekam der Zoo Ärger mit den Behörden, die entschieden, er betreibe einen zoologischen Garten ohne die dafür nötige Lizenz, und er musste für Besucher schließen. So ist dieses Stück Prag zweimal, im Abstand von Jahrhunderten, in amtlichen Akten über das definiert worden, was es nicht mehr war: einmal als Dorf ohne Dorfbewohner und jetzt als Zoo, der kein Zoo sein darf.`,
     },
   },
   {
@@ -9163,6 +9795,11 @@ Kostel nejspíš sahá do 11. nebo 12. století, zhruba do doby, kdy se Hostiva�
 这座教堂大概可以追溯到11或12世纪，差不多就是霍斯蒂瓦日首次出现在科斯马斯编年史里的时候。1132年，村子被捐给了萨扎瓦修道院，13世纪修士们把教堂改建成了大致今天的样子，北侧还有一道早期哥特式门廊，后来被砖封住了。18世纪它添了半圆后殿的巴洛克式窗户、新的门廊和圣器室、一座洛可可祭坛，屋顶上还加了一个洋葱顶的小塔，1800年前后又按古典主义风格改造了一次。旁边立着那座古老的木钟楼。
 
 🎁 彩蛋：在最近一次修复中，人们在半圆后殿里发现了13世纪下半叶的壁画，它们在一层层灰泥和涂料下面藏了好几百年。这座教堂先后被改建成哥特式、巴洛克式和古典主义风格，而它最古老的宝贝被灰泥盖住的时间，比布拉格大多数建筑存在的时间还长。`,
+      de: `Die Johannes-Enthauptung-Kirche ist das älteste Bauwerk von Hostivař, eine Dorfkirche am südöstlichen Rand Prags. Jahrhundertelang verbarg sie unter späterem Putz eine Reihe mittelalterlicher Wandmalereien, bis Restauratoren sie freilegten.
+
+Die Kirche reicht wohl ins 11. oder 12. Jahrhundert zurück, etwa in die Zeit, in der Hostivař zum ersten Mal in der Chronik des Cosmas auftaucht. 1132 wurde das Dorf dem Kloster Sázava geschenkt, und im 13. Jahrhundert bauten die Mönche die Kirche ungefähr in ihre heutige Gestalt um, mit einem frühgotischen Portal an der Nordseite, das später zugemauert wurde. Im 18. Jahrhundert bekam sie barocke Fenster in der Apsis, eine neue Vorhalle und Sakristei, einen Rokokoaltar und ein kleines Dachtürmchen mit Zwiebelhaube, und um 1800 wurde sie noch einmal im klassizistischen Stil umgestaltet. Daneben steht der alte hölzerne Glockenturm.
+
+🎁 Bonus: Bei einer jüngeren Restaurierung fand man in der Apsis Wandmalereien aus der zweiten Hälfte des 13. Jahrhunderts, die jahrhundertelang unter Schichten von Putz und Farbe verborgen gewesen waren. Die Kirche wurde nacheinander gotisch, barock und klassizistisch umgebaut, und ihr ältester Schatz lag länger unter dem Putz versteckt, als die meisten Gebäude Prags überhaupt existieren.`,
     },
   },
   {
@@ -9255,6 +9892,11 @@ Dvůr je poprvé zmíněn roku 1362, kdy už patřil Sázavskému klášteru: to
 这座农庄最早见于1362年的记载，当时已归萨扎瓦修道院所有：那一年，修道院长把它连同当地的村政司法所一起抵押给了一位名叫莱什佳尼的佩特日克的村长。后来，庄园中央建起了一座小城堡。几百年间，农庄几经易手，经手的有波希米亚王国的最高城堡伯爵，也有波希米亚各等级议会。1870年到1919年，它的一部分归莫德扎尼糖厂使用，一战后庄园被收归国有。它现在的名字纪念的是最后一位在这里耕种的弗朗蒂谢克·图尔采茨，据大多数当地人的回忆，他是个睿智而善良的人。
 
 🎁 彩蛋：从1994年起，修复后的农庄成了布拉格的生态教育中心，有农场动物、菜园、给学校开设的课程，还有季节性的集市。一座历经将近七百年修道院、王室和工业历史的农庄，最后用的是那位人人都喜欢的佃户的名字，看来做个好邻居，能比几个世纪的机构活得更久。`,
+      de: `Toulcův dvůr ist ein großer alter Gutshof in Hostivař, mit Hof, Scheunen, einer kleinen Feste und Feldern, die bis zum Botič hinunterreichen. Er ist nach seinem letzten Pächter benannt, was ein bisschen so ist, als würde man ein ganzes Gut nach dem benennen, der es zufällig gerade gepachtet hatte, als alle aufhörten hinzusehen.
+
+Der Hof wird erstmals 1362 erwähnt, als er bereits dem Kloster Sázava gehörte: In jenem Jahr verpfändete der Abt ihn samt dem örtlichen Sitz der Dorfgerichtsbarkeit an einen Richter namens Petřík von Lešťany. Später wurde mitten im Areal eine kleine Feste errichtet. Im Lauf der Jahrhunderte ging das Gut durch viele Hände, darunter die des Oberstburggrafen von Böhmen und der böhmischen Stände. Zwischen 1870 und 1919 diente ein Teil davon der Zuckerfabrik Modřany, und nach dem Ersten Weltkrieg wurde das Gut verstaatlicht. Sein heutiger Name ehrt František Toulec, den letzten, der es bewirtschaftete, und den die meisten örtlichen Überlieferungen als klugen und gütigen Mann in Erinnerung behalten.
+
+🎁 Bonus: Seit 1994 ist der restaurierte Hof Prags Zentrum für Umweltbildung, mit Nutztieren, Gärten, Workshops für Schulen und saisonalen Märkten. Ein Hof mit fast siebenhundert Jahren Kloster-, Herrscher- und Industriegeschichte trägt am Ende den Namen des einen Pächters, den alle mochten, ein Beweis dafür, dass gute Nachbarschaft Jahrhunderte von Institutionen überdauern kann.`,
     },
   },
   {
@@ -9355,6 +9997,11 @@ Dolejší mlýn je nejspíš starší z obou a stál tu pravděpodobně už konc
 下磨坊大概是两座里更老的一座，很可能在14世纪末就已经在这里了：1434年的记载里有一位名叫伊拉的磨坊主。约1700年它被改建成巴洛克风格，改作农庄，19世纪再次重建，2004年进行了现代化改造。上磨坊由布布纳的安娜·萨洛梅娜在1623年至1638年间建造，1678年毁于火灾，19世纪初重建。1880年，安东宁·什韦赫拉连同农庄一起买下了它，他的儿子也叫安东宁·什韦赫拉，后来成为两次大战之间捷克斯洛伐克最重要的政治家之一，三度出任总理。两座磨坊一向是搭档干活：一条从博季奇溪引出的水渠先带动上磨坊，再流向下游带动下磨坊。
 
 🎁 彩蛋：1880年什韦赫拉一家买下这座磨坊农庄时，不可能想到家里的小儿子有朝一日会领导一个当时还不存在的国家的政府。霍斯蒂瓦日这个安静的角落，就是第一共和国最有权势的人物之一长大的地方。`,
+      de: `Die Obere und die Untere Mühle sind zwei alte Wassermühlen am Botič in Hostivař, eine Erinnerung an die Zeit, als hier ein Bauerndorf lag und kein Prager Vorort. Beide stehen als Kulturdenkmäler unter Schutz.
+
+Die Untere Mühle ist wohl die ältere der beiden und stand vermutlich schon Ende des 14. Jahrhunderts hier: 1434 ist ein Müller namens Jíra belegt. Um 1700 wurde sie barock umgebaut, in einen Gutshof verwandelt, im 19. Jahrhundert erneut umgebaut und 2004 modernisiert. Die Obere Mühle ließ Anna Salomena von Bubna zwischen 1623 und 1638 errichten; 1678 brannte sie ab, und Anfang des 19. Jahrhunderts wurde sie wieder aufgebaut. 1880 kaufte sie zusammen mit dem Gut Antonín Švehla, dessen gleichnamiger Sohn Antonín Švehla einer der führenden Politiker der Tschechoslowakei der Zwischenkriegszeit wurde und dreimal Ministerpräsident war. Die beiden Mühlen arbeiteten immer als Paar: Ein einziger, vom Botič abgezweigter Mühlgraben trieb zuerst die Obere Mühle an und floss dann weiter zur Unteren Mühle flussabwärts.
+
+🎁 Bonus: Als die Familie Švehla 1880 das Mühlengut kaufte, konnte sie nicht ahnen, dass der junge Sohn des Hauses eines Tages die Regierung eines Landes führen würde, das es damals noch gar nicht gab. In diesem stillen Winkel von Hostivař wuchs einer der mächtigsten Männer der Ersten Republik auf.`,
     },
   },
 
@@ -9386,6 +10033,11 @@ Rozhodnutí postavit tu novou zvonici padlo roku 1977, když kolem rostlo sídli
 在这里建一座新钟楼的决定是1977年做出的，当时周围的住宅区正在兴建。艺术家安东宁·赫普纳尔的设计直到1990年才获批，因为共产党当局并不急于在新的社会主义住宅区里添一座带宗教色彩的建筑。挂在里面的钟来自邻近下梅霍卢皮村中草地上的一座旧钟楼。那座钟楼建于19世纪末，70年代为了给同一片住宅区腾地方被拆掉了。钟楼遭到破坏后，在2016年得到修复，如今每天响两次，中午一次，傍晚六点一次。
 
 🎁 彩蛋：你中午听到的钟声，最初是在另一个村子里响起的，挂在一座早在这座钟楼获准建造之前就被拆掉的钟楼里。它躲过了推土机，在几步之外找到了新家。`,
+      de: `Das Glockentürmchen Dačická ist ein kleiner moderner Glockenstuhl am Rand der Plattenbausiedlung in Horní Měcholupy, dort, wo die neue Siedlung auf das alte Dorf trifft. Es dauerte mehr als ein Jahrzehnt, bis man es bauen durfte, und seine Glocke ist älter als der Turm selbst.
+
+Der Beschluss, hier einen neuen Glockenturm zu errichten, fiel 1977, als ringsum die Siedlung entstand. Der Entwurf des Künstlers Antonín Hepnar wurde erst 1990 genehmigt, denn die kommunistischen Behörden hatten es nicht eilig, einer neuen sozialistischen Siedlung einen religiös anmutenden Bau hinzuzufügen. Die Glocke darin stammt aus einem älteren Glockentürmchen auf dem Dorfanger des benachbarten Dolní Měcholupy. Dieses war Ende des 19. Jahrhunderts errichtet und in den 1970er-Jahren abgerissen worden, um eben jener Siedlung Platz zu machen. Nach Schäden durch Vandalen wurde das Türmchen 2016 repariert, und heute läutet es zweimal am Tag, mittags und um sechs Uhr abends.
+
+🎁 Bonus: Die Glocke, die man mittags hört, begann ihre Laufbahn in einem anderen Dorf, in einem Turm, der abgerissen wurde, lange bevor dieser hier gebaut werden durfte. Sie überlebte die Bulldozer und fand nur ein paar Schritte weiter ein neues Zuhause.`,
     },
   },
   {
@@ -9421,6 +10073,13 @@ Dnes je to městská část s několika tisíci obyvateli, se starou návsí, no
 如今它是一个有几千居民的城区，有老村的草地、新房子，周围是田野和树林。
 
 🎁 彩蛋：很少有地方愿意取一个让人想起抢劫旅人钱袋的名字，但中世纪的地名往往就是这么直白。最早的梅霍卢皮人是不是真的拦路打劫过来往的商人，如今已经没人知道了。`,
+      de: `Dolní Měcholupy ist ein Stadtteil am östlichen Rand Prags, ein ehemaliges Bauerndorf, das zu einer ruhigen Vorstadt herangewachsen ist. Sein merkwürdiger Name bedeutet wahrscheinlich so etwas wie „Sackräuber“.
+
+Der Name wird meist aus den alttschechischen Wörtern měch, Sack oder Beutel, und lupič, Räuber, erklärt, vielleicht ein Spitzname für die Bewohner eines Dorfes an einem alten Handelsweg. In Urkunden taucht er seit dem frühen 14. Jahrhundert in Formen wie Micholup und Miecholup auf. Menschen lebten hier schon lange vorher: 1896 wurden auf dem Hügel Na Horkách prähistorische Funde gemacht. Im 19. Jahrhundert zerfiel das alte Měcholupy in mehrere Gemeinden, darunter Horní und Dolní Měcholupy. Nach 1623 gehörte das Dorf zur liechtensteinischen Herrschaft mit Sitz in Uhříněves, und sein Ackerland wurde bei der Bodenreform der 1920er-Jahre unter den örtlichen Bauern aufgeteilt. 1968 wurde Dolní Měcholupy ein Teil Prags.
+
+Heute ist es ein Stadtteil mit einigen tausend Einwohnern, mit einem alten Dorfanger, neuen Häusern und Feldern und Wäldern ringsum.
+
+🎁 Bonus: Kaum ein Ort würde sich freiwillig einen Namen aussuchen, der an Räuber von Reisebeuteln erinnert, aber mittelalterliche Ortsnamen waren oft unverblümt. Ob die ursprünglichen Měcholuper wirklich vorbeiziehenden Kaufleuten auflauerten, weiß heute niemand mehr.`,
     },
   },
 
@@ -9515,6 +10174,11 @@ První kostel tu nejspíš postavila vyšehradská kapitula, která ve 12. stole
 这里的第一座教堂很可能是维谢赫拉德教士团建的，12世纪时他们在萨别赫利采拥有土地。它是典型的罗马式格局：西边一座方塔，一个长方形中殿，一个半圆形后殿，就这样保持了很久。第一次大的改动发生在1400年前后，当时萨别赫利采归国王瓦茨拉夫四世所有：半圆形后殿被换成了一个带精致六分肋拱顶的哥特式圣坛。此后几百年，堂区在不同的管理者之间几经转手，一度归提恩教堂，后来又归雪地圣母堂的方济各会士。1874年，一道闪电击毁了老罗马式钟楼。在1876年到1880年由建筑师安东宁·鲍姆和贝德日赫·明茨贝格尔主持的大规模重建中，教堂换上了今天这座新罗马式钟楼。
 
 🎁 彩蛋：所以你看到的这座塔根本不是中世纪的，而是19世纪的人想象中的中世纪模样，是在一道闪电做到了七个世纪的战火都没做到的事之后才盖起来的。不过旁边那个哥特式圣坛货真价实，六百岁了，至今还在用。`,
+      de: `Die Mariä-Geburt-Kirche im alten Záběhlice wirkt auf den ersten Blick wie eine ordentliche Dorfkirche aus dem 19. Jahrhundert. Unter ihrem jüngeren Turm verbirgt sich jedoch ein echter romanischer Bau, der etwa siebenhundert Jahre überstand, bevor ihm jemand ernsthaft zu Leibe rückte.
+
+Die erste Kirche hier baute vermutlich das Wyschehrader Kapitel, das im 12. Jahrhundert in Záběhlice Land besaß. Sie hatte den klassischen romanischen Grundriss, einen quadratischen Westturm, ein rechteckiges Schiff und eine runde Apsis, und so blieb sie lange. Die erste große Veränderung kam um 1400, als Záběhlice König Wenzel IV. gehörte: Die runde Apsis wich einem gotischen Presbyterium mit einem eleganten sechsteiligen Gewölbe. In den folgenden Jahrhunderten ging die Pfarrei von einem Verwalter zum nächsten, einmal an die Teynkirche und später an die Franziskaner von Maria Schnee. 1874 schlug der Blitz ein und zerstörte den alten romanischen Turm. Bei einem großen Umbau zwischen 1876 und 1880 unter der Leitung der Architekten Antonín Baum und Bedřich Münzberger erhielt die Kirche den neuromanischen Turm, den sie heute hat.
+
+🎁 Bonus: Der Turm, den man sieht, ist also überhaupt nicht mittelalterlich. Er ist die Vorstellung des 19. Jahrhunderts davon, wie Mittelalter auszusehen hat, gebaut, nachdem der Blitz geschafft hatte, was sieben Jahrhunderte Kriege und Brände nicht geschafft hatten. Das gotische Presbyterium daneben ist dagegen echt, sechshundert Jahre alt und noch immer in Gebrauch.`,
     },
   },
   {
@@ -9736,6 +10400,11 @@ Svaz byl založen roku 1991, v letech, kdy se centrálně řízený masný prům
 协会成立于1991年，那时共产主义捷克斯洛伐克计划经济下的肉类工业正在被拆分和私有化。它是一个自愿加入的行业组织，代表收购、加工和销售肉类及肉制品的企业和个人，从大型工厂到家庭小肉铺都有。它制定标准，对新法规提出意见，在与政府和欧盟的谈判中代表这个行业。
 
 🎁 彩蛋：捷克有酿酒师、面包师、磨坊主等几十个行业的协会，日常吃食背后有一整张静悄悄的组织网络。下次你在布拉格的小摊上吃香肠时，不妨想一想，某个地方有一间办公室，正确保它是按规矩做出来的。`,
+      de: `In einem gewöhnlichen Bürogebäude in der Libušská-Straße in Písnice, am südlichen Stadtrand von Prag, sitzt der Tschechische Fleischverarbeiterverband. Er ist weder Burg noch Denkmal, aber eine kleine Erinnerung daran, wie viel unsichtbare Arbeit nötig ist, um ein Land satt zu bekommen.
+
+Der Verband wurde 1991 gegründet, in den Jahren, als die zentral geplante Fleischindustrie der kommunistischen Tschechoslowakei zerschlagen und privatisiert wurde. Er ist ein freiwilliger Branchenverband, der Unternehmen und Einzelpersonen vertritt, die Fleisch und Fleischwaren einkaufen, verarbeiten und verkaufen, von großen Betrieben bis zu kleinen Familienmetzgereien. Er setzt Standards, nimmt zu neuen Vorschriften und Regelungen Stellung und vertritt die Branche in Gesprächen mit der Regierung und der Europäischen Union.
+
+🎁 Bonus: Tschechien hat Branchenverbände für Brauer, Bäcker, Müller und Dutzende andere Gewerbe, ein ganzes stilles Netz von Organisationen hinter dem alltäglichen Essen. Wenn Sie das nächste Mal an einem Prager Marktstand eine Wurst essen, denken Sie daran, dass irgendwo ein Büro darauf achtet, dass sie nach den Regeln hergestellt wurde.`,
     },
   },
   {
@@ -9935,6 +10604,11 @@ Budova vyrostla na začátku 10. let 20. století v pozdně secesním stylu. Des
 大楼建于20世纪10年代初，属于晚期新艺术风格。几十年间，这里是梅兰特里赫出版社的所在地，出版社以文艺复兴时期的印刷商阿文蒂努姆的伊日·梅兰特里赫命名，它的日报《自由之声》属于捷克斯洛伐克社会党，这是在共产党阴影下被允许存在的几个小党之一。1989年11月，这层关系突然变得要紧起来。11月21日，瓦茨拉夫·哈维尔在它的阳台上向挤满瓦茨拉夫广场的巨大人群发表讲话；11月24日，布拉格之春的代表人物亚历山大·杜布切克也出现在他身旁，那时距他被赶下台已过去二十多年。在那几个星期里，这个阳台就是天鹅绒革命的舞台。
 
 🎁 彩蛋：如今楼里是商店和办公室，大多数购物的人都不知道，正是在他们头顶这个阳台上，整个国家一晚又一晚地听到了政权正在倒下的消息。`,
+      de: `Das Melantrich-Gebäude am Wenzelsplatz heißt offiziell Palác Hvězda, Sternpalast, doch die Prager nennen es seit einem Jahrhundert Melantrich, nach dem Verlag, der hier arbeitete. Ein einziger Balkon an seiner Fassade hat mehr zum Ende eines Regimes beigetragen, als die meisten Armeen schaffen.
+
+Das Gebäude entstand Anfang der 1910er-Jahre im Stil des späten Jugendstils. Jahrzehntelang hatten hier der Verlag Melantrich, benannt nach dem Renaissance-Drucker Jiří Melantrich von Aventin, und seine Tageszeitung Svobodné slovo ihren Sitz. Die Zeitung gehörte der Tschechoslowakischen Sozialistischen Partei, einer der kleinen Parteien, die im Schatten der Kommunisten existieren durften. Im November 1989 wurde diese Verbindung plötzlich wichtig. Am 21. November sprach Václav Havel von seinem Balkon zu einer riesigen Menge, die den Wenzelsplatz füllte, und am 24. November erschien dort neben ihm Alexander Dubček, das Gesicht des Prager Frühlings, mehr als zwanzig Jahre nachdem man ihn von der Macht verdrängt hatte. Ein paar Wochen lang war der Balkon die Bühne der Samtenen Revolution.
+
+🎁 Bonus: Heute beherbergt das Gebäude Geschäfte und Büros, und die meisten Kunden ahnen nicht, dass ein ganzes Land vom Balkon über ihren Köpfen Abend für Abend hörte, dass sein Regime fiel.`,
     },
   },
   {
@@ -9998,6 +10672,11 @@ Proluka vznikla v 70. letech, kdy byl při stavbě stanice metra Můstek stržen
 这个缺口出现在70年代，修建穆斯特克地铁站时，原来的一栋转角老房子被拆掉了，此后二十年什么也没补上。最终填补它的大楼由DaM建筑事务所设计，有弧形的玻璃立面和金色的转角，现代，却在尺度上照顾了周围的历史建筑。它是那个年代布拉格最受赞誉的新建筑之一：获得了捷克建筑师协会的大奖，还入围了欧盟密斯·凡·德·罗奖的决选，对一栋办公兼商业楼来说，这是相当分量的认可。
 
 🎁 彩蛋：大楼底层有一条公共通道，从瓦茨拉夫广场通往荣格曼广场，走向几乎和二十年来人们穿过那块空地抄近路的路线一模一样。有时候，最好的建筑只是听从了人们本来就在走的路。`,
+      de: `Das Palais Euro steht am belebten unteren Ende des Wenzelsplatzes, beim Můstek. Rund zwanzig Jahre lang war diese Ecke eine leere Baulücke, bis 2002 ein Gebäude aus Glas und Gold sie füllte, ein Beweis dafür, dass Prag sich mit dem Fertigwerden manchmal Zeit lässt.
+
+Die Lücke entstand in den 1970er Jahren, als beim Bau der Metrostation Můstek ein älteres Eckhaus abgerissen wurde, und zwei Jahrzehnte lang ersetzte es nichts. Das Gebäude, das es schließlich tat, entworfen vom Büro DaM architekti, hat eine geschwungene Glasfront und eine goldene Ecke, modern, aber im Maßstab an seine historischen Nachbarn angepasst. Es gehörte zu den meistgelobten Neubauten seiner Zeit in Prag: Es gewann den Grand Prix des tschechischen Architektenverbands und kam ins Finale des Mies-van-der-Rohe-Preises der Europäischen Union, eine ernsthafte Anerkennung für ein Büro- und Geschäftshaus.
+
+🎁 Bonus: Durch sein Erdgeschoss führt eine öffentliche Passage vom Wenzelsplatz zum Jungmannovo náměstí, fast genau auf dem Weg, den die Leute zwanzig Jahre lang als Abkürzung über das leere Grundstück nahmen, bevor jemand darauf baute. Manchmal hört die beste Architektur einfach darauf, wo die Menschen ohnehin schon gehen.`,
     },
   },
   {
@@ -10061,6 +10740,11 @@ Dům vyrostl v letech 1911 až 1913 s fasádou Emila Králíčka a firmy archite
 大楼建于1911年至1913年，立面由埃米尔·克拉利切克和建筑师马捷伊·布莱哈的事务所设计，下面是一栋更老房子留下的哥特式地窖。凸窗由雕刻的男像柱托着，装饰从晚期新艺术风格渐渐过渡到捷克立体主义更尖锐的造型，而克拉利切克当时正是这种风格的开创者之一。几步之外，荣格曼广场的拐角处立着他1913年设计的那座著名的立体主义路灯，这是世界上唯一一根立体主义灯柱。
 
 🎁 彩蛋：楼下至今仍是一家药房，所以它不是博物馆里的摆设。你可以一边欣赏建筑，一边顺手买一盒阿司匹林，布拉格大多数建筑瑰宝可提供不了这种服务。`,
+      de: `Die Adam-Apotheke am Wenzelsplatz hat eine der reizvollsten Jugendstilfassaden Prags. Die meisten Häuser ihrer Zeit setzten eine Göttin über die Tür; dieses hier hat stattdessen ein Figurenpaar, eine Anspielung auf eine Apotheke, die nach dem ersten Menschen benannt ist.
+
+Das Haus entstand 1911 bis 1913, mit einer Fassade von Emil Králíček und der Firma des Architekten Matěj Blecha, auf den gotischen Kellern eines älteren Hauses. Sein Erker wird von gemeißelten Atlanten getragen, und der Schmuck gleitet vom späten Jugendstil hinüber zu den schärferen Formen des tschechischen Kubismus, den Králíček damals mit erfand. Ein paar Schritte entfernt, an der Ecke des Jungmannovo náměstí, steht seine berühmte kubistische Straßenlaterne von 1913, der einzige kubistische Laternenmast der Welt.
+
+🎁 Bonus: Im Erdgeschoss gibt es noch immer eine Apotheke, ein Museumsstück ist das hier also nicht. Man kann das Gebäude bewundern und beim selben Besuch eine Packung Aspirin kaufen, was die meisten architektonischen Schätze Prags nicht bieten können.`,
     },
   },
   {
@@ -10119,6 +10803,11 @@ Devítipodlažní budovu navrhl Studio Acht a nahradila historizující obchodn�
 这栋九层楼由Acht工作室设计，取代了一座19世纪末的历史主义百货大楼，旧楼在2007年被拆除。在同一层玻璃外壳里，装着商店、办公室、酒店，顶层还有能望见布拉格城堡的公寓。大楼获得了节能设计的LEED金级认证。它的出现，是2000年代和2010年代瓦茨拉夫广场下端新建潮的一部分，那段时间好几栋老楼让位给了现代玻璃建筑。
 
 🎁 彩蛋：布拉格有两栋截然不同、都叫“钻石”的建筑，相距只有几步路：一栋是这位玻璃新来者，一栋是1913年的立体主义地标。如果有人约你“在钻石见”，出门之前最好问一句：哪一个？`,
+      de: `Diamant House ist ein modernes Glasgebäude beim „Goldenen Kreuz“, der belebten Kreuzung am unteren Ende des Wenzelsplatzes, fertiggestellt 2013. Man sollte es nicht mit dem berühmten kubistischen Haus Diamant in der Spálená verwechseln, einen halben Kilometer entfernt.
+
+Das neungeschossige Gebäude wurde vom Studio Acht entworfen und ersetzte ein historistisches Kaufhaus vom Ende des 19. Jahrhunderts, das 2007 abgerissen wurde. Drinnen, hinter einer einzigen gläsernen Hülle, liegen Geschäfte, Büros, ein Hotel und in den oberen Etagen Wohnungen mit Blick zur Prager Burg. Das Gebäude trägt ein LEED-Gold-Zertifikat für energieeffizientes Bauen. Sein Entstehen gehörte zu einer Welle von Neubauten rund um das untere Ende des Wenzelsplatzes in den 2000er- und 2010er-Jahren, als mehrere ältere Häuser moderner Glasarchitektur weichen mussten.
+
+🎁 Bonus: Prag hat zwei sehr unterschiedliche Gebäude namens Diamant in Gehweite voneinander: diesen gläsernen Neuling und das kubistische Wahrzeichen von 1913. Wenn jemand vorschlägt, sich „am Diamant“ zu treffen, lohnt es sich zu fragen, an welchem, bevor man losgeht.`,
     },
   },
   {
@@ -10148,6 +10837,11 @@ Cukrář Karel Juliš léta bojoval s památkáři o povolení nahradit chráně
 糕点师卡雷尔·尤利什和文物部门斗了好几年，要拆掉他地块上那栋受保护的巴洛克房子另建新楼。他赢了，新楼由建筑师帕维尔·亚纳克设计，在1929年至1933年间建成。楼里集酒店、咖啡馆和商铺于一体，立面是一条条玻璃带和白色乳白玻璃，室内配色出自画家弗朗蒂谢克·基塞拉之手，地下室还有一家电影院。1948年共产党政权将它收归国有，去掉了家族的名字，改名“塔特兰酒店”。1989年后它归还给尤利什家族，并在2000年至2003年间精心修复。
 
 🎁 彩蛋：当时的人把这栋楼算作欧洲最现代的酒店兼商业建筑之一。一位倔强的糕点师和文物局吵了多年，换来这么个结果，不算坏。`,
+      de: `Das Hotel Juliš am Wenzelsplatz ist eine der Ikonen des tschechischen Funktionalismus, eine hohe, schlanke Front aus Glas und weißen Platten, eingezwängt zwischen ältere Nachbarn. Es gibt es, weil ein Konditor nicht aufgeben wollte.
+
+Der Konditor Karel Juliš kämpfte jahrelang mit den Denkmalschützern um die Erlaubnis, das denkmalgeschützte Barockhaus auf seinem Grundstück zu ersetzen. Er gewann, und der Neubau nach dem Entwurf des Architekten Pavel Janák entstand zwischen 1929 und 1933. Er vereinte Hotel, Café und Läden, mit einer Fassade aus Glasbändern und weißem Opaxit-Glas, Farbgestaltungen der Innenräume vom Maler František Kysela und einem Kino im Untergeschoss. 1948 verstaatlichten ihn die Kommunisten, entfernten den Familiennamen und tauften ihn in Hotel Tatran um. Nach 1989 erhielt die Familie Juliš ihn zurück, und zwischen 2000 und 2003 wurde er sorgfältig restauriert.
+
+🎁 Bonus: Zeitgenossen zählten das Gebäude zu den modernsten Hotel- und Geschäftshäusern Europas. Kein schlechtes Ergebnis für den langen Streit eines sturen Konditors mit dem Denkmalamt.`,
     },
   },
   {
@@ -10183,6 +10877,13 @@ Takovýto způsob přestavby, kdy se zachová historické průčelí a vše za n
 这种保留历史立面、把后面一切都换掉的改造方式叫“立面主义”，在90年代的布拉格市中心很常见，那时老房子被迅速改成适应新市场经济的办公楼和商店。
 
 🎁 彩蛋：瓦茨拉夫广场上有不少“历史”建筑，从结构上说完全是现代建筑，只是戴着一副19世纪的面具。达雷克斯算是比较坦诚的一个：除了立面，几乎什么都没留下。`,
+      de: `Darex ist ein Büro- und Geschäftshaus am Wenzelsplatz mit einer verzierten neobarocken Fassade vom Ende des 19. Jahrhunderts. Alt ist nur das Gesicht: Dahinter wurde das ganze Gebäude in den 1990er-Jahren von Grund auf neu gebaut.
+
+Die historische Fassade blieb erhalten und wurde 1994 restauriert, während die Konstruktion dahinter durch ein modernes Bürogebäude mit Geschäften im Erdgeschoss ersetzt wurde. Bei den Bauarbeiten fanden Archäologen unter dem Grundstück Reste mittelalterlichen Pflasters, eine Erinnerung daran, dass der Wenzelsplatz im 14. Jahrhundert als Rossmarkt der Neustadt Karls IV. begann.
+
+Diese Art des Umbaus, bei der man eine historische Fassade behält und alles dahinter ersetzt, nennt man Fassadismus, und im Prager Zentrum war sie in den 1990er-Jahren verbreitet, als alte Häuser im Eiltempo zu Büros und Läden für die neue Marktwirtschaft wurden.
+
+🎁 Bonus: Am Wenzelsplatz stehen etliche „historische“ Gebäude, die baulich betrachtet vollständig moderne Bauten mit einer Maske aus dem 19. Jahrhundert sind. Darex gehört zu den ehrlicheren Beispielen: Außer der Fassade hat fast nichts überlebt.`,
     },
   },
   {
@@ -10318,6 +11019,11 @@ Zlínská firma Baťa vyrostla ve 20. letech v jednoho z největších výrobců
 来自兹林的巴塔公司在20年代发展成世界上最大的制鞋企业之一，创始人托马斯·巴塔想在布拉格市中心开一家现代化的商店，取代他在附近使用的那家拥挤的门店。大楼由建筑师卢德维克·基塞拉与巴塔自己在兹林的建筑师们共同设计，1929年12月4日开业。它借鉴了美国的商业建筑，钢筋混凝土框架外挂着一层轻盈的玻璃幕墙，里面有电梯、自动扶梯和货物传送带，好迅速接待成群的顾客。1948年后大楼被收归国有，1989年后归还巴塔家族，至今仍在卖鞋。
 
 🎁 彩蛋：基塞拉此前已在同一座广场上设计了林特大楼，那是布拉格最早的功能主义建筑之一，后来又设计了阿尔法宫。它们和巴塔鞋宫一起，在很大程度上把瓦茨拉夫广场从一条19世纪的林荫大道，变成了第一共和国时代的现代购物大街。`,
+      de: `Das Palais Baťa am Wenzelsplatz ist das Stammhaus der Schuhfirma Baťa, ein siebengeschossiger Glasbau, eröffnet 1929. Mit seinen Bändern aus weißem Glas und den langen Fensterbändern gehört es zu den Wahrzeichen des tschechischen Funktionalismus.
+
+Die Firma Baťa aus Zlín wuchs in den 1920er Jahren zu einem der größten Schuhhersteller der Welt heran, und ihr Gründer Tomáš Baťa wollte im Herzen Prags ein modernes Geschäft anstelle des engen Ladens, den er in der Nähe betrieben hatte. Entworfen wurde das Gebäude vom Architekten Ludvík Kysela gemeinsam mit Baťas eigenen Architekten aus Zlín, eröffnet wurde es am 4. Dezember 1929. Es orientierte sich an der amerikanischen Geschäftsarchitektur, mit einem Skelett aus Stahlbeton, an dem ein leichter Vorhang aus Glas hängt, und innen gab es Aufzüge, Rolltreppen und Förderbänder für die Waren, um die Kundenmassen schnell zu bedienen. Nach 1948 wurde das Gebäude verstaatlicht, nach 1989 an die Familie Baťa zurückgegeben, und bis heute werden hier Schuhe verkauft.
+
+🎁 Bonus: Kysela hatte am selben Platz bereits das Lindt-Haus entworfen, eines der ersten funktionalistischen Gebäude Prags, und später den Palast Alfa. Zusammen mit dem Baťa-Geschäft trugen sie viel dazu bei, den Wenzelsplatz von einem Boulevard des 19. Jahrhunderts in die moderne Einkaufsstraße der Ersten Republik zu verwandeln.`,
     },
   },
   {
@@ -10381,6 +11087,11 @@ Na místě kdysi stál dům U Turků, postavený roku 1880 a v roce 1920 zvýše
 这块地上原本是一栋叫“土耳其人之家”的房子，建于1880年，1920年由建筑师博胡米尔·科扎克加高了两层，换上了更朴素的立面。好几个文物保护团体为保住它奔走，拆除的决定在各个主管部门之间来回拉锯了好几年，最后它还是在2017年被拆掉了。新楼由英国的查普曼·泰勒事务所设计，据他们说，灵感来自圣维特大教堂的线条、烛光和一朵盛开的花，“花之屋”的外号就由此而来。楼里是几千平方米的办公室和商店。
 
 🎁 彩蛋：不管你觉得它好不好看，这栋楼确实改变了瓦茨拉夫广场上端夜晚的氛围，它的彩色灯光如今在车流上方闪烁。在布拉格，很少有建筑能攒下两个正式名称，却还是主要靠第三个非正式的外号为人所知。`,
+      de: `Das Blumenhaus, offiziell The Flow Building, ist ein neungeschossiges gläsernes Büro- und Geschäftshaus am oberen Ende des Wenzelsplatzes, nahe dem Nationalmuseum. Nach Einbruch der Dunkelheit leuchtet seine Fassade in wechselnden Farben, und seine Entstehung war eine der umstrittensten Baugeschichten der jüngeren Prager Vergangenheit.
+
+Auf dem Grundstück stand einst ein Haus namens U Turků, „Zu den Türken“, 1880 erbaut und 1920 vom Architekten Bohumír Kozák um zwei Stockwerke erhöht und mit einer schlichteren Fassade versehen. Mehrere Denkmalschutzgruppen kämpften um seine Rettung, und die Entscheidung über den Abriss ging jahrelang zwischen den Behörden hin und her, bis es 2017 schließlich abgerissen wurde. Den Neubau entwarf das britische Büro Chapman Taylor, inspiriert, wie es hieß, von den Linien des Veitsdoms, dem Schein einer Kerze und einer aufblühenden Blume, was ihm seinen Spitznamen eintrug. Im Inneren liegen Büros und Geschäfte auf Tausenden von Quadratmetern.
+
+🎁 Bonus: Was immer man von seinem Aussehen hält, das Gebäude hat die abendliche Stimmung am oberen Ende des Wenzelsplatzes verändert, wo seine farbigen Lichter nun über dem Verkehr leuchten. Nur wenige Prager Bauten haben es geschafft, zwei offizielle Namen zu sammeln und trotzdem vor allem unter einem dritten, inoffiziellen bekannt zu sein.`,
     },
   },
   {
@@ -10410,6 +11121,11 @@ Postaven byl v letech 1912 a 1913. První návrh Friedricha Ohmanna byl ve zdrž
 它建于1912年和1913年。弗里德里希·奥曼的最初方案是含蓄的新艺术风格，工程已经开始，那年夏天埃米尔·克拉利切克却把整个设计改成了地道的捷克立体主义，正面布满了切面般、水晶似的造型，房子的名字就由此而来。施工由马捷伊·布莱哈的营造公司承担。楼里的楼梯和走廊至今保留着原来的立体主义灯具、栏杆、门和蚀刻玻璃。
 
 🎁 彩蛋：克拉利切克在房前加了一道立体主义门洞，框住一尊古老的巴洛克圣约翰·内波穆克像，把这栋崭新的楼和旁边的巴洛克教堂连在了一起。当时守护城市遗产的“老布拉格俱乐部”曾反对这种风格的冲撞。一百年后，这恰恰被认为是这栋楼最精彩的地方之一。`,
+      de: `Das Haus Diamant steht an der Ecke von Spálená und Lazarská in der Neustadt und ist eines der markantesten kubistischen Gebäude Prags. Es begann als gewöhnlicher Jugendstilentwurf, bis der Architekt mitten im Bau ausgetauscht wurde und die Stadt stattdessen ihr kantigstes Mietshaus bekam.
+
+Gebaut wurde es 1912 und 1913. Der erste Entwurf von Friedrich Ohmann war in zurückhaltendem Jugendstil gehalten, und der Bau hatte schon begonnen, als Emil Králíček im Sommer das ganze Projekt in waschechten tschechischen Kubismus umarbeitete, mit facettierten, kristallartigen Formen über die ganze Fassade, die dem Haus seinen Namen gaben. Die Bauarbeiten führte die Firma von Matěj Blecha aus. Im Inneren haben Treppenhaus und Flure bis heute ihre originalen kubistischen Lampen, Geländer, Türen und geätzten Gläser.
+
+🎁 Bonus: Vor das Haus setzte Králíček ein kubistisches Tor, das eine alte barocke Statue des heiligen Johannes von Nepomuk einrahmt und den brandneuen Bau mit der Barockkirche nebenan verbindet. Der Klub Za starou Prahu, Hüter des städtischen Erbes, protestierte damals gegen diesen Zusammenprall der Stile. Ein Jahrhundert später gilt das Tor als eines der besten Dinge an dem Gebäude.`,
     },
   },
   {
@@ -10445,6 +11161,13 @@ V baroku stavěla řada českých měst morové sloupy a sochy jako tuto na pod�
 巴洛克时期，许多捷克城镇都立起这样的瘟疫柱和雕像，感谢从瘟疫中得救，圣约瑟夫常被选为家庭和临终者的守护者。
 
 🎁 彩蛋：查理广场曾是新城的牲口市场，至今仍是欧洲最大的广场之一。在它的树木、草坪和繁忙的电车线路之间，这位怀抱孩子的安静圣人很容易被忽略，可他已经在这里守护广场三百多年了。`,
+      de: `Der Josefsbrunnen mit der Statue des heiligen Josef steht auf dem Karlsplatz vor dem Neustädter Rathaus. Er ist ein barockes Denkmal, errichtet aus Dank dafür, dass Prag eine furchtbare Pestepidemie im Jahr 1680 überstanden hatte.
+
+Die Pest wütete in Prag zwischen März und November 1680 und tötete Tausende Menschen. Nachdem sie abgeklungen war, gab der Rat der Neustadt das Denkmal beim Bildhauer Matěj Václav Jäckel in Auftrag; es entstand 1697 und 1698. Oben steht der heilige Josef mit dem Jesuskind. Die Statue erhebt sich auf einer Säule aus vier gebündelten Halbsäulen mit verzierten Kapitellen über einem vieleckigen Becken und wird von Engelsfiguren begleitet. Seit 1998 steht der Brunnen als Kulturdenkmal unter Schutz.
+
+Im Barock errichteten viele böhmische Städte solche Pestsäulen und Statuen zum Dank für die Errettung aus Seuchen, und der heilige Josef wurde oft als Beschützer der Familien und der Sterbenden gewählt.
+
+🎁 Bonus: Der Karlsplatz war einst der Viehmarkt der Neustadt und gehört bis heute zu den größten Plätzen Europas. Zwischen seinen Bäumen, Rasenflächen und lebhaften Straßenbahnlinien übersieht man diesen stillen Heiligen mit dem Kind im Arm leicht, dabei hält er hier schon seit über dreihundert Jahren Wache über den Platz.`,
     },
   },
   {
@@ -10508,6 +11231,11 @@ Alois Jirásek (1851–1930) byl velkým historickým romanopiscem českého ná
 阿洛伊斯·伊拉塞克（1851–1930）是捷克民族复兴时期伟大的历史小说家。他写胡斯派、霍德人起义者和古老捷克传说的书，塑造了几代捷克人对自己过去的想象。坐像出自雕塑家卡雷尔·波科尔尼之手，基座由建筑师雅罗斯拉夫·弗拉格纳设计，纪念碑于1960年揭幕。基座上刻着“阿洛伊斯·伊拉塞克 1851–1930”，两侧的浮雕概括了他的作品：一柄戟和1419年，代表胡斯革命；一个狗头和1695年，代表他写霍德人悲壮起义的小说《狗头人》。纪念碑在2007年至2009年间得到修复。
 
 🎁 彩蛋：波科尔尼的设计大约完成于1940年，正值纳粹占领时期，那时不可能为一位书写捷克抵抗与反叛的作家立碑。二十年后它终于立了起来，换了一个完全不同的政权，而这个政权喜欢伊拉塞克，也有它自己的理由。`,
+      de: `Das Alois-Jirásek-Denkmal auf dem Jiráskovo náměstí zeigt den Schriftsteller in Bronze, sitzend und tief in Gedanken, am Ende der Brücke, die ebenfalls seinen Namen trägt. Dahinter steht das Haus in der Resslova-Straße, in dem er lebte und starb.
+
+Alois Jirásek (1851–1930) war der große historische Romancier der tschechischen nationalen Wiedergeburt. Seine Bücher über die Hussiten, die aufständischen Choden und alte tschechische Sagen prägten, wie sich Generationen von Tschechen ihre eigene Vergangenheit vorstellten. Die sitzende Figur schuf der Bildhauer Karel Pokorný, den Sockel der Architekt Jaroslav Fragner, und enthüllt wurde das Denkmal 1960. Der Sockel trägt die Inschrift „Alois Jirásek 1851–1930“ und zwei Reliefs, die sein Werk zusammenfassen: eine Hellebarde mit der Jahreszahl 1419 für die hussitische Revolution und einen Hundekopf mit der Jahreszahl 1695 für seinen Roman „Psohlavci“ (Die Hundsköpfe) über den aussichtslosen Aufstand der Choden. Von 2007 bis 2009 wurde das Denkmal restauriert.
+
+🎁 Bonus: Pokornýs Entwurf stammt aus der Zeit um 1940, mitten in der nationalsozialistischen Besatzung, als ein Denkmal für einen Schriftsteller des tschechischen Widerstands und Aufbegehrens nicht hätte aufgestellt werden können. Es kam schließlich zwanzig Jahre später, unter einem ganz anderen Regime, das Jirásek aus seinen eigenen Gründen schätzte.`,
     },
   },
   {
@@ -10621,6 +11349,11 @@ Postaven byl v letech 1927 až 1929 podle vítězného soutěžního návrhu Lud
 它建于1927年至1929年，采用了捷克功能主义先驱之一路德维克·基塞拉的竞赛获胜方案，原址上的两栋老房子被拆除了。它是护城河街上最早展示新建筑风格的楼之一，有大面积的玻璃橱窗和干净轻盈的立面。起初楼里是一家保险公司和一个银行职员养老基金，还有商店和一家大咖啡馆。战后大楼经过改建，1950年作为“儿童之家”重新开张，这是一家专卖儿童用品的百货商店，从衣服到玩具应有尽有，一代又一代的布拉格孩子都记得被父母带来这里。
 
 🎁 彩蛋：基塞拉在护城河街和瓦茨拉夫广场上设计的那些大玻璃立面建筑，是布拉格最早展示现代建筑在历史街道上能是什么样子的作品之一。如今这栋楼是一家购物中心，可对许多上了年纪的布拉格人来说，它永远是他们买到第一双上学鞋的地方。`,
+      de: `Das Kinderhaus (Dětský dům) ist ein funktionalistisches Gebäude an der Na Příkopě, einer der belebtesten Einkaufsstraßen Prags. Es begann als Palast einer Versicherungsgesellschaft und war nach dem Krieg jahrzehntelang das große Kaufhaus der Stadt für Kinder.
+
+Gebaut wurde es zwischen 1927 und 1929 nach dem siegreichen Wettbewerbsentwurf von Ludvík Kysela, einem der Pioniere des tschechischen Funktionalismus, an der Stelle zweier älterer Häuser, die abgerissen wurden. Es war eines der ersten Gebäude an der Na Příkopě, das die neue Architektur zeigte, mit großen gläsernen Schaufenstern und einer klaren, leichten Fassade. Zunächst saßen darin eine Versicherungsgesellschaft und eine Pensionskasse für Bankangestellte, dazu Geschäfte und ein großes Café. Nach dem Krieg wurde es umgebaut und 1950 als Kinderhaus wiedereröffnet, ein Kaufhaus mit allem für Kinder, von Kleidung bis Spielzeug, an das sich Generationen Prager Kinder erinnern, weil sie dorthin mitgenommen wurden.
+
+🎁 Bonus: Kyselas Gebäude an der Na Příkopě und am Wenzelsplatz mit ihren großen Glasfassaden gehörten zu den ersten in Prag, die zeigten, wie moderne Architektur in einer historischen Straße aussehen kann. Heute ist darin ein Einkaufszentrum, aber für viele Prager eines gewissen Alters bleibt es für immer der Ort, an dem sie ihre ersten Schulschuhe bekamen.`,
     },
   },
   {
@@ -10719,6 +11452,11 @@ Dům tohoto jména tu stál už roku 1377, ale dnešní klasicistní budova poch
 早在1377年，这里就有一栋同名的房子，不过现在这栋古典主义建筑建于1846年至1847年，由约翰·海因里希·弗伦策尔设计。著名的通道是1929年至1932年由奥尔德日赫·蒂尔加建的，他是捷克最重要的功能主义建筑师之一，也是霍莱绍维采巨大的博览会宫的合作设计者。通道一直通到潘斯卡街，沿途是由玻璃混凝土屋顶和地面采光的轻盈回廊。它原来那座气派的楼梯曾被誉为布拉格所有商业通道中最漂亮的；60年代被换成了当时流行的“布鲁塞尔风格”双螺旋楼梯，90年代末的修复又让大部分空间恢复到接近30年代的样子。
 
 🎁 彩蛋：中世纪时，这栋房子是胡斯派改革者聚会的地方，15世纪初，与扬·胡斯关系密切的激进布道者德累斯顿的尼古拉曾在这里办学。如今穿过通道购物的人，脚下踩的正是六百年前人们为宗教改革争论不休的地方。`,
+      de: `Das Haus zur Schwarzen Rose steht an der Na Příkopě, und hinter seiner klassizistischen Fassade verbirgt sich eine der elegantesten Einkaufspassagen Prags. Sie wirkt leicht und zart und ist doch aus Stahlbeton gebaut, ein Beweis, dass in der Architektur zerbrechlich aussehen und zerbrechlich sein zwei sehr verschiedene Dinge sind.
+
+Ein Haus dieses Namens stand hier bereits 1377, das heutige klassizistische Gebäude stammt jedoch aus den Jahren 1846 und 1847 und wurde von Johann Heinrich Frenzel entworfen. Die berühmte Passage fügte zwischen 1929 und 1932 Oldřich Tyl hinzu, einer der führenden tschechischen Funktionalisten und Mitschöpfer des riesigen Messepalastes in Holešovice. Sie führt durch luftige Galerien, die von Glasbetondecken und -böden erhellt werden, bis zur Panská-Straße. Ihre ursprüngliche Prunktreppe galt einst als die schönste aller Prager Passagen; in den 1960er Jahren wurde sie durch eine doppelte Wendeltreppe im damals modischen „Brüsseler Stil“ ersetzt, und eine Restaurierung Ende der 1990er Jahre brachte einen Großteil des Raumes nahe an sein Aussehen der 1930er Jahre zurück.
+
+🎁 Bonus: Im Mittelalter war das Haus ein Treffpunkt der hussitischen Reformer, und Anfang des 15. Jahrhunderts wirkte hier eine Schule des Nikolaus von Dresden, eines radikalen Predigers aus dem Umkreis von Jan Hus. Wer heute zum Einkaufen durch die Passage geht, überquert einen Ort, an dem vor sechs Jahrhunderten über die Reformation gestritten wurde.`,
     },
   },
   {
@@ -10845,6 +11583,11 @@ The Czech Discount Bank was founded in 1863 to support Czech industry and trade.
 捷克贴现银行创立于1863年，旨在支持捷克的工业和贸易。它的新总部在1930年至1937年间按建筑师卡雷尔·亚赖和约瑟夫·萨卡日的设计建成，是一栋六层的洞石饰面大楼，里面有宏伟的营业大厅。德国占领期间，银行被接管并与德国银行利益合并，1948年后捷克银行业被收归国有。后来这栋楼成了捷克最大的银行之一捷克商业银行的总部，从1958年起是受保护的文物。近年来它被卖给了一家捷克私人银行。
 
 🎁 彩蛋：一栋为资助捷克工业而建的楼，在不同的时期先后为第三帝国和共产主义国家的银行家服务，最后又回到了捷克私人手中。纳普日科佩街上很少有哪道立面，背后换过这么多主人。`,
+      de: `Die ehemalige Böhmische Escompte-Bank in der Straße Na Příkopě ist ein stattlicher, mit Travertin verkleideter Bankpalast aus den 1930er-Jahren. Jahrzehntelang war sie Sitz der Komerční banka, und ihre Geschichte folgt den Wendungen der tschechischen Geschichte des 20. Jahrhunderts.
+
+Die Böhmische Escompte-Bank wurde 1863 gegründet, um die tschechische Industrie und den Handel zu fördern. Ihr neuer Hauptsitz entstand zwischen 1930 und 1937 nach Entwürfen der Architekten Karel Jaray und Josef Sakař, ein sechsgeschossiger, mit Travertin verkleideter Bau mit einer prächtigen Schalterhalle im Inneren. Während der deutschen Besatzung wurde die Bank übernommen und mit deutschen Bankinteressen verschmolzen, und nach 1948 wurde das tschechische Bankwesen verstaatlicht. Später wurde das Gebäude Zentrale der Komerční banka, einer der größten tschechischen Banken, und seit 1958 steht es unter Denkmalschutz. In den letzten Jahren wurde es an eine tschechische Privatbank verkauft.
+
+🎁 Bonus: Ein Gebäude, das gebaut wurde, um die tschechische Industrie zu finanzieren, diente zu verschiedenen Zeiten den Bankiers des Dritten Reichs und des kommunistischen Staates, bevor es in private tschechische Hände zurückkehrte. Nur wenige Fassaden in der Na Příkopě haben so viele Besitzerwechsel hinter sich erlebt.`,
     },
   },
   {
@@ -10874,6 +11617,11 @@ Palác Broadway vznikl v letech 1936 až 1938 podle návrhu architektů Bohumír
 百老汇宫在1936年至1938年间按建筑师博胡米尔·科扎克和安东宁·切尔尼的设计建成，是老城最大的功能主义建筑之一，有一条购物拱廊连通两条街。地下室的电影院在1938年开业，配备了当时最先进的放映和音响设备。战后共产党把它改名为塞瓦斯托波尔影院，取自那座以战时长期被围困而闻名的苏联城市，直到1989年后才恢复了美国式的名字。电影院在1998年关闭，大厅被改建成剧院，2002年开幕，此后上演了许多受欢迎的捷克音乐剧。
 
 🎁 彩蛋：一家以纽约剧院区命名的电影院，在共产主义年代顶着一座苏联海军城市的名字，政权一倒就立刻改回了“百老汇”。这栋楼的招牌讲述这个世纪的故事，几乎和它的舞台讲得一样好。`,
+      de: `Das Theater Broadway ist eine Bühne im Palast Broadway, einem funktionalistischen Bau, der den ganzen Block zwischen Na Příkopě und der Celetná-Straße durchquert. In den 1930er-Jahren als Kino gebaut, ist es heute eine der wichtigsten Musicalbühnen Prags.
+
+Der Palast Broadway entstand zwischen 1936 und 1938 nach Plänen der Architekten Bohumír Kozák und Antonín Černý, als einer der größten funktionalistischen Bauten der Altstadt, mit einer Einkaufspassage, die beide Straßen verbindet. Sein Kino im Untergeschoss eröffnete 1938 mit modernster Projektions- und Tontechnik. Nach dem Krieg benannten die Kommunisten es in Kino Sewastopol um, nach der sowjetischen Stadt, die für ihre lange Belagerung im Krieg berühmt war, und seinen amerikanischen Namen bekam es erst nach 1989 zurück. 1998 schloss das Kino, und der Saal wurde zu einem Theater umgebaut, das 2002 eröffnete und seitdem viele beliebte tschechische Musicals gezeigt hat.
+
+🎁 Bonus: Ein Kino, benannt nach dem New Yorker Theaterviertel, verbrachte die kommunistischen Jahrzehnte unter dem Namen einer sowjetischen Marinestadt und kehrte dann, kaum dass das Regime gefallen war, direkt zum „Broadway“ zurück. Die Schilder des Hauses erzählen die Geschichte des Jahrhunderts fast so gut wie seine Bühne.`,
     },
   },
   {
@@ -10938,6 +11686,11 @@ Dům vznikl ze dvou gotických domů a pivovaru, poprvé zmíněných roku 1403.
 这栋房子由两座哥特式住宅和一家啤酒坊合并而成，最早的记载见于1403年。它在15世纪改建过一次，16世纪初又改了一次，之后分两个阶段换上了文艺复兴式的面貌，分别完成于1567年和1600年之前。真正的宝贝是入口的门廊：檐口上坐着两只纹章熊和两个男子像，配着爱奥尼柱头，角上刻满了繁复的花朵。人们推测它出自博尼法茨·沃尔穆特之手，他是文艺复兴时期布拉格最重要的建筑师之一。20世纪70年代的一次大修，让这里变成了布拉格城市博物馆的一个分馆。
 
 🎁 彩蛋：埃贡·埃尔温·基希1885年出生在这里，当时房子归他家所有。他后来成了20世纪最有名的记者之一，人称“狂暴记者”。1956年的肖像纪念牌至今挂在门上方，在这条街上，他的名气早就悄悄盖过了那两只熊。`,
+      de: `Das Haus zu den Zwei Goldenen Bären in der Kožná-Gasse hat eines der schönsten Renaissanceportale Prags und einen berühmten Sohn: Der Reporter Egon Erwin Kisch wurde hier geboren, und eine Tafel über dem Eingang hält das fest.
+
+Das Haus ging aus zwei gotischen Häusern und einer Brauerei hervor, die 1403 erstmals erwähnt wurden. Im 15. Jahrhundert und erneut im frühen 16. Jahrhundert wurde es umgebaut und erhielt dann in zwei Etappen, abgeschlossen vor 1567 und vor 1600, sein Renaissance-Aussehen. Der eigentliche Schatz ist das Eingangsportal: zwei heraldische Bären und zwei männliche Figuren, die über dem Gesims sitzen, ionische Kapitelle und reich gemeißelte Blumen in den Zwickeln. Es wird vorsichtig Bonifaz Wolmut zugeschrieben, einem der führenden Baumeister des Renaissance-Prag. Eine große Restaurierung in den 1970er-Jahren machte das Haus zu einer Zweigstelle des Museums der Hauptstadt Prag.
+
+🎁 Bonus: Egon Erwin Kisch, 1885 hier geboren, als das Haus seiner Familie gehörte, wurde einer der berühmtesten Journalisten des 20. Jahrhunderts, bekannt als „der rasende Reporter“. Seine Porträttafel von 1956 hängt noch immer über der Tür, und nach Einschätzung der Gasse hat er die Bären still und leise überholt.`,
     },
   },
   {
@@ -10967,6 +11720,11 @@ Ulice sahá do středověku a několikrát změnila jméno. Jedním ze staršíc
 这条街可以追溯到中世纪，名字换过好几次。它较早的名字之一是库内绍瓦街。18世纪时人们叫它“硫磺街”，因为街上的店铺卖硫磺。1894年，它有了现在的名字，纪念文艺复兴时期最伟大的捷克印刷商、阿文蒂努姆的伊日·梅兰特里赫。1567年，梅兰特里赫在这条街上一栋叫“双骆驼之家”的房子里开设了自己的印刷所，此后它在这里经营了将近两百年，他死后由女婿、出版家韦莱斯拉温的丹尼尔·亚当接手。
 
 🎁 彩蛋：梅兰特里赫最有名的是他的捷克语《圣经》，1549年首版，后来又多次重印，是早期捷克印刷史上最重要的书籍之一。这个名字一直延续到20世纪：捷克最大的出版社之一就叫“梅兰特里赫”，1989年11月，瓦茨拉夫·哈维尔和亚历山大·杜布切克正是在它位于瓦茨拉夫广场的大楼阳台上向人群发表讲话的。`,
+      de: `Die Melantrichgasse ist die schmale, belebte Gasse, die vom Altstädter Ring hinunter zum Na Můstku und zum Wenzelsplatz führt. Millionen Besucher zwängen sich jedes Jahr hindurch, und kaum einer bemerkt, dass sie nach einem Buchdrucker benannt ist.
+
+Die Gasse reicht bis ins Mittelalter zurück und hat mehrmals ihren Namen gewechselt. Einer ihrer älteren Namen war Kunešova. Im 18. Jahrhundert hieß sie Schwefelgasse, Sirková, nach dem Schwefel, der in ihren Läden verkauft wurde. Ihren heutigen Namen erhielt sie 1894 zu Ehren von Jiří Melantrich von Aventin, dem größten tschechischen Buchdrucker der Renaissance. 1567 richtete Melantrich seine Druckerei in einem Haus namens „Zu den zwei Kamelen“ in genau dieser Gasse ein, und sie arbeitete hier fast zweihundert Jahre lang, nach seinem Tod geführt von seinem Schwiegersohn, dem Verleger Daniel Adam von Veleslavín.
+
+🎁 Bonus: Bekannt ist Melantrich vor allem für seine tschechische Bibel, erstmals 1549 erschienen und mehrmals nachgedruckt, eines der wichtigsten Bücher des frühen tschechischen Buchdrucks. Der Name lebte auch im 20. Jahrhundert weiter: Einer der größten tschechischen Verlage nannte sich Melantrich, und vom Balkon seines Gebäudes am Wenzelsplatz sprachen Václav Havel und Alexander Dubček im November 1989 zu den Menschenmassen.`,
     },
   },
   {
@@ -11002,6 +11760,13 @@ Domovní znamení jako tohle byla adresním systémem staré Prahy: než se v 18
 这样的房屋标志就是老布拉格的地址系统：18世纪引入门牌号之前，人们靠门上画着或刻着的王冠、羔羊、钟和金蛇来认路。
 
 🎁 彩蛋：重建这栋房子的家族、买下它的商人、在墙后生活过的画家的妹妹，都早已不在，可给房子起名的那五顶王冠，比他们每一个都活得久。`,
+      de: `Das Haus zu den Fünf Kronen ist ein Haus der Spätrenaissance in der Altstadt, das seit mehr als sechshundert Jahren dasselbe Zeichen trägt. Fünf gemalte Kronen gaben ihm schon 1402 seinen Namen.
+
+Ein Haus an dieser Stelle ist erstmals 1364 belegt, und 1402 nennen es lateinische Urkunden bereits „apud quinque coronas“, bei den fünf Kronen. Bis 1615 hatten die Besitzer es über dem älteren gotischen Kern in seine heutige Gestalt der Spätrenaissance umgebaut, und in den 1740er-Jahren erhielt es einige barocke Änderungen. 1641 kaufte es der italienische Kaufmann Giovanni Battista Raimondo mit seiner Frau Anežka, der Schwester des Barockmalers Karel Škréta, eines der größten tschechischen Künstler des 17. Jahrhunderts.
+
+Hauszeichen wie dieses waren das Adresssystem des alten Prag: Bevor im 18. Jahrhundert Hausnummern eingeführt wurden, orientierte man sich an Kronen, Lämmern, Glocken und goldenen Schlangen, die über die Türen gemalt oder gemeißelt waren.
+
+🎁 Bonus: Die Familie, die das Haus umbaute, der Kaufmann, der es kaufte, und die Schwester des Malers, die hinter seinen Mauern lebte, sind alle längst fort, aber die fünf Kronen, die dem Haus seinen Namen gaben, haben jeden von ihnen überdauert.`,
     },
   },
   {
@@ -11081,6 +11846,11 @@ Dům stojí na románských základech z 12. století a později byl přestavěn
 房子建在12世纪的罗马式地基上，后来先后改建成哥特式和文艺复兴式。它的名字不是来自门牌标志，而是来自一位以前的主人，一个名叫拉扎尔的犹太人。查理四世在1348年创办了大学，1366年又为大学的教师们设立了查理学院，并把这栋房子赐给学院作为院址。学院在这里一直待到1383年，才搬进罗特列夫之家，也就是今天的卡罗林宫，那里至今仍是大学举行典礼的核心所在。
 
 🎁 彩蛋：如今卡罗林宫独享盛名，可在最初的十七年里，后来搬进那里的学院，一直在这栋安静得多的房子里干着正事。大学和城市一样，往往记得自己最气派的建筑，却忘了最初的那一栋。`,
+      de: `Das Haus zum Lazarus ist ein unscheinbares Haus in der Altstadt mit bedeutender Vergangenheit. Siebzehn Jahre lang war es im 14. Jahrhundert das erste Zuhause des Karlskollegs, des ältesten Kollegs der Karls-Universität, einer der ältesten Universitäten Mitteleuropas.
+
+Das Haus steht auf romanischen Fundamenten aus dem 12. Jahrhundert und wurde später gotisch und dann im Renaissancestil umgebaut. Seinen Namen hat es nicht von einem Hauszeichen, sondern von einem früheren Besitzer, einem Juden namens Lazar. Karl IV. gründete die Universität 1348, richtete 1366 für ihre Magister das Karlskolleg ein und schenkte ihm dieses Haus als Sitz. Das Kolleg blieb hier bis 1383, dann zog es in das Rotlev-Haus, das heute als Carolinum bekannte Gebäude, das bis heute das feierliche Herz der Universität ist.
+
+🎁 Bonus: Heute heimst das Carolinum den ganzen Ruhm ein, aber in seinen ersten siebzehn Jahren verrichtete das Kolleg, das später dorthin umzog, seine Arbeit in diesem viel stilleren Haus. Universitäten erinnern sich, wie Städte, meist an ihre prächtigsten Gebäude und vergessen ihre ersten.`,
     },
   },
   {
@@ -11178,6 +11948,11 @@ Postaven byl ve druhé polovině 12. století jako kamenný románský kostel, v
 它建于12世纪下半叶，是一座石砌罗马式教堂，正值后来成为老城广场的那个集市迅速兴旺的年代。历史学家至今仍在争论是谁建的：一种说法把它和一个意大利、可能是威尼斯商人的聚居点联系起来，另一种说法则指向一个德意志社区。后来它被改建为哥特式，15世纪初成为扬·胡斯周围改革运动的重要中心，当时胡斯的朋友、学者普拉哈蒂采的克里什潭在这里当本堂神父。1789年，它在约瑟夫二世皇帝的宗教改革中被关闭，改成了仓库，后来又成了作坊。90年代一次颇具争议的改建，把它变成了举办活动和展览的场所。
 
 🎁 彩蛋：很多人走过米哈尔斯卡街，压根没注意到房子中间藏着一座教堂。一座当了六个世纪教区教堂的建筑，如今躲在一排普普通通的门面后面，成了城里最热闹地段的一个小秘密。`,
+      de: `Die St.-Michaels-Kirche, geweiht dem Erzengel Michael, steht in der Michalská-Straße in der Altstadt, versteckt zwischen Häusern ein paar Schritte vom Altstädter Ring entfernt. Sie gehört zu den ältesten Kirchen der Altstadt, auch wenn sie seit mehr als zwei Jahrhunderten keine Kirche mehr ist.
+
+Erbaut wurde sie in der zweiten Hälfte des 12. Jahrhunderts als romanische Steinkirche, in den Jahren, in denen der Markt, aus dem der Altstädter Ring werden sollte, rasch wuchs. Wer sie gegründet hat, ist unter Historikern bis heute umstritten: Eine Theorie verbindet sie mit einer Siedlung italienischer, vielleicht venezianischer Kaufleute, eine andere mit einer deutschen Gemeinde. Später gotisch umgebaut, wurde sie Anfang des 15. Jahrhunderts zu einem wichtigen Zentrum der Reformbewegung um Jan Hus, als Hus' Freund, der Gelehrte Křišťan von Prachatice, hier Pfarrer war. 1789 wurde sie im Zuge der Kirchenreformen Kaiser Josephs II. geschlossen und in ein Lagerhaus, später in eine Werkstatt verwandelt. Eine umstrittene Rekonstruktion in den 1990er-Jahren machte sie zu einem Raum für Veranstaltungen und Ausstellungen.
+
+🎁 Bonus: Viele Menschen gehen durch die Michalská, ohne überhaupt zu bemerken, dass sich zwischen den Häusern eine Kirche versteckt. Ein Bau, der sechs Jahrhunderte lang Pfarrkirche war, überlebt heute hinter gewöhnlich aussehenden Fassaden, ein kleines Geheimnis im belebtesten Teil der Stadt.`,
     },
   },
   {
@@ -11207,6 +11982,11 @@ Začínal jako dva samostatné gotické domy, oba ze doby kolem roku 1320: dům 
 它最初是两栋独立的哥特式房子，都可以追溯到1320年前后：一栋是“甜瓜之家”，最早见于1401年的记载；另一栋是“圣克里斯托夫之家”，从1407年起有记载。几百年间两栋房子各自经历了晚期哥特式、文艺复兴和巴洛克式的改建。后来鲁道夫·霍特克伯爵买下了这两栋房子，一次晚期巴洛克式的改建把它们合成了一座宫殿，所以它有时也被称为霍特克之家。从1828年起，这里开过一家有名的舞蹈学校，1977年至1982年的修复在底层建出了一个大厅，后来成了展览空间。
 
 🎁 彩蛋：18世纪时，米哈尔斯卡街一度因这栋房子改名为“甜瓜街”。一块房屋招牌，曾经在当地名气大到足以给整条街命名，后来这条街才又改回了原来的名字。`,
+      de: `Das Haus zur Goldenen Melone steht in der Michalská-Straße in der Altstadt. Es ist ein Palais, das aus zwei mittelalterlichen Häusern entstand, und eine Zeit lang war es so berühmt, dass die ganze Straße nach ihm benannt wurde.
+
+Am Anfang standen zwei getrennte gotische Häuser, beide aus der Zeit um 1320: das Haus zur Melone, erstmals 1401 erwähnt, und das Haus zum heiligen Christophorus, belegt ab 1407. Beide wurden im Lauf der Jahrhunderte spätgotisch, im Renaissance- und im Barockstil umgebaut. Später kaufte Graf Rudolf Chotek beide Häuser, und ein spätbarocker Umbau vereinte sie zu einem einzigen Palais, weshalb es manchmal Chotek-Haus genannt wird. Ab 1828 gab es hier eine bekannte Tanzschule, und bei einer Restaurierung von 1977 bis 1982 entstand im Erdgeschoss ein Saal, der später zum Ausstellungsraum wurde.
+
+🎁 Bonus: Im 18. Jahrhundert hieß die Michalská-Straße nach diesem Haus eine Zeit lang Melounová, Melonengasse. Ein einziges Hauszeichen war damals berühmt genug, um der ganzen Straße seinen Namen zu geben, bevor die Straße zu ihrem alten Namen zurückkehrte.`,
     },
   },
   {
@@ -11270,6 +12050,11 @@ Postavena byla roku 1846 jako jeden z elegantních domů, které lemovaly nové 
 大楼建于1846年，是当年新建河堤沿线那排雅致房屋中的一栋。它的名字来自“霍拉尔”捷克版画家协会，协会以17世纪的版画家瓦茨拉夫·霍拉尔命名，他以描绘布拉格和伦敦的风景版画闻名。协会的画廊就开在这里的河边。共产主义的几十年里，楼里还设有查理大学新闻学院，为党控制的报刊培养记者。天鹅绒革命后，这个学院被撤销，1990年6月1日大学成立了新的社会科学学院，并把这栋楼作为它的第一个家。至今这里仍是该学院传播学与新闻学研究所的所在地。
 
 🎁 彩蛋：大楼名字所纪念的版画家瓦茨拉夫·霍拉尔，年轻时在1620年之后的动荡岁月里离开布拉格，后半生大多在英格兰度过，他笔下1666年大火之前伦敦的细致风景，成了那座消失之城无价的记录。他从佩特任一侧绘制的布拉格长卷全景，至今仍是17世纪布拉格最好的图像之一。`,
+      de: `Das Palais Hollar steht am Smetanovo nábřeží, dem Altstädter Ufer gegenüber der Burg. Im Lauf der Jahre beherbergte es einen Künstlerverein, eine kommunistische Journalistenschule und eine nagelneue Universitätsfakultät, alles ohne die Adresse zu wechseln.
+
+Gebaut wurde es 1846 als eines der eleganten Häuser, die das neue Ufer säumten. Seinen Namen hat es von der Vereinigung tschechischer Grafiker Hollar, die nach dem Kupferstecher Václav Hollar aus dem 17. Jahrhundert benannt ist, berühmt für seine Ansichten von Prag und London. Die Vereinigung hat hier am Fluss ihre Galerie. In den kommunistischen Jahrzehnten saß in dem Gebäude außerdem die Journalistische Fakultät der Karlsuniversität, die Reporter für eine von der Partei gelenkte Presse ausbildete. Nach der Samtenen Revolution wurde diese Fakultät aufgelöst, und am 1. Juni 1990 gründete die Universität eine neue Fakultät für Sozialwissenschaften, die das Gebäude zu ihrem ersten Zuhause machte. Bis heute ist hier ihr Institut für Kommunikationswissenschaft und Journalismus untergebracht.
+
+🎁 Bonus: Václav Hollar, der Kupferstecher hinter dem Namen, verließ Prag als junger Mann in den Wirren nach 1620 und verbrachte den größten Teil seines Lebens in England, wo seine detailreichen Ansichten Londons vor dem Großen Brand von 1666 zu unschätzbaren Zeugnissen einer verschwundenen Stadt wurden. Sein langes Panorama Prags von der Petřín-Seite aus gehört bis heute zu den besten Bildern der Stadt im 17. Jahrhundert.`,
     },
   },
   {
@@ -11333,6 +12118,11 @@ Vznikl spojením dvou starších gotických domů a v letech 1586 až 1608 byl p
 它由两栋更古老的哥特式房屋合并而成，1586年至1608年间改建为文艺复兴风格。1648年后添了几处早期巴洛克的细节，但保留了文艺复兴时期的格局，包括二楼带拱廊的庭院。后翼有一座啤酒坊，这栋房子拥有自己的酿酒权，这在布拉格市民当中是实打实的身份象征。18世纪末它归布拉格银行家卡雷尔·巴拉贝内所有。1926年它成了工人宿舍，1927年和1928年经历了大幅改造：加盖了一层和阁楼，拆掉了原来的楼梯，立面也重新做过。
 
 🎁 彩蛋：20世纪，这栋房子的一部分曾被数学机器研究所使用，捷克斯洛伐克最早的一批计算机就出自这个研究所。一栋曾经用啤酒桶来衡量身份的房子，几百年后摆弄起了穿孔卡片和继电器。`,
+      de: `Das Haus zum Goldenen Baum in der Dlouhá-Straße ist ein Bürgerhaus der Renaissance mit einer langen und abwechslungsreichen Laufbahn: Hier wurde Bier gebraut, es gehörte einem Bankier, beherbergte Arbeiter und diente im 20. Jahrhundert Leuten, die Computer bauten.
+
+Es entstand durch die Vereinigung zweier älterer gotischer Häuser und wurde zwischen 1586 und 1608 im Renaissancestil umgebaut. Nach 1648 erhielt es einige frühbarocke Details, behielt aber seine Renaissance-Anlage, einschließlich eines Hofs mit Arkaden im Obergeschoss. Im hinteren Flügel stand eine Brauerei, und das Haus besaß ein eigenes Braurecht, ein echtes Statussymbol für einen Prager Bürger. Im späten 18. Jahrhundert gehörte es dem Prager Bankier Karel Ballabene. 1926 wurde es zum Arbeiterwohnheim, und 1927 und 1928 wurde es stark verändert: Ein Stockwerk und ein Dachgeschoss kamen hinzu, die alte Treppe wurde entfernt und die Fassade umgestaltet.
+
+🎁 Bonus: Im 20. Jahrhundert nutzte das Forschungsinstitut für mathematische Maschinen einen Teil des Hauses, jenes Institut, das hinter einigen der ersten tschechoslowakischen Computer stand. Ein Gebäude, das sein Ansehen einst in Bierfässern maß, arbeitete so ein paar Jahrhunderte später mit Lochkarten und Relais.`,
     },
   },
   {
@@ -11362,6 +12152,11 @@ Na místě kdysi stály dva gotické domy, později s barokními průčelími, k
 这里原来是两栋哥特式房屋，后来换上了巴洛克立面，1904年在世纪之交的老城大改造中被拆除。现在这栋房子由建筑师理查德·克伦卡设计，营造商瓦茨拉夫·罗莫瓦切克建造。它窄窄的三层立面以新手法主义风格装饰，有小天使、葡萄藤和花卉纹样，顶上是一面三角形山墙，上面是一个镀金的光芒十字浮雕，房子的名字就由此而来。整个20世纪里这栋房子被改了又改，改的次数比许多老它好几百年的建筑还多。
 
 🎁 彩蛋：在一个以哥特式和巴洛克立面著称的广场上，很容易把这栋房子当成老房子之一。建造者们很清楚自己在做什么：他们把一栋新房子设计得如此合群，以至于大多数游客压根想不到它才一百来岁。`,
+      de: `Das Haus zum Goldenen Kreuz steht am Altstädter Ring zwischen dem Palais Goltz-Kinský und dem Haus zum Goldenen Elefanten. Es sieht aus wie ein altes Haus, gehört aber in Wahrheit zu den jüngeren Bauten am Platz: Es wurde 1906 errichtet.
+
+An seiner Stelle standen einst zwei gotische Häuser, später mit barocken Fassaden, die 1904 bei der großen Sanierung der Altstadt um die Jahrhundertwende abgerissen wurden. Das heutige Haus entwarf der Architekt Richard Klenka, gebaut hat es Václav Romováček. Seine schmale, dreigeschossige Fassade ist im Stil eines wiederbelebten Manierismus mit Putten, Weinranken und Blumenornamenten geschmückt und wird von einem dreieckigen Giebel mit dem vergoldeten Relief eines Kreuzes im Strahlenkranz gekrönt, dem das Haus seinen Namen verdankt. Im Lauf des 20. Jahrhunderts wurde das Haus immer wieder umgebaut, öfter als viele Jahrhunderte ältere Gebäude.
+
+🎁 Bonus: Auf einem Platz, der für seine gotischen und barocken Fassaden berühmt ist, hält man dieses Haus leicht für eines der alten. Seine Erbauer wussten genau, was sie taten: Sie entwarfen ein neues Haus, das sich so gut einfügt, dass die meisten Besucher nie ahnen, dass es kaum mehr als hundert Jahre alt ist.`,
     },
   },
   {
@@ -11391,6 +12186,11 @@ Dům na tomto místě je doložen už ve 14. století a později byl spojen se s
 这个位置上的房子早在14世纪就有记载，后来与旁边的转角房屋合并，两栋房子都因后者而得名“金象之家”。1719年前后，它经历了一次晚期巴洛克式改造。1902年市政府买下了它，1904年老城大改造期间，尽管有人抗议要保住它，这栋中世纪建筑还是被拆了。1905年，建筑师弗朗蒂谢克·施拉弗尔以新巴洛克风格建了新房子，饰以雕塑和描绘历史场景的壁画，设计得仿佛它一直就立在广场上一样。
 
 🎁 彩蛋：据关于1945年5月布拉格起义的回忆，在与德国占领者战斗的最初几个小时里，捷克抵抗运动的成员曾在这栋楼里聚会。广场拐角这道安静的立面，见证的东西比它漂亮的装饰所暗示的要多。`,
+      de: `Das Haus zum Goldenen Elefanten steht am Altstädter Ring, an der Ecke zur Týnská-Straße. Es sieht aus wie ein altes Barockhaus, doch das heutige Gebäude stammt von 1905, als ein älteres mittelalterliches Haus hier abgerissen und neu gebaut wurde.
+
+Ein Haus an dieser Stelle ist schon im 14. Jahrhundert belegt, und später wurde es mit dem Nachbarhaus an der Ecke vereint, dem Haus, das beiden den Namen Zum Goldenen Elefanten gab. Um 1719 erhielt es eine spätbarocke Auffrischung. 1902 kaufte es die Stadt, und 1904, während der großen Sanierung der Altstadt, wurde der mittelalterliche Bau abgerissen, trotz der Proteste derer, die ihn retten wollten. 1905 errichtete der Architekt František Schlaffer ein neues Haus im neobarocken Stil, geschmückt mit Skulpturen und gemalten Szenen aus der Geschichte und so entworfen, dass es sich in den Platz einfügt, als hätte es immer dort gestanden.
+
+🎁 Bonus: Berichten über den Prager Aufstand im Mai 1945 zufolge trafen sich in diesem Gebäude in den ersten Stunden der Kämpfe gegen die deutschen Besatzer Mitglieder des tschechischen Widerstands. Die stille Fassade an der Ecke des Platzes hat mehr erlebt, als ihr hübscher Schmuck vermuten lässt.`,
     },
   },
   {
@@ -11483,6 +12283,11 @@ Budovu navrhl architekt Max Spielmann na pozemku, kde byly zbořeny starší dom
 大楼由建筑师马克斯·施皮尔曼设计，建在拆除了旧房子的地块上。楼里的租户之一是一家名叫“巴泰克斯”的俱乐部和舞厅，30年代这里举办晚会和化装舞会，成了布拉格较富裕阶层的男同性恋者和女同性恋者最爱去的地方。早期性少数群体权利运动的活动人士也在这里聚会，其中包括《性少数之声》杂志背后的人们。这段相对开放的短暂时光，随着慕尼黑协定和纳粹占领而结束，那时对性少数群体的迫害变得严酷起来。
 
 🎁 彩蛋：30年代有那么几年，这栋外表平平无奇的楼里的俱乐部，是中欧对那些不合时代规范的人来说最自由的地方之一。如今从外面几乎看不出它历史上的这一章。`,
+      de: `Das Palais Batex ist ein funktionalistisches Bürogebäude in der Nähe des Náměstí Republiky, erbaut 1928 und 1929. Hinter seiner schlichten Fassade lag in den 1930er Jahren einer der wichtigsten Treffpunkte der Prager Schwulen- und Lesbenszene in der Zeit der Ersten Republik.
+
+Entworfen hat das Gebäude der Architekt Max Spielmann, auf einem Grundstück, auf dem ältere Häuser abgerissen worden waren. Einer der Mieter war ein Klub mit Tanzsaal namens Batex, in dem in den 1930er Jahren Abendgesellschaften und Maskenbälle stattfanden, und er wurde zu einem beliebten Treffpunkt schwuler Männer und lesbischer Frauen aus der wohlhabenderen Prager Gesellschaft. Hier trafen sich Aktivisten der frühen Bewegung für die Rechte sexueller Minderheiten, darunter die Leute hinter der Zeitschrift Hlas sexuální menšiny (Die Stimme der sexuellen Minderheit). Diese kurze Zeit relativer Offenheit endete mit dem Münchner Abkommen und der nationalsozialistischen Besatzung, als die Verfolgung sexueller Minderheiten hart wurde.
+
+🎁 Bonus: Ein paar Jahre lang war ein Klub in diesem unscheinbar wirkenden Gebäude in den 1930er Jahren einer der freieren Orte Mitteleuropas für Menschen, die nicht in die Normen ihrer Zeit passten. Heute deutet außen fast nichts mehr auf dieses Kapitel seiner Geschichte hin.`,
     },
   },
   {
@@ -11575,6 +12380,11 @@ Koncem 14. století tu král Václav IV. postavil královské sídlo, Králův d
 14世纪末，国王瓦茨拉夫四世在这里建了一座王家居所，即“王宫”，他更喜欢住这里而不是布拉格城堡，后来的国王们也住在这里，直到1484年城中发生骚乱后，弗拉迪斯拉夫二世搬回了城堡。此后王宫逐渐破败，接下来的几个世纪里这里另作他用，当过神学院和兵营等；市民会馆就建在它的一部分旧址上。20世纪初，这块地上建起了一座宏伟的新文艺复兴宫殿，经过精心修复，2009年作为五星级的国王庭院酒店开业。它旁边、共和国广场地铁站上方，是90年代初建成的布拉格老城希尔顿酒店。
 
 🎁 彩蛋：布拉格有两家希尔顿酒店，步行相距约二十分钟。这家在火药塔旁边，是“老城”那家；另一家叫布拉格希尔顿，是卡尔林河边的一座大玻璃酒店。不止一位旅客拖着行李箱走错了门。`,
+      de: `Das Hotel Kings Court und das Hilton Prague Old Town stehen nebeneinander am Náměstí Republiky, auf einem Boden, auf dem einst die böhmischen Könige einen Palast hatten. Das eine ist ein prächtiger historischer Bau, der zum Fünf-Sterne-Hotel wurde, das andere ein moderner Hotelturm aus den 1990er-Jahren.
+
+Ende des 14. Jahrhunderts baute König Wenzel IV. hier eine königliche Residenz, den Königshof, die er der Prager Burg vorzog, und auch spätere Könige wohnten hier, bis Wladislaw II. 1484 nach Unruhen in der Stadt auf die Burg zurückkehrte. Danach verfiel der Hof, und in den folgenden Jahrhunderten diente das Gelände anderen Zwecken, unter anderem als Priesterseminar und Kaserne; auf einem Teil davon steht heute das Gemeindehaus. Anfang des 20. Jahrhunderts entstand auf diesem Grundstück ein prächtiges Neorenaissance-Palais, das nach sorgfältiger Restaurierung 2009 als Fünf-Sterne-Hotel Kings Court eröffnete. Daneben, über der Metrostation Náměstí Republiky, steht das Anfang der 1990er-Jahre gebaute Hilton Prague Old Town.
+
+🎁 Bonus: Prag hat zwei Hilton-Hotels, etwa zwanzig Minuten Fußweg voneinander entfernt. Dieses hier beim Pulverturm ist das Altstadt-Hilton; das andere, das Hilton Prague, ist ein großes Glashotel am Fluss in Karlín. So mancher Reisende ist schon mit dem Koffer in der Hand beim falschen aufgetaucht.`,
     },
   },
   {
@@ -11604,6 +12414,11 @@ Stavba začala roku 1927. Budova byla nejprve plánována jako kino, ale dokonč
 工程在1927年动工。这栋楼起初打算建成电影院，最后却作为剧院落成，1929年12月4日开幕，是轻歌剧的大本营，一直演到纳粹占领时期。战后它几次改名，1953年至1991年叫伊日·沃尔克剧院，是共产主义捷克斯洛伐克面向青少年观众的主要舞台之一。70年代的一次改建奠定了它如今的大部分面貌。剧院的现名和现在的风格形成于1996年，导演哈娜·布雷绍娃、戏剧顾问什捷潘·奥特切纳谢克和导演达妮埃拉·沙尔科娃在这里创立了新的剧团。从那以后，它以富有想象力的古典和现代剧目演出，以及儿童剧赢得了声誉。
 
 🎁 彩蛋：轻歌剧、给少年共产主义者看的剧院、儿童剧院，最后成了城里最受赞誉的话剧团之一：布拉格很少有哪座舞台在一个世纪里扮演过这么多不同的角色，却从没彻底关过门。`,
+      de: `Das Divadlo v Dlouhé, das Theater in der Dlouhá-Straße, gehört zu den angesehensten Schauspielhäusern Prags. Sein Gebäude wurde 1929 eröffnet, und seitdem hat es mehr als ein halbes Dutzend Mal den Namen gewechselt, im Takt fast jeder Wendung der tschechischen Geschichte.
+
+Der Bau begann 1927. Das Gebäude war zuerst als Kino geplant, wurde aber als Theater fertiggestellt und am 4. Dezember 1929 als Heimstätte der Operette eröffnet, die hier bis zur nationalsozialistischen Besatzung gespielt wurde. Nach dem Krieg wurde es mehrmals umbenannt, und von 1953 bis 1991 war es das Jiří-Wolker-Theater, eine der wichtigsten Bühnen für junges Publikum in der kommunistischen Tschechoslowakei. Ein Umbau in den 1970er-Jahren gab ihm einen Großteil seines heutigen Aussehens. Seinen heutigen Namen und Charakter erhielt das Theater 1996, als die Regisseurin Hana Burešová, der Dramaturg Štěpán Otčenášek und die Regisseurin Daniela Šálková hier ein neues Ensemble gründeten. Seitdem hat es sich einen Ruf für einfallsreiche Inszenierungen klassischer und moderner Stücke erworben, ebenso wie für Vorstellungen für Kinder.
+
+🎁 Bonus: Operette, ein Theater für junge Kommunisten, Kindertheater und schließlich eines der gefeiertsten Schauspielensembles der Stadt: Nur wenige Prager Bühnen haben in einem einzigen Jahrhundert so viele verschiedene Rollen gespielt, ohne je für immer zu schließen.`,
     },
   },
   {
@@ -11662,6 +12477,11 @@ Kostel tu stál už ve 12. století v osadě spojené s benediktiny. Dnešní go
 早在12世纪，这里一个与本笃会有关的聚落里就有一座教堂。现在的哥特式教堂建于14世纪，约1400年加建了侧廊，16世纪初加了拱顶。中世纪和宗教改革之后，它为新教会众服务，但白山战役后归了天主教管辖。1787年约瑟夫二世皇帝关闭了它，1791年把它卖给了布拉格讲德语的路德宗信徒。它至今仍属于奥格斯堡信条福音教会，用捷克语、斯洛伐克语和英语举行礼拜。18世纪初的一场火灾后，它被改建成巴洛克风格，20世纪初的修复又恢复了它的哥特式面貌。
 
 🎁 彩蛋：“吉尔哈日”这个名字来自“jircháři”，即中世纪的鞣皮匠，他们在这里靠近所需的水源鞣制兽皮。工匠们和他们那门气味刺鼻的手艺早已消失，可他们的名字在教堂的地址里留存了五百多年。`,
+      de: `Die St.-Michaels-Kirche in Jircháře ist eine gotische Kirche in der Neustadt, in einem stillen Winkel nahe der Národní třída. Seit mehr als zwei Jahrhunderten gehört sie der lutherischen Kirche und ist damit eine der wenigen mittelalterlichen Kirchen Prags in protestantischer Hand.
+
+Schon im 12. Jahrhundert stand hier eine Kirche, in einer Siedlung, die mit den Benediktinern verbunden war. Die heutige gotische Kirche entstand im 14. Jahrhundert; die Seitenschiffe kamen um 1400 hinzu, die Gewölbe im frühen 16. Jahrhundert. Im Mittelalter und nach der Reformation diente sie protestantischen Gemeinden, doch nach der Schlacht am Weißen Berg kam sie unter katholische Verwaltung. 1787 ließ Kaiser Joseph II. sie schließen, und 1791 wurde sie an die deutschsprachigen Lutheraner Prags verkauft. Bis heute gehört sie der Evangelischen Kirche Augsburgischen Bekenntnisses, die hier Gottesdienste auf Tschechisch, Slowakisch und Englisch feiert. Ein Brand im frühen 18. Jahrhundert führte zu einem barocken Umbau, und eine Restaurierung im frühen 20. Jahrhundert gab ihr den gotischen Charakter zurück.
+
+🎁 Bonus: Der Name Jircháře kommt von den jircháři, mittelalterlichen Weißgerbern, die hier, nah am Wasser, das sie brauchten, Tierhäute weich machten. Die Handwerker und ihr übel riechendes Gewerbe sind längst verschwunden, doch ihr Name hat in der Adresse der Kirche mehr als fünf Jahrhunderte überdauert.`,
     },
   },
   {
@@ -11697,6 +12517,13 @@ Památník od sochaře Otakara Příhody byl odhalen roku 1990. Některé ruce u
 纪念碑出自雕塑家奥塔卡尔·普日霍达之手，1990年揭幕。有些手比着象征胜利的V字，让人想起示威者“我们赤手空拳！”的呼喊和他们的和平抵抗。每年11月17日，纪念碑下的人行道都铺满了蜡烛和鲜花。
 
 🎁 彩蛋：革命的那些日子里，广场上的人们晃动钥匙叮当作响，仿佛在告诉共产党领导人：该回家了。成千上万串钥匙一齐作响的声音，至今仍是1989年11月最鲜活的记忆之一。`,
+      de: `Auf der Národní třída ist an der Fassade des Kaňka-Hauses eine Reihe kleiner Bronzehände in die Wand eingelassen. Das Denkmal markiert die Stelle, an der am 17. November 1989 Bereitschaftspolizisten friedliche studentische Demonstranten verprügelten, das Ereignis, das die Samtene Revolution auslöste.
+
+An diesem Tag versammelten sich Studenten, um an den fünfzigsten Jahrestag des 17. November 1939 zu erinnern, als die Nationalsozialisten die tschechischen Hochschulen schlossen. Der offiziell genehmigte Marsch wurde zu einem Protest gegen das kommunistische Regime, und als die Menge am Abend die Národní třída erreichte, riegelte die Polizei die Straße ab und prügelte auf die Eingeschlossenen ein. Die Nachricht von der Gewalt verbreitete sich schnell, Studenten und Theater traten in den Streik, Tag für Tag folgten riesige Demonstrationen, und binnen weniger Wochen war die kommunistische Regierung gestürzt. Ende Dezember wurde Václav Havel zum Präsidenten gewählt.
+
+Das Denkmal von Miroslav Krátký und dem Bildhauer Otakar Příhoda wurde 1990 in dem Laubengang enthüllt, der durch das Haus führte; als der Durchgang im November 2016 geschlossen wurde, zog es an die Fassade um. Einige der Hände formen das V für Victory und erinnern an den Ruf der Demonstranten „Wir haben leere Hände!“ und an ihren friedlichen Widerstand. Jedes Jahr am 17. November ist der Gehweg darunter mit Kerzen und Blumen bedeckt.
+
+🎁 Bonus: In den Tagen der Revolution klingelten die Menschen auf den Plätzen mit ihren Schlüsseln, als wollten sie den kommunistischen Führern sagen, dass es Zeit sei, nach Hause zu gehen. Der Klang Tausender Schlüsselbunde, die gleichzeitig klirren, gehört bis heute zu den lebhaftesten Erinnerungen an den November 1989.`,
     },
   },
   {
@@ -11726,6 +12553,11 @@ Palác vyrostl roku 1930 na místě starší klasicistní budovy. Navrhl ho Adol
 这座大楼1930年建在一座老古典主义建筑的旧址上，由阿道夫·弗尔设计，他是伟大的扬·科特拉的学生，这栋楼常被称作他最好、最前卫的作品。五层楼的外墙贴着暖黄色的石灰华，上面几层镶着白色石灰华的饰带，让它在街角显得沉稳而自信。公司的名字译成捷克语后，就永远留在了楼上。此后大楼几次易主、换租户，20世纪70年代和90年代都翻修过，21世纪20年代初又进行了一次非常细心的修复。
 
 🎁 彩蛋：这期间有一件原装设备一直没停过：一部帕特诺斯特电梯，敞开的轿厢在楼里循环不息地转圈，从不停下。你趁它移动时跨进去，到了楼层再跨出来。这个名字来自主祷文的拉丁文开头“Pater Noster”，因为一个接一个经过的轿厢，让人想起在指间滑过的念珠。大多数城市出于安全考虑已经把这种电梯淘汰了，正因如此，布拉格仅存的几部才格外难得。`,
+      de: `Dunaj heißt auf Tschechisch „Donau“, was seltsam ist für ein Gebäude an der Národní třída, nirgendwo in der Nähe dieses Flusses. Das Rätsel löst sich, sobald man erfährt, wer es gebaut hat: die österreichische Versicherungsgesellschaft Donau.
+
+Das Palais entstand 1930 an der Stelle eines älteren klassizistischen Gebäudes. Entworfen hat es Adolf Foehr, ein Schüler des großen Jan Kotěra, und es gilt oft als sein bestes und fortschrittlichstes Werk. Seine fünf Geschosse sind mit warmem, gelblichem Travertin verkleidet, mit Bändern aus weißem Travertin in den oberen Stockwerken, was ihm an der Ecke eine ruhige, selbstbewusste Präsenz verleiht. Der Firmenname, ins Tschechische übersetzt, blieb für immer an dem Gebäude hängen. Seitdem hat es mehrmals Eigentümer und Mieter gewechselt und wurde in den 1970er und 1990er Jahren und dann noch einmal, sehr sorgfältig, Anfang der 2020er Jahre renoviert.
+
+🎁 Bonus: Durch all das hindurch ist ein Stück der Originalausstattung immer weitergelaufen: ein Paternoster, der Aufzug mit offenen Kabinen, die in einer endlosen Schleife durch das Gebäude kreisen und nie anhalten. Man steigt während der Fahrt ein und auf seinem Stockwerk wieder aus. Der Name kommt vom Vaterunser, Pater Noster, weil die nacheinander vorbeiziehenden Kabinen an Rosenkranzperlen erinnerten, die durch die Finger gleiten. Die meisten Städte haben ihre aus Sicherheitsgründen stillgelegt, und genau deshalb sind die wenigen, die es in Prag noch gibt, so ein Vergnügen.`,
     },
   },
   {
@@ -11755,6 +12587,11 @@ Nádraží vzniklo v letech 1880 až 1882 na dráze císaře Františka Josefa a
 车站在1880年至1882年间建在弗朗茨·约瑟夫皇帝铁路上，开通时叫“努塞尔-弗尔绍维采”，这个名字一直用到1912年。建筑师哈特维希·菲舍尔以新文艺复兴风格设计了它，中央部分顶着山墙，两端是较高的转角翼楼，站台雨棚架在装饰性的铸铁柱上。随着客流增加，站房在1899年扩建。1945年5月布拉格起义期间，抵抗战士把车站一带当作据点。站房从2002年起是受保护的文物，2007年和2008年经过全面修复。如今它是开往贝内绍夫、捷克布杰约维采和布尔诺方向的区域和长途列车的重要停靠站。
 
 🎁 彩蛋：车站原来的双名说的是实话：它正好坐落在努塞尔和弗尔绍维采的分界线上。最后弗尔绍维采赢得了冠名，可站台至今仍不偏不倚地夹在两者之间。`,
+      de: `Prag-Vršovice ist ein Bahnhof in Prag 10, ein ansehnlicher Neorenaissancebau von 1882, der seit weit über einem Jahrhundert Pendlern dient. Außerhalb des Viertels kennen nur wenige seinen Namen, doch täglich gehen Tausende Reisende hindurch.
+
+Der Bahnhof wurde zwischen 1880 und 1882 an der Kaiser-Franz-Josephs-Bahn gebaut und unter dem Namen Nusle-Vršovice eröffnet, den er bis 1912 trug. Der Architekt Hartwig Fischel entwarf ihn im Stil der Neorenaissance, mit einem von einem Giebel gekrönten Mittelteil, höheren Eckflügeln und einem Bahnsteigdach auf verzierten gusseisernen Säulen. Als der Verkehr zunahm, wurde das Gebäude 1899 erweitert. Während des Prager Aufstands im Mai 1945 nutzten Widerstandskämpfer das Bahnhofsgelände als Stützpunkt. Seit 2002 steht das Gebäude unter Denkmalschutz, 2007 und 2008 wurde es vollständig restauriert. Heute ist es ein wichtiger Halt für Regional- und Fernzüge in Richtung Benešov, České Budějovice und Brno.
+
+🎁 Bonus: Der ursprüngliche Doppelname des Bahnhofs sagte die Wahrheit: Er steht genau auf der Grenze zwischen Nusle und Vršovice. Vršovice hat sich beim Namen schließlich durchgesetzt, aber die Bahnsteige liegen immer noch genau dazwischen.`,
     },
   },
   {
@@ -11819,6 +12656,11 @@ Ve středověku tu prý stála kaple a ve 14. století gotický kostel zasvěcen
 据说中世纪时这里有一座小礼拜堂，14世纪时有一座献给圣尼古拉的哥特式教堂，后来成了堂区教堂，又在胡斯战争中被焚毁。三十年战争后它得到重建，你今天看到的教堂主要来自18世纪初的一次巴洛克式改建：单殿、短短的圣坛，还有一座带洋葱顶的钟楼。弗尔绍维采从村庄发展成拥挤的布拉格郊区后，教堂在1896年得到扩建，中殿加长，还添置了新管风琴。19世纪加装的塔钟至今仍能显示月相。
 
 🎁 彩蛋：一战时大部分钟被征走，20年代补铸了新钟，但有一口幸存了下来：钟楼里最古老的那口钟铸于1511年，比挂着它的这座教堂建筑还要老。教堂周围这个有着老房子的小广场，是少数还能让人感受到弗尔绍维采当年村庄模样的地方之一。`,
+      de: `Die St.-Nikolaus-Kirche steht auf dem Vršovické náměstí, dem alten Dorfplatz von Vršovice. Sie ist eine stille barocke Pfarrkirche, deren Wurzeln viele Jahrhunderte zurückreichen, während sich das Viertel um sie herum fast bis zur Unkenntlichkeit verändert hat.
+
+Im Mittelalter soll hier eine Kapelle gestanden haben, und im 14. Jahrhundert gab es eine gotische, dem heiligen Nikolaus geweihte Kirche, die Pfarrkirche wurde und später in den Hussitenkriegen abbrannte. Nach dem Dreißigjährigen Krieg wurde sie wiederaufgebaut, und die heutige Kirche stammt größtenteils aus einem barocken Umbau zu Beginn des 18. Jahrhunderts: ein einziges Schiff, ein kurzer Chor und ein Turm mit Zwiebelhaube. Als Vršovice vom Dorf zu einem dicht besiedelten Prager Vorort wuchs, wurde die Kirche 1896 erweitert, das Schiff verlängert und eine neue Orgel eingebaut. Die Turmuhr, im 19. Jahrhundert hinzugefügt, zeigt bis heute die Mondphasen an.
+
+🎁 Bonus: Die meisten Glocken wurden im Ersten Weltkrieg abgenommen und in den 1920er-Jahren ersetzt, eine aber überlebte: Die älteste Glocke im Turm wurde 1511 gegossen und ist damit älter als das heutige Kirchengebäude, in dem sie hängt. Der kleine Platz rund um die Kirche mit seinen alten Häusern ist einer der letzten Orte, an denen man noch das Dorf spürt, das Vršovice einmal war.`,
     },
   },
   {
@@ -11848,6 +12690,11 @@ Náměstí bylo vyměřeno ve 30. letech na konci Vršovické ulice, nepravideln
 广场于20世纪30年代在弗尔绍维茨卡街的尽头修建，是四条街交汇处一块形状不规则的空地。几十年里它一直没有正式名称，直到1961年，市政府以古巴革命给它命名，这是冷战时期街道命名的一个教科书式例子，纪念的是一场远在约八千八百公里之外、大多数居民从没怎么想过的起义。1991年，名字被精简成了朴素的“古巴广场”，其实当地人早就这么叫好多年了。广场北侧有一座60年代初建的旧文化会馆，有砂岩立面和大理石楼梯。
 
 🎁 彩蛋：如今广场是一个不起眼的地方小中心，有商店、银行、酒店，还有定期的农夫市集。它的名字是一个时代留下的小小幸存者，那时布拉格的街道以世界各地的革命和友好政权命名，1989年后大多被悄悄改了名。这一个只是去掉了“革命”，把岛留了下来。`,
+      de: `Kubánské náměstí, der Kubanische Platz, ist ein gewöhnlicher Nachbarschaftsplatz in Vršovice. Dreißig Jahre lang trug er das volle ideologische Gewicht einer karibischen Revolution im Namen, einfach weil ein kommunistischer Stadtrat es so beschlossen hatte.
+
+Der Platz wurde in den 1930er-Jahren am Ende der Vršovická-Straße angelegt, eine unregelmäßige Freifläche, auf der vier Straßen zusammentreffen. Jahrzehntelang blieb er ohne offiziellen Namen, bis die Stadt ihn 1961 nach der Kubanischen Revolution benannte, ein Lehrbuchbeispiel für Straßenbenennung im Kalten Krieg, zu Ehren eines Aufstands rund 8.800 Kilometer entfernt, über den sich kaum einer der Anwohner je viele Gedanken gemacht hatte. 1991 wurde der Name auf den schlichteren Kubanischen Platz gekürzt, den die Einheimischen ohnehin seit Jahren benutzten. An seiner Nordseite steht ein ehemaliges Gemeinschaftshaus aus den frühen 1960er-Jahren mit Sandsteinfassade und Marmortreppe.
+
+🎁 Bonus: Heute ist der Platz ein bescheidenes Ortszentrum mit Geschäften, einer Bank, einem Hotel und einem regelmäßigen Bauernmarkt. Sein Name ist ein kleiner Überlebender aus einer Zeit, in der Prager Straßen nach Revolutionen und befreundeten Regimen in aller Welt benannt wurden, von denen die meisten nach 1989 still und leise umbenannt wurden. Dieser hier hat einfach die Revolution gestrichen und die Insel behalten.`,
     },
   },
   {
@@ -11917,6 +12764,13 @@ Po zhruba padesáti letech bez větších investic byla budova v tak špatném s
 大约五十年没有大笔投入之后，大楼破败到区政府在2023年搬到了斯特拉什尼采的租用办公楼里。此后区里决定把这块地卖给开发商，拆除后重建。
 
 🎁 彩蛋：建筑师名叫弗拉斯蒂博尔，大楼叫Vlasta，不过据大多数说法，这纯属巧合。于是布拉格10区有半个世纪的区政府，名字来自一家食品店。`,
+      de: `Das Gebäude Vlasta in Vršovice war fast ein halbes Jahrhundert lang das Rathaus von Prag 10, ein großer Komplex aus drei verbundenen Blöcken im typischen Stil der 1970er-Jahre. Heute steht es leer und soll neuen Wohnungen und Büros weichen.
+
+Die Baugenehmigung wurde 1971 erteilt, und 1976 war das Gebäude fertig, nach Entwürfen eines Teams des staatlichen Prager Projektierungsinstituts unter der Leitung von Vlastibor Klimeš. Es ist ein Lehrbuchbeispiel für die Amtsarchitektur der sogenannten Normalisierung: helle Verkleidung an den Hauptfronten, Bänder aus Keramikfliesen an den Giebelwänden und Treppentürmen und unter einem Dach das Bezirksamt, eine Polizeiwache, ein Arbeitsamt und ein Restaurant. Seinen volkstümlichen Namen verbindet man meist mit einem Lebensmittelgeschäft, das zum ursprünglichen Komplex gehörte.
+
+Nach rund fünfzig Jahren ohne größere Investitionen war das Gebäude in so schlechtem Zustand, dass das Bezirksamt 2023 in gemietete Räume in Strašnice umzog. Der Bezirk hat seither beschlossen, das Grundstück an einen Investor zu verkaufen, zum Abriss und Neubau.
+
+🎁 Bonus: Der Architekt hieß mit Vornamen Vlastibor, und das Gebäude hieß Vlasta, doch nach den meisten Quellen ist das reiner Zufall. Prag 10 hatte also ein halbes Jahrhundert lang ein Rathaus, das nach einem Lebensmittelladen benannt war.`,
     },
   },
   {
@@ -11975,6 +12829,11 @@ Ministerstvo vzniklo 1. ledna 1990 na základě zákona přijatého 19. prosince
 环境部于1990年1月1日成立，依据的是1989年12月19日通过的法律，距天鹅绒革命开始仅一个月。此前环境事务分散在好几个部门，几十年的重工业、煤矿开采和发电厂，让国家的一些地区，尤其是北波希米亚，空气有毒、森林枯死、河流污染。环境问题正是1989年把人们带上街头的议题之一。从1993年起，环境部是独立的捷克共和国的中央环境主管机构，负责空气与水、废物、气候以及自然和景观保护方面的政策。
 
 🎁 彩蛋：变化之快，很能说明1989年的氛围：一个12月初还不存在的机构，到元旦就已经运转起来了。世界各地很少有政府改革能在短短一个月里，从街头的诉求变成一个正常运作的部委。`,
+      de: `Das Umweltministerium in Vršovice war eine der ersten neuen Staatsbehörden, die nach dem Fall des Kommunismus entstanden. Bis dahin war keine einzelne Stelle für den Schutz von Luft, Wasser und Natur des Landes zuständig, und Ende der 1980er-Jahre hatte die Tschechoslowakei einige der schlimmsten Umweltbelastungen Europas.
+
+Das Ministerium wurde am 1. Januar 1990 gegründet, aufgrund eines Gesetzes vom 19. Dezember 1989, nur einen Monat nach dem Beginn der Samtenen Revolution. Zuvor waren Umweltfragen auf mehrere andere Ministerien verstreut gewesen, und Jahrzehnte der Schwerindustrie, des Kohlebergbaus und der Kraftwerke hatten Teile des Landes, vor allem Nordböhmen, mit vergifteter Luft, sterbenden Wäldern und verschmutzten Flüssen zurückgelassen. Die Umwelt war eines der Themen, die 1989 die Menschen auf die Straße brachten. Seit 1993 ist das Ministerium die zentrale Umweltbehörde der unabhängigen Tschechischen Republik, zuständig für die Politik in den Bereichen Luft und Wasser, Abfall, Klima sowie Natur- und Landschaftsschutz.
+
+🎁 Bonus: Das Tempo des Wandels sagt viel über die Stimmung von 1989: Eine Behörde, die Anfang Dezember noch nicht existierte, war am Neujahrstag in Betrieb. Nur wenige Regierungsreformen irgendwo haben es in kaum einem Monat von der Forderung der Straße zum arbeitenden Ministerium geschafft.`,
     },
   },
   {
@@ -12052,6 +12911,13 @@ Od té doby jen přibývalo možností. Kogenerační jednotka přidaná v letec
 此后，它的能力只增不减。2010至2011年间加装的热电联产机组，让这座工厂能够把废热直接转化为电力，如今产生的电量足以供应约2万户家庭。而在2018年到2023年间，工厂又经历了一场代号"GOLEM"的全面改造，为全部四条处理线更换了设备，如今这座工厂每年能处理约40万吨垃圾，比原来上世纪90年代的技术能力还多出大约四分之一。
 
 🎁 彩蛋：从生硬直白的"城市固体废弃物焚烧厂"，改名为更容易让人接受的"废弃物能源利用设施"，这其实反映了全球焚烧厂几十年来共同的"改名运动"。真正燃烧你家垃圾的那台机器，变化远没有它的名字变得那么大。`,
+      de: `Willkommen in der Müllverbrennungsanlage Malešice, der riesigen Maschine, die still und leise einen großen Teil des Prager Hausmülls in Fernwärme und Strom für rund 20.000 Haushalte verwandelt, und das unter einem der höchsten Schornsteine in ganz Tschechien.
+
+Prag verbrennt seinen eigenen Müll schon seit fast einem Jahrhundert: Die erste Verbrennungsanlage der Stadt entstand zwischen 1930 und 1933 in Vysočany und verarbeitete schon damals mehr als 90.000 Tonnen Abfall im Jahr. Die Anlage in Malešice ist ihre moderne Nachfolgerin: 1987 geplant, ab 1988 im Bau und nach mehreren Unterbrechungen 1998 endlich fertig, unter dem bewusst unglamourösen ursprünglichen Namen Spalovna tuhého komunálního odpadu Malešice (Verbrennungsanlage für feste Siedlungsabfälle Malešice).
+
+Seitdem ist sie nur noch leistungsfähiger geworden. Ein 2010–2011 ergänztes Blockheizkraftwerk lässt die Anlage Abwärme direkt in Strom umwandeln, derzeit genug für rund 20.000 Haushalte. Zwischen 2018 und 2023 rüstete dann eine Generalüberholung mit dem Spitznamen GOLEM alle vier Verbrennungslinien neu aus, sodass die Anlage heute rund 400.000 Tonnen Abfall im Jahr bewältigt, etwa ein Viertel mehr, als die ursprüngliche Technik aus den 1990er-Jahren je schaffte.
+
+🎁 Bonus: Die Umbenennung von der schonungslos wörtlichen „Verbrennungsanlage für feste Siedlungsabfälle“ in die bekömmlichere „Anlage zur energetischen Abfallverwertung“ (ZEVO) spiegelt ein jahrzehntelanges Rebranding, wie es Müllverbrennungsanlagen überall erlebt haben. Die Maschine, die Ihren Müll verbrennt, hat sich längst nicht so sehr verändert wie ihr Name.`,
     },
   },
   {
@@ -12087,6 +12953,13 @@ Do roku 2000 si desetiletí užívání vybraly svou daň a město začalo plán
 到21世纪初，几十年的使用让公园显出疲态，市政府于是启动了一次全面翻新计划：到2010年已经拿到欧盟资金和规划许可，翻新工程则在2011年至2013年间完成。这次翻新新种下了366棵树木，还增添了阶梯式水景、自行车道、林荫步道，以及一处专为残障儿童设计的游乐场。工程之彻底，让公园相当大的一部分区域变得对轮椅使用者友好，这在布拉格实属罕见，也因此被视为当地独有的一个特色。
 
 🎁 彩蛋：2011至2013年的这次翻新，让这座公园成为布拉格少数真正实现大规模无障碍通行的公园之一：同样的坡道和小径，既能让孩子们在这里骑车追逐，也能让轮椅使用者从公园一端畅行到另一端，这一点，布拉格大多数其他公园至今都做不到。`,
+      de: `Willkommen im Malešice-Park, der größten öffentlichen Grünfläche von Prag 10: ein 8,8 Hektar großes Stück Parklandschaft auf einer Anhöhe, Ende der 1960er-Jahre zusammen mit der Wohnsiedlung nebenan angelegt und später zu einem der rollstuhlgerechtesten Parks der ganzen Stadt umgebaut.
+
+Entworfen und angelegt wurde der Park 1967 und 1968 von der städtischen Planungsbehörde, und 1970 wurde er eröffnet, im Gleichschritt mit der weitläufigen neuen Siedlung, die ringsum emporwuchs. Er liegt 265 Meter über dem Meeresspiegel auf dem Höhenrücken von Malešice, eingebettet zwischen mehrere Wohnstraßen.
+
+In den 2000er-Jahren hatten Jahrzehnte der Nutzung ihre Spuren hinterlassen, und die Stadt begann eine umfassende Revitalisierung zu planen. Bis 2010 sicherte sie sich EU-Fördermittel und die Baugenehmigung, und zwischen 2011 und 2013 wurde der ganze Park neu gestaltet. Dabei wurden 366 neue Bäume gepflanzt, dazu kamen kaskadenartige Wasserspiele, Radwege, eine Promenade und ein Kinderspielplatz, der eigens für Kinder mit Behinderungen eingerichtet ist. Die Arbeiten waren so gründlich, dass ein beträchtlicher Teil des Parks rollstuhlgerecht wurde, was in Prag so selten ist, dass es hier als echte Besonderheit gilt.
+
+🎁 Bonus: Der Umbau von 2011 bis 2013 machte diesen Park zu einer der wenigen Prager Grünflächen, die im großen Maßstab wirklich barrierefrei sind. Dieselben Hänge und Wege, auf denen Kleinkinder hier mit ihren Fahrrädern um die Wette fahren, lassen Rollstuhlfahrer den ganzen Park von einem Ende zum anderen durchqueren, etwas, das die meisten anderen Parks der Stadt noch immer nicht von sich sagen können.`,
     },
   },
   {
@@ -12164,6 +13037,13 @@ Přesně to dělal přes osmdesát let, dokud nedaleká nehoda nákladního vlak
 它就这样兢兢业业地运行了八十多年，直到2019年附近发生一起货运列车事故，国家铁路管理部门借此宣布整条线路"不值得修复"。这条线路随后被彻底关闭，高架桥就此矗立在一座它再也不需要为任何人跨越的山谷之上。
 
 🎁 彩蛋：这座在1930年代设计、本应扛得住数十年满载货运列车碾压的建筑，最终却不是因为结构损坏而退役，而是败给了一次事故和一张成本效益核算表。这恰好证明，在铁路经济学的世界里，一座桥梁完全可能，在它自己的混凝土寿终正寝之前很久，就先失去了存在的意义。`,
+      de: `Willkommen am Malešice-Viadukt, einer stattlichen Eisenbahnbrücke aus Ziegel und Stein, in den 1930er-Jahren einzig für Güterzüge gebaut. Genau die Art solide gebauter Infrastruktur, die niemand bemerkt, bis eines Tages einfach keine Züge mehr kommen und sich niemand so recht die Mühe macht zu erklären, warum.
+
+Errichtet zwischen 1931 und 1936 als Teil einer reinen Güterstrecke, führt der Viadukt seine Gleise auf einer Reihe gemauerter Tonnengewölbebögen über das Tal, die auf rechteckigen, steinverkleideten Pfeilern ruhen: solide, schnörkellose Eisenbahntechnik, gebaut für die Ewigkeit und ohne den Anspruch, mehr zu sein als ein effizienter Weg für Güterwagen.
+
+Genau das tat er über acht Jahrzehnte lang, bis ein Güterzugunfall in der Nähe im Jahr 2019 der staatlichen Eisenbahnverwaltung den Vorwand lieferte, die ganze Strecke als nicht reparaturwürdig abzuschreiben. Die Strecke wurde daraufhin endgültig stillgelegt, und der Viadukt blieb über einem Tal stehen, das er für niemanden mehr überqueren muss.
+
+🎁 Bonus: Ein Bauwerk, das in den 1930er-Jahren dafür konstruiert wurde, Jahrzehnte voll beladener Güterzüge wegzustecken, wurde am Ende nicht durch einen statischen Schaden ausgemustert, sondern durch einen einzigen Unfall und eine Kosten-Nutzen-Tabelle. Der Beweis, dass in der Eisenbahnökonomie eine Brücke ihren Zweck lange vor ihrem eigenen Beton überleben kann.`,
     },
   },
   {
@@ -12199,6 +13079,13 @@ Její strohý, neokázalý styl byl zcela záměrný: evangelická tradice žád
 它那种极简、毫无装饰的风格完全是有意为之：福音派传统要求宗教建筑不事奢华，建筑师也确实做到了这一点，他在布拉格其他地方也承接过几处类似风格的委托项目。自2017年底起，这座建筑及周边土地归属布拉格一处捷克兄弟福音教会的教会会众，该教会至今仍将其用作一座正在使用中的祈祷堂。
 
 🎁 彩蛋：这座祈祷堂以14世纪一位传教士命名，他那些痛斥教士腐败的激烈布道，在一代人之后为胡斯运动埋下了伏笔。这座安静的20世纪中期礼堂，就这样承载着一位捷克改革神学"元老级麻烦制造者"的名字。`,
+      de: `Willkommen im Milíč-Bethaus, einer kleinen evangelischen Kapelle, benannt nach einem tschechischen Reformprediger des 14. Jahrhunderts, und einem Bau, dessen Genehmigung über ein Jahrzehnt auf sich warten ließ, denn eine frisch angetretene kommunistische Regierung dazu zu bringen, eine nagelneue Kirche abzusegnen, konnte nie schnell gehen.
+
+Geplant war das Bethaus schon in den 1940er-Jahren, doch die Genehmigungen sowohl der örtlichen Volksverwaltung als auch des staatlichen Amts für Kirchenangelegenheiten kamen erst 1950, als das kommunistische Regime bereits fest im Sattel saß. Der Architekt entwarf einen bewusst schlichten, rechteckigen Saal, der zwischen 1950 und 1952 teilweise in freiwilliger Arbeit errichtet wurde, und am 18. Mai 1952 wurde er endlich eröffnet.
+
+Der karge, schmucklose Stil war volle Absicht: Die evangelische Tradition verlangt Sakralbauten ohne Prunk, und genau das lieferte der Architekt, wie auch bei mehreren ähnlichen Aufträgen anderswo in Prag. Seit Ende 2017 gehören das Gebäude und das Grundstück um es herum einer Prager Gemeinde der Evangelischen Kirche der Böhmischen Brüder, die es bis heute als lebendiges Bethaus nutzt.
+
+🎁 Bonus: Benannt nach dem Prediger des 14. Jahrhunderts, dessen feurige Predigten gegen die Verderbtheit des Klerus eine Generation später den Boden für die hussitische Bewegung bereiteten, trägt dieser stille Saal aus der Mitte des 20. Jahrhunderts den Namen eines der ersten Unruhestifter der böhmischen Reformtheologie.`,
     },
   },
   {
@@ -12234,6 +13121,13 @@ Kaple vznikla v roce 1765 v pozdně barokním slohu a v první třetině 19. sto
 20世纪对它并不算友好：内部陈设或被盗、或被毁，1970至1971年间一次仓促、不专业的维修，剥去了立面上仅存的装饰，尽管很可能正是这次维修，阻止了整座建筑彻底坍塌。自1958年5月3日起，这座小教堂被正式列为文化古迹，自2018年起，它又被赋予了新的用途，成为一家本地画廊的展览空间。
 
 🎁 彩蛋：一次粗糙到把小教堂立面仅剩装饰都剥光的维修，通常不会被归入"文物保护成功案例"之列，但据大多数说法，恰恰就是这次1970年代的糙活儿，让这座建筑在真正获得文物保护身份、免于彻底倒塌之前，多撑过了那关键的几年。`,
+      de: `Willkommen in der Wenzelskapelle in Malešice, einer bescheidenen Barockkapelle von 1765, die geplünderte Ausstattung, eine verpfuschte Reparatur in den 1970er-Jahren und jahrzehntelange Vernachlässigung überstanden hat, nur um am Ende, ziemlich unwahrscheinlich, als Kunstgalerie zu landen.
+
+Die Kapelle wurde 1765 im spätbarocken Stil gebaut und im frühen 19. Jahrhundert im klassizistischen Geschmack wesentlich umgestaltet. Sie ist ein kleiner rechteckiger Bau mit segmentförmiger Apsis und einem bescheidenen pyramidenförmigen Glockentürmchen und steht auf dem einstigen Dorfanger (dem heutigen Malešické náměstí) neben dem Gelände des alten Gutshofs.
+
+Das 20. Jahrhundert meinte es nicht gut mit ihr: Ihre Innenausstattung wurde gestohlen oder zerstört, und eine hastige, unfachmännische Reparatur 1970 bis 1971 nahm der Fassade auch noch den letzten Schmuck, bewahrte aber wahrscheinlich zugleich den ganzen Bau vor dem endgültigen Einsturz. Seit dem 3. Mai 1958 steht sie offiziell als Kulturdenkmal unter Schutz, und seit 2018 hat die Kapelle eine neue Aufgabe als Ausstellungsraum einer örtlichen Galerie.
+
+🎁 Bonus: Eine Reparatur, so grob, dass sie einer Kapelle den letzten Fassadenschmuck raubt, gilt normalerweise nicht als Erfolgsgeschichte der Denkmalpflege. Doch nach allem, was man weiß, hat genau dieses rohe Flickwerk aus den 1970er-Jahren den Bau vor dem völligen Zusammenbruch bewahrt, bevor der Denkmalschutz ihn tatsächlich schützen konnte.`,
     },
   },
   {
@@ -12333,6 +13227,11 @@ Její zemní hráz, vysoká asi 11 metrů a dlouhá skoro 100 metrů, zadržuje 
 它的土坝高约11米，长近100米，拦住了利布什溪。平时水库只蓄一点水，可遇到暴雨，库区能容纳好几倍的水量，保护下游河谷免遭洪灾。它位于莫德扎尼峡谷自然遗迹之内，芦苇丛生的浅滩已经长成了一片真正的小湿地，有一百多种植物在这里生长。这里还养着鲤鱼和丁鱥，每隔几年秋天放水捕一次鱼。
 
 🎁 彩蛋：每天在池塘边跑步的人，大多不知道这是一项正儿八经的防洪设施，设计成能在暴雨中吞下好几倍于平时的水量。大部分时间里，它只是假装成一个漂亮的池塘，外加几只格外有抱负的鸭子。`,
+      de: `Der Libuš-Stausee ist ein kleines Staubecken im Süden Prags, in den 1980er-Jahren neben der neuen Siedlung Libuš angelegt. Er sieht aus wie ein gewöhnlicher Teich mit Schilf und Enten, ist aber in Wahrheit ein Stück Hochwasserschutz-Technik, das nebenbei zu einem kleinen Naturreservat geworden ist.
+
+Sein Erddamm, etwa 11 Meter hoch und fast 100 Meter lang, staut den Libušský-Bach. Normalerweise hält das Becken nur wenig Wasser, bei einem schweren Unwetter aber kann es ein Vielfaches davon aufnehmen und schützt so das Tal unterhalb vor Überschwemmungen. Es liegt im Naturdenkmal Modřanská rokle, und seine schilfigen Flachwasserzonen sind zu einem echten kleinen Sumpf geworden, Heimat von mehr als hundert Pflanzenarten. Außerdem werden hier Karpfen und Schleien gezüchtet, und alle paar Jahre wird der Teich im Herbst abgefischt.
+
+🎁 Bonus: Die meisten Leute, die hier täglich vorbeijoggen, ahnen nicht, dass dieser Teich ernsthafte Hochwasserschutz-Infrastruktur ist, dafür gebaut, bei einem Unwetter ein Vielfaches seines Alltagsvolumens zu schlucken. Die meiste Zeit tut er einfach so, als wäre er ein hübscher Teich mit ungewöhnlich ehrgeizigen Enten.`,
     },
   },
   {
@@ -12410,6 +13309,13 @@ Kaple samotná je studií zdrženlivého pozdního klasicismu: téměř čtverco
 这座小教堂本身是一次克制的晚期古典主义演绎：近乎正方形的平面布局，后部一座小小的棱柱形钟塔，半圆形入口上方饰有三角形山花，立面两侧各有一对爱奥尼式壁柱作为装饰。它就这样在街边静静矗立了一个多世纪，直到2012年12月才终于被登记为受保护的文化古迹，第二年，家族的一位后人便自费出资，为它进行了修复。
 
 🎁 彩蛋：一座为悼念一位女性的战时死亡而建的私人小教堂，竟等了大约一百六十年才获得官方文物保护，而即便如此，最终出资修复它的也不是任何政府机构，而是一位家族后人，仅仅因为他觉得，那份亏欠至今仍未还清。`,
+      de: `Willkommen an der Červenka-Kapelle, einem kleinen klassizistischen Bau, den ein trauernder Ehemann für seine Frau errichten ließ. Sie starb bei etwas wahrhaft Heldenhaftem (der Pflege verwundeter Soldaten in den Wirren von 1848), und danach vergaß die Geschichte die Kapelle weitgehend, bis ein Nachfahre sie mehr als anderthalb Jahrhunderte später aufspürte.
+
+Ein örtlicher Baumeister, der später Bürgermeister wurde, ließ diese Kapelle zum Andenken an seine Frau erbauen. Sie war an einer Infektion gestorben, die sie sich bei der Pflege von Soldaten zugezogen hatte, die in den revolutionären Unruhen von 1848 verwundet worden waren. Eine Gedenktafel, die einst im Inneren hing, hielt die Widmung vollständig fest und nannte ihn als früheren Besitzer eines Hofes in Staré Strašnice und Besitzer eines weiteren in Nové Strašnice.
+
+Die Kapelle selbst ist ein Lehrstück zurückhaltenden Spätklassizismus: ein fast quadratischer Grundriss, ein kleiner prismenförmiger Glockenturm über dem hinteren Teil, ein Dreiecksgiebel über dem rundbogigen Eingang und gepaarte ionische Pilaster, die die Fassade zu beiden Seiten rahmen. Weit über ein Jahrhundert stand sie still an ihrer Straße, bevor sie im Dezember 2012 endlich als Kulturdenkmal unter Schutz gestellt wurde, und im Jahr darauf bezahlte ein Nachfahre der Familie ihre Restaurierung aus eigener Tasche.
+
+🎁 Bonus: Eine Kapelle, die als private Geste der Trauer um den Kriegstod einer einzigen Frau entstand, wartete rund hundertsechzig Jahre auf offiziellen Denkmalschutz, und selbst dann kam ihre Restaurierung nicht von einer staatlichen Stelle, sondern von einem Familienmitglied, das einfach beschloss, dass diese Schuld noch immer offen war.`,
     },
   },
   {
@@ -12445,6 +13351,13 @@ Statek je chráněnou kulturní památkou od roku 1964, což mu o desetiletí po
 这座庄园自1964年起就被列为受保护的文化古迹，但这并未妨碍它在几十年后卷入一场真正意义上的产权归还诉讼：2019年的一桩官司，质疑一位年长的继承人究竟是否真的有权继承这处如今地价不菲的庄园地产。
 
 🎁 彩蛋：一座为管理农田而建的古典主义庄园，大约两百年后，竟卷入了一场围绕该区最值钱地产之一的法律纠纷。这恰好证明，在布拉格，农业用地往往正是在不再有人耕种的那一代人手中，才变得真正"值钱"起来。`,
+      de: `Willkommen auf dem Bečvář-Hof, dem letzten erhaltenen Gutshof des alten Strašnice, einer ordentlichen dreiflügeligen klassizistischen Hofanlage, die das Dorf um sich herum überlebt hat, die Feste, die sie ersetzte, und in jüngerer Zeit auch einen wirklich verworrenen modernen Rechtsstreit darüber, wem sie eigentlich gehört.
+
+Der Ort selbst reicht weiter zurück als die heutigen Gebäude: Er begann als mittelalterlicher Herrenhof mit eigener Befestigung, bevor das Gut 1781 parzelliert wurde und an einen neuen Besitzer ging. Der heutige dreiflügelige Hof, eine eingeschossige Anlage um einen zentralen Innenhof, errichtet zusammen mit einer inzwischen verschwundenen Villa, stammt aus der Zeit um 1830 und wurde in zurückhaltendem spätklassizistischem Stil erbaut. Seinen heutigen Namen trägt er nach der Familie, die den Hof 1862 kaufte und später Felder besaß, die sich über mehrere benachbarte Stadtteile erstreckten.
+
+Seit 1964 steht das Gut unter Denkmalschutz, was nicht verhindert hat, dass es Jahrzehnte später mitten in einen echten Restitutionsstreit geriet: ein Gerichtsverfahren von 2019, in dem bezweifelt wurde, ob eine betagte Erbin überhaupt berechtigt gewesen war, die inzwischen wertvollen Grundstücke des Guts zu erben.
+
+🎁 Bonus: Ein klassizistischer Hof, gebaut zur Bewirtschaftung von Feldern, landete rund zwei Jahrhunderte später im Zentrum eines Rechtsstreits um einige der lukrativsten Grundstücke des Viertels. Der Beweis, dass Ackerland in Prag die Angewohnheit hat, genau in den Generationen kostbar zu werden, die es nicht mehr bestellen.`,
     },
   },
   {
@@ -12662,6 +13575,13 @@ Když se stanice 20. března 2026 znovu otevřela, původní keramické obklady 
 当车站于2026年3月20日重新开放时，原有的陶瓷墙砖已被替换为带有气泡图案的玻璃面板，用以象征让地下出行得以实现的"空气"。这次现代化改造还带来了新的自动扶梯，以及可从地面层直接抵达的全无障碍公共卫生间。如今这座车站承接着前往附近O2体育馆的人流，为一个与它当年开通时截然不同的时代而重生。
 
 🎁 彩蛋：一次原本预计一年多一点就能完工的重建工程，仅仅因为渗入混凝土的水，就硬生生拖延了三个月，这提醒着人们，无论地下工程规划得多么周密，土地本身，永远都有最后的发言权。`,
+      de: `Willkommen in der Metrostation Českomoravská, die 2026 wiedereröffnet wurde, nachdem sie über ein Jahr lang unter der Erde rein gar nichts zu tun hatte: geschlossen, bis aufs nackte Betonskelett entkernt und fast von Grund auf neu gebaut, und das alles, damit ein Designer ihre Wände mit Glaspaneelen in Blasenform verkleiden konnte.
+
+Die Station wurde am 22. November 1990 im Zuge einer Verlängerung der Linie B von Florenc aus eröffnet und war Endstation der Linie, bis diese 1998 weiter nach Černý Most verlängert wurde. Ihr dramatischstes Kapitel kam jedoch viel später: Für die Sanierung geschlossen, wurde die Station bis auf ihr ursprüngliches Tragskelett zurückgebaut, damit die Bautrupps ausgedehnte Wassereinbrüche beheben und die tragenden Pfeiler und Träger unter dem Bahnsteig verstärken konnten. Die Arbeiten waren so aufwendig, dass die Sperrung drei Monate länger dauerte als geplant, insgesamt 439 Tage, bei Kosten von rund einer Milliarde tschechischer Kronen.
+
+Als sie am 20. März 2026 wiedereröffnete, waren die ursprünglichen Keramikfliesen an den Wänden verschwunden, ersetzt durch Glaspaneele mit Blasenmuster, die an die Luft erinnern sollen, die das Reisen unter der Erde überhaupt erst möglich macht. Die Modernisierung brachte außerdem neue Rolltreppen und vollständig rollstuhlgerechte öffentliche Toiletten, die von Straßenniveau aus erreichbar sind. Heute bedient die Station die Menschenmengen auf dem Weg zur nahen O2 Arena, umgebaut für eine ganz andere Zeit als die, in der sie einst eröffnet wurde.
+
+🎁 Bonus: Eine Sanierung, die gut ein Jahr dauern sollte, überzog den Zeitplan um drei Monate, einzig wegen Wasser, das seinen Weg in den Beton fand. Eine Erinnerung daran, dass bei einer unterirdischen Sanierung, so sorgfältig man sie auch plant, der Boden selbst immer noch mitzureden hat.`,
     },
   },
   {
@@ -12816,6 +13736,13 @@ Jeho sídlo se nachází v památkově chráněné bývalé administrativní bud
 它的总部位于索科洛夫斯卡街一座被列为文物保护建筑的前ČKD行政办公楼内，深处曾经由科尔本旗下工厂主导的那片街区。这座建筑圆弧形的玻璃转角和玻璃水泥板饰面，配上檐口与壁柱，刻意与周围19世纪的街区融为一体。它最初是为一个如今已不复存在的工业集团设计的，几十年后，却被重新用于一项截然不同的业务：裁定谁能使用哪一段无线电波。
 
 🎁 彩蛋：一座本该彰显捷克斯洛伐克最大工业集团之一制度自信的建筑，如今每天忙着裁定频谱许可和电信消费者投诉，这恰好证明，被列为文物保护建筑并不意味着"退休"，它只是换了一种官僚机构继续住下去而已。`,
+      de: `Willkommen beim Tschechischen Telekommunikationsamt, der Regulierungsbehörde des Landes für Telekommunikation. Es residiert unauffällig in einem ehemaligen Verwaltungsgebäude des weitverzweigten Industrieimperiums ČKD, dessen abgerundete Glasecken und alte Gesimse einst über Turbinen und Lokomotiven wachten und heute stattdessen über Telefonrechnungen und Funkfrequenzen.
+
+Das Amt selbst wurde am 1. Januar 1993 gegründet und arbeitete zunächst als sechste Abteilung des Wirtschaftsministeriums, zuständig für die Telekommunikationspolitik. Diese Regelung hielt bis Ende 1996, als die Zuständigkeit auf das neu geschaffene Ministerium für Verkehr und Kommunikation überging, bevor sich das Amt schließlich zu der unabhängigen Regulierungsbehörde entwickelte, die es heute ist.
+
+Sein Sitz befindet sich in einem denkmalgeschützten ehemaligen Verwaltungsgebäude der ČKD an der Sokolovská-Straße, mitten in dem Viertel, das einst die Fabriken von Emil Kolben beherrschten. Die abgerundeten verglasten Ecken des Gebäudes und seine Verkleidung aus Glasbetonplatten, mit Gesimsen und Pilastern herausgeputzt, damit es sich in die Umgebung aus dem 19. Jahrhundert einfügt, wurden für einen Industriekonzern entworfen, den es nicht mehr gibt. Jahrzehnte später wurde das Haus für ein ziemlich anderes Geschäft umgenutzt: die Regelung, wer welches Stück des Äthers nutzen darf.
+
+🎁 Bonus: Ein Gebäude, das das institutionelle Selbstbewusstsein eines der größten tschechoslowakischen Industriekombinate ausstrahlen sollte, verbringt seine Tage heute mit Frequenzlizenzen und Verbraucherbeschwerden über Telefonanbieter. Der Beweis, dass denkmalgeschützte Architektur nicht in Rente geht, sie wechselt nur die Art von Bürokratie, die sie beherbergt.`,
     },
   },
   {
@@ -12928,6 +13855,13 @@ Toto spojení nabralo temný směr za nacistické okupace, kdy byla ulice přejm
 这层联系在纳粹占领期间，转向了黑暗的一面：这条街被改成了德语名"Kolbenwerkstraße"（科尔本工厂街），这个名字仍然沿用着这位犹太实业家的姓氏与企业，而与此同时，身为犹太人的科尔本本人却遭到驱逐，于1943年死在特雷津集中营。这条街直到1991年才获得如今这个捷克语名字"科尔本诺瓦"。自2001年起，沿线的地铁站的站厅内，一直立着一座科尔本的青铜半身像，铭文只是简单地称他为"捷克电气工程的先驱"。
 
 🎁 彩蛋：在占领期间的好几年里，纳粹当局一直把一位犹太实业家的名字保留在布拉格街道的德语标牌上，纯粹只是因为这样做在行政上更方便。而与此同时，同一个政权，却在竭力把这个人本身，从这个世界上彻底抹去。`,
+      de: `Willkommen in der Kolbenova-Straße, benannt nach dem jüdischen Ingenieur, dessen Fabriken einst Zehntausende beschäftigten, einem Mann, dessen Namen die nationalsozialistischen Besatzer im deutschen Straßennamen weiterführten, während sie ihn zugleich in den Tod in einem Konzentrationslager schickten.
+
+Die Straße ehrt Emil Kolben (1862–1943), den tschechischen Elektroingenieur, der 1896 in die Heimat zurückkehrte und in Vysočany die Firma Kolben a spol. gründete, aus der durch eine Fusion im Jahr 1921 schließlich der Industrieriese ČKD wurde. Ihr mittlerer Abschnitt erhielt schon 1925 den Namen „Pod Kolbenkou“, was sie bereits damals inoffiziell mit Kolbens Fabrik verband.
+
+Diese Verbindung nahm während der nationalsozialistischen Besatzung eine dunkle Wendung, als die Straße auf Deutsch in „Kolbenwerkstraße“ umbenannt wurde und damit weiter auf den Namen und das Unternehmen des Mannes verwies, während Kolben selbst, der Jude war, deportiert wurde und 1943 im Konzentrationslager Theresienstadt starb. Ihren heutigen tschechischen Namen Kolbenova erhielt die Straße erst 1991. Seit 2001 steht im Vestibül der Metrostation an ihrem Verlauf eine Bronzebüste Kolbens, die ihn schlicht als Pionier der tschechischen Elektrotechnik ausweist.
+
+🎁 Bonus: Mehrere Jahre lang ließ die nationalsozialistische Verwaltung den Namen eines jüdischen Industriellen auf Deutsch auf einem Prager Straßenschild stehen, nur weil es verwaltungstechnisch bequem war, während dasselbe Regime daran arbeitete, den Mann selbst vollständig auszulöschen.`,
     },
   },
   {
@@ -13005,6 +13939,13 @@ Uvnitř nabízí věž přes 17 300 metrů čtverečních pronajímatelných kan
 大厦内部提供逾1.73万平方米的可租赁办公面积，地下室设有338个停车位，而向所有租户开放的屋顶露台，则可以毫无遮挡地一路望向布拉格城市另一端的布拉格城堡。
 
 🎁 彩蛋：一座曾经为机械设备浇铸熔融金属的铸造厂，如今在同一片土地上，被一座主要"产品"就是屋顶景观的高塔所取代，这大概是维索恰尼所有地块中，用途反转最彻底的一例。`,
+      de: `Willkommen beim AFI City Tower, einem 75 Meter hohen gläsernen Bürohaus auf einem Gelände, auf dem über ein Jahrhundert lang Gussteile und Maschinen für ČKD hergestellt wurden: der Beweis, dass in Vysočany sogar der Blick von der Dachterrasse, der bis zur Prager Burg reicht, sich hinter einer Gießerei anstellen musste.
+
+Der Turm steht auf dem ehemaligen Gelände von ČKD Slévárny a Moury, einem Industriebetrieb, dessen Wurzeln bis ins Jahr 1896 zurückreichen, und bildet das Herzstück der größeren Neubebauung AFI City, eines Projekts, das die alte Industriebrache in rund 110.000 Quadratmeter Büro-, Handels- und Beherbergungsflächen sowie weitere 40.000 Quadratmeter Wohnraum verwandelt. Tower 1, entworfen von CMC Architects unter David R. Chisholm, steht auf einem Stahlbetonskelett mit 8,1 Metern Stützenabstand und erhebt sich mit 19 Geschossen rund 75 Meter über einem rechteckigen Grundriss von etwa 24 mal 44 Metern.
+
+Im Inneren bietet der Turm mehr als 17.300 Quadratmeter vermietbare Bürofläche und 338 Stellplätze im Untergeschoss, während seine Dachterrasse, die allen Mietern offensteht, einen ungehinderten Blick bis zur Prager Burg am anderen Ende der Stadt gewährt.
+
+🎁 Bonus: Eine Gießerei, die einst geschmolzenes Metall für Industriemaschinen goss, wurde auf genau demselben Boden durch einen Turm ersetzt, dessen Hauptprodukt die Aussicht vom Dach ist: wohl die gründlichste Umkehrung des Zwecks, die ein einzelnes Grundstück in Vysočany je erlebt hat.`,
     },
   },
   {
@@ -13040,6 +13981,13 @@ ISCARE于1994年开业，是捷克最早的私立试管婴儿中心之一，当�
 这种扩张此后就没有真正停下来过：2021年与另一家诊所合并，把妇科也纳入了业务范围；自2022年起，诊所又相继增设了皮肤科、泌尿科、男科、性学与静脉外科。与此同时，整个诊所于2020年搬进了布拉格9区一座专门建造的新大楼，为这个此时已经相当"包罗万象"的医疗组合，提供了一个更加协调统一的新家。
 
 🎁 彩蛋：一家最初完全专注于一项非常具体的生育治疗手段而起家的诊所，在三十年间陆续增加了大约十几个专科之后，如今已经变成了这样一个地方：一位病人完全可能只是为了一个毫不相关的预约走进来，却从未意识到，这一切最初其实是从哪里开始的。`,
+      de: `Willkommen im Klinikzentrum ISCARE, einer privaten Prager Klinik, die 1994 damit begann, Paaren beim Kinderwunsch zu helfen, und dann drei Jahrzehnte lang still und leise ein völlig fremdes Fachgebiet nach dem anderen anbaute, bis sie irgendwie alles von Morbus Crohn bis zu Krampfadern unter einem Dach behandelte.
+
+ISCARE öffnete 1994 als eines der ersten privaten IVF-Zentren Tschechiens, zu einer Zeit, als nichtstaatliche Gesundheitsversorgung im Land noch eine wirklich neue Idee war. Von da an wuchs das Angebot einfach immer weiter: 2005 kam ein Zentrum zur Behandlung von Adipositas hinzu, das alles von konservativer Therapie bis zur bariatrischen Chirurgie bot, 2007 folgten die plastische Chirurgie und ein eigenes gastroenterologisches Programm für Morbus Crohn und Colitis ulcerosa.
+
+Die Expansion hörte eigentlich nie auf. Eine Fusion mit einer anderen Klinik brachte 2021 die Gynäkologie dazu, und ab 2022 kamen zu allem anderen noch Dermatologie, Urologie, Andrologie, Sexualmedizin und Venenchirurgie. Unterwegs, im Jahr 2020, zog der ganze Betrieb in einen eigens errichteten Neubau in Prag 9, ein deutlich stimmigeres Zuhause für das, was inzwischen ein ziemlich bunt gemischtes medizinisches Portfolio geworden war.
+
+🎁 Bonus: Eine Klinik, die ihr Leben ganz auf ein einziges, sehr spezielles Verfahren der Fruchtbarkeitsbehandlung ausgerichtet begann, ist drei Jahrzehnte und rund ein Dutzend neuer Fachgebiete später zu einem Ort geworden, an dem ein Patient gut für einen völlig anderen Termin hereinkommen könnte, ohne je zu erfahren, wie das alles eigentlich angefangen hat.`,
     },
   },
   {
@@ -13192,6 +14140,13 @@ Místo aby přestavba industriální charakter budovy setřela, záměrně jej z
 设计并没有抹去这座建筑的工业气质，反而刻意保留了它：裸露的砖墙、宽敞的厂房式空间比例，以及原车间的结构细节都被完整保留下来，建筑围绕着这些元素进行改造，而不是把它们遮盖起来。最终成果是215套公寓，恰恰得益于当年建筑工人眼中稀松平常的那种工业氛围。
 
 🎁 彩蛋：一座曾经批量生产吸尘器和牙科电钻的建筑，如今却相当坦然地凭借裸露的砖墙与钢结构进行营销。这恰好证明，人们曾经急于用灰泥遮住的那些工业特征，如今正是维索恰尼公寓卖出高价的关键卖点。`,
+      de: `Willkommen in den Lofty Kolbenova, einer ehemaligen ČKD-Werkstatt, die einst Kleinmaschinen, Staubsauger und Zahnarztausrüstung ausstieß und heute etwas deutlich Ruhigeres hervorbringt: 215 Wohnungen, noch immer umhüllt von demselben Sichtziegel und Stahl, hinter denen früher Fließbänder standen statt Wohnzimmer.
+
+Das Gebäude gehörte ursprünglich ČKD, dem Industrieriesen, der aus Emil Kolbens elektrotechnischen Werken hervorgegangen war, und produzierte in der Kolbenova-Straße ein wahrhaft seltsames Sortiment: unter anderem Kleinmaschinen, Staubsauger und Zahnarztausrüstung. Jahrzehnte später, als das weitläufige ČKD-Gelände verfiel, übernahmen Architekten eines Büros mit mehr als zwanzig Jahren Erfahrung in der Denkmalsanierung den Umbau zu Wohnungen.
+
+Statt den industriellen Charakter des Gebäudes auszulöschen, bewahrte ihn der Umbau ganz bewusst: Sichtziegel, großzügige Fabrikhallen-Proportionen und originale Konstruktionsdetails der Werkstatt blieben erhalten, und man baute um sie herum, statt sie zu verdecken. Herausgekommen sind 215 Wohnungen, die genau mit jener Industrieatmosphäre werben, die die ursprünglichen Arbeiter des Gebäudes völlig unspektakulär gefunden hätten.
+
+🎁 Bonus: Ein Gebäude, das einst Staubsauger und Zahnarztbohrer in Serie fertigte, wird heute ganz offen mit seinem Sichtziegel und Stahl vermarktet. Der Beweis, dass genau die Industriemerkmale, die man früher eifrig hinter Putz versteckte, heute einer Wohnung in Vysočany ihren Aufpreis einbringen.`,
     },
   },
   {
@@ -13227,6 +14182,13 @@ Kolben tu žil až do roku 1943, kdy si pro něj navzdory vysokému věku a chat
 科尔本在这里一直居住到1943年，纳粹占领当局不顾他年事已高、体弱多病，仍然找上门来。他被用担架抬出别墅，即便保护国政府以他的身体状况为由提出抗议，也未能阻止他被驱逐至特雷津集中营，不到一个月后，他在那里去世，享年80岁。自2014年起，这座别墅归布拉格10区所有，该区一直在推动将其改造为一座文化教育中心，内设科尔本本人的档案馆与图书馆。
 
 🎁 彩蛋：就在维索恰尼一条街道被悄悄改成德语名字、继续指涉科尔本工厂的同一年，这个名字真正的主人，却被人用担架从这座别墅里抬了出去。他名字的行政便利性，与他本人的命运，就这样沿着两条完全割裂、也令人痛心地互不相容的轨道各自前行。`,
+      de: `Willkommen in der Kolben-Villa, der „Roten Villa“ in Vinohrady, in der einer der bedeutendsten Elektroingenieure Mitteleuropas seine Familie großzog, Geschäftspartner empfing und schließlich von der Gestapo auf einer Trage hinausgetragen wurde, zu krank und zu alt, um zu gehen, auf dem Weg in ein Konzentrationslager.
+
+Gebaut 1916 für Emil Kolben (den Ingenieur, dessen Name später eine ganze Straße in Vysočany und das darauf errichtete Industrieimperium tragen sollte), erhielt die Villa ihren Spitznamen von ihrer markanten Fassade: gelbbrauner Putz, bewusst von Bändern aus sichtbarem rotem Ziegelmauerwerk unterbrochen. Entworfen vom Architekten Josef Svoboda und später von Josef Hrabě und Max Spielmann umgestaltet, war sie ein echtes Zuhause für Kolbens große Familie und zugleich ein repräsentativer Ort für Treffen mit Geschäftspartnern und gesellschaftliche Anlässe.
+
+Kolben lebte hier bis 1943, als die nationalsozialistischen Besatzungsbehörden ihn trotz seines hohen Alters und seiner schwachen Gesundheit holten. Er wurde auf einer Trage hinausgetragen, und selbst Proteste der Protektoratsregierung, die auf seinen Zustand verwies, konnten seine Deportation in das Konzentrationslager Theresienstadt nicht verhindern, wo er weniger als einen Monat später im Alter von 80 Jahren starb. Seit 2014 gehört die Villa dem Stadtbezirk Prag 10, der daran arbeitet, sie in ein Kultur- und Bildungszentrum mit Kolbens eigenem Archiv und seiner Bibliothek umzuwandeln.
+
+🎁 Bonus: Im selben Jahr, in dem eine Straße in Vysočany stillschweigend auf Deutsch umbenannt wurde, damit sie weiter auf Kolbens Fabrik verwies, wurde ihr eigentlicher Namensgeber auf einer Trage aus genau dieser Villa getragen. Die verwaltungstechnische Bequemlichkeit seines Namens und das Schicksal des Mannes selbst liefen auf zwei völlig getrennten und grausam unvereinbaren Gleisen.`,
     },
   },
   {
@@ -13262,6 +14224,13 @@ Kaple samotná byla postavena v roce 1865 na místě starší dřevěné zvonič
 这座小教堂本身建于1865年，取代了此前立在同一地点、直到19世纪中叶才被拆除的一座旧木制钟楼。它的结构相当特别：这座壁龛式小教堂装饰着一幅四叶形末端的巨大十字架浮雕，与其上耸立的一座棱柱形钟塔在结构上融为一体，钟塔自身的钟楼层四面均开有半圆拱窗。它于1991年得到修复，同年被正式列为文化古迹，如今，它是这座因这个已消失的农业村庄而得名的城区，留存下来的全部实体档案。
 
 🎁 彩蛋：老莱特尼农业村庄的一切，它的田野、庄园、原来的村庄绿地，都已经被彻底建成了别的东西，只留下这一座教堂与钟楼混合而成的小建筑，成了这个近七个世纪前才首次被记载的聚落，如今唯一的实物档案。`,
+      de: `Willkommen bei der Heilig-Kreuz-Kapelle in Letňany, dem einzigen erhaltenen Stück eines Bauerndorfs, das Prag sonst vollständig verschluckt hat: eine kleine klassizistische Kapelle, mit einem Glockenturm verwachsen, genau dort, wo einst ein viel älterer hölzerner Glockenstuhl über Felder läutete, die es nicht mehr gibt.
+
+Die älteste schriftliche Erwähnung von Letňany stammt aus dem Jahr 1347, als der Ort unter der Herrschaft Karls IV. als Gutshof eines Prager Bürgers auftaucht. Es war eine bescheidene Bauernsiedlung, die 1651 Teil der Herrschaft Vinoř der Grafen Czernin wurde, bevor sie 1850 endlich eine selbstständige Gemeinde wurde. Von dieser ländlichen Vergangenheit ist heute über der Erde fast nichts mehr erhalten.
+
+Die Kapelle selbst wurde 1865 gebaut und ersetzte einen älteren hölzernen Glockenstuhl, der an derselben Stelle stand, bis er Mitte des 19. Jahrhunderts abgerissen wurde. Ihre Bauweise ist wirklich ungewöhnlich: eine Nischenkapelle, geschmückt mit dem Relief eines großen Kreuzes, dessen Arme in kleeblattförmigen Vierpässen enden, baulich verwachsen mit einem prismenförmigen Glockenturm, der sich darüber erhebt; das Glockengeschoss des Turms öffnet sich nach allen vier Seiten mit rundbogigen Fenstern. 1991 wurde sie restauriert, im selben Jahr, in dem sie offiziell zum Kulturdenkmal erklärt wurde, und heute ist sie die einzige greifbare Spur des verschwundenen Bauerndorfs, das dem ganzen Stadtteil seinen Namen gab.
+
+🎁 Bonus: Alles andere vom alten bäuerlichen Letňany (seine Felder, seine Höfe, sein ursprünglicher Dorfplatz) wurde so gründlich überbaut, dass dieser eine kleine Zwitter aus Kapelle und Glockenturm heute das gesamte greifbare Archiv einer Siedlung ist, die vor fast sieben Jahrhunderten zum ersten Mal erwähnt wurde.`,
     },
   },
   {
@@ -13456,6 +14425,13 @@ Během následujícího století se účel budovy zcela proměnil, od péče o d
 在此后的一个世纪里，这座建筑的用途彻底转变，从儿童托管变成了行政管理，如今它是布拉格查科维采区政府的所在地，处理着这个曾经由糖厂主导的街区里，日常的市政事务。糖厂本身早已不复存在，但它留下的这座小小的福利建筑，却悄悄地比它活得更久，至今仍矗立在同一个社区的中心。
 
 🎁 彩蛋：一座本为照顾糖厂工人子女而建的建筑，一个世纪后，却转而为这些工人的后代处理各种行政文件，这大概是同一个地址，能够跨越五代人保持下来的最不动声色的一种延续。`,
+      de: `Willkommen am Bezirksamt Čakovice, einem Gebäude, das 1887 sein Leben damit begann, sich um die Kinder von Zuckerfabrikarbeitern zu kümmern, und im Lauf von mehr als einem Jahrhundert still eine Art von Bürgerdienst gegen eine andere getauscht hat, bis es zu dem Ort wurde, an dem heute der eigentliche Papierkram des Stadtteils erledigt wird.
+
+Das Gebäude wurde 1887 eigens als Unterkunft für die Kinder der Beschäftigten der nahen Zuckerfabrik Čakovice errichtet, die Jahrzehnte zuvor von Baron Alexander Schoeller gegründet worden war: ein echtes Stück Sozialinfrastruktur aus dem Industriezeitalter, von einem Fabrikbesitzer gebaut, um sich um die Familien der Arbeiter zu kümmern und nicht nur um ihre Arbeitskraft.
+
+Im folgenden Jahrhundert änderte sich der Zweck des Gebäudes vollständig, von der Kinderbetreuung zur Gemeindeverwaltung, und heute ist es Sitz des Bezirksamts Prag-Čakovice, das die alltäglichen kommunalen Angelegenheiten des Viertels erledigt, das einst von der Zuckerfabrik beherrscht wurde. Die Fabrik selbst ist längst verschwunden, doch das kleine Sozialgebäude, das sie hinterließ, hat sie still überdauert und steht noch immer mitten in derselben Gemeinschaft.
+
+🎁 Bonus: Ein Gebäude, das gebaut wurde, um für die Kinder von Zuckerfabrikarbeitern zu sorgen, erledigt ein Jahrhundert später stattdessen den Papierkram ihrer Nachfahren, wohl die unaufgeregteste Kontinuität, die eine einzelne Adresse über fünf Generationen hinweg bewahren kann.`,
     },
   },
   {
@@ -13533,6 +14509,13 @@ Ne všichni v okolí z ní byli nadšeni: místní politické komentáře ji ob�
 并非所有周边居民都对它心怀好感：当地的一些政治评论，曾把这家酒店形容为附近居民的"噩梦"，而非街区里受欢迎的新成员。这是一栋规模庞大、人来人往的建筑，落在一片安静住宅区里，所带来的那种寻常摩擦。
 
 🎁 彩蛋：就在酒店正门外，矗立着一段真正的、高四米的柏林墙残片，这意味着，这家青年旅舍完全可以坦然宣称，自己是布拉格唯一一个能让住客在触手可及的距离内、与一段真正的"铁幕"实物一同过夜的地方。`,
+      de: `Willkommen im A&O Rhea Hotel Prague, einem Hostelturm mit 1.000 Betten, so groß und von den umliegenden Straßen aus so gut sichtbar, dass praktisch jeder Bewohner von Malešice ihn auf Anhieb erkennt und, zumindest laut einer lokalen politischen Gruppierung, lieber nicht erkennen müsste.
+
+Das Gebäude steht nahe dem Malešický park, nur eine kurze Straßenbahnfahrt vom historischen Zentrum entfernt, und ist eines der markantesten Bauwerke der ganzen Siedlung: unmöglich zu übersehen und nach einem Eigentümerwechsel vor einigen Jahren heute von A&O Hotels and Hostels betrieben, der Kette mit Sitz in Berlin, die das größte Hostelnetz Europas unterhält. Heute bietet es rund 1.000 Betten in 350 Einzel-, Doppel-, Familien- und Mehrbettzimmern und Apartments und gehört damit zu den größten einzelnen Unterkünften in diesem Teil Prags.
+
+Nicht jeder in der Nachbarschaft war davon begeistert: Lokale politische Kommentare haben das Hotel zeitweise eher als Albtraum für die Anwohner denn als willkommene Bereicherung des Viertels beschrieben, die übliche Reibung, wenn ein sehr großes, sehr belebtes Gebäude in eine ruhige Wohnsiedlung gesetzt wird.
+
+🎁 Bonus: Direkt vor der Eingangstür des Hotels steht ein echtes, vier Meter hohes Stück der Berliner Mauer. Dieses Hostel kann also mit ernster Miene behaupten, der einzige Ort in Prag zu sein, an dem Gäste in Armeslänge von einem Stück des echten Eisernen Vorhangs einchecken können.`,
     },
   },
   {
@@ -13610,6 +14593,13 @@ V roce 1881 přešel nájem na Bedřicha Freye mladšího, téhož majitele cukr
 1881年，租约转到了小贝德日赫·弗雷手中，正是这位糖厂业主、维索恰尼市长，后来在自家糖厂安装了布拉格第一条电话线路。这座庄园自1958年起被列为受保护的文化古迹，历经共产主义时期数十年的国有化之后，终于在2014年9月15日完成了向修会的实物移交。
 
 🎁 彩蛋：这一座小小的庄园，几乎是无意间同时连接上了布拉格历史中两段截然不同的趣闻：一个可以追溯到一位被封圣的中世纪公主的修会，以及那个缔造了这座城市第一条电话线路的家族。这恰好证明，赫罗贝京那些安静的农庄，彼此之间的联系，往往比表面看起来要紧密得多。`,
+      de: `Willkommen im Kreuzherrenhof in Hloubětín, dem Wirtschaftshof eines mittelalterlichen Ordens, der einst 216 Hektar Land bewirtschaftete, fast vier Jahrzehnte lang nebenbei die Dorfschule beherbergte und heute, nachdem der Orden das Gebäude 2014 zurückbekam, ein denkmalgeschütztes Überbleibsel eines Gutes ist, das den meisten Pragern nie aufgefallen ist.
+
+Die Anlage gehörte den Kreuzherren mit dem Roten Stern, und obwohl ihr Kern aus dem späten 17. Jahrhundert stammt, stand an dieser Stelle fast sicher schon vor dem Dreißigjährigen Krieg ein Hof; unklar ist nur, ob die heutigen Gebäude direkt auf diesen kriegsbeschädigten Vorgänger zurückgehen oder in der Nähe neu errichtet wurden. Um 1800 wurde die Anlage klassizistisch umgebaut, und die Scheune erhielt ihre heutige Form irgendwann nach 1841. In ihrer aktiven Zeit beherbergte sie Ställe, eine Schmiede, eine Stellmacherwerkstatt, ein kleines Spital und ein Pfarrhaus, alles im Dienst eines Gutes von rund 216 Hektar, und zwischen 1827 und 1863 diente ein Raum im Wohntrakt zugleich als Klassenzimmer der örtlichen Schule.
+
+1881 ging die Pacht an Bedřich Frey den Jüngeren über, jenen Zuckerfabrikanten und Bürgermeister von Vysočany, der später in seiner eigenen Zuckerraffinerie die allererste Telefonleitung Prags installieren ließ. Der Hof steht seit 1958 als Kulturdenkmal unter Schutz, und nach Jahrzehnten in Staatsbesitz unter dem Kommunismus wurde er dem Orden schließlich am 15. September 2014 auch physisch übergeben.
+
+🎁 Bonus: Dieser eine kleine Hof ist fast zufällig gleich mit zwei ganz verschiedenen Stücken Prager Geschichte verbunden: mit dem Orden, der seine Wurzeln auf eine heiliggesprochene mittelalterliche Prinzessin zurückführt, und mit der Familie hinter der allerersten Telefonleitung der Stadt. Ein Beweis, dass die stillen Höfe von Hloubětín oft besser vernetzt sind, als sie aussehen.`,
     },
   },
   {
@@ -13645,6 +14635,13 @@ Jejich charakter se zásadně proměnil za první republiky, kdy se tu usadily l
 它的面貌在第一共和国时期发生了巨大转变：飞机制造商Letov（1921年）与Avia（1931年）、航空研究与测试研究所（1927年），以及Aero与Praga的分支机构相继落户于此，让一个小小的农业村庄一跃成为真正的航空重镇。1970至80年代，一片大型住宅区随之建成，90年代初，在老村庄绿地的旧址上又新建了一批板式住宅，2002年，莱特尼正式成为布拉格18区。而对其现代身份而言，最具决定性的一年或许是1999年：乐购在这里开设了如今捷克规模最大购物中心的第一期项目，至今每周仍能从整个首都吸引约7万名顾客前来购物。
 
 🎁 彩蛋：一个最初只是不到七个世纪前记载的一处庄园的地区，如今每周仅仅为了购物，就能吸引到相当于它1890年历史人口约十倍的人流。对于一个曾经用房屋数量而非人流量来衡量自身分量的地方来说，这称得上是一次相当戏剧性的"职业转型"。`,
+      de: `Willkommen in Prag 18, dem Verwaltungsbezirk rund um Letňany, einem Ort, der jahrhundertelang ruhiges Ackerland war, einen Teil der 1920er- und 30er-Jahre mit dem Bau von Flugzeugen verbrachte und seit den 1990er-Jahren das meistbesuchte Einkaufszentrum der gesamten Tschechischen Republik beherbergt.
+
+Die erste schriftliche Erwähnung von Letňany stammt aus dem Jahr 1347 und beschreibt einen Gutshof, den ein Prager Bürger um 1307 gegründet hatte; das Land wechselte im Lauf der Jahrhunderte immer wieder den Besitzer, gehörte kurz der Familie Wallenstein und wurde 1651 Teil der Herrschaft Vinoř der Familie Czernin. Eine eigenständige Gemeinde wurde Letňany erst 1850, und damals mussten die Bewohner für Schule und Kirche noch ins benachbarte Čakovice; 1890 zählte der Ort gerade einmal 50 Häuser und 606 tschechischsprachige Einwohner.
+
+Sein Charakter änderte sich während der Ersten Republik dramatisch, als sich hier die Flugzeughersteller Letov (1921) und Avia (1931), das Luftfahrt-Forschungs- und Versuchsinstitut (1927) sowie Zweigwerke von Aero und Praga niederließen und aus einem kleinen Bauerndorf ein echtes Zentrum der Luftfahrt machten. In den 1970er- und 80er-Jahren folgte eine große Wohnsiedlung, Anfang der 1990er-Jahre kamen weitere Plattenbauten auf dem Gelände des alten Dorfangers hinzu, und 2002 wurde Letňany offiziell zum Verwaltungsbezirk Prag 18. Das folgenreichste Jahr für seine heutige Identität ist aber vielleicht 1999, als Tesco den ersten Bauabschnitt des heute größten Einkaufszentrums der Tschechischen Republik eröffnete, das noch immer rund 70.000 Kunden pro Woche aus der ganzen Hauptstadt anzieht.
+
+🎁 Bonus: Ein Bezirk, der als einzelner, vor fast sieben Jahrhunderten verzeichneter Gutshof begann, lockt heute Woche für Woche etwa das Zehnfache seiner historischen Einwohnerzahl von 1890 an, nur zum Einkaufen. Eine ziemlich dramatische Karrierewende für einen Ort, der seine Bedeutung früher in Häusern maß statt in Besucherzahlen.`,
     },
   },
   {
@@ -13715,6 +14712,13 @@ Dnes areál tvoří osm moderních hal různých velikostí, navržených pro sk
 如今这里由八座规模不一的现代化展厅组成，专为应对真正苛刻的布展需求而设计：仅其中一座展厅，就能从天花板上悬挂多达80吨的重量。整个场馆紧邻地铁C线终点站以及规模较小的莱特尼机场，如今在这10.5万平方米的空间里，承办着各类展会、展览、演唱会和音乐节。
 
 🎁 彩蛋：一块曾经帮助集中过捷克斯洛伐克战时航空工业的土地，如今却整天忙着举办家具展和音乐节：同样的土地，同样对大型基础设施的"胃口"，只不过如今装载的，是和平得多的"货物"。`,
+      de: `Willkommen im PVA EXPO PRAHA, einem 105.000 Quadratmeter großen Messegelände, das teilweise auf dem Land einer alten Flugzeugfabrik steht. Der Beweis, dass ein Grundstück vom Bau von Kampfflugzeugen zu Messen für Unterhaltungselektronik wechseln kann, ohne je wirklich das Tempo zu drosseln.
+
+Die Quellen sind sich tatsächlich uneins, wann genau das alles begann: Manche führen die Wurzeln des Geländes auf 1993 zurück, als die hier tätige Messeverwaltung erstmals Ausstellungen zu Architektur und Bauwesen präsentierte, während die offizielle Geschichte der Marke selbst bis 1998 zurückreicht. So oder so wurde der Komplex auf Wiesenland errichtet, das sich teilweise mit dem Gelände der benachbarten ehemaligen Flugzeugwerke überschneidet, und um 2001–2002 fertiggestellt.
+
+Heute besteht das Gelände aus acht modernen Hallen unterschiedlicher Größe, ausgelegt für wirklich anspruchsvolle Installationen: An der Decke einer einzigen Halle lassen sich bis zu 80 Tonnen aufhängen. Direkt neben der Endstation der Metrolinie C und dem kleinen Flugplatz Letňany gelegen, beherbergt es auf seinen vollen 105.000 Quadratmetern Messen, Ausstellungen, Konzerte und Festivals.
+
+🎁 Bonus: Ein Ort, an dem einst ein Stück der tschechoslowakischen Kriegsflugzeugindustrie konzentriert war, verbringt seine Tage heute mit Möbelmessen und Musikfestivals: derselbe Boden, derselbe Appetit auf Infrastruktur im großen Maßstab, nur mit deutlich friedlicherer Fracht.`,
     },
   },
   {
@@ -13750,6 +14754,13 @@ Tahle koncentrace se stala přítěží po zahájení německé okupace v březn
 这种高度集中，在1939年3月德国占领开始后，反而变成了一种负担：德国工业集团和德国空军接管了这里的生产设施。这里以及邻近的克贝利，大规模的飞机生产活动，让整个区域成了盟军重型轰炸的目标，尤其是在1945年春天。战后，机场恢复了原本的工厂机场角色，如今则纯粹用于民用航空和休闲飞行，同时它依然是世界上历史最悠久的航空研究机构之一的所在地，至今仍在同一片场地上运作。
 
 🎁 彩蛋：一座曾经让布拉格这片区域沦为战时轰炸目标的机场，如今每逢周末，迎来的却是休闲飞行爱好者：同一条跑道，做着与它最初建造目的完全相反的事情。`,
+      de: `Willkommen auf dem Flugplatz Letňany, 1924 gegründet, um Militärflugzeuge zu bauen, und binnen zwei Jahrzehnten so sehr zum Zentrum der tschechoslowakischen Luftfahrtindustrie geworden, dass alliierte Bomber schließlich beschlossen, dem ganzen Viertel einen sehr direkten Besuch abzustatten.
+
+Der Flugplatz entstand 1924, als die staatliche Flugzeugfabrik Letov vom nahen Militärstützpunkt Kbely hierher verlegt wurde, und ab 1927 beherbergte er auch das Militärische Luftfahrtinstitut. Rasch wurde er zu einem echten Forschungszentrum für Flugzeugbau, für die ganze Tschechoslowakei und darüber hinaus. Weitere Hersteller folgten: Aero zog 1931 aus Kbely hierher, und Praga, die Luftfahrtsparte von ČKD, kam bald danach, so dass drei der sieben tschechoslowakischen Flugzeugfabriken auf diesem einen Stück Prag konzentriert waren.
+
+Diese Konzentration wurde zur Belastung, als im März 1939 die deutsche Besatzung begann und deutsche Industriekonzerne und die Luftwaffe die Produktionsanlagen übernahmen. Der schiere Umfang des Flugzeugbaus hier und im benachbarten Kbely machte das ganze Gebiet zum Ziel schwerer alliierter Bombenangriffe, besonders im Frühjahr 1945. Nach dem Krieg kehrte der Flugplatz zu seiner ursprünglichen Rolle als Werksflugplatz zurück, und heute dient er ausschließlich der zivilen Luftfahrt und dem Freizeitflug. Zugleich ist er weiterhin Sitz eines der ältesten Luftfahrtforschungsinstitute der Welt, das bis heute auf demselben Gelände arbeitet.
+
+🎁 Bonus: Ein Flugplatz, der einst half, dieses Stück Prag zu einem Ziel von Kriegsbombardements zu machen, empfängt heute an den Wochenenden Freizeitpiloten: genau dieselbe Piste, die genau das Gegenteil dessen tut, wofür sie ursprünglich gebaut wurde.`,
     },
   },
   {
@@ -13827,6 +14838,13 @@ Západní polovina parku ukrývá jeho nejznámější místa: vrch Smetanka, ni
 公园西半部分坐拥其最著名的景观：斯梅塔娜山、山北坡下罗基特卡河蜿蜒流淌的河漫滩、最早可追溯至1544年的赫热尔尼上池塘，以及早已消失的凯尔若夫磨坊周边地带。自2012年起，这里进行了多个阶段的河道修复工程，重塑了斯梅塔娜山下的河漫滩草甸，重新打造出一条蜿蜒的河道，力图还原河流未被拉直之前的原始走向。
 
 🎁 彩蛋：一座首次记载于1544年的池塘，与一片大约1910年才开始种植的森林，如今共处于同一座自然公园之内，两者年龄相差了大约370年。这恰好证明，布拉格所谓的"自然景观"，往往不是单一的某段古老历史，而是好几段截然不同的历史，悄悄叠加在了一起。`,
+      de: `Willkommen im Naturpark Smetanka, einem Stück Hangwald, so jung, dass historische Karten sich rundweg weigern, ihn einen richtigen Wald zu nennen: Die Bäume, unter denen man hier steht, wachsen größtenteils erst seit knapp einem Jahrhundert, auf Land, das früher Weide und Acker war.
+
+Der Park wurde 2010 auf Teilen von Hloubětín, Kyje, Hrdlořezy und Vysočany eingerichtet. Im Süden begrenzen ihn der Kyjský-Teich und der Fluss Rokytka, und die Průmyslová-Straße teilt ihn säuberlich in zwei Hälften. Noch 1840 waren die flacheren Teile des heutigen Parks schlichte Felder, während die Hänge und der Gipfel des Smetanka-Hügels selbst als Weide dienten. Die gezielte Aufforstung begann erst zwischen 1910 und 1914, sodass selbst die ältesten Bäume hier nach mitteleuropäischen Waldmaßstäben Neuankömmlinge sind.
+
+In der westlichen Hälfte liegen die bekanntesten Stellen des Parks: der Smetanka-Hügel, die Aue, in der die Rokytka unterhalb seines Nordhangs mäandert, der Hořejší-Teich (schon 1544 erstmals erwähnt) und die Umgebung der längst verschwundenen Kejřov-Mühle. Seit 2012 haben mehrere Etappen der Bachrenaturierung die Auwiese unter dem Smetanka-Hügel umgestaltet und ein mäandrierendes Bett angelegt, das den ursprünglichen, unbegradigten Lauf des Flusses nachahmen soll.
+
+🎁 Bonus: Ein 1544 erstmals erwähnter Teich und ein um 1910 gepflanzter Wald liegen heute im selben Naturpark, rund 370 Jahre im Alter auseinander. Das zeigt, dass „Naturlandschaft“ in Prag oft weniger ein einziges uraltes Ding ist als mehrere sehr unterschiedliche Stücke Geschichte, die sich still überlagern.`,
     },
   },
   {
@@ -13862,6 +14880,13 @@ Do roku 2006 se v rybníce nahromadilo přibližně 69 000 metrů krychlových s
 到2006年，池塘中又重新积累了约6.9万立方米的淤泥。2007至2008年间进行了一次彻底清淤，2010年的第二阶段重建工程，又在池塘东侧新建了一座分隔小岛，专门用来减缓未来的淤积速度。
 
 🎁 彩蛋：一座已有近七百年历史的池塘，在21世纪接受的彻底重建，比它中世纪历史上几乎任何时期都要彻底。这恰好证明，让一片七百年历史的水体保持"能用"，所需要的持续维护，远比当初建造它本身要多得多。`,
+      de: `Willkommen am Kyje-Teich, einem der ältesten Gewässer ganz Prags, der Überlieferung nach auf Befehl des allerersten Erzbischofs der Stadt angelegt und beinahe vollständig sieben Jahrzehnten angesammelten Schlamms zum Opfer gefallen, bevor sich jemand dazu aufraffte, ihn tatsächlich zu säubern.
+
+Zusammen mit mehreren anderen Teichen an der Rokytka wurde der Kyje-Teich höchstwahrscheinlich im 14. Jahrhundert auf Betreiben von Ernst von Pardubitz angelegt, dem ersten Erzbischof von Prag, und diente ursprünglich sowohl als Fischteich als auch als Wasserspeicher für eine Mühle unterhalb des Damms. Anfang der 1960er-Jahre war der Teich fast vollständig verlandet, und Feuchtgebietsvegetation bedeckte einen großen Teil seiner Fläche; eine teilweise Ausbaggerung begann 1962, geriet aber ins Stocken und wurde erst etwa ein Jahrzehnt später im Zuge des Baus der Siedlung Černý Most fortgesetzt.
+
+Bis 2006 hatten sich wieder rund 69.000 Kubikmeter Sediment angesammelt. 2007–2008 folgte eine vollständige Entschlammung, die alles davon entfernte, und eine zweite Umbauphase fügte 2010 im östlichen Teil des Teichs eine Trenninsel hinzu, eigens um künftige Verlandung zu bremsen.
+
+🎁 Bonus: Ein fast sieben Jahrhunderte alter Teich wurde im 21. Jahrhundert gründlicher umgebaut als zu fast jedem Zeitpunkt seines mittelalterlichen Lebens, ein Beweis, dass es deutlich mehr laufende Pflege kostet, ein 700 Jahre altes Gewässer nutzbar zu halten, als es überhaupt anzulegen.`,
     },
   },
   {
@@ -14016,6 +15041,13 @@ Samotná Galerie Harfa byla otevřena 11. listopadu 2010 a zůstává největš�
 哈尔法购物中心本身于2010年11月11日开业，至今仍是布拉格规模最大的商业与行政中心，在4.9万平方米的空间里容纳着160家商铺。这座建筑由Moshe Tzur建筑事务所设计，HELIKA公司负责施工，刻意利用了其三角形地块的形状：购物中心的平面布局与这个三角形相呼应，主通道构成三角形的三条边，每个角上则开辟出小型的"广场"空间。
 
 🎁 彩蛋：一座专门围绕自家地块尴尬的三角形状而设计的购物中心，最终把这种几何限制变成了自己最鲜明的建筑特色，这恰好证明，有时候，形状最怪异的地块，反而能催生出最令人难忘的平面布局。`,
+      de: `Willkommen in der Galerie Harfa, Prags größtem Einkaufs- und Bürokomplex, gebaut auf Gelände, das einst mit Produktionshallen der ČKD bedeckt war: ein Beweis dafür, dass in Vysočany so gut wie jedes große, ebene Stück Land früher oder später entweder etwas herstellt oder etwas verkauft.
+
+Die weitere Umgebung begann sich nach 2000 zu verändern, als die Firma SAZKA die heutige O2 Arena, eine Mehrzweckhalle für Sport und Kultur, auf Land baute, das zuvor vom weitläufigen ehemaligen Industriekomplex der ČKD beherrscht worden war. 2006 erwarb der Projektentwickler C&R Developments, Teil der Lighthouse Group, das Land auf beiden Seiten der Arena und begann ein ehrgeiziges Einkaufs- und Büroprojekt namens Galerie Harfa zu planen. Den Anfang machte 2008 als erste Bauphase ein sechsgeschossiges Parkhaus mit 1.400 Stellplätzen östlich der Arena.
+
+Die Galerie Harfa selbst eröffnete am 11. November 2010 und ist bis heute Prags größtes Geschäfts- und Verwaltungszentrum, mit 160 Geschäften auf 49.000 Quadratmetern. Das Gebäude, entworfen von Moshe Tzur Architects und gebaut von HELIKA, nutzt sein dreieckiges Grundstück ganz bewusst: Der Grundriss des Einkaufszentrums spiegelt dieses Dreieck wider, die Hauptpassagen bilden seine drei Seiten, und an jeder Ecke öffnen sich kleine „Plätze“.
+
+🎁 Bonus: Ein Einkaufszentrum, das eigens um die ungünstige Dreiecksform seines eigenen Baugrundstücks herum entworfen wurde, hat diese geometrische Einschränkung zu seinem prägenden architektonischen Merkmal gemacht. Ein Beweis, dass manchmal gerade das seltsamste Grundstück den einprägsamsten Grundriss hervorbringt.`,
     },
   },
   {
@@ -14093,6 +15125,13 @@ Hotová věž má deset nadzemních a dvě podzemní podlaží, nabízí přes 3
 建成后的塔楼地上十层、地下两层，提供逾3万平方米的办公面积，外加1500平方米的商业面积和近300个停车位。大楼实现了全面无障碍通行，配有六部电梯，顶部设有屋顶露台，并凭借其环保设计获得了LEED金级认证。
 
 🎁 彩蛋：一座建在曾经承载重工业生产的土地上的建筑，如今却要正式接受环保成绩的"打分"。对于一块过去用机械产出来衡量自身价值的土地来说，这称得上是一次相当彻底的转型。`,
+      de: `Willkommen im Harfa Business Center B, einem zehngeschossigen Büroturm, der in zwei Jahren auf einer ehemaligen Industriebrache entstand und ein LEED-Gold-Zertifikat für eine Umweltbilanz einheimste, um die sich die früheren Nutzer des Grundstücks mit ziemlicher Sicherheit nie bemüht haben.
+
+Entworfen hat das Gebäude das tschechische Büro ADR, 1996 von den Architekten Petr Kolář und Aleš Lapka gegründet. Es steht auf einer früheren Brachfläche direkt neben der O2 Arena, dem Mehrzweckzentrum O2 Universum und dem Einkaufszentrum Galerie Harfa und setzt das bereits zuvor fertiggestellte Harfa Business Center A fort. Gebaut wurde von Januar 2020 bis Januar 2022.
+
+Der fertige Turm hat zehn Geschosse über und zwei unter der Erde und bietet mehr als 30.000 Quadratmeter Bürofläche, dazu 1.500 Quadratmeter Ladenfläche und fast 300 Stellplätze. Er ist vollständig barrierefrei, wird von sechs Aufzügen erschlossen, hat oben eine Dachterrasse und trägt für sein umweltgerechtes Design die LEED-Gold-Zertifizierung.
+
+🎁 Bonus: Ein Gebäude auf einem Boden, der einst schwere Industrieproduktion trug, bekommt heute offizielle Noten für seine Umweltqualitäten. Eine ziemlich gründliche Kehrtwende für ein Stück Land, das seine Leistung früher in Maschinen maß und nicht in Zertifizierungspunkten.`,
     },
   },
   {
@@ -14122,6 +15161,11 @@ Hotel, součást sbírky Tribute Portfolio řetězce Marriott, stojící kousek 
 这家酒店隶属万豪旗下Tribute Portfolio精选系列，紧邻哈尔法购物中心，充分拥抱自己毗邻演唱会场馆的地理位置：酒店300间客房按颜色分层布局，每种颜色都呼应着酒店整体的音乐主题设计理念，精准瞄准那些专程为附近场馆的演出和体育赛事而来的宾客。整体风格时尚现代，与其说自己是观光间隙的落脚之处，不如说它更愿意把自己定位成一场夜晚娱乐体验本身的一部分。
 
 🎁 彩蛋：一家几乎完全围绕"你住在哪个颜色楼层"这个概念打造的酒店，把电梯指示这种相当平凡的建筑物流细节，变成了自己真正的品牌标识。这要么是非常聪明的设计，要么是一种极其高效的手段，确保客人永远不会忘记自己到底住在哪一层。`,
+      de: `Willkommen im Stages Hotel Prague, einem geschwungenen Hotel mit Musikthema ein paar Minuten von der O2 Arena entfernt, wo die Farbe Ihres Stockwerks (Lila, Blau, Gelb oder Grün) für das Designkonzept offenbar wichtiger ist als fast alles andere an Ihrem eigentlichen Zimmer.
+
+Das Hotel gehört zur Tribute Portfolio Collection von Marriott, liegt nahe der Galerie Harfa und setzt voll auf seine Lage neben dem Konzertgeschehen: Seine 300 Zimmer verteilen sich auf farbcodierte Etagen, die jeweils zur musikinspirierten Designidentität des Hauses gehören, und es zielt ganz klar auf Gäste, die zu Konzerten und Sportveranstaltungen in der nahen Arena anreisen. Durchweg schick und modern, präsentiert es sich weniger als Schlafplatz zwischen zwei Sehenswürdigkeiten denn als echter Teil des Abends.
+
+🎁 Bonus: Ein Hotel, das fast vollständig um die Frage „Auf welcher Farbe wohnen Sie?“ herum gebaut ist, hat ein ziemlich banales Stück Gebäudelogistik (die Orientierung am Aufzug) zu seiner eigentlichen Marke gemacht. Das ist entweder sehr cleveres Design oder eine äußerst effiziente Methode, dafür zu sorgen, dass Gäste nie vergessen, auf welchem Stockwerk sie wohnen.`,
     },
   },
   {
@@ -14473,6 +15517,11 @@ Jarov má jméno po stavebním družstvu, které tu roku 1914 postavilo kolonii 
 “亚罗夫”这个名字来自一个建房合作社，1914年它在这里盖了一片共26栋小房子的住宅区，那时日什科夫的这片边缘还有一半是乡下，散落着穷人的棚户聚落，有的甚至是用旧火车车厢改的。1959年到1963年间，这些大多被一片大型预制板住宅区取代，约有1700套公寓，由J·克瓦斯尼奇卡设计，同一个工程里还建了一组大学宿舍。如今这片宿舍包括有四栋楼的帕拉赫宿舍、1977年建的十二层塔勒宿舍、两翼相连的艾斯勒宿舍，以及亚罗夫二号，总共能住一千多名学生。
 
 🎁 彩蛋：帕拉赫宿舍以扬·帕拉赫命名，他是1969年1月在瓦茨拉夫广场自焚、抗议苏联占领的学生。一栋由共产党政权盖起来的宿舍，如今挂着那个政权最著名的学生殉道者的名字，这在大楼刚建成的年代是想都不敢想的。`,
+      de: `Die VŠE-Wohnheime in Jarov, die zur Prager Wirtschaftsuniversität gehören, sind eine Gruppe von Betonblöcken am Ostrand von Žižkov, in denen jederzeit weit über tausend Studierende wohnen. Angefangen hat der Ort viel bescheidener, mit einer Handvoll Einfamilienhäuser.
+
+Jarov hat seinen Namen von einer Baugenossenschaft, die hier 1914 eine Kolonie aus 26 kleinen Häusern errichtete, als dieser Rand von Žižkov noch halb ländlich war, übersät mit ärmlichen Behelfssiedlungen, von denen manche aus alten Eisenbahnwaggons bestanden. Zwischen 1959 und 1963 wurde das meiste davon durch eine große Plattenbausiedlung mit rund 1.700 Wohnungen nach Plänen von J. Kvasnička ersetzt, und im Rahmen desselben Projekts entstand eine Gruppe von Hochschulwohnheimen. Heute gehören zur Anlage das Palach-Wohnheim mit vier Gebäuden, das zwölfstöckige Thaler-Wohnheim von 1977, das Eisler-Wohnheim mit zwei verbundenen Flügeln und Jarov II, die zusammen weit über tausend Studierenden ein Bett bieten.
+
+🎁 Bonus: Das Palach-Wohnheim ist nach Jan Palach benannt, dem Studenten, der sich im Januar 1969 auf dem Wenzelsplatz aus Protest gegen die sowjetische Besatzung selbst verbrannte. Ein vom kommunistischen Staat gebautes Wohnheim trägt heute den Namen des bekanntesten studentischen Märtyrers dieses Regimes, eine Umbenennung, die beim Bau des Gebäudes undenkbar gewesen wäre.`,
     },
   },
   {
@@ -14565,6 +15614,11 @@ Vila byla postavena koncem 20. let pro advokáta Josefa Růžičku. V letech 193
 别墅建于20世纪20年代末，主人是律师约瑟夫·鲁日奇卡。1938年和1939年，危险日益逼近，他设法弄到巴拿马证件，帮助许多人，其中大多是犹太人，趁还来得及离开了捷克斯洛伐克。1941年盖世太保逮捕了他。他先被关进特雷津小要塞，后来被送到毛特豪森集中营，1942年在那里被杀害。战后，瑞典外交官从他的遗孀那里租下了别墅的一部分，在随后几年里保护着她，直到1948年共产党政府把房子收归国有。
 
 🎁 彩蛋：1989年后别墅归还给鲁日奇卡家族，他的女儿把属于自己的那一半送给了瑞典大使馆，感谢他们多年来保护她的母亲。另一半由瑞典买下，于是瑞典如今完全拥有了这座它曾守护过、某种意义上也守护过它的房子。`,
+      de: `Die Schwedische Botschaft residiert in einer Villa am Hang des Hradschin namens Na Krásné vyhlídce, „Zur schönen Aussicht“. Der Name wird ihr nicht gerecht: Es ist auch das Haus eines tschechischen Anwalts, der Hunderten von Juden half, den Nationalsozialisten zu entkommen, und der dafür mit seinem Leben bezahlte.
+
+Die Villa wurde Ende der 1920er-Jahre für den Anwalt Josef Růžička gebaut. 1938 und 1939, als die Gefahr wuchs, besorgte er panamaische Papiere, mit denen viele Menschen, die meisten von ihnen Juden, die Tschechoslowakei verlassen konnten, solange noch Zeit war. Die Gestapo verhaftete ihn 1941. Er kam in die Kleine Festung in Terezín und dann in das Konzentrationslager Mauthausen, wo er 1942 ermordet wurde. Nach dem Krieg mieteten schwedische Diplomaten einen Teil der Villa von seiner Witwe, und sie beschützten sie in den folgenden Jahren, bis der kommunistische Staat das Haus 1948 verstaatlichte.
+
+🎁 Bonus: Nach 1989 ging die Villa an Růžičkas Familie zurück, und seine Tochter schenkte ihre Hälfte der Schwedischen Botschaft als Dank dafür, dass sie ihre Mutter all die Jahre beschützt hatte. Die andere Hälfte kaufte Schweden, und so gehört ihm heute ganz das Haus, das es einst beschützt hat und das es in gewissem Sinne auch selbst beschützt hat.`,
     },
   },
   {
@@ -14670,6 +15724,11 @@ Vztahy jsou ale starší. Čínská republika otevřela v Praze vyslanectví na 
 两国的往来其实更早。中华民国在20世纪30年代初就在布拉格设立了公使馆，1949年捷克斯洛伐克改为承认北京后，这段关系随之结束。共产主义的几十年里，两国同属一个阵营，关系时冷时热。1989年以后，双边关系变得更加复杂，也被更公开地讨论。2019年，布拉格市终止了与北京的友好城市协议，2020年初转而与台北签署了一份，这场公开的风波正好经过这个地址。
 
 🎁 彩蛋：多年来，在中国被禁的法轮功的信奉者，一直在大使馆外的人行道上、离大门几米远的地方静坐。这也经常提醒人们：在一座自由的城市里，连大使馆门前的台阶也允许抗议。`,
+      de: `Die Botschaft der Volksrepublik China steht in Bubeneč, dem grünen Villenviertel, in dem viele Prager Botschaften zu finden sind. Die Tschechoslowakei erkannte die Volksrepublik im Oktober 1949 an, nur wenige Tage nach ihrer Ausrufung in Peking, und seither ist China in Prag vertreten.
+
+Die Beziehungen sind aber älter. Die Republik China eröffnete Anfang der 1930er-Jahre eine Gesandtschaft in Prag, und diese Verbindung endete, als die Tschechoslowakei ihre Anerkennung 1949 auf Peking übertrug. In den kommunistischen Jahrzehnten waren beide Länder Verbündete im selben Lager, mit Höhen und Tiefen. Nach 1989 wurde das Verhältnis komplizierter und offener diskutiert. 2019 kündigte die Stadt Prag ihre Städtepartnerschaft mit Peking, und Anfang 2020 schloss sie stattdessen eine mit Taipeh, ein öffentlicher Streit, der mitten durch diese Adresse lief.
+
+🎁 Bonus: Seit vielen Jahren halten Anhänger von Falun Gong, einer in China verbotenen spirituellen Bewegung, auf dem Gehweg vor der Botschaft, wenige Meter von ihrem Tor entfernt, stille Meditationswachen ab, eine regelmäßige Erinnerung daran, dass in einer freien Stadt selbst die Türschwelle einer Botschaft für Protest offensteht.`,
     },
   },
 
@@ -14736,6 +15795,11 @@ Budovu navrhla architektka Bára Škorpilová z pražského studia Mimolimit a v
 这座建筑由布拉格Mimolimit事务所的建筑师芭拉·什科尔皮洛娃设计，采用全玻璃幕墙引入自然光和景观，提供约7,200平方米的高端办公空间。其中四层设有私人露台，让租户可以把会议搬到户外，而不是又一间没有窗户的房间里开。步行即可抵达Pražského povstání地铁站，Arkády Pankrác购物中心也近在咫尺，可以补足楼内配套设施覆盖不到的一切需求。
 
 🎁 彩蛋：在一个已经挤满了House、Tower和Business Center之类名字的街区里，把一座写字楼叫作"Prime"（至尊）算得上相当大胆，不过靠着真材实料的铜质外墙撑腰，这份"自信"好歹有点物质基础。`,
+      de: `Willkommen im Pankrác Prime, einem siebengeschossigen Bürogebäude der Klasse A, dessen Bau fünf Jahre dauerte (2013–2018) und das am Ende in Kupfer, Travertin und Holz gehüllt wurde, eine erstaunlich haptische Materialliste für ein Gebäude, dessen Hauptaufgabe darin besteht, Schreibtischreihen und Telefonkonferenzen zu beherbergen.
+
+Die Architektin Bára Škorpilová vom Prager Studio Mimolimit setzte bei ihrem Entwurf auf eine vollverglaste Fassade für Tageslicht und Aussicht, verteilt auf rund 7.200 m² hochwertiger Bürofläche. Vier Etagen öffnen sich auf private Terrassen, sodass die Mieter eine Besprechung auch im Freien abhalten können statt in einem weiteren fensterlosen Raum. Die Metrostation Pražského povstání ist bequem zu erreichen, und das Einkaufszentrum Arkády Pankrác liegt nur ein paar Schritte entfernt, für alles, was die Ausstattung im Haus nicht abdeckt.
+
+🎁 Bonus: Ein Bürogebäude „Prime“ zu nennen, ist ein kühner Schritt in einem Viertel, das ohnehin voller House-, Tower- und Business-Center-Varianten ist. Doch mit einer echten Kupferverkleidung als Beleg hat dieses hier wenigstens eine gewisse materielle Rechtfertigung für sein Ego.`,
     },
   },
   {
@@ -14765,6 +15829,11 @@ Centrum postavil developer Unibail-Rodamco a otevřelo se s obchody jako Peek & 
 该中心由Unibail-Rodamco开发，开业时便集齐了Peek & Cloppenburg、H&M、Zara、Bershka等品牌，之后逐步扩展到约140家商铺、45,000平方米的面积。2015年，Atrium European Real Estate以1.62亿欧元收购了该物业75%的股权，提醒着人们，购物中心换主人的频率几乎和货架上的时尚一样快。不过让它始终人气不减的，是交通：Arkády Pankrác直接建在C线Pankrác地铁站之上，2020年门口又添了一个有轨电车站。
 
 🎁 彩蛋：一旦计划中的地铁D线开通，潘克拉茨拱廊将成为布拉格第一座同时直连两条地铁线的购物中心，原本单纯的换乘，会顺带变成一趟途经140家店铺的意外"逛街之旅"。`,
+      de: `Willkommen in den Arkády Pankrác, dem Einkaufszentrum, das am 14. November 2008 seine Türen öffnete, mit einem Preisschild von rund 3 Milliarden Kronen und etwa 2.000 neuen Arbeitsplätzen als Ertrag, eine ziemlich ernsthafte Investition für ein Einkaufszentrum, dessen Name wörtlich nur „die Arkaden“ bedeutet.
+
+Entwickelt von Unibail-Rodamco und eröffnet mit Ankermietern wie Peek & Cloppenburg, H&M, Zara und Bershka, wuchs das Zentrum auf rund 140 Geschäfte auf 45.000 Quadratmetern. 2015 kaufte Atrium European Real Estate für 162 Millionen Euro einen Anteil von 75 % an der Immobilie, eine Erinnerung daran, dass Einkaufszentren etwa so oft den Besitzer wechseln wie die Mode in ihren Regalen. Was es aber stets belebt hielt, ist der Verkehr: Die Arkády Pankrác sind direkt auf die Metrostation Pankrác der Linie C gebaut, und 2020 kam gleich vor der Tür eine Straßenbahnhaltestelle hinzu.
+
+🎁 Bonus: Sobald die geplante Metrolinie D in Betrieb geht, sollen die Arkády Pankrác das erste Einkaufszentrum Prags werden, das direkt an zwei Metrolinien zugleich angeschlossen ist, und aus einem simplen Umsteigen wird dann ein ungeplanter Umweg vorbei an 140 Schaufenstern.`,
     },
   },
 
@@ -14802,6 +15871,13 @@ To se změnilo večer 25. ledna 2006, kdy byl na parkovišti před hlavní budov
 这一切在2006年1月25日晚上发生了改变：捷克有组织犯罪中最臭名昭著的人物之一弗朗齐歇克·姆拉泽克，在主楼前的停车场被枪杀身亡，他名下的一家公司正是在此注册。2019年，一项拆除该建筑群的提案被否决，如今这里用作普通的行政办公场所，而这起枪杀案则成了它被引用最多的历史注脚。
 
 🎁 彩蛋：一座数百年来庇护过修士、穷人与古迹修复者的建筑，最终却主要因为自家停车场里的一场黑帮枪杀案而被人记住，足以证明，一个夜晚就能盖过两百五十年原本平淡无奇的档案记录。`,
+      de: `Willkommen im Gehöft Nový Dvůr in Lhotka, dessen Baugeschichte trockener Papierkram ist (erstmals eingezeichnet auf den Karten der Josephinischen Landesaufnahme von 1764–1783, heute in Wien abgelegt), bis ein einziger Abend im Jahr 2006 seinen Ruf vollständig umschrieb.
+
+Davor durchlief der Komplex eine recht gewöhnliche Folge institutioneller Leben: ein Männerkloster, später ein Armenhaus, dann Mietwohnungen und zeitweise ein Werkstättenzentrum für die Restaurierung von Prags historischen Denkmälern: die Art Gebäude, die still dafür sorgt, dass die ältere Architektur einer Stadt stehen bleibt, ohne selbst je viel Aufmerksamkeit zu bekommen.
+
+Das änderte sich am Abend des 25. Januar 2006, als František Mrázek, eine der berüchtigtsten Figuren der tschechischen organisierten Kriminalität, dessen eigene Firma unter dieser Adresse eingetragen war, auf dem Parkplatz vor dem Hauptgebäude erschossen wurde. Ein Vorschlag von 2019, den Komplex abzureißen, wurde abgelehnt, und heute sind hier gewöhnliche Verwaltungsbüros untergebracht; der Mord ist seine meistzitierte historische Fußnote.
+
+🎁 Bonus: Ein Gebäude, das jahrhundertelang Mönchen, Armen und Denkmalrestauratoren Obdach gab, ist am Ende vor allem wegen einer Gangsterschießerei auf dem eigenen Parkplatz in Erinnerung geblieben, ein Beweis dafür, dass ein einziger Abend zweihundertfünfzig Jahre ansonsten ereignisloser Aktenlage aufwiegen kann.`,
     },
   },
   {
@@ -14934,6 +16010,13 @@ Chráněný les táhnoucí se směrem k Vltavě skrývá pozůstatky keltského 
 朝伏尔塔瓦河方向延伸的保护林中，藏着一处名为"尚采"的山丘上的凯尔特人山寨遗迹，附近还有一块纪念昆虫学家弗朗齐歇克·安东宁·尼克尔的牌匾。再加上北边诺佐夫附近一座小型私人机场，再算上演员伊日·科德特与画家卡雷尔·维捷斯拉夫·马谢克都曾在此居住，托奇纳这个人口不足900的村子，历史含量意外地丰富。
 
 🎁 彩蛋：一个曾经的支柱产业是靠风车驱动手工烧砖的聚落，如今在同一片土地上还拥有一座凯尔特人山寨和一座仍在使用的私人机场。托奇纳看来是每经过一个世纪，都要留下点纪念品。`,
+      de: `Willkommen in Točná, dem südlichsten und am höchsten gelegenen Teil Prags, einem Dorf, dessen schriftliche Geschichte in der Hussitenzeit beginnt, dessen Gehöfte aber mit ziemlicher Sicherheit älter sind als der erste Mensch, der sich die Mühe machte, irgendetwas aufzuschreiben.
+
+Točná blieb die meiste Zeit seines Bestehens eine bäuerliche Siedlung (1836 mit 260 Einwohnern und 38 Hausnummern), und sein einziges echtes Industrieunternehmen kam 1920: eine Ziegelei, angetrieben von einer eigens zum Wasserpumpen gebauten Windmühle, die bis etwa 1975 Ziegel herstellte. Verwaltungsmäßig wurde es über ein Jahrhundert lang hin und her geschoben: ab 1850 eigenständige Gemeinde, 1960 mit Cholupice zusammengelegt, 1974 zusammen mit Cholupice nach Prag eingemeindet und 1976 schließlich dem Stadtteil Modřany zugeschlagen, sodass es heute zu Prag 12 gehört.
+
+Der geschützte Wald, der sich Richtung Moldau erstreckt, birgt die Reste eines keltischen Oppidums auf einem Hügel namens Šance, und eine Gedenktafel in der Nähe ehrt den Entomologen František Antonín Nickerl. Dazu kommt ein kleiner Privatflugplatz, versteckt im Norden bei Nouzov, und so packt Točná, zu verschiedenen Zeiten Wohnort des Schauspielers Jiří Kodet und des Malers Karel Vítězslav Mašek, ungewöhnlich viel Geschichte in ein Dorf mit weniger als 900 Einwohnern.
+
+🎁 Bonus: Eine Siedlung, deren prägende Industrie handgebrannte Ziegel mit Windmühlenantrieb waren, hat auf denselben Quadratkilometern eine keltische Höhenburg und eine funktionierende private Landepiste. Točná ist offenbar keinem Jahrhundert begegnet, von dem es nicht ein Andenken mitnehmen wollte.`,
     },
   },
   {
@@ -15003,6 +16086,13 @@ Druhou pevnou položkou v kalendáři jsou staročeské máje, tradice vítání
 日历上另一项固定节目是"古捷克五月节"，在每年五月下半月的某个星期六举行，是迎接春天的古老捷克传统：一支身着民族服饰的"五月人"队伍走遍全村，挨家挨户拜访，最后在霍卢皮采公园举行内容丰富的开幕与闭幕仪式，为这一天画上句号。
 
 🎁 彩蛋：一个城堡都没能撑过1650年的聚落，却让自己的社区节庆日历从未中断过。看来一个村子要拥有真正投入的地方文化，不需要屹立不倒的城墙，只需要一堆够大的篝火和一群够多的志愿者。`,
+      de: `Willkommen in Cholupice, einem Dorf, das um 1300 erstmals im Besitz Prager Bürger erwähnt wird und schon 1328 eine eigene Feste hatte. Zwei Jahrhunderte lang hielt sie die Familie Štuk, bevor sie 1521 an den mächtigen Renaissanceadligen Mikuláš Hýzrle z Chodů überging und schließlich in die Hände des Prager Erzbistums gelangte. Die Feste selbst verschwindet nach 1650 aus den Quellen, und das Dorf lebte still als Ackerland weiter, bis es 1974 zusammen mit Točná nach Prag eingemeindet wurde.
+
+Was Cholupice an erhaltenem mittelalterlichem Mauerwerk fehlt, macht es mit Treue zum Festkalender wett. Jeden 30. April brennt am östlichen Dorfrand „Ke Kálku“ angeblich das größte Walpurgisnachtfeuer innerhalb der Prager Stadtgrenzen: Hexenverbrennen in wahrhaft wettbewerbsfähigem Maßstab. Für seine Größe hält das Dorf erstaunlich viele Vereine am Leben: eine Freiwillige Feuerwehr, einen Jagdverein, den TJ Sokol Cholupice, eine Ortsgruppe des tschechischen Züchterverbands, einen Anglerverein und einen eigenen Freizeitverein. Vier davon (der Reitverein, der TJ Sokol, die Ortsgruppe der Züchter und die Feuerwehr) betreiben aktiv Jugendarbeit.
+
+Der andere feste Termin im Kalender sind die staročeské máje, ein alter tschechischer Maibrauch an einem Samstag in der zweiten Maihälfte: Ein Zug von Maibaumträgern in Tracht zieht durch das ganze Dorf und macht an jedem Haus Halt, bevor der Tag mit einem vollen Programm aus Eröffnungs- und Abschlussfeier im Dorfpark ausklingt.
+
+🎁 Bonus: Eine Siedlung, deren Feste das Jahr 1650 nicht überlebte, hat ihren Gemeinschaftskalender dennoch ohne Unterbrechung am Laufen gehalten. Ein Dorf braucht offenbar keine stehenden Mauern für eine wirklich engagierte Ortskultur, nur ein richtig großes Feuer und viele Freiwillige.`,
     },
   },
 
@@ -15197,6 +16287,11 @@ Pod výklenkem se dodnes dochoval dvojjazyčný česko-německý nápis „Věř
 壁龛下方至今保留着一句捷克语与德语双语铭文："Věř, zde je místo milosti!" / "Glaube, hier ist eine Gnadenstætte"（"请相信，这里是恩典之地"），落款年代为1840/1871年，说明这座小神龛可能在同一代人之内被建造过，或至少翻修过一次。此后它便一直静静地留存至今，如今被列入捷克小型古迹名录。
 
 🎁 彩蛋：布拉格有很多古迹都在争夺"最高""最古老"或"被拍照最多"的头衔，这一座却守着一个谁也抢不走的纪念：它是这座城市里，字面意义上竖立十字架最靠南的地点。`,
+      de: `Willkommen bei der Muttergotteskapelle von Königsaal, einer kleinen Nischenkapelle aus dem 19. Jahrhundert südöstlich der alten Bergbauspuren, die man hier Baně nennt. Sie ist so bescheiden, dass man an ihr vorbeigeht, ohne sie zu bemerken, und doch hat das Büro des Prager Chefarchitekten sie offiziell als das südlichste Kreuz der ganzen Stadt bestätigt.
+
+Unter der Nische steht noch immer eine zweisprachige tschechisch-deutsche Inschrift, „Věř, zde je místo milosti!“ / „Glaube, hier ist eine Gnadenstætte“, datiert 1840/1871, was darauf hindeutet, dass das kleine Heiligtum innerhalb einer einzigen Generation zweimal gebaut oder zumindest erneuert wurde. Seitdem hat es still überdauert und ist heute im tschechischen Verzeichnis der Kleindenkmäler erfasst.
+
+🎁 Bonus: Prag hat jede Menge Denkmäler, die um den Titel des höchsten, ältesten oder meistfotografierten wetteifern. Dieses hier hält einen Titel, den ihm niemand nehmen kann: buchstäblich der südlichste Punkt, an dem die Stadt ein Kreuz in den Boden setzt.`,
     },
   },
   {
@@ -15328,6 +16423,11 @@ Historie samotné vily byla od té doby výrazně méně poklidná než její za
 自那以后，这栋别墅本身的经历，远不如它坐落在如今"劳动桥"附近的花园那般宁静。奥托家族一直使用这栋房子到1920年，也就是他去世四年后，房产被售出；1935年，捷克斯洛伐克国家将其买下；战争期间，纳粹以"大德意志帝国"的名义将其没收；从上世纪50年代起，它又被交通部与捷克铁路用作铁路学校，而这一用途，在社会主义时代结束前，只是眼睁睁看着建筑失火并逐渐破败下去。直到1995年，一对来自比利时的博伦斯坦夫妇从市政府手中接手了这栋别墅，将其修复至原貌；自1991年起它便被列为文物保护建筑，如今归属布拉格兹布拉斯拉夫区所有。
 
 🎁 彩蛋：一栋为出版商悠闲避暑而建的别墅，在20世纪中叶先后沦为法西斯征用财产、又变成社会主义铁路学校。足以证明，再精美的新艺术风格外墙，也未必能决定屋里究竟会发生什么。`,
+      de: `Willkommen in der Otto-Villa, einer dreistöckigen Jugendstilvilla mit Mansarddach, erbaut 1909–1911 für Jan Otto, den tschechischen Verleger, dessen Familie schon seit 1873 die Sommer in Zbraslav verbrachte, als er sie im Alter von 68 Jahren beim Architekten Otakar Novotný in Auftrag gab.
+
+Die Geschichte der Villa selbst verlief seitdem deutlich weniger gelassen als ihre Gartenlage nahe der heutigen Brücke der Arbeit. Ottos Familie nutzte das Haus bis 1920, vier Jahre nach seinem Tod, dann wurde das Anwesen verkauft; 1935 kaufte es der tschechoslowakische Staat; im Krieg beschlagnahmten es die Nazis für das Großdeutsche Reich; und ab den 1950er Jahren diente es dem Verkehrsministerium und den Tschechoslowakischen Staatsbahnen als Eisenbahnschule, eine Nutzung, die die sozialistische Ära nur überdauerte, indem sie zusah, wie das Gebäude brannte und stetig verfiel. Erst 1995 übernahm ein belgisches Ehepaar, die Borensteins, die Villa von der Stadt und stellte ihr ursprüngliches Aussehen wieder her; seit 1991 steht sie unter Denkmalschutz, und heute gehört sie dem Stadtteil Prag-Zbraslav.
+
+🎁 Bonus: Eine Villa, gebaut für die gemächlichen Sommer eines Verlegers, verbrachte die Mitte des 20. Jahrhunderts als faschistische Beschlagnahme und danach als sozialistische Eisenbahnschule, ein Beweis dafür, dass selbst die dekorativste Jugendstilfassade nicht immer bestimmen kann, was drinnen tatsächlich geschieht.`,
     },
   },
   {
@@ -15391,6 +16491,11 @@ Kostel založený zřejmě ve druhé čtvrtině 12. století přešel v roce 129
 这座教堂大约创建于12世纪第二个二十五年，1298年由格雷戈里主教赠予兹布拉斯拉夫修道院的西多会修士，自1352年起也定期出现在教皇什一税记录中；到14世纪，它隶属于奥热赫教区。1660年，教堂被改建为巴洛克风格，但原本的罗马式塔楼和相邻的矩形殿身部分得以保留在下方。自1931年起，塔楼外墙上剥落的灰泥，让人们如今能够直接看到原本的石灰岩砌体。它作为教区教堂的功能于1784年终止，此后转为墓园小教堂，如今恰如其分地矗立在兹布拉斯拉夫自家墓园的中央。
 
 🎁 彩蛋：一座最初记载于一份关于另一座完全不同修道院文书中的教堂，九个世纪以来悄悄"熬过"了自己最初的教区职责，足以证明，在波希米亚，有时候最稳妥的"工作保障"，不过是从属于一座墓园。`,
+      de: `Willkommen an der St.-Gallus-Kirche (Königsaal) auf dem Hügel Havlín in Zbraslav, einer romanischen einschiffigen Kirche mit Querhaus, deren erste schriftliche Spur bis ins Jahr 1115 zurückreicht, in die Gründungsurkunde des Klosters Kladruby, die eine Kapelle des heiligen Havel als Teil des Besitzes aufführt.
+
+Die wohl im zweiten Viertel des 12. Jahrhunderts gegründete Kirche ging 1298 als Geschenk von Bischof Gregor an die Zisterzienser des Klosters Zbraslav über und taucht ab 1352 regelmäßig in den päpstlichen Zehntregistern auf; im 14. Jahrhundert gehörte sie zum Dekanat Ořech. 1660 wurde sie barock umgebaut, doch darunter blieben der ursprüngliche romanische Turm und der anschließende rechteckige Teil des Schiffs erhalten; seit 1931 wurde der Putz an der Außenseite des Turms entfernt, sodass man das ursprüngliche Kalksteinmauerwerk heute direkt sehen kann. Ihr Dasein als Pfarrkirche endete 1784, als sie stattdessen zur Friedhofskapelle wurde, und heute steht sie passenderweise mitten auf dem Friedhof von Zbraslav.
+
+🎁 Bonus: Eine Kirche, die zum ersten Mal in einer Urkunde über ein ganz anderes Kloster auftaucht, hat neun Jahrhunderte damit verbracht, ihre ursprünglichen Pfarrpflichten still zu überdauern, ein Beweis dafür, dass der sicherste Arbeitsplatz in Böhmen manchmal einfach der auf dem Friedhof ist.`,
     },
   },
   {
@@ -15420,6 +16525,11 @@ První návrh vytvořil v roce 1924 architekt Jaromír Krejcar, Vančurův pří
 最初的设计方案由建筑师亚罗米尔·克雷伊查尔（万楚拉在先锋艺术团体"九力"中的好友）于1924年提出；克雷伊查尔在1926年修改了他那激进的纯粹主义方案，但即便是简化版本也未能获批，别墅最终于1927至1929年间建成，万楚拉不得不为此贷款。建成后的两层住宅围绕一座旋转楼梯而建，设有两个独立入口：一个通向妻子露德米拉的诊所，另一个通向家庭住所，这让万楚拉得以专心在别墅标志性的露台上写作，他多部最著名的作品便在此诞生。这样的安排一直持续到1942年5月12日，盖世太保当天在别墅将万楚拉逮捕；经过数周监禁与审讯后，他于1942年6月1日在科贝利西刑场被枪决。他的后代至今仍居住在这栋别墅中并悉心照料它，别墅外的街道也以他的名字命名。在这条死胡同的尽头、花园门口，1959年起立着一尊他的胸像，出自雕塑家卡雷尔·利季茨基之手，安放在花岗岩底座上。
 
 🎁 彩蛋：一栋靠贷款盖起、设计方案一次次被审批委员会驳回的房子，最终却孕育出了《玛尔盖塔·拉扎罗娃》等二十世纪捷克散文中最优秀的一批作品，足以证明，审批不了建筑方案的官僚体系，终究管不了屋里到底会写出什么。`,
+      de: `Willkommen in der Vladislav-Vančura-Villa, einer puristischen, später funktionalistischen Villa am bewaldeten Osthang des Havlín, gebaut für eine der prägenden Stimmen der tschechischen Literatur und seit 1958 als Kulturdenkmal geschützt.
+
+Den ersten Entwurf lieferte 1924 der Architekt Jaromír Krejcar, ein Freund Vančuras aus der Avantgardegruppe Devětsil. Krejcar überarbeitete seine radikal puristischen Pläne 1926, doch auch die vereinfachte Fassung wurde nicht genehmigt, und so entstand die Villa schließlich zwischen 1927 und 1929; Vančura musste dafür einen Kredit aufnehmen. Das fertige zweistöckige Haus, um eine Wendeltreppe herum gebaut, hatte zwei getrennte Eingänge: einen zur Arztpraxis seiner Frau Ludmila, den anderen zur Familienwohnung, sodass Vančura frei war, auf den charakteristischen Terrassen der Villa zu schreiben, wo mehrere seiner bekanntesten Werke entstanden. Diese Ordnung hielt bis zum 12. Mai 1942, als die Gestapo Vančura in der Villa verhaftete; nach Wochen der Haft und der Verhöre wurde er am 1. Juni 1942 auf dem Schießplatz Kobylisy erschossen. Seine Nachkommen wohnen noch heute in der Villa und kümmern sich um sie, und die Straße davor trägt seinen Namen. Am Ende der Sackgasse, vor dem Gartentor, steht seit 1959 auf einem Granitsockel seine Bronzebüste von Karel Lidický.
+
+🎁 Bonus: Ein Haus, auf Kredit gebaut und durch eine Ablehnung nach der anderen entworfen, brachte am Ende „Markéta Lazarová“ und einige der besten Werke der tschechischen Prosa des 20. Jahrhunderts hervor, ein Beweis dafür, dass die Bürokratie, die keinen Bauplan genehmigen kann, manchmal nichts darüber zu sagen hat, was darin geschrieben wird.`,
     },
   },
 
@@ -15555,6 +16665,11 @@ Vlastnictví se v následujících stoletích střídalo s téměř komickou pra
 在接下来的几个世纪里，它的归属几乎是以一种滑稽的规律不断易主：瓦茨拉夫二世国王持有它直到1304年，经院学者Dobeš持有到1332年，Zbraslav修道院持有到1436年，波杰布拉迪的乔治持有到1470年，此后归Václav Šturm z Hyršfeldu所有，他在1589年之后为村子添建了一座作为庄园宅邸的城堡。1638年，它重新回到兹布拉斯拉夫修道院的管辖之下，一直持续到1785年修道院解散，此后科莫扎尼转归世俗托管机构；大约四十年后，该机构将城堡、地产与羊圈一并卖给了厄廷根-瓦勒施泰因亲王。它近代的行政历史同样忙碌：Komořany于1957年5月20日成为独立行政村，1964年6月14日与Modřany合并为一个镇，1968年1月1日并入布拉格4区，并在1994年布拉格行政区重组后，最终归入了如今的布拉格12区。
 
 🎁 彩蛋：一个名字来源不过是"庄园收入"这般毫无浪漫可言的村庄，九个世纪以来不断被国王、僧侣与行政改革买卖、合并、重新划分，足以证明，做一份"有用的财产"，有时候比做任何更风光的角色都更长久。`,
+      de: `Willkommen in Komořany, einem ehemaligen Dorf am rechten Ufer der Moldau, dessen Name von komora kommt (einem Begriff für die Einkünfte eines königlichen oder adligen Guts) und das schon 1088 erstmals erwähnt wurde, als es dem Wyschehrader Kapitel gehörte.
+
+Die Besitzer wechselten in den folgenden Jahrhunderten mit fast komischer Regelmäßigkeit: König Wenzel II. hielt es bis 1304, der Scholastiker Dobeš bis 1332, das Kloster Zbraslav bis 1436, Georg von Podiebrad bis 1470 und danach Václav Šturm von Hyršfeld, der dem Dorf irgendwann nach 1589 einen Herrensitz gab. 1638 kehrte es unter die Verwaltung des Klosters Zbraslav zurück und blieb dort bis zur Aufhebung des Klosters 1785; dann ging Komořany an eine weltliche Verwaltung, die etwa vierzig Jahre später Schloss, Grundstücke und Schafstall an den Fürsten von Oettingen-Wallerstein verkaufte. Sein modernes Verwaltungsleben war nicht weniger bewegt: Komořany wurde am 20. Mai 1957 eine selbständige Gemeinde, verschmolz am 14. Juni 1964 mit Modřany zu einer Stadt, wurde am 1. Januar 1968 nach Prag 4 eingemeindet und landete schließlich nach der Neuordnung der Prager Stadtbezirke 1994 in dem, was zu Prag 12 wurde.
+
+🎁 Bonus: Ein Dorf, das nach nichts Romantischerem als „Gutseinkünften“ benannt ist, wurde neun Jahrhunderte lang von einer ununterbrochenen Kette aus Königen, Mönchen und Gemeindereformen besessen, verkauft, zusammengelegt und neu geordnet, ein Beweis dafür, dass nützlicher Besitz zu sein manchmal eine längere Karriere ist als irgendetwas Glanzvolleres.`,
     },
   },
   {
@@ -15724,6 +16839,13 @@ Varhany, instalované v roce 1886, postavil uznávaný pražský varhanář Kare
 教堂内1886年安装的管风琴，出自布拉格知名管风琴制造师卡雷尔·希夫纳之手，他制作的乐器至今仍在全城多座教堂中回响。
 
 🎁 彩蛋：选择圣美多德的逝世纪念日作为奠基日期，绝非偶然。这是斯特拉霍夫修道院的方式，在教堂还没砌起第一面墙之前，就先把它和自己的主保圣人绑在了一起。`,
+      de: `Willkommen an der St.-Kyrill-und-Method-Kirche in Nebušice, erbaut in den 1880er-Jahren, damit die Dorfbewohner endlich nicht mehr jeden Sonntag ins Šárka-Tal pilgern mussten, nur um in einer fremden Pfarrei die Messe zu besuchen.
+
+Bis ins 19. Jahrhundert unterstand Nebušice der Seelsorge des Klosters Strahov, hatte aber keine eigene Kirche; die Gläubigen gehörten stattdessen zur Kirche St. Johannes von Nepomuk in Šárka drüben in Dejvice, ein kleinerer Teil zum nahen Liboc. Als die Bevölkerung wuchs, wurde diese Regelung unpraktisch, und der Strahover Abt Vojtěch Hron setzte sich dafür ein, im Dorf selbst eine richtige Pfarrkirche zu bauen. Er starb 1879, bevor der Bau begann, aber der Plan überlebte ihn: Der Baumeister Jaroslav Kuchta zeichnete die Entwürfe, und den Grundstein legte am 6. April 1885, bewusst am Todestag des heiligen Method, der nächste Strahover Abt, Zikmund Antonín Starý. Die einschiffige neuromanische Kirche mit polygonalem Chor und quadratischem Westturm, in dem zwei Glocken und ein Sterbeglöcklein hängen, wurde im folgenden Jahr fertiggestellt und geweiht.
+
+Ihre Orgel, 1886 eingebaut, stammt vom angesehenen Prager Orgelbauer Karel Schiffner, dessen Instrumente bis heute Kirchen in der ganzen Stadt erfüllen.
+
+🎁 Bonus: Dass man den Todestag des heiligen Method für die Grundsteinlegung wählte, war kein Zufall. Auf diese Weise band Strahov den neuen Bau an seinen Schutzpatron, noch bevor auch nur eine einzige Mauer stand.`,
     },
   },
   {
@@ -15759,6 +16881,13 @@ Místní ji používají přesně tak, jak si tvůrci přáli: fotografové skrz
 当地人使用它的方式，正是设计者所期望的：摄影师透过木质拱形取景，孩子们把它当成超大秋千，而任何想在周围田野里观察飞鸟或鹿群的人，也顺带获得了一个真正实用的制高点。
 
 🎁 彩蛋：布拉格大多数观景台都只是静静地立在那里，任你眺望，而这一座是少见的例外：它一边被你看着，一边还回望着你，同时轻轻摇动。`,
+      de: `Willkommen beim Auge von Nebušice, einem hölzernen Aussichtsbau am nordwestlichen Rand Prags, der sich nicht ganz entscheiden kann, ob er Aussichtsturm, Kinderschaukel oder übergroßer Bilderrahmen sein will. Also ist er einfach alles drei und schaukelt dabei auch noch sanft hin und her.
+
+Der Bau wurde Anfang der 2020er-Jahre fertiggestellt, entworfen und gebaut von Architekturstudenten des Ateliers Seho–Poláček an der Fakultät für Architektur der ČVUT in Prag, und auf einem Hang hinter der Koncová-Straße aufgestellt, nordwestlich des Ortskerns, mit Blick über offene Felder. Sein Hauptbogen besteht aus zwanzig gebogenen Brettschichtholzträgern (achtzehn aus Fichte auf der Innenseite, vier aus Lärche als äußerer Rahmen), und ein verborgener Mechanismus lässt die ganze Konstruktion sanft von einer Seite zur anderen schwingen. So wird aus einem schlichten Aussichtspunkt eher ein Spielgerät mit Aussicht.
+
+Die Einheimischen nutzen ihn genau so, wie es sich seine Erbauer gedacht haben: Fotografen rahmen die Landschaft mit dem Holzbogen ein, Kinder behandeln ihn als Riesenschaukel, und wer die umliegenden Felder nach Vögeln oder Rehen absucht, bekommt obendrein einen wirklich nützlichen Ausguck.
+
+🎁 Bonus: Die meisten Prager Aussichtspunkte stehen einfach da und lassen einen schauen. Dieser hier ist das seltene Bauwerk, das zurückschaut und sich bewegt, während man hinsieht.`,
     },
   },
   {
@@ -15827,6 +16956,13 @@ Místo pak desítky let chátralo, než v září 2005 otevřelo současné nák
 此后这片场地沉寂了数十年，直到2005年9月，如今的购物中心才在家乐福名下开业；仅仅两年后，乐购便接手了这里，并在此设立了其捷克总部。此后建筑经历了多次翻新（2010年翻新了一楼与二楼，2020年翻新了美食广场，2025年又进行了一次全面翻修），如今占地约30,800平方米，拥有超过一百家商铺与服务设施。
 
 🎁 彩蛋：一座名叫"伊甸"的乐园，曾用一条五公里长的过山车许诺天堂般的体验；一个世纪后，同一片土地上的购物中心依然叫"伊甸"，只不过换成了用购物来许诺天堂：同一个名字，同一个街区，一百年后对"乐趣"的定义已然天差地别。`,
+      de: `Willkommen im Einkaufszentrum Eden in Vršovice, gebaut auf dem Gelände eines Vergnügungsparks aus den 1920er-Jahren, der einst mit einer über fünf Kilometer langen Achterbahn prahlte. Heute ist die wildeste Fahrt im Angebot die Suche nach einem Parkplatz am Samstag.
+
+Der ursprüngliche Sport- und Vergnügungspark Eden öffnete 1922, kurz nach der Gründung von Groß-Prag, und war lose dem Wiener Prater nachempfunden. Sein Glanzstück war jene außergewöhnliche Achterbahn, dazu kamen ein Bootsteich, Tanzsäle, Varietévorstellungen, Restaurants und Promenaden, die in der Zwischenkriegszeit die Massen anzogen. Die Weltwirtschaftskrise der 1930er-Jahre traf den Park hart: Die Achterbahn wurde 1935 abgerissen, und nach einem kriegsbedingten Verbot von Vergnügungsstätten schloss das Eden 1946 endgültig.
+
+Jahrzehntelang lag das Gelände still, bis im September 2005 das heutige Einkaufszentrum unter Carrefour eröffnete; nur zwei Jahre später übernahm Tesco und richtete hier seine tschechische Zentrale ein. Das Gebäude wurde seither mehrfach aufgefrischt (Erdgeschoss und erster Stock 2010, der Food Court 2020 und eine komplette Renovierung 2025) und umfasst heute rund 30.800 Quadratmeter mit mehr als hundert Geschäften und Dienstleistern.
+
+🎁 Bonus: Ein Park namens Eden, der das Paradies per fünf Kilometer langer Achterbahn versprach, wurde schließlich von einem Einkaufszentrum ersetzt, das immer noch Eden heißt und das Paradies stattdessen per Shopping-Therapie verspricht: derselbe Name, dasselbe Viertel, ein Jahrhundert dazwischen und eine völlig andere Vorstellung von Vergnügen.`,
     },
   },
   {
@@ -15862,6 +16998,13 @@ Jinde ve městě si řeku znovu podmaňuje i vzácnější a plašší soused: b
 在城市的其他地方，一位更稀有、也更怕生的邻居也在重新"收复"河流：欧亚海狸（河狸）在布拉格消失了大约185年之后，自2019年系统监测启动以来，已在邻近的利本和卡尔林得到确认，不过比起海狸鼠，它游过来讨面包的可能性要低得多。
 
 🎁 彩蛋：基因研究已经排除了捷克境内存在野生加拿大海狸种群的可能，所以在这条河沿岸看到的任何"海狸"，保证都是土生土长的欧亚血统，不像它的啮齿类邻居海狸鼠，那可是一个从未离开过的"外来户"。`,
+      de: `Willkommen an diesem ruhigen Abschnitt des Moldauufers, den die Einheimischen inoffiziell als die Stelle kennen, an der Nutrias und Enten zum Snack erscheinen. Keine Gedenktafel, kein Museum, nur eine zuverlässige Versammlung einiger der am eifrigsten gefütterten Wildtiere Prags.
+
+Nutrias, manchmal auch Biberratten genannt, sind große südamerikanische Nagetiere, die ursprünglich zur Pelzzucht nach Europa gebracht wurden; Ausreißer und ihre Nachkommen haben seitdem die Moldauufer in ganz Prag gründlich besiedelt. Die Behörden warnen immer wieder davor, sie zu füttern, denn sie sind eine invasive Art, können Krankheiten übertragen und brauchen kein Menschenbrot zum Überleben, und die Prager füttern sie trotzdem weiter. So sind entlang der Uferstraßen halbzahme kleine Kolonien wie diese entstanden. Stockenten teilen sich dasselbe Revier und betteln mit ebenso viel Selbstbewusstsein, sodass beide Arten meist gemeinsam auftauchen und um jeden herumschwimmen und -watscheln, der am Wasser langsamer wird.
+
+Ein seltenerer, scheuerer Nachbar erobert sich den Fluss anderswo in der Stadt ebenfalls zurück: Der Europäische Biber, der etwa 185 Jahre lang in Prag fehlte, ist seit Beginn des systematischen Monitorings 2019 im nahen Libeň und in Karlín nachgewiesen, auch wenn er deutlich seltener als eine Nutria herüberschwimmt, um Brot abzuholen.
+
+🎁 Bonus: Genetische Untersuchungen haben eine wilde Population des Kanadischen Bibers in Tschechien ausgeschlossen, und so ist jeder „Biber“, den man irgendwo an diesem Fluss entdeckt, garantiert heimischer europäischer Bestand, anders als sein Nagetiernachbar, die Nutria, ein Import, der einfach nie wieder gegangen ist.`,
     },
   },
   {
@@ -16049,6 +17192,13 @@ Skutečný příběh pomníku se ale odehrál o desítky let dřív a v mnohem m
 不过，这座纪念碑真正的故事，其实发生在几十年前，一个远没有这般"纪念碑式"的场景里。当卫生部叫停了他软性隐形眼镜研究的官方经费时，维赫特勒索性在1961年平安夜那天，在家里自己搭起了一台铸造机：用儿童金属积木玩具"Merkur"组装而成，靠一只自行车轮上的发电机、通过一个门铃变压器供电驱动。就在那天下午，他浇铸出了边缘出奇规整的头四片镜片；接下来的四个月里，他和妻子在同一台"家庭作坊"设备上，又亲手做出了大约5,500片镜片，悄然催生出了一整个日后风靡全球的产业。
 
 🎁 彩蛋：捷克斯洛伐克政府一度放弃了对隐形眼镜研究的资助，但一位化学家、一套儿童积木和一台自行车发电机，还是在某个平安夜的厨房餐桌上，把这项研究继续推了下去。`,
+      de: `Willkommen am Otto-Wichterle-Denkmal, einem bronzenen Baum in Petřiny, an dessen Ästen keine Blätter wachsen, sondern Patentnummern, vierundsechzig an der Zahl. Es ehrt den Chemiker, der einmal aus einem Kinderbaukasten ein funktionierendes Laborgerät gebaut hat.
+
+Das Denkmal steht auf dem Heyrovského náměstí vor dem Institut für makromolekulare Chemie, das Otto Wichterle gegründet hat, und wurde vom akademischen Bildhauer Michal Gabriel zusammen mit den Architekten Oleg Haman und Jana Podpěrová entworfen. Der Grundstein wurde am 27. Oktober 2003 feierlich gelegt, zum 90. Geburtstag Wichterles, und das fertige Werk wurde am 31. Oktober 2005 enthüllt: eine Bronzeplatte von etwa 120 mal 225 Zentimetern, die sich nach oben allmählich in eine stilisierte Baumkrone auffächert und in vierundsechzig bronzenen Prismen endet. In jedes ist die Nummer eines seiner rund zweihundert Patente geprägt.
+
+Die eigentliche Geschichte des Denkmals spielte sich allerdings Jahrzehnte früher ab, und zwar in einer deutlich weniger monumentalen Umgebung. Als das Gesundheitsministerium die offizielle Finanzierung seiner Forschung an weichen Kontaktlinsen stoppte, baute sich Wichterle an Heiligabend 1961 einfach zu Hause seine eigene Gießmaschine. Er setzte sie aus einem Merkur-Metallbaukasten für Kinder zusammen und trieb sie mit einem Fahrraddynamo an, angeschlossen über einen Klingeltransformator. Noch am selben Nachmittag goss er seine ersten vier Linsen mit bemerkenswert gleichmäßigen Rändern; in den folgenden vier Monaten stellten er und seine Frau auf demselben selbstgebauten Apparat von Hand rund 5.500 weitere her und legten damit ganz unauffällig den Grundstein für eine weltweite Industrie.
+
+🎁 Bonus: Der tschechoslowakische Staat gab die Forschung an Kontaktlinsen kurzzeitig auf, doch ein Chemiker, ein Kinderspielzeug und ein Fahrraddynamo brachten sie trotzdem voran, auf einem Küchentisch, an einem Heiligabend.`,
     },
   },
   {
@@ -16395,6 +17545,11 @@ Vykopávky odhalily celou řadu staveb. Nejdřív dřevěná kaple z počátku 1
 发掘揭示了一连串的建筑。先是11世纪初的一座木头小礼拜堂，然后是同一世纪稍晚建的一座小石头教堂，接着在1100年前后，建起了一座直径约十二米半的大型圆形教堂，是波希米亚迄今发现的最大的罗马式圆形教堂之一。它的地面铺着带浮雕的装饰地砖，图案有几何纹样、植物、动物和人物，其中有一块是狮子坑里的但以理。现在的教堂是这里的第四座建筑，约建于1180年。1905年，修复人员在它的半圆后殿里揭开了珍贵的中世纪壁画：约1230年的荣光中的基督与使徒行列，以及13世纪中叶的一组圣母生平组画，是波希米亚同类作品中最古老的之一。胡斯战争时教堂被焚，之后得到修复；屋架上刻着的1439年这个年份，就记录着那次修缮。
 
 🎁 彩蛋：在这座安静的郊区教堂地板下面，躺着三座更早的建筑，其中有一座圆形教堂在当时是全境最大的之一。布拉格一些最重要的中世纪建筑，真的就藏在人们脚下。`,
+      de: `Die Johannes-Enthauptung-Kirche in Dolní Chabry am nördlichen Rand Prags sieht aus wie eine bescheidene Dorfkirche. Als Archäologen in den 1970er-Jahren unter ihr gruben, stellten sie fest, dass sie nicht der erste Bau an dieser Stelle war, sondern der vierte.
+
+Die Ausgrabungen zeigten eine ganze Abfolge. Zuerst kam eine hölzerne Kapelle aus dem frühen 11. Jahrhundert, dann eine kleine Steinkirche, die später im selben Jahrhundert entstand, und schließlich um 1100 eine große Rotunde von etwa zwölfeinhalb Metern Durchmesser, eine der größten romanischen Rotunden, die je in Böhmen gefunden wurden. Ihr Boden war mit verzierten Reliefkacheln ausgelegt, die geometrische Muster, Pflanzen, Tiere und Figuren zeigten, darunter Daniel in der Löwengrube. Die heutige Kirche, die vierte an diesem Ort, wurde um 1180 erbaut. 1905 legten Restauratoren in ihrer Apsis seltene mittelalterliche Wandmalereien frei: Christus in der Herrlichkeit mit einem Zug von Aposteln aus der Zeit um 1230 und einen Zyklus von Szenen aus dem Leben der Jungfrau Maria aus der Mitte des 13. Jahrhunderts, einer der ältesten seiner Art in Böhmen. In den Hussitenkriegen brannte die Kirche ab und wurde danach repariert; die Jahreszahl 1439, eingeschnitzt im Dachstuhl, erinnert an diese Arbeiten.
+
+🎁 Bonus: Unter dem Boden dieser stillen Vorstadtkirche liegen drei ältere Bauten, darunter eine Rotunde, die zu ihrer Zeit eine der größten im Land war. Ein Teil der bedeutendsten mittelalterlichen Architektur Prags liegt buchstäblich unter den Füßen verborgen.`,
     },
   },
   {
@@ -16528,6 +17683,11 @@ Památník, odhalený 17. června 2014, má podobu dvoumetrového bronzového Ok
 纪念碑于2014年6月17日揭幕，主体是一尊两米高的青铜"展翼雄狮"，由英国雕塑家科林·斯波福思创作，在霍尔尼卡尔纳的铸造厂浇铸而成。圆形花岗岩基座的造型呼应了捷克斯洛伐克空军的机徽，基座周围2018年加装的铆接金属板上，刻着1940年至1945年间在英国皇家空军服役的全部2507名捷克斯洛伐克军人与地勤人员的姓名，其中约五分之一未能活着看到战争结束。他们中许多人隶属参加不列颠空战的捷克斯洛伐克第310、311、312中队。这座纪念碑的建造经费几乎全部（99%）来自旅居捷克与斯洛伐克的英国侨民社区，共募得约三百万克朗，由温斯顿·丘吉尔的外孙尼古拉斯·索姆斯爵士主持揭幕，现场还有九位在世的捷克斯洛伐克皇家空军老兵见证。它最黑暗的一页发生在1948年二月政变之后：这些曾在西方为自由而战的飞行员，仅仅因为曾在国外服役，就遭到共产党政权的逮捕、降级和监禁。
 
 🎁 彩蛋：揭幕仪式最后，一架喷火战斗机以捷克斯洛伐克王牌飞行员奥托·斯米克的涂装完成致敬飞行。斯米克在英国皇家空军服役中活过了整场战争，却在1946年的一次飞行事故中丧生，这是嵌在宏大纪念之中的一份精准而细腻的致意。`,
+      de: `Reisender, Sie sind am Denkmal für die tschechoslowakischen RAF-Flieger angekommen, enthüllt am Ufer am Klárov unterhalb der Prager Burg. Dies ist kein Ort für Scherze. Es ehrt über zweitausend Männer und Frauen, die ihre Heimat verließen, um am Himmel über Großbritannien gegen den Faschismus zu kämpfen, und von denen viele nur nach Hause kamen, um dafür bestraft zu werden.
+
+Das am 17. Juni 2014 enthüllte Denkmal hat die Gestalt eines zwei Meter hohen bronzenen Geflügelten Löwen, geschaffen vom britischen Bildhauer Colin Spofforth und gegossen in einer Gießerei in Horní Kalná. Sein runder Granitsockel greift das Kokardenabzeichen der tschechoslowakischen Luftwaffe auf, und genietete Tafeln an seinem Fuß, 2018 hinzugefügt, tragen die Namen aller 2.507 tschechoslowakischen Fliegerinnen und Flieger, die zwischen 1940 und 1945 in der RAF dienten; etwa ein Fünftel von ihnen überlebte den Krieg nicht. Viele flogen in den tschechoslowakischen Staffeln (310, 311 und 312), die in der Luftschlacht um England kämpften. Finanziert fast vollständig (zu 99 Prozent) von der britischen Gemeinschaft in Tschechien und der Slowakei, die rund drei Millionen Kronen sammelte, wurde das Denkmal von Sir Nicholas Soames enthüllt, einem Enkel Winston Churchills, vor einer Menge, zu der neun noch lebende tschechoslowakische RAF-Veteranen gehörten. Sein dunkelstes Kapitel begann nach dem Februar 1948: Viele eben dieser Flieger, die im Westen für die Freiheit gekämpft hatten, wurden vom kommunistischen Regime verhaftet, degradiert und eingesperrt, nur weil sie im Ausland gedient hatten.
+
+🎁 Bonus: Die Enthüllungsfeier endete mit dem Überflug einer Spitfire in den Farben von Otto Smik, einem tschechoslowakischen Jagdflieger-Ass, der den Krieg in der RAF überlebte, nur um 1946 bei einem Flugunfall ums Leben zu kommen: eine kleine, genaue Ehrung, eingefügt in eine viel größere.`,
     },
   },
 
@@ -16622,6 +17782,11 @@ Roku 1704 postavil rychtář nad hřbitovem obětí moru z roku 1680 zvonici na 
 1704年，村长在1680年瘟疫死者的墓地上建了一座钟楼，感谢瘟疫结束。礼拜堂本身建于1755年，是一座朴素的巴洛克建筑，东端呈圆弧形，上面有一座小钟塔。1786年在约瑟夫改革中被关闭后日渐破败，直到19世纪初当地一位磨坊主买下并修缮了它。后来由布拉格埃毛斯修道院的本笃会士照管，直到1942年盖世太保把他们赶走。2020年礼拜堂转归苏赫多尔区，区里修复了屋顶、天花板和外墙。
 
 🎁 彩蛋：在最近的修复中，修复师们在后来的灰泥层下面发现了原有的圣人壁画和彩绘的建筑图案。一座小小的乡村礼拜堂，竟然藏了好几代人的秘密。`,
+      de: `Die Wenzelskapelle in Suchdol ist eine kleine Barockkapelle im alten Dorfkern von Suchdol am nordwestlichen Rand Prags. Sie ging aus einem Dank nach einer Pestepidemie hervor und hat bei ihrer jüngsten Restaurierung alte, an ihren Wänden verborgene Malereien preisgegeben.
+
+1704 errichtete der Dorfrichter über einem Friedhof für die Opfer der Pest von 1680 einen Glockenturm, zum Dank für das Ende der Epidemie. Die Kapelle selbst entstand 1755 als schlichter Barockbau mit rundem Ostabschluss und kleinem Dachreiter. 1786 wurde sie im Zuge der Reformen Josephs II. geschlossen und verfiel, bis ein örtlicher Müller sie Anfang des 19. Jahrhunderts kaufte und instand setzte. Später kümmerten sich die Benediktiner des Prager Emmausklosters um sie, bis die Gestapo sie 1942 vertrieb. 2020 ging die Kapelle an den Stadtteil Suchdol über, der Dach, Decke und Fassade restaurierte.
+
+🎁 Bonus: Bei der jüngsten Restaurierung legten Restauratoren unter späteren Putzschichten originale Wandmalereien von Heiligen und gemalter Architektur frei. Eine kleine Dorfkapelle hatte also über Generationen ein Geheimnis gehütet.`,
     },
   },
 
@@ -16652,6 +17817,11 @@ Podle pověsti, kterou vypráví kronikář Václav Hájek ze 16. století, tu r
 按照16世纪编年史家瓦茨拉夫·哈耶克讲的传说，992年博莱斯拉夫二世公爵在一位传教神父被异教贵族杀害的地方建了一座教堂，可哈耶克是出了名的不靠谱。有确凿记载的教堂最早见于1318年，建在罗马式地基上。圣法比安和圣塞巴斯蒂安共享1月20日这个节日，人们常向他们祈求免受瘟疫之害。胡斯战争之后，这里由饼酒同领派的神父主持，17世纪天主教复兴时期教堂得到修缮。到19世纪初，旧教堂又潮又暗又小，于是在1842年被拆除，由营造师卡雷尔·布鲁斯塔以古典主义风格重建，祭坛画出自约瑟夫·沃伊捷赫·赫利赫之手。新教堂在1844年祝圣。从1996年起由加尔默罗会照管。
 
 🎁 彩蛋：重建让教堂的容量翻了一倍还多：旧教堂能容纳约250到300人，新教堂能容纳600多人。利博茨人口增长很快，村子需要地方。`,
+      de: `Die St.-Fabian-und-Sebastian-Kirche ist die Dorfkirche des alten Liboc in Prag 6, ein ruhiger klassizistischer Bau aus den 1840er-Jahren, der auf viel älteren Fundamenten steht.
+
+Einer Legende des Chronisten Václav Hájek aus dem 16. Jahrhundert zufolge gründete Herzog Boleslaw II. hier 992 eine Kirche an der Stelle, an der ein heidnischer Adliger einen Missionspriester getötet hatte, doch Hájek ist berüchtigt unzuverlässig. Sicher belegt ist die Kirche erstmals 1318, auf romanischen Fundamenten. Die Heiligen Fabian und Sebastian teilen sich einen Festtag am 20. Januar und wurden vielerorts gegen die Pest angerufen. Nach den Hussitenkriegen wirkten hier utraquistische Priester, und im 17. Jahrhundert wurde die Kirche im Zuge der Rekatholisierung erneuert. Anfang des 19. Jahrhunderts war die alte Kirche feucht, dunkel und zu klein, also wurde sie 1842 abgerissen und vom Baumeister Karel Brusta im klassizistischen Stil neu errichtet, mit einem Altarbild von Josef Vojtěch Hellich. Die neue Kirche wurde 1844 geweiht. Seit 1996 wird sie von den Karmeliten betreut.
+
+🎁 Bonus: Mit dem Neubau wuchs die Kirche auf mehr als das Doppelte: In die alte passten etwa 250 bis 300 Menschen, in die neue über 600. Liboc wuchs schnell, und das Dorf brauchte Platz.`,
     },
   },
 
@@ -16717,6 +17887,11 @@ Práce na štole začaly roku 1603 za císaře Rudolfa II. jako pokračování s
 坑道在1603年鲁道夫二世皇帝在位时动工，是对16世纪中叶一座更早的供水工程的延伸。隧道长约293米，用坚硬的烧砖砌成，要沿着砂岩台阶的螺旋楼梯下去。1930年，约热·普列赤涅克担任布拉格城堡建筑师、主持城堡修缮期间，在坑道上方加建了一座别具一格的入口建筑，它的檐口、圆窗和清水砖墙让人想起普列赤涅克一派的风格。隧道从没实现它原本的用途：把水一路引到城堡的计划被放弃了，水转而流向鲁济涅的一座小水厂，为周边供应饮用水，一直到1974年。坑道和它的入口建筑都是受保护的文物。
 
 🎁 彩蛋：“斯韦特卢什卡”在捷克语里是“萤火虫”的意思。夏天的傍晚，在星形猎苑的树林里从这座小小的入口建筑旁走过，你会觉得这个名字再贴切不过。`,
+      de: `Der Wasserstollen Světluška ist ein alter Wassertunnel, versteckt in den Wäldern des Wildgeheges Hvězda in Liboc, Teil des historischen Systems, das Wasser zur Prager Burg bringen sollte. Sein kleines Eingangsgebäude aus Ziegeln steht etwa 200 Meter vom Lustschloss Hvězda entfernt.
+
+Die Arbeiten am Stollen begannen 1603 unter Kaiser Rudolf II. als Erweiterung einer älteren Wasserleitung aus der Mitte des 16. Jahrhunderts. Der Tunnel ist etwa 293 Meter lang, mit hart gebrannten Ziegeln ausgemauert und über eine Wendeltreppe mit Sandsteinstufen zu erreichen. 1930, während der Erneuerung der Prager Burg, als Jože Plečnik ihr Architekt war, kam darüber ein markantes Eingangsgebäude hinzu, dessen Gesims, Rundfenster und unverputztes Mauerwerk an den Stil von Plečniks Kreis erinnern. Seinen ursprünglichen Zweck hat der Tunnel nie erfüllt: Der Plan, sein Wasser bis zur Burg zu leiten, wurde aufgegeben, und stattdessen floss es in ein kleines Wasserwerk in Ruzyně, das die Umgebung bis 1974 mit Trinkwasser versorgte. Der Stollen und sein Eingangsgebäude stehen unter Denkmalschutz.
+
+🎁 Bonus: „Světluška“ heißt auf Tschechisch „Glühwürmchen“. Geht man an einem Sommerabend in den Wäldern von Hvězda an dem kleinen Eingangsgebäude vorbei, wirkt der Name genau richtig.`,
     },
   },
 
@@ -16747,6 +17922,11 @@ Klášter se stavěl od roku 1663 podle návrhu architekta Carla Lurága a řeho
 修女院从1663年起按建筑师卡洛·卢拉戈的设计建造，修女们在1671年搬了进来。1918年捷克斯洛伐克独立后，新国家需要办公场所，由部长阿洛伊斯·拉辛领导的财政部取得了这座修女院；修女们在1919年迁出，财政部从20年代初起就设在这里。1928年，建筑师弗朗蒂谢克·罗伊特加建了一座带气派门厅的新楼。纳粹占领期间，财政部职员中形成了一个抵抗小组，它的领导人弗朗蒂谢克·比尔格后来在1945年5月的布拉格起义中发挥了重要作用，门厅里有一块纪念牌记着这段往事。
 
 🎁 彩蛋：财政部每年向公众开放一天，参观者可以走一走老修道院的回廊和厅堂。这大概是普通人唯一一次满怀期待地去财政部，为的是看看美丽的东西，而不是去交钱。`,
+      de: `Das Finanzministerium in der Letenská auf der Kleinseite arbeitet in einem ehemaligen Kloster der Unbeschuhten Karmelitinnen aus dem 17. Jahrhundert. Hinter seinen barocken Mauern, wo einst Nonnen in strenger Klausur lebten, wird heute der Staatshaushalt vorbereitet.
+
+Das Kloster wurde ab 1663 nach Plänen des Architekten Carlo Lurago gebaut, und 1671 zogen die Nonnen ein. Nachdem die Tschechoslowakei 1918 unabhängig geworden war, brauchte der neue Staat Amtsräume, und das Finanzministerium unter Minister Alois Rašín erwarb das Kloster; die Schwestern zogen 1919 aus, und seit Anfang der 1920er-Jahre ist das Ministerium hier. 1928 fügte der Architekt František Roith einen Erweiterungsbau mit einer repräsentativen Eingangshalle hinzu. Während der NS-Besatzung bildete sich unter den Mitarbeitern des Ministeriums eine Widerstandsgruppe, deren Anführer František Bürger später eine wichtige Rolle im Prager Aufstand im Mai 1945 spielte, woran eine Gedenktafel in der Eingangshalle erinnert.
+
+🎁 Bonus: Einmal im Jahr öffnet das Ministerium seine Türen für die Öffentlichkeit, und Besucher können durch die Kreuzgänge und Säle des alten Klosters gehen. Es ist vielleicht der einzige Tag, an dem gewöhnliche Leute ins Finanzministerium kommen in der Hoffnung, etwas Schönes zu sehen, statt etwas zu bezahlen.`,
     },
   },
 
@@ -16807,6 +17987,11 @@ Ve 20. letech 17. století založil Albrecht z Valdštejna, nesmírně bohatý v
 17世纪20年代，三十年战争中统率帝国军队、富可敌国的阿尔布雷希特·冯·华伦斯坦，在他的新宫殿旁边修建了这座花园。他请来当时最出色的青铜雕塑家之一、曾任鲁道夫二世宫廷艺术家的阿德里安·德·弗里斯，用神话题材的雕塑把花园填满，其中就有这组赫拉克勒斯大战巨龙的群像。这些原件没有一件留在布拉格。1648年，战争的最后几个月，瑞典军队攻占了小城和布拉格城堡，把大量艺术品当作战利品运走，德·弗里斯的青铜像也在其中。它们被运到瑞典，安放在斯德哥尔摩附近的卓宁霍姆宫。你今天在花园里看到的雕像是20世纪初制作的复制品。
 
 🎁 彩蛋：卓宁霍姆宫如今拥有世界上最大的德·弗里斯青铜像收藏之一，大部分是从布拉格抢去的。赫拉克勒斯还在和他的龙搏斗，只是比他出发的地方往北挪了一千公里。`,
+      de: `Der Brunnen „Herkules im Kampf mit dem Drachen“ steht im Wallenstein-Garten auf der Kleinseite und gehört zu einer Reihe von Bronzeskulpturen, die diesen prächtigen Barockgarten schmücken. Er sieht aus wie ein Original, aber das echte steht seit fast vierhundert Jahren in Schweden.
+
+In den 1620er-Jahren legte Albrecht von Wallenstein, der ungeheuer reiche Oberbefehlshaber der kaiserlichen Heere im Dreißigjährigen Krieg, diesen Garten neben seinem neuen Palais an. Er beauftragte Adriaen de Vries, einen der besten Bronzebildhauer der Zeit und früheren Hofkünstler Rudolfs II., ihn mit mythologischen Skulpturen zu füllen, darunter diese Gruppe des Herkules im Kampf mit einem Drachen. Keines der Originale blieb in Prag. 1648, in den letzten Kriegsmonaten, eroberten schwedische Truppen die Kleinseite und die Prager Burg und schleppten eine riesige Menge Kunst als Beute fort, darunter die Bronzen von de Vries. Sie kamen nach Schweden und wurden im Schloss Drottningholm bei Stockholm aufgestellt. Die Statuen, die man heute im Garten sieht, sind Kopien aus dem frühen 20. Jahrhundert.
+
+🎁 Bonus: Drottningholm besitzt heute eine der größten Sammlungen von Bronzen Adriaen de Vries' weltweit, die meisten davon aus Prag geraubt. Herkules kämpft dort immer noch mit seinem Drachen, nur tausend Kilometer weiter nördlich als dort, wo er angefangen hat.`,
     },
   },
 
@@ -16837,6 +18022,11 @@ The Czech-Argentine artist Federico Díaz unveiled the work in 2021. It was made
 捷克-阿根廷艺术家费德里科·迪亚斯在2021年揭幕了这件作品。它用超高性能混凝土制成，采用的是他的工作室与So Concrete公司共同开发的机器人技术，光是把工艺调到位就花了将近两年。项目由卡雷尔·科马雷克家族基金会出资。迪亚斯把这块参差、分层的造型设计得让人联想到布拉格这一带地下的页岩和岩层，名字则暗指一条曾经从这里向城西群山攀升的古道。
 
 🎁 彩蛋：因为表面是由机械臂一层层堆出来的，而不是用普通模具浇筑的，凑近看能在混凝土上看到细密规则的波纹，那是一层一层造出它的机器留下的指纹。`,
+      de: `Na Horu („Zum Hügel hin“) ist eine riesige Betonskulptur von Federico Díaz vor dem Zentrum Bořislavka an der Evropská-Straße, wo Dejvice auf Veleslavín trifft. Rund siebeneinhalb Meter hoch und etwa 57 Tonnen schwer, sieht sie aus wie ein geschichteter Felsblock, der aus dem Pflaster hervorgebrochen ist.
+
+Der tschechisch-argentinische Künstler Federico Díaz enthüllte das Werk 2021. Es wurde aus ultrahochfestem Beton mithilfe einer Robotertechnik gefertigt, die sein Studio gemeinsam mit der Firma So Concrete entwickelt hatte, und das Verfahren auszufeilen dauerte fast zwei Jahre. Finanziert wurde das Projekt von der Stiftung der Familie Karel Komárek. Díaz gestaltete die zerklüftete, geschichtete Form so, dass sie an die Schiefer- und Gesteinsschichten unter diesem Teil Prags erinnert, und der Name spielt auf die alte Straße an, die hier einst zu den Hügeln westlich der Stadt hinaufführte.
+
+🎁 Bonus: Weil die Oberfläche von einem Roboterarm aufgebaut und nicht in einer gewöhnlichen Form gegossen wurde, sieht man bei genauem Hinsehen ein feines, regelmäßiges Wellenmuster auf dem Beton, den Fingerabdruck der Maschine, die ihn Schicht für Schicht geschaffen hat.`,
     },
   },
 
@@ -16897,6 +18087,11 @@ Hotel byl plánován v posledních letech komunistického režimu a vybrán v ar
 酒店是在共产党政权的最后几年规划的，通过建筑设计竞赛选定方案，设计由斯洛伐克建筑师杜尚·比斯特里茨基主持。这栋大楼有约四百间客房，还有一个在当时规模异常大的会议中心，它靠近胜利广场一带的使馆区，又在去机场的路上，名字由此而来。酒店前有一座喷泉，上面的雕塑出自米哈尔·乌赫尔之手，是他为父亲、雕塑家鲁道夫·乌赫尔所作的致敬。此后几十年，酒店先后成为国际酒店集团的一员。
 
 🎁 彩蛋：在一个政权下规划、在另一个政权下开业的外交官酒店，迎来了革命后布拉格最早的几批西方商人和外国代表团，在整个国家打开大门的时候，它也正好打开了自己的门。`,
+      de: `Das Hotel Diplomat an der Evropská-Straße in Dejvice öffnete 1990, genau in dem Moment, als sich Prag der Welt öffnete. Es war eines der ersten großen Hotels der Stadt, das nach internationalem Standard gebaut wurde, gedacht für ausländische Delegationen, Kongresse und Geschäftsreisende.
+
+Das Hotel wurde in den letzten Jahren des kommunistischen Regimes geplant und über einen Architekturwettbewerb ausgewählt; die Planung leitete der slowakische Architekt Dušan Bystrický. Sein großes Gebäude hat rund vierhundert Zimmer und ein für seine Zeit ungewöhnlich großes Kongresszentrum, und seine Lage nahe dem Diplomatenviertel um das Vítězné náměstí und an der Straße zum Flughafen erklärt seinen Namen. Vor dem Hotel steht ein Brunnen mit einer Skulptur von Michal Uher, geschaffen als Hommage an seinen Vater, den Bildhauer Rudolf Uher. In den folgenden Jahrzehnten wurde das Hotel Teil internationaler Hotelgruppen.
+
+🎁 Bonus: Unter einem Regime geplant und unter einem anderen eröffnet, empfing das Diplomat einige der allerersten Wellen westlicher Geschäftsreisender und ausländischer Delegationen im Prag nach der Revolution, ein Hotel, das seine Türen genau dann öffnete, als das ganze Land es tat.`,
     },
   },
 
@@ -16963,6 +18158,13 @@ Podél Evropské, dlouhé silnice z centra na letiště, v posledních letech vy
 沿着欧洲大街，这条从市中心通往机场的长路，近年来冒出了一整排新的办公楼、商店和公寓，正在把这一段逐渐变成一个新的城区。
 
 🎁 彩蛋：虽然坐落在布拉格6区最繁忙的办公街道之一，这组建筑里有很大一部分被一家教育公司占用了。所以这些玻璃楼里装着的，学生和电子表格一样多。`,
+      de: `AFI Vokovice ist ein Paar moderner Bürogebäude an der Evropská-Straße, wo der Bürokorridor von Dejvice in die ruhigeren Viertel Vokovice und Veleslavín übergeht. Fertiggestellt wurden sie 2018, entworfen mit einem starken Augenmerk auf Energieeffizienz.
+
+Entwickelt wurde der Komplex von AFI Europe, entworfen vom Büro DAM architekti. Er besteht aus einem sechs- und einem achtgeschossigen Gebäude mit gemeinsamer Tiefgarage und insgesamt rund 16.700 Quadratmetern Bürofläche. Beide Gebäude erhielten eine Vorzertifizierung nach LEED Platinum, der höchsten Stufe des internationalen Bewertungssystems für grüne Gebäude, und ihre Fassaden wurden so gestaltet, dass sie einander über das gemeinsame Grundstück hinweg antworten. Sie stehen nahe der Metrostation Nádraží Veleslavín, von der auch der Bus zum Flughafen abfährt.
+
+Entlang der Evropská, der langen Straße vom Zentrum zum Flughafen, ist in den letzten Jahren eine ganze Reihe neuer Büros, Geschäfte und Wohnungen entstanden, die diesen Abschnitt nach und nach in ein neues Stadtviertel verwandeln.
+
+🎁 Bonus: Obwohl der Komplex an einer der belebtesten Bürostraßen von Prag 6 steht, hat ein Bildungsunternehmen einen großen Teil davon bezogen. Diese Glasbauten sind also ebenso voller Studierender wie voller Tabellenkalkulationen.`,
     },
   },
 
@@ -17023,6 +18225,11 @@ Dům vznikl v první třetině 17. století a později byl barokně upraven. Jeh
 房子建于17世纪前三分之一，后来做过巴洛克式改动。几百年来它的招牌名称略有变化，有时记作“小白靴”，有时记作“白色九柱戏瓶”。从60年代直到2002年去世，深受喜爱的捷克女演员斯拉夫卡·布季诺娃一直住在这里。她去世后，遗产纠纷拖了很久，2002年的洪水又淹坏了底层，房子日渐破败。2011年，摩拉维亚的鲁道夫·耶利内克酒厂买下了它，进行了彻底翻修。如今底层是商店和一个介绍捷克水果白兰地的小展览，可以品酒，楼上还有一套公寓仍有人住。
 
 🎁 彩蛋：几十年来，人们记住这栋房子靠的是它那位有名的住户，而不是门上的招牌。如今靴子重新成了主角，游客们跑来喝李子白兰地的地方，正是一位深受喜爱的女演员曾经的家。`,
+      de: `Das Haus zum Weißen Stiefel steht in der Straße U Lužického semináře auf der Kleinseite, ein paar Schritte von der Karlsbrücke entfernt. Es ist ein Renaissance-Bürgerhaus mit einer bunten jüngeren Geschichte, und heute beherbergt es den Hauptladen und ein kleines Museum eines tschechischen Herstellers von Obstbränden.
+
+Das Haus entstand im ersten Drittel des 17. Jahrhunderts und wurde später barock umgestaltet. Sein Hauszeichen änderte sich im Lauf der Jahrhunderte ein wenig; zeitweise ist es als Weißes Stiefelchen oder Weißer Kegel verzeichnet. Von den 1960er-Jahren bis zu ihrem Tod 2002 wohnte hier die beliebte tschechische Schauspielerin Slávka Budínová. Nach ihrem Tod folgte ein langer Erbstreit, das Hochwasser von 2002 beschädigte das Erdgeschoss, und das Haus verfiel. 2011 kaufte es die mährische Brennerei Rudolf Jelínek, die es gründlich sanierte. Heute gibt es im Erdgeschoss einen Laden und eine kleine Ausstellung über tschechische Obstbrände mit Verkostungen, während eine Wohnung oben noch bewohnt ist.
+
+🎁 Bonus: Jahrzehntelang kannte man das Haus eher unter dem Namen seiner berühmten Mieterin als unter seinem Hauszeichen. Jetzt steht der Stiefel wieder im Rampenlicht, und Besucher kommen auf einen Sliwowitz dorthin, wo einst eine beliebte Schauspielerin lebte.`,
     },
   },
 
@@ -17053,6 +18260,11 @@ Navrhli ji architekti Pavel Štěch a Zdeněk Volmann z Vojenského projektovéh
 大楼由军事设计院的建筑师帕维尔·什特赫和兹德涅克·沃尔曼设计，1985年起在何塞·马蒂街动工，这块地直到60年代末还是花园。它原本要给附近的政治大学的学生住，当地人管那所学校叫“沃科维采的索邦”。1989年共产主义倒台时，楼还没完工。布拉格经济大学在1991年把它建完，用于博士和管理学教育；后来由布拉格三所大学共同管理，直到2015年查理大学成为唯一业主，并在2015年至2019年间进行了改造。多切面的阳台和窗户贴着陶瓷面砖，和德伊维茨卡地铁站的很像。
 
 🎁 彩蛋：如今的水晶中心有约600张床位、教室、会议厅和一座大学藏书库，同时照旧作为三星级酒店对所有人开放。一栋原本用来培养政权理论家的大楼，现在住的主要是游客和来访学者。`,
+      de: `Das Hotel Krystal in Veleslavín ist ein facettierter Betonbau, der als Wohnheim der kommunistischen Ära begonnen wurde, beim Sturz des Regimes noch unvollendet war und schließlich zum Universitätszentrum und Hotel wurde. Seine kantigen Balkone geben ihm das Aussehen eines Kristalls und damit auch den Namen.
+
+Entworfen haben ihn die Architekten Pavel Štěch und Zdeněk Volmann vom Militärischen Projektinstitut, gebaut wurde er ab 1985 in der Straße José Martího, auf Grund, auf dem bis Ende der 1960er-Jahre Gärten lagen. Er sollte Studenten der nahen Hochschule für Politik beherbergen, die die Einheimischen „Sorbonne von Vokovice“ nannten. Als 1989 der Kommunismus fiel, war das Gebäude noch nicht fertig. Die Prager Wirtschaftsuniversität stellte es 1991 für Doktoranden- und Managementstudien fertig; später betrieben es drei Prager Hochschulen gemeinsam, bis 2015 die Karls-Universität alleinige Eigentümerin wurde und es zwischen 2015 und 2019 umbaute. Die facettierten Balkone und Fenster sind mit Keramikfliesen verkleidet, ähnlich denen der Metrostation Dejvická.
+
+🎁 Bonus: Das heutige Centrum Krystal hat rund 600 Betten, Seminarräume, einen Konferenzsaal und ein Büchermagazin der Universität und läuft weiterhin als Drei-Sterne-Hotel, das allen offensteht. In einem Gebäude, das die Ideologen des Regimes ausbilden sollte, wohnen heute vor allem Touristen und Gastwissenschaftler.`,
     },
   },
 
@@ -17140,6 +18352,11 @@ Centrum se otevřelo roku 2007 v Zamenhofově ulici v obchodní zóně na okraji
 中心在2007年开在扎门霍夫街，位于城市边缘的一片商业区，逐渐发展成了全国同类中最大的一家。它是一条低矮的露天购物街，有咖啡馆和餐馆，建造的目的是卖货而不是摆排场。除了时装和运动品牌，这里还有卖捷克玻璃和瓷器的店。来这里的主要是换季前来囤货的本地人，还有那些发现从地铁站坐一小段公交车过来很划算的游客。
 
 🎁 彩蛋：和布拉格的大多数名胜不同，时尚奥特莱斯背后没有中世纪的围城、殉道的圣人或闹鬼的城堡，只有一桩直截了当的划算买卖。有时候，一座城市里最有用的发现不是传说，而是一排好折扣。`,
+      de: `Das Fashion Arena Prague Outlet in Štěrboholy am östlichen Stadtrand von Prag ist das größte Outlet-Center Tschechiens. Rund zweihundert tschechische und internationale Marken verkaufen hier Kleidung, Schuhe und Wohnaccessoires aus der letzten Saison zu reduzierten Preisen.
+
+Das Center wurde 2007 in der Zamenhofova-Straße eröffnet, in einem Gewerbegebiet am Stadtrand, und ist nach und nach zum größten seiner Art im Land gewachsen. Es ist als niedrige Einkaufsstraße unter freiem Himmel mit Cafés und Restaurants angelegt, gebaut, um Ware loszuwerden, nicht um zu beeindrucken. Neben Mode- und Sportmarken gibt es auch Geschäfte mit tschechischem Glas und Porzellan. Es zieht vor allem Einheimische an, die sich vor einer neuen Saison eindecken, und Besucher, die entdeckt haben, dass sich eine kurze Busfahrt von der Metro durchaus lohnen kann.
+
+🎁 Bonus: Anders als die meisten Prager Sehenswürdigkeiten hat die Fashion Arena keine mittelalterliche Belagerung, keinen Märtyrerheiligen und keine Spukburg vorzuweisen, nur ein schlichtes Schnäppchen. Manchmal ist die nützlichste Entdeckung in einer Stadt keine Legende, sondern ein guter Ständer mit reduzierter Ware.`,
     },
   },
 
@@ -17278,6 +18495,11 @@ Navrhl ji architekt Josef Rosipal a otevřena byla roku 1913 jako pražský měs
 大楼由建筑师约瑟夫·罗西帕尔设计，1913年作为布拉格市立孤儿院启用。它朴素得近乎严峻的立面，有大窗户、贯穿两层楼的浅壁柱，以及用当时还很少见的钢筋混凝土撑起的平屋顶，遵循的是一战前夕从维也纳传来的那种严格、无装饰的风格，有意告别新艺术运动的繁复装饰。罗西帕尔英年早逝于1914年，这栋楼是他生前看到完工的少数作品之一。它在截然不同的政权下几十年如一日地履行着慈善职能，到20世纪末被改造为政府办公之用。从1999年起它是文化部的主要办公地，至今仍有几个司局在这里办公。
 
 🎁 彩蛋：一栋为收留无家可归的孩子而设计的楼，如今参与决定哪些剧院、博物馆和电影能得到国家资助。布拉格的官僚版图，层次之丰富一点不输它的城堡。`,
+      de: `In diesem strengen frühmodernen Gebäude nahe der Prager Burg sitzen Büros des Kulturministeriums. Den größten Teil seines ersten Jahrhunderts kümmerte es sich allerdings um Waisenkinder statt um Förderanträge.
+
+Entworfen wurde es vom Architekten Josef Rosipal, eröffnet 1913 als Städtisches Waisenhaus von Prag. Seine schlichte, fast karge Fassade mit großen Fenstern, flachen Pilastern über beide Geschosse und einem Flachdach auf damals noch ungewöhnlichem Stahlbeton folgt dem strengen, schmucklosen Stil, der kurz vor dem Ersten Weltkrieg aus Wien kam, eine bewusste Abkehr vom Ornament des Jugendstils. Rosipal starb jung, 1914, und dieses Gebäude ist eines der wenigen, deren Fertigstellung er noch erlebte. Seine wohltätige Aufgabe erfüllte es jahrzehntelang unter sehr unterschiedlichen Regimen, und Ende des 20. Jahrhunderts wurde es für die Staatsverwaltung umgebaut. Ab 1999 diente es als Hauptsitz des Kulturministeriums, und mehrere seiner Abteilungen arbeiten noch heute hier.
+
+🎁 Bonus: Ein Gebäude, das als Zuflucht für Kinder ohne Familie entworfen wurde, entscheidet heute mit, welche Theater, Museen und Filme staatliche Förderung bekommen. Prags Behördengeografie kann genauso vielschichtig sein wie seine Burgen.`,
     },
   },
 
@@ -17632,6 +18854,11 @@ Centrum postavila rakouská skupina SPAR a otevřelo se 25. září 2002 s hyper
 中心由奥地利SPAR集团开发，2002年9月25日开业，以环球大卖场和OBI家居建材超市为主力店，另有约七十家商店。2008年加建了一座有更多店铺的新商廊，中心有数千个停车位。2019年一家捷克开发商买下了它的多数股权。它和附近的时尚奥特莱斯一起，让什泰尔博霍利成了布拉格边缘最热闹的购物区之一。
 
 🎁 彩蛋：1757年5月6日，什泰尔博霍利周围的田野上发生了布拉格战役，这是七年战争中最血腥的战役之一，交战双方是腓特烈大帝的普鲁士军队和奥地利人。如今同一片田野上停满了汽车，推满了购物车。`,
+      de: `Der Europark ist ein großes Einkaufszentrum in Štěrboholy am östlichen Stadtrand Prags, eröffnet 2002. Er entstand rund um einen Hypermarkt und einen großen Baumarkt, umgeben von Dutzenden kleinerer Geschäfte, zu Beginn des Booms der Einkaufszentren auf der grünen Wiese rund um Prag.
+
+Entwickelt wurde das Zentrum von der österreichischen SPAR-Gruppe; eröffnet wurde es am 25. September 2002, mit einem Globus-Hypermarkt und einem OBI-Baumarkt als Ankermietern und rund siebzig weiteren Geschäften. 2008 kam ein neuer Galerieflügel mit weiteren Läden hinzu, und das Zentrum hat Tausende Parkplätze. 2019 kaufte ein tschechischer Projektentwickler die Mehrheit daran. Zusammen mit dem nahen Outlet Fashion Arena macht es Štěrboholy zu einem der belebtesten Einkaufsgebiete am Rand Prags.
+
+🎁 Bonus: Am 6. Mai 1757 waren die Felder um Štěrboholy Schauplatz der Schlacht bei Prag, einer der blutigsten Schlachten des Siebenjährigen Krieges, zwischen der preußischen Armee Friedrichs des Großen und den Österreichern. Heute stehen auf denselben Feldern Parkplätze und Einkaufswagen.`,
     },
   },
 
@@ -18666,6 +19893,13 @@ Sochařská výzdoba fasády přibývala postupně: v roce 1879 vytvořil deset 
 立面上的雕塑装饰是分阶段完成的：1879年，约瑟夫·瓦茨拉夫·米斯尔贝克（瓦茨拉夫广场那座骑马雕像的作者）雕刻了十尊名为"技术科学天才"的寓意人物像；1894年，安东宁·波普又添加了寓意"科学"与"劳动"的雕像。楼内，一道椭圆形楼梯穿过环绕着托斯卡纳式立柱的门厅拾级而上。这座建筑至今仍归属捷克技术大学（ČVUT），现设有机械工程与电机工程学院，并自1958年起被列为受保护的国家文化古迹。
 
 🎁 彩蛋：就连国家文化古迹也躲不过布拉格地铁的施工：附近B线地铁入口修建期间，这栋建筑的一楼曾遭受损坏，也就是说，这座19世纪的工程杰作，字面意义上被20世纪的另一项工程项目"钻"进了地基。`,
+      de: `Willkommen an der Ehemaligen Tschechischen Polytechnik, einem neorenaissancistischen Riesen am Karlsplatz, der einer Bibliothek in Venedig nachempfunden ist. Denn wenn man schon Ingenieure des 19. Jahrhunderts ausbildet, dann offenbar am besten an einem Ort, der eher nach einem Dogen als nach einem Professor aussieht.
+
+Der Landesausschuss des Königreichs Böhmen kaufte das Grundstück 1866, nachdem der zweisprachige Unterricht einige Jahre zuvor die tschechischen und deutschen Studenten der Polytechnik getrennt hatte. Der Architekt Ignác Vojtěch Ullmann setzte sich im Wettbewerb gegen einen einzigen Konkurrenten, Emanuel Ringhoffer, durch; seine fünfte eingereichte Variante wurde 1871 endlich genehmigt, nach dem Vorbild von Jacopo Sansovinos Markusbibliothek in Venedig. Gebaut wurde von 1871 bis 1875, und es entstand eine zweigeschossige Fassade mit fünfzehn Achsen, beherrscht von einem Mittelrisalit. Ursprünglich sollte sie mit einem benachbarten Barockbau verbunden werden, damit jede Sprachfakultät ihren eigenen Flügel hätte und beide sich Bibliothek und Museum teilten.
+
+Ihren bildhauerischen Schmuck bekam die Fassade schrittweise: zehn allegorische Figuren, die Genien der technischen Wissenschaften, 1879 von Josef Václav Myslbek gemeißelt (dem Schöpfer des Reiterstandbilds auf dem Wenzelsplatz), und 1894 dann Antonín Popps Allegorien von Wissenschaft und Arbeit. Drinnen steigt eine ovale Treppe durch ein Vestibül, das von toskanischen Säulen umringt ist. Das Gebäude gehört noch immer der Tschechischen Technischen Universität, beherbergt heute ihre Fakultäten für Maschinenbau und Elektrotechnik und steht seit 1958 als nationales Kulturdenkmal unter Schutz.
+
+🎁 Bonus: Selbst nationale Kulturdenkmäler sind vor der Prager Metro nicht sicher: Das Erdgeschoss wurde beim Bau des nahen Eingangs der Metrolinie B beschädigt. Diesem Paradestück der Ingenieurskunst des 19. Jahrhunderts wurde also buchstäblich ein Ingenieursprojekt des 20. Jahrhunderts hineingebohrt.`,
     },
   },
   {
@@ -18701,6 +19935,13 @@ Soudní síň zažila některé z nejdramatičtějších procesů českých děj
 这间法庭曾见证过波希米亚历史上一些最富戏剧性的审判：1839年，传奇大盗瓦茨拉夫·巴宾斯基曾在此受审；19世纪50年代，一批出版商与作家在所谓的"新闻审判"中被投入监狱；1894年，针对"青年会"的大规模政治审判，以颠覆罪判处了七十多名捷克青年民族主义者，其中包括后来的财政部长阿洛伊斯·拉辛和诗人斯坦尼斯拉夫·科斯特卡·诺伊曼。庭院里也不止一次执行过死刑，纳粹占领时期同样如此。
 
 🎁 彩蛋：这栋建筑至今仍是一座实际运作中的法院，现为布拉格市法院所在地。也就是说，今年在这里被判刑的被告，严格来说是站在同一个房间里，而这个房间，曾在两个截然不同的政权统治下，相隔八十年与一场世界大战，先后执行过死刑。`,
+      de: `Willkommen am Ehemaligen k. k. Strafgericht, einem Neorenaissance-Gerichtsgebäude am Karlsplatz, geschmückt mit steinernen Löwenmasken, verzierten Fensterrahmungen und Jugendstil-Frauenköpfen: eine seltsam elegante Verpackung für ein Haus, dessen Tagesgeschäft darin bestand, Menschen zu verurteilen, und in dessen Hof sie gelegentlich auch gleich hingerichtet wurden.
+
+Das Prager Strafgericht saß nach den Justizreformen Kaiser Josephs II. von 1784 zunächst im Neustädter Rathaus und erhielt dann zwischen 1806 und 1811 vom Baumeister Karl Schmidt eine klassizistische Auffrischung. Um 1900 wünschte sich das Gerichtspräsidium etwas Prächtigeres und beauftragte den Wiener Hofarchitekten Emil Förster. Sein deutsch-französischer Neorenaissance-Entwurf voller manieristischer Schnörkel nach Sebastiano Serlio entstand zwischen 1901 und 1903, ausgeführt von Alfons Wertmüller, auf einem Grundstück, das neun ältere Häuser verschluckte; in einem davon hatte einst der Physiker Christian Doppler gewohnt. Die fertige Ecke zum Karlsplatz trägt bis heute die Jahreszahl der Vollendung, MCMIII, unter einer Kugel auf einem Obelisken.
+
+Der Gerichtssaal erlebte einige der theatralischsten Prozesse Böhmens: 1839 stand hier der legendäre Räuber Václav Babinský, in den 1850er-Jahren wanderten in den „Presseprozessen“ eine ganze Reihe von Verlegern und Schriftstellern ins Gefängnis, und 1894 verurteilte der Massenprozess gegen die Omladina mehr als siebzig junge tschechische Nationalisten wegen Umsturzbestrebungen, darunter den späteren Finanzminister Alois Rašín und den Dichter Stanislav Kostka Neumann. Im Hof wurden mehr als einmal Hinrichtungen vollzogen, auch unter der NS-Besatzung.
+
+🎁 Bonus: Das Gebäude ist bis heute ein Gericht, Sitz des Stadtgerichts Prag. Wer hier in diesem Jahr verurteilt wird, steht also streng genommen im selben Raum, in dem unter zwei völlig verschiedenen Regimen Menschen hingerichtet wurden, acht Jahrzehnte und einen Weltkrieg voneinander entfernt.`,
     },
   },
   {
@@ -18864,6 +20105,13 @@ Po více než sto letech je sbor stále aktivní na adrese Korunní 60 a koná b
 一百多年过去，这个教会至今仍活跃于科伦尼大街60号，在当初为之而建的这片街区里，作为布拉格历史最悠久、持续运作至今的捷克兄弟福音教会堂会之一，继续举行礼拜。
 
 🎁 彩蛋：最终为这座教堂设计出新哥特式塔楼的建筑师安东宁·图雷克，几年后又设计了如今被称为"帕维隆"的维诺赫拉迪市场大厅。同一位建筑师，同一个街区，却是两种截然不同的"周日人潮"。`,
+      de: `Willkommen bei der Evangelischen Kirche der Böhmischen Brüder in Vinohrady, dem Beweis, dass Gemeinden, die warten können, am Ende belohnt werden: in diesem Fall nach rund zwei Jahrzehnten in einem geliehenen Schulzimmer, bevor man sie ein eigenes Dach bauen ließ.
+
+Die reformierte Gemeinde im rasant wachsenden Vorort Královské Vinohrady wurde 1889 offiziell gegründet, traf sich zunächst im Schulgebäude Na Smetance und ab 1892 in einem eigenen Bethaus. Erst am 11. September 1904 konnte sie zwei Bauplätze an der gerade entstehenden Korunní-Straße kaufen, und der Bau, geleitet vom Baumeister Antonín Dvořák, dem Kurator der Gemeinde, und ausgeführt vom Baumeister Matěj Blecha, begann nach Verzögerungen durch einen Nachbarn erst 1906 richtig. Das fertige Gebäude, vom Architekten Antonín Turek im neugotischen und Neorenaissance-Stil mit einem bescheidenen Turm entworfen, wurde am 25. März 1908 feierlich geweiht.
+
+Mehr als ein Jahrhundert später ist die Gemeinde in der Korunní 60 noch immer aktiv und hält Gottesdienste als eine der ältesten ununterbrochen bestehenden Gemeinden der Böhmischen Brüder in Prag, genau in dem Viertel, für das sie gebaut wurde.
+
+🎁 Bonus: Der Architekt, der dieser Gemeinde schließlich ihren neugotischen Turm schenkte, Antonín Turek, ist derselbe Mann, der wenige Jahre später die Markthalle von Vinohrady entwarf, die man heute als Pavilon kennt: ein Architekt, ein Viertel, zwei völlig verschiedene Arten von Sonntagspublikum.`,
     },
   },
   {
@@ -18899,6 +20147,13 @@ Stavebně se brána skládá z centrálního průjezdu lemovaného dvěma průch
 从结构上看，这座城门由中间的车行通道和两侧的行人通道组成，两旁还嵌有小型岗哨室。如今，这里设有维谢赫拉德的游客信息中心，也是通往地下暗堡的主入口，里面藏有多媒体展览以及隐藏在城墙深处的戈尔利采厅。
 
 🎁 彩蛋：关于维谢赫拉德建城传说的一切（利布谢公主的预言、王公贵族、捷克神话中的巨龙）都属于中世纪早期。唯独这座城门不是：它其实是一项19世纪的交通改善工程，恰好落在一片真正古老的土地上，这也许是这座充满神话色彩的山丘上，最"官僚主义"的一处存在。`,
+      de: `Willkommen am Cihelná-Tor, wörtlich dem „Ziegeltor“, dem unscheinbarsten Namen, den je ein Eingang der legendären Festung Wyschehrad bekommen hat, und doch dem Tor, durch das die meisten Besucher zuerst gehen.
+
+Das Tor wurde 1841 im Empirestil erbaut, auf Initiative des Prager Oberstburggrafen Karl Chotek, als Teil einer neuen Straße, die durch den Wyschehrad in Richtung Tábor gelegt wurde. Entworfen hatte es bereits 1835 der Militäringenieur Johann Weiss, und am 4. November 1841 wurde es zusammen mit der neuen Straße feierlich eröffnet. Es liegt im nördlichen Abschnitt der Wyschehrader Befestigung und führt von der Neustadt her in die Zitadelle, ungefähr an der Stelle, an der einst eines der zwei mittelalterlichen Tore der Festung stand.
+
+Baulich besteht das Tor aus einer mittleren Durchfahrt, flankiert von zwei Fußgängerdurchgängen, mit kleinen Wachstuben an den Seiten. Heute beherbergt es das Informationszentrum des Wyschehrad und dient als Haupteingang zu den Kasematten, einschließlich der Multimedia-Ausstellung und des in den Wällen verborgenen Gorlice-Saals.
+
+🎁 Bonus: Alles an der Gründungssage des Wyschehrad (Libussas Prophezeiung, Fürsten, Drachen der tschechischen Mythologie) ist frühmittelalterlich. Dieses Tor nicht: Es ist ein Verkehrsprojekt des 19. Jahrhunderts, das zufällig auf wirklich uraltem Boden steht, und damit vielleicht das Bürokratischste an einem ansonsten sagenumwobenen Hügel.`,
     },
   },
   {
@@ -18976,6 +20231,13 @@ Budova v následujících desetiletích značně zchátrala a znovu se otevřela
 此后数十年间，这座建筑逐渐破败，直到2009年一次全面修复完成后才重新开放，馆内那条19世纪的原始保龄球道也被精心复原。如今这里作为咖啡馆和活动场地运营，最多可容纳八百位宾客，从日常喝咖啡小憩到婚礼庆典无所不包，比起它最初主人的设想，如今的用途显然平民化了不少。
 
 🎁 彩蛋：馆内的保龄球道是对19世纪70年代庄园宾客所用球道的忠实复原，这大概让它有资格竞争布拉格现存历史最悠久的保龄球道。如果你在这里打了个"沟球"，那么恭喜，你正在延续一段长达一个半世纪、布拉格上流社会在这项运动上屡战屡败的悠久传统。`,
+      de: `Willkommen im Gartenpavillon Grébovka, einer Holzhalle aus den 1870er-Jahren, die dafür sorgte, dass die Gäste eines wohlhabenden Industriellen sich nie zwischen Wein, Schießstand und einer Partie Kegeln entscheiden mussten. Inzwischen wurde er zum öffentlichen Café herabgestuft, was ehrlich gesagt nach einer gerechteren Lösung für alle anderen klingt.
+
+Der Pavillon entstand zwischen den 1870er-Jahren und 1888 am Weinberghang, als Teil des privaten Anwesens, das sich ein Industrieller aus dem Hügel schneiden ließ, Teilhaber einer Kohle- und Eisenfirma, der seine Gäste offenbar in jeder nur denkbaren Richtung unterhalten wissen wollte. Er wurde als Vergnügungssaal im Garten konzipiert und mit Schießstand, Kegelbahn und Schachtischen ausgestattet, ein Stück unterhalb des prunkvolleren Weinberg-Gloriettes des Anwesens. Nach dem Tod des Besitzers kaufte die Stadt Prag Anfang des 20. Jahrhunderts das gesamte Anwesen und machte es zum öffentlichen Park, der heute seinen Namen trägt.
+
+In den folgenden Jahrzehnten verfiel das Gebäude, und erst nach einer umfassenden Restaurierung, die 2009 abgeschlossen wurde, öffnete es wieder, diesmal mit der originalen Kegelbahn aus dem 19. Jahrhundert, die im Inneren sorgfältig rekonstruiert wurde. Heute ist es Café und Veranstaltungsort mit Platz für bis zu achthundert Gäste, vom schnellen Kaffee bis zur Hochzeit, eine erheblich demokratischere Nutzung des Raums, als sein erster Besitzer sie je im Sinn hatte.
+
+🎁 Bonus: Die Kegelbahn im Inneren ist eine getreue Rekonstruktion jener, auf der die Gäste des Anwesens in den 1870er-Jahren spielten, und damit eine ernsthafte Anwärterin auf die älteste noch bestehende Kegelbahn-Tradition Prags. Wer hier also eine Rinne wirft, darf wissen, dass er anderthalb Jahrhunderte gut betuchten Prager Scheiterns an derselben Sportart fortsetzt.`,
     },
   },
   {
@@ -19116,6 +20378,11 @@ Zahrada roste, v obou smyslech slova, od podzimu 2014 a budovali ji záhon po z�
 花园从2014年秋天起一直在“生长”，无论是字面意思还是另一层意思，它是当地居民一块地一块地建起来的，而不是一下子剪彩开放的。这里有一小片果园、多年生花坛和一个观赏水塘，游乐设施则朴素得让人舒服：一张练平衡的绳网“蜘蛛网”、几个可以戏水的水槽，还有那张地面蹦床。它也是隔壁米科拉什·阿莱什小学的户外课堂，小小的天然圆形剧场和火塘边经常举办野餐、露天电影和其他聚会，把一块安静的绿地变成真正的街坊活动。
 
 🎁 彩蛋：地面蹦床是一种真实存在的游乐设施：弹跳网绷在一个下沉的坑上，和地面齐平。不用爬梯子，摔不着，家长也比看着那种架高的蹦床放心多了。`,
+      de: `Der Gemeinschaftsgarten Suchdol ist kein gepflegter Garten nach dem Motto „Rasen betreten verboten“. Er ist die Sorte, in der Kinder ausdrücklich dreckig werden, durch einen Weidentunnel krabbeln und auf einem in den Boden eingelassenen Trampolin hüpfen sollen. Nehmen Sie einen Snack mit: Hier lohnt es sich zu verweilen.
+
+Der Garten wächst, in beiden Bedeutungen des Wortes, seit Herbst 2014 und wurde von Anwohnern Beet für Beet aufgebaut statt auf einen Schlag eingeweiht. Es gibt einen kleinen Obstgarten, Staudenbeete und einen Zierteich, und die Spielgeräte sind erfrischend einfach: ein Spinnennetz aus Seilen zum Balancieren, Wasserrinnen zum Planschen und das Bodentrampolin. Außerdem dient der Garten der benachbarten Grundschule Mikoláš Aleš als Klassenzimmer im Freien, und in seinem kleinen natürlichen Amphitheater und an der Feuerstelle finden Picknicks, Freiluftkino und andere Treffen statt, die aus einem stillen grünen Fleck ein echtes Nachbarschaftsereignis machen.
+
+🎁 Bonus: Ein Bodentrampolin ist tatsächlich eine eigene Art von Spielgerät: Das Sprungtuch ist über eine eingelassene Grube gespannt, sodass es ebenerdig liegt. Keine Leiter, keine Fallhöhe und deutlich weniger elterliche Nervosität als bei der freistehenden Variante.`,
     },
   },
   {
@@ -19180,6 +20447,11 @@ Pozemek patřil Walterovým závodům, které roku 1911 založil Josef Walter a 
 这块地原属瓦尔特工厂，由约瑟夫·瓦尔特于1911年创办，几十年来一直生产飞机发动机，装在捷克斯洛伐克的飞机上，也出口到世界各地。老厂区被改造成瓦尔特罗夫卡商务区时，人们特意选了“Aviatica”这个名字，好让这个曾为飞行制造动力的地方留住一点记忆。大楼于2015年落成，由雅库布·齐格勒建筑事务所设计。低矮的玻璃基座上托着两座圆润的塔楼，上面几层借助钢桁架挑出基座边缘，眯起眼睛看，倒有几分空气动力学的味道。门厅里摆着以航空为主题的小艺术品，大楼还获得了LEED金级可持续认证。
 
 🎁 彩蛋：瓦尔特发动机可不是什么地方小特产。它们驱动过创纪录的飞机，装备过两次大战之间捷克斯洛伐克的许多民用和军用飞机，战后工厂又换着名字运转了很久，才把地块交出来改造。航空大厦脚下的这片土地，一百多年来一直以这样或那样的方式回响着机器声。`,
+      de: `Aviatica ist ein gläsernes Bürogebäude im Quartier Waltrovka in Jinonice. Es sieht aus wie ein weiterer Ort, an dem Tabellenkalkulationen zum Sterben hingehen, bis man erfährt, dass es auf einem Gelände steht, auf dem einst Flugmotoren gebaut und erprobt wurden, und das erklärt den Namen.
+
+Das Gelände gehörte den Walter-Werken, 1911 von Josef Walter gegründet, die jahrzehntelang Flugmotoren für tschechoslowakische Flugzeuge und für den Export in alle Welt bauten. Als das alte Fabrikgelände zum Geschäftsviertel Waltrovka umgebaut wurde, wählte man den Namen Aviatica mit Absicht, damit ein Ort, an dem einst Motoren fürs Fliegen entstanden, etwas von dieser Erinnerung behält. Das Gebäude wurde 2015 nach einem Entwurf von Jakub Cigler Architekti fertiggestellt. Ein niedriger verglaster Sockel trägt zwei abgerundete Türme, deren obere Geschosse auf Stahlfachwerken über seine Ränder auskragen, eine Form, die mit zusammengekniffenen Augen entfernt aerodynamisch wirkt. In den Eingangshallen stehen kleine Kunstwerke zum Thema Luftfahrt, und das Gebäude erhielt die Nachhaltigkeitsbewertung LEED Gold.
+
+🎁 Bonus: Walter-Motoren waren keine lokale Kuriosität. Sie trieben Rekordflugzeuge und viele zivile und militärische Maschinen der Tschechoslowakei der Zwischenkriegszeit an, und die Fabrik arbeitete unter verschiedenen Namen noch lange nach dem Krieg weiter, bevor das Gelände zur Neubebauung freigegeben wurde. Der Boden unter der Aviatica brummt also seit mehr als einem Jahrhundert, in der einen oder anderen Form, von Maschinen.`,
     },
   },
   {
@@ -19215,6 +20487,13 @@ Rodina si dům dlouho neužila. Jako Židé byli za nacistické okupace vyhnáni
 这家人没能在这里住多久。纳粹占领期间，他们作为犹太人被赶出家门并遭驱逐；约瑟夫·温特尼茨和他的儿子遇害，妻子和女儿幸存了下来。战后别墅当了几十年的幼儿园，经过细心修复后，如今向游客开放。
 
 🎁 彩蛋：路斯1932年离开布拉格，第二年就去世了，所以建成的房子里有多少出自他、有多少出自洛塔，至今仍有争论。不管功劳归谁，它都是世界上体现“空间体量规划”最清晰的建成作品之一，这栋房子的平面图读起来更像一首乐曲，而不是一张图纸。`,
+      de: `Die Villa Winternitz steht an einem Hang in Smíchov und sieht von der Straße aus wie ein schlichter weißer Würfel. Tritt man jedoch ein, wird sie zu einem Puzzle aus Ebenen, eines der letzten Häuser des großen Architekten der Moderne Adolf Loos.
+
+Sie wurde 1931 und 1932 für den Rechtsanwalt Josef Winternitz und seine Familie gebaut. Loos, gebürtig aus Brno und berühmt für seinen Angriff auf das Ornament, entwarf sie mit seinem tschechischen Mitarbeiter Karel Lhota, der den Großteil der Bauarbeiten zu Ende führte. Im Inneren wandte Loos seine Idee des Raumplans an: Statt gleiche Geschosse übereinanderzustapeln, bekommt jeder Raum genau die Höhe und Größe, die sein Zweck verlangt, sodass ein hohes Wohnzimmer neben niedrigen, gemütlichen Schlafzimmern liegt, alles verbunden durch Halbgeschosse und Öffnungen, durch die man von einem Raum in den anderen blickt. Die Materialien sind einfach, Ziegel, Putz und Holz, der Beweis, dass seine Ideen keinen Marmor brauchten.
+
+Die Familie hatte nicht lange Freude an dem Haus. Als Juden wurden sie unter der NS-Besatzung vertrieben und deportiert; Josef Winternitz und sein Sohn wurden ermordet, seine Frau und seine Tochter überlebten. Nach dem Krieg war die Villa jahrzehntelang ein Kindergarten, und seit ihrer sorgfältigen Restaurierung ist sie für Besucher geöffnet.
+
+🎁 Bonus: Loos verließ Prag 1932 und starb im Jahr darauf, und wie viel des fertigen Hauses von ihm stammt und wie viel von Lhota, ist bis heute umstritten. Wem auch immer das Verdienst gebührt, es ist eines der klarsten gebauten Beispiele des Raumplans überhaupt, ein Haus, dessen Grundriss sich eher wie Musik liest als wie ein Bauplan.`,
     },
   },
   {
@@ -19250,6 +20529,13 @@ Stromy jsou na lesní poměry stále mladé, takže se park rok od roku viditeln
 按森林的标准，这里的树还很年轻，所以公园一年一个样，正在慢慢长成一片真正的森林。
 
 🎁 彩蛋：和布拉格许多更古老、更适合静思的公园不同，这座公园是围绕“动”来规划的：跑步、骑车、攀爬，冬天还能滑雪橇。比起带本书来，更适合骑车来，走的时候有点气喘吁吁。`,
+      de: `Der Waldpark Řepy ist ein junger Wald am westlichen Stadtrand von Prag, angepflanzt auf ehemaligem Ackerland neben der Siedlung Řepy. Er wurde von Anfang an als aktiver Park geplant, als Ort zum Spazieren, Radfahren, Rodeln und Spielen statt zum stillen Sitzen auf einer Bank.
+
+Bis in die zweite Hälfte des 20. Jahrhunderts war dieses Land flaches Feld. Als die Siedlung Řepy wuchs, wurden die Felder nach und nach mit jungen Bäumen und Sträuchern bepflanzt, von Wegen durchzogen und in einen Waldpark für die Zehntausenden Menschen verwandelt, die in die neuen Wohnungen nebenan zogen. Heute gibt es neben Waldwegen und offenen Wiesen einen Aussichtspunkt, eine Rodelbahn und Dutzende Spielelemente für Kinder, und kleine Feuchtgebiete sorgen für Abwechslung im Wald.
+
+Die Bäume sind für Waldverhältnisse noch jung, deshalb verändert sich der Park von Jahr zu Jahr merklich, während er zu einem echten Wald heranwächst.
+
+🎁 Bonus: Anders als viele ältere, eher besinnliche Prager Parks wurde dieser rund um Bewegung geplant: Laufen, Radfahren, Klettern und im Winter Rodeln. Hierher kommt man weniger mit einem Buch als mit dem Fahrrad, und man fährt ein bisschen außer Atem wieder nach Hause.`,
     },
   },
   {
@@ -19279,6 +20565,11 @@ Socha se jmenuje Viselec a v roce 1996 ji vytvořil David Černý, autor mnoha n
 这件雕塑名叫《缢死者》，是大卫·切尔尼在1996年创作的，布拉格许多最具挑衅意味的公共艺术都出自他手。人像的脸明显是在戏仿西格蒙德·弗洛伊德，发际线后退，胡子修得整整齐齐。切尔尼说，他想表现的是20世纪的伟大知识分子，在这个世纪的尽头吊在半空，拿不定主意是继续抓着还是松手。
 
 🎁 彩蛋：这尊雕像逼真得要么是麻烦，要么正是重点。它在国外展出的复制品也曾被当成真有人遇险，警察和消防员赶来救援。弗洛伊德本人出生在摩拉维亚的普日博尔，在维也纳成名，但切尔尼追求的不是传记的准确，而是一张能代表焦虑的熟悉面孔。站到它下面抬头看，你几乎肯定会看到另一个人也在做同样的事，举着手机，脸上带着一丝担心。`,
+      de: `Hoch über der Ecke von Husova und Betlémská in der Altstadt hängt ein Bronzemann im Anzug, mit einer Hand an einen Balken geklammert, die andere in der Hosentasche. Hin und wieder ruft ein Passant den Notruf. Dort weiß man inzwischen, dass es Kunst ist.
+
+Die Skulptur heißt Viselec, der Hängende, und stammt aus dem Jahr 1996 von David Černý, dem Künstler hinter vielen der provokantesten öffentlichen Werke Prags. Das Gesicht der Figur ist unverkennbar eine Karikatur Sigmund Freuds, mit Geheimratsecken und gepflegtem Bart. Černý hat gesagt, er habe darin den großen Intellektuellen des 20. Jahrhunderts gesehen, der ganz am Ende dieses Jahrhunderts dort hängt und sich nicht entscheiden kann, ob er festhalten oder loslassen soll.
+
+🎁 Bonus: Der Realismus der Statue ist entweder das Problem oder genau der Punkt. Auch Kopien, die im Ausland gezeigt wurden, hielt man schon für einen echten Menschen in Not, und Polizei und Feuerwehr rückten zur Hilfe an. Freud selbst wurde in Příbor in Mähren geboren und machte seine Karriere in Wien, aber Černý ging es weniger um die Biografie als um ein wiedererkennbares Gesicht für die Angst. Stellt man sich darunter und schaut nach oben, sieht man mit ziemlicher Sicherheit jemand anderen, der dasselbe tut, das Handy gezückt und mit leicht besorgter Miene.`,
     },
   },
   {
@@ -19314,6 +20605,13 @@ Takové kousky se na turistických mapách objevují jen zřídka. Nemají cedul
 这样的作品很少出现在旅游地图上。没有铭牌，底座上也没刻名字。它是为住在这里的人而存在的，这或许是最真诚的一种公共艺术：为街坊而做，而不是为游客。
 
 🎁 彩蛋：如果这只小怪兽吸引了你，再往前走几步就是潘斯卡花园，那里的阶梯喷泉和陶瓷雕塑延续着同样俏皮的气质。它们一起把斯托杜尔基的这个角落变成了一座小小的露天美术馆，而布拉格的大多数人从没听说过。`,
+      de: `Das Zweiköpfige Tier ist eine kleine, bunt glasierte Skulptur in einer ruhigen Wohnstraße im alten Stodůlky. Es hat zwei Köpfe, kein Schild und keine Erklärung, und jeder Passant darf selbst entscheiden, ob es ein Hund, ein Drache oder etwas ganz anderes ist.
+
+Es besteht aus Keramik und Beton, im selben kräftigen, farbenfrohen Stil wie der Brunnen und die Keramiksitze im nahen Park Panská zahrada, ein Werk der Bildhauerin Alexandra Koláčková. Ihre Kunst im öffentlichen Raum liebt leuchtende Glasuren und weiche, runde Formen, die Menschen zum Anfassen und Kinder zum Klettern einladen. Das Tier steht etwas abseits am Straßenrand, als würde es die Nachbarschaft auf dem Weg zum Park begrüßen.
+
+Solche Stücke tauchen auf Touristenkarten selten auf. Es gibt keine Tafel und keinen in den Sockel gemeißelten Namen. Es existiert für die Menschen, die hier wohnen, und das ist vielleicht die ehrlichste Art öffentlicher Kunst: für ein Viertel gemacht, nicht für Besucher.
+
+🎁 Bonus: Wenn Ihnen dieses kleine Wesen aufgefallen ist, gehen Sie ein paar Schritte weiter zur Panská zahrada, wo der Stufenbrunnen und die Keramikskulpturen im selben verspielten Geist weitermachen. Zusammen machen sie diese Ecke von Stodůlky zu einer kleinen Freiluftgalerie, von der die meisten Prager nie gehört haben.`,
     },
   },
   {
@@ -19343,6 +20641,11 @@ Vila byla postavena v letech 1921 a 1922 pro Josefa Janečka, ředitele dolů z 
 这座别墅建于1921年和1922年，主人是克拉德诺的矿务总监约瑟夫·亚内切克，由工程师马克西米利安·杜霍斯拉夫设计。地块位于一条铁路隧道上方，铁路部门只批准建一座临时建筑，许可期为二十年。杜霍斯拉夫的对策是建一座原木房子，仿照捷克和摩拉维亚山区小屋的样式，里里外外都装饰着雕刻的心形图案。不过这可不是什么简陋的小木屋：它有三层，约二十个房间。后来别墅归玻璃厂老板理查德·杜布斯基所有，他在1939年移民美国。占领期间这里住过希特勒青年团，战后成了外国留学生的宿舍，后来又由捷克斯洛伐克科学院预测研究所使用。它从2004年起是受保护的文物。
 
 🎁 彩蛋：这座“临时”建筑的二十年许可大约在1941年就到期了。一百多年后，这座木屋不但还立着，还受到了法律保护，足以证明没有什么比权宜之计更长久。`,
+      de: `Die Villa Roubenka ist eine echte hölzerne Berghütte, die neben einer steilen öffentlichen Treppe in Vinohrady steht, umringt von verputzten Mietshäusern. Sie sieht aus, als wäre sie aus den Bergen heruntergewandert und hätte sich verlaufen, doch dass sie aus Holz gebaut ist, hat einen ganz praktischen Grund.
+
+Die Villa entstand 1921 und 1922 für Josef Janeček, einen Bergwerksdirektor aus Kladno, nach einem Entwurf des Ingenieurs Maxmilián Duchoslav. Das Grundstück lag über einem Eisenbahntunnel, und die Bahnverwaltung erlaubte nur einen provisorischen Bau mit einer Genehmigung für zwanzig Jahre. Duchoslavs Antwort war ein Blockhaus im Stil tschechischer und mährischer Berghütten, innen wie außen mit geschnitzten Herzen verziert. Eine bescheidene Hütte war es allerdings nicht: Sie hatte drei Geschosse und rund zwanzig Zimmer. Später gehörte die Villa dem Glashüttenbesitzer Richard Dubský, der 1939 in die Vereinigten Staaten emigrierte. Während der Besatzung war hier die Hitlerjugend untergebracht, nach dem Krieg diente das Haus als Wohnheim für ausländische Studenten und später dem Prognostischen Institut der Tschechoslowakischen Akademie der Wissenschaften. Seit 2004 steht es unter Denkmalschutz.
+
+🎁 Bonus: Die zwanzigjährige Genehmigung für diesen „provisorischen“ Bau lief um 1941 ab. Mehr als ein Jahrhundert später steht die Holzhütte noch immer und ist inzwischen gesetzlich geschützt, ein Beweis, dass nichts so lange hält wie ein Provisorium.`,
     },
   },
   {
@@ -19372,6 +20675,11 @@ Kopci se dřív říkalo také Věneček a dnes tvoří vlastní malou základn�
 这座山过去也叫“小花环”，如今它是马尔瓦济恩基内部一个独立的小统计区。马尔瓦济恩基是布拉格较为安静的别墅区之一，两次大战之间规划建成，雅致的独栋住宅和花园沿坡而上，黑山就在它的最高处。从弗尔赫利茨凯街出发，沿着下面波佩尔卡公园蜿蜒的小路步行就能上来。
 
 🎁 彩蛋：关于黑山，除了它的两个名字，几乎没人写过什么，也没人确切知道它是何时、为何把一个名字换成另一个的。它能给你的，就是它自己：安静的街道、别墅之间的老树、一个游乐场，还有房屋间隙里不时露出的、俯瞰斯米霍夫直到河边的风景。在一座充满历史的城市里，最让人放松的地方，有时恰恰是历史大多没去打扰的地方。`,
+      de: `Der Černý Vrch, der Schwarze Berg, erhebt sich still über dem Villenviertel Malvazinky in Smíchov. Das letzte Jahrhundert hat er damit verbracht, nichts Dramatischeres zu sein als ein Hang mit Villen aus der Zwischenkriegszeit, Gartenmauern und einem Kinderspielplatz, der Beweis, dass nicht jeder Prager Hügel eine Sage, eine Schlacht oder eine verschüttete Burg verbirgt.
+
+Früher hieß der Hügel auch Věneček, das Kränzchen, und heute ist er ein eigener kleiner amtlicher Ortsteil innerhalb von Malvazinky. Malvazinky ist eines der ruhigeren Prager Villenviertel, zwischen den Kriegen angelegt, mit eleganten Einfamilienhäusern und Gärten, die den Hang hinaufklettern, und der Černý Vrch liegt ganz oben. Zu Fuß erreicht man ihn von der Vrchlického-Straße aus über die gewundenen Wege des Popelka-Parks darunter.
+
+🎁 Bonus: Über den Černý Vrch ist außer seinen zwei Namen bemerkenswert wenig geschrieben worden, und niemand scheint genau zu wissen, wann oder warum er den einen gegen den anderen getauscht hat. Stattdessen bietet er einfach sich selbst: stille Straßen, alte Bäume zwischen den Villen, einen Spielplatz und hier und da zwischen den Häusern einen Blick hinunter über Smíchov bis zum Fluss. Manchmal ist der erholsamste Ort in einer Stadt voller Geschichte gerade der, den die Geschichte meistens in Ruhe gelassen hat.`,
     },
   },
   {
@@ -19430,6 +20738,11 @@ Roku 1967 vypsalo město soutěž na nový rekreační dům na pozemku u Pohoře
 1967年，市里为波霍热莱茨附近一块地上的新疗养楼举办了设计竞赛，获胜者是一对建筑师夫妇，内达·采塔姆洛娃和米洛斯拉夫·采塔姆尔。他们的设计严格遵循几何：平面由边长六米的等边三角形组成，排成三翼，越往上越窄。工程直到1980年才动工，花了七年。酒店在1987年开业，是革命工会运动的疗养中心，有六百多张床位，接待参加工会组织休假的劳动者。如今它是OREA连锁旗下的四星级酒店，内部已经现代化，外观却依然是不折不扣的晚期社会主义风格。
 
 🎁 彩蛋：虽然叫金字塔，这栋楼其实算不上金字塔：用几何术语说，它是个棱台，一个被削去尖顶的金字塔。某个地方，一位严格的数学老师大概至今还在为此耿耿于怀。`,
+      de: `Das Hotel Pyramida ist ein markanter Betonbau in Břevnov nahe Pohořelec, zusammengesetzt aus drei Flügeln, die nach oben hin zurückspringen wie eine Pyramide mit abgeschnittener Spitze. Gebaut wurde es als Ferienheim für die Mitglieder der Gewerkschaften aus kommunistischer Zeit.
+
+1967 schrieb die Stadt einen Wettbewerb für ein neues Erholungsheim auf einem Grundstück bei Pohořelec aus, und es gewann das Architektenehepaar Neda Cajthamlová und Miloslav Cajthaml. Ihr Entwurf war streng geometrisch: ein Grundriss aus gleichseitigen Dreiecken mit sechs Metern Seitenlänge, angeordnet zu drei Flügeln, die sich nach oben verjüngen. Der Bau begann erst 1980 und dauerte sieben Jahre. Das Hotel wurde 1987 als Erholungszentrum der Revolutionären Gewerkschaftsbewegung eröffnet, mit mehr als sechshundert Betten für Werktätige im Gewerkschaftsurlaub. Heute ist es ein Vier-Sterne-Hotel der Kette OREA, innen modernisiert, außen aber noch immer unverkennbar spätsozialistisch.
+
+🎁 Bonus: Trotz seines Namens ist das Gebäude eigentlich keine Pyramide: Geometrisch ist es ein Pyramidenstumpf, eine Pyramide mit abgeschnittener Spitze. Irgendwo ärgert sich ein strenger Mathematiklehrer bis heute darüber.`,
     },
   },
   {
@@ -19693,6 +21006,11 @@ Dokončena byla roku 2018 podle návrhu CMC Architects: čtyři propojené elips
 大楼2018年落成，由CMC建筑事务所设计：四个相连的椭圆，围着中央中庭构成两栋六层的楼翼。建筑师说，这个造型呼应了卡林的工业历史，也就是老机械厂里的活塞，还有附近维特科夫山柔和的弧线。外墙上种着四万多株植物，自动灌溉，净化空气，也让街上的车流声柔和一些。中庭被布置成四个小小的季节花园，冬、春、夏、秋各一个，也用来举办活动。并不是所有人都欢迎它。开工前，两千五百多名居民联名反对，嫌它体量太大、会增加交通。它还是建起来了，拿到了顶级的可持续建筑评级，如今已经成了街区的一部分。
 
 🎁 彩蛋：建筑师从来没叫过它“蝴蝶”。他们的构思讲的是活塞和山丘，跟昆虫没关系。这个外号是第一批航拍照片一流传开，大家就给起的，而且叫得特别牢，以至于大多数本地人都不知道，它压根就不是照着蝴蝶设计的。`,
+      de: `AFI Karlín ist ein Bürogebäude in Karlín, das alle nur den Butterfly nennen. Aus der Luft sehen seine zwei geschwungenen Flügel tatsächlich wie ein Schmetterling aus. Vom Gehweg aus fällt vor allem eine Fassade ins Auge, an der Zehntausende lebende Pflanzen wachsen.
+
+Fertiggestellt wurde es 2018 nach einem Entwurf von CMC Architects: Vier verbundene Ellipsen bilden zwei sechsgeschossige Flügel um ein zentrales Atrium. Die Architekten sagen, die Form verweise auf Karlíns industrielle Vergangenheit, die Kolben der alten Maschinenfabriken, und auf die sanfte Kurve des nahen Vítkov-Hügels. In der Fassade wachsen mehr als 40.000 Pflanzen, automatisch bewässert, die die Luft reinigen und den Verkehrslärm auf der Straße dämpfen. Das Atrium ist als vier kleine Jahreszeitengärten bepflanzt, Winter, Frühling, Sommer und Herbst, und dient als Veranstaltungsraum. Nicht alle wollten das Gebäude. Vor dem Bau unterschrieben mehr als 2.500 Anwohner eine Petition gegen das Projekt, weil ihnen seine Größe und der zusätzliche Verkehr missfielen. Gebaut wurde es trotzdem, es erhielt eine Spitzenbewertung für Nachhaltigkeit und gehört heute einfach zum Viertel.
+
+🎁 Bonus: Die Architekten haben es nie Butterfly genannt. In ihrem Konzept ging es um Kolben und Hügel, nicht um Insekten. Der Spitzname kam aus der Öffentlichkeit, sobald die ersten Luftbilder kursierten, und er hat sich so fest eingebürgert, dass die meisten Einheimischen keine Ahnung haben, dass das Gebäude nie wie ein Schmetterling aussehen sollte.`,
     },
   },
   {
@@ -19722,6 +21040,11 @@ Architekt Josef Sakař ji navrhl v plné secesní výzdobě s rostlinnými reli�
 建筑师约瑟夫·萨卡日用地道的新艺术风格设计了它，有植物纹样的浮雕、装饰过的窗框和一面钟，1904年至1906年建成，造价被精确记录到最后一个赫勒。学校于1906年9月30日开学，第二年弗朗茨·约瑟夫皇帝亲自来视察。正面有一尊圣瓦茨拉夫骑马像和一幅大教育家夸美纽斯的浮雕。过去男孩和女孩各走各的入口和楼梯，学校甚至还有自己的水井。20世纪对它很残酷：一战时成了军医院，1939年11月起被德国人占用，教室变成了作坊，2002年的洪水又毁了底层、档案和幼儿园。
 
 🎁 彩蛋：每一次，学校都重新开门，孩子们又回来了。1994年起它还是查理大学教育学院的实习学校，所以新一代捷克教师，正是在卡林孩子们学了一百多年认字的同一批新艺术风格教室里学会教书的。`,
+      de: `Die Schule am Lyčkovo náměstí in Karlín ist eine ganz normal betriebene Grundschule, also widerstehen Sie bitte dem Drang, mitten in der Unterrichtsstunde einzuchecken. Sie ist außerdem eines der schönsten Jugendstil-Schulgebäude Prags, eröffnet 1906 auf einem Grundstück, auf dem einst ein Militärfriedhof lag.
+
+Der Architekt Josef Sakař entwarf sie im vollen Jugendstil, mit pflanzenartigen Reliefs, verzierten Fensterrahmen und einer Uhr, und gebaut wurde sie zwischen 1904 und 1906 zu Kosten, die bis auf den letzten Heller verbucht sind. Am 30. September 1906 wurde sie eröffnet, und im Jahr darauf kam Kaiser Franz Joseph persönlich zu Besuch. Die Fassade trägt eine Reiterstatue des heiligen Wenzel und ein Relief des großen Pädagogen Johann Amos Comenius. Drinnen hatten Jungen und Mädchen einst getrennte Eingänge und Treppenhäuser, und die Schule besaß sogar einen eigenen Brunnen. Das 20. Jahrhundert setzte ihr hart zu: ein Militärlazarett im Ersten Weltkrieg, deutsche Besatzung ab November 1939, als die Klassenzimmer zur Werkstatt wurden, und das Hochwasser von 2002, das Erdgeschoss, Archiv und Kindergarten verwüstete.
+
+🎁 Bonus: Jedes Mal öffnete die Schule wieder, und die Kinder kamen zurück. Seit 1994 ist sie zudem Ausbildungsschule der Pädagogischen Fakultät der Karls-Universität, und so lernt die nächste Generation tschechischer Lehrer ihr Handwerk in denselben Jugendstil-Klassenzimmern, in denen Kinder aus Karlín seit mehr als einem Jahrhundert lesen lernen.`,
     },
   },
 
@@ -19884,6 +21207,11 @@ Po roce 1945 tu byl na vysoký podstavec umístěn sovětský tank IS-2 jako pom
 1945年后，这里一座高高的基座上安放了一辆苏联IS-2坦克，纪念红军解放布拉格，广场也改以苏联坦克兵命名。1991年4月，年轻艺术家大卫·切尔尼连夜把坦克涂成了粉红色，把一座庄严的纪念碑变成了后共产主义年代最具争议的艺术作品之一。他被短暂拘留；当局把坦克重新漆成绿色后，一群受议员豁免权保护的国会议员又把它涂回了粉红色。不久坦克被从广场上撤走，运进了一家军事博物馆。空基座在这里立了十年，2002年由建筑师扬·劳达和彼得·莱维设计的喷泉揭幕。它的喷头把水喷到几米高，变换着图案，夜里从下方打灯。
 
 🎁 彩蛋：在坦克之前，这里立着巴洛克风格的熊喷泉，为了给坦克腾地方被搬走了。熊、坦克、空基座，再到喷泉：不到一百年里，四座截然不同的纪念物轮流占据了斯米霍夫的同一小块地。`,
+      de: `Der Brunnen Abgrund der Zeit steht am Náměstí Kinských in Smíchov, ein computergesteuertes Spiel aus Wasser und Licht an der Stelle, an der einst ein sowjetischer Panzer stand. Sein Name verweist auf die Schichten der Geschichte, die unter diesem einen kleinen Platz liegen.
+
+Nach 1945 wurde hier ein sowjetischer Panzer vom Typ IS-2 auf einen hohen Sockel gestellt, als Denkmal für die Befreiung Prags durch die Rote Armee, und der Platz wurde nach den sowjetischen Panzersoldaten umbenannt. Im April 1991 strich der junge Künstler David Černý den Panzer über Nacht rosa an und machte aus einem feierlichen Denkmal eines der umstrittensten Kunstwerke der Jahre nach dem Kommunismus. Er wurde kurzzeitig festgenommen; als die Behörden den Panzer wieder grün übermalten, strich ihn eine Gruppe von Parlamentsabgeordneten, geschützt durch ihre Immunität, erneut rosa. Bald darauf wurde der Panzer vom Platz entfernt und in ein Militärmuseum gebracht. Der leere Sockel stand noch ein Jahrzehnt hier, bis 2002 der Brunnen enthüllt wurde, entworfen von den Architekten Jan Lauda und Petr Levý. Seine Düsen schießen das Wasser in wechselnden Mustern mehrere Meter in die Höhe, nachts von unten beleuchtet.
+
+🎁 Bonus: Vor dem Panzer stand an dieser Stelle der barocke Bärenbrunnen, der ihm weichen musste. Bär, Panzer, leerer Sockel und jetzt ein Brunnen: Vier sehr unterschiedliche Denkmäler haben sich in weniger als einem Jahrhundert auf demselben Fleckchen Smíchov abgewechselt.`,
     },
   },
   {
@@ -20022,6 +21350,13 @@ Město vybralo pozemek ještě před první světovou válkou, ale nemocnice se 
 1942年5月27日，医院接收了它最重要的一位病人。波希米亚和摩拉维亚代理帝国保护者莱因哈德·海德里希，在利贝涅遭到从伦敦派来的捷克斯洛伐克伞兵约瑟夫·加布奇克和扬·库比什的袭击，重伤后被送到这里。尽管最好的德国外科医生全力抢救，他还是于1942年6月4日死在这里，他的死引发了随后的恐怖统治，包括利迪策和莱扎基两个村庄被毁灭。
 
 🎁 彩蛋：布洛夫卡另一场著名的死亡则安静而令人心酸。1997年2月，《严密监视的列车》和《我曾侍候过英国国王》的作者、作家博胡米尔·赫拉巴尔在医院骨科病房喂鸽子时，从五楼窗口坠落，终年82岁。这究竟是不是意外，始终没有定论，而他那些总在喜剧和悲剧之间摇摆的书，想必会懂得这种模棱两可。`,
+      de: `Das Universitätsklinikum Bulovka ist eine große Krankenhausanlage aus Pavillons, die sich über einen Hang in Libeň verteilt. Wie viele Krankenhäuser birgt es viel stille Geschichte, und zweimal im 20. Jahrhundert stand es im Mittelpunkt der Aufmerksamkeit der ganzen Nation.
+
+Die Stadt wählte das Gelände schon vor dem Ersten Weltkrieg, doch eröffnet wurde das Krankenhaus erst schrittweise in den 1920er- und 1930er-Jahren, angelegt als Campus aus einzelnen Pavillons zwischen Gärten, die moderne Art, Infektionen voneinander fernzuhalten. Beim Wachsen schluckte es ältere Gebäude, darunter ein Schlösschen aus dem 18. Jahrhundert.
+
+Am 27. Mai 1942 nahm das Krankenhaus seinen folgenschwersten Patienten auf. Reinhard Heydrich, der stellvertretende Reichsprotektor in Böhmen und Mähren, wurde schwer verwundet hierhergebracht, nachdem Jozef Gabčík und Jan Kubiš, aus London entsandte tschechoslowakische Fallschirmjäger, in Libeň seinen Wagen angegriffen hatten. Trotz der Bemühungen der besten deutschen Chirurgen starb er hier am 4. Juni 1942, und sein Tod löste den Terror aus, der folgte, einschließlich der Vernichtung von Lidice und Ležáky.
+
+🎁 Bonus: Der andere berühmte Tod auf der Bulovka war leiser und trauriger. Im Februar 1997 stürzte der Schriftsteller Bohumil Hrabal, Autor von „Scharf beobachtete Züge“ und „Ich habe den englischen König bedient“, beim Füttern der Tauben aus einem Fenster im fünften Stock der orthopädischen Klinik, im Alter von 82 Jahren. Ob es ein Unfall war, wurde nie ganz geklärt, eine Zweideutigkeit, die seine eigenen Bücher, stets in der Schwebe zwischen Komödie und Tragödie, zu schätzen gewusst hätten.`,
     },
   },
   {
@@ -20052,6 +21387,11 @@ Budova začínala jako šlechtický palác. V 17. století tu pozemky skoupil ro
 这栋楼起初是一座贵族宅邸。17世纪，波希米亚的名门望族马丁尼茨家族买下了这里的地块，1701年至1704年间，伊日·伊格纳茨·博日塔·马丁尼茨伯爵请罗马最抢手的建筑师之一卡洛·丰塔纳设计，建起了这座巴洛克宫殿。它一直是家族在布拉格的府邸，直到1789年家族男系断绝。1837年，宫殿卖给了军队财政部门，宏大的厅堂被隔开，先改成了军医院，后来又作其他军用。从20世纪50年代起，这里成了城堡卫队的营房，1989年以前一直不对外开放。
 
 🎁 彩蛋：下次在中午看换岗仪式时，别忘了，那些走出来的士兵不是凭空冒出来的。他们是从这座宫殿走过去的，它的厅堂里住过一个贵族家族、伤病的士兵，还有一代又一代的卫兵。`,
+      de: `Die Kaserne der Burgwache belegt ein stattliches Barockpalais in der Loretánská auf dem Hradschin. Hier wohnen, essen und trainieren die Soldaten, die so reglos an den Toren der Prager Burg stehen, und vermutlich blinzeln sie hier auch.
+
+Das Gebäude begann als adliges Stadtpalais. Im 17. Jahrhundert kaufte die Familie Martinitz, eines der großen böhmischen Adelsgeschlechter, hier die Grundstücke auf, und zwischen 1701 und 1704 ließ Graf Georg Ignaz Bořita von Martinitz ein Barockpalais nach einem Entwurf von Carlo Fontana errichten, einem der gefragtesten Architekten Roms. Es war der Prager Sitz der Familie, bis ihre männliche Linie 1789 ausstarb. 1837 wurde das Palais an das Militärärar verkauft, seine großen Säle wurden unterteilt, und es wurde zum Militärspital und diente danach anderen Zwecken der Armee. Seit den 1950er Jahren ist es das Zuhause der Burgwache, und vor 1989 war es für die Öffentlichkeit geschlossen.
+
+🎁 Bonus: Wer das nächste Mal mittags die Wachablösung anschaut, sollte daran denken, dass die ausmarschierenden Soldaten nicht aus dem Nichts kommen. Sie sind aus diesem Palais herübergelaufen, dessen Säle eine Adelsfamilie, Spitalpatienten und Generationen von Wachsoldaten beherbergt haben.`,
     },
   },
   {
@@ -20197,6 +21537,13 @@ Při průzkumu se také našly tři samostatné tunely vedoucí ze sklepa, údaj
 发掘过程中还发现了三条从地窖分出的隧道，据说分别通向老城广场、城门，以及最引人遐想的布拉格城堡本身，这条通道足以让宫廷炼金术士在实验室与皇帝之间悄然往返，无需踏上一步公共街道。如今这里是一座小型博物馆，各个房间都被重新布置成鲁道夫时代工坊可能有的样子：炉火仿佛仍在燃烧，玻璃器皿仿佛实验做到一半便摆在原处，纪念品店里还出售依照数百年前古方酿制的草本"灵药"，专为不想苦等贤者之石的游客准备。
 
 🎁 彩蛋：旧城区的民间传说可不止于鲁道夫二世，一些当地传说还把这栋房子和罗伊犹太教长联系在一起，这位16世纪的学者据说曾赋予泥人哥连姆生命，传说正是在这间地窖里，那尊泥巨人获得了让它苏醒过来的魔法"shem"字符。历史学家对此只是耸耸肩；导游们自然不会。`,
+      de: `Willkommen im Speculum Alchemiae, einem funktionierenden Alchemistenlabor unter einem Haus in der Altstadt, das rund vier Jahrhunderte lang ein vollkommenes Geheimnis blieb, bis 2002 ein Hochwasser schaffte, was Generationen neugieriger Prager nie ganz gelungen war, und den Keller sperrangelweit aufbrach.
+
+Dem Haus in der Haštalská 1 sagte man schon lange alchemistische Verbindungen nach. Die Legende verknüpft es mit Hofalchemisten, die unter Kaiser Rudolf II. wirkten, dem Habsburger, dessen Besessenheit von den okkulten Wissenschaften das Prag des späten 16. Jahrhunderts zur inoffiziellen Hauptstadt der Alchemie in Europa machte. Doch ein Gerücht ist das eine und ein versiegelter Keller das andere: Als das verheerende Moldauhochwasser von 2002 durch die Altstadt fegte und ein kleiner Hof in der Nähe einbrach, fanden Arbeiter darunter ein echtes unterirdisches Labor: Öfen, Destillierapparate und Werkräume, fast genau so, wie ihre letzten Benutzer sie verlassen hatten, seit Hunderten von Jahren vom Tageslicht abgeschnitten.
+
+Bei den Grabungen kamen außerdem drei getrennte Tunnel zum Vorschein, die vom Keller abzweigen und angeblich zum Altstädter Ring, zu den Stadttoren und, am verlockendsten, zur Prager Burg selbst führen, ein Weg, auf dem ein Hofalchemist unbemerkt zwischen Labor und Kaiser hätte pendeln können, ohne je eine öffentliche Straße zu betreten. Heute ist hier ein kleines Museum, dessen Räume genau so wiederhergestellt wurden, wie eine Werkstatt aus der Zeit Rudolfs ausgesehen haben könnte: glühende Öfen, Glasgefäße mitten im Experiment aufgereiht und ein Laden, der nach jahrhundertealten Rezepten gebraute Kräuter-„Elixiere“ an Besucher verkauft, die nicht auf den Stein der Weisen warten wollen.
+
+🎁 Bonus: Die Altstädter Sagenwelt macht nicht bei Rudolf II. halt. Manche örtlichen Legenden bringen das Haus auch mit Rabbi Löw in Verbindung, dem Gelehrten des 16. Jahrhunderts, dem man die Erweckung des Golem zuschreibt, und behaupten, genau in diesem Keller habe der Lehmriese den magischen Schem erhalten, der ihn zum Leben erweckte. Historiker zucken mit den Schultern; Fremdenführer verständlicherweise nicht.`,
     },
   },
 
@@ -20238,6 +21585,13 @@ Horáková, právnička a političtka, strávila válečná léta v nacistickýc
 霍拉科娃是一位律师和政治家，战争年代在纳粹的监狱和集中营里度过。1949年她再次被捕，在一场为宣传而导演的作秀审判中受审，1950年6月27日被处以绞刑，尽管世界各地都曾为她求情，其中包括阿尔伯特·爱因斯坦和温斯顿·丘吉尔。她的遗骨从未归还给家人。
 
 🎁 彩蛋：公园的名字赋予了纪念碑意义。“兹特拉岑卡”在捷克语里的意思是“失落的人”，这个园子早就叫这个名字了，远在有人想到要在这里为一位遗骨始终下落不明的女子立碑之前。`,
+      de: `Im Park Ztracenka, am Hang zwischen der Neustadt und Albertov, schließen sich zwei raue dunkle Steinblöcke um einen einzelnen polierten weißen Kiesel. Das ist das Denkmal für die Opfer zweier totalitärer Regime, des nationalsozialistischen und des kommunistischen, und vor allem eine Gedenkstätte für Milada Horáková.
+
+Enthüllt wurde es am 1. Oktober 2018, der Siegerentwurf eines öffentlichen Wettbewerbs, vom Bildhauer Ladislav Sorokáč und dem Architekten Ondřej Tuček, in Auftrag gegeben vom Milada-Horáková-Klub mit Unterstützung der Stadt. Der Bildhauer beschreibt es als Bild des Kampfes zwischen Gut und Böse: Der rohe dunkle Stein drückt auf den gefangenen weißen. Die Inschrift ehrt die Opfer zweier totalitärer Regime, symbolisiert durch die von den Kommunisten hingerichtete Dr. Milada Horáková.
+
+Horáková, Juristin und Politikerin, verbrachte die Kriegsjahre in nationalsozialistischen Gefängnissen und Lagern. 1949 wurde sie erneut verhaftet, in einem für die Propaganda inszenierten Schauprozess angeklagt und am 27. Juni 1950 gehängt, trotz Gnadengesuchen aus aller Welt, unter anderem von Albert Einstein und Winston Churchill. Ihre sterblichen Überreste wurden ihrer Familie nie zurückgegeben.
+
+🎁 Bonus: Der Name des Parks gibt dem Denkmal seine Bedeutung. Ztracenka heißt auf Tschechisch „die Verlorene“, und diesen Namen trug der Garten schon lange, bevor jemand auf die Idee kam, hier ein Denkmal für eine Frau aufzustellen, deren sterbliche Überreste nie gefunden wurden.`,
     },
   },
 
@@ -20324,6 +21678,13 @@ Celý projekt ale nezačal v Praze, nýbrž ve Washingtonu, kde velvyslanec Petr
 整个项目其实并非始于布拉格，而是始于华盛顿特区：捷克驻美大使彼得·甘达洛维奇与希佩克于2013年10月在乔治城大学揭幕了全世界第一张长椅，那时距哈维尔逝世还不到两年。此后，都柏林、里斯本、牛津和巴塞罗那也相继出现了同款长椅，每一张都遵循同一个设计初衷：打造一处小小的公共空间，让人们能秉持哈维尔的精神坐下来，真正彼此交谈，而不是各说各话。就结构而言，不过是两把椅子加一棵树，却承载着这样一份朴素的公民理想。
 
 🎁 彩蛋：2020年，小城区的居民发现马耳他广场上的长椅竟然凭空消失了，一度传出被盗的说法，直到当地一家报纸揭开谜底：长椅其实只是被悄悄运走修复，一直安然无恙地待在一家修复工坊里。不久之后，它便连同那棵树一起，重新回到了属于自己的广场。`,
+      de: `Willkommen an der Václav-Havel-Bank, einem Prager Denkmal, das es wagt, zugleich Möbelstück zu sein: zwei hölzerne Sessel, ein runder Tisch und eine Linde, die mitten hindurch nach oben wächst, alles aufgestellt auf dem stillen Maltézské náměstí, damit ein Präsident, der 2011 gestorben ist, einen noch immer dazu bringen kann, sich hinzusetzen und mit einem Fremden zu reden.
+
+Enthüllt am 1. Mai 2014, dem zehnten Jahrestag des EU-Beitritts der Tschechischen Republik, war dies die erste Havel-Bank auf tschechischem Boden, obwohl die Idee im Ausland begonnen hatte. Der Designer und Architekt Bořek Šípek gab ihr ihre unverwechselbare Form: Zwei Sessel stehen einander an einem runden Tisch gegenüber, durch dessen Mitte ein Loch gebohrt ist, in das ein Lindensetzling (der tschechische Nationalbaum) gepflanzt wurde, um langsam in das Möbel selbst hineinzuwachsen. Seitdem sind in Prag drei weitere Exemplare hinzugekommen, in Suchdol, in Horní Počernice und am Moldauufer nahe dem Café Slavia, Havels altem Stammlokal, doch das Maltézské náměstí im Herzen der Kleinseite war zuerst da.
+
+Angefangen hat alles aber nicht in Prag, sondern in Washington, D.C., wo der tschechische Botschafter Petr Gandalovič und Šípek im Oktober 2013, weniger als zwei Jahre nach Havels Tod, an der Georgetown University die allererste Bank enthüllten. Weitere folgten in Dublin, Lissabon, Oxford und Barcelona, jede nach derselben Vorgabe: einen kleinen öffentlichen Raum zu schaffen, in dem sich Menschen in Havels Geist hinsetzen und tatsächlich miteinander reden, statt aneinander vorbei. Ein bescheidener bürgerlicher Anspruch für etwas, das baulich betrachtet aus zwei Stühlen und einem Baum besteht.
+
+🎁 Bonus: 2020 bemerkten Bewohner der Kleinseite, dass die Bank einfach vom Maltézské náměstí verschwunden war, und vermuteten einen Diebstahl, bis eine Lokalzeitung den Fall löste: Sie war still und leise zur Restaurierung abgeholt worden und stand die ganze Zeit wohlbehalten in einer Reparaturwerkstatt. Nicht lange danach kehrte sie samt Baum auf ihren Platz zurück.`,
     },
   },
   {
@@ -20606,6 +21967,13 @@ Zlacená hebrejská písmena kolem Kristovy hlavy mají temnější příběh. R
 耶稣头顶那圈镀金的希伯来文，背后的故事要沉重得多。1696年，布拉格犹太社区的首领之一埃利亚斯·巴克奥芬被指控嘲弄十字架，作为惩罚，他被迫出钱做了这段铭文：“圣哉，圣哉，圣哉，万军之耶和华”，出自先知以赛亚。它被安在十字架周围，是对犹太城的公开羞辱。2009年起，旁边立了捷克文、英文和希伯来文的说明牌，讲清楚这几个字为什么会出现在这里。
 
 🎁 彩蛋：仔细看那行希伯来文。最后一个词里的字母“阿列夫”是反的。纳粹占领期间，这些字母被拆了下来；战后装回去的时候，这一个装反了。`,
+      de: `Seit mehr als sechs Jahrhunderten steht an dieser Stelle der Karlsbrücke etwas, das die Vorübergehenden an die Kreuzigung erinnert, lange bevor auch nur einer der dreißig Heiligen eintraf. Die Kreuzigungsgruppe ist die älteste Bewohnerin der Brücke, und sie wurde öfter zerschlagen, ersetzt, verteidigt und umstritten als irgendeiner von ihnen.
+
+Schon im 14. Jahrhundert, unter Karl IV., stand hier ein Holzkreuz. Wahrscheinlich zerstörten es die Hussiten 1419, später wurde es wieder aufgestellt; 1619 wollten es, so heißt es, die Calvinisten um den neuen Winterkönig entfernen, doch die Prager ließen niemanden Hand daran legen. 1629 kam ein neues Kruzifix, das die Schweden am Ende des Dreißigjährigen Krieges schwer beschädigten. Der bronzene Christus, den man heute sieht, wurde 1628 in Dresden von Hans Hillger nach einem Modell von Wolf Ernst Brohn gegossen, von Prag gekauft und 1657 hier aufgestellt. Der steinerne Kalvarienberg darunter folgte 1707, und die Sandsteinfiguren der Jungfrau Maria und des heiligen Johannes zu beiden Seiten fügte Emanuel Max 1861 hinzu.
+
+Die vergoldeten hebräischen Buchstaben um Christi Haupt haben eine dunklere Geschichte. 1696 wurde Elias Backoffen, ein Vorsteher der Prager jüdischen Gemeinde, beschuldigt, das Kreuz verspottet zu haben, und zur Strafe musste er die Inschrift bezahlen: „Heilig, heilig, heilig ist der Herr der Heerscharen“, nach dem Propheten Jesaja, rund um das Kruzifix angebracht als öffentliche Demütigung der Judenstadt. Seit 2009 erklären Tafeln auf Tschechisch, Englisch und Hebräisch, was die Worte dort zu suchen haben.
+
+🎁 Bonus: Man schaue sich das Hebräische genau an. Der Buchstabe Aleph im letzten Wort steht verkehrt herum. Die Nazis nahmen die Buchstaben während der Besatzung ab, und als sie nach dem Krieg wieder angebracht wurden, kam dieser eine falsch herum an seinen Platz.`,
     },
   },
   {
@@ -20671,6 +22039,11 @@ Postavil ho v letech 1913 a 1914 architekt Josef Chochol pro stavitele Františk
 它由建筑师约瑟夫·霍霍尔在1913年和1914年为营造商弗朗蒂谢克·霍代克建造。地块是尖锐街角上一块别扭的楔形地，霍霍尔干脆把这份别扭变成了全部的亮点。他没有把转角做圆，反而让它更尖：檐口、窗框和护墙都折成多面的、晶体般的平面，用的正是立体主义画家当时在画布上使用的那种棱角分明的语言。尖锐的转角由环绕转角柱的阳台加以强调，建筑史学家认为这个细节独一无二。这栋楼从1964年起是受保护的文物，里面还保留着许多原装的立体主义细节，包括门、把手和楼梯栏杆。
 
 🎁 彩蛋：这条街以涅克兰命名，他是波希米亚传说中的早期公爵之一，人们对他几乎一无所知，他可能根本不存在。捷克现代建筑最受推崇的作品之一，门牌上纪念的却是一个传说中的人物。`,
+      de: `Das kubistische Mietshaus an der Ecke der Straßen Neklanova und Přemyslova unterhalb des Wyschehrad ist eines der schönsten Beispiele tschechischer kubistischer Architektur, eines Stils, der in Prag nur wenige Jahre vor dem Ersten Weltkrieg blühte und sonst fast nirgends auf der Welt.
+
+Erbaut wurde es 1913 und 1914 von dem Architekten Josef Chochol für den Bauunternehmer František Hodek. Das Grundstück ist ein unpraktischer Keil an einer spitzen Straßenecke, und Chochol machte genau diese Unbeholfenheit zur Pointe. Statt die Ecke abzumildern, schärfte er sie noch: Gesimse, Fensterrahmen und Brüstungen brechen in facettierte, kristallartige Flächen auf, in derselben kantigen Sprache, die kubistische Maler genau zu dieser Zeit auf der Leinwand benutzten. Die spitze Ecke wird von Balkonen betont, die sich um einen Eckpfeiler legen, ein Detail, das Architekturhistoriker für einzigartig halten. Das Gebäude steht seit 1964 unter Denkmalschutz und hat innen viele originale kubistische Details bewahrt, darunter Türen, Klinken und Treppengeländer.
+
+🎁 Bonus: Die Straße ist nach Neklan benannt, einem der sagenhaften frühen Herzöge Böhmens, über den fast nichts bekannt ist und den es vielleicht nie gegeben hat. Eines der meistbewunderten Werke der tschechischen Moderne hat also eine Adresse, die einen Mann aus einer Sage ehrt.`,
     },
   },
   {
@@ -20810,6 +22183,11 @@ Místní pověst tvrdí, že se tu Libuše koupala se svými milenci a jakmile s
 当地传说坚称，莉布谢曾在此与情人们沐浴，一旦对他们厌倦，便直接把这些倒霉的男人从悬崖推入下方的伏尔塔瓦河维谢赫拉德深潭，据说是整条伏尔塔瓦河最深的水域，深达九米。这是个生动的故事，却也几乎完全是虚构的：这座废墟本身最早可追溯至14世纪卢森堡王朝时期，甚至可能晚至1550至1600年间才建成，年代比传说中8世纪的公爵夫人足足晚了好几百年。它真正的用途远没有那么香艳：最可能是用来控制河道交通的瞭望塔，或是从伏尔塔瓦河中提运货物与河水的设施，属于查理四世在维谢赫拉德周边修建的更大规模防御工事的一部分。这座建筑甚至从未真正完工，至今仍没有屋顶，出于安全考虑该地点已被封闭，只有考古学家偶尔获准进入察看。一道宽阔的拱形开口，直径超过三米，至今仍面朝河面，下方一道浅浅的岩石沟槽一路延伸至水边。即便空无一物，也足够引人遐想，让这则谋杀传说不顾时间线上的破绽依然流传至今。
 
 🎁 彩蛋：莉布谢溺毙被抛弃情人的故事读起来像一场蓄意的名誉抹黑，因为它很可能正是如此：这则19世纪的传说之所以流传开来，部分原因正是要把普热米斯尔王朝这位传说中的开国母亲，塑造成尽可能负面的形象，而这一切都发生在她早已无从辩驳的数百年之后。`,
+      de: `Willkommen beim Libussabad, einer bröckelnden fünfeckigen Ruine, die sich über der Moldau am Wyschehrad an die Felswand klammert und nach einem Skandal benannt ist, für den die Fürstin selbst mit ziemlicher Sicherheit nie Zeit hatte.
+
+Die örtliche Sage beharrt darauf, dass Libuše hier mit ihren Liebhabern badete und die unglücklichen Männer, sobald sie ihrer überdrüssig war, direkt vom Felsen in die Vyšehradská tůň darunter stieß, angeblich die tiefste Stelle der Moldau, rund neun Meter tief. Eine lebhafte Geschichte und fast vollständig erfunden: Die Ruine selbst stammt frühestens aus der Luxemburgerzeit des 14. Jahrhunderts, vielleicht sogar erst aus den Jahren 1550–1600, und ist damit viele Jahrhunderte zu jung, um eine Fürstin aus dem 8. Jahrhundert beherbergt zu haben. Was sie tatsächlich war, ist weit weniger skandalös: höchstwahrscheinlich ein Wachturm zur Kontrolle des Flussverkehrs oder eine Vorrichtung, um Lasten und Wasser aus der Moldau heraufzuziehen, Teil der umfassenderen Befestigungen, die Karl IV. rund um den Wyschehrad anlegen ließ. Fertig wurde der Bau nie; er hat bis heute kein Dach, und das Gelände ist aus Sicherheitsgründen gesperrt, auch wenn Archäologen gelegentlich hineingehen, um nachzusehen. Eine weite Bogenöffnung, gut über drei Meter breit, blickt noch immer zum Fluss, mit einer flachen Felsrinne, die darunter zum Wasser hinabführt. Das wirkt selbst leer so stimmungsvoll, dass die Mordsage trotz des Zeitproblems haften blieb.
+
+🎁 Bonus: Die Geschichte von Libuše, die ihre abgelegten Liebhaber ertränkt, klingt wie Rufmord, weil sie womöglich genau das war: eine Erzählung des 19. Jahrhunderts, die sich auch deshalb festsetzte, um die sagenhafte Stammmutter der Přemysliden in das schlechteste Licht zu rücken, Jahrhunderte nachdem sie keinen Einspruch mehr erheben konnte.`,
     },
   },
   {
@@ -20839,6 +22217,11 @@ Karel IV. ji dal postavit v letech 1348 až 1350, aby chránila jedinou cestu na
 查理四世在1348年到1350年间修建了它，用来守住维谢赫拉德唯一一处没有天险可依的入口，也就是较为开阔的东南面。它修得毫不含糊：一座两层的城门堡垒，宽27米以上，有回廊、射孔、木制防御工事和转角塔楼。建筑史学家把它列为胡斯战争前波希米亚最宏大的防御工事之一。可它没能熬过此后的几个世纪。到17世纪中叶维谢赫拉德被改建为巴洛克要塞时，城门已被拆除，只剩下底层的一部分和中央通道拱顶的肋骨。如今那条通道里驻扎的不是守军，而是一个游客信息中心。
 
 🎁 彩蛋：想看看施皮奇卡门完整的样子，就得离开维谢赫拉德，爬上佩特任山。1891年的周年纪念博览会在那里建了一座缩小版的复制品，至今仍是镜子迷宫的入口。一座当年把敌人挡在门外的城门，如今把一家家人放进去迷路。`,
+      de: `Das Špička-Tor ist ein abgebrochener Steinstumpf am Rand des Wyschehrad, alles, was von der einst mächtigsten Befestigung auf dem ganzen Felsen übrig ist. Sein Name, „die kleine Spitze“, stammt von den schlanken Türmchen, die es einst krönten.
+
+Karl IV. ließ es zwischen 1348 und 1350 errichten, um den einzigen Zugang zum Wyschehrad zu sichern, den nicht schon die Natur verteidigte, die offenere Südostseite. Gebaut wurde mit echter Überzeugung: eine zweigeschossige Torfestung, mehr als 27 Meter breit, mit Wehrgang, Schießscharten, hölzernen Verteidigungsanlagen und Ecktürmen. Architekturhistoriker zählen sie zu den ehrgeizigsten Befestigungen im vorhussitischen Böhmen. Die folgenden Jahrhunderte überstand sie nicht. Als der Wyschehrad Mitte des 17. Jahrhunderts zur Barockfestung umgebaut wurde, war das Tor bereits abgerissen; übrig blieben nur ein Stück seines Erdgeschosses und die Gewölberippen der mittleren Durchfahrt. Heute beherbergt diese Durchfahrt statt einer Garnison ein Besucherinformationszentrum.
+
+🎁 Bonus: Wer sehen will, wie die Špička in voller Höhe aussah, muss den Wyschehrad verlassen und auf den Petřín steigen. Für die Jubiläumsausstellung von 1891 wurde dort eine kleine Nachbildung des Tors gebaut, und sie steht noch heute als Eingang zum Spiegellabyrinth: ein Tor, das einst Feinde fernhielt und heute Familien hineinlässt, damit sie sich verirren.`,
     },
   },
   {
@@ -20908,6 +22291,13 @@ Archeolog Ivan Borkovský odkryl základy v letech 1950 a 1951. Našel také hro
 考古学家伊万·博尔科夫斯基在1950年和1951年挖出了它的地基。他还发现了一座10世纪初的墓，葬着一位身份显赫的男子和一位女子，他认定这是博日沃伊的儿子斯皮季赫涅夫一世公爵和他的妻子。这一判断至今仍有争议，但如果他说对了，那就是父亲建了教堂，儿子葬在了里面。在第二庭院和第四庭院之间的通道里，隔着一面玻璃墙可以看到出土教堂的一部分。
 
 🎁 彩蛋：所以城堡里最古老的教堂既不是圣维特大教堂，也不是圣乔治圣殿，而是一座几乎没人见过的建筑，静静躺在办公楼底下的黑暗里。`,
+      de: `Unter den Büros der Prager Burg liegen die Fundamente der ältesten Kirche auf dem Burgberg. Die Marienkirche wurde im späten 9. Jahrhundert gebaut, verschwand bis zum 13. Jahrhundert und blieb dann rund siebenhundert Jahre vergessen, bis Archäologen sie wiederfanden.
+
+Die Überlieferung schreibt ihre Gründung in den 880er-Jahren Bořivoj I. zu, dem ersten christlichen Herzog Böhmens, kurz nachdem er seinen Sitz vom alten Burgwall Levý Hradec auf den Felsrücken über der Moldau verlegt hatte. Es war ein bescheidener Bau, ein kleines rechteckiges Schiff mit runder Apsis, aber es war die erste Kirche an dem Ort, der zum Zentrum der tschechischen Macht werden sollte. Bis zum 13. Jahrhundert war sie unter späteren Bauten verschwunden, und nur noch schriftliche Quellen erinnerten an sie.
+
+Der Archäologe Ivan Borkovský legte die Fundamente 1950 und 1951 frei. Er fand auch das Grab eines hochrangigen Mannes und einer Frau aus dem frühen 10. Jahrhundert und deutete sie als Herzog Spytihněv I., Bořivojs Sohn, und seine Frau. Diese Zuordnung ist bis heute umstritten, aber wenn er recht hatte, baute der Vater die Kirche, und der Sohn wurde in ihr begraben. Ein Teil der ausgegrabenen Kirche ist durch eine Glaswand im Durchgang zwischen dem zweiten und dem vierten Burghof zu sehen.
+
+🎁 Bonus: Die älteste Kirche der Burg ist also weder der Veitsdom noch die St.-Georgs-Basilika. Die Ehre gebührt einem Bau, den fast niemand sieht und der im Dunkeln unter dem Bürotrakt liegt.`,
     },
   },
   {
@@ -21053,6 +22443,11 @@ Začínala jako přízemní dům vyšehradské kapituly, který místní obec ko
 它最初是维谢赫拉德教士团的一栋平房，1765年当地社区买下了它，加了一座小塔，让它看起来像个官府。1850年维谢赫拉德获得了独立于教士团的自治权，这栋房子成了它的市政厅。1867年至1871年，营造师约瑟夫·霍尔基给它换上了如今的新文艺复兴外观，立面上至今还有徽章、钟和1871年的字样。市政厅这份差事没干多久：1883年维谢赫拉德并入布拉格，不久之后整栋楼都交给了教育。从1949年起，这里是一所职业学校，如今叫维谢赫拉德职业学校，培养厨师、美发师、售货员等行当的年轻人。
 
 🎁 彩蛋：在它不再管理任何人之后很久，这座旧市政厅还在做一件公共服务：当地人把它的楼梯间当作上维谢赫拉德要塞的捷径，这个习惯一直延续到20世纪60年代。`,
+      de: `Das Ehemalige Wyschehrader Rathaus in der Vratislavova-Straße ist ein bescheidener Neorenaissancebau mit einem kleinen Turm und einer Uhr. Im Lauf seines Lebens war es ein Häuschen im Besitz der Kirche, das Rathaus einer winzigen selbstständigen Stadt, eine Abkürzung hinauf zur Festung und ist nun schon seit vielen Jahrzehnten eine Schule.
+
+Es begann als ebenerdiges Haus des Wyschehrader Kapitels, das die Gemeinde 1765 kaufte und mit einem Türmchen versah, damit es amtlich aussah. 1850 erhielt Wyschehrad eine vom Kapitel unabhängige Selbstverwaltung, und das Haus wurde sein Rathaus. Zwischen 1867 und 1871 gab ihm der Baumeister Josef Horký seine heutige Neorenaissance-Gestalt, mit einer Fassade, die bis heute ein Wappen, eine Uhr und die Jahreszahl 1871 trägt. Lange behielt das Rathaus seine Aufgabe nicht: 1883 wurde Wyschehrad ein Teil Prags, und bald darauf ging das ganze Gebäude an das Schulwesen. Seit 1949 beherbergt es eine Berufsschule, heute das Odborné učiliště Vyšehrad, das junge Leute in Berufen wie Koch, Friseur oder Einzelhandel ausbildet.
+
+🎁 Bonus: Lange nachdem es niemanden mehr regierte, leistete das alte Rathaus noch einen weiteren öffentlichen Dienst: Die Einheimischen nutzten sein Treppenhaus als Abkürzung hinauf zur Festung Wyschehrad, eine Gewohnheit, die sich bis in die 1960er-Jahre hielt.`,
     },
   },
   {
@@ -21111,6 +22506,11 @@ Socha pochází z roku 1709 z dílny Brokoffů, nejvytíženějších sochařů 
 雕像作于1709年，出自布罗科夫家族的工坊，他们是桥上最忙碌的雕塑家。它特别的地方在于出钱的人：不是修道院，也不是贵族世家，而是老城议员马雷克·贝尔纳德·约阿内利，纯属私人的虔诚之举。和桥上大多数雕像一样，它饱受风雨岁月侵蚀，如今看到的是后来的复制品，原作则另处妥善保存。
 
 🎁 彩蛋：沃伊切赫的遗体身后可谓波折重重。他被葬在波兰的格涅兹诺，1039年，捷克公爵布热蒂斯拉夫一世洗劫格涅兹诺，把他的圣髑运回了布拉格，如今安放在圣维特大教堂。格涅兹诺那边则一直坚称，捷克人运走的是错的遗体。两个国家就这样客客气气地争了将近一千年同一位圣人。`,
+      de: `Der heilige Adalbert, auf Tschechisch Vojtěch, steht auf der Karlsbrücke unter den dreißig Heiligen. Er war der zweite Bischof von Prag, ein tschechischer Adliger aus dem Geschlecht der Slavníkiden, und starb 997 als Märtyrer, als er die heidnischen Pruzzen an der Ostseeküste zu bekehren versuchte.
+
+Die Statue stammt von 1709 aus der Werkstatt der Brokoffs, der meistbeschäftigten Bildhauer auf der Brücke. Ungewöhnlich ist, wer sie bezahlt hat: kein Kloster und keine Adelsfamilie, sondern Markus Bernhard Joanelli, ein Ratsherr der Altstadt, als private Geste der Frömmigkeit. Wie die meisten Statuen auf der Brücke litt sie unter Wetter und Zeit, und was man heute sieht, ist eine spätere Kopie; das Original wird sicher an anderer Stelle aufbewahrt.
+
+🎁 Bonus: Adalberts Leichnam hatte ein bewegtes Nachleben. Begraben wurde er im polnischen Gnesen, und 1039 überfiel der böhmische Herzog Břetislav I. Gnesen und brachte seine Reliquien nach Prag, wo sie im Veitsdom ruhen. Gnesen wiederum beharrt seit jeher darauf, dass die Tschechen den falschen Leichnam mitgenommen haben. Zwei Länder beanspruchen also seit fast tausend Jahren höflich denselben Heiligen.`,
     },
   },
 
@@ -23071,6 +24471,13 @@ Tramvaj sem dorazila v roce 1930 a do roku 1952 zde vznikla i řádná smyčka N
 有轨电车1930年通到这座广场，到1952年，这里还建成了一处正式的环形调头道"Na Lísku"，出名到成了1957年电影《在终点站》的取景地，这是最早正面处理酗酒题材的捷克斯洛伐克电影之一，讲述的正是住在电车终点站旁一栋公寓楼里的居民们的故事。1974年，地铁C线在这条终点线正下方开通，电车随之停运；到了八十年代，这座广场已经被建筑物彻底填满（住宅文化之家、几家银行、商业设施），以至于它自己的官方名称在1983年被正式取消。如今，地铁出口是这片街区最接近"市中心"的东西。
 
 🎁 彩蛋：如果你想看看这片街区真正最古老的建筑，不妨绕开地铁出口，走几分钟去看看绿狐地区那座水塔。它自1907年起便矗立在那里，如今仍在布拉格的一角默默履行着自己的建筑职责，而这个街角，恰恰以一座严格来说已经不复存在的广场命名。`,
+      de: `Willkommen auf dem Budějovické náměstí, einem Platz, der schon vor Jahrzehnten aufgehört hat, ein Platz zu sein, und den Namen trotzdem still behalten hat. Wer heute hier steht, findet einen Metroeingang, ein paar Bürotürme und dichten Verkehr. Die tatsächliche offene Fläche, die diesen Namen einst rechtfertigte, wurde in den 1980er Jahren überbaut.
+
+1922 wurden Nusle, Michle und Krč, bis dahin eigenständige Gemeinden, nach Prag eingemeindet. Jahrelang waren die einzigen echten Wahrzeichen auf dem Gelände des künftigen Platzes zwei Wassertürme aus Backstein. Der bekanntere von ihnen, 1906–1907 nach einem Entwurf von Jan Kotěra (einer Gründerfigur der modernen tschechischen Architektur) im nahen Na Zelené Lišce gebaut, steht noch heute als geschütztes Kulturdenkmal. Daneben entstand zwischen 1932 und 1938 die Vorkriegssiedlung Zelená Liška, und der Platz selbst erhielt 1941 offiziell seinen Namen.
+
+Die Straßenbahn erreichte den Platz 1930, und bis 1952 war direkt darauf eine richtige Wendeschleife namens Na Lísku entstanden, bekannt genug, um zum Schauplatz von „Tam na konečné“ (1957) zu werden, einem der ersten tschechoslowakischen Filme, die sich dem Thema Alkoholismus widmeten; er begleitet die Bewohner eines Mietshauses an einer Straßenbahnendstation. Diese Endstation wurde 1974 aufgelassen, als direkt darunter die Metrolinie C eröffnete, und bis in die 1980er Jahre war der Platz so gründlich überbaut (das Haus der Wohnkultur, mehrere Banken, Geschäfte), dass sein eigener offizieller Name 1983 abgeschafft wurde. Der Metroausgang ist heute das, was einem Ortszentrum des Viertels am nächsten kommt.
+
+🎁 Bonus: Wenn Sie lieber das tatsächlich älteste erhaltene Bauwerk des Viertels sehen möchten, lassen Sie den Metroausgang links liegen und gehen Sie ein paar Minuten zum Wasserturm in Na Zelené Lišce. Er steht seit 1907 und leistet still seine architektonische Arbeit in einem Winkel Prags, der nach einem Platz benannt ist, den es streng genommen gar nicht mehr gibt.`,
     },
   },
   {
@@ -23148,6 +24555,13 @@ Na konci roku 2016 budovu koupila společnost RSJ Investments společně s Eduar
 2016年底，这栋大楼被RSJ Investments连同爱德华·库切拉和帕维尔·鲍季什（杀毒软件公司Avast的两位创始人）以约30亿捷克克朗的价格买下，Avast如今占据了大楼约三分之一的办公空间，另一位租户是DXC Technology。他们为此次收购专门注册的控股公司，如今确确实实登记在捷克商业登记簿上，公司名叫"进取号企业"，大概是布拉格唯一一栋连注册文件都在向《星际迷航》致敬的写字楼。
 
 🎁 彩蛋：没有曲速引擎，没有传送室，而且就公开登记信息来看，董事会里也没有哪位真正的星舰舰长。有的只是一家杀毒软件公司的创始人、一种非常直白的幽默感，以及一栋在被他们买下之前，就已经叫作"企业号"的弧形玻璃大楼。`,
+      de: `Willkommen am Enterprise-Gebäude, einem geschwungenen gläsernen Büroturm auf der Ebene von Pankrác, dessen organische, V-förmige Gestalt aus jedem vorbeifahrenden Auto die Blicke auf sich zieht und dessen Eigentümerstruktur sich als noch besserer Witz entpuppt als die Architektur selbst.
+
+Errichtet wurde es zwischen Juni 2014 und Dezember 2016 vom österreichischen Projektentwickler Erste Group Immorent, nach einem Entwurf des Architekten Vladimír Krátký und gebaut von Strabag, für rund 70 Millionen Euro. Seine zwei geschwungenen Flügel treffen sich in einem lockeren V, das der Kurve der darunterliegenden Straße 5. května folgt, für einen Bürobau eine ungewöhnliche Rücksicht auf die Umgebung. Das ganze Gebäude ist 50 Meter hoch und 120 Meter lang, mit 13 Geschossen über und 4 unter der Erde. Von seinen 31.691 Quadratmetern sind 29.069 Büroflächen der Klasse A, dazu kommen 400 Stellplätze und eine Umweltzertifizierung BREEAM Excellent. Ein öffentliches Atrium im Erdgeschoss mit Café, kleinem Garten und Galerieraum steht allen offen, die vorbeikommen, nicht nur den Leuten, die hier arbeiten.
+
+Ende 2016 kauften RSJ Investments zusammen mit Eduard Kučera und Pavel Baudiš, den beiden Gründern der Antivirenfirma Avast, das Gebäude für rund 3 Milliarden Kronen. Avast belegt heute etwa ein Drittel der Büros, neben Mietern wie DXC Technology. Die Holdinggesellschaft, die sie für den Kauf gründeten, ist tatsächlich im tschechischen Handelsregister unter dem Namen Starship Enterprise, a.s. eingetragen, vermutlich der einzige Prager Büroturm, dessen Papiere zugleich eine Star-Trek-Anspielung sind.
+
+🎁 Bonus: Kein Warpantrieb, kein Transporterraum und, soweit öffentliche Register verraten, auch kein echter Raumschiffkapitän im Vorstand. Nur die Gründer einer Antivirenfirma, ein sehr wörtlicher Sinn für Humor und ein geschwungenes Glasgebäude, das schon Enterprise hieß, bevor sie es überhaupt kauften.`,
     },
   },
   {
@@ -23675,6 +25089,13 @@ Réva tu rostla ještě 13. července 1420, v den, kdy se tudy pražské posily 
 1420年7月13日那天，这片葡萄藤依然长在这里，那正是布拉格援军沿着这道山坡包抄、把十字军骑兵逼到山崖边的日子。此后几个世纪里，战乱、城市扩张、交通建设、天气以及无人打理，逐渐蚕食了布拉格的葡萄园，到20世纪中叶，布拉格城内那些满是葡萄藤的山坡，几乎已经从地图上彻底消失了。
 
 🎁 彩蛋：这一小片葡萄园在2019年重新种下，作为那片旧日风景的一小块残迹复原，占地约1300平方米，约686株葡萄藤沿着山坡一路爬向山顶的纪念碑。它如今身兼两职：既是从塔霍夫斯凯广场进入公园的一道优雅入口，也在默默地稳固着这片山坡，就像这里的葡萄园历来所做的那样。`,
+      de: `Willkommen am Weinberghang am Vítkov, einem bescheidenen Streifen Reben auf genau dem Hügel, an dem einst sechzig hussitische Verteidiger ein Heer von Tausenden zerschlugen. Das mittelalterliche Prag, so stellt sich heraus, baute hier die ganze Zeit still und leise Wein an.
+
+Die erste Erwähnung von Weinbergen an diesem Hang stammt aus dem Jahr 1348. Der Hügel selbst ist nach einem der Winzer benannt, die hier Land besaßen, einem Prager Ratsherrn namens Vítek z Hory (ein ganz anderer Vítek als der adlige Vítek von Prčice, dessen Nachkommen weiter südlich ein ganz anderes Erbe hinterließen). Karl IV. förderte den Weinbau aktiv und ließ während seiner Herrschaft an den Prager Hängen Weinberge anlegen, und zur Zeit Rudolfs II. zählte die Stadt rund zweitausend Weinberge auf über siebenhundert Hektar.
+
+Die Reben standen noch am 13. Juli 1420 hier, als Prager Verstärkung sich durch eben diesen Hang schlug, um die Reiterei der Kreuzfahrer zu umgehen und sie gegen den Felsen oberhalb zu drängen. Jahrhunderte von Kriegen, wachsender Bebauung, Verkehr, Wetter und schlichter Vernachlässigung setzten den Weinbergen der Stadt danach stetig zu, und bis Mitte des 20. Jahrhunderts waren Prags rebenbedeckte Hänge fast völlig von der Karte verschwunden.
+
+🎁 Bonus: Genau dieses Stück kam 2019 zurück, neu bepflanzt als kleines Fragment jener älteren Landschaft, rund 1.300 Quadratmeter und etwa 686 Rebstöcke, die den Hang hinauf zur Gedenkstätte klettern. Es erfüllt zwei Aufgaben zugleich: als Parkeingang vom Tachovské náměstí und als stiller Erosionsschutz, der den Hang zusammenhält, so wie es die Weinberge hier schon immer getan haben.`,
     },
   },
   {
@@ -23812,6 +25233,13 @@ Když v roce 1918 vzniklo Československo, dlouhá éra Černínů skončila a z
 1918年捷克斯洛伐克建国后，切尔宁家族的长期统治宣告结束，城堡最终落入国家手中，如今仍是内政部的办公场所，不对普通游客开放。周围的园林讲述着一个稍微友善一点的故事：切尔宁家族18世纪建立的城堡花园，如今作为"维诺日公园"保留了下来，19世纪被改造成英式风景园林，自1982年起被列为自然保护区，免费开放，比它当初陪衬的那座城堡好逛得多。
 
 🎁 彩蛋：城堡的园区里还曾有一座属于自己的圣约翰·内波穆克礼拜堂。对于一座整个20世纪都在悄悄用达官贵人换取文件柜的建筑来说，这倒是个恰如其分的巴洛克式细节。`,
+      de: `Ein Barockschloss, das einst einen Erzherzog, einen deutschen Kaiser und den Mann beherbergte, dessen Ermordung den Ersten Weltkrieg auslöste, verbringt seine Tage heute mit Papierkram für das tschechische Innenministerium: keine Führungen, keine Kasse, nur eine Behörde hinter einer sehr ansehnlichen Fassade aus dem 18. Jahrhundert.
+
+Die frühe Geschichte des Guts gehörte der Kirche: Das mittelalterliche Vinoř war Besitz des Wyschehrader Kapitels, bevor es an Prager Bürger ging und ab dem 17. Jahrhundert an die Adelsfamilie Czernin, die es bis 1918 hielt. Seine heutige markante Gestalt verdankt es einem Umbau von 1719–1724 durch František Maxmilián Kaňka, den Hofarchitekten der Czernins. Er stockte den Bau auf, zog neue Gewölbe ein und rahmte ihn mit einem Ehrenhof aus Wirtschaftsgebäuden. In seiner Blütezeit im frühen 20. Jahrhundert zählten zu den verzeichneten Gästen des Schlosses angeblich Erzherzog Franz Ferdinand d'Este, der deutsche Kaiser Wilhelm II. und Erzherzog Karl, der spätere letzte Habsburgerkaiser.
+
+Mit der Gründung der Tschechoslowakei 1918 endete die lange Ära der Czernins, und das Schloss ging schließlich in Staatsbesitz über, wo es bis heute als Ministeriumsbüro dient, für Gelegenheitsbesucher verschlossen. Das umliegende Gelände erzählt eine etwas freundlichere Geschichte: Der Schlosspark der Czernins aus dem 18. Jahrhundert hat als Vinořský park überlebt, im 19. Jahrhundert zu einem englischen Landschaftsgarten umgestaltet und seit 1982 als Naturschutzgebiet geschützt. Er ist kostenlos, offen und deutlich leichter zu besuchen als das Gebäude, dem er einst als Kulisse dienen sollte.
+
+🎁 Bonus: Das Schloss hatte auf seinem Gelände eine eigene Kapelle des heiligen Johannes von Nepomuk, ein passend barocker Akzent für ein Gebäude, das das ganze 20. Jahrhundert damit verbrachte, still und leise adelige Gäste gegen Aktenschränke einzutauschen.`,
     },
   },
   {
@@ -24014,6 +25442,13 @@ Sousoší, které tu dnes stojí, je mnohem mladší než astronomové, jež zob
 如今立在这里的雕像，其实比它所纪念的两位天文学家年轻得多。雕塑家约瑟夫·瓦伊采与建筑师弗拉基米尔·皮哈合作，于1984年在新建成的扬·开普勒中学门前将其揭幕，这所学校正好建在昔日库尔兹别墅的原址上。从此这里成了新世界与波霍热莱茨蜿蜒街巷间广为人知的地标，也是徒步导览团常用的集合地点。
 
 🎁 彩蛋：雕像里两人并肩而立、气定神闲的姿态，其实比历史上的真实关系融洽得多。第谷把数据攥得死死的，也把这位年轻同事管得死死的，直到他本人去世，开普勒才真正拿到了那些数字与自由，最终成了两人当中更出名的那一个。`,
+      de: `Willkommen am Denkmal für Tycho Brahe und Johannes Kepler, einem bronzenen Doppelporträt zweier der bedeutendsten Astronomen der Geschichte. Die beiden stehen gemeinsam auf dem Pohořelec, fast genau an der Stelle, an der sie sich einst ein Haus, eine Sammlung von Sternkarten und, den meisten Berichten zufolge, ein ausgesprochen kratzbürstiges Arbeitsverhältnis teilten.
+
+Tycho Brahe kam 1599 auf Einladung Kaiser Rudolfs II. nach Böhmen und ließ sich zunächst in Benátky nad Jizerou nieder, bevor Rudolf ihn nach Prag holte und zum kaiserlichen Mathematiker ernannte. Er wohnte im Viertel Nový Svět unterhalb der Prager Burg, in einem Haus, das später als Kurz-Villa bekannt war. Johannes Kepler kam am 3. Februar 1600 als Assistent zu ihm, und die beiden verbrachten ein schwieriges Jahr Seite an Seite. Brahe hütete seine über Jahrzehnte gesammelten präzisen Beobachtungsdaten bekanntermaßen eifersüchtig, und Kepler, schon damals überzeugt, dass sich die Planeten auf eine Weise bewegten, die Brahes eigenes Modell nicht erklären konnte, haderte mit dem begrenzten Zugang, den er bekam. Brahe starb im Oktober 1601 plötzlich; Kepler erbte sowohl seinen Posten als auch seine Daten und leitete daraus die Gesetze der Planetenbewegung ab, die am Ende die Sonne und nicht die Erde in den Mittelpunkt der Geschichte stellten.
+
+Das Denkmal, das heute hier steht, ist viel jünger als die Astronomen, die es zeigt. Der Bildhauer Josef Vajce enthüllte es 1984 zusammen mit dem Architekten Vladimír Pýcha vor dem neu gebauten Gymnázium Jana Keplera, einer Schule, die genau auf dem Grund der einstigen Kurz-Villa errichtet wurde. Seitdem ist es ein vertrauter Orientierungspunkt und ein beliebter Treffpunkt für Stadtführungen durch die verwinkelten Gassen von Nový Svět und Pohořelec.
+
+🎁 Bonus: Die ruhige Pose Schulter an Schulter ist freundlicher, als es die Überlieferung nahelegt. Brahe hielt seine Daten unter Verschluss und seinen jüngeren Kollegen an der kurzen Leine, und erst Brahes Tod gab Kepler die Freiheit, und die Zahlen, die er brauchte, um der berühmtere der beiden zu werden.`,
     },
   },
   {
@@ -24055,6 +25490,13 @@ Jeho nejslavnějším obyvatelem 20. století přitom nebyl žádný diplomat: m
 它在20世纪最出名的住客其实并非外交官：新艺术运动最具代表性的一批海报作品的作者、画家阿尔丰斯·穆夏，1911年至1924年间就住在这座宫殿里工作，正是他绘制大型系列画作《斯拉夫史诗》的那些年。1924年，意大利政府接管了这栋建筑，此后它便一直是意大利驻布拉格大使馆的所在地。
 
 🎁 彩蛋：一条悬空通道把宫殿的上层直接连到城堡阶梯上，这意味着游客沿阶梯走向布拉格城堡的途中，有一段路其实是从意大利的主权领土正下方穿过的，尽管大多数人未必意识到这一点。`,
+      de: `Willkommen im Palais der Herren von Neuhaus, einem Renaissancebau an der Schlossstiege unterhalb der Prager Burg, der in viereinhalb Jahrhunderten Adelsstadthaus, Diplomatenwohnsitz und Künstleratelier war und seit hundert Jahren ein echtes Stück Italien mitten auf der Kleinseite ist.
+
+Das Palais ging aus zwei älteren gotischen Häusern hervor, die ab den 1550er Jahren unter der Familie Wallenstein umgebaut wurden und dann, ab 1558, unter Joachim von Neuhaus, einem Angehörigen des mächtigen Neuhauser Zweigs der Witigonen, desselben südböhmischen Adelsgeschlechts, aus dem auch die Rosenberger hervorgingen. Zwischen 1563 und 1596 gab der italienische Architekt Ulrico Aostalli de Sala dem Gebäude sein unverwechselbares hochrenaissancezeitliches Gesicht: Sgraffito-gemusterte Mauern, drei ungleich gegiebelte Abschnitte und einen hängenden Übergang direkt hinaus auf die Schlossstiege. 1602 ging der Besitz an die Familie Slawata über, die in den 1680er Jahren einen frühbarocken Turm hinzufügte, 1701 an die Kolowrats und schließlich 1768 an die Familie Thun, die das Gebäude baulich mit dem benachbarten Palais Kolowrat verband, weshalb es bis heute manchmal unter dem kombinierten Namen Palais Slawata-Kolowrat-Thun geführt wird.
+
+Sein berühmtester Bewohner im 20. Jahrhundert war gar kein Diplomat: Der Maler Alfons Mucha, Schöpfer einiger der bekanntesten Plakate des Jugendstils, lebte und arbeitete von 1911 bis 1924 im Palais, in den Jahren, in denen er seinen gewaltigen Zyklus „Das Slawische Epos“ malte. 1924 übernahm der italienische Staat das Gebäude, und seitdem ist es die Italienische Botschaft in Prag.
+
+🎁 Bonus: Ein hängender Übergang verbindet das Obergeschoss des Palais direkt mit der Schlossstiege, sodass Besucher auf einem Stück des Weges hinauf zur Prager Burg, ohne es unbedingt zu merken, direkt unter italienischem Hoheitsgebiet hindurchgehen.`,
     },
   },
   {
@@ -24155,6 +25597,13 @@ Ta módní idyla ale netrvala bez přerušení. Za nacistické okupace žil kous
 但这份体面与安宁并没有一直持续下去。纳粹占领期间，抵抗运动的秘密成员、时任保护国总理阿洛伊斯·埃利亚什就住在离这里不远的地方（据称他是唯一一位被纳粹处决的被占领国政府总理），1942年他遭到逮捕并被处决。战后，这份平静又朝另一个方向翻了个面：1948年12月，共产党警方在他自己家中，以捏造的罪名逮捕了1945年布拉格起义的指挥官卡雷尔·库特尔瓦什尔将军，一关就关到了1960年才被释放。而附近莉达·巴罗娃1938年建成的别墅，则以另一种方式出了名：她战前与纳粹宣传部长约瑟夫·戈培尔的关系，让她战后的演艺事业彻底毁掉；她的妹妹佐尔卡也因这桩丑闻被国家剧院除名，后来从同一座别墅的屋顶跳楼身亡。
 
 🎁 彩蛋：这些历史，在秋千架上一点也看不出来。"鲁扎克"看起来就是它本来的样子：一座普普通通的现代游乐场，大多数下午最大的"戏剧冲突"，不过是轮到谁荡秋千。`,
+      de: `Ein ganz gewöhnlicher Spielplatz für die Nachbarschaft, versteckt in einem der exklusivsten Villenviertel Prags, ein Ort, an dem Kinder Sandburgen bauen, ein paar hundert Meter von Häusern entfernt, in denen einst ein Premierminister mit Widerstandsgeist, ein verfolgter General und einer der berüchtigtsten Skandale des Kinos der Zwischenkriegszeit zu Hause waren.
+
+Das Viertel selbst verdankt seinen Namen Hans Paul Hippmann, einem Inspektor der Güter des Prager Erzbistums im 18. Jahrhundert, der auf bisherigem Weinbergland ein kleines barock-rokokohaftes Gartenschlösschen errichtete. Es blieb ein stiller Winkel, bis es in den 1920er und 30er Jahren parzelliert und zu einem der modischsten funktionalistischen Villenviertel Prags umgebaut wurde, im Lauf der Jahre Heimat des Komikers Vlasta Burian, des Dichters und späteren Nobelpreisträgers Jaroslav Seifert, des Illustrators Cyril Bouda und der Schauspielerin Lída Baarová. Der Spielplatz selbst, im Volksmund Růžák genannt, liegt im neueren Centrální park Hanspaulka, der in späteren Jahrzehnten auf dem Gelände eines älteren örtlichen Guts angelegt wurde.
+
+Diese modische Ruhe blieb nicht ungestört. Während der NS-Besatzung lebte der Protektoratspremier und heimliche Widerstandskämpfer Alois Eliáš (angeblich der einzige Regierungschef eines besetzten Landes, den die Nazis hinrichten ließen) nur ein paar Schritte von hier, bis er 1942 verhaftet und hingerichtet wurde. Nach dem Krieg schlug die Stille des Viertels in die andere Richtung um: Im Dezember 1948 verhaftete die kommunistische Polizei General Karel Kutlvašr, den Befehlshaber des Prager Aufstands von 1945, in seinem eigenen Haus ganz in der Nähe, aufgrund erfundener Anklagen, die ihn bis 1960 hinter Gittern hielten. Und Lída Baarovás eigene Villa von 1938, ebenfalls in der Nähe, wurde auf andere Weise berüchtigt. Ihre Vorkriegsbeziehung zu NS-Propagandaminister Joseph Goebbels zerstörte nach dem Krieg ihre Karriere, und ihre Schwester Zorka, die wegen des Skandals vom Prager Nationaltheater entlassen worden war, nahm sich später das Leben, indem sie vom Dach eben dieser Villa sprang.
+
+🎁 Bonus: Von den Schaukeln aus ist von alledem nichts zu sehen. Růžák sieht genau so aus, wie er ist: ein moderner Spielplatz, auf dem an den meisten Nachmittagen die Frage, wer als Nächstes schaukeln darf, das größte Drama ist.`,
     },
   },
   {
@@ -24373,6 +25822,13 @@ Elegance měla svou cenu: původně rozpočtovaný na půl miliardy korun nakone
 优雅是有代价的：这座桥原本预算五亿克朗，最终却花掉了布拉格市13亿克朗，外加因招标程序出错而支付的1100万克朗罚款。布拉格市的地名委员会一度考虑以已故总统瓦茨拉夫·哈维尔的名字为大桥命名，直到有人指出一个明显的问题：哈维尔本人曾公开反对的，正是这座桥所属的那条内环路工程。于是，大桥最终还是保留了"特罗亚桥"这个传统名字。
 
 🎁 彩蛋：这甚至都不是布拉格第一座叫"特罗亚桥"的大桥。附近一座如今已经不复存在的旧桥，建于1928年，就顶着这个名字用了整整十八年，直到1946年改名为"街垒战士桥"，以纪念1945年5月在桥上守卫的战士们。`,
+      de: `Willkommen an der Trojabrücke, dem schlanken Stahlbogen, der seit 2014 Straßenbahnen, Autos, Radfahrer und Fußgänger zwischen Holešovice und Troja über die Moldau trägt, der jüngste von Prags Flussübergängen, und einer, der sich mit seiner Ankunft reichlich Zeit gelassen hat.
+
+Mehr als drei Jahrzehnte lang davor erledigte hier eine provisorische Straßenbahnbrücke den Übergang, Spitzname „Rámusák“ („der Krachmacher“), 1981 gebaut und, ganz ihrem Spitznamen getreu, so laut, dass niemand traurig war, als sie 2013 verschwand. Ihr Nachfolger ist eine Netzwerkbogenbrücke (die Ingenieure nennen die Bauweise „síťový oblouk“: Diagonalseile kreuzen sich zwischen Bogen und Fahrbahn, statt senkrecht herabzuhängen), 262 Meter lang, mit einem Hauptbogen von 200,4 Metern Spannweite, eine ungewöhnlich elegante Lösung für etwas, das unter all der Architektur immer noch nur ein sehr belebter Abschnitt von Prags innerem Ring ist. Der Entwurf gewann 2015 den European Steel Design Award.
+
+Die Eleganz hatte ihren Preis: Ursprünglich mit einer halben Milliarde Kronen veranschlagt, kostete die Brücke die Stadt am Ende 1,3 Milliarden, dazu eine zusätzliche Strafe von 11 Millionen Kronen wegen Fehlern bei der Ausschreibung. Prags eigene Benennungskommission erwog kurz, die Brücke nach dem früheren Präsidenten Václav Havel zu benennen, bis jemand auf das offensichtliche Problem hinwies: Havel hatte sich öffentlich gegen genau das Ringstraßenprojekt gestellt, zu dem diese Brücke gehört. Stattdessen blieb es beim traditionellen Namen Trojský most.
+
+🎁 Bonus: Es ist nicht einmal die erste Brücke in Prag, die den Namen „Trojský most“ trägt. Eine inzwischen veraltete Brücke in der Nähe, schon 1928 gebaut, hieß achtzehn Jahre lang so, bevor sie 1946 in Brücke der Barrikadenkämpfer umbenannt wurde, nach den Männern, die sie im Mai 1945 verteidigt hatten.`,
     },
   },
   {
@@ -24407,6 +25863,11 @@ Původní ocelový obloukový most na tomto místě vznikl v letech 1927–1928 
 这个位置上最初的钢结构拱桥建于1927至1928年，最初十八年里，它的名字很简单，就叫"特罗亚桥"。1945年5月，战争的最后几天，捷克起义者在这座桥上构筑街垒，整整坚守了两天，抵挡住一支党卫队装甲纵队的进攻，这段防御战的细节，如今在这座桥两端的纪念物上都有更详尽的记载。1946年，市政府将这处渡口更名为"街垒战士桥"，以纪念这些战士。可几乎没有人在如今走过这座桥时会意识到：那座1928年建成、战士们真正站立过的桥，其实早已不复存在：到了20世纪70年代末，它那狭窄的十六米宽桥面，因排水设计不良而长年积水，当时又已沦为流浪者的栖身之所，再也无法承受布拉格日益增长的交通压力；1977年到1980年间，这座桥从桥墩基础往上被彻底拆除重建。如今挂着这个名字的桥，是1980年11月28日通车的，宽度是原桥的两倍多，而它自己，从未真正经历过任何一场战斗。
 
 🎁 彩蛋：往下游几百米处，矗立着布拉格最年轻的跨河大桥，即2014年开通的"特罗亚桥"，用的正是这座桥自己在1946年放弃的那个名字。整整耗费了近七十年，这个名字最终还是绕了一圈，回到了伏尔塔瓦河的这段河道上。`,
+      de: `Willkommen an der Barikádníků-Brücke, die seit 1980 die viel befahrene Prager Nord-Süd-Magistrale zwischen Holešovice und Libeň über die Moldau trägt und die trotz ihres feierlichen Namens gar nicht die Brücke ist, für die dieser Name geschrieben wurde.
+
+Die ursprüngliche stählerne Bogenbrücke an dieser Stelle entstand 1927–28 und hieß in ihren ersten achtzehn Jahren einfach Trojský most. Im Mai 1945, in den letzten Kriegstagen, errichteten tschechische Aufständische auf dieser Brücke Barrikaden und hielten den Übergang zwei volle Tage lang gegen eine gepanzerte SS-Kolonne, eine Verteidigung, an die die Denkmäler an beiden Enden der heutigen Brücke weit ausführlicher erinnern. 1946 benannte die Stadt den Übergang zu Ehren der Kämpfer in Most Barikádníků um. Was heute beim Überqueren fast niemand ahnt: Die eigentliche Brücke von 1928, auf der die Kämpfer standen, gibt es nicht mehr. In den 1970er Jahren konnte ihre schmale, sechzehn Meter breite Fahrbahn, durch eine schlecht geplante Entwässerung ständig überflutet und inzwischen Unterschlupf für die Obdachlosen der Stadt, den wachsenden Prager Verkehr nicht mehr bewältigen, und zwischen 1977 und 1980 wurde sie abgerissen und von den Pfeilerfundamenten an neu gebaut. Die Brücke, die heute den Namen trägt, wurde am 28. November 1980 eröffnet, ist mehr als doppelt so breit wie ihre Vorgängerin und hat selbst nie eine Schlacht erlebt.
+
+🎁 Bonus: Ein paar hundert Meter flussabwärts steht Prags neueste Brücke, der 2014 eröffnete Trojský most, und trägt genau den Namen, den diese Brücke 1946 abgegeben hatte. Es hat fast siebzig Jahre gedauert, aber der Name hat trotzdem den Weg zurück an diesen Abschnitt der Moldau gefunden.`,
     },
   },
   {
@@ -24477,6 +25938,13 @@ Dnes je to místo prostě příjemné, ne ponuré: dřevěná hájovna, pár pam
 如今，这里单纯就是个惬意的去处，而非沉重之地：一座木结构的护林小屋，几棵比周围一切都年长的纪念古橡树，一片儿童游乐场，还有一尊木雕小精灵"齐米谢克"，守护着2017年开通的一条自然教育步道。仅2021一年，这片树林就录得超过461,000人次到访，相当于每公顷近29,000人次，比布拉格大多数公园好几年加起来的人流量都多。
 
 🎁 彩蛋：齐米采树林与齐米采这个城区共用一个名字，但守护步道的那尊小精灵却不是："齐米谢克"完全是为这条步道量身打造的角色，2017年由步道设计者一手创造，背后没有任何真正的民间传说。`,
+      de: `Willkommen im Čimice-Hain, 25 Hektar Eichen, Linden und Lärchen am Nordrand Prags, durch die laut den eigenen Besucherzählungen der Stadt pro Hektar mehr Menschen spazieren, joggen und radeln als durch fast jeden anderen Wald der Hauptstadt.
+
+Lange bevor er so aussah, hieß der Wald hier Temeliště, ein Eichen-Hainbuchen-Wald, der zunächst zu einem großen Gut im nahen Libeň und später zu einem landwirtschaftlichen Gut mit Sitz in Bohnice gehörte; das meiste, was heute hier steht, wurde um die Wende zum 20. Jahrhundert gezielt neu gepflanzt. Die Verbindung zu Bohnice erwies sich als bedeutsamer als nur ein gemeinsamer Name: 1903 kaufte das Land das gesamte 303 Hektar große Gut Bohnice samt diesem Hain, eigens um Prags neue psychiatrische Anstalt zu bauen, deren therapeutische Gärten und Krankenhausgebäude zwischen 1904 und 1914 gleich nebenan entstanden. Der Hain selbst blieb vom Bau verschont und durfte weiterwachsen.
+
+Heute ist er schlicht ein angenehmer Ort und kein düsterer: ein hölzernes Forsthaus, ein paar denkmalgeschützte alte Eichen, älter als alles, was um sie herum gepflanzt wurde, ein Kinderspielplatz und ein geschnitzter Holzkobold namens Čimísek, der über einen 2017 eröffneten Lehrpfad wacht. Allein 2021 verzeichnete der Hain über 461.000 Besuche, fast 29.000 pro Hektar, mehr Fußverkehr, als die meisten Prager Parks in Jahren sehen.
+
+🎁 Bonus: Der Čimický háj teilt seinen Namen mit dem Stadtteil Čimice, nicht aber mit dem Kobold, der seinen Pfad bewacht. Čimísek wurde eigens für den Anlass erfunden, ein Maskottchen ganz ohne Volksüberlieferung, abgesehen von der, die ihm die Gestalter des Lehrpfads 2017 mitgaben.`,
     },
   },
   {
@@ -24602,6 +26070,13 @@ Ta výpůjčka měla být od začátku jen zkouškou. V roce 2021 dala městská
 那次出借，从一开始就只是个试验。2021年，区政府把决定权交给了居民自己：这座瞭望塔和咖啡馆，是该永久留在拉德龙卡，还是该收回仓库？答案，被之后连年续约的事实印证得很清楚：一座原本要被当废铁处理的雕塑，成了公园里一个固定的存在，与那些慢跑者、遛狗人、轮滑爱好者相伴而立，拉德龙卡本就是布拉格人气最旺的绿地之一。
 
 🎁 彩蛋：这座塔从没做过防锈处理，也没被重新上漆。裸露、任凭风雨侵蚀的钢材是刻意为之，正是苏什卡自己美学理念的一部分：让回收材料坦然地老去，而不是掩盖它的来处。`,
+      de: `Willkommen am Aussichtsturm Zapfen, einer 11,5 Meter hohen Stahlskulptur im Park Ladronka, die ihr Leben als ausrangierter Wassertank begann und als eines der umstrittensten Kunstwerke im öffentlichen Raum von Prag 6 endete: umstritten und am Ende behalten.
+
+Der Bildhauer Čestmír Suška, Jahrgang 1952, schenkt alten Industriebehältern seit Jahrzehnten ein zweites Leben als Kunst: Zisternen, Tanks und Kessel, mit dem Schneidbrenner aufgeschnitten und zu Türmen, Bänken und hohlen „Bäumen“ neu zusammengesetzt. Diese Zisterne fand sich verlassen auf einem Feld bei Trutnov. Suškas Team schnitt aus ihrer Stahlhülle 41 Gitterstufen, die zu einer acht Meter hohen Aussichtsplattform führen, und brannte dann mit einem Acetylenbrenner Reihen dreieckiger Öffnungen in die Wände, bis das Ganze von Weitem wie ein überdimensionaler Tannenzapfen aussah. Der Turm war bereits in České Budějovice, Brno und Trutnov selbst zu sehen gewesen, dazu eine Zeit lang im Prager Stadtteil Vysočany, bevor Suška ihn im Oktober 2020 Prag 6 kostenlos lieh, zunächst für achtzehn Monate, zusammen mit einem gleichnamigen Café.
+
+Die Leihgabe war von Anfang an nur als Versuch gedacht. 2021 stellte der Bezirk die Frage seinen eigenen Bewohnern: Sollen Turm und Café für immer auf der Ladronka bleiben oder zurück ins Lager? Die Antwort, bestätigt durch die wiederholten Verlängerungen des Pachtvertrags in den Jahren danach, war deutlich genug. Eine Skulptur, die einst für den Schrottplatz bestimmt war, ist zu einem festen Punkt des Parks geworden, mitten zwischen den Joggern, Hundebesitzern und Inlineskatern, die die Ladronka schon vorher zu einem der belebtesten Grünflächen Prags gemacht hatten.
+
+🎁 Bonus: Nichts an dem Turm ist rostgeschützt oder neu gestrichen. Der blanke, verwitternde Stahl ist Absicht, Teil von Suškas eigener Ästhetik, die wiederverwertetes Material offen altern lässt, statt zu verbergen, woher es stammt.`,
     },
   },
   {
@@ -25852,6 +27327,13 @@ Ten původní centrální koncept se ale nedochoval celý. V roce 1772 zaplatil 
 那份最初的中心对称设计并没有完整保留下来。1772年，当时的教堂监护人耶稣会出资3221枚金币，请建筑师安东宁·施密德将其改建为常见的矩形中殿，并新建了圣坛。这次改建极为彻底，如今能看出罗马式原貌的，就只剩带联窗的钟塔、西侧的半圆室，以及墙角处残存的几段旧墙。1900至1901年的一次勘察与修复，特意想找回被巴洛克风格掩盖的原貌；2017年的室内施工，又在西墙一带发现了更多罗马式的旧砌体。就在这两次发现之间，1909年至1912年间，本堂由作家兼神父因德日赫·希蒙·巴尔管理，他当时以邻近的奥热赫村为驻地任神父，日后则以描写霍多斯科乡村生活的小说闻名。
 
 🎁 彩蛋：站在下方广场上看，这座教堂如今不过是一座普普通通、收拾得干干净净的巴洛克风格乡村教堂：朴素的立面，棱柱形钟楼，完全看不出灰泥之下藏着一份罕见的拜占庭式平面布局。对一座最有意思的决定是在八百年前做出、此后两百年却一直被小心翼翼掩盖起来的建筑来说，这倒是个挺贴切的结局。`,
+      de: `Willkommen in der St.-Peter-und-Paul-Kirche in Řeporyje, einem Bau, dessen romanisches Gerippe aus dem 12. Jahrhundert zu einem der eigenwilligsten Grundrisse der böhmischen Kirchenarchitektur geformt wurde, bevor eine Renovierung im 18. Jahrhundert ihm diese Exzentrik größtenteils still und leise ausredete.
+
+Im Kern begann die Kirche als quadratischer romanischer Zentralbau mit vier abgehenden Apsiden, ein Vierpass-Grundriss, der in Böhmen kaum irgendwo verwendet wurde und im Geist eher einer byzantinischen Kapelle gleicht als den langen Schiffen, die hier die meisten Pfarrkirchen prägen. Im Mittelalter kam ein prismatischer Turm hinzu, und 1352 war die Kirche eine vollwertige Plebanie geworden, also eine eigenständige Pfarrei und kein Anhängsel eines anderen Ortes.
+
+Der ursprüngliche Zentralbau überlebte nicht unversehrt. 1772 zahlte der Jesuitenorden, damals Patron der Kirche, dem Baumeister Antonín Schmied 3.221 Goldstücke für den Umbau zu einem gewöhnlichen rechteckigen Schiff mit neuem Presbyterium, ein Umbau so gründlich, dass nur noch der Turm mit seinen gekoppelten Fenstern, die westliche Apsis und ein paar Mauerreste an den Ecken das romanische Original darunter verraten. Eine Untersuchung und Restaurierung 1900/01 suchte gezielt nach dem, was der Barock begraben hatte, und Arbeiten im Inneren förderten 2017 entlang der Westwand noch mehr altes romanisches Mauerwerk zutage. Zwischen diesen beiden Wiederentdeckungen, von 1909 bis 1912, verwaltete der Schriftsteller und Priester Jindřich Šimon Baar die Pfarrei, bekannt vor allem für seine Romane über das bäuerliche Leben im Chodenland, während er gleich nebenan in Ořech saß.
+
+🎁 Bonus: Vom Platz unten sieht die Kirche heute aus wie jede andere ordentliche barocke Dorfkirche: schlichte Fassade, prismatischer Turm, nichts, was einen Passanten ahnen ließe, dass unter dem Putz ein seltener byzantinisch anmutender Grundriss steckt. Ein passendes Schicksal für einen Bau, dessen interessanteste Entscheidung vor acht Jahrhunderten getroffen und dann zweihundert Jahre lang sorgfältig überdeckt wurde.`,
     },
   },
 
@@ -25962,6 +27444,13 @@ Gestapo pod velením SS důstojníka Dittmara Bingela vysílačku vypátralo a v
 党卫队军官迪特马尔·宾格尔带队的盖世太保追踪到信号来源，于1941年10月3日至4日夜间突袭了这座建筑。克莱奇卡与内梅切克把自己反锁在浴室里，赶在被发现前烧毁了部分文件；克莱奇卡宁可开枪自尽，也不愿被活捉。卡雷尔·普罗科普当晚从院子里逃脱，但后来仍被逮捕，1943年在柏林普勒岑湖监狱被处决。他的儿子米罗斯拉夫，以及梅德日克与内梅切克，都死于毛特豪森集中营；卡雷尔的妻子埃米莉在拉文斯布吕克集中营中挺过了囚禁，活到了战争结束。
 
 🎁 彩蛋：这座关税站建筑挺过了战争，却在2001年被拆除。原本的纪念牌匾被移到了当地的"猎鹰"体育会会所，2014年，市政府在新布托维采地铁站附近为这五位牺牲者揭幕了这座新的砂岩纪念碑，青铜浮雕上刻着那座已经消失的建筑。五个人曾在那里，尽己所能地坚持得比占领更久一点，直到最终，占领还是追上了他们所有人。`,
+      de: `Willkommen beim Denkmal für die Helden des Akzisehauses Jinonice, einer Gedenkstätte für fünf Männer, die zehn Monate lang die wichtigsten Geheimdienstinformationen der Tschechoslowakei im Krieg aus einem abgelegenen Zollhaus am Stadtrand von Prag funkten, bis zu der Nacht, in der die Gestapo sie schließlich fand.
+
+Das Gebäude selbst war ein alter Zollposten am Rand von Jinonice, an der Grenze des damaligen Groß-Prag. Von Januar bis Oktober 1941 diente es als Stützpunkt für zwei geheime Funkstationen, Sparta I und Sparta II, betrieben vom Zollbeamten Karel Prokop, seinem Sohn Miroslav und ihren Mitstreitern von ÚVOD (der Zentralen Führung des Heimatwiderstands): Jindřich Klečka, Stanislav Medřík und Antonín Němeček. Gemeinsam sandten sie rund 8.230 verschlüsselte Nachrichten an den tschechoslowakischen Nachrichtendienst in London, eine der ausdauerndsten Funkoperationen des Widerstands im ganzen besetzten Europa.
+
+Die Gestapo, die das Signal unter dem SS-Offizier Dittmar Bingel verfolgte, stürmte das Gebäude in der Nacht vom 3. auf den 4. Oktober 1941. Klečka und Němeček verbarrikadierten sich in einem Badezimmer und verbrannten, was sie an Dokumenten konnten, bevor man sie fand; Klečka erschoss sich, um nicht lebend gefangen zu werden. Karel Prokop entkam in jener Nacht über den Hof, wurde aber später verhaftet und 1943 im Berliner Gefängnis Plötzensee hingerichtet. Sein Sohn Miroslav, Medřík und Němeček kamen alle im Konzentrationslager Mauthausen um; Karels Frau Emilie überlebte die Haft in Ravensbrück und erlebte das Kriegsende.
+
+🎁 Bonus: Das Akzisehaus selbst überstand den Krieg, nur um 2001 abgerissen zu werden. Seine ursprüngliche Gedenktafel kam in eine örtliche Sokol-Halle, und 2014 enthüllte die Stadt nahe der Metrostation Nové Butovice dieses neue Sandsteindenkmal. Sein Bronzerelief zeigt das verschwundene Gebäude, in dem fünf Männer einst still einer Besatzung trotzten, so lange sie konnten, bis sie am Ende alle von ihr eingeholt wurden.`,
     },
   },
 
@@ -25998,6 +27487,13 @@ A přesně k tomu slouží zvířata. Od začátku 21. století provozuje komuni
 而这正是动物们派上用场的地方。自21世纪初起，一个名为"布拉格牧场"的社区放牧项目，就在布拉格周边约35公顷分散的牧地（包括这一处）放养绵羊、山羊，偶尔还有马匹；这实际上是在刻意恢复一种早已没人需要的土地管理方式，自打畜牧业不再是首都近郊土地的默认用途以来，它就一直被搁置。这些动物每年都会啃食掉杂草与灌丛，阻止草甸重新长成森林，也顺带给那些完全依赖这种开阔、花草繁茂草地才能生存的珍稀蝴蝶，留了一处栖身之所。
 
 🎁 彩蛋：这大概是"保护自然"最不高科技的一种做法：把一群山羊放出去，让它们做山羊一直在做的事，仅此而已。4月到10月间来这里走走，多半能撞见牧场当值的"员工"正在工作：布拉格最省事，或许也是最有效的一支自然保护队伍。`,
+      de: `Willkommen auf der Prager Weide, einem Stück steilen Karstgraslands am südwestlichen Stadtrand, wo sich buchstäblich Schafe und Ziegen um die Pflege kümmern. Vor hundert Jahren wäre diese Naturschutzstrategie niemandem aufgefallen, heute gilt sie als echte ökologische Innovation.
+
+Die Weide liegt im geschützten Naturdenkmal Zmrzlík, an der Grenze zwischen Zadní Kopanina und Radotín, an den Hängen über dem Mlýnský-Bach. Ihre steilen Flanken legen einen so bedeutenden Abschnitt silurischen Gesteins frei, dass die Kopanina-Formation, eine anerkannte geologische Einheit, die sich über weite Teile Böhmens erstreckt, direkt nach diesem Landstrich benannt ist. Sich selbst überlassen, würden die Trockenrasen hier langsam unter Gestrüpp und verwilderten Obstbäumen verschwinden; stattdessen wachsen hier noch die gefährdete Böhmische Kuhschelle, Federgras und eine Reihe wärmeliebender Wiesenarten, die ganz darauf angewiesen sind, dass der Boden offen gehalten wird.
+
+Und genau da kommen die Tiere ins Spiel. Seit Anfang der 2000er-Jahre lässt eine Bürgerinitiative namens Pražská pastvina Schaf- und Ziegenherden (gelegentlich auch ein Pferd) auf rund 35 Hektar verstreuter Weideflächen wie dieser im ganzen Prager Raum grasen. Damit belebt sie bewusst eine Bewirtschaftungsweise wieder, die niemand mehr gebraucht hatte, seit Viehhaltung nicht mehr die selbstverständliche Nutzung von Land so nah an einer Hauptstadt war. Die Tiere fressen jede Saison Gras und Gestrüpp kurz, bewahren die Wiesen davor, wieder zu Wald zu werden, und lassen nebenbei den seltenen Schmetterlingen, die genau auf diese Art von offenem, blütenreichem Grasland angewiesen sind, noch einen Ort zum Leben.
+
+🎁 Bonus: Es ist einer der seltenen Fälle, in denen „Naturschutz“ nichts Hochtechnischeres bedeutet, als eine Herde Ziegen loszulassen und sie tun zu lassen, was Ziegen schon immer getan haben. Wer zwischen April und Oktober vorbeikommt, trifft die aktuellen Bewohner der Weide wahrscheinlich bei der Arbeit an: Prags bequemstes und womöglich wirksamstes Naturschutzpersonal.`,
     },
   },
 
@@ -26117,6 +27613,13 @@ Nic netrvá věčně. Kruhová pec byla po roce 1953 zbourána, areál začal v 
 没有什么能永远存在。环形窑在1953年后被拆除，整个厂区从1968年起开始衰败，2000年的一场大火只留下四周的围墙和废弃的矿道。带有新艺术风格元素的厂房和古典主义的行政楼此后都塌成了废墟，不过这处遗址至今仍被算作布拉格的工业遗产。
 
 🎁 彩蛋：这里烧掉的石灰石，很大一部分是远古的海底沉积，是年龄远超4亿年的志留纪和泥盆纪岩石。所以在几十年里，这里严格说来是一座把史前海洋生物变成制糖化工原料的工厂，而隔壁的穆什洛夫卡采石场和达莱伊斯基地质剖面，如今保护着窑炉当年没来得及烧到的那部分。`,
+      de: `Willkommen im Kalkwerk Biskup, Kvis & Kotrba, wo drei Nachnamen auf einem Firmenbriefkopf einst bedeuteten, dass eine Menge Kalkstein gesprengt, gebrannt und abtransportiert wurde, damit daraus Zucker wurde. Heute ist von der Firma eine Ruine übrig, und der Kalkstein hat das Tal wieder für sich.
+
+Die Firma gründete das Werk 1895 am östlichen Ende der heutigen Mládkova-Straße, in einer Biegung des Dalejský-Bachs, und baute in Řeporyje Saturationskalkstein für die Zuckerfabriken des Landes ab, wo Kalk zur Reinigung des Rübensafts dient. Gebrannt wurde der Kalk zunächst in kleinen Kammeröfen nach Entwürfen von František Zelenka. Dann baute die Firma südlich der Bahnlinie einen Ringofen mit zwanzig Kammern (Baumeister war Josef Blecha) und nach dem Ersten Weltkrieg einen modernen Ofen mit zweiundzwanzig Kammern, dazu Bohrbetrieb, Mahlanlagen und eine Maschinenwerkstatt. In den 1930er-Jahren erreichte die Produktion etwa 1.240 Waggonladungen im Jahr, und eine Schmalspurbahn mit 600 Millimeter Spurweite verband Steinbrüche, Öfen und Halden, betrieben mit Motorlokomotiven und Kipploren.
+
+Nichts währt ewig. Der Ringofen wurde nach 1953 abgerissen, 1968 begann die Anlage zu verfallen, und ein Brand im Jahr 2000 ließ kaum mehr als die Umfassungsmauern und verlassene Stollen übrig. Die Hallen mit ihren Jugendstilelementen und das klassizistische Verwaltungsgebäude sind inzwischen zu Ruinen zerfallen, doch das Gelände zählt noch immer zum industriellen Erbe Prags.
+
+🎁 Bonus: Ein Großteil des Kalksteins, der hier gebrannt wurde, war uralter Meeresboden, Gestein aus Silur und Devon, gut über 400 Millionen Jahre alt. Jahrzehntelang war dies also, streng genommen, eine Fabrik, die prähistorische Meerestiere in Chemie für Zuckerraffinerien verwandelte, und der benachbarte Steinbruch Mušlovka und das Dalejský profil schützen heute, was die Öfen nicht mehr erwischt haben.`,
     },
   },
 
@@ -26153,6 +27656,13 @@ To, co po sobě horníci zanechali, se ukázalo jako mnohem důležitější ne�
 矿工留下的东西，最后比石灰本身重要得多。1984年，这里被国际公认为普里多利期的界线层型剖面，普里多利期是志留纪的最高阶，以笔石Monograptus parultimus约4.23亿年前的首次出现为界。它在1982年成为受保护的自然景观，1992年升为国家自然纪念地，面积仅4.31公顷，岩壁上至今仍能找到腕足动物、三叶虫、头足类、海百合和笔石。
 
 🎁 彩蛋：这面锚定了全球地质年代表一角的岩壁，还当过战场：1969年的电视剧《Záhada hlavolamu》曾在这里拍过一场战斗戏。据说到了20世纪90年代，游客还能坐着废弃的矿车沿老轨道溜一段，这大概不是国际地层委员会当初设想的用法。`,
+      de: `Willkommen in Požáry, einem Namen, der auf Tschechisch „Brände“ bedeutet und sich seltsamerweise das ganze letzte Jahrhundert über weit mehr um uralten Meeresboden gedreht hat als um irgendetwas, das brennt. Übrig sind zwei verlassene Steinbrüche, durch einen Tunnel verbunden, und Geologen behandeln sie ungefähr so, wie Pilger ein Heiligtum behandeln.
+
+Das Naturdenkmal Požáry besteht aus zwei Kalksteinbrüchen, Požár 1 und Požár 2. Der Abbau reicht bis ins Mittelalter zurück und wurde im 20. Jahrhundert verstärkt. Der Stein ging in die Zementherstellung sowie in die Chemie- und Glasindustrie, ein Teil diente auch als Baustein, und 1930 wurde ein Tunnel für eine Schmalspurbahn gegraben, die ihn zur Bahnstrecke Prag–Rudná brachte. Im ersten Steinbruch endete der Abbau vor dem Zweiten Weltkrieg, im zweiten Ende der 1940er-Jahre.
+
+Was die Bergleute zurückließen, erwies sich als weit wichtiger als der Kalk. 1984 wurde die Stelle international als Grenzstratotyp des Přídolí anerkannt, der obersten Stufe des Silurs, definiert durch das erste Auftreten des Graptolithen Monograptus parultimus vor etwa 423 Millionen Jahren. 1982 wurde sie zum geschützten Naturgebilde erklärt und 1992 zum nationalen Naturdenkmal, auf gerade einmal 4,31 Hektar, und ihre Wände geben bis heute Brachiopoden, Trilobiten, Kopffüßer, Seelilien und Graptolithen frei.
+
+🎁 Bonus: Eine Felswand, die ein Stück der weltweiten geologischen Zeitskala verankert, diente auch als Schlachtfeld, als die Fernsehserie Záhada hlavolamu hier 1969 eine Kampfszene drehte. In den 1990er-Jahren konnten Besucher angeblich noch mit den verlassenen Grubenloren über die alten Gleise fahren, was die internationale Stratigraphie-Kommission wohl kaum im Sinn hatte.`,
     },
   },
 
@@ -26234,6 +27744,13 @@ Byl jedním ze sedmi mlýnů, které kdysi pracovaly na krátkém Dalejském pot
 它是当年沿着这条短短的达莱伊斯基溪运转的七座磨坊之一，如今只有三座还留有遗迹。
 
 🎁 彩蛋：2022年，一家开发商提议用一个十一户的住宅项目取代这片废墟，不久后就有上千人在网上请愿反对，艺术家库尔特·格鲍尔也是公开反对者之一。一座正在坍塌的建筑，如今拥有的捍卫者，比它当年完好站立的那些年里多得多，这样的例子可不常见。`,
+      de: `Willkommen an der Truneček-Mühle, einem Gebäude, das siebzig Jahre damit verbracht hat, richtig gut darin zu werden, eine Ruine zu sein. Einst ein verlässlicher Teil der Mehlversorgung von Řeporyje, steht sie heute im Tal des Dalejský potok, mit Mauern, die zum Himmel hin offen sind, und einer erhaltenen Inschrift, die sie noch immer als Walzenmühle von V. Truneček ausweist.
+
+An dieser Stelle steht mindestens seit dem frühen 18. Jahrhundert eine Wassermühle; die älteste Erwähnung stammt aus den 1710er-Jahren, und die Anfänge reichen womöglich noch weiter zurück. Der theresianische Kataster aus der Mitte des 18. Jahrhunderts verzeichnet hier einen Müller mit einem Rad und einem Stampfwerk an unzuverlässigem Wasser. Die Familie Truneček besaß die Mühle von etwa Anfang des 19. Jahrhunderts bis zum Ende des Zweiten Weltkriegs, und Václav Truneček war es, der sie in die Moderne zerrte: Am 17. Dezember 1907 erhielt er eine Baugenehmigung, 1910–11 wich das Wasserrad einer Francis-Turbine, bis 1935 kam ein Gasmotor hinzu, und ab 1946 übernahm ein Elektromotor den Antrieb. Dann kam die Verstaatlichung. Die Mühle wurde 1951 geschlossen, und die landwirtschaftliche Genossenschaft, die sie übernahm, schrotete darin Futter und lagerte Getreide, bis das Gebäude schlicht aufgab.
+
+Sie war eine von sieben Mühlen, die einst am kurzen Dalejský potok arbeiteten, und nur von dreien sind heute noch Reste erhalten.
+
+🎁 Bonus: 2022 schlug ein Bauträger vor, die Ruine durch eine Wohnanlage mit elf Einheiten zu ersetzen, und in kurzer Zeit unterschrieben mehr als tausend Menschen eine Online-Petition dagegen, unter den öffentlichen Gegnern auch der Künstler Kurt Gebauer. Ein seltener Fall eines einstürzenden Gebäudes, das weit mehr Verteidiger hat, als es in all den Jahren hatte, in denen es noch stand.`,
     },
   },
 
@@ -26272,6 +27789,13 @@ V 19. století se ves administrativně spojila s Hlubočepy a Zlíchovem a měla
 19世纪时，这个村子在行政上与赫卢博采皮和兹利霍夫合并，人口只有约130人、大约30户人家，大多靠木材为生。1922年，克鲁科维采与赫卢博采皮一同被正式并入布拉格。村里最重要的建筑是霍鲁夫磨坊，1588年动工，1617年完工，带有文艺复兴时期的石作和后来的巴洛克式改动，另有几座民居至今保留着18世纪末的古典主义细节。
 
 🎁 彩蛋：原来的"科苏客栈"如今开着普罗科帕克啤酒厂，让从普罗科普斯克峡谷徒步出来的人有了一个非常合理的终点。一座熬过了瘟疫、耶稣会和三十年战争的村子，最后把啤酒选作自己的现代使命，倒也情有可原。`,
+      de: `Willkommen in Klukovice, einem Dorf, das seit hundert Jahren innerhalb der Prager Stadtgrenzen liegt und noch immer aussieht, als hätte ihm das niemand gesagt. Eine Handvoll alter Häuser, eine Renaissancemühle und eine Brauerei in einem ehemaligen Wirtshaus warten am Eingang zum Prokopské údolí, während sich die Plattenbausiedlung Barrandov langsam den Hang zu ihnen hinaufschiebt.
+
+Die erste Erwähnung von Klukovice stammt aus dem Jahr 1342, als eine Gruppe namens „Fratres de Klucowitz“ das Dorf besaß; der Name geht wohl auf einen frühen Besitzer zurück. 1395 gehörte das Dorf einem gewissen Matěj von Klukovice, später ging es durch das Amt des königlichen Mundschenks und dann an einen Adligen aus Svatý Pole. Nach dem Dreißigjährigen Krieg übernahmen es um 1658 die Jesuiten und hielten es bis 1773; sie bauten die kriegsbeschädigte Siedlung und ihre Mühle wieder auf. Während der Pest von 1679 dienten Gutshof und Mühle als Pestspital, laut Ortsgeschichten für die jüdische Gemeinde Prags.
+
+Im 19. Jahrhundert wurde das Dorf verwaltungsmäßig mit Hlubočepy und Zlíchov zusammengelegt und zählte nur etwa 130 Menschen in rund 30 Familien, die meisten lebten vom Holz. 1922 wurde Klukovice zusammen mit Hlubočepy offiziell nach Prag eingemeindet. Das bedeutendste Gebäude ist die Mühle Horův mlýn, begonnen 1588 und vollendet 1617, mit Steinmetzarbeiten der Renaissance und späteren barocken Umbauten, und mehrere Häuser tragen noch klassizistische Details aus dem späten 18. Jahrhundert.
+
+🎁 Bonus: Im alten Wirtshaus U Kosů sitzt heute die Brauerei Prokopák, was einer Wanderung durch das Prokopské údolí ein sehr vernünftiges Ziel gibt. Einem Dorf, das Pest, Jesuiten und den Dreißigjährigen Krieg überstanden hat, kann man verzeihen, dass es sich als modernen Lebenszweck für das Bier entschieden hat.`,
     },
   },
 
@@ -26361,6 +27885,13 @@ Nejznámější zajímavostí v okolí je Kazín, skalní ostroh vysoký asi 233
 附近最有名的景点是卡津，一座高约233米、立在城市边缘河岸之上的岩石山嘴。考古发掘（尤其是扬·阿克萨米特1916年那次）找到了新石器时代聚落、早期铁器时代的山城和一处中世纪工事，唯独没有斯拉夫人定居的痕迹。这并没有拦住民间传说，硬是把这地方算在了传奇公爵克罗克的女儿卡兹名下，那她大概得每天通勤。从20世纪20年代起，岩石旁的山坡上还有一片名叫卡津的小木屋营地，最早是徒步旅行者的落脚处，如今算作利彭采的一部分。
 
 🎁 彩蛋：在捷克语里，"ten"就是"那个"的意思。所以利彭采有名有姓留在纸面上的第一位居民，差不多就叫"那个谁"，而他在史书里的全部贡献，就是被连人带地一起送给了修道院。`,
+      de: `Willkommen in Lipence, einem Stadtteil, der offiziell zu Prag gehört, es selbst aber nie so ganz bemerkt hat. Er liegt an der äußersten Südwestspitze der Stadt, in der Aue der Berounka, wo die nächste Bushaltestelle die wichtigste städtische Errungenschaft ist und der nächste Wald die größte Attraktion.
+
+Lipence sind eigentlich zwei alte Dörfer, die irgendwann aufgaben und sich einen Namen teilten. Zuerst taucht Lipany auf, im Jahr 1115, als Fürst Wladislaw I. dem frisch gegründeten Benediktinerkloster Kladruby einen Kleinbauern aus Lipany namens Ten samt seinem Land schenkte. Lipenec erscheint 1268, bereits als Kirchenbesitz. 1292 gab König Wenzel II. beide Dörfer seinem brandneuen Zisterzienserkloster in Zbraslav, und die Mönche behielten sie bis zu den Reformen von 1785, die alles dem staatlichen Religionsfonds übertrugen. Mitte des 19. Jahrhunderts verschmolzen die beiden Siedlungen zu einem Dorf, und 1974 wurde das Ganze aus dem Bezirk Prag-West nach Prag selbst überführt.
+
+Die bekannteste Sehenswürdigkeit in der Nähe ist Kazín, ein Felssporn von etwa 233 Metern Höhe direkt am Stadtrand über dem Fluss. Grabungen, vor allem die von Jan Axamit im Jahr 1916, fanden eine jungsteinzeitliche Siedlung, einen Burgwall der frühen Eisenzeit und eine mittelalterliche Befestigung, aber überhaupt keine slawische Siedlung. Das hat die Volksüberlieferung nicht davon abgehalten, den Ort nach Kazi zu benennen, der Tochter des sagenhaften Herzogs Krok, die demnach hätte pendeln müssen. Seit den 1920er-Jahren liegt am Hang neben dem Felsen außerdem Kazín, eine ehemalige Tramper-Hüttensiedlung, die heute zu Lipence zählt.
+
+🎁 Bonus: Auf Tschechisch bedeutet „ten“ einfach „der da“. Der erste Einwohner von Lipence, der je schriftlich beim Namen genannt wird, ist also mehr oder weniger „Der Typ da“, und sein gesamter dokumentierter Beitrag zur Geschichte besteht darin, mitsamt seinem Acker einem Kloster geschenkt worden zu sein.`,
     },
   },
   {
@@ -26398,6 +27929,13 @@ Skutečný skok přišel v roce 1917, kdy mlýn koupil Jan Brož a začal z něj
 真正的升级出现在1917年，扬·布罗日买下磨坊，打算把它改造成更有野心的东西。1917到1919年间，他建起了发电站、堰坝和一栋别墅，还改建了磨坊本身。他的两台弗朗西斯水轮机把电送进上切尔诺希采、下切尔诺希采和兹布拉斯拉夫，于是贝劳恩卡河边的一位磨坊主，成了本地的电力公司。如今这里装有四台水轮机，两台弗朗西斯式、两台半卡普兰式，装机容量360千瓦，年发电量约1.85吉瓦时。它仍在运转，仍属私人所有，不对游客开放，所以只能从堰坝附近的河岸远远看。
 
 🎁 彩蛋：布卢克村消失已经有六百年了，可当地人至今仍把切尔诺希采靠河的下半部分叫作"在布卢克"。一个地方可以消失好几个世纪，却依然保得住自己的地址习惯。`,
+      de: `Willkommen an der Bluk-Mühle, einer Mühle, die nach einem Dorf benannt ist, das so gründlich verschwunden ist, dass die Mühle heute sein handfestester Beweis ist. Bluk wurde 1412 erwähnt und verschwand dann still von der Landkarte. Zurück blieben ein Name, ein Wehr und ein Abschnitt der Berounka, der bis heute auf ihn hört.
+
+Gegründet wurde die Mühle 1523 von den Mönchen des Klosters Zbraslav, im damaligen Dolejší Černošice. Ihr erster Pächter war ein Mann namens Viták. 1546 übernahm sie Mikuláš Bludský, und seine Familie hielt zusammen mit einer Reihe späterer Müller, etwa Václav Rohlík ab 1688, das Rad durch die folgenden Jahrhunderte in Gang. Einer von ihnen, Jiří Kotaška, war hier von 1760 bis 1774 Müller und bezahlte im Jahr seines Weggangs den Umbau der Kirche in Černošice. Ende des 18. Jahrhunderts hatten sich vier Häuser um die Mühle versammelt und nannten sich Blukský Mlýn, ein Weiler, dessen Einwohner man an zwei Händen abzählen konnte.
+
+Der eigentliche Aufstieg kam 1917, als Jan Brož die Mühle kaufte und daraus etwas Ehrgeizigeres machen wollte. Zwischen 1917 und 1919 baute er ein Kraftwerk, ein Wehr und eine Villa und baute die Mühle selbst um. Seine zwei Francis-Turbinen lieferten Strom nach Horní Černošice, Dolní Černošice und Zbraslav, und so wurde ein Müller an der Berounka zum örtlichen Stromversorger. Heute erzeugen vier Turbinen, zwei Francis- und zwei Halb-Kaplan-Turbinen, 360 Kilowatt und etwa 1,85 Gigawattstunden im Jahr. Die Anlage arbeitet noch, ist weiterhin in Privatbesitz und für Besucher nicht zugänglich, man betrachtet sie also vom Flussufer nahe dem Wehr aus.
+
+🎁 Bonus: Das Dorf Bluk ist vor sechs Jahrhunderten verschwunden, und doch nennen die Einheimischen den unteren, flussnahen Teil von Černošice noch immer „Na Bluku“, „am Bluk“. Ein Ort kann seit Hunderten von Jahren weg sein und trotzdem seine Adressgewohnheit behalten.`,
     },
   },
   {
@@ -26435,6 +27973,13 @@ Pod vltavským mostem visí podvěšená lávka pro pěší a cyklisty spojujíc
 伏尔塔瓦河桥段下方还悬着一座供行人和骑车人使用的吊挂人行桥，连接科莫扎尼与拉霍维采。它的主体在2010年秋天就完工了，但土地纠纷和洪水把引桥拖到了2014年4月12日才建成。
 
 🎁 彩蛋：市议会直到2010年10月12日才批准"拉多丁大桥"这个名字，所以这座全国最长的桥，头三个星期是无名状态通车的。下面那座人行桥更惨：桥本身完工了，却有大约三年半没有路能走上去。`,
+      de: `Willkommen auf der Radotíner Brücke, der längsten Brücke Tschechiens und Prags Antwort auf die Frage, wie man zwei Flüsse, eine Bahnstrecke und ein ganzes Tal überquert, ohne auch nur einmal abzubremsen. Die Antwort lautete: rund 2,3 Kilometer Beton, in der Luft gehalten.
+
+Eigentlich sind es zwei Brücken, gebaut, um sich wie eine zu verhalten. Die Brücke Komořany–Lahovice ist 236 Meter lang und führt den Verkehr über eine Bahnlinie und die Moldau. Die Brücke Lahovice–Radotín ist etwa 2.045 Meter lang, hat 37 Felder und überspannt die Berounka, eine weitere Bahnlinie und das breite Tal rund um Radotín. Zusammen messen sie 2.291 Meter, mit einer größten Einzelspannweite von 114 Metern, und sie sind Teil des Prager Rings. Gebaut wurde von 2006 bis 2010, auf der Moldauseite von Skanska und Alpine, auf der Berounkaseite von einem Konsortium aus Hochtief CZ, Strabag und Max Bögl & Josef Krýsl, nach einem architektonischen Entwurf von Patrik Kotas. Beide Brücken wurden am 20. September 2010 eröffnet.
+
+Unter dem Moldaufeld hängt ein Fuß- und Radweg, der Komořany mit Lahovice verbindet. Seine Konstruktion war im Herbst 2010 fertig, doch Grundstücksstreitigkeiten und Hochwasser verzögerten die Zugangsrampen bis zum 12. April 2014.
+
+🎁 Bonus: Der Stadtrat genehmigte den Namen „Radotíner Brücke“ erst am 12. Oktober 2010, sodass die längste Brücke des Landes drei Wochen lang ganz ohne Namen Verkehr trug. Dem Steg darunter erging es schlimmer: ein fertiger Übergang, auf den man etwa dreieinhalb Jahre lang nicht hinaufkam.`,
     },
   },
   {
@@ -26516,6 +28061,13 @@ Zvony to měly těžší. Tři byly odlity v letech 1707, 1765 a 1846, ten z rok
 钟的经历就更曲折。三口钟分别铸于1707、1765和1846年，1707年那口叫"正午钟"，可第一次世界大战期间，最大和最小的两口被征用，熔掉做了军需。如今教堂里有幸存的1707年的钟和一口2009年新铸、名为圣保罗的钟。1945年5月布拉格起义期间，战斗打到了拉多丁，一枚铁拳火箭弹在教堂里面爆炸。内部在1946年修复，受损的钟楼则在1949年修好。
 
 🎁 彩蛋：这座1298年就见于记载的教堂，直到1917年9月1日才由大主教帕维尔·胡因设立独立的教牧管理，整整等了619年，对官僚机构来说也算久的了。`,
+      de: `Willkommen in der Kirche am Fuß des Radotíner Stegs, in die das Dorf seit über sieben Jahrhunderten zur Messe geht und die in dieser Zeit zwei Glocken verloren, eine dazugewonnen und mehrere architektonische Stimmungen durchlebt hat.
+
+Die erste schriftliche Erwähnung stammt vom 24. Mai 1298, als König Wenzel II. den Prager Bischof Gregor bat, die Radotíner Kirche dem neu gegründeten Kloster Zbraslav zu übergeben, was dieser auch pflichtschuldig tat. Ein gotisches Presbyterium und Mauerwerk aus dem 14. Jahrhundert sind von dieser ersten Kirche noch erhalten. Der früheste namentlich bekannte Priester ist Heřman, der von 1347 bis 1378 wirkte, und im 16. Jahrhundert waren die Priester Utraquisten; der letzte von ihnen, Jan Kořínek, ist 1582 belegt. Ihre barocke Gestalt erhielt die Kirche vor 1741, um 1760 kamen drei Altäre hinzu, und im Boden liegen bis heute zwei Gedenksteine, einer für den Fleischer Daniel Najpauer (gest. 1740) und einer für den Müller Jiří Kotaška (gest. 1754) und seine Frau Ludmila (gest. 1763). Der Friedhof um die Kirche wurde 1880 aufgelassen, und 1881 wurde die Kirche restauriert und ihr Turm erhöht. Die Nische an der Fassade trägt heute anstelle des Klostersiegels das Wappen der Familie Oettingen-Wallerstein, der damaligen Patrone.
+
+Die Glocken hatten eine rauere Laufbahn. Drei wurden 1707, 1765 und 1846 gegossen, die von 1707 bekannt als „Poledník“, die Mittagsglocke, doch im Ersten Weltkrieg wurden die größte und die kleinste beschlagnahmt und für militärische Zwecke eingeschmolzen. Heute besitzt die Kirche die erhaltene Glocke von 1707 und eine neue von 2009 mit dem Namen St. Paulus. Im Mai 1945, während des Prager Aufstands, erreichten die Kämpfe Radotín, und in der Kirche explodierte eine Panzerfaust. Der Innenraum wurde 1946 repariert, der beschädigte Turm 1949.
+
+🎁 Bonus: Eine Kirche, die 1298 urkundlich belegt ist, bekam erst am 1. September 1917 eine eigene, selbstständige Seelsorge, eingerichtet von Erzbischof Pavel Huyn. Das ist eine Wartezeit von 619 Jahren, und das ist selbst für eine Behörde lang.`,
     },
   },
   {
@@ -26553,6 +28105,13 @@ Sám Janka zemřel roku 1912 a továrna přešla na dědice. V roce 1923 se rodi
 扬卡本人1912年去世，工厂由继承人接手。1923年，家族企业改组为股份公司，两次大战之间，产品线扩展到气力输送系统、热风采暖和发电机空气冷却器，后来又加入了战时生产。1946至1948年企业被国有化，并在米列夫斯科新建了一座工厂，后来成为ZVVZ。拉多丁的这家企业在1990年私有化，更名为Janka Radotín，先后经过美国和印度的东家，2018年回到捷克人手里。如今它仍在拉多丁生产工业冷却和空调设备。
 
 🎁 彩蛋：扬卡1907年搬到拉多丁，在整个奥匈帝国收集专利，而这个国家当时只剩十一年寿命。国家早就没了，风扇还在吹。`,
+      de: `Willkommen in den alten Janka-Werken, wo aus den Ventilatoren eines Prager Schlossers für Wirtshäuser und Schmieden eine moderne Fabrik wurde und wo man auch über ein Jahrhundert später noch davon lebt, in Radotín Luft zu bewegen.
+
+Jan Janka begann 1872 mit einer Schlosserwerkstatt in der Prager Dlouhá-Straße und 15 Arbeitern. Seine ersten Erzeugnisse waren Ventilatoren für Wirtshäuser, Schmiedeessen, Fensterlüfter und Kaminaufsätze. 1907 zog die Firma nach Radotín und baute dort eine für ihre Zeit sehr moderne Fabrik für Ventilatoren und Trocknungsanlagen, mit vielen Lösungen, die in ganz Österreich-Ungarn und Europa patentiert waren. Der Umzug war sinnvoll: Die Eisenbahn hatte Radotín 1862 erreicht, und das Dorf wurde rasch zu einem der Industrievororte Prags, wo am anderen Ende des Ortes schon ein 1871 gegründetes Zementwerk vor sich hin rauchte.
+
+Janka selbst starb 1912, und die Fabrik ging an seine Erben. 1923 wurde das Familienunternehmen zur Aktiengesellschaft, und zwischen den Kriegen erweiterte sich das Sortiment um pneumatische Förderanlagen, Warmluftheizungen und Luftkühler für Generatoren; später kam eine Kriegsproduktion hinzu. Die Verstaatlichung folgte 1946 bis 1948, und in Milevsko wurde ein neues Werk gegründet, aus dem später ZVVZ hervorging. Der Radotíner Betrieb wurde 1990 als Janka Radotín privatisiert, ging durch amerikanische und indische Hände und kehrte 2018 in tschechischen Besitz zurück. Er stellt in Radotín bis heute industrielle Kühl- und Klimaanlagen her.
+
+🎁 Bonus: Janka zog 1907 nach Radotín und sammelte Patente in ganz Österreich-Ungarn, einem Staat, dem noch elf Lebensjahre blieben. Der Staat ist längst verschwunden. Die Ventilatoren blasen weiter.`,
     },
   },
   {
@@ -26590,6 +28149,13 @@ Malou dominantou vsi je novorománská kaple svatého Jana Křtitele na návsi p
 村里不大的地标是村广场椴树下的新罗马式圣施洗者约翰小教堂，由当地一座农庄的主人玛丽·诺沃特娜-马拉于1861年建造。另一种说法是，它源于一道闪电劈中了一辆载满村民的马车，村民为了感恩立了一座石十字架。这座十字架原来立在别处，直到2008年新建工程把它挪到了小教堂边上。
 
 🎁 彩蛋：霍利涅从1253年到1848年都属于同一个骑士团，它的领主整整没换过595年。这些年里村子一共只长到了274个人，这个速度似乎在说：谁也不想给领主添麻烦。`,
+      de: `Willkommen in Holyně, einem Dorf am südwestlichen Rand Prags, das es mindestens seit dem 11. Jahrhundert gibt und das darum nie auch nur einmal Aufhebens gemacht hat. 2021 zählte der Stadtteil 463 Einwohner, es ist also die Art Ort, an dem offiziell jeder ins Geheimnis eingeweiht ist.
+
+Der früheste Hinweis stammt aus einer Urkunde von 1088, mit der König Wratislaw II. das Wyschehrader Kapitel gründete und den Ort nebenbei indirekt als „Nagolini“ erwähnte, ungefähr „bei Holyně“. Die erste verlässliche Nachricht folgt 1253, als König Wenzel I. bestätigte, dass Slivenec und Holyně den Kreuzherren mit dem Roten Stern gehörten, die sie bis 1848 behielten. 1610 verzeichnete das Urbar sieben Bauern und eine Mühle. 1825 gab es 26 Hausnummern und 274 Einwohner, 1921 dann 49 Häuser und 385 Menschen. Slivenec und Holyně blieben bis in die 1970er-Jahre eigenständige Dörfer: Der erste Teil von Holyně kam 1968 zu Prag, das gesamte Gebiet 1974.
+
+Das kleine Wahrzeichen des Dorfes ist die neuromanische Kapelle Johannes des Täufers auf dem Dorfplatz unter der Linde, 1861 von Marie Novotná-Malá erbaut, der Besitzerin eines Hofes im Ort. Eine andere Überlieferung sagt, sie sei nach einem Blitzschlag in einen Wagen voller Dorfbewohner entstanden, nach dem man zum Dank ein steinernes Kreuz aufstellte. Das Kreuz stand woanders, bis es 2008 einem Neubau weichen musste und zur Kapelle kam.
+
+🎁 Bonus: Derselbe Orden besaß Holyně von 1253 bis 1848, der Grundherr blieb also 595 Jahre lang derselbe. In dieser Zeit brachte es das Dorf auf 274 Einwohner, ein Tempo, das nahelegt, dass niemand dem Grundherrn die Arbeit unnötig schwer machen wollte.`,
     },
   },
   {
@@ -26715,6 +28281,13 @@ Místo si ho svým způsobem samo řeklo. Pověst klade kolem kostela a hřbitov
 某种意义上是这个地方自己要求有它的。传说教堂和墓地一带曾是斯拉夫人的神圣树林，另一些记载提到一座小型异教山城，考古学家在周边也发现了史前聚落。从布拉格城堡通往卡尔施泰因的古老王家大道就从这里经过，波希米亚的国王还做过这座小教堂的赞助人。一个传统深厚到这个程度的地方，似乎总会自己招来几件象征性的物件，而"Bel"就是现代的那一件。
 
 🎁 彩蛋：这座石棚造于2010年，可它的板岩早在4.4亿多年前就形成了。复制品是现代的，石头却在人类想到把石头堆成桌子之前，就已经古老得不行了。`,
+      de: `Willkommen beim Dolmen Bel, einem steinernen Tisch, der seit 2010 am Tor eines böhmischen Friedhofs steht und aussieht, als stünde er dort seit der Steinzeit. Genau diese Wirkung war beabsichtigt.
+
+Ein Dolmen ist ein Denkmal, das man normalerweise in der Bretagne oder in Irland erwarten würde: große, aufrecht gestellte Steine mit einer quer darübergelegten Platte, errichtet von prähistorischen Baumeistern aus Gründen, über die wir bis heute größtenteils streiten. Dieser hier steht am Eingangstor des Friedhofs neben der Kirche St. Johannes und Paul in Krteň und wurde am 9. April 2010 aufgestellt, auf Initiative der Umweltabteilung des Bezirksamts Praha 13. Er besteht aus ordovizischem Schiefer, einem Gestein aus dem Paläozoikum, das mehr als 440 Millionen Jahre alt ist, und wurde nach dem Vorbild der Megalithbauten alter Kulturen gestaltet.
+
+Der Ort hat gewissermaßen danach verlangt. Die Sage verlegt einen slawischen heiligen Hain rund um Kirche und Friedhof, andere Quellen erwähnen einen kleinen heidnischen Burgwall, und Archäologen haben ringsum prähistorische Siedlungsspuren gefunden. Die alte Königsstraße von der Prager Burg nach Karlštejn führte direkt vorbei, und die böhmischen Könige selbst waren Patrone der kleinen Kirche. Ein Ort mit so viel Tradition scheint ein paar eigene symbolische Objekte geradezu einzufordern, und Bel ist das moderne davon.
+
+🎁 Bonus: Der Dolmen stammt von 2010, aber sein Schiefer hat sich vor mehr als 440 Millionen Jahren abgelagert. Die Nachbildung ist modern; der Stein war schon uralt, lange bevor irgendein Mensch auf die Idee kam, Felsbrocken zu einem Tisch zu stapeln.`,
     },
   },
   {
@@ -26752,6 +28325,13 @@ Nejlepším měřítkem toho, co se stalo, je malý stolek. Když se v roce 1996
 衡量这一切最好的尺子是一张小桌子。1996年兹利钦店开业时，LACK边桌卖698克朗，如今是149克朗，而实际工资已经涨了大约两倍。家具从一笔严肃的开销，变成了一个周六下午就能搞定的事，而兹利钦正是布拉格相当一部分人第一次这样购物的地方。
 
 🎁 彩蛋：这个国家的第一家宜家其实根本不在这里，而是在布杰约维茨卡街的一座购物中心里，比兹利钦店早了五年。兹利钦只是长大了的那一家。`,
+      de: `Willkommen bei IKEA Zličín, der blau-gelben Kiste, in die schon sehr viele Prager wegen eines einzigen Regals hineingegangen sind, um mit einer Lampe, einer Pflanze und ohne jede Erinnerung daran, wie das passiert ist, wieder herauszukommen. Der Westrand Prags war danach nie mehr derselbe.
+
+IKEA kam am 5. September 1991 in die Tschechoslowakei, als das Unternehmen seinen ersten Laden auf drei Etagen des DBK-Gebäudes an der Budějovická-Straße in Prag eröffnete. Václav Klaus, damals Finanzminister, war bei der Eröffnung um sieben Uhr dabei, und der Laden war bald so voll, dass man an den Kassen Schlange stand. Am 3. Oktober 1996 zog IKEA in ein eigenes Gebäude in Zličín, ein paar Schritte von der Endstation der Metrolinie B, die zwei Jahre zuvor eröffnet worden war. Die Formel ging auf, und die Kette folgte 1998 mit Brno, 2001 mit Ostrava und 2004 mit Prag-Černý Most.
+
+Den besten Maßstab dafür, was geschehen ist, liefert ein kleiner Tisch. Als das Haus in Zličín 1996 eröffnete, kostete der Beistelltisch LACK 698 Kronen; heute kostet er 149, während sich die Reallöhne ungefähr verdreifacht haben. Möbel wurden von einer ernsthaften Anschaffung zu etwas, das in einen Samstagnachmittag passt, und in Zličín hat ein guter Teil Prags zum ersten Mal so einkaufen gelernt.
+
+🎁 Bonus: Die erste IKEA des Landes stand gar nicht hier, sondern in einem Einkaufszentrum an der Budějovická, fünf Jahre bevor das Haus in Zličín öffnete. Zličín ist nur diejenige, die erwachsen geworden ist.`,
     },
   },
   {
@@ -26826,6 +28406,13 @@ Výsledkem je klasicistní areál, v němž sýpka, stáje a stodola uzavírají
 结果是一组古典主义建筑群：粮仓、马厩和谷仓围着主楼，合成一个方形庭院。它紧邻"发现圣十字架"礼拜堂和U Hájů自然遗迹，是受保护的文化古迹，20世纪的大部分时间里一直在破败。2005年产业归还给最后一任主人的继承人，2013年起逐步修缮，2014年修好了屋顶和北翼的塔楼。
 
 🎁 彩蛋：1831年那位向一个帝国提出800万古尔登贷款的人，给自己度假挑的却是布拉格城外田野边缘的一座农场。看来连银行家也需要一个谷仓比客户多的地方。`,
+      de: `Willkommen im Gutshof Hajčí, einem Landgut am Nordrand von Stodůlky, das als Wirtschaftshof anfing, zum Sommersitz eines Bankiers befördert wurde und heute seine Zeit damit verbringt, auf die nächste Reparatur zu warten. Er ist auch als Dvůr Háje und Angelovský dvůr bekannt, an Namen hat es ihm also nie gefehlt.
+
+Touristische Quellen führen den Ort bis ins Jahr 1359 zurück, als das Gebäude angeblich als Werkstatt des Leibarztes Karls IV. diente; ein erster Umbau folgte 1429. Seine heutige Gestalt stammt aus dem frühen 19. Jahrhundert. In den 1830er-Jahren kaufte Leopold Lämmel das Gut, Industrieller, Bankier und erster Direktor der Böhmischen Sparkasse, der 1831 dem österreichischen Staat ein Darlehen von 8 Millionen Gulden angeboten hatte. Lämmel nutzte den Hof als Sommersitz für seine Familie, und ein Umbau 1836 gab ihm ein zweigeschossiges Herrenhaus auf quadratischem Grundriss.
+
+Das Ergebnis ist eine klassizistische Anlage, in der Getreidespeicher, Ställe und Scheune einen quadratischen Hof um das Haus schließen. Sie steht neben der Kapelle der Auffindung des Heiligen Kreuzes und dem Naturdenkmal U Hájů und ist ein geschütztes Kulturdenkmal, das einen Großteil des 20. Jahrhunderts verfiel. 2005 wurde das Gut den Erben seines letzten Besitzers zurückgegeben, 2013 begann die schrittweise Sanierung, und 2014 wurden das Dach und der Turm des Nordflügels repariert.
+
+🎁 Bonus: Der Mann, der 1831 einem Kaiserreich 8 Millionen Gulden anbot, wählte für seine eigenen Ferien einen Hof am Rand der Felder vor Prag. Auch Bankiers brauchen offenbar einen Ort mit mehr Scheunen als Kunden.`,
     },
   },
   {
@@ -26994,6 +28581,13 @@ Má se čeho držet. Údolí bylo prohlášeno přírodní rezervací 6. prosinc
 它有一段历史要匹配。这座峡谷在1978年12月6日被宣布为自然保护区，而在此之前很久，它就有过自己那种隐居的传统：1715年，当地洞穴入口附近建起了一座隐修所，一直存在到1780年代被约瑟夫二世皇帝关闭。隐修士的工作是独处，而图书亭的工作正相反。
 
 🎁 彩蛋：1715年，这座峡谷来了一位隐修士，他的全部意义就是让别人别来打扰。三个世纪之后，这里有了一个书架，存在的意义是让陌生人互相递阅读推荐。进步，某种意义上的。`,
+      de: `Willkommen bei der Bücherbox im Prokopské údolí, einem kleinen Regal in einem Naturschutzgebiet, in dem die Regeln der Bibliothek einfach sind: eins nehmen, eins dalassen und keine Quittung verlangen. Niemand stempelt etwas, niemand verhängt Gebühren, und niemand ist hier je zur Ruhe ermahnt worden.
+
+Öffentliche Bücherboxen kamen 2013 nach Prag, als das gemeinnützige Projekt KnihoBudka mit Unterstützung des Programms Think Big von Telefónica O2 begann, ausgediente Telefonzellen in kleine kostenlose Bibliotheken im öffentlichen Raum zu verwandeln. Die Idee setzte sich durch, und Regale zum Büchertauschen, in Telefonzellen und in allerlei anderen kleinen Bauten, sind seither in ganz Prag und Umgebung aufgetaucht. Diese hier steht im Tal, nahe dem Weg, auf dem der Lehrpfad dem Bach Dalejský potok von Station zu Station folgt.
+
+Sie hat einiges, woran sie sich messen lassen muss. Das Tal wurde am 6. Dezember 1978 zum Naturschutzgebiet erklärt, und lange davor hatte es seine eigene Tradition des Rückzugs: 1715 entstand am Eingang der örtlichen Höhle eine Einsiedelei, die bestand, bis Kaiser Joseph II. sie in den 1780er-Jahren schloss. Die Aufgabe des Einsiedlers war es, allein zu sein, und die Aufgabe der Box ist das genaue Gegenteil.
+
+🎁 Bonus: 1715 bekam dieses Tal einen Einsiedler, dessen ganzer Daseinszweck darin bestand, in Ruhe gelassen zu werden. Drei Jahrhunderte später hat es ein Regal, das nur existiert, damit Fremde einander Lesetipps weitergeben. Fortschritt, gewissermaßen.`,
     },
   },
   {
@@ -27075,6 +28669,13 @@ Obě Ohrady byly v roce 1974 připojeny k Praze spolu s Řeporyjemi a poté pře
 1974年，两个欧赫拉达随热波里耶一起并入布拉格，之后为了给规划中的西南新城让路，又被划入斯托杜尔基的地籍。如今的格局是一片由小型郊区住宅组成的网格，Ke klubovně街上有一座带十字架的钟亭，直到至少2011年，还有一家老酒馆U Šimáčků。2011年落成的布拉格塔楼住宅群，如今也立在这片街区里。2001年这里的人口是290，2011年是447，2016年底是434，共136处房产、409套住房。
 
 🎁 彩蛋：这个地方被叫作"小"，后来却长得比叫"大"的那个还大。一个只有几十栋房子的街区，在成长上，居然赢过了原本要当它"大号"的邻居。`,
+      de: `Willkommen in Malá Ohrada, einem ruhigen, altmodischen Wohnviertel, eingezwängt zwischen den Plattenbauten von Stodůlky und dem Tal, wo kleine Einfamilienhäuser in ordentlichen Reihen stehen und das Lauteste in den meisten Straßen ein Rasenmäher ist. Der Name bedeutet „Klein-Ohrada“, und seit einem Jahrhundert beweist das Viertel still und leise, dass er nicht stimmt.
+
+Das Viertel entstand in der zweiten Hälfte des 19. Jahrhunderts als Ohradská osada, eine Siedlung nordöstlich des älteren Ohrada. Sie gehörte zur Gemeinde Řeporyje, aber zur Pfarrei Stodůlky, sodass ihre Bewohner in einem Dorf lebten und in einem anderen zur Kirche gingen. Später wurde die ältere Siedlung zu Velká Ohrada, „Groß-Ohrada“, und die jüngere zu Malá Ohrada. 1911 hatte sie 105 katholische und 2 nichtkatholische Einwohner. Nach dem Ersten Weltkrieg lag sie direkt jenseits der Grenze Groß-Prags, und weitere Grundstücke wurden für Einfamilienhäuser und kleine Villen parzelliert, bis Malá Ohrada Velká Ohrada an Fläche wie an Einwohnern überholte. Nach 1945 wuchs sie weiter, aber immer noch nur mit kleinen Häusern.
+
+Beide Ohradas wurden 1974 zusammen mit Řeporyje nach Prag eingemeindet und dann in die Katastralgemeinde Stodůlky verschoben, um Platz für die geplante Südwest-Stadt zu machen. Heute bildet ein Raster kleiner Vorstadthäuser den Grundriss, mit einem Glockentürmchen mit Kreuz in der Straße Ke klubovně und, mindestens bis 2011, einer historischen Kneipe namens U Šimáčků. Im Viertel steht heute auch der 2011 fertiggestellte Wohnkomplex Prague Towers. 2001 lebten hier 290 Menschen, 2011 waren es 447 und Ende 2016 434, in 136 Gebäuden mit 409 Wohnungen.
+
+🎁 Bonus: Der Ort bekam den Namen „Klein“ und wuchs dann über den hinaus, der „Groß“ heißt. Ein Viertel aus ein paar Dutzend Häusern erwies sich beim Wachsen als tüchtiger als der Nachbar, als dessen kleinere Kopie es benannt worden war.`,
     },
   },
   {
@@ -27112,6 +28713,13 @@ První výstava představila díla agentury VII Photo Agency včetně Antonína 
 首展是VII摄影通讯社的作品，包括安东宁·克拉托赫维尔的照片，2016年12月接着展出的是亚罗斯拉夫·库切拉的"苏台德"，记录了这个国家北部的生活。室外立着大卫·切尔尼的动态雕塑"Trifot"，一座12米高的三脚架，上面架着一簇老式相机。它的机械眼睛里装着真正的摄像头，会记录周围发生的事，并把图像投射到底座的屏板上。
 
 🎁 彩蛋：一家摄影中心在门口立了一座巨型雕塑，专门拍那些来看照片的人。照片随参观免费赠送，没人问过你准备好了没有。`,
+      de: `Willkommen im Czech Photo Centre, einer Galerie in der Plattenbausiedlung Nové Butovice, die auf der einen Seite die besten Pressefotos des Landes aufbewahrt und auf der anderen ein zwölf Meter hohes Kameramonster. Man kommt wegen der Bilder und bleibt, weil einen eine Skulptur fotografiert.
+
+Gebaut wurde es 2014 bis 2016 vom Bauträger Trigema als Teil der zweiten Bauphase des Wohnblocks Smart zwischen der Seydlerova und der Na Zlatě, nahe der Metrostation Nové Butovice, nach einem Entwurf des Ateliers Smitka. Eröffnet wurde es am 13. Oktober 2016 in Anwesenheit von Kulturminister Daniel Herman, der Prager Oberbürgermeisterin Adriana Krnáčová und des Bildhauers David Černý. Das Haus enthält Ausstellungsräume, ein Café-Restaurant, ein Atelier, einen Unterrichtsraum, Büros, eine Freiluftgalerie und ein Fotoarchiv, das bei der Eröffnung die Bilder aus 21 früheren Jahrgängen des Wettbewerbs Czech Press Photo umfasste. Betrieben wird es von der gemeinnützigen Organisation Czech Photo, die diesen Wettbewerb jedes Jahr ausrichtet, dazu den Wettbewerb Czech Nature Photo.
+
+Die erste Ausstellung zeigte Arbeiten der Agentur VII Photo, darunter von Antonín Kratochvíl, und im Dezember 2016 folgte Jaroslav Kučeras „Sudety“, eine Dokumentation des Lebens im Norden des Landes. Draußen steht „Trifot“, David Černýs kinetische Skulptur, ein zwölf Meter hohes Stativ mit einem Bündel alter Kameras. In ihren mechanischen Augen stecken echte Kameras, die aufnehmen, was um sie herum geschieht, und die Bilder auf Tafeln am Sockel projizieren.
+
+🎁 Bonus: Ein Fotozentrum hat sich eine riesige Skulptur vor die Tür gestellt, die die Leute fotografiert, die gekommen sind, um Fotos anzusehen. Die Bilder gibt es zum Besuch gratis dazu, und niemand hat gefragt, ob man bereit war.`,
     },
   },
   {
@@ -27149,6 +28757,13 @@ Rekonstrukce financovaná z EU, dokončená v září 2010, mu dala divadelní s
 2010年9月完工的、由欧盟资助的改造给了它一个十排200座的剧场大厅、宽14米深5米的舞台，以及带有空中杂技专用悬挂点的8米高天花板，还有热泵、部分绿色屋顶和一间地下录音室。姆莱因由此成了Cirkus Mlejn和现代马戏的家。节目单上还有民谣团体、业余剧团D13，以及Fun Fatale、Stodůlecký píseček和Porta Praha等艺术节，里面还有一家市立图书馆的分馆。
 
 🎁 彩蛋：这座楼在1980年代的设计初衷，是给一片预制板住宅区提供一个礼堂。结果它的天花板上多了悬挂点，好让人吊在上面。文化规划很少能落得这么好。`,
+      de: `Willkommen im Kulturhaus Mlejn, einem Gemeinschaftszentrum in einer Plattenbausiedlung, das 1988 eröffnete, als Heimat für alternative Musik und Puppentheater begann und heute Akrobaten von der Decke hängen lässt. Sein Name ist umgangssprachliches Tschechisch für Mühle, und seit der Eröffnung mahlt es einen stetigen Nachschub an Musikern, Puppenspielern und neuerdings Zirkusartisten.
+
+Es entstand 1988 als zweigeschossiger Plattenbau, Teil der Gemeinschaftseinrichtungen der Siedlung Stodůlky im Konzept der Südwestlichen Stadt, und gehörte zunächst zum Bezirkskulturzentrum von Prag 5, bevor es selbstständig wurde. Seine frühen Jahre gehören der alternativen Szene: Ctibor Turba, Petr und Matěj Forman und das Puppentheater Buchty a loutky arbeiteten hier. Der berühmteste Mieter war die Rockschule Come to Jam, gegründet von Petr Zeman, die Bands wie Žlutý pes, MIG 21 und Visací zámek auf den Weg brachte. Seit 2006 wird das Haus als gemeinnützige Organisation betrieben, unterstützt vom Stadtteil Prag 13.
+
+Ein von der EU finanzierter Umbau, abgeschlossen im September 2010, brachte einen Theatersaal mit 200 Plätzen in zehn Reihen, eine Bühne von 14 Metern Breite und 5 Metern Tiefe und eine 8 Meter hohe Decke mit speziellen Aufhängepunkten für Luftakrobatik, dazu eine Wärmepumpe, teils begrünte Dächer und ein unterirdisches Tonstudio. So wurde das Mlejn zur Heimat des Cirkus Mlejn und seines modernen Zirkus. Auf dem Programm stehen außerdem Folkloregruppen, die Amateurtheatergruppe D13 und Festivals wie Fun Fatale, Stodůlecký píseček und Porta Praha, und drinnen sitzt eine Zweigstelle der Stadtbibliothek.
+
+🎁 Bonus: Das Gebäude wurde in den 1980er-Jahren entworfen, damit eine Plattenbausiedlung einen Saal hat. Am Ende bekam es Aufhängepunkte in der Decke, damit Menschen daran hängen können. Kulturplanung geht selten so gut aus.`,
     },
   },
   {
@@ -27186,6 +28801,13 @@ Růst byl rychlý. V roce 1996 tu bylo 360 účastníků ve 29 kroužcích, v ro
 它长得很快。1996年有360人参加29个兴趣班，2006年是760人，到2011年，全屋每周有1532名孩子参加150个兴趣班。如今它分为六大类，从舞蹈和运动到科技、创意、语言、戏剧和音乐都有。有一位毕业生尤其出名：扬·什瓦布在1997至2000年参加过电子工作坊，并在2005年凭一项高速光学数据耦合技术获得了"捷克之首"奖。这里从1998年起还出版自己的年历，第一期月历是A4黑白页，印着美术班十二个孩子的画。
 
 🎁 彩蛋：九十年代末的一位电子小组成员，后来凭一项光学数据技术拿到了"捷克之首"奖。所以这栋楼的历史里，某处有一个放学后爱捣鼓的孩子，还有一位家长，大概只是庆幸孩子有事可做。`,
+      de: `Willkommen im Haus der Kinder und Jugend Stodůlky, einem ehemaligen Schulgebäude, in dem die Klassenzimmer zu 19 Gruppenräumen umgebaut wurden und die Kinder freiwillig kommen. Es bietet mehr als 300 Kurse und Arbeitsgemeinschaften, und so hat ein Kind aus Stodůlky nach der Schule eine lange Liste von Dingen, zu denen es gehen kann, und keins davon sind Hausaufgaben.
+
+Die Einrichtung wurde 1991 als örtliches Haus der Kinder und Jugend gegründet. Das Bildungsministerium lehnte die Finanzierung zunächst aus Geldmangel ab, und die Leitung von Prag 13 unter Petr Bratský trieb das Geld anderswo auf. Die ersten Jahre verbrachte das Haus in wechselnden Räumen: ein paar Zimmer in der Straße Lýskovec bis September 1998, dann sieben Räume mit Garten und Sportplatz in der Bronzová bis 2008 und schließlich, ab September 2009, die ehemalige Schule in der Chlupova, wo es auch seinen heutigen Namen bekam.
+
+Das Wachstum war rasant. 1996 gab es 360 Teilnehmer in 29 Kursen, 2006 waren es 760, und 2011 zählte das Haus 1.532 Kinder pro Woche in 150 Kursen. Heute hat es sechs Hauptbereiche, von Tanz und Sport bis zu Technik, Kreativem, Sprachen, Theater und Musik. Ein Absolvent sticht heraus: Jan Šváb besuchte von 1997 bis 2000 die Elektronikwerkstätten und gewann 2005 den Preis „Česká hlava“ (Tschechischer Kopf) für eine Technologie zur schnellen optischen Datenkopplung. Seit 1998 gibt das Haus außerdem einen eigenen Kalender heraus; das erste monatliche A4-Blatt trug damals die Schwarz-Weiß-Zeichnungen von zwölf Kindern aus der Kunstgruppe.
+
+🎁 Bonus: Eines der Mitglieder des Elektronikkurses der späten 1990er-Jahre gewann später den Tschechischen Kopf für eine optische Datentechnologie. Irgendwo in der Geschichte des Hauses gibt es also ein Kind, das nach der Schule herumgebastelt hat, und Eltern, die vermutlich einfach froh waren, dass das Kind beschäftigt war.`,
     },
   },
   {
@@ -27267,6 +28889,13 @@ Podél Radotínského potoka, který teče 22,6 kilometru až do Berounky, stál
 拉多丁溪长22.6公里，一直流入贝劳恩卡河，沿岸曾经有22座水磨坊，其中塔斯拉夫磨坊和Zadní Mašek两座至今仍保留着原来的机械设备。保护区里有600多种维管植物，在这里极度濒危的奥地利龙头花，占有捷克仅有的九处种群之一。这里还是整个捷克喀斯特地区遗存昆虫最丰富的地点。在公路穿过山谷的茨冈卡，1906年曾建起一座带城堡外观的小楼，原是农业庄园。
 
 🎁 彩蛋：一条22.6公里长的溪流，曾经带动了22座磨坊，大约每公里一座。很少有哪条溪流被这样彻底地拉去干活。`,
+      de: `Willkommen im Radotíner Tal, einem Naturreservat aus gefaltetem Fels, versteckten Mühlen und einem Bach, der jahrhundertelang Räder drehte, bevor irgendjemand auf die Idee kam, das Ganze malerisch zu nennen. Hier endet Prag, und eine Weile würde man das nie vermuten.
+
+Das Reservat umfasst rund 130 Hektar am südwestlichen Stadtrand, auf 247 bis 353 Metern über dem Meer, rund um den Zusammenfluss von Radotínský und Mlýnský potok zwischen Zadní Kopanina, der Siedlung Cikánka und Kosoř. Es wurde erstmals am 7. Juni 1950 unter Schutz gestellt und am 17. September 1975 neu ausgewiesen und liegt im Naturpark Radotínské údolí–Chuchelský háj sowie im Landschaftsschutzgebiet Český kras. Den Untergrund bildet stark gefalteter Kalkstein aus Silur und Devon, weshalb das Tal sich windet und die Felsausbisse bei Cikánka und unterhalb von Zadní Kopanina so verworren aussehen. Hier finden sich Trilobiten, Graptolithen und Brachiopoden, und im 19. Jahrhundert arbeitete der Geologe Joachim Barrande in der Gegend.
+
+Am Radotínský potok, der 22,6 Kilometer bis zur Berounka fließt, standen einst zweiundzwanzig Wassermühlen, und zwei davon, Taslarův mlýn und Zadní Mašek, haben bis heute ihre ursprüngliche Mechanik bewahrt. Im Reservat wachsen mehr als 600 Arten von Gefäßpflanzen, und der Österreichische Drachenkopf, hier vom Aussterben bedroht, hat eines von nur neun tschechischen Vorkommen. Es ist außerdem der an Reliktinsekten reichste Ort im ganzen Český kras. In Cikánka, an der Straße durch das Tal, wurde 1906 ein kleines schlossartiges Gebäude als landwirtschaftliches Gut errichtet.
+
+🎁 Bonus: Ein 22,6 Kilometer langer Bach trieb einst 22 Mühlen an, ungefähr eine pro Kilometer. Kaum ein Bach wurde je so gründlich zur Arbeit eingespannt.`,
     },
   },
   {
@@ -27348,6 +28977,13 @@ Nedaleko, na levém břehu Vltavy mezi Malou Chuchlí a Zlíchovem, leží Barra
 不远处，在伏尔塔瓦河左岸的Malá Chuchle与兹利霍夫之间，是巴兰多夫岩壁，1982年5月27日起成为国家自然遗迹，也是Barrandien地质公园的一部分。它的石灰岩和燧石，从志留纪－泥盆纪之交一直延伸到泥盆纪，呈现出地质学家所说的瓦里斯坎造山运动中的不协调褶皱，也就是不同性质的岩层各自以不同的方式弯曲，这里也是以兹利霍夫阶下界的层型剖面而闻名的经典参考剖面。1884年的一块纪念牌标记着巴兰多夫岩壁的露头，约阿希姆·巴朗德1865年就发表过关于赫卢博切皮一带地质的论著，整个街区的名字就是这样来的。
 
 🎁 彩蛋：地质学家1884年就在这里的岩石上立了纪念牌，比电车到来早了119年。在巴兰多夫的这一带，地质学家先到一步。`,
+      de: `Willkommen an der Geologická, einer leuchtend gelben Straßenbahnhaltestelle, die nach dem Boden benannt ist, auf dem sie steht. Bei ihr ist die Wahrscheinlichkeit größer als bei den meisten Haltestellen der Stadt, dass über ihre Umgebung in devonischen Stufen gesprochen wird.
+
+Der Name kommt von der Gegend. Der Boden rund um diese Haltestelle hat eine der besondersten Geologien Prags, und der Tschechische Geologische Dienst hat gleich nebenan seinen Standort Barrandov, in der Geologická 6, wo sein Zentrallabor geologische Materialien, Sedimente, Böden und Wasser analysiert. Auf der Strecke Hlubočepy – Sídliště Barrandov, die am 29. November 2003 eröffnet wurde, ist dies die gelbe der sechs farbcodierten Haltestellenpaare, mit 70 Meter langen und 4,5 Meter breiten Bahnsteigen und stufenlosem Zugang.
+
+Unweit davon, am linken Moldauufer zwischen Malá Chuchle und Zlíchov, liegen die Barrandov-Felsen, seit dem 27. Mai 1982 nationales Naturdenkmal und Teil des Geoparks Barrandien. Ihr Kalkstein und Hornstein, von der Silur-Devon-Grenze bis ins Devon, zeigen, was Geologen disharmonische Faltung aus der variszischen Gebirgsbildung nennen: Schichten verschiedener Art, die sich auf verschiedene Weise biegen. Der Ort ist das klassische Referenzprofil mit dem Stratotyp der Untergrenze der Zlíchov-Stufe. Eine Tafel von 1884 markiert den Aufschluss Barrandova skála, und Joachim Barrande veröffentlichte 1865 über die Geologie der Gegend um Hlubočepy, und so kam der ganze Stadtteil zu seinem Namen.
+
+🎁 Bonus: Geologen brachten 1884 eine Gedenktafel am örtlichen Fels an, 119 Jahre bevor die Straßenbahn kam. In diesem Teil von Barrandov waren die Geologen zuerst da.`,
     },
   },
   {
@@ -27549,6 +29185,11 @@ Věž navrhlo studio CAMA Architekti a postavena byla čistě jako nájemní kom
 这座塔楼由CAMA建筑事务所设计，从一开始就被规划为纯出租物业，在一个几乎人人都以"有房"为目标的国家，这本身就相当罕见。大楼地上15层、地下2层停车场，公寓面积从约31到119平方米不等，共有近两百套；整栋建筑达到A级节能标准，空气与热水都配有热回收系统，每套公寓还配有智能家居系统，而且离卢卡地铁站近到几乎不用真的淋雨就能走到家门口。楼底的小型商业街区包揽了日常所需（超市、银行、药店、干洗店），住户几乎不用真正离开这栋楼，就能把成年人该办的事都办完。
 
 🎁 彩蛋：在一个住房自有率超过70%的国家里，一座从设计之初就注定只租不卖的15层高楼，与其说是普通的地产项目，不如说是一场小小的建筑叛逆。`,
+      de: `Willkommen bei Luka Living, einem 15-stöckigen Mietturm, der sich in einer langen S-Kurve durch die Luft schwingt und sich als das modernste Wohnhaus vermarktet, das das Land je gebaut hat, und zwar für Leute, die nicht die geringste Absicht haben, es jemals zu kaufen.
+
+Entworfen von CAMA Architekti und als reiner Mietkomplex errichtet (eine Seltenheit in einem Land, in dem fast jeder nach Eigentum strebt), bietet der Turm rund zweihundert Wohnungen von etwa 31 bis 119 Quadratmetern auf 15 oberirdischen Geschossen und zwei Tiefgaragenebenen. Er erfüllt die Energieeffizienzklasse A, mit Wärmerückgewinnung aus Luft und Warmwasser und Hausautomation in jeder Wohnung, und er steht so nah an der Metrostation Luka, dass die Bewohner ihre Haustür erreichen, ohne je richtig in den Regen zu treten. Eine kleine Ladenpassage im Sockel deckt das Nötigste ab (Lebensmittel, eine Bank, eine Apotheke, eine Reinigung), sodass ein Bewohner das Gebäude streng genommen nie verlassen muss, um als Erwachsener zu funktionieren.
+
+🎁 Bonus: In einem Land, in dem die Eigentumsquote deutlich über 70 % liegt, ist ein fünfzehnstöckiger Turm, der nur vermietet und nie verkauft wird, weniger ein Immobilienprojekt als ein kleiner architektonischer Akt der Rebellion.`,
     },
   },
   {
@@ -27578,6 +29219,11 @@ Centrum stojí přímo na ulici Mukařovského nad stanicí metra Luka na lince 
 商场就坐落在穆卡若夫斯凯霍街上，正好在B线卢卡地铁站上方，紧凑的四层楼里塞进了二十多家店铺和服务设施（超市、银行、保险公司、诊所），全都是为同一个目的而生：在通勤者往返站台与家门之间的路上截住他们。头顶那座天桥做的是一件毫不起眼却真正实用的工作：把行人挡在车流繁忙的马路之外，正是那种平时没人会注意、直到某天突然消失才会想念的小型基础设施。
 
 🎁 彩蛋：一座专门围绕一座天桥设计的购物中心，是非常典型的布拉格13区式地标：永远不会出现在明信片上，却被数以万计的通勤者使用的次数，远远超过查理大桥。`,
+      de: `Willkommen im Einkaufszentrum Luka, einem kastenförmigen Einkaufszentrum, dessen größtes Verkaufsargument kein einzelnes Geschäft darin ist, sondern die Tatsache, dass eine eigene grüne Fußgängerbrücke einen direkt von der Straße hebt und in der Metrostation Luka absetzt, ohne dass man je einen Zebrastreifen betreten muss.
+
+Das Zentrum liegt direkt an der Mukařovského-Straße unmittelbar über der Station Luka der Metrolinie B und bringt mehr als zwanzig Geschäfte und Dienstleistungen (einen Supermarkt, eine Bank, eine Versicherungsagentur, eine Arztpraxis) in einem kompakten vierstöckigen Gebäude unter, das für genau einen Zweck gebaut wurde: Pendler auf dem Weg zwischen Bahnsteig und Zuhause abzufangen. Die Fußgängerbrücke darüber erledigt die unspektakuläre, aber wirklich nützliche Aufgabe, Fußgänger von einer viel befahrenen Straße fernzuhalten, eines dieser kleinen Stücke Infrastruktur, die niemand bemerkt, bis zu dem Tag, an dem sie fehlen.
+
+🎁 Bonus: Ein Einkaufszentrum, das um eine einzige Fußgängerbrücke herum geplant wurde, ist ein sehr typisches Wahrzeichen von Prag 13: Niemand wird es je auf eine Postkarte drucken, aber Zehntausende Pendler benutzen es öfter, als sie je die Karlsbrücke benutzen werden.`,
     },
   },
   {
@@ -27607,6 +29253,11 @@ Projekt vyvíjí developer UBM Development ve třech etapách a přinesl už př
 该项目由开发商UBM Development分三期建设，目前已建成270多套公寓和十栋独立家庭住宅，外加底层商铺；每栋楼都被刻意压低层数，各自带有花园、阳台或露台，储藏室与停车场都藏在地下，整个项目还拿到了BREEAM环保认证。一条专属公交线路把居民直接接驳到B线的斯托杜尔基地铁站，到布拉格市中心大约只需二十分钟：近到可以通勤，又远到听不见市中心的喧闹。
 
 🎁 彩蛋：这个名字借用了拉丁语"arcus"（意为"拱"或"弓"），可整片街区却连一处拱形结构都找不到，证明就算在房地产营销里，一个好听的拉丁词也从不需要真的表示字面意思。`,
+      de: `Willkommen in Arcus City, einem nagelneuen Viertel aus niedrigen Häusern, gebaut genau an der Naht, an der Stodůlky endet und Řeporyje beginnt, mit Gärten und Balkonen für Menschen, die lieber nicht in noch einem grauen Betonturm wohnen wollen.
+
+Das Projekt wurde von UBM Development in drei Etappen entwickelt und hat mehr als 270 Wohnungen und zehn freistehende Einfamilienhäuser samt Läden im Erdgeschoss hervorgebracht. Jedes Gebäude bleibt bewusst niedrig und hat einen eigenen Garten, Balkon oder eine Terrasse; Kellerabteile und Stellplätze liegen unter der Erde, und die gesamte Anlage ist für ihre Umweltqualitäten nach BREEAM zertifiziert. Eine eigene Bushaltestelle verbindet die Bewohner direkt mit der Metrostation Stodůlky an der Linie B, sodass das Prager Zentrum rund zwanzig Minuten entfernt ist: nah genug zum Pendeln, weit genug, um es nie zu hören.
+
+🎁 Bonus: Der Name leiht sich „arcus“, lateinisch für „Bogen“, für ein Viertel, in dem weit und breit kein Bogen zu sehen ist: der Beweis, dass ein gutes lateinisches Wort selbst im Immobilienmarketing nie etwas wörtlich bedeuten muss.`,
     },
   },
   {
@@ -27906,6 +29557,11 @@ Most byl uveden do provozu 11. listopadu 1994 spolu s celým úsekem linky B na 
 这座桥于1994年11月11日通车，和B线通往兹利钦的整段线路同时启用，这段线路就是为西南新城那片庞大的住宅区修的。桥长375米，最高处离地17米，载着双线轨道跨过普罗科普溪谷，从中央公园和内波穆克池塘上方经过。它是一座封闭式焊接钢结构，由建筑师V.克劳斯设计，还有一个大多数乘客从没注意过的贴心细节：列车从隧道驶进管道时，窗户会一扇比一扇大，让眼睛慢慢适应，不至于被突然涌进来的阳光晃瞎。B线另一头的拉伊斯卡花园和黑桥之间也有一根类似的管道，不过那一根的顶上修了自行车道和步道，这一根没有。运营三十多年后，这座桥已经不太健康了。2026年，布拉格公交公司宣布花约1.2亿克朗、分两个施工季进行大修，要修补开口转角处的疲劳裂纹、返工有缺陷的焊缝，并把玻璃全部换新。白天列车照常运行，管道内部的活儿只在夜间停运时干。
 
 🎁 彩蛋：以布拉格“爬墙婴儿”和“撒尿的人”闻名的雕塑家大卫·切尔尼，曾经提议在这根光溜溜的管道某处鼓出一个大包。作品原名叫“Zácpa”，在捷克语里既是“堵车”，也是“便秘”。据切尔尼说，公交公司的总经理嫌它难看，还让人联想到恐怖袭击，一口回绝了。于是他改名叫“大包”，布拉格市议员们居然批准了。不过这根管道至今依然光溜溜的。`,
+      de: `Die meiste Zeit versteckt sich die Prager Metro unter der Erde, wie es sich für eine Metro gehört. Zwischen Hůrka und Lužiny aber taucht die Linie B plötzlich auf, überquert in einer langen Röhre aus Glas und Stahl ein ganzes Tal und verschwindet wieder im Boden. Vom Park darunter sieht sie aus wie eine riesige silberne Raupe auf Stelzen.
+
+Die Brücke wurde am 11. November 1994 eröffnet, zusammen mit dem ganzen Abschnitt der Linie B hinaus nach Zličín, der für die riesigen Plattenbausiedlungen von Jihozápadní Město gebaut wurde. Sie ist 375 Meter lang, steht an ihrer höchsten Stelle 17 Meter über dem Boden und trägt beide Gleise über das Tal des Prokopský potok, über den Zentralpark und den Nepomucký-Teich. Es ist eine geschlossene, geschweißte Stahlkonstruktion nach dem Entwurf des Architekten V. Kraus, und sie hat ein durchdachtes Detail, das die meisten Fahrgäste nie bemerken: Wenn der Zug aus dem Tunnel in die Röhre fährt, werden die Fenster nach und nach größer, sodass sich die Augen gewöhnen können, statt vom plötzlichen Tageslicht geblendet zu werden. Am anderen Ende der Linie B gibt es zwischen Rajská zahrada und Černý Most eine zweite, ähnliche Röhre, doch die trägt auf ihrem Dach einen Rad- und Fußweg. Diese hier nicht. Nach über dreißig Jahren Betrieb zeigt die Brücke ihr Alter, und 2026 kündigten die Verkehrsbetriebe eine Sanierung für rund 120 Millionen Kronen über zwei Bausaisons an: Ermüdungsrisse an den Ecken der Öffnungen werden behoben, mangelhafte Schweißnähte erneuert und die gesamte Verglasung ausgetauscht. Tagsüber fahren die Züge weiter, und die Arbeiten im Inneren der Röhre finden in der nächtlichen Betriebspause statt.
+
+🎁 Bonus: Der Bildhauer David Černý, bekannt für Prags krabbelnde Babys und pinkelnde Männer, schlug einmal vor, der glatten Röhre an einer Stelle eine große Ausbeulung zu verpassen. Zuerst nannte er das Werk „Zácpa“, was auf Tschechisch sowohl „Stau“ als auch „Verstopfung“ bedeutet. Laut Černý lehnte der Chef der Verkehrsbetriebe es als hässlich und zu sehr an einen Terroranschlag erinnernd ab, also taufte er es in „Boule“ („Die Beule“) um, und die Prager Stadtverordneten genehmigten es. Die Röhre ist bis heute vollkommen glatt.`,
     },
   },
   {
@@ -27946,6 +29602,11 @@ Jezírko leží v horní části Lysolajského údolí, kousek pod pramenem, ze 
 池塘位于利索拉耶山谷上游，就在利索拉耶溪发源的泉眼下方。当地人管这眼泉叫“神奇泉”，它是布拉格出水量最大的泉眼之一。直到1967年，全村的饮用水都靠它供应。泉边从1863年起就立着一座小小的七苦圣母小堂，由当地农民约瑟夫·图马和他的姐妹玛丽·斯尔博娃出资修建。利索拉耶最早见于1257年的记载，几百年来一直是种地种葡萄的村子，直到1968年才并入布拉格。2016年，这个区开始打理自家最宝贵的资源：清理泉眼，把雨水排水管分开，不再让雨水混进水源，再把溪床一路疏通到旧消防池，两岸用石块加固，让溪水能自然流淌。2017年4月，这个水泥池子本身也变成了天然池塘，形状不规则，岸边长着水生植物，还有一座永不停歇的现代金属动态喷泉。池塘免费对所有人开放。溪水从这里流经村子不到两公里，最后汇入沙尔卡溪。
 
 🎁 彩蛋：当地一向传说这泉水能治病。现代科学比较谨慎，只是每年检测两次，而实验室每次给出的结论都一样：水质极好的饮用水。所以这里唯一被证实的“奇迹”，就是居然有人自愿下水游泳。`,
+      de: `Die meisten Badestellen in Prag werden von einem Fluss, einem Stausee oder der Wasserleitung gespeist. Dieser kleine Teich in Lysolaje bekommt sein Wasser direkt aus einer Quelle, und es kommt den ganzen Sommer über eiskalt an. Bis 2017 war er das Löschwasserbecken der örtlichen Feuerwehr. Heute springen die Leute freiwillig hinein.
+
+Der Teich liegt oben im Tal von Lysolaje, knapp unterhalb der Quelle, an der der Lysolajský-Bach entspringt. Die Einheimischen nennen sie die Wunderquelle, und sie gehört zu den ergiebigsten Quellen Prags. Bis 1967 versorgte sie das ganze Dorf mit Trinkwasser, und seit 1863 steht neben ihr eine kleine Kapelle der Schmerzhaften Muttergottes, bezahlt von einem örtlichen Bauern, Josef Tůma, und seiner Schwester Marie Srbová. Lysolaje selbst wird erstmals 1257 erwähnt, war jahrhundertelang ein Bauern- und Weindorf und kam erst 1968 zu Prag. 2016 machte sich der Stadtteil daran, seinen wertvollsten Schatz herzurichten: Die Quelle wurde gereinigt, die Regenwasserableitung wurde abgetrennt, damit sie sich nicht mehr mit dem Quellwasser vermischt, und das Bachbett wurde bis hinunter zum alten Löschbecken freigeräumt, mit steinbefestigten Ufern und Raum, damit das Wasser natürlich fließen kann. Im April 2017 wurde das Betonbecken selbst zu einem naturnahen Teich mit unregelmäßiger, natürlich wirkender Form, Wasserpflanzen an den Rändern und einem modernen kinetischen Metallbrunnen, der nie stillsteht. Der Biotop Lysolaje ist kostenlos und für alle offen. Von hier fließt der Bach knapp zwei Kilometer durch das Dorf, bevor er in den Šárecký-Bach mündet.
+
+🎁 Bonus: Die örtliche Überlieferung behauptet seit jeher, das Quellwasser heile. Die moderne Wissenschaft ist vorsichtiger und testet es einfach zweimal im Jahr, und jedes Mal meldet das Labor außergewöhnlich gutes Trinkwasser. Das einzige nachweisliche Wunder hier ist also, dass jemand freiwillig darin schwimmt.`,
     },
   },
   {
@@ -27986,6 +29647,11 @@ Po staletí stávala boží muka tam, kde se potkávaly polní cesty. Ukazovala 
 几百年来，这类十字碑总是立在田间小路交汇的地方。它们指引方向，标出村子土地的边界，也给路人一个停下来祷告的地方。这一座是有意延续这个传统。它由雕塑家什捷潘·拉泰和建筑师伊日·扎瓦迪尔与当地居民一起设计，就是为了让这个老习俗重新活起来。碑身是一块1.7米高的砂岩，十字架的钢制横臂出自铁匠之手，石头上还凿穿了一个三角形的孔洞，象征圣三一。它立在一个当地人叫“白杨树旁”的岔路口，正好位于利索拉耶和德伊维采的交界处，旁边就是红色标记的徒步路线。每年的朝圣队伍也走这条路，从沙尔卡山谷上方的圣马太教堂一路走到利索拉耶泉边的七苦圣母小堂。2011年4月3日星期日，大主教多米尼克·杜卡为它祝圣。碑旁还放了一张长椅，谁想坐一会儿都可以。
 
 🎁 彩蛋：按利索拉耶官方的说法，这张长椅是给步行者、骑车人和越野滑雪者准备的。把越野滑雪者算进布拉格的常客名单里，对布拉格的冬天未免也太乐观了。`,
+      de: `Die tschechische Landschaft ist voller Wegkreuze und Bildstöcke: steinerne Säulen an Wegkreuzungen, meist jahrhundertealt, verwittert und leicht schief. Dieses hier, in den Feldern oberhalb von Lysolaje, sieht auf den ersten Blick genauso aus. Tatsächlich wurde es erst 2011 geweiht und ist damit jünger als das Smartphone, mit dem Sie es vermutlich gerade fotografieren.
+
+Jahrhundertelang standen solche Bildstöcke dort, wo Feldwege aufeinandertrafen. Sie zeigten den Weg, markierten das Ende der Dorfflur und boten Reisenden einen Ort, um anzuhalten und ein Gebet zu sprechen. Dieses setzt die Tradition ganz bewusst fort. Entworfen hat es der Bildhauer Štěpán Rattay zusammen mit dem Architekten Jiří Zavadil und Anwohnern, als gezielte Wiederbelebung des Brauchs. Es ist ein 1,7 Meter hoher Sandsteinblock mit stählernen Kreuzarmen von einem Schmied und einer dreieckigen Öffnung im Stein, die die Heilige Dreifaltigkeit symbolisiert. Es steht an einer Wegkreuzung, die die Einheimischen „Bei den Pappeln“ nennen, genau an der Grenze zwischen Lysolaje und Dejvice, an einem rot markierten Wanderweg. Über denselben Weg führt jedes Jahr eine Wallfahrt von der Matthiaskirche oberhalb des Šárka-Tals hinunter zur Kapelle der Schmerzhaften Muttergottes an der Quelle von Lysolaje. Erzbischof Dominik Duka weihte es am Sonntag, dem 3. April 2011, und daneben steht eine Bank für alle, die sich eine Weile setzen möchten.
+
+🎁 Bonus: Laut der Beschreibung von Lysolaje selbst wurde die Bank für Spaziergänger, Radfahrer und Langläufer aufgestellt. Langläufer zu den regelmäßigen Besuchern Prags zu zählen, ist eine sehr optimistische Sicht auf Prager Winter.`,
     },
   },
   {
@@ -28029,6 +29695,11 @@ The Šárka stream (called the Litovice stream in its upper course) has cut a na
 沙尔卡溪（上游叫利托维采溪）在布拉格最古老的岩层之一、形成于元古宙的岩石里，切出了一条又窄又深的山谷，从海拔约364米的山顶一路降到与伏尔塔瓦河交汇处的180米。山谷通常分成四段：野沙尔卡、静沙尔卡、上沙尔卡和下沙尔卡，大部分都划入了沙尔卡—利索拉耶自然公园。山谷的名字很可能来自古捷克语里“斑驳”或“幽暗”的意思，也就是一条光影斑驳的阴凉山谷。女战士沙尔卡的传说是后来才附会到这个名字上的，并不是名字的来源。几百年来这里是农田而不是森林：山坡上种满了葡萄，散落着小小的葡萄园农庄和磨坊，今天看到的树林大多只有一百年左右的历史。很多农庄的房子没了，名字却留了下来。比如沙托夫卡，就是以一位17世纪的布拉格裁缝让·克日提特尔·德·沙托命名的。20世纪初，这条山谷成了布拉格人最爱的郊游去处，有花园餐厅、便宜的夏季出租屋，甚至还有滑雪坡。1982年起，下游三块以老农庄热祖尔卡、沙托夫卡和杜霍尼斯卡命名的岩石坡地，被划为下沙尔卡自然遗迹，保护那里稀有的草原植物和喜热昆虫。2000年起，羊群就在那里吃草，防止灌木疯长，和当年老农户放牧的做法一模一样。
 
 🎁 彩蛋：山谷边上立着圣马太教堂。1595年，教宗克雷芒八世给前来朝圣的信徒颁发了全大赦。朝圣催生了集市，集市越办越大，到1960年不得不搬走，给新的大学楼腾地方。从60年代初开始，它就在展览中心举办，成了布拉格最大的游乐集会“马太集市”，有过山车，也有棉花糖。而这一切，最初只是走上山去这座山谷上方的乡村教堂。`,
+      de: `Die Wilde Šárka kennt jeder, mit ihren Felsen, ihrer Schlucht und dem Baden im Sommer. Weiter flussabwärts beruhigt sich derselbe Bach. Er bekommt eine Buslinie, ein paar Kneipen und einige Villen dazu und fließt still durch Wiesen bis zur Moldau bei Podbaba. Es ist dasselbe Tal, nur mit einem viel ruhigeren Gemüt.
+
+Der Šárka-Bach (im Oberlauf Litovice-Bach genannt) hat sich ein enges Tal tief in einige der ältesten Gesteine Prags gegraben, die im Proterozoikum entstanden sind, und fällt von Hügelkuppen um 364 Meter bis auf 180 Meter an seiner Mündung in die Moldau. Das Scharkatal wird meist in vier Abschnitte geteilt: Wilde Šárka, Stille Šárka, Obere Šárka und Untere Šárka, und der größte Teil steht als Naturpark Šárka-Lysolaje unter Schutz. Der Name kommt wahrscheinlich von alttschechischen Wörtern für „gefleckt“ oder „dämmrig“, also ein schattiges, scheckiges Tal. Die Sage von der Kriegerin Šárka wurde erst später mit dem Namen verknüpft; hervorgebracht hat sie ihn nicht. Jahrhundertelang war hier kein Wald, sondern Ackerland: Die Hänge waren mit Weinbergen bedeckt und mit kleinen Winzerhöfen und Mühlen übersät, und die meisten Wälder, die man heute sieht, sind erst rund hundert Jahre alt. Die Namen der Höfe haben viele der Gebäude überlebt. Šatovka zum Beispiel ist nach einem Prager Schneider aus dem 17. Jahrhundert namens Jan Křtitel de Chateau benannt. Anfang des 20. Jahrhunderts wurde das Tal zum liebsten Ausflugsziel der Prager, mit Gartenrestaurants, billigen Sommerwohnungen und sogar Skipisten. Seit 1982 sind drei felsige Flächen des unteren Tals, benannt nach den alten Höfen Žežulka, Šatovka und Duchoňská, wegen ihrer seltenen Steppenpflanzen und wärmeliebenden Insekten als Naturdenkmal Untere Šárka geschützt. Seit 2000 weiden dort Schaf- und Ziegenherden, um das Gebüsch kurz zu halten, genau wie einst das Vieh der alten Bauern.
+
+🎁 Bonus: Am Rand des Tals steht die Kirche St. Matthias, und 1595 gewährte Papst Clemens VIII. den Pilgern, die zu ihr kamen, einen vollkommenen Ablass. Aus der Wallfahrt wurde ein Jahrmarkt, und der Jahrmarkt wuchs so sehr, dass er 1960 verlegt wurde, um Platz für neue Universitätsgebäude zu schaffen. Seit Anfang der 1960er-Jahre findet er auf dem Ausstellungsgelände Výstaviště als Matthiaskirmes (Matějská pouť) statt, Prags größter Rummel mit Achterbahnen und Zuckerwatte. Angefangen hat alles mit einem Spaziergang zu einer Dorfkirche über diesem Tal.`,
     },
   },
   {
@@ -28072,6 +29743,11 @@ V roce 1977, kdy komunistické Československo už dávno zrušilo kláštery, d
 1977年，共产党统治下的捷克斯洛伐克早就关闭了所有修道院，多明我会修士梅托杰伊·哈班买下了这栋房子。在受迫害的年代，修士们把这里当作秘密据点，让修会成员在此学习。差不多同一时期，一个小小的女修会团体也在地下悄悄成形。她们穿着便服，小心翼翼地向周围所有人隐瞒自己的修会身份。1987年，修会总会长口头批准了她们，因为什么都不能安全地写在纸上。天鹅绒革命之后，修士们拿回了老城圣吉尔斯教堂旁的老家，并在1990年把利索拉耶的这栋房子让给了修女们。1993年，这个团体被正式确认为多明我会修女院。1994到1995年，房子扩建了一倍，添了食堂和一座明亮的小堂，设计者是建筑师瓦茨拉夫·德沃夏克，他分文未取。1995年5月，教廷大使为它举行了祝圣。如今这里住着六七位修女，她们祈祷，也靠纺织手工、绘制圣像、临摹中世纪木板画、缝制祭衣和制作玫瑰念珠维持生活。她们多年来一直在找地皮，想盖一座真正按修道院规格建造的新院。小堂在弥撒时间对外开放。
 
 🎁 彩蛋：修女们打理着一小块梯田式菜园，和她们的路德宗和卫理公会邻居共用。这是一种非常务实的基督徒合一：先把哪块菜地归谁商量清楚。`,
+      de: `Von der Straße aus sieht es aus wie ein gewöhnliches Einfamilienhaus in Lysolaje, und in gewisser Weise ist es genau das. Nur eine kleine Glocke und einige ungewöhnliche Fenster verraten, dass drinnen eine Gemeinschaft von Dominikanerinnen in Klausur lebt. Unauffällig zu bleiben ist für dieses Haus nichts Neues: Seine ersten Jahre verbrachte es damit, ein Geheimnis zu hüten.
+
+1977, als die kommunistische Tschechoslowakei die Klöster längst aufgelöst hatte, kaufte der Dominikaner Metoděj Habáň das Haus. In den Jahren der Verfolgung nutzten es die Brüder als geheime Zuflucht, in der Ordensmitglieder studieren konnten. Etwa zur selben Zeit bildete sich im Verborgenen eine kleine Frauengemeinschaft. Ihre Mitglieder trugen gewöhnliche Kleidung und hielten ihre Ordenszugehörigkeit vor allen in ihrer Umgebung sorgfältig geheim, und 1987 gab ihnen der Ordensmeister seine Zustimmung mündlich, da sich nichts gefahrlos aufschreiben ließ. Nach der Samtenen Revolution erhielten die Brüder ihr altes Zuhause bei St. Ägidius in der Altstadt zurück, und 1990 boten sie das Haus in Lysolaje den Schwestern an. 1993 wurde die Gemeinschaft offiziell als Kloster der Dominikanerinnen bestätigt. 1994–95 wurde das Haus auf die doppelte Größe erweitert, mit einem Refektorium und einer hellen Kapelle nach Entwurf des Architekten Václav Dvořák, der unentgeltlich arbeitete. Der Apostolische Nuntius weihte sie im Mai 1995. Heute leben hier sechs oder sieben Schwestern, die beten und sich mit Textilarbeiten, Ikonenmalerei, dem Kopieren mittelalterlicher Tafelbilder, dem Nähen von Messgewändern und der Herstellung von Rosenkränzen versorgen. Seit Jahren suchen sie ein Grundstück für ein richtiges, eigens gebautes Kloster. Die Kapelle ist zu den Gottesdiensten geöffnet.
+
+🎁 Bonus: Die Schwestern pflegen einen kleinen Terrassengarten, den sie mit ihren lutherischen und methodistischen Nachbarn teilen, eine sehr praktische Form christlicher Einheit, die klärt, wem welches Gemüsebeet gehört.`,
     },
   },
   {
@@ -28118,6 +29794,11 @@ Sedlec je prastarý. Začínal jako přemyslovský majetek a kolem roku 1000 ho 
 塞德莱茨历史悠久。它最初是普热米斯尔家族的产业，大约公元1000年前后被赐给奥斯特罗夫的本笃会修道院，后来归斯特拉霍夫修道院所有，胡斯派时期又归布拉格老城。在大部分历史里，它只是河边一个小小的聚落，居民先靠打鱼，后来靠果园，再后来靠烧砖为生，砖土就挖自通往苏赫多尔的山坡。草坪旁的圣三一小堂建于1725年，出资人是租下塞德莱茨庄园的老城市民F. J. 马泽尔和他的妻子特蕾齐娅。它很可能出自布拉格巴洛克建筑大师基利安·伊格纳茨·丁岑霍费尔的设计，有复折式屋顶、一座小钟楼，内部拱顶上还有壁画。不远处就是塞德莱茨庄园宅邸，1840年前后被一位皮革商人改建成古典主义风格，可惜从70年代起就一直在衰败。19世纪中叶，沿伏尔塔瓦河的铁路修到这里，塞德莱茨成了布拉格人热门的一日游目的地。它在1910年前后成为独立的村镇，1922年并入布拉格。2005年，经居民请愿，下塞德莱茨从苏赫多尔区划归布拉格6区。现在还有计划把电车修到这里，并在旧工业用地上建起一整片新街区。
 
 🎁 彩蛋：20世纪的大部分时间里，塞德莱茨有一头巨型水泥大象。它是1908年一场庆典博览会上布拉格市民啤酒厂的广告，背上驮着三个啤酒桶，肚子里有个房间，人们在里面吃喝跳舞。塞德莱茨一位酒馆老板花一万五千克朗买下了它，这在当时是一笔巨款，他靠卖啤酒一点点还清，把大象立在了加州酒店背后的花园里。1920年起，经营酒店和“大象餐厅”的是从美国回来的卡雷尔·皮沃尼卡。早在老鹰乐队让这个名字红遍全球之前，这家加州酒店就已经有了“住进来就走不了”的问题：大象在这里慢慢碎了半个世纪，最后的残骸直到1974年才被清走。`,
+      de: `Ein Dorfanger, eine Barockkapelle, ein großer alter Gutshof und gleich hinter der Bahnlinie die Moldau. All das liegt formal in Prag, was die meisten Prager kaum glauben, bis sie hier aus dem Zug steigen. V Sedlci ist die Hauptstraße des alten Dorfs Sedlec, und sie benimmt sich noch immer so.
+
+Sedlec ist uralt. Es begann als Besitz der Přemysliden und wurde um das Jahr 1000 dem Benediktinerkloster Ostrov geschenkt. Später gehörte es dem Kloster Strahov und in der Hussitenzeit der Prager Altstadt. Die meiste Zeit seiner Geschichte war es eine winzige Siedlung am Fluss, deren Bewohner vom Fischfang lebten, dann vom Obstbau und später von der Ziegelherstellung, mit Lehm, der an den Hängen Richtung Suchdol gegraben wurde. Die kleine Dreifaltigkeitskapelle am Anger entstand 1725 auf Kosten von F. J. Maser, einem Altstädter Bürger, der das Gut Sedlec gepachtet hatte, und seiner Frau Tereza. Entworfen hat sie wahrscheinlich Kilian Ignaz Dientzenhofer, einer der großen Baumeister des Prager Barock; sie hat ein Mansarddach, ein kleines Glockentürmchen und innen ein bemaltes Gewölbe. Gleich in der Nähe steht das Herrenhaus von Sedlec, das ein Lederhändler um 1840 klassizistisch umbauen ließ und das seit den 1970er-Jahren leider verfällt. Als Mitte des 19. Jahrhunderts die Eisenbahn entlang der Moldau kam, wurde Sedlec ein beliebtes Ausflugsziel der Prager. Um 1910 wurde es eine eigenständige Gemeinde und 1922 nach Prag eingemeindet. 2005 wechselte das untere Sedlec nach einer Petition der Bewohner vom Stadtteil Suchdol zu Prag 6, und es gibt Pläne, eine Straßenbahnlinie hierher zu bauen und auf den alten Industrieflächen ein ganz neues Viertel zu errichten.
+
+🎁 Bonus: Den größten Teil des 20. Jahrhunderts hatte Sedlec einen riesigen Betonelefanten. Er wurde 1908 als Werbung für das Prager Bürgerliche Brauhaus auf einer Jubiläumsausstellung gebaut, trug drei Bierfässer auf dem Rücken und hatte innen einen Raum, in dem gegessen, getrunken und getanzt wurde. Ein Wirt aus Sedlec kaufte ihn für 15.000 Kronen, eine riesige Summe, die er mit Bierverkäufen abstotterte, und stellte ihn in den Garten hinter dem Hotel California. Ab 1920 führte Karel Pivoňka, der aus Amerika zurückgekehrt war, das Hotel und das Elefantenrestaurant. Jahrzehnte bevor die Eagles den Namen berühmt machten, hatte das Hotel California schon ein Problem mit Dingen, die nie gingen: Der Elefant bröckelte ein halbes Jahrhundert lang langsam vor sich hin, und seine letzten Reste wurden erst 1974 entfernt.`,
     },
   },
   {
@@ -28159,6 +29840,11 @@ Zastávka byla otevřena v roce 1879 na Severní státní dráze, trati podél V
 车站于1879年开通，所在的北方国有铁路沿伏尔塔瓦河而建，从19世纪中叶起就连接布拉格和德累斯顿，如今是繁忙的布拉格—杰钦干线。它最初叫“塞尔茨”，1920年改叫“布拉格附近的塞尔茨”，1924年改成“布拉格附近的塞德莱茨”，直到1942年才叫“布拉格-塞德莱茨”，而村子其实早在1922年就归入布拉格了。2003年，作为全国第一条过境铁路走廊改造工程的一部分，车站彻底重建，有了两个带雨棚的新站台和一条连接两边的地下通道。老站房保留了下来，不过已经改成了住宅。如今只有区域列车在此停靠，一头开往马萨里克火车站或布拉格总站，另一头开往克拉卢皮和劳德尼采。隔壁就是塞德莱茨冷库，1953年投产，长期是村里最大的企业。走几步路还有一条小渡船，横渡河面开往博赫尼采。
 
 🎁 彩蛋：20世纪的大部分时间里，火车开进塞德莱茨时，乘客能从车窗看到一头驮着三个啤酒桶的巨型水泥大象，站在村里一家酒店的花园里，是整条线上最让人难忘的风景之一。如今站台上能看到最刺激的景色是冷库，好歹也算“很酷”。`,
+      de: `Eine kleine Bahnhaltestelle, eingezwängt zwischen einem Kühlhaus und der Moldau, mit zwei Bahnsteigen, ohne Fahrkartenschalter und mit einem überraschend komplizierten Verhältnis zu ihrem eigenen Namen. In ihren ersten gut sechzig Jahren verbrauchte sie vier davon, und die letzte Änderung kam zwanzig Jahre, nachdem der Ort tatsächlich zu Prag gekommen war.
+
+Die Haltestelle wurde 1879 an der Nördlichen Staatsbahn eröffnet, der Strecke entlang der Moldau, die Prag seit der Mitte des 19. Jahrhunderts mit Dresden verband und heute die viel befahrene Hauptstrecke Prag–Děčín ist. Zuerst hieß sie Selc, in der alten, deutsch beeinflussten Schreibweise. 1920 wurde daraus Selc u Prahy („Selc bei Prag“), 1924 Sedlec u Prahy und erst 1942 Praha-Sedlec, obwohl das Dorf schon seit 1922 zu Prag gehörte. 2003 wurde die Haltestelle im Zuge der Modernisierung des ersten Transitkorridors des Landes komplett umgebaut, mit zwei neuen Bahnsteigen, Wartehäuschen und einer Unterführung dazwischen. Das alte Bahnhofsgebäude ist erhalten, wurde aber zu Wohnungen umgebaut. Heute halten hier nur Regionalzüge, in die eine Richtung zum Masaryk-Bahnhof oder zum Prager Hauptbahnhof, in die andere nach Kralupy nad Vltavou und Roudnice nad Labem. Nebenan liegt das Kühlhaus Sedlec, seit 1953 in Betrieb und lange der größte Arbeitgeber im Dorf, und ein paar Schritte entfernt setzt eine kleine Fähre über den Fluss Richtung Bohnice über.
+
+🎁 Bonus: Einen Großteil des 20. Jahrhunderts konnten Fahrgäste bei der Einfahrt nach Sedlec aus dem Fenster auf einen riesigen Betonelefanten mit drei Bierfässern auf dem Rücken blicken, der im Garten eines Hotels im Dorf stand. Es war einer der denkwürdigsten Ausblicke der ganzen Strecke. Heute ist das Aufregendste, was man vom Bahnsteig aus sieht, das Kühlhaus, das immerhin angemessen cool ist.`,
     },
   },
   {
@@ -28203,6 +29889,11 @@ Trať podél Vltavy, bývalá Severní státní dráha do Drážďan a dnešní 
 沿伏尔塔瓦河的铁路，也就是当年通往德累斯顿的北方国有铁路、今天的布拉格—杰钦线，从1851年4月6日起就穿过波德巴巴山谷。第一个波德巴巴站开于1867年，位置往北约一公里，就在沙尔卡溪汇入伏尔塔瓦河处的南边。它被河水和岩壁夹得太紧，线路明明是双轨，站台却只有靠布拉格一侧的一个。每当有乘客上下开往克拉卢皮方向的列车，反方向的交通就得全部暂停。20世纪30年代公交车通到波德巴巴后，这个站几乎没人用了，1945年关闭。老站房至今还立在V Podbabě街上，已经改成了住宅。新的布拉格-波德巴巴站于2014年8月29日启用，位置更靠近布贝内奇，有两个带顶棚的侧式站台和一条通往帕皮伦斯卡街的地下通道。它从一开始就是作为换乘枢纽设计的，电车、市区和郊区公交就停在门口，甚至还有人规划过一条跨河通往博赫尼采的缆车。
 
 🎁 彩蛋：新站启用的同一天，旁边的布拉格-布贝内奇站停止办理客运。那座站房是布拉格仅次于马萨里克火车站、第二古老的仍在原用途上使用的车站建筑。于是波德巴巴在布贝内奇那一侧有了新站，布贝内奇却丢了自己的。布拉格的铁路地图玩起来就像抢椅子游戏。`,
+      de: `Podbaba bekam 1867 eine Bahnhaltestelle, verlor sie 1945 und wartete dann fast siebzig Jahre auf eine neue. Die neue Haltestelle von 2014 hat elektronische Abfahrtstafeln, Rampen und eine Straßenbahn vor der Tür. Die alte hatte einen einzigen Bahnsteig und die Angewohnheit, alle Züge in der Gegenrichtung anzuhalten, sobald jemand ausstieg.
+
+Die Bahn entlang der Moldau, die alte Nördliche Staatsbahn nach Dresden und heutige Strecke Prag–Děčín, führt seit dem 6. April 1851 durch das Tal von Podbaba. Die erste Haltestelle Podbaba wurde 1867 eröffnet, etwa einen Kilometer weiter nördlich, kurz südlich der Stelle, wo der Šárka-Bach in die Moldau mündet. Sie war so eng zwischen Fluss und Felsen eingezwängt, dass es nur einen Bahnsteig gab, auf der Prager Seite, obwohl die Strecke zweigleisig war. Jedes Mal, wenn Fahrgäste in einen Zug Richtung Kralupy ein- oder ausstiegen, musste der Verkehr in der Gegenrichtung angehalten werden. Als in den 1930er Jahren Busse nach Podbaba kamen, nutzte sie kaum noch jemand, und 1945 wurde sie geschlossen. Ihr Gebäude steht noch in der Straße V Podbabě und ist zu Wohnungen umgebaut. Die neue Haltestelle Praha-Podbaba wurde am 29. August 2014 eröffnet, näher an Bubeneč, mit zwei überdachten Seitenbahnsteigen und einer Unterführung zur Papírenská-Straße. Sie wurde als Umsteigeknoten angelegt, mit Straßenbahnen sowie Stadt- und Regionalbussen direkt vor der Tür, und es gab sogar Pläne für eine Seilbahn über den Fluss nach Bohnice.
+
+🎁 Bonus: Am selben Tag, an dem die neue Haltestelle eröffnete, hörten die Personenzüge auf, im benachbarten Bahnhof Praha-Bubeneč zu halten, dessen Gebäude nach dem Masaryk-Bahnhof das zweitälteste Prager Bahnhofsgebäude war, das noch seinem ursprünglichen Zweck diente. Podbaba bekam also seine neue Haltestelle auf der Seite von Bubeneč, und Bubeneč verlor seine eigene. Prags Eisenbahnkarte funktioniert wie die Reise nach Jerusalem.`,
     },
   },
   {
@@ -28389,6 +30080,11 @@ Exotické rostliny se na tomhle místě pěstují už přes čtyři a půl stole
 这块地方种异域植物已经有四百五十多年了。最早的橘园是建筑师博尼法茨·沃尔穆特在16世纪60年代建的：石头围墙，夏天可以把屋顶拆掉，柑橘树、石榴和月桂都种在能搬动的木桶里。热衷收集一切稀奇古怪之物的鲁道夫二世，也在这里种过他的柑橘。三十年战争期间，萨克森和瑞典军队把皇家花园糟蹋了一遍，橘园也跟着毁了。1950年代，这里盖起了一座普通的温室，等到瓦茨拉夫·哈维尔当上总统时，它已经破败不堪。哈维尔还是喜欢到这里来写作，据后来接手的建筑师说，玻璃碎片时不时就往他头上掉。他的夫人奥尔加·哈维洛娃力推建一座新温室，可她1996年去世，没能看到它落成。部分费用由加拿大赞助人詹妮弗·艾伦·西蒙斯的基金会承担。新温室1999到2001年建成，设计者是伊娃·伊日奇娜，一位1968年去了伦敦、在那里以高技派建筑成名的捷克建筑师。它是一个长八十多米的玻璃半圆筒，靠外面一层不锈钢管网格撑着，所以里面完全没有柱子，整座建筑倚着文艺复兴时期的老挡土墙，却没伤到它分毫。伊日奇娜后来回忆说，审批一路顺利，可捷克没有一家公司会建这东西，最后只好请了一家她在国外合作过的德国公司。温室内部分成三段，分别用来育苗、生长和让植物休养恢复。它是皇家花园里最年轻的建筑，平时不对外开放，只在特殊场合开门，比如城堡的花园开放周末。
 
 🎁 彩蛋：橘园常年关门，并不是因为里面藏着国家机密。据城堡园林部门负责人说，是因为人手不够，看不住游客，而进去过的游客里，总有人顺手带走菠萝。战争、瑞典大军、五百年的历史都没能把人挡在这里之外，偷菠萝的人做到了。`,
+      de: `Im Königlichen Garten der Prager Burg liegt eine lange gläserne Röhre an einer alten Steinmauer, wie ein Raumschiff, das in der Renaissance gelandet ist und beschlossen hat zu bleiben. Drinnen ziehen die Burggärtner die Pflanzen, mit denen die Repräsentationsräume des Präsidenten geschmückt werden. Leider gefallen den Besuchern die Ananas am besten.
+
+Exotische Pflanzen werden an dieser Stelle seit mehr als viereinhalb Jahrhunderten gezogen. Die erste Orangerie baute hier in den 1560er-Jahren der Architekt Bonifaz Wolmut: Steinmauern mit einem Dach, das man im Sommer abnehmen konnte, und Zitrusbäume, Granatäpfel und Lorbeer in tragbaren Kübeln. Auch Rudolf II., der Seltenes und Exotisches jeder Art sammelte, ließ hier seine Zitrusfrüchte ziehen. Im Dreißigjährigen Krieg verwüsteten sächsische und schwedische Truppen den Königlichen Garten, und die Orangerie ging mit ihm unter. In den 1950er-Jahren entstand an der Stelle ein schlichtes Gewächshaus, und als Václav Havel Präsident wurde, fiel es bereits auseinander. Havel ging trotzdem gern zum Schreiben hin, und nach den Worten der Architektin des Nachfolgebaus fielen ihm Glasstücke auf den Kopf. Seine Frau Olga Havlová drängte auf einen Neubau, doch sie starb 1996 und erlebte seine Vollendung nicht mehr. Einen Teil der Kosten übernahm die Stiftung der kanadischen Mäzenin Jennifer Allen Simons. Der Entwurf, gebaut 1999–2001, stammt von Eva Jiřičná, einer tschechischen Architektin, die 1968 nach London ging und sich dort mit High-Tech-Architektur einen Namen machte. Es ist ein über 80 Meter langer gläserner Halbzylinder, getragen von einem äußeren Gitter aus Edelstahlrohren, sodass das Innere völlig frei bleibt, und er lehnt sich an die alte Stützmauer aus der Renaissance, ohne sie zu beschädigen. Jiřičná erzählte später, die Genehmigungen seien glatt durchgegangen, nur habe es in Tschechien niemanden gegeben, der so etwas bauen konnte, also übernahm eine deutsche Firma, mit der sie im Ausland gearbeitet hatte, die Arbeit. Innen ist der Raum in drei Abschnitte geteilt, für Anzucht, Wachstum und Erholung der Pflanzen. Sie ist der jüngste Bau im Königlichen Garten und nicht regelmäßig geöffnet, nur zu besonderen Anlässen wie den Wochenenden der offenen Burggärten.
+
+🎁 Bonus: Geschlossen bleibt die Orangerie nicht wegen Staatsgeheimnissen. Laut der Leiterin der Burggärten fehlt es an Personal, um die Besucher zu beaufsichtigen, und manche von denen, die doch hineinkommen, gehen immer wieder mit den Ananas nach Hause. Krieg, schwedische Armeen und fünf Jahrhunderte Geschichte konnten die Leute nicht von diesem Ort fernhalten. Ananasdiebe haben es geschafft.`,
     },
   },
   {
@@ -28519,6 +30215,13 @@ Dnes pokrývají slunné skály stepní trávníky: trsy kostřavy, koniklec lu�
 如今向阳的岩石上长满了草原植被：一丛丛的羊茅、波希米亚白头翁、波希米亚顶冰花和百合状圣伯纳百合。干草丛里住着稀有的喜温蜘蛛、象鼻虫和步甲，科兹托普尔茨基池塘边有蝾螈、水游蛇和林蛙，山谷里还有翠鸟、林鹨和旋木雀筑巢。草甸每年割一到三次，岩石上的树也要定期清掉，免得草原被树林吞没。一条从博赫尼采经奇米采通往特罗亚的自然教育步道正好从谷里穿过。
 
 🎁 彩蛋：这条山谷最大的敌人不是开发商，而是一种树。刺槐当年作为观赏树从北美引进，如今在山坡上四处蔓延，把珍稀植物遮得不见天日。砍倒一棵，树桩上马上冒出一大丛新枝，所以这里的保护人员几十年来一直在和一条植物版的九头蛇搏斗。`,
+      de: `Eingezwängt zwischen den Plattenbausiedlungen von Čimice und dem Gelände der psychiatrischen Klinik Bohnice liegt ein flaches kleines Tal, das irgendwie nie bebaut wurde. Es hat einen Bach, einen Teich, kahle Felsen und eine seltene violette Küchenschelle. Seit 1968 ist es ein geschütztes Naturdenkmal, was es nach den Maßstäben von Prag 8 praktisch zum Nationalpark macht.
+
+Das Tal wurde am 29. April 1968 zum Naturdenkmal erklärt und umfasst etwa zehn Hektar in 240 bis 270 Metern Höhe über dem Meeresspiegel. Der Čimický potok, der Bach, der es geformt hat, entspringt im Čimice-Teich am Ostrand und fließt nach Westen zur Moldau. Die Felsen, die aus den Hängen ragen, sind harte Grauwacken und Schiefer aus dem späten Proterozoikum, weit über eine halbe Milliarde Jahre alt, und manche von ihnen entstanden aus vulkanischen Ablagerungen auf dem Grund eines urzeitlichen Meeres. Darauf liegen Sande und Kiese, die die Moldau zurückließ, als der Fluss noch auf viel höherem Niveau floss. Menschen leben hier seit der Steinzeit. Der bessere Boden wurde gepflügt, Hänge und Felsen dienten als Weide, und verstreute Obstbäume sind alles, was von den alten Obstgärten übrig ist. Anfang des 20. Jahrhunderts wurde am östlichsten Felsen Stein für den Bau der Straße von Chabry nach Čimice gebrochen.
+
+Heute bedeckt Steppenrasen die sonnigen Felsen: Horste von Schwingel, die Böhmische Küchenschelle, der Böhmische Gelbstern und die Astlose Graslilie. Im trockenen Gras leben seltene wärmeliebende Spinnen, Rüsselkäfer und Laufkäfer, rund um den Koztoprtský-Teich Molche, Ringelnattern und Frösche, und im Tal nisten Eisvogel, Baumpieper und Baumläufer. Die Wiesen werden ein- bis dreimal im Jahr gemäht, und die Felsen werden von Bäumen freigehalten, damit der Rasen nicht unter Wald verschwindet. Ein Lehrpfad von Bohnice über Čimice nach Troja führt mitten hindurch.
+
+🎁 Bonus: Der schlimmste Feind des Tals ist kein Bauträger, sondern ein Baum. Die Robinie, als Zierbaum aus Nordamerika eingeführt, breitet sich über die Hänge aus und nimmt den seltenen Pflanzen das Licht. Fällt man sie, treibt sie aus dem Stumpf einfach eine ganze Schar neuer Triebe, und so kämpfen die Naturschützer hier seit Jahrzehnten gegen etwas, das im Grunde eine botanische Hydra ist.`,
     },
   },
   {
@@ -28572,6 +30275,13 @@ Max Švabinský (1873–1962), rodák z Kroměříže, patřil k největším č
 马克斯·什瓦宾斯基（1873—1962年）生于克罗梅日什，是20世纪捷克最伟大的画家和版画家之一，获得过“国家艺术家”称号。他以肖像和素描闻名，为捷克斯洛伐克雕刻过邮票，还设计过彩色玻璃窗，其中包括圣维特大教堂里那扇巨大的《最后的审判》花窗。他从1930年起住在4号楼，直到1962年去世。这块红色大理石纪念牌上刻着他的浮雕头像，只简单称他为“画家和版画家”，并记下了这段年份。
 
 🎁 彩蛋：什瓦宾斯基搬来的时候，广场还没有名字；他去世的时候，广场已经用上了第四个名字。这期间它先后纪念了一位法国将军、一位普鲁士将军、又一次那位法国将军，最后是一群国际志愿兵，而他一个箱子都不用收拾。`,
+      de: `Dieser grüne Platz in Bubeneč hatte vier Namen, darunter einen deutschen, und verlor einen sowjetischen Marschall an einen internationalen Streit. Der berühmteste Mann, der hier wohnte, hat währenddessen meist einfach weitergezeichnet. Am Haus Nr. 4 erinnert eine rote Marmortafel an Max Švabinský, der hier zweiunddreißig Jahre lang lebte.
+
+Der Platz entstand im Rahmen von Antonín Engels Bebauungsplan für das neue Dejvice und Bubeneč der 1920er-Jahre, mit einem Parkstreifen in der Mitte. Anfangs gehörten die Häuser hier zur Sadová-Straße, und einen eigenen Namen bekam der Platz erst 1937: General-Maurice-Janin-Platz, nach dem französischen General, der im Ersten Weltkrieg die Tschechoslowakischen Legionen in Frankreich und Russland befehligte. 1940 benannten die Besatzer ihn nach Hans Joachim von Zieten um, einem preußischen Reitergeneral Friedrichs des Großen. 1945 kehrte Janin zurück, und 1951 ersetzten ihn die kommunistischen Behörden endgültig durch die Internationalen Brigaden, die ausländischen Freiwilligen, die im Spanischen Bürgerkrieg auf Seiten der Republik kämpften. Die Statuen des Platzes erzählen eine ähnliche Geschichte. Am 9. Mai 1980 wurde hier eine überlebensgroße Statue des sowjetischen Marschalls Iwan Konew von Zdeněk Krybus enthüllt, mit einem Fliederstrauß in der Hand, wie ihn die Prager im Mai 1945 den Soldaten der Roten Armee schenkten. Nach jahrelangem Streit über seine Rolle in Ungarn 1956 und 1968 entfernte Prag 6 die Statue im April 2020, und Russland reagierte mit Protesten und einem Strafverfahren. 2023 wählte ein Wettbewerb den Entwurf für ein Denkmal des Prager Aufstands vom Mai 1945, das an ihre Stelle treten soll. Auf dem Platz stehen außerdem eine Statue von Simón Bolívar, 1983 ein Geschenk Venezuelas, geschaffen von Jan Hána, und eine kleine Büste des mexikanischen Präsidenten Benito Juárez.
+
+Max Švabinský (1873–1962), geboren in Kroměříž, war einer der größten tschechischen Maler und Grafiker des 20. Jahrhunderts und Nationalkünstler. Bekannt ist er für seine Porträts und Zeichnungen, für die Stiche tschechoslowakischer Briefmarken und für seine Glasfensterentwürfe, darunter das riesige Fenster mit dem Jüngsten Gericht im Veitsdom. Im Haus Nr. 4 lebte er von 1930 bis zu seinem Tod 1962. Die Tafel aus rotem Marmor mit seinem Reliefporträt nennt ihn schlicht „Maler und Grafiker“ und verzeichnet genau diese Jahre.
+
+🎁 Bonus: Švabinský zog ein, als der Platz noch gar keinen Namen hatte, und starb, als er schon seinen vierten trug. Dazwischen ehrte er einen französischen General, einen preußischen General, noch einmal denselben französischen General und eine Schar internationaler Freiwilliger, ohne dass er dafür auch nur einen einzigen Umzugskarton packen musste.`,
     },
   },
   {
@@ -28872,6 +30582,11 @@ Nápad vznikl v roce 1909, kdy se hudební odbor Umělecké besedy rozhodl uctí
 这个主意是1909年提出的，当时艺术协会的音乐分会决定建一座纪念碑，纪念这位作曲家逝世25周年。同年12月成立了筹建委员会，然后立刻卡在了“放哪儿”这个问题上。热门候选有若芬岛、国家剧院和剧院街之间的台阶，以及鲁道夫音乐厅前的广场，1913年市政府还为它预留了若芬岛的北端。然后就没有然后了。1926年的公开竞赛没有选出一个让人满意的方案，1927到1929年的第二轮也一样。20世纪30年代，委员会委托雕塑家奥塔卡尔·什帕涅尔和建筑师拉迪斯拉夫·马霍尼亚在国家剧院旁设计一座纪念碑，可公众反响实在太差，1937年这个计划也放弃了。1939年3月，委员会谈妥要用约瑟夫·瓦格纳一件差不多完工的雕像，结果1940年又因为选址问题告吹，之后战争让一切都停了下来。1952年，发起这个项目的协会干脆被解散了。纪念像最终出自1977到1978年的一次竞赛，胜出的是雕塑家约瑟夫·马莱约夫斯基和建筑师贝德里赫·哈纳克。青铜像高235厘米，重约一吨，坐在一块抛光的花岗岩基座上，基座上用青铜铸着斯美塔那本人的签名。它于1984年6月4日揭幕，正值他逝世一百周年，就立在旧老城水厂门前，那栋楼从1936年起就是斯美塔那博物馆。
 
 🎁 彩蛋：委员会成立时是为了纪念他逝世25周年，雕像却赶上了100周年。到那时，发起这件事的协会已经解散三十多年了。等了四分之三个世纪才等来一座纪念像，总算让他坐着，也算公平。`,
+      de: `Ganz am Ende der Novotného lávka, direkt über dem Altstädter Wehr, sitzt Bedřich Smetana in Bronze, die Hände im Schoß gefaltet, und blickt auf die Karlsbrücke und die Burg. Die Ruhe hat er sich verdient. Prag brauchte fünfundsiebzig Jahre, um zu entscheiden, wie seine Statue aussehen und wo sie stehen sollte.
+
+Die Idee kam 1909 auf, als die Musiksektion des Künstlervereins Umělecká beseda beschloss, den 25. Todestag des Komponisten mit einem Denkmal zu würdigen. Im Dezember desselben Jahres wurde ein Komitee gegründet, das sofort an der Frage hängen blieb, wohin damit. Favoriten waren die Insel Žofín, die Treppe zwischen dem Nationaltheater und der Divadelní-Straße sowie der Platz vor dem Rudolfinum, und 1913 reservierte die Stadt die Nordspitze von Žofín. Dann geschah nichts. Ein öffentlicher Wettbewerb 1926 brachte keinen Entwurf hervor, mit dem irgendwer zufrieden war, und eine zweite Runde 1927–29 lief nicht besser. In den 1930er-Jahren beauftragte das Komitee den Bildhauer Otakar Španiel und den Architekten Ladislav Machoň mit einem Denkmal beim Nationaltheater, doch die Reaktion der Öffentlichkeit fiel so negativ aus, dass die Idee 1937 fallen gelassen wurde. Im März 1939 einigte man sich darauf, eine fast fertige Statue von Josef Wagner zu verwenden, doch auch das scheiterte 1940, wieder am Standort, und dann brachte der Krieg alles zum Stillstand. 1952 wurde der Verein, der hinter dem Projekt stand, ganz aufgelöst. Das Denkmal ging schließlich aus einem Wettbewerb von 1977–78 hervor, den der Bildhauer Josef Malejovský zusammen mit dem Architekten Bedřich Hanák gewann. Die Bronzefigur ist 235 Zentimeter groß, wiegt etwa eine Tonne und sitzt auf einem polierten Granitsockel, der Smetanas eigene Unterschrift in Bronze gegossen trägt. Enthüllt wurde sie am 4. Juni 1984, im hundertsten Todesjahr, vor dem ehemaligen Altstädter Wasserwerk, in dem seit 1936 das Smetana-Museum untergebracht ist.
+
+🎁 Bonus: Das Komitee war gegründet worden, um an seinen 25. Todestag zu erinnern, und die Statue traf pünktlich zum 100. ein. Der Verein, der das Ganze angestoßen hatte, existierte da schon seit mehr als dreißig Jahren nicht mehr. Nach einem Dreivierteljahrhundert Warten auf ein Denkmal ist es nur fair, dass Smetana endlich eines bekommen hat, auf dem er sitzen darf.`,
     },
   },
   {
@@ -28970,6 +30685,11 @@ Ves se poprvé objevuje v písemných pramenech roku 1140. Brzy patřila johanit
 这个村子最早在1140年见于文字记载。不久后它归了圣约翰医院骑士团，这个骑士团是国王弗拉迪斯拉夫二世在1159年前后引入波希米亚的，它在波希米亚的总部设在小城区的一座骑士团会所里。骑士们除了这个村子，还拥有拉德维森林的一半和霍沃尔乔维采的庄园。胡斯战争把骑士团赶了出去，布热吉涅维斯先后落到一连串世俗领主手里，比如1436年的瓦茨拉夫·茨沃坎、1454年的扬·索斯诺维茨，直到1461年才在骑士团大修道院长约斯特·罗森贝格手里回归骑士团。白山战役之后，它再次易主。1630年，骑士米库拉什·凯库拉买下了当地被称作“雷伊托尔斯基”的庄园，连同一家被称作“白”酒馆的旅店，可他死后产业被没收，其中一部分给了阿尔布雷希特·冯·华伦斯坦。1691年，这时通常已被称为马耳他骑士团的骑士团把村子要了回来，它在小城区的修道会一直拥有这座庄园到1938年。布热吉涅维斯长得非常慢：1785年17户，1843年21户、213人。1974年它并入布拉格，这之后才真正开始扩张，从1991年的557人涨到如今的一千八百多人。
 
 🎁 彩蛋：这个村子的德语名字看起来来自那家“白”酒馆，而不是白桦树。骑士们也留下了印记：布热吉涅维斯村徽的下半部分至今还是那个八角马耳他十字。五个世纪里，这个小小的农村一直听命于后来统治马耳他的那个骑士团。`,
+      de: `Draußen am Nordrand Prags, hinter den letzten Wohnsiedlungen und jenseits der Felder, liegt Březiněves, ein Dorf, dessen Name einfach „Birkendorf“ bedeutet. Formal gehört es zur Hauptstadt, doch die meiste Zeit seiner Geschichte hatte es rund zwanzig Häuser und einen Grundherrn mit Sitz auf der Kleinseite.
+
+Schriftlich taucht das Dorf erstmals 1140 auf. Bald gehörte es den Johannitern, dem Ritterorden des heiligen Johannes, den König Wladislaw II. um 1159 nach Böhmen holte und der seine böhmische Zentrale in einer Kommende auf der Kleinseite hatte. Zusammen mit dem Dorf besaßen die Ritter die Hälfte des Ládví-Waldes und den Hof in Hovorčovice. Die Hussitenkriege vertrieben den Orden, und Březiněves ging durch eine Reihe weltlicher Besitzer, darunter Václav Cvokan 1436 und Jan Sosnovec 1454, bis es 1461 unter dem Großprior Jobst von Rosenberg an den Orden zurückfiel. Nach der Schlacht am Weißen Berg wechselte es erneut den Besitzer. 1630 kaufte der Ritter Mikuláš Kekula von Stradonice den örtlichen Hof, den sogenannten „Rejtorský“-Hof, samt dem Wirtshaus, dem sogenannten „Weißen“, doch nach seinem Tod wurde der Besitz beschlagnahmt, und ein Teil ging an Albrecht von Wallenstein. 1691 bekam der Orden, inzwischen meist Malteserritter genannt, das Dorf zurück, und sein Konvent auf der Kleinseite besaß den Hof bis 1938. Březiněves wuchs sehr langsam: 17 Häuser im Jahr 1785, 21 Häuser und 213 Einwohner im Jahr 1843. 1974 wurde es nach Prag eingemeindet, und erst dann begann es richtig zu wachsen, von 557 Einwohnern 1991 auf heute mehr als 1.800.
+
+🎁 Bonus: Der deutsche Name des Dorfes, Weiß Kratschen, scheint eher von jenem „Weißen“ Wirtshaus zu stammen als von den Birken. Und auch die Ritter haben ihre Spur hinterlassen: Im unteren Teil des Wappens von Březiněves prangt noch immer das achtspitzige Malteserkreuz. Fünf Jahrhunderte lang unterstand dieses kleine Bauerndorf demselben Ritterorden, der später über Malta herrschen sollte.`,
     },
   },
   {
@@ -29327,6 +31047,11 @@ Kaple vznikla v roce 1898, tedy ve stejném roce, kdy byly Nusle povýšeny na m
 礼拜堂建于1898年，正是努斯莱升格为城镇的那一年，它是斯瓦托斯拉沃瓦街上努斯莱第一所公立学校建筑群的一部分。在此之前，努斯莱属于邻近米赫莱的堂区，这里的天主教徒要走到那边去望弥撒。1903年，这座新城镇有了自己的堂区，圣瓦茨拉夫学校礼拜堂也就成了堂区教堂。它还在一段更大的历史里露过一小面。1919年圣诞节，也就是捷克斯洛伐克建国一年后，努斯莱的天主教宗教课教师开始在这里用捷克语而不是拉丁语主持礼拜。几天之后，1920年1月，一批主张改革的神父脱离罗马，宣布成立新的捷克斯洛伐克教会，这个新教会也曾借用过这座建筑一段时间。今天教堂里看到的大部分东西，都是后来一点点修补添置的：1962年的一场火灾损坏了19世纪的管风琴；1967至1968年，教堂按建筑师雅罗斯拉夫·乔尔马克的设计做了整修；画家扬·克里斯托福里在1998年画了一幅巨大的《耶稣受难》，2000年又完成了十四站苦路像。
 
 🎁 彩蛋：教堂的钟是1997年由巴伐利亚帕绍的鲁道夫·佩尔纳铸钟坊铸造的。佩尔纳家族从1772年起就在捷克布杰约维采铸钟，可二战后，这个家族作为德意志人被驱逐到了德国，只好在帕绍从零开始，1948年在那里铸出了第一批23口钟。半个世纪后，他们铸的一口钟又回到了波希米亚，在努斯莱上空敲响。`,
+      de: `An der Ecke der Straßen Vladimírova und Pod Vilami in Nusle steht eine helle klassizistische Kirche, die für eine Pfarrkirche ein wenig bescheiden wirkt. Das hat einen Grund. Sie begann ihr Leben als Schulkapelle und wurde erst später befördert, was sie zu einer der wenigen Kirchen Prags macht, die tatsächlich zur Schule gegangen sind.
+
+Die Kapelle wurde 1898 erbaut, im selben Jahr, in dem Nusle zur Stadt erhoben wurde, als Teil des Gebäudekomplexes der ersten Nusler Volksschule in der Svatoslavova-Straße. Bis dahin gehörte Nusle zur Pfarrei im benachbarten Michle, und die Katholiken des Ortes gingen zur Messe dorthin. 1903 bekam die neue Stadt eine eigene Pfarrei, und die Schulkapelle St. Wenzel wurde ihre Pfarrkirche. Sie spielte auch eine kleine Rolle in einer größeren Geschichte. Zu Weihnachten 1919, ein Jahr nach der Gründung der Tschechoslowakei, begannen die katholischen Religionslehrer von Nusle, hier Gottesdienste auf Tschechisch statt auf Latein zu halten. Wenige Tage später, im Januar 1920, sagten sich reformgesinnte Priester von Rom los und riefen die neue Tschechoslowakische Kirche aus, und eine Zeit lang nutzte auch diese Kirche das Gebäude. Das meiste, was man heute im Inneren sieht, ist späterer Pflege zu verdanken. Ein Brand 1962 beschädigte die Orgel aus dem 19. Jahrhundert, 1967–68 wurde die Kirche nach einem Entwurf des Architekten Jaroslav Čermák renoviert, und der Maler Jan Kristofori fügte 1998 eine große Kreuzigung und 2000 vierzehn Kreuzwegstationen hinzu.
+
+🎁 Bonus: Die Kirchenglocke wurde 1997 von der Glockengießerei Rudolf Perner im bayerischen Passau gegossen. Die Perners gossen seit 1772 Glocken in České Budějovice, doch nach dem Zweiten Weltkrieg wurde die Familie als Deutsche nach Deutschland vertrieben und fing in Passau ganz von vorn an, wo sie 1948 ihre ersten 23 Glocken goss. Ein halbes Jahrhundert später kehrte eine ihrer Glocken nach Böhmen zurück, um über Nusle zu läuten.`,
     },
   },
   {
@@ -29415,6 +31140,11 @@ Dvůr se poprvé objevuje v roce 1222 jako majetek vyšehradské kapituly a v ro
 这座庄园最早在1222年见于记载，当时属于维谢赫拉德教士团，1348年又归布热夫诺夫修道院所有。1436年，西吉斯蒙德皇帝把米赫莱村赐给了扬·雷切克。他是布拉格市议员，也是大学的热心支持者。1438年，雷切克创办了一座圣母学院，专收“两种信仰”的捷克语学生，也就是饼酒同领派和天主教徒都收。他死后没有继承人，便把米赫莱村连同庄园都留给了大学，大学此后很长时间都靠它的收益过日子。到1705年前后，建筑群已大致是今天的格局，1784年，其中较大的一部分被改建成了啤酒厂。1925年，庄园主人奥古斯蒂娜·魏洛娃加建了住宅和作坊。因为她是犹太人，1940年这份产业被纳粹的“移民基金”没收，转卖给了德国军官汉斯·万克。战后它收归国有，被隔成住宅、作坊、仓库和一家汽修厂，墙被打通，拱顶被拆毁。到1990年前后，它已经摇摇欲坠。布拉格第四区在1991年接手，1994年以象征性的租金把它租给苏·赖德慈善组织，租期99年，全部修复费用都由该组织承担。1998年，养老院开张，修复后的圣安娜礼拜堂、一家餐馆和一间慈善商店也一起开放。
 
 🎁 彩蛋：苏·赖德是英国人，二战时在特别行动处当志愿者，她结识的特工里，就有正在为刺杀莱因哈德·海德里希做准备的捷克斯洛伐克伞兵。战后她不断回到捷克斯洛伐克，带来轮椅和药品，1968年之前她已经在和政府部门筹划开办养老院，直到苏联入侵让计划落空。1989年后她又一次尝试，1995年秋天亲自来布拉格看了这座破败的庄园，2000年去世，那时养老院才开了两年。她被册封为终身贵族时，给自己选的封号是“华沙的赖德女男爵”。`,
+      de: `Hinter einem schlichten Tor in der Michelská-Straße steht ein Gutshof, der zu verschiedenen Zeiten Kirchenbesitz, Einnahmequelle einer Universität, Brauerei, Autowerkstatt und beinahe eine Ruine war. Heute ist er ein Seniorenheim, was nach acht Jahrhunderten harter Arbeit wohlverdient scheint.
+
+Der Hof taucht 1222 erstmals als Besitz des Wyschehrader Kapitels auf, und 1348 gehörte er dem Kloster Břevnov. 1436 schenkte Kaiser Sigismund das Dorf Michle Jan Reček von Ledeč, einem Prager Ratsherrn und eifrigen Förderer der Universität. 1438 gründete Reček ein Marienkolleg für tschechischsprachige Studenten „beider Arten“, also Utraquisten wie Katholiken, und da er ohne Erben starb, vermachte er Michle samt Hof der Universität, die danach lange von dessen Erträgen lebte. Um 1705 hatten die Gebäude ungefähr ihre heutige Anordnung, und 1784 wurde der größere Teil zu einer Brauerei umgebaut. 1925 ließ die Besitzerin Augustina Weilová Wohnungen und Werkstätten anbauen. Weil sie Jüdin war, nahm 1940 der nationalsozialistische „Auswanderungsfonds“ den Besitz an sich und verkaufte ihn an einen deutschen Offizier, Hans Wank. Nach dem Krieg wurde er Staatseigentum und in Wohnungen, Werkstätten, Lager und eine Autowerkstatt zerstückelt, wobei Wände durchbrochen und Gewölbe zerstört wurden. 1990 stand er kurz vor dem Einsturz. Prag 4 übernahm ihn 1991 und verpachtete ihn 1994 für 99 Jahre zu einer symbolischen Miete an die Wohltätigkeitsorganisation Sue Ryder, die die gesamte Restaurierung bezahlte. Das Seniorenheim öffnete 1998, zusammen mit der restaurierten Kapelle der heiligen Anna, einem Restaurant und einem Wohltätigkeitsladen.
+
+🎁 Bonus: Sue Ryder war im Krieg britische Freiwillige bei der Special Operations Executive, und unter den Agenten, die sie kennenlernte, waren die tschechoslowakischen Fallschirmspringer, die sich auf das Attentat auf Reinhard Heydrich vorbereiteten. Nach dem Krieg kam sie immer wieder mit Rollstühlen und Medikamenten in die Tschechoslowakei, und schon vor 1968 plante sie dort gemeinsam mit dem Ministerium Pflegeheime, bis die sowjetische Invasion dem ein Ende setzte. Nach 1989 versuchte sie es erneut, kam im Herbst 1995 nach Prag, um sich diesen verfallenen Hof anzusehen, und starb im Jahr 2000, zwei Jahre nach seiner Eröffnung. Als man sie auf Lebenszeit ins Oberhaus berief, wählte sie den Titel Baroness Ryder of Warsaw.`,
     },
   },
   {
@@ -29461,6 +31191,11 @@ Synagoga vznikla kolem roku 1730, přesné datum nikdo nezná, a možná vyrostl
 会堂大约建于1730年，确切年份没人知道，它可能是由一座更古老的葡萄园农舍改建而来。建筑风格混合了文艺复兴和巴洛克，东立面在19世纪添了几处新哥特式的装饰。较老的南半部分是祈祷厅，带一圈女性专用的楼座；北半部分是领唱人和会堂管理员的住所。它服务于米赫莱、努斯莱、弗尔绍维采和波多利的犹太人。德国占领期间，这个社区被摧毁了，建筑却留了下来，成了布拉格郊区极少数至今还立着的犹太会堂之一。1945年后，犹太博物馆把它当作库房。1950年代初，这里存放着大约1200卷妥拉经卷，都是纳粹从波希米亚和摩拉维亚被关闭的会堂里搜罗来的，它们在这座根本不适合存放经卷的潮湿建筑里一放就是好几年。1970年代中期，捷克斯洛伐克胡斯派教会从国家手里买下了这座空房子。这个教会1920年从天主教会中分离出来，是捷克本土的教会。神父弗朗季谢克·内波维姆和长老维捷斯拉夫·绍卡尔主持了整修，前后花了十多年，绍卡尔1978年去世，没能看到完工。会众以阿尔贝特·施韦泽命名，他是神学家、医生、管风琴家，1952年诺贝尔和平奖得主。前院里至今还立着几块古老的犹太墓碑，很可能来自乌赫日涅维斯的犹太公墓。
 
 🎁 彩蛋：1964年，米赫莱的大部分经卷被送到了伦敦的威斯敏斯特犹太会堂。它们在那里被一卷一卷地修复，再借给世界各地的犹太会众，每一卷都标着自己来自哪个捷克或摩拉维亚社区。于是，这些在博蒂奇溪边潮湿库房里熬过1950年代的经卷，如今在好几个大洲被人诵读，而它们当年等待的那间屋子里，唱的是胡斯派的赞美诗。`,
+      de: `Unten am Bach Botič, in einer Gasse, die nach der alten Michler Mühle benannt ist, beherbergt ein bescheidenes Gebäude die Sonntagsgottesdienste der Tschechoslowakischen Hussitischen Kirche. Sie finden allerdings unter einem Dach statt, das für einen anderen Glauben gebaut wurde. Bis zum Zweiten Weltkrieg war dies die Synagoge der örtlichen jüdischen Gemeinde, und ihre Geschichte ist länger und seltsamer, als ihre Größe vermuten lässt.
+
+Die Synagoge entstand um 1730, das genaue Datum kennt niemand, und vielleicht ist sie aus einem noch älteren Weinberghaus hervorgegangen. Stilistisch mischt sie Renaissance und Barock, mit einigen neugotischen Zutaten des 19. Jahrhunderts an der Ostfront. Im südlichen, älteren Teil lag der Betsaal mit einer Frauenempore, im nördlichen Teil befanden sich die Wohnungen des Kantors und des Synagogendieners. Sie diente den Juden aus Michle, Nusle, Vršovice und Podolí. Während der deutschen Besatzung wurde die Gemeinde vernichtet, das Gebäude aber überstand, und so gehört es zu den ganz wenigen Vorortsynagogen rund um Prag, die noch stehen. Nach 1945 nutzte das Jüdische Museum es als Depot. Anfang der 1950er-Jahre lagerten hier rund 1.200 Torarollen, die die Nationalsozialisten aus den geschlossenen Synagogen Böhmens und Mährens zusammengetragen hatten, und sie lagen jahrelang in einem feuchten Gebäude, das nie für sie gedacht war. Mitte der 1970er-Jahre kaufte die Tschechoslowakische Hussitische Kirche, 1920 als tschechische Abspaltung von der katholischen Kirche gegründet, das leere Gebäude vom Staat. Der Pfarrer František Nepovím und der Kirchenälteste Vítězslav Soukal leiteten eine Renovierung, die mehr als ein Jahrzehnt dauerte. Soukal starb 1978 und erlebte ihre Vollendung nicht mehr. Die Gemeinde ist nach Albert Schweitzer benannt, dem Theologen, Arzt und Organisten, der 1952 den Friedensnobelpreis erhielt. Im Vorgarten stehen noch einige alte jüdische Grabsteine, wahrscheinlich vom Friedhof in Uhříněves.
+
+🎁 Bonus: 1964 gingen die meisten Rollen aus Michle an die Westminster Synagogue in London. Dort wurden sie eine nach der anderen instand gesetzt und an jüdische Gemeinden in aller Welt verliehen, und jede Rolle trägt den Namen der böhmischen oder mährischen Gemeinde, aus der sie stammt. So werden Rollen, die die 1950er-Jahre in einem feuchten Lager am Botič verbrachten, heute auf mehreren Kontinenten vorgelesen, während in dem Raum, in dem sie warteten, hussitische Lieder erklingen.`,
     },
   },
   {
@@ -29505,6 +31240,11 @@ Kostel začínal jako soukromá fundace. Zakládací listinou z 8. července 172
 教堂最初是私人捐建的。根据一份1724年7月8日的捐赠文书，布拉格大学的法学教授瓦茨拉夫·诺伊曼在这里修了一座礼拜堂，“献给圣母和十四救难圣人”，并交由大学的法学院和医学院做赞助人。没人知道设计者是谁，看起来一年之内就建成了。1727年它改了名，成为米赫莱村民的教堂，1830年又升为堂区教堂，直到1903年，努斯莱也还归这个堂区管。教堂平面是拉长的八边形，东侧接圣器室和祭坛区，西侧是唱诗楼、门厅和正门，屋顶上有一座小小的弥撒钟塔和两面巴洛克山墙。教堂周围原本是墓地，19世纪中叶被克尔奇的新墓地取代。管风琴造于1891年。1914到1917年，一位名叫约瑟夫·贝兰的年轻神父在这里任职，他后来成了布拉格大主教，在共产党统治下被软禁了许多年。2000年，教堂不得不大修一次，因为周围马路上繁忙的交通简直要把它震散了。
 
 🎁 彩蛋：至少从1856年起，人们就来这里向“米赫莱圣母像”祈祷。这是一尊木雕圣母像，今天被断代到查理四世统治初期，被认为是捷克盛期哥特雕塑最早、也最重要的作品之一。1949年，国家美术馆收购了原作，如今在圣阿格尼丝修道院展出。教堂留下了两件复制品：一件镀金的放在南侧祭坛上，另一件是同一年做的，放在神父住所里。`,
+      de: `Diese kleine Barockkirche in Michle wurde von einem Juraprofessor gestiftet, hat die Form eines gestreckten Achtecks und Mauern, die dick genug sind, um dem vorbeidröhnenden Verkehr standzuhalten, meistens jedenfalls. Lange Zeit hütete sie außerdem eine der schönsten gotischen Skulpturen Böhmens, bis die Nationalgalerie sie abholen kam.
+
+Die Kirche begann als private Stiftung. Mit einer Urkunde vom 8. Juli 1724 ließ Václav Neumann von Puchholtz, Professor der Rechte an der Prager Universität, hier eine Kapelle „zu Ehren der Jungfrau Maria und der Vierzehn Nothelfer“ bauen und stellte sie unter das Patronat der juristischen und der medizinischen Fakultät der Universität. Wer sie entwarf, weiß niemand, und gebaut wurde sie offenbar innerhalb eines Jahres. 1727 erhielt sie einen neuen Namen und wurde zur Kirche für die Bewohner von Michle, 1830 zur Pfarrkirche, mit einer Pfarrei, zu der bis 1903 auch Nusle gehörte. Der Grundriss ist ein gestrecktes Achteck, mit Sakristei und Presbyterium an der Ostseite und Empore, Vorhalle und Haupteingang im Westen, bekrönt von einem kleinen Sanktusturm und zwei barocken Giebeln. Der Kirchhof ringsum war einst ein Friedhof, bis Mitte des 19. Jahrhunderts ein neuer Begräbnisplatz in Krč ihn ersetzte. Die Orgel stammt von 1891. Zwischen 1914 und 1917 wirkte hier ein junger Priester namens Josef Beran, der spätere Erzbischof von Prag, der unter den Kommunisten jahrelang unter Hausarrest stand. Im Jahr 2000 brauchte die Kirche eine große Sanierung, weil der dichte Verkehr auf den umliegenden Straßen sie regelrecht auseinandergerüttelt hatte.
+
+🎁 Bonus: Mindestens seit 1856 kamen die Menschen hierher, um vor der „Michler Madonna“ zu beten, einer hölzernen Marienstatue, die heute in die frühe Regierungszeit Karls IV. datiert wird und als eines der ersten und bedeutendsten Werke der tschechischen hochgotischen Bildhauerei gilt. 1949 erwarb die Nationalgalerie das Original, und heute ist es im Agneskloster ausgestellt. Die Kirche behielt zwei Kopien: eine vergoldete auf dem Südaltar und eine weitere, im selben Jahr angefertigte, im Pfarrhaus.`,
     },
   },
   {
@@ -29547,6 +31287,11 @@ Na konci 19. století si skoro každé ambiciózní české město postavilo „
 19世纪末，几乎每个有抱负的捷克城镇都要给自己盖一座“国民会馆”，这是由捷克人经营的社交中心，有餐厅、大厅和社团活动室，和当时遍布全国的捷克剧院、学校、索科尔体操馆一样，都是民族复兴运动的产物。努斯莱的国民会馆，是在1889年村子被规划、划分成建筑地块之后才有的，而这意味着要拆掉一家叫“铁匠铺”的老酒馆。建筑师安东宁·弗里奇设计了取代它的新楼，1898年11月17日，国民会馆以一场音乐会开张，同一年努斯莱升格为城镇。楼里有一家大餐厅、带阅览室的市民俱乐部、会议厅、舞厅、商铺和住宅，接过了之前那家老酒馆和附近巴洛克式努斯莱庄园提供的大部分功能。大厅里办过讲座、索科尔活动、舞会和演出，歌手兼词曲作者卡雷尔·哈什勒也在这里开过音乐会。1911年，“斯维托维德”电影院在地下大厅开业；1922到1948年，这里还开着一家以经营者弗朗季谢克·施米德命名的施米德酒店。1948年大楼被收归国有，1976年被列为文化遗产。
 
 🎁 彩蛋：这栋楼换过很多次主人：1899年起归弗朗季谢克·赫拉巴内克所有，1913年扬·赫日曼在拍卖中买下，1921年弗尔绍维采市民储蓄社接手，1963年又由国家储蓄银行掌管。如今它归布拉格市所有，可临街一层依然是捷克储蓄银行的营业部。算下来，不管是当房东还是当租客，总有一家储蓄银行在这里住了差不多一百年。`,
+      de: `Am Platz Bratří Synků steht ein großer Neorenaissancebau, der aussieht, als müsste er das Rathaus sein. Ein halbes Jahrhundert lang war er etwas Vergnüglicheres: der Ort, an den Nusle zum Tanzen ging, zu Konzerten, zum Zeitunglesen und ab 1911 auch ins Kino im Keller. Heute sind darin vor allem Wohnungen, mit einer Bankfiliale im Erdgeschoss.
+
+Im späten 19. Jahrhundert baute sich fast jede ehrgeizige tschechische Stadt ein „Nationalhaus“, ein tschechisch geführtes Gesellschaftszentrum mit Restaurant, Sälen und Vereinsräumen, Teil derselben nationalen Wiedergeburt, die das Land mit tschechischen Theatern, Schulen und Turnvereinen füllte. Nusle bekam seines, nachdem das Dorf 1889 neu geordnet und in Bauparzellen aufgeteilt worden war, was den Abriss des alten Gasthauses Na Kovárně bedeutete. Der Architekt Antonín Fric entwarf den Ersatz, und das Nationalhaus wurde am 17. November 1898 mit einem Konzert eröffnet, im selben Jahr, in dem Nusle zur Stadt erhoben wurde. Es beherbergte ein großes Restaurant, den örtlichen Bürgerverein mit seinem Lesesaal, einen Versammlungssaal, einen Tanzsaal, Geschäfte und Wohnungen und übernahm vieles von dem, was zuvor das Gasthaus und das nahe barocke Schlösschen von Nusle geboten hatten. In den Sälen gab es Vorträge, Sokol-Veranstaltungen, Bälle und Aufführungen, darunter Konzerte des Sängers und Liedermachers Karel Hašler. 1911 öffnete im Kellersaal das Kino Světovid, und von 1922 bis 1948 lief das Gebäude außerdem als Hotel Šmíd, benannt nach seinem Betreiber František Šmíd. 1948 wurde es verstaatlicht, und 1976 wurde es zum Kulturdenkmal erklärt.
+
+🎁 Bonus: Das Gebäude hat viele Male den Besitzer gewechselt. Ab 1899 gehörte es František Hrabánek, 1913 ersteigerte es Jan Heřman, 1921 übernahm es die Bürgersparkasse von Vršovice, und 1963 ging es an die Tschechoslowakische Staatssparkasse. Heute gehört es der Stadt Prag, doch im Erdgeschoss ist noch immer eine Filiale der Česká spořitelna, sodass hier seit rund hundert Jahren die eine oder andere Sparkasse zu Hause ist, als Eigentümerin oder als Mieterin.`,
     },
   },
   {
@@ -29591,6 +31336,11 @@ Autobusové nádraží Pankrác se otevřelo 7. července 1947, o rok dřív ne�
 潘克拉茨长途汽车站于1947年7月7日启用，比弗洛伦茨和斯米霍夫汽车站早一年，是布拉格第一座真正意义上的长途汽车站。它开张时只有12条线路，主要开往南波希米亚，后来发展到每天约200班车、最多一万一千名乘客，而这一切靠的都是一套原本只打算临时凑合的设施。1980年代末，车站关闭改建，目标是每天能处理700班车。新建筑盖起来了，却再也没有开门。1990年，附近居民成立了一个公民倡议组织，反对在自家门口开一座大型汽车枢纽，布拉格第四区于是放弃了这个计划。2000年，一个市场搬进了闲置的建筑，2006年整片地块被清空。双子座办公园区就建在了这里，由OMICRON-K工作室的马丁·科蒂克和弗拉基米尔·克拉特基设计，斯特拉巴格公司为奥地利开发商储蓄银行地产承建。第一栋楼2008年完工，第二栋2009年4月完工，两栋共有三万八千五百平方米办公面积，造价超过二十亿克朗。老车站剩下的地块上，2014至2015年又盖起了企业大厦。
 
 🎁 彩蛋：如果你坐地铁来，会在潘克拉茨站下车。这个站1974年开通时叫“青年站”，1990年才改成现在的名字，正是邻居们确保汽车再也不会回来的那一年。`,
+      de: `Gemini ist Lateinisch für „Zwillinge“, und das ist mehr oder weniger die ganze Idee: zwei ähnliche gläserne Bürogebäude in Pankrác, die sich über eine Fußgängerstraße hinweg gegenüberstehen. Die Gebäude selbst sind recht gewöhnlich. Was vor ihnen hier stand, ist die bessere Geschichte, denn hier war Prags erster Busbahnhof und danach ein neuer Busbahnhof, der nie eröffnet wurde.
+
+Der Busbahnhof Pankrác eröffnete am 7. Juli 1947, ein Jahr vor Florenc und Smíchov, als erster richtiger Busbahnhof Prags. Er begann mit 12 Linien, vor allem nach Südböhmen, und wuchs auf rund 200 Abfahrten und bis zu 11.000 Fahrgäste am Tag, alles abgewickelt in Anlagen, die immer nur als Provisorium gedacht waren. Ende der 1980er-Jahre schloss er für einen Umbau, der 700 Busse am Tag bewältigen sollte. Der Neubau entstand, wurde aber nie eröffnet. 1990 gründeten Anwohner eine Bürgerinitiative gegen einen großen Busterminal neben ihren Wohnungen, und Prag 4 ließ den Plan fallen. 2000 zog ein Markt in die ungenutzten Gebäude, und 2006 wurde das ganze Gelände geräumt. An seiner Stelle entstand der Gemini-Komplex, entworfen vom Büro OMICRON-K (Martin Kotík und Vladimír Krátký) und von Strabag für den österreichischen Entwickler Sparkassen Immobilien gebaut. Das erste Gebäude war 2008 fertig, das zweite im April 2009, zusammen 38.500 Quadratmeter Büros für mehr als zwei Milliarden Kronen. Auf dem Rest des alten Bahnhofsgeländes folgte 2014–15 das Bürogebäude Enterprise.
+
+🎁 Bonus: Wer mit der Metro kommt, steigt in Pankrác aus, einer Station, die 1974 unter dem Namen Mládežnická eröffnet wurde, „Station der Jugend“. 1990 wurde sie umbenannt, im selben Jahr, in dem die Nachbarn dafür sorgten, dass die Busse nie zurückkehren würden.`,
     },
   },
   {
@@ -29633,6 +31383,11 @@ Róna, narozený v roce 1957, patří k nejznámějším českým sochařům sv�
 罗纳生于1957年，是同代捷克雕塑家中最知名的人物之一，也是1980年代艺术团体“倔强派”的创始成员。布拉格犹太区那座卡夫卡纪念像就是他的作品：一个小小的卡夫卡骑在一套空荡荡的西装肩上。这只长颈鹿是私人委托的，他做了三年多。它重约7.5吨，由大约180块青铜部件和几十块不锈钢构件焊接而成，然后刷成红色，好在周围的玻璃和灰色里跳出来。它的设计能扛住七级以上的地震，对布拉格来说，这份谨慎实在有点多余。2020年11月10日，它被安放在企业大厦前的小广场上，一周后的11月17日正式揭幕。罗纳管它叫“一个有四条腿的复杂淋浴器”，说他希望它能像宝可梦里“那些古怪的小家伙”一样好玩。
 
 🎁 彩蛋：罗纳之前做过另一个大家伙，布尔诺的约斯特侯爵骑马像，那次为了把完工的雕像运出去，他只好把工作室的屋顶拆了。这次他吸取了教训：长颈鹿分成两半离开工作室，到了潘克拉茨才拼到一起。`,
+      de: `Zwischen den gläsernen Bürotürmen von Pankrác steht ein zehn Meter hoher, knallroter Nachbar: ein vierbeiniges Wesen mit langem Hals und, wo der Kopf sein sollte, einem Duschkopf. Der Bildhauer Jaroslav Róna sagt, die Idee sei von einer Giraffe gekommen und davon, dass er mit seiner Tochter Pokémon-Filme geschaut habe.
+
+Róna, Jahrgang 1957, gehört zu den bekanntesten tschechischen Bildhauern seiner Generation. Er ist Gründungsmitglied der Künstlergruppe Tvrdohlaví („Die Sturköpfe“) aus den 1980er-Jahren und Schöpfer des Franz-Kafka-Denkmals im Prager Jüdischen Viertel, wo ein kleiner Kafka auf den Schultern eines leeren Anzugs reitet. Die Giraffe war ein privater Auftrag und kostete ihn mehr als drei Jahre. Sie wiegt etwa 7,5 Tonnen und wurde aus rund 180 Bronzeteilen und Dutzenden Edelstahlstücken zusammengeschweißt, dann rot gestrichen, damit sie sich vom Glas und Grau ringsum abhebt. Sie ist so konstruiert, dass sie ein Erdbeben von mehr als Stärke 7 übersteht, was für Prag ziemlich viel Vorsicht ist. Aufgestellt wurde sie am 10. November 2020 auf einem kleinen Platz vor dem Bürogebäude Enterprise, enthüllt eine Woche später, am 17. November. Róna nennt sie „eine komplizierte Dusche mit vier Beinen“ und sagt, sie solle so verspielt sein wie „diese seltsamen kleinen Figuren“ aus den Pokémon-Filmen.
+
+🎁 Bonus: Für einen früheren Riesen, das Reiterstandbild des Markgrafen Jobst in Brno, musste Róna das Dach seines Ateliers abnehmen, um das fertige Werk hinauszubekommen. Diesmal plante er voraus, und die Giraffe verließ das Atelier in zwei Hälften, die erst vor Ort in Pankrác zusammengefügt wurden.`,
     },
   },
   {
@@ -29718,6 +31473,11 @@ Plynárna vznikla v letech 1925 až 1927 podle návrhu architekta Josefa Kalouse
 煤气厂建于1925至1927年，由建筑师约瑟夫·卡劳斯设计，目的是用一座现代化大厂取代布拉格几座老旧的市立煤气厂。1926年12月31日开始生产，米赫莱一投产，日什科夫、霍莱绍维采和斯米霍夫的煤气厂就都可以关门了。正式的落成典礼在1927年5月举行，先在市民会馆办了仪式，再请市长、外交部长爱德华·贝奈斯和其他来宾参观工厂。在大半个生命里，米赫莱生产的是煤气，也就是在炉子里加热煤炭时释放出来的气体。1959年后，这里开始裂解天然气；1975年，霍尔尼·梅霍卢佩的新厂投产，这里的煤气生产便彻底停止了。它最惊险的一天是1961年1月6日，一只储气罐因为故障起了火。那只罐子高84米、宽50米，当时装着约14.7万立方米的煤气。周边地区被疏散，大部分煤气烧掉了，消防员在一天之内把火扑灭，没有人受伤。1999年，公司在厂区开了一座博物馆，是全国第一座专门讲煤气生产的博物馆。
 
 🎁 彩蛋：炼煤气会产生一大堆化学副产品，所以煤气厂有自己的化学实验室来处理它们。1927年5月的落成典礼上，董事会主席送给贝奈斯的夫人哈娜一小瓶花露水，就是这个实验室做出来的。这大概是布拉格的煤气厂唯一出产过的一瓶香水。`,
+      de: `Neben den Gleisanlagen von Michle liegt das städtische Gaswerk, ein großes Industrieareal, das ein halbes Jahrhundert lang aus Kohle das Gas machte, das Prags Laternen erleuchtete und seine Küchen heizte. Es arbeitet bis heute für die Prager Gasgesellschaft und beherbergt außerdem das erste Museum der Gasindustrie im Land. Zur Eröffnung stellte es sogar Parfüm her.
+
+Das Gaswerk wurde zwischen 1925 und 1927 nach Plänen des Architekten Josef Kalous gebaut, als ein einziges modernes Werk, das die älteren städtischen Gaswerke Prags ersetzen sollte. Die Produktion begann am 31. Dezember 1926, und sobald Michle lief, konnten die Gaswerke in Žižkov, Holešovice und Smíchov allesamt stillgelegt werden. Die offizielle Eröffnung folgte im Mai 1927 mit einem Festakt im Gemeindehaus und einer Werksbesichtigung für den Bürgermeister, Außenminister Edvard Beneš und weitere Gäste. Den größten Teil seines Bestehens erzeugte Michle Kohlegas, indem Kohle in Öfen erhitzt und das Entweichende aufgefangen wurde. Ab 1959 spaltete man hier auch Erdgas, und 1975, als in Horní Měcholupy ein neues Werk eröffnete, endete die Kohlegasproduktion endgültig. Seinen dramatischsten Tag erlebte das Werk am 6. Januar 1961, als ein Defekt einen der Gasbehälter in Brand setzte. Der Behälter war 84 Meter hoch und 50 Meter breit und enthielt zu diesem Zeitpunkt rund 147.000 Kubikmeter Gas. Die Umgebung wurde evakuiert, der Großteil des Gases brannte ab, und die Feuerwehr hatte das Feuer innerhalb eines Tages gelöscht, ohne dass jemand verletzt wurde. 1999 eröffnete das Unternehmen auf dem Gelände ein Museum, das erste im Land, das der Gaserzeugung gewidmet ist.
+
+🎁 Bonus: Bei der Kohlegaserzeugung fällt eine ganze Reihe chemischer Nebenprodukte an, und das Gaswerk hatte ein eigenes Chemielabor, um damit umzugehen. Zur feierlichen Eröffnung im Mai 1927 überreichte der Vorstandsvorsitzende Beneš' Frau Hana ein Fläschchen Eau de Toilette, das in eben diesem Labor hergestellt worden war. Es dürfte das einzige Parfüm sein, das je ein Prager Gaswerk produziert hat.`,
     },
   },
   {
@@ -29760,6 +31520,11 @@ Budějovická a sousední Vídeňská ulice sledují dvě z nejstarších obchod
 布杰约维采大街和旁边的维也纳大街，沿着的是布拉格最古老的两条对外商路：一条向南通往捷克布杰约维采，一条通往维也纳。不过在大部分历史里，道路两旁几乎是空的，都是田地、果园和菜园，为城里供应水果和蔬菜。直到1950年代，米赫莱和克尔奇交界的这个角落还算是城市边缘。之后住宅来了。1957到1964年，路口西南边建起了布拉格最早的预制板住宅区之一，安塔尔·斯塔什卡住宅区，随后又有潘克拉茨、米赫莱和上克尔奇的住宅区。1974年地铁通到这里，车站周边渐渐挤满了商铺和办公楼。布杰约维采林荫道办公中心于2001至2003年建成，由洛克西亚事务所与瑞典建筑师埃娃·格雷内合作设计。它其实是两栋楼连成一体：一栋五层的横向楼和一座十层塔楼，底下还有三层地下停车场。
 
 🎁 彩蛋：布拉格第一个预制板住宅区到底是哪个，要看你问谁。用整面墙混凝土预制板盖的最老的楼房在三个地方：这里的安塔尔·斯塔什卡住宅区，往北不远的绿狐狸一带的赫拉莱茨卡住宅区，还有城市另一头的佩特日尼。也就是说，捷克斯洛伐克预制板时代起点的三个候选者里，有两个离这栋办公楼只有几分钟步行路程。`,
+      de: `An der Metrostation Budějovická stehen an einer belebten Kreuzung ein niedriger gläserner Bürobau und ein zehnstöckiger Turm miteinander verbunden. Es ist ein ganz gewöhnliches Stück Prag aus den 2000er Jahren. Die Straße davor ist dagegen alles andere als gewöhnlich, denn auf ihr reisen die Menschen schon seit Jahrhunderten Richtung Südböhmen und Wien.
+
+Die Budějovická-Straße und die benachbarte Vídeňská-Straße folgen zwei der ältesten Handelswege aus Prag hinaus: der Straße nach Süden nach České Budějovice und der Straße nach Wien. Die meiste Zeit ihrer Geschichte war das Land zu beiden Seiten jedoch fast leer, Felder, Obstgärten und Gemüsegärtnereien, die die Stadt mit Obst und Gemüse versorgten. Bis in die 1950er Jahre galt diese Ecke, wo Michle auf Krč trifft, noch als Stadtrand. Dann kam der Wohnungsbau. Zwischen 1957 und 1964 entstand gleich südwestlich der Kreuzung eine der allerersten Plattenbausiedlungen Prags, die Siedlung Antala Staška, gefolgt von den Siedlungen Pankrác, Michelská und Horní Krč. 1974 kam die Metro, und die Umgebung der Station füllte sich mit Läden und Büros. Das Zentrum Budějovická Alej wurde 2001–03 nach einem Entwurf des Studios Loxia in Zusammenarbeit mit der schwedischen Architektin Eva Gräne fertiggestellt. Eigentlich sind es zwei zu einem verbundene Gebäude: ein fünfgeschossiger liegender Block und ein zehngeschossiger Turm, darunter drei Ebenen Tiefgarage.
+
+🎁 Bonus: Welche Siedlung Prags allererste Plattenbausiedlung war, hängt davon ab, wen man fragt. Die ältesten Häuser aus wandgroßen Betonplatten stehen an drei Orten: in der Siedlung Antala Staška hier, in der Siedlung Herálecká in Zelená Liška ein Stück die Straße hinauf und in Petřiny am anderen Ende der Stadt. Zwei der drei Anwärter auf den Beginn des tschechoslowakischen Plattenbauzeitalters liegen also nur einen kurzen Spaziergang von diesem Büroturm entfernt.`,
     },
   },
   {
@@ -29799,6 +31564,11 @@ Praha 4 se táhne podél pravého břehu Vltavy jižně od Vyšehradu a patří 
 布拉格4区沿着伏尔塔瓦河右岸，从维谢赫拉德往南延伸，包括努斯莱、米赫莱、克尔奇、波多利、布拉尼克、洛特卡、霍德科维奇基，还有潘克拉茨的高楼群。这些地方大多在1922年并入大布拉格之前都是独立的村镇。区政府很长时间都没有一个像样的家，各个部门分散在区内各处的临时办公室里。2011年夏天，大部分部门搬到了这里，也就是地铁站旁边、经过改建和扩建的布杰约维采综合诊所原主楼。区政府不顾反对意见，把这栋楼租了35年，不过总算让各部门搬到了同一个屋檐下。诊所本身还在隔壁照常营业，所以来这儿的人看病和办事，只隔几步路。
 
 🎁 彩蛋：门外那条安塔尔·斯塔什卡街，是以一位其实并不存在的作家命名的。“安塔尔·斯塔什卡”是安东宁·泽曼（1843–1931）的笔名，他是来自克尔科诺谢山麓的律师，写过不少关于家乡穷苦人和宗教狂热者的小说。他的儿子后来也成了作家，也给自己起了个笔名，而且用笔名出的名要大得多：伊万·奥尔布拉赫特。`,
+      de: `Prag 4 hat rund 130.000 Einwohner, mehr als jede tschechische Stadt außer Prag, Brno, Ostrava und Plzeň, und hierher kommen sie, um ein Auto anzumelden, zu heiraten oder sich über eine Baugenehmigung zu beschweren. Das Amt zog erst 2011 ein, in ein Gebäude, das sein erstes Leben als Poliklinik verbracht hatte, was gut zu einem Ort passt, der mit so viel Kopfschmerzen zu tun hat.
+
+Prag 4 erstreckt sich am rechten Moldauufer südlich des Wyschehrad und umfasst Nusle, Michle, Krč, Podolí, Braník, Lhotka, Hodkovičky und die Hochhäuser von Pankrác. Die meisten davon waren eigenständige Dörfer und Städte, bis sie 1922 Teil von Groß-Prag wurden. Lange hatte die Verwaltung des Bezirks kein richtiges Zuhause, und ihre Abteilungen waren über provisorische Büros in verschiedenen Teilen des Bezirks verstreut. Im Sommer 2011 zogen die meisten von ihnen hierher, in das umgebaute und erweiterte ehemalige Hauptgebäude der Poliklinik Budějovická, direkt an der Metrostation. Der Bezirk mietete das Gebäude für 35 Jahre, ein Geschäft, das gegen Widerstand durchgesetzt wurde, das Amt aber endlich unter ein Dach brachte. Die Poliklinik selbst arbeitet nebenan weiter, sodass man nur wenige Schritte voneinander entfernt zum Arzt und zu den Behörden gehen kann.
+
+🎁 Bonus: Die Straße vor dem Amt, Antala Staška, ist nach einem Schriftsteller benannt, den es eigentlich nie gab. „Antal Stašek“ war das Pseudonym von Antonín Zeman (1843–1931), einem Anwalt aus dem Riesengebirgsvorland, der Romane über die Armen und die religiösen Schwärmer seiner heimatlichen Berge schrieb. Sein Sohn wurde ebenfalls Schriftsteller, wählte ebenfalls ein Pseudonym und ist unter diesem viel bekannter: Ivan Olbracht.`,
     },
   },
   {
@@ -30149,6 +31919,11 @@ Náměstí, ke kterému trh patří, je Vítězné náměstí, kterému celá Pr
 市集所在的这个广场叫胜利广场，但全布拉格的人都管它叫“圆圆”。其实真正是圆的，只有中间那个环岛。1925年，建筑师安东宁·恩格尔把这里设计成全新德伊维采城区的中心：一座宏伟的马蹄形广场，四周是气派的建筑，四条大道在此交汇。他为此忙了好多年，可是30年代的经济危机和随后的战争让工程停了下来，广场始终没有完工。共产党时期，这里立着一座列宁像。1989年以后，雕像的底座空了好几年，后来才在原地种上了花。从1978年到2015年，广场地下一直是地铁A线的终点站，几十年里，城里很大一部分人都在这里下车，换乘电车和公交车。农夫市集是2010年4月10日来到这里的。起初每隔一个星期六在广场边的小公园里开一次，第一次就来了大约一万五千人。如今它由布拉格6区和一个农夫市集协会共同主办，每年三月到十二月每个星期六都开，从早上八点到下午两点，到了十二月就直接变成圣诞市集。它是全国最大的农夫市集之一。主办方优先照顾来自全国各地的捷克种植户和生产者，旁边也有几个卖外国美食的摊位。老主顾会告诉你一定要早点来，不然最好的番茄和最短的队伍都没了。到了秋天，这里还会办一场小型啤酒厂节。
 
 🎁 彩蛋：德伊维采和隔壁的布贝内奇是布拉格的使馆区，每年六月，外交官们也会来赶集。“使馆节”号称全国最大的国际街头美食节，摊位由各国大使馆、名誉领事馆和商会经营，各自做自己国家的菜。这大概是一年里唯一一天，你能排在一位外交官后面买香肠。`,
+      de: `Jeden Samstagvormittag füllt sich ein kleiner Park am Rand von Prags verkehrsreichstem Kreisverkehr mit Ständen voller Käse, Würste, Honig, Brot und dem Gemüse, das gerade Saison hat. Um zehn Uhr ist halb Dejvice hier und steht mit einer Tüte Karotten in der Hand für Kaffee an. Um zwei ist alles wieder verschwunden.
+
+Der Platz, zu dem der Bauernmarkt am Kulaťák gehört, ist der Siegesplatz, Vítězné náměstí, den ganz Prag nur Kulaťák nennt, „den Runden“. Rund ist eigentlich nur der Kreisverkehr in der Mitte. 1925 entwarf der Architekt Antonín Engel den Platz als Zentrum eines brandneuen Dejvice, ein großartiges Hufeisen stattlicher Gebäude, in das vier Alleen münden, und er arbeitete jahrelang daran. Die Wirtschaftskrise der 1930er-Jahre und dann der Krieg stoppten den Bau, und der Platz wurde nie fertig. In der kommunistischen Zeit stand hier eine Lenin-Statue. Nach 1989 blieb ihr Sockel jahrelang leer, bevor an seiner Stelle Blumen gepflanzt wurden. Von 1978 bis 2015 war die Station darunter Endstation der Metrolinie A, sodass hier jahrzehntelang ein großer Teil der Stadt ausstieg und in Straßenbahnen und Busse umstieg. Der Bauernmarkt kam am 10. April 2010. Anfangs fand er jeden zweiten Samstag im kleinen Park am Platz statt, und zum allerersten Markttag kamen rund 15.000 Menschen. Heute organisiert ihn der Bezirk Prag 6 gemeinsam mit einem Bauernmarktverein; er findet von März bis Dezember jeden Samstag von 8 bis 14 Uhr statt und geht im Dezember nahtlos in einen Adventsmarkt über. Er ist einer der größten Bauernmärkte des Landes. Die Veranstalter bevorzugen tschechische Erzeuger und Hersteller aus dem ganzen Land, dazu kommen ein paar Stände mit ausländischen Delikatessen, und die Stammkunden raten einem, früh zu kommen, bevor die besten Tomaten und die kürzesten Schlangen verschwinden. Im Herbst findet auf dem Markt außerdem ein Festival kleiner Brauereien statt.
+
+🎁 Bonus: Dejvice und das benachbarte Bubeneč sind Prags Botschaftsviertel, und einmal im Jahr, im Juni, kommen auch die Diplomaten auf den Markt. Das Festival der Botschaften gilt als größtes internationales Streetfood-Festival des Landes, und die Stände werden von Botschaften, Honorarkonsulaten und Handelskammern betrieben, die jeweils ihre eigene Nationalküche kochen. Es ist vielleicht der einzige Tag im Jahr, an dem man hinter einem Diplomaten für eine Wurst anstehen kann.`,
     },
   },
   {
@@ -30234,6 +32009,11 @@ Depo postavily v 80. letech 19. století c. k. rakouské státní dráhy spolu s
 这座机务段是19世纪80年代由奥地利国家铁路修建的，和新建的弗尔绍维采火车站同时动工，那时车站还叫“努斯莱-弗尔绍维采”。第一座扇形车库在1886年完工，到1899年，对面又盖起了一座一模一样的。每座扇形车库都是一圈半圆形的车位，前面有一台转车盘：机车开上转车盘，转车盘把它转到对的方向，机车再倒进自己的车位。铁路工人管这里叫“生火房”，因为在蒸汽机车时代，机车就是在这里生火、加水、上煤的。1913年，普拉希尔兄弟机械厂在场地上架起了一座铆接钢桥，一道单拱跨过整片铁轨，长三十多米，离铁轨七米高。德国占领期间，这里叫“布拉格-弗尔绍维采机务厂”，1952年正式成为机务段。2000年，它接手了已经关闭的马萨里克车站机务段的工作，从此也开始保养电力机车。布拉格曾经有好几座这样的机务段，斯米霍夫和布布内都有，但它们后来都被任由荒废，最后拆掉了。如今城里只剩下弗尔绍维采和利本两座，而弗尔绍维采的两座扇形车库到今天还天天在用。
 
 🎁 彩蛋：机务段平时不对外开放，不过捷克铁路公司隔一阵子就会在“地区铁路日”把大门打开。到了那样的星期六，车站和机务段之间会开来回穿梭的接驳列车，游客可以爬进新旧机车的驾驶室，小朋友也能看看火车晚上在哪儿睡觉。要是看到有活动预告，这是进去最简单的办法。平时的话，场地上方那座桥就是最好的免费观景台。`,
+      de: `Hierher fahren Prags Züge, wenn niemand hinschaut. Hinter den Gleisen von Vršovice stehen sich über einen ovalen Hof zwei gebogene Backsteinhallen gegenüber wie ein Paar Buchstützen, und jede Nacht rollen Lokomotiven herein, um vor dem morgendlichen Berufsverkehr gewaschen, repariert und geprüft zu werden. Im Grunde ist es eine Garage, nur eben eine für Maschinen von hundert Tonnen.
+
+Das Bahnbetriebswerk wurde in den 1880er-Jahren von den k.k. Österreichischen Staatsbahnen zusammen mit dem neuen Bahnhof Vršovice gebaut, der damals noch Nusle-Vršovice hieß. Sein erster Ringlokschuppen war 1886 fertig, und bis 1899 stand ihm gegenüber ein zweiter, baugleicher. Jeder Ringlokschuppen ist ein Halbkreis aus Ständen mit einer Drehscheibe davor: Eine Lokomotive fährt auf die Drehscheibe, die Drehscheibe schwenkt sie herum, und die Maschine setzt rückwärts in ihren eigenen Stand. Die Eisenbahner nannten den Ort výtopna, wörtlich „Heizhaus“, denn im Dampfzeitalter wurden die Lokomotiven hier angeheizt, mit Wasser versorgt und bekohlt. 1913 kam eine genietete Stahlbrücke der Maschinenfabrik der Brüder Prášil hinzu, die den ganzen Hof in einem einzigen Bogen überspringt, mehr als dreißig Meter lang und sieben Meter über den Schienen. Während der deutschen Besatzung wurde das Depot als Betriebswerk Prag-Werschowitz geführt, und 1952 wurde es offiziell ein Lokomotivdepot. Im Jahr 2000 übernahm es die Arbeit des geschlossenen Depots am Masaryk-Bahnhof und begann, auch Elektrolokomotiven zu betreuen. Prag hatte einst mehrere solcher Depots, unter anderem in Smíchov und Bubny, doch die ließ man verfallen und riss sie schließlich ab. Heute sind Vršovice und Libeň die einzigen beiden, die in der Stadt übrig sind, und beide Ringlokschuppen in Vršovice sind noch täglich in Betrieb.
+
+🎁 Bonus: Normalerweise ist das Depot für die Öffentlichkeit geschlossen, aber hin und wieder öffnen es die Tschechischen Bahnen zu einem Regionalen Eisenbahntag. An solchen Samstagen pendeln Züge zwischen Bahnhof und Depot hin und her, Besucher dürfen in die Führerstände alter und neuer Lokomotiven klettern, und Kinder sehen, wo ein Zug schläft. Wenn Sie einen solchen Tag angekündigt sehen, ist das der einfachste Weg hinein. Ansonsten bietet die Brücke über den Hof den besten kostenlosen Ausblick.`,
     },
   },
   {
@@ -30275,6 +32055,11 @@ Na pražské poměry je škola mladá. Založilo ji ministerstvo školství v ú
 按布拉格的标准，这所学校很年轻。它由教育部在1994年2月创办，当年就搬进了刚刚落成的新教学楼，所以学校和这栋楼从一开始就是一起的。1996年，学校获得荣誉校名，以物理化学家雅罗斯拉夫·海罗夫斯基命名，他在1959年成为第一位获得诺贝尔科学类奖项的捷克人。2001年起，学校由布拉格市管理。这是一所纯粹的八年制文理中学，没有四年制入口，学生大约十一岁入学，从一年级一路读到八年级，最后参加毕业会考。全校约有650名学生，分成二十来个班，高年级还有各种各样的选修研讨课可以挑。这栋楼还有一样很多布拉格老学校只能眼馋的东西：自己的游泳池。
 
 🎁 彩蛋：学校的这位命名人，是靠一根滴汞电极改变了分析化学的。1922年，海罗夫斯基发现，只要让一颗颗细小的汞滴穿过溶液落下，同时测量电流，就能判断溶液里溶解了哪些物质、各有多少。两年后，他和日本同事志方益三一起造出了极谱仪，这台仪器能自己把曲线画在相纸上，是世界上最早能自动记录结果的分析仪器之一。`,
+      de: `Draußen in den südwestlichen Wohnsiedlungen Prags, ein kurzes Stück von der Metrostation Hůrka entfernt, gibt es eine Straße namens Mezi Školami, was „Zwischen den Schulen“ bedeutet. Ein sehr ehrlicher Straßenname. An ihr steht ein Gymnasium, das nach einem Nobelpreisträger benannt ist: Elfjährige kommen hier an und gehen acht Jahre später, bereit für die Universität.
+
+Für Prager Verhältnisse ist die Schule jung. Das Bildungsministerium gründete sie im Februar 1994, und sie zog sofort in einen nagelneuen Bau, der im selben Jahr fertig wurde, sodass Schule und Gebäude von Anfang an zusammengehören. 1996 erhielt sie den Ehrennamen Jaroslav Heyrovský, nach dem physikalischen Chemiker, der 1959 als erster Tscheche einen naturwissenschaftlichen Nobelpreis gewann. Seit 2001 ist die Stadt Prag ihr Träger. Es ist ein reines achtjähriges Gymnasium: Einen vierjährigen Zweig gibt es nicht, also steigen die Schüler mit etwa elf Jahren in die erste Klasse ein, die Prima heißt, und arbeiten sich bis zur achten hoch, der Oktáva, und zum Abitur. Rund 650 Schüler lernen hier in etwa zwei Dutzend Klassen, mit einer breiten Auswahl an Wahlseminaren in den oberen Jahrgängen. Das Gebäude hat außerdem etwas, wovon viele ältere Prager Schulen nur träumen können: ein eigenes Schwimmbad.
+
+🎁 Bonus: Der Namensgeber der Schule veränderte die analytische Chemie mit einer tropfenden Quecksilberelektrode. 1922 entdeckte Heyrovský, dass er, wenn er winzige Quecksilbertropfen durch eine Lösung fallen ließ und dabei den Strom maß, erkennen konnte, welche Stoffe darin gelöst waren und wie viel von jedem. Zwei Jahre später baute er mit seinem japanischen Kollegen Masuzo Shikata den Polarographen, der seine Kurven selbst auf Fotopapier zeichnete. Er war eines der ersten Analysegeräte der Welt, die ihre Ergebnisse automatisch aufzeichneten.`,
     },
   },
   {
@@ -30319,6 +32104,11 @@ Budova je dílem Věry Machoninové, jedné z nejvýznamnějších českých arc
 这栋楼出自薇拉·马霍尼诺娃之手，她是社会主义时期最重要的捷克建筑师之一，还和丈夫弗拉基米尔一起设计了科特瓦百货大楼。她从1968年开始做这个项目，1969年方案就在全国建筑作品展上拿了一等奖，然后施工拖了将近十年。1981年5月29日，它终于开门，作为捷克斯洛伐克家具和各种家居用品的展销大楼。这个构想很大胆。八层楼板像一个个扁平的托盘一样挂在钢结构上，两栋楼体彼此错开半层，一座18米高的扶梯大厅从地铁入口一直通到顶层，让整座商场看起来像一个连续的空间。外墙包着耐候钢，从第一天起就是故意要看起来生了锈的。里面几乎全是红色：扶梯、波浪形的吊顶、各种细节。楼里有餐厅、咖啡馆、电影院，还有一个室内建筑师咨询台，帮你规划自家公寓。不那么光鲜的真相是：展示区连整栋楼面积的三分之一都不到，剩下的全是仓库，经常半空着，要不就堆满了当年计划经济多生产出来的东西。顾客给它起了个外号叫“débéka”，耐心差一点的干脆叫它“debilák”（“傻瓜楼”）。
 
 🎁 彩蛋：1989年以后，这栋楼的日子不太好过。90年代中期它并入了Prior连锁百货，马霍尼诺娃原来的室内设计大部分被拆掉了，同时楼里有一部分开了整整五年的捷克第一家宜家。2006年开始的改造把DBK这个老名字找了回来，不过也把原来透明的玻璃底层换成了发绿的双层玻璃。马霍尼诺娃自己说这是她最喜欢的作品，是她从城市规划一直到家具设计的所有工作汇到一起的地方。`,
+      de: `Wer aus der Metrostation Budějovická tritt, sieht als Erstes einen dunklen, rostbraunen Kasten, der über einem verglasten Erdgeschoss zu schweben scheint. Die Einheimischen nennen ihn einfach DBK. Für eine ganze Generation Prager Familien war das der Ort, an den man fuhr, um ein Sofa zu kaufen, und an dem man dann erfuhr, dass das Sofa gerade nicht da war.
+
+Das Gebäude ist das Werk von Věra Machoninová, einer der führenden tschechischen Architektinnen der sozialistischen Ära, die mit ihrem Mann Vladimír auch das Kaufhaus Kotva entwarf. Sie begann 1968 daran zu arbeiten, der Entwurf gewann 1969 den ersten Preis bei einer landesweiten Architekturschau, und dann zog sich der Bau fast zehn Jahre hin. Am 29. Mai 1981 wurde es endlich als Ausstellungs- und Verkaufshaus für tschechoslowakische Möbel und alles, was dazugehört, eröffnet. Die Idee war kühn. Die acht Geschosse hängen wie flache Tabletts an einem Stahlgerüst, zwei Blöcke sind um ein halbes Stockwerk gegeneinander versetzt, und eine 18 Meter hohe Rolltreppenhalle führt vom Metroeingang bis ganz nach oben, sodass das ganze Kaufhaus wie ein einziger durchgehender Raum wirkt. Außen ist es mit wetterfestem Stahl verkleidet, der vom ersten Tag an rostig aussehen sollte. Innen war fast alles rot: die Rolltreppen, die gewellte Decke, die Details. Es gab ein Restaurant, ein Café, ein Kino und eine Beratungsstelle, an der Innenarchitekten einem halfen, die eigene Wohnung zu planen. Die weniger glanzvolle Wahrheit war, dass weniger als ein Drittel der Fläche der Ausstellung diente. Der Rest war Lager, oft halb leer oder voll mit dem, was der Zentralplan in jenem Jahr zu viel produziert hatte. Die Kunden nannten es „débéka“, die weniger geduldigen „debilák“.
+
+🎁 Bonus: Nach 1989 hatte es das Gebäude schwer. Mitte der 1990er-Jahre wurde es Teil der Kette Prior, und der Großteil von Machoninovás ursprünglicher Innenausstattung wurde herausgerissen, während in einem Teil der Räume fünf Jahre lang das allererste IKEA der Tschechischen Republik untergebracht war. Ein Umbau ab 2006 brachte den alten Namen DBK zurück, ersetzte aber auch die ursprüngliche klare Verglasung des Erdgeschosses durch grünliches Doppelglas. Machoninová selbst nannte es ihr Lieblingsgebäude, das, in dem alles zusammenkam, was sie tat, vom Städtebau bis hin zu den Möbeln.`,
     },
   },
   {
@@ -30413,6 +32203,11 @@ Název Kolovraty znamená prostě „ves Kolovratů“. Rod pánů z Kolowrat je
 科洛夫拉蒂这个名字的意思，就是“科洛夫拉特家的村子”。1297年，这个家族第一次在这里留下记录，一位叫佐西米尔的人自称“科洛夫拉特与普鲁霍尼采的”，村里那座古老的设防庄园也常被说成是家族的发源地。从这个不起眼的起点出发，科洛夫拉特家族分出了一大串支系，在之后的七个世纪里当过城堡伯爵、总督、首相和大臣。村子本身还要更老：一份标注为1205年的特许状虽然是后人伪造的，但似乎保留了真实的信息，上面说一位叫姆拉多塔的领主在1109到1140年之间，把这里的四座农庄捐给了奥斯特罗夫的本笃会修道院。之后几百年里，科洛夫拉蒂不停地换主人。它先后归过布拉格老城的商人，1380年起归附近乌赫日涅维斯的圣约翰骑士团。1415年，住在设防庄园里的是一位扬·科洛夫拉特，家族克拉科夫支系就是他开创的。1579年，斯米日茨基家族连同乌赫日涅维斯庄园一起把它买下，1621年以后又落到了列支敦士登家族手里，一直到1918年之后的土地改革为止。三十年战争期间，瑞典人烧了这个村子，那座设防庄园那时早就没什么用了，如今一点也没留下。留下来的是小溪上方那片小高地上的圣安德烈教堂。它有一个14世纪的哥特式内核，1352年就有了堂区的记录，1767年又改建成了巴洛克风格。它那带围墙的墓园，是全村最古老的角落。铁路1871年就修到了这里，可火车直到1920年才开始在这儿停靠。1974年，科洛夫拉蒂并入了布拉格。
 
 🎁 彩蛋：在今天的捷克语里，kolovrat指的是纺车，可在古捷克语里，几乎所有会转的东西都能这么叫：压榨机、给弩上弦的绞盘、织布机的卷轴，甚至手摇弦琴上那个带摇柄的轮子。所以说，波希米亚最有权势的家族之一，说到底可能是以一件乡下机械命名的。新墓园旁边立着一尊巴洛克风格的圣多纳图斯像，他是专管暴风雨和冰雹的守护圣人，1765年由萨伏依公爵夫人玛丽亚·特蕾莎下令竖立。哪怕是一位在整个中欧都有庄园的贵族，也清楚这里的农民真正怕的是什么。`,
+      de: `Am südöstlichen Rand Prags, hinter den letzten Plattenbausiedlungen, liegt ein stilles Dorf mit einer kleinen gelben Kirche, einer steinernen Friedhofsmauer und einem Bach am Fuß des Hügels. Es sieht aus, als wäre hier nie viel passiert. Tatsächlich hat hier eines der vornehmsten Adelsgeschlechter der böhmischen Geschichte seinen Namen bekommen.
+
+Der Name Kolovraty bedeutet schlicht „das Dorf der Kolowrat“. Das Geschlecht Kolowrat ist hier erstmals 1297 belegt, mit einem gewissen Zosimír „von Kolowrat und von Průhonice“, und die alte Feste des Dorfes wird oft als ursprünglicher Stammsitz der Familie genannt. Von diesem bescheidenen Anfang aus verzweigten sich die Kolowrat in ein ganzes Netz von Linien und verbrachten die folgenden sieben Jahrhunderte als Burggrafen, Statthalter, Kanzler und Minister. Das Dorf selbst ist noch älter: Eine auf 1205 datierte Urkunde, zwar eine spätere Fälschung, die aber offenbar echte Angaben bewahrt, berichtet, ein Herr namens Mladota habe irgendwann zwischen 1109 und 1140 den Benediktinern von Ostrov vier Höfe hier geschenkt. In den folgenden Jahrhunderten wechselte Kolovraty ständig den Besitzer. Es gehörte Altstädter Kaufleuten, ab 1380 den Johannitern im nahen Uhříněves, und 1415 saß ein Jan von Kolowrat auf der Feste, der Begründer der Krakowsky-Linie der Familie. 1579 kauften es die Smiřický zusammen mit der Herrschaft Uhříněves, und nach 1621 landete es bei den Liechtenstein, die es bis zur Bodenreform nach 1918 behielten. Im Dreißigjährigen Krieg brannten die Schweden das Dorf nieder, und die Feste hatte da schon längst ausgedient. Von ihr ist nichts erhalten. Erhalten ist dagegen die Andreaskirche auf ihrer kleinen Anhöhe über dem Bach. Sie hat einen gotischen Kern aus dem 14. Jahrhundert, eine Pfarrei ist hier schon 1352 belegt, und 1767 wurde sie barock umgebaut. Ihr ummauerter Kirchhof ist der älteste Winkel des Dorfes. Kolovraty bekam 1871 seine Eisenbahn, doch Züge hielten hier erst ab 1920, und 1974 wurde es ein Teil Prags.
+
+🎁 Bonus: Im heutigen Tschechisch ist ein kolovrat ein Spinnrad, im Alttschechischen bezeichnete das Wort aber fast alles, was sich drehte: eine Presse, die Winde zum Spannen einer Armbrust, den Baum eines Webstuhls, sogar das Kurbelrad einer Drehleier. Eines der mächtigsten Geschlechter Böhmens ist also am Ende womöglich nach einem Stück dörflicher Mechanik benannt. Am neuen Friedhof steht eine barocke Statue des heiligen Donatus, des Schutzpatrons gegen Gewitter und Hagel, die 1765 Herzogin Maria Theresia von Savoyen aufstellen ließ. Selbst eine Aristokratin mit Gütern in ganz Mitteleuropa wusste, wovor sich ein Bauer hier wirklich fürchtete.`,
     },
   },
   {
@@ -30508,6 +32303,11 @@ Poprvé se objevuje kolem roku 1227 jako ves kláštera sv. Jiří na Pražském
 它最早出现在1227年前后，当时是布拉格城堡圣乔治修道院名下的一个村子。后来它先后归了圣殿骑士团和圣约翰骑士团，1579年被雅罗斯拉夫·斯米日茨基买下，他的家族在1591年于此建了一座府邸，作为一大片领地的管理中心。白山战役之后，这片领地在1622年归了列支敦士登家族的卡尔，列支敦士登家族一拿就是将近三百年，直到1918年以后的土地改革。在这段时间的大部分里，乌赫日涅维斯只是一个安静的庄园村子。后来，1871年12月14日，弗朗茨·约瑟夫皇帝铁路开通了从布拉格通往捷克布杰约维采和维也纳的线路，这里正好设了一站。一切都快了起来。糖厂1868年就已开工，酒精厂、啤酒厂和砖厂很快也跟着来了。五十年里，人口大约翻了三倍。乌赫日涅维斯在1866年成了集镇，1913年正式升格为城镇。这里不小的犹太社区在1847到1848年建了犹太会堂，旧狩猎园里还有一片犹太墓地，留有大约300块墓碑，最早的一块是1719年的。那里最后一次下葬是在1942年，也就是这个社区被驱逐的那一年。1974年，乌赫日涅维斯并入布拉格，2002年成为布拉格22区的中心。如今这里住着大约一万一千人。车站至今还保留着最初的站房、1915年加建的第二座站房，以及一座1871年的水塔。2005到2008年，整条线路经历了改造，车站旁边现在是一座很大的集装箱货运站，铁路支线长约11公里。如今这座车站靠运货挣的，比当年靠糖挣的还多。
 
 🎁 彩蛋：这个地名大概来自一位叫乌赫尔或乌赫任的早期领主，所以乌赫日涅维斯的意思差不多是“乌赫任的村子”。可在捷克语里，Uher也是“匈牙利人”的老说法。这位创始人到底是不是真从匈牙利来的，没人知道，但这意味着布拉格有一个区，名字说不定差不多就是“匈牙利人家”。`,
+      de: `Uhříněves brauchte den größten Teil eines Jahrhunderts, um sich zu einer richtigen Stadt hochzuarbeiten, schaffte es 1913 endlich und hatte dann gut sechzig Jahre Zeit, das zu genießen, bevor Prag es mit Haut und Haaren verschluckte. Was es so weit brachte, steht noch immer hier: der Bahnhof.
+
+Der Ort taucht erstmals um 1227 auf, als Dorf des St.-Georgs-Klosters auf der Prager Burg. Später ging er an die Templer und dann an die Johanniter, und 1579 kaufte ihn Jaroslav Smiřický, dessen Familie hier 1591 ein Schloss als Mittelpunkt einer großen Herrschaft errichtete. Nach der Schlacht am Weißen Berg fiel die Herrschaft 1622 an Karl von Liechtenstein, und die Liechtensteiner behielten sie fast dreihundert Jahre lang, bis zur Bodenreform nach 1918. Die meiste Zeit über war Uhříněves ein ruhiges Gutsdorf. Dann eröffnete am 14. Dezember 1871 die Kaiser-Franz-Joseph-Bahn ihre Strecke von Prag Richtung České Budějovice und Wien, mit einem Bahnhof hier. Alles beschleunigte sich. Schon 1868 hatte eine Zuckerfabrik eröffnet, und bald folgten eine Brennerei, eine Brauerei und Ziegeleien. Die Einwohnerzahl verdreifachte sich in fünfzig Jahren ungefähr. Uhříněves wurde 1866 Marktgemeinde und 1913 vollwertige Stadt. Seine beachtliche jüdische Gemeinde baute 1847–48 eine Synagoge und hatte im alten Wildgehege einen Friedhof mit etwa 300 Grabsteinen, der älteste von 1719. Die letzte Beerdigung dort fand 1942 statt, in dem Jahr, in dem die Gemeinde deportiert wurde. Uhříněves kam 1974 zu Prag und wurde 2002 Zentrum des Stadtbezirks Prag 22. Heute leben hier etwa elftausend Menschen. Der Bahnhof hat noch sein ursprüngliches Gebäude, ein zweites von 1915 und einen Wasserturm von 1871. Zwischen 2005 und 2008 wurde die ganze Strecke umgebaut, und daneben liegt heute ein großes Containerterminal mit rund 11 Kilometern Anschlussgleisen. Inzwischen macht der Bahnhof mit Fracht mehr Geschäft, als er es je mit Zucker tat.
+
+🎁 Bonus: Der Name kommt wahrscheinlich von einem frühen Besitzer namens Uher oder Uhřín, was Uhříněves zu so etwas wie „Uhříns Dorf“ macht. Im Tschechischen ist Uher allerdings auch das alte Wort für einen Ungarn. Ob der Gründer wirklich aus Ungarn kam, weiß niemand, aber es bedeutet, dass einer von Prags Stadtteilen womöglich mehr oder weniger „Beim Ungarn“ heißt.`,
     },
   },
   {
@@ -30601,6 +32401,11 @@ Patří Českobratrské církvi evangelické, která vznikla v prosinci 1918, je
 它属于捷克弟兄福音教会。这个新教教会成立于1918年12月，只比捷克斯洛伐克本身晚了几个星期，是由国内的路德宗和加尔文宗合并而成的。新共和国带来了一波脱离天主教会的潮流，1920年，乌赫日涅维斯召开了第一次商议成立福音会众的公开会议。同年5月，热帕牧师在露天主持了第一批礼拜，因为会众还没有自己的房子。1921年1月9日，新成立的布道站选出了第一届长老会。1922年买下了建房的地皮，1923年7月1日奠基，1924年9月7日，教堂落成启用。设计者是布拉格建筑师约瑟夫·布莱哈，一座简单的长方形大厅，正面前方伸出一座钟塔，当地人后来管它叫“胡斯礼拜堂”，纪念宗教改革家扬·胡斯。1930年9月3日，这里正式成为独立的堂会。室内后来按照建筑师玛丽·伊日奇科娃的设计翻新，工程在1984年完成。如今这里除了礼拜，也办音乐会。
 
 🎁 彩蛋：从1962年起，这里定期举办普世合一聚会，主要是和天主教堂区一起。一个由脱离天主教会的人创立的会众，偏偏和天主教徒成了相处得很好的邻居。这也多亏了在共产党统治的捷克斯洛伐克，两家教会碰上的是同一个、大得多的麻烦。`,
+      de: `Diese evangelische Kirche am Husovo náměstí ist ein schlichter kleiner Bau mit einem Turm davor, an dem man ohne einen zweiten Blick vorbeigehen könnte. Sie entstand in etwa vierzehn Monaten, für eine Gemeinde, die ihre Gottesdienste anfangs unter freiem Himmel gefeiert hatte.
+
+Sie gehört der Evangelischen Kirche der Böhmischen Brüder, der protestantischen Kirche, die im Dezember 1918, nur wenige Wochen nach der Tschechoslowakei selbst, durch die Vereinigung der Lutheraner und Calvinisten des Landes entstand. Die neue Republik brachte eine Welle von Austritten aus der katholischen Kirche, und in Uhříněves fand 1920 die erste öffentliche Versammlung zur Gründung einer evangelischen Gemeinde statt. Im Mai desselben Jahres hielt Pfarrer Řepa die ersten Gottesdienste im Freien, da die Gemeinde noch kein eigenes Gebäude hatte. Am 9. Januar 1921 wählte die neue Predigtstation ihren ersten Kirchenvorstand. 1922 wurde ein Baugrundstück gekauft, am 1. Juli 1923 der Grundstein gelegt, und am 7. September 1924 wurde die fertige Kirche eröffnet. Entworfen hat sie der Prager Architekt Josef Blecha als einfachen rechteckigen Saal mit einem der Fassade vorgesetzten Turm, und die Einheimischen nannten sie bald Hus-Kapelle, nach dem Reformator Jan Hus. Am 3. September 1930 wurde die Gemeinde vollständig selbstständig. Das Innere wurde nach einem Entwurf der Architektin Marie Jiříčková renoviert; die Arbeiten waren 1984 abgeschlossen. Heute finden in der Kirche neben Gottesdiensten auch Konzerte statt.
+
+🎁 Bonus: Seit 1962 gibt es hier regelmäßige ökumenische Treffen, meist mit der katholischen Pfarrei. Für eine Gemeinde, die von Menschen gegründet wurde, die der katholischen Kirche den Rücken gekehrt hatten, waren das bemerkenswert gute Nachbarn. Es half auch, dass beide Kirchen in der kommunistischen Tschechoslowakei dasselbe, viel größere Problem hatten.`,
     },
   },
   {
@@ -30646,6 +32451,11 @@ Ves se poprvé objevuje v písemnostech roku 1313 jako „in Hayka“. Od roku 1
 这个村子第一次见于文字是在1313年，写作“in Hayka”，名字的意思是“小树林”。从1604年起，它和乌赫日涅维斯归同一个领主，之后两个半世纪里，谁拿着那片庄园，它就归谁。1849年旧的领主制度结束时，哈耶克并没有成为独立的村镇，而是被划成邻村克拉洛维采下属的一个小居民点。直到1923年它才重新独立，然后自己管了自己四十六年，村委会就在46号村公所的两个房间里开会。1969年，它放弃独立，并入了乌赫日涅维斯。五年后的1974年，乌赫日涅维斯自己也被布拉格吞并，顺带把哈耶克一起带了进去。那座老村公所后来当过文化中心，现在是一家带壁球场的餐馆。2013年，村子庆祝了首次见于记载700周年。村子边上不断有新的独栋住宅盖起来，可周边的散步路线依然是乡村味道：往下走到罗基特卡溪，这一段的河漫滩是野生动物的生态走廊；穿过一条条橡树和鹅耳枥混生的林带，再往上就是开阔的田野。
 
 🎁 彩蛋：村中绿地上的钟楼是一座小小的民间建筑，茅草屋顶，只挂着一口19世纪的钟。2000年修缮它的时候，人们在地基里封进了一个纪念盒，留给下一个打开它的人。对一个四次换了上级村镇的村子来说，给未来留封信大概是明智之举。`,
+      de: `Hájek ist eines jener Prager Dörfer, in denen der Stadtplan darauf besteht, dass man sich noch in der Hauptstadt befindet, während die Felder, die Wälder und der einzelne Glockenturm auf dem Dorfanger etwas anderes nahelegen. Rund siebenhundert Menschen leben hier. Seine politische Geschichte ist allerdings bewegter, als seine Größe vermuten lässt.
+
+Das Dorf taucht 1313 erstmals schriftlich auf, als „in Hayka“. Der Name bedeutet „kleines Wäldchen“. Ab 1604 teilte es seine Besitzer mit Uhříněves, und die folgenden zweieinhalb Jahrhunderte gehörte es einfach dem, der gerade diese Herrschaft innehatte. Als 1849 die alte Grundherrschaft endete, wurde Hájek keine eigene Gemeinde. Man legte es als bloße Ortschaft des benachbarten Královice ab. Erst 1923 gewann es seine Selbstständigkeit zurück und verwaltete dann sechsundvierzig Jahre lang seine eigenen Angelegenheiten, wobei der örtliche Rat in zwei Räumen des Gemeindehauses Nummer 46 tagte. 1969 gab es diese Selbstständigkeit auf und schloss sich Uhříněves an. Fünf Jahre später, 1974, wurde Uhříněves selbst nach Prag eingemeindet und nahm Hájek mit. Das alte Gemeindehaus war seither ein Kulturzentrum und ist heute ein Restaurant mit Squashplätzen. 2013 feierte das Dorf 700 Jahre seit seiner ersten Erwähnung. An den Rändern entstehen immer neue Einfamilienhäuser, aber die Spaziergänge rundherum sind noch ländlich: hinunter zum Bach Rokytka, dessen Aue hier als Wildtierkorridor dient, durch Streifen von Eichen-Hainbuchen-Wald und hinauf auf offene Felder.
+
+🎁 Bonus: Der Glockenturm auf dem Anger ist ein kleiner Volksbau mit Strohdach und einer einzigen Glocke aus dem 19. Jahrhundert. Als er 2000 restauriert wurde, mauerte man eine Gedenkkapsel in sein Fundament ein, für den, der ihn als Nächstes öffnet. Für ein Dorf, das viermal die Gemeinde gewechselt hat, war es wohl klug, der Zukunft eine Nachricht zu schreiben.`,
     },
   },
   {
@@ -30695,6 +32505,11 @@ Lichtenštejnové vlastnili Uhříněves od roku 1622, knížata ale měla mnohe
 列支敦士登家族从1622年起就拥有乌赫日涅维斯，可亲王们在别处有气派得多的宅邸，这片领地是由手下的官员替他们打理的。1900年前后，其中级别最高的那位，费迪南德·伯姆·冯·鲍文贝格，也就是约翰二世亲王手下列支敦士登领地的总管兼经济顾问，给自己盖了一座配得上身份的房子。它坐落在镇子东南边缘，正好是通往日恰尼和克拉洛维采的两条路分岔的地方。设计者是建筑师弗朗齐歇克·霍谢克，1910年又扩建过。房子有自己的小花园，1914年还有了自己的水塔，就是至今立在旁边的那座圆形砖塔。可惜伯姆挑的时机不太好。他只在这里住到1918年，那一年君主国垮了，捷克斯洛伐克的土地改革很快就把列支敦士登家族的整片领地都收走了。共产党时期，这栋别墅另作他用，20世纪80年代还当过母婴之家。如今它是Na Zámečku酒店，门前有一座喷泉，花园很受办婚礼的人欢迎。真正的乌赫日涅维斯府邸，由斯米日茨基家族在1591年建造，1639年被瑞典人烧过，1711年改建成巴洛克风格，就在往西大约半公里的万圣教堂旁边。那是一栋朴素得多的楼，归一家农业研究所使用，不对外开放。
 
 🎁 彩蛋：Na Zámečku的意思是“在小城堡”，乌赫日涅维斯的老明信片上，也常常把这栋别墅标成“府邸”。于是，这栋给领地总管盖的房子，最后拿走了府邸的名字、明信片上的名气，还有来办婚礼的客人，真正的府邸却归了科学家。对一个领地总管来说，这结局真不赖。`,
+      de: `Das meistfotografierte Schloss in Uhříněves ist gar kein Schloss. Es ist eine neobarocke Villa mit Türmchen, gebaut für den Mann, der die Liechtensteiner Güter verwaltete, und seit über hundert Jahren gibt sie eine sehr überzeugende Imitation des Originals.
+
+Die Liechtensteiner besaßen Uhříněves seit 1622, doch die Fürsten hatten anderswo weit prächtigere Residenzen, und das Gut ließen sie von Beamten verwalten. Um 1900 baute sich der ranghöchste von ihnen, Ferdinand Böhm von Bawenberg, Zentraldirektor und Ökonomierat der Liechtensteiner Güter unter Fürst Johann II., ein Haus, das seiner Stellung entsprach. Es steht am südöstlichen Stadtrand, wo sich die Straßen nach Říčany und Královice trennen. Entworfen hat es der Architekt František Hošek, und 1910 wurde es erweitert. Es bekam einen eigenen kleinen Park und 1914 sogar einen eigenen Wasserturm, den runden Backsteinturm, der noch heute daneben steht. Böhms Timing erwies sich als ungünstig. Er wohnte hier nur bis 1918, als die Monarchie fiel, und die tschechoslowakische Bodenreform nahm den Liechtensteinern bald das ganze Gut weg. Im Kommunismus diente die Villa anderen Zwecken, in den 1980er-Jahren war sie ein Heim für Mütter mit kleinen Kindern. Heute ist sie das Hotel Na Zámečku, mit einem Springbrunnen vor dem Eingang und einem Park, der für Hochzeiten beliebt ist. Das echte Schloss Uhříněves, 1591 von den Smiřický erbaut, 1639 von den Schweden niedergebrannt und 1711 barock wiederaufgebaut, steht etwa einen halben Kilometer westlich neben der Allerheiligenkirche. Es ist ein viel schlichterer Bau, wird von einem landwirtschaftlichen Forschungsinstitut genutzt und ist für die Öffentlichkeit geschlossen.
+
+🎁 Bonus: Na Zámečku heißt „Am Schlösschen“, und alte Ansichtskarten von Uhříněves zeigten regelmäßig diese Villa mit der Beschriftung „Schloss“. So bekam das Haus, das für den Verwalter des Guts gebaut wurde, am Ende den Namen des Schlosses, seinen Postkartenruhm und seine Hochzeitsgäste, während das echte Schloss an die Wissenschaftler ging. Nicht schlecht für einen Gutsbeamten.`,
     },
   },
   {
@@ -30838,6 +32653,11 @@ Příběh začíná v sousedním Újezdě nad Lesy. Jeho farní kostel sv. Barto
 故事要从邻村乌耶兹德纳德莱西说起。那里的圣巴多罗买堂区教堂立了好几百年，可村子在三十年战争中被烧光，之后大约140年几乎没人住。1806年，圣巴多罗买教堂被拆掉，石料和木梁被运到这里盖新教堂。圣巴多罗买的画像也一起搬了过来，还有三口钟，其中一口铸于1486年。新教堂在1806到1807年间建成，1807年6月18日祝圣。它是一座简朴的建筑，平顶，圣坛上方是四坡屋顶，配一座多边形钟楼，周围同时还辟了一片新墓地。如今它是这一带的堂区教堂，也是受保护的文物建筑，上一次修缮是在2002至2003年。
 
 🎁 彩蛋：每到圣诞节，教堂里会摆出一套马槽布景，但已经不是原来那套了。最早的人偶据说出自库特纳霍拉的木雕匠博胡米尔·贝克之手，后来被人偷走了。只有后面那幅彩绘风景幸存下来，于是人们又刻了一批新人偶放进去。对一座用别的教堂剩下的料盖起来的教堂来说，拿剩下的东西从头再来，倒也算是家传手艺了。`,
+      de: `Die Kreuzerhöhungskirche sieht für dörfliche Verhältnisse brandneu aus: ein schlichter klassizistischer Bau von 1807, keine gotischen Bögen, kein barockes Gold. Doch sie wurde aus den Teilen einer älteren Kirche im Nachbardorf gebaut, und eine ihrer Glocken ist mehr als dreihundert Jahre älter als die Kirche selbst.
+
+Die Geschichte beginnt im benachbarten Újezd nad Lesy. Dessen Pfarrkirche St. Bartholomäus stand dort seit Jahrhunderten, doch das Dorf ringsum brannte im Dreißigjährigen Krieg nieder und lag danach rund 140 Jahre fast leer. 1806 wurde St. Bartholomäus abgerissen, und Steine und Balken wurden herübergekarrt, um hier eine neue Kirche zu bauen. Das Bild des heiligen Bartholomäus zog mit um, ebenso die drei Glocken, eine davon 1486 gegossen. Die neue Kirche entstand 1806 bis 1807 und wurde am 18. Juni 1807 geweiht. Sie ist ein einfacher Bau mit flacher Decke, einem Walmdach über dem Presbyterium und einem vieleckigen Glockenturm, und zugleich wurde um sie herum ein neuer Friedhof angelegt. Heute ist sie die Pfarrkirche der Gegend und ein geschütztes Kulturdenkmal. Zuletzt wurde sie 2002–2003 instand gesetzt.
+
+🎁 Bonus: Zu Weihnachten wird in der Kirche eine Krippe aufgestellt, allerdings nicht die ursprüngliche. Deren erste Figuren, vielleicht vom Holzschnitzer Bohumil Bek aus Kutná Hora, wurden gestohlen. Erhalten blieb nur die gemalte Landschaft dahinter, also schnitzte man neue Figuren, die nun darin stehen. Für eine Kirche, die aus den Resten einer anderen gebaut wurde, ist der Neuanfang mit dem, was übrig ist, gewissermaßen Familientradition.`,
     },
   },
   {
@@ -30884,6 +32704,11 @@ Od října 1941 do ledna 1945 odtud odjelo přes sedmdesát transportů, které 
 从1941年10月到1945年1月，七十多趟列车从这座车站开出，把将近五万名来自捷克土地的犹太人送往罗兹和特雷津的隔离区，其中大多数人又从那里被继续送往东方的灭绝营。接到传唤的人必须到附近展览场地上一座叫“无线电市场”的展厅报到，在那里一等就是好几天。然后，他们提着行李、挂着运输编号，沿着韦莱特尔日尼街步行到这里的站台。第一趟列车在1941年10月16日开往罗兹，车上有一千名男女老少，最后只有二十四人活了下来。雕塑于2015年3月9日揭幕，这一天是1944年那个夜晚的纪念日：那一夜，特雷津家庭营的近四千名囚犯在奥斯维辛的毒气室里被杀害。揭幕时，当年运输的幸存者，以及美国、以色列、德国等国的大使都到了场。铁轨由两段各重七吨的钢件组成，铺在橡木枕木上，意在让人想起《创世记》里通往天堂的雅各天梯。它原本是作为“静默纪念馆”的奠基石而立的，这座纪念与教育场所正由非营利组织“布拉格浩劫纪念会”在车站大楼里筹建。
 
 🎁 彩蛋：对韦塞利来说，这件作品是私人的。他出身于一个犹太混血家庭，父亲和姐姐被押往特雷津，最终幸存，但他有47位亲人遇害。“不归之门”揭幕时他已经八十岁，同年12月便去世了，这也成了他最后的作品之一。`,
+      de: `Neben dem alten Bahnhof Praha-Bubny in Holešovice hebt sich ein einzelnes Eisenbahngleis vom Boden, steigt steil in die Luft und hört dann auf. Es ist zwanzig Meter lang und führt nirgendwohin. Der Bildhauer Aleš Veselý nannte es das Tor ohne Wiederkehr.
+
+Zwischen Oktober 1941 und Januar 1945 verließen mehr als siebzig Transporte diesen Bahnhof. Sie brachten fast 50.000 Juden aus den böhmischen Ländern in die Ghettos von Łódź und Terezín und von dort die meisten von ihnen in die Vernichtungslager weiter im Osten. Wer eine Vorladung erhielt, musste sich im Radiotrh melden, einer Halle auf dem nahen Messegelände, wo man tagelang wartete. Dann gingen die Menschen mit ihrem Gepäck und ihren Transportnummern die Veletržní-Straße hinunter zum Bahnsteig hier. Der erste Zug fuhr am 16. Oktober 1941 mit 1.000 Männern, Frauen und Kindern nach Łódź. Vierundzwanzig von ihnen überlebten. Die Skulptur wurde am 9. März 2015 enthüllt, am Jahrestag jener Nacht im Jahr 1944, in der fast 4.000 Häftlinge des Terezíner Familienlagers in den Gaskammern von Auschwitz ermordet wurden. Überlebende der Transporte und die Botschafter der Vereinigten Staaten, Israels, Deutschlands und anderer Länder waren anwesend. Das Gleis besteht aus zwei Stahlteilen von je sieben Tonnen, verlegt auf Eichenschwellen, und soll an die Jakobsleiter erinnern, die Himmelsleiter aus dem Buch Genesis. Es war als Grundstein der Gedenkstätte der Stille gedacht, eines Ortes der Erinnerung und Bildung, den die gemeinnützige Organisation Památník šoa Praha im Bahnhofsgebäude selbst aufbaut.
+
+🎁 Bonus: Für Veselý war das Werk persönlich. Er stammte aus einer jüdisch-gemischten Familie. Sein Vater und seine Schwester wurden nach Terezín deportiert und überlebten, doch 47 seiner Verwandten wurden ermordet. Er war achtzig, als das Tor enthüllt wurde, und starb im Dezember desselben Jahres; so wurde es eines seiner letzten Werke.`,
     },
   },
   {
@@ -30929,6 +32754,11 @@ Stojí na rohu ulic Komunardů a Přístavní a zaplňuje mezeru, kterou tu nech
 它坐落在科穆纳尔杜街和普日斯塔夫尼街的拐角，填补的是一块被河水冲出来的空缺。2002年8月之前，这里立着两栋五层的公寓楼。那年发大水，伏尔塔瓦河灌进了霍莱绍维采，两栋楼损毁严重，只好拆掉。之后这个街角空了好多年。新楼由FIALA + NĚMEC事务所的建筑师斯坦尼斯拉夫·菲亚拉设计，方案始于2012年，开发商是SEBRE和Property Solutions。它的高度和周围的街区持平，只有转角处高出檐口两层，像一座小塔楼。工业感的外观很配这片老港区：外墙挂的是专门用来生锈的耐候钢板，阳台栏杆则是用建筑钢筋弯成的，故意弯得歪歪扭扭，像在“跳舞”。真正的主角是绿植。露台上的草和外墙上的藤蔓都由一套集中灌溉系统浇水，内院里还有一个小花园。楼里的清水混凝土被塑造成岩石峡谷的样子，再配上亮绿色的墙面和房门做对比。地下有三层，地上七层：下面两层是商铺和办公室，往上是大约四十套公寓，最大的几套连同屋顶露台都在最顶层。
 
 🎁 彩蛋：菲亚拉没有只管墙。连门把手都是他设计的，是一套叫Rocksor的实心黄铜系列，跟整栋楼的岩石加混凝土主题配成一套。大多数建筑师只要施工队别把平面图搞错就谢天谢地了，这位连你开门时握住的那一小块都亲自设计了。`,
+      de: `Die meisten Wohnhäuser in Holešovice halten ihre Pflanzen auf dem Fensterbrett. Das Haus Komunardů 35 hält sie an der Fassade, wo hohe Gräser durch rostige Stahlgeländer wuchern und Kletterpflanzen sich die Wände hinaufarbeiten. Es sieht ein bisschen aus wie ein Gebäude, um das sich ein paar Jahrzehnte niemand gekümmert hat, nur wurde es 2020 fertiggestellt.
+
+Es steht an der Ecke der Straßen Komunardů und Přístavní und füllt eine Lücke, die der Fluss gerissen hat. Bis zum Hochwasser im August 2002 standen hier zwei fünfstöckige Mietshäuser; damals strömte die Moldau nach Holešovice und beschädigte sie so schwer, dass sie abgerissen werden mussten. Jahrelang blieb die Ecke leer. Den Neubau entwarf Stanislav Fiala vom Büro FIALA + NĚMEC, die Pläne stammen von 2012, gebaut haben ihn die Entwickler SEBRE und Property Solutions. Er hält die Höhe der umliegenden Blöcke, doch seine Ecke ragt als kleiner Turm zwei Geschosse über deren Gesimse hinaus. Der industrielle Look passt zum alten Hafenviertel: eine Verkleidung aus Cortenstahl, der rosten soll, und Balkongeländer aus Betonstahl, der bewusst unregelmäßig zu einem „tanzenden“ Muster gebogen ist. Die Hauptrolle spielt aber das Grün. Die Gräser auf den Terrassen und die Kletterpflanzen an der Fassade werden von einer zentralen Bewässerungsanlage versorgt, und im Hof gibt es einen kleinen Garten. Innen wurde der Sichtbeton so geformt, dass er an die Wände einer Felsschlucht erinnert, mit leuchtend grünen Wänden und Türen als Kontrast. Unter der Straße liegen drei Untergeschosse, darüber sieben: Läden und Büros in den unteren beiden, darüber rund vierzig Wohnungen, die größten mit ihren Dachterrassen ganz oben.
+
+🎁 Bonus: Fiala hörte nicht bei den Wänden auf. Selbst die Türgriffe stammen von ihm, eine Serie aus massivem Messing namens Rocksor, passend zum Fels-und-Beton-Thema des Hauses. Die meisten Architekten sind froh, wenn sich die Bauarbeiter an den Grundriss halten. Dieser hier hat auch das Stück entworfen, das man beim Türöffnen in der Hand hält.`,
     },
   },
   {
@@ -30980,6 +32810,13 @@ Pak v polovině 19. století přijela železnice a čerstvé koně už nikdo nep
 接着到了19世纪中叶，铁路通了，再也没人需要换马了。驿站撤走，客栈退回成一家普通酒馆，房子在之后的一个半世纪里慢慢破败下去。经过两年的整修（大部分费用由布拉格市政府出），这里在2018年6月16日重新开放，成了一座带餐厅的文化中心。门前那条路每年依然会热闹一回：别霍维采—布拉格长跑始于1897年5月27日，从别霍维采出发一路跑进城里，是欧洲历史最悠久的公路跑比赛之一。
 
 🎁 彩蛋：马某种意义上又回来了。院子里立着卡雷尔·布里安创作的四匹红色骏马雕塑，拉着一辆看不见的马车。踩一下最后一对马身后的按钮，铺地上那两道象征车辙的纹路就会冒起一阵水雾，像马蹄扬起的尘土。这大概是全布拉格唯一一辆有人按按钮就发车的马车。`,
+      de: `Rund hundert Jahre lang machte die Postkutsche aus Prag hier ihren ersten richtigen Halt. Nicht weil Běchovice etwas Besonderes gewesen wäre, sondern weil fünfzehn Kilometer ungefähr so weit waren, wie die Pferde gehen wollten. Das Gasthaus hat seitdem die Pferde, die Kutschen und sogar die Post selbst überlebt.
+
+Der Ort ist älter als das Gasthaus. Vor 1413 stand hier eine kleine Feste, und ihr erster bekannter Besitzer war der Prager Kaufmann Johánek Ortlův. Die Feste verschwand in den Hussitenkriegen und hinterließ nur einen Gutshof, und vor 1720 zog in dessen größtes Gebäude ein Gasthaus ein. Erstmals erwähnt wird es 1739, als die Herrschaft Herzogin Maria von Savoyen gehörte. Seine große Stunde kam am 1. Mai 1755, als hier eine kaiserliche Poststation eröffnete, mit Jan Michael Wollanek als erstem Postmeister. Kutschen auf dem Weg nach Osten Richtung Kolín und Kutná Hora wechselten im Hof die Pferde, und die Reisenden aßen und schliefen, während sie warteten. 1781 wurde die ganze Anlage im klassizistischen Stil umgebaut und bekam das Aussehen, das sie bis heute hat: ein zweigeschossiges Hauptgebäude mit Mansarddach, Wirtschaftsgebäude rund um einen Hof und eine Mauer mit zwei Toren.
+
+Dann, Mitte des 19. Jahrhunderts, kam die Eisenbahn, und niemand brauchte mehr frische Pferde. Die Post zog weiter, das Gasthaus blieb als gewöhnliche Kneipe bestehen, und die Gebäude verfielen die nächsten anderthalb Jahrhunderte langsam. Nach einer zweijährigen Sanierung, die größtenteils die Stadt Prag bezahlte, öffnete die Anlage am 16. Juni 2018 wieder als Kulturzentrum mit Restaurant. Die Straße davor wird bis heute einmal im Jahr voll: Der Lauf Běchovice–Prag, erstmals am 27. Mai 1897 ausgetragen, startet in Běchovice und führt bis in die Stadt, was ihn zu einem der ältesten Straßenläufe Europas macht.
+
+🎁 Bonus: Die Pferde sind gewissermaßen zurückgekehrt. Im Hof stehen vier rote Pferdeskulpturen von Karel Burian, die eine unsichtbare Kutsche ziehen. Tritt man auf den Knopf hinter dem letzten Paar, steigt entlang stilisierter Radspuren im Pflaster ein Nebelbrunnen auf, wie Staub, den die Hufe aufwirbeln. Es ist die einzige Kutsche Prags, die jedes Mal abfährt, wenn jemand auf einen Knopf drückt.`,
     },
   },
   {
@@ -31032,6 +32869,13 @@ V roce 2004 se pod pozdějšími vrstvami objevily nástěnné malby ze 13. stol
 2004年，后来的墙层底下露出了13世纪的壁画，画的是宝座上的基督与天使、天使向牧羊人报喜、圣母往见、耶稣诞生、进入耶路撒冷和耶稣受难。2010至2014年间，修复师米罗斯拉夫·科热卢赫把它们修复了出来。教堂里的陈设大多是巴洛克风格：1749年的洛可可式主祭坛，1678年的侧祭坛，还有一座雕着四位福音书作者的讲坛。1991年和1993年小偷两度光顾，偷走了礼仪用品。教堂周围的墓地一直用到1786年，墓园大门上至今守着两尊巴洛克圣像：手持烤架（他殉道的刑具）的圣劳伦斯，和圣约翰·内波穆克。
 
 🎁 彩蛋：塔楼里最老的那口钟，是布拉格铸钟匠扎哈里亚什·迪特里希在1734年铸的，花了180弗罗林。钟上的拉丁文铭文写着：“主耶稣基督，救我们脱离雷电与风暴。”对一个挂在全村最高建筑顶上的东西来说，这个愿望再合理不过了。`,
+      de: `Von außen sieht sie aus wie eine ordentliche Dorfkirche aus dem 19. Jahrhundert. Das ist eine Verkleidung. Unter dem Umbau von 1887 steckt eine romanische Kirche aus der Zeit um 1200, und bis 2004 ahnte niemand, dass sie hinter ihrem Putz eine ganze Reihe mittelalterlicher Malereien versteckte.
+
+Die Steinkirche ersetzte eine ältere aus Holz, wobei Historiker noch immer darüber streiten, wann genau: Die Schätzungen reichen von den 1160er Jahren bis etwa 1260. Ihr Sandsteinmauerwerk ähnelt so sehr dem der Kirche St. Bartholomäus im nahen Kyje, dass wohl dieselben Bauleute an beiden arbeiteten. Jede spätere Epoche fügte etwas hinzu. In der Gotik wurde das Schiff nach Westen verlängert, und in seiner Nordwestecke wuchs ein mächtiger Turm empor, stark genug, um einen Teil der Verteidigungsaufgabe der benachbarten Feste zu übernehmen. Um 1562 ließ der neue Besitzer Matěj Hůlka das Schiff mit Ziegelgewölben versehen. Nachdem Rudolf Colloredo 1644 die Herrschaft gekauft hatte, wurde der Turm erhöht und erhielt eine barocke Zwiebelhaube. Dann kam 1887, als eine neoromanische Renovierung fast alles Ältere zudeckte; das Innere wurde 1904 vollendet. Lange Zeit war das einzige sichtbare Stück der ursprünglichen Kirche ein winziges Fenster in der Ostwand des Presbyteriums, nur 11 Zentimeter breit und 56 hoch.
+
+2004 kamen unter späteren Schichten Wandmalereien aus dem 13. Jahrhundert zum Vorschein. Sie zeigen den thronenden Christus zwischen Engeln, die Verkündigung an die Hirten, die Heimsuchung, die Geburt Christi, den Einzug in Jerusalem und die Kreuzigung, und Miroslav Koželuh restaurierte sie zwischen 2010 und 2014. Die Ausstattung ist überwiegend barock: ein Rokoko-Hochaltar von 1749, Seitenaltäre von 1678 und eine Kanzel mit geschnitzten Figuren der vier Evangelisten. Zweimal, 1991 und 1993, brachen Diebe ein und nahmen liturgische Gegenstände mit. Der Kirchhof diente dem Dorf bis 1786 als Friedhof, und sein Tor bewachen noch immer zwei barocke Heilige: der heilige Laurentius mit dem Rost, auf dem er den Märtyrertod starb, und der heilige Johannes von Nepomuk.
+
+🎁 Bonus: Die älteste Glocke im Turm goss 1734 der Prager Glockengießer Zachariáš Ditrich für 180 Gulden. Ihre lateinische Inschrift trägt eine sehr vernünftige Bitte für etwas vor, das an der Spitze des höchsten Bauwerks im Dorf hängt: „Vor Blitz und Unwetter erlöse uns, Herr Jesus Christus.“`,
     },
   },
   {
@@ -31082,6 +32926,13 @@ Dovnitř se nesmí, ale přes plot je vidět ze dvou vyhlídkových plošin na s
 游客不能进去，但围场东北和西北两侧各有一座观景平台，可以隔着围栏看。初代牛群是一头叫奥斯卡的公牛和三头母牛：欧米伽、奥内利娜和格蕾贝尔。2026年5月中旬，格蕾贝尔生下了她的第一头小牛，是头小母牛，也是这里出生的第一头野牛。据饲养员说，她护崽护得极其上心，不让小牛靠近其他牛，连路过的鸟都要赶走。
 
 🎁 彩蛋：放在一百年前，这简直不可想象。最后一头野生欧洲野牛于1919年在波兰的比亚沃维耶扎森林被射杀，这个物种只在动物园和私人猎苑里活了下来。今天世上所有的欧洲野牛，都是当年其中区区十二头的后代。所以在布拉格边上吃草的这群牛，可不只是周末遛弯的好去处，它们是一个在野外灭绝过的物种重新回来的故事的一部分。`,
+      de: `Prags östlicher Rand hat Felder, eine Ringstraße, ein paar Plattenbausiedlungen und seit Oktober 2025 eine Herde Wisente. Ausstellungsstücke eines Zoos sind sie eigentlich nicht. Sie sind Angestellte, vom Prager Zoo für eine einzige Aufgabe eingestellt: Fressen. Und sie nehmen diese Aufgabe sehr ernst.
+
+Der Prager Zoo hält Wisente seit 1948 und züchtet sie seit 1954; in Troja kamen über die Jahre rund hundert Kälber zur Welt. Dieses Gehege gibt einem Teil der Herde etwas, das der Zoo nicht bieten kann: echtes Land, auf dem es Arbeit gibt. Es umfasst mehr als zehn Hektar städtischen Grund in einem Gebiet namens Vinice, westlich der Ringstraße, ein Flickenteppich aus Trockenrasen und Gebüsch, der langsam zu Dickicht zuwuchs. Wisente grasen, knabbern an Zweigen und trampeln, und so halten sie das Buschwerk kurz und den Boden offen, genau das, was eine Waldsteppe zum Überleben braucht. Man hofft, dass seltene Schmetterlinge wie Bläulinge und Scheckenfalter zurückkehren, und Forscher der Tschechischen Akademie der Wissenschaften verfolgen, was sich verändert. Die ganze Anlage kostete rund 15,9 Millionen Kronen: ein zwei Meter hoher Zaun, eine Heuscheune, eine Tränke, ein Unterstand, ein kleiner Tümpel und ein Stützpunkt für die Tierpfleger. Eine zweite Etappe soll etwa fünf weitere Hektar Weide hinzufügen, auf Flächen, auf denen derzeit Schlamm aus ausgebaggerten Prager Teichen gelagert wird.
+
+Hinein dürfen Besucher nicht, aber zwei Aussichtsplattformen auf der Nordost- und der Nordwestseite blicken über den Zaun. Die Gründerherde besteht aus einem Bullen namens Oskar und drei Kühen, Omega, Onelina und Grebelle. Mitte Mai 2026 brachte Grebelle ihr erstes Kalb zur Welt, ein Weibchen und der erste hier geborene Wisent. Ihre Pfleger sagen, sie bewache es so sorgfältig, dass sie es vom Rest der Herde fernhält und sogar vorbeifliegende Vögel verjagt.
+
+🎁 Bonus: Vor einem Jahrhundert wäre das undenkbar gewesen. Der letzte wilde Wisent wurde 1919 im polnischen Urwald von Białowieża geschossen, und die Art überlebte nur in Zoos und privaten Tiergärten. Jeder heute lebende Wisent stammt von nur zwölf dieser Tiere ab. Die Herde, die am Rand von Prag grast, ist also nicht bloß ein netter Ausflug. Sie ist ein Teil der Geschichte, wie eine in freier Wildbahn ausgestorbene Art zurückkam.`,
     },
   },
   {
@@ -31127,6 +32978,13 @@ Socha je dílem sochaře Aloise Sopra a pochází z roku 1960. Nejprve stála u 
 这尊雕像出自雕塑家阿洛伊斯·索普尔之手，作于1960年。它最初立在老城市政厅旁，也就是传说中罗哈奇被处决的地方，一直待到1966年。后来，它辗转来到了这里，立在利博茨门附近一条安静的林间小路旁。其实它最初的位置本来就不太准：根据史料，罗哈奇并不是在老城被绞死的，而是在日什科夫的绞刑山。离这里不远，在星形夏宫的围墙前，还站着另一位石头胡斯派，那是扬·伊日科夫斯基创作的胡斯派妇女雕像。
 
 🎁 彩蛋：罗哈奇的最后几年，都在拒绝和西吉斯蒙德讲和，而这位皇帝的王冠，在他死后传给了哈布斯堡家族。如今他的雕像，天天待在一座由哈布斯堡家的斐迪南一世于1534年建立的狩猎园里。这到底是最后的羞辱，还是一份迟到了好几百年的停战协议，就留给每位访客自己判断吧。`,
+      de: `Tief in den Wäldern des Wildgeheges Hvězda steht ein steinerner Hussit in langem Mantel, eine Hand am Schwert, und sieht aus, als hätte ihm jemand gesagt, er solle hier warten, und wäre nie zurückgekommen, um ihn abzuholen. Wenn man bedenkt, wie seine Geschichte endete, ist das nicht weit von der Wahrheit entfernt.
+
+Jan Roháč von Dubá war ein Kleinadliger, der von den ersten Jahren der Hussitenkriege an an der Seite von Jan Žižka kämpfte und zu einem der bekanntesten Hauptleute der Bewegung wurde. In der Schlacht bei Lipany 1434 geriet er in Gefangenschaft, kam wenige Wochen später frei und weigerte sich dann, den folgenden Frieden anzuerkennen. Von seiner Burg Sion bei Kutná Hora aus führte er einen kleinen Privatkrieg gegen Kaiser Sigismund und plünderte die königlichen Güter, bis das Heer des Königs die Burg 1437 belagerte und am 6. September erstürmte. Roháč wurde nach Prag gebracht, im Altstädter Rathaus gefoltert und am 9. September 1437 zusammen mit dem Rest seiner Besatzung gehängt, der letzte Hussitenhauptmann, der keinen Frieden schließen wollte.
+
+Die Statue ist ein Werk des Bildhauers Alois Sopr und stammt von 1960. Zuerst wurde sie neben dem Altstädter Rathaus aufgestellt, an der Stelle, an der Roháč angeblich hingerichtet worden war, und stand dort bis 1966. Seitdem ist sie hier gelandet, nahe dem Liboc-Tor, an einem stillen Weg zwischen den Bäumen. Ihr erster Standort war ohnehin nicht ganz richtig: Den Quellen zufolge wurde Roháč nicht in der Altstadt gehängt, sondern auf dem Galgenberg in Žižkov. Nicht weit entfernt, vor der Mauer des Sommerschlosses Stern, steht ein zweiter steinerner Hussit, die Statue einer Hussitin von Jan Jiříkovský.
+
+🎁 Bonus: Roháč verbrachte seine letzten Jahre damit, sich nicht mit Sigismund zu versöhnen, dem Kaiser, dessen Krone nach seinem Tod an die Habsburger ging. Seine Statue verbringt ihre Tage nun in einem Jagdpark, den ein Habsburger, Ferdinand I., 1534 gründete. Ob das eine letzte Kränkung ist oder ein sehr später Waffenstillstand, mag jeder Besucher selbst entscheiden.`,
     },
   },
   {
@@ -31178,6 +33036,13 @@ Nejlepší léta zažily ve 20. a 30. letech. Architekt Rudolf Utěšil v roce 1
 20世纪二三十年代是它最好的时光。建筑师鲁道夫·乌捷希尔在1919年做了一份规划，要把这里打造成花园郊区兼疗养胜地，其中一部分真的建了起来：带泳池的浴场、柱廊、旅馆和餐厅。火车站旁的公园里，立着一尊马萨里克总统的铜像。30年代末，布拉格高尔夫俱乐部从莫托尔搬到这里，支持者里有弗朗齐歇克·林霍费尔男爵，1938年8月在林子里开放了头六个洞。布拉格的有钱人来这里呼吸空气、泡水、打高尔夫。1948年之后，新政权对这些一样都不感兴趣。高尔夫俱乐部在1950年被当作资产阶级消遣取缔，浴场一路荒废，最终在1988年被拆除。1974年，克拉诺维采并入布拉格，成为全市最东边的一个区。如今这里住着大约3500人，别墅散落在树林间，布拉格最大的森林就从花园篱笆外开始。
 
 🎁 彩蛋：克拉诺维采还给世界贡献了两个犬种。犬类育种家弗朗齐歇克·霍拉克就住在这里，他培育出了捷克梗，一种腿短、毛色灰而柔软的猎犬，还参与培育了布拉格捕鼠犬，一种从前专门养来对付老鼠的小狗。于是，这个被创始人用自己名字命名的地方，也成了两个犬种分别以自己的国家和城市命名的地方。`,
+      de: `Die meisten Orte sind nach einem Heiligen, einem Fluss oder einem längst vergessenen Grundherrn benannt. Klánovice ist nach dem Mann benannt, der die Grundstücke verkaufte. Václav Klán kaufte ein Stück Wald am Ostrand Prags, teilte es in Bauparzellen für Städter auf, die ein Sommerhaus wollten, und setzte seinen eigenen Namen auf das Ergebnis.
+
+Klán war ein ehemaliger Gerichtsschreiber aus Zbraslav, der ins Grundstücksgeschäft gewechselt war. 1874 kaufte er Land von der Herrschaft Jirny des Fürsten Liechtenstein, und am 22. März 1878 erhielt er die amtliche Erlaubnis, dort eine Siedlung zu gründen, die zunächst nur ein Teil des Dorfes Šestajovice war. Den Erfolg brachte die Eisenbahn. 1883 wurde an der Strecke Prag–Kolín ein Bahnhof eröffnet, und plötzlich lag eine Villa mitten im Wald nur eine kurze Zugfahrt von der Stadt entfernt. Am 27. Februar 1920, kurz nach der Gründung der Tschechoslowakei, schloss sich Klánovice mit dem benachbarten Kolodějské Zálesí zusammen und wurde eine eigenständige Gemeinde.
+
+Die 1920er und 1930er Jahre waren seine beste Zeit. Der Architekt Rudolf Utěšil legte 1919 Pläne vor, den Ort zu einer Gartenvorstadt und einem Kurort zu machen, und ein Teil davon wurde tatsächlich gebaut: ein Bad mit Schwimmbecken, eine Kolonnade, eine Pension und ein Restaurant. Im Park am Bahnhof stand eine Bronzestatue von Präsident Masaryk. Ende der 1930er Jahre zog der Prager Golfclub aus Motol hierher, zu seinen Förderern gehörte Baron František Ringhoffer, und eröffnete im August 1938 seine ersten sechs Löcher im Wald. Die wohlhabenden Prager kamen wegen der Luft, des Wassers und des Golfs. Nach 1948 konnte das neue Regime mit alldem wenig anfangen. Der Golfclub wurde 1950 als bürgerlicher Zeitvertreib aufgelöst, das Bad verfiel, bis es 1988 abgerissen wurde, und 1974 wurde Klánovice als östlichster Stadtteil nach Prag eingemeindet. Heute leben hier rund 3.500 Menschen in Villen, die zwischen den Bäumen verstreut stehen, und gleich hinter dem Gartenzaun beginnt Prags größter Wald.
+
+🎁 Bonus: Klánovice hat der Welt außerdem zwei Hunderassen geschenkt. Hier lebte der Hundezüchter František Horák, der den Tschechischen Terrier züchtete, einen kurzbeinigen Jagdhund mit weichem grauem Fell, und auch am Prager Rattler mitarbeitete, einem winzigen Hund, den man einst gegen Ratten hielt. Der Ort, den sein Gründer nach sich selbst benannte, ist also auch der Ort, an dem zwei Rassen nach ihrem Land und ihrer Stadt benannt wurden.`,
     },
   },
   {
@@ -31227,6 +33092,13 @@ Vedle kostela stojí pomník s vlastním malým příběhem. Po roce 1918 tu vzn
 教堂旁边有一座纪念碑，它也有自己的一段小故事。1918年后，这里立起了一座纪念一战中阵亡的克拉诺维采男人的纪念碑。1939年，占领当局下令将它拆除。1945年10月28日，战后第一个建国纪念日，它在原地重新揭幕，这一次纪念的是两次大战的遇难者。2018年，为纪念捷克斯洛伐克建国一百周年，教堂旁种下了一棵椴树。
 
 🎁 彩蛋：关于这座教堂，该记下的年份都记下了，唯独少了一个名字：好像没人知道它是谁设计的。出钱装窗户的那些人家，反倒比建筑师被记得更清楚。`,
+      de: `Klánovice begann als Ort, an dem Prager den Sommer verbrachten, und hatte deshalb in seinen ersten Jahrzehnten Villen, einen Bahnhof und reichlich Bäume, aber keinen Ort, um zur Messe zu gehen. Diese kleine Kirche hat das behoben. Die Einheimischen nennen sie bis heute einfach „kostelík“, das Kirchlein, und sie liegen damit nicht falsch.
+
+Sie wurde 1911–1912 erbaut, ursprünglich als Kapelle, die der Muttergottes geweiht war. Es ist ein bescheidener neoromanischer Bau mit einem einzigen Schiff, einer runden Apsis im Osten, einer hölzernen Empore und einem kleinen Turm. Die Fassade wird von einer großen runden Fensterrose mit der Jungfrau Maria beherrscht, und die farbigen Gläser in den Seitenfenstern bezahlten Familien aus dem Ort, während die Kirche gebaut wurde, sodass die Fenster ebenso eine Liste der ersten Villenbesitzer wie Schmuck sind. Im Inneren gibt es einen geschnitzten Kreuzweg und Statuen des heiligen Josef und der Jungfrau Maria. Eine eigene Pfarrei hatte sie nie: Sie ist Filialkirche der Pfarrei im nahen Jirny. 2004–2005 bekam sie neue Leitungen, beheizte Kirchenbänke und einen frischen Anstrich, und 2005 ersetzte endlich eine richtige Orgel das Harmonium, das bis dahin die Arbeit erledigt hatte.
+
+Neben der Kirche steht ein Denkmal mit einer eigenen kleinen Geschichte. Nach 1918 wurde hier ein Denkmal für die im Ersten Weltkrieg gefallenen Männer aus Klánovice errichtet. 1939 ordneten die Besatzungsbehörden seine Entfernung an. Am 28. Oktober 1945, dem ersten Unabhängigkeitstag nach dem Krieg, wurde es an derselben Stelle erneut eingeweiht, diesmal für die Opfer beider Kriege. 2018, zum hundertsten Jahrestag der Tschechoslowakei, wurde neben der Kirche eine Linde gepflanzt.
+
+🎁 Bonus: Bei all den Daten, die über diese Kirche festgehalten sind, fehlt ein Name. Niemand scheint zu wissen, wer sie entworfen hat. An die Familien, die die Fenster bezahlt haben, erinnert man sich besser als an den Architekten.`,
     },
   },
   {
@@ -31335,6 +33207,13 @@ Ne všichni byli spokojení. Šedivý řekl, že jeho větrací šachtu metra z 
 不是所有人都满意。谢迪维说，他80年代立在广场上的地铁通风井被拆了，石头也洗得太狠。喷泉上的签名重新变得清清楚楚时，他说那几个字是伪造的，不是他刻的。区政府则表示，从没下令改动签名。
 
 🎁 彩蛋：重新开放那天，建筑师把广场和教堂比作巴黎的圣心堂。本地人可没那么诗意：新的红色躺椅招来的抱怨最多，网上投票里大多数读者都不满意。至于戏水池里的孩子们，看样子一点意见都没有。`,
+      de: `Mitten auf dem Náměstí Jiřího z Poděbrad, vor Plečniks großer Kirche, steigt ein Block aus dunklem Granit in schweren Terrassen ab, und Wasser fließt darüber in ein Becken, in dem im Sommer Kinder planschen. Der Brunnen heißt Vereintes Europa, und geschaffen hat ihn ein Bildhauer unter dem Kommunismus, was ihm einen der optimistischeren Namen Prags beschert.
+
+Der Brunnen ist ein Werk des akademischen Bildhauers Petr Šedivý aus den frühen 1980er-Jahren; die in seine Signatur gemeißelte Jahreszahl lautet 1982. Kritiker nannten ihn eine brutalistische Masse, und jahrelang stand er trocken. Als der ganze Platz zwischen Januar 2024 und Juni 2026 nach Entwürfen von Pavla Melková und Miroslav Cikán umgebaut wurde, blieb der Brunnen erhalten und kehrte mit neuen Düsen, Sprühnebel, farbigem Licht und einem flachen Planschbecken zurück.
+
+Nicht alle waren zufrieden. Šedivý sagte, sein Lüftungsschacht der Metro aus den 1980er-Jahren, der auf dem Platz gestanden hatte, sei abgerissen und der Stein zu scharf gereinigt worden. Als die Signatur auf dem Brunnen frisch lesbar wieder auftauchte, nannte er die Schrift eine Fälschung, die nicht von ihm stamme. Der Bezirk erklärte, er habe keine Änderung der Signatur in Auftrag gegeben.
+
+🎁 Bonus: Bei der Wiedereröffnung verglich der Architekt den Platz und seine Kirche mit Sacré-Cœur in Paris. Die Einheimischen waren weniger lyrisch: Die meisten Beschwerden zogen die neuen roten Liegen auf sich, und in einer Online-Umfrage zeigte sich die Mehrheit der Leser unzufrieden. Die Kinder im Planschbecken hatten, soweit man erkennen konnte, überhaupt nichts einzuwenden.`,
     },
   },
   {
@@ -31420,6 +33299,13 @@ Kavárna si mezitím našla druhou kariéru. Od 80. let byla diskotékou, v dob�
 咖啡馆则另谋了出路。从20世纪80年代起，它成了迪斯科舞厅，最红的时候叫Face2Face，后来又叫过Kamikaze等名字。体育场本身在2000年被列为文化遗产，却还是因为年久失修，于2011年被拆除，只剩下咖啡馆和那座老看台，这也多亏了几个布拉格文化团体出面力保。2018年12月起，它改名Fuchs2，成了能容纳650人的俱乐部，名字取自它的建筑师。
 
 🎁 彩蛋：福克斯设计体育场是给冰球英雄的，设计咖啡馆是给看球的观众坐下歇脚的。结果活下来的偏偏是这栋让人坐着的楼，而如今人们来这儿，干的正好是相反的事。`,
+      de: `Willkommen im Fuchs2, einem kleinen weißen funktionalistischen Bau auf der Insel Štvanice, der den Riesen überlebt hat, dem er dienen sollte. Er begann als Café des berühmten Prager Winterstadions, war dann jahrzehntelang eine Disco und bietet heute elektronische und alternative Musik. Das Stadion ist weg. Das Café tanzt noch.
+
+Der Architekt war Josef Fuchs, einer der Planer des Messepalasts auf der anderen Flussseite in Holešovice. 1930 begann er mit einem Winterstadion für Štvanice, der ersten Arena der Tschechoslowakei mit Kunsteis. Das erste Spiel fand am 17. Januar 1931 statt, noch bevor der Bau überhaupt fertig war, und siebentausend Menschen kamen zum Zuschauen. Offiziell eröffnet wurde das Stadion im November 1932, zusammen mit seinem Café im selben klaren funktionalistischen Stil mit Flachdach. 1947 gewann die tschechoslowakische Nationalmannschaft auf diesem Eis ihren allerersten Weltmeistertitel. 1956 erhielt das Stadion ein Dach, 1959 richtete es seine letzte Meisterschaft aus und diente danach nur noch dem öffentlichen Eislaufen.
+
+Das Café fand derweil eine zweite Karriere. Ab den 1980er-Jahren war es eine Disco, zu ihren besten Zeiten als Face2Face bekannt und später unter Namen wie Kamikaze. Das Stadion selbst, im Jahr 2000 zum Kulturdenkmal erklärt, wurde 2011 wegen seines schlechten Zustands abgerissen, und nur das Cafégebäude mit der alten Tribüne überlebte, unter anderem dank Prager Kulturinitiativen, die dafür kämpften. Seit Dezember 2018 ist es das Fuchs2, ein Club für bis zu 650 Menschen, benannt nach dem Architekten.
+
+🎁 Bonus: Fuchs entwarf das Stadion für Eishockeyhelden und das Café für ihre Fans, doch überlebt hat ausgerechnet das Gebäude, in das man kam, um sich hinzusetzen. Heute kommt man her, um das Gegenteil zu tun.`,
     },
   },
   {
@@ -31459,6 +33345,13 @@ Skutečným pokladem lesa je dnes jeho stáří. Na centrální louce stojí tř
 这片林子今天真正的宝贝，是它的年纪。中央草地上立着三棵受保护的橡树，最大的一棵有四根主干，树龄约230年，树围6.75米。圣安娜小礼拜堂旁的四棵椴树，树龄约215年，据说是布拉格最老、最大的椴树。枯死、腐烂的木头在这里被刻意留在原地，养活了一群相当稀有的甲虫，稀有到可以拿来和博乌宾原始森林相比，其中有十种是受法律保护的。此外，这里还记录到了248种蝴蝶。
 
 🎁 彩蛋：伯爵种下这片林子，是为了让鸟死在里面。两个半世纪后，它受到保护，恰恰是为了让树能在这里安安静静、慢慢地死去，好让甲虫们受益。`,
+      de: `Willkommen in der Fasanerie Satalice, einem Stück alten Waldes am Nordrand Prags, das gepflanzt wurde, damit Adlige etwas zum Schießen hatten. Die Fasane sind längst fort. Die Bäume blieben, wurden riesig, und 1951 wurde der Ort zum allerersten Naturschutzgebiet Prags.
+
+Bis ins 18. Jahrhundert gab es hier überhaupt keinen Wald, nur nasse Wiesen und Felder. Etwa zwischen 1750 und 1786 ließ Graf Prokop Černín, Besitzer der benachbarten Herrschaft Vinoř, das Land mit Bäumen bepflanzen und als Fasanerie im französischen Stil anlegen. Jäger setzten Stachelbeersträucher als Deckung für die Vögel, und die Jagdgäste waren erlesen: Erzherzog Franz Ferdinand kam hierher, ebenso der junge Erzherzog Karl, später der letzte Kaiser aus dem Hause Habsburg. Eine lange Allee führt noch heute von hier zum Schlosspark von Vinoř, und ein 3,5 Kilometer langer Naturlehrpfad folgt ihr.
+
+Der wahre Schatz des Waldes ist heute sein Alter. Auf der zentralen Wiese stehen drei geschützte Eichen, die größte ein vierstämmiger Riese von etwa 230 Jahren mit einem Stammumfang von 6,75 Metern. Vier Linden bei der kleinen Kapelle der heiligen Anna, rund 215 Jahre alt, sollen die ältesten und größten Linden Prags sein. Totes und morsches Holz bleibt bewusst liegen, wo es hinfällt, und ernährt eine Käfergemeinschaft, die so selten ist, dass man sie mit dem Urwald am Boubín vergleicht, darunter zehn gesetzlich geschützte Käferarten, dazu kommen 248 nachgewiesene Schmetterlingsarten.
+
+🎁 Bonus: Der Graf pflanzte diesen Wald, damit darin Vögel sterben. Zweieinhalb Jahrhunderte später steht er genau deshalb unter Schutz, damit seine Bäume in Ruhe sterben können, langsam, zum Wohl der Käfer.`,
     },
   },
   {
@@ -31570,6 +33463,13 @@ Dnešní kaple pochází asi z roku 1730 a připisuje se Kiliánu Ignáci Dientz
 眼前这座礼拜堂大约建于1730年，一般认为出自基利安·伊格纳茨·丁岑霍费尔之手，布拉格好几座最宏伟的巴洛克教堂都是他设计的。哪怕尺寸这么小，也看得出他的手笔：长方形的正厅收在一个半圆形的后殿里，正面微微起伏，中间一段向前突出，四角立着石瓶，顶上是一座方塔，戴着洋葱形的圆顶，1737年又加高了一截。内部在1876年重新装修过，祭坛上的圣安娜画像出自约瑟夫·沃伊捷赫·赫利赫之手，他一生画了近300幅祭坛画，作家鲍日娜·聂姆佐娃最有名的那幅肖像也是他画的。礼拜堂至今仍属于维诺日教区，定期举行弥撒。
 
 🎁 彩蛋：编年史说伯爵夫人兑现了誓言。历史学家却没那么肯定，因为她1726年就去世了，比新礼拜堂落成还早了好几年。要么是别人替她还了愿，要么就是这位伯爵夫人比编年史写的还要虔诚。`,
+      de: `Willkommen bei der St.-Anna-Kapelle, einer kleinen Barockkapelle am Rand des Waldes von Satalice, die ihre Existenz, so erzählt man, einem Baby verdankt, das sich weigerte, das Ende einer Kutschfahrt abzuwarten.
+
+Laut der Pfarrchronik von Vinoř fuhr am 13. April 1689 die Gattin des Grafen Franz Anton von Sporck an dieser Stelle vorbei zum Familienschloss in Lysá nad Labem, als bei ihr die Wehen einsetzten. In Lysá kam sie nie an. Hier stand bereits eine kleine Kapelle der heiligen Anna, der Schutzpatronin der Mütter, die Geburt verlief gut, und die dankbare Gräfin gelobte, die Kapelle zu vergrößern. Das Kind, Anna Katharina von Sporck, wuchs heran und erbte die Güter der Familie.
+
+Die heutige Kapelle stammt aus der Zeit um 1730 und wird Kilian Ignaz Dientzenhofer zugeschrieben, dem Architekten einiger der prächtigsten Barockkirchen Prags. Selbst in diesem bescheidenen Maßstab zeigt sich seine Handschrift: ein rechteckiges Schiff mit runder Apsis, eine sanft geschwungene Fassade mit vorspringendem Mittelrisalit, steinerne Vasen an den Ecken und ein quadratischer Turm mit Zwiebelhaube, der 1737 erhöht wurde. Das Innere wurde 1876 umgestaltet, und das Altarbild der heiligen Anna stammt von Josef Vojtěch Hellich, einem Maler, der fast 300 Altarbilder schuf und auch das bekannteste Porträt der Schriftstellerin Božena Němcová. Die Kapelle gehört bis heute zur Pfarrei Vinoř, und es finden regelmäßig Gottesdienste statt.
+
+🎁 Bonus: Laut der Chronik hielt die Gräfin ihr Gelübde. Historiker sind sich weniger sicher, denn sie starb 1726, einige Jahre bevor die neue Kapelle gebaut wurde. Entweder hat jemand anderes das Gelübde erfüllt, oder die Gräfin war noch frömmer, als die Chronik behauptet.`,
     },
   },
   {
@@ -31772,6 +33672,13 @@ Sál se otevřel roku 2014 koncertem Nine Inch Nails a od té doby tu hráli Kin
 2014年，这里以九寸钉乐队的一场演唱会开张，此后国王深红、托托乐队、石器时代皇后都来演过。修复后的老厂房成了埃科诺米亚出版集团的新闻编辑部。它和周围几座建筑一起，最清楚地说明了卡林是怎样从一片被洪水淹过的工厂区，变成布拉格最时髦的地段之一的。
 
 🎁 彩蛋：波菲尔设计过上世纪80年代法国那些俏皮的后现代住宅区，还有巴塞罗那那座像一张巨大玻璃帆的W酒店。在这里，他拿到的却是一样更难得的东西：一座真正的工厂，带着真正的历史，而且甲方要求他把它留下来。`,
+      de: `Willkommen im Forum Karlín, wo eine alte Kesselfabrik einen gläsernen Anbau, einen katalanischen Architekten und eine Tonanlage bekommen hat. Die Halle, in der einst Dampfkessel für halb Mitteleuropa gebaut wurden, füllt sich heute für Rockkonzerte, Konferenzen und gelegentlich ein Galadinner. Derselbe Industrielärm, bessere Akustik.
+
+Ab 1908 wurden auf dem Gelände in der Pernerova-Straße Dampfkessel für die ganze österreichisch-ungarische Monarchie hergestellt, und das Werk wurde später Teil von ČKD, dem Maschinenbaukonzern, der Karlín und Libeň den größten Teil des 20. Jahrhunderts beherrschte. Als die Fabriken weggingen, stand die Kesselhalle wie ein großer Teil des Viertels jahrelang leer. 2011 begann der Bau des neuen Komplexes nach einem Entwurf des Büros von Ricardo Bofill: Die Backsteinhalle wurde restauriert, und daneben entstand ein neues achtgeschossiges Glasgebäude mit Büros und einem Mehrzweck-Konzertsaal für etwa 3.000 Menschen.
+
+Der Saal wurde 2014 mit einem Konzert von Nine Inch Nails eröffnet, und seither haben hier King Crimson, Toto und Queens of the Stone Age gespielt. In der restaurierten historischen Halle zog der Newsroom des Verlags Economia ein. Zusammen mit seinen Nachbarn ist das Forum eines der deutlichsten Beispiele dafür, wie Karlín vom überfluteten Fabrikviertel zu einer der angesagtesten Adressen Prags wurde.
+
+🎁 Bonus: Bofill war der Architekt hinter den verspielten postmodernen Wohnanlagen im Frankreich der 1980er-Jahre und hinter dem W Hotel in Barcelona, das wie ein riesiges gläsernes Segel aussieht. Hier bekam er etwas Selteneres: eine echte Fabrik mit echter Geschichte, die er erhalten sollte.`,
     },
   },
   {
@@ -31807,6 +33714,13 @@ Budova byla otevřena 1. května 1911 jako karlínský Národní dům, společen
 1938年，捷克斯洛伐克广播电台买下了这栋楼，但先用上的却是德国人：占领期间，波希米亚帝国广播台就在这里播音。战后电台才正式搬进来，50年代把大厅和沙龙都改成了录音棚。原先舞厅的位置成了A号录音棚，大到能装下一整支交响乐团，专门录古典音乐和电影配乐。2002年的洪水把一楼淹到将近一米深，各台只好在维诺赫拉迪的电台总部播了293天，修复时，这栋楼也被恢复得更接近原貌。
 
 🎁 彩蛋：在啤酒窖里成立的那个党，后来统治了这个国家四十多年。而后来搬进同一栋楼的广播电台，在1968年8月一直在播音反对苏联入侵，正是那次入侵让这个党继续坐稳了江山。`,
+      de: `Willkommen im Karlíner Sitz des Tschechischen Rundfunks, wo der Regionalsender für Mittelböhmen aus einem Gebäude sendet, das zum Tanzen gebaut wurde. Hinter der Jugendstilfassade liegen Aufnahmestudios, eine Redaktion und im Keller der Raum, in dem die Kommunistische Partei der Tschechoslowakei geboren wurde. Nicht schlecht für eine ehemalige Kneipe.
+
+Das Gebäude wurde am 1. Mai 1911 als Karlíner Národní dům eröffnet, als gesellschaftlicher Mittelpunkt eines Ortes, der erst kurz zuvor zur Stadt erhoben worden war. Josef Sakař entwarf es, und es hatte ein Restaurant und ein Café mit einem großen Garten für etwa 2.000 Gäste, oben einen Ballsaal mit Bühne und unten eine Weinstube und einen Bierkeller. Im Mai 1921 tagte hier der Gründungsparteitag der Kommunistischen Partei der Tschechoslowakei, weshalb das Haus später in jeder offiziellen Parteigeschichte auftauchte.
+
+Der Tschechoslowakische Rundfunk kaufte das Haus 1938, doch zuerst kamen die Deutschen zum Zug: Während der Besatzung sendete von hier der Reichssender Böhmen. Nach dem Krieg zog der Rundfunk richtig ein, und in den 1950er-Jahren wurden die Säle und Salons zu Studios. Studio A, wo früher der Ballsaal war, ist groß genug für ein ganzes Symphonieorchester und dient für klassische Musik und Filmmusik. Das Hochwasser von 2002 setzte das Erdgeschoss fast einen Meter unter Wasser, und 293 Tage lang sendeten die Programme aus dem Hauptgebäude des Rundfunks in Vinohrady, bevor das Haus repariert und seinem ursprünglichen Aussehen wieder angenähert wurde.
+
+🎁 Bonus: Die in einem Bierkeller gegründete Partei regierte das Land danach über vierzig Jahre lang. Der Rundfunk, der später in dasselbe Haus zog, verbrachte den August 1968 damit, gegen die sowjetische Invasion anzusenden, die diese Partei an der Macht hielt.`,
     },
   },
   {
@@ -31842,6 +33756,13 @@ Jméno má po Josefu Kejřovi, který mlýn převzal roku 1912 a od roku 1917 ho
 磨坊的名字来自约瑟夫·凯日。他1912年接手磨坊，1917年成为业主。20年代中期，他把磨坊加高了一层，装上水轮机，1926年又在大门旁盖了一座圆形立体主义风格的别墅。50年代，磨坊丢了营生，成了仓库，猎户座巧克力厂也在这里存过货。2006年它被列为文物，2007到2009年间，整片院子改建成了公寓：老房子修复保留，又新盖了四栋。
 
 🎁 彩蛋：1911年，基诺法电影公司在这里拍了一部纪录短片，拍的是凯日一家和磨坊工人们站在院子里。片子保存在国家电影档案馆，所以这是布拉格少数几座还能看到它当年开工样子的磨坊之一。`,
+      de: `Willkommen in der Kejř-Mühle an der Rokytka, einer Mühle, die von Kriegen, Hochwassern und einer Schokoladenfabrik zermahlen wurde und heute nur noch Anwohner auf Parkplatzsuche ertragen muss. Hinter einem barocken Tor stehen Mühlengebäude, Speicher und Villa, alle viel älter als die Wohnungen ringsum.
+
+Die Mühle wird 1550 zum ersten Mal erwähnt und gehörte die längste Zeit den Kreuzherren mit dem Roten Stern, denen Hloubětín gehörte und die die Mühle verpachteten, meist an Adlige. 1622 hatte sie drei Wasserräder und ein Stampfwerk. Der Dreißigjährige Krieg brannte sie nieder; wiederaufgebaut wurde sie nach 1679, vor allem nach 1713, als der Orden die Pacht ablöste und die Mühle bis 1730 selbst betrieb. Der Schlussstein des Tores trägt die Jahreszahl 1718.
+
+Ihren Namen hat sie von Josef Kejř, der die Mühle 1912 übernahm und ab 1917 besaß. Mitte der 1920er Jahre stockte er die Mühle um ein Geschoss auf, baute eine Turbine ein und errichtete 1926 neben dem Tor eine rondokubistische Villa. In den 1950er Jahren verlor die Mühle ihr Gewerbe und wurde zum Lager, unter anderem für die Schokoladenfabrik Orion. 2006 wurde sie zum Kulturdenkmal erklärt, und zwischen 2007 und 2009 baute man die Anlage zu Wohnungen um: Die alten Gebäude wurden restauriert, vier neue kamen hinzu.
+
+🎁 Bonus: 1911 drehte die Filmgesellschaft Kinofa hier einen kurzen Dokumentarfilm, der die Familie Kejř und die Mühlenarbeiter im Hof zeigt. Er ist im Nationalen Filmarchiv erhalten, und so ist dies eine der wenigen Prager Mühlen, die man sich noch bei der Arbeit ansehen kann.`,
     },
   },
   {
@@ -31919,6 +33840,13 @@ Dnešní velikosti, skoro 14 000 metrů čtverečních, dosáhl ostrov v letech 
 1911年到1921年修建斯米霍夫船闸时，旁边一座小岛的一部分被并了进来，小岛这才长到今天将近一万四千平方米的大小。1928年，岛上立起了约瑟夫·瓦茨拉夫·佩卡雷克雕的伏尔塔瓦河像。1948年这里建了儿童游乐场，1961年小岛正式改名为儿童岛。2002年和2013年的洪水两次把它冲得一塌糊涂，第二次之后它关了好几年，直到2018年6月1日儿童节才重新开放。
 
 🎁 彩蛋：每年万灵节前，伏尔塔瓦人协会都会在岛上为在捷克河流中溺亡的人献上花圈，这个传统1934年起就在这里举行。现在这座人行桥建于1939年，桥墩原本是为一座始终没建成的公路桥准备的。`,
+      de: `Die Kinderinsel ist ein Streifen Land in der Moldau vor Smíchov, der Schaukeln, Rutschen und einem Skatepark gehört. Bevor die Kinder sie übernahmen, gehörte sie Rittern, Tuchbleichern, Anwälten und dem Staat, und sie verschwand immer wieder, wann immer dem Fluss danach war.
+
+Die Insel wird 1355 erstmals erwähnt, und Hochwasser spülten sie mehr als einmal fort. Bis ins 18. Jahrhundert hieß sie Malteserinsel, nach ihren Besitzern, den Malteserrittern von der nahen Kleinseite. Spätere Besitzer bleichten hier Tuch, und unter den Namen, die sie trug, war auch Judeninsel. 1874 kauften sie die beiden Anwälte Josef Malina und Matouš Fučík, bauten eine Hochwassermauer, einen eisernen Steg und eine Natureisbahn und machten sie zum ersten Ort in Smíchov, der von elektrischen Lampen beleuchtet wurde. Ab 1883 hatte hier ein Radfahrerverein seinen Sitz, und ab 1887 fand auf der Insel der Philipp-und-Jakob-Jahrmarkt statt.
+
+Ihre heutige Größe von fast 14.000 Quadratmetern erreichte die Insel zwischen 1911 und 1921, als die Schleuse von Smíchov gebaut und ein Teil einer Nachbarinsel angeschlossen wurde. 1928 bekam sie eine Statue der Moldau von Josef Václav Pekárek. 1948 eröffnete ein Spielplatz, und 1961 erhielt die Insel offiziell den Namen Kinderinsel. Die Hochwasser von 2002 und 2013 verwüsteten sie zweimal, und nach dem zweiten blieb sie jahrelang geschlossen, bis sie am 1. Juni 2018, dem Kindertag, wieder öffnete.
+
+🎁 Bonus: Jedes Jahr vor Allerseelen legt der Verein Vltavan auf der Insel Kränze für die Menschen nieder, die in tschechischen Flüssen ertrunken sind, eine Tradition, die hier seit 1934 gepflegt wird. Der heutige Steg von 1939 steht auf Pfeilern, die für eine Straßenbrücke gebaut wurden, die nie fertig wurde.`,
     },
   },
   {
@@ -32031,6 +33959,13 @@ Ne každého si získali. Roku 2003 je výtvarník Milan Knížák, tehdy ředit
 并不是人人都买账。2003年，时任国家美术馆馆长的艺术家米兰·克尼扎克和美术学院的学生们公开批评它是媚俗之作。路人大多没理会这场争论，照样坐在喷泉边上歇脚。
 
 🎁 彩蛋：等级剧院门前那件空荡荡的连帽斗篷《骑士长》也是安娜·赫罗米的作品，是为莫扎特《唐璜》首演的那座剧院做的。这两件作品在别的城市也立着复制品，所以这几位乐手在国外还有亲戚。`,
+      de: `Im Park auf dem Senovážné náměstí stehen vier bronzene Musikanten um einen runden Steinbrunnen und spielen für die Tauben, für Büroangestellte in der Mittagspause und für alle, die auf die Straßenbahn warten. Sie machen nie Pause, gehen nie mit dem Hut herum und spielen schon seit 2002.
+
+Die Figuren stammen von Anna Chromy, einer 1940 in Český Krumlov geborenen Bildhauerin, die nach 1945 in Österreich aufwuchs und später vor allem in Italien und Frankreich arbeitete. Sie schenkte sie Prag kostenlos, und der Architekt Jan Wagner entwarf den Brunnen, auf dem sie stehen. Bis dahin hatte der Platz weder eine Skulptur noch einen Brunnen. Die Musikanten mit Mandoline, Flöte, Geige und Trompete stehen auf Sandsteinsockeln. Die Bildhauerin nannte die Gruppe auch Musik der Flüsse und benannte die vier nach Ganges, Amazonas, Donau und Mississippi, dazu eine Tänzerin für den Nil. Die Bronze war ursprünglich farbig, doch Wetter und Abgase haben sie inzwischen grün gefärbt.
+
+Nicht alle waren begeistert. 2003 bezeichneten der Künstler Milan Knížák, damals Direktor der Nationalgalerie, und Studenten der Akademie der Bildenden Künste die Gruppe öffentlich als Kitsch. Die Passanten ignorierten die Debatte größtenteils und setzten sich weiter auf den Brunnenrand.
+
+🎁 Bonus: Von Anna Chromy stammt auch der leere Kapuzenmantel vor dem Ständetheater, „Il Commendatore“, geschaffen für das Theater, in dem Mozarts Don Giovanni uraufgeführt wurde. Abgüsse beider Werke stehen in mehreren anderen Städten, diese Musikanten haben also Verwandte im Ausland.`,
     },
   },
   {
@@ -32101,6 +34036,13 @@ Otevřel se v březnu 1939, jen pár dní poté, co 15. března vstoupila do Pra
 它在1939年3月开业，就在德军3月15日开进布拉格的几天之后。此后它熬过了占领、熬过了共产党时期的国有化，也赶上了1989年后的购物热潮。2017年开始的一次精心修复让玻璃正面恢复了原样，这栋楼也是受保护的文物建筑。
 
 🎁 彩蛋：这家百货还有个虚构的姐妹。Nova电视台的剧集《金天鹅》就以一家照着它设计的百货商店为背景，只不过把开业典礼挪到了占领前夜，大概是因为占领三天后才开张，就连电视剧都嫌太丧气。`,
+      de: `In der Straße Na Poříčí dreht sich seit 1939 ein acht Meter langer Neonschwan auf dem Dach eines gläsernen Kaufhauses, und damit ist er die älteste Leuchtreklame Prags. Das Kaufhaus öffnete im ungefähr schlechtesten denkbaren Moment und hat seither unter jedem Regime weiterverkauft.
+
+In den 1930er-Jahren kaufte Jaroslav Brouk von der Kaufhauskette Brouk a Babka hier das alte Gasthaus mit Brauerei U Podušků. Seine Gebäude waren nach einer Schwanenfigur an der Fassade als „Weißer Schwan“ bekannt, und der Name ging auf das neue Kaufhaus über. Die Architekten Josef Kittrich und Josef Hrubý entwarfen es als reinen funktionalistischen Block mit elf Geschossen, sechs davon für den Verkauf. Die Straßenfront ist ein einziges riesiges Fenster aus 180 Scheiben silbergrauen Glases, etwa 33 mal 18 Meter, damals die größte verglaste Fläche Mitteleuropas. Es hatte die erste Rolltreppe Prags und war das größte und modernste Kaufhaus in Mittel- und Osteuropa.
+
+Eröffnet wurde es im März 1939, nur wenige Tage nachdem die deutsche Armee am 15. März in Prag einmarschiert war. Es verkaufte weiter während der Besatzung, nach der Verstaatlichung unter den Kommunisten und im Kaufrausch nach 1989. Eine sorgfältige Rekonstruktion ab 2017 stellte die Glasfront wieder her, und das Gebäude ist ein geschütztes Kulturdenkmal.
+
+🎁 Bonus: Das Kaufhaus hat eine fiktive Schwester. Die Serie „Zlatá labuť“ (Der goldene Schwan) des Senders TV Nova spielt in einem Kaufhaus nach diesem Vorbild, verlegt die feierliche Eröffnung aber auf den Vorabend der Besatzung, vermutlich weil drei Tage danach selbst fürs Fernsehen zu trostlos gewesen wäre.`,
     },
   },
   {
@@ -32136,6 +34078,13 @@ Po roce 1945 palác připadl ministerstvu výživy. Roku 1968 tu zasedalo Národ
 1945年以后，宫殿归了营养部。1968年国民议会在这里开会，八月入侵之后，一些议员甚至在楼里住过一阵。1989年后，它到了投资与邮政银行手里，银行在1991到1992年间把它改建了一遍；2000年银行倒闭时，警察跟着法院指派的管理人一起进了楼。又换过几任主人、搁浅过几次酒店计划之后，奥地利开发商UBM完成了改造。2022年3月，安达仕布拉格酒店在这里开业，这是凯悦集团在捷克的第一家酒店，原有的窗户、门、灰泥装饰和壁炉都保留了下来。
 
 🎁 彩蛋：门前这座广场的名字跟糖无关，而是跟干草有关。塞诺瓦日内广场的意思是“干草秤广场”，因为这里从前立着一台称干草的秤。`,
+      de: `Am Senovážné náměstí steht ein prächtiger steinerner Palast, gebaut nicht für einen Fürsten, sondern für die Zuckerrübe. Bezahlt haben ihn die böhmischen Zuckerfabriken, später beherbergte er ein Ministerium, für ein paar dramatische Tage ein Parlament und eine Bank, die zusammenbrach, und heute ist er ein Fünf-Sterne-Hotel.
+
+Im 19. Jahrhundert war Rübenzucker eines der großen Geschäfte der böhmischen Länder, und 1861 schlossen sich weit über zweihundert Zuckerfabriken zu einem Verband zusammen, der zugleich ihre Versicherung war. Zwischen 1912 und 1916 baute sich der Verband diesen Sitz nach Entwürfen von Josef Zasche, dem deutschböhmischen Architekten, der später auch am Palais Adria mitwirkte. Der Stil ist ein strenger, monumentaler Spätklassizismus mit einem Hauch Geometrie, und die Fassade ist schwer von Reliefs und Figuren; mehrere Quellen nennen als Bildhauer Franz Metzner, andere bezeichnen den Urheber als unbekannt.
+
+Nach 1945 wurde das Palais der Zuckerindustrie zum Ernährungsministerium. 1968 tagte hier die Nationalversammlung, und nach der Invasion im August wohnten einige Abgeordnete sogar eine Zeit lang im Gebäude. Nach 1989 ging es an die Investiční a poštovní banka, die es 1991–1992 umbaute; als diese Bank im Jahr 2000 zusammenbrach, rückte die Polizei mit einem gerichtlich bestellten Verwalter an. Mehrere Eigentümer und Hotelpläne später vollendete der österreichische Projektentwickler UBM den Umbau, und im März 2022 eröffnete hier das Andaz Prague als erstes Hyatt-Hotel in Tschechien, mit den originalen Fenstern, Türen, Stuckdecken und Kaminen.
+
+🎁 Bonus: Der Platz davor ist nach Heu benannt, nicht nach Zucker: Senovážné náměstí bedeutet Heumarktplatz, nach der Heuwaage, die hier einst stand.`,
     },
   },
   {
@@ -32250,6 +34199,13 @@ Kolem pilíře stojí čtyři menší dívky, které představují hlavní pří
 石柱四面各站着一个小一些的姑娘，代表伏尔塔瓦河的四条主要支流。北面是奥塔瓦河，她在淘金，因为几百年来人们一直在这条河里淘金。东面的萨扎瓦河手里拿着一条鱼，南面的卢日尼采河捧着一束花，西面的贝龙卡河拿着一个齿轮，代表河岸上的磨坊和锻锤作坊。整组雕像自1964年起就是受保护的文化古迹。
 
 🎁 彩蛋：布拉格的“伏尔塔瓦”可不止这一位。最老的是“特雷兹卡”，瓦茨拉夫·普拉赫纳1812年做的喷泉人像，立在克拉姆-加拉斯宫的壁龛里；国家博物馆的坡道上还斜倚着一位；拉迪斯拉夫·诺瓦克的高大砂岩像则守着波多利水厂。只有眼前这一位，是真正站在河里的。`,
+      de: `Auf der Spitze der Insel an der Smíchover Schleuse tanzt ein bronzenes Mädchen auf einem Granitpfeiler, nackt, mit einem langen Stoffstreifen, der hinter ihr herweht. Sie ist die Moldau selbst, und sie hat sich einen guten Platz ausgesucht: Der Fluss, für den sie steht, fließt zu beiden Seiten an ihr vorbei, und sie hat den besten Blick auf das Nationaltheater in der ganzen Stadt.
+
+Die Statue schuf 1916 der Bildhauer Josef Václav Pekárek, zusammen mit dem Architekten František Sander und dem Steinmetz Palouš, in den Jahren, als die Smíchover Schleuse gebaut und die Insel um sie herum umgestaltet wurde. Aufgestellt wurde sie erst 1927. Die Bronzefigur ist etwa 2,8 Meter hoch und steht auf einem Granitobelisken, zu ihren Füßen ein Anker. Sie blickt zur Legionenbrücke und über die Schützeninsel hinweg zum Theater.
+
+Rund um den Pfeiler stehen vier kleinere Mädchen für die wichtigsten Nebenflüsse der Moldau, auf jeder Seite eines. Im Norden wäscht die Otava Gold, denn aus diesem Fluss wurde jahrhundertelang Gold gewaschen. Im Osten hält die Sázava einen Fisch, im Süden trägt die Lužnice einen Blumenstrauß, und im Westen hält die Berounka ein Zahnrad, für die Mühlen und Eisenhütten an ihren Ufern. Die ganze Gruppe steht seit 1964 als Kulturdenkmal unter Schutz.
+
+🎁 Bonus: Prag hat mehr als eine Moldau. Die älteste ist die Terezka, eine Brunnenfigur von Václav Prachner aus dem Jahr 1812 in einer Nische des Palais Clam-Gallas; eine weitere lagert auf der Rampe des Nationalmuseums, und eine hohe aus Sandstein von Ladislav Novák bewacht das Wasserwerk Podolí. Diese hier ist die einzige, die im Fluss selbst steht.`,
     },
   },
   {
@@ -32348,6 +34304,11 @@ Model vznikl pro nevidomé a slabozraké, aby si mohli ohmatat tvar stavby, na k
 这座模型是为盲人和视力不好的人做的，让他们能用手感受到一座平时只能用眼睛看的建筑的形状。它是布拉格城市扶轮社“触摸布拉格历史”项目的第一件作品，灵感来自欧洲其他城市类似的触摸模型，2020年代初安放在这里。城堡里面的洛布科维茨宫还有一座一模一样的复制品。对看得见的游客来说，它也是一张地图：站在岛上就能望见河对岸山上真正的城堡，再在模型上找出每一部分各在哪里。
 
 🎁 彩蛋：城堡模型大受欢迎，扶轮社又做了第二座。2024年6月，老城市政厅背后的小公园里揭幕了一座圆形青铜的老城广场模型，直径一米，比例1:330，上面有约两百栋房子、三座教堂，还有带天文钟的老市政厅。`,
+      de: `An der Spitze der Slawischen Insel, gleich hinter dem Palais Žofín, passt die ganze Prager Burg auf einen Sockel in etwa Hüfthöhe. Es ist ein maßstabsgetreues Modell, und anders als fast alles andere in dieser Museumsstadt soll man es anfassen: mit dem Finger über die Dächer fahren, über die Türme des Veitsdoms und die lange Reihe der Paläste entlang.
+
+Das Tastmodell der Prager Burg wurde für blinde und sehbehinderte Menschen geschaffen, damit sie die Form eines Bauwerks ertasten können, das man sonst nur anschauen kann. Es ist das erste Stück von „Touch Prague's History“, einem Projekt des Rotary Clubs Praha City nach dem Vorbild ähnlicher Tastmodelle in anderen europäischen Städten, und wurde Anfang der 2020er-Jahre hier aufgestellt. Eine identische Kopie steht in der Burg selbst, im Lobkowicz-Palais. Für sehende Besucher funktioniert es wie eine Karte: Von der Insel sieht man die echte Burg oben auf dem Hügel jenseits des Flusses und kann auf dem Modell ausmachen, wo welcher Teil liegt.
+
+🎁 Bonus: Das Burgmodell war ein solcher Erfolg, dass der Club ein zweites anfertigen ließ. Im Juni 2024 wurde im kleinen Park hinter dem Altstädter Rathaus ein rundes Bronzemodell des Altstädter Rings enthüllt, einen Meter im Durchmesser, im Maßstab 1:330, mit etwa zweihundert Häusern, drei Kirchen und dem Altstädter Rathaus samt astronomischer Uhr.`,
     },
   },
   {
@@ -32559,6 +34520,13 @@ Koncem 18. století se palác stal místem učenců: roku 1770 tu vznikla soukro
 18世纪后期，这里成了学者聚会的地方：1770年，一个私人学会在这里成立，后来发展成了王家波希米亚科学会；再往后，博物学家卡什帕尔·什切尔恩贝格把捷克民族复兴的一批人聚在身边，国家博物馆的设想，就是从这个圈子里来的。
 
 🎁 彩蛋：1541年以后，起火的这块地皮被当成了凶宅，很长时间都没人敢买。直到一百多年后，什切尔恩贝格家才拿定主意：广场上的好地段，沾点晦气也值。`,
+      de: `Ein stattlicher Barockpalast mit einer Reihe von Arkaden an der oberen Seite des Malostranské náměstí, heute Teil des tschechischen Parlaments. Man verwechselt ihn leicht mit dem anderen Palais Sternberg oben bei den Burgtoren, und nur wenige Passanten wissen, dass genau an dieser Stelle der schlimmste Brand der Prager Geschichte ausbrach.
+
+Am 2. Juni 1541 brach am Küchenschornstein eines Hauses namens Na Baště Feuer aus, das hier stand und Ludvík von Gutštejn gehörte. Binnen zwei Stunden hatte es zwei Drittel der Kleinseite, einen großen Teil des Hradschin und die Prager Burg verzehrt, und mit der Burg die Landtafeln, das Register des adligen Grundbesitzes im Königreich. Auf den alten gotischen Mauern entstanden später zwei Renaissancehäuser. 1664 kaufte Graf Ulrich Adolf Wratislaw von Sternberg das abgebrannte Grundstück, danach auch das Nachbarhaus, und zwischen 1703 und 1719 vereinte sein Erbe Franz Damian beide zum heutigen Palais, höchstwahrscheinlich nach einem Entwurf von Giovanni Battista Alliprandi. Die Fassade trägt noch immer ein barockes Gemälde der Krönung Mariens und das Sternberg-Wappen mit der Kette des Ordens vom Goldenen Vlies.
+
+Im späten 18. Jahrhundert wurde das Palais zum Treffpunkt der Gelehrten: 1770 wurde hier eine private gelehrte Gesellschaft gegründet, aus der die Königlich Böhmische Gesellschaft der Wissenschaften hervorging, und später scharte der Naturforscher Kaspar von Sternberg die Männer der tschechischen nationalen Wiedergeburt um sich, ein Kreis, aus dem die Idee eines Nationalmuseums erwuchs.
+
+🎁 Bonus: Nach 1541 galt das Grundstück, auf dem der Brand begonnen hatte, als verflucht, und es fand lange keinen Käufer. Erst die Sternbergs entschieden über ein Jahrhundert später, dass eine gute Adresse am Platz ein bisschen Pech wert ist.`,
     },
   },
   {
@@ -32594,6 +34562,13 @@ Věž je vysoká asi 26 metrů, zdi má silné až tři metry a je jedinou úpln
 塔高约26米，墙最厚处有3米，是城堡原有的罗马式防御工事里，唯一一座完整保存下来的塔楼。
 
 🎁 彩蛋：如今黑塔不对游客开放，里面存放着布拉格城堡出土的考古文物，某种意义上，它算是城堡的阁楼。`,
+      de: `Ein quadratischer, stämmiger Steinturm am Ostende der Prager Burg, genau dort, wo die Alte Schlossstiege von der Kleinseite heraufkommt. Er ist der älteste erhaltene Teil der Burgbefestigung, und seinen Namen verdankt er nichts Finsterem, sondern Ruß: Beim großen Brand von 1541 brannte er nicht ab, er wurde nur schwarz.
+
+Gebaut wurde er wahrscheinlich bald nach 1135, als Herzog Soběslav I. seinen Sitz vom Wyschehrad zurück auf die Burg verlegte und sie mit steinernen Mauern umgab. Er war einer von drei ähnlichen Türmen, die die Tore bewachten; sein eigenes Tor wurde im 13. Jahrhundert zugemauert, und fortan diente er als Wehrturm mit einem Wächter im obersten Geschoss. Unter Karl IV. wurde sein Pyramidendach mit vergoldetem Blei gedeckt, und die Leute nannten ihn den Goldenen Turm. Nachdem ihn 1538 ein Blitz in Brand gesetzt hatte, wurde der Raum im ersten Stock wohl zum Gefängnis umgebaut, und drei Jahre später schwärzte der große Brand von 1541 seine Mauern endgültig. 1547, nach dem gescheiterten Aufstand der böhmischen Stände gegen Ferdinand I., wurden mehr als sechshundert Menschen verhaftet, und einige von ihnen landeten hier, darunter der Altstädter Kanzler Sixt von Ottersdorf, der später seine eigene Geschichte jener zwei unruhigen Jahre schrieb.
+
+Der Turm ist etwa 26 Meter hoch, seine Mauern sind bis zu drei Meter dick, und er ist der einzige Turm der ursprünglichen romanischen Befestigung, der vollständig erhalten ist.
+
+🎁 Bonus: Heute ist der Schwarze Turm für Besucher geschlossen. Er dient als Depot für archäologische Funde von der Prager Burg und ist damit gewissermaßen der Dachboden der Burg.`,
     },
   },
   {
@@ -32629,6 +34604,13 @@ Uvnitř byla v přízemí mučírna, ze které vedla šachta do dolního vězen�
 塔里的底层是刑讯室，一条竖井通到下面的牢房，再往下，还有一个饿死犯人的地牢。上面几层还留着当年的炉子和彩绘天花板，墙上满是16、17世纪囚犯留下的字迹和涂画。
 
 🎁 彩蛋：这座被叫了四百多年“白塔”的塔，名字其实是借来的；真正的老白塔在城堡另一头，早就不在了。`,
+      de: `Ein hoher, hufeisenförmiger Turm in der Nordmauer der Prager Burg, am Ende des Goldenen Gässchens zwischen dem Daliborturm und der Mihulka. Besucher schlendern an den winzigen bunten Häuschen vorbei auf ihn zu, ohne sich viel dabei zu denken, doch lange Zeit hielt die Burg hier ihre Staatsgefangenen, und selbst sein Name ist aus zweiter Hand.
+
+Erbaut wurde er nach 1486, als Wladislaw II. die Nordseite der Burg befestigen ließ, wahrscheinlich durch seinen Baumeister Benedikt Ried, und 1522 bekam er ein weiteres Geschoss mit dünneren Mauern. 1586 und 1587 wurde er zum Gefängnis umgebaut und erbte den Namen des alten romanischen Weißen Turms am Westtor der Burg, der bis dahin als Gefängnis gedient hatte. Sein finsterstes Kapitel kam nach der Schlacht am Weißen Berg: 1621 wurden hier führende Adelige und Bürger der besiegten Stände eingesperrt, unter ihnen Wilhelm der Ältere von Lobkowitz, Václav Budovec und Diviš Černín. Einer von ihnen, Martin Fruwein, versuchte durch eine Dachgaube aufs Dach zu entkommen und stürzte in den Hirschgraben hinab; das Urteil wurde dennoch an seinem Leichnam vollstreckt.
+
+Im Erdgeschoss lag eine Folterkammer, von der ein Schacht hinab in ein unteres Gefängnis führte und darunter in ein Verlies für jene, die man verhungern ließ. Die oberen Geschosse bewahren ihren ursprünglichen Ofen und eine bemalte Decke, und ihre Wände sind mit Inschriften und Zeichnungen von Gefangenen des 16. und 17. Jahrhunderts bedeckt.
+
+🎁 Bonus: Der Turm, der seit über vier Jahrhunderten Weißer Turm heißt, hat sich den Namen nur geborgt; der ursprüngliche Weiße Turm auf der anderen Seite der Burg ist längst verschwunden.`,
     },
   },
   {
@@ -32695,6 +34677,13 @@ Od poloviny 19. století v ní sídlila Malostranská beseda, vlastenecký spole
 19世纪中叶起，一个叫“小城议事会”的爱国社团在这里落脚，还开了一家酒馆，楼的名字就是这么来的。19世纪20年代，两座小塔因为不安全被拆掉了；2006至2009年一场漫长的修缮之后，又照着1743年的一幅版画重新立了起来。2024年起，它被列为国家文化遗产。
 
 🎁 彩蛋：1784年以后清理楼房时，人们在地下室里发现了一整座人文主义藏书室，它原本属于弗热索维采的瓦茨拉夫·弗热索维茨。`,
+      de: `Ein stattliches Gebäude mit Arkaden und zwei Türmchen an der Ostseite des Malostranské náměstí. Heute beherbergt es einen Konzertsaal, ein Restaurant und ein Café, doch jahrhundertelang war es das Rathaus der Kleinseite, und 1575 saßen die protestantischen Stände Böhmens in seinem Ratssaal und schrieben ihren gemeinsamen Glauben nieder.
+
+Ein Rathaus hatte die Kleinseite spätestens seit 1407, doch dieses erste brannte nieder, als die Hussiten im November 1419 angriffen. 1478 kauften die Bürger dieses Grundstück und errichteten in weniger als zwei Jahren ein gotisches Rathaus; zwei seiner Keller, einst das Stadtgefängnis, sind bis heute erhalten. Ein Brand im Jahr 1503 beschädigte es schwer, doch der große Brand von 1541 verschonte es; tatsächlich waren es zwei Dachdecker auf seinem Dach, die dieses Feuer als Erste bemerkten. 1575 entstand in seinem Ratssaal die Böhmische Konfession, das gemeinsame Glaubensbekenntnis der Neuutraquisten, Lutheraner und Brüder, und eine Bronzetafel erinnert daran. Zwischen 1617 und 1622 wurde das Gebäude unter Giovanni Battista Bossi in seine heutige spätrenaissancezeitliche bis frühbarocke Gestalt umgebaut, und 1648 plünderten es schwedische Soldaten, noch bevor es überhaupt fertig war. Als die Prager Städte 1784 vereinigt wurden, zog der Stadtrat ins Altstädter Rathaus, und das Gebäude verlor seinen Zweck.
+
+Ab der Mitte des 19. Jahrhunderts war hier die Malostranská beseda zu Hause, ein patriotischer Gesellschaftsverein mit Wirtshaus, der dem Gebäude seinen heutigen Namen gab. In den 1820er-Jahren wurden seine Türme aus Sicherheitsgründen abgetragen; nach einer langen Renovierung 2006 bis 2009 wurden sie nach einem Stich von 1743 wieder aufgebaut. Seit 2024 ist es ein nationales Kulturdenkmal.
+
+🎁 Bonus: Beim Ausräumen nach 1784 entdeckte man im Keller des Gebäudes eine komplette humanistische Bibliothek, die Václav Vřesovec von Vřesovice gehört hatte.`,
     },
   },
   // Royal Garden (2026-10-18, coordinates from the user). Sources:
@@ -32788,6 +34777,13 @@ Doma to byla těžká léta. Roku 1611 mu zemřel malý syn a pak i manželka. P
 家里的日子却很难熬。1611年，他年幼的儿子去世，接着妻子也走了。1612年鲁道夫去世后，开普勒离开了布拉格。他只回来过一次，是在1627年，把鲁道夫当年下令编纂、以鲁道夫命名的行星星表，呈给了斐迪南二世皇帝。
 
 🎁 彩蛋：内院里有一座小喷泉，是一个由金属圆环组成的球，2002年由雕塑家科拉日斯基和查理大学数学物理学院的学生一起做的。2009到2017年，院子里还开过一家小小的开普勒博物馆，现在已经关了，所以今天最稳妥能看到的，就是街上那块纪念牌。`,
+      de: `In der belebten Karlova-Straße zwischen Karlsbrücke und Altstädter Ring strömen die Massen an einem Haus mit einer großen Bronzetafel vorbei, bei der kaum jemand stehen bleibt, um sie zu lesen. Von 1607 bis 1612 wohnte hier Johannes Kepler, ein kurzsichtiger Mathematiker, der herausfand, wie sich die Planeten bewegen.
+
+Kepler kam 1600 als Assistent des dänischen Astronomen Tycho Brahe an den Hof Rudolfs II. nach Prag. Als Tycho im Jahr darauf starb, erbte Kepler sein Amt als kaiserlicher Mathematiker und, wichtiger noch, dessen jahrelange präzise Planetenbeobachtungen. 1607 zog er mit seiner Familie in das Haus zur Französischen Krone, und hier bereitete er die 1609 erschienene Astronomia nova vor, das Buch, in dem er die ersten beiden seiner Gesetze darlegte: Die Planeten umlaufen die Sonne nicht auf Kreisen, sondern auf Ellipsen, und sie bewegen sich umso schneller, je näher sie ihr sind. Um die Rechnungen zu bezahlen, stellte er auch Horoskope, für den Kaiser und für jeden anderen, der zahlte, obwohl er selbst nicht viel davon hielt. Eines war für einen Adligen, der sein Geburtsdatum anonym einschickte; es stellte sich heraus, dass es Albrecht von Wallenstein war.
+
+Privat waren es schwere Jahre. 1611 starb sein kleiner Sohn, danach seine Frau. Nach Rudolfs Tod 1612 verließ Kepler Prag. Er kam nur noch einmal zurück, 1627, um Kaiser Ferdinand II. die großen Planetentafeln zu überreichen, die Rudolf Jahre zuvor in Auftrag gegeben hatte und die Rudolfs Namen tragen.
+
+🎁 Bonus: Im Innenhof steht ein kleiner Brunnen, eine Kugel aus Metallringen, die der Bildhauer Zdeněk Kolářský 2002 mit Studierenden der Mathematisch-Physikalischen Fakultät der Karls-Universität geschaffen hat. Von 2009 bis 2017 gab es im Hof außerdem ein kleines Kepler-Museum, sodass heute die Tafel an der Straße das Sicherste ist, was es zu sehen gibt.`,
     },
   },
   // Matthias Gate (2026-10-18, coordinates and rarity from the user).
@@ -32831,6 +34827,13 @@ Matyáš měl dobrý důvod chtít mít své jméno nad vchodem. Roku 1611 vzal 
 马蒂亚斯想把名字刻在大门上，是有原因的。1611年，他从哥哥鲁道夫二世皇帝手里拿走了波希米亚王冠，而那时鲁道夫还住在这座城堡里。第二年鲁道夫去世，马蒂亚斯就搬了进来。
 
 🎁 彩蛋：从门洞里有一道楼梯，通往西班牙厅，就是鲁道夫当年为放收藏而修的那座大厅。新主人把名字刻在了大门上，老主人的房间，就在楼梯上面。`,
+      de: `Wer vom Hradčanské náměstí aus die Prager Burg betritt, geht nach dem ersten Hof durch ein prächtiges steinernes Tor mit einer langen lateinischen Inschrift darüber. Die meisten Besucher fotografieren es, ohne sie zu lesen. Kurz gesagt steht dort, dass Matthias das gebaut hat, und so verkündete er, dass die Burg einen neuen Herrn hatte.
+
+Das Tor wurde 1614 fertiggestellt und wird meist dem italienischen Architekten Giovanni Maria Filippi zugeschrieben. Gestaltet wie ein römischer Triumphbogen, zählt es zu den allerersten Barockbauten in Böhmen. Die Inschrift oben zählt die Titel des Matthias auf, gewählter römischer Kaiser, König von Ungarn und Böhmen, und endet mit der Jahreszahl MDCXIV. Bei seiner Errichtung stand es frei vor der Burg; erst in den 1760er-Jahren, als der Architekt Nicolò Pacassi die Burg für Maria Theresia umbaute, wurde es in den langen einheitlichen Flügel eingefügt, den man heute sieht. Ein großer Teil des Skulpturenschmucks stammt aus dem frühen 20. Jahrhundert, von Čeněk Vosmík und Antonín Procházka nach den barocken Originalen kopiert.
+
+Matthias hatte guten Grund, seinen Namen über der Tür sehen zu wollen. 1611 hatte er die böhmische Krone seinem älteren Bruder abgenommen, Kaiser Rudolf II., der noch immer in genau dieser Burg lebte. Rudolf starb im folgenden Jahr, und Matthias zog ein.
+
+🎁 Bonus: Eine Treppe aus dem Durchgang des Tors führt hinauf in den Spanischen Saal, den großen Saal, den Rudolf für seine Sammlungen bauen ließ. Der neue Besitzer setzte seinen Namen über die Haustür; die Räume des alten liegen immer noch gleich oben an der Treppe.`,
     },
   },
   // Český Krumlov town card (2026-10-18, coordinates from the user; the user
@@ -32957,6 +34960,13 @@ Bronzové verze se na Kampu dostaly roku 2008, sem na trávník vedle Musea Kamp
 青铜版在2008年来到坎帕，就放在坎帕博物馆旁的这片草地上。近看比在塔上更好懂：圆滚滚的、普普通通的婴儿，只除了那张脸，看上去不像脸，倒像一件等着扫码的商品。切尔尼从来没给过一个官方解释，这大概正是他想要的。
 
 🎁 彩蛋：今天电视塔上的婴儿并不是原版。2017年，第一批婴儿被取下来清洗检查，2019年换上了一模一样的复制品，装回原来的位置。婴儿们在那座塔上爬了二十多年，现在这一批是半路才接上班的。`,
+      de: `Auf dem Rasen beim Museum Kampa krabbeln drei riesige Bronzebabys auf den Fluss zu. Jedes ist etwa so groß wie ein Kleinwagen, und keines hat ein Gesicht: Wo es sein sollte, sitzt eine flache Platte, geprägt wie ein Strichcode. Kinder klettern begeistert auf ihnen herum. Erwachsene schauen meist ein zweites Mal hin.
+
+Die Babys stammen von David Černý, Prags bekanntestem Provokateur unter den Bildhauern. Das erste entstand Mitte der 1990er-Jahre für eine Ausstellung in Chicago, berühmt wurde die Idee aber im Jahr 2000, als zehn schwarze Glasfaserbabys an den Beinen des Fernsehturms Žižkov befestigt wurden, wo sie das unbeliebteste Gebäude der Stadt hinaufkrabbelten. Sie sollten nur vorübergehend dort bleiben. Die Leute schlossen sie aber so ins Herz, dass sie blieben.
+
+Die Bronzeversionen kamen 2008 nach Kampa, hier auf den Rasen neben dem Museum Kampa. Aus der Nähe sind sie leichter zu lesen als am Turm: pummelige, ganz gewöhnliche Babys, bis auf die Gesichter, die weniger wie Gesichter aussehen als wie Waren, die darauf warten, gescannt zu werden. Černý hat nie eine offizielle Deutung angeboten, und genau darum geht es wohl.
+
+🎁 Bonus: Die Babys, die man heute am Fernsehturm sieht, sind nicht die Originale. 2017 wurde die erste Garnitur zur Reinigung und Prüfung abgenommen, und 2019 kamen identische Kopien an ihre Stelle zurück. Die Babys klettern seit über zwanzig Jahren an diesem Turm hinauf, und die heutigen sind erst auf halber Strecke dazugestoßen.`,
     },
   },
   {
@@ -32992,6 +35002,13 @@ Dvacáté století k němu bylo kruté. Roku 1964 se stal kulturní památkou, a
 20世纪对它可不客气。1964年它被列为文物，却照样一天天破败下去。1993年，一群无政府主义的占屋者住了进来，办起了不收钱的文化中心，直到2000年11月被城市警察清了出去。之后市政府把房子修好（2005年重新开放，2006年还拿了“年度建筑”奖），又在公园里铺了一圈沥青跑道。2010年扩建之后，主环线大约4.2公里，差不多是马拉松的十分之一，拉德龙卡也就成了布拉格最有名的轮滑胜地。
 
 🎁 彩蛋：本地人曾把拉德龙卡评为“布拉格六区第七大奇迹”。一个名字说不定只是“强盗窝”的地方，混成这样已经很不错了。`,
+      de: `An einem schönen Wochenende scheint halb Prag 6 auf Rollen durch diesen Park zu gleiten: Inlineskater, Tretroller, Kinderwagen und hin und wieder ein mutiger Großvater. Oben auf der Wiese steht das alte Gehöft, das dem Ort seinen Namen gab, heute ein ruhiges Gemeinschaftszentrum mit Café. Seine Vergangenheit war weniger ruhig.
+
+Der Ort ist alt: Karl IV. soll hier im 14. Jahrhundert eine Weinpresse gegründet haben, und später versorgte ein Gasthof Reisende auf der Straße von Prag nach Westen. 1688 wurde das Land an Graf Filip Ferdinand de la Crone verkauft, und die übliche Erklärung lautet, dass „Ladronka“ sein Name ist, von tschechischen Mündern glattgeschliffen; die andere bringt ihn mit dem italienischen ladrone in Verbindung, einem Räuber. Während der Pest von 1713, als der Friedhof von Břevnov voll war, wurden Opfer in der Nähe in einem Massengrab bestattet. Die Malteserritter besaßen das Gehöft vom frühen 18. Jahrhundert bis 1922, als es an die Stadt ging.
+
+Das 20. Jahrhundert setzte ihm hart zu. 1964 wurde es unter Denkmalschutz gestellt und verfiel trotzdem weiter, und 1993 zogen anarchistische Hausbesetzer ein und betrieben ein nichtkommerzielles Kulturzentrum, bis die Stadtpolizei sie im November 2000 räumte. Danach restaurierte die Stadt die Gebäude (sie öffneten 2005 wieder und gewannen 2006 den Preis „Bau des Jahres“) und legte eine Asphaltrunde durch den Park. Seit der Erweiterung 2010 ist der Hauptrundkurs etwa 4,2 km lang, ungefähr ein Zehntel eines Marathons, und Ladronka wurde zum bekanntesten Skaterort Prags.
+
+🎁 Bonus: Die Einheimischen wählten Ladronka einmal zum „siebten Weltwunder von Prag 6“. Nicht schlecht für einen Ort, dessen Name vielleicht einfach „Räuberplatz“ bedeutet.`,
     },
   },
   {
@@ -33185,6 +35202,13 @@ Zajímavější je ale vestibul. Jeho stěny jsou obložené žlutou opukou s re
 更有意思的是站厅。墙面贴着黄色的泥灰岩石板，上面有彼得·洪扎特科、斯拉沃伊·内伊德尔和伊日·普拉德勒创作的浮雕。其中一幅纪念1085年弗拉季斯拉夫二世加冕，他是波希米亚的第一位国王，画面取自《维谢赫拉德法典》，还刻着拉丁文"In die ordinationis regis"（"在国王受膏之日"）。另一面墙上则是社会主义时期的国徽，以及一句标语："捷克斯洛伐克社会主义共和国的一切权力属于劳动人民"。
 
 🎁 彩蛋：原本计划在1992年前后朝德伊维采大街方向再修一个出口，1989年以后就取消了。于是这座"城堡站"至今只有一个出口，而每一位迷了路的游客都会告诉你：这个出口也不通往城堡。`,
+      de: `Hradčanská heißt ungefähr „die Burg-Station“. Darum drehen sich viele Besucher, wenn sie oben von der Rolltreppe kommen, als Erstes langsam im Kreis und fragen: Wo ist denn die Burg? Nicht hier. Die Station liegt eigentlich in Dejvice, Prag 6, und die Burg ist gut fünfzehn Minuten zu Fuß entfernt und nicht einmal zu sehen.
+
+Die Station wurde am 12. August 1978 mit dem allerersten Abschnitt der Linie A eröffnet, von Dejvická bis Náměstí Míru. Während des Baus hieß sie Obránců míru („Verteidiger des Friedens“), nach der Straße darüber, die unter dem Kommunismus so hieß und heute Milady Horákové heißt. Der Bahnsteig liegt 43 Meter unter der Erde, und an seinen Wänden hängen die eloxierten Aluminiumpaneele, von Orange in Champagnergold übergehend, die alle Stationen des ersten Abschnitts der Linie A gemeinsam haben.
+
+Interessanter ist die Vorhalle. Ihre Wände sind mit gelbem Plänerkalk verkleidet, mit Reliefs von Petr Honzátko, Slavoj Nejdl und Jiří Prádler. Eines erinnert an die Krönung Wratislaws II. im Jahr 1085, des ersten Königs von Böhmen, mit einer Szene aus dem Wyschehrader Codex und den lateinischen Worten „In die ordinationis regis“. Ein anderes zeigt das sozialistische Staatswappen und die Losung „Alle Macht in der ČSSR gehört dem werktätigen Volk“.
+
+🎁 Bonus: Ein zweiter Eingang in Richtung der Straße Dejvická war für etwa 1992 geplant, wurde nach 1989 aber gestrichen. Die Burg-Station hat also bis heute nur einen einzigen Ausgang, und wie jeder verirrte Tourist bestätigen kann, führt auch der nicht zur Burg.`,
     },
   },
   {
@@ -33219,6 +35243,13 @@ Podívat se vzhůru stojí hlavně kvůli architektuře. Je to pozdní brutalism
 值得抬头看的，是它的建筑。这是晚期粗野主义里最讲究的一类：长长的水平带窗，挂在结构外面的立面，高低错落的厚重体块，还有一块斜切出挑的体量，像是要探身到底下来往的电车、汽车和火车上方。某些光线下，浅色的外墙几乎泛出乳白。
 
 🎁 彩蛋：这栋楼刚好落在城堡区的地籍范围之内，所以在纸面上，属于城堡区的是这栋写字楼；隔壁那座以城堡区命名的地铁站，实际上却在德伊维采。`,
+      de: `Die meisten Bürohäuser werden für einen Mieter gebaut. Dieses hier hat seinen Mieter überlebt, bevor es überhaupt fertig war. Es erhebt sich neben der Bahnstrecke an der Hradčanská und sollte ein kommunistisches Ministerium beherbergen, doch als der Beton abgebunden hatte, waren das Ministerium, das Regime und beinahe auch das Land verschwunden.
+
+Ende der 1980er Jahre begann der Bau von Büros für das föderale Ministerium für Elektroindustrie. Wann er fertig wurde, darüber sind sich die Quellen uneinig: Manche nennen 1989, andere die Zeit kurz nach 1992. So oder so zog das Ministerium, für das er geplant war, nie richtig ein. Stattdessen kam Škoda Export, die Außenhandelsfirma des Maschinenbaukonzerns, und das Gebäude verkaufte in den folgenden Jahrzehnten Straßenbahnen und Turbinen ins Ausland. Nach dem Auszug von Škoda wurde es zu gewöhnlichen Mietbüros umgebaut: zwei verbundene Gebäude mit mehr als 9.000 Quadratmetern Fläche.
+
+Der Grund, nach oben zu schauen, ist die Architektur. Es ist Spätbrutalismus in seiner ausgewogensten Form: lange waagerechte Fensterbänder, eine vor die Konstruktion gehängte Fassade, schwere Baukörper, in unterschiedliche Höhen gestaffelt, und ein schräger, auskragender Block, der sich über die Straßenbahnen, Autos und Züge darunter zu lehnen scheint. In manchem Licht wirkt die helle Verkleidung fast milchig.
+
+🎁 Bonus: Das Gebäude steht knapp innerhalb des Katastergebiets Hradschin. Auf dem Papier liegt dieser Büroblock also auf dem Hradschin, während die benachbarte Metrostation, die nach dem Hradschin benannt ist, in Wirklichkeit in Dejvice liegt.`,
     },
   },
   {
@@ -33295,6 +35326,13 @@ Právě ten vějíř si vybrala sochařka Martina Hozová, spoluautorem je Jan P
 雕塑家马丁娜·霍佐娃和合作者扬·帕茨利克选中的，正是这把扇子。喷泉于2019年6月17日揭幕：高1.75米，用灰铸铁铸成，这是从前公园长椅和栏杆常用的老材料；表面任它长出锈色的包浆，象征哈布斯堡王朝褪了色的荣光。这个地点也和她的家族有关。索菲的祖父卡雷尔·霍泰克伯爵在19世纪30年代修了从克拉罗夫一路盘到这座城门的山路，又把路边的山坡改成了霍特科维花园，也就是布拉格第一座公共公园。
 
 🎁 彩蛋：哈布斯堡宫廷不肯给她的种种荣誉里，她最后总算得到了这一样：在布拉格、离城堡几步远的地方，有一座到了七月对谁都真正有用的纪念碑。`,
+      de: `Gleich vor der Písecká brána steht ein rostiger eiserner Fächer, größer als die meisten Leute, die an ihm vorbeigehen. An einem heißen Sommertag tut er, wofür ein Fächer da ist: Er kühlt, indem er jeden, der ihm nahe kommt, mit feinem Wassernebel anpustet. Er ist aber auch ein Denkmal, für eine Frau, die nie so recht neben ihrem Mann stehen durfte.
+
+Sophie Chotek war eine tschechische Gräfin aus einem alten böhmischen Adelsgeschlecht und Hofdame einer Erzherzogin. 1900 heiratete sie den Thronfolger, Erzherzog Franz Ferdinand, und der Hof verzieh die unstandesgemäße Verbindung nie. Die Ehe war morganatisch: Ihre Kinder waren nicht erbberechtigt, und bei offiziellen Anlässen ging sie weit hinter ihrem Mann. Sie starben gemeinsam am 28. Juni 1914 in Sarajevo, erschossen im selben Wagen. Selbst bei der Aufbahrung in Wien stand ihr Sarg tiefer als seiner, und darauf lagen ein Fächer und ein Paar Handschuhe, die Zeichen einer Hofdame, als sollten sie alle daran erinnern, was sie einmal gewesen war.
+
+Genau diesen Fächer griff die Bildhauerin Martina Hozová zusammen mit Jan Paclík auf. Ihr Brunnen wurde am 17. Juni 2019 enthüllt: 1,75 Meter graues Gusseisen, das alte Material von Parkbänken und Geländern, das eine rostfarbene Patina ansetzen durfte, die für den verblassten Glanz der Habsburger steht. Auch der Ort ist ein Familienort. Sophies Großvater, Graf Karl Chotek, ließ in den 1830er-Jahren die gewundene Straße von Klárov hinauf zu diesem Tor bauen und verwandelte den Hang daneben in die Chotek-Gärten (Chotkovy sady), Prags ersten öffentlichen Park.
+
+🎁 Bonus: Von allen Ehren, die ihr der Habsburger Hof verweigerte, bekam sie am Ende diese: ein Denkmal in Prag, ein paar Schritte von der Burg entfernt, das im Juli wirklich jedem nützt.`,
     },
   },
   {
@@ -33330,6 +35368,13 @@ Po něm přišli Zápotocký, Novotný, Svoboda a Husák, jeden komunistický pr
 在他之后，萨波托茨基、诺沃提尼、斯沃博达、胡萨克，一位共产党总统接着一位住了进来。胡萨克时期，小屋周围的整座花园出于安全考虑对公众关闭。瓦茨拉夫·哈维尔只在这里短暂住过，等几条街外他自己的房子完工。此后多年，这里是瓦茨拉夫·克劳斯和利维娅·克劳索娃基金会的所在地。它的图纸和档案一直保密，直到1990年代才公开。
 
 🎁 彩蛋：当年被胡萨克锁起来的花园，如今在暖和的月份对所有人开放。你可以直接从总统家门口溜达过去，而在20世纪的大部分时间里，这里正是全布拉格唯一不许人溜达的地方。`,
+      de: `Die Prager Burg hat Hunderte Räume, mehrere Paläste und eine Kathedrale, und doch entschieden sich die Männer, die vierzig Jahre lang das Land regierten, in einem bescheidenen Haus am Rand des Königsgartens zu schlafen. Man nannte es einfach domek, „das Häuschen“. Es sieht aus wie ein Gartenpavillon, dem zwei Flügel gewachsen sind, und genau das ist es auch mehr oder weniger.
+
+Die Geschichte beginnt mit einem Gewächshaus. 1731 entstand entlang der südlichen Terrassenmauer des Gartens eine große Orangerie, deren endgültige Gestalt Kilian Ignaz Dientzenhofer prägte. Der preußische Beschuss von 1757 zerstörte sie, und der Baumeister Anselmo Haffenecker erhielt nur den mittleren Eingangspavillon und ein kleines Türmchen. Die Idee, die Reste in einen Wohnsitz für das Staatsoberhaupt zu verwandeln, soll auf Edvard Beneš zurückgehen, der nicht in Masaryks früherer Wohnung auf der Burg leben wollte. Der Burgarchitekt Pavel Janák baute das Haus 1947–1950, behielt den alten Pavillon als Kern bei und zählte es zu seinen Hauptwerken. Als es fertig war, zog als Präsident Klement Gottwald ein.
+
+Nach ihm kamen Zápotocký, Novotný, Svoboda und Husák, ein kommunistischer Präsident nach dem anderen. Unter Husák wurde der ganze Garten um das Haus aus Sicherheitsgründen für die Öffentlichkeit geschlossen. Václav Havel wohnte hier nur kurz, solange sein eigenes Haus ein paar Straßen weiter noch fertiggestellt wurde. Viele Jahre danach war das Haus Sitz der Stiftung von Václav und Livia Klaus. Seine Pläne und sein Archiv blieben bis in die 1990er-Jahre geheim.
+
+🎁 Bonus: Der Garten, den Husák verschlossen hielt, steht heute in den warmen Monaten allen offen. Man kann also direkt an der Haustür des Präsidenten vorbeischlendern, an dem einen Ort in Prag, wo über weite Strecken des 20. Jahrhunderts niemand schlendern durfte.`,
     },
   },
   {
@@ -33365,6 +35410,13 @@ Po velkou část nedávné doby ale kaple jako kaple vůbec nesloužila. V letec
 不过在近几十年的大部分时间里，这座小教堂根本没被当作教堂用。1961到1990年，以及2011到2020年，它都是城堡的珍宝馆，展出圣维特宝藏中的珍品。2020年宝藏搬回了大教堂，如今小教堂只是偶尔开放，办音乐会和其他活动。
 
 🎁 彩蛋：几十年里，走进这里的游客大多是冲着黄金和圣物来的，而不是冲着祭坛。圣十字小教堂大概是布拉格唯一一座作为珍宝馆比作为教堂更出名的教堂。`,
+      de: `Die meisten Leute überqueren den Zweiten Burghof der Prager Burg im Eiltempo, auf dem Weg zum Dom, und gehen dabei geradewegs an einer Kirche vorbei. Sie sieht nämlich nicht wie eine aus. Die Heilig-Kreuz-Kapelle ist in den Mitteltrakt des Hofes eingebaut, ihre Fassade fluchtet mit dem Palast ringsum, und nur die beiden Heiligen, die auf ihr stehen, verraten sie.
+
+Sie entstand 1758 bis 1763, während des großen theresianischen Umbaus der Burg, nach einem Entwurf des Hofarchitekten Nicolò Pacassi; die Bauleitung hatte Anselmo Lurago. Sie ersetzte ältere Bauten an dieser Stelle, darunter das Bauamt der Burg und die für die Krönung Karls VI. 1723 errichtete Küche; Archäologen fanden darunter später Reste, die bis zu den frühmittelalterlichen Befestigungen zurückreichen. In den 1850er-Jahren, als der abgedankte Kaiser Ferdinand auf der Burg lebte, erhielt die Kapelle ein klassizistisches Gewand: außen Emanuel Max' Statuen der Heiligen Petrus und Paulus, innen Wandmalereien von Josef Navrátil und Vilém Kandler. Das Hauptaltarbild, eine lebensgroße Kreuzigung von František Xaver Balko, stammt von 1762, und Ignác František Platzer schnitzte die Engel am Marmoraltar.
+
+Einen Großteil ihrer jüngeren Geschichte diente die Kapelle gar nicht als Kapelle. Von 1961 bis 1990 und noch einmal von 2011 bis 2020 war sie die Schatzkammer der Burg und zeigte Stücke aus dem Domschatz von St. Veit. 2020 kehrte der Schatz in den Dom zurück, und heute öffnet die Kapelle nur ab und zu für Konzerte und andere Veranstaltungen.
+
+🎁 Bonus: Jahrzehntelang waren viele Besucher, die drinnen die Kreuzigung sahen, eigentlich wegen des Goldes und der Reliquien gekommen, nicht wegen des Altars. Die Heilig-Kreuz-Kapelle ist vielleicht die einzige Kirche Prags, die als Schatzkammer bekannter ist denn als Kirche.`,
     },
   },
   {
@@ -33547,6 +35599,13 @@ Hradbám levého břehu se dnes často říká Mariánské hradby, podle kaple P
 如今左岸这些城墙常被叫作“玛利亚城墙”，名字来自1735年在皮塞克门附近城墙边修的一座“助佑圣母”小教堂；严格说来，这个名字只属于北边那一段。1866年那场战争之后，布拉格不再是要塞，从1874年起，大部分城墙都被拆掉，给新的街道和城区腾地方。这里，佩特任山脚下，一长段棱堡和城墙留了下来：土墙外面砌着砖，墙角包着砂岩，高高地立在街边。
 
 🎁 彩蛋：往山上走几分钟，就是查理四世14世纪60年代修的饥饿之墙，它也顺着佩特任山往上爬。两道墙隔了三百年，修起来都是为了把人挡在外面，如今在同一座山上，走几步路就能从这道走到那道。`,
+      de: `Hinter den belebten Straßenbahnhaltestellen am náměstí Kinských zieht sich eine lange Ziegelmauer den Fuß des Petřín hinauf wie eine Klippe, die jemand fertigzubauen vergessen hat. Sie ist eines der längsten erhaltenen Stücke der Rüstung, die die Habsburger Prag im 17. Jahrhundert anlegten, und die meisten Leute, die auf die Straßenbahn warten, schauen nie hinauf.
+
+Nach der schwedischen Belagerung von 1648 wurde Prag 1653 zur Festung erklärt und mit neuen Wällen und kantigen Bastionen umgeben. Am linken Ufer verlief die Linie von der Moldau bei Újezd über den Petřín, an Strahov und Pohořelec vorbei und um die Nordseite der Burg herum wieder hinunter zum Fluss. Zwanzig Bastionen standen an ihr, jede mit einer Nummer und dem Namen eines Heiligen, und ein Tor bei Újezd ließ die Straßen nach Süden und Westen aus der Kleinseite hinaus. Die Arbeiten zogen sich rund siebzig Jahre hin und wurden erst in den 1720er-Jahren abgeschlossen.
+
+Heute nennt man die Mauern am linken Ufer oft Marienschanzen, tschechisch Mariánské hradby, nach einer Kapelle Maria Hilf, die 1735 an den Wällen nahe der Písecká brána erbaut wurde; genau genommen gehört der Name dem nördlichen Abschnitt. Nach dem Krieg von 1866 hörte Prag auf, eine Festung zu sein, und ab 1874 wurde der größte Teil der Mauern abgerissen, um Platz für Straßen und neue Stadtviertel zu schaffen. Hier, am Fuß des Petřín, blieb ein langes Stück Bastion und Kurtine erhalten: Erde mit Ziegelverkleidung, die Ecken aus Sandstein, hoch über der Straße.
+
+🎁 Bonus: Ein paar Gehminuten bergauf klettert auch die Hungermauer den Petřín hinauf, erbaut unter Karl IV. in den 1360er-Jahren. Zwei Mauern, dreihundert Jahre auseinander und beide gebaut, um jemanden draußen zu halten, stehen heute nur einen kurzen Spaziergang voneinander entfernt am selben Hügel.`,
     },
   },
   {
@@ -33685,6 +35744,13 @@ Kaple pak prožila pár těžkých století. Roku 1784 vyplavila povodeň na vlt
 后来的两百年，这座小礼拜堂过得不太好。1784年，一场洪水把一尊圣母忧苦像冲上了伏尔塔瓦河岸，人们发现它卡在柳树枝里，就把它请到了这里。到1885年，礼拜堂已经成了仓库，窗户破了，屋顶漏雨。神父弗朗蒂舍克·佩特拉切克从1911年起四处奔走要救它，1923年这里重新做起了弥撒；1930年，在附近开砖厂的赫格特家族的公司，出钱把它彻底修好了。
 
 🎁 彩蛋：我们之所以知道它建于哪一年，全靠1826年有人在小钟楼里发现了一份羊皮纸文书，那是一百年前的创建者留在里面的。屋顶在1785年修过一次，1814年又修了一次。是不是用了莫泽尔那一百枚金币，羊皮纸上可没写。`,
+      de: `Unten im alten Sedlec, ein paar Schritte vom Dorfanger, steht eine kleine Barockkapelle mit Mansarddach und einem Glockentürmchen, das wie ein eine Nummer zu kleiner Hut über ihrer Fassade sitzt. Sie sieht aus wie eine Dorfkapelle, weil sie eine ist, und das schon seit dreihundert Jahren.
+
+Gebaut wurde sie 1725 von František Josef Moser, einem Altstädter Bürger, Geldwechsler und Mitglied der königlichen Handelskommission, der als erster weltlicher Pächter den Hof in Sedlec bewirtschaftete, zusammen mit seiner Frau Marie Terezie. Außerdem hinterlegte er beim Pfarramt der Teynkirche einen Fonds von hundert Goldmünzen für Reparaturen am Dach. Wer die Dreifaltigkeitskapelle entwarf, ist nicht überliefert. Die Tradition und der Bau selbst deuten auf Kilian Ignaz Dientzenhofer: Die geschwungenen Mauern, die ovalen Räume im Inneren und das Türmchen über der Fassade sind alles Ideen, die er aus seinen Jahren beim Architekten Hildebrandt in Wien mitbrachte. Innen gibt es Pilaster mit Stuckkapitellen und ein ausgemaltes Gewölbe mit dem heiligen Franziskus, der die Stigmata empfängt.
+
+Danach erlebte die Kapelle ein paar harte Jahrhunderte. 1784 spülte ein Hochwasser eine Statue der Schmerzhaften Muttergottes ans Moldauufer, wo man sie in den Weiden hängend fand, und sie wurde hierher gebracht. 1885 war die Kapelle ein Lagerraum mit zerbrochenen Fenstern und undichtem Dach. Ein Priester, František Petráček, setzte sich ab 1911 für ihre Rettung ein, 1923 wurde hier wieder die Messe gelesen, und 1930 bezahlte die Firma der Familie Herget, der in der Nähe Ziegeleien gehörten, eine vollständige Restaurierung.
+
+🎁 Bonus: Wann die Kapelle gebaut wurde, wissen wir nur, weil jemand 1826 in ihrem Türmchen eine Pergamenturkunde fand, die die Stifter ein Jahrhundert zuvor dort hinterlassen hatten. Das Dach wurde 1785 und noch einmal 1814 repariert. Ob Mosers hundert Goldmünzen dafür herhielten, verrät das Pergament nicht.`,
     },
   },
   {
@@ -33824,6 +35890,13 @@ Samotná pasáž patří k síti průchodů, které vedou bloky kolem Václavsk�
 拱廊本身是新城那张穿楼而过的通道网的一部分，这些通道把瓦茨拉夫广场周围的街区连在一起。大楼建于第一次世界大战期间，窗边的斯维托佐尔电影院在这里放电影，差不多已经放了一百年。
 
 🎁 彩蛋：90年代，这家企业被拆分、私有化，收音机都流进了跳蚤市场，只有这扇窗留了下来。尼古拉·特斯拉本人1880年在布拉格待过一年，在大学里听课，所以兜了一大圈，这个名字也算是回了趟家。`,
+      de: `Auf halber Länge der Passage Světozor, zwischen der Vodičkova-Straße und dem Franziskanergarten, leuchtet eine ganze Wand in rotem, blauem und gelbem Glas, in der Mitte ein einziges Wort: TESLA. Es ist Werbung für Radiogeräte, und sie hat nicht nur die Radios überlebt, sondern auch die Firma und den Staat, die sie hergestellt haben.
+
+Das Glasfenster schuf František Hudeček 1949 für Tesla, den staatlichen Elektronikbetrieb, der nach dem Krieg aus verstaatlichten Privatfirmen entstanden war. Tesla baute Radios, Fernseher, Tonbandgeräte und später auch Radaranlagen, und vier Jahrzehnte lang stand das Logo auf fast jedem tschechoslowakischen Wohnzimmerregal. Der Name ehrt den Erfinder Nikola Tesla, und man liest ihn auch als Abkürzung von „technika slaboproudá“, Schwachstromtechnik. Hudečeks Fenster stammt aus den allerersten Jahren der kommunistischen Herrschaft, sieht aber eher wie ein fröhliches Vorkriegsplakat aus als nach sozialistischem Realismus.
+
+Die Passage selbst gehört zum Netz von Durchgängen der Neustadt, die durch die Häuserblöcke rund um den Wenzelsplatz führen. Das Gebäude stammt aus der Zeit des Ersten Weltkriegs, und das Kino Světozor gleich neben dem Fenster zeigt hier seit rund einem Jahrhundert Filme.
+
+🎁 Bonus: In den 1990er-Jahren wurde der Betrieb zerschlagen und privatisiert, und die Radios landeten auf den Flohmärkten. Das Fenster blieb. Nikola Tesla selbst verbrachte 1880 ein Jahr in Prag und besuchte Vorlesungen an der Universität, und so ist der Name auf Umwegen gewissermaßen heimgekehrt.`,
     },
   },
   {
@@ -33902,6 +35975,13 @@ Nádvoří patří k Hergetově cihelně, pojmenované po rodině Hergetů, kde 
 院子属于赫格特砖厂，名字来自赫格特家族，如今里面开着一家餐厅，隔壁就是弗朗茨·卡夫卡博物馆。卡夫卡写了那么多官僚、屈辱和荒诞，对这两位邻居大概也会有几句话要说。
 
 🎁 彩蛋：很多年里，水池旁边都贴着一个电话号码，谁给它发短信，就能让两个男人在水上“写”出自己的留言。现在还灵不灵，要看你问的是谁，所以在跟朋友打包票之前，最好先自己试一试。`,
+      de: `Im Hof einer alten Ziegelei am Fluss auf der Kleinseite stehen sich zwei Bronzemänner in einem kleinen Becken gegenüber und erleichtern sich hinein, ohne Pause, den ganzen Tag. Das Becken hat die Form einer Landkarte Tschechiens. Das ist der ganze Witz, und Prag lacht seit 2004 darüber oder tut so, als ob nicht.
+
+Die Skulptur stammt von David Černý, der verlässlichen Quelle öffentlicher Provokation in dieser Stadt, und heißt offiziell „Proudy“, „Ströme“, auch wenn alle sie als die Pinkelnden Figuren kennen. Die beiden Figuren sind 2,1 Meter groß und bewegen sich: Ihre Hüften drehen sich, ihre Strahlen heben und senken sich, und die Bewegungen sind so programmiert, dass das Wasser Buchstaben auf die Oberfläche schreibt. Was sie schreiben, sind Zitate berühmter Prager.
+
+Der Hof gehört zur Hergetova cihelna, einer nach der Familie Herget benannten Ziegelei, in der heute ein Restaurant und gleich daneben das Franz-Kafka-Museum untergebracht sind. Kafka, der ausführlich über Bürokratie, Demütigung und das Absurde schrieb, hätte zu den Nachbarn vermutlich etwas zu sagen gehabt.
+
+🎁 Bonus: Jahrelang hing neben dem Becken eine Telefonnummer, und wer ihr eine SMS schickte, konnte die beiden Männer seine eigene Botschaft ins Wasser schreiben lassen. Ob das noch funktioniert, hängt davon ab, wen man fragt, also probieren Sie es lieber aus, bevor Sie einem Freund etwas versprechen.`,
     },
   },
   {
@@ -33946,6 +36026,13 @@ Kolem roku 1900 se z rytířského venkovského sídla stala kasárna: nejdřív
 1900年前后，骑士团的乡间宅邸变成了兵营：先是第8重炮兵师的司令部，后来又驻进了捷克斯洛伐克第101炮兵团。如今这里是国家农业检测研究所和食品检查局布拉格分局的办公地，所以只能站在街上欣赏。
 
 🎁 彩蛋：这座城堡直到1977年都是文物，那一年保护说取消就取消了。可它照样又撑过了半个世纪，这在布拉格的城郊，已经算是不小的成就了。`,
+      de: `Gleich neben der Plzeňská, hinter der Straßenbahnhaltestelle, steht ein kleines neugotisches Schloss mit zwei Flügeln und einem Eckturm, die Art Gebäude, die aussieht, als müsste sie einen Wassergraben haben. Einen Graben hat es nicht, dafür aber ein weißes achtspitziges Kreuz auf dem Turm, das Zeichen der Malteserritter, denen es fast zwei Jahrhunderte lang gehörte.
+
+Zuerst stand hier eine mittelalterliche Feste. 1686–1689 ersetzte Christoph Wratislaw von Mitrowitz sie durch ein eingeschossiges Barockschloss nach Plänen des Hofbaumeisters Canevalle, mit Stuck von Spazio. Im 18. Jahrhundert ging das ganze Gut Motol mit Meierhof, Brauerei und Mühle an die Malteserritter, deren Prager Sitz die Kirche Maria unter der Kette auf der Kleinseite war. In der zweiten Hälfte des 19. Jahrhunderts gaben sie dem Schloss das romantisch-gotische Aussehen, das es bis heute hat, und errichteten ringsum die Wirtschaftsgebäude.
+
+Um 1900 wurde aus dem Landsitz der Ritter eine Kaserne: zuerst Kommando der 8. schweren Artilleriedivision, später Heimat des tschechoslowakischen 101. Artillerieregiments. Heute sitzen hier die staatliche landwirtschaftliche Prüfanstalt und die Prager Dienststelle der Lebensmittelaufsicht, weshalb man es nur von der Straße aus bewundern kann.
+
+🎁 Bonus: Das Schloss stand bis 1977 unter Denkmalschutz, dann wurde der Schutz einfach aufgehoben. Das folgende halbe Jahrhundert hat es trotzdem überstanden, was in Prags Vororten keine Kleinigkeit ist.`,
     },
   },
   {
@@ -33991,6 +36078,13 @@ Nejlepší léta přišla úplně na konci. Od roku 1900 ho měla v nájmu rodin
 它最好的年头，偏偏在最后。1900年起，里赫特一家租下了这里，酿一种13度的黑啤“里赫特拉格”，卖得好到他们把年产量翻了一倍，从5000百升提到1万百升。接着第一次世界大战来了，捷克的酿酒业受到重创。1922年，布拉格市从骑士团手里买下整个莫托尔庄园，1923年，这里就彻底不再酿酒了。
 
 🎁 彩蛋：啤酒厂熬过了停酿，却没熬过比尔森大街的拓宽。1974年和1981年，马路先后吃掉了北翼、酿造车间和那根多边形的老烟囱。剩下的部分在2001年被列为文物，修成了酒店，所以在这里还是能喝上一杯啤酒，只不过不是莫托尔酿的了。`,
+      de: `An der Plzeňská in Motol steht ein niedriger Barockbau mit dem Wappen der Malteserritter an der Westfassade und einem kleinen Teich dahinter, der Brauereiteich heißt. Heute ist er ein Hotel mit Restaurant. Mehr als drei Jahrhunderte lang war er ein Dorfwirtshaus und dann eine Brauerei, und die besten Kunden waren die Fuhrleute auf der Straße nach Plzeň.
+
+Ein Wirtshaus wird hier erstmals 1607 erwähnt; später wurde daraus eine Brauerei, die vor allem für die Herren des Guts Motol braute. 1738 ging das Gut an die Malteserritter auf der Kleinseite über, und die Prioren des Ordens bezogen seine Einkünfte. Die Brauerei war klein: Der theresianische Kataster verzeichnet für 1749 und 1756 etwa sechzig Fässer im Jahr. In der zweiten Hälfte des 19. Jahrhunderts wurde sie auf Dampfbetrieb umgestellt.
+
+Ihre besten Jahre kamen ganz am Ende. Ab 1900 pachtete die Familie Richter die Brauerei und braute ein dunkles 13-grädiges Lagerbier, Richtrův ležák, das so gut ankam, dass sie die Produktion verdoppelte, von 5.000 auf 10.000 Hektoliter im Jahr. Dann kam der Erste Weltkrieg, der die tschechischen Brauer hart traf. 1922 kaufte die Stadt Prag dem Orden das gesamte Gut Motol ab, und 1923 wurde das Brauen endgültig eingestellt.
+
+🎁 Bonus: Die Brauerei überlebte das Ende des Brauens, nicht aber die Verbreiterung der Plzeňská. 1974 und 1981 nahm sich die Straße den Nordflügel, das Sudhaus und den alten polygonalen Schornstein. Was übrig blieb, wurde 2001 unter Denkmalschutz gestellt und als Hotel restauriert, man kann hier also immer noch ein Bier trinken. Nur eben kein Motoler.`,
     },
   },
   {
@@ -34175,6 +36269,13 @@ Dvacáté století ho zasypalo: rozšíření Plzeňské ulice nahrnulo kolem ml
 20世纪把它“埋”了：普尔森街拓宽，路基堆到了磨坊和池塘四周，小溪也被塞进了管道。如今它是受保护的文物，也是私人住宅，水车和磨面设备一样不剩，只能在外面看看。
 
 🎁 彩蛋：这座磨坊在扬·聂鲁达的《小城故事》里露过面。一本写小城区的书，跑到步行要一个多小时的地方来取景，也算跑得够远的。`,
+      de: `Eine Barockmühle, versteckt unterhalb der Plzeňská-Straße in Motol, so tief gelegen, dass sie von der Straße aus wie ein einstöckiges Häuschen aussieht, während sie zum Hof hin zwei volle Stockwerke hat. Oben donnert der Verkehr vorbei; unten am Teich ist noch immer das 18. Jahrhundert.
+
+Die erste Erwähnung stammt von 1574, als Václav Zajíc von Hasenburg einem gewissen Jan Toman erlaubte, am Motoler Bach eine Mühle zu bauen, weshalb sie zuerst Toman-Mühle hieß. Sie gehörte zu einem Gutshof in Motol und wurde mit ihm zusammen verkauft, im Dreißigjährigen Krieg verwüstet und ging durch viele Hände, darunter 1635 die eines Octavius Miseroni, ein Name, den auch die Mailänder Edelsteinschneider am Hof Rudolfs II. trugen. 1747 kaufte der Malteserorden sie mit seinem übrigen Besitz in Motol, und daher hat sie ihren heutigen Namen. Das Gebäude, das man sieht, stammt aus der zweiten Hälfte des 18. Jahrhunderts, barock mit einer späteren klassizistischen Fassade: ein rechteckiger Hof hinter einer Steinmauer, eine gewölbte Toreinfahrt zwischen zwei mächtigen Strebepfeilern und auf der Westseite ein Mühlteich mit steinernem Damm, 2008 wiederhergestellt. Die Familie Ráž stellte hier den größten Teil des 19. Jahrhunderts und noch bis ins 20. hinein die Müller.
+
+Das 20. Jahrhundert hat sie verschüttet: Beim Ausbau der Plzeňská-Straße wurden rund um Mühle und Teich Dämme aufgeschüttet, und der Bach verschwand in einem Rohr. Heute ist die Malteser Mühle ein Kulturdenkmal und ein Privathaus, ohne Rad und ohne Mahlwerk, also bewundert man sie von außen.
+
+🎁 Bonus: Die Mühle taucht in Jan Nerudas „Kleinseitner Geschichten“ auf, was für ein Buch über die Kleinseite, eine gute Stunde Fußmarsch entfernt, ein ziemlich weiter Ausflug ist.`,
     },
   },
   {
@@ -34244,6 +36345,13 @@ Sochy jsou dílem Ferdinanda Maxmiliána Brokoffa, který vytesal i některá z 
 雕像出自费迪南德·马克西米利安·布罗科夫之手，查理大桥上最出色的几组群像也是他刻的。他从1724年刻到1728年，1731年去世后，由徒弟弗朗蒂舍克·伊格纳茨·魏斯接着完成。柱顶站着无染原罪的圣母。她下面是圣维特、圣瓦茨拉夫和圣沃伊捷赫，再往下是圣嘉禄·鲍荣茂、圣约翰·内波穆克，还有正在给乞丐施舍的图林根圣伊丽莎白，旁边还有圣彼得、圣保罗和圣弗洛里安。如今柱顶的圣母是1894年的复制品，原作收在国家博物馆的石刻馆里。
 
 🎁 彩蛋：看看圣沃伊捷赫。他手里除了主教权杖，还拿着一把船桨。布拉格有个都市传说，说是五十年代全国团体操大会上的划船队员恶作剧塞到他手里的，可1940年的一张照片上，船桨就已经在了。其实它本来就该在那儿：按照传说，沃伊捷赫就是被船桨打死的。`,
+      de: `Tausende Menschen gehen täglich auf dem Weg in die Prager Burg an dieser Säule vorbei, und fast alle schauen dabei in die andere Richtung, zum Burgtor oder auf die Aussicht. Drehen Sie sich einen Moment um: Das Städtchen Hradschin brauchte elf Jahre, zwei Bildhauer und eine ganze Schar von Heiligen, um sie fertigzustellen.
+
+Im Sommer 1713, als die Pest Prags Kirchen schließen ließ, wurde die Messe unter freiem Himmel an behelfsmäßigen Altären in der ganzen Stadt gefeiert, und einer davon stand genau hier auf dem Hradschiner Platz. Als die Pest vorüber war, wollte der Hradschin, damals noch eine eigene kleine Stadt unter den Burgmauern, an dieser Stelle eine Säule haben, so wie die Kleinseite unten schon eine gebaut hatte. Kaiser Karl VI. gab 1725 seine Zustimmung, und im Jahr darauf wurde der Grundstein gelegt. Dann ging das Geld aus. Der Hradschin war keine reiche Stadt, und die Säule wurde erst 1736 vollendet und geweiht.
+
+Die Statuen stammen von Ferdinand Maxmilián Brokoff, der auch einige der schönsten Figurengruppen auf der Karlsbrücke schuf; er arbeitete von 1724 bis 1728 daran, und nach seinem Tod 1731 vollendete sein Schüler František Ignác Weiss das Werk. Ganz oben steht die Jungfrau Maria der Unbefleckten Empfängnis. Unter ihr stehen der heilige Veit, der heilige Wenzel und der heilige Adalbert, noch tiefer der heilige Karl Borromäus, der heilige Johannes von Nepomuk und die heilige Elisabeth von Thüringen, die einem Bettler Almosen reicht, dazu in der Nähe die heiligen Petrus, Paulus und Florian. Die Maria dort oben ist heute eine Kopie von 1894; das Original befindet sich im Lapidarium des Nationalmuseums.
+
+🎁 Bonus: Schauen Sie sich den heiligen Adalbert an. Neben seinem Bischofsstab hält er ein Ruder. Eine Prager Legende erzählt, Ruderer einer Massenturnvorführung der 1950er-Jahre hätten es ihm zum Spaß in die Hand gedrückt, doch schon ein Foto von 1940 zeigt es. Das Ruder gehört dorthin: Der Überlieferung nach wurde Adalbert mit einem Ruder erschlagen.`,
     },
   },
   {
@@ -34353,6 +36461,13 @@ Výsledek se stal první rekonstruovanou kancelářskou budovou v Česku s certi
 改造后的它，成了捷克第一座拿到LEED铂金级认证的翻新办公楼。这是绿色建筑的最高评级，看的是电、暖气、制冷和用水省了多少。2012年，它还获得了“年度建筑”奖。
 
 🎁 彩蛋：最环保的建筑，往往是那栋你没拆的。Qubix就是个好例子：你看到的大多是新的，撑着它的大多是1976年的。`,
+      de: `Ein Bürogebäude in der Štětkova-Straße, ein paar Schritte vom Kongresszentrum entfernt. Es sieht aus wie ein frischer Neubau mit großen Fenstern und goldenen Details, stammt aber in Wirklichkeit von 1976: eine sozialistische Firmenzentrale, die statt abgerissen zu werden ein zweites Leben bekam und vor allem dafür gelobt wurde, nicht für irgendetwas Neues.
+
+Das ursprüngliche Gebäude entwarf der Architekt Jan Štípek als Hauptsitz von Průmstav, einem staatlichen Bauunternehmen. Die Geschosse waren so flexibel aufgeteilt, dass sie sich für große wie für kleine Büros eigneten, und eben deshalb lohnte es sich, es zu erhalten. Um 2010 bis 2012 ließ der Bauträger S+B Gruppe es nach einem Entwurf von Martin Tröthan vom Wiener Büro Ernst Hoffmann Architekt umbauen. Die Konstruktion blieb; im Erdgeschoss entstanden Läden und ein Restaurant, das Dach bekam Solarmodule, und das Gebäude erhielt über 1.000 m² Terrassen mit Blick auf den Wyschehrad.
+
+Das Ergebnis wurde das erste umgebaute Bürogebäude Tschechiens mit LEED Platinum, der höchsten Bewertung für grüne Gebäude, und zwar für seine Einsparungen bei Strom, Heizung, Kühlung und Wasser. 2012 gewann es außerdem die Auszeichnung Bau des Jahres.
+
+🎁 Bonus: Das grünste Gebäude ist oft das, das man nicht abreißt. Qubix ist dafür ein gutes Argument: Das meiste, was man sieht, ist neu, und das meiste, was es trägt, stammt von 1976.`,
     },
   },
   {
@@ -34388,6 +36503,13 @@ Uvnitř stoupá pod světlíkem třiramenné schodiště s fontánou mezi pilí�
 楼里有一道三折的楼梯，顶上是天窗，柱子之间有一座喷泉，中间那段楼梯上方嵌着一幅《最后的审判》浮雕；图书室的天花板上画着彩绘，题字写在一个个圆形纹饰里。这里不对游客开放，不过正面和栏杆后的前院小花园，就在街边。
 
 🎁 彩蛋：教长府后面的花园，其实是一片葡萄园。2002年由教士团的堂长多莱扎尔提议种下，大约130株葡萄（米勒-图高、葡萄牙蓝和黑皮诺），每年能酿出约300瓶“维谢赫拉德混酿”。不过您买不到：教士团只留着它，在自己的正式场合上喝。`,
+      de: `Ein neugotisches Haus in der Straße K Rotundě, ein paar Schritte von der Rotunde des heiligen Martin, mit Stufengiebel, Spitzbogenarkaden und gusseisernem Zaun. Es ist der Sitz des Wyschehrader Kapitels, einer im 11. Jahrhundert gegründeten Gemeinschaft von Kanonikern, und gebaut haben es Kanoniker, die ihren Baumeister ausdrücklich gebeten hatten, es nicht allzu hübsch zu machen.
+
+Das Kapitel baute seinen Winkel des Wyschehrad seit den 1870er Jahren um, angetrieben vom tatkräftigen Kanoniker Václav Štulc. Für die Dechantei wurden die ersten Pläne eines Baumeisters namens Záhorský abgelehnt, weil den Kanonikern die Fassade zu verziert erschien: Sie wollten sich, mit ihren eigenen Worten, „aller Pracht enthalten“. 1873 entstand ein neuer Plan, Dechant František Kočí überarbeitete den Grundriss selbst, und Baumeister František Novák errichtete das Haus 1877 bis 1878. Bescheidenheit ist allerdings relativ: Das Ergebnis hat trotzdem eine Fensterrose über der Tür, Fischblasenmaßwerk im ersten Stock, einen Balkon auf Konsolen und seit 1884 das Wappen des Kapitels im Giebel.
+
+Drinnen steigt unter einem Oberlicht eine dreiläufige Treppe auf, mit einem Brunnen zwischen den Pfeilern und einem Relief des Jüngsten Gerichts über dem mittleren Lauf, und die Bibliotheksräume haben bemalte Decken mit Inschriften in Medaillons. Besucher kommen nicht hinein, aber die Vorderseite mit dem Vorgarten hinter dem Zaun liegt direkt an der Straße.
+
+🎁 Bonus: Hinter der Dechantei ist der Garten ein Weinberg. Propst Antonín Doležal ließ ihn 2002 anlegen, und seine rund 130 Rebstöcke (Müller-Thurgau, Blauer Portugieser und Pinot Noir) liefern etwa 300 Flaschen Wyschehrader Cuvée im Jahr. Kaufen kann man keine: Das Kapitel behält den Wein für seine eigenen offiziellen Anlässe.`,
     },
   },
   {
@@ -34668,6 +36790,13 @@ V padesátých letech se komunistický režim zbavoval těl popravených kremac�
 1950年代，共产党政权靠火化处理被处决者的遗体，先在斯特拉什尼采，后来在摩托尔。骨灰盒上没有名字，只有代号，被放进这里的一座合葬墓，家属毫不知情。直到1960年代还有骨灰盒运来：1965年5月5日，从潘克拉茨监狱送来了78个。1999年，政治犯联合会的档案中心才查到记录，弄清这座墓里埋着什么。荣誉墓区于2000年5月20日落成，埋在这里的人，如今约三分之二已确认身份。当年的狱友至今每年都来这里聚会悼念。
 
 🎁 彩蛋：大门前立着一座米洛斯拉夫·海伊尼的石雕女像《哀痛》，是1955年专为此地创作的。同年的另一座雕像是维利姆·阿莫特的青铜像《渐逝之美》，是一尊裸体，在这样的场合让人不大自在，于是人们在周围种了一丛灌木和一棵树。它们至今还遮着雕像的大半。`,
+      de: `Prags zweites Krematorium steht auf einer Wiese unter einem bewaldeten Hügel an der Plzeňská-Straße, mit einem Urnenhain im Wald dahinter. Die meisten Menschen, die hierherkommen, nehmen Abschied von jemandem. Jahrzehntelang wusste fast niemand, dass hier auch die Asche von Menschen ruht, die nach dem Willen des Staates vergessen werden sollten. Der Friedhof hat einen kontrollierten Eingang und ist nicht für Besichtigungen geöffnet. Wenn Sie vorbeikommen, gehen Sie langsamer und sprechen Sie leise, um die Familien nicht zu stören, die ihre Angehörigen besuchen.
+
+Ein erster Entwurf für ein Krematorium am linken Ufer entstand 1937, wurde aber abgelehnt. Die steigende Zahl der Feuerbestattungen brachte die Stadt auf die Idee zurück, den Wettbewerb gewann der Architekt Josef Karel Říha, und 1951 begann der Bau. 1954 wurde es eröffnet, mit einem Kolumbarium und einem als Waldfriedhof angelegten Urnenhain samt einer Streuwiese um einen kleinen Teich. Die gesamte Anlage steht seit 2021 als Kulturdenkmal unter Schutz.
+
+In den 1950er Jahren beseitigte das kommunistische Regime die Leichen der von ihm Hingerichteten durch Einäscherung, zuerst in Strašnice und später in Motol. Die Urnen trugen keine Namen, nur Decknummern, und wurden hier in einem Gemeinschaftsgrab beigesetzt, ohne dass die Familien davon erfuhren. Noch in den 1960er Jahren wurden Urnen hierher gebracht: Am 5. Mai 1965 kamen 78 von ihnen aus dem Gefängnis Pankrác. Erst 1999 fand das Dokumentationszentrum der Konföderation der politischen Häftlinge die Unterlagen, die zeigten, was das Grab enthielt. Am 20. Mai 2000 wurde eine Ehrengrabstätte eröffnet, und etwa zwei Drittel der hier Bestatteten konnten seither identifiziert werden. Ehemalige Häftlinge kommen hier bis heute jedes Jahr zusammen.
+
+🎁 Bonus: Vor dem Tor steht die steinerne Frauenfigur Der Schmerz von Miloslav Hejný, 1955 für diesen Ort geschaffen. Die zweite Statue aus demselben Jahr, Vilím Amorts bronzene Verlöschende Schönheit, war ein Akt, und an einem solchen Ort war sie den Leuten unangenehm, also pflanzte man einen Strauch und einen Baum um sie herum. Die verdecken sie bis heute größtenteils.`,
     },
   },
   {
@@ -34703,6 +36832,13 @@ Největší návštěvu v historii zažil stadion 8. března 1967, kdy se na Aja
 球场史上最多的观众出现在1967年3月8日，约两万人挤进来看欧洲冠军杯对阿贾克斯。杜克拉那一晚成功晋级，一路打进半决赛，输给了凯尔特人。共产主义结束，军队的钱也跟着没了，球队一路下坠，后来才又爬回来。这座球场如今对它的观众来说实在太大，它的魅力也有一大半在这里。
 
 🎁 彩蛋：在英国，这支球队因为一件完全不相干的事而不朽。1986年，来自伯肯黑德的乐队“半人半饼干”发了一首歌，歌名叫《圣诞节我只想要一件杜克拉客场球衣》。从那以后英国球迷就不断来这里朝圣，那件紫红配黄袖的球衣，比赛日在这里就能买到。`,
+      de: `Die meisten großen Fußballklubs müssen sich ihren Kader erarbeiten. Dukla Prag hatte eine einfachere Methode: Es war der Klub der Armee, also konnte ein talentierter junger Spieler zum Wehrdienst eingezogen werden und, durch einen bemerkenswerten Zufall, genau in dessen Mannschaft landen. Die Juliska auf den Höhen über Dejvice ist der Ort, an dem dieses System seine Heimspiele austrug.
+
+Das Stadion wurde 1960 als neue Heimat für Dukla gebaut und mit einem Spiel gegen den Wiener Sportclub eröffnet. Es kam in den besten Jahren des Klubs. Dukla gewann insgesamt elf tschechoslowakische Meistertitel, viele davon in den 1950er- und 1960er-Jahren, angeführt von Josef Masopust, der 1952 aus Teplice geholt worden war und 1962 zu Europas Fußballer des Jahres gewählt wurde.
+
+Die größte Kulisse seiner Geschichte erlebte das Stadion am 8. März 1967, als sich rund 20.000 Menschen für das Spiel gegen Ajax Amsterdam im Europapokal der Landesmeister hineindrängten. Dukla kam an jenem Abend weiter und erreichte das Halbfinale, wo es gegen Celtic verlor. Mit dem Ende des Kommunismus versiegte auch das Geld der Armee, und der Klub stürzte tief, bevor er sich wieder hocharbeitete. Das Stadion wirkt heute viel zu groß für sein Publikum, und genau darin liegt ein guter Teil seines Charmes.
+
+🎁 Bonus: In Großbritannien ist der Klub aus einem ganz anderen Grund unsterblich. 1986 veröffentlichte die Band Half Man Half Biscuit aus Birkenhead einen Song namens „All I Want for Christmas Is a Dukla Prague Away Kit“. Seitdem pilgern britische Fans hierher, und das Trikot, weinrot mit gelben Ärmeln, konnte man an Spieltagen hier kaufen.`,
     },
   },
   {
@@ -35002,6 +37138,11 @@ The railway came here because of sugar. The new sugar factory in Modřany needed
 这条铁路是因为糖才修到这里的。新建的莫德扎尼糖厂需要运进原料、运出产品，这条线就这样起了头。1900年5月1日，第一列客车跑完了从切尔恰尼经弗拉内到布拉格的全程。这条线后来成了“波萨扎瓦太平洋线”的一部分，一代又一代布拉格的徒步爱好者周末坐着它去林子里，如今它依然是一条日常的本地线路。一出车站，就是一段长长的、平坦而安静的河岸，散步的人和骑车的人共用。
 
 🎁 彩蛋：1897年，发明家弗朗蒂舍克·克日日克在通往弗拉内的这条线上试验了他的蓄电池机车，所以这段安静的河岸，在19世纪就见过电动列车的试车。`,
+      de: `Der Bahnhof Modřany ist eine kleine Station, die die meisten Fahrgäste benutzen, ohne zweimal hinzuschauen. Geht man aber von dort zum Wasser hinunter, erreicht man einen der schönsten Orte am Prager Stadtrand, um die Moldau zu genießen: ein breiter Fluss, bewaldete Hänge am anderen Ufer und sehr wenig Stadt im Weg.
+
+Die Eisenbahn kam wegen des Zuckers hierher. Die neue Zuckerfabrik in Modřany brauchte einen Weg, um Rohstoffe heranzuschaffen und ihre Erzeugnisse abzutransportieren, und das brachte die Strecke ins Rollen. Der erste Personenzug fuhr die ganze Strecke von Čerčany über Vrané nach Prag am 1. Mai 1900. Die Linie wurde Teil des Posázavský Pacifik, der Strecke, die Generationen von Prager Trampern am Wochenende hinaus in die Wälder brachte, und heute ist sie noch immer eine alltägliche Lokalbahn. Gleich vor dem Bahnhof liegt ein langes, flaches und ruhiges Ufer, das sich Spaziergänger und Radfahrer teilen.
+
+🎁 Bonus: 1897 erprobte der Erfinder František Křižík auf der Strecke Richtung Vrané seinen akkubetriebenen Triebwagen, und so sah dieses stille Stück Flussufer schon Testfahrten elektrischer Züge, bevor das 19. Jahrhundert zu Ende war.`,
     },
   },
   {
@@ -35030,6 +37171,11 @@ Rybníky kolem Šeberova jsou pozůstatkem rozsáhlé prameništní oblasti a Ko
 舍贝罗夫周围的池塘，是一大片泉源地带留下的痕迹，科瓦日斯基池塘也属于昆拉蒂采溪源头一带的这串水面。它在附近受保护的赫尔恩奇日草甸之外，日子也不如名气更大的邻居好过：它曾是私人产业，2007年7月这里出现过大批死鱼，人们归咎于酷暑和堆在池塘后半部的垃圾。
 
 🎁 彩蛋：这个名字的意思是“铁匠的”。今天站在岸边，鸭子有的是，铁匠的影子却一点也找不到。`,
+      de: `Der Kovářský rybník ist der stille Vetter des Šeberák. Während sich sein berühmter Nachbar an heißen Tagen mit Badenden füllt, bleibt dieser Teich zwischen den Häusern und Bäumen von Šeberov meist für sich. Niemand fährt quer durch Prag, um ihn zu sehen, und genau deshalb lohnt sich der Besuch.
+
+Die Teiche um Šeberov sind der Rest eines großen Quellgebiets, und der Kovářský rybník gehört zu der Kette von Gewässern rund um die Quelle des Kunratický potok. Er liegt außerhalb der nahen geschützten Hrnčíře-Wiesen und hatte es schwerer als seine bekannteren Nachbarn: Er war in Privatbesitz, und im Juli 2007 wurden eine Hitzewelle und am hinteren Ende abgeladener Müll für ein großes Fischsterben verantwortlich gemacht.
+
+🎁 Bonus: „Kovářský“ bedeutet „des Schmieds“. Wer heute am Ufer steht, findet jede Menge Enten und keine Spur von einem Schmied.`,
     },
   },
   {
@@ -35064,6 +37210,13 @@ Nejtěžší léta přišla ve 20. století. Za druhé světové války ztratily
 最难的日子在20世纪。第二次世界大战期间，利帕尼失去了地方自治，五户农民里有三户被迫举家迁往边境地区。1974年7月1日，村子并入布拉格，1990年起归属科洛夫拉蒂城区。
 
 🎁 彩蛋：1949年，当地人把农民党政治家安东宁·什韦赫拉的纪念碑藏进了一处农庄的旧井里，躲开了新政权。它后来重见天日，如今立在日查尼。`,
+      de: `Eine gewöhnliche Dorfkirche mit kleinem Friedhof, in einem Dorf, dessen Name Geschichtsfans auf die falsche Fährte lockt. Dies ist nicht das Lipany der großen Schlacht von 1434, die die Hussitenkriege beendete. Jenes liegt östlich von Prag. Dieses Lipany ist nach den Linden benannt, und sein Ruhm ist viel leiser.
+
+Die Kirche stand schon vor 1352, und das Dorf ist noch älter: Ein Havel von Lipany ist vor 1325 belegt. Im Dreißigjährigen Krieg wurde die Kirche beschädigt und verlor drei Glocken, und das niedergebrannte Pfarrhaus wurde nie wieder aufgebaut. Was man heute sieht, wirkt neuromanisch.
+
+Die schwersten Jahre kamen im 20. Jahrhundert. Im Zweiten Weltkrieg verlor Lipany seine örtliche Selbstverwaltung, und drei seiner fünf Bauern wurden mit ihren Familien zwangsweise ins Grenzgebiet umgesiedelt. Am 1. Juli 1974 wurde das Dorf ein Teil Prags, seit 1990 gehört es zum Stadtteil Kolovraty.
+
+🎁 Bonus: 1949 versteckten die Dorfbewohner ein Denkmal für den Agrarpolitiker Antonín Švehla in einem alten Brunnen auf einem Hof des Ortes, außer Reichweite des neuen Regimes. Später kam es wieder ans Licht und steht heute in Říčany.`,
     },
   },
   {
@@ -35099,6 +37252,13 @@ Pro obojživelníky je to jedno z nejlepších míst v Praze: žijí tu čolci, 
 这里是布拉格两栖动物最丰富的地方之一，有蝾螈、铃蟾、雨蛙和好几种蛙。鹭和翠鸟在这里捕鱼，林子里还有在捷克非常罕见的大天牛。
 
 🎁 彩蛋：有一个池塘名叫弗拉赫，捷克语的意思是“凶手”。它其实是个再平静不过的池塘。不过还是带个朋友一起来吧。`,
+      de: `Ein paar Minuten zu Fuß von den Plattenbauten von Jižní Město, und die Stadt hört einfach auf. Der Milíčover Wald mit seiner Kette von Teichen ist ein Naturdenkmal, in dem Frösche und Eisvögel neben Prags größter Plattenbausiedlung ihren Geschäften nachgehen, offenbar ohne zu ahnen, dass jemand eine gebaut hat.
+
+Er entstand im 18. Jahrhundert als Wildgehege mit Fasanerie, und im 19. Jahrhundert wurde er dank Graf Arnošt Emanuel Silva-Tarouca, dem Gründer des Parks von Průhonice, zu einem bekannten Jagdrevier. Der größte Teil des heutigen Waldes wurde zwischen 1890 und 1910 gepflanzt. Der Bau von Jižní Město in den 1980er-Jahren legte große Teile des Gebiets trocken und kostete es viele Pflanzen, doch 1988 wurde es zum Naturdenkmal erklärt. Die Teiche reihen sich am Milíčover Bach auf: der Milíčovský, der größte, dann der kleine Kančík, Homolka und weiter hinten Vrah mit seiner Insel.
+
+Für Amphibien ist es einer der besten Orte in Prag, mit Molchen, Unken, Laubfröschen und mehreren Froscharten. Reiher und Eisvögel fischen hier, und in den Wäldern lebt der Große Eichenbock, in Tschechien sehr selten.
+
+🎁 Bonus: Einer der Teiche heißt Vrah, das bedeutet „Mörder“. Es ist ein vollkommen friedlicher Teich. Nehmen Sie trotzdem jemanden mit.`,
     },
   },
   {
@@ -35128,6 +37288,11 @@ První zmínka o vsi pochází z roku 1313 ze soupisu majetku vyšehradské kapi
 村子最早见于1313年维谢赫拉德教士团的财产清单。它的名字多半来自捷克语的“熊”，或者一个叫“熊”的人。1867年起它是独立的村镇，1974年7月1日并入布拉格。1993年5月，市议会批准了它的徽章：绿地上一头爪握连枷的熊。这是当时少数获批的城区徽章之一，一些议员反对，说这头熊不合纹章学规范，又和柏林的熊太像。辩论最后被副市长伊日·埃克斯纳一句话结束了：“我认为柏林的熊比这头还丑。”
 
 🎁 彩蛋：这里罗基特卡河边的草地上有一棵受保护的小叶椴，按树干周长算是布拉格同类中第二大的。至今没有人报告看到过熊。`,
+      de: `Nedvězí ist ein Dorf mit ein paar hundert Einwohnern am südöstlichen Rand Prags, und seine große Stunde schlug nicht auf einem Schlachtfeld, sondern in einer Ratsdebatte über einen Bären. Nur wenige Orte der Hauptstadt können von sich sagen, dass eine Beleidigung Berlins über ihr Wappen entschied.
+
+Erstmals erwähnt wird das Dorf 1313, im Besitzverzeichnis des Wyschehrader Kapitels. Sein Name kommt höchstwahrscheinlich vom tschechischen Wort für Bär oder von einem Mann namens Bär, und von 1867 an war es eine selbstständige Gemeinde, bis es am 1. Juli 1974 zu Prag kam. Im Mai 1993 genehmigte die Stadtverordnetenversammlung sein Wappen: einen Bären mit einem Dreschflegel auf grünem Feld. Es war eines der wenigen Bezirkswappen, die damals genehmigt wurden, und einige Stadtverordnete wandten ein, der Bär verstoße gegen die Regeln der Heraldik und sehe dem Berliner Bären zu ähnlich. Beendet wurde der Streit von Vizebürgermeister Jiří Exner: „Ich finde, der Berliner Bär ist sogar noch hässlicher als dieser hier.“
+
+🎁 Bonus: Auf einer Wiese an der Rokytka steht hier eine geschützte Winterlinde, nach dem Stammumfang die zweitgrößte ihrer Art in Prag. Ein Bär wurde bisher nicht gemeldet.`,
     },
   },
   {
@@ -35157,6 +37322,11 @@ A přesto je toto malé místo na severním okraji města jedním z více než s
 可就是这么个城市北缘的小地方，也是组成首都的一百多个地籍区之一，在地图上和老城平起平坐。如今它属于布拉格18区的恰科维采城区，住着大约1800人。农庄旁曾有一座设防宅邸，早就没了。
 
 🎁 彩蛋：能走到这里，您就看到了几乎没有游客见过的布拉格。老城有人山人海，米什科维采有一整个池塘。`,
+      de: `Miškovice ist ein unscheinbares kleines Dorf und würde das als Erstes zugeben. Es gibt einen Dorfplatz. Neben dem Dorfplatz einen Teich. Neben dem Teich einen Glockenturm. Das ist ungefähr die ganze Führung, und sie ist vorbei, bevor der Kaffee kalt wird.
+
+Und doch ist dieser kleine Ort am Nordrand der Stadt einer der mehr als hundert Katastralbezirke, aus denen die Hauptstadt besteht, mit genau demselben Rang auf der Karte wie die Altstadt. Heute gehört er zum Stadtteil Čakovice in Prag 18 und hat etwa 1.800 Einwohner. Beim Gutshof stand einst eine Feste, doch die ist längst verschwunden.
+
+🎁 Bonus: Wer es bis hierher geschafft hat, hat eine Seite Prags gesehen, die fast kein Besucher je zu Gesicht bekommt. Die Altstadt hat die Massen. Miškovice hat den Teich ganz für sich.`,
     },
   },
   {
@@ -35186,6 +37356,11 @@ První písemné zprávy o Hostavicích pocházejí z roku 1432 a až do polovin
 霍斯塔维采最早见于1432年的记载，到19世纪中叶都靠种地过日子。老村留下来的，是城堡公园入口旁的小钟楼和对面高高的粮仓。所谓的“城堡”，其实是19世纪末的一座大型单层别墅。1934年，巴塔鞋业连同庄园的土地一起买下了它，打算在这里建一座花园城市。这座城没有全部建成，空着的土地在战前成了军事训练场。1968年，霍斯塔维采并入布拉格。
 
 🎁 彩蛋：霍斯塔维采溪把村子分成两半，流到村子下方不远处汇入罗基特卡河。沿着水走一小段，就能走完这段没有建成的未来。`,
+      de: `Hostavice ist ein stilles Dorf an einem Bach im Osten Prags, die Art Ort, durch die man auf dem Weg woandershin nur durchfährt. In den 1930er-Jahren aber blickte die berühmteste Schuhfirma des Landes auf diese Felder und sah eine Stadt der Zukunft. Die Stadt ist nie gekommen.
+
+Hostavice wird 1432 erstmals erwähnt und lebte bis Mitte des 19. Jahrhunderts von der Landwirtschaft. Ein kleiner Glockenturm am Eingang zum Schlosspark und ein hoher Getreidespeicher gegenüber sind alles, was vom alten Dorf übrig ist. Das „Schloss“ selbst ist eine große eingeschossige Villa aus dem späten 19. Jahrhundert. 1934 kaufte die Schuhfirma Baťa sie mitsamt den Ländereien des Gutes und plante hier eine Gartenstadt. Sie wurde nie vollständig gebaut, und vor dem Krieg diente das leere Land als militärischer Übungsplatz. Zu Prag kam Hostavice 1968.
+
+🎁 Bonus: Der Hostavický potok teilt das Dorf in zwei Hälften, bevor er kurz unterhalb in die Rokytka mündet. Ein kurzer Spaziergang am Wasser entlang führt einen durch die ganze ungebaute Zukunft.`,
     },
   },
   {
@@ -35215,6 +37390,11 @@ První písemná zmínka o vsi pochází z roku 1356 a její starší jméno Zby
 村子最早见于1356年的记载，旧名兹比尼采，意思是“兹比尼亚家的人的村子”。1850年到1974年它是独立的村镇，1974年7月1日并入布拉格。这里有一座小钟楼，还有一处设防宅邸的旧址，所在的农庄如今已经拆了。老帝国大道边曾有一家车马客栈，也早没了。这座小公墓在通往利帕尼的街上，里面受保护的椴树投下的树荫，比它要遮的坟墓还多。
 
 🎁 彩蛋：布拉格最小的公墓所在的街，是以邻村利帕尼命名的。连纪录保持者也只是在给别的地方指路。`,
+      de: `Benice ist ein kleines Dorf zwischen den Feldern im Südosten Prags, und es hält einen Rekord, mit dem man nicht unbedingt prahlen würde: den kleinsten Friedhof der Stadt. Prag hat Begräbnisstätten von der Größe kleiner Städte. Benice hat einen, den man hinter einer Scheune verlieren könnte.
+
+Das Dorf wird erstmals 1356 erwähnt, und sein älterer Name Zbynice bedeutete das Dorf der Leute des Zbyňa. Ab 1850 war es eine eigenständige Gemeinde, bis es am 1. Juli 1974 zu Prag kam. Es gibt einen Glockenturm und die Stelle einer alten Feste auf dem Gelände eines inzwischen abgerissenen Gutshofs. An der alten Kaiserstraße stand hier einst ein Fuhrmannsgasthof, auch er ist verschwunden. Der kleine Friedhof in der Straße K Lipanům hat geschützte Linden, die ihm mehr Schatten spenden, als er Gräber zu bedecken hat.
+
+🎁 Bonus: Die Straße mit Prags kleinstem Friedhof ist nach dem Nachbardorf Lipany benannt, sodass selbst der Rekordhalter nur den Weg woandershin weist.`,
     },
   },
   {
@@ -35272,6 +37452,11 @@ Otevřeno bylo 4. října 1873 se zahájením provozu celé trati Rakouské seve
 车站于1873年10月4日随奥地利西北铁路全线通车启用，当时叫赫瓦利-波切尔尼采。1929年，原来的站房扩建成今天的样子，同一年名字改成了上波切尔尼采。1974年这座小城并入布拉格，两年后车站的名字也加上了“布拉格”。后来线路改造又带来了岛式站台和无障碍地下通道。除了开往利萨的本地列车，这里也办理货运。
 
 🎁 彩蛋：2022年到2024年施工期间，站房全面翻修，还开了一家咖啡馆。过了一个半世纪，在这里等车终于能喝上一杯像样的咖啡了。`,
+      de: `Dieser Bahnhof ist genau an seinem Platz geblieben, während die Welt ihm immer wieder einen neuen Namen gab. Er steht hier seit 1873, hat drei Namen getragen, und seine Nahverkehrszüge haben die Leute unter allen dreien still und leise nach Prag gebracht.
+
+Eröffnet wurde er am 4. Oktober 1873 mit der gesamten Strecke der Österreichischen Nordwestbahn, unter dem Namen Chvaly-Počernice. Das ursprüngliche Gebäude wurde 1929 auf seine heutige Größe erweitert, im selben Jahr, in dem der Name zu Horní Počernice wechselte. Der Ort kam 1974 zu Prag, und zwei Jahre später bekam auch der Bahnhof sein „Praha“. Der Umbau der Strecke brachte seither einen Mittelbahnsteig und eine barrierefreie Unterführung, und der Bahnhof dient neben dem Nahverkehr in Richtung Lysá nad Labem auch dem Güterverkehr.
+
+🎁 Bonus: Bei den Arbeiten von 2022 bis 2024 wurde das Bahnhofsgebäude vollständig renoviert, und ein Café zog ein. Nach anderthalb Jahrhunderten gibt es zum Warten auf den Zug hier endlich einen anständigen Kaffee.`,
     },
   },
   {
@@ -35300,6 +37485,11 @@ Jezuité, kteří panství převzali roku 1652, tu v roce 1660 postavili hned ve
 1652年接手庄园的耶稣会士，1660年在老要塞旁边建了一座圣安妮小礼拜堂。1734年那场把要塞变成城堡的大火，大概也波及了它。1773年耶稣会被取缔后，它在1793年到1794年间改建成圣卢德米拉教堂，钟楼是19世纪初加上的。
 
 🎁 彩蛋：教堂和城堡至今仍是一个建筑整体，却不再是同一个主人。城堡归上波切尔尼采城区，教堂归教会，这对贴得极近的邻居如今各听各的。`,
+      de: `Diese kleine Kirche steht so nah am Schloss Chvaly, dass beide wie ein einziges Gebäude wirken, und so hat es auch mehr oder weniger angefangen: als Schlosskapelle. Später wurde sie erwachsen, wechselte ihre Heilige und zog innerlich aus, wenn auch nicht räumlich.
+
+Die Jesuiten, die das Gut 1652 übernahmen, bauten hier 1660 direkt neben der alten Feste eine Kapelle der heiligen Anna. Der Brand von 1734, nach dem aus der Feste ein Schloss wurde, beschädigte wahrscheinlich auch die Kapelle. Nach der Aufhebung des Jesuitenordens 1773 wurde sie 1793 und 1794 zur Kirche der heiligen Ludmila umgebaut, und der Turm kam im frühen 19. Jahrhundert hinzu.
+
+🎁 Bonus: Kirche und Schloss bilden bis heute ein bauliches Ganzes, haben aber keinen gemeinsamen Hausherrn mehr. Das Schloss gehört dem Stadtteil Horní Počernice, die Kirche der Kirche, und so unterstehen diese beiden sehr engen Nachbarn heute verschiedenen Eigentümern.`,
     },
   },
   {
@@ -35467,6 +37657,11 @@ Barokní socha z konce 17. století tu nezačínala. Stála na Kampě až do rok
 这是一尊17世纪末的巴洛克雕像，最初并不在这里。它原本立在坎帕岛上，1939年才搬到花园两座池塘中靠下的那座，就在夏宫上方。题材是他的第二项任务：一条多头水蛇，砍掉一个头就长出两个。这么一想，放在水池里还挺合理。
 
 🎁 彩蛋：上面那座池塘有自己的住户，是雕塑家扬·劳达1953年做的海狮。这两位当中，看起来轻松的只有一个。`,
+      de: `Herkules ringt seit mehr als drei Jahrhunderten mit der Hydra, und seit gut achtzig Jahren tut er es in einem Teich. Nach den nassen Füßen hat ihn niemand gefragt. Die meisten Vorübergehenden suchen den Wasserfall, und der größte Held der Antike bekommt im Vorbeigehen einen flüchtigen Blick.
+
+Die Statue ist barock, vom Ende des 17. Jahrhunderts, und ihre Laufbahn begann nicht hier. Bis 1939 stand sie auf Kampa, dann wurde sie in den unteren der beiden Teiche des Gartens oberhalb des Sommerpalais versetzt. Das Thema ist seine zweite Arbeit: eine vielköpfige Wasserschlange, der für jeden abgeschlagenen Kopf zwei neue wuchsen, und damit ist ein Teich am Ende doch ein recht passender Ort.
+
+🎁 Bonus: Der obere Teich hat einen eigenen Bewohner, einen Seelöwen des Bildhauers Jan Lauda von 1953. Von den beiden wirkt nur einer entspannt.`,
     },
   },
   {
@@ -35594,6 +37789,11 @@ Patří k Zahradě Kinských, která dostala dvě okrasná jezírka a vodopád j
 它属于金斯基花园。花园建了两座观赏池塘和一道瀑布，作为山下夏宫的浪漫陪衬。周围的小路在近年的花园修复中重新铺过，不远处还有一座儿童游乐场，这里的背景音大多由它提供。
 
 🎁 彩蛋：上面那座池塘的常住客人是一头海狮，出自雕塑家扬·劳达1953年之手。它离大海很远，至今没抱怨过一句。`,
+      de: `Eine Hügelkuppe ist nicht gerade der Ort, an dem sich Wasser freiwillig sammelt, also musste jemand darauf bestehen. Dieser kleine Teich ist das Werk von Gartengestaltern des 19. Jahrhunderts, die fanden, dass eine romantische Landschaft ohne etwas, in dem sich die Bäume spiegeln, unvollständig sei, und die bereit waren, es eigens einen Hügel hinaufzubringen, um das zu beweisen.
+
+Er gehört zum Kinský-Garten, der mit zwei Zierteichen und einem Wasserfall als romantische Ergänzung zum Sommerpalais weiter unten angelegt wurde. Die Wege um den Teich wurden bei der jüngsten Restaurierung des Gartens erneuert, und nicht weit entfernt liegt ein Kinderspielplatz, der für den Großteil der Geräuschkulisse sorgt.
+
+🎁 Bonus: Dauergast am oberen Teich ist ein Seelöwe, 1953 von Jan Lauda in Stein gehauen. Er ist weit weg vom Meer und hat sich noch kein einziges Mal beschwert.`,
     },
   },
   {
@@ -35622,6 +37822,11 @@ Květnice vznikla v letech 1935 až 1937 jako součást Růžového sadu podle n
 克维特尼采花园建于1935年到1937年，是玫瑰园的一部分，由建筑师Z.普罗富斯设计。在巴洛克城防旁边约1600平方米的填土上，种下了3000多株宿根花卉和球根植物。这里有一百多种木本和宿根植物，在布拉格的花园里找不到第二家，近年市政府又把它修复后重新向游人开放。
 
 🎁 彩蛋：整座花园都建在专门运来的填土上。也就是说，佩特任山最精致的角落之一，严格来讲是一堆非常成功的土。`,
+      de: `Nebenan bekommt der Rosengarten die Menschenmassen und die Hochzeitsfotografen. Dieser kleine, umfriedete Garten, an die alte Stadtmauer geschmiegt, bekommt die Leute, die wissen, dass Rosen nur eine Idee unter vielen sind. Er ist ein Garten für alle, die ihre Blumen gern mit Pflanzplan und einer erstaunlichen Portion Ehrgeiz haben.
+
+Květnice entstand zwischen 1935 und 1937 als Teil des Rosengartens nach einem Entwurf des Architekten Z. Profous. Auf etwa 1.600 Quadratmetern aufgeschüttetem Boden neben der barocken Befestigung wurden mehr als 3.000 Stauden und Zwiebelpflanzen gesetzt. Mit über hundert Arten von Gehölzen und Stauden hat er unter den Prager Gärten kein echtes Gegenstück, und die Stadt hat ihn vor Kurzem für Besucher restauriert.
+
+🎁 Bonus: Das Ganze steht auf eigens herangeschafftem Füllmaterial, und so ist einer der zartesten Winkel des Petřín streng genommen ein sehr gelungener Erdhaufen.`,
     },
   },
   {
@@ -35716,6 +37921,11 @@ Born in 1880 in what is now Slovakia, Štefánik studied astronomy at Charles Un
 他1880年生于今天的斯洛伐克，在布拉格的查理大学读天文学，后来去了法国，在勃朗峰上做观测，又随科学考察队走遍世界。第一次世界大战中，他成了法国军队的飞行员和将军，和马萨里克、贝奈斯一起为捷克斯洛伐克的诞生奔走。1919年5月4日，他的飞机在飞近布拉迪斯拉发时坠毁，他不幸遇难。雕像出自博胡米尔·卡夫卡之手。
 
 🎁 彩蛋：这位卡夫卡是雕塑家，不是那位作家。布拉格的雕像多到需要特别说明一下。`,
+      de: `Milan Rastislav Štefánik passt kaum auf einen einzigen Sockel. Astronom, französischer General, Pilot, Diplomat und Mitbegründer eines Staates: All das brachte er in 38 Jahren unter. Die Bronze steht hier vor der Sternwarte, die seinen Namen trägt, und das ist für einen Mann, der mit dem Blick in den Himmel anfing, zumindest die richtige Adresse.
+
+Štefánik wurde 1880 in der heutigen Slowakei geboren, studierte Astronomie an der Karls-Universität in Prag und ging dann nach Frankreich, wo er vom Mont Blanc aus beobachtete und auf wissenschaftlichen Expeditionen um die Welt reiste. Im Ersten Weltkrieg wurde er Pilot und General der französischen Armee und arbeitete gemeinsam mit Masaryk und Beneš an der Gründung der Tschechoslowakei. Er starb am 4. Mai 1919, als sein Flugzeug beim Anflug auf Bratislava abstürzte. Die Statue stammt von Bohumil Kafka.
+
+🎁 Bonus: Kafka ist hier der Bildhauer, nicht der Schriftsteller. Prag hat genug Statuen, um diese Unterscheidung zu brauchen.`,
     },
     wikipediaUrl: 'https://en.wikipedia.org/wiki/Statue_of_Milan_Rastislav_%C5%A0tef%C3%A1nik,_Prague',
   },
@@ -35806,6 +38016,11 @@ Kaple pochází ze 30. let 18. století, kdy na Petříně vznikla první kří�
 礼拜堂建于18世纪30年代，当时佩特任山上修起了第一条苦路，隔壁的圣劳伦斯主教座堂把它算作捷克最早的苦路之一。19世纪30年代，建筑师约瑟夫·克兰纳把路线改建成今天路边的十四座壁龛小堂，画作出自约瑟夫·富里希之手。礼拜堂本身也已经全面修复。
 
 🎁 彩蛋：抬头看看立面。那幅《复活》五彩刮画，是按米科拉什·阿莱什的设计做的。这位19世纪捷克艺术的大人物在这里的工作条件，可比他给国家剧院干活时朴素多了。`,
+      de: `Tausende Menschen erreichen jeden Tag den Gipfel des Petřín und denken dabei an den Aussichtsturm. Ein paar von ihnen bemerken, dass sie gerade auch eine Wallfahrt beendet haben. In dieser kleinen Barockkapelle neben St. Laurentius findet der Kreuzweg des Hügels seinen Höhepunkt, ob der Besucher nun Buße eingeplant hatte oder nicht.
+
+Die Kalvarienkapelle stammt aus den 1730er Jahren, als auf dem Petřín die ersten Kreuzwegstationen angelegt wurden, und die benachbarte Kathedrale St. Laurentius zählt sie zu den ältesten des Landes. In den 1830er Jahren baute der Architekt Josef Kranner den Weg zu den vierzehn Nischenkapellen um, die ihn bis heute säumen, mit Bildern von Josef Führich. Die Kapelle selbst wurde inzwischen vollständig restauriert.
+
+🎁 Bonus: Ein Blick auf die Fassade lohnt sich: Das Sgraffito der Auferstehung geht auf einen Entwurf von Mikoláš Aleš zurück, einem der großen Namen der tschechischen Kunst des 19. Jahrhunderts, der hier unter deutlich bescheideneren Umständen arbeitete als bei seinen Aufträgen für das Nationaltheater.`,
     },
   },
   {
@@ -35924,6 +38139,11 @@ Fontána stojí v dolní části petřínských sadů nedaleko lanovky, tam, kde
 喷泉在佩特任山花园的下部，靠近缆车，从乌耶兹德上来的小路正是从这里开始变陡。城市往公园里放这种东西，就是为了让行人有地方停一停，让小孩有地方被大人拽走。大多数人上山时径直走过，于是它留给了那些喘不上气的人。
 
 🎁 彩蛋：从这里往上坡很陡，这是你承认“我就是想歇会儿”之前，最后一个可以假装看风景的好借口。`,
+      de: `Zwanzig Schritte von Jan Neruda entfernt, der sein Leben lang die Leute der Kleinseite mit kritischem Blick beobachtete, ist eine Gruppe von Knaben damit beschäftigt, rein gar nichts von literarischem Interesse zu tun. Niemand hat eine Geschichte über sie geschrieben. Sie sind einfach ein kleiner Brunnen an einem Hang, und damit scheinen sie vollkommen zufrieden zu sein.
+
+Der Brunnen steht im unteren Teil der Gärten am Petřín, nahe der Standseilbahn, wo die Wege von Újezd aus zu steigen beginnen. Er ist genau die Art Ding, die eine Stadt in einen Park stellt, damit Spaziergänger einen Ort zum Innehalten haben und kleine Kinder einen Ort, von dem man sie wegziehen muss. Die meisten gehen auf dem Weg nach oben direkt daran vorbei, und so bleibt er denen überlassen, die außer Atem sind.
+
+🎁 Bonus: Von hier an wird der Aufstieg steil, und dies ist die letzte gute Ausrede, stehen zu bleiben und sich etwas anzusehen, bevor man zugeben muss, dass man einfach eine Pause braucht.`,
     },
   },
   {
@@ -35959,6 +38179,13 @@ Werich se sem s rodinou nastěhoval roku 1945 a zůstal až do své smrti v roce
 1945年，韦里赫带着家人搬进来，一直住到1980年去世。两次大战之间，他和伊日·沃斯科维茨一起经营解放剧院，他们的讽刺剧把30年代的独裁者挖苦得太到位，以至于两人1939年不得不远走美国。回到布拉格后，他写作、演戏、讲故事，这栋房子也成了作家和演员聚会的地方；诗人弗拉基米尔·霍兰在1948年至1968年间住在一楼。2002年8月的洪水赶走了最后一批住户，关于它的去留争论了好几年之后，别墅为坎帕美术馆修复一新，2017年向公众开放，里面是关于韦里赫和他那个时代的展览。
 
 🎁 彩蛋：如果这个名字让你觉得在别处也听过，那可能是《菲姆法鲁姆》：韦里赫1960年出版的童话集，2002年起被拍成了一系列定格动画电影。`,
+      de: `Die Werich-Villa ist ein helles Haus am Rand des Kampa-Parks, direkt am Fluss, das den Namen eines Mannes trägt, dem es nie gehörte. Jan Werich, vielleicht der beliebteste Komiker der tschechischen Geschichte, mietete hier einfach fünfunddreißig Jahre lang eine Wohnung von der Stadt, was ihn nach Prager Maßstäben praktisch zum Hausherrn macht.
+
+Das Haus entstand im frühen 17. Jahrhundert als Gerberei, ein Gewerbe, das den Fluss brauchte und das man besser in einigem Abstand von den Nachbarn hielt, und wurde 1803 im klassizistischen Stil umgebaut. Ab 1761 gehörte es der Familie Nostitz, deren Hauslehrer Josef Dobrovský, der Gelehrte, der die Grundlagen der tschechischen Sprachwissenschaft legte, hier Ende des 18. Jahrhunderts lebte und arbeitete; eine Zeit lang hieß es deshalb Dobrovský-Haus.
+
+Werich zog 1945 mit seiner Familie ein und blieb bis zu seinem Tod 1980. Zwischen den Kriegen hatte er mit Jiří Voskovec das Befreite Theater geleitet, dessen Revuen die Diktatoren der 1930er-Jahre so treffend verspotteten, dass die beiden 1939 nach Amerika gehen mussten. Zurück in Prag schrieb, spielte und erzählte er, und das Haus wurde zum Treffpunkt von Schriftstellern und Schauspielern; der Dichter Vladimír Holan wohnte von 1948 bis 1968 im Erdgeschoss. Das Hochwasser im August 2002 vertrieb die letzten Mieter, und nach jahrelangem Streit über ihre Zukunft wurde die Villa für das Museum Kampa restauriert und 2017 mit einer Ausstellung über Werich und seine Zeit für die Öffentlichkeit geöffnet.
+
+🎁 Bonus: Wenn Ihnen der Name nicht nur von Kampa bekannt vorkommt, dann vielleicht von Fimfárum, Werichs Märchenbuch von 1960, nach dem ab 2002 eine Reihe von Stop-Motion-Filmen entstand.`,
     },
   },
   {
@@ -35999,6 +38226,13 @@ Trať zanikla v osmdesátých letech. Těšnovské nádraží, hrdou konečnou, 
 这条铁路在1980年代停运。气派的泰什诺夫车站在1985年3月16日被炸毁，岛上的海关楼和货仓却留了下来。
 
 🎁 彩蛋：一家铁路公司在布拉格的整座终点站，保存到今天的，竟是海关办公室和仓库。历史对气派的大门，往往没那么客气。`,
+      de: `Zwischen den gläsernen Bürobauten von River City stehen zwei kleine Backsteingebäude, die aussehen, als hätte ihnen niemand gesagt, dass sich das Viertel verändert hat. Sie sind der Rest eines Bahnhofs auf der Rohan-Insel, den die Österreichische Nordwestbahn 1872 errichtete: ein Zollhaus und ein langes Güterlager. Beide stehen unter Denkmalschutz, also mussten die Büros um sie herum wachsen.
+
+1873 erreichte die Strecke der Gesellschaft von Lysá nad Labem über Vysočany hier einen provisorischen Endpunkt, auf dem damals noch echten Inselgelände. Zwei Jahre später wurde sie bis zum prächtigen Bahnhof der Gesellschaft in Těšnov verlängert, der am 10. Mai 1875 eröffnete, und die Inselbauten wurden zum Güter- und Lagerbahnhof dahinter; vorher hatte das Zollhaus kurz auch als Empfangsgebäude gedient. Das zweigeschossige Zollhaus ist aus unverputztem Backstein mit steinernen Ecken und einem Giebel in der Mitte, und das eingeschossige Lager hat Türen und Fenster noch immer auf Höhe einer Laderampe.
+
+Die Strecke wurde in den 1980er-Jahren stillgelegt. Der Bahnhof Těšnov, der stolze Kopfbahnhof, wurde am 16. März 1985 gesprengt. Zollhaus und Lager auf der Insel überlebten.
+
+🎁 Bonus: Vom gesamten Prager Kopfbahnhof einer Eisenbahngesellschaft haben es ausgerechnet das Zollamt und der Schuppen bis in die Gegenwart geschafft. Mit dem großen Eingang ist die Geschichte nicht immer gnädig.`,
     },
   },
   {
@@ -36200,6 +38434,13 @@ Divadlo Viola zabírá sál ve dvorní přístavbě, kde bývala vinárna Viola.
 维奥拉剧院占用的是院子里侧楼的大厅，从前的维奥拉酒馆就在这里。剧场能坐八十人左右，专演根据文学作品改编的戏，诗歌和小说都有，所以在这里看一晚演出，常常更像是看一场活过来的朗读，而不是通常意义上的戏剧。
 
 🎁 彩蛋：波利夫卡还和安东宁·巴尔沙内克一起设计了市民会馆，此外还有布拉格的一长串立面。在国家大道的这一段，他的两栋楼肩并肩站着，像两个穿着同款衣服的亲戚。`,
+      de: `Ein Gebäude, das in riesigen Buchstaben PRAHA quer über seine Fassade schreibt, ist entweder sehr stolz auf seine Stadt oder will etwas verkaufen. Dieses tat beides: Es war das Jugendstil-Bürohaus der Versicherungsgesellschaft Praha. Sein Hofflügel, früher eine Weinstube, ist heute das Viola, eines der kleinsten und literarischsten Theater der Stadt.
+
+Der Architekt Osvald Polívka baute hier 1906 und 1907 ein älteres, schlichtes Empirehaus um und gab ihm eine der dekorativsten Fassaden an der Národní, mit Mosaiken und Schriftzügen, die jedem Vorübergehenden verkündeten, womit die Gesellschaft ihr Geld verdiente. Ein paar Jahre später baute Polívka auch das benachbarte Topič-Haus, sodass die beiden Nachbarn von derselben Hand stammen, und das sieht man ihnen an. Heute gehört das Gebäude der Tschechischen Akademie der Wissenschaften, die ein paar Häuser weiter ihren Sitz hat.
+
+Das Theater Viola füllt den Saal im Hofanbau, wo früher die Weinstube Viola war. Es hat rund achtzig Plätze und hat sich auf Inszenierungen nach literarischen Texten spezialisiert, Lyrik wie Prosa, sodass ein Abend hier oft eher einer lebendig gewordenen Lesung gleicht als einem Theaterstück im üblichen Sinn.
+
+🎁 Bonus: Polívka entwarf zusammen mit Antonín Balšánek auch das Gemeindehaus und dazu eine ganze Reihe weiterer Prager Fassaden. Auf diesem Abschnitt der Národní stehen zwei seiner Gebäude nebeneinander wie Familienmitglieder, die sich gleich anziehen.`,
     },
   },
   {
@@ -36235,6 +38476,13 @@ Po roce 1989 znovu ožila a od roku 1990 se v ní předává Cena Jindřicha Cha
 1989年以后，画廊重新活了过来。从1990年起，捷克最知名的青年艺术家奖项金德里赫·哈卢佩茨基奖就在这里颁发。此后它几次易手经营，但仍是一个让当代艺术隔着玻璃和国家大道上的路人相遇的地方。
 
 🎁 彩蛋：什帕拉太爱蓝色了，捷克的艺术评论家干脆管他风景画里那种浓烈明亮的蓝叫“什帕拉蓝”。以他命名的画廊，几乎不可能不是明快的。`,
+      de: `Die Václav-Špála-Galerie ist ein kleiner Ausstellungsraum mit einem großen Fenster zur Národní, und 1969 fand hier Marcel Duchamps einzige Ausstellung in Prag statt. Das ist ein bisschen so, als würde eine Dorfkneipe damit prahlen, dass dort einst die Beatles gespielt haben, nur dass es hier stimmt.
+
+Schon von 1916 bis 1938 waren die Räume eine Galerie, betrieben von der Familie Rubeš. 1938 baute der Architekt František Zelenka das Haus für den Verlag Vilímek und seine Buchhandlung um, und ab 1941 war es wieder eine Galerie. 1959 wurde sie nach dem Maler Václav Špála benannt, einem der Begründer der tschechischen modernen Kunst. Ab 1965 leitete sie der Kritiker Jindřich Chalupecký, der sie für ein paar kurze Jahre zu einer der kühnsten Galerien Mitteleuropas machte, bis die Normalisierung der 1970er-Jahre ihr Licht dämpfte.
+
+Nach 1989 erwachte sie wieder zum Leben, und seit 1990 wird hier der Jindřich-Chalupecký-Preis verliehen, der bekannteste tschechische Preis für junge Künstler. Seitdem hat sie mehrmals den Betreiber gewechselt, aber sie ist immer noch eine Adresse, an der zeitgenössische Kunst den Passanten der Národní durch die Scheibe begegnet.
+
+🎁 Bonus: Špála liebte Blau so sehr, dass tschechische Kunstkritiker vom „Špála-Blau“ sprechen, dem tiefen, leuchtenden Blau seiner Landschaften. Eine nach ihm benannte Galerie konnte kaum anders als heiter sein.`,
     },
   },
   {
@@ -36270,6 +38518,13 @@ Drn je propojený s barokním Schönkirchovským palácem za ním v Mikulandské
 大楼和后面米库兰斯卡街上的巴洛克式舍恩基尔希宫连在一起，从老宫殿里抢救下来的材料被用在了楼内。里面有办公室、商店、餐厅、咖啡馆和画廊，从人行道上看，它的露台就像一座误闯市中心的空中花园。
 
 🎁 彩蛋：每年春天，阳台上的郁金香开出红、白、蓝三色，种得让整个立面拼成一面捷克国旗。这大概是布拉格唯一一面需要浇水的国旗。`,
+      de: `„Drn“ heißt auf Tschechisch „Rasensode“, und der Name ist kein Scherz: Dieses gläserne Bürogebäude an der Národní třída trägt sein Grün auf hölzernen Balkonen bis ganz nach oben. Es füllt eine Lücke, die ein halbes Jahrhundert lang ein Parkplatz war, und das ist an Prags berühmtestem Boulevard eine lange Zeit für ein Loch.
+
+Die Lücke entstand 1966, als zwei historische Häuser abgerissen wurden und an ihrer Stelle nichts gebaut wurde. Die leere Ecke wurde zum provisorischen Parkplatz, und 2008 malte der italienische Street-Art-Künstler Blu ein großes Wandbild auf die Nachbarwand. Dann entwarf der Architekt Stanislav Fiala den Neubau, der ab 2012 errichtet und im September 2017 abgenommen wurde; er brachte Fiala 2019 den Preis „Architekt des Jahres“ ein. Das Haus kostete rund 1,5 Milliarden Kronen und wurde 2019 an den deutschen Fonds KGAL verkauft.
+
+Drn ist mit dem barocken Schönkirch-Palais dahinter in der Mikulandská verbunden, und Material, das aus dem alten Palais gerettet wurde, fand im Inneren neue Verwendung. Es beherbergt Büros, Läden, ein Restaurant, ein Café und Galerien, und vom Gehweg aus sehen seine Terrassen aus wie ein hängender Garten, der sich in die Innenstadt verirrt hat.
+
+🎁 Bonus: Jedes Frühjahr blühen die Tulpen auf den Balkonen rot, weiß und blau, so gepflanzt, dass die ganze Fassade die tschechische Flagge zeigt. Es ist wohl die einzige Nationalflagge Prags, die gegossen werden muss.`,
     },
   },
   {
@@ -36305,6 +38560,13 @@ Suvorov tu pobýval od 22. prosince 1799 do 28. ledna 1800 a odpočíval po svý
 苏沃洛夫从1799年12月22日住到1800年1月28日，在意大利和瑞士的征战之后在这里休整。立面上有一块纪念牌，1947年起院子里还立着他的半身像，院子谁都可以走进去。
 
 🎁 彩蛋：买下这座宫殿两年后，雅各布·维默尔又买下了街对面的普拉蒂兹宫。有那么一段时间，同一个人可以从窗口望着自己的另一座宫殿，这也算是确保自己拥有更好视野的一种办法。`,
+      de: `Hinter einem ruhigen klassizistischen Gesicht am Můstek-Ende der Národní verbirgt sich ein Innenhof, den die meisten Passanten nie bemerken, mit einer Konditorei und einem bronzenen russischen Feldmarschall. Der Marschall ist Alexander Suworow, der einen Prager Winter in diesem Haus verbrachte, und seinem Gesichtsausdruck nach wartet er immer noch auf seine Bestellung.
+
+1761 kaufte Graf Maximilian Desfours hier drei ältere Häuser, die auf gotischen Fundamenten standen, und ließ sie zwischen 1762 und 1776 zu einem Palais umbauen, das dem Architekten Ignaz Palliardi zugeschrieben wird. Ab 1795 gehörte es der Familie Wimmer; Jakob Wimmer war der Geschäftsmann, der die ersten öffentlichen Gärten auf der Letná und den Wimmer-Brunnen bezahlte. Im 19. Jahrhundert besaß es die Familie Kolbe, später Rosa Porges; ihre Familie, die Porges von Portheim, behielt es bis zur nationalsozialistischen Besatzung. Nach dem Krieg ging es an die Prager Gaswerke, und Ende der 1990er Jahre wurde es restauriert.
+
+Suworow wohnte hier vom 22. Dezember 1799 bis zum 28. Januar 1800 und erholte sich von seinen Feldzügen in Italien und der Schweiz. Eine Gedenktafel an der Fassade erinnert daran, und seit 1947 steht seine Büste im Hof, den jeder betreten kann.
+
+🎁 Bonus: Zwei Jahre nachdem Jakob Wimmer dieses Palais gekauft hatte, kaufte er auch das Platýz auf der anderen Straßenseite. Eine Zeit lang konnte derselbe Mann aus seinem Fenster auf sein anderes Palais blicken, was eine Möglichkeit ist, sicherzugehen, dass man die bessere Aussicht hat.`,
     },
   },
   {
@@ -36375,6 +38637,13 @@ Po válce v ní sídlilo i nakladatelství Odeon a krátce po roce 1989 tu hrál
 战后，奥德翁出版社也在这里办公；1989年以后，这里还短暂上演过黑光剧。1994年大楼私有化，此后就被任其破败，直到2017年，DUP39俱乐部和X10剧院入驻，人们才重新走进这扇门。
 
 🎁 彩蛋：“美丽小屋”不光卖东西，还想教会大众一把好椅子、一只好杯子该是什么样子。一家商店的使命是劝人们别再买难看的东西，很难想象还有比这更可爱的使命。`,
+      de: `Mehr als ein halbes Jahrhundert lang kam Prag in dieses funktionalistische Haus des Kunstgewerbes an der Národní, um guten Geschmack einzukaufen: Das Geschäft Krásná jizba verkaufte hier von 1936 bis 1990 modernes tschechisches Glas, Möbel und Textilien. Dann stand es über zwanzig Jahre leer und verfiel, und nun ist es als Club und Theater zurück.
+
+Oldřich Starý entwarf es 1934 für den Tschechoslowakischen Werkbund und die Verlagsgenossenschaft Družstevní práce, die Krásná jizba, „die schöne Stube“, als Laden und Galerie für gut gestaltete Alltagsdinge betrieb. Der Flügel an der Národní wurde 1936 fertig, der Flügel an der Charvátova 1937 und 1938, mit einer Fassade von František Zelenka. Das Haus steht als Kulturdenkmal unter Schutz und ist einer der reinsten funktionalistischen Bauten der Innenstadt.
+
+Nach dem Krieg nutzte der Verlag Odeon einen Teil davon, und kurz nach 1989 spielte hier eine Zeit lang ein Schwarzlichttheater. 1994 privatisiert, wurde das Haus dem Verfall überlassen, bis es 2017 mit dem Club DUP39 und dem Theater Divadlo X10 wieder öffnete, die die Menschen zurück durch seine Türen holten.
+
+🎁 Bonus: Krásná jizba verkaufte nicht nur Dinge, sie wollte dem Publikum auch beibringen, wie ein guter Stuhl oder ein gutes Glas auszusehen hat. Eine schönere Mission für einen Laden kann man sich kaum vorstellen, als die Leute davon abzubringen, hässliche Dinge zu kaufen.`,
     },
   },
   {
@@ -36410,6 +38679,13 @@ Roku 1951 komunisté klášter zrušili a část jeho pozemků posloužila v sed
 1951年，共产党政权取缔了修道院，1970年代，它的一部分地块被用来建国家剧院的新舞台。1991年，修道院归还给修会。如今这里有内分泌研究所、自酿啤酒的“国家大道酒坊”餐厅和Aggeo熟食店，正门要从奥斯特罗夫尼街穿过院子进去。
 
 🎁 彩蛋：从国家大道直通教堂的老正门如今关着，所以想进修女们的教堂，得穿过内分泌研究所的前台。能从一家激素诊所走进去的巴洛克教堂，恐怕没几座。`,
+      de: `Das Ursulinenkloster nimmt einen ganzen Block hinter der Kirche St. Ursula ein, und für ein von Nonnen erbautes Haus bietet es heute ein erstaunlich breites Angebot: ein medizinisches Forschungsinstitut, ein italienisches Feinkostgeschäft und eine Brauerei mit Biergarten auf dem Klostergelände. Die Nonnen sind derweil wieder die Vermieterinnen.
+
+Die Ursulinen, ein der Mädchenbildung gewidmeter Orden, kamen am 9. Oktober 1655 auf Einladung der Gräfin Sibyla von Lamboy aus Lüttich und kauften hier 1664 ein Haus. Das Kloster selbst entstand zwischen 1674 und 1679, wahrscheinlich nach Plänen von Gion Decapauli mit Martin Reiner, im frühbarocken Stil; die Kirche an der Národní folgte 1702 bis 1704. Fast drei Jahrhunderte lang unterrichteten die Schwestern hier Mädchen.
+
+1951 lösten die Kommunisten das Kloster auf, und ein Teil seines Geländes wurde in den 1970er Jahren für die Neue Bühne des Nationaltheaters genutzt. 1991 erhielt der Orden das Gebäude zurück. Heute beherbergt es das Institut für Endokrinologie, das Restaurant Pivovar Národní mit eigenem Bier und das Feinkostgeschäft Aggeo, und der Haupteingang führt durch den Hof von der Ostrovní-Straße aus.
+
+🎁 Bonus: Die alte Haupttür von der Národní direkt in die Kirche ist heute geschlossen, also gelangen Besucher über den Empfang des Instituts für Endokrinologie in die Kirche der Nonnen. In wenige Barockkirchen kommt man durch eine Hormonklinik.`,
     },
   },
   {
@@ -36611,6 +38887,13 @@ Každé patro hraje jiný druh hudby, od hitparád přes taneční hudbu až po 
 每层楼放不同的音乐，从流行榜单到舞曲再到老歌，主要瞄准的是傍晚从查理大桥涌下来的游客。布拉格本地人对它多少有点不屑，但这从没明显影响过它的生意。
 
 🎁 彩蛋：不如白天来。夜店后面那条岬角上有水塔、斯美塔那博物馆和一片俯瞰堰坝的露台，是全城看查理大桥最好的角度之一，而且不用排队。`,
+      de: `Karlovy lázně, „die Karlsbäder“, steht am Altstädter Ende der Karlsbrücke und hat den Namen eines Badehauses behalten, obwohl es einen völlig anderen Job erledigt. Man kommt immer noch mitten in der Nacht hierher, um ins Schwitzen zu geraten. Nur tut man es jetzt zu Musik, auf fünf Etagen, in einem Laden, der regelmäßig als größter Club Mitteleuropas beworben wird.
+
+Das Ufer hier, auf dem kurzen Vorsprung der Novotného lávka bei den Altstädter Mühlen und dem Wasserturm, war jahrhundertelang ein Ort der Mühlen und öffentlichen Bäder, die die Moldau ebenso brauchten wie die Müller. Die Bäder an diesem Stück des Altstädter Ufers haben eine lange Tradition, und das Haus behielt seinen Badenamen noch lange, nachdem der letzte Badegast gegangen war. Seit 1999 ist es ein Nachtclub, und einige der Tanzflächen liegen in den ehemaligen Becken, getanzt wird also tatsächlich dort, wo früher geschwommen wurde.
+
+Jede Etage spielt ihre eigene Musik, von Chart-Hits über Dance bis zu alten Lieblingen, und der Laden zielt ganz klar auf die Massen, die abends von der Karlsbrücke herunterströmen. Die Prager blicken eher etwas hochnäsig darauf herab, was dem Geschäft noch nie spürbar geschadet hat.
+
+🎁 Bonus: Kommen Sie lieber bei Tageslicht. Der Vorsprung hinter dem Club, mit dem Wasserturm, dem Smetana-Museum und einer Terrasse über dem Wehr, bietet einen der schönsten Blicke auf die Karlsbrücke in der ganzen Stadt, und das ohne Schlange.`,
     },
   },
   {
@@ -36693,6 +38976,13 @@ Novobarokní dům ve Štěpánské vznikl kolem let 1899 až 1900 pro úplně ji
 施泰潘斯卡街这栋新巴洛克式的楼，大约建于1899年至1900年，是给另一所学校盖的：德语国立实科文理中学，设计一般归于瓦茨拉夫·内克瓦西尔。几十年里，它一直属于布拉格的德语教育系统。二战之后德语学校消失，学院文理中学搬了进来，从此留下。如今它还是查理大学理学院的实习学校，未来的老师们会来这里上他们人生的第一堂课。
 
 🎁 彩蛋：一所耶稣会创办的学校，住在一栋为德语国立中学盖的楼里，所在的街又是以一座中世纪教堂命名的。布拉格很少有房子能同时身兼这么多角色。`,
+      de: `Das Akademische Gymnasium in der Štěpánská-Straße nennt sich das älteste Gymnasium der Tschechischen Republik, und es hat die Jahreszahl, um das zu belegen: 1556. Das Gebäude ist ein gutes Stück jünger. Die Schule ist einfach mehrmals umgezogen, wie es ein sehr alter Mensch eben tut, und hat ihren Namen von einer Adresse zur nächsten mitgenommen.
+
+Gegründet wurde sie 1556 am Jesuitenkolleg im Klementinum, demselben Kolleg, das die Jesuiten gerade erst nach Prag gebracht hatten, um die Stadt für den Katholizismus zurückzugewinnen. In den folgenden Jahrhunderten überlebte sie die Jesuiten selbst, wechselte mit der Zeit Sprache und Lehrplan und bekam 1902 ein neues Zuhause am Moldauufer neben dem Rudolfinum.
+
+Das neobarocke Haus in der Štěpánská wurde um 1899 bis 1900 für eine ganz andere Schule gebaut, das Deutsche Staats-Realgymnasium, nach Plänen, die Václav Nekvasil zugeschrieben werden. Jahrzehntelang gehörte es zum deutschsprachigen Schulwesen Prags. Nach dem Zweiten Weltkrieg, als die deutschen Schulen verschwanden, zog das Akademische Gymnasium ein und ist geblieben. Heute ist es auch Ausbildungsschule der Naturwissenschaftlichen Fakultät der Karls-Universität, und so kommen angehende Lehrer hierher, um ihre ersten Unterrichtsstunden auszuprobieren.
+
+🎁 Bonus: Eine von Jesuiten gegründete Schule sitzt heute in einem Gebäude, das für eine deutsche Staatsschule errichtet wurde, in einer Straße, die nach einer mittelalterlichen Kirche benannt ist. Kaum ein Gebäude in Prag beherrscht es so gut, mehrere Dinge zugleich zu sein.`,
     },
   },
   {
@@ -36774,6 +39064,13 @@ Farní úřad se mezitím přestěhoval o pár ulic dál do Ječné a barokní f
 后来堂区办公室搬到了几条街外的耶奇纳街，这座巴洛克住宅现在是西班牙王国大使馆经济商务处的办公地，并被列为文物保护建筑。
 
 🎁 彩蛋：一间西班牙商务办公室底下，还压着一座14世纪的哥特式地窖。楼上谈成什么买卖都好，地下室见过的约定可比那长久多了。`,
+      de: `Das Pfarrhaus St. Stephan an der Ecke Štěpánská und Žitná, gleich nördlich der Kirche, ist das Haus, in dem früher der Pfarrer wohnte. In der einen oder anderen Form steht es hier seit dem 14. Jahrhundert, und heute tut es etwas, das kein mittelalterlicher Priester erraten hätte: Es arbeitet für das Königreich Spanien.
+
+Die Pfarrei St. Stephan gehörte zu denen, die mit der Neustadt Karls IV. gegründet wurden, und das Pfarrhaus wird 1379 erstmals erwähnt. Ein Teil seines gotischen Kellers ist von diesem ersten Bau erhalten. Um 1750 wurde es im Hochbarock umgebaut, der ihm sein heutiges Aussehen gab: ein würdevolles Eckhaus, an dem man leicht vorbeigeht, weil die Kirche nebenan alle Aufmerksamkeit bekommt.
+
+Das Pfarramt ist inzwischen ein paar Straßen weiter in die Ječná gezogen, und im barocken Pfarrhaus sitzt heute die Wirtschafts- und Handelsabteilung der Spanischen Botschaft. Das Gebäude steht unter Denkmalschutz.
+
+🎁 Bonus: Unter einem spanischen Handelsbüro liegt noch immer ein gotischer Keller aus dem 14. Jahrhundert. Welche Geschäfte oben auch abgeschlossen werden, der Keller hat schon dauerhaftere Abmachungen erlebt.`,
     },
   },
   {
@@ -36812,6 +39109,13 @@ Po roce 1948 se nálada změnila. Udání z roku 1949 z něj udělalo špionáž
 1948年以后，风向变了。1949年的一封告密信让它被扣上“间谍中心”的帽子，1951年5月被迫关门。天鹅绒革命后它重新开张，1993年12月9日，瓦茨拉夫·哈维尔和弗朗索瓦·密特朗一起为翻新后的场馆揭幕。如今这里有“35号电影院”、图书馆和多媒体中心、画廊和小酒馆，也是法国大使馆的文化部门。
 
 🎁 彩蛋：电影院、画廊和咖啡馆都叫“35”，取自门牌号。这样就省掉了好多起名字的争论。`,
+      de: `Das Französische Institut in der Štěpánská-Straße ist die Adresse, an der Prag französische Filme, französische Bücher und Französischunterricht findet und, im Café im Erdgeschoss, auch ein französisches Frühstück. Das geht so seit 1920, mit einer langen Unterbrechung, als die kommunistischen Behörden zu dem Schluss kamen, ein Ort, an dem französische Grammatik verteilt wird, sei vermutlich ein Spionagenest.
+
+Gegründet wurde es im November 1920, und lange trug es den Namen des Historikers Ernest Denis, eines Franzosen, der die Geschichte Böhmens geschrieben und sich für die Unabhängigkeit der Tschechoslowakei eingesetzt hatte. Ab 1930 hatte es seinen Sitz hier in der Štěpánská 35. Zwischen den Kriegen war es ein lebhaftes Haus, mit Ausstellungen, Vorträgen und kostenlosen Französischkursen für alle, die wollten.
+
+Nach 1948 schlug die Stimmung um. Eine Denunziation von 1949 stempelte es zur Spionagezentrale, und im Mai 1951 musste es schließen. Nach der Samtenen Revolution kehrte es zurück, und am 9. Dezember 1993 eröffneten Václav Havel und François Mitterrand gemeinsam die erneuerten Räume. Heute hat es ein Kino, das Kino 35, eine Bibliothek mit Mediathek, eine Galerie und ein Bistro, und es dient als kultureller Arm der Französischen Botschaft.
+
+🎁 Bonus: Kino, Galerie und Café heißen alle „35“, nach der Hausnummer. Das erspart eine Menge Streit über Namen.`,
     },
   },
   {
@@ -36886,6 +39190,13 @@ Roku 1950 musely sestry z rozhodnutí komunistického státu odejít. Rok nato b
 1950年，共产党政府逼修女们离开。第二年军队接管了大楼，后来又给捷克理工大学的军事教研室用。1989年后它回到修会手中，1992年起这里是以若望保禄二世命名的天主教护理中学。
 
 🎁 彩蛋：小教堂至今还在楼里，所以这大概是布拉格唯一一所考试前想祈祷、上一层楼就到的学校。`,
+      de: `Dieses Neorenaissancehaus in der Ječná sieht aus wie ein gewöhnliches Mietshaus mit Ambitionen, und nur wenige Details verraten, dass es als Kloster gebaut wurde. Siebzig Jahre lang führten Ordensschwestern es als sicheren Zufluchtsort für Mädchen vom Land, die nach Prag kamen, um als Dienstmädchen zu arbeiten. Heute werden hier Pflegekräfte ausgebildet, was von der ursprünglichen Idee gar nicht so weit entfernt ist.
+
+1880 kaufte Františka Lechnerová, die Gründerin der Kongregation der Töchter der göttlichen Liebe, das Haus. Die Schwestern zogen am 14. Februar 1881 ein, bauten es um und fügten die Heilig-Kreuz-Kapelle hinzu, und noch im selben Jahr öffnete das Marianische Institut. Es war ein Heim für junge Frauen im Dienst: Ein Mädchen, das in die Stadt kam, um eine Stelle als Dienstmagd zu suchen, bekam hier kostenlos Bett und Essen, bis es eine gefunden hatte, statt den Leuten in die Hände zu fallen, die an den Bahnhöfen genau auf solche Mädchen warteten. Platz gab es auch für Studentinnen und Büroangestellte.
+
+1950 zwang der kommunistische Staat die Schwestern zu gehen. Im Jahr darauf übernahm die Armee das Gebäude, später diente es dem militärischen Lehrstuhl der Tschechischen Technischen Universität. Nach 1989 ging es an die Kongregation zurück, und seit 1992 ist hier die katholische Fachoberschule für Gesundheitsberufe untergebracht, die nach Johannes Paul II. benannt ist.
+
+🎁 Bonus: Die Kapelle gibt es im Haus immer noch, und so ist die Kirchliche Pflegeschule vielleicht die einzige Schule Prags, in der der nächste Ort für ein Gebet vor der Prüfung ein Stockwerk höher liegt.`,
     },
   },
   {
@@ -36924,6 +39235,13 @@ Dnes je Karlov jedním z několika areálů fakulty, vedle starého jezuitského
 如今卡尔洛夫是学院的几个校区之一，另外还有小城广场上的老耶稣会会馆，以及卡林和特罗亚的新校区；3号楼里则是院长办公室的大部分部门。
 
 🎁 彩蛋：学院的体育课规定里有一条让新生意外：不会游泳的人必须学会。就算是理论物理学家，也得能浮在水面上。`,
+      de: `In den Gebäuden Ke Karlovu 3 und 5, in einer ruhigen Straße am oberen Ende der Neustadt, hält die Karlsuniversität ihre Mathematiker und Physiker. Ein passend logischer Ort: auf der einen Seite der Hang hinunter ins Tal des Botič, auf der anderen eine gotische Kirche und dazwischen Leute, die ausrechnen, warum beides stehen bleibt.
+
+Die Physik zog zuerst hierher. Das Physikalische Institut in Nummer 5 entstand 1905 bis 1907 nach Plänen von Jan Gerstl, und 1907 verließ die Physik dafür ihre beengten Räume im Klementinum. Das Mathematische Institut nebenan, Nummer 3, wurde 1907 auf dem leeren Grundstück daneben nach Plänen des k. k. Bauamts errichtet, und gemeinsam schlossen sich beide dem Universitätsviertel um Albertov an. Die Fakultät selbst ist jünger als ihre Gebäude: Sie trennte sich am 1. September 1952 von der Naturwissenschaftlichen Fakultät ab, ihr erster Dekan war der Mathematiker Miroslav Katětov.
+
+Heute ist Karlov einer von mehreren Standorten der Fakultät, neben dem alten Jesuitenhaus am Malostranské náměstí und den neueren Campus in Karlín und Troja, und im Gebäude Nummer 3 sitzt ein großer Teil des Dekanats.
+
+🎁 Bonus: Die Sportordnung der Fakultät enthält einen Punkt, der neue Studierende überrascht: Wer nicht schwimmen kann, muss es lernen. Auch von theoretischen Physikern wird erwartet, dass sie sich über Wasser halten.`,
     },
   },
   {
@@ -36961,6 +39279,13 @@ Mezi jejími absolventy jsou Jan Janský, který objevil čtyři krevní skupiny
 它的毕业生里有发现人类四种血型的扬·扬斯基、儿童神经科医生瓦茨拉夫·沃伊塔，还有布拉格一家医院以其命名的医生约瑟夫·托迈尔。另有两位毕业生，弗拉迪斯拉夫·万丘拉和弗朗齐歇克·朗格尔，后来成了捷克重要的作家。
 
 🎁 彩蛋：学院的徽章是一只用自己的血喂养幼鸟的鹈鹕，一个古老的牺牲象征。对一所最出名的发现就是血型的学校来说，这几乎贴切过头了。`,
+      de: `Die 1. Medizinische Fakultät der Karlsuniversität hat ihr Dekanat in der Kateřinská-Straße, doch in Wahrheit ist die Fakultät das ganze Viertel: Kliniken, Institute und Hörsäle verstreut zwischen Karlsplatz und Albertov, sodass die Hälfte der Leute, die hier im weißen Kittel unterwegs sind, gerade von einem Teil der Fakultät zum anderen geht.
+
+Sie führt ihre Linie auf das Jahr 1348 zurück, als Karl IV. die Universität mit der Medizin als einer ihrer vier Fakultäten gründete. 1883 teilte sich die Universität in eine tschechische und eine deutsche Hälfte, und mit ihr die medizinische Fakultät. Die tschechische Fakultät wurde am 17. November 1939 zusammen mit allen tschechischen Hochschulen von den Nationalsozialisten geschlossen, und während des Krieges erwarben etwa dreißig ihrer Absolventen und Studenten im Exil ihren medizinischen Abschluss in Oxford. 1953 wurde die Fakultät erneut in drei geteilt, und die hier ansässige, damals Fakultät für Allgemeinmedizin, wurde nach 1990 zur 1. Medizinischen Fakultät.
+
+Zu ihren Absolventen zählen Jan Janský, der die vier menschlichen Blutgruppen entdeckte, der Kinderneurologe Václav Vojta und der Arzt Josef Thomayer, nach dem ein Prager Krankenhaus benannt ist. Zwei ihrer Absolventen, Vladislav Vančura und František Langer, wurden außerdem zu führenden tschechischen Schriftstellern.
+
+🎁 Bonus: Das Wappentier der Fakultät ist ein Pelikan, der seine Jungen mit dem eigenen Blut nährt, ein altes Symbol der Aufopferung. Für eine Schule, deren berühmteste Entdeckung die Blutgruppen sind, passt das fast schon zu gut.`,
     },
   },
   {
@@ -37086,6 +39411,13 @@ V 70. letech 19. století město konečně budovalo pořádný vodovod a na karl
 1912年，更新的设施接手，泵站停止抽水。1975年，老土质水库被拆除，换成了混凝土水库，整个19世纪的建筑群只剩下维尔这一栋。它至今仍立在水务厂区里，外立面已经修复。
 
 🎁 彩蛋：瓦茨拉夫广场上漂亮的维尔之家也是他设计的。在这里他证明了，就连一台水泵也配得上好建筑，从此布拉格的水就一直很有格调。`,
+      de: `Dieses adrette Neorenaissance-Haus in der Sokolská mit rustiziertem Erdgeschoss und zwei Giebeln sieht aus wie die Villa einer wohlhabenden Familie. Tatsächlich wurde es für Wasser gebaut. Fast dreißig Jahre lang pumpte es Prags Trinkwasser, dann ging es in den Ruhestand und behielt sein gutes Aussehen.
+
+In den 1870er-Jahren baute die Stadt endlich eine ordentliche Wasserversorgung, und auf der Hochfläche von Karlov wurde von 1877 bis 1882 ein unterirdischer Ausgleichsbehälter angelegt, der den Durchfluss gleichmäßig halten sollte. Die Pumpstation folgte 1883 nach Plänen von Antonín Wiehl, einem Architekten, der auch Zweckbauten gern ein ansehnliches Gesicht gab. Im selben Jahr war daneben ein Wasserturm geplant, der aber nie gebaut wurde.
+
+Das Pumpen endete 1912, als neuere Anlagen die Arbeit übernahmen. Der alte Erdbehälter wurde 1975 entfernt und durch einen aus Beton ersetzt, und von der ganzen Anlage aus dem 19. Jahrhundert ist nur Wiehls Gebäude übrig. Es steht noch immer auf dem Gelände des Wasserwerks, mit restaurierter Fassade.
+
+🎁 Bonus: Wiehl entwarf auch das schöne Wiehl-Haus am Wenzelsplatz. Hier bewies er, dass sogar eine Pumpe gute Architektur verdient, und Prags Wasser hat seitdem Stil.`,
     },
   },
   {
@@ -37204,6 +39536,13 @@ Roku 1875 byl zbořen a nahrazen dnešním novorenesančním činžovním domem 
 1875年，旧房被拆除，按建筑师扬·弗里施的设计重建成今天这栋新文艺复兴式公寓楼，当时整个新城上部正被一栋栋这样的高楼填满。1989年以后它又经过一次翻修。
 
 🎁 彩蛋：名字里有两条龙，楼下卖葡萄酒，楼上是操心捷克航天事务的人。这栋房子可以说是什么都不缺。`,
+      de: `Das Haus zu den Zwei Drachen in der Kateřinská-Straße, unweit des Botanischen Gartens, ist ein solides Mietshaus aus dem 19. Jahrhundert mit einem Namen wie aus dem Märchen und einem Mieter wie aus der Science-Fiction: Unter anderem sitzt hier das Tschechische Raumfahrtbüro, dazu eine Weinhandlung.
+
+Der Ort ist älter, als er aussieht. Schon vor den Hussitenkriegen stand hier ein Haus, und im 19. Jahrhundert, als die Straße noch Gärtnergasse hieß (so hieß sie bis 1918, nach den Gärtnereien ringsum), nannte sein Besitzer es „U Dubánků“. Damals war es ein eingeschossiger Bau mit vier Flügeln um einen Innenhof, eher Bauernhof als Stadthaus.
+
+1875 wurde es abgerissen und durch das heutige Neorenaissance-Mietshaus nach einem Entwurf des Architekten Jan Frisch ersetzt, zu einer Zeit, als sich die ganze obere Neustadt mit hohen neuen Häusern wie diesem füllte. Nach 1989 wurde es renoviert.
+
+🎁 Bonus: Zwei Drachen im Namen, eine Weinhandlung im Erdgeschoss und oben die Leute, die sich um die tschechische Raumfahrt kümmern. Ein sehr vollständiges Haus.`,
     },
   },
   {
@@ -37241,6 +39580,13 @@ Při náletu na Prahu 14. února 1945 byla budova zasažena a většina dekorac�
 1945年2月14日布拉格遭空袭，这栋楼被击中，大部分布景被毁，其中包括一些名家的作品。1947年按雅罗斯拉夫·切尔温卡的设计部分重建，20世纪60年代又增设了变电站，翻新了车间，装了货运电梯。
 
 🎁 彩蛋：马厩可不是给布景住的。当年是马把布景拉下坡、一路运到河边的剧院，所以这栋楼的捷克语名字至今仍以“运输”开头。`,
+      de: `Gegenüber der Kirche St. Apollinaris, am Hang unterhalb von Karlov, steht die Hinterbühne des Nationaltheaters, der Teil, den das Publikum nie zu sehen bekommt. Die Burgen, Wälder und Paläste eines ganzen Jahrhunderts tschechischer Oper wurden hier gemalt, gebaut und gelagert, und eine ganze Reihe davon flog 1945 in die Luft.
+
+Der Neorenaissance-Komplex entstand zwischen 1889 und 1900 nach Plänen von Karel Skopec. Bis dahin hatte das Nationaltheater seine Kulissen aus dem Katalog einer Wiener Firma gekauft, was für ein Theater, das beweisen sollte, dass die Tschechen alles selbst können, ziemlich peinlich war. Hier bekam es einen eigenen Malsaal, eine Tischlerei, Malerateliers, eine Herren- und eine Damenschneiderei, ein Fotoatelier, Ställe und Lager für Bühnenbilder und Möbel. Der Malsaal fasste Prospekte von bis zu 15 Metern Länge und 8 Metern Höhe. Um Platz für seinen Eingang zu schaffen, wurde 1900 eine kleine Kapelle des heiligen Johannes von Nepomuk aus dem frühen 18. Jahrhundert abgerissen.
+
+Beim Luftangriff auf Prag am 14. Februar 1945 wurde das Gebäude getroffen, und der Großteil der Kulissen wurde zerstört, darunter Arbeiten bekannter Künstler. 1947 wurde es nach Plänen von Jaroslav Červinka teilweise wiederaufgebaut, und in den 1960er-Jahren kamen eine Trafostation, renovierte Werkstätten und ein Lastenaufzug hinzu.
+
+🎁 Bonus: Die Ställe waren nicht für die Kulissen da. Pferde zogen die Bühnenbilder einst hinunter zum Theater am Fluss, weshalb der tschechische Name des Gebäudes bis heute mit „Doprava“ beginnt, also „Transport“.`,
     },
   },
   {
@@ -37278,6 +39624,13 @@ Roku 1933 se sem nastěhovalo ministerstvo zdravotnictví, což budovu aspoň ud
 1933年卫生部搬了进来，好歹让这栋楼还留在“照顾人”的行当里。1939年司法部接着入驻，1958年又把三分之一的空间让给了一所文理中学。隔壁18号还保留着济贫院时代一栋19世纪30年代的古典主义建筑。
 
 🎁 彩蛋：济贫院留下的《慈善》雕像，至今仍装点着这座起草法院和监狱法规的大楼。它提醒人们，正义与怜悯曾经在这里比邻而居，某种意义上，至今还共用一个门牌。`,
+      de: `Das tschechische Justizministerium arbeitet in einem prächtigen Neorenaissancebau in der Vyšehradská-Straße, der für die Armen gebaut wurde. Seit fünf Jahrhunderten gehört diese Ecke denen, um die sich die Stadt nach eigener Ansicht kümmern musste: erst den Kranken, dann den Mittellosen und heute, je nachdem, wie man zum Recht steht, entweder den Bürgern oder den Juristen.
+
+1505 kaufte die Neustadt ein Haus an der Ecke Vyšehradská und Na Slupi, um hier das Spital des heiligen Bartholomäus zu gründen; daneben stand eine gleichnamige Kirche, die 1773 barock umgebaut wurde. Joseph II. schloss 1784 Kirche und Spital, wie er so vieles schloss, und 1808 richtete die Stadt hier stattdessen ein städtisches Armenhaus ein. Die alte Kirche wurde 1884 abgerissen, und ab 1885 entwarf Josef Srdínko die neuen Neorenaissancebauten des Armenhauses, die bis heute stehen, mit einer Skulptur der Barmherzigkeit von Josef Václav Myslbek und Josef Strachovský. Im Vestibül steht noch immer eine barocke Statue des heiligen Bartholomäus.
+
+1933 zog das Gesundheitsministerium ein, was das Gebäude wenigstens im Geschäft der Fürsorge hielt. Das Justizministerium folgte 1939, und 1958 wurde ein Drittel der Räume an ein Gymnasium abgegeben. Nebenan, in Nummer 18, ist ein klassizistisches Gebäude aus den 1830er Jahren aus der Zeit des Armenhauses erhalten.
+
+🎁 Bonus: Die Statue der Barmherzigkeit aus dem Armenhaus schmückt bis heute das Haus, in dem die Gesetze des Landes über Gerichte und Gefängnisse entworfen werden. Sie erinnert daran, dass Gerechtigkeit und Gnade hier einst Nachbarinnen waren und sich in gewissem Sinne noch immer eine Adresse teilen.`,
     },
   },
   {
@@ -37317,6 +39670,13 @@ Za komunismu byla nemocnice roku 1948 znárodněna a 3. září 1957 byly sestry
 共产党执政后，医院在1948年被收归国有；1957年9月3日，修女们被赶走，关押到了布劳莫夫。1989年后修道院归还修会，1993年起这里重新作为后续护理医院运营。它的花园在2024年10月重新对公众开放。
 
 🎁 彩蛋：约瑟夫二世关掉了那么多修道院，伊丽莎白修女会却挺了过来，因为照顾病人恰恰是他认为修士修女该干的正事。事实证明，有用才是最好的护身符。`,
+      de: `Das Elisabethinenkloster und -spital in der Straße Na Slupi, das in Prag schlicht „Alžbětinky“ heißt, pflegt seit dreihundert Jahren Kranke, und gegründet wurde es, um kranke Frauen kostenlos zu behandeln. Es ist einer der wenigen Orte der Stadt, an denen ein Barockkloster noch immer die Arbeit tut, für die es gebaut wurde.
+
+Die Elisabethinen kamen 1719 mit Hilfe der Gräfin Karolina Justina von Schönkirchen nach Prag, und am 26. Januar 1722 erteilte Kaiser Karl VI. das Privileg für ein Spital, das kranke Frauen unentgeltlich versorgen sollte. Kloster und Spital entstanden nach Entwürfen von Kilian Ignaz Dientzenhofer, das Spital ab 1728, das Kloster von 1726 bis 1732. Sein großer, zwei Geschosse hoher Krankensaal war einst der größte Spitalsaal Prags. 1742 klopfte der Krieg an die Tür, als die Preußen daraus ein Feldlazarett machten.
+
+Unter dem Kommunismus wurde das Spital 1948 verstaatlicht, und am 3. September 1957 wurden die Schwestern vertrieben und in Broumov interniert. Nach 1989 erhielt der Orden das Kloster zurück, und seit 1993 arbeitet das Spital wieder als Krankenhaus für Nachsorge. Sein Garten ist seit Oktober 2024 wieder für die Öffentlichkeit geöffnet.
+
+🎁 Bonus: Die Elisabethinen überstanden Joseph II., der so viele Klöster aufhob, weil die Krankenpflege genau die Art von Arbeit war, die Mönche und Nonnen seiner Meinung nach tun sollten. Nützlich zu sein erwies sich als der beste Schutz.`,
     },
   },
   {
@@ -37354,6 +39714,13 @@ Rozrostla se v celou lékařskou čtvrť. Bývalá jezuitská kolej na Karlově 
 后来它长成了一整片医学街区。查理广场上的前耶稣会学院成了它的一家诊所，1875年的地方产科医院成了“阿波利纳尔”诊所，1916年又增设了护理学校。1949年医院收归国有，如今是与第一医学院合办的教学医院，诊所遍布整个新城上部。
 
 🎁 彩蛋：向来看不惯特权的约瑟夫二世，把一座人人都能看病的医院，安在了原先未婚贵族女子院的地方。在他看来，这叫升级。`,
+      de: `Das lange Gebäude aus dem späten 18. Jahrhundert in der Straße U Nemocnice, ein paar Schritte vom Karlsplatz entfernt, ist das Herz des Allgemeinen Universitätskrankenhauses, gegründet von Joseph II. Die Einheimischen sagen einfach „VFN“, und viele Prager wurden irgendwo in diesem weitläufigen Komplex geboren, wieder hergerichtet oder zusammengeflickt.
+
+Es war eines der Projekte Josephs II. Der Kaiser wollte für die Stadt ein modernes allgemeines Krankenhaus anstelle der alten kirchlichen Spitäler, und nachdem andere Standorte erwogen worden waren, wählte er das Adelige Damenstift bei den Heiligen Engeln am damaligen Viehmarkt, dem heutigen Karlsplatz. František Antonín Herget zeichnete 1787 die Pläne, 1789 begann der Bau, und am 2. Januar 1791 öffnete das Krankenhaus seine Türen.
+
+Daraus wuchs ein ganzes Medizinerviertel. Das ehemalige Jesuitenkolleg am Karlsplatz wurde eine seiner Kliniken, die Landesgebäranstalt von 1875 die Klinik „U Apolináře“, und 1916 kam eine Krankenpflegeschule hinzu. 1949 wurde das Krankenhaus verstaatlicht, und heute ist es ein Lehrkrankenhaus, das gemeinsam mit der Ersten Medizinischen Fakultät betrieben wird, mit Kliniken über die ganze obere Neustadt verteilt.
+
+🎁 Bonus: Joseph II., der für Privilegien wenig übrig hatte, setzte das Krankenhaus für alle dorthin, wo zuvor ein Stift für unverheiratete Adelsdamen gewesen war. Er hätte das eine Verbesserung genannt.`,
     },
   },
   {
@@ -37390,6 +39757,13 @@ Barokně byl dům přestavěn v 60. letech 18. století. V letech 1786 až 1831 
 18世纪60年代，房子改建成巴洛克式。1786年至1831年间，它把房间租给了布拉格聋哑学校，后来又辗转落入几个贵族家族手中：霍恩洛厄-基希贝格家、萨尔姆-赖费尔沙伊特家，1867年归了图恩-霍恩施泰因家。1989年至1991年经过修缮，如今是一家律师事务所，院子和大厅对外出租办研讨会。
 
 🎁 彩蛋：这栋雕出了波希米亚最具戏剧性雕像的房子，有四十五年住着一所聋哑学校。布劳恩的圣人们，本来就总像是在对着寂静呐喊。`,
+      de: `Das Braun-Haus an der Ecke von Karlsplatz und Řeznická-Straße war Wohnhaus und Werkstatt von Matthias Bernhard Braun, dem Bildhauer, dessen wilde, sturmumwehte Heilige zu den Glanzstücken des böhmischen Barock gehören. Es hieß auch Haus zu den zwei Steintischen, was genau so klingt, wie das Haus eines Bildhauers heißen sollte.
+
+Es entstand aus zwei gotischen Häusern, die 1377 erstmals erwähnt werden, und sein Renaissanceportal ist auf 1585 datiert und wird Oldřich Aostalis zugeschrieben. 1714 kaufte Braun, ein in Prag ansässig gewordener Tiroler, das Haus für 2.915 Gulden und richtete hier seine Werkstatt ein. Von hier kamen Statuen für halb Böhmen, darunter die berühmte heilige Luitgard auf der Karlsbrücke und die Tugenden und Laster in Kuks, und er arbeitete hier bis zu seinem Tod 1738.
+
+In den 1760er Jahren wurde das Haus barock umgebaut. Von 1786 bis 1831 vermietete es Räume an das Prager Taubstummeninstitut, später ging es durch die Hände adliger Familien, der Hohenlohe-Kirchberg, der Salm-Reifferscheidt und 1867 der Thun-Hohenstein. 1989 bis 1991 wurde es restauriert, und heute sitzt darin eine Anwaltskanzlei, die Hof und Säle für Seminare vermietet.
+
+🎁 Bonus: Fünfundvierzig Jahre lang beherbergte das Haus, in dem Böhmens dramatischste Statuen gemeißelt wurden, eine Schule für Gehörlose. Brauns Heilige sahen ja immer schon aus, als riefen sie in die Stille hinein.`,
     },
   },
   {
@@ -37428,6 +39802,13 @@ Dnešní budova vyrostla až v letech 2000 až 2002 podle návrhu chicagské kan
 现在这栋楼直到2000年至2002年才建起来，由芝加哥的洛汉事务所设计、地铁建设公司承建，楼上是办公室，楼下是商店和各种服务。此后它改过好几次名字，商场部分如今叫“卡拉克”，这正是布拉格人一向对查理广场本身的昵称。
 
 🎁 彩蛋：一个曾经有啤酒厂的街角，等了六十年，等来了一座商场。布拉格人接受了这笔交易，主要是因为地铁口就在旁边。`,
+      de: `Das Charles Square Center ist das große gläserne Büro- und Einkaufsgebäude an der Ecke von Karlsplatz und Resslova, direkt über der Metrostation. Es ist nicht alt und tut auch nicht so. Seine eigentliche Geschichte ist die leere Ecke, die es füllte und die mehr als sechzig Jahre auf ein Gebäude gewartet hatte.
+
+An dieser Ecke stand das alte Haus U Šálků, auch U Pěti zvonečků genannt, ein Renaissancebau auf dem Grundriss mittelalterlicher Häuser, später barockisiert, mit Brauerei und Biergarten. Ende der 1930er-Jahre wurde es abgerissen, damit die Resslova-Straße für den Verkehr verbreitert werden konnte. Dann kam der Zweite Weltkrieg, dann kamen die kommunistischen Jahrzehnte, und gebaut wurde nichts. In den 1980er-Jahren diente das leere Grundstück den Erbauern der Metrostation Karlovo náměstí.
+
+Das heutige Gebäude entstand schließlich von 2000 bis 2002 nach einem Entwurf des Chicagoer Büros Lohan Associates und wurde von Metrostav gebaut, oben Büros, unten Geschäfte und Dienstleistungen. Seither hat es mehr als einmal den Namen gewechselt, und der Einkaufsteil heißt heute Karlák, so wie die Prager den Karlsplatz selbst seit Langem nennen.
+
+🎁 Bonus: Eine Ecke, an der einst eine Brauerei stand, wartete sechzig Jahre und bekam ein Einkaufszentrum. Prag hat den Tausch akzeptiert, vor allem, weil der Metroeingang gleich nebenan liegt.`,
     },
   },
   {
@@ -37547,6 +39928,13 @@ Hašek tu studoval v letech 1899 až 1902 a část jeho vysvědčení se dochova
 哈谢克1899年至1902年在这里读书，他的成绩单还留存了一部分。毕业后他进了一家银行，没干多久。其他校友还有作家拉迪斯拉夫·哈耶克·多马日利茨基和插画家爱德华·德罗比莱克。
 
 🎁 彩蛋：布拉格最体面的商业学校档案里，躺着帅克之父的成绩单。这大概是有史以来会计学校保存过的最有趣的一份文件。`,
+      de: `Die Tschechoslawische Handelsakademie in der Resslova-Straße, kurz ČAO, ist die älteste Handelsschule im ehemaligen Österreich-Ungarn mit tschechischer Unterrichtssprache, gegründet 1872. Sie hat Generationen von Buchhaltern, Bankiers und Angestellten ausgebildet und kurzzeitig, und eher erfolglos, auch Jaroslav Hašek, den Autor des „Braven Soldaten Schwejk“.
+
+Gegründet wurde die Schule am 1. Oktober 1872 von der Stadt Prag, mit Emanuel Tonner als erstem Direktor, zu einer Zeit, als tschechische Geschäftsleute eine eigene kaufmännische Ausbildung statt der angebotenen deutschen wollten. Ihr Eckgebäude Resslova 8 entwarf Josef Srdínko 1892 im Neorenaissancestil, gebaut von der Firma Václav Nekvasils, und 1915 bis 1919 setzte Jan Bedřich Vejrych ein drittes Stockwerk und eine Jugendstilfassade hinzu. Gegenüber entstand 1896 nach Plänen von Josef Blecha das Haus Resslova 5 für den Frauenerwerbsverein von Karolina Světlá, und auch das ist heute ein Schulgebäude.
+
+Hašek studierte hier von 1899 bis 1902, und ein Teil seines Zeugnisses ist erhalten. Danach trat er eine Stelle bei einer Bank an, die nicht lange hielt. Zu den weiteren Absolventen gehören der Schriftsteller Ladislav Hájek Domažlický und der Illustrator Eduard Drobílek.
+
+🎁 Bonus: Irgendwo im Archiv der ehrbarsten Handelsschule Prags liegt das Zeugnis des Mannes, der Schwejk erschuf. Es ist das unterhaltsamste Dokument, das je eine Buchhalterschule aufbewahrt hat.`,
     },
   },
   {
@@ -37586,6 +39974,13 @@ Jaroslav Hašek znal Čtyřku zevnitř. V prosinci 1914, kdy válka teprve zača
 雅罗斯拉夫·哈谢克是从里面认识“四号”的。1914年12月，战争刚刚打响，他开玩笑用一个俄国名字住进布拉格一家旅馆，结果被关了五天。几年后，他把帅克也送进了警察总局，书里那些官员的狂热劲儿，跟哈谢克记忆中的一模一样。这栋楼至今仍归警方使用。
 
 🎁 彩蛋：1898年，警察想拆掉院子里的哥特式塔楼，理由是它挡住了牢房窗户的空气。老布拉格的文物保护人士跟他们打起了官司，而且打赢了，1903年塔楼按安东宁·维尔的设计得到修复。这是“四号”唯一一次在“谁有资格留在里面”这个问题上输掉的争论。`,
+      de: `Die Bartolomějská 4 ist seit mehr als 150 Jahren ein Polizeigebäude und damit eine der wenigen Prager Adressen, die nie den Beruf gewechselt haben. Unter Österreich saß hier die k. k. Polizeidirektion, wohin der brave Soldat Schwejk im zweiten Kapitel seiner Abenteuer abgeführt wird, und ihr Hof verbirgt einen mittelalterlichen Turm, den die Polizei einst sehr gern losgeworden wäre.
+
+Die Direktion entstand Mitte des 19. Jahrhunderts rund um einen Turm der Altstädter Stadtmauer aus den 1250er-Jahren. Ihre Sicherheitsabteilung, die vierte, saß im Haus Nummer 4, und so nannten die Prager sie einfach „Čtyřka“, die Vier, ein Name, der für die politische Polizei der Habsburgermonarchie stand. In der Nacht vom 10. auf den 11. Juni 1869 zündeten Mitglieder einer geheimen radikalen Gruppe namens Blaník an ihrem Eingang eine mit Schießpulver gefüllte Artilleriegranate. Niemand wurde verletzt, siebzehn Fensterscheiben gingen zu Bruch, doch die Tat ging als erster Terroranschlag in die tschechische Kriminalgeschichte ein. Der Rädelsführer Vilém Körber wurde wegen Hochverrats angeklagt und bekam am Ende sieben Monate wegen Störung der öffentlichen Ordnung.
+
+Jaroslav Hašek kannte die Vier von innen. Im Dezember 1914, der Krieg hatte gerade begonnen, stieg er zum Spaß unter einem russischen Namen in einem Prager Hotel ab und verbrachte dafür fünf Tage in Gewahrsam. Ein paar Jahre später schickte er auch Schwejk in die Polizeidirektion, wo die Beamten genau so eifrig sind, wie Hašek sie in Erinnerung hatte. Das Gebäude gehört bis heute der Polizei.
+
+🎁 Bonus: 1898 wollte die Polizei den gotischen Turm in ihrem Hof abreißen, weil er den Zellenfenstern die Luft nahm. Die Denkmalschützer des alten Prag stellten sich dagegen und gewannen, und 1903 wurde der Turm nach Plänen von Antonín Wiehl restauriert. Es ist das einzige Mal, dass die Vier einen Streit darüber verlor, wer drinnen bleiben darf.`,
     },
   },
   {
@@ -37628,6 +40023,13 @@ Jeho nejslavnější stavba už nestojí. Zimní stadion Josefa Fuchse, otevřen
 岛上最有名的建筑已经不在了。约瑟夫·福克斯设计的冬季体育场1932年启用，是捷克斯洛伐克第一座人工冰场，办过四届冰球世锦赛；1947年，捷克斯洛伐克队就在这里拿到了第一个世界冠军。后来的几十年就没那么好过了：场馆一块接一块因为不安全被关闭，一场旷日持久的租约官司打到法院，2011年，这座自2000年起就列为文物的体育场不顾抗议被拆掉。原址上如今是一片山地自行车场，旁边的滑板公园被认为是欧洲最好的之一。
 
 🎁 彩蛋：2015年到2023年，有一条季节性渡船通往小岛，成了布拉格第二繁忙的渡船。据统计，乘客里大多数是狗。这样算来，它们是三百年来头一批来施特万尼采还玩得挺开心的动物。`,
+      de: `Die Hetzinsel, tschechisch Štvanice, ist eine lange, flache Insel in der Moldau zwischen Karlín und Holešovice, und ihr Name ist kein freundlicher: Er bedeutet Hetzjagd, im Sinne von Hunden, die man vor Publikum auf Tiere hetzt. Heute gehört die Insel stattdessen Tennisspielern, Skateboardern und Hundebesitzern, was für alle eine Verbesserung ist, am meisten für die Bären.
+
+Ende des 17. Jahrhunderts stand hier eine hölzerne Arena, in der vor zahlendem Publikum Hunde auf Bären, Stiere und Hirsche gehetzt wurden. Das Spektakel wurde immer wieder verboten und endete erst 1816 endgültig. Das 19. Jahrhundert machte die Insel zu einem Vergnügungsort: 1877 öffnete ein Varieté, in Eishäusern lagerten Blöcke, die aus dem zugefrorenen Fluss geschnitten wurden, und drei Restaurants wetteiferten um die Gäste. 1901 zog der Erste Tschechische Lawn-Tennis-Klub hierher, und seither ist die Hetzinsel Prags Tennisinsel. Die heutige Tennisanlage stammt von 1986 und war Austragungsort von ATP- und WTA-Turnieren. Die Insel ist 1,25 Kilometer lang und gehört offiziell zu Holešovice, obwohl sie einst zu Karlín gehörte, und sowohl das Negrelli-Viadukt als auch die Hlávka-Brücke führen über sie hinweg.
+
+Ihr berühmtestes Bauwerk gibt es nicht mehr. Das 1932 eröffnete Winterstadion von Josef Fuchs war die erste Kunsteisbahn der Tschechoslowakei. Es war Schauplatz von vier Eishockey-Weltmeisterschaften, und 1947 gewann die tschechoslowakische Mannschaft hier ihren ersten Weltmeistertitel. Spätere Jahrzehnte waren weniger gnädig: Ein Teil nach dem anderen wurde wegen Baufälligkeit geschlossen, ein langer Streit um den Pachtvertrag endete vor Gericht, und 2011 wurde das Stadion, seit 2000 ein geschütztes Denkmal, trotz Protesten abgerissen. An seiner Stelle steht heute ein Bikepark, neben einem Skatepark, der zu den besten Europas gezählt wird.
+
+🎁 Bonus: Von 2015 bis 2023 brachte eine Saisonfähre Menschen auf die Insel, und sie wurde zur zweitmeistgenutzten Fähre Prags. Nach Zählung des Betreibers waren die meisten ihrer Fahrgäste Hunde, was sie zu den ersten Tieren seit drei Jahrhunderten macht, die auf die Hetzinsel kamen und es tatsächlich genossen.`,
     },
   },
   {
@@ -37671,6 +40073,13 @@ Po roce 2000 byla budova důkladně přestavěna podle návrhu Víta Másla a Da
 2000年以后，大楼按CMC建筑事务所维特·马斯洛和大卫·R·奇泽姆的设计彻底改造，大约在2004年完工，换上了今天这副光滑的商务面孔，也有评论家惋惜原来那股傲气没了。2007年起，最高审计署把总部设在这里，这个机构的工作是检查国家怎么花钱。如今它是一座写字楼，立在灯塔大楼旁边，就在霍莱绍维采老港口的边上。
 
 🎁 彩蛋：一位1977年到1982年在这里上班的女士后来回忆，新大楼最让她吃惊的是：空调、现代化的小厨房，还有每个卫生间都配了坐浴盆。在1970年代的捷克斯洛伐克，未来就长这个样子。`,
+      de: `Tokovo ist ein 68 Meter hoher Büroturm am Holešovicer Ende der Libeňer Brücke, und er begann mit einer Aufgabe, die kaum ein Gebäude je hatte: Er war ein Palast des Außenhandels, in einem Land, in dem niemand außer dem Staat mit dem Ausland handeln durfte. Sein heutiger Name ist der alte, Kovo, mit zwei Buchstaben davor.
+
+Gebaut wurde er 1974 bis 1977 für PZO Kovo, eines der Außenhandelsunternehmen, die im Sozialismus das staatliche Monopol auf den Handel mit dem Ausland innehatten. Die Architekten waren Zdeněk Edel, Josef Matyáš und Luděk Štefek vom regionalen Projektierungsinstitut, dasselbe Team, das auch hinter dem Motokov-Turm in Pankrác und dem Koospol-Gebäude in Vokovice steht. Außenhandelsfirmen bekamen repräsentative Zentralen, die Partner aus dem Westen beeindrucken sollten, und dieser neunzehngeschossige Bau stand weit abseits vom alltäglichen Prag der Husák-Jahre. Vor dem Eingang stand ein Brunnen aus vier riesigen, von Scheinwerfern angestrahlten Metallröhren, bis er 2003 entfernt wurde.
+
+Nach 2000 wurde der Turm nach Entwürfen von Vít Máslo und David R. Chisholm von CMC architects gründlich umgebaut; eine große Rekonstruktion, die um 2004 abgeschlossen war, gab ihm sein heutiges glattes kommerzielles Aussehen, und manche Kritiker vermissten den hochmütigen Charakter des Originals. Ab 2007 war er Sitz des Obersten Kontrollamts, der Institution, die prüft, wie der Staat sein Geld ausgibt. Heute ist er ein Bürogebäude neben den Lighthouse Towers am Rand des alten Holešovicer Hafens.
+
+🎁 Bonus: Eine Frau, die hier von 1977 bis 1982 arbeitete, erinnerte sich später daran, was sie am neuen Gebäude am meisten beeindruckt hatte: Klimaanlage, moderne Teeküchen und ein Bidet in jeder Toilette. In der Tschechoslowakei der 1970er-Jahre sah so die Zukunft aus.`,
     },
   },
   {
@@ -37714,6 +40123,13 @@ Samo náměstí mělo šest jmen. Od roku 1903 se jmenovalo U Uranie podle dřev
 广场本身换过六个名字。1903年起，它叫“乌拉尼亚旁”，得名于广场东侧那座木结构的乌拉尼亚人民剧院，剧院一直开到二战以后。1925年改叫霍莱绍维采广场，德国占领期间叫米斯尔贝克广场，1945年又改回霍莱绍维采广场，1948年改名季米特洛夫广场，纪念那位保加利亚共产党领袖。1991年起，它以诗人伊日·奥尔滕命名。奥尔滕是出生于库特纳霍拉的年轻犹太作家，1941年8月在布拉格被一辆德国救护车撞倒，第一家医院因为他是犹太人拒收，两天后他去世，年仅22岁。
 
 🎁 彩蛋：一座剧院、一个城区、一位雕塑家、又是那个城区、一位共产党领袖，最后是一位诗人：这座广场几乎试遍了所有类型的名字。旁边的学校只管接着上课。`,
+      de: `Die Masaryk-Schulen sind das große Gebäude, das den Ortenovo náměstí im unteren Holešovice beherrscht, mit einem großen Schulhof daneben und einem Park davor. Es ist immer noch eine Grundschule und hat jeden Namen überdauert, den der Platz ringsum je bekommen hat, und das will etwas heißen.
+
+Entworfen wurden die Schulen zwischen den Kriegen von Vratislav Lhota und Vladislav Martínek im Art-déco-Stil, und wie viele Schulen der Ersten Republik tragen sie den Namen von Präsident T. G. Masaryk. Heute beherbergt das Gebäude die T.-G.-Masaryk-Grundschule. An der Nordseite des Platzes stehen zwei alte Spinnereien, die von Leopold Mahler aus dem Jahr 1889 mit ihren gusseisernen Säulen und eine jüngere vierstöckige mit Eckturm, beide heute von der Tschechischen Post genutzt. Sie erinnern daran, dass dies ein Industrieviertel war, bevor es ein Schulviertel wurde.
+
+Der Platz selbst hatte sechs Namen. Ab 1903 hieß er U Uranie, nach dem hölzernen Volkstheater Uranie, das bis nach dem Zweiten Weltkrieg an seiner Ostseite stand. 1925 wurde er zum Holešovické náměstí, unter der deutschen Besatzung zum Myslbekovo náměstí, 1945 wieder zum Holešovické und 1948 zum Dimitrovovo, nach dem bulgarischen Kommunistenführer. Seit 1991 trägt er den Namen des Dichters Jiří Orten, eines jungen jüdischen Schriftstellers aus Kutná Hora, der im August 1941 in Prag von einem deutschen Krankenwagen angefahren wurde, vom ersten Krankenhaus abgewiesen wurde, weil er Jude war, und zwei Tage später im Alter von 22 Jahren starb.
+
+🎁 Bonus: Ein Theater, der Stadtteil, ein Bildhauer, wieder der Stadtteil, ein Kommunistenführer und schließlich ein Dichter: Der Platz hat fast jede Art von Namen anprobiert, die es gibt. Die Schule nebenan hat einfach weiter unterrichtet.`,
     },
   },
   {
@@ -37756,6 +40172,13 @@ Vaněk, narozený roku 1869, založil firmu roku 1899 v domě na Václavském n�
 瓦涅克生于1869年，1899年在瓦茨拉夫广场的一栋楼里创办公司，把它做成了奥匈帝国、后来又是捷克斯洛伐克最大的种子公司之一，员工最多时有120人，其中约50人在这里。1906年到1931年，他还以自己的名字出版了一本园艺指南。1948年2月共产党上台后，公司被收归国有；同年3月15日，瓦涅克在家中去世。1989年以后，大楼归还给他的后人，他们又重新做起了种子生意。
 
 🎁 彩蛋：瓦涅克家族在维谢赫拉德的墓上立着一尊悲伤的农夫像，手里用布兜着种子。就算到了墓地，他也没改行。`,
+      de: `Das Haus Maribor am Ufer von Holešovice ist ein Büro- und Geschäftshaus, das seinen alten Beruf direkt auf die Fassade geschrieben hat: Ein Stuckschriftzug kündet von der Samenhandlung Jindřich Vaněk. Samen sind so ungefähr das Kleinste, was ein Geschäft verkaufen kann. Die Fassade, die sie verkaufte, ist alles andere als klein.
+
+Gebaut wurde es 1911 und 1912 von der Firma Matěj Blecha nach einem Entwurf ihres Chefarchitekten Emil Králíček, desselben Mannes, der Prag auch seinen berühmten kubistischen Laternenpfahl schenkte. Es ist später Jugendstil mit einem Hauch der kommenden Moderne: ein Mittelportal unter einem Balkon im ersten Stock und Stuckmasken mit babylonisch anmutenden Details entlang der Fassade und der Gesimse. Benannt ist das Haus nach Maribor im heutigen Slowenien, wo Vaněk geboren wurde. Dahinter, auf der Nordseite des Grundstücks, stand ein mehrgeschossiges Lager, das die Ladung von bis zu 200 Eisenbahnwaggons fassen konnte.
+
+Vaněk, geboren 1869, gründete seine Firma 1899 in einem Haus am Wenzelsplatz und baute sie zu einem der größten Saatgutunternehmen Österreich-Ungarns und dann der Tschechoslowakei aus, mit bis zu 120 Angestellten, etwa 50 davon hier. Von 1906 bis 1931 gab er außerdem einen Gartenratgeber unter seinem eigenen Namen heraus. Nach der kommunistischen Machtübernahme im Februar 1948 wurde die Firma verstaatlicht, und Vaněk starb am 15. März desselben Jahres zu Hause. Nach 1989 wurde das Haus seinen Erben zurückgegeben, die wieder Samen verkaufen.
+
+🎁 Bonus: Vaněks Familiengruft auf dem Wyschehrad krönt die Statue eines trauernden Bauern, der Saatgut in einem Tuch hält. Selbst auf dem Friedhof blieb er seinem Geschäft treu.`,
     },
   },
   {
@@ -38048,6 +40471,13 @@ Jméno sochy přežilo: šedesát let lidé říkali „U Tří svatých“ kři
 名字比雕像活得更久：六十年里，人们一直管这个一个圣人都没有的路口叫"三圣"。2016年，雕塑家扬·亨德里赫重新塑造了这组群像；2016年9月15日，多米尼克·杜卡枢机为修复后的骷髅地祝圣。
 
 🎁 彩蛋：这个路口顶着圣人的名字过了六十年，却一个圣人都没有。在昆拉蒂采，看来是名字把一个地方维系在一起，雕像回来，只是为了和名字重新对上。`,
+      de: `Die Kalvarie „U Tří svatých“, Zu den drei Heiligen, ist eine Figurengruppe an einer Kreuzung am Rand von Kunratice, die der Kreuzung ihren Namen gegeben hat. Sie sieht aus wie ein Stück 18. Jahrhundert, und auf gewisse Weise ist sie das auch: das 18. Jahrhundert, wie es 2016 neu gebaut wurde.
+
+Die ursprüngliche Gruppe war eine barocke Kalvarie aus der Mitte des 18. Jahrhunderts, errichtet auf Wunsch der Gräfin Golčová aus dem Geschlecht, dem die Herrschaft Kunratice gehörte. Zwei Jahrhunderte lang stand sie an der Kreuzung, und die Einheimischen benannten den Ort nach ihr. In den 1950er-Jahren wurde sie zerstört.
+
+Der Name überlebte die Statuen: Sechzig Jahre lang sagten die Leute „U Tří svatých“ zu einer Kreuzung, an der keine Heiligen standen. 2016 schuf der Bildhauer Jan Hendrych die Gruppe neu, und am 15. September 2016 segnete Kardinal Dominik Duka die rekonstruierte Kalvarie.
+
+🎁 Bonus: Sechzig Jahre lang trug die Kreuzung den Namen ihrer Heiligen, ohne einen einzigen zu haben. In Kunratice hält offenbar der Name einen Ort zusammen, und die Statuen kamen nur zurück, damit sie wieder zu ihm passen.`,
     },
   },
   {
@@ -38189,6 +40619,13 @@ V srpnu 2002 vystoupala povodeň v domě asi pět metrů, až do podkroví, a zn
 2002年8月，洪水在房子里涨到约五米高，一直淹到阁楼，毁掉了作坊和档案。房子位于泄洪区，无法投保，重建铸造作坊的许可也没有批下来。从那以后，彼得·鲁道夫·马努谢克一直在荷兰铸钟，而修复后的兹布拉斯拉夫老房子成了家族博物馆，部分星期六开放，或预约参观。那座老熔炉至今还在里面。
 
 🎁 彩蛋：一座当过工业学校、棺材仓库、铸钟作坊和博物馆的房子，履历可谓丰富。在它干过的所有差事里，最拿手的那一份，偏偏被河水夺走了。`,
+      de: `Die Glockengießerei Manoušek ist ein altes Haus beim Schloss in Zbraslav, in dem die bekannteste Glockengießerfamilie Böhmens fünfunddreißig Jahre lang die Glocken des halben Landes goss und reparierte, bis die Moldau zur Tür hereinkam. Heute beherbergt es das kleine Glockengießermuseum der Familie.
+
+Das Haus gehört zu den ältesten des Ortes: Über dem Eingang steht die Jahreszahl 1658, die Denkmalliste führt es ab 1713, umgebaut 1773. Im Jahr 1835 wurde darin eine tschechische Gewerbeschule gegründet. 1967 war es eine Ruine, die als Sarglager diente, und genau da richtete Rudolf Manoušek, dessen Familienwerkstatt bei Brno 1948 verstaatlicht worden war, hier eine neue Gießerei ein. Sein Sohn Petr Rudolf Manoušek übernahm sie 1988. Die Werkstatt fertigte und restaurierte Tausende Glocken, reparierte das Glockenspiel der Loreta und schuf einen neuen Klöppel für Zikmund, die größte Glocke des Landes, im Veitsdom.
+
+Im August 2002 stieg das Hochwasser im Haus um etwa fünf Meter, bis unters Dach, und zerstörte Werkstatt und Archiv. Das Haus liegt im Überschwemmungsgebiet, ließ sich also nicht versichern, und die Genehmigung, die Gießerei wieder aufzubauen, wurde verweigert. Petr Rudolf Manoušek gießt seither Glocken in den Niederlanden, während das restaurierte Haus in Zbraslav das Familienmuseum beherbergt, das an manchen Samstagen oder nach Vereinbarung geöffnet ist. Der alte Schmelzofen steht noch immer darin.
+
+🎁 Bonus: Ein Haus, das Gewerbeschule, Sarglager, Glockengießerei und Museum war, hat eine abwechslungsreiche Laufbahn hinter sich. Von all seinen Jobs konnte es ausgerechnet den am besten, den ihm der Fluss genommen hat.`,
     },
   },
   {
@@ -38264,6 +40701,11 @@ Dům na rohu Těšnova a Stárkovy ulice postavil kolem let 1890 až 1891 stavit
 泰什诺夫街和斯塔尔科瓦街转角的这座楼，是建筑商卡雷尔·扬达在1890年到1891年前后盖的，那时老泰什诺夫郊区的原址上正在规划一片新街区；它原本还带一个花园餐厅。整整八十年，它的邻居都是泰什诺夫车站，布拉格最气派的车站之一；车站1972年送走最后一班车，1985年被炸掉，头顶上则多了一条南北干道。这座楼1935年到1938年大修过一次，1994年到1997年又修了一次，如今是一家有67间客房的家庭酒店，走几步就到河边。
 
 🎁 彩蛋：虽然叫这个名字，附近可没有什么歌剧院。这里最像序曲的，是每天早上高架桥上的早高峰。`,
+      de: `Das Hotel Opera ist ein neorenaissancistisches Eckhaus am Těšnov, eine dieser verzierten Fassaden aus dem 19. Jahrhundert, die leicht überrascht wirken, sich neben einer Autobahnhochstraße wiederzufinden. Es steht hier länger als fast alles andere in Sichtweite und hat sogar den Bahnhof überdauert, neben dem es gebaut wurde.
+
+Das Haus an der Ecke von Těšnov und Stárkova wurde um 1890 bis 1891 vom Baumeister Karel Janda errichtet, zu einer Zeit, als auf dem Gelände der alten Vorstadtsiedlung Těšnov ein neues Viertel angelegt wurde, und hatte ursprünglich ein Gartenrestaurant. Achtzig Jahre lang war sein Nachbar der Bahnhof Těšnov, einer der prächtigsten Prags, der 1972 seinen letzten Zug abfertigte und 1985 gesprengt wurde, während über den Köpfen die Nord-Süd-Magistrale einzog. Das Gebäude wurde 1935 bis 1938 und noch einmal 1994 bis 1997 gründlich umgebaut und ist heute ein familiengeführtes Hotel mit 67 Zimmern, ein paar Schritte vom Fluss entfernt.
+
+🎁 Bonus: Trotz des Namens gibt es weit und breit kein Opernhaus. Das Nächste, was hier einer Ouvertüre gleichkommt, ist der morgendliche Berufsverkehr auf der Hochstraße.`,
     },
   },
   {
@@ -38306,6 +40748,13 @@ Další léta byla méně laskavá. Ze Sandry se stala levná ubytovna se špatn
 后来的日子就没那么客气了。桑德拉成了名声不佳的廉价旅舍，布拉格11区在2011年把它买下，好让邻居们不再投诉；奥帕托夫酒店一直接受预订到2014年前后，随后人去楼空。好些年里，两座楼半死不活地立在地铁站旁，市里则争论到底是改造还是拆掉。最后两座都改造了：从2022年起它们被改成市政公寓，桑德拉先完工，奥帕托夫酒店在2026年1月拿到了竣工许可。
 
 🎁 彩蛋：2018年有报纸标题保证，桑德拉改造之后，窗户里就不会再飞出酒瓶了。对一座曾经住过起草国家新法律的人的楼来说，这个目标实在朴素。`,
+      de: `Neben der Metrostation Opatov stehen zwei identische Türme, die höchsten Bauten weit und breit: je 21 Stockwerke und 68 Meter, der eine heute gelb, der andere karminrot. Sie wurden Ende der 1980er Jahre als Zwillinge hochgezogen und haben seitdem bemerkenswert unterschiedliche Leben geführt.
+
+Das Hotel Opatov war, was sein Name sagt: ein Hotel am Rand der größten Plattenbausiedlung des Landes. Sein Nachbar, später als Sandra bekannt, war ein Wohnheim für Krankenschwestern und Arbeiter. Im Sommer 1990 mussten seine Bewohner kurzfristig ausziehen, weil das neue, frei gewählte Parlament eine Unterkunft für seine Abgeordneten von außerhalb Prags brauchte. Bis zu 340 Mitglieder der Föderalversammlung und des Tschechischen Nationalrats teilten sich Zweizimmerzellen mit Kochnische und Bad, anfangs ohne Telefon und sogar ohne Schreibtisch. Die Abgeordneten nannten das Haus den Gulag, und seine Bar wurde zu dem Ort, an dem bei Karten und Gitarre Koalitionen zusammengeflickt wurden.
+
+Die Jahre danach waren weniger gnädig. Die Sandra wurde zu einem billigen Hostel mit zweifelhaftem Ruf, Praha 11 kaufte sie 2011, um den Beschwerden der Nachbarn ein Ende zu machen, und das Hotel Opatov nahm noch bis etwa 2014 Buchungen an, bevor es leer fiel. Jahrelang standen beide Türme halbtot an der Metro, während die Stadt stritt, ob man sie umbauen oder abreißen solle. Am Ende wurden beide umgebaut: Ab 2022 entstanden darin städtische Wohnungen, zuerst in der Sandra, und das Hotel Opatov erhielt im Januar 2026 seine Nutzungsgenehmigung.
+
+🎁 Bonus: Eine Zeitungsschlagzeile versprach 2018, dass nach dem Umbau der Sandra keine Flaschen mehr aus ihren Fenstern fliegen würden. Für ein Gebäude, in dem einst die Leute wohnten, die die neuen Gesetze des Landes schrieben, war das ein bescheidenes Ziel.`,
     },
   },
   {
@@ -38393,6 +40842,13 @@ Tím starostou byl Josef Herold, narozený tu v roce 1850 jako syn řezníka, ad
 这位镇长就是约瑟夫·赫罗尔德。他1850年生在这里，是屠夫的儿子，后来当了律师，还是学生时就创办了当地的索科尔体操协会，1884年当上镇长，之后又成为青年捷克党在波希米亚议会和维也纳帝国议会的议员。1908年5月，也就是他去世的那个月，人们在这里为他种了一棵椴树。弗尔绍维采1902年升格为城市，1922年并入布拉格。二战期间，公园被挖成防空洞和消防水池；1948年以后，它又改名纪念列宁的妻子克鲁普斯卡娅。1989年之后，赫罗尔德才把自己的公园要了回来；1998年，树丛里又添了一棵共和国椴树。
 
 🎁 彩蛋：一战之后，有人在这里种了香蕉树，1926年其中一棵居然开了花。19世纪40年代养蚕，20世纪20年代种香蕉，布拉格很少有哪个郊区这么努力地想把自己过成南方。`,
+      de: `Der Herold-Park ist das grüne Wohnzimmer des alten Vršovice: ein kleiner Park gleich beim Vršovické náměstí, mit Wegen, die im Kreis unter alten Bäumen verlaufen, einem Spielplatz, dem kleinen Schlösschen des Ortes am Rand und in der Mitte einem steinernen Obelisken, der eine Rangerhöhung feiert.
+
+Im Mittelalter wuchs hier Wein. 1842 kaufte Jindřich Rangheri, aus einer Familie italienischer Kaufleute, die die Seidenraupenzucht nach Prag gebracht hatte, das Land, pflanzte Maulbeerbäume als Futter für seine Seidenraupen und baute daneben eine Seidenfabrik. Das Unternehmen starb mit ihm. 1882 kaufte die Gemeinde Grundstück und Schlösschen, rodete die Maulbeerbäume und legte einen Park an. Drei Jahre später wurde Vršovice zum Marktflecken erhoben, die Feier fand im Park statt, und der Obelisk erinnert an diesen Tag und an den Bürgermeister, der sich dafür eingesetzt hatte.
+
+Dieser Bürgermeister war Josef Herold, 1850 hier als Sohn eines Fleischers geboren, ein Anwalt, der schon als Student den örtlichen Sokol gegründet hatte, 1884 Bürgermeister wurde und später als Jungtscheche Abgeordneter im böhmischen Landtag und im Wiener Reichsrat war. Im Mai 1908, dem Monat seines Todes, pflanzte man ihm eine Linde. Vršovice wurde 1902 zur Stadt und 1922 ein Teil Prags. Im Zweiten Weltkrieg wurde der Park für Luftschutzbunker und Löschwasserbecken umgegraben, und nach 1948 benannte man ihn nach Nadeschda Krupskaja, Lenins Frau. Herold bekam seinen Park nach 1989 zurück, und 1998 gesellte sich eine „Linde der Republik“ zu den Bäumen.
+
+🎁 Bonus: Nach dem Ersten Weltkrieg pflanzte hier jemand Bananenstauden, und 1926 blühte eine davon sogar. Seidenraupen in den 1840er-Jahren, Bananen in den 1920er-Jahren: Kaum ein Prager Vorort hat sich so sehr bemüht, irgendwo zu liegen, wo es wärmer ist.`,
     },
   },
   {
@@ -38434,6 +40890,13 @@ V roce 1939, za německé okupace, se výroba zastavila a firma byla arizována,
 1939年，德国占领期间，工厂停产，企业被"雅利安化"，这是纳粹对从犹太业主手中夺走企业的说法。战争期间，德国公司Rheostat – Edmund Kussi在这里办公。1947年工厂收归国有，由国营企业阿格罗泰赫纳使用。1989年以后，业主决定把它改成公寓和办公楼。如今这座老精炼厂守在门房后面，成了一个普通的地址，里面已经没有一点甜的东西了。
 
 🎁 彩蛋：精炼厂的产品里还有人造蜂蜜，就是打扮成真货的糖浆。弗尔绍维采成吨地生产它，一只蜜蜂都没用上，而且据人们所知，也没有一个人投诉。`,
+      de: `Zwischen der Petrohradská und der Novgorodská, gleich nördlich der Bahnstrecke, steht ein ummauertes Areal alter Fabrikgebäude, das Vršovice einst versüßte. Die Zuckerfabrik Wrschowitz war eine Raffinerie für Zucker und Sirup, 1902 von A. J. Kohn und V. Adler gegründet, und Rüben baute sie nie an: Sie nahm Rohzucker und machte daraus alles, was sich ein Krämer wünschen konnte.
+
+Sie stellte Kristallzucker in mehreren Körnungen her, Puderzucker, Pilé (in Stücke gesägten Zucker), Würfelzucker, Speisesirupe und Kunsthonig, bis zu 90 Tonnen am Tag. Das Areal wuchs Stück für Stück: Der Baumeister František Schlaffer begann damit, und 1913 setzte Ludvík Melzel seine Arbeit fort.
+
+1939, unter der deutschen Besatzung, stand die Produktion still, und die Firma wurde „arisiert“, so nannten die Nationalsozialisten die Wegnahme eines Unternehmens von seinen jüdischen Eigentümern. Während des Krieges hatte die deutsche Firma Rheostat – Edmund Kussi hier ihre Büros. 1947 wurde das Werk verstaatlicht und vom Staatsbetrieb Agrotechna genutzt. Nach 1989 beschloss der Eigentümer, es zu Wohnungen und Büros umzubauen, und die alte Raffinerie lebt heute hinter ihrem Pförtnerhaus als ganz gewöhnliche Adresse weiter, ohne dass drinnen noch etwas Süßes übrig wäre.
+
+🎁 Bonus: Zu den Produkten der Raffinerie gehörte Kunsthonig, Zuckersirup, der sich als echter Honig verkleidete. Vršovice stellte ihn tonnenweise her, ganz ohne Bienen und, soweit bekannt, ohne Beschwerden.`,
     },
   },
   {
@@ -38524,6 +40987,13 @@ Odtud už to šlo jen z kopce. Její pán Adam Zápský se přidal ke stavovské
 从那以后就一路下坡。要塞的主人亚当·扎普斯基站到了波希米亚起义一边，丢了家产，1626年又因谋杀一名帝国顾问被处决。卡雷尔·列支敦士登早在1623年就买下杜贝奇，并入乌赫日涅维斯，要塞从此再没人住；到1681年，作家博胡斯拉夫·巴尔宾笔下它只是一座废弃的城堡。农庄在废墟旁盖起了这座粮仓，大概是18世纪，肯定早于1841年；如今它是受保护的文物，要塞遗迹则在2007和2008年由考古学家做了勘察。
 
 🎁 彩蛋：19世纪，这座要塞的石头被捐去建造国家剧院。一座曾经招待过皇帝使节的房子，最后以一种小小的方式，撑起了捷克的舞台。`,
+      de: `An der Ecke des Herrengartens in Dubeč steht ein schlichter barocker Speicher mit ziegelgedecktem Walmdach, das letzte erhaltene Gebäude des Gutshofs, dem er diente. Dahinter sind ein Stück Mauer mit Strebepfeilern und eine hohe Ecke mit einem Fenster darin alles, was von der Feste übrig ist, in der 1608 zwei habsburgische Brüder um ein Reich feilschten.
+
+Ein Prager Patrizier, Meinl Dubec, baute hier um 1350 die erste Feste, und um 1400 ersetzte die Familie Dubecký sie durch eine gotische Wasserfeste am Říčanský potok. Im 16. Jahrhundert baute die Familie Zápský sie im Renaissancestil um. Dann kam ihre große Woche: Vom 11. bis 15. Juni 1608 verhandelten hier die Gesandten Kaiser Rudolfs II. und seines Bruders Erzherzog Matthias, im Beisein des halben böhmischen Adels, und die Abmachung, die sie trafen und noch im selben Monat in Libeň unterzeichneten, teilte die habsburgischen Länder zwischen den beiden Brüdern auf.
+
+Von da an ging es bergab. Ihr Herr Adam Zápský schloss sich dem böhmischen Ständeaufstand an, verlor seinen Besitz und wurde 1626 hingerichtet, weil er einen kaiserlichen Rat ermordet hatte. Karl von Liechtenstein hatte Dubeč 1623 gekauft und mit Uhříněves vereinigt, niemand wohnte mehr in der Feste, und 1681 kannte der Schriftsteller Bohuslav Balbín sie nur noch als verlassene Burg. Der Gutshof baute seinen Speicher neben die Ruinen, wahrscheinlich im 18. Jahrhundert und sicher vor 1841; heute steht er unter Denkmalschutz, während die Reste der Feste 2007 und 2008 von Archäologen untersucht wurden.
+
+🎁 Bonus: Im 19. Jahrhundert lieferte die Feste Steine für den Bau des Nationaltheaters. Ein Haus, in dem einst die Unterhändler eines Kaisers tagten, stützt so heute ein kleines bisschen die tschechische Bühne.`,
     },
   },
   {
@@ -38614,6 +41084,13 @@ Gabriel, narozený v Praze v roce 1960, tehdy právě dokončil Akademii výtvar
 加布里埃尔1960年生于布拉格，当时刚从美术学院毕业，他在那里从1980年读到1987年；同一年，他参与创办了"倔强派"，这群年轻艺术家在共产主义垮台前后搅动了捷克艺术界。后来他拿了1995年的金德里赫·哈卢佩茨基奖，又在布拉格各处放了不少动物，其中就有代维采那几匹蹚水的马。
 
 🎁 彩蛋：神话里，飞马用蹄子踢开山坡，涌出了希波克里尼泉，诗人们的灵感就从那里来。在巴兰多夫，它站在社区图书馆门口，这大概是一个住宅区能找到的最接近的地方了。`,
+      de: `Vor der Bibliothek in der Wassermannova bäumt sich ein bronzenes geflügeltes Pferd, etwa vier Meter lang und vier Meter hoch, über den Gehwegen der Siedlung Barrandov auf. Sein voller Titel lautet „Pegasus, Symbol des Kurzfilms“, und es stammt von Michal Gabriel, einem der bekanntesten tschechischen Bildhauer seiner Generation.
+
+Die Siedlung Barrandov entstand zwischen 1981 und 1992 auf der Hochebene über den Filmstudios, und das Thema Film zog sich durch das ganze Viertel: Straßen und Plätze wurden nach Schauspielern und Regisseuren benannt, und Ende der 1980er-Jahre kam eine Reihe von Skulpturen über das Kino hinzu. Karel Nepraš schuf einen Kameramann, Karel Bečvář einen sieben Meter hohen Obelisken der Bewegung, Vladimír Preclík einen Chaplin für den Stummfilm, und der Kurzfilm bekam seinen Pegasus, datiert auf 1988.
+
+Gabriel, 1960 in Prag geboren, hatte gerade die Akademie der Bildenden Künste abgeschlossen, an der er von 1980 bis 1987 studierte, und im selben Jahr gründete er die Tvrdohlaví mit, die Dickköpfigen, jene Gruppe junger Künstler, die um den Fall des Kommunismus herum die tschechische Kunst aufmischte. Später erhielt er 1995 den Jindřich-Chalupecký-Preis und bevölkerte Prag mit Tieren, darunter die watenden Pferde in Dejvice.
+
+🎁 Bonus: Im Mythos schlug Pegasus mit dem Huf gegen einen Berghang und ließ die Hippokrene entspringen, die Quelle, aus der Dichter ihre Inspiration schöpfen. In Barrandov steht er vor der öffentlichen Bibliothek, und näher kommt eine Plattenbausiedlung an so etwas wohl nicht heran.`,
     },
   },
   {
@@ -38705,6 +41182,13 @@ Veslaři přišli s kluby konce 19. století, mezi nimi Český yacht klub, zalo
 赛艇手是跟着19世纪末的俱乐部来的，其中包括1893年成立的捷克游艇俱乐部，中欧最古老的赛艇俱乐部之一。每年布拉格最重要的赛艇比赛"市长杯"都从岛的南端出发；八人艇从1910年就开始比，两公里一路划到维通，而杜克拉布拉格队从1979年起年年拿下男子组冠军。2013年的洪水把第100届比赛从6月推到了9月。岛上还有一个取水口，给马路对面的波多利水厂供水。
 
 🎁 彩蛋：岛的一部分就建在一艘沉船上，那艘船是故意沉下去、好让河水用沙子把它埋起来的。能说自己站在一条船上的运动场不多，属于赛艇手的就更少了。`,
+      de: `Die Ruderinsel ist ein langer, grüner Landstreifen vor dem Ufer von Podolí, mit ihm durch eine kleine Brücke verbunden und gesäumt von Bootshäusern, Slipanlagen und Gestellen voller langer, schmaler Boote. Ihr Name verrät, was hier geschieht, und an Sommerabenden füllt sich der Fluss um sie herum mit Achtern, Einern und Trainern, die durch Megafone rufen.
+
+Sie besteht größtenteils aus Sand. Wo sich die Moldau bei den Žluté lázně verengt, staute sich in harten Wintern das Eis, und der Fluss lagerte dahinter ab, was er mit sich führte. Erstmals erwähnt wird die Insel 1420. Die Schwarzenberger, die Holz aus ihren Wäldern im Böhmerwald flößten, nutzten sie als kleinen Floßhafen und Holzlager, und irgendwann versenkte jemand an ihrem Ende ein Frachtschiff, damit der Schlamm sie schneller verlängerte. 1929 lud eine Anzeige die Prager zu einem Bade- und Sportplatz auf der Insel ein, gegenüber dem Zementwerk.
+
+Die Ruderer kamen mit den Vereinen des späten 19. Jahrhunderts, darunter der Český yacht klub, 1893 gegründet und einer der ältesten Rudervereine Mitteleuropas. Jedes Jahr startet an der Südspitze der Insel die Primátorky, Prags große Ruderregatta; ihre Achter fahren seit 1910 über zwei Kilometer bis hinunter nach Výtoň, und Dukla Praha hat das Männerrennen seit 1979 jedes Jahr gewonnen. 2013 verschob das Hochwasser die 100. Austragung von Juni auf September. Auf der Insel liegt außerdem eine Wasserentnahme für das Wasserwerk Podolí auf der anderen Straßenseite.
+
+🎁 Bonus: Ein Teil der Insel ist auf einem Schiffswrack gebaut, absichtlich versenkt, damit der Fluss es mit Sand begräbt. Wenige Sportplätze können von sich sagen, dass sie auf einem Boot stehen, und noch weniger gehören Ruderern.`,
     },
   },
   {
@@ -38849,6 +41333,13 @@ V roce 1910 koupil textilní průmyslník Cyril Bartoň z Dobenína zámek i s p
 1910年，纺织实业家多贝宁的西里尔·巴尔托尼连城堡带啤酒厂一起买下，请建筑师杜尚·尤尔科维奇改建了城堡。啤酒厂一直开到1950年，也就是共产党掌权两年后，才被关停。1964年起，这些楼房一直是受保护的文物。
 
 🎁 彩蛋：啤酒厂那只卧式冷却槽，一个让滚烫麦汁慢慢冷却的敞口铜槽，后来被搬到了布拉格的"U Fleků"啤酒馆，至今还在用。兹布拉斯拉夫的修士们要是知道自己的家伙什进了全城最有名的酒馆，大概会很高兴。`,
+      de: `Neben Schloss Zbraslav steht ein langes Barockgebäude mit Hofflügel und Lagerhaus, in dem die Mönche eines der königlichen Klöster Böhmens einst ihr Bier brauten. Seit 1950 wird hier nicht mehr gebraut, aber ein Stück davon arbeitet noch immer, nur woanders in Prag.
+
+Die Zisterzienser, die König Wenzel II. 1292 hier ansiedelte, brauten schon bald nach der Gründung im Kloster. Die Brauerei wurde 1764 barock umgebaut, und ihr Hauptgebäude in Form des Buchstabens F besitzt noch einen älteren Teil mit Rippengewölben. Als Joseph II. das Kloster 1785 auflöste, wurden seine Gebäude an neue Gewerbe verteilt: eine Zuckerraffinerie, einen Getreidespeicher, eine Chemiefabrik und die Brauerei, die unter den neuen Besitzern weiterlief und im 19. Jahrhundert erweitert wurde.
+
+1910 kaufte der Textilindustrielle Cyril Bartoň von Dobenín das Schloss samt Brauerei und ließ das Schloss vom Architekten Dušan Jurkovič umbauen. Die Brauerei arbeitete bis 1950, zwei Jahre nach der Machtübernahme der Kommunisten, dann wurde sie geschlossen. Seit 1964 stehen die Gebäude unter Denkmalschutz.
+
+🎁 Bonus: Das liegende Kühlschiff der Brauerei, eine offene Kupferwanne, in der die heiße Würze abkühlte, kam in die Brauerei U Fleků in Prag und ist dort bis heute im Einsatz. Die Mönche von Zbraslav wären wohl froh zu hören, dass ihre Ausrüstung in der berühmtesten Kneipe der Stadt gelandet ist.`,
     },
   },
   {
@@ -38890,6 +41381,13 @@ Noví páni Zbraslavi, knížata z Oettingen-Wallersteinu, ji používali při h
 兹布拉斯拉夫的新主人厄廷根-瓦勒施泰因亲王家族，打猎时就用这座小屋，一部分还当作小小的狩猎行宫。20世纪里它住了人家，2012到2018年彻底修缮之后，又成了一座猎人愿意请主人来看看的利落房子。
 
 🎁 彩蛋：在兹布拉斯拉夫，1号是神父住所，2号是猎人小屋。顺序很清楚：先管灵魂，再管鹿。`,
+      de: `Unweit des Schlosses Zbraslav steht ein schmuckes kleines spätbarockes Haus mit einer Jahreszahl an der Fassade: 1794. Es ist das alte Jägerhaus, und es trägt die Hausnummer 2, was in Zbraslav bedeutet, dass es schon sehr lange hier steht.
+
+Ein hölzernes Jägerhaus stand an dieser Stelle bereits 1564, als die Wälder ringsum noch dem Kloster gehörten. Als 1770 die Häuser nummeriert wurden, bekam es die Nummer 2, gleich nach dem Pfarrhaus. Das Kloster wurde 1785 aufgehoben, und 1794 baute der Baumeister Matěj Ruml das Jägerhaus um, zwischen Spätbarock und Klassizismus, und setzte die Inschrift „Nro: 2do, RE A. D. 1794“ an die Fassade.
+
+Die neuen Herren von Zbraslav, die Fürsten von Oettingen-Wallerstein, nutzten es für ihre Jagden und zum Teil als kleines Jagdschlösschen. Im 20. Jahrhundert waren darin Wohnungen, und nach einer gründlichen Restaurierung zwischen 2012 und 2018 sieht es wieder aus wie das ordentliche Haus, das ein Jäger seinen Herren gern zeigen würde.
+
+🎁 Bonus: Die Nummer 1 in Zbraslav hatte das Pfarrhaus, die Nummer 2 der Jäger. Die Reihenfolge war klar: erst die Seelen, dann das Wild.`,
     },
   },
   {
@@ -38932,6 +41430,13 @@ Kdo ji postavil a proč nese jméno plané růže, prameny neříkají. Je to so
 至于是谁盖的、为什么以野玫瑰命名，资料里都没有记载。它是私宅，也是受保护的文物，最好的观赏位置就是去河边路上的人行道。
 
 🎁 彩蛋：兹布拉斯拉夫有两座"玫瑰别墅"，很容易弄混：一座是1899年的这座野玫瑰，另一座是河边1911到1913年建的玫瑰别墅。野玫瑰嘛，向来比园子里的玫瑰来得早。`,
+      de: `Kurz bevor die Straße zur Brücke der Friedensfahrt Zbraslav verlässt, steht rechts eine Villa mit Renaissancegiebeln, bemalten Jugendstil-Wandbildern und einem Eckturm, der mit bunten Keramikfliesen verkleidet ist. Ihr Name, Planá růže, bedeutet Wildrose, und sie ist eines der hübschesten Häuser in einem Ort, der an hübschen Häusern nicht arm ist.
+
+Gebaut wurde sie 1899, so steht es auf einem schmiedeeisernen Schild am Haus, „L. P. 1899“, was für léta Páně steht, im Jahr des Herrn. Um 1900 wurde Zbraslav, am Zusammenfluss von Moldau und Berounka, zur Sommerfrische wohlhabender Prager, und Villen wie diese entstanden eher für lange Sommer am Fluss als für den Alltag. Planá růže verbindet die beiden Moden ihrer Zeit: Neorenaissance in Giebeln und Turm, Jugendstil in den Malereien an den Wänden.
+
+Wer sie gebaut hat und warum sie nach einer Wildrose heißt, verraten die Quellen nicht. Sie ist ein Privathaus und ein geschütztes Kulturdenkmal, und am besten sieht man sie vom Gehweg aus auf dem Weg zum Fluss.
+
+🎁 Bonus: Zbraslav hat zwei Rosenvillen, und man verwechselt sie leicht: diese wilde von 1899 und die gezüchtete Vila Růže am Fluss, erbaut 1911–13. Die Wildrose war, wie es bei Rosen so ist, zuerst da.`,
     },
   },
   {
@@ -39119,6 +41624,13 @@ Oficiálně bylo příčinou přetížení nárožních pilířů; tehdy mnozí 
 官方结论是转角的柱子超载；当时也有很多人怪罪下面几层用的水泥质量太差。布拉格被震动了，然后接着盖楼：几年之内，同一块地上又立起了一栋新楼，也就是今天的这家酒店。
 
 🎁 彩蛋：救援的人里有克拉德诺的矿工，他们跑到布拉格市中心来挖掘。在一条满是银行和百货公司的街上，最知道该怎么办的，是那些在地底下干活的人。`,
+      de: `An der Ecke von Na Poříčí und Biskupská steht das Hotel Harmony, ein gewöhnliches Stadthotel. Genau hier ereignete sich am 9. Oktober 1928 das schlimmste Bauunglück der neueren tschechischen Geschichte: Ein fast fertiges siebenstöckiges Kaufhaus stürzte über den Menschen ein, die es bauten.
+
+Das Kaufhaus entstand für die Firma Jakesch, und in jenem Herbst war der Rohbau nahezu fertig. Mehr als hundert Handwerker arbeiteten darin, Maurer, Monteure, Zimmerleute und Parkettleger, als das Gebäude zusammenbrach. Sechsundvierzig Menschen kamen ums Leben, so die Zahl, die die meisten Quellen nennen, nach manchen Berichten sogar sechzig, und rund dreißig wurden verletzt. Tagelang gruben sich Retter durch die Trümmer, unterstützt von Bergleuten aus Kladno, die wussten, wie man unter eingestürztem Gelände arbeitet, und einige der Verschütteten lebten am nächsten Tag noch. Viele der Toten konnten die Angehörigen nur an ihrer Kleidung erkennen.
+
+Laut amtlichem Befund waren die Eckpfeiler überlastet gewesen; damals gaben viele dem minderwertigen Zement in den unteren Geschossen die Schuld. Prag war erschüttert, und dann baute es weiter: Binnen weniger Jahre stand auf demselben Grundstück ein neues Gebäude, und es ist das Hotel, das heute hier steht.
+
+🎁 Bonus: Unter den Rettern waren Bergleute aus Kladno, die mitten in Prag gruben. In einer Straße voller Banken und Kaufhäuser wussten ausgerechnet diejenigen am besten, was zu tun war, die unter Tage arbeiteten.`,
     },
   },
   {
@@ -39163,6 +41675,13 @@ Po roce 1948 byl hotel znárodněn a trubkový nábytek zmizel, zatímco bazén 
 1948年以后，酒店收归国有，钢管家具不见了，游泳池则成了布拉格各体育俱乐部的训练场，也是学校孩子们学游泳的地方。1978到1985年间，泳池被改浅，跳台也拆掉了。1989年以后，大楼还给了原业主家族；2013到2014年，建筑师鲁道夫·内蒂克把它修复了，连钢管椅子也恢复了。2014年起它是受保护的文物。
 
 🎁 彩蛋：一代又一代布拉格孩子，是在Na Poříčí街一家酒店的地下室里学会划第一下水的，却从来没在楼上住过一晚。`,
+      de: `Das Hotel Axa in der Straße Na Poříčí ist ein klarer weißer funktionalistischer Bau aus den frühen 1930er-Jahren, und sein bester Raum liegt zwei Stockwerke unter der Erde: ein 25-Meter-Schwimmbecken unter einem Glasdach, eingebaut in ein Hotel mitten in der Stadt, was damals kaum ein Hotel irgendwo bieten konnte.
+
+Es war das Werk von Václav Pilc, der zugleich Architekt und Bauherr war, und seine Firma errichtete es 1930–32; eröffnet wurde es um die Jahreswende 1933/34. An dem Entwurf arbeitete Pilcs spätere Frau mit, die Sportlerin Běla Friedländerová, was das Programm erklären mag: Neben dem Hotel und einer Pension gab es ein Café, Büros, Läden, Garagen und ein ganzes Sportzentrum mit Turnhallen und dem Becken in einer von oben belichteten Halle zwischen den Seitenflügeln.
+
+Nach 1948 wurde das Hotel verstaatlicht und die Stahlrohrmöbel verschwanden, während das Becken zum Trainingsort Prager Sportvereine wurde und zu einem Ort, an dem Schulkinder schwimmen lernten. Zwischen 1978 und 1985 wurde es flacher gemacht und verlor seinen Sprungturm. Nach 1989 ging das Gebäude an die Familie der ursprünglichen Eigentümer zurück, und 2013–14 restaurierte es der Architekt Rudolf Netík, Stahlrohrstühle inklusive; seit 2014 steht es als Kulturdenkmal unter Schutz.
+
+🎁 Bonus: Generationen Prager Kinder machten ihre ersten Schwimmzüge im Keller eines Hotels in der Na Poříčí, ohne oben je eine einzige Nacht verbracht zu haben.`,
     },
   },
   {
@@ -39205,6 +41724,13 @@ A chtěl síň slávy svého oboru. Patnáct bust vytvořil sochař Bohuslav Sch
 他想放的，是自己这一行的名人堂。十五尊胸像出自雕塑家博胡斯拉夫·施尼尔赫之手，他是民族复兴时期最重要的雕塑家之一，国家剧院顶上的雕塑也是他的作品。金德尔1901年在兹维科韦茨城堡去世，葬在奥尔沙尼公墓。
 
 🎁 彩蛋：这十五位到底是谁，好像没有哪份容易查到的资料写清楚过。路过捷什诺夫街的人，大可以自己挑一位最喜欢的营造大师。`,
+      de: `An der Ecke von Na Poříčí und Těšnov steht ein neorenaissancezeitliches Mietshaus mit Kuppel, und wer zum vierten Stock hinaufschaut, sieht eine Reihe von fünfzehn steinernen Köpfen, die zurückblicken. Es sind Büsten großer Gestalten des Bauwesens und der Architektur: Das Kindl-Haus ist die Huldigung eines Baumeisters an sein eigenes Handwerk.
+
+Dieser Baumeister war František Kindl, 1847 in Kněževes bei Rakovník geboren, der das Haus 1891–92 entwarf und baute. Für wen, darüber sind sich die Quellen uneinig: Eine nennt es sein eigenes Haus, eine andere das Haus des Industriellen Bohumil Bondy. So oder so zeigt es, was ein erfolgreicher Prager Baumeister der 1890er Jahre vermochte: Kindl hatte bereits das Varieté in Karlín und am Wenzelsplatz das Stýbl-Haus gebaut, und hier konnte er an die Fassade setzen, was immer er wollte.
+
+Und er wollte die Ruhmeshalle seines Berufsstands. Die fünfzehn Büsten schuf der Bildhauer Bohuslav Schnirch, einer der führenden Bildhauer der tschechischen Nationalen Wiedergeburt, dessen Werk auch das Nationaltheater krönt. Kindl starb 1901 auf Schloss Zvíkovec und liegt auf dem Olšany-Friedhof begraben.
+
+🎁 Bonus: Wer die fünfzehn genau sind, scheint niemand an einer leicht auffindbaren Stelle aufgeschrieben zu haben. Passanten in Těšnov dürfen sich ihren Lieblingsbaumeister also selbst aussuchen.`,
     },
   },
   {
@@ -39247,6 +41773,13 @@ Biskupové přišli později, a to přes samotné křižovníky. V letech 1561 a
 主教是后来才来的，而且是通过骑士团自己来的。1561到1694年，骑士团的大团长同时兼任布拉格大主教，这里的庭院就成了大主教的住所。所以"主教庭院"纪念的，其实是一群先当骑士、顺带兼任大主教的人。庭院本身早已消失在新城的房子底下，只剩这条小巷还记得它。
 
 🎁 彩蛋：中世纪的布拉格还有另一座"主教庭院"，在小城桥头，可它1420年被烧毁，再也没有重建。最后留下名字的是这里，一个商人和磨坊的郊区里的一条小后巷。`,
+      de: `Der Bischofshof (Biskupský dvůr) ist eine kurze, ruhige Gasse, die von der Biskupská-Straße nach Osten führt, knapp südlich der Peterskirche, gesäumt von parkenden Autos und gewöhnlichen Häusern. Ihr Name ist die letzte Spur eines Hofes, der einst diese Ecke von Poříčí ausfüllte.
+
+Im Mittelalter lag hier der Spitalhof der Kreuzherren mit dem Roten Stern, jenes im 13. Jahrhundert in Prag gegründeten Ordens, der ein Spital betrieb und dessen erste Heimat die benachbarte Peterskirche war; das alte Poříčí reichte bis zu diesem „Spitalhof“. Die Kreuzherren behielten ihn noch lange, nachdem sie ihren Hauptsitz an das Altstädter Ende der Karlsbrücke verlegt hatten.
+
+Die Bischöfe kamen später, und zwar über die Kreuzherren selbst. Von 1561 bis 1694 waren die Großmeister des Ordens zugleich Erzbischöfe von Prag, und ihr Hof hier diente als erzbischöfliche Residenz. Der Bischofshof wurde also nach Männern benannt, die zuerst Ritter waren und nebenbei Erzbischöfe. Der Hof selbst ist längst verschwunden, überbaut von den Häusern der Neustadt, und nur die Gasse erinnert noch an ihn.
+
+🎁 Bonus: Prag hatte im Mittelalter noch einen weiteren Bischofshof, auf der Kleinseite an der Brücke, doch der brannte 1420 ab und wurde nie wieder aufgebaut. Der Name überlebte stattdessen hier, in einer Seitengasse einer Vorstadt der Kaufleute und Mühlen.`,
     },
   },
   {
@@ -39389,6 +41922,13 @@ V roce 1773 papež jezuitský řád zrušil a kolej připadla armádě, nejprve 
 1773年教皇解散了耶稣会，学院归了军队，先是掷弹兵营房，后来成了军医院。1945年2月14日盟军轰炸布拉格时它被炸中，1950年代初修复。如今它属于综合大学医院，长长的巴洛克窗户后面，是内分泌科和血液学与输血研究所。
 
 🎁 彩蛋：盖来培养灵魂，后来用来操练掷弹兵，如今治的是激素和血液。布拉格很少有哪栋楼把里面的人换得这么彻底，立面却一点没变。`,
+      de: `Entlang der Ostseite des Karlsplatzes, neben der Kirche St. Ignatius, zieht sich eine rund 200 Meter lange Barockfassade. Es ist das Neustädter Jesuitenkolleg, der größte Barockbau der Neustadt und angeblich das drittgrößte Jesuitengebäude Europas, und seit zwei Jahrhunderten ist es ein Krankenhaus.
+
+Die Jesuiten planten es 1624, in den selbstbewussten Jahren nach der Schlacht am Weißen Berg, und bauten es von 1658 bis 1702 an der Stelle von 23 abgerissenen Häusern nach Entwürfen von Carlo Lurago; Pavel Ignác Bayer und Martin Reiner führten die Arbeiten fort. Luragos Kirche St. Ignatius entstand 1665–78 daneben, und um 1760 wurde das Kolleg bis an die Kirche verlängert, mit Statuen der Künste und Wissenschaften entlang der Dachkante. Es war eine ganze Jesuitenstadt in einem Gebäude: Schule, Residenz, Bibliothek und der Stützpunkt des Ordens in der Neustadt.
+
+1773 hob der Papst den Jesuitenorden auf, und das Kolleg ging an die Armee, zuerst als Grenadierkaserne und dann als Militärspital. Beim alliierten Luftangriff auf Prag am 14. Februar 1945 wurde es getroffen und Anfang der 1950er Jahre instand gesetzt. Heute gehört es zum Allgemeinen Universitätskrankenhaus, und hinter seinen langen Barockfenstern arbeiten eine endokrinologische Klinik und das Institut für Hämatologie und Bluttransfusion.
+
+🎁 Bonus: Gebaut, um Seelen zu schulen, dann genutzt, um Grenadiere zu drillen, behandelt es heute Hormone und Blut. Kaum ein Gebäude in Prag hat seine Gemeinde so vollständig ausgetauscht, ohne die Fassade zu wechseln.`,
     },
   },
   {
@@ -39557,6 +42097,13 @@ Vydržel tu necelé tři roky. Za okupace ho městská správa pod německým ve
 它在这里只待了不到三年。占领期间，由德方掌控的市政当局在1940年3月27日把它拆了下来，运往德国本土熔掉，充作战争用金属。后来，捷克斯洛伐克提交给纽伦堡法庭的报告，把毁掉这尊雕像列进了纳粹的文化罪行。好在比莱克的遗孀手里还留着原来的石膏模型，战后布拉格据此重新铸造，1948年7月2日，新的摩西回到了老地方，只是换了个朝向，而且照旧没有任何仪式。
 
 🎁 彩蛋：摩西被立起来两次，一次正式揭幕都没有过。他看起来倒也不在意：从那以后，他就一直跪在这里，在经卷上写着“亚当”。`,
+      de: `Auf einem kleinen Rasenstück in der Pařížská, zwischen den Luxusboutiquen und der Altneusynagoge, kniet ein bronzener Moses mit gesenktem Kopf und sieht weniger wie ein Gesetzgeber aus als wie ein Mann nach einer sehr langen Schicht. Die meisten gehen achtlos an ihm vorbei, und den größten Teil seines Lebens hat ihnen auch niemand gesagt, wer er ist.
+
+Der Bildhauer František Bílek, ein Symbolist, der seine Arbeit als eine Art Gebet verstand, modellierte ihn 1905 für seinen Zyklus „Der Weg“ über die geistige Reise der Menschheit. Moses hält eine Schriftrolle, auf die er gerade ein einziges Wort geschrieben hat, „Adam“, den Namen des ersten Menschen, und damit all das Straucheln und Leiden der Menschen, die nach ihm kamen. Das Bildungsministerium kaufte das Werk und ließ es in Bronze gießen, die Stadt erbat es für den kleinen Garten gegenüber der Synagoge, und im Sommer 1937 wurde es dort still auf einen Granitsockel gestellt, ohne Feier und ohne Namen.
+
+Es hielt weniger als drei Jahre. Unter der Besatzung ließ die deutsch geführte Stadtverwaltung die Statue am 27. März 1940 entfernen, und sie wurde ins Reich gebracht, um für Kriegsmetall eingeschmolzen zu werden. Ihre Zerstörung wurde später im Bericht der Tschechoslowakei an das Nürnberger Tribunal unter den Kulturverbrechen der Nationalsozialisten aufgeführt. Bíleks Witwe besaß noch das originale Gipsmodell, und so ließ Prag die Statue nach dem Krieg neu gießen, und am 2. Juli 1948 kehrte der neue Moses an seinen alten Platz zurück, anders ausgerichtet und wieder ohne jede Feier.
+
+🎁 Bonus: Moses wurde zweimal aufgestellt und kein einziges Mal feierlich enthüllt. Er scheint es gelassen zu nehmen: Seitdem kniet er hier und schreibt „Adam“ auf seine Schriftrolle.`,
     },
   },
   {
@@ -39599,6 +42146,13 @@ Pozemek má ale i starší příběh. Na tomhle rohu stával dům U Lodi, kde Fr
 这块地还有一段更早的故事。这个路口原先立着一栋叫“船屋”的房子，1907到1913年，弗朗茨·卡夫卡和父母、妹妹们就住在那里四楼一套看得见河的公寓里。1912年9月，他在这里一夜写完了《判决》，同年秋天又写出了《变形记》；卡夫卡传记作者赖纳·施塔赫认为，萨姆沙一家住的正是这套公寓。1945年5月布拉格起义期间，这栋房子毁于德军炮火。
 
 🎁 彩蛋：文学史上最有名的那只甲虫，就是在这个路口某处醒来的。如今这里的房间贵得吓人，而据大家所知，客人们早上醒来仍然都是人。`,
+      de: `Am Flussende der Pařížská, wo die Straße der Jugendstilfassaden und Designerläden auf das Ufer trifft, steht ein großer Betonblock, der aussieht, als sei er auf dem Weg zu einer Plattenbausiedlung falsch abgebogen. Er ist einer der bekanntesten brutalistischen Bauten Prags, und ein halbes Jahrhundert lang brachte die Stadt hier die Leute unter, die sie am meisten beeindrucken wollte.
+
+Gebaut wurde er zwischen 1968 und 1974 nach Entwürfen von Karel Filsak, Karel Bubeníček und Jaroslav Švec für das staatliche Reisebüro Čedok, das einen Ort brauchte, um westliche Besucher und ihre Devisen aufzunehmen. Als das InterContinental im Dezember 1974 eröffnete, war es das erste Fünfsternehotel des Landes. Sein schwerer, plastisch geformter Beton war binnen einer Generation aus der Mode, und das Kulturministerium lehnte es einmal ab, den Bau unter Denkmalschutz zu stellen. Statt abgerissen zu werden, wurde er ab 2021 von TaK Architects umgebaut, die die brutalistische Hülle erhielten, und am 15. April 2025 eröffnete er wieder als Fairmont Golden Prague.
+
+Das Grundstück hat auch eine ältere Geschichte. An dieser Ecke stand das Haus U Lodi, „Zum Schiff“, in dem Franz Kafka von 1907 bis 1913 mit seinen Eltern und Schwestern wohnte, in einer Wohnung im vierten Stock mit Blick auf den Fluss. Im September 1912 schrieb er hier in einer einzigen Nacht „Das Urteil“ und in jenem Herbst „Die Verwandlung“, und Kafkas Biograf Reiner Stach sieht genau diese Wohnung als Heim der Familie Samsa. Das Haus wurde während des Prager Aufstands im Mai 1945 durch deutschen Artilleriebeschuss zerstört.
+
+🎁 Bonus: Der berühmteste Käfer der Literatur ist irgendwo an dieser Ecke aufgewacht. Heute kosten die Zimmer hier ein kleines Vermögen, und die Gäste sind morgens, soweit bekannt, immer noch Menschen.`,
     },
   },
   {
@@ -39826,6 +42380,13 @@ Kousek staré vsi ji přežil: lipová alej vysazená mezi válkami a pomníky m
 老村子有一小部分活得比它长：一条两次大战之间种下的椴树林荫道，还有纪念第一次和第二次世界大战中阵亡的本地男人的纪念碑。正是它们让这里在精神上还算个广场，而不只是个路口。2010年，一个在旁边建大型办公综合体的计划让邻居们担心起那大约六十棵树和灌木，霍多夫人纷纷签起请愿书，要保住自家门口这一小片绿。
 
 🎁 彩蛋：霍多夫和利托赫莱比直到1968年才并入布拉格。如今在它们的田地上建起的住宅区里住着大约八万人，比捷克大多数城镇的人口还多，而那个老农庄主要还活在公交时刻表上的一个站名里。`,
+      de: `Mitten in Chodov, zwischen den Plattenbauten von Jižní Město, kreist der Verkehr um einen großen, gepflegten, mit Bäumen bepflanzten Kreisel. Er heißt Platz, obwohl sich niemand in seine Mitte stellen kann, und so bewundert man ihn am besten von diesem Park an seinem Rand aus, wo man Busse und Autos kreisen sieht wie ein langsames, wohlerzogenes Karussell.
+
+Seinen Namen hat das Litochlebské náměstí von Litochleby, einem kleinen Bauernweiler, der hier etwa sechs Jahrhunderte lang stand; die schriftlichen Quellen deuten ihn erstmals 1326 an. In den späten 1960er- und den 1970er-Jahren wurden die Felder von Chodov für Jižní Město ausgewählt, die größte Wohnsiedlung Prags, und 1973 wurden die letzten alten Gebäude von Litochleby abgerissen, um Platz dafür zu machen. Zuerst kamen die Archäologen und dokumentierten die Häuser, Stuben und Öfen, bevor die Bulldozer anrückten.
+
+Ein wenig vom alten Dorf hat es überdauert: eine zwischen den Kriegen gepflanzte Lindenallee und Denkmäler für die Männer des Ortes, die im Ersten und Zweiten Weltkrieg fielen. Sie sind es, die den Ort im Geiste zu einem Platz machen und nicht nur zu einer Kreuzung. 2010 ließ der Plan für einen großen Bürokomplex daneben die Nachbarn um rund sechzig Bäume und Sträucher bangen, und die Leute von Chodov griffen zu Petitionen, um ihr Stück Grün zu verteidigen.
+
+🎁 Bonus: Chodov und Litochleby gehören erst seit 1968 zu Prag. In der Siedlung auf ihren Feldern wohnen heute rund 80.000 Menschen, mehr als in den meisten tschechischen Städten, und der alte Weiler überlebt vor allem als Name in den Busfahrplänen.`,
     },
   },
   {
@@ -40006,6 +42567,13 @@ Po roce 1989 se z budovy stal President a rekonstrukce dokončená v roce 2016 j
 1989年以后，这栋楼成了总统酒店。2016年完工的翻修给它换了室内、加了一层，却保留了那张混凝土面孔，让它依旧是河边辨识度最高的建筑之一。
 
 🎁 彩蛋：隔壁的洲际酒店也是卡雷尔·菲尔萨克设计的。从莱特纳那一侧的河岸看过来，两家酒店连成了一整面长长的混凝土墙。文物保护专家也是这么说的，只是说得客气些。`,
+      de: `Wer am Altstädter Ufer entlanggeht, stößt auf ein Gebäude, das sich partout nicht einfügen will: ein Block aus rohem Beton und dunklem Glas in einem riesigen Betonrahmen, obendrauf ein Betonflügel, als überlege das Haus, über den Fluss nach Letná zu fliegen. Das ist das Hotel President, und im Inneren des Betons versteckt sich ein viel höflicheres Gebäude.
+
+Es entstand 1927 und 1928 als Haus des Vereins der Architekten und Ingenieure, ein ordentlicher neoklassizistischer Entwurf von František Krásný. Unter dem Kommunismus machte das Gebäude eine eher politische Karriere: Hier saß der Weltgewerkschaftsbund, der internationale Gewerkschaftsverband des Ostblocks, der seinen Sitz in Prag hatte. 1978 kam an der Ostseite ein Hotel namens Budovatel hinzu, „der Erbauer“, und in den 1980er Jahren hüllten die Architekten Karel Filsak, Ludvík Pivoňka und Karel Filsak junior beide Häuser in eine gemeinsame neue, spätbrutalistische Haut. Die Betonskulptur auf dem Rahmen, schlicht Flügel genannt, stammt von Josef Klimeš.
+
+Nach 1989 wurde aus dem Gebäude das President, und eine 2016 abgeschlossene Renovierung gab ihm neue Innenräume und ein zusätzliches Stockwerk, behielt aber das Betongesicht, das es zu einem der markantesten Gebäude am Fluss macht.
+
+🎁 Bonus: Karel Filsak entwarf auch das benachbarte InterContinental, und vom Ufer in Letná aus gesehen verschmelzen die beiden Hotels zu einer einzigen langen Betonwand. Die Denkmalpfleger sagen genau dasselbe, nur höflicher.`,
     },
   },
   {
@@ -40077,6 +42645,11 @@ Rytíři tu postavili mlýn, když se ve 12. století usadili u konce Juditina m
 12世纪骑士们在尤迪特桥桥头落脚时，就在这里建了磨坊，建在这条带动小城各家水车的人工水渠上。这栋房子在1598年改建成了如今的文艺复兴样式。大修道院长一直握着磨坊的权利，直到18世纪80年代约瑟夫二世的改革把它收走，此后先由市政府、再由一连串私人业主经营。河水对它并不总是客气：1890年一场洪水冲坏了磨坊，1938年又烧了一场大火，之后由市政府出钱修复。它早就不磨面了，房子如今空着，可水车还在。
 
 🎁 彩蛋：看水车最好的位置不要钱：列侬墙旁边跨过魔鬼溪的那座小桥，或者直接站在查理大桥上往水渠里看。那座小桥的栏杆上挂满了情侣的爱情锁，于是骑士团的磨坊，成了布拉格最浪漫的一件工业机械。`,
+      de: `Wo die Čertovka zwischen Kampa und Kleinseite hindurchschlüpft, dreht sich an der Wand eines alten Hauses langsam ein großes hölzernes Wasserrad, und die Hälfte der Prag-Besucher fotografiert es, ohne zu wissen, wem es gehört. Es gehört zur Großpriorsmühle, der Mühle der Johanniter, deren Kirche und Palais gleich um die Ecke stehen.
+
+Die Ritter bauten hier eine Mühle, als sie sich im 12. Jahrhundert am Ende der Judithbrücke niederließen, an dem künstlichen Kanal, der die Räder der Kleinseite antrieb. Seine heutige Renaissancegestalt erhielt das Haus 1598. Der Großprior behielt seine Rechte daran, bis die Reformen Josephs II. sie ihm in den 1780er-Jahren nahmen; danach betrieben die Stadt und eine Reihe privater Besitzer die Mühle. Der Fluss war nicht immer freundlich: 1890 beschädigte ein Hochwasser die Mühle, und 1938 fegte ein großer Brand durch sie, nach dem die Stadt die Reparatur bezahlte. Gemahlen wird hier längst nicht mehr, und das Haus steht heute leer, aber das Rad ist noch da.
+
+🎁 Bonus: Den besten Blick auf das Rad gibt es gratis: von der kleinen Brücke über die Čertovka an der Lennon-Mauer oder von der Karlsbrücke selbst, hinunter in den Kanal. Am Geländer dieser kleinen Brücke hängen Liebesschlösser, und so ist die Mühle der Ritter zu Prags romantischstem Stück Industrietechnik geworden.`,
     },
   },
   {
@@ -40153,6 +42726,13 @@ Deska tu visí od roku 1927, sto let po jeho smrti. Hostinec je dávno pryč, al
 这块纪念牌是1927年挂上去的，正好是他去世一百周年。旅馆早就没了，可房子的名字里至今还留着它的招牌。
 
 🎁 彩蛋：1796年2月，贝多芬从布拉格给弟弟写信，说自己过得很好，非常好，他的艺术为他赢得了朋友和尊重，这一回还能挣上一大笔钱。布拉格懂了莫扎特，看来也懂他。`,
+      de: `In der Lázeňská, wenige Schritte von den dunklen Türmen der Kirche Maria unter der Kette, blickt ein bronzener Beethoven von einer Gedenktafel an einem alten Haus, leicht stirnrunzelnd, als summten die Menschenmengen auf dem Weg zur Karlsbrücke falsch. 1796 war hier der Gasthof Zum Goldenen Einhorn, und der junge Komponist wohnte darin bei seinem ersten Besuch in Prag.
+
+Beethoven war fünfundzwanzig, in Wien gerade als Pianist berühmt geworden und auf einer Konzertreise, die ihn weiter nach Dresden, Leipzig und Berlin führen sollte. Prag, das Mozart vergöttert hatte, nahm ihn herzlich auf, und er blieb wochenlang. Er spielte in den Salons des Adels und schrieb Musik für die Menschen, die er kennenlernte: die Konzertarie Ah! perfido für die Sängerin Josepha Duschek, dieselbe Duschek, in deren Villa Mozart den Don Giovanni vollendet hatte, und kleine Stücke für Mandoline für die junge Gräfin Josephine Clary. 1798 kam er nach Prag zurück und gab öffentliche Konzerte.
+
+Die Tafel wurde 1927 angebracht, hundert Jahre nach seinem Tod. Der Gasthof ist längst verschwunden, aber das Haus trägt sein Zeichen noch im Namen.
+
+🎁 Bonus: Im Februar 1796 schrieb Beethoven seinem Bruder aus Prag, es gehe ihm gut, sehr gut, seine Kunst erwerbe ihm Freunde und Achtung, und diesmal werde er ordentlich Geld verdienen. Prag hatte Mozart verstanden; offenbar verstand es auch ihn.`,
     },
   },
   {
@@ -40191,6 +42771,13 @@ Smetanovi bylo čtyřiadvacet. Do Prahy přišel studovat, živil se jako učite
 这所学校好些年里一直教布拉格市民家的子女弹钢琴。斯美塔那自己后来写出了《被出卖的新娘》和《我的祖国》，最后完全失聪，却仍在作曲。
 
 🎁 彩蛋：斯美塔那向李斯特借四百古尔登，这笔钱他一直没借到。他得到的是一个出版商和一位终生的朋友，结果对谁来说都是更划算的买卖。`,
+      de: `Der Altstädter Ring ist so voll berühmter Häuser, dass ein Einhorn mehr kaum auffällt. Dieses hier, das Haus zum Goldenen Einhorn, ist trotzdem einen Blick wert: 1848 eröffnete hier ein junger, mittelloser und sehr entschlossener Bedřich Smetana seine Musikschule.
+
+Smetana war vierundzwanzig. Er war zum Studium nach Prag gekommen, verdiente seinen Lebensunterhalt als Musiklehrer in einer Adelsfamilie und wollte auf eigene Rechnung arbeiten. Um anfangen zu können, schrieb er an den berühmtesten Pianisten Europas, Franz Liszt, schickte ihm seine ersten Klavierstücke und bat ihn ganz offen um Geld. Liszt schickte kein Darlehen, tat aber etwas Besseres: Er nahm die Widmung an und fand für die Stücke einen Verleger, und die beiden wurden Freunde fürs Leben. Im Sommer 1848, dem Revolutionsjahr, als sich Prags Straßen mit Barrikaden füllten und Smetana Märsche für die Nationalgarde schrieb, eröffnete er in diesem Haus sein Musikinstitut. Eine Tafel an der Fassade erinnert daran.
+
+Die Schule unterrichtete jahrelang die Töchter und Söhne des Prager Bürgertums im Klavierspiel. Smetana selbst gelangte später zur Verkauften Braut, zu Má vlast und am Ende zur völligen Taubheit, und er komponierte trotzdem weiter.
+
+🎁 Bonus: Smetana bat Liszt um ein Darlehen von vierhundert Gulden. Er bekam es nie. Stattdessen bekam er einen Verleger und einen Freund fürs Leben, was sich für alle als das bessere Geschäft erwies.`,
     },
   },
   {
@@ -40270,6 +42857,13 @@ Je to dočasné využití: pozemek patří developerovi a čeká na stavbu. Do t
 这是临时用途：地皮属于开发商，正等着盖楼。在那之前，这里是斯米霍夫最热闹的角落之一。
 
 🎁 彩蛋：这块地自己的历史和菜单正好对得上。集装箱来之前，这里是一个越南市场，而布拉格的越南社群为这座城市的饮食所做的贡献，几乎没人比得上。这里的一些米粉，算是回了娘家。`,
+      de: `Zwischen dem Busbahnhof und den gläsernen Bürobauten von Anděl liegt eine kleine Stadt aus glänzenden Metallkabinen, Lichterketten und langen Holztischen, in der man sich in einer einzigen Mittagspause einmal um die Welt essen kann. Der Manifesto Market Anděl ist ein Food-Markt, der so gebaut ist, als rechne er damit, eines Tages eingepackt und weggebracht zu werden, und genau darum geht es.
+
+Die Idee zu Manifesto stammt vom Landschaftsarchitekten Martin Barry, der vernachlässigte Stadtgrundstücke beleben wollte, solange sie auf ihre eigentliche Zukunft warten. Prags erster Markt eröffnete in Florenc, der zweite 2019 auf einem Parkplatz beim Nationalhaus in Smíchov. Als dieser schloss, wurden seine Container, Lampen, Möbel und Böden ein paar hundert Meter weiter auf ein neues Gelände gebracht: das Grundstück eines ehemaligen vietnamesischen Marktes an der Ecke von Anděl und Na Knížecí. Die Architekten Chybík + Krištof bauten daraus in etwa fünfunddreißig Tagen einen neuen Markt, der 2021 mit Ständen von mehr als einem Dutzend Restaurants und ein paar Bars eröffnete.
+
+Es ist eine Zwischennutzung: Das Grundstück gehört einem Bauträger und wartet auf ein Gebäude. Bis dahin ist es eine der lebendigsten Ecken von Smíchov.
+
+🎁 Bonus: Die Geschichte des Ortes passt zur Speisekarte. Bevor die Container kamen, war hier ein vietnamesischer Markt, und Prags vietnamesische Gemeinschaft hat für das Essen der Stadt mehr getan als fast irgendjemand sonst. Manche Nudeln hier sind eine Heimkehr.`,
     },
   },
   {
@@ -40311,6 +42905,13 @@ Když se univerzita roku 1882 rozdělila na českou a německou, připadla zahra
 1882年大学分成捷克和德意志两部分，花园划给了德意志那一半。捷克人在1898年于河对岸的纳斯卢皮得到一座新植物园，从1899年起，老园子被分块卖掉，盖起了公寓楼和河堤。剩下的那片绿地在1920年以亭阁命名。接着伊拉塞克桥来了：1929年，公园按弗拉斯蒂斯拉夫·霍夫曼的设计改成了今天的样子，还立起了拉迪斯拉夫·贝内什的雕塑《春》，而挡在桥路上的亭阁被拆掉了。当时也考虑过把它往上游挪大约150米，最后不了了之。橡树留了下来。它高约20米，树干周长超过3.75米，2005年被定为纪念树。
 
 🎁 彩蛋：植物园还留下了一个痕迹。公园边上那条街至今叫“植物园街”，离最后一座温室消失已经一百多年了；而河对岸纳斯卢皮的植物园，就是它的捷克继承人。`,
+      de: `Ein Park, der nach Prags größtem Barockarchitekten benannt ist, müsste eigentlich voller Kuppeln und geschwungener Fassaden sein. In den Dientzenhofer-Gärten am Smíchover Ende der Jirásek-Brücke steht kein einziger Barockbau. Ihr berühmtester Bewohner ist ein Baum: eine große alte Eiche, die sogar das Gebäude überlebt hat, nach dem der Park benannt ist.
+
+Das Gelände gehörte einst den Jesuiten der Kleinseite, und 1735 baute ihnen Kilian Ignaz Dientzenhofer hier in ihrem Garten einen barocken Pavillon. Als der Orden 1773 aufgehoben wurde, ging der Garten an einen Studienfonds, und 1775 ließ Maria Theresia ihn zu einem botanischen Garten machen. Sein erster Direktor, Josef Mikan, baute Gewächshäuser und eine Mauer gegen die Hochwasser, die trotzdem oft kamen. 1835 kam der Nachbargarten hinzu, und in der Mitte wurde ein Park im englischen Stil angelegt, der am Pavillon Dientzenhofers endete. Zu seiner Zeit zählte er zu den reichsten botanischen Gärten Mitteleuropas.
+
+Als sich die Universität 1882 in eine tschechische und eine deutsche Hälfte teilte, fiel der Garten an die deutsche. Die Tschechen bekamen 1898 einen neuen Garten auf der anderen Flussseite an der Na Slupi, und ab 1899 wurde der alte für Mietshäuser und eine Uferstraße parzelliert. Was vom Grün übrig blieb, wurde 1920 nach dem Pavillon benannt. Dann kam die Jirásek-Brücke: Der Park erhielt 1929 seine heutige Gestalt nach einem Entwurf von Vlastislav Hofman, mit Ladislav Benešs Statue „Frühling“, und der Pavillon, der der Brücke im Weg stand, wurde abgerissen. Man erwog, ihn etwa 150 Meter flussaufwärts zu versetzen, und ließ es dann bleiben. Die Eiche blieb. Sie ist etwa 20 Meter hoch, ihr Stamm misst mehr als 3,75 Meter im Umfang, und 2005 wurde sie zum Gedenkbaum erklärt.
+
+🎁 Bonus: Der botanische Garten hat noch eine Spur hinterlassen. Die Straße am Park heißt bis heute V Botanice, „Im Botanischen Garten“, mehr als ein Jahrhundert nachdem das letzte Gewächshaus verschwunden ist, und der botanische Garten an der Na Slupi, gleich auf der anderen Flussseite, ist sein tschechischer Erbe.`,
     },
   },
   {
@@ -40403,6 +43004,13 @@ Na části jeho místa vyrostl roku 1597 renesanční dům pro Jana Fuxe, obchod
 1597年，在它的一部分旧址上盖起了一栋文艺复兴风格的房子，房主扬·富克斯做鸵鸟羽毛生意，当时帽子和头盔上最时髦的就是鸵鸟毛。1606年，他让人把自家的生意画满了整面门面，早在房子有门牌号之前，这几只鸟就给它起好了名字。1714年，一个来自奥斯曼帝国、人称德奥达图斯的商人买下了这栋房子。各种资料说不清他到底是亚美尼亚人还是叙利亚人，其余的倒是说法一致：他原本穿着东方服装在街头卖咖啡，在炭火上加热，后来就在这栋房子里开了布拉格第一家咖啡馆。几十年后，城里的咖啡馆已经有好几十家。70年代翻修之后，这里成了一家酒店。
 
 🎁 彩蛋：主教府其实还剩下一块：一座哥特式塔楼，藏在大桥街16号房子的后院里，从街上根本看不见。倒是那三只鸵鸟，四百年来一直占着看大桥的最好位置。`,
+      de: `Man geht über die Karlsbrücke zur Kleinseite, schaut kurz vor den Brückentürmen nach rechts, und von einer Hausfassade schauen drei Strauße zurück. Dort stehen sie, gemalt und leicht überrascht, seit 1606, und das Haus, für das sie werben, ist auch der Ort, an dem Prag seine erste Tasse Kaffee trank.
+
+Der Boden darunter hat eine schwerere Vergangenheit. Mehr als zwei Jahrhunderte lang hatten die Bischöfe, später Erzbischöfe von Prag hier am Brückenkopf ihren befestigten Hof. Im 14. Jahrhundert baute ihn Bischof Jan IV. von Dražice gotisch um, nach dem der kleine Platz benannt ist. 1410 wurden in seinem Hof die Bücher von John Wyclif verbrannt, und 1414 schlug Jan Hus an sein Tor eine Erklärung seines Glaubens und seiner Bereitschaft, ihn auf dem Konzil von Konstanz zu verteidigen. 1420 machten die Hussiten den Hof dem Erdboden gleich, und er wurde nie wieder aufgebaut.
+
+Auf einem Teil des Geländes entstand 1597 ein Renaissancehaus für Jan Fux, einen Händler mit Straußenfedern, die damals an Hüten und Helmen der letzte Schrei waren. 1606 ließ er sein Gewerbe quer über die Fassade malen, und die Vögel gaben dem Haus seinen Namen, lange bevor Häuser Nummern hatten. 1714 kaufte es ein Kaufmann aus dem Osmanischen Reich, der als Deodatus bekannt war. Die Quellen sind sich nicht einig, ob er Armenier oder Syrer war, aber im Übrigen stimmen sie überein: Er hatte in orientalischer Tracht auf der Straße Kaffee verkauft, den er über Holzkohle erhitzte, und in diesem Haus eröffnete er Prags erstes Kaffeehaus. Wenige Jahrzehnte später hatte die Stadt Dutzende davon. Seit einer Renovierung in den 1970er-Jahren ist das Haus ein Hotel.
+
+🎁 Bonus: Ein Stück des Bischofshofs hat überlebt: ein gotischer Turm, versteckt im hinteren Teil des Hauses Mostecká 16 und von der Straße aus unsichtbar. Die Strauße haben derweil seit vierhundert Jahren den besten Blick auf die Brücke.`,
     },
   },
   {
@@ -40477,6 +43085,11 @@ Dům sahá do 16. století, kdy se zahrada na tomto svahu rozdělila na parcely 
 这栋房子可以追溯到16世纪，当时这片山坡上的一座花园被分成小块，沿街盖起了一排市民住宅；后来经过巴洛克和古典主义时期的改动，但临街的文艺复兴门面一直保留着。和门牌号出现之前的每栋布拉格房子一样，它靠招牌得名，一只鞋和一条金蛇、三只鸵鸟一样，都是好认的路标。1857年到1867年，卡雷尔·雅罗米尔·埃尔本住在这里。他是布拉格的市档案馆馆长，写下了捷克每个孩子在学校都要读的暗黑叙事诗集《花束》，还收集了《金发姑娘》《无所不知老爷爷的三根金头发》这些民间童话。如今这里是一家小小的家庭旅馆，它被列为文物，部分原因说出来都没人信：一座19世纪的瓷砖炉，外加一台烧柴的老灶台。
 
 🎁 彩蛋：1989年秋天，这里是整条街最好的位置。那些挤在意大利街上、守在大使馆门前等着进去的东德人，就站在这只大鞋的门口。`,
+      de: `Gegenüber der Deutschen Botschaft in der Vlašská steht ein bescheidenes Renaissancehaus mit einem Namen wie aus dem Märchen: Zum Großen Schuh. Passenderweise wohnte hier unter anderem der Dichter, der die tschechischen Märchen sammelte.
+
+Das Haus geht auf das 16. Jahrhundert zurück, als ein Garten an diesem Hang in Parzellen aufgeteilt wurde und entlang der Straße eine Reihe von Bürgerhäusern entstand; im Barock und im Klassizismus wurde es verändert, behielt aber seine Renaissancefassade. Wie jedes Prager Haus vor der Einführung der Hausnummern kannte man es nach seinem Zeichen, und ein Schuh war ein ebenso guter Orientierungspunkt wie eine goldene Schlange oder drei Strauße. Von 1857 bis 1867 wohnte hier Karel Jaromír Erben, der Archivar der Stadt und Autor von Kytice, dem Buch düsterer Balladen, das jedes tschechische Kind in der Schule liest. Er sammelte auch die Volksmärchen von Goldhaar und von den drei goldenen Haaren des allwissenden Großvaters. Heute ist das Haus ein kleines Familienhotel, und sein Denkmalschutz beruht unter anderem auf Dingen, die man kaum erwarten würde: einem Kachelofen aus dem 19. Jahrhundert und einem alten Holzherd.
+
+🎁 Bonus: Im Herbst 1989 war dies der beste Platz in der ganzen Straße. Die DDR-Bürger, die sich in der Vlašská vor der Botschaft drängten und auf ihre Chance warteten hineinzukommen, standen direkt vor dem Schuh.`,
     },
   },
   {
@@ -40551,6 +43164,11 @@ Dům sahá až kolem roku 1600 a v letech 1673 až 1690 byl barokně přestavěn
 这栋房子可以追溯到1600年前后，1673年到1690年间改建成巴洛克风格，那时有了两座带涡卷的山墙，也有了这块招牌：两个带人脸的太阳、IHS 圣名缩写，顶上一个小天使头。名字比招牌还早，大约1650年，面包师扬·托马就已经管这栋房子叫“两个太阳之家”了。1845年到1857年，扬·聂鲁达一家住在这里一楼的一个单间里，还开了一家朝街的小烟草铺。聂鲁达后来成了捷克最伟大的作家之一，他的《小城故事》写的正是这一带的房子。1895年9月29日，房子上揭幕了一块青铜纪念牌，同一天，这条原本叫“马刺街”的街道改名为聂鲁达街。如今一楼是一家酒馆。
 
 🎁 彩蛋：据说智利诗人内夫塔利·雷耶斯给自己取笔名“巴勃罗·聂鲁达”，就是为了致敬这位捷克作家。真是这样的话，两个画出来的太阳底下那个单间，最后也算沾上了一座诺贝尔文学奖，只不过得奖的不是它养大的那个孩子。`,
+      de: `Fast oben in der steilen Gasse lächeln zwei Sonnen mit Menschengesichtern von einer Hausfassade herab. Das tun sie seit dem 17. Jahrhundert, und zwölf Jahre lang lächelten sie einem Jungen zu, nach dem später die ganze Straße benannt werden sollte.
+
+Das Haus zu den Zwei Sonnen reicht bis um 1600 zurück und wurde zwischen 1673 und 1690 barock umgebaut; damals erhielt es seine beiden geschwungenen Giebel und das Zeichen: zwei Sonnenscheiben mit Gesichtern, das Monogramm IHS und obenauf einen Engelskopf. Der Name ist noch älter; schon um 1650 nannte der Bäcker Jan Toma das Haus Zu den Zwei Sonnen. Von 1845 bis 1857 wohnte hier die Familie von Jan Neruda in einem einzigen Zimmer im Erdgeschoss, mit einem kleinen Tabakladen zur Straße hin. Neruda wurde einer der großen tschechischen Schriftsteller, und seine „Kleinseitner Geschichten“ spielen genau zwischen diesen Häusern. Am 29. September 1895 wurde am Haus eine Bronzetafel enthüllt, und am selben Tag wurde die Straße, die bis dahin Ostruhová hieß, Sporengasse, in Nerudova umbenannt. Im Erdgeschoss ist heute eine Kneipe.
+
+🎁 Bonus: Der chilenische Dichter Neftalí Reyes soll sein Pseudonym Pablo Neruda zu Ehren des tschechischen Schriftstellers gewählt haben. Wenn das stimmt, hat eine Einzimmerwohnung unter zwei gemalten Sonnen am Ende einen Literaturnobelpreis abbekommen, nur eben nicht für den, den sie großgezogen hat.`,
     },
   },
   {
@@ -40586,6 +43204,11 @@ Palác vyrostl ze staršího renesančního a raně barokního domu. 13. června
 这座宫殿是在一栋更老的文艺复兴兼早期巴洛克房子的基础上改建的。1765年6月13日，法学教授、查理大学校长约瑟夫·布雷特费尔德买下了它，当年就请人改建，设计者很可能是扬·约瑟夫·维尔赫。门面上带两个天使的镀金圣尼古拉浮雕，以及楼梯上的雕像，都出自当时布拉格最好的雕塑家伊格纳茨·弗朗齐歇克·普拉策之手。布雷特费尔德一路高升：1770年玛丽亚·特蕾莎封他为贵族，到1807年他已经是男爵了。他还是出了名的享乐家，常在这里办舞会。传说他的客人里有莫扎特，也有卡萨诺瓦。1787年秋天，两人都为了《唐璜》的首演待在布拉格，所以这个故事至少在时间上站得住脚。这栋房子也叫“夏与冬之家”，名字来自巴洛克时期的寓意雕像，如今归私人所有。
 
 🎁 彩蛋：卡萨诺瓦年轻时几乎征服了半个威尼斯，晚年却在波希米亚的一座城堡里当图书管理员。在大学校长家的舞会上跳一曲，正好卡在这两段人生中间。`,
+      de: `Jede Straße braucht ein Haus, in dem besser gefeiert wurde als irgendwo sonst. In der Nerudova war es dieses, ein Rokokopalais mit einem vergoldeten heiligen Nikolaus über der Tür, und wenn die Überlieferung stimmt, kamen zwei der berühmtesten Gäste des 18. Jahrhunderts hierher zum Tanzen.
+
+Das Palais Bretfeld ging aus einem älteren Haus der Renaissance und des Frühbarocks hervor. Am 13. Juni 1765 kaufte es Josef Bretfeld, Rechtsprofessor und Rektor der Karls-Universität, und ließ es noch im selben Jahr umbauen, wahrscheinlich von Jan Josef Wirch. Das vergoldete Relief des heiligen Nikolaus mit zwei Engeln an der Fassade und die Skulpturen im Treppenhaus stammen von Ignác František Platzer, dem führenden Prager Bildhauer jener Zeit. Bretfeld stieg stetig auf: Maria Theresia erhob ihn 1770 in den Adelsstand, und 1807 war er Freiherr. Er war außerdem ein berühmter Lebemann, der hier Bälle gab. Die Überlieferung zählt Wolfgang Amadeus Mozart und Giacomo Casanova zu seinen Gästen, und da beide im Herbst 1787 zur Uraufführung des „Don Giovanni“ in Prag waren, hat die Geschichte zumindest die Daten auf ihrer Seite. Das Haus heißt nach barocken allegorischen Statuen auch „Zum Sommer und Winter“ und ist heute in Privatbesitz.
+
+🎁 Bonus: Casanova, der einst halb Venedig verführt hatte, verbrachte seine letzten Jahre als Bibliothekar auf einem böhmischen Schloss. Ein Ball im Haus eines Universitätsrektors passt recht hübsch zwischen diese beiden Karrieren.`,
     },
   },
   {
@@ -40621,6 +43244,11 @@ Znamení pochází z počátku 18. století a připomíná houslařské rodiny, 
 这块招牌是18世纪初的，纪念先后拥有这栋房子的几个制琴世家。其中最有名的是托马什·埃德林格（1662年到1729年），他被视为布拉格制琴学派的开山人。布拉格的导游很爱讲他是怎么来到这里的：他先在乐器匠莱昂纳德·普拉特那里干活，普拉特去世后，埃德林格不光接手了作坊，还娶了遗孀，他们的儿子后来也成了制琴师。布拉格学派的提琴至今仍有人在拉、有人在收藏。房子本身比招牌更老，1965年翻修以后，一楼开成了一家葡萄酒馆。
 
 🎁 彩蛋：有个传说讲，安静的夜里这里会传出狂乱的小提琴声，拉琴的是帕格尼尼的鬼魂。帕格尼尼确实在布拉格演出过，那是1828年，可他从没在这栋房子里住过。要是传说属实，这位鬼魂可真够执着的。`,
+      de: `Über einer Tür im unteren Teil der Nerudova kreuzen sich in einem barocken Rahmen drei kleine Geigen. Es ist eines der bekanntesten Hauszeichen Prags, und anders als die meisten ist es kein Rätsel: Hier lebten und arbeiteten Geigenbauer.
+
+Das Zeichen stammt aus dem frühen 18. Jahrhundert und erinnert an die Geigenbauerfamilien, denen das Haus nacheinander gehörte. Der berühmteste unter ihnen war Tomáš Edlinger (1662 bis 1729), der als Begründer der Prager Geigenbauschule gilt. Prager Fremdenführer erzählen gern, wie er hierherkam: Er trat beim Instrumentenbauer Leonard Pradter in Dienst, und als Pradter starb, übernahm Edlinger nicht nur die Werkstatt, sondern auch die Witwe, und ihr Sohn wurde ebenfalls Geigenbauer. Instrumente der Prager Schule werden bis heute gespielt und gesammelt. Das Haus selbst ist älter als das Zeichen, und seit einem Umbau 1965 ist in seinem Erdgeschoss eine Weinstube.
+
+🎁 Bonus: Einer Legende nach hört man hier in stillen Nächten wilde Geigenmusik, gespielt vom Geist Niccolò Paganinis. Paganini spielte tatsächlich in Prag, 1828, aber in diesem Haus wohnte er nie, und wenn die Geschichte stimmt, ist er also ein sehr entschlossener Geist.`,
     },
   },
   {
@@ -40656,6 +43284,11 @@ Dům je renesanční, patrně postavený podle plánu Ulrica Aostalliho před ro
 这是一栋文艺复兴房子，很可能是1579年以前按乌尔里科·奥斯塔利的设计建的，后来门面改成了晚期巴洛克风格。一只据说能带来好运的镀金马蹄铁，早在16世纪就挂在这里当招牌。到了18世纪初，这块老招牌被画进了一幅新画：波希米亚的主保圣人骑在马上，金马蹄铁就钉在马蹄上。布拉格的导游很爱指给游客看：为了把马蹄铁亮出来，画家差点把那匹可怜白马的前腿掰脱臼。如今这栋房子是一家带餐厅的酒店。
 
 🎁 彩蛋：在18世纪后期有门牌号之前，房屋招牌就是布拉格的地址，所以就算时尚变了，招牌也值得留着。这里的房主干脆请来一位圣人，让他的马把老地址钉在脚上。`,
+      de: `An einem Haus auf halber Höhe der Nerudova reitet der heilige Wenzel auf einem Schimmel über die Fassade, und das Pferd hebt einen Vorderhuf in einem etwas merkwürdigen Winkel. Das hat seinen Grund. Das Haus hieß Zum Goldenen Hufeisen, lange bevor der Heilige kam, und der Maler musste dafür sorgen, dass jeder das Hufeisen weiterhin sehen konnte.
+
+Das Haus ist ein Renaissancebau, wohl vor 1579 nach einem Plan von Ulrico Aostalli errichtet, und seine Fassade wurde spätbarock umgestaltet. Ein vergoldetes Hufeisen, das Glück bringen sollte, kennzeichnete es schon im 16. Jahrhundert. Im frühen 18. Jahrhundert wurde das alte Zeichen in ein neues Bild des Landespatrons Böhmens zu Pferd eingefügt, mit dem goldenen Hufeisen am Huf seines Pferdes. Prager Stadtführer weisen gern darauf hin, dass der Maler dem armen Pferd, um das Hufeisen vorzuzeigen, ein Vorderbein fast aus dem Gelenk drehen musste. Heute ist das Haus ein Hotel mit Restaurant.
+
+🎁 Bonus: Hauszeichen waren Prags Adressen, bis im späten 18. Jahrhundert die Nummern kamen, und so lohnte es sich, ein Zeichen zu behalten, auch wenn sich die Mode änderte. Hier ließen die Besitzer einfach einen Heiligen hereinreiten und die alte Adresse am Fuß seines Pferdes tragen.`,
     },
   },
   {
@@ -40725,6 +43358,11 @@ Je to gotický dům z konce 14. století, poprvé zmíněný roku 1402 jako U Li
 这是一栋14世纪末的哥特式房子，1402年第一次见于记载，叫“百合之家”。它做了很久的药房，一直开到1575年；中世纪时，广场的这一边就是一条药剂师街。文艺复兴时期加盖了两层，1698年以前，克里斯托夫·丁岑霍费尔把它改成了早期巴洛克式，1801年又按古典主义风格重建了一次。18世纪末，这里开过一家书店。
 
 🎁 彩蛋：看看一楼。那里保留着一个画着金色百合的橱窗框，据说是布拉格最古老的橱窗。`,
+      de: `Am Haus zur Goldenen Lilie an der Südseite des Malé náměstí geht man leicht vorbei, und das ist schade, denn es hat womöglich das älteste Schaufenster Prags.
+
+Es ist ein gotisches Haus aus dem späten 14. Jahrhundert, 1402 erstmals als Zur Lilie erwähnt, und lange war darin eine Apotheke, bis 1575; im Mittelalter war diese Seite des Platzes eine Straße der Apotheker. Die Renaissance setzte zwei Stockwerke auf, Christoph Dientzenhofer baute es vor 1698 frühbarock um, und 1801 wurde es noch einmal klassizistisch umgestaltet. Ende des 18. Jahrhunderts befand sich darin eine Buchhandlung.
+
+🎁 Bonus: Schauen Sie sich das Erdgeschoss an. Dort hat sich ein mit goldenen Lilien bemalter Schaufensterrahmen erhalten, und er soll das älteste Schaufenster Prags sein.`,
     },
   },
   {
@@ -40897,6 +43535,11 @@ Palác vznikl ze dvou gotických domů. První, U Bílého medvěda, získali Ko
 这座宫殿由两栋哥特式房子合并而来。1670年，科洛夫拉特家族买下了第一栋“白熊之家”，大概按乔瓦尼·多梅尼科·奥尔西的设计重建；1697年，他们又买下隔壁的“蓝葡萄之家”并连在一起，两栋房子的巴洛克改建在1725年完工。从朗韦尔的布拉格城市模型可以看到，1830年前后，这座宫殿有四翼、一间花园厅，花园一直延伸到护城河街。1927年和1951年的两次大改建之后，只剩下朝着广场的这一翼，一楼至今保留着巴洛克拱顶，楼上还有彩绘木梁天花板。1989年以后，宫殿归还给了科洛夫拉特家族，国家剧院在阁楼上经营过一个小话剧场，叫“科洛夫拉特剧场”，有一条地下通道和庄园剧院相连。
 
 🎁 彩蛋：1993年，伯爵因德日赫·科洛夫拉特-克拉科夫斯基把宫殿租给国家剧院，租期二十年，租金每年一克朗。这大概是布拉格所有剧院谈成过的最划算的一笔买卖。`,
+      de: `Gleich neben dem Ständetheater steht eine lange Barockfassade, an der die meisten Theaterbesucher auf dem Weg hinein vorbeigehen. Sie gehört zum Palais Kolowrat, und jahrelang spielte es mit: Die Kammerbühne des Theaters saß oben in seinem Dachgeschoss.
+
+Das Palais ging aus zwei gotischen Häusern hervor. Das erste, Zum Weißen Bären, erwarben die Kolowrat 1670 und ließen es umbauen, wahrscheinlich nach einem Entwurf von Giovanni Domenico Orsi; 1697 kauften sie das Nachbarhaus Zur Blauen Traube und schlossen es an, und der barocke Umbau beider wurde 1725 abgeschlossen. Um 1830 hatte das Palais, wie das Langweil-Modell von Prag zeigt, vier Flügel, eine Sala terrena und einen Garten, der bis zur Na Příkopě reichte. Tiefgreifende Umbauten 1927 und 1951 ließen nur den Flügel zum Platz übrig, der im Erdgeschoss noch seine Barockgewölbe und im Obergeschoss bemalte Balkendecken bewahrt. Nach 1989 ging das Palais an die Familie Kolowrat zurück, und im Dachgeschoss betrieb das Nationaltheater eine kleine Schauspielbühne, das Kolowrat-Theater, das durch einen unterirdischen Gang mit dem Ständetheater verbunden war.
+
+🎁 Bonus: 1993 verpachtete Graf Jindřich Kolowrat-Krakowský das Palais für zwanzig Jahre an das Nationaltheater, zu einer Miete von einer Krone im Jahr, wahrscheinlich das beste Geschäft, das ein Prager Theater je gemacht hat.`,
     },
   },
   {
@@ -40941,6 +43584,13 @@ V 80. letech už byla budova opotřebovaná. 1. ledna 1986 se zavřela a přesta
 到了80年代，这栋楼已经旧得不行了。1986年1月1日，酒店关门，按“房中房”的办法重建：外墙和门面原样保留，里面整个盖了一座新酒店。1989年它重新开业，正好赶上一个完全不同的国家。
 
 🎁 彩蛋：总邮局就在街对面。一百多年来，住在这里的客人写完一张“真希望你也在”的明信片，走到街角之前就能寄出去。`,
+      de: `An der Ecke von Panská und Jindřišská steht ein cremefarbenes Jugendstilhotel mit grünem Kupferdach. Seit 1909 heißt es Palace und schreibt das in goldenem Mosaik aus, viermal, falls einmal nicht reicht. Es ist eines der wenigen großen Prager Hotels seiner Zeit, das bis heute ein Hotel ist.
+
+Eröffnet wurde es am 21. April 1909. Entworfen hat es sein Besitzer, der Prager Baumeister František Buldra, gemeinsam mit dem Architekten George Justich, im Wiener Jugendstil: ruhiger und geometrischer als die verschnörkelte Pariser Spielart, mit glatter Fassade, feinem Stuck und einer Ecke, die elegant von einer Straße in die andere schwenkt. 1924 kaufte Emanuel Oppel das Hotel und machte es zur feinsten Adresse der Stadt; aus seiner Zeit stammt auch der Schriftzug aus Glasmosaik an beiden Fronten, viermal PALACE und zweimal HOTEL.
+
+In den 1980er Jahren war das Gebäude abgewohnt. Am 1. Januar 1986 schloss es und wurde als „Haus im Haus“ umgebaut: Außenmauern und Fassade blieben stehen, und in ihrem Inneren entstand ein völlig neues Hotel. 1989 öffnete es wieder, gerade rechtzeitig für ein ganz anderes Land.
+
+🎁 Bonus: Gegenüber steht die Hauptpost, und so können Gäste seit über hundert Jahren „Wärst du doch hier“ auf eine Karte schreiben und sie einwerfen, bevor sie die Ecke erreicht haben.`,
     },
   },
   {
@@ -40987,6 +43637,13 @@ Roku 1856 palác koupil hrabě František Arnošt z Harrachu a jeho jméno už m
 1856年，哈拉赫伯爵弗兰蒂谢克·阿尔诺什特买下了宫殿，从此它就叫了哈拉赫宫。1921年，他的继承人把它卖给了捷克斯洛伐克国家，宫殿后来落到了国营鞋业公司“布拉格鞋业”手里。1991年，它又被卖给一家和巴塔鞋业有关的公司；这家公司在2015到2017年间把它修复，还加盖了一座现代的新翼。如今里面是办公室、商店和感官博物馆。
 
 🎁 彩蛋：戈尔德贝格盖了它，哈拉赫家给了它名字，可守着它最久的，是做鞋的：先是国家的，后是巴塔的。`,
+      de: `Auf halber Höhe der Jindřišská steht ein ruhiges Barockpalais mit drei Namen, und der, der hängen blieb, gehört einer Familie, die es fast ein Jahrhundert nach seinem Bau kaufte. Bevor es prächtig war, lagerte hier Getreide; als es prächtig war, landete es im Schuhgeschäft. Heute handelt es mit Illusionen, denn es beherbergt das Museum der Sinne.
+
+Auf dem Grundstück standen einst mehrere kleinere Häuser, das älteste davon gotisch, wie die Keller bis heute zeigen. Im 18. Jahrhundert gehörte es Graf Václav Ignác Deym von Stříteže, der es vor allem als Getreidespeicher nutzte, und 1757 trafen es die preußischen Kanonen, die Prag belagerten. Die eigentliche Verwandlung brachte Jiří Tobiáš Goldberg, Kaufmann und Kommerzienrat, der ein Nachbarhaus dazukaufte und das Ganze zu einem Palais umbaute, das um 1770 fertig war; die Fassade wurde 1777 verändert. Lange schrieb man es Ignác Palliardi zu, inzwischen ist aber nachgewiesen, dass Antonín Schmidt sein Architekt war.
+
+1856 kaufte Graf František Arnošt Harrach das Palais, und sein Name blieb daran haften. Seine Erben verkauften es 1921 an den tschechoslowakischen Staat, und am Ende landete es beim staatlichen Schuhbetrieb Obuv Praha. 1991 ging es an eine mit der Schuhfirma Baťa verbundene Gesellschaft, die es restaurierte und von 2015 bis 2017 einen modernen Anbau ergänzte. Drinnen gibt es Büros, Läden und das Museum der Sinne.
+
+🎁 Bonus: Goldberg hat es gebaut und die Harrachs haben ihm den Namen gegeben, am längsten aber hielten es die Schuhmacher, erst die staatlichen und dann die von Baťa.`,
     },
   },
   {
@@ -41089,6 +43746,13 @@ Památník postavilo sdružení československých letců, kteří sloužili v z
 纪念碑由曾在海外服役的捷克斯洛伐克飞行员协会建立，1993年10月29日奠基，1995年5月12日揭幕。中央是一组折断的翅膀，大理石碑板上刻着全部546名在战争中牺牲的捷克斯洛伐克飞行员的名字，他们大多在英国皇家空军中作战。雕塑家弗兰塔·别尔斯基年轻时也去了英国，在流亡的捷克斯洛伐克军队中服役。他为那些没能回家的战友立下这座纪念碑时，幸存的飞行员终于开始得到荣誉，不再像共产党时期许多人那样遭受惩罚。在纪念碑之前，广场中央属于卡雷尔·赫拉迪克的《和平》，一组1960年的石雕，两个孩子和一只鸽子。为了给纪念碑让位，它被挪走，三年后重新立在了学校前的草坪上。
 
 🎁 彩蛋：赫拉迪克也为利迪策的玫瑰园做过一件《和平》。利迪策是1942年被纳粹夷平的村庄，所以这片草坪上的两个孩子，在全国最肃穆的地方之一，还有一对遥遥相望的同伴。`,
+      de: `Der Freiheitsplatz in Bubeneč ist ein ruhiger grüner Platz mit Schulen, Ämtern und funktionalistischen Wohnhäusern, ein paar Schritte vom Vítězné náměstí entfernt. In der Mitte steht ein Denkmal für die tschechoslowakischen Flieger, die im Zweiten Weltkrieg fielen, und auf dem Rasen daneben spielen zwei steinerne Kinder mit einer Taube.
+
+Der Platz wurde mit jedem Regimewechsel umbenannt. Zuerst trug er den Namen von Josef Dürich, einem tschechischen Politiker des Auslandswiderstands im Ersten Weltkrieg. 1940 benannten ihn die Besatzer nach dem preußischen General Gerhard von Scharnhorst um. Nach dem Krieg kehrte Dürich zurück, und 1947 erhielt der Platz seinen heutigen Namen, eine Feier des freien tschechoslowakischen Staates. An seiner Westseite steht ein großes Gebäude des Verteidigungsministeriums von 1925 mit vier Statuen tschechoslowakischer Soldaten jener Zeit aus dem Atelier von Břetislav Benda. An der Ecke steht das Gläserne Haus, ein funktionalistischer Wohnblock von Richard Ferdinand Podzemný, in den 1938 die ersten Mieter einzogen. Die Ostseite bilden Schulen, eine davon nach der Opernsängerin Ema Destinnová benannt.
+
+Das Denkmal errichtete der Verband der tschechoslowakischen Flieger, die im Ausland gedient hatten. Sein Grundstein wurde am 29. Oktober 1993 gelegt, enthüllt wurde es am 12. Mai 1995. In seiner Mitte steht eine Skulptur gebrochener Flügel, und Marmortafeln tragen die Namen aller 546 tschechoslowakischen Flieger, die im Krieg ums Leben kamen, die meisten davon in der RAF. Sein Bildhauer Franta Bělský war selbst als junger Mann nach Großbritannien gegangen und hatte in der tschechoslowakischen Exilarmee gedient. Er schuf dieses Denkmal für die Kameraden, die nie heimkehrten, zu einer Zeit, als die Überlebenden endlich geehrt statt bestraft wurden, wie es vielen unter den Kommunisten ergangen war. Vor dem Denkmal gehörte die Mitte des Platzes Karel Hladíks „Frieden“, einer Steingruppe aus zwei Kindern mit einer Taube von 1960. Sie musste weichen und wurde drei Jahre später auf dem Rasen vor den Schulen wieder aufgestellt.
+
+🎁 Bonus: Hladík schuf einen „Frieden“ auch für den Rosengarten in Lidice, dem Dorf, das die Nationalsozialisten 1942 auslöschten. So haben die beiden Kinder auf diesem Rasen ein Gegenstück an einem der ernstesten Orte des Landes.`,
     },
   },
   {
@@ -41182,6 +43846,13 @@ V letech 1888 a 1889 tu bydlela rodina Kafkových, v jednom z několika bytů, k
 1888到1889年，卡夫卡一家住在这里。弗朗茨小时候，他们在老城广场周围前前后后租过好几处房子，这是其中之一。如今这栋房子正在改建成一家豪华酒店。
 
 🎁 彩蛋：屋顶上布劳恩的雕像里，原本有一尊皇帝查理六世。1919年，帝国垮台一年以后，他被请了下来，送进国家博物馆的石雕馆。这大概是让一位皇帝退休最客气的办法。`,
+      de: `Das erste Haus auf der Südseite der Celetná sieht aus wie ein würdevolles barockes Bürgerhaus mit Statuen auf dem Dach. Darunter steckt eines der ältesten Gebäude der Straße, und ein Jahr lang war es das Zuhause des fünfjährigen Franz Kafka.
+
+Die Keller reichen ins 12. und 13. Jahrhundert zurück, als hier ein romanisches Haus auf Straßenniveau stand; die Straße ist seither angewachsen. Die Liste seiner Besitzer liest sich wie eine kleine Geschichte Prags. Jindřich Lefl von Lažany, einer der adligen Beschützer von Jan Hus, besaß es, dann die Herren von Donín, und 1560 Sixt von Ottersdorf, ein Altstädter Beamter, dessen Namen es bis heute trägt. Sein Sohn baute es von 1607 bis 1612 um. Die barocke Fassade kam in den 1730er-Jahren, und 1736 setzte Anton Braun, Neffe des großen Matthias Bernhard Braun, die Statuen oben auf.
+
+1888 und 1889 wohnte hier die Familie Kafka, in einer der mehreren Wohnungen rund um den Altstädter Ring, die sie mietete, als Franz ein kleiner Junge war. Heute wird das Sixt-Haus zu einem Luxushotel umgebaut.
+
+🎁 Bonus: Eine von Brauns Statuen auf dem Dach war Kaiser Karl VI. 1919, ein Jahr nach dem Untergang der Monarchie, wurde er heruntergeholt und ins Lapidarium des Nationalmuseums geschickt, eine höfliche Art, einen Kaiser in den Ruhestand zu versetzen.`,
     },
   },
   {
@@ -41217,6 +43888,11 @@ Dům je středověký, poprvé zmíněný roku 1365, a pod ním se dochovaly dva
 这栋房子是中世纪的，1365年第一次见于记载，底下还留着两间带拱顶的罗马式和哥特式地窖。1600年前后它按文艺复兴风格重建过，18世纪有一阵子归施波克家族所有，那是巴洛克时代的大贵族之一。卡夫卡一家1896年搬进来，那时弗朗茨正在广场上金斯基宫里的德语文理中学念书；他们一直住到1907年，那时他已经拿到了法学博士。20世纪后期，一楼开着一家叫“素食馆”的素食餐厅。
 
 🎁 彩蛋：据说卡夫卡有一次给朋友在广场周围画了一个小圈：这里是中学，那里是大学，那边是办公室，“我的一辈子都关在这个小圈子里”。从这栋房子出发，圈里的每一处都只要走几分钟。`,
+      de: `Ein schmales Haus wenige Schritte vom Altstädter Ring, mit gotischem Giebel und einem Schild der Heiligen Drei Könige. Man geht leicht daran vorbei, Franz Kafka aber nicht: Er wohnte hier elf Jahre lang, vom 13. bis zum 24. Lebensjahr, länger als irgendwo sonst in seiner Kindheit.
+
+Das Haus ist mittelalterlich, 1365 erstmals erwähnt, und unter ihm haben sich zwei gewölbte Keller aus romanischer und gotischer Zeit erhalten. Um 1600 wurde es im Renaissancestil umgebaut, und im 18. Jahrhundert gehörte es eine Zeit lang der Familie Sporck, einem der großen Adelsgeschlechter des Barock. Die Kafkas zogen 1896 ein, als Franz das deutsche Gymnasium im Palais Kinský am Ring besuchte, und blieben bis 1907; da hatte er sein Jurastudium bereits abgeschlossen. Im späten 20. Jahrhundert war im Erdgeschoss die Vegetárka untergebracht, ein vegetarisches Restaurant.
+
+🎁 Bonus: Kafka soll einem Freund einmal einen kleinen Kreis um den Platz gezogen haben: hier sein Gymnasium, dort seine Universität, dort sein Büro, „mein ganzes Leben ist in diesen kleinen Kreis eingeschlossen“. Von diesem Haus aus war all das nur ein paar Gehminuten entfernt.`,
     },
   },
   {
@@ -41303,6 +43979,13 @@ V 70. letech 20. století v paláci sídlil Ústav marxismu-leninismu a od roku 
 20世纪70年代，宫殿里设了马列主义研究所；1990年起，它归查理大学所有。
 
 🎁 彩蛋：差不多二十年里，人们在一位伯爵的纹章底下讲授历史辩证法。始终没有人把纹章摘下来，最后走掉的反倒是研究所。`,
+      de: `Ein ruhiges spätbarockes Palais mit einem Wappen über der Tür, das Adlige beim Kartenspiel, Marxisten-Leninisten bei Vorlesungen und heute Studenten der Karls-Universität gesehen hat. Das Wappen hat sie alle überdauert.
+
+Darunter liegen ein romanischer Kern aus dem 12. Jahrhundert und ein späteres gotisches Haus. Anfang des 18. Jahrhunderts begann die Familie Cavriani, das Anwesen in ein Barockpalais zu verwandeln, und Graf Jan Josef Caretto-Millesimo vollendete es 1756 und setzte sein Wappen über den Eingang. Der Architekt ist nicht sicher bekannt: wahrscheinlich Anselmo Lurago, vielleicht František Ignác Prée. Im 19. Jahrhundert befanden sich im Palais ein Adelskasino, ein Klub, in dem sich die Aristokratie traf, und ein Restaurant.
+
+In den 1970er-Jahren war hier das Institut für Marxismus-Leninismus untergebracht, und seit 1990 gehört das Palais Caretto-Millesimo der Karls-Universität.
+
+🎁 Bonus: Rund zwanzig Jahre lang wurde unter dem Wappen eines Grafen die Dialektik der Geschichte gelehrt. Niemand nahm das Wappen ab, und am Ende war es das Institut, das auszog.`,
     },
   },
   {
@@ -41381,6 +44064,13 @@ Dnes v něm sídlí Divadlo v Celetné a Institut umění – Divadelní ústav.
 如今这里是采列特纳剧院和艺术与戏剧研究所的所在地。楼里还立着一尊和狮子搏斗的木雕赫拉克勒斯，很可能出自扬·伊日·本德尔之手。
 
 🎁 彩蛋：多布纳成名，靠的是证明大家最爱的哈耶克编年史大半是编的。如今他工作过的这栋楼里，每天晚上都在演编出来的故事，而且还卖票。`,
+      de: `Auf halber Länge der Celetná reicht ein barockes Palais quer durch den ganzen Block bis zur Štupartská. Heute ist es ein Theater, und die Rolle steht ihm: Zu seiner Besetzung aus sechs Jahrhunderten gehören ein auf dem Altstädter Ring hingerichteter Adliger und der Historiker, der Böhmens Lieblingschronik als Erster ein Bündel von Erfindungen nannte.
+
+An dieser Stelle stand einst ein Haus namens Zu den Ziegen, erstmals 1402 erwähnt. Zu seinen Besitzern gehörten Kryštof Harant von Polžice, Reisender, Komponist und einer der 27 Männer, die 1621 auf dem Altstädter Ring hingerichtet wurden, sowie Adam von Wallenstein. Nach 1700 wurden die Häuser zu einem Palais umgebaut, wahrscheinlich von Vít Václav Kaňka und seinem Sohn František Maxmilián, und es erhielt seinen Namen vom Besitzer Jan Bedřich Manhart. 1752 kauften es die Piaristen für ihr Kolleg, das eine Zeit lang Gelasius Dobner leitete, und 1780 ging es an die Stadt.
+
+Heute sind hier das Theater Divadlo v Celetné und das Institut für Kunst und Theater zu Hause. Drinnen steht ein hölzerner Herkules im Kampf mit einem Löwen, wahrscheinlich von Jan Jiří Bendl.
+
+🎁 Bonus: Dobner machte sich einen Namen, indem er bewies, dass Hájeks beliebte „Böhmische Chronik“ größtenteils erfunden war. In dem Haus, in dem er wirkte, werden heute jeden Abend erfundene Geschichten gespielt, und dafür verkauft man sogar Eintrittskarten.`,
     },
   },
   {
@@ -41427,6 +44117,13 @@ Později tu až do druhé světové války sídlilo nakladatelství Brandeis, zn
 后来，这里一直到二战都是布兰德斯出版社的所在地，这家出版社以印犹太历书出名。门上的天使是复制品，镀金的木雕原件收藏在布拉格城市博物馆。
 
 🎁 彩蛋：1866年的那两位国王可不是来度假的。那年夏天，他们都跟着奥地利打普鲁士，结果打输了，汉诺威王国从此不复存在。很少有酒店客人过过比这更糟的一个星期。`,
+      de: `Über der Tür dieses Eckhauses räkelt sich ein vergoldeter Engel, einen Kranz in der einen Hand, ein Füllhorn in der anderen, als winke er die Gäste herein. Den größten Teil des 19. Jahrhunderts tat das Haus zum Goldenen Engel genau das: Es war eines der besten Hotels Prags, und seine Gästeliste reichte von einem russischen Anarchisten bis zu zwei Königen auf der Flucht.
+
+An dieser Stelle standen einst etwa fünf mittelalterliche Häuser, erstmals 1333 erwähnt. 1778 wurde das Haus zum Hotel, und 1816 und 1824 bauten Karel Schmidt und Josef Kranner es im klassizistischen Stil um. 1848 logierte hier der Anarchist Michail Bakunin, und im Juni jenes Jahres saßen zwei Delegierte des Slawenkongresses in einem der Zimmer und entwarfen eine Petition an den Kaiser. 1862 kam die Königin von Dänemark, und 1866 trafen die Könige von Sachsen und Hannover mit ihren Familien ein.
+
+Später saß hier bis zum Zweiten Weltkrieg der Verlag Brandeis, bekannt für seine jüdischen Kalender. Der Engel über der Tür ist eine Kopie; das vergoldete Holzoriginal befindet sich im Museum der Hauptstadt Prag.
+
+🎁 Bonus: Die beiden Könige von 1866 waren nicht im Urlaub. Beide hatten sich in jenem Sommer auf die Seite Österreichs gegen Preußen gestellt und verloren, und Hannover hörte auf zu existieren. Kaum ein Hotelgast hatte je eine schlechtere Woche.`,
     },
   },
   {
@@ -41472,6 +44169,13 @@ Od roku 1784 tu sídlilo zemské vojenské velitelství. V červnu 1848 tu se sv
 从1784年起，这里是波希米亚的军事司令部。1848年6月，司令温迪施格雷茨亲王阿尔弗雷德正和家人住在这里，布拉格起义中，楼前打了起来；6月12日，他的妻子埃莱奥诺蕾王妃站在窗口，被一颗流弹打中身亡。几天之内，温迪施格雷茨就镇压了起义。从1849年起，宫殿一直是法院，如今这里是布拉格第一区法院。
 
 🎁 彩蛋：大门上，挖银子的矿工和守银子的士兵都有雕像，数银子的文书却什么也没捞着。放在铸币厂门口，倒也挺合适。`,
+      de: `Am Pulverturm-Ende der Celetná steht ein langes spätbarockes Palais, dessen Portal von steinernen Bergleuten und Soldaten bewacht wird. Jahrhundertelang wurde hier Geld geprägt, eine Königin wohnte hier, und 1848 machte eine verirrte Kugel hier den Prager Aufstand zu einer persönlichen Sache für den General, der ihn niederschlug.
+
+1409 kaufte König Wenzel IV. das Haus, das hier stand, und in den Hussitenjahren diente es als Münze. Um die Mitte des 15. Jahrhunderts wohnte hier Königin Johanna von Rožmitál, die Frau Georgs von Podiebrad. Die Münze wurde 1539 erneuert und prägte bis in die 1780er Jahre weiter. 1755 erhielt das Palais seine heutige Gestalt von Jan Josef Wirch, für František Josef Pachta von Rájov, den Obersten Münzmeister des Königreichs, und 1759 meißelte Ignaz Franz Platzer die Bergleute und Soldaten am Portal.
+
+Ab 1784 hatte hier das Militärkommando für Böhmen seinen Sitz. Im Juni 1848 wohnte sein Kommandant, Fürst Alfred Windischgrätz, mit seiner Familie hier, als während des Prager Aufstands vor dem Gebäude Kämpfe ausbrachen, und am 12. Juni wurde seine Frau, Fürstin Eleonore, von einer verirrten Kugel getötet, als sie an einem Fenster stand. Windischgrätz schlug den Aufstand innerhalb weniger Tage nieder. Seit 1849 ist das Palais ein Gerichtsgebäude, und heute sitzt hier das Bezirksgericht für Prag 1.
+
+🎁 Bonus: Am Portal bekamen die Bergleute, die das Silber gruben, und die Soldaten, die es bewachten, Statuen. Die Schreiber, die es zählten, bekamen nichts, was für eine Münze ungefähr hinkommt.`,
     },
   },
   {
@@ -41510,6 +44214,13 @@ Hypšman, narozený roku 1878 v Praze jako Hübschmann, studoval ve Vídni u Ott
 希普什曼1878年生于布拉格，原名许布施曼，曾在维也纳师从奥托·瓦格纳，一辈子大半时间都在琢磨怎么把新房子放进老布拉格。在这里，他规划了河岸和修道院之间的整片坡地：部委大楼、台地，还有1930年修道院门前的广场，每一处高度都拿艾玛乌斯来掂量，好让修道院始终是这片坡顶的冠冕。他自己认为，这是他最重要的作品。
 
 🎁 彩蛋：大多数部委大楼都是盖来镇住门口的老百姓的，这一座却是盖来给楼上的修士让路的。对一个管社会事务的部门来说，这样排先后，大概也算摆对了位置。`,
+      de: `Das Ministerium für Arbeit und Soziales arbeitet in einem langen, ruhigen Gebäude am Fuß des Emmausklosters. Sein Architekt hatte ein mittelalterliches Kloster und ein Nationaldenkmal als Nachbarn und kam zu dem Schluss, dass es sich nicht gehört, laut zu werden.
+
+Das Gebäude gehört zu den Ministerien, die Bohumil Hypšman unterhalb von Emmaus für den jungen tschechoslowakischen Staat entwarf und die zwischen 1924 und 1929 entstanden. Eines davon wurde für das Ministerium für soziale Fürsorge gebaut, den Vorgänger des heutigen Ministeriums, und so hat sich die Arbeit, die hier getan wird, in einem Jahrhundert weniger verändert als das Land ringsum. Sein Zwilling, der dem Palackého náměstí zugewandt ist, beherbergt heute das Gesundheitsministerium.
+
+Hypšman, 1878 in Prag als Hübschmann geboren, studierte in Wien bei Otto Wagner und verbrachte einen großen Teil seiner Laufbahn damit, neue Bauten in das alte Prag einzufügen. Hier gestaltete er den ganzen Hang zwischen Fluss und Kloster, die Ministerien, die Terrassen und 1930 auch den Vorplatz des Klosters, und wog jede Höhe gegen Emmaus ab, damit das Kloster die Krone des Hügels bleibt. Er selbst hielt dies für sein wichtigstes Werk.
+
+🎁 Bonus: Die meisten Ministerien werden gebaut, um den Bürger an der Tür zu beeindrucken. Dieses wurde gebaut, um den Mönchen weiter oben den Vortritt zu lassen, was für ein Sozialministerium vielleicht genau die richtige Rangfolge ist.`,
     },
   },
   {
@@ -41673,6 +44384,13 @@ Samotná scéna je mladá. Školní orchestrální sál byl přestavěn na divad
 舞台本身很年轻。学校原来的管弦乐厅被改建成剧场，经费来自欧洲经济区和挪威基金，布拉格市也出了钱，2011年2月21日开始正式演出。五、六年级学表演、古典声乐和流行声乐的学生，跟职业导演、舞美和编舞一起排演话剧、歌剧、轻歌剧和音乐剧，票价只有大剧院的零头。观众入口在临河那一面，从德沃夏克河堤进。
 
 🎁 彩蛋：这所音乐学院创办于1808年，1901年至1904年的院长是安东宁·德沃夏克。剧院的座右铭出自演员兼教师米罗斯拉夫·哈勒：在旱地上培养不出水手，没有舞台也培养不出演员。`,
+      de: `Die meisten Prager Theater engagieren ihre Schauspieler. Das Theater Na Rejdišti zieht sie selbst heran. Es ist die Bühne des Prager Konservatoriums, auf der Studierende der letzten beiden Jahrgänge vor zahlenden Fremden spielen und singen, und der nervöse junge Hauptdarsteller von heute Abend könnte der Name auf den Plakaten des nächsten Jahrzehnts sein.
+
+Das Theater liegt im Hauptgebäude des Konservatoriums am Fluss, einem Haus mit bewegterer Laufbahn als die meisten seiner Studierenden. Es wurde 1901 als k. k. Gymnasium errichtet. Nach 1918 zog das neue tschechoslowakische Parlament ins benachbarte Rudolfinum und nahm dieses Gebäude für seine Büros: Es wurde um ein Stockwerk erhöht, bekam eine neue Fassade und wurde 1923 durch eine überdachte Brücke nach einem Entwurf von Václav Roštlapil mit dem Rudolfinum verbunden. Nach dem Zweiten Weltkrieg ging es an das Konservatorium, das nach 1918 selbst aus dem Rudolfinum hatte ausziehen müssen, um eben diesen Abgeordneten Platz zu machen.
+
+Die Bühne selbst ist jung. Der alte Orchestersaal der Schule wurde zu einem Theater umgebaut, finanziert aus den EWR- und Norwegen-Fonds mit Unterstützung der Stadt Prag, und der regelmäßige Spielbetrieb begann am 21. Februar 2011. Studierende des fünften und sechsten Jahrgangs aus Schauspiel, klassischem Gesang und Popgesang bringen Schauspiele, Opern, Operetten und Musicals mit professionellen Regisseuren, Bühnenbildnern und Choreografen auf die Bühne, und eine Karte kostet einen Bruchteil dessen, was die großen Häuser verlangen. Der Publikumseingang liegt auf der Flussseite, am Dvořákovo nábřeží.
+
+🎁 Bonus: Das Konservatorium wurde 1808 gegründet, und Antonín Dvořák leitete es von 1901 bis 1904. Das Motto des Theaters stammt vom Schauspieler und Pädagogen Miroslav Haller: Einen Seemann kann man nicht an Land ausbilden, und einen Schauspieler nicht ohne Bühne.`,
     },
   },
   {
@@ -41708,6 +44426,13 @@ Smíchov zůstal průmyslový až do počátku 80. let a z náplavky se promená
 斯米霍夫一直是工业区，到20世纪80年代初才变样，码头也是那以后才成了散步的地方。河堤墙里的拱洞如今开着酒吧、咖啡馆、市图书馆的街坊工作坊和社区空间"17号拱洞"。夏天有露天电影，冬天有溜冰场，季节性渡船开往对岸的维通。岸边还泊着酒店船"海军上将号"。
 
 🎁 彩蛋：码头南头的铁路桥下，至今还立着斯米霍夫的老水厂。它提醒人们：这片河岸干活的年头，远比休闲的年头长。`,
+      de: `Auf der anderen Flussseite, am Kai von Výtoň, geht Prag hin, um gesehen zu werden. Auf die Smíchover Seite geht es, wenn es davon genug hat: derselbe Fluss, dieselben Gewölbe in der Ufermauer, derselbe Blick auf den Wyschehrad und die Eisenbahnbrücke, und deutlich mehr Platz, um sich mit einem Bier hinzusetzen.
+
+Der Smichower Uferkai liegt unterhalb des Hořejší nábřeží, des Ufers, das sich rund 900 Meter am linken Moldauufer von der Eisenbahnbrücke unter dem Wyschehrad bis zur Jirásek-Brücke zieht. Bevor es gebaut wurde, war dies das Arbeitsufer eines Industrievororts, so voller Schornsteine, dass man Smíchov das Prager Eisenwerk nannte, mit beliebten Flussbädern und einem hölzernen Freilichttheater, das 1938 abgerissen wurde. Das Ufer zwischen Palacký- und Jirásek-Brücke entstand nach 1903, und der Abschnitt mit dem breiten unteren Kai in Richtung Eisenbahnbrücke wurde in den 1920er-Jahren fertig. Jahrzehntelang wurde hier entladen: Sand, der aus dem Flussbett gebaggert wurde, kam hier an Land und wurde von hier durch die Stadt gefahren.
+
+Smíchov blieb bis Anfang der 1980er-Jahre industriell, und erst danach wurde der Kai zur Promenade. In den Gewölben der Ufermauer sind heute Bars, Cafés, eine Nachbarschaftswerkstatt der Stadtbibliothek und der Gemeinschaftsraum Kobka 17. Im Sommer gibt es ein Freiluftkino, im Winter eine Eisbahn, und eine Saisonfähre setzt nach Výtoň über. Am Ufer liegt das Botel Admirál vor Anker, ein Hotelschiff.
+
+🎁 Bonus: Unter der Eisenbahnbrücke am Südende des Kais steht noch das alte Smíchover Wasserwerk, eine Erinnerung daran, dass dieses Ufer viel länger gearbeitet als sich erholt hat.`,
     },
   },
   {
@@ -41948,6 +44673,13 @@ Dům byl prodán roku 1927, pár let po Kotěrově smrti. Roku 1939 ho koupili p
 科捷拉去世几年后，这栋房子在1927年被卖掉。1939年，今天主人的长辈买下了它，1948年被没收，1989年后才归还。
 
 🎁 彩蛋：科捷拉带出了整整一代捷克建筑师，戈恰尔、雅纳克都是他的学生；楼上的工作室本就是为教学盖的，所以这栋安静的家宅，也当过几年现代建筑的课堂。`,
+      de: `In der Hradešínská-Straße steht das Haus, das Jan Kotěra, der Vater der modernen tschechischen Architektur, für sich selbst gebaut hat. Es ist ein privates Wohnhaus, in dem eine Familie lebt, also betrachten Sie es bitte von der Straße aus und stören Sie die Bewohner nicht.
+
+Kotěra und seine Frau Berta kauften das Grundstück 1907, und er baute die Villa 1908–1909. Er hatte in der Wiener Secession bei Otto Wagner angefangen und probierte am eigenen Haus etwas Schlichteres aus: roten Backstein und grob gekratzten Putz statt Ornament, einen turmartigen Vorbau mit dem Treppenhaus, einen gewölbten Eingang und eine Terrasse mit Stufen hinunter in den Garten. Die Räume waren zugleich zum Wohnen und zum Arbeiten angelegt, mit einem Musikzimmer und einem Salon mit Oberlicht im Erdgeschoss und Kotěras Arbeitszimmer und Atelier im Obergeschoss, wo er auch unterrichtete. Architekten lesen die Kotěra-Villa seither als eines der ersten tschechischen Häuser, deren Äußeres einfach zeigt, wie das Innere funktioniert.
+
+Das Haus wurde 1927 verkauft, einige Jahre nach Kotěras Tod. 1939 erwarben es die Vorfahren der heutigen Eigentümer; 1948 wurde es ihnen weggenommen und nach 1989 zurückgegeben.
+
+🎁 Bonus: Kotěra bildete eine ganze Generation tschechischer Architekten aus, darunter Josef Gočár und Pavel Janák, und das Atelier im Obergeschoss war für den Unterricht gebaut. So war dieses stille Familienhaus ein paar Jahre lang auch ein Klassenzimmer der modernen Architektur.`,
     },
   },
   {
@@ -42006,6 +44738,11 @@ Architekt Alois Dryák ji navrhl v letech 1926 až 1928 jako sídlo Českosloven
 建筑师阿洛伊斯·德里亚克在1926到1928年设计了它，作为捷克斯洛伐克烟草专卖局的总部，这个国营垄断机构负责年轻共和国的香烟和雪茄的生产和销售。它是一座沉稳的古典风格宫殿，三翼四层，装饰一眼就露了底：约瑟夫·伊日科夫斯基的饰带画的是烟草种植园里的劳作，还有雅罗斯拉夫·霍雷茨的雕塑。楼里至今还有一部循环电梯在楼层间转个不停。如今它归法院使用，从2003年起是文物保护建筑。
 
 🎁 彩蛋：帕拉茨基广场上帕拉茨基纪念碑的建筑部分，也是德里亚克设计的。他在这里给国家烟草专卖盖了一座殿堂，接手的法院如今整天处理商业纠纷，对一座烟草宫来说，这大概是再合适不过的第二份职业了。`,
+      de: `Gleich beim Náměstí Míru, in der Slezská, steht ein ernstes Gebäude mit Säulen, in dem das Prager Stadtgericht Handels- und Verwaltungssachen verhandelt. Für Richter wurde es allerdings gar nicht gebaut. Gebaut wurde es für Tabak.
+
+Der Architekt Alois Dryák entwarf es 1926 bis 1928 als Sitz der Tschechoslowakischen Tabakregie, des staatlichen Monopols, das die Zigaretten und Zigarren der jungen Republik herstellte und verkaufte. Es ist ein ruhiger, klassizisierender Palast mit drei Flügeln und vier Geschossen, und sein Schmuck verrät, worum es ging: Ein Fries von Josef Jiříkovský zeigt die Arbeit auf den Tabakplantagen, dazu kommen Skulpturen von Jaroslav Horejc. Drinnen kreist noch immer ein Paternoster zwischen den Etagen. Heute gehört das Gebäude dem Gericht, und seit 2003 steht es unter Denkmalschutz.
+
+🎁 Bonus: Dryák gestaltete auch die Anlage des Palacký-Denkmals am Palackého náměstí. Hier baute er einem staatlichen Tabakmonopol einen Tempel, und das Gericht, das ihn übernommen hat, verbringt seine Tage nun mit Handelsstreitigkeiten, was vielleicht die passendste zweite Karriere ist, die ein Tabakpalast haben kann.`,
     },
   },
   {
@@ -42091,6 +44828,13 @@ Kolem roku 1870 koupil průmyslník Moritz Gröbe obě usedlosti pro svůj park 
 1870年前后，实业家莫里茨·格罗贝为了修公园把两座农庄都买了下来，1871年把这一座改建成今天这栋两层楼，设计者很可能是给他在坡顶盖别墅的建筑师安东宁·巴尔维提乌斯。二战后它被分成了七套公寓。2007年换了新屋顶和新立面，如今由修复它的CEELI研究院用来接待客人。
 
 🎁 彩蛋：找找立面上的字母"M. G."。格罗贝像画家在画布上落款一样给自己的房子签了名；对一个把整面山坡改造成自己作品的人来说，这也算理所应当。`,
+      de: `Unten im Tal, am Fuß des Weinbergs von Grébovka, steht ein stattliches Neorenaissance-Haus mit reich verzierter Fassade, das für einen Bauernhof viel zu vornehm aussieht. Und doch ist es einer, oder war es: Dolní Landhauska ist der untere der beiden alten Weinberghöfe, auf denen der ganze Park angelegt wurde. Öffentlich zugänglich ist es nicht, aber vom Park aus kann man es gut bewundern.
+
+Schon um 1600 stand hier ein Hof, der als Halířovský grunt bekannt war. Nach dem Dreißigjährigen Krieg gehörte er den Jesuiten, die ihn und seinen oberen Zwilling als Sommerhaus für ihre kranken und alten Mitbrüder nutzten, und das deutsche Wort Landhaus blieb an beiden hängen. Zu den späteren Besitzern gehörten die Familie Pachta und Baron Jakub Wimmer, dann Josef Lumbe, Professor und letzter Direktor des Prager Polytechnikums, der einen Teil des Weinbergs in Obstgärten verwandelte.
+
+Um 1870 kaufte der Industrielle Moritz Gröbe beide Höfe für seinen Park, und 1871 baute er diesen zu dem zweistöckigen Haus um, das man heute sieht, wahrscheinlich nach Plänen von Antonín Barvitius, dem Architekten seiner Villa auf dem Hügel darüber. Nach dem Zweiten Weltkrieg wurde es in sieben Wohnungen aufgeteilt. 2007 bekam es ein neues Dach und eine neue Fassade, und heute wohnen darin Gäste des CEELI Institute, das es restauriert hat.
+
+🎁 Bonus: Achten Sie auf die Buchstaben „M. G.“ an der Fassade. Gröbe signierte sein Haus wie ein Maler seine Leinwand, und für einen Mann, der einen ganzen Hang zu seinem eigenen Gemälde umgestaltet hat, scheint das nur gerecht.`,
     },
   },
   {
@@ -42263,6 +45007,13 @@ Jejím srdcem je kaple sv. Rafaela, vysvěcená roku 1838. V knize Tobiáš je R
 楼的核心是圣拉斐尔礼拜堂，1838年祝圣。在《多俾亚传》里，拉斐尔是那位引导少年多俾亚、教他治好父亲失明的大天使，约瑟夫·马克斯就把这一幕刻在了山墙的浮雕上。他雕的大理石拉斐尔像一直立在祭坛上，直到1955年前后礼拜堂被关闭，雕像进了国家美术馆的库房。这栋楼一直为盲人服务到20世纪中叶，后来归了计划部门，1993年起是捷克地质调查局的所在地：议会占了它在小城广场的老宫殿，它就搬到了这里。
 
 🎁 彩蛋：查理大桥上的圣瓦茨拉夫像，就是这所学院订制、由约瑟夫·卡米尔·贝姆雕刻的。每年几百万人从它身边走过，却不知道这是克拉洛夫的盲人送给一座他们自己看不见的城市的礼物。`,
+      de: `Klárov, der belebte Verkehrsknoten am Fuß der Burg, ist nach einem Mann benannt, und das hier ist sein Haus. Alois Klar verbrachte sein halbes Leben damit, in Prag ein Heim für Blinde aufzubauen. Die Stadt dankte es ihm, indem sie den Platz nach ihm benannte, und vergaß dann größtenteils, wer er war.
+
+1807 gründeten Klar, seine Frau Rosina, ihr Sohn Paul Alois und dessen Frau Karolína oben auf dem Hradschin eine private Schule für blinde Kinder. Klar sah bald das nächste Problem: Hatte ein blindes Kind die Schule beendet, wusste es nicht wohin. 1832 schenkte ihm Kaiser Franz I. dieses Grundstück am Fluss, wo der Bach Brusnice in die Moldau mündete, für eine Anstalt für erwachsene Blinde, und das Gebäude entstand zwischen 1836 und 1844 unter der Leitung von Paul Alois nach Entwürfen von Vincenc Kulhánek und Josef Kranner.
+
+Sein Herzstück ist die Kapelle des heiligen Raphael, geweiht 1838. Im Buch Tobit ist Raphael der Erzengel, der den jungen Tobias begleitet und ihm zeigt, wie er die Blindheit seines Vaters heilen kann, und genau diese Szene meißelte Josef Max in das Relief im Giebel. Seine Marmorstatue des Raphael stand auf dem Altar, bis die Kapelle um 1955 geschlossen wurde und die Statue in ein Depot der Nationalgalerie kam. Das Haus diente den Blinden bis zur Mitte des 20. Jahrhunderts, danach Planungsbehörden, und seit 1993 ist es Sitz des Tschechischen Geologischen Dienstes, der hierher zog, nachdem das Parlament sein altes Palais am Malostranské náměstí übernommen hatte.
+
+🎁 Bonus: Die Statue des heiligen Wenzel auf der Karlsbrücke wurde von dieser Anstalt bestellt und von Josef Kamil Böhm geschaffen. Millionen Menschen gehen jedes Jahr an ihr vorbei, ohne zu wissen, dass sie ein Geschenk der Blinden von Klárov an eine Stadt war, die sie selbst nicht sehen konnten.`,
     },
   },
   {
@@ -42306,6 +45057,13 @@ Když provozní technika odešla, sloužila budova pár let jako klub a roku 201
 运行设备迁走后，这栋楼当过几年俱乐部，2015年被普迪尔家族基金会买下，由Schindler Seko建筑事务所改造成布拉格艺术馆，一座现当代艺术中心。2022年2月22日开馆，据报道改造花了约八亿克朗，馆内有三个展厅、一家小馆和一家开在老技术平台上的咖啡馆，正对着城堡。激进的新室内设计，夸的人和骂的人差不多一样多。
 
 🎁 彩蛋：艺术并没有把电力彻底赶走。地下室里的变流机至今仍在给布拉格的电车网供电，所以在展厅底下，这栋楼还在干它当初被建来干的活。`,
+      de: `Es sieht aus wie ein nüchterner klassizistischer Tempel, doch die meiste Zeit seines Lebens war dieses Gebäude eine Maschine. Das Zenger-Umspannwerk wandelte die Hochspannung der Stadt in Strom für die Straßenbahnen um. 2022 wurde daraus eine der meistdiskutierten Kunstgalerien Prags, und die Straßenbahnen haben nichts davon gemerkt.
+
+Entworfen wurde das Umspannwerk 1929 von Vilém Kvasnička, mit einer klassischen Fassade, die die Kleinseite nicht verärgern würde, und einem Inneren aus Stahlbeton, das die schwere Technik tragen konnte. Der Bau begann 1930, 1931 lief das Werk bereits, und 1934 wurde es feierlich eröffnet. Es wandelte Wechselstrom in Gleichstrom für die Straßenbahn- und Oberleitungsbuslinien von Prag 6, 7 und einem Teil von Prag 1 um. Benannt ist es nach Václav Karel Zenger, einem Physiker und Meteorologen der Tschechischen Technischen Universität, der Gustave Eiffel angeblich beim Blitzableiter für seinen Turm beraten hat. Die Elektrizitätswerke bestellten bei Zdeněk Pešánek außerdem vier kinetische Lichtskulpturen für die Fassade. Sie gewannen 1937 auf der Weltausstellung in Paris Preise, wurden nie montiert und verschwanden im Krieg; erhalten sind nur Modelle.
+
+Nachdem die Betriebstechnik ausgezogen war, diente das Gebäude einige Jahre als Club, und 2015 kaufte es die Stiftung der Familie Pudil, die es von den Architekten Schindler Seko zur Kunsthalle Praha umbauen ließ, einem Zentrum für moderne und zeitgenössische Kunst. Sie öffnete am 22. Februar 2022 nach einem Umbau, der Berichten zufolge rund 800 Millionen Kronen gekostet hat, mit drei Galerien, einem Bistro und einem Café auf der alten Technikterrasse mit Blick hinüber zur Burg. Das radikal neue Innere wurde ungefähr zu gleichen Teilen gelobt und kritisiert.
+
+🎁 Bonus: Die Kunst hat die Elektrizität nicht ganz verdrängt. Die Umformer im Keller speisen bis heute das Prager Straßenbahnnetz, und so tut das Gebäude unter den Galerien weiter die Arbeit, für die es gebaut wurde.`,
     },
   },
   {
@@ -42392,6 +45150,13 @@ Později tu sídlilo obvodní státní zastupitelství, povodeň roku 2002 zatop
 后来这里成了区检察院，2002年的洪水淹了地下室，到2010年代，房子已经大门紧闭、日渐破败。它归国家财产代管局所有，代管局已经拿到施工许可，准备把它修好，交给对面的政府办公厅使用。
 
 🎁 彩蛋：有人问国家为什么不干脆把这栋破楼卖掉，回答里有一条是安全：从它的窗户望出去，马路对面就是内阁开会的斯特拉卡学院。于是，布拉格最早的桑拿之一，因为怕被窃听，空关了好多年。`,
+      de: `Direkt gegenüber dem Sitz der tschechischen Regierung steht ein ansehnliches altes Gebäude mit vernagelten Fenstern und abblätternden Wänden. Drinnen gibt es ein Schwimmbecken und angeblich Prags erste Sauna. Seit Jahren steht es leer, und der Staat weigert sich, es an irgendjemanden zu verkaufen, aus Angst, die neuen Besitzer könnten anfangen, die Regierung auf der anderen Straßenseite zu belauschen.
+
+Gebaut wurde das Haus der Körperkultur 1906 bis 1908 als Erweiterung des Klar'schen Blindeninstituts, dessen ursprüngliches Haus am Klárov für die wachsende Schule zu klein geworden war. Der Direktor Emil Wagner beauftragte den Architekten Josef Piskač, der es im historistischen Stil mit Jugendstilanklängen entwarf, mit Bauschmuck von Antonín Štrunc; eröffnet wurde es am 20. Mai 1909. Im Keller des Gartenflügels lag ein 25-Meter-Becken mit sanft abfallendem Einstieg. Nach dem Zweiten Weltkrieg baute Karel Houska das Gebäude 1946 für einen Wirtschaftsrat um, und im Kommunismus hielt es als Haus der Körperkultur Becken und Sauna bis Ende der 1980er-Jahre geöffnet.
+
+Später saß hier die Bezirksstaatsanwaltschaft, das Hochwasser von 2002 setzte den Keller unter Wasser, und in den 2010er-Jahren stand das Haus geschlossen und verfiel. Es gehört der staatlichen Vermögensverwaltung, die eine Baugenehmigung erhalten hat, um es für das Regierungsamt gegenüber zu sanieren.
+
+🎁 Bonus: Als man den Staat fragte, warum er das bröckelnde Gebäude nicht einfach verkauft, lautete ein Teil der Antwort: Sicherheit. Aus seinen Fenstern blickt man direkt über die Straße auf die Straka-Akademie, wo das Kabinett tagt. So steht eine der ersten Saunen Prags seit Jahren leer, aus Angst vor Lauschern.`,
     },
   },
   {
@@ -42486,6 +45251,13 @@ Lávka sloužila bez větších oprav skoro půl století, až do roku 1914, kdy
 这座人行桥几乎没怎么大修就用了将近半个世纪，直到1914年，让位给一座正经的公路桥，以弗朗茨·斐迪南大公命名，也就是今天的马内斯桥。收费小屋从此没什么可守的，成了一户普通住宅。如今它是"双子座"协会的活动室，这个协会专做儿童和青少年工作。
 
 🎁 彩蛋：大公没能好好享受他的桥：1914年夏天他在萨拉热窝遇刺，战后布拉格悄悄把桥改用一位画家的名字命名。这里先后立过两座桥，真正以某种形式留下来的，反倒是那座老的人行桥，化身成一座当年替它收过零钱的小木屋。`,
+      de: `Gleich nördlich der Mánesbrücke, am Ufer der Kleinseite, steht ein kleines Fachwerkhaus, das aussieht, als hätte es sich aus einem deutschen Dorf hierher verirrt. Es ist das letzte Stück einer Brücke, die seit über hundert Jahren nicht mehr existiert, und jahrzehntelang hatte es nur eine Aufgabe: Ihnen das Geld abzunehmen, bevor Sie hinübergingen.
+
+1868 und 1869 wurde hier ein Kettensteg über die Moldau gebaut, zwischen Klárov und dem Altstädter Ufer, wo heute das Rudolfinum steht. Benannt war er nach Kronprinz Rudolf, doch die Prager nannten ihn auch den Eisernen Steg oder den Kettensteg. Es war die dritte Hängebrücke Prags: zwei Felder von je etwa 96 Metern, aufgehängt an Ketten aus Sheffield-Stahl, mit einem siebzehneinhalb Meter hohen gusseisernen Tor auf dem Mittelpfeiler und einer Fahrbahn von nur gut drei Metern Breite. Umsonst war der Übergang nicht, und dieses Haus, 1869 zusammen mit dem Steg errichtet, war der Sitz des Zolleinnehmers.
+
+Fast ein halbes Jahrhundert lang tat der Steg ohne größere Reparaturen seinen Dienst, bis 1914, als er einer richtigen Straßenbrücke weichen musste, die nach Erzherzog Franz Ferdinand benannt wurde: der Brücke, die wir heute Mánesbrücke nennen. Das Zollhäuschen blieb zurück, ohne etwas zu bewachen, und wurde ein gewöhnliches Wohnhaus. Heute ist es der Klubraum des Vereins Gemini, der mit Kindern und Jugendlichen arbeitet.
+
+🎁 Bonus: Der Erzherzog hatte nicht lange Freude an seiner Brücke: Im Sommer 1914 wurde er in Sarajevo erschossen, und nach dem Krieg gab Prag der Brücke stillschweigend den Namen eines Malers. Von den beiden Brücken, die hier standen, hat in irgendeiner Form nur der Steg überlebt, in Gestalt eines kleinen Holzhauses, das einst seine Kreuzer kassierte.`,
     },
   },
   {
@@ -42572,6 +45344,13 @@ Lávka spojuje hradní zahrady se sídlem českého premiéra v Kramářově vil
 这座桥把城堡的花园和捷克总理在克拉马日别墅的官邸连了起来，本意是象征政府两半之间的良好关系。
 
 🎁 彩蛋：很少有哪个国家真的用一座桥把国家元首和政府首脑连在一起。布拉格做到了，而那只是一座区区几十米长的人行桥。两个办公室的关系这些年到底靠没靠它，就是另一回事了。`,
+      de: `Über den Haarnadelkurven der Chotkova-Straße springt ein schlanker Steg mit einem verspielten Geländer vom Chotek-Park hinüber zur Letná-Ebene. Er ist kurz, er ist leicht, und er sollte etwas aussagen: dass der Präsident auf der Burg und der Premierminister in der Kramář-Villa miteinander redeten.
+
+Ein erster Steg entstand hier in den 1960er Jahren nach einem Entwurf des Architekten Jaroslav Fragner, verfiel aber so sehr, dass er abgebaut werden musste. Den Nachfolger entwarf Bořek Šípek, der Glasdesigner und Architekt, den Präsident Václav Havel zum Architekten der Prager Burg gemacht hatte. Die Stiftung Václav und Olga Havel unterstützte das Projekt, die Stadt baute es, und Škoda Plzeň spendete den Stahl. Eröffnet wurde er am 18. Juli 1998 im Beisein Havels unter dem Namen Chotkova lávka, den die Stadt nie offiziell bestätigt hat; die meisten nennen ihn einfach nach seinem Designer, Bořek-Šípek-Steg.
+
+Der Steg verbindet die Gärten der Burg mit dem Amtssitz des tschechischen Premierministers in der Kramář-Villa und war als kleines Zeichen guter Beziehungen zwischen den beiden Hälften der Regierung gedacht.
+
+🎁 Bonus: Nur wenige Länder haben das Staatsoberhaupt und den Regierungschef mit einer echten Brücke verbunden. Prag hat es getan, und es ist ein Fußgängersteg von kaum ein paar Dutzend Metern Länge. Wie sehr sich die Beziehung der beiden Ämter seither auf ihn gestützt hat, ist eine andere Frage.`,
     },
   },
   {
@@ -42769,6 +45548,13 @@ Prvního prosince 1989, uprostřed sametové revoluce, napsal představený faku
 1989年12月1日，天鹅绒革命正在高潮，学院负责人扬·施瓦茨给校长写信，申请并入查理大学；1990年，一部法律把天主教、新教和胡斯派三所神学院都重新并入了大学。此后，胡斯派神学院长成了创办者恐怕都认不出来的样子：除了神学还开设社会工作和心理学，2006年起还设了一个研究东正教神学的东方基督教研究所。
 
 🎁 彩蛋：一所胡斯派的学院，里面有个东正教研究所，同一所大学里还有天主教和新教的邻居。当年胡斯被烧死，可没表现出这么多普世合一的精神。`,
+      de: `In einer ruhigen Straße in Krč beherbergt ein schlichtes Gebäude etwas, das wie ein Witz über die tschechische Geschichte klingt: eine Fakultät für Hussiten. Vor sechs Jahrhunderten waren die Hussiten eher für Wagenburgen bekannt als für Seminare. Heute schreiben sie Dissertationen, und das Motto der Fakultät lautet „Die tschechische Reformation vollenden“.
+
+Die Hussiten, um die es hier geht, gehören zur Tschechoslowakischen Kirche, die im Januar 1920 von katholischen Priestern gegründet wurde, die im ersten Hochgefühl der jungen Republik mit Rom brachen; seit 1971 heißt sie Tschechoslowakische Hussitische Kirche. Das Parlament hatte schon 1919 eine Hus-Fakultät für evangelische Theologie gegründet, und ab 1921 schickte auch die neue Kirche ihre Studenten dorthin. Die Vorlesungen begannen in der Sakristei der Salvatorkirche in der Altstadt und zogen dann in das ehemalige erzbischöfliche Seminar im Klementinum. Die Nazis schlossen die Fakultät im November 1939 zusammen mit allen tschechischen Hochschulen, und 1950 teilte der kommunistische Staat sie nach Kirchen auf. Der atheistische Staat versuchte dann, die hussitische Hälfte in eine Ausbildungsstätte für Kirchenbeamte zu verwandeln, und scheiterte.
+
+Am 1. Dezember 1989, mitten in der Samtenen Revolution, bat der Leiter der Fakultät, Jan Schwarz, den Rektor schriftlich um Aufnahme in die Karlsuniversität, und 1990 holte ein Gesetz die katholische, die evangelische und die hussitische Fakultät in die Universität zurück. Die hussitische Fakultät ist seitdem zu etwas herangewachsen, das ihre Gründer kaum wiedererkennen würden: Neben Theologie lehrt sie Sozialarbeit und Psychologie, und seit 2006 hat sie ein Institut für östliches Christentum, an dem orthodoxe Theologie gelehrt wird.
+
+🎁 Bonus: Eine Fakultät der Hussiten mit einem orthodoxen Institut und katholischen, evangelischen und hussitischen Nachbarn an derselben Universität. Jan Hus wurde für weit weniger Ökumene verbrannt.`,
     },
   },
   {
@@ -42836,6 +45622,11 @@ Fakulta začala roku 1953 jako Institut tělesné výchovy a sportu v Tyršově 
 学院的前身是1953年成立的体育运动学院，设在小城的蒂尔什之家，也就是索科尔体操运动的老总部。1959年它并入查理大学，1965年升格为学院。沃科维采这片校园当年属于捷共中央政治学院，未来的干部在这里学马列主义。1989年以后，党用不上它了，体育学院就搬了进来。如今这里有田径场、体育馆、沙滩排球场，在特罗亚激流回旋赛道边还有船库，另外有个一面透明的塑料泳道，泳者逆着水流游，老师在外面把每个毛病看得一清二楚。毕业生里有体操名将薇拉·恰斯拉夫斯卡、花样滑冰选手托马什·韦尔内尔和标枪选手维捷斯拉夫·韦塞利。
 
 🎁 彩蛋：20世纪60年代，埃塞俄比亚人尼古西·罗巴在这里念过书。回国后他当上了国家队教练，他带的长跑运动员米鲁茨·伊夫特在1980年莫斯科奥运会上拿下了5000米和10000米两枚金牌。`,
+      de: `In einer Straße, die nach dem kubanischen Revolutionär José Martí benannt ist, bildet ein Campus mit Laufbahnen, Tennisplätzen und Hallen tschechische Sportler, Trainer und Physiotherapeuten aus. Im Kommunismus bildeten dieselben Gebäude etwas anderes aus: die eigenen Kader der Partei. Prag nannte den Ort die Sorbonne von Vokovice, und niemand meinte das als Kompliment.
+
+Die Fakultät begann 1953 als Institut für Körpererziehung und Sport, untergebracht im Tyrš-Haus auf der Kleinseite, dem alten Hauptsitz der Sokol-Turnbewegung. 1959 kam sie zur Karlsuniversität, 1965 wurde sie zur Fakultät. Der Komplex in Vokovice gehörte der Politischen Hochschule beim Zentralkomitee der Kommunistischen Partei, wo künftige Funktionäre Marxismus-Leninismus studierten. Nach 1989 brauchte die Partei ihn nicht mehr, und die Sportfakultät zog ein. Heute hat sie ein Leichtathletikstadion, eine Sporthalle, Beachvolleyballfelder, ein Bootshaus am Wildwasserkanal in Troja und einen Strömungskanal aus Kunststoff mit durchsichtiger Wand, in dem Schwimmer gegen die Strömung anschwimmen, während ihre Lehrer jeden Fehler beobachten. Zu ihren Absolventen gehören die Turnerin Věra Čáslavská, der Eiskunstläufer Tomáš Verner und der Speerwerfer Vítězslav Veselý.
+
+🎁 Bonus: In den 1960er-Jahren studierte hier der Äthiopier Nigussie Roba. Zu Hause wurde er Nationaltrainer, und sein Läufer Miruts Yifter gewann bei den Olympischen Spielen 1980 in Moskau sowohl die 5.000 als auch die 10.000 Meter.`,
     },
   },
   {
@@ -42934,6 +45725,13 @@ Po Rudolfovi šlo s mlýnem z kopce: roku 1611 ho poničili Pasovští, roku 167
 鲁道夫一走，磨坊就开始走下坡路：1611年被帕绍军队毁坏，1679年失火，1742年先后住进了萨克森和法国军官。1825年起这里开了棉布染坊和造纸厂，后来又有了小酒馆和公共浴场。1964年它被列为文物，80年代给专门向国外出口艺术品的国营公司“艺术中心”当仓库，1989年后渐渐破败。2005到2009年，周围盖起一片现代住宅，几乎抹掉了它的历史风貌。如今，格鲁吉亚大使馆、一所国际幼儿园和一家酒店共用这块地方。
 
 🎁 彩蛋：画家卡雷尔·什克雷塔给宝石切割匠迪奥尼西奥·米塞罗尼一家画过一幅肖像，画的背景里就能看到这座用水车带动磨轮的切割作坊。还有，1804年斯特罗莫夫卡向公众开放时，霍泰克伯爵专门命令磨坊主人把房子收拾干净，夏天还得放游客进那座人工洞窟参观。`,
+      de: `Am Westrand der Stromovka steht eine Mühle, die schon lange kein Getreide mehr mahlt und die folgenden Jahrhunderte damit verbracht hat, andere Berufe auszuprobieren: kaiserliches Lusthaus, Edelsteinschleiferei, Färberei, Papiermühle, Wirtshaus, öffentliches Bad, Kunstdepot und heute Botschaft. Ihr altes Steintor hat das alles miterlebt.
+
+Schon 1217 stand hier an einem Moldauarm eine Wassermühle, und lange gehörte sie den Benediktinerinnen von St. Georg auf der Prager Burg. 1584 kaufte sie die Kammer Kaiser Rudolfs II., und seine Baumeister machten daraus etwas, das kein gewöhnlicher Müller gebraucht hätte. 1589 und 1590 errichteten sie ein schmales Hauptgebäude mit einer Arkade aus 22 Bögen, ein mit Sandstein ausgekleidetes Becken und später eine abgesenkte Grotte mit Kuppelgewölbe und Brunnen. 1606 bekam das Gelände ein Tor aus Bossenwerk mit Volutengiebel. Drinnen trieben die Wasserräder die Schleifscheiben der Familie Miseroni an, dreier Generationen von Edelstein- und Kristallschneidern, deren Gefäße und Steinplatten hinauf in die Werkstätten der Burg gebracht wurden.
+
+Nach Rudolf ging es mit der Mühle bergab: 1611 wurde sie vom Passauer Kriegsvolk beschädigt, 1679 brannte sie ab, und 1742 quartierten sich erst sächsische, dann französische Offiziere ein. Ab 1825 beherbergte sie eine Baumwollfärberei und eine Papiermühle, später ein Wirtshaus und ein öffentliches Bad. 1964 wurde sie unter Denkmalschutz gestellt, in den 1980er-Jahren diente sie dem staatlichen Kunstexporteur Art Centrum als Depot, und nach 1989 verfiel sie. Zwischen 2005 und 2009 entstanden ringsum moderne Wohnanlagen, die ihren historischen Charakter größtenteils auslöschten. Heute teilen sich die Botschaft Georgiens, ein internationaler Kindergarten und ein Hotel das Gelände.
+
+🎁 Bonus: Karel Škréta malte den Steinschneider Dionysio Miseroni mit seiner Familie, und im Hintergrund des Porträts sieht man die Schleifwerkstatt mit ihren wassergetriebenen Rädern. Und als die Stromovka 1804 für die Öffentlichkeit geöffnet wurde, wies Graf Chotek den Besitzer der Kaisermühle an, die Gebäude sauber zu halten und im Sommer das Publikum in die Grotte zu lassen.`,
     },
   },
   {
@@ -42981,6 +45779,13 @@ Okázalejší novogotická brána u Místodržitelského letohrádku přibyla a�
 公园里更气派的那座新哥特式大门，就在总督夏宫旁边，要到1814年才建起来，庆祝的也是这次开放。这道门更老、更朴素，至今天天有人走：跑步的、遛狗的，还有从布贝内奇那边推着婴儿车进园的爸爸妈妈。
 
 🎁 彩蛋：石板上管皇帝叫弗朗茨二世，可就在同一年，1804年，他又给自己加封为奥地利皇帝，称弗朗茨一世。直到1806年神圣罗马帝国解散，他有两年同时顶着这两个名号，所以你会看到斯特罗莫夫卡的开放被记在两个不同的“弗朗茨”名下。`,
+      de: `Am Ende der Gotthardská, einer ruhigen Villenstraße in Bubeneč, führt ein schlichtes altes Tor in die Stromovka: ein großer Bogen für Kutschen, ein kleinerer für Fußgänger und oben eine Steintafel. Die meisten gehen hindurch, ohne aufzublicken, und das ist schade, denn die Tafel ist ein Dankschreiben an einen Kaiser.
+
+Die Stromovka war mehr als fünfhundert Jahre lang ein königliches Wildgehege, eingefriedet und durch sechs Tore zugänglich. 1804 bat der Oberstburggraf von Böhmen, Graf Johann Rudolf Chotek, Kaiser Franz, das Gehege dem Oberstjägermeister des Hofes zu entziehen und den Pragern zu schenken, und der Kaiser willigte ein. Dieses Tor und ein Stück Mauer im Südwesten des Parks sind alles, was von der alten Umfriedung übrig ist. Die teils verwitterte Tafel ist deutsch und lautet sinngemäß: „Franz II., dem besten Landesvater, der diesen königlichen Garten seinen treuen Böhmen zum freien Genuss widmete“, gefolgt vom Namen des Burggrafen, Chotek.
+
+Das prächtigere neugotische Tor beim Statthalter-Lustschloss kam erst 1814 hinzu, gebaut zur Feier derselben Öffnung. Dieses hier ist älter, schlichter und noch täglich in Gebrauch, von Joggern, Hundebesitzern und Eltern mit Kinderwagen, die von der Seite Bubeneč hereinkommen.
+
+🎁 Bonus: Die Tafel nennt den Kaiser Franz II., und im selben Jahr 1804 machte er sich als Franz I. zum Kaiser von Österreich. Zwei Jahre lang, bis zur Auflösung des Heiligen Römischen Reiches 1806, war er beides zugleich, und deshalb findet man die Öffnung der Stromovka zwei verschiedenen Franzen zugeschrieben.`,
     },
   },
   {
@@ -43085,6 +45890,13 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
 空置的站房在2013年被列为文物。2018年，市政府花1430万克朗把它买下，布拉格6区接手后通过招标找到了经营者，正是霍莱绍维采Fuchs2背后的团队。建筑师翁德热·图切克和扬·宾特尔在2023年7月开始改造，2024年8月28日，它以“6号站”的名字开张，离最后一班客车开走正好十年。
 
 🎁 彩蛋：1959年，画家伊日·鲍达刚毕业，就来这里的信号楼上了班。后来，铁路成了他画作的一大主题，所以这座小车站可以说，自己至少培养出了一位艺术家。`,
+      de: `Am alten Bahnhof Bubentsch rauschen noch immer Züge vorbei, auf vier Gleisen. Sie halten nur nicht mehr. Seit 2024 hat das Bahnhofsgebäude als Stanice 6 ein zweites Leben, als Café, Galerie und Nachbarschaftszentrum, wo man auf dem alten Bahnsteig sitzen und den Güterzügen zusehen kann.
+
+Der Bahnhof wurde in den 1850er-Jahren an der Strecke von Prag nach Norden in Richtung Lovosice und Děčín eröffnet, und sein Gebäude entwarf Antonín Jüngling. Bis 1942 hieß er einfach Bubeneč, danach Praha-Bubeneč. Einst zweigten hier Anschlussgleise zur Papierfabrik in der Kaisermühle und zum Heizkraftwerk Juliska ab; das letzte davon wurde 2006 abgebaut. Der letzte Personenzug hielt hier am 28. August 2014, und ab dem nächsten Tag stiegen die Fahrgäste stattdessen an der neuen Haltestelle Praha-Podbaba ein. Die Gleise blieben, und heute dient der Bahnhof als Ausweichstelle, die ferngesteuert von Holešovice aus betrieben wird.
+
+Das leere Gebäude wurde 2013 unter Denkmalschutz gestellt. Die Stadt kaufte es 2018 für 14,3 Millionen Kronen, Prag 6 übernahm es und fand in einer Ausschreibung einen Betreiber: das Team hinter dem Fuchs2 in Holešovice. Die Architekten Ondřej Tuček und Jan Binter begannen im Juli 2023 mit dem Umbau, und am 28. August 2024 öffnete es als Stanice 6, auf den Tag genau zehn Jahre nach dem letzten Personenzug.
+
+🎁 Bonus: 1959, frisch von der Schule, nahm der Maler Jiří Bouda hier eine Stelle als Stellwerker an. Die Eisenbahn wurde zum großen Thema seiner Bilder, und so kann dieser kleine Bahnhof mit Fug und Recht behaupten, mindestens einen Künstler ausgebildet zu haben.`,
     },
   },
   {
@@ -43139,6 +45951,7 @@ Opuštěná budova se v roce 2013 stala kulturní památkou. Město ji v roce 20
       en: "At Troja the Vltava drops over a weir, and beside it runs a concrete channel of white water where people in tiny boats try very hard not to go upside down. Some of the best canoeists in the world have raced here, and on any warm afternoon you can stand on the bank and watch someone fail to make a gate.\n\nThe weir was built between 1899 and 1902 by the Lanna firm, as part of the scheme to make the Vltava navigable from Prague to Mělník. Ships were sent along a new canal about three kilometres long on the far side of Císařský ostrov, ending in the locks at Podbaba, while the old river arm by Troja kept its natural rapids. The weir itself has three bays of about 38 metres; in 1972 its old gates were replaced with steel flaps on hydraulic cylinders, in 1974 four barges crashed into it, and the 2002 flood damaged it again. Since 2009 it has also had a small hydroelectric plant.\n\nOn the right bank the weir had a chute for timber rafts. In the 1970s it was due to be filled in, but the paddler and coach Jaroslav Pollert led a campaign to turn it into a slalom course, which opened at the start of the 1980s: about 410 metres long, a 3.6-metre drop, its obstacles first made of concrete, wooden beams and old tyres, and since 2012 mostly of movable plastic blocks. It has hosted World Cup races since 1995 and the World Championships in 2006 and 2013, the second just after the June 2013 flood had wrecked part of it. From April to October the public can try it too, under an instructor's eye.\n\n🎁 Bonus: The international race held here every year since 1982 is called the Trojan Horse Prize. Troja had a horse trophy decades before it got an actual wooden horse, which now stands a short walk downstream.",
       cz: "V Troji Vltava padá přes jez a vedle něj vede betonový kanál divoké vody, kde se lidé v malých lodích ze všech sil snaží nepřevrátit. Jezdili tu jedni z nejlepších vodáků světa a každé teplé odpoledne se můžete postavit na břeh a dívat se, jak někdo netrefí branku.\n\nJez postavila v letech 1899 až 1902 firma Lanna jako součást splavnění Vltavy z Prahy do Mělníka. Lodě poslali novým, asi tříkilometrovým kanálem na druhé straně Císařského ostrova, který končí plavebními komorami v Podbabě, zatímco staré rameno řeky u Troji si nechalo svou přirozenou peřej. Jez má tři pole po zhruba 38 metrech; roku 1972 nahradily jeho stará hradla ocelové klapky na hydraulických válcích, roku 1974 do něj narazily čtyři čluny a povodeň roku 2002 ho znovu poškodila. Od roku 2009 má i malou vodní elektrárnu.\n\nNa pravém břehu měl jez propust pro vory. V 70. letech ji měli zasypat, ale vodák a trenér Jaroslav Pollert prosadil, aby se z ní stal slalomový kanál, a ten se otevřel na začátku 80. let: asi 410 metrů dlouhý, s převýšením 3,6 metru, s překážkami nejdřív z betonu, dřevěných trámů a starých pneumatik a od roku 2012 většinou z přenosných plastových bloků. Od roku 1995 se tu jezdí Světový pohár a v letech 2006 a 2013 mistrovství světa, to druhé krátce poté, co červnová povodeň roku 2013 kanál zčásti zničila. Od dubna do října si ho pod dohledem instruktora může vyzkoušet i veřejnost.\n\n🎁 Bonus: Mezinárodní závod, který se tu jezdí každý rok od roku 1982, se jmenuje O cenu Trojského koně. Troja tak měla koně v názvu poháru o desítky let dřív, než dostala skutečného dřevěného, který dnes stojí kousek po proudu.",
       zh: "在特罗亚，伏尔塔瓦河从一道堰上跌落下来，旁边是一条混凝土的激流水道，坐在小船里的人在这里拼命让自己别翻过去。世界上最好的一批皮划艇选手在这里比过赛；随便哪个暖和的下午，你都可以站在岸边，看人没能穿过水门。\n\n这道堰是1899到1902年间由兰纳公司修建的，属于让伏尔塔瓦河从布拉格到梅尔尼克全线通航的工程。船只改走皇帝岛另一侧新挖的一条约三公里长的运河，运河尽头是波德巴巴的船闸；特罗亚这边的老河道则保留了天然的急流。堰本身分三孔，每孔约38米。1972年，旧闸门换成了液压驱动的钢翻板；1974年，四艘驳船撞上了它；2002年的洪水又把它冲坏了一次。2009年起，这里还多了一座小水电站。\n\n堰的右岸原本有一条放木筏的泄槽。70年代，它本来要被填掉，是皮划艇选手兼教练雅罗斯拉夫·波勒特牵头奔走，把它改成了激流回旋赛道，80年代初开放：全长约410米，落差3.6米，障碍物起初是混凝土、木梁和旧轮胎，2012年起大多换成了可以挪动的塑料块。从1995年起，这里举办世界杯分站赛，2006年和2013年还办过世锦赛；2013年那次，赛前不久的6月洪水刚把赛道冲坏了一部分。每年4月到10月，普通人也可以在教练看护下来试一试。\n\n🎁 彩蛋：从1982年起每年在这里举行的国际比赛，名叫“特洛伊木马杯”。特罗亚的奖杯上早就有了马，几十年后才等来一匹真正的木马，如今它就立在下游不远处。",
+      de: "In Troja stürzt die Moldau über ein Wehr, und daneben verläuft ein betonierter Wildwasserkanal, in dem Menschen in winzigen Booten sich redlich bemühen, nicht kopfüber zu kentern. Einige der besten Kanuten der Welt sind hier gefahren, und an jedem warmen Nachmittag kann man sich ans Ufer stellen und zusehen, wie jemand ein Tor verpasst.\n\nDas Wehr wurde zwischen 1899 und 1902 von der Firma Lanna gebaut, als Teil des Vorhabens, die Moldau von Prag bis Mělník schiffbar zu machen. Die Schiffe wurden durch einen neuen, etwa drei Kilometer langen Kanal auf der anderen Seite der Insel Císařský ostrov geleitet, der in den Schleusen von Podbaba endet, während der alte Flussarm bei Troja seine natürlichen Stromschnellen behielt. Das Wehr selbst hat drei Felder von jeweils etwa 38 Metern; 1972 wurden seine alten Schütze durch Stahlklappen auf Hydraulikzylindern ersetzt, 1974 krachten vier Lastkähne hinein, und das Hochwasser von 2002 beschädigte es erneut. Seit 2009 hat es außerdem ein kleines Wasserkraftwerk.\n\nAm rechten Ufer hatte das Wehr eine Floßgasse für Holzflöße. In den 1970er-Jahren sollte sie zugeschüttet werden, doch der Kanute und Trainer Jaroslav Pollert führte eine Kampagne an, sie in eine Slalomstrecke umzuwandeln, die Anfang der 1980er-Jahre eröffnet wurde: rund 410 Meter lang, 3,6 Meter Gefälle, die Hindernisse zunächst aus Beton, Holzbalken und alten Reifen, seit 2012 überwiegend aus beweglichen Kunststoffblöcken. Seit 1995 finden hier Weltcuprennen statt, 2006 und 2013 die Weltmeisterschaften, die zweiten kurz nachdem das Junihochwasser 2013 einen Teil der Strecke verwüstet hatte. Von April bis Oktober kann auch die Öffentlichkeit sie ausprobieren, unter den Augen eines Instruktors.\n\n🎁 Bonus: Das internationale Rennen, das hier seit 1982 jedes Jahr ausgetragen wird, heißt „Preis des Trojanischen Pferdes“. Troja hatte eine Pferdetrophäe schon Jahrzehnte, bevor es ein echtes Holzpferd bekam, das heute ein kurzes Stück flussabwärts steht.",
     },
   },
   {

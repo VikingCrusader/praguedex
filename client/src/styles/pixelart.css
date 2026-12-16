@@ -2364,6 +2364,11 @@ html:not([data-lang="zh"]) :is(#root, body) .map-page.map-board--narrow .map-top
 .map-board--phone .map-topbar__controls { position: relative; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .map-board--phone .map-topbar__controls .filter-bar__search { grid-column: 1 / -1; padding: 7px 12px; }
 .map-board--phone .map-topbar__controls .filter-btn { padding: 6px 2px; white-space: nowrap; }
+/* A quarter of a phone is ~85px: the long DE/CZ names ("Entfernung ▼",
+   "Vzdálenost ▼") need a small caret to stay inside their border. */
+html:not([data-lang="zh"]) .map-board--phone .map-topbar__controls .filter-btn { font-size: 13px; word-spacing: -0.2em; }
+@media (max-width: 370px) { html:not([data-lang="zh"]) .map-board--phone .map-topbar__controls .filter-btn { font-size: 12px; } }
+.map-board--phone .map-topbar__controls .explore-caret { font-size: 0.6em; vertical-align: 0.15em; }
 .map-board--phone .map-topbar__controls .label-filter { position: static; }
 .map-board--phone .map-topbar__controls .label-filter__panel { left: 0; right: 0; width: auto; min-width: 0; max-width: none; max-height: 56vh; overflow-y: auto; box-sizing: border-box; }
 .map-phone-actions { grid-area: actions; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 8px 10px; background: var(--bg-surface); }
@@ -3274,7 +3279,8 @@ html[data-lang="zh"] .detail-title-name {
 .hunt-panel__flash--error { color: #e05050; }
 .hunt-panel__confirm { display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; }
 .hunt-panel__confirm-buttons { display: flex; gap: 10px; }
-.hunt-panel .px-btn:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; transform: none; }
+.hunt-panel .px-btn:disabled,
+.hunt-panel__actions .px-btn:disabled { opacity: 0.45; cursor: not-allowed; box-shadow: none; transform: none; }
 .hunt-found { text-align: center; color: var(--gold); }
 
 /* The panel's actions: in place on wider screens, docked on phones. */

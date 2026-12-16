@@ -1343,8 +1343,11 @@ html:not([data-lang="zh"]) .history-page .history-event__achievement-name {
 }
 /* The timeline's event names are cut short in the wider face: they keep the original font. */
 html:not([data-lang="zh"]) .history-page .history-axis__name { font-family: "Alegreya Sans", sans-serif !important; }
-/* The treasure hunt's longer buttons wrap inside their panel. */
-html:not([data-lang="zh"]) .hunt-panel .px-btn { white-space: normal; max-width: 100%; box-sizing: border-box; justify-content: center; text-align: center; }
+/* The treasure hunt's longer buttons wrap inside their panel. On phones the
+   buttons (.hunt-panel__actions) sit outside .hunt-panel, so name them too:
+   "Nächsten Hinweis kaufen: Welches Moldauufer (dann 5×)" ran off the screen. */
+html:not([data-lang="zh"]) .hunt-panel .px-btn,
+html:not([data-lang="zh"]) .hunt-panel__actions .px-btn { white-space: normal; max-width: 100%; box-sizing: border-box; justify-content: center; text-align: center; }
 
 /* EN/CZ: the reading font is now the default. Places that keep another face either name it
    outright or, like the phone navbar, get the old values back here. */

@@ -80,6 +80,8 @@ export function AppTopBar() {
           {t('nav.back')}
         </button>
       )}
+      {/* The Map portals its place name in here, which hides the wordmark (pixelart.css). */}
+      <div id="app-topbar-title" className="app-topbar__title" />
       <button type="button" className="app-topbar__logo" onClick={() => window.location.reload()}>
         <span className="navbar__logo-mark app-topbar__mark" aria-hidden="true" />
         {t('appName')}

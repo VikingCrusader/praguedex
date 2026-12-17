@@ -284,6 +284,7 @@ export default {
   'map.quarterPartOnly': 'Nur den Teil in {district} zeigen',
   'map.viewCity': 'Ganze Stadt ansehen',
   'map.filtersTitle': 'Aktive Filter',
+  'map.titlePrague': 'Karte von Prag',
   'map.clearAll': 'Alle löschen',
   'map.noFilters': 'Keine Filter aktiv',
   'map.stripNearest': 'Die nächsten Orte, die noch fehlen',

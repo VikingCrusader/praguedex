@@ -4604,6 +4604,24 @@ html .app-topbar:has(.app-topbar__slot:not(:empty)) .app-topbar__logo { flex: no
   html .app-topbar:has(.app-topbar__slot:not(:empty)) .app-topbar__logo { font-size: 22px !important; }
 }
 
+/* The Map in the app: the place the map shows instead of the wordmark
+   (MapPlaceTitle.jsx, 2026-12-17, user's call). */
+.app-topbar__title:empty { display: none; }
+.app-topbar:has(.app-topbar__title:not(:empty)) .app-topbar__logo { display: none; }
+/* Centred, kept clear of a guest's Log in button on both sides so it stays centred. */
+.app-topbar__title { flex: 1 1 0; min-width: 0; display: flex; justify-content: center; }
+.app-topbar--login .app-topbar__title { padding: 0 82px; }
+html .app-topbar__title-text {
+  min-width: 0; margin: 0; padding: 0 4px; font-size: 24px; line-height: 1.15;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+html .app-topbar--login .app-topbar__title-text { font-size: 20px; }
+@media (max-width: 380px) {
+  html .app-topbar__title-text { font-size: 21px; }
+  html .app-topbar--login .app-topbar__title-text { font-size: 18px; }
+  .app-topbar--login .app-topbar__title { padding: 0 72px; }
+}
+
 /* Settings: language and theme rows (2026-11-26) may wrap on a phone. */
 .settings-row { flex-wrap: wrap; }
 .settings-row .lang-tabs { margin-bottom: 0; }

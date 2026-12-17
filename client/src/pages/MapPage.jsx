@@ -24,6 +24,8 @@ import { useBrickEntrance } from '../hooks/useBrickEntrance';
 import { packInArea, packMatches, withPackDistance, nearestPackFirst } from '../utils/packs';
 import MapLegend from '../components/map/MapLegend';
 import MapFrame from '../components/map/MapFrame';
+import MapPlaceTitle from '../components/map/MapPlaceTitle';
+import { PWA_LAYOUT } from '../utils/appMode';
 import MapFilterChips from '../components/map/MapFilterChips';
 import AreaGuideModal from '../components/locations/AreaGuideModal';
 import { areaIn, loadPragueAreas } from '../utils/pragueAreas';
@@ -383,6 +385,7 @@ export default function MapPage() {
         >
           <MapBoundaries area={area} cityOnly={cityOnly} onArea={chooseArea} />
           <MapAreaFocus area={area} cityOnly={cityOnly} flyTo={flyTo} selected={selected} panelRef={narrow ? rightColumnRef : null} pack={packFocus} />
+          {phone && PWA_LAYOUT && <MapPlaceTitle />}
         </MapView>
         <MapFrame />
         <MapLegend />

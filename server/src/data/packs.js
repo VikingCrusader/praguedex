@@ -136,7 +136,8 @@ export const PACKS = [
     // The square from Můstek up to the two museum buildings, the houses right on
     // it, and Lucerna, Rokoko and the Světozor arcade off it (2026-11-10, user's call; Rokoko added 2026-11-12; the
     // Franciscan Garden and Our Lady of the Snows belong to Jungmannovo náměstí).
-    // Took over the card of the same slug (and its cover).
+    // Took over the card of the same slug (and its cover). Sozanský's 68/69 memorial and the
+    // Réva and Sitting Girl statues joined on 2026-12-18 (user's call).
     members: [
       'national-museum', 'nova-budova-narodniho-muzea', 'pomnik-sv-vaclava', 'pamatnik-palacha-zajice', 'kvetinovy-dum',
       'muzeum-studene-valky', 'palac-fenix', 'hotel-evropa-1783748217364', 'palac-knih-luxor', 'czech-bank-palace-ligna-palace-1783753023641',
@@ -189,6 +190,7 @@ export const PACKS = [
     // over the card of the same slug (and its cover).
     members: [
       'museum-kampa-1782563427306', 'liechtenstein-palace-on-kampa-1782495483416', 'werichova-vila', 'miminka-kampa', 'certovka',
+      'pomnik-obeti-okupace-1968-1969', 'socha-reva-kampa', 'socha-sedici-divka-kampa',
     ],
   }),
   pack({

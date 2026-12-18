@@ -48130,6 +48130,137 @@ Das leere Gebäude wurde 2013 unter Denkmalschutz gestellt. Die Stadt kaufte es 
       de: "Der Burgwall Zámka liegt auf einem felsigen Sporn über der Moldau am nordwestlichen Rand von Bohnice, und mehrere tausend Jahre lang kamen die Menschen immer wieder zu dem Schluss, dass dies der perfekte Wohnort sei, bis jemand ihn niederbrannte. Geblieben sind eine schwache Welle im Gras, ein zwei Meter hoher Wall und ein steiler Abhang zum Fluss.\n\nDie ältesten Siedlungsspuren stammen aus dem mittleren Äneolithikum, vor rund fünftausend Jahren, und gehören zur Řivnáč-Kultur. Menschen der Knovízer Kultur hinterließen hier in der Bronzezeit ihre Keramik, in der Hallstattzeit kamen wieder Siedler, und die letzten Bewohner lebten hier im Frühmittelalter. Befestigt worden sein kann der Sporn in jeder dieser Epochen, doch die erhaltenen Wälle entstanden um die Wende vom 8. zum 9. Jahrhundert: auf der Nordseite zwei Holzwände mit dazwischen gepackten Lagen aus Lehm und Stein, dazu ein Querwall über die schmale Landenge im Osten, den einzigen bequemen Zugang. Gegen Ende des 9. Jahrhunderts ließ ein Brand die Nordmauer nach innen stürzen, und der Burgwall wurde wohl nie wieder aufgebaut. Auf der Westseite fanden die Ausgräber außerdem eine in den nackten Fels gehauene Rinne von vierzehn Metern Länge, vermutlich für eine Palisade, nur weiß niemand, aus welcher Zeit.\n\nDie ersten Grabungen unternahm Václav Krolmus zwischen 1849 und 1854, später arbeiteten hier Archäologen wie Josef Ladislav Píč und Rudolf Turek; ein Steinbruch fraß in der Zwischenzeit einen Teil der Anlage weg. Der Burgwall ist ein geschütztes Kulturdenkmal, und seine West- und Südhänge gehören zum 1982 ausgewiesenen Naturdenkmal Zámky, wo auf proterozoischem Gestein die Böhmische Kuhschelle und andere wärmeliebende Pflanzen wachsen.\n\n🎁 Bonus: Die frühmittelalterlichen Wälle standen etwa hundert Jahre, bevor das Feuer kam. Die Plattenbausiedlung ein paar Schritte weiter steht seit etwa der Hälfte dieser Zeit, sie hat also noch einiges aufzuholen.",
     },
   },
+  {
+    // Jiří Sozanský's bronze group "68/69" on the embankment by Museum Kampa,
+    // unveiled 21 August 2024 (2026-12-18, user's call and coordinates); joins
+    // the Kampa pack. Solemn tone, no humorous opening.
+    name: 'Memorial to the Victims of the Soviet Occupation and August 1969',
+    slug: 'pomnik-obeti-okupace-1968-1969',
+    localizedNames: { cz: 'Pomník obětí sovětské okupace a srpna 1969', zh: '苏联占领及1969年8月遇难者纪念碑', de: 'Denkmal für die Opfer der sowjetischen Besatzung und des August 1969' },
+    labels: ['monument', 'sculpture', 'communism'],
+    district: 'Praha 1',
+    quarter: 'Malá Strana',
+    coordinates: { lat: 50.08343284529077, lng: 14.408553351454495 },
+    rarity: 'rare',
+    description: {
+      en: `On the embankment beside Museum Kampa stand two dark bronze forms by the sculptor Jiří Sozanský. They remember the people killed when the armies of the Warsaw Pact invaded Czechoslovakia in August 1968, and those who died a year later, when Czechs protesting on the first anniversary were shot down in the streets.
+
+The tall figure is, in Sozanský's words, the body of the nation cut through by the invasion. Into the bronze he worked a piece of tank track, and on it are the names of the people who died in 1968: fifty-eight on the first day alone, well over a hundred by the end of the year. The second form bristles with spikes, and they stand for the six lives lost in August 1969. That time the shots came not from Soviet soldiers but from the country's own police and People's Militia, sent to crush the anniversary demonstrations.
+
+Sozanský made the memorial at his own expense. He said it came out of pure anger that more than thirty years after 1989 there was still no monument naming all the victims of the occupation, and called it a first step towards ending a shameful silence. The group was first shown in 2023 at the Army Museum in Žižkov, in an exhibition for the invasion's 55th anniversary, and was unveiled here on Kampa on 21 August 2024, in front of several hundred people.
+
+🎁 Bonus: Every year on 21 August, the anniversary of the invasion, people gather at the memorial to read the names and lay flowers.`,
+      cz: `Na nábřeží u Musea Kampa stojí dva tmavé bronzové tvary od sochaře Jiřího Sozanského. Připomínají lidi, kteří zahynuli, když v srpnu 1968 vtrhla do Československa vojska Varšavské smlouvy, i ty, kteří zemřeli o rok později, když lidé protestující v den prvního výročí padli na ulicích pod palbou.
+
+Vysoká postava je podle Sozanského slovy tělo národa rozťaté invazí. Do bronzu zapracoval kus tankového pásu a nese jména lidí, kteří zemřeli roku 1968: jen první den jich bylo padesát osm, do konce roku přes sto. Druhý tvar se ježí hroty a ty znamenají šest životů ztracených v srpnu 1969. Tehdy už nestříleli sovětští vojáci, ale vlastní policie a Lidové milice, poslané rozehnat výroční demonstrace.
+
+Sozanský pomník vytvořil z vlastních prostředků. Podle svých slov ho udělal z čirého naštvání, že ani přes třicet let po roce 1989 neexistuje pomník se jmény všech obětí okupace, a nazval ho prvním krokem k ukončení ostudného mlčení. Sousoší bylo poprvé vystaveno roku 2023 v Armádním muzeu na Žižkově na výstavě k 55. výročí invaze a tady na Kampě bylo odhaleno 21. srpna 2024 před několika stovkami lidí.
+
+🎁 Bonus: Každý rok 21. srpna, v den výročí invaze, se u pomníku lidé scházejí, čtou jména obětí a kladou květiny.`,
+      zh: `在坎帕美术馆旁边的河岸上，立着两件深色的青铜作品，出自雕塑家伊日·索赞斯基之手。它们纪念的是1968年8月华沙条约组织军队入侵捷克斯洛伐克时遇难的人，以及一年后在一周年抗议中倒在街头枪口下的人。
+
+那座高高的人形，用索赞斯基的话说，是被入侵劈开的民族之躯。他在青铜里嵌进了一截坦克履带，上面刻着1968年遇难者的名字：仅入侵第一天就有五十八人，到年底已超过一百人。另一件作品上竖满尖刺，代表1969年8月失去的六条生命。那一次开枪的已经不是苏联士兵，而是这个国家自己的警察和人民民兵，他们奉命镇压周年示威。
+
+索赞斯基是自掏腰包做的这座纪念碑。他说，创作它纯粹出于愤怒：1989年过去三十多年了，竟然还没有一座刻着所有占领遇难者名字的纪念碑。他称它是结束这段可耻沉默的第一步。这组雕塑2023年先在日什科夫的军事博物馆展出，那是入侵五十五周年的纪念展；2024年8月21日，它在坎帕这里揭幕，几百人到场。
+
+🎁 彩蛋：每年8月21日，也就是入侵的纪念日，人们都会聚到纪念碑前，念出遇难者的名字，献上鲜花。`,
+      de: `Am Ufer neben dem Museum Kampa stehen zwei dunkle Bronzeformen des Bildhauers Jiří Sozanský. Sie erinnern an die Menschen, die getötet wurden, als die Armeen des Warschauer Pakts im August 1968 in die Tschechoslowakei einmarschierten, und an jene, die ein Jahr später starben, als Demonstranten am ersten Jahrestag auf den Straßen niedergeschossen wurden.
+
+Die hohe Figur ist, mit Sozanskýs Worten, der Körper der Nation, von der Invasion zerschlagen. In die Bronze hat er ein Stück Panzerkette eingearbeitet, und auf ihr stehen die Namen der Menschen, die 1968 starben: achtundfünfzig allein am ersten Tag, weit über hundert bis zum Jahresende. Die zweite Form starrt vor Spitzen, und sie stehen für die sechs Leben, die im August 1969 verloren gingen. Damals schossen nicht mehr sowjetische Soldaten, sondern die eigene Polizei und die Volksmiliz, ausgeschickt, um die Demonstrationen zum Jahrestag niederzuschlagen.
+
+Sozanský schuf das Denkmal auf eigene Kosten. Er sagte, es sei aus reiner Wut entstanden, dass es über dreißig Jahre nach 1989 noch immer kein Denkmal mit den Namen aller Opfer der Besatzung gab, und nannte es einen ersten Schritt, ein beschämendes Schweigen zu beenden. Die Gruppe wurde 2023 zuerst im Armeemuseum in Žižkov gezeigt, in einer Ausstellung zum 55. Jahrestag der Invasion, und am 21. August 2024 hier auf Kampa vor mehreren hundert Menschen enthüllt.
+
+🎁 Bonus: Jedes Jahr am 21. August, dem Jahrestag der Invasion, versammeln sich hier Menschen, lesen die Namen vor und legen Blumen nieder.`,
+    },
+  },
+  {
+    // Karla Vobišová-Žáková's marble "Réva" (Girl with Grapes) in Kampa Park,
+    // 1960 (2026-12-18, user's call and coordinates); joins the Kampa pack.
+    name: 'Vine (Girl with Grapes)',
+    slug: 'socha-reva-kampa',
+    localizedNames: { cz: 'Socha Réva', zh: '葡萄藤（捧葡萄的少女）', de: 'Weinrebe (Mädchen mit Trauben)' },
+    labels: ['sculpture'],
+    district: 'Praha 1',
+    quarter: 'Malá Strana',
+    coordinates: { lat: 50.08484774755892, lng: 14.40869390975906 },
+    rarity: 'common',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/R%C3%A9va_(sculpture)',
+    description: {
+      en: `In Kampa Park a white marble girl stands among the trees with a bunch of grapes, and she has been holding it since 1960 without anyone offering to take it off her hands. The statue is called Réva, "the vine", though most people simply know her as the girl with the grapes.
+
+She is almost life-size, carved in Carrara marble and set on a sandstone pedestal, and she is the work of Karla Vobišová-Žáková, who is often called the first Czech woman to make a profession of sculpture. Born in 1887 in Kunžak in southern Bohemia, she trained at the stonemasons' school in Hořice and the School of Applied Arts in Prague, then went abroad to Munich, Vienna and Paris, where she studied under Antoine Bourdelle in the early 1920s. Back home she made memorials to the fallen of the First World War and portraits, and married a fellow sculptor, Josef Žák.
+
+Réva was one of her last works: it went up in the park in 1960, and she died the following year. Since 1964 the statue has been a protected cultural monument in its own right, and it was last restored in 1997.
+
+🎁 Bonus: Another of her works stands not far away, across the river on Charles Square: the monument to the writer Eliška Krásnohorská. It was finished in 1931 but had to wait until 1937 to be unveiled.`,
+      cz: `V parku Kampa stojí mezi stromy bílá mramorová dívka se střapcem hroznů a drží ho už od roku 1960, aniž by jí ho kdo nabídl podržet. Socha se jmenuje Réva, ale většina lidí ji zná prostě jako dívku s hrozny.
+
+Je skoro v životní velikosti, vytesaná z kararského mramoru a postavená na pískovcovém podstavci, a vytvořila ji Karla Vobišová-Žáková, o níž se často říká, že byla první českou profesionální sochařkou. Narodila se roku 1887 v Kunžaku na jihu Čech, vyučila se na sochařsko-kamenické škole v Hořicích, studovala na Uměleckoprůmyslové škole v Praze a pak odešla do Mnichova, Vídně a Paříže, kde se počátkem 20. let učila u Antoina Bourdella. Doma pak dělala pomníky padlým v první světové válce a portréty a vzala si sochaře Josefa Žáka.
+
+Réva patří k jejím posledním dílům: v parku ji postavili roku 1960 a sochařka zemřela o rok později. Od roku 1964 je socha samostatnou kulturní památkou a naposledy byla restaurována roku 1997.
+
+🎁 Bonus: Další její dílo stojí kousek odtud, za řekou na Karlově náměstí: pomník spisovatelky Elišky Krásnohorské. Hotový byl už roku 1931, ale na odhalení musel čekat až do roku 1937.`,
+      zh: `坎帕公园的树丛间站着一位白色大理石少女，手里捧着一串葡萄。她从1960年就这么捧着，至今也没人提出帮她拿一下。这座雕像名叫“葡萄藤”，不过大多数人只管她叫捧葡萄的姑娘。
+
+她差不多和真人一样高，用卡拉拉大理石雕成，立在砂岩底座上，作者是卡尔拉·沃比索娃-扎科娃，人们常说她是捷克第一位以雕塑为职业的女性。她1887年生于南波希米亚的昆扎克，先在霍日采的石雕学校学艺，又进了布拉格的工艺美术学校，之后去了慕尼黑、维也纳和巴黎，20年代初在巴黎师从安托万·布德尔。回国后，她做过一战阵亡者纪念碑和肖像，还嫁给了同为雕塑家的约瑟夫·扎克。
+
+“葡萄藤”是她最后的作品之一：1960年立进公园，第二年她就去世了。1964年起，这座雕像单独列为受保护的文物，最近一次修复是在1997年。
+
+🎁 彩蛋：她的另一件作品就在不远处，过了河，在查理广场上：女作家埃丽什卡·克拉斯诺霍尔斯卡的纪念像。它1931年就完成了，却一直等到1937年才揭幕。`,
+      de: `Im Kampa-Park steht zwischen den Bäumen ein weißes Marmormädchen mit einer Weintraube, und sie hält sie seit 1960, ohne dass ihr jemand angeboten hätte, sie ihr einmal abzunehmen. Die Statue heißt Réva, „die Weinrebe“, doch die meisten kennen sie einfach als das Mädchen mit den Trauben.
+
+Sie ist fast lebensgroß, aus Carrara-Marmor gehauen und auf einen Sandsteinsockel gestellt, und sie ist das Werk von Karla Vobišová-Žáková, die oft als erste Tschechin gilt, die die Bildhauerei zum Beruf machte. 1887 in Kunžak in Südböhmen geboren, lernte sie an der Steinmetzschule in Hořice und der Kunstgewerbeschule in Prag und ging dann nach München, Wien und Paris, wo sie Anfang der 1920er-Jahre bei Antoine Bourdelle studierte. Zu Hause schuf sie Denkmäler für die Gefallenen des Ersten Weltkriegs und Porträts und heiratete einen Bildhauerkollegen, Josef Žák.
+
+Réva gehört zu ihren letzten Werken: Sie wurde 1960 im Park aufgestellt, und die Bildhauerin starb im Jahr darauf. Seit 1964 ist die Statue ein eigenes geschütztes Kulturdenkmal, zuletzt restauriert wurde sie 1997.
+
+🎁 Bonus: Ein weiteres ihrer Werke steht nicht weit entfernt, jenseits des Flusses auf dem Karlsplatz: das Denkmal der Schriftstellerin Eliška Krásnohorská. Es war schon 1931 fertig, musste aber bis 1937 auf seine Enthüllung warten.`,
+    },
+  },
+  {
+    // Jan Hána's sandstone "Sedící dívka" (Jarmila) on the path between Sova's
+    // Mills and the Čertovka (2026-12-18, user's call and coordinates); joins
+    // the Kampa pack. Dates disagree between sources (1958 / 1959–63), so the
+    // text says "around 1960".
+    name: 'Sitting Girl (Jarmila)',
+    slug: 'socha-sedici-divka-kampa',
+    localizedNames: { cz: 'Socha sedící dívky', zh: '坐着的少女（雅尔米拉）', de: 'Sitzendes Mädchen (Jarmila)' },
+    labels: ['sculpture'],
+    district: 'Praha 1',
+    quarter: 'Malá Strana',
+    coordinates: { lat: 50.083612143566285, lng: 14.407560870474608 },
+    rarity: 'common',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Sed%C3%ADc%C3%AD_d%C3%ADvka',
+    description: {
+      en: `On the path between Sova's Mills and the Čertovka, a slender stone girl sits on a rock with nothing on and nowhere to be. She looks as if she is waiting for someone, and in a sense she is: people call her Jarmila, after a girl in a poem whose lover never turned up.
+
+The statue is the work of Jan Hána, a sculptor born in 1927 near Bechyně who studied at the Academy of Fine Arts in Prague under Karel Pokorný and went on to become its rector in the 1980s. He designed the figure at the end of the 1950s and carved it around 1960 in sandstone: a nude a little under life-size, on a low block of a plinth. Hána had loved Karel Hynek Mácha's Máj since he was young, the long Romantic poem every Czech learns at school, and its Jarmila, who sits by the lake at night waiting for Vilém, gave the girl her nickname. Vilém does not come: he is in prison, about to be executed for killing his own father, who had seduced her.
+
+It is a quiet spot, a little away from the crowds by the river, and the girl has paid for it: she has collected her share of scratches and scribbles over the decades.
+
+🎁 Bonus: Máj opens on "a late evening, the first of May", and every 1 May couples go up Petřín to Mácha's statue to kiss under a blossoming tree. Jarmila has had a longer wait.`,
+      cz: `Na cestě mezi Sovovými mlýny a Čertovkou sedí na kameni štíhlá kamenná dívka, nic na sobě a nikam nespěchá. Vypadá, jako by na někoho čekala, a svým způsobem to tak je: lidé jí říkají Jarmila, podle dívky z básně, za kterou milý nikdy nepřišel.
+
+Socha je dílem Jana Hány, sochaře narozeného roku 1927 u Bechyně, který studoval na Akademii výtvarných umění v Praze u Karla Pokorného a v 80. letech se stal jejím rektorem. Navrhl ji koncem 50. let a kolem roku 1960 ji vytesal z pískovce: akt o něco menší než v životní velikosti, na nízkém kvádrovém soklu. Hána od mládí miloval Máchův Máj a jeho Jarmila, která v noci sedí u jezera a čeká na Viléma, dala dívce přezdívku. Vilém nepřijde: sedí ve vězení a čeká na popravu, protože zabil vlastního otce, který ji svedl.
+
+Je to tiché místo, kousek stranou od davů u řeky, a dívka za to zaplatila: za ta desetiletí si odnesla svůj díl škrábanců a čmáranic.
+
+🎁 Bonus: Máj začíná „pozdním večerem, prvním májem“ a každého 1. května chodí páry na Petřín k Máchově soše, aby se políbily pod rozkvetlým stromem. Jarmila čeká o dost déle.`,
+      zh: `在索瓦磨坊和魔鬼溪之间的小路上，一个苗条的石头姑娘坐在一块石头上，一丝不挂，也不赶时间。她看上去像在等人，某种意义上也确实如此：人们叫她雅尔米拉，那是一首诗里的姑娘，她的心上人始终没有来。
+
+雕像出自扬·哈纳之手。他1927年生于贝赫涅附近，在布拉格美术学院师从卡雷尔·波科尔尼，80年代当上了这所学院的院长。50年代末他设计了这尊像，1960年前后用砂岩雕成：一尊比真人略小的裸体像，坐在一块低矮的方石底座上。哈纳从年轻时就爱读卡雷尔·希内克·马哈的长诗《五月》，那是每个捷克人在学校都要读的浪漫主义名篇。诗里的雅尔米拉夜里坐在湖边等维莱姆，这尊像的外号就是从她来的。维莱姆不会来了：他正关在牢里等着处决，因为他杀了自己的父亲，而那个人诱骗过雅尔米拉。
+
+这里很安静，离河边的人潮有一小段距离，姑娘也为此付出了代价：几十年下来，她身上添了不少划痕和涂鸦。
+
+🎁 彩蛋：《五月》开篇写的是“深夜，五月一日”。每年5月1日，情侣们都会登上佩特任山，到马哈的雕像前，在开花的树下接吻。雅尔米拉等得可久多了。`,
+      de: `Auf dem Weg zwischen den Sova-Mühlen und der Čertovka sitzt ein schlankes Mädchen aus Stein auf einem Felsen, ohne etwas an und ohne Eile. Sie sieht aus, als warte sie auf jemanden, und in gewissem Sinn tut sie das auch: Man nennt sie Jarmila, nach einem Mädchen in einem Gedicht, zu dem der Geliebte nie kam.
+
+Die Statue ist ein Werk von Jan Hána, einem 1927 bei Bechyně geborenen Bildhauer, der an der Akademie der Bildenden Künste in Prag bei Karel Pokorný studierte und in den 1980er-Jahren ihr Rektor wurde. Er entwarf die Figur Ende der 1950er-Jahre und hieb sie um 1960 aus Sandstein: ein Akt, etwas kleiner als lebensgroß, auf einem niedrigen Blocksockel. Hána liebte seit seiner Jugend Karel Hynek Máchas „Mai“, das lange romantische Gedicht, das jedes tschechische Schulkind lernt, und dessen Jarmila, die nachts am See sitzt und auf Vilém wartet, gab dem Mädchen ihren Spitznamen. Vilém kommt nicht: Er sitzt im Kerker und wartet auf die Hinrichtung, weil er den eigenen Vater erschlagen hat, der sie verführt hatte.
+
+Es ist ein stiller Ort, ein wenig abseits vom Gedränge am Fluss, und das Mädchen hat dafür bezahlt: Über die Jahrzehnte hat sie ihren Teil an Kratzern und Kritzeleien abbekommen.
+
+🎁 Bonus: Der „Mai“ beginnt mit „Spät abends, am ersten Mai“, und jedes Jahr am 1. Mai gehen Paare auf den Petřín zu Máchas Statue, um sich unter einem blühenden Baum zu küssen. Jarmila wartet schon deutlich länger.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

@@ -1327,6 +1327,57 @@ html:not([data-lang="zh"]) :is(#root, body) .map-page .map-ach__name {
 }
 html:not([data-lang="zh"]) :is(#root, body) .loc-card__name { font-weight: 700; }
 
+/* EN/CZ/DE: the label plaque, rarity and distance are engraved Cinzel capitals,
+   all one height (2026-12-19, user's pick over Cormorant SC and Alegreya SC);
+   the Czech line keeps the reading font. The plaque's letters are pressed in
+   (dark edge above, faint light edge below) and the plaque is bevelled; all
+   static. utils/fitLabels.js shrinks a long label and, past its smallest
+   one-line size, breaks it onto two lines, so nothing is ever cut off. */
+html:not([data-lang="zh"]) :is(#root, body) .loc-card :is(.label-pill-sm, .loc-card__xp, .loc-card__dist) {
+  font-family: "Cinzel", serif !important;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+html:not([data-lang="zh"]) :is(#root, body) .loc-card .label-pill-sm {
+  font-size: 14px;
+  letter-spacing: 0.03em;
+  text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.5), 0 1px 0 rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.35),
+    inset 0 0 6px rgba(0, 0, 0, 0.18),
+    var(--pill-edge, 0 0 0 0 transparent);
+}
+html:not([data-lang="zh"]) :is(#root, body) .loc-card :is(.loc-card__xp, .loc-card__dist) {
+  font-size: 13px;
+  letter-spacing: 0.06em;
+}
+/* Two lines when one won't fit (set by fitLabels.js). */
+html:not([data-lang="zh"]) :is(#root, body) .loc-card .label-pill-sm.label-pill-sm--two {
+  white-space: normal;
+  line-height: 1.1;
+  letter-spacing: 0;
+  padding: 0 6px;
+}
+@media (max-width: 600px) {
+  html:not([data-lang="zh"]) :is(#root, body) .loc-card :is(.loc-card__xp, .loc-card__dist) {
+    font-size: 11px;
+    letter-spacing: 0.03em;
+  }
+}
+/* A row that doesn't fit drops its letter spacing first (fitLabels.js). */
+html:not([data-lang="zh"]) :is(#root, body) .loc-card .loc-card__footer--tight :is(.loc-card__xp, .loc-card__dist) {
+  letter-spacing: 0;
+}
+/* Still too wide at the smallest size: rarity above, distance below. */
+html:not([data-lang="zh"]) :is(#root, body) .loc-card .loc-card__footer--wrap {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0;
+  line-height: 1.15;
+}
+
 /* EN/CZ side column: names in Palatino, like cards and achievements; controls and content stay in the reading font. */
 html:not([data-lang="zh"]) #root .explore-side .explore-applied__name,
 html:not([data-lang="zh"]) #root .explore-side .explore-next__name {

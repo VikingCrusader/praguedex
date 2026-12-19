@@ -64,11 +64,25 @@ function LocationCard({ location, onClick, distance, nearby = false, showcase = 
   useLayoutEffect(() => {
     const el = labelRef.current;
     if (!el) return;
-    if (lang === 'zh') { el.style.fontSize = ''; return; }
+    if (lang === 'zh') { el.style.fontSize = ''; el.classList.remove('label-pill-sm--two'); return; }
     // Fitted with every other card at once (utils/fitLabels.js), on mount, on a
     // resize and once web fonts have loaded.
     return watchLabelFit(el);
   }, [firstLabel, lang, showLabel]);
+
+  // The rarity and distance row, refitted when the distance text changes too.
+  const footerRef = useRef(null);
+  const distText = distance != null ? formatDistance(distance) : '';
+  useLayoutEffect(() => {
+    const el = footerRef.current;
+    if (!el) return;
+    if (lang === 'zh') {
+      el.classList.remove('loc-card__footer--tight');
+      for (const p of el.querySelectorAll('.loc-card__xp, .loc-card__dist')) p.style.fontSize = '';
+      return;
+    }
+    return watchLabelFit(el);
+  }, [lang, rarity, distText, unlocked, flipping]);
 
   return (
     <>
@@ -168,13 +182,13 @@ function LocationCard({ location, onClick, distance, nearby = false, showcase = 
             </span>
           </div>
         )}
-        <div className="loc-card__footer">
+        <div className="loc-card__footer" ref={footerRef}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 5 }}>
             <div className="loc-card__xp" style={{ color: RARITY_VAR[rarity] }}>
               {convert(RARITY_LABEL[lang]?.[rarity] ?? rarity)}
             </div>
           </div>
-          {distance != null && <div className="loc-card__dist" style={{ color: RARITY_VAR[rarity] }}>{formatDistance(distance)}</div>}
+          {distance != null && <div className="loc-card__dist" style={{ color: RARITY_VAR[rarity] }}>{distText}</div>}
         </div>
       </div>
       </>)}

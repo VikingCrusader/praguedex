@@ -212,16 +212,15 @@
      cream, its only motion the glow breathing round the label. */
   /* Amethyst (2026-11-15, user: name it amethyst, change as little as
      possible): a plain deep violet with no texture (a silk tile, since deleted,
-     read as cloth, and a generated stone tile looked like jade's), and the
-     whole card is one step-cut stone, three chamfered
-     rectangles one inside the other (a scattered set of facets came first
-     and read as messy), its bevels a shade lighter on the top and left and
-     darker on the bottom and right, plus three tiny glints. Static. */
+     read as cloth, and a generated stone tile looked like jade's), lit softly
+     from inside: lighter toward the upper left, deeper at the edges. Static.
+     A step cut (three chamfered rectangles with bevels and three tiny
+     glints) was its surface until 2026-12-19, when the user dropped the
+     facet lines; a passing diagonal sheen and the plain colour were tried
+     against this the same day. */
   --sheen:
-    radial-gradient(circle 1.6px at 21% 81%, rgba(255, 240, 255, 0.85), rgba(255, 240, 255, 0) 100%),
-    radial-gradient(circle 1.2px at 83% 66%, rgba(255, 240, 255, 0.7), rgba(255, 240, 255, 0) 100%),
-    radial-gradient(circle 1.2px at 64% 93%, rgba(255, 240, 255, 0.6), rgba(255, 240, 255, 0) 100%),
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 140' preserveAspectRatio='none'%3E%3Cpolygon points='11.5,2.5 88.5,2.5 76,17 24,17' fill='rgb(255,235,255)' fill-opacity='0.07'/%3E%3Cpolygon points='88.5,2.5 97.5,11.5 83,24 76,17' fill='rgb(255,235,255)' fill-opacity='0.03'/%3E%3Cpolygon points='97.5,11.5 97.5,128.5 83,116 83,24' fill='rgb(10,0,25)' fill-opacity='0.07'/%3E%3Cpolygon points='97.5,128.5 88.5,137.5 76,123 83,116' fill='rgb(10,0,25)' fill-opacity='0.11'/%3E%3Cpolygon points='88.5,137.5 11.5,137.5 24,123 76,123' fill='rgb(10,0,25)' fill-opacity='0.11'/%3E%3Cpolygon points='11.5,137.5 2.5,128.5 17,116 24,123' fill='rgb(10,0,25)' fill-opacity='0.04'/%3E%3Cpolygon points='2.5,128.5 2.5,11.5 17,24 17,116' fill='rgb(255,235,255)' fill-opacity='0.04'/%3E%3Cpolygon points='2.5,11.5 11.5,2.5 24,17 17,24' fill='rgb(255,235,255)' fill-opacity='0.09'/%3E%3Cpolygon points='17,9 83,9 91,17 91,123 83,131 17,131 9,123 9,17' fill='none' stroke='rgb(235,215,255)' stroke-opacity='0.13' stroke-width='0.5' vector-effect='non-scaling-stroke'/%3E%3Cpolygon points='24,17 76,17 83,24 83,116 76,123 24,123 17,116 17,24' fill='none' stroke='rgb(235,215,255)' stroke-opacity='0.16' stroke-width='0.5' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+    radial-gradient(ellipse 95% 60% at 28% 18%, rgba(196, 150, 255, 0.22), rgba(196, 150, 255, 0) 70%),
+    radial-gradient(ellipse 80% 75% at 50% 50%, rgba(20, 0, 45, 0) 55%, rgba(20, 0, 45, 0.38) 100%);
   --panel: #3a2363;
   --ink: #f3ecfa;
   --ink-soft: #c9b8e3;

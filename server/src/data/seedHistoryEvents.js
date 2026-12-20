@@ -34118,34 +34118,40 @@ export const historyEvents = [
     "year": {
       "en": "1649–1652",
       "cz": "1649–1652",
-      "zh": "1649年－1652年"
+      "zh": "1649年－1652年",
+      "de": "1649–1652"
     },
     "title": {
       "en": "The Column on the Square",
       "cz": "Sloup na náměstí",
-      "zh": "广场上的柱子"
+      "zh": "广场上的柱子",
+      "de": "Die Säule auf dem Ring"
     },
     "hookLine": {
       "en": "The war was over, and in the middle of the Old Town Square a column went up to say thank you on the whole city's behalf.",
       "cz": "Válka skončila a uprostřed Staroměstského náměstí vyrostl sloup, který za celé město řekl děkuji.",
-      "zh": "仗打完了，老城广场正中间立起了一根柱子，替全城说了声谢谢。"
+      "zh": "仗打完了，老城广场正中间立起了一根柱子，替全城说了声谢谢。",
+      "de": "Der Krieg war vorbei, und mitten auf dem Altstädter Ring wuchs eine Säule empor, um im Namen der ganzen Stadt Danke zu sagen."
     },
     "summary": {
       "en": "At the end of September 1649 the last Swedish soldiers marched out of the Lesser Town. Fourteen months had passed since the night they came over the wall. Prague belonged to itself again, more or less.\n\nThe next year Emperor Ferdinand III ordered a column for the very middle of the Old Town Square, to thank the Virgin for saving the city. In the autumn of 1650 the stone shaft went up, some sixteen metres tall, with a gilded Virgin on top carved by the Prague sculptor Jan Jiří Bendl.\n\nPrague was not the first to get one. Twelve years earlier Maximilian of Bavaria, the same Maximilian who had stood on the emperor's side at [[link:two-hours-1620]]White Mountain[[/link]], had put up a column like it in Munich, in thanks that his capital had come through the war. Ferdinand III copied it in Vienna, and now Prague had one too.\n\nThe spot was not chosen at random. Eighteen years earlier, while [[link:the-saxons-come-1631]]the Saxons held Prague[[/link]], one of their commanders took a relief of the Virgin looted from Stará Boleslav, revered by Catholics as the Palladium of Bohemia, and put it on show in the Old Town Square; it is said he nailed it to a chair facing the gallows. The column now stood on the spot of that insult. The scaffold of the [[link:twenty-seven-1621]]twenty-seven[[/link]] had stood not far away.\n\nOn the base was a Latin inscription. At first sight its capital letters look scattered at random, but that was deliberate: add them up as Roman numerals and they come to 1650. The column's year was hidden in its own words.\n\n[[quote:0]]\n\nAt the four corners of the base, four angels fought devils and a dragon, standing for wisdom, justice, courage and temperance. Under the Virgin's own feet lay a defeated devil. In the Catholic thinking of the time, the evil trampled there included heresy. [[b]]The column thanked the Virgin for saving the city, and in Prague everyone knew who the heretics were.[[/b]]\n\nOn 13 July 1652 Ferdinand III came to Prague himself to watch the column consecrated by Cardinal Harrach, the same man who had [[link:no-more-elected-kings-1627]]crowned him King of Bohemia[[/link]] twenty-five years before. There was a Mass and a procession, and the townspeople knelt and crossed themselves as expected.\n\nNobody had asked them whether they wanted a column. There was no need: anyone likely to object had long since either converted or left.\n\nThe column had one more use. At true noon on a sunny day its shadow fell on a line in the paving, later called the Prague meridian. When the shadow touched the line it was noon, and the city's clocks were set by it. [[b]]From then on, Prague even had to ask the column what time it was.[[/b]]\n\nThe column stood on the square for two hundred and sixty-eight years.\n\nLater Czechs had a name for the long stretch of years after it went up: the Darkness.",
       "cz": "Na konci září 1649 odtáhli z Malé Strany poslední švédští vojáci. Od noci, kdy přelezli hradby, uběhlo čtrnáct měsíců. Praha zase patřila sama sobě, aspoň tak napůl.\n\nPříští rok dal císař Ferdinand III. postavit uprostřed Staroměstského náměstí sloup jako díky Panně Marii za záchranu města. Na podzim 1650 se vztyčil kamenný dřík, asi šestnáct metrů vysoký, a na jeho vrcholu pozlacená Panna Maria od pražského sochaře Jana Jiřího Bendla.\n\nPraha nebyla první. O dvanáct let dřív postavil podobný sloup v Mnichově Maxmilián Bavorský, tentýž, který stál na císařově straně na [[link:two-hours-1620]]Bílé hoře[[/link]], jako díky za to, že jeho sídelní město přečkalo válku. Ferdinand III. ho napodobil ve Vídni a teď měla svůj sloup i Praha.\n\nAni místo nebylo vybráno náhodou. Před osmnácti lety, když [[link:the-saxons-come-1631]]Prahu drželi Sasové[[/link]], vystavil jeden z jejich velitelů na Staroměstském náměstí reliéf Panny Marie uloupený ze Staré Boleslavi, který katolíci uctívali jako Palladium země české; prý ho přibil na židli naproti šibenici. Sloup teď stál na místě té potupy. A popraviště [[link:twenty-seven-1621]]sedmadvaceti[[/link]] stávalo nedaleko.\n\nNa podstavci byl latinský nápis. Velká písmena v něm vypadají na první pohled jako rozházená nahodile, ale bylo to schválně: když se sečtou jako římské číslice, vyjde 1650. Rok sloupu se skrýval přímo v jeho slovech.\n\n[[quote:0]]\n\nV rozích podstavce bojovali čtyři andělé s ďábly a drakem a představovali moudrost, spravedlnost, statečnost a mírnost. I Panna Maria měla pod nohama poraženého ďábla. Podle tehdejšího katolického pojetí patřilo ke zlu, které tu leželo pošlapané, i kacířství. [[b]]Sloup děkoval Panně Marii za záchranu města, a v Praze všichni věděli, kdo jsou ti kacíři.[[/b]]\n\n13. července 1652 přijel Ferdinand III. do Prahy osobně a přihlížel, jak sloup světí kardinál Harrach, tentýž, který ho před pětadvaceti lety [[link:no-more-elected-kings-1627]]korunoval českým králem[[/link]]. Byla mše i procesí a měšťané poklekali a křižovali se, jak se patřilo.\n\nNikdo se jich neptal, jestli sloup chtějí. Nebylo třeba: kdo by mohl něco namítat, ten už dávno buď konvertoval, nebo odešel.\n\nSloup měl ještě jedno využití. Ve slunečný den v pravé poledne padal jeho stín na čáru v dlažbě, které se později začalo říkat pražský poledník. Když se stín dotkl čáry, bylo poledne, a podle něj se ve městě řídily hodiny. [[b]]Od té doby se Pražané museli i na to, kolik je hodin, ptát sloupu.[[/b]]\n\nSloup stál na náměstí dvě stě šedesát osm let.\n\nPozdější Češi pro dlouhá léta po jeho postavení našli jméno: doba temna.",
-      "zh": "1649年9月底，最后一批瑞典兵走出了小城区。从他们翻墙进城的那一夜算起，已经过去了十四个月。布拉格总算又是自己的了，至少算是吧。\n\n第二年，皇帝斐迪南三世下令，在老城广场正中间立一根柱子，感谢圣母保住了这座城。1650年秋天，十六米来高的石柱竖了起来，柱顶站着一尊镀金的圣母像，出自布拉格雕塑家扬·伊日·本德尔之手。\n\n这样的柱子，布拉格不是头一个立的。十二年前，巴伐利亚的马克西米利安就在慕尼黑立过一根，感谢他的都城熬过了战争；就是[[link:two-hours-1620]]白山之战[[/link]]时站在皇帝一边的那位。斐迪南三世照着样子，在维也纳也立了一根。现在，布拉格也有了。\n\n柱子立在哪儿，也有讲究。十八年前，[[link:the-saxons-come-1631]]萨克森人占着布拉格[[/link]]的时候，他们的一位指挥官把从旧博莱斯拉夫抢来的一块圣母浮雕拿到老城广场上示众，据说还把它钉在一把椅子上，正对着绞架。这块浮雕，天主教徒尊为“波希米亚的守护圣像”。如今，圣母柱就立在当年受辱的那块地方。离[[link:twenty-seven-1621]]二十七个人[[/link]]被处死的刑台，也不远。\n\n柱子底座上刻着一段拉丁文。乍一看大小写乱七八糟，其实是故意的：把大写字母当作罗马数字加起来，正好是1650。立柱的年份，就藏在字里。\n\n[[quote:0]]\n\n底座四角，四位天使正和魔鬼、恶龙搏斗，分别代表智慧、正义、勇气和节制。圣母自己的脚下，也踩着一个被打败的魔鬼。按那个年代天主教的说法，被踩在脚下的“恶”里，就有异端。[[b]]柱子谢的是圣母保住了这座城；可在布拉格，谁是“异端”，大家心里都清楚。[[/b]]\n\n1652年7月13日，斐迪南三世亲自来到布拉格，看着哈拉赫枢机主教为柱子祝圣。二十五年前，[[link:no-more-elected-kings-1627]]给他戴上波希米亚王冠[[/link]]的，也是这位主教。广场上有弥撒，有游行，市民们照规矩跪下，照规矩画十字。\n\n没有人问过他们想不想要这根柱子。也用不着问：会反对的人，要么早就改了宗，要么早就走了。\n\n柱子还有一个用处。晴天的正午，它的影子会落在广场地面的一道线上，这道线后来被叫作“布拉格子午线”。影子碰到线，就是正午，城里的钟就照着它对时。[[b]]从此以后，布拉格人连几点钟，都得问这根柱子。[[/b]]\n\n这根柱子在广场上一站，就是二百六十八年。\n\n后来的捷克人说起它立起来以后的那些年月，用了一个词：黑暗时代。"
+      "zh": "1649年9月底，最后一批瑞典兵走出了小城区。从他们翻墙进城的那一夜算起，已经过去了十四个月。布拉格总算又是自己的了，至少算是吧。\n\n第二年，皇帝斐迪南三世下令，在老城广场正中间立一根柱子，感谢圣母保住了这座城。1650年秋天，十六米来高的石柱竖了起来，柱顶站着一尊镀金的圣母像，出自布拉格雕塑家扬·伊日·本德尔之手。\n\n这样的柱子，布拉格不是头一个立的。十二年前，巴伐利亚的马克西米利安就在慕尼黑立过一根，感谢他的都城熬过了战争；就是[[link:two-hours-1620]]白山之战[[/link]]时站在皇帝一边的那位。斐迪南三世照着样子，在维也纳也立了一根。现在，布拉格也有了。\n\n柱子立在哪儿，也有讲究。十八年前，[[link:the-saxons-come-1631]]萨克森人占着布拉格[[/link]]的时候，他们的一位指挥官把从旧博莱斯拉夫抢来的一块圣母浮雕拿到老城广场上示众，据说还把它钉在一把椅子上，正对着绞架。这块浮雕，天主教徒尊为“波希米亚的守护圣像”。如今，圣母柱就立在当年受辱的那块地方。离[[link:twenty-seven-1621]]二十七个人[[/link]]被处死的刑台，也不远。\n\n柱子底座上刻着一段拉丁文。乍一看大小写乱七八糟，其实是故意的：把大写字母当作罗马数字加起来，正好是1650。立柱的年份，就藏在字里。\n\n[[quote:0]]\n\n底座四角，四位天使正和魔鬼、恶龙搏斗，分别代表智慧、正义、勇气和节制。圣母自己的脚下，也踩着一个被打败的魔鬼。按那个年代天主教的说法，被踩在脚下的“恶”里，就有异端。[[b]]柱子谢的是圣母保住了这座城；可在布拉格，谁是“异端”，大家心里都清楚。[[/b]]\n\n1652年7月13日，斐迪南三世亲自来到布拉格，看着哈拉赫枢机主教为柱子祝圣。二十五年前，[[link:no-more-elected-kings-1627]]给他戴上波希米亚王冠[[/link]]的，也是这位主教。广场上有弥撒，有游行，市民们照规矩跪下，照规矩画十字。\n\n没有人问过他们想不想要这根柱子。也用不着问：会反对的人，要么早就改了宗，要么早就走了。\n\n柱子还有一个用处。晴天的正午，它的影子会落在广场地面的一道线上，这道线后来被叫作“布拉格子午线”。影子碰到线，就是正午，城里的钟就照着它对时。[[b]]从此以后，布拉格人连几点钟，都得问这根柱子。[[/b]]\n\n这根柱子在广场上一站，就是二百六十八年。\n\n后来的捷克人说起它立起来以后的那些年月，用了一个词：黑暗时代。",
+      "de": "Ende September 1649 marschierten die letzten schwedischen Soldaten aus der Kleinseite ab. Vierzehn Monate waren vergangen seit der Nacht, in der sie über die Mauer gekommen waren. Prag gehörte wieder sich selbst, mehr oder weniger.\n\nIm Jahr darauf ließ Kaiser Ferdinand III. mitten auf dem Altstädter Ring eine Säule errichten, um der Jungfrau Maria für die Rettung der Stadt zu danken. Im Herbst 1650 stand der steinerne Schaft, rund sechzehn Meter hoch, oben eine vergoldete Madonna des Prager Bildhauers Jan Jiří Bendl.\n\nPrag war nicht die erste Stadt mit so einer Säule. Zwölf Jahre zuvor hatte Maximilian von Bayern, derselbe Maximilian, der am [[link:two-hours-1620]]Weißen Berg[[/link]] auf der Seite des Kaisers gestanden hatte, in München eine ganz ähnliche aufgestellt, zum Dank dafür, dass seine Hauptstadt den Krieg überstanden hatte. Ferdinand III. ahmte sie in Wien nach, und nun hatte auch Prag eine.\n\nDer Platz war nicht zufällig gewählt. Achtzehn Jahre zuvor, als [[link:the-saxons-come-1631]]die Sachsen Prag hielten[[/link]], hatte einer ihrer Befehlshaber ein aus Stará Boleslav geraubtes Marienrelief, von den Katholiken als Palladium des Landes Böhmen verehrt, auf dem Altstädter Ring zur Schau gestellt; angeblich nagelte er es an einen Stuhl, mit Blick auf den Galgen. Die Säule stand nun genau an der Stelle dieser Schmach. Das Schafott der [[link:twenty-seven-1621]]Siebenundzwanzig[[/link]] hatte nicht weit davon gestanden.\n\nAm Sockel stand eine lateinische Inschrift. Auf den ersten Blick wirken ihre Großbuchstaben wahllos verstreut, doch das war Absicht: Zählt man sie als römische Ziffern zusammen, ergeben sie 1650. Das Jahr der Säule war in ihren eigenen Worten versteckt.\n\n[[quote:0]]\n\nAn den vier Ecken des Sockels kämpften vier Engel gegen Teufel und einen Drachen; sie standen für Weisheit, Gerechtigkeit, Tapferkeit und Mäßigung. Unter den Füßen der Madonna selbst lag ein besiegter Teufel. Im katholischen Denken jener Zeit gehörte zu dem Bösen, das dort zertreten wurde, auch die Ketzerei. [[b]]Die Säule dankte der Jungfrau für die Rettung der Stadt, und in Prag wusste jeder, wer die Ketzer waren.[[/b]]\n\nAm 13. Juli 1652 kam Ferdinand III. selbst nach Prag, um zuzusehen, wie Kardinal Harrach die Säule weihte, derselbe Mann, der ihn fünfundzwanzig Jahre zuvor [[link:no-more-elected-kings-1627]]zum König von Böhmen gekrönt[[/link]] hatte. Es gab eine Messe und eine Prozession, und die Bürger knieten nieder und bekreuzigten sich, wie man es von ihnen erwartete.\n\nNiemand hatte sie gefragt, ob sie eine Säule wollten. Das war auch nicht nötig: Wer vermutlich etwas dagegen gehabt hätte, war längst konvertiert oder fortgegangen.\n\nDie Säule hatte noch einen Nutzen. Am wahren Mittag eines sonnigen Tages fiel ihr Schatten auf eine Linie im Pflaster, die später Prager Meridian genannt wurde. Berührte der Schatten die Linie, war es Mittag, und danach stellte die Stadt ihre Uhren. [[b]]Von da an musste Prag sogar die Säule fragen, wie spät es war.[[/b]]\n\nZweihundertachtundsechzig Jahre lang stand die Säule auf dem Platz.\n\nSpätere Tschechen gaben den langen Jahren, die nach ihrer Errichtung folgten, einen Namen: die Finsternis."
     },
     "quotes": [
       {
         "text": {
           "en": "VIrgInI genItrICI sIne orIgInIs Labe ConCeptæ propVgnatæ et LIberatæ VrbIs ergo Cæsar pIVs et IVstVs hanC statVaM ponIt\nTo the Virgin Mother, conceived without the stain of original sin: for the city defended and set free, the pious and just Emperor raises this statue.",
           "cz": "VIrgInI genItrICI sIne orIgInIs Labe ConCeptæ propVgnatæ et LIberatæ VrbIs ergo Cæsar pIVs et IVstVs hanC statVaM ponIt\nPanně Rodičce bez poskvrny prvotního hříchu počaté, za obhájené a osvobozené město staví tuto sochu císař zbožný a spravedlivý.",
-          "zh": "VIrgInI genItrICI sIne orIgInIs Labe ConCeptæ propVgnatæ et LIberatæ VrbIs ergo Cæsar pIVs et IVstVs hanC statVaM ponIt\n献给无染原罪而受孕的童贞圣母：为这座城得以守住、得以解救，虔诚而公正的皇帝立此像。"
+          "zh": "VIrgInI genItrICI sIne orIgInIs Labe ConCeptæ propVgnatæ et LIberatæ VrbIs ergo Cæsar pIVs et IVstVs hanC statVaM ponIt\n献给无染原罪而受孕的童贞圣母：为这座城得以守住、得以解救，虔诚而公正的皇帝立此像。",
+          "de": "VIrgInI genItrICI sIne orIgInIs Labe ConCeptæ propVgnatæ et LIberatæ VrbIs ergo Cæsar pIVs et IVstVs hanC statVaM ponIt\nDer jungfräulichen Mutter, ohne Makel der Erbsünde empfangen: für die verteidigte und befreite Stadt errichtet der fromme und gerechte Kaiser diese Statue."
         },
         "attribution": {
           "en": "Inscription on the base of the Marian column, Old Town Square, 1650",
           "cz": "Nápis na podstavci mariánského sloupu na Staroměstském náměstí, 1650",
-          "zh": "老城广场圣母柱底座上的铭文，1650年"
+          "zh": "老城广场圣母柱底座上的铭文，1650年",
+          "de": "Inschrift am Sockel der Mariensäule, Altstädter Ring, 1650"
         }
       }
     ],
@@ -34156,6 +34162,7 @@ export const historyEvents = [
           en: "Where the column went up, in the very middle of the square, to say thank you on the whole city's behalf.",
           cz: "Kde vyrostl sloup, přesně uprostřed náměstí, aby poděkoval za celé město.",
           zh: "圣母柱就立在这里，广场的正中央，代表全城说一声谢谢。",
+          de: "Wo die Säule errichtet wurde, mitten auf dem Platz, um im Namen der ganzen Stadt Danke zu sagen.",
         },
       },
       {
@@ -34163,7 +34170,8 @@ export const historyEvents = [
         "relation": {
           "en": "Raised in 1650 on the spot where the Saxons had put the Palladium on show; today's column is a 2020 replica",
           "cz": "Postaven roku 1650 na místě, kde Sasové vystavili Palladium na odiv; dnešní sloup je replika z roku 2020",
-          "zh": "1650年立在萨克森人当年拿守护圣像示众的地方；今天的柱子是2020年的复制品"
+          "zh": "1650年立在萨克森人当年拿守护圣像示众的地方；今天的柱子是2020年的复制品",
+          "de": "1650 an der Stelle errichtet, an der die Sachsen das Palladium zur Schau gestellt hatten; die heutige Säule ist eine Nachbildung von 2020"
         }
       },
       {
@@ -34171,7 +34179,8 @@ export const historyEvents = [
         "relation": {
           "en": "The scaffold of 1621 stood here, not far from where the column went up",
           "cz": "Tady stálo popraviště z roku 1621, nedaleko místa, kde vyrostl sloup",
-          "zh": "1621年的刑台就搭在这里，离圣母柱立起的地方不远"
+          "zh": "1621年的刑台就搭在这里，离圣母柱立起的地方不远",
+          "de": "Hier stand 1621 das Schafott, nicht weit von der Stelle, an der die Säule errichtet wurde"
         }
       },
       {
@@ -34179,7 +34188,8 @@ export const historyEvents = [
         "relation": {
           "en": "Home of the Palladium of Bohemia, the Virgin relief the Saxons put on show in the Old Town Square in 1632; it came back here in 1638",
           "cz": "Domov Palladia země české, reliéfu, který Sasové roku 1632 vystavili na Staroměstském náměstí; sem se vrátil roku 1638",
-          "zh": "“波希米亚的守护圣像”的家。1632年萨克森人把它拿到老城广场示众，1638年它才回到这里"
+          "zh": "“波希米亚的守护圣像”的家。1632年萨克森人把它拿到老城广场示众，1638年它才回到这里",
+          "de": "Heimat des Palladiums des Landes Böhmen, des Marienreliefs, das die Sachsen 1632 auf dem Altstädter Ring zur Schau stellten; 1638 kehrte es hierher zurück"
         }
       },
     ],
@@ -34190,7 +34200,8 @@ export const historyEvents = [
       {
         "en": "13 July 1652: Cardinal Harrach consecrates the Marian column on the Old Town Square before Ferdinand III, while the townspeople kneel with their heads bowed.",
         "cz": "13. července 1652: kardinál Harrach světí před Ferdinandem III. mariánský sloup na Staroměstském náměstí a měšťané klečí se skloněnými hlavami.",
-        "zh": "1652年7月13日，哈拉赫枢机主教在斐迪南三世面前为老城广场的圣母柱祝圣，广场上的市民跪着低下了头。"
+        "zh": "1652年7月13日，哈拉赫枢机主教在斐迪南三世面前为老城广场的圣母柱祝圣，广场上的市民跪着低下了头。",
+        "de": "13. Juli 1652: Kardinal Harrach weiht vor Ferdinand III. die Mariensäule auf dem Altstädter Ring, während die Bürger mit gesenktem Kopf knien."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Marian_column_(Prague)"
@@ -34213,22 +34224,26 @@ export const historyEvents = [
     "year": {
       "en": "1620 – late 18th century",
       "cz": "1620 – konec 18. století",
-      "zh": "1620年－18世纪末"
+      "zh": "1620年－18世纪末",
+      "de": "1620 – spätes 18. Jahrhundert"
     },
     "title": {
       "en": "A Dark Age?",
       "cz": "Doba temna?",
-      "zh": "“黑暗时代”从何说起"
+      "zh": "“黑暗时代”从何说起",
+      "de": "Ein finsteres Zeitalter?"
     },
     "hookLine": {
       "en": "Czechs have long called the century and a half after White Mountain \"the Darkness\". The name comes from a novel.",
       "cz": "Půldruhému století po Bílé hoře se v Čechách dlouho říkalo doba temna. To jméno pochází z románu.",
-      "zh": "白山之后的一百五十多年，捷克人一直管它叫“黑暗时代”。这个名字，出自一本小说。"
+      "zh": "白山之后的一百五十多年，捷克人一直管它叫“黑暗时代”。这个名字，出自一本小说。",
+      "de": "Die anderthalb Jahrhunderte nach dem Weißen Berg nennen die Tschechen seit Langem „die Finsternis“. Der Name stammt aus einem Roman."
     },
     "summary": {
       "en": "The century and a half or so from White Mountain to the end of the eighteenth century is what Czechs have long called \"the Darkness\".\n\nThe name comes from a novel. In 1915 the writer Alois Jirásek published Darkness, set in the 1720s among a farming family in the East Bohemian countryside who secretly kept their Protestant faith. Jesuits go through the villages hunting forbidden books and burn what they find; the lords speak German, and Czech is left to country people. When the novel came out, Bohemia was still ruled from Vienna and the First World War was raging.\n\nBehind the novel lay a whole view of history that had grown up with the Czech national revival of the nineteenth century. White Mountain was the nation's catastrophe. After it, foreign lords, Jesuits and the German language took over, and the Czech nation slept for more than a century until the revival woke it.\n\nThat view went into the school textbooks. In the 1950s the Communist government went further: it read Darkness as history, made it compulsory reading and opened a Jirásek museum in the [[link:a-star-1555]]Hvězda summer palace[[/link]] by White Mountain.\n\nPlenty of historians disagreed. A few years after the novel, the historian Josef Pekař argued that White Mountain would have been a misfortune for the country whichever side had won, and that the years after it were no simple darkness. Most later scholars agree that one word makes a century and a half far too simple.\n\nThey point out that these were the very years when Bohemia filled with Baroque churches, palaces and pilgrimage sites; much of the Prague that visitors see today took its shape then. Nor did Czech die. Country people went on speaking it, churches went on singing and preaching in it, and there were even Jesuits who wrote poems in it and wrote in its defence.\n\nBut the other side is true as well. Protestantism was banned and tens of thousands went into exile. Forbidden books were seized and burned. The powerful switched to German, and fewer and fewer learned books were written in Czech. [[b]]How dark it was depends largely on where you stood: under a gleaming Baroque dome, or in an attic with forbidden books hidden in it.[[/b]]\n\nThe argument is still going on today.",
       "cz": "Zhruba půldruhému století od Bílé hory do konce 18. století se v Čechách dlouho říkalo doba temna.\n\nTo jméno pochází z románu. Roku 1915 vydal Alois Jirásek Temno, příběh z dvacátých let 18. století o selské rodině z východočeského venkova, která potajmu zachovávala evangelickou víru. Jezuité chodí po vsích, hledají zakázané knihy a co najdou, spálí; páni mluví německy a čeština zůstala venkovanům. Když román vyšel, vládla Čechám pořád Vídeň a zuřila první světová válka.\n\nZa románem stál celý pohled na dějiny, který vyrostl s národním obrozením 19. století. Bílá hora byla národní katastrofa. Po ní se vlády chopili cizí páni, jezuité a němčina a český národ spal přes sto let, dokud ho obrození neprobudilo.\n\nTen pohled se dostal do školních učebnic. V padesátých letech šla komunistická vláda ještě dál: četla Temno jako dějepis, udělala z něj povinnou četbu a v letohrádku [[link:a-star-1555]]Hvězda[[/link]] u Bílé hory otevřela Jiráskovo muzeum.\n\nMnozí historici ale nesouhlasili. Pár let po vydání románu tvrdil historik Josef Pekař, že Bílá hora by byla pro zemi neštěstím, ať by vyhrál kdokoli, a že doba po ní nebyla jen temnem. Většina pozdějších badatelů se shoduje, že jedno slovo půldruhé století příliš zjednodušuje.\n\nPřipomínají, že právě tehdy se Čechy zaplnily barokními kostely, paláci a poutními místy; velká část Prahy, jak ji dnes vidí turisté, dostala podobu právě v té době. Ani čeština neumřela. Venkov jí dál mluvil, v kostelích se v ní dál zpívalo a kázalo a našli se dokonce jezuité, kteří v ní psali básně a psali na její obranu.\n\nPravdivá je ale i druhá strana. Protestantství bylo zakázané a desítky tisíc lidí odešly do exilu. Zakázané knihy se zabavovaly a pálily. Mocní přešli k němčině a učených knih psaných česky bylo čím dál méně. [[b]]Jak temná ta doba byla, záleží hodně na tom, kde člověk stál: pod zlatou barokní kupolí, nebo na půdě, kde ležely schované zakázané knihy.[[/b]]\n\nTen spor se vede dodnes.",
-      "zh": "从白山之战到18世纪末，这一百五十多年，捷克人一直习惯叫它“黑暗时代”。\n\n这个叫法，出自一本小说。1915年，作家阿洛伊斯·伊拉塞克出版了长篇小说《黑暗》，写的是18世纪20年代，东波希米亚乡下一户偷偷守着新教信仰的农家：耶稣会士下乡搜查禁书，搜到了就烧；老爷们说德语，捷克语只剩下乡下人还在说。小说出版的时候，波希米亚还在维也纳治下，一战正打得激烈。\n\n小说背后，是19世纪民族复兴运动以来的一整套历史观。白山是民族的灾难。从那以后，外来的老爷、耶稣会士和德语占了上风，捷克民族沉睡了一百多年，直到民族复兴才醒过来。\n\n这套看法后来写进了学校的课本。到了20世纪50年代，共产党政府走得更远：把《黑暗》当成历史书来读，列为学生必读，还在白山边上的[[link:a-star-1555]]星形宫[[/link]]里开了一座伊拉塞克博物馆。\n\n可不少历史学家并不同意。小说出版没几年，历史学家约瑟夫·佩卡日就说，白山之战不管哪一边打赢，对这个国家都是不幸，此后的岁月也谈不上一片漆黑。后来的研究者大多也觉得，“黑暗”两个字，把一百五十年说得太简单了。\n\n他们会提醒你：这些年，正是波希米亚到处盖起巴洛克教堂、宫殿和朝圣地的时候，今天游客眼里的布拉格，很大一部分就是那时候定下的模样。捷克语也没有死。乡下人照旧说它，教堂里照旧用它唱圣歌、讲道，甚至还有耶稣会士用它写诗，写文章替它辩护。\n\n可另一面也是真的。新教被禁，几万人背井离乡。禁书被搜走、烧掉。有权有势的人改说德语，用捷克语写的学问书越来越少。[[b]]黑不黑，很大程度上要看站在哪儿：是站在金光闪闪的巴洛克穹顶下面，还是躲在藏着禁书的阁楼里。[[/b]]\n\n这场争论，到今天也还没有吵完。"
+      "zh": "从白山之战到18世纪末，这一百五十多年，捷克人一直习惯叫它“黑暗时代”。\n\n这个叫法，出自一本小说。1915年，作家阿洛伊斯·伊拉塞克出版了长篇小说《黑暗》，写的是18世纪20年代，东波希米亚乡下一户偷偷守着新教信仰的农家：耶稣会士下乡搜查禁书，搜到了就烧；老爷们说德语，捷克语只剩下乡下人还在说。小说出版的时候，波希米亚还在维也纳治下，一战正打得激烈。\n\n小说背后，是19世纪民族复兴运动以来的一整套历史观。白山是民族的灾难。从那以后，外来的老爷、耶稣会士和德语占了上风，捷克民族沉睡了一百多年，直到民族复兴才醒过来。\n\n这套看法后来写进了学校的课本。到了20世纪50年代，共产党政府走得更远：把《黑暗》当成历史书来读，列为学生必读，还在白山边上的[[link:a-star-1555]]星形宫[[/link]]里开了一座伊拉塞克博物馆。\n\n可不少历史学家并不同意。小说出版没几年，历史学家约瑟夫·佩卡日就说，白山之战不管哪一边打赢，对这个国家都是不幸，此后的岁月也谈不上一片漆黑。后来的研究者大多也觉得，“黑暗”两个字，把一百五十年说得太简单了。\n\n他们会提醒你：这些年，正是波希米亚到处盖起巴洛克教堂、宫殿和朝圣地的时候，今天游客眼里的布拉格，很大一部分就是那时候定下的模样。捷克语也没有死。乡下人照旧说它，教堂里照旧用它唱圣歌、讲道，甚至还有耶稣会士用它写诗，写文章替它辩护。\n\n可另一面也是真的。新教被禁，几万人背井离乡。禁书被搜走、烧掉。有权有势的人改说德语，用捷克语写的学问书越来越少。[[b]]黑不黑，很大程度上要看站在哪儿：是站在金光闪闪的巴洛克穹顶下面，还是躲在藏着禁书的阁楼里。[[/b]]\n\n这场争论，到今天也还没有吵完。",
+      "de": "Die rund anderthalb Jahrhunderte vom Weißen Berg bis zum Ende des 18. Jahrhunderts nennen die Tschechen seit Langem „die Finsternis“ (Temno).\n\nDer Name stammt aus einem Roman. 1915 veröffentlichte der Schriftsteller Alois Jirásek „Temno“ (Finsternis), angesiedelt in den 1720er-Jahren bei einer Bauernfamilie auf dem ostböhmischen Land, die heimlich an ihrem protestantischen Glauben festhielt. Jesuiten ziehen durch die Dörfer, jagen verbotene Bücher und verbrennen, was sie finden; die Herren sprechen Deutsch, und das Tschechische bleibt den Leuten auf dem Land überlassen. Als der Roman erschien, wurde Böhmen noch von Wien aus regiert, und der Erste Weltkrieg tobte.\n\nHinter dem Roman stand ein ganzes Geschichtsbild, das mit der tschechischen nationalen Wiedergeburt des 19. Jahrhunderts gewachsen war. Der Weiße Berg war die Katastrophe der Nation. Danach übernahmen fremde Herren, Jesuiten und die deutsche Sprache das Land, und die tschechische Nation schlief mehr als ein Jahrhundert lang, bis die Wiedergeburt sie weckte.\n\nDieses Bild ging in die Schulbücher ein. In den 1950er-Jahren ging die kommunistische Regierung noch weiter: Sie las „Temno“ als Geschichte, machte es zur Pflichtlektüre und eröffnete ein Jirásek-Museum im [[link:a-star-1555]]Lustschloss Stern[[/link]] am Weißen Berg.\n\nViele Historiker widersprachen. Wenige Jahre nach dem Roman vertrat der Historiker Josef Pekař die Ansicht, der Weiße Berg wäre für das Land ein Unglück gewesen, ganz gleich, welche Seite gewonnen hätte, und die Jahre danach seien keine einfache Finsternis gewesen. Die meisten späteren Forscher sind sich einig, dass ein einziges Wort anderthalb Jahrhunderte viel zu sehr vereinfacht.\n\nSie weisen darauf hin, dass sich Böhmen gerade in diesen Jahren mit barocken Kirchen, Palästen und Wallfahrtsorten füllte; vieles von dem Prag, das Besucher heute sehen, bekam damals seine Gestalt. Auch starb das Tschechische nicht. Die Leute auf dem Land sprachen es weiter, in den Kirchen wurde weiter darin gesungen und gepredigt, und es gab sogar Jesuiten, die Gedichte darin schrieben und es verteidigten.\n\nDoch auch die andere Seite stimmt. Der Protestantismus war verboten, und Zehntausende gingen ins Exil. Verbotene Bücher wurden beschlagnahmt und verbrannt. Die Mächtigen wechselten zum Deutschen, und immer weniger gelehrte Bücher wurden auf Tschechisch geschrieben. [[b]]Wie finster es war, hängt vor allem davon ab, wo man stand: unter einer glänzenden Barockkuppel oder auf einem Dachboden, auf dem verbotene Bücher versteckt lagen.[[/b]]\n\nDer Streit dauert bis heute an."
     },
     "relatedLandmarks": [],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Temno_(novel)"
@@ -34251,46 +34266,54 @@ export const historyEvents = [
     "year": {
       "en": "1650–1651",
       "cz": "1650–1651",
-      "zh": "1650年－1651年"
+      "zh": "1650年－1651年",
+      "de": "1650–1651"
     },
     "title": {
       "en": "Asked at Every Door",
       "cz": "Dům od domu: jaké víry?",
-      "zh": "挨家挨户问信仰"
+      "zh": "挨家挨户问信仰",
+      "de": "An jeder Tür gefragt"
     },
     "hookLine": {
       "en": "Soon after the column went up, the authorities began to count: every person had to declare what they believed.",
       "cz": "Krátce po postavení sloupu začaly úřady počítat: každý musel přiznat, čemu věří.",
-      "zh": "柱子立起来不久，官府开始清点：每个人都得交代自己信什么。"
+      "zh": "柱子立起来不久，官府开始清点：每个人都得交代自己信什么。",
+      "de": "Kurz nachdem die Säule stand, begannen die Behörden zu zählen: Jeder Mensch musste angeben, was er glaubte."
     },
     "summary": {
       "en": "The column had been up for less than two months when, in November 1650, the governors of Bohemia issued another order. By the following February it had reached every estate: within six weeks, each lord was to write down every person living on his land.\n\nThe lists followed a printed form, one line per person: name, whether a subject or free, occupation, age and faith. A Catholic needed only a mark. A non-Catholic needed one more note: was there any hope that this person would convert?\n\nThe aim was to find out where, after years of forced conversions, heresy was still hiding, so that missionaries could be sent there. Archbishop Harrach separately told every parish priest to list his parishioners.\n\nIn the spring of 1651 the lists came in. On the small estate of Čelina, south of Prague, thirty-one people were written down. One of them was a nine-year-old boy called Jiřík, entered as a non-Catholic, and at the bottom of the list someone added:\n\n[[quote:0]]\n\nNot every list was honest. Around Beroun the same thing turns up again and again: a person first entered as \"non-Catholic, with hope\", the words then struck out and a mark made in the Catholic column instead. Sometimes it was a whole village. Historians suspect that whoever filled in the form simply did not want trouble for his estate.\n\nSome entries could not be fixed that way. In the hamlet of Hněvšín, on the Korkyně estate, three men's names carry the same note:\n\n[[quote:1]]\n\nTheir wives had stayed behind. The list enters them as non-Catholics, with hope.\n\nWhoever drew up a list had to sign it too. The steward of Starý Knín, signing his, added a line about himself: \"always a Catholic man, aged 36\". [[b]]On these lists everyone had to say what they believed, even the man holding the pen.[[/b]]\n\nIn June the order was changed: no more names, just a list of the non-Catholics. By the summer only about two-thirds of the estates in Bohemia had sent anything in at all.\n\nEven so, the authorities now knew, village by village, who still had to be won over. [[b]]Those who stayed were counted down to the children; those who had gone were left with one short line on the list.[[/b]]",
       "cz": "Sloup stál necelé dva měsíce, když v listopadu 1650 vydali čeští místodržící další nařízení. Do února příštího roku dorazilo na všechna panství: každá vrchnost měla do šesti neděl sepsat všechny lidi, kteří žili na jejím území.\n\nSoupisy se řídily předepsaným formulářem, každý člověk na jeden řádek: jméno, poddaný, nebo svobodný, povolání, věk a víra. U katolíka stačila značka. U nekatolíka bylo třeba připsat ještě jednu poznámku: je naděje, že se obrátí?\n\nŠlo o to zjistit, kde se po letech násilného obracení ještě skrývá kacířství, a poslat tam misionáře. Arcibiskup Harrach navíc zvlášť nařídil každému faráři, aby sepsal své farníky.\n\nNa jaře 1651 se soupisy vracely. Na malém statku Čelina jižně od Prahy zapsali jednatřicet lidí. Mezi nimi devítiletého chlapce Jiříka, zapsaného jako nekatolík, a na konec soupisu kdosi připsal:\n\n[[quote:0]]\n\nNe každý soupis byl poctivý. Na Berounsku se znovu a znovu objevuje totéž: člověk je nejdřív zapsán jako „nekatolík s nadějí“, pak jsou ta slova přeškrtnuta a do rubriky „katolický“ je udělána čárka. Někdy jde o celé vesnice. Historici se domnívají, že ten, kdo soupis vyplňoval, prostě nechtěl, aby měl jeho statek potíže.\n\nNěkteré zápisy se ale takhle opravit nedaly. Ve vísce Hněvšín na statku Korkyně stojí u jmen tří mužů stejná poznámka:\n\n[[quote:1]]\n\nJejich ženy zůstaly doma. Soupis je vede jako nekatoličky s nadějí.\n\nKdo soupis sestavil, musel ho také podepsat. Správce staroknínský k podpisu připsal i něco o sobě: „vždy katolický člověk v 36 letech“. [[b]]V těch soupisech musel každý říct, čemu věří, i ten, kdo držel pero.[[/b]]\n\nV červnu se nařízení změnilo: žádná jména, jen seznam nekatolíků. Do léta poslaly vůbec něco jen asi dvě třetiny panství v Čechách.\n\nI tak už úřady zhruba věděly, ve které vsi je ještě koho třeba získat. [[b]]Ti, kdo zůstali, byli sečteni až do dětí; po těch, kdo odešli, zbyl na soupisu jeden krátký řádek.[[/b]]",
-      "zh": "柱子立起来还不到两个月，1650年11月，波希米亚的总督们又发下一道公告。第二年2月，命令传到了各个庄园：每家领主要在六个星期之内，把自己领地上的每一个人都登记下来。\n\n登记照着统一的表格来，一个人一行：姓名，是农奴还是自由人，干什么活，多大年纪，信什么教。天主教徒，画一个记号就行；不是天主教徒的，还得多写一句：这个人，有没有希望改宗？\n\n这样做，是为了弄清楚，强迫改宗了这么多年，哪些地方还藏着异端，好把传教士派过去。哈拉赫大主教也另外下令，让每个教区的神父登记自己的教民。\n\n1651年春天，表一张张交了上来。布拉格以南的小庄园切利纳，表上一共登记了三十一个人。其中有个九岁的男孩，叫伊日克，登记为非天主教徒。表的末尾，有人补了一句：\n\n[[quote:0]]\n\n有些表，填得未必老实。在贝龙一带，同样的情形一再出现：一个人先被写成“非天主教徒，有希望”，后来这几个字被划掉，在天主教那一栏补上一笔。有时整个村子都是这样。历史学家猜，填表的人大概只是不想给自己的庄园惹麻烦。\n\n也有改不了的。科尔基涅庄园的小村赫涅夫辛，有三个男人的名字后面，写着同一句话：\n\n[[quote:1]]\n\n他们的妻子留了下来，表上登记的是“非天主教徒，有希望”。\n\n填表的人，最后还得签上自己的名字。斯塔里克宁庄园的管家签名时，顺手也给自己添了一句：“一向是天主教徒，三十六岁。”[[b]]在这些表上，每个人都得交代自己信什么，连拿笔的人也不例外。[[/b]]\n\n6月，命令又改了：不必逐人登记，只交一份非天主教徒的名单就行。到了夏天，全波希米亚也只有大约三分之二的庄园交了表。\n\n即便如此，官府也大致知道了，哪个村子里还有谁需要“争取”。[[b]]留下来的人，连孩子都数得清清楚楚；走了的人，在表上只剩下短短的一行字。[[/b]]"
+      "zh": "柱子立起来还不到两个月，1650年11月，波希米亚的总督们又发下一道公告。第二年2月，命令传到了各个庄园：每家领主要在六个星期之内，把自己领地上的每一个人都登记下来。\n\n登记照着统一的表格来，一个人一行：姓名，是农奴还是自由人，干什么活，多大年纪，信什么教。天主教徒，画一个记号就行；不是天主教徒的，还得多写一句：这个人，有没有希望改宗？\n\n这样做，是为了弄清楚，强迫改宗了这么多年，哪些地方还藏着异端，好把传教士派过去。哈拉赫大主教也另外下令，让每个教区的神父登记自己的教民。\n\n1651年春天，表一张张交了上来。布拉格以南的小庄园切利纳，表上一共登记了三十一个人。其中有个九岁的男孩，叫伊日克，登记为非天主教徒。表的末尾，有人补了一句：\n\n[[quote:0]]\n\n有些表，填得未必老实。在贝龙一带，同样的情形一再出现：一个人先被写成“非天主教徒，有希望”，后来这几个字被划掉，在天主教那一栏补上一笔。有时整个村子都是这样。历史学家猜，填表的人大概只是不想给自己的庄园惹麻烦。\n\n也有改不了的。科尔基涅庄园的小村赫涅夫辛，有三个男人的名字后面，写着同一句话：\n\n[[quote:1]]\n\n他们的妻子留了下来，表上登记的是“非天主教徒，有希望”。\n\n填表的人，最后还得签上自己的名字。斯塔里克宁庄园的管家签名时，顺手也给自己添了一句：“一向是天主教徒，三十六岁。”[[b]]在这些表上，每个人都得交代自己信什么，连拿笔的人也不例外。[[/b]]\n\n6月，命令又改了：不必逐人登记，只交一份非天主教徒的名单就行。到了夏天，全波希米亚也只有大约三分之二的庄园交了表。\n\n即便如此，官府也大致知道了，哪个村子里还有谁需要“争取”。[[b]]留下来的人，连孩子都数得清清楚楚；走了的人，在表上只剩下短短的一行字。[[/b]]",
+      "de": "Die Säule stand noch keine zwei Monate, als die Statthalter Böhmens im November 1650 eine weitere Anordnung erließen. Bis zum folgenden Februar hatte sie jede Herrschaft erreicht: Binnen sechs Wochen sollte jeder Grundherr jeden Menschen aufschreiben, der auf seinem Land lebte.\n\nDie Listen folgten einem gedruckten Formular, eine Zeile pro Person: Name, ob Untertan oder frei, Beruf, Alter und Glaube. Bei einem Katholiken genügte ein Strich. Bei einem Nichtkatholiken war noch ein Vermerk nötig: Bestand Hoffnung, dass dieser Mensch konvertieren würde?\n\nZiel war herauszufinden, wo sich die Ketzerei nach Jahren der Zwangsbekehrungen noch versteckte, damit man Missionare dorthin schicken konnte. Erzbischof Harrach wies außerdem jeden Pfarrer an, seine Pfarrkinder zu verzeichnen.\n\nIm Frühjahr 1651 trafen die Listen ein. Auf der kleinen Herrschaft Čelina südlich von Prag wurden einunddreißig Menschen aufgeschrieben. Einer von ihnen war ein neunjähriger Junge namens Jiřík, eingetragen als Nichtkatholik, und unten auf der Liste fügte jemand hinzu:\n\n[[quote:0]]\n\nNicht jede Liste war ehrlich. Um Beroun taucht immer wieder dasselbe auf: Ein Mensch wurde zuerst als „Nichtkatholik, mit Hoffnung“ eingetragen, dann wurden die Worte gestrichen und stattdessen ein Strich in der katholischen Spalte gemacht. Manchmal betraf das ein ganzes Dorf. Historiker vermuten, dass, wer das Formular ausfüllte, seiner Herrschaft einfach keinen Ärger einhandeln wollte.\n\nManche Einträge ließen sich so nicht bereinigen. Im Weiler Hněvšín auf der Herrschaft Korkyně tragen die Namen von drei Männern denselben Vermerk:\n\n[[quote:1]]\n\nIhre Frauen waren zurückgeblieben. Die Liste führt sie als Nichtkatholikinnen, mit Hoffnung.\n\nWer eine Liste aufstellte, musste sie auch unterschreiben. Der Verwalter von Starý Knín fügte bei seiner Unterschrift eine Zeile über sich selbst hinzu: „allezeit ein katholischer Mann, 36 Jahre alt“. [[b]]Auf diesen Listen musste jeder sagen, was er glaubte, sogar der Mann mit der Feder.[[/b]]\n\nIm Juni wurde die Anordnung geändert: keine Namen mehr, nur noch eine Liste der Nichtkatholiken. Bis zum Sommer hatten nur etwa zwei Drittel der Herrschaften in Böhmen überhaupt etwas eingeschickt.\n\nTrotzdem wussten die Behörden nun Dorf für Dorf, wen sie noch zu gewinnen hatten. [[b]]Wer blieb, wurde bis zu den Kindern gezählt; wer gegangen war, dem blieb eine kurze Zeile auf der Liste.[[/b]]"
     },
     "quotes": [
       {
         "text": {
           "en": "There is hope that he will be, when he is older.",
           "cz": "naděje jest, že bude, až bude starší",
-          "zh": "有希望，等他再大一些，就会是了。"
+          "zh": "有希望，等他再大一些，就会是了。",
+          "de": "Es besteht Hoffnung, dass er es wird, wenn er älter ist."
         },
         "attribution": {
           "en": "Census of subjects by faith, 1651, Čelina estate: note on nine-year-old Jiřík, entered as a non-Catholic",
           "cz": "Soupis poddaných podle víry, 1651, statek Čelina: poznámka u devítiletého Jiříka, zapsaného jako nekatolík",
-          "zh": "1651年按信仰登记臣民的普查表，切利纳庄园：九岁的伊日克名下的批注，他被登记为非天主教徒"
+          "zh": "1651年按信仰登记臣民的普查表，切利纳庄园：九岁的伊日克名下的批注，他被登记为非天主教徒",
+          "de": "Verzeichnis der Untertanen nach dem Glauben, 1651, Herrschaft Čelina: Vermerk zum neunjährigen Jiřík, eingetragen als Nichtkatholik"
         }
       },
       {
         "text": {
           "en": "Petr Sedláček, cottager, 45: fled for his faith.\nVáclav Pilát, cottager, 38: fled for his faith.\nMartin Kuchař, day labourer, 45: fled for his faith.",
           "cz": "Petr Sedláček, chalupník, 45: ten pro víru zběhl.\nVáclav Pilát, chalupník, 38: ten pro víru zběhl.\nMartin Kuchař, nádeník, 45: ten pro víru zběhl.",
-          "zh": "彼得·塞德拉切克，小屋农，四十五岁：为信仰逃走了。\n瓦茨拉夫·皮拉特，小屋农，三十八岁：为信仰逃走了。\n马丁·库哈日，短工，四十五岁：为信仰逃走了。"
+          "zh": "彼得·塞德拉切克，小屋农，四十五岁：为信仰逃走了。\n瓦茨拉夫·皮拉特，小屋农，三十八岁：为信仰逃走了。\n马丁·库哈日，短工，四十五岁：为信仰逃走了。",
+          "de": "Petr Sedláček, Häusler, 45: des Glaubens wegen entflohen.\nVáclav Pilát, Häusler, 38: des Glaubens wegen entflohen.\nMartin Kuchař, Tagelöhner, 45: des Glaubens wegen entflohen."
         },
         "attribution": {
           "en": "Census of subjects by faith, 1651, Korkyně estate, the hamlet of Hněvšín",
           "cz": "Soupis poddaných podle víry, 1651, statek Korkyně, víska Hněvšín",
-          "zh": "1651年按信仰登记臣民的普查表，科尔基涅庄园，赫涅夫辛村"
+          "zh": "1651年按信仰登记臣民的普查表，科尔基涅庄园，赫涅夫辛村",
+          "de": "Verzeichnis der Untertanen nach dem Glauben, 1651, Herrschaft Korkyně, Weiler Hněvšín"
         }
       }
     ],
@@ -34300,7 +34323,8 @@ export const historyEvents = [
         "relation": {
           "en": "The original returns of the 1651 census of subjects by faith are kept here",
           "cz": "Uchovávají se zde originály soupisu poddaných podle víry z roku 1651",
-          "zh": "1651年信仰普查表的原件保存在这里"
+          "zh": "1651年信仰普查表的原件保存在这里",
+          "de": "Hier liegen die Originale des Verzeichnisses der Untertanen nach dem Glauben von 1651"
         }
       }
     ],
@@ -34311,7 +34335,8 @@ export const historyEvents = [
     {
       "en": "Spring 1651: a manor scribe fills in the census of subjects by faith while a peasant family waits to be entered and a Jesuit watches over his shoulder.",
       "cz": "Jaro 1651: panský písař vyplňuje soupis poddaných podle víry, selská rodina čeká, až bude zapsána, a jezuita mu hledí přes rameno.",
-      "zh": "1651年春天，一个庄园的书记官在填信仰普查表，一户农民被叫来等着登记，一位耶稣会士站在他身后看着。"
+      "zh": "1651年春天，一个庄园的书记官在填信仰普查表，一户农民被叫来等着登记，一位耶稣会士站在他身后看着。",
+      "de": "Frühjahr 1651: Ein Schreiber der Herrschaft füllt das Verzeichnis der Untertanen nach dem Glauben aus, während eine Bauernfamilie auf ihren Eintrag wartet und ein Jesuit ihm über die Schulter schaut."
     }
   ],
   "wikipediaUrl": "https://cs.wikipedia.org/wiki/Soupis_poddan%C3%BDch_podle_v%C3%ADry"
@@ -34339,34 +34364,40 @@ export const historyEvents = [
     "year": {
       "en": "1652–1654",
       "cz": "1652–1654",
-      "zh": "1652年－1654年"
+      "zh": "1652年－1654年",
+      "de": "1652–1654"
     },
     "title": {
       "en": "A Land Laid Waste",
       "cz": "Zpustlá země",
-      "zh": "遍地荒芜"
+      "zh": "遍地荒芜",
+      "de": "Ein verwüstetes Land"
     },
     "hookLine": {
       "en": "After the people, the land was counted, and the word \"deserted\" came up line after line.",
       "cz": "Po lidech přišla na řadu půda a slovo „pustý“ se v soupisu opakovalo řádek za řádkem.",
-      "zh": "数完了人，再来数地。册子上，“荒”字一行接着一行。"
+      "zh": "数完了人，再来数地。册子上，“荒”字一行接着一行。",
+      "de": "Nach den Menschen wurde das Land gezählt, und das Wort „wüst“ tauchte Zeile um Zeile auf."
     },
     "summary": {
       "en": "In 1652, four years after the war, the Bohemian diet decided to draw up a new register of every peasant holding in the land for taxation. The old tax books no longer matched anything: many of the people who were supposed to pay were gone. Some had died in thirty years of war and plague; others had left the country for their faith.\n\nFrom 1653 four commissions, each with one member from each estate of the realm, went through every estate and every village in Bohemia. The village headman was called in and named the households one by one: who farmed how much land, who kept how many animals.\n\nOne full peasant farmer counted as one unit of tax; four cottagers together made one, and so did eight smallholders. Every farm went into one of three groups: occupied, deserted, or newly settled.\n\nIn 1654 the ledger was finished: the Berní rula, the tax roll. In it the word \"deserted\" comes up line after line. On the small estate of Červený Újezd, west of Prague, the deserted land came to almost three times the land still under the plough.\n\nIn the little market town of Smrdov, in the Čáslav region, ten households went into the deserted column. Beside eight of them the register notes:\n\n[[quote:0]]\n\nThat same summer, while the survey was going on, four more households in the town burned down.\n\nSome farms had found new people. Between 1652 and 1654 newcomers moved into a number of empty holdings, and the tax roll lists them separately. Other deserted land the lords simply took into their own estates and farmed themselves.\n\nBut a lord farming his own land still needed peasants' hands to do it. There were fewer people now and no less land, so the labour the remaining peasants owed their lords kept growing. Before the war it had been a few days a year; in many places it later rose to three days a week or more. [[b]]The land was the same, there were fewer people to work it, and more work for each of them.[[/b]]\n\nThe sums were not fair either. Upland peasants were assumed to earn something on the side from crafts, so in the hills less land counted as a full farm than in the lowlands, and the hill country ended up paying more than it could. The complaints never stopped, and from 1667 to 1682 the register had to be checked again, village by village.\n\nThe tax roll stayed in use for almost a hundred years. Slowly, the empty land was farmed again. What the people farming it thought of it all, no register recorded.",
       "cz": "Roku 1652, čtyři roky po válce, rozhodl český sněm sepsat pro účely daní nový soupis všech poddanských usedlostí v zemi. Staré berní knihy už ničemu neodpovídaly: mnoho lidí, kteří měli platit, už nebylo. Jedni zahynuli za třicet let války a moru, jiní kvůli víře odešli ze země.\n\nOd roku 1653 objížděly čtyři komise, v každé po jednom zástupci z každého stavu, všechna panství a všechny vsi v Čechách. Rychtář byl předvolán a jmenoval usedlost za usedlostí: kdo hospodaří na kolika polích, kdo má kolik dobytka.\n\nJeden sedlák byl jednou berní jednotkou; čtyři chalupníci dohromady také jednou, a stejně tak osm zahradníků. Každá usedlost se zařadila do jedné ze tří skupin: osedlá, pustá, nebo nově osazená.\n\nRoku 1654 byla kniha hotová: berní rula. Slovo „pustý“ se v ní opakuje řádek za řádkem. Na malém statku Červený Újezd západně od Prahy bylo pusté půdy skoro třikrát víc než té, která se ještě orala.\n\nV městečku Smrdov na Čáslavsku se do kolonky pustých dostalo deset hospodářství. U osmi z nich rula poznamenává:\n\n[[quote:0]]\n\nTéhož léta, kdy soupis probíhal, vyhořela ve městečku další čtyři hospodářství.\n\nNěkteré usedlosti se dočkaly nových lidí. V letech 1652 až 1654 se do řady prázdných gruntů nastěhovali noví hospodáři a berní rula je vede zvlášť. Jinou pustou půdu si vrchnost prostě vzala do vlastní režie.\n\nJenže i vrchnost, která hospodařila sama, potřebovala k práci ruce poddaných. Lidí ubylo, půdy ne, a robota, kterou zbylí poddaní dlužili vrchnosti, rostla. Před válkou to bylo pár dní do roka; na mnoha místech pak stoupla na tři dny v týdnu i víc. [[b]]Půda byla stejná, lidí na ni bylo méně a práce na každého víc.[[/b]]\n\nSpravedlivě to spočítané nebylo ani jinak. U horalů se předpokládalo, že si přivydělají řemeslem, a tak se na horách za celého osedlého počítalo méně půdy než v nížinách a podhůří nakonec platilo víc, než unese. Stížnosti neustávaly, a tak se v letech 1667 až 1682 musela rula ves po vsi přezkoumat znovu.\n\nBerní rula se pak používala skoro sto let. Pustá půda se pomalu zase obdělávala. Co si o tom myslili ti, kdo ji obdělávali, nezapsal žádný soupis.",
-      "zh": "1652年，战争结束四年后，波希米亚的等级议会决定，给全国的农户重新造册收税。旧的税账早就对不上了：册子上该交税的人，很多已经不在了。有的死在了三十年的战乱和瘟疫里，有的为了信仰，远走他乡。\n\n从1653年起，四个委员会走遍了波希米亚的每一个庄园、每一个村子，每个委员会里，各个等级各出一个人。村长被叫到跟前，一户一户地报：谁家种着多少地，养着几头牲口。\n\n一户整户的农民，算一份税；四户小屋农合起来算一份，八户园地农也合起来算一份。每座农庄都要归进三类里的一类：有人住的，荒了的，刚有新人住进来的。\n\n1654年，这本账成了书，就是《税册》。册子里，“荒”字一行接着一行。布拉格西边的小庄园切尔韦尼乌耶兹德，荒掉的地差不多是还在耕种的地的三倍。\n\n恰斯拉夫地区的小镇斯姆尔多夫，有十户人家被归进了“荒了的”一栏。其中八户的旁边，册子上写着：\n\n[[quote:0]]\n\n就在登记的那年夏天，镇上又有四户人家遭了火。\n\n也有农庄等来了新人。1652到1654年间，一些荒掉的农庄有人搬了进去，《税册》把他们单独记成一类。还有一些荒地，领主干脆收进了自己的庄园，自己种。\n\n可领主自己种地，用的还是农民的手。人少了，地没少，留下来的农民要给领主干的活就越来越多：战前一年不过几天的劳役，后来在许多地方涨到了一个星期三天，甚至更多。[[b]]地还是那些地，种地的人少了，每个人要干的活却多了。[[/b]]\n\n账也算得不公平。按规定，山区的农民可以靠手艺贴补家用，所以在山区，一个“整户农民”名下的地算得比平原少，结果山区的税反而更重。抱怨一直没停，1667到1682年，官府只好把册子挨村重新核查了一遍。\n\n这本《税册》，一用就是将近一百年。荒掉的地，慢慢又有人种了。种地的人心里怎么想，哪本册子上都没有记。"
+      "zh": "1652年，战争结束四年后，波希米亚的等级议会决定，给全国的农户重新造册收税。旧的税账早就对不上了：册子上该交税的人，很多已经不在了。有的死在了三十年的战乱和瘟疫里，有的为了信仰，远走他乡。\n\n从1653年起，四个委员会走遍了波希米亚的每一个庄园、每一个村子，每个委员会里，各个等级各出一个人。村长被叫到跟前，一户一户地报：谁家种着多少地，养着几头牲口。\n\n一户整户的农民，算一份税；四户小屋农合起来算一份，八户园地农也合起来算一份。每座农庄都要归进三类里的一类：有人住的，荒了的，刚有新人住进来的。\n\n1654年，这本账成了书，就是《税册》。册子里，“荒”字一行接着一行。布拉格西边的小庄园切尔韦尼乌耶兹德，荒掉的地差不多是还在耕种的地的三倍。\n\n恰斯拉夫地区的小镇斯姆尔多夫，有十户人家被归进了“荒了的”一栏。其中八户的旁边，册子上写着：\n\n[[quote:0]]\n\n就在登记的那年夏天，镇上又有四户人家遭了火。\n\n也有农庄等来了新人。1652到1654年间，一些荒掉的农庄有人搬了进去，《税册》把他们单独记成一类。还有一些荒地，领主干脆收进了自己的庄园，自己种。\n\n可领主自己种地，用的还是农民的手。人少了，地没少，留下来的农民要给领主干的活就越来越多：战前一年不过几天的劳役，后来在许多地方涨到了一个星期三天，甚至更多。[[b]]地还是那些地，种地的人少了，每个人要干的活却多了。[[/b]]\n\n账也算得不公平。按规定，山区的农民可以靠手艺贴补家用，所以在山区，一个“整户农民”名下的地算得比平原少，结果山区的税反而更重。抱怨一直没停，1667到1682年，官府只好把册子挨村重新核查了一遍。\n\n这本《税册》，一用就是将近一百年。荒掉的地，慢慢又有人种了。种地的人心里怎么想，哪本册子上都没有记。",
+      "de": "1652, vier Jahre nach dem Krieg, beschloss der böhmische Landtag, für die Besteuerung ein neues Verzeichnis aller Bauernstellen im Land anzulegen. Die alten Steuerbücher stimmten mit nichts mehr überein: Viele, die zahlen sollten, waren fort. Manche waren in dreißig Jahren Krieg und Pest gestorben, andere hatten das Land ihres Glaubens wegen verlassen.\n\nAb 1653 zogen vier Kommissionen, jede mit einem Mitglied aus jedem Stand des Königreichs, durch jede Herrschaft und jedes Dorf in Böhmen. Der Dorfrichter wurde gerufen und nannte die Wirtschaften eine nach der anderen: wer wie viel Land bebaute, wer wie viel Vieh hielt.\n\nEin voller Bauer zählte als eine Steuereinheit; vier Häusler zusammen ergaben eine, ebenso acht Kleinhäusler. Jeder Hof kam in eine von drei Gruppen: besetzt, wüst oder neu besiedelt.\n\n1654 war das Buch fertig: die Berní rula, die Steuerrolle. Darin taucht das Wort „wüst“ Zeile um Zeile auf. Auf der kleinen Herrschaft Červený Újezd westlich von Prag war das wüste Land fast dreimal so groß wie das Land, das noch unter dem Pflug war.\n\nIm Marktflecken Smrdov im Kreis Čáslav kamen zehn Wirtschaften in die Spalte der wüsten. Bei acht von ihnen vermerkt das Verzeichnis:\n\n[[quote:0]]\n\nIm selben Sommer, während die Erhebung lief, brannten im Ort noch vier weitere Wirtschaften ab.\n\nManche Höfe hatten neue Leute gefunden. Zwischen 1652 und 1654 zogen Neuankömmlinge in eine Reihe leerer Stellen, und die Steuerrolle führt sie gesondert auf. Anderes wüstes Land zogen die Herren einfach zu ihren eigenen Gütern und bewirtschafteten es selbst.\n\nDoch auch ein Herr, der sein eigenes Land bewirtschaftete, brauchte dafür Bauernhände. Es gab nun weniger Menschen, aber nicht weniger Land, also wuchs die Fron, die die verbliebenen Bauern ihren Herren schuldeten, immer weiter. Vor dem Krieg waren es ein paar Tage im Jahr gewesen; vielerorts stieg sie später auf drei Tage pro Woche oder mehr. [[b]]Das Land war dasselbe, weniger Menschen bebauten es, und jeder hatte mehr Arbeit.[[/b]]\n\nGerecht war die Rechnung auch nicht. Bei Bauern im Bergland nahm man an, dass sie nebenbei mit Handwerk etwas verdienten, also galt in den Bergen weniger Land als voller Hof als im Flachland, und das Bergland zahlte am Ende mehr, als es konnte. Die Beschwerden hörten nie auf, und von 1667 bis 1682 musste das Verzeichnis Dorf für Dorf noch einmal überprüft werden.\n\nDie Steuerrolle blieb fast hundert Jahre in Gebrauch. Langsam wurde das leere Land wieder bebaut. Was die Menschen, die es bebauten, von alldem hielten, hat kein Verzeichnis festgehalten."
     },
     "quotes": [
       {
         "text": {
           "en": "Completely deserted and burned, all the fields lying fallow.",
           "cz": "Dokonce pustý a spálený, role všechny ladem leží.",
-          "zh": "全然荒了，也烧了，地全都撂着没人种。"
+          "zh": "全然荒了，也烧了，地全都撂着没人种。",
+          "de": "Ganz wüst und abgebrannt, alle Felder liegen brach."
         },
         "attribution": {
           "en": "Berní rula, 1654, the market town of Smrdov (Čáslav region), note on its deserted holdings",
           "cz": "Berní rula, 1654, městečko Smrdov (Čáslavsko), poznámka u pustých hospodářství",
-          "zh": "1654年《税册》，恰斯拉夫地区斯姆尔多夫镇，荒弃农户旁的批注"
+          "zh": "1654年《税册》，恰斯拉夫地区斯姆尔多夫镇，荒弃农户旁的批注",
+          "de": "Berní rula, 1654, Marktflecken Smrdov (Kreis Čáslav), Vermerk zu seinen wüsten Stellen"
         }
       }
     ],
@@ -34376,7 +34407,8 @@ export const historyEvents = [
         "relation": {
           "en": "The original volumes of the Berní rula are kept here",
           "cz": "Uchovávají se zde originální svazky berní ruly",
-          "zh": "《税册》的原本保存在这里"
+          "zh": "《税册》的原本保存在这里",
+          "de": "Hier liegen die Originalbände der Berní rula"
         }
       }
     ],
@@ -34387,7 +34419,8 @@ export const historyEvents = [
       {
         "en": "1654: a tax commissioner records the farms of a Bohemian village for the Berní rula while the old headman names them one by one. Outside the window, one of them stands empty.",
         "cz": "1654: berní komisař zapisuje do berní ruly usedlosti české vesnice a starý rychtář je jmenuje jednu po druhé. Za oknem stojí jedna z nich pustá.",
-        "zh": "1654年，税务官为《税册》登记一个波希米亚村庄的农户，老村长一户一户地报着名字。窗外，就是其中一座已经荒掉的农庄。"
+        "zh": "1654年，税务官为《税册》登记一个波希米亚村庄的农户，老村长一户一户地报着名字。窗外，就是其中一座已经荒掉的农庄。",
+        "de": "1654: Ein Steuerkommissar verzeichnet die Höfe eines böhmischen Dorfes für die Berní rula, während der alte Richter sie einen nach dem anderen nennt. Vor dem Fenster steht einer von ihnen leer."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Bern%C3%AD_rula"
@@ -34408,34 +34441,40 @@ export const historyEvents = [
     "year": {
       "en": "1622–1654",
       "cz": "1622–1654",
-      "zh": "1622年－1654年"
+      "zh": "1622年－1654年",
+      "de": "1622–1654"
     },
     "title": {
       "en": "Two Schools Become One",
       "cz": "Ze dvou škol jedna",
-      "zh": "两校合一"
+      "zh": "两校合一",
+      "de": "Aus zwei Schulen wird eine"
     },
     "hookLine": {
       "en": "The Catholics had won Bohemia; then they spent thirty years arguing among themselves over who got the university.",
       "cz": "Katolíci vyhráli Čechy a pak se třicet let přeli mezi sebou, komu patří univerzita.",
-      "zh": "天主教赢下了波希米亚，接着为大学归谁，自己人吵了三十年。"
+      "zh": "天主教赢下了波希米亚，接着为大学归谁，自己人吵了三十年。",
+      "de": "Die Katholiken hatten Böhmen gewonnen; dann stritten sie dreißig Jahre lang untereinander, wer die Universität bekommt."
     },
     "summary": {
       "en": "In Prague's Old Town two schools stood a few minutes' walk apart. One was the Karolinum, Charles IV's university, where [[link:who-is-jan-hus-1412]]Hus[[/link]] had once been rector. The other was the Klementinum, the college the Jesuits had [[link:twelve-new-faces-1556]]opened in 1556[[/link]] by the stone bridge. In 1616 Emperor Matthias gave it the rights of a university.\n\nAfter White Mountain, in 1622, Charles University was [[link:convert-or-leave-1627]]handed to the Jesuits[[/link]] as well. Both schools now had the same owner, and that should have settled it.\n\nIt didn't. By old right the chancellor of Charles's university was the Archbishop of Prague, and the archbishop was now Ernst Adalbert von Harrach, the man who had [[link:no-more-elected-kings-1627]]crowned Ferdinand III[[/link]]. Harrach was every bit as Catholic as the Jesuits, and he could not bear to see them running the university. More than once he refused to be chancellor of their university, and he forbade them to hold graduations in the Karolinum. In 1628 he got the emperor's leave to found a seminary of his own, and brought in Irish Franciscans to teach there.\n\nIn 1631, when the [[link:the-saxons-come-1631]]Saxons came[[/link]], the Jesuits fled Prague and the old university briefly ran itself again. Then the Saxons left, and the quarrel picked up where it had stopped.\n\nIn 1636 a tavern brawl between students was enough to set it off again. Harrach dealt with it himself and excommunicated a law student. Ferdinand III had had enough: the endless squabbling, he declared, was endangering the restoration of the faith in Bohemia. In 1638 he took the Karolinum back from the Jesuits and put law and medicine under an official of his own, a protector. That same year Pope Urban VIII raised Harrach's seminary to a university in its own right. The emperor refused to recognise it.\n\nSo Prague now had three schools of higher learning, and a priest who was not a Jesuit could hardly get a doctorate in theology at any of them.\n\nIn February 1652 two canons from Strahov, Vavřinec Weigl and Vít Rössler, both trained theologians, set off for Ingolstadt in Bavaria to get the degrees Prague could not give them. Their letters home to their abbot survive. Their room was so cramped they felt like geese in a fattening pen, the beer barely filled a jug, and the carp were the size of two-year-old fry back in Bohemia. In Prague they had been taught by Irish Franciscans in the tradition of Duns Scotus, which the Jesuit examiners did not much care for. Weigl wrote:\n\n[[quote:0]]\n\nThey passed anyway. In July 1652 both came home doctors of theology, once they had paid for the feast, the trumpeters, the gloves and the theses printed on silk. [[b]]To become doctors in Prague, two Prague priests had first had to go to Bavaria.[[/b]]\n\nIn the end it was the war that moved things along. In [[link:holding-the-bridge-1648]]1648[[/link]] Prague's students had held Charles Bridge against the Swedes, and that September the emperor wrote three times to thank the university's dean, professors and students. Some members of the student legion were made noblemen.\n\nOn 23 February 1654 imperial rescripts joined the two schools into one: the Charles-Ferdinand University, named after both its founders. On 4 March the union was proclaimed with full ceremony in the Týn Church, the church whose chalice had come down from its gable a generation before.\n\nTheology and philosophy, the faculties that decided what people should believe and how they should think, went to the Jesuits in the Klementinum. Law and medicine stayed in the Karolinum, with lay professors. Over all of it, on the Vienna model, the emperor set his own man, the superintendent.\n\nHarrach stayed chancellor, in name. The victors' thirty-year quarrel ended the way every quarrel in Bohemia ended now: Vienna decided.",
       "cz": "Na Starém Městě pražském stály pár minut chůze od sebe dvě školy. Jednou bylo Karolinum, univerzita Karla IV., kde byl kdysi rektorem [[link:who-is-jan-hus-1412]]Hus[[/link]]. Druhou Klementinum, kolej, kterou jezuité [[link:twelve-new-faces-1556]]otevřeli roku 1556[[/link]] u kamenného mostu. Roku 1616 jí císař Matyáš udělil práva univerzity.\n\nPo Bílé hoře, roku 1622, byla [[link:convert-or-leave-1627]]jezuitům předána[[/link]] i Karlova univerzita. Obě školy teď měly stejného pána a tím mělo být hotovo.\n\nNebylo. Kancléřem Karlovy univerzity byl odedávna pražský arcibiskup a tím byl teď Arnošt Vojtěch z Harrachu, muž, který [[link:no-more-elected-kings-1627]]korunoval Ferdinanda III.[[/link]] Harrach byl stejně katolický jako jezuité, a přesto nemohl snést, že univerzitu řídí oni. Opakovaně odmítl stát se kancléřem jejich univerzity a zakázal jim konat promoce v Karolinu. Roku 1628 si u císaře vymohl vlastní kněžský seminář a učit v něm povolal irské františkány.\n\nRoku 1631, když [[link:the-saxons-come-1631]]přišli Sasové[[/link]], jezuité z Prahy utekli a stará univerzita se nakrátko spravovala sama. Pak Sasové odtáhli a spor pokračoval tam, kde přestal.\n\nRoku 1636 ho znovu rozdmýchala hospodská rvačka studentů. Harrach ji vyřídil sám a jednoho studenta práv dal do klatby. Ferdinandu III. došla trpělivost: nekonečné tahanice podle něj nebezpečně ohrožovaly obnovu víry v Čechách. Roku 1638 vzal jezuitům Karolinum a práva s medicínou svěřil svému úředníkovi, protektorovi. Téhož roku povýšil papež Urban VIII. Harrachův seminář na samostatné vysoké učení. Císař to neuznal.\n\nPraha tak měla rázem tři vysoká učení, a kněz, který nebyl jezuita, na žádném z nich doktorát z teologie skoro nezískal.\n\nV únoru 1652 se dva premonstráti ze Strahova, Vavřinec Weigl a Vít Rössler, oba vzdělaní teologové, vydali do bavorského Ingolstadtu pro tituly, které jim Praha dát nemohla. Jejich dopisy opatovi se dochovaly. Bydleli tak natěsno, že si připadali jako husy na krmníku, piva bylo sotva na konvičku a kapři byli velcí jako v Čechách dvouletý plůdek. V Praze je učili irští františkáni v duchu Dunse Scota, a ten jezuitští zkoušející zrovna nemilovali. Weigl napsal:\n\n[[quote:0]]\n\nProšli i tak. V červenci 1652 se oba vrátili jako doktoři teologie, když předtím zaplatili hostinu, trubače, rukavice i teze tištěné na hedvábí. [[b]]Aby se z pražských kněží stali doktoři v Praze, museli si nejdřív zajet do Bavorska.[[/b]]\n\nVěci nakonec pohnula válka. Roku [[link:holding-the-bridge-1648]]1648[[/link]] drželi pražští studenti Karlův most proti Švédům a toho září císař třikrát psal děkanovi, profesorům a studentům univerzity, aby jim poděkoval. Někteří členové studentské legie byli povýšeni do šlechtického stavu.\n\nDne 23. února 1654 spojily císařské reskripty obě školy v jednu: Univerzitu Karlo-Ferdinandovu, pojmenovanou po obou zakladatelích. Dne 4. března bylo spojení slavnostně vyhlášeno v Týnském chrámu, tom, z jehož štítu před jednou generací sundali kalich.\n\nTeologie a filozofie, fakulty, které rozhodovaly, čemu mají lidé věřit a jak mají myslet, připadly jezuitům v Klementinu. Práva a medicína zůstaly v Karolinu se světskými profesory. Nad tím vším postavil císař podle vídeňského vzoru vlastního muže, superintendenta.\n\nHarrach zůstal kancléřem, podle jména. Třicetiletý spor vítězů skončil tak, jak teď v Čechách končil každý spor: rozhodla Vídeň.",
-      "zh": "布拉格老城里，有两所学校，走路只隔几分钟。一所是卡罗林学院，查理四世的大学，[[link:who-is-jan-hus-1412]]胡斯[[/link]]当年就是这里的校长。另一所是克莱门特学院，耶稣会[[link:twelve-new-faces-1556]]1556年在石桥边办起来的[[/link]]学校。1616年，马蒂亚斯皇帝给了它大学的资格。\n\n白山之后，1622年，查理大学也[[link:convert-or-leave-1627]]交给了耶稣会[[/link]]。两所学校归了同一个主人，按说事情就该了结了。\n\n并没有。查理大学的校监，历来由布拉格大主教兼任，而这时的大主教，是哈拉赫，就是[[link:no-more-elected-kings-1627]]给斐迪南三世加冕[[/link]]的那一位。哈拉赫和耶稣会一样是天主教徒，可他就是看不惯大学落在耶稣会手里。耶稣会几次请他来当他们大学的校监，他都不干，还不许他们在卡罗林学院里授学位。1628年，他从皇帝那里讨来许可，自己办了一所神学院，请爱尔兰的方济各会士来教书。\n\n1631年，[[link:the-saxons-come-1631]]萨克森人打来[[/link]]，耶稣会士逃出了布拉格，老大学自己做了一阵子主。后来萨克森人走了，架接着吵。\n\n1636年，学生在酒馆里打了一架，又把火点了起来。哈拉赫自己出手，把一个法学生开除了教籍。斐迪南三世终于受够了：照他的说法，这样没完没了地吵下去，会坏了在波希米亚恢复信仰的大事。1638年，他把卡罗林学院从耶稣会手里收了回来，法学和医学交给自己派的官员，叫作“保护人”。同一年，教皇乌尔班八世又把哈拉赫的神学院升成了一所大学。皇帝不认。\n\n这下布拉格一下子有了三所高等学府，可一个不是耶稣会士的神父，在哪一所都几乎拿不到神学博士。\n\n1652年2月，斯特拉霍夫修道院的两位修士，魏格尔和勒斯勒，都是学过神学的人，动身去了巴伐利亚的因戈尔施塔特，去拿布拉格给不了他们的学位。他们写回去给院长的信留了下来。住的地方挤得像填鸭的圈，啤酒倒出来还不满一小壶，端上桌的鲤鱼，跟波希米亚两年的鱼苗差不多大。他们在布拉格是跟爱尔兰方济各会士学的，学的是邓斯·司各脱那一派，偏偏耶稣会的考官不怎么待见这一派。魏格尔写道：\n\n[[quote:0]]\n\n结果两人还是过了。1652年7月，两人都成了神学博士，回到布拉格。之前还得付清酒席、号手、手套，还有印在丝绸上的论文的钱。[[b]]两个布拉格的神父，想在布拉格当博士，得先去一趟巴伐利亚。[[/b]]\n\n最后让事情有了转机的，是战争。[[link:holding-the-bridge-1648]]1648年[[/link]]，布拉格的学生在查理大桥上挡住了瑞典人，那年9月，皇帝接连写了三封信，感谢大学的院长、教授和学生。学生军团里，还有人因此封了贵族。\n\n1654年2月23日，皇帝的诏令把两所学校并成了一所：查理-斐迪南大学，两位创办人的名字都放了进去。3月4日，泰恩教堂里隆重宣布了合并。一代人之前，这座教堂山墙上的圣杯才刚被拆下来。\n\n神学和哲学，也就是决定人该信什么、该怎么想的两个系，归了克莱门特学院里的耶稣会。法学和医学留在卡罗林学院，由世俗教授来教。在这一切之上，皇帝照着维也纳的样子，安排了自己的人，叫作“总监”。\n\n哈拉赫还当着校监，挂个名。胜利者之间吵了三十年的架，最后的结局，和如今波希米亚所有的争吵一样：维也纳说了算。"
+      "zh": "布拉格老城里，有两所学校，走路只隔几分钟。一所是卡罗林学院，查理四世的大学，[[link:who-is-jan-hus-1412]]胡斯[[/link]]当年就是这里的校长。另一所是克莱门特学院，耶稣会[[link:twelve-new-faces-1556]]1556年在石桥边办起来的[[/link]]学校。1616年，马蒂亚斯皇帝给了它大学的资格。\n\n白山之后，1622年，查理大学也[[link:convert-or-leave-1627]]交给了耶稣会[[/link]]。两所学校归了同一个主人，按说事情就该了结了。\n\n并没有。查理大学的校监，历来由布拉格大主教兼任，而这时的大主教，是哈拉赫，就是[[link:no-more-elected-kings-1627]]给斐迪南三世加冕[[/link]]的那一位。哈拉赫和耶稣会一样是天主教徒，可他就是看不惯大学落在耶稣会手里。耶稣会几次请他来当他们大学的校监，他都不干，还不许他们在卡罗林学院里授学位。1628年，他从皇帝那里讨来许可，自己办了一所神学院，请爱尔兰的方济各会士来教书。\n\n1631年，[[link:the-saxons-come-1631]]萨克森人打来[[/link]]，耶稣会士逃出了布拉格，老大学自己做了一阵子主。后来萨克森人走了，架接着吵。\n\n1636年，学生在酒馆里打了一架，又把火点了起来。哈拉赫自己出手，把一个法学生开除了教籍。斐迪南三世终于受够了：照他的说法，这样没完没了地吵下去，会坏了在波希米亚恢复信仰的大事。1638年，他把卡罗林学院从耶稣会手里收了回来，法学和医学交给自己派的官员，叫作“保护人”。同一年，教皇乌尔班八世又把哈拉赫的神学院升成了一所大学。皇帝不认。\n\n这下布拉格一下子有了三所高等学府，可一个不是耶稣会士的神父，在哪一所都几乎拿不到神学博士。\n\n1652年2月，斯特拉霍夫修道院的两位修士，魏格尔和勒斯勒，都是学过神学的人，动身去了巴伐利亚的因戈尔施塔特，去拿布拉格给不了他们的学位。他们写回去给院长的信留了下来。住的地方挤得像填鸭的圈，啤酒倒出来还不满一小壶，端上桌的鲤鱼，跟波希米亚两年的鱼苗差不多大。他们在布拉格是跟爱尔兰方济各会士学的，学的是邓斯·司各脱那一派，偏偏耶稣会的考官不怎么待见这一派。魏格尔写道：\n\n[[quote:0]]\n\n结果两人还是过了。1652年7月，两人都成了神学博士，回到布拉格。之前还得付清酒席、号手、手套，还有印在丝绸上的论文的钱。[[b]]两个布拉格的神父，想在布拉格当博士，得先去一趟巴伐利亚。[[/b]]\n\n最后让事情有了转机的，是战争。[[link:holding-the-bridge-1648]]1648年[[/link]]，布拉格的学生在查理大桥上挡住了瑞典人，那年9月，皇帝接连写了三封信，感谢大学的院长、教授和学生。学生军团里，还有人因此封了贵族。\n\n1654年2月23日，皇帝的诏令把两所学校并成了一所：查理-斐迪南大学，两位创办人的名字都放了进去。3月4日，泰恩教堂里隆重宣布了合并。一代人之前，这座教堂山墙上的圣杯才刚被拆下来。\n\n神学和哲学，也就是决定人该信什么、该怎么想的两个系，归了克莱门特学院里的耶稣会。法学和医学留在卡罗林学院，由世俗教授来教。在这一切之上，皇帝照着维也纳的样子，安排了自己的人，叫作“总监”。\n\n哈拉赫还当着校监，挂个名。胜利者之间吵了三十年的架，最后的结局，和如今波希米亚所有的争吵一样：维也纳说了算。",
+      "de": "In der Prager Altstadt standen zwei Schulen ein paar Gehminuten voneinander entfernt. Die eine war das Karolinum, die Universität Karls IV., deren Rektor einst [[link:who-is-jan-hus-1412]]Hus[[/link]] gewesen war. Die andere war das Klementinum, das Kolleg, das die Jesuiten [[link:twelve-new-faces-1556]]1556 eröffnet[[/link]] hatten, an der steinernen Brücke. 1616 verlieh ihm Kaiser Matthias die Rechte einer Universität.\n\nNach dem Weißen Berg, 1622, wurde auch die Karlsuniversität [[link:convert-or-leave-1627]]den Jesuiten übergeben[[/link]]. Beide Schulen hatten jetzt denselben Besitzer, und damit hätte die Sache erledigt sein sollen.\n\nWar sie nicht. Nach altem Recht war Kanzler der Karlsuniversität der Prager Erzbischof, und Erzbischof war nun Ernst Adalbert von Harrach, der Mann, der [[link:no-more-elected-kings-1627]]Ferdinand III. gekrönt[[/link]] hatte. Harrach war genauso katholisch wie die Jesuiten, und er konnte es nicht ertragen, dass sie die Universität führten. Mehr als einmal weigerte er sich, Kanzler ihrer Universität zu sein, und er verbot ihnen, im Karolinum Promotionen abzuhalten. 1628 erwirkte er beim Kaiser die Erlaubnis, ein eigenes Seminar zu gründen, und holte irische Franziskaner als Lehrer dorthin.\n\n1631, als [[link:the-saxons-come-1631]]die Sachsen kamen[[/link]], flohen die Jesuiten aus Prag, und die alte Universität verwaltete sich kurz wieder selbst. Dann zogen die Sachsen ab, und der Streit ging dort weiter, wo er aufgehört hatte.\n\n1636 genügte eine Wirtshausschlägerei unter Studenten, um ihn wieder zu entfachen. Harrach nahm die Sache selbst in die Hand und exkommunizierte einen Jurastudenten. Ferdinand III. hatte genug: Das endlose Gezänk, erklärte er, gefährde die Wiederherstellung des Glaubens in Böhmen. 1638 nahm er den Jesuiten das Karolinum wieder ab und stellte Recht und Medizin unter einen eigenen Beamten, einen Protektor. Im selben Jahr erhob Papst Urban VIII. Harrachs Seminar zu einer eigenen Universität. Der Kaiser weigerte sich, sie anzuerkennen.\n\nPrag hatte nun also drei Hochschulen, und ein Priester, der kein Jesuit war, konnte an keiner von ihnen so recht einen Doktor der Theologie erwerben.\n\nIm Februar 1652 machten sich zwei Chorherren aus Strahov, Vavřinec Weigl und Vít Rössler, beide ausgebildete Theologen, auf den Weg nach Ingolstadt in Bayern, um die Grade zu holen, die Prag ihnen nicht geben konnte. Ihre Briefe an ihren Abt sind erhalten. Ihr Zimmer war so eng, dass sie sich wie Gänse im Mastkoben fühlten, das Bier füllte kaum einen Krug, und die Karpfen waren so groß wie zweijährige Setzlinge daheim in Böhmen. In Prag hatten irische Franziskaner sie in der Tradition des Duns Scotus unterrichtet, was den jesuitischen Prüfern nicht besonders gefiel. Weigl schrieb:\n\n[[quote:0]]\n\nSie bestanden trotzdem. Im Juli 1652 kehrten beide als Doktoren der Theologie heim, nachdem sie das Festmahl, die Trompeter, die Handschuhe und die auf Seide gedruckten Thesen bezahlt hatten. [[b]]Um in Prag Doktor zu werden, mussten zwei Prager Priester erst nach Bayern reisen.[[/b]]\n\nAm Ende war es der Krieg, der die Dinge voranbrachte. [[link:holding-the-bridge-1648]]1648[[/link]] hatten die Prager Studenten die Karlsbrücke gegen die Schweden gehalten, und im September jenes Jahres schrieb der Kaiser dreimal, um dem Dekan, den Professoren und den Studenten der Universität zu danken. Einige Mitglieder der Studentenlegion wurden in den Adelsstand erhoben.\n\nAm 23. Februar 1654 vereinigten kaiserliche Reskripte die beiden Schulen zu einer: der Karl-Ferdinands-Universität, benannt nach ihren beiden Gründern. Am 4. März wurde die Vereinigung mit allem Zeremoniell in der Teynkirche verkündet, der Kirche, deren Kelch eine Generation zuvor von ihrem Giebel geholt worden war.\n\nTheologie und Philosophie, die Fakultäten, die bestimmten, was die Menschen glauben und wie sie denken sollten, gingen an die Jesuiten im Klementinum. Recht und Medizin blieben mit weltlichen Professoren im Karolinum. Über das Ganze setzte der Kaiser nach Wiener Vorbild seinen eigenen Mann, den Superintendenten.\n\nHarrach blieb Kanzler, dem Namen nach. Der dreißigjährige Streit der Sieger endete so, wie jeder Streit in Böhmen jetzt endete: Wien entschied."
     },
     "quotes": [
       {
         "text": {
           "en": "We poor wretches, with our Scotus, are in for a good hard scrubbing.",
           "cz": "My ubožáci se svým Scotem dostaneme pěkně ostrým louhem.",
-          "zh": "我们这两个可怜虫，带着我们的司各脱，怕是要被狠狠地搓洗一番了。"
+          "zh": "我们这两个可怜虫，带着我们的司各脱，怕是要被狠狠地搓洗一番了。",
+          "de": "Wir armen Schlucker mit unserem Scotus werden hier ordentlich geschrubbt werden."
         },
         "attribution": {
           "en": "Vavřinec Weigl and Vít Rössler, letter from Ingolstadt to the abbot of Strahov, 17 February 1652",
           "cz": "Vavřinec Weigl a Vít Rössler, dopis z Ingolstadtu strahovskému opatovi, 17. února 1652",
-          "zh": "魏格尔与勒斯勒从因戈尔施塔特写给斯特拉霍夫院长的信，1652年2月17日"
+          "zh": "魏格尔与勒斯勒从因戈尔施塔特写给斯特拉霍夫院长的信，1652年2月17日",
+          "de": "Vavřinec Weigl und Vít Rössler, Brief aus Ingolstadt an den Abt von Strahov, 17. Februar 1652"
         }
       }
     ],
@@ -34445,7 +34484,8 @@ export const historyEvents = [
         "relation": {
           "en": "Charles IV's university, taken from the Jesuits in 1638; law and medicine stayed here after 1654",
           "cz": "Univerzita Karla IV., roku 1638 odebraná jezuitům; po roce 1654 tu zůstala práva a medicína",
-          "zh": "查理四世的大学，1638年从耶稣会手里收回；1654年后，法学和医学留在这里"
+          "zh": "查理四世的大学，1638年从耶稣会手里收回；1654年后，法学和医学留在这里",
+          "de": "Die Universität Karls IV., 1638 den Jesuiten wieder abgenommen; Recht und Medizin blieben nach 1654 hier"
         }
       },
       {
@@ -34453,7 +34493,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Jesuit college, a university from 1616; theology and philosophy were taught here after 1654",
           "cz": "Jezuitská kolej, od roku 1616 univerzita; po roce 1654 se tu učila teologie a filozofie",
-          "zh": "耶稣会的学院，1616年起是大学；1654年后，神学和哲学在这里教"
+          "zh": "耶稣会的学院，1616年起是大学；1654年后，神学和哲学在这里教",
+          "de": "Das Jesuitenkolleg, ab 1616 eine Universität; nach 1654 wurden hier Theologie und Philosophie gelehrt"
         }
       },
       {
@@ -34461,7 +34502,8 @@ export const historyEvents = [
         "relation": {
           "en": "Where the union was proclaimed on 4 March 1654",
           "cz": "Zde bylo 4. března 1654 vyhlášeno spojení obou univerzit",
-          "zh": "1654年3月4日，在这里宣布了两校合并"
+          "zh": "1654年3月4日，在这里宣布了两校合并",
+          "de": "Hier wurde am 4. März 1654 die Vereinigung verkündet"
         }
       },
       {
@@ -34469,7 +34511,8 @@ export const historyEvents = [
         "relation": {
           "en": "Home of Weigl and Rössler, who had to go to Ingolstadt for their doctorates",
           "cz": "Domov Weigla a Rösslera, kteří si pro doktoráty museli dojet do Ingolstadtu",
-          "zh": "魏格尔和勒斯勒的修道院，两人得去因戈尔施塔特拿博士学位"
+          "zh": "魏格尔和勒斯勒的修道院，两人得去因戈尔施塔特拿博士学位",
+          "de": "Heimat von Weigl und Rössler, die für ihren Doktor nach Ingolstadt mussten"
         }
       }
     ],
@@ -34480,7 +34523,8 @@ export const historyEvents = [
       {
         "en": "4 March 1654, the Týn Church: an imperial commissioner reads out the union of the two universities. On the left Cardinal Harrach and the Karolinum's professors, on the right the Jesuits; in front, students, some still wearing the swords of 1648.",
         "cz": "4. března 1654, Týnský chrám: císařský komisař čte listinu o spojení obou univerzit. Vlevo kardinál Harrach a profesoři Karolina, vpravo jezuité; vpředu studenti, někteří ještě s meči z roku 1648.",
-        "zh": "1654年3月4日，泰恩教堂。皇帝派来的官员宣读两校合并的诏书。左边是哈拉赫枢机主教和卡罗林学院的教授，右边是耶稣会士；前面是学生，有几个腰间还佩着1648年守城时的剑。"
+        "zh": "1654年3月4日，泰恩教堂。皇帝派来的官员宣读两校合并的诏书。左边是哈拉赫枢机主教和卡罗林学院的教授，右边是耶稣会士；前面是学生，有几个腰间还佩着1648年守城时的剑。",
+        "de": "4. März 1654, Teynkirche: Ein kaiserlicher Kommissar verliest die Vereinigung der beiden Universitäten. Links Kardinal Harrach und die Professoren des Karolinums, rechts die Jesuiten; vorn Studenten, manche noch mit den Degen von 1648."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles-Ferdinand_University"
@@ -34504,34 +34548,40 @@ export const historyEvents = [
     "year": {
       "en": "1648 – 1720s",
       "cz": "1648 – 20. léta 18. století",
-      "zh": "1648年－18世纪20年代"
+      "zh": "1648年－18世纪20年代",
+      "de": "1648 – 1720er-Jahre"
     },
     "title": {
       "en": "Armour for Prague",
       "cz": "Praha v brnění",
-      "zh": "给布拉格穿上铠甲"
+      "zh": "给布拉格穿上铠甲",
+      "de": "Ein Panzer für Prag"
     },
     "hookLine": {
       "en": "The war was over, so the emperor turned Prague into a fortress.",
       "cz": "Válka skončila, a tak císař udělal z Prahy pevnost.",
-      "zh": "仗打完了，于是皇帝把布拉格改成了一座要塞。"
+      "zh": "仗打完了，于是皇帝把布拉格改成了一座要塞。",
+      "de": "Der Krieg war vorbei, also machte der Kaiser Prag zur Festung."
     },
     "summary": {
       "en": "The siege of [[link:holding-the-bridge-1648]]1648[[/link]] had shown everyone what was wrong with Prague's walls. They were Gothic, built under Charles IV for a world of arrows and siege ladders. Since 1639 earthen bastions had been heaped up in front of them, but the Swedish guns broke through into the New Town all the same.\n\nThat same year, as soon as the Swedes had left, a general sent a memorandum to Vienna. He was Raimondo Montecuccoli, the young officer the Swedes had [[link:here-come-the-liberators-1639]]captured in 1639[[/link]]. Bohemia, he wrote, needed seven fortresses, and first of all Prague, \"the capital and the heart of the land\", with two citadels of its own. On 28 January 1650 Colonel Innocenzo Conti, who had fought on Prague's walls in 1648, presented a plan. In 1653 Ferdinand III declared Prague a fortress.\n\nAgainst whom, exactly? The Turks were fighting far off in Hungary, and the Swedes had gone home. Historians think the reasons lay closer to home: the emperor and his generals still remembered [[link:the-good-old-bohemian-way-1618]]1618[[/link]]. [[b]]A fortress in the middle of Bohemia would guard Habsburg rule against enemies from outside, and against trouble from inside too.[[/b]]\n\nAround the Lesser Town and Hradčany rose twenty bastions, and around the New Town eleven more. The Old Town needed none of its own: it sat safely inside. The new ramparts were earth faced with brick, the corners dressed in sandstone, their tops some eleven or twelve metres above the floor of a deep ditch. Every bastion got a number and a name, mostly after a saint or a nearby church: St Wenceslas, St Ludmila, St Adalbert. Among them were also St Ignatius, St Francis Xavier and St Francis Borgia, three saints of the [[link:who-were-the-jesuits-1556]]Jesuits[[/link]].\n\nThe Bohemian diet paid, voting 30,000 gulden for the fortifications of Prague and Cheb every year, on top of all its other taxes. Prague now had a fortress to pay for, whether it wanted one or not.\n\nThe heaviest hand fell on Vyšehrad. The hill of the first princes had long been a small town of a couple of hundred souls, with a town hall, a school, the canons' houses and a few streets. From 1653 most of it was pulled down to make room for a citadel. When the clerks of the new [[link:deserted-1654]]tax register[[/link]] came by in 1654, nobody was left living in the upper town. An old account of Vyšehrad describes what the builders made of it:\n\n[[quote:0]]\n\nThe road up to the citadel now passed through two new gates: first the plain Tábor Gate, then the Leopold Gate, decorated and named after the new emperor, Leopold I. It is usually credited to Carlo Lurago, a builder from near Lake Como.\n\nIt took some seventy years to finish the whole ring. By the time the last gates were in place, in the 1720s, the armour was already out of date.",
       "cz": "Obléhání roku [[link:holding-the-bridge-1648]]1648[[/link]] všem ukázalo, co je s pražskými hradbami špatně. Byly gotické, postavené za Karla IV. pro svět šípů a útočných žebříků. Od roku 1639 se před nimi navršovaly hliněné bastiony, ale švédská děla si cestu do Nového Města prorazila stejně.\n\nJeště téhož roku, hned po odchodu Švédů, poslal jeden generál do Vídně memorandum. Byl to Raimondo Montecuccoli, ten mladý důstojník, kterého Švédové [[link:here-come-the-liberators-1639]]zajali roku 1639[[/link]]. Čechy podle něj potřebovaly sedm pevností, a především Prahu, „hlavní město a srdce země“, se dvěma vlastními citadelami. Dne 28. ledna 1650 předložil plán plukovník Innocenzo Conti, který roku 1648 sám bojoval na pražských hradbách. Roku 1653 prohlásil Ferdinand III. Prahu za pevnost.\n\nProti komu vlastně? Turci bojovali daleko v Uhrách a Švédové odešli domů. Historici soudí, že důvody byly bližší: císař a jeho generálové měli v živé paměti rok [[link:the-good-old-bohemian-way-1618]]1618[[/link]]. [[b]]Pevnost uprostřed Čech měla chránit habsburskou vládu před nepřítelem zvenčí, a stejně tak před nepokoji zevnitř.[[/b]]\n\nKolem Malé Strany a Hradčan vyrostlo dvacet bastionů, kolem Nového Města dalších jedenáct. Staré Město žádné vlastní nepotřebovalo: leželo bezpečně uvnitř. Nové valy byly hliněné s cihlovým pláštěm, nároží obložená pískovcem, a jejich koruna se zvedala asi jedenáct až dvanáct metrů nad dno hlubokého příkopu. Každý bastion dostal číslo a jméno, většinou po světci nebo nedalekém kostele: sv. Václav, sv. Ludmila, sv. Vojtěch. Mezi nimi i sv. Ignác, sv. František Xaverský a sv. František Borgiáš, tři světci [[link:who-were-the-jesuits-1556]]jezuitů[[/link]].\n\nPlatil český sněm: každý rok k ostatním berním odhlasoval 30 000 zlatých na opevnění Prahy a Chebu. Praha teď měla pevnost, kterou musela platit, ať ji chtěla, nebo ne.\n\nNejtvrději to odnesl Vyšehrad. Hora prvních knížat byla už dlouho jen městečkem o pár stovkách duší, s radnicí, školou, kanovnickými domy a několika ulicemi. Od roku 1653 se většina z toho bourala, aby uvolnila místo citadele. Když roku 1654 přišli písaři nové [[link:deserted-1654]]berní ruly[[/link]], v horním městě už nikdo nebydlel. Jedno staré líčení vyšehradských dějin popisuje, co z něj stavitelé udělali:\n\n[[quote:0]]\n\nCesta nahoru do citadely vedla teď dvěma novými branami: nejdřív prostou Táborskou, pak zdobenou Leopoldovou, pojmenovanou po novém císaři Leopoldu I. Obvykle se připisuje Carlu Luragovi, staviteli od jezera Como.\n\nCelý prstenec se stavěl asi sedmdesát let. Než ve 20. letech 18. století stály poslední brány, bylo brnění už zastaralé.",
-      "zh": "[[link:holding-the-bridge-1648]]1648年[[/link]]那场围城，让人人都看清了布拉格的城墙出了什么毛病。这些墙是哥特时代的，是查理四世那会儿为防弓箭和云梯修的。从1639年起，墙外就堆起了土棱堡，可瑞典人的大炮还是轰开了新城的城墙。\n\n瑞典人刚走，同一年，一位将军就往维也纳递了一份备忘录。他叫蒙特库科利，就是[[link:here-come-the-liberators-1639]]1639年[[/link]]被瑞典人俘虏的那个年轻军官。他写道，波希米亚需要七座要塞，头一座就是布拉格，“首都，这片土地的心脏”，还要给它配两座内堡。1650年1月28日，1648年亲自在布拉格城头打过仗的孔蒂上校，交上了一份方案。1653年，斐迪南三世宣布：布拉格从此是一座要塞。\n\n可这是要防谁呢？土耳其人在遥远的匈牙利打仗，瑞典人也回家了。史学家认为，原因其实就在家门口：皇帝和他的将军们，都还记得[[link:the-good-old-bohemian-way-1618]]1618年[[/link]]。[[b]]在波希米亚正中间立一座要塞，既能防外敌，也能防着里面再出乱子，好守住哈布斯堡的江山。[[/b]]\n\n小城和城堡区外围，修起了二十座棱堡，新城外面又修了十一座。老城不用另修：它本来就被围在里面。新城墙是土堆的，外面砌一层砖，墙角包上砂岩，墙顶离深沟的沟底有十一二米高。每座棱堡都编了号，起了名，大多取自圣人或附近的教堂：圣瓦茨拉夫、圣卢德米拉、圣沃伊捷赫。其中还有圣依纳爵、圣方济各·沙勿略和圣方济各·博尔贾，三位都是[[link:who-were-the-jesuits-1556]]耶稣会[[/link]]的圣人。\n\n钱由波希米亚议会出：除了别的税，每年还要另外批三万古尔登，修布拉格和海布的城防。布拉格就这样有了一座要塞，不管它想不想要，钱都得出。\n\n受苦最重的是维谢赫拉德。这座最早的公爵们住过的山，早就只剩一个两三百人的小镇，有市政厅、学校、教士的住宅，还有几条街。从1653年起，这些大多被拆掉，给内堡腾地方。1654年，新[[link:deserted-1654]]税册[[/link]]的书记员来登记时，山上的镇子里已经一个住户也没有了。一部讲维谢赫拉德历史的老书，这样记下了工匠们把它变成了什么样：\n\n[[quote:0]]\n\n从此，上内堡的路要穿过两道新城门：先是朴素的塔博尔门，然后是装饰华丽的利奥波德门，以新皇帝利奥波德一世命名。一般认为，它出自来自科莫湖畔的建筑师卢拉戈之手。\n\n整圈城墙，前前后后修了七十年左右。等到18世纪20年代，最后几道城门立起来的时候，这身铠甲已经过时了。"
+      "zh": "[[link:holding-the-bridge-1648]]1648年[[/link]]那场围城，让人人都看清了布拉格的城墙出了什么毛病。这些墙是哥特时代的，是查理四世那会儿为防弓箭和云梯修的。从1639年起，墙外就堆起了土棱堡，可瑞典人的大炮还是轰开了新城的城墙。\n\n瑞典人刚走，同一年，一位将军就往维也纳递了一份备忘录。他叫蒙特库科利，就是[[link:here-come-the-liberators-1639]]1639年[[/link]]被瑞典人俘虏的那个年轻军官。他写道，波希米亚需要七座要塞，头一座就是布拉格，“首都，这片土地的心脏”，还要给它配两座内堡。1650年1月28日，1648年亲自在布拉格城头打过仗的孔蒂上校，交上了一份方案。1653年，斐迪南三世宣布：布拉格从此是一座要塞。\n\n可这是要防谁呢？土耳其人在遥远的匈牙利打仗，瑞典人也回家了。史学家认为，原因其实就在家门口：皇帝和他的将军们，都还记得[[link:the-good-old-bohemian-way-1618]]1618年[[/link]]。[[b]]在波希米亚正中间立一座要塞，既能防外敌，也能防着里面再出乱子，好守住哈布斯堡的江山。[[/b]]\n\n小城和城堡区外围，修起了二十座棱堡，新城外面又修了十一座。老城不用另修：它本来就被围在里面。新城墙是土堆的，外面砌一层砖，墙角包上砂岩，墙顶离深沟的沟底有十一二米高。每座棱堡都编了号，起了名，大多取自圣人或附近的教堂：圣瓦茨拉夫、圣卢德米拉、圣沃伊捷赫。其中还有圣依纳爵、圣方济各·沙勿略和圣方济各·博尔贾，三位都是[[link:who-were-the-jesuits-1556]]耶稣会[[/link]]的圣人。\n\n钱由波希米亚议会出：除了别的税，每年还要另外批三万古尔登，修布拉格和海布的城防。布拉格就这样有了一座要塞，不管它想不想要，钱都得出。\n\n受苦最重的是维谢赫拉德。这座最早的公爵们住过的山，早就只剩一个两三百人的小镇，有市政厅、学校、教士的住宅，还有几条街。从1653年起，这些大多被拆掉，给内堡腾地方。1654年，新[[link:deserted-1654]]税册[[/link]]的书记员来登记时，山上的镇子里已经一个住户也没有了。一部讲维谢赫拉德历史的老书，这样记下了工匠们把它变成了什么样：\n\n[[quote:0]]\n\n从此，上内堡的路要穿过两道新城门：先是朴素的塔博尔门，然后是装饰华丽的利奥波德门，以新皇帝利奥波德一世命名。一般认为，它出自来自科莫湖畔的建筑师卢拉戈之手。\n\n整圈城墙，前前后后修了七十年左右。等到18世纪20年代，最后几道城门立起来的时候，这身铠甲已经过时了。",
+      "de": "Die Belagerung von [[link:holding-the-bridge-1648]]1648[[/link]] hatte allen gezeigt, was mit Prags Mauern nicht stimmte. Sie waren gotisch, unter Karl IV. für eine Welt aus Pfeilen und Sturmleitern gebaut. Seit 1639 hatte man vor ihnen Erdbastionen aufgeschüttet, doch die schwedischen Kanonen brachen trotzdem in die Neustadt durch.\n\nNoch im selben Jahr, kaum dass die Schweden fort waren, schickte ein General eine Denkschrift nach Wien. Es war Raimondo Montecuccoli, der junge Offizier, den die Schweden [[link:here-come-the-liberators-1639]]1639 gefangen genommen[[/link]] hatten. Böhmen, schrieb er, brauche sieben Festungen, und zuallererst Prag, „die Hauptstadt und das Herz des Landes“, mit zwei eigenen Zitadellen. Am 28. Januar 1650 legte Oberst Innocenzo Conti, der 1648 auf Prags Mauern gekämpft hatte, einen Plan vor. 1653 erklärte Ferdinand III. Prag zur Festung.\n\nGegen wen eigentlich? Die Türken kämpften weit weg in Ungarn, und die Schweden waren heimgegangen. Historiker vermuten die Gründe näher: Der Kaiser und seine Generäle erinnerten sich noch an [[link:the-good-old-bohemian-way-1618]]1618[[/link]]. [[b]]Eine Festung mitten in Böhmen sollte die Habsburgerherrschaft gegen Feinde von außen schützen, und auch gegen Unruhe von innen.[[/b]]\n\nUm Kleinseite und Hradschin wuchsen zwanzig Bastionen empor, um die Neustadt elf weitere. Die Altstadt brauchte keine eigenen: Sie lag sicher in der Mitte. Die neuen Wälle bestanden aus Erde mit Ziegelverkleidung, die Ecken mit Sandstein eingefasst, ihre Krone etwa elf, zwölf Meter über der Sohle eines tiefen Grabens. Jede Bastion bekam eine Nummer und einen Namen, meist nach einem Heiligen oder einer nahen Kirche: St. Wenzel, St. Ludmila, St. Adalbert. Darunter waren auch St. Ignatius, St. Franz Xaver und St. Franz Borgia, drei Heilige der [[link:who-were-the-jesuits-1556]]Jesuiten[[/link]].\n\nZahlen musste der böhmische Landtag: Jedes Jahr bewilligte er 30.000 Gulden für die Befestigungen von Prag und Eger, zusätzlich zu all seinen anderen Steuern. Prag hatte nun eine Festung zu bezahlen, ob es eine wollte oder nicht.\n\nAm härtesten traf es den Wyschehrad. Der Hügel der ersten Fürsten war längst ein Städtchen mit ein paar Hundert Seelen, mit Rathaus, Schule, den Häusern der Kanoniker und ein paar Gassen. Ab 1653 wurde das meiste davon abgerissen, um Platz für eine Zitadelle zu schaffen. Als die Schreiber des neuen [[link:deserted-1654]]Steuerverzeichnisses[[/link]] 1654 vorbeikamen, wohnte in der Oberstadt niemand mehr. Eine alte Geschichte des Wyschehrads beschreibt, was die Bauleute daraus machten:\n\n[[quote:0]]\n\nDer Weg hinauf zur Zitadelle führte nun durch zwei neue Tore: zuerst das schlichte Tabor-Tor, dann das Leopoldstor, geschmückt und nach dem neuen Kaiser Leopold I. benannt. Es wird meist Carlo Lurago zugeschrieben, einem Baumeister aus der Gegend des Comer Sees.\n\nEs dauerte etwa siebzig Jahre, den ganzen Ring fertigzustellen. Als in den 1720er-Jahren die letzten Tore standen, war der Panzer bereits veraltet."
     },
     "quotes": [
       {
         "text": {
           "en": "The walls and ramparts built in ancient times were torn down; the old castle, already in ruins, was scattered; thirty-one houses, small and large, were overturned. […] Where there was level ground, there is now a pit and a trench; where there used to be a hollow, there is a high bank; where a street ran through, there are high walls; where houses stood, people now walk and drive.",
           "cz": "Zdi a hradby od starodávna vystavené byly zbořeny; zámek starý zbořený rozmetán, domů menších a větších 31 vyvráceno bylo […] kde rovina byla, tu důl a zákop, kde dolina bývala, tu jest vysoký násyp, kde průchod ulice byla, tu jsou vysoké zdi; kde domy stávaly, tudy se nyní chodí a jezdí.",
-          "zh": "自古筑起的城墙和壁垒，都拆了；本已残破的旧城堡，夷平了；大大小小三十一座房子，推倒了。……原来是平地的，成了坑和壕沟；原来是洼地的，堆起了高高的土坡；原来有街穿过的，立起了高墙；原来有房子的地方，如今人在上面走，车在上面跑。"
+          "zh": "自古筑起的城墙和壁垒，都拆了；本已残破的旧城堡，夷平了；大大小小三十一座房子，推倒了。……原来是平地的，成了坑和壕沟；原来是洼地的，堆起了高高的土坡；原来有街穿过的，立起了高墙；原来有房子的地方，如今人在上面走，车在上面跑。",
+          "de": "Die in alten Zeiten erbauten Mauern und Wälle wurden niedergerissen, die alte, schon verfallene Burg zerstreut, einunddreißig kleine und große Häuser umgestürzt. […] Wo ebener Boden war, ist jetzt eine Grube und ein Graben; wo früher eine Senke war, ist ein hoher Wall; wo eine Gasse hindurchführte, stehen hohe Mauern; wo Häuser standen, gehen und fahren jetzt die Leute."
         },
         "attribution": {
           "en": "Václav Ruffer, History of Vyšehrad, 1861",
           "cz": "Václav Ruffer, Historie vyšehradská, 1861",
-          "zh": "鲁费尔，《维谢赫拉德史》，1861年"
+          "zh": "鲁费尔，《维谢赫拉德史》，1861年",
+          "de": "Václav Ruffer, Geschichte des Wyschehrads, 1861"
         }
       }
     ],
@@ -34541,7 +34591,8 @@ export const historyEvents = [
         "relation": {
           "en": "The old princely hill, cleared from 1653 to make room for the citadel",
           "cz": "Stará knížecí hora, od roku 1653 vyklizená pro citadelu",
-          "zh": "古老的公爵之山，1653年起被清空，给内堡腾地方"
+          "zh": "古老的公爵之山，1653年起被清空，给内堡腾地方",
+          "de": "Der alte Fürstenhügel, ab 1653 geräumt, um Platz für die Zitadelle zu schaffen"
         }
       },
       {
@@ -34549,7 +34600,8 @@ export const historyEvents = [
         "relation": {
           "en": "The citadel's plain outer gate, built in the 1650s",
           "cz": "Prostá vnější brána citadely z 50. let 17. století",
-          "zh": "内堡朴素的外城门，建于17世纪50年代"
+          "zh": "内堡朴素的外城门，建于17世纪50年代",
+          "de": "Das schlichte äußere Tor der Zitadelle, in den 1650er-Jahren erbaut"
         }
       },
       {
@@ -34557,7 +34609,8 @@ export const historyEvents = [
         "relation": {
           "en": "The citadel's decorated main gate, named after Leopold I",
           "cz": "Zdobená hlavní brána citadely, pojmenovaná po Leopoldu I.",
-          "zh": "内堡装饰华丽的正门，以利奥波德一世命名"
+          "zh": "内堡装饰华丽的正门，以利奥波德一世命名",
+          "de": "Das geschmückte Haupttor der Zitadelle, nach Leopold I. benannt"
         }
       },
       {
@@ -34565,7 +34618,8 @@ export const historyEvents = [
         "relation": {
           "en": "One of the New Town's eleven bastions, still standing above the Nusle valley",
           "cz": "Jeden z jedenácti novoměstských bastionů, dodnes stojí nad Nuselským údolím",
-          "zh": "新城十一座棱堡之一，至今还立在努斯莱山谷之上"
+          "zh": "新城十一座棱堡之一，至今还立在努斯莱山谷之上",
+          "de": "Eine der elf Bastionen der Neustadt, die noch heute über dem Nusle-Tal steht"
         }
       },
       {
@@ -34573,7 +34627,8 @@ export const historyEvents = [
         "relation": {
           "en": "A walk along the citadel's ramparts, on the bastion of St Leopold",
           "cz": "Procházka po valech citadely, na bastionu sv. Leopolda",
-          "zh": "沿着内堡的城墙散步，脚下就是圣利奥波德棱堡"
+          "zh": "沿着内堡的城墙散步，脚下就是圣利奥波德棱堡",
+          "de": "Ein Spaziergang über die Wälle der Zitadelle, auf der Bastion St. Leopold"
         }
       },
       {
@@ -34581,7 +34636,8 @@ export const historyEvents = [
         "relation": {
           "en": "A long surviving stretch of the left-bank ramparts at the foot of Petřín",
           "cz": "Dlouhý dochovaný úsek hradeb levého břehu na úpatí Petřína",
-          "zh": "左岸城墙留存下来的一长段，就在佩特任山脚"
+          "zh": "左岸城墙留存下来的一长段，就在佩特任山脚",
+          "de": "Ein langes erhaltenes Stück der Wälle am linken Ufer, am Fuß des Petřín"
         }
       },
       {
@@ -34589,7 +34645,8 @@ export const historyEvents = [
         "relation": {
           "en": "Finished in 1721, one of the ring's last gates and the only one left on the left bank",
           "cz": "Dokončena roku 1721, jedna z posledních bran prstence a jediná, která na levém břehu zůstala",
-          "zh": "1721年建成，是这圈城墙最后修起的城门之一，也是左岸唯一留下来的一座"
+          "zh": "1721年建成，是这圈城墙最后修起的城门之一，也是左岸唯一留下来的一座",
+          "de": "1721 vollendet, eines der letzten Tore des Rings und das einzige, das am linken Ufer übrig ist"
         }
       }
     ],
@@ -34600,7 +34657,8 @@ export const historyEvents = [
       {
         "en": "Vyšehrad, 1654: the last townspeople leave with a handcart as their houses come down. On the right a new brick bastion goes up, and an Italian engineer points out the plan of the citadel.",
         "cz": "Vyšehrad, 1654: poslední obyvatelé odcházejí s vozíkem a jejich domy se bourají. Vpravo roste nový cihlový bastion a italský inženýr ukazuje plán citadely.",
-        "zh": "1654年的维谢赫拉德：最后几位居民推着手推车离开，身后的房子正在被拆。右边，一座新的砖砌棱堡正在升起，一位意大利工程师拿着内堡的图纸指点。"
+        "zh": "1654年的维谢赫拉德：最后几位居民推着手推车离开，身后的房子正在被拆。右边，一座新的砖砌棱堡正在升起，一位意大利工程师拿着内堡的图纸指点。",
+        "de": "Wyschehrad, 1654: Die letzten Bewohner ziehen mit einem Handkarren fort, während ihre Häuser fallen. Rechts wächst eine neue Ziegelbastion empor, und ein italienischer Ingenieur zeigt auf den Plan der Zitadelle."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Opevn%C4%9Bn%C3%AD_Prahy"
@@ -34622,46 +34680,54 @@ export const historyEvents = [
     "year": {
       "en": "1655–1670",
       "cz": "1655–1670",
-      "zh": "1655年－1670年"
+      "zh": "1655年－1670年",
+      "de": "1655–1670"
     },
     "title": {
       "en": "The Exile's Mother Tongue",
       "cz": "Mateřština v exilu",
-      "zh": "流亡者的母语"
+      "zh": "流亡者的母语",
+      "de": "Die Muttersprache des Exils"
     },
     "hookLine": {
       "en": "The greatest dictionary of Czech ever attempted burned in a Polish town, far from Bohemia.",
       "cz": "Největší slovník češtiny, o jaký se kdy kdo pokusil, shořel v polském městečku, daleko od Čech.",
-      "zh": "史上最宏大的一部捷克语词典，烧毁在远离波希米亚的一座波兰小城里。"
+      "zh": "史上最宏大的一部捷克语词典，烧毁在远离波希米亚的一座波兰小城里。",
+      "de": "Das größte Wörterbuch des Tschechischen, das je in Angriff genommen wurde, verbrannte in einer polnischen Stadt, weit weg von Böhmen."
     },
     "summary": {
       "en": "Comenius had [[link:convert-or-leave-1627]]left Bohemia[[/link]] in 1628 and settled in Leszno, a small town in western Poland. For almost thirty years it was the exiled Brethren's home: their school, their printing press, their church. From 1648 Comenius was their bishop.\n\nIn 1655 Sweden invaded Poland. Its king was now Charles X Gustav, the same Charles Gustav who had [[link:holding-the-bridge-1648]]besieged Prague[[/link]] seven years before. Comenius hoped a Protestant king might yet turn the war around for the exiles, and he wrote him a Latin panegyric, printed in Leszno without the author's name.\n\nThe Poles did not forget. In the spring of 1656, after the Swedes had pulled out, Polish troops took Leszno and the town burned for three days. Comenius escaped with his life. His house, his library and his manuscripts stayed behind.\n\nAmong them was the work of his life: the Treasure of the Czech Language, a vast dictionary that he had been gathering for decades, word by word, from books and from the mouths of ordinary people. It was nearly ready for the printer. Nothing of it survived. [[b]]The greatest dictionary of Czech ever attempted burned in a Polish town, and its author had not been allowed home for twenty-eight years.[[/b]]\n\nThat summer he reached Amsterdam, where a rich merchant, Laurens de Geer, took him in. On 31 August he wrote to a friend in London:\n\n[[quote:0]]\n\nIn Amsterdam Comenius did what he had always done: he wrote schoolbooks. In 1658 Orbis pictus, \"The World in Pictures\", came out in Nuremberg. Every page had a woodcut and, beside it, the names of the things in the picture, in Latin and German. It was one of the first picture books ever made for children, and for some two hundred years children all over Europe learned from it. It begins like this:\n\n[[quote:1]]\n\nHe was not the only Czech whose voice now carried further abroad than at home. Václav Hollar, born in Prague in 1607, had left after White Mountain and ended up in London, etching everything he saw. On a visit in 1636 he drew Prague from the hill above the Lesser Town, and in 1649 he published it in Antwerp as the largest view of the city of its age. In 1666 he drew London before and after its Great Fire.\n\nComenius died in Amsterdam on 15 November 1670 and was buried in Naarden, a small fortress town nearby. Much later Alfons Mucha painted him in his last days, sitting on the Dutch shore while a lantern burns low on the sand.\n\nIn Bohemia his Czech books, among them The Labyrinth of the World and the Paradise of the Heart, written in 1623, were heretics' books and could not be read openly. More than a century after his death, when a handful of scholars set out to bring the Czech language back to life, they found him again. One of them called the Labyrinth \"one of the most beautiful books in the whole of Czech literature\".\n\nHis dictionary had burned in Leszno. The Czech he wrote outlived it.",
       "cz": "Komenský [[link:convert-or-leave-1627]]opustil Čechy[[/link]] roku 1628 a usadil se v Lešně, malém městě v západním Polsku. Skoro třicet let tu měli exuloví bratři svůj domov: školu, tiskárnu, sbor. Od roku 1648 byl Komenský jejich biskupem.\n\nRoku 1655 vtrhli do Polska Švédové. Jejich králem byl teď Karel X. Gustav, týž Karel Gustav, který před sedmi lety [[link:holding-the-bridge-1648]]obléhal Prahu[[/link]]. Komenský doufal, že protestantský král by mohl válku ještě obrátit ve prospěch exulantů, a napsal mu latinský panegyrik, vytištěný v Lešně bez jména autora.\n\nPoláci nezapomněli. Na jaře 1656, když Švédové odtáhli, polská vojska Lešno dobyla a město hořelo tři dny. Komenský vyvázl jen se životem. Dům, knihovna i rukopisy zůstaly za ním.\n\nMezi nimi bylo dílo jeho života: Poklad jazyka českého, obrovský slovník, který desítky let sbíral slovo po slovu z knih i z úst prostých lidí. Byl už skoro připravený do tisku. Nezbylo z něj nic. [[b]]Největší slovník češtiny, o jaký se kdy kdo pokusil, shořel v polském městečku, a jeho autor se už dvacet osm let nesměl vrátit domů.[[/b]]\n\nV létě dorazil do Amsterdamu, kde ho přijal bohatý kupec Laurens de Geer. Dne 31. srpna napsal příteli do Londýna:\n\n[[quote:0]]\n\nV Amsterdamu dělal Komenský to, co vždycky: psal učebnice. Roku 1658 vyšel v Norimberku Orbis pictus, „Svět v obrazech“. Na každé stránce byl dřevoryt a vedle něj jména věcí na obrázku, latinsky a německy. Byla to jedna z prvních obrázkových knih pro děti vůbec a asi dvě stě let se z ní učily děti po celé Evropě. Začíná takto:\n\n[[quote:1]]\n\nNebyl jediný Čech, jehož hlas teď nesl dál v cizině než doma. Václav Hollar, narozený roku 1607 v Praze, odešel po Bílé hoře a skončil v Londýně, kde ryl do mědi všechno, co viděl. Při návštěvě roku 1636 nakreslil Prahu z návrší nad Malou Stranou a roku 1649 ji vydal v Antverpách jako největší pohled na město své doby. Roku 1666 kreslil Londýn před velkým požárem a po něm.\n\nKomenský zemřel v Amsterdamu 15. listopadu 1670 a byl pohřben v Naardenu, malém pevnostním městě nedaleko. Mnohem později ho Alfons Mucha namaloval v posledních dnech, jak sedí na holandském břehu a v písku dohasíná lucerna.\n\nV Čechách byly jeho české knihy, mezi nimi Labyrint světa a ráj srdce, sepsaný roku 1623, knihami kacíře a otevřeně se číst nesměly. Víc než sto let po jeho smrti, když se hrstka učenců pustila do křísení českého jazyka, objevili ho znovu. Jeden z nich o Labyrintu napsal, že „jest jedna z nejpěknějších knih celé literatury české“.\n\nJeho slovník shořel v Lešně. Čeština, kterou psal, ho přežila.",
-      "zh": "夸美纽斯1628年[[link:convert-or-leave-1627]]离开波希米亚[[/link]]，在波兰西部的小城莱什诺住了下来。近三十年里，这里就是流亡的弟兄会的家：他们的学校、印刷所、教会都在这里。从1648年起，夸美纽斯是他们的主教。\n\n1655年，瑞典人打进了波兰。瑞典这时的国王是卡尔十世·古斯塔夫，就是七年前[[link:holding-the-bridge-1648]]围攻布拉格[[/link]]的那个卡尔·古斯塔夫。夸美纽斯盼着这位新教国王能替流亡者扭转局面，给他写了一篇拉丁文颂词，在莱什诺印了出来，没署名。\n\n波兰人记住了这笔账。1656年春天，瑞典人一撤，波兰军队就攻进了莱什诺，全城烧了三天。夸美纽斯捡回了一条命，房子、藏书和手稿全都留在了火里。\n\n其中有他一辈子的心血：《捷克语宝库》，一部庞大的词典。几十年来，他一个词一个词地攒，有的从书里来，有的从老百姓嘴里来。书稿差不多可以付印了，结果一页也没剩下。[[b]]史上最宏大的一部捷克语词典，烧毁在一座波兰小城里，而它的作者，已经二十八年不能回家了。[[/b]]\n\n那年夏天，他到了阿姆斯特丹，一位富商德·吉尔收留了他。8月31日，他给伦敦的一位朋友写信说：\n\n[[quote:0]]\n\n在阿姆斯特丹，夸美纽斯还是做他一直在做的事：写课本。1658年，《世界图解》在纽伦堡出版。每一页都有一幅木刻画，旁边用拉丁文和德文写着画里各样东西的名字。这是最早专门给孩子做的图画书之一，此后两百年左右，全欧洲的孩子都用它念书。书是这样开头的：\n\n[[quote:1]]\n\n在国外说话比在家乡更有人听的捷克人，不止他一个。霍拉尔1607年生在布拉格，白山之后离开，最后落脚伦敦，看见什么就刻什么。1636年回乡时，他从小城上方的山坡画下了布拉格，1649年在安特卫普出版，是当时最大的一幅布拉格全景图。1666年，他又画下了伦敦大火前后的样子。\n\n1670年11月15日，夸美纽斯在阿姆斯特丹去世，葬在附近的要塞小城纳尔登。很久以后，穆夏画下了他最后的日子：他坐在荷兰的海边，沙地上一盏灯笼，快要燃尽了。\n\n在波希米亚，他用捷克语写的书，比如1623年写成的《世界迷宫与心的天堂》，都是异端的书，不能公开读。他去世一百多年后，有几位学者立志让捷克语重新活过来，又把他找了回来。其中一位说，《世界迷宫》是“整个捷克文学里最美的书之一”。\n\n他的词典烧在了莱什诺，可他用捷克语写下的那些话，比词典活得更久。"
+      "zh": "夸美纽斯1628年[[link:convert-or-leave-1627]]离开波希米亚[[/link]]，在波兰西部的小城莱什诺住了下来。近三十年里，这里就是流亡的弟兄会的家：他们的学校、印刷所、教会都在这里。从1648年起，夸美纽斯是他们的主教。\n\n1655年，瑞典人打进了波兰。瑞典这时的国王是卡尔十世·古斯塔夫，就是七年前[[link:holding-the-bridge-1648]]围攻布拉格[[/link]]的那个卡尔·古斯塔夫。夸美纽斯盼着这位新教国王能替流亡者扭转局面，给他写了一篇拉丁文颂词，在莱什诺印了出来，没署名。\n\n波兰人记住了这笔账。1656年春天，瑞典人一撤，波兰军队就攻进了莱什诺，全城烧了三天。夸美纽斯捡回了一条命，房子、藏书和手稿全都留在了火里。\n\n其中有他一辈子的心血：《捷克语宝库》，一部庞大的词典。几十年来，他一个词一个词地攒，有的从书里来，有的从老百姓嘴里来。书稿差不多可以付印了，结果一页也没剩下。[[b]]史上最宏大的一部捷克语词典，烧毁在一座波兰小城里，而它的作者，已经二十八年不能回家了。[[/b]]\n\n那年夏天，他到了阿姆斯特丹，一位富商德·吉尔收留了他。8月31日，他给伦敦的一位朋友写信说：\n\n[[quote:0]]\n\n在阿姆斯特丹，夸美纽斯还是做他一直在做的事：写课本。1658年，《世界图解》在纽伦堡出版。每一页都有一幅木刻画，旁边用拉丁文和德文写着画里各样东西的名字。这是最早专门给孩子做的图画书之一，此后两百年左右，全欧洲的孩子都用它念书。书是这样开头的：\n\n[[quote:1]]\n\n在国外说话比在家乡更有人听的捷克人，不止他一个。霍拉尔1607年生在布拉格，白山之后离开，最后落脚伦敦，看见什么就刻什么。1636年回乡时，他从小城上方的山坡画下了布拉格，1649年在安特卫普出版，是当时最大的一幅布拉格全景图。1666年，他又画下了伦敦大火前后的样子。\n\n1670年11月15日，夸美纽斯在阿姆斯特丹去世，葬在附近的要塞小城纳尔登。很久以后，穆夏画下了他最后的日子：他坐在荷兰的海边，沙地上一盏灯笼，快要燃尽了。\n\n在波希米亚，他用捷克语写的书，比如1623年写成的《世界迷宫与心的天堂》，都是异端的书，不能公开读。他去世一百多年后，有几位学者立志让捷克语重新活过来，又把他找了回来。其中一位说，《世界迷宫》是“整个捷克文学里最美的书之一”。\n\n他的词典烧在了莱什诺，可他用捷克语写下的那些话，比词典活得更久。",
+      "de": "Comenius hatte [[link:convert-or-leave-1627]]Böhmen verlassen[[/link]], 1628, und sich in Lissa (Leszno) niedergelassen, einer kleinen Stadt im Westen Polens. Fast dreißig Jahre lang war sie die Heimat der vertriebenen Brüder: ihre Schule, ihre Druckerei, ihre Kirche. Ab 1648 war Comenius ihr Bischof.\n\n1655 fiel Schweden in Polen ein. Sein König war nun Karl X. Gustav, derselbe Karl Gustav, der sieben Jahre zuvor [[link:holding-the-bridge-1648]]Prag belagert[[/link]] hatte. Comenius hoffte, ein protestantischer König könne den Krieg doch noch zugunsten der Exilanten wenden, und schrieb ihm eine lateinische Lobrede, die in Lissa ohne Namen des Verfassers gedruckt wurde.\n\nDie Polen vergaßen das nicht. Im Frühjahr 1656, nachdem die Schweden abgezogen waren, nahmen polnische Truppen Lissa ein, und die Stadt brannte drei Tage lang. Comenius kam mit dem Leben davon. Sein Haus, seine Bibliothek und seine Manuskripte blieben zurück.\n\nDarunter war das Werk seines Lebens: der Schatz der tschechischen Sprache, ein gewaltiges Wörterbuch, das er über Jahrzehnte gesammelt hatte, Wort für Wort, aus Büchern und aus dem Mund einfacher Leute. Es war fast druckfertig. Nichts davon blieb erhalten. [[b]]Das größte Wörterbuch des Tschechischen, das je in Angriff genommen wurde, verbrannte in einer polnischen Stadt, und sein Verfasser hatte seit achtundzwanzig Jahren nicht nach Hause gedurft.[[/b]]\n\nIm Sommer erreichte er Amsterdam, wo ihn ein reicher Kaufmann, Laurens de Geer, aufnahm. Am 31. August schrieb er einem Freund in London:\n\n[[quote:0]]\n\nIn Amsterdam tat Comenius, was er immer getan hatte: Er schrieb Schulbücher. 1658 erschien in Nürnberg der Orbis pictus, „Die sichtbare Welt“. Jede Seite hatte einen Holzschnitt und daneben die Namen der Dinge auf dem Bild, lateinisch und deutsch. Es war eines der ersten Bilderbücher, die je für Kinder gemacht wurden, und rund zweihundert Jahre lang lernten Kinder in ganz Europa daraus. Es beginnt so:\n\n[[quote:1]]\n\nEr war nicht der einzige Tscheche, dessen Stimme jetzt im Ausland weiter trug als daheim. Wenzel Hollar, 1607 in Prag geboren, war nach dem Weißen Berg fortgegangen und in London gelandet, wo er alles radierte, was er sah. Bei einem Besuch 1636 zeichnete er Prag vom Hügel über der Kleinseite aus, und 1649 gab er das Blatt in Antwerpen heraus, als größte Ansicht der Stadt seiner Zeit. 1666 zeichnete er London vor und nach dem Großen Brand.\n\nComenius starb am 15. November 1670 in Amsterdam und wurde in Naarden begraben, einem kleinen Festungsstädtchen in der Nähe. Viel später malte Alfons Mucha ihn in seinen letzten Tagen, wie er am holländischen Strand sitzt, während eine Laterne im Sand herunterbrennt.\n\nIn Böhmen waren seine tschechischen Bücher, darunter „Das Labyrinth der Welt und das Paradies des Herzens“, 1623 geschrieben, Ketzerbücher und durften nicht offen gelesen werden. Mehr als ein Jahrhundert nach seinem Tod, als eine Handvoll Gelehrter daranging, die tschechische Sprache wieder zum Leben zu erwecken, fanden sie ihn wieder. Einer von ihnen nannte das Labyrinth „eines der schönsten Bücher der ganzen tschechischen Literatur“.\n\nSein Wörterbuch war in Lissa verbrannt. Das Tschechisch, das er schrieb, überlebte es."
     },
     "quotes": [
       {
         "text": {
           "en": "…I do not cease to praise the Lord that through His merciful care we were not swallowed up, and that after such a terrible wreck He has brought me into this harbour, together with the fragments of my Treasure of Light.",
           "cz": "…nepřestávám chválit Pána, že nás svou milostivou péčí nedal pohltit a že mne po tak hrozné zkáze přivedl i s troskami mého Pokladu světla do tohoto přístavu.",
-          "zh": "……我不住地赞美主，是祂仁慈的看顾，才没让我们被吞没；在那样可怕的劫难之后，祂把我，连同我那部《光之宝库》的残片，一起带进了这个港口。"
+          "zh": "……我不住地赞美主，是祂仁慈的看顾，才没让我们被吞没；在那样可怕的劫难之后，祂把我，连同我那部《光之宝库》的残片，一起带进了这个港口。",
+          "de": "…Ich höre nicht auf, den Herrn zu preisen, dass wir durch seine gnädige Fürsorge nicht verschlungen wurden und dass er mich nach einem so schrecklichen Schiffbruch in diesen Hafen gebracht hat, samt den Bruchstücken meines Schatzes des Lichts."
         },
         "attribution": {
           "en": "Comenius, letter to Samuel Hartlib, Amsterdam, 31 August 1656",
           "cz": "Komenský, dopis Samuelu Hartlibovi, Amsterdam, 31. srpna 1656",
-          "zh": "夸美纽斯致哈特利布的信，阿姆斯特丹，1656年8月31日"
+          "zh": "夸美纽斯致哈特利布的信，阿姆斯特丹，1656年8月31日",
+          "de": "Comenius, Brief an Samuel Hartlib, Amsterdam, 31. August 1656"
         }
       },
       {
         "text": {
           "en": "Come, boy, learn to be wise. – What does that mean, to be wise? – To understand rightly, to do rightly, and to speak rightly all that is necessary.",
           "cz": "Pojď, chlapče, uč se moudrosti. – Co to je, být moudrý? – Správně rozumět, správně jednat a správně vyslovit všechno, co je potřebné.",
-          "zh": "来吧，孩子，学着做个有智慧的人。——什么叫有智慧？——凡是必要的事，都能正确地理解，正确地去做，正确地说出来。"
+          "zh": "来吧，孩子，学着做个有智慧的人。——什么叫有智慧？——凡是必要的事，都能正确地理解，正确地去做，正确地说出来。",
+          "de": "Komm her, Knabe! Lerne Weisheit. – Was ist das, Weisheit? – Alles, was nötig ist, recht verstehen, recht tun und recht ausreden."
         },
         "attribution": {
           "en": "Comenius, Orbis pictus, Nuremberg 1658, the opening lines",
           "cz": "Komenský, Orbis pictus, Norimberk 1658, úvodní řádky",
-          "zh": "夸美纽斯，《世界图解》开篇，纽伦堡，1658年"
+          "zh": "夸美纽斯，《世界图解》开篇，纽伦堡，1658年",
+          "de": "Comenius, Orbis pictus, Nürnberg 1658, die ersten Zeilen (nach dem deutschen Text der Erstausgabe)"
         }
       }
     ],
@@ -34671,7 +34737,8 @@ export const historyEvents = [
         "relation": {
           "en": "A museum and library in the Lesser Town devoted to Comenius",
           "cz": "Muzeum a knihovna na Malé Straně věnované Komenskému",
-          "zh": "小城里一座专门纪念夸美纽斯的博物馆和图书馆"
+          "zh": "小城里一座专门纪念夸美纽斯的博物馆和图书馆",
+          "de": "Ein Museum mit Bibliothek auf der Kleinseite, das Comenius gewidmet ist"
         }
       },
       {
@@ -34679,7 +34746,8 @@ export const historyEvents = [
         "relation": {
           "en": "Named after the Hollar association of graphic artists, which took its name from Václav Hollar",
           "cz": "Nese jméno Sdružení českých umělců grafiků Hollar, pojmenovaného po Václavu Hollarovi",
-          "zh": "得名于霍拉尔版画家协会，协会的名字来自霍拉尔本人"
+          "zh": "得名于霍拉尔版画家协会，协会的名字来自霍拉尔本人",
+          "de": "Benannt nach dem Grafikerverein Hollar, der seinen Namen von Wenzel Hollar hat"
         }
       }
     ],
@@ -34690,7 +34758,8 @@ export const historyEvents = [
           "description": {
             "en": "Alfons Mucha's Slav Epic canvas of Comenius's last days in Naarden",
             "cz": "Plátno Alfonse Muchy ze Slovanské epopeje: Jan Amos Komenský v posledních dnech v Naardenu",
-            "zh": "穆夏《斯拉夫史诗》中描绘夸美纽斯在纳尔登最后时光的画作"
+            "zh": "穆夏《斯拉夫史诗》中描绘夸美纽斯在纳尔登最后时光的画作",
+            "de": "Alfons Muchas Bild aus dem Slawischen Epos über Comenius' letzte Tage in Naarden"
           },
           "url": "https://mucha-epopej.cz/the-slav-epic/john-amos-comenius"
         }
@@ -34703,7 +34772,8 @@ export const historyEvents = [
       {
         "en": "Left: Leszno, spring 1656, the morning after the fire; Comenius and two of his followers among the ruins and scattered pages. Right: the Amsterdam harbour some twelve years later, the old Comenius showing a picture book to a group of Dutch children.",
         "cz": "Vlevo: Lešno na jaře 1656, ráno po požáru; Komenský a dva jeho žáci mezi troskami a rozházenými listy. Vpravo: amsterdamský přístav asi o dvanáct let později, starý Komenský ukazuje skupince holandských dětí obrázkovou knihu.",
-        "zh": "左：1656年春天，大火之后的莱什诺，夸美纽斯和两位弟子站在废墟和散落的书页之间。右：大约十二年后的阿姆斯特丹港口，年迈的夸美纽斯给一群荷兰孩子看图画书。"
+        "zh": "左：1656年春天，大火之后的莱什诺，夸美纽斯和两位弟子站在废墟和散落的书页之间。右：大约十二年后的阿姆斯特丹港口，年迈的夸美纽斯给一群荷兰孩子看图画书。",
+        "de": "Links: Lissa, Frühjahr 1656, am Morgen nach dem Brand; Comenius und zwei seiner Anhänger zwischen Ruinen und verstreuten Blättern. Rechts: der Amsterdamer Hafen etwa zwölf Jahre später, der alte Comenius zeigt einer Gruppe holländischer Kinder ein Bilderbuch."
       }
     ],
     "artefacts": [
@@ -34712,7 +34782,8 @@ export const historyEvents = [
         "caption": {
           "en": "He never came home. Three centuries later his face did: Comenius has been on the Czech 200-koruna note since 1993.",
           "cz": "Domů se už nikdy nevrátil. O tři sta let později se tam vrátila aspoň jeho tvář: Komenský je na české dvousetkorunové bankovce od roku 1993.",
-          "zh": "他再也没能回到故乡。三百多年后，回来的是他的面容：从1993年起，夸美纽斯就印在捷克的200克朗纸币上。"
+          "zh": "他再也没能回到故乡。三百多年后，回来的是他的面容：从1993年起，夸美纽斯就印在捷克的200克朗纸币上。",
+          "de": "Er kam nie nach Hause. Drei Jahrhunderte später kam sein Gesicht: Seit 1993 ist Comenius auf dem tschechischen 200-Kronen-Schein."
         }
       }
     ],
@@ -34736,34 +34807,40 @@ export const historyEvents = [
     "year": {
       "en": "1654–1664",
       "cz": "1654–1664",
-      "zh": "1654年－1664年"
+      "zh": "1654年－1664年",
+      "de": "1654–1664"
     },
     "title": {
       "en": "The Emperor Meant for the Church",
       "cz": "Císař, který měl být knězem",
-      "zh": "本该当神父的皇帝"
+      "zh": "本该当神父的皇帝",
+      "de": "Der Kaiser, der für die Kirche bestimmt war"
     },
     "hookLine": {
       "en": "Leopold was brought up to be a bishop. Then his brother died.",
       "cz": "Leopolda vychovávali na biskupa. Pak mu zemřel bratr.",
-      "zh": "利奥波德从小被当成主教来培养，后来，他哥哥死了。"
+      "zh": "利奥波德从小被当成主教来培养，后来，他哥哥死了。",
+      "de": "Leopold wurde zum Bischof erzogen. Dann starb sein Bruder."
     },
     "summary": {
       "en": "Leopold was born in 1640, the emperor's second son. In the House of Habsburg a second son was usually meant for the Church, and so was he. The Jesuits taught him Latin, theology and the lives of the saints, and everyone expected him to end up a bishop, perhaps a cardinal.\n\nThen, in July 1654, his elder brother Ferdinand died of smallpox at the age of twenty. Ferdinand had already been crowned king of Bohemia and elected king of the Romans, next in line for the imperial crown. [[b]]Overnight, the fourteen-year-old who had been studying to say Mass became heir to everything.[[/b]]\n\nOn 14 September 1656 Leopold was crowned king of Bohemia in St Vitus Cathedral. He was sixteen. The following April his father died, and Leopold had to become emperor too. That took longer than anyone expected: France did all it could to get someone else elected, and for fifteen months the Empire had no emperor at all. Only in July 1658 did the electors in Frankfurt finally choose him.\n\nThe young emperor never quite stopped being the boy he had been raised to be. He was deeply pious, trusted his confessors, and loved music far more than war: he wrote more than 150 arias himself, as well as oratorios and requiems. His motto was:\n\n[[quote:0]]\n\nIn 1666 he married the Spanish infanta Margarita Teresa, his sister's daughter and at the same time his cousin. She was the little girl in the middle of Velázquez's Las Meninas, painted in Madrid in 1656, the same year Leopold was crowned in Prague. For years portraits of her had been sent to Vienna so that her future husband could watch her grow up.\n\nA pious young emperor might have hoped for a quiet reign. In 1663 the Ottoman grand vizier marched into Hungary with a huge army and took the fortress of Nové Zámky, and Tatar horsemen raided deep into Moravia, burning villages and driving off captives. On 1 August 1664 the imperial army under [[link:armour-for-prague-1653]]Montecuccoli[[/link]] beat the Turks on the river Rába at Saint Gotthard.\n\nTen days later Leopold's envoys signed a peace at Vasvár. The Ottomans kept everything they had taken, and the emperor even sent the sultan a \"gift\" of 200,000 florins. The Hungarians were furious: they had won the battle and lost the peace.\n\nThe truce was to last twenty years.",
       "cz": "Leopold se narodil roku 1640 jako druhý syn císaře. V habsburském domě býval druhý syn obvykle určen pro církev, a on také. Jezuité ho učili latinu, teologii a životy svatých a všichni čekali, že z něj bude biskup, možná kardinál.\n\nPak v červenci 1654 zemřel jeho starší bratr Ferdinand na neštovice, ve dvaceti letech. Ferdinand byl už korunovaným českým králem a zvoleným římským králem, příštím na řadě pro císařskou korunu. [[b]]Ze čtrnáctiletého chlapce, který se učil sloužit mši, se přes noc stal dědic všeho.[[/b]]\n\nDne 14. září 1656 byl Leopold korunován českým králem ve svatovítské katedrále. Bylo mu šestnáct. Příštího dubna mu zemřel otec a Leopold se musel stát i císařem. Trvalo to déle, než kdo čekal: Francie dělala vše pro to, aby byl zvolen někdo jiný, a patnáct měsíců neměla říše vůbec žádného císaře. Teprve v červenci 1658 si ho kurfiřti ve Frankfurtu konečně zvolili.\n\nMladý císař nikdy úplně nepřestal být tím chlapcem, na kterého ho vychovávali. Byl hluboce zbožný, důvěřoval svým zpovědníkům a hudbu miloval mnohem víc než válku: sám složil přes 150 árií, k tomu oratoria a rekviem. Jeho heslo znělo:\n\n[[quote:0]]\n\nRoku 1666 se oženil se španělskou infantkou Markétou Terezií, dcerou své sestry a zároveň svou sestřenicí. Byla to ta holčička uprostřed Velázquezových Dvorních dam, namalovaných v Madridu roku 1656, téhož roku, kdy byl Leopold korunován v Praze. Celá léta posílali do Vídně její portréty, aby budoucí manžel viděl, jak roste.\n\nZbožný mladý císař mohl doufat v klidnou vládu. Roku 1663 ale vtáhl osmanský velkovezír s obrovským vojskem do Uher a dobyl pevnost Nové Zámky a tatarští jezdci pronikli hluboko na Moravu, pálili vesnice a odváděli zajatce. Dne 1. srpna 1664 porazilo císařské vojsko pod velením [[link:armour-for-prague-1653]]Montecuccoliho[[/link]] Turky na řece Rábě u Svatého Gotthardu.\n\nO deset dní později podepsali Leopoldovi vyslanci mír ve Vasváru. Osmané si ponechali všechno, co dobyli, a císař poslal sultánovi ještě „dar“ 200 000 zlatých. Uhři zuřili: bitvu vyhráli a mír prohráli.\n\nPříměří mělo platit dvacet let.",
-      "zh": "利奥波德生于1640年，是皇帝的次子。在哈布斯堡家族，次子通常是要进教会的，他也一样。耶稣会士教他拉丁文、神学和圣人传记，人人都以为，他将来会当上主教，说不定还能当上枢机。\n\n后来，1654年7月，他的哥哥斐迪南得天花死了，年仅二十岁。斐迪南已经加冕为波希米亚国王，也已经被选为罗马人的国王，下一个就该戴皇冠了。[[b]]一个正在学着做弥撒的十四岁少年，一夜之间，成了这一切的继承人。[[/b]]\n\n1656年9月14日，利奥波德在圣维特大教堂加冕为波希米亚国王，那年他十六岁。第二年4月，父亲去世，他还得当皇帝。这事比谁想的都难：法国千方百计想让别人当选，神圣罗马帝国整整十五个月没有皇帝。直到1658年7月，法兰克福的选帝侯们才终于选了他。\n\n这位年轻的皇帝，始终没能完全变成另一个人。他虔诚得很，事事信赖告解神父，爱音乐远胜过爱打仗：他自己写了一百五十多首咏叹调，还有清唱剧和安魂曲。他的座右铭是：\n\n[[quote:0]]\n\n1666年，他娶了西班牙公主玛格丽特·特蕾莎。她是他姐姐的女儿，同时又是他的表妹。她就是委拉斯开兹《宫娥》正中间的那个小女孩；那幅画1656年画于马德里，正是利奥波德在布拉格加冕的那一年。好几年里，她的肖像一幅接一幅地送到维也纳，好让未来的丈夫看着她长大。\n\n一位虔诚的年轻皇帝，本可以盼着太平度日。可1663年，奥斯曼的大维齐尔率大军开进匈牙利，攻下了新扎姆基要塞，鞑靼骑兵一路深入摩拉维亚，烧村子，掳人口。1664年8月1日，[[link:armour-for-prague-1653]]蒙特库科利[[/link]]率领的帝国军队，在拉巴河畔的圣戈特哈德打败了土耳其人。\n\n十天后，利奥波德的使节在沃什堡签了和约。土耳其人打下的地方一寸不还，皇帝还得给苏丹送上二十万弗罗林的“礼物”。匈牙利人气坏了：仗打赢了，和约却输了。\n\n停战期，定的是二十年。"
+      "zh": "利奥波德生于1640年，是皇帝的次子。在哈布斯堡家族，次子通常是要进教会的，他也一样。耶稣会士教他拉丁文、神学和圣人传记，人人都以为，他将来会当上主教，说不定还能当上枢机。\n\n后来，1654年7月，他的哥哥斐迪南得天花死了，年仅二十岁。斐迪南已经加冕为波希米亚国王，也已经被选为罗马人的国王，下一个就该戴皇冠了。[[b]]一个正在学着做弥撒的十四岁少年，一夜之间，成了这一切的继承人。[[/b]]\n\n1656年9月14日，利奥波德在圣维特大教堂加冕为波希米亚国王，那年他十六岁。第二年4月，父亲去世，他还得当皇帝。这事比谁想的都难：法国千方百计想让别人当选，神圣罗马帝国整整十五个月没有皇帝。直到1658年7月，法兰克福的选帝侯们才终于选了他。\n\n这位年轻的皇帝，始终没能完全变成另一个人。他虔诚得很，事事信赖告解神父，爱音乐远胜过爱打仗：他自己写了一百五十多首咏叹调，还有清唱剧和安魂曲。他的座右铭是：\n\n[[quote:0]]\n\n1666年，他娶了西班牙公主玛格丽特·特蕾莎。她是他姐姐的女儿，同时又是他的表妹。她就是委拉斯开兹《宫娥》正中间的那个小女孩；那幅画1656年画于马德里，正是利奥波德在布拉格加冕的那一年。好几年里，她的肖像一幅接一幅地送到维也纳，好让未来的丈夫看着她长大。\n\n一位虔诚的年轻皇帝，本可以盼着太平度日。可1663年，奥斯曼的大维齐尔率大军开进匈牙利，攻下了新扎姆基要塞，鞑靼骑兵一路深入摩拉维亚，烧村子，掳人口。1664年8月1日，[[link:armour-for-prague-1653]]蒙特库科利[[/link]]率领的帝国军队，在拉巴河畔的圣戈特哈德打败了土耳其人。\n\n十天后，利奥波德的使节在沃什堡签了和约。土耳其人打下的地方一寸不还，皇帝还得给苏丹送上二十万弗罗林的“礼物”。匈牙利人气坏了：仗打赢了，和约却输了。\n\n停战期，定的是二十年。",
+      "de": "Leopold wurde 1640 geboren, als zweiter Sohn des Kaisers. Im Haus Habsburg war ein zweiter Sohn meist für die Kirche bestimmt, und er auch. Die Jesuiten lehrten ihn Latein, Theologie und die Heiligenleben, und alle erwarteten, dass er einmal Bischof würde, vielleicht Kardinal.\n\nDann, im Juli 1654, starb sein älterer Bruder Ferdinand mit zwanzig Jahren an den Pocken. Ferdinand war bereits zum König von Böhmen gekrönt und zum römischen König gewählt worden, als Nächster für die Kaiserkrone. [[b]]Über Nacht wurde der Vierzehnjährige, der gerade das Messelesen lernte, Erbe von allem.[[/b]]\n\nAm 14. September 1656 wurde Leopold im Veitsdom zum König von Böhmen gekrönt. Er war sechzehn. Im April darauf starb sein Vater, und Leopold musste auch Kaiser werden. Das dauerte länger als erwartet: Frankreich tat alles, um jemand anderen wählen zu lassen, und fünfzehn Monate lang hatte das Reich überhaupt keinen Kaiser. Erst im Juli 1658 wählten ihn die Kurfürsten in Frankfurt endlich.\n\nDer junge Kaiser hörte nie ganz auf, der Junge zu sein, zu dem man ihn erzogen hatte. Er war tief fromm, vertraute seinen Beichtvätern und liebte die Musik weit mehr als den Krieg: Er schrieb selbst über 150 Arien, dazu Oratorien und Requien. Sein Wahlspruch lautete:\n\n[[quote:0]]\n\n1666 heiratete er die spanische Infantin Margarita Teresa, die Tochter seiner Schwester und zugleich seine Cousine. Sie war das kleine Mädchen in der Mitte von Velázquez' „Las Meninas“, 1656 in Madrid gemalt, im selben Jahr, in dem Leopold in Prag gekrönt wurde. Jahrelang hatte man Porträts von ihr nach Wien geschickt, damit ihr künftiger Mann ihr beim Großwerden zusehen konnte.\n\nEin frommer junger Kaiser mochte auf eine ruhige Herrschaft gehofft haben. 1663 zog der osmanische Großwesir mit einem riesigen Heer nach Ungarn und nahm die Festung Neuhäusel ein, und tatarische Reiter streiften tief nach Mähren hinein, brannten Dörfer nieder und trieben Gefangene fort. Am 1. August 1664 schlug das kaiserliche Heer unter [[link:armour-for-prague-1653]]Montecuccoli[[/link]] die Türken an der Raab bei St. Gotthard.\n\nZehn Tage später unterzeichneten Leopolds Gesandte in Vasvár einen Frieden. Die Osmanen behielten alles, was sie genommen hatten, und der Kaiser schickte dem Sultan sogar ein „Geschenk“ von 200.000 Gulden. Die Ungarn waren außer sich: Sie hatten die Schlacht gewonnen und den Frieden verloren.\n\nDer Waffenstillstand sollte zwanzig Jahre halten."
     },
     "quotes": [
       {
         "text": {
           "en": "By counsel and by diligence.",
           "cz": "Radou a pílí.",
-          "zh": "凭谋略，凭勤勉。"
+          "zh": "凭谋略，凭勤勉。",
+          "de": "Mit Rat und Fleiß."
         },
         "attribution": {
           "en": "Motto of Leopold I",
           "cz": "Heslo Leopolda I.",
-          "zh": "利奥波德一世的座右铭"
+          "zh": "利奥波德一世的座右铭",
+          "de": "Wahlspruch Leopolds I."
         }
       }
     ],
@@ -34773,7 +34850,8 @@ export const historyEvents = [
         "relation": {
           "en": "Where Leopold was crowned king of Bohemia on 14 September 1656",
           "cz": "Zde byl Leopold 14. září 1656 korunován českým králem",
-          "zh": "1656年9月14日，利奥波德在这里加冕为波希米亚国王"
+          "zh": "1656年9月14日，利奥波德在这里加冕为波希米亚国王",
+          "de": "Hier wurde Leopold am 14. September 1656 zum König von Böhmen gekrönt"
         }
       },
       {
@@ -34781,7 +34859,8 @@ export const historyEvents = [
         "relation": {
           "en": "The citadel gate named after him",
           "cz": "Brána citadely pojmenovaná po něm",
-          "zh": "以他命名的内堡城门"
+          "zh": "以他命名的内堡城门",
+          "de": "Das nach ihm benannte Tor der Zitadelle"
         }
       }
     ],
@@ -34792,7 +34871,8 @@ export const historyEvents = [
       {
         "en": "St Vitus Cathedral, 14 September 1656: the sixteen-year-old Leopold kneels at the altar to be crowned king of Bohemia, while his old Jesuit tutor watches from the crowd and musicians play in the gallery.",
         "cz": "Svatovítská katedrála, 14. září 1656: šestnáctiletý Leopold klečí u oltáře a je korunován českým králem, jeho starý jezuitský učitel přihlíží z davu a na kruchtě hrají hudebníci.",
-        "zh": "1656年9月14日，圣维特大教堂。十六岁的利奥波德跪在祭坛前加冕为波希米亚国王，他的耶稣会老师站在人群里看着，楼廊上乐师正在演奏。"
+        "zh": "1656年9月14日，圣维特大教堂。十六岁的利奥波德跪在祭坛前加冕为波希米亚国王，他的耶稣会老师站在人群里看着，楼廊上乐师正在演奏。",
+        "de": "Veitsdom, 14. September 1656: Der sechzehnjährige Leopold kniet am Altar, um zum König von Böhmen gekrönt zu werden, während sein alter jesuitischer Lehrer aus der Menge zusieht und Musiker auf der Empore spielen."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Leopold_I,_Holy_Roman_Emperor"
@@ -34817,34 +34897,40 @@ export const historyEvents = [
     "year": {
       "en": "1665–1667",
       "cz": "1665–1667",
-      "zh": "1665年－1667年"
+      "zh": "1665年－1667年",
+      "de": "1665–1667"
     },
     "title": {
       "en": "The Book Nobody Could Read",
       "cz": "Kniha, kterou nikdo nepřečetl",
-      "zh": "谁也读不懂的书"
+      "zh": "谁也读不懂的书",
+      "de": "Das Buch, das niemand lesen konnte"
     },
     "hookLine": {
       "en": "An old Prague doctor posted a strange little book to Rome. Nobody has read it since.",
       "cz": "Starý pražský lékař poslal do Říma podivnou knížku. Dodnes ji nikdo nepřečetl.",
-      "zh": "布拉格的一位老医生，往罗马寄了一本古怪的小书。直到今天，也没人读懂它。"
+      "zh": "布拉格的一位老医生，往罗马寄了一本古怪的小书。直到今天，也没人读懂它。",
+      "de": "Ein alter Prager Arzt schickte ein seltsames kleines Buch nach Rom. Gelesen hat es seitdem niemand."
     },
     "summary": {
       "en": "In August 1665 an old Prague doctor, his eyes almost gone, had a letter written to Rome and signed it himself. Jan Marek Marci was seventy. He was a professor of medicine, eight times dean, in 1662 rector of the [[link:two-schools-become-one-1654]]newly united university[[/link]], and physician to two emperors. In 1648 he had been on the walls against the Swedes.\n\nHe was a serious scientist too. He studied how bodies behave when they collide, and in 1648, in a book on the rainbow called Thaumantias, he argued that colours come from the bending of light, a generation before Isaac Newton.\n\nThe letter went with a parcel. Inside was a small book Marci had inherited from a friend, the Prague alchemist Georg Baresch. It was full of plants that grow nowhere on earth, charts of the stars, little naked women bathing in green pools, and page after page of a script that nobody could read.\n\nBaresch had puzzled over it for years. As early as 1637 he had sent copied pages to the one man in Europe who might crack it: Athanasius Kircher, a German Jesuit in Rome who claimed he could read Egyptian hieroglyphs. Kircher answered politely and cracked nothing.\n\nNow Marci sent him the book itself, \"for I was convinced it could be read by no one except yourself\", and with it the story of where it had come from:\n\n[[quote:0]]\n\nSo the strange book that [[link:the-gold-that-never-came-1584]]Rudolf[[/link]] was said to have bought for a fortune really had passed through the emperor's hands, and after his death it had ended up on a Prague alchemist's shelf.\n\nKircher could not read it either. The book stayed in the Jesuits' library in Rome for nearly 250 years, until in 1912 a Polish-born book dealer, Wilfrid Voynich, bought it with Marci's letter still inside. It has carried his name ever since. Today it is at Yale. Radiocarbon tests date its parchment to the early fifteenth century, so Roger Bacon, who died in 1292, is out of the running. [[b]]Codebreakers, linguists and computers have been at it for more than a hundred years, and nobody has yet read a single sentence.[[/b]]\n\nMarci died in Prague in April 1667. Six months later Cardinal Harrach died too, after forty-four years as archbishop.\n\nThe Jesuits later let it be known that Marci had joined their order on his deathbed. That story could not be trusted either.",
       "cz": "V srpnu 1665 dal starý pražský lékař, který už skoro neviděl, napsat dopis do Říma a sám ho podepsal. Janu Markovi Marcimu bylo sedmdesát. Byl profesorem medicíny, osmkrát děkanem, roku 1662 rektorem [[link:two-schools-become-one-1654]]nově spojené univerzity[[/link]] a lékařem dvou císařů. Roku 1648 stál na hradbách proti Švédům.\n\nByl to i vážný vědec. Zkoumal, jak se tělesa chovají při srážce, a roku 1648 v knize o duze nazvané Thaumantias tvrdil, že barvy vznikají lomem světla, o generaci dřív než Isaac Newton.\n\nS dopisem šel balíček. Byla v něm malá kniha, kterou Marci zdědil po příteli, pražském alchymistovi Jiřím Bareschovi. Byla plná rostlin, jaké nikde na světě nerostou, hvězdných map, malých nahých žen koupajících se v zelených tůních a strana za stranou písma, které nikdo neuměl přečíst.\n\nBaresch si nad ní léta lámal hlavu. Už roku 1637 poslal opsané stránky jedinému muži v Evropě, který by ji snad mohl rozluštit: Athanasiu Kircherovi, německému jezuitovi v Římě, který tvrdil, že umí číst egyptské hieroglyfy. Kircher zdvořile odpověděl a nerozluštil nic.\n\nTeď mu Marci poslal knihu samotnou, „neboť jsem byl přesvědčen, že ji nikdo kromě tebe přečíst nedokáže“, a k ní příběh, odkud se vzala:\n\n[[quote:0]]\n\nPodivná kniha, kterou si prý [[link:the-gold-that-never-came-1584]]Rudolf[[/link]] koupil za celé jmění, tedy opravdu prošla císařovýma rukama a po jeho smrti skončila v knihovně pražského alchymisty.\n\nKircher ji nepřečetl také. Kniha zůstala v knihovně jezuitů v Římě skoro 250 let, až ji roku 1912 koupil antikvář polského původu Wilfrid Voynich, i s Marciho dopisem uvnitř. Od té doby nese jeho jméno. Dnes je v Yale. Radiokarbonové datování klade její pergamen do počátku 15. století, takže Roger Bacon, který zemřel roku 1292, nepřipadá v úvahu. [[b]]Luštitelé šifer, jazykovědci i počítače se do ní pouštějí přes sto let a dosud nikdo nepřečetl ani jedinou větu.[[/b]]\n\nMarci zemřel v Praze v dubnu 1667. O půl roku později zemřel i kardinál Harrach, po čtyřiačtyřiceti letech v čele arcidiecéze.\n\nJezuité pak roznesli, že Marci na smrtelné posteli vstoupil do jejich řádu. Ani tomuhle příběhu se nedalo věřit.",
-      "zh": "1665年8月，布拉格一位眼睛几乎瞎了的老医生，请人代笔，给罗马写了一封信，自己在末尾签了名。他叫马尔奇，那年七十岁，是医学教授，当过八次院长，1662年做过[[link:two-schools-become-one-1654]]刚合并的大学[[/link]]的校长，还给两位皇帝看过病。1648年瑞典人围城时，他也上过城头。\n\n他还是个正经的科学家。他研究过物体相撞时是怎么运动的；1648年，他在一本讲彩虹的书《陶曼提亚斯》里提出，颜色是光线折射出来的，比牛顿早了一代人。\n\n信是随一个包裹一起寄的。包裹里是一本小书，马尔奇从一位朋友、布拉格的炼金术士巴雷什那里继承来的。书里画满了世上没有的植物、星图、在绿色池子里洗澡的小小裸女，还有一页又一页谁也认不出来的文字。\n\n巴雷什为这本书伤了好多年的脑筋。早在1637年，他就抄了几页，寄给欧洲唯一可能破解它的人：罗马的德意志耶稣会士基歇尔，此人自称能读懂埃及象形文字。基歇尔客客气气地回了信，什么也没破解出来。\n\n这一回，马尔奇把书本身寄了过去，说“我深信，除了你，谁也读不懂它”，还附上了这本书的来历：\n\n[[quote:0]]\n\n原来，传说中[[link:the-gold-that-never-came-1584]]鲁道夫[[/link]]花大价钱买下的那本怪书，真的经过皇帝的手；皇帝死后，它流落到了布拉格一位炼金术士的书架上。\n\n基歇尔也没读懂。这本书在罗马耶稣会的藏书楼里一放就是将近二百五十年，直到1912年，一位波兰出身的古书商伏尼契把它买了下来，马尔奇的信还夹在里面。从此，这本书就叫“伏尼契手稿”。如今它在耶鲁大学。放射性碳测年显示，它的羊皮纸是15世纪初的，1292年就去世的罗杰·培根，可以排除了。[[b]]一百多年来，密码专家、语言学家、计算机轮番上阵，到今天还没有人读懂其中的一句话。[[/b]]\n\n1667年4月，马尔奇在布拉格去世。半年后，哈拉赫枢机主教也去世了，他做了四十四年的布拉格大主教。\n\n后来耶稣会放出话来，说马尔奇临终前加入了他们的修会。这个故事，也一样信不得。"
+      "zh": "1665年8月，布拉格一位眼睛几乎瞎了的老医生，请人代笔，给罗马写了一封信，自己在末尾签了名。他叫马尔奇，那年七十岁，是医学教授，当过八次院长，1662年做过[[link:two-schools-become-one-1654]]刚合并的大学[[/link]]的校长，还给两位皇帝看过病。1648年瑞典人围城时，他也上过城头。\n\n他还是个正经的科学家。他研究过物体相撞时是怎么运动的；1648年，他在一本讲彩虹的书《陶曼提亚斯》里提出，颜色是光线折射出来的，比牛顿早了一代人。\n\n信是随一个包裹一起寄的。包裹里是一本小书，马尔奇从一位朋友、布拉格的炼金术士巴雷什那里继承来的。书里画满了世上没有的植物、星图、在绿色池子里洗澡的小小裸女，还有一页又一页谁也认不出来的文字。\n\n巴雷什为这本书伤了好多年的脑筋。早在1637年，他就抄了几页，寄给欧洲唯一可能破解它的人：罗马的德意志耶稣会士基歇尔，此人自称能读懂埃及象形文字。基歇尔客客气气地回了信，什么也没破解出来。\n\n这一回，马尔奇把书本身寄了过去，说“我深信，除了你，谁也读不懂它”，还附上了这本书的来历：\n\n[[quote:0]]\n\n原来，传说中[[link:the-gold-that-never-came-1584]]鲁道夫[[/link]]花大价钱买下的那本怪书，真的经过皇帝的手；皇帝死后，它流落到了布拉格一位炼金术士的书架上。\n\n基歇尔也没读懂。这本书在罗马耶稣会的藏书楼里一放就是将近二百五十年，直到1912年，一位波兰出身的古书商伏尼契把它买了下来，马尔奇的信还夹在里面。从此，这本书就叫“伏尼契手稿”。如今它在耶鲁大学。放射性碳测年显示，它的羊皮纸是15世纪初的，1292年就去世的罗杰·培根，可以排除了。[[b]]一百多年来，密码专家、语言学家、计算机轮番上阵，到今天还没有人读懂其中的一句话。[[/b]]\n\n1667年4月，马尔奇在布拉格去世。半年后，哈拉赫枢机主教也去世了，他做了四十四年的布拉格大主教。\n\n后来耶稣会放出话来，说马尔奇临终前加入了他们的修会。这个故事，也一样信不得。",
+      "de": "Im August 1665 ließ ein alter Prager Arzt, der fast nichts mehr sah, einen Brief nach Rom schreiben und unterschrieb ihn selbst. Jan Marek Marci war siebzig. Er war Professor der Medizin, achtmal Dekan, 1662 Rektor der [[link:two-schools-become-one-1654]]frisch vereinigten Universität[[/link]] und Leibarzt zweier Kaiser. 1648 hatte er gegen die Schweden auf den Mauern gestanden.\n\nEr war auch ein ernsthafter Naturforscher. Er untersuchte, wie sich Körper beim Zusammenstoß verhalten, und 1648 vertrat er in einem Buch über den Regenbogen namens Thaumantias die Ansicht, dass Farben aus der Brechung des Lichts entstehen, eine Generation vor Isaac Newton.\n\nDer Brief ging mit einem Päckchen. Darin lag ein kleines Buch, das Marci von einem Freund geerbt hatte, dem Prager Alchemisten Georg Baresch. Es war voller Pflanzen, die nirgends auf der Erde wachsen, Sternkarten, kleiner nackter Frauen, die in grünen Becken baden, und Seite um Seite einer Schrift, die niemand lesen konnte.\n\nBaresch hatte jahrelang darüber gerätselt. Schon 1637 hatte er abgeschriebene Seiten an den einzigen Mann in Europa geschickt, der es vielleicht knacken konnte: Athanasius Kircher, einen deutschen Jesuiten in Rom, der behauptete, ägyptische Hieroglyphen lesen zu können. Kircher antwortete höflich und knackte nichts.\n\nNun schickte Marci ihm das Buch selbst, „denn ich war überzeugt, dass es von niemandem außer Euch gelesen werden könne“, und dazu die Geschichte, woher es stammte:\n\n[[quote:0]]\n\nDas seltsame Buch, das [[link:the-gold-that-never-came-1584]]Rudolf[[/link]] angeblich für ein Vermögen gekauft hatte, war also tatsächlich durch die Hände des Kaisers gegangen und nach seinem Tod im Regal eines Prager Alchemisten gelandet.\n\nAuch Kircher konnte es nicht lesen. Das Buch blieb fast 250 Jahre in der Bibliothek der Jesuiten in Rom, bis es 1912 ein in Polen geborener Buchhändler, Wilfrid Voynich, kaufte, mit Marcis Brief noch darin. Seitdem trägt es seinen Namen. Heute liegt es in Yale. Radiokarbontests datieren sein Pergament ins frühe 15. Jahrhundert, damit scheidet Roger Bacon, der 1292 starb, aus. [[b]]Codeknacker, Sprachwissenschaftler und Computer sind seit über hundert Jahren daran, und noch niemand hat einen einzigen Satz gelesen.[[/b]]\n\nMarci starb im April 1667 in Prag. Sechs Monate später starb auch Kardinal Harrach, nach vierundvierzig Jahren als Erzbischof.\n\nDie Jesuiten ließen später verbreiten, Marci sei auf dem Sterbebett in ihren Orden eingetreten. Auch dieser Geschichte war nicht zu trauen."
     },
     "quotes": [
       {
         "text": {
           "en": "Dr Raphael, tutor in the Bohemian language to Ferdinand III, then King of Bohemia, told me that the said book had belonged to the Emperor Rudolf, and that he presented to the bearer who brought him the book 600 ducats. He believed the author was Roger Bacon, the Englishman. On this point I suspend judgement; it is your place to define for us what view we should take thereon.",
           "cz": "Doktor Rafael, učitel českého jazyka Ferdinanda III., tehdy krále českého, mi řekl, že zmíněná kniha patřila císaři Rudolfovi a že doručiteli, který mu ji přinesl, daroval 600 dukátů. Za autora pokládal Angličana Rogera Bacona. Já se tu úsudku zdržuji; tobě náleží určit, co si o tom máme myslet.",
-          "zh": "拉斐尔博士，当年教波希米亚国王斐迪南三世捷克语的老师，告诉我说，这本书原是鲁道夫皇帝的，皇帝给了送书来的人六百杜卡特。他认为作者是英国人罗杰·培根。在这一点上，我不下判断；该怎么看，还得由你来替我们定夺。"
+          "zh": "拉斐尔博士，当年教波希米亚国王斐迪南三世捷克语的老师，告诉我说，这本书原是鲁道夫皇帝的，皇帝给了送书来的人六百杜卡特。他认为作者是英国人罗杰·培根。在这一点上，我不下判断；该怎么看，还得由你来替我们定夺。",
+          "de": "Doktor Raphael, Lehrer der böhmischen Sprache bei Ferdinand III., damals König von Böhmen, erzählte mir, das besagte Buch habe Kaiser Rudolf gehört, und er habe dem Überbringer, der ihm das Buch brachte, 600 Dukaten geschenkt. Er hielt Roger Bacon, den Engländer, für den Verfasser. Hierüber enthalte ich mich des Urteils; es ist an Euch, uns zu bestimmen, welche Ansicht wir davon haben sollen."
         },
         "attribution": {
           "en": "Jan Marek Marci, letter to Athanasius Kircher, 19 August 1665",
           "cz": "Jan Marek Marci, dopis Athanasiu Kircherovi, 19. srpna 1665",
-          "zh": "马尔奇致基歇尔的信，1665年8月19日"
+          "zh": "马尔奇致基歇尔的信，1665年8月19日",
+          "de": "Jan Marek Marci, Brief an Athanasius Kircher, 19. August 1665"
         }
       }
     ],
@@ -34854,7 +34940,8 @@ export const historyEvents = [
         "relation": {
           "en": "The university Marci served as professor, dean and, in 1662, rector",
           "cz": "Univerzita, na níž Marci působil jako profesor, děkan a roku 1662 rektor",
-          "zh": "马尔奇任教的大学，他在这里当过教授、院长，1662年当过校长"
+          "zh": "马尔奇任教的大学，他在这里当过教授、院长，1662年当过校长",
+          "de": "Die Universität, an der Marci Professor, Dekan und 1662 Rektor war"
         }
       }
     ],
@@ -34865,7 +34952,8 @@ export const historyEvents = [
       {
         "en": "Prague, August 1665: the nearly blind Marci peers through a magnifying glass at the strange book, while a young scribe writes his letter to Kircher and a servant wraps the parcel for Rome.",
         "cz": "Praha, srpen 1665: téměř slepý Marci si lupou prohlíží podivnou knihu, mladý písař za něj píše dopis Kircherovi a sluha balí zásilku do Říma.",
-        "zh": "1665年8月的布拉格：几乎失明的马尔奇举着放大镜端详那本怪书，年轻的抄写员替他给基歇尔写信，仆人在包寄往罗马的包裹。"
+        "zh": "1665年8月的布拉格：几乎失明的马尔奇举着放大镜端详那本怪书，年轻的抄写员替他给基歇尔写信，仆人在包寄往罗马的包裹。",
+        "de": "Prag, August 1665: Der fast blinde Marci späht durch eine Lupe auf das seltsame Buch, während ein junger Schreiber seinen Brief an Kircher aufsetzt und ein Diener das Päckchen für Rom verschnürt."
       }
     ],
     "referenceMaps": {
@@ -34875,7 +34963,8 @@ export const historyEvents = [
           "description": {
             "en": "The Voynich manuscript at Yale's Beinecke Library, with the whole book online",
             "cz": "Voynichův rukopis v Beineckeho knihovně Yaleovy univerzity, celá kniha online",
-            "zh": "耶鲁大学拜内克图书馆的伏尼契手稿页面，可在线翻看全书"
+            "zh": "耶鲁大学拜内克图书馆的伏尼契手稿页面，可在线翻看全书",
+            "de": "Das Voynich-Manuskript in Yales Beinecke Library, das ganze Buch online"
           },
           "url": "https://beinecke.library.yale.edu/beinecke/collections/beinecke-cipher-voynich-manuscript"
         }
@@ -34900,34 +34989,40 @@ export const historyEvents = [
     "year": {
       "en": "1660s–1680s",
       "cz": "60.–80. léta 17. století",
-      "zh": "17世纪60年代－80年代"
+      "zh": "17世纪60年代－80年代",
+      "de": "1660er–1680er-Jahre"
     },
     "title": {
       "en": "Scaffolding Everywhere",
       "cz": "Všude lešení",
-      "zh": "满城脚手架"
+      "zh": "满城脚手架",
+      "de": "Überall Gerüste"
     },
     "hookLine": {
       "en": "Twenty years after the war, Prague began to build again, and the builders were not the townspeople.",
       "cz": "Dvacet let po válce se Praha znovu začala stavět, a stavěli ji jiní než měšťané.",
-      "zh": "战后二十年，布拉格又开始大兴土木，只是盖房子的，不是市民。"
+      "zh": "战后二十年，布拉格又开始大兴土木，只是盖房子的，不是市民。",
+      "de": "Zwanzig Jahre nach dem Krieg begann Prag wieder zu bauen, und die Bauherren waren nicht die Bürger."
     },
     "summary": {
       "en": "For twenty years after the war Prague mostly patched itself up. In the 1660s it began to build again, and those doing the building were not the townspeople.\n\nThey were noble families who had come out of the war well: estates confiscated from the losers of White Mountain, service to the emperor, a title in reward. They wanted a house in Prague, near the castle and the offices of the kingdom, and they wanted it to look new. The look came from Italy, and so did the men who built it: masons, stuccoers and architects from around the lakes of Como and Lugano.\n\nOne of the first was the Nostitz Palace in the Lesser Town, begun around 1660 for the chancellor Jan Hartvík Nostitz, probably to a design by Francesco Caratti or Carlo Lurago.\n\nThe Jesuits were building too. From 1665 Lurago raised the Church of St Ignatius on the New Town's Cattle Market, today's Charles Square, next to their new college. Since 1671 the [[link:who-were-the-jesuits-1556]]order's founder[[/link]] has stood on its gable with a golden halo around his whole body. A halo like that was normally kept for Christ, and not everyone thought it fitting for Ignatius.\n\nIn 1673 the Jesuits also laid a foundation stone on the Lesser Town Square, right beside the old Gothic church of St Nicholas that the new one was meant to replace. The new church would only really begin to rise thirty years later, in the hands of a new generation of builders, and it took half a century to finish.\n\nThe biggest of them all went up at Hradčany, a short walk from the castle. Count Humprecht Jan Černín had served as the emperor's envoy in Venice and come home with grand ideas. He was the same Humprecht to whom his mother had written in 1645, in the [[link:thirty-years-1648]]last years of the war[[/link]], that their hardship \"cannot even be described\".\n\nIn August 1668 he signed a contract for a palace designed by Caratti, and in March 1669 the digging began. The main front was to run for about 140 metres, lined with giant half-columns. It was a palace fit for a king, built for a count.\n\nOn 3 September 1673 Emperor Leopold came to see the building site. The walls stood, but there was no gate yet. He said:\n\n[[quote:0]]\n\nThe Černíns are said to have resented the remark for years. Humprecht died in 1682 with the palace still unfinished, the family's money ran low, and the last of the stucco inside was only done in the 1820s.\n\nAt the end of the 1670s a Frenchman, Jean-Baptiste Mathey, brought a lighter style to town. From 1679 he built the domed Church of St Francis of Assisi for the Knights of the Cross by Charles Bridge, and, across the river, a red-and-white summer palace in Troja for Count Šternberk.\n\n[[b]]Prague had lost its king, a great many of its people and much of its own voice, and in those same years it was turning into one of the most beautiful Baroque cities in Europe.[[/b]]\n\nIf this was the [[link:what-was-the-darkness-1650]]Darkness[[/link]], it was very well decorated.",
       "cz": "Dvacet let po válce se Praha hlavně záplatovala. V 60. letech se znovu začalo stavět, a ti, kdo stavěli, nebyli měšťané.\n\nByly to šlechtické rody, kterým se ve válce vedlo dobře: statky zabavené poraženým od Bílé hory, služba císaři, titul za odměnu. Chtěly dům v Praze, blízko Hradu a zemských úřadů, a chtěly, aby vypadal nově. Ten vzhled přišel z Itálie, a z Itálie přišli i lidé, kteří ho stavěli: zedníci, štukatéři a architekti z okolí jezer Como a Lugano.\n\nJedním z prvních byl Nostický palác na Malé Straně, založený kolem roku 1660 pro kancléře Jana Hartvíka z Nostic, nejspíš podle návrhu Francesca Carattiho nebo Carla Luraga.\n\nStavěli i jezuité. Od roku 1665 stavěl Lurago na novoměstském Dobytčím trhu, dnešním Karlově náměstí, vedle jejich nové koleje kostel sv. Ignáce. Od roku 1671 stojí na jeho štítu [[link:who-were-the-jesuits-1556]]zakladatel řádu[[/link]] se zlatou svatozáří kolem celého těla. Taková svatozář bývala vyhrazena Kristu a ne každému připadalo vhodné ji dát Ignácovi.\n\nRoku 1673 položili jezuité základní kámen také na Malostranském náměstí, hned vedle starého gotického kostela sv. Mikuláše, který měl nový chrám nahradit. Nový kostel se ale doopravdy začal zvedat až o třicet let později, v rukou nové generace stavitelů, a jeho dokončení trvalo půl století.\n\nNejvětší ze všech vyrostl na Hradčanech, kousek od Hradu. Hrabě Humprecht Jan Černín sloužil jako císařský vyslanec v Benátkách a vrátil se domů s velkými plány. Byl to týž Humprecht, kterému matka roku 1645, v [[link:thirty-years-1648]]posledních letech války[[/link]], psala, že jejich potíže „ani není možné popsat“.\n\nV srpnu 1668 podepsal smlouvu na palác podle návrhu Carattiho a v březnu 1669 se začalo kopat. Hlavní průčelí mělo měřit asi 140 metrů a lemovat je měly obří polosloupy. Palác hodný krále, postavený pro hraběte.\n\nDne 3. září 1673 se na staveniště přijel podívat císař Leopold. Zdi stály, ale brána ještě ne. Řekl:\n\n[[quote:0]]\n\nČernínové prý tu poznámku léta nemohli zapomenout. Humprecht zemřel roku 1682 a palác byl pořád nedostavěný, rodině docházely peníze a poslední štuky uvnitř se dodělaly až ve 20. letech 19. století.\n\nNa konci 70. let přinesl do města lehčí sloh Francouz Jean-Baptiste Mathey. Od roku 1679 stavěl pro křižovníky u Karlova mostu kostel sv. Františka z Assisi s kupolí a na druhém břehu řeky pro hraběte Šternberka červenobílý letohrádek v Troji.\n\n[[b]]Praha přišla o krále, o velkou část obyvatel i o kus vlastního hlasu, a právě v těch letech se měnila v jedno z nejkrásnějších barokních měst Evropy.[[/b]]\n\nJestli tohle byla [[link:what-was-the-darkness-1650]]doba temna[[/link]], byla to temnota velmi pěkně vyzdobená.",
-      "zh": "战后二十年，布拉格大多是在缝缝补补。到了17世纪60年代，城里又开始大兴土木，只是盖房子的，不是市民。\n\n盖房子的是那些在战争里混得不错的贵族家族：白山之后从败者手里没收来的庄园，替皇帝效力的功劳，封赏下来的爵位。他们想在布拉格有一座宅邸，离城堡和王国的衙门近一点，还要看上去够新。这种新样子来自意大利，盖房子的人也来自意大利：科莫湖、卢加诺湖一带的石匠、灰泥匠和建筑师。\n\n最早的一批里，有小城的诺斯蒂茨宫，大约1660年为宰相诺斯蒂茨动工，设计的多半是卡拉蒂或卢拉戈。\n\n耶稣会也在盖。从1665年起，卢拉戈在新城的牲口市场，也就是今天的查理广场，紧挨着耶稣会的新学院，盖起了圣依纳爵教堂。1671年起，[[link:who-were-the-jesuits-1556]]修会的创始人[[/link]]就站在教堂的山墙上，全身罩着一圈金色的光环。这样的光环一般是留给基督的，给依纳爵用，并不是人人都觉得妥当。\n\n1673年，耶稣会还在小城广场上奠了基，就在那座要被新教堂取代的哥特式老圣尼古拉教堂旁边。不过新教堂要再过三十年才真正往上盖，盖它的是新一代的建筑师，前前后后又花了半个世纪。\n\n最大的一座，盖在城堡区，离城堡没几步路。切尔宁伯爵洪布雷赫特当过皇帝驻威尼斯的使节，回国时满脑子都是大计划。他就是1645年，[[link:thirty-years-1648]]战争的最后几年[[/link]]，母亲写信对他说，他们受的苦“简直没法描述”的那个洪布雷赫特。\n\n1668年8月，他签下合同，请卡拉蒂设计一座宫殿，1669年3月开始挖地基。正立面要长达一百四十米左右，排满巨大的半圆壁柱。这是一座够国王住的宫殿，盖给一位伯爵。\n\n1673年9月3日，利奥波德皇帝来工地看了看。墙已经立起来了，大门还没有。他说：\n\n[[quote:0]]\n\n据说切尔宁家为这句话记恨了好多年。1682年洪布雷赫特去世，宫殿还没完工，家里的钱也越来越紧，里面最后一点灰泥装饰，直到19世纪20年代才做完。\n\n17世纪70年代末，一位法国人马泰给布拉格带来了一种更轻盈的风格。从1679年起，他在查理大桥桥头，为十字骑士团盖起了带穹顶的圣方济各教堂；又在河对岸的特罗亚，为施特恩贝格伯爵盖了一座红白相间的夏宫。\n\n[[b]]布拉格失去了国王，失去了大批人口，也失去了自己的不少声音，可就在这些年里，它正变成全欧洲最美的巴洛克城市之一。[[/b]]\n\n如果这就是[[link:what-was-the-darkness-1650]]“黑暗时代”[[/link]]，那它装修得可真够漂亮的。"
+      "zh": "战后二十年，布拉格大多是在缝缝补补。到了17世纪60年代，城里又开始大兴土木，只是盖房子的，不是市民。\n\n盖房子的是那些在战争里混得不错的贵族家族：白山之后从败者手里没收来的庄园，替皇帝效力的功劳，封赏下来的爵位。他们想在布拉格有一座宅邸，离城堡和王国的衙门近一点，还要看上去够新。这种新样子来自意大利，盖房子的人也来自意大利：科莫湖、卢加诺湖一带的石匠、灰泥匠和建筑师。\n\n最早的一批里，有小城的诺斯蒂茨宫，大约1660年为宰相诺斯蒂茨动工，设计的多半是卡拉蒂或卢拉戈。\n\n耶稣会也在盖。从1665年起，卢拉戈在新城的牲口市场，也就是今天的查理广场，紧挨着耶稣会的新学院，盖起了圣依纳爵教堂。1671年起，[[link:who-were-the-jesuits-1556]]修会的创始人[[/link]]就站在教堂的山墙上，全身罩着一圈金色的光环。这样的光环一般是留给基督的，给依纳爵用，并不是人人都觉得妥当。\n\n1673年，耶稣会还在小城广场上奠了基，就在那座要被新教堂取代的哥特式老圣尼古拉教堂旁边。不过新教堂要再过三十年才真正往上盖，盖它的是新一代的建筑师，前前后后又花了半个世纪。\n\n最大的一座，盖在城堡区，离城堡没几步路。切尔宁伯爵洪布雷赫特当过皇帝驻威尼斯的使节，回国时满脑子都是大计划。他就是1645年，[[link:thirty-years-1648]]战争的最后几年[[/link]]，母亲写信对他说，他们受的苦“简直没法描述”的那个洪布雷赫特。\n\n1668年8月，他签下合同，请卡拉蒂设计一座宫殿，1669年3月开始挖地基。正立面要长达一百四十米左右，排满巨大的半圆壁柱。这是一座够国王住的宫殿，盖给一位伯爵。\n\n1673年9月3日，利奥波德皇帝来工地看了看。墙已经立起来了，大门还没有。他说：\n\n[[quote:0]]\n\n据说切尔宁家为这句话记恨了好多年。1682年洪布雷赫特去世，宫殿还没完工，家里的钱也越来越紧，里面最后一点灰泥装饰，直到19世纪20年代才做完。\n\n17世纪70年代末，一位法国人马泰给布拉格带来了一种更轻盈的风格。从1679年起，他在查理大桥桥头，为十字骑士团盖起了带穹顶的圣方济各教堂；又在河对岸的特罗亚，为施特恩贝格伯爵盖了一座红白相间的夏宫。\n\n[[b]]布拉格失去了国王，失去了大批人口，也失去了自己的不少声音，可就在这些年里，它正变成全欧洲最美的巴洛克城市之一。[[/b]]\n\n如果这就是[[link:what-was-the-darkness-1650]]“黑暗时代”[[/link]]，那它装修得可真够漂亮的。",
+      "de": "Zwanzig Jahre nach dem Krieg flickte sich Prag vor allem zusammen. In den 1660er-Jahren begann es wieder zu bauen, und die da bauten, waren nicht die Bürger.\n\nEs waren Adelsfamilien, die gut aus dem Krieg gekommen waren: mit Gütern, die den Verlierern des Weißen Bergs abgenommen worden waren, mit Diensten für den Kaiser, mit einem Titel als Lohn. Sie wollten ein Haus in Prag, nahe der Burg und den Ämtern des Königreichs, und es sollte neu aussehen. Der Stil kam aus Italien, und mit ihm die Männer, die ihn bauten: Maurer, Stuckateure und Architekten aus der Gegend um den Comer See und den Luganer See.\n\nEines der ersten war das Palais Nostitz auf der Kleinseite, um 1660 für den Kanzler Johann Hartwig von Nostitz begonnen, wohl nach einem Entwurf von Francesco Caratti oder Carlo Lurago.\n\nAuch die Jesuiten bauten. Ab 1665 errichtete Lurago die Ignatiuskirche am Viehmarkt der Neustadt, dem heutigen Karlsplatz, neben ihrem neuen Kolleg. Seit 1671 steht der [[link:who-were-the-jesuits-1556]]Gründer des Ordens[[/link]] auf ihrem Giebel, mit einem goldenen Strahlenkranz um den ganzen Körper. Ein solcher Strahlenkranz war normalerweise Christus vorbehalten, und nicht jeder fand ihn für Ignatius passend.\n\n1673 legten die Jesuiten auch auf dem Kleinseitner Ring einen Grundstein, direkt neben der alten gotischen Nikolauskirche, die der Neubau ersetzen sollte. Richtig in die Höhe wachsen sollte die neue Kirche erst dreißig Jahre später, unter einer neuen Generation von Baumeistern, und bis zur Vollendung brauchte sie ein halbes Jahrhundert.\n\nDas größte von allen entstand auf dem Hradschin, ein paar Schritte von der Burg. Graf Humprecht Johann Czernin war kaiserlicher Gesandter in Venedig gewesen und mit großen Ideen heimgekehrt. Er war derselbe Humprecht, dem seine Mutter 1645, in den [[link:thirty-years-1648]]letzten Kriegsjahren[[/link]], geschrieben hatte, ihre Not lasse sich „nicht einmal beschreiben“.\n\nIm August 1668 unterschrieb er einen Vertrag für ein Palais nach Carattis Entwurf, und im März 1669 begann das Graben. Die Hauptfront sollte rund 140 Meter lang werden, gesäumt von riesigen Halbsäulen. Es war ein Palast für einen König, gebaut für einen Grafen.\n\nAm 3. September 1673 kam Kaiser Leopold, um sich die Baustelle anzusehen. Die Mauern standen, aber ein Tor gab es noch nicht. Er sagte:\n\n[[quote:0]]\n\nDie Czernins sollen ihm die Bemerkung jahrelang nachgetragen haben. Humprecht starb 1682, das Palais noch unvollendet, der Familie ging das Geld aus, und der letzte Stuck im Inneren wurde erst in den 1820er-Jahren fertig.\n\nEnde der 1670er-Jahre brachte ein Franzose, Jean-Baptiste Mathey, einen leichteren Stil in die Stadt. Ab 1679 baute er für die Kreuzherren an der Karlsbrücke die Kuppelkirche des heiligen Franz von Assisi und auf der anderen Seite des Flusses für Graf Šternberk ein rot-weißes Lustschloss in Troja.\n\n[[b]]Prag hatte seinen König verloren, sehr viele seiner Menschen und einen großen Teil seiner eigenen Stimme, und in genau diesen Jahren wurde es zu einer der schönsten Barockstädte Europas.[[/b]]\n\nWenn das die [[link:what-was-the-darkness-1650]]Finsternis[[/link]] war, dann war sie sehr gut dekoriert."
     },
     "quotes": [
       {
         "text": {
           "en": "It is a big barn, but without a door.",
           "cz": "Je to velká stodola, ale bez vrat.",
-          "zh": "好大一座谷仓，可惜没有门。"
+          "zh": "好大一座谷仓，可惜没有门。",
+          "de": "Das ist eine große Scheune, aber ohne Tor."
         },
         "attribution": {
           "en": "Emperor Leopold I at the Černín Palace building site, 3 September 1673",
           "cz": "Císař Leopold I. na staveništi Černínského paláce, 3. září 1673",
-          "zh": "利奥波德一世在切尔宁宫工地上，1673年9月3日"
+          "zh": "利奥波德一世在切尔宁宫工地上，1673年9月3日",
+          "de": "Kaiser Leopold I. auf der Baustelle des Palais Czernin, 3. September 1673"
         }
       }
     ],
@@ -34937,7 +35032,8 @@ export const historyEvents = [
         "relation": {
           "en": "Humprecht Černín's palace, begun in 1669 to Caratti's design",
           "cz": "Palác Humprechta Černína, založený roku 1669 podle Carattiho návrhu",
-          "zh": "切尔宁伯爵的宫殿，1669年按卡拉蒂的设计动工"
+          "zh": "切尔宁伯爵的宫殿，1669年按卡拉蒂的设计动工",
+          "de": "Humprecht Czernins Palais, 1669 nach Carattis Entwurf begonnen"
         }
       },
       {
@@ -34945,7 +35041,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Jesuit church on Charles Square, begun in 1665, with Ignatius in his whole-body halo on the gable",
           "cz": "Jezuitský kostel na Karlově náměstí z roku 1665, s Ignácem v celotělové svatozáři na štítu",
-          "zh": "查理广场上的耶稣会教堂，1665年动工，山墙上的依纳爵全身罩着光环"
+          "zh": "查理广场上的耶稣会教堂，1665年动工，山墙上的依纳爵全身罩着光环",
+          "de": "Die Jesuitenkirche am Karlsplatz, 1665 begonnen, mit Ignatius im Ganzkörper-Strahlenkranz auf dem Giebel"
         }
       },
       {
@@ -34953,7 +35050,8 @@ export const historyEvents = [
         "relation": {
           "en": "One of the first new Baroque palaces in the Lesser Town, begun around 1660",
           "cz": "Jeden z prvních nových barokních paláců na Malé Straně, založený kolem roku 1660",
-          "zh": "小城最早的一批巴洛克新宫殿之一，约1660年动工"
+          "zh": "小城最早的一批巴洛克新宫殿之一，约1660年动工",
+          "de": "Eines der ersten neuen Barockpalais auf der Kleinseite, um 1660 begonnen"
         }
       },
       {
@@ -34961,7 +35059,8 @@ export const historyEvents = [
         "relation": {
           "en": "Mathey's domed church for the Knights of the Cross by Charles Bridge, begun in 1679",
           "cz": "Matheyův kostel křižovníků s kupolí u Karlova mostu, založený roku 1679",
-          "zh": "马泰为十字骑士团设计的穹顶教堂，就在查理大桥桥头，1679年动工"
+          "zh": "马泰为十字骑士团设计的穹顶教堂，就在查理大桥桥头，1679年动工",
+          "de": "Matheys Kuppelkirche für die Kreuzherren an der Karlsbrücke, 1679 begonnen"
         }
       },
       {
@@ -34969,7 +35068,8 @@ export const historyEvents = [
         "relation": {
           "en": "Mathey's summer palace for Count Šternberk, begun in 1679",
           "cz": "Matheyův letohrádek pro hraběte Šternberka, založený roku 1679",
-          "zh": "马泰为施特恩贝格伯爵设计的夏宫，1679年动工"
+          "zh": "马泰为施特恩贝格伯爵设计的夏宫，1679年动工",
+          "de": "Matheys Lustschloss für Graf Šternberk, 1679 begonnen"
         }
       }
     ],
@@ -34980,7 +35080,8 @@ export const historyEvents = [
       {
         "en": "Hradčany, 3 September 1673: Emperor Leopold points at the boarded-up hole where the Černín Palace's gate should be, while his courtiers smirk and Count Černín stands holding the plans beside his anxious architect.",
         "cz": "Hradčany, 3. září 1673: císař Leopold ukazuje na zabedněný otvor, kde měla být brána Černínského paláce, dvořané se pochechtávají a hrabě Černín stojí s plány vedle ustaraného architekta.",
-        "zh": "1673年9月3日，城堡区。利奥波德皇帝指着切尔宁宫正中那个用木板挡着、本该装大门的洞，廷臣们在一旁偷笑，切尔宁伯爵拿着设计图站在那儿，身边的建筑师一脸不安。"
+        "zh": "1673年9月3日，城堡区。利奥波德皇帝指着切尔宁宫正中那个用木板挡着、本该装大门的洞，廷臣们在一旁偷笑，切尔宁伯爵拿着设计图站在那儿，身边的建筑师一脸不安。",
+        "de": "Hradschin, 3. September 1673: Kaiser Leopold zeigt auf das mit Brettern vernagelte Loch, wo das Tor des Palais Czernin hingehört, während seine Höflinge grinsen und Graf Czernin mit den Plänen neben seinem besorgten Architekten steht."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/%C4%8Cern%C3%ADn_Palace"
@@ -34998,34 +35099,40 @@ export const historyEvents = [
     "year": {
       "en": "c. 1600–1750",
       "cz": "asi 1600–1750",
-      "zh": "约1600年－1750年"
+      "zh": "约1600年－1750年",
+      "de": "um 1600–1750"
     },
     "title": {
       "en": "What Is Baroque?",
       "cz": "Co je baroko?",
-      "zh": "巴洛克是什么"
+      "zh": "巴洛克是什么",
+      "de": "Was ist Barock?"
     },
     "hookLine": {
       "en": "A style that does not want you to think it over, just to stop in the doorway and gasp.",
       "cz": "Sloh, který nechce, abyste přemýšleli. Chce, abyste se zastavili ve dveřích a vydechli.",
-      "zh": "一种不想让你细细琢磨的风格，它只想让你站在门口，倒吸一口气。"
+      "zh": "一种不想让你细细琢磨的风格，它只想让你站在门口，倒吸一口气。",
+      "de": "Ein Stil, der nicht will, dass man nachdenkt, sondern dass man in der Tür stehen bleibt und nach Luft schnappt."
     },
     "summary": {
       "en": "Nobody in the seventeenth century called it Baroque. The name came later, probably from the Portuguese barroco, a pearl that has grown lumpy and lopsided, and it was meant as an insult: critics of the next century found the whole style overdone.\n\nIt was born in Rome around 1600. The Protestants had stripped their churches bare: white walls, plain benches, the sermon at the centre. The Catholic Church went the other way. At the Council of Trent it had declared that pictures and statues were good for the soul:\n\n[[quote:0]]\n\nSo a Baroque church does not want you to think it over. It wants you to stop in the doorway and gasp.\n\nCompared with the calm, tidy lines of the [[link:what-was-the-renaissance-1555]]Renaissance[[/link]], it is easy to spot. Nothing is quite straight: church fronts swell outwards and curve back in, as if the walls were breathing.\n\nEverything moves. Saints are caught in the middle of a gesture, their robes flapping in a wind that isn't blowing, and angels tumble out of the clouds.\n\nThe ceiling seems to be missing. Painters made a flat ceiling look as if it opened straight onto the sky, with heaven's whole population looking down.\n\nThe light comes from windows you cannot see and falls exactly where it should, on the altar. And there is gold. A great deal of gold.\n\n[[b]]Gothic churches pointed upward, to lift your eyes to heaven. Baroque tried something bolder: it brought heaven down into the room.[[/b]]\n\nThe same tricks worked for the powerful. A Baroque palace has a long, even front, a grand staircase made to be climbed slowly while people watch, and a garden laid out with a ruler, where even the hedges stand to attention.\n\nIn Bohemia the style arrived with the winners of White Mountain: the Habsburg court, the Jesuits and the new nobility, and at first it was built by Italian masters. Over the next century it spread into every corner of the country: churches and palaces, statues on bridges, chapels on hilltops, columns in town squares like the [[link:the-column-on-the-square-1650]]one in the Old Town[[/link]].\n\nIt began as propaganda in stone. Three hundred years later, the Czech landscape is hard to imagine without it.",
       "cz": "V 17. století mu nikdo barokní neříkal. To jméno přišlo později, nejspíš z portugalského barroco, perly, která vyrostla hrbolatá a nepravidelná, a byla to nadávka: kritikům příštího století připadal celý ten sloh přehnaný.\n\nZrodil se v Římě kolem roku 1600. Protestanti své kostely vyklidili: bílé zdi, prosté lavice, uprostřed kázání. Katolická církev se vydala opačnou cestou. Na tridentském koncilu prohlásila, že obrazy a sochy prospívají duši:\n\n[[quote:0]]\n\nBarokní kostel tedy nechce, abyste o něm přemýšleli. Chce, abyste se zastavili ve dveřích a vydechli.\n\nVedle klidných, uspořádaných linií [[link:what-was-the-renaissance-1555]]renesance[[/link]] se dá snadno poznat. Nic není úplně rovné: průčelí kostelů se vyklenují ven a zase prohýbají dovnitř, jako by zdi dýchaly.\n\nVšechno je v pohybu. Světci jsou zachyceni uprostřed gesta, roucha jim vlají ve větru, který nefouká, a z oblaků se kutálejí andělé.\n\nStrop jako by chyběl. Malíři dokázali rovný strop namalovat tak, že se zdá otevřený přímo do nebe, odkud se dívá dolů celé nebeské osazenstvo.\n\nSvětlo přichází z oken, která nevidíte, a padá přesně tam, kam má, na oltář. A všude je zlato. Hodně zlata.\n\n[[b]]Gotické kostely mířily vzhůru, aby pozvedly vaše oči k nebi. Baroko si trouflo na víc: přineslo nebe dolů, přímo do místnosti.[[/b]]\n\nStejné triky fungovaly i pro mocné. Barokní palác má dlouhé souměrné průčelí, velké schodiště, po kterém se má stoupat pomalu, zatímco se ostatní dívají, a zahradu vyměřenou podle pravítka, kde i živé ploty stojí v pozoru.\n\nDo Čech přišel tento sloh s vítězi od Bílé hory: s habsburským dvorem, jezuity a novou šlechtou, a zpočátku ho stavěli italští mistři. Během dalšího století se rozšířil do každého kouta země: kostely a paláce, sochy na mostech, kaple na kopcích, sloupy na náměstích jako [[link:the-column-on-the-square-1650]]ten na Staroměstském[[/link]].\n\nZačal jako propaganda z kamene. O tři sta let později si českou krajinu bez něj lze jen těžko představit.",
-      "zh": "17世纪的人，并不管它叫“巴洛克”。这个名字是后来才有的，多半来自葡萄牙语的barroco，意思是长得疙疙瘩瘩、歪歪扭扭的珍珠。起这个名字是在骂人：下一个世纪的评论家觉得，这种风格太过了。\n\n它大约1600年诞生在罗马。新教徒把自己的教堂搬得空空荡荡：白墙，素板凳，讲道放在正中间。天主教会偏偏反着来。在特伦托大公会议上，教会宣布，画像和雕像对灵魂有好处：\n\n[[quote:0]]\n\n所以，巴洛克教堂并不想让你细细琢磨。它只想让你站在门口，倒吸一口气。\n\n跟[[link:what-was-the-renaissance-1555]]文艺复兴[[/link]]那种平静、规整的线条一比，巴洛克很好认。首先，几乎没有一样东西是直的：教堂的正面往外鼓，又往里收，好像墙在呼吸。\n\n其次，什么都在动。圣人们被定格在一个动作的半截，衣袍在根本没刮的风里飘着，天使从云里一个接一个地翻下来。\n\n再看天花板，它好像不见了。画家能把平平的天花板画得像直接通向天空，满天的圣徒正低头往下看。\n\n光从你看不见的窗户里透进来，不偏不倚，正好落在祭坛上。还有金子，到处都是金子，很多很多金子。\n\n[[b]]哥特式教堂往上指，是要把你的目光抬向天堂；巴洛克更大胆，它把天堂直接搬进了屋里。[[/b]]\n\n同样的手法，权贵们也用得上。一座巴洛克宫殿，有一道长长的、左右对称的正面；有一座大楼梯，专门让人一步一步慢慢往上走，好让旁人看着；还有一座拿尺子量出来的花园，连树篱都站得笔直，像在立正。\n\n在波希米亚，这种风格是跟着白山之战的胜利者一起来的：哈布斯堡宫廷、耶稣会和新贵族，一开始盖房子的也都是意大利师傅。接下来的一百年里，它铺满了这片土地的每个角落：教堂和宫殿，桥上的雕像，山顶的小礼拜堂，还有广场上的柱子，比如[[link:the-column-on-the-square-1650]]老城广场上那一根[[/link]]。\n\n它起初是用石头写成的宣传。三百年后，要想象一片没有巴洛克的捷克风景，反倒不容易了。"
+      "zh": "17世纪的人，并不管它叫“巴洛克”。这个名字是后来才有的，多半来自葡萄牙语的barroco，意思是长得疙疙瘩瘩、歪歪扭扭的珍珠。起这个名字是在骂人：下一个世纪的评论家觉得，这种风格太过了。\n\n它大约1600年诞生在罗马。新教徒把自己的教堂搬得空空荡荡：白墙，素板凳，讲道放在正中间。天主教会偏偏反着来。在特伦托大公会议上，教会宣布，画像和雕像对灵魂有好处：\n\n[[quote:0]]\n\n所以，巴洛克教堂并不想让你细细琢磨。它只想让你站在门口，倒吸一口气。\n\n跟[[link:what-was-the-renaissance-1555]]文艺复兴[[/link]]那种平静、规整的线条一比，巴洛克很好认。首先，几乎没有一样东西是直的：教堂的正面往外鼓，又往里收，好像墙在呼吸。\n\n其次，什么都在动。圣人们被定格在一个动作的半截，衣袍在根本没刮的风里飘着，天使从云里一个接一个地翻下来。\n\n再看天花板，它好像不见了。画家能把平平的天花板画得像直接通向天空，满天的圣徒正低头往下看。\n\n光从你看不见的窗户里透进来，不偏不倚，正好落在祭坛上。还有金子，到处都是金子，很多很多金子。\n\n[[b]]哥特式教堂往上指，是要把你的目光抬向天堂；巴洛克更大胆，它把天堂直接搬进了屋里。[[/b]]\n\n同样的手法，权贵们也用得上。一座巴洛克宫殿，有一道长长的、左右对称的正面；有一座大楼梯，专门让人一步一步慢慢往上走，好让旁人看着；还有一座拿尺子量出来的花园，连树篱都站得笔直，像在立正。\n\n在波希米亚，这种风格是跟着白山之战的胜利者一起来的：哈布斯堡宫廷、耶稣会和新贵族，一开始盖房子的也都是意大利师傅。接下来的一百年里，它铺满了这片土地的每个角落：教堂和宫殿，桥上的雕像，山顶的小礼拜堂，还有广场上的柱子，比如[[link:the-column-on-the-square-1650]]老城广场上那一根[[/link]]。\n\n它起初是用石头写成的宣传。三百年后，要想象一片没有巴洛克的捷克风景，反倒不容易了。",
+      "de": "Im 17. Jahrhundert nannte es niemand Barock. Der Name kam später, wohl vom portugiesischen barroco, einer Perle, die knubbelig und schief gewachsen ist, und er war als Beleidigung gemeint: Kritikern des folgenden Jahrhunderts war der ganze Stil zu viel des Guten.\n\nGeboren wurde er um 1600 in Rom. Die Protestanten hatten ihre Kirchen leergeräumt: weiße Wände, schlichte Bänke, die Predigt im Mittelpunkt. Die katholische Kirche ging den umgekehrten Weg. Auf dem Konzil von Trient hatte sie erklärt, dass Bilder und Statuen der Seele guttun:\n\n[[quote:0]]\n\nEine Barockkirche will also nicht, dass man nachdenkt. Sie will, dass man in der Tür stehen bleibt und nach Luft schnappt.\n\nNeben den ruhigen, ordentlichen Linien der [[link:what-was-the-renaissance-1555]]Renaissance[[/link]] ist sie leicht zu erkennen. Nichts ist ganz gerade: Kirchenfassaden wölben sich nach außen und schwingen wieder zurück, als würden die Mauern atmen.\n\nAlles bewegt sich. Heilige sind mitten in einer Geste erstarrt, ihre Gewänder flattern in einem Wind, der gar nicht weht, und Engel purzeln aus den Wolken.\n\nDie Decke scheint zu fehlen. Maler ließen eine flache Decke aussehen, als öffne sie sich direkt in den Himmel, aus dem dessen gesamte Bevölkerung herabschaut.\n\nDas Licht kommt aus Fenstern, die man nicht sieht, und fällt genau dorthin, wo es hingehört, auf den Altar. Und es gibt Gold. Sehr viel Gold.\n\n[[b]]Gotische Kirchen zeigten nach oben, um den Blick zum Himmel zu heben. Der Barock versuchte etwas Kühneres: Er holte den Himmel in den Raum herunter.[[/b]]\n\nDieselben Kunstgriffe taten auch den Mächtigen gute Dienste. Ein Barockpalais hat eine lange, gleichmäßige Front, eine Prunktreppe, die man langsam hinaufsteigen soll, während die Leute zusehen, und einen mit dem Lineal angelegten Garten, in dem sogar die Hecken strammstehen.\n\nNach Böhmen kam der Stil mit den Siegern des Weißen Bergs: dem Habsburgerhof, den Jesuiten und dem neuen Adel, und zuerst bauten ihn italienische Meister. Im Lauf des nächsten Jahrhunderts verbreitete er sich in jeden Winkel des Landes: Kirchen und Paläste, Statuen auf Brücken, Kapellen auf Hügeln, Säulen auf Marktplätzen wie [[link:the-column-on-the-square-1650]]die auf dem Altstädter Ring[[/link]].\n\nEr begann als Propaganda in Stein. Dreihundert Jahre später ist die tschechische Landschaft ohne ihn kaum vorstellbar."
     },
     "quotes": [
       {
         "text": {
           "en": "Great profit is derived from all sacred images … because the miracles which God has performed by means of the saints, and their salutary examples, are set before the eyes of the faithful; that so they may … be excited to adore and love God, and to cultivate piety.",
           "cz": "Ze všech posvátných obrazů plyne veliký užitek … neboť zázraky, které Bůh skrze svaté vykonal, a jejich spasitelné příklady se tak stavějí věřícím před oči, aby … byli povzbuzeni Boha uctívat a milovat a pěstovat zbožnost.",
-          "zh": "一切圣像都大有益处……因为天主借圣人所行的奇迹，和他们有益于救赎的榜样，由此摆在了信众的眼前，好让他们……被激发起来，去敬拜、爱慕天主，培养虔诚。"
+          "zh": "一切圣像都大有益处……因为天主借圣人所行的奇迹，和他们有益于救赎的榜样，由此摆在了信众的眼前，好让他们……被激发起来，去敬拜、爱慕天主，培养虔诚。",
+          "de": "Aus allen heiligen Bildern wird großer Nutzen gezogen … weil die Wunder, die Gott durch die Heiligen gewirkt hat, und ihre heilsamen Beispiele den Augen der Gläubigen vor Augen gestellt werden, damit sie … angeregt werden, Gott anzubeten und zu lieben und die Frömmigkeit zu pflegen."
         },
         "attribution": {
           "en": "Council of Trent, decree on sacred images, December 1563",
           "cz": "Tridentský koncil, dekret o posvátných obrazech, prosinec 1563",
-          "zh": "特伦托大公会议关于圣像的决议，1563年12月"
+          "zh": "特伦托大公会议关于圣像的决议，1563年12月",
+          "de": "Konzil von Trient, Dekret über die heiligen Bilder, Dezember 1563"
         }
       }
     ],
@@ -35054,58 +35161,68 @@ export const historyEvents = [
     "year": {
       "en": "1621–1688",
       "cz": "1621–1688",
-      "zh": "1621年－1688年"
+      "zh": "1621年－1688年",
+      "de": "1621–1688"
     },
     "title": {
       "en": "A Defence of Czech",
       "cz": "Obrana češtiny",
-      "zh": "为捷克语辩护"
+      "zh": "为捷克语辩护",
+      "de": "Eine Verteidigung des Tschechischen"
     },
     "hookLine": {
       "en": "A Jesuit wrote a fierce defence of the Czech language, for one reader only. It waited a hundred years to be printed.",
       "cz": "Jezuita napsal vášnivou obranu češtiny, jen pro jediného čtenáře. Na tisk čekala sto let.",
-      "zh": "一位耶稣会士写下一篇为捷克语辩护的激昂文字，只给一个人看。它等了一百年，才印成书。"
+      "zh": "一位耶稣会士写下一篇为捷克语辩护的激昂文字，只给一个人看。它等了一百年，才印成书。",
+      "de": "Ein Jesuit schrieb eine leidenschaftliche Verteidigung der tschechischen Sprache, für einen einzigen Leser. Gedruckt wurde sie erst hundert Jahre später."
     },
     "summary": {
       "en": "While new palaces and churches rose in stone, one man was trying to save Bohemia on paper. A façade could be ordered from Italy. A country's memory and its own language could not.\n\nNor was it only the \"heretics\" in exile who cared about Czech. [[link:comenius-last-years-1656]]Comenius[[/link]] had lost his great dictionary in a Polish fire. At home in Bohemia, the language found a defender where nobody would have looked for one: in the black cassock of a Jesuit.\n\nBohuslav Balbín was born in Hradec Králové in December 1621, the year of the [[link:twenty-seven-1621]]executions on the Old Town Square[[/link]]. He grew up in the new Bohemia: Catholic, obedient, and more German-speaking every year. At fifteen he joined the [[link:who-were-the-jesuits-1556]]Jesuits[[/link]], the very order that was remaking the country. When the Swedes besieged Prague in [[link:holding-the-bridge-1648]]1648[[/link]], he was on the walls too, and was badly wounded.\n\nAs a boy he saw what that remaking looked like. Many years later he remembered:\n\n[[quote:0]]\n\nBalbín never turned against his Church or his order. He was a Jesuit through and through: he taught rhetoric, wrote saints' lives and guides for pilgrims. But he loved Bohemia, its past and its language, and spent his life gathering everything he could find about it: old charters and chronicles, legends, the lives of its kings, even its rivers, minerals and fish.\n\nHis history of Bohemia, the Epitome, ran into trouble. The man who held it up was the highest official in the kingdom, the Supreme Burgrave Bernard Ignác Martinic, son of the Martinic who had been [[link:the-good-old-bohemian-way-1618]]thrown out of the castle window[[/link]] in 1618. The censors did not like that Balbín praised Charles IV and George of Poděbrady and said little about the House of Austria, or that he complained about taxes. Balbín was sent away from Prague to the small Jesuit college in Klatovy. He is said to have written: \"I never learned to write untruths, and I do not dare to write the truth.\"\n\nIn Klatovy, in 1672 and 1673, he wrote something more dangerous still, at the urging of his friend Tomáš Pešina, and for Pešina's eyes alone. In Latin it was called an apology for the Slavonic and especially the Czech language. In it Balbín asked why Bohemia was being filled with foreigners while its own people were pushed aside; he railed against officials who sucked the peasants' blood; and he argued that a good ruler should know the language of his subjects. Ferdinand III had once learned Czech, he recalled, as [[link:the-book-nobody-could-read-1665]]Raphael Mnišovský[[/link]], one of his teachers, had told him himself.\n\n[[b]]He was not against anyone's language, he wrote; he loved them all. He only held it an inhuman and barbarous crime to hate the language a country had spoken for so many centuries.[[/b]]\n\nAnd he turned on his own people too:\n\n[[quote:1]]\n\nThe Defence ends with a prayer to the patron of Bohemia:\n\n[[quote:2]]\n\nThe Epitome was printed at last in 1677, once Rome had found nothing wrong with it. The Defence was never printed in Balbín's lifetime; it went quietly from hand to hand in copies. Balbín died in Prague in November 1688 and was buried in the crypt of the Jesuits' Church of St Salvator by Charles Bridge.\n\nEighty-seven years later, in 1775, a Prague scholar finally printed it. By then there were people looking for exactly what he had written.",
       "cz": "Zatímco z kamene rostly nové paláce a kostely, jeden muž se snažil zachránit Čechy na papíře. Průčelí se dalo objednat z Itálie. Paměť země a její vlastní jazyk ne.\n\nO češtinu přitom nepečovali jen „kacíři“ v exilu. [[link:comenius-last-years-1656]]Komenskému[[/link]] shořel jeho velký slovník v polském požáru. Doma v Čechách si jazyk našel obhájce tam, kde by ho nikdo nehledal: v černé sutaně jezuity.\n\nBohuslav Balbín se narodil v Hradci Králové v prosinci 1621, v roce [[link:twenty-seven-1621]]staroměstské exekuce[[/link]]. Vyrůstal v nových Čechách: katolických, poslušných a rok od roku německy mluvících. V patnácti letech vstoupil k [[link:who-were-the-jesuits-1556]]jezuitům[[/link]], právě k řádu, který zemi přetvářel. Když Švédové roku [[link:holding-the-bridge-1648]]1648[[/link]] obléhali Prahu, stál na hradbách i on a byl těžce raněn.\n\nUž jako chlapec viděl, jak to přetváření vypadá. O mnoho let později vzpomínal:\n\n[[quote:0]]\n\nBalbín se proti své církvi ani řádu nikdy neobrátil. Byl jezuitou celou duší: učil rétoriku, psal životy svatých a průvodce pro poutníky. Ale miloval Čechy, jejich minulost i jazyk, a celý život sbíral všechno, co o nich našel: staré listiny a kroniky, pověsti, životy králů, dokonce i jejich řeky, nerosty a ryby.\n\nJeho dějiny Čech, Epitome, narazily. Zadržel je nejvyšší úředník království, nejvyšší purkrabí Bernard Ignác z Martinic, syn toho Martinice, kterého roku 1618 [[link:the-good-old-bohemian-way-1618]]vyhodili z hradního okna[[/link]]. Cenzorům se nelíbilo, že Balbín chválí Karla IV. a Jiřího z Poděbrad a o rodu rakouském mluví málo, ani že si stěžuje na daně. Balbína poslali z Prahy pryč, do malé jezuitské koleje v Klatovech. Prý tehdy napsal: „Nepravdu psáti jsem se nenaučil, pravdu psáti se neodvažuji.“\n\nV Klatovech v letech 1672 a 1673 napsal něco ještě nebezpečnějšího, na naléhání svého přítele Tomáše Pešiny a jen pro jeho oči. Latinsky se to jmenovalo obrana jazyka slovanského, zvláště českého. Balbín se v ní ptal, proč se Čechy plní cizinci, zatímco domácí jsou odstrkováni; hřměl proti úředníkům, kteří ssají krev sedlákům; a dokazoval, že dobrý panovník má znát jazyk svých poddaných. Ferdinand III. se prý kdysi česky naučil, vzpomínal, jak mu to sám vyprávěl [[link:the-book-nobody-could-read-1665]]Rafael Mnišovský[[/link]], jeden z jeho učitelů.\n\n[[b]]Neobviňuje žádného jazyka, psal, všechny miluje. Jen pokládá za nelidský a zcela barbarský zločin nenávidět jazyk, jehož vlast užívala po tolik věků.[[/b]]\n\nA obrátil se i proti svým:\n\n[[quote:1]]\n\nObrana končí modlitbou k patronu Čech:\n\n[[quote:2]]\n\nEpitome nakonec vyšla roku 1677, když v Římě nenašli nic závadného. Obrana za Balbínova života nikdy nevyšla; tiše kolovala z ruky do ruky v opisech. Balbín zemřel v Praze v listopadu 1688 a byl pohřben v kryptě jezuitského kostela sv. Salvátora u Karlova mostu.\n\nO osmdesát sedm let později, roku 1775, ji jeden pražský učenec konečně vydal tiskem. To už byli lidé, kteří hledali právě to, co napsal.",
-      "zh": "宫殿和教堂在石头里一座座立起来的时候，有一个人，正想在纸上把波希米亚留住。宫殿的门面可以从意大利订来，一个国家的记忆和它自己的语言，却订不来。\n\n惦记着捷克语的，也不只有那些流亡在外的“异端”。[[link:comenius-last-years-1656]]夸美纽斯[[/link]]的那部大词典，烧在了波兰的大火里；而在波希米亚国内，捷克语找到了一位谁都想不到的辩护人：一个穿黑袍的耶稣会士。\n\n巴尔宾1621年12月生在赫拉德茨-克拉洛韦，正是[[link:twenty-seven-1621]]老城广场行刑[[/link]]的那一年。他长大的那个波希米亚，是新的波希米亚：信天主教，听话，说德语的人一年比一年多。十五岁那年，他加入了[[link:who-were-the-jesuits-1556]]耶稣会[[/link]]，正是那个在改造这个国家的修会。[[link:holding-the-bridge-1648]]1648年[[/link]]瑞典人围攻布拉格，他也上了城头，受了重伤。\n\n这场改造是什么样子，他小时候就亲眼见过。许多年后，他回忆道：\n\n[[quote:0]]\n\n巴尔宾从来没有背叛他的教会和修会。他是个地地道道的耶稣会士：教修辞，写圣人传，给朝圣者写指南。可他爱波希米亚，爱它的过去和它的语言，一辈子都在搜集和它有关的一切：古老的特许状和编年史，传说，历代国王的生平，连它的河流、矿石和鱼都不放过。\n\n他写的波希米亚史《纲要》，碰了钉子。把书压下来的，是王国最高的官员，最高城堡伯爵贝尔纳德·伊格纳茨·马丁尼茨，也就是1618年[[link:the-good-old-bohemian-way-1618]]被扔出城堡窗外[[/link]]的那个马丁尼茨的儿子。审查官不喜欢巴尔宾夸查理四世、夸波杰布拉德的伊日，却对奥地利王室着墨太少，也不喜欢他抱怨赋税。巴尔宾被打发出了布拉格，去了克拉托维的一所小小的耶稣会学院。据说他当时写道：“假话，我没学会写；真话，我不敢写。”\n\n1672年到1673年，就在克拉托维，他在朋友佩希纳的一再催促下，写下了一篇更危险的东西，只给佩希纳一个人看。它的拉丁文题目，意思是“为斯拉夫语、尤其是捷克语辩护”。巴尔宾在里面质问，为什么波希米亚到处塞满了外来的人，本地人却被挤到一边；他痛斥那些吸农民血的官吏；他还说，一个好君主应当懂得臣民的语言。他回忆说，斐迪南三世当年就学过捷克语，这是斐迪南的老师之一[[link:the-book-nobody-could-read-1665]]拉斐尔·姆尼绍夫斯基[[/link]]亲口告诉他的。\n\n[[b]]他写道，他不怪罪任何一种语言，所有的语言他都爱。他只认为，去憎恨一个国家用了这么多个世纪的语言，是一桩不人道的、彻头彻尾野蛮的罪行。[[/b]]\n\n他也没放过自己人：\n\n[[quote:1]]\n\n这篇辩护的结尾，是一段向波希米亚主保圣人的祈祷：\n\n[[quote:2]]\n\n《纲要》在罗马方面认定没有问题之后，终于在1677年印了出来。那篇《辩护》却在巴尔宾生前一直没能出版，只以抄本的形式悄悄地在人们手里传。1688年11月，巴尔宾在布拉格去世，葬在查理大桥桥头耶稣会的至圣救主教堂地下墓室里。\n\n八十七年后，1775年，布拉格的一位学者终于把它印了出来。那时候，已经有人在找的，正是他写下的这些话。"
+      "zh": "宫殿和教堂在石头里一座座立起来的时候，有一个人，正想在纸上把波希米亚留住。宫殿的门面可以从意大利订来，一个国家的记忆和它自己的语言，却订不来。\n\n惦记着捷克语的，也不只有那些流亡在外的“异端”。[[link:comenius-last-years-1656]]夸美纽斯[[/link]]的那部大词典，烧在了波兰的大火里；而在波希米亚国内，捷克语找到了一位谁都想不到的辩护人：一个穿黑袍的耶稣会士。\n\n巴尔宾1621年12月生在赫拉德茨-克拉洛韦，正是[[link:twenty-seven-1621]]老城广场行刑[[/link]]的那一年。他长大的那个波希米亚，是新的波希米亚：信天主教，听话，说德语的人一年比一年多。十五岁那年，他加入了[[link:who-were-the-jesuits-1556]]耶稣会[[/link]]，正是那个在改造这个国家的修会。[[link:holding-the-bridge-1648]]1648年[[/link]]瑞典人围攻布拉格，他也上了城头，受了重伤。\n\n这场改造是什么样子，他小时候就亲眼见过。许多年后，他回忆道：\n\n[[quote:0]]\n\n巴尔宾从来没有背叛他的教会和修会。他是个地地道道的耶稣会士：教修辞，写圣人传，给朝圣者写指南。可他爱波希米亚，爱它的过去和它的语言，一辈子都在搜集和它有关的一切：古老的特许状和编年史，传说，历代国王的生平，连它的河流、矿石和鱼都不放过。\n\n他写的波希米亚史《纲要》，碰了钉子。把书压下来的，是王国最高的官员，最高城堡伯爵贝尔纳德·伊格纳茨·马丁尼茨，也就是1618年[[link:the-good-old-bohemian-way-1618]]被扔出城堡窗外[[/link]]的那个马丁尼茨的儿子。审查官不喜欢巴尔宾夸查理四世、夸波杰布拉德的伊日，却对奥地利王室着墨太少，也不喜欢他抱怨赋税。巴尔宾被打发出了布拉格，去了克拉托维的一所小小的耶稣会学院。据说他当时写道：“假话，我没学会写；真话，我不敢写。”\n\n1672年到1673年，就在克拉托维，他在朋友佩希纳的一再催促下，写下了一篇更危险的东西，只给佩希纳一个人看。它的拉丁文题目，意思是“为斯拉夫语、尤其是捷克语辩护”。巴尔宾在里面质问，为什么波希米亚到处塞满了外来的人，本地人却被挤到一边；他痛斥那些吸农民血的官吏；他还说，一个好君主应当懂得臣民的语言。他回忆说，斐迪南三世当年就学过捷克语，这是斐迪南的老师之一[[link:the-book-nobody-could-read-1665]]拉斐尔·姆尼绍夫斯基[[/link]]亲口告诉他的。\n\n[[b]]他写道，他不怪罪任何一种语言，所有的语言他都爱。他只认为，去憎恨一个国家用了这么多个世纪的语言，是一桩不人道的、彻头彻尾野蛮的罪行。[[/b]]\n\n他也没放过自己人：\n\n[[quote:1]]\n\n这篇辩护的结尾，是一段向波希米亚主保圣人的祈祷：\n\n[[quote:2]]\n\n《纲要》在罗马方面认定没有问题之后，终于在1677年印了出来。那篇《辩护》却在巴尔宾生前一直没能出版，只以抄本的形式悄悄地在人们手里传。1688年11月，巴尔宾在布拉格去世，葬在查理大桥桥头耶稣会的至圣救主教堂地下墓室里。\n\n八十七年后，1775年，布拉格的一位学者终于把它印了出来。那时候，已经有人在找的，正是他写下的这些话。",
+      "de": "Während neue Paläste und Kirchen in Stein emporwuchsen, versuchte ein Mann, Böhmen auf Papier zu retten. Eine Fassade konnte man aus Italien bestellen. Das Gedächtnis eines Landes und seine eigene Sprache nicht.\n\nUnd nicht nur die „Ketzer“ im Exil lag das Tschechische am Herzen. [[link:comenius-last-years-1656]]Comenius[[/link]] hatte sein großes Wörterbuch in einem polnischen Feuer verloren. Daheim in Böhmen fand die Sprache einen Verteidiger, wo niemand ihn gesucht hätte: in der schwarzen Soutane eines Jesuiten.\n\nBohuslav Balbín wurde im Dezember 1621 in Hradec Králové geboren, im Jahr der [[link:twenty-seven-1621]]Hinrichtungen auf dem Altstädter Ring[[/link]]. Er wuchs im neuen Böhmen auf: katholisch, gehorsam und jedes Jahr deutschsprachiger. Mit fünfzehn trat er den [[link:who-were-the-jesuits-1556]]Jesuiten[[/link]] bei, genau dem Orden, der das Land umformte. Als die Schweden [[link:holding-the-bridge-1648]]1648[[/link]] Prag belagerten, stand auch er auf den Mauern und wurde schwer verwundet.\n\nAls Junge sah er, wie diese Umformung aussah. Viele Jahre später erinnerte er sich:\n\n[[quote:0]]\n\nBalbín wandte sich nie gegen seine Kirche oder seinen Orden. Er war Jesuit durch und durch: Er lehrte Rhetorik, schrieb Heiligenleben und Pilgerführer. Aber er liebte Böhmen, seine Vergangenheit und seine Sprache, und verbrachte sein Leben damit, alles zu sammeln, was er darüber finden konnte: alte Urkunden und Chroniken, Legenden, die Leben seiner Könige, sogar seine Flüsse, Mineralien und Fische.\n\nSeine Geschichte Böhmens, die Epitome, geriet in Schwierigkeiten. Aufgehalten wurde sie vom höchsten Beamten des Königreichs, dem Oberstburggrafen Bernhard Ignaz von Martinitz, Sohn jenes Martinitz, der 1618 [[link:the-good-old-bohemian-way-1618]]aus dem Burgfenster geworfen[[/link]] worden war. Den Zensoren gefiel nicht, dass Balbín Karl IV. und Georg von Poděbrady lobte und über das Haus Österreich wenig sagte, oder dass er sich über die Steuern beklagte. Balbín wurde aus Prag fort an das kleine Jesuitenkolleg in Klatovy geschickt. Er soll geschrieben haben: „Unwahrheiten zu schreiben habe ich nie gelernt, und die Wahrheit zu schreiben wage ich nicht.“\n\nIn Klatovy schrieb er 1672 und 1673 etwas noch Gefährlicheres, auf Drängen seines Freundes Tomáš Pešina und nur für Pešinas Augen. Auf Lateinisch hieß es eine Verteidigung der slawischen, besonders der tschechischen Sprache. Darin fragte Balbín, warum Böhmen mit Fremden gefüllt werde, während man sein eigenes Volk beiseiteschiebe; er wetterte gegen Beamte, die den Bauern das Blut aussaugten; und er vertrat die Ansicht, ein guter Herrscher solle die Sprache seiner Untertanen kennen. Ferdinand III. habe einst Tschechisch gelernt, erinnerte er, wie ihm [[link:the-book-nobody-could-read-1665]]Raphael Mnišovský[[/link]], einer seiner Lehrer, selbst erzählt habe.\n\n[[b]]Er sei gegen keine Sprache, schrieb er; er liebe sie alle. Nur halte er es für ein unmenschliches und barbarisches Verbrechen, die Sprache zu hassen, die ein Land so viele Jahrhunderte lang gesprochen habe.[[/b]]\n\nUnd er ging auch mit seinen eigenen Leuten ins Gericht:\n\n[[quote:1]]\n\nDie Verteidigung endet mit einem Gebet an den Schutzpatron Böhmens:\n\n[[quote:2]]\n\nDie Epitome wurde 1677 endlich gedruckt, nachdem Rom nichts daran auszusetzen gefunden hatte. Die Verteidigung wurde zu Balbíns Lebzeiten nie gedruckt; sie ging in Abschriften still von Hand zu Hand. Balbín starb im November 1688 in Prag und wurde in der Gruft der Jesuitenkirche St. Salvator an der Karlsbrücke beigesetzt.\n\nSiebenundachtzig Jahre später, 1775, druckte ein Prager Gelehrter sie endlich. Inzwischen gab es Leute, die genau das suchten, was er geschrieben hatte."
     },
     "quotes": [
       {
         "text": {
           "en": "In this age of ours Czech books are rarer and scarcer than anything. There was a time in my boyhood, soon after the victory at Prague, when all books written in the Czech language were held to be heretical for that very reason, through the ignorance of certain people, and so, good or bad without distinction, they were condemned to the fire. Dragged out of the corners of houses or torn out of people's hands (even when they had nothing to do with religion), they were ripped apart and burned on blazing pyres (in Prague, for instance, in the middle of the square).",
           "cz": "Za tohoto našeho věku knihy české tak vzácné a řídké jsou, jako nic jiného. Byla doba za mého chlapectví, brzo po vítězství pražském, kdy všechny knihy psané českým jazykem pokládány právě proto za kacířské nevědomostí jistých lidí, a proto bez rozdílu, ať byly dobré či špatné, odsuzovány do ohně. Z koutu domů byvše vyvlečeny nebo z rukou vyrvány (byť se nic netýkaly náboženství), byly trhány a na zapálených hranicích páleny (např. v Praze uprostřed náměstí).",
-          "zh": "在我们这个时代，捷克语的书比什么都稀罕、都少见。我小时候，布拉格那场胜利之后不久，有过这样一段日子：凡是用捷克语写的书，就因为是捷克语，被某些无知的人一律当成异端，于是不分好坏，统统判给了火。它们从各家的角落里被拖出来，从人们手里被夺过去（哪怕跟宗教毫无关系），撕碎了，扔到点着的柴堆上烧掉（比如在布拉格，就在广场正中间）。"
+          "zh": "在我们这个时代，捷克语的书比什么都稀罕、都少见。我小时候，布拉格那场胜利之后不久，有过这样一段日子：凡是用捷克语写的书，就因为是捷克语，被某些无知的人一律当成异端，于是不分好坏，统统判给了火。它们从各家的角落里被拖出来，从人们手里被夺过去（哪怕跟宗教毫无关系），撕碎了，扔到点着的柴堆上烧掉（比如在布拉格，就在广场正中间）。",
+          "de": "In unserer Zeit sind tschechische Bücher seltener und rarer als irgendetwas sonst. In meiner Knabenzeit, bald nach dem Sieg bei Prag, gab es eine Zeit, da hielt man durch die Unwissenheit gewisser Leute alle in tschechischer Sprache geschriebenen Bücher schon deshalb für ketzerisch, und so wurden sie, gute wie schlechte ohne Unterschied, zum Feuer verdammt. Aus den Winkeln der Häuser hervorgezerrt oder den Leuten aus den Händen gerissen (auch wenn sie mit der Religion nichts zu tun hatten), wurden sie zerfetzt und auf lodernden Scheiterhaufen verbrannt (in Prag zum Beispiel mitten auf dem Platz)."
         },
         "attribution": {
           "en": "Bohuslav Balbín, Bohemia docta (printed 1777)",
           "cz": "Bohuslav Balbín, Bohemia docta (vydáno 1777)",
-          "zh": "巴尔宾，《博学的波希米亚》（1777年出版）"
+          "zh": "巴尔宾，《博学的波希米亚》（1777年出版）",
+          "de": "Bohuslav Balbín, Bohemia docta (gedruckt 1777)"
         }
       },
       {
         "text": {
           "en": "If only we too would stop admiring everything foreign and (which is the sad fate of our nation) despising our own! Our own things stink to us, and with an old woman's obedience (for how else to put it?) we willingly pay homage to those who flog us; a spur of favour at court weighs more with us than all our forefathers' inheritance, more than the homeland itself.",
           "cz": "Kéžbychom i my přestali obdivovati se cizému a (což smutným jest osudem národa našeho) svým vlastním povrhovati! Domácí věci nám zapáchají a babskou (neboť jakž jinak říci?) poslušností dobrovolně úctu vzdáváme těm, kteříž nás mrskají; víceť nám váží bodec milosti dvorské, než všecko po předcích dědictví, než sama vlasť.",
-          "zh": "但愿我们也别再对一切外来的东西五体投地，别再（这正是我们民族可悲的命运）看不起自己的东西！自家的东西，我们闻着就嫌臭；我们还带着一种老妇人般的顺从（不这么说又能怎么说？），心甘情愿地向抽打我们的人致敬。在我们眼里，宫廷恩宠的一根马刺，比祖先留下的全部遗产都重，比祖国本身还重。"
+          "zh": "但愿我们也别再对一切外来的东西五体投地，别再（这正是我们民族可悲的命运）看不起自己的东西！自家的东西，我们闻着就嫌臭；我们还带着一种老妇人般的顺从（不这么说又能怎么说？），心甘情愿地向抽打我们的人致敬。在我们眼里，宫廷恩宠的一根马刺，比祖先留下的全部遗产都重，比祖国本身还重。",
+          "de": "Wenn doch auch wir aufhörten, alles Fremde zu bewundern und (was das traurige Los unserer Nation ist) das Eigene zu verachten! Das Eigene stinkt uns, und mit altweiberhaftem Gehorsam (denn wie soll man es sonst nennen?) huldigen wir bereitwillig denen, die uns peitschen; ein Sporn der Gunst bei Hofe wiegt uns mehr als das ganze Erbe unserer Vorfahren, mehr als die Heimat selbst."
         },
         "attribution": {
           "en": "Bohuslav Balbín, Defence of the Slavonic and especially the Czech Language, 1672–73",
           "cz": "Bohuslav Balbín, Obrana jazyka slovanského, zvláště českého, 1672–73",
-          "zh": "巴尔宾，《为斯拉夫语、尤其是捷克语辩护》，1672年－1673年"
+          "zh": "巴尔宾，《为斯拉夫语、尤其是捷克语辩护》，1672年－1673年",
+          "de": "Bohuslav Balbín, Verteidigung der slawischen, besonders der tschechischen Sprache, 1672–73"
         }
       },
       {
         "text": {
           "en": "You, Wenceslas, first and greatest of the patrons of the Czech land! … Shield and support of our nation! If we perish, it is you who will lose us! … Do not let us perish, nor those who come after us!",
           "cz": "Ty! ó patronův země české nejpřednější a největší, Vácslave! … Ty národa našeho záštito a podporo! Zahyneme-li, Tobě zahyneme! … Nedej zahynouti nám i budoucím!",
-          "zh": "你啊，捷克土地上最首要、最伟大的主保，瓦茨拉夫！……我们民族的盾牌和依靠！我们若是灭亡了，失去我们的是你！……不要让我们灭亡，也不要让我们的后人灭亡！"
+          "zh": "你啊，捷克土地上最首要、最伟大的主保，瓦茨拉夫！……我们民族的盾牌和依靠！我们若是灭亡了，失去我们的是你！……不要让我们灭亡，也不要让我们的后人灭亡！",
+          "de": "Du, Wenzel, erster und größter der Patrone des böhmischen Landes! … Schild und Stütze unseres Volkes! Wenn wir zugrunde gehen, bist du es, der uns verliert! … Lass uns nicht zugrunde gehen, noch die, die nach uns kommen!"
         },
         "attribution": {
           "en": "Bohuslav Balbín, the closing prayer of the Defence",
           "cz": "Bohuslav Balbín, závěrečná modlitba Obrany",
-          "zh": "巴尔宾，《辩护》结尾的祈祷"
+          "zh": "巴尔宾，《辩护》结尾的祈祷",
+          "de": "Bohuslav Balbín, das Schlussgebet der Verteidigung"
         }
       }
     ],
@@ -35115,7 +35232,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Jesuit church by Charles Bridge where Balbín lies in the crypt",
           "cz": "Jezuitský kostel u Karlova mostu, v jehož kryptě Balbín leží",
-          "zh": "查理大桥桥头的耶稣会教堂，巴尔宾就葬在它的地下墓室"
+          "zh": "查理大桥桥头的耶稣会教堂，巴尔宾就葬在它的地下墓室",
+          "de": "Die Jesuitenkirche an der Karlsbrücke, in deren Gruft Balbín liegt"
         }
       },
       {
@@ -35123,7 +35241,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Jesuit Klementinum, where a plaque remembers Balbín",
           "cz": "Jezuitské Klementinum, kde Balbína připomíná pamětní deska",
-          "zh": "耶稣会的克莱门特学院，这里有一块纪念巴尔宾的牌匾"
+          "zh": "耶稣会的克莱门特学院，这里有一块纪念巴尔宾的牌匾",
+          "de": "Das jesuitische Klementinum, wo eine Gedenktafel an Balbín erinnert"
         }
       },
       {
@@ -35131,7 +35250,8 @@ export const historyEvents = [
         "relation": {
           "en": "Balbín's Epitome began as a history of Stará Boleslav, where Wenceslas was killed",
           "cz": "Balbínova Epitome vznikla jako dějiny Staré Boleslavi, kde byl zavražděn Václav",
-          "zh": "巴尔宾的《纲要》原本是一部斯塔拉-博莱斯拉夫史，瓦茨拉夫就是在那里遇害的"
+          "zh": "巴尔宾的《纲要》原本是一部斯塔拉-博莱斯拉夫史，瓦茨拉夫就是在那里遇害的",
+          "de": "Balbíns Epitome begann als Geschichte von Stará Boleslav, wo Wenzel ermordet wurde"
         }
       },
       {
@@ -35139,7 +35259,8 @@ export const historyEvents = [
         "relation": {
           "en": "Balbín's bust stands in the museum's Pantheon, among Hus, Comenius and the other great names of Czech history",
           "cz": "Balbínova busta stojí v muzejním Pantheonu, mezi Husem, Komenským a dalšími velkými jmény českých dějin",
-          "zh": "博物馆的万神殿里有巴尔宾的胸像，和胡斯、夸美纽斯等捷克历史上的大人物摆在一起"
+          "zh": "博物馆的万神殿里有巴尔宾的胸像，和胡斯、夸美纽斯等捷克历史上的大人物摆在一起",
+          "de": "Balbíns Büste steht im Pantheon des Museums, neben Hus, Comenius und den anderen großen Namen der tschechischen Geschichte"
         }
       }
     ],
@@ -35150,7 +35271,8 @@ export const historyEvents = [
       {
         "en": "Left: Prague in the years after White Mountain, Czech books thrown onto a bonfire in the square while a small boy watches. Right: Klatovy, 1673, Balbín writing his Defence by candlelight, a lockable chest ready beside him.",
         "cz": "Vlevo: Praha v letech po Bílé hoře, české knihy letí na hranici uprostřed náměstí a malý chlapec přihlíží. Vpravo: Klatovy roku 1673, Balbín při svíčce píše svou Obranu a vedle něj čeká truhlička se zámkem.",
-        "zh": "左：白山之后的布拉格，捷克语的书被扔进广场中央的火堆，一个小男孩在一旁看着。右：1673年的克拉托维，巴尔宾在烛光下写他的《辩护》，身边放着一只能上锁的木匣。"
+        "zh": "左：白山之后的布拉格，捷克语的书被扔进广场中央的火堆，一个小男孩在一旁看着。右：1673年的克拉托维，巴尔宾在烛光下写他的《辩护》，身边放着一只能上锁的木匣。",
+        "de": "Links: Prag in den Jahren nach dem Weißen Berg, tschechische Bücher werden auf dem Platz ins Feuer geworfen, während ein kleiner Junge zusieht. Rechts: Klatovy, 1673, Balbín schreibt bei Kerzenlicht seine Verteidigung, eine verschließbare Truhe neben sich."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Bohuslav_Balb%C3%ADn"
@@ -35176,34 +35298,40 @@ export const historyEvents = [
     "year": {
       "en": "1679–1681",
       "cz": "1679–1681",
-      "zh": "1679年－1681年"
+      "zh": "1679年－1681年",
+      "de": "1679–1681"
     },
     "title": {
       "en": "The Emperor Ran, the Plague Followed",
       "cz": "Císař utíkal před morem, mor za císařem",
-      "zh": "皇帝躲瘟疫，瘟疫追皇帝"
+      "zh": "皇帝躲瘟疫，瘟疫追皇帝",
+      "de": "Der Kaiser floh, die Pest folgte"
     },
     "hookLine": {
       "en": "Leopold fled the plague in Vienna and came to Prague. The plague came too.",
       "cz": "Leopold utekl před morem z Vídně do Prahy. Mor přišel také.",
-      "zh": "利奥波德为了躲瘟疫，从维也纳逃到布拉格。瘟疫也跟着来了。"
+      "zh": "利奥波德为了躲瘟疫，从维也纳逃到布拉格。瘟疫也跟着来了。",
+      "de": "Leopold floh in Wien vor der Pest und kam nach Prag. Die Pest kam mit."
     },
     "summary": {
       "en": "In the spring of 1679 the plague broke out in Vienna. By summer the dead were being carted out of every quarter of the city. A Viennese preacher, Abraham a Sancta Clara, walked the streets and made grim puns of their names:\n\n[[quote:0]]\n\nIn August the [[link:meant-for-the-church-1656]]emperor[[/link]] left with his whole court. Before he went, he vowed to raise a column to the Holy Trinity on the Graben. Then he headed for Prague, and spent the winter there with his household, his officials and his musicians.\n\nThe plague followed him. Early in 1680 his new court Kapellmeister, the violinist Johann Heinrich Schmelzer, died of it in Prague, five months after taking up the post. By spring it was in the city itself.\n\nPrague was not ready for it. As many as ten thousand people fled, doctors among them. The Jewish Town, crowded and poor, was hit especially hard, and in March it was sealed off. New cemeteries had to be opened outside the walls, among them one at the village of Olšany. A few stayed to nurse the sick: the physician Sebastian Zeidler, later rector of the university, and the doctor of the Jewish Town, Jissachar Beer Teller. Three condemned criminals were even taken out of prison to nurse the sick in the hospitals.\n\nWhen the emperor's own coachman died, Leopold left Prague too. He went to Brandýs, then on to Poděbrady, Pardubice and Chrudim, and wherever he arrived, the plague arrived soon after. In the end he crossed half of Bohemia, through Německý Brod, Třeboň and České Budějovice, to Linz. [[b]]The emperor fled the plague, and the plague kept following the emperor.[[/b]]\n\nPrague counted its dead. The official figure was twelve thousand, almost a third of the city; some historians think it was closer to half that. Among them was the priest and historian Tomáš Pešina, the [[link:a-defence-of-czech-1672]]one reader[[/link]] for whom Balbín had written his defence of Czech.\n\nBy 1681 the plague was over. In Vienna Leopold kept his promise, and the column on the Graben, when it was finally finished, showed the emperor himself kneeling in stone, praying for his lands. Prague's New Town put up its own thanks on the Cattle Market: a statue of St Joseph with the infant Jesus, finished in 1698. There is no emperor on that one.\n\nMeanwhile, out in the villages, the peasants had had enough.",
       "cz": "Na jaře 1679 propukl ve Vídni mor. V létě se už mrtví vyváželi ze všech čtvrtí města. Vídeňský kazatel Abraham a Sancta Clara procházel ulicemi a dělal si z jejich jmen ponuré slovní hříčky:\n\n[[quote:0]]\n\nV srpnu odjel [[link:meant-for-the-church-1656]]císař[[/link]] s celým dvorem. Předtím slíbil, že na Grabenu postaví sloup Nejsvětější Trojici. Pak zamířil do Prahy a přezimoval tu s rodinou, úředníky i hudebníky.\n\nMor šel za ním. Začátkem roku 1680 na něj v Praze zemřel jeho nový dvorní kapelník, houslista Johann Heinrich Schmelzer, pět měsíců poté, co do úřadu nastoupil. Na jaře už byl mor ve městě.\n\nPraha na něj připravená nebyla. Uteklo až deset tisíc lidí, mezi nimi i lékaři. Přeplněné a chudé Židovské Město to odneslo obzvlášť těžce a v březnu bylo uzavřeno. Za hradbami se musely zakládat nové hřbitovy, mezi nimi jeden u vsi Olšany. Jen hrstka zůstala, aby ošetřovala nemocné: lékař Šebestián Zeidler, pozdější rektor univerzity, a lékař Židovského Města Jissachar Beer Teller. Ze žaláře dokonce vzali tři odsouzené zločince, aby ve špitálech ošetřovali nemocné.\n\nKdyž zemřel i císařův vlastní kočí, opustil Leopold také Prahu. Odjel do Brandýsa, pak dál do Poděbrad, Pardubic a Chrudimi, a kamkoli přijel, mor tam brzy dorazil také. Nakonec přejel půl Čech, přes Německý Brod, Třeboň a České Budějovice, až do Lince. [[b]]Císař utíkal před morem a mor pořád utíkal za císařem.[[/b]]\n\nPraha počítala mrtvé. Úřední číslo znělo dvanáct tisíc, skoro třetina města; někteří historici soudí, že to bylo spíš o polovinu méně. Mezi nimi byl i kněz a historik Tomáš Pešina, ten [[link:a-defence-of-czech-1672]]jediný čtenář[[/link]], pro kterého Balbín napsal svou obranu češtiny.\n\nRoku 1681 mor ustal. Ve Vídni Leopold svůj slib dodržel a sloup na Grabenu, když byl konečně hotov, ukazoval samotného císaře, jak v kameni klečí a modlí se za své země. Pražské Nové Město postavilo svůj vlastní dík na Dobytčím trhu: sochu sv. Josefa s Ježíškem, dokončenou roku 1698. Císař na ní není.\n\nVenku na vesnicích už toho mezitím měli sedláci dost.",
-      "zh": "1679年春天，维也纳闹起了瘟疫。到了夏天，城里每个街区都有尸体被一车一车地拉出去。维也纳的一位布道家，亚伯拉罕·阿·桑克塔·克拉拉，走遍了大街小巷，拿街名做起了阴森的双关语：\n\n[[quote:0]]\n\n8月，[[link:meant-for-the-church-1656]]皇帝[[/link]]带着整个宫廷走了。临走前，他发愿要在格拉本大街上给圣三一立一根柱子。然后他直奔布拉格，带着家眷、官员和乐师，在那里过了冬。\n\n瘟疫跟着他来了。1680年初，他新任的宫廷乐长、小提琴家施梅尔策在布拉格染上瘟疫死了，离他上任才五个月。到了春天，瘟疫已经进了城。\n\n布拉格毫无准备。多达一万人逃出了城，其中也有医生。又挤又穷的犹太城受害最重，3月被封锁了起来。城墙外不得不新开几处墓地，其中一处在奥尔沙尼村旁。只有少数人留下来照顾病人：医生蔡德勒，后来当上了大学校长；还有犹太城的医生泰勒。人手缺到连三个判了刑的犯人都被从监狱里提出来，送去医院照顾病人。\n\n等到皇帝自己的车夫也死了，利奥波德也离开了布拉格。他先去了布兰迪斯，又去了波杰布拉迪、帕尔杜比采、赫鲁季姆，可他到哪里，瘟疫没过多久也到哪里。最后，他穿过大半个波希米亚，经过德意志布罗德、特热邦、捷克布杰约维采，一直跑到了林茨。[[b]]皇帝躲着瘟疫跑，瘟疫追着皇帝跑。[[/b]]\n\n布拉格清点死者。官方的数字是一万二千人，差不多是全城的三分之一；也有史学家认为，实际只有这个数字的一半左右。死者当中，有神父、史学家佩希纳，也就是巴尔宾那篇捷克语辩护[[link:a-defence-of-czech-1672]]唯一的读者[[/link]]。\n\n1681年，瘟疫过去了。在维也纳，利奥波德兑现了诺言。等到格拉本大街上那根柱子终于完工，柱子上跪着的，正是皇帝本人，用石头雕成，正在为他的国土祈祷。布拉格新城也在牲口市场上立了自己的感恩纪念：一尊怀抱圣婴的圣约瑟夫像，1698年完工。那上面，没有皇帝。\n\n而在乡下的村子里，农民们已经受够了。"
+      "zh": "1679年春天，维也纳闹起了瘟疫。到了夏天，城里每个街区都有尸体被一车一车地拉出去。维也纳的一位布道家，亚伯拉罕·阿·桑克塔·克拉拉，走遍了大街小巷，拿街名做起了阴森的双关语：\n\n[[quote:0]]\n\n8月，[[link:meant-for-the-church-1656]]皇帝[[/link]]带着整个宫廷走了。临走前，他发愿要在格拉本大街上给圣三一立一根柱子。然后他直奔布拉格，带着家眷、官员和乐师，在那里过了冬。\n\n瘟疫跟着他来了。1680年初，他新任的宫廷乐长、小提琴家施梅尔策在布拉格染上瘟疫死了，离他上任才五个月。到了春天，瘟疫已经进了城。\n\n布拉格毫无准备。多达一万人逃出了城，其中也有医生。又挤又穷的犹太城受害最重，3月被封锁了起来。城墙外不得不新开几处墓地，其中一处在奥尔沙尼村旁。只有少数人留下来照顾病人：医生蔡德勒，后来当上了大学校长；还有犹太城的医生泰勒。人手缺到连三个判了刑的犯人都被从监狱里提出来，送去医院照顾病人。\n\n等到皇帝自己的车夫也死了，利奥波德也离开了布拉格。他先去了布兰迪斯，又去了波杰布拉迪、帕尔杜比采、赫鲁季姆，可他到哪里，瘟疫没过多久也到哪里。最后，他穿过大半个波希米亚，经过德意志布罗德、特热邦、捷克布杰约维采，一直跑到了林茨。[[b]]皇帝躲着瘟疫跑，瘟疫追着皇帝跑。[[/b]]\n\n布拉格清点死者。官方的数字是一万二千人，差不多是全城的三分之一；也有史学家认为，实际只有这个数字的一半左右。死者当中，有神父、史学家佩希纳，也就是巴尔宾那篇捷克语辩护[[link:a-defence-of-czech-1672]]唯一的读者[[/link]]。\n\n1681年，瘟疫过去了。在维也纳，利奥波德兑现了诺言。等到格拉本大街上那根柱子终于完工，柱子上跪着的，正是皇帝本人，用石头雕成，正在为他的国土祈祷。布拉格新城也在牲口市场上立了自己的感恩纪念：一尊怀抱圣婴的圣约瑟夫像，1698年完工。那上面，没有皇帝。\n\n而在乡下的村子里，农民们已经受够了。",
+      "de": "Im Frühjahr 1679 brach in Wien die Pest aus. Im Sommer karrte man die Toten aus jedem Viertel der Stadt. Ein Wiener Prediger, Abraham a Sancta Clara, ging durch die Straßen und machte aus ihren Namen grimmige Wortspiele:\n\n[[quote:0]]\n\nIm August verließ der [[link:meant-for-the-church-1656]]Kaiser[[/link]] mit seinem ganzen Hof die Stadt. Bevor er ging, gelobte er, auf dem Graben eine Säule zu Ehren der Heiligen Dreifaltigkeit zu errichten. Dann machte er sich nach Prag auf und verbrachte den Winter dort mit seinem Hofstaat, seinen Beamten und seinen Musikern.\n\nDie Pest folgte ihm. Anfang 1680 starb sein neuer Hofkapellmeister, der Geiger Johann Heinrich Schmelzer, in Prag daran, fünf Monate nach Antritt seines Amtes. Im Frühjahr war sie in der Stadt selbst.\n\nPrag war nicht darauf vorbereitet. Bis zu zehntausend Menschen flohen, Ärzte darunter. Die enge und arme Judenstadt traf es besonders schwer, und im März wurde sie abgeriegelt. Vor den Mauern mussten neue Friedhöfe angelegt werden, darunter einer beim Dorf Olšany. Einige blieben, um die Kranken zu pflegen: der Arzt Sebastian Zeidler, später Rektor der Universität, und der Arzt der Judenstadt, Jissachar Beer Teller. Sogar drei verurteilte Verbrecher wurden aus dem Gefängnis geholt, um in den Spitälern die Kranken zu pflegen.\n\nAls der eigene Kutscher des Kaisers starb, verließ auch Leopold Prag. Er ging nach Brandýs, dann weiter nach Poděbrady, Pardubice und Chrudim, und wo er ankam, kam bald darauf die Pest an. Am Ende durchquerte er halb Böhmen, über Německý Brod, Třeboň und České Budějovice, bis nach Linz. [[b]]Der Kaiser floh vor der Pest, und die Pest folgte dem Kaiser immer weiter.[[/b]]\n\nPrag zählte seine Toten. Die amtliche Zahl lag bei zwölftausend, fast einem Drittel der Stadt; manche Historiker halten die Hälfte davon für wahrscheinlicher. Unter ihnen war der Priester und Historiker Tomáš Pešina, der [[link:a-defence-of-czech-1672]]eine Leser[[/link]], für den Balbín seine Verteidigung des Tschechischen geschrieben hatte.\n\n1681 war die Pest vorüber. In Wien hielt Leopold sein Versprechen, und die Säule auf dem Graben zeigte, als sie endlich fertig war, den Kaiser selbst kniend in Stein, wie er für seine Länder betet. Die Prager Neustadt stellte auf dem Viehmarkt ihren eigenen Dank auf: eine Statue des heiligen Josef mit dem Jesuskind, 1698 vollendet. Ein Kaiser ist darauf nicht zu sehen.\n\nUnterdessen hatten draußen in den Dörfern die Bauern genug."
     },
     "quotes": [
       {
         "text": {
           "en": "In Lords' Lane, Death lorded it. In Singers' Street, Death sang many a requiem. On the Graben, the Trench, Death did nothing but dig graves. At the Freyung, Freedom Square, few were set free from Death. […] In short, there is no lane or street, in Vienna or in its great wide suburbs, that raging Death has not swept through.",
           "cz": "V Panské ulici panovala smrt. V Pěvecké ulici zazpívala smrt mnohým rekviem. Na Příkopě smrt nedělala nic jiného, než že kopala hroby. Na Svobodě se od smrti osvobodilo jen málo lidí. […] Zkrátka není ulice ani uličky, ve Vídni ani v jejích velkých širokých předměstích, kterou by zuřivá smrt neprošla.",
-          "zh": "在老爷巷，死神当了老爷。在歌手街，死神给许多人唱了安魂曲。在格拉本，也就是“壕沟”大街，死神除了挖坑，什么也没干。在弗赖翁，也就是“自由”广场，从死神手里得了自由的人寥寥无几。……总而言之，不论维也纳城里，还是城外那些又大又宽的城郊，没有一条大街小巷，不曾被横冲直撞的死神扫过。"
+          "zh": "在老爷巷，死神当了老爷。在歌手街，死神给许多人唱了安魂曲。在格拉本，也就是“壕沟”大街，死神除了挖坑，什么也没干。在弗赖翁，也就是“自由”广场，从死神手里得了自由的人寥寥无几。……总而言之，不论维也纳城里，还是城外那些又大又宽的城郊，没有一条大街小巷，不曾被横冲直撞的死神扫过。",
+          "de": "In der Herrngassen hat der Tod geherrscht. In der Singerstraßen hat der Tod manches Requiem gesungen. Auf dem Graben hat der Tod nichts als Gräber gemacht. Auf der Freyung haben sich wenige vom Tod befreit. […] Mit einem Wort, es ist keine Gasse und Straße in Wien und in seinen großen, weiten Vorstädten, die der wütende Tod nicht durchstrichen hat."
         },
         "attribution": {
           "en": "Abraham a Sancta Clara, Mark This, Vienna!, 1680",
           "cz": "Abraham a Sancta Clara, Pamatuj, Vídni!, 1680",
-          "zh": "亚伯拉罕·阿·桑克塔·克拉拉，《记住，维也纳！》，1680年"
+          "zh": "亚伯拉罕·阿·桑克塔·克拉拉，《记住，维也纳！》，1680年",
+          "de": "Abraham a Sancta Clara, Merck's Wien!, 1680 (sprachlich leicht modernisiert)"
         }
       }
     ],
@@ -35213,7 +35341,8 @@ export const historyEvents = [
         "relation": {
           "en": "Opened in 1680 as a plague cemetery outside the walls; St Roch's chapel followed in 1682",
           "cz": "Založen roku 1680 jako morový hřbitov za hradbami; kaple sv. Rocha přibyla roku 1682",
-          "zh": "1680年作为城外的瘟疫墓地开辟，1682年又建了圣罗赫小教堂"
+          "zh": "1680年作为城外的瘟疫墓地开辟，1682年又建了圣罗赫小教堂",
+          "de": "1680 als Pestfriedhof vor den Mauern angelegt; 1682 folgte die Rochuskapelle"
         }
       },
       {
@@ -35221,7 +35350,8 @@ export const historyEvents = [
         "relation": {
           "en": "Put up by the New Town in thanks for surviving the plague of 1680, finished in 1698",
           "cz": "Postavena Novým Městem jako dík za přežití moru roku 1680, dokončena roku 1698",
-          "zh": "新城为感谢熬过1680年瘟疫而立，1698年完工"
+          "zh": "新城为感谢熬过1680年瘟疫而立，1698年完工",
+          "de": "Von der Neustadt zum Dank für das Überleben der Pest von 1680 aufgestellt, 1698 vollendet"
         }
       },
       {
@@ -35229,7 +35359,8 @@ export const historyEvents = [
         "relation": {
           "en": "Leopold's first stop after he fled plague-struck Prague",
           "cz": "První zastávka Leopolda poté, co utekl z morem zasažené Prahy",
-          "zh": "利奥波德逃离瘟疫中的布拉格后，落脚的第一站"
+          "zh": "利奥波德逃离瘟疫中的布拉格后，落脚的第一站",
+          "de": "Leopolds erste Station nach seiner Flucht aus dem pestkranken Prag"
         }
       },
       {
@@ -35237,7 +35368,8 @@ export const historyEvents = [
         "relation": {
           "en": "Another stop on the emperor's flight, with the plague not far behind",
           "cz": "Další zastávka císařova útěku, mor mu byl v patách",
-          "zh": "皇帝逃亡路上的又一站，瘟疫就跟在后面"
+          "zh": "皇帝逃亡路上的又一站，瘟疫就跟在后面",
+          "de": "Eine weitere Station auf der Flucht des Kaisers, die Pest nicht weit hinter ihm"
         }
       }
     ],
@@ -35248,7 +35380,8 @@ export const historyEvents = [
       {
         "en": "Prague, 1680: the emperor's coach races north over the Powder Bridge out of the castle, under the double-headed eagle, with servants, luggage and even a harpsichord hurrying after it, while the plague-struck city lies grey and silent behind.",
         "cz": "Praha 1680: císařský kočár uhání pod dvouhlavým orlem z Hradu na sever přes Prašný most, za ním spěchají sluhové, zavazadla a dokonce i cembalo, zatímco morem zasažené město za nimi leží šedé a tiché.",
-        "zh": "1680年的布拉格：皇帝的马车打着双头鹰大旗，从城堡出发，经火药桥一路向北狂奔，仆人、行李，连羽管键琴都在后面紧追；身后那座遭了瘟疫的城市，灰蒙蒙一片，死一般寂静。"
+        "zh": "1680年的布拉格：皇帝的马车打着双头鹰大旗，从城堡出发，经火药桥一路向北狂奔，仆人、行李，连羽管键琴都在后面紧追；身后那座遭了瘟疫的城市，灰蒙蒙一片，死一般寂静。",
+        "de": "Prag, 1680: Die Kutsche des Kaisers jagt unter dem Doppeladler über die Pulverbrücke nach Norden aus der Burg, Diener, Gepäck und sogar ein Cembalo eilen hinterher, während die pestkranke Stadt grau und still zurückbleibt."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Morov%C3%A1_epidemie_v_%C4%8Desk%C3%BDch_zem%C3%ADch_(1679%E2%80%931681)"
@@ -35276,46 +35409,54 @@ export const historyEvents = [
     "year": {
       "en": "1680",
       "cz": "1680",
-      "zh": "1680年"
+      "zh": "1680年",
+      "de": "1680"
     },
     "title": {
       "en": "The Peasants Take Up Clubs",
       "cz": "Sedláci vzali do rukou kyje",
-      "zh": "农民拿起了棍棒"
+      "zh": "农民拿起了棍棒",
+      "de": "Die Bauern greifen zu den Knüppeln"
     },
     "hookLine": {
       "en": "The peasants brought their complaints to the emperor in Prague. He answered with a ban, and then with cannon.",
       "cz": "Sedláci přinesli své stížnosti císaři do Prahy. Odpověděl zákazem, a potom děly.",
-      "zh": "农民把苦水带到布拉格，递给皇帝。皇帝的回答先是一纸禁令，然后是大炮。"
+      "zh": "农民把苦水带到布拉格，递给皇帝。皇帝的回答先是一纸禁令，然后是大炮。",
+      "de": "Die Bauern brachten ihre Beschwerden zum Kaiser nach Prag. Er antwortete mit einem Verbot und dann mit Kanonen."
     },
     "summary": {
       "en": "Nobody had more reason to be tired than the peasants. After the war there were [[link:deserted-1654]]fewer hands[[/link]] to work the land, and the lords wanted more from each of them. Before the war a peasant might owe his lord a few days of unpaid work a year; now it was three days a week and often more, on top of the taxes, the dues on inheritances and markets, and goods they were made to buy from the manor at the manor's price.\n\nWhen the emperor came to [[link:running-from-the-plague-1680]]Prague to escape the plague[[/link]], villages all over Bohemia saw their chance. If only the emperor knew, they thought, he would surely help. Petitions poured in, so many that peasants were finally forbidden to travel to Prague at all. Leopold answered with a patent that cancelled every peasant privilege granted before 1618 and banned any further petitions. Some petitioners were arrested on the spot: four men from the Lemberk estate in the north were seized in the Old Town with their petition still in their hands.\n\nOn the night of 13 January 1680 the Lemberk villages rose. A carpenter from one of them, Michel Schöbel, later described to his brother how it began:\n\n[[quote:0]]\n\nThe villagers told him that there was no more mercy to be had from their lord, and that they had had enough. The next day everyone stopped work and swore an oath:\n\n[[quote:1]]\n\nBy spring the unrest had spread to some 160 estates, most of them in the north and west of Bohemia. Peasants refused their labour, drove out stewards and here and there stormed a manor. At Čestín, near Kutná Hora, up to nine hundred armed men broke into the château, beat the steward and killed the lord.\n\nThe army was sent in. On 6 May about five hundred peasants of the Bezdružice estate in the west dug in on a hilltop, the Ovčí vrch. Tradition says they had made themselves cannon out of cherry trunks bound with iron hoops, which burst at the first shot. The imperial guns opened fire from around the castle of Švamberk across the valley; at least forty-nine peasants were left dead on the hill, and two companies of horse rode down the rest. [[b]]They had come with petitions and flails, and they were answered with cannon.[[/b]]\n\nThe arrests, the torture and the executions followed; dozens were put to death around Litoměřice, Slaný and Žatec. On the Bezdružice estate the lord's wife, Marie Františka of Heissenstein, pleaded for mercy for the accused, and a year later had a small chapel built on the hill where the peasants had died.\n\nOn 28 June 1680, at Pardubice, one more stop on his flight from the plague, Leopold issued a patent on robota. A peasant was to work for his lord no more than three days a week, except at harvest and in emergencies; never on Sundays or holy days; and no lord was to force him to buy his goods.\n\nBy then the rising had already been crushed; the patent was meant to head off the next one. It did not leave the peasants content. On many estates the lords simply ignored it and the robota stayed as heavy as before, and in the villages people went back to the fields with their teeth clenched; refusals, complaints and flight went on for years. But it was the first time the law had said that there was a limit at all, and the peasants remembered it. [[b]]It would not be the last time Bohemian peasants took up their clubs.[[/b]]\n\nThe emperor, meanwhile, had a greater worry than his peasants. The twenty-year truce he had [[link:meant-for-the-church-1656]]signed with the Turks[[/link]] at Vasvár in 1664 now had only four years left to run.\n\nThree years later, the Turks were already outside Vienna.",
       "cz": "Nikdo neměl víc důvodů k únavě než sedláci. Po válce bylo [[link:deserted-1654]]méně rukou[[/link]], které by obdělávaly půdu, a vrchnosti chtěly od každé z nich víc. Před válkou sedlák odváděl vrchnosti pár dní roboty do roka; teď to byly tři dny v týdnu a často i víc, k tomu daně, dávky z dědictví a z trhů a zboží, které museli kupovat od vrchnosti za vrchnostenské ceny.\n\nKdyž císař přijel do [[link:running-from-the-plague-1680]]Prahy utéct před morem[[/link]], vesnice po celých Čechách v tom uviděly svou šanci. Kdyby to císař věděl, říkali si, jistě by pomohl. Supliky se jen hrnuly, tolik, že sedlákům nakonec cesty do Prahy úplně zakázali. Leopold odpověděl patentem, který zrušil všechny selské výsady udělené před rokem 1618 a další supliky zakázal. Někteří stěžovatelé byli rovnou zatčeni: čtyři muži z lemberského panství na severu byli zadrženi na Starém Městě i se suplikou v rukou.\n\nV noci na 13. ledna 1680 se lemberské vsi vzbouřily. Tesař z jedné z nich, Michel Schöbel, později popsal bratrovi, jak to začalo:\n\n[[quote:0]]\n\nVesničané mu řekli, že u jejich vrchnosti už žádná milost není a že toho mají dost. Druhý den všichni přestali pracovat a složili přísahu:\n\n[[quote:1]]\n\nNa jaře se nepokoje rozšířily asi na 160 panství, většinou na severu a západě Čech. Sedláci odpírali robotu, vyháněli úředníky a místy přepadli i zámek. V Čestíně u Kutné Hory vtrhlo do zámku až devět set ozbrojených mužů, správce zbili a pána zabili.\n\nNa sedláky poslali vojsko. Dne 6. května se asi pět set sedláků z bezdružického panství na západě opevnilo na vrchu zvaném Ovčí vrch. Podle tradice si udělali děla z třešňových kmenů stažených železnými obručemi, která při prvním výstřelu praskla. Císařská děla zahájila palbu od hradu Švamberk na protějším kopci; na vrchu zůstalo nejméně čtyřicet devět mrtvých sedláků a zbytek rozehnaly dvě jezdecké kompanie. [[b]]Přišli se suplikami a cepy a odpovědí jim byla děla.[[/b]]\n\nNásledovalo zatýkání, mučení a popravy; desítky lidí byly popraveny v okolí Litoměřic, Slaného a Žatce. Na bezdružickém panství se za obviněné přimlouvala manželka pána, Marie Františka z Heissensteinu, a o rok později dala na vrchu, kde sedláci zemřeli, postavit malou kapli.\n\nDne 28. června 1680 vydal Leopold v Pardubicích, na další zastávce svého útěku před morem, patent o robotě. Sedlák měl pro vrchnost pracovat nejvýš tři dny v týdnu, s výjimkou žní a nenadálých případů; nikdy v neděli ani ve svátek; a žádná vrchnost ho neměla nutit kupovat své zboží.\n\nTo už bylo povstání potlačené; patent měl předejít tomu příštímu. Spokojenost sedlákům nepřinesl. Na mnoha panstvích ho vrchnosti prostě nedodržovaly a robota zůstala stejně těžká jako dřív, a na vesnicích se lidé vraceli na pole se zaťatými zuby; odpírání roboty, stížnosti i útěky pokračovaly ještě léta. Ale poprvé zákon řekl, že nějaká hranice vůbec existuje, a sedláci si to zapamatovali. [[b]]Nebylo to naposled, co čeští sedláci vzali do rukou kyje.[[/b]]\n\nCísař měl ale mezitím větší starost než své sedláky. Dvacetileté příměří, které roku 1664 [[link:meant-for-the-church-1656]]uzavřel s Turky[[/link]] ve Vasváru, mělo před sebou už jen čtyři roky.\n\nO tři roky později už stáli Turci před Vídní.",
-      "zh": "要说谁最有理由累，那就是农民。战后[[link:deserted-1654]]种地的人少了[[/link]]，领主却要每个人干得更多。战前，一个农民一年也就给领主白干几天活；如今是一周三天，常常还不止，此外还有赋税，遗产和赶集要交的钱，还得按领主定的价钱，买领主庄园的货。\n\n皇帝[[link:running-from-the-plague-1680]]躲瘟疫躲到布拉格[[/link]]的时候，波希米亚各地的村子都觉得机会来了。他们想，只要皇帝知道了，一定会帮我们。请愿书像雪片一样飞来，多到最后干脆不许农民去布拉格了。利奥波德的回答是一纸特许状：1618年以前给农民的一切特权一律作废，以后不许再请愿。有些请愿的人当场就被抓了：北边莱姆贝克庄园的四个人，在老城被扣下时，手里还攥着请愿书。\n\n1680年1月13日夜里，莱姆贝克庄园的村子造反了。其中一个村子的木匠舍贝尔，后来在给兄弟的信里讲了事情是怎么开始的：\n\n[[quote:0]]\n\n村里人对他说，领主那里已经讨不到半点恩典了，他们受够了。第二天，所有人都停了工，发了誓：\n\n[[quote:1]]\n\n到了春天，乱子蔓延到了大约一百六十个庄园，大多在波希米亚的北部和西部。农民拒绝服劳役，赶走管事，有的地方还冲进了领主的宅子。在库特纳霍拉附近的切斯廷，多达九百个拿着武器的人冲进了城堡，打了管家，杀了领主。\n\n军队开来了。5月6日，西部贝兹德鲁日采庄园的大约五百个农民，在一座叫奥夫奇山的山头上筑起了工事。传说他们用铁箍箍住樱桃树干，做成了大炮，结果头一炮就炸裂了。帝国的大炮从对面山上的什万贝格城堡一带开火；山头上至少留下了四十九具农民的尸体，剩下的人被两个骑兵连冲散了。[[b]]他们带来的是请愿书和连枷，换来的是大炮。[[/b]]\n\n接下来是逮捕、拷打和处决；在利托梅日采、斯拉尼、扎泰茨一带，有几十个人被处死。在贝兹德鲁日采庄园，领主的妻子玛丽·弗朗齐斯卡替被告求情，一年后，她在农民死去的那座山头上，盖了一座小小的礼拜堂。\n\n1680年6月28日，在帕尔杜比采，也就是他躲瘟疫的又一站，利奥波德颁布了一道关于劳役的特许状：农民给领主干活，一周最多三天，农忙和急事除外；星期天和节日一律不干；领主也不许逼他们买自家的货。\n\n这时，起义早已被镇压下去了；这道特许状，是为了防下一次。农民并没有因此满意。许多庄园的领主根本不理会，劳役照样沉重；村子里的人咬着牙回到了地里，拒绝服役、递状子、逃跑，又持续了好些年。可这毕竟是法律头一回说：劳役是有上限的，农民们记住了这一条。[[b]]这不会是波希米亚农民最后一次拿起棍棒。[[/b]]\n\n可皇帝这时有比农民更让他发愁的事。1664年他在[[link:meant-for-the-church-1656]]沃什堡[[/link]]和土耳其人签下的二十年停战期，只剩下四年了。\n\n三年后，土耳其人已经到了维也纳城外。"
+      "zh": "要说谁最有理由累，那就是农民。战后[[link:deserted-1654]]种地的人少了[[/link]]，领主却要每个人干得更多。战前，一个农民一年也就给领主白干几天活；如今是一周三天，常常还不止，此外还有赋税，遗产和赶集要交的钱，还得按领主定的价钱，买领主庄园的货。\n\n皇帝[[link:running-from-the-plague-1680]]躲瘟疫躲到布拉格[[/link]]的时候，波希米亚各地的村子都觉得机会来了。他们想，只要皇帝知道了，一定会帮我们。请愿书像雪片一样飞来，多到最后干脆不许农民去布拉格了。利奥波德的回答是一纸特许状：1618年以前给农民的一切特权一律作废，以后不许再请愿。有些请愿的人当场就被抓了：北边莱姆贝克庄园的四个人，在老城被扣下时，手里还攥着请愿书。\n\n1680年1月13日夜里，莱姆贝克庄园的村子造反了。其中一个村子的木匠舍贝尔，后来在给兄弟的信里讲了事情是怎么开始的：\n\n[[quote:0]]\n\n村里人对他说，领主那里已经讨不到半点恩典了，他们受够了。第二天，所有人都停了工，发了誓：\n\n[[quote:1]]\n\n到了春天，乱子蔓延到了大约一百六十个庄园，大多在波希米亚的北部和西部。农民拒绝服劳役，赶走管事，有的地方还冲进了领主的宅子。在库特纳霍拉附近的切斯廷，多达九百个拿着武器的人冲进了城堡，打了管家，杀了领主。\n\n军队开来了。5月6日，西部贝兹德鲁日采庄园的大约五百个农民，在一座叫奥夫奇山的山头上筑起了工事。传说他们用铁箍箍住樱桃树干，做成了大炮，结果头一炮就炸裂了。帝国的大炮从对面山上的什万贝格城堡一带开火；山头上至少留下了四十九具农民的尸体，剩下的人被两个骑兵连冲散了。[[b]]他们带来的是请愿书和连枷，换来的是大炮。[[/b]]\n\n接下来是逮捕、拷打和处决；在利托梅日采、斯拉尼、扎泰茨一带，有几十个人被处死。在贝兹德鲁日采庄园，领主的妻子玛丽·弗朗齐斯卡替被告求情，一年后，她在农民死去的那座山头上，盖了一座小小的礼拜堂。\n\n1680年6月28日，在帕尔杜比采，也就是他躲瘟疫的又一站，利奥波德颁布了一道关于劳役的特许状：农民给领主干活，一周最多三天，农忙和急事除外；星期天和节日一律不干；领主也不许逼他们买自家的货。\n\n这时，起义早已被镇压下去了；这道特许状，是为了防下一次。农民并没有因此满意。许多庄园的领主根本不理会，劳役照样沉重；村子里的人咬着牙回到了地里，拒绝服役、递状子、逃跑，又持续了好些年。可这毕竟是法律头一回说：劳役是有上限的，农民们记住了这一条。[[b]]这不会是波希米亚农民最后一次拿起棍棒。[[/b]]\n\n可皇帝这时有比农民更让他发愁的事。1664年他在[[link:meant-for-the-church-1656]]沃什堡[[/link]]和土耳其人签下的二十年停战期，只剩下四年了。\n\n三年后，土耳其人已经到了维也纳城外。",
+      "de": "Niemand hatte mehr Grund, müde zu sein, als die Bauern. Nach dem Krieg gab es [[link:deserted-1654]]weniger Hände[[/link]], die das Land bebauten, und die Herren wollten von jeder mehr. Vor dem Krieg schuldete ein Bauer seinem Herrn vielleicht ein paar Tage unbezahlte Arbeit im Jahr; jetzt waren es drei Tage pro Woche und oft mehr, dazu die Steuern, die Abgaben auf Erbschaften und Märkte und Waren, die sie zum Preis der Herrschaft von der Herrschaft kaufen mussten.\n\nAls der Kaiser [[link:running-from-the-plague-1680]]vor der Pest nach Prag kam[[/link]], sahen Dörfer in ganz Böhmen ihre Chance. Wenn der Kaiser nur davon wüsste, dachten sie, würde er bestimmt helfen. Bittschriften strömten herein, so viele, dass den Bauern schließlich überhaupt verboten wurde, nach Prag zu reisen. Leopold antwortete mit einem Patent, das jedes vor 1618 erteilte Bauernprivileg aufhob und weitere Bittschriften verbot. Manche Bittsteller wurden auf der Stelle verhaftet: Vier Männer von der Herrschaft Lemberk im Norden wurden in der Altstadt festgenommen, ihre Bittschrift noch in der Hand.\n\nIn der Nacht zum 13. Januar 1680 erhoben sich die Dörfer von Lemberk. Ein Zimmermann aus einem von ihnen, Michel Schöbel, beschrieb seinem Bruder später, wie es anfing:\n\n[[quote:0]]\n\nDie Dorfleute sagten ihm, von ihrem Herrn sei keine Gnade mehr zu erwarten, und sie hätten genug. Am nächsten Tag legten alle die Arbeit nieder und schworen einen Eid:\n\n[[quote:1]]\n\nIm Frühjahr hatte sich die Unruhe auf rund 160 Herrschaften ausgebreitet, die meisten im Norden und Westen Böhmens. Bauern verweigerten die Fron, jagten Verwalter davon und stürmten hier und da einen Herrenhof. In Čestín bei Kutná Hora drangen bis zu neunhundert bewaffnete Männer ins Schloss ein, verprügelten den Verwalter und töteten den Herrn.\n\nDas Heer wurde geschickt. Am 6. Mai verschanzten sich etwa fünfhundert Bauern der Herrschaft Bezdružice im Westen auf einem Hügel, dem Ovčí vrch. Der Überlieferung nach hatten sie sich Kanonen aus Kirschbaumstämmen mit Eisenreifen gemacht, die beim ersten Schuss barsten. Die kaiserlichen Geschütze eröffneten von der Burg Švamberk jenseits des Tals das Feuer; mindestens neunundvierzig Bauern blieben tot auf dem Hügel liegen, und zwei Kompanien Reiter ritten den Rest nieder. [[b]]Sie waren mit Bittschriften und Dreschflegeln gekommen, und man antwortete ihnen mit Kanonen.[[/b]]\n\nEs folgten die Verhaftungen, die Folter und die Hinrichtungen; Dutzende wurden um Litoměřice, Slaný und Žatec getötet. Auf der Herrschaft Bezdružice bat die Frau des Grundherrn, Marie Františka von Heissenstein, um Gnade für die Angeklagten und ließ ein Jahr später auf dem Hügel, wo die Bauern gestorben waren, eine kleine Kapelle bauen.\n\nAm 28. Juni 1680 erließ Leopold in Pardubice, einer weiteren Station auf seiner Flucht vor der Pest, ein Robotpatent. Ein Bauer sollte für seinen Herrn nicht mehr als drei Tage pro Woche arbeiten, außer zur Ernte und in Notfällen; nie an Sonn- und Feiertagen; und kein Herr sollte ihn zwingen, seine Waren zu kaufen.\n\nDa war der Aufstand bereits niedergeschlagen; das Patent sollte dem nächsten zuvorkommen. Zufrieden waren die Bauern damit nicht. Auf vielen Herrschaften kümmerten sich die Herren einfach nicht darum, und die Robot blieb so schwer wie zuvor, und in den Dörfern gingen die Leute mit zusammengebissenen Zähnen zurück auf die Felder; Verweigerungen, Beschwerden und Flucht gingen noch jahrelang weiter. Aber zum ersten Mal sagte das Gesetz, dass es überhaupt eine Grenze gab, und die Bauern merkten es sich. [[b]]Es sollte nicht das letzte Mal sein, dass böhmische Bauern zu den Knüppeln griffen.[[/b]]\n\nDer Kaiser hatte unterdessen eine größere Sorge als seine Bauern. Der zwanzigjährige Waffenstillstand, den er 1664 in Vasvár [[link:meant-for-the-church-1656]]mit den Türken geschlossen[[/link]] hatte, lief nur noch vier Jahre.\n\nDrei Jahre später standen die Türken schon vor Wien."
     },
     "quotes": [
       {
         "text": {
           "en": "They dragged me out of bed and said: \"If you're an honest man, come to the headman's house; but if you're a scoundrel, stay at home.\" I did not know what I should do, or what would be right.",
           "cz": "Vytáhli mne z postele a řekli: „Jsi poctivý muž, pojď na rychtu; pokud jsi ale šelma, zůstaň doma.“ Nevěděl jsem, co mám dělat, nebo, co by bylo správné.",
-          "zh": "他们把我从床上拖起来，说：“你要是个老实人，就到村长家去；你要是个坏蛋，就待在家里。”我不知道该怎么办，也不知道怎样才算对。"
+          "zh": "他们把我从床上拖起来，说：“你要是个老实人，就到村长家去；你要是个坏蛋，就待在家里。”我不知道该怎么办，也不知道怎样才算对。",
+          "de": "Sie zerrten mich aus dem Bett und sagten: „Wenn du ein ehrlicher Mann bist, komm ins Haus des Richters; bist du aber ein Schelm, so bleib daheim.“ Ich wusste nicht, was ich tun sollte, oder was recht wäre."
         },
         "attribution": {
           "en": "Michel Schöbel, carpenter of the Lemberk estate, letter to his brother, March 1680",
           "cz": "Michel Schöbel, tesař z lemberského panství, dopis bratrovi, březen 1680",
-          "zh": "莱姆贝克庄园的木匠舍贝尔给兄弟的信，1680年3月"
+          "zh": "莱姆贝克庄园的木匠舍贝尔给兄弟的信，1680年3月",
+          "de": "Michel Schöbel, Zimmermann der Herrschaft Lemberk, Brief an seinen Bruder, März 1680"
         }
       },
       {
         "text": {
           "en": "We had to raise two fingers and say: \"I swear to God and all the saints that I will live and die with the community until our matters are settled.\"",
           "cz": "Museli jsme zvednout dva prsty a říci: „Přísahám Bohu a všem svatým, že chci žít a zemřít s obcí, dokud se nevyřeší naše věci.“",
-          "zh": "我们得举起两根手指，说：“我向上帝和众圣人起誓，在我们的事情了结之前，我要和村里人同生共死。”"
+          "zh": "我们得举起两根手指，说：“我向上帝和众圣人起誓，在我们的事情了结之前，我要和村里人同生共死。”",
+          "de": "Wir mussten zwei Finger heben und sagen: „Ich schwöre bei Gott und allen Heiligen, dass ich mit der Gemeinde leben und sterben will, bis unsere Sachen geschlichtet sind.“"
         },
         "attribution": {
           "en": "The same letter",
           "cz": "Tentýž dopis",
-          "zh": "同一封信"
+          "zh": "同一封信",
+          "de": "Derselbe Brief"
         }
       }
     ],
@@ -35325,7 +35466,8 @@ export const historyEvents = [
         "relation": {
           "en": "Seat of the Lemberk estate, whose villages rose on the night of 13 January 1680",
           "cz": "Sídlo lemberského panství, jehož vsi se vzbouřily v noci na 13. ledna 1680",
-          "zh": "莱姆贝克庄园的城堡，庄园的村子在1680年1月13日夜里起来造反"
+          "zh": "莱姆贝克庄园的城堡，庄园的村子在1680年1月13日夜里起来造反",
+          "de": "Sitz der Herrschaft Lemberk, deren Dörfer sich in der Nacht zum 13. Januar 1680 erhoben"
         }
       },
       {
@@ -35333,7 +35475,8 @@ export const historyEvents = [
         "relation": {
           "en": "Dozens of rebels were executed around Litoměřice after the rising",
           "cz": "Po povstání byly v okolí Litoměřic popraveny desítky vzbouřenců",
-          "zh": "起义失败后，利托梅日采一带有几十名造反者被处死"
+          "zh": "起义失败后，利托梅日采一带有几十名造反者被处死",
+          "de": "Um Litoměřice wurden nach dem Aufstand Dutzende Aufständische hingerichtet"
         }
       },
       {
@@ -35341,7 +35484,8 @@ export const historyEvents = [
         "relation": {
           "en": "One of the places where captured rebels were executed after the rising",
           "cz": "Jedno z míst, kde byli po povstání popravováni zajatí vzbouřenci",
-          "zh": "起义失败后，处决被俘造反者的地方之一"
+          "zh": "起义失败后，处决被俘造反者的地方之一",
+          "de": "Einer der Orte, an denen nach dem Aufstand gefangene Aufständische hingerichtet wurden"
         }
       },
       {
@@ -35349,7 +35493,8 @@ export const historyEvents = [
         "relation": {
           "en": "Another of the places where captured rebels were executed after the rising",
           "cz": "Další z míst, kde byli po povstání popravováni zajatí vzbouřenci",
-          "zh": "起义失败后，处决被俘造反者的又一处地方"
+          "zh": "起义失败后，处决被俘造反者的又一处地方",
+          "de": "Ein weiterer Ort, an dem nach dem Aufstand gefangene Aufständische hingerichtet wurden"
         }
       },
       {
@@ -35357,7 +35502,8 @@ export const historyEvents = [
         "relation": {
           "en": "The hill where the peasants made their last stand on 6 May 1680; a chapel built in 1681 marks the spot",
           "cz": "Vrch, kde se sedláci 6. května 1680 naposledy postavili na odpor; místo připomíná kaple z roku 1681",
-          "zh": "1680年5月6日农民最后抵抗的山头，1681年建的小礼拜堂标记着这个地方"
+          "zh": "1680年5月6日农民最后抵抗的山头，1681年建的小礼拜堂标记着这个地方",
+          "de": "Der Hügel, auf dem die Bauern am 6. Mai 1680 ihr letztes Gefecht lieferten; eine 1681 erbaute Kapelle markiert die Stelle"
         }
       },
       {
@@ -35365,7 +35511,8 @@ export const historyEvents = [
         "relation": {
           "en": "Leopold issued the robota patent at Pardubice on 28 June 1680",
           "cz": "Zde v Pardubicích vydal Leopold 28. června 1680 robotní patent",
-          "zh": "1680年6月28日，利奥波德在帕尔杜比采颁布了劳役特许状"
+          "zh": "1680年6月28日，利奥波德在帕尔杜比采颁布了劳役特许状",
+          "de": "Hier erließ Leopold am 28. Juni 1680 das Robotpatent"
         }
       }
     ],
@@ -35376,7 +35523,8 @@ export const historyEvents = [
       {
         "en": "The Ovčí vrch, 6 May 1680: the peasants' homemade cherry-wood cannon bursts at its first shot, an old man still holds his petition, and across the valley the imperial guns fire from below Švamberk castle while cavalry ride up the hill.",
         "cz": "Ovčí vrch, 6. května 1680: podomácku vyrobené třešňové dělo sedláků praská při prvním výstřelu, starý muž stále drží svou supliku a přes údolí pálí císařská děla pod hradem Švamberk, zatímco jízda stoupá do kopce.",
-        "zh": "1680年5月6日，奥夫奇山。农民自制的樱桃木大炮头一炮就炸裂了，一位老人手里还攥着请愿书；山谷对面，帝国大炮在什万贝格城堡下开火，骑兵正往山上冲。"
+        "zh": "1680年5月6日，奥夫奇山。农民自制的樱桃木大炮头一炮就炸裂了，一位老人手里还攥着请愿书；山谷对面，帝国大炮在什万贝格城堡下开火，骑兵正往山上冲。",
+        "de": "Der Ovčí vrch, 6. Mai 1680: Die selbstgebaute Kirschholzkanone der Bauern birst beim ersten Schuss, ein alter Mann hält noch seine Bittschrift, und jenseits des Tals feuern die kaiserlichen Geschütze unterhalb der Burg Švamberk, während Reiter den Hügel hinaufreiten."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Selsk%C3%A9_povst%C3%A1n%C3%AD_(1680)"
@@ -35410,82 +35558,96 @@ export const historyEvents = [
     "year": {
       "en": "1683",
       "cz": "1683",
-      "zh": "1683年"
+      "zh": "1683年",
+      "de": "1683"
     },
     "title": {
       "en": "The Last Knock",
       "cz": "Naposledy zaklepali",
-      "zh": "最后一次敲门"
+      "zh": "最后一次敲门",
+      "de": "Das letzte Klopfen"
     },
     "hookLine": {
       "en": "In 1529 the sultan knocked at Vienna's door. In 1683 he came back for the last time, and the man holding the door was the grandson of a rebel beheaded in Prague.",
       "cz": "Roku 1529 zaklepal sultán na vídeňské dveře. Roku 1683 se vrátil naposledy a dveře držel vnuk rebela popraveného v Praze.",
-      "zh": "1529年，苏丹敲过一次维也纳的门。1683年，他最后一次回来敲门；守门的，是一个在布拉格被砍了头的叛乱者的孙子。"
+      "zh": "1529年，苏丹敲过一次维也纳的门。1683年，他最后一次回来敲门；守门的，是一个在布拉格被砍了头的叛乱者的孙子。",
+      "de": "1529 klopfte der Sultan an Wiens Tür. 1683 kam er ein letztes Mal, und der Mann, der die Tür hielt, war der Enkel eines in Prag enthaupteten Rebellen."
     },
     "summary": {
       "en": "A century and a half had passed since [[link:a-dynasty-drowned-in-a-stream-1526]]Mohács[[/link]], and the Turks had never really gone home. In 1529 they [[link:the-door-held-1529]]knocked at Vienna's door[[/link]] for the first time. In 1541 they took Buda, and Hungary was cut in three: a strip in the west and north for the Habsburgs, the great plain in the middle for the sultan, and Transylvania in between, paying the sultan tribute and going its own way.\n\nA [[link:the-sultan-says-emperor-1606]]thirteen-year war[[/link]] around 1600 changed very little. In 1664 the emperor [[link:meant-for-the-church-1656]]won a battle and lost the peace[[/link]] at Vasvár.\n\nIn Istanbul, 1683 looked like the right moment. The Thirty Years' War had worn the Habsburg lands out, and they had not yet got over the [[link:running-from-the-plague-1680]]plague[[/link]] that had swept through Vienna and Prague a few years before. In Hungary, Protestant nobles led by Imre Thököly had risen against Leopold and turned to the sultan for help; in 1682 the sultan named Thököly king of Upper Hungary. And the grand vizier, Kara Mustafa, wanted a conquest that no vizier before him had managed.\n\nThe emperor had another neighbour who wished him no good, in the west. For a century and a half the king of France, who called himself the Most Christian King, had been the sultan's friend whenever the Habsburgs were the enemy. Louis XIV, the Sun King, signed no treaty this time, but for years his ambassador in Istanbul had been assuring the Turks that France would never help the emperor. Louis kept that promise.\n\n[[b]]The emperor had an enemy on either side, and the one in the west was quite content to let the one in the east do the work.[[/b]]\n\nIn the spring of 1683 an Ottoman army of well over a hundred thousand men marched north from Belgrade. The sultan stayed behind in Belgrade. Kara Mustafa led the army on, and instead of stopping to besiege the border fortresses he made straight for Vienna.\n\nOn the night of 7 July Leopold left the city with his court, first for Linz, then for Passau, and tens of thousands of Viennese ran after him. On 14 July the Turks arrived, pitched their tents in a great ring around the walls and called on the city to surrender. Its military commander, Count Ernst Rüdiger von Starhemberg, refused.\n\nThe man the emperor left behind to run the city was a Czech. Zdeněk Kašpar Kaplíř of Sulevice was seventy-two. His grandfather was [[link:twenty-seven-1621]]Kašpar Kaplíř[[/link]], the eighty-six-year-old who had been helped up the scaffold steps on the Old Town Square in 1621.\n\nThe grandson was ten then. He grew up in exile and fought against the emperor: in 1631 he came back to Prague with the Saxon army and stood guard at the Týn Church at the funeral of [[link:the-saxons-come-1631]]the heads from the bridge tower[[/link]]. Ten years later he went over to the emperor and became a Catholic, and in 1648 he helped [[link:holding-the-bridge-1648]]defend Prague[[/link]] against the Swedes.\n\nNow, by the emperor's letter, he had full powers in Vienna: food, money, hospitals, labour, recruits. Later, when Starhemberg was wounded and his deputy fell ill, Kaplíř took over the defence as well. [[b]]The grandson of a rebel the Habsburgs had beheaded was holding their capital for them.[[/b]]\n\nFor two months the Turks dug. Their trenches crept towards the walls, and their miners tunnelled under the bastions in front of the imperial palace and blew breach after breach. The defenders dug countermines, threw up new walls behind the broken ones and fought over every heap of rubble. Dysentery killed more men than the bullets did. By early September the attackers held the outer works before the palace, and the garrison was down to a few thousand men fit to fight.\n\nHelp was slow to come. In the spring Leopold had made an alliance with the king of Poland, John III Sobieski, who now marched in with about twenty-five thousand men and took command of the whole relief army. Charles of Lorraine brought the emperor's own army, and Bavaria, Saxony and the smaller German states sent theirs: some seventy thousand men in all.\n\nMany of the emperor's regiments had been raised in Bohemia and Moravia, and much of what they cost was paid out of Bohemian taxes. [[b]]Thirty years of war had taken almost everything from the Bohemian lands; when the emperor needed an army, it was still there that he raised the men and the money.[[/b]]\n\nBetween the army and Vienna lay the Vienna Woods: steep, wooded hills with hardly a road. The guns had to be dragged up the slopes by men and horses, a few at a time. On the evening of 11 September the first troops stood on the Kahlenberg, the Bald Hill, and looked down on the city, the smoke and the endless Turkish camp. They lit fires so that the city would know help had come.\n\nKara Mustafa had seen them coming for days, and done almost nothing about it. He wanted the city before they arrived, so he kept his best men in the trenches. On the side facing the hills he built no ramparts and dug no ditches, and the scouts sent down from the Kahlenberg found not even a trap for cavalry. The Ottoman master of ceremonies, who kept a diary of the campaign, later wrote down what had gone wrong:\n\n[[quote:0]]\n\nOn 12 September, before dawn, the Capuchin friar Marco d'Aviano said Mass on the Kahlenberg. The fighting began at first light on the left, by the Danube, where the imperial and Saxon troops came down through the vineyards and took the villages one by one. From below, the same diarist watched them come:\n\n[[quote:1]]\n\nThe Poles on the right had the longest and roughest way, through woods and ravines, and it was afternoon before they reached open ground. All the while the guns on the heights fired down on the Turkish lines.\n\nTowards six in the evening Sobieski sent in his cavalry: about eighteen thousand horsemen, with the Polish winged hussars at the front, galloping downhill in one of the largest cavalry charges in history. The Ottoman foot soldiers and gunners stood in the open, on flat ground, with nothing in front of them to stop a horse. The line broke. Within a few hours the whole army was running east, and the garrison came out of the gates to join the chase.\n\n[[b]]The siege had lasted two months. Ending it took one afternoon.[[/b]]\n\nSobieski spent that night in the grand vizier's own tent and wrote to his wife:\n\n[[quote:2]]\n\nThe camp was full of what the Turks had left behind: cannon, powder, camels, gold-hilted sabres, and sacks of strange beans, from which, says the legend, Vienna learned to make coffee. Sobieski sent the Prophet's green banner to the Pope, with a letter that said: we came, we saw, God conquered. He had a few words for another king too:\n\n[[quote:3]]\n\nThe Most Christian King was probably not the man in Europe most delighted by the news.\n\nKara Mustafa fell back to Belgrade, and the sultan's men followed him there. On Christmas Day 1683 they came to his house and asked him for the seal of state and the Holy Banner. He handed them over, then asked:\n\n[[quote:4]]\n\nIn December the emperor made Kaplíř a field marshal. When Sobieski first rode into the city, he had found him ill in bed and gone to see him there. Kaplíř died in Vienna three years later, the last count of his line, and was carried home to be buried at Milešov in northern Bohemia. His marshal's baton is kept in Litoměřice.\n\nHis grandfather's cross is still set in the paving of the Old Town Square.\n\nThe Turks never besieged Vienna again. The next spring the emperor, Poland, Venice and the Pope formed a Holy League. In 1686 the imperial army took Buda, after a hundred and forty-five years under the sultan, and at Karlowitz in 1699 the sultan gave up almost all of Hungary.\n\n[[b]]For three hundred years the Ottoman Empire had only moved forward in Europe; after Vienna, it only moved back.[[/b]] Historians count 1683 as the turning point. The Turks would never again be a threat to Central Europe, and step by step they fell back into the Balkans.\n\nNot everyone in Europe was pleased. In Versailles, Louis XIV had been counting on the Turks. With the emperor busy in the east, France had been helping itself in the west: in 1681 French troops surrounded the imperial city of Strasbourg and took it without firing a shot. In the autumn of 1683, while the imperial army was still chasing Turks across Hungary, the French marched into the Spanish Netherlands, and by the next summer French guns had taken Luxembourg.\n\nIn 1684, at Regensburg, the emperor signed a twenty-year truce that let France keep the lot. Twenty-year truces were the fashion that decade. He had little choice: he had the Turks to deal with. [[b]]The Turks did the fighting, and France collected the winnings.[[/b]]\n\nThe arrangement had only one weakness: it worked only as long as the Turks kept the emperor busy. Instead, the news from Hungary every year was of another imperial victory, and sooner or later the emperor would have his hands free, turn west, and ask for Strasbourg back.\n\nIn Versailles, the Sun King began to wonder whether, if the Turks could not cut the Habsburgs down to size, he might have to do it himself.",
       "cz": "Od [[link:a-dynasty-drowned-in-a-stream-1526]]Moháče[[/link]] uplynulo půldruhého století a Turci vlastně nikdy neodešli. Roku 1529 poprvé [[link:the-door-held-1529]]zaklepali na vídeňské dveře[[/link]]. Roku 1541 dobyli Budín a Uhry se rozpadly na tři kusy: pruh na západě a severu Habsburkům, velká rovina uprostřed sultánovi a mezi nimi Sedmihradsko, které sultánovi platilo poplatek a jinak si šlo vlastní cestou.\n\n[[link:the-sultan-says-emperor-1606]]Třináctiletá válka[[/link]] kolem roku 1600 na tom změnila jen málo. Roku 1664 císař ve Vasváru [[link:meant-for-the-church-1656]]bitvu vyhrál a mír prohrál[[/link]].\n\nV Istanbulu vypadal rok 1683 jako ta pravá chvíle. Třicetiletá válka habsburské země vyčerpala a z [[link:running-from-the-plague-1680]]moru[[/link]], který před pár lety prošel Vídní i Prahou, se ještě nevzpamatovaly. V Uhrách povstali protestantští šlechtici v čele s Imrichem Tökölym proti Leopoldovi a obrátili se o pomoc k sultánovi; roku 1682 jmenoval sultán Tökölyho hornouherským králem. A velkovezír Kara Mustafa chtěl dobýt něco, co se žádnému vezírovi před ním nepodařilo.\n\nCísař měl ještě jednoho souseda, který mu nepřál, a to na západě. Už půldruhého století byl francouzský král, který si říkal Nejkřesťanštější, sultánovým přítelem, kdykoli šlo o Habsburky. Ludvík XIV., Král Slunce, tentokrát nepodepsal žádnou smlouvu, ale jeho vyslanec v Istanbulu Turky léta ujišťoval, že Francie císaři nikdy nepomůže. Ludvík ten slib dodržel.\n\n[[b]]Císař měl nepřítele z obou stran, a ten na západě byl docela rád, když práci odvede ten na východě.[[/b]]\n\nNa jaře 1683 vyrazilo z Bělehradu na sever osmanské vojsko o hodně víc než sto tisících mužích. Sultán zůstal v Bělehradě. Kara Mustafa vedl vojsko dál, a místo aby se zdržoval obléháním pohraničních pevností, zamířil rovnou na Vídeň.\n\nV noci na 7. července opustil Leopold se dvorem město, nejdřív do Lince, pak do Pasova, a desetitisíce Vídeňanů utíkaly za ním. Dne 14. července dorazili Turci, rozbili stany ve velikém kruhu kolem hradeb a vyzvali město, aby se vzdalo. Jeho vojenský velitel, hrabě Ernst Rüdiger ze Starhembergu, odmítl.\n\nMuž, kterého tu císař nechal spravovat město, byl Čech. Zdeňkovi Kašparovi Kaplířovi ze Sulevic bylo dvaasedmdesát. Jeho dědem byl [[link:twenty-seven-1621]]Kašpar Kaplíř[[/link]], ten šestaosmdesátiletý stařec, kterého roku 1621 vedli pod paží po schodech na popraviště na Staroměstském náměstí.\n\nVnukovi bylo tehdy deset. Vyrůstal v exilu a bojoval proti císaři: roku 1631 se vrátil do Prahy se saským vojskem a u Týnského chrámu držel stráž při pohřbu [[link:the-saxons-come-1631]]hlav z mostecké věže[[/link]]. O deset let později přešel k císaři a stal se katolíkem a roku 1648 pomáhal [[link:holding-the-bridge-1648]]bránit Prahu[[/link]] proti Švédům.\n\nTeď měl císařským listem ve Vídni plnou moc: potraviny, peníze, špitály, pracovní síly, verbování. Později, když byl Starhemberg raněn a jeho zástupce onemocněl, převzal Kaplíř i velení obrany. [[b]]Vnuk rebela, kterého dali Habsburkové popravit, jim teď držel jejich hlavní město.[[/b]]\n\nDva měsíce Turci kopali. Jejich zákopy se plížily k hradbám a jejich minéři podkopávali bašty před císařským palácem a trhali v nich jednu průrvu za druhou. Obránci kopali protimíny, za zbořenými zdmi stavěli nové a bojovali o každou hromadu sutin. Úplavice zabila víc mužů než kulky. Začátkem září drželi útočníci předsunutá opevnění před palácem a posádce zbývalo jen pár tisíc mužů schopných boje.\n\nPomoc přicházela pomalu. Na jaře uzavřel Leopold spojenectví s polským králem Janem III. Sobieským, který teď přitáhl asi s pětadvaceti tisíci muži a převzal velení celé pomocné armády. Karel Lotrinský přivedl císařovo vlastní vojsko a Bavorsko, Sasko a menší německé státy poslaly svá: dohromady asi sedmdesát tisíc mužů.\n\nMnohé císařské pluky byly naverbovány v Čechách a na Moravě a velkou část toho, co stály, platily české daně. [[b]]Třicet let války vzalo českým zemím skoro všechno; když císař potřeboval vojsko, muže i peníze bral pořád odtud.[[/b]]\n\nMezi vojskem a Vídní ležel Vídeňský les: příkré zalesněné kopce, kudy skoro nevedla cesta. Děla se musela vytahovat do svahů lidmi a koňmi, pár kusů po druhém. Večer 11. září stály první oddíly na Kahlenbergu, Holé hoře, a hleděly dolů na město, na dým a na nekonečný turecký tábor. Zapálily ohně, aby město vědělo, že pomoc je tady.\n\nKara Mustafa je viděl přicházet celé dny a neudělal skoro nic. Chtěl mít město dřív, než dorazí, a tak držel nejlepší muže v zákopech. Na straně ke kopcům nepostavil žádné valy a nevykopal žádné příkopy a zvědové vyslaní z Kahlenbergu nenašli ani jednu past na jízdu. Osmanský ceremoniář, který si během tažení psal deník, později zapsal, co se pokazilo:\n\n[[quote:0]]\n\nDne 12. září před svítáním sloužil kapucín Marco d'Aviano na Kahlenbergu mši. Boj začal za prvního světla vlevo u Dunaje, kde císařští a Sasové sestupovali vinicemi a brali jednu vesnici za druhou. Zdola je sledoval týž kronikář:\n\n[[quote:1]]\n\nPoláci napravo měli nejdelší a nejhorší cestu, lesy a stržemi, a na otevřenou pláň se dostali až odpoledne. Celou dobu přitom děla z výšin pálila dolů do tureckých řad.\n\nKolem šesté večer poslal Sobieski do útoku jízdu: asi osmnáct tisíc jezdců, v čele polští okřídlení husaři, kteří se hnali z kopce v jednom z největších jezdeckých útoků v dějinách. Osmanští pěšáci a dělostřelci stáli na otevřené rovině a před sebou neměli nic, co by koně zastavilo. Řady se zlomily. Během několika hodin utíkalo celé vojsko na východ a posádka vyrazila z bran, aby se přidala k pronásledování.\n\n[[b]]Obléhání trvalo dva měsíce. Na jeho konec stačilo jedno odpoledne.[[/b]]\n\nSobieski strávil tu noc ve velkovezírově vlastním stanu a napsal manželce:\n\n[[quote:2]]\n\nTábor byl plný toho, co tu Turci nechali: děla, prach, velbloudi, šavle se zlatými jílci a pytle podivných zrn, z nichž se Vídeň podle legendy naučila vařit kávu. Prorokův zelený prapor poslal Sobieski papeži s dopisem, v němž stálo: přišli jsme, viděli jsme, Bůh zvítězil. Pár slov měl i pro jiného krále:\n\n[[quote:3]]\n\nNejkřesťanštější král byl nejspíš ten člověk v Evropě, kterého ta zpráva potěšila nejméně.\n\nKara Mustafa ustoupil do Bělehradu a sultánovi lidé ho tam dostihli. Na Boží hod vánoční 1683 přišli do jeho domu a požádali ho o říšskou pečeť a svatý prapor. Odevzdal je a pak se zeptal:\n\n[[quote:4]]\n\nV prosinci jmenoval císař Kaplíře polním maršálem. Když Sobieski poprvé vjel do města, našel ho nemocného v posteli a zašel za ním. Kaplíř zemřel o tři roky později ve Vídni jako poslední hrabě svého rodu a převezli ho domů do Milešova v severních Čechách, kde ho pohřbili. Jeho maršálská hůl je uložena v Litoměřicích.\n\nKřížek jeho děda je dodnes zasazen v dlažbě Staroměstského náměstí.\n\nTurci už Vídeň nikdy neobléhali. Příští jaro uzavřeli císař, Polsko, Benátky a papež Svatou ligu. Roku 1686 dobylo císařské vojsko po sto pětačtyřiceti letech sultánovy vlády Budín a v Karlovicích roku 1699 se sultán vzdal skoro celých Uher.\n\n[[b]]Tři sta let se Osmanská říše v Evropě pohybovala jen dopředu; po Vídni už jen dozadu.[[/b]] Historici považují rok 1683 za zlom. Turci už nikdy neohrozili střední Evropu a krok za krokem ustupovali na Balkán.\n\nNe každý v Evropě měl radost. Ve Versailles Ludvík XIV. s Turky počítal. Dokud byl císař zaměstnán na východě, Francie se na západě obsluhovala sama: roku 1681 francouzské vojsko obklíčilo říšské město Štrasburk a vzalo ho, aniž padl jediný výstřel. Na podzim 1683, kdy císařské vojsko ještě honilo Turky po Uhrách, vtáhli Francouzi do Španělského Nizozemí a do příštího léta francouzská děla dobyla Lucemburk.\n\nRoku 1684 podepsal císař v Řezně dvacetileté příměří, podle kterého si Francie všechno ponechala. Dvacetiletá příměří byla v tom desetiletí v módě. Moc na výběr neměl: musel si poradit s Turky. [[b]]Turci bojovali a Francie shrabovala výhru.[[/b]]\n\nTo uspořádání mělo jedinou slabinu: fungovalo jen tak dlouho, dokud Turci císaře zaměstnávali. Místo toho přicházely z Uher rok co rok zprávy o dalším císařském vítězství, a dřív nebo později bude mít císař volné ruce, obrátí se na západ a bude chtít Štrasburk zpátky.\n\nVe Versailles začal Král Slunce přemýšlet, jestli když Habsburky nedokážou přistřihnout Turci, nebude to muset udělat sám.",
-      "zh": "[[link:a-dynasty-drowned-in-a-stream-1526]]莫哈奇[[/link]]之后，一个半世纪过去了，土耳其人其实一直没走。1529年，他们头一回[[link:the-door-held-1529]]敲响了维也纳的门[[/link]]。1541年，他们拿下了布达，匈牙利从此一分为三：西边和北边的一长条归哈布斯堡，中间的大平原归苏丹，夹在中间的特兰西瓦尼亚给苏丹纳贡，自己过自己的日子。\n\n1600年前后那场[[link:the-sultan-says-emperor-1606]]十三年的战争[[/link]]，几乎什么也没改变。1664年，皇帝在沃什堡[[link:meant-for-the-church-1656]]打赢了仗，却输掉了和约[[/link]]。\n\n在伊斯坦布尔看来，1683年正是时候。三十年战争把哈布斯堡的领地拖垮了，几年前横扫维也纳和布拉格的那场[[link:running-from-the-plague-1680]]瘟疫[[/link]]，也还没缓过劲来。匈牙利那边，特克伊·伊姆雷带着一帮新教贵族起兵反对利奥波德，转头向苏丹求援；1682年，苏丹封特克伊为“上匈牙利国王”。而大维齐尔卡拉·穆斯塔法，想干一件前任们谁都没干成的大事。\n\n皇帝在西边还有一个巴不得他倒霉的邻居。一个半世纪以来，自称“笃信基督的国王”的法国国王，只要对手是哈布斯堡，就是苏丹的朋友。“太阳王”路易十四这回没有签什么条约，可他派驻伊斯坦布尔的大使，好几年来一直向土耳其人保证：法国绝不会帮皇帝。路易说到做到。\n\n[[b]]皇帝东西两头都是敌人，西边那位很乐意让东边那位替他动手。[[/b]]\n\n1683年春天，一支远远超过十万人的奥斯曼大军从贝尔格莱德出发北上。苏丹留在了贝尔格莱德，卡拉·穆斯塔法领着大军继续往前走，边境上的要塞也不去围了，直奔维也纳。\n\n7月7日夜里，利奥波德带着宫廷离开了维也纳，先去林茨，再去帕绍，好几万维也纳人跟在后面逃。7月14日，土耳其人到了，在城墙外扎下一大圈营帐，要城里投降。城防司令施塔亨贝格伯爵拒绝了。\n\n皇帝留下来管这座城的，是个捷克人：七十二岁的兹德涅克·卡什帕尔·卡普利日。他的祖父，就是1621年在老城广场上被人搀着走上刑台的那位八十六岁的老人，[[link:twenty-seven-1621]]卡普利日[[/link]]。\n\n那一年，孙子才十岁。他在流亡中长大，跟皇帝打过仗：1631年，他随萨克森军队回到布拉格，在泰恩教堂为[[link:the-saxons-come-1631]]桥塔上取下的头颅[[/link]]下葬时站岗。十年后，他投到了皇帝这边，改信了天主教；1648年，他参加了抵御瑞典人的[[link:holding-the-bridge-1648]]布拉格保卫战[[/link]]。\n\n如今，皇帝一纸诏书，把维也纳的大权全交给了他：粮食、钱、医院、劳力、征兵，样样归他管。后来施塔亨贝格受了伤，副手又病倒了，连城防指挥也落到了卡普利日身上。[[b]]被哈布斯堡砍了头的叛乱者的孙子，如今在替哈布斯堡守他们的都城。[[/b]]\n\n整整两个月，土耳其人一直在挖。壕沟一寸一寸逼近城墙，坑道兵在皇宫前面的棱堡底下挖地道，炸开一个又一个缺口。守军挖反坑道，在塌掉的城墙后面再垒一道新墙，为每一堆碎砖烂瓦拼命。痢疾死的人比中枪死的还多。到了9月初，土耳其人已经占了皇宫前面的外围工事，城里还能打仗的，只剩几千人了。\n\n援军来得很慢。这年春天，利奥波德和波兰国王扬三世·索别斯基结了盟，此时索别斯基带着大约两万五千人赶到，当上了整支援军的统帅。洛林公爵查理带来了皇帝自己的军队，巴伐利亚、萨克森和德意志各小邦也派了兵，加起来大约七万人。\n\n皇帝的军队里，有不少团是在波希米亚和摩拉维亚招的兵，花的钱也有一大块出自波希米亚的税。[[b]]三十年战争几乎掏空了波希米亚；可皇帝一要打仗，兵和钱还是从这里出。[[/b]]\n\n援军和维也纳之间，隔着维也纳森林：山又陡，林又密，几乎没有路。大炮只能靠人和马一门一门往坡上拖。9月11日傍晚，第一批部队站上了卡伦山，名字的意思是“秃山”。他们往下望去，是城，是烟，是一眼望不到头的土耳其营地。他们点起篝火，让城里知道：援军到了。\n\n卡拉·穆斯塔法好几天前就看见他们来了，却几乎什么也没做。他想抢在援军到来之前拿下城，所以把最精锐的人都留在壕沟里。朝着山的那一面，他既没筑土墙，也没挖壕沟，从卡伦山下来的侦察兵，连一个防骑兵的陷阱都没找到。随军写日记的奥斯曼宫廷司礼官，事后记下了到底错在哪里：\n\n[[quote:0]]\n\n9月12日天亮前，嘉布遣会修士马可·达维亚诺在卡伦山上做了弥撒。天一亮，左翼多瑙河边先打了起来，帝国军和萨克森军顺着葡萄园往下冲，一个村子一个村子地拿下来。山下，那位司礼官看着他们下来：\n\n[[quote:1]]\n\n右翼的波兰人路最远、最难走，要穿过树林和山沟，一直到下午才走到开阔地上。这段时间里，山上的大炮一直朝土耳其人的阵地往下轰。\n\n傍晚六点左右，索别斯基把骑兵派了出去：大约一万八千名骑兵，打头的是波兰翼骑兵，顺着山坡往下冲，这是史上规模最大的骑兵冲锋之一。奥斯曼的步兵和炮兵站在一马平川的开阔地上，面前没有任何东西能挡住一匹马。阵线垮了。不过几个钟头，整支大军就往东溃逃，城里的守军也开了城门，冲出来一起追。\n\n[[b]]围城围了两个月，解围只用了一个下午。[[/b]]\n\n那天夜里，索别斯基就睡在大维齐尔自己的营帐里，给妻子写信：\n\n[[quote:2]]\n\n营地里满是土耳其人丢下的东西：大炮、火药、骆驼、金柄的弯刀，还有一袋袋古怪的豆子，传说维也纳人就是从这些豆子学会了煮咖啡。索别斯基把先知的绿色军旗送给了教宗，附信写道：我们来了，我们看见了，上帝得胜了。他还给另一位国王捎了几句话：\n\n[[quote:3]]\n\n这位“笃信基督的国王”，大概是全欧洲最不高兴听到这个消息的人。\n\n卡拉·穆斯塔法退到了贝尔格莱德，苏丹的人也跟到了那里。1683年圣诞节那天，他们来到他的住处，向他要回帝国的印信和圣旗。他交了出去，然后问：\n\n[[quote:4]]\n\n这年12月，皇帝封卡普利日为陆军元帅。索别斯基头一回进城时，他正病倒在床上，国王还特地去床前看了他。三年后，卡普利日死在维也纳，他是这个家族最后一位伯爵。人们把他运回家乡，葬在北波希米亚的米列绍夫。他的元帅杖，如今保存在利托梅日采。\n\n他祖父的那个十字，至今还嵌在老城广场的石板路上。\n\n从此，土耳其人再也没有围过维也纳。第二年春天，皇帝、波兰、威尼斯和教宗结成了神圣同盟。1686年，帝国军队收复了被苏丹统治了一百四十五年的布达；1699年，在卡尔洛维茨，苏丹交出了几乎整个匈牙利。\n\n[[b]]三百年来，奥斯曼帝国在欧洲只往前走；维也纳之后，它只往后退。[[/b]]史学家把1683年看作转折点：土耳其人从此再也威胁不到中欧，一步一步退回了巴尔干。\n\n欧洲并不是人人都高兴。凡尔赛的路易十四，本来是指望着土耳其人的。趁皇帝在东边脱不开身，法国在西边一直自己动手拿：1681年，法军包围了帝国城市斯特拉斯堡，一枪没放就拿了下来。1683年秋天，帝国军队还在匈牙利追着土耳其人跑，法军已经开进了西属尼德兰；到第二年夏天，法国大炮又轰下了卢森堡。\n\n1684年，皇帝在雷根斯堡签了一份二十年的停战协定，法国拿到手的全都归了法国。那些年，二十年的停战协定好像正时兴。皇帝没什么选择：他还得对付土耳其人。[[b]]仗是土耳其人打的，赢来的好处是法国收的。[[/b]]\n\n这笔买卖只有一个毛病：只有土耳其人一直缠住皇帝，它才划算。可匈牙利那边传来的，年年都是皇帝又打了胜仗的消息。皇帝迟早会腾出手来，转身向西，要回斯特拉斯堡。\n\n凡尔赛宫里，太阳王开始盘算：既然土耳其人削不弱哈布斯堡，是不是得他亲自出马了。"
+      "zh": "[[link:a-dynasty-drowned-in-a-stream-1526]]莫哈奇[[/link]]之后，一个半世纪过去了，土耳其人其实一直没走。1529年，他们头一回[[link:the-door-held-1529]]敲响了维也纳的门[[/link]]。1541年，他们拿下了布达，匈牙利从此一分为三：西边和北边的一长条归哈布斯堡，中间的大平原归苏丹，夹在中间的特兰西瓦尼亚给苏丹纳贡，自己过自己的日子。\n\n1600年前后那场[[link:the-sultan-says-emperor-1606]]十三年的战争[[/link]]，几乎什么也没改变。1664年，皇帝在沃什堡[[link:meant-for-the-church-1656]]打赢了仗，却输掉了和约[[/link]]。\n\n在伊斯坦布尔看来，1683年正是时候。三十年战争把哈布斯堡的领地拖垮了，几年前横扫维也纳和布拉格的那场[[link:running-from-the-plague-1680]]瘟疫[[/link]]，也还没缓过劲来。匈牙利那边，特克伊·伊姆雷带着一帮新教贵族起兵反对利奥波德，转头向苏丹求援；1682年，苏丹封特克伊为“上匈牙利国王”。而大维齐尔卡拉·穆斯塔法，想干一件前任们谁都没干成的大事。\n\n皇帝在西边还有一个巴不得他倒霉的邻居。一个半世纪以来，自称“笃信基督的国王”的法国国王，只要对手是哈布斯堡，就是苏丹的朋友。“太阳王”路易十四这回没有签什么条约，可他派驻伊斯坦布尔的大使，好几年来一直向土耳其人保证：法国绝不会帮皇帝。路易说到做到。\n\n[[b]]皇帝东西两头都是敌人，西边那位很乐意让东边那位替他动手。[[/b]]\n\n1683年春天，一支远远超过十万人的奥斯曼大军从贝尔格莱德出发北上。苏丹留在了贝尔格莱德，卡拉·穆斯塔法领着大军继续往前走，边境上的要塞也不去围了，直奔维也纳。\n\n7月7日夜里，利奥波德带着宫廷离开了维也纳，先去林茨，再去帕绍，好几万维也纳人跟在后面逃。7月14日，土耳其人到了，在城墙外扎下一大圈营帐，要城里投降。城防司令施塔亨贝格伯爵拒绝了。\n\n皇帝留下来管这座城的，是个捷克人：七十二岁的兹德涅克·卡什帕尔·卡普利日。他的祖父，就是1621年在老城广场上被人搀着走上刑台的那位八十六岁的老人，[[link:twenty-seven-1621]]卡普利日[[/link]]。\n\n那一年，孙子才十岁。他在流亡中长大，跟皇帝打过仗：1631年，他随萨克森军队回到布拉格，在泰恩教堂为[[link:the-saxons-come-1631]]桥塔上取下的头颅[[/link]]下葬时站岗。十年后，他投到了皇帝这边，改信了天主教；1648年，他参加了抵御瑞典人的[[link:holding-the-bridge-1648]]布拉格保卫战[[/link]]。\n\n如今，皇帝一纸诏书，把维也纳的大权全交给了他：粮食、钱、医院、劳力、征兵，样样归他管。后来施塔亨贝格受了伤，副手又病倒了，连城防指挥也落到了卡普利日身上。[[b]]被哈布斯堡砍了头的叛乱者的孙子，如今在替哈布斯堡守他们的都城。[[/b]]\n\n整整两个月，土耳其人一直在挖。壕沟一寸一寸逼近城墙，坑道兵在皇宫前面的棱堡底下挖地道，炸开一个又一个缺口。守军挖反坑道，在塌掉的城墙后面再垒一道新墙，为每一堆碎砖烂瓦拼命。痢疾死的人比中枪死的还多。到了9月初，土耳其人已经占了皇宫前面的外围工事，城里还能打仗的，只剩几千人了。\n\n援军来得很慢。这年春天，利奥波德和波兰国王扬三世·索别斯基结了盟，此时索别斯基带着大约两万五千人赶到，当上了整支援军的统帅。洛林公爵查理带来了皇帝自己的军队，巴伐利亚、萨克森和德意志各小邦也派了兵，加起来大约七万人。\n\n皇帝的军队里，有不少团是在波希米亚和摩拉维亚招的兵，花的钱也有一大块出自波希米亚的税。[[b]]三十年战争几乎掏空了波希米亚；可皇帝一要打仗，兵和钱还是从这里出。[[/b]]\n\n援军和维也纳之间，隔着维也纳森林：山又陡，林又密，几乎没有路。大炮只能靠人和马一门一门往坡上拖。9月11日傍晚，第一批部队站上了卡伦山，名字的意思是“秃山”。他们往下望去，是城，是烟，是一眼望不到头的土耳其营地。他们点起篝火，让城里知道：援军到了。\n\n卡拉·穆斯塔法好几天前就看见他们来了，却几乎什么也没做。他想抢在援军到来之前拿下城，所以把最精锐的人都留在壕沟里。朝着山的那一面，他既没筑土墙，也没挖壕沟，从卡伦山下来的侦察兵，连一个防骑兵的陷阱都没找到。随军写日记的奥斯曼宫廷司礼官，事后记下了到底错在哪里：\n\n[[quote:0]]\n\n9月12日天亮前，嘉布遣会修士马可·达维亚诺在卡伦山上做了弥撒。天一亮，左翼多瑙河边先打了起来，帝国军和萨克森军顺着葡萄园往下冲，一个村子一个村子地拿下来。山下，那位司礼官看着他们下来：\n\n[[quote:1]]\n\n右翼的波兰人路最远、最难走，要穿过树林和山沟，一直到下午才走到开阔地上。这段时间里，山上的大炮一直朝土耳其人的阵地往下轰。\n\n傍晚六点左右，索别斯基把骑兵派了出去：大约一万八千名骑兵，打头的是波兰翼骑兵，顺着山坡往下冲，这是史上规模最大的骑兵冲锋之一。奥斯曼的步兵和炮兵站在一马平川的开阔地上，面前没有任何东西能挡住一匹马。阵线垮了。不过几个钟头，整支大军就往东溃逃，城里的守军也开了城门，冲出来一起追。\n\n[[b]]围城围了两个月，解围只用了一个下午。[[/b]]\n\n那天夜里，索别斯基就睡在大维齐尔自己的营帐里，给妻子写信：\n\n[[quote:2]]\n\n营地里满是土耳其人丢下的东西：大炮、火药、骆驼、金柄的弯刀，还有一袋袋古怪的豆子，传说维也纳人就是从这些豆子学会了煮咖啡。索别斯基把先知的绿色军旗送给了教宗，附信写道：我们来了，我们看见了，上帝得胜了。他还给另一位国王捎了几句话：\n\n[[quote:3]]\n\n这位“笃信基督的国王”，大概是全欧洲最不高兴听到这个消息的人。\n\n卡拉·穆斯塔法退到了贝尔格莱德，苏丹的人也跟到了那里。1683年圣诞节那天，他们来到他的住处，向他要回帝国的印信和圣旗。他交了出去，然后问：\n\n[[quote:4]]\n\n这年12月，皇帝封卡普利日为陆军元帅。索别斯基头一回进城时，他正病倒在床上，国王还特地去床前看了他。三年后，卡普利日死在维也纳，他是这个家族最后一位伯爵。人们把他运回家乡，葬在北波希米亚的米列绍夫。他的元帅杖，如今保存在利托梅日采。\n\n他祖父的那个十字，至今还嵌在老城广场的石板路上。\n\n从此，土耳其人再也没有围过维也纳。第二年春天，皇帝、波兰、威尼斯和教宗结成了神圣同盟。1686年，帝国军队收复了被苏丹统治了一百四十五年的布达；1699年，在卡尔洛维茨，苏丹交出了几乎整个匈牙利。\n\n[[b]]三百年来，奥斯曼帝国在欧洲只往前走；维也纳之后，它只往后退。[[/b]]史学家把1683年看作转折点：土耳其人从此再也威胁不到中欧，一步一步退回了巴尔干。\n\n欧洲并不是人人都高兴。凡尔赛的路易十四，本来是指望着土耳其人的。趁皇帝在东边脱不开身，法国在西边一直自己动手拿：1681年，法军包围了帝国城市斯特拉斯堡，一枪没放就拿了下来。1683年秋天，帝国军队还在匈牙利追着土耳其人跑，法军已经开进了西属尼德兰；到第二年夏天，法国大炮又轰下了卢森堡。\n\n1684年，皇帝在雷根斯堡签了一份二十年的停战协定，法国拿到手的全都归了法国。那些年，二十年的停战协定好像正时兴。皇帝没什么选择：他还得对付土耳其人。[[b]]仗是土耳其人打的，赢来的好处是法国收的。[[/b]]\n\n这笔买卖只有一个毛病：只有土耳其人一直缠住皇帝，它才划算。可匈牙利那边传来的，年年都是皇帝又打了胜仗的消息。皇帝迟早会腾出手来，转身向西，要回斯特拉斯堡。\n\n凡尔赛宫里，太阳王开始盘算：既然土耳其人削不弱哈布斯堡，是不是得他亲自出马了。",
+      "de": "Anderthalb Jahrhunderte waren seit [[link:a-dynasty-drowned-in-a-stream-1526]]Mohács[[/link]] vergangen, und die Türken waren nie wirklich heimgegangen. 1529 [[link:the-door-held-1529]]klopften sie an Wiens Tür[[/link]], zum ersten Mal. 1541 nahmen sie Ofen, und Ungarn wurde in drei Teile zerschnitten: einen Streifen im Westen und Norden für die Habsburger, die große Tiefebene in der Mitte für den Sultan und dazwischen Siebenbürgen, das dem Sultan Tribut zahlte und seinen eigenen Weg ging.\n\nEin [[link:the-sultan-says-emperor-1606]]dreizehnjähriger Krieg[[/link]] um 1600 änderte sehr wenig. 1664 [[link:meant-for-the-church-1656]]gewann der Kaiser eine Schlacht und verlor den Frieden[[/link]] in Vasvár.\n\nIn Istanbul sah 1683 nach dem richtigen Moment aus. Der Dreißigjährige Krieg hatte die habsburgischen Länder ausgezehrt, und von der [[link:running-from-the-plague-1680]]Pest[[/link]], die wenige Jahre zuvor durch Wien und Prag gezogen war, hatten sie sich noch nicht erholt. In Ungarn hatten sich protestantische Adlige unter Imre Thököly gegen Leopold erhoben und den Sultan um Hilfe gebeten; 1682 ernannte der Sultan Thököly zum König von Oberungarn. Und der Großwesir, Kara Mustafa, wollte eine Eroberung, die noch keinem Wesir vor ihm gelungen war.\n\nDer Kaiser hatte noch einen Nachbarn, der ihm nichts Gutes wünschte, im Westen. Seit anderthalb Jahrhunderten war der König von Frankreich, der sich der Allerchristlichste König nannte, immer dann der Freund des Sultans, wenn die Habsburger der Feind waren. Ludwig XIV., der Sonnenkönig, unterschrieb diesmal keinen Vertrag, doch sein Gesandter in Istanbul versicherte den Türken seit Jahren, Frankreich werde dem Kaiser niemals helfen. Dieses Versprechen hielt Ludwig.\n\n[[b]]Der Kaiser hatte auf jeder Seite einen Feind, und der im Westen war ganz zufrieden, den im Osten die Arbeit machen zu lassen.[[/b]]\n\nIm Frühjahr 1683 marschierte ein osmanisches Heer von weit über hunderttausend Mann von Belgrad nach Norden. Der Sultan blieb in Belgrad zurück. Kara Mustafa führte das Heer weiter, und statt die Grenzfestungen zu belagern, zog er geradewegs auf Wien.\n\nIn der Nacht zum 7. Juli verließ Leopold mit seinem Hof die Stadt, zuerst nach Linz, dann nach Passau, und Zehntausende Wiener liefen ihm nach. Am 14. Juli kamen die Türken, schlugen ihre Zelte in einem großen Ring um die Mauern auf und forderten die Stadt zur Übergabe auf. Ihr militärischer Befehlshaber, Graf Ernst Rüdiger von Starhemberg, lehnte ab.\n\nDer Mann, den der Kaiser zurückließ, um die Stadt zu verwalten, war ein Tscheche. Zdeněk Kašpar Kaplíř von Sulevice war zweiundsiebzig. Sein Großvater war [[link:twenty-seven-1621]]Kašpar Kaplíř[[/link]], der Sechsundachtzigjährige, dem man 1621 auf dem Altstädter Ring die Stufen des Schafotts hinaufgeholfen hatte.\n\nDer Enkel war damals zehn. Er wuchs im Exil auf und kämpfte gegen den Kaiser: 1631 kam er mit dem sächsischen Heer nach Prag zurück und stand in der Teynkirche Wache beim Begräbnis [[link:the-saxons-come-1631]]der Köpfe vom Brückenturm[[/link]]. Zehn Jahre später lief er zum Kaiser über und wurde katholisch, und 1648 half er, [[link:holding-the-bridge-1648]]Prag zu verteidigen[[/link]], gegen die Schweden.\n\nNun hatte er durch einen Brief des Kaisers in Wien alle Vollmachten: Lebensmittel, Geld, Spitäler, Arbeitskräfte, Rekruten. Später, als Starhemberg verwundet wurde und sein Stellvertreter erkrankte, übernahm Kaplíř auch die Verteidigung. [[b]]Der Enkel eines Rebellen, den die Habsburger enthauptet hatten, hielt für sie ihre Hauptstadt.[[/b]]\n\nZwei Monate lang gruben die Türken. Ihre Laufgräben krochen auf die Mauern zu, und ihre Mineure gruben sich unter die Bastionen vor der Hofburg und sprengten eine Bresche nach der anderen. Die Verteidiger gruben Gegenminen, zogen hinter den zerstörten Mauern neue hoch und kämpften um jeden Schutthaufen. Die Ruhr tötete mehr Männer als die Kugeln. Anfang September hielten die Angreifer die Außenwerke vor der Burg, und der Besatzung blieben nur noch ein paar Tausend kampffähige Männer.\n\nDie Hilfe ließ auf sich warten. Im Frühjahr hatte Leopold ein Bündnis mit dem König von Polen, Jan III. Sobieski, geschlossen, der nun mit etwa fünfundzwanzigtausend Mann heranzog und den Oberbefehl über das ganze Entsatzheer übernahm. Karl von Lothringen brachte das eigene Heer des Kaisers, und Bayern, Sachsen und die kleineren deutschen Staaten schickten ihre: insgesamt rund siebzigtausend Mann.\n\nViele Regimenter des Kaisers waren in Böhmen und Mähren ausgehoben worden, und einen großen Teil ihrer Kosten bezahlten böhmische Steuern. [[b]]Dreißig Jahre Krieg hatten den böhmischen Ländern fast alles genommen; wenn der Kaiser ein Heer brauchte, holte er Männer und Geld trotzdem noch immer dort.[[/b]]\n\nZwischen dem Heer und Wien lag der Wienerwald: steile, bewaldete Hügel, kaum ein Weg. Die Geschütze mussten von Männern und Pferden die Hänge hinaufgezerrt werden, ein paar auf einmal. Am Abend des 11. September standen die ersten Truppen auf dem Kahlenberg und blickten hinunter auf die Stadt, den Rauch und das endlose türkische Lager. Sie zündeten Feuer an, damit die Stadt wusste, dass Hilfe gekommen war.\n\nKara Mustafa hatte sie seit Tagen kommen sehen und fast nichts dagegen getan. Er wollte die Stadt haben, bevor sie ankamen, also hielt er seine besten Leute in den Laufgräben. Auf der Seite zu den Hügeln baute er keine Wälle und hob keine Gräben aus, und die vom Kahlenberg hinuntergeschickten Späher fanden nicht einmal eine Falle für Reiterei. Der osmanische Zeremonienmeister, der ein Tagebuch des Feldzugs führte, schrieb später auf, was schiefgegangen war:\n\n[[quote:0]]\n\nAm 12. September, vor Tagesanbruch, las der Kapuziner Marco d'Aviano auf dem Kahlenberg die Messe. Der Kampf begann im ersten Licht auf der linken Seite, an der Donau, wo die kaiserlichen und sächsischen Truppen durch die Weinberge herunterkamen und die Dörfer eines nach dem anderen nahmen. Von unten sah derselbe Tagebuchschreiber sie kommen:\n\n[[quote:1]]\n\nDie Polen auf der rechten Seite hatten den längsten und rauesten Weg, durch Wälder und Schluchten, und es wurde Nachmittag, bis sie offenes Gelände erreichten. Die ganze Zeit feuerten die Geschütze auf den Höhen auf die türkischen Linien hinunter.\n\nGegen sechs Uhr abends schickte Sobieski seine Reiterei los: etwa achtzehntausend Reiter, vorne die polnischen geflügelten Husaren, im Galopp den Hang hinab, in einem der größten Reiterangriffe der Geschichte. Die osmanischen Fußsoldaten und Kanoniere standen im Freien, auf flachem Boden, nichts vor sich, was ein Pferd aufhalten konnte. Die Linie brach. Innerhalb weniger Stunden floh das ganze Heer nach Osten, und die Besatzung kam aus den Toren, um sich an der Verfolgung zu beteiligen.\n\n[[b]]Die Belagerung hatte zwei Monate gedauert. Sie zu beenden, dauerte einen Nachmittag.[[/b]]\n\nSobieski verbrachte die Nacht im eigenen Zelt des Großwesirs und schrieb seiner Frau:\n\n[[quote:2]]\n\nDas Lager war voll von dem, was die Türken zurückgelassen hatten: Kanonen, Pulver, Kamele, Säbel mit goldenen Griffen und Säcke mit seltsamen Bohnen, aus denen Wien, so die Legende, Kaffee kochen lernte. Sobieski schickte die grüne Fahne des Propheten an den Papst, mit einem Brief, in dem stand: Wir kamen, wir sahen, Gott siegte. Auch für einen anderen König hatte er ein paar Worte:\n\n[[quote:3]]\n\nDer Allerchristlichste König war vermutlich nicht der Mann in Europa, der sich über die Nachricht am meisten freute.\n\nKara Mustafa zog sich nach Belgrad zurück, und die Männer des Sultans folgten ihm dorthin. Am Weihnachtstag 1683 kamen sie in sein Haus und forderten das Staatssiegel und die Heilige Fahne. Er gab sie heraus und fragte dann:\n\n[[quote:4]]\n\nIm Dezember machte der Kaiser Kaplíř zum Feldmarschall. Als Sobieski zum ersten Mal in die Stadt geritten war, hatte er ihn krank im Bett gefunden und ihn dort besucht. Kaplíř starb drei Jahre später in Wien, der letzte Graf seines Geschlechts, und wurde heimgebracht, um in Milešov in Nordböhmen begraben zu werden. Sein Marschallstab wird in Litoměřice aufbewahrt.\n\nDas Kreuz seines Großvaters ist noch immer ins Pflaster des Altstädter Rings eingelassen.\n\nDie Türken belagerten Wien nie wieder. Im nächsten Frühjahr schlossen der Kaiser, Polen, Venedig und der Papst eine Heilige Liga. 1686 nahm das kaiserliche Heer Ofen ein, nach hundertfünfundvierzig Jahren unter dem Sultan, und in Karlowitz gab der Sultan 1699 fast ganz Ungarn auf.\n\n[[b]]Dreihundert Jahre lang war das Osmanische Reich in Europa nur vorgerückt; nach Wien wich es nur noch zurück.[[/b]] Historiker sehen in 1683 den Wendepunkt. Für Mitteleuropa sollten die Türken nie wieder eine Bedrohung sein, und Schritt für Schritt wichen sie auf den Balkan zurück.\n\nNicht jeder in Europa war erfreut. In Versailles hatte Ludwig XIV. auf die Türken gezählt. Während der Kaiser im Osten beschäftigt war, hatte sich Frankreich im Westen bedient: 1681 umstellten französische Truppen die Reichsstadt Straßburg und nahmen sie ein, ohne einen Schuss abzugeben. Im Herbst 1683, während das kaiserliche Heer noch Türken durch Ungarn jagte, marschierten die Franzosen in die Spanischen Niederlande ein, und im nächsten Sommer hatten französische Kanonen Luxemburg genommen.\n\n1684 unterzeichnete der Kaiser in Regensburg einen zwanzigjährigen Waffenstillstand, der Frankreich alles behalten ließ. Zwanzigjährige Waffenstillstände waren in diesem Jahrzehnt in Mode. Er hatte kaum eine Wahl: Er hatte die Türken am Hals. [[b]]Die Türken kämpften, und Frankreich strich den Gewinn ein.[[/b]]\n\nDie Sache hatte nur eine Schwäche: Sie funktionierte nur, solange die Türken den Kaiser beschäftigt hielten. Stattdessen kam aus Ungarn jedes Jahr die Nachricht von einem weiteren kaiserlichen Sieg, und früher oder später würde der Kaiser die Hände frei haben, sich nach Westen wenden und Straßburg zurückverlangen.\n\nIn Versailles begann der Sonnenkönig sich zu fragen, ob er, wenn die Türken die Habsburger nicht zurechtstutzen konnten, es nicht selbst tun müsste."
     },
     "quotes": [
       {
         "text": {
           "en": "Having spent so long putting all its strength into the siege of the fortress, the army would not leave the trenches. Thinking that a few thousand warriors could fight the battle in the open field and give the enemy hell, it made the grave mistake of not gathering its whole force together.",
           "cz": "Když se tak dlouho napínaly všechny síly k obléhání pevnosti, nechtělo se pak vyklidit zákopy. V domnění, že několik tisíc bojovníků svede bitvu v otevřeném poli a nepříteli zatopí, se udělala těžká chyba: celé vojsko se nesoustředilo.",
-          "zh": "围这座要塞，已经花了那么久、用尽了全部力气，到头来谁也不肯撤出壕沟。以为几千名勇士就能在野外打这一仗，叫敌人吃足苦头，于是犯下了大错：没有把全部兵力集中起来。"
+          "zh": "围这座要塞，已经花了那么久、用尽了全部力气，到头来谁也不肯撤出壕沟。以为几千名勇士就能在野外打这一仗，叫敌人吃足苦头，于是犯下了大错：没有把全部兵力集中起来。",
+          "de": "Weil das Heer so lange all seine Kraft auf die Belagerung der Festung verwendet hatte, wollte es die Laufgräben nicht verlassen. In der Meinung, ein paar Tausend Krieger könnten die Schlacht auf offenem Feld schlagen und dem Feind die Hölle heißmachen, beging man den schweren Fehler, nicht die ganze Streitmacht zusammenzuziehen."
         },
         "attribution": {
           "en": "Diary of the Ottoman master of ceremonies (his name is lost), on the causes of the defeat",
           "cz": "Deník osmanského ceremoniáře (jeho jméno se nedochovalo), o příčinách porážky",
-          "zh": "奥斯曼宫廷司礼官的日记（作者姓名已失传），论战败的原因"
+          "zh": "奥斯曼宫廷司礼官的日记（作者姓名已失传），论战败的原因",
+          "de": "Tagebuch des osmanischen Zeremonienmeisters (sein Name ist verloren), über die Ursachen der Niederlage"
         }
       },
       {
         "text": {
           "en": "The infidels had reached the stockade on the hill and now appeared with their columns on the slopes like thunderclouds, bristling with dark-blue iron… It was as if a flood of black pitch were rolling down the hill, crushing and burning everything that stood in its way.",
           "cz": "Nevěřící dosáhli palisády na hoře a teď se se svými oddíly objevovali na svazích jako bouřková mračna, naježení tmavomodrým železem… Bylo to, jako by se z hory valila záplava černé smoly, která drtí a spaluje všechno, co se jí postaví do cesty.",
-          "zh": "异教徒到了山上的木栅，他们的队伍出现在山坡上，像一团团雷雨云，浑身闪着深蓝色的铁光……那情形，就像一股黑色的沥青洪流从山上滚滚而下，挡在前面的一切，都被它压碎、烧焦。"
+          "zh": "异教徒到了山上的木栅，他们的队伍出现在山坡上，像一团团雷雨云，浑身闪着深蓝色的铁光……那情形，就像一股黑色的沥青洪流从山上滚滚而下，挡在前面的一切，都被它压碎、烧焦。",
+          "de": "Die Ungläubigen hatten die Palisade auf dem Hügel erreicht und erschienen nun mit ihren Kolonnen an den Hängen wie Gewitterwolken, starrend von dunkelblauem Eisen… Es war, als wälze sich eine Flut schwarzen Pechs den Hügel herab, die alles zermalmte und verbrannte, was ihr im Weg stand."
         },
         "attribution": {
           "en": "The same diary, Sunday 12 September 1683",
           "cz": "Týž deník, neděle 12. září 1683",
-          "zh": "同一本日记，1683年9月12日，星期日"
+          "zh": "同一本日记，1683年9月12日，星期日",
+          "de": "Dasselbe Tagebuch, Sonntag, 12. September 1683"
         }
       },
       {
         "text": {
           "en": "The vizier so ran away from it all that he took but one horse and one robe. I became his successor, because a large part of all his splendid equipment fell to me.",
           "cz": "Vezír před tím vším utíkal tak, že si vzal jen jednoho koně a jeden šat. Stal jsem se jeho nástupcem, protože velká část všeho jeho skvostného vybavení připadla mně.",
-          "zh": "那位维齐尔逃得那样慌，只带走了一匹马、一件袍子。我成了他的继承人，因为他那一大堆华丽的家当，大半都归了我。"
+          "zh": "那位维齐尔逃得那样慌，只带走了一匹马、一件袍子。我成了他的继承人，因为他那一大堆华丽的家当，大半都归了我。",
+          "de": "Der Wesir ist so vor allem davongelaufen, dass er nur ein Pferd und ein Gewand mitnahm. Ich bin sein Nachfolger geworden, denn ein großer Teil seiner ganzen prächtigen Ausrüstung ist mir zugefallen."
         },
         "attribution": {
           "en": "John III Sobieski to his wife Marysieńka, “in the vizier's tents”, night of 13 September 1683",
           "cz": "Jan III. Sobieski manželce Marysieńce, „ve vezírových stanech“, v noci 13. září 1683",
-          "zh": "扬三世·索别斯基给妻子玛丽辛卡的信，“写于维齐尔的营帐中”，1683年9月13日夜"
+          "zh": "扬三世·索别斯基给妻子玛丽辛卡的信，“写于维齐尔的营帐中”，1683年9月13日夜",
+          "de": "Jan III. Sobieski an seine Frau Marysieńka, „in den Zelten des Wesirs“, Nacht zum 13. September 1683"
         }
       },
       {
         "text": {
           "en": "I have sent a few words to the king of France, saying that to him, as to the Most Christian King, I report the battle won and the salvation of Christendom.",
           "cz": "Francouzskému králi jsem poslal pár slov, že jemu jako Nejkřesťanštějšímu králi oznamuji vyhranou bitvu a spásu křesťanstva.",
-          "zh": "我给法国国王去了几句话，说我谨向他，这位“笃信基督的国王”，禀报这一仗打赢了，基督教世界得救了。"
+          "zh": "我给法国国王去了几句话，说我谨向他，这位“笃信基督的国王”，禀报这一仗打赢了，基督教世界得救了。",
+          "de": "Dem König von Frankreich habe ich ein paar Worte geschickt, dass ich ihm als dem Allerchristlichsten König die gewonnene Schlacht und die Rettung der Christenheit melde."
         },
         "attribution": {
           "en": "The same letter",
           "cz": "Týž dopis",
-          "zh": "同一封信"
+          "zh": "同一封信",
+          "de": "Derselbe Brief"
         }
       },
       {
         "text": {
           "en": "“Is death decreed for me?” “Certainly, it must be!” answered the chamberlain… And when the executioners came in and made their cords ready, he lifted his full beard with his own hands and said: “Put the noose on me properly!”",
           "cz": "„Je mi souzena smrt?“ „Jistě, musí to být!“ odpověděl komoří… A když vešli kati a připravili provazy, zvedl si vlastníma rukama plnovous a řekl: „Nasaďte mi tu smyčku pořádně!“",
-          "zh": "“我是死定了吗？”“没错，非死不可！”内廷总管答道……刽子手进来、备好绳子的时候，他亲手托起自己的大胡子，说：“把套索给我套好了！”"
+          "zh": "“我是死定了吗？”“没错，非死不可！”内廷总管答道……刽子手进来、备好绳子的时候，他亲手托起自己的大胡子，说：“把套索给我套好了！”",
+          "de": "„Ist mir der Tod bestimmt?“ „Gewiss, so muss es sein!“, antwortete der Kämmerer… Und als die Henker hereinkamen und ihre Schnüre bereitmachten, hob er mit eigenen Händen seinen vollen Bart und sagte: „Legt mir die Schlinge ordentlich an!“"
         },
         "attribution": {
           "en": "The Ottoman master of ceremonies' diary, Belgrade, 25 December 1683",
           "cz": "Deník osmanského ceremoniáře, Bělehrad, 25. prosince 1683",
-          "zh": "奥斯曼宫廷司礼官的日记，贝尔格莱德，1683年12月25日"
+          "zh": "奥斯曼宫廷司礼官的日记，贝尔格莱德，1683年12月25日",
+          "de": "Tagebuch des osmanischen Zeremonienmeisters, Belgrad, 25. Dezember 1683"
         }
       }
     ],
@@ -35495,7 +35657,8 @@ export const historyEvents = [
         "relation": {
           "en": "Among the 27 crosses is Kašpar Kaplíř's, grandfather of the Czech who ran besieged Vienna in 1683",
           "cz": "Mezi sedmadvaceti kříži je i kříž Kašpara Kaplíře, děda Čecha, který roku 1683 spravoval obleženou Vídeň",
-          "zh": "二十七个十字中，有一个属于卡普利日，1683年替皇帝守维也纳的那个捷克人，正是他的孙子"
+          "zh": "二十七个十字中，有一个属于卡普利日，1683年替皇帝守维也纳的那个捷克人，正是他的孙子",
+          "de": "Unter den 27 Kreuzen ist das von Kašpar Kaplíř, dem Großvater des Tschechen, der 1683 das belagerte Wien verwaltete"
         }
       },
       {
@@ -35503,7 +35666,8 @@ export const historyEvents = [
         "relation": {
           "en": "Zdeněk Kašpar Kaplíř's field marshal's baton and sash, awarded after the siege, are kept in Litoměřice",
           "cz": "V Litoměřicích je uložena maršálská hůl a šerpa, které Zdeněk Kašpar Kaplíř dostal po obléhání",
-          "zh": "卡普利日在围城之后获授的元帅杖和绶带，保存在利托梅日采"
+          "zh": "卡普利日在围城之后获授的元帅杖和绶带，保存在利托梅日采",
+          "de": "Zdeněk Kašpar Kaplířs Feldmarschallstab und Schärpe, nach der Belagerung verliehen, werden in Litoměřice aufbewahrt"
         }
       }
     ],
@@ -35514,7 +35678,8 @@ export const historyEvents = [
           "description": {
             "en": "Sobieski's whole letter to Marysieńka of 13 September 1683, in English, from the Wilanów Palace Museum",
             "cz": "Celý Sobieského dopis Marysieńce z 13. září 1683 (anglicky), Muzeum paláce ve Wilanowě",
-            "zh": "索别斯基1683年9月13日写给玛丽辛卡的信全文（英文），维拉努夫宫博物馆"
+            "zh": "索别斯基1683年9月13日写给玛丽辛卡的信全文（英文），维拉努夫宫博物馆",
+            "de": "Sobieskis ganzer Brief an Marysieńka vom 13. September 1683, auf Englisch, vom Museum des Palasts Wilanów"
           },
           "url": "https://wilanow-palac.pl/en/knowledge/letter-of-jan-iii-sobieski-to-maria-kazimiera-13-ix-1683"
         },
@@ -35523,7 +35688,8 @@ export const historyEvents = [
           "description": {
             "en": "Jan Matejko's Sobieski at Vienna, painted for the battle's 200th anniversary: the king hands over his victory letter for the Pope. It hangs in the Vatican Museums",
             "cz": "Obraz Jana Matejka Sobieski u Vídně, namalovaný k 200. výročí bitvy: král předává dopis o vítězství pro papeže. Visí ve Vatikánských muzeích",
-            "zh": "扬·马泰伊科为战役两百周年画的《索别斯基在维也纳》：国王把报捷信交给送往教宗的使者。此画现藏梵蒂冈博物馆"
+            "zh": "扬·马泰伊科为战役两百周年画的《索别斯基在维也纳》：国王把报捷信交给送往教宗的使者。此画现藏梵蒂冈博物馆",
+            "de": "Jan Matejkos Sobieski vor Wien, zum 200. Jahrestag der Schlacht gemalt: Der König übergibt seinen Siegesbrief für den Papst. Es hängt in den Vatikanischen Museen"
           },
           "url": "https://mnk.pl/en/wystawy/sobieski-in-jan-matejkos-czestochowa-around-the-figure-and-painting/"
         }
@@ -35536,7 +35702,8 @@ export const historyEvents = [
       {
         "en": "Vienna, 12 September 1683: Polish winged hussars and imperial cuirassiers charge down from the Kahlenberg under the Polish eagle and the Habsburg double-headed eagle, and the Ottoman army flees across the open plain past its camp. Inset: on a battered bastion of the besieged city, its Czech commander, the old Zdeněk Kašpar Kaplíř, stands ready with his exhausted defenders.",
         "cz": "Vídeň, 12. září 1683: polští okřídlení husaři a císařští kyrysníci se pod polskou orlicí a habsburskou dvouhlavou orlicí řítí dolů z Kahlenbergu a osmanské vojsko prchá po otevřené pláni kolem svého tábora. Ve výřezu: na rozbité baště obleženého města stojí připraven se svými vyčerpanými obránci jeho český velitel, starý Zdeněk Kašpar Kaplíř.",
-        "zh": "1683年9月12日，维也纳城外：波兰翼骑兵和帝国胸甲骑兵打着波兰白鹰旗和哈布斯堡双头鹰旗，从卡伦山上冲下来，奥斯曼大军从营地旁穿过开阔的平原四散溃逃。小格里：被围的城头上，守城的捷克老将卡普利日带着筋疲力尽的守军严阵以待。"
+        "zh": "1683年9月12日，维也纳城外：波兰翼骑兵和帝国胸甲骑兵打着波兰白鹰旗和哈布斯堡双头鹰旗，从卡伦山上冲下来，奥斯曼大军从营地旁穿过开阔的平原四散溃逃。小格里：被围的城头上，守城的捷克老将卡普利日带着筋疲力尽的守军严阵以待。",
+        "de": "Wien, 12. September 1683: Polnische Flügelhusaren und kaiserliche Kürassiere stürmen unter dem polnischen Adler und dem habsburgischen Doppeladler vom Kahlenberg herab, und das osmanische Heer flieht über die offene Ebene an seinem Lager vorbei. Einschub: Auf einer zerschossenen Bastion der belagerten Stadt steht ihr tschechischer Befehlshaber, der alte Zdeněk Kašpar Kaplíř, mit seinen erschöpften Verteidigern bereit."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Vienna"
@@ -35563,58 +35730,68 @@ export const historyEvents = [
     "year": {
       "en": "1685–1689",
       "cz": "1685–1689",
-      "zh": "1685–1689年"
+      "zh": "1685–1689年",
+      "de": "1685–1689"
     },
     "title": {
       "en": "Scorched Earth on the Rhine",
       "cz": "Spálená země na Rýně",
-      "zh": "莱茵河畔的焦土"
+      "zh": "莱茵河畔的焦土",
+      "de": "Verbrannte Erde am Rhein"
     },
     "hookLine": {
       "en": "Louis XIV meant to scare the Germans with a short war, and ended up facing half of Europe. The Palatinate he could not hold, he burned.",
       "cz": "Ludvík XIV. chtěl krátkou válkou zastrašit Němce a skončil proti půlce Evropy. Falc, kterou nemohl udržet, dal vypálit.",
-      "zh": "路易十四想用一场速战吓住德意志人，结果惹得半个欧洲联手对付他。守不住的普法尔茨，他干脆烧成了焦土。"
+      "zh": "路易十四想用一场速战吓住德意志人，结果惹得半个欧洲联手对付他。守不住的普法尔茨，他干脆烧成了焦土。",
+      "de": "Ludwig XIV. wollte die Deutschen mit einem kurzen Krieg einschüchtern und stand am Ende halb Europa gegenüber. Die Pfalz, die er nicht halten konnte, brannte er nieder."
     },
     "summary": {
       "en": "In Hungary, the emperor [[link:the-last-knock-1683]]kept winning[[/link]]. In 1686 his army took Buda, and on 6 September 1688 Belgrade fell as well. In Versailles, Louis XIV did his sums once more, and liked the answer even less.\n\nHe had made himself plenty of enemies along the way. In 1685 he revoked the Edict of Nantes, which had protected French Protestants for nearly ninety years; as many as two hundred thousand Huguenots fled abroad, and Protestant Europe took note. In 1686 the emperor, Spain, Sweden and a string of German princes formed a defensive league at Augsburg. Less than forty years earlier the Swedes and the emperor's men had been [[link:holding-the-bridge-1648]]shooting at each other on Charles Bridge[[/link]], and France had been Sweden's ally; now, facing a common enemy, Sweden and the emperor had signed the same pact. And in 1688 Louis's candidate lost the election for the archbishopric of Cologne.\n\nThen there was the Palatinate on the Rhine. In 1685 its elector died without children, and the land passed to a Catholic cousin, Philip William of Neuburg, who happened to be the emperor's father-in-law. The dead elector's sister lived at Versailles: Elisabeth Charlotte, known as Liselotte, the wife of Louis's brother. She was a granddaughter of [[link:a-king-for-one-winter-1620]]Frederick the Winter King[[/link]]. Louis claimed a share of the Palatine inheritance on her behalf, whether she wanted it or not.\n\nOn 24 September 1688 Louis published his reasons for taking up arms. They began like this:\n\n[[quote:0]]\n\nThe villain of the piece was the new Elector Palatine, the emperor's father-in-law, who, Louis complained, was pushing Vienna to make peace with the Turks and turn on France:\n\n[[quote:1]]\n\n[[b]]For years the king had hoped the Turks would keep the emperor busy; now he was shocked that the emperor might make peace with them.[[/b]] Coming from the sultan's oldest friend in Europe, the phrase \"the enemy of Christendom\" was a nice touch.\n\nThe French army crossed the Rhine that same week. Louis expected a short war: take a few fortresses, frighten the German princes, and have the twenty-year truce turned into a permanent peace. Philippsburg, the empire's great fortress on the Rhine, fell after a month.\n\nAfter that, very little went to plan. With the French army busy on the Rhine, nothing stood in the way of Louis's most stubborn enemy, William of Orange, who in November 1688 crossed from the Netherlands to England and took the throne from Louis's ally James II. In May 1689 the emperor and the Dutch signed an alliance in Vienna; England joined them, and before long Spain and Savoy too. It came to be called the Grand Alliance.\n\n[[b]]Louis had wanted a short war with the Germans. He got a long one with half of Europe.[[/b]] It would last nine years.\n\nSince the Palatinate could not be held, the French decided that nobody else should be able to use it either. The war minister, Louvois, ordered the land laid waste. Over the winter and spring of 1689 French troops blew up Heidelberg Castle, the very castle Frederick had left in 1619 to become [[link:a-new-king-from-the-rhine-1619]]king in Prague[[/link]], burned Mannheim to the ground, then Speyer, Worms and hundreds of villages. In the Palatinate, people say, the name of one of the French commanders, Mélac, was long afterwards a favourite name for dogs.\n\nAll of it was done in Liselotte's name. In March 1689 she wrote to her aunt Sophie of Hanover:\n\n[[quote:2]]\n\nThe fires on the Rhine sent a fear running through the whole Empire. In German news-sheets \"French\" came to mean much the same as \"fire-raiser\". Rumour had it that French agents, dressed as beggars, pilgrims or discharged soldiers, were roaming the land with fuses in their bags, setting towns alight. By the spring of 1689 leaflets warning against French incendiaries were going round in Bohemia too.\n\nPrague was a long way from the Rhine. At least, it seemed to be.",
       "cz": "V Uhrách císař [[link:the-last-knock-1683]]vítězil dál[[/link]]. Roku 1686 dobylo jeho vojsko Budín a 6. září 1688 padl i Bělehrad. Ve Versailles si Ludvík XIV. znovu všechno přepočítal a výsledek se mu líbil ještě míň.\n\nNepřátel si mezitím nadělal dost. Roku 1685 zrušil nantský edikt, který skoro devadesát let chránil francouzské protestanty; do ciziny uprchlo až dvě stě tisíc hugenotů a protestantská Evropa si to zapamatovala. Roku 1686 uzavřeli císař, Španělsko, Švédsko a řada německých knížat v Augsburgu obranný spolek. Ani ne před čtyřiceti lety po sobě Švédové a císařští [[link:holding-the-bridge-1648]]stříleli na Karlově mostě[[/link]] a Francie byla švédským spojencem; teď, proti společnému nepříteli, podepsali Švédsko a císař tentýž spolek. A roku 1688 Ludvíkův kandidát prohrál volbu kolínského arcibiskupa.\n\nA pak tu byla Falc na Rýně. Roku 1685 tam zemřel bezdětný kurfiřt a země připadla katolickému bratranci Filipu Vilémovi Neuburskému, který byl shodou okolností císařovým tchánem. Sestra zemřelého kurfiřta žila ve Versailles: Alžběta Šarlota, zvaná Liselotte, manželka Ludvíkova bratra. Byla vnučkou [[link:a-king-for-one-winter-1620]]Fridricha, Zimního krále[[/link]]. Ludvík si jejím jménem nárokoval podíl na falckém dědictví, ať o to stála, nebo ne.\n\nDne 24. září 1688 zveřejnil Ludvík důvody, proč se chápe zbraní. Začínaly takto:\n\n[[quote:0]]\n\nHlavním padouchem byl nový falcký kurfiřt, císařův tchán, který prý tlačil Vídeň, aby uzavřela mír s Turky a obrátila se proti Francii:\n\n[[quote:1]]\n\n[[b]]Celá léta král doufal, že Turci císaře zaměstnají; teď byl pohoršen, že by s nimi císař mohl uzavřít mír.[[/b]] Z úst nejstaršího sultánova přítele v Evropě znělo „nepřítel křesťanstva“ obzvlášť pěkně.\n\nFrancouzské vojsko překročilo Rýn ještě téhož týdne. Ludvík čekal krátkou válku: vzít pár pevností, nahnat strach německým knížatům a dosáhnout, aby se z dvacetiletého příměří stal trvalý mír. Philippsburg, velká říšská pevnost na Rýně, padl po měsíci.\n\nPotom už skoro nic nešlo podle plánu. Francouzské vojsko bylo zaměstnáno na Rýně, a tak nic nestálo v cestě Ludvíkovu nejzarputilejšímu nepříteli, Vilémovi Oranžskému, který se v listopadu 1688 přeplavil z Nizozemí do Anglie a vzal trůn Ludvíkovu spojenci Jakubovi II. V květnu 1689 uzavřeli císař a Nizozemci ve Vídni spojenectví; přidala se Anglie a brzy i Španělsko a Savojsko. Začalo se mu říkat Velká aliance.\n\n[[b]]Ludvík chtěl krátkou válku s Němci. Dostal dlouhou válku s půlkou Evropy.[[/b]] Měla trvat devět let.\n\nKdyž se Falc nedala udržet, rozhodli Francouzi, že ji nebude moci využít ani nikdo jiný. Ministr války Louvois nařídil zemi zpustošit. Během zimy a jara 1689 vyhodili francouzští vojáci do povětří heidelberský zámek, právě ten, odkud Fridrich roku 1619 odešel stát se [[link:a-new-king-from-the-rhine-1619]]králem v Praze[[/link]], vypálili do základů Mannheim, pak Špýr, Wormy a stovky vesnic. Ve Falci se prý jménem jednoho z francouzských velitelů, Mélaca, ještě dlouho potom rádo říkalo psům.\n\nTo všechno se dělo ve jménu Liselotte. V březnu 1689 napsala své tetě Žofii Hannoverské:\n\n[[quote:2]]\n\nPožáry na Rýně rozeslaly strach po celé říši. V německých novinách začalo slovo „Francouz“ znamenat skoro totéž co „žhář“. Říkalo se, že po zemi chodí francouzští agenti převlečení za žebráky, poutníky nebo propuštěné vojáky, s doutnáky v torbách, a zapalují města. Na jaře 1689 už kolovaly letáky varující před francouzskými žháři i v Čechách.\n\nPraha byla od Rýna daleko. Aspoň se to tak zdálo.",
-      "zh": "匈牙利那边，皇帝[[link:the-last-knock-1683]]还在接着打胜仗[[/link]]。1686年，他的军队拿下了布达；1688年9月6日，贝尔格莱德也陷落了。凡尔赛宫里，路易十四又算了一遍账，这回结果更让他不痛快。\n\n这些年，他自己也没少给自己树敌。1685年，他废除了保护法国新教徒将近九十年的《南特敕令》，多达二十万胡格诺派教徒逃往国外，新教欧洲全都看在眼里。1686年，皇帝、西班牙、瑞典和一串德意志诸侯在奥格斯堡结成了防御同盟。不到四十年前，瑞典兵和皇帝的兵还在[[link:holding-the-bridge-1648]]查理大桥上对射[[/link]]，法国还是瑞典的盟友；如今，为了一个共同的敌人，瑞典和皇帝在同一份盟约上签了字。1688年，路易支持的人又在科隆大主教的选举里落了选。\n\n还有莱茵河畔的普法尔茨。1685年，那里的选帝侯无子而终，领地归了一位信天主教的堂亲，诺伊堡的菲利普·威廉，而他碰巧是皇帝的岳父。去世的选帝侯有个姐姐住在凡尔赛：伊丽莎白·夏洛特，人称莉泽洛特，路易十四弟弟的妻子。她是[[link:a-king-for-one-winter-1620]]“冬王”腓特烈[[/link]]的孙女。路易以她的名义，要求分一份普法尔茨的遗产，不管她本人愿不愿意。\n\n1688年9月24日，路易公布了他拿起武器的理由，开头是这样写的：\n\n[[quote:0]]\n\n头号罪人，是新任普法尔茨选帝侯，也就是皇帝的岳父。路易抱怨说，正是他在撺掇维也纳跟土耳其人讲和，掉头来打法国：\n\n[[quote:1]]\n\n[[b]]这些年，国王一直盼着土耳其人缠住皇帝；如今，他倒为皇帝可能跟土耳其人讲和而愤愤不平了。[[/b]]这话出自苏丹在欧洲最老的朋友之口，“基督教世界的敌人”这几个字，用得实在妙。\n\n就在同一个星期，法军渡过了莱茵河。路易盘算的是一场速战：拿下几座要塞，吓唬吓唬德意志诸侯，逼他们把二十年停战改成永久和约。帝国在莱茵河上的大要塞菲利普斯堡，一个月就陷落了。\n\n可这以后，几乎没有一件事是照着计划来的。法军被拖在莱茵河上，路易最难缠的对头，奥兰治的威廉，就再也没人拦得住了：1688年11月，他从荷兰渡海到英国，把路易的盟友詹姆斯二世赶下了王位。1689年5月，皇帝和荷兰在维也纳签了同盟条约；英国加入了，不久西班牙和萨伏依也加入了。人们管这叫“大同盟”。\n\n[[b]]路易想要的是一场跟德意志人打的速战，换来的却是跟半个欧洲打的持久战。[[/b]]这一仗，一打就是九年。\n\n普法尔茨既然守不住，法国人就决定，谁也别想用它。陆军大臣卢瓦下令把这片土地变成焦土。1689年冬春之间，法军炸毁了海德堡城堡，也就是1619年腓特烈离开、去布拉格[[link:a-new-king-from-the-rhine-1619]]当国王[[/link]]的那座城堡；他们把曼海姆烧成了平地，接着是施派尔、沃尔姆斯和几百个村子。据说在普法尔茨，一位法军指挥官的名字“梅拉克”，后来很长时间都是人们爱给狗起的名字。\n\n这一切，打的都是莉泽洛特的名义。1689年3月，她写信给姨妈汉诺威的索菲：\n\n[[quote:2]]\n\n莱茵河上的大火，让恐慌传遍了整个帝国。在德意志的报纸上，“法国人”几乎成了“纵火犯”的同义词。传言说，法国奸细扮成乞丐、朝圣者或者退伍的兵，包里揣着引信，到处游荡，见城就烧。到1689年春天，警告提防法国纵火犯的传单，在波希米亚也传开了。\n\n布拉格离莱茵河很远。至少，看上去是这样。"
+      "zh": "匈牙利那边，皇帝[[link:the-last-knock-1683]]还在接着打胜仗[[/link]]。1686年，他的军队拿下了布达；1688年9月6日，贝尔格莱德也陷落了。凡尔赛宫里，路易十四又算了一遍账，这回结果更让他不痛快。\n\n这些年，他自己也没少给自己树敌。1685年，他废除了保护法国新教徒将近九十年的《南特敕令》，多达二十万胡格诺派教徒逃往国外，新教欧洲全都看在眼里。1686年，皇帝、西班牙、瑞典和一串德意志诸侯在奥格斯堡结成了防御同盟。不到四十年前，瑞典兵和皇帝的兵还在[[link:holding-the-bridge-1648]]查理大桥上对射[[/link]]，法国还是瑞典的盟友；如今，为了一个共同的敌人，瑞典和皇帝在同一份盟约上签了字。1688年，路易支持的人又在科隆大主教的选举里落了选。\n\n还有莱茵河畔的普法尔茨。1685年，那里的选帝侯无子而终，领地归了一位信天主教的堂亲，诺伊堡的菲利普·威廉，而他碰巧是皇帝的岳父。去世的选帝侯有个姐姐住在凡尔赛：伊丽莎白·夏洛特，人称莉泽洛特，路易十四弟弟的妻子。她是[[link:a-king-for-one-winter-1620]]“冬王”腓特烈[[/link]]的孙女。路易以她的名义，要求分一份普法尔茨的遗产，不管她本人愿不愿意。\n\n1688年9月24日，路易公布了他拿起武器的理由，开头是这样写的：\n\n[[quote:0]]\n\n头号罪人，是新任普法尔茨选帝侯，也就是皇帝的岳父。路易抱怨说，正是他在撺掇维也纳跟土耳其人讲和，掉头来打法国：\n\n[[quote:1]]\n\n[[b]]这些年，国王一直盼着土耳其人缠住皇帝；如今，他倒为皇帝可能跟土耳其人讲和而愤愤不平了。[[/b]]这话出自苏丹在欧洲最老的朋友之口，“基督教世界的敌人”这几个字，用得实在妙。\n\n就在同一个星期，法军渡过了莱茵河。路易盘算的是一场速战：拿下几座要塞，吓唬吓唬德意志诸侯，逼他们把二十年停战改成永久和约。帝国在莱茵河上的大要塞菲利普斯堡，一个月就陷落了。\n\n可这以后，几乎没有一件事是照着计划来的。法军被拖在莱茵河上，路易最难缠的对头，奥兰治的威廉，就再也没人拦得住了：1688年11月，他从荷兰渡海到英国，把路易的盟友詹姆斯二世赶下了王位。1689年5月，皇帝和荷兰在维也纳签了同盟条约；英国加入了，不久西班牙和萨伏依也加入了。人们管这叫“大同盟”。\n\n[[b]]路易想要的是一场跟德意志人打的速战，换来的却是跟半个欧洲打的持久战。[[/b]]这一仗，一打就是九年。\n\n普法尔茨既然守不住，法国人就决定，谁也别想用它。陆军大臣卢瓦下令把这片土地变成焦土。1689年冬春之间，法军炸毁了海德堡城堡，也就是1619年腓特烈离开、去布拉格[[link:a-new-king-from-the-rhine-1619]]当国王[[/link]]的那座城堡；他们把曼海姆烧成了平地，接着是施派尔、沃尔姆斯和几百个村子。据说在普法尔茨，一位法军指挥官的名字“梅拉克”，后来很长时间都是人们爱给狗起的名字。\n\n这一切，打的都是莉泽洛特的名义。1689年3月，她写信给姨妈汉诺威的索菲：\n\n[[quote:2]]\n\n莱茵河上的大火，让恐慌传遍了整个帝国。在德意志的报纸上，“法国人”几乎成了“纵火犯”的同义词。传言说，法国奸细扮成乞丐、朝圣者或者退伍的兵，包里揣着引信，到处游荡，见城就烧。到1689年春天，警告提防法国纵火犯的传单，在波希米亚也传开了。\n\n布拉格离莱茵河很远。至少，看上去是这样。",
+      "de": "In Ungarn [[link:the-last-knock-1683]]siegte der Kaiser weiter[[/link]]. 1686 nahm sein Heer Ofen, und am 6. September 1688 fiel auch Belgrad. In Versailles rechnete Ludwig XIV. noch einmal nach, und das Ergebnis gefiel ihm noch weniger.\n\nUnterwegs hatte er sich reichlich Feinde gemacht. 1685 widerrief er das Edikt von Nantes, das die französischen Protestanten fast neunzig Jahre lang geschützt hatte; bis zu zweihunderttausend Hugenotten flohen ins Ausland, und das protestantische Europa nahm es zur Kenntnis. 1686 schlossen der Kaiser, Spanien, Schweden und eine Reihe deutscher Fürsten in Augsburg ein Verteidigungsbündnis. Keine vierzig Jahre zuvor hatten die Schweden und die Leute des Kaisers [[link:holding-the-bridge-1648]]auf der Karlsbrücke aufeinander geschossen[[/link]], und Frankreich war Schwedens Verbündeter gewesen; jetzt, angesichts eines gemeinsamen Feindes, hatten Schweden und der Kaiser denselben Pakt unterschrieben. Und 1688 verlor Ludwigs Kandidat die Wahl zum Erzbischof von Köln.\n\nDann war da noch die Pfalz am Rhein. 1685 starb ihr Kurfürst kinderlos, und das Land ging an einen katholischen Vetter, Philipp Wilhelm von Pfalz-Neuburg, der zufällig der Schwiegervater des Kaisers war. Die Schwester des verstorbenen Kurfürsten lebte in Versailles: Elisabeth Charlotte, genannt Liselotte, die Frau von Ludwigs Bruder. Sie war eine Enkelin [[link:a-king-for-one-winter-1620]]Friedrichs des Winterkönigs[[/link]]. Ludwig beanspruchte in ihrem Namen einen Teil des pfälzischen Erbes, ob sie wollte oder nicht.\n\nAm 24. September 1688 veröffentlichte Ludwig seine Gründe, zu den Waffen zu greifen. Sie begannen so:\n\n[[quote:0]]\n\nDer Bösewicht des Stücks war der neue Kurfürst von der Pfalz, der Schwiegervater des Kaisers, der, so klagte Ludwig, Wien drängte, mit den Türken Frieden zu schließen und sich gegen Frankreich zu wenden:\n\n[[quote:1]]\n\n[[b]]Jahrelang hatte der König gehofft, die Türken würden den Kaiser beschäftigt halten; nun war er entsetzt, dass der Kaiser Frieden mit ihnen schließen könnte.[[/b]] Aus dem Mund des ältesten Freundes des Sultans in Europa war die Wendung „der Feind der Christenheit“ eine hübsche Note.\n\nDas französische Heer überquerte noch in derselben Woche den Rhein. Ludwig erwartete einen kurzen Krieg: ein paar Festungen nehmen, die deutschen Fürsten erschrecken und den zwanzigjährigen Waffenstillstand in einen dauerhaften Frieden verwandeln. Philippsburg, die große Festung des Reiches am Rhein, fiel nach einem Monat.\n\nDanach lief sehr wenig nach Plan. Da das französische Heer am Rhein beschäftigt war, stand Ludwigs hartnäckigstem Feind nichts mehr im Weg: Wilhelm von Oranien setzte im November 1688 von den Niederlanden nach England über und nahm Ludwigs Verbündetem Jakob II. den Thron. Im Mai 1689 schlossen der Kaiser und die Niederländer in Wien ein Bündnis; England trat bei, und bald auch Spanien und Savoyen. Man nannte es die Große Allianz.\n\n[[b]]Ludwig hatte einen kurzen Krieg mit den Deutschen gewollt. Er bekam einen langen mit halb Europa.[[/b]] Er sollte neun Jahre dauern.\n\nDa die Pfalz nicht zu halten war, beschlossen die Franzosen, dass auch sonst niemand sie nutzen sollte. Der Kriegsminister Louvois befahl, das Land zu verwüsten. Über Winter und Frühjahr 1689 sprengten französische Truppen das Heidelberger Schloss, genau das Schloss, das Friedrich 1619 verlassen hatte, um [[link:a-new-king-from-the-rhine-1619]]König in Prag[[/link]] zu werden, brannten Mannheim nieder, dann Speyer, Worms und Hunderte Dörfer. In der Pfalz, so erzählt man, war der Name eines der französischen Befehlshaber, Mélac, noch lange danach ein beliebter Hundename.\n\nAll das geschah in Liselottes Namen. Im März 1689 schrieb sie ihrer Tante Sophie von Hannover:\n\n[[quote:2]]\n\nDie Brände am Rhein jagten dem ganzen Reich Angst ein. In deutschen Flugblättern bedeutete „Franzose“ bald ungefähr dasselbe wie „Mordbrenner“. Gerüchte besagten, französische Agenten, als Bettler, Pilger oder abgedankte Soldaten verkleidet, zögen mit Zündschnüren im Sack durchs Land und steckten Städte in Brand. Im Frühjahr 1689 gingen auch in Böhmen Flugblätter um, die vor französischen Brandstiftern warnten.\n\nPrag lag weit weg vom Rhein. Zumindest schien es so."
     },
     "quotes": [
       {
         "text": {
           "en": "Those who examine without passion, and with no other interest than the public good, the conduct His Majesty has followed from the beginning of the war in Hungary until now will have just reason to be astonished that, having always been well informed of the design the Emperor has long formed to attack France as soon as he has made peace with the Turks, His Majesty should have put off forestalling him until now.",
           "cz": "Ti, kdo bez vášně a bez jiného zájmu než obecného dobra posoudí jednání, jakého se Jeho Veličenstvo drželo od počátku uherské války až dodnes, budou mít spravedlivý důvod se divit, že ačkoli bylo vždy dobře zpraveno o záměru, který císař dávno pojal, totiž napadnout Francii, jakmile uzavře mír s Turky, odkládalo Jeho Veličenstvo až do této chvíle, aby ho předešlo.",
-          "zh": "凡是不带偏见、除公益之外别无私心地审视陛下自匈牙利战争开始以来所作所为的人，都有正当的理由感到惊讶：陛下早已清楚，皇帝蓄谋已久，一俟与土耳其人讲和，便要进攻法国；而陛下竟一直拖到此刻，才先发制人。"
+          "zh": "凡是不带偏见、除公益之外别无私心地审视陛下自匈牙利战争开始以来所作所为的人，都有正当的理由感到惊讶：陛下早已清楚，皇帝蓄谋已久，一俟与土耳其人讲和，便要进攻法国；而陛下竟一直拖到此刻，才先发制人。",
+          "de": "Wer ohne Leidenschaft und ohne anderes Interesse als das öffentliche Wohl das Verhalten betrachtet, das Seine Majestät vom Beginn des Krieges in Ungarn bis heute befolgt hat, wird mit Recht erstaunt sein, dass Seine Majestät, stets wohl unterrichtet von dem Plan, den der Kaiser seit Langem gefasst hat, Frankreich anzugreifen, sobald er mit den Türken Frieden geschlossen hat, es bis jetzt aufgeschoben hat, ihm zuvorzukommen."
         },
         "attribution": {
           "en": "Louis XIV, Memorandum of the reasons that have obliged the King to take up arms again, Versailles, 24 September 1688",
           "cz": "Ludvík XIV., Memorandum o důvodech, které krále přiměly znovu se chopit zbraní, Versailles, 24. září 1688",
-          "zh": "路易十四，《国王不得不重新拿起武器的理由》，凡尔赛，1688年9月24日"
+          "zh": "路易十四，《国王不得不重新拿起武器的理由》，凡尔赛，1688年9月24日",
+          "de": "Ludwig XIV., Denkschrift über die Gründe, die den König gezwungen haben, wieder zu den Waffen zu greifen, Versailles, 24. September 1688"
         }
       },
       {
         "text": {
           "en": "This Elector has redoubled his efforts to oblige the court of Vienna to make peace with the Turks and carry the war to the Rhine… to conclude as soon as possible an accommodation with the Enemy of Christendom, in order to attack France.",
           "cz": "Tento kurfiřt zdvojnásobil úsilí, aby přiměl vídeňský dvůr uzavřít mír s Turky a přenést válku k Rýnu… co nejdříve se dohodnout s nepřítelem křesťanstva, aby mohl napadnout Francii.",
-          "zh": "这位选帝侯加倍卖力，要逼维也纳宫廷同土耳其人讲和，把战火引向莱茵河……尽快同基督教世界的敌人达成和解，以便进攻法国。"
+          "zh": "这位选帝侯加倍卖力，要逼维也纳宫廷同土耳其人讲和，把战火引向莱茵河……尽快同基督教世界的敌人达成和解，以便进攻法国。",
+          "de": "Dieser Kurfürst hat seine Bemühungen verdoppelt, den Wiener Hof zu bewegen, mit den Türken Frieden zu schließen und den Krieg an den Rhein zu tragen… so bald wie möglich einen Ausgleich mit dem Feind der Christenheit zu schließen, um Frankreich anzugreifen."
         },
         "attribution": {
           "en": "The same memorandum, on the Elector Palatine",
           "cz": "Totéž memorandum o falckém kurfiřtovi",
-          "zh": "同一份文件，说的是普法尔茨选帝侯"
+          "zh": "同一份文件，说的是普法尔茨选帝侯",
+          "de": "Dieselbe Denkschrift, über den Kurfürsten von der Pfalz"
         }
       },
       {
         "text": {
           "en": "Even if it should cost me my life, I cannot help grieving and weeping that I am, so to speak, my fatherland's ruin… Every night, as soon as I drop off to sleep, I seem to be in Heidelberg or in Mannheim, seeing all the devastation; then I start up in my sleep and cannot fall asleep again for two whole hours.",
           "cz": "I kdyby mě to mělo stát život, nemohu přestat litovat a plakat, že jsem takříkajíc zkázou své vlasti… Každou noc, jakmile trochu usnu, zdá se mi, že jsem v Heidelbergu nebo v Mannheimu a vidím všechnu tu zkázu; pak se ve spánku vymrštím a celé dvě hodiny nemohu znovu usnout.",
-          "zh": "哪怕要为此搭上性命，我也忍不住要惋惜、要哭：可以说，我就是我故乡的祸根……每天夜里，我刚一合眼，就仿佛到了海德堡或者曼海姆，看见那满目疮痍；然后我在梦里惊醒，整整两个钟头再也睡不着。"
+          "zh": "哪怕要为此搭上性命，我也忍不住要惋惜、要哭：可以说，我就是我故乡的祸根……每天夜里，我刚一合眼，就仿佛到了海德堡或者曼海姆，看见那满目疮痍；然后我在梦里惊醒，整整两个钟头再也睡不着。",
+          "de": "Und sollte es mir auch das Leben kosten, so kann ich doch nicht lassen, zu bedauern und zu beweinen, dass ich sozusagen meines Vaterlands Untergang bin… Alle Nacht, sobald ich ein wenig einschlafe, deucht mich, ich sei zu Heidelberg oder zu Mannheim und sehe all die Verwüstung; dann fahre ich im Schlaf auf und kann ganzer zwei Stunden nicht wieder einschlafen."
         },
         "attribution": {
           "en": "Liselotte (Elisabeth Charlotte of the Palatinate) to Sophie of Hanover, 20 March 1689",
           "cz": "Liselotte (Alžběta Šarlota Falcká) Žofii Hannoverské, 20. března 1689",
-          "zh": "莉泽洛特（普法尔茨的伊丽莎白·夏洛特）致汉诺威的索菲，1689年3月20日"
+          "zh": "莉泽洛特（普法尔茨的伊丽莎白·夏洛特）致汉诺威的索菲，1689年3月20日",
+          "de": "Liselotte (Elisabeth Charlotte von der Pfalz) an Sophie von Hannover, 20. März 1689 (im Original deutsch, leicht modernisiert)"
         }
       }
     ],
@@ -35626,7 +35803,8 @@ export const historyEvents = [
           "description": {
             "en": "Louis XIV's memorandum of 24 September 1688, the original French print, digitised at the Internet Archive",
             "cz": "Memorandum Ludvíka XIV. z 24. září 1688, původní francouzský tisk, digitalizovaný v Internet Archive",
-            "zh": "路易十四1688年9月24日宣言的法文原版印本，互联网档案馆的数字化版本"
+            "zh": "路易十四1688年9月24日宣言的法文原版印本，互联网档案馆的数字化版本",
+            "de": "Ludwigs XIV. Denkschrift vom 24. September 1688, der französische Originaldruck, digitalisiert im Internet Archive"
           },
           "url": "https://archive.org/details/memoiredesraison00fran"
         }
@@ -35639,7 +35817,8 @@ export const historyEvents = [
       {
         "en": "Prague's Old Town in the hot, dry spring of 1689: townspeople crowd round a news-sheet from the Rhine in front of St James, still Gothic and wrapped in scaffolding. Most look anxious, and the paper conjures up a giant Louis XIV setting the Palatinate alight; a few laugh that the French will never get this far, two only grumble about the heat, and beside a doorway hangs an empty fire bucket.",
         "cz": "Staré Město pražské na horkém a suchém jaře 1689: před kostelem sv. Jakuba, ještě gotickým a obestavěným lešením, se lidé tlačí kolem novin z Porýní. Většina se tváří ustaraně a noviny jim vykouzlí obřího Ludvíka XIV., jak zapaluje Falc; pár jich se směje, že sem Francouzi nikdy nedojdou, dva si jen stěžují na vedro a u dveří visí prázdné hasičské vědro.",
-        "zh": "1689年那个又热又干的春天，布拉格老城：圣雅各伯教堂还是哥特式的，搭满了脚手架。教堂前，市民们围着一份从莱茵河那边传来的报纸。大多数人一脸慌张，报纸让他们想到巨人一样的路易十四在普法尔茨到处放火；有几个人笑着说法国人绝不会打到这儿来，还有两个只顾着抱怨天热；门边挂着一只空空的救火水桶。"
+        "zh": "1689年那个又热又干的春天，布拉格老城：圣雅各伯教堂还是哥特式的，搭满了脚手架。教堂前，市民们围着一份从莱茵河那边传来的报纸。大多数人一脸慌张，报纸让他们想到巨人一样的路易十四在普法尔茨到处放火；有几个人笑着说法国人绝不会打到这儿来，还有两个只顾着抱怨天热；门边挂着一只空空的救火水桶。",
+        "de": "Die Prager Altstadt im heißen, trockenen Frühjahr 1689: Bürger drängen sich vor der noch gotischen, eingerüsteten Jakobskirche um ein Flugblatt vom Rhein. Die meisten schauen besorgt, und das Blatt beschwört einen riesigen Ludwig XIV. herauf, der die Pfalz in Brand steckt; ein paar lachen, die Franzosen kämen nie so weit, zwei schimpfen nur über die Hitze, und neben einer Tür hängt ein leerer Feuereimer."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nine_Years%27_War"
@@ -35664,34 +35843,40 @@ export const historyEvents = [
     "year": {
       "en": "1689–1697",
       "cz": "1689–1697",
-      "zh": "1689年－1697年"
+      "zh": "1689年－1697年",
+      "de": "1689–1697"
     },
     "title": {
       "en": "Nine Years, Back to Square One",
       "cz": "Devět let a zase na začátku",
-      "zh": "打了九年，回到原点"
+      "zh": "打了九年，回到原点",
+      "de": "Neun Jahre, zurück auf Los"
     },
     "hookLine": {
       "en": "For nine years the French won most of the battles. Then they handed back almost everything they had taken.",
       "cz": "Devět let Francouzi vyhrávali většinu bitev. Pak skoro všechno, co dobyli, zase vrátili.",
-      "zh": "九年里，法国人赢了大多数仗；到头来，占下的地方差不多全还了回去。"
+      "zh": "九年里，法国人赢了大多数仗；到头来，占下的地方差不多全还了回去。",
+      "de": "Neun Jahre lang gewannen die Franzosen die meisten Schlachten. Dann gaben sie fast alles zurück, was sie genommen hatten."
     },
     "summary": {
       "en": "Louis XIV had expected a short war. Instead it spread from the Rhine to the Netherlands, to Italy, to Catalonia, to Ireland, out to sea and all the way to the colonies of North America.\n\nOn the battlefield the French actually won a good deal. Marshal Luxembourg beat the allies at Fleurus, at Steenkerque and at Neerwinden, and sent so many captured banners to hang in Notre-Dame that Paris called him \"the upholsterer of Notre-Dame\". But no victory led anywhere. The enemy fell back, filled its ranks and came again the next year.\n\nMost of the war was fought around fortresses. In 1692 the French took Namur in the Spanish Netherlands, with the king himself watching the siege; in 1695 William of Orange took it back. In 1693 the French marched into Heidelberg again, blew up what was left of the castle and burned the town.\n\nWhat wore everyone down in the end was money. In 1693 and 1694 France was struck by a terrible famine, which is reckoned to have killed some 1.3 million people. England and the Dutch were sinking into debt, and the emperor's purse had been empty from the start. [[b]]In the end nobody could win, and nobody could afford to go on.[[/b]]\n\nThe first ally to leave was Savoy. In 1696 its duke made a separate peace with France and got back Pinerolo, a fortress the French had held for sixty-five years.\n\nIn September and October 1697 the powers signed a peace at Rijswijk, near The Hague. Louis gave back almost everything he had taken: Lorraine to its duke, Freiburg, Breisach and Philippsburg to the Empire, Luxembourg and Catalonia to Spain. He also recognised William as King of England and dropped James II, who was living in exile in France.\n\nWhat Louis kept was, above all, Strasbourg, which he had swallowed back in 1681, before the war had even begun.\n\nAnd the Palatine inheritance the war had supposedly been about? The treaty handed it to the pope to decide. Liselotte's homeland had been burned to the ground for a promise of further talks. Only one clause made the Protestants truly angry: in the lands the French gave back, the Catholic parishes they had restored during the occupation were to stay.\n\n[[b]]Nine years, hundreds of thousands dead, and the map of Europe looked much as it had before.[[/b]]\n\nThere was another reason everyone was in such a hurry, though nobody said it out loud. King Charles II of Spain had no children, and his health was getting worse by the month. When he died, who would get the Spanish empire? Every power wanted its hands free for that day.\n\nThe emperor, meanwhile, had something to show for the year. On 11 September 1697 his army crushed the Turks at Zenta in Hungary. Its commander was Prince Eugene of Savoy, born and raised in Paris, who as a young man had asked Louis XIV for a commission, been turned down flat, and gone to serve the emperor instead.\n\nEighteen years later, on his deathbed, Louis XIV gave his five-year-old great-grandson, the future Louis XV, a piece of advice:\n\n[[quote:0]]\n\nHe had learned it a little late.",
       "cz": "Ludvík XIV. čekal krátkou válku. Místo toho se rozlezla od Rýna do Nizozemí, do Itálie, do Katalánska, do Irska, na moře a až do kolonií v Severní Americe.\n\nNa bojišti Francouzi vlastně vyhrávali dost. Maršál Luxembourg porazil spojence u Fleurus, u Steenkerque i u Neerwindenu a poslal do Notre-Dame tolik ukořistěných praporů, že mu Paříž začala říkat „čalouník Notre-Dame“. Jenže žádné vítězství k ničemu nevedlo. Nepřítel ustoupil, doplnil řady a příští rok přišel znovu.\n\nVětšina války se točila kolem pevností. Roku 1692 dobyli Francouzi Namur ve Španělském Nizozemí a obléhání přihlížel sám král; roku 1695 ho Vilém Oranžský vzal zpátky. Roku 1693 vtrhli Francouzi znovu do Heidelbergu, vyhodili do povětří, co ze zámku ještě zbylo, a město vypálili.\n\nNakonec všechny zmohly peníze. Francii v letech 1693 a 1694 postihl strašlivý hladomor, který si podle odhadů vyžádal kolem 1,3 milionu životů. Anglie a Nizozemci se topili v dluzích a císařova pokladna byla prázdná od začátku. [[b]]Nakonec nemohl vyhrát nikdo a pokračovat si nemohl dovolit nikdo.[[/b]]\n\nPrvní odpadl spojenec Savojsko. Roku 1696 uzavřel jeho vévoda s Francií separátní mír a dostal zpátky Pinerolo, pevnost, kterou Francouzi drželi pětašedesát let.\n\nV září a říjnu 1697 podepsaly mocnosti mír v Rijswijku u Haagu. Ludvík vrátil skoro všechno, co dobyl: Lotrinsko jeho vévodovi, Freiburg, Breisach a Philippsburg říši, Lucembursko a Katalánsko Španělsku. Uznal také Viléma za anglického krále a přestal podporovat Jakuba II., který žil ve francouzském exilu.\n\nUdržel si hlavně Štrasburk, který spolkl už roku 1681, ještě než válka vůbec začala.\n\nA falcké dědictví, o které se válka údajně vedla? Smlouva ho svěřila k rozhodnutí papeži. Liselottina vlast lehla popelem a výsledkem byl slib dalších jednání. Jen jedna klauzule protestanty opravdu rozzlobila: v zemích, které Francouzi vraceli, měly zůstat katolické fary, které během okupace obnovili.\n\n[[b]]Devět let, statisíce mrtvých, a mapa Evropy vypadala skoro stejně jako předtím.[[/b]]\n\nVšichni spěchali ještě z jednoho důvodu, i když ho nikdo nahlas neřekl. Španělský král Karel II. neměl děti a jeho zdraví bylo měsíc od měsíce horší. Komu připadne španělská říše, až zemře? Každá mocnost si na ten den chtěla nechat volné ruce.\n\nCísař si z toho roku přece jen něco odnesl. Dne 11. září 1697 rozdrtilo jeho vojsko Turky u Zenty v Uhrách. Velel mu princ Evžen Savojský, narozený a vychovaný v Paříži, který jako mladík požádal Ludvíka XIV. o důstojnické místo, dostal rázné ne a šel sloužit císaři.\n\nO osmnáct let později, na smrtelné posteli, dal Ludvík XIV. svému pětiletému pravnukovi, budoucímu Ludvíku XV., radu:\n\n[[quote:0]]\n\nSám na ni přišel trochu pozdě.",
-      "zh": "路易十四原本以为，这会是一场速战。结果，仗从莱茵河打到了尼德兰，打到意大利、加泰罗尼亚和爱尔兰，打到海上，一直打到北美洲的殖民地。\n\n战场上，法国人其实赢得不少。卢森堡元帅在弗勒吕斯、斯滕凯尔克和内尔温登接连打败联军，缴来的敌旗一面面挂进巴黎圣母院，挂得巴黎人送了他一个外号：“圣母院的挂毯匠”。可是，哪一场胜仗都没有下文。对手退回去，补齐人马，第二年又来了。\n\n这场仗，大半是围着要塞打的。1692年，法军在国王亲自督阵下，拿下了西属尼德兰的那慕尔；1695年，奥兰治的威廉又把它夺了回去。1693年，法军再次开进海德堡，把城堡剩下的部分又炸了一遍，城也烧了。\n\n最后把各国拖垮的，是钱。1693年和1694年，法国闹了一场大饥荒，据估计死了一百三十万人左右。英国和荷兰背上了沉重的债，皇帝的钱袋则是从一开始就空的。[[b]]到了最后，谁也打不赢，谁也打不起了。[[/b]]\n\n联军里先走的是萨伏依。1696年，萨伏依公爵单独跟法国讲了和，换回了被法国人占了六十五年的要塞皮内罗洛。\n\n1697年9月到10月，各国在海牙附近的里斯维克签了和约。路易把这些年占来的地方差不多都吐了出来：洛林还给洛林公爵，弗赖堡、布赖萨赫和菲利普斯堡还给帝国，卢森堡和加泰罗尼亚还给西班牙。他还承认了威廉是英国国王，不再支持流亡在法国的詹姆斯二世。\n\n他留在手里的，主要是斯特拉斯堡。那是他早在1681年、仗还没开打的时候，就已经吞下的。\n\n那么，这场仗名义上要争的普法尔茨遗产呢？和约把它交给了教皇去裁决。莉泽洛特的家乡烧成了焦土，换来的是一句“以后再议”。倒是有一条让新教徒格外窝火：法国人交还的土地上，他们占领期间恢复的天主教堂区，一律照旧保留。\n\n[[b]]打了九年，死了几十万人，欧洲的地图看上去，跟开战前差不多。[[/b]]\n\n大家这么急着收手，还有一个谁也不明说的原因：西班牙国王卡洛斯二世没有孩子，身体又一个月不如一个月。他一死，偌大的西班牙帝国归谁？各国都想腾出手来，等着那一天。\n\n皇帝这一年倒是另有收获。1697年9月11日，皇帝的军队在匈牙利的森塔大败土耳其人。统兵的是萨伏依的欧根亲王。他在巴黎出生、在巴黎长大，年轻时求路易十四给他一个军职，被一口回绝，这才转投了皇帝。\n\n十八年后，路易十四躺在临终的床上，给五岁的曾孙、未来的路易十五留下了一句忠告：\n\n[[quote:0]]\n\n这个道理，他自己明白得晚了一点。"
+      "zh": "路易十四原本以为，这会是一场速战。结果，仗从莱茵河打到了尼德兰，打到意大利、加泰罗尼亚和爱尔兰，打到海上，一直打到北美洲的殖民地。\n\n战场上，法国人其实赢得不少。卢森堡元帅在弗勒吕斯、斯滕凯尔克和内尔温登接连打败联军，缴来的敌旗一面面挂进巴黎圣母院，挂得巴黎人送了他一个外号：“圣母院的挂毯匠”。可是，哪一场胜仗都没有下文。对手退回去，补齐人马，第二年又来了。\n\n这场仗，大半是围着要塞打的。1692年，法军在国王亲自督阵下，拿下了西属尼德兰的那慕尔；1695年，奥兰治的威廉又把它夺了回去。1693年，法军再次开进海德堡，把城堡剩下的部分又炸了一遍，城也烧了。\n\n最后把各国拖垮的，是钱。1693年和1694年，法国闹了一场大饥荒，据估计死了一百三十万人左右。英国和荷兰背上了沉重的债，皇帝的钱袋则是从一开始就空的。[[b]]到了最后，谁也打不赢，谁也打不起了。[[/b]]\n\n联军里先走的是萨伏依。1696年，萨伏依公爵单独跟法国讲了和，换回了被法国人占了六十五年的要塞皮内罗洛。\n\n1697年9月到10月，各国在海牙附近的里斯维克签了和约。路易把这些年占来的地方差不多都吐了出来：洛林还给洛林公爵，弗赖堡、布赖萨赫和菲利普斯堡还给帝国，卢森堡和加泰罗尼亚还给西班牙。他还承认了威廉是英国国王，不再支持流亡在法国的詹姆斯二世。\n\n他留在手里的，主要是斯特拉斯堡。那是他早在1681年、仗还没开打的时候，就已经吞下的。\n\n那么，这场仗名义上要争的普法尔茨遗产呢？和约把它交给了教皇去裁决。莉泽洛特的家乡烧成了焦土，换来的是一句“以后再议”。倒是有一条让新教徒格外窝火：法国人交还的土地上，他们占领期间恢复的天主教堂区，一律照旧保留。\n\n[[b]]打了九年，死了几十万人，欧洲的地图看上去，跟开战前差不多。[[/b]]\n\n大家这么急着收手，还有一个谁也不明说的原因：西班牙国王卡洛斯二世没有孩子，身体又一个月不如一个月。他一死，偌大的西班牙帝国归谁？各国都想腾出手来，等着那一天。\n\n皇帝这一年倒是另有收获。1697年9月11日，皇帝的军队在匈牙利的森塔大败土耳其人。统兵的是萨伏依的欧根亲王。他在巴黎出生、在巴黎长大，年轻时求路易十四给他一个军职，被一口回绝，这才转投了皇帝。\n\n十八年后，路易十四躺在临终的床上，给五岁的曾孙、未来的路易十五留下了一句忠告：\n\n[[quote:0]]\n\n这个道理，他自己明白得晚了一点。",
+      "de": "Ludwig XIV. hatte einen kurzen Krieg erwartet. Stattdessen breitete er sich vom Rhein in die Niederlande aus, nach Italien, nach Katalonien, nach Irland, aufs Meer hinaus und bis in die Kolonien Nordamerikas.\n\nAuf dem Schlachtfeld gewannen die Franzosen tatsächlich eine Menge. Marschall Luxembourg schlug die Verbündeten bei Fleurus, bei Steenkerke und bei Neerwinden und schickte so viele erbeutete Fahnen zum Aufhängen nach Notre-Dame, dass Paris ihn „den Tapezierer von Notre-Dame“ nannte. Doch kein Sieg führte irgendwohin. Der Feind wich zurück, füllte seine Reihen auf und kam im nächsten Jahr wieder.\n\nDer größte Teil des Krieges wurde um Festungen geführt. 1692 nahmen die Franzosen Namur in den Spanischen Niederlanden, der König sah der Belagerung selbst zu; 1695 nahm Wilhelm von Oranien es zurück. 1693 marschierten die Franzosen erneut in Heidelberg ein, sprengten, was vom Schloss übrig war, und brannten die Stadt nieder.\n\nWas am Ende alle zermürbte, war das Geld. 1693 und 1694 wurde Frankreich von einer schrecklichen Hungersnot heimgesucht, die rund 1,3 Millionen Menschen das Leben gekostet haben soll. England und die Niederländer versanken in Schulden, und die Kasse des Kaisers war von Anfang an leer gewesen. [[b]]Am Ende konnte niemand gewinnen, und niemand konnte es sich leisten weiterzumachen.[[/b]]\n\nAls erster Verbündeter stieg Savoyen aus. 1696 schloss sein Herzog einen Sonderfrieden mit Frankreich und bekam Pinerolo zurück, eine Festung, die die Franzosen fünfundsechzig Jahre lang gehalten hatten.\n\nIm September und Oktober 1697 unterzeichneten die Mächte in Rijswijk bei Den Haag einen Frieden. Ludwig gab fast alles zurück, was er genommen hatte: Lothringen an seinen Herzog, Freiburg, Breisach und Philippsburg an das Reich, Luxemburg und Katalonien an Spanien. Außerdem erkannte er Wilhelm als König von England an und ließ Jakob II. fallen, der in Frankreich im Exil lebte.\n\nWas Ludwig behielt, war vor allem Straßburg, das er schon 1681 geschluckt hatte, noch bevor der Krieg überhaupt begonnen hatte.\n\nUnd das pfälzische Erbe, um das es in dem Krieg angeblich gegangen war? Der Vertrag überließ die Entscheidung dem Papst. Liselottes Heimat war für das Versprechen weiterer Verhandlungen niedergebrannt worden. Nur eine Klausel machte die Protestanten wirklich wütend: In den Gebieten, die die Franzosen zurückgaben, sollten die katholischen Pfarreien, die sie während der Besatzung wiederhergestellt hatten, bestehen bleiben.\n\n[[b]]Neun Jahre, Hunderttausende Tote, und die Landkarte Europas sah ziemlich genauso aus wie vorher.[[/b]]\n\nEs gab noch einen Grund, warum es alle so eilig hatten, auch wenn ihn niemand laut aussprach. König Karl II. von Spanien hatte keine Kinder, und seine Gesundheit wurde von Monat zu Monat schlechter. Wenn er starb, wer würde das spanische Weltreich bekommen? Jede Macht wollte für diesen Tag die Hände frei haben.\n\nDer Kaiser hatte unterdessen etwas vorzuweisen. Am 11. September 1697 zerschlug sein Heer die Türken bei Zenta in Ungarn. Sein Befehlshaber war Prinz Eugen von Savoyen, in Paris geboren und aufgewachsen, der als junger Mann Ludwig XIV. um ein Offizierspatent gebeten hatte, glatt abgewiesen worden war und stattdessen in die Dienste des Kaisers getreten war.\n\nAchtzehn Jahre später, auf dem Sterbebett, gab Ludwig XIV. seinem fünfjährigen Urenkel, dem künftigen Ludwig XV., einen Rat:\n\n[[quote:0]]\n\nEr hatte es ein wenig spät gelernt."
     },
     "quotes": [
       {
         "text": {
           "en": "My child, you are going to be a great king… You must avoid war as much as you can: it is the ruin of the peoples. Do not follow the bad example I have given you in this. I have often undertaken war too lightly, and kept it up out of vanity.",
           "cz": "Dítě moje, budete velkým králem… Vyhýbejte se válce, jak jen budete moci: je zkázou národů. Nenásledujte v tom můj špatný příklad. Často jsem začínal válku příliš lehkomyslně a vedl ji z ješitnosti.",
-          "zh": "孩子，你将会是一位伟大的国王……你要尽可能地避免战争：战争是百姓的灾难。在这件事上，不要学我的坏榜样。我常常太轻率地开战，又出于虚荣把仗打下去。"
+          "zh": "孩子，你将会是一位伟大的国王……你要尽可能地避免战争：战争是百姓的灾难。在这件事上，不要学我的坏榜样。我常常太轻率地开战，又出于虚荣把仗打下去。",
+          "de": "Mein Kind, du wirst ein großer König werden… Den Krieg musst du meiden, so sehr du kannst: Er ist der Ruin der Völker. Folge darin nicht dem schlechten Beispiel, das ich dir gegeben habe. Ich habe oft zu leichtfertig Krieg begonnen und ihn aus Eitelkeit fortgeführt."
         },
         "attribution": {
           "en": "Louis XIV to the future Louis XV, 26 August 1715, as recorded by the Marquis de Dangeau",
           "cz": "Ludvík XIV. budoucímu Ludvíku XV., 26. srpna 1715, podle zápisu markýze de Dangeau",
-          "zh": "路易十四对未来的路易十五所说，1715年8月26日，据当若侯爵的记录"
+          "zh": "路易十四对未来的路易十五所说，1715年8月26日，据当若侯爵的记录",
+          "de": "Ludwig XIV. an den künftigen Ludwig XV., 26. August 1715, aufgezeichnet vom Marquis de Dangeau"
         }
       }
     ],
@@ -35724,94 +35909,110 @@ export const historyEvents = [
     "year": {
       "en": "1689",
       "cz": "1689",
-      "zh": "1689年"
+      "zh": "1689年",
+      "de": "1689"
     },
     "title": {
       "en": "The “French” Fire",
       "cz": "„Francouzský“ požár",
-      "zh": "“法国人”放的火"
+      "zh": "“法国人”放的火",
+      "de": "Der „französische“ Brand"
     },
     "hookLine": {
       "en": "In a single day and night, seven hundred houses burned. Prague said the French had done it. It caught its fire-raisers and burned them. Who really started the fire, no one has proven to this day.",
       "cz": "Za jediný den a noc shořelo sedm set domů. Praha říkala, že to udělali Francouzi. Chytila své žháře a upálila je. Kdo oheň doopravdy založil, nikdo dodnes neprokázal.",
-      "zh": "一天一夜，七百栋房子烧成了灰。布拉格人说是法国人干的，抓了纵火犯，把他们烧死了。火到底是谁放的，至今也没有人能证明。"
+      "zh": "一天一夜，七百栋房子烧成了灰。布拉格人说是法国人干的，抓了纵火犯，把他们烧死了。火到底是谁放的，至今也没有人能证明。",
+      "de": "In einem einzigen Tag und einer Nacht brannten siebenhundert Häuser. Prag sagte, die Franzosen seien es gewesen. Es fing seine Brandstifter und verbrannte sie. Wer das Feuer wirklich gelegt hat, ist bis heute nicht bewiesen."
     },
     "summary": {
       "en": "Tuesday, 21 June 1689. The spring had been hot and dry, and that afternoon there was hardly a breath of wind.\n\nBetween one and two o'clock smoke began to pour from the Black Eagle, a corner house with an inn in Kaprova Street in the Old Town, opposite the little parish church of St Valentine and a few steps from the Jewish Town. The church's cantor, sexton and bell-ringer, Petr Doubrava, ran inside and began to ring the great bell. One after another the bells of the neighbouring churches and of the Old Town Hall tower took up the alarm.\n\nAmong those who came running was a young priest of the Knights of the Cross, Jan František Beckovský. Years later he wrote it all down in his chronicle of Bohemia:\n\n[[quote:0]]\n\nAt first it looked as though it might be held. Then the wind got up. It carried the flames across Kaprova Street to a carpenter's house on the opposite corner, and from there into the Jewish Town.\n\nThe Jewish Town was the most crowded corner of Prague: narrow lanes, houses built mostly of wood, wall pressed against wall. It burned in no time. All 318 Jewish houses and ten synagogues went up in flames. Many people fled with their most precious belongings into the largest synagogue, which stood by the cemetery and was built of stone; there, they thought, they would be safe. Beckovský watched it in the night:\n\n[[quote:1]]\n\nBetween 150 and 174 Jews died in the fire, most of them under that vault. The Christian dead were counted in dozens.\n\n[[b]]They had run into the stone building because it was the safest place they knew. It became their grave.[[/b]]\n\nThe wind drove the fire on through the Old Town. The church of the Holy Spirit burned. Most of the convent of the Poor Clares at St Agnes was turned to ash and its bells melted in the tower, so that, as Beckovský put it, the poor nuns were made poorer still. St Castulus was badly damaged, and the meat stalls and the whole of broad Dlouhá Street burned.\n\nWorst of all was St James. The Minorite friars had just set about cleaning and repainting their great Gothic church, the tallest in the Old Town, and it stood wrapped in tall wooden scaffolding, inside and out. The scaffolding caught. The organ, the pulpit, the confessionals, the pews and the choir lofts all burned; the six bells in its two towers melted; then the high vault and the gable came crashing down.\n\n[[quote:2]]\n\nFrom the Old Town the fire crossed into the New Town and burned the streets of the carpenters and the cloth-makers, the fishponds, the New Mills and their waterworks, everything down to the Vltava, the parishes of St Peter and St Clement. Only because the wind blew towards the river was the rest of the New Town spared. Beckovský walked through all of it that night, alone, and again the next morning.\n\nIt burned for a whole day and a night. When it was over, more than seven hundred houses had been lost, 318 of them in the Jewish Town alone, along with six churches and monasteries, ten synagogues and the New Town's mills. Thousands of people were left without a roof over their heads.\n\n[[b]]Streets that had stood for centuries were gone in a single night. Where they had been, blackened walls and chimneys stood in the ash.[[/b]]\n\nWho had done it? Prague had been on edge all year. Ever since the [[link:the-sun-king-and-the-grand-alliance-1688]]fires on the Rhine[[/link]], everyone knew that the French sent out fire-raisers. Even so, Beckovský admits that not everyone believed it at first:\n\n[[quote:3]]\n\nA week after the fire a Frenchman from near Lyon, Benedikt Durez, confessed under torture and was executed on 29 June. On 1 July the Bohemian Court of Appeal wrote to the emperor that Prague had, beyond any doubt, been set alight by the French.\n\nIn July peasants in a village near Protivín, in South Bohemia, stopped a stranger who had come to buy bread. He was a former herdsman of about thirty, Vavřinec Procházka. They took him to the castle, and what happened there he described himself:\n\n[[quote:4]]\n\nAt Písek, before the full town council, he told his tale. He had been a soldier at [[link:the-sun-king-and-the-grand-alliance-1688]]Philippsburg[[/link]] and was taken prisoner when the French captured it. With thirty others he swore to burn Prague, for twenty guilders each. Their captain carried a letter calling on Prague to surrender; when the people of Prague burned it on the Old Town Square, the men threw their grenades onto the roofs:\n\n[[quote:5]]\n\nThere were a hundred and fifty of them in all, he said, dressed as beggars, as women, as priests. One of his comrades could stop the village dogs barking by holding two straws crossed in his hand and muttering a spell. Procházka was sentenced to die by fire: half-strangled first, then burned alive. Other supposed fire-raisers went to the scaffold too.\n\nFor three hundred years Prague told the story of the French fire. But Procházka's tale was full of holes, and he kept changing it. The historian Jana Pažoutová, who has studied the trial, is convinced that the fire began through carelessness, in a hot, dry summer, in a city full of wooden lofts. [[b]]Whether anyone set the fire at all has never been proven.[[/b]]\n\nFor the Jews of Prague the disaster did not end when the flames died down. The Old Town council saw its chance: the Jewish Town should be moved out of the city, or at least walled in and locked every night, and the number of Jews cut down, the rest sent abroad. An imperial commission measured and planned. But the New Town refused to take the Jews in, the treasury did not want to lose their taxes, and in the end, as Beckovský notes with some irritation, nothing came of it. In the end the Jewish Town was rebuilt where it had always stood, along its old lanes.\n\nThe ashes had hardly cooled before the friars at St James were clearing away the rubble, ready to start again.\n\nTen weeks after the fire, on 1 September 1689, the wife of a Prague builder, Christoph Dientzenhofer, gave birth to a son. They named him Kilián Ignác.\n\n[[b]]The old Prague had burned. The man who would build much of the new one had just been born.[[/b]]\n\nOut with the old, in with the new.",
       "cz": "Úterý 21. června 1689. Jaro bylo horké a suché a to odpoledne skoro nefoukal vítr.\n\nMezi jednou a druhou hodinou se začal valit kouř z domu U Černého orla, nárožního domu s hostincem v Kaprově ulici na Starém Městě, naproti malému farnímu kostelu sv. Valentina a pár kroků od Židovského Města. Kostelní kantor, kostelník a zvoník Petr Doubrava vběhl do kostela a začal zvonit velkým zvonem na poplach. Jeden po druhém se přidávaly zvony okolních kostelů i věž staroměstské radnice.\n\nMezi těmi, kdo přiběhli, byl mladý kněz řádu křižovníků Jan František Beckovský. O léta později to všechno zapsal do své kroniky:\n\n[[quote:0]]\n\nZprvu to vypadalo, že se oheň podaří udržet. Pak se zvedl vítr. Přenesl plameny přes Kaprovu ulici na truhlářův dům na protějším rohu a odtud do Židovského Města.\n\nŽidovské Město bylo nejstísněnějším koutem Prahy: úzké uličky, domy většinou ze dřeva, zeď na zdi. Shořelo v krátkém čase. Lehlo popelem všech 318 židovských domů a deset synagog. Mnoho lidí se se svými nejcennějšími věcmi uchýlilo do největší synagogy, která stála u hřbitova a byla zděná; tam, mysleli si, budou v bezpečí. Beckovský se na to v noci díval:\n\n[[quote:1]]\n\nV ohni zahynulo 150 až 174 Židů, většina z nich pod tou klenbou. Mrtvých křesťanů se počítalo na desítky.\n\n[[b]]Utekli do zděné stavby, protože to bylo nejbezpečnější místo, jaké znali. Stala se jejich hrobem.[[/b]]\n\nVítr hnal oheň dál Starým Městem. Shořel kostel sv. Ducha. Velkou část kláštera klarisek u sv. Anežky obrátil v popel a zvony se ve věži slily, takže, jak píše Beckovský, chudobné panny byly uvedeny do ještě větší chudoby. Velkou škodu utrpěl kostel sv. Haštala a shořely masné krámy i celá široká Dlouhá třída.\n\nNejhůř dopadl sv. Jakub. Minorité se právě pustili do čištění a obílení svého velkého gotického kostela, nejvyššího na Starém Městě, a ten stál obklopený vysokým dřevěným lešením zvenku i zevnitř. Lešení chytlo. Shořely varhany, kazatelna, zpovědnice, lavice i kruchty; šest zvonů ve dvou věžích se slilo; pak se zřítila vysoká klenba i štít.\n\n[[quote:2]]\n\nZe Starého Města přeskočil oheň na Nové Město a spálil Truhlářskou i Soukenickou ulici, rybníky, Nové mlýny i jejich vodárnu, všechno až k Vltavě, farnosti sv. Petra a sv. Klimenta. Jen proto, že vítr foukal k řece, zbytek Nového Města ušetřil. Beckovský to všechno tu noc sám prošel a druhý den ráno znovu.\n\nHořelo celý den a celou noc. Když bylo po všem, bylo pryč přes sedm set domů, z toho 318 jen v Židovském Městě, k tomu šest kostelů a klášterů, deset synagog a novoměstské mlýny. Tisíce lidí zůstaly bez střechy nad hlavou.\n\n[[b]]Ulice, které stály celá staletí, zmizely za jedinou noc. Kde bývaly, trčely z popela začouzené zdi a komíny.[[/b]]\n\nKdo to udělal? Praha byla celý rok jako na trní. Od [[link:the-sun-king-and-the-grand-alliance-1688]]požárů na Rýně[[/link]] všichni věděli, že Francouzi rozesílají žháře. Přesto Beckovský přiznává, že zprvu tomu nevěřil každý:\n\n[[quote:3]]\n\nTýden po požáru se pod mučením přiznal Francouz z okolí Lyonu Benedikt Durez a 29. června byl popraven. Dne 1. července napsal český apelační soud císaři, že Prahu bez jakékoli pochybnosti zapálili Francouzi.\n\nV červenci zastavili sedláci ve vsi u Protivína v jižních Čechách cizince, který si přišel koupit chléb. Byl to bývalý pastýř, asi třicetiletý Vavřinec Procházka. Odvedli ho na zámek, a co se tam dělo, popsal sám:\n\n[[quote:4]]\n\nV Písku před plnou městskou radou vyprávěl svůj příběh. Byl prý vojákem ve [[link:the-sun-king-and-the-grand-alliance-1688]]Philippsburgu[[/link]] a padl do zajetí, když ho Francouzi dobyli. S třiceti dalšími přísahal, že za dvacet zlatých na hlavu vypálí Prahu. Jejich hejtman nesl dopis, který vyzýval Prahu, aby se vzdala; když ho Pražané spálili na Staroměstském náměstí, muži začali házet granáty na střechy:\n\n[[quote:5]]\n\nBylo jich prý dohromady sto padesát, převlečených za žebráky, za ženy, za kněze. Jeden z jeho kamarádů prý uměl zarazit štěkot vesnických psů tím, že držel v ruce dvě stébla slámy do kříže a mumlal nějaká slova. Procházku odsoudili k smrti ohněm: nejdřív ho přiškrtili, pak upálili zaživa. Na popraviště šli i další údajní žháři.\n\nTři sta let si Praha vyprávěla o francouzském požáru. Jenže Procházkův příběh byl plný děr a on ho stále měnil. Historička Jana Pažoutová, která proces zkoumala, je přesvědčena, že požár vznikl z nedbalosti, v horkém a suchém létě, ve městě plném dřevěných krovů. [[b]]Jestli vůbec někdo oheň založil, se nikdy neprokázalo.[[/b]]\n\nPro pražské Židy neštěstí neskončilo, když plameny dohasly. Staroměstská rada v tom uviděla příležitost: Židovské Město se má přestěhovat ven z města, nebo aspoň obehnat zdí a každou noc zamykat, a Židů má ubýt, ostatní ať odejdou do ciziny. Císařská komise měřila a plánovala. Jenže Nové Město Židy přijmout odmítlo, komora nechtěla přijít o jejich daně, a nakonec, jak s jistou nelibostí poznamenává Beckovský, z toho nic nebylo. Židovské Město se nakonec znovu postavilo tam, kde stálo vždycky, podél starých uliček.\n\nPopel ještě ani nevychladl a minorité u sv. Jakuba už odklízeli sutiny, aby mohli začít znovu.\n\nDeset týdnů po požáru, 1. září 1689, porodila manželka pražského stavitele Kryštofa Dientzenhofera syna. Dali mu jméno Kilián Ignác.\n\n[[b]]Stará Praha shořela. Muž, který postaví velkou část té nové, se právě narodil.[[/b]]\n\nStaré musí odejít, aby mohlo přijít nové.",
-      "zh": "1689年6月21日，星期二。这年春天又热又干，那天下午几乎一丝风也没有。\n\n下午一两点钟，老城卡普罗娃街上的“黑鹰”冒起了浓烟。那是一栋开着酒馆的转角房子，对面是圣瓦伦丁小教区教堂，离犹太城只有几步路。教堂的领唱、司事兼敲钟人彼得·多乌布拉瓦冲进教堂，敲起了大钟报警。附近教堂的钟，还有老城市政厅塔楼上的钟，一个接一个响了起来。\n\n跑来救火的人里，有一位十字骑士团的年轻神父，扬·弗朗齐谢克·贝茨科夫斯基。多年以后，他把这一切写进了自己的编年史：\n\n[[quote:0]]\n\n一开始，看上去火还压得住。然后，起风了。风把火苗吹过卡普罗娃街，扑到对面街角一个木匠家里，又从那里烧进了犹太城。\n\n犹太城是布拉格最拥挤的角落：巷子窄，房子大多是木头搭的，一家挨着一家。它没多久就烧光了：犹太人的三百一十八栋房子、十座犹太会堂，全都烧了。许多人带着最值钱的东西，躲进了墓地旁边那座最大的会堂。那是石头砌的，他们以为躲在里面就安全了。贝茨科夫斯基在夜里看着它：\n\n[[quote:1]]\n\n大火中死了一百五十到一百七十四名犹太人，大多死在那片拱顶底下。基督徒的死者，以几十计。\n\n[[b]]他们躲进那座石头房子，因为那是他们知道的最安全的地方。结果，那里成了他们的坟墓。[[/b]]\n\n风推着火，继续往老城里烧。圣灵教堂烧了。圣阿格尼丝的克拉拉修女院大半化成了灰，钟楼里的钟也熔了，照贝茨科夫斯基的说法，本来就清贫的修女们，这下更穷了。圣哈什塔尔教堂损失惨重，肉铺和整条宽阔的长街都烧了。\n\n最惨的是圣雅各伯教堂。方济各住院会的修士们刚刚动手清洗、粉刷他们那座高大的哥特式教堂，它是老城最高的教堂，里里外外都搭满了高高的木头脚手架。脚手架着了。管风琴、讲道台、告解亭、长椅、唱诗楼，全都烧了；两座钟楼里的六口钟熔成了一团；接着，高高的拱顶和山墙轰然塌了下来。\n\n[[quote:2]]\n\n火从老城烧进了新城，烧掉了木匠街和织布匠街、鱼塘、新磨坊和磨坊旁的水站，一直烧到伏尔塔瓦河边，烧掉了圣彼得和圣克莱门特两个教区。只因为风是朝河那边吹的，新城其余的地方才逃过一劫。那天夜里，贝茨科夫斯基一个人把这些地方走了个遍，第二天早上又走了一遍。\n\n大火烧了整整一天一夜。等它烧完，七百多栋房子没了，光犹太城就有三百一十八栋；还有六座教堂和修道院、十座犹太会堂、新城的磨坊。几千人没了栖身之所。\n\n[[b]]立了几百年的街道，一夜之间就没了。原先是街的地方，只剩下熏黑的断墙和烟囱，立在灰烬里。[[/b]]\n\n是谁干的？这一年，布拉格本来就提心吊胆。自从[[link:the-sun-king-and-the-grand-alliance-1688]]莱茵河上的大火[[/link]]之后，人人都知道法国人在到处派纵火犯。即便这样，贝茨科夫斯基也承认，起先并不是人人都信：\n\n[[quote:3]]\n\n大火过后一个星期，一个来自里昂附近的法国人本笃·杜雷斯在严刑之下招了供，6月29日被处死。7月1日，波希米亚上诉法院写信给皇帝说：布拉格的火，毫无疑问是法国人放的。\n\n7月，南波希米亚普罗季温附近的一个村子里，农民拦下了一个来买面包的陌生人。他叫瓦夫日内茨·普罗哈兹卡，三十岁上下，以前是个放牲口的。农民把他押进了城堡，在那里发生了什么，他自己是这样说的：\n\n[[quote:4]]\n\n在皮塞克，当着全体市议员的面，他讲了一个故事：他原本是[[link:the-sun-king-and-the-grand-alliance-1688]]菲利普斯堡[[/link]]的兵，法国人攻下要塞时被俘了；他和另外三十个人发了誓，每人拿二十个金币，去烧布拉格。他们的队长带着一封信，要布拉格投降；布拉格人在老城广场上把信烧了，他们就往房顶上扔手榴弹：\n\n[[quote:5]]\n\n他说，他们一共有一百五十个人，有的扮成乞丐，有的扮成女人，有的扮成神父。他有个同伴，手里拿两根稻草摆成十字，嘴里念几句咒，村里的狗就不叫了。普罗哈兹卡被判了火刑：先勒个半死，再活活烧死。别的所谓纵火犯，也上了刑场。\n\n“法国人放的火”这个说法，布拉格人讲了三百年。可是普罗哈兹卡的故事漏洞百出，他自己的说法也一改再改。研究过这桩案子的历史学家帕若乌托娃认为，这场火是一时疏忽引起的：在一个又热又干的夏天，在一座满是木头阁楼的城市里。[[b]]到底有没有人放火，至今也没有人能证明。[[/b]]\n\n对布拉格的犹太人来说，火灭了，灾难却还没有完。老城议会觉得机会来了：要把犹太城迁出城外，至少也要用墙围起来，每天夜里上锁；还要减少犹太人的人数，剩下的赶到国外去。皇帝派来的委员会量了地，画了图。可是新城不肯接收犹太人，宫廷财政署也舍不得他们交的税，结果，照贝茨科夫斯基有点不满的说法，什么都没办成。犹太城最后还是在原地，沿着原来的巷子重建了起来。\n\n灰烬还没凉透，圣雅各伯教堂的修士们就已经在清理瓦砾，准备从头再来了。\n\n大火过后十个星期，1689年9月1日，布拉格建筑师克里斯托夫·丁岑霍费尔的妻子生下了一个儿子，取名基利安·伊格纳茨。\n\n[[b]]旧的布拉格烧掉了。将来盖起新布拉格一大半的人，刚刚出生。[[/b]]\n\n旧的不去，新的不来。"
+      "zh": "1689年6月21日，星期二。这年春天又热又干，那天下午几乎一丝风也没有。\n\n下午一两点钟，老城卡普罗娃街上的“黑鹰”冒起了浓烟。那是一栋开着酒馆的转角房子，对面是圣瓦伦丁小教区教堂，离犹太城只有几步路。教堂的领唱、司事兼敲钟人彼得·多乌布拉瓦冲进教堂，敲起了大钟报警。附近教堂的钟，还有老城市政厅塔楼上的钟，一个接一个响了起来。\n\n跑来救火的人里，有一位十字骑士团的年轻神父，扬·弗朗齐谢克·贝茨科夫斯基。多年以后，他把这一切写进了自己的编年史：\n\n[[quote:0]]\n\n一开始，看上去火还压得住。然后，起风了。风把火苗吹过卡普罗娃街，扑到对面街角一个木匠家里，又从那里烧进了犹太城。\n\n犹太城是布拉格最拥挤的角落：巷子窄，房子大多是木头搭的，一家挨着一家。它没多久就烧光了：犹太人的三百一十八栋房子、十座犹太会堂，全都烧了。许多人带着最值钱的东西，躲进了墓地旁边那座最大的会堂。那是石头砌的，他们以为躲在里面就安全了。贝茨科夫斯基在夜里看着它：\n\n[[quote:1]]\n\n大火中死了一百五十到一百七十四名犹太人，大多死在那片拱顶底下。基督徒的死者，以几十计。\n\n[[b]]他们躲进那座石头房子，因为那是他们知道的最安全的地方。结果，那里成了他们的坟墓。[[/b]]\n\n风推着火，继续往老城里烧。圣灵教堂烧了。圣阿格尼丝的克拉拉修女院大半化成了灰，钟楼里的钟也熔了，照贝茨科夫斯基的说法，本来就清贫的修女们，这下更穷了。圣哈什塔尔教堂损失惨重，肉铺和整条宽阔的长街都烧了。\n\n最惨的是圣雅各伯教堂。方济各住院会的修士们刚刚动手清洗、粉刷他们那座高大的哥特式教堂，它是老城最高的教堂，里里外外都搭满了高高的木头脚手架。脚手架着了。管风琴、讲道台、告解亭、长椅、唱诗楼，全都烧了；两座钟楼里的六口钟熔成了一团；接着，高高的拱顶和山墙轰然塌了下来。\n\n[[quote:2]]\n\n火从老城烧进了新城，烧掉了木匠街和织布匠街、鱼塘、新磨坊和磨坊旁的水站，一直烧到伏尔塔瓦河边，烧掉了圣彼得和圣克莱门特两个教区。只因为风是朝河那边吹的，新城其余的地方才逃过一劫。那天夜里，贝茨科夫斯基一个人把这些地方走了个遍，第二天早上又走了一遍。\n\n大火烧了整整一天一夜。等它烧完，七百多栋房子没了，光犹太城就有三百一十八栋；还有六座教堂和修道院、十座犹太会堂、新城的磨坊。几千人没了栖身之所。\n\n[[b]]立了几百年的街道，一夜之间就没了。原先是街的地方，只剩下熏黑的断墙和烟囱，立在灰烬里。[[/b]]\n\n是谁干的？这一年，布拉格本来就提心吊胆。自从[[link:the-sun-king-and-the-grand-alliance-1688]]莱茵河上的大火[[/link]]之后，人人都知道法国人在到处派纵火犯。即便这样，贝茨科夫斯基也承认，起先并不是人人都信：\n\n[[quote:3]]\n\n大火过后一个星期，一个来自里昂附近的法国人本笃·杜雷斯在严刑之下招了供，6月29日被处死。7月1日，波希米亚上诉法院写信给皇帝说：布拉格的火，毫无疑问是法国人放的。\n\n7月，南波希米亚普罗季温附近的一个村子里，农民拦下了一个来买面包的陌生人。他叫瓦夫日内茨·普罗哈兹卡，三十岁上下，以前是个放牲口的。农民把他押进了城堡，在那里发生了什么，他自己是这样说的：\n\n[[quote:4]]\n\n在皮塞克，当着全体市议员的面，他讲了一个故事：他原本是[[link:the-sun-king-and-the-grand-alliance-1688]]菲利普斯堡[[/link]]的兵，法国人攻下要塞时被俘了；他和另外三十个人发了誓，每人拿二十个金币，去烧布拉格。他们的队长带着一封信，要布拉格投降；布拉格人在老城广场上把信烧了，他们就往房顶上扔手榴弹：\n\n[[quote:5]]\n\n他说，他们一共有一百五十个人，有的扮成乞丐，有的扮成女人，有的扮成神父。他有个同伴，手里拿两根稻草摆成十字，嘴里念几句咒，村里的狗就不叫了。普罗哈兹卡被判了火刑：先勒个半死，再活活烧死。别的所谓纵火犯，也上了刑场。\n\n“法国人放的火”这个说法，布拉格人讲了三百年。可是普罗哈兹卡的故事漏洞百出，他自己的说法也一改再改。研究过这桩案子的历史学家帕若乌托娃认为，这场火是一时疏忽引起的：在一个又热又干的夏天，在一座满是木头阁楼的城市里。[[b]]到底有没有人放火，至今也没有人能证明。[[/b]]\n\n对布拉格的犹太人来说，火灭了，灾难却还没有完。老城议会觉得机会来了：要把犹太城迁出城外，至少也要用墙围起来，每天夜里上锁；还要减少犹太人的人数，剩下的赶到国外去。皇帝派来的委员会量了地，画了图。可是新城不肯接收犹太人，宫廷财政署也舍不得他们交的税，结果，照贝茨科夫斯基有点不满的说法，什么都没办成。犹太城最后还是在原地，沿着原来的巷子重建了起来。\n\n灰烬还没凉透，圣雅各伯教堂的修士们就已经在清理瓦砾，准备从头再来了。\n\n大火过后十个星期，1689年9月1日，布拉格建筑师克里斯托夫·丁岑霍费尔的妻子生下了一个儿子，取名基利安·伊格纳茨。\n\n[[b]]旧的布拉格烧掉了。将来盖起新布拉格一大半的人，刚刚出生。[[/b]]\n\n旧的不去，新的不来。",
+      "de": "Dienstag, 21. Juni 1689. Das Frühjahr war heiß und trocken gewesen, und an diesem Nachmittag ging kaum ein Lüftchen.\n\nZwischen ein und zwei Uhr begann Rauch aus dem Schwarzen Adler zu quellen, einem Eckhaus mit Wirtshaus in der Kaprova-Gasse in der Altstadt, gegenüber der kleinen Pfarrkirche St. Valentin und ein paar Schritte von der Judenstadt. Der Kantor, Küster und Glöckner der Kirche, Petr Doubrava, rannte hinein und begann die große Glocke zu läuten. Eine nach der anderen nahmen die Glocken der Nachbarkirchen und des Altstädter Rathausturms den Alarm auf.\n\nUnter denen, die herbeiliefen, war ein junger Priester der Kreuzherren, Jan František Beckovský. Jahre später schrieb er alles in seiner Chronik Böhmens nieder:\n\n[[quote:0]]\n\nZuerst sah es aus, als ließe es sich halten. Dann kam Wind auf. Er trug die Flammen über die Kaprova-Gasse zum Haus eines Zimmermanns an der gegenüberliegenden Ecke und von dort in die Judenstadt.\n\nDie Judenstadt war der dichteste Winkel Prags: enge Gassen, Häuser meist aus Holz, Wand an Wand gedrängt. Sie brannte im Nu. Alle 318 jüdischen Häuser und zehn Synagogen gingen in Flammen auf. Viele flohen mit ihren wertvollsten Habseligkeiten in die größte Synagoge, die beim Friedhof stand und aus Stein gebaut war; dort, dachten sie, wären sie sicher. Beckovský sah es in der Nacht:\n\n[[quote:1]]\n\nZwischen 150 und 174 Juden starben in dem Brand, die meisten unter jenem Gewölbe. Die christlichen Toten zählte man nach Dutzenden.\n\n[[b]]Sie waren in das Steingebäude gelaufen, weil es der sicherste Ort war, den sie kannten. Es wurde ihr Grab.[[/b]]\n\nDer Wind trieb das Feuer weiter durch die Altstadt. Die Heilig-Geist-Kirche brannte. Der größte Teil des Klarissenklosters St. Agnes wurde zu Asche, und seine Glocken schmolzen im Turm, sodass, wie Beckovský schrieb, die armen Nonnen noch ärmer gemacht wurden. St. Castulus wurde schwer beschädigt, und die Fleischbänke und die ganze breite Dlouhá brannten.\n\nAm schlimmsten traf es St. Jakob. Die Minoriten hatten gerade begonnen, ihre große gotische Kirche, die höchste der Altstadt, zu reinigen und neu auszumalen, und sie stand innen und außen in hohen Holzgerüsten. Die Gerüste fingen Feuer. Orgel, Kanzel, Beichtstühle, Bänke und Chorempore verbrannten; die sechs Glocken in ihren zwei Türmen schmolzen; dann krachten das hohe Gewölbe und der Giebel herunter.\n\n[[quote:2]]\n\nVon der Altstadt sprang das Feuer auf die Neustadt über und verbrannte die Gassen der Zimmerleute und der Tuchmacher, die Fischteiche, die Neumühlen und ihr Wasserwerk, alles bis hinunter zur Moldau, die Pfarreien St. Peter und St. Klemens. Nur weil der Wind zum Fluss hin wehte, blieb der Rest der Neustadt verschont. Beckovský ging in jener Nacht allein durch all das, und am nächsten Morgen noch einmal.\n\nEs brannte einen ganzen Tag und eine Nacht. Als es vorbei war, waren über siebenhundert Häuser verloren, allein 318 davon in der Judenstadt, dazu sechs Kirchen und Klöster, zehn Synagogen und die Mühlen der Neustadt. Tausende Menschen standen ohne Dach über dem Kopf da.\n\n[[b]]Gassen, die seit Jahrhunderten gestanden hatten, waren in einer einzigen Nacht verschwunden. Wo sie gewesen waren, standen geschwärzte Mauern und Schornsteine in der Asche.[[/b]]\n\nWer war es gewesen? Prag war das ganze Jahr über angespannt gewesen. Seit den [[link:the-sun-king-and-the-grand-alliance-1688]]Bränden am Rhein[[/link]] wusste jeder, dass die Franzosen Brandstifter aussandten. Trotzdem gibt Beckovský zu, dass es anfangs nicht alle glaubten:\n\n[[quote:3]]\n\nEine Woche nach dem Brand gestand ein Franzose aus der Gegend von Lyon, Benedikt Durez, unter der Folter und wurde am 29. Juni hingerichtet. Am 1. Juli schrieb das böhmische Appellationsgericht dem Kaiser, Prag sei ohne jeden Zweifel von den Franzosen angezündet worden.\n\nIm Juli hielten Bauern in einem Dorf bei Protivín in Südböhmen einen Fremden an, der Brot kaufen wollte. Es war ein ehemaliger Hirte von etwa dreißig Jahren, Vavřinec Procházka. Sie brachten ihn aufs Schloss, und was dort geschah, beschrieb er selbst:\n\n[[quote:4]]\n\nIn Písek erzählte er vor dem versammelten Stadtrat seine Geschichte. Er sei Soldat in [[link:the-sun-king-and-the-grand-alliance-1688]]Philippsburg[[/link]] gewesen und in Gefangenschaft geraten, als die Franzosen es einnahmen. Mit dreißig anderen habe er geschworen, Prag anzuzünden, für zwanzig Gulden pro Kopf. Ihr Hauptmann habe einen Brief bei sich gehabt, der Prag zur Übergabe aufforderte; als die Prager ihn auf dem Altstädter Ring verbrannten, hätten die Männer ihre Granaten auf die Dächer geworfen:\n\n[[quote:5]]\n\nInsgesamt seien sie hundertfünfzig gewesen, sagte er, verkleidet als Bettler, als Frauen, als Priester. Einer seiner Kameraden habe die Dorfhunde zum Schweigen bringen können, indem er zwei gekreuzte Strohhalme in der Hand hielt und einen Zauberspruch murmelte. Procházka wurde zum Tod durch Feuer verurteilt: zuerst halb erdrosselt, dann lebendig verbrannt. Auch andere vermeintliche Brandstifter kamen aufs Schafott.\n\nDreihundert Jahre lang erzählte sich Prag die Geschichte vom französischen Brand. Doch Procházkas Geschichte war voller Löcher, und er änderte sie immer wieder. Die Historikerin Jana Pažoutová, die den Prozess untersucht hat, ist überzeugt, dass das Feuer durch Unachtsamkeit entstand, in einem heißen, trockenen Sommer, in einer Stadt voller hölzerner Dachböden. [[b]]Ob überhaupt jemand das Feuer gelegt hat, ist nie bewiesen worden.[[/b]]\n\nFür die Prager Juden endete das Unglück nicht, als die Flammen erloschen. Der Altstädter Rat sah seine Chance: Die Judenstadt solle aus der Stadt verlegt oder wenigstens ummauert und jede Nacht abgeschlossen werden, und die Zahl der Juden solle verringert, der Rest ins Ausland geschickt werden. Eine kaiserliche Kommission vermaß und plante. Doch die Neustadt weigerte sich, die Juden aufzunehmen, die Hofkammer wollte ihre Steuern nicht verlieren, und am Ende, wie Beckovský leicht verärgert vermerkt, wurde nichts daraus. Schließlich wurde die Judenstadt dort wieder aufgebaut, wo sie immer gestanden hatte, entlang ihrer alten Gassen.\n\nDie Asche war kaum abgekühlt, da räumten die Brüder von St. Jakob schon den Schutt weg, bereit, von vorn anzufangen.\n\nZehn Wochen nach dem Brand, am 1. September 1689, brachte die Frau eines Prager Baumeisters, Christoph Dientzenhofer, einen Sohn zur Welt. Sie nannten ihn Kilian Ignaz.\n\n[[b]]Das alte Prag war verbrannt. Der Mann, der einen großen Teil des neuen bauen würde, war gerade geboren.[[/b]]\n\nDas Alte geht, das Neue kommt."
     },
     "quotes": [
       {
         "text": {
           "en": "I too ran with the others to that grievous spectacle, hurried up under the roof of St Valentine's church and called for water, which was indeed brought up in plenty, to protect the roof.",
           "cz": "Přiběhl jsem s jinými také i já k tomu žalostnému divadlu a pod krov neb pod střechu svato-Valentinského kostela pospíšil jsem a vodu žádal, která také dostatečně nahoru přinesena byla k hájení té střechy.",
-          "zh": "我也跟着别人跑到了那悲惨的场面跟前，赶紧爬到圣瓦伦丁教堂的屋顶底下，喊人送水来；水也确实送上来了不少，好护住那片屋顶。"
+          "zh": "我也跟着别人跑到了那悲惨的场面跟前，赶紧爬到圣瓦伦丁教堂的屋顶底下，喊人送水来；水也确实送上来了不少，好护住那片屋顶。",
+          "de": "Auch ich lief mit den anderen zu jenem jammervollen Schauspiel, eilte unter das Dach der Kirche St. Valentin hinauf und rief nach Wasser, das auch reichlich hinaufgebracht wurde, um das Dach zu schützen."
         },
         "attribution": {
           "en": "Jan František Beckovský, Poselkyně starých příběhův českých (eyewitness)",
           "cz": "Jan František Beckovský, Poselkyně starých příběhův českých (očitý svědek)",
-          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）"
+          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）",
+          "de": "Jan František Beckovský, Poselkyně starých příběhův českých (Augenzeuge)"
         }
       },
       {
         "text": {
           "en": "When I looked at it in the night, I suddenly saw a great light inside it and heard a great cry; at that the whole vault of the synagogue fell in, buried all the Jewish people and killed them.",
           "cz": "Na kterou když jsem se času nočního díval, velké v ní světlo nenadále jsem spatřil, také veliký křik uslyšel, na to celé té školy klenutí spadlo a všechen lid židovský zasulo a zabilo.",
-          "zh": "夜里我望着它，忽然看见里面一片大亮，又听见一阵大哭大喊；接着，会堂的整个拱顶塌了下来，把里面的犹太人全都埋住、砸死了。"
+          "zh": "夜里我望着它，忽然看见里面一片大亮，又听见一阵大哭大喊；接着，会堂的整个拱顶塌了下来，把里面的犹太人全都埋住、砸死了。",
+          "de": "Als ich in der Nacht darauf blickte, sah ich plötzlich ein großes Licht darin und hörte ein großes Geschrei; da stürzte das ganze Gewölbe der Synagoge ein, begrub das ganze jüdische Volk und tötete es."
         },
         "attribution": {
           "en": "Jan František Beckovský, Poselkyně starých příběhův českých (eyewitness)",
           "cz": "Jan František Beckovský, Poselkyně starých příběhův českých (očitý svědek)",
-          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）"
+          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）",
+          "de": "Jan František Beckovský, Poselkyně starých příběhův českých (Augenzeuge)"
         }
       },
       {
         "text": {
           "en": "The church is much lower now than it used to be.",
           "cz": "Nynější toho kostela vysokost mnohem nižší jest, nežli bývala předešlá.",
-          "zh": "这座教堂如今的高度，比从前矮多了。"
+          "zh": "这座教堂如今的高度，比从前矮多了。",
+          "de": "Die Kirche ist jetzt viel niedriger, als sie früher war."
         },
         "attribution": {
           "en": "Beckovský, on St James",
           "cz": "Beckovský o kostele sv. Jakuba",
-          "zh": "贝茨科夫斯基谈圣雅各伯教堂"
+          "zh": "贝茨科夫斯基谈圣雅各伯教堂",
+          "de": "Beckovský über St. Jakob"
         }
       },
       {
         "text": {
           "en": "Many put its beginning down to fire-raisers sent by the French; but others would not believe it, until some fire-raisers were caught and confessed the truth, that they had been sent by the French to burn.",
           "cz": "Mnozí počátek jeho paličům od Francouzů vyslaným přičítali; jiní ale tomu svou víru dáti nechtěli, dokud někteří žhářové chyceni nebyli a že oni od Francouze, aby pálili, vysláni jsou, pravdu vyznali.",
-          "zh": "许多人把起火归咎于法国人派来的纵火犯；也有人不肯相信，直到抓住了几个纵火犯，他们招认了“实情”：他们是法国人派来放火的。"
+          "zh": "许多人把起火归咎于法国人派来的纵火犯；也有人不肯相信，直到抓住了几个纵火犯，他们招认了“实情”：他们是法国人派来放火的。",
+          "de": "Viele schrieben seinen Anfang von den Franzosen ausgesandten Brandstiftern zu; andere aber wollten es nicht glauben, bis einige Brandstifter gefangen wurden und die Wahrheit gestanden, dass sie von den Franzosen zum Brennen ausgesandt worden waren."
         },
         "attribution": {
           "en": "Jan František Beckovský, Poselkyně starých příběhův českých (eyewitness)",
           "cz": "Jan František Beckovský, Poselkyně starých příběhův českých (očitý svědek)",
-          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）"
+          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）",
+          "de": "Jan František Beckovský, Poselkyně starých příběhův českých (Augenzeuge)"
         }
       },
       {
         "text": {
           "en": "There the count had me beaten, and I had to confess a great deal.",
           "cz": "Tu pan hrabě dal mne bíti a já jsem se musel mnoho přiznati.",
-          "zh": "伯爵老爷在那里叫人打我，我只好招了一大堆。"
+          "zh": "伯爵老爷在那里叫人打我，我只好招了一大堆。",
+          "de": "Dort ließ mich der Graf schlagen, und ich musste vieles gestehen."
         },
         "attribution": {
           "en": "Vavřinec Procházka's statement, Písek, 15 July 1689",
           "cz": "Výpověď Vavřince Procházky, Písek, 15. července 1689",
-          "zh": "普罗哈兹卡的供词，皮塞克，1689年7月15日"
+          "zh": "普罗哈兹卡的供词，皮塞克，1689年7月15日",
+          "de": "Aussage von Vavřinec Procházka, Písek, 15. Juli 1689"
         }
       },
       {
         "text": {
           "en": "I threw my one grenade, I had no more, into the house next to the one called Death, on the way from the square to Dlouhá Street, and it caught fire at once; my comrades ran here and there about Prague, throwing grenades and burning Prague.",
           "cz": "Já jsem hodil můj jeden granát, více jsem jich neměl, do toho domu vedle Smrti, jdouc z rynku do Dlouhé třídy, a tu se hned zapálilo; moji kamarádi sem i tam běhali po Praze, granáty házeli a Prahu pálili.",
-          "zh": "我把我那一颗手榴弹扔了出去，我就只有这一颗，扔进了从广场去长街路上、“死神”那栋房子旁边的一栋房子里，房子马上就着了；我的同伴们在布拉格到处跑，扔手榴弹，烧布拉格。"
+          "zh": "我把我那一颗手榴弹扔了出去，我就只有这一颗，扔进了从广场去长街路上、“死神”那栋房子旁边的一栋房子里，房子马上就着了；我的同伴们在布拉格到处跑，扔手榴弹，烧布拉格。",
+          "de": "Ich warf meine eine Granate, mehr hatte ich nicht, in das Haus neben dem, das „Zum Tod“ heißt, auf dem Weg vom Ring zur Dlouhá, und es fing sofort Feuer; meine Kameraden liefen hier und dort durch Prag, warfen Granaten und zündeten Prag an."
         },
         "attribution": {
           "en": "The same statement",
           "cz": "Táž výpověď",
-          "zh": "同一份供词"
+          "zh": "同一份供词",
+          "de": "Dieselbe Aussage"
         }
       }
     ],
@@ -35822,6 +36023,7 @@ export const historyEvents = [
           "en": "The Jewish Town, which the fire swept through from end to end.",
           "cz": "Židovské Město, kterým oheň prošel od jednoho konce ke druhému.",
           "zh": "大火从头烧到尾的犹太城。",
+          "de": "Die Judenstadt, durch die das Feuer von einem Ende zum anderen fegte.",
         }
       },
       {
@@ -35829,7 +36031,8 @@ export const historyEvents = [
         "relation": {
           "en": "Its scaffolding caught fire in 1689 and the Gothic vault collapsed; it was rebuilt as a lower Baroque church, finished in 1702",
           "cz": "Roku 1689 chytlo jeho lešení a gotická klenba se zřítila; znovu postaven jako nižší barokní kostel, dokončený roku 1702",
-          "zh": "1689年脚手架起火，哥特式拱顶塌落；重建为一座更矮的巴洛克教堂，1702年完工"
+          "zh": "1689年脚手架起火，哥特式拱顶塌落；重建为一座更矮的巴洛克教堂，1702年完工",
+          "de": "1689 fingen ihre Gerüste Feuer und das gotische Gewölbe stürzte ein; sie wurde als niedrigere Barockkirche wieder aufgebaut, 1702 vollendet"
         }
       },
       {
@@ -35837,7 +36040,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Klausen buildings by the old cemetery burned in 1689; the present synagogue was built in 1694",
           "cz": "Klausy u starého hřbitova roku 1689 shořely; dnešní synagoga byla postavena roku 1694",
-          "zh": "老墓地旁的克劳斯建筑群在1689年烧毁，现在的会堂建于1694年"
+          "zh": "老墓地旁的克劳斯建筑群在1689年烧毁，现在的会堂建于1694年",
+          "de": "Die Klausen beim alten Friedhof brannten 1689 ab; die heutige Synagoge wurde 1694 erbaut"
         }
       },
       {
@@ -35845,7 +36049,8 @@ export const historyEvents = [
         "relation": {
           "en": "The great synagogue whose vault fell on those sheltering inside stood by this cemetery",
           "cz": "U tohoto hřbitova stála velká synagoga, jejíž klenba se zřítila na ty, kdo se v ní ukryli",
-          "zh": "那座拱顶塌下来、砸死了躲在里面的人的大会堂，就在这片墓地旁边"
+          "zh": "那座拱顶塌下来、砸死了躲在里面的人的大会堂，就在这片墓地旁边",
+          "de": "Bei diesem Friedhof stand die große Synagoge, deren Gewölbe auf die Schutzsuchenden darin stürzte"
         }
       },
       {
@@ -35853,7 +36058,8 @@ export const historyEvents = [
         "relation": {
           "en": "Burned in the fire of 1689",
           "cz": "Shořel při požáru roku 1689",
-          "zh": "在1689年的大火中被烧毁"
+          "zh": "在1689年的大火中被烧毁",
+          "de": "Im Brand von 1689 verbrannt"
         }
       },
       {
@@ -35861,7 +36067,8 @@ export const historyEvents = [
         "relation": {
           "en": "Most of the Poor Clares' convent burned in 1689 and its bells melted",
           "cz": "Většina kláštera klarisek roku 1689 shořela a zvony se slily",
-          "zh": "克拉拉修女院在1689年大半被烧毁，钟也熔了"
+          "zh": "克拉拉修女院在1689年大半被烧毁，钟也熔了",
+          "de": "Der größte Teil des Klarissenklosters verbrannte 1689, und seine Glocken schmolzen"
         }
       },
       {
@@ -35869,7 +36076,8 @@ export const historyEvents = [
         "relation": {
           "en": "Badly damaged in 1689, its bells ruined",
           "cz": "Roku 1689 těžce poškozen, zvony zničeny",
-          "zh": "1689年损失惨重，钟也毁了"
+          "zh": "1689年损失惨重，钟也毁了",
+          "de": "1689 schwer beschädigt, seine Glocken zerstört"
         }
       },
       {
@@ -35877,7 +36085,8 @@ export const historyEvents = [
         "relation": {
           "en": "The New Mills and their waterworks burned in 1689",
           "cz": "Nové mlýny i jejich vodárna roku 1689 shořely",
-          "zh": "新磨坊和磨坊旁的水站在1689年被烧毁"
+          "zh": "新磨坊和磨坊旁的水站在1689年被烧毁",
+          "de": "Die Neumühlen und ihr Wasserwerk verbrannten 1689"
         }
       }
     ],
@@ -35888,7 +36097,8 @@ export const historyEvents = [
           "description": {
             "en": "Beckovský's Poselkyně, part II (Rezek's 1880 edition), with his eyewitness account of the fire and Procházka's statement, chapter XXI",
             "cz": "Beckovského Poselkyně, díl II. (Rezkovo vydání 1880), s jeho svědectvím o požáru a výpovědí Vavřince Procházky, kapitola XXI",
-            "zh": "贝茨科夫斯基《波希米亚旧事信使》第二部（雷泽克1880年版），第二十一章有他亲历大火的记述和普罗哈兹卡的供词"
+            "zh": "贝茨科夫斯基《波希米亚旧事信使》第二部（雷泽克1880年版），第二十一章有他亲历大火的记述和普罗哈兹卡的供词",
+            "de": "Beckovskýs Poselkyně, Teil II (Rezeks Ausgabe von 1880), mit seinem Augenzeugenbericht vom Brand und Procházkas Aussage, Kapitel XXI"
           },
           "url": "https://librinostri.catholica.cz/download/BeckPoselkStPrC3-r0.pdf"
         }
@@ -35901,7 +36111,8 @@ export const historyEvents = [
       {
         "en": "The night of 21 June 1689: the wind drives the fire through the wooden houses of the Jewish Town; at the centre, beside the old cemetery, the roof and vault of the great stone synagogue cave in on the people sheltering inside, and in the background the scaffolding round St James burns like a torch. Families flee through the lanes with whatever they can carry, and from the roof of St Valentine's the young priest Beckovský looks on.",
         "cz": "Noc 21. června 1689: vítr žene oheň dřevěnými domy Židovského Města; uprostřed, u starého hřbitova, se propadá střecha a klenba velké zděné synagogy na ty, kdo se v ní ukryli, a v pozadí hoří jako pochodeň lešení kolem sv. Jakuba. Rodiny prchají uličkami s tím, co unesou, a ze střechy kostela sv. Valentina se dívá mladý kněz Beckovský.",
-        "zh": "1689年6月21日夜里：风推着大火，烧过犹太城的木头房子；画面中央，老墓地旁边，那座石砌大会堂的屋顶和拱顶塌了下来，压在躲在里面的人身上；远处，圣雅各伯教堂的脚手架烧得像一支火炬。一家家人带着能拿得动的东西，从巷子里逃命；圣瓦伦丁教堂的屋顶上，年轻的神父贝茨科夫斯基呆呆地望着。"
+        "zh": "1689年6月21日夜里：风推着大火，烧过犹太城的木头房子；画面中央，老墓地旁边，那座石砌大会堂的屋顶和拱顶塌了下来，压在躲在里面的人身上；远处，圣雅各伯教堂的脚手架烧得像一支火炬。一家家人带着能拿得动的东西，从巷子里逃命；圣瓦伦丁教堂的屋顶上，年轻的神父贝茨科夫斯基呆呆地望着。",
+        "de": "Die Nacht des 21. Juni 1689: Der Wind treibt das Feuer durch die Holzhäuser der Judenstadt; in der Mitte, neben dem alten Friedhof, stürzen Dach und Gewölbe der großen steinernen Synagoge auf die Schutzsuchenden darin, und im Hintergrund brennen die Gerüste um St. Jakob wie eine Fackel. Familien fliehen mit allem, was sie tragen können, durch die Gassen, und vom Dach von St. Valentin sieht der junge Priester Beckovský zu."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Francouzsk%C3%BD_po%C5%BE%C3%A1r_Prahy"
@@ -35930,34 +36141,40 @@ export const historyEvents = [
     "year": {
       "en": "1689–1702",
       "cz": "1689–1702",
-      "zh": "1689年－1702年"
+      "zh": "1689年－1702年",
+      "de": "1689–1702"
     },
     "title": {
       "en": "Dressed in Baroque",
       "cz": "V barokním šatu",
-      "zh": "巴洛克新衣"
+      "zh": "巴洛克新衣",
+      "de": "Im barocken Gewand"
     },
     "hookLine": {
       "en": "After the fire, Prague did not build a new city. It kept the old walls and cellars and gave them Baroque faces, and St James came back five metres lower.",
       "cz": "Po požáru Praha nepostavila nové město. Nechala si staré zdi a sklepy a dala jim barokní tváře. Kostel sv. Jakuba se vrátil o pět metrů nižší.",
-      "zh": "大火之后，布拉格没有盖一座新城。旧墙和地窖都留着，只换上巴洛克的门面；圣雅各伯教堂重新立起来的时候，矮了五米。"
+      "zh": "大火之后，布拉格没有盖一座新城。旧墙和地窖都留着，只换上巴洛克的门面；圣雅各伯教堂重新立起来的时候，矮了五米。",
+      "de": "Nach dem Brand baute Prag keine neue Stadt. Es behielt die alten Mauern und Keller und gab ihnen barocke Gesichter, und St. Jakob kam fünf Meter niedriger zurück."
     },
     "summary": {
       "en": "When the fire was out, more than seven hundred houses in the Old and New Towns stood roofless and black, and several thousand people had nowhere to live. Nobody arrived with a plan for a new city. A burnt house was its owner's problem: whoever held the plot cleared the rubble and built again as soon as they could afford it, in whatever style the builder of the day suggested.\n\nAnd the builder of the day suggested Baroque.\n\nA fire takes roofs, floors, stairs and everything else made of wood. Thick stone walls and vaulted cellars usually come through it. So nobody started from nothing. On Malá Štupartská, right behind St James, the house At the Eye of God was destroyed on 21 June 1689. Its cellars, five vaulted rooms from the 13th and 14th centuries, survived, and about five years later a new early Baroque house went up on top of them. A piece of its old Gothic portal can still be seen in the new front.\n\nIn the Ungelt, the old customs court behind the Týn Church, most of the houses burned, which is why most of them have Baroque fronts today. The Blue House there is really three medieval houses, joined into one when they were rebuilt.\n\n[[b]]In the streets the fire had gone through, the Old Town kept its medieval bones and put on Baroque clothes.[[/b]] Behind many of those smooth plastered fronts with their curving gables, the walls and cellars are three or four hundred years older than the paint.\n\nThe parishes got going first. The church of the Holy Spirit, by the Jewish Town, was repaired by 1691; the name of its builder, Petr Ehrhard, has survived, the architect's has not. St Haštal was repaired in Baroque by 1695 under Pavel Ignác Bayer, which is why its slender Gothic columns now stand behind Baroque altars.\n\nThe Poor Clares of St Agnes, whom the fire had left poorer than ever, could manage little more than patching. Their convent never really recovered, and less than a century later it was closed altogether.\n\nRound the corner from the Holy Spirit, the Minim friars of the Holy Saviour had a small miracle of their own to look after. [[link:the-french-fire-1689]]Beckovský[[/link]], who had walked the burnt streets that night, wrote it down:\n\n[[quote:0]]\n\nSo while the rest of Prague rebuilt its houses, the Minims built a chapel round a pair of scorched wooden feet.\n\nThe biggest job was St James. The friars had started clearing the rubble while the ashes were still warm, but the rebuilding proper only began at the end of 1690, under the architect Jan Šimon Pánek. He did not try to give the Old Town back its tallest church. He kept the Gothic walls and the old floor plan, and set a new barrel vault about five metres lower than the one that had fallen. He also shortened the choir, which had always stood slightly askew to the nave, and so straightened it out.\n\nOutside, the Gothic forms were stripped away. Between 1695 and 1701 the stuccoist Ottavio Mosto covered the front with large reliefs of St Francis, St James and St Anthony. In 1702, twelve years after work began, the shell was finished. In 1705 Abraham Starck of Loket built the organ; rebuilt and enlarged since, it is still played and now has 8,277 pipes, more than any other in the country. The painted vault and the high altar had to wait another generation, until 1736–1739.\n\n[[b]]What came back was the same church in a new coat: Gothic walls, a Baroque vault five metres lower, and a front that no longer looked Gothic at all.[[/b]] Beckovský, who remembered the old one, noted that it was much lower now than it used to be. Whether that was a complaint, he did not say.\n\nOne thing the friars did save from the fire was a late Gothic Pietà, nearly two hundred years old, which went back onto the high altar of the new church. Some tellings tie it to the old story of the thief who had himself locked in the church to steal its jewels and was found in the morning with the Virgin holding him by the hand. The blackened forearm still hangs by the door.\n\nPrague had held on to its old walls through the fire. The Virgin of St James, it seems, holds on to things even better.\n\nAll Prague was banging and clattering. A few streets away, in the Jewish Town, the hammers were not idle either.",
       "cz": "Když oheň dohořel, stálo ve Starém a Novém Městě přes sedm set domů bez střech a začernalých a několik tisíc lidí nemělo kde bydlet. Nikdo nepřišel s plánem nového města. Vyhořelý dům byl starostí svého majitele: kdo držel parcelu, odklidil sutiny a stavěl znovu, jakmile na to měl, a to v takovém slohu, jaký mu zrovna navrhl stavitel.\n\nA stavitelé tehdy navrhovali baroko.\n\nOheň vezme střechy, stropy, schody a všechno ostatní ze dřeva. Silné kamenné zdi a klenuté sklepy ho obvykle přečkají. Nikdo tedy nezačínal od nuly. V Malé Štupartské, hned za kostelem sv. Jakuba, byl 21. června 1689 zničen dům U Božího oka. Jeho sklepy, pět klenutých prostor ze 13. a 14. století, vydržely a asi o pět let později na nich vyrostl nový raně barokní dům. V nové fasádě je dodnes vidět kus starého gotického portálu.\n\nV Ungeltu, starém celním dvoře za Týnským chrámem, většina domů vyhořela, a proto má dnes většina z nich barokní fasády. Tamní Modrý dům jsou ve skutečnosti tři středověké domy, které se při obnově spojily v jeden.\n\n[[b]]V ulicích, kudy oheň prošel, si Staré Město nechalo středověké kosti a obléklo se do barokních šatů.[[/b]] Za mnoha hladce omítnutými průčelími s vykrouženými štíty stojí zdi a sklepy o tři až čtyři sta let starší než jejich nátěr.\n\nNejdřív se do práce pustily farnosti. Kostel sv. Ducha u Židovského Města byl opraven do roku 1691; jméno stavitele, Petra Ehrharda, se dochovalo, jméno architekta ne. Kostel sv. Haštala dostal do roku 1695 barokní úpravu pod vedením Pavla Ignáce Bayera, a proto dnes jeho štíhlé gotické sloupy stojí za barokními oltáři.\n\nKlarisky od sv. Anežky, které oheň uvrhl do ještě větší chudoby, zmohly sotva víc než záplaty. Jejich klášter se už nikdy pořádně nevzpamatoval a necelé století nato byl úplně zrušen.\n\nZa rohem od sv. Ducha měli minimité od sv. Salvátora na starosti svůj vlastní malý zázrak. [[link:the-french-fire-1689]]Beckovský[[/link]], který tu noc prošel vypálené ulice, ho zapsal:\n\n[[quote:0]]\n\nZatímco tedy zbytek Prahy stavěl domy, minimité postavili kapličku kolem dvou očazených dřevěných nohou.\n\nNejvětší prací byl sv. Jakub. Minorité začali odklízet sutiny, ještě než vychladl popel, ale vlastní obnova začala až koncem roku 1690 pod vedením architekta Jana Šimona Pánka. Ten se nesnažil vrátit Starému Městu jeho nejvyšší kostel. Ponechal gotické zdi i starý půdorys a novou valenou klenbu posadil asi o pět metrů níž, než byla ta, která spadla. Zkrátil také chór, který vždycky stál vůči lodi trochu nakřivo, a tím ho srovnal.\n\nZvenku zmizely gotické tvary. V letech 1695–1701 pokryl štukatér Ottavio Mosto průčelí velkými reliéfy sv. Františka, sv. Jakuba a sv. Antonína. Roku 1702, dvanáct let po začátku prací, byla hrubá stavba hotová. Roku 1705 postavil Abraham Starck z Lokte varhany; od té doby byly přestavěny a rozšířeny, hraje se na ně dodnes a mají 8 277 píšťal, víc než kterékoli jiné v zemi. Na malovanou klenbu a hlavní oltář se muselo čekat ještě o generaci déle, do let 1736–1739.\n\n[[b]]Vrátil se týž kostel v novém kabátě: gotické zdi, barokní klenba o pět metrů nižší a průčelí, které už vůbec nevypadalo goticky.[[/b]] Beckovský, který si pamatoval ten starý, si poznamenal, že je teď mnohem nižší, než býval. Jestli si tím stěžoval, neřekl.\n\nJednu věc minorité z ohně přece jen zachránili: pozdně gotickou Pietu, starou skoro dvě stě let, která se vrátila na hlavní oltář nového kostela. Právě s ní spojují některá vyprávění starou pověst o zloději, který se dal v kostele zamknout, aby ukradl šperky, a ráno ho našli, jak ho Panna Maria drží za ruku. Začernalé předloktí visí u dveří dodnes.\n\nPraha si přes oheň udržela své staré zdi. Panna Maria od sv. Jakuba, jak se zdá, umí věci držet ještě lépe.\n\nCelá Praha tloukla a klepala. O pár ulic dál, v Židovském Městě, nezahálela kladiva také.",
-      "zh": "火灭了以后，老城和新城有七百多栋房子只剩下烧黑的空壳，几千人没了住处。没有人拿着一张新城的规划图来。房子烧了，是房主自己的事：谁有那块地，谁就清走瓦砾，等凑够了钱再盖；至于盖成什么样子，就看当时的营造师傅怎么建议。\n\n而当时的营造师傅，建议的是巴洛克。\n\n火能烧掉屋顶、楼板、楼梯，烧掉一切木头做的东西；厚厚的石墙和带拱顶的地窖，却往往烧不坏。所以，谁也不是从零开始。圣雅各伯教堂背后的小什图帕尔特街上，有一栋叫“上帝之眼”的房子，1689年6月21日被烧毁了。它的地窖，五间13、14世纪留下来的拱顶房间，挺了过来；大约五年后，一栋早期巴洛克式的新房子就盖在了它们上面。新的门面上，至今还看得见一截旧的哥特式门框。\n\n提恩教堂后面的翁格尔特，是从前的海关大院。那里的房子大多烧了，所以如今大多是巴洛克门面。院子里的“蓝屋”，其实是三栋中世纪的房子，重建的时候合成了一栋。\n\n[[b]]在大火烧过的那些街上，老城留下了中世纪的骨头，换上了巴洛克的衣裳。[[/b]]许多抹得平平整整、山墙弯弯曲曲的门面后面，墙和地窖比外面那层漆要老上三四百年。\n\n最先动起来的是教区教堂。犹太城边的圣神教堂，到1691年就修好了；营造师傅彼得·埃尔哈德的名字留了下来，建筑师是谁，却没人知道。圣哈什塔尔教堂由帕维尔·伊格纳茨·拜尔主持，到1695年修成了巴洛克式，所以它那些纤细的哥特式柱子，如今立在巴洛克祭坛的后面。\n\n圣阿格尼丝的克拉拉修女们，被大火弄得比从前更穷，除了缝缝补补，也做不了更多。修道院再也没有真正缓过来，不到一百年，就被整个撤销了。\n\n圣神教堂拐角的圣救世主教堂里，最小兄弟会的修士们也有一桩自己的小奇迹要照看。那天夜里走遍了火场的[[link:the-french-fire-1689]]贝茨科夫斯基[[/link]]，把它记了下来：\n\n[[quote:0]]\n\n于是，布拉格别处忙着盖房子的时候，最小兄弟会的修士们围着一双熏黑的木头脚，盖了一座小礼拜堂。\n\n最大的工程，是圣雅各伯教堂。灰烬还没凉透，方济各住院会的修士们就开始清理瓦砾了，可真正的重建，要到1690年底才在建筑师扬·西蒙·帕内克手里开始。帕内克没打算把老城最高的教堂原样还回去。他留下了哥特式的墙和原来的平面，新的筒形拱顶，比塌下来的那个低了大约五米。他还把一向和中殿有点歪的唱诗堂截短了一些，顺势把它摆正了。\n\n外面，哥特式的样子被剥掉了。1695年到1701年间，灰泥匠奥塔维奥·莫斯托在正面做了圣方济各、圣雅各伯和圣安东尼的大幅浮雕。1702年，开工十二年后，主体完工。1705年，洛凯特的亚伯拉罕·施塔克造好了管风琴；后来几经改建扩建，至今还在演奏，如今有8277根音管，全国最多。拱顶上的壁画和主祭坛，还要再等上一代人，到1736年至1739年才完成。\n\n[[b]]回来的还是那座教堂，只是换了一身新衣：哥特式的墙，矮了五米的巴洛克拱顶，还有一个再也看不出哥特式的门面。[[/b]]记得旧教堂模样的贝茨科夫斯基写道，它如今比从前矮多了。他是不是在抱怨，他没说。\n\n修士们从火里抢出来的东西里，有一尊晚期哥特式的圣殇像，已经快两百岁了，后来又回到了新教堂的主祭坛上。有些版本的老传说，讲的正是它：一个小偷让人把自己锁在教堂里过夜，想偷像上的首饰，第二天早上被人发现时，圣母正攥着他的手。那截熏黑的小臂，至今还挂在门边。\n\n布拉格熬过了大火，守住了它的老墙。圣雅各伯教堂里的这位圣母，看来守东西守得更牢。\n\n整个布拉格都在叮叮当当。几条街外的犹太城里，锤子也没闲着。"
+      "zh": "火灭了以后，老城和新城有七百多栋房子只剩下烧黑的空壳，几千人没了住处。没有人拿着一张新城的规划图来。房子烧了，是房主自己的事：谁有那块地，谁就清走瓦砾，等凑够了钱再盖；至于盖成什么样子，就看当时的营造师傅怎么建议。\n\n而当时的营造师傅，建议的是巴洛克。\n\n火能烧掉屋顶、楼板、楼梯，烧掉一切木头做的东西；厚厚的石墙和带拱顶的地窖，却往往烧不坏。所以，谁也不是从零开始。圣雅各伯教堂背后的小什图帕尔特街上，有一栋叫“上帝之眼”的房子，1689年6月21日被烧毁了。它的地窖，五间13、14世纪留下来的拱顶房间，挺了过来；大约五年后，一栋早期巴洛克式的新房子就盖在了它们上面。新的门面上，至今还看得见一截旧的哥特式门框。\n\n提恩教堂后面的翁格尔特，是从前的海关大院。那里的房子大多烧了，所以如今大多是巴洛克门面。院子里的“蓝屋”，其实是三栋中世纪的房子，重建的时候合成了一栋。\n\n[[b]]在大火烧过的那些街上，老城留下了中世纪的骨头，换上了巴洛克的衣裳。[[/b]]许多抹得平平整整、山墙弯弯曲曲的门面后面，墙和地窖比外面那层漆要老上三四百年。\n\n最先动起来的是教区教堂。犹太城边的圣神教堂，到1691年就修好了；营造师傅彼得·埃尔哈德的名字留了下来，建筑师是谁，却没人知道。圣哈什塔尔教堂由帕维尔·伊格纳茨·拜尔主持，到1695年修成了巴洛克式，所以它那些纤细的哥特式柱子，如今立在巴洛克祭坛的后面。\n\n圣阿格尼丝的克拉拉修女们，被大火弄得比从前更穷，除了缝缝补补，也做不了更多。修道院再也没有真正缓过来，不到一百年，就被整个撤销了。\n\n圣神教堂拐角的圣救世主教堂里，最小兄弟会的修士们也有一桩自己的小奇迹要照看。那天夜里走遍了火场的[[link:the-french-fire-1689]]贝茨科夫斯基[[/link]]，把它记了下来：\n\n[[quote:0]]\n\n于是，布拉格别处忙着盖房子的时候，最小兄弟会的修士们围着一双熏黑的木头脚，盖了一座小礼拜堂。\n\n最大的工程，是圣雅各伯教堂。灰烬还没凉透，方济各住院会的修士们就开始清理瓦砾了，可真正的重建，要到1690年底才在建筑师扬·西蒙·帕内克手里开始。帕内克没打算把老城最高的教堂原样还回去。他留下了哥特式的墙和原来的平面，新的筒形拱顶，比塌下来的那个低了大约五米。他还把一向和中殿有点歪的唱诗堂截短了一些，顺势把它摆正了。\n\n外面，哥特式的样子被剥掉了。1695年到1701年间，灰泥匠奥塔维奥·莫斯托在正面做了圣方济各、圣雅各伯和圣安东尼的大幅浮雕。1702年，开工十二年后，主体完工。1705年，洛凯特的亚伯拉罕·施塔克造好了管风琴；后来几经改建扩建，至今还在演奏，如今有8277根音管，全国最多。拱顶上的壁画和主祭坛，还要再等上一代人，到1736年至1739年才完成。\n\n[[b]]回来的还是那座教堂，只是换了一身新衣：哥特式的墙，矮了五米的巴洛克拱顶，还有一个再也看不出哥特式的门面。[[/b]]记得旧教堂模样的贝茨科夫斯基写道，它如今比从前矮多了。他是不是在抱怨，他没说。\n\n修士们从火里抢出来的东西里，有一尊晚期哥特式的圣殇像，已经快两百岁了，后来又回到了新教堂的主祭坛上。有些版本的老传说，讲的正是它：一个小偷让人把自己锁在教堂里过夜，想偷像上的首饰，第二天早上被人发现时，圣母正攥着他的手。那截熏黑的小臂，至今还挂在门边。\n\n布拉格熬过了大火，守住了它的老墙。圣雅各伯教堂里的这位圣母，看来守东西守得更牢。\n\n整个布拉格都在叮叮当当。几条街外的犹太城里，锤子也没闲着。",
+      "de": "Als das Feuer aus war, standen in Alt- und Neustadt über siebenhundert Häuser dachlos und schwarz da, und mehrere Tausend Menschen hatten keine Bleibe. Niemand kam mit einem Plan für eine neue Stadt. Ein abgebranntes Haus war das Problem seines Besitzers: Wer das Grundstück hatte, räumte den Schutt und baute neu, sobald er es sich leisten konnte, in dem Stil, den der Baumeister der Stunde vorschlug.\n\nUnd der Baumeister der Stunde schlug Barock vor.\n\nEin Feuer nimmt Dächer, Böden, Treppen und alles andere aus Holz. Dicke Steinmauern und gewölbte Keller überstehen es meist. Also fing niemand bei null an. In der Malá Štupartská, direkt hinter St. Jakob, wurde das Haus „Zum Auge Gottes“ am 21. Juni 1689 zerstört. Seine Keller, fünf gewölbte Räume aus dem 13. und 14. Jahrhundert, überlebten, und etwa fünf Jahre später wuchs darauf ein neues frühbarockes Haus empor. Ein Stück seines alten gotischen Portals ist in der neuen Fassade noch zu sehen.\n\nIm Ungelt, dem alten Zollhof hinter der Teynkirche, brannten die meisten Häuser ab, weshalb die meisten heute Barockfassaden haben. Das Blaue Haus dort besteht eigentlich aus drei mittelalterlichen Häusern, die beim Wiederaufbau zu einem verbunden wurden.\n\n[[b]]In den Gassen, durch die das Feuer gegangen war, behielt die Altstadt ihre mittelalterlichen Knochen und zog barocke Kleider an.[[/b]] Hinter vielen dieser glatt verputzten Fassaden mit ihren geschwungenen Giebeln sind Mauern und Keller drei- oder vierhundert Jahre älter als die Farbe.\n\nDie Pfarreien machten den Anfang. Die Heilig-Geist-Kirche bei der Judenstadt war bis 1691 repariert; der Name ihres Baumeisters, Petr Ehrhard, ist überliefert, der des Architekten nicht. St. Castulus wurde bis 1695 unter Pavel Ignác Bayer barock instand gesetzt, weshalb seine schlanken gotischen Säulen heute hinter Barockaltären stehen.\n\nDie Klarissen von St. Agnes, die das Feuer ärmer als je zuvor zurückgelassen hatte, konnten kaum mehr als flicken. Ihr Kloster erholte sich nie richtig, und keine hundert Jahre später wurde es ganz aufgehoben.\n\nUm die Ecke von Heilig Geist hatten die Minimen von St. Salvator ein eigenes kleines Wunder zu hüten. [[link:the-french-fire-1689]]Beckovský[[/link]], der in jener Nacht durch die verbrannten Gassen gegangen war, schrieb es auf:\n\n[[quote:0]]\n\nWährend also der Rest Prags seine Häuser wieder aufbaute, bauten die Minimen eine Kapelle um ein Paar angesengte hölzerne Füße.\n\nDie größte Aufgabe war St. Jakob. Die Brüder hatten mit dem Wegräumen des Schutts begonnen, als die Asche noch warm war, doch der eigentliche Wiederaufbau begann erst Ende 1690, unter dem Architekten Jan Šimon Pánek. Er versuchte nicht, der Altstadt ihre höchste Kirche zurückzugeben. Er behielt die gotischen Mauern und den alten Grundriss und setzte ein neues Tonnengewölbe etwa fünf Meter tiefer als das eingestürzte. Außerdem kürzte er den Chor, der immer ein wenig schief zum Langhaus gestanden hatte, und rückte ihn so gerade.\n\nAußen wurden die gotischen Formen abgeschlagen. Zwischen 1695 und 1701 bedeckte der Stuckateur Ottavio Mosto die Fassade mit großen Reliefs des heiligen Franziskus, des heiligen Jakobus und des heiligen Antonius. 1702, zwölf Jahre nach Baubeginn, war der Rohbau fertig. 1705 baute Abraham Starck aus Loket die Orgel; seitdem umgebaut und erweitert, wird sie noch immer gespielt und hat heute 8.277 Pfeifen, mehr als jede andere im Land. Das ausgemalte Gewölbe und der Hochaltar mussten noch eine Generation warten, bis 1736–1739.\n\n[[b]]Zurück kam dieselbe Kirche in neuem Mantel: gotische Mauern, ein Barockgewölbe fünf Meter tiefer und eine Fassade, die überhaupt nicht mehr gotisch aussah.[[/b]] Beckovský, der sich an die alte erinnerte, vermerkte, sie sei jetzt viel niedriger als früher. Ob das eine Klage war, sagte er nicht.\n\nEines retteten die Brüder aus dem Feuer: eine spätgotische Pietà, fast zweihundert Jahre alt, die wieder auf den Hochaltar der neuen Kirche kam. Manche Erzählungen verbinden sie mit der alten Geschichte vom Dieb, der sich in der Kirche einschließen ließ, um ihren Schmuck zu stehlen, und am Morgen gefunden wurde, wie ihn die Jungfrau an der Hand festhielt. Der geschwärzte Unterarm hängt noch immer neben der Tür.\n\nPrag hatte seine alten Mauern durch das Feuer gerettet. Die Madonna von St. Jakob, so scheint es, hält die Dinge noch besser fest.\n\nGanz Prag hämmerte und klapperte. Ein paar Gassen weiter, in der Judenstadt, standen die Hämmer auch nicht still."
     },
     "quotes": [
       {
         "text": {
           "en": "In front of that Paulan church, against a wall, stood three wooden figures: Christ hanging on the cross, with the Virgin Mary on one side and St John the Evangelist on the other. The two figures burned up entirely in that fire, and the cross down to the feet, and the figure of Christ; but the fire did not harm the feet, only blackened them, as anyone may still see before that church, on the same spot, in a new little chapel.",
           "cz": "Před tím kostelem Paulánským při jedné zdi stáli tři dřevění obrazové, Kristus Pán na kříži visící a pod ním Panna Marie z jedné a sv. Jan Evangelista z druhé strany stojící; tito dva obrazové také v ten oheň celé shořeli i kříž až po nohy i obraz Krista Pána, nohám však neublížil, toliko že je očadil, což také dosavad od každého spatřiti může před jmenovaným kostelem na tom místě v nové kapličce.",
-          "zh": "在那座保拉会教堂前面，靠着一堵墙，立着三尊木像：十字架上的基督，一边是圣母马利亚，另一边是福音书作者圣约翰。那场火里，两尊像烧得干干净净，十字架和基督像也一直烧到脚边；可那双脚，火没有伤着，只把它们熏黑了。如今谁都还能在那座教堂前、原来的地方，在一座新盖的小礼拜堂里看见。"
+          "zh": "在那座保拉会教堂前面，靠着一堵墙，立着三尊木像：十字架上的基督，一边是圣母马利亚，另一边是福音书作者圣约翰。那场火里，两尊像烧得干干净净，十字架和基督像也一直烧到脚边；可那双脚，火没有伤着，只把它们熏黑了。如今谁都还能在那座教堂前、原来的地方，在一座新盖的小礼拜堂里看见。",
+          "de": "Vor jener Paulanerkirche standen an einer Mauer drei hölzerne Figuren: Christus am Kreuz hängend, auf der einen Seite die Jungfrau Maria, auf der anderen der heilige Evangelist Johannes. Die beiden Figuren verbrannten in jenem Feuer ganz, und das Kreuz bis zu den Füßen, und die Figur Christi; die Füße aber versehrte das Feuer nicht, es schwärzte sie nur, wie jeder noch heute vor jener Kirche an derselben Stelle in einer neuen kleinen Kapelle sehen kann."
         },
         "attribution": {
           "en": "Jan František Beckovský, Poselkyně starých příběhův českých (eyewitness)",
           "cz": "Jan František Beckovský, Poselkyně starých příběhův českých (očitý svědek)",
-          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）"
+          "zh": "贝茨科夫斯基，《波希米亚旧事信使》（亲历者）",
+          "de": "Jan František Beckovský, Poselkyně starých příběhův českých (Augenzeuge)"
         }
       }
     ],
@@ -35967,7 +36184,8 @@ export const historyEvents = [
         "relation": {
           "en": "Rebuilt by Jan Šimon Pánek from 1690 under a vault five metres lower; shell finished 1702, organ 1705",
           "cz": "Od roku 1690 obnoven Janem Šimonem Pánkem s klenbou o pět metrů nižší; hrubá stavba 1702, varhany 1705",
-          "zh": "1690年起由帕内克重建，拱顶低了五米；1702年主体完工，1705年装好管风琴"
+          "zh": "1690年起由帕内克重建，拱顶低了五米；1702年主体完工，1705年装好管风琴",
+          "de": "Ab 1690 von Jan Šimon Pánek unter einem fünf Meter tieferen Gewölbe wieder aufgebaut; Rohbau 1702 fertig, Orgel 1705"
         }
       },
       {
@@ -35975,7 +36193,8 @@ export const historyEvents = [
         "relation": {
           "en": "Largely burned in 1689, which is why most of its houses have Baroque fronts",
           "cz": "Roku 1689 z velké části vyhořel, proto má většina domů barokní fasády",
-          "zh": "1689年大半烧毁，所以如今大多是巴洛克门面"
+          "zh": "1689年大半烧毁，所以如今大多是巴洛克门面",
+          "de": "1689 großenteils abgebrannt, daher haben die meisten seiner Häuser Barockfassaden"
         }
       },
       {
@@ -35983,7 +36202,8 @@ export const historyEvents = [
         "relation": {
           "en": "Repaired in Baroque by 1695: Gothic columns behind Baroque altars",
           "cz": "Do roku 1695 barokně opraven: gotické sloupy za barokními oltáři",
-          "zh": "1695年前修成巴洛克式：哥特式柱子立在巴洛克祭坛后面"
+          "zh": "1695年前修成巴洛克式：哥特式柱子立在巴洛克祭坛后面",
+          "de": "Bis 1695 barock instand gesetzt: gotische Säulen hinter Barockaltären"
         }
       },
       {
@@ -35991,7 +36211,8 @@ export const historyEvents = [
         "relation": {
           "en": "Repaired by 1691, keeping its Gothic shape",
           "cz": "Opraven do roku 1691, gotický tvar si zachoval",
-          "zh": "1691年修好，保留了哥特式的样子"
+          "zh": "1691年修好，保留了哥特式的样子",
+          "de": "Bis 1691 repariert, unter Beibehaltung seiner gotischen Gestalt"
         }
       },
       {
@@ -35999,7 +36220,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Minims' church, where Christ's charred feet got a chapel of their own",
           "cz": "Kostel minimitů, kde očazené nohy Krista dostaly vlastní kapličku",
-          "zh": "最小兄弟会的教堂，基督像那双熏黑的脚在这里有了自己的小礼拜堂"
+          "zh": "最小兄弟会的教堂，基督像那双熏黑的脚在这里有了自己的小礼拜堂",
+          "de": "Die Kirche der Minimen, wo die verkohlten Füße Christi eine eigene Kapelle bekamen"
         }
       },
       {
@@ -36007,7 +36229,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Poor Clares could only patch it; the convent never recovered",
           "cz": "Klarisky ho dokázaly jen záplatovat; klášter se už nevzpamatoval",
-          "zh": "修女们只能缝缝补补，修道院再也没缓过来"
+          "zh": "修女们只能缝缝补补，修道院再也没缓过来",
+          "de": "Die Klarissen konnten es nur flicken; das Kloster erholte sich nie"
         }
       }
     ],
@@ -36018,7 +36241,8 @@ export const historyEvents = [
       {
         "en": "The Old Town around 1700: the soot-streaked Gothic walls of St James under a new, lower roof, with plasterers on the scaffolding shaping a stucco saint over the portal and a crane hoisting stone; in the street, carpenters, stonemasons and carters at work, a burgher's house getting a Baroque gable on its old ground floor, two friars wheeling away rubble, and Beckovský looking up at it all.",
         "cz": "Staré Město kolem roku 1700: očazené gotické zdi kostela sv. Jakuba pod novou, nižší střechou, na lešení štukatéři modelují nad portálem světce a jeřáb zvedá kámen; na ulici pracují tesaři, kameníci a vozkové, měšťanský dům dostává na starém přízemí barokní štít, dva minorité odvážejí sutiny a Beckovský se na to všechno dívá.",
-        "zh": "1700年前后的老城：圣雅各伯教堂熏黑的哥特式墙上，盖着一层更低的新屋顶，脚手架上的灰泥匠正在大门上方塑一尊圣人像，吊车把石块吊上去；街上，木匠、石匠和车夫都在忙，一栋市民住宅在老底层上加起了巴洛克山墙，两个修士推走瓦砾，贝茨科夫斯基抬头看着这一切。"
+        "zh": "1700年前后的老城：圣雅各伯教堂熏黑的哥特式墙上，盖着一层更低的新屋顶，脚手架上的灰泥匠正在大门上方塑一尊圣人像，吊车把石块吊上去；街上，木匠、石匠和车夫都在忙，一栋市民住宅在老底层上加起了巴洛克山墙，两个修士推走瓦砾，贝茨科夫斯基抬头看着这一切。",
+        "de": "Die Altstadt um 1700: die rußgestreiften gotischen Mauern von St. Jakob unter einem neuen, niedrigeren Dach, Stuckateure auf dem Gerüst formen einen Stuckheiligen über dem Portal, und ein Kran hebt Steine; auf der Straße arbeiten Zimmerleute, Steinmetze und Fuhrleute, ein Bürgerhaus bekommt einen Barockgiebel auf sein altes Erdgeschoss, zwei Brüder karren Schutt fort, und Beckovský schaut zu allem hinauf."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Bazilika_svat%C3%A9ho_Jakuba_V%C4%9Bt%C5%A1%C3%ADho_(Star%C3%A9_M%C4%9Bsto)"
@@ -36042,34 +36266,40 @@ export const historyEvents = [
     "year": {
       "en": "1689–1696",
       "cz": "1689–1696",
-      "zh": "1689年－1696年"
+      "zh": "1689年－1696年",
+      "de": "1689–1696"
     },
     "title": {
       "en": "The Same Old Jewish Town",
       "cz": "Pořád totéž Židovské Město",
-      "zh": "还是那座犹太城"
+      "zh": "还是那座犹太城",
+      "de": "Die alte Judenstadt"
     },
     "hookLine": {
       "en": "There were plans for a new Jewish Town, with wide streets and stone houses. What came back was the old one, along the same narrow lanes, with fewer synagogues.",
       "cz": "Byly plány na nové Židovské Město se širokými ulicemi a kamennými domy. Vrátilo se to staré, podél stejných úzkých uliček, jen s menším počtem synagog.",
-      "zh": "官府想要一座街道宽敞、全用石头盖的新犹太城。盖回来的，还是那座窄巷子里的老犹太城，只是会堂少了一半。"
+      "zh": "官府想要一座街道宽敞、全用石头盖的新犹太城。盖回来的，还是那座窄巷子里的老犹太城，只是会堂少了一半。",
+      "de": "Es gab Pläne für eine neue Judenstadt, mit breiten Straßen und Steinhäusern. Zurück kam die alte, entlang derselben engen Gassen, mit weniger Synagogen."
     },
     "summary": {
       "en": "Straight after the fire, the Old Town council had wanted to [[link:the-french-fire-1689]]move the Jewish Town away[[/link]]. That came to nothing. But the authorities had no intention of letting it come back just as it was, either.\n\nSomeone drew up a brand-new Jewish Town: wide streets, every house of stone. Nobody could pay for a town like that. In the end the Jewish Town went back up along its old narrow lanes, house by house, much as it had been before it burned.\n\nNor did its people grow fewer. The commission had meant to count the Jews and send the surplus abroad; not one was sent. Beckovský watched it all with open irritation:\n\n[[quote:0]]\n\nHis figure may well be exaggerated. [[b]]The authorities had drawn up plans for a new town, and what came back was the same old Jewish Town.[[/b]]\n\nThe synagogues fared worse. Before the fire the Jewish Town had thirteen; only six were allowed to be rebuilt.\n\nThe Old-New Synagogue, built of stone, came through the fire. The High Synagogue was repaired by 1691. The Maisel Synagogue had burned to the ground and came back shorter: of its twenty pillars, only fourteen.\n\nBy the old cemetery, the little prayer and study houses that [[link:the-emperor-behind-the-curtain-1592]]Maisel[[/link]] had built, the klausen where Rabbi Loew once taught, had all burned. On their site Rabbi Shelomo Khalish Cohen built a single new synagogue, finished in 1694, the largest in the Jewish Town. Two years later Samuel Oppenheimer, the banker who supplied the emperor's armies, paid for its tall three-tiered Torah ark. It is the only Baroque synagogue left in the old ghetto today.\n\nIn the year the Klausen Synagogue was finished, a twelve-year-old boy from the Jewish Town, Simon Abeles, died at home. His death soon [[link:buried-twice-1694]]set the whole city talking[[/link]].\n\nSo the Old Town and the Jewish Town were built back, lane by lane. The main event, though, was still to come, across the river in the Lesser Town.",
       "cz": "Hned po požáru chtěla staroměstská rada [[link:the-french-fire-1689]]Židovské Město přestěhovat[[/link]]. Sešlo z toho. Úřady ale neměly v úmyslu nechat ho vrátit se úplně takové, jaké bylo.\n\nKdosi nakreslil zcela nové Židovské Město: široké ulice, všechny domy z kamene. Takové město však nikdo nedokázal zaplatit. Nakonec Židovské Město vyrostlo znovu podél svých starých úzkých uliček, dům po domě, skoro takové, jaké bylo, než vyhořelo.\n\nAni lidí v něm neubylo. Komise chtěla Židy sečíst a přebytečné poslat do ciziny; neposlala ani jednoho. Beckovský to všechno sledoval s nepokrytou nevolí:\n\n[[quote:0]]\n\nJeho číslo je možná přehnané. [[b]]Úřady nakreslily plány nového města, a znovu vyrostlo totéž staré Židovské Město.[[/b]]\n\nSynagogy dopadly hůř. Před požárem jich Židovské Město mělo třináct; obnovit se smělo jen šest.\n\nStaronová synagoga, postavená z kamene, požár přečkala. Vysoká synagoga byla opravena do roku 1691. Maiselova synagoga vyhořela do základů a vrátila se kratší: z dvaceti pilířů jich zbylo čtrnáct.\n\nU starého hřbitova vyhořely všechny klausy, malé modlitebny a učebny, které tu postavil [[link:the-emperor-behind-the-curtain-1592]]Maisel[[/link]] a kde kdysi učil rabi Löw. Na jejich místě postavil rabi Šelomo Chališ Kohen jedinou novou synagogu, dokončenou roku 1694, největší v Židovském Městě. O dva roky později jí bankéř Samuel Oppenheimer, který zásoboval císařská vojska, zaplatil vysoký trojdílný svatostánek na Tóru. Dnes je to jediná barokní synagoga, která v bývalém ghettu zůstala.\n\nV roce, kdy byla Klausová synagoga dokončena, zemřel doma dvanáctiletý chlapec ze Židovského Města, Šimon Abeles. Jeho smrt brzy [[link:buried-twice-1694]]rozvířila celé město[[/link]].\n\nTak se Staré Město i Židovské Město ulici po ulici znovu postavily. To hlavní však teprve mělo přijít, za řekou na Malé Straně.",
-      "zh": "大火刚灭，老城议会就想[[link:the-french-fire-1689]]把犹太城迁走[[/link]]，没迁成。可官府也没打算让它原样回来。\n\n有人画了一座全新的犹太城：街道宽敞，房子一律用石头盖。可这样一座城，谁也出不起钱。最后，犹太城还是沿着原来那些窄巷，一栋一栋，差不多照着烧掉前的样子盖了回来。\n\n人也没减下来。委员会本想清点犹太人的人数，把多出来的打发到国外去，结果一个也没打发走。贝茨科夫斯基看着这一切，很不痛快：\n\n[[quote:0]]\n\n他这个数字未必准。[[b]]官府画了一座新城的图纸，盖回来的，还是那座老犹太城。[[/b]]\n\n会堂就没这么幸运了。大火前，犹太城有十三座会堂，重建时只准盖回六座。\n\n老新会堂是石头砌的，挺过了大火。高会堂1691年修好了。迈瑟尔会堂烧得精光，重建时截短了一截，原来的二十根柱子，只剩下十四根。\n\n老墓地旁边，当年[[link:the-emperor-behind-the-curtain-1592]]迈瑟尔[[/link]]盖的几座小经堂，人们叫它们“克劳斯”，罗乌拉比曾在这里讲学，这次全烧光了。拉比什洛莫·哈利什·科恩在原地盖起一座新会堂，1694年完工，是犹太城里最大的会堂。两年后，替皇帝军队筹办给养的银行家萨缪尔·奥本海默，出钱给它添了一座三层高的约柜。如今，它是老犹太区仅存的巴洛克式会堂。\n\n就在克劳斯会堂完工的那一年，犹太城里一个十二岁的男孩，西蒙·阿贝勒斯，死在了家里。他的死，很快就[[link:buried-twice-1694]]闹得满城风雨[[/link]]。\n\n老城和犹太城，就这样一条巷子一条巷子地盖了回来。可接下来的重头戏，在河对岸的小城。"
+      "zh": "大火刚灭，老城议会就想[[link:the-french-fire-1689]]把犹太城迁走[[/link]]，没迁成。可官府也没打算让它原样回来。\n\n有人画了一座全新的犹太城：街道宽敞，房子一律用石头盖。可这样一座城，谁也出不起钱。最后，犹太城还是沿着原来那些窄巷，一栋一栋，差不多照着烧掉前的样子盖了回来。\n\n人也没减下来。委员会本想清点犹太人的人数，把多出来的打发到国外去，结果一个也没打发走。贝茨科夫斯基看着这一切，很不痛快：\n\n[[quote:0]]\n\n他这个数字未必准。[[b]]官府画了一座新城的图纸，盖回来的，还是那座老犹太城。[[/b]]\n\n会堂就没这么幸运了。大火前，犹太城有十三座会堂，重建时只准盖回六座。\n\n老新会堂是石头砌的，挺过了大火。高会堂1691年修好了。迈瑟尔会堂烧得精光，重建时截短了一截，原来的二十根柱子，只剩下十四根。\n\n老墓地旁边，当年[[link:the-emperor-behind-the-curtain-1592]]迈瑟尔[[/link]]盖的几座小经堂，人们叫它们“克劳斯”，罗乌拉比曾在这里讲学，这次全烧光了。拉比什洛莫·哈利什·科恩在原地盖起一座新会堂，1694年完工，是犹太城里最大的会堂。两年后，替皇帝军队筹办给养的银行家萨缪尔·奥本海默，出钱给它添了一座三层高的约柜。如今，它是老犹太区仅存的巴洛克式会堂。\n\n就在克劳斯会堂完工的那一年，犹太城里一个十二岁的男孩，西蒙·阿贝勒斯，死在了家里。他的死，很快就[[link:buried-twice-1694]]闹得满城风雨[[/link]]。\n\n老城和犹太城，就这样一条巷子一条巷子地盖了回来。可接下来的重头戏，在河对岸的小城。",
+      "de": "Gleich nach dem Brand hatte der Altstädter Rat die [[link:the-french-fire-1689]]Judenstadt verlegen[[/link]] wollen. Daraus wurde nichts. Aber die Behörden hatten auch nicht vor, sie genau so zurückkommen zu lassen, wie sie gewesen war.\n\nJemand zeichnete eine nagelneue Judenstadt: breite Straßen, jedes Haus aus Stein. Eine solche Stadt konnte niemand bezahlen. Am Ende wurde die Judenstadt entlang ihrer alten engen Gassen wieder aufgebaut, Haus für Haus, ziemlich so, wie sie vor dem Brand gewesen war.\n\nAuch ihre Bewohner wurden nicht weniger. Die Kommission hatte die Juden zählen und den Überschuss ins Ausland schicken wollen; nicht einer wurde fortgeschickt. Beckovský sah all dem mit unverhohlenem Ärger zu:\n\n[[quote:0]]\n\nSeine Zahl mag durchaus übertrieben sein. [[b]]Die Behörden hatten Pläne für eine neue Stadt gezeichnet, und zurück kam dieselbe alte Judenstadt.[[/b]]\n\nSchlechter erging es den Synagogen. Vor dem Brand hatte die Judenstadt dreizehn gehabt; nur sechs durften wieder aufgebaut werden.\n\nDie steinerne Altneusynagoge überstand das Feuer. Die Hohe Synagoge war bis 1691 repariert. Die Maisel-Synagoge war bis auf den Grund abgebrannt und kam kürzer zurück: Von ihren zwanzig Pfeilern blieben nur vierzehn.\n\nBeim alten Friedhof waren die kleinen Bet- und Lehrhäuser, die [[link:the-emperor-behind-the-curtain-1592]]Maisel[[/link]] gebaut hatte, die Klausen, in denen einst Rabbi Löw gelehrt hatte, alle abgebrannt. An ihrer Stelle baute Rabbi Schelomo Khalisch Cohen eine einzige neue Synagoge, 1694 fertig, die größte der Judenstadt. Zwei Jahre später bezahlte Samuel Oppenheimer, der Bankier, der die Heere des Kaisers versorgte, ihren hohen dreistufigen Toraschrein. Sie ist heute die einzige Barocksynagoge im alten Ghetto.\n\nIn dem Jahr, in dem die Klausen-Synagoge fertig wurde, starb ein zwölfjähriger Junge aus der Judenstadt, Simon Abeles, zu Hause. Über seinen Tod [[link:buried-twice-1694]]redete bald die ganze Stadt[[/link]].\n\nSo wurden Altstadt und Judenstadt Gasse für Gasse wieder aufgebaut. Das Hauptereignis aber stand noch bevor, auf der anderen Seite des Flusses, auf der Kleinseite."
     },
     "quotes": [
       {
         "text": {
           "en": "The commission appointed for this worked so hard and did so much that nothing at all came of it; and the Jews, who were to have been reduced, grew within a few years by several thousand heads, so much that in 1703 the commissioners counted only 101 more Christians in the Old Town of Prague than there were Prague Jews.",
           "cz": "Ta nařízená komise tak mnoho s celou prací svou způsobila a vypracovala, že z toho ze všeho nic nebylo a Židovstvo, které umenšené býti mělo, v těch některých letech o několik tisíc hlav se rozmnožilo tak velice, že křesťanův léta 1703 v Starém Městě pražském toliko o 101 víceji nežli pražského Židovstva se nacházelo.",
-          "zh": "那个奉命成立的委员会忙前忙后，费了那么大力气，到头来什么也没办成；犹太人本该减少，几年之内反倒多出了好几千口，多到1703年委员们清点时，布拉格老城的基督徒只比布拉格的犹太人多一百零一个。"
+          "zh": "那个奉命成立的委员会忙前忙后，费了那么大力气，到头来什么也没办成；犹太人本该减少，几年之内反倒多出了好几千口，多到1703年委员们清点时，布拉格老城的基督徒只比布拉格的犹太人多一百零一个。",
+          "de": "Die dazu bestellte Kommission arbeitete so fleißig und tat so viel, dass gar nichts daraus wurde; und die Juden, die verringert werden sollten, vermehrten sich binnen weniger Jahre um mehrere Tausend Köpfe, so sehr, dass die Kommissare 1703 in der Prager Altstadt nur 101 Christen mehr zählten, als es Prager Juden gab."
         },
         "attribution": {
           "en": "Jan František Beckovský, Poselkyně starých příběhův českých",
           "cz": "Jan František Beckovský, Poselkyně starých příběhův českých",
-          "zh": "贝茨科夫斯基，《波希米亚旧事信使》"
+          "zh": "贝茨科夫斯基，《波希米亚旧事信使》",
+          "de": "Jan František Beckovský, Poselkyně starých příběhův českých"
         }
       }
     ],
@@ -36080,6 +36310,7 @@ export const historyEvents = [
           "en": "The Jewish Town, rebuilt along its old lanes after the fire.",
           "cz": "Židovské Město, po požáru znovu postavené podél starých uliček.",
           "zh": "火灾后沿着老巷子重建起来的犹太城。",
+          "de": "Die Judenstadt, nach dem Brand entlang ihrer alten Gassen wieder aufgebaut.",
         }
       },
       {
@@ -36087,7 +36318,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built in 1694 where Maisel's burnt klausen had stood; its Torah ark was added in 1696",
           "cz": "Postavena roku 1694 na místě Maiselových vyhořelých klaus; svatostánek na Tóru přibyl roku 1696",
-          "zh": "1694年建在迈瑟尔那几座烧毁的克劳斯原址上，1696年添了约柜"
+          "zh": "1694年建在迈瑟尔那几座烧毁的克劳斯原址上，1696年添了约柜",
+          "de": "1694 dort erbaut, wo Maisels abgebrannte Klausen gestanden hatten; ihr Toraschrein kam 1696 hinzu"
         }
       },
       {
@@ -36095,7 +36327,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Klausen Synagogue was rebuilt on its edge, where Maisel's klausen had stood",
           "cz": "Na jeho okraji, kde stávaly Maiselovy klausy, byla postavena Klausová synagoga",
-          "zh": "克劳斯会堂就重建在它的边上，迈瑟尔那几座克劳斯原来的位置"
+          "zh": "克劳斯会堂就重建在它的边上，迈瑟尔那几座克劳斯原来的位置",
+          "de": "An seinem Rand wurde die Klausen-Synagoge wieder aufgebaut, wo Maisels Klausen gestanden hatten"
         }
       },
       {
@@ -36103,7 +36336,8 @@ export const historyEvents = [
         "relation": {
           "en": "Burned to the ground in 1689 and rebuilt shorter, with fourteen pillars instead of twenty",
           "cz": "Roku 1689 vyhořela do základů a byla obnovena kratší, se čtrnácti pilíři místo dvaceti",
-          "zh": "1689年烧得精光，重建时截短了，二十根柱子只剩十四根"
+          "zh": "1689年烧得精光，重建时截短了，二十根柱子只剩十四根",
+          "de": "1689 bis auf den Grund abgebrannt und kürzer wieder aufgebaut, mit vierzehn statt zwanzig Pfeilern"
         }
       },
       {
@@ -36111,7 +36345,8 @@ export const historyEvents = [
         "relation": {
           "en": "Damaged in the fire and repaired by 1691",
           "cz": "Požárem poškozena, opravena do roku 1691",
-          "zh": "在大火中受损，1691年修好"
+          "zh": "在大火中受损，1691年修好",
+          "de": "Im Brand beschädigt und bis 1691 repariert"
         }
       },
       {
@@ -36119,7 +36354,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built of stone, it came through the fire of 1689",
           "cz": "Kamenná, požár roku 1689 přečkala",
-          "zh": "石头砌的，挺过了1689年的大火"
+          "zh": "石头砌的，挺过了1689年的大火",
+          "de": "Aus Stein gebaut, überstand sie den Brand von 1689"
         }
       },
       {
@@ -36127,7 +36363,8 @@ export const historyEvents = [
         "relation": {
           "en": "Where Simon Abeles was buried as a martyr in 1694",
           "cz": "Zde byl roku 1694 pohřben jako mučedník Šimon Abeles",
-          "zh": "1694年，西蒙·阿贝勒斯作为殉道者葬在这里"
+          "zh": "1694年，西蒙·阿贝勒斯作为殉道者葬在这里",
+          "de": "Hier wurde Simon Abeles 1694 als Märtyrer beigesetzt"
         }
       }
     ],
@@ -36138,7 +36375,8 @@ export const historyEvents = [
       {
         "en": "The Jewish Town in the early 1690s: an imperial commissioner in a grey wig holds a plan of neat, straight, wide streets, while behind him the residents rebuild their houses along the old crooked lane; at its end stands the Old-New Synagogue, untouched by the fire, with a new synagogue going up under scaffolding nearby.",
         "cz": "Židovské Město na začátku 90. let 17. století: císařský komisař v šedé paruce drží plán úhledných, rovných a širokých ulic, zatímco za ním obyvatelé stavějí své domy znovu podél staré křivolaké uličky; na jejím konci stojí požárem nedotčená Staronová synagoga a opodál roste v lešení nová synagoga.",
-        "zh": "1690年代初的犹太城：戴灰色假发的帝国委员举着一张街道笔直宽敞的图纸，他身后，居民们正沿着原来那条弯弯曲曲的老巷子重盖房子；巷子尽头是没被大火烧到的老新会堂，旁边一座新会堂正搭着脚手架往上盖。"
+        "zh": "1690年代初的犹太城：戴灰色假发的帝国委员举着一张街道笔直宽敞的图纸，他身后，居民们正沿着原来那条弯弯曲曲的老巷子重盖房子；巷子尽头是没被大火烧到的老新会堂，旁边一座新会堂正搭着脚手架往上盖。",
+        "de": "Die Judenstadt Anfang der 1690er-Jahre: Ein kaiserlicher Kommissar mit grauer Perücke hält einen Plan mit ordentlichen, geraden, breiten Straßen, während hinter ihm die Bewohner ihre Häuser entlang der alten krummen Gasse wieder aufbauen; an ihrem Ende steht die vom Feuer unversehrte Altneusynagoge, und daneben wächst unter Gerüsten eine neue Synagoge empor."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Klausen_Synagogue"
@@ -36162,46 +36400,54 @@ export const historyEvents = [
     "year": {
       "en": "1630–1698",
       "cz": "1630–1698",
-      "zh": "1630年－1698年"
+      "zh": "1630年－1698年",
+      "de": "1630–1698"
     },
     "title": {
       "en": "Buried Twice",
       "cz": "Pohřben dvakrát",
-      "zh": "葬了两次的孩子"
+      "zh": "葬了两次的孩子",
+      "de": "Zweimal begraben"
     },
     "hookLine": {
       "en": "In the 1690s the Jesuits set out to win the Jewish Town's children. One of them, a twelve-year-old boy, died at home and was buried twice: once by his family, once by the Jesuits, as a martyr.",
       "cz": "V 90. letech 17. století se jezuité snažili získat děti ze Židovského Města. Jedno z nich, dvanáctiletý chlapec, zemřelo doma a bylo pohřbeno dvakrát: jednou rodinou, podruhé jezuity, jako mučedník.",
-      "zh": "1690年代，耶稣会想把犹太城的孩子争取过来。其中一个十二岁的男孩死在家里，被葬了两次：一次是家人，一次是耶稣会，当作殉道者。"
+      "zh": "1690年代，耶稣会想把犹太城的孩子争取过来。其中一个十二岁的男孩死在家里，被葬了两次：一次是家人，一次是耶稣会，当作殉道者。",
+      "de": "In den 1690er-Jahren machten sich die Jesuiten daran, die Kinder der Judenstadt zu gewinnen. Eines von ihnen, ein zwölfjähriger Junge, starb zu Hause und wurde zweimal begraben: einmal von seiner Familie, einmal von den Jesuiten, als Märtyrer."
     },
     "summary": {
       "en": "After the Thirty Years' War, the Jews were almost the only non-Catholics the law still tolerated in Bohemia, and the Church wanted them converted. As early as 1630 Ferdinand II ordered them to attend Jesuit sermons and catechism classes; the Jewish Town refused to go, and the plan came to nothing. In the 1690s the Jesuits tried again, and this time it was the children they had their eye on.\n\nSimon Abeles was twelve, the son of the merchant Lazar Abeles and grandson of the head of the Jewish community. In the autumn of 1693 he ran away to the Jesuits of the Klementinum and said he wanted to become a Christian. His father took him home. He was never baptised.\n\nOn 21 February 1694 Simon died at home, and the family buried him quickly in the old cemetery. How he died is still not known: he may have been ill for a long time, or he may have been beaten. Four days later an anonymous letter reached the authorities. The body was dug up, and the doctors found a wound on the temple and broken bones in the neck.\n\nThe case went to the Court of Appeal, the same court that [[link:the-french-fire-1689]]five years earlier[[/link]] had declared the fire the work of the French. [[b]]This time, too, the court soon knew what it was looking for: not how the boy had died, but that his father had killed him out of hatred of the Christian faith.[[/b]]\n\nLazar was locked in the tower of the Old Town Hall and denied everything. A few hours after he was confronted with a servant girl who was herself preparing for baptism, he was found hanged in his cell, still in chains. The court called it suicide, and on 16 March it executed his corpse: the heart was cut out, and the body quartered and burned.\n\nHis widow then named Löbl Kurtzhandl, a young relative who had lived with the family. He denied it even under torture, and on 19 April he was sentenced to be broken on the wheel. Emperor Leopold ordered the execution stayed and a lawyer found for him. The court refused:\n\n[[quote:0]]\n\nAfter the eleventh blow of the wheel, Kurtzhandl agreed to be baptised, and was then killed with a blow to the neck. He kept saying that he had been convicted on the word of bribed witnesses.\n\nOn 31 March sixteen young men in red cloaks carried Simon's coffin from the Old Town Hall to the Týn Church, while soldiers held back the crowd. It was said that the body was still bleeding, and people pushed forward to soak their handkerchiefs in the blood.\n\nFour years later the Jesuit Johann Eder's book about him came out in German in Prague, under this title:\n\n[[quote:1]]\n\nA Jewish boy who had never been baptised became Prague's unofficial saint, and the efforts to convert the Jews grew stronger. From the Jewish side, only a single Yiddish song survives, about Kurtzhandl's last hours. In the 20th century the journalist Egon Erwin Kisch went through the court file and found no evidence in it against Kurtzhandl.\n\n[[b]]Simon Abeles was buried twice: once in secret by his family, and once in state by the Jesuits.[[/b]] Which of the two he would have wanted, nobody asked him.",
       "cz": "Po třicetileté válce byli Židé téměř jedinými nekatolíky, které zákon v Čechách ještě trpěl, a církev je chtěla obrátit. Už roku 1630 jim Ferdinand II. nařídil chodit na jezuitská kázání a katecheze; Židovské Město odmítlo a z plánu sešlo. V 90. letech 17. století to jezuité zkusili znovu a tentokrát se zaměřili na děti.\n\nŠimonovi Abelesovi bylo dvanáct, byl synem obchodníka Lazara Abelese a vnukem primase židovské obce. Na podzim 1693 utekl k jezuitům do Klementina a řekl, že se chce stát křesťanem. Otec ho odvedl domů. Pokřtěn nikdy nebyl.\n\nDne 21. února 1694 Šimon doma zemřel a rodina ho rychle pohřbila na starém hřbitově. Jak zemřel, se dodnes neví: mohl být dlouho nemocný, nebo mohl být bit. O čtyři dny později dostaly úřady anonymní udání. Tělo bylo exhumováno a lékaři našli na spánku ránu a zlomené krční obratle.\n\nPřípad převzal apelační soud, týž, který [[link:the-french-fire-1689]]před pěti lety[[/link]] prohlásil, že oheň založili Francouzi. [[b]]I tentokrát soud brzy věděl, co hledá: ne to, jak chlapec zemřel, ale že ho otec zabil z nenávisti ke křesťanské víře.[[/b]]\n\nLazara zavřeli do věže Staroměstské radnice a všechno popíral. Pár hodin po konfrontaci se služebnou, která se sama připravovala ke křtu, ho našli v cele oběšeného, stále v okovech. Soud to prohlásil za sebevraždu a 16. března popravil jeho mrtvé tělo: vyňali mu srdce, tělo rozčtvrtili a spálili.\n\nVdova pak jmenovala Löbla Kurtzhandla, mladého příbuzného, který v domě bydlel. Zapíral i na mučidlech a 19. dubna byl odsouzen k lámání kolem. Císař Leopold nařídil popravu odložit a dát mu obhájce. Soud odmítl:\n\n[[quote:0]]\n\nPo jedenácté ráně kolem svolil Kurtzhandl ke křtu a pak ho dorazili ranou do vazu. Stále opakoval, že ho odsoudili na slovo podplacených svědků.\n\nDne 31. března neslo šestnáct mládenců v červených pláštích Šimonovu rakev od Staroměstské radnice k Týnskému chrámu a vojáci zadržovali dav. Říkalo se, že tělo stále krvácí, a lidé se tlačili, aby si do krve namočili kapesníky.\n\nO čtyři roky později vyšla v Praze německy kniha jezuity Jana Edera o něm, s tímto názvem:\n\n[[quote:1]]\n\nŽidovský chlapec, který nikdy nebyl pokřtěn, se stal neoficiálním pražským světcem a snahy o obrácení Židů zesílily. Ze židovské strany se dochovala jediná píseň v jidiš, o posledních hodinách Kurtzhandla. Ve 20. století prošel soudní spis novinář Egon Erwin Kisch a žádný důkaz proti Kurtzhandlovi v něm nenašel.\n\n[[b]]Šimon Abeles byl pohřben dvakrát: jednou potichu vlastní rodinou, podruhé okázale jezuity.[[/b]] Který z těch pohřbů by chtěl on sám, se ho nikdo nezeptal.",
-      "zh": "三十年战争之后，在波希米亚，犹太人几乎是法律还容得下的唯一一群非天主教徒，教会想让他们改宗。早在1630年，斐迪南二世就下令犹太人去听耶稣会士布道、上教理课；犹太城硬是不去，最后不了了之。到了1690年代，耶稣会又卷土重来，这一回，他们盯上的是孩子。\n\n西蒙·阿贝勒斯十二岁，商人拉扎尔·阿贝勒斯的儿子，祖父是犹太社区的首领。1693年秋天，他跑到克莱门蒂努姆的耶稣会士那里，说想当基督徒。父亲把他领回了家。他始终没有受洗。\n\n1694年2月21日，西蒙死在家里，家人匆匆把他埋进了老墓地。他是怎么死的，至今说不清：可能病了很久，也可能挨了打。四天后，一封匿名信送到了官府。尸体被挖了出来，医生在他太阳穴上找到一处伤，颈骨也断了。\n\n案子交给了上诉法院，就是[[link:the-french-fire-1689]]五年前[[/link]]认定“火是法国人放的”那个法院。[[b]]这一回，法院也很快就知道自己要找什么了：不是孩子怎么死的，而是他父亲出于对基督信仰的仇恨杀了他。[[/b]]\n\n拉扎尔被关进老城市政厅的塔楼，什么都不认。和一个正准备受洗的女仆对质后没过几个钟头，他被发现吊死在牢房里，身上还戴着镣铐。法院说是自杀，3月16日又“处决”了他的尸体：挖出心脏，分尸，焚烧。\n\n他的遗孀又供出了一个名字：住在他们家的年轻亲戚勒布尔·库尔茨汉德尔。他上了刑也不认，4月19日被判轮刑。利奥波德皇帝下令暂缓行刑，给他找个律师。法院拒绝了：\n\n[[quote:0]]\n\n挨到第十一下，库尔茨汉德尔答应受洗，随后被一击断颈而死。他一直说，定他罪的证人是被收买的。\n\n3月31日，十六个披红斗篷的年轻人抬着西蒙的棺材，从老城市政厅一路走到提恩教堂，士兵拦着挤上来的人群。据说尸体还在流血，人们挤上前去，拿手帕去蘸。\n\n四年后，耶稣会士埃德尔写他的书在布拉格出了德文版，书名是这样的：\n\n[[quote:1]]\n\n一个从没受过洗的犹太孩子，成了布拉格非正式的圣人，劝犹太人改宗的力度也越来越大。犹太人这边，只留下一首意第绪语的歌，讲库尔茨汉德尔最后的时辰。二十世纪，记者基希翻遍卷宗，没找到任何对他不利的证据。\n\n[[b]]西蒙·阿贝勒斯被葬了两次：一次是家人悄悄地埋，一次是耶稣会士风风光光地葬。[[/b]]这两次里他自己想要哪一次，没有人问过他。"
+      "zh": "三十年战争之后，在波希米亚，犹太人几乎是法律还容得下的唯一一群非天主教徒，教会想让他们改宗。早在1630年，斐迪南二世就下令犹太人去听耶稣会士布道、上教理课；犹太城硬是不去，最后不了了之。到了1690年代，耶稣会又卷土重来，这一回，他们盯上的是孩子。\n\n西蒙·阿贝勒斯十二岁，商人拉扎尔·阿贝勒斯的儿子，祖父是犹太社区的首领。1693年秋天，他跑到克莱门蒂努姆的耶稣会士那里，说想当基督徒。父亲把他领回了家。他始终没有受洗。\n\n1694年2月21日，西蒙死在家里，家人匆匆把他埋进了老墓地。他是怎么死的，至今说不清：可能病了很久，也可能挨了打。四天后，一封匿名信送到了官府。尸体被挖了出来，医生在他太阳穴上找到一处伤，颈骨也断了。\n\n案子交给了上诉法院，就是[[link:the-french-fire-1689]]五年前[[/link]]认定“火是法国人放的”那个法院。[[b]]这一回，法院也很快就知道自己要找什么了：不是孩子怎么死的，而是他父亲出于对基督信仰的仇恨杀了他。[[/b]]\n\n拉扎尔被关进老城市政厅的塔楼，什么都不认。和一个正准备受洗的女仆对质后没过几个钟头，他被发现吊死在牢房里，身上还戴着镣铐。法院说是自杀，3月16日又“处决”了他的尸体：挖出心脏，分尸，焚烧。\n\n他的遗孀又供出了一个名字：住在他们家的年轻亲戚勒布尔·库尔茨汉德尔。他上了刑也不认，4月19日被判轮刑。利奥波德皇帝下令暂缓行刑，给他找个律师。法院拒绝了：\n\n[[quote:0]]\n\n挨到第十一下，库尔茨汉德尔答应受洗，随后被一击断颈而死。他一直说，定他罪的证人是被收买的。\n\n3月31日，十六个披红斗篷的年轻人抬着西蒙的棺材，从老城市政厅一路走到提恩教堂，士兵拦着挤上来的人群。据说尸体还在流血，人们挤上前去，拿手帕去蘸。\n\n四年后，耶稣会士埃德尔写他的书在布拉格出了德文版，书名是这样的：\n\n[[quote:1]]\n\n一个从没受过洗的犹太孩子，成了布拉格非正式的圣人，劝犹太人改宗的力度也越来越大。犹太人这边，只留下一首意第绪语的歌，讲库尔茨汉德尔最后的时辰。二十世纪，记者基希翻遍卷宗，没找到任何对他不利的证据。\n\n[[b]]西蒙·阿贝勒斯被葬了两次：一次是家人悄悄地埋，一次是耶稣会士风风光光地葬。[[/b]]这两次里他自己想要哪一次，没有人问过他。",
+      "de": "Nach dem Dreißigjährigen Krieg waren die Juden fast die einzigen Nichtkatholiken, die das Gesetz in Böhmen noch duldete, und die Kirche wollte sie bekehren. Schon 1630 befahl Ferdinand II. ihnen, jesuitische Predigten und Katechismusstunden zu besuchen; die Judenstadt weigerte sich hinzugehen, und der Plan verlief im Sand. In den 1690er-Jahren versuchten es die Jesuiten erneut, und diesmal hatten sie es auf die Kinder abgesehen.\n\nSimon Abeles war zwölf, Sohn des Kaufmanns Lazar Abeles und Enkel des Vorstehers der jüdischen Gemeinde. Im Herbst 1693 lief er zu den Jesuiten ins Klementinum und sagte, er wolle Christ werden. Sein Vater holte ihn nach Hause. Getauft wurde er nie.\n\nAm 21. Februar 1694 starb Simon zu Hause, und die Familie begrub ihn rasch auf dem alten Friedhof. Wie er starb, weiß man bis heute nicht: Er war vielleicht lange krank gewesen, vielleicht wurde er geschlagen. Vier Tage später erreichte die Behörden ein anonymer Brief. Die Leiche wurde ausgegraben, und die Ärzte fanden eine Wunde an der Schläfe und gebrochene Knochen im Nacken.\n\nDer Fall ging an das Appellationsgericht, dasselbe Gericht, das [[link:the-french-fire-1689]]fünf Jahre zuvor[[/link]] den Brand zum Werk der Franzosen erklärt hatte. [[b]]Auch diesmal wusste das Gericht bald, wonach es suchte: nicht, wie der Junge gestorben war, sondern dass sein Vater ihn aus Hass auf den christlichen Glauben getötet hatte.[[/b]]\n\nLazar wurde im Turm des Altstädter Rathauses eingesperrt und leugnete alles. Wenige Stunden, nachdem man ihn einer Magd gegenübergestellt hatte, die sich selbst auf die Taufe vorbereitete, wurde er erhängt in seiner Zelle gefunden, noch in Ketten. Das Gericht nannte es Selbstmord und vollstreckte am 16. März das Urteil an seiner Leiche: Das Herz wurde herausgeschnitten, der Körper gevierteilt und verbrannt.\n\nSeine Witwe nannte daraufhin Löbl Kurtzhandl, einen jungen Verwandten, der bei der Familie gewohnt hatte. Er leugnete selbst unter der Folter, und am 19. April wurde er zum Rädern verurteilt. Kaiser Leopold ordnete an, die Hinrichtung aufzuschieben und ihm einen Anwalt zu stellen. Das Gericht lehnte ab:\n\n[[quote:0]]\n\nNach dem elften Schlag mit dem Rad willigte Kurtzhandl in die Taufe ein und wurde dann mit einem Schlag auf den Nacken getötet. Bis zuletzt sagte er, er sei auf das Wort bestochener Zeugen hin verurteilt worden.\n\nAm 31. März trugen sechzehn junge Männer in roten Mänteln Simons Sarg vom Altstädter Rathaus in die Teynkirche, während Soldaten die Menge zurückhielten. Man erzählte, der Leichnam blute noch, und die Leute drängten nach vorn, um ihre Taschentücher in das Blut zu tauchen.\n\nVier Jahre später erschien in Prag das Buch des Jesuiten Johann Eder über ihn auf Deutsch, unter diesem Titel:\n\n[[quote:1]]\n\nEin jüdischer Junge, der nie getauft worden war, wurde zum inoffiziellen Heiligen Prags, und die Bemühungen um die Bekehrung der Juden wurden stärker. Von jüdischer Seite ist nur ein einziges jiddisches Lied erhalten, über Kurtzhandls letzte Stunden. Im 20. Jahrhundert ging der Journalist Egon Erwin Kisch die Gerichtsakte durch und fand darin keinen Beweis gegen Kurtzhandl.\n\n[[b]]Simon Abeles wurde zweimal begraben: einmal heimlich von seiner Familie und einmal feierlich von den Jesuiten.[[/b]] Was davon er gewollt hätte, hat ihn niemand gefragt."
     },
     "quotes": [
       {
         "text": {
           "en": "…since so much depends, for the public, on its being carried out swiftly.",
           "cz": "…poněvadž veřejnosti na rychlém vykonání tolik záleží.",
-          "zh": "……因为尽快行刑，对公众关系重大。"
+          "zh": "……因为尽快行刑，对公众关系重大。",
+          "de": "…da dem Publikum so viel an der schleunigen Vollstreckung gelegen ist."
         },
         "attribution": {
           "en": "The Court of Appeal, refusing the emperor's stay of execution, 1694 (as quoted by Egon Erwin Kisch)",
           "cz": "Apelační soud, když odmítl císařův odklad popravy, 1694 (podle Egona Erwina Kische)",
-          "zh": "上诉法院拒绝皇帝暂缓行刑的命令，1694年（据基希引述）"
+          "zh": "上诉法院拒绝皇帝暂缓行刑的命令，1694年（据基希引述）",
+          "de": "Das Appellationsgericht, als es den Aufschub des Kaisers ablehnte, 1694 (zitiert nach Egon Erwin Kisch)"
         }
       },
       {
         "text": {
           "en": "The Manly Steadfastness of the twelve-year-old boy Simon Abeles, which he showed in defending the Christian faith, when Lazarus Abeles, his Jewish father, cruelly murdered him out of hatred of the faith, in Prague on 21 February 1694.",
           "cz": "Mužná stálost dvanáctiletého chlapce Šimona Abelese, kterou prokázal, aby uhájil křesťanskou víru, když ho jeho židovský otec Lazar Abeles z nenávisti k víře 21. února 1694 v Praze krutě zavraždil.",
-          "zh": "十二岁男孩西蒙·阿贝勒斯为捍卫基督信仰所表现的大丈夫般的坚贞：其犹太父亲拉撒路·阿贝勒斯出于对信仰的仇恨，于1694年2月21日在布拉格将其残忍杀害。"
+          "zh": "十二岁男孩西蒙·阿贝勒斯为捍卫基督信仰所表现的大丈夫般的坚贞：其犹太父亲拉撒路·阿贝勒斯出于对信仰的仇恨，于1694年2月21日在布拉格将其残忍杀害。",
+          "de": "Die männliche Standhaftigkeit des zwölfjährigen Knaben Simon Abeles, die er in Verteidigung des christlichen Glaubens bewiesen hat, als ihn Lazarus Abeles, sein jüdischer Vater, aus Glaubenshass grausam ermordete, zu Prag am 21. Februar 1694."
         },
         "attribution": {
           "en": "Title of the German edition of Johann Eder's book, Prague 1698",
           "cz": "Název německého vydání knihy Jana Edera, Praha 1698",
-          "zh": "埃德尔一书德文版的书名，布拉格，1698年"
+          "zh": "埃德尔一书德文版的书名，布拉格，1698年",
+          "de": "Titel der deutschen Ausgabe von Johann Eders Buch, Prag 1698 (in heutiger Schreibung)"
         }
       }
     ],
@@ -36232,22 +36478,26 @@ export const historyEvents = [
     "year": {
       "en": "1703–1752",
       "cz": "1703–1752",
-      "zh": "1703年－1752年"
+      "zh": "1703年－1752年",
+      "de": "1703–1752"
     },
     "title": {
       "en": "Father, Son and a Dome",
       "cz": "Otec, syn a kopule",
-      "zh": "父子与穹顶"
+      "zh": "父子与穹顶",
+      "de": "Vater, Sohn und eine Kuppel"
     },
     "hookLine": {
       "en": "The father built the front half of St Nicholas in the Lesser Town, the son the back half and the dome. Neither lived to see it finished.",
       "cz": "Otec postavil přední polovinu malostranského sv. Mikuláše, syn zadní polovinu a kopuli. Ani jeden se nedožil jeho dokončení.",
-      "zh": "小城的圣尼古拉教堂，父亲盖了前半座，儿子盖了后半座和穹顶。两个人谁也没看到它完工。"
+      "zh": "小城的圣尼古拉教堂，父亲盖了前半座，儿子盖了后半座和穹顶。两个人谁也没看到它完工。",
+      "de": "Der Vater baute die vordere Hälfte von St. Nikolaus auf der Kleinseite, der Sohn die hintere Hälfte und die Kuppel. Keiner von beiden erlebte die Vollendung."
     },
     "summary": {
       "en": "In 1673 the Jesuits [[link:a-building-boom-1669]]laid the foundation stone[[/link]] of a new church on the Lesser Town Square, and right beside it the old Gothic church of St Nicholas went on saying Mass as before. The new one hardly grew. The work depended on money from the Kolowrat family, and it dragged on for thirty years.\n\nAround 1703 a Bavarian came onto the site: Christoph Dientzenhofer. He came from a family of masons, and four of his brothers were builders too. He had come to Bohemia in his early twenties to find work, and in 1685 in Prague he married the widow of a builder; the couple moved into the house her late husband had left.\n\nBetween 1703 and 1711 the front of the new church and the first half of its nave went up, a façade that seems to breathe, swelling out and drawing in. Oddly, for such a famous work, not a single contract proves that he designed it.\n\nIn 1711 the finished half was closed off with a temporary wall, and Mass was said inside it. So for more than thirty years two churches of St Nicholas stood side by side on the square, one Gothic, one half Baroque.\n\nThen the work stopped again, this time for twenty-six years. Christoph died in 1722 without seeing it finished.\n\nIt was taken up by his son Kilián Ignác, the boy born [[link:the-french-fire-1689]]ten weeks after the fire[[/link]]. He went to the Jesuit school, set off at nineteen on a long journey through Germany, France and Italy, and worked for some years in Vienna under the great architect Hildebrandt. In 1715 he came home and joined his father's workshop.\n\nHe built a great deal, and fast. Father and son together rebuilt the Břevnov monastery and gave the Loreta its front. His own work is all over Prague: Count Michna's summer palace, later called the Villa Amerika, St Nicholas in the Old Town, St John on the Rock, St Charles Borromeo in the New Town (today the cathedral of Saints Cyril and Methodius), St Thomas in the Lesser Town, the vast Invalidovna for old soldiers in Karlín, and a summer house for his own family. In his lifetime he is said to have had a hand in some two hundred buildings. He married twice and had eighteen children. Not one of his sons became an architect.\n\nIn 1737 he finally got back to the Lesser Town Square. The last of the Gothic church came down, and he added the choir at the back and raised over it a huge copper-roofed dome, as tall as the bell tower beside it. That tower did not belong to the Jesuits but to the Lesser Town: the town had got it as compensation for the houses it lost to the Jesuits' plans.\n\nIn December 1751, with the dome almost finished, Kilián died. The next year his son-in-law, Anselmo Lurago, completed the bell tower.\n\n[[b]]The father built the front half of the church and the son the back half, and neither of them lived to see it finished.[[/b]]\n\nAll the years the church was slowly growing, the Charles Bridge at the foot of the hill had not been idle either.",
       "cz": "Roku 1673 [[link:a-building-boom-1669]]položili jezuité základní kámen[[/link]] nového kostela na Malostranském náměstí a hned vedle starý gotický kostel sv. Mikuláše dál sloužil mše jako dřív. Nový kostel skoro nerostl. Stavba závisela na penězích Kolowratů a táhla se třicet let.\n\nKolem roku 1703 přišel na staveniště Bavorák Kryštof Dientzenhofer. Pocházel z rodiny zedníků a stavitelé byli i čtyři jeho bratři. Do Čech přišel za prací jako dvacetiletý a roku 1685 se v Praze oženil s vdovou po staviteli; manželé se nastěhovali do domu, který jí zanechal zesnulý muž.\n\nV letech 1703–1711 vyrostlo průčelí nového kostela a první polovina lodi, fasáda, která jako by dýchala, vlní se dopředu a dozadu. Zvláštní je, že u tak slavného díla nedokládá jeho autorství jediná smlouva.\n\nRoku 1711 hotovou polovinu uzavřeli provizorní zdí a sloužily se v ní mše. Na náměstí tak přes třicet let stály vedle sebe dva kostely sv. Mikuláše, jeden gotický, druhý napůl barokní.\n\nPak se stavba zase zastavila, tentokrát na dvacet šest let. Kryštof zemřel roku 1722 a dokončení se nedočkal.\n\nUjal se jí jeho syn Kilián Ignác, chlapec narozený [[link:the-french-fire-1689]]deset týdnů po požáru[[/link]]. Chodil do jezuitské školy, v devatenácti se vydal na dlouhou cestu po Německu, Francii a Itálii a několik let pracoval ve Vídni u velkého architekta Hildebrandta. Roku 1715 se vrátil a vstoupil do otcovy dílny.\n\nStavěl hodně a rychle. Otec se synem spolu přestavěli Břevnovský klášter a dali Loretě průčelí. Jeho vlastní díla jsou po celé Praze: Michnův letohrádek, později zvaný Amerika, sv. Mikuláš na Starém Městě, sv. Jan Nepomucký na Skalce, sv. Karel Boromejský na Novém Městě (dnes katedrála sv. Cyrila a Metoděje), sv. Tomáš na Malé Straně, obrovská Invalidovna pro vysloužilé vojáky v Karlíně i letohrádek pro vlastní rodinu. Za svůj život se prý podílel na nějakých dvou stech stavbách. Oženil se dvakrát a měl osmnáct dětí. Ani jeden z jeho synů se nestal architektem.\n\nRoku 1737 se konečně vrátil na Malostranské náměstí. Poslední zbytky gotického kostela padly, on vzadu připojil presbytář a nad ním vztyčil obrovskou kopuli krytou mědí, stejně vysokou jako zvonice vedle. Ta zvonice nepatřila jezuitům, ale Malé Straně: město ji dostalo jako náhradu za domy, o které přišlo kvůli jezuitským plánům.\n\nV prosinci 1751, když byla kopule skoro hotová, Kilián zemřel. Příští rok dokončil zvonici jeho zeť Anselmo Lurago.\n\n[[b]]Otec postavil přední polovinu kostela, syn zadní a ani jeden se nedožil jeho dokončení.[[/b]]\n\nPo všechna ta léta, kdy kostel pomalu rostl, nezahálel ani Karlův most pod kopcem.",
-      "zh": "1673年，耶稣会在小城广场上为新教堂[[link:a-building-boom-1669]]奠了基[[/link]]，旁边那座哥特式的老圣尼古拉教堂，照旧做着弥撒。新教堂却怎么也长不高：工程要靠科洛弗拉特家族的钱，一拖就是三十年。\n\n1703年前后，工地上来了一个巴伐利亚人，克里斯托夫·丁岑霍费尔。他出身泥瓦匠世家，四个兄弟也都是营造师傅。他二十出头来波希米亚找活干，1685年在布拉格娶了一位营造师傅的遗孀，婚后两口子就住在她前夫留下的房子里。\n\n1703年到1711年，新教堂的正面和前半截中殿盖了起来，那面墙像在呼吸，一鼓一缩。说来奇怪，这么出名的作品，却没有一纸合同能证明是他设计的。\n\n1711年，盖好的那半截用一道临时的墙封了起来，就在里面做弥撒。于是小城广场上，两座圣尼古拉教堂并排站了三十多年，一座哥特式，一座半截巴洛克。\n\n然后工程又停了，一停就是二十六年。克里斯托夫1722年去世，没等到它盖完。\n\n接手的是他儿子基利安·伊格纳茨，就是[[link:the-french-fire-1689]]大火后十个星期[[/link]]出生的那个孩子。他在耶稣会学校念书，十九岁出门游历，走遍德意志、法国和意大利，还在维也纳的大建筑师希尔德布兰特手下干过几年。1715年，他回到布拉格，进了父亲的作坊。\n\n他盖得又多又快。父子俩一起重建了布热夫诺夫修道院，还给洛雷塔朝圣地盖了正面。他自己的作品，布拉格城里到处都是：米赫纳伯爵的避暑宫，后来叫“美洲别墅”；老城的圣尼古拉教堂；岩石上的圣内波穆克教堂；新城的圣嘉禄·博罗梅奥教堂，就是今天的圣西里尔与美多德大教堂；小城的圣托马斯教堂；卡林那座给老兵住的巨大荣军院；还有给自家盖的一座避暑别墅。据说他一辈子经手的建筑有两百座。他结过两次婚，生了十八个孩子，没有一个儿子当了建筑师。\n\n1737年，他终于回到了小城广场。剩下的哥特式老教堂拆掉了，他在后面接上唱诗堂，又在上面架起一座巨大的铜皮穹顶，跟旁边的钟楼一样高。那座钟楼不归耶稣会，归小城：耶稣会盖教堂拆了市里的房子，钟楼就是赔给市里的。\n\n1751年12月，穹顶快要完工的时候，基利安去世了。第二年，他的女婿安塞尔莫·卢拉戈把钟楼收了尾。\n\n[[b]]父亲盖了前半座，儿子盖了后半座，两个人谁也没看到它完工的样子。[[/b]]\n\n教堂慢慢长高的那些年，山脚下的查理大桥也没闲着。"
+      "zh": "1673年，耶稣会在小城广场上为新教堂[[link:a-building-boom-1669]]奠了基[[/link]]，旁边那座哥特式的老圣尼古拉教堂，照旧做着弥撒。新教堂却怎么也长不高：工程要靠科洛弗拉特家族的钱，一拖就是三十年。\n\n1703年前后，工地上来了一个巴伐利亚人，克里斯托夫·丁岑霍费尔。他出身泥瓦匠世家，四个兄弟也都是营造师傅。他二十出头来波希米亚找活干，1685年在布拉格娶了一位营造师傅的遗孀，婚后两口子就住在她前夫留下的房子里。\n\n1703年到1711年，新教堂的正面和前半截中殿盖了起来，那面墙像在呼吸，一鼓一缩。说来奇怪，这么出名的作品，却没有一纸合同能证明是他设计的。\n\n1711年，盖好的那半截用一道临时的墙封了起来，就在里面做弥撒。于是小城广场上，两座圣尼古拉教堂并排站了三十多年，一座哥特式，一座半截巴洛克。\n\n然后工程又停了，一停就是二十六年。克里斯托夫1722年去世，没等到它盖完。\n\n接手的是他儿子基利安·伊格纳茨，就是[[link:the-french-fire-1689]]大火后十个星期[[/link]]出生的那个孩子。他在耶稣会学校念书，十九岁出门游历，走遍德意志、法国和意大利，还在维也纳的大建筑师希尔德布兰特手下干过几年。1715年，他回到布拉格，进了父亲的作坊。\n\n他盖得又多又快。父子俩一起重建了布热夫诺夫修道院，还给洛雷塔朝圣地盖了正面。他自己的作品，布拉格城里到处都是：米赫纳伯爵的避暑宫，后来叫“美洲别墅”；老城的圣尼古拉教堂；岩石上的圣内波穆克教堂；新城的圣嘉禄·博罗梅奥教堂，就是今天的圣西里尔与美多德大教堂；小城的圣托马斯教堂；卡林那座给老兵住的巨大荣军院；还有给自家盖的一座避暑别墅。据说他一辈子经手的建筑有两百座。他结过两次婚，生了十八个孩子，没有一个儿子当了建筑师。\n\n1737年，他终于回到了小城广场。剩下的哥特式老教堂拆掉了，他在后面接上唱诗堂，又在上面架起一座巨大的铜皮穹顶，跟旁边的钟楼一样高。那座钟楼不归耶稣会，归小城：耶稣会盖教堂拆了市里的房子，钟楼就是赔给市里的。\n\n1751年12月，穹顶快要完工的时候，基利安去世了。第二年，他的女婿安塞尔莫·卢拉戈把钟楼收了尾。\n\n[[b]]父亲盖了前半座，儿子盖了后半座，两个人谁也没看到它完工的样子。[[/b]]\n\n教堂慢慢长高的那些年，山脚下的查理大桥也没闲着。",
+      "de": "1673 [[link:a-building-boom-1669]]legten die Jesuiten den Grundstein[[/link]] einer neuen Kirche auf dem Kleinseitner Ring, und direkt daneben las man in der alten gotischen Nikolauskirche weiter die Messe wie zuvor. Die neue wuchs kaum. Die Arbeit hing am Geld der Familie Kolowrat und zog sich dreißig Jahre hin.\n\nUm 1703 kam ein Bayer auf die Baustelle: Christoph Dientzenhofer. Er stammte aus einer Maurerfamilie, und vier seiner Brüder waren ebenfalls Baumeister. Mit Anfang zwanzig war er auf Arbeitssuche nach Böhmen gekommen, und 1685 heiratete er in Prag die Witwe eines Baumeisters; das Paar zog in das Haus, das ihr verstorbener Mann hinterlassen hatte.\n\nZwischen 1703 und 1711 wuchsen die Fassade der neuen Kirche und die erste Hälfte ihres Langhauses empor, eine Fassade, die zu atmen scheint, sich vorwölbt und wieder einzieht. Seltsamerweise beweist für ein so berühmtes Werk kein einziger Vertrag, dass er sie entworfen hat.\n\n1711 wurde die fertige Hälfte mit einer provisorischen Wand abgeschlossen, und darin wurde Messe gelesen. So standen mehr als dreißig Jahre lang zwei Nikolauskirchen nebeneinander auf dem Platz, eine gotisch, eine halb barock.\n\nDann ruhte die Arbeit wieder, diesmal sechsundzwanzig Jahre lang. Christoph starb 1722, ohne die Vollendung zu sehen.\n\nWeitergeführt wurde sie von seinem Sohn Kilian Ignaz, dem Jungen, der [[link:the-french-fire-1689]]zehn Wochen nach dem Brand[[/link]] geboren worden war. Er besuchte die Jesuitenschule, brach mit neunzehn zu einer langen Reise durch Deutschland, Frankreich und Italien auf und arbeitete einige Jahre in Wien unter dem großen Architekten Hildebrandt. 1715 kam er heim und trat in die Werkstatt seines Vaters ein.\n\nEr baute viel, und schnell. Vater und Sohn bauten gemeinsam das Kloster Břevnov um und gaben dem Loreto seine Fassade. Seine eigenen Werke sind überall in Prag: das Lustschloss des Grafen Michna, später Villa Amerika genannt, St. Nikolaus in der Altstadt, St. Johann am Felsen, St. Karl Borromäus in der Neustadt (heute die Kathedrale der Heiligen Kyrill und Method), St. Thomas auf der Kleinseite, das riesige Invalidenhaus für alte Soldaten in Karlín und ein Sommerhaus für seine eigene Familie. Zu Lebzeiten soll er an rund zweihundert Bauten beteiligt gewesen sein. Er heiratete zweimal und hatte achtzehn Kinder. Keiner seiner Söhne wurde Architekt.\n\n1737 kam er endlich auf den Kleinseitner Ring zurück. Der Rest der gotischen Kirche wurde abgerissen, und er setzte hinten den Chor an und wölbte darüber eine gewaltige kupfergedeckte Kuppel, so hoch wie der Glockenturm daneben. Dieser Turm gehörte nicht den Jesuiten, sondern der Kleinseite: Die Stadt hatte ihn als Entschädigung für die Häuser bekommen, die sie an die Pläne der Jesuiten verloren hatte.\n\nIm Dezember 1751, als die Kuppel fast fertig war, starb Kilian. Im Jahr darauf vollendete sein Schwiegersohn Anselmo Lurago den Glockenturm.\n\n[[b]]Der Vater baute die vordere Hälfte der Kirche und der Sohn die hintere, und keiner von beiden erlebte ihre Vollendung.[[/b]]\n\nAll die Jahre, in denen die Kirche langsam wuchs, war auch die Karlsbrücke am Fuß des Hügels nicht untätig gewesen."
     },
     "relatedLandmarks": [
       {
@@ -36255,7 +36505,8 @@ export const historyEvents = [
         "relation": {
           "en": "Front and nave 1703–1711 (attributed to Christoph Dientzenhofer), choir and dome 1737–1752 by his son Kilián Ignác",
           "cz": "Průčelí a loď 1703–1711 (připisované Kryštofu Dientzenhoferovi), presbytář a kopule 1737–1752 od jeho syna Kiliána Ignáce",
-          "zh": "正面和中殿1703–1711年（一般认为出自克里斯托夫），唱诗堂和穹顶1737–1752年出自他儿子基利安"
+          "zh": "正面和中殿1703–1711年（一般认为出自克里斯托夫），唱诗堂和穹顶1737–1752年出自他儿子基利安",
+          "de": "Fassade und Langhaus 1703–1711 (Christoph Dientzenhofer zugeschrieben), Chor und Kuppel 1737–1752 von seinem Sohn Kilian Ignaz"
         }
       },
       {
@@ -36263,7 +36514,8 @@ export const historyEvents = [
         "relation": {
           "en": "Rebuilt by father and son together, from 1709",
           "cz": "Od roku 1709 přestavěn otcem a synem společně",
-          "zh": "1709年起由父子俩一起重建"
+          "zh": "1709年起由父子俩一起重建",
+          "de": "Ab 1709 von Vater und Sohn gemeinsam umgebaut"
         }
       },
       {
@@ -36271,7 +36523,8 @@ export const historyEvents = [
         "relation": {
           "en": "Its front, finished in the early 1720s, is the work of the Dientzenhofers",
           "cz": "Průčelí dokončené na začátku 20. let 18. století je dílem Dientzenhoferů",
-          "zh": "正面在1720年代初完成，出自丁岑霍费尔父子"
+          "zh": "正面在1720年代初完成，出自丁岑霍费尔父子",
+          "de": "Seine Anfang der 1720er-Jahre vollendete Fassade ist ein Werk der Dientzenhofer"
         }
       },
       {
@@ -36279,7 +36532,8 @@ export const historyEvents = [
         "relation": {
           "en": "Count Michna's summer palace, the Villa Amerika, built by Kilián Ignác 1717–1720",
           "cz": "Michnův letohrádek Amerika, postavil Kilián Ignác v letech 1717–1720",
-          "zh": "米赫纳伯爵的避暑宫“美洲别墅”，基利安1717–1720年所建"
+          "zh": "米赫纳伯爵的避暑宫“美洲别墅”，基利安1717–1720年所建",
+          "de": "Das Lustschloss des Grafen Michna, die Villa Amerika, 1717–1720 von Kilian Ignaz erbaut"
         }
       },
       {
@@ -36287,7 +36541,8 @@ export const historyEvents = [
         "relation": {
           "en": "Kilián Ignác's other St Nicholas, in the Old Town, 1732–1735",
           "cz": "Kiliánův druhý sv. Mikuláš, na Starém Městě, 1732–1735",
-          "zh": "基利安盖的另一座圣尼古拉教堂，在老城，1732–1735年"
+          "zh": "基利安盖的另一座圣尼古拉教堂，在老城，1732–1735年",
+          "de": "Kilian Ignaz' anderes St. Nikolaus, in der Altstadt, 1732–1735"
         }
       },
       {
@@ -36295,7 +36550,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built by Kilián Ignác Dientzenhofer, 1730–1739",
           "cz": "Postavil Kilián Ignác Dientzenhofer, 1730–1739",
-          "zh": "基利安·丁岑霍费尔所建，1730–1739年"
+          "zh": "基利安·丁岑霍费尔所建，1730–1739年",
+          "de": "Von Kilian Ignaz Dientzenhofer erbaut, 1730–1739"
         }
       },
       {
@@ -36303,7 +36559,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built in the 1730s by Kilián Ignác as the church of St Charles Borromeo",
           "cz": "Postavil Kilián Ignác ve 30. letech 18. století jako kostel sv. Karla Boromejského",
-          "zh": "基利安1730年代所建，原名圣嘉禄·博罗梅奥教堂"
+          "zh": "基利安1730年代所建，原名圣嘉禄·博罗梅奥教堂",
+          "de": "In den 1730er-Jahren von Kilian Ignaz als Kirche St. Karl Borromäus erbaut"
         }
       },
       {
@@ -36311,7 +36568,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Gothic church rebuilt in Baroque by Kilián Ignác in the 1720s and early 1730s",
           "cz": "Gotický kostel barokně přestavěný Kiliánem Ignácem ve 20. a na začátku 30. let 18. století",
-          "zh": "哥特式老教堂，1720年代到1730年代初由基利安改建成巴洛克式"
+          "zh": "哥特式老教堂，1720年代到1730年代初由基利安改建成巴洛克式",
+          "de": "Die gotische Kirche, in den 1720er- und frühen 1730er-Jahren von Kilian Ignaz barock umgebaut"
         }
       },
       {
@@ -36319,7 +36577,8 @@ export const historyEvents = [
         "relation": {
           "en": "Kilián Ignác's huge home for old soldiers in Karlín",
           "cz": "Obrovský Kiliánův domov pro vysloužilé vojáky v Karlíně",
-          "zh": "基利安在卡林为老兵盖的巨大荣军院"
+          "zh": "基利安在卡林为老兵盖的巨大荣军院",
+          "de": "Kilian Ignaz' riesiges Heim für alte Soldaten in Karlín"
         }
       },
       {
@@ -36327,7 +36586,8 @@ export const historyEvents = [
         "relation": {
           "en": "The summer house Kilián Ignác built for his own family, around 1728",
           "cz": "Letohrádek, který si Kilián Ignác kolem roku 1728 postavil pro vlastní rodinu",
-          "zh": "基利安约1728年给自家盖的避暑别墅"
+          "zh": "基利安约1728年给自家盖的避暑别墅",
+          "de": "Das Sommerhaus, das Kilian Ignaz um 1728 für seine eigene Familie baute"
         }
       },
       {
@@ -36335,7 +36595,8 @@ export const historyEvents = [
         "relation": {
           "en": "Christoph Dientzenhofer gave it a new front in 1695 and lengthened the nave",
           "cz": "Kryštof Dientzenhofer mu roku 1695 dal nové průčelí a prodloužil loď",
-          "zh": "1695年克里斯托夫给它换了新的正面，还把中殿加长了"
+          "zh": "1695年克里斯托夫给它换了新的正面，还把中殿加长了",
+          "de": "Christoph Dientzenhofer gab ihr 1695 eine neue Fassade und verlängerte das Langhaus"
         }
       },
       {
@@ -36343,7 +36604,8 @@ export const historyEvents = [
         "relation": {
           "en": "The former church of St Mary Magdalene, built with Christoph Dientzenhofer's involvement",
           "cz": "Bývalý kostel sv. Máří Magdaleny, postavený za účasti Kryštofa Dientzenhofera",
-          "zh": "原来的圣抹大拉的马利亚教堂，克里斯托夫参与了建造"
+          "zh": "原来的圣抹大拉的马利亚教堂，克里斯托夫参与了建造",
+          "de": "Die ehemalige Kirche St. Maria Magdalena, unter Mitwirkung Christoph Dientzenhofers erbaut"
         }
       },
       {
@@ -36351,7 +36613,8 @@ export const historyEvents = [
         "relation": {
           "en": "One of Kilián Ignác's first churches, on Hradčany",
           "cz": "Jeden z prvních Kiliánových kostelů, na Hradčanech",
-          "zh": "基利安最早的教堂之一，在城堡区"
+          "zh": "基利安最早的教堂之一，在城堡区",
+          "de": "Eine der ersten Kirchen von Kilian Ignaz, auf dem Hradschin"
         }
       },
       {
@@ -36359,7 +36622,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built in the 1720s to Kilián Ignác's design",
           "cz": "Postaven ve 20. letech 18. století podle Kiliánova návrhu",
-          "zh": "1720年代按基利安的设计建造"
+          "zh": "1720年代按基利安的设计建造",
+          "de": "In den 1720er-Jahren nach Kilian Ignaz' Entwurf erbaut"
         }
       },
       {
@@ -36367,7 +36631,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built for the Jesuits in the 1720s and 1730s to Kilián Ignác's design",
           "cz": "Postaven pro jezuity ve 20. a 30. letech 18. století podle Kiliánova návrhu",
-          "zh": "1720到1730年代按基利安的设计为耶稣会建造"
+          "zh": "1720到1730年代按基利安的设计为耶稣会建造",
+          "de": "In den 1720er- und 1730er-Jahren für die Jesuiten nach Kilian Ignaz' Entwurf erbaut"
         }
       },
       {
@@ -36375,7 +36640,8 @@ export const historyEvents = [
         "relation": {
           "en": "The orangery of 1731 in the castle garden, given its final form by Kilián Ignác",
           "cz": "Oranžerie z roku 1731 v zahradě, které dal konečnou podobu Kilián Ignác",
-          "zh": "园子里1731年的橘园，最后的样子出自基利安"
+          "zh": "园子里1731年的橘园，最后的样子出自基利安",
+          "de": "Die Orangerie von 1731 im Burggarten, von Kilian Ignaz in ihre endgültige Form gebracht"
         }
       },
       {
@@ -36383,7 +36649,8 @@ export const historyEvents = [
         "relation": {
           "en": "Around 1730, attributed to Kilián Ignác",
           "cz": "Kolem roku 1730, připisována Kiliánu Ignácovi",
-          "zh": "约1730年，一般认为出自基利安"
+          "zh": "约1730年，一般认为出自基利安",
+          "de": "Um 1730, Kilian Ignaz zugeschrieben"
         }
       },
       {
@@ -36391,7 +36658,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built between 1730 and 1750 to Kilián Ignác's plans",
           "cz": "Postaven mezi lety 1730 a 1750 podle Kiliánových plánů",
-          "zh": "1730到1750年间按基利安的图纸建造"
+          "zh": "1730到1750年间按基利安的图纸建造",
+          "de": "Zwischen 1730 und 1750 nach Kilian Ignaz' Plänen erbaut"
         }
       },
       {
@@ -36399,7 +36667,8 @@ export const historyEvents = [
         "relation": {
           "en": "Rebuilt by Kilián Ignác in 1737–1741 beside the old Gothic tower",
           "cz": "Přestavěn Kiliánem Ignácem v letech 1737–1741 vedle staré gotické věže",
-          "zh": "1737–1741年由基利安在哥特式老塔旁重建"
+          "zh": "1737–1741年由基利安在哥特式老塔旁重建",
+          "de": "1737–1741 von Kilian Ignaz neben dem alten gotischen Turm neu erbaut"
         }
       },
       {
@@ -36407,7 +36676,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built 1743–1752, probably to Kilián Ignác's design",
           "cz": "Postaven v letech 1743–1752, nejspíš podle Kiliánova návrhu",
-          "zh": "1743–1752年建造，很可能出自基利安的设计"
+          "zh": "1743–1752年建造，很可能出自基利安的设计",
+          "de": "1743–1752 erbaut, wahrscheinlich nach Kilian Ignaz' Entwurf"
         }
       },
       {
@@ -36415,7 +36685,8 @@ export const historyEvents = [
         "relation": {
           "en": "Designed, it is thought, by Kilián Ignác and completed after his death by his son-in-law Lurago",
           "cz": "Navržen nejspíš Kiliánem Ignácem a po jeho smrti dokončen jeho zetěm Luragem",
-          "zh": "一般认为由基利安设计，他死后由女婿卢拉戈完成"
+          "zh": "一般认为由基利安设计，他死后由女婿卢拉戈完成",
+          "de": "Vermutlich von Kilian Ignaz entworfen und nach seinem Tod von seinem Schwiegersohn Lurago vollendet"
         }
       },
       {
@@ -36423,7 +36694,8 @@ export const historyEvents = [
         "relation": {
           "en": "Santini's great convent building, finished after his death by Kilián Ignác",
           "cz": "Santiniho velká konventní budova, kterou po jeho smrti dokončil Kilián Ignác",
-          "zh": "桑蒂尼设计的修道院大楼，他死后由基利安完成"
+          "zh": "桑蒂尼设计的修道院大楼，他死后由基利安完成",
+          "de": "Santinis großer Konventsbau, nach dessen Tod von Kilian Ignaz vollendet"
         }
       },
       {
@@ -36431,7 +36703,8 @@ export const historyEvents = [
         "relation": {
           "en": "Its Baroque rebuilding is attributed to Kilián Ignác",
           "cz": "Barokní přestavba se připisuje Kiliánu Ignácovi",
-          "zh": "巴洛克式的改建一般认为出自基利安"
+          "zh": "巴洛克式的改建一般认为出自基利安",
+          "de": "Sein barocker Umbau wird Kilian Ignaz zugeschrieben"
         }
       },
       {
@@ -36439,7 +36712,8 @@ export const historyEvents = [
         "relation": {
           "en": "A small country chapel of 1725, probably to Kilián Ignác's plan",
           "cz": "Malá venkovská kaple z roku 1725, nejspíš podle Kiliánova plánu",
-          "zh": "1725年的乡间小礼拜堂，很可能出自基利安的设计"
+          "zh": "1725年的乡间小礼拜堂，很可能出自基利安的设计",
+          "de": "Eine kleine Dorfkapelle von 1725, wahrscheinlich nach Kilian Ignaz' Plan"
         }
       }
     ],
@@ -36450,7 +36724,8 @@ export const historyEvents = [
       {
         "en": "The Lesser Town Square around 1740: on the left, the church front and nave Christoph Dientzenhofer built thirty years earlier; on the right, his son's choir and dome rising in scaffolding while workmen pull down the last of the old Gothic church. In the foreground Kilián Ignác compares his father's old plan with his own.",
         "cz": "Malostranské náměstí kolem roku 1740: vlevo průčelí a loď, které o třicet let dřív postavil Kryštof Dientzenhofer; vpravo v lešení roste presbytář a kopule jeho syna, zatímco dělníci strhávají poslední zbytky starého gotického kostela. V popředí Kilián Ignác porovnává otcův starý plán se svým.",
-        "zh": "1740年前后的小城广场：左边是克里斯托夫三十年前盖好的正面和中殿；右边，儿子的唱诗堂和穹顶正在脚手架里往上长，工人们在拆最后一点哥特式老教堂。前景里，基利安正拿父亲的旧图纸和自己的新图纸比对。"
+        "zh": "1740年前后的小城广场：左边是克里斯托夫三十年前盖好的正面和中殿；右边，儿子的唱诗堂和穹顶正在脚手架里往上长，工人们在拆最后一点哥特式老教堂。前景里，基利安正拿父亲的旧图纸和自己的新图纸比对。",
+        "de": "Der Kleinseitner Ring um 1740: links die Kirchenfassade und das Langhaus, die Christoph Dientzenhofer dreißig Jahre zuvor gebaut hatte; rechts wachsen Chor und Kuppel seines Sohnes in Gerüsten empor, während Arbeiter den Rest der alten gotischen Kirche abreißen. Im Vordergrund vergleicht Kilian Ignaz den alten Plan seines Vaters mit seinem eigenen."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Kostel_svat%C3%A9ho_Mikul%C3%A1%C5%A1e_(Mal%C3%A1_Strana)"
@@ -36478,34 +36753,40 @@ export const historyEvents = [
     "year": {
       "en": "1683–1714",
       "cz": "1683–1714",
-      "zh": "1683年－1714年"
+      "zh": "1683年－1714年",
+      "de": "1683–1714"
     },
     "title": {
       "en": "Standing Room Only for Statues",
       "cz": "Na mostě už se sochy nevejdou",
-      "zh": "桥上站满了雕像"
+      "zh": "桥上站满了雕像",
+      "de": "Nur noch Stehplätze für Statuen"
     },
     "hookLine": {
       "en": "In 1683 a single saint stood on Charles Bridge. Thirty years later the parapets had hardly a gap left.",
       "cz": "Roku 1683 stál na Karlově mostě jediný světec. O třicet let později už na zábradlí skoro nezbylo volné místo.",
-      "zh": "1683年，查理大桥上只站着一位圣人。三十年后，桥栏上已经快挤不下了。"
+      "zh": "1683年，查理大桥上只站着一位圣人。三十年后，桥栏上已经快挤不下了。",
+      "de": "1683 stand ein einziger Heiliger auf der Karlsbrücke. Dreißig Jahre später war auf den Brüstungen kaum noch eine Lücke."
     },
     "summary": {
       "en": "While the Dientzenhofers were building their church on the hill, the bridge at its foot was filling up.\n\nFor three hundred years Charles Bridge had carried no statues of saints at all, only a crucifix. Then, in 1683, the first one went up on its north side: a bronze priest holding a crucifix, with a halo of five stars. It was [[link:the-priest-thrown-into-the-river-1393]]John of Nepomuk[[/link]], the man Wenceslas IV had thrown off this very bridge.\n\nA Baron Wunschwitz paid for it. The Viennese sculptor Rauchmiller made a small model, a woodcarver named Jan Brokoff enlarged it to life size, and it was cast in bronze in Nuremberg. The year was chosen because Nepomuk was then believed to have died in 1383, so this was his three hundredth anniversary. He had actually died in 1393. The anniversary was ten years early.\n\nBrokoff was a shoemaker's son from Spiš in Upper Hungary, brought up a Lutheran, who became a Catholic only in Prague. His first work for the bridge was a saint whom Rome had not yet recognised.\n\nThe Church had good reason to push him. Before White Mountain, Bohemia had honoured [[link:who-is-jan-hus-1412]]Jan Hus[[/link]] as a saint for two hundred years, with a feast every 6 July. Hus's name had since been stamped out, but the devotion people had felt for him had not gone anywhere. The Church needed a martyr of the land's own to fill the gap, ideally another Prague priest called Jan who had died a hard death. Nepomuk fitted perfectly.\n\nFor more than twenty years the bronze priest stood alone. Then, from 1706, sandstone statues began to arrive one after another. The Old Town council handed out the places, and everyone wanted one. The university's law faculty ordered St Ivo, patron of lawyers; the medical faculty, Cosmas and Damian, the doctor saints; the theologians, Francis Xavier, missionary to the East. Monasteries ordered their founders, noblemen their patrons, and one Old Town councillor paid for St Adalbert out of his own pocket.\n\nMost of the work went to the Brokoff family. Jan's sons learned the trade in their father's workshop, and the younger, Ferdinand Maximilian, was the best of them. In 1711, carving the Xavier group, he put his 23-year-old self among the kneeling converts. In 1714 he carved the founders of the Trinitarians, an order that ransomed Christian captives, with a fat Turkish jailer below guarding the prisoners in their cell, a dog at his side. Prague has called the group \"the Turk\" ever since.\n\nThe other name was Matthias Braun from the Tyrol, who had gone to Italy to learn his craft as a teenager. He came to Prague around 1710, and his guild masterpiece went straight onto the bridge: paid for by the abbot of Plasy, it shows the blind nun Luthgard dreaming that she kisses the wounds of Christ on the cross. Braun was twenty-six. Many still think it the finest statue on the bridge.\n\n[[b]]In under ten years more than twenty stone statues went up on the parapets, until only two places were left: one went to a guardhouse, the other to shop stalls.[[/b]]\n\n[[quote:0]]\n\nEvery saint on the bridge had long been recognised by the Church. Only the one who had arrived first was still waiting for Rome to say so.",
       "cz": "Zatímco Dientzenhoferové stavěli na kopci svůj kostel, most pod ním se plnil.\n\nTři sta let nestála na Karlově mostě jediná socha světce, jen krucifix. Roku 1683 se na severní straně objevila první: bronzový kněz s krucifixem a se svatozáří z pěti hvězd. Byl to [[link:the-priest-thrown-into-the-river-1393]]Jan Nepomucký[[/link]], muž, kterého Václav IV. z tohohle mostu shodil.\n\nZaplatil ji svobodný pán Vunšvic. Vídeňský sochař Rauchmiller udělal malý model, řezbář Jan Brokoff ho zvětšil do životní velikosti a v Norimberku ho odlili z bronzu. Rok byl zvolen proto, že se tehdy věřilo, že Nepomuk zemřel roku 1383, šlo tedy o tři sta let. Ve skutečnosti zemřel roku 1393. Výročí přišlo o deset let dřív.\n\nBrokoff byl synem ševce ze Spiše v Horních Uhrách, vychovaný jako luterán, a katolíkem se stal až v Praze. Jeho první prací pro most byl světec, kterého Řím ještě neuznal.\n\nCírkev měla dobrý důvod ho prosazovat. Před Bílou horou ctily Čechy [[link:who-is-jan-hus-1412]]Jana Husa[[/link]] jako svatého dvě stě let, se svátkem každého 6. července. Husovo jméno bylo mezitím vymýceno, ale úcta, kterou k němu lidé chovali, nikam nezmizela. Církev potřebovala vlastního zemského mučedníka, který by to prázdné místo zaplnil, nejlépe dalšího pražského kněze Jana, který zemřel krutou smrtí. Nepomuk se hodil dokonale.\n\nPřes dvacet let stál bronzový kněz sám. Pak, od roku 1706, začaly na most přibývat pískovcové sochy jedna za druhou. Místa rozděloval staroměstský magistrát a chtěl je každý. Právnická fakulta univerzity objednala sv. Iva, patrona právníků; lékařská Kosmu a Damiána, světce lékaře; teologové Františka Xaverského, misionáře Východu. Kláštery objednávaly své zakladatele, šlechtici své patrony a jeden staroměstský radní zaplatil sv. Vojtěcha z vlastní kapsy.\n\nVětšina práce připadla rodině Brokoffů. Janovi synové se řemeslu vyučili v otcově dílně a mladší z nich, Ferdinand Maxmilián, byl nejlepší. Roku 1711 do sousoší sv. Františka Xaverského mezi klečící obrácené pohany vytesal i sám sebe, třiadvacetiletého. Roku 1714 vytesal zakladatele trinitářů, řádu, který vykupoval křesťanské zajatce, a pod ně tlustého tureckého žalářníka, jak hlídá vězně v kobce, se psem po boku. Praha tomu sousoší od té doby říká „Turek“.\n\nTím druhým byl Matyáš Bernard Braun z Tyrol, který se jako dospívající vydal učit do Itálie. Do Prahy přišel kolem roku 1710 a jeho mistrovský kus pro cech putoval rovnou na most: zaplatil ho plaský opat a ukazuje slepou řeholnici Luitgardu, jak se jí ve snu dostane políbit rány Krista na kříži. Braunovi bylo šestadvacet. Mnozí ji dodnes považují za nejkrásnější sochu na mostě.\n\n[[b]]Za necelých deset let stálo na zábradlí přes dvacet kamenných soch, až zbyla jen dvě místa: jedno dostala strážnice, druhé krámky.[[/b]]\n\n[[quote:0]]\n\nVšechny světce na mostě církev dávno uznala. Jen ten, který přišel první, pořád čekal, až to řekne Řím.",
-      "zh": "丁岑霍费尔父子在山上盖教堂的那些年，山脚下的查理大桥也在一点点站满人。\n\n三百年来，桥上一尊圣人像也没有，只有一座十字架。1683年，桥北侧立起了第一尊：一位铜铸的神父，手捧十字架，头顶一圈五颗星。他就是[[link:the-priest-thrown-into-the-river-1393]]约翰·内波穆克[[/link]]，当年被瓦茨拉夫四世从这座桥上扔下去的那个人。\n\n出钱的是一位武恩施维茨男爵。维也纳雕塑家劳赫米勒做了个小样，木雕匠扬·布罗科夫把它放大成真人大小，再送到纽伦堡浇成青铜。挑1683年，是因为当时人们以为他死于1383年，正好三百周年。其实他死于1393年，这个纪念日早了十年。\n\n布罗科夫是上匈牙利斯皮什一个鞋匠的儿子，从小信路德宗，到了布拉格才改信天主教。他给这座桥做的第一件活儿，就是一位罗马还没承认的圣人。\n\n教会这么卖力地捧他，是有原因的。白山战役以前，波希米亚人把[[link:who-is-jan-hus-1412]]扬·胡斯[[/link]]当圣人纪念了两百年，每年7月6日都是他的节日。如今胡斯的名字被抹掉了，人们心里那份敬仰却还空着。教会需要一位本土殉道者来填上这个空位，最好也是布拉格的神父，也叫扬，也死得惨烈。内波穆克正合适。\n\n此后二十多年，这尊铜像一直孤零零地站着。从1706年起，砂岩雕像突然一尊接一尊地上了桥。位置由老城市政厅分配，人人都想要一个：大学法学院请了律师的主保圣伊沃，医学院请了行医的圣人科斯马和达米安，神学院请了去东方传教的方济各·沙勿略；修道院请各自的会祖，贵族请自家的主保，还有一位老城议员，自掏腰包立了圣沃伊捷赫。\n\n活儿大多落在布罗科夫一家手里。扬的两个儿子在父亲的作坊里学的手艺，小儿子费迪南德·马克西米利安最出色。1711年刻沙勿略像时，他把二十三岁的自己也刻进了跪着的皈依者中间。1714年，他刻了三一会的会祖，这个修会专门赎回被俘的基督徒；底下一个大腹便便的土耳其看守守着牢里的俘虏，身边还趴着一条狗。布拉格人从此管这组雕像叫“土耳其人”。\n\n另一位是蒂罗尔来的马蒂亚斯·布劳恩，十几岁就去意大利学艺。他1710年前后来到布拉格，入行会的考核作品直接上了桥：普拉西修道院院长出钱，刻的是盲眼修女卢特加德在梦里亲吻十字架上基督的伤口。那年布劳恩二十六岁。很多人至今认为，这是桥上最美的一尊。\n\n[[b]]不到十年，桥栏上立起了二十多尊石像，最后只剩两个空位：一个给了岗哨，一个给了小摊。[[/b]]\n\n[[quote:0]]\n\n桥上的圣人，个个都是教会早就承认了的。只有最早来的那一位，还在等罗马开口。"
+      "zh": "丁岑霍费尔父子在山上盖教堂的那些年，山脚下的查理大桥也在一点点站满人。\n\n三百年来，桥上一尊圣人像也没有，只有一座十字架。1683年，桥北侧立起了第一尊：一位铜铸的神父，手捧十字架，头顶一圈五颗星。他就是[[link:the-priest-thrown-into-the-river-1393]]约翰·内波穆克[[/link]]，当年被瓦茨拉夫四世从这座桥上扔下去的那个人。\n\n出钱的是一位武恩施维茨男爵。维也纳雕塑家劳赫米勒做了个小样，木雕匠扬·布罗科夫把它放大成真人大小，再送到纽伦堡浇成青铜。挑1683年，是因为当时人们以为他死于1383年，正好三百周年。其实他死于1393年，这个纪念日早了十年。\n\n布罗科夫是上匈牙利斯皮什一个鞋匠的儿子，从小信路德宗，到了布拉格才改信天主教。他给这座桥做的第一件活儿，就是一位罗马还没承认的圣人。\n\n教会这么卖力地捧他，是有原因的。白山战役以前，波希米亚人把[[link:who-is-jan-hus-1412]]扬·胡斯[[/link]]当圣人纪念了两百年，每年7月6日都是他的节日。如今胡斯的名字被抹掉了，人们心里那份敬仰却还空着。教会需要一位本土殉道者来填上这个空位，最好也是布拉格的神父，也叫扬，也死得惨烈。内波穆克正合适。\n\n此后二十多年，这尊铜像一直孤零零地站着。从1706年起，砂岩雕像突然一尊接一尊地上了桥。位置由老城市政厅分配，人人都想要一个：大学法学院请了律师的主保圣伊沃，医学院请了行医的圣人科斯马和达米安，神学院请了去东方传教的方济各·沙勿略；修道院请各自的会祖，贵族请自家的主保，还有一位老城议员，自掏腰包立了圣沃伊捷赫。\n\n活儿大多落在布罗科夫一家手里。扬的两个儿子在父亲的作坊里学的手艺，小儿子费迪南德·马克西米利安最出色。1711年刻沙勿略像时，他把二十三岁的自己也刻进了跪着的皈依者中间。1714年，他刻了三一会的会祖，这个修会专门赎回被俘的基督徒；底下一个大腹便便的土耳其看守守着牢里的俘虏，身边还趴着一条狗。布拉格人从此管这组雕像叫“土耳其人”。\n\n另一位是蒂罗尔来的马蒂亚斯·布劳恩，十几岁就去意大利学艺。他1710年前后来到布拉格，入行会的考核作品直接上了桥：普拉西修道院院长出钱，刻的是盲眼修女卢特加德在梦里亲吻十字架上基督的伤口。那年布劳恩二十六岁。很多人至今认为，这是桥上最美的一尊。\n\n[[b]]不到十年，桥栏上立起了二十多尊石像，最后只剩两个空位：一个给了岗哨，一个给了小摊。[[/b]]\n\n[[quote:0]]\n\n桥上的圣人，个个都是教会早就承认了的。只有最早来的那一位，还在等罗马开口。",
+      "de": "Während die Dientzenhofer oben am Hang ihre Kirche bauten, füllte sich unten die Brücke.\n\nDreihundert Jahre lang hatte die Karlsbrücke überhaupt keine Heiligenstatuen getragen, nur ein Kruzifix. Dann, 1683, kam die erste auf ihrer Nordseite: ein bronzener Priester mit einem Kruzifix im Arm und einem Heiligenschein aus fünf Sternen. Es war [[link:the-priest-thrown-into-the-river-1393]]Johannes von Nepomuk[[/link]], der Mann, den Wenzel IV. von genau dieser Brücke hatte werfen lassen.\n\nBezahlt hat ihn ein Freiherr von Wunschwitz. Der Wiener Bildhauer Rauchmiller machte ein kleines Modell, ein Holzschnitzer namens Johann Brokoff vergrößerte es auf Lebensgröße, und in Nürnberg wurde es in Bronze gegossen. Das Jahr war gewählt, weil man damals glaubte, Nepomuk sei 1383 gestorben; es war also sein dreihundertster Todestag. Tatsächlich war er 1393 gestorben. Das Jubiläum kam zehn Jahre zu früh.\n\nBrokoff war ein Schustersohn aus der Zips in Oberungarn, lutherisch erzogen, der erst in Prag katholisch wurde. Sein erstes Werk für die Brücke war ein Heiliger, den Rom noch gar nicht anerkannt hatte.\n\nDie Kirche hatte gute Gründe, ihn zu fördern. Vor dem Weißen Berg hatte Böhmen [[link:who-is-jan-hus-1412]]Jan Hus[[/link]] zweihundert Jahre lang als Heiligen verehrt, mit einem Fest an jedem 6. Juli. Hus' Name war inzwischen ausgelöscht, doch die Verehrung, die die Menschen für ihn empfunden hatten, war nirgendwohin verschwunden. Die Kirche brauchte einen eigenen Märtyrer des Landes, um die Lücke zu füllen, am besten noch einen Prager Priester namens Jan, der einen harten Tod gestorben war. Nepomuk passte perfekt.\n\nMehr als zwanzig Jahre lang stand der bronzene Priester allein. Dann, ab 1706, kamen Sandsteinstatuen eine nach der anderen. Der Altstädter Rat vergab die Plätze, und jeder wollte einen. Die juristische Fakultät der Universität bestellte den heiligen Ivo, Patron der Juristen; die medizinische Kosmas und Damian, die Ärzteheiligen; die Theologen Franz Xaver, den Missionar des Ostens. Klöster bestellten ihre Gründer, Adlige ihre Patrone, und ein Altstädter Ratsherr bezahlte den heiligen Adalbert aus eigener Tasche.\n\nDen größten Teil der Arbeit bekam die Familie Brokoff. Johanns Söhne lernten das Handwerk in der Werkstatt ihres Vaters, und der jüngere, Ferdinand Maximilian, war der beste von ihnen. 1711, als er die Xaver-Gruppe schuf, setzte er sich selbst mit dreiundzwanzig unter die knienden Bekehrten. 1714 meißelte er die Gründer der Trinitarier, eines Ordens, der christliche Gefangene freikaufte, mit einem dicken türkischen Wärter darunter, der die Gefangenen in ihrer Zelle bewacht, einen Hund an seiner Seite. Prag nennt die Gruppe seitdem „den Türken“.\n\nDer andere Name war Matthias Braun aus Tirol, der schon als Jugendlicher nach Italien gegangen war, um sein Handwerk zu lernen. Um 1710 kam er nach Prag, und sein Meisterstück für die Zunft kam gleich auf die Brücke: Vom Abt von Plasy bezahlt, zeigt es die blinde Nonne Luitgard, die träumt, sie küsse die Wunden Christi am Kreuz. Braun war sechsundzwanzig. Viele halten es noch heute für die schönste Statue auf der Brücke.\n\n[[b]]In weniger als zehn Jahren kamen über zwanzig Steinstatuen auf die Brüstungen, bis nur noch zwei Plätze übrig waren: Einer ging an ein Wachhaus, der andere an Verkaufsbuden.[[/b]]\n\n[[quote:0]]\n\nJeder Heilige auf der Brücke war von der Kirche längst anerkannt. Nur der, der als Erster gekommen war, wartete noch darauf, dass Rom es aussprach."
     },
     "quotes": [
       {
         "text": {
           "en": "The sides are adorned with twenty-eight statues of saints. The crucifix and the statue of St Nepomuc are of brass, but the rest are all of stone. St Nepomuc, who was thrown over this bridge by order of King Wenceslaus, … is now become the patron of bridges, and by his superior merit greatly lessened the interest of all the other saints among the Bohemians.",
           "cz": "Po stranách je ozdoben dvaceti osmi sochami svatých. Krucifix a socha sv. Nepomuka jsou z mosazi, ostatní jsou všechny z kamene. Svatý Nepomuk, který byl z tohoto mostu svržen na rozkaz krále Václava, … se nyní stal patronem mostů a svými nadřazenými zásluhami mezi Čechy značně umenšil zájem o všechny ostatní svaté.",
-          "zh": "桥的两侧装点着二十八尊圣人像。十字架和圣内波穆克像是铜的，其余全是石头的。圣内波穆克当年奉瓦茨拉夫国王之命被人从这座桥上扔了下去……如今他成了桥梁的主保圣人，凭着他高人一等的功德，大大冲淡了波希米亚人对其他所有圣人的兴趣。"
+          "zh": "桥的两侧装点着二十八尊圣人像。十字架和圣内波穆克像是铜的，其余全是石头的。圣内波穆克当年奉瓦茨拉夫国王之命被人从这座桥上扔了下去……如今他成了桥梁的主保圣人，凭着他高人一等的功德，大大冲淡了波希米亚人对其他所有圣人的兴趣。",
+          "de": "Die Seiten sind mit achtundzwanzig Heiligenstatuen geziert. Das Kruzifix und die Statue des heiligen Nepomuk sind aus Messing, die übrigen aber alle aus Stein. Der heilige Nepomuk, der auf Befehl König Wenzels über diese Brücke geworfen wurde, … ist nun der Patron der Brücken geworden und hat durch sein überragendes Verdienst das Ansehen aller anderen Heiligen bei den Böhmen stark gemindert."
         },
         "attribution": {
           "en": "Johann Georg Keyssler on his visit to Prague around 1730, Travels through Germany, Bohemia, Hungary… (English edition, 1758)",
           "cz": "Johann Georg Keyssler o své návštěvě Prahy kolem roku 1730, Neueste Reisen (anglické vydání 1758)",
-          "zh": "约翰·格奥尔格·凯斯勒记1730年前后的布拉格，《德意志、波希米亚、匈牙利等地游记》（1758年英译本）"
+          "zh": "约翰·格奥尔格·凯斯勒记1730年前后的布拉格，《德意志、波希米亚、匈牙利等地游记》（1758年英译本）",
+          "de": "Johann Georg Keyßler über seinen Besuch in Prag um 1730, Neueste Reisen durch Teutschland, Böhmen, Ungarn… (hier nach der englischen Ausgabe von 1758)"
         }
       }
     ],
@@ -36515,7 +36796,8 @@ export const historyEvents = [
         "relation": {
           "en": "About thirty statues and groups line its parapets, most of them put up between 1706 and 1714",
           "cz": "Zábradlí lemuje asi třicet soch a sousoší, většina z let 1706–1714",
-          "zh": "桥栏上约有三十尊雕像和群像，大多立于1706到1714年间"
+          "zh": "桥栏上约有三十尊雕像和群像，大多立于1706到1714年间",
+          "de": "Etwa dreißig Statuen und Gruppen säumen ihre Brüstungen, die meisten zwischen 1706 und 1714 aufgestellt"
         }
       },
       {
@@ -36523,7 +36805,8 @@ export const historyEvents = [
         "relation": {
           "en": "The first statue on the bridge, cast in bronze in Nuremberg in 1683",
           "cz": "První socha na mostě, odlitá z bronzu v Norimberku roku 1683",
-          "zh": "桥上第一尊雕像，1683年在纽伦堡浇铸"
+          "zh": "桥上第一尊雕像，1683年在纽伦堡浇铸",
+          "de": "Die erste Statue auf der Brücke, 1683 in Nürnberg in Bronze gegossen"
         }
       },
       {
@@ -36531,7 +36814,8 @@ export const historyEvents = [
         "relation": {
           "en": "On the high altar stands Jan Brokoff's life-size wooden model for the bronze Nepomuk",
           "cz": "Na hlavním oltáři stojí dřevěný model bronzového Nepomuka v životní velikosti od Jana Brokoffa",
-          "zh": "主祭坛上立着扬·布罗科夫为铜像做的真人大小木雕样"
+          "zh": "主祭坛上立着扬·布罗科夫为铜像做的真人大小木雕样",
+          "de": "Auf dem Hochaltar steht Johann Brokoffs lebensgroßes Holzmodell für den bronzenen Nepomuk"
         }
       },
       {
@@ -36539,7 +36823,8 @@ export const historyEvents = [
         "relation": {
           "en": "The crucifix, on the bridge long before any of the saints; its stone Calvary hill was added in 1707",
           "cz": "Krucifix, který stál na mostě dávno před všemi světci; kamennou Kalvárii dostal roku 1707",
-          "zh": "早在圣人们之前就立在桥上的十字架，1707年添了石砌的各各他山"
+          "zh": "早在圣人们之前就立在桥上的十字架，1707年添了石砌的各各他山",
+          "de": "Das Kruzifix, lange vor allen Heiligen auf der Brücke; sein steinerner Kalvarienberg kam 1707 hinzu"
         }
       },
       {
@@ -36547,7 +36832,8 @@ export const historyEvents = [
         "relation": {
           "en": "St Adalbert, 1709, from the Brokoff workshop, paid for by an Old Town councillor",
           "cz": "Sv. Vojtěch, 1709, z Brokoffovy dílny, zaplacený staroměstským radním",
-          "zh": "圣沃伊捷赫，1709年，出自布罗科夫作坊，老城议员出钱"
+          "zh": "圣沃伊捷赫，1709年，出自布罗科夫作坊，老城议员出钱",
+          "de": "Der heilige Adalbert, 1709, aus der Brokoff-Werkstatt, von einem Altstädter Ratsherrn bezahlt"
         }
       },
       {
@@ -36555,7 +36841,8 @@ export const historyEvents = [
         "relation": {
           "en": "St Ludmila, from Braun's workshop; she came down from the Castle to fill a gap after the 1784 flood",
           "cz": "Sv. Ludmila z Braunovy dílny; na most přišla z Hradu, aby zaplnila mezeru po povodni roku 1784",
-          "zh": "圣卢德米拉，出自布劳恩作坊；1784年大洪水后才从城堡搬来补缺"
+          "zh": "圣卢德米拉，出自布劳恩作坊；1784年大洪水后才从城堡搬来补缺",
+          "de": "Die heilige Ludmila, aus Brauns Werkstatt; sie kam nach dem Hochwasser von 1784 von der Burg herunter, um eine Lücke zu füllen"
         }
       },
       {
@@ -36563,7 +36850,8 @@ export const historyEvents = [
         "relation": {
           "en": "Where many of the bridge's original statues went after copies took their place",
           "cz": "Sem odešla řada původních soch z mostu, když je nahradily kopie",
-          "zh": "桥上很多原作换成复制品后，都搬到了这里"
+          "zh": "桥上很多原作换成复制品后，都搬到了这里",
+          "de": "Hierher kamen viele Originalstatuen der Brücke, nachdem Kopien ihren Platz eingenommen hatten"
         }
       },
       {
@@ -36571,7 +36859,8 @@ export const historyEvents = [
         "relation": {
           "en": "Ferdinand Maximilian Brokoff's two Moors carrying the balcony, 1714",
           "cz": "Dva Mouřeníni nesoucí balkon od Ferdinanda Maxmiliána Brokoffa, 1714",
-          "zh": "费迪南德·布罗科夫刻的两个托着阳台的摩尔人，1714年"
+          "zh": "费迪南德·布罗科夫刻的两个托着阳台的摩尔人，1714年",
+          "de": "Ferdinand Maximilian Brokoffs zwei Mohren, die den Balkon tragen, 1714"
         }
       },
       {
@@ -36579,7 +36868,8 @@ export const historyEvents = [
         "relation": {
           "en": "His St John the Baptist above a small fountain, 1715",
           "cz": "Jeho sv. Jan Křtitel nad malou kašnou, 1715",
-          "zh": "他刻的施洗约翰，立在小喷泉上，1715年"
+          "zh": "他刻的施洗约翰，立在小喷泉上，1715年",
+          "de": "Sein heiliger Johannes der Täufer über einem kleinen Brunnen, 1715"
         }
       },
       {
@@ -36587,7 +36877,8 @@ export const historyEvents = [
         "relation": {
           "en": "He carved the Vratislav of Mitrovice tomb inside, 1714–1716",
           "cz": "Uvnitř vytesal náhrobek Vratislava z Mitrovic, 1714–1716",
-          "zh": "教堂里的米特罗维采的弗拉蒂斯拉夫墓是他刻的，1714–1716年"
+          "zh": "教堂里的米特罗维采的弗拉蒂斯拉夫墓是他刻的，1714–1716年",
+          "de": "Er schuf darin das Grabmal des Vratislav von Mitrovice, 1714–1716"
         }
       },
       {
@@ -36595,7 +36886,8 @@ export const historyEvents = [
         "relation": {
           "en": "Braun's workshop made the giants at the doors and the Triton fountain",
           "cz": "Obry u vchodů a Tritonovu kašnu udělala Braunova dílna",
-          "zh": "门口的巨人和特里同喷泉出自布劳恩的作坊"
+          "zh": "门口的巨人和特里同喷泉出自布劳恩的作坊",
+          "de": "Aus Brauns Werkstatt stammen die Giganten an den Portalen und der Tritonbrunnen"
         }
       },
       {
@@ -36603,7 +36895,8 @@ export const historyEvents = [
         "relation": {
           "en": "The statues of ancient gods come from Braun's workshop",
           "cz": "Sochy antických bohů pocházejí z Braunovy dílny",
-          "zh": "古代神祇的雕像出自布劳恩的作坊"
+          "zh": "古代神祇的雕像出自布劳恩的作坊",
+          "de": "Die Statuen antiker Götter stammen aus Brauns Werkstatt"
         }
       }
     ],
@@ -36614,7 +36907,8 @@ export const historyEvents = [
       {
         "en": "Charles Bridge around 1714: masons with a timber hoist settle a new sandstone group onto its pedestal while patrons crowd round a clerk and his long list, arguing over the places left. Across the bridge, the dark bronze St John of Nepomuk of 1683 stands among the pale new saints.",
         "cz": "Karlův most kolem roku 1714: kameníci s dřevěným zdvihadlem usazují na podstavec nové pískovcové sousoší, zatímco donátoři se tlačí kolem písaře s dlouhým seznamem a přou se o zbylá místa. Naproti stojí mezi světlými novými světci tmavý bronzový Jan Nepomucký z roku 1683.",
-        "zh": "1714年前后的查理大桥：石匠们用木吊架把一组新的砂岩群像放上底座；出钱的人围着拿着长名单的书记员，为剩下的位置争个不停。对面，1683年那尊深色的铜像内波穆克，站在一排浅色的新圣人中间。"
+        "zh": "1714年前后的查理大桥：石匠们用木吊架把一组新的砂岩群像放上底座；出钱的人围着拿着长名单的书记员，为剩下的位置争个不停。对面，1683年那尊深色的铜像内波穆克，站在一排浅色的新圣人中间。",
+        "de": "Die Karlsbrücke um 1714: Steinmetze setzen mit einem hölzernen Hebezeug eine neue Sandsteingruppe auf ihren Sockel, während sich Stifter um einen Schreiber mit seiner langen Liste drängen und um die letzten Plätze streiten. Gegenüber steht der dunkle bronzene Johannes von Nepomuk von 1683 zwischen den hellen neuen Heiligen."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/List_of_statues_on_Charles_Bridge"
@@ -36643,34 +36937,40 @@ export const historyEvents = [
     "year": {
       "en": "1713–1715",
       "cz": "1713–1715",
-      "zh": "1713年－1715年"
+      "zh": "1713年－1715年",
+      "de": "1713–1715"
     },
     "title": {
       "en": "The Good Years Were Short",
       "cz": "Dobré časy netrvaly dlouho",
-      "zh": "好景不长"
+      "zh": "好景不长",
+      "de": "Die guten Jahre waren kurz"
     },
     "hookLine": {
       "en": "Twenty years after the fire, Prague had never looked finer. In the summer of 1713 a young journeyman came home from Vienna, and brought the plague with him.",
       "cz": "Dvacet let po požáru Praha nikdy nevypadala lépe. V létě 1713 se z Vídně vrátil mladý tovaryš a přinesl s sebou mor.",
-      "zh": "大火过后二十多年，布拉格从没这么气派过。1713年夏天，一个年轻帮工从维也纳回来，顺手把瘟疫也带了回来。"
+      "zh": "大火过后二十多年，布拉格从没这么气派过。1713年夏天，一个年轻帮工从维也纳回来，顺手把瘟疫也带了回来。",
+      "de": "Zwanzig Jahre nach dem Brand hatte Prag nie schöner ausgesehen. Im Sommer 1713 kam ein junger Geselle aus Wien heim und brachte die Pest mit."
     },
     "summary": {
       "en": "After the fire of 1689, Prague spent twenty years getting back on its feet. The Old Town's houses put on new Baroque fronts, the new [[link:father-son-and-a-dome-1703]]church of St Nicholas[[/link]] rose over the Lesser Town, and the saints had [[link:standing-room-only-1706]]filled Charles Bridge[[/link]]. The city had never looked so grand.\n\nThen, in the summer of 1713, the next disaster arrived.\n\nThat year the plague was in Vienna. On 20 June a young journeyman just back from Vienna died in Prague, probably the first victim. By mid-July people were dying every day. It was only thirty-three years since the [[link:running-from-the-plague-1680]]last great plague[[/link]].\n\nThose who could followed the old advice: leave quickly, go far, come back late. It was not only the rich. Even the governors of Bohemia moved out to Plzeň. The man left in charge in Prague was the Supreme Chamberlain, Count Kolowrat, who also headed the health commission.\n\nSix to eight plague hospitals were opened around the city, and when they filled up, the sick were sealed in their own homes. The Jewish Town was boarded up whole, with a single small door. Its chief rabbi, David Oppenheim, got away; those left behind nursed their own sick, and the dead were taken by boat down the Vltava to be buried outside the city. A Jewish printer, Moses Eisenstadt, wrote a plague song in Yiddish that counted the Jewish Town's dead day by day, 3,441 in all, and asked bitterly about the rich who had fled to save their own skins.\n\n28 September, St Wenceslas' Day, is said to have been the worst day of all, with 280 dead. That same day the councillors of the Lesser Town gathered in the open on their square, heard Mass and made a vow:\n\n[[quote:0]]\n\nOn 1 November, with the plague still raging, Kolowrat laid the column's foundation stone. The Italian architect Alliprandi designed it, and two Lesser Town sculptors, Geiger and Mayer, carved the figures.\n\nThe plague only let go the following spring. The medical professor Löw von Erlsfeld counted 12,932 dead in Prague between July 1713 and March 1714. [[b]]In eight months the city that had just rebuilt itself so splendidly lost nearly a third of its people.[[/b]]\n\nThe column was finished in 1715. The Holy Trinity stands at the top, and around it the five patron saints of Bohemia: Wenceslas, Ludmila, Adalbert, Procopius, and John of Nepomuk. Up by the Castle, Hradčany Square later put up a Marian column of its own in thanks.\n\nIt was the last time the plague came to Prague. As for the Nepomuk on the column, Rome still had not said he was a saint. He would not have to wait much longer.",
       "cz": "Po požáru roku 1689 se Praha dvacet let stavěla zpátky na nohy. Domy na Starém Městě dostaly nová barokní průčelí, nad Malou Stranou vyrostl nový [[link:father-son-and-a-dome-1703]]kostel sv. Mikuláše[[/link]] a světci už [[link:standing-room-only-1706]]zaplnili Karlův most[[/link]]. Tak honosně město ještě nikdy nevypadalo.\n\nPak, v létě 1713, přišla další pohroma.\n\nTen rok řádil mor ve Vídni. Dvacátého června zemřel v Praze mladý tovaryš, který se právě z Vídně vrátil, nejspíš první oběť. Od poloviny července se umíralo denně. Od [[link:running-from-the-plague-1680]]posledního velkého moru[[/link]] uplynulo teprve třicet tři let.\n\nKdo mohl, řídil se starou radou: utéct rychle, daleko a vrátit se pozdě. Nebyli to jen boháči. Do Plzně se odstěhovali i čeští místodržící. V Praze zůstal vládnout nejvyšší komoří hrabě Kolovrat, který zároveň řídil zdravotní komisi.\n\nPo městě otevřeli šest až osm morových lazaretů, a když se zaplnily, zavírali nemocné v jejich vlastních domech. Židovské Město bylo celé zabedněno, zůstala jen jedna malá branka. Vrchní rabín David Oppenheim stačil odejít; ti, kdo zůstali, ošetřovali své nemocné sami a mrtvé vozily lodě po Vltavě k pohřbu za městem. Židovský tiskař Mojžíš Eisenstadt napsal jidiš píseň o moru, v níž den po dni počítal mrtvé Židovského Města, celkem 3441, a hořce se ptal po boháčích, kteří utekli, aby si zachránili vlastní kůži.\n\nNejhorším dnem byl prý 28. září, svátek sv. Václava, s 280 mrtvými. Téhož dne se konšelé Malé Strany shromáždili pod širým nebem na svém náměstí, vyslechli mši a složili slib:\n\n[[quote:0]]\n\nPrvního listopadu, kdy mor stále zuřil, položil Kolovrat sloupu základní kámen. Navrhl ho Ital Alliprandi a sochy vytesali dva malostranští sochaři, Geiger a Mayer.\n\nMor povolil až na jaře. Profesor medicíny Löw z Erlsfeldu napočítal v Praze mezi červencem 1713 a březnem 1714 celkem 12 932 mrtvých. [[b]]Za osm měsíců přišlo město, které se právě tak nádherně znovu postavilo, skoro o třetinu svých lidí.[[/b]]\n\nSloup byl hotov roku 1715. Nahoře stojí Nejsvětější Trojice a kolem pět českých zemských patronů: Václav, Ludmila, Vojtěch, Prokop a Jan Nepomucký. Nahoře u Hradu postavili později na Hradčanském náměstí z vděčnosti vlastní mariánský sloup.\n\nTo bylo naposledy, co do Prahy přišel mor. A Nepomuk na sloupu? Za svatého ho Řím pořád ještě neprohlásil. Dlouho už ale čekat nemusel.",
-      "zh": "1689年那场大火过后，布拉格花了二十年重新站起来。老城的房子换上了巴洛克的新门面，小城的[[link:father-son-and-a-dome-1703]]圣尼古拉教堂[[/link]]拔地而起，[[link:standing-room-only-1706]]查理大桥[[/link]]上也站满了圣人。这座城市从来没有这么气派过。\n\n然后，1713年夏天，又一个灾祸来了。\n\n那年维也纳正闹瘟疫。6月20日，一个刚从维也纳回来的年轻帮工死在了布拉格，他多半就是第一个。到7月中旬，城里已经天天死人。离[[link:running-from-the-plague-1680]]上一场大瘟疫[[/link]]，才过了三十三年。\n\n有办法的人照老规矩办：跑得快，跑得远，回来得晚。跑的不光是有钱人，连波希米亚的总督们都搬去了比尔森。留在布拉格主事的，是王国最高侍从长科洛弗拉特伯爵，他还兼管防疫委员会。\n\n城里开了六到八座瘟疫医院，医院住满了，就把病人封在自己家里。犹太城被整个钉上木板，只留一扇小门。首席拉比大卫·奥本海默逃了出去；留下的人只能自己照顾病人，死者用船顺着伏尔塔瓦河运到城外下葬。犹太印刷匠摩西·艾森施塔特写了一首意第绪语的瘟疫歌，一天一天地数犹太城的死者，一共3441人，还愤愤地质问那些只顾自己逃命的富人。\n\n9月28日，圣瓦茨拉夫节，据说是死人最多的一天：280人。就在这一天，小城的议员们聚在自家广场上，露天望完弥撒，许下了一个愿：\n\n[[quote:0]]\n\n11月1日，瘟疫还没走，科洛弗拉特就给纪念柱放下了奠基石。设计是意大利人阿利普兰迪，雕像出自两位小城雕塑家盖格和迈尔之手。\n\n瘟疫直到第二年春天才退。医学教授勒夫·冯·埃尔斯菲尔德统计，从1713年7月到1714年3月，布拉格死了12932人。[[b]]八个月里，这座刚刚重建得富丽堂皇的城市，失去了将近三分之一的人。[[/b]]\n\n1715年，纪念柱完工。顶上是圣三一，四周站着波希米亚的五位主保圣人：瓦茨拉夫、卢德米拉、沃伊捷赫、普罗科普，还有约翰·内波穆克。城堡下的赫拉德恰尼广场，后来也立起一根马利亚柱谢恩。\n\n这是瘟疫最后一次光顾布拉格。至于柱子上那位内波穆克，罗马还是没承认他是圣人。不过，他也等不了多久了。"
+      "zh": "1689年那场大火过后，布拉格花了二十年重新站起来。老城的房子换上了巴洛克的新门面，小城的[[link:father-son-and-a-dome-1703]]圣尼古拉教堂[[/link]]拔地而起，[[link:standing-room-only-1706]]查理大桥[[/link]]上也站满了圣人。这座城市从来没有这么气派过。\n\n然后，1713年夏天，又一个灾祸来了。\n\n那年维也纳正闹瘟疫。6月20日，一个刚从维也纳回来的年轻帮工死在了布拉格，他多半就是第一个。到7月中旬，城里已经天天死人。离[[link:running-from-the-plague-1680]]上一场大瘟疫[[/link]]，才过了三十三年。\n\n有办法的人照老规矩办：跑得快，跑得远，回来得晚。跑的不光是有钱人，连波希米亚的总督们都搬去了比尔森。留在布拉格主事的，是王国最高侍从长科洛弗拉特伯爵，他还兼管防疫委员会。\n\n城里开了六到八座瘟疫医院，医院住满了，就把病人封在自己家里。犹太城被整个钉上木板，只留一扇小门。首席拉比大卫·奥本海默逃了出去；留下的人只能自己照顾病人，死者用船顺着伏尔塔瓦河运到城外下葬。犹太印刷匠摩西·艾森施塔特写了一首意第绪语的瘟疫歌，一天一天地数犹太城的死者，一共3441人，还愤愤地质问那些只顾自己逃命的富人。\n\n9月28日，圣瓦茨拉夫节，据说是死人最多的一天：280人。就在这一天，小城的议员们聚在自家广场上，露天望完弥撒，许下了一个愿：\n\n[[quote:0]]\n\n11月1日，瘟疫还没走，科洛弗拉特就给纪念柱放下了奠基石。设计是意大利人阿利普兰迪，雕像出自两位小城雕塑家盖格和迈尔之手。\n\n瘟疫直到第二年春天才退。医学教授勒夫·冯·埃尔斯菲尔德统计，从1713年7月到1714年3月，布拉格死了12932人。[[b]]八个月里，这座刚刚重建得富丽堂皇的城市，失去了将近三分之一的人。[[/b]]\n\n1715年，纪念柱完工。顶上是圣三一，四周站着波希米亚的五位主保圣人：瓦茨拉夫、卢德米拉、沃伊捷赫、普罗科普，还有约翰·内波穆克。城堡下的赫拉德恰尼广场，后来也立起一根马利亚柱谢恩。\n\n这是瘟疫最后一次光顾布拉格。至于柱子上那位内波穆克，罗马还是没承认他是圣人。不过，他也等不了多久了。",
+      "de": "Nach dem Brand von 1689 brauchte Prag zwanzig Jahre, um wieder auf die Beine zu kommen. Die Häuser der Altstadt bekamen neue Barockfassaden, die neue [[link:father-son-and-a-dome-1703]]Nikolauskirche[[/link]] wuchs über der Kleinseite empor, und die Heiligen hatten [[link:standing-room-only-1706]]die Karlsbrücke gefüllt[[/link]]. Nie hatte die Stadt so prächtig ausgesehen.\n\nDann, im Sommer 1713, kam das nächste Unglück.\n\nIn jenem Jahr war die Pest in Wien. Am 20. Juni starb in Prag ein junger Geselle, der gerade aus Wien zurückgekommen war, wahrscheinlich das erste Opfer. Mitte Juli starben jeden Tag Menschen. Es war erst dreiunddreißig Jahre her seit der [[link:running-from-the-plague-1680]]letzten großen Pest[[/link]].\n\nWer konnte, folgte dem alten Rat: schnell fort, weit weg, spät zurück. Es waren nicht nur die Reichen. Sogar die Statthalter Böhmens zogen nach Plzeň. Zurück blieb in Prag der Oberstkämmerer Graf Kolowrat, der auch die Sanitätskommission leitete.\n\nRund um die Stadt wurden sechs bis acht Pestspitäler eröffnet, und als sie voll waren, wurden die Kranken in ihren eigenen Häusern eingeschlossen. Die Judenstadt wurde als Ganzes mit Brettern vernagelt, mit einer einzigen kleinen Tür. Ihr Oberrabbiner David Oppenheim kam davon; die Zurückgebliebenen pflegten ihre Kranken selbst, und die Toten wurden mit Booten die Moldau hinab gebracht, um außerhalb der Stadt begraben zu werden. Ein jüdischer Drucker, Moses Eisenstadt, schrieb ein jiddisches Pestlied, das die Toten der Judenstadt Tag für Tag zählte, 3.441 insgesamt, und bitter nach den Reichen fragte, die geflohen waren, um ihre eigene Haut zu retten.\n\nDer 28. September, der Wenzelstag, soll der schlimmste Tag von allen gewesen sein, mit 280 Toten. Am selben Tag versammelten sich die Ratsherren der Kleinseite unter freiem Himmel auf ihrem Platz, hörten die Messe und legten ein Gelübde ab:\n\n[[quote:0]]\n\nAm 1. November, während die Pest noch wütete, legte Kolowrat den Grundstein der Säule. Der italienische Architekt Alliprandi entwarf sie, und zwei Kleinseitner Bildhauer, Geiger und Mayer, schufen die Figuren.\n\nErst im folgenden Frühjahr ließ die Pest los. Der Medizinprofessor Löw von Erlsfeld zählte zwischen Juli 1713 und März 1714 in Prag 12.932 Tote. [[b]]In acht Monaten verlor die Stadt, die sich gerade so prächtig wieder aufgebaut hatte, fast ein Drittel ihrer Menschen.[[/b]]\n\nDie Säule wurde 1715 vollendet. Oben steht die Heilige Dreifaltigkeit, um sie herum die fünf Schutzpatrone Böhmens: Wenzel, Ludmila, Adalbert, Prokop und Johannes von Nepomuk. Oben an der Burg stellte der Hradschiner Platz später zum Dank eine eigene Mariensäule auf.\n\nEs war das letzte Mal, dass die Pest nach Prag kam. Was den Nepomuk auf der Säule angeht: Rom hatte ihn noch immer nicht heiliggesprochen. Lange musste er nicht mehr warten."
     },
     "quotes": [
       {
         "text": {
           "en": "On the spot where the colossus of the Most Holy Trinity now stands, after a Czech and a German sermon and a sung pontifical Mass, they bound themselves by a solemn and public vow, read out to them in a clear voice by the first syndic of the town, that to avert the plague and to appease the majesty of God they would raise on this very spot a statue of the Most Holy Trinity.",
           "cz": "Na tom místě, kde nyní stojí kolos Nejsvětější Trojice, po českém a německém kázání, když byla odsloužena zpívaná pontifikální mše svatá, slavnostním a veřejným slibem, který jim jasným hlasem přečetl první syndik tohoto města, zavázali, že k odvrácení moru a k usmíření Božího majestátu chtějí na tomto řečeném místě postavit statui Nejsvětější Trojice.",
-          "zh": "就在如今矗立着至圣三一巨像的地方，先是一场捷克语讲道、一场德语讲道，又唱了大礼弥撒，然后由本城的首席法律顾问高声宣读誓词，众人郑重地当众立誓：为驱走瘟疫、平息天主的威严，要在这个地方立起一尊至圣三一像。"
+          "zh": "就在如今矗立着至圣三一巨像的地方，先是一场捷克语讲道、一场德语讲道，又唱了大礼弥撒，然后由本城的首席法律顾问高声宣读誓词，众人郑重地当众立誓：为驱走瘟疫、平息天主的威严，要在这个地方立起一尊至圣三一像。",
+          "de": "An der Stelle, wo jetzt der Koloss der Allerheiligsten Dreifaltigkeit steht, verpflichteten sie sich nach einer tschechischen und einer deutschen Predigt und einem gesungenen Pontifikalamt durch ein feierliches und öffentliches Gelübde, das ihnen der erste Syndikus der Stadt mit klarer Stimme vorlas, zur Abwendung der Pest und zur Besänftigung der göttlichen Majestät an eben dieser Stelle eine Statue der Allerheiligsten Dreifaltigkeit zu errichten."
         },
         "attribution": {
           "en": "Jan Florián Hammerschmid on the Lesser Town's vow of 28 September 1713, Prodromus gloriae Pragenae (1723)",
           "cz": "Jan Florián Hammerschmid o slibu Malostranských z 28. září 1713, Prodromus gloriae Pragenae (1723), překlad V. Kovařík a P. Zahradník",
-          "zh": "扬·弗洛里安·哈默施密德记1713年9月28日小城的誓愿，《布拉格荣耀前编》（1723年）"
+          "zh": "扬·弗洛里安·哈默施密德记1713年9月28日小城的誓愿，《布拉格荣耀前编》（1723年）",
+          "de": "Jan Florián Hammerschmid über das Gelübde der Kleinseite vom 28. September 1713, Prodromus gloriae Pragenae (1723)"
         }
       }
     ],
@@ -36680,7 +36980,8 @@ export const historyEvents = [
         "relation": {
           "en": "The square where the Lesser Town councillors heard Mass in the open in 1713 and vowed the column that stands on it.",
           "cz": "Náměstí, kde malostranští konšelé roku 1713 vyslechli pod širým nebem mši a slíbili sloup, který na něm dodnes stojí.",
-          "zh": "1713年，小城区的议员们在这座广场上露天望弥撒，许愿立起了如今立在广场上的那根柱子。"
+          "zh": "1713年，小城区的议员们在这座广场上露天望弥撒，许愿立起了如今立在广场上的那根柱子。",
+          "de": "Der Platz, auf dem die Kleinseitner Ratsherren 1713 unter freiem Himmel die Messe hörten und die Säule gelobten, die darauf steht."
         }
       },
       {
@@ -36688,7 +36989,8 @@ export const historyEvents = [
         "relation": {
           "en": "The column the Lesser Town vowed in September 1713 and finished in 1715",
           "cz": "Sloup, který Malá Strana slíbila v září 1713 a dokončila roku 1715",
-          "zh": "小城1713年9月许愿、1715年建成的纪念柱"
+          "zh": "小城1713年9月许愿、1715年建成的纪念柱",
+          "de": "Die Säule, die die Kleinseite im September 1713 gelobte und 1715 vollendete"
         }
       },
       {
@@ -36696,7 +36998,8 @@ export const historyEvents = [
         "relation": {
           "en": "Raised by the town of Hradčany where open-air Masses were said during the plague; consecrated in 1736, statues by Ferdinand Maxmilián Brokoff",
           "cz": "Postavily ho Hradčany na místě, kde se za moru sloužily mše pod širým nebem; vysvěcen roku 1736, sochy od Ferdinanda Maxmiliána Brokoffa",
-          "zh": "赫拉德恰尼在瘟疫时露天做弥撒的地方立起的柱子，1736年祝圣，雕像出自费迪南德·马克西米利安·布罗科夫"
+          "zh": "赫拉德恰尼在瘟疫时露天做弥撒的地方立起的柱子，1736年祝圣，雕像出自费迪南德·马克西米利安·布罗科夫",
+          "de": "Von der Stadt Hradschin dort errichtet, wo während der Pest Messen unter freiem Himmel gelesen wurden; 1736 geweiht, Statuen von Ferdinand Maximilian Brokoff"
         }
       },
       {
@@ -36704,7 +37007,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Lesser Town's plague hospital stood beside this plague cemetery of 1680; 402 people died in it between September 1713 and January 1714",
           "cz": "Vedle tohoto morového hřbitova z roku 1680 stál malostranský morový lazaret; od září 1713 do ledna 1714 v něm zemřelo 402 lidí",
-          "zh": "这片1680年的瘟疫墓地旁边，就是小城的瘟疫医院；1713年9月到1714年1月，医院里死了402人"
+          "zh": "这片1680年的瘟疫墓地旁边，就是小城的瘟疫医院；1713年9月到1714年1月，医院里死了402人",
+          "de": "Neben diesem Pestfriedhof von 1680 stand das Pestspital der Kleinseite; zwischen September 1713 und Januar 1714 starben darin 402 Menschen"
         }
       },
       {
@@ -36712,7 +37016,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built from 1731 on Karlín's \"hospital field\", where the plague hospital for the Old and New Towns stood in 1713; 958 died there",
           "cz": "Stavěla se od roku 1731 na karlínském Špitálském poli, kde roku 1713 stál morový lazaret pro Staré a Nové Město; zemřelo v něm 958 lidí",
-          "zh": "1731年起建在卡尔林的“医院田”上，1713年老城和新城的瘟疫医院就设在这片田野，医院里死了958人"
+          "zh": "1731年起建在卡尔林的“医院田”上，1713年老城和新城的瘟疫医院就设在这片田野，医院里死了958人",
+          "de": "Ab 1731 auf Karlíns „Spitalfeld“ erbaut, wo 1713 das Pestspital für Alt- und Neustadt stand; 958 starben dort"
         }
       },
       {
@@ -36720,7 +37025,8 @@ export const historyEvents = [
         "relation": {
           "en": "Ferdinand Maxmilián Brokoff's St John the Baptist, carved in 1714–1715, is one of Prague's memorials of the plague",
           "cz": "Socha sv. Jana Křtitele od Ferdinanda Maxmiliána Brokoffa z let 1714–1715 patří k pražským památkám na mor",
-          "zh": "广场上布罗科夫1714到1715年雕的施洗约翰像，是布拉格纪念这场瘟疫的雕像之一"
+          "zh": "广场上布罗科夫1714到1715年雕的施洗约翰像，是布拉格纪念这场瘟疫的雕像之一",
+          "de": "Ferdinand Maximilian Brokoffs heiliger Johannes der Täufer, 1714–1715 geschaffen, ist eines der Prager Pestdenkmäler"
         }
       },
       {
@@ -36728,7 +37034,8 @@ export const historyEvents = [
         "relation": {
           "en": "Beside it stands a wayside column of 1715, put up where an altar stood during the plague",
           "cz": "Vedle ní stojí boží muka z roku 1715, postavená na místě oltáře z doby moru",
-          "zh": "旁边立着一根1715年的路边祈祷柱，位置就是瘟疫时露天祭台所在的地方"
+          "zh": "旁边立着一根1715年的路边祈祷柱，位置就是瘟疫时露天祭台所在的地方",
+          "de": "Daneben steht eine Wegsäule von 1715, aufgestellt, wo während der Pest ein Altar stand"
         }
       }
     ],
@@ -36739,7 +37046,8 @@ export const historyEvents = [
       {
         "en": "The Lesser Town Square on 28 September 1713, St Wenceslas' Day, the deadliest day of the plague: after an open-air Mass the councillors kneel while a priest reads out their vow to raise a column to the Holy Trinity on this spot. Around them, carts loaded with the dead, boarded-up doors and smoking juniper fires.",
         "cz": "Malostranské náměstí 28. září 1713, na svátek sv. Václava, nejhorší den moru: po mši pod širým nebem klečí konšelé a kněz čte jejich slib, že na tomto místě postaví sloup Nejsvětější Trojici. Kolem vozy plné mrtvých, zabedněné dveře a kouřící jalovcové ohně.",
-        "zh": "1713年9月28日，圣瓦茨拉夫节，瘟疫最凶的一天：小城广场上露天弥撒刚结束，议员们跪成一排，听神父宣读誓词，许诺在这里立一根圣三一纪念柱。四周是装满死者的运尸车、钉死的门和冒着烟的杜松火堆。"
+        "zh": "1713年9月28日，圣瓦茨拉夫节，瘟疫最凶的一天：小城广场上露天弥撒刚结束，议员们跪成一排，听神父宣读誓词，许诺在这里立一根圣三一纪念柱。四周是装满死者的运尸车、钉死的门和冒着烟的杜松火堆。",
+        "de": "Der Kleinseitner Ring am 28. September 1713, dem Wenzelstag, dem tödlichsten Tag der Pest: Nach einer Messe unter freiem Himmel knien die Ratsherren, während ein Priester ihr Gelübde verliest, an dieser Stelle eine Säule der Heiligen Dreifaltigkeit zu errichten. Um sie herum Karren voller Toter, vernagelte Türen und qualmende Wacholderfeuer."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Sloup_Nejsv%C4%9Bt%C4%9Bj%C5%A1%C3%AD_Trojice_(Praha)"
@@ -36764,46 +37072,54 @@ export const historyEvents = [
     "year": {
       "en": "1719",
       "cz": "1719",
-      "zh": "1719年"
+      "zh": "1719年",
+      "de": "1719"
     },
     "title": {
       "en": "Three Hundred Years to Sainthood",
       "cz": "Tři sta let ke svatořečení",
-      "zh": "等了三百年的圣人"
+      "zh": "等了三百年的圣人",
+      "de": "Dreihundert Jahre bis zur Heiligkeit"
     },
     "hookLine": {
       "en": "In 1719 a grave more than three hundred years old was opened in St Vitus. Something inside it was declared to be the martyr's tongue.",
       "cz": "Roku 1719 otevřeli ve Svatovítské katedrále přes tři sta let starý hrob. Něco, co v něm našli, prohlásili za mučedníkův jazyk.",
-      "zh": "1719年，圣维特大教堂里打开了一座三百多年的老坟。里面找到的一样东西，被认定是那位殉道者的舌头。"
+      "zh": "1719年，圣维特大教堂里打开了一座三百多年的老坟。里面找到的一样东西，被认定是那位殉道者的舌头。",
+      "de": "1719 wurde im Veitsdom ein über dreihundert Jahre altes Grab geöffnet. Etwas darin wurde zur Zunge des Märtyrers erklärt."
     },
     "summary": {
       "en": "Rome's paperwork moved even more slowly than Prague's bridge-builders. Emperors and archbishops had been asking for Nepomuk's canonisation since the 17th century, but only in 1715 did the formal hearings open in Prague: questionnaires, dozens of witnesses, old records dug out one by one.\n\nThe Nepomuk they wanted canonised was the one from the legend. The one in the records was the archbishop's vicar general, drowned in 1393 in a quarrel over [[link:the-priest-thrown-into-the-river-1393]]the abbot of Kladruby[[/link]]. The year he died, a clerk of the Prague church court gave him a single line in the margin of the court records:\n\n[[quote:0]]\n\nThe queen's confessor appeared only half a century later, in the chronicle of a Viennese theologian. In 1541 the chronicler Hájek even split him into two men, one drowned in 1383 and the other in 1393. Only in 1680, in a life written by the Jesuit Bohuslav Balbín, did the faithful confessor take his final shape, and that was the version sent to Rome.\n\nOn 15 April 1719 the canonisation commission, led by the Archbishop of Prague, opened his grave in St Vitus. While the skull was being cleaned, a soft, reddish lump fell out of it. Those present were in no doubt: this was the tongue that had refused to betray the queen's confession, still unrotted after more than three hundred years.\n\nThe tongue went into a crystal reliquary in St Wenceslas' Chapel. On 31 May 1721 Pope Innocent XIII declared Nepomuk blessed.\n\nIn January 1725 the commission examined the tongue again. According to the record, it swelled up and turned red before their eyes. Rome counted both events as miracles. On 19 March 1729 Pope Benedict XIII declared him a saint in the Lateran basilica, on the eve of the anniversary of his death. One scholar has argued that the Counter-Reformation had simply handed Nepomuk the role of the [[link:the-goose-and-the-swan-1415]]swan[[/link]] that, according to legend, Hus had foretold.\n\nThat October Prague and the whole of Bohemia celebrated for days on end: triumphal arches, illuminations, fireworks, processions and plays put on by the Jesuits' pupils. In 1736 Nepomuk got a silver tomb in St Vitus, designed in Vienna by Joseph Emanuel Fischer von Erlach. New churches were dedicated to him one after another, one by the Castle in Hradčany, another on a rock in the New Town.\n\nAs for the tongue: in 1973 anatomists examined it closely. [[b]]It was not a tongue at all, but shrivelled, dried-out brain tissue.[[/b]]\n\nA German traveller passing through Prague around 1730 noted how much the whole affair had cost the Bohemians. He also noted that people had hoped for rather more from their new saint:\n\n[[quote:1]]\n\nWhether the saint would deliver, Prague would find out in 1724.",
       "cz": "Římské úřadování postupovalo ještě pomaleji než pražští stavitelé mostů. Císaři a arcibiskupové žádali o svatořečení Nepomuckého už od 17. století, ale řádný proces se v Praze otevřel až roku 1715: dotazníky, desítky svědků, staré listiny vytahované jedna po druhé.\n\nNepomuk, kterého chtěli svatořečit, byl ten z legendy. Ten z pramenů byl generální vikář arcibiskupa, utopený roku 1393 ve sporu o [[link:the-priest-thrown-into-the-river-1393]]kladrubského opata[[/link]]. V roce jeho smrti mu písař pražského církevního soudu věnoval jediný řádek na okraji soudních protokolů:\n\n[[quote:0]]\n\nKrálovnin zpovědník se objevil až o půl století později, v kronice jednoho vídeňského teologa. Roku 1541 ho kronikář Hájek dokonce rozdělil na dva muže, jednoho utopeného roku 1383 a druhého roku 1393. Teprve roku 1680, v životopise od jezuity Bohuslava Balbína, dostal věrný zpovědník konečnou podobu, a právě tahle verze putovala do Říma.\n\nPatnáctého dubna 1719 otevřela kanonizační komise v čele s pražským arcibiskupem jeho hrob ve Svatovítské katedrále. Když se čistila lebka, vypadl z ní měkký, načervenalý kousek. Přítomní neměli pochyb: to je jazyk, který odmítl prozradit královninu zpověď, a ani po víc než třech stech letech neshnil.\n\nJazyk uložili do křišťálového relikviáře ve Svatováclavské kapli. Jednatřicátého května 1721 prohlásil papež Inocenc XIII. Nepomuckého za blahoslaveného.\n\nV lednu 1725 komise jazyk prohlédla znovu. Podle záznamu se jim před očima nadmul a zčervenal. Řím uznal obojí za zázrak. Devatenáctého března 1729 ho papež Benedikt XIII. v Lateránské bazilice prohlásil za svatého, v předvečer výročí jeho smrti. Jeden badatel soudí, že protireformace Nepomuckému prostě přisoudila roli oné [[link:the-goose-and-the-swan-1415]]labutě[[/link]], kterou podle legendy předpověděl Hus.\n\nTen říjen slavila Praha i celé Čechy celé dny: slavobrány, osvětlení, ohňostroje, procesí a hry, které hráli jezuitští žáci. Roku 1736 dostal Nepomuk ve Svatovítské katedrále stříbrný náhrobek podle návrhu vídeňského architekta Josepha Emanuela Fischera z Erlachu. Nové kostely mu byly zasvěcovány jeden za druhým, jeden u Hradu na Hradčanech, další na skalce na Novém Městě.\n\nA jazyk? Roku 1973 ho anatomové důkladně prozkoumali. [[b]]Nebyl to vůbec jazyk, ale scvrklá, vyschlá mozková tkáň.[[/b]]\n\nNěmecký cestovatel, který Prahou projížděl kolem roku 1730, si poznamenal, kolik celá ta věc Čechy stála. Zaznamenal také, že si od nového světce slibovali ještě něco víc:\n\n[[quote:1]]\n\nJestli světec pomůže, se měla Praha dozvědět roku 1724.",
-      "zh": "罗马的手续，走得比布拉格修桥还慢。从17世纪起，皇帝和大主教们就在为内波穆克申请封圣，可直到1715年，布拉格才正式开庭：发问卷、请证人，几十位证人轮番作证，旧档案一份一份地翻出来。\n\n他们要封的，是传说里的那个内波穆克。史书里的他，是大主教的总代理主教，1393年在一场[[link:the-priest-thrown-into-the-river-1393]]克拉德鲁比院长之争[[/link]]里被淹死。他死的那年，布拉格宗教法庭的书记员只在案卷页边给了他一行字：\n\n[[quote:0]]\n\n“王后的告解神父”，是半个世纪后才在一位维也纳神学家的编年史里冒出来的。1541年，编年史家哈耶克甚至把他拆成了两个人，一个1383年被淹死，一个1393年被淹死。直到1680年，耶稣会士巴尔宾为他写成传记，这位守口如瓶的告解神父才最终定型，送到罗马的就是这个版本。\n\n1719年4月15日，以布拉格大主教为首的封圣委员会，在圣维特大教堂打开了他的墓。清理头骨的时候，一块红红的、软软的东西掉了出来。在场的人认定：这就是那条到死都不肯泄露王后告解的舌头，过了三百多年，居然还没烂。\n\n舌头被装进水晶圣物匣，供在圣瓦茨拉夫礼拜堂里。1721年5月31日，教宗英诺森十三世宣布内波穆克为真福。\n\n1725年1月，委员会又验了一次舌头。据记载，它当着众人的面肿了起来，颜色也变红了。罗马把这两件事都算作奇迹。1729年3月19日，教宗本笃十三世在拉特朗大殿正式封他为圣人，第二天正好是他的忌日。有学者认为，反宗教改革干脆把传说中胡斯预言的那只[[link:the-goose-and-the-swan-1415]]“天鹅”[[/link]]，安到了内波穆克头上。\n\n那年10月，布拉格和整个波希米亚一连热闹了好些天：凯旋门、彩灯、烟火、游行，还有耶稣会学生演的戏。1736年，内波穆克在圣维特大教堂有了一座银墓，由维也纳的约瑟夫·埃马努埃尔·菲舍尔·冯·埃拉赫设计。献给他的新教堂一座接一座地盖起来，城堡边的赫拉德恰尼一座，新城的岩石上又一座。\n\n至于那条舌头：1973年，解剖学家仔细检查后发现，[[b]]它根本不是舌头，而是干缩了的脑组织。[[/b]]\n\n1730年前后，一位路过布拉格的德国旅行家记下了这场封圣让波希米亚人破费了多少。他还记下，人们对这位新圣人，原本还有更大的指望：\n\n[[quote:1]]\n\n圣人这回灵不灵，要到1724年才见分晓。"
+      "zh": "罗马的手续，走得比布拉格修桥还慢。从17世纪起，皇帝和大主教们就在为内波穆克申请封圣，可直到1715年，布拉格才正式开庭：发问卷、请证人，几十位证人轮番作证，旧档案一份一份地翻出来。\n\n他们要封的，是传说里的那个内波穆克。史书里的他，是大主教的总代理主教，1393年在一场[[link:the-priest-thrown-into-the-river-1393]]克拉德鲁比院长之争[[/link]]里被淹死。他死的那年，布拉格宗教法庭的书记员只在案卷页边给了他一行字：\n\n[[quote:0]]\n\n“王后的告解神父”，是半个世纪后才在一位维也纳神学家的编年史里冒出来的。1541年，编年史家哈耶克甚至把他拆成了两个人，一个1383年被淹死，一个1393年被淹死。直到1680年，耶稣会士巴尔宾为他写成传记，这位守口如瓶的告解神父才最终定型，送到罗马的就是这个版本。\n\n1719年4月15日，以布拉格大主教为首的封圣委员会，在圣维特大教堂打开了他的墓。清理头骨的时候，一块红红的、软软的东西掉了出来。在场的人认定：这就是那条到死都不肯泄露王后告解的舌头，过了三百多年，居然还没烂。\n\n舌头被装进水晶圣物匣，供在圣瓦茨拉夫礼拜堂里。1721年5月31日，教宗英诺森十三世宣布内波穆克为真福。\n\n1725年1月，委员会又验了一次舌头。据记载，它当着众人的面肿了起来，颜色也变红了。罗马把这两件事都算作奇迹。1729年3月19日，教宗本笃十三世在拉特朗大殿正式封他为圣人，第二天正好是他的忌日。有学者认为，反宗教改革干脆把传说中胡斯预言的那只[[link:the-goose-and-the-swan-1415]]“天鹅”[[/link]]，安到了内波穆克头上。\n\n那年10月，布拉格和整个波希米亚一连热闹了好些天：凯旋门、彩灯、烟火、游行，还有耶稣会学生演的戏。1736年，内波穆克在圣维特大教堂有了一座银墓，由维也纳的约瑟夫·埃马努埃尔·菲舍尔·冯·埃拉赫设计。献给他的新教堂一座接一座地盖起来，城堡边的赫拉德恰尼一座，新城的岩石上又一座。\n\n至于那条舌头：1973年，解剖学家仔细检查后发现，[[b]]它根本不是舌头，而是干缩了的脑组织。[[/b]]\n\n1730年前后，一位路过布拉格的德国旅行家记下了这场封圣让波希米亚人破费了多少。他还记下，人们对这位新圣人，原本还有更大的指望：\n\n[[quote:1]]\n\n圣人这回灵不灵，要到1724年才见分晓。",
+      "de": "Roms Papierkram bewegte sich noch langsamer als Prags Brückenbauer. Kaiser und Erzbischöfe hatten seit dem 17. Jahrhundert um Nepomuks Heiligsprechung gebeten, doch erst 1715 wurden in Prag die förmlichen Verhöre eröffnet: Fragebögen, Dutzende Zeugen, alte Akten, eine nach der anderen ausgegraben.\n\nDer Nepomuk, den sie heiliggesprochen haben wollten, war der aus der Legende. Der in den Akten war der Generalvikar des Erzbischofs, 1393 in einem Streit um den [[link:the-priest-thrown-into-the-river-1393]]Abt von Kladruby[[/link]] ertränkt. In seinem Todesjahr widmete ihm ein Schreiber des Prager Kirchengerichts eine einzige Zeile am Rand der Gerichtsbücher:\n\n[[quote:0]]\n\nDer Beichtvater der Königin tauchte erst ein halbes Jahrhundert später auf, in der Chronik eines Wiener Theologen. 1541 teilte der Chronist Hájek ihn sogar in zwei Männer, einen 1383 ertränkten und einen 1393 ertränkten. Erst 1680, in einer Lebensbeschreibung des Jesuiten Bohuslav Balbín, bekam der treue Beichtvater seine endgültige Gestalt, und diese Fassung wurde nach Rom geschickt.\n\nAm 15. April 1719 öffnete die Heiligsprechungskommission unter Leitung des Prager Erzbischofs sein Grab im Veitsdom. Während der Schädel gereinigt wurde, fiel ein weicher, rötlicher Klumpen heraus. Die Anwesenden hatten keinen Zweifel: Das war die Zunge, die sich geweigert hatte, die Beichte der Königin zu verraten, nach über dreihundert Jahren noch unverwest.\n\nDie Zunge kam in ein Kristallreliquiar in der Wenzelskapelle. Am 31. Mai 1721 sprach Papst Innozenz XIII. Nepomuk selig.\n\nIm Januar 1725 untersuchte die Kommission die Zunge erneut. Laut Protokoll schwoll sie vor ihren Augen an und wurde rot. Rom wertete beides als Wunder. Am 19. März 1729 sprach Papst Benedikt XIII. ihn in der Lateranbasilika heilig, am Vorabend seines Todestags. Ein Gelehrter hat die Ansicht vertreten, die Gegenreformation habe Nepomuk schlicht die Rolle des [[link:the-goose-and-the-swan-1415]]Schwans[[/link]] zugedacht, den Hus der Legende nach vorhergesagt hatte.\n\nIm Oktober feierten Prag und ganz Böhmen tagelang: Triumphbögen, Illuminationen, Feuerwerke, Prozessionen und Theaterstücke der Jesuitenschüler. 1736 bekam Nepomuk im Veitsdom ein silbernes Grabmal, in Wien von Joseph Emanuel Fischer von Erlach entworfen. Neue Kirchen wurden ihm eine nach der anderen geweiht, eine bei der Burg auf dem Hradschin, eine andere auf einem Felsen in der Neustadt.\n\nUnd die Zunge? 1973 untersuchten Anatomen sie genau. [[b]]Es war gar keine Zunge, sondern geschrumpftes, eingetrocknetes Hirngewebe.[[/b]]\n\nEin deutscher Reisender, der um 1730 durch Prag kam, vermerkte, wie viel die ganze Sache die Böhmen gekostet hatte. Er vermerkte auch, dass man sich von dem neuen Heiligen etwas mehr erhofft hatte:\n\n[[quote:1]]\n\nOb der Heilige liefern würde, sollte Prag 1724 erfahren."
     },
     "quotes": [
       {
         "text": {
           "en": "… and Jo. P. on the twentieth day closed his last day; may his soul rest in peace.",
           "cz": "… a Jan P. dne dvacátého dokonal svůj poslední den; ať jeho duše odpočívá v pokoji.",
-          "zh": "……扬·波于二十日走完了他的最后一天，愿他的灵魂安息。"
+          "zh": "……扬·波于二十日走完了他的最后一天，愿他的灵魂安息。",
+          "de": "… und Jo. P. beschloss am zwanzigsten Tag seinen letzten Tag; seine Seele ruhe in Frieden."
         },
         "attribution": {
           "en": "A clerk's note in the margin of the court records of the Prague vicars general, March 1393 (ed. F. Tadra, 1896)",
           "cz": "Písařský záznam na okraji soudních protokolů pražských generálních vikářů, březen 1393 (vyd. F. Tadra, 1896)",
-          "zh": "布拉格总代理主教法庭案卷页边的书记员批注，1393年3月（塔德拉编，1896年）"
+          "zh": "布拉格总代理主教法庭案卷页边的书记员批注，1393年3月（塔德拉编，1896年）",
+          "de": "Randvermerk eines Schreibers in den Gerichtsbüchern der Prager Generalvikare, März 1393 (hg. von F. Tadra, 1896)"
         }
       },
       {
         "text": {
           "en": "It is certain that they would have been under greater obligations to him, if God, as it was expected, had by his mediation blessed the emperor with a male heir. In the year 1724, during the empress's pregnancy, a print was publicly sold, representing this saint holding a new-born prince out of the clouds, with this inscription under it: \"See what St. Nepomuc can do.\"",
           "cz": "Jisté je, že by mu byli ještě víc zavázáni, kdyby Bůh, jak se čekalo, na jeho přímluvu požehnal císaři mužským dědicem. Roku 1724, když byla císařovna v naději, se veřejně prodával obrázek, na němž tento světec drží z oblaků novorozeného prince, s nápisem pod ním: „Hle, co svede svatý Nepomuk.“",
-          "zh": "可以肯定，假如天主真如人们所期待的那样，经他代祷赐给皇帝一位男性继承人，他们欠他的情还会更大。1724年皇后怀孕期间，街上公开售卖一幅版画：这位圣人从云端托出一位刚出生的王子，下面写着：“看看圣内波穆克的本事。”"
+          "zh": "可以肯定，假如天主真如人们所期待的那样，经他代祷赐给皇帝一位男性继承人，他们欠他的情还会更大。1724年皇后怀孕期间，街上公开售卖一幅版画：这位圣人从云端托出一位刚出生的王子，下面写着：“看看圣内波穆克的本事。”",
+          "de": "Gewiss wären sie ihm noch mehr verpflichtet gewesen, wenn Gott, wie man erwartete, durch seine Fürsprache den Kaiser mit einem männlichen Erben gesegnet hätte. Im Jahr 1724, während der Schwangerschaft der Kaiserin, wurde öffentlich ein Kupferstich verkauft, der diesen Heiligen zeigt, wie er einen neugeborenen Prinzen aus den Wolken reicht, mit der Unterschrift: „Seht, was der heilige Nepomuk vermag.“"
         },
         "attribution": {
           "en": "Johann Georg Keyssler on his visit to Prague around 1730, Travels through Germany, Bohemia, Hungary… (English edition, 1758)",
           "cz": "Johann Georg Keyssler o své návštěvě Prahy kolem roku 1730, Neueste Reisen (anglické vydání 1758)",
-          "zh": "约翰·格奥尔格·凯斯勒记1730年前后的布拉格，《德意志、波希米亚、匈牙利等地游记》（1758年英译本）"
+          "zh": "约翰·格奥尔格·凯斯勒记1730年前后的布拉格，《德意志、波希米亚、匈牙利等地游记》（1758年英译本）",
+          "de": "Johann Georg Keyßler über seinen Besuch in Prag um 1730, Neueste Reisen durch Teutschland, Böhmen, Ungarn… (hier nach der englischen Ausgabe von 1758)"
         }
       }
     ],
@@ -36813,7 +37129,8 @@ export const historyEvents = [
         "relation": {
           "en": "His grave was opened here in 1719; the silver tomb of 1736 still stands in the ambulatory",
           "cz": "Roku 1719 zde otevřeli jeho hrob; stříbrný náhrobek z roku 1736 stojí v ochozu dodnes",
-          "zh": "1719年在这里开的墓；1736年的银墓至今还立在回廊里"
+          "zh": "1719年在这里开的墓；1736年的银墓至今还立在回廊里",
+          "de": "Hier wurde 1719 sein Grab geöffnet; das silberne Grabmal von 1736 steht noch im Chorumgang"
         }
       },
       {
@@ -36821,7 +37138,8 @@ export const historyEvents = [
         "relation": {
           "en": "Put up in 1683, long before Rome made him a saint; after 1729 its likeness spread to bridges across Central Europe",
           "cz": "Postavena roku 1683, dávno předtím, než ho Řím svatořečil; po roce 1729 se její podoba rozšířila na mosty po celé střední Evropě",
-          "zh": "1683年立起，比罗马封圣早得多；1729年以后，它的样子被复制到了中欧各地的桥上"
+          "zh": "1683年立起，比罗马封圣早得多；1729年以后，它的样子被复制到了中欧各地的桥上",
+          "de": "1683 aufgestellt, lange bevor Rom ihn heiligsprach; nach 1729 verbreitete sich ihr Bild auf Brücken in ganz Mitteleuropa"
         }
       },
       {
@@ -36829,7 +37147,8 @@ export const historyEvents = [
         "relation": {
           "en": "One of the first Prague churches dedicated to him, built by Kilián Ignác Dientzenhofer in the 1720s while the canonisation was under way",
           "cz": "Jeden z prvních pražských kostelů zasvěcených jemu, postavený Kiliánem Ignácem Dientzenhoferem ve 20. letech 18. století, když kanonizace probíhala",
-          "zh": "布拉格最早献给他的教堂之一，1720年代封圣还在进行时，由基利安·伊格纳茨·丁岑霍费尔建造"
+          "zh": "布拉格最早献给他的教堂之一，1720年代封圣还在进行时，由基利安·伊格纳茨·丁岑霍费尔建造",
+          "de": "Eine der ersten ihm geweihten Prager Kirchen, in den 1720er-Jahren von Kilian Ignaz Dientzenhofer erbaut, während die Heiligsprechung lief"
         }
       },
       {
@@ -36837,7 +37156,8 @@ export const historyEvents = [
         "relation": {
           "en": "Begun in 1730, the year after the canonisation; its ceiling fresco shows his apotheosis",
           "cz": "Stavět se začal roku 1730, rok po svatořečení; nástropní freska ukazuje jeho apoteózu",
-          "zh": "1730年动工，就在封圣的第二年；天顶壁画画的是他升天受荣"
+          "zh": "1730年动工，就在封圣的第二年；天顶壁画画的是他升天受荣",
+          "de": "1730 begonnen, im Jahr nach der Heiligsprechung; ihr Deckenfresko zeigt seine Apotheose"
         }
       }
     ],
@@ -36848,7 +37168,8 @@ export const historyEvents = [
       {
         "en": "St Vitus Cathedral, 15 April 1719: the canonisation commission opens Nepomuk's grave. A physician tips a small red lump out of the skull into a silver dish, and everyone present agrees it is the tongue that kept the secret. Nearby, a goldsmith already stands ready with an empty reliquary.",
         "cz": "Svatovítská katedrála, 15. dubna 1719: kanonizační komise otevírá Nepomukův hrob. Lékař vyklopí z lebky do stříbrné mísy malý červený kousek a všichni přítomní se shodnou, že je to jazyk, který udržel tajemství. Opodál už stojí zlatník s prázdným relikviářem.",
-        "zh": "1719年4月15日，圣维特大教堂：封圣委员会打开内波穆克的墓。医生从头骨里倒出一小块红色的东西，在场的人一致认定，这就是那条守住秘密的舌头。一旁的金匠早已捧着空的圣物匣候着。"
+        "zh": "1719年4月15日，圣维特大教堂：封圣委员会打开内波穆克的墓。医生从头骨里倒出一小块红色的东西，在场的人一致认定，这就是那条守住秘密的舌头。一旁的金匠早已捧着空的圣物匣候着。",
+        "de": "Veitsdom, 15. April 1719: Die Heiligsprechungskommission öffnet Nepomuks Grab. Ein Arzt kippt einen kleinen roten Klumpen aus dem Schädel in eine silberne Schale, und alle Anwesenden sind sich einig, dass es die Zunge ist, die das Geheimnis bewahrt hat. Daneben steht schon ein Goldschmied mit einem leeren Reliquiar bereit."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/John_of_Nepomuk"
@@ -36877,46 +37198,54 @@ export const historyEvents = [
     "year": {
       "en": "1720",
       "cz": "1720",
-      "zh": "1720年"
+      "zh": "1720年",
+      "de": "1720"
     },
     "title": {
       "en": "Too Many Sons, Then None",
       "cz": "Synů příliš, pak žádný",
-      "zh": "儿子太多的家族，没儿子了"
+      "zh": "儿子太多的家族，没儿子了",
+      "de": "Erst zu viele Söhne, dann keiner"
     },
     "hookLine": {
       "en": "Charles VI had one big problem: no son. His answer was to get everyone to sign a piece of paper.",
       "cz": "Karel VI. měl jeden velký problém: neměl syna. Jeho řešením bylo přimět všechny, aby podepsali jeden papír.",
-      "zh": "查理六世有个大难题：他没有儿子。他的办法是，让所有人都在同一张纸上签字。"
+      "zh": "查理六世有个大难题：他没有儿子。他的办法是，让所有人都在同一张纸上签字。",
+      "de": "Karl VI. hatte ein großes Problem: keinen Sohn. Seine Antwort war, alle ein Stück Papier unterschreiben zu lassen."
     },
     "summary": {
       "en": "For centuries the Habsburgs' problem had been too many sons. \"Let others wage war; you, happy Austria, marry,\" as the saying went. In plain terms, the family method was to wait until some other dynasty ran out of sons, then marry its daughter. That was how they got Burgundy and Spain; and in 1526, when the king of Bohemia and Hungary died at Mohács without a son, the Habsburg Ferdinand happened to be married to his sister Anna, and [[link:the-habsburgs-come-in-1526]]Bohemia came into the family[[/link]] too.\n\nBy the start of the 18th century, though, the [[link:two-habsburg-houses-1556]]two branches of the house[[/link]], in Madrid and in Vienna, could not muster a single son between them. In 1700 the last Spanish Habsburg, Charles II, died childless.\n\nIn Vienna the old emperor [[link:meant-for-the-church-1656]]Leopold I[[/link]] had died in 1705, and his elder son Joseph I had taken the throne. The younger son, Charles, never expected to be emperor: as a young man he went off to Spain to fight for the very throne Charles II had left empty, a war that lasted ten years. Then, in 1711, after only six years on the throne, Joseph died of smallpox without a son, and the imperial crown fell to Charles VI.\n\nHis brother had no son, and so far neither did he. Back in 1703 their father had laid down a rule for the two brothers: if neither had a son, Joseph's daughters would come first. Charles did not like that.\n\nOn 19 April 1713 he called his ministers into the Hofburg in Vienna and announced behind closed doors that all the Habsburg lands were to stay together forever, indivisible, passing to a single heir; and that if there was no son, his own daughters would inherit before his brother's. The document came to be known as the Pragmatic Sanction.\n\nIt was one rule for the Habsburgs and another for everyone else. The Habsburgs had made their fortune out of other families running out of sons; the moment they ran out themselves, their first move was to make sure nobody could pull the same trick on them.\n\nAt the time he did not even have a daughter. In 1716 the empress at last gave birth to a son, but the little prince lived only seven months. The next year, in May 1717, she had a girl, and named her Maria Theresa.\n\nFrom then on the emperor spent the rest of his life doing one thing: collecting signatures.\n\nFirst his brother's two daughters. One married into Saxony, the other into Bavaria, and before each wedding the bride had to sign away her claim:\n\n[[quote:0]]\n\nThen the diets of his lands. In October 1720 the Bohemian estates met at Prague Castle, heard the document read out in public, and on 16 October signed their acceptance.\n\nTheir reasons were the interesting part. The estates did not say they were doing it because the emperor wished it. They dug out their own old laws instead: Charles IV's Golden Bull of 1348, and King Vladislaus's arrangement of 1510 making his daughter Anna his heir: the very Anna through whom the Habsburgs had got in. [[b]]Two hundred years earlier the estates had made Ferdinand admit that the crown was theirs to give; now they dug out the old laws themselves to prove a daughter could inherit it.[[/b]] Not that they had much choice: Bohemia had [[link:no-more-elected-kings-1627]]stopped electing its kings[[/link]] long ago.\n\nDid anyone mutter \"one rule for them\"? Not on paper. The estates thanked the emperor for having informed them \"out of pure abundance\", that is, without needing to, and in the same breath wished him a long reign and male heirs. Their only hint of a condition came at the very end: their \"most humble trust\" that he would go on protecting the Golden Bull, the privileges confirmed in 1627 and the kingdom's laws and customs. The Hungarians held out until 1723 and got their liberties confirmed in writing; the Bohemians signed within a week. A century after White Mountain, most of the great families in the room owed their estates to loyalty to the dynasty. It was less that they dared not object than that they had long since lost the habit.\n\nMoravia signed the next day, the other lands followed, and Hungary held out until 1723. Then came the foreign powers, each asking a higher price than the last; for Britain's signature alone, the emperor shut down his own trading company in Ostend.\n\nThe old general Prince Eugene is said to have warned the emperor:\n\n[[quote:1]]\n\nThe emperor kept collecting.\n\nThe three-year-old girl it was all for knew nothing about any of it yet.",
       "cz": "Po staletí trápilo Habsburky spíš to, že mají synů příliš. „Ať jiní vedou války, ty, šťastné Rakousko, se žeň,“ říkalo se. Řečeno bez obalu: rodinný recept spočíval v tom počkat, až jinému rodu dojdou synové, a pak si vzít jeho dceru. Tak získali Burgundsko i Španělsko; a když roku 1526 padl u Moháče český a uherský král bez syna, byl Habsburk Ferdinand shodou okolností ženatý s jeho sestrou Annou, a tak [[link:the-habsburgs-come-in-1526]]přišly do rodiny i Čechy[[/link]].\n\nNa začátku 18. století však [[link:two-habsburg-houses-1556]]obě větve rodu[[/link]], madridská i vídeňská, nedokázaly dát dohromady jediného syna. Roku 1700 zemřel bezdětný poslední španělský Habsburk Karel II.\n\nVe Vídni zemřel roku 1705 starý císař [[link:meant-for-the-church-1656]]Leopold I.[[/link]] a na trůn nastoupil jeho starší syn Josef I. Mladší syn Karel nikdy nepočítal s tím, že bude císařem: jako mladý muž odjel do Španělska bojovat právě o trůn, který po Karlovi II. zůstal prázdný, ve válce, která trvala deset let. Pak roku 1711, po pouhých šesti letech vlády, zemřel Josef na neštovice, aniž by měl syna, a císařská koruna připadla Karlovi VI.\n\nBratr syna neměl, a on sám zatím také ne. Už roku 1703 stanovil jejich otec oběma bratrům pravidlo: pokud ani jeden nebude mít syna, přijdou na řadu nejdřív Josefovy dcery. Karlovi se to nelíbilo.\n\nDevatenáctého dubna 1713 svolal své ministry do vídeňského Hofburgu a za zavřenými dveřmi oznámil, že všechny habsburské země mají navždy zůstat spolu, nedělitelné, v rukou jediného dědice; a pokud nebude syn, zdědí je jeho vlastní dcery dřív než dcery bratrovy. Ten dokument dostal jméno pragmatická sankce.\n\nCo bylo dovoleno Habsburkům, nebylo dovoleno nikomu jinému. Habsburkové zbohatli na tom, že jiným rodům docházeli synové; jakmile došli jim samotným, jejich prvním krokem bylo zajistit, aby stejný trik nemohl nikdo zkusit na ně.\n\nTehdy ještě neměl ani dceru. Roku 1716 porodila císařovna konečně syna, ale malý princ žil jen sedm měsíců. Další rok, v květnu 1717, se narodila dívka a dostala jméno Marie Terezie.\n\nOd té doby dělal císař po zbytek života jedinou věc: sbíral podpisy.\n\nNejdřív od obou bratrových dcer. Jedna se vdávala do Saska, druhá do Bavorska, a každá nevěsta musela před svatbou podepsat, že se svého nároku vzdává:\n\n[[quote:0]]\n\nPak přišly na řadu sněmy jeho zemí. V říjnu 1720 se čeští stavové sešli na Pražském hradě, vyslechli veřejné čtení dokumentu a 16. října podepsali, že ho přijímají.\n\nZajímavé bylo jejich zdůvodnění. Stavové neřekli, že to dělají, protože si to přeje císař. Místo toho vytáhli vlastní staré zákony: Zlatou bulu Karla IV. z roku 1348 a ustanovení krále Vladislava z roku 1510, podle něhož měla být dědičkou jeho dcera Anna, tedy právě ta Anna, skrze niž se Habsburkové do Čech dostali. [[b]]Před dvěma sty lety nutili stavové Ferdinanda přiznat, že korunu dávají oni; teď sami vytáhli staré zákony, aby dokázali, že ji může zdědit i dcera.[[/b]] Ne že by měli moc na vybranou: Čechy už dávno [[link:no-more-elected-kings-1627]]přestaly své krále volit[[/link]].\n\nZabručel někdo, že co je dovoleno Habsburkům, není dovoleno jiným? Na papíře ne. Stavové císaři poděkovali, že jim to vše dal na vědomí „z pouhého nadbytku“, tedy aniž by musel, a jedním dechem mu popřáli dlouhou vládu a mužské potomstvo. Jediný náznak podmínky přišel až na samém konci: jejich „nejponíženější důvěra“, že bude i nadále chránit Zlatou bulu, privilegia potvrzená roku 1627 a zemská práva a zvyklosti. Uhři se drželi až do roku 1723 a svoje svobody dostali písemně potvrzené; Češi podepsali do týdne. Sto let po Bílé hoře vděčila většina velkých rodů v sále za své statky věrnosti dynastii. Nešlo ani tak o to, že by se neodvážili odporovat, jako spíš o to, že si to dávno odvykli.\n\nMorava podepsala hned druhý den, ostatní země následovaly a Uhry se držely až do roku 1723. Pak přišly cizí mocnosti a každá chtěla víc než ta předchozí; jen kvůli podpisu Británie zavřel císař vlastní obchodní společnost v Ostende.\n\nStarý vojevůdce princ Evžen prý císaře varoval:\n\n[[quote:1]]\n\nCísař sbíral dál.\n\nTříletá holčička, kvůli které se to všechno dělo, o ničem z toho zatím nevěděla.",
-      "zh": "几百年来，哈布斯堡家族发愁的，向来是儿子太多。有句话说得好：“让别人去打仗吧，你，幸福的奥地利，去结婚。”说白了，他们的诀窍就是：等别人家断了儿子，再去娶人家的女儿。勃艮第、西班牙都是这么到手的；1526年，波希米亚和匈牙利的国王死在莫哈奇，没留下儿子，哈布斯堡的斐迪南恰好娶了他的姐姐安娜，于是[[link:the-habsburgs-come-in-1526]]波希米亚也进了门[[/link]]。\n\n可到了18世纪初，马德里和维也纳[[link:two-habsburg-houses-1556]]东西两个王室[[/link]]，竟然一个儿子都凑不出来了。1700年，西班牙最后一位哈布斯堡国王卡洛斯二世无子而终。\n\n在维也纳，老皇帝[[link:meant-for-the-church-1656]]利奥波德一世[[/link]]1705年去世，皇位传给了长子约瑟夫一世。小儿子查理压根没想过自己会当皇帝：他年轻时跑去西班牙，争的正是卡洛斯二世空出来的王位，一打就是十年。可约瑟夫只坐了六年皇位，1711年就得天花死了，没留下儿子，皇冠这才落到了查理六世头上。\n\n哥哥没有儿子，他自己也还没有。早在1703年，父亲就给兄弟俩定过规矩：两人都没儿子的话，先轮到约瑟夫的女儿。查理不乐意。\n\n1713年4月19日，他把大臣们召进维也纳的霍夫堡宫，关起门来宣布：哈布斯堡的所有领地永远连在一起，不可分割，只传给一个继承人；没有儿子，就由他自己的女儿继承，哥哥的女儿往后排。这份文件，后来被称为“国事诏书”。\n\n这就有点“只许州官放火，不许百姓点灯”了。哈布斯堡家族靠别人家断了香火发的家；轮到自己断了香火，头一件事就是立规矩：这一招，谁也别想用在我们家头上。\n\n那时他连女儿都还没有。1716年，皇后总算生了个儿子，小王子却只活了七个月。第二年5月，又生了个女儿，取名玛丽亚·特蕾莎。\n\n从此，皇帝下半辈子只做一件事：收签名。\n\n先是哥哥的两个女儿。她们一个嫁到萨克森，一个嫁到巴伐利亚，出嫁前都得签字，放弃继承权：\n\n[[quote:0]]\n\n然后是各地的议会。1720年10月，波希米亚等级在布拉格城堡开会，当众宣读了诏书，10月16日签字接受。\n\n有意思的是他们给的理由。等级们没说是因为皇帝想要，而是翻出了自家的老法律：查理四世1348年的金玺诏书，还有1510年弗拉迪斯拉夫国王立女儿安娜为继承人的安排，就是前面说的那位安娜。[[b]]两百年前，等级们非要斐迪南承认王冠是他们给的；如今，他们自己翻出老法律，证明女儿也能继承这顶王冠。[[/b]]话说回来，他们也没什么可选的：波希米亚[[link:no-more-elected-kings-1627]]早就不选国王了[[/link]]。\n\n那他们心里，有没有嘀咕一句“只许州官放火”？至少纸面上没有。等级们在声明里感谢皇帝“出于额外的恩典”把这番安排告诉他们，言下之意，皇帝本来不必问；同一口气，还祝他国祚绵长、早得男嗣。唯一一点心思，藏在最后：他们“以最谦卑的信赖”期望陛下，继续保全金玺诏书、1627年确认过的特权，以及王国的法令和习惯。匈牙利议会拖到1723年，换来了国王对自家自由的书面保证；波希米亚等级不到一周就签了字。白山之战过去一百年，在座的大家族，多半是靠效忠皇室才有了今天的庄园。与其说是不敢说，不如说是早就不习惯说了。\n\n摩拉维亚第二天就签了，其他领地陆续跟上，匈牙利拖到1723年。接着是外国，一个比一个要价高；光为了英国这一个签名，皇帝就亲手关掉了自己在奥斯坦德的贸易公司。\n\n据说，老将欧根亲王这样劝过皇帝：\n\n[[quote:1]]\n\n皇帝还是接着收。\n\n这一切，都是为了一个三岁的小姑娘。她自己，还什么都不知道。"
+      "zh": "几百年来，哈布斯堡家族发愁的，向来是儿子太多。有句话说得好：“让别人去打仗吧，你，幸福的奥地利，去结婚。”说白了，他们的诀窍就是：等别人家断了儿子，再去娶人家的女儿。勃艮第、西班牙都是这么到手的；1526年，波希米亚和匈牙利的国王死在莫哈奇，没留下儿子，哈布斯堡的斐迪南恰好娶了他的姐姐安娜，于是[[link:the-habsburgs-come-in-1526]]波希米亚也进了门[[/link]]。\n\n可到了18世纪初，马德里和维也纳[[link:two-habsburg-houses-1556]]东西两个王室[[/link]]，竟然一个儿子都凑不出来了。1700年，西班牙最后一位哈布斯堡国王卡洛斯二世无子而终。\n\n在维也纳，老皇帝[[link:meant-for-the-church-1656]]利奥波德一世[[/link]]1705年去世，皇位传给了长子约瑟夫一世。小儿子查理压根没想过自己会当皇帝：他年轻时跑去西班牙，争的正是卡洛斯二世空出来的王位，一打就是十年。可约瑟夫只坐了六年皇位，1711年就得天花死了，没留下儿子，皇冠这才落到了查理六世头上。\n\n哥哥没有儿子，他自己也还没有。早在1703年，父亲就给兄弟俩定过规矩：两人都没儿子的话，先轮到约瑟夫的女儿。查理不乐意。\n\n1713年4月19日，他把大臣们召进维也纳的霍夫堡宫，关起门来宣布：哈布斯堡的所有领地永远连在一起，不可分割，只传给一个继承人；没有儿子，就由他自己的女儿继承，哥哥的女儿往后排。这份文件，后来被称为“国事诏书”。\n\n这就有点“只许州官放火，不许百姓点灯”了。哈布斯堡家族靠别人家断了香火发的家；轮到自己断了香火，头一件事就是立规矩：这一招，谁也别想用在我们家头上。\n\n那时他连女儿都还没有。1716年，皇后总算生了个儿子，小王子却只活了七个月。第二年5月，又生了个女儿，取名玛丽亚·特蕾莎。\n\n从此，皇帝下半辈子只做一件事：收签名。\n\n先是哥哥的两个女儿。她们一个嫁到萨克森，一个嫁到巴伐利亚，出嫁前都得签字，放弃继承权：\n\n[[quote:0]]\n\n然后是各地的议会。1720年10月，波希米亚等级在布拉格城堡开会，当众宣读了诏书，10月16日签字接受。\n\n有意思的是他们给的理由。等级们没说是因为皇帝想要，而是翻出了自家的老法律：查理四世1348年的金玺诏书，还有1510年弗拉迪斯拉夫国王立女儿安娜为继承人的安排，就是前面说的那位安娜。[[b]]两百年前，等级们非要斐迪南承认王冠是他们给的；如今，他们自己翻出老法律，证明女儿也能继承这顶王冠。[[/b]]话说回来，他们也没什么可选的：波希米亚[[link:no-more-elected-kings-1627]]早就不选国王了[[/link]]。\n\n那他们心里，有没有嘀咕一句“只许州官放火”？至少纸面上没有。等级们在声明里感谢皇帝“出于额外的恩典”把这番安排告诉他们，言下之意，皇帝本来不必问；同一口气，还祝他国祚绵长、早得男嗣。唯一一点心思，藏在最后：他们“以最谦卑的信赖”期望陛下，继续保全金玺诏书、1627年确认过的特权，以及王国的法令和习惯。匈牙利议会拖到1723年，换来了国王对自家自由的书面保证；波希米亚等级不到一周就签了字。白山之战过去一百年，在座的大家族，多半是靠效忠皇室才有了今天的庄园。与其说是不敢说，不如说是早就不习惯说了。\n\n摩拉维亚第二天就签了，其他领地陆续跟上，匈牙利拖到1723年。接着是外国，一个比一个要价高；光为了英国这一个签名，皇帝就亲手关掉了自己在奥斯坦德的贸易公司。\n\n据说，老将欧根亲王这样劝过皇帝：\n\n[[quote:1]]\n\n皇帝还是接着收。\n\n这一切，都是为了一个三岁的小姑娘。她自己，还什么都不知道。",
+      "de": "Jahrhundertelang war das Problem der Habsburger gewesen, zu viele Söhne zu haben. „Kriege mögen andere führen, du, glückliches Österreich, heirate“, hieß es. Schlicht gesagt bestand die Familienmethode darin, zu warten, bis einer anderen Dynastie die Söhne ausgingen, und dann ihre Tochter zu heiraten. So kamen sie zu Burgund und zu Spanien; und als 1526 der König von Böhmen und Ungarn bei Mohács ohne Sohn starb, war der Habsburger Ferdinand zufällig mit seiner Schwester Anna verheiratet, und [[link:the-habsburgs-come-in-1526]]auch Böhmen kam in die Familie[[/link]].\n\nAnfang des 18. Jahrhunderts aber brachten die [[link:two-habsburg-houses-1556]]beiden Zweige des Hauses[[/link]], in Madrid und in Wien, zusammen keinen einzigen Sohn mehr zustande. 1700 starb der letzte spanische Habsburger, Karl II., kinderlos.\n\nIn Wien war der alte Kaiser [[link:meant-for-the-church-1656]]Leopold I.[[/link]] 1705 gestorben, und sein älterer Sohn Joseph I. hatte den Thron bestiegen. Der jüngere Sohn, Karl, rechnete nie damit, Kaiser zu werden: Als junger Mann zog er nach Spanien, um genau um den Thron zu kämpfen, den Karl II. leer hinterlassen hatte, in einem Krieg, der zehn Jahre dauerte. Dann, 1711, nach nur sechs Jahren auf dem Thron, starb Joseph ohne Sohn an den Pocken, und die Kaiserkrone fiel an Karl VI.\n\nSein Bruder hatte keinen Sohn, und er selbst bislang auch nicht. Schon 1703 hatte ihr Vater für die beiden Brüder eine Regel festgelegt: Hätte keiner einen Sohn, kämen Josephs Töchter zuerst. Das gefiel Karl nicht.\n\nAm 19. April 1713 rief er seine Minister in die Wiener Hofburg und verkündete hinter verschlossenen Türen, alle habsburgischen Länder sollten für immer zusammenbleiben, unteilbar, und an einen einzigen Erben gehen; und gäbe es keinen Sohn, sollten seine eigenen Töchter vor denen seines Bruders erben. Das Dokument wurde als Pragmatische Sanktion bekannt.\n\nEs galt ein Recht für die Habsburger und ein anderes für alle anderen. Die Habsburger hatten ihr Glück damit gemacht, dass anderen Familien die Söhne ausgingen; kaum gingen ihnen selbst die Söhne aus, sorgten sie als Erstes dafür, dass niemand denselben Trick mit ihnen abziehen konnte.\n\nDamals hatte er nicht einmal eine Tochter. 1716 brachte die Kaiserin endlich einen Sohn zur Welt, doch der kleine Prinz lebte nur sieben Monate. Im Jahr darauf, im Mai 1717, bekam sie ein Mädchen und nannte es Maria Theresia.\n\nVon da an tat der Kaiser für den Rest seines Lebens nur noch eines: Unterschriften sammeln.\n\nZuerst die der beiden Töchter seines Bruders. Die eine heiratete nach Sachsen, die andere nach Bayern, und vor jeder Hochzeit musste die Braut ihren Anspruch wegunterschreiben:\n\n[[quote:0]]\n\nDann die Landtage seiner Länder. Im Oktober 1720 versammelten sich die böhmischen Stände auf der Prager Burg, hörten das Dokument öffentlich verlesen und unterzeichneten am 16. Oktober ihre Annahme.\n\nInteressant waren ihre Begründungen. Die Stände sagten nicht, sie täten es, weil der Kaiser es wünsche. Stattdessen holten sie ihre eigenen alten Gesetze hervor: die Goldene Bulle Karls IV. von 1348 und König Wladislaws Regelung von 1510, die seine Tochter Anna zu seiner Erbin machte: genau jene Anna, durch die die Habsburger hereingekommen waren. [[b]]Zweihundert Jahre zuvor hatten die Stände Ferdinand eingestehen lassen, dass die Krone ihnen zu vergeben gehörte; nun gruben sie selbst die alten Gesetze aus, um zu beweisen, dass eine Tochter sie erben konnte.[[/b]] Nicht, dass sie viel Wahl gehabt hätten: Böhmen hatte längst [[link:no-more-elected-kings-1627]]aufgehört, seine Könige zu wählen[[/link]].\n\nMurmelte jemand „ein Recht für die da“? Nicht auf Papier. Die Stände dankten dem Kaiser, dass er sie „aus purer Überfülle“ unterrichtet habe, also ohne es zu müssen, und wünschten ihm im selben Atemzug eine lange Regierung und männliche Erben. Ihr einziger Anflug einer Bedingung kam ganz am Ende: ihr „untertänigstes Vertrauen“, er werde die Goldene Bulle, die 1627 bestätigten Privilegien und die Gesetze und Bräuche des Königreichs weiter schützen. Die Ungarn hielten bis 1723 durch und bekamen ihre Freiheiten schriftlich bestätigt; die Böhmen unterschrieben binnen einer Woche. Ein Jahrhundert nach dem Weißen Berg verdankten die meisten großen Familien im Saal ihre Güter der Treue zur Dynastie. Es war weniger, dass sie nicht zu widersprechen wagten, als dass sie es sich längst abgewöhnt hatten.\n\nMähren unterschrieb am nächsten Tag, die anderen Länder folgten, und Ungarn hielt bis 1723 durch. Dann kamen die ausländischen Mächte, jede mit einem höheren Preis als die vorige; allein für die Unterschrift Großbritanniens schloss der Kaiser seine eigene Handelskompanie in Ostende.\n\nDer alte General Prinz Eugen soll den Kaiser gewarnt haben:\n\n[[quote:1]]\n\nDer Kaiser sammelte weiter.\n\nDas dreijährige Mädchen, um das es bei alldem ging, wusste von nichts davon."
     },
     "quotes": [
       {
         "text": {
           "en": "… that the kingdoms and provinces which His Imperial Majesty now possesses and shall possess hereafter shall, for all time to come, remain united indivisibly and inseparably among themselves, in the hands of one and the same heir, according to the order of succession that has been laid down.",
           "cz": "… aby království a země, které Jeho císařské Veličenstvo nyní drží a v budoucnu držet bude, po všechny budoucí časy zůstaly mezi sebou nedělitelně a neoddělitelně spojeny v rukou jednoho a téhož dědice, podle stanoveného pořádku nástupnictví.",
-          "zh": "……皇帝陛下现今所有及日后将有的各王国与领地，应依照既定的继承次序，永远彼此结合，不可分割，不可分离，归于同一位继承人之手。"
+          "zh": "……皇帝陛下现今所有及日后将有的各王国与领地，应依照既定的继承次序，永远彼此结合，不可分割，不可分离，归于同一位继承人之手。",
+          "de": "… dass die Königreiche und Länder, die Seine Kaiserliche Majestät jetzt besitzt und künftig besitzen wird, für alle kommenden Zeiten unteilbar und untrennbar miteinander vereint bleiben sollen, in der Hand eines und desselben Erben, nach der festgesetzten Erbfolgeordnung."
         },
         "attribution": {
           "en": "Archduchess Maria Josepha, daughter of Joseph I, renouncing her claim before her marriage to the Saxon electoral prince, 1719",
           "cz": "Arcivévodkyně Marie Josefa, dcera Josefa I., ve zřeknutí se nároků před sňatkem se saským kurprincem, 1719",
-          "zh": "约瑟夫一世之女玛丽亚·约瑟法女大公嫁给萨克森选帝侯世子前的放弃继承权声明，1719年"
+          "zh": "约瑟夫一世之女玛丽亚·约瑟法女大公嫁给萨克森选帝侯世子前的放弃继承权声明，1719年",
+          "de": "Erzherzogin Maria Josepha, Tochter Josephs I., bei ihrem Verzicht vor der Heirat mit dem sächsischen Kurprinzen, 1719"
         }
       },
       {
         "text": {
           "en": "Two hundred thousand men and a full treasury will guarantee the Pragmatic Sanction better than all the treaties in the world.",
           "cz": "Dvě stě tisíc mužů a plná pokladna ochrání pragmatickou sankci lépe než všechny smlouvy na světě.",
-          "zh": "二十万大军加上一座满满的国库，比世上所有的条约，更能保住这份国事诏书。"
+          "zh": "二十万大军加上一座满满的国库，比世上所有的条约，更能保住这份国事诏书。",
+          "de": "Zweihunderttausend Mann und eine volle Kasse werden die Pragmatische Sanktion besser garantieren als alle Verträge der Welt."
         },
         "attribution": {
           "en": "Attributed to Prince Eugene of Savoy (so it is said; the wording varies and is given here in translation)",
           "cz": "Připisováno princi Evženovi Savojskému (údajně; znění se liší, v překladu)",
-          "zh": "据说出自欧根亲王之口（转译，说法不一）"
+          "zh": "据说出自欧根亲王之口（转译，说法不一）",
+          "de": "Prinz Eugen von Savoyen zugeschrieben (so heißt es; der Wortlaut schwankt)"
         }
       }
     ],
@@ -36926,7 +37255,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Bohemian diet met at the Castle, in the palace's Diet Hall, and accepted the Pragmatic Sanction here in October 1720",
           "cz": "Český zemský sněm zasedal na Hradě ve Staré sněmovně paláce a v říjnu 1720 zde pragmatickou sankci přijal",
-          "zh": "波希米亚议会在城堡里这座王宫的议会厅开会，1720年10月在这里接受了国事诏书"
+          "zh": "波希米亚议会在城堡里这座王宫的议会厅开会，1720年10月在这里接受了国事诏书",
+          "de": "Der böhmische Landtag tagte auf der Burg, im Landtagssaal des Palasts, und nahm hier im Oktober 1720 die Pragmatische Sanktion an"
         }
       },
       {
@@ -36934,7 +37264,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Prague parchment of the estates' declaration of 16 October 1720 is kept in its Archive of the Bohemian Crown",
           "cz": "Pražské pergamenové vyhotovení prohlášení stavů ze 16. října 1720 je uloženo v jeho Archivu České koruny",
-          "zh": "1720年10月16日等级声明留在布拉格的那份羊皮纸原件，收藏在这里的波希米亚王冠档案中"
+          "zh": "1720年10月16日等级声明留在布拉格的那份羊皮纸原件，收藏在这里的波希米亚王冠档案中",
+          "de": "Das Prager Pergament der ständischen Erklärung vom 16. Oktober 1720 liegt in seinem Archiv der Böhmischen Krone"
         }
       }
     ],
@@ -36945,7 +37276,8 @@ export const historyEvents = [
       {
         "en": "Vienna around 1720: Charles VI holds up a Pragmatic Sanction so long it trails across the floor, heavy with seals, while foreign envoys queue to name their price. By the window Prince Eugene points at the soldiers outside, next to a nearly empty treasure chest; three-year-old Maria Theresa sits on the parchment, stacking the wax seals like toy blocks.",
         "cz": "Vídeň kolem roku 1720: Karel VI. drží pragmatickou sankci tak dlouhou, že se táhne přes celou podlahu a je plná pečetí, zatímco cizí vyslanci stojí ve frontě a říkají si o svou cenu. U okna ukazuje princ Evžen na vojáky venku, vedle téměř prázdné truhly s penězi; tříletá Marie Terezie sedí na pergamenu a staví si z voskových pečetí kostičky.",
-        "zh": "1720年前后的维也纳：查理六世举着一份长得拖满地板、盖满火漆印的国事诏书，各国使节排着队开价。窗边的欧根亲王指着外面的士兵，身旁是一只快见底的钱箱；三岁的玛丽亚·特蕾莎坐在羊皮纸上，拿火漆印当积木玩。"
+        "zh": "1720年前后的维也纳：查理六世举着一份长得拖满地板、盖满火漆印的国事诏书，各国使节排着队开价。窗边的欧根亲王指着外面的士兵，身旁是一只快见底的钱箱；三岁的玛丽亚·特蕾莎坐在羊皮纸上，拿火漆印当积木玩。",
+        "de": "Wien um 1720: Karl VI. hält eine Pragmatische Sanktion hoch, so lang, dass sie über den Boden schleift, schwer von Siegeln, während ausländische Gesandte Schlange stehen, um ihren Preis zu nennen. Am Fenster zeigt Prinz Eugen neben einer fast leeren Schatztruhe auf die Soldaten draußen; die dreijährige Maria Theresia sitzt auf dem Pergament und stapelt die Wachssiegel wie Bauklötze."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Pragmatic_Sanction_of_1713"
@@ -36968,34 +37300,40 @@ export const historyEvents = [
     "year": {
       "en": "1701–1714",
       "cz": "1701–1714",
-      "zh": "1701年－1714年"
+      "zh": "1701年－1714年",
+      "de": "1701–1714"
     },
     "title": {
       "en": "What Was the War of the Spanish Succession?",
       "cz": "Co byla válka o španělské dědictví?",
-      "zh": "西班牙王位继承战争是怎么回事？"
+      "zh": "西班牙王位继承战争是怎么回事？",
+      "de": "Was war der Spanische Erbfolgekrieg?"
     },
     "hookLine": {
       "en": "A childless king left a will, and Europe spent thirteen years fighting over it.",
       "cz": "Bezdětný král zanechal závěť a Evropa se o ni třináct let rvala.",
-      "zh": "一位没有孩子的国王立了一份遗嘱，整个欧洲为它打了十三年。"
+      "zh": "一位没有孩子的国王立了一份遗嘱，整个欧洲为它打了十三年。",
+      "de": "Ein kinderloser König hinterließ ein Testament, und Europa stritt sich dreizehn Jahre lang darum."
     },
     "summary": {
       "en": "In November 1700 King Charles II of Spain died, with no son and no daughter. Sickly from childhood, he was known as \"the Bewitched\". In his will he left Spain and all its possessions around the world to Philip of Anjou, grandson of [[link:the-sun-king-and-the-grand-alliance-1688]]Louis XIV[[/link]] of France.\n\n[[quote:0]]\n\nVienna would not accept it. Spain, as the Habsburgs saw it, belonged in the family. Emperor Leopold I sent his younger son Charles to fight for the crown, and Britain and the Dutch Republic took Vienna's side: nobody wanted France and Spain under one roof.\n\nThe war ran from 1701 to 1714, through the Low Countries, Italy and Spain itself. Charles set up court in Barcelona as \"King Charles III\" and stayed for years. In 1704 Prince Eugene and the English Duke of Marlborough crushed the French together at Blenheim.\n\nThen, in 1711, Charles's brother Joseph I died and Charles became emperor. His allies suddenly lost interest. They had gone to war so that no single ruler would grow too strong; if Charles now got both Austria and Spain, they would have built a new [[link:two-habsburg-houses-1556]]Charles V[[/link]] with their own hands.\n\nSo the British pulled out first. In the peace treaties of 1713 and 1714 Philip kept Spain, on condition that he swore never to become king of France as well, and Charles was consoled with the Southern Netherlands, Milan, Naples and Sardinia.\n\n[[b]]Charles fought for ten years, never got Spain, and never stopped calling himself its king.[[/b]] He brought Spanish courtiers home with him, and the Vienna court kept Spanish ceremony and Spanish black for the rest of his reign.",
       "cz": "V listopadu 1700 zemřel španělský král Karel II., bez syna i bez dcery. Od dětství byl nemocný a říkalo se mu „Očarovaný“. Ve své závěti odkázal Španělsko i všechny jeho državy po celém světě Filipovi z Anjou, vnukovi francouzského krále [[link:the-sun-king-and-the-grand-alliance-1688]]Ludvíka XIV.[[/link]]\n\n[[quote:0]]\n\nVídeň to nepřijala. Španělsko podle Habsburků patřilo rodině. Císař Leopold I. vyslal svého mladšího syna Karla, aby o korunu bojoval, a Británie s Nizozemím se postavily na stranu Vídně: nikdo nechtěl Francii a Španělsko pod jednou střechou.\n\nVálka trvala od roku 1701 do roku 1714 a vedla se v Nizozemí, v Itálii i v samotném Španělsku. Karel si v Barceloně zřídil dvůr jako „král Karel III.“ a zůstal tam celé roky. Roku 1704 rozdrtili princ Evžen a anglický vévoda z Marlborough společně Francouze u Blenheimu.\n\nPak roku 1711 zemřel Karlův bratr Josef I. a Karel se stal císařem. Spojenci najednou ztratili zájem. Šli do války proto, aby žádný panovník nezesílil příliš; kdyby teď Karel získal Rakousko i Španělsko, postavili by si vlastníma rukama nového [[link:two-habsburg-houses-1556]]Karla V.[[/link]]\n\nBritové proto odstoupili první. V mírových smlouvách z let 1713 a 1714 si Filip Španělsko udržel pod podmínkou, že přísahal, že se nikdy nestane také francouzským králem, a Karla odškodnili jižním Nizozemím, Milánem, Neapolí a Sardinií.\n\n[[b]]Karel bojoval deset let, Španělsko nikdy nezískal a španělským králem si říkat nikdy nepřestal.[[/b]] Přivezl si domů španělské dvořany a vídeňský dvůr si po celou jeho vládu držel španělský ceremoniál a španělskou černou.",
-      "zh": "1700年11月，西班牙国王卡洛斯二世去世，没有儿子，也没有女儿。他从小体弱多病，人称“中了邪的国王”。临终前他立下遗嘱，把西班牙和遍布全世界的属地，统统留给了法国国王[[link:the-sun-king-and-the-grand-alliance-1688]]路易十四[[/link]]的孙子，安茹公爵腓力。\n\n[[quote:0]]\n\n维也纳不答应。在哈布斯堡家看来，西班牙本该留在自家人手里。皇帝利奥波德一世把小儿子查理推了出去，让他去争这顶王冠。英国和荷兰也站到了维也纳这边：谁都不想看到法国和西班牙合成一家。\n\n仗从1701年一直打到1714年，从低地国家打到意大利，又打进西班牙本土。查理在巴塞罗那自称“卡洛斯三世”，一住就是好几年。1704年，欧根亲王和英国的马尔伯勒公爵联手，在布伦海姆大败法军。\n\n可是1711年，查理的哥哥约瑟夫一世去世，查理成了皇帝。盟友们一下子没了兴致：他们打这场仗，本来是为了不让哪一家太强；要是查理把奥地利和西班牙都拿到手，岂不是亲手又造出一个[[link:two-habsburg-houses-1556]]查理五世[[/link]]？\n\n于是英国人先撤了。1713年和1714年，各方签下和约：腓力保住西班牙，条件是发誓永远不当法国国王；查理拿到尼德兰南部、米兰、那不勒斯和撒丁岛，算是安慰。\n\n[[b]]查理打了十年仗，没拿到西班牙，却一辈子没放下“西班牙国王”的头衔。[[/b]]他把一批西班牙廷臣带回了维也纳，在他统治的年月里，维也纳宫廷一直沿用西班牙的礼仪，穿西班牙式的黑衣。"
+      "zh": "1700年11月，西班牙国王卡洛斯二世去世，没有儿子，也没有女儿。他从小体弱多病，人称“中了邪的国王”。临终前他立下遗嘱，把西班牙和遍布全世界的属地，统统留给了法国国王[[link:the-sun-king-and-the-grand-alliance-1688]]路易十四[[/link]]的孙子，安茹公爵腓力。\n\n[[quote:0]]\n\n维也纳不答应。在哈布斯堡家看来，西班牙本该留在自家人手里。皇帝利奥波德一世把小儿子查理推了出去，让他去争这顶王冠。英国和荷兰也站到了维也纳这边：谁都不想看到法国和西班牙合成一家。\n\n仗从1701年一直打到1714年，从低地国家打到意大利，又打进西班牙本土。查理在巴塞罗那自称“卡洛斯三世”，一住就是好几年。1704年，欧根亲王和英国的马尔伯勒公爵联手，在布伦海姆大败法军。\n\n可是1711年，查理的哥哥约瑟夫一世去世，查理成了皇帝。盟友们一下子没了兴致：他们打这场仗，本来是为了不让哪一家太强；要是查理把奥地利和西班牙都拿到手，岂不是亲手又造出一个[[link:two-habsburg-houses-1556]]查理五世[[/link]]？\n\n于是英国人先撤了。1713年和1714年，各方签下和约：腓力保住西班牙，条件是发誓永远不当法国国王；查理拿到尼德兰南部、米兰、那不勒斯和撒丁岛，算是安慰。\n\n[[b]]查理打了十年仗，没拿到西班牙，却一辈子没放下“西班牙国王”的头衔。[[/b]]他把一批西班牙廷臣带回了维也纳，在他统治的年月里，维也纳宫廷一直沿用西班牙的礼仪，穿西班牙式的黑衣。",
+      "de": "Im November 1700 starb König Karl II. von Spanien, ohne Sohn und ohne Tochter. Von Kindheit an kränklich, nannte man ihn „den Verhexten“. In seinem Testament hinterließ er Spanien mit all seinen Besitzungen rund um die Welt Philipp von Anjou, einem Enkel [[link:the-sun-king-and-the-grand-alliance-1688]]Ludwigs XIV.[[/link]] von Frankreich.\n\n[[quote:0]]\n\nWien wollte das nicht hinnehmen. Spanien gehörte nach Ansicht der Habsburger in die Familie. Kaiser Leopold I. schickte seinen jüngeren Sohn Karl, um für die Krone zu kämpfen, und Großbritannien und die Niederländische Republik stellten sich auf Wiens Seite: Niemand wollte Frankreich und Spanien unter einem Dach.\n\nDer Krieg dauerte von 1701 bis 1714, in den Niederlanden, in Italien und in Spanien selbst. Karl richtete als „König Karl III.“ in Barcelona seinen Hof ein und blieb jahrelang. 1704 zerschlugen Prinz Eugen und der englische Herzog von Marlborough gemeinsam die Franzosen bei Höchstädt.\n\nDann, 1711, starb Karls Bruder Joseph I., und Karl wurde Kaiser. Seine Verbündeten verloren schlagartig das Interesse. Sie waren in den Krieg gezogen, damit kein einzelner Herrscher zu stark würde; bekäme Karl nun Österreich und Spanien zusammen, hätten sie mit eigenen Händen einen neuen [[link:two-habsburg-houses-1556]]Karl V.[[/link]] gebaut.\n\nAlso stiegen zuerst die Briten aus. In den Friedensverträgen von 1713 und 1714 behielt Philipp Spanien, unter der Bedingung, dass er schwor, niemals auch König von Frankreich zu werden, und Karl wurde mit den Südlichen Niederlanden, Mailand, Neapel und Sardinien getröstet.\n\n[[b]]Karl kämpfte zehn Jahre, bekam Spanien nie und hörte nie auf, sich seinen König zu nennen.[[/b]] Er brachte spanische Höflinge mit nach Hause, und der Wiener Hof behielt für den Rest seiner Regierung das spanische Zeremoniell und das spanische Schwarz."
     },
     "quotes": [
       {
         "text": {
           "en": "There are no more Pyrenees.",
           "cz": "Pyreneje už nejsou.",
-          "zh": "比利牛斯山从此不存在了。"
+          "zh": "比利牛斯山从此不存在了。",
+          "de": "Es gibt keine Pyrenäen mehr."
         },
         "attribution": {
           "en": "Traditionally attributed to Louis XIV on his grandson's accepting the Spanish crown, November 1700 (so it is said; translated)",
           "cz": "Tradičně připisováno Ludvíku XIV., když jeho vnuk přijal španělskou korunu, listopad 1700 (údajně; v překladu)",
-          "zh": "据说是1700年11月孙子接受西班牙王冠时，路易十四说的话（转译）"
+          "zh": "据说是1700年11月孙子接受西班牙王冠时，路易十四说的话（转译）",
+          "de": "Der Überlieferung nach Ludwig XIV., als sein Enkel die spanische Krone annahm, November 1700 (so heißt es; übersetzt)"
         }
       }
     ],
@@ -37031,46 +37369,54 @@ export const historyEvents = [
     "year": {
       "en": "1723",
       "cz": "1723",
-      "zh": "1723年"
+      "zh": "1723年",
+      "de": "1723"
     },
     "title": {
       "en": "A Full House, an Empty Cradle",
       "cz": "Plné hlediště, prázdná kolébka",
-      "zh": "满座的剧场，空着的摇篮"
+      "zh": "满座的剧场，空着的摇篮",
+      "de": "Volles Haus, leere Wiege"
     },
     "hookLine": {
       "en": "Charles VI finally came to Prague to be crowned, and an opera house for four thousand went up beside the Castle. No amount of splendour could produce a son.",
       "cz": "Karel VI. konečně přijel do Prahy ke korunovaci a vedle Hradu vyrostlo divadlo pro čtyři tisíce lidí. Syna ale žádná nádhera vykouzlit nedokázala.",
-      "zh": "查理六世终于来布拉格加冕，城堡边搭起了能坐四千人的歌剧院。可排场再大，也变不出一个儿子来。"
+      "zh": "查理六世终于来布拉格加冕，城堡边搭起了能坐四千人的歌剧院。可排场再大，也变不出一个儿子来。",
+      "de": "Karl VI. kam endlich zur Krönung nach Prag, und neben der Burg entstand ein Opernhaus für viertausend Menschen. Kein Prunk der Welt brachte einen Sohn hervor."
     },
     "summary": {
       "en": "With the signatures mostly gathered, Charles VI remembered that he still owed Bohemia a coronation. He had been its king since 1711, and Hungary had crowned him the very next year, but Prague waited twelve. Nobody had been crowned there since [[link:meant-for-the-church-1656]]Leopold I[[/link]] in 1656, nearly seventy years before.\n\nOn 30 June 1723 the emperor, the empress and their two small daughters rode into Prague. The coronation was still two months off, so the court passed the time at the royal estate of Brandýs and on the nobles' country seats.\n\nMeanwhile, on the open summer riding ground beside the Castle's riding school, a wooden amphitheatre was going up. It was designed by the court theatre architect Giuseppe Galli Bibiena and held four thousand people. The stage was sixty metres deep, flanked by two towers with onion domes, where the trumpeters and kettledrummers sat.\n\nThe opera was called Costanza e Fortezza, \"Constancy and Fortitude\": the emperor's own motto. The music was by the court Kapellmeister, Johann Joseph Fux. The old man was so crippled by gout that he could hardly walk, so the emperor had him carried from Vienna to Prague in a litter.\n\n28 August was the empress's thirty-second birthday, and that day the court made a happy announcement: she was pregnant again. At eight in the evening the opera began, and it ran until one in the morning, with a hundred singers and two hundred musicians.\n\nNot everyone was looking forward to it. Two weeks earlier the court poet Apostolo Zeno had written to his brother:\n\n[[quote:0]]\n\nMore people wanted in than there were seats. The flautist Johann Joachim Quantz, who had come all the way from Dresden with two friends, found the entrance closed, so the three of them simply signed up for the orchestra. In the chorus sang a fourteen-year-old student from the Jesuit college in the Klementinum, František Benda. He was paid twelve gulden and spent them on the sword he had long wanted.\n\nThe story was ancient Rome under siege, but nobody in the seats missed the subtext. When a foreign king asks for a Roman girl's hand, the Roman hero answers:\n\n[[quote:1]]\n\nThat line was meant for Saxony. The Saxon elector wanted his grandsons to marry Charles's daughters, and at the second performance on 2 September the Saxon electoral princess sat in the audience: Charles's niece Maria Josepha, the very one who had [[link:an-emperor-collecting-signatures-1720]]signed away her claim[[/link]]. [[b]]The emperor invited half of Europe to the opera, and the opera told them one thing: a Habsburg daughter does not carry the Habsburg lands off to another house.[[/b]]\n\nAs for whom his own daughters would marry, he had ideas of his own. In mid-August he had hung the Golden Fleece around the neck of a fourteen-year-old prince of Lorraine.\n\nOn 5 September Charles VI was crowned with the St Wenceslas crown in St Vitus Cathedral; three days later the empress was crowned too. A third performance was planned for the day after, but wind and rain wrecked the open-air stage for good.\n\nNobody much minded. Everyone was waiting for the baby, and almost everyone took it for granted that this time it would be a son.\n\nIn April 1724 the prince that [[link:the-tongue-that-kept-the-secret-1719]]St John of Nepomuk[[/link]] was supposed to deliver arrived. It was another girl, and the empress never had another child.",
       "cz": "Když byly podpisy víceméně posbírány, vzpomněl si Karel VI., že Čechám pořád dluží korunovaci. Českým králem byl od roku 1711 a Uhry ho korunovaly hned následující rok, Praha ale čekala dvanáct let. Naposledy se tu korunovalo roku 1656, kdy korunu dostal [[link:meant-for-the-church-1656]]Leopold I.[[/link]], skoro před sedmdesáti lety.\n\nTřicátého června 1723 vjel do Prahy císař s císařovnou a oběma malými dcerami. Do korunovace zbývaly ještě dva měsíce, a tak si je dvůr krátil na komorním panství v Brandýse a na sídlech šlechty.\n\nMezitím na otevřeném prostranství letní jízdárny vedle hradní Jízdárny rostl dřevěný amfiteátr. Navrhl ho dvorní divadelní architekt Giuseppe Galli Bibiena a vešly se do něj čtyři tisíce lidí. Jeviště bylo šedesát metrů hluboké a lemovaly ho dvě věže s cibulovitými báněmi, v nichž seděli trubači a tympánisté.\n\nOpera se jmenovala Costanza e Fortezza, „Stálost a síla“: císařovo vlastní heslo. Hudbu složil dvorní kapelník Johann Joseph Fux. Starého pána tak trápila dna, že skoro nemohl chodit, a tak ho císař dal z Vídně do Prahy donést na nosítkách.\n\nOsmadvacátého srpna slavila císařovna dvaatřicáté narozeniny a dvůr ten den oznámil radostnou zprávu: je znovu v naději. V osm večer začalo představení a trvalo až do jedné po půlnoci; hrálo a zpívalo sto zpěváků a dvě stě hudebníků.\n\nNe každý se na to těšil. Dvorní básník Apostolo Zeno psal dva týdny předtím bratrovi:\n\n[[quote:0]]\n\nZájemců bylo víc než míst. Flétnista Johann Joachim Quantz, který přijel až z Drážďan se dvěma přáteli, našel vchod zavřený, a tak se všichni tři prostě nechali najmout do orchestru. Ve sboru zpíval čtrnáctiletý student jezuitského gymnázia v Klementinu František Benda. Dostal dvanáct zlatých a koupil si za ně kord, po kterém už dávno toužil.\n\nDěj se odehrával ve starověkém Římě obleženém nepřáteli, ale nikomu v hledišti neunikl podtext. Když cizí král žádá o ruku římské dívky, římský hrdina mu odpoví:\n\n[[quote:1]]\n\nTa replika patřila Sasku. Saský kurfiřt chtěl své vnuky oženit s Karlovými dcerami a na repríze 2. září seděla v hledišti saská kurprincezna: Karlova neteř Marie Josefa, tatáž, která se [[link:an-emperor-collecting-signatures-1720]]podpisem vzdala nároků[[/link]]. [[b]]Císař pozval na operu půl Evropy a opera jí sdělila jedinou věc: habsburská dcera neodnese habsburské země do cizího rodu.[[/b]]\n\nZa koho se provdají jeho vlastní dcery, o tom měl císař svou představu. V polovině srpna pověsil řád zlatého rouna na krk čtrnáctiletému lotrinskému princi.\n\nPátého září vložili Karlovi VI. ve svatovítské katedrále na hlavu svatováclavskou korunu; o tři dny později byla korunována i císařovna. Den nato se měla opera hrát potřetí, ale vítr a déšť zničily scénu pod širým nebem nadobro.\n\nNikoho to příliš netrápilo. Všichni čekali na dítě a skoro všichni brali za samozřejmé, že tentokrát to bude syn.\n\nV dubnu 1724 dorazil princ, kterého měl [[link:the-tongue-that-kept-the-secret-1719]]svatý Jan Nepomucký[[/link]] přinést z oblaků. Byla to další dívka a císařovna už žádné další dítě neměla.",
-      "zh": "签名收得差不多了，查理六世这才想起，自己还欠波希米亚一场加冕礼。他1711年就当上了波希米亚国王，匈牙利第二年就给他加了冕，布拉格却一等就是十二年。上一次在这里加冕的，还是1656年的[[link:meant-for-the-church-1656]]利奥波德一世[[/link]]，算来已近七十年。\n\n1723年6月30日，皇帝、皇后带着两个小女儿进了布拉格。离加冕还有两个月，皇室就在布兰迪斯的皇家庄园和贵族们的府邸之间打发时间。\n\n这段日子里，城堡驯马场旁边的露天空地上，一座木头搭的圆形剧场一天天长高。设计者是宫廷剧院建筑师朱塞佩·加利·比比恩纳，剧场能坐四千人；舞台进深六十米，两边各立一座洋葱顶的高塔，塔里坐着号手和鼓手。\n\n要演的歌剧叫《坚贞与刚毅》，正是查理六世本人的座右铭。作曲的是宫廷乐长福克斯。老人家痛风缠身，路都走不动了，皇帝干脆让人用轿子把他从维也纳一路抬到了布拉格。\n\n8月28日是皇后三十二岁生日，宫里当天还宣布了一个好消息：皇后又怀孕了。晚上八点，大戏开场，一直演到凌晨一点，台上一百名歌手，台下两百名乐手。\n\n也不是人人都盼着看。宫廷诗人泽诺两个星期前就在给哥哥的信里说：\n\n[[quote:0]]\n\n想进场的人比座位还多。长笛手匡茨和两个朋友专程从德累斯顿赶来，到了门口却进不去，三个人干脆报名进了乐队。合唱队里还有个十四岁的克莱门特学院学生，叫弗朗蒂谢克·本达。演完他领了十二个金币，转身买了一把眼馋已久的佩剑。\n\n剧情讲的是古罗马被围城的故事，可台下没人听不出弦外之音。外国国王向一位罗马姑娘求亲，罗马英雄这样回答他：\n\n[[quote:1]]\n\n这句话是唱给萨克森听的。萨克森选帝侯一心想让自己的孙子娶查理的女儿；9月2日重演时，台下就坐着萨克森的选帝侯世子妃，查理的侄女玛丽亚·约瑟法，正是[[link:an-emperor-collecting-signatures-1720]]签字放弃继承权[[/link]]的那一位。[[b]]皇帝请了半个欧洲来看戏，戏里只讲了一件事：哈布斯堡的女儿，不能把哈布斯堡的江山带到别人家去。[[/b]]\n\n至于自己的女儿嫁给谁，皇帝心里另有打算。8月中旬，他刚把金羊毛勋章挂在了一位十四岁的洛林王子胸前。\n\n9月5日，查理六世在圣维特大教堂戴上了圣瓦茨拉夫王冠；三天后，皇后也加了冕。第三场演出本来定在皇后加冕的第二天，可一场风雨，把露天舞台彻底毁了。\n\n没人太在意。大家都在等皇后肚子里的孩子，几乎人人都认定：这回，总该是个儿子了。\n\n1724年4月，[[link:the-tongue-that-kept-the-secret-1719]]圣内波穆克[[/link]]该从云端托出来的王子，终于来了。又是一位公主。皇后此后再也没有生过孩子。"
+      "zh": "签名收得差不多了，查理六世这才想起，自己还欠波希米亚一场加冕礼。他1711年就当上了波希米亚国王，匈牙利第二年就给他加了冕，布拉格却一等就是十二年。上一次在这里加冕的，还是1656年的[[link:meant-for-the-church-1656]]利奥波德一世[[/link]]，算来已近七十年。\n\n1723年6月30日，皇帝、皇后带着两个小女儿进了布拉格。离加冕还有两个月，皇室就在布兰迪斯的皇家庄园和贵族们的府邸之间打发时间。\n\n这段日子里，城堡驯马场旁边的露天空地上，一座木头搭的圆形剧场一天天长高。设计者是宫廷剧院建筑师朱塞佩·加利·比比恩纳，剧场能坐四千人；舞台进深六十米，两边各立一座洋葱顶的高塔，塔里坐着号手和鼓手。\n\n要演的歌剧叫《坚贞与刚毅》，正是查理六世本人的座右铭。作曲的是宫廷乐长福克斯。老人家痛风缠身，路都走不动了，皇帝干脆让人用轿子把他从维也纳一路抬到了布拉格。\n\n8月28日是皇后三十二岁生日，宫里当天还宣布了一个好消息：皇后又怀孕了。晚上八点，大戏开场，一直演到凌晨一点，台上一百名歌手，台下两百名乐手。\n\n也不是人人都盼着看。宫廷诗人泽诺两个星期前就在给哥哥的信里说：\n\n[[quote:0]]\n\n想进场的人比座位还多。长笛手匡茨和两个朋友专程从德累斯顿赶来，到了门口却进不去，三个人干脆报名进了乐队。合唱队里还有个十四岁的克莱门特学院学生，叫弗朗蒂谢克·本达。演完他领了十二个金币，转身买了一把眼馋已久的佩剑。\n\n剧情讲的是古罗马被围城的故事，可台下没人听不出弦外之音。外国国王向一位罗马姑娘求亲，罗马英雄这样回答他：\n\n[[quote:1]]\n\n这句话是唱给萨克森听的。萨克森选帝侯一心想让自己的孙子娶查理的女儿；9月2日重演时，台下就坐着萨克森的选帝侯世子妃，查理的侄女玛丽亚·约瑟法，正是[[link:an-emperor-collecting-signatures-1720]]签字放弃继承权[[/link]]的那一位。[[b]]皇帝请了半个欧洲来看戏，戏里只讲了一件事：哈布斯堡的女儿，不能把哈布斯堡的江山带到别人家去。[[/b]]\n\n至于自己的女儿嫁给谁，皇帝心里另有打算。8月中旬，他刚把金羊毛勋章挂在了一位十四岁的洛林王子胸前。\n\n9月5日，查理六世在圣维特大教堂戴上了圣瓦茨拉夫王冠；三天后，皇后也加了冕。第三场演出本来定在皇后加冕的第二天，可一场风雨，把露天舞台彻底毁了。\n\n没人太在意。大家都在等皇后肚子里的孩子，几乎人人都认定：这回，总该是个儿子了。\n\n1724年4月，[[link:the-tongue-that-kept-the-secret-1719]]圣内波穆克[[/link]]该从云端托出来的王子，终于来了。又是一位公主。皇后此后再也没有生过孩子。",
+      "de": "Als die Unterschriften größtenteils beisammen waren, erinnerte sich Karl VI., dass er Böhmen noch eine Krönung schuldete. Er war seit 1711 sein König, und Ungarn hatte ihn gleich im Jahr darauf gekrönt, doch Prag wartete zwölf Jahre. Gekrönt worden war dort niemand mehr seit [[link:meant-for-the-church-1656]]Leopold I.[[/link]] 1656, fast siebzig Jahre zuvor.\n\nAm 30. Juni 1723 zogen der Kaiser, die Kaiserin und ihre beiden kleinen Töchter in Prag ein. Bis zur Krönung waren es noch zwei Monate, also vertrieb sich der Hof die Zeit auf dem königlichen Gut Brandýs und auf den Landsitzen des Adels.\n\nUnterdessen wuchs auf der offenen Sommerreitbahn neben der Reitschule der Burg ein hölzernes Amphitheater empor. Entworfen hatte es der Hoftheaterarchitekt Giuseppe Galli Bibiena, und es fasste viertausend Menschen. Die Bühne war sechzig Meter tief, flankiert von zwei Türmen mit Zwiebelhauben, in denen die Trompeter und Pauker saßen.\n\nDie Oper hieß Costanza e Fortezza, „Beständigkeit und Stärke“: der Wahlspruch des Kaisers. Die Musik stammte vom Hofkapellmeister Johann Joseph Fux. Der alte Mann war von der Gicht so verkrüppelt, dass er kaum gehen konnte, also ließ der Kaiser ihn in einer Sänfte von Wien nach Prag tragen.\n\nDer 28. August war der zweiunddreißigste Geburtstag der Kaiserin, und an diesem Tag machte der Hof eine freudige Mitteilung: Sie war wieder schwanger. Um acht Uhr abends begann die Oper, und sie dauerte bis ein Uhr nachts, mit hundert Sängern und zweihundert Musikern.\n\nNicht jeder freute sich darauf. Zwei Wochen zuvor hatte der Hofdichter Apostolo Zeno an seinen Bruder geschrieben:\n\n[[quote:0]]\n\nEs wollten mehr Leute hinein, als es Plätze gab. Der Flötist Johann Joachim Quantz, der mit zwei Freunden eigens aus Dresden gekommen war, fand den Eingang geschlossen, also ließen sich die drei kurzerhand ins Orchester aufnehmen. Im Chor sang ein vierzehnjähriger Schüler des Jesuitenkollegs im Klementinum, Franz Benda. Er bekam zwölf Gulden und kaufte sich davon den Degen, den er sich schon lange gewünscht hatte.\n\nDie Handlung spielte im belagerten alten Rom, doch niemand auf den Rängen überhörte die Botschaft. Als ein fremder König um die Hand eines römischen Mädchens bittet, antwortet der römische Held:\n\n[[quote:1]]\n\nDiese Zeile galt Sachsen. Der sächsische Kurfürst wollte seine Enkel mit Karls Töchtern verheiraten, und bei der zweiten Aufführung am 2. September saß die sächsische Kurprinzessin im Publikum: Karls Nichte Maria Josepha, genau die, die [[link:an-emperor-collecting-signatures-1720]]ihren Anspruch wegunterschrieben[[/link]] hatte. [[b]]Der Kaiser lud halb Europa in die Oper, und die Oper sagte ihnen eines: Eine habsburgische Tochter trägt die habsburgischen Länder nicht in ein anderes Haus.[[/b]]\n\nWen seine eigenen Töchter heiraten würden, darüber hatte er eigene Vorstellungen. Mitte August hatte er einem vierzehnjährigen Prinzen von Lothringen das Goldene Vlies um den Hals gehängt.\n\nAm 5. September wurde Karl VI. im Veitsdom mit der Wenzelskrone gekrönt; drei Tage später wurde auch die Kaiserin gekrönt. Für den Tag danach war eine dritte Aufführung geplant, doch Wind und Regen machten die Freilichtbühne endgültig kaputt.\n\nEs störte niemanden besonders. Alle warteten auf das Kind, und fast alle hielten es für ausgemacht, dass es diesmal ein Sohn würde.\n\nIm April 1724 kam der Prinz, den der [[link:the-tongue-that-kept-the-secret-1719]]heilige Johannes von Nepomuk[[/link]] liefern sollte. Es war wieder ein Mädchen, und die Kaiserin bekam nie wieder ein Kind."
     },
     "quotes": [
       {
         "text": {
           "en": "The place can hold up to four thousand people, but I would not want to be one of them, for I could not bear more than six hours of discomfort out of doors, and at night at that, just for the pleasure of hearing it. I would feel the same even if it were my own work.",
           "cz": "Místo může pojmout až čtyři tisíce lidí, ale já bych nechtěl být jedním z nich, protože bych nesnesl víc než šest hodin nepohodlí venku, a zvláště v noci, jen kvůli potěšení ji slyšet. Bylo by to stejné, i kdyby šlo o mé vlastní dílo.",
-          "zh": "那地方能坐四千人，可我不想做其中之一。为了听一场戏，在露天里、还是在夜里难受六个钟头以上，我受不了。哪怕演的是我自己写的戏，我也一样不去。"
+          "zh": "那地方能坐四千人，可我不想做其中之一。为了听一场戏，在露天里、还是在夜里难受六个钟头以上，我受不了。哪怕演的是我自己写的戏，我也一样不去。",
+          "de": "Der Ort kann bis zu viertausend Menschen fassen, aber ich möchte nicht einer von ihnen sein, denn ich könnte nicht mehr als sechs Stunden Unbequemlichkeit unter freiem Himmel ertragen, und das bei Nacht, nur um des Vergnügens willen, sie zu hören. Ich dächte genauso, selbst wenn es mein eigenes Werk wäre."
         },
         "attribution": {
           "en": "Apostolo Zeno, imperial court poet, in a letter to his brother, 10 August 1723 (translated)",
           "cz": "Apostolo Zeno, císařský dvorní básník, v dopise bratrovi, 10. srpna 1723 (v překladu)",
-          "zh": "宫廷诗人阿波斯托洛·泽诺致哥哥的信，1723年8月10日（转译）"
+          "zh": "宫廷诗人阿波斯托洛·泽诺致哥哥的信，1723年8月10日（转译）",
+          "de": "Apostolo Zeno, kaiserlicher Hofdichter, in einem Brief an seinen Bruder, 10. August 1723 (übersetzt)"
         }
       },
       {
         "text": {
           "en": "Porsenna: What hope is there for Porsenna's love? Mucius: None. The laws of the fatherland stand against your wishes: Roman daughters may not give heirs to foreign kings.",
           "cz": "Porsenna: Jaká naděje kyne Porsennově lásce? Mucius: Žádná. Zákony vlasti stojí proti tvým tužbám: římským dcerám není dovoleno dávat dědice cizím králům.",
-          "zh": "波森纳：波森纳的爱，还有什么指望？穆奇乌斯：没有。祖国的法律不容你的心愿：罗马的女儿，不许为外国的国王生下继承人。"
+          "zh": "波森纳：波森纳的爱，还有什么指望？穆奇乌斯：没有。祖国的法律不容你的心愿：罗马的女儿，不许为外国的国王生下继承人。",
+          "de": "Porsenna: Welche Hoffnung bleibt Porsennas Liebe? Mucius: Keine. Die Gesetze des Vaterlands stehen gegen deine Wünsche: Römische Töchter dürfen fremden Königen keine Erben schenken."
         },
         "attribution": {
           "en": "Costanza e Fortezza, Act III, scene 5, libretto by Pietro Pariati, Prague 1723 (translated)",
           "cz": "Costanza e Fortezza, 3. dějství, 5. výstup, libreto Pietra Pariatiho, Praha 1723 (v překladu)",
-          "zh": "歌剧《坚贞与刚毅》第三幕第五场，彼得罗·帕里亚蒂作词，1723年布拉格（转译）"
+          "zh": "歌剧《坚贞与刚毅》第三幕第五场，彼得罗·帕里亚蒂作词，1723年布拉格（转译）",
+          "de": "Costanza e Fortezza, III. Akt, 5. Szene, Libretto von Pietro Pariati, Prag 1723 (übersetzt)"
         }
       }
     ],
@@ -37081,6 +37427,7 @@ export const historyEvents = [
           en: "Beside its riding school rose a wooden opera house for four thousand people.",
           cz: "Vedle jeho jízdárny vyrostla dřevěná opera pro čtyři tisíce lidí.",
           zh: "城堡驯马场旁边，搭起了一座能坐四千人的木制歌剧院。",
+          de: "Neben ihrer Reitschule entstand ein hölzernes Opernhaus für viertausend Menschen.",
         },
       },
       {
@@ -37088,7 +37435,8 @@ export const historyEvents = [
         "relation": {
           "en": "Bibiena's wooden amphitheatre for 4,000 stood on the open summer riding ground beside it in 1723",
           "cz": "Bibienův dřevěný amfiteátr pro čtyři tisíce diváků stál roku 1723 na prostranství letní jízdárny vedle ní",
-          "zh": "1723年，比比恩纳那座能坐四千人的木头剧场，就搭在它旁边的露天驯马场上"
+          "zh": "1723年，比比恩纳那座能坐四千人的木头剧场，就搭在它旁边的露天驯马场上",
+          "de": "Bibienas hölzernes Amphitheater für 4.000 Menschen stand 1723 auf der offenen Sommerreitbahn daneben"
         }
       },
       {
@@ -37096,7 +37444,8 @@ export const historyEvents = [
         "relation": {
           "en": "Charles VI was crowned here with the St Wenceslas crown on 5 September 1723, the empress three days later",
           "cz": "Zde byl 5. září 1723 Karel VI. korunován svatováclavskou korunou, císařovna o tři dny později",
-          "zh": "1723年9月5日，查理六世在这里戴上圣瓦茨拉夫王冠，三天后皇后也在这里加冕"
+          "zh": "1723年9月5日，查理六世在这里戴上圣瓦茨拉夫王冠，三天后皇后也在这里加冕",
+          "de": "Hier wurde Karl VI. am 5. September 1723 mit der Wenzelskrone gekrönt, die Kaiserin drei Tage später"
         }
       },
       {
@@ -37104,7 +37453,8 @@ export const historyEvents = [
         "relation": {
           "en": "On the morning of the opera, the empress's birthday, the imperial couple heard Mass here",
           "cz": "Ráno v den premiéry, o císařovniných narozeninách, tu byl císařský pár na mši",
-          "zh": "首演那天上午，也就是皇后生日当天，皇帝夫妇来这里望弥撒"
+          "zh": "首演那天上午，也就是皇后生日当天，皇帝夫妇来这里望弥撒",
+          "de": "Am Morgen der Oper, dem Geburtstag der Kaiserin, hörte das Kaiserpaar hier die Messe"
         }
       },
       {
@@ -37112,7 +37462,8 @@ export const historyEvents = [
         "relation": {
           "en": "The court spent part of the two months' wait before the coronation on this royal estate",
           "cz": "Na tomto komorním panství trávil dvůr část dvouměsíčního čekání na korunovaci",
-          "zh": "加冕前那两个月，皇室有一部分时间是在这座皇家庄园里打发的"
+          "zh": "加冕前那两个月，皇室有一部分时间是在这座皇家庄园里打发的",
+          "de": "Einen Teil der zwei Monate Wartezeit vor der Krönung verbrachte der Hof auf diesem königlichen Gut"
         }
       },
     ],
@@ -37123,7 +37474,8 @@ export const historyEvents = [
       {
         "en": "Prague Castle, the night of 28 August 1723: in Bibiena's candlelit wooden theatre the court watches Costanza e Fortezza, with Roman heroes on stage and trumpeters in the onion-domed towers. Under the canopy the empress, newly announced as pregnant, smiles with a hand on her belly, the little archduchesses sit beside her, and Charles VI props his chin on his hand. By the orchestra pit, old Fux listens from his chair, his gouty foot bandaged.",
         "cz": "Pražský hrad, večer 28. srpna 1723: v Bibienově dřevěném divadle ozářeném svíčkami sleduje dvůr operu Costanza e Fortezza, na jevišti římští hrdinové, ve věžích s cibulovitými báněmi trubači. Pod baldachýnem se usmívá císařovna, která ten den oznámila, že je v naději, s rukou na břiše, vedle ní malé arcivévodkyně, a Karel VI. si podpírá bradu dlaní. U orchestřiště poslouchá ze své židle starý Fux s obvázanou nohou od dny.",
-        "zh": "1723年8月28日夜，布拉格城堡：比比恩纳搭的木头剧场里烛火通明，宫廷上下在看《坚贞与刚毅》，台上是罗马英雄，洋葱顶塔楼里站着号手。华盖下，当天刚宣布怀孕的皇后手抚肚子，满面笑容，小公主们坐在一旁；查理六世却托着腮。乐池边，痛风的老福克斯裹着脚坐在椅子上听戏。"
+        "zh": "1723年8月28日夜，布拉格城堡：比比恩纳搭的木头剧场里烛火通明，宫廷上下在看《坚贞与刚毅》，台上是罗马英雄，洋葱顶塔楼里站着号手。华盖下，当天刚宣布怀孕的皇后手抚肚子，满面笑容，小公主们坐在一旁；查理六世却托着腮。乐池边，痛风的老福克斯裹着脚坐在椅子上听戏。",
+        "de": "Prager Burg, die Nacht des 28. August 1723: In Bibienas kerzenerleuchtetem Holztheater sieht der Hof Costanza e Fortezza, römische Helden auf der Bühne und Trompeter in den Türmen mit Zwiebelhauben. Unter dem Baldachin lächelt die Kaiserin, eben als schwanger verkündet, eine Hand auf dem Bauch, die kleinen Erzherzoginnen sitzen neben ihr, und Karl VI. stützt das Kinn in die Hand. Am Orchestergraben hört der alte Fux von seinem Stuhl aus zu, den gichtigen Fuß verbunden."
       }
     ],
     "wikipediaUrl": "https://de.wikipedia.org/wiki/Costanza_e_Fortezza"
@@ -37155,22 +37507,26 @@ export const historyEvents = [
     "year": {
       "en": "1724–1733",
       "cz": "1724–1733",
-      "zh": "1724年－1733年"
+      "zh": "1724年－1733年",
+      "de": "1724–1733"
     },
     "title": {
       "en": "The Good Man Who Was Nearly a Heretic",
       "cz": "Dobrý člověk, který byl skoro kacířem",
-      "zh": "差点成了异端的好人"
+      "zh": "差点成了异端的好人",
+      "de": "Der gute Mensch, der fast ein Ketzer war"
     },
     "hookLine": {
       "en": "Count Sporck gave Prague its opera, a hospital to the poor and books to anyone who would read them. Only the last of these got him into trouble.",
       "cz": "Hrabě Špork dal Praze operu, chudým špitál a knihy každému, kdo je chtěl číst. Do potíží ho dostala jen ta poslední věc.",
-      "zh": "施波克伯爵给了布拉格歌剧，给了穷人医院，给了所有想读书的人书。惹上麻烦的，只有最后这一样。"
+      "zh": "施波克伯爵给了布拉格歌剧，给了穷人医院，给了所有想读书的人书。惹上麻烦的，只有最后这一样。",
+      "de": "Graf Sporck schenkte Prag seine Oper, den Armen ein Spital und Bücher jedem, der sie lesen wollte. Nur das Letzte brachte ihn in Schwierigkeiten."
     },
     "summary": {
       "en": "After [[link:a-full-house-1723]]the coronation of 1723[[/link]] the court went back to Vienna, but an Italian opera company stayed behind. In 1724 Count Franz Anton Sporck let it use the theatre in his Prague palace free of charge, and from then on Italian opera played there all year round. A few years later Vivaldi's operas were being staged there.\n\nSporck could afford this. His father, Johann Sporck, had been a poor peasant boy from Westphalia who joined the army in the Thirty Years' War, rose to cavalry general and was paid in estates taken from Bohemian Protestants. The son inherited the lot and spent it on whatever took his fancy.\n\nOn a trip to Versailles he heard the French hunting horn and brought it home; Bohemian horn players went on to be the best in Europe. In the 1690s a healing spring was found on his estate of Kuks in East Bohemia, and he built a spa there, then a hospital for a hundred poor people and old soldiers, then had Matthias Braun line its terrace with statues of the Virtues and the Vices. In 1714, after [[link:good-times-dont-last-1713]]the plague[[/link]], he paid for a Holy Trinity column in Štěpánská street in Prague.\n\nHe also liked a joke. It is said that when he was fined for shooting a white stag, a present from the tsar to the emperor, he had the hide made into trousers and wore them to a court ball in Vienna: the most expensive trousers he owned.\n\nWhat he liked most was books. He read the French Jansenists, Catholics who preached a strict, inward faith and could not stand the Jesuits. He had them translated, mostly by his daughter Marie Eleonora, who died in 1717 at thirty; printed them, at first on his own press at Lysá, until the emperor shut it down in 1712; and gave them away. Meanwhile he quarrelled with his Jesuit neighbours at Kuks for years.\n\nOn 26 July 1729 soldiers occupied Kuks with an imperial decree: all his books were to be seized. He had hidden some at his manor of Konojedy, and the soldiers found those too. The library, about thirty thousand volumes, left on twelve loaded wagons.\n\nIn 1730 he was charged with heresy. The prosecution asked for his estates, a fine of a hundred thousand gulden, the burning of every book and prison for life. Powerful friends stepped in, and in 1733 the court found him guilty only of printing books without the censor's approval. The fine was six thousand ducats.\n\n[[b]]He was not a heretic, the court decided, merely a man who had printed books without asking first; but in Bohemia in those years, that was close enough.[[/b]]\n\nAfter that the old count fell quiet. He died in 1738 and was buried at Kuks. Long afterwards a story went round that in 1726 he had founded Prague's first Masonic lodge in his palace; historians later showed he was not even in Prague at the time.\n\nThe man the bishop of Hradec Králové had sent to go through his books was a Jesuit. His name was Antonín Koniáš.",
       "cz": "Po [[link:a-full-house-1723]]korunovaci roku 1723[[/link]] se dvůr vrátil do Vídně, ale italská operní společnost zůstala. Roku 1724 jí hrabě František Antonín Špork zdarma přenechal divadlo ve svém pražském paláci a od té doby se tam celoročně hrála italská opera. O pár let později se tu uváděly Vivaldiho opery.\n\nŠpork si to mohl dovolit. Jeho otec Jan Špork byl chudý selský kluk z Vestfálska, který se za třicetileté války dal k vojsku, dotáhl to na jezdeckého generála a za odměnu dostal statky zabavené českým protestantům. Syn to všechno zdědil a utrácel za cokoli, co ho zaujalo.\n\nVe Versailles uslyšel francouzský lesní roh a přivezl ho domů; čeští hornisté se pak stali nejlepšími v Evropě. V 90. letech 17. století se na jeho východočeském panství Kuks našel léčivý pramen a on tam postavil lázně, pak špitál pro sto chudých a vysloužilých vojáků, a nakonec nechal Matyáše Bernarda Brauna osadit jeho terasu sochami Ctností a Neřestí. Roku 1714, po [[link:good-times-dont-last-1713]]moru[[/link]], zaplatil v Praze sloup Nejsvětější Trojice ve Štěpánské ulici.\n\nMěl rád i legraci. Vypráví se, že když dostal pokutu za zastřelení bílého jelena, daru cara císaři, nechal si z kůže ušít kalhoty a přišel v nich na dvorní ples do Vídně: prý to byly nejdražší kalhoty, jaké měl.\n\nNejvíc ze všeho ale miloval knihy. Četl francouzské jansenisty, katolíky, kteří kázali přísnou, vnitřní víru a nemohli vystát jezuity. Nechával je překládat, většinou svou dcerou Marií Eleonorou, která zemřela roku 1717 ve třiceti letech; tiskl je, nejdřív ve vlastní tiskárně v Lysé, dokud ji roku 1712 císař nezavřel; a rozdával je. Zároveň se léta hádal se sousedními jezuity v Kuksu.\n\nDvacátého šestého července 1729 obsadili Kuks vojáci s císařským dekretem: všechny jeho knihy se mají zabavit. Část jich ukryl na zámku v Konojedech, ale vojáci našli i ty. Knihovna, asi třicet tisíc svazků, odjela na dvanácti naložených vozech.\n\nRoku 1730 byl obžalován z kacířství. Žaloba žádala jeho statky, pokutu sto tisíc zlatých, spálení všech knih a doživotní vězení. Zasáhli mocní přátelé a soud ho roku 1733 uznal vinným jen z toho, že tiskl knihy bez schválení cenzury. Pokuta činila šest tisíc dukátů.\n\n[[b]]Kacíř to podle soudu nebyl, jen člověk, který tiskl knihy, aniž by se nejdřív zeptal; jenže v tehdejších Čechách to bylo skoro totéž.[[/b]]\n\nPotom starý hrabě zmlkl. Zemřel roku 1738 a byl pohřben v Kuksu. Mnohem později se začalo vyprávět, že roku 1726 založil ve svém paláci první pražskou zednářskou lóži; historici pak ukázali, že tou dobou v Praze vůbec nebyl.\n\nMuž, kterého královéhradecký biskup poslal jeho knihy prohlédnout, byl jezuita. Jmenoval se Antonín Koniáš.",
-      "zh": "[[link:a-full-house-1723]]1723年的加冕[[/link]]一结束，宫廷回了维也纳，意大利歌剧团却留了下来。1724年，弗朗蒂舍克·安东宁·施波克伯爵把他布拉格府邸里的剧场免费让给他们，从此那里常年上演意大利歌剧。没过几年，维瓦尔第的歌剧也在这里上演了。\n\n施波克有这个本钱。他父亲约翰·施波克原是威斯特法伦的穷苦农家孩子，三十年战争时投了军，一路升到骑兵将军，朝廷拿从波希米亚新教贵族手里没收的庄园赏给了他。儿子继承了这一大笔家业，喜欢什么就往什么上花。\n\n他在凡尔赛听到法国的狩猎号角，就把它带回了家；后来，波希米亚的圆号手成了全欧洲最好的。17世纪90年代，他在东波希米亚的库克斯庄园发现了一眼药泉，先盖了温泉浴场，又盖了一座能收留一百名穷人和老兵的医院，最后请布劳恩在医院的平台上摆满了“美德”与“恶行”的雕像。1714年[[link:good-times-dont-last-1713]]瘟疫[[/link]]过后，他还出钱在布拉格的斯捷潘斯卡街立了一根圣三一柱。\n\n他也爱开玩笑。据说，他射死了一头白鹿，那是沙皇送给皇帝的礼物，结果被罚了一大笔钱。他就把鹿皮做成裤子，穿着去了维也纳的宫廷舞会：说这是他最贵的一条裤子。\n\n可他最爱的，还是书。他读法国的冉森派，这些天主教徒讲究严格、向内的信仰，偏偏又看不惯耶稣会。他让人把这些书翻译出来，大部分是女儿玛丽·埃莉诺拉翻译的，她1717年去世，才三十岁；再印出来，起初就用他在利萨的私人印刷所，直到1712年被皇帝查封；然后送人。与此同时，他和库克斯的耶稣会邻居吵了好多年。\n\n1729年7月26日，士兵拿着皇帝的诏令开进库克斯：伯爵的书，一本不留，全部没收。他把一部分书藏在了科诺耶迪的庄园，士兵也搜了出来。约三万册藏书，装了满满十二车，拉走了。\n\n1730年，他被控传播异端。控方要求没收他的庄园、罚款十万弗罗林、烧掉所有的书、终身监禁。好在有权势的朋友出面说情，1733年法院只判他一条罪：印书没送审查。罚款六千杜卡特。\n\n[[b]]法院说，他不是异端，只是印书前没先问一声；可在那些年的波希米亚，这两样也差不了多少。[[/b]]\n\n老伯爵从此安静了下来。1738年，他去世了，葬在库克斯。很久以后，还流传着一个说法，说他1726年在自己的府邸里创办了布拉格第一个共济会分会；后来史学家查明，那时他根本不在布拉格。\n\n当年，赫拉德茨-克拉洛韦主教派去检查他那些书的人，是一位耶稣会士，名叫安东宁·柯尼亚什。"
+      "zh": "[[link:a-full-house-1723]]1723年的加冕[[/link]]一结束，宫廷回了维也纳，意大利歌剧团却留了下来。1724年，弗朗蒂舍克·安东宁·施波克伯爵把他布拉格府邸里的剧场免费让给他们，从此那里常年上演意大利歌剧。没过几年，维瓦尔第的歌剧也在这里上演了。\n\n施波克有这个本钱。他父亲约翰·施波克原是威斯特法伦的穷苦农家孩子，三十年战争时投了军，一路升到骑兵将军，朝廷拿从波希米亚新教贵族手里没收的庄园赏给了他。儿子继承了这一大笔家业，喜欢什么就往什么上花。\n\n他在凡尔赛听到法国的狩猎号角，就把它带回了家；后来，波希米亚的圆号手成了全欧洲最好的。17世纪90年代，他在东波希米亚的库克斯庄园发现了一眼药泉，先盖了温泉浴场，又盖了一座能收留一百名穷人和老兵的医院，最后请布劳恩在医院的平台上摆满了“美德”与“恶行”的雕像。1714年[[link:good-times-dont-last-1713]]瘟疫[[/link]]过后，他还出钱在布拉格的斯捷潘斯卡街立了一根圣三一柱。\n\n他也爱开玩笑。据说，他射死了一头白鹿，那是沙皇送给皇帝的礼物，结果被罚了一大笔钱。他就把鹿皮做成裤子，穿着去了维也纳的宫廷舞会：说这是他最贵的一条裤子。\n\n可他最爱的，还是书。他读法国的冉森派，这些天主教徒讲究严格、向内的信仰，偏偏又看不惯耶稣会。他让人把这些书翻译出来，大部分是女儿玛丽·埃莉诺拉翻译的，她1717年去世，才三十岁；再印出来，起初就用他在利萨的私人印刷所，直到1712年被皇帝查封；然后送人。与此同时，他和库克斯的耶稣会邻居吵了好多年。\n\n1729年7月26日，士兵拿着皇帝的诏令开进库克斯：伯爵的书，一本不留，全部没收。他把一部分书藏在了科诺耶迪的庄园，士兵也搜了出来。约三万册藏书，装了满满十二车，拉走了。\n\n1730年，他被控传播异端。控方要求没收他的庄园、罚款十万弗罗林、烧掉所有的书、终身监禁。好在有权势的朋友出面说情，1733年法院只判他一条罪：印书没送审查。罚款六千杜卡特。\n\n[[b]]法院说，他不是异端，只是印书前没先问一声；可在那些年的波希米亚，这两样也差不了多少。[[/b]]\n\n老伯爵从此安静了下来。1738年，他去世了，葬在库克斯。很久以后，还流传着一个说法，说他1726年在自己的府邸里创办了布拉格第一个共济会分会；后来史学家查明，那时他根本不在布拉格。\n\n当年，赫拉德茨-克拉洛韦主教派去检查他那些书的人，是一位耶稣会士，名叫安东宁·柯尼亚什。",
+      "de": "Nach [[link:a-full-house-1723]]der Krönung von 1723[[/link]] kehrte der Hof nach Wien zurück, doch eine italienische Operntruppe blieb da. 1724 überließ ihr Graf Franz Anton Sporck kostenlos das Theater in seinem Prager Palais, und von da an spielte dort das ganze Jahr italienische Oper. Ein paar Jahre später wurden dort Opern Vivaldis aufgeführt.\n\nSporck konnte sich das leisten. Sein Vater, Johann Sporck, war ein armer Bauernjunge aus Westfalen gewesen, der im Dreißigjährigen Krieg zum Heer ging, zum General der Reiterei aufstieg und mit Gütern bezahlt wurde, die man böhmischen Protestanten abgenommen hatte. Der Sohn erbte alles und gab es für das aus, was ihm gerade gefiel.\n\nAuf einer Reise nach Versailles hörte er das französische Jagdhorn und brachte es mit nach Hause; böhmische Hornisten wurden später die besten Europas. In den 1690er-Jahren fand man auf seinem Gut Kuks in Ostböhmen eine Heilquelle, und er baute dort ein Bad, dann ein Spital für hundert Arme und alte Soldaten, und ließ dann von Matthias Braun dessen Terrasse mit Statuen der Tugenden und Laster säumen. 1714, nach [[link:good-times-dont-last-1713]]der Pest[[/link]], bezahlte er in der Prager Štěpánská-Gasse eine Dreifaltigkeitssäule.\n\nEr hatte auch Sinn für Spaß. Als er, so erzählt man, eine Strafe zahlen musste, weil er einen weißen Hirsch geschossen hatte, ein Geschenk des Zaren an den Kaiser, ließ er sich aus dem Fell eine Hose machen und trug sie auf einem Hofball in Wien: die teuerste Hose, die er besaß.\n\nAm meisten liebte er Bücher. Er las die französischen Jansenisten, Katholiken, die einen strengen, verinnerlichten Glauben predigten und die Jesuiten nicht ausstehen konnten. Er ließ sie übersetzen, meist von seiner Tochter Marie Eleonora, die 1717 mit dreißig starb; ließ sie drucken, zuerst auf seiner eigenen Presse in Lysá, bis der Kaiser sie 1712 schließen ließ; und verschenkte sie. Nebenbei stritt er jahrelang mit seinen jesuitischen Nachbarn in Kuks.\n\nAm 26. Juli 1729 besetzten Soldaten mit einem kaiserlichen Dekret Kuks: Alle seine Bücher sollten beschlagnahmt werden. Einige hatte er auf seinem Gut Konojedy versteckt, und die Soldaten fanden auch diese. Die Bibliothek, etwa dreißigtausend Bände, fuhr auf zwölf beladenen Wagen davon.\n\n1730 wurde er der Ketzerei angeklagt. Die Anklage forderte seine Güter, eine Strafe von hunderttausend Gulden, die Verbrennung aller Bücher und lebenslange Haft. Mächtige Freunde griffen ein, und 1733 befand ihn das Gericht nur für schuldig, Bücher ohne Genehmigung des Zensors gedruckt zu haben. Die Strafe betrug sechstausend Dukaten.\n\n[[b]]Ein Ketzer war er nicht, befand das Gericht, nur ein Mann, der Bücher gedruckt hatte, ohne vorher zu fragen; aber im Böhmen jener Jahre kam das ziemlich aufs Gleiche hinaus.[[/b]]\n\nDanach wurde der alte Graf still. Er starb 1738 und wurde in Kuks beigesetzt. Lange danach ging die Geschichte um, er habe 1726 in seinem Palais Prags erste Freimaurerloge gegründet; Historiker zeigten später, dass er damals nicht einmal in Prag war.\n\nDer Mann, den der Bischof von Hradec Králové geschickt hatte, um seine Bücher durchzusehen, war ein Jesuit. Sein Name war Antonín Koniáš."
     },
     "quotes": [],
     "relatedLandmarks": [
@@ -37179,7 +37535,8 @@ export const historyEvents = [
         "relation": {
           "en": "Sporck's seat: he set up his private press here around 1710, died in the chateau in 1738, and filled its park with statues",
           "cz": "Šporkovo sídlo: kolem roku 1710 tu zřídil vlastní tiskárnu, roku 1738 tu na zámku zemřel a jeho park zaplnil sochami",
-          "zh": "施波克的府邸：他1710年前后在这里办了私人印刷所，1738年死在这座城堡里，城堡花园里摆满了他请人雕的像"
+          "zh": "施波克的府邸：他1710年前后在这里办了私人印刷所，1738年死在这座城堡里，城堡花园里摆满了他请人雕的像",
+          "de": "Sporcks Sitz: Um 1710 richtete er hier seine private Druckerei ein, starb 1738 im Schloss und füllte den Park mit Statuen"
         }
       },
       {
@@ -37187,7 +37544,8 @@ export const historyEvents = [
         "relation": {
           "en": "Sporck's 1714 Holy Trinity column was moved here from Štěpánská street in 1834 and removed in 1879",
           "cz": "Šporkův sloup Nejsvětější Trojice z roku 1714 sem byl roku 1834 přenesen ze Štěpánské ulice a roku 1879 odstraněn",
-          "zh": "施波克1714年出钱立的圣三一柱，1834年从斯捷潘斯卡街搬到这里，1879年被拆除"
+          "zh": "施波克1714年出钱立的圣三一柱，1834年从斯捷潘斯卡街搬到这里，1879年被拆除",
+          "de": "Sporcks Dreifaltigkeitssäule von 1714 wurde 1834 aus der Štěpánská-Gasse hierher versetzt und 1879 entfernt"
         }
       },
       {
@@ -37195,7 +37553,8 @@ export const historyEvents = [
         "relation": {
           "en": "Opened in 2018 through the Sporck Palace, whose theatre housed the Italian opera from 1724; named after the Order of St Hubert, which he founded in 1695",
           "cz": "Prorazena roku 2018 Šporkovým palácem, v jehož divadle se od roku 1724 hrála italská opera; nese jméno řádu sv. Huberta, který Špork založil roku 1695",
-          "zh": "2018年从施波克宫里开出的小巷，宫里的剧场1724年起常年上演意大利歌剧；小巷以他1695年创立的圣胡贝特骑士团命名"
+          "zh": "2018年从施波克宫里开出的小巷，宫里的剧场1724年起常年上演意大利歌剧；小巷以他1695年创立的圣胡贝特骑士团命名",
+          "de": "2018 durch das Palais Sporck eröffnet, in dessen Theater ab 1724 die italienische Oper spielte; benannt nach dem Hubertusorden, den er 1695 gründete"
         }
       },
       {
@@ -37203,7 +37562,8 @@ export const historyEvents = [
         "relation": {
           "en": "Sporck's spa and hospital for a hundred poor people and old soldiers, with Braun's Virtues and Vices; soldiers seized his library here on 26 July 1729, and he lies in the crypt",
           "cz": "Šporkovy lázně a špitál pro sto chudých a vysloužilců s Braunovými Ctnostmi a Neřestmi; 26. července 1729 mu tu vojáci zabavili knihovnu a v hrobce tu leží",
-          "zh": "施波克的温泉和收留一百名穷人与老兵的医院，门前是布劳恩的“美德”与“恶行”；1729年7月26日，士兵在这里抄走了他的藏书，他本人也葬在这里的墓室"
+          "zh": "施波克的温泉和收留一百名穷人与老兵的医院，门前是布劳恩的“美德”与“恶行”；1729年7月26日，士兵在这里抄走了他的藏书，他本人也葬在这里的墓室",
+          "de": "Sporcks Bad und Spital für hundert Arme und alte Soldaten, mit Brauns Tugenden und Lastern; hier beschlagnahmten Soldaten am 26. Juli 1729 seine Bibliothek, und er liegt in der Gruft"
         }
       }
     ],
@@ -37214,7 +37574,8 @@ export const historyEvents = [
       {
         "en": "Kuks, 26 July 1729: imperial soldiers carry Count Sporck's books down the hospital terrace, between Braun's statues, and load them onto waiting wagons. The old count stands at the top of the steps; below, an officer holds up the imperial decree, a Jesuit ticks off the titles, and the hospital's old soldiers look on.",
         "cz": "Kuks, 26. července 1729: císařští vojáci snášejí knihy hraběte Šporka po terase špitálu mezi Braunovými sochami a nakládají je na připravené vozy. Starý hrabě stojí nahoře na schodech; dole drží důstojník císařský dekret, jezuita odškrtává tituly a vysloužilci ze špitálu přihlížejí.",
-        "zh": "1729年7月26日，库克斯：帝国士兵把施波克伯爵的书从医院平台上、布劳恩的雕像之间搬下来，装上等在一旁的马车。老伯爵站在台阶顶上；台阶下，军官举着皇帝的诏令，一位耶稣会士对着清单逐本打勾，医院里的老兵们在一旁看着。"
+        "zh": "1729年7月26日，库克斯：帝国士兵把施波克伯爵的书从医院平台上、布劳恩的雕像之间搬下来，装上等在一旁的马车。老伯爵站在台阶顶上；台阶下，军官举着皇帝的诏令，一位耶稣会士对着清单逐本打勾，医院里的老兵们在一旁看着。",
+        "de": "Kuks, 26. Juli 1729: Kaiserliche Soldaten tragen Graf Sporcks Bücher zwischen Brauns Statuen die Spitalterrasse hinunter und laden sie auf wartende Wagen. Oben an der Treppe steht der alte Graf; unten hält ein Offizier das kaiserliche Dekret hoch, ein Jesuit hakt die Titel ab, und die alten Soldaten des Spitals sehen zu."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Anton_von_Sporck"
@@ -37251,46 +37612,54 @@ export const historyEvents = [
     "year": {
       "en": "1721–1760",
       "cz": "1721–1760",
-      "zh": "1721年－1760年"
+      "zh": "1721年－1760年",
+      "de": "1721–1760"
     },
     "title": {
       "en": "The Book-Burning Priest",
       "cz": "Páter, který pálil knihy",
-      "zh": "烧书的神父"
+      "zh": "烧书的神父",
+      "de": "Der Priester, der Bücher verbrannte"
     },
     "hookLine": {
       "en": "A Prague printer's son grew up to become the most notorious book burner in Czech history.",
       "cz": "Syn pražského tiskaře se stal nejproslulejším pálitelem knih v českých dějinách.",
-      "zh": "一位布拉格印刷工的儿子，后来成了捷克历史上最出名的烧书人。"
+      "zh": "一位布拉格印刷工的儿子，后来成了捷克历史上最出名的烧书人。",
+      "de": "Ein Prager Druckersohn wurde zum berüchtigtsten Bücherverbrenner der tschechischen Geschichte."
     },
     "summary": {
       "en": "The Jesuit who went through [[link:twelve-wagons-of-books-1729]]Count Sporck[[/link]]'s confiscated books was Antonín Koniáš. He was a Prague man, born in 1691, the son of a printer who had worked at the Jesuit press in the Klementinum and had even printed a Latin textbook by [[link:comenius-last-years-1656]]Comenius[[/link]].\n\nThe son took a different road. He joined the Jesuits at seventeen, went out on country missions from 1721, and from 1725 was the bishop of Hradec Králové's own missionary.\n\nA mission lasted about eight days. He preached three to five times a day, in Czech and in German, sometimes climbing into the pulpit with a heavy chain round his neck. The parishioners had to bring him every book in the house for inspection, on pain of grave sin; where they would not, the houses were searched. On the last evening a fire was lit outside the town. Those whose books had been taken were given his own hymnal and sermons in exchange.\n\nHe kept accounts of what he burned. In 1729 he published an index of forbidden books in Hradec Králové:\n\n[[quote:0]]\n\nThe first edition listed some 1,300 books; the second, twenty years later, more than 2,200. Each title carried one of two verdicts: destroy, or correct. Hus, Luther and Comenius were all in the first group, together with plenty of hymnals, grammars, almanacs and dream books.\n\nHow many did he burn? The Jesuits' obituary of him said:\n\n[[quote:1]]\n\nLater the figure grew to sixty thousand, which historians consider an exaggeration. His own estimate was about a thousand a year.\n\nIn the years of [[link:there-is-hope-1651]]the door-to-door census of faith[[/link]], many had been entered as \"hopeful\" while quietly keeping their old faith. Out of love for their homeland they had stayed: Catholic church by day, the forbidden books hidden at home read behind closed doors at night. Now even those books were being searched out and burned.\n\nThis time many could bear it no longer. Risking arrest, they gathered their families and slipped over the border mountains, often by night, to the Protestant German princes in the north, above all to Saxony and Prussia. In 1737 the Prussian king Frederick William I settled several hundred Bohemian refugees at Rixdorf outside Berlin; their \"Bohemian village\" still stands in the Berlin district of Neukölln.\n\nYet Koniáš did not only burn books. His hymnal, the Cithara of the New Testament, held more than four hundred songs and went through eleven editions, the last in 1848. [[b]]The man who burned more Czech books than anyone else in his age was also one of its best-selling Czech authors.[[/b]]\n\nThere is a further irony. His index is now a reference work for historians. Many old Czech books have not survived in a single copy, and we know they ever existed only because they appear on Koniáš's list for destruction.\n\nAs for Sporck, the two are said to have made peace in 1735. The old count even paid for some of his Catholic books, and may have given him a badge of his Order of St Hubert.\n\nKoniáš died in the Klementinum in 1760 and was buried in its Church of the Holy Saviour. A century and a half later a novelist made him the face of an entire era: the Jesuit who hunts down and burns books in the novel bears Koniáš's own name. The novelist also gave that era a name: [[link:what-was-the-darkness-1650]]\"Darkness\"[[/link]].",
       "cz": "Jezuita, který procházel zabavené knihy [[link:twelve-wagons-of-books-1729]]hraběte Šporka[[/link]], se jmenoval Antonín Koniáš. Byl to Pražan, narozený roku 1691, syn tiskaře, který pracoval v jezuitské tiskárně v Klementinu a dokonce tiskl latinskou učebnici [[link:comenius-last-years-1656]]Komenského[[/link]].\n\nSyn se vydal jinou cestou. V sedmnácti vstoupil k jezuitům, od roku 1721 chodil na venkovské misie a od roku 1725 byl misionářem královéhradeckého biskupa.\n\nMisie trvala asi osm dní. Kázal třikrát až pětkrát denně, česky i německy, a někdy vystoupil na kazatelnu s těžkým řetězem na krku. Farníci mu museli pod těžkým hříchem přinést ke kontrole všechny knihy z domu; kde nechtěli, prohledávaly se domy. Poslední večer se za městem zapálil oheň. Komu knihy vzali, dostal výměnou jeho vlastní kancionál a kázání.\n\nO tom, co pálil, vedl účty. Roku 1729 vydal v Hradci Králové seznam zakázaných knih:\n\n[[quote:0]]\n\nPrvní vydání uvádělo asi 1300 knih, druhé o dvacet let později přes 2200. U každého titulu stál jeden ze dvou verdiktů: zničit, nebo opravit. Hus, Luther i Komenský patřili do první skupiny, spolu se spoustou kancionálů, mluvnic, kalendářů a snářů.\n\nKolik jich spálil? Jezuitský nekrolog o něm napsal:\n\n[[quote:1]]\n\nPozději číslo narostlo na šedesát tisíc, což historici považují za přehnané. Sám odhadoval, že to bylo asi tisíc knih ročně.\n\nV letech, kdy [[link:there-is-hope-1651]]se chodilo dům od domu ptát na víru[[/link]], zapsali mnohé jako „s nadějí“, ačkoli si potichu drželi starou víru. Z lásky k domovu zůstali: ve dne do katolického kostela, v noci za zavřenými dveřmi nad zakázanými knihami ukrytými doma. Teď se vyhledávaly a pálily i tyhle knihy.\n\nTentokrát to mnozí už nevydrželi. S rizikem, že je chytí, sebrali rodiny a často v noci přešli pohraniční hory k protestantským německým knížatům na severu, nejvíc do Saska a Pruska. Roku 1737 usadil pruský král Fridrich Vilém I. několik set českých uprchlíků v Rixdorfu u Berlína; jejich „Český Rixdorf“ dodnes stojí v berlínské čtvrti Neukölln.\n\nKoniáš ale knihy jen nepálil. Jeho kancionál Citara Nového zákona měl přes čtyři sta písní a vyšel jedenáctkrát, naposledy roku 1848. [[b]]Muž, který spálil víc českých knih než kdokoli jiný své doby, byl zároveň jedním z jejích nejčtenějších českých autorů.[[/b]]\n\nA je tu ještě jedna ironie. Jeho seznam je dnes pro historiky příručkou. Mnoho starých českých knih se nedochovalo ani v jediném výtisku, a víme o nich jen proto, že stojí na Koniášově seznamu ke zničení.\n\nA Špork? Ti dva se prý roku 1735 usmířili. Starý hrabě mu dokonce zaplatil tisk některých katolických knih a možná mu dal i odznak svého řádu sv. Huberta.\n\nKoniáš zemřel roku 1760 v Klementinu a byl pohřben v jeho kostele sv. Salvátora. O století a půl později z něj spisovatel udělal tvář celé jedné doby: jezuita, který v románu vyhledává a pálí knihy, nese přímo Koniášovo jméno. Spisovatel té době dal i jméno: [[link:what-was-the-darkness-1650]]Temno[[/link]].",
-      "zh": "翻检[[link:twelve-wagons-of-books-1729]]施波克伯爵[[/link]]那些被抄走的书的耶稣会士，叫安东宁·柯尼亚什。他是布拉格人，1691年生，父亲是个印刷工，在克莱门特学院的耶稣会印刷所干过活，还印过[[link:comenius-last-years-1656]]夸美纽斯[[/link]]的拉丁语课本。\n\n儿子走了另一条路。他十七岁进了耶稣会，1721年起下乡传教，1725年起成了赫拉德茨-克拉洛韦主教的专职传教士。\n\n他的传教一次约八天。一天讲三到五场道，用捷克语，也用德语，有时脖子上挂着一条沉重的铁链走上讲台。教区里的人得把家里的书统统交来让他检查，不交就是犯了重罪；不肯交的，就挨家去搜。最后一晚，在城外点起一堆火。书被收走的人，会领到他自己写的赞美诗集和讲道集作为交换。\n\n烧什么书，他有一本账。1729年，他在赫拉德茨-克拉洛韦出版了一份禁书目录：\n\n[[quote:0]]\n\n第一版列了一千三百多种书，二十年后的第二版增加到两千两百多种。每本书后面标着两种处理意见之一：销毁，或者修改。胡斯、路德、夸美纽斯都在要销毁的那一栏，同一栏里还有不少赞美诗集、语法书、历书和解梦书。\n\n他到底烧了多少？耶稣会给他写的悼词说：\n\n[[quote:1]]\n\n后来这个数字涨到了六万，史学家认为是夸大了。按他自己的估计，大约一年一千本。\n\n当年[[link:there-is-hope-1651]]挨家挨户问信仰[[/link]]的时候，不少人被登记成“有希望”，心里却还守着旧信仰。出于对故土的留恋，他们留了下来：白天去天主教堂，晚上关起门来，偷偷读藏在家里的书。如今，连这些书也要被搜出来烧掉了。\n\n这一回，很多人终于忍不下去了。他们冒着被抓的危险，拖家带口，常常趁着夜色翻过边境的山，逃往北边信新教的德意志诸侯那里，去得最多的就是萨克森和普鲁士。1737年，普鲁士国王腓特烈·威廉一世把几百名波希米亚流亡者安置在柏林城外的里克斯多夫；那个“波希米亚村”，如今还在柏林的新克尔恩区。\n\n可柯尼亚什不光烧书。他编的赞美诗集《新约之琴》收了四百多首歌，前后印了十一版，最后一版印于1848年。[[b]]那个年代烧掉捷克语书最多的人，也是那个年代最畅销的捷克语作者之一。[[/b]]\n\n还有一层讽刺：他的禁书目录，如今成了史学家的工具书。不少捷克语老书早已一本不存，人们知道它们存在过，靠的正是柯尼亚什这份“销毁名单”。\n\n至于施波克，据说两人1735年就和解了。老伯爵还出钱帮他印过天主教的书，说不定还送了他一枚自己的圣胡贝特骑士团勋章。\n\n1760年，柯尼亚什死在克莱门特学院，葬在学院的圣救主教堂。一个半世纪以后，一位小说家把他写成了一个时代的面孔：小说里下乡搜书、烧书的耶稣会士，用的就是他的名字。小说家还给那个时代起了个名字：“[[link:what-was-the-darkness-1650]]黑暗[[/link]]”。"
+      "zh": "翻检[[link:twelve-wagons-of-books-1729]]施波克伯爵[[/link]]那些被抄走的书的耶稣会士，叫安东宁·柯尼亚什。他是布拉格人，1691年生，父亲是个印刷工，在克莱门特学院的耶稣会印刷所干过活，还印过[[link:comenius-last-years-1656]]夸美纽斯[[/link]]的拉丁语课本。\n\n儿子走了另一条路。他十七岁进了耶稣会，1721年起下乡传教，1725年起成了赫拉德茨-克拉洛韦主教的专职传教士。\n\n他的传教一次约八天。一天讲三到五场道，用捷克语，也用德语，有时脖子上挂着一条沉重的铁链走上讲台。教区里的人得把家里的书统统交来让他检查，不交就是犯了重罪；不肯交的，就挨家去搜。最后一晚，在城外点起一堆火。书被收走的人，会领到他自己写的赞美诗集和讲道集作为交换。\n\n烧什么书，他有一本账。1729年，他在赫拉德茨-克拉洛韦出版了一份禁书目录：\n\n[[quote:0]]\n\n第一版列了一千三百多种书，二十年后的第二版增加到两千两百多种。每本书后面标着两种处理意见之一：销毁，或者修改。胡斯、路德、夸美纽斯都在要销毁的那一栏，同一栏里还有不少赞美诗集、语法书、历书和解梦书。\n\n他到底烧了多少？耶稣会给他写的悼词说：\n\n[[quote:1]]\n\n后来这个数字涨到了六万，史学家认为是夸大了。按他自己的估计，大约一年一千本。\n\n当年[[link:there-is-hope-1651]]挨家挨户问信仰[[/link]]的时候，不少人被登记成“有希望”，心里却还守着旧信仰。出于对故土的留恋，他们留了下来：白天去天主教堂，晚上关起门来，偷偷读藏在家里的书。如今，连这些书也要被搜出来烧掉了。\n\n这一回，很多人终于忍不下去了。他们冒着被抓的危险，拖家带口，常常趁着夜色翻过边境的山，逃往北边信新教的德意志诸侯那里，去得最多的就是萨克森和普鲁士。1737年，普鲁士国王腓特烈·威廉一世把几百名波希米亚流亡者安置在柏林城外的里克斯多夫；那个“波希米亚村”，如今还在柏林的新克尔恩区。\n\n可柯尼亚什不光烧书。他编的赞美诗集《新约之琴》收了四百多首歌，前后印了十一版，最后一版印于1848年。[[b]]那个年代烧掉捷克语书最多的人，也是那个年代最畅销的捷克语作者之一。[[/b]]\n\n还有一层讽刺：他的禁书目录，如今成了史学家的工具书。不少捷克语老书早已一本不存，人们知道它们存在过，靠的正是柯尼亚什这份“销毁名单”。\n\n至于施波克，据说两人1735年就和解了。老伯爵还出钱帮他印过天主教的书，说不定还送了他一枚自己的圣胡贝特骑士团勋章。\n\n1760年，柯尼亚什死在克莱门特学院，葬在学院的圣救主教堂。一个半世纪以后，一位小说家把他写成了一个时代的面孔：小说里下乡搜书、烧书的耶稣会士，用的就是他的名字。小说家还给那个时代起了个名字：“[[link:what-was-the-darkness-1650]]黑暗[[/link]]”。",
+      "de": "Der Jesuit, der die beschlagnahmten Bücher von [[link:twelve-wagons-of-books-1729]]Graf Sporck[[/link]] durchsah, war Antonín Koniáš. Er war ein Prager, 1691 geboren, Sohn eines Druckers, der an der Jesuitendruckerei im Klementinum gearbeitet und sogar ein lateinisches Schulbuch von [[link:comenius-last-years-1656]]Comenius[[/link]] gedruckt hatte.\n\nDer Sohn schlug einen anderen Weg ein. Mit siebzehn trat er den Jesuiten bei, ab 1721 zog er auf Landmissionen, und ab 1725 war er der persönliche Missionar des Bischofs von Hradec Králové.\n\nEine Mission dauerte etwa acht Tage. Er predigte drei- bis fünfmal am Tag, auf Tschechisch und auf Deutsch, und stieg manchmal mit einer schweren Kette um den Hals auf die Kanzel. Die Pfarrkinder mussten ihm unter Androhung schwerer Sünde jedes Buch im Haus zur Prüfung bringen; wo sie es nicht taten, wurden die Häuser durchsucht. Am letzten Abend wurde vor dem Ort ein Feuer angezündet. Wem man Bücher genommen hatte, der bekam im Tausch sein eigenes Gesangbuch und seine Predigten.\n\nÜber das, was er verbrannte, führte er Buch. 1729 veröffentlichte er in Hradec Králové ein Verzeichnis verbotener Bücher:\n\n[[quote:0]]\n\nDie erste Ausgabe führte rund 1.300 Bücher auf; die zweite, zwanzig Jahre später, über 2.200. Jeder Titel trug eines von zwei Urteilen: vernichten oder verbessern. Hus, Luther und Comenius standen alle in der ersten Gruppe, zusammen mit reichlich Gesangbüchern, Grammatiken, Kalendern und Traumbüchern.\n\nWie viele verbrannte er? Der Nachruf der Jesuiten auf ihn sagte:\n\n[[quote:1]]\n\nSpäter wuchs die Zahl auf sechzigtausend, was Historiker für übertrieben halten. Er selbst schätzte etwa tausend im Jahr.\n\nIn den Jahren der [[link:there-is-hope-1651]]Glaubenszählung von Tür zu Tür[[/link]] waren viele als „mit Hoffnung“ eingetragen worden, während sie still ihren alten Glauben bewahrten. Aus Liebe zur Heimat waren sie geblieben: tagsüber die katholische Kirche, nachts hinter verschlossenen Türen die zu Hause versteckten verbotenen Bücher. Nun wurden auch diese Bücher aufgespürt und verbrannt.\n\nDiesmal hielten es viele nicht mehr aus. Auf die Gefahr hin, verhaftet zu werden, sammelten sie ihre Familien und schlichen, oft bei Nacht, über die Grenzgebirge zu den protestantischen deutschen Fürsten im Norden, vor allem nach Sachsen und Preußen. 1737 siedelte der preußische König Friedrich Wilhelm I. mehrere Hundert böhmische Flüchtlinge in Rixdorf vor Berlin an; ihr „Böhmisches Dorf“ steht noch heute im Berliner Bezirk Neukölln.\n\nDoch Koniáš verbrannte nicht nur Bücher. Sein Gesangbuch, die Cithara des Neuen Testaments, enthielt über vierhundert Lieder und erlebte elf Auflagen, die letzte 1848. [[b]]Der Mann, der mehr tschechische Bücher verbrannte als irgendjemand sonst in seiner Zeit, war zugleich einer ihrer meistverkauften tschechischen Autoren.[[/b]]\n\nEs gibt noch eine weitere Ironie. Sein Verzeichnis ist heute ein Nachschlagewerk für Historiker. Viele alte tschechische Bücher sind nicht in einem einzigen Exemplar erhalten, und dass es sie je gab, wissen wir nur, weil sie auf Koniáš' Liste zur Vernichtung stehen.\n\nUnd Sporck? Die beiden sollen sich 1735 versöhnt haben. Der alte Graf bezahlte sogar einige seiner katholischen Bücher und gab ihm vielleicht ein Abzeichen seines Hubertusordens.\n\nKoniáš starb 1760 im Klementinum und wurde in dessen Kirche St. Salvator begraben. Anderthalb Jahrhunderte später machte ein Romanautor ihn zum Gesicht einer ganzen Epoche: Der Jesuit, der in dem Roman Bücher aufspürt und verbrennt, trägt Koniáš' eigenen Namen. Der Romanautor gab dieser Epoche auch einen Namen: [[link:what-was-the-darkness-1650]]„Finsternis“[[/link]]."
     },
     "quotes": [
       {
         "text": {
           "en": "A Key that opens heretical errors to be recognised and shuts them out to be uprooted; or, A little register of certain erroneous, offensive, suspect or forbidden books",
           "cz": "Klíč kacířské bludy k rozeznání otvírající, k vykořenění zamítající, aneb Registřík některých bludných, pohoršlivých, podezřelých neb zapověděných knih",
-          "zh": "一把钥匙：为辨认而打开异端谬误，为根除而将其拒之门外；又名：若干谬误、伤风败俗、可疑或被禁书籍之小目录"
+          "zh": "一把钥匙：为辨认而打开异端谬误，为根除而将其拒之门外；又名：若干谬误、伤风败俗、可疑或被禁书籍之小目录",
+          "de": "Ein Schlüssel, der ketzerische Irrtümer zum Erkennen öffnet und zum Ausrotten verschließt; oder: Ein kleines Verzeichnis gewisser irriger, anstößiger, verdächtiger oder verbotener Bücher"
         },
         "attribution": {
           "en": "Title page of Antonín Koniáš's index of forbidden books, Hradec Králové, 1729 (translated)",
           "cz": "Titulní list Koniášova seznamu zakázaných knih, Hradec Králové, 1729",
-          "zh": "柯尼亚什禁书目录的扉页，赫拉德茨-克拉洛韦，1729年（转译）"
+          "zh": "柯尼亚什禁书目录的扉页，赫拉德茨-克拉洛韦，1729年（转译）",
+          "de": "Titelblatt von Antonín Koniáš' Verzeichnis verbotener Bücher, Hradec Králové, 1729 (übersetzt)"
         }
       },
       {
         "text": {
           "en": "… they reckon that through the care of this one father more than thirty thousand poisonous volumes were gathered and cast into the flames by his hand …",
           "cz": "… počítají, že péčí tohoto jediného otce bylo sebráno více než třicet tisíc jedovatých svazků a jeho rukou vrženo do plamenů …",
-          "zh": "……据统计，单凭这一位神父的辛劳，就收缴了三万多册有毒的书，由他亲手投入烈火……"
+          "zh": "……据统计，单凭这一位神父的辛劳，就收缴了三万多册有毒的书，由他亲手投入烈火……",
+          "de": "… man rechnet, dass durch die Sorge dieses einen Paters mehr als dreißigtausend giftige Bände gesammelt und von seiner Hand den Flammen übergeben wurden …"
         },
         "attribution": {
           "en": "The Jesuit elogium (obituary) of Antonín Koniáš, 1760 (translated)",
           "cz": "Jezuitské elogium (nekrolog) Antonína Koniáše, 1760 (v překladu)",
-          "zh": "耶稣会为柯尼亚什撰写的悼词，1760年（转译）"
+          "zh": "耶稣会为柯尼亚什撰写的悼词，1760年（转译）",
+          "de": "Das jesuitische Elogium (Nachruf) auf Antonín Koniáš, 1760 (übersetzt)"
         }
       }
     ],
@@ -37300,7 +37669,8 @@ export const historyEvents = [
         "relation": {
           "en": "His father worked at the Jesuit press in the Klementinum; Koniáš studied here and died here in 1760",
           "cz": "Jeho otec pracoval v jezuitské tiskárně v Klementinu; Koniáš tu studoval a roku 1760 tu zemřel",
-          "zh": "他父亲在克莱门特学院的耶稣会印刷所干过活；柯尼亚什在这里求学，1760年也死在这里"
+          "zh": "他父亲在克莱门特学院的耶稣会印刷所干过活；柯尼亚什在这里求学，1760年也死在这里",
+          "de": "Sein Vater arbeitete an der Jesuitendruckerei im Klementinum; Koniáš studierte hier und starb hier 1760"
         }
       },
       {
@@ -37308,7 +37678,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Klementinum's church, where Koniáš was buried in October 1760",
           "cz": "Kostel Klementina, kde byl Koniáš v říjnu 1760 pohřben",
-          "zh": "克莱门特学院的教堂，柯尼亚什1760年10月葬在这里"
+          "zh": "克莱门特学院的教堂，柯尼亚什1760年10月葬在这里",
+          "de": "Die Kirche des Klementinums, in der Koniáš im Oktober 1760 begraben wurde"
         }
       },
       {
@@ -37316,7 +37687,8 @@ export const historyEvents = [
         "relation": {
           "en": "From 1725 he was the bishop of Hradec Králové's missionary, and his index of forbidden books was printed here in 1729",
           "cz": "Od roku 1725 byl misionářem královéhradeckého biskupa a jeho seznam zakázaných knih tu roku 1729 vyšel tiskem",
-          "zh": "1725年起，他是这里主教的专职传教士；他的禁书目录1729年也在这里印行"
+          "zh": "1725年起，他是这里主教的专职传教士；他的禁书目录1729年也在这里印行",
+          "de": "Ab 1725 war er Missionar des Bischofs von Hradec Králové, und sein Verzeichnis verbotener Bücher wurde hier 1729 gedruckt"
         }
       },
       {
@@ -37324,7 +37696,8 @@ export const historyEvents = [
         "relation": {
           "en": "Count Sporck's library, which Koniáš went through, was seized here in July 1729",
           "cz": "Zde byla v červenci 1729 zabavena knihovna hraběte Šporka, kterou Koniáš procházel",
-          "zh": "1729年7月，柯尼亚什翻检的那批施波克藏书，就是在这里被抄走的"
+          "zh": "1729年7月，柯尼亚什翻检的那批施波克藏书，就是在这里被抄走的",
+          "de": "Hier wurde im Juli 1729 Graf Sporcks Bibliothek beschlagnahmt, die Koniáš durchsah"
         }
       }
     ],
@@ -37335,7 +37708,8 @@ export const historyEvents = [
       {
         "en": "The last evening of a mission, outside a country town in East Bohemia around 1730: books burn on a bonfire while Father Koniáš, a chain around his neck, holds up a crucifix. Villagers queue to hand over the books from their homes, a novice gives them a new hymnal in exchange, and a clerk writes each confiscated title into a ledger.",
         "cz": "Poslední večer misie za venkovským městečkem ve východních Čechách kolem roku 1730: na hranici hoří knihy a páter Koniáš s řetězem na krku pozvedá kříž. Vesničané stojí ve frontě, aby odevzdali knihy z domova, novic jim výměnou dává nový kancionál a písař zapisuje každý zabavený titul do knihy.",
-        "zh": "1730年前后，东波希米亚一座乡间小镇外，传教的最后一晚：书在火堆里燃烧，脖子上挂着铁链的柯尼亚什神父举起十字架。村民排着队交出家里的书，一位见习修士递给他们一本新的赞美诗集作为交换，书记员把每一本被收走的书记进账簿。"
+        "zh": "1730年前后，东波希米亚一座乡间小镇外，传教的最后一晚：书在火堆里燃烧，脖子上挂着铁链的柯尼亚什神父举起十字架。村民排着队交出家里的书，一位见习修士递给他们一本新的赞美诗集作为交换，书记员把每一本被收走的书记进账簿。",
+        "de": "Der letzte Abend einer Mission, vor einem Landstädtchen in Ostböhmen um 1730: Bücher brennen auf einem Scheiterhaufen, während Pater Koniáš, eine Kette um den Hals, ein Kruzifix hochhält. Dorfleute stehen Schlange, um die Bücher aus ihren Häusern abzugeben, ein Novize gibt ihnen im Tausch ein neues Gesangbuch, und ein Schreiber trägt jeden beschlagnahmten Titel in ein Buch ein."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Anton%C3%ADn_Koni%C3%A1%C5%A1"
@@ -37359,34 +37733,40 @@ export const historyEvents = [
     "year": {
       "en": "1736",
       "cz": "1736",
-      "zh": "1736年"
+      "zh": "1736年",
+      "de": "1736"
     },
     "title": {
       "en": "A Duchy for a Bride",
       "cz": "Vévodství za nevěstu",
-      "zh": "用公国换新娘"
+      "zh": "用公国换新娘",
+      "de": "Ein Herzogtum für eine Braut"
     },
     "hookLine": {
       "en": "Maria Theresa wanted to marry the boy she had loved since childhood. France wanted his duchy.",
       "cz": "Marie Terezie si chtěla vzít chlapce, kterého milovala od dětství. Francie chtěla jeho vévodství.",
-      "zh": "玛丽亚·特蕾莎想嫁给她从小就喜欢的人。法国想要的，是那个人的公国。"
+      "zh": "玛丽亚·特蕾莎想嫁给她从小就喜欢的人。法国想要的，是那个人的公国。",
+      "de": "Maria Theresia wollte den Jungen heiraten, den sie seit ihrer Kindheit liebte. Frankreich wollte sein Herzogtum."
     },
     "summary": {
       "en": "While the bonfires were burning in Bohemian villages, something else was on the emperor's mind in Vienna: whom his daughter should marry.\n\nThe candidate had been there for years. In [[link:a-full-house-1723]]the year of the Prague coronation[[/link]], the emperor had hung the Golden Fleece around the neck of a fourteen-year-old prince of Lorraine, Francis Stephen. That same year the boy came to live at the court in Vienna and grew up with the emperor's family. Maria Theresa, nine years younger, adored him from childhood.\n\nThe match was suitable and the couple were in love. Diplomacy got in the way. In 1733 Austria and France went to war over who should be king of Poland, the War of the Polish Succession. Austria fared badly, and when peace was talked in 1735, France wanted one thing in return: Lorraine.\n\nLorraine lay between France and the German lands, and France had long had its eye on it. If the duke of Lorraine also married the Habsburg heiress, France would find Austria standing right on its doorstep.\n\nSo the terms were set. Francis would give up Lorraine, his family's land for centuries: first to Stanisław, the man who had just lost the Polish throne, and on his death to France. In return, once the last Medici grand duke died in Florence, Tuscany would go to Francis.\n\nFrancis did not want to. The emperor's minister Bartenstein is said to have put it bluntly: no renunciation, no archduchess. Francis, the story goes, picked up the pen and threw it down three times before he signed. His mother, it is said, called down heaven's wrath on him for signing away his birthright.\n\nOn 31 January 1736 the two were engaged. By custom the groom had to leave Vienna until the wedding, and in the days apart the eighteen-year-old Maria Theresa wrote to him:\n\n[[quote:0]]\n\nOn 12 February they were married in Vienna's Augustinian Church. [[b]]The emperor spent his whole life signing treaties so that his daughter could keep his lands; to marry her, his son-in-law first had to sign away his own.[[/b]]\n\nTwo months after the wedding, in April 1736, the seventy-two-year-old Prince Eugene died in his sleep. The old general who had told the emperor that two hundred thousand soldiers were worth more than any treaty was gone, and the emperor's army was nowhere near that number.",
       "cz": "Zatímco ve vesnicích v Čechách hořely hranice knih, ve Vídni měl císař na starosti něco jiného: koho si má jeho dcera vzít.\n\nKandidát tu byl už léta. V [[link:a-full-house-1723]]roce pražské korunovace[[/link]] pověsil císař řád zlatého rouna na krk čtrnáctiletému lotrinskému princi Františku Štěpánovi. Téhož roku chlapec přišel žít k vídeňskému dvoru a vyrůstal s císařovou rodinou. Marie Terezie, o devět let mladší, ho zbožňovala už od dětství.\n\nPartie to byla rovná a ti dva se milovali. Do cesty se jim ale postavila diplomacie. Roku 1733 se Rakousko s Francií pustily do války o to, kdo bude polským králem, do války o polské dědictví. Rakousku se nedařilo, a když se roku 1735 jednalo o míru, chtěla Francie výměnou jedinou věc: Lotrinsko.\n\nLotrinsko leželo mezi Francií a německými zeměmi a Francie po něm dávno pokukovala. Kdyby si lotrinský vévoda ještě vzal habsburskou dědičku, měla by Francie Rakousko přímo za humny.\n\nPodmínky tedy zněly takto: František se vzdá Lotrinska, které jeho rod držel po staletí, nejdřív ve prospěch Stanislava, muže, který právě přišel o polský trůn, a po jeho smrti ve prospěch Francie. Výměnou dostane Toskánsko, až ve Florencii zemře poslední velkovévoda z rodu Medicejských.\n\nFrantišek nechtěl. Císařův ministr Bartenstein mu to prý řekl bez obalu: žádné zřeknutí, žádná arcivévodkyně. František prý pero třikrát vzal a zase odhodil, než podepsal. Jeho matka ho prý proklínala, že zaprodal dědictví předků.\n\nTřicátého prvního ledna 1736 se ti dva zasnoubili. Podle zvyku musel ženich do svatby z Vídně odjet, a osmnáctiletá Marie Terezie mu v těch dnech odloučení psala:\n\n[[quote:0]]\n\nDvanáctého února se ve vídeňském Augustiniánském kostele vzali. [[b]]Císař celý život podepisoval smlouvy, aby jeho dcera udržela jeho země; aby si ji mohl vzít, musel jeho zeť nejdřív podepsat, že se vzdává svých vlastních.[[/b]]\n\nDva měsíce po svatbě, v dubnu 1736, zemřel ve spánku dvaasedmdesátiletý princ Evžen. Starý vojevůdce, který císaři radil, že dvě stě tisíc vojáků je víc než všechny smlouvy, byl pryč, a císařova armáda měla k tomu číslu hodně daleko.",
-      "zh": "就在波希米亚乡下的火堆一堆堆烧起来的那些年，维也纳的皇宫里，皇帝在操心另一件事：女儿该嫁给谁。\n\n人选其实早就有了。[[link:a-full-house-1723]]布拉格加冕那年[[/link]]，皇帝把金羊毛勋章挂在了一位十四岁的洛林王子胸前，他叫弗朗茨·斯特凡。也是从那年起，这个少年被接到维也纳宫里，和皇帝一家一起长大。比他小九岁的玛丽亚·特蕾莎，从小就喜欢这位大哥哥。\n\n门当户对，又两情相悦，偏偏卡在了外交上。1733年，为了谁来当波兰国王，奥地利和法国打了起来，史称波兰王位继承战争。奥地利打得不顺，1735年谈和的时候，法国只要一样东西：洛林。\n\n洛林夹在法国和德意志之间，法国早就盯上它了。要是洛林公爵再娶了哈布斯堡的女继承人，奥地利就等于站到了法国的家门口。\n\n于是条件开了出来：弗朗茨把家族世代相传的洛林让出来，先给刚丢了波兰王位的斯坦尼斯瓦夫，等他死后再归法国；作为补偿，等佛罗伦萨最后一位美第奇大公去世，托斯卡纳就归弗朗茨。\n\n弗朗茨不愿意。据说，皇帝的大臣巴滕施泰因把话挑明了：不放弃洛林，就别想娶大公主。又据说，弗朗茨拿起笔又扔下，扔了三次，才签了字。他母亲听说以后，据说把他骂了个狗血淋头，说他卖掉了祖宗的家业。\n\n1736年1月31日，两人订婚。照规矩，新郎得先离开维也纳，等到婚礼再回来。分开的那几天里，十八岁的玛丽亚·特蕾莎给他写信：\n\n[[quote:0]]\n\n2月12日，两人在维也纳的奥古斯丁教堂成婚。[[b]]皇帝为了让女儿守住江山，签了一辈子的条约；女婿为了娶到他的女儿，先得签掉自己的江山。[[/b]]\n\n婚礼过后两个月，1736年4月，七十二岁的欧根亲王在睡梦中去世。那位劝皇帝“二十万大军胜过所有条约”的老将走了，而皇帝的军队，离二十万还差得远。"
+      "zh": "就在波希米亚乡下的火堆一堆堆烧起来的那些年，维也纳的皇宫里，皇帝在操心另一件事：女儿该嫁给谁。\n\n人选其实早就有了。[[link:a-full-house-1723]]布拉格加冕那年[[/link]]，皇帝把金羊毛勋章挂在了一位十四岁的洛林王子胸前，他叫弗朗茨·斯特凡。也是从那年起，这个少年被接到维也纳宫里，和皇帝一家一起长大。比他小九岁的玛丽亚·特蕾莎，从小就喜欢这位大哥哥。\n\n门当户对，又两情相悦，偏偏卡在了外交上。1733年，为了谁来当波兰国王，奥地利和法国打了起来，史称波兰王位继承战争。奥地利打得不顺，1735年谈和的时候，法国只要一样东西：洛林。\n\n洛林夹在法国和德意志之间，法国早就盯上它了。要是洛林公爵再娶了哈布斯堡的女继承人，奥地利就等于站到了法国的家门口。\n\n于是条件开了出来：弗朗茨把家族世代相传的洛林让出来，先给刚丢了波兰王位的斯坦尼斯瓦夫，等他死后再归法国；作为补偿，等佛罗伦萨最后一位美第奇大公去世，托斯卡纳就归弗朗茨。\n\n弗朗茨不愿意。据说，皇帝的大臣巴滕施泰因把话挑明了：不放弃洛林，就别想娶大公主。又据说，弗朗茨拿起笔又扔下，扔了三次，才签了字。他母亲听说以后，据说把他骂了个狗血淋头，说他卖掉了祖宗的家业。\n\n1736年1月31日，两人订婚。照规矩，新郎得先离开维也纳，等到婚礼再回来。分开的那几天里，十八岁的玛丽亚·特蕾莎给他写信：\n\n[[quote:0]]\n\n2月12日，两人在维也纳的奥古斯丁教堂成婚。[[b]]皇帝为了让女儿守住江山，签了一辈子的条约；女婿为了娶到他的女儿，先得签掉自己的江山。[[/b]]\n\n婚礼过后两个月，1736年4月，七十二岁的欧根亲王在睡梦中去世。那位劝皇帝“二十万大军胜过所有条约”的老将走了，而皇帝的军队，离二十万还差得远。",
+      "de": "Während in böhmischen Dörfern die Scheiterhaufen brannten, beschäftigte den Kaiser in Wien etwas anderes: wen seine Tochter heiraten sollte.\n\nDer Kandidat war seit Jahren da. Im [[link:a-full-house-1723]]Jahr der Prager Krönung[[/link]] hatte der Kaiser einem vierzehnjährigen Prinzen von Lothringen, Franz Stephan, das Goldene Vlies um den Hals gehängt. Im selben Jahr kam der Junge an den Wiener Hof und wuchs mit der Familie des Kaisers auf. Maria Theresia, neun Jahre jünger, schwärmte von Kindheit an für ihn.\n\nDie Partie war standesgemäß, und das Paar war verliebt. Die Diplomatie kam dazwischen. 1733 zogen Österreich und Frankreich in den Krieg darüber, wer König von Polen werden sollte, den Polnischen Thronfolgekrieg. Österreich schnitt schlecht ab, und als 1735 über den Frieden verhandelt wurde, wollte Frankreich im Gegenzug eines: Lothringen.\n\nLothringen lag zwischen Frankreich und den deutschen Ländern, und Frankreich hatte schon lange ein Auge darauf. Heiratete der Herzog von Lothringen nun auch noch die habsburgische Erbin, stünde Österreich Frankreich direkt vor der Haustür.\n\nAlso wurden die Bedingungen festgelegt. Franz sollte Lothringen aufgeben, seit Jahrhunderten das Land seiner Familie: zuerst an Stanislaus, den Mann, der gerade den polnischen Thron verloren hatte, und nach dessen Tod an Frankreich. Dafür sollte Franz die Toskana bekommen, sobald der letzte Medici-Großherzog in Florenz gestorben war.\n\nFranz wollte nicht. Der Minister des Kaisers, Bartenstein, soll es unverblümt gesagt haben: kein Verzicht, keine Erzherzogin. Franz, so erzählt man, nahm die Feder dreimal auf und warf sie wieder hin, bevor er unterschrieb. Seine Mutter soll den Zorn des Himmels auf ihn herabgerufen haben, weil er sein Erbe wegunterschrieb.\n\nAm 31. Januar 1736 verlobten sich die beiden. Nach dem Brauch musste der Bräutigam Wien bis zur Hochzeit verlassen, und in den Tagen der Trennung schrieb ihm die achtzehnjährige Maria Theresia:\n\n[[quote:0]]\n\nAm 12. Februar heirateten sie in der Wiener Augustinerkirche. [[b]]Der Kaiser unterschrieb sein ganzes Leben lang Verträge, damit seine Tochter seine Länder behalten konnte; um sie zu heiraten, musste sein Schwiegersohn erst sein eigenes Land wegunterschreiben.[[/b]]\n\nZwei Monate nach der Hochzeit, im April 1736, starb der zweiundsiebzigjährige Prinz Eugen im Schlaf. Der alte General, der dem Kaiser gesagt hatte, zweihunderttausend Soldaten seien mehr wert als jeder Vertrag, war fort, und das Heer des Kaisers war von dieser Zahl weit entfernt."
     },
     "quotes": [
       {
         "text": {
           "en": "Dear sweetheart, I am under endless obligations to you for having sent me news of yourself, because I was as uneasy about you as a little dog. Love me and forgive me for not writing more, for it is ten o'clock and the messenger is waiting. Adieu, my little mouse, I embrace you with all my heart. Take care of yourself. Adieu, sweetheart! I am your happy bride!",
           "cz": "Nejdražší miláčku, jsem Ti nekonečně zavázána, žes mi poslal zprávu o sobě, protože jsem o Tebe měla strach jako malý pejsek. Měj mě rád a odpusť, že nepíšu víc, je deset hodin a posel čeká. Adieu, má myško, objímám Tě celým srdcem. Opatruj se. Adieu, miláčku! Jsem Tvá šťastná nevěsta!",
-          "zh": "亲爱的心上人，你捎来了自己的消息，我对你感激不尽，因为我一直像只小狗一样，为你坐立不安。爱我吧，原谅我不能多写，已经十点了，信差还在等着。再见，我的小老鼠，我全心全意地拥抱你。保重身体。再见，心上人！我是你幸福的新娘！"
+          "zh": "亲爱的心上人，你捎来了自己的消息，我对你感激不尽，因为我一直像只小狗一样，为你坐立不安。爱我吧，原谅我不能多写，已经十点了，信差还在等着。再见，我的小老鼠，我全心全意地拥抱你。保重身体。再见，心上人！我是你幸福的新娘！",
+          "de": "Lieber Schatz, ich bin Euch unendlich verbunden, dass Ihr mir Nachricht von Euch geschickt habt, denn ich war Euretwegen so unruhig wie ein kleines Hündchen. Liebt mich und verzeiht mir, dass ich nicht mehr schreibe, denn es ist zehn Uhr, und der Bote wartet. Adieu, mein Mäuschen, ich umarme Euch von ganzem Herzen. Gebt auf Euch acht. Adieu, Schatz! Ich bin Eure glückliche Braut!"
         },
         "attribution": {
           "en": "Maria Theresa to Francis Stephen, between the engagement and the wedding, February 1736 (translated)",
           "cz": "Marie Terezie Františku Štěpánovi mezi zásnubami a svatbou, únor 1736 (v překladu)",
-          "zh": "玛丽亚·特蕾莎在订婚后、婚礼前写给弗朗茨·斯特凡的信，1736年2月（转译）"
+          "zh": "玛丽亚·特蕾莎在订婚后、婚礼前写给弗朗茨·斯特凡的信，1736年2月（转译）",
+          "de": "Maria Theresia an Franz Stephan, zwischen Verlobung und Hochzeit, Februar 1736 (aus dem Französischen übersetzt)"
         }
       }
     ],
@@ -37398,7 +37778,8 @@ export const historyEvents = [
       {
         "en": "Vienna, January 1736: Francis Stephen of Lorraine sits at a table in the imperial palace over the document giving up Lorraine, two quills already thrown on the floor, while the minister Bartenstein points at the signature line. A French envoy waits by a map of the duchy, Charles VI looks out of the window, and Maria Theresa watches from the doorway with a letter in her hand.",
         "cz": "Vídeň, leden 1736: František Štěpán Lotrinský sedí v císařském paláci nad listinou, kterou se vzdává Lotrinska, dvě husí pera už leží odhozená na zemi a ministr Bartenstein ukazuje na místo pro podpis. U mapy vévodství čeká francouzský vyslanec, Karel VI. se dívá z okna a ve dveřích stojí s dopisem v ruce Marie Terezie.",
-        "zh": "1736年1月，维也纳：洛林的弗朗茨·斯特凡坐在皇宫的桌前，面对放弃洛林的文件，地上已经扔着两支羽毛笔，大臣巴滕施泰因指着签名的地方。法国使节等在洛林地图旁，查理六世望着窗外，玛丽亚·特蕾莎手里拿着一封信，站在门口看着。"
+        "zh": "1736年1月，维也纳：洛林的弗朗茨·斯特凡坐在皇宫的桌前，面对放弃洛林的文件，地上已经扔着两支羽毛笔，大臣巴滕施泰因指着签名的地方。法国使节等在洛林地图旁，查理六世望着窗外，玛丽亚·特蕾莎手里拿着一封信，站在门口看着。",
+        "de": "Wien, Januar 1736: Franz Stephan von Lothringen sitzt in der Hofburg an einem Tisch über der Verzichtsurkunde auf Lothringen, zwei Federkiele schon auf den Boden geworfen, während der Minister Bartenstein auf die Unterschriftenzeile zeigt. Ein französischer Gesandter wartet neben einer Karte des Herzogtums, Karl VI. schaut aus dem Fenster, und Maria Theresia sieht mit einem Brief in der Hand von der Tür aus zu."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Francis_I,_Holy_Roman_Emperor"
@@ -37427,46 +37808,54 @@ export const historyEvents = [
     "year": {
       "en": "1740",
       "cz": "1740",
-      "zh": "1740年"
+      "zh": "1740年",
+      "de": "1740"
     },
     "title": {
       "en": "Everyone Signed. Nobody Meant It.",
       "cz": "Všichni podepsali, nikdo to nemyslel vážně",
-      "zh": "签过字的，都不认账了"
+      "zh": "签过字的，都不认账了",
+      "de": "Alle unterschrieben. Keiner meinte es ernst."
     },
     "hookLine": {
       "en": "Charles VI spent twenty years collecting signatures for his daughter. Within two months of his death, hardly any of them were worth the paper.",
       "cz": "Karel VI. sbíral dvacet let podpisy pro svou dceru. Dva měsíce po jeho smrti už skoro žádný z nich nestál ani za papír.",
-      "zh": "查理六世为女儿收了二十年的签名。他死后不到两个月，这些签名就差不多一文不值了。"
+      "zh": "查理六世为女儿收了二十年的签名。他死后不到两个月，这些签名就差不多一文不值了。",
+      "de": "Karl VI. sammelte zwanzig Jahre lang Unterschriften für seine Tochter. Keine zwei Monate nach seinem Tod war kaum eine davon das Papier wert."
     },
     "summary": {
       "en": "In October 1740 the fifty-five-year-old Charles VI went hunting on the Hungarian border. The weather was cold and wet, and back at the Favorita palace outside Vienna he fell ill after a large dish of mushrooms. He died on 20 October. Voltaire is supposed to have said that this pot of mushrooms changed the destiny of Europe.\n\nHis last years had not gone well. [[link:a-duchy-for-a-bride-1736]]Prince Eugene[[/link]] was gone, and in 1737 the emperor went to war with the Ottomans again. Three years later he had lost, and with the peace of 1739 he gave up Belgrade as well. The army was battered and the treasury was empty.\n\nUnder [[link:an-emperor-collecting-signatures-1720]]the Pragmatic Sanction[[/link]], all his lands now passed to his twenty-three-year-old daughter, Maria Theresa: archduchess of Austria, queen of Hungary and queen of Bohemia. She was the first woman ever to rule the Habsburg lands, and the first woman to hold the Bohemian crown by her own right of birth rather than through a husband.\n\nOne title she could not have. The Holy Roman Emperor was chosen by the electors, and only a man could be chosen. For the first time in three hundred years the imperial throne stood empty with no Habsburg on hand to fill it.\n\nA decade later she described where she had found herself:\n\n[[quote:0]]\n\nAnd the signatures her father had spent his life collecting turned out to be worth very little the moment he was dead.\n\nThe first to object was Charles Albert, elector of Bavaria. His wife was Maria Amalia, Joseph I's younger daughter, who had signed away her claim before her wedding. Now her husband said the renunciation did not count, dug out an old will of Ferdinand I's, and declared the Habsburg inheritance his.\n\nThe elector of Saxony made the same calculation: his wife was Maria Josepha, the other cousin who had signed. France had guaranteed the Sanction only two years earlier; now it quietly backed Bavaria. [[b]]The two cousins' renunciations, signed before their weddings, were now the cheapest paper in their husbands' hands.[[/b]]\n\nThe bluntest of all was Prussia, which had also signed. Its new king, Frederick II, was twenty-eight and had been on the throne for five months. When he heard the emperor was dead, he wrote to Voltaire:\n\n[[quote:1]]\n\nHe did not even wait for June. On 16 December 1740 he marched into Silesia with some twenty-seven thousand men, without declaring war. Then he sent word to Vienna: give me Silesia, and I will help you against everyone else. Maria Theresa refused.\n\nShe was pregnant at the time. She already had three children. All of them were daughters.\n\nSilesia was only the start. Soon half of Europe would be drawn in. And just over the mountains south of Silesia lay Bohemia. Prague was not far away.",
       "cz": "V říjnu 1740 si pětapadesátiletý Karel VI. vyjel na hon k uherským hranicím. Bylo chladno a mokro a po návratu do paláce Favorita u Vídně se mu po velké míse hub udělalo zle. Dvacátého října zemřel. Voltaire prý řekl, že tahle mísa hub změnila osud Evropy.\n\nJeho poslední léta se nevydařila. [[link:a-duchy-for-a-bride-1736]]Princ Evžen[[/link]] byl pryč a roku 1737 se císař znovu pustil do války s Osmany. Za tři roky prohrál a mírem z roku 1739 se vzdal i Bělehradu. Armáda byla zdecimovaná a pokladna prázdná.\n\nPodle [[link:an-emperor-collecting-signatures-1720]]pragmatické sankce[[/link]] teď všechny jeho země připadly třiadvacetileté dceři Marii Terezii: arcivévodkyni rakouské, královně uherské a královně české. Byla první ženou, která kdy vládla habsburským zemím, a první ženou, která držela českou korunu vlastním dědickým právem, a ne skrze manžela.\n\nJeden titul ale mít nemohla. Císaře Svaté říše římské volili kurfiřti a zvolit šlo jen muže. Poprvé po třech stech letech zůstal císařský trůn prázdný a žádný Habsburk, který by ho obsadil, nebyl po ruce.\n\nO deset let později popsala, v jaké situaci se tehdy ocitla:\n\n[[quote:0]]\n\nA podpisy, které její otec celý život sbíral, ztratily cenu ve chvíli, kdy zemřel.\n\nPrvní se ozval bavorský kurfiřt Karel Albrecht. Jeho žena Marie Amálie byla mladší dcera Josefa I., která se před svatbou podpisem vzdala nároků. Teď její muž prohlásil, že to zřeknutí neplatí, vytáhl starou závěť Ferdinanda I. a habsburské dědictví označil za své.\n\nSaský kurfiřt počítal stejně: jeho ženou byla Marie Josefa, druhá sestřenice, která podepsala. Francie sankci zaručila teprve před dvěma lety; teď potichu podporovala Bavorsko. [[b]]Zřeknutí obou sestřenic, podepsaná před svatbou, byla teď v rukou jejich manželů tím nejlacinějším papírem.[[/b]]\n\nNejpříměji si počínalo Prusko, které také podepsalo. Jeho nový král Fridrich II. měl osmadvacet let a vládl teprve pět měsíců. Když se dozvěděl, že císař zemřel, napsal Voltairovi:\n\n[[quote:1]]\n\nNa červen ani nečekal. Šestnáctého prosince 1740 vtrhl s nějakými sedmadvaceti tisíci muži do Slezska, bez vyhlášení války. Pak vzkázal do Vídně: dejte mi Slezsko a já vám pomůžu proti všem ostatním. Marie Terezie odmítla.\n\nByla tehdy těhotná. Měla už tři děti. Všechno to byly dcery.\n\nSlezsko byl jen začátek. Brzy se do války zatáhne půl Evropy. A hned za horami na jih od Slezska ležely Čechy. Praha nebyla daleko.",
-      "zh": "1740年10月，五十五岁的查理六世到匈牙利边境去打猎。天又冷又湿，回到维也纳城外的法沃里塔宫，他吃了一大盘蘑菇，就病倒了。10月20日，皇帝去世。据说伏尔泰后来说过：这一盘蘑菇，改变了欧洲的命运。\n\n他最后那几年，过得并不顺心。[[link:a-duchy-for-a-bride-1736]]欧根亲王[[/link]]走了，1737年，皇帝又和奥斯曼人开了战，打了三年，输得一塌糊涂，1739年议和，连贝尔格莱德也让了出去。军队打残了，国库也空了。\n\n按照[[link:an-emperor-collecting-signatures-1720]]国事诏书[[/link]]，他所有的领地，都传给了二十三岁的女儿玛丽亚·特蕾莎：奥地利大公、匈牙利女王、波希米亚女王。她是第一位执掌哈布斯堡家业的女性，也是第一位凭自己的血统、而不是靠丈夫继承波希米亚王冠的女子。\n\n只有一顶帽子，她戴不了。神圣罗马皇帝要由选帝侯来选，只能选男人。三百年来头一回，皇位空了出来，哈布斯堡家却没有一个男人能补上。\n\n她当时的处境，十年后她自己是这样回忆的：\n\n[[quote:0]]\n\n更要命的是，父亲收了一辈子的签名，人一死，就不值钱了。\n\n头一个跳出来的，是巴伐利亚选帝侯卡尔·阿尔布雷希特。他的妻子玛丽亚·阿玛利亚，是约瑟夫一世的小女儿，当年出嫁前签字放弃了继承权。如今丈夫说，那份放弃书不算数，又翻出斐迪南一世的一份旧遗嘱，说哈布斯堡的家业该归他。\n\n萨克森选帝侯打的也是同一个算盘：他的妻子，正是另一位签了字的堂姐玛丽亚·约瑟法。法国两年前才签字担保过诏书，如今也暗地里撑腰巴伐利亚。[[b]]两位堂姐出嫁前签下的放弃书，到了她们丈夫手里，成了最不值钱的废纸。[[/b]]\n\n最干脆的是普鲁士，它也是签过字的。新国王腓特烈二世二十八岁，即位才五个月。听到皇帝去世的消息，他给伏尔泰写信：\n\n[[quote:1]]\n\n他连六月都没等。1740年12月16日，腓特烈带着两万七千来人开进了西里西亚，连战都没宣。然后他给维也纳捎话：把西里西亚给我，我就帮你对付其他人。玛丽亚·特蕾莎一口回绝。\n\n那时她正怀着孕。她已经有了三个孩子，全是女儿。\n\n西里西亚只是个开头。很快，半个欧洲都会卷进来。而翻过西里西亚南边的山，就是波希米亚。布拉格离那里，并不算远。"
+      "zh": "1740年10月，五十五岁的查理六世到匈牙利边境去打猎。天又冷又湿，回到维也纳城外的法沃里塔宫，他吃了一大盘蘑菇，就病倒了。10月20日，皇帝去世。据说伏尔泰后来说过：这一盘蘑菇，改变了欧洲的命运。\n\n他最后那几年，过得并不顺心。[[link:a-duchy-for-a-bride-1736]]欧根亲王[[/link]]走了，1737年，皇帝又和奥斯曼人开了战，打了三年，输得一塌糊涂，1739年议和，连贝尔格莱德也让了出去。军队打残了，国库也空了。\n\n按照[[link:an-emperor-collecting-signatures-1720]]国事诏书[[/link]]，他所有的领地，都传给了二十三岁的女儿玛丽亚·特蕾莎：奥地利大公、匈牙利女王、波希米亚女王。她是第一位执掌哈布斯堡家业的女性，也是第一位凭自己的血统、而不是靠丈夫继承波希米亚王冠的女子。\n\n只有一顶帽子，她戴不了。神圣罗马皇帝要由选帝侯来选，只能选男人。三百年来头一回，皇位空了出来，哈布斯堡家却没有一个男人能补上。\n\n她当时的处境，十年后她自己是这样回忆的：\n\n[[quote:0]]\n\n更要命的是，父亲收了一辈子的签名，人一死，就不值钱了。\n\n头一个跳出来的，是巴伐利亚选帝侯卡尔·阿尔布雷希特。他的妻子玛丽亚·阿玛利亚，是约瑟夫一世的小女儿，当年出嫁前签字放弃了继承权。如今丈夫说，那份放弃书不算数，又翻出斐迪南一世的一份旧遗嘱，说哈布斯堡的家业该归他。\n\n萨克森选帝侯打的也是同一个算盘：他的妻子，正是另一位签了字的堂姐玛丽亚·约瑟法。法国两年前才签字担保过诏书，如今也暗地里撑腰巴伐利亚。[[b]]两位堂姐出嫁前签下的放弃书，到了她们丈夫手里，成了最不值钱的废纸。[[/b]]\n\n最干脆的是普鲁士，它也是签过字的。新国王腓特烈二世二十八岁，即位才五个月。听到皇帝去世的消息，他给伏尔泰写信：\n\n[[quote:1]]\n\n他连六月都没等。1740年12月16日，腓特烈带着两万七千来人开进了西里西亚，连战都没宣。然后他给维也纳捎话：把西里西亚给我，我就帮你对付其他人。玛丽亚·特蕾莎一口回绝。\n\n那时她正怀着孕。她已经有了三个孩子，全是女儿。\n\n西里西亚只是个开头。很快，半个欧洲都会卷进来。而翻过西里西亚南边的山，就是波希米亚。布拉格离那里，并不算远。",
+      "de": "Im Oktober 1740 ging der fünfundfünfzigjährige Karl VI. an der ungarischen Grenze auf die Jagd. Das Wetter war kalt und nass, und zurück im Schloss Favorita vor Wien erkrankte er nach einem großen Gericht Pilze. Er starb am 20. Oktober. Voltaire soll gesagt haben, dieser Topf Pilze habe das Schicksal Europas verändert.\n\nSeine letzten Jahre waren nicht gut gelaufen. [[link:a-duchy-for-a-bride-1736]]Prinz Eugen[[/link]] war tot, und 1737 zog der Kaiser wieder gegen die Osmanen in den Krieg. Drei Jahre später hatte er verloren, und mit dem Frieden von 1739 gab er auch Belgrad auf. Das Heer war angeschlagen und die Staatskasse leer.\n\nNach der [[link:an-emperor-collecting-signatures-1720]]Pragmatischen Sanktion[[/link]] gingen nun alle seine Länder an seine dreiundzwanzigjährige Tochter Maria Theresia: Erzherzogin von Österreich, Königin von Ungarn und Königin von Böhmen. Sie war die erste Frau, die je über die habsburgischen Länder herrschte, und die erste Frau, die die böhmische Krone aus eigenem Geburtsrecht trug und nicht durch einen Ehemann.\n\nEinen Titel konnte sie nicht bekommen. Den Kaiser des Heiligen Römischen Reiches wählten die Kurfürsten, und gewählt werden konnte nur ein Mann. Zum ersten Mal seit dreihundert Jahren stand der Kaiserthron leer, und kein Habsburger war zur Hand, ihn zu besetzen.\n\nEin Jahrzehnt später beschrieb sie, wo sie sich wiedergefunden hatte:\n\n[[quote:0]]\n\nUnd die Unterschriften, die ihr Vater sein Leben lang gesammelt hatte, erwiesen sich in dem Moment, in dem er tot war, als sehr wenig wert.\n\nAls Erster erhob Karl Albrecht Einspruch, der Kurfürst von Bayern. Seine Frau war Maria Amalia, die jüngere Tochter Josephs I., die vor ihrer Hochzeit auf ihren Anspruch verzichtet hatte. Nun sagte ihr Mann, der Verzicht zähle nicht, grub ein altes Testament Ferdinands I. aus und erklärte das habsburgische Erbe für seines.\n\nDer Kurfürst von Sachsen stellte dieselbe Rechnung an: Seine Frau war Maria Josepha, die andere Cousine, die unterschrieben hatte. Frankreich hatte die Sanktion erst zwei Jahre zuvor garantiert; nun unterstützte es still Bayern. [[b]]Die Verzichtserklärungen der beiden Cousinen, vor ihren Hochzeiten unterschrieben, waren jetzt das billigste Papier in den Händen ihrer Männer.[[/b]]\n\nAm unverblümtesten war Preußen, das ebenfalls unterschrieben hatte. Sein neuer König, Friedrich II., war achtundzwanzig und seit fünf Monaten auf dem Thron. Als er hörte, dass der Kaiser tot war, schrieb er an Voltaire:\n\n[[quote:1]]\n\nEr wartete nicht einmal den Juni ab. Am 16. Dezember 1740 marschierte er mit etwa siebenundzwanzigtausend Mann in Schlesien ein, ohne den Krieg zu erklären. Dann ließ er Wien ausrichten: Gebt mir Schlesien, und ich helfe euch gegen alle anderen. Maria Theresia lehnte ab.\n\nSie war damals schwanger. Sie hatte schon drei Kinder. Alle waren Töchter.\n\nSchlesien war erst der Anfang. Bald würde halb Europa hineingezogen werden. Und gleich jenseits der Berge südlich von Schlesien lag Böhmen. Prag war nicht weit."
     },
     "quotes": [
       {
         "text": {
           "en": "I found myself in this situation, without money, without credit, without army, without experience and knowledge of my own, and finally also without any counsel, because each of them at first wanted to wait and see which way things would go.",
           "cz": "Ocitla jsem se v této situaci bez peněz, bez úvěru, bez armády, bez vlastní zkušenosti a znalostí a nakonec i bez jakékoli rady, protože každý z nich chtěl nejdřív počkat, jak se věci vyvinou.",
-          "zh": "我就落到了这样的境地：没有钱，没有信用，没有军队，自己既没有经验，也不懂行；到头来，连一个出主意的人都没有，因为每个人都想先等等，看风往哪边吹。"
+          "zh": "我就落到了这样的境地：没有钱，没有信用，没有军队，自己既没有经验，也不懂行；到头来，连一个出主意的人都没有，因为每个人都想先等等，看风往哪边吹。",
+          "de": "Ich fand mich in dieser Lage, ohne Geld, ohne Kredit, ohne Armee, ohne eigene Erfahrung und Kenntnis und endlich auch ohne allen Rat, weil ein jeder anfänglich zuwarten wollte, wohin sich die Sachen wenden würden."
         },
         "attribution": {
           "en": "Maria Theresa, Political Testament, 1749/50 (translated)",
           "cz": "Marie Terezie, Politická závěť, 1749/50 (v překladu)",
-          "zh": "玛丽亚·特蕾莎，《政治遗嘱》，1749—1750年（转译）"
+          "zh": "玛丽亚·特蕾莎，《政治遗嘱》，1749—1750年（转译）",
+          "de": "Maria Theresia, Politisches Testament, 1749/50 (im Original deutsch, sprachlich modernisiert)"
         }
       },
       {
         "text": {
           "en": "The emperor is dead. This death upsets all my peaceful ideas, and I believe that in June it will be a matter of gunpowder, soldiers and trenches rather than of actresses, ballets and theatres.",
           "cz": "Císař je mrtev. Ta smrt mi rozvrací všechny mírumilovné plány a myslím, že v červnu půjde spíš o střelný prach, vojáky a zákopy než o herečky, balety a divadla.",
-          "zh": "皇帝死了。他这一死，把我所有和平的念头都打乱了。我想，到了六月，要操心的恐怕是火药、士兵和战壕，而不是女演员、芭蕾和戏院了。"
+          "zh": "皇帝死了。他这一死，把我所有和平的念头都打乱了。我想，到了六月，要操心的恐怕是火药、士兵和战壕，而不是女演员、芭蕾和戏院了。",
+          "de": "Der Kaiser ist tot. Dieser Tod wirft alle meine friedlichen Gedanken über den Haufen, und ich glaube, im Juni wird es eher um Pulver, Soldaten und Laufgräben gehen als um Schauspielerinnen, Ballette und Theater."
         },
         "attribution": {
           "en": "Frederick II of Prussia to Voltaire, Rheinsberg, 26 October 1740 (translated)",
           "cz": "Fridrich II. Pruský Voltairovi, Rheinsberg, 26. října 1740 (v překladu)",
-          "zh": "普鲁士国王腓特烈二世致伏尔泰，莱茵斯贝格，1740年10月26日（转译）"
+          "zh": "普鲁士国王腓特烈二世致伏尔泰，莱茵斯贝格，1740年10月26日（转译）",
+          "de": "Friedrich II. von Preußen an Voltaire, Rheinsberg, 26. Oktober 1740 (aus dem Französischen übersetzt)"
         }
       }
     ],
@@ -37478,7 +37867,8 @@ export const historyEvents = [
       {
         "en": "Vienna, late 1740: in a palace room hung with black for Charles VI, the pregnant Maria Theresa sits in mourning at her desk, glaring at the envoys of Bavaria, Saxony and France, who stand with scissors and the seals they have cut off her father's Pragmatic Sanction. Beneath the late emperor's portrait stands a dish of mushrooms; through the window, Frederick II of Prussia raises his hat as his army marches through the snow.",
         "cz": "Vídeň, konec roku 1740: v paláci zahaleném do černé za Karla VI. sedí těhotná Marie Terezie ve smutku u svého stolu a upřeně hledí na vyslance Bavorska, Saska a Francie, kteří stojí s nůžkami a s pečetěmi, jež si odstřihli z otcovy pragmatické sankce. Pod portrétem zesnulého císaře stojí mísa hub; za oknem smeká Fridrich II. Pruský klobouk, zatímco jeho vojsko táhne sněhem.",
-        "zh": "1740年末，维也纳：为查理六世挂满黑纱的宫殿里，怀着身孕的玛丽亚·特蕾莎穿着丧服坐在书桌前，瞪着巴伐利亚、萨克森和法国的使节；他们手里拿着剪刀，还有刚从她父亲的国事诏书上剪下来的自家印章。老皇帝的遗像下放着一盘蘑菇；窗外，普鲁士的腓特烈二世举帽致意，他的军队正踏雪行进。"
+        "zh": "1740年末，维也纳：为查理六世挂满黑纱的宫殿里，怀着身孕的玛丽亚·特蕾莎穿着丧服坐在书桌前，瞪着巴伐利亚、萨克森和法国的使节；他们手里拿着剪刀，还有刚从她父亲的国事诏书上剪下来的自家印章。老皇帝的遗像下放着一盘蘑菇；窗外，普鲁士的腓特烈二世举帽致意，他的军队正踏雪行进。",
+        "de": "Wien, Ende 1740: In einem für Karl VI. schwarz verhängten Saal der Hofburg sitzt die schwangere Maria Theresia in Trauer an ihrem Schreibtisch und funkelt die Gesandten Bayerns, Sachsens und Frankreichs an, die mit Scheren und den Siegeln dastehen, die sie von der Pragmatischen Sanktion ihres Vaters abgeschnitten haben. Unter dem Porträt des verstorbenen Kaisers steht eine Schüssel Pilze; durch das Fenster zieht Friedrich II. von Preußen den Hut, während sein Heer durch den Schnee marschiert."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession"
@@ -37509,46 +37899,54 @@ export const historyEvents = [
     "year": {
       "en": "1741",
       "cz": "1741",
-      "zh": "1741年"
+      "zh": "1741年",
+      "de": "1741"
     },
     "title": {
       "en": "Fire on Every Side",
       "cz": "Oheň ze všech stran",
-      "zh": "烽烟四起"
+      "zh": "烽烟四起",
+      "de": "Feuer an allen Ecken"
     },
     "hookLine": {
       "en": "Frederick won in Silesia almost by accident. It was enough to show half of Europe that Austria could be beaten.",
       "cz": "Fridrich ve Slezsku vyhrál skoro omylem. Stačilo to, aby půlka Evropy viděla, že se Rakousko dá porazit.",
-      "zh": "腓特烈在西里西亚稀里糊涂地打了个胜仗，却让半个欧洲都看出来：奥地利是打得败的。"
+      "zh": "腓特烈在西里西亚稀里糊涂地打了个胜仗，却让半个欧洲都看出来：奥地利是打得败的。",
+      "de": "Friedrich gewann in Schlesien fast aus Versehen. Es genügte, um halb Europa zu zeigen, dass Österreich zu schlagen war."
     },
     "summary": {
       "en": "Frederick had bet that the young queen would give way. She did not. Over the winter Austria scraped an army together, and on 13 March 1741 Maria Theresa at last gave birth to a son, Joseph.\n\nSilesia was no far-off province: it had belonged to [[link:the-border-that-stuck-1335]]the Bohemian crown[[/link]] for four hundred years. On 10 April 1741 the two armies met in the snow at Mollwitz. The Austrian cavalry swept the Prussian horse off the field, and Field Marshal Schwerin persuaded the king to leave while he still could; Frederick rode off into the dusk, and at Oppeln Austrian hussars fired at him through the town gate. But the Prussian infantry had been drilled for twenty years by his father, the \"Soldier King\", and loaded with iron ramrods while the Austrians still used wooden ones. They held their lines and fired faster than the enemy could answer, and when Schwerin led them forward, the Austrians gave way. The king heard the next morning that he had won. Years later he wrote:\n\n[[quote:0]]\n\nIt was not a big battle, but it showed something. [[b]]Austria could be beaten, and everyone who had signed the Pragmatic Sanction began to do sums.[[/b]]\n\nMany of them had done the sums long before. France had been fighting the Habsburgs for two hundred years; in [[link:cardinal-against-cardinal-1636]]the Thirty Years' War[[/link]] it had even sided with the Protestants against the emperor. Spain had had a Bourbon king, a grandson of Louis XIV, since [[link:what-was-the-spanish-succession-war-1701]]1700[[/link]], and in 1714 most of its lands in Italy and the Netherlands had gone to Vienna; Queen Elisabeth Farnese wanted Italian duchies for her younger sons. Bavaria wanted the imperial crown. Saxony wanted a corridor of land between itself and its Polish kingdom. Prussia's territories were scattered across the map, and it needed a solid piece.\n\nThe Habsburg inheritance itself had been put together [[link:an-emperor-collecting-signatures-1720]]by marriage[[/link]], generation after generation: Austria, Bohemia, Hungary and scattered lands in the Netherlands and Italy, each with its own diet and its own rules. On paper the army numbered over 150,000; far fewer could actually take the field. It looked enormous and was hollow inside. [[b]]The dispute over the will was only a pretext; what everyone was waiting for was the chance to carve up the estate.[[/b]]\n\nNot everyone was in a hurry. France's chief minister, Cardinal Fleury, was nearly ninety and did not want a war. But the war party at court won out, led by Marshal Belle-Isle, who went from court to court, and by autumn the coalition stood: France, Bavaria, Saxony, Spain and Prussia. On paper the Habsburg lands were already shared out. Bavaria would get Bohemia, Upper Austria and the imperial crown; Saxony would get Moravia; Prussia would keep Silesia.\n\nSo the queen went to the Hungarians. On 11 September, in mourning, she stood before their diet in Pressburg castle and spoke to them in Latin:\n\n[[quote:1]]\n\nThe nobles answered with a shout: their lives and blood for their \"king\". The picture of her holding up the baby Joseph was painted later, and the nobles had their tax exemption confirmed first. But the troops came.\n\nThey would be needed. By then Charles Albert of Bavaria and a French army were already coming down the Danube, toward Vienna.",
       "cz": "Fridrich vsadil na to, že mladá královna ustoupí. Neustoupila. Rakousko přes zimu dalo dohromady vojsko a 13. března 1741 porodila Marie Terezie konečně syna Josefa.\n\nSlezsko nebylo nějaká vzdálená provincie: patřilo k [[link:the-border-that-stuck-1335]]české koruně[[/link]] už čtyři sta let. Desátého dubna 1741 se obě vojska střetla ve sněhu u Molvic. Rakouská jízda smetla pruské jezdce z bojiště a polní maršál Schwerin krále přemluvil, ať odjede, dokud je čas; Fridrich odcválal do soumraku a u Opolí po něm rakouští husaři stříleli skrz městskou bránu. Pruskou pěchotu ale dvacet let drilloval jeho otec, „vojácký král“, a nabíjela železnými nabijáky, zatímco Rakušané měli ještě dřevěné. Pěšáci udrželi řady, stříleli rychleji, než jim nepřítel stačil odpovídat, a když je Schwerin vedl vpřed, Rakušané ustoupili. Král se o vítězství dozvěděl až druhý den ráno. O léta později napsal:\n\n[[quote:0]]\n\nVelká bitva to nebyla, ale něco ukázala. [[b]]Rakousko se dalo porazit, a všichni, kdo podepsali pragmatickou sankci, začali počítat.[[/b]]\n\nMnozí z nich ale počítali už dávno. Francie bojovala s Habsburky dvě stě let; za [[link:cardinal-against-cardinal-1636]]třicetileté války[[/link]] se proti císaři postavila dokonce na stranu protestantů. Španělsko mělo od roku [[link:what-was-the-spanish-succession-war-1701]]1700[[/link]] bourbonského krále, vnuka Ludvíka XIV., a roku 1714 připadla většina jeho zemí v Itálii a Nizozemí Vídni; královna Alžběta Farnese chtěla pro své mladší syny italská vévodství. Bavorsko chtělo císařskou korunu. Sasko chtělo pás země mezi sebou a svým polským královstvím. Pruské državy byly rozházené po mapě a Prusko potřebovalo souvislý kus.\n\nSamo habsburské dědictví se skládalo [[link:an-emperor-collecting-signatures-1720]]sňatky[[/link]], generaci po generaci: Rakousko, Čechy, Uhry a roztroušené země v Nizozemí a v Itálii, každá s vlastním sněmem a vlastními pořádky. Na papíře mělo vojsko přes 150 000 mužů; do pole jich mohlo vytáhnout mnohem méně. Navenek to byl obr, uvnitř dutý. [[b]]Spor o dědictví byl jen záminkou; všichni čekali na příležitost rozdělit si pozůstalost.[[/b]]\n\nNe každý ovšem spěchal. Francouzský první ministr, kardinál Fleury, bylo mu skoro devadesát, válku nechtěl. U dvora ale převážila válečná strana v čele s maršálem Belle-Islem, který objížděl dvůr za dvorem, a na podzim koalice stála: Francie, Bavorsko, Sasko, Španělsko a Prusko. Na papíře už byly habsburské země rozdělené. Bavorsko dostane Čechy, Horní Rakousy a císařskou korunu, Sasko Moravu, Prusko si nechá Slezsko.\n\nKrálovna se tedy obrátila na Uhry. Jedenáctého září předstoupila ve smutečním šatu před jejich sněm na bratislavském hradě a promluvila k nim latinsky:\n\n[[quote:1]]\n\nŠlechtici odpověděli výkřikem: život a krev za svého „krále“. Obraz, na kterém zvedá malého Josefa, vznikl až později, a páni si napřed nechali potvrdit osvobození od daní. Vojáci ale přišli.\n\nBudou potřeba. Karel Albrecht Bavorský s francouzským vojskem už tou dobou táhl po Dunaji k Vídni.",
-      "zh": "腓特烈原本赌的是，年轻的女王会让步。她没有。奥地利熬过一个冬天，凑出了一支军队；1741年3月13日，玛丽亚·特蕾莎终于生下了一个儿子，约瑟夫。\n\n西里西亚可不是什么远方的边地，它归属[[link:the-border-that-stuck-1335]]波希米亚王冠[[/link]]已经四百年了。1741年4月10日，两军在莫尔维茨的雪地里相遇。奥地利骑兵把普鲁士骑兵冲得七零八落，什未林元帅劝国王趁早离开；腓特烈骑马消失在暮色里，到了奥波莱，还被城门后的奥地利骠骑兵开枪赶走。可普鲁士步兵是他父亲“士兵王”操练了二十年的兵，用的是铁通条，奥地利人还在用木头的。他们稳住阵脚，放枪比对面快得多，什未林领着他们往前一压，奥地利人就退了。国王第二天早上才知道自己打赢了。多年以后，他写道：\n\n[[quote:0]]\n\n仗不算大，说明的问题却不小。[[b]]奥地利是打得败的，于是，所有在国事诏书上签过字的人，都开始打起了算盘。[[/b]]\n\n其实，这笔账不少人早就算过了。法国和哈布斯堡家斗了两百年，[[link:cardinal-against-cardinal-1636]]三十年战争[[/link]]里甚至站到新教一边去打皇帝。西班牙从[[link:what-was-the-spanish-succession-war-1701]]1700年[[/link]]起由路易十四的孙子当国王，成了波旁家的另一支；1714年，它在意大利和尼德兰的领地大多归了维也纳，王后伊丽莎白·法尔内塞一心想给几个小儿子在意大利各挣一块公国。巴伐利亚想要皇冠。萨克森想在本国和它的波兰王国之间打通一条走廊。普鲁士的领土东一块西一块，正缺一块整的。\n\n而哈布斯堡家的江山，是[[link:an-emperor-collecting-signatures-1720]]靠一代代联姻[[/link]]拼起来的：奥地利、波希米亚、匈牙利，再加上尼德兰和意大利零零散散的领地，各有各的议会，各有各的规矩。纸面上有十五万多大军，真能拉上战场的远没有这么多。看上去家大业大，其实外强中干。[[b]]遗嘱的官司只是个借口，大家等的，是一个瓜分家产的机会。[[/b]]\n\n当然，也不是人人都急着动手。法国的首席大臣弗勒里枢机主教年近九旬，不想打仗。可宫廷里的主战派占了上风，领头的是贝勒-伊勒元帅。他一个宫廷接一个宫廷地跑，到秋天，同盟凑齐了：法国、巴伐利亚、萨克森、西班牙、普鲁士。纸面上，哈布斯堡的家业已经分好了：巴伐利亚拿波希米亚、上奥地利和皇冠，萨克森拿摩拉维亚，普鲁士留着西里西亚。\n\n女王只好去找匈牙利人。9月11日，她一身丧服，站在普雷斯堡城堡的议会面前，用拉丁语说：\n\n[[quote:1]]\n\n贵族们齐声高呼：愿为我们的“国王”献出生命和鲜血。她高举婴儿约瑟夫的那一幕，是后来画出来的；贵族们也先让她确认了自己的免税特权。不过，兵是真的来了。\n\n这些兵很快就要派上用场了。这时，巴伐利亚的卡尔·阿尔布雷希特已经带着法军，顺着多瑙河朝维也纳杀来。"
+      "zh": "腓特烈原本赌的是，年轻的女王会让步。她没有。奥地利熬过一个冬天，凑出了一支军队；1741年3月13日，玛丽亚·特蕾莎终于生下了一个儿子，约瑟夫。\n\n西里西亚可不是什么远方的边地，它归属[[link:the-border-that-stuck-1335]]波希米亚王冠[[/link]]已经四百年了。1741年4月10日，两军在莫尔维茨的雪地里相遇。奥地利骑兵把普鲁士骑兵冲得七零八落，什未林元帅劝国王趁早离开；腓特烈骑马消失在暮色里，到了奥波莱，还被城门后的奥地利骠骑兵开枪赶走。可普鲁士步兵是他父亲“士兵王”操练了二十年的兵，用的是铁通条，奥地利人还在用木头的。他们稳住阵脚，放枪比对面快得多，什未林领着他们往前一压，奥地利人就退了。国王第二天早上才知道自己打赢了。多年以后，他写道：\n\n[[quote:0]]\n\n仗不算大，说明的问题却不小。[[b]]奥地利是打得败的，于是，所有在国事诏书上签过字的人，都开始打起了算盘。[[/b]]\n\n其实，这笔账不少人早就算过了。法国和哈布斯堡家斗了两百年，[[link:cardinal-against-cardinal-1636]]三十年战争[[/link]]里甚至站到新教一边去打皇帝。西班牙从[[link:what-was-the-spanish-succession-war-1701]]1700年[[/link]]起由路易十四的孙子当国王，成了波旁家的另一支；1714年，它在意大利和尼德兰的领地大多归了维也纳，王后伊丽莎白·法尔内塞一心想给几个小儿子在意大利各挣一块公国。巴伐利亚想要皇冠。萨克森想在本国和它的波兰王国之间打通一条走廊。普鲁士的领土东一块西一块，正缺一块整的。\n\n而哈布斯堡家的江山，是[[link:an-emperor-collecting-signatures-1720]]靠一代代联姻[[/link]]拼起来的：奥地利、波希米亚、匈牙利，再加上尼德兰和意大利零零散散的领地，各有各的议会，各有各的规矩。纸面上有十五万多大军，真能拉上战场的远没有这么多。看上去家大业大，其实外强中干。[[b]]遗嘱的官司只是个借口，大家等的，是一个瓜分家产的机会。[[/b]]\n\n当然，也不是人人都急着动手。法国的首席大臣弗勒里枢机主教年近九旬，不想打仗。可宫廷里的主战派占了上风，领头的是贝勒-伊勒元帅。他一个宫廷接一个宫廷地跑，到秋天，同盟凑齐了：法国、巴伐利亚、萨克森、西班牙、普鲁士。纸面上，哈布斯堡的家业已经分好了：巴伐利亚拿波希米亚、上奥地利和皇冠，萨克森拿摩拉维亚，普鲁士留着西里西亚。\n\n女王只好去找匈牙利人。9月11日，她一身丧服，站在普雷斯堡城堡的议会面前，用拉丁语说：\n\n[[quote:1]]\n\n贵族们齐声高呼：愿为我们的“国王”献出生命和鲜血。她高举婴儿约瑟夫的那一幕，是后来画出来的；贵族们也先让她确认了自己的免税特权。不过，兵是真的来了。\n\n这些兵很快就要派上用场了。这时，巴伐利亚的卡尔·阿尔布雷希特已经带着法军，顺着多瑙河朝维也纳杀来。",
+      "de": "Friedrich hatte darauf gewettet, dass die junge Königin nachgeben würde. Sie tat es nicht. Über den Winter kratzte Österreich ein Heer zusammen, und am 13. März 1741 brachte Maria Theresia endlich einen Sohn zur Welt, Joseph.\n\nSchlesien war keine ferne Provinz: Es hatte vierhundert Jahre lang [[link:the-border-that-stuck-1335]]zur böhmischen Krone[[/link]] gehört. Am 10. April 1741 trafen die beiden Heere bei Mollwitz im Schnee aufeinander. Die österreichische Reiterei fegte die preußische vom Feld, und Feldmarschall Schwerin überredete den König, zu gehen, solange er noch konnte; Friedrich ritt in die Dämmerung davon, und bei Oppeln schossen österreichische Husaren durch das Stadttor auf ihn. Doch die preußische Infanterie war zwanzig Jahre lang von seinem Vater, dem „Soldatenkönig“, gedrillt worden und lud mit eisernen Ladestöcken, während die Österreicher noch hölzerne benutzten. Sie hielt ihre Linien und feuerte schneller, als der Feind antworten konnte, und als Schwerin sie vorführte, wichen die Österreicher. Der König erfuhr am nächsten Morgen, dass er gewonnen hatte. Jahre später schrieb er:\n\n[[quote:0]]\n\nEs war keine große Schlacht, aber sie zeigte etwas. [[b]]Österreich war zu schlagen, und jeder, der die Pragmatische Sanktion unterschrieben hatte, fing an zu rechnen.[[/b]]\n\nViele hatten die Rechnung längst angestellt. Frankreich kämpfte seit zweihundert Jahren gegen die Habsburger; im [[link:cardinal-against-cardinal-1636]]Dreißigjährigen Krieg[[/link]] hatte es sich sogar auf die Seite der Protestanten gegen den Kaiser gestellt. Spanien hatte seit [[link:what-was-the-spanish-succession-war-1701]]1700[[/link]] einen bourbonischen König, einen Enkel Ludwigs XIV., und 1714 war der größte Teil seiner Länder in Italien und den Niederlanden an Wien gegangen; Königin Elisabeth Farnese wollte italienische Herzogtümer für ihre jüngeren Söhne. Bayern wollte die Kaiserkrone. Sachsen wollte einen Landkorridor zwischen sich und seinem polnischen Königreich. Preußens Gebiete lagen verstreut über die Karte, und es brauchte ein zusammenhängendes Stück.\n\nDas habsburgische Erbe selbst war [[link:an-emperor-collecting-signatures-1720]]durch Heiraten[[/link]] zusammengefügt worden, Generation um Generation: Österreich, Böhmen, Ungarn und verstreute Länder in den Niederlanden und in Italien, jedes mit eigenem Landtag und eigenen Regeln. Auf dem Papier zählte das Heer über 150.000 Mann; ins Feld ziehen konnten weit weniger. Es sah gewaltig aus und war innen hohl. [[b]]Der Streit um das Testament war nur ein Vorwand; worauf alle warteten, war die Gelegenheit, den Nachlass aufzuteilen.[[/b]]\n\nNicht jeder hatte es eilig. Frankreichs leitender Minister, Kardinal Fleury, war fast neunzig und wollte keinen Krieg. Doch die Kriegspartei am Hof setzte sich durch, angeführt von Marschall Belle-Isle, der von Hof zu Hof reiste, und im Herbst stand die Koalition: Frankreich, Bayern, Sachsen, Spanien und Preußen. Auf dem Papier waren die habsburgischen Länder schon verteilt. Bayern sollte Böhmen, Oberösterreich und die Kaiserkrone bekommen; Sachsen Mähren; Preußen sollte Schlesien behalten.\n\nAlso wandte sich die Königin an die Ungarn. Am 11. September trat sie in Trauerkleidung im Pressburger Schloss vor ihren Landtag und sprach auf Lateinisch zu ihnen:\n\n[[quote:1]]\n\nDie Adligen antworteten mit einem Ruf: ihr Leben und Blut für ihren „König“. Das Bild, wie sie den kleinen Joseph hochhält, wurde erst später gemalt, und die Adligen ließen sich zuerst ihre Steuerfreiheit bestätigen. Aber die Truppen kamen.\n\nMan würde sie brauchen. Inzwischen zogen Karl Albrecht von Bayern und ein französisches Heer schon die Donau hinab, auf Wien zu."
     },
     "quotes": [
       {
         "text": {
           "en": "The contest between General Neipperg and myself seemed to be which should commit the most faults. Mollwitz was the school of the king and his troops. That prince reflected profoundly upon all the faults and errors he had fallen into, and tried to correct them for the future.",
           "cz": "Zdálo se, že generál Neipperg a já soupeříme o to, kdo nadělá víc chyb. Molvice byly školou krále i jeho vojska. Ten panovník hluboce přemýšlel o všech chybách a omylech, jichž se dopustil, a snažil se je napříště napravit.",
-          "zh": "我和奈佩格将军之间，像是在比谁犯的错更多。莫尔维茨是国王和他的军队的学校。这位君主把自己犯过的种种错误都仔细反省了一遍，努力在以后改正。"
+          "zh": "我和奈佩格将军之间，像是在比谁犯的错更多。莫尔维茨是国王和他的军队的学校。这位君主把自己犯过的种种错误都仔细反省了一遍，努力在以后改正。",
+          "de": "Zwischen General Neipperg und mir schien es nur darum zu gehen, wer die meisten Fehler machen würde. Mollwitz war die Schule des Königs und seiner Truppen. Dieser Fürst dachte gründlich über alle Fehler und Irrtümer nach, in die er verfallen war, und bemühte sich, sie für die Zukunft zu verbessern."
         },
         "attribution": {
           "en": "Frederick II of Prussia, History of My Own Times (translated)",
           "cz": "Fridrich II. Pruský, Dějiny mé doby (v překladu)",
-          "zh": "普鲁士国王腓特烈二世，《我的时代史》（转译）"
+          "zh": "普鲁士国王腓特烈二世，《我的时代史》（转译）",
+          "de": "Friedrich II. von Preußen, Geschichte meiner Zeit (aus dem Französischen übersetzt)"
         }
       },
       {
         "text": {
           "en": "The very existence of the kingdom of Hungary, of our own person, of our children and of our crown is now at stake. Forsaken by all, our sole resource is the fidelity, arms and long-tried valour of the Hungarians.",
           "cz": "Jde nyní o samu existenci Uherského království, o naši osobu, o naše děti i o naši korunu. Opuštěni všemi spoléháme jedině na věrnost, zbraně a dávno osvědčenou statečnost Uhrů.",
-          "zh": "匈牙利王国的存亡，我本人、我的孩子和我的王冠的存亡，如今都系于此刻。我已被所有人抛弃，唯一能依靠的，就是匈牙利人的忠诚、武器和久经考验的勇气。"
+          "zh": "匈牙利王国的存亡，我本人、我的孩子和我的王冠的存亡，如今都系于此刻。我已被所有人抛弃，唯一能依靠的，就是匈牙利人的忠诚、武器和久经考验的勇气。",
+          "de": "Es geht jetzt um den Bestand des Königreichs Ungarn, um unsere eigene Person, um unsere Kinder und um unsere Krone. Von allen verlassen, bleibt uns als einzige Zuflucht die Treue, die Waffen und die altbewährte Tapferkeit der Ungarn."
         },
         "attribution": {
           "en": "Maria Theresa to the Hungarian diet, Pressburg, 11 September 1741, as traditionally recorded (translated from the Latin)",
           "cz": "Marie Terezie k uherskému sněmu, Prešpurk, 11. září 1741, v tradovaném znění (přeloženo z latiny)",
-          "zh": "玛丽亚·特蕾莎对匈牙利议会的讲话，普雷斯堡，1741年9月11日，据流传的文本（译自拉丁语）"
+          "zh": "玛丽亚·特蕾莎对匈牙利议会的讲话，普雷斯堡，1741年9月11日，据流传的文本（译自拉丁语）",
+          "de": "Maria Theresia vor dem ungarischen Landtag, Pressburg, 11. September 1741, nach der überlieferten Fassung (aus dem Lateinischen übersetzt)"
         }
       }
     ],
@@ -37561,12 +37959,14 @@ export const historyEvents = [
       {
         "en": "An allegory: in a French salon, the envoys of the powers help themselves to a great cake iced with the Habsburg double-headed eagle. Marshal Belle-Isle serves it out like a head waiter while old Cardinal Fleury tugs at his coat to stop him; the Spaniard stretches for the far end of the cake, the Saxon cuts himself a long thin strip, and Frederick II, boots up on a chair, is already eating his piece. On the wall, Maria Theresa's portrait glares down at them.",
         "cz": "Alegorie: ve francouzském salonu si vyslanci mocností berou z velkého dortu zdobeného habsburskou dvouhlavou orlicí. Maršál Belle-Isle ho rozděluje jako vrchní číšník, zatímco starý kardinál Fleury ho tahá za kabát, aby ho zastavil; Španěl se natahuje pro vzdálený konec dortu, Sas si ukrajuje dlouhý tenký pruh a Fridrich II. s nohama na židli už ten svůj kus jí. Ze zdi na ně zlostně shlíží portrét Marie Terezie.",
-        "zh": "寓意画：一间法式客厅里，各国代表围着一个画着哈布斯堡双头鹰的大蛋糕各取一块。法国元帅贝勒-伊勒像领班一样分蛋糕，年迈的弗勒里枢机主教拽着他的衣角想拦，西班牙人伸长了手去够蛋糕最远的一头，萨克森人细细切下一长条，腓特烈二世早已翘着脚吃上了自己那块；墙上，玛丽亚·特蕾莎的肖像怒目而视。"
+        "zh": "寓意画：一间法式客厅里，各国代表围着一个画着哈布斯堡双头鹰的大蛋糕各取一块。法国元帅贝勒-伊勒像领班一样分蛋糕，年迈的弗勒里枢机主教拽着他的衣角想拦，西班牙人伸长了手去够蛋糕最远的一头，萨克森人细细切下一长条，腓特烈二世早已翘着脚吃上了自己那块；墙上，玛丽亚·特蕾莎的肖像怒目而视。",
+        "de": "Eine Allegorie: In einem französischen Salon bedienen sich die Gesandten der Mächte an einer großen Torte, die mit dem habsburgischen Doppeladler verziert ist. Marschall Belle-Isle teilt sie aus wie ein Oberkellner, während der alte Kardinal Fleury ihn am Rock zieht, um ihn aufzuhalten; der Spanier streckt sich nach dem fernen Ende der Torte, der Sachse schneidet sich einen langen, schmalen Streifen ab, und Friedrich II., die Stiefel auf einem Stuhl, isst schon sein Stück. An der Wand funkelt Maria Theresias Porträt auf sie herab."
       },
       {
         "en": "Mollwitz, 10 April 1741: Frederick II sits on his white horse on a snowy rise, watching his cavalry being scattered by the Austrians; further off his infantry fires in a long line, and Field Marshal Schwerin raises his sword before it on a brown horse. Soon afterwards the king was persuaded to leave the field.",
         "cz": "Molvice, 10. dubna 1741: Fridrich II. sedí na bílém koni na zasněženém pahorku a dívá se, jak Rakušané rozprášili jeho jízdu; o kus dál pálí jeho pěchota v dlouhé řadě a polní maršál Schwerin před ní na hnědém koni zvedá kord. Krátce nato krále přemluvili, aby bojiště opustil.",
-        "zh": "1741年4月10日，莫尔维茨：腓特烈二世立马在雪坡上，望着普鲁士骑兵被奥地利人冲散；远处，他的步兵排成一线开火，什未林元帅骑着枣红马在阵前举剑。不久，国王就被劝离了战场。"
+        "zh": "1741年4月10日，莫尔维茨：腓特烈二世立马在雪坡上，望着普鲁士骑兵被奥地利人冲散；远处，他的步兵排成一线开火，什未林元帅骑着枣红马在阵前举剑。不久，国王就被劝离了战场。",
+        "de": "Mollwitz, 10. April 1741: Friedrich II. sitzt auf seinem Schimmel auf einer verschneiten Anhöhe und sieht zu, wie die Österreicher seine Reiterei zersprengen; weiter weg feuert seine Infanterie in einer langen Linie, und Feldmarschall Schwerin erhebt vor ihr auf einem Braunen den Degen. Bald darauf ließ sich der König überreden, das Feld zu verlassen."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Mollwitz"
@@ -37586,34 +37986,40 @@ export const historyEvents = [
     "year": {
       "en": "1741",
       "cz": "1741",
-      "zh": "1741年"
+      "zh": "1741年",
+      "de": "1741"
     },
     "title": {
       "en": "All Roads Lead to Prague",
       "cz": "Všechny cesty vedou do Prahy",
-      "zh": "条条大路通布拉格"
+      "zh": "条条大路通布拉格",
+      "de": "Alle Wege führen nach Prag"
     },
     "hookLine": {
       "en": "Vienna was two days away and nearly defenceless. The elector of Bavaria turned his army toward Prague instead.",
       "cz": "Vídeň byla dva dny pochodu daleko a skoro bez obrany. Bavorský kurfiřt přesto obrátil vojsko k Praze.",
-      "zh": "维也纳近在咫尺，几乎无兵可守。巴伐利亚选帝侯却调转马头，奔布拉格而去。"
+      "zh": "维也纳近在咫尺，几乎无兵可守。巴伐利亚选帝侯却调转马头，奔布拉格而去。",
+      "de": "Wien lag zwei Tagesmärsche entfernt und war fast schutzlos. Der Kurfürst von Bayern wandte sein Heer stattdessen nach Prag."
     },
     "summary": {
       "en": "In September 1741 Charles Albert of Bavaria and his French army took Linz. Vienna was only two days' march away, with hardly any troops left to defend it. Then he turned north, to Bohemia.\n\nWhy leave Vienna standing and go for Bohemia? Spread out a map of Europe and the answer is plain. Bohemia lies between Austria and Silesia, which Prussia had already taken, and Saxony is just over its northern mountains. Take it, and the allies would join up into one front, and Vienna would be cut off from the north. So Bohemia naturally became the place every army was heading for. And not just this time: over the next hundred years and more, Austria and Prussia would meet here in battle again and again.\n\nThe French, too, wanted it that way, and if Charles Albert did not take Prague, the Saxons might take it first. Not everyone thought it wise. Frederick, watching from Silesia, called it a blunder. Years later he wrote:\n\n[[quote:0]]\n\nFrederick was hardly a neutral judge. On 9 October, at the castle of Klein-Schnellendorf, he had quietly agreed with the Austrians that for the rest of the year he would only pretend to fight. Nothing was put on paper. The Austrian army in Silesia was free to march to Bohemia, and Francis Stephen took command.\n\nPrague had been mending its walls since spring. Its commander, Count Ogilvy, had 2,300 soldiers, most of them raw recruits. Some five thousand burghers and students made up the rest, as their forebears had [[link:holding-the-bridge-1648]]in 1648[[/link]].\n\nIn November the armies came from every side. The French and Bavarians marched up through České Budějovice and Písek and on 17 November camped at Zbraslav, just upriver from the city; a second column came by way of Beroun. That same day the Saxons reached Tursko, north of Prague. Their commander, Count Rutowski, and the best general in the French camp, Maurice de Saxe, were half-brothers, two of the many sons of Augustus the Strong. Two days later Charles Albert himself arrived.\n\nOgilvy was called on to surrender and took no notice. Behind the besiegers, Francis Stephen's army was hurrying up from the Sázava. [[b]]In front of the allies stood Prague's walls, behind them a relief army, and there was no time for a proper siege.[[/b]]",
       "cz": "V září 1741 obsadil Karel Albrecht Bavorský se svým francouzským vojskem Linec. Do Vídně to byly jen dva dny pochodu a bránit ji nemělo skoro kdo. Pak ale zahnul na sever, do Čech.\n\nProč nechat Vídeň být a táhnout do Čech? Stačí rozložit mapu Evropy a odpověď je nasnadě. Čechy leží mezi Rakouskem a Slezskem, které už zabralo Prusko, a hned za jejich severními horami začíná Sasko. Kdo je vezme, spojí spojence v jednu frontu a odřízne Vídeň od severu. A tak se Čechy samozřejmě staly místem, kam mířila všechna vojska. A nejen tentokrát: v příštích sto letech a víc se tu Rakousko s Pruskem utká znovu a znovu.\n\nFrancouzi to tak chtěli taky, a kdyby Prahu nevzal Karel Albrecht, mohli ho předběhnout Sasové. Ne každý to ale považoval za moudré. Fridrich, který to sledoval ze Slezska, v tom viděl chybu. O léta později napsal:\n\n[[quote:0]]\n\nFridrich ovšem nebyl nestranný soudce. Devátého října se na zámku Klein-Schnellendorf s Rakušany potichu dohodl, že do konce roku bude bojovat jen naoko. Na papír se nic nedalo. Rakouské vojsko ze Slezska mohlo vyrazit do Čech a velení převzal František Štěpán.\n\nPraha opravovala hradby už od jara. Její velitel hrabě Ogilvy měl 2 300 vojáků, většinou nevycvičených rekrutů. Zbytek tvořilo nějakých pět tisíc měšťanů a studentů, jako kdysi jejich předchůdci [[link:holding-the-bridge-1648]]v roce 1648[[/link]].\n\nV listopadu přitáhla vojska ze všech stran. Francouzi s Bavory šli přes České Budějovice a Písek a 17. listopadu se utábořili u Zbraslavi, kousek proti proudu od města; druhý sbor přišel přes Beroun. Téhož dne dorazili Sasové k Tursku, severně od Prahy. Jejich velitel hrabě Rutowski a nejlepší generál ve francouzském táboře Mořic Saský byli nevlastní bratři, dva z mnoha synů Augusta Silného. O dva dny později přijel sám Karel Albrecht.\n\nVýzvu ke kapitulaci Ogilvy přešel bez povšimnutí. Za zády obléhatelů zatím spěchalo od Sázavy vojsko Františka Štěpána. [[b]]Před spojenci stály pražské hradby, za nimi armáda na pomoc městu, a na řádné obléhání nebyl čas.[[/b]]",
-      "zh": "1741年9月，巴伐利亚的卡尔·阿尔布雷希特带着法军拿下了林茨。离维也纳只剩两天的路，城里几乎没兵可守。可他却掉头向北，去了波希米亚。\n\n放着近在眼前的维也纳不打，为什么要去波希米亚？摊开欧洲地图就明白了：波希米亚夹在奥地利和西里西亚之间，而西里西亚已经落进了普鲁士手里，北边翻过山就是萨克森。拿下它，联军就能连成一片，维也纳和北边的联系也被切断了。于是，波希米亚理所当然地成了各路大军的必争之地。不只是这一回：往后的一百多年里，奥地利和普鲁士还会一次又一次在这里交手。\n\n法国人也想要卡尔·阿尔布雷希特这么走；何况他要是不去拿布拉格，萨克森人可能就先拿了。不过，并不是人人都觉得这步棋走得高明。在西里西亚冷眼旁观的腓特烈，就认为这是个大错。多年以后，他写道：\n\n[[quote:0]]\n\n不过，腓特烈这个裁判可算不上公道。10月9日，在小施内伦多夫城堡，他刚和奥地利人悄悄说定：今年剩下的日子，他只装装样子打仗。什么都没写在纸上。西里西亚的奥地利军队腾出手来，开往波希米亚，由弗朗茨·斯特凡统领。\n\n布拉格从春天起就在修城墙。守城的奥吉尔维伯爵手下只有两千三百名士兵，大多是刚招来的新兵；剩下的五千来人，是市民和学生，就像[[link:holding-the-bridge-1648]]1648年[[/link]]他们的前辈那样。\n\n11月，各路大军从四面八方开来。法军和巴伐利亚军经捷克布杰约维采、皮塞克北上，11月17日在城南不远的兹布拉斯拉夫扎营；另一路经贝隆而来。同一天，萨克森军到了布拉格以北的图尔斯科。萨克森军的统帅鲁托夫斯基伯爵，和法军里最能打的将领萨克森的莫里斯，是同父异母的兄弟，都是“强力王”奥古斯特众多儿子中的两个。两天后，卡尔·阿尔布雷希特本人也到了。\n\n联军要求开城投降，奥吉尔维没有理会。联军背后，弗朗茨·斯特凡的军队正从萨扎瓦河一带赶来。[[b]]前面是布拉格的城墙，后面是赶来解围的大军，联军没有时间慢慢围城了。[[/b]]"
+      "zh": "1741年9月，巴伐利亚的卡尔·阿尔布雷希特带着法军拿下了林茨。离维也纳只剩两天的路，城里几乎没兵可守。可他却掉头向北，去了波希米亚。\n\n放着近在眼前的维也纳不打，为什么要去波希米亚？摊开欧洲地图就明白了：波希米亚夹在奥地利和西里西亚之间，而西里西亚已经落进了普鲁士手里，北边翻过山就是萨克森。拿下它，联军就能连成一片，维也纳和北边的联系也被切断了。于是，波希米亚理所当然地成了各路大军的必争之地。不只是这一回：往后的一百多年里，奥地利和普鲁士还会一次又一次在这里交手。\n\n法国人也想要卡尔·阿尔布雷希特这么走；何况他要是不去拿布拉格，萨克森人可能就先拿了。不过，并不是人人都觉得这步棋走得高明。在西里西亚冷眼旁观的腓特烈，就认为这是个大错。多年以后，他写道：\n\n[[quote:0]]\n\n不过，腓特烈这个裁判可算不上公道。10月9日，在小施内伦多夫城堡，他刚和奥地利人悄悄说定：今年剩下的日子，他只装装样子打仗。什么都没写在纸上。西里西亚的奥地利军队腾出手来，开往波希米亚，由弗朗茨·斯特凡统领。\n\n布拉格从春天起就在修城墙。守城的奥吉尔维伯爵手下只有两千三百名士兵，大多是刚招来的新兵；剩下的五千来人，是市民和学生，就像[[link:holding-the-bridge-1648]]1648年[[/link]]他们的前辈那样。\n\n11月，各路大军从四面八方开来。法军和巴伐利亚军经捷克布杰约维采、皮塞克北上，11月17日在城南不远的兹布拉斯拉夫扎营；另一路经贝隆而来。同一天，萨克森军到了布拉格以北的图尔斯科。萨克森军的统帅鲁托夫斯基伯爵，和法军里最能打的将领萨克森的莫里斯，是同父异母的兄弟，都是“强力王”奥古斯特众多儿子中的两个。两天后，卡尔·阿尔布雷希特本人也到了。\n\n联军要求开城投降，奥吉尔维没有理会。联军背后，弗朗茨·斯特凡的军队正从萨扎瓦河一带赶来。[[b]]前面是布拉格的城墙，后面是赶来解围的大军，联军没有时间慢慢围城了。[[/b]]",
+      "de": "Im September 1741 nahmen Karl Albrecht von Bayern und sein französisches Heer Linz ein. Wien war nur zwei Tagesmärsche entfernt, kaum noch Truppen zu seiner Verteidigung. Dann wandte er sich nach Norden, nach Böhmen.\n\nWarum Wien stehen lassen und auf Böhmen losgehen? Breitet man eine Karte Europas aus, liegt die Antwort auf der Hand. Böhmen liegt zwischen Österreich und Schlesien, das Preußen schon genommen hatte, und Sachsen liegt gleich hinter seinen nördlichen Bergen. Wer es nahm, verband die Verbündeten zu einer einzigen Front und schnitt Wien vom Norden ab. So wurde Böhmen ganz von selbst der Ort, auf den jedes Heer zumarschierte. Und nicht nur diesmal: In den nächsten hundert Jahren und mehr sollten Österreich und Preußen hier immer wieder in der Schlacht aufeinandertreffen.\n\nAuch die Franzosen wollten es so, und nahm Karl Albrecht Prag nicht, nahmen es womöglich die Sachsen zuerst. Nicht jeder hielt das für klug. Friedrich, der von Schlesien aus zusah, nannte es einen groben Fehler. Jahre später schrieb er:\n\n[[quote:0]]\n\nFriedrich war kaum ein unparteiischer Richter. Am 9. Oktober hatte er auf Schloss Klein-Schnellendorf mit den Österreichern still vereinbart, für den Rest des Jahres nur zum Schein zu kämpfen. Schriftlich wurde nichts festgehalten. Das österreichische Heer in Schlesien konnte nach Böhmen marschieren, und Franz Stephan übernahm den Befehl.\n\nPrag hatte seit dem Frühjahr seine Mauern ausgebessert. Sein Kommandant, Graf Ogilvy, hatte 2.300 Soldaten, die meisten frische Rekruten. Den Rest stellten rund fünftausend Bürger und Studenten, wie ihre Vorfahren [[link:holding-the-bridge-1648]]1648[[/link]].\n\nIm November kamen die Heere von allen Seiten. Die Franzosen und Bayern zogen über České Budějovice und Písek heran und lagerten am 17. November in Zbraslav, gleich flussaufwärts der Stadt; eine zweite Kolonne kam über Beroun. Am selben Tag erreichten die Sachsen Tursko nördlich von Prag. Ihr Befehlshaber, Graf Rutowski, und der beste General im französischen Lager, Moritz von Sachsen, waren Halbbrüder, zwei der vielen Söhne Augusts des Starken. Zwei Tage später kam Karl Albrecht selbst.\n\nOgilvy wurde zur Übergabe aufgefordert und beachtete es nicht. Hinter den Belagerern eilte Franz Stephans Heer von der Sázava heran. [[b]]Vor den Verbündeten standen Prags Mauern, hinter ihnen ein Entsatzheer, und für eine ordentliche Belagerung war keine Zeit.[[/b]]"
     },
     "quotes": [
       {
         "text": {
           "en": "While all these negotiations went on, the war had changed its ground: it seemed as if all the armies had arranged to meet in Bohemia. The Elector of Bavaria had been two marches from Vienna; had he advanced, he would have stood at the gates of that capital, which, stripped of troops, would have surrendered without much resistance. The Elector feared that the Saxons would keep Bohemia once they had conquered it, and he turned away from Vienna, which was at its last gasp, to invade Bohemia. This capital mistake was the cause of all the misfortunes that later fell upon the house of Bavaria.",
           "cz": "Zatímco se vedla všechna ta jednání, válka změnila dějiště: zdálo se, jako by si všechna vojska dala dostaveníčko v Čechách. Bavorský kurfiřt byl dva pochody od Vídně; kdyby postoupil dál, stál by před branami hlavního města, které by se bez vojska vzdalo bez většího odporu. Kurfiřt se ale bál, že by si Sasové Čechy po dobytí nechali, a tak se obrátil zády k Vídni, která byla v koncích, a vtrhl do Čech. Tahle zásadní chyba byla příčinou všech neštěstí, která později postihla bavorský rod.",
-          "zh": "就在这些谈判进行的时候，战争换了地方：看起来，所有的军队好像约好了在波希米亚碰头。巴伐利亚选帝侯离维也纳只有两天的行程，再往前走，就到了这座都城的门口；城里没有守军，用不着怎么抵抗就会投降。可选帝侯担心萨克森人打下波希米亚以后就赖着不走，于是他丢下已经奄奄一息的维也纳，转头去打波希米亚。这个致命的错误，是后来降临到巴伐利亚家族头上的一切不幸的根源。"
+          "zh": "就在这些谈判进行的时候，战争换了地方：看起来，所有的军队好像约好了在波希米亚碰头。巴伐利亚选帝侯离维也纳只有两天的行程，再往前走，就到了这座都城的门口；城里没有守军，用不着怎么抵抗就会投降。可选帝侯担心萨克森人打下波希米亚以后就赖着不走，于是他丢下已经奄奄一息的维也纳，转头去打波希米亚。这个致命的错误，是后来降临到巴伐利亚家族头上的一切不幸的根源。",
+          "de": "Während all diese Verhandlungen liefen, hatte der Krieg seinen Schauplatz gewechselt: Es schien, als hätten sich alle Heere in Böhmen verabredet. Der Kurfürst von Bayern war zwei Märsche von Wien entfernt gewesen; wäre er vorgerückt, hätte er vor den Toren dieser Hauptstadt gestanden, die, von Truppen entblößt, sich ohne viel Widerstand ergeben hätte. Der Kurfürst fürchtete, die Sachsen würden Böhmen behalten, wenn sie es erobert hätten, und wandte sich von Wien ab, das in den letzten Zügen lag, um in Böhmen einzufallen. Dieser Hauptfehler war die Ursache all des Unglücks, das später über das Haus Bayern kam."
         },
         "attribution": {
           "en": "Frederick II of Prussia, History of My Own Times, 1746 draft (translated)",
           "cz": "Fridrich II. Pruský, Dějiny mé doby, verze z roku 1746 (v překladu)",
-          "zh": "普鲁士国王腓特烈二世，《我的时代史》1746年稿（转译）"
+          "zh": "普鲁士国王腓特烈二世，《我的时代史》1746年稿（转译）",
+          "de": "Friedrich II. von Preußen, Geschichte meiner Zeit, Fassung von 1746 (aus dem Französischen übersetzt)"
         }
       }
     ],
@@ -37623,7 +38029,8 @@ export const historyEvents = [
         "relation": {
           "en": "Part of the Baroque walls Prague had been patching since the spring of 1741",
           "cz": "Část barokních hradeb, které Praha od jara 1741 spravovala",
-          "zh": "布拉格从1741年春天起赶修的巴洛克城墙的一段"
+          "zh": "布拉格从1741年春天起赶修的巴洛克城墙的一段",
+          "de": "Ein Teil der Barockmauern, die Prag seit dem Frühjahr 1741 ausgebessert hatte"
         }
       },
       {
@@ -37631,7 +38038,8 @@ export const historyEvents = [
         "relation": {
           "en": "The French and Bavarians camped at Zbraslav on 17 November 1741",
           "cz": "U Zbraslavi se 17. listopadu 1741 utábořili Francouzi a Bavoři",
-          "zh": "1741年11月17日，法军和巴伐利亚军在兹布拉斯拉夫扎营"
+          "zh": "1741年11月17日，法军和巴伐利亚军在兹布拉斯拉夫扎营",
+          "de": "Die Franzosen und Bayern lagerten am 17. November 1741 in Zbraslav"
         }
       },
       {
@@ -37639,7 +38047,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Franco-Bavarian army's road to Prague ran through here",
           "cz": "Tudy vedla cesta francouzsko-bavorského vojska k Praze",
-          "zh": "法巴联军去布拉格的路经过这里"
+          "zh": "法巴联军去布拉格的路经过这里",
+          "de": "Der Weg des französisch-bayerischen Heeres nach Prag führte hier durch"
         }
       },
       {
@@ -37647,7 +38056,8 @@ export const historyEvents = [
         "relation": {
           "en": "The next stop on the march north to Prague",
           "cz": "Další zastávka na pochodu na sever k Praze",
-          "zh": "北上布拉格途中的下一站"
+          "zh": "北上布拉格途中的下一站",
+          "de": "Die nächste Station auf dem Marsch nach Norden, nach Prag"
         }
       },
       {
@@ -37655,7 +38065,8 @@ export const historyEvents = [
         "relation": {
           "en": "A second Franco-Bavarian column reached Prague by way of Beroun",
           "cz": "Druhý francouzsko-bavorský sbor dorazil k Praze přes Beroun",
-          "zh": "法巴联军的另一路经贝隆开到布拉格"
+          "zh": "法巴联军的另一路经贝隆开到布拉格",
+          "de": "Eine zweite französisch-bayerische Kolonne erreichte Prag über Beroun"
         }
       }
     ],
@@ -37666,7 +38077,8 @@ export const historyEvents = [
       {
         "en": "Bohemia, November 1741: French, Bavarian and Saxon columns pour along the muddy roads toward Prague, a grey outline in the mist on the horizon, past burning farms. Far off on a ridge to the right, a small group of Prussian horsemen sits still and watches.",
         "cz": "Čechy, listopad 1741: francouzské, bavorské a saské kolony se valí po rozbahněných cestách kolem hořících statků k Praze, šedé siluetě v mlze na obzoru. Daleko vpravo na hřebeni stojí nehnutě hlouček pruských jezdců a přihlíží.",
-        "zh": "1741年11月，波希米亚：法国、巴伐利亚和萨克森的纵队踏着泥泞的大路，经过燃烧的农庄，涌向地平线上雾中灰蒙蒙的布拉格。右边远处的山脊上，一小队普鲁士骑兵勒马不动，在一旁观望。"
+        "zh": "1741年11月，波希米亚：法国、巴伐利亚和萨克森的纵队踏着泥泞的大路，经过燃烧的农庄，涌向地平线上雾中灰蒙蒙的布拉格。右边远处的山脊上，一小队普鲁士骑兵勒马不动，在一旁观望。",
+        "de": "Böhmen, November 1741: Französische, bayerische und sächsische Kolonnen strömen auf schlammigen Straßen an brennenden Höfen vorbei auf Prag zu, einen grauen Umriss im Nebel am Horizont. Weit rechts auf einem Höhenzug sitzt ein kleiner Trupp preußischer Reiter reglos da und sieht zu."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_VII,_Holy_Roman_Emperor"
@@ -37690,58 +38102,68 @@ export const historyEvents = [
     "year": {
       "en": "1741",
       "cz": "1741",
-      "zh": "1741年"
+      "zh": "1741年",
+      "de": "1741"
     },
     "title": {
       "en": "Taken in a Night",
       "cz": "Dobyta za jedinou noc",
-      "zh": "一夜易手"
+      "zh": "一夜易手",
+      "de": "In einer Nacht genommen"
     },
     "hookLine": {
       "en": "Prague spent two months getting ready for a siege. It was over before dawn.",
       "cz": "Praha se dva měsíce chystala na obléhání. Do svítání bylo po všem.",
-      "zh": "布拉格为守城准备了两个月，结果天还没亮，一切就结束了。"
+      "zh": "布拉格为守城准备了两个月，结果天还没亮，一切就结束了。",
+      "de": "Prag bereitete sich zwei Monate lang auf eine Belagerung vor. Vor Tagesanbruch war sie vorbei."
     },
     "summary": {
       "en": "From mid-September the royal governors had ordered everyone in Prague to help with the walls. In early November the gates were shut, all but three of them bricked up, and the burghers took their places on the ramparts. The Old Town burgher František Václav Felíř wrote in his annals:\n\n[[quote:0]]\n\nOn 14 November the first Bavarian horsemen appeared on White Mountain. Soon afterwards two envoys were led blindfold to Count Ogilvy. They were very polite and asked only to be let through the city. Ogilvy refused: he had his orders, and he meant to stay loyal to his queen. Twice more they came, now asking for the city itself, and twice more he said no. Charles Albert waited in the monastery at Zbraslav. On 25 November he ordered the assault.\n\nIt began soon after midnight. Guns opened up on the Strahov Gate in the west, a feint, and cannonballs flew as far as the Old Town, landing at the Crusaders' monastery by Charles Bridge and at St Anne's. In the north the Saxons stormed the gate below Hradčany. Another Saxon column simply waded into the New Town along the river by the mills: the Vltava was unusually low that autumn.\n\nThe real blow fell in the east, at the New Gate. French grenadiers climbed the wall on ladders taken from the gallows, which, Felíř noted with some satisfaction, \"served to their greater shame\". The French later told how Colonel Chevert had briefed the sergeant who went up first: the sentry will call out, you will not answer, he will fire and miss, and you will kill him.\n\nThe New Gate was held by Old Town burghers, not soldiers. A parish priest north of the city grumbled that they had \"eaten and drunk and cared nothing for the defence\". The gate was opened and Maurice de Saxe's cavalry rode in. Students held the Karlov Gate a while longer, but by then it no longer mattered.\n\n[[quote:1]]\n\nOgilvy surrendered in the Lesser Town, and some three thousand of his soldiers were marched off as prisoners to the Old Town Hall. On his order Vyšehrad gave up without a shot. Felíř counted sixteen Old Town burghers dead. In the streets the French were shouting \"Vive le roi!\". [[b]]Prague had prepared for a siege for two months, and it was taken in a single night.[[/b]]\n\nWhat the townspeople feared most did not happen. Charles Albert had strictly forbidden plunder and killing: this was meant to be his kingdom, and the city paid a ransom besides. Felíř was astonished. The priest recorded a few houses by the New Gate looted, and \"plenty of French valets\" taking swords, hats and cloaks off people's backs, but no sack. Many Praguers found the occupiers quite correct, and resented that Vienna had left them to it: Francis Stephen's relief army stood at Poříčí nad Sázavou, a day or two's march away.\n\nAround noon Charles Albert rode into the city and heard mass in St Vitus. The Prague burgher Ignác Gedeon Loth later recalled his welcome:\n\n[[quote:2]]\n\nLoth was being ironic: the whole city stood in silence, and nobody cheered.\n\nCharles Albert had come to Prague for the crown of Bohemia. The crown, however, was no longer in Prague.",
       "cz": "Od poloviny září nařídili královští místodržící všem obyvatelům Prahy, aby pomáhali s hradbami. Začátkem listopadu se brány zavřely, všechny až na tři byly zazděny a měšťané zaujali svá místa na valech. Staroměstský měšťan František Václav Felíř si do letopisu zapsal:\n\n[[quote:0]]\n\nČtrnáctého listopadu se na Bílé hoře objevili první bavorští jezdci. Brzy nato přivedli k hraběti Ogilvymu se zavázanýma očima dva vyslance. Byli velmi zdvořilí a žádali jen o průchod městem. Ogilvy odmítl: měl rozkaz a hodlal zůstat věrný své královně. Přišli ještě dvakrát, to už žádali o vydání města, a dvakrát znovu slyšeli ne. Karel Albrecht čekal ve zbraslavském klášteře. Pětadvacátého listopadu rozkázal útok.\n\nZačal krátce po půlnoci. Děla spustila na Strahovskou bránu na západě, šlo o klamný útok, a koule doletěly až na Staré Město, ke klášteru křižovníků u Karlova mostu i ke svaté Anně. Na severu Sasové zaútočili na bránu pod Hradčany. Další saský sbor prostě přebrodil podél mlýnů do Nového Města: Vltava měla ten podzim neobvykle málo vody.\n\nHlavní úder ale přišel na východě, u Nové brány. Francouzští granátníci vylezli na hradby po žebřících vzatých ze šibenic, což, jak si Felíř s jistým zadostiučiněním poznamenal, „k jich věčí hanbě sloužilo“. Francouzi pak vyprávěli, jak plukovník Chevert poučil seržanta, který lezl první: hlídka zavolá, ty neodpovíš, ona vystřelí a mine, a ty ji zabiješ.\n\nNovou bránu nehájili vojáci, ale staroměstští měšťané. Farář z vesnice severně od Prahy si stěžoval, že „jedli, pili a na obranu nic nedbali“. Brána se otevřela a dovnitř vjela jízda Mořice Saského. Studenti drželi Karlovskou bránu ještě chvíli, ale to už na ničem nezáleželo.\n\n[[quote:1]]\n\nOgilvy se vzdal na Malé Straně a na tři tisíce jeho vojáků odvedli do zajetí na Staroměstskou radnici. Na jeho rozkaz se Vyšehrad vzdal bez jediného výstřelu. Felíř napočítal šestnáct mrtvých staroměstských měšťanů. V ulicích Francouzi provolávali „Vive le roi!“. [[b]]Praha se dva měsíce chystala na obléhání, a dobyta byla za jedinou noc.[[/b]]\n\nToho, čeho se měšťané báli nejvíc, se nedočkali. Karel Albrecht přísně zakázal plenit a zabíjet: tohle mělo být jeho království, a město navíc zaplatilo výpalné. Felíř se nestačil divit. Farář zaznamenal pár vyrabovaných domků u Nové brány a „francouzských komorníků dost“, kteří lidem brali kordy, klobouky a pláště, ale žádné plenění. Mnoho Pražanů shledalo okupanty docela korektními a mrzelo je, že je Vídeň nechala na holičkách: pomocná armáda Františka Štěpána stála u Poříčí nad Sázavou, den dva pochodu daleko.\n\nKolem poledne vjel Karel Albrecht do města a ve Svatém Vítu vyslechl mši. Pražský měšťan Ignác Gedeon Loth později vzpomínal, jak ho Praha přivítala:\n\n[[quote:2]]\n\nLoth to myslel ironicky: celé město mlčelo a nikdo nejásal.\n\nKarel Albrecht přišel do Prahy pro českou korunu. Jenže ta už v Praze nebyla.",
-      "zh": "从9月中旬起，王室总督就命令全城的人都去帮着修城墙。11月初，城门关了，除了三座以外全都用砖封死，市民们登上城墙，各就各位。老城市民弗朗蒂舍克·瓦茨拉夫·费利日在年鉴里写道：\n\n[[quote:0]]\n\n11月14日，第一批巴伐利亚骑兵出现在白山上。不久，两名使者被蒙着眼睛带到奥吉尔维伯爵面前。他们客客气气，只求借道穿城而过。奥吉尔维拒绝了：他有命令在身，要对女王尽忠。使者又来了两次，这回要的是整座城，两次都碰了钉子。卡尔·阿尔布雷希特在兹布拉斯拉夫修道院里等着。11月25日，他下令攻城。\n\n午夜刚过，进攻开始了。西边的大炮轰向斯特拉霍夫门，这是佯攻；炮弹一直飞到老城，落到了查理大桥边的十字骑士团修道院和圣安妮教堂。北边，萨克森人猛攻城堡区下面的城门。另一路萨克森人干脆沿着河边的磨坊蹚水进了新城：那年秋天，伏尔塔瓦河的水位低得出奇。\n\n真正的一击落在东边的新门。法国掷弹兵架着梯子爬上城墙，梯子是从绞刑架上拆下来的。费利日写到这里，颇有几分解气：这正好“叫他们更加丢脸”。后来法国人津津乐道：谢韦尔上校交代第一个往上爬的中士，哨兵会喊口令，你别答话；他会开枪，打不中；然后你干掉他。\n\n守新门的不是兵，是老城的市民。城北一位教区神父抱怨说，他们“光顾着吃喝，守城的事全不放在心上”。城门被打开，萨克森的莫里斯带着骑兵冲了进来。学生们在卡尔洛夫门又守了一阵，可到那时，已经无关大局了。\n\n[[quote:1]]\n\n奥吉尔维在小城投降，他手下大约三千名士兵被押到老城市政厅关了起来。按他的命令，维谢赫拉德一枪没放就交了出去。费利日数了数，老城市民死了十六个。街上，法国兵高喊“国王万岁！”[[b]]布拉格为守城准备了两个月，一夜之间就易了手。[[/b]]\n\n市民们最怕的事倒没有发生。卡尔·阿尔布雷希特严令不许抢劫、不许杀人：这里是要当他的王国的，何况城里还交了一笔免抢的赎金。费利日看得直纳闷。那位神父记下，新门附近有几间小屋遭了抢，还有“不少法国跟班”在街上扒人家的佩剑、帽子和斗篷，但大抢掠没有发生。不少布拉格人觉得占领军还算规矩，心里反倒埋怨维也纳把他们撂下不管：弗朗茨·斯特凡的援军就停在萨扎瓦河畔的波日奇，离这儿不过一两天的路。\n\n中午前后，卡尔·阿尔布雷希特骑马进城，到圣维特大教堂望了弥撒。布拉格市民伊格纳茨·格德翁·洛特后来回忆起当天的“欢迎”场面：\n\n[[quote:2]]\n\n洛特说的是反话：全城鸦雀无声，没有一个人欢呼。\n\n卡尔·阿尔布雷希特来布拉格，是冲着波希米亚的王冠来的。可是，王冠已经不在布拉格了。"
+      "zh": "从9月中旬起，王室总督就命令全城的人都去帮着修城墙。11月初，城门关了，除了三座以外全都用砖封死，市民们登上城墙，各就各位。老城市民弗朗蒂舍克·瓦茨拉夫·费利日在年鉴里写道：\n\n[[quote:0]]\n\n11月14日，第一批巴伐利亚骑兵出现在白山上。不久，两名使者被蒙着眼睛带到奥吉尔维伯爵面前。他们客客气气，只求借道穿城而过。奥吉尔维拒绝了：他有命令在身，要对女王尽忠。使者又来了两次，这回要的是整座城，两次都碰了钉子。卡尔·阿尔布雷希特在兹布拉斯拉夫修道院里等着。11月25日，他下令攻城。\n\n午夜刚过，进攻开始了。西边的大炮轰向斯特拉霍夫门，这是佯攻；炮弹一直飞到老城，落到了查理大桥边的十字骑士团修道院和圣安妮教堂。北边，萨克森人猛攻城堡区下面的城门。另一路萨克森人干脆沿着河边的磨坊蹚水进了新城：那年秋天，伏尔塔瓦河的水位低得出奇。\n\n真正的一击落在东边的新门。法国掷弹兵架着梯子爬上城墙，梯子是从绞刑架上拆下来的。费利日写到这里，颇有几分解气：这正好“叫他们更加丢脸”。后来法国人津津乐道：谢韦尔上校交代第一个往上爬的中士，哨兵会喊口令，你别答话；他会开枪，打不中；然后你干掉他。\n\n守新门的不是兵，是老城的市民。城北一位教区神父抱怨说，他们“光顾着吃喝，守城的事全不放在心上”。城门被打开，萨克森的莫里斯带着骑兵冲了进来。学生们在卡尔洛夫门又守了一阵，可到那时，已经无关大局了。\n\n[[quote:1]]\n\n奥吉尔维在小城投降，他手下大约三千名士兵被押到老城市政厅关了起来。按他的命令，维谢赫拉德一枪没放就交了出去。费利日数了数，老城市民死了十六个。街上，法国兵高喊“国王万岁！”[[b]]布拉格为守城准备了两个月，一夜之间就易了手。[[/b]]\n\n市民们最怕的事倒没有发生。卡尔·阿尔布雷希特严令不许抢劫、不许杀人：这里是要当他的王国的，何况城里还交了一笔免抢的赎金。费利日看得直纳闷。那位神父记下，新门附近有几间小屋遭了抢，还有“不少法国跟班”在街上扒人家的佩剑、帽子和斗篷，但大抢掠没有发生。不少布拉格人觉得占领军还算规矩，心里反倒埋怨维也纳把他们撂下不管：弗朗茨·斯特凡的援军就停在萨扎瓦河畔的波日奇，离这儿不过一两天的路。\n\n中午前后，卡尔·阿尔布雷希特骑马进城，到圣维特大教堂望了弥撒。布拉格市民伊格纳茨·格德翁·洛特后来回忆起当天的“欢迎”场面：\n\n[[quote:2]]\n\n洛特说的是反话：全城鸦雀无声，没有一个人欢呼。\n\n卡尔·阿尔布雷希特来布拉格，是冲着波希米亚的王冠来的。可是，王冠已经不在布拉格了。",
+      "de": "Ab Mitte September hatten die königlichen Statthalter jeden in Prag angewiesen, an den Mauern mitzuhelfen. Anfang November wurden die Tore geschlossen, alle bis auf drei zugemauert, und die Bürger bezogen ihre Plätze auf den Wällen. Der Altstädter Bürger František Václav Felíř schrieb in seine Annalen:\n\n[[quote:0]]\n\nAm 14. November tauchten die ersten bayerischen Reiter auf dem Weißen Berg auf. Bald darauf wurden zwei Gesandte mit verbundenen Augen zu Graf Ogilvy geführt. Sie waren sehr höflich und baten nur darum, durch die Stadt gelassen zu werden. Ogilvy lehnte ab: Er hatte seine Befehle, und er gedachte seiner Königin treu zu bleiben. Noch zweimal kamen sie, nun mit der Forderung nach der Stadt selbst, und noch zweimal sagte er Nein. Karl Albrecht wartete im Kloster Zbraslav. Am 25. November befahl er den Sturm.\n\nEr begann kurz nach Mitternacht. Im Westen eröffneten Geschütze das Feuer auf das Strahover Tor, ein Scheinangriff, und Kanonenkugeln flogen bis in die Altstadt und schlugen beim Kreuzherrenkloster an der Karlsbrücke und bei St. Anna ein. Im Norden stürmten die Sachsen das Tor unterhalb des Hradschins. Eine andere sächsische Kolonne watete bei den Mühlen einfach am Fluss entlang in die Neustadt: Die Moldau führte in jenem Herbst ungewöhnlich wenig Wasser.\n\nDer eigentliche Schlag fiel im Osten, am Neutor. Französische Grenadiere erklommen die Mauer auf Leitern, die man vom Galgen genommen hatte, was, wie Felíř mit einiger Genugtuung vermerkte, „ihnen zu umso größerer Schande gereichte“. Die Franzosen erzählten später, wie Oberst Chevert den Sergeanten instruiert hatte, der als Erster hinaufstieg: Der Posten wird rufen, du antwortest nicht, er wird schießen und fehlen, und du wirst ihn töten.\n\nDas Neutor hielten Altstädter Bürger, keine Soldaten. Ein Pfarrer nördlich der Stadt brummte, sie hätten „gegessen und getrunken und sich um die Verteidigung nicht gekümmert“. Das Tor wurde geöffnet, und die Reiterei Moritz' von Sachsen ritt hinein. Studenten hielten das Karlshofer Tor noch eine Weile, aber da war es schon gleichgültig.\n\n[[quote:1]]\n\nOgilvy ergab sich auf der Kleinseite, und rund dreitausend seiner Soldaten wurden als Gefangene ins Altstädter Rathaus abgeführt. Auf seinen Befehl ergab sich der Wyschehrad ohne einen Schuss. Felíř zählte sechzehn tote Altstädter Bürger. Auf den Straßen riefen die Franzosen „Vive le roi!“. [[b]]Prag hatte sich zwei Monate lang auf eine Belagerung vorbereitet, und es wurde in einer einzigen Nacht genommen.[[/b]]\n\nWas die Bürger am meisten gefürchtet hatten, geschah nicht. Karl Albrecht hatte Plündern und Töten streng verboten: Das sollte ja sein Königreich sein, und die Stadt zahlte obendrein ein Lösegeld. Felíř war erstaunt. Der Pfarrer verzeichnete ein paar geplünderte Häuser am Neutor und „reichlich französische Diener“, die den Leuten Degen, Hüte und Mäntel vom Leib nahmen, aber keine Plünderung der Stadt. Viele Prager fanden die Besatzer recht anständig und nahmen es Wien übel, dass es sie im Stich gelassen hatte: Franz Stephans Entsatzheer stand in Poříčí nad Sázavou, ein, zwei Tagesmärsche entfernt.\n\nGegen Mittag ritt Karl Albrecht in die Stadt und hörte im Veitsdom die Messe. Der Prager Bürger Ignác Gedeon Loth erinnerte sich später an seinen Empfang:\n\n[[quote:2]]\n\nLoth meinte das ironisch: Die ganze Stadt stand schweigend da, und niemand jubelte.\n\nKarl Albrecht war wegen der böhmischen Krone nach Prag gekommen. Die Krone allerdings war nicht mehr in Prag."
     },
     "quotes": [
       {
         "text": {
           "en": "It cannot be written down fully enough in what great turmoil and fear the Czech land was in these times, and above all the chief city of Prague: its people and its burghers, in sum everyone, of the spiritual estate and the worldly, high and low.",
           "cz": "Vypsati dosti se nemůže, kterak v těchto časech zem českou, obzvlášť hlavní město Prahu v jak velkém pohnutí a strachu (obyvatelstvo jeho a měšťanstvo, sumou všichni, jak duchovního stavu, tak světského vyššího i nižšího).",
-          "zh": "这些日子里，波希米亚这片土地，尤其是首都布拉格，陷入了怎样的惊惶和恐惧，真是写也写不尽：城里的居民和市民，总而言之所有人，不论是教士还是俗人，不论地位高低。"
+          "zh": "这些日子里，波希米亚这片土地，尤其是首都布拉格，陷入了怎样的惊惶和恐惧，真是写也写不尽：城里的居民和市民，总而言之所有人，不论是教士还是俗人，不论地位高低。",
+          "de": "Es lässt sich nicht genug niederschreiben, in welch großer Unruhe und Furcht das böhmische Land in diesen Zeiten war, und vor allem die Hauptstadt Prag: ihre Leute und ihre Bürger, kurz alle, geistlichen und weltlichen Standes, hoch und niedrig."
         },
         "attribution": {
           "en": "František Václav Felíř, Old Town burgher, annals, autumn 1741 (translated)",
           "cz": "František Václav Felíř, staroměstský měšťan, letopis, podzim 1741",
-          "zh": "老城市民弗朗蒂舍克·瓦茨拉夫·费利日，年鉴，1741年秋（转译）"
+          "zh": "老城市民弗朗蒂舍克·瓦茨拉夫·费利日，年鉴，1741年秋（转译）",
+          "de": "František Václav Felíř, Altstädter Bürger, Annalen, Herbst 1741 (übersetzt)"
         }
       },
       {
         "text": {
           "en": "And so that night Prague was taken, and around five and six in the morning there were so many foreign soldiers in Prague that people could hardly move.",
           "cz": "A tak tu noc Praha byla dobyta, a okolo 5té a 6té hodiny ráno plno cizího vojska v Praze bylo, že se ani hnouti nemohli.",
-          "zh": "就这样，布拉格在那一夜被攻下了。到早上五六点钟，布拉格城里满是外国兵，挤得人都动弹不得。"
+          "zh": "就这样，布拉格在那一夜被攻下了。到早上五六点钟，布拉格城里满是外国兵，挤得人都动弹不得。",
+          "de": "Und so wurde in jener Nacht Prag eingenommen, und gegen fünf und sechs Uhr morgens waren so viele fremde Soldaten in Prag, dass man sich kaum bewegen konnte."
         },
         "attribution": {
           "en": "Jiří Václav Paroubek, parish priest of Líbeznice, memoirs (translated)",
           "cz": "Jiří Václav Paroubek, farář v Líbeznicích, paměti",
-          "zh": "利贝兹尼采教区神父伊日·瓦茨拉夫·帕鲁贝克，回忆录（转译）"
+          "zh": "利贝兹尼采教区神父伊日·瓦茨拉夫·帕鲁贝克，回忆录（转译）",
+          "de": "Jiří Václav Paroubek, Pfarrer von Líbeznice, Erinnerungen (übersetzt)"
         }
       },
       {
         "text": {
           "en": "So quiet that nothing could be heard but the heavy tramp of the horses and the sound of the trumpets. The would-be king could easily judge how dear he was to us.",
           "cz": "Tak ticho, že nebylo nic jiného slyšeti než silný dupot koní a zvuk polnic. Snadno mohl domnělý král souditi, jak je nám milý.",
-          "zh": "安静得只听得见沉重的马蹄声和号声。这位自封的国王，很容易就能看出我们有多爱戴他。"
+          "zh": "安静得只听得见沉重的马蹄声和号声。这位自封的国王，很容易就能看出我们有多爱戴他。",
+          "de": "So still, dass man nichts hörte als das schwere Getrappel der Pferde und den Klang der Trompeten. Der Möchtegern-König konnte leicht ermessen, wie lieb er uns war."
         },
         "attribution": {
           "en": "Ignác Gedeon Loth, Prague burgher, annals, written in autumn 1742 (translated)",
           "cz": "Ignác Gedeon Loth, pražský měšťan, letopis psaný na podzim 1742",
-          "zh": "布拉格市民伊格纳茨·格德翁·洛特，年鉴，1742年秋撰写（转译）"
+          "zh": "布拉格市民伊格纳茨·格德翁·洛特，年鉴，1742年秋撰写（转译）",
+          "de": "Ignác Gedeon Loth, Prager Bürger, Annalen, im Herbst 1742 geschrieben (übersetzt)"
         }
       }
     ],
@@ -37751,7 +38173,8 @@ export const historyEvents = [
         "relation": {
           "en": "Surrendered without a shot on Ogilvy's order",
           "cz": "Na Ogilvyho rozkaz se vzdal bez výstřelu",
-          "zh": "奉奥吉尔维之命，一枪未放就交了出去"
+          "zh": "奉奥吉尔维之命，一枪未放就交了出去",
+          "de": "Ergab sich auf Ogilvys Befehl ohne einen Schuss"
         }
       },
       {
@@ -37759,7 +38182,8 @@ export const historyEvents = [
         "relation": {
           "en": "Built on the site of the Strahov Gate, where the night began with a feint",
           "cz": "Stojí na místě Strahovské brány, kde noc začala klamným útokem",
-          "zh": "建在斯特拉霍夫门原址上，那一夜的佯攻就从这里开始"
+          "zh": "建在斯特拉霍夫门原址上，那一夜的佯攻就从这里开始",
+          "de": "An der Stelle des Strahover Tors erbaut, wo die Nacht mit einem Scheinangriff begann"
         }
       },
       {
@@ -37767,7 +38191,8 @@ export const historyEvents = [
         "relation": {
           "en": "The church of the Crusaders' monastery by Charles Bridge, where cannonballs landed",
           "cz": "Kostel kláštera křižovníků u Karlova mostu, kam dopadaly koule",
-          "zh": "查理大桥边十字骑士团修道院的教堂，炮弹落到了这里"
+          "zh": "查理大桥边十字骑士团修道院的教堂，炮弹落到了这里",
+          "de": "Die Kirche des Kreuzherrenklosters an der Karlsbrücke, wo Kanonenkugeln einschlugen"
         }
       },
       {
@@ -37775,7 +38200,8 @@ export const historyEvents = [
         "relation": {
           "en": "St Anne's, also hit by cannonballs that night",
           "cz": "Kostel sv. Anny, kam té noci také dopadaly koule",
-          "zh": "圣安妮教堂，那一夜也挨了炮弹"
+          "zh": "圣安妮教堂，那一夜也挨了炮弹",
+          "de": "St. Anna, in jener Nacht ebenfalls von Kanonenkugeln getroffen"
         }
       },
       {
@@ -37783,7 +38209,8 @@ export const historyEvents = [
         "relation": {
           "en": "The Saxons stormed the gate below Hradčany",
           "cz": "Sasové zde zaútočili na bránu pod Hradčany",
-          "zh": "萨克森人在这里猛攻城堡区下的城门"
+          "zh": "萨克森人在这里猛攻城堡区下的城门",
+          "de": "Die Sachsen stürmten das Tor unterhalb des Hradschins"
         }
       },
       {
@@ -37791,7 +38218,8 @@ export const historyEvents = [
         "relation": {
           "en": "By the New Town mills, where Saxons waded in along the low river",
           "cz": "U novoměstských mlýnů, kudy Sasové přebrodili mělkou řeku",
-          "zh": "新城磨坊边，萨克森人从这里蹚过浅浅的河水进了城"
+          "zh": "新城磨坊边，萨克森人从这里蹚过浅浅的河水进了城",
+          "de": "Bei den Neustädter Mühlen, wo Sachsen am niedrigen Fluss entlang hereinwateten"
         }
       },
       {
@@ -37799,7 +38227,8 @@ export const historyEvents = [
         "relation": {
           "en": "Students held the nearby Karlov Gate",
           "cz": "Studenti hájili nedalekou Karlovskou bránu",
-          "zh": "学生们守卫着附近的卡尔洛夫门"
+          "zh": "学生们守卫着附近的卡尔洛夫门",
+          "de": "Studenten hielten das nahe Karlshofer Tor"
         }
       },
       {
@@ -37807,7 +38236,8 @@ export const historyEvents = [
         "relation": {
           "en": "Some three thousand captured soldiers were held here",
           "cz": "Sem odvedli na tři tisíce zajatých vojáků",
-          "zh": "约三千名被俘士兵被关押在这里"
+          "zh": "约三千名被俘士兵被关押在这里",
+          "de": "Hier wurden rund dreitausend gefangene Soldaten festgehalten"
         }
       },
       {
@@ -37815,7 +38245,8 @@ export const historyEvents = [
         "relation": {
           "en": "Charles Albert heard mass here at noon on 26 November",
           "cz": "Karel Albrecht zde 26. listopadu v poledne vyslechl mši",
-          "zh": "11月26日中午，卡尔·阿尔布雷希特在这里望了弥撒"
+          "zh": "11月26日中午，卡尔·阿尔布雷希特在这里望了弥撒",
+          "de": "Hier hörte Karl Albrecht am Mittag des 26. November die Messe"
         }
       },
     ],
@@ -37826,7 +38257,8 @@ export const historyEvents = [
       {
         "en": "Prague, the night of 25 to 26 November 1741: under the moon, French and Bavarian troops climb the New Town's bastions on ladders from the east, while the Saxons come in along the riverside mills to the north; on the heights to the west, the guns of the feint attack send cannonballs into the Old Town. On the walls, only a scattering of burghers and students run about with torches.",
         "cz": "Praha, noc z 25. na 26. listopadu 1741: Francouzi a Bavoři šplhají za měsíčního světla po žebřících na novoměstské bastiony od východu, Sasové pronikají na severu podél mlýnů u řeky; z výšin na západě posílají děla klamného útoku koule do Starého Města. Po hradbách pobíhá s pochodněmi jen hrstka měšťanů a studentů.",
-        "zh": "1741年11月25日夜里到26日凌晨，布拉格：月光下，法军和巴伐利亚军从东边架梯攀上新城的棱堡，萨克森人在北边沿着河边的磨坊进城；西边高地上，佯攻的炮火把炮弹打进了老城。城头上，只有零星的市民和学生举着火把奔走。"
+        "zh": "1741年11月25日夜里到26日凌晨，布拉格：月光下，法军和巴伐利亚军从东边架梯攀上新城的棱堡，萨克森人在北边沿着河边的磨坊进城；西边高地上，佯攻的炮火把炮弹打进了老城。城头上，只有零星的市民和学生举着火把奔走。",
+        "de": "Prag, die Nacht vom 25. auf den 26. November 1741: Unter dem Mond erklimmen französische und bayerische Truppen von Osten her auf Leitern die Bastionen der Neustadt, während die Sachsen im Norden an den Mühlen am Fluss entlang hereinkommen; auf den Höhen im Westen schicken die Geschütze des Scheinangriffs Kanonenkugeln in die Altstadt. Auf den Mauern laufen nur ein paar vereinzelte Bürger und Studenten mit Fackeln umher."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Prague_(1741)"
@@ -37850,58 +38282,68 @@ export const historyEvents = [
     "year": {
       "en": "1741–1742",
       "cz": "1741–1742",
-      "zh": "1741年－1742年"
+      "zh": "1741年－1742年",
+      "de": "1741–1742"
     },
     "title": {
       "en": "Everything but the Crown",
       "cz": "Všechno kromě koruny",
-      "zh": "只差一顶王冠"
+      "zh": "只差一顶王冠",
+      "de": "Alles außer der Krone"
     },
     "hookLine": {
       "en": "He was proclaimed king, sworn allegiance and soon made emperor. The one thing he never got was the crown.",
       "cz": "Byl provolán králem, stavové mu holdovali a brzy se stal i císařem. Jen korunu nikdy nedostal.",
-      "zh": "他被宣布为国王，接受了效忠，不久又当上了皇帝。唯独那顶王冠，他始终没拿到。"
+      "zh": "他被宣布为国王，接受了效忠，不久又当上了皇帝。唯独那顶王冠，他始终没拿到。",
+      "de": "Er wurde zum König ausgerufen, man huldigte ihm, und bald wurde er Kaiser. Das Einzige, was er nie bekam, war die Krone."
     },
     "summary": {
       "en": "Charles Albert had come for the crown of Bohemia, but the crown was in Vienna, in Maria Theresa's hands, and so were the sceptre and the orb. Of all the coronation regalia, only St Wenceslas's sword was still in Prague. A coronation was out of the question, so he made do with a proclamation.\n\nOn 7 December 1741 he was proclaimed king of Bohemia as Charles III, and a procession wound through the streets. The Old Town burgher Felíř wrote in his annals: \"now our ruling lord\". Later he crossed the words out, and next to the procession he added a line: \"not one of the burghers shouted Vivat Carolus\".\n\nSoon a proclamation in Czech went up as well, addressed to everyone still in Maria Theresa's service: leave it, or lose your property. It was signed by the new king and two of his Bavarian councillors. Not one official of the Bohemian kingdom had put his name to it.\n\nOn 19 December the estates were summoned to the Castle to swear allegiance: clergy, lords, knights and towns. They met in the Diet Hall, the very room where, twenty-one years earlier, the estates had accepted [[link:an-emperor-collecting-signatures-1720]]the Pragmatic Sanction[[/link]] and promised the crown to Maria Theresa.\n\nMore than four hundred came, and the Paměti pražské, an Old Town chronicle, grumbled that more would have come had the day been set later. The Supreme Marshal carried St Wenceslas's sword, the one piece of the regalia at hand. Latecomers got two more dates, and Felíř noted that this applied even to \"the generals in the army of the Lorraine queen Maria Theresa\". Later he crossed out \"Lorraine\" too.\n\nMost of the lords came for the same reason: their estates lay within reach of French and Bavarian guns. Some who served Maria Theresa sent a son or a brother in their place. [[b]]Within twenty-one years the same families had sworn, in the same hall, to two different rulers, and both times what they meant to keep was their land.[[/b]] The parish priest of Líbeznice summed it up in one line:\n\n[[quote:0]]\n\nWho actually ruled Prague? By the end of the month Felíř had his answer: no one, \"not even the newly proclaimed king\", was allowed to give any orders. Command lay with the French marshal Belle-Isle.\n\nThe king himself left on 28 December, first for Dresden (\"whatever was arranged there,\" Felíř wrote, \"was all kept in great secrecy\"), then for Frankfurt, where the electors were to choose a new emperor.\n\nIn Vienna, Maria Theresa had not given Bohemia up. To her Bohemian chancellor, Count Philipp Kinsky, she wrote:\n\n[[quote:1]]\n\nFrancis Stephen's army, a day or two from Prague when the city fell, pulled back south. Vienna struck elsewhere: Field Marshal Khevenhüller marched up the Danube toward Bavaria, the elector's own country, which he had left almost unguarded to go and conquer Bohemia.\n\nOn 24 January 1742 he was elected emperor, as Charles VII. Prague got a mass in St Vitus and three days of gun salutes, and his half-brother, the city's commander, gave a ball on the Lesser Town square. The Paměti pražské described the election day:\n\n[[quote:2]]\n\nOn 12 February he was crowned emperor in Frankfurt. The next day Austrian troops marched into Munich. The wits turned the old motto \"Caesar or nothing\" around: now he was \"both Caesar and nothing\".\n\nFelíř, meanwhile, kept editing. Where he had written \"His Royal Majesty\", he crossed it out and put \"the king proclaimed for the time being\". In the very next entry he forgot to cross out \"king of Bohemia\".",
       "cz": "Karel Albrecht přišel do Prahy pro českou korunu, jenže koruna byla ve Vídni, v rukou Marie Terezie, a s ní i žezlo a jablko. Ze všech korunovačních klenotů zůstal v Praze jen svatováclavský meč. O korunovaci tedy nemohla být řeč a musel se spokojit s provoláním.\n\nSedmého prosince 1741 byl provolán českým králem jako Karel III. a Prahou prošel průvod. Staroměstský měšťan Felíř si do letopisu zapsal: „nyní náš regirující pán“. Později ta slova vyškrtl a k popisu průvodu připsal: „žádný z měšťanův ‚Vivat Carolus‘ nevolal“.\n\nBrzy nato vyšlo i české provolání ke všem, kdo dosud sloužili Marii Terezii: ať službu opustí, nebo přijdou o majetek. Podepsal ho nový král a dva jeho bavorští radové. Žádný úředník Českého království na něm podpis neměl.\n\nDevatenáctého prosince byly stavy pozvány na Hrad k holdování: duchovní, páni, rytíři i města. Sešli se ve Staré sněmovně, v téže síni, kde stavové před jednadvaceti lety přijali [[link:an-emperor-collecting-signatures-1720]]pragmatickou sankci[[/link]] a slíbili korunu Marii Terezii.\n\nPřišlo jich přes čtyři sta a staroměstské Paměti pražské si postěžovaly, že kdyby se holdovalo později, přišlo by jich víc. Nejvyšší zemský maršálek nesl svatováclavský meč, jediný klenot po ruce. Opozdilci dostali ještě dva termíny a Felíř poznamenal, že to platí i „u pánův generálův, kteří při armádě lotrinské královny Marie Teresie se vynacházeli“. Později škrtl i to „lotrinské“.\n\nVětšina pánů přišla z téhož důvodu: jejich panství ležela na dosah francouzských a bavorských děl. Někteří z těch, kdo sloužili Marii Terezii, poslali místo sebe syna nebo bratra. [[b]]Tytéž rody během jednadvaceti let přísahaly v téže síni dvěma různým panovníkům, a pokaždé jim šlo o to, aby si udržely svou půdu.[[/b]] Farář z Líbeznic to shrnul jedinou větou:\n\n[[quote:0]]\n\nKdo Prahu vlastně řídil? Ke konci měsíce to Felíř věděl: nikdo, „ani sám král vnově proklamírovaný churfürst bavorský“, nic poroučeti nesměl. Velel francouzský maršál Belle-Isle.\n\nSám král odjel 28. prosince, nejprve do Drážďan („co tam řízeno bylo,“ psal Felíř, „to vše velkejch tajnostech se zachovalo“), pak do Frankfurtu, kde měli kurfiřti volit nového císaře.\n\nVe Vídni se Marie Terezie Čech nevzdala. Svému českému kancléři, hraběti Filipu Kinskému, napsala:\n\n[[quote:1]]\n\nArmáda Františka Štěpána, která stála den dva od Prahy, když město padlo, ustoupila na jih. Vídeň udeřila jinde: polní maršál Khevenhüller vytáhl po Dunaji k Bavorsku, kurfiřtově vlastní zemi, kterou Karel Albrecht nechal skoro bez ochrany, když šel dobývat Čechy.\n\nČtyřiadvacátého ledna 1742 byl zvolen císařem jako Karel VII. Praha dostala mši ve Svatém Vítu a tři dny salv a jeho nevlastní bratr, velitel města, uspořádal ples na Vlašském placu, horní části dnešního Malostranského náměstí. Paměti pražské o dni volby napsaly:\n\n[[quote:2]]\n\nDvanáctého února byl ve Frankfurtu korunován císařem. Hned nazítří vpochodovala rakouská vojska do Mnichova. Vtipálci obrátili staré heslo „buď Caesar, nebo nic“: teď byl „Caesar i nic“.\n\nFelíř mezitím dál škrtal. Kde napsal „Jeho Královská Milost“, škrtl to a dal tam „na ten čas proklamírovaného krále“. Hned v příštím zápisu zapomněl vyškrtnout „král český“.",
-      "zh": "卡尔·阿尔布雷希特是冲着波希米亚王冠来的，可王冠连同权杖、宝球，都在维也纳玛丽亚·特蕾莎的手里。全套加冕礼器，只有圣瓦茨拉夫宝剑还在布拉格。加冕办不成，只好退而求其次：宣布称王。\n\n1741年12月7日，他被宣布为波希米亚国王，称卡尔三世，一支游行队伍穿城而过。老城市民费利日在年鉴里写下“我们如今在位的君主”。后来，他把这几个字划掉了，又在游行那一段旁边补了一句：“没有一个市民喊‘卡尔万岁’。”\n\n不久，城里又贴出一份捷克文公告，对象是所有还在为玛丽亚·特蕾莎效力的人：要么辞职，要么没收家产。签名的是新国王和他的两名巴伐利亚顾问，波希米亚王国的官员，一个也没有。\n\n12月19日，教士、领主、骑士和各城代表被召到城堡的议会厅宣誓效忠。二十一年前，正是在这间大厅里，等级们接受了[[link:an-emperor-collecting-signatures-1720]]国事诏书[[/link]]，答应把王冠交给玛丽亚·特蕾莎。\n\n来了四百多人，《布拉格回忆录》还嫌日子定早了，不然来的会更多。最高元帅捧着圣瓦茨拉夫宝剑，这是手边仅有的一件礼器。没赶上的可以改日补办，费利日特意记下，连“在洛林女王玛丽亚·特蕾莎军中效力的将军们”也包括在内。后来，“洛林”两个字也被他划掉了。\n\n大多数领主来，理由都一样：自家的庄园就在法国和巴伐利亚的炮口底下。有几位在玛丽亚·特蕾莎手下当差的，就派儿子或兄弟替自己来。[[b]]二十一年里，同一批家族在同一间大厅，先后向两位君主宣誓，两回想保住的，都是自己的地。[[/b]]利贝兹尼采的那位神父，一句话就说完了：\n\n[[quote:0]]\n\n那布拉格归谁管？到月底，费利日看明白了：谁都没有发号施令的份，“连新宣布的国王本人也不例外”。说了算的是法国元帅贝勒-伊勒。\n\n国王本人12月28日就走了，先去德累斯顿，“在那里商量了什么，全都守得严严实实”，再去法兰克福，选帝侯们要在那里选新皇帝。\n\n维也纳这边，玛丽亚·特蕾莎没有放弃波希米亚。她给波希米亚首相菲利普·金斯基伯爵写信说：\n\n[[quote:1]]\n\n城破时离布拉格只有一两天路的弗朗茨·斯特凡援军，撤到了南边。维也纳的拳头打向别处：克芬许勒元帅沿多瑙河西进，直奔巴伐利亚。那是选帝侯的老家，他来打波希米亚，几乎没留人守。\n\n1742年1月24日，他当选皇帝，称查理七世。布拉格为此唱弥撒、放了三天礼炮，他的异母兄弟、城防司令还在小城广场办了舞会。《布拉格回忆录》写选举那天：\n\n[[quote:2]]\n\n2月12日，他在法兰克福加冕为皇帝。第二天，奥地利军队开进了慕尼黑。好事者把那句老话“要么当凯撒，要么什么都不是”改了改：他如今“既是凯撒，又什么都不是”。\n\n费利日还在接着改。写过“国王陛下”的地方，他划掉改成“暂时被宣布的国王”。可紧接着的下一条里，“波希米亚国王”几个字，他忘了划。"
+      "zh": "卡尔·阿尔布雷希特是冲着波希米亚王冠来的，可王冠连同权杖、宝球，都在维也纳玛丽亚·特蕾莎的手里。全套加冕礼器，只有圣瓦茨拉夫宝剑还在布拉格。加冕办不成，只好退而求其次：宣布称王。\n\n1741年12月7日，他被宣布为波希米亚国王，称卡尔三世，一支游行队伍穿城而过。老城市民费利日在年鉴里写下“我们如今在位的君主”。后来，他把这几个字划掉了，又在游行那一段旁边补了一句：“没有一个市民喊‘卡尔万岁’。”\n\n不久，城里又贴出一份捷克文公告，对象是所有还在为玛丽亚·特蕾莎效力的人：要么辞职，要么没收家产。签名的是新国王和他的两名巴伐利亚顾问，波希米亚王国的官员，一个也没有。\n\n12月19日，教士、领主、骑士和各城代表被召到城堡的议会厅宣誓效忠。二十一年前，正是在这间大厅里，等级们接受了[[link:an-emperor-collecting-signatures-1720]]国事诏书[[/link]]，答应把王冠交给玛丽亚·特蕾莎。\n\n来了四百多人，《布拉格回忆录》还嫌日子定早了，不然来的会更多。最高元帅捧着圣瓦茨拉夫宝剑，这是手边仅有的一件礼器。没赶上的可以改日补办，费利日特意记下，连“在洛林女王玛丽亚·特蕾莎军中效力的将军们”也包括在内。后来，“洛林”两个字也被他划掉了。\n\n大多数领主来，理由都一样：自家的庄园就在法国和巴伐利亚的炮口底下。有几位在玛丽亚·特蕾莎手下当差的，就派儿子或兄弟替自己来。[[b]]二十一年里，同一批家族在同一间大厅，先后向两位君主宣誓，两回想保住的，都是自己的地。[[/b]]利贝兹尼采的那位神父，一句话就说完了：\n\n[[quote:0]]\n\n那布拉格归谁管？到月底，费利日看明白了：谁都没有发号施令的份，“连新宣布的国王本人也不例外”。说了算的是法国元帅贝勒-伊勒。\n\n国王本人12月28日就走了，先去德累斯顿，“在那里商量了什么，全都守得严严实实”，再去法兰克福，选帝侯们要在那里选新皇帝。\n\n维也纳这边，玛丽亚·特蕾莎没有放弃波希米亚。她给波希米亚首相菲利普·金斯基伯爵写信说：\n\n[[quote:1]]\n\n城破时离布拉格只有一两天路的弗朗茨·斯特凡援军，撤到了南边。维也纳的拳头打向别处：克芬许勒元帅沿多瑙河西进，直奔巴伐利亚。那是选帝侯的老家，他来打波希米亚，几乎没留人守。\n\n1742年1月24日，他当选皇帝，称查理七世。布拉格为此唱弥撒、放了三天礼炮，他的异母兄弟、城防司令还在小城广场办了舞会。《布拉格回忆录》写选举那天：\n\n[[quote:2]]\n\n2月12日，他在法兰克福加冕为皇帝。第二天，奥地利军队开进了慕尼黑。好事者把那句老话“要么当凯撒，要么什么都不是”改了改：他如今“既是凯撒，又什么都不是”。\n\n费利日还在接着改。写过“国王陛下”的地方，他划掉改成“暂时被宣布的国王”。可紧接着的下一条里，“波希米亚国王”几个字，他忘了划。",
+      "de": "Karl Albrecht war wegen der böhmischen Krone gekommen, doch die Krone lag in Wien, in Maria Theresias Händen, und ebenso Zepter und Reichsapfel. Von allen Krönungsinsignien war nur das Schwert des heiligen Wenzel noch in Prag. An eine Krönung war nicht zu denken, also begnügte er sich mit einer Ausrufung.\n\nAm 7. Dezember 1741 wurde er als Karl III. zum König von Böhmen ausgerufen, und ein Umzug zog durch die Straßen. Der Altstädter Bürger Felíř schrieb in seine Annalen: „nun unser regierender Herr“. Später strich er die Worte durch und fügte neben dem Umzug eine Zeile hinzu: „nicht einer der Bürger rief Vivat Carolus“.\n\nBald hing auch eine Kundmachung auf Tschechisch aus, gerichtet an alle, die noch in Maria Theresias Diensten standen: Verlasst sie, oder verliert euer Vermögen. Unterschrieben hatten sie der neue König und zwei seiner bayerischen Räte. Kein einziger Beamter des böhmischen Königreichs hatte seinen Namen daruntergesetzt.\n\nAm 19. Dezember wurden die Stände zur Huldigung auf die Burg gerufen: Geistlichkeit, Herren, Ritter und Städte. Sie versammelten sich im Landtagssaal, genau dem Raum, in dem die Stände einundzwanzig Jahre zuvor [[link:an-emperor-collecting-signatures-1720]]die Pragmatische Sanktion[[/link]] angenommen und Maria Theresia die Krone versprochen hatten.\n\nÜber vierhundert kamen, und die Paměti pražské, eine Altstädter Chronik, brummten, es wären mehr gekommen, hätte man den Tag später angesetzt. Der Oberstlandmarschall trug das Wenzelsschwert, das einzige Stück der Insignien, das zur Hand war. Nachzügler bekamen zwei weitere Termine, und Felíř vermerkte, das gelte sogar für „die Generäle im Heer der lothringischen Königin Maria Theresia“. Später strich er auch „lothringischen“ durch.\n\nDie meisten Herren kamen aus demselben Grund: Ihre Güter lagen in Reichweite französischer und bayerischer Kanonen. Manche, die Maria Theresia dienten, schickten an ihrer Stelle einen Sohn oder einen Bruder. [[b]]Binnen einundzwanzig Jahren hatten dieselben Familien im selben Saal zwei verschiedenen Herrschern geschworen, und beide Male war es ihr Land, das sie behalten wollten.[[/b]] Der Pfarrer von Líbeznice fasste es in einer Zeile zusammen:\n\n[[quote:0]]\n\nWer regierte Prag eigentlich? Ende des Monats hatte Felíř seine Antwort: Niemand, „nicht einmal der neu ausgerufene König“, durfte irgendwelche Befehle geben. Das Kommando lag beim französischen Marschall Belle-Isle.\n\nDer König selbst reiste am 28. Dezember ab, zuerst nach Dresden („was dort vereinbart wurde“, schrieb Felíř, „wurde alles in großer Heimlichkeit gehalten“), dann nach Frankfurt, wo die Kurfürsten einen neuen Kaiser wählen sollten.\n\nIn Wien hatte Maria Theresia Böhmen nicht aufgegeben. Ihrem böhmischen Kanzler, Graf Philipp Kinsky, schrieb sie:\n\n[[quote:1]]\n\nFranz Stephans Heer, das ein, zwei Tage vor Prag gestanden hatte, als die Stadt fiel, zog sich nach Süden zurück. Wien schlug anderswo zu: Feldmarschall Khevenhüller marschierte die Donau hinauf nach Bayern, in das eigene Land des Kurfürsten, das dieser fast ungeschützt zurückgelassen hatte, um Böhmen zu erobern.\n\nAm 24. Januar 1742 wurde er zum Kaiser gewählt, als Karl VII. Prag bekam eine Messe im Veitsdom und drei Tage Salutschüsse, und sein Halbbruder, der Kommandant der Stadt, gab auf dem Kleinseitner Ring einen Ball. Die Paměti pražské beschrieben den Wahltag:\n\n[[quote:2]]\n\nAm 12. Februar wurde er in Frankfurt zum Kaiser gekrönt. Am nächsten Tag marschierten österreichische Truppen in München ein. Spötter drehten den alten Wahlspruch „Kaiser oder nichts“ um: Nun war er „Kaiser und nichts zugleich“.\n\nFelíř redigierte unterdessen weiter. Wo er „Seine Königliche Majestät“ geschrieben hatte, strich er es durch und setzte „der vorläufig ausgerufene König“ hin. Gleich im nächsten Eintrag vergaß er, „König von Böhmen“ durchzustreichen."
     },
     "quotes": [
       {
         "text": {
           "en": "…the Bavarian elector, to whom the Bohemian estates, for the most part under compulsion, promised their loyalty.",
           "cz": "…kurfiřt bavorský, jemuž větším dílem nuceně stavové čeští věrnost slibovali.",
-          "zh": "……巴伐利亚选帝侯。波希米亚各等级向他宣誓效忠，大多是被逼的。"
+          "zh": "……巴伐利亚选帝侯。波希米亚各等级向他宣誓效忠，大多是被逼的。",
+          "de": "…der bayerische Kurfürst, dem die böhmischen Stände, größtenteils gezwungen, ihre Treue gelobten."
         },
         "attribution": {
           "en": "Jiří Václav Paroubek, parish priest of Líbeznice, memoirs, written in autumn 1742 (translated)",
           "cz": "Jiří Václav Paroubek, farář v Líbeznicích, paměti psané na podzim 1742",
-          "zh": "利贝兹尼采教区神父伊日·瓦茨拉夫·帕鲁贝克，回忆录，1742年秋撰写（转译）"
+          "zh": "利贝兹尼采教区神父伊日·瓦茨拉夫·帕鲁贝克，回忆录，1742年秋撰写（转译）",
+          "de": "Jiří Václav Paroubek, Pfarrer von Líbeznice, Erinnerungen, im Herbst 1742 geschrieben (übersetzt)"
         }
       },
       {
         "text": {
           "en": "My resolution is taken: to stake everything and bear every loss to save Bohemia. All my armies, all the Hungarians shall sooner be destroyed than I cede anything.",
           "cz": "Rozhodnutí je učiněno: vsadit všechno a snést každou ztrátu, jen abychom zachránili Čechy. Všechna má vojska, všichni Uhři ať raději zahynou, než abych cokoli postoupila.",
-          "zh": "我已下定决心：为了保住波希米亚，不惜押上一切，承受一切损失。我所有的军队、所有的匈牙利人宁可全军覆没，我也绝不让出任何东西。"
+          "zh": "我已下定决心：为了保住波希米亚，不惜押上一切，承受一切损失。我所有的军队、所有的匈牙利人宁可全军覆没，我也绝不让出任何东西。",
+          "de": "Mein Entschluss ist gefasst: alles daranzusetzen und jeden Verlust zu tragen, um Böhmen zu retten. Alle meine Heere, alle Ungarn sollen eher vernichtet werden, als dass ich etwas abtrete."
         },
         "attribution": {
           "en": "Maria Theresa to Count Philipp Kinsky, Bohemian chancellor, winter 1741–42 (translated)",
           "cz": "Marie Terezie hraběti Filipu Kinskému, českému kancléři, zima 1741–1742 (přeloženo)",
-          "zh": "玛丽亚·特蕾莎致波希米亚首相菲利普·金斯基伯爵，1741年至1742年冬（转译）"
+          "zh": "玛丽亚·特蕾莎致波希米亚首相菲利普·金斯基伯爵，1741年至1742年冬（转译）",
+          "de": "Maria Theresia an Graf Philipp Kinsky, böhmischer Kanzler, Winter 1741–42 (übersetzt)"
         }
       },
       {
         "text": {
           "en": "And so that most happy act ended merrily at about four o'clock, to uncommon rejoicing and unspeakable joy.",
           "cz": "A tak ten na nejvýš šťastný actus okolo čtyř hodin k neobyčejnému plesání a k nevypravitedlné radosti vesele se skoncoval.",
-          "zh": "就这样，这桩无比幸运的盛事在四点钟前后欢欢喜喜地落了幕，人人欢欣鼓舞，喜悦之情无以言表。"
+          "zh": "就这样，这桩无比幸运的盛事在四点钟前后欢欢喜喜地落了幕，人人欢欣鼓舞，喜悦之情无以言表。",
+          "de": "Und so endete jener höchst glückliche Akt gegen vier Uhr fröhlich, unter ungemeinem Jubel und unaussprechlicher Freude."
         },
         "attribution": {
           "en": "Paměti pražské, a chronicle kept in an Old Town municipal book, on the imperial election in Frankfurt, January 1742 (translated)",
           "cz": "Paměti pražské, zápis ve staroměstské městské knize, o volbě císaře ve Frankfurtu, leden 1742",
-          "zh": "《布拉格回忆录》，记于老城市政簿册，写法兰克福皇帝选举，1742年1月（转译）"
+          "zh": "《布拉格回忆录》，记于老城市政簿册，写法兰克福皇帝选举，1742年1月（转译）",
+          "de": "Paměti pražské, eine in einem Altstädter Stadtbuch geführte Chronik, über die Kaiserwahl in Frankfurt, Januar 1742 (übersetzt)"
         }
       }
     ],
@@ -37911,7 +38353,8 @@ export const historyEvents = [
         "relation": {
           "en": "The estates were summoned to the Castle on 19 December 1741 to swear allegiance to Charles Albert",
           "cz": "Sem byly 19. prosince 1741 svolány stavy k holdování Karlu Albrechtovi",
-          "zh": "1741年12月19日，各等级被召到这里向卡尔·阿尔布雷希特宣誓效忠"
+          "zh": "1741年12月19日，各等级被召到这里向卡尔·阿尔布雷希特宣誓效忠",
+          "de": "Die Stände wurden am 19. Dezember 1741 zur Huldigung an Karl Albrecht auf die Burg gerufen"
         }
       },
       {
@@ -37919,7 +38362,8 @@ export const historyEvents = [
         "relation": {
           "en": "In its Diet Hall over four hundred swore allegiance to the new king, in the room where the estates had accepted the Pragmatic Sanction in 1720",
           "cz": "V její Staré sněmovně holdovalo novému králi přes čtyři sta lidí, v síni, kde stavové roku 1720 přijali pragmatickou sankci",
-          "zh": "四百多人在这里的议会厅向新国王宣誓，1720年等级们就是在这间大厅里接受了国事诏书"
+          "zh": "四百多人在这里的议会厅向新国王宣誓，1720年等级们就是在这间大厅里接受了国事诏书",
+          "de": "In seinem Landtagssaal huldigten über vierhundert dem neuen König, in dem Raum, in dem die Stände 1720 die Pragmatische Sanktion angenommen hatten"
         }
       },
       {
@@ -37927,7 +38371,8 @@ export const historyEvents = [
         "relation": {
           "en": "A mass was sung here when news came that Charles Albert had been elected emperor",
           "cz": "Když přišla zpráva o zvolení Karla Albrechta císařem, sloužila se zde mše",
-          "zh": "卡尔·阿尔布雷希特当选皇帝的消息传来时，这里唱了弥撒"
+          "zh": "卡尔·阿尔布雷希特当选皇帝的消息传来时，这里唱了弥撒",
+          "de": "Hier wurde eine Messe gesungen, als die Nachricht kam, dass Karl Albrecht zum Kaiser gewählt worden war"
         }
       },
       {
@@ -37935,7 +38380,8 @@ export const historyEvents = [
         "relation": {
           "en": "Its upper part, then the Italian Square, saw the ball for the new emperor",
           "cz": "Na jeho horní části, tehdy Vlašském placu, se konal ples na počest nového císaře",
-          "zh": "广场上半部当时叫“意大利广场”，为新皇帝办的舞会就在这里"
+          "zh": "广场上半部当时叫“意大利广场”，为新皇帝办的舞会就在这里",
+          "de": "Sein oberer Teil, damals der Welsche Platz, sah den Ball für den neuen Kaiser"
         }
       }
     ],
@@ -37946,7 +38392,8 @@ export const historyEvents = [
       {
         "en": "Prague Castle, the Old Diet Hall, 19 December 1741: Charles Albert sits bareheaded on the throne beside an empty crown cushion, Marshal Belle-Isle bends to his ear, the Supreme Marshal holds St Wenceslas's sword, and a long queue of lords, prelates and town deputies waits its turn to kneel and swear, watched by French grenadiers at the door.",
         "cz": "Pražský hrad, Stará sněmovna, 19. prosince 1741: Karel Albrecht sedí prostovlasý na trůnu vedle prázdného polštáře na korunu, maršál Belle-Isle se mu sklání k uchu, nejvyšší zemský maršálek drží svatováclavský meč a dlouhá řada pánů, prelátů a městských vyslanců čeká, až na ni přijde řada pokleknout a přísahat; u dveří hlídkují francouzští granátníci.",
-        "zh": "1741年12月19日，布拉格城堡议会厅：卡尔·阿尔布雷希特光着头坐在王座上，身旁的王冠垫空空如也；贝勒-伊勒元帅俯身在他耳边说话，最高元帅捧着圣瓦茨拉夫宝剑；领主、高级教士和各城代表排成长队，等着轮到自己下跪宣誓，门口站着法国掷弹兵。"
+        "zh": "1741年12月19日，布拉格城堡议会厅：卡尔·阿尔布雷希特光着头坐在王座上，身旁的王冠垫空空如也；贝勒-伊勒元帅俯身在他耳边说话，最高元帅捧着圣瓦茨拉夫宝剑；领主、高级教士和各城代表排成长队，等着轮到自己下跪宣誓，门口站着法国掷弹兵。",
+        "de": "Prager Burg, der Alte Landtagssaal, 19. Dezember 1741: Karl Albrecht sitzt barhäuptig auf dem Thron neben einem leeren Kronkissen, Marschall Belle-Isle beugt sich an sein Ohr, der Oberstlandmarschall hält das Wenzelsschwert, und eine lange Schlange von Herren, Prälaten und Städteabgeordneten wartet darauf, zu knien und zu schwören, von französischen Grenadieren an der Tür beobachtet."
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Okupace_Prahy_Francouzi,_Bavory_a_Sasy_(1741%E2%80%931742)"

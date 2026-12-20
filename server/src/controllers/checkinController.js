@@ -24,20 +24,20 @@ export async function getUserCheckins(req, res, next) {
 export async function checkIn(req, res, next) {
   try {
     const location = await Location.findOne({ slug: req.params.slug });
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
 
     const existing = await CheckIn.findOne({ user: req.user._id, location: location._id });
-    if (existing) return res.status(409).json({ message: 'Already checked in' });
+    if (existing) return res.status(409).json({ code: 'alreadyCheckedIn', message: 'Already checked in' });
 
     const { note, lat, lng } = req.body;
 
     if (process.env.NODE_ENV !== 'development') {
       if (lat == null || lng == null) {
-        return res.status(400).json({ message: 'Location coordinates are required to check in' });
+        return res.status(400).json({ code: 'positionRequired', message: 'Location coordinates are required to check in' });
       }
       const distance = haversineDistance(lat, lng, location.coordinates.lat, location.coordinates.lng);
       if (distance > MAX_DISTANCE_METERS) {
-        return res.status(403).json({ message: 'You need to be at the location to check in!' });
+        return res.status(403).json({ code: 'tooFar', message: 'You need to be at the location to check in!' });
       }
     }
     // A normal check-in always pays the card's own XP, even on the user's

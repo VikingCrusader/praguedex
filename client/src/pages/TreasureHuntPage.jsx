@@ -22,6 +22,7 @@ import { useMedia } from '../hooks/useMedia';
 import { useWakeLock } from '../hooks/useWakeLock';
 import { useCountUp } from '../hooks/useCountUp';
 import '../styles/hunt.css';
+import { errorText } from '../utils/apiError';
 
 // Three layouts (2026-11-14, user's call: the page redone for every screen):
 // - phone (and anything as narrow): played walking, the stack below with
@@ -257,7 +258,7 @@ export default function TreasureHuntPage() {
       }
       setStatus(res.data.draw);
     } catch (err) {
-      setHuntFlash({ type: 'error', text: err.response?.data?.message || err.message });
+      setHuntFlash({ type: 'error', text: errorText(err, t) });
       fetchStatus();
     } finally {
       setBusy(false);
@@ -273,7 +274,7 @@ export default function TreasureHuntPage() {
     const pos = await getCurrentPosition().catch(() => posRef.current);
     userAPI.takeHuntClue(pos)
       .then(res => { playClueSound(); setStatus(res.data.draw); setHuntFlash({ type: 'miss', text: t('draw.huntClueFlash', { clue: t(`draw.clue.${res.data.clue}`) }) }); })
-      .catch(err => { setHuntFlash({ type: 'error', text: err.response?.data?.message || err.message }); fetchStatus(); })
+      .catch(err => { setHuntFlash({ type: 'error', text: errorText(err, t) }); fetchStatus(); })
       .finally(() => setBusy(false));
   };
 

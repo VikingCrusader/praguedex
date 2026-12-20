@@ -67,6 +67,7 @@ describe('POST /api/checkins/:slug', () => {
       .send({ lat: FAR_AWAY.lat, lng: FAR_AWAY.lng });
 
     expect(res.status).toBe(403);
+    expect(res.body.code).toBe('tooFar');
     process.env.NODE_ENV = original;
   });
 
@@ -116,6 +117,7 @@ describe('POST /api/checkins/:slug', () => {
     const res = await request(app).post('/api/checkins/charles-bridge').set('Authorization', `Bearer ${token}`).send({});
 
     expect(res.status).toBe(409);
+    expect(res.body.code).toBe('alreadyCheckedIn');
     process.env.NODE_ENV = original;
   });
 

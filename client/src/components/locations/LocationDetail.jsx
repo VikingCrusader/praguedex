@@ -26,6 +26,7 @@ import {
   lockOpenIcon,
 } from "../../utils/rarity";
 import { playUnlockSound } from "../../utils/sound";
+import { errorText } from '../../utils/apiError';
 
 const formatDate = (d) => new Date(d).toISOString().slice(0, 10);
 
@@ -128,7 +129,7 @@ export default function LocationDetail({
       applyProgress(res.data.levelInfo, res.data.totalXP);
       onCheckIn(slug, res.data); // update grid immediately
     } catch (err) {
-      setError(err.response?.data?.message || err.message || "Check-in failed");
+      setError(errorText(err, t, 'error.checkInFailed'));
     } finally {
       setActionLoading(false);
     }

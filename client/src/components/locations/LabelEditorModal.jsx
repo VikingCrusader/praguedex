@@ -1,12 +1,14 @@
 import { useState } from 'react';
 import { useWindowEntrance } from '../../hooks/useModalEntrance';
 import { locationAPI } from '../../services/api';
-import { useLang } from '../../context/LanguageContext';
+import { useLang, useT } from '../../context/LanguageContext';
 import { LABEL_DEFINITIONS } from '../../utils/pixelArtMap';
+import { errorText } from '../../utils/apiError';
 
 export default function LabelEditorModal({ location, onClose, onUpdated }) {
   const { overlayRef, modalRef, close } = useWindowEntrance(onClose);
   const { lang } = useLang();
+  const t = useT();
   const [selected, setSelected] = useState(location.labels || []);
   const [loading, setLoading]   = useState(false);
   const [error, setError]       = useState('');
@@ -26,7 +28,7 @@ export default function LabelEditorModal({ location, onClose, onUpdated }) {
       onUpdated(res.data);
       onClose();
     } catch (err) {
-      setError(err.response?.data?.message || 'Failed to save');
+      setError(errorText(err, t, 'error.saveFailed'));
     } finally {
       setLoading(false);
     }

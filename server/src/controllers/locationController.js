@@ -123,7 +123,7 @@ async function forEditor(location, user) {
 export async function getLocation(req, res, next) {
   try {
     const location = await Location.findOne({ slug: req.params.slug });
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
 
     if (!location.description.en || !location.description.cz || !location.description.zh) {
       try {
@@ -177,7 +177,7 @@ export async function getLocation(req, res, next) {
 export async function deleteLocation(req, res, next) {
   try {
     const location = await Location.findOne({ slug: req.params.slug });
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
 
     if (location.coverImage?.startsWith('/pixel-art/')) {
       fs.unlink(path.join(PIXEL_ART_DIR, path.basename(location.coverImage)), () => {});
@@ -196,7 +196,7 @@ export async function deleteLocation(req, res, next) {
 export async function updateLocation(req, res, next) {
   try {
     const location = await Location.findOne({ slug: req.params.slug });
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
 
     const { name, localizedNames, labels, coordinates, wikipediaUrl, description, rarity } = req.body;
 
@@ -217,7 +217,7 @@ export async function updateLocation(req, res, next) {
     if (description) {
       // Same rule as reading: only the story of a card you collected (or added).
       if (!isOwnCard(location, req.user) && !(await CheckIn.exists({ user: req.user._id, location: location._id }))) {
-        return res.status(403).json({ message: 'Collect this card before editing its story' });
+        return res.status(403).json({ code: 'storyLocked', message: 'Collect this card before editing its story' });
       }
       if (description.en !== undefined) location.description.en = description.en;
       if (description.cz !== undefined) location.description.cz = description.cz;
@@ -273,7 +273,7 @@ export async function uploadCoverImage(req, res, next) {
     if (!req.file) return res.status(400).json({ message: 'No image file provided' });
 
     const location = await Location.findOne({ slug: req.params.slug });
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
 
     // Clean up old local file if it predates the Cloudinary migration
     if (location.coverImage?.startsWith('/pixel-art/')) {

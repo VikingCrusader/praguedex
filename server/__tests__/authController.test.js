@@ -64,6 +64,7 @@ describe('POST /api/auth/register', () => {
       username: 'someoneelse', email: 'dupe@test.com', password: 'password123',
     });
     expect(res.status).toBe(409);
+    expect(res.body.code).toBe('accountTaken');
   });
 
   test('409s on duplicate username', async () => {
@@ -74,6 +75,7 @@ describe('POST /api/auth/register', () => {
       username: 'dupeuser', email: 'b@test.com', password: 'password123',
     });
     expect(res.status).toBe(409);
+    expect(res.body.code).toBe('accountTaken');
   });
 });
 
@@ -98,6 +100,7 @@ describe('POST /api/auth/login', () => {
       email: 'novak@test.com', password: 'wrongpassword',
     });
     expect(res.status).toBe(401);
+    expect(res.body.code).toBe('invalidCredentials');
   });
 
   test('401s on unknown email', async () => {
@@ -130,6 +133,7 @@ describe('GET /api/auth/me', () => {
   test('401s without a token', async () => {
     const res = await request(app).get('/api/auth/me');
     expect(res.status).toBe(401);
+    expect(res.body.code).toBe('sessionExpired');
   });
 
   test('401s with an invalid token', async () => {

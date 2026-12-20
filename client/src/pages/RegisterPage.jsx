@@ -7,6 +7,7 @@ import { useTheme } from '../context/ThemeContext';
 import AuthPrefs from '../components/auth/AuthPrefs';
 import { PWA_LAYOUT } from '../utils/appMode';
 import { markInstallPromptPending } from '../utils/installPrompt';
+import { errorText } from '../utils/apiError';
 
 export default function RegisterPage() {
   const { login } = useAuth();
@@ -29,7 +30,7 @@ export default function RegisterPage() {
       login(res.data.token, res.data.user);
       navigate('/explore');
     } catch (err) {
-      setError(err.response?.data?.message || 'Registration failed');
+      setError(errorText(err, t, 'error.registerFailed'));
     } finally {
       setLoading(false);
     }

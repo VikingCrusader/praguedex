@@ -6,6 +6,7 @@ import { resetGuideWelcome } from '../utils/guideWelcome';
 import AuthPrefs from '../components/auth/AuthPrefs';
 import { PWA_LAYOUT } from '../utils/appMode';
 import { useT } from '../context/LanguageContext';
+import { errorText } from '../utils/apiError';
 
 export default function LoginPage() {
   const { login, continueAsGuest } = useAuth();
@@ -25,7 +26,7 @@ export default function LoginPage() {
       login(res.data.token, res.data.user);
       navigate('/explore');
     } catch (err) {
-      setError(err.response?.data?.message || 'Login failed');
+      setError(errorText(err, t, 'error.loginFailed'));
     } finally {
       setLoading(false);
     }

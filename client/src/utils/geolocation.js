@@ -56,9 +56,17 @@ subscribeToLocationConsent(() => {
 // opens first and a "Not now" rejects without touching the GPS. Only call
 // this for something the user started (a check-in, a guess), since it may
 // open that dialog; background callers check hasLocationConsent() first.
+// The error carries a `code` so the page can say it in the player's language
+// (utils/apiError.js).
+function geoError(code, message) {
+  const e = new Error(message);
+  e.code = code;
+  return e;
+}
+
 export async function getCurrentPosition() {
   if (!hasLocationConsent() && !(await requestLocationConsent())) {
-    throw new Error('Location use is turned off. You can allow it under Privacy.');
+    throw geoError('locationOff', 'Location use is turned off. You can allow it under Privacy.');
   }
   return new Promise((resolve, reject) => {
     // Use watchPosition's last result if it's less than 60 seconds old
@@ -67,7 +75,7 @@ export async function getCurrentPosition() {
       return;
     }
     if (!navigator.geolocation) {
-      reject(new Error('Geolocation is not supported by your browser'));
+      reject(geoError('noGeolocation', 'Geolocation is not supported by your browser'));
       return;
     }
     navigator.geolocation.getCurrentPosition(
@@ -79,9 +87,9 @@ export async function getCurrentPosition() {
       },
       err => {
         if (err.code === err.PERMISSION_DENIED) {
-          reject(new Error('Location permission denied'));
+          reject(geoError('locationDenied', 'Location permission denied'));
         } else {
-          reject(new Error('Could not get your location'));
+          reject(geoError('locationUnavailable', 'Could not get your location'));
         }
       },
       { enableHighAccuracy: true, timeout: 15000, maximumAge: 30000 }

@@ -2,12 +2,14 @@ import { useState } from 'react';
 import { useWindowEntrance } from '../../hooks/useModalEntrance';
 import { locationAPI } from '../../services/api';
 import { LABEL_DEFINITIONS } from '../../utils/pixelArtMap';
-import { useLang } from '../../context/LanguageContext';
+import { useLang, useT } from '../../context/LanguageContext';
 import { RARITY_XP, RARITY_VAR, RARITY_LABEL, CITY_RARITIES } from '../../utils/rarity';
+import { errorText } from '../../utils/apiError';
 
 export default function EditLocationForm({ location, onClose, onUpdated }) {
   const { overlayRef, modalRef, close } = useWindowEntrance(onClose);
   const { lang } = useLang();
+  const t = useT();
   const [form, setForm] = useState({
     name:         location.name                   || '',
     nameCz:       location.localizedNames?.cz     || '',
@@ -116,7 +118,7 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
       onUpdated(updated);
       onClose();
     } catch (err) {
-      setError(err.response?.data?.message || 'Failed to save changes');
+      setError(errorText(err, t, 'error.saveFailed'));
     } finally {
       setLoading(false);
     }

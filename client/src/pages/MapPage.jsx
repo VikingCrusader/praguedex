@@ -40,6 +40,7 @@ import { getArt, LABEL_DEFINITIONS, LABEL_COLORS } from '../utils/pixelArtMap';
 import { getLocalCoverPath } from '../utils/localCover';
 import { RARITY_VAR, RARITY_LABEL, CITY_RARITIES, ALL_RARITIES, lockClosedIcon, useFindable, withSecret, hasSecretCard } from '../utils/rarity';
 import { playUnlockSound } from '../utils/sound';
+import { errorText } from '../utils/apiError';
 
 const formatDate = (d) => new Date(d).toISOString().slice(0, 10);
 // The page's layouts (.map-board in pixelart.css): a 2K screen as designed; Macs the
@@ -597,7 +598,7 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
       applyProgress(res.data.levelInfo, res.data.totalXP);
       onCheckIn(slug, res.data);
     } catch (err) {
-      setCheckInError(err.response?.data?.message || err.message || 'Check-in failed');
+      setCheckInError(errorText(err, t, 'error.checkInFailed'));
     } finally { setActionLoading(false); }
   };
 

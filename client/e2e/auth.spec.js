@@ -41,9 +41,9 @@ test.describe('Register', () => {
     await expect(page.getByText('0 XP · Lv 1')).toBeVisible();
   });
 
-  test('registering with a taken email shows the server error', async ({ page }) => {
+  test('registering with a taken email shows the error in the player\'s language', async ({ page }) => {
     await page.route('**/api/auth/register', route =>
-      route.fulfill({ status: 409, json: { message: 'Email already registered' } })
+      route.fulfill({ status: 409, json: { code: 'accountTaken', message: 'Email or username already in use' } })
     );
 
     await page.goto('/register');
@@ -52,7 +52,7 @@ test.describe('Register', () => {
     await page.locator('input[name="password"]').fill('secret123');
     await page.getByRole('button', { name: '▶ Start Exploring' }).click();
 
-    await expect(page.getByText('Email already registered')).toBeVisible();
+    await expect(page.getByText('That email or username is already in use.')).toBeVisible();
     await expect(page).toHaveURL(/\/register$/);
   });
 });
@@ -60,7 +60,7 @@ test.describe('Register', () => {
 test.describe('Login', () => {
   test('wrong credentials show an inline error and keep the user on the login page', async ({ page }) => {
     await page.route('**/api/auth/login', route =>
-      route.fulfill({ status: 401, json: { message: 'Invalid email or password' } })
+      route.fulfill({ status: 401, json: { code: 'invalidCredentials', message: 'Invalid credentials' } })
     );
 
     await page.goto('/login');
@@ -68,8 +68,23 @@ test.describe('Login', () => {
     await page.locator('input[name="password"]').fill('wrongpass');
     await page.getByRole('button', { name: '▶ Enter Prague' }).click();
 
-    await expect(page.getByText('Invalid email or password')).toBeVisible();
+    await expect(page.getByText('Wrong email or password.')).toBeVisible();
     await expect(page).toHaveURL(/\/login$/);
+  });
+
+  test('in German, a server error reads in German, not the server\'s English', async ({ page }) => {
+    await page.addInitScript(() => localStorage.setItem('lang', 'de'));
+    await page.route('**/api/auth/login', route =>
+      route.fulfill({ status: 401, json: { code: 'invalidCredentials', message: 'Invalid credentials' } })
+    );
+
+    await page.goto('/login');
+    await page.locator('input[name="email"]').fill('nobody@example.com');
+    await page.locator('input[name="password"]').fill('wrongpass');
+    await page.locator('input[name="password"]').press('Enter');
+
+    await expect(page.getByText('E-Mail oder Passwort ist falsch.')).toBeVisible();
+    await expect(page.getByText('Invalid credentials')).toHaveCount(0);
   });
 
   test('successful login redirects to Explore and shows XP in the navbar', async ({ page }) => {

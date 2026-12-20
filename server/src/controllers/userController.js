@@ -533,22 +533,22 @@ export async function drawRandomLocation(req, res, next) {
 export async function guessHiddenDraw(req, res, next) {
   try {
     const pos = parsePosition(req.body);
-    if (!pos) return res.status(400).json({ message: 'Location coordinates are required to guess' });
+    if (!pos) return res.status(400).json({ code: 'positionRequired', message: 'Location coordinates are required to guess' });
 
     const user = await User.findById(req.user._id);
     const draw = user.randomDraw || {};
     if (!isDrawActive(draw) || draw.bonusUsed || draw.forfeited) {
-      return res.status(409).json({ message: 'No treasure hunt in progress' });
+      return res.status(409).json({ code: 'noHunt', message: 'No treasure hunt in progress' });
     }
 
     const location = await Location.findOne({ slug: draw.slug });
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
 
     const d = haversineDistance(pos.lat, pos.lng, location.coordinates.lat, location.coordinates.lng);
 
     if (d <= HIDDEN_DRAW_HIT_M) {
       const existing = await CheckIn.findOne({ user: user._id, location: location._id });
-      if (existing) return res.status(409).json({ message: 'Already checked in' });
+      if (existing) return res.status(409).json({ code: 'alreadyCheckedIn', message: 'Already checked in' });
       const result = await recordCheckIn(user, location, {
         xpEarned: huntXp(location.xpReward, huntStepOf(draw)),
         huntMultiplier: HUNT_MULTIPLIERS[huntStepOf(draw)],
@@ -583,12 +583,12 @@ export async function takeHuntClue(req, res, next) {
     const user = await User.findById(req.user._id);
     const draw = user.randomDraw || {};
     if (!isDrawActive(draw) || draw.bonusUsed || draw.forfeited) {
-      return res.status(409).json({ message: 'No treasure hunt in progress' });
+      return res.status(409).json({ code: 'noHunt', message: 'No treasure hunt in progress' });
     }
     const location = await Location.findOne({ slug: draw.slug }).lean();
-    if (!location) return res.status(404).json({ message: 'Location not found' });
+    if (!location) return res.status(404).json({ code: 'locationNotFound', message: 'Location not found' });
     const key = nextClueKey(draw, location);
-    if (!key) return res.status(409).json({ message: 'No clue left' });
+    if (!key) return res.status(409).json({ code: 'noClueLeft', message: 'No clue left' });
 
     // Conditional on the clue count so a double-tap can't take two clues.
     const clueCount = draw.clues?.length || 0;

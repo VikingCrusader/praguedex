@@ -39563,6 +39563,547 @@ export const historyEvents = [
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Lobositz"
   },
+  // Sources: Frederick II, Histoire de la guerre de sept ans, ch. VI (Oeuvres
+  // posthumes, archive.org bub_gb_wj9NC6RUC7IC; quote 0, Krockow and the 40,000);
+  // cs.wikipedia "Bitva u Štěrbohol" (after Svátek, Richter, Pernes, Millar,
+  // Mitford) for the king's sick night, the ponds sown with oats, Schwerin's
+  // cry (tradition; another version is "Heran, meine Kinder!"), Charles fainting.
+  // Losses vary: about 13-14,000 Prussians, 13-17,000 Austrians with prisoners.
+  {
+    "slug": "the-field-was-a-fishpond-1757",
+    "era": "prague-under-siege",
+    "startYear": 1757.35,
+    "tone": "humorous",
+    "year": {
+      "en": "1757",
+      "cz": "1757",
+      "zh": "1757年",
+      "de": "1757"
+    },
+    "title": {
+      "en": "The Meadow Was a Fishpond",
+      "cz": "Ta louka byl rybník",
+      "zh": "那片草地是鱼塘",
+      "de": "Die Wiese war ein Fischteich"
+    },
+    "hookLine": {
+      "en": "On 6 May 1757 more than a hundred and twenty thousand men fought just east of Prague. The Prussians had chosen a gentle green slope for their attack. Nobody had told them about the carp.",
+      "cz": "Šestého května 1757 se východně od Prahy střetlo přes sto dvacet tisíc mužů. Prusové si pro útok vybrali mírný zelený svah. O kaprech jim nikdo neřekl.",
+      "zh": "1757年5月6日，十二万多人在布拉格城东打了一仗。普军挑了一片平缓的绿草坡进攻，可没人告诉他们，那里是养鲤鱼的。",
+      "de": "Am 6. Mai 1757 kämpften östlich von Prag mehr als hundertzwanzigtausend Mann. Die Preußen hatten sich für den Angriff einen sanften grünen Hang ausgesucht. Von den Karpfen hatte ihnen niemand erzählt."
+    },
+    "summary": {
+      "zh": "1757年4月，奥军还散在冬营里，腓特烈已经分几路翻过了边境的山。布朗元帅措手不及，一路退到布拉格。玛丽亚·特蕾莎的小叔子、洛林的卡尔亲王也赶到了，接过了指挥权。布朗想趁普军没到齐先动手，亲王却要等援兵。\n\n[[link:frederick-s-lesson-1744]]十三年前[[/link]]来过的那位国王，就这样又到了布拉格城下。他把大本营设在韦莱斯拉温，5月5日在北边架桥过了伏尔塔瓦河。当天夜里，施威林元帅带着另一路普军，赶到普罗塞克的高地上跟他会合。\n\n施威林七十二岁了。当年在[[link:fire-on-every-side-1741]]莫尔维茨[[/link]]，就是他把国王劝离战场，再自己打赢了那一仗。这回他劝国王歇一天，让赶了一夜路的士兵喘口气。国王不肯：奥地利的道恩元帅正带着援军赶来，离布拉格只剩五十来公里。\n\n5月6日清早，国王吐了一整夜，差点爬不上马。六万奥军守在从杰式卡山到基耶的高地上，前面是罗基特卡河的深谷，正面根本攻不上去。施威林去东边探了路，回来说：什捷尔博霍利那边坡缓，前面是一片绿草地，正好进攻。\n\n普军于是绕了个大圈，经多尔尼波切尔尼采往南走。奥军直到上午九点左右才看明白，赶紧调兵去堵。\n\n十点来钟，普鲁士步兵排着整齐的横队走上草地，一脚陷进了烂泥，有的没到膝盖。[[b]]那不是草地，是放干了水的鱼塘。[[/b]]塘底种着燕麦，等重新灌上水，就是鲤鱼苗的第一顿饭。\n\n队形散了，奥军的大炮开了火。几分钟里就倒下了近一千人，剩下的掉头往回跑。施威林抓过自己那个团的军旗，骑马冲到最前面，据说喊了一声：“不是胆小鬼的，跟我来！”没走多远，他就中了五颗霰弹，当场阵亡。\n\n奥军追了出来，可布朗的腿随即被炮弹打碎，被人抬进了城。卡尔亲王去拦溃逃的骑兵，急得当场昏了过去。[[b]]一个断了腿，一个不省人事，奥军一下子没了主帅。[[/b]]\n\n追出去的右翼和原地没动的左翼之间，在基耶附近裂开了一道大口子。普军从那里涌了进来。奥军退到马莱谢采一带又挡了一阵，下午三点左右，胜负已定。\n\n两边死伤和被俘的，加起来超过两万五千人。这是18世纪捷克土地上最血腥的一仗。国王后来先算了自己的损失，又补上一句，说这还没算施威林：\n\n[[quote:0]]\n\n第二天，国王派人进城劝降。他知道有些败兵逃进了布拉格，却不知道有多少。使者进城一看，大吃一惊：卡尔亲王在里面，还带着四万奥军。\n\n仗是国王打赢的。[[b]]可现在，布拉格得养活四万张多出来的嘴，而普鲁士人正在把大炮往山上拉。[[/b]]",
+      "en": "In April 1757 the Austrians were still scattered in winter quarters when Frederick came over the border mountains in several columns. Field Marshal Browne was caught off guard and fell back all the way to Prague. Maria Theresa's brother-in-law, Prince Charles of Lorraine, arrived too and took over the command. Browne wanted to strike before the Prussians had joined up; the prince preferred to wait for reinforcements.\n\nSo the king who had been here [[link:frederick-s-lesson-1744]]thirteen years earlier[[/link]] stood outside Prague again. He set up his headquarters at Veleslavín and on 5 May bridged the Vltava north of the city. That night Field Marshal Schwerin brought up another Prussian army to join him on the heights of Prosek.\n\nSchwerin was seventy-two. At [[link:fire-on-every-side-1741]]Mollwitz[[/link]] it was he who had talked the king into leaving the field and then won the battle himself. This time he asked the king for a day's rest, for men who had marched through the night. The king refused: the Austrian Marshal Daun was on his way with reinforcements, only some fifty kilometres off.\n\nEarly on 6 May the king, who had been sick all night, could barely get on his horse. Sixty thousand Austrians held the heights from Žižka's hill to Kyje, behind the deep valley of the Rokytka; from the front there was no way up. Schwerin rode east to look for another way and came back with good news: near Štěrboholy the slope was gentle, with green meadows in front of it, just right for an attack.\n\nSo the Prussians made a wide circle, past Dolní Počernice and south. The Austrians did not grasp what was happening until about nine in the morning, and rushed troops across to block them.\n\nAround ten the Prussian infantry walked onto the meadow in neat lines and sank into mud, some of them to the knee. [[b]]It was not a meadow. It was a drained fishpond.[[/b]] The bottom had been sown with oats, which, once the water was let back in, would be the young carp's first meal.\n\nThe lines came apart, and the Austrian guns opened fire. Within minutes nearly a thousand men were down and the rest were running back. Schwerin seized the flag of his own regiment and rode out in front, shouting, it is said, \"Whoever is no coward, follow me!\" He had not gone far when five balls of grapeshot struck him, and he died on the spot.\n\nThe Austrians came out in pursuit, but then a cannonball smashed Browne's leg and he was carried into the city. Prince Charles, trying to stop his fleeing cavalry, worked himself up until he fainted. [[b]]One had a shattered leg and the other was unconscious: all at once the Austrian army had no commander.[[/b]]\n\nBetween the right wing, which had moved off, and the left, which had stayed where it was, a wide gap opened near Kyje, and the Prussians poured through. The Austrians held on for a while around Malešice, but by about three in the afternoon it was decided.\n\nDead, wounded and captured, the two sides together lost more than twenty-five thousand men. It was the bloodiest battle fought on Czech soil in the 18th century. The king later set down his own losses, and added that this was without counting Schwerin:\n\n[[quote:0]]\n\nThe next day the king sent an officer to call on the city to surrender. He knew that some of the beaten army had fled into Prague, but not how many. The officer went in and was astonished: Prince Charles was there, and with him forty thousand Austrians.\n\nThe king had won the battle. [[b]]But now Prague had forty thousand extra mouths to feed, and the Prussians were hauling their guns up the hills.[[/b]]",
+      "cz": "V dubnu 1757 byli Rakušané ještě rozptýlení v zimních kvartýrech, když Fridrich v několika proudech překročil pohraniční hory. Polního maršála Browna to zaskočilo a ustoupil až k Praze. Dorazil i švagr Marie Terezie, princ Karel Lotrinský, a převzal velení. Browne chtěl udeřit dřív, než se Prusové spojí, princ chtěl raději počkat na posily.\n\nA tak král, který tu byl už [[link:frederick-s-lesson-1744]]před třinácti lety[[/link]], stál zase před Prahou. Hlavní stan si zřídil ve Veleslavíně a 5. května přemostil Vltavu severně od města. V noci k němu na prosecké výšiny přivedl druhou pruskou armádu polní maršál Schwerin.\n\nSchwerinovi bylo dvaasedmdesát. U [[link:fire-on-every-side-1741]]Molvic[[/link]] to byl on, kdo krále přemluvil k odjezdu z bojiště a pak bitvu vyhrál sám. Tentokrát krále žádal o den odpočinku pro muže, kteří pochodovali celou noc. Král odmítl: blížil se rakouský maršál Daun s posilami a zbývalo mu už jen asi padesát kilometrů.\n\nŠestého května ráno se král, který celou noc zvracel, sotva dostal do sedla. Šedesát tisíc Rakušanů drželo výšiny od Žižkova po Kyje, před sebou měli hluboké údolí Rokytky a zepředu se k nim nedalo dostat. Schwerin se vydal na východ hledat jinou cestu a vrátil se s dobrou zprávou: u Štěrbohol je svah mírný a před ním zelené louky, na útok jako stvořené.\n\nPrusové tedy udělali velký oblouk kolem Dolních Počernic a dál na jih. Rakušané pochopili, co se děje, až kolem deváté dopoledne, a spěšně tam přesouvali vojáky.\n\nKolem desáté vkročila pruská pěchota v úhledných řadách na louku a zabořila se do bláta, někde až po kolena. [[b]]Nebyla to louka. Byl to vypuštěný rybník.[[/b]] Na dně byl zasetý oves, který měl po napuštění posloužit jako první krmení kapřího potěru.\n\nŘady se rozpadly a rakouská děla spustila palbu. Během několika minut leželo na zemi skoro tisíc mužů a zbytek utíkal zpátky. Schwerin popadl prapor vlastního pluku, vyjel dopředu a prý zvolal: „Kdo není zbabělec, za mnou!“ Daleko nedojel. Zasáhlo ho pět kartáčových kulí a na místě zemřel.\n\nRakušané se pustili za Prusy, jenže pak dělová koule rozdrtila Brownovi nohu a museli ho odnést do města. Princ Karel se snažil zastavit prchající jízdu a rozčilil se tak, že omdlel. [[b]]Jeden měl rozdrcenou nohu, druhý byl v bezvědomí: rakouská armáda byla rázem bez velitele.[[/b]]\n\nMezi pravým křídlem, které se přesunulo, a levým, které zůstalo na místě, vznikla u Kyjí široká mezera a Prusové se do ní nahrnuli. U Malešic se Rakušané ještě chvíli drželi, ale kolem třetí odpoledne bylo rozhodnuto.\n\nNa mrtvých, raněných a zajatých ztratily obě strany dohromady přes pětadvacet tisíc mužů. Byla to nejkrvavější bitva 18. století na českém území. Král později sečetl své ztráty a dodal, že v nich není započítán Schwerin:\n\n[[quote:0]]\n\nDruhý den poslal král do města důstojníka s výzvou, ať se vzdá. Věděl, že část poražených utekla do Prahy, ale nevěděl kolik. Důstojník vešel dovnitř a nestačil se divit: byl tam princ Karel a s ním čtyřicet tisíc Rakušanů.\n\nBitvu vyhrál král. [[b]]Praha teď ale měla živit o čtyřicet tisíc krků víc a Prusové už tahali děla na kopce.[[/b]]",
+      "de": "Im April 1757 lagen die Österreicher noch verstreut in den Winterquartieren, als Friedrich in mehreren Kolonnen über die Grenzgebirge kam. Feldmarschall Browne wurde überrascht und wich bis nach Prag zurück. Auch Maria Theresias Schwager, Prinz Karl von Lothringen, traf ein und übernahm den Oberbefehl. Browne wollte zuschlagen, bevor sich die Preußen vereinigten; der Prinz wollte lieber auf Verstärkung warten.\n\nSo stand der König, der schon [[link:frederick-s-lesson-1744]]dreizehn Jahre zuvor[[/link]] hier gewesen war, wieder vor Prag. Sein Hauptquartier nahm er in Weleslawin, und am 5. Mai schlug er nördlich der Stadt eine Brücke über die Moldau. In der Nacht führte ihm Feldmarschall Schwerin auf den Höhen von Prosek ein zweites preußisches Heer zu.\n\nSchwerin war zweiundsiebzig. Bei [[link:fire-on-every-side-1741]]Mollwitz[[/link]] hatte er den König überredet, das Schlachtfeld zu verlassen, und dann die Schlacht selbst gewonnen. Diesmal bat er den König um einen Ruhetag für Männer, die die ganze Nacht marschiert waren. Der König lehnte ab: Der österreichische Feldmarschall Daun war mit Verstärkung unterwegs und nur noch etwa fünfzig Kilometer entfernt.\n\nAm frühen Morgen des 6. Mai kam der König, der sich die ganze Nacht übergeben hatte, kaum aufs Pferd. Sechzigtausend Österreicher hielten die Höhen vom Ziskaberg bis Kyje, vor sich das tiefe Tal der Rokytka; von vorn war da nicht hinaufzukommen. Schwerin suchte im Osten einen anderen Weg und kam mit guter Nachricht zurück: Bei Sterbohol sei der Hang sanft, davor lägen grüne Wiesen, für einen Angriff wie geschaffen.\n\nAlso zogen die Preußen in weitem Bogen an Dolní Počernice vorbei nach Süden. Erst gegen neun Uhr vormittags begriffen die Österreicher, was geschah, und warfen eilig Truppen hinüber.\n\nGegen zehn betrat die preußische Infanterie in sauberen Linien die Wiese und versank im Schlamm, mancher bis zum Knie. [[b]]Es war keine Wiese. Es war ein abgelassener Fischteich.[[/b]] Auf dem Grund war Hafer gesät, der nach dem Fluten die erste Mahlzeit der jungen Karpfen werden sollte.\n\nDie Linien lösten sich auf, und die österreichischen Kanonen eröffneten das Feuer. Binnen Minuten lagen fast tausend Mann am Boden, der Rest lief zurück. Schwerin ergriff die Fahne seines eigenen Regiments, ritt nach vorn und soll gerufen haben: „Wer kein Feigling ist, mir nach!“ Er kam nicht weit. Fünf Kartätschenkugeln trafen ihn, und er war auf der Stelle tot.\n\nDie Österreicher setzten nach, doch dann zerschmetterte eine Kanonenkugel Browne das Bein, und er wurde in die Stadt getragen. Prinz Karl versuchte, seine fliehende Reiterei aufzuhalten, und regte sich so auf, dass er in Ohnmacht fiel. [[b]]Der eine hatte ein zerschmettertes Bein, der andere war bewusstlos: Mit einem Schlag hatte das österreichische Heer keinen Befehlshaber mehr.[[/b]]\n\nZwischen dem rechten Flügel, der abgerückt war, und dem linken, der stehen geblieben war, klaffte bei Kyje eine breite Lücke, und die Preußen strömten hinein. Bei Maleschitz hielten die Österreicher noch eine Weile stand, doch gegen drei Uhr nachmittags war die Schlacht entschieden.\n\nAn Toten, Verwundeten und Gefangenen verloren beide Seiten zusammen über fünfundzwanzigtausend Mann. Es war die blutigste Schlacht des 18. Jahrhunderts auf tschechischem Boden. Der König zählte später seine Verluste auf und fügte hinzu, Schwerin sei dabei nicht mitgerechnet:\n\n[[quote:0]]\n\nAm nächsten Tag schickte der König einen Offizier, der die Stadt zur Übergabe auffordern sollte. Dass ein Teil der Geschlagenen nach Prag geflohen war, wusste er, aber nicht, wie viele. Der Offizier ging hinein und staunte: Prinz Karl war da und mit ihm vierzigtausend Österreicher.\n\nDie Schlacht hatte der König gewonnen. [[b]]Doch nun hatte Prag vierzigtausend Mäuler mehr zu stopfen, und die Preußen zogen ihre Kanonen schon auf die Hügel.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "He alone was worth more than ten thousand men. His death withered the laurels of a victory bought with blood too precious. That day saw the pillars of the Prussian infantry fall.",
+          "cz": "On sám měl cenu víc než deseti tisíc mužů. Jeho smrtí uvadly vavříny vítězství vykoupeného příliš drahou krví. Toho dne padly sloupy pruské pěchoty.",
+          "zh": "单他一个人，就抵得上一万多士兵。他一死，胜利的桂冠也枯萎了，这场胜利是用太宝贵的血换来的。这一天，普鲁士步兵的栋梁纷纷倒下。",
+          "de": "Er allein war mehr wert als zehntausend Mann. Sein Tod ließ die Lorbeeren eines Sieges welken, der mit allzu kostbarem Blut erkauft war. An diesem Tag fielen die Säulen der preußischen Infanterie."
+        },
+        "attribution": {
+          "en": "Frederick II, Histoire de la guerre de sept ans, chapter VI (translated)",
+          "cz": "Fridrich II., Histoire de la guerre de sept ans, kapitola VI (přeloženo)",
+          "zh": "腓特烈二世，《七年战争史》第六章（转译）",
+          "de": "Friedrich II., Histoire de la guerre de sept ans, Kapitel VI (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-bitvy-u-sterbohol",
+        "relation": {
+          "en": "The battle's memorial, remembering Schwerin and Browne, the two field marshals it killed",
+          "cz": "Památník bitvy připomíná Schwerina i Browna, oba polní maršály, které stála život",
+          "zh": "战役纪念碑，纪念因这一仗而死的两位元帅：施威林和布朗",
+          "de": "Das Denkmal der Schlacht erinnert an Schwerin und Browne, die beiden Feldmarschälle, die sie das Leben kostete"
+        }
+      },
+      {
+        "slug": "zamek-veleslavin",
+        "relation": {
+          "en": "Frederick II had his headquarters here in May 1757",
+          "cz": "V květnu 1757 tu měl hlavní stan Fridrich II.",
+          "zh": "1757年5月，腓特烈二世把大本营设在这里",
+          "de": "Im Mai 1757 hatte Friedrich II. hier sein Hauptquartier"
+        }
+      },
+      {
+        "slug": "kostel-svateho-vaclava-prosek",
+        "relation": {
+          "en": "The two Prussian armies joined up on the heights of Prosek in the night before the battle",
+          "cz": "Na proseckých výšinách se v noci před bitvou spojily obě pruské armády",
+          "zh": "战役前夜，两路普军在普罗塞克的高地上会合",
+          "de": "Auf den Höhen von Prosek vereinigten sich in der Nacht vor der Schlacht die beiden preußischen Heere"
+        }
+      },
+      {
+        "slug": "kostel-svateho-bartolomeje-kyje",
+        "relation": {
+          "en": "The Austrian line reached as far as Kyje; the gap that opened near the village decided the battle",
+          "cz": "Rakouská linie sahala až ke Kyjím; mezera, která se u vsi otevřela, bitvu rozhodla",
+          "zh": "奥军阵线一直排到基耶；村子附近裂开的缺口，决定了这一仗的胜负",
+          "de": "Die österreichische Linie reichte bis Kyje; die Lücke, die sich beim Dorf auftat, entschied die Schlacht"
+        }
+      },
+      {
+        "slug": "vyklenkova-kaple-malesice",
+        "relation": {
+          "en": "A chapel built in memory of the battle at Malešice, where the Austrians made their last stand that afternoon",
+          "cz": "Kaple na paměť bitvy v Malešicích, kde se Rakušané toho odpoledne naposledy postavili na odpor",
+          "zh": "马莱谢采为纪念这场战役而建的小教堂；那天下午，奥军在这一带作了最后的抵抗",
+          "de": "Eine Kapelle zum Gedenken an die Schlacht in Maleschitz, wo die Österreicher an jenem Nachmittag zum letzten Mal standhielten"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-field-was-a-fishpond-1757.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "East of Prague, 6 May 1757: the Prussian lines march in good order up to a drained fishpond and come apart in the mud, while old Marshal Schwerin rides ahead with the flag. From the slope on the right the Austrian guns open fire; below the sluice, a carp looks on.",
+        "cz": "Východně od Prahy, 6. května 1757: pruské řady dopochodují v dokonalém pořádku k vypuštěnému rybníku a v bahně se rozpadnou, starý maršál Schwerin jede s praporem napřed. Ze svahu vpravo pálí rakouská děla; pod stavidlem přihlíží kapr.",
+        "zh": "1757年5月6日，布拉格城东：普军排着整齐的队列走到放干水的鱼塘边，一进烂泥就散了，老元帅施威林举着军旗骑马冲在前面。右边坡上，奥军的大炮正在开火；水闸下面，一条鲤鱼在旁观。",
+        "de": "Östlich von Prag, 6. Mai 1757: Die preußischen Linien marschieren in bester Ordnung bis an einen abgelassenen Fischteich und lösen sich im Schlamm auf, während der alte Feldmarschall Schwerin mit der Fahne vorausreitet. Vom Hang rechts feuern die österreichischen Kanonen; unterhalb der Schleuse schaut ein Karpfen zu."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_%C5%A0t%C4%9Brboholy"
+  },
+  // Sources: Emanuel Poche, "Válečné škody v Praze za válek Marie Terezie",
+  // Staletá Praha 1987 (St Vitus 31 May-8 June, 215 holes, 30 fires; Karlov 800
+  // balls; Černín Palace; Charles moving to the Klementinum); cs.wikipedia
+  // "Pruské obléhání Prahy (1757)" (shot counts from Prussian records, 880
+  // houses, paving taken up, sorties, 28 civilians); Frederick II, Histoire de la
+  // guerre de sept ans, ch. VI (quote 1, casemates, horsemeat, 13 June);
+  // Radio Prague 8840255 (Břevnov graves, 1,055 remains); synagogue.cz/node/113
+  // and Jewish Encyclopedia (Landau); ADB "Käsebier" after Retzow 1802. Song:
+  // broadside, Deutscher Liederhort 1856 no. 182 (volksliederarchiv.de).
+  {
+    "slug": "streets-without-paving-1757",
+    "era": "prague-under-siege",
+    "startYear": 1757.42,
+    "tone": "serious",
+    "year": {
+      "en": "1757",
+      "cz": "1757",
+      "zh": "1757年",
+      "de": "1757"
+    },
+    "title": {
+      "en": "The Streets Without Paving",
+      "cz": "Ulice bez dlažby",
+      "zh": "撬掉石板的街道",
+      "de": "Straßen ohne Pflaster"
+    },
+    "hookLine": {
+      "en": "In the early summer of 1757 more than eighty thousand Prussian balls and shells came down on Prague. The people moved into their cellars, and took up the paving in the streets.",
+      "cz": "Počátkem léta 1757 dopadlo na Prahu přes osmdesát tisíc pruských koulí a granátů. Lidé se přestěhovali do sklepů a v ulicích vytrhali dlažbu.",
+      "zh": "1757年初夏，八万多发普鲁士的炮弹和榴弹打向布拉格。人们搬进了地窖，还把街上的石板都撬了起来。",
+      "de": "Im Frühsommer 1757 gingen über achtzigtausend preußische Kugeln und Granaten auf Prag nieder. Die Menschen zogen in die Keller und rissen in den Straßen das Pflaster heraus."
+    },
+    "summary": {
+      "zh": "四万奥军退进布拉格，城里一下子挤得水泄不通。几千匹战马拴在广场上，修道院和宫殿里躺满了伤兵。城外，普军也把布热夫诺夫修道院改成了医院，没救过来的人就埋在谷仓后面。近年来，考古队在那里挖出了一千多具遗骨。\n\n腓特烈没有能轰塌城墙的重炮，强攻也攻不起了。他打算把布拉格围到断粮，再用炮火烧掉城里的粮仓。5月底，普军的大炮从四周的山上开了火。\n\n挨打的远不止粮仓。[[b]]照普鲁士人自己的记录，他们一共打了五万八千多发炮弹、两万三千多枚榴弹。[[/b]]八百八十栋房子被毁或者严重损坏，占全城的四分之一还多。\n\n圣维特大教堂挨得最狠。从5月31日到6月8日，斯特拉霍夫门外的五处炮位对着它打。屋顶打穿了两百一十五处，着了三十次火，管风琴烧得一点不剩，门外墓地里的棺材都被炸上了天。紧挨着城墙的斯特拉霍夫修道院据说落了三百多发，好在损伤不重；城南卡尔洛夫的修道院落了八百发，切尔宁宫十五年里第二次被打烂。下令开炮的那位国王，平时爱吹长笛，还用法语写诗。\n\n人们搬进了地窖，又把街上的石板撬了起来，因为炮弹砸在石板上会弹起来，再伤一次人。连卡尔亲王也搬了家，从加拉斯宫躲进了看上去更结实的克莱门特学院。\n\n有一首普鲁士人唱的歌，替布拉格市民编了这么几句词，里面的“弗里茨”就是腓特烈的小名：\n\n[[quote:0]]\n\n守军确实不肯投降，可市民也没有求饶。他们帮着送信，还跟着士兵出城突袭。6月9日夜里，城里的人摸到什特雷绍维采，夺下了一处普军炮位。前前后后，有二十八个平民死在这些突袭里。\n\n犹太城也在炮火底下。[[link:ten-thousand-neighbours-1744]]十三年前[[/link]]，犹太人正是被扣上“通敌”的罪名赶出去的。这一回，首席拉比兰道不肯离城。他宣布，谁要是帮敌人一丁点忙，就逐出教门；又叫男人们跟别的市民一起守城、救火，自己拿出钱和粮食，接济最穷的人。\n\n硬的不行，国王也试过软的。他从斯德丁的监狱里提出一个有名的大盗，名叫克泽比尔，派他混进城当探子。头两天他都平安回来了，第三天怕被人认出来，不想再去。国王说，不去就回牢里待着。他去了，从此再也没有露面。\n\n国王后来写道：\n\n[[quote:1]]\n\n时间站在哪一边，谁也说不准。城里的粮食藏在棱堡的拱室里，没有烧着，可一天比一天少，守军已经吃起了马肉。城外，道恩元帅的援军也从一万四千人涨到了六万人。\n\n6月13日，国王留下围城的军队，自己带兵往东去，要赶在道恩到来之前把他挡住。[[b]]现在就看谁先撑不住：是布拉格，还是国王。[[/b]]",
+      "en": "With forty thousand Austrians falling back inside its walls, Prague was suddenly packed. Thousands of cavalry horses stood tethered in the squares, and monasteries and palaces were full of wounded. Outside, the Prussians too turned Břevnov Monastery into a hospital, and buried those who could not be saved behind the granary. In recent years archaeologists have uncovered the remains of more than a thousand people there.\n\nFrederick had no guns heavy enough to break the walls, and could no longer afford to storm them. He meant to shut Prague in until its food ran out, and to burn its stores with his artillery. At the end of May the Prussian guns opened fire from the hills all round.\n\nIt was far more than the stores that were hit. [[b]]By the Prussians' own records they fired over fifty-eight thousand cannonballs and twenty-three thousand shells.[[/b]] Eight hundred and eighty houses were destroyed or badly damaged, more than a quarter of the city.\n\nSt Vitus Cathedral had the worst of it. From 31 May to 8 June five batteries outside the Strahov Gate fired at it. The roof was pierced in two hundred and fifteen places and caught fire thirty times, the organ burned to nothing, and in the graveyard by the door coffins were blown into the air. Strahov Monastery, close to the walls, is said to have taken more than three hundred shots, luckily without great harm. On the southern edge of the city eight hundred shots fell on the monastery at Karlov, and the Černín Palace was wrecked for the second time in fifteen years. The king who gave the orders liked to play the flute, and wrote poems in French.\n\nPeople moved into their cellars, and took up the paving in the streets, because a cannonball that hit stone would bounce and do its harm a second time. Even Prince Charles moved house, from the Gallas Palace to the Klementinum, which looked more solid.\n\nA song the Prussians sang put these words into the mouths of the people of Prague; Fritz was the king's nickname:\n\n[[quote:0]]\n\nThe garrison did indeed refuse to surrender, but the townspeople did not beg. They carried messages and went out with the soldiers on raids. On the night of 9 June men from the city crept up to Střešovice and took a Prussian battery. In all, twenty-eight civilians died in these raids.\n\nThe Jewish Town was under fire as well. [[link:ten-thousand-neighbours-1744]]Thirteen years earlier[[/link]] the Jews had been driven out on a charge of helping the enemy. This time the chief rabbi, Ezekiel Landau, would not leave. He pronounced a ban on anyone who gave the enemy the slightest help, called on the men to defend the city and put out fires alongside everyone else, and gave money and food of his own to the poorest.\n\nWhen force failed, the king tried cunning. He had a famous thief named Käsebier fetched from prison in Stettin and sent him into the city as a spy. Twice, on two days running, he came back safely. On the third he was afraid of being recognised and did not want to go. The king told him it was that or prison. He went, and was never seen again.\n\nLater the king wrote:\n\n[[quote:1]]\n\nWhose side time was on, nobody could say. The city's food was safe from fire in the vaults of the bastions, but there was less of it every day, and the garrison was already eating horse. Outside, Marshal Daun's relief army had grown from fourteen thousand men to sixty thousand.\n\nOn 13 June the king left the besieging army in place and marched east himself, to stop Daun before he could get there. [[b]]Now it was a question of who would give way first: Prague, or the king.[[/b]]",
+      "cz": "Když se za hradby stáhlo čtyřicet tisíc Rakušanů, byla Praha rázem přecpaná. Na náměstích stály uvázané tisíce jezdeckých koní, kláštery a paláce byly plné raněných. Venku si i Prusové udělali z Břevnovského kláštera lazaret a ty, které se nepodařilo zachránit, pohřbívali za sýpkou. V posledních letech tam archeologové odkryli ostatky více než tisíce lidí.\n\nFridrich neměl dost těžká děla, aby prorazil hradby, a útok na ně už si nemohl dovolit. Chtěl Prahu svírat tak dlouho, dokud jí nedojde jídlo, a zásoby jí spálit dělostřelbou. Koncem května spustila pruská děla palbu ze všech okolních kopců.\n\nNezasahovala zdaleka jen sklady. [[b]]Podle vlastních záznamů vypálili Prusové přes padesát osm tisíc koulí a třiadvacet tisíc granátů.[[/b]] Zničeno nebo těžce poškozeno bylo osm set osmdesát domů, víc než čtvrtina města.\n\nNejhůř dopadla katedrála svatého Víta. Od 31. května do 8. června na ni pálilo pět baterií za Strahovskou branou. Střechu prorazily na dvě stě patnácti místech, třicetkrát začala hořet, varhany shořely do poslední píšťaly a na hřbitově přede dveřmi vyletovaly do vzduchu rakve. Na Strahovský klášter hned u hradeb prý dopadlo přes tři sta koulí, naštěstí bez větších škod. Na jižním okraji města dopadlo na klášter na Karlově osm set střel a Černínský palác byl zpustošen podruhé během patnácti let. Král, který dával rozkazy, rád hrál na flétnu a psal francouzské básně.\n\nLidé se přestěhovali do sklepů a v ulicích vytrhali dlažbu, protože koule, která dopadla na kámen, se odrazila a ublížila ještě jednou. Dokonce i princ Karel se stěhoval, z Gallasova paláce do Klementina, které vypadalo pevněji.\n\nPíseň, kterou zpívali Prusové, vložila Pražanům do úst tato slova; Fricek, německy Fritz, byla králova přezdívka:\n\n[[quote:0]]\n\nPosádka se opravdu vzdát nechtěla, měšťané ale o milost neprosili. Nosili zprávy a chodili s vojáky na výpady. V noci na 10. června se lidé z města připlížili do Střešovic a zmocnili se pruské baterie. Při těchto výpadech padlo celkem dvacet osm civilistů.\n\nPod palbou bylo i Židovské Město. [[link:ten-thousand-neighbours-1744]]Před třinácti lety[[/link]] byli Židé z Prahy vyhnáni právě kvůli obvinění, že pomáhali nepříteli. Tentokrát vrchní rabín Ezechiel Landau odmítl odejít. Vyhlásil klatbu nad každým, kdo by nepříteli jen trochu pomohl, vyzval muže, aby s ostatními Pražany bránili město a hasili požáry, a nejchudším dával vlastní peníze a jídlo.\n\nKdyž to nešlo silou, zkusil to král lstí. Z vězení ve Štětíně si dal přivést slavného zloděje Käsebiera a poslal ho do města jako špeha. Dva dny po sobě se v pořádku vrátil. Třetí den se bál, že ho někdo pozná, a jít nechtěl. Král mu řekl, že jinak půjde zpátky do vězení. Šel, a už ho nikdy nikdo neviděl.\n\nKrál později napsal:\n\n[[quote:1]]\n\nNa čí straně čas stojí, nedokázal říct nikdo. Zásoby města byly v klenutých kasematech bastionů před ohněm v bezpečí, ale den ode dne jich ubývalo a posádka už jedla koňské maso. Venku se vojsko maršála Dauna, které mělo přijít na pomoc, rozrostlo ze čtrnácti tisíc mužů na šedesát tisíc.\n\nTřináctého června nechal král obléhací armádu na místě a sám vytáhl na východ, aby Dauna zastavil dřív, než k Praze dorazí. [[b]]Teď šlo o to, kdo povolí první: Praha, nebo král.[[/b]]",
+      "de": "Als sich vierzigtausend Österreicher hinter die Mauern zurückzogen, war Prag mit einem Schlag überfüllt. Tausende Kavalleriepferde standen angebunden auf den Plätzen, Klöster und Paläste lagen voller Verwundeter. Draußen machten auch die Preußen aus dem Kloster Břevnov ein Lazarett und begruben jene, die nicht zu retten waren, hinter dem Kornspeicher. In den letzten Jahren haben Archäologen dort die Überreste von mehr als tausend Menschen freigelegt.\n\nFriedrich hatte keine Geschütze, die schwer genug waren, um die Mauern zu brechen, und einen Sturm konnte er sich nicht mehr leisten. Er wollte Prag einschließen, bis die Lebensmittel ausgingen, und die Vorräte mit seiner Artillerie in Brand schießen. Ende Mai eröffneten die preußischen Kanonen von den Hügeln ringsum das Feuer.\n\nGetroffen wurde weit mehr als die Vorratslager. [[b]]Nach ihren eigenen Aufzeichnungen verschossen die Preußen über achtundfünfzigtausend Kugeln und dreiundzwanzigtausend Granaten.[[/b]] Achthundertachtzig Häuser wurden zerstört oder schwer beschädigt, mehr als ein Viertel der Stadt.\n\nAm schlimmsten traf es den Veitsdom. Vom 31. Mai bis zum 8. Juni feuerten fünf Batterien vor dem Strahower Tor auf ihn. Das Dach wurde an zweihundertfünfzehn Stellen durchschlagen und geriet dreißigmal in Brand, die Orgel verbrannte völlig, und auf dem Friedhof vor der Tür flogen Särge in die Luft. Das Kloster Strahov dicht an der Mauer soll mehr als dreihundert Treffer abbekommen haben, zum Glück ohne größeren Schaden. Am Südrand der Stadt gingen achthundert Schüsse auf das Kloster am Karlshof nieder, und das Palais Czernin wurde zum zweiten Mal in fünfzehn Jahren verwüstet. Der König, der die Befehle gab, spielte gern Flöte und schrieb französische Gedichte.\n\nDie Menschen zogen in die Keller und rissen in den Straßen das Pflaster heraus, denn eine Kugel, die auf Stein traf, prallte ab und richtete ein zweites Mal Unheil an. Selbst Prinz Karl zog um, aus dem Palais Gallas ins Klementinum, das solider aussah.\n\nEin Lied, das die Preußen sangen, legte den Pragern diese Worte in den Mund; Fritz, so nannte das Volk den König:\n\n[[quote:0]]\n\nDie Besatzung wollte sich tatsächlich nicht ergeben, doch die Bürger bettelten nicht. Sie trugen Nachrichten und zogen mit den Soldaten zu Ausfällen hinaus. In der Nacht auf den 10. Juni schlichen sich Leute aus der Stadt nach Střešovice und nahmen eine preußische Batterie. Insgesamt kamen bei diesen Ausfällen achtundzwanzig Zivilisten ums Leben.\n\nAuch die Judenstadt lag unter Beschuss. [[link:ten-thousand-neighbours-1744]]Dreizehn Jahre zuvor[[/link]] hatte man die Juden vertrieben, weil sie angeblich dem Feind geholfen hatten. Diesmal weigerte sich der Oberrabbiner Ezechiel Landau, die Stadt zu verlassen. Er sprach den Bann über jeden aus, der dem Feind auch nur im Geringsten helfe, rief die Männer auf, mit den anderen Pragern die Stadt zu verteidigen und Brände zu löschen, und gab den Ärmsten eigenes Geld und Essen.\n\nAls es mit Gewalt nicht ging, versuchte es der König mit List. Er ließ einen berühmten Dieb namens Käsebier aus dem Gefängnis in Stettin holen und schickte ihn als Spion in die Stadt. An zwei Tagen hintereinander kam er heil zurück. Am dritten fürchtete er, erkannt zu werden, und wollte nicht mehr. Der König stellte ihn vor die Wahl: die Stadt oder das Gefängnis. Er ging und wurde nie wieder gesehen.\n\nSpäter schrieb der König:\n\n[[quote:1]]\n\nAuf wessen Seite die Zeit stand, konnte niemand sagen. Die Vorräte der Stadt lagen in den Gewölben der Bastionen sicher vor dem Feuer, doch sie schrumpften mit jedem Tag, und die Besatzung aß bereits Pferdefleisch. Draußen war das Entsatzheer von Feldmarschall Daun von vierzehntausend auf sechzigtausend Mann angewachsen.\n\nAm 13. Juni ließ der König das Belagerungsheer stehen und zog selbst nach Osten, um Daun aufzuhalten, bevor er Prag erreichte. [[b]]Nun war die Frage, wer zuerst nachgeben würde: Prag oder der König.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The burghers cried: God have mercy! How hot Fritz is making it for us! We would gladly hand him Prague, if only he would spare our lives. The commander would not hear of it.",
+          "cz": "Měšťané křičeli: Bůh se nad námi smiluj! Jak nám to ten Fricek zatápí! Rádi bychom mu Prahu dali, jen kdyby nás nechal žít. Velitel o tom nechtěl ani slyšet.",
+          "zh": "市民们喊：老天可怜可怜吧！弗里茨这把火，烤得我们好热！我们情愿把布拉格交给他，只求他饶我们一命。可城防司令死活不答应。",
+          "de": "Die Bürger schrien: Dass Gott erbarm! Wie macht uns doch der Fritz so warm! Wir wollten ihm das Prag gern eingeben; verschon er uns doch nur das Leben! Der Kommandant, der gings durchaus nicht ein."
+        },
+        "attribution": {
+          "en": "\"When the Prussians Marched on Prague\", Prussian broadside song on the events of 1757 (translated)",
+          "cz": "„Když Prusové táhli na Prahu“, pruská letáková píseň o událostech roku 1757 (přeloženo)",
+          "zh": "《普鲁士人进军布拉格》，讲述1757年战事的普鲁士传单歌谣（转译）",
+          "de": "„Als die Preußen marschierten vor Prag“, Flugblattlied über die Ereignisse von 1757"
+        }
+      },
+      {
+        "text": {
+          "en": "It was vexing that nothing could be gained against this city, neither by force nor by cunning, and that everything had to be left to time.",
+          "cz": "Bylo mrzuté, že se proti tomuto městu nedalo nic získat, ani silou, ani lstí, a že bylo nutné ponechat vše času.",
+          "zh": "恼人的是，对这座城什么办法都不管用，力取不行，智取也不行，一切只能交给时间。",
+          "de": "Es war ärgerlich, dass gegen diese Stadt nichts auszurichten war, weder mit Gewalt noch mit List, und dass man alles der Zeit überlassen musste."
+        },
+        "attribution": {
+          "en": "Frederick II, Histoire de la guerre de sept ans, chapter VI (translated)",
+          "cz": "Fridrich II., Histoire de la guerre de sept ans, kapitola VI (přeloženo)",
+          "zh": "腓特烈二世，《七年战争史》第六章（转译）",
+          "de": "Friedrich II., Histoire de la guerre de sept ans, Kapitel VI (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Shelled from 31 May to 8 June 1757: the roof was pierced in 215 places and the organ burned",
+          "cz": "Ostřelována od 31. května do 8. června 1757: střecha proražena na 215 místech, varhany shořely",
+          "zh": "1757年5月31日至6月8日遭到炮击：屋顶被打穿215处，管风琴烧毁",
+          "de": "Vom 31. Mai bis 8. Juni 1757 beschossen: das Dach an 215 Stellen durchschlagen, die Orgel verbrannt"
+        }
+      },
+      {
+        "slug": "bevnov-monastery-1782583396582",
+        "relation": {
+          "en": "A Prussian military hospital in May and June 1757; the dead were buried behind the granary",
+          "cz": "V květnu a červnu 1757 pruský lazaret; mrtví byli pohřbeni za sýpkou",
+          "zh": "1757年5、6月间是普军医院，死者埋在谷仓后面",
+          "de": "Im Mai und Juni 1757 preußisches Lazarett; die Toten wurden hinter dem Kornspeicher begraben"
+        }
+      },
+      {
+        "slug": "strahov-monastery",
+        "relation": {
+          "en": "Close to the walls; more than three hundred Prussian balls are said to have fallen on it, without great harm",
+          "cz": "Hned u hradeb; dopadlo na něj prý přes tři sta pruských koulí, ale bez větších škod",
+          "zh": "紧挨着城墙；据说落了三百多发普军炮弹，好在损伤不重",
+          "de": "Dicht an der Mauer; mehr als dreihundert preußische Kugeln sollen es getroffen haben, ohne größeren Schaden"
+        }
+      },
+      {
+        "slug": "karlov-church",
+        "relation": {
+          "en": "Some eight hundred Prussian balls and shells fell on the church and its monastery",
+          "cz": "Na kostel s klášterem dopadlo na osm set pruských střel",
+          "zh": "约八百发普军炮弹落在这座教堂和旁边的修道院上",
+          "de": "Etwa achthundert preußische Geschosse trafen die Kirche und ihr Kloster"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "Wrecked by shelling in 1757, for the second time in fifteen years",
+          "cz": "Roku 1757 zpustošen ostřelováním, podruhé během patnácti let",
+          "zh": "1757年再遭炮火重创，这是十五年里的第二次",
+          "de": "1757 durch Beschuss verwüstet, zum zweiten Mal in fünfzehn Jahren"
+        }
+      },
+      {
+        "slug": "clam-gallasuv-palac",
+        "relation": {
+          "en": "The Gallas Palace, headquarters of Prince Charles of Lorraine until the shelling drove him out",
+          "cz": "Gallasův palác, sídlo prince Karla Lotrinského, dokud ho odtud nevyhnalo ostřelování",
+          "zh": "当时的加拉斯宫，洛林的卡尔亲王先住在这里，后来被炮火逼得搬了家",
+          "de": "Das Palais Gallas, Sitz des Prinzen Karl von Lothringen, bis ihn der Beschuss vertrieb"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The Klementinum, where Prince Charles moved because it looked more solid",
+          "cz": "Klementinum, kam se princ Karel přestěhoval, protože vypadalo pevněji",
+          "zh": "克莱门特学院看上去更结实，卡尔亲王就搬到了这里",
+          "de": "Das Klementinum, in das Prinz Karl umzog, weil es solider aussah"
+        }
+      },
+      {
+        "slug": "josefov",
+        "relation": {
+          "en": "The Jewish Town, where Rabbi Landau stayed through the siege and called on the men to help defend Prague",
+          "cz": "Židovské Město, kde rabín Landau zůstal po celé obléhání a vyzval muže k obraně Prahy",
+          "zh": "犹太城：围城期间，拉比兰道一直留在这里，号召男人们一起保卫布拉格",
+          "de": "Die Judenstadt, in der Rabbi Landau während der Belagerung blieb und die Männer zur Verteidigung Prags aufrief"
+        }
+      }
+    ],
+    "images": [
+      "/history/streets-without-paving-1757.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, early June 1757: on the hill the roof of St Vitus is burning, and Prussian batteries fire from the heights all round. In the street below, townspeople and Austrian soldiers prise up the cobblestones; one cannonball has already sunk harmlessly into the bare earth.",
+        "cz": "Praha, začátek června 1757: na kopci hoří střecha svatého Víta a ze všech okolních výšin pálí pruské baterie. Dole v ulici měšťané s rakouskými vojáky trhají dlažbu; jedna koule už neškodně uvízla v holé zemi.",
+        "zh": "1757年6月初的布拉格：山上，圣维特大教堂的屋顶正在燃烧，四周高地上的普军炮位还在开火。山下的街道上，市民和奥地利士兵一起撬石板，一颗炮弹已经陷进光秃秃的泥地里，再也伤不了人。",
+        "de": "Prag, Anfang Juni 1757: Oben auf dem Berg brennt das Dach des Veitsdoms, und von allen Höhen ringsum feuern preußische Batterien. Unten in der Straße reißen Bürger und österreichische Soldaten das Pflaster heraus; eine Kugel ist schon harmlos in der bloßen Erde stecken geblieben."
+      }
+    ],
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1972",
+          "description": {
+            "en": "The Stolen Battle, a Czechoslovak and East German film comedy about the thief Käsebier and the siege of Prague",
+            "cz": "Ukradená bitva, československo-východoněmecká filmová komedie o zloději Käsebierovi a obléhání Prahy",
+            "zh": "《被偷走的战役》，捷克斯洛伐克与东德合拍的喜剧片，讲的正是大盗克泽比尔和布拉格围城",
+            "de": "Die gestohlene Schlacht, eine Filmkomödie der DDR und der ČSSR über den Dieb Käsebier und die Belagerung Prags"
+          },
+          "url": "https://www.csfd.cz/film/26912-ukradena-bitva/prehled/"
+        }
+      ]
+    },
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Prague"
+  },
+  // Sources: Frederick II, Histoire de la guerre de sept ans, ch. VI (orders at the
+  // inn, Manstein, no battalion left, Austrians already withdrawing when a colonel
+  // charged unbidden, 20 June, two 3-pounders); Carlyle, Friedrich II, book XVIII
+  // (Daun's pencil note, Benkendorf, Te Deum after Cogniazzo, Browne's death);
+  // cs/de/en.wikipedia "Battle of Kolín" (ground, de Ligne dragoons, numbers and
+  // losses, the saying unproven); Truppendienst 2007 (order: no rank or creed, the
+  // disobedience legend); Furche 1967 (23 officers); Deutsche Biographie, Daun
+  // ("Geburtstag der Monarchie"). Letter to Lord Marischal: Œuvres vol. 20, no. 13
+  // (friedrich.uni-trier.de), first part checked in Abbott's English version.
+  // The water pipe at Nymburk is tradition (DHM print, 1801).
+  {
+    "slug": "nobody-followed-orders-1757",
+    "era": "prague-under-siege",
+    "startYear": 1757.46,
+    "tone": "humorous",
+    "year": {
+      "en": "1757",
+      "cz": "1757",
+      "zh": "1757年",
+      "de": "1757"
+    },
+    "title": {
+      "en": "Nobody Followed Orders",
+      "cz": "Nikdo neposlouchal rozkazy",
+      "zh": "谁都没听命令",
+      "de": "Keiner hielt sich an den Befehl"
+    },
+    "hookLine": {
+      "en": "The King of Prussia gave his generals a perfect plan. The Austrian marshal gave his the order to retreat. That day near Kolín, neither got what he asked for.",
+      "cz": "Pruský král dal svým generálům dokonalý plán. Rakouský maršál dal svým rozkaz k ústupu. Toho dne u Kolína se nedočkal poslušnosti ani jeden.",
+      "zh": "普鲁士国王给了将军们一个完美的计划，奥地利元帅给了部下一道撤退的命令。那天在科林，两个人的话都没人听。",
+      "de": "Der König von Preußen gab seinen Generälen einen vollkommenen Plan. Der österreichische Marschall gab den seinen den Befehl zum Rückzug. An diesem Tag bei Kolin bekam keiner von beiden, was er wollte."
+    },
+    "summary": {
+      "zh": "道恩元帅是个谨慎的人。女王催他赶快去救布拉格，他却在科林西边挑了一排山坡停下来。那一带他从前带兵操练过，熟得很。五万四千人带着大炮在坡上排开，等国王自己送上门。\n\n腓特烈只有三万四千人。可他没法等：围城的军队还在布拉格城下，再拖下去就要两头挨打。况且到这时为止，他还从来没有输过一场会战。\n\n6月18日，天热得人喘不过气。国王在大路边的一家客栈里看清了对面的阵势，把将军们叫来，讲得明明白白：全力去打奥军最弱的右翼，其余的人不许越过大路，别去碰正面的山坡。[[b]]计划很好，前提是大家都照办。[[/b]]\n\n下午，左边打得很顺，普军拿下了克热乔尔村和两处炮位。这时，国王听见右边也响起了枪声。\n\n原来曼施坦将军看见路边村子里有些克罗地亚轻步兵，忽然很想把他们赶走，就带人冲了进去。他赶跑了对方，又追上山坡，一头撞进了奥军大炮的霰弹里。旁边的部队只好去救他，整条战线就这么全打了起来。[[link:the-field-was-a-fishpond-1757]]六个星期前在布拉格城外[[/link]]，他已经这样自作主张过一回。\n\n国王手里连一个营的预备队都不剩了。他后来写道，那会儿他只能当个看客。\n\n道恩那边也快撑不住了。傍晚，他用铅笔写了张条子，命令全军撤退，有些大炮已经套上马往后走了。条子传到右翼，一位萨克森中校看了看，觉得撤得太早，反倒劝身边的骑兵往前冲。一个瓦隆龙骑兵团也冲了出去，这个团的兵太年轻，外号叫“没长胡子的”。\n\n普军的队伍正好乱了，骑兵从缺口一拥而入，战线就从这里垮了下去。[[b]]国王输，是因为有人不听命令；元帅赢，也是因为有人不听命令。[[/b]]\n\n据说，国王冲着往后跑的士兵大喊：“混蛋，你们还想长生不老吗？”这话多半是后人编的，伤亡却是真的：普军折损了一万三千七百多人，占上阵人数的四成，奥军也折损了八千多。\n\n国王骑马先去了宁布尔克。后来的画家爱画他坐在一根水管上，拿手杖在沙地上划来划去。他给一位老朋友写信说：\n\n[[quote:0]]\n\n6月20日天还没亮，普军开始从布拉格城下拔营，六个星期的围城结束了。卡尔亲王带兵追出来，在星形猎苑一带赶上了最后一批普军，缴获了两门小炮。道恩没有追，听说他正忙着做感恩弥撒。6月26日，布朗元帅在城里伤重去世。\n\n女王把6月18日叫作“君主国的生日”，还为这一仗设立了玛丽亚·特蕾莎军事勋章，只看战功，不问出身和信仰。后来，足足有二十三位军官声称，科林那决定胜负的一击是自己的功劳。\n\n民间还有个说法，说这枚勋章专门奖给抗命打赢的人。章程里没有这一条，可想想科林，也难怪大家都信。\n\n国王丢下波希米亚，慢慢退向萨克森。法国、俄国和瑞典的军队，正从另外几面朝他围过来。在同一封信里，他已经替自己想过最坏的结局：\n\n[[quote:1]]\n\n布拉格人从地窖里钻了出来。街上的石板，还等着他们一块一块铺回去。",
+      "en": "Marshal Daun was a careful man. The queen urged him to hurry to the rescue of Prague; he picked a line of slopes west of Kolín and stopped. He had once drilled troops there and knew the ground well. Fifty-four thousand men lined up along the heights with their guns and waited for the king to come to them.\n\nFrederick had only thirty-four thousand. But he could not wait: his besieging army still lay before Prague, and if this dragged on he would be hit from both sides. Besides, up to now he had never lost a battle.\n\n18 June was stiflingly hot. From an inn beside the high road the king took a good look at the enemy line, called his generals together and spelled it out. Everything was to go against the Austrian right, the weakest point. The rest were not to cross the road, and were to leave the slopes in front of them alone. [[b]]It was a good plan, provided everyone followed it.[[/b]]\n\nIn the afternoon things went well on the left, where the Prussians took the village of Křečhoř and two batteries. Then the king heard firing on the right as well.\n\nGeneral Manstein had noticed some Croat light infantry in a village by the road, and had taken a sudden fancy to chase them out. He drove them off, followed them up the slope and ran straight into Austrian grapeshot. The troops beside him had to go to his rescue, and soon the whole line was fighting. [[link:the-field-was-a-fishpond-1757]]Six weeks earlier, outside Prague[[/link]], he had already helped himself to a battle in just this way.\n\nThe king did not have a single battalion left in reserve. All he could do by then, he wrote later, was look on.\n\nDaun was close to breaking too. Towards evening he wrote a note in pencil ordering the whole army to retreat, and some of the guns were already being hauled away. When the note reached the right wing, a Saxon lieutenant-colonel read it, thought it premature, and talked the cavalry around him into charging instead. A regiment of Walloon dragoons went in as well, so young that they were nicknamed \"the beardless\".\n\nThe Prussian ranks happened to be in disorder. The horsemen poured through the gap, and there the line began to give way. [[b]]The king lost because someone ignored an order. The marshal won because someone ignored an order.[[/b]]\n\nThe story goes that the king shouted at his fleeing soldiers: \"Rascals, would you live forever?\" It was probably made up later. The losses were not. The Prussians lost more than thirteen thousand seven hundred men, four in every ten who fought, and the Austrians over eight thousand.\n\nThe king rode ahead to Nymburk. Later artists loved to draw him there, sitting on a water pipe and tracing lines in the sand with his cane. To an old friend he wrote:\n\n[[quote:0]]\n\nBefore dawn on 20 June the Prussians began to break camp outside Prague, and the six-week siege was over. Prince Charles came out after them, caught up with the last of them near the Hvězda game park, and captured two small guns. Daun gave no chase; he was said to be busy with a service of thanksgiving. On 26 June Marshal Browne died of his wound in the city.\n\nThe queen called 18 June \"the birthday of the Monarchy\", and in honour of the battle founded the Military Order of Maria Theresa, given for deeds alone, whatever a man's birth or faith. In time no fewer than twenty-three officers claimed that the decisive blow at Kolín had been theirs.\n\nPeople also came to say that the order was meant for men who won by disobeying. There is nothing of the kind in the statutes, but after Kolín it is easy to see why everyone believed it.\n\nThe king gave up Bohemia and fell back slowly towards Saxony. French, Russian and Swedish armies were closing in from the other sides. In that same letter he had already thought through the worst:\n\n[[quote:1]]\n\nThe people of Prague came up out of their cellars. The paving stones were still waiting to be put back, one by one.",
+      "cz": "Maršál Daun byl opatrný člověk. Královna ho pobízela, ať Praze rychle přispěchá na pomoc, on si ale západně od Kolína vybral řadu svahů a zastavil se. Kdysi tam cvičil s vojskem a kraj dobře znal. Čtyřiapadesát tisíc mužů se i s děly rozestavilo po výšinách a čekalo, až král přijde sám.\n\nFridrich měl jen čtyřiatřicet tisíc. Čekat ale nemohl: jeho obléhací vojsko pořád stálo před Prahou, a kdyby se to protáhlo, dostal by ránu z obou stran. A navíc dosud nikdy žádnou bitvu neprohrál.\n\n18. června bylo k zalknutí horko. Z hostince u silnice si král dobře prohlédl nepřátelské postavení, svolal generály a všechno jim jasně vyložil. Udeří se plnou silou na rakouské pravé křídlo, kde je nejslabší. Ostatní nesmějí překročit silnici a svahů před sebou si nebudou všímat. [[b]]Byl to dobrý plán, pokud se ho budou všichni držet.[[/b]]\n\nOdpoledne se vlevo dařilo, Prusové tam dobyli ves Křečhoř a dvě baterie. Pak král uslyšel střelbu i zprava.\n\nGenerál Manstein si totiž ve vsi u silnice všiml chorvatských lehkých pěšáků a najednou dostal chuť je odtamtud vyhnat. Vyhnal je, pustil se za nimi do svahu a vběhl rovnou do rakouských kartáčů. Sousední oddíly mu musely jít na pomoc a za chvíli bojovala celá linie. [[link:the-field-was-a-fishpond-1757]]Před šesti týdny u Prahy[[/link]] se do bitvy pustil na vlastní pěst úplně stejně.\n\nKráli nezbyl v záloze jediný prapor. Mohl se už jen dívat, napsal později.\n\nJenže i Daun měl namále. K večeru napsal tužkou lístek s rozkazem k ústupu celé armády a některá děla už koně odtahovali dozadu. Když lístek došel na pravé křídlo, jeden saský podplukovník si ho přečetl, usoudil, že je na ústup brzy, a jezdectvo kolem sebe naopak přemluvil k útoku. Vyrazil i pluk valonských dragounů, tak mladých, že se jim říkalo holobrádci.\n\nV pruských řadách zrovna zavládl zmatek. Jezdci se vhrnuli do mezery a tam se linie začala hroutit. [[b]]Král prohrál, protože někdo neposlechl rozkaz. Maršál vyhrál, protože někdo neposlechl rozkaz.[[/b]]\n\nKrál prý na prchající vojáky křičel: „Holoto, to chcete žít věčně?“ Nejspíš si to někdo vymyslel až potom. Ztráty si nevymyslel nikdo: Prusové přišli o víc než třináct tisíc sedm set mužů, čtyři z každých deseti, kteří bojovali, a Rakušané o více než osm tisíc.\n\nKrál odjel napřed do Nymburka. Pozdější umělci ho tam rádi kreslili, jak sedí na vodovodní rouře a holí čmárá do písku. Starému příteli napsal:\n\n[[quote:0]]\n\nJeště před úsvitem 20. června začali Prusové před Prahou bourat tábory a šestitýdenní obléhání skončilo. Princ Karel vyrazil za nimi, poslední z nich dohonil u obory Hvězda a ukořistil dvě malá děla. Daun nikoho nepronásledoval, měl prý napilno s děkovnou bohoslužbou. 26. června ve městě podlehl svému zranění maršál Browne.\n\nKrálovna nazvala 18. červen „narozeninami monarchie“ a na počest bitvy založila Vojenský řád Marie Terezie, udělovaný jen za činy, bez ohledu na původ a víru. Časem se našlo celých třiadvacet důstojníků, kteří tvrdili, že rozhodující úder u Kolína byl jejich dílem.\n\nMezi lidmi se také vyprávělo, že řád je určen těm, kdo zvítězili díky neposlušnosti. Ve stanovách nic takového není, ale po Kolínu se nelze divit, že tomu všichni věřili.\n\nKrál se vzdal Čech a pomalu ustupoval k Sasku. Z ostatních stran se k němu stahovala vojska Francouzů, Rusů a Švédů. V témže dopise už domyslel i to nejhorší:\n\n[[quote:1]]\n\nPražané vylezli ze sklepů. Dlažba v ulicích pořád čekala, až ji kámen po kameni položí zpátky.",
+      "de": "Marschall Daun war ein vorsichtiger Mann. Die Königin drängte ihn, Prag rasch zu Hilfe zu kommen; er suchte sich westlich von Kolin eine Reihe von Hängen aus und blieb stehen. Er hatte dort früher Truppen exerzieren lassen und kannte das Gelände gut. Vierundfünfzigtausend Mann stellten sich mit ihren Kanonen auf den Höhen auf und warteten, dass der König zu ihnen kam.\n\nFriedrich hatte nur vierunddreißigtausend. Aber warten konnte er nicht: Sein Belagerungsheer lag noch vor Prag, und wenn sich die Sache hinzog, wurde er von zwei Seiten getroffen. Außerdem hatte er bis dahin noch nie eine Schlacht verloren.\n\nDer 18. Juni war drückend heiß. Von einem Gasthaus an der Landstraße aus sah sich der König die feindliche Linie genau an, rief seine Generäle zusammen und erklärte ihnen alles unmissverständlich. Mit ganzer Kraft gegen den rechten Flügel der Österreicher, die schwächste Stelle. Die Übrigen sollten die Straße nicht überschreiten und die Hänge vor sich in Ruhe lassen. [[b]]Es war ein guter Plan, vorausgesetzt, alle hielten sich daran.[[/b]]\n\nAm Nachmittag ging es links gut voran, die Preußen nahmen dort das Dorf Křečhoř und zwei Batterien. Dann hörte der König auch von rechts Schüsse.\n\nGeneral Manstein hatte nämlich in einem Dorf an der Straße kroatische leichte Infanterie bemerkt und plötzlich Lust bekommen, sie hinauszuwerfen. Er verjagte sie, setzte ihnen den Hang hinauf nach und lief geradewegs in österreichische Kartätschen. Die Truppen neben ihm mussten ihm zu Hilfe kommen, und bald kämpfte die ganze Linie. [[link:the-field-was-a-fishpond-1757]]Sechs Wochen zuvor vor Prag[[/link]] hatte er sich schon einmal genau so auf eigene Faust ins Gefecht gestürzt.\n\nDer König hatte kein einziges Bataillon mehr in Reserve. Er konnte nur noch zuschauen, schrieb er später.\n\nDoch auch Daun war am Ende seiner Kraft. Gegen Abend schrieb er mit Bleistift einen Zettel mit dem Befehl zum Rückzug des ganzen Heeres, und einige Kanonen wurden schon nach hinten gezogen. Als der Zettel den rechten Flügel erreichte, las ihn ein sächsischer Oberstleutnant, fand den Rückzug verfrüht und überredete die Reiterei ringsum, stattdessen anzugreifen. Auch ein Regiment wallonischer Dragoner ritt los, so jung, dass man sie die Bartlosen nannte.\n\nIn den preußischen Reihen herrschte gerade Durcheinander. Die Reiter strömten in die Lücke, und dort begann die Linie zu brechen. [[b]]Der König verlor, weil jemand einen Befehl missachtete. Der Marschall siegte, weil jemand einen Befehl missachtete.[[/b]]\n\nDer König soll seinen fliehenden Soldaten zugerufen haben: „Hunde, wollt ihr ewig leben?“ Wahrscheinlich hat das später jemand erfunden. Die Verluste hat niemand erfunden: Die Preußen verloren mehr als dreizehntausendsiebenhundert Mann, vier von zehn, die gekämpft hatten, die Österreicher über achttausend.\n\nDer König ritt voraus nach Nimburg. Spätere Künstler zeichneten ihn dort gern, wie er auf einem Brunnenrohr sitzt und mit dem Stock Striche in den Sand zieht. Einem alten Freund schrieb er:\n\n[[quote:0]]\n\nAm 20. Juni begannen die Preußen noch vor Tagesanbruch, ihre Lager vor Prag abzubrechen, und die sechswöchige Belagerung war vorbei. Prinz Karl rückte ihnen nach, holte die Letzten beim Tiergarten Stern ein und erbeutete zwei kleine Kanonen. Daun verfolgte niemanden; er war angeblich mit einem Dankgottesdienst beschäftigt. Am 26. Juni erlag in der Stadt Marschall Browne seiner Verwundung.\n\nDie Königin nannte den 18. Juni den „Geburtstag der Monarchie“ und stiftete zu Ehren der Schlacht den Militär-Maria-Theresien-Orden, verliehen allein für Taten, ohne Rücksicht auf Herkunft und Glauben. Mit der Zeit behaupteten nicht weniger als dreiundzwanzig Offiziere, der entscheidende Schlag bei Kolin sei ihr Werk gewesen.\n\nMan erzählte sich auch, der Orden sei für Männer gedacht, die durch Ungehorsam gesiegt hätten. In den Statuten steht nichts dergleichen, aber nach Kolin wundert es nicht, dass alle daran glaubten.\n\nDer König gab Böhmen auf und zog sich langsam Richtung Sachsen zurück. Von den anderen Seiten rückten Franzosen, Russen und Schweden auf ihn zu. In demselben Brief hatte er auch das Schlimmste schon zu Ende gedacht:\n\n[[quote:1]]\n\nDie Prager kamen aus ihren Kellern. Das Pflaster wartete noch darauf, Stein für Stein wieder verlegt zu werden."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Fortune turned her back on me that day. I ought to have expected it: she is a woman, and I am not gallant.",
+          "cz": "Štěstěna se ke mně toho dne obrátila zády. Měl jsem to čekat: je to žena a já nejsem galantní.",
+          "zh": "那一天，命运女神转过身去，不理我了。我早该料到的：她是个女人，而我不会讨女人欢心。",
+          "de": "Fortuna hat mir an jenem Tag den Rücken gekehrt. Ich hätte es erwarten müssen: Sie ist eine Frau, und ich bin nicht galant."
+        },
+        "attribution": {
+          "en": "Frederick II to Lord Marischal, after the battle of Kolín, 18 June 1757 (translated)",
+          "cz": "Fridrich II. lordu Marischalovi po bitvě u Kolína, 18. června 1757 (přeloženo)",
+          "zh": "腓特烈二世致马里沙尔勋爵，科林战役之后，1757年6月18日（转译）",
+          "de": "Friedrich II. an Lord Marischal, nach der Schlacht bei Kolin, 18. Juni 1757 (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "I do not know whether there will be shame for me in going under, but I do know there will be little glory in beating me.",
+          "cz": "Nevím, jestli pro mě bude hanba podlehnout, ale vím, že přemoci mě bude nevelká sláva.",
+          "zh": "我不知道倒下算不算我的耻辱，但我知道，打败我也算不上什么光荣。",
+          "de": "Ich weiß nicht, ob es für mich eine Schande sein wird zu unterliegen, aber ich weiß, dass es wenig Ruhm bringen wird, mich zu besiegen."
+        },
+        "attribution": {
+          "en": "Frederick II to Lord Marischal, 18 June 1757 (translated)",
+          "cz": "Fridrich II. lordu Marischalovi, 18. června 1757 (přeloženo)",
+          "zh": "腓特烈二世致马里沙尔勋爵，1757年6月18日（转译）",
+          "de": "Friedrich II. an Lord Marischal, 18. Juni 1757 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-bitvy-u-kolina",
+        "relation": {
+          "en": "The memorial near Křečhoř, where the fighting was fiercest",
+          "cz": "Památník u Křečhoře, kde se bojovalo nejtvrději",
+          "zh": "纪念碑立在克热乔尔附近，当年打得最激烈的地方",
+          "de": "Das Denkmal bei Křečhoř, wo am härtesten gekämpft wurde"
+        }
+      },
+      {
+        "slug": "kolin",
+        "relation": {
+          "en": "The town that gave the battle its name; the fighting was on the slopes to the west",
+          "cz": "Město, podle něhož se bitva jmenuje; bojovalo se na svazích západně od něj",
+          "zh": "战役以这座城命名，仗是在城西的山坡上打的",
+          "de": "Die Stadt, nach der die Schlacht heißt; gekämpft wurde auf den Hängen westlich davon"
+        }
+      },
+      {
+        "slug": "nymburk",
+        "relation": {
+          "en": "Where Frederick and his beaten army withdrew after the battle",
+          "cz": "Sem Fridrich po bitvě ustoupil se svým poraženým vojskem",
+          "zh": "战败后，腓特烈和他的军队退到了这里",
+          "de": "Hierher zog sich Friedrich nach der Schlacht mit seinem geschlagenen Heer zurück"
+        }
+      },
+      {
+        "slug": "hvezda-game-reserve",
+        "relation": {
+          "en": "Prince Charles caught up with the last of the departing Prussians here on 20 June 1757",
+          "cz": "Zde 20. června 1757 dostihl princ Karel poslední odcházející Prusy",
+          "zh": "1757年6月20日，卡尔亲王在这一带追上了最后撤走的普军",
+          "de": "Hier holte Prinz Karl am 20. Juni 1757 die letzten abziehenden Preußen ein"
+        }
+      }
+    ],
+    "images": [
+      "/history/nobody-followed-orders-1757.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Near Kolín, the evening of 18 June 1757: Marshal Daun holds up his order to retreat, and nobody looks at it. The Austrian cavalry is already charging into the gap in the Prussian line. On the left, on a white horse, the King of Prussia looks on.",
+        "cz": "U Kolína, večer 18. června 1757: maršál Daun drží v ruce rozkaz k ústupu, ale nikdo se na něj nedívá. Rakouské jezdectvo už se řítí do mezery v pruské linii. Vlevo na bílém koni přihlíží pruský král.",
+        "zh": "1757年6月18日傍晚，科林附近：道恩元帅举着撤退的命令，可谁也没看他一眼。奥军骑兵已经朝普军战线的缺口冲了下去。左边骑白马的是普鲁士国王，他只能在一旁看着。",
+        "de": "Bei Kolin, am Abend des 18. Juni 1757: Marschall Daun hält seinen Rückzugsbefehl hoch, und niemand sieht hin. Die österreichische Reiterei stürmt schon in die Lücke der preußischen Linie. Links auf dem Schimmel schaut der König von Preußen zu."
+      }
+    ],
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "iVysílání",
+          "description": {
+            "en": "A Czech Television documentary on the battle of Kolín, from the series Bitevní pole (in Czech)",
+            "cz": "Osudový okamžik monarchie, dokument České televize o bitvě u Kolína z cyklu Bitevní pole",
+            "zh": "捷克电视台《战场》系列中讲科林战役的一集纪录片（捷克语）",
+            "de": "Eine Dokumentation des Tschechischen Fernsehens über die Schlacht bei Kolin aus der Reihe Bitevní pole (auf Tschechisch)"
+          },
+          "url": "https://www.ceskatelevize.cz/porady/10472228129-bitevni-pole/313298380110001/"
+        }
+      ]
+    },
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Kol%C3%ADn"
+  },
+  // Sources: cs.wikipedia "Bitva u Domašova", "Obléhání Olomouce (1758)"; en/de
+  // wikipedia "1757 raid on Berlin" (the gloves are apocryphal), "Miracle of the
+  // House of Brandenburg", "Friede von Hubertusburg", "Hubertusburg" (looted on the
+  // king's order, talks in a side wing, tables and chairs from nearby inns);
+  // Carlyle, book XX (Frederick's own count of 853,000 dead); Poche, Staletá Praha
+  // 1987 (fortress status ended 30 Apr 1749, mulberries in the moats, organ by
+  // Gartner 1762-65); Charles Burney, The Present State of Music in Germany, vol. 2,
+  // 1773, pp. 7-8 (quote 1; tour of 1772). Quote 0: to Finckenstein, 12 Aug 1759.
+  {
+    "slug": "not-an-inch-1763",
+    "era": "prague-under-siege",
+    "startYear": 1763.1,
+    "tone": "humorous",
+    "year": {
+      "en": "1757–1763",
+      "cz": "1757–1763",
+      "zh": "1757年－1763年",
+      "de": "1757–1763"
+    },
+    "title": {
+      "en": "Not an Inch",
+      "cz": "Ani o píď",
+      "zh": "一寸也没动",
+      "de": "Kein Fußbreit"
+    },
+    "hookLine": {
+      "en": "After Kolín the war went on for more than five years. When the powers finally signed, the borders were exactly where they had been. The tables and chairs were borrowed.",
+      "cz": "Po Kolínu trvala válka ještě přes pět let. Když mocnosti konečně podepsaly mír, hranice byly přesně tam, kde předtím. A stoly s židlemi byly vypůjčené.",
+      "zh": "科林之后，仗又打了五年多。等到各国终于签字讲和，边界还在原来的地方，桌椅倒是借来的。",
+      "de": "Nach Kolin dauerte der Krieg noch mehr als fünf Jahre. Als die Mächte endlich unterschrieben, lagen die Grenzen genau da, wo sie vorher gelegen hatten. Tische und Stühle waren geliehen."
+    },
+    "summary": {
+      "zh": "[[link:nobody-followed-orders-1757]]科林打赢了[[/link]]，维也纳觉得西里西亚就快回来了。1757年10月，哈迪克将军带着几千人马钻了个空子，一口气跑到柏林，占了一天，收了一大笔赎金。据说他还替女王要了一批手套，拿回来一看，全是左手的。\n\n可到了12月，卡尔亲王在西里西亚的洛伊滕又碰上了国王。他的兵差不多是对方的两倍，却一个下午就输得干干净净。女王这回总算让小叔子交出了兵权。\n\n第二年春天，国王围住了摩拉维亚的奥洛穆茨。打了快两个月，弹药不够了，他从西里西亚调来四千辆大车，一字排开有四十五公里长。这么长的队伍，想藏也藏不住。劳东将军在多马绍夫附近把它截断，国王只好撤围。直到战争结束，普军再也没有打到布拉格城下。\n\n国王真正怕的是俄国人。1759年8月，他在库讷斯多夫被俄奥联军打得几乎全军覆没，当晚写信给大臣：\n\n[[quote:0]]\n\n柏林就在眼前，赢了的两家却各有各的顾虑，转身走了。国王管这叫“勃兰登堡家族的奇迹”。1762年1月，更大的奇迹来了：一心要打垮他的俄国女皇伊丽莎白去世，继位的彼得三世偏偏是腓特烈的崇拜者，马上停战，还把占下的地方全都还了回去。\n\n少了俄国人，奥地利也打不动了。这年年底，各方派人到萨克森的胡贝图斯堡谈判。这座猎宫早被普军抢得精光，连屋顶的铜皮都拆走了。代表们只好挤在侧楼里谈，桌椅是从附近客栈借来的。\n\n1763年2月15日，和约签了。[[b]]打了将近七年，边界一寸也没动。[[/b]]西里西亚还是普鲁士的，女王[[link:the-price-of-a-province-1748]]惦记了十五年[[/link]]，这回只能认了。国王后来自己算过，各国为此一共死了八十五万多名士兵。\n\n布拉格也有自己的账要算。早在1749年，女王就取消了它的要塞地位，护城壕里种上了桑树，打算养蚕。没想到才过八年，这圈退了休的城墙又被拉出来挨了一回炮轰。\n\n从那以后，全城都在修房子。城堡的院子里添了一座新的小教堂，圣维特大教堂的管风琴也重做了，花了三年。1772年，英国人伯尼来布拉格听音乐，看见的是这样一座城：\n\n[[quote:1]]\n\n大教堂的新管风琴他也听了，说它又大又好听。\n\n签和约的那年，女王四十五岁。她打了两场大战，生了十六个孩子，父亲留下的家业保住了一大半，最想要的那个省却没能拿回来。[[b]]外面的边界动不了，她能动的，只剩下自己家里了。[[/b]]",
+      "en": "[[link:nobody-followed-orders-1757]]Kolín had been won[[/link]], and Vienna thought Silesia was as good as back. In October 1757 General Hadik slipped through a gap with a few thousand men, mostly hussars, rode all the way to Berlin, held it for a day and collected a large ransom. The story goes that he also asked for a supply of gloves for the queen, and that every one of them turned out to be for the left hand.\n\nBut in December, at Leuthen in Silesia, Prince Charles met the king again. He had nearly twice as many men, and lost everything in a single afternoon. This time the queen finally made her brother-in-law give up his command.\n\nThe next spring the king laid siege to Olomouc in Moravia. After nearly two months he was short of ammunition, and sent to Silesia for four thousand wagons, which stretched along the road for forty-five kilometres. There is no hiding a thing like that. General Laudon cut the convoy to pieces near Domašov, and the king had to give up the siege. For the rest of the war no Prussian army reached the walls of Prague again.\n\nWhat the king really feared was the Russians. In August 1759, at Kunersdorf, they and the Austrians all but wiped out his army. That night he wrote to his minister:\n\n[[quote:0]]\n\nBerlin lay open. But the two victors each had worries of their own, and turned away. The king called it \"the miracle of the House of Brandenburg\". In January 1762 came a greater one. Empress Elizabeth of Russia, who had been set on crushing him, died, and her heir, Peter III, happened to be an admirer of Frederick's. He stopped the war at once and handed back everything Russia had taken.\n\nWithout the Russians, Austria could not go on either. At the end of that year envoys met at Hubertusburg in Saxony. The Prussians had long since looted this hunting palace down to the copper on its roof. The envoys had to squeeze into a side wing, on tables and chairs borrowed from the inns nearby.\n\nThe peace was signed on 15 February 1763. [[b]]After nearly seven years of war, the borders had not moved an inch.[[/b]] Silesia was still Prussian. The queen [[link:the-price-of-a-province-1748]]had been thinking about it for fifteen years[[/link]], and now she had to let it go. By the king's own later reckoning, more than eight hundred and fifty thousand soldiers on all sides had died for this.\n\nPrague had accounts of its own to settle. Back in 1749 the queen had ended its status as a fortress, and mulberry trees were planted in the moats to feed silkworms. Only eight years later the retired walls were called up again for one more bombardment.\n\nEver since, the whole city had been under repair. A new chapel went up in the castle courtyard, and St Vitus got a new organ, which took three years. In 1772 an Englishman, Charles Burney, came to Prague to hear its music, and this is the city he saw:\n\n[[quote:1]]\n\nHe heard the new cathedral organ too, and found it very large and finely toned.\n\nThe queen was forty-five when the peace was signed. She had fought two great wars and borne sixteen children. She had kept most of what her father left her, and had not got back the one province she wanted most. [[b]]The borders would not move. All that was left to change was her own house.[[/b]]",
+      "cz": "[[link:nobody-followed-orders-1757]]U Kolína se vyhrálo[[/link]] a Vídeň už viděla Slezsko zpátky. V říjnu 1757 generál Hadik s několika tisíci mužů proklouzl mezerou, dojel až do Berlína, jeden den ho držel a vybral tučné výkupné. Prý si také vyžádal rukavice pro královnu, a když je přivezl, byly všechny na levou ruku.\n\nJenže v prosinci narazil princ Karel na krále znovu, u Leuthenu ve Slezsku. Měl skoro dvakrát tolik mužů a za jediné odpoledne přišel o všechno. Tentokrát královna svého švagra konečně přiměla, aby velení odevzdal.\n\nNa jaře oblehl král Olomouc. Po necelých dvou měsících mu docházelo střelivo a nechal si ze Slezska poslat čtyři tisíce vozů, které se táhly po silnici v délce pětačtyřiceti kilometrů. Něco takového se utajit nedá. Generál Laudon konvoj u Domašova rozprášil a král musel od obléhání upustit. Do konce války se už pruské vojsko k pražským hradbám nedostalo.\n\nDoopravdy se král bál Rusů. V srpnu 1759 mu u Kunersdorfu společně s Rakušany téměř zničili celou armádu. Ještě ten večer napsal svému ministrovi:\n\n[[quote:0]]\n\nBerlín ležel otevřený. Oba vítězové ale měli každý své starosti a odtáhli. Král tomu říkal „zázrak braniborského domu“. V lednu 1762 přišel zázrak ještě větší. Zemřela ruská carevna Alžběta, která ho chtěla stůj co stůj zničit, a její dědic Petr III. byl shodou okolností Fridrichův obdivovatel. Okamžitě zastavil boje a vrátil všechno, co Rusko obsadilo.\n\nBez Rusů už nemohlo dál ani Rakousko. Koncem roku se vyslanci sešli v saském Hubertusburgu. Lovecký zámek Prusové dávno předtím vyrabovali tak důkladně, že vzali i měď ze střechy. Vyslanci se museli vměstnat do postranního křídla a stoly i židle si půjčit z okolních hostinců.\n\nMír byl podepsán 15. února 1763. [[b]]Po téměř sedmi letech války se hranice nepohnuly ani o píď.[[/b]] Slezsko zůstalo pruské. Královna na ně [[link:the-price-of-a-province-1748]]myslela patnáct let[[/link]] a teď se ho musela vzdát. Král později sám spočítal, že za to na všech stranách zaplatilo životem přes osm set padesát tisíc vojáků.\n\nPraha měla také své účty. Už roku 1749 ji královna přestala vést jako pevnost a do hradebních příkopů se vysázely moruše, aby bylo čím krmit bource. Uplynulo jen osm let a vysloužilé hradby musely znovu do služby a pod palbu.\n\nOd té doby se opravovalo celé město. Na nádvoří Hradu přibyla nová kaple a svatý Vít dostal nové varhany, které se stavěly tři roky. Roku 1772 přijel do Prahy za hudbou Angličan Charles Burney a uviděl takovéto město:\n\n[[quote:1]]\n\nSlyšel i nové varhany v katedrále a zdály se mu velmi velké a krásně znějící.\n\nKdyž se mír podepisoval, bylo královně pětačtyřicet. Měla za sebou dvě velké války a šestnáct dětí. Většinu otcova dědictví uhájila, ale tu jedinou zemi, po které toužila nejvíc, zpátky nedostala. [[b]]S hranicemi se hnout nedalo. Zbývalo jí hnout s vlastním domem.[[/b]]",
+      "de": "[[link:nobody-followed-orders-1757]]Kolin war gewonnen[[/link]], und Wien sah Schlesien schon so gut wie zurück. Im Oktober 1757 schlüpfte General Hadik mit einigen tausend Mann durch eine Lücke, ritt bis nach Berlin, hielt die Stadt einen Tag lang besetzt und kassierte ein hohes Lösegeld. Er soll auch Handschuhe für die Königin verlangt haben, und es stellte sich heraus, dass alle für die linke Hand waren.\n\nDoch im Dezember traf Prinz Karl bei Leuthen in Schlesien wieder auf den König. Er hatte fast doppelt so viele Männer und verlor an einem einzigen Nachmittag alles. Diesmal brachte die Königin ihren Schwager endlich dazu, das Kommando abzugeben.\n\nIm nächsten Frühjahr belagerte der König Olmütz in Mähren. Nach knapp zwei Monaten ging ihm die Munition aus, und er ließ aus Schlesien viertausend Wagen kommen, die sich auf der Straße fünfundvierzig Kilometer lang hinzogen. So etwas lässt sich nicht verstecken. General Laudon zersprengte den Zug bei Domstadtl, und der König musste die Belagerung aufgeben. Bis zum Ende des Krieges kam kein preußisches Heer mehr vor die Mauern von Prag.\n\nWirklich fürchtete der König die Russen. Im August 1759 rieben sie bei Kunersdorf zusammen mit den Österreichern sein Heer fast völlig auf. Noch am selben Abend schrieb er seinem Minister:\n\n[[quote:0]]\n\nBerlin lag offen da. Doch die beiden Sieger hatten jeder ihre eigenen Sorgen und zogen ab. Der König nannte das „das Mirakel des Hauses Brandenburg“. Im Januar 1762 kam ein noch größeres. Die russische Kaiserin Elisabeth, die ihn unbedingt vernichten wollte, starb, und ihr Erbe Peter III. war ausgerechnet ein Bewunderer Friedrichs. Er stellte sofort die Kämpfe ein und gab alles zurück, was Russland besetzt hatte.\n\nOhne die Russen konnte auch Österreich nicht mehr weiter. Ende des Jahres trafen sich die Gesandten im sächsischen Hubertusburg. Die Preußen hatten das Jagdschloss längst bis auf das Kupfer vom Dach ausgeplündert. Die Gesandten mussten sich in einem Seitenflügel zusammendrängen, an Tischen und auf Stühlen, die aus den umliegenden Gasthöfen geborgt waren.\n\nAm 15. Februar 1763 wurde der Frieden unterschrieben. [[b]]Nach fast sieben Jahren Krieg hatten sich die Grenzen keinen Fußbreit bewegt.[[/b]] Schlesien blieb preußisch. Die Königin hatte [[link:the-price-of-a-province-1748]]fünfzehn Jahre lang daran gedacht[[/link]], jetzt musste sie es verloren geben. Nach der späteren Rechnung des Königs waren dafür auf allen Seiten mehr als achthundertfünfzigtausend Soldaten gestorben.\n\nAuch Prag hatte seine Rechnungen. Schon 1749 hatte die Königin den Festungsstatus der Stadt aufgehoben, und in die Gräben pflanzte man Maulbeerbäume für die Seidenraupen. Nur acht Jahre später mussten die Mauern aus dem Ruhestand zurück und noch einmal unter Beschuss.\n\nSeither wurde in der ganzen Stadt gebaut. Im Hof der Burg entstand eine neue Kapelle, und der Veitsdom bekam eine neue Orgel, an der drei Jahre gearbeitet wurde. 1772 kam der Engländer Charles Burney der Musik wegen nach Prag und sah diese Stadt:\n\n[[quote:1]]\n\nEr hörte auch die neue Orgel im Dom und fand sie sehr groß und schön im Klang.\n\nAls der Frieden unterschrieben wurde, war die Königin fünfundvierzig. Sie hatte zwei große Kriege geführt und sechzehn Kinder geboren. Das meiste vom Erbe ihres Vaters hatte sie behauptet, die eine Provinz, die sie am dringendsten wollte, bekam sie nicht zurück. [[b]]An den Grenzen war nichts zu ändern. Ändern konnte sie nur noch ihr eigenes Haus.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "My misfortune is that I am still alive … Of an army of forty-eight thousand men, I have at this moment no more than three thousand together … I hold all for lost. Farewell for ever.",
+          "cz": "Mé neštěstí je, že ještě žiji … Z armády osmačtyřiceti tisíc mužů jich mám v této chvíli pohromadě sotva tři tisíce … Všechno pokládám za ztracené. Sbohem navždy.",
+          "zh": "我的不幸，就是我还活着……四万八千人的军队，此刻聚在我身边的不到三千……我看一切都完了。永别了。",
+          "de": "Mein Unglück ist, dass ich noch lebe … Von einem Heer von achtundvierzigtausend Mann habe ich in diesem Augenblick keine dreitausend beisammen … Ich halte alles für verloren. Leben Sie wohl für immer."
+        },
+        "attribution": {
+          "en": "Frederick II to his minister Finckenstein, 12 August 1759 (translated, abridged)",
+          "cz": "Fridrich II. ministru Finckensteinovi, 12. srpna 1759 (přeloženo, zkráceno)",
+          "zh": "腓特烈二世致大臣芬肯施泰因，1759年8月12日（转译，有删节）",
+          "de": "Friedrich II. an seinen Minister Finckenstein, 12. August 1759 (übersetzt, gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "A great part of the town is new, as scarce a single building escaped the Prussian batteries … in the walls of these are still sticking innumerable cannon balls, and bombs, particularly in the superb palace of Count Czernin, and in the Capuchins' church … The inhabitants are still at work throughout the city, in repairing the Prussian devastations.",
+          "cz": "Velká část města je nová, neboť pruským bateriím neunikla snad jediná budova … ve zdech těch, které obstály, dosud vězí nesčetné dělové koule a pumy, zejména ve skvostném paláci hraběte Černína a v kostele kapucínů … Obyvatelé dosud po celém městě pracují na opravách škod, které způsobili Prusové.",
+          "zh": "这座城很大一部分是新的，因为几乎没有一栋房子躲过普鲁士人的炮火……挺过来的那些建筑，墙里至今还嵌着数不清的炮弹和炸弹，尤其是切尔宁伯爵那座华丽的宫殿，还有嘉布遣会的教堂……全城的居民还在忙着修补普鲁士人造成的破坏。",
+          "de": "Ein großer Teil der Stadt ist neu, da kaum ein einziges Gebäude den preußischen Batterien entging … in den Mauern derer, die standhielten, stecken noch immer unzählige Kanonenkugeln und Bomben, besonders im prächtigen Palast des Grafen Czernin und in der Kapuzinerkirche … Noch immer arbeiten die Einwohner in der ganzen Stadt daran, die preußischen Verwüstungen zu beheben."
+        },
+        "attribution": {
+          "en": "Charles Burney, The Present State of Music in Germany, volume 2, 1773 (abridged)",
+          "cz": "Charles Burney, The Present State of Music in Germany, 2. svazek, 1773 (přeloženo, zkráceno)",
+          "zh": "查尔斯·伯尼，《德意志音乐现状》第二卷，1773年（转译，有删节）",
+          "de": "Charles Burney, The Present State of Music in Germany, Band 2, 1773 (übersetzt, gekürzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "olomouc",
+        "relation": {
+          "en": "Held out against Frederick for nearly two months in 1758, until his supply convoy was destroyed",
+          "cz": "Roku 1758 odolávala Fridrichovi skoro dva měsíce, dokud nebyl zničen jeho zásobovací konvoj",
+          "zh": "1758年顶住了腓特烈近两个月的围攻，直到他的补给车队被打掉",
+          "de": "Hielt 1758 fast zwei Monate gegen Friedrich stand, bis sein Nachschubzug vernichtet war"
+        }
+      },
+      {
+        "slug": "kaple-sv-krize-prazsky-hrad",
+        "relation": {
+          "en": "The new chapel in the castle's Second Courtyard, built in 1758–1763 while the war went on",
+          "cz": "Nová kaple na druhém nádvoří Hradu, postavená v letech 1758–1763 ještě za války",
+          "zh": "城堡第二庭院里的新教堂，1758至1763年间边打仗边盖起来的",
+          "de": "Die neue Kapelle im Zweiten Burghof, 1758–1763 noch während des Krieges gebaut"
+        }
+      },
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Got a new organ in 1762–1765 to replace the one burned in the siege",
+          "cz": "V letech 1762–1765 dostala nové varhany místo těch, které shořely při obléhání",
+          "zh": "1762至1765年间重做了管风琴，原来那架在围城时烧掉了",
+          "de": "Bekam 1762–1765 eine neue Orgel anstelle der bei der Belagerung verbrannten"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "Prussian cannonballs were still stuck in its walls in 1772",
+          "cz": "Ještě roku 1772 vězely v jeho zdech pruské dělové koule",
+          "zh": "直到1772年，墙里还嵌着普鲁士人的炮弹",
+          "de": "Noch 1772 steckten preußische Kanonenkugeln in seinen Mauern"
+        }
+      },
+      {
+        "slug": "klaster-kapucinu-hradcany",
+        "relation": {
+          "en": "Burney saw cannonballs in the walls of this church as well",
+          "cz": "I ve zdech zdejšího kostela viděl Burney dělové koule",
+          "zh": "伯尼看见，这座教堂的墙里也嵌着炮弹",
+          "de": "Auch in den Mauern dieser Kirche sah Burney Kanonenkugeln"
+        }
+      }
+    ],
+    "images": [
+      "/history/not-an-inch-1763.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Hubertusburg, February 1763: three envoys sign the peace in a palace stripped bare, with pale patches on the walls where the pictures used to hang. The table and chairs are borrowed. The innkeeper in the doorway is waiting to have them back.",
+        "cz": "Hubertusburg, únor 1763: tři vyslanci podepisují mír ve vyrabovaném zámku, kde po obrazech zbyly na zdech jen světlé skvrny. Stůl i židle jsou půjčené. Hostinský ve dveřích čeká, až mu je vrátí.",
+        "zh": "1763年2月，胡贝图斯堡：三位使节在被搬空的猎宫里签署和约，墙上只剩下挂过画的浅色印子。桌椅都是借来的，门口的客栈老板正等着搬回去。",
+        "de": "Hubertusburg, Februar 1763: Drei Gesandte unterzeichnen den Frieden in einem leer geplünderten Schloss, an dessen Wänden nur noch helle Flecken an die Gemälde erinnern. Tisch und Stühle sind geborgt. Der Wirt in der Tür wartet darauf, sie zurückzubekommen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg"
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

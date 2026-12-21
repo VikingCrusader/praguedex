@@ -48261,6 +48261,45 @@ Es ist ein stiller Ort, ein wenig abseits vom Gedränge am Fluss, und das Mädch
 🎁 Bonus: Der „Mai“ beginnt mit „Spät abends, am ersten Mai“, und jedes Jahr am 1. Mai gehen Paare auf den Petřín zu Máchas Statue, um sich unter einem blühenden Baum zu küssen. Jarmila wartet schon deutlich länger.`,
     },
   },
+  {
+    name: 'Battle of Lovosice Memorial and Chapel of Our Lady of Einsiedeln',
+    slug: 'pomnik-bitvy-u-lovosic',
+    localizedNames: { cz: 'Pomník bitvy u Lovosic a kaplička Panny Marie Einsiedelnské', zh: '罗沃西采之战纪念碑与艾因西德伦圣母小堂', de: 'Denkmal der Schlacht bei Lobositz und Kapelle Maria Einsiedeln' },
+    labels: ['monument', 'church', 'early-modern', 'outside'],
+    coordinates: { lat: 50.51559254522858, lng: 14.040327073975828 },
+    rarity: 'superior',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Kapli%C4%8Dka_Panny_Marie_Einsiedelnsk%C3%A9',
+    description: {
+      en: `On a street corner in Lovosice, beside an old lime tree, stand a small stone chapel and a memorial. They are easy to walk past, and they mark the place where the first battle of the Seven Years' War was fought, and where some of the men who fell in it still lie.
+
+On 1 October 1756 the Prussian army of Frederick II ran into the Austrians of Field Marshal Browne here, on the plain between the town and the hills, in morning fog. The fighting lasted most of the day and each side lost around three thousand men killed and wounded. Browne withdrew in good order, and the Prussians claimed the victory. Ten years later the young Emperor Joseph II came to walk over the battlefield.
+
+The chapel was built in 1764 by the widow of the Austrian general Radicati, on the spot where her husband was mortally wounded, and dedicated to Our Lady of Einsiedeln. Behind the lime tree in front of it is a mass grave of soldiers who fell in the battle; bones still turn up in the ground around Lovosice, and the last were laid here in 2005, after they were found while a garden pool was being dug. Beside the chapel stands the memorial to the fallen of 1756. The town looks after the chapel and opens it on special occasions such as the Night of Churches.
+
+🎁 Bonus: the steep basalt hill above the town, Lovoš, was part of the battlefield: Austrian troops held its slopes and the Prussians stormed them. Climb it for the best view of the whole field. And in September 2026, for the 270th anniversary, Lovosice fought the battle again, this time with reenactors.`,
+      cz: `Na rohu ulice v Lovosicích, vedle staré lípy, stojí malá kamenná kaplička a pomník. Snadno se přehlédnou, a přitom označují místo, kde se odehrála první bitva sedmileté války a kde někteří z těch, kdo v ní padli, dodnes leží.
+
+Prvního října 1756 tu na pláni mezi městem a kopci narazila v ranní mlze pruská armáda Fridricha II. na Rakušany polního maršála Browna. Boj trval většinu dne a každá strana ztratila kolem tří tisíc mrtvých a raněných. Browne ustoupil ve spořádaném pořádku a Prusové si připsali vítězství. O deset let později si bojiště přijel projít mladý císař Josef II.
+
+Kapličku dala roku 1764 postavit vdova po rakouském generálovi Radicatim na místě, kde byl její muž smrtelně raněn, a zasvětila ji Panně Marii Einsiedelnské. Za lípou před ní je hromadný hrob vojáků padlých v bitvě; kosti se v okolí Lovosic nacházejí dodnes a poslední sem byly uloženy v roce 2005, když se na ně přišlo při kopání zahradního bazénu. Vedle kapličky stojí pomník padlým z roku 1756. Kapličku spravuje město a otevírá ji při zvláštních příležitostech, třeba o Noci kostelů.
+
+🎁 Bonus: strmý čedičový kopec nad městem, Lovoš, byl součástí bojiště: jeho svahy držela rakouská vojska a Prusové je dobyli. Z jeho vrcholu je nejlepší výhled na celé bojiště. A v září 2026, k 270. výročí, Lovosice bitvu odehrály znovu, tentokrát s historickými šermíři a vojáky v dobových uniformách.`,
+      zh: `罗沃西采的一个街角，一棵老椴树旁，立着一座小小的石头小堂和一座纪念碑。它们很容易被人走过就忘，可这里正是七年战争第一场大战打响的地方，当年倒下的一些人，至今还长眠在这里。
+
+1756年10月1日清晨，大雾里，腓特烈二世的普鲁士军队和布朗元帅的奥军在小城和群山之间的平原上撞在一起。这一仗打了大半天，双方各有大约三千人死伤。布朗有条不紊地撤走了，普鲁士人宣布自己获胜。十年后，年轻的皇帝约瑟夫二世专程来走了一遍这片战场。
+
+小堂是1764年奥军将领拉迪卡蒂的遗孀修建的，就建在她丈夫受了致命伤的地方，献给艾因西德伦圣母。小堂前那棵椴树后面，是一座阵亡士兵的合葬墓。罗沃西采周围的土里至今还会挖出遗骨，最近一批是2005年有人在自家花园挖泳池时发现的，之后也葬在了这里。小堂旁边，就是纪念1756年阵亡者的纪念碑。小堂由市政府照管，只在"教堂之夜"之类的特别日子开放。
+
+🎁 彩蛋：小城上方那座陡峭的玄武岩山罗沃什，当年也是战场的一部分：奥军守着它的山坡，普军硬是攻了上去。爬上山顶，整片战场一览无余。2026年9月，为了纪念270周年，罗沃西采又把这一仗"打"了一遍，这回上阵的是穿着当年军装的历史重演爱好者。`,
+      de: `An einer Straßenecke in Lobositz, neben einer alten Linde, stehen eine kleine steinerne Kapelle und ein Denkmal. Man geht leicht an ihnen vorbei, dabei markieren sie den Ort, an dem die erste Schlacht des Siebenjährigen Krieges geschlagen wurde und an dem einige der damals Gefallenen bis heute liegen.
+
+Am 1. Oktober 1756 stieß hier im Morgennebel, auf der Ebene zwischen der Stadt und den Bergen, das preußische Heer Friedrichs II. auf die Österreicher unter Feldmarschall Browne. Der Kampf dauerte den größten Teil des Tages, und jede Seite verlor rund dreitausend Tote und Verwundete. Browne zog in guter Ordnung ab, und die Preußen nahmen den Sieg für sich in Anspruch. Zehn Jahre später kam der junge Kaiser Joseph II., um das Schlachtfeld abzuschreiten.
+
+Die Kapelle ließ 1764 die Witwe des österreichischen Generals Radicati an der Stelle errichten, an der ihr Mann tödlich verwundet worden war, und weihte sie Maria Einsiedeln. Hinter der Linde vor der Kapelle liegt ein Massengrab der in der Schlacht gefallenen Soldaten; rund um Lobositz kommen bis heute Knochen aus der Erde, und die letzten wurden 2005 hier beigesetzt, nachdem man sie beim Ausheben eines Gartenpools gefunden hatte. Neben der Kapelle steht das Denkmal für die Gefallenen von 1756. Die Stadt kümmert sich um die Kapelle und öffnet sie zu besonderen Anlässen wie der Nacht der Kirchen.
+
+🎁 Bonus: Der steile Basaltberg über der Stadt, der Lobosch, gehörte zum Schlachtfeld: Österreichische Truppen hielten seine Hänge, und die Preußen stürmten sie. Von oben hat man den besten Blick über das ganze Feld. Und im September 2026, zum 270. Jahrestag, schlug Lobositz die Schlacht noch einmal, diesmal mit Darstellern in historischen Uniformen.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

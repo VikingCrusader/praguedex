@@ -38286,10 +38286,10 @@ export const historyEvents = [
       "de": "1741–1742"
     },
     "title": {
-      "en": "Everything but the Crown",
-      "cz": "Všechno kromě koruny",
-      "zh": "只差一顶王冠",
-      "de": "Alles außer der Krone"
+      "en": "The King Proclaimed for the Time Being",
+      "cz": "Na ten čas proklamírovaný král",
+      "zh": "暂时被宣布的国王",
+      "de": "Der vorläufig ausgerufene König"
     },
     "hookLine": {
       "en": "He was proclaimed king, sworn allegiance and soon made emperor. The one thing he never got was the crown.",
@@ -38397,6 +38397,1171 @@ export const historyEvents = [
       }
     ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Okupace_Prahy_Francouzi,_Bavory_a_Sasy_(1741%E2%80%931742)"
+  },
+  // Fifth card of era 15: the Austrian siege of the French in Prague, May to
+  // Nov 1742. Sources: the same CUNI thesis (Judina 2018), ch. 2.3.2-2.3.4,
+  // citing Felir (ed. pp. 210-234), Paroubek (Trebizsky pp. 244-246, 303-308),
+  // Pameti prazske (Teige pp. 20-23), Loth (Kovar 1904-05): horse slaughter
+  // (Felir 15 Aug quote), horse 1 zl early Aug -> 2 kr end Aug, cow 150-200 zl,
+  // egg 7 kr, "jedno vejce za tri kone" (Felir + Pameti, turn of Aug/Sep),
+  // 7,500 (Paroubek) vs 3,700 (Felir, 21 Sep) horses eaten; Cernin Palace blown
+  // up mid-Aug (Broglie's quarters, windows shook in the Old Town); bells and
+  // clocks silenced, struck again after the siege was lifted; Felir's prayer;
+  // Sept forays (Prosek church, Brevnov per Pameti, Zbraslav 26 Sep), egg down
+  // to 1 kr 3 den; Paroubek's "komedie nevidane"; Felir later adding "nase
+  // kralovska" to the Austrian army. Military dates: cs.wikipedia (2 July
+  // Belle-Isle/Konigsegg talks, 20 July offer rejected by Maria Theresa),
+  // Novotny, Zle maticko zle (2003) via VHU review (Komorany talks, Rejdiste
+  // slaughterhouse, batteries at Troja/Liben/Vitkov/Bila Hora firing from
+  // 15 Aug, tents left at Holesovice, first parallel 17 Aug at Strahov),
+  // Munzar, VHU 2017 (9 Sep siege lifted, Kadan 14 Oct, Lobkowitz back early
+  // Nov). Breslau 11 June / Berlin 28 July 1742, Kladsko ceded.
+  {
+    "slug": "three-horses-for-an-egg-1742",
+    "era": "prague-under-siege",
+    "startYear": 1742.5,
+    "tone": "humorous",
+    "year": {
+      "en": "1742",
+      "cz": "1742",
+      "zh": "1742年",
+      "de": "1742"
+    },
+    "title": {
+      "en": "Three Horses for an Egg",
+      "cz": "Tři koně za vejce",
+      "zh": "一个鸡蛋换三匹马",
+      "de": "Drei Pferde für ein Ei"
+    },
+    "hookLine": {
+      "en": "Last winter the French took Prague in a single night. This summer they were shut up inside it, and by the end of August an egg was worth three horses.",
+      "cz": "Loni v zimě dobyli Francouzi Prahu za jedinou noc. Letos v létě v ní byli zavření a koncem srpna se za jedno vejce dávali tři koně.",
+      "zh": "去年冬天一夜拿下布拉格的法国人，今年夏天被关在了城里。到八月底，一个鸡蛋能换三匹马。",
+      "de": "Im letzten Winter hatten die Franzosen Prag in einer einzigen Nacht genommen. In diesem Sommer saßen sie darin fest, und Ende August war ein Ei drei Pferde wert."
+    },
+    "summary": {
+      "en": "While Charles Albert was busy being emperor in Frankfurt, his allies in Bohemia drifted away one by one.\n\nPrussia went first. On 17 May 1742, at Chotusice near Čáslav, Frederick beat Maria Theresa's brother-in-law, Prince Charles of Lorraine. Having won, he lost interest in the war.\n\nOn 11 June the two sides signed a preliminary peace at Breslau, made final in Berlin at the end of July. Maria Theresa gave Prussia most of Silesia and threw in the County of Kladsko, a piece of Bohemia itself. Silesia had been brought into the Bohemian crown four centuries earlier by [[link:the-border-that-stuck-1335]]John of Luxembourg[[/link]]. [[b]]This time it was gone, and it never came back.[[/b]]\n\nWith the allies gone, the French in Prague were trapped. At the end of June Prince Charles's Austrians came up the Vltava and closed a ring around the city. On 2 July Marshal Belle-Isle met them at Komořany, south of Prague, hoping to march his army out with honour. The Austrian answer: by all means, as prisoners.\n\nIn August the fighting began in earnest. Austrian batteries went up at Troja, Libeň, Vítkov and White Mountain, and from the 15th they fired every day. The French could not hold their camp at Holešovice and pulled back behind the walls, leaving their tents standing. On the 17th the Austrians opened their first siege trench outside the Strahov Gate.\n\nThe French were knocking buildings down as well, so the enemy would find no cover. In mid-August they blew up the Černín Palace, where General Broglie had been living. Felíř mourned a palace \"most costly and adorned with fine paintings\", and wrote that the blast rattled windows in the Old Town.\n\nFodder and food ran out first. At the end of July a makeshift horse slaughterhouse went up on the riding ground by the river, where the Rudolfinum stands today. On 15 August Felíř wrote:\n\n[[quote:0]]\n\nThe more horses went under the knife, the cheaper they got. In early August a horse fetched about a gulden; by the end of the month, two kreuzers (a gulden was sixty). A cow, meanwhile, cost 150 to 200 gulden, and an egg seven kreuzers. By the turn of September, according to Felíř and the Paměti pražské, [[b]]one egg would buy three horses.[[/b]]\n\nHow many were eaten in all? Father Paroubek said seven and a half thousand. Felíř, counting more modestly, said three thousand seven hundred.\n\nIn early September news came that Marshal Maillebois was marching a French relief army into Bohemia from the west. On the 9th the Austrians lifted the siege and went west to meet him, leaving only a few thousand hussars outside the city. During the siege the French had banned church bells and the striking of clocks; now the clocks struck again. Felíř wrote in his annals:\n\n[[quote:1]]\n\nBut once the gates opened, it was the countryside's turn. The French went foraging in every direction. Around Libeň and Vysočany they did not spare even the church at Prosek; at Břevnov they smashed the monastery's doors and windows and poured away the wine they could not drink; Zbraslav monastery was looted too. Food flowed into the city, and an egg fell to a little over a kreuzer. Father Paroubek in Líbeznice sighed:\n\n[[quote:2]]\n\nFelíř was revising again. Where he had written \"the queen of Hungary's army\", he later crossed some of it out, and elsewhere added \"our royal\".\n\nThe relief never reached Prague. In mid-October Maillebois failed to force the Ohře near Kadaň, and soon he was recalled from Bohemia. In early November Prince Lobkowicz led the Austrians back to the walls. Prague was under siege again, and this time it was winter.",
+      "cz": "Zatímco byl Karel Albrecht ve Frankfurtu císařem, jeho spojenci v Čechách se jeden po druhém rozcházeli.\n\nPrvní odešlo Prusko. Sedmnáctého května 1742 porazil Fridrich u Chotusic nedaleko Čáslavi švagra Marie Terezie, prince Karla Lotrinského. Vyhrál, a tím ho válka přestala bavit.\n\nJedenáctého června podepsaly obě strany ve Vratislavi předběžný mír, na konci července stvrzený v Berlíně. Marie Terezie postoupila Prusku většinu Slezska a přidala i Kladsko, kus samotných Čech. Slezsko kdysi připojil ke koruně české [[link:the-border-that-stuck-1335]]Jan Lucemburský[[/link]], před čtyřmi sty lety. [[b]]Tentokrát bylo pryč a už se nevrátilo.[[/b]]\n\nBez spojenců seděli Francouzi v Praze v pasti. Koncem června přitáhla rakouská armáda prince Karla podél Vltavy a sevřela město. Druhého července jednal maršál Belle-Isle s Rakušany v Komořanech jižně od Prahy, chtěl s armádou odejít se ctí. Rakouská odpověď zněla: odejít můžete, jako zajatci.\n\nV srpnu začal boj naostro. Rakušané postavili baterie v Troji, v Libni, na Vítkově a na Bílé hoře a od 15. srpna stříleli každý den. Francouzi neudrželi tábor v Holešovicích a stáhli se za hradby, stany nechali stát. Sedmnáctého srpna otevřeli Rakušané před Strahovskou branou první obléhací zákop.\n\nBourali i Francouzi, aby se nepřítel neměl kde krýt. V polovině srpna vyhodili do vzduchu Černínský palác, kde předtím bydlel generál Broglie. Felíř litoval paláce, který „velmi nákladný a s pěkným malováním ozdobený byl“, a zapsal, že od výbuchu se na Starém Městě třásla okna.\n\nNejdřív došla píce a jídlo. Koncem července vznikla na Rejdišti u řeky, kde dnes stojí Rudolfinum, provizorní koňská jatka. Patnáctého srpna Felíř zapsal:\n\n[[quote:0]]\n\nČím víc koní šlo pod nůž, tím byli lacinější. Začátkem srpna stál kůň kolem zlatého, koncem měsíce už jen dva krejcary (zlatý měl šedesát krejcarů). Kráva přitom stála sto padesát až dvě stě zlatých, vejce sedm krejcarů. Na přelomu srpna a září se podle Felíře i Pamětí pražských [[b]]dávali za jedno vejce tři koně.[[/b]]\n\nKolik jich snědli? Farář Paroubek psal o sedmi a půl tisících. Felíř počítal skromněji, tři tisíce sedm set.\n\nZačátkem září přišla zpráva, že od západu táhne do Čech francouzská pomocná armáda maršála Mailleboise. Devátého září Rakušané obléhání zrušili a vyrazili jí naproti, před Prahou nechali jen několik tisíc husarů. Za obležení Francouzi zakázali zvonit i bít hodiny. Teď hodiny zase bily. Felíř zapsal do letopisu:\n\n[[quote:1]]\n\nJenže jakmile se otevřely brány, přišla řada na okolí. Francouzi vyráželi pro potraviny na všechny strany. U Libně a Vysočan nešetřili ani proseckého kostela, v břevnovském klášteře vylámali okna i dveře a víno, které nevypili, vylili, vyrabován byl i klášter na Zbraslavi. Jídlo proudilo do města a vejce zlevnilo na krejcar a něco. Líbeznický farář Paroubek si povzdechl:\n\n[[quote:2]]\n\nFelíř zase přepisoval. Kde napsal „královny uherské armáda“, později místy škrtal a jinde připsal „naše královská“.\n\nPomoc do Prahy nedošla. V polovině října se Maillebois nedostal u Kadaně přes Ohři a brzy nato byl z Čech odvolán. Začátkem listopadu přivedl kníže Lobkovic Rakušany zpátky pod hradby. Praha byla znovu obležená, a tentokrát byla zima.",
+      "zh": "卡尔·阿尔布雷希特当上了皇帝，他在波希米亚的盟友却一个接一个散了伙。\n\n先走的是普鲁士。1742年5月17日，腓特烈在恰斯拉夫附近的霍图西采，打败了玛丽亚·特蕾莎的小叔子、洛林的卡尔亲王。仗打赢了，他也就不想再打了。\n\n6月11日，双方在布雷斯劳签了初步和约，7月底在柏林定稿。玛丽亚·特蕾莎把西里西亚的大半割给普鲁士，还搭上了克拉茨科伯爵领，那是波希米亚本土的一块地。西里西亚是[[link:the-border-that-stuck-1335]]卢森堡的约翰[[/link]]四百年前收进波希米亚王冠的。[[b]]这一回丢了，就再也没有回来。[[/b]]\n\n盟友散了，城里的法国人就成了瓮中之鳖。6月底，卡尔亲王的奥军沿伏尔塔瓦河北上，把布拉格围了起来。7月2日，贝勒-伊勒元帅在城南的科莫扎尼跟奥方谈判，想带着军队体面地走。奥方的回答是：可以走，当俘虏走。\n\n八月，真打起来了。奥军在特罗亚、利本、维特科夫和白山架起炮台，从15日起天天轰。法军守不住城外霍莱肖维采的营地，连帐篷都没收，就退进了城墙。17日，奥军在斯特拉霍夫门外挖开了第一道围城壕。\n\n法国人自己也在拆房子，免得给敌人留下掩护。8月中旬，布罗伊将军住过的切尔宁宫被他们炸了。费利日心疼地记下，那座宫殿“造价极高，画满了漂亮的壁画”，爆炸时老城的窗户都在抖。\n\n城里最先见底的是草料和粮食。7月底，河边的骑术场上搭起了临时的马屠宰场，就在今天鲁道夫音乐厅的位置。8月15日，费利日写道：\n\n[[quote:0]]\n\n马越杀越多，也越来越不值钱。8月上旬，一匹马值一个古尔登上下，到了月底只要两个克罗伊策（一个古尔登合六十克罗伊策）。可一头母牛要一百五十到两百古尔登，一个鸡蛋要七个克罗伊策。按费利日和《布拉格回忆录》的说法，到八九月之交，[[b]]一个鸡蛋能换三匹马。[[/b]]\n\n一共吃了多少匹？帕鲁贝克神父说七千五，费利日数得保守些，三千七。\n\n9月初传来消息：迈尔布瓦元帅的法国援军从西边开进了波希米亚。9日，奥军撤围，大部队往西去迎，城下只留了几千骠骑兵。围城期间，法军禁止敲钟，连钟楼报时都不许。这下，城里的钟又响了。费利日在年鉴里写：\n\n[[quote:1]]\n\n可城门一开，遭殃的就换成了城外。法军四出打粮：利本、维索昌尼一带，连普罗塞克的教堂都没放过；布热夫诺夫修道院的门窗被砸，酒喝不完就倒掉；兹布拉斯拉夫的修道院也被抢了。粮食运进城，鸡蛋跌回了一个克罗伊策出头。利贝兹尼采的帕鲁贝克神父叹道：\n\n[[quote:2]]\n\n费利日又改起了稿子：原先写的“匈牙利女王的军队”，后来有的划掉，有的旁边添上“我们的王家”。\n\n援军始终没能到布拉格。10月中旬，迈尔布瓦在卡丹一带过不了奥赫热河，不久就被召回，离开了波希米亚。11月初，洛布科维茨亲王带着奥军回到城下。布拉格又被围上了，这一回，是冬天。",
+      "de": "Während Karl Albrecht in Frankfurt Kaiser war, liefen ihm in Böhmen die Verbündeten einer nach dem anderen davon.\n\nPreußen ging zuerst. Am 17. Mai 1742 schlug Friedrich bei Chotusitz nahe Tschaslau Maria Theresias Schwager, Prinz Karl von Lothringen. Kaum hatte er gewonnen, verlor er die Lust am Krieg.\n\nAm 11. Juni unterzeichneten beide Seiten in Breslau einen Präliminarfrieden, Ende Juli in Berlin endgültig besiegelt. Maria Theresia trat Preußen den größten Teil Schlesiens ab und legte die Grafschaft Glatz drauf, ein Stück von Böhmen selbst. Schlesien hatte [[link:the-border-that-stuck-1335]]Johann von Luxemburg[[/link]] vier Jahrhunderte zuvor an die böhmische Krone gebracht. [[b]]Diesmal war es verloren, und es kam nie wieder zurück.[[/b]]\n\nOhne Verbündete saßen die Franzosen in Prag in der Falle. Ende Juni zogen Prinz Karls Österreicher die Moldau herauf und schlossen einen Ring um die Stadt. Am 2. Juli verhandelte Marschall Belle-Isle mit ihnen in Komořany südlich von Prag, in der Hoffnung, mit seinem Heer ehrenvoll abzuziehen. Die österreichische Antwort: gern, als Gefangene.\n\nIm August wurde es ernst. Österreichische Batterien entstanden in Troja, Lieben, auf dem Vitkov und dem Weißen Berg, und vom 15. an feuerten sie jeden Tag. Die Franzosen konnten ihr Lager bei Holleschowitz nicht halten und zogen sich hinter die Mauern zurück, die Zelte ließen sie stehen. Am 17. eröffneten die Österreicher vor dem Strahover Tor ihren ersten Belagerungsgraben.\n\nAuch die Franzosen rissen Gebäude ab, damit der Feind keine Deckung fand. Mitte August sprengten sie das Palais Czernin, in dem General Broglie gewohnt hatte. Felíř trauerte um einen Palast, der „sehr kostspielig und mit schöner Malerei geschmückt“ gewesen sei, und schrieb, die Explosion habe in der Altstadt die Fenster zittern lassen.\n\nZuerst gingen Futter und Lebensmittel aus. Ende Juli entstand auf dem Reitplatz am Fluss, wo heute das Rudolfinum steht, ein behelfsmäßiger Pferdeschlachthof. Am 15. August schrieb Felíř:\n\n[[quote:0]]\n\nJe mehr Pferde unter das Messer kamen, desto billiger wurden sie. Anfang August kostete ein Pferd etwa einen Gulden, Ende des Monats nur noch zwei Kreuzer (ein Gulden hatte sechzig). Eine Kuh dagegen kostete 150 bis 200 Gulden, ein Ei sieben Kreuzer. An der Wende zum September gab man nach Felíř und den Paměti pražské [[b]]für ein einziges Ei drei Pferde.[[/b]]\n\nWie viele wurden insgesamt gegessen? Pfarrer Paroubek sprach von siebeneinhalbtausend. Felíř zählte bescheidener: dreitausendsiebenhundert.\n\nAnfang September kam die Nachricht, dass Marschall Maillebois mit einem französischen Entsatzheer von Westen nach Böhmen marschierte. Am 9. hoben die Österreicher die Belagerung auf und zogen ihm entgegen, vor der Stadt blieben nur ein paar tausend Husaren. Während der Belagerung hatten die Franzosen das Glockenläuten und sogar den Stundenschlag verboten. Jetzt schlugen die Uhren wieder. Felíř schrieb in seine Annalen:\n\n[[quote:1]]\n\nDoch sobald die Tore offen waren, war das Umland an der Reihe. Die Franzosen zogen in alle Richtungen auf Futtersuche. Bei Lieben und Wysotschan verschonten sie nicht einmal die Kirche von Prosek, im Kloster Břevnov schlugen sie Türen und Fenster ein und gossen den Wein aus, den sie nicht austrinken konnten, und auch das Kloster Königsaal wurde geplündert. Lebensmittel strömten in die Stadt, und ein Ei fiel auf gut einen Kreuzer. Pfarrer Paroubek in Líbeznice seufzte:\n\n[[quote:2]]\n\nFelíř überarbeitete wieder. Wo er „die Armee der Königin von Ungarn“ geschrieben hatte, strich er später manches durch und setzte anderswo „unsere königliche“ dazu.\n\nDer Entsatz erreichte Prag nie. Mitte Oktober kam Maillebois bei Kaaden nicht über die Eger, und bald wurde er aus Böhmen abberufen. Anfang November führte Fürst Lobkowitz die Österreicher zurück vor die Mauern. Prag war wieder belagert, und diesmal war es Winter."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "They kept on slaughtering their best army horses and feeding on their meat.",
+          "cz": "Své nejlepší koně vojanské napořád bili a jich masem se krmili.",
+          "zh": "他们把自己最好的军马一匹接一匹地宰了，拿马肉充饥。",
+          "de": "Ihre besten Soldatenpferde schlachteten sie in einem fort und nährten sich von ihrem Fleisch."
+        },
+        "attribution": {
+          "en": "František Václav Felíř, Old Town burgher, annals, 15 August 1742 (translated)",
+          "cz": "František Václav Felíř, staroměstský měšťan, letopis, 15. srpna 1742",
+          "zh": "老城市民弗朗蒂舍克·瓦茨拉夫·费利日，年鉴，1742年8月15日（转译）",
+          "de": "František Václav Felíř, Altstädter Bürger, Annalen, 15. August 1742 (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "Almighty God, the Virgin Mary and our holy patrons are pleased to deliver us from this most dreadful misery, anguish and prison.",
+          "cz": "Bůh Všemohoucí, Panna Maria a svatí patronové naši nás z té přehrozné bídy, ouzkosti a z toho žaláře vysvoboditi ráčejí.",
+          "zh": "全能的天主、圣母玛利亚和我们的主保圣人，垂怜把我们从这极可怕的苦难、惶恐和这座牢笼里解救出来。",
+          "de": "Der allmächtige Gott, die Jungfrau Maria und unsere heiligen Schutzpatrone geruhen, uns aus diesem überaus schrecklichen Elend, dieser Angst und diesem Kerker zu befreien."
+        },
+        "attribution": {
+          "en": "František Václav Felíř, annals, September 1742 (translated)",
+          "cz": "František Václav Felíř, letopis, září 1742",
+          "zh": "费利日，年鉴，1742年9月（转译）",
+          "de": "František Václav Felíř, Annalen, September 1742 (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "Those were comedies never seen before. God protect all our descendants from guests like these!",
+          "cz": "To jsou byly komedie nevídané. Bože, chraň všechny naše potomky od takových hostí!",
+          "zh": "这真是前所未见的好戏。上帝啊，保佑我们的子孙后代，别再碰上这样的客人！",
+          "de": "Das waren Komödien, wie man sie nie gesehen hat. Gott bewahre alle unsere Nachkommen vor solchen Gästen!"
+        },
+        "attribution": {
+          "en": "Jiří Václav Paroubek, parish priest of Líbeznice, memoirs, autumn 1742 (translated)",
+          "cz": "Jiří Václav Paroubek, farář v Líbeznicích, paměti, podzim 1742",
+          "zh": "利贝兹尼采教区神父帕鲁贝克，回忆录，1742年秋（转译）",
+          "de": "Jiří Václav Paroubek, Pfarrer von Líbeznice, Erinnerungen, Herbst 1742 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "komorany",
+        "relation": {
+          "en": "Marshal Belle-Isle negotiated here with the Austrians in early July 1742, hoping for a free withdrawal",
+          "cz": "Začátkem července 1742 tu maršál Belle-Isle jednal s Rakušany o volném odchodu",
+          "zh": "1742年7月初，贝勒-伊勒元帅在这里跟奥方谈判，想换一条体面的退路",
+          "de": "Hier verhandelte Marschall Belle-Isle Anfang Juli 1742 mit den Österreichern über freien Abzug"
+        }
+      },
+      {
+        "slug": "troja-chateau-garden",
+        "relation": {
+          "en": "One of the Austrian batteries that shelled the French from mid-August 1742 stood at Troja",
+          "cz": "V Troji stála jedna z rakouských baterií, které od poloviny srpna 1742 ostřelovaly Francouze",
+          "zh": "1742年8月中旬起轰击法军的奥军炮台，有一座就架在特罗亚",
+          "de": "In Troja stand eine der österreichischen Batterien, die ab Mitte August 1742 die Franzosen beschossen"
+        }
+      },
+      {
+        "slug": "libensky-zamek-radnice",
+        "relation": {
+          "en": "One of the Austrian batteries that shelled the French from mid-August 1742 stood at Libeň",
+          "cz": "V Libni stála jedna z rakouských baterií, které od poloviny srpna 1742 ostřelovaly Francouze",
+          "zh": "1742年8月中旬起轰击法军的奥军炮台，有一座架在利本",
+          "de": "In Lieben stand eine der österreichischen Batterien, die ab Mitte August 1742 die Franzosen beschossen"
+        }
+      },
+      {
+        "slug": "vitkov",
+        "relation": {
+          "en": "The Austrians set up a battery on Vítkov hill and fired on the French every day from 15 August 1742",
+          "cz": "Na Vítkově postavili Rakušané baterii a od 15. srpna 1742 odtud denně stříleli na Francouze",
+          "zh": "奥军在维特科夫山上架起炮台，从1742年8月15日起天天轰击法军",
+          "de": "Auf dem Vitkov stellten die Österreicher eine Batterie auf und beschossen von dort ab dem 15. August 1742 täglich die Franzosen"
+        }
+      },
+      {
+        "slug": "the-pilgrimage-site-of-our-lady-of-victory-on-white-mountain-1783352113593",
+        "relation": {
+          "en": "On White Mountain, beside this pilgrimage church, stood one of the Austrian siege batteries of August 1742",
+          "cz": "Na Bílé hoře u tohoto poutního kostela stála jedna z rakouských obléhacích baterií ze srpna 1742",
+          "zh": "1742年8月，奥军的一座围城炮台就架在白山上这座朝圣教堂旁边",
+          "de": "Auf dem Weißen Berg, bei dieser Wallfahrtskirche, stand im August 1742 eine der österreichischen Belagerungsbatterien"
+        }
+      },
+      {
+        "slug": "holesovice",
+        "relation": {
+          "en": "The French field camp on the Holešovice plain had to be abandoned under fire in August 1742, the tents left standing",
+          "cz": "Francouzský polní tábor na holešovické pláni museli v srpnu 1742 pod palbou opustit a stany nechali stát",
+          "zh": "法军设在霍莱肖维采平地上的野营，1742年8月在炮火下被放弃，帐篷都没来得及收",
+          "de": "Das französische Feldlager auf der Ebene von Holešovice musste im August 1742 unter Beschuss geräumt werden, die Zelte blieben stehen"
+        }
+      },
+      {
+        "slug": "marianske-hradby-rosickych",
+        "relation": {
+          "en": "The French garrison held out behind Prague's Baroque walls through the Austrian siege of summer 1742",
+          "cz": "Za pražskými barokními hradbami vydržela francouzská posádka rakouské obléhání v létě 1742",
+          "zh": "1742年夏天，法国守军就躲在布拉格的这道巴洛克城墙后面熬过了奥军的围城",
+          "de": "Hinter Prags barocken Mauern hielt die französische Besatzung im Sommer 1742 der österreichischen Belagerung stand"
+        }
+      },
+      {
+        "slug": "strahov-monastery",
+        "relation": {
+          "en": "Outside the Strahov Gate below the monastery the Austrians opened their first siege trench on 17 August 1742",
+          "cz": "Před Strahovskou branou pod klášterem otevřeli Rakušané 17. srpna 1742 první obléhací zákop",
+          "zh": "1742年8月17日，奥军在修道院下方的斯特拉霍夫门外挖开了第一道围城壕",
+          "de": "Vor dem Strahover Tor unterhalb des Klosters eröffneten die Österreicher am 17. August 1742 ihren ersten Belagerungsgraben"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "General Broglie's quarters, blown up by the French in mid-August 1742 so it could not shelter the besiegers; rebuilt afterwards",
+          "cz": "Sídlo generála Broglieho, které Francouzi v polovině srpna 1742 vyhodili do vzduchu, aby se v něm nemohli krýt obléhatelé; později obnoveno",
+          "zh": "布罗伊将军的住处，1742年8月中旬被法军炸毁，免得给围城的奥军当掩护，后来重建",
+          "de": "Quartier General Broglies, Mitte August 1742 von den Franzosen gesprengt, damit es den Belagerern keine Deckung bot; später wiederaufgebaut"
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "Its site was the riding ground where the French set up a makeshift horse slaughterhouse in July 1742",
+          "cz": "Na jeho místě bylo Rejdiště, kde Francouzi v červenci 1742 zřídili provizorní koňská jatka",
+          "zh": "这里原是骑术场，1742年7月法军在此搭起临时的马屠宰场",
+          "de": "An seiner Stelle lag der Reitplatz, auf dem die Franzosen im Juli 1742 einen behelfsmäßigen Pferdeschlachthof einrichteten"
+        }
+      },
+      {
+        "slug": "kostel-svateho-vaclava-prosek",
+        "relation": {
+          "en": "French foragers raiding around Libeň and Vysočany in September 1742 did not spare this church either",
+          "cz": "Francouzští pleniči, kteří v září 1742 vyráželi k Libni a Vysočanům, nešetřili ani tento kostel",
+          "zh": "1742年9月，到利本、维索昌尼一带打粮的法军，连这座教堂也没放过",
+          "de": "Französische Plünderer, die im September 1742 um Lieben und Wysotschan streiften, verschonten auch diese Kirche nicht"
+        }
+      },
+      {
+        "slug": "bevnov-monastery-1782583396582",
+        "relation": {
+          "en": "French foragers smashed its doors and windows in September 1742 and poured away the wine they could not drink",
+          "cz": "Francouzští pleniči tu v září 1742 vylámali dveře a okna a vylili víno, které nestihli vypít",
+          "zh": "1742年9月，出城打粮的法军砸了这里的门窗，酒喝不完就倒掉",
+          "de": "Französische Plünderer schlugen hier im September 1742 Türen und Fenster ein und gossen den Wein aus, den sie nicht austrinken konnten"
+        }
+      },
+      {
+        "slug": "zbraslavsky-zamek",
+        "relation": {
+          "en": "Then a Cistercian monastery, looted by the French on 26 September 1742",
+          "cz": "Tehdy cisterciácký klášter, který Francouzi vyrabovali 26. září 1742",
+          "zh": "当时还是熙笃会修道院，1742年9月26日遭法军洗劫",
+          "de": "Damals ein Zisterzienserkloster, am 26. September 1742 von den Franzosen geplündert"
+        }
+      }
+    ],
+    "images": [
+      "/history/three-horses-for-an-egg-1742.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, late August 1742: on the Old Town riverbank, where the French have turned the old riding ground into a horse slaughterhouse, a market woman holds up a single egg, a French soldier offers her three thin horses for it, and a burgher notes the price. Across the Vltava lie Charles Bridge, the Lesser Town and the Castle; on the heights to the left, a palace goes up in smoke.",
+        "cz": "Praha, konec srpna 1742: na staroměstském břehu, kde Francouzi zřídili na Rejdišti koňská jatka, drží trhovkyně v ruce jediné vejce, francouzský voják za ně nabízí tři vyzáblé koně a měšťan si zapisuje cenu. Za Vltavou Karlův most, Malá Strana a Hrad; na výšinách vlevo mizí v kouři palác.",
+        "zh": "1742年8月底，布拉格：老城一侧的河岸上，法军把骑术场改成了马屠宰场。一位卖菜的妇人举着一个鸡蛋，一名法国兵牵着三匹瘦马要跟她换，旁边一位市民在本子上记下价钱。伏尔塔瓦河对岸是查理大桥、小城区和城堡；左边的高地上，一座宫殿正在硝烟里坍塌。",
+        "de": "Prag, Ende August 1742: Am Altstädter Ufer, wo die Franzosen den Reitplatz in einen Pferdeschlachthof verwandelt haben, hält eine Marktfrau ein einziges Ei hoch, ein französischer Soldat bietet ihr dafür drei magere Pferde an, und ein Bürger notiert den Preis. Jenseits der Moldau liegen die Karlsbrücke, die Kleinseite und die Burg; links auf den Höhen fliegt ein Palais in die Luft."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Prague_(1742)"
+  },
+  // Sixth card of era 15: Nov 1742 to 2 Jan 1743, the winter blockade, Belle-
+  // Isle's breakout and Chevert's capitulation. Sources: Judina thesis ch.
+  // 2.3.3 and 2.3.5 (Felir pp. 232-241, Teige pp. 26-27, Trebizsky p. 309,
+  // Kovar 1905-06): trees felled in Hvezda and the Bubenec game reserve and the
+  // old limes of the castle garden (Pameti), food import banned on pain of
+  // hanging, firewood by river blocked; hostages from clergy, lords and leading
+  // burghers, one died on the way; ~11,000 left, Felir 600 frozen, Loth "almost
+  // a third"; Felir ~2,000 garrison + ~3,000 wounded left; Vysehrad handed over
+  // 28 Dec; 2 Jan 1743 departure between two lines of Austrian troops
+  // (Paroubek: against the crowd; Loth: deserters pulled out); Loth's "blazeny
+  // den" quote; "Vivat Maria Theresia!"; Felir's praise of the fortifications.
+  // cs.wikipedia: secret order 25 Nov, feint on Zbraslav, 16 Dec 18:00-06:00,
+  // 11,000 inf + 3,000 cav, 30 guns, 300 wagons, Belle-Isle 300-400 lost vs
+  // Austrian war archive ~1,500, Chevert's threat, 14-point capitulation 25 Dec
+  // against Maria Theresa's wishes, 30 bottles of wine for a Turkish horse.
+  // Munzar (VHU 2017): Cheb reached 26 Dec, Francis Stephen's order arrived
+  // 27 Dec. Voltaire, Precis du siecle de Louis XV, ch. VII (Garnier XV, pp.
+  // 201-203), editor's note 3 on the Ten Thousand (Dict. phil., "Xenophon").
+  // Chevert's "four corners" threat is tradition, told as "so it is said".
+  {
+    "slug": "marching-out-with-honours-1742",
+    "era": "prague-under-siege",
+    "startYear": 1742.95,
+    "tone": "humorous",
+    "year": {
+      "en": "1742–1743",
+      "cz": "1742–1743",
+      "zh": "1742年－1743年",
+      "de": "1742–1743"
+    },
+    "title": {
+      "en": "Marching Out with Honours",
+      "cz": "Odchod se ctí",
+      "zh": "体面地走",
+      "de": "Abzug mit Ehren"
+    },
+    "hookLine": {
+      "en": "In July the Austrians would let the French leave only as prisoners. By the new year half of them had slipped away through the snow, and the rest walked out with their flags flying.",
+      "cz": "V červenci chtěli Rakušané Francouze pustit jen jako zajatce. Do Nového roku polovina z nich proklouzla sněhem a zbytek odešel s vlajícími prapory.",
+      "zh": "七月里，奥军只许法国人当俘虏走。到了新年，他们一半在雪夜里溜了，另一半举着军旗，体面地走出了城门。",
+      "de": "Im Juli wollten die Österreicher die Franzosen nur als Gefangene ziehen lassen. Bis Neujahr war die Hälfte von ihnen durch den Schnee entwischt, und der Rest marschierte mit fliegenden Fahnen hinaus."
+    },
+    "summary": {
+      "en": "In November the Austrians were back outside Prague. This time what the city lacked most was firewood. Prince Lobkowicz threatened to hang anyone who brought food in, and the timber rafts on the Vltava were stopped. So the French helped themselves: the trees of the Hvězda reserve and the royal game park at Bubeneč were felled, the avenue to Bubeneč went too, and the old limes of the castle garden ended up in the stoves.\n\nOn 25 November a secret order came from Paris: give up Prague, bring the army out, and make for Cheb. Cheb, at Bohemia's far western tip, was still in French hands.\n\nBelle-Isle let it be known he meant to winter in the city, and made a show of going after the Austrian stores at Zbraslav. Then, at six in the evening of 16 December, eleven thousand foot and three thousand horse, with thirty guns and three hundred wagons, left by the western gates and kept going until dawn. The Austrians noticed two days later that the city was half empty.\n\nThey took hostages with them, picked from the clergy, the lords and the wealthier burghers. Felíř explained why: so that the townspeople would not dare to harm the French left behind. One of the hostages died on the road.\n\nThe road to Cheb looped around the Austrians through ice and snow, and it took ten days; they arrived on the 26th. Belle-Isle reported three or four hundred men lost, the Austrian war archive about fifteen hundred. The Prague chroniclers counted harder: Felíř said six hundred froze to death, the New Town burgher Loth almost a third.\n\nParis heard a different story. Voltaire wrote:\n\n[[quote:0]]\n\nHe later rated the retreat above Xenophon's march of the Ten Thousand. [[b]]The same snowy road was a feat of arms in Paris and, in the Prague annals, a trail of frozen men.[[/b]]\n\nLeft in the city was Chevert, the man who had been [[link:taken-in-a-night-1741]]first up the ladders[[/link]] the year before. He had two thousand soldiers and nearly three thousand sick and wounded. Lobkowicz wanted them as prisoners. Chevert, so it is said, sent back word that without honourable terms he would set fire to all four corners of the city.\n\nOn Christmas Day the capitulation was signed: the French would march out under arms and with the honours of war, bound for Cheb. In July the Austrians had said \"as prisoners\"; now it was \"with honours\". Vienna's order not to let them go arrived on the 27th, too late. Chevert sent Lobkowicz thirty bottles of wine and got a Turkish horse in return.\n\nOn 28 December the French handed over Vyšehrad. On 2 January 1743 the last of them left Prague between two lines of Austrian troops: to keep the crowd off them, said Paroubek; and to pull out a good many deserters on the way, said Loth. Loth wrote:\n\n[[quote:1]]\n\nThe townspeople shouted \"Vivat Maria Theresia!\" A year earlier not one of them had shouted [[link:everything-but-the-crown-1741]]Vivat Carolus[[/link]].\n\nFelíř even put in a fair word for the French: with walls like the ones they had built, they \"would surely have made Prague a city no one could take\".\n\nThe city was back in the queen's hands. The crown, however, was still in Vienna, and the queen had yet to set foot in Prague.",
+      "cz": "V listopadu stáli Rakušané znovu před Prahou. Tentokrát městu nejvíc chybělo dříví. Kníže Lobkovic pohrozil šibenicí každému, kdo by do města vezl potraviny, a vory na Vltavě byly zastaveny. Francouzi si tedy pomohli sami: pokáceli stromy v oboře Hvězda i v královské oboře v Bubenči, přišla na řadu i alej k Bubenči a staré lípy z hradní zahrady skončily v kamnech.\n\nDvacátého pátého listopadu přišel z Paříže tajný rozkaz: Prahu nedržet, armádu vyvést a táhnout do Chebu. Cheb na nejzápadnějším cípu Čech byl dosud ve francouzských rukou.\n\nBelle-Isle dával najevo, že chce ve městě přezimovat, a předstíral výpad na rakouské zásoby ve Zbraslavi. Šestnáctého prosince v šest večer pak jedenáct tisíc pěších a tři tisíce jezdců se třiceti děly a třemi sty vozy vyšlo západními branami a táhlo až do rána. Rakušané si teprve o dva dny později všimli, že je město z poloviny prázdné.\n\nS sebou vzali rukojmí z duchovenstva, pánů a zámožnějších měšťanů. Felíř vysvětlil proč: aby se měšťané neodvážili ublížit Francouzům, kteří zůstali. Jeden z rukojmích na cestě zemřel.\n\nCesta do Chebu se v ledu a sněhu vyhýbala Rakušanům a trvala deset dní, dorazili 26. prosince. Belle-Isle hlásil ztrátu tří až čtyř set mužů, rakouský válečný archiv asi patnáct set. Pražští letopisci počítali přísněji: podle Felíře jich umrzlo šest set, podle novoměstského měšťana Lotha skoro třetina.\n\nPaříž slyšela jiný příběh. Voltaire napsal:\n\n[[quote:0]]\n\nPozději tento ústup stavěl ještě nad Xenofóntův pochod deseti tisíc. [[b]]Táž zasněžená cesta byla v Paříži válečným hrdinstvím a v pražských letopisech stezkou umrzlých.[[/b]]\n\nVe městě zůstal Chevert, muž, který byl loni [[link:taken-in-a-night-1741]]první na žebřících[[/link]]. Měl dva tisíce vojáků a skoro tři tisíce nemocných a raněných. Lobkovic je chtěl jako zajatce. Chevert prý vzkázal, že bez čestných podmínek zapálí město ze všech čtyř rohů.\n\nNa Boží hod vánoční byla podepsána kapitulace: Francouzi odtáhnou se zbraní a s vojenskými poctami do Chebu. V červenci Rakušané říkali „jako zajatci“, teď to bylo „se ctí“. Rozkaz z Vídně, aby je nepouštěli, dorazil až 27. prosince, pozdě. Chevert poslal Lobkovicovi třicet lahví vína a dostal za ně tureckého koně.\n\nOsmadvacátého prosince Francouzi vydali Vyšehrad. Druhého ledna 1743 opustili poslední z nich Prahu mezi dvěma řadami rakouských vojáků: aby je chránili před lidem, psal Paroubek, a aby z průvodu vytáhli spoustu zběhů, psal Loth. Loth zapsal:\n\n[[quote:1]]\n\nMěšťané volali „Vivat Maria Theresia!“ O rok dřív nikdo nevolal [[link:everything-but-the-crown-1741]]Vivat Carolus[[/link]].\n\nFelíř dokonce Francouzům přiznal, že s takovými hradbami by „jistě město Prahu nedobytou by byli učinili“.\n\nMěsto bylo zase královnino. Koruna však zůstávala ve Vídni a královna v Praze ještě nebyla.",
+      "zh": "十一月，奥军又回到了布拉格城下。这回城里最缺的是柴。洛布科维茨亲王放话，谁往城里送粮就绞死谁，伏尔塔瓦河上运木头的筏子也被截住了。法国人只好自己动手：星形猎苑和布巴内奇王家猎苑的树被砍光，通往布巴内奇的林荫道也没留下，城堡花园里的老椴树进了炉子。\n\n11月25日，巴黎来了密令：布拉格不守了，把军队带出来，去海布。海布在波希米亚最西端，还在法军手里。\n\n贝勒-伊勒放出风声，说要在城里过冬，又摆出要去抢兹布拉斯拉夫奥军粮仓的架势。12月16日傍晚六点，一万一千步兵、三千骑兵，拖着三十门炮和三百辆车，从西边的城门出了城，一直走到天亮。奥军过了两天才发现，城里空了一大半。\n\n他们还带走了一批人质，是从教士、贵族和殷实市民里挑的。费利日说，这是为了让市民不敢对留下的法军动手。人质里有一位死在了路上。\n\n去海布的路要绕开奥军，在冰天雪地里走了十天，26日才到。贝勒-伊勒报的损失是三四百人，奥地利战争档案里是一千五百左右。布拉格的记事人数得更狠：费利日说冻死了六百，新城市民洛特说将近三分之一。\n\n巴黎听到的是另一个故事。伏尔泰写道：\n\n[[quote:0]]\n\n他后来甚至把这次撤退排在色诺芬的“万人大撤退”之上。[[b]]同一条雪路，在巴黎是一段佳话，在布拉格的年鉴里，是一路冻死的人。[[/b]]\n\n城里还剩下谢韦尔，就是去年[[link:taken-in-a-night-1741]]第一个爬上云梯[[/link]]的那位。他手下有两千守军和近三千伤病员。洛布科维茨要他们当俘虏。据说谢韦尔回话：不给体面的条件，他就把城的四个角都点着。\n\n圣诞节那天，双方签了投降书：法军带着武器、享受军礼出城，去海布。七月里奥方说的是“当俘虏走”，这回成了“体面地走”。维也纳不许放人的命令，27日才送到，已经晚了。谢韦尔还给洛布科维茨送去三十瓶酒，换回了一匹土耳其马。\n\n12月28日，法军交出了维谢赫拉德。1743年1月2日，最后一批法军走出布拉格。奥军在路两边站成两排：帕鲁贝克说是怕百姓动手，洛特说顺手从队伍里揪出了不少逃兵。洛特写道：\n\n[[quote:1]]\n\n市民们喊起了“玛丽亚·特蕾莎万岁！”一年前，没有一个市民喊[[link:everything-but-the-crown-1741]]“卡尔万岁”[[/link]]。\n\n费利日倒也替法国人说了句公道话：城墙修成这样，他们“真能把布拉格守成一座攻不下的城”。\n\n城回到了女王手里。可王冠还在维也纳，女王也还没踏进过布拉格。",
+      "de": "Im November standen die Österreicher wieder vor Prag. Diesmal fehlte der Stadt vor allem Brennholz. Fürst Lobkowitz drohte jedem mit dem Galgen, der Lebensmittel in die Stadt brachte, und die Holzflöße auf der Moldau wurden angehalten. Also bedienten sich die Franzosen selbst: Die Bäume im Tiergarten Stern und im königlichen Tiergarten bei Bubeneč wurden gefällt, die Allee nach Bubeneč ebenso, und die alten Linden des Burggartens landeten in den Öfen.\n\nAm 25. November kam aus Paris ein geheimer Befehl: Prag aufgeben, das Heer herausführen und nach Eger ziehen. Eger, an Böhmens äußerster Westspitze, war noch in französischer Hand.\n\nBelle-Isle ließ verbreiten, er wolle in der Stadt überwintern, und tat so, als habe er es auf die österreichischen Vorräte in Königsaal abgesehen. Am 16. Dezember um sechs Uhr abends zogen dann elftausend Mann zu Fuß und dreitausend zu Pferd mit dreißig Geschützen und dreihundert Wagen durch die westlichen Tore hinaus und marschierten bis zum Morgen. Die Österreicher merkten erst zwei Tage später, dass die Stadt halb leer war.\n\nSie nahmen Geiseln mit, ausgewählt aus der Geistlichkeit, den Herren und den wohlhabenderen Bürgern. Felíř erklärte, warum: damit die Bürger es nicht wagten, den zurückgebliebenen Franzosen etwas anzutun. Eine der Geiseln starb unterwegs.\n\nDer Weg nach Eger machte durch Eis und Schnee einen Bogen um die Österreicher und dauerte zehn Tage; am 26. kamen sie an. Belle-Isle meldete drei- bis vierhundert Mann Verlust, das österreichische Kriegsarchiv etwa fünfzehnhundert. Die Prager Chronisten zählten strenger: Felíř sprach von sechshundert Erfrorenen, der Neustädter Bürger Loth von fast einem Drittel.\n\nIn Paris hörte man eine andere Geschichte. Voltaire schrieb:\n\n[[quote:0]]\n\nSpäter stellte er diesen Rückzug sogar über Xenophons Zug der Zehntausend. [[b]]Derselbe verschneite Weg war in Paris eine Waffentat und in den Prager Annalen eine Spur erfrorener Männer.[[/b]]\n\nIn der Stadt blieb Chevert zurück, der Mann, der im Jahr zuvor [[link:taken-in-a-night-1741]]als Erster die Leitern hinauf[[/link]] war. Er hatte zweitausend Soldaten und fast dreitausend Kranke und Verwundete. Lobkowitz wollte sie als Gefangene. Chevert ließ angeblich ausrichten, ohne ehrenvolle Bedingungen werde er die Stadt an allen vier Ecken anzünden.\n\nAm Weihnachtstag wurde die Kapitulation unterzeichnet: Die Franzosen durften unter Waffen und mit allen kriegerischen Ehren nach Eger abziehen. Im Juli hatten die Österreicher „als Gefangene“ gesagt, nun hieß es „mit Ehren“. Wiens Befehl, sie nicht ziehen zu lassen, kam erst am 27. an, zu spät. Chevert schickte Lobkowitz dreißig Flaschen Wein und bekam dafür ein türkisches Pferd.\n\nAm 28. Dezember übergaben die Franzosen den Vyšehrad. Am 2. Januar 1743 verließen die letzten von ihnen Prag zwischen zwei Reihen österreichischer Soldaten: um die Menge von ihnen fernzuhalten, schrieb Paroubek; und um unterwegs eine Menge Deserteure herauszuziehen, schrieb Loth. Loth notierte:\n\n[[quote:1]]\n\nDie Bürger riefen „Vivat Maria Theresia!“ Ein Jahr zuvor hatte keiner [[link:everything-but-the-crown-1741]]Vivat Carolus[[/link]] gerufen.\n\nFelíř ließ den Franzosen sogar Gerechtigkeit widerfahren: Mit solchen Mauern hätten sie „Prag gewiss zu einer uneinnehmbaren Stadt gemacht“.\n\nDie Stadt war wieder in der Hand der Königin. Die Krone aber lag noch in Wien, und die Königin hatte Prag noch nie betreten."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "A retreat that was needed, and that seemed impossible, was regarded as a signal stroke of good fortune. Marshal de Belle-Isle saved what was left of the French army besieged in Prague… he brought some thirteen thousand men from Prague to Eger by a roundabout road of thirty-eight leagues, through the ice and in sight of the enemy.",
+          "cz": "Ústup, který byl nutný a zdál se neproveditelný, byl pokládán za mimořádné štěstí. Maršál Belle-Isle zachránil zbytek francouzské armády obležené v Praze… přivedl asi třináct tisíc mužů z Prahy do Chebu oklikou třiceti osmi mil, uprostřed ledů a na dohled nepřítele.",
+          "zh": "一场不得不撤、看上去又根本撤不成的撤退，被视为一桩了不起的幸事。贝勒-伊勒元帅救出了被围在布拉格的法军残部……他领着约一万三千人，绕了三十八里格的远路，从布拉格走到海布，一路踏着冰雪，就在敌人眼皮底下。",
+          "de": "Ein Rückzug, den man brauchte und der undurchführbar schien, galt als ein ausgezeichnetes Glück. Marschall Belle-Isle rettete den Rest des in Prag belagerten französischen Heeres… er führte etwa dreizehntausend Mann auf einem Umweg von achtunddreißig Meilen von Prag nach Eger, mitten durch das Eis und unter den Augen des Feindes."
+        },
+        "attribution": {
+          "en": "Voltaire, Précis du siècle de Louis XV, chapter VII (translated)",
+          "cz": "Voltaire, Précis du siècle de Louis XV, kapitola VII (přeloženo)",
+          "zh": "伏尔泰，《路易十五时代简史》第七章（转译）",
+          "de": "Voltaire, Précis du siècle de Louis XV, Kapitel VII (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "At last the blessed day had come, the day of our deliverance.",
+          "cz": "Konečně nadešel blažený den, den našeho vysvobození.",
+          "zh": "那蒙福的日子终于来了，我们得救的日子。",
+          "de": "Endlich war der gesegnete Tag gekommen, der Tag unserer Befreiung."
+        },
+        "attribution": {
+          "en": "Ignác Gedeon Loth, New Town burgher, annals, 2 January 1743 (translated)",
+          "cz": "Ignác Gedeon Loth, novoměstský měšťan, letopis, 2. ledna 1743",
+          "zh": "新城市民伊格纳茨·格德翁·洛特，年鉴，1743年1月2日（转译）",
+          "de": "Ignác Gedeon Loth, Neustädter Bürger, Annalen, 2. Januar 1743 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "hvezda-game-reserve",
+        "relation": {
+          "en": "The French felled its trees for firewood in November 1742",
+          "cz": "Francouzi tu v listopadu 1742 pokáceli stromy na otop",
+          "zh": "1742年11月，法军把这里的树砍去当柴烧",
+          "de": "Die Franzosen fällten hier im November 1742 die Bäume als Brennholz"
+        }
+      },
+      {
+        "slug": "stromovka-park",
+        "relation": {
+          "en": "The royal game park at Bubeneč, felled for firewood by the French in November 1742 along with the avenue leading to it",
+          "cz": "Královská obora v Bubenči, kterou Francouzi v listopadu 1742 vykáceli na otop i s alejí, jež k ní vedla",
+          "zh": "布巴内奇的王家猎苑，1742年11月连同通往这里的林荫道一起被法军砍去烧火",
+          "de": "Der königliche Tiergarten bei Bubeneč, im November 1742 samt der Allee dorthin von den Franzosen als Brennholz gefällt"
+        }
+      },
+      {
+        "slug": "kralovska-zahrada",
+        "relation": {
+          "en": "The old limes of the castle garden went into French stoves in the winter of 1742",
+          "cz": "Staré lípy z hradní zahrady skončily v zimě 1742 ve francouzských kamnech",
+          "zh": "1742年冬，城堡花园里的老椴树进了法军的炉子",
+          "de": "Die alten Linden des Burggartens landeten im Winter 1742 in französischen Öfen"
+        }
+      },
+      {
+        "slug": "cheb",
+        "relation": {
+          "en": "Belle-Isle's army reached French-held Cheb on 26 December 1742 after ten days in the snow; Chevert's garrison followed in January",
+          "cz": "Belle-Isleova armáda dorazila 26. prosince 1742 po deseti dnech ve sněhu do Francouzi drženého Chebu, Chevertova posádka ji následovala v lednu",
+          "zh": "贝勒-伊勒的军队在雪地里走了十天，1742年12月26日到了法军控制的海布；谢韦尔的守军一月里随后赶到",
+          "de": "Belle-Isles Heer erreichte am 26. Dezember 1742 nach zehn Tagen im Schnee das französisch gehaltene Eger; Cheverts Besatzung folgte im Januar"
+        }
+      },
+      {
+        "slug": "zbraslavsky-zamek",
+        "relation": {
+          "en": "Belle-Isle feigned a raid on the Austrian stores here; Chevert sent Lobkowicz, quartered here, thirty bottles of wine and got a Turkish horse back",
+          "cz": "Belle-Isle tu předstíral výpad na rakouské zásoby; Chevert sem Lobkovicovi poslal třicet lahví vína a dostal za ně tureckého koně",
+          "zh": "贝勒-伊勒佯装要来抢这里的奥军粮仓；谢韦尔给驻在这里的洛布科维茨送来三十瓶酒，换回一匹土耳其马",
+          "de": "Belle-Isle täuschte hier einen Angriff auf die österreichischen Vorräte vor; Chevert schickte dem hier einquartierten Lobkowitz dreißig Flaschen Wein und bekam ein türkisches Pferd zurück"
+        }
+      },
+      {
+        "slug": "strahov-monastery",
+        "relation": {
+          "en": "Belle-Isle massed his troops by the Strahov and Bruská gates and marched out through the western gates on the night of 16 December 1742",
+          "cz": "Belle-Isle soustředil vojsko u Strahovské a Bruské brány a v noci 16. prosince 1742 odtáhl západními branami",
+          "zh": "贝勒-伊勒把部队集中在斯特拉霍夫门和布鲁斯卡门一带，1742年12月16日夜里从西边的城门撤出",
+          "de": "Belle-Isle sammelte seine Truppen am Strahover und am Bruska-Tor und zog in der Nacht zum 17. Dezember 1742 durch die westlichen Tore ab"
+        }
+      },
+      {
+        "slug": "vysehrad",
+        "relation": {
+          "en": "The French handed the Vyšehrad fortress over to the Austrians on 28 December 1742",
+          "cz": "Francouzi vydali Rakušanům vyšehradskou pevnost 28. prosince 1742",
+          "zh": "1742年12月28日，法军把维谢赫拉德要塞交给了奥军",
+          "de": "Die Franzosen übergaben die Festung Vyšehrad am 28. Dezember 1742 den Österreichern"
+        }
+      },
+      {
+        "slug": "marianske-hradby-rosickych",
+        "relation": {
+          "en": "Felíř thought the French had made these walls strong enough to render Prague impregnable",
+          "cz": "Podle Felíře Francouzi tyto hradby zpevnili tak, že by Prahu učinili nedobytnou",
+          "zh": "费利日认为，法国人把这道城墙修得足以让布拉格固若金汤",
+          "de": "Felíř meinte, die Franzosen hätten diese Mauern so verstärkt, dass Prag uneinnehmbar geworden wäre"
+        }
+      }
+    ],
+    "images": [
+      "/history/marching-out-with-honours-1742.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 2 January 1743: Chevert leads the last French garrison out of the city with the honours of war, drums beating and white fleur-de-lis colours flying, between lines of Austrian soldiers under yellow double-eagle flags, while townspeople on the walls wave their hats.",
+        "cz": "Praha, 2. ledna 1743: Chevert vyvádí poslední francouzskou posádku z města s vojenskými poctami, za víření bubnů a pod bílými prapory s liliemi, mezi špalíry rakouských vojáků pod žlutými prapory s dvouhlavým orlem; měšťané na hradbách mávají klobouky.",
+        "zh": "1743年1月2日，布拉格：谢韦尔带着最后一支法国守军体面出城，鼓手开道，白底金百合旗高举；两旁是黄底双头鹰旗下列队的奥军，城墙上的市民挥着帽子欢呼。",
+        "de": "Prag, 2. Januar 1743: Chevert führt die letzte französische Besatzung mit militärischen Ehren aus der Stadt, mit Trommelschlag und wehenden weißen Lilienfahnen, zwischen Spalieren österreichischer Soldaten unter gelben Doppeladlerfahnen; Bürger auf den Mauern schwenken die Hüte."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Okupace_Prahy_Francouzi,_Bavory_a_Sasy_(1741%E2%80%931742)"
+  },
+  // Maria Theresa in Prague 1743. Arrival 29 Apr (coach and six, bells and
+  // salvoes, castle keys, Te Deum: radio.cz, Krönung zur Versöhnung, 2013,
+  // with Eduard Maur), coronation Sun 12 May in St Vitus by the bishop of
+  // Olomouc J. E. Liechtenstein-Kastelkorn (cs.wikipedia, Korunovace ceskych
+  // panovniku); the Prague archbishop barred, Felir: "s Francouzi on prvni
+  // dobre srozumeni miti mel"; Loth's "nejvyssi slunce milostne"; birthday
+  // 13 May (Loth); departure 16 June, Felir "k nasemu velkemu zarmutku";
+  // Karel David pardoned at the block, life in Buda (Pameti prazske, Felir),
+  // all via Judina's thesis ch. 2.4. "Narrenhaeubl", heavier than the
+  // Hungarian crown: habsburger.net (Mutschlechner), letter not traced to an
+  // edition, so told as "so the story goes". ~200 punished, 12 death
+  // sentences, none carried out: Taborsky denik (J. Musil, 2015); Maur on
+  // radio.cz says almost no one was punished, the higher figure is used.
+  {
+    "slug": "crowned-at-last-1743",
+    "era": "prague-under-siege",
+    "startYear": 1743.35,
+    "tone": "humorous",
+    "year": {
+      "en": "1743",
+      "cz": "1743",
+      "zh": "1743年",
+      "de": "1743"
+    },
+    "title": {
+      "en": "The Only Queen Who Reigned",
+      "cz": "Jediná vládnoucí královna",
+      "zh": "唯一的女王",
+      "de": "Die einzige regierende Königin"
+    },
+    "hookLine": {
+      "en": "For a year and a half Prague had a proclaimed king and no coronation. In the spring of 1743 the crown came home, and it went on a queen's head.",
+      "cz": "Rok a půl měla Praha prohlášeného krále, a žádnou korunovaci. Na jaře 1743 se koruna vrátila domů a dostala ji na hlavu královna.",
+      "zh": "一年半里，布拉格有过一位被宣布的国王，却没有过一场加冕。1743年春天，王冠回了家，戴上它的是一位女王。",
+      "de": "Anderthalb Jahre lang hatte Prag einen ausgerufenen König und keine Krönung. Im Frühjahr 1743 kam die Krone heim, und sie kam auf den Kopf einer Königin."
+    },
+    "summary": {
+      "zh": "1743年4月29日一大早，布拉格的街上就挤满了人。玛丽亚·特蕾莎坐着六匹马拉的马车进了城，满城钟声齐鸣，礼炮一阵接一阵。这是她头一回见到自己的这座王城。\n\n一年半以前，卡尔·阿尔布雷希特被宣布为国王，费利日记下的是[[link:everything-but-the-crown-1741]]没有一个市民喊万岁[[/link]]。这一回，满城喊的都是“玛丽亚·特蕾莎万岁”。新城市民洛特写道：\n\n[[quote:0]]\n\n她在城堡上接过了钥匙，又到圣维特大教堂听了感恩颂。王冠也回来了。法国人打来之前，它被送去了维也纳，卡尔·阿尔布雷希特手里只剩一把宝剑。\n\n5月12日是星期天，加冕礼在圣维特大教堂举行。仪式和历代国王的一模一样，只差一处：这一回，圣瓦茨拉夫王冠戴到了一个女人头上。[[b]]在这顶王冠的全部历史里，她是唯一一位以君主身份戴上它的女人。[[/b]]\n\n给她加冕的却不是布拉格大主教，虽然这本是他的权利。曼德沙伊德大主教1741年12月在议会厅里向卡尔·阿尔布雷希特宣过誓，这份荣耀就落到了奥洛穆茨主教头上。费利日把原因说得很直白：大主教不准主持加冕，\n\n[[quote:1]]\n\n第二天，5月13日，是女王的二十六岁生日，城里接着庆祝。\n\n女王心里却不全是高兴。据说她在一封信里，管圣瓦茨拉夫王冠叫“傻瓜帽”，还说它压在头上，比匈牙利王冠沉得多。她最难的时候，匈牙利人[[link:fire-on-every-side-1741]]为她拔了刀[[/link]]；波希米亚的老爷们，却排着队向她的对手宣誓。\n\n账总是要算的。一个特别法庭审查占领期间谁投靠了敌人。全国大约两百人受了罚：罚款、坐牢、没收家产，也有人被逐出国境。判了死刑的有十来个，[[b]]一个也没有执行。[[/b]]\n\n最出名的是卡雷尔·大卫，他曾煽动农民跟奥军作对。判决是先砍手，再分尸示众。直到被押上刑台，他才听说女王“以最大的仁慈”免了他一死，改判终身关进匈牙利的布达要塞。\n\n6月16日，女王离开了布拉格。费利日写道，这“令我们万分难过”。\n\n女王走了，战争却没走。一年多以后，布拉格城下又来了一支大军，这回领兵的是普鲁士国王。",
+      "en": "On the morning of 29 April 1743 the streets of Prague were packed. Maria Theresa drove in by coach and six, to the sound of every bell in town and salvo after salvo. It was the first time she had set eyes on this royal city of hers.\n\nWhen Charles Albert was proclaimed king a year and a half earlier, Felíř had noted that [[link:everything-but-the-crown-1741]]not one burgher cheered[[/link]]. This time the whole city was shouting \"Vivat Maria Theresia\". The New Town burgher Loth wrote:\n\n[[quote:0]]\n\nUp at the castle she received the keys, then heard a Te Deum in St Vitus. The crown was back too. Before the French came it had been taken to Vienna, leaving Charles Albert with nothing but a sword.\n\nThe coronation was held in St Vitus on Sunday 12 May. It went exactly as it had for every king before her, with a single difference: this time the St Wenceslas crown was set on a woman's head. [[b]]In the whole history of that crown, she is the only woman to have worn it as the ruler.[[/b]]\n\nIt was not the Archbishop of Prague who crowned her, although that was his right. Archbishop Manderscheid had sworn allegiance to Charles Albert in the Diet hall in December 1741, so the honour went to the Bishop of Olomouc. Felíř gave the reason plainly: the archbishop was not allowed to perform it,\n\n[[quote:1]]\n\nThe next day, 13 May, was the queen's twenty-sixth birthday, and the city went on celebrating.\n\nNot all of her was celebrating. In a letter, so the story goes, she called the St Wenceslas crown a fool's cap, and said it sat far heavier on her head than the Hungarian one. At her lowest point the Hungarians had [[link:fire-on-every-side-1741]]drawn their swords for her[[/link]]; the Bohemian lords had queued up to swear to her rival.\n\nThere were accounts to settle. A special tribunal looked into who had gone over to the enemy during the occupation. Across the land about two hundred people were punished: fines, prison, confiscated property, a few banishments. Around a dozen were sentenced to death, and [[b]]not one of those sentences was carried out.[[/b]]\n\nThe best known was Karel David, who had stirred up peasants against the Austrian army. He was sentenced to lose a hand and then be quartered, his remains put on show. Only when he reached the block did he learn that the queen, \"in her greatest kindness\", had spared his life. He was sent to the fortress of Buda in Hungary for the rest of his days.\n\nOn 16 June the queen left Prague, \"to our great sorrow\", as Felíř put it.\n\nThe queen had gone, but the war had not. A little over a year later another great army stood outside Prague, this time led by the King of Prussia.",
+      "cz": "Ráno 29. dubna 1743 byly pražské ulice nabité lidmi. Marie Terezie přijela v kočáře se šestispřežím, za vyzvánění všech zvonů a jedné salvy za druhou. Své královské město viděla poprvé.\n\nKdyž byl před rokem a půl prohlášen za krále Karel Albrecht, Felíř si poznamenal, že [[link:everything-but-the-crown-1741]]žádný měšťan nevolal vivat[[/link]]. Tentokrát celé město volalo „Vivat Maria Theresia“. Novoměstský měšťan Loth zapsal:\n\n[[quote:0]]\n\nNa Hradě převzala klíče a u svatého Víta vyslechla Te Deum. Vrátila se i koruna. Než přišli Francouzi, odvezli ji do Vídně a Karlu Albrechtovi zůstal jen meč.\n\nKorunovace se konala v neděli 12. května u svatého Víta. Probíhala přesně jako u všech králů před ní, s jediným rozdílem: tentokrát dostala svatováclavskou korunu na hlavu žena. [[b]]V celé historii té koruny je jedinou ženou, která ji nosila jako panovnice.[[/b]]\n\nKorunoval ji ale olomoucký biskup, ne pražský arcibiskup, ačkoli to právo patřilo jemu. Arcibiskup Manderscheid totiž v prosinci 1741 ve sněmovní síni přísahal věrnost Karlu Albrechtovi. Felíř důvod napsal bez obalu: arcibiskup korunovaci provést nesměl,\n\n[[quote:1]]\n\nDruhý den, 13. května, měla královna šestadvacáté narozeniny a město slavilo dál.\n\nÚplně radostně jí ale nebylo. V jednom dopise prý svatováclavskou korunu nazvala bláznovskou čepicí a napsala, že ji tíží mnohem víc než uherská. Když na tom byla nejhůř, Uhři pro ni [[link:fire-on-every-side-1741]]tasili šavle[[/link]]; čeští páni se zatím řadili k přísaze jejímu soupeři.\n\nPřišlo účtování. Zvláštní tribunál vyšetřoval, kdo se za okupace přidal k nepříteli. V celé zemi bylo potrestáno asi dvě stě lidí: pokuty, vězení, konfiskace majetku, několik vyhoštění. Zhruba tucet jich dostal trest smrti a [[b]]ani jeden rozsudek nebyl vykonán.[[/b]]\n\nNejznámější byl Karel David, který bouřil sedláky proti rakouskému vojsku. Rozsudek zněl: useknout ruku, rozčtvrtit a ostatky vystavit. Teprve na popravišti se dozvěděl, že mu královna „z nejvyšší dobrotivosti“ trest smrti promíjí. Místo toho putoval do doživotního vězení v uherské pevnosti Budín.\n\nŠestnáctého června královna z Prahy odjela, podle Felíře „k našemu velkému zármutku“.\n\nKrálovna odjela, válka ne. O něco víc než rok později stálo před Prahou další velké vojsko, tentokrát s pruským králem v čele.",
+      "de": "Am Morgen des 29. April 1743 waren Prags Straßen voller Menschen. Maria Theresia fuhr in einer sechsspännigen Kutsche ein, unter dem Geläut aller Glocken und Salve um Salve. Zum ersten Mal sah sie diese ihre königliche Stadt.\n\nAls Karl Albrecht anderthalb Jahre zuvor zum König ausgerufen wurde, hatte Felíř notiert, dass [[link:everything-but-the-crown-1741]]kein Bürger Vivat rief[[/link]]. Diesmal rief die ganze Stadt „Vivat Maria Theresia“. Der Neustädter Bürger Loth schrieb:\n\n[[quote:0]]\n\nAuf der Burg nahm sie die Schlüssel entgegen und hörte im Veitsdom ein Te Deum. Auch die Krone war zurück. Vor dem Einmarsch der Franzosen hatte man sie nach Wien gebracht, und Karl Albrecht war nur ein Schwert geblieben.\n\nDie Krönung fand am Sonntag, dem 12. Mai, im Veitsdom statt. Sie verlief genau wie bei allen Königen vor ihr, mit einem einzigen Unterschied: Diesmal setzte man die Wenzelskrone einer Frau auf. [[b]]In der ganzen Geschichte dieser Krone ist sie die einzige Frau, die sie als Herrscherin trug.[[/b]]\n\nGekrönt wurde sie allerdings nicht vom Prager Erzbischof, obwohl ihm das Recht zustand. Erzbischof Manderscheid hatte im Dezember 1741 im Landtagssaal Karl Albrecht gehuldigt, also fiel die Ehre dem Bischof von Olmütz zu. Felíř nannte den Grund ohne Umschweife: Der Erzbischof durfte die Krönung nicht vornehmen,\n\n[[quote:1]]\n\nAm nächsten Tag, dem 13. Mai, wurde die Königin sechsundzwanzig, und die Stadt feierte weiter.\n\nGanz froh war ihr allerdings nicht zumute. In einem Brief soll sie die Wenzelskrone ein „Narrenhäubl“ genannt haben, das ihr weit schwerer auf dem Kopf liege als die ungarische Krone. In ihrer schwersten Stunde hatten die Ungarn [[link:fire-on-every-side-1741]]für sie die Säbel gezogen[[/link]]; die böhmischen Herren dagegen hatten sich angestellt, um ihrem Rivalen zu huldigen.\n\nNun wurde abgerechnet. Ein Sondertribunal untersuchte, wer während der Besatzung zum Feind übergelaufen war. Im ganzen Land wurden etwa zweihundert Menschen bestraft: Geldbußen, Haft, Beschlagnahme des Vermögens, einige Landesverweise. Rund ein Dutzend wurde zum Tode verurteilt, und [[b]]kein einziges dieser Urteile wurde vollstreckt.[[/b]]\n\nAm bekanntesten war Karel David, der Bauern gegen das österreichische Heer aufgewiegelt hatte. Das Urteil lautete: die Hand abhacken, dann vierteilen und die Überreste zur Schau stellen. Erst am Richtblock erfuhr er, dass ihm die Königin „aus höchster Güte“ das Leben schenkte. Stattdessen kam er auf Lebenszeit in die ungarische Festung Ofen.\n\nAm 16. Juni reiste die Königin aus Prag ab, „zu unserer großen Betrübnis“, wie Felíř schrieb.\n\nDie Königin war fort, der Krieg nicht. Gut ein Jahr später stand wieder ein großes Heer vor Prag, diesmal mit dem König von Preußen an der Spitze."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "We people of Prague had the greatest joy: to enjoy our highest, gracious sun.",
+          "cz": "My Pražané měli největší radost, užíti naše nejvyšší slunce milostné.",
+          "zh": "我们布拉格人欢喜到了极点，终于沐浴到我们至高的、仁慈的太阳。",
+          "de": "Wir Prager hatten die größte Freude, unsere höchste, gnädige Sonne zu genießen."
+        },
+        "attribution": {
+          "en": "Ignác Gedeon Loth, New Town burgher, annals, 29 April 1743 (translated)",
+          "cz": "Ignác Gedeon Loth, novoměstský měšťan, letopis, 29. dubna 1743",
+          "zh": "新城市民伊格纳茨·格德翁·洛特，年鉴，1743年4月29日（转译）",
+          "de": "Ignác Gedeon Loth, Neustädter Bürger, Annalen, 29. April 1743 (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "…for he was the first to come to a good understanding with the French.",
+          "cz": "…neboť s Francouzi on první dobré srozumění míti měl.",
+          "zh": "……因为跟法国人头一个打成一片的，就是他。",
+          "de": "…denn er sei der Erste gewesen, der mit den Franzosen ein gutes Einvernehmen gehabt habe."
+        },
+        "attribution": {
+          "en": "František Václav Felíř, Old Town burgher, annals, May 1743 (translated)",
+          "cz": "František Václav Felíř, staroměstský měšťan, letopis, květen 1743",
+          "zh": "老城市民弗朗蒂舍克·瓦茨拉夫·费利日，年鉴，1743年5月（转译）",
+          "de": "František Václav Felíř, Altstädter Bürger, Annalen, Mai 1743 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "Maria Theresa received the keys of the castle here on 29 April 1743",
+          "cz": "Marie Terezie tu 29. dubna 1743 převzala klíče od Hradu",
+          "zh": "1743年4月29日，玛丽亚·特蕾莎在这里接过了城堡的钥匙",
+          "de": "Maria Theresia nahm hier am 29. April 1743 die Schlüssel der Burg entgegen"
+        }
+      },
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Te Deum on her arrival, then her coronation with the St Wenceslas crown on 12 May 1743",
+          "cz": "Te Deum při jejím příjezdu a 12. května 1743 korunovace svatováclavskou korunou",
+          "zh": "女王进城当天在这里听感恩颂，1743年5月12日又在这里戴上了圣瓦茨拉夫王冠",
+          "de": "Te Deum bei ihrer Ankunft, am 12. Mai 1743 dann die Krönung mit der Wenzelskrone"
+        }
+      },
+      {
+        "slug": "archbishops-palace",
+        "relation": {
+          "en": "Seat of Archbishop Manderscheid, who had sworn allegiance to Charles Albert and was not allowed to crown the queen",
+          "cz": "Sídlo arcibiskupa Manderscheida, který přísahal Karlu Albrechtovi a královnu korunovat nesměl",
+          "zh": "曼德沙伊德大主教的府邸；他向卡尔·阿尔布雷希特宣过誓，因此不准为女王加冕",
+          "de": "Sitz von Erzbischof Manderscheid, der Karl Albrecht gehuldigt hatte und die Königin nicht krönen durfte"
+        }
+      },
+      {
+        "slug": "olomouc",
+        "relation": {
+          "en": "Its bishop, Jakob Ernst von Liechtenstein-Kastelkorn, crowned Maria Theresa in place of the Archbishop of Prague",
+          "cz": "Zdejší biskup Jakub Arnošt z Lichtenštejna-Kastelkornu korunoval Marii Terezii místo pražského arcibiskupa",
+          "zh": "这里的主教利希滕施泰因-卡斯特尔科恩代替布拉格大主教，为玛丽亚·特蕾莎加冕",
+          "de": "Sein Bischof Jakob Ernst von Liechtenstein-Kastelkorn krönte Maria Theresia anstelle des Prager Erzbischofs"
+        }
+      }
+    ],
+    "images": [
+      "/history/crowned-at-last-1743.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "St Vitus Cathedral, 12 May 1743: the Bishop of Olomouc steadies the heavy St Wenceslas crown on Maria Theresa's head while the lords hold the sword, sceptre and orb. Behind a pillar the Archbishop of Prague, barred from the ceremony, looks on; in the choir stalls a burgher takes notes.",
+        "cz": "Katedrála svatého Víta, 12. května 1743: olomoucký biskup přidržuje Marii Terezii na hlavě těžkou svatováclavskou korunu, páni drží meč, žezlo a jablko. Zpoza pilíře přihlíží pražský arcibiskup, jemuž korunovat nedovolili; v chórových lavicích si měšťan dělá poznámky.",
+        "zh": "1743年5月12日，圣维特大教堂：奥洛穆茨主教扶稳玛丽亚·特蕾莎头上沉甸甸的圣瓦茨拉夫王冠，几位领主捧着宝剑、权杖和宝球。被排除在外的布拉格大主教躲在柱子后面看着；唱诗席里，一位市民埋头记笔记。",
+        "de": "Veitsdom, 12. Mai 1743: Der Bischof von Olmütz hält Maria Theresia die schwere Wenzelskrone auf dem Kopf fest, die Herren tragen Schwert, Zepter und Reichsapfel. Hinter einem Pfeiler sieht der Prager Erzbischof zu, der nicht krönen durfte; im Chorgestühl schreibt ein Bürger mit."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Korunovace_%C4%8Desk%C3%BDch_panovn%C3%ADk%C5%AF"
+  },
+  // Prussian siege and occupation of Prague 1744. Frederick II, Histoire de
+  // mon temps, ch. X (Oeuvres III, pp. 55-77, archive.org bub_gb_RzE90OLK6GcC):
+  // arrival 2 Sept, camp by the chapel of Victory (White Mountain); 3,000
+  // regulars + 12,000 militia; trenches opened 10 Sept at the St Lawrence
+  // plateau (Petrin), Bubenec and the Ziska hill; Schwerin took the Ziska
+  // fort next day; the king's cousin Margrave Wilhelm killed by a cannonball
+  // aimed at the watching crowd, the only officer killed; 15th the Bubenec
+  // batteries burned the water mill and broke the weirs, river fordable;
+  // 16th Harsch saw grenadiers forming at Bubenec and surrendered, 12,000
+  // prisoners to Silesia; "ne dura que six jours ... quarante morts et
+  // quatre-vingts blesses"; south to Tabor/Budweis against his judgment,
+  // "cette malheureuse expedition", six battalions left in Prague; four
+  // weeks without news from Prague; retreat to Silesia, heavy artillery
+  // abandoned; Traun "son precepteur". Three circles promised by Charles VII.
+  // en.wikipedia (Siege of Prague 1744): invasion 14 Aug, three columns,
+  // Bodart/Duffy casualty figures differ (Frederick's own used). Plunder and
+  // heavy contribution, occupation ended 26 Nov 1744: virtualni.praha.eu
+  // (Namesti Pred bateriemi); Tabor fell 24 Sept, Budejovice 30 Sept:
+  // kampocesku.cz. The Margrave was Frederick's cousin (en.wikipedia).
+  {
+    "slug": "frederick-s-lesson-1744",
+    "era": "prague-under-siege",
+    "startYear": 1744.7,
+    "tone": "humorous",
+    "year": {
+      "en": "1744",
+      "cz": "1744",
+      "zh": "1744年",
+      "de": "1744"
+    },
+    "title": {
+      "en": "Frederick's Lesson",
+      "cz": "Fridrichova lekce",
+      "zh": "腓特烈的一课",
+      "de": "Friedrichs Lehrstunde"
+    },
+    "hookLine": {
+      "en": "In September 1744 the King of Prussia took Prague in six days. By November he had lost Bohemia, and later he called the whole campaign his school.",
+      "cz": "V září 1744 dobyl pruský král Prahu za šest dní. Do listopadu přišel o celé Čechy a celé tažení pak nazval svou školou.",
+      "zh": "1744年9月，普鲁士国王六天就拿下了布拉格。到了11月，整个波希米亚又丢了，他后来说，这一仗是他上的学。",
+      "de": "Im September 1744 nahm der König von Preußen Prag in sechs Tagen. Im November hatte er Böhmen wieder verloren, und später nannte er den ganzen Feldzug seine Schule."
+    },
+    "summary": {
+      "zh": "玛丽亚·特蕾莎加冕后不久，奥军越过莱茵河，打进了阿尔萨斯。柏林的腓特烈坐不住了：奥地利要是把法国人收拾了，下一个就该回头来要西里西亚。他跟皇帝查理七世结了盟，皇帝许给他波希米亚的三个州。\n\n1744年8月，约八万普军分三路开进波希米亚。9月2日，国王到了布拉格城外，在[[link:two-hours-1620]]白山[[/link]]的胜利圣母小堂旁扎下大营。城里守着三千正规军，外加一万二千民兵，指挥官是哈尔施将军。\n\n9月10日夜里，普军在三处挖开了战壕：彼得山的高地、布巴内奇和杰式卡山。第二天，施威林元帅大白天攻下了杰式卡山上的堡垒。国王带着一大群军官跑出战壕去看，守军瞧见这么一堆人，调转炮口就是一炮，打死了国王的堂兄弟，也是整个围城里唯一阵亡的普鲁士军官。\n\n15日，布巴内奇那边的炮火烧掉了水磨坊，毁了河上的堰。伏尔塔瓦河水一落，到处都能蹚过去，而那一段城边连道墙都没有。\n\n16日一早，哈尔施看见一大队掷弹兵在布巴内奇集结，知道总攻要来了，当即投降。一万二千人成了俘虏，被押往西里西亚。国王写自己的历史，用的是第三人称，他记下的账是：\n\n[[quote:0]]\n\n三年里，布拉格第二次落进外国军队手里。普鲁士人在城里待了十个星期，抢了一遍，又摊下一大笔赎城费。\n\n胜利来得太快，国王后来自己都说，接下来他犯了糊涂。盟友们一个劲儿催他南下，去塔博尔、去布杰约维采，给巴伐利亚打通道路。他明知不该去，还是去了，偌大的布拉格只留了六个营守着。[[b]]他后来管这叫“一次不幸的远征”。[[/b]]\n\n等着他的是奥地利的特劳恩元帅。奥军从阿尔萨斯赶了回来，又有萨克森人助阵，却偏不跟他决战，只派轻骑兵一路骚扰、断他的粮道。普军整整四个星期收不到布拉格的消息。\n\n11月，国王放弃波希米亚，退回了西里西亚。11月26日，布拉格的普鲁士守军也撤走了，攻城用的重炮全留在了城里。国王后来给这一仗下了结论：\n\n[[quote:1]]\n\n他确实是个肯学的学生。十三年后，他还会带着学到的东西，再来到布拉格城下。\n\n[[b]]国王上了一课，学费却是布拉格交的。[[/b]]普鲁士人前脚刚走，城里就有人开始追问：他们在的时候，是谁帮了他们？",
+      "en": "Soon after Maria Theresa's coronation, an Austrian army crossed the Rhine into Alsace. In Berlin, Frederick grew restless: once Austria had dealt with the French, it would turn round and ask for Silesia back. He made an alliance with Emperor Charles VII, who promised him three districts of Bohemia.\n\nIn August 1744 some eighty thousand Prussians marched into Bohemia in three columns. On 2 September the king arrived outside Prague and pitched his camp by the chapel of Our Lady of Victory on [[link:two-hours-1620]]White Mountain[[/link]]. Inside the walls were three thousand regulars and twelve thousand militia, under General Harsch.\n\nOn the night of 10 September the Prussians opened trenches in three places: on the heights of Petřín, at Bubeneč and on Žižka's hill. Next day Marshal Schwerin took the fort on Žižka's hill in broad daylight. The king came out of the trenches with a crowd of officers to watch; the garrison saw the crowd, turned a gun on it and killed the king's cousin, the only Prussian officer to fall in the whole siege.\n\nOn the 15th the guns at Bubeneč set fire to a water mill and wrecked the weirs. The Vltava dropped until it could be waded anywhere, and on that side the city had not even a wall.\n\nEarly on the 16th Harsch saw a large body of grenadiers forming up at Bubeneč, knew the assault was coming and surrendered. Twelve thousand men went into captivity in Silesia. The king wrote his history in the third person, and this was his reckoning:\n\n[[quote:0]]\n\nFor the second time in three years Prague was in foreign hands. The Prussians stayed ten weeks, plundered the city and imposed a heavy ransom on it.\n\nThe victory came so fast that, as the king later admitted himself, he lost his head. His allies kept urging him south, to Tábor and Budějovice, to open the road to Bavaria. He knew he should not go and went anyway, leaving only six battalions to hold the whole of Prague. [[b]]He later called it \"this unfortunate expedition\".[[/b]]\n\nWaiting for him was the Austrian Marshal Traun. The Austrians had hurried back from Alsace, the Saxons had joined them, and yet they would not give battle: light cavalry harried the Prussians and cut their supply lines. For four whole weeks the army had no news from Prague.\n\nIn November the king gave up Bohemia and fell back to Silesia. On 26 November the Prussian garrison left Prague too, leaving its heavy siege guns behind. The king later summed up the campaign:\n\n[[quote:1]]\n\nHe was a pupil who learned. Thirteen years later he would be back outside Prague, bringing what he had learned with him.\n\n[[b]]The king had his lesson, and Prague paid the fees.[[/b]] The Prussians had barely gone when people in the city began to ask: while they were here, who had helped them?",
+      "cz": "Krátce po korunovaci Marie Terezie překročilo rakouské vojsko Rýn a vtrhlo do Alsaska. Fridrich v Berlíně zneklidněl: až si Rakousko poradí s Francouzi, obrátí se a bude chtít Slezsko zpátky. Spojil se proto s císařem Karlem VII., který mu slíbil tři české kraje.\n\nV srpnu 1744 vtáhlo do Čech třemi proudy na osmdesát tisíc Prusů. Druhého září stál král před Prahou a rozbil hlavní tábor u kaple Panny Marie Vítězné na [[link:two-hours-1620]]Bílé hoře[[/link]]. Ve městě bylo tři tisíce vojáků a k tomu dvanáct tisíc domobrany, velel jim generál Harsch.\n\nV noci na 11. září otevřeli Prusové zákopy na třech místech: na petřínských výšinách, v Bubenči a na Žižkově. Druhý den dobyl maršál Schwerin za bílého dne pevnůstku na Žižkově. Král vyšel se zástupem důstojníků ze zákopů, aby se díval, posádka ten hlouček zahlédla, otočila na něj dělo a zabila královského bratrance, jediného pruského důstojníka, který při obléhání padl.\n\nPatnáctého zapálila děla od Bubenče vodní mlýn a rozbila jezy. Vltava opadla, takže se dala všude přebrodit, a na té straně neměla Praha ani zeď.\n\nŠestnáctého ráno uviděl Harsch, jak se u Bubenče řadí velký oddíl granátníků, pochopil, že přijde útok, a kapituloval. Dvanáct tisíc mužů odešlo do zajetí do Slezska. Král psal své dějiny ve třetí osobě a účet sestavil takto:\n\n[[quote:0]]\n\nPodruhé během tří let byla Praha v cizích rukou. Prusové tu zůstali deset týdnů, město vyplenili a uložili mu vysoké výpalné.\n\nVítězství přišlo tak rychle, že podle královy vlastní pozdější výpovědi ztratil hlavu. Spojenci na něj naléhali, ať táhne na jih, na Tábor a na Budějovice, a otevře cestu do Bavorska. Věděl, že by neměl, a přesto šel, a celou velkou Prahu nechal hájit jen šest praporů. [[b]]Později to nazval „nešťastnou výpravou“.[[/b]]\n\nČekal na něj rakouský maršál Traun. Rakušané se vrátili z Alsaska, přidali se k nim Sasové, a přesto bitvu nepřijali: lehká jízda Prusy jen pronásledovala a přetínala jim zásobování. Celé čtyři týdny neměla armáda z Prahy žádné zprávy.\n\nV listopadu se král Čech vzdal a ustoupil do Slezska. Dvacátého šestého listopadu odtáhla z Prahy i pruská posádka a těžká obléhací děla nechala ve městě. Král pak tažení shrnul:\n\n[[quote:1]]\n\nByl to žák, který se učil. O třináct let později se před Prahu vrátí, i s tím, co se naučil.\n\n[[b]]Král dostal lekci, školné zaplatila Praha.[[/b]] Sotva Prusové odešli, začali se ve městě lidé ptát: kdo jim tu pomáhal, když tu byli?",
+      "de": "Bald nach Maria Theresias Krönung überschritt ein österreichisches Heer den Rhein und fiel ins Elsass ein. In Berlin wurde Friedrich unruhig: Hatte Österreich erst die Franzosen erledigt, würde es sich umdrehen und Schlesien zurückverlangen. Also verbündete er sich mit Kaiser Karl VII., der ihm drei böhmische Kreise versprach.\n\nIm August 1744 rückten rund achtzigtausend Preußen in drei Kolonnen in Böhmen ein. Am 2. September stand der König vor Prag und schlug sein Hauptlager bei der Kapelle Maria de Victoria auf dem [[link:two-hours-1620]]Weißen Berg[[/link]] auf. In der Stadt lagen dreitausend reguläre Soldaten und dazu zwölftausend Mann Landmiliz, unter dem Befehl von General Harsch.\n\nIn der Nacht auf den 11. September eröffneten die Preußen an drei Stellen die Laufgräben: auf den Höhen des Laurenzibergs, bei Bubentsch und am Ziskaberg. Am nächsten Tag nahm Feldmarschall Schwerin die Schanze auf dem Ziskaberg am helllichten Tag. Der König kam mit einem Schwarm Offiziere aus den Gräben, um zuzusehen; die Besatzung sah die Menge, richtete ein Geschütz darauf und tötete den Vetter des Königs, den einzigen preußischen Offizier, der bei der Belagerung fiel.\n\nAm 15. setzten die Geschütze bei Bubentsch eine Wassermühle in Brand und zerstörten die Wehre. Die Moldau fiel so weit, dass man sie überall durchwaten konnte, und auf dieser Seite hatte die Stadt nicht einmal eine Mauer.\n\nAm Morgen des 16. sah Harsch, wie sich bei Bubentsch ein großer Trupp Grenadiere aufstellte, begriff, dass der Sturm bevorstand, und kapitulierte. Zwölftausend Mann gingen in Gefangenschaft nach Schlesien. Der König schrieb seine Geschichte in der dritten Person, und seine Rechnung lautete:\n\n[[quote:0]]\n\nZum zweiten Mal in drei Jahren war Prag in fremder Hand. Die Preußen blieben zehn Wochen, plünderten die Stadt und legten ihr eine hohe Brandschatzung auf.\n\nDer Sieg kam so schnell, dass der König, wie er später selbst zugab, den Kopf verlor. Seine Verbündeten drängten ihn nach Süden, nach Tabor und Budweis, um den Weg nach Bayern zu öffnen. Er wusste, dass er nicht gehen sollte, ging trotzdem und ließ zur Verteidigung des ganzen großen Prag nur sechs Bataillone zurück. [[b]]Später nannte er es „diese unglückliche Expedition“.[[/b]]\n\nAuf ihn wartete der österreichische Feldmarschall Traun. Die Österreicher waren aus dem Elsass zurückgeeilt, die Sachsen hatten sich ihnen angeschlossen, und doch stellten sie sich keiner Schlacht: Leichte Reiter setzten den Preußen zu und schnitten ihnen den Nachschub ab. Vier Wochen lang hatte das Heer keine Nachricht aus Prag.\n\nIm November gab der König Böhmen auf und zog sich nach Schlesien zurück. Am 26. November verließ auch die preußische Besatzung Prag und ließ die schweren Belagerungsgeschütze in der Stadt zurück. Der König zog später Bilanz:\n\n[[quote:1]]\n\nEr war ein gelehriger Schüler. Dreizehn Jahre später sollte er mit dem Gelernten wieder vor Prag stehen.\n\n[[b]]Der König bekam seine Lektion, das Schulgeld zahlte Prag.[[/b]] Kaum waren die Preußen fort, begann man in der Stadt zu fragen: Wer hatte ihnen geholfen, solange sie hier waren?"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "This siege lasted only six days; it cost the besiegers forty dead and eighty wounded.",
+          "cz": "Toto obléhání trvalo jen šest dní; obléhatele stálo čtyřicet mrtvých a osmdesát raněných.",
+          "zh": "这次围城只持续了六天；攻城一方付出的代价是四十人阵亡、八十人受伤。",
+          "de": "Diese Belagerung dauerte nur sechs Tage; sie kostete die Belagerer vierzig Tote und achtzig Verwundete."
+        },
+        "attribution": {
+          "en": "Frederick II, Histoire de mon temps, chapter X (translated)",
+          "cz": "Fridrich II., Histoire de mon temps, kapitola X (přeloženo)",
+          "zh": "腓特烈二世，《我这个时代的历史》第十章（转译）",
+          "de": "Friedrich II., Histoire de mon temps, Kapitel X (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "The King himself admitted that he regarded this campaign as his school in the art of war, and M. de Traun as his teacher.",
+          "cz": "Král sám přiznal, že toto tažení považoval za svou školu válečného umění a pana Trauna za svého učitele.",
+          "zh": "国王自己也承认，他把这次战役看作自己学习兵法的学堂，把特劳恩先生看作自己的老师。",
+          "de": "Der König hat selbst eingeräumt, dass er diesen Feldzug als seine Schule der Kriegskunst und Herrn von Traun als seinen Lehrer ansah."
+        },
+        "attribution": {
+          "en": "Frederick II, Histoire de mon temps, chapter X (translated)",
+          "cz": "Fridrich II., Histoire de mon temps, kapitola X (přeloženo)",
+          "zh": "腓特烈二世，《我这个时代的历史》第十章（转译）",
+          "de": "Friedrich II., Histoire de mon temps, Kapitel X (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "the-pilgrimage-site-of-our-lady-of-victory-on-white-mountain-1783352113593",
+        "relation": {
+          "en": "Frederick II pitched his main camp by this chapel on 2 September 1744",
+          "cz": "Fridrich II. tu u kaple 2. září 1744 rozbil hlavní tábor",
+          "zh": "1744年9月2日，腓特烈二世在这座小堂旁扎下大营",
+          "de": "Friedrich II. schlug am 2. September 1744 bei dieser Kapelle sein Hauptlager auf"
+        }
+      },
+      {
+        "slug": "petrin",
+        "relation": {
+          "en": "One of the three Prussian siege attacks was opened on the heights of Petřín on 10 September 1744",
+          "cz": "Na petřínských výšinách otevřeli Prusové 10. září 1744 jeden ze tří útoků",
+          "zh": "1744年9月10日，普军三路攻城战壕中的一路在彼得山高地上挖开",
+          "de": "Auf den Höhen des Laurenzibergs eröffneten die Preußen am 10. September 1744 einen ihrer drei Angriffe"
+        }
+      },
+      {
+        "slug": "stromovka-park",
+        "relation": {
+          "en": "The Prussian battery at Bubeneč burned the water mill and wrecked the weirs, and the grenadiers massing here made Harsch surrender",
+          "cz": "Pruská baterie u Bubenče zapálila mlýn a rozbila jezy; granátníci, kteří se tu řadili, přiměli Harsche ke kapitulaci",
+          "zh": "布巴内奇的普军炮队烧了水磨坊、毁了河堰；掷弹兵在这里集结，逼得哈尔施投降",
+          "de": "Die preußische Batterie bei Bubentsch brannte die Mühle nieder und zerstörte die Wehre; die hier aufmarschierenden Grenadiere brachten Harsch zur Kapitulation"
+        }
+      },
+      {
+        "slug": "vitkov",
+        "relation": {
+          "en": "Žižka's hill: Marshal Schwerin stormed the Austrian fort here in broad daylight in September 1744",
+          "cz": "Žižkov: maršál Schwerin tu v září 1744 za bílého dne dobyl rakouskou pevnůstku",
+          "zh": "杰式卡山：1744年9月，施威林元帅大白天攻下了这里的奥军堡垒",
+          "de": "Der Ziskaberg: Feldmarschall Schwerin stürmte hier im September 1744 am helllichten Tag die österreichische Schanze"
+        }
+      },
+      {
+        "slug": "tabor",
+        "relation": {
+          "en": "Frederick marched south to Tábor after taking Prague, the start of what he later called an unfortunate expedition",
+          "cz": "Po dobytí Prahy táhl Fridrich na Tábor; tak začala výprava, kterou později nazval nešťastnou",
+          "zh": "拿下布拉格后，腓特烈南下塔博尔，那次被他后来称作“不幸的远征”就此开始",
+          "de": "Nach der Einnahme Prags zog Friedrich nach Tabor, der Beginn dessen, was er später eine unglückliche Expedition nannte"
+        }
+      },
+      {
+        "slug": "ceske-budejovice",
+        "relation": {
+          "en": "The Prussians took Budějovice at the end of September 1744, at the far end of their march south",
+          "cz": "Prusové obsadili Budějovice koncem září 1744, na nejzazším konci svého tažení na jih",
+          "zh": "1744年9月底，普军打到了布杰约维采，这是他们南下的最远处",
+          "de": "Die Preußen nahmen Budweis Ende September 1744 ein, am äußersten Ende ihres Zugs nach Süden"
+        }
+      }
+    ],
+    "images": [
+      "/history/frederick-s-lesson-1744.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "An allegory of 1744: in a schoolroom Marshal Traun, as the schoolmaster, points at the Prussian march south on a map of Bohemia while Frederick II sits at the pupil's bench; by the door Prague burghers queue to hand their money to a Prussian sergeant, and outside the Prussians leave the city, abandoning a siege gun.",
+        "cz": "Alegorie roku 1744: ve školní třídě ukazuje maršál Traun jako učitel na mapě Čech pruské tažení na jih, Fridrich II. sedí v lavici jako žák; u dveří stojí pražští měšťané frontu, aby odevzdali peníze pruskému šikovatelovi, a za oknem Prusové odcházejí z města a nechávají tu obléhací dělo.",
+        "zh": "1744年的寓言画：教室里，特劳恩元帅当老师，指着波希米亚地图上普军南下的路线，腓特烈二世坐在课桌前当学生；门口，布拉格市民排队把钱袋交给普鲁士军士；窗外，普军撤出布拉格，攻城炮丢在了路边。",
+        "de": "Eine Allegorie auf 1744: In einer Schulstube zeigt Feldmarschall Traun als Schulmeister auf der Karte Böhmens den preußischen Zug nach Süden, Friedrich II. sitzt als Schüler in der Bank; an der Tür stehen Prager Bürger Schlange, um einem preußischen Feldwebel ihr Geld zu übergeben, und draußen ziehen die Preußen ab und lassen ein Belagerungsgeschütz zurück."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Siege_of_Prague_(1744)"
+  },
+  // Expulsion of the Jews from Prague 1744-1748. Jewish Encyclopedia (1906),
+  // "Prague": ghetto plundered by the populace 27-29 Nov 1744 after the
+  // Prussians left, ~30 hours, people in hiding burned to reveal valuables;
+  // decree 18 Dec 1744; ~10,000; extensions to end Feb then a month more;
+  // left 31 March 1745; 1748 return, toleration tax 204,000 fl., houses torn
+  // down. Kuenker blog (2023, citing Plaggenborg 1998): leave Prague by end
+  // Jan, Bohemia by end June; "ueber 10.000", about a quarter of Prague;
+  // villages, stables, rent gouging; officials and merchants said the order
+  // could not be carried out; 15 May 1745 may stay in Bohemia, Prague
+  // excepted; interventions (Netherlands via Amsterdam/Rotterdam
+  // communities, Hamburg, Britain, Denmark, Venice and others); 1747 estates'
+  // list of losses; return 1748 for ten years. Prazsky prehled: the gravely
+  // ill exempt; collaboration "udajna". Medium.cz: charge never proven.
+  // en.wikipedia (Barthold Douma van Burmania): Burmania at the request of
+  // the Amsterdam, Rotterdam and Hague communities, British envoy Robinson
+  // helped; 25 June 1746 ban within two hours of Prague; revoked July 1748;
+  // the remonstrance quote (English rendering). Maria Theresa 1777
+  // resolution: "Ich kenne keine aergere Pest von Staat als diese Nation..."
+  // (Arneth, Geschichte Maria Theresia's X).
+  {
+    "slug": "ten-thousand-neighbours-1744",
+    "era": "prague-under-siege",
+    "startYear": 1744.9,
+    "tone": "serious",
+    "year": {
+      "en": "1744–1748",
+      "cz": "1744–1748",
+      "zh": "1744年－1748年",
+      "de": "1744–1748"
+    },
+    "title": {
+      "en": "The Scapegoats",
+      "cz": "Obětní beránci",
+      "zh": "替罪的人",
+      "de": "Die Sündenböcke"
+    },
+    "hookLine": {
+      "en": "In December 1744 Maria Theresa ordered every Jew out of Prague. More than ten thousand people left in the middle of winter, and it took the city three years to call them back.",
+      "cz": "V prosinci 1744 nařídila Marie Terezie vyhnat z Prahy všechny Židy. Přes deset tisíc lidí odešlo uprostřed zimy a městu trvalo tři roky, než je povolalo zpátky.",
+      "zh": "1744年12月，玛丽亚·特蕾莎下令把犹太人全部赶出布拉格。一万多人在隆冬离开了这座城，三年以后，城里才又请他们回来。",
+      "de": "Im Dezember 1744 befahl Maria Theresia, alle Juden aus Prag zu vertreiben. Mehr als zehntausend Menschen gingen mitten im Winter, und es dauerte drei Jahre, bis die Stadt sie zurückholte."
+    },
+    "summary": {
+      "zh": "1744年11月底，普鲁士守军撤出了布拉格。占领者前脚刚走，城里的暴民就冲进了犹太城。抢劫持续了三十来个小时，房门被砸开，躲起来的人被拖出来，用烙铁烫着逼问财物藏在哪里。\n\n抢完之后，罪名也有了：犹太人通敌。法国人和巴伐利亚人占城的时候，普鲁士人占城的时候，据说他们都帮过忙。这个罪名从来没有被证实过。\n\n12月18日，维也纳来了玛丽亚·特蕾莎的命令：布拉格的犹太人一月底以前全部离城，六月底以前离开整个波希米亚。\n\n[[b]]这是一万多人，差不多是布拉格人口的四分之一。[[/b]]\n\n正是隆冬。城里的官员和大商人都上书说，这道命令根本办不到。期限推到了二月底，又推了一个月。1745年3月31日，除了病重走不动的人，布拉格的犹太人全走了。\n\n他们大多挤进了城外的村子，住进马厩和塞满了人的屋子，有的房东趁机把租金抬到了天价。犹太城空了。已经站了快五百年的老新犹太会堂没有人来祈祷，老墓地里埋着十几代人，他们的子孙却不许进城。\n\n为他们说话的声音来自四面八方。阿姆斯特丹、鹿特丹和海牙的犹太社区请动了荷兰使节布尔马尼亚，英国使节也出面说情，汉堡的商人和好几个国家的使节都往维也纳写信。布尔马尼亚对维也纳朝廷说：\n\n[[quote:0]]\n\n1745年5月，命令松了一点：犹太人暂时可以留在波希米亚，只是不许回布拉格。第二年又规定，离布拉格两小时路程以内都不许他们住。\n\n最后起作用的是钱。布拉格一下子少了这么多商人和手艺人，买卖一落千丈，税也收不上来。1747年，波希米亚等级会议把一张长长的损失清单递到了维也纳。\n\n1748年，女王收回了命令。犹太人可以回来了，条件是每年交二十多万弗罗林的“宽容税”，先给十年。他们回到的犹太城，房子已经被拆得七零八落。\n\n女王的看法并没有因此改变。三十多年后，她在一份公文上亲笔批道：\n\n[[quote:1]]\n\n[[b]]三年里，外国军队两次占领了布拉格。最后被赶出城的，却是城里自己的一万个邻居。[[/b]]",
+      "en": "At the end of November 1744 the Prussian garrison left Prague. The occupiers had barely gone when a mob broke into the Jewish Town. The plundering went on for some thirty hours: doors were smashed in, and people found in hiding were dragged out and burned with hot irons until they said where their valuables were.\n\nAfter the plunder came the charge: the Jews had collaborated with the enemy. When the French and Bavarians held the city, and again when the Prussians did, they were said to have helped them. The charge was never proven.\n\nOn 18 December an order from Maria Theresa arrived from Vienna: all the Jews of Prague were to leave the city by the end of January, and the whole of Bohemia by the end of June.\n\n[[b]]That was more than ten thousand people, nearly a quarter of Prague.[[/b]]\n\nIt was the depth of winter. City officials and leading merchants wrote that the order simply could not be carried out. The deadline was moved to the end of February, then by another month. On 31 March 1745 the Jews of Prague left, all except those too sick to walk.\n\nMost crowded into the villages outside the city, into stables and overfull houses, and some landlords used the chance to charge outrageous rents. The Jewish Town stood empty. Nobody came to pray in the Old-New Synagogue, which had stood for almost five hundred years, and a dozen generations lay in the old cemetery while their descendants were barred from the city.\n\nVoices were raised for them from all sides. The Jewish communities of Amsterdam, Rotterdam and The Hague won over the Dutch envoy, Burmania; the British envoy pleaded too; merchants in Hamburg and the envoys of several states wrote to Vienna. Burmania told the court in Vienna:\n\n[[quote:0]]\n\nIn May 1745 the order was eased a little: the Jews could stay in Bohemia for the time being, but not return to Prague. The next year they were forbidden to live anywhere within two hours' journey of the city.\n\nIn the end it was money that counted. With so many merchants and craftsmen suddenly gone, Prague's trade collapsed and its taxes dried up. In 1747 the Bohemian estates sent Vienna a long list of the losses.\n\nIn 1748 the queen withdrew the order. The Jews could come back on condition that they paid a \"toleration tax\" of more than two hundred thousand florins a year, granted for ten years at first. The Jewish Town they came back to had been half torn down.\n\nThe queen's view did not change. More than thirty years later she wrote in her own hand on a state paper:\n\n[[quote:1]]\n\n[[b]]Twice in three years foreign armies had taken Prague. In the end, the people driven out of the city were ten thousand of its own neighbours.[[/b]]",
+      "cz": "Koncem listopadu 1744 odtáhla z Prahy pruská posádka. Sotva okupanti odešli, vtrhla do Židovského Města lůza. Rabování trvalo na třicet hodin: dveře se vyrážely a lidé, které našli v úkrytu, byli vlečeni ven a páleni rozžhaveným železem, dokud neřekli, kde mají cennosti.\n\nPo rabování přišlo obvinění: Židé prý kolaborovali s nepřítelem. Když město drželi Francouzi a Bavoři, a znovu když ho drželi Prusové, prý jim pomáhali. Obvinění se nikdy neprokázalo.\n\nOsmnáctého prosince přišel z Vídně rozkaz Marie Terezie: všichni pražští Židé mají opustit město do konce ledna a celé Čechy do konce června.\n\n[[b]]Bylo to přes deset tisíc lidí, skoro čtvrtina Prahy.[[/b]]\n\nByla tuhá zima. Městští úředníci i přední kupci psali, že rozkaz prostě nejde provést. Lhůta se posunula na konec února a pak ještě o měsíc. Jednatřicátého března 1745 pražští Židé odešli, všichni kromě těch, kdo byli tak nemocní, že nemohli jít.\n\nVětšina se natlačila do vesnic za městem, do stájí a přeplněných domů, a někteří majitelé toho využili a chtěli nehorázné nájmy. Židovské Město zůstalo prázdné. Ve Staronové synagoze, která tu stála skoro pět set let, se nikdo nemodlil, a na starém hřbitově leželo dvanáct generací, jejichž potomci nesměli do města.\n\nHlasy na jejich obranu se ozývaly ze všech stran. Židovské obce Amsterdamu, Rotterdamu a Haagu získaly nizozemského vyslance Burmaniu, přimlouval se i britský vyslanec, do Vídně psali hamburští kupci i vyslanci několika států. Burmania vídeňskému dvoru vzkázal:\n\n[[quote:0]]\n\nV květnu 1745 se rozkaz trochu zmírnil: Židé směli zatím zůstat v Čechách, jen se nesměli vrátit do Prahy. Další rok jim bylo zakázáno bydlet blíž než dvě hodiny cesty od města.\n\nNakonec rozhodly peníze. Praha najednou přišla o tolik kupců a řemeslníků, že se obchod zhroutil a daně přestaly plynout. Roku 1747 poslaly české stavy do Vídně dlouhý seznam škod.\n\nRoku 1748 královna rozkaz odvolala. Židé se směli vrátit, pokud budou každý rok platit „toleranční daň“ přes dvě stě tisíc zlatých, zatím na deset let. Židovské Město, do kterého se vrátili, bylo napůl rozebrané.\n\nKrálovnin názor se tím nezměnil. O víc než třicet let později napsala vlastní rukou na jednu úřední listinu:\n\n[[quote:1]]\n\n[[b]]Za tři roky dobyla Prahu dvakrát cizí vojska. Z města ale nakonec vyhnali deset tisíc jeho vlastních sousedů.[[/b]]",
+      "de": "Ende November 1744 zog die preußische Besatzung aus Prag ab. Kaum waren die Besatzer fort, brach ein Pöbel in die Judenstadt ein. Die Plünderung dauerte rund dreißig Stunden: Türen wurden eingeschlagen, Versteckte herausgezerrt und mit glühenden Eisen gebrannt, bis sie sagten, wo ihre Wertsachen lagen.\n\nNach der Plünderung kam die Anklage: Die Juden hätten mit dem Feind gemeinsame Sache gemacht. Als die Franzosen und Bayern die Stadt hielten und wieder, als die Preußen sie hielten, hätten sie ihnen geholfen. Bewiesen wurde der Vorwurf nie.\n\nAm 18. Dezember kam aus Wien der Befehl Maria Theresias: Alle Prager Juden sollten die Stadt bis Ende Januar verlassen und ganz Böhmen bis Ende Juni.\n\n[[b]]Das waren mehr als zehntausend Menschen, fast ein Viertel Prags.[[/b]]\n\nEs war tiefer Winter. Städtische Beamte und führende Kaufleute schrieben, der Befehl sei schlicht nicht durchführbar. Die Frist wurde bis Ende Februar verlängert, dann noch um einen Monat. Am 31. März 1745 verließen die Prager Juden die Stadt, alle außer denen, die zu krank zum Gehen waren.\n\nDie meisten drängten sich in den Dörfern vor der Stadt zusammen, in Ställen und überfüllten Häusern, und manche Vermieter nutzten die Gelegenheit für Wuchermieten. Die Judenstadt stand leer. In der Altneusynagoge, die seit fast fünfhundert Jahren stand, betete niemand mehr, und auf dem alten Friedhof lagen ein Dutzend Generationen, deren Nachkommen die Stadt nicht betreten durften.\n\nFürsprache kam von allen Seiten. Die jüdischen Gemeinden von Amsterdam, Rotterdam und Den Haag gewannen den niederländischen Gesandten Burmania, auch der britische Gesandte legte ein Wort ein, Hamburger Kaufleute und die Gesandten mehrerer Staaten schrieben nach Wien. Burmania hielt dem Wiener Hof vor:\n\n[[quote:0]]\n\nIm Mai 1745 wurde der Befehl ein wenig gelockert: Die Juden durften vorläufig in Böhmen bleiben, nur nicht nach Prag zurück. Im nächsten Jahr wurde ihnen verboten, näher als zwei Wegstunden an der Stadt zu wohnen.\n\nAm Ende entschied das Geld. Prag hatte auf einen Schlag so viele Kaufleute und Handwerker verloren, dass der Handel zusammenbrach und die Steuern versiegten. 1747 schickten die böhmischen Stände eine lange Liste der Schäden nach Wien.\n\n1748 nahm die Königin den Befehl zurück. Die Juden durften zurückkehren, wenn sie jedes Jahr eine „Toleranzsteuer“ von mehr als zweihunderttausend Gulden zahlten, zunächst für zehn Jahre. Die Judenstadt, in die sie zurückkamen, war halb abgerissen.\n\nAn der Meinung der Königin änderte das nichts. Mehr als dreißig Jahre später schrieb sie eigenhändig auf ein Aktenstück:\n\n[[quote:1]]\n\n[[b]]Zweimal in drei Jahren hatten fremde Heere Prag eingenommen. Aus der Stadt vertrieben wurden am Ende zehntausend ihrer eigenen Nachbarn.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Sovereigns, more than other persons, are responsible to God and man for their deeds.",
+          "cz": "Panovníci jsou víc než kdokoli jiný odpovědni Bohu i lidem za své činy.",
+          "zh": "君主们比任何人都更要为自己的所作所为，向上帝和世人负责。",
+          "de": "Fürsten sind mehr als andere Menschen Gott und den Menschen für ihre Taten verantwortlich."
+        },
+        "attribution": {
+          "en": "Barthold Douma van Burmania, Dutch envoy in Vienna, to the imperial court, 1745 (translated)",
+          "cz": "Barthold Douma van Burmania, nizozemský vyslanec ve Vídni, císařskému dvoru, 1745 (přeloženo)",
+          "zh": "荷兰驻维也纳使节巴尔托德·杜马·范·布尔马尼亚致帝国朝廷，1745年（转译）",
+          "de": "Barthold Douma van Burmania, niederländischer Gesandter in Wien, an den Kaiserhof, 1745 (übersetzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "I know of no worse plague for the state than this nation.",
+          "cz": "Neznám horší mor pro stát než tento národ.",
+          "zh": "我不知道对国家来说，还有哪一种瘟疫比这个民族更坏。",
+          "de": "Ich kenne keine ärgere Pest von Staat als diese Nation."
+        },
+        "attribution": {
+          "en": "Maria Theresa, handwritten note on a state paper, 1777 (translated)",
+          "cz": "Marie Terezie, vlastnoruční poznámka na úřední listině, 1777 (přeloženo)",
+          "zh": "玛丽亚·特蕾莎在一份公文上的亲笔批示，1777年（转译）",
+          "de": "Maria Theresia, eigenhändige Resolution auf einem Aktenstück, 1777"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "josefov",
+        "relation": {
+          "en": "The Jewish Town was plundered in November 1744 and emptied by the expulsion of 31 March 1745",
+          "cz": "Židovské Město bylo v listopadu 1744 vydrancováno a vyhnáním 31. března 1745 vylidněno",
+          "zh": "1744年11月，犹太城遭到洗劫；1745年3月31日的驱逐令让它空无一人",
+          "de": "Die Judenstadt wurde im November 1744 geplündert und durch die Vertreibung vom 31. März 1745 entvölkert"
+        }
+      },
+      {
+        "slug": "old-new-synagogue-1782601630704",
+        "relation": {
+          "en": "Stood empty while Prague's Jews were in exile, 1745–1748",
+          "cz": "Stála prázdná, zatímco pražští Židé byli ve vyhnanství, 1745–1748",
+          "zh": "1745—1748年布拉格犹太人流亡期间，会堂空无一人",
+          "de": "Stand leer, während die Prager Juden im Exil waren, 1745–1748"
+        }
+      },
+      {
+        "slug": "old-jewish-cemetery",
+        "relation": {
+          "en": "Generations of Prague's Jews lay here while their descendants were barred from the city, 1745–1748",
+          "cz": "Leží tu generace pražských Židů, jejichž potomci v letech 1745–1748 nesměli do města",
+          "zh": "这里埋着一代代布拉格犹太人；1745—1748年，他们的子孙却不许进城",
+          "de": "Hier liegen Generationen Prager Juden, deren Nachkommen 1745–1748 die Stadt nicht betreten durften"
+        }
+      }
+    ],
+    "images": [
+      "/history/ten-thousand-neighbours-1744.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 31 March 1745: the last Jewish families leave the Jewish Town in the thawing snow. An old man lays his hand on his doorpost one last time, a sick woman who may stay behind watches from a window, the Old-New Synagogue rises behind them, and Christian neighbours look on.",
+        "cz": "Praha, 31. března 1745: poslední židovské rodiny opouštějí v tajícím sněhu Židovské Město. Starý muž se naposledy dotýká veřejí, nemocná žena, která smí zůstat, se dívá z okna, za nimi se tyčí Staronová synagoga a křesťanští sousedé přihlížejí.",
+        "zh": "1745年3月31日，布拉格：最后几户犹太人家踏着残雪离开犹太城。老人最后一次把手放在门框上，病重留下的老妇人在窗口目送，身后是老新犹太会堂，巷口站着默默看着的基督徒邻居。",
+        "de": "Prag, 31. März 1745: Die letzten jüdischen Familien verlassen im tauenden Schnee die Judenstadt. Ein alter Mann legt ein letztes Mal die Hand an den Türpfosten, eine kranke Frau, die bleiben darf, schaut aus dem Fenster, dahinter ragt die Altneusynagoge auf, und christliche Nachbarn sehen zu."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Barthold_Douma_van_Burmania"
+  },
+  // How the war ended (a dated card, user's call, was a background card): Charles VII d. 20 Jan 1745, Fuessen April 1745,
+  // Francis elected 13 Sept 1745 (handkerchief anecdote, "so the story goes"),
+  // Hohenfriedberg/Soor/Kesselsdorf, Dresden 25 Dec 1745, Aachen Oct 1748,
+  // "bete comme la paix".
+  {
+    "slug": "the-price-of-a-province-1748",
+    "era": "prague-under-siege",
+    "startYear": 1748.8,
+    "tone": "humorous",
+    "year": {
+      "en": "1745–1748",
+      "cz": "1745–1748",
+      "zh": "1745年－1748年",
+      "de": "1745–1748"
+    },
+    "title": {
+      "en": "The Price of a Province",
+      "cz": "Cena jedné provincie",
+      "zh": "一个省的代价",
+      "de": "Der Preis einer Provinz"
+    },
+    "hookLine": {
+      "en": "After eight years of war Europe finally accepted Maria Theresa as the Habsburg heir. The price was one province.",
+      "cz": "Po osmi letech války Evropa konečně uznala Marii Terezii za habsburskou dědičku. Cenou byla jedna provincie.",
+      "zh": "打了八年，欧洲终于认了玛丽亚·特蕾莎这个继承人。代价是一个省。",
+      "de": "Nach acht Jahren Krieg erkannte Europa Maria Theresia endlich als habsburgische Erbin an. Der Preis war eine Provinz."
+    },
+    "summary": {
+      "zh": "布拉格的犹太人在城外熬冬的那几年，战争并没有停，只是离布拉格远了。先倒下的是对手的头儿：1745年1月，曾在布拉格[[link:everything-but-the-crown-1741]]被宣布为国王[[/link]]的皇帝查理七世在慕尼黑去世。\n\n他的儿子没兴趣接着打。几个月后，巴伐利亚跟奥地利讲了和，放弃了一切要求，还答应在皇帝选举里把票投给玛丽亚·特蕾莎的丈夫。\n\n于是1745年9月，弗朗茨·斯特凡当选皇帝，在法兰克福加冕。玛丽亚·特蕾莎没有一起加冕，据说她站在阳台上挥着手帕，带头喊万岁。[[b]]皇帝的头衔归了丈夫，家里做主的还是她。[[/b]]\n\n皇冠回了自家，西里西亚却还在别人手里。她想趁势把它夺回来，腓特烈却在1745年接连打赢了三仗。圣诞节那天，双方在德累斯顿签了和约：西里西亚归普鲁士，腓特烈承认弗朗茨是皇帝。三年里，奥地利第二次签字把西里西亚让了出去。\n\n腓特烈退出了，法国人还在。跟法国的仗又在尼德兰和意大利拖了将近三年，谁也吃不掉谁。1748年10月，各国在亚琛签了和约。法国把打下来的地方全都吐了回去，几乎什么也没捞着，巴黎人从此多了一句骂人的话：\n\n[[quote:0]]\n\n玛丽亚·特蕾莎倒是拿到了她最想要的东西：欧洲总算承认了《国事诏书》，认了她是哈布斯堡家业的继承人。父亲当年[[link:an-emperor-collecting-signatures-1720]]挨个求人签字[[/link]]，签过字的人一个也没认账；女儿打了八年，才让大家认了这笔账。\n\n她丢掉的只有一样：西里西亚。那是哈布斯堡家族最富的省份之一，这口气她一辈子也没咽下去。\n\n对布拉格来说，这还意味着另一件事。普鲁士从此跟波希米亚直接接壤，边界就在北边的山上，从柏林到布拉格的路一下子近了一大截。\n\n[[b]]和约签好了，女王却已经在盘算怎么把西里西亚要回来。[[/b]]",
+      "en": "While Prague's Jews were sitting out the winter outside the city, the war went on, only further from Prague. The first to fall was the leader of the other side: in January 1745 Emperor Charles VII, once [[link:everything-but-the-crown-1741]]proclaimed king[[/link]] in Prague, died in Munich.\n\nHis son had no wish to carry on. Within a few months Bavaria made peace with Austria, gave up every claim and promised its vote at the imperial election to Maria Theresa's husband.\n\nSo in September 1745 Francis Stephen was elected emperor and crowned in Frankfurt. Maria Theresa was not crowned with him; she stood on a balcony, so the story goes, waving her handkerchief and leading the cheers. [[b]]The title went to the husband; the one who ran the house was still her.[[/b]]\n\nThe crown was back in the family, but Silesia was still in other hands. She meant to take it back while she could, and Frederick won three battles in a row in 1745. On Christmas Day the two sides signed a peace at Dresden: Silesia stayed Prussian, and Frederick recognised Francis as emperor. For the second time in three years Austria signed Silesia away.\n\nFrederick was out; the French were still in. The war with them dragged on for nearly three more years in the Netherlands and Italy, with neither side able to finish the other. In October 1748 the powers signed a peace at Aachen. France handed back everything it had conquered and came away with almost nothing, and Paris gained a new insult:\n\n[[quote:0]]\n\nMaria Theresa, for her part, got what she wanted most: Europe at last recognised the Pragmatic Sanction and her as heir to the Habsburg lands. Her father had [[link:an-emperor-collecting-signatures-1720]]gone round collecting signatures[[/link]], and not one signatory had honoured them; the daughter fought for eight years to make them pay up.\n\nShe lost only one thing: Silesia. It was one of the richest Habsburg provinces, and she never got over it.\n\nFor Prague it meant something else as well. Prussia now bordered Bohemia directly, along the mountains to the north, and the road from Berlin to Prague had suddenly become a good deal shorter.\n\n[[b]]The peace was signed, and the queen was already working out how to get Silesia back.[[/b]]",
+      "cz": "Zatímco pražští Židé přečkávali zimu za městem, válka pokračovala, jen dál od Prahy. Jako první padl vůdce druhé strany: v lednu 1745 zemřel v Mnichově císař Karel VII., kdysi v Praze [[link:everything-but-the-crown-1741]]provolaný králem[[/link]].\n\nJeho syn neměl chuť pokračovat. Během pár měsíců uzavřelo Bavorsko s Rakouskem mír, vzdalo se všech nároků a slíbilo svůj hlas při volbě císaře manželovi Marie Terezie.\n\nA tak byl v září 1745 František Štěpán zvolen císařem a ve Frankfurtu korunován. Marie Terezie se korunovat nedala; prý stála na balkoně, mávala kapesníkem a provolávala slávu první. [[b]]Titul dostal manžel, doma ale dál vládla ona.[[/b]]\n\nKoruna se vrátila do rodiny, Slezsko ale zůstávalo v cizích rukou. Chtěla ho využít chvíle a získat zpět, jenže Fridrich v roce 1745 vyhrál tři bitvy za sebou. Na Boží hod vánoční podepsaly obě strany mír v Drážďanech: Slezsko zůstalo pruské a Fridrich uznal Františka za císaře. Podruhé za tři roky Rakousko Slezsko podpisem odevzdalo.\n\nFridrich byl ze hry, Francouzi ne. Válka s nimi se táhla v Nizozemí a Itálii ještě skoro tři roky a nikdo nedokázal toho druhého dorazit. V říjnu 1748 podepsaly mocnosti mír v Cáchách. Francie vrátila všechno, co dobyla, a neodnesla si skoro nic, jen Paříž získala novou nadávku:\n\n[[quote:0]]\n\nMarie Terezie zato dostala to, o co jí šlo nejvíc: Evropa konečně uznala pragmatickou sankci a ji jako dědičku habsburských zemí. Její otec kdysi [[link:an-emperor-collecting-signatures-1720]]obcházel dvory pro podpisy[[/link]] a nikdo z podepsaných slovo nedodržel; dcera musela osm let bojovat, aby je přiměla zaplatit.\n\nPřišla jen o jedno: o Slezsko. Byla to jedna z nejbohatších habsburských provincií a Marie Terezie se s tím nikdy nesmířila.\n\nPro Prahu to znamenalo ještě něco. Prusko teď s Čechami sousedilo přímo, hranice vedla po horách na severu, a cesta z Berlína do Prahy se najednou pořádně zkrátila.\n\n[[b]]Mír byl podepsán a královna už vymýšlela, jak Slezsko dostat zpátky.[[/b]]",
+      "de": "Während die Prager Juden den Winter vor der Stadt überstanden, ging der Krieg weiter, nur weiter weg von Prag. Als Erster fiel der Anführer der Gegenseite: Im Januar 1745 starb in München Kaiser Karl VII., einst in Prag [[link:everything-but-the-crown-1741]]zum König ausgerufen[[/link]].\n\nSein Sohn hatte keine Lust weiterzumachen. Binnen weniger Monate schloss Bayern Frieden mit Österreich, verzichtete auf alle Ansprüche und versprach seine Stimme bei der Kaiserwahl Maria Theresias Mann.\n\nSo wurde im September 1745 Franz Stephan zum Kaiser gewählt und in Frankfurt gekrönt. Maria Theresia ließ sich nicht mitkrönen; sie stand, so wird erzählt, auf einem Balkon, schwenkte ihr Taschentuch und rief als Erste Vivat. [[b]]Den Titel bekam der Mann, im Haus bestimmte weiter sie.[[/b]]\n\nDie Krone war wieder in der Familie, Schlesien aber noch in fremder Hand. Sie wollte es zurückholen, solange sich die Gelegenheit bot, doch Friedrich gewann 1745 drei Schlachten hintereinander. Am Weihnachtstag schlossen beide Seiten Frieden in Dresden: Schlesien blieb preußisch, und Friedrich erkannte Franz als Kaiser an. Zum zweiten Mal in drei Jahren unterschrieb Österreich den Verzicht auf Schlesien.\n\nFriedrich war draußen, die Franzosen nicht. Der Krieg mit ihnen zog sich in den Niederlanden und in Italien noch fast drei Jahre hin, ohne dass eine Seite die andere bezwingen konnte. Im Oktober 1748 unterzeichneten die Mächte in Aachen den Frieden. Frankreich gab alles Eroberte zurück und ging fast leer aus, und Paris hatte ein neues Schimpfwort:\n\n[[quote:0]]\n\nMaria Theresia dagegen bekam, was ihr am wichtigsten war: Europa erkannte endlich die Pragmatische Sanktion und sie als Erbin der habsburgischen Länder an. Ihr Vater war einst [[link:an-emperor-collecting-signatures-1720]]Unterschriften sammeln gegangen[[/link]], und kein Unterzeichner hatte Wort gehalten; die Tochter kämpfte acht Jahre, um sie zum Zahlen zu bringen.\n\nVerloren hatte sie nur eines: Schlesien. Es war eine der reichsten habsburgischen Provinzen, und sie kam nie darüber hinweg.\n\nFür Prag bedeutete das noch etwas anderes. Preußen grenzte nun unmittelbar an Böhmen, die Grenze lief über die Berge im Norden, und der Weg von Berlin nach Prag war mit einem Mal ein gutes Stück kürzer geworden.\n\n[[b]]Der Friede war unterschrieben, und die Königin überlegte schon, wie sie Schlesien zurückbekäme.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "As stupid as the peace.",
+          "cz": "Hloupé jako ten mír.",
+          "zh": "蠢得像那份和约。",
+          "de": "Dumm wie der Friede."
+        },
+        "attribution": {
+          "en": "Parisian saying after the Peace of Aachen, 1748 (translated)",
+          "cz": "Pařížské rčení po míru v Cáchách, 1748 (přeloženo)",
+          "zh": "亚琛和约之后巴黎人的俗语，1748年（转译）",
+          "de": "Pariser Redensart nach dem Aachener Frieden, 1748 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "images": [
+      "/history/the-price-of-a-province-1748.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "An allegory of 1748 on a map of Central Europe: Frederick II has painted Silesia Prussian blue, Maria Theresa, her inheritance recognised at last under her arm, glares at it, a French envoy hands his conquests back, and on Prague's castle hill a burgher eyes the new border through a telescope.",
+        "cz": "Alegorie roku 1748 na mapě střední Evropy: Fridrich II. přetřel Slezsko pruskou modří, Marie Terezie s konečně uznaným dědictvím v podpaží se na to mračí, francouzský vyslanec vrací svá dobytá města a na pražském hradním vršku si měšťan dalekohledem prohlíží novou hranici.",
+        "zh": "1748年的寓言画，画在一张中欧地图上：腓特烈二世刚把西里西亚刷成了普鲁士蓝；玛丽亚·特蕾莎夹着终于被承认的继承权，怒视着那块地方；法国使节把打下来的城镇原样端了回去；布拉格城堡上，一个市民举着望远镜看北边新的边界。",
+        "de": "Eine Allegorie auf 1748 auf einer Karte Mitteleuropas: Friedrich II. hat Schlesien preußisch blau angestrichen, Maria Theresia, das endlich anerkannte Erbe unter dem Arm, funkelt es wütend an, ein französischer Gesandter gibt seine Eroberungen zurück, und auf dem Prager Burgberg mustert ein Bürger die neue Grenze durchs Fernrohr."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/War_of_the_Austrian_Succession"
+  },
+  // Haugwitz reform 1748-49. ADB (Felgel 1880): son of a Saxon general,
+  // Catholic convert, Austrian service in Silesia from 1725 (Breslau
+  // Oberamtsrat), sold his inheritance in Prussian Silesia, came to Vienna
+  // "arm an Geld und Hoffnungen"; president of the remaining Austrian part of
+  // Silesia after 1742; noticed through Francis and Tarouca; 1748 plan 108,000
+  // men for 14 million a year, ten-year recess, won Moravia and Bohemia;
+  // Harrach and Kinsky led the opposition; Directorium, Oberste Justizstelle.
+  // en.wikipedia: admirer of Prussian administration in Silesia;
+  // Representationen und Cammern 1749 as tax offices. oe99.staatsarchiv.at:
+  // Bohemian chancery abolished 1749. Quotes: Political Testament (GHDI,
+  // English verbatim; German "durch besondere Verhaengnis und Providenz
+  // Gottes und zum Heil dieser Laender Graf Haugwitz mir bekannt worden").
+  {
+    "slug": "learning-from-the-enemy-1749",
+    "era": "prague-under-siege",
+    "startYear": 1749.3,
+    "tone": "humorous",
+    "year": {
+      "en": "1748–1749",
+      "cz": "1748–1749",
+      "zh": "1748年－1749年",
+      "de": "1748–1749"
+    },
+    "title": {
+      "en": "Learning from the Enemy",
+      "cz": "Učit se od nepřítele",
+      "zh": "师夷长技",
+      "de": "Vom Feind lernen"
+    },
+    "hookLine": {
+      "en": "Prussia had beaten Austria with money, soldiers and a single will. So Vienna set out to copy it, and the man who did the copying had once served in Silesia.",
+      "cz": "Prusko porazilo Rakousko penězi, vojáky a jedinou vůlí. Vídeň se ho tedy rozhodla napodobit a napodobování vedl muž, který kdysi sloužil ve Slezsku.",
+      "zh": "普鲁士靠钱、靠兵、靠一个人说了算，打败了奥地利。于是维也纳决定照着学，负责照着学的，是一个在西里西亚当过官的人。",
+      "de": "Preußen hatte Österreich mit Geld, Soldaten und einem einzigen Willen geschlagen. Also beschloss Wien, es nachzumachen, und das Nachmachen leitete ein Mann, der einst in Schlesien gedient hatte."
+    },
+    "summary": {
+      "zh": "西里西亚丢了，玛丽亚·特蕾莎想明白了一件事：普鲁士能赢，是因为普鲁士有钱有兵，而且钱和兵都攥在国王一个人手里。奥地利呢？每年打仗要钱，都得跟各地议会一个一个去商量。\n\n替她想出办法的，是一个从西里西亚来的人。豪格维茨是萨克森一位将军的儿子，年轻时改信了天主教，在西里西亚当了十几年官。普鲁士人来了，他把在那边继承的产业卖掉，两手空空到了维也纳。\n\n女王派他去管还留在奥地利手里的那一小块西里西亚。他在那里隔着边界看了好几年：普鲁士人是怎么收税、怎么养兵、怎么管一个新省的。\n\n1748年，他拿出了方案：常备军十万八千人，每年军费一千四百万弗罗林，由各地议会一次批准十年，不用再年年讨价还价。\n\n他亲自去摩拉维亚和波希米亚游说，两边的等级会议都点了头。反对的人当然有，带头的是哈拉赫伯爵和金斯基伯爵，两位都是老牌大贵族。女王站在豪格维茨一边，她后来写道：\n\n[[quote:0]]\n\n1749年，更大的一步来了。波希米亚宫廷总署和奥地利宫廷总署一起被撤销，换成一个统一的新机构，政务和钱粮都归它管；司法另设最高法院，从行政里分了出去。\n\n有意思的是，女王自己在遗嘱里承认：\n\n[[quote:1]]\n\n可它还是跟奥地利那个一起撤了。在布拉格，新设的“代表与财政署”直接听命于维也纳，专门盯着税收。[[b]]波希米亚议会照样开会，只是钱的事，十年之内已经由不得它了。[[/b]]\n\n[[b]]要打败普鲁士，先把自己变成普鲁士。[[/b]]豪格维茨的新军队和新税制，过不了几年就要派上用场。",
+      "en": "Losing Silesia taught Maria Theresa one thing: Prussia won because Prussia had money and soldiers, and both were in the hands of the king alone. And Austria? Every year the money for a war had to be negotiated with the estates of each land, one by one.\n\nThe man who found her an answer came from Silesia. Haugwitz was the son of a Saxon general who had become a Catholic as a young man and served in Silesia for over a decade. When the Prussians came he sold the property he had inherited there and arrived in Vienna empty-handed.\n\nThe queen sent him to run the small piece of Silesia still in Austrian hands. For several years he watched across the border how the Prussians collected taxes, kept an army and ran a new province.\n\nIn 1748 he presented his plan: a standing army of 108,000 men, costing fourteen million florins a year, granted by the estates of each land for ten years at a time, with no more haggling every year.\n\nHe went to Moravia and Bohemia to win the estates over himself, and both said yes. There was opposition, of course, led by Count Harrach and Count Kinsky, both grandees of the old nobility. The queen stood by Haugwitz, and later wrote:\n\n[[quote:0]]\n\nIn 1749 came the bigger step. The Bohemian and the Austrian court chancelleries were both abolished and replaced by a single new body in charge of government and finance; justice went to a new supreme court, separate from the administration.\n\nCuriously, the queen admitted in her own testament:\n\n[[quote:1]]\n\nIt went anyway, together with the Austrian one. In Prague a new \"Representation and Chamber\" answered directly to Vienna and kept a close eye on taxes. [[b]]The Bohemian Diet still met, but for ten years the money was no longer its to decide.[[/b]]\n\n[[b]]To beat Prussia, first become Prussia.[[/b]] Haugwitz's new army and new taxes would be needed before many years were out.",
+      "cz": "Ztráta Slezska naučila Marii Terezii jedno: Prusko vyhrálo, protože mělo peníze i vojáky, a obojí bylo v rukou samotného krále. A Rakousko? Peníze na válku se musely každý rok vyjednávat se stavy jednotlivých zemí, jednu po druhé.\n\nMuž, který jí našel řešení, přišel ze Slezska. Haugwitz byl syn saského generála, v mládí přestoupil ke katolictví a přes deset let sloužil ve Slezsku. Když přišli Prusové, prodal tamní zděděný majetek a do Vídně dorazil s prázdnýma rukama.\n\nKrálovna ho poslala spravovat ten malý kousek Slezska, který zůstal Rakousku. Několik let tam přes hranici pozoroval, jak Prusové vybírají daně, vydržují armádu a spravují novou provincii.\n\nRoku 1748 předložil svůj plán: stálá armáda o 108 000 mužích za čtrnáct milionů zlatých ročně, kterou stavy každé země schválí rovnou na deset let, bez každoročního smlouvání.\n\nSám jel přemlouvat stavy na Moravu a do Čech a obojí řekli ano. Odpůrci se samozřejmě našli, v čele s hrabětem Harrachem a hrabětem Kinským, oba z nejstarší šlechty. Královna stála za Haugwitzem a později napsala:\n\n[[quote:0]]\n\nRoku 1749 přišel větší krok. Česká i rakouská dvorská kancelář byly zrušeny a nahradil je jediný nový úřad pro správu i finance; soudnictví dostal nový nejvyšší soud, oddělený od správy.\n\nZajímavé je, že sama královna ve své závěti přiznala:\n\n[[quote:1]]\n\nZrušena byla stejně, spolu s tou rakouskou. V Praze se nově zřízená „reprezentace a komora“ zodpovídala přímo Vídni a bedlivě hlídala daně. [[b]]Český sněm se dál scházel, jen o penězích už deset let nerozhodoval.[[/b]]\n\n[[b]]Chceš-li porazit Prusko, staň se nejdřív Pruskem.[[/b]] Haugwitzovu novou armádu a nové daně bude zanedlouho potřeba.",
+      "de": "Der Verlust Schlesiens lehrte Maria Theresia eines: Preußen hatte gesiegt, weil es Geld und Soldaten hatte, und beides lag allein in der Hand des Königs. Und Österreich? Das Geld für einen Krieg musste jedes Jahr mit den Ständen jedes Landes einzeln ausgehandelt werden.\n\nDer Mann, der ihr eine Antwort fand, kam aus Schlesien. Haugwitz war der Sohn eines sächsischen Generals, als junger Mann katholisch geworden und über zehn Jahre in Schlesien im Dienst. Als die Preußen kamen, verkaufte er sein dort ererbtes Gut und kam mit leeren Händen nach Wien.\n\nDie Königin schickte ihn, das kleine Stück Schlesien zu verwalten, das Österreich geblieben war. Mehrere Jahre lang sah er dort über die Grenze, wie die Preußen Steuern eintrieben, ein Heer unterhielten und eine neue Provinz regierten.\n\n1748 legte er seinen Plan vor: ein stehendes Heer von 108.000 Mann für vierzehn Millionen Gulden im Jahr, von den Ständen jedes Landes gleich für zehn Jahre bewilligt, ohne das jährliche Feilschen.\n\nEr reiste selbst nach Mähren und Böhmen, um die Stände zu gewinnen, und beide sagten ja. Gegner gab es natürlich, angeführt von den Grafen Harrach und Kinsky, beide aus altem Hochadel. Die Königin stellte sich hinter Haugwitz und schrieb später:\n\n[[quote:0]]\n\n1749 folgte der größere Schritt. Die böhmische und die österreichische Hofkanzlei wurden beide aufgehoben und durch eine einzige neue Behörde für Verwaltung und Finanzen ersetzt; die Justiz bekam eine neue Oberste Justizstelle, getrennt von der Verwaltung.\n\nMerkwürdig ist, dass die Königin in ihrem eigenen Testament zugab:\n\n[[quote:1]]\n\nAufgehoben wurde sie trotzdem, zusammen mit der österreichischen. In Prag unterstand eine neue „Repräsentation und Kammer“ unmittelbar Wien und wachte genau über die Steuern. [[b]]Der böhmische Landtag trat weiter zusammen, nur über das Geld hatte er zehn Jahre lang nicht mehr zu bestimmen.[[/b]]\n\n[[b]]Um Preußen zu schlagen, musste man erst Preußen werden.[[/b]] Haugwitz’ neues Heer und seine neuen Steuern würden bald gebraucht werden."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "By the especial intervention and Providence of God, and to the salvation of these lands, I became acquainted with Count Haugwitz.",
+          "cz": "Zvláštním řízením a prozřetelností Boží a ke spáse těchto zemí jsem poznala hraběte Haugwitze.",
+          "zh": "承蒙上帝特别的安排与眷顾，也为了这些国土的福祉，我结识了豪格维茨伯爵。",
+          "de": "So ist jedoch durch besondere Verhängnis und Providenz Gottes und zum Heil dieser Länder Graf Haugwitz mir bekannt worden."
+        },
+        "attribution": {
+          "en": "Maria Theresa, Political Testament, 1749–50 (translated)",
+          "cz": "Marie Terezie, Politická závěť, 1749–1750 (přeloženo)",
+          "zh": "玛丽亚·特蕾莎，《政治遗嘱》，1749—1750年（转译）",
+          "de": "Maria Theresia, Politisches Testament, 1749–50"
+        }
+      },
+      {
+        "text": {
+          "en": "The Bohemian Chancellery kept much better order than the Austrian.",
+          "cz": "Česká kancelář udržovala mnohem lepší pořádek než rakouská.",
+          "zh": "波希米亚宫廷总署的秩序，比奥地利的好得多。",
+          "de": "Die böhmische Kanzlei hielt weit bessere Ordnung als die österreichische."
+        },
+        "attribution": {
+          "en": "Maria Theresa, Political Testament, 1749–50 (translated)",
+          "cz": "Marie Terezie, Politická závěť, 1749–1750 (přeloženo)",
+          "zh": "玛丽亚·特蕾莎，《政治遗嘱》，1749—1750年（转译）",
+          "de": "Maria Theresia, Politisches Testament, 1749–50 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "old-royal-palace",
+        "relation": {
+          "en": "The Bohemian Diet met here in the Diet Hall; from 1748 it granted the army's taxes for ten years at a time and lost its yearly say over the money",
+          "cz": "Ve Staré sněmovně tu zasedal český sněm; od roku 1748 povoloval daně na armádu na deset let dopředu a o peníze už každý rok nerozhodoval",
+          "zh": "波希米亚议会在这里的议事厅开会；1748年起，它一次批准十年的军费，不再年年为钱做主",
+          "de": "Im Landtagssaal tagte der böhmische Landtag; ab 1748 bewilligte er die Heeressteuern gleich für zehn Jahre und verlor die jährliche Mitsprache über das Geld"
+        }
+      }
+    ],
+    "images": [
+      "/history/learning-from-the-enemy-1749.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Vienna, 1749: Count Haugwitz explains his plan to Maria Theresa, with a white Austrian tin soldier set up exactly like the blue Prussian one beside it and ten money sacks for ten years of army taxes; porters carry out the tidy Bohemian and the overflowing Austrian chancellery cabinets together, while two old grandees grumble at the door.",
+        "cz": "Vídeň, 1749: hrabě Haugwitz vykládá Marii Terezii svůj plán; bílý rakouský cínový vojáček stojí přesně jako modrý pruský vedle něj a deset měšců s penězi znamená deset let daní na armádu. Nosiči vynášejí spořádanou českou i přeplněnou rakouskou kancelářskou skříň najednou a dva staří velmoži u dveří bručí.",
+        "zh": "1749年，维也纳：豪格维茨伯爵向玛丽亚·特蕾莎讲解他的方案，桌上的奥地利白军小锡兵照着旁边的普鲁士蓝军小锡兵摆得一模一样，十个钱袋代表十年的军费；搬运工把整整齐齐的波希米亚总署柜子和塞得冒出来的奥地利总署柜子一起抬了出去，门口两位老贵族抱着胳膊生闷气。",
+        "de": "Wien, 1749: Graf Haugwitz erläutert Maria Theresia seinen Plan; der weiße österreichische Zinnsoldat steht genau wie der blaue preußische daneben, und zehn Geldsäcke stehen für zehn Jahre Heeressteuer. Diener tragen den ordentlichen böhmischen und den überquellenden österreichischen Kanzleischrank zugleich hinaus, und an der Tür murren zwei alte Granden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Friedrich_Wilhelm_von_Haugwitz"
+  },
+  // Kaunitz and the Diplomatic Revolution. en.wikipedia (Kaunitz): old
+  // Bohemian noble family, Slavkov/Austerlitz; 1749 the majority incl.
+  // Francis Stephen for the sea powers, Kaunitz: Frederick the most dangerous
+  // enemy, ally with Russia and France; ambassador at Versailles from 1750;
+  // State Chancellor 1753. en.wikipedia (Diplomatic Revolution of 1756):
+  // Westminster 16 Jan 1756, Versailles 1 May 1756 (neutrality, 24,000 men),
+  // Pompadour approached; Russia allied since 1746. Breakfast weighed: Once a
+  // Week (19th c.), "so it is said". Menzel: ADB (Poten 1885), Saxon cabinet
+  // secretary, spying for Prussia from 1752 (Lit-Verlag), copies of Vienna
+  // and Petersburg despatches (Carlyle). Quote: Frederick, Histoire de mon
+  // temps (Frankfurt 1745): "qu'elle perdrait plutot son cotillon que la
+  // Silesie". Invasion of Saxony 29 Aug 1756.
+  {
+    "slug": "changing-partners-1756",
+    "era": "prague-under-siege",
+    "startYear": 1756.6,
+    "tone": "humorous",
+    "year": {
+      "en": "1749–1756",
+      "cz": "1749–1756",
+      "zh": "1749年－1756年",
+      "de": "1749–1756"
+    },
+    "title": {
+      "en": "Old Enemies, New Allies",
+      "cz": "Z úhlavních nepřátel spojenci",
+      "zh": "世仇变同盟",
+      "de": "Aus Erbfeinden Verbündete"
+    },
+    "hookLine": {
+      "en": "For two hundred years the Habsburgs' great enemy had been France. Then one of Maria Theresa's ministers proposed asking France to dance.",
+      "cz": "Dvě stě let byla největším nepřítelem Habsburků Francie. Pak jeden z ministrů Marie Terezie navrhl, aby ji vyzvali k tanci.",
+      "zh": "两百多年来，哈布斯堡家最大的冤家一直是法国。后来，玛丽亚·特蕾莎手下有个大臣提议：请法国跳支舞吧。",
+      "de": "Zweihundert Jahre lang war Frankreich der große Feind der Habsburger gewesen. Dann schlug einer von Maria Theresias Ministern vor, Frankreich zum Tanz zu bitten."
+    },
+    "summary": {
+      "zh": "豪格维茨在家里练兵的时候，另一个人在想怎么交朋友。\n\n1749年，玛丽亚·特蕾莎问遍了身边的大臣：以后该怎么对付普鲁士？绝大多数人，连她丈夫在内，都说老办法最稳妥：守住跟英国和荷兰的同盟。只有一个人唱了反调。\n\n他叫考尼茨，出身波希米亚的老贵族世家，家族的城堡在摩拉维亚的斯拉夫科夫。他说，腓特烈才是奥地利最危险的敌人，要对付他，就得去拉拢俄国，还有法国。\n\n法国？哈布斯堡家和法国王室斗了两百多年，这几乎等于劝人跟世仇结亲。可这话说到了女王心坎上。她的脾气，腓特烈早就领教过：\n\n[[quote:0]]\n\n1750年，考尼茨去凡尔赛当大使，在沙龙里结交名流，也找上了国王的宠姬蓬巴杜夫人。三年后，他回维也纳当上了首相。这位首相怕病怕得出名，据说连早餐的牛奶、咖啡和糖都要过秤。\n\n真正帮了他大忙的，反倒是腓特烈。1756年1月，英国为了保住汉诺威，跟普鲁士签了约。法国本来是普鲁士的盟友，这下觉得被出卖了。5月1日，法国和奥地利在凡尔赛签下防御同盟，谁挨了打，另一方就出兵两万四千人。俄国本来就跟奥地利结了盟，女皇伊丽莎白对腓特烈也没有好感。\n\n[[b]]欧洲的盟友整个换了一遍：奥地利挽着法国，英国挽着普鲁士。[[/b]]\n\n这些腓特烈都看在眼里。他的南邻萨克森是奥地利的盟友，德累斯顿的宫廷里有个秘书叫门采尔，从1752年起就把维也纳和彼得堡寄来的公文偷偷抄给普鲁士人。抄件越积越厚，腓特烈觉得包围圈正在合拢。\n\n他决定不等了：与其坐等包围圈合拢，不如先下手为强。1756年8月29日，普鲁士大军没有宣战，就开进了萨克森。亚琛那纸和约换来的不是和平，只是八年的休战。\n\n[[b]]萨克森往南，翻过山就是波希米亚。[[/b]]",
+      "en": "While Haugwitz was drilling an army at home, someone else was thinking about making friends.\n\nIn 1749 Maria Theresa asked all her ministers how Prussia should be handled from now on. Almost all of them, her husband included, said the old way was safest: keep the alliance with Britain and Holland. Only one man disagreed.\n\nHis name was Kaunitz, from an old Bohemian noble family whose castle stood at Slavkov in Moravia. Frederick, he said, was Austria's most dangerous enemy, and to deal with him Austria had to win over Russia, and France.\n\nFrance? The Habsburgs and the French kings had been fighting for more than two hundred years; this was close to telling someone to marry into the family of a blood enemy. But it was exactly what the queen wanted to hear. Frederick already knew her temper:\n\n[[quote:0]]\n\nIn 1750 Kaunitz went to Versailles as ambassador, cultivated the salons and sought out the king's favourite, Madame de Pompadour. Three years later he came back to Vienna as chancellor. He was famous for his fear of illness; it was said that even the milk, coffee and sugar for his breakfast were weighed.\n\nThe one who really helped him was Frederick. In January 1756 Britain, anxious for Hanover, signed an agreement with Prussia. France, until then Prussia's ally, felt betrayed. On 1 May France and Austria signed a defensive alliance at Versailles: if either was attacked, the other would send 24,000 men. Russia was already Austria's ally, and Empress Elizabeth had no love for Frederick.\n\n[[b]]Europe had changed partners: Austria now walked arm in arm with France, Britain with Prussia.[[/b]]\n\nFrederick saw it all. His southern neighbour Saxony was Austria's ally, and at its court in Dresden a secretary named Menzel had been secretly copying the despatches from Vienna and St Petersburg for the Prussians since 1752. The pile of copies grew, and Frederick felt the ring closing.\n\nHe decided not to wait: rather than sit while the ring closed, better to strike first. On 29 August 1756 the Prussian army marched into Saxony without a declaration of war. The peace signed at Aachen had brought not peace, only eight years of truce.\n\n[[b]]South of Saxony, just over the mountains, lies Bohemia.[[/b]]",
+      "cz": "Zatímco Haugwitz doma cvičil armádu, někdo jiný přemýšlel, jak získat přátele.\n\nRoku 1749 se Marie Terezie zeptala všech svých ministrů, jak napříště zacházet s Pruskem. Skoro všichni, i její manžel, tvrdili, že nejbezpečnější je stará cesta: držet spojenectví s Británií a Holandskem. Jen jeden nesouhlasil.\n\nJmenoval se Kounic, ze starého českého šlechtického rodu, jehož zámek stál ve Slavkově na Moravě. Fridrich je podle něj nejnebezpečnějším nepřítelem Rakouska, a kdo si s ním chce poradit, musí si získat Rusko, a také Francii.\n\nFrancii? Habsburkové a francouzští králové spolu bojovali přes dvě stě let; bylo to skoro, jako radit někomu sňatek s rodem úhlavního nepřítele. Královně to ale mluvilo z duše. Její povahu Fridrich už znal:\n\n[[quote:0]]\n\nRoku 1750 odjel Kounic do Versailles jako vyslanec, pěstoval styky v salonech a vyhledal i královu oblíbenkyni, madame de Pompadour. O tři roky později se vrátil do Vídně jako kancléř. Proslul strachem z nemocí; prý se mu vážilo i mléko, káva a cukr ke snídani.\n\nNejvíc mu ale pomohl sám Fridrich. V lednu 1756 podepsala Británie, která se bála o Hannover, dohodu s Pruskem. Francie, do té doby pruský spojenec, se cítila zrazena. Prvního května uzavřely Francie a Rakousko ve Versailles obranné spojenectví: kdyby jednu z nich někdo napadl, druhá pošle 24 000 mužů. Rusko už s Rakouskem spojené bylo a carevna Alžběta Fridricha nemohla vystát.\n\n[[b]]Evropa si vyměnila partnery: Rakousko teď kráčelo zavěšené do Francie, Británie do Pruska.[[/b]]\n\nFridrich to všechno viděl. Jeho jižní soused Sasko byl spojencem Rakouska a na jeho dvoře v Drážďanech opisoval od roku 1752 tajemník jménem Menzel pro Prusy depeše z Vídně a Petrohradu. Opisů přibývalo a Fridrich cítil, jak se kruh uzavírá.\n\nRozhodl se nečekat: místo aby seděl a díval se, jak se kruh uzavírá, udeří první. Dvacátého devátého srpna 1756 vtáhla pruská armáda bez vyhlášení války do Saska. Mír podepsaný v Cáchách nepřinesl mír, jen osm let příměří.\n\n[[b]]Jižně od Saska, hned za horami, leží Čechy.[[/b]]",
+      "de": "Während Haugwitz daheim ein Heer drillte, dachte ein anderer darüber nach, wie man Freunde gewinnt.\n\n1749 fragte Maria Theresia alle ihre Minister, wie man künftig mit Preußen umgehen solle. Fast alle, ihr Mann eingeschlossen, hielten den alten Weg für den sichersten: das Bündnis mit Großbritannien und Holland. Nur einer widersprach.\n\nEr hieß Kaunitz und stammte aus altem böhmischem Adel, dessen Schloss im mährischen Austerlitz stand. Friedrich, sagte er, sei Österreichs gefährlichster Feind, und um mit ihm fertig zu werden, müsse man Russland gewinnen, und Frankreich.\n\nFrankreich? Die Habsburger und die französischen Könige hatten über zweihundert Jahre lang gegeneinander gekämpft; das war fast, als riete man jemandem, in die Familie seines Erzfeinds einzuheiraten. Der Königin aber sprach es aus der Seele. Ihr Temperament kannte Friedrich schon:\n\n[[quote:0]]\n\n1750 ging Kaunitz als Botschafter nach Versailles, pflegte die Salons und suchte auch die Favoritin des Königs, Madame de Pompadour, auf. Drei Jahre später kehrte er als Staatskanzler nach Wien zurück. Er war für seine Angst vor Krankheiten berühmt; angeblich wurden sogar Milch, Kaffee und Zucker für sein Frühstück abgewogen.\n\nAm meisten half ihm ausgerechnet Friedrich. Im Januar 1756 schloss Großbritannien, besorgt um Hannover, ein Abkommen mit Preußen. Frankreich, bis dahin Preußens Verbündeter, fühlte sich verraten. Am 1. Mai schlossen Frankreich und Österreich in Versailles ein Verteidigungsbündnis: Würde einer angegriffen, schickte der andere 24.000 Mann. Russland war ohnehin mit Österreich verbündet, und Zarin Elisabeth hatte für Friedrich nichts übrig.\n\n[[b]]Europa hatte die Partner gewechselt: Österreich ging jetzt Arm in Arm mit Frankreich, Großbritannien mit Preußen.[[/b]]\n\nFriedrich sah das alles. Sein südlicher Nachbar Sachsen war mit Österreich verbündet, und an dessen Hof in Dresden schrieb ein Sekretär namens Menzel seit 1752 heimlich die Depeschen aus Wien und Petersburg für die Preußen ab. Der Stapel der Abschriften wuchs, und Friedrich spürte, wie sich der Ring schloss.\n\nEr beschloss, nicht zu warten: Statt zuzusehen, wie sich der Ring schloss, wollte er lieber zuerst zuschlagen. Am 29. August 1756 marschierte die preußische Armee ohne Kriegserklärung in Sachsen ein. Der in Aachen unterzeichnete Friede hatte keinen Frieden gebracht, nur acht Jahre Waffenruhe.\n\n[[b]]Südlich von Sachsen, gleich hinter den Bergen, liegt Böhmen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "She declared openly that she would rather lose her petticoat than Silesia.",
+          "cz": "Otevřeně prohlašovala, že spíš přijde o spodničku než o Slezsko.",
+          "zh": "她公开扬言，宁可丢掉衬裙，也不丢西里西亚。",
+          "de": "Sie erklärte offen, sie werde eher ihren Unterrock verlieren als Schlesien."
+        },
+        "attribution": {
+          "en": "Frederick II on Maria Theresa in 1745, Histoire de mon temps (translated)",
+          "cz": "Fridrich II. o Marii Terezii roku 1745, Histoire de mon temps (přeloženo)",
+          "zh": "腓特烈二世记1745年的玛丽亚·特蕾莎，《我这个时代的历史》（转译）",
+          "de": "Friedrich II. über Maria Theresia 1745, Histoire de mon temps (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kaunitz-palace-embassy-of-serbia-1782493255720",
+        "relation": {
+          "en": "The Prague palace of the Kaunitz family, rebuilt for them in the 1770s",
+          "cz": "Pražský palác rodu Kouniců, přestavěný pro ně v 70. letech 18. století",
+          "zh": "考尼茨家族在布拉格的宫殿，18世纪70年代为他们改建",
+          "de": "Das Prager Palais der Familie Kaunitz, für sie in den 1770er Jahren umgebaut"
+        }
+      }
+    ],
+    "images": [
+      "/history/changing-partners-1756.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "An allegory of 1756 as a court ball: Chancellor Kaunitz, wrapped in a scarf against draughts, conducts the change of partners; Maria Theresa now dances with Louis XV of France, Frederick II marches old George II of Britain off arm in arm, and the Saxon secretary Menzel slips up beside Frederick with his copied papers.",
+        "cz": "Alegorie roku 1756 jako dvorní ples: kancléř Kounic, zabalený do šály proti průvanu, řídí výměnu partnerů; Marie Terezie teď tančí s francouzským Ludvíkem XV., Fridrich II. odvádí pod paží starého britského Jiřího II. a saský tajemník Menzel se k Fridrichovi přikrádá s opsanými listinami.",
+        "zh": "1756年的寓言画，画成一场宫廷舞会：围着围巾防穿堂风的考尼茨首相挥着指挥棒让大家换舞伴；玛丽亚·特蕾莎如今跟法王路易十五站在一起，腓特烈二世挽着年迈的英王乔治二世大步往前走，萨克森秘书门采尔抱着抄好的公文凑到腓特烈身边。",
+        "de": "Eine Allegorie auf 1756 als Hofball: Staatskanzler Kaunitz, gegen Zugluft in einen Schal gewickelt, dirigiert den Partnerwechsel; Maria Theresia tanzt nun mit Ludwig XV. von Frankreich, Friedrich II. führt den alten Georg II. von Großbritannien untergehakt davon, und der sächsische Sekretär Menzel schleicht sich mit seinen Abschriften an Friedrich heran."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Diplomatic_Revolution_of_1756"
+  },
+  // How Prussia rose (background, hung on the Haugwitz card; user's idea
+  // 2026-12-21). Standard facts: Brandenburg "Streusandbuechse des Reiches";
+  // Great Elector (r. 1640-88): standing army, urban excise, war
+  // commissariat, Edict of Potsdam 1685; Frederick I crowned at Koenigsberg
+  // 1701; Frederick William I (r. 1713-40): frugal court, canton system,
+  // Potsdam giants, ~80,000+ men for ~2.2-2.5 million people, full treasury;
+  // Frederick II acceded 31 May 1740, invaded Silesia 16 Dec 1740. Quote's
+  // attribution to Mirabeau is uncertain, so marked "commonly attributed".
+  {
+    "slug": "how-prussia-rose-1740",
+    "era": "prague-under-siege",
+    "cardType": "background",
+    "startYear": 1749.31,
+    "tone": "humorous",
+    "year": {
+      "en": "1640–1740",
+      "cz": "1640–1740",
+      "zh": "1640年－1740年",
+      "de": "1640–1740"
+    },
+    "title": {
+      "en": "How Did Prussia Rise?",
+      "cz": "Jak se Prusko stalo mocností?",
+      "zh": "普鲁士是怎么崛起的？",
+      "de": "Wie wurde Preußen groß?"
+    },
+    "hookLine": {
+      "en": "A poor, sandy, scattered little state that spent a hundred years doing almost nothing but saving up for an army.",
+      "cz": "Chudý, písčitý a roztroušený státeček, který sto let skoro nedělal nic jiného, než že šetřil na armádu.",
+      "zh": "一个又穷、又满是沙土、领土还东一块西一块的小国，一百年里几乎只干了一件事：攒钱养兵。",
+      "de": "Ein armer, sandiger, zerstückelter kleiner Staat, der hundert Jahre lang fast nichts tat, als für ein Heer zu sparen."
+    },
+    "summary": {
+      "zh": "1740年以前，没人把普鲁士当回事。它的老家勃兰登堡是一片沙土地，被人笑称为“神圣罗马帝国的撒沙罐”。三十年战争又把这里打掉了差不多一半人口。\n\n转机从“大选帝侯”腓特烈·威廉开始。他在三十年战争还没打完时继位，咬着牙养起一支常备军，在城里征消费税，专门设了衙门管军费。法国赶走新教徒，他就敞开大门把人请来。\n\n1701年，他的儿子在柯尼斯堡给自己戴上了王冠，从选帝侯升格成了国王。\n\n再下一代是“士兵国王”腓特烈·威廉一世。他抠门出了名，宫廷开销砍到见底，省下的钱几乎全给了军队。他按征兵区把农家子弟编进各团，农忙回家种地，农闲回营操练。\n\n他唯一的奢侈是高个子。他在波茨坦养了一个巨人团，满欧洲搜罗一米九往上的士兵，有时连哄带骗，有时干脆抢人。\n\n到他1740年去世，一个两百多万人口的国家，养着八万多兵，国库里还存着满满的银子。这位士兵国王自己却几乎没正经打过仗。后来有人这样形容普鲁士：\n\n[[quote:0]]\n\n[[b]]父亲攒了一辈子的兵和钱，儿子继位不到七个月就全拿出来用了。[[/b]]第一个目标，就是[[link:fire-on-every-side-1741]]西里西亚[[/link]]。",
+      "en": "Before 1740 nobody took Prussia seriously. Its home, Brandenburg, was a stretch of sandy soil, mocked as \"the sandbox of the Holy Roman Empire\". The Thirty Years' War then took nearly half its people.\n\nThe turn came with Frederick William, the \"Great Elector\". He succeeded while the Thirty Years' War was still going on, and gritted his teeth to keep a standing army, taxed goods in the towns and set up an office just to manage the army's money. When France drove out its Protestants, he threw his doors open to them.\n\nIn 1701 his son crowned himself at Königsberg and rose from elector to king.\n\nThe next generation brought the \"Soldier King\", Frederick William I. He was famously stingy, cut the court's spending to the bone and gave almost everything saved to the army. He enrolled farmers' sons in regiments by recruiting district: home to the fields when there was work, back to the barracks to drill when there was not.\n\nHis one luxury was tall men. At Potsdam he kept a regiment of giants and combed Europe for soldiers well over six feet, sometimes by coaxing, sometimes by trickery, sometimes by simply kidnapping them.\n\nWhen he died in 1740, a country of just over two million people kept more than eighty thousand soldiers and had a treasury full of silver. The Soldier King himself had hardly fought a real war. Someone later put it this way:\n\n[[quote:0]]\n\n[[b]]The father spent a lifetime saving soldiers and money; the son spent them within seven months of coming to the throne.[[/b]] His first target was [[link:fire-on-every-side-1741]]Silesia[[/link]].",
+      "cz": "Před rokem 1740 Prusko nikdo nebral vážně. Jeho domovina, Braniborsko, byla písčitá země, posměšně zvaná „sypátko na písek Svaté říše římské“. Třicetiletá válka tu pak připravila o život skoro polovinu obyvatel.\n\nObrat přišel s „Velkým kurfiřtem“ Fridrichem Vilémem. Nastoupil ještě za třicetileté války, se zaťatými zuby vydržoval stálou armádu, ve městech vybíral daň ze spotřeby a zřídil zvláštní úřad jen na vojenské peníze. Když Francie vyhnala své protestanty, otevřel jim dveře dokořán.\n\nRoku 1701 se jeho syn v Královci sám korunoval a z kurfiřta se stal králem.\n\nDalší generace přinesla „vojáckého krále“ Fridricha Viléma I. Byl pověstně skoupý, výdaje dvora seškrtal na kost a skoro všechno ušetřené dal armádě. Selské syny zapisoval k plukům podle odvodních okrsků: když byla práce, šli domů na pole, když nebyla, vraceli se do kasáren cvičit.\n\nJeho jediným přepychem byli vysocí muži. V Postupimi držel pluk obrů a sháněl po celé Evropě vojáky přes metr devadesát, někdy přemlouváním, někdy lstí, někdy je prostě unesl.\n\nKdyž roku 1740 zemřel, země s něco přes dvěma miliony obyvatel živila přes osmdesát tisíc vojáků a pokladnu měla plnou stříbra. Sám vojácký král přitom skoro žádnou opravdovou válku nevedl. Kdosi to později shrnul takto:\n\n[[quote:0]]\n\n[[b]]Otec celý život střádal vojáky a peníze; syn je utratil do sedmi měsíců od nástupu na trůn.[[/b]] Jeho prvním cílem bylo [[link:fire-on-every-side-1741]]Slezsko[[/link]].",
+      "de": "Vor 1740 nahm niemand Preußen ernst. Seine Heimat Brandenburg war ein Landstrich aus Sand, verspottet als „des Heiligen Römischen Reiches Streusandbüchse“. Der Dreißigjährige Krieg kostete es dann fast die Hälfte seiner Menschen.\n\nDie Wende kam mit Friedrich Wilhelm, dem „Großen Kurfürsten“. Er trat die Regierung an, als der Dreißigjährige Krieg noch lief, unterhielt zähneknirschend ein stehendes Heer, besteuerte in den Städten den Verbrauch und schuf eine eigene Behörde nur für das Geld der Armee. Als Frankreich seine Protestanten vertrieb, öffnete er ihnen weit die Tür.\n\n1701 krönte sich sein Sohn in Königsberg selbst und stieg vom Kurfürsten zum König auf.\n\nDie nächste Generation brachte den „Soldatenkönig“ Friedrich Wilhelm I. Er war berüchtigt geizig, kürzte die Ausgaben des Hofes bis auf die Knochen und gab fast alles Ersparte der Armee. Bauernsöhne schrieb er nach Kantonen in die Regimenter ein: Gab es Arbeit, ging es heim aufs Feld, gab es keine, zurück in die Kaserne zum Exerzieren.\n\nSein einziger Luxus waren große Männer. In Potsdam hielt er ein Regiment von Riesen und ließ ganz Europa nach Soldaten über einen Meter neunzig absuchen, mal mit Überredung, mal mit List, mal schlicht durch Entführung.\n\nAls er 1740 starb, unterhielt ein Land von gut zwei Millionen Menschen über achtzigtausend Soldaten und hatte einen Staatsschatz voller Silber. Der Soldatenkönig selbst hatte kaum einen echten Krieg geführt. Jemand fasste es später so:\n\n[[quote:0]]\n\n[[b]]Der Vater hatte ein Leben lang Soldaten und Geld gespart; der Sohn gab beides binnen sieben Monaten nach seiner Thronbesteigung aus.[[/b]] Sein erstes Ziel war [[link:fire-on-every-side-1741]]Schlesien[[/link]]."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Prussia is not a state that has an army, but an army that has a state.",
+          "cz": "Prusko není stát, který má armádu, ale armáda, která má stát.",
+          "zh": "普鲁士不是一个拥有军队的国家，而是一支拥有国家的军队。",
+          "de": "Preußen ist nicht ein Staat, der eine Armee hat, sondern eine Armee, die einen Staat hat."
+        },
+        "attribution": {
+          "en": "Commonly attributed to Mirabeau, late 18th century (translated)",
+          "cz": "Obvykle připisováno Mirabeauovi, konec 18. století (přeloženo)",
+          "zh": "通常认为出自米拉波，18世纪末（转译）",
+          "de": "Meist Mirabeau zugeschrieben, spätes 18. Jahrhundert (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Frederick_William_I_of_Prussia"
+  },
+  // Saxony and Lobositz, autumn 1756. en.wikipedia (Battle of Lobositz,
+  // Siege of Pirna 10 Sept - 14 Oct, 20,076 Saxons), britishbattles.com
+  // (Frederick took Browne's army for a rearguard, morning mist; 2,906
+  // Prussian and 2,873 Austrian casualties; Saxons took the oath reluctantly
+  // and deserted to the Austrians), en.wikipedia (Browne: Irish exile family,
+  // born Basel 1705, reached the Elbe at Schandau; Maria Josepha stayed in
+  // Dresden, guarded by a Prussian commandant; she was Maria Theresa's
+  // cousin, daughter of Joseph I). Menzel originals secured in Dresden:
+  // Carlyle. Vienna's disbelief: "Friedrich der Grosse, Maria Theresia und
+  // das Alte Reich" (Akademie Verlag). Reichsexekution Jan 1757, second
+  // Treaty of Versailles May 1757 (standard). Surrender 14 vs 17 Oct in the
+  // sources, written "mid-October". Quote: Frederick to Schwerin, Schrader/
+  // Upton, Frederick the Great and the Seven Years' War (English rendering).
+  {
+    "slug": "fire-next-door-1756",
+    "era": "prague-under-siege",
+    "startYear": 1756.75,
+    "tone": "humorous",
+    "year": {
+      "en": "1756",
+      "cz": "1756",
+      "zh": "1756年",
+      "de": "1756"
+    },
+    "title": {
+      "en": "Fire Next Door",
+      "cz": "Hoří u sousedů",
+      "zh": "隔壁着火了",
+      "de": "Beim Nachbarn brennt es"
+    },
+    "hookLine": {
+      "en": "Frederick struck first, at Saxony. By the time winter came, the fighting had crossed the mountains into Bohemia.",
+      "cz": "Fridrich udeřil první, a to na Sasko. Než přišla zima, boje se přenesly přes hory do Čech.",
+      "zh": "腓特烈先下手，打的是萨克森。等到冬天来临，战火已经翻过山，烧到了波希米亚。",
+      "de": "Friedrich schlug zuerst zu, gegen Sachsen. Bis der Winter kam, waren die Kämpfe über die Berge nach Böhmen gezogen."
+    },
+    "summary": {
+      "zh": "1756年9月，普军占了德累斯顿。萨克森的军队近两万人，躲进易北河边皮尔纳一带的山间营地，等着奥地利来救。\n\n德累斯顿王宫里留下了萨克森王后玛丽亚·约瑟法，由普鲁士军官看管着。她是玛丽亚·特蕾莎的堂姐。腓特烈还派人从萨克森的档案里取走了门采尔抄过的那些公文原件，好向全欧洲证明：是对方先要算计他。\n\n消息传到维也纳，宫里起初简直不敢相信。玛丽亚·特蕾莎随即向帝国议会控告普鲁士破坏和平。第二年，帝国议会决定出兵讨伐普鲁士；法国也把防御同盟改成了进攻同盟，答应出兵出钱，一直帮到她拿回西里西亚为止。\n\n可远水救不了近火，眼下得先救萨克森人。奥军统帅布朗是爱尔兰流亡贵族的后代，生在瑞士的巴塞尔，这时从波希米亚带兵北上。\n\n10月1日清晨，两军在易北河边的罗沃西采撞上了。大雾里，腓特烈以为对面只是奥军的后卫，打起来才发现，那是布朗的主力。\n\n这一仗打了大半天，两边各损失了将近三千人。最后布朗撤了，但撤得有条不紊。腓特烈当天就给施威林元帅写信：\n\n[[quote:0]]\n\n信里夸的全是自己的兵。可明眼人都看得出，[[b]]豪格维茨练出来的奥军，已经不是十几年前那支了。[[/b]]\n\n布朗没有放弃，又带着一支队伍翻山去接应萨克森人，一直摸到了易北河边的巴特尚道。可萨克森人冲不出来。10月中旬，饿了一个多月的萨克森军投降了。\n\n腓特烈没有放他们回家，而是把这一万多萨克森兵整团整团地塞进了普鲁士军服。他们宣誓宣得很不情愿，后来一有机会，就成群地跑到奥地利那边去。\n\n冬天来了，两边都进了冬营。布朗退回波希米亚，腓特烈在萨克森过冬，盘算着开春的路线。[[b]]从萨克森翻过山，顺着易北河和伏尔塔瓦河往南，就是布拉格。[[/b]]",
+      "en": "In September 1756 the Prussians took Dresden. Saxony's army, nearly twenty thousand men, withdrew into a camp among the hills around Pirna on the Elbe and waited for Austria to rescue it.\n\nIn the palace at Dresden, Saxony's queen, Maria Josepha, stayed behind under the watch of Prussian officers. She was Maria Theresa's cousin. Frederick also had the originals of the papers Menzel had copied taken from the Saxon archives, to prove to all Europe that the other side had been plotting against him first.\n\nWhen the news reached Vienna, the court could hardly believe it at first. Maria Theresa promptly accused Prussia before the Imperial Diet of breaking the peace. The next year the Diet voted to send troops against Prussia, and France turned the defensive alliance into an offensive one, promising men and money until she had Silesia back.\n\nBut help from far away was slow, and the Saxons had to be rescued now. The Austrian commander, Browne, came of an exiled Irish noble family and had been born in Basel; he now marched north out of Bohemia.\n\nEarly on 1 October the two armies ran into each other by the Elbe at Lovosice. In the fog Frederick took what lay ahead for the Austrian rearguard; only once the fighting began did he find it was Browne's main army.\n\nThe battle lasted most of the day, and each side lost nearly three thousand men. In the end Browne withdrew, but in perfect order. That same day Frederick wrote to Field Marshal Schwerin:\n\n[[quote:0]]\n\nThe letter praised only his own troops. But anyone could see that [[b]]the army Haugwitz had built was no longer the Austrian army of fifteen years before.[[/b]]\n\nBrowne did not give up. He took a force over the hills to reach the Saxons and got as far as Bad Schandau on the Elbe. But the Saxons could not break out. In mid-October, after more than a month of hunger, the Saxon army surrendered.\n\nFrederick did not send them home. He pressed more than ten thousand Saxon soldiers, regiment by regiment, into Prussian uniform. They swore the oath with deep reluctance and later, at every chance, went over to the Austrians in droves.\n\nWinter came and both sides went into winter quarters. Browne fell back into Bohemia, Frederick wintered in Saxony and planned his route for the spring. [[b]]Over the mountains from Saxony, south along the Elbe and the Vltava, lies Prague.[[/b]]",
+      "cz": "V září 1756 obsadili Prusové Drážďany. Saská armáda, skoro dvacet tisíc mužů, se stáhla do tábora mezi kopci u Pirny na Labi a čekala, až ji Rakousko vysvobodí.\n\nV drážďanském zámku zůstala pod dohledem pruských důstojníků saská královna Marie Josefa. Byla sestřenicí Marie Terezie. Fridrich si navíc dal ze saského archivu vzít originály listin, které Menzel opisoval, aby celé Evropě dokázal, že ho chtěli napadnout jako první oni.\n\nKdyž zpráva dorazila do Vídně, dvůr tomu zpočátku nemohl uvěřit. Marie Terezie hned obvinila Prusko před říšským sněmem z porušení míru. Příští rok sněm odhlasoval tažení proti Prusku a Francie změnila obranné spojenectví v útočné: slíbila vojáky i peníze, dokud královna Slezsko nezíská zpět.\n\nPomoc zdaleka ale přichází pozdě a Sasy bylo třeba zachránit hned. Rakouský velitel Browne pocházel z irského šlechtického rodu ve vyhnanství a narodil se v Basileji; teď táhl z Čech na sever.\n\nPrvního října časně ráno na sebe obě armády narazily u Labe u Lovosic. V mlze považoval Fridrich to, co měl před sebou, za rakouský zadní voj; teprve když boj začal, zjistil, že je to Browneova hlavní armáda.\n\nBitva trvala většinu dne a každá strana ztratila skoro tři tisíce mužů. Nakonec Browne ustoupil, ale v naprostém pořádku. Ještě ten den psal Fridrich polnímu maršálovi Schwerinovi:\n\n[[quote:0]]\n\nDopis chválil jen jeho vlastní vojáky. Každý ale viděl, že [[b]]armáda, kterou vybudoval Haugwitz, už nebyla rakouskou armádou z doby před patnácti lety.[[/b]]\n\nBrowne se nevzdal. S oddílem přešel hory k Sasům a dostal se až k Bad Schandau na Labi. Sasové se ale probít nedokázali. V polovině října, po více než měsíci hladu, saská armáda kapitulovala.\n\nFridrich je domů nepustil. Přes deset tisíc saských vojáků po celých plucích navlékl do pruských uniforem. Přísahali jen s velkou nevolí a později, kdykoli to šlo, přebíhali po houfech k Rakušanům.\n\nPřišla zima a obě strany se uložily do zimních kvartýrů. Browne ustoupil do Čech, Fridrich přezimoval v Sasku a plánoval jarní cestu. [[b]]Ze Saska přes hory a po Labi a Vltavě na jih leží Praha.[[/b]]",
+      "de": "Im September 1756 besetzten die Preußen Dresden. Sachsens Armee, fast zwanzigtausend Mann, zog sich in ein Lager zwischen den Bergen bei Pirna an der Elbe zurück und wartete darauf, dass Österreich sie befreite.\n\nIm Dresdner Schloss blieb Sachsens Königin Maria Josepha unter der Aufsicht preußischer Offiziere zurück. Sie war Maria Theresias Cousine. Friedrich ließ außerdem die Originale der Papiere, die Menzel abgeschrieben hatte, aus dem sächsischen Archiv holen, um ganz Europa zu beweisen, dass die anderen zuerst gegen ihn geplant hatten.\n\nAls die Nachricht Wien erreichte, wollte man es am Hof zuerst kaum glauben. Maria Theresia verklagte Preußen umgehend vor dem Reichstag wegen Friedensbruchs. Im nächsten Jahr beschloss der Reichstag den Krieg gegen Preußen, und Frankreich machte aus dem Verteidigungs- ein Angriffsbündnis: Soldaten und Geld, bis sie Schlesien zurückhätte.\n\nDoch Hilfe aus der Ferne kam langsam, und die Sachsen mussten jetzt gerettet werden. Der österreichische Befehlshaber Browne stammte aus einer exilierten irischen Adelsfamilie und war in Basel geboren; nun zog er aus Böhmen nach Norden.\n\nAm frühen Morgen des 1. Oktober stießen die beiden Heere an der Elbe bei Lobositz aufeinander. Im Nebel hielt Friedrich das, was vor ihm lag, für die österreichische Nachhut; erst als der Kampf begann, merkte er, dass es Brownes Hauptarmee war.\n\nDie Schlacht dauerte den größten Teil des Tages, und jede Seite verlor fast dreitausend Mann. Am Ende zog Browne ab, aber in bester Ordnung. Noch am selben Tag schrieb Friedrich an Feldmarschall Schwerin:\n\n[[quote:0]]\n\nDer Brief lobte nur seine eigenen Truppen. Doch jeder konnte sehen, dass [[b]]das Heer, das Haugwitz aufgebaut hatte, nicht mehr die österreichische Armee von vor fünfzehn Jahren war.[[/b]]\n\nBrowne gab nicht auf. Mit einer Truppe zog er über die Berge zu den Sachsen und kam bis Bad Schandau an der Elbe. Doch die Sachsen konnten nicht ausbrechen. Mitte Oktober, nach mehr als einem Monat Hunger, kapitulierte die sächsische Armee.\n\nFriedrich schickte sie nicht nach Hause. Mehr als zehntausend sächsische Soldaten steckte er regimentsweise in preußische Uniformen. Sie leisteten den Eid nur widerwillig und liefen später, wann immer es ging, scharenweise zu den Österreichern über.\n\nDer Winter kam, und beide Seiten bezogen Winterquartiere. Browne zog sich nach Böhmen zurück, Friedrich überwinterte in Sachsen und plante seinen Weg für das Frühjahr. [[b]]Über die Berge von Sachsen, die Elbe und die Moldau hinauf nach Süden, liegt Prag.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Never, since I have had the honour to command them, have they fought more bravely.",
+          "cz": "Nikdy od chvíle, kdy mám tu čest jim velet, nebojovali statečněji.",
+          "zh": "自从我有幸统率他们以来，他们从没打得这么勇敢过。",
+          "de": "Nie, seit ich die Ehre habe, sie zu befehligen, haben sie tapferer gefochten."
+        },
+        "attribution": {
+          "en": "Frederick II to Field Marshal Schwerin after Lobositz, October 1756 (translated)",
+          "cz": "Fridrich II. polnímu maršálovi Schwerinovi po bitvě u Lovosic, říjen 1756 (přeloženo)",
+          "zh": "腓特烈二世罗沃西采之战后致施威林元帅，1756年10月（转译）",
+          "de": "Friedrich II. an Feldmarschall Schwerin nach Lobositz, Oktober 1756 (übersetzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-bitvy-u-lovosic",
+        "relation": {
+          "en": "The battlefield of Lovosice, 1 October 1756: the chapel stands where the Austrian general Radicati was mortally wounded, beside a mass grave of the fallen",
+          "cz": "Bojiště u Lovosic, 1. října 1756: kaplička stojí tam, kde byl smrtelně raněn rakouský generál Radicati, vedle hromadného hrobu padlých",
+          "zh": "1756年10月1日的罗沃西采战场：小堂建在奥军将领拉迪卡蒂受致命伤的地方，旁边是阵亡者的合葬墓",
+          "de": "Das Schlachtfeld von Lobositz, 1. Oktober 1756: Die Kapelle steht, wo der österreichische General Radicati tödlich verwundet wurde, neben einem Massengrab der Gefallenen"
+        }
+      },
+      {
+        "slug": "litomerice",
+        "relation": {
+          "en": "The battle of Lobositz (Lovosice) was fought a few kilometres up the Elbe on 1 October 1756",
+          "cz": "Bitva u Lovosic se 1. října 1756 odehrála pár kilometrů proti proudu Labe",
+          "zh": "1756年10月1日的罗沃西采之战，就发生在易北河上游几公里处",
+          "de": "Die Schlacht bei Lobositz wurde am 1. Oktober 1756 wenige Kilometer elbaufwärts geschlagen"
+        }
+      }
+    ],
+    "images": [
+      "/history/fire-next-door-1756.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "By the Elbe near Pirna, October 1756: Prussian sergeants pull blue coats over the surrendered Saxons and a Saxon ensign hands his black-and-gold flag to a Prussian under the black-eagle flags of Prussia, while Frederick II looks on, a new recruit sneaks off behind him, and across the river the Austrian army marches back to Bohemia below the Lilienstein.",
+        "cz": "U Labe u Pirny, říjen 1756: pruští šikovatelé navlékají kapitulovaným Sasům modré kabáty a saský praporečník předává Prusovi svůj černozlatý prapor pod pruskými prapory s černou orlicí; Fridrich II. přihlíží, za jeho zády se odplíží čerstvý rekrut a za řekou pod Lilienšteinem táhne rakouská armáda zpět do Čech.",
+        "zh": "1756年10月，皮尔纳附近的易北河边：普鲁士军士给投降的萨克森兵套上蓝军服，一名萨克森旗手在普鲁士黑鹰旗下交出自己的黑金军旗；腓特烈二世骑马旁观，身后一个刚换上新军服的士兵正悄悄开溜，河对岸利林施泰因山下，奥军正撤回波希米亚。",
+        "de": "An der Elbe bei Pirna, Oktober 1756: Preußische Feldwebel ziehen den kapitulierten Sachsen blaue Röcke über, und ein sächsischer Fähnrich übergibt unter den preußischen Adlerfahnen seine schwarz-goldene Fahne; Friedrich II. sieht zu, hinter ihm schleicht sich ein frischer Rekrut davon, und jenseits des Flusses zieht das österreichische Heer unter dem Lilienstein nach Böhmen zurück."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Lobositz"
   },
 ];
 

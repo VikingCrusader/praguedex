@@ -872,6 +872,21 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 .history-book__images { display: flex; justify-content: center; align-items: center; padding: 12px; }
 .history-book__images .history-event__image-figure { flex: 0 1 auto; min-width: 0; margin: 0; }
 .history-book__images .history-event__image { display: block; width: auto; height: auto; max-width: 100%; max-height: 30vh; margin: 0 auto; }
+/* No image yet (2026-12-20, user's call): a placeholder the size an image
+   would take, so the page keeps the same layout; the caption row says why. */
+.history-book__images--pending { cursor: default; }
+.history-book__placeholder {
+  box-sizing: border-box; aspect-ratio: 16 / 9; height: min(30vh, 576px); max-width: 100%;
+  display: flex; align-items: center; justify-content: center;
+  background: color-mix(in srgb, var(--gold) 5%, transparent);
+  border: 2px dashed color-mix(in srgb, var(--gold) 40%, transparent); border-radius: 4px;
+}
+.history-book__gallery--side .history-book__placeholder { height: min(calc(45vh - 160px), 20vw, 576px); }
+.history-book__placeholder svg {
+  width: 20%; max-width: 72px; fill: none; stroke: var(--gold); stroke-width: 1.4;
+  stroke-linecap: round; stroke-linejoin: round; opacity: 0.55;
+}
+.history-book__pending-note { margin: 0; font-style: italic; opacity: 0.8; }
 /* Two lines; hovering shows the rest, growing upward over the image. */
 .history-book__captions { position: relative; box-sizing: border-box; height: 64px; display: flex; align-items: center; justify-content: center; padding: 8px 14px; }
 .history-book__captions:hover, .history-book__captions:has(.is-open) { z-index: 5; }
@@ -916,6 +931,39 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   cursor: pointer;
 }
 .history-book__links-pager button:disabled { opacity: 0.35; cursor: default; }
+/* LandmarkPager's moving row (.is-carousel): one row of --visible cards out of
+   all of them, shifted by --offset cards; the slide is slow on purpose (user:
+   "not dazzling"), 1800ms = SLIDE_MS. Cards out of view fade with the same
+   timing. Only transform and opacity animate. */
+.history-book__links.is-carousel > .history-event__landmarks { overflow-x: clip; overflow-y: visible; }
+.history-book__links.is-carousel .location-grid.history-landmark-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: var(--row-gap);
+  justify-content: flex-start;
+  /* As wide as the shown cards, centred, so the row sits where the grid's did. */
+  width: calc(var(--visible) * var(--slot) + (var(--visible) - 1) * var(--row-gap));
+  margin: 0 auto;
+  transform: translateX(calc(var(--offset) * -1 * (var(--slot) + var(--row-gap))));
+  transition: transform 1800ms ease-in-out;
+}
+.history-book__links.is-carousel .history-landmark-grid > .history-landmark-item {
+  flex: 0 0 var(--slot);
+  min-width: 0;
+  transition: opacity 1800ms ease-in-out;
+}
+.history-book__links.is-carousel .history-landmark-item.is-off { opacity: 0; pointer-events: none; }
+/* Equal card heights without the grid's subgrid: every item is as tall as
+   the tallest (flex stretch) and the card takes what the caption leaves. */
+.history-book__links.is-carousel .history-landmark-grid { align-items: stretch; }
+.history-book__links.is-carousel .history-landmark-grid > .history-landmark-item { display: flex; flex-direction: column; grid-row: auto; }
+.history-book__links.is-carousel .history-landmark-item > .loc-card { flex: 1 1 auto; }
+.history-book__links.is-still .history-landmark-grid,
+.history-book__links.is-still .history-landmark-item { transition: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .history-book__links.is-carousel .history-landmark-grid,
+  .history-book__links.is-carousel .history-landmark-item { transition: none; }
+}
 .history-book__no-landmarks { margin: auto; max-width: 34em; text-align: center; color: var(--text-muted); font-size: 16px; line-height: 1.6; }
 
 .history-book .location-grid.history-landmark-grid { grid-template-columns: repeat(auto-fit, minmax(170px, 200px)); justify-content: center; }
@@ -1105,6 +1153,8 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   .history-book__images { padding: 6px; }
   .history-book__images .history-event__image { max-height: 17vh; }
   .history-book__gallery--side .history-book__images .history-event__image { max-height: min(calc(34vh - 120px), 20vw); }
+  .history-book__placeholder { height: min(17vh, 576px); }
+  .history-book__gallery--side .history-book__placeholder { height: min(calc(34vh - 120px), 20vw, 576px); }
   .history-book__captions { height: 36px; padding: 2px 10px; }
   .history-book__captions .history-landmark-caption { -webkit-line-clamp: 1; line-clamp: 1; font-size: 14px !important; line-height: 1.4 !important; }
   .history-book__links { padding: 8px 14px; }
@@ -1136,7 +1186,7 @@ html:not([data-lang="zh"]) :is(#root, body) :is(.history-era-intro__title, .hist
 /* ZH chapter head: 朱雀仿宋, the body text's face (zhuque-history.woff2, global.css), bigger and
    thickened with an outline in the text colour, since Zhuque has one weight (2026-11-14, user's call). */
 html[data-lang="zh"] :is(#root, body) :is(.history-era-intro__title, .history-era-intro__chapter) {
-  font-family: "Zhuque History", var(--ui-font-text) !important;
+  font-family: "Praguedex Song", var(--ui-font-text) !important;
   font-weight: 400 !important;
   -webkit-text-stroke: 0.04em currentColor;
 }

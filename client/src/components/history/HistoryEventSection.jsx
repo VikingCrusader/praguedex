@@ -445,7 +445,7 @@ export function EventLandmarks({ event, onOpenLandmark }) {
               const start2 = landmarkStarts(all.length, 2)[i];
               return (
                 <div
-                  key={landmark.slug}
+                  key={`${landmark.slug}:${i}`} /* the book's landmark row repeats its first cards */
                   className="history-landmark-item"
                   style={{ '--start-3': start3 ?? 'auto', '--start-2': start2 ?? 'auto' }}
                 >

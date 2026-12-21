@@ -1,6 +1,7 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import 'leaflet/dist/leaflet.css';
+import './styles/songFont.css';
 import './styles/global.css';
 import './styles/pixelart.css';
 import './styles/history.css';

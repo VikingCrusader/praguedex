@@ -34,6 +34,15 @@ const TURN_MS = 500;
 const MIN_LANDMARK_ZOOM = 0.55;
 const MAX_LANDMARK_ZOOM = 1.1; // 1.45 until 2026-12-03: a few cards came out oversized
 const CAPTION_LINE = 20; // px, as in history.css
+// When the cards don't all fit, the panel becomes one row that moves on by
+// itself (2026-12-20, user's call): every AUTO_MS the row slides slowly left
+// by one card (SLIDE_MS, as in history.css), the first card fading out on the
+// left as the next comes in on the right; the arrows move it one card either
+// way, and it runs round in a loop (the first cards are repeated at the end).
+// Paused while the pointer or focus is in the panel, a caption is open, or the
+// tab is hidden; no autoplay and no slide with reduced motion.
+const AUTO_MS = 6000;
+const SLIDE_MS = 1800;
 
 function LandmarkPager({ event, onOpenLandmark }) {
   const t = useT();
@@ -41,9 +50,10 @@ function LandmarkPager({ event, onOpenLandmark }) {
   const sizeRef = useRef('');
   const grownRef = useRef(false);
   const [pages, setPages] = useState(null);
-  const [page, setPage] = useState(0);
   const [zoom, setZoom] = useState(1);
   const [captionLines, setCaptionLines] = useState(4);
+  const [perRow, setPerRow] = useState(1);
+  const [slot, setSlot] = useState({ width: 200, gap: 16 }); // a card's width and the gap, as measured
 
   useEffect(() => {
     const observer = new ResizeObserver(([entry]) => {
@@ -112,20 +122,97 @@ function LandmarkPager({ event, onOpenLandmark }) {
       if (last && row.bottom - last.top <= room) last.end = row.end;
       else next.push({ start: row.start, end: row.end, top: row.top });
     }
+    setPerRow(rows[0] ? rows[0].end - rows[0].start : 1);
+    // The moving row keeps the measured card size, or it would grow and overflow.
+    const items = panel.querySelectorAll('.history-landmark-item');
+    if (items[0]) {
+      const a = items[0].getBoundingClientRect();
+      const b = rows[0]?.end > 1 ? items[1].getBoundingClientRect() : null;
+      setSlot({ width: a.width, gap: b ? b.left - a.right : 16 });
+    }
     setPages(next);
-    setPage(p => Math.min(p, Math.max(0, next.length - 1)));
   }, [pages, zoom, captionLines]);
 
-  const shown = pages?.[page];
-  const landmarks = shown ? event.relatedLandmarks.slice(shown.start, shown.end) : event.relatedLandmarks;
+  const all = event.relatedLandmarks;
+  const n = all.length;
+  const carousel = pages?.length > 1;
+  const visible = Math.min(perRow, n);
+  const [offset, setOffset] = useState(0); // index of the first card shown, 0..n
+  const [still, setStill] = useState(false); // a jump without the slide
+  const [hold, setHold] = useState(false);
+  const [tick, setTick] = useState(0); // a manual move restarts the wait
+  const offsetRef = useRef(0);
+  offsetRef.current = offset;
+  const calm = () => !!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
+  useEffect(() => { if (!carousel) setOffset(0); }, [carousel]);
+
+  // Jump between the real cards and their repeats at the end without a slide,
+  // then slide on from there in the next frame.
+  const jumpThen = (from, to) => {
+    setStill(true);
+    setOffset(from);
+    requestAnimationFrame(() => requestAnimationFrame(() => { setStill(false); setOffset(to); }));
+  };
+  const move = (dir) => {
+    const at = offsetRef.current;
+    if (calm()) { setOffset(((at % n) + dir + n) % n); return; }
+    if (dir > 0) {
+      if (at >= n) jumpThen(at - n, at - n + 1);
+      else setOffset(at + 1);
+    } else if (at <= 0) jumpThen(n, n - 1);
+    else setOffset(at - 1);
+  };
+  const moveRef = useRef(move);
+  moveRef.current = move;
+  const press = (dir) => { setTick(k => k + 1); moveRef.current(dir); };
+  // After sliding onto the repeats of the first cards, step back to the real ones.
+  const onSlideEnd = (e) => {
+    if (e.target === e.currentTarget && e.propertyName === 'transform' && offsetRef.current >= n) {
+      setStill(true);
+      setOffset(offsetRef.current - n);
+      requestAnimationFrame(() => requestAnimationFrame(() => setStill(false)));
+    }
+  };
+
+  useEffect(() => {
+    if (!carousel || hold || calm()) return undefined;
+    const id = setInterval(() => {
+      if (document.hidden || panelRef.current?.querySelector('.history-landmark-caption .is-open')) return;
+      moveRef.current(1);
+    }, AUTO_MS);
+    return () => clearInterval(id);
+  }, [carousel, hold, tick]);
+
+  // Cards outside the shown stretch are faded out (opacity has the same slow
+  // transition as the row), so the leaving card fades on the left and the new
+  // one fades in on the right.
+  const landmarks = carousel ? [...all, ...all.slice(0, visible)] : all;
+  useLayoutEffect(() => {
+    const items = panelRef.current.querySelectorAll('.history-landmark-item');
+    items.forEach((el, i) => el.classList.toggle('is-off', carousel && (i < offset || i >= offset + visible)));
+  });
+  useLayoutEffect(() => {
+    const grid = panelRef.current.querySelector('.history-landmark-grid');
+    if (!grid) return;
+    grid.addEventListener('transitionend', onSlideEnd);
+    return () => grid.removeEventListener('transitionend', onSlideEnd);
+  });
 
   return (
-    <div className="history-book__panel history-book__links" ref={panelRef} style={{ '--landmark-zoom': zoom, '--caption-lines': captionLines }}>
-      {pages?.length > 1 && (
+    <div
+      className={`history-book__panel history-book__links${carousel ? ' is-carousel' : ''}${still ? ' is-still' : ''}`}
+      ref={panelRef}
+      style={{ '--landmark-zoom': zoom, '--caption-lines': captionLines, '--visible': visible, '--offset': offset, '--slot': `${slot.width}px`, '--row-gap': `${slot.gap}px` }}
+      onMouseEnter={() => setHold(true)}
+      onMouseLeave={() => setHold(false)}
+      onFocus={() => setHold(true)}
+      onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setHold(false); }}
+    >
+      {carousel && (
         <div className="history-book__links-pager">
-          <button type="button" aria-label={t('history.prevPage')} disabled={page === 0} onClick={() => setPage(page - 1)}>‹</button>
-          <span>{page + 1} / {pages.length}</span>
-          <button type="button" aria-label={t('history.nextPage')} disabled={page === pages.length - 1} onClick={() => setPage(page + 1)}>›</button>
+          <button type="button" aria-label={t('history.prevPage')} onClick={() => press(-1)}>‹</button>
+          <button type="button" aria-label={t('history.nextPage')} onClick={() => press(1)}>›</button>
         </div>
       )}
       <EventLandmarks event={{ ...event, relatedLandmarks: landmarks }} onOpenLandmark={onOpenLandmark} />
@@ -366,7 +453,10 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
   const renderPage = (ev, current) => {
     const hasImages = ev.images?.length > 0;
     // The image (one shown at a time) leaves room beside it for the side panels.
-    const moreBeside = ev.images?.length > 0 && hasSidePanels(ev);
+    // A page without one gets a placeholder of the same size (2026-12-20, user's
+    // call: the landmarks otherwise took over half the page), so it is laid out
+    // like a page with an image.
+    const moreBeside = hasSidePanels(ev);
     // Artefacts need the room: the side panels then run down beside the landmarks too.
     const tall = moreBeside && ev.artefacts?.length > 0;
     const hasLandmarks = ev.relatedLandmarks?.length > 0;
@@ -401,6 +491,23 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
               </div>
             </div>
             <div className={`history-book__side${tall ? ' history-book__side--tall' : ''}`}>
+              {!hasImages && (
+                <div className={`history-book__gallery${moreBeside ? ' history-book__gallery--side' : ''}`}>
+                  <div className="history-book__panel history-book__images history-book__images--pending" style={{ gridColumn: 1, gridRow: 1 }}>
+                    <div className="history-book__placeholder" aria-hidden="true">
+                      <svg viewBox="0 0 24 24">
+                        <rect x="3" y="5" width="18" height="14" rx="1.5" />
+                        <circle cx="9" cy="10" r="1.8" />
+                        <path d="M3.5 17l5-5 4 4 3-3 5 5" />
+                      </svg>
+                    </div>
+                  </div>
+                  <div className="history-book__panel history-book__captions" style={{ gridColumn: 1, gridRow: 2 }}>
+                    <p className="history-landmark-caption history-book__pending-note">{t('history.imagePending')}</p>
+                  </div>
+                  {moreBeside && sidePanels(ev, { gridColumn: 2, gridRow: tall ? '1 / 4' : '1 / 3' })}
+                </div>
+              )}
               {hasImages && (() => {
                 // One image at a time, the first (the most telling) to start with,
                 // with ‹ 1 / 2 › to switch when there are more (2026-12-03, user's call:

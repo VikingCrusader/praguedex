@@ -16,7 +16,20 @@
   Traditional, for the event body text. Rerun after adding History content,
   or a new character falls back to Noto Serif.
 
-Both licences allow subsetting; OFL.txt in public/fonts/ covers them.
+- public/fonts/song/*.woff2 + src/styles/songFont.css: 霞鹜新致宋 (LXGW Neo
+  ZhiSong v1.071, IPA Font License 1.0), the whole font cut into slices, each
+  declared with its own unicode-range, so the browser downloads only the
+  slices a page uses (how Google Fonts serves Chinese). Used as "Praguedex
+  Song" for the zh History titles and body and the zh card and pack stories
+  (2026-12-20, user's call). Nothing needs rebuilding when content changes:
+  every character the font has is in some slice. Characters in the app's own
+  content come first, most frequent first, so a page needs few slices.
+  Under the IPA licence the slices are a Derived Program: they must not carry
+  the original's name (the name table is rewritten to "Praguedex Song"),
+  must ship under the same licence (IPA_Font_License_Agreement_v1.0.txt) and
+  must say where the original is (README-song.txt), all in public/fonts/.
+
+Zhuque and Manufacturing Consent are OFL; OFL.txt in public/fonts/ covers them.
 Needs fontTools and brotli (pip install fonttools brotli) and node (for
 opencc-js from client/node_modules). The source fonts are downloaded into a
 temp folder on first run.
@@ -39,7 +52,13 @@ SOURCES = {
     # Official release; earlier preview versions lack most Traditional forms.
     'zhuque.ttf': 'https://github.com/TrionesType/zhuque/releases/download/v0.212/ZhuqueFangsong-v0.212.zip',
     'mc.ttf': 'https://github.com/google/fonts/raw/main/ofl/manufacturingconsent/ManufacturingConsent-Regular.ttf',
+    'neozhisong.ttf': 'https://github.com/lxgw/LxgwNeoZhiSong/releases/download/v1.071/LXGWNeoZhiSong.ttf',
 }
+
+# The IPA licence bars the original's name on a derived font (see above).
+SONG_NAME = 'Praguedex Song'
+SONG_DIR = os.path.join(OUT, 'song')
+SONG_CSS = os.path.join(ROOT, 'src', 'styles', 'songFont.css')
 
 
 def source(name):
@@ -103,7 +122,7 @@ def history_chars():
     return ''.join(sorted(set(cjk + to_traditional(cjk)) - set(' \n')))
 
 
-def build(src, out, text):
+def build(src, out, text, rename=None, quiet=False):
     opts = subset.Options()
     opts.flavor = 'woff2'
     opts.layout_features = ['*']
@@ -112,12 +131,76 @@ def build(src, out, text):
     sub = subset.Subsetter(opts)
     sub.populate(text=text)
     sub.subset(font)
+    if rename:
+        name = font['name']
+        for rec in list(name.names):
+            if rec.nameID in (1, 3, 4, 6, 16, 17, 18, 21, 22):
+                name.removeNames(nameID=rec.nameID)
+        for nid, value in ((1, rename), (2, 'Regular'), (3, rename + ' subset'), (4, rename),
+                           (6, rename.replace(' ', '') + '-Regular')):
+            name.setName(value, nid, 3, 1, 0x409)
+            name.setName(value, nid, 1, 0, 0)
     subset.save_font(font, out, opts)
-    print(out, os.path.getsize(out), 'bytes,', len(text), 'chars')
+    if not quiet:
+        print(out, os.path.getsize(out), 'bytes,', len(text), 'chars')
+
+
+def corpus_frequency():
+    """Character counts over the app's own Chinese content: the server's data
+    files and the client's source (UI strings, area guides). Only used to put
+    common characters in the first slices; anything missing here still lands
+    in a later slice."""
+    counts = {}
+    roots = [os.path.join(ROOT, '..', 'server', 'src', 'data'), os.path.join(ROOT, 'src')]
+    for root in roots:
+        for d, _, files in os.walk(root):
+            for f in files:
+                if f.endswith(('.js', '.jsx', '.json')):
+                    for c in open(os.path.join(d, f), encoding='utf-8', errors='ignore').read():
+                        if ord(c) >= 0x2e80:
+                            counts[c] = counts.get(c, 0) + 1
+    # The Traditional forms 繁體 readers see, right after their Simplified ones.
+    simp = ''.join(counts)
+    for c, t in zip(simp, to_traditional(simp)):
+        if t != c and ord(t) >= 0x2e80:
+            counts[t] = max(counts.get(t, 0), counts[c] - 0.5)
+    return counts
+
+
+def build_song_slices(src, first=250, rest=500):
+    """Slice the whole font: content characters by frequency in slices of
+    `first`, then the rest of the font by code point in slices of `rest`."""
+    from fontTools.ttLib import TTFont
+    cmap = TTFont(src, lazy=True).getBestCmap()
+    have = {cp for cp in cmap if cp >= 0x2e80}
+    counts = corpus_frequency()
+    used = sorted((ord(c) for c in counts if ord(c) in have), key=lambda cp: -counts[chr(cp)])
+    other = sorted(have - set(used))
+    groups = [used[i:i + first] for i in range(0, len(used), first)]
+    groups += [other[i:i + rest] for i in range(0, len(other), rest)]
+    os.makedirs(SONG_DIR, exist_ok=True)
+    for f in os.listdir(SONG_DIR):
+        os.remove(os.path.join(SONG_DIR, f))
+    rules = []
+    for n, cps in enumerate(groups):
+        name = '%03d.woff2' % n
+        build(src, os.path.join(SONG_DIR, name), ''.join(chr(cp) for cp in cps), rename=SONG_NAME, quiet=True)
+        ranges = ','.join('U+%x' % cp for cp in sorted(cps))
+        rules.append('@font-face{font-family:"%s";src:url("/fonts/song/%s") format("woff2");'
+                     'font-display:swap;unicode-range:%s}' % (SONG_NAME, name, ranges))
+    with open(SONG_CSS, 'w', encoding='utf-8', newline='\n') as f:
+        f.write('/* Generated by scripts/subsetTitleFonts.py: 霞鹜新致宋 (LXGW Neo ZhiSong,\n'
+                '   IPA Font License 1.0) renamed "%s", in %d unicode-range slices.\n'
+                '   Licence and source: public/fonts/. Do not edit by hand. */\n' % (SONG_NAME, len(groups)))
+        f.write('\n'.join(rules) + '\n')
+    total = sum(os.path.getsize(os.path.join(SONG_DIR, f)) for f in os.listdir(SONG_DIR))
+    print(len(groups), 'slices,', total, 'bytes in all,', len(used), 'content chars first')
 
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     build(source('zhuque.ttf'), os.path.join(OUT, 'zhuque-title.woff2'), title_chars())
     build(source('mc.ttf'), os.path.join(OUT, 'title-digits.woff2'), '0123456789')
-    build(source('zhuque.ttf'), os.path.join(OUT, 'zhuque-history.woff2'), history_chars())
+    history = history_chars()
+    build(source('zhuque.ttf'), os.path.join(OUT, 'zhuque-history.woff2'), history)
+    build_song_slices(source('neozhisong.ttf'))

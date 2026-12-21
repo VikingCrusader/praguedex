@@ -469,6 +469,7 @@ export default {
   'history.wikipediaPrefix': 'Wikipedia: ',
   'history.readMore': 'Weiterlesen',
   'history.noLandmarks': 'Dieses Ereignis spielte sich fern von Prag ab oder hat keinen Ort zum Besuchen hinterlassen, deshalb gibt es vorerst keine Ortskarte dazu.',
+  'history.imagePending': 'Das Bild zu dieser Szene wird noch gemalt.',
   'history.chapterLabel': 'Kapitel {n}',
   'history.expandCard': 'Ausklappen',
   'error.missingFields': "Bitte fülle alle Felder aus.",

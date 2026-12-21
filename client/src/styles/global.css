@@ -183,7 +183,7 @@ html[data-lang="zh"] .px-title {
    colour, and a little bigger than the old 26px serif since fangsong
    runs small. */
 html[data-lang="zh"] .history-event__title {
-  font-family: "Zhuque History", "Noto Serif SC", "Noto Serif TC", serif !important;
+  font-family: "Praguedex Song", "Noto Serif SC", "Noto Serif TC", serif !important;
   font-size: 28px !important;
   font-weight: 400 !important;
   -webkit-text-stroke: 0.04em currentColor;
@@ -583,8 +583,16 @@ html[data-lang="zh"] .detail-desc {
   src: url("/fonts/zhuque-history.woff2") format("woff2");
   font-display: swap;
 }
+/* 霞鹜新致宋 (LXGW Neo ZhiSong) as "Praguedex Song" for the zh History
+   titles, chapter heads and body text (replacing 朱雀仿宋 there) and the zh
+   card and pack stories (2026-12-20, user's calls). The whole font in
+   unicode-range slices (styles/songFont.css, imported in main.jsx, built by
+   scripts/subsetTitleFonts.py), so any new text is covered without a
+   rebuild; renamed as the IPA licence requires, licence and notice in
+   public/fonts/. One weight, so the bold comes from an outline in the text
+   colour. */
 html[data-lang="zh"] .history-event__summary {
-  font-family: "Zhuque History", var(--zh-body-font) !important;
+  font-family: "Praguedex Song", var(--zh-body-font) !important;
   font-weight: 400;
   font-size: 17px;
   /* Thicker strokes (user's call, same day): a thin outline in the text
@@ -594,6 +602,14 @@ html[data-lang="zh"] .history-event__summary {
 }
 html[data-lang="zh"] .history-event__summary .history-event__bold {
   -webkit-text-stroke: 0;
+}
+/* Card and pack stories (Dex detail window, map sidebar, pack detail) in
+   the same face on both themes, replacing the per-theme Noto Serif / Noto
+   Sans (2026-12-20, user's call). */
+html[data-lang="zh"] .detail-desc {
+  font-family: "Praguedex Song", var(--zh-body-font) !important;
+  font-weight: 400;
+  -webkit-text-stroke: 0.025em currentColor;
 }
 /* Sidebar era titles, event titles and event years: heiti on the light
    theme only (event titles 500, years 700); the dark theme keeps its
@@ -1416,4 +1432,22 @@ html:not([data-lang="zh"]) .location-consent__box,
 html:not([data-lang="zh"]) .location-consent__box *,
 html:not([data-lang="zh"]) .area-guide *:not(.px-title) {
   font-family: var(--reading-font) !important;
+}
+
+/* 霞鹜新致宋 ("Praguedex Song", styles/songFont.css) beyond History and the
+   card stories (2026-12-20, user's call): the area guides' text and their
+   title and section heads (Explore's guide window and the map's area panel),
+   the achievement story, and the names in the card detail window and the
+   achievement window. Everything else (controls, labels, card faces, quotes,
+   hook lines, background cards) stays on LXGW WenKai on purpose. One weight,
+   so headings get their bold from an outline in the text colour. */
+html[data-lang="zh"] :is(#root, body) :is(.area-guide__section p, .ach-modal__story p) {
+  font-family: "Praguedex Song", var(--zh-body-font) !important;
+  font-weight: 400 !important;
+  -webkit-text-stroke: 0.025em currentColor;
+}
+html[data-lang="zh"] :is(#root, body) :is(.area-guide__title, .area-guide__heading, .detail-title-name, .ach-modal__name) {
+  font-family: "Praguedex Song", "Noto Serif SC", "Noto Serif TC", serif !important;
+  font-weight: 400 !important;
+  -webkit-text-stroke: 0.04em currentColor;
 }

@@ -840,6 +840,8 @@ export const SECRET_SLUGS = new Set([
   // Pičhora, so a reader meets a secret card on the History Timeline's first
   // page (user's call, 2026-11-16).
   'zarove-pohrebiste-pichora',
+  // The Lovosice battlefield chapel and memorial (1756), user's pick 2026-12-21.
+  'pomnik-bitvy-u-lovosic',
   // Three more near ones with little weight of their own, each tied to a
   // History event (user's call, 2026-11-16): the 1179 battle village, the spa
   // town and the chateau that named the Lobkowicz family.

@@ -81,4 +81,5 @@ export const BACKGROUND_HOSTS = {
   'how-the-nine-years-war-ended-1697': ['the-sun-king-and-the-grand-alliance-1688', 'the-french-fire-1689'],
   'buried-twice-1694': ['the-same-jewish-town-1691'],
   'what-was-the-spanish-succession-war-1701': ['an-emperor-collecting-signatures-1720', 'fire-on-every-side-1741'],
+  'how-prussia-rose-1740': ['learning-from-the-enemy-1749', 'fire-on-every-side-1741'],
 };

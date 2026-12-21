@@ -741,7 +741,7 @@ export const HISTORY_ERAS = [
     key: 'age-of-absolutism',
     order: 16,
     themeClass: 'era-age-of-absolutism',
-    hasContent: false,
+    hasContent: true,
     title: {
       en: 'Enlightened Absolutism',
       cz: 'Osvícenský absolutismus',

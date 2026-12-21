@@ -85,5 +85,5 @@ export const WRITTEN_ERAS = new Set([
   'legends-origins', 'bohemian-duchy', 'rise-of-a-kingdom', 'crown-changes-hands',
   'kingdom-golden-age', 'before-the-storm', 'religious-turmoil', 'lone-king',
   'rule-of-the-lords', 'habsburgs-move-in', 'age-of-wonders', 'fire-and-ashes',
-  'voiceless-years', 'baroque-and-darkness', 'prague-under-siege',
+  'voiceless-years', 'baroque-and-darkness', 'prague-under-siege', 'age-of-absolutism',
 ]);

@@ -82,4 +82,7 @@ export const BACKGROUND_HOSTS = {
   'buried-twice-1694': ['the-same-jewish-town-1691'],
   'what-was-the-spanish-succession-war-1701': ['an-emperor-collecting-signatures-1720', 'fire-on-every-side-1741'],
   'how-prussia-rose-1740': ['learning-from-the-enemy-1749', 'fire-on-every-side-1741'],
+
+  // Enlightened absolutism (1763–1790)
+  'what-was-the-enlightenment-1770': ['whats-your-number-1770', 'class-dismissed-1773'],
 };

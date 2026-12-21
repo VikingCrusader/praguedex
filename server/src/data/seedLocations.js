@@ -48300,6 +48300,90 @@ Die Kapelle ließ 1764 die Witwe des österreichischen Generals Radicati an der 
 🎁 Bonus: Der steile Basaltberg über der Stadt, der Lobosch, gehörte zum Schlachtfeld: Österreichische Truppen hielten seine Hänge, und die Preußen stürmten sie. Von oben hat man den besten Blick über das ganze Feld. Und im September 2026, zum 270. Jahrestag, schlug Lobositz die Schlacht noch einmal, diesmal mit Darstellern in historischen Uniformen.`,
     },
   },
+  {
+    name: 'Chlumec nad Cidlinou',
+    slug: 'chlumec-nad-cidlinou',
+    localizedNames: { cz: 'Chlumec nad Cidlinou', zh: '齐德利纳河畔赫卢梅茨', de: 'Chlumetz an der Zidlina' },
+    labels: ['village-and-town', 'chateau', 'baroque', 'outside'],
+    coordinates: { lat: 50.159006062611965, lng: 15.451812054015734 },
+    rarity: 'superior',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Chlumec_nad_Cidlinou',
+    description: {
+      en: `Chlumec nad Cidlinou is a small town on the plain east of Poděbrady, with a pretty square, a river and a hill. On the hill stands one of the boldest chateaux in Bohemia. By the river something happened that gave Czech its favourite saying for a complete failure.
+
+The town first appears in 1235. In 1611 it came to the Kinský family, who, with interruptions, have been part of the place ever since. In 1721 Count František Ferdinand Kinský, the kingdom's Supreme Chancellor, had a summer palace built above it. Jan Blažej Santini-Aichel drew the plan and František Maxmilián Kaňka built it: a tall round hall with three square wings set around it, so that it looks almost the same from whichever side you come. It was ready in 1723, when Emperor Charles VI came through Prague to be crowned and stopped here too. The host named his new house after him: Karlova Koruna, Charles's Crown. A fire gutted it in 1943, the state kept a gallery of Baroque art in it, and in 1992 it went back to the Kinskýs. The rooms are shown on guided tours from April to October. The landscaped park is free and open all year.
+
+The saying goes back to March 1775, when a crowd of peasants, demanding an end to forced labour, attacked the count's offices and the town. There were eight soldiers in Chlumec at the time. The townspeople barricaded the streets, reinforcements arrived at the last moment, and the peasants, with little more than sticks and scythes, were driven back over the dam of the big fishpond. Some were shot, others drowned, and hundreds were taken; many were locked up in the count's riding hall. Whoever fails miserably has ended up "like the peasants at Chlumec" ever since. On the rise called Skalka, east of the town, a larger-than-life peasant by the sculptor Jakub Obrovský has stood since the 1930s, scythe in hand.
+
+🎁 Bonus: the Kinskýs also bred their own horses, famous for their golden coat. In 1937 Countess Lata Brandisová won the Velká pardubická, one of the hardest steeplechases in Europe, on a Kinský mare called Norma. She is still the only woman who has ever done it. The old riding hall now tells the story of the horses.`,
+      cz: `Chlumec nad Cidlinou je malé město v rovině na východ od Poděbrad, s hezkým náměstím, řekou a kopcem. Na kopci stojí jeden z nejodvážnějších zámků v Čechách. Dole u vody se zase stalo něco, po čem češtině zůstalo oblíbené rčení pro naprostý nezdar.
+
+Město se poprvé připomíná roku 1235. V roce 1611 ho získali Kinští a s přestávkami k němu patří dodnes. Hrabě František Ferdinand Kinský, nejvyšší kancléř království, si nad ním od roku 1721 dal stavět letní sídlo. Plán nakreslil Jan Blažej Santini-Aichel, stavbu vedl František Maxmilián Kaňka: vysoký kruhový sál a kolem něj tři čtvercová křídla, takže zámek vypadá skoro stejně, ať přijdete odkudkoli. Hotovo bylo v roce 1723, kdy se císař Karel VI. přijel do Prahy nechat korunovat a zastavil se i tady. Hostitel po něm nový dům pojmenoval: Karlova Koruna. V roce 1943 zámek vyhořel, za socialismu v něm Národní galerie vystavovala české baroko a v roce 1992 se vrátil Kinským. Sály jsou přístupné s průvodcem od dubna do října. Krajinářský park je otevřený celý rok a zdarma.
+
+To rčení pochází z března 1775, kdy dav sedláků, kteří žádali konec roboty, zaútočil na hraběcí kanceláře a na město. V Chlumci bylo tehdy osm vojáků. Měšťané zatarasili ulice, posily dorazily na poslední chvíli a sedláci, kteří měli sotva co víc než hole a kosy, byli zahnáni zpátky přes hráz velkého rybníka. Některé zastřelili, jiní se utopili a stovky jich zajali; mnohé zavřeli do hraběcí jízdárny. Kdo žalostně pohoří, dopadl od té doby „jak sedláci u Chlumce“. Na návrší Skalka východně od města stojí od třicátých let 20. století sedlák v nadživotní velikosti s kosou v ruce, dílo sochaře Jakuba Obrovského.
+
+🎁 Bonus: Kinští si tu chovali i vlastní koně, proslulé zlatou srstí. V roce 1937 vyhrála hraběnka Lata Brandisová Velkou pardubickou, jeden z nejtěžších dostihů v Evropě, na klisně Normě z chovu Kinských. Dodnes je jedinou ženou, které se to povedlo. O koních dnes vypráví výstava ve staré jízdárně.`,
+      zh: `齐德利纳河畔赫卢梅茨是波杰布拉迪以东平原上的一座小城，有漂亮的广场、一条河，还有一座小山。山上立着波希米亚最大胆的城堡之一；山下的水边，则出过一件事，给捷克语留下了一句形容“一败涂地”的俗话。
+
+小城最早见于1235年的记载。1611年，它归了金斯基家族，此后除了几次中断，这家人一直和这里连在一起。1721年起，王国最高首相弗朗齐谢克·费迪南德·金斯基伯爵在城边的小山上修建夏宫。扬·布拉热伊·桑蒂尼-艾歇尔画图纸，弗朗齐谢克·马克西米利安·卡尼卡负责施工：中间一座高高的圆形大厅，四周嵌进三座方形侧翼，不管从哪边走来，看到的几乎都是同一个样子。1723年城堡完工，正赶上皇帝查理六世来布拉格加冕，也到这里做了客。主人就用皇帝的名字给新居命名：卡尔洛娃科鲁纳，意思是“查理的王冠”。1943年一场大火把城堡烧得很惨；修复之后，国家美术馆在这里展出过巴洛克艺术；1992年，它回到金斯基家族手中。大厅在4月到10月间开放，由导游带领参观；城堡的风景园林全年开放，不收门票。
+
+那句俗话，要从1775年3月说起。一大群要求废除劳役的农民冲击了伯爵的办事处，又要攻进城里。当时城里只有八个士兵。市民用街垒堵住街道，援军在最后关头赶到。农民手里不过是棍棒和镰刀，被赶回了大鱼塘的堤坝上。有的中了枪，有的淹死，好几百人被抓，许多人就关在伯爵的驯马厅里。从那以后，谁要是输得一塌糊涂，捷克人就说他“下场跟赫卢梅茨的农民一样”。城东一处叫斯卡尔卡的小丘上，从1930年代起立着一尊比真人还大的农民像，手握镰刀，是雕塑家雅库布·奥布罗夫斯基的作品。
+
+🎁 彩蛋：金斯基家族还培育自己的马，以一身金色皮毛出名。1937年，拉塔·布兰迪索娃女伯爵骑着金斯基马场的母马诺尔玛，赢下了欧洲最难的障碍赛马之一：大帕尔杜比采赛。直到今天，她仍是唯一做到这件事的女骑手。如今，老驯马厅里的展览讲的就是这些马的故事。`,
+      de: `Chlumetz an der Zidlina ist eine kleine Stadt in der Ebene östlich von Podiebrad, mit einem hübschen Platz, einem Fluss und einem Hügel. Auf dem Hügel steht eines der kühnsten Schlösser Böhmens. Unten am Wasser geschah etwas, dem das Tschechische seine liebste Redensart für ein völliges Scheitern verdankt.
+
+Die Stadt wird 1235 zum ersten Mal erwähnt. 1611 kam sie an die Familie Kinsky, die seither mit Unterbrechungen dazugehört. Graf Franz Ferdinand Kinsky, Oberster Kanzler des Königreichs, ließ sich ab 1721 über der Stadt einen Sommersitz bauen. Den Plan zeichnete Johann Blasius Santini-Aichel, den Bau leitete Franz Maximilian Kaňka: ein hoher runder Saal mit drei quadratischen Flügeln, sodass das Schloss fast gleich aussieht, von welcher Seite man auch kommt. Fertig war es 1723, als Kaiser Karl VI. zur Krönung nach Prag kam und auch hier haltmachte. Der Hausherr benannte sein neues Schloss nach ihm: Karlskron. 1943 brannte es aus, später zeigte die Nationalgalerie hier böhmischen Barock, und 1992 ging es an die Kinskys zurück. Die Säle sind von April bis Oktober mit Führung zu besichtigen. Der Landschaftspark ist das ganze Jahr geöffnet und kostet nichts.
+
+Die Redensart geht auf den März 1775 zurück. Damals griff eine Menge von Bauern, die das Ende der Fronarbeit verlangten, die Kanzlei des Grafen und die Stadt an. In Chlumetz lagen damals acht Soldaten. Die Bürger verbarrikadierten die Straßen, im letzten Augenblick kam Verstärkung, und die Bauern, die kaum mehr als Stöcke und Sensen hatten, wurden über den Damm des großen Teichs zurückgetrieben. Einige wurden erschossen, andere ertranken, Hunderte wurden gefangen; viele sperrte man in die Reitschule des Grafen. Wer kläglich scheitert, dem ergeht es seither „wie den Bauern bei Chlumetz“. Auf der Anhöhe Skalka östlich der Stadt steht seit den 1930er-Jahren ein überlebensgroßer Bauer mit der Sense in der Hand, ein Werk des Bildhauers Jakub Obrovský.
+
+🎁 Bonus: Die Kinskys züchteten hier auch eigene Pferde, berühmt für ihr goldenes Fell. 1937 gewann Gräfin Lata Brandisová auf der Kinsky-Stute Norma die Velká pardubická, eines der schwersten Hindernisrennen Europas. Bis heute ist sie die einzige Frau, der das gelungen ist. Von den Pferden erzählt heute eine Ausstellung in der alten Reitschule.`,
+    },
+  },
+  // Coordinates from the user. Sources: cs.wikipedia Brána gigantů, První nádvoří
+  // Pražského hradu, I. F. Platzer (statues dated 1761-62 or 1767-70, so "1760s");
+  // J. Schaller, Beschreibung ... Prag I (1794), p. 449.
+  {
+    name: "Giants' Gate",
+    slug: 'brana-gigantu',
+    localizedNames: { cz: 'Brána gigantů', zh: '巨人门', de: 'Gigantentor' },
+    labels: ['gate', 'sculpture', 'baroque'],
+    district: 'Praha 1',
+    quarter: 'Hradčany',
+    coordinates: { lat: 50.089720525385495, lng: 14.398334191671669 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Wrestling_Titans',
+    description: {
+      en: `The front gate of Prague Castle greets its guests with two men being killed. On the left pillar a dagger is coming down, on the right one a club, and underneath, two soldiers stand perfectly still and pretend not to notice. Every state visitor walks in between them.
+
+The gate belongs to the great rebuilding of the castle under Maria Theresa. Until then a ditch ran across this spot, with a small bridge and an old armoury behind it. In the 1760s the court architect Nicolò Pacassi laid out a grand courtyard here and closed it towards the square not with a wall but with a Rococo railing, so that everyone could look in. The figures came from the workshop of the Prague sculptor Ignác František Platzer, who took his cue from the fighting giants outside the Imperial Chancellery in Vienna.
+
+Look past the fighters and the gate becomes polite. In the gilded arch over the entrance are the initials of Maria Theresa and her son Joseph II. On the pillars beside it sit the Austrian eagle and the crowned Bohemian lion, and small chubby boys play around them, quite untroubled by what is going on next door. The fighters you see are copies: Čeněk Vosmík and Antonín Procházka carved them in 1902 to replace the weathered originals.
+
+🎁 Bonus: strictly speaking the name is wrong, since the fighters are usually said to be Titans, not Giants. A description of Prague from 1794 stayed out of the argument. It says only that the two colossal statues "represent persons committing murder".`,
+      cz: `Hlavní brána Pražského hradu vítá hosty dvěma muži, které právě někdo zabíjí. Na levém pilíři dopadá dýka, na pravém kyj a dole stojí bez hnutí dva vojáci a dělají, že nic nevidí. Mezi nimi vchází na Hrad každá státní návštěva.
+
+Brána patří k velké přestavbě Hradu za Marie Terezie. Do té doby tudy vedl příkop s můstkem a za ním stála stará zbrojnice. V šedesátých letech 18. století tu dvorní architekt Nicolò Pacassi založil čestné nádvoří a k náměstí ho neuzavřel zdí, ale rokokovou mříží, aby každý viděl dovnitř. Sochy dodala dílna pražského sochaře Ignáce Františka Platzera, který se inspiroval zápasícími obry před Říšskou kanceláří ve Vídni.
+
+Když se podíváte kousek vedle zápasníků, brána zdvořile zjihne. V pozlaceném oblouku nad vchodem jsou iniciály Marie Terezie a jejího syna Josefa II. Na sousedních pilířích sedí rakouská orlice a korunovaný český lev a kolem si hrají buclatí andílci, které vůbec netrápí, co se děje vedle. Zápasníci, které vidíte, jsou kopie: roku 1902 je místo zvětralých originálů vytesali Čeněk Vosmík a Antonín Procházka.
+
+🎁 Bonus: přísně vzato je to jméno špatně, zápasníci mají být spíš titáni než giganti. Popis Prahy z roku 1794 se do sporu nepletl. Píše jen, že obě obrovské sochy „představují osoby při vraždě“.`,
+      zh: `布拉格城堡的正门，是用两个快要被打死的人来迎客的。左边柱子上，匕首正往下刺；右边柱子上，大棒正往下砸。底下两名卫兵站得笔直，假装什么也没看见。来访的各国元首，都要从他们中间走进去。
+
+这道门是玛丽亚·特蕾莎大修城堡时建的。在那之前，这里横着一道壕沟，沟上架着小桥，后面是旧军械库。18世纪60年代，宫廷建筑师帕卡西在这里辟出一个气派的庭院，朝广场的一面没有砌墙，而是装了一道洛可可式的铁栅栏，谁都可以往里看。雕像出自布拉格雕塑家普拉策尔的作坊，参照的是维也纳帝国总理府门前那几组搏斗的巨人。
+
+从打架的人身上移开目光，这道门就客气多了。入口上方的镀金拱架里，嵌着玛丽亚·特蕾莎和她儿子约瑟夫二世的名字缩写。旁边的柱子上坐着奥地利的鹰和头戴王冠的波希米亚狮子，几个胖娃娃在一旁玩耍，对隔壁的事毫不关心。今天看到的搏斗者是复制品：原作风化了，1902年由沃斯米克和普罗哈兹卡重新雕成。
+
+🎁 彩蛋：严格说来，“巨人门”这个名字叫错了，一般认为打架的是泰坦，不是巨人。1794年的一本布拉格介绍没有掺和这件事，只说这两座巨像“表现的是正在杀人的人”。`,
+      de: `Das Haupttor der Prager Burg empfängt seine Gäste mit zwei Männern, die gerade umgebracht werden. Auf dem linken Pfeiler saust ein Dolch herab, auf dem rechten eine Keule, und darunter stehen zwei Soldaten reglos da und tun, als hätten sie nichts gesehen. Zwischen ihnen hindurch geht jeder Staatsgast.
+
+Das Tor gehört zum großen Umbau der Burg unter Maria Theresia. Bis dahin verlief hier ein Graben mit einer kleinen Brücke, dahinter stand das alte Zeughaus. In den 1760er-Jahren legte der Hofarchitekt Nicolò Pacassi an dieser Stelle einen Ehrenhof an und schloss ihn zum Platz hin nicht mit einer Mauer, sondern mit einem Rokokogitter, damit jeder hineinsehen konnte. Die Figuren lieferte die Werkstatt des Prager Bildhauers Ignaz Franz Platzer, der sich an den kämpfenden Riesen vor der Reichskanzlei in Wien orientierte.
+
+Gleich neben den Kämpfern wird das Tor höflich. Im vergoldeten Bogen über dem Eingang stehen die Initialen Maria Theresias und ihres Sohnes Joseph II. Auf den Nachbarpfeilern sitzen der österreichische Adler und der gekrönte böhmische Löwe, und ringsum spielen pausbäckige Putten, die sich nicht darum kümmern, was nebenan geschieht. Die Kämpfer von heute sind Kopien: Čeněk Vosmík und Antonín Procházka schufen sie 1902 als Ersatz für die verwitterten Originale.
+
+🎁 Bonus: Streng genommen ist der Name falsch, denn die Kämpfer sollen eher Titanen als Giganten sein. Eine Beschreibung von Prag aus dem Jahr 1794 hielt sich aus dem Streit heraus. Dort heißt es nur, dass die beiden kolossalen Statuen „mordende Personen vorstellen“.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

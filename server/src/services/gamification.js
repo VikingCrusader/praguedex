@@ -749,11 +749,12 @@ const WALLENSTEIN = placesOnly([
   "wallenstein-palace", "wallenstein-garden-1783750953785", "valdstejnska-jizdarna",
   "herkulova-fontana-valdstejnska-zahrada", "artificial-stalactite-wall-1783751377817",
 ]);
-// AEIOU: the Habsburgs from Ferdinand I to Maria Theresa (Rudolf II has his
+// AEIOU: the Habsburgs from Ferdinand I to Francis I (Rudolf II has his
 // own, Cabinet of Curiosities, so the two lists don't share a place).
 const HABSBURG = placesOnly([
   "zpivajici-fontana", "queen-annes-summer-palace-1782584407663", "hvezda-game-reserve",
   "micovna-prazskeho-hradu", "new-royal-palace", "socha-marie-terezie",
+  "kranners-fountain-1782495170501",
 ]);
 const RUDOLF = placesOnly([
   "new-royal-palace", "golden-lane", "jeleni-prikop", "rudolfova-stola", "rudolfuv-rybnik",
@@ -2865,10 +2866,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Pět samohlásek, čtyři sta let, a co znamenají, neví nikdo.",
     flavor_zh: "五个字母，四百年江山，到底什么意思没人知道。",
     flavor_de: "Fünf Vokale, vierhundert Jahre, und niemand weiß, was sie bedeuten sollten.",
-    description: "Check in at the Singing Fountain in the Royal Garden, Queen Anne's Summer Palace, Hvězda Game Reserve, the Ball Game Hall of Prague Castle, the New Royal Palace and the Maria Theresa Statue.",
-    description_cz: "Přihlaste se u Zpívající fontány v Královské zahradě, v Letohrádku královny Anny, v oboře Hvězda, v Míčovně Pražského hradu, v Novém královském paláci a u Sochy Marie Terezie.",
-    description_zh: "打卡皇家花园的歌唱喷泉、安娜王后夏宫、星形猎苑、布拉格城堡球场馆、新皇宫和玛丽亚·特蕾莎雕像。",
-    description_de: "Checke an der Singenden Fontäne im Königsgarten, im Lustschloss der Königin Anna, im Wildgehege Stern, im Ballhaus der Prager Burg, im Neuen Königspalast und an der Maria-Theresia-Statue ein.",
+    description: "Check in at the Singing Fountain in the Royal Garden, Queen Anne's Summer Palace, Hvězda Game Reserve, the Ball Game Hall of Prague Castle, the New Royal Palace, the Maria Theresa Statue and Kranner's Fountain.",
+    description_cz: "Přihlaste se u Zpívající fontány v Královské zahradě, v Letohrádku královny Anny, v oboře Hvězda, v Míčovně Pražského hradu, v Novém královském paláci, u Sochy Marie Terezie a u Krannerovy kašny.",
+    description_zh: "打卡皇家花园的歌唱喷泉、安娜王后夏宫、星形猎苑、布拉格城堡球场馆、新皇宫、玛丽亚·特蕾莎雕像和克兰纳喷泉。",
+    description_de: "Checke an der Singenden Fontäne im Königsgarten, im Lustschloss der Königin Anna, im Wildgehege Stern, im Ballhaus der Prager Burg, im Neuen Königspalast, an der Maria-Theresia-Statue und am Kranner-Brunnen ein.",
     difficulty: "medium",
     check: (stats) => done(HABSBURG(stats)),
     progress: HABSBURG,

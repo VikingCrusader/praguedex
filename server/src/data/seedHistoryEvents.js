@@ -39985,6 +39985,8 @@ export const historyEvents = [
   // 1987 (fortress status ended 30 Apr 1749, mulberries in the moats, organ by
   // Gartner 1762-65); Charles Burney, The Present State of Music in Germany, vol. 2,
   // 1773, pp. 7-8 (quote 1; tour of 1772). Quote 0: to Finckenstein, 12 Aug 1759.
+  // Prague damage 1744/1757, tin coins, the ball in the wall: J. Schaller, Beschreibung
+  // der koenigl. Haupt- und Residenzstadt Prag, I (1794) 48-49, II (1795) 241, vol. on the Old Town.
   {
     "slug": "not-an-inch-1763",
     "era": "prague-under-siege",
@@ -40009,10 +40011,10 @@ export const historyEvents = [
       "de": "Nach Kolin dauerte der Krieg noch mehr als fünf Jahre. Als die Mächte endlich unterschrieben, lagen die Grenzen genau da, wo sie vorher gelegen hatten. Tische und Stühle waren geliehen."
     },
     "summary": {
-      "zh": "[[link:nobody-followed-orders-1757]]科林打赢了[[/link]]，维也纳觉得西里西亚就快回来了。1757年10月，哈迪克将军带着几千人马钻了个空子，一口气跑到柏林，占了一天，收了一大笔赎金。据说他还替女王要了一批手套，拿回来一看，全是左手的。\n\n可到了12月，卡尔亲王在西里西亚的洛伊滕又碰上了国王。他的兵差不多是对方的两倍，却一个下午就输得干干净净。女王这回总算让小叔子交出了兵权。\n\n第二年春天，国王围住了摩拉维亚的奥洛穆茨。打了快两个月，弹药不够了，他从西里西亚调来四千辆大车，一字排开有四十五公里长。这么长的队伍，想藏也藏不住。劳东将军在多马绍夫附近把它截断，国王只好撤围。直到战争结束，普军再也没有打到布拉格城下。\n\n国王真正怕的是俄国人。1759年8月，他在库讷斯多夫被俄奥联军打得几乎全军覆没，当晚写信给大臣：\n\n[[quote:0]]\n\n柏林就在眼前，赢了的两家却各有各的顾虑，转身走了。国王管这叫“勃兰登堡家族的奇迹”。1762年1月，更大的奇迹来了：一心要打垮他的俄国女皇伊丽莎白去世，继位的彼得三世偏偏是腓特烈的崇拜者，马上停战，还把占下的地方全都还了回去。\n\n少了俄国人，奥地利也打不动了。这年年底，各方派人到萨克森的胡贝图斯堡谈判。这座猎宫早被普军抢得精光，连屋顶的铜皮都拆走了。代表们只好挤在侧楼里谈，桌椅是从附近客栈借来的。\n\n1763年2月15日，和约签了。[[b]]打了将近七年，边界一寸也没动。[[/b]]西里西亚还是普鲁士的，女王[[link:the-price-of-a-province-1748]]惦记了十五年[[/link]]，这回只能认了。国王后来自己算过，各国为此一共死了八十五万多名士兵。\n\n布拉格也有自己的账要算。早在1749年，女王就取消了它的要塞地位，护城壕里种上了桑树，打算养蚕。没想到才过八年，这圈退了休的城墙又被拉出来挨了一回炮轰。\n\n从那以后，全城都在修房子。城堡的院子里添了一座新的小教堂，圣维特大教堂的管风琴也重做了，花了三年。1772年，英国人伯尼来布拉格听音乐，看见的是这样一座城：\n\n[[quote:1]]\n\n大教堂的新管风琴他也听了，说它又大又好听。\n\n签和约的那年，女王四十五岁。她打了两场大战，生了十六个孩子，父亲留下的家业保住了一大半，最想要的那个省却没能拿回来。[[b]]外面的边界动不了，她能动的，只剩下自己家里了。[[/b]]",
-      "en": "[[link:nobody-followed-orders-1757]]Kolín had been won[[/link]], and Vienna thought Silesia was as good as back. In October 1757 General Hadik slipped through a gap with a few thousand men, mostly hussars, rode all the way to Berlin, held it for a day and collected a large ransom. The story goes that he also asked for a supply of gloves for the queen, and that every one of them turned out to be for the left hand.\n\nBut in December, at Leuthen in Silesia, Prince Charles met the king again. He had nearly twice as many men, and lost everything in a single afternoon. This time the queen finally made her brother-in-law give up his command.\n\nThe next spring the king laid siege to Olomouc in Moravia. After nearly two months he was short of ammunition, and sent to Silesia for four thousand wagons, which stretched along the road for forty-five kilometres. There is no hiding a thing like that. General Laudon cut the convoy to pieces near Domašov, and the king had to give up the siege. For the rest of the war no Prussian army reached the walls of Prague again.\n\nWhat the king really feared was the Russians. In August 1759, at Kunersdorf, they and the Austrians all but wiped out his army. That night he wrote to his minister:\n\n[[quote:0]]\n\nBerlin lay open. But the two victors each had worries of their own, and turned away. The king called it \"the miracle of the House of Brandenburg\". In January 1762 came a greater one. Empress Elizabeth of Russia, who had been set on crushing him, died, and her heir, Peter III, happened to be an admirer of Frederick's. He stopped the war at once and handed back everything Russia had taken.\n\nWithout the Russians, Austria could not go on either. At the end of that year envoys met at Hubertusburg in Saxony. The Prussians had long since looted this hunting palace down to the copper on its roof. The envoys had to squeeze into a side wing, on tables and chairs borrowed from the inns nearby.\n\nThe peace was signed on 15 February 1763. [[b]]After nearly seven years of war, the borders had not moved an inch.[[/b]] Silesia was still Prussian. The queen [[link:the-price-of-a-province-1748]]had been thinking about it for fifteen years[[/link]], and now she had to let it go. By the king's own later reckoning, more than eight hundred and fifty thousand soldiers on all sides had died for this.\n\nPrague had accounts of its own to settle. Back in 1749 the queen had ended its status as a fortress, and mulberry trees were planted in the moats to feed silkworms. Only eight years later the retired walls were called up again for one more bombardment.\n\nEver since, the whole city had been under repair. A new chapel went up in the castle courtyard, and St Vitus got a new organ, which took three years. In 1772 an Englishman, Charles Burney, came to Prague to hear its music, and this is the city he saw:\n\n[[quote:1]]\n\nHe heard the new cathedral organ too, and found it very large and finely toned.\n\nThe queen was forty-five when the peace was signed. She had fought two great wars and borne sixteen children. She had kept most of what her father left her, and had not got back the one province she wanted most. [[b]]The borders would not move. All that was left to change was her own house.[[/b]]",
-      "cz": "[[link:nobody-followed-orders-1757]]U Kolína se vyhrálo[[/link]] a Vídeň už viděla Slezsko zpátky. V říjnu 1757 generál Hadik s několika tisíci mužů proklouzl mezerou, dojel až do Berlína, jeden den ho držel a vybral tučné výkupné. Prý si také vyžádal rukavice pro královnu, a když je přivezl, byly všechny na levou ruku.\n\nJenže v prosinci narazil princ Karel na krále znovu, u Leuthenu ve Slezsku. Měl skoro dvakrát tolik mužů a za jediné odpoledne přišel o všechno. Tentokrát královna svého švagra konečně přiměla, aby velení odevzdal.\n\nNa jaře oblehl král Olomouc. Po necelých dvou měsících mu docházelo střelivo a nechal si ze Slezska poslat čtyři tisíce vozů, které se táhly po silnici v délce pětačtyřiceti kilometrů. Něco takového se utajit nedá. Generál Laudon konvoj u Domašova rozprášil a král musel od obléhání upustit. Do konce války se už pruské vojsko k pražským hradbám nedostalo.\n\nDoopravdy se král bál Rusů. V srpnu 1759 mu u Kunersdorfu společně s Rakušany téměř zničili celou armádu. Ještě ten večer napsal svému ministrovi:\n\n[[quote:0]]\n\nBerlín ležel otevřený. Oba vítězové ale měli každý své starosti a odtáhli. Král tomu říkal „zázrak braniborského domu“. V lednu 1762 přišel zázrak ještě větší. Zemřela ruská carevna Alžběta, která ho chtěla stůj co stůj zničit, a její dědic Petr III. byl shodou okolností Fridrichův obdivovatel. Okamžitě zastavil boje a vrátil všechno, co Rusko obsadilo.\n\nBez Rusů už nemohlo dál ani Rakousko. Koncem roku se vyslanci sešli v saském Hubertusburgu. Lovecký zámek Prusové dávno předtím vyrabovali tak důkladně, že vzali i měď ze střechy. Vyslanci se museli vměstnat do postranního křídla a stoly i židle si půjčit z okolních hostinců.\n\nMír byl podepsán 15. února 1763. [[b]]Po téměř sedmi letech války se hranice nepohnuly ani o píď.[[/b]] Slezsko zůstalo pruské. Královna na ně [[link:the-price-of-a-province-1748]]myslela patnáct let[[/link]] a teď se ho musela vzdát. Král později sám spočítal, že za to na všech stranách zaplatilo životem přes osm set padesát tisíc vojáků.\n\nPraha měla také své účty. Už roku 1749 ji královna přestala vést jako pevnost a do hradebních příkopů se vysázely moruše, aby bylo čím krmit bource. Uplynulo jen osm let a vysloužilé hradby musely znovu do služby a pod palbu.\n\nOd té doby se opravovalo celé město. Na nádvoří Hradu přibyla nová kaple a svatý Vít dostal nové varhany, které se stavěly tři roky. Roku 1772 přijel do Prahy za hudbou Angličan Charles Burney a uviděl takovéto město:\n\n[[quote:1]]\n\nSlyšel i nové varhany v katedrále a zdály se mu velmi velké a krásně znějící.\n\nKdyž se mír podepisoval, bylo královně pětačtyřicet. Měla za sebou dvě velké války a šestnáct dětí. Většinu otcova dědictví uhájila, ale tu jedinou zemi, po které toužila nejvíc, zpátky nedostala. [[b]]S hranicemi se hnout nedalo. Zbývalo jí hnout s vlastním domem.[[/b]]",
-      "de": "[[link:nobody-followed-orders-1757]]Kolin war gewonnen[[/link]], und Wien sah Schlesien schon so gut wie zurück. Im Oktober 1757 schlüpfte General Hadik mit einigen tausend Mann durch eine Lücke, ritt bis nach Berlin, hielt die Stadt einen Tag lang besetzt und kassierte ein hohes Lösegeld. Er soll auch Handschuhe für die Königin verlangt haben, und es stellte sich heraus, dass alle für die linke Hand waren.\n\nDoch im Dezember traf Prinz Karl bei Leuthen in Schlesien wieder auf den König. Er hatte fast doppelt so viele Männer und verlor an einem einzigen Nachmittag alles. Diesmal brachte die Königin ihren Schwager endlich dazu, das Kommando abzugeben.\n\nIm nächsten Frühjahr belagerte der König Olmütz in Mähren. Nach knapp zwei Monaten ging ihm die Munition aus, und er ließ aus Schlesien viertausend Wagen kommen, die sich auf der Straße fünfundvierzig Kilometer lang hinzogen. So etwas lässt sich nicht verstecken. General Laudon zersprengte den Zug bei Domstadtl, und der König musste die Belagerung aufgeben. Bis zum Ende des Krieges kam kein preußisches Heer mehr vor die Mauern von Prag.\n\nWirklich fürchtete der König die Russen. Im August 1759 rieben sie bei Kunersdorf zusammen mit den Österreichern sein Heer fast völlig auf. Noch am selben Abend schrieb er seinem Minister:\n\n[[quote:0]]\n\nBerlin lag offen da. Doch die beiden Sieger hatten jeder ihre eigenen Sorgen und zogen ab. Der König nannte das „das Mirakel des Hauses Brandenburg“. Im Januar 1762 kam ein noch größeres. Die russische Kaiserin Elisabeth, die ihn unbedingt vernichten wollte, starb, und ihr Erbe Peter III. war ausgerechnet ein Bewunderer Friedrichs. Er stellte sofort die Kämpfe ein und gab alles zurück, was Russland besetzt hatte.\n\nOhne die Russen konnte auch Österreich nicht mehr weiter. Ende des Jahres trafen sich die Gesandten im sächsischen Hubertusburg. Die Preußen hatten das Jagdschloss längst bis auf das Kupfer vom Dach ausgeplündert. Die Gesandten mussten sich in einem Seitenflügel zusammendrängen, an Tischen und auf Stühlen, die aus den umliegenden Gasthöfen geborgt waren.\n\nAm 15. Februar 1763 wurde der Frieden unterschrieben. [[b]]Nach fast sieben Jahren Krieg hatten sich die Grenzen keinen Fußbreit bewegt.[[/b]] Schlesien blieb preußisch. Die Königin hatte [[link:the-price-of-a-province-1748]]fünfzehn Jahre lang daran gedacht[[/link]], jetzt musste sie es verloren geben. Nach der späteren Rechnung des Königs waren dafür auf allen Seiten mehr als achthundertfünfzigtausend Soldaten gestorben.\n\nAuch Prag hatte seine Rechnungen. Schon 1749 hatte die Königin den Festungsstatus der Stadt aufgehoben, und in die Gräben pflanzte man Maulbeerbäume für die Seidenraupen. Nur acht Jahre später mussten die Mauern aus dem Ruhestand zurück und noch einmal unter Beschuss.\n\nSeither wurde in der ganzen Stadt gebaut. Im Hof der Burg entstand eine neue Kapelle, und der Veitsdom bekam eine neue Orgel, an der drei Jahre gearbeitet wurde. 1772 kam der Engländer Charles Burney der Musik wegen nach Prag und sah diese Stadt:\n\n[[quote:1]]\n\nEr hörte auch die neue Orgel im Dom und fand sie sehr groß und schön im Klang.\n\nAls der Frieden unterschrieben wurde, war die Königin fünfundvierzig. Sie hatte zwei große Kriege geführt und sechzehn Kinder geboren. Das meiste vom Erbe ihres Vaters hatte sie behauptet, die eine Provinz, die sie am dringendsten wollte, bekam sie nicht zurück. [[b]]An den Grenzen war nichts zu ändern. Ändern konnte sie nur noch ihr eigenes Haus.[[/b]]"
+      "zh": "[[link:nobody-followed-orders-1757]]科林打赢了[[/link]]，维也纳觉得西里西亚就快回来了。1757年10月，哈迪克将军带着几千人马钻了个空子，一口气跑到柏林，占了一天，收了一大笔赎金。据说他还替女王要了一批手套，拿回来一看，全是左手的。\n\n可到了12月，卡尔亲王在西里西亚的洛伊滕又碰上了国王。他的兵差不多是对方的两倍，却一个下午就输得干干净净。女王这回总算让小叔子交出了兵权。\n\n第二年春天，国王围住了摩拉维亚的奥洛穆茨。打了快两个月，弹药不够了，他从西里西亚调来四千辆大车，一字排开有四十五公里长。这么长的队伍，想藏也藏不住。劳东将军在多马绍夫附近把它截断，国王只好撤围。直到战争结束，普军再也没有打到布拉格城下。\n\n国王真正怕的是俄国人。1759年8月，他在库讷斯多夫被俄奥联军打得几乎全军覆没，当晚写信给大臣：\n\n[[quote:0]]\n\n柏林就在眼前，赢了的两家却各有各的顾虑，转身走了。国王管这叫“勃兰登堡家族的奇迹”。1762年1月，更大的奇迹来了：一心要打垮他的俄国女皇伊丽莎白去世，继位的彼得三世偏偏是腓特烈的崇拜者，马上停战，还把占下的地方全都还了回去。\n\n少了俄国人，奥地利也打不动了。这年年底，各方派人到萨克森的胡贝图斯堡谈判。这座猎宫早被普军抢得精光，连屋顶的铜皮都拆走了。代表们只好挤在侧楼里谈，桌椅是从附近客栈借来的。\n\n1763年2月15日，和约签了。[[b]]打了将近七年，边界一寸也没动。[[/b]]西里西亚还是普鲁士的，女王[[link:the-price-of-a-province-1748]]惦记了十五年[[/link]]，这回只能认了。国王后来自己算过，各国为此一共死了八十五万多名士兵。\n\n布拉格也有自己的账要算。早在1749年，女王就取消了它的要塞地位，护城壕里种上了桑树，打算养蚕。没想到才过八年，这圈退了休的城墙又被拉出来挨了一回炮轰。\n\n1744年，光是新城就烧掉了一百五十栋房子。[[link:streets-without-paving-1757]]1757年围城[[/link]]更惨，[[b]]八百八十栋房子烧毁或者严重损坏，占全城的四分之一还多。[[/b]]钱也不够用了，只好拿锡来铸币，事后再换回真钱。\n\n小城有户人家，把打中自己的那颗炮弹砌进了阳台的墙里，还替房子刻了一句话：\n\n[[quote:1]]\n\n从那以后，全城都在修房子。仗还没打完，城堡的院子里就先添了一座新的小教堂。\n\n签和约的那年，女王四十五岁。她打了两场大战，生了十六个孩子，父亲留下的家业保住了一大半，最想要的那个省却没能拿回来。[[b]]外面的边界动不了，她能动的，只剩下自己家里了。[[/b]]",
+      "en": "[[link:nobody-followed-orders-1757]]Kolín had been won[[/link]], and Vienna thought Silesia was as good as back. In October 1757 General Hadik slipped through a gap with a few thousand men, mostly hussars, rode all the way to Berlin, held it for a day and collected a large ransom. The story goes that he also asked for a supply of gloves for the queen, and that every one of them turned out to be for the left hand.\n\nBut in December, at Leuthen in Silesia, Prince Charles met the king again. He had nearly twice as many men, and lost everything in a single afternoon. This time the queen finally made her brother-in-law give up his command.\n\nThe next spring the king laid siege to Olomouc in Moravia. After nearly two months he was short of ammunition, and sent to Silesia for four thousand wagons, which stretched along the road for forty-five kilometres. There is no hiding a thing like that. General Laudon cut the convoy to pieces near Domašov, and the king had to give up the siege. For the rest of the war no Prussian army reached the walls of Prague again.\n\nWhat the king really feared was the Russians. In August 1759, at Kunersdorf, they and the Austrians all but wiped out his army. That night he wrote to his minister:\n\n[[quote:0]]\n\nBerlin lay open. But the two victors each had worries of their own, and turned away. The king called it \"the miracle of the House of Brandenburg\". In January 1762 came a greater one. Empress Elizabeth of Russia, who had been set on crushing him, died, and her heir, Peter III, happened to be an admirer of Frederick's. He stopped the war at once and handed back everything Russia had taken.\n\nWithout the Russians, Austria could not go on either. At the end of that year envoys met at Hubertusburg in Saxony. The Prussians had long since looted this hunting palace down to the copper on its roof. The envoys had to squeeze into a side wing, on tables and chairs borrowed from the inns nearby.\n\nThe peace was signed on 15 February 1763. [[b]]After nearly seven years of war, the borders had not moved an inch.[[/b]] Silesia was still Prussian. The queen [[link:the-price-of-a-province-1748]]had been thinking about it for fifteen years[[/link]], and now she had to let it go. By the king's own later reckoning, more than eight hundred and fifty thousand soldiers on all sides had died for this.\n\nPrague had accounts of its own to settle. Back in 1749 the queen had ended its status as a fortress, and mulberry trees were planted in the moats to feed silkworms. Only eight years later the retired walls were called up again for one more bombardment.\n\nIn 1744 a hundred and fifty houses had burned down in the New Town alone. [[link:streets-without-paving-1757]]The siege of 1757[[/link]] was worse. [[b]]Eight hundred and eighty houses were burned out or badly damaged, more than a quarter of the city.[[/b]] Money ran short as well, so coins were struck in tin and exchanged for real ones afterwards.\n\nThe owner of one house in Malá Strana had the cannonball that hit it walled into the balcony, and let the house speak for itself:\n\n[[quote:1]]\n\nSince then the whole city had been under repair. While the war was still going on, even the castle courtyard had gained a new chapel.\n\nThe queen was forty-five when the peace was signed. She had fought two great wars and borne sixteen children. She had kept most of what her father left her, and had not got back the one province she wanted most. [[b]]The borders would not move. All that was left to change was her own house.[[/b]]",
+      "cz": "[[link:nobody-followed-orders-1757]]U Kolína se vyhrálo[[/link]] a Vídeň už viděla Slezsko zpátky. V říjnu 1757 generál Hadik s několika tisíci mužů proklouzl mezerou, dojel až do Berlína, jeden den ho držel a vybral tučné výkupné. Prý si také vyžádal rukavice pro královnu, a když je přivezl, byly všechny na levou ruku.\n\nJenže v prosinci narazil princ Karel na krále znovu, u Leuthenu ve Slezsku. Měl skoro dvakrát tolik mužů a za jediné odpoledne přišel o všechno. Tentokrát královna svého švagra konečně přiměla, aby velení odevzdal.\n\nNa jaře oblehl král Olomouc. Po necelých dvou měsících mu docházelo střelivo a nechal si ze Slezska poslat čtyři tisíce vozů, které se táhly po silnici v délce pětačtyřiceti kilometrů. Něco takového se utajit nedá. Generál Laudon konvoj u Domašova rozprášil a král musel od obléhání upustit. Do konce války se už pruské vojsko k pražským hradbám nedostalo.\n\nDoopravdy se král bál Rusů. V srpnu 1759 mu u Kunersdorfu společně s Rakušany téměř zničili celou armádu. Ještě ten večer napsal svému ministrovi:\n\n[[quote:0]]\n\nBerlín ležel otevřený. Oba vítězové ale měli každý své starosti a odtáhli. Král tomu říkal „zázrak braniborského domu“. V lednu 1762 přišel zázrak ještě větší. Zemřela ruská carevna Alžběta, která ho chtěla stůj co stůj zničit, a její dědic Petr III. byl shodou okolností Fridrichův obdivovatel. Okamžitě zastavil boje a vrátil všechno, co Rusko obsadilo.\n\nBez Rusů už nemohlo dál ani Rakousko. Koncem roku se vyslanci sešli v saském Hubertusburgu. Lovecký zámek Prusové dávno předtím vyrabovali tak důkladně, že vzali i měď ze střechy. Vyslanci se museli vměstnat do postranního křídla a stoly i židle si půjčit z okolních hostinců.\n\nMír byl podepsán 15. února 1763. [[b]]Po téměř sedmi letech války se hranice nepohnuly ani o píď.[[/b]] Slezsko zůstalo pruské. Královna na ně [[link:the-price-of-a-province-1748]]myslela patnáct let[[/link]] a teď se ho musela vzdát. Král později sám spočítal, že za to na všech stranách zaplatilo životem přes osm set padesát tisíc vojáků.\n\nPraha měla také své účty. Už roku 1749 ji královna přestala vést jako pevnost a do hradebních příkopů se vysázely moruše, aby bylo čím krmit bource. Uplynulo jen osm let a vysloužilé hradby musely znovu do služby a pod palbu.\n\nRoku 1744 vyhořelo jen na Novém Městě sto padesát domů. [[link:streets-without-paving-1757]]Obléhání roku 1757[[/link]] bylo horší. [[b]]Osm set osmdesát domů lehlo popelem nebo bylo těžce poškozeno, víc než čtvrtina města.[[/b]] Došly i peníze, a tak se razily mince z cínu a po obléhání se vyměňovaly za pravé.\n\nMajitel jednoho domu na Malé Straně dal kouli, která ho zasáhla, zazdít do pavlače a nechal promluvit dům samotný:\n\n[[quote:1]]\n\nOd té doby se opravovalo celé město. Na nádvoří Hradu dokonce ještě za války přibyla nová kaple.\n\nKdyž se mír podepisoval, bylo královně pětačtyřicet. Měla za sebou dvě velké války a šestnáct dětí. Většinu otcova dědictví uhájila, ale tu jedinou zemi, po které toužila nejvíc, zpátky nedostala. [[b]]S hranicemi se hnout nedalo. Zbývalo jí hnout s vlastním domem.[[/b]]",
+      "de": "[[link:nobody-followed-orders-1757]]Kolin war gewonnen[[/link]], und Wien sah Schlesien schon so gut wie zurück. Im Oktober 1757 schlüpfte General Hadik mit einigen tausend Mann durch eine Lücke, ritt bis nach Berlin, hielt die Stadt einen Tag lang besetzt und kassierte ein hohes Lösegeld. Er soll auch Handschuhe für die Königin verlangt haben, und es stellte sich heraus, dass alle für die linke Hand waren.\n\nDoch im Dezember traf Prinz Karl bei Leuthen in Schlesien wieder auf den König. Er hatte fast doppelt so viele Männer und verlor an einem einzigen Nachmittag alles. Diesmal brachte die Königin ihren Schwager endlich dazu, das Kommando abzugeben.\n\nIm nächsten Frühjahr belagerte der König Olmütz in Mähren. Nach knapp zwei Monaten ging ihm die Munition aus, und er ließ aus Schlesien viertausend Wagen kommen, die sich auf der Straße fünfundvierzig Kilometer lang hinzogen. So etwas lässt sich nicht verstecken. General Laudon zersprengte den Zug bei Domstadtl, und der König musste die Belagerung aufgeben. Bis zum Ende des Krieges kam kein preußisches Heer mehr vor die Mauern von Prag.\n\nWirklich fürchtete der König die Russen. Im August 1759 rieben sie bei Kunersdorf zusammen mit den Österreichern sein Heer fast völlig auf. Noch am selben Abend schrieb er seinem Minister:\n\n[[quote:0]]\n\nBerlin lag offen da. Doch die beiden Sieger hatten jeder ihre eigenen Sorgen und zogen ab. Der König nannte das „das Mirakel des Hauses Brandenburg“. Im Januar 1762 kam ein noch größeres. Die russische Kaiserin Elisabeth, die ihn unbedingt vernichten wollte, starb, und ihr Erbe Peter III. war ausgerechnet ein Bewunderer Friedrichs. Er stellte sofort die Kämpfe ein und gab alles zurück, was Russland besetzt hatte.\n\nOhne die Russen konnte auch Österreich nicht mehr weiter. Ende des Jahres trafen sich die Gesandten im sächsischen Hubertusburg. Die Preußen hatten das Jagdschloss längst bis auf das Kupfer vom Dach ausgeplündert. Die Gesandten mussten sich in einem Seitenflügel zusammendrängen, an Tischen und auf Stühlen, die aus den umliegenden Gasthöfen geborgt waren.\n\nAm 15. Februar 1763 wurde der Frieden unterschrieben. [[b]]Nach fast sieben Jahren Krieg hatten sich die Grenzen keinen Fußbreit bewegt.[[/b]] Schlesien blieb preußisch. Die Königin hatte [[link:the-price-of-a-province-1748]]fünfzehn Jahre lang daran gedacht[[/link]], jetzt musste sie es verloren geben. Nach der späteren Rechnung des Königs waren dafür auf allen Seiten mehr als achthundertfünfzigtausend Soldaten gestorben.\n\nAuch Prag hatte seine Rechnungen. Schon 1749 hatte die Königin den Festungsstatus der Stadt aufgehoben, und in die Gräben pflanzte man Maulbeerbäume für die Seidenraupen. Nur acht Jahre später mussten die Mauern aus dem Ruhestand zurück und noch einmal unter Beschuss.\n\n1744 waren allein in der Neustadt hundertfünfzig Häuser abgebrannt. [[link:streets-without-paving-1757]]Die Belagerung von 1757[[/link]] war schlimmer. [[b]]Achthundertachtzig Häuser wurden eingeäschert oder schwer beschädigt, mehr als ein Viertel der Stadt.[[/b]] Auch das Geld ging aus, also prägte man Münzen aus Zinn und tauschte sie danach gegen echte ein.\n\nAn einem Haus auf der Kleinseite ließ der Besitzer die Kugel, die es getroffen hatte, in den Altan einmauern und das Haus selbst sprechen:\n\n[[quote:1]]\n\nSeither wurde in der ganzen Stadt repariert. Im Hof der Burg war sogar noch im Krieg eine neue Kapelle entstanden.\n\nAls der Frieden unterschrieben wurde, war die Königin fünfundvierzig. Sie hatte zwei große Kriege geführt und sechzehn Kinder geboren. Das meiste vom Erbe ihres Vaters hatte sie behauptet, die eine Provinz, die sie am dringendsten wollte, bekam sie nicht zurück. [[b]]An den Grenzen war nichts zu ändern. Ändern konnte sie nur noch ihr eigenes Haus.[[/b]]"
     },
     "quotes": [
       {
@@ -40027,6 +40029,1121 @@ export const historyEvents = [
           "cz": "Fridrich II. ministru Finckensteinovi, 12. srpna 1759 (přeloženo, zkráceno)",
           "zh": "腓特烈二世致大臣芬肯施泰因，1759年8月12日（转译，有删节）",
           "de": "Friedrich II. an seinen Minister Finckenstein, 12. August 1759 (übersetzt, gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "On 31 May 1757 I was wounded by this Prussian ball.",
+          "cz": "Dne 31. května 1757 jsem byl raněn touto pruskou koulí.",
+          "zh": "1757年5月31日，我被这颗普鲁士炮弹打伤。",
+          "de": "1757 den 31. May bin ich von dieser preußischen Kugel blessiret worden."
+        },
+        "attribution": {
+          "en": "Inscription on the house At the White Skittle, recorded by Jaroslaus Schaller, 1795",
+          "cz": "Nápis na domě U Bílé kuželky, zaznamenal Jaroslav Schaller, 1795",
+          "zh": "“白球瓶之家”墙上的铭文，雅罗斯拉夫·沙勒记录，1795年",
+          "de": "Inschrift am Haus Zum weißen Kegel, aufgezeichnet von Jaroslaus Schaller, 1795"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "olomouc",
+        "relation": {
+          "en": "Held out against Frederick for nearly two months in 1758, until his supply convoy was destroyed",
+          "cz": "Roku 1758 odolávala Fridrichovi skoro dva měsíce, dokud nebyl zničen jeho zásobovací konvoj",
+          "zh": "1758年顶住了腓特烈近两个月的围攻，直到他的补给车队被打掉",
+          "de": "Hielt 1758 fast zwei Monate gegen Friedrich stand, bis sein Nachschubzug vernichtet war"
+        }
+      },
+      {
+        "slug": "marianske-hradby-rosickych",
+        "relation": {
+          "en": "Part of the ramparts retired in 1749 and shelled again in 1757",
+          "cz": "Část hradeb, které roku 1749 dosloužily a roku 1757 šly znovu pod palbu",
+          "zh": "城墙的一段，1749年“退休”，1757年又挨了炮轰",
+          "de": "Ein Stück der Wälle, 1749 ausgemustert und 1757 noch einmal beschossen"
+        }
+      },
+      {
+        "slug": "kaple-sv-krize-prazsky-hrad",
+        "relation": {
+          "en": "The new chapel in the castle's Second Courtyard, built in 1758–1763 while the war went on",
+          "cz": "Nová kaple na druhém nádvoří Hradu, postavená v letech 1758–1763 ještě za války",
+          "zh": "城堡第二庭院里的新教堂，1758至1763年间边打仗边盖起来的",
+          "de": "Die neue Kapelle im Zweiten Burghof, 1758–1763 noch während des Krieges gebaut"
+        }
+      }
+    ],
+    "images": [
+      "/history/not-an-inch-1763.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Hubertusburg, February 1763: three envoys sign the peace in a palace stripped bare, with pale patches on the walls where the pictures used to hang. The table and chairs are borrowed. The innkeeper in the doorway is waiting to have them back.",
+        "cz": "Hubertusburg, únor 1763: tři vyslanci podepisují mír ve vyrabovaném zámku, kde po obrazech zbyly na zdech jen světlé skvrny. Stůl i židle jsou půjčené. Hostinský ve dveřích čeká, až mu je vrátí.",
+        "zh": "1763年2月，胡贝图斯堡：三位使节在被搬空的猎宫里签署和约，墙上只剩下挂过画的浅色印子。桌椅都是借来的，门口的客栈老板正等着搬回去。",
+        "de": "Hubertusburg, Februar 1763: Drei Gesandte unterzeichnen den Frieden in einem leer geplünderten Schloss, an dessen Wänden nur noch helle Flecken an die Gemälde erinnern. Tisch und Stühle sind geborgt. Der Wirt in der Tür wartet darauf, sie zurückzubekommen."
+      }
+    ],
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1763",
+          "description": {
+            "en": "The Treaty of Hubertusburg on Wikipedia: the peace that ended the war between Austria, Prussia and Saxony",
+            "cz": "Hubertusburský mír na Wikipedii: smlouva, která ukončila válku mezi Rakouskem, Pruskem a Saskem (anglicky)",
+            "zh": "维基百科《胡贝图斯堡和约》：奥地利、普鲁士和萨克森靠它结束了战争（英文）",
+            "de": "Der Friede von Hubertusburg auf Wikipedia: der Vertrag, der den Krieg zwischen Österreich, Preußen und Sachsen beendete (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg"
+        }
+      ]
+    },
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Seven_Years%27_War"
+  },
+  // Sources: Anton Tantner, "Durch die böhmischen Dörfer", Historická demografie 30
+  // (2006): decree of 8 Mar 1770, the banned word "canton", 389,148 houses, Roman
+  // numerals, Litomyšl, Prof. Douzeaidans (5 Oct 1770), the officers' notes,
+  // "Reponatur"; his Gallery of House Numbers (castle = no. 1); P. Bedrníček, Náměstí,
+  // rynky a náměstíčka (2007): the forgotten Old Town Hall, no. 1 since 1805 (only
+  // source found, hence "the story goes").
+  {
+    "slug": "whats-your-number-1770",
+    "era": "age-of-absolutism",
+    "startYear": 1770.8,
+    "year": {
+      "en": "1770",
+      "cz": "1770",
+      "zh": "1770年",
+      "de": "1770"
+    },
+    "title": {
+      "en": "Numbering the Houses",
+      "cz": "Číslování domů",
+      "zh": "给房子编号",
+      "de": "Die Häuser bekommen Nummern"
+    },
+    "tone": "humorous",
+    "hookLine": {
+      "en": "For centuries a Prague house had a name and a picture over the door. Then the army came round with a pot of black paint.",
+      "cz": "Po staletí měl pražský dům jméno a obrázek nade dveřmi. Pak přišla armáda s kbelíkem černé barvy.",
+      "zh": "几百年来，布拉格的房子有名字，门上有图案，就是没有号码。直到军队提着一桶黑漆上门。",
+      "de": "Jahrhundertelang hatte ein Prager Haus einen Namen und ein Bild über der Tür. Dann kam die Armee mit einem Eimer schwarzer Farbe."
+    },
+    "summary": {
+      "en": "In October 1770 army officers and their clerks went from door to door in Prague, and over each door they left a number.\n\nUntil then most houses here had no numbers, only names. If you were looking for someone, you asked for the Three Fiddles or the Two Suns. Locals knew them all by heart. Strangers and letter carriers were left to their luck.\n\nThe man who wanted numbers was the emperor. Five years earlier the queen's husband had died suddenly, and their eldest son Joseph became emperor and his mother's co-ruler. He was twenty-four and had energy to spare, so she gave him the army to look after.\n\nTo run an army you first have to know how many men you can call up. Joseph and his generals reached for a familiar remedy, [[link:learning-from-the-enemy-1749]]copying Prussia[[/link]], where every regiment had its own district, a \"canton\", to draw its recruits from.\n\nThe Moravian estates saw through it at once: this was \"nothing other than the Prussian canton\". Vienna took the criticism seriously. [[b]]It banned the word \"canton\" and kept the system.[[/b]]\n\nBefore you can count the men, you have to count the houses. In March 1770 the queen signed the instructions herself:\n\n[[quote:0]]\n\nNumber one went to Prague Castle, and you can still see it on the Matthias Gate. The officers painted their way through the rest of the city, and the story goes that only when they had finished did anyone notice they had forgotten the Old Town Hall.\n\nOn 5 October they knocked at a house belonging to the university. A professor of history who lived there refused to be written down: he was a scholar, he said, and took orders only from the university. He did not hold out for long. Later he became the first professor in Prague to teach statistics.\n\nIn the Jewish Town they knew all this already: its houses had been numbered back in 1727, to keep count of the Jews. Now Jewish houses were listed separately again and had to carry Roman numerals. The people inside, [[link:ten-thousand-neighbours-1744]]driven out of the city[[/link]] a generation before and then let back in, already had to wear a yellow mark on their clothes. Now their houses wore one too.\n\nNot everyone waited politely at the door. One December night in Litomyšl, fourteen new numbers were smeared with muck or scratched out with an iron tool. People had understood perfectly well: once there was a number on the wall, the army knew where to knock.\n\nSince the officers were going everywhere anyway, they were told to write down whatever caught their eye. This is what they had to say about Prague:\n\n[[quote:1]]\n\nIn Moravia the peasants were even glad to see them. At last someone was asking, and they poured out their troubles about forced labour, hoping it would reach the ears of the court.\n\nBohemia turned out to have more than 389,000 houses. The grand total for all the lands reached the queen and her son early in 1773, already out of date. Their decision was a single Latin word: \"Reponatur\". File it.\n\n[[b]]The report went into a drawer. The numbers stayed on the walls.[[/b]] They have been redone since, and the Old Town Hall finally got its number one in 1805. The red plate on every Prague house today is their descendant. The fiddles and the suns are still there too, only now they have a number as well.",
+      "cz": "V říjnu 1770 chodili Prahou dům od domu důstojníci s písaři a nad každými dveřmi po nich zůstalo číslo.\n\nDo té doby tu většina domů čísla neměla, měla jen jména. Kdo někoho hledal, ptal se na Tři housličky nebo na Dvě slunce. Místní je znali zpaměti. Cizinci a poslíčci s dopisy se museli spolehnout na štěstí.\n\nČísla chtěl mít císař. Pět let předtím královně náhle zemřel manžel a jejich nejstarší syn Josef se stal císařem a matčiným spoluvladařem. Bylo mu čtyřiadvacet a měl energie na rozdávání, a tak mu matka svěřila armádu.\n\nKdo chce řídit armádu, musí nejdřív vědět, kolik mužů může povolat. Josef a jeho generálové sáhli po osvědčeném receptu: [[link:learning-from-the-enemy-1749]]opsat to od Prusů[[/link]]. Tam měl každý pluk svůj okrsek, „kanton“, odkud bral nováčky.\n\nMoravští stavové to prohlédli hned: není to prý „nic jiného než pruský kanton“. Vídeň vzala kritiku vážně. [[b]]Slovo „kanton“ zakázala a systém si nechala.[[/b]]\n\nNež se spočítají muži, musí se spočítat domy. V březnu 1770 podepsala královna pokyny osobně:\n\n[[quote:0]]\n\nJedničku dostal Pražský hrad a dodnes ji najdete na Matyášově bráně. Důstojníci pak pokračovali městem dál, a jak se vypráví, teprve když byli hotovi, si někdo všiml, že zapomněli na Staroměstskou radnici.\n\nPátého října zaklepali na dům, který patřil univerzitě. Bydlel v něm profesor historie a ten se odmítl nechat zapsat: je učenec a příkazy přijímá jen od univerzity. Dlouho nevydržel. Později se stal prvním profesorem, který v Praze přednášel statistiku.\n\nV Židovském Městě to už znali: tam domy očíslovali už roku 1727, aby měli o Židech přehled. Teď se židovské domy zase psaly zvlášť a musely nosit římské číslice. Jejich obyvatelé, o generaci dříve [[link:ten-thousand-neighbours-1744]]vyhnaní z města[[/link]] a pak zase vpuštění zpátky, už museli nosit žluté znamení na šatech. Teď ho měly i jejich domy.\n\nNe každý čekal slušně ve dveřích. Jedné prosincové noci v Litomyšli někdo čtrnáct nových čísel zamazal blátem a špínou nebo vyškrábal železem. Lidé to pochopili docela přesně: jakmile je na zdi číslo, armáda ví, kam zaklepat.\n\nA když už důstojníci stejně všude chodili, dostali za úkol zapsat, co jim padne do oka. O Praze napsali toto:\n\n[[quote:1]]\n\nNa Moravě je sedláci dokonce vítali. Konečně se někdo ptal, a tak jim vypověděli, jak je tíží robota, a doufali, že se to donese až ke dvoru.\n\nUkázalo se, že v Čechách stojí přes 389 000 domů. Celkový součet za všechny země se ke královně a jejímu synovi dostal začátkem roku 1773, a to už byl zastaralý. Rozhodli jediným latinským slovem: „Reponatur“. Založit.\n\n[[b]]Zpráva skončila v šuplíku. Čísla zůstala na zdech.[[/b]] Od té doby se přečíslovávalo a Staroměstská radnice se své jedničky dočkala až roku 1805. Červená tabulka na každém pražském domě je jejich potomek. Housličky i slunce tu jsou pořád, jen mají teď taky číslo.",
+      "zh": "1770年10月，军官带着文书走进布拉格，挨家挨户登记，每到一家，就在门上留下一个数字。\n\n在这以前，这里的房子大多没有号码，只有名字。找人得说“三把小提琴那家”，或者“两个太阳那家”。本地人都背得出来，外地人和送信的，就只能碰运气了。\n\n想要号码的是皇帝。五年前，女王的丈夫突然去世，长子约瑟夫当上了皇帝，也成了母亲的共治者。他那年二十四岁，浑身是劲，母亲就把军队交给他管。\n\n管军队，先得知道能征到多少兵。约瑟夫和将军们搬出了老办法：[[link:learning-from-the-enemy-1749]]向普鲁士学[[/link]]。在普鲁士，每个团都有一块固定的地盘，专门从那里征兵，叫“征兵区”。\n\n摩拉维亚的等级们一眼就看穿了，说这“不是别的，就是普鲁士的征兵区”。维也纳很重视这条意见，[[b]]于是下令不许再提“征兵区”这个词，制度照旧。[[/b]]\n\n要数人，先得数房子。1770年3月，女王亲自签字，规定了号码该怎么写：\n\n[[quote:0]]\n\n一号给了布拉格城堡，今天在马蒂亚斯门上还看得到。军官们一路编下去，据说等收了工才有人发现，他们把老城市政厅给忘了。\n\n10月5日，他们敲开了大学名下的一栋房子。里面住着一位历史教授，他拒绝登记，理由是自己是学者，只听大学的命令。他没能坚持多久。后来，他成了布拉格第一位教统计学的教授。\n\n犹太区的人对这一套并不陌生：早在1727年，官府为了清点犹太人，就给他们的房子编过号。这一回，犹太人的房子又要单独登记，而且只能用罗马数字。住在里面的人，二十多年前刚被[[link:ten-thousand-neighbours-1744]]赶出过城[[/link]]，后来才放回来，衣服上本来就得戴黄色标记。现在，连房子也戴上了。\n\n也不是人人都乖乖站在门口等。12月的一个夜里，利托米什尔有十四个新号码被人抹上污泥秽物，或者用铁器刮掉了。大家心里很明白：墙上有了号码，军队就知道该敲哪扇门了。\n\n军官们反正哪儿都要去，上头就让他们顺便把看到的情形写下来。关于布拉格，他们是这么写的：\n\n[[quote:1]]\n\n在摩拉维亚，农民见了他们反倒高兴。总算有人来问了，大家就把劳役有多重一五一十地说出来，盼着能传到宫里去。\n\n最后数出来，波希米亚有三十八万九千多栋房子。各地的总数到1773年初才送到女王母子面前，早就过时了。他们的批示只有一个拉丁词：“Reponatur”，归档。\n\n[[b]]报告进了抽屉，号码留在了墙上。[[/b]]后来号码重编过，老城市政厅到1805年才补上了一号。今天布拉格家家门口那块红牌子，就是它们的后代。小提琴和太阳也都还在，只不过如今也有了号码。",
+      "de": "Im Oktober 1770 gingen Offiziere mit ihren Schreibern in Prag von Haus zu Haus, und über jeder Tür blieb eine Nummer zurück.\n\nBis dahin hatten die meisten Häuser hier keine Nummern, nur Namen. Wer jemanden suchte, fragte nach den Drei Geigen oder den Zwei Sonnen. Die Einheimischen kannten sie alle auswendig. Fremde und Briefboten mussten auf ihr Glück vertrauen.\n\nDie Nummern wollte der Kaiser. Fünf Jahre zuvor war der Mann der Königin plötzlich gestorben, und der älteste Sohn Joseph wurde Kaiser und Mitregent seiner Mutter. Er war vierundzwanzig und hatte Energie im Überfluss, also überließ sie ihm die Armee.\n\nWer eine Armee führen will, muss erst einmal wissen, wie viele Männer er einziehen kann. Joseph und seine Generäle griffen zu einem bewährten Mittel: [[link:learning-from-the-enemy-1749]]von Preußen abschreiben[[/link]]. Dort hatte jedes Regiment seinen eigenen Bezirk, den „Kanton“, aus dem es seine Rekruten holte.\n\nDie mährischen Stände durchschauten das sofort: Es sei „nichts anderes als der preußische Kanton“. Wien nahm die Kritik ernst. [[b]]Es verbot das Wort „Kanton“ und behielt das System.[[/b]]\n\nBevor man die Männer zählen kann, muss man die Häuser zählen. Im März 1770 unterschrieb die Königin die Anweisung persönlich:\n\n[[quote:0]]\n\nDie Nummer eins bekam die Prager Burg, am Matthiastor ist sie heute noch zu sehen. Die Offiziere arbeiteten sich weiter durch die Stadt, und angeblich fiel erst am Ende jemandem auf, dass sie das Altstädter Rathaus vergessen hatten.\n\nAm 5. Oktober klopften sie an ein Haus, das der Universität gehörte. Dort wohnte ein Professor der Geschichte, und der weigerte sich, sich aufschreiben zu lassen: Er sei Gelehrter und nehme Befehle nur von der Universität entgegen. Lange hielt er nicht durch. Später wurde er der erste Professor, der in Prag Statistik lehrte.\n\nIn der Judenstadt kannte man das schon: Dort waren die Häuser bereits 1727 nummeriert worden, um die Juden zu erfassen. Nun wurden jüdische Häuser wieder gesondert geführt und mussten römische Ziffern tragen. Ihre Bewohner, eine Generation zuvor [[link:ten-thousand-neighbours-1744]]aus der Stadt vertrieben[[/link]] und dann wieder eingelassen, mussten schon ein gelbes Zeichen an der Kleidung tragen. Nun trugen auch ihre Häuser eines.\n\nNicht jeder wartete höflich an der Tür. In einer Dezembernacht wurden in Leitomischl vierzehn neue Nummern mit Kot beschmiert oder mit einem Eisen ausgekratzt. Die Leute hatten sehr genau verstanden: Steht erst eine Nummer an der Wand, weiß die Armee, wo sie klopfen muss.\n\nDa die Offiziere ohnehin überall hinkamen, sollten sie gleich aufschreiben, was ihnen ins Auge fiel. Über Prag berichteten sie:\n\n[[quote:1]]\n\nIn Mähren freuten sich die Bauern sogar über sie. Endlich fragte jemand, und so klagten sie über die schwere Robot, in der Hoffnung, dass es bis an den Hof dringen würde.\n\nIn Böhmen standen, wie sich zeigte, mehr als 389.000 Häuser. Die Gesamtsumme aller Länder erreichte die Königin und ihren Sohn erst Anfang 1773 und war da schon veraltet. Ihre Entscheidung bestand aus einem einzigen lateinischen Wort: „Reponatur“. Zu den Akten.\n\n[[b]]Der Bericht verschwand in der Schublade. Die Nummern blieben an den Wänden.[[/b]] Seither wurde neu nummeriert, und das Altstädter Rathaus bekam seine Eins erst 1805. Das rote Schild an jedem Prager Haus ist ihr Nachfahre. Die Geigen und die Sonnen gibt es auch noch, nur haben sie jetzt ebenfalls eine Nummer."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "[The numbers] are to be marked visibly above the house doors, throughout, simply in black paint, without any special plates being attached.",
+          "cz": "[Čísla] nechť se všude viditelně vyznačí nade dveřmi domů, a to pouze černou barvou, bez připevňování zvláštních tabulek.",
+          "zh": "（号码）不必另钉牌子，一律只用黑漆写在屋门上方显眼的地方。",
+          "de": "[Die Nummern sind] ohne Anheftung besonderer Tafeln lediglich mit schwarzer Farbe durchgehends ober der Haustüren sichtbar aufzuzeichnen."
+        },
+        "attribution": {
+          "en": "Resolution signed by Maria Theresa, 8 March 1770",
+          "cz": "Rozhodnutí podepsané Marií Terezií, 8. března 1770",
+          "zh": "玛丽亚·特蕾莎签署的决议，1770年3月8日",
+          "de": "Allerhöchste Resolution, unterzeichnet von Maria Theresia, 8. März 1770"
+        }
+      },
+      {
+        "text": {
+          "en": "The main streets are paved with stone and also kept clean … [in the side lanes] much filth is thrown together in heaps and often left lying for a long time.",
+          "cz": "Hlavní ulice jsou dlážděné kamenem a také udržované v čistotě… [v postranních uličkách] se spousta odpadků hází na hromady a často se nechává dlouho ležet.",
+          "zh": "主要街道铺了石板，也保持得干净……（小巷里）却有许多秽物堆成一堆一堆，常常放很久也没人管。",
+          "de": "Die Hauptgassen [sind] mit Steinen gepflastert und auch rein gehalten … [in den Seitengässeln wird] vieler Unrat auf Haufen zusammengeworfen und öfters lange Zeit erliegen gelassen."
+        },
+        "attribution": {
+          "en": "Report of the Court War Council to Maria Theresa, from its officers' notes, 8 July 1771",
+          "cz": "Zpráva dvorské válečné rady Marii Terezii podle poznámek důstojníků, 8. července 1771",
+          "zh": "宫廷战争委员会根据军官见闻呈给玛丽亚·特蕾莎的报告，1771年7月8日",
+          "de": "Vortrag des Hofkriegsrats an Maria Theresia nach den Anmerkungen seiner Offiziere, 8. Juli 1771"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "dum-u-tri-houslicek",
+        "relation": {
+          "en": "Known by its three violins long before it had a number",
+          "cz": "Podle tří housliček ho znali dávno předtím, než dostal číslo",
+          "zh": "早在有号码以前，大家就靠三把小提琴认它",
+          "de": "An seinen drei Geigen kannte man es, lange bevor es eine Nummer hatte"
+        }
+      },
+      {
+        "slug": "dum-u-dvou-sluncu",
+        "relation": {
+          "en": "Another address from the time before numbers",
+          "cz": "Další adresa z doby před čísly",
+          "zh": "没有门牌号的年代，这就是地址",
+          "de": "Noch eine Adresse aus der Zeit vor den Nummern"
+        }
+      },
+      {
+        "slug": "matyasova-brana",
+        "relation": {
+          "en": "Carries the number one of Prague Castle",
+          "cz": "Nese jedničku Pražského hradu",
+          "zh": "布拉格城堡的“一号”就在这座门上",
+          "de": "Trägt die Nummer eins der Prager Burg"
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "Said to have been forgotten in 1770; number one since 1805",
+          "cz": "Roku 1770 na ni prý zapomněli, jedničku má od roku 1805",
+          "zh": "据说1770年被漏掉，1805年才补上一号",
+          "de": "1770 angeblich vergessen, seit 1805 die Nummer eins"
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "Home of the university whose professor refused to be counted",
+          "cz": "Sídlo univerzity, jejíž profesor se odmítl nechat sečíst",
+          "zh": "那位拒绝登记的教授，就在这所大学任教",
+          "de": "Sitz der Universität, deren Professor sich nicht zählen lassen wollte"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1770",
+          "description": {
+            "en": "Gallery of House Numbers: old painted numbers from the Habsburg lands, collected by the historian Anton Tantner",
+            "cz": "Galerie domovních čísel: stará malovaná čísla z habsburských zemí, sebral historik Anton Tantner (anglicky)",
+            "zh": "“门牌号画廊”：历史学家安东·坦特纳收集的哈布斯堡各地老门牌（英文）",
+            "de": "Galerie der Hausnummern: alte aufgemalte Nummern aus den habsburgischen Ländern, gesammelt vom Historiker Anton Tantner (auf Englisch)"
+          },
+          "url": "https://homepage.univie.ac.at/anton.tantner/housenumbers/exhibition.html"
+        }
+      ]
+    },
+    "images": [
+      "/history/whats-your-number-1770.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Lesser Town, October 1770: an officer paints a number under the three violins while his clerk holds the paint and the register. The two suns next door watch the brush, the letter carrier is delighted, and on the right a professor refuses to be written down.",
+        "cz": "Malá Strana, říjen 1770: důstojník maluje číslo pod tři housličky a písař mu drží barvu a soupis. Dvě slunce odvedle pokukují po štětci, listonoš má radost a vpravo se profesor odmítá nechat zapsat.",
+        "zh": "1770年10月，小城：军官在三把小提琴下面刷号码，文书提着漆桶、捧着登记簿。隔壁的两个太阳斜眼盯着刷子，送信的乐坏了，右边那位教授则堵在门口，说什么也不肯登记。",
+        "de": "Kleinseite, Oktober 1770: Ein Offizier malt eine Nummer unter die drei Geigen, sein Schreiber hält Farbe und Verzeichnis. Die zwei Sonnen nebenan schielen nach dem Pinsel, der Briefträger freut sich, und rechts weigert sich ein Professor, sich aufschreiben zu lassen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/House_numbering"
+  },
+  // Sources: Kant, Was ist Aufklärung? (de.wikisource, original text); en.wikipedia
+  // "Encyclopédie" and "Voltaire" (Potsdam 1750, Frankfurt 1753); de.wikipedia "Gerard
+  // van Swieten" (his notes on the books); Deutsche Nationalbibliothek, censorship
+  // exhibition (the Vienna catalogue banned in 1777); cs/de.wikipedia "Karl Heinrich
+  // Seibt", cs.wikipedia "Královská česká společnost nauk" (learned society from 1769).
+  {
+    "slug": "what-was-the-enlightenment-1770",
+    "era": "age-of-absolutism",
+    "cardType": "background",
+    "startYear": 1770.81,
+    "year": {
+      "en": "17th–18th century",
+      "cz": "17.–18. století",
+      "zh": "17–18世纪",
+      "de": "17.–18. Jahrhundert"
+    },
+    "title": {
+      "en": "What Was the Enlightenment?",
+      "cz": "Co bylo osvícenství?",
+      "zh": "什么是启蒙运动？",
+      "de": "Was war die Aufklärung?"
+    },
+    "tone": "humorous",
+    "hookLine": {
+      "en": "The idea was that people should think for themselves. Kings were all in favour, up to a point.",
+      "cz": "Šlo o to, aby lidé mysleli vlastní hlavou. Králové byli pro, tedy do určité míry.",
+      "zh": "启蒙运动主张，人要用自己的脑子想问题。国王们都很赞成，只是赞成得有限度。",
+      "de": "Die Idee war, dass die Menschen selbst denken sollten. Die Könige waren sehr dafür, bis zu einem gewissen Punkt."
+    },
+    "summary": {
+      "en": "In 1783 a Berlin magazine complained that everyone was talking about enlightenment and nobody had said what it was. The next year Immanuel Kant, a professor in Königsberg, sent in his answer:\n\n[[quote:0]]\n\nIn plain words: don't wait to be told what to think, whether by a priest, a king or a very old book.\n\nThe mood had been building since the 17th century. Newton had shown that the same few laws move a planet and a falling apple. So people began to wonder: if the heavens run on rules that anyone can check, why not life on earth? Surely laws, taxes, schools and prisons could make sense too.\n\nIn Paris, Diderot and his friends set out to put all human knowledge into one work, the Encyclopédie. It came to twenty-eight volumes and explained everything from the soul to the making of pins. In 1759 the government withdrew its permission. The work went on in secret, protected by, among others, the minister in charge of censorship.\n\nKings read these authors too. Reason promised fuller treasuries and better officials, and what king would say no to that? [[link:how-prussia-rose-1740]]Prussia's[[/link]] Frederick wrote to Voltaire for years and in 1750 brought him to Potsdam. Three years later they had fallen out, and on his way home Voltaire was held in Frankfurt for weeks because he still had a book of the king's poems.\n\nKant summed up his own king's attitude in a single sentence:\n\n[[quote:1]]\n\n[[b]]That is enlightened absolutism in a nutshell: everything is to be done according to reason, and the ruler decides what is reasonable.[[/b]]\n\nMaria Theresa was devout and did not care for philosophers. But she had nothing against what was useful in them. She took censorship away from the Jesuits and gave it to a commission under her own doctor, Gerard van Swieten, who read the books himself and noted beside some of them: \"nothing bad, but nothing useful either\".\n\nThe commission printed a list of forbidden books. It made such interesting reading that in 1777 the list itself was put among the forbidden books.\n\nIn Prague, forty years earlier, soldiers had carted off [[link:twelve-wagons-of-books-1729]]Count Sporck's library[[/link]]. Now a professor named Seibt was lecturing at the university in German instead of Latin, and around 1770 a few friends began meeting to talk about minerals, mathematics and the history of their own country. [[b]]Books still had to go to the censor. The difference was that the censor had started to enjoy them.[[/b]]",
+      "cz": "Roku 1783 si jeden berlínský časopis postěžoval, že o osvícenství mluví každý, ale nikdo ještě neřekl, co to je. O rok později poslal odpověď Immanuel Kant, profesor z Královce:\n\n[[quote:0]]\n\nJednoduše řečeno: nečekejte, až vám někdo řekne, co si máte myslet, ať je to kněz, král, nebo hodně stará kniha.\n\nSchylovalo se k tomu už od 17. století. Newton ukázal, že planetou i padajícím jablkem hýbe stejných pár zákonů. A tak si lidé začali říkat: když nebe běží podle pravidel, která si každý může ověřit, proč ne život na zemi? Vždyť i zákony, daně, školy a vězení by mohly dávat smysl.\n\nV Paříži se Diderot s přáteli pustil do díla, které mělo obsáhnout všechno lidské vědění, do Encyklopedie. Nakonec měla osmadvacet svazků a vysvětlovala všechno od duše až po výrobu špendlíků. Roku 1759 jí vláda odebrala povolení. Pracovalo se dál potají a ochrannou ruku nad tím držel mimo jiné ministr, který měl na starosti cenzuru.\n\nTyhle autory četli i králové. Rozum sliboval plnější pokladnu a lepší úředníky, a který král by to odmítl? [[link:how-prussia-rose-1740]]Pruský[[/link]] Fridrich si s Voltairem léta dopisoval a roku 1750 ho přivedl do Postupimi. Za tři roky byli rozhádaní a Voltaira na cestě domů týdny drželi ve Frankfurtu, protože měl u sebe ještě knížku královských básní.\n\nPostoj svého krále shrnul Kant jedinou větou:\n\n[[quote:1]]\n\n[[b]]To je osvícenský absolutismus v kostce: všechno se má dělat podle rozumu a o tom, co je rozumné, rozhoduje panovník.[[/b]]\n\nMarie Terezie byla zbožná a filozofy neměla v lásce. Proti tomu, co na nich bylo užitečné, ale nic nenamítala. Cenzuru vzala jezuitům a svěřila ji komisi, kterou vedl její osobní lékař Gerard van Swieten. Ten knihy sám četl a k některým si poznamenal: „nic špatného, ale ani nic užitečného“.\n\nKomise vydávala seznam zakázaných knih. Bylo to tak zajímavé čtení, že roku 1777 se mezi zakázanými knihami ocitl i ten seznam.\n\nV Praze odvezli vojáci o čtyřicet let dříve [[link:twelve-wagons-of-books-1729]]knihovnu hraběte Šporka[[/link]]. Teď na univerzitě přednášel profesor Seibt německy místo latinsky a kolem roku 1770 se začalo scházet pár přátel, aby si povídali o nerostech, matematice a dějinách vlastní země. [[b]]Knihy musely k cenzorovi dál. Jen ho mezitím začaly bavit.[[/b]]",
+      "zh": "1783年，柏林一份杂志抱怨说，人人都在谈启蒙，却没人说清楚什么是启蒙。第二年，柯尼斯堡的教授康德寄来了他的回答：\n\n[[quote:0]]\n\n说白了就是：该怎么想，别等人来告诉你，不管那个人是神父、是国王，还是一本很老的书。\n\n这股风气从17世纪就开始酝酿了。牛顿证明，行星怎么转、苹果怎么落，靠的是同样几条定律。于是有人琢磨：天上的事有规律，谁都可以去验证，那人间的事呢？法律、税收、学校、监狱，总也该讲讲道理吧。\n\n在巴黎，狄德罗和朋友们动手编《百科全书》，要把人类的知识全装进去。最后一共编了二十八卷，从灵魂是什么一直讲到别针怎么做。1759年，朝廷收回了出版许可，他们就转到地下接着编。暗中护着他们的人里，就有主管审查的那位大臣。\n\n国王们也读这些人的书。讲理性，国库会更满，官员会更能干，哪个国王会不要呢？[[link:how-prussia-rose-1740]]普鲁士[[/link]]的腓特烈跟伏尔泰通了多年的信，1750年把他请到了波茨坦。三年后两人闹翻，伏尔泰回家路上在法兰克福被扣了几个星期，因为他手里还有一本国王写的诗。\n\n对自己这位国王的态度，康德用一句话就概括了：\n\n[[quote:1]]\n\n[[b]]这就是“开明专制”：凡事都要讲道理，至于什么才算有道理，由君主说了算。[[/b]]\n\n玛丽亚·特蕾莎很虔诚，不喜欢哲学家，但对他们有用的那一部分，她并不反对。她把审查书籍的权力从耶稣会士手里拿走，交给一个委员会，由自己的御医范斯维滕主持。这位医生亲自读书，还在有的书旁边批注：“没什么坏处，也没什么用处”。\n\n委员会印了一份禁书目录。这份目录读起来实在太有意思了，1777年，它自己也成了禁书。\n\n在布拉格，四十年前，士兵拉走了[[link:twelve-wagons-of-books-1729]]施波克伯爵的藏书[[/link]]。如今，一位叫赛布特的教授在大学里讲课，不用拉丁语，改用德语了；1770年前后，几个朋友开始定期聚会，聊矿石，聊数学，聊自己国家的历史。[[b]]书还是得送审，只不过审书的人，自己也读出了兴致。[[/b]]",
+      "de": "1783 beklagte sich eine Berliner Zeitschrift, alle Welt rede von Aufklärung, aber niemand habe gesagt, was das sei. Im Jahr darauf schickte Immanuel Kant, Professor in Königsberg, seine Antwort:\n\n[[quote:0]]\n\nEinfach gesagt: Warte nicht, bis dir jemand sagt, was du denken sollst, sei es ein Priester, ein König oder ein sehr altes Buch.\n\nAngebahnt hatte sich das schon seit dem 17. Jahrhundert. Newton hatte gezeigt, dass dieselben paar Gesetze einen Planeten und einen fallenden Apfel bewegen. Also begann man sich zu fragen: Wenn der Himmel nach Regeln läuft, die jeder nachprüfen kann, warum dann nicht auch das Leben auf der Erde? Gesetze, Steuern, Schulen und Gefängnisse könnten doch ebenfalls vernünftig sein.\n\nIn Paris machten sich Diderot und seine Freunde daran, das gesamte Wissen der Menschheit in ein Werk zu packen, die Encyclopédie. Am Ende waren es achtundzwanzig Bände, und sie erklärten alles von der Seele bis zur Herstellung von Stecknadeln. 1759 entzog die Regierung die Erlaubnis. Man arbeitete heimlich weiter, beschützt unter anderem von dem Minister, der für die Zensur zuständig war.\n\nAuch Könige lasen diese Autoren. Die Vernunft versprach vollere Kassen und bessere Beamte, und welcher König sagt da nein? [[link:how-prussia-rose-1740]]Preußens[[/link]] Friedrich schrieb sich jahrelang mit Voltaire und holte ihn 1750 nach Potsdam. Drei Jahre später waren sie zerstritten, und auf der Heimreise wurde Voltaire in Frankfurt wochenlang festgehalten, weil er noch ein Buch mit Gedichten des Königs bei sich hatte.\n\nDie Haltung seines Königs fasste Kant in einem einzigen Satz zusammen:\n\n[[quote:1]]\n\n[[b]]Das ist der aufgeklärte Absolutismus in Kurzfassung: Alles soll nach der Vernunft gehen, und was vernünftig ist, entscheidet der Herrscher.[[/b]]\n\nMaria Theresia war fromm und mochte die Philosophen nicht. Gegen das Nützliche an ihnen hatte sie aber nichts einzuwenden. Sie nahm den Jesuiten die Zensur weg und übertrug sie einer Kommission unter ihrem Leibarzt Gerard van Swieten, der die Bücher selbst las und zu manchen notierte: „nichts Schlechtes, aber auch nichts Nützliches“.\n\nDie Kommission druckte ein Verzeichnis der verbotenen Bücher. Es war eine so anregende Lektüre, dass 1777 auch das Verzeichnis selbst verboten wurde.\n\nIn Prag hatten Soldaten vierzig Jahre zuvor die [[link:twelve-wagons-of-books-1729]]Bibliothek des Grafen Sporck[[/link]] abtransportiert. Nun hielt an der Universität ein Professor namens Seibt seine Vorlesungen auf Deutsch statt auf Latein, und um 1770 begannen sich ein paar Freunde zu treffen, um über Mineralien, Mathematik und die Geschichte des eigenen Landes zu reden. [[b]]Bücher mussten weiterhin zum Zensor. Nur hatte der inzwischen Gefallen an ihnen gefunden.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Enlightenment is man's emergence from his self-imposed immaturity … Have the courage to use your own understanding! That is the motto of enlightenment.",
+          "cz": "Osvícenství je vykročení člověka z jeho nesvéprávnosti, kterou si sám zavinil… Měj odvahu používat vlastní rozum! To je tedy heslo osvícenství.",
+          "zh": "启蒙，就是人走出由自己造成的不成熟状态……要有勇气运用你自己的理智！这就是启蒙的口号。",
+          "de": "Aufklärung ist der Ausgang des Menschen aus seiner selbst verschuldeten Unmündigkeit … Habe Mut, dich deines eigenen Verstandes zu bedienen! ist also der Wahlspruch der Aufklärung."
+        },
+        "attribution": {
+          "en": "Immanuel Kant, What Is Enlightenment?, 1784",
+          "cz": "Immanuel Kant, Co je osvícenství?, 1784",
+          "zh": "康德《什么是启蒙？》，1784年",
+          "de": "Immanuel Kant, Was ist Aufklärung?, 1784"
+        }
+      },
+      {
+        "text": {
+          "en": "Argue as much as you like, and about whatever you like, but obey!",
+          "cz": "Uvažujte, kolik chcete a o čem chcete, ale poslouchejte!",
+          "zh": "你们爱怎么议论就怎么议论，爱议论什么就议论什么，但是要服从！",
+          "de": "Räsoniert, so viel ihr wollt, und worüber ihr wollt; aber gehorcht!"
+        },
+        "attribution": {
+          "en": "The words Kant gives to \"one single lord in the world\", 1784",
+          "cz": "Slova, která Kant připisuje „jedinému pánu na světě“, 1784",
+          "zh": "康德笔下“世上唯一一位君主”的话，1784年",
+          "de": "Worte, die Kant dem „einzigen Herrn in der Welt“ zuschreibt, 1784"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "images": [],
+    "imageCaptions": [],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Age_of_Enlightenment"
+  },
+  // Sources: Brázdil/Valášek/Luterbacher/Macková, Die Hungerjahre 1770-1772, ÖZG 12
+  // (2001) (weather, prices, flour carts from 3 June 1771, Joseph in Prague 24 Oct);
+  // L. Steinbachová, Historická demografie 25 (2001) (290,387 dead in the Prague
+  // archdiocese 1771-72 against 56,695 in 1769, population down 10.2 %); Jeník and
+  // Vavák after A. Škrabalová, cestyrodu.cz; Burney 1773, vol. 2, pp. 2-3; the 1858
+  // mural by Karel Svoboda: cs.wikipedia "Hladomory v českých zemích".
+  {
+    "slug": "a-hundred-carts-of-flour-1771",
+    "era": "age-of-absolutism",
+    "startYear": 1771.5,
+    "year": {
+      "en": "1770–1772",
+      "cz": "1770–1772",
+      "zh": "1770年－1772年",
+      "de": "1770–1772"
+    },
+    "title": {
+      "en": "A Hundred Carts of Flour",
+      "cz": "Sto vozů mouky",
+      "zh": "每天一百车面粉",
+      "de": "Hundert Wagen Mehl"
+    },
+    "tone": "serious",
+    "hookLine": {
+      "en": "The state had just learned how many people lived in Bohemia. Then the harvest failed, twice.",
+      "cz": "Stát se právě dozvěděl, kolik lidí v Čechách žije. Pak přišla neúroda, a hned dvakrát.",
+      "zh": "官府刚刚数清波希米亚有多少人，庄稼就歉收了，而且一连两年。",
+      "de": "Der Staat hatte gerade erfahren, wie viele Menschen in Böhmen lebten. Dann fiel die Ernte aus, zweimal hintereinander."
+    },
+    "summary": {
+      "en": "The officers who went round [[link:whats-your-number-1770]]numbering the houses[[/link]] had come to count people. What they saw was how poorly those people lived. In their reports they warned that things in Bohemia had been getting worse ever since the war.\n\nThe harvest had already failed by the time they knocked on the first doors. In March 1770 deep snow buried the winter corn, then for seven weeks there was no rain, and when it was time to reap, it would not stop.\n\nThe next year was no kinder. In Prague the observers at the Klementinum noted eleven degrees of frost at the end of March, seventeen days of rain in June and sixteen in August. Grain was cut green and dried in ovens.\n\nIn Kolín rye cost more than four times what it had two years before. The authorities set a maximum price, and grain vanished from the markets. Whoever still had some could sell it across the border for more.\n\nJan Jeník of Bratřice, a country nobleman who was a boy at the time, remembered:\n\n[[quote:0]]\n\nPrague grew no grain of its own. Officials searched the barns around the city, and it was not enough. From 3 June 1771 a hundred carts a day set out from Vienna for Bohemia, loaded with flour. The court also paid for road building, so that the hungry could earn their bread, as they had four centuries earlier on the [[link:the-wall-that-wasnt-about-hunger-1360]]Hunger Wall[[/link]].\n\nIn October Joseph went to see for himself, and on the 24th he reached Prague. [[b]]He reported that even where there was grain, people could not have bought it: they had no money left.[[/b]] A painting in Queen Anne's Summer Palace shows him in a Prague hospital, among the sick.\n\nAfter the hunger came fever, most likely typhus. In September 1772 the English musician Charles Burney drove through Bohemia on his way to Prague. For days he found nothing but bread, water and a pint of milk.\n\n[[quote:1]]\n\nIn the parishes of the Prague archdiocese the priests counted 290,000 dead in two years, well over twice as many as usual. [[b]]About one person in ten was gone.[[/b]]\n\nSomething did change in the kitchen. The village magistrate František Vavák wrote that people had laughed at potatoes and called them food for pigs. Now they planted them.\n\nThose who survived were in debt, and many landlords made up their losses by demanding more forced labour.\n\nEarly in 1773 the great count of the population was at last laid before the queen, and it was already out of date. [[b]]Many of the people in it were no longer there to be counted.[[/b]]",
+      "cz": "Důstojníci, kteří obcházeli zemi a [[link:whats-your-number-1770]]číslovali domy[[/link]], přišli počítat lidi. Uviděli přitom, jak bídně ti lidé žijí. Ve svých zprávách varovali, že se Čechám od války vede čím dál hůř.\n\nKdyž klepali na první dveře, bylo už po špatné sklizni. V březnu 1770 zavalil ozim vysoký sníh, potom sedm týdnů nepršelo, a když přišel čas žní, pršet nepřestávalo.\n\nDalší rok nebyl o nic milosrdnější. V Praze zapsali pozorovatelé v Klementinu koncem března jedenáct stupňů mrazu, v červnu sedmnáct deštivých dní a v srpnu šestnáct. Obilí se sklízelo zelené a sušilo v pecích.\n\nV Kolíně stálo žito víc než čtyřikrát tolik co o dva roky dříve. Úřady stanovily nejvyšší cenu a obilí z trhů zmizelo. Kdo ještě nějaké měl, prodal ho dráž za hranicemi.\n\nJan Jeník z Bratřic, venkovský šlechtic, který byl tehdy ještě chlapec, vzpomínal:\n\n[[quote:0]]\n\nPraha si vlastní obilí nevypěstovala. Úředníci prohledávali stodoly v okolí, ale nestačilo to. Od 3. června 1771 vyjíždělo z Vídně do Čech denně sto vozů s moukou. Dvůr platil také stavbu silnic, aby si hladoví mohli na chleba vydělat, jako kdysi před čtyřmi sty lety na [[link:the-wall-that-wasnt-about-hunger-1360]]Hladové zdi[[/link]].\n\nV říjnu se Josef vypravil podívat osobně a čtyřiadvacátého dorazil do Prahy. [[b]]Hlásil, že i kde by obilí bylo, lidé by si ho koupit nemohli: neměli už peníze.[[/b]] Malba v letohrádku královny Anny ho ukazuje v pražské nemocnici mezi nemocnými.\n\nPo hladu přišla horečka, nejspíš skvrnitý tyfus. V září 1772 projížděl Čechami do Prahy anglický hudebník Charles Burney. Celé dny nesehnal nic než chléb, vodu a pintu mléka.\n\n[[quote:1]]\n\nVe farnostech pražské arcidiecéze napočítali kněží za dva roky 290 000 mrtvých, víc než dvojnásobek obvyklého počtu. [[b]]Zmizel zhruba každý desátý člověk.[[/b]]\n\nV kuchyni se přece jen něco změnilo. Rychtář František Vavák napsal, že se lidé bramborám smáli a říkali jim svinská strava. Teď je sázeli.\n\nKdo přežil, byl zadlužený a mnohé vrchnosti si ztráty nahrazovaly tím, že žádaly víc roboty.\n\nZačátkem roku 1773 konečně předložili královně velké sčítání obyvatel, a to už bylo zastaralé. [[b]]Mnozí z těch, které v něm spočítali, tu už nebyli.[[/b]]",
+      "zh": "给[[link:whats-your-number-1770]]房子编号[[/link]]的军官，本来是去数人的。人数清了，他们也看见了这些人过得有多苦。他们在报告里提醒说，打完仗以后，波希米亚的日子一年不如一年。\n\n他们敲开第一扇门的时候，庄稼已经歉收了。1770年3月，大雪埋住了越冬的麦田；接着七个星期没下雨；到了该收割的时候，雨又下个不停。\n\n第二年也没有好转。在布拉格，克莱门特学院的观测者记下：3月底零下十一度，6月有十七天下雨，8月有十六天。麦子还青着就割下来，放进炉子里烘干。\n\n在科林，黑麦的价钱涨到了两年前的四倍多。官府规定了最高价，粮食就从市场上消失了。谁手里还有粮，运过边境能卖得更贵。\n\n扬·耶尼克是一位乡下贵族，那时还是个孩子。他后来回忆：\n\n[[quote:0]]\n\n布拉格自己不种粮。官员们搜遍了城外的谷仓，还是不够。从1771年6月3日起，维也纳每天发出一百辆大车，装着面粉开往波希米亚。宫廷还出钱修路，让挨饿的人靠干活换口饭吃，就像四百年前修[[link:the-wall-that-wasnt-about-hunger-1360]]饥饿之墙[[/link]]那样。\n\n10月，约瑟夫亲自去看，24日到了布拉格。[[b]]他报告说，就算有粮，老百姓也买不起，他们手里已经没有钱了。[[/b]]安娜王后夏宫里有一幅壁画，画的就是他在布拉格的医院里探望病人。\n\n饥饿之后是热病，多半是斑疹伤寒。1772年9月，英国音乐家查尔斯·伯尼坐车穿过波希米亚前往布拉格，一连几天，除了面包、水和一品脱牛奶，什么也买不到。\n\n[[quote:1]]\n\n布拉格大主教区的神父们统计，两年里死了二十九万人，是平常的两倍还多。[[b]]大约每十个人里，就少了一个。[[/b]]\n\n厨房里倒是有了一点变化。村长弗朗蒂舍克·瓦瓦克写道，大家从前笑话土豆，说那是喂猪的。现在，他们自己也种上了。\n\n活下来的人欠了一身债，不少领主为了补上亏空，又加重了劳役。\n\n1773年初，那份人口总数终于送到了女王面前，可它已经过时了。[[b]]数进去的人，有许多已经不在了。[[/b]]",
+      "de": "Die Offiziere, die von Ort zu Ort zogen und [[link:whats-your-number-1770]]Häuser nummerierten[[/link]], waren gekommen, um Menschen zu zählen. Dabei sahen sie, wie elend diese Menschen lebten. In ihren Berichten warnten sie, dass es Böhmen seit dem Krieg von Jahr zu Jahr schlechter ging.\n\nAls sie an die ersten Türen klopften, war die Ernte schon missraten. Im März 1770 begrub tiefer Schnee die Wintersaat, dann fiel sieben Wochen lang kein Regen, und als es Zeit zum Mähen war, hörte er nicht mehr auf.\n\nDas nächste Jahr war nicht gnädiger. In Prag notierten die Beobachter im Klementinum Ende März elf Grad Frost, im Juni siebzehn Regentage und im August sechzehn. Das Getreide wurde grün geschnitten und in Öfen getrocknet.\n\nIn Kolin kostete Roggen mehr als viermal so viel wie zwei Jahre zuvor. Die Behörden setzten einen Höchstpreis fest, und das Getreide verschwand von den Märkten. Wer noch welches hatte, konnte es jenseits der Grenze teurer verkaufen.\n\nJan Jeník von Bratřice, ein Landadliger, der damals noch ein Junge war, erinnerte sich:\n\n[[quote:0]]\n\nPrag baute kein eigenes Getreide an. Beamte durchsuchten die Scheunen im Umland, doch es reichte nicht. Vom 3. Juni 1771 an verließen täglich hundert Wagen mit Mehl Wien in Richtung Böhmen. Der Hof bezahlte auch Straßenbauten, damit sich die Hungernden ihr Brot verdienen konnten, wie vierhundert Jahre zuvor an der [[link:the-wall-that-wasnt-about-hunger-1360]]Hungermauer[[/link]].\n\nIm Oktober fuhr Joseph selbst hin, um sich ein Bild zu machen, und am 24. kam er in Prag an. [[b]]Er berichtete, selbst wo es Getreide gebe, könnten die Leute es nicht kaufen: Sie hatten kein Geld mehr.[[/b]] Ein Wandbild im Lustschloss der Königin Anna zeigt ihn in einem Prager Spital unter den Kranken.\n\nAuf den Hunger folgte das Fieber, höchstwahrscheinlich Flecktyphus. Im September 1772 fuhr der englische Musiker Charles Burney durch Böhmen nach Prag. Tagelang fand er nichts als Brot, Wasser und ein Pint Milch.\n\n[[quote:1]]\n\nIn den Pfarreien der Prager Erzdiözese zählten die Priester in zwei Jahren 290.000 Tote, mehr als doppelt so viele wie sonst. [[b]]Etwa jeder zehnte Mensch fehlte.[[/b]]\n\nIn der Küche änderte sich immerhin etwas. Der Dorfrichter František Vavák schrieb, die Leute hätten über Kartoffeln gelacht und sie Schweinefraß genannt. Jetzt pflanzten sie sie.\n\nWer überlebt hatte, war verschuldet, und viele Grundherren glichen ihre Verluste aus, indem sie mehr Robot verlangten.\n\nAnfang 1773 wurde der Königin endlich die große Volkszählung vorgelegt, und sie war schon veraltet. [[b]]Viele von denen, die darin gezählt waren, gab es nicht mehr.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "In the villages, especially in the mountains, they baked very foul cakes of bran instead of bread, and for want even of that all kinds of grass had to be eaten … the cemeteries had to be made wider and longer.",
+          "cz": "Na vesnicích, zvláště v horách, na místo chleba velmi nechutné placky z votrub [se] pekly, a z nedostatku toho i rozličná tráva … musela se za pokrm požívati … musely [se] hřbitovy v širokosti a v dýlce přidělávat.",
+          "zh": "村子里，尤其是山里，人们不吃面包，烤的是难以下咽的麸皮饼，连麸皮也没有的时候，就只能拿各种野草当饭……墓地不得不加宽，又加长。",
+          "de": "In den Dörfern, besonders im Gebirge, buk man statt Brot sehr widerliche Fladen aus Kleie, und wo auch die fehlte, musste man allerlei Gras als Speise essen … die Friedhöfe mussten in der Breite und in der Länge erweitert werden."
+        },
+        "attribution": {
+          "en": "Jan Jeník of Bratřice, memoirs, on the year 1771",
+          "cz": "Jan Jeník z Bratřic, paměti, o roce 1771",
+          "zh": "扬·耶尼克回忆录，记1771年",
+          "de": "Jan Jeník von Bratřice, Erinnerungen, über das Jahr 1771"
+        }
+      },
+      {
+        "text": {
+          "en": "The half-starved people, just recovered from malignant fevers, little less contagious than the plague, occasioned by bad food, and by no food at all, offered to view the most melancholy spectacles I ever beheld.",
+          "cz": "Napůl vyhladovělí lidé, kteří se sotva zotavili ze zhoubných horeček, jen o málo méně nakažlivých než mor a způsobených špatnou stravou, ba vůbec žádnou, skýtali nejsmutnější pohled, jaký jsem kdy viděl.",
+          "zh": "那些饿得半死的人，恶性热病刚好，那病的传染性不比瘟疫轻多少，起因就是吃得太坏，或者根本没有东西吃。那是我这辈子见过的最凄惨的景象。",
+          "de": "Die halb verhungerten Menschen, eben erst von bösartigen Fiebern genesen, die kaum weniger ansteckend waren als die Pest und von schlechter Nahrung oder gar keiner herrührten, boten den traurigsten Anblick, den ich je gesehen habe."
+        },
+        "attribution": {
+          "en": "Charles Burney, on the road through Bohemia, 1772",
+          "cz": "Charles Burney na cestě Čechami, 1772",
+          "zh": "查尔斯·伯尼，穿越波希米亚途中，1772年",
+          "de": "Charles Burney, unterwegs durch Böhmen, 1772"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "astronomicka-vez-klementina",
+        "relation": {
+          "en": "The weather of the famine years was noted down at the Klementinum",
+          "cz": "V Klementinu se zapisovalo počasí hladových let",
+          "zh": "饥荒年间的天气，就是在克莱门特学院记下来的",
+          "de": "Im Klementinum wurde das Wetter der Hungerjahre aufgezeichnet"
+        }
+      },
+      {
+        "slug": "kolin",
+        "relation": {
+          "en": "Rye rose to more than four times its price here",
+          "cz": "Žito tu podražilo na více než čtyřnásobek",
+          "zh": "这里的黑麦涨到了原来的四倍多",
+          "de": "Hier stieg der Roggenpreis auf mehr als das Vierfache"
+        }
+      },
+      {
+        "slug": "hunger-wall-1782410203381",
+        "relation": {
+          "en": "Paid work in an earlier famine, four centuries before",
+          "cz": "Placená práce za dávnějšího hladu, o čtyři století dříve",
+          "zh": "四百年前的另一场饥荒里，穷人在这里干活换饭吃",
+          "de": "Bezahlte Arbeit in einer früheren Hungersnot, vier Jahrhunderte zuvor"
+        }
+      },
+      {
+        "slug": "queen-annes-summer-palace-1782584407663",
+        "relation": {
+          "en": "A 19th-century mural shows Joseph II in a Prague hospital in 1771",
+          "cz": "Nástěnná malba z 19. století ukazuje Josefa II. roku 1771 v pražské nemocnici",
+          "zh": "里面的19世纪壁画，画着约瑟夫二世1771年探访布拉格医院",
+          "de": "Ein Wandbild aus dem 19. Jahrhundert zeigt Joseph II. 1771 in einem Prager Spital"
+        }
+      }
+    ],
+    "images": [
+      "/history/a-hundred-carts-of-flour-1771.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Early summer 1771, on a road near Prague: a long line of flour carts passes through the rain. On the left the grain is rotting in the flooded fields. On the right people stand and watch the sacks go by, and a boy holds an empty bowl.",
+        "cz": "Začátek léta 1771, cesta nedaleko Prahy: deštěm projíždí dlouhá řada vozů s moukou. Vlevo na zatopených polích hnije obilí. Vpravo stojí lidé a dívají se, jak je pytle míjejí, a chlapec drží prázdnou misku.",
+        "zh": "1771年初夏，布拉格附近的路上：一长列运面粉的大车在雨中驶过。左边，麦子烂在被水淹了的地里。右边，人们站在路旁，看着一袋袋面粉从眼前经过，一个男孩捧着空碗。",
+        "de": "Frühsommer 1771, auf einer Straße bei Prag: Eine lange Reihe von Mehlwagen zieht durch den Regen. Links verfault das Getreide auf den überschwemmten Feldern. Rechts stehen Menschen und sehen zu, wie die Säcke vorüberfahren, und ein Junge hält eine leere Schüssel."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Famines_in_the_Czech_lands"
+  },
+  // Sources: Arneth, Geschichte Maria Theresias 9, pp. 567-569 (letter to Enzenberg,
+  // condition on the property); brief: jesuitportal.bc.edu; I. Čornejová after Czech
+  // Radio, Toulky 564 (250 Jesuits, Nostitz commission, six million); library: Acta
+  // Musei Nationalis Pragae, Hist. litt. 66 (2021), p. 40; Dobrovský letter: cs.wikipedia;
+  // legend of the mason: epochaplus.cz.
+  {
+    "slug": "class-dismissed-1773",
+    "era": "age-of-absolutism",
+    "startYear": 1773.7,
+    "year": {
+      "en": "1773",
+      "cz": "1773",
+      "zh": "1773年",
+      "de": "1773"
+    },
+    "title": {
+      "en": "Class Dismissed",
+      "cz": "Konec vyučování",
+      "zh": "耶稣会下课了",
+      "de": "Der Unterricht ist aus"
+    },
+    "hookLine": {
+      "en": "The pope closes the Jesuits down, the queen weeps for them, and then she sends someone to count the silver.",
+      "cz": "Papež jezuity zruší, královna je opláče a pak pošle někoho spočítat stříbro.",
+      "zh": "教皇解散了耶稣会，女王为他们伤心了一场，然后派人去清点家当。",
+      "de": "Der Papst löst die Jesuiten auf, die Königin weint ihnen nach, und dann schickt sie jemanden, der das Silber zählt."
+    },
+    "summary": {
+      "en": "In 1556 [[link:twelve-new-faces-1556]]twelve Jesuits[[/link]] walked into Prague. By 1773 about two hundred and fifty of them lived in the Klementinum alone. They taught theology and philosophy at the university, ran a printing press and an observatory, and most of the country's grammar schools were theirs as well.\n\nThe trouble came from elsewhere. The kings of Portugal, France and Spain had already thrown the order out, because it had grown too rich and stood too close to power. Now they pressed the pope to finish the job.\n\nOn 21 July 1773 Clement XIV signed:\n\n[[quote:0]]\n\nHe also forbade the clergy to discuss the reasons, or even to mention the matter.\n\nProtestant Prussia and Orthodox Russia never published the brief, so Jesuits could go on teaching there. The Jesuits had once [[link:who-were-the-jesuits-1556]]sworn obedience to the pope[[/link]]. [[b]]Now the order survived only where the pope had no say.[[/b]]\n\nMaria Theresa had been brought up by Jesuits. She did not stand in the pope's way, but she had one condition: their property was hers to deal with. In October she wrote to a friend:\n\n[[quote:1]]\n\nThe same letter goes straight on to the accounts. In Vienna, it turned out, the fathers had been selling medicines, wine, chocolate and even ready-made clothes. People were talking of forty million sent abroad.\n\nIn Prague a commission under Count Nostitz took stock of everything. The professed house in the Lesser Town went to the provincial court, the college in the New Town to the army. What the Jesuits had owned in Bohemia was valued at some six million gulden, and it went into a fund for schools. [[b]]The money still paid for teaching. Only now the state was the headmaster.[[/b]]\n\nSix million seemed suspiciously little to some people. According to legend, a mason was driven blindfolded to a cellar one night to wall up a room full of chests. He never found the place again, and neither has anyone else.\n\nThe treasure that can be proved stood on the shelves: more than fifteen thousand books. From 1776 carts brought in the libraries of the other Jesuit houses, and in 1777 the Klementinum became a public library.\n\nThe fathers took off their black habits and became ordinary priests, or lived on a small pension. Some simply went on teaching, because there was nobody to replace them. The astronomer Joseph Stepling kept his chair and his observatory.\n\nIn Brno the novices were sent home. One of them, Josef Dobrovský, was twenty and had joined only the year before. He later explained why:\n\n[[quote:2]]\n\nIndia was off. He went back to Prague and took up languages instead.",
+      "cz": "Roku 1556 vešlo do Prahy [[link:twelve-new-faces-1556]]dvanáct jezuitů[[/link]]. V roce 1773 jich jen v Klementinu žilo asi dvě stě padesát. Na univerzitě učili teologii a filozofii, měli tiskárnu a hvězdárnu a patřila jim i většina gymnázií v zemi.\n\nPotíže přišly odjinud. Králové Portugalska, Francie a Španělska už řád vyhnali, protože příliš zbohatl a měl příliš blízko k moci. Teď tlačili na papeže, aby věc dokončil.\n\n21. července 1773 Klement XIV. podepsal:\n\n[[quote:0]]\n\nDuchovním také zakázal o důvodech debatovat, ba o celé věci vůbec mluvit.\n\nProtestantské Prusko a pravoslavné Rusko breve nikdy nevyhlásily, a tak tam jezuité mohli učit dál. Členové řádu kdysi [[link:who-were-the-jesuits-1556]]přísahali poslušnost papeži[[/link]]. [[b]]Teď řád přežíval jen tam, kde papež neměl slovo.[[/b]]\n\nMarii Terezii jezuité vychovali. Papeži nebránila, měla ale jednu podmínku: o jejich majetku rozhodne ona. V říjnu psala přítelkyni:\n\n[[quote:1]]\n\nTentýž dopis pak přechází rovnou k účtům. Ukázalo se, že ve Vídni otcové prodávali léky, víno, čokoládu, a dokonce i hotové šaty. Mluvilo se o čtyřiceti milionech poslaných do ciziny.\n\nV Praze všechno sepisovala komise vedená hrabětem Nosticem. Malostranský profesní dům dostal zemský soud, novoměstskou kolej armáda. Majetek jezuitů v Čechách se odhadoval asi na šest milionů zlatých a připadl fondu na školy. [[b]]Peníze dál platily výuku. Jen ředitelem byl teď stát.[[/b]]\n\nNěkomu se zdálo šest milionů podezřele málo. Podle pověsti odvezli jedné noci zedníka se zavázanýma očima do sklepa, aby zazdil místnost plnou truhel. To místo už nikdy nenašel a nikdo jiný také ne.\n\nPoklad, který se doložit dá, stál v regálech: přes patnáct tisíc knih. Od roku 1776 přivážely vozy i knihovny ostatních jezuitských domů a roku 1777 se z Klementina stala veřejná knihovna.\n\nOtcové svlékli černé kleriky řádu a stali se obyčejnými kněžími, nebo žili z malé penze. Někteří prostě učili dál, protože je neměl kdo nahradit. Astronomovi Josefu Steplingovi zůstala profesura i hvězdárna.\n\nV Brně poslali domů novice. Jednomu z nich, Josefu Dobrovskému, bylo dvacet a vstoupil teprve rok předtím. Později vysvětlil proč:\n\n[[quote:2]]\n\nZ Indie sešlo. Vrátil se do Prahy a dal se místo toho na jazyky.",
+      "zh": "1556年，[[link:twelve-new-faces-1556]]十二个耶稣会士[[/link]]走进了布拉格。到了1773年，光是克莱门特学院里，就住着大约二百五十个。大学的神学和哲学归他们教，印刷所和天文台归他们管，全国的文理中学，大半也是他们开的。\n\n麻烦是从别处来的。葡萄牙、法国和西班牙的国王嫌这个修会太有钱，又离权力太近，早就把他们赶出了国门。现在，他们催着教皇把事情做绝。\n\n1773年7月21日，教皇克莱门特十四世签了字：\n\n[[quote:0]]\n\n他还不许神职人员议论原因，连提都不许提。\n\n信新教的普鲁士和信东正教的俄国，都没有公布这道敕令，耶稣会士在那里还能接着教书。耶稣会士当初[[link:who-were-the-jesuits-1556]]发过誓要服从教皇[[/link]]。[[b]]如今，只有在教皇说了不算的地方，这个修会才活得下去。[[/b]]\n\n玛丽亚·特蕾莎是耶稣会士教大的。她没有拦着教皇，只提了一个条件：他们的财产，得由她来处置。10月，她给一位女友写信：\n\n[[quote:1]]\n\n同一封信，接下来就开始算账了。原来在维也纳，神父们一直在卖药、卖酒、卖巧克力，连成衣都卖。外面还传说，他们往国外转走了四千万。\n\n在布拉格，诺斯蒂茨伯爵带着委员会，把家当一件件登记造册。小城的宣誓会院给了地方法院，新城的学院给了军队。耶稣会在波希米亚的财产，估价大约六百万古尔登，全部划进了一笔办学的基金。[[b]]钱还是花在教书上，只不过校长换成了国家。[[/b]]\n\n有人觉得，六百万也太少了吧。传说有天夜里，一个泥瓦匠被蒙上眼睛，用马车拉进一间地窖，砌墙封住了满屋子的箱子。后来他再也没找到那个地方，别人也没找到。\n\n真正有据可查的宝藏，都摆在书架上：一万五千多册书。从1776年起，其他耶稣会院的藏书也一车车运来；1777年，克莱门特学院成了公共图书馆。\n\n神父们脱下黑袍，有的改当普通神父，有的靠一点津贴过日子。还有些人照旧上课，因为实在找不到人来顶替。天文学家斯特普林就保住了他的教席和天文台。\n\n在布尔诺，见习修士都被打发回家。其中有个叫约瑟夫·多布罗夫斯基的，二十岁，一年前才刚入会。他后来解释过自己为什么要当耶稣会士：\n\n[[quote:2]]\n\n印度是去不成了。他回到布拉格，改学语言去了。",
+      "de": "1556 kamen [[link:twelve-new-faces-1556]]zwölf Jesuiten[[/link]] nach Prag. 1773 lebten allein im Klementinum rund zweihundertfünfzig. Sie lehrten an der Universität Theologie und Philosophie, betrieben eine Druckerei und eine Sternwarte, und auch die meisten Gymnasien des Landes gehörten ihnen.\n\nDer Ärger kam von anderswo. Die Könige von Portugal, Frankreich und Spanien hatten den Orden schon hinausgeworfen, weil er zu reich geworden war und der Macht zu nahe stand. Nun drängten sie den Papst, die Sache zu Ende zu bringen.\n\nAm 21. Juli 1773 unterschrieb Clemens XIV.:\n\n[[quote:0]]\n\nDen Geistlichen verbot er außerdem, über die Gründe zu streiten oder die Sache auch nur zu erwähnen.\n\nDas protestantische Preußen und das orthodoxe Russland machten das Breve nie bekannt, und so konnten Jesuiten dort weiter unterrichten. Die Jesuiten hatten einst [[link:who-were-the-jesuits-1556]]dem Papst Gehorsam geschworen[[/link]]. [[b]]Jetzt überlebte der Orden nur noch dort, wo der Papst nichts zu sagen hatte.[[/b]]\n\nMaria Theresia war von Jesuiten erzogen worden. Sie stellte sich dem Papst nicht in den Weg, hatte aber eine Bedingung: Über das Vermögen entschied sie. Im Oktober schrieb sie an eine Freundin:\n\n[[quote:1]]\n\nDerselbe Brief geht gleich zur Abrechnung über. In Wien, so stellte sich heraus, hatten die Patres Arzneien, Wein, Schokolade und sogar fertige Kleider verkauft. Man redete von vierzig Millionen, die ins Ausland gegangen seien.\n\nIn Prag nahm eine Kommission unter Graf Nostitz alles auf. Das Professhaus auf der Kleinseite bekam das Landgericht, das Kolleg in der Neustadt die Armee. Der Besitz der Jesuiten in Böhmen wurde auf etwa sechs Millionen Gulden geschätzt und floss in einen Fonds für Schulen. [[b]]Das Geld bezahlte weiterhin den Unterricht. Nur war der Direktor jetzt der Staat.[[/b]]\n\nManchen kamen sechs Millionen verdächtig wenig vor. Der Sage nach fuhr man eines Nachts einen Maurer mit verbundenen Augen in einen Keller, wo er einen Raum voller Truhen zumauern sollte. Er fand die Stelle nie wieder, und auch sonst niemand.\n\nDer Schatz, der sich belegen lässt, stand in den Regalen: über fünfzehntausend Bücher. Ab 1776 brachten Wagen auch die Bibliotheken der anderen Jesuitenhäuser, und 1777 wurde das Klementinum zur öffentlichen Bibliothek.\n\nDie Patres legten das schwarze Ordenskleid ab und wurden gewöhnliche Priester oder lebten von einer kleinen Pension. Manche unterrichteten einfach weiter, weil niemand da war, der sie ersetzen konnte. Der Astronom Joseph Stepling behielt seinen Lehrstuhl und seine Sternwarte.\n\nIn Brünn schickte man die Novizen nach Hause. Einer von ihnen, Josef Dobrovský, war zwanzig und erst im Jahr zuvor eingetreten. Später erklärte er, warum:\n\n[[quote:2]]\n\nAus Indien wurde nichts. Er ging zurück nach Prag und wandte sich stattdessen den Sprachen zu."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "We extinguish and suppress the said Society; we take away and abolish each and every one of its offices, services and administrations, its houses, schools, colleges and places of every kind.",
+          "cz": "Jmenované Tovaryšstvo zrušujeme a potlačujeme; odstraňujeme všecky jeho povinnosti, služby a správy, domy, školy, koleje a místa jakákoli.",
+          "zh": "朕取消并解散该会，废除其一切职务、事工与管理机构，及其所有会院、学校、学院和一切处所。",
+          "de": "Wir heben die genannte Gesellschaft auf und unterdrücken sie; wir beseitigen alle ihre Ämter, Dienste und Verwaltungen, ihre Häuser, Schulen, Kollegien und Orte jeder Art."
+        },
+        "attribution": {
+          "en": "Clement XIV, brief Dominus ac Redemptor, 1773",
+          "cz": "Klement XIV., breve Dominus ac Redemptor, 1773",
+          "zh": "克莱门特十四世，《主与救世主》敕令，1773年",
+          "de": "Clemens XIV., Breve Dominus ac Redemptor, 1773"
+        }
+      },
+      {
+        "text": {
+          "en": "As for the Jesuits, I am desolate and in despair. All my life I have loved and esteemed them, and have seen nothing but what was edifying in them. But I have left the whole matter to a commission.",
+          "cz": "Kvůli jezuitům jsem bezútěšná a zoufalá. Celý život jsem je měla ráda a vážila si jich a neviděla jsem od nich nic než vzdělavatelné věci. Celé řízení jsem však přenechala komisi.",
+          "zh": "为了耶稣会士，我伤心欲绝。我一辈子爱戴他们、敬重他们，在他们身上看到的全是好榜样。不过这件事，我已经整个交给一个委员会去办了。",
+          "de": "Wegen der Jesuiten bin ich trostlos und verzweifelt. Mein ganzes Leben habe ich sie geliebt und geschätzt und nur Erbauliches an ihnen gesehen. Aber ich habe die ganze Leitung einer Kommission überlassen."
+        },
+        "attribution": {
+          "en": "Maria Theresa to Countess Enzenberg, 16 October 1773",
+          "cz": "Marie Terezie hraběnce Enzenbergové, 16. října 1773",
+          "zh": "玛丽亚·特蕾莎致恩岑贝格伯爵夫人，1773年10月16日",
+          "de": "Maria Theresia an Gräfin Enzenberg, 16. Oktober 1773"
+        }
+      },
+      {
+        "text": {
+          "en": "At that time I wanted to go to India as a missionary, and I became a Jesuit in order to see the new world.",
+          "cz": "Tehdy jsem měl chuť jet do Indie jako misionář a jezuitou jsem se stal proto, abych viděl nový svět.",
+          "zh": "那时候我想去印度传教。我当耶稣会士，就是为了去看看新世界。",
+          "de": "Damals hatte ich Lust, als Missionar nach Indien zu gehen, und Jesuit wurde ich, um die neue Welt zu sehen."
+        },
+        "attribution": {
+          "en": "Josef Dobrovský, letter to Jerzy Samuel Bandtkie",
+          "cz": "Josef Dobrovský v dopise Jerzymu Samuelu Bandtkiemu",
+          "zh": "约瑟夫·多布罗夫斯基致班特凯的信",
+          "de": "Josef Dobrovský, Brief an Jerzy Samuel Bandtkie"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The Jesuit college that became a public library",
+          "cz": "Jezuitská kolej, z níž se stala veřejná knihovna",
+          "zh": "从耶稣会学院变成了公共图书馆",
+          "de": "Das Jesuitenkolleg, aus dem eine öffentliche Bibliothek wurde"
+        }
+      },
+      {
+        "slug": "profesni-dum",
+        "relation": {
+          "en": "The professed house, handed to the provincial court",
+          "cz": "Profesní dům, který dostal zemský soud",
+          "zh": "小城的宣誓会院，后来给了地方法院",
+          "de": "Das Professhaus, das an das Landgericht ging"
+        }
+      },
+      {
+        "slug": "jezuitska-kolej-karlovo-namesti",
+        "relation": {
+          "en": "The New Town college, handed to the army",
+          "cz": "Novoměstská kolej, kterou převzala armáda",
+          "zh": "新城的学院，后来给了军队",
+          "de": "Das Neustädter Kolleg, das an die Armee ging"
+        }
+      },
+      {
+        "slug": "astronomicka-vez-klementina",
+        "relation": {
+          "en": "Stepling kept his observatory here",
+          "cz": "Tady Steplingovi zůstala hvězdárna",
+          "zh": "斯特普林保住的天文台就在这里",
+          "de": "Hier behielt Stepling seine Sternwarte"
+        }
+      }
+    ],
+    "images": [
+      "/history/class-dismissed-1773.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Autumn 1773, the library of the Klementinum, with a little imagination: the fathers leave with their bundles while an official writes down every bottle and his clerk checks the chocolate. The old astronomer is not going anywhere, and on the right a novice shows where he had meant to go: India.",
+        "cz": "Podzim 1773, knihovna Klementina, s trochou fantazie: otcové odcházejí s uzlíky, úředník zapisuje každou láhev a jeho písař kontroluje čokoládu. Starý astronom se nehne z místa a vpravo ukazuje novic, kam měl namířeno: do Indie.",
+        "zh": "1773年秋，克莱门特学院图书馆，画里添了些想象：神父们背着包袱往外走，官员把酒一瓶瓶记进清单，文书正在“查验”巧克力。老天文学家抱着望远镜，哪儿也不去；右边的见习修士指着地球仪，那是他本来要去的地方：印度。",
+        "de": "Herbst 1773, die Bibliothek des Klementinums, mit etwas Fantasie: Die Patres gehen mit ihren Bündeln, ein Beamter schreibt jede Flasche auf, und sein Schreiber prüft die Schokolade. Der alte Astronom rührt sich nicht vom Fleck, und rechts zeigt ein Novize, wohin er eigentlich wollte: nach Indien."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1753",
+          "description": {
+            "en": "Josef Dobrovský on Wikipedia: the novice who never got to India",
+            "cz": "Josef Dobrovský na Wikipedii: novic, který se do Indie nedostal",
+            "zh": "维基百科：约瑟夫·多布罗夫斯基，没去成印度的那个见习修士",
+            "de": "Josef Dobrovský auf Wikipedia: der Novize, der nie nach Indien kam"
+          },
+          "url": "https://en.wikipedia.org/wiki/Josef_Dobrovsk%C3%BD"
+        }
+      ]
+    }
+  },
+  // Sources: Allgemeine Schulordnung, Vienna 1774 (digital.wienbibliothek.at 1945942),
+  // sections 10, 12, 16, 21; history of the Czech School Inspectorate, csicr.cz
+  // HISTORIE120_23/26/27 (Felbiger, normal school 15 Nov 1775, 1,000 schools / 30,000
+  // pupils c. 1775, 2,534 / 177,000 in 1790, certificate of 1776); clanky.rvp.cz 827
+  // (retired soldiers, teaching in Czech); printing house: cs.wikipedia Klementinum.
+  {
+    "slug": "off-to-school-1774",
+    "era": "age-of-absolutism",
+    "startYear": 1774.93,
+    "year": {
+      "en": "1774",
+      "cz": "1774",
+      "zh": "1774年",
+      "de": "1774"
+    },
+    "title": {
+      "en": "Off to School, All of You",
+      "cz": "Všichni do školy",
+      "zh": "都给我上学去",
+      "de": "Alle in die Schule"
+    },
+    "hookLine": {
+      "en": "Boys and girls, rich and poor, town and village: the queen wants everyone at a desk. The schoolmasters have to give up the pub.",
+      "cz": "Chlapci i dívky, bohatí i chudí, město i vesnice: královna chce mít v lavici všechny. Učitelé se musí vzdát hospody.",
+      "zh": "男孩女孩，穷的富的，城里乡下，女王要他们统统坐到课桌前。至于老师，得先从酒馆里出来。",
+      "de": "Jungen und Mädchen, Reiche und Arme, Stadt und Dorf: Die Königin will alle auf der Schulbank sehen. Die Schulmeister müssen dafür das Wirtshaus aufgeben."
+    },
+    "summary": {
+      "en": "The [[link:class-dismissed-1773]]Jesuits were gone[[/link]]. They left behind a fund for schools and a good many empty desks at the front of the class. Who was to teach now, and whom?\n\nTowns had long had schools; the one by the Týn Church went back to the 14th century. In the villages it was a matter of luck. The master was often a retired soldier whose qualifications were a loud voice and a heavy hand.\n\nMaria Theresa once again [[link:learning-from-the-enemy-1749]]learned from the enemy[[/link]]. This time she borrowed not an idea but a man: Johann Ignaz Felbiger, an abbot from Silesia, the province she had lost to Prussia. Frederick let him go. Felbiger arrived in May 1774, and on 6 December the General School Ordinance was signed:\n\n[[quote:0]]\n\nIt had thought of nearly everything. The little ones came in summer, because in winter the roads were bad and most of them had no warm clothes. The older ones came in winter, because the rest of the year they were needed on the farm. At harvest time everyone had three weeks off.\n\nTwice a day the master called the roll: a stroke for present, a dot for late, a blank for absent. He was to keep a register of ages too, since parents, the ordinance notes, were always glad to find an excuse.\n\nThe masters had rules of their own. Anyone who could live on his pay was no longer allowed to keep a pub. And then:\n\n[[quote:1]]\n\nIn Bohemia, where the village schoolmaster was often the best fiddler for miles around, that one hurt.\n\nOn 15 November 1775 Prague got its normal school, in a former Jesuit building in the Lesser Town. There was nothing ordinary about it: \"normal\" meant that it set the norm for the whole country. Behind it stood Ferdinand Kindermann, a priest who had turned the parish school in little Kaplice into a model. Village teachers came to him for a three-month course and left with a certificate. One from 1776 still survives in Prague's museum of education. The old Jesuit press in the Klementinum now worked for the normal school.\n\nThe state was not looking for scholars. Everyone was to learn what suited his station: reading, writing, sums and religion. [[b]]If you nail decrees to every door, somebody has to be able to read them.[[/b]]\n\nThe ordinance spoke only of \"German schools\". In Czech villages the teaching went on in Czech all the same, and a Czech primer came out in 1775. The next year brought an order to add German.\n\nAround 1775 Bohemia had about a thousand village schools with thirty thousand pupils. By 1790 there were more than two and a half thousand, with a hundred and seventy-seven thousand.\n\nMore than a century earlier an exile from these lands, [[link:comenius-last-years-1656]]Comenius[[/link]], had already written that all children belonged in school, boys and girls, rich and poor. He wanted them to become better people. The queen wanted useful subjects. [[b]]The alphabet was the same for both, and what people would read once they knew it was something no decree could settle.[[/b]]",
+      "cz": "[[link:class-dismissed-1773]]Jezuité byli pryč[[/link]]. Zůstal po nich fond na školy a spousta prázdných kateder. Kdo měl teď učit, a koho?\n\nVe městech školy dávno byly; ta u Týnského chrámu sahala až do 14. století. Na vesnici to byla věc štěstí. Učitelem býval vysloužilý voják a jeho kvalifikací byl silný hlas a pádná ruka.\n\nMarie Terezie se znovu [[link:learning-from-the-enemy-1749]]učila od nepřítele[[/link]]. Tentokrát si nevypůjčila nápad, ale člověka: Johanna Ignaze Felbigera, opata ze Slezska, ze země, o kterou ji připravilo Prusko. Fridrich ho pustil. Felbiger přijel v květnu 1774 a 6. prosince byl podepsán Všeobecný školní řád:\n\n[[quote:0]]\n\nMyslel skoro na všechno. Malé děti chodily v létě, protože v zimě byly špatné cesty a většina z nich neměla teplé šaty. Větší chodily v zimě, protože po zbytek roku je potřebovalo hospodářství. O žních měli všichni tři týdny volno.\n\nDvakrát denně učitel vyvolával jména: čárka za přítomného, tečka za opozdilce, prázdné místo za chybějícího. Měl vést i seznam s věkem dětí, protože rodiče, jak řád poznamenává, vždycky rádi najdou nějakou výmluvu.\n\nPravidla dostali i učitelé. Kdo se ze svého platu uživil, nesměl už provozovat hospodu. A ještě něco:\n\n[[quote:1]]\n\nV Čechách, kde byl vesnický učitel často nejlepším muzikantem široko daleko, tohle zabolelo.\n\n15. listopadu 1775 dostala Praha normální školu, v bývalé jezuitské budově na Malé Straně. Obyčejná nebyla: „normální“ znamenalo, že je normou pro celou zemi. Stál za ní Ferdinand Kindermann, kněz, který z farní školy v malé Kaplici udělal vzor. Vesničtí učitelé k němu přicházeli na tříměsíční kurz a odcházeli s vysvědčením. Jedno z roku 1776 se dodnes dochovalo v pražském pedagogickém muzeu. Stará jezuitská tiskárna v Klementinu teď pracovala pro normální školu.\n\nStát nehledal učence. Každý se měl naučit to, co odpovídalo jeho stavu: číst, psát, počítat a náboženství. [[b]]Když přibíjíte nařízení na každé dveře, někdo je musí umět přečíst.[[/b]]\n\nŘád mluvil jen o „německých školách“. V českých vesnicích se přesto dál učilo česky a roku 1775 vyšel český slabikář. O rok později přišlo nařízení přidat němčinu.\n\nKolem roku 1775 bylo v Čechách asi tisíc vesnických škol s třiceti tisíci žáky. V roce 1790 jich bylo přes dva a půl tisíce a žáků sto sedmdesát sedm tisíc.\n\nVíc než o sto let dřív napsal vyhnanec z těchto zemí, [[link:comenius-last-years-1656]]Komenský[[/link]], že do školy patří všechny děti, chlapci i dívky, bohatí i chudí. On chtěl, aby z nich vyrostli lepší lidé. Královna chtěla užitečné poddané. [[b]]Abeceda byla pro oba stejná, a co budou lidé číst, až ji budou umět, to už žádné nařízení určit nemohlo.[[/b]]",
+      "zh": "[[link:class-dismissed-1773]]耶稣会下课了[[/link]]，留下一笔办学的钱，和许多空荡荡的讲台。接下来谁来教，又教谁呢？\n\n城里早就有学校，泰恩教堂跟前那一所，14世纪就开了。乡下就全凭运气。老师往往是个退伍老兵，会的就两样：嗓门大，手劲足。\n\n玛丽亚·特蕾莎又一次[[link:learning-from-the-enemy-1749]]向对手取经[[/link]]。这回借来的是个大活人：费尔比格，西里西亚的一位修道院院长。西里西亚，正是她输给普鲁士的那个省。腓特烈倒也放人。1774年5月，费尔比格到任；12月6日，《普通学校规章》就签了字：\n\n[[quote:0]]\n\n规章想得很周到。小的夏天来上学，因为冬天路不好走，他们大多又没有厚衣服；大的冬天来，因为其他时候家里要他们干活。收庄稼的时候，全体放假三周。\n\n老师每天点两次名：到了画一竖，迟到点一点，没来就空着。孩子的年龄也得登记清楚，因为规章里写了，家长总是很乐意找借口不让孩子上学。\n\n老师也有老师的规矩。薪水够过日子的，不许再开酒馆。还有：\n\n[[quote:1]]\n\n在波希米亚，村里的老师往往就是方圆几里最好的琴手，这一条可真是要了他们的命。\n\n1775年11月15日，布拉格的“师范学校”在小城一座耶稣会旧楼里开学了。全国的学校，都要照着它的样子办。主事的叫金德曼，是位神父，曾经把小镇卡普利采的教区学校办成了样板。乡村教师来他这里上三个月的课，带着证书回去。1776年发的一张，至今还收在布拉格的教育博物馆里。克莱门特学院那家耶稣会的老印刷所，如今也归这所学校用了。\n\n国家要的不是学者。每个人学的，只要跟自己的身份相称就行：读书、写字、算数和教义。[[b]]诏令贴得满门都是，总得有人看得懂。[[/b]]\n\n规章里只提到“德语学校”。可在捷克人的村子里，课还是用捷克语上，1775年还出了捷克语的识字课本。第二年，上面又下令加教德语。\n\n1775年前后，波希米亚大约有一千所乡村学校，三万名学生。到了1790年，学校有两千五百多所，学生有十七万七千人。\n\n一百多年前，从这片土地上流亡出去的[[link:comenius-last-years-1656]]夸美纽斯[[/link]]就写过：所有的孩子都该上学，不论男女，不论贫富。他盼着孩子们长成更好的人，女王要的是有用的臣民。[[b]]可两个人教的，是同一套字母。至于认了字以后读什么，那就不是诏令管得住的了。[[/b]]",
+      "de": "Die [[link:class-dismissed-1773]]Jesuiten waren fort[[/link]]. Zurück blieben ein Fonds für Schulen und viele leere Lehrerpulte. Wer sollte jetzt unterrichten, und wen?\n\nIn den Städten gab es längst Schulen; die an der Teynkirche reichte bis ins 14. Jahrhundert zurück. Auf dem Dorf war es Glückssache. Der Schulmeister war oft ein ausgedienter Soldat, und seine Befähigung bestand in einer lauten Stimme und einer kräftigen Hand.\n\nWieder einmal [[link:learning-from-the-enemy-1749]]lernte Maria Theresia vom Feind[[/link]]. Diesmal lieh sie sich keine Idee, sondern einen Mann: Johann Ignaz Felbiger, einen Abt aus Schlesien, der Provinz, die sie an Preußen verloren hatte. Friedrich ließ ihn ziehen. Im Mai 1774 kam Felbiger an, und am 6. Dezember wurde die Allgemeine Schulordnung unterzeichnet:\n\n[[quote:0]]\n\nSie hatte an fast alles gedacht. Die Kleinen kamen im Sommer, weil im Winter die Wege schlecht waren und die meisten keine warmen Kleider hatten. Die Größeren kamen im Winter, weil man sie das übrige Jahr in der Wirtschaft brauchte. Zur Erntezeit hatten alle drei Wochen frei.\n\nZweimal am Tag rief der Schulmeister die Namen auf: ein Strich für die Anwesenden, ein Punkt für die Verspäteten, ein leeres Feld für die Fehlenden. Auch das Alter der Kinder war zu verzeichnen, denn Eltern, so merkt die Ordnung an, fänden immer gern einen Vorwand.\n\nAuch für die Schulmeister gab es Regeln. Wer von seinem Gehalt leben konnte, durfte kein Wirtshaus mehr betreiben. Und außerdem:\n\n[[quote:1]]\n\nIn Böhmen, wo der Dorfschulmeister oft der beste Geiger weit und breit war, tat das weh.\n\nAm 15. November 1775 bekam Prag seine Normalschule, in einem ehemaligen Jesuitengebäude auf der Kleinseite. Gewöhnlich war sie nicht: „Normal“ hieß, dass sie die Norm für das ganze Land setzte. Hinter ihr stand Ferdinand Kindermann, ein Priester, der die Pfarrschule im kleinen Kaplitz zum Vorbild gemacht hatte. Dorflehrer kamen zu ihm in einen dreimonatigen Kurs und gingen mit einem Zeugnis nach Hause. Eines von 1776 ist im Prager Pädagogischen Museum bis heute erhalten. Die alte Jesuitendruckerei im Klementinum arbeitete nun für die Normalschule.\n\nGelehrte suchte der Staat nicht. Jeder sollte lernen, was seinem Stand angemessen war: Lesen, Schreiben, Rechnen und Religion. [[b]]Wer Verordnungen an jede Tür nagelt, braucht jemanden, der sie lesen kann.[[/b]]\n\nDie Schulordnung sprach nur von „deutschen Schulen“. In den tschechischen Dörfern wurde trotzdem weiter auf Tschechisch unterrichtet, und 1775 erschien eine tschechische Fibel. Im Jahr darauf kam die Anordnung, Deutsch hinzuzunehmen.\n\nUm 1775 gab es in Böhmen etwa tausend Dorfschulen mit dreißigtausend Schülern. 1790 waren es mehr als zweieinhalbtausend mit hundertsiebenundsiebzigtausend Schülern.\n\nMehr als hundert Jahre zuvor hatte ein Vertriebener aus diesem Land, [[link:comenius-last-years-1656]]Comenius[[/link]], schon geschrieben, dass alle Kinder in die Schule gehören, Jungen und Mädchen, Reiche und Arme. Er wollte, dass bessere Menschen aus ihnen werden. Die Königin wollte nützliche Untertanen. [[b]]Das Alphabet war für beide dasselbe, und was die Leute lesen würden, sobald sie es konnten, ließ sich mit keiner Verordnung festlegen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Children of both sexes, whose parents or guardians in the towns have not the will or not the means to keep private tutors, belong without exception in school, and that as soon as they have entered their sixth year.",
+          "cz": "Děti obojího pohlaví, jejichž rodiče nebo poručníci ve městech nemají vůli nebo prostředky vydržovat vlastní domácí učitele, patří bez výjimky do školy, a to jakmile vstoupí do šestého roku.",
+          "zh": "凡男女儿童，其父母或监护人在城中无意或无力自聘家庭教师者，一律应入学，不得例外，且自进入六岁之时起即应入学。",
+          "de": "Kinder beiderlei Geschlechts, deren Eltern oder Vormünder in Städten eigene Hauslehrer zu unterhalten nicht den Willen oder nicht das Vermögen haben, gehören ohne Ausnahme in die Schule, und zwar sobald sie das 6te Jahr angetreten haben."
+        },
+        "attribution": {
+          "en": "General School Ordinance, §12, 6 December 1774",
+          "cz": "Všeobecný školní řád, § 12, 6. prosince 1774",
+          "zh": "《普通学校规章》第12条，1774年12月6日",
+          "de": "Allgemeine Schulordnung, § 12, 6. Dezember 1774"
+        }
+      },
+      {
+        "text": {
+          "en": "Nor can We permit schoolmasters to make music in taverns or houses of that kind at parish fairs, weddings and other occasions; this too shall in future be forbidden on pain of dismissal.",
+          "cz": "Stejně tak nemůžeme dovolit, aby učitelé o posvíceních, svatbách a při jiných příležitostech muzicírovali v hospodách či podobných domech; i to budiž napříště pod trestem sesazení zakázáno.",
+          "zh": "朕亦不能准许教师在教堂节庆、婚礼及其他场合，于酒馆或此类场所奏乐；此事今后同样禁止，违者革职。",
+          "de": "Ebenso wenig können Wir gestatten, dass die Schulmeister bei Kirchtagen und Hochzeiten oder andern Gelegenheiten in den Wirts- oder dergleichen Häusern musizieren; welches daher ebenfalls für das Künftige bei Strafe der Absetzung soll verboten sein."
+        },
+        "attribution": {
+          "en": "General School Ordinance, §21, 1774",
+          "cz": "Všeobecný školní řád, § 21, 1774",
+          "zh": "《普通学校规章》第21条，1774年",
+          "de": "Allgemeine Schulordnung, § 21, 1774"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "tynska-skola",
+        "relation": {
+          "en": "A parish school since the 14th century",
+          "cz": "Farní škola už od 14. století",
+          "zh": "从14世纪起就在教书的教区学校",
+          "de": "Pfarrschule seit dem 14. Jahrhundert"
+        }
+      },
+      {
+        "slug": "narodni-pedagogicke-muzeum-komenskeho",
+        "relation": {
+          "en": "Keeps a teacher's certificate issued by the normal school in 1776",
+          "cz": "Uchovává učitelské vysvědčení, které normální škola vydala roku 1776",
+          "zh": "收藏着师范学校1776年发给一位教师的证书",
+          "de": "Bewahrt ein Lehrerzeugnis der Normalschule von 1776"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The old Jesuit press here became the press of the normal school",
+          "cz": "Z jezuitské tiskárny se tu stala Tiskárna normální školy",
+          "zh": "这里的耶稣会印刷所，后来成了师范学校的印刷所",
+          "de": "Die Jesuitendruckerei wurde hier zur Druckerei der Normalschule"
+        }
+      }
+    ],
+    "images": [
+      "/history/off-to-school-1774.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A Bohemian village, about 1775: the priest leads the schoolmaster away from the wedding and over to the school, fiddle and all. The ordinance is already up on the tavern wall, and the children are off to their desks.",
+        "cz": "Česká vesnice kolem roku 1775: kněz odvádí učitele ze svatby do školy, i s houslemi. Řád už visí na hospodě a děti míří do lavic.",
+        "zh": "1775年前后，波希米亚的一个村子：神父把老师从婚礼上押回学校，小提琴还拎在手里。规章已经贴在酒馆墙上，孩子们正往教室里走。",
+        "de": "Ein böhmisches Dorf um 1775: Der Priester führt den Schulmeister von der Hochzeit weg in die Schule, samt Geige. Die Schulordnung hängt schon am Wirtshaus, und die Kinder sind auf dem Weg in die Bänke."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Theresian_reforms",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1724",
+          "description": {
+            "en": "Johann Ignaz von Felbiger on Wikipedia: the abbot who wrote the school ordinance",
+            "cz": "Johann Ignaz von Felbiger na Wikipedii: opat, který školní řád sepsal (anglicky)",
+            "zh": "维基百科：费尔比格，起草学校规章的那位修道院院长（英文）",
+            "de": "Johann Ignaz von Felbiger auf Wikipedia: der Abt, der die Schulordnung schrieb (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Johann_Ignaz_von_Felbiger"
+        }
+      ]
+    }
+  },
+  // Sources: F. A. Slavik, Selske povstani r. 1775, Osveta 5 (1875), cs.wikisource
+  // (the peasants' Our Father, front/back at Brandys, the 1775 classes of labour);
+  // J. Petran, Rebelie (1975), excerpts at prezletice.cz and vhu.cz (Podebrady paper,
+  // Dobner on 24 March, Josef Cerny, Vavak on the four Josefs, seven hanged);
+  // cs.wikipedia Selske povstani (1775). Slavik has 15,000 men before Prague; Dobner,
+  // a contemporary, has nearly 800, used here. This Chlumec is not the 1126 one.
+  {
+    "slug": "the-golden-patent-1775",
+    "era": "age-of-absolutism",
+    "startYear": 1775.23,
+    "tone": "serious",
+    "year": {
+      "en": "1775",
+      "cz": "1775",
+      "zh": "1775年",
+      "de": "1775"
+    },
+    "title": {
+      "en": "The Golden Patent Nobody Had Seen",
+      "cz": "Zlatý patent, který nikdo neviděl",
+      "zh": "谁也没见过的金诏书",
+      "de": "Das goldene Patent, das niemand gesehen hatte"
+    },
+    "hookLine": {
+      "en": "Thousands of peasants set out for Prague to claim a decree that would set them free. The ones in front said the ones behind had it.",
+      "cz": "Tisíce sedláků táhnou na Prahu pro listinu, která jim dává svobodu. Přední říkají, že ji mají zadní.",
+      "zh": "成千上万的农民向布拉格进发，要讨一张给他们自由的诏书。走在前面的说，诏书在后面的人手里。",
+      "de": "Tausende Bauern ziehen nach Prag, um eine Urkunde einzufordern, die ihnen die Freiheit gibt. Die vorderen sagen, die hinteren hätten sie."
+    },
+    "summary": {
+      "en": "The queen wanted [[link:off-to-school-1774]]everyone to learn to read[[/link]]. Three months later thousands of peasants were demanding to be shown one particular decree. The trouble was that it did not exist.\n\nThe law had said [[link:peasants-take-up-clubs-1680]]since 1680[[/link]] that a peasant owed his lord three days' labour a week at most. On many estates nobody took any notice, and after [[link:a-hundred-carts-of-flour-1771]]the famine[[/link]] the lords asked for more still. A peasants' version of the Lord's Prayer went round the villages:\n\n[[quote:0]]\n\nThen came the rumour. When the officers were [[link:whats-your-number-1770]]numbering the houses[[/link]], people said, the emperor had sent a patent written in gold that did away with forced labour, and the lords were hiding it. In February 1775 the government announced that new rules on labour were on their way. That only proved it: this was the false one, put out to cover up the real one.\n\nIn the north-east the village magistrates met at the house of Antonín Nývlt in Rtyně. They wanted to bargain, not to plunder, and people called them the \"gubernium\", after the government at Prague Castle. By March nobody was listening to them any more.\n\nFrom 20 March crowds went from one manor to the next. Every house had to send a man, and he could go home once he had helped to visit three manors. They smashed windows and stoves, emptied the cellars, and made the stewards sign that there would be no more labour. At Poděbrady the administrator wrote that no such patent was to be found here, but he signed. They marched off shouting: \"Vivat, we have got our freedom!\"\n\nAt Brandýs they told everyone that they carried the emperor's letter, written in gold. [[b]]The ones in front said the ones behind had it. The ones behind said it was with the ones in front.[[/b]]\n\nPrague shut its gates, doubled the guard and wheeled out cannon. During the night of 23 March the first crowd reached Libeň and looted the houses of the Jews there. At dawn Count Antonín Nostic rode out to meet them. The Prague historian Gelasius Dobner described it:\n\n[[quote:1]]\n\nSeveral hundred ended up locked in the Invalidovna, the home for old soldiers outside the walls. The next two days brought a clash at Chlumec nad Cidlinou. Some of the peasants were shot, others drowned in the fishpond as they fled. Czechs still say of someone who has failed badly that he ended up \"like the peasants at Chlumec\".\n\nOn 29 March Josef Černý, a farmer from Přezletice, was hanged near the Invalidovna with a board on his chest calling him a rebel and a robber. His wife had pleaded for him with their three children beside her. She was expecting a fourth. [[b]]The chronicler Vavák wrote that all four men hanged outside Prague were called Josef, like the emperor they had put their trust in.[[/b]]\n\nSeven had been hanged by 9 April, when the queen pardoned all who went home quietly. Many were flogged. Nývlt got off with a few years of forced labour.\n\nOn 13 August a new patent on labour was read out all over the country. What each person owed now depended on how much he had: thirteen days a year for the poorest, three days a week for the largest farms, with extra work at harvest time. Without the lord's leave a peasant still could not marry or move away.\n\n[[b]]Five months earlier it had been a rumour. Now there really was a patent, only without the gold.[[/b]]",
+      "cz": "Královna chtěla, aby se [[link:off-to-school-1774]]všichni naučili číst[[/link]]. O tři měsíce později žádaly tisíce sedláků, aby jim někdo ukázal jednu určitou listinu. Potíž byla v tom, že neexistovala.\n\nZákon [[link:peasants-take-up-clubs-1680]]od roku 1680[[/link]] říkal, že sedlák dluží vrchnosti nejvýš tři dny roboty týdně. Na mnoha panstvích si toho nikdo nevšímal a po [[link:a-hundred-carts-of-flour-1771]]hladomoru[[/link]] chtěly vrchnosti ještě víc. Po vesnicích koloval selský otčenáš:\n\n[[quote:0]]\n\nPak přišla fáma. Když důstojníci [[link:whats-your-number-1770]]číslovali domy[[/link]], říkalo se, poslal císař patent psaný zlatem, který robotu ruší, a páni ho tají. V únoru 1775 vláda oznámila, že se chystají nová pravidla pro robotu. Tím bylo všechno jasné: tohle je ten falešný patent, který má zakrýt ten pravý.\n\nNa severovýchodě se rychtáři scházeli u Antonína Nývlta ve Rtyni. Chtěli vyjednávat, ne plenit, a lidé jim říkali „guberno“, podle zemské vlády na Pražském hradě. V březnu už je nikdo neposlouchal.\n\nOd 20. března táhly houfy od zámku k zámku. Každý dům musel dát jednoho muže, a ten směl domů, teprve když s ostatními obešel tři zámky. Rozbíjeli okna a kamna, vypíjeli sklepy a nutili úředníky podepsat, že žádná robota už nebude. V Poděbradech hejtman napsal, že se tu žádný takový patent nenachází, ale podepsal. Odcházeli s voláním: „Vivat, dostali jsme svobodu!“\n\nV Brandýse všem vykládali, že nesou císařův list psaný zlatem. [[b]]Přední říkali, že ho mají ti zadní. Zadní říkali, že ho mají ti přední.[[/b]]\n\nPraha zavřela brány, zdvojila stráže a vyvezla děla. V noci na 24. března dorazil první houf do Libně a vyloupil tam židovské domy. Za svítání proti nim vyjel hrabě Antonín Nostic. Pražský historik Gelasius Dobner to popsal:\n\n[[quote:1]]\n\nNěkolik set jich skončilo pod zámkem v Invalidovně, v domově pro staré vojáky za hradbami. V dalších dvou dnech došlo ke srážce u Chlumce nad Cidlinou. Některé sedláky zastřelili, jiní se na útěku utopili v rybníce. Dodnes se o tom, kdo špatně pochodil, říká, že dopadl „jak sedláci u Chlumce“.\n\n29. března oběsili nedaleko Invalidovny Josefa Černého, sedláka z Přezletic, s tabulkou na prsou, že je buřič a raubíř. Žena za něj prosila i se třemi dětmi. Čtvrté čekala. [[b]]Kronikář Vavák napsal, že se všichni čtyři oběšení před Prahou jmenovali Josef, jako císař, ve kterého doufali.[[/b]]\n\nNež královna 9. dubna omilostnila všechny, kdo se v klidu vrátí domů, bylo oběšeno sedm lidí. Mnozí dostali karabáčem. Nývlt vyvázl s několika lety nucených prací.\n\n13. srpna se po celé zemi četl nový robotní patent. Kolik kdo dluží, záviselo nyní na tom, kolik má: třináct dní do roka u nejchudších, tři dny v týdnu u největších statků a o žních ještě něco navíc. Bez svolení vrchnosti se poddaný pořád nesměl oženit ani odstěhovat.\n\n[[b]]Před pěti měsíci to byla fáma. Teď tu patent opravdu byl, jen bez toho zlata.[[/b]]",
+      "zh": "女王要[[link:off-to-school-1774]]人人都识字[[/link]]。才过了三个月，就有成千上万的农民闹着要看一张诏书。麻烦的是，这张诏书根本不存在。\n\n[[link:peasants-take-up-clubs-1680]]从1680年起[[/link]]，法律就写明了：农民给领主白干活，一周最多三天。很多庄园只当没这回事，[[link:a-hundred-carts-of-flour-1771]]大饥荒[[/link]]过后，领主要得更多。村里传着一篇农民版的《主祷文》：\n\n[[quote:0]]\n\n后来有了一个传言：军官来[[link:whats-your-number-1770]]给房子编号[[/link]]那会儿，皇帝就送来过一张金字诏书，废除了劳役，是老爷们把它藏起来了。1775年2月，官府宣布，关于劳役的新规矩正在拟定。这下大家更确信了：这张是假的，是拿来遮掩那张真的。\n\n在东北部的尔提涅，各村的村长聚在涅夫尔特家里。他们想谈判，不想抢东西。大家管他们叫“总督府”，跟布拉格城堡里的那个衙门一个叫法。可到了3月，已经没人听他们的了。\n\n从3月20日起，一群群人从一座庄园闹到下一座。每户都得出一个男人，跟着闹完三座庄园才许回家。他们砸窗砸炉子，喝空酒窖，逼管事的签字，保证再也没有劳役。在波杰布拉迪，长官写明此地并无这样一张诏书，可还是签了。大伙儿高喊着“万岁，我们有自由了！”上路了。\n\n到了布兰迪斯，他们逢人就说，自己带着皇帝的金字信。[[b]]走在前面的说，信在后面的人手里；走在后面的说，信在前面的人手里。[[/b]]\n\n布拉格关上城门，岗哨加倍，大炮也推了出来。3月23日夜里，第一批人到了利本，抢了那里犹太人的家。天刚亮，诺斯蒂茨伯爵就骑马带兵出了城。布拉格历史学家多布纳记下了这一幕：\n\n[[quote:1]]\n\n好几百人被关进了荣军院，那是城外给老兵养老的地方。接下来两天，齐德利纳河畔赫卢梅茨也打了起来，有的农民中了枪，有的逃跑时淹死在鱼塘里。直到今天，捷克人说谁一败涂地，还会说他“下场跟赫卢梅茨的农民一样”。\n\n3月29日，普热兹莱季采村的农民约瑟夫·切尔尼在荣军院附近被绞死，胸前挂着牌子，写着他是乱民、强盗。他妻子带着三个孩子替他求过情，肚子里还怀着第四个。[[b]]编年史家瓦瓦克写道，在布拉格城外被绞死的四个人都叫约瑟夫，跟他们指望的那位皇帝同名。[[/b]]\n\n到4月9日，已经有七个人上了绞架。这一天，女王赦免了所有肯安分回家的人。许多人挨了鞭子，涅夫尔特被判了几年苦役。\n\n8月13日，一道新的劳役诏令传遍全国。谁该干多少，从此看家底：最穷的一年十三天，田产最多的一周三天，农忙时再加一些。可没有领主点头，农民还是不能结婚，也不能搬走。\n\n[[b]]五个月前，它还只是个传言。现在真有这么一张诏书了，只是没有金字。[[/b]]",
+      "de": "Die Königin wollte, dass [[link:off-to-school-1774]]alle lesen lernen[[/link]]. Drei Monate später verlangten Tausende Bauern, dass man ihnen eine ganz bestimmte Urkunde zeige. Das Problem war: Es gab sie nicht.\n\n[[link:peasants-take-up-clubs-1680]]Seit 1680[[/link]] stand im Gesetz, dass ein Bauer seinem Herrn höchstens drei Tage Fronarbeit in der Woche schuldete, die Robot. Auf vielen Gütern kümmerte das niemanden, und nach [[link:a-hundred-carts-of-flour-1771]]der Hungersnot[[/link]] verlangten die Herren noch mehr. In den Dörfern ging ein Vaterunser der Bauern um:\n\n[[quote:0]]\n\nDann kam das Gerücht. Als die Offiziere [[link:whats-your-number-1770]]die Häuser nummerierten[[/link]], so hieß es, habe der Kaiser ein in Gold geschriebenes Patent geschickt, das die Robot abschaffe, und die Herren hielten es geheim. Im Februar 1775 kündigte die Regierung neue Regeln für die Robot an. Damit war alles klar: Das war das falsche Patent, es sollte das echte verdecken.\n\nIm Nordosten trafen sich die Dorfrichter bei Antonín Nývlt in Rtyně. Sie wollten verhandeln, nicht plündern, und die Leute nannten sie „Gubernium“, nach der Landesregierung auf der Prager Burg. Im März hörte niemand mehr auf sie.\n\nAb dem 20. März zogen Haufen von Schloss zu Schloss. Jedes Haus musste einen Mann stellen, und der durfte erst heim, wenn er drei Schlösser mit besucht hatte. Sie zerschlugen Fenster und Öfen, tranken die Keller leer und zwangen die Verwalter zu unterschreiben, dass es keine Robot mehr gebe. In Podiebrad schrieb der Hauptmann, ein solches Patent sei hier nicht zu finden, aber er unterschrieb. Sie zogen ab und riefen: „Vivat, wir haben die Freiheit!“\n\nIn Brandeis erzählten sie jedem, sie trügen einen Brief des Kaisers bei sich, in Gold geschrieben. [[b]]Die vorderen sagten, die hinteren hätten ihn. Die hinteren sagten, die vorderen hätten ihn.[[/b]]\n\nPrag schloss die Tore, verdoppelte die Wachen und fuhr Kanonen auf. In der Nacht auf den 24. März erreichte der erste Haufen Lieben und plünderte dort die Häuser der Juden. Im Morgengrauen ritt ihnen Graf Anton Nostitz entgegen. Der Prager Historiker Gelasius Dobner beschrieb es:\n\n[[quote:1]]\n\nMehrere Hundert landeten hinter Schloss und Riegel im Invalidenhaus, dem Heim für alte Soldaten vor den Mauern. An den beiden folgenden Tagen kam es bei Chlumetz an der Zidlina zum Zusammenstoß. Einige Bauern wurden erschossen, andere ertranken auf der Flucht im Teich. Wer kläglich scheitert, dem ergeht es auf Tschechisch bis heute „wie den Bauern bei Chlumetz“.\n\nAm 29. März wurde Josef Černý, ein Bauer aus Přezletice, unweit des Invalidenhauses gehängt, auf der Brust eine Tafel, die ihn Aufwiegler und Räuber nannte. Seine Frau hatte mit den drei Kindern für ihn gebeten. Das vierte erwartete sie. [[b]]Der Chronist Vavák schrieb, alle vier vor Prag Gehängten hätten Josef geheißen, wie der Kaiser, auf den sie gehofft hatten.[[/b]]\n\nSieben waren gehängt, als die Königin am 9. April alle begnadigte, die ruhig nach Hause gingen. Viele wurden ausgepeitscht. Nývlt kam mit einigen Jahren Zwangsarbeit davon.\n\nAm 13. August wurde im ganzen Land ein neues Robotpatent verlesen. Was jeder schuldete, hing nun davon ab, wie viel er besaß: dreizehn Tage im Jahr für die Ärmsten, drei Tage in der Woche für die größten Höfe und zur Erntezeit noch etwas mehr. Ohne Erlaubnis des Herrn durfte ein Bauer weiterhin weder heiraten noch wegziehen.\n\n[[b]]Fünf Monate zuvor war es ein Gerücht gewesen. Jetzt gab es wirklich ein Patent, nur ohne das Gold.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Our Father of the peasants,\nsee how we are tormented,\nheld down by the men with whips — our Father!\nWe can hold out no longer,\nfor now they want to take from us — our daily bread.",
+          "cz": "Otče náš selskej,\npohleď, kterak jsme soužení,\nod karabáčníků zdržení — Otče náš!\nVždyť nemůžem již obstát,\nneb nám chtějí tak již brát — chléb náš vezdejší.",
+          "zh": "我们农民的天父啊，\n请看我们受的苦，\n拿鞭子的人把我们看得死死的——我们的天父！\n我们实在撑不下去了，\n他们眼看就要夺走——我们日用的饮食。",
+          "de": "Vater unser der Bauern,\nsieh, wie wir geplagt sind,\nvon den Peitschenmännern geknechtet — Vater unser!\nWir können nicht mehr bestehen,\ndenn nun wollen sie uns nehmen — unser täglich Brot."
+        },
+        "attribution": {
+          "en": "The Peasants' Our Father, dated to 1775",
+          "cz": "Selský otčenáš, datovaný k roku 1775",
+          "zh": "《农民主祷文》，相传出自1775年",
+          "de": "Vaterunser der Bauern, auf 1775 datiert"
+        }
+      },
+      {
+        "text": {
+          "en": "Well armed, he rode out with five hundred foot soldiers and a hundred horsemen against these vagabonds, nearly eight hundred of them, and caught them between the Invalidovna and Libeň as they were making ready for Prague. As soon as they saw so many soldiers, they sought safety in flight. … Throwing down their sticks and scythes, they begged for mercy.",
+          "cz": "Dobře ozbrojen vyrazil na koni s pěti sty pěšáky a stovkou jezdců proti těmto pobudům, které v počtu takřka osmi set zastihl právě mezi Invalidovnou a Libní, když se chystali na Prahu. Jakmile spatřili tolik vojska, hledali spásu v útěku. … Odhazujíce hole a kosy, žádali milost.",
+          "zh": "他全副武装，骑马率五百步兵、一百骑兵，前去对付这帮流民。对方将近八百人，正准备向布拉格进发，在荣军院与利本之间被他截住。他们一见这么多军队，便四散逃命……他们扔下棍棒和镰刀，乞求饶命。",
+          "de": "Wohl bewaffnet ritt er mit fünfhundert Mann zu Fuß und hundert Reitern gegen diese Landstreicher aus und traf sie, beinahe achthundert an der Zahl, zwischen dem Invalidenhaus und Lieben, als sie sich eben gegen Prag aufmachten. Sobald sie so viele Soldaten erblickten, suchten sie ihr Heil in der Flucht. … Sie warfen Stöcke und Sensen fort und baten um Gnade."
+        },
+        "attribution": {
+          "en": "Gelasius Dobner, on 24 March 1775",
+          "cz": "Gelasius Dobner o 24. březnu 1775",
+          "zh": "格拉西乌斯·多布纳，记1775年3月24日",
+          "de": "Gelasius Dobner über den 24. März 1775"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "podebrady",
+        "relation": {
+          "en": "Five thousand peasants arrived here on 22 March, and the administrator signed",
+          "cz": "22. března sem přišlo na pět tisíc sedláků a hejtman podepsal",
+          "zh": "3月22日，五千农民来到这里，长官签了字",
+          "de": "Am 22. März kamen fünftausend Bauern hierher, und der Hauptmann unterschrieb"
+        }
+      },
+      {
+        "slug": "zamek-brandys-nad-labem",
+        "relation": {
+          "en": "Here too the steward wrote them a paper, without waiting to be asked twice",
+          "cz": "I tady jim vrchní vydal písemnost, a to bez zdržování",
+          "zh": "这里的管事二话不说，也给他们写了字据",
+          "de": "Auch hier stellte der Verwalter ihnen ein Schreiben aus, und zwar ohne Umschweife"
+        }
+      },
+      {
+        "slug": "nostick-palace-ministry-of-culture-of-the-czech-republic-1782395857267",
+        "relation": {
+          "en": "The Prague palace of the Nostic family",
+          "cz": "Pražský palác rodu Nosticů",
+          "zh": "诺斯蒂茨家族在布拉格的宫殿",
+          "de": "Das Prager Palais der Familie Nostitz"
+        }
+      },
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "The march on Prague ended here, and hundreds were locked inside",
+          "cz": "Tady tažení na Prahu skončilo a stovky lidí tu zavřeli",
+          "zh": "向布拉格的进军到此为止，几百人被关在里面",
+          "de": "Hier endete der Zug auf Prag, und Hunderte wurden eingesperrt"
+        }
+      },
+      {
+        "slug": "chlumec-nad-cidlinou",
+        "relation": {
+          "en": "The peasants were beaten here on 25 and 26 March, and the saying stayed",
+          "cz": "Tady byli sedláci 25. a 26. března poraženi a rčení zůstalo",
+          "zh": "3月25日和26日，农民在这里被击溃，那句俗话留到了今天",
+          "de": "Hier wurden die Bauern am 25. und 26. März geschlagen, und die Redensart blieb"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-golden-patent-1775.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Dawn, 24 March 1775, in the fields outside Prague: a peasant holds out his empty hand and asks for the patent. Behind him scythes and flails are already going down, and some are running. In the background stands the Invalidovna, where hundreds were soon locked up.",
+        "cz": "Úsvit 24. března 1775 v polích před Prahou: sedlák natahuje prázdnou ruku a žádá patent. Za ním už padají k zemi kosy a cepy a někteří utíkají. V pozadí stojí Invalidovna, kam za chvíli zavřou stovky lidí.",
+        "zh": "1775年3月24日拂晓，布拉格城外的田野上：一个农民伸出空着的手，讨要那张诏书。在他身后，有人放下了镰刀和连枷，有人已经在逃。远处那栋长长的楼就是荣军院，不久以后，好几百人会被关在里面。",
+        "de": "Morgengrauen am 24. März 1775 auf den Feldern vor Prag: Ein Bauer streckt die leere Hand aus und verlangt das Patent. Hinter ihm sinken schon Sensen und Dreschflegel zu Boden, einige laufen davon. Im Hintergrund steht das Invalidenhaus, in dem bald Hunderte eingesperrt werden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Peasant_revolt_of_1775_in_Bohemia",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1775",
+          "description": {
+            "en": "Battle of Chlumec nad Cidlinou on Wikipedia: the clash behind the Czech saying",
+            "cz": "Bitva u Chlumce nad Cidlinou na Wikipedii: srážka, po které zůstalo rčení (anglicky)",
+            "zh": "维基百科：赫卢梅茨之战，那句捷克俗语的来历（英文）",
+            "de": "Die Schlacht bei Chlumetz an der Zidlina auf Wikipedia: das Gefecht hinter der tschechischen Redensart (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Chlumec_nad_Cidlinou"
+        }
+      ]
+    }
+  },
+  // Sources: A. von Arneth (ed.), Maria Theresia und Joseph II., vols. 2 and 3: letters of
+  // 13, 15, 17 and 22 July and 9 August 1778 (Thugut, the guns leaving Prague, the panic);
+  // P. Belina, E. Maur and Z. Munzar on Historie.cs, CT24 (names of the war, dysentery);
+  // habsburger.net (losses); cs.wikipedia Valka o bavorske dedictvi, Terezin (fortresses).
+  // Terezin was named after the queen only on 12 Dec 1780: keep that for her death card.
+  {
+    "slug": "the-potato-war-1778",
+    "era": "age-of-absolutism",
+    "startYear": 1778.51,
+    "year": {
+      "en": "1778–1779",
+      "cz": "1778–1779",
+      "zh": "1778—1779年",
+      "de": "1778–1779"
+    },
+    "title": {
+      "en": "The Potato War",
+      "cz": "Bramborová válka",
+      "zh": "土豆战争",
+      "de": "Der Kartoffelkrieg"
+    },
+    "hookLine": {
+      "en": "Two armies face each other across the Elbe all summer and dig up the potatoes. The real fighting is between a mother and her son.",
+      "cz": "Dvě armády stojí celé léto proti sobě přes Labe a vykopávají brambory. Opravdová bitva se vede mezi matkou a synem.",
+      "zh": "两支大军隔着易北河对峙了一个夏天，忙着挖土豆。真正吵得不可开交的，是一对母子。",
+      "de": "Zwei Armeen stehen sich einen Sommer lang an der Elbe gegenüber und graben Kartoffeln aus. Richtig gekämpft wird zwischen Mutter und Sohn."
+    },
+    "summary": {
+      "en": "Frederick was back. On 5 July 1778 the King of Prussia, now sixty-six, marched into Bohemia at Náchod with some eighty thousand men. The last war had been [[link:not-an-inch-1763]]over for fifteen years[[/link]].\n\nThis time it was Joseph who had started it. The Elector of Bavaria had died of smallpox that winter, leaving no children. Joseph looked at the map, decided that Bavaria would make up nicely for [[link:the-price-of-a-province-1748]]the loss of Silesia[[/link]], and within weeks sent troops to occupy a piece of it. Frederick, the man who had taken Silesia, stepped forward to defend the law.\n\nJoseph was thirty-seven, and this was his first war. His army dug in along the Elbe, felled trees for barricades and lined up its guns from the mountains down to Hradec Králové. [[b]]The Prussians stood on the other bank, and neither side cared to cross first.[[/b]]\n\nIn Vienna his mother was sick with worry. She had fought Frederick in two long wars and did not want a third. On 13 July she sent an envoy to the king to ask for peace, and told her son once the man had left. Joseph was thunderstruck:\n\n[[quote:0]]\n\nThat same day he ordered the money, the weapons and the guns out of Prague. Better to leave the city open than to have it [[link:streets-without-paving-1757]]burned all over again[[/link]]. His mother replied that if Prague did burn, six million would help it back on its feet; losing the whole kingdom would be far worse. Besides, people were bound to notice.\n\nPeople noticed. They saw the guns rolling out through the gates, and then heard that the king's brother, Prince Henry, was coming in from Saxony as well. [[b]]Everyone wanted to get away, and one courier after another galloped off to Vienna.[[/b]]\n\nPrince Henry never got there. Marshal Laudon pulled back behind the Jizera and tore down the bridges. In August the mother wrote to her son:\n\n[[quote:1]]\n\nMeanwhile the armies ate the country bare. Seven years earlier people had [[link:a-hundred-carts-of-flour-1771]]laughed at potatoes as pig food[[/link]]. Now soldiers dug them out of other people's fields and picked the plums before they were ripe. The Prussians called it the Potato War, the Austrians the Plum Racket.\n\nIt was less funny up close. The plums got the blame for what was really dysentery. Each side lost close to twenty thousand men, few of them in combat. In the villages of northern Bohemia the Prussians broke down doors and windows and took whatever they could find.\n\nFrederick spent weeks looking for a way across the river. \"I am sorry,\" he is supposed to have said at last, \"but I see there is nothing to be done here.\" By autumn his army was gone.\n\nPeace was signed at Teschen on 13 May 1779, the queen's sixty-second birthday. Joseph had to give Bavaria back, all but a strip along the river Inn. [[b]]Frederick and Maria Theresa had been enemies for thirty-nine years and had never once met. This was their last war.[[/b]]\n\nJoseph did take one thing home. Bohemia, he had complained, was almost impossible to defend without a fortress. In December his mother approved two new ones in the north. [[b]]Everything was now being made ready, with great care, for the war that had just ended.[[/b]]",
+      "cz": "Fridrich byl zpátky. 5. července 1778 vstoupil pruský král, to už šestašedesátiletý, u Náchoda do Čech asi s osmdesáti tisíci muži. Od poslední války [[link:not-an-inch-1763]]uplynulo patnáct let[[/link]].\n\nTentokrát si začal Josef. Bavorský kurfiřt v zimě zemřel na neštovice a nezanechal děti. Josef se podíval na mapu, usoudil, že Bavorsko by pěkně vynahradilo [[link:the-price-of-a-province-1748]]ztracené Slezsko[[/link]], a během pár týdnů poslal vojsko, aby kus obsadilo. Na obranu práva vystoupil Fridrich, tedy muž, který to Slezsko vzal.\n\nJosefovi bylo sedmatřicet a byla to jeho první válka. Jeho armáda se zakopala podél Labe, z pokácených stromů nadělala záseky a rozestavila děla od hor až k Hradci Králové. [[b]]Na druhém břehu stáli Prusové a nikomu se nechtělo přes řeku jako prvnímu.[[/b]]\n\nMatka ve Vídni byla strachy bez sebe. S Fridrichem vedla dvě dlouhé války a o třetí nestála. 13. července vypravila ke králi vyslance s prosbou o mír a synovi to oznámila, až když byl posel na cestě. Josefa jako by zasáhl blesk:\n\n[[quote:0]]\n\nTéhož dne nařídil odvézt z Prahy peníze, zbraně i děla. Raději nechat město otevřené, než aby [[link:streets-without-paving-1757]]znovu hořelo[[/link]]. Matka odpověděla, že kdyby Praha opravdu shořela, šest milionů ji zase postaví na nohy; přijít o celé království by bylo mnohem horší. A že si toho stěhování lidé přece všimnou.\n\nVšimli si. Viděli, jak branami odjíždějí děla, a pak se doslechli, že ze Saska táhne ještě králův bratr, princ Jindřich. [[b]]Každý chtěl pryč a do Vídně cválal jeden kurýr za druhým.[[/b]]\n\nPrinc Jindřich do Prahy nedorazil. Maršál Laudon ustoupil za Jizeru a strhl mosty. V srpnu psala matka synovi:\n\n[[quote:1]]\n\nArmády zatím vyjídaly kraj. Před sedmi lety se lidé [[link:a-hundred-carts-of-flour-1771]]bramborám smáli, že jsou pro prasata[[/link]]. Teď je vojáci vykopávali z cizích polí a švestky trhali ještě zelené. Prusové tomu říkali bramborová válka, Rakušané švestkový randál.\n\nZblízka to tak veselé nebylo. Na švestky se svádělo to, co byla ve skutečnosti úplavice. Každá strana přišla skoro o dvacet tisíc mužů, v boji jich padlo málo. V severočeských vesnicích Prusové vyráželi dveře i okna a brali, co našli.\n\nFridrich celé týdny hledal, kudy přes řeku. „Mrzí mě to,“ řekl prý nakonec, „ale vidím, že se tu nedá nic dělat.“ Na podzim byla jeho armáda pryč.\n\nMír se podepsal v Těšíně 13. května 1779, v den královniných dvaašedesátých narozenin. Josef musel Bavorsko vrátit, zůstal mu jen pruh země u řeky Inn. [[b]]Fridrich a Marie Terezie byli nepřáteli třicet devět let a nikdy se nesetkali. Tohle byla jejich poslední válka.[[/b]]\n\nNěco si Josef přece jen odnesl. Stěžoval si, že bez pevnosti se Čechy skoro nedají bránit. V prosinci matka schválila dvě nové na severu. [[b]]Všechno se teď pečlivě chystalo na válku, která právě skončila.[[/b]]",
+      "zh": "腓特烈又来了。1778年7月5日，六十六岁的普鲁士国王带着八万来人，从纳霍德进了波希米亚。上一场仗[[link:not-an-inch-1763]]打完才十五年[[/link]]。\n\n这回倒是约瑟夫先惹的事。前一年冬天，巴伐利亚选帝侯得天花死了，没留下孩子。约瑟夫看了看地图，觉得拿巴伐利亚来补[[link:the-price-of-a-province-1748]]丢掉的西里西亚[[/link]]正合适，没过几个星期就派兵占了一块。站出来主持公道的，正是当年拿走西里西亚的腓特烈。\n\n约瑟夫三十七岁，这是他的第一场战争。奥军沿着易北河挖壕沟，砍倒大树当路障，大炮从山里一直排到赫拉德茨-克拉洛韦。[[b]]普军就在对岸，谁也不想先过河。[[/b]]\n\n母亲在维也纳急坏了。她跟腓特烈打过两场大战，不想再来第三场。7月13日，她派密使去找国王求和，等人出了门才告诉儿子。约瑟夫如遭雷击：\n\n[[quote:0]]\n\n就在同一天，他下令把布拉格的钱箱、军械和大炮统统运走：宁可让城门敞着，也别让这座城[[link:streets-without-paving-1757]]再烧一遍[[/link]]。母亲回信说，布拉格真要是烧了，拿六百万出来还能帮它缓过来，丢了整个王国才要命。再说，这么大张旗鼓地搬，别人能看不见吗？\n\n别人果然看见了。布拉格人眼看着大炮一门门出了城，又听说国王的弟弟亨利亲王正从萨克森打过来。[[b]]人人都想逃，信使一个接一个奔向维也纳。[[/b]]\n\n亨利亲王到底没能打到布拉格。劳东元帅退到伊泽拉河后面，把桥拆了。8月，母亲给儿子写信：\n\n[[quote:1]]\n\n这时候，两边的军队正把乡下吃得精光。七年前，大家还[[link:a-hundred-carts-of-flour-1771]]笑话土豆是喂猪的[[/link]]。现在，士兵们从别人地里挖土豆，连没熟的李子也摘来吃。普鲁士人管这叫“土豆战争”，奥地利人叫它“李子骚乱”。\n\n名字好笑，事情并不好笑。大家都怪青李子吃坏了肚子，其实那是痢疾。两边各损失了将近两万人，真正战死的没有多少。波希米亚北部的村子里，普军砸开门窗，见什么拿什么。\n\n腓特烈找了好几个星期，也没找到能过河的地方。据说他最后讲了一句：“很遗憾，可我看这里是没什么办法了。”到了秋天，普军都撤走了。\n\n1779年5月13日，和约在切申签订，这天正好是女王六十二岁生日。约瑟夫只好把巴伐利亚还回去，手里只剩因河边上的一小条。[[b]]腓特烈和玛丽亚·特蕾莎作对了三十九年，一次面也没见过。这是他们的最后一场战争。[[/b]]\n\n约瑟夫倒也没有白来。他抱怨过，波希米亚没有要塞，几乎守不住。12月，母亲批准在北部新修两座。[[b]]刚刚打完的这场仗，现在总算认认真真地准备起来了。[[/b]]",
+      "de": "Friedrich war wieder da. Am 5. Juli 1778 marschierte der König von Preußen, inzwischen sechsundsechzig, bei Nachod mit rund achtzigtausend Mann in Böhmen ein. Der letzte Krieg war [[link:not-an-inch-1763]]seit fünfzehn Jahren vorbei[[/link]].\n\nDiesmal hatte Joseph angefangen. Der Kurfürst von Bayern war im Winter kinderlos an den Pocken gestorben. Joseph sah auf die Karte, fand, Bayern sei ein hübscher Ersatz für [[link:the-price-of-a-province-1748]]das verlorene Schlesien[[/link]], und ließ binnen weniger Wochen ein Stück davon besetzen. Als Verteidiger des Rechts trat Friedrich auf, also der Mann, der Schlesien genommen hatte.\n\nJoseph war siebenunddreißig, und es war sein erster Krieg. Seine Armee grub sich an der Elbe ein, fällte Bäume für Verhaue und stellte ihre Kanonen vom Gebirge bis hinunter nach Königgrätz auf. [[b]]Am anderen Ufer standen die Preußen, und niemand wollte als Erster hinüber.[[/b]]\n\nIn Wien war die Mutter krank vor Sorge. Sie hatte zwei lange Kriege gegen Friedrich geführt und wollte keinen dritten. Am 13. Juli schickte sie einen Gesandten mit der Bitte um Frieden zum König und sagte es ihrem Sohn, als der Mann schon unterwegs war. Joseph war wie vom Blitz getroffen:\n\n[[quote:0]]\n\nNoch am selben Tag befahl er, Geld, Waffen und Kanonen aus Prag fortzuschaffen. Lieber die Stadt offen lassen, als dass sie [[link:streets-without-paving-1757]]noch einmal brannte[[/link]]. Die Mutter antwortete, wenn Prag wirklich abbrenne, könne man ihm mit sechs Millionen wieder aufhelfen; das ganze Königreich zu verlieren wäre weit schlimmer. Außerdem würden die Leute so etwas ja bemerken.\n\nDie Leute bemerkten es. Sie sahen die Kanonen durch die Tore hinausrollen und hörten dann, dass aus Sachsen auch noch der Bruder des Königs anrückte, Prinz Heinrich. [[b]]Alles wollte fort, und ein Kurier nach dem anderen galoppierte nach Wien.[[/b]]\n\nPrinz Heinrich kam nie bis Prag. Feldmarschall Laudon zog sich hinter die Iser zurück und riss die Brücken ab. Im August schrieb die Mutter ihrem Sohn:\n\n[[quote:1]]\n\nUnterdessen aßen die Armeen das Land kahl. Sieben Jahre zuvor hatte man [[link:a-hundred-carts-of-flour-1771]]Kartoffeln noch als Schweinefutter verlacht[[/link]]. Jetzt gruben die Soldaten sie aus fremden Feldern und pflückten die Zwetschken, bevor sie reif waren. Die Preußen nannten es den Kartoffelkrieg, die Österreicher den Zwetschkenrummel.\n\nAus der Nähe war das weniger lustig. Den Zwetschken gab man die Schuld an dem, was in Wahrheit die Ruhr war. Jede Seite verlor fast zwanzigtausend Mann, nur wenige davon im Kampf. In den Dörfern Nordböhmens schlugen die Preußen Türen und Fenster ein und nahmen, was sie fanden.\n\nFriedrich suchte wochenlang nach einem Weg über den Fluss. „Es tut mir leid“, soll er schließlich gesagt haben, „aber ich sehe, hier ist nichts zu machen.“ Im Herbst war seine Armee fort.\n\nDer Friede wurde am 13. Mai 1779 in Teschen unterzeichnet, am zweiundsechzigsten Geburtstag der Königin. Joseph musste Bayern zurückgeben, bis auf einen Streifen am Inn. [[b]]Friedrich und Maria Theresia waren neununddreißig Jahre lang Feinde gewesen und einander nie begegnet. Es war ihr letzter Krieg.[[/b]]\n\nEtwas nahm Joseph doch mit nach Hause. Ohne Festung, hatte er geklagt, sei Böhmen kaum zu verteidigen. Im Dezember genehmigte die Mutter zwei neue im Norden. [[b]]Nun wurde alles mit großer Sorgfalt vorbereitet, und zwar für den Krieg, der gerade vorbei war.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It would be a hundred times better to fall back to Kutná Hora and Čáslav this campaign, and to abandon Prague, than even to make such a proposal. … If I had the time, I would certainly have sent someone to meet Thugut and stop him.",
+          "cz": "Stokrát lepší by bylo ustoupit v tomto tažení až ke Kutné Hoře a Čáslavi a opustit Prahu než takový návrh vůbec učinit. … Kdybych měl čas, jistě bych byl poslal někoho Thugutovi naproti, aby ho zadržel.",
+          "zh": "宁可这一仗一路退到库特纳霍拉和恰斯拉夫，宁可放弃布拉格，也比提出这样的建议强上一百倍。……要是来得及，我一定早就派人去半路上把图古特拦下来了。",
+          "de": "Hundertmal besser wäre es, in diesem Feldzug bis Kuttenberg und Tschaslau zurückzugehen und Prag aufzugeben, als einen solchen Vorschlag auch nur zu machen. … Hätte ich die Zeit, so hätte ich Thugut gewiss jemanden entgegengeschickt, um ihn aufzuhalten."
+        },
+        "attribution": {
+          "en": "Joseph II to his mother, on hearing of her envoy Thugut, 15 July 1778",
+          "cz": "Josef II. matce, když se dozvěděl o jejím vyslanci Thugutovi, 15. července 1778",
+          "zh": "约瑟夫二世得知母亲派出密使图古特后的回信，1778年7月15日",
+          "de": "Joseph II. an seine Mutter, als er von ihrem Gesandten Thugut erfuhr, 15. Juli 1778"
+        }
+      },
+      {
+        "text": {
+          "en": "For the rest of my days I have lost the friendship and trust of the only one who has kept me going. … I grieve him, I drive him to despair, but what more could I say to you? … Pity me, but do not hate me.",
+          "cz": "Do konce svých dnů jsem ztratila přátelství a důvěru toho jediného, kdo mě držel nad vodou. … Zarmucuji ho, přivádím ho k zoufalství, ale co víc jsem vám mohla říct? … Litujte mě, ale nemějte mě v nenávisti.",
+          "zh": "支撑着我的只有这一个人，如今我余生都失去了他的情谊和信任。……我让他伤心，让他绝望，可我还能对您说什么呢？……可怜可怜我吧，但不要恨我。",
+          "de": "Für den Rest meiner Tage habe ich die Freundschaft und das Vertrauen des Einzigen verloren, der mich aufrecht gehalten hat. … Ich betrübe ihn, ich bringe ihn zur Verzweiflung, aber was konnte ich Ihnen mehr sagen? … Bedauern Sie mich, aber hassen Sie mich nicht."
+        },
+        "attribution": {
+          "en": "Maria Theresa to Joseph II, 9 August 1778",
+          "cz": "Marie Terezie Josefu II., 9. srpna 1778",
+          "zh": "玛丽亚·特蕾莎致约瑟夫二世，1778年8月9日",
+          "de": "Maria Theresia an Joseph II., 9. August 1778"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "hradec-kralove",
+        "relation": {
+          "en": "The Austrian line along the Elbe ended here",
+          "cz": "Tady končila rakouská linie podél Labe",
+          "zh": "奥军沿易北河的防线一直排到这里",
+          "de": "Hier endete die österreichische Linie an der Elbe"
+        }
+      },
+      {
+        "slug": "hospital-kuks",
+        "relation": {
+          "en": "It stands on the stretch of the Elbe where the two armies faced each other",
+          "cz": "Stojí na úseku Labe, kde si obě armády hleděly do očí",
+          "zh": "两军对峙的那段易北河，就从它脚下流过",
+          "de": "Es steht an dem Abschnitt der Elbe, an dem sich die Armeen gegenüberlagen"
+        }
+      },
+      {
+        "slug": "litomerice",
+        "relation": {
+          "en": "Laudon's men held the Elbe here until Prince Henry got round them",
+          "cz": "Laudonovi vojáci tu drželi Labe, dokud je princ Jindřich neobešel",
+          "zh": "劳东的部队守过这里，后来亨利亲王绕到了他们身后",
+          "de": "Laudons Leute hielten hier die Elbe, bis Prinz Heinrich sie umging"
+        }
+      },
+      {
+        "slug": "zamek-brandys-nad-labem",
+        "relation": {
+          "en": "In September Laudon crossed the Elbe here to chase Prince Henry out",
+          "cz": "V září tu Laudon překročil Labe, aby prince Jindřicha vyhnal",
+          "zh": "9月，劳东在这里渡过易北河，去赶走亨利亲王",
+          "de": "Im September ging Laudon hier über die Elbe, um Prinz Heinrich zu vertreiben"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-potato-war-1778.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Summer 1778, two fronts. Above, the loud one: Maria Theresa in Vienna and Joseph in his tent fight it out by letter, while her envoy tiptoes off to make peace. Below, the quiet one: two armies on the Elbe, digging potatoes.",
+        "cz": "Léto 1778, dvě fronty. Nahoře ta hlučná: Marie Terezie ve Vídni a Josef ve stanu se hádají po dopisech a její vyslanec se po špičkách vytrácí vyjednat mír. Dole ta tichá: dvě armády na Labi vykopávají brambory.",
+        "zh": "1778年夏天，两条战线。上面那条吵翻了天：女王在维也纳，约瑟夫在军帐里，用一封封信你来我往，她的密使正踮着脚溜出去求和。下面那条安安静静：两支大军守在易北河边挖土豆。",
+        "de": "Sommer 1778, zwei Fronten. Oben die laute: Maria Theresia in Wien und Joseph in seinem Zelt streiten per Brief, während ihr Gesandter auf Zehenspitzen loszieht, um Frieden zu schließen. Unten die stille: zwei Armeen an der Elbe graben Kartoffeln aus."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/War_of_the_Bavarian_Succession",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1778",
+          "description": {
+            "en": "Historie.cs on Czech Television: historians talk through the Potato War (in Czech)",
+            "cz": "Historie.cs na ČT24: historici o bramborové válce",
+            "zh": "捷克电视台节目《Historie.cs》：几位历史学家聊土豆战争（捷克语）",
+            "de": "Historie.cs im Tschechischen Fernsehen: Historiker über den Kartoffelkrieg (auf Tschechisch)"
+          },
+          "url": "https://ct24.ceskatelevize.cz/clanek/archiv/bramborova-valka-314768"
+        }
+      ]
+    }
+  },
+  // Sources: Toulky ceskou minulosti 586, Czech Radio (last days, last words, Pelcl memoirs,
+  // Joseph on the Viennese, three days of mourning at St Vitus);
+  // E. Landau, Drush Hesped (Prague 1780), 5a-5b, Hebrew text in a Univ. of Maryland diss.;
+  // Vavak, Pameti I/1, end of 1780, quoted in a Charles Univ. thesis (also: macecha kaciru,
+  // last expulsions 11 Nov 1780); cs.wikipedia on the 2020 monument and the petition;
+  // radio.cz and CT24 on her mixed Czech image. Terezin named after her 12 Dec 1780, left out.
+  {
+    "slug": "queen-and-stepmother-1780",
+    "era": "age-of-absolutism",
+    "startYear": 1780.91,
+    "year": {
+      "en": "1780",
+      "cz": "1780",
+      "zh": "1780年",
+      "de": "1780"
+    },
+    "title": {
+      "en": "Queen and Stepmother",
+      "cz": "Královna a macecha",
+      "zh": "女王与后妈",
+      "de": "Königin und Stiefmutter"
+    },
+    "hookLine": {
+      "en": "Maria Theresa dies after forty years on the throne. Vienna jeers, Prague tolls its bells, and the Czechs have never quite agreed about her since.",
+      "cz": "Marie Terezie umírá po čtyřiceti letech na trůně. Vídeň se posmívá, Praha zvoní hrany a Češi se na ní neshodli dodnes.",
+      "zh": "在位四十年的玛丽亚·特蕾莎去世了。维也纳人起哄，布拉格敲响丧钟。她到底算好算坏，捷克人至今没有吵完。",
+      "de": "Maria Theresia stirbt nach vierzig Jahren auf dem Thron. Wien spottet, Prag läutet die Totenglocken, und die Tschechen sind sich über sie bis heute nicht einig."
+    },
+    "summary": {
+      "en": "In November 1780 Maria Theresa went along to a pheasant shoot and was caught in the rain in an open carriage. She was sixty-three, stout and short of breath, and had worn nothing but mourning since her husband died fifteen years before. The cold went to her lungs.\n\nJoseph, who had [[link:the-potato-war-1778]]quarrelled with her[[/link]] about nearly everything, now sat by her day and night. On the evening of 29 November he thought she was lying awkwardly. \"Your Majesty is not comfortable.\" \"Comfortable enough to die,\" she said. Those were her last words.\n\nShe had not long before put a new tax on drink, and Vienna had not forgiven her. The Prague historian František Martin Pelcl described the funeral there:\n\n[[quote:0]]\n\nJoseph was furious. \"I see that the Viennese are not grateful to my mother,\" he is said to have remarked, \"and not fond of me either. Perhaps the Czechs will love me more!\"\n\nIn Prague the bells tolled, and for three days requiems were held in St Vitus. In the Jewish Town the mourning was led by Chief Rabbi Landau, who had [[link:streets-without-paving-1757]]stayed through the siege[[/link]]. This was the queen who had [[link:ten-thousand-neighbours-1744]]driven Prague's Jews out of the city[[/link]] and never thought better of them. Officials came to listen. What he said went well beyond politeness:\n\n[[quote:1]]\n\nIn the village of Milčice, the magistrate Vavák wrote down her death and burial in detail. That set him thinking of the days when the kings of Bohemia were buried in Prague. He would not describe it, he wrote; the world had turned so strangely against the Czech language that hardly anyone would read it.\n\nShe had been their queen for forty years and came to see them only a few times. Rudolf II had [[link:the-emperor-moves-house-1583]]brought his whole court to Prague[[/link]]. She ruled it by post.\n\n[[b]]Yet no king had ever come so far into people's homes.[[/b]] She put [[link:whats-your-number-1770]]a number on the door[[/link]], sent [[link:off-to-school-1774]]the children to school[[/link]] and [[link:the-golden-patent-1775]]set down in writing[[/link]] how many days a peasant owed his lord. In [[link:a-hundred-carts-of-flour-1771]]the famine[[/link]] she sent flour. In Czech folk tradition she often appears as \"our queen\", a wife and mother in need of protection.\n\nThe other column is just as long. She [[link:learning-from-the-enemy-1749]]abolished the Bohemian Chancellery[[/link]], and from then on everything was decided in Vienna. Secret Protestants were still being driven out of the country less than three weeks before she died. For that she was called the stepmother of heretics; later, the stepmother of the Czechs.\n\nPrague gave her a monument only on 20 October 2020, exactly 280 years after she came to the throne. It was the first in the country, and there had been a petition against it. She stands five and a half metres tall, white and smooth as a chess piece.\n\n[[b]]Some see the schools in her, others the taxes. The sculptor gave her no face.[[/b]]",
+      "cz": "V listopadu 1780 vyjela Marie Terezie s ostatními na hon na bažanty a v otevřeném kočáře ji zastihl déšť. Bylo jí třiašedesát, byla při těle, špatně se jí dýchalo a od manželovy smrti před patnácti lety nosila jen smutek. Nachlazení přešlo na plíce.\n\nJosef, který se s ní [[link:the-potato-war-1778]]hádal[[/link]] skoro o všem, teď u ní seděl dnem i nocí. Večer 29. listopadu se mu zdálo, že leží špatně. „Vaše Veličenstvo nemá pohodlí.“ „Na umření mám pohodlí dost,“ řekla. Byla to její poslední slova.\n\nNedlouho předtím zavedla novou daň z nápojů a Vídeň jí to neodpustila. Pražský historik František Martin Pelcl popsal tamní pohřeb:\n\n[[quote:0]]\n\nJosef zuřil. „Vidím, že obyvatelé Vídně nejsou mé matce vděčni,“ řekl prý, „a že nejsou nakloněni ani mně. Češi snad mne budou milovat více!“\n\nV Praze zvonily hrany a tři dny se u Svatého Víta sloužily zádušní mše. V Židovském Městě vedl smutek vrchní rabín Landau, ten, který [[link:streets-without-paving-1757]]za obléhání zůstal ve městě[[/link]]. Šlo o královnu, která pražské Židy [[link:ten-thousand-neighbours-1744]]vyhnala z města[[/link]] a nikdy o nich nezačala smýšlet lépe. Poslechnout si ho přišli i úředníci. To, co řekl, šlo daleko za pouhou zdvořilost:\n\n[[quote:1]]\n\nV Milčicích si rychtář Vavák podrobně zapsal, jak zemřela a jak ji pohřbili. A vzpomněl si na časy, kdy se čeští králové pohřbívali v Praze. Popisovat to nebude, napsal; svět se tak divně obořil na český jazyk, že by to sotva kdo četl.\n\nČtyřicet let byla jejich královnou a přijela za nimi jen párkrát. Rudolf II. si [[link:the-emperor-moves-house-1583]]do Prahy přivezl celý dvůr[[/link]]. Ona jí vládla poštou.\n\n[[b]]A přece žádný král nedošel lidem tak hluboko do domů.[[/b]] Na dveře jim dala [[link:whats-your-number-1770]]číslo[[/link]], děti poslala [[link:off-to-school-1774]]do školy[[/link]] a [[link:the-golden-patent-1775]]černé na bílém[[/link]] stanovila, kolik dní sedlák dluží vrchnosti. Za [[link:a-hundred-carts-of-flour-1771]]hladomoru[[/link]] poslala mouku. V české lidové tradici bývá „naše královna“, žena a matka, kterou je třeba chránit.\n\nDruhý sloupec je stejně dlouhý. [[link:learning-from-the-enemy-1749]]Zrušila českou dvorskou kancelář[[/link]] a od té doby se o všem rozhodovalo ve Vídni. Tajné evangelíky vypovídali ze země ještě necelé tři týdny před její smrtí. Vysloužila si za to přezdívku macecha kacířů, později macecha Čechů.\n\nPomník jí Praha postavila až 20. října 2020, přesně 280 let po nástupu na trůn. Byl první v zemi a předcházela mu petice proti. Měří pět a půl metru, je bílý a hladký jako šachová figurka.\n\n[[b]]Někdo v ní vidí školy, jiný daně. Sochař jí tvář nedal.[[/b]]",
+      "zh": "1780年11月，玛丽亚·特蕾莎跟着大家去猎野鸡，坐在敞篷马车里淋了雨。她六十三岁，身子胖，喘不上气，丈夫去世十五年来只穿丧服。这场感冒后来转成了肺炎。\n\n约瑟夫跟母亲什么都要[[link:the-potato-war-1778]]吵上一架[[/link]]，这时却日夜守在她身边。11月29日晚上，他觉得母亲躺得不舒服，说：“陛下这样躺着不好受。”她答道：“用来死，够好了。”这是她最后一句话。\n\n她不久前刚加了一道酒税，维也纳人还没消气。布拉格历史学家佩尔策尔记下了那边的葬礼：\n\n[[quote:0]]\n\n约瑟夫气坏了，据说他当众讲：“我看维也纳人不感激我母亲，也不喜欢我。捷克人也许会更爱我一些！”\n\n布拉格敲响了丧钟，圣维特大教堂一连三天举行追思仪式。在犹太城，领着大家哀悼的是首席拉比兰道，[[link:streets-without-paving-1757]]围城时不肯离开[[/link]]的那一位。去世的这位女王，曾经把[[link:ten-thousand-neighbours-1744]]布拉格的犹太人赶出城[[/link]]，而且一直没有改变对他们的看法。官员们也来听了。兰道说的话，远远超出了客套：\n\n[[quote:1]]\n\n在米尔奇采村，村长瓦瓦克把女王的死和葬礼详细记了下来。写着写着，他想起从前波希米亚的国王都是葬在布拉格的。那时候怎么办丧事，他说就不写了：如今世道古怪，处处跟捷克语过不去，写了大概也没人看。\n\n她做了他们四十年女王，却只来过几回。鲁道夫二世当年把[[link:the-emperor-moves-house-1583]]整个宫廷搬到了布拉格[[/link]]，她是靠写信来管的。\n\n[[b]]可是没有哪位国王，像她这样一直管到老百姓的家里。[[/b]]她给[[link:whats-your-number-1770]]家家户户编了号[[/link]]，把[[link:off-to-school-1774]]孩子送进学校[[/link]]，又把农民一年该给领主干几天活[[link:the-golden-patent-1775]]写成了白纸黑字[[/link]]。[[link:a-hundred-carts-of-flour-1771]]闹饥荒[[/link]]时，她送来过面粉。在捷克民间传统里，她常常是“我们的女王”，一位需要人保护的妻子和母亲。\n\n另一本账也一样长。她[[link:learning-from-the-enemy-1749]]撤掉了波希米亚宫廷总署[[/link]]，从此大事都由维也纳说了算。直到她去世前不到三个星期，还有暗中信新教的人被赶出国境。她因此得了个外号，叫“异端的后妈”，后来又成了“捷克人的后妈”。\n\n直到2020年10月20日，布拉格才给她立了一座纪念碑，那天离她即位正好280年。这是全国第一座，立之前还有人请愿反对。雕像有五米半高，通体雪白，光溜溜的，像一枚棋子。\n\n[[b]]有人在她身上看见学校，有人看见税单。雕塑家没有给她刻上脸。[[/b]]",
+      "de": "Im November 1780 fuhr Maria Theresia zu einer Fasanenjagd mit und geriet im offenen Wagen in den Regen. Sie war dreiundsechzig, korpulent und kurzatmig und trug seit dem Tod ihres Mannes vor fünfzehn Jahren nur noch Trauer. Die Erkältung schlug auf die Lunge.\n\nJoseph, der mit ihr fast über alles [[link:the-potato-war-1778]]gestritten[[/link]] hatte, saß nun Tag und Nacht bei ihr. Am Abend des 29. November fand er, sie liege schlecht. „Eure Majestät liegen unbequem.“ „Zum Sterben bequem genug“, sagte sie. Es waren ihre letzten Worte.\n\nKurz zuvor hatte sie eine neue Getränkesteuer eingeführt, und das verzieh Wien ihr nicht. Der Prager Historiker Franz Martin Pelzel beschrieb das Begräbnis dort:\n\n[[quote:0]]\n\nJoseph war wütend. „Ich sehe, dass die Wiener meiner Mutter nicht dankbar sind“, soll er gesagt haben, „und mir sind sie auch nicht gewogen. Vielleicht werden die Böhmen mich mehr lieben!“\n\nIn Prag läuteten die Totenglocken, und drei Tage lang wurden im Veitsdom Trauerfeiern gehalten. In der Judenstadt führte Oberrabbiner Landau die Trauer an, derselbe, der [[link:streets-without-paving-1757]]während der Belagerung geblieben war[[/link]]. Sie galt der Königin, die [[link:ten-thousand-neighbours-1744]]die Prager Juden aus der Stadt vertrieben[[/link]] und nie besser über sie gedacht hatte. Auch Beamte kamen, um ihn zu hören. Was er sagte, ging weit über Höflichkeit hinaus:\n\n[[quote:1]]\n\nIm Dorf Milčice schrieb der Richter Vavák ausführlich auf, wie sie gestorben und begraben worden war. Dabei fielen ihm die Zeiten ein, als die böhmischen Könige noch in Prag bestattet wurden. Beschreiben werde er das nicht, meinte er; die Welt sei so seltsam über die tschechische Sprache hergefallen, dass es kaum jemand lesen würde.\n\nVierzig Jahre lang war sie ihre Königin gewesen und nur ein paarmal zu Besuch gekommen. Rudolf II. hatte [[link:the-emperor-moves-house-1583]]seinen ganzen Hof nach Prag geholt[[/link]]. Sie regierte es per Post.\n\n[[b]]Und doch war kein König den Leuten je so weit ins Haus gekommen.[[/b]] Sie setzte ihnen [[link:whats-your-number-1770]]eine Nummer an die Tür[[/link]], schickte [[link:off-to-school-1774]]die Kinder in die Schule[[/link]] und legte [[link:the-golden-patent-1775]]schwarz auf weiß[[/link]] fest, wie viele Tage ein Bauer seinem Herrn schuldete. In [[link:a-hundred-carts-of-flour-1771]]der Hungersnot[[/link]] schickte sie Mehl. In der tschechischen Volksüberlieferung ist sie oft „unsere Königin“, eine Frau und Mutter, die man beschützen muss.\n\nDie andere Spalte ist genauso lang. Sie [[link:learning-from-the-enemy-1749]]schaffte die Böhmische Hofkanzlei ab[[/link]], und fortan wurde alles in Wien entschieden. Noch keine drei Wochen vor ihrem Tod wurden heimliche Protestanten des Landes verwiesen. Dafür nannte man sie die Stiefmutter der Ketzer, später die Stiefmutter der Tschechen.\n\nEin Denkmal bekam sie in Prag erst am 20. Oktober 2020, genau 280 Jahre nach ihrer Thronbesteigung. Es war das erste im Land, und es hatte eine Petition dagegen gegeben. Fünfeinhalb Meter ist es hoch, weiß und glatt wie eine Schachfigur.\n\n[[b]]Die einen sehen in ihr die Schulen, die anderen die Steuern. Ein Gesicht hat ihr der Bildhauer nicht gegeben.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "In Vienna the people behaved so wildly and mockingly at her funeral that they had to be quieted, and in places broken up, by soldiers. They shouted out loud: She choked on the taxes she laid on us!",
+          "cz": "Ve Vídni se choval lid při jejím pohřbu tak nevázaně a posměšně, že jej museli utišit a místy rozehnat vojskem. Lidé křičeli hlasitě: Udusila se daněmi, které nám uložila!",
+          "zh": "在维也纳，百姓在她的葬礼上放肆嘲弄，不得不出动士兵让他们安静，有几处还得把人驱散。人们大声喊道：她是被自己加在我们头上的税噎死的！",
+          "de": "In Wien benahm sich das Volk bei ihrem Begräbnis so zügellos und spöttisch, dass man es mit Soldaten zur Ruhe bringen und stellenweise auseinandertreiben musste. Die Leute schrien laut: Sie ist an den Steuern erstickt, die sie uns auferlegt hat!"
+        },
+        "attribution": {
+          "en": "František Martin Pelcl, memoirs",
+          "cz": "František Martin Pelcl, Paměti",
+          "zh": "弗朗蒂舍克·马丁·佩尔策尔，《回忆录》",
+          "de": "Franz Martin Pelzel, Memoiren"
+        }
+      },
+      {
+        "text": {
+          "en": "Jews and non-Jews alike, we all waited eagerly for the chance to serve the queen with all our strength, not for any reward, but out of love alone. So we all did in the days of the siege of 1757.",
+          "cz": "Židé i nežidé, všichni jsme dychtivě čekali, kdy budeme moci královně posloužit ze všech sil, ne pro nějakou odměnu, ale jen z lásky. Tak jsme všichni činili za dnů obléhání roku 1757.",
+          "zh": "不论是不是犹太人，我们全都盼着有机会竭尽全力为女王效劳，不为半点报酬，只是出于爱。1757年围城的日子里，我们人人都是这样做的。",
+          "de": "Juden wie Nichtjuden, wir alle warteten sehnlich auf die Gelegenheit, der Königin mit ganzer Kraft zu dienen, nicht um irgendeinen Lohn, sondern allein aus Liebe. So taten wir es alle in den Tagen der Belagerung von 1757."
+        },
+        "attribution": {
+          "en": "Ezekiel Landau, Chief Rabbi of Prague, eulogy for Maria Theresa, December 1780",
+          "cz": "Ezechiel Landau, pražský vrchní rabín, smuteční řeč za Marii Terezii, prosinec 1780",
+          "zh": "布拉格首席拉比耶赫兹克尔·兰道，悼玛丽亚·特蕾莎，1780年12月",
+          "de": "Ezechiel Landau, Prager Oberrabbiner, Trauerrede auf Maria Theresia, Dezember 1780"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Crowned here in 1743, mourned here for three days in 1780",
+          "cz": "Roku 1743 tu byla korunována, roku 1780 tu za ni tři dny truchlili",
+          "zh": "1743年她在这里加冕，1780年人们在这里为她追思三天",
+          "de": "1743 wurde sie hier gekrönt, 1780 drei Tage lang betrauert"
+        }
+      },
+      {
+        "slug": "old-new-synagogue-1782601630704",
+        "relation": {
+          "en": "In 1757 Prague's Jews gave thanks here for the queen's victory at Kolín",
+          "cz": "Roku 1757 tu pražští Židé děkovali za královnino vítězství u Kolína",
+          "zh": "1757年，布拉格的犹太人在这里为女王的科林大捷举行感恩仪式",
+          "de": "1757 dankten die Prager Juden hier für den Sieg der Königin bei Kolin"
+        }
+      },
+      {
+        "slug": "new-royal-palace",
+        "relation": {
+          "en": "She had it rebuilt behind one long façade, and hardly ever stayed in it",
+          "cz": "Dala ho sjednotit za jedno dlouhé průčelí a skoro v něm nepobývala",
+          "zh": "她把这里改建成整齐的一长排，自己却几乎没来住过",
+          "de": "Sie ließ ihn hinter einer langen Fassade vereinen und wohnte kaum je darin"
+        }
+      },
+      {
+        "slug": "socha-marie-terezie",
+        "relation": {
+          "en": "Her monument by Jan Kovářík and Jan Proksa, unveiled in 2020",
+          "cz": "Její pomník od Jana Kováříka a Jana Proksy, odhalený roku 2020",
+          "zh": "她的纪念碑，扬·科瓦日克与扬·普罗克萨作，2020年揭幕",
+          "de": "Ihr Denkmal von Jan Kovářík und Jan Proksa, 2020 enthüllt"
+        }
+      }
+    ],
+    "images": [
+      "/history/queen-and-stepmother-1780.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, December 1780: the queen is dead, and everyone has a queen of their own to remember. An old woman weeps, a schoolboy looks up, a rabbi bows his head. The farmer has not made up his mind, and the shopkeeper is still holding the tax bill.",
+        "cz": "Praha, prosinec 1780: královna je mrtvá a každý vzpomíná na tu svou. Stařena pláče, školák zvedá oči, rabín sklání hlavu. Sedlák se ještě nerozhodl a kupec pořád drží v ruce daňový výměr.",
+        "zh": "1780年12月的布拉格：女王去世了，每个人想起的都是自己的那位女王。老妇人在抹眼泪，小学生抬头望着，拉比低下了头。农民还没想好该怎么看她，店主手里还捏着税单。",
+        "de": "Prag, Dezember 1780: Die Königin ist tot, und jeder denkt an seine eigene. Eine alte Frau weint, ein Schuljunge blickt auf, ein Rabbiner senkt den Kopf. Der Bauer ist sich noch nicht schlüssig, und der Krämer hält noch immer den Steuerbescheid in der Hand."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Maria_Theresa",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1740–1780",
+          "description": {
+            "en": "Radio Prague: the empress who left a mixed impression on the Czech lands",
+            "cz": "Radio Prague: císařovna, která v českých zemích zanechala smíšený dojem (anglicky)",
+            "zh": "布拉格广播电台：在捷克褒贬不一的女皇（英语）",
+            "de": "Radio Prag: die Kaiserin, die in den böhmischen Ländern einen zwiespältigen Eindruck hinterließ (auf Englisch)"
+          },
+          "url": "https://english.radio.cz/maria-theresa-empress-who-left-a-mixed-impression-czech-lands-8193664"
+        }
+      ]
+    }
+  },
+  // Sources: J. Schaller, Beschreibung der koenigl. Haupt- und Residenzstadt Prag I (1794), pp. 449-458
+  // (giants at the gate, 1757 damage in the Royal Garden, the Institute inscription);
+  // cs.wikipedia: Tereziansky ustav slechticen (Latin inscription), Prasny most (dung, 1757 fire,
+  // embankment 1769-70), Prazsky hrad, Nicolo Pacassi, Na prikope; english.radio.cz 8192375
+  // (V. Vlnas: barracks criticism, old styles behind the new shell).
+  {
+    "slug": "the-queen-does-up-the-house-1763",
+    "era": "age-of-absolutism",
+    "startYear": 1763.2,
+    "year": {
+      "en": "1763–1775",
+      "cz": "1763–1775",
+      "zh": "1763–1775年",
+      "de": "1763–1775"
+    },
+    "title": {
+      "en": "The Queen Does Up the House",
+      "cz": "Královna opravuje dům",
+      "zh": "女王修房子",
+      "de": "Die Königin renoviert"
+    },
+    "hookLine": {
+      "en": "The war is over and Prague is full of scaffolding. The queen gives the castle a long new front, and then hardly ever comes to stay.",
+      "cz": "Je po válce a Praha stojí pod lešením. Královna dá Hradu dlouhé nové průčelí, a pak v něm skoro nepobývá.",
+      "zh": "仗打完了，布拉格到处搭着脚手架。女王给城堡换了一张整整齐齐的新脸，自己却几乎没来住过。",
+      "de": "Der Krieg ist vorbei, und Prag steht voller Gerüste. Die Königin gibt der Burg eine lange neue Front und wohnt dann kaum je darin."
+    },
+    "summary": {
+      "en": "[[link:not-an-inch-1763]]The peace was signed[[/link]], and Prague could get on with its repairs. The largest building site was up on the hill.\n\nThe castle had in fact been under repair since before the war. The kings had lived in Vienna for well over a century, and the guns of the 1740s had done the roofs no good either. In 1755 the first part was finished: an old palace beside St George's, turned into a home for noblewomen without means. Over the door the queen put an inscription in Latin:\n\n[[quote:0]]\n\nThe next year the war began. The year after that, [[link:streets-without-paving-1757]]the Prussian shells[[/link]] came down on the castle. They smashed the great ball house and the orangery and mutilated the statues in the Royal Garden. By one account only a Hercules came through whole.\n\nSo the builders went on. The plans came from Nicolò Pacassi, the court architect in Vienna. What he had in front of him was a heap of houses from several centuries, some tall, some short, with gables, turrets and gaps between them. He filled in the ditches in front, closed the gaps and [[b]]hid the whole lot behind one long, straight front.[[/b]] The Matthias Gate, which had stood on its own since 1614, was walled into it like everything else. That is the castle you see from the river today.\n\nNot everyone was charmed. Later critics said it looked like a barracks. But behind the new front most of the old houses are still there. Pacassi had tidied up the way people do when guests are coming: he pushed everything into the cupboard and shut the door.\n\nThe front gate was given two stone giants by the sculptor Ignác František Platzer. Some twenty-five years later a guidebook to Prague introduced them to its readers like this:\n\n[[quote:1]]\n\nCopies of them stand there now, and visiting heads of state still walk in beneath the club and the dagger.\n\nThe cathedral had troubles of its own. The shells had barely stopped when, in 1760, lightning set its great tower on fire. Pacassi designed a new top for it, the green Baroque cap that has sat on the Gothic tower ever since. The organ below had burned to ashes in the siege. The new one took three years to build.\n\nThe wooden bridge at the castle's back door was in an even worse way. Its planks had been covered with a layer of dung, so that passing carts would not shake it to pieces, and in 1757 a Prussian firebomb had set it alight. In 1769 it was given up, and an earth embankment was built across the ravine instead. That one cannot burn.\n\nIn 1772 an Englishman, Charles Burney, came to Prague to hear its music. He found the new cathedral organ very large and finely toned. This is the city he saw:\n\n[[quote:2]]\n\nBut people were not only patching holes. On the Old Town Square, Count Goltz's pink-and-white palace was finished in 1765. The archbishop gave his palace a Rococo front. On Malta Square, František Turba got one too, after a fire had cleared the way. In the Jewish Town, which had burned down in 1754, the town hall was going up again. The old moat between the Old Town and the New was filled in bit by bit, and in time became a street. It is still called Na příkopě, \"On the Moat\".\n\nThe work on the castle took some twenty years in all. When it was done the queen had hundreds of fine rooms in Prague, and [[b]]hardly ever slept in any of them.[[/b]]\n\nThe houses were mended. Next, somebody came to count them.",
+      "cz": "[[link:not-an-inch-1763]]Mír byl podepsán[[/link]] a Praha se mohla pustit do oprav. Největší staveniště bylo nahoře na kopci.\n\nHrad se vlastně opravoval už před válkou. Králové žili dobrých sto let ve Vídni a děla ve čtyřicátých letech střechám také neprospěla. Roku 1755 byla hotová první část: starý palác vedle Svatého Jiří se proměnil v domov pro nemajetné šlechtičny. Nad vchod dala královna latinský nápis:\n\n[[quote:0]]\n\nRok nato začala válka. A ještě o rok později dopadaly na Hrad [[link:streets-without-paving-1757]]pruské granáty[[/link]]. Rozbily velkou míčovnu i oranžerii a zmrzačily sochy v Královské zahradě. Podle jednoho svědectví vyvázl celý jen Herkules.\n\nA tak se stavělo dál. Plány kreslil vídeňský dvorní architekt Nicolò Pacassi. Měl před sebou hromadu domů z několika století, vysokých i nízkých, se štíty, věžičkami a mezerami mezi nimi. Příkopy před nimi zasypal, mezery uzavřel a [[b]]všechno schoval za jedno dlouhé rovné průčelí.[[/b]] Zazdil do něj i Matyášovu bránu, která od roku 1614 stála sama. To je ten Hrad, který dnes vidíte od řeky.\n\nKaždého to nenadchlo. Pozdější kritici říkali, že to vypadá jako kasárna. Většina starých domů ale za novým průčelím stojí dodnes. Pacassi uklidil, jako se uklízí před návštěvou: všechno nacpal do skříně a zavřel dveře.\n\nK hlavní bráně přibyli dva kamenní obři od sochaře Ignáce Františka Platzera. Průvodce Prahou je asi o pětadvacet let později představil čtenářům takto:\n\n[[quote:1]]\n\nDnes tam stojí jejich kopie a hlavy cizích států dodnes vcházejí pod kyjem a dýkou.\n\nKatedrála měla vlastní trápení. Sotva přestaly padat granáty, zapálil roku 1760 její velkou věž blesk. Pacassi pro ni navrhl nový vršek, zelenou barokní helmu, která na gotické věži sedí dodnes. Varhany dole v kostele za obléhání shořely na popel. Nové se stavěly tři roky.\n\nDřevěný most u zadního vchodu do Hradu na tom byl ještě hůř. Jeho mostovku pokrývala vrstva hnoje, aby ji projíždějící vozy neroztřásly, a roku 1757 ho zapálila pruská puma. Roku 1769 to s ním vzdali a místo něj navršili přes rokli násep. Ten shořet nemůže.\n\nRoku 1772 přijel do Prahy za hudbou Angličan Charles Burney. Nové varhany v katedrále se mu zdály velmi velké a krásně znějící. A viděl takovéto město:\n\n[[quote:2]]\n\nJen u záplatování ale nezůstalo. Na Staroměstském náměstí byl roku 1765 hotov růžovobílý palác hraběte Goltze. Arcibiskup dal svému paláci rokokové průčelí. Na Maltézském náměstí si ho pořídil i František Turba, když mu dům vyhořel. V Židovském Městě, které roku 1754 vyhořelo, znovu rostla radnice. Starý příkop mezi Starým a Novým Městem se kus po kuse zasypával, až se z něj stala ulice. Dodnes se jmenuje Na příkopě.\n\nNa Hradě se stavělo celkem asi dvacet let. Když bylo hotovo, měla královna v Praze stovky krásných pokojů a [[b]]skoro nikdy v žádném z nich nespala.[[/b]]\n\nDomy byly opravené. A pak je přišel někdo spočítat.",
+      "zh": "[[link:not-an-inch-1763]]和约签了[[/link]]，布拉格可以安心修房子了。最大的一处工地在山上。\n\n其实城堡在开战以前就动工了。国王们搬去维也纳住了一百多年，40年代的炮火又没少糟蹋屋顶。1755年，第一处先完工：圣伊日教堂旁边的一座老宫殿，改成了收留清贫贵族女子的学院。女王让人在门口刻了一段拉丁文：\n\n[[quote:0]]\n\n第二年，战争爆发。又过一年，[[link:streets-without-paving-1757]]普鲁士人的炮弹[[/link]]落进了城堡。大球馆和橘园温室被打坏，皇家花园里的雕像缺胳膊少腿。据后来的记载，完好无损的只剩一尊赫拉克勒斯。\n\n那就接着修。画图纸的是维也纳的宫廷建筑师帕卡西。摆在他面前的，是几百年里陆续盖起来的一堆房子，高的高，矮的矮，有山墙，有小塔楼，中间还留着空隙。他填平了前面的壕沟，把空隙补上，[[b]]再用一道又长又直的外墙，把它们全都挡在了后面。[[/b]]连1614年起就独自站着的马蒂亚斯门，也一起砌了进去。今天从河边望见的城堡，就是这个样子。\n\n也有人不喜欢。后来的批评家说，这看着像兵营。不过新墙后面，老房子大多还在。帕卡西收拾屋子的办法，跟客人上门前的我们差不多：东西全塞进柜子里，把门一关。\n\n城堡大门口还添了两个石头巨人，是雕塑家普拉策尔的作品。二十多年后，一本介绍布拉格的书是这样写的：\n\n[[quote:1]]\n\n现在门口站的是复制品。各国元首来访，照样要从大棒和匕首底下走进去。\n\n大教堂也不走运。炮弹刚停，1760年，一道闪电又把大南塔点着了。帕卡西给它设计了新塔顶，就是那顶绿色的巴洛克帽子，在哥特式的塔身上一直戴到今天。教堂里的管风琴早在围城时就烧光了，重做一架花了三年。\n\n城堡后门那座木桥更惨。桥身早就不结实了，桥面上铺着一层粪肥，免得过路的大车把它震散。1757年，它又被普军的燃烧弹点着了。1769年，大家终于放弃了它，在山沟里堆起一道土堤来走路。这个烧不着。\n\n1772年，英国人伯尼来布拉格听音乐。他听了大教堂的新管风琴，说它又大又好听。他看见的是这样一座城：\n\n[[quote:2]]\n\n山下的人也不光是补窟窿，还盖起了新房子。老城广场上，戈尔兹伯爵那座粉白相间的宫殿1765年完工；大主教给自己的府邸换上了洛可可式的门面；马耳他广场上的图尔巴家失了火，索性也照这个样式重盖；犹太城1754年遭过大火，这时也在重建市政厅。老城和新城之间的旧护城壕一段段填平，后来成了一条街，名字就叫“壕沟上”。\n\n城堡前前后后修了二十来年。女王在布拉格有了几百间漂亮屋子，[[b]]却几乎没在里面睡过觉。[[/b]]\n\n房子修好了。下一步，有人来数了。",
+      "de": "[[link:not-an-inch-1763]]Der Frieden war unterschrieben[[/link]], und Prag konnte sich ans Reparieren machen. Die größte Baustelle lag oben auf dem Berg.\n\nAn der Burg wurde eigentlich schon vor dem Krieg gebaut. Die Könige wohnten seit gut hundert Jahren in Wien, und die Kanonen der vierziger Jahre hatten den Dächern auch nicht gutgetan. 1755 war der erste Teil fertig: Ein alter Palast neben St. Georg war zu einem Stift für mittellose adelige Damen geworden. Über den Eingang ließ die Königin eine lateinische Inschrift setzen:\n\n[[quote:0]]\n\nIm Jahr darauf begann der Krieg. Und noch ein Jahr später fielen [[link:streets-without-paving-1757]]die preußischen Bomben[[/link]] auf die Burg. Sie zerschlugen das große Ballhaus und die Orangerie und verstümmelten die Statuen im Königlichen Garten. Einem Bericht zufolge blieb nur ein Herkules ganz.\n\nAlso baute man weiter. Die Pläne zeichnete der Wiener Hofarchitekt Nicolò Pacassi. Vor sich hatte er einen Haufen Häuser aus mehreren Jahrhunderten, hohe und niedrige, mit Giebeln, Türmchen und Lücken dazwischen. Er ließ die Gräben davor zuschütten, schloss die Lücken und [[b]]versteckte alles hinter einer einzigen langen, geraden Front.[[/b]] Auch das Matthiastor, das seit 1614 frei gestanden hatte, wurde mit eingemauert. Das ist die Burg, die man heute vom Fluss aus sieht.\n\nNicht jeder war entzückt. Spätere Kritiker fanden, sie sehe aus wie eine Kaserne. Hinter der neuen Front stehen die alten Häuser aber größtenteils noch. Pacassi hatte aufgeräumt, wie man aufräumt, wenn Besuch kommt: alles in den Schrank und die Tür zu.\n\nAns Haupttor kamen zwei steinerne Riesen des Bildhauers Ignaz Franz Platzer. Gut zwanzig Jahre später stellte eine Beschreibung von Prag sie ihren Lesern so vor:\n\n[[quote:1]]\n\nHeute stehen dort Kopien, und Staatsgäste gehen noch immer unter Keule und Dolch hindurch.\n\nDer Dom hatte eigene Sorgen. Kaum fielen keine Bomben mehr, setzte 1760 ein Blitz seinen großen Turm in Brand. Pacassi entwarf ihm eine neue Spitze, die grüne Barockhaube, die bis heute auf dem gotischen Turm sitzt. Die Orgel unten in der Kirche war bei der Belagerung zu Asche verbrannt. An der neuen wurde drei Jahre gearbeitet.\n\nDer Holzbrücke am Hintereingang der Burg ging es noch schlechter. Auf ihren Bohlen lag eine Schicht Mist, damit die Fuhrwerke sie nicht auseinanderrüttelten, und 1757 hatte eine preußische Brandbombe sie angezündet. 1769 gab man sie auf und schüttete stattdessen einen Damm durch die Schlucht. Der kann nicht brennen.\n\n1772 kam der Engländer Charles Burney der Musik wegen nach Prag. Die neue Orgel im Dom fand er sehr groß und schön im Klang. Und so sah er die Stadt:\n\n[[quote:2]]\n\nBeim Flicken blieb es aber nicht. Am Altstädter Ring wurde 1765 das rosa-weiße Palais des Grafen Goltz fertig. Der Erzbischof gab seinem Palais eine Rokokofassade. Am Malteserplatz bekam auch Franz Turba eine, nachdem sein Haus abgebrannt war. In der Judenstadt, die 1754 abgebrannt war, entstand das Rathaus neu. Der alte Graben zwischen Altstadt und Neustadt wurde Stück für Stück zugeschüttet und mit der Zeit zur Straße. Sie heißt bis heute Na příkopě, „Am Graben“.\n\nAn der Burg baute man insgesamt rund zwanzig Jahre. Als alles fertig war, hatte die Königin in Prag Hunderte schöner Zimmer und [[b]]schlief fast nie in einem davon.[[/b]]\n\nDie Häuser waren repariert. Als Nächstes kam jemand, um sie zu zählen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Maria Theresa, pious, fortunate, august, now that peace has been secured at home and abroad, had this holy house built for the greater glory of God, the increase of divine worship and the comfort of the nobility, and endowed it at royal expense. In the year of the Redeemer 1755.",
+          "cz": "Marie Terezie, zbožná, šťastná, vznešená, když byl zajištěn mír doma i za hranicemi, dala zbudovat tento svatý dům k větší slávě Boží, k rozmnožení bohoslužby a k útěše šlechty a královským nákladem jej nadala. Léta Vykupitele 1755.",
+          "zh": "虔诚、有福而尊贵的玛丽亚·特蕾莎，于内外皆得安宁之后，为增天主之荣光、兴礼拜之事、慰贵族之心，命人建此圣所，并以王室经费供养。救主纪元1755年。",
+          "de": "Maria Theresia, die Fromme, Glückliche, Erhabene, ließ, nachdem die Ruhe im Innern und nach außen gesichert war, dieses heilige Haus zur größeren Ehre Gottes, zur Mehrung des Gottesdienstes und zum Trost des Adels errichten und stattete es auf königliche Kosten aus. Im Jahre des Erlösers 1755."
+        },
+        "attribution": {
+          "en": "Inscription on the Institute of Noblewomen, Prague Castle",
+          "cz": "Nápis na Ústavu šlechtičen, Pražský hrad",
+          "zh": "布拉格城堡贵族女子学院铭文",
+          "de": "Inschrift am Adeligen Damenstift, Prager Burg"
+        }
+      },
+      {
+        "text": {
+          "en": "On the two middle pillars of this railing are two colossal statues, which represent persons committing murder.",
+          "cz": "Na dvou prostředních pilířích této mříže jsou dvě obrovské sochy, které představují osoby při vraždě.",
+          "zh": "这道栅栏中间的两根柱子上，立着两座巨大的雕像，表现的是正在杀人的人。",
+          "de": "Auf den zwei mittlern Pfeilern dieses Gegitters sind zwei kolossalische Statuen, welche mordende Personen vorstellen."
+        },
+        "attribution": {
+          "en": "Jaroslaus Schaller, Description of the Royal Capital and Residence City of Prague, vol. 1, 1794",
+          "cz": "Jaroslav Schaller, Popis královského hlavního a sídelního města Prahy, sv. 1, 1794",
+          "zh": "雅罗斯拉夫·沙勒，《王家首都布拉格记述》第一卷，1794年",
+          "de": "Jaroslaus Schaller, Beschreibung der königlichen Haupt- und Residenzstadt Prag, Bd. 1, 1794"
         }
       },
       {
@@ -40046,30 +41163,75 @@ export const historyEvents = [
     ],
     "relatedLandmarks": [
       {
-        "slug": "olomouc",
+        "slug": "rozmbersky-palac-ustav-slechticen",
         "relation": {
-          "en": "Held out against Frederick for nearly two months in 1758, until his supply convoy was destroyed",
-          "cz": "Roku 1758 odolávala Fridrichovi skoro dva měsíce, dokud nebyl zničen jeho zásobovací konvoj",
-          "zh": "1758年顶住了腓特烈近两个月的围攻，直到他的补给车队被打掉",
-          "de": "Hielt 1758 fast zwei Monate gegen Friedrich stand, bis sein Nachschubzug vernichtet war"
+          "en": "The queen's home for noblewomen, opened in 1755; the inscription is over the corner entrance",
+          "cz": "Královnin ústav pro šlechtičny, otevřený roku 1755; nápis je nad nárožním vchodem",
+          "zh": "女王为贵族女子办的学院，1755年开张，铭文就在转角的门廊上",
+          "de": "Das Damenstift der Königin, 1755 eröffnet; die Inschrift steht über dem Eckeingang"
         }
       },
       {
-        "slug": "kaple-sv-krize-prazsky-hrad",
+        "slug": "micovna-prazskeho-hradu",
         "relation": {
-          "en": "The new chapel in the castle's Second Courtyard, built in 1758–1763 while the war went on",
-          "cz": "Nová kaple na druhém nádvoří Hradu, postavená v letech 1758–1763 ještě za války",
-          "zh": "城堡第二庭院里的新教堂，1758至1763年间边打仗边盖起来的",
-          "de": "Die neue Kapelle im Zweiten Burghof, 1758–1763 noch während des Krieges gebaut"
+          "en": "The great ball house in the Royal Garden, hit during the siege of 1757",
+          "cz": "Velká míčovna v Královské zahradě, zasažená za obléhání roku 1757",
+          "zh": "皇家花园里的大球馆，1757年围城时中弹",
+          "de": "Das große Ballhaus im Königlichen Garten, 1757 bei der Belagerung getroffen"
         }
       },
       {
-        "slug": "st-vitus-cathedral",
+        "slug": "prezidentsky-domek",
         "relation": {
-          "en": "Got a new organ in 1762–1765 to replace the one burned in the siege",
-          "cz": "V letech 1762–1765 dostala nové varhany místo těch, které shořely při obléhání",
-          "zh": "1762至1765年间重做了管风琴，原来那架在围城时烧掉了",
-          "de": "Bekam 1762–1765 eine neue Orgel anstelle der bei der Belagerung verbrannten"
+          "en": "All that is left of the orangery the Prussian shells wrecked",
+          "cz": "To, co zbylo z oranžerie rozbité pruskými granáty",
+          "zh": "橘园温室被普军炮弹打毁后，留下来的就是这一部分",
+          "de": "Was von der Orangerie blieb, die preußische Bomben zerstört hatten"
+        }
+      },
+      {
+        "slug": "new-royal-palace",
+        "relation": {
+          "en": "Pacassi's long front, with the older houses still behind it",
+          "cz": "Pacassiho dlouhé průčelí, za nímž dodnes stojí starší domy",
+          "zh": "帕卡西的那道长墙，老房子还藏在后面",
+          "de": "Pacassis lange Front, dahinter stehen noch immer die älteren Häuser"
+        }
+      },
+      {
+        "slug": "matyasova-brana",
+        "relation": {
+          "en": "It stood alone until Pacassi built his long front around it",
+          "cz": "Stála samostatně, dokud kolem ní Pacassi nepostavil své dlouhé průčelí",
+          "zh": "原本独自立着，帕卡西把它砌进了长墙里",
+          "de": "Es stand frei, bis Pacassi seine lange Front darum herum baute"
+        }
+      },
+      {
+        "slug": "brana-gigantu",
+        "relation": {
+          "en": "Platzer's two stone fighters, now replaced by copies",
+          "cz": "Dva Platzerovi kamenní zápasníci, dnes v kopiích",
+          "zh": "普拉策尔的两个石头巨人，如今是复制品",
+          "de": "Platzers zwei steinerne Kämpfer, heute durch Kopien ersetzt"
+        }
+      },
+      {
+        "slug": "velka-jizni-vez-katedraly",
+        "relation": {
+          "en": "Struck by lightning in 1760; the green cap is Pacassi's",
+          "cz": "Roku 1760 ji zapálil blesk; zelenou helmu navrhl Pacassi",
+          "zh": "1760年遭雷击起火，绿色塔顶是帕卡西设计的",
+          "de": "1760 vom Blitz in Brand gesetzt; die grüne Haube stammt von Pacassi"
+        }
+      },
+      {
+        "slug": "prasny-most",
+        "relation": {
+          "en": "The wooden bridge gave way to this embankment in 1769–1770",
+          "cz": "Dřevěný most tu v letech 1769–1770 nahradil násep",
+          "zh": "1769至1770年，木桥换成了这道土堤",
+          "de": "1769–1770 ersetzte dieser Damm die Holzbrücke"
         }
       },
       {
@@ -40089,20 +41251,89 @@ export const historyEvents = [
           "zh": "伯尼看见，这座教堂的墙里也嵌着炮弹",
           "de": "Auch in den Mauern dieser Kirche sah Burney Kanonenkugeln"
         }
+      },
+      {
+        "slug": "palac-goltz-kinskych",
+        "relation": {
+          "en": "Count Goltz's palace, begun before the war and finished after it",
+          "cz": "Palác hraběte Goltze, začatý před válkou a dokončený po ní",
+          "zh": "戈尔兹伯爵的宫殿，战前动工，战后才完工",
+          "de": "Das Palais des Grafen Goltz, vor dem Krieg begonnen und danach vollendet"
+        }
+      },
+      {
+        "slug": "archbishops-palace",
+        "relation": {
+          "en": "Its Rococo front dates from 1764–1765",
+          "cz": "Rokokové průčelí dostal v letech 1764–1765",
+          "zh": "1764至1765年换上洛可可式门面",
+          "de": "Die Rokokofassade stammt von 1764–1765"
+        }
+      },
+      {
+        "slug": "turbovsky-palac",
+        "relation": {
+          "en": "Rebuilt in Rococo style after the fire of 1765",
+          "cz": "Rokokově přestavěný po požáru roku 1765",
+          "zh": "1765年失火后，按洛可可式样重建",
+          "de": "Nach dem Brand von 1765 im Rokokostil umgebaut"
+        }
+      },
+      {
+        "slug": "zidovska-radnice",
+        "relation": {
+          "en": "Rebuilt in the 1760s after the fire of 1754",
+          "cz": "Po požáru roku 1754 znovu postavená v 60. letech",
+          "zh": "1754年毁于大火，60年代重建",
+          "de": "Nach dem Brand von 1754 in den 1760er Jahren neu errichtet"
+        }
+      },
+      {
+        "slug": "na-prikope",
+        "relation": {
+          "en": "The old moat, filled in between 1760 and 1780, became this street",
+          "cz": "Starý příkop, zasypaný v letech 1760–1780, se stal touto ulicí",
+          "zh": "1760至1780年间，旧护城壕填平，变成了这条街",
+          "de": "Der alte Graben, zwischen 1760 und 1780 zugeschüttet, wurde zu dieser Straße"
+        }
       }
     ],
     "images": [
-      "/history/not-an-inch-1763.webp"
+      "/history/the-queen-does-up-the-house-1763.webp"
     ],
     "imageCaptions": [
       {
-        "en": "Hubertusburg, February 1763: three envoys sign the peace in a palace stripped bare, with pale patches on the walls where the pictures used to hang. The table and chairs are borrowed. The innkeeper in the doorway is waiting to have them back.",
-        "cz": "Hubertusburg, únor 1763: tři vyslanci podepisují mír ve vyrabovaném zámku, kde po obrazech zbyly na zdech jen světlé skvrny. Stůl i židle jsou půjčené. Hostinský ve dveřích čeká, až mu je vrátí.",
-        "zh": "1763年2月，胡贝图斯堡：三位使节在被搬空的猎宫里签署和约，墙上只剩下挂过画的浅色印子。桌椅都是借来的，门口的客栈老板正等着搬回去。",
-        "de": "Hubertusburg, Februar 1763: Drei Gesandte unterzeichnen den Frieden in einem leer geplünderten Schloss, an dessen Wänden nur noch helle Flecken an die Gemälde erinnern. Tisch und Stühle sind geborgt. Der Wirt in der Tür wartet darauf, sie zurückzubekommen."
+        "en": "Prague Castle gets its new front, with a little imagination. Pacassi is pleased with his straight line, and one old gable will not go down. The queen likes it very much, and is already in the carriage.",
+        "cz": "Pražský hrad dostává nové průčelí, s trochou fantazie. Pacassi je se svou rovnou čárou spokojený a jeden starý štít se nechce schovat. Královně se to moc líbí, a už sedí v kočáře.",
+        "zh": "布拉格城堡换新脸，画面略带想象。帕卡西对自己那条直线很满意，有一座老山墙怎么也按不下去。女王也很喜欢，不过她已经坐上马车了。",
+        "de": "Die Prager Burg bekommt ihre neue Front, mit etwas Fantasie. Pacassi ist mit seiner geraden Linie zufrieden, und ein alter Giebel will nicht verschwinden. Der Königin gefällt es sehr, und sie sitzt schon in der Kutsche."
       }
     ],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Treaty_of_Hubertusburg"
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicol%C3%B2_Pacassi",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Prague Castle",
+          "description": {
+            "en": "Wikipedia: Prague Castle and its history",
+            "cz": "Wikipedie: Pražský hrad a jeho dějiny (anglicky)",
+            "zh": "维基百科：布拉格城堡及其历史（英语）",
+            "de": "Wikipedia: die Prager Burg und ihre Geschichte (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Prague_Castle"
+        },
+        {
+          "label": "1755–1775",
+          "description": {
+            "en": "Radio Prague: the rebuilding of the castle under Maria Theresa",
+            "cz": "Radio Prague: přestavba Hradu za Marie Terezie (anglicky)",
+            "zh": "布拉格广播电台：特蕾莎时期的城堡改建（英语）",
+            "de": "Radio Prag: der Umbau der Burg unter Maria Theresia (auf Englisch)"
+          },
+          "url": "https://english.radio.cz/reconstruction-prague-castle-under-empress-maria-theresa-8192375"
+        }
+      ]
+    }
   },
 ];
 

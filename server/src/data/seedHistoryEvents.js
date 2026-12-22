@@ -41689,6 +41689,1012 @@ export const historyEvents = [
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Estates_Theatre"
   },
+  // Sources: ct24.ceskatelevize.cz 1022387 (V. Ledvinka, H. Svatosova: Joseph's reasons, fate of the town halls, exam,
+  // Mass and election of 30 Apr 1784, salaries); J. Schaller, Beschreibung der Residenzstadt Prag I p. 62 (Hradschin:
+  // 199 houses, iron ell) and III pp. 11-12, 677-678 (Ferdinand I's ban, the archive), archive.org 10011972bsb,
+  // 10011974bsb; dspace.cuni.cz 20.500.11956/104368 (28 councillors); encyklopedie.praha2.cz 1916 (took office 9 Aug);
+  // cs.wikipedia: Znak Prahy (arms of the Old Town taken over, sword arm of 1649 for the defence of 1648).
+  {
+    "slug": "four-towns-one-city-1784",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1784.12,
+    "year": {
+      "en": "1784",
+      "cz": "1784",
+      "zh": "1784年",
+      "de": "1784"
+    },
+    "title": {
+      "en": "Four Towns, One City",
+      "cz": "Ze čtyř měst jedno",
+      "zh": "四城合一",
+      "de": "Aus vier Städten eine"
+    },
+    "hookLine": {
+      "en": "Prague turns out to be four towns with four town halls. The emperor thinks one would do.",
+      "cz": "Ukáže se, že Praha jsou čtyři města se čtyřmi radnicemi. Císař soudí, že by stačila jedna.",
+      "zh": "说是布拉格，其实是四座城、四个市政厅。皇帝觉得，一个就够了。",
+      "de": "Prag besteht, genau besehen, aus vier Städten mit vier Rathäusern. Der Kaiser findet, eines würde reichen."
+    },
+    "summary": {
+      "en": "Count Nostitz lived in Malá Strana. [[link:the-count-builds-a-theatre-1783]]His theatre[[/link]] stood in the Old Town. To see a play in his own house, he had to travel from one town to another.\n\nWhat people called Prague was really four towns: the Old Town, the New Town, Malá Strana and Hradčany. Each had its own town hall, council, coat of arms and archive. Hradčany had fewer than two hundred houses, castle included, and still had the full set. They shared one ring of walls, and for [[link:prague-was-never-one-city-1348]]more than four centuries[[/link]] that was about all they could agree to share.\n\nIt had been tried. Charles IV joined the Old Town and the New for ten years, the Hussites for a few. [[link:the-ten-year-rule-1528]]The last union[[/link]] also lasted ten, until King Ferdinand I broke it up. According to an eighteenth-century description of Prague, he left a warning as well:\n\n[[quote:0]]\n\nOn 12 February 1784 somebody proposed it all the same. [[b]]Fortunately it was the emperor, and there was nobody to punish him.[[/b]]\n\nFerdinand had been afraid of a Prague that was too strong. Joseph was not afraid of towns any more. He only saw four offices doing the work of one.\n\nSo the four towns became one Royal Capital City of Prague, divided into quarters numbered one to four. The town hall on the Old Town Square was kept. The New Town's became a court and a prison, Malá Strana's was used for storing files, and Hradčany's was sold. A few years later a visitor found the iron ell still nailed to its gate, once the measure for the local cloth merchants.\n\nThe four archives were to be brought together too. Ten years on, the same author looked in at the Old Town Hall:\n\n[[quote:1]]\n\nTwo places were left out. Vyšehrad was a fortress and belonged to the army. The Jewish Town went on being governed separately.\n\nUntil then a respected burgher could become a councillor. Now he needed an education, and had to pass an exam. [[b]]Running a city had become a profession.[[/b]]\n\nBefore anyone could be elected, [[link:the-river-comes-to-town-1784]]the river[[/link]] paid the new city a visit. The election was held on 30 April. First there was a solemn Mass in the Týn Church, then everybody walked across the square to vote. The first mayor of all Prague was a judge, Bernard Augustin Zahořanský, on 2,500 gulden a year. Under him came two deputies and twenty-eight councillors. All the salaries together came to 55,500 gulden. The count's theatre was said to have cost more.\n\nThe united city took over the arms of the Old Town, with the arm and sword won in [[link:it-ended-where-it-began-1648]]1648[[/link]]. The Jewish Town joined in 1850, as the fifth quarter.\n\nOne thing was never merged: [[link:whats-your-number-1770]]the house numbers[[/link]]. Each town had counted its own from one, and each still does. [[b]]On the red plates by Prague's front doors, the four towns are there to this day.[[/b]]",
+      "cz": "Hrabě Nostic bydlel na Malé Straně. [[link:the-count-builds-a-theatre-1783]]Jeho divadlo[[/link]] stálo na Starém Městě. Když chtěl do vlastního divadla, musel z jednoho města do druhého.\n\nTo, čemu se říkalo Praha, byla ve skutečnosti čtyři města: Staré Město, Nové Město, Malá Strana a Hradčany. Každé mělo vlastní radnici, radu, znak a archiv. Hradčany měly i s Hradem necelých dvě stě domů, a stejně jim nic z toho nechybělo. Všechna čtyři stála za jedněmi hradbami a [[link:prague-was-never-one-city-1348]]přes čtyři sta let[[/link]] to bylo skoro to jediné, o co se dokázala podělit.\n\nZkoušelo se to. Karel IV. spojil Staré Město s Novým na deset let, husité na pár. [[link:the-ten-year-rule-1528]]Poslední spojení[[/link]] vydrželo také deset, než ho zrušil král Ferdinand I. Podle jednoho popisu Prahy z osmnáctého století po sobě nechal i výstrahu:\n\n[[quote:0]]\n\n12. února 1784 to přesto někdo navrhl. [[b]]Naštěstí to byl císař a toho neměl kdo potrestat.[[/b]]\n\nFerdinand se bál příliš silné Prahy. Josef se už měst nebál. Viděl jen čtyři úřady, které dělají práci jednoho.\n\nA tak se ze čtyř měst stalo jedno královské hlavní město Praha, rozdělené na čtvrti s čísly od jedné do čtyř. Radnice na Staroměstském náměstí zůstala. Z novoměstské se stal soud a vězení, na malostranské se ukládaly spisy a hradčanská se prodala. O pár let později našel jeden návštěvník na jejích vratech ještě přibitý železný loket, kterým se kdysi řídili místní obchodníci se suknem.\n\nDohromady měly přijít i čtyři archivy. Po deseti letech nahlédl týž autor na Staroměstskou radnici:\n\n[[quote:1]]\n\nDvě místa zůstala stranou. Vyšehrad byl pevnost a patřil armádě. Židovské Město se spravovalo dál zvlášť.\n\nDo té doby se radním mohl stát vážený měšťan. Teď potřeboval vzdělání a musel složit zkoušku. [[b]]Ze správy města se stalo povolání.[[/b]]\n\nNež stačil být kdokoli zvolen, přišla se na nové město podívat [[link:the-river-comes-to-town-1784]]řeka[[/link]]. Volilo se 30. dubna. Nejdřív byla slavná mše v Týnském chrámu a pak se šlo přes náměstí k volbě. Prvním purkmistrem celé Prahy se stal soudce Bernard Augustin Zahořanský s platem 2 500 zlatých ročně. Pod sebou měl dva náměstky a osmadvacet radních. Všechny platy dělaly dohromady 55 500 zlatých. Hraběcí divadlo prý stálo víc.\n\nSpojené město převzalo znak Starého Města i s paží a mečem, které si vysloužilo roku [[link:it-ended-where-it-began-1648]]1648[[/link]]. Židovské Město se připojilo roku 1850 jako pátá čtvrť.\n\nJedno se nesloučilo nikdy: [[link:whats-your-number-1770]]domovní čísla[[/link]]. Každé město si je počítalo od jedničky a počítá si je tak dodnes. [[b]]Na červených cedulkách u pražských domů jsou ta čtyři města pořád.[[/b]]",
+      "zh": "诺斯蒂茨伯爵住在小城，[[link:the-count-builds-a-theatre-1783]]他的剧院[[/link]]盖在老城。他想去自己的剧院看场戏，得从一座城走到另一座城。\n\n大家嘴里的“布拉格”，其实是四座城：老城、新城、小城和城堡区。每座城都有自己的市政厅、议会、城徽和档案。城堡区最小，连城堡算上还不到两百栋房子，照样一件不少。四座城围在同一圈城墙里，[[link:prague-was-never-one-city-1348]]四百多年[[/link]]来，肯共用的差不多也就是这圈墙了。\n\n合并不是没试过。查理四世把老城和新城合了十年，胡斯派只合了几年。[[link:the-ten-year-rule-1528]]上一回[[/link]]也是十年，被国王斐迪南一世拆散了。据18世纪的一本布拉格记述，他还留下了一句警告：\n\n[[quote:0]]\n\n1784年2月12日，还是有人提了。[[b]]好在提的人是皇帝，没人罚得了他。[[/b]]\n\n斐迪南怕布拉格太强。约瑟夫已经不怕城市了，他只看见四个衙门在干一个衙门的活。\n\n于是四座城并成一座“王家首都布拉格”，底下分一、二、三、四区。市政厅留下老城广场那座。新城的改成法院和监狱，小城的拿来放卷宗，城堡区的卖掉了。几年后有人路过，看见大门上还钉着一把铁尺，从前是给布商量布作标准的。\n\n四座城的档案也要归到一处。过了十年，同一位作者去老城市政厅看了看：\n\n[[quote:1]]\n\n有两处没并进来。维谢赫拉德是要塞，归军队管。犹太城照旧单独管理。\n\n从前，有名望的市民就能当议员。现在要有学历，还得通过考试。[[b]]管理城市，成了一门职业。[[/b]]\n\n新政府还没选，[[link:the-river-comes-to-town-1784]]大水[[/link]]先来了一趟。4月30日才正式选举：先在泰恩教堂做一场隆重的弥撒，再穿过广场去投票。全布拉格的第一任市长是位法官，叫扎霍尔让斯基，年薪两千五百盾。手下有两位副市长、二十八位委员。所有人的薪水加起来，一年五万五千五百盾。据说伯爵的剧院花得比这还多。\n\n新布拉格沿用了老城的城徽，上面那只持剑的手臂，是[[link:it-ended-where-it-began-1648]]1648年[[/link]]守城挣来的。1850年，犹太城也并了进来，成为第五区。\n\n只有一样东西始终没有合并：[[link:whats-your-number-1770]]门牌号[[/link]]。当年各城从一号编起，到今天还是各编各的。[[b]]布拉格人家门口的红牌子上，那四座城都还在。[[/b]]",
+      "de": "Graf Nostitz wohnte auf der Kleinseite. [[link:the-count-builds-a-theatre-1783]]Sein Theater[[/link]] stand in der Altstadt. Wollte er im eigenen Haus ein Stück sehen, musste er von einer Stadt in die andere.\n\nWas man Prag nannte, waren in Wirklichkeit vier Städte: die Altstadt, die Neustadt, die Kleinseite und der Hradschin. Jede hatte ihr eigenes Rathaus, ihren Rat, ihr Wappen und ihr Archiv. Der Hradschin zählte samt der Burg keine zweihundert Häuser, und auch ihm fehlte nichts davon. Alle vier lagen hinter derselben Stadtmauer, und [[link:prague-was-never-one-city-1348]]mehr als vier Jahrhunderte lang[[/link]] war das so ziemlich alles, was sie miteinander teilen mochten.\n\nVersucht hatte man es. Karl IV. vereinigte Alt- und Neustadt für zehn Jahre, die Hussiten für ein paar. [[link:the-ten-year-rule-1528]]Die letzte Vereinigung[[/link]] hielt ebenfalls zehn, dann löste König Ferdinand I. sie auf. Einer Beschreibung Prags aus dem achtzehnten Jahrhundert zufolge hinterließ er auch eine Warnung:\n\n[[quote:0]]\n\nAm 12. Februar 1784 schlug es trotzdem jemand vor. [[b]]Zum Glück war es der Kaiser, und den konnte niemand bestrafen.[[/b]]\n\nFerdinand hatte ein allzu starkes Prag gefürchtet. Joseph fürchtete keine Städte mehr. Er sah nur vier Ämter, die die Arbeit von einem taten.\n\nSo wurde aus den vier Städten eine Königliche Hauptstadt Prag, eingeteilt in Viertel mit den Nummern eins bis vier. Das Rathaus am Altstädter Ring blieb. Aus dem Neustädter wurden Gericht und Gefängnis, im Kleinseitner lagerte man Akten, und das Hradschiner wurde verkauft. Ein paar Jahre später fand ein Besucher an seinem Tor noch die angenagelte eiserne Elle, nach der sich einst die Tuchhändler gerichtet hatten.\n\nAuch die vier Archive sollten zusammenkommen. Zehn Jahre danach sah derselbe Autor im Altstädter Rathaus nach:\n\n[[quote:1]]\n\nZwei Orte blieben draußen. Der Vyšehrad war eine Festung und gehörte der Armee. Die Judenstadt wurde weiterhin gesondert verwaltet.\n\nBis dahin konnte ein angesehener Bürger Ratsherr werden. Jetzt brauchte er Bildung und musste eine Prüfung bestehen. [[b]]Eine Stadt zu verwalten war ein Beruf geworden.[[/b]]\n\nNoch ehe jemand gewählt werden konnte, stattete [[link:the-river-comes-to-town-1784]]der Fluss[[/link]] der neuen Stadt einen Besuch ab. Gewählt wurde am 30. April. Zuerst gab es ein feierliches Hochamt in der Teynkirche, dann ging man über den Platz zur Wahl. Erster Bürgermeister von ganz Prag wurde ein Richter, Bernard Augustin Zahořanský, mit 2.500 Gulden im Jahr. Unter ihm standen zwei Vizebürgermeister und achtundzwanzig Räte. Alle Gehälter zusammen machten 55.500 Gulden. Das Theater des Grafen soll mehr gekostet haben.\n\nDie vereinigte Stadt übernahm das Wappen der Altstadt mit dem Schwertarm, den diese sich [[link:it-ended-where-it-began-1648]]1648[[/link]] verdient hatte. Die Judenstadt kam 1850 als fünftes Viertel hinzu.\n\nEines wurde nie vereinigt: [[link:whats-your-number-1770]]die Hausnummern[[/link]]. Jede Stadt hatte ihre eigenen von eins an gezählt, und das tut sie bis heute. [[b]]Auf den roten Schildern an Prags Haustüren gibt es die vier Städte noch immer.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Whoever should again propose the union of these two towns shall be punished in his property, his honour and his life.",
+          "cz": "Kdo by znovu navrhl spojení těchto dvou měst, budiž potrestán na statcích, na cti i na hrdle.",
+          "zh": "谁若再提议将这两座城合并，便以其财产、名誉和性命论罪。",
+          "de": "Derjenige soll an seinen Gütern, Ehre und Leben gestraft werden, der die Vereinigung dieser zwei Städte abermals in Vorschlag bringen möchte."
+        },
+        "attribution": {
+          "en": "Ferdinand I's order on the Old and New Towns, as reported by Jaroslaus Schaller, Description of Prague, vol. 3, 1796",
+          "cz": "Nařízení Ferdinanda I. o Starém a Novém Městě, jak je podává Jaroslav Schaller, Popis Prahy, sv. 3, 1796",
+          "zh": "斐迪南一世关于老城与新城的命令，据雅罗斯拉夫·沙勒《王家首都布拉格记述》第三卷，1796年",
+          "de": "Anordnung Ferdinands I. über Alt- und Neustadt, nach Jaroslaus Schaller, Beschreibung der königlichen Haupt- und Residenzstadt Prag, Bd. 3, 1796"
+        }
+      },
+      {
+        "text": {
+          "en": "Here one finds an archive that is very rich in all sorts of old documents and charters, but has so far not been put in order.",
+          "cz": "Nachází se zde archiv na rozličné staré dokumenty a listiny sice velmi bohatý, avšak dosud neuspořádaný.",
+          "zh": "此处有一座档案馆，各种古老的文书与契据极为丰富，只是至今尚未整理。",
+          "de": "Man trifft hier ein an verschiedenen alten Dokumenten und Urkunden zwar sehr reiches, aber doch bisher nicht eingerichtetes Archiv an."
+        },
+        "attribution": {
+          "en": "Jaroslaus Schaller, from the same volume",
+          "cz": "Jaroslav Schaller, z téhož svazku",
+          "zh": "雅罗斯拉夫·沙勒，出自同一卷",
+          "de": "Jaroslaus Schaller, aus demselben Band"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "nostick-palace-ministry-of-culture-of-the-czech-republic-1782395857267",
+        "relation": {
+          "en": "The count's home, in Malá Strana",
+          "cz": "Hraběcí sídlo na Malé Straně",
+          "zh": "伯爵的家，在小城",
+          "de": "Das Haus des Grafen auf der Kleinseite"
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The count's theatre, in another town",
+          "cz": "Hraběcí divadlo v jiném městě",
+          "zh": "伯爵的剧院，在另一座城",
+          "de": "Das Theater des Grafen in einer anderen Stadt"
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "From 1784 the only town hall of the united city",
+          "cz": "Od roku 1784 jediná radnice spojeného města",
+          "zh": "1784年起，合并后的布拉格只用这一座市政厅",
+          "de": "Seit 1784 das einzige Rathaus der vereinigten Stadt"
+        }
+      },
+      {
+        "slug": "novomestska-radnice",
+        "relation": {
+          "en": "It lost its council and became a court and a prison",
+          "cz": "Přišla o radu a stal se z ní soud a vězení",
+          "zh": "议会没了，改成法院和监狱",
+          "de": "Es verlor seinen Rat und wurde Gericht und Gefängnis"
+        }
+      },
+      {
+        "slug": "malostranska-beseda",
+        "relation": {
+          "en": "Malá Strana's town hall, left to store files",
+          "cz": "Malostranská radnice, kde se pak ukládaly spisy",
+          "zh": "小城的市政厅，后来用来放卷宗",
+          "de": "Das Kleinseitner Rathaus, in dem man dann Akten lagerte"
+        }
+      },
+      {
+        "slug": "zidovska-radnice",
+        "relation": {
+          "en": "The Jewish Town stayed outside the union until 1850",
+          "cz": "Židovské Město zůstalo mimo spojenou Prahu až do roku 1850",
+          "zh": "犹太城当时没有并入，要等到1850年",
+          "de": "Die Judenstadt blieb bis 1850 außerhalb der Vereinigung"
+        }
+      },
+      {
+        "slug": "tyn-church",
+        "relation": {
+          "en": "The Mass before the election of 30 April 1784",
+          "cz": "Mše před volbou 30. dubna 1784",
+          "zh": "1784年4月30日选举前，先在这里做弥撒",
+          "de": "Das Hochamt vor der Wahl am 30. April 1784"
+        }
+      },
+      {
+        "slug": "rezidence-primatora",
+        "relation": {
+          "en": "The official residence of today's mayor",
+          "cz": "Oficiální sídlo dnešního primátora",
+          "zh": "如今市长的官邸",
+          "de": "Die Residenz des heutigen Oberbürgermeisters"
+        }
+      }
+    ],
+    "images": [
+      "/history/four-towns-one-city-1784.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague in the winter of 1784, with the castle for Hradčany, St Nicholas for Malá Strana, the Týn Church and the clock for the Old Town and the New Town Hall for the New. The merger is real, the hug is not. Joseph is pleased either way.",
+        "cz": "Praha v zimě roku 1784: Hrad za Hradčany, svatý Mikuláš za Malou Stranu, Týnský chrám a orloj za Staré Město a Novoměstská radnice za Nové. Spojení je skutečné, objetí ne. Josef je spokojený tak jako tak.",
+        "zh": "1784年冬天的布拉格：城堡代表城堡区，圣尼古拉斯教堂代表小城，泰恩教堂和天文钟代表老城，新城市政厅代表新城。合并是真的，拥抱是编的。反正约瑟夫很满意。",
+        "de": "Prag im Winter 1784: die Burg für den Hradschin, St. Nikolaus für die Kleinseite, Teynkirche und Uhr für die Altstadt, das Neustädter Rathaus für die Neustadt. Die Vereinigung ist echt, die Umarmung nicht. Joseph ist so oder so zufrieden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mayor_of_Prague",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1784",
+          "description": {
+            "en": "Czech Television: historians on how the four towns became one (in Czech)",
+            "cz": "ČT24: historici o tom, jak se ze čtyř měst stalo jedno",
+            "zh": "捷克电视台：历史学家谈四城合并（捷克语）",
+            "de": "Tschechisches Fernsehen: Historiker über die Vereinigung der vier Städte (auf Tschechisch)"
+          },
+          "url": "https://ct24.ceskatelevize.cz/archiv/1022387-spojene-mesto-prazske"
+        }
+      ]
+    }
+  },
+  // Sources: L. Elleder, J. Munzar, Meteorologicke zpravy 57/5, 2004 (hour by hour, wagons on the ice, ballad Truchliva
+  // novina, Pelcl's boats, weirs, angel found 2004); dspace.cuni.cz 20.500.11956/104368 (30 cm an hour, St Giles, four of
+  // five soldiers dead, nine people in the trees, Clary and Hermann's letter of 8 May 1784, Prager Zeitung no. 18 of
+  // 6 Mar 1784, the collection); novinky.cz 40312968 (the soldier who clung to the pier); cs.wikipedia: Povoden v Cechach
+  // (1784) (785 houses, Laki); J. Schaller, Beschreibung II pp. 339-344, archive.org 10011973bsb (Judith Bridge visible in
+  // summer, five years, 130,871 fl., way to Kampa, keep right). Sources disagree on the Old Town Square: left out.
+  {
+    "slug": "the-river-comes-to-town-1784",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1784.16,
+    "year": {
+      "en": "February 1784",
+      "cz": "únor 1784",
+      "zh": "1784年2月",
+      "de": "Februar 1784"
+    },
+    "title": {
+      "en": "The River Comes to Town",
+      "cz": "Řeka přišla do města",
+      "zh": "大水进城",
+      "de": "Der Fluss kommt in die Stadt"
+    },
+    "hookLine": {
+      "en": "Prague has been one city for sixteen days and has no mayor yet. Then the ice on the Vltava breaks.",
+      "cz": "Praha je šestnáct dní jedním městem a ještě nemá purkmistra. Vtom se na Vltavě hnou ledy.",
+      "zh": "布拉格合成一座城才十六天，市长还没选出来，伏尔塔瓦河的冰裂了。",
+      "de": "Prag ist seit sechzehn Tagen eine einzige Stadt und hat noch keinen Bürgermeister. Da bricht auf der Moldau das Eis."
+    },
+    "summary": {
+      "en": "The winter of 1784 was so hard that loaded wagons drove across the Vltava on the ice. Many now blame a volcano that had erupted in Iceland the summer before. Then, in the last week of February, it turned warm and poured with rain, and all the snow in Bohemia began to melt at once.\n\nOn the morning of the 27th the ice in Prague broke and floated quietly away. By evening the water had even dropped a little. It looked as if the worst was over.\n\nAt eleven that night the river began to climb, a foot an hour. By four it had reached the Clam-Gallas Palace, and it went on to the steps of St Giles. A street ballad sang of it:\n\n[[quote:0]]\n\nAt six in the morning ice and timber broke away part of a pier of the Charles Bridge, and the guardhouse on it fell into the river. There were five soldiers inside. [[b]]Four of them died.[[/b]] The fifth clung to the pier and was saved.\n\nOn Střelecký Island nine people had spent the night in the treetops. Boats fetched them in the morning. Around the Nostitz Palace, the historian Pelcl noted, people were going about in little boats.\n\n[[link:four-towns-one-city-1784]]The united city[[/link]] was sixteen days old and had not elected its council. So at half past seven somebody woke Count Clary, of the provincial government. He had gout, but he got up.\n\nMany of the Old Town's ovens were under water. Clary had the New Town's bakers bring all their bread to the town hall. The army's bakery worked through the night, with sixty New Town journeymen to help. There were not enough boats, so the timber floating in the streets was nailed together into rafts. [[b]]The first thing the new city did together was bake bread.[[/b]]\n\nClary's colleague Hermann went by boat to inspect the Jewish Town. Another boat ran into his, and he went overboard. The newspaper reported:\n\n[[quote:1]]\n\nThe young man had forgotten nothing: Jewish law puts saving a life before the Sabbath. [[b]]The one town left out of the new Prague had fished out its inspector.[[/b]]\n\nBy Sunday the water was falling, and by Monday the river had frozen over again. In Prague 785 houses had been flooded. A collection was held for the victims, and a tenth of it went to the Jewish Town. Some people changed their names in order to be helped twice.\n\nThe weirs had burst, and that summer the river was so low that the arches of the old [[link:judith-bridge-1170]]Judith Bridge[[/link]] could be seen on the bottom. The Charles Bridge took five years to repair and cost 130,000 gulden, about as much as two of the count's theatres. It was given a new way down to Kampa and wider pavements:\n\n[[quote:2]]\n\nAnd on the pavements, everyone was to keep to the right.\n\nThe flood had also taken a stone angel from the bridge. [[b]]Divers found it in 2004.[[/b]]",
+      "cz": "Zima roku 1784 byla tak krutá, že přes Vltavu jezdily po ledu naložené vozy. Dnes se to často přičítá sopce, která léto předtím vybuchla na Islandu. V posledním únorovém týdnu se pak oteplilo, spustil se liják a všechen sníh v Čechách začal tát naráz.\n\nRáno 27. února se v Praze hnuly ledy a klidně odpluly. K večeru voda dokonce trochu klesla. Vypadalo to, že nejhorší je pryč.\n\nV jedenáct v noci začala řeka stoupat, o třicet centimetrů za hodinu. Ve čtyři byla u Clam-Gallasova paláce a došla až ke schodům svatého Jiljí. Zpívalo se o tom v kramářské písni:\n\n[[quote:0]]\n\nV šest ráno strhly kry a dřevo část pilíře Karlova mostu a strážnice, která na něm stála, se zřítila do řeky. Bylo v ní pět vojáků. [[b]]Čtyři zahynuli.[[/b]] Pátý se zachytil pilíře a zachránil se.\n\nNa Střeleckém ostrově strávilo devět lidí noc v korunách stromů. Ráno pro ně připluly lodě. Kolem Nostického paláce, poznamenal si historik Pelcl, se jezdilo na lodičkách.\n\n[[link:four-towns-one-city-1784]]Spojenému městu[[/link]] bylo šestnáct dní a magistrát ještě nemělo zvolený. A tak v půl osmé kdosi vzbudil hraběte Claryho ze zemského gubernia. Měl dnu, ale vstal.\n\nMnoho staroměstských pecí bylo pod vodou. Clary nařídil novoměstským pekařům, aby všechen chléb přivezli k radnici. Vojenská pekárna pekla celou noc a na pomoc dostala šedesát tovaryšů z Nového Města. Lodí bylo málo, a tak se z trámů, které pluly ulicemi, stloukaly prámy. [[b]]První, co nové město udělalo společně, bylo, že napeklo chleba.[[/b]]\n\nClaryho kolega Hermann se vydal na lodi obhlédnout Židovské Město. Vrazila do něj jiná loď a on spadl do vody. Noviny o tom napsaly:\n\n[[quote:1]]\n\nMladík nezapomněl na nic: záchrana života má podle židovského práva přednost před šabatem. [[b]]Jediné město, které do nové Prahy nevzali, vytáhlo z vody jejího inspektora.[[/b]]\n\nV neděli už voda opadávala a v pondělí byla řeka znovu zamrzlá. V Praze zatopila 785 domů. Pro postižené se uspořádala sbírka a desetina z ní šla Židovskému Městu. Někteří lidé si změnili jméno, aby dostali pomoc dvakrát.\n\nJezy se protrhly a v létě byla řeka tak nízká, že na dně byly vidět oblouky starého [[link:judith-bridge-1170]]Juditina mostu[[/link]]. Karlův most se opravoval pět let a stálo to 130 000 zlatých, asi jako dvě hraběcí divadla. Dostal nový sestup na Kampu a širší chodníky:\n\n[[quote:2]]\n\nA po chodnících se mělo chodit vpravo.\n\nPovodeň vzala z mostu i kamenného anděla. [[b]]Potápěči ho našli v roce 2004.[[/b]]",
+      "zh": "1784年的冬天冷得出奇，伏尔塔瓦河上能走满载的大车。如今常有人把这笔账算在冰岛头上，前一年夏天，那里有座火山爆发了。到了2月最后一周，天突然转暖，大雨倾盆，全波希米亚的积雪一起化了。\n\n27日早上，布拉格河面的冰裂开，平平静静地漂走了。傍晚水位还降了一点，看上去最坏的已经过去。\n\n夜里十一点，河水开始猛涨，一小时涨三十厘米。凌晨四点漫到克拉姆-加拉斯宫，后来一直淹到圣吉利斯教堂的台阶。街头有人把它编成了歌：\n\n[[quote:0]]\n\n清晨六点，冰块和木料撞塌了查理大桥的半个桥墩，上面的岗亭掉进河里。里面有五个士兵，[[b]]四个死了。[[/b]]剩下一个抓住桥墩，活了下来。\n\n射手岛上，九个人在树上熬了一夜，早上才有船来接。历史学家佩尔策尔记了一笔：诺斯蒂茨宫周围，大家在划小船。\n\n[[link:four-towns-one-city-1784]]合并后的布拉格[[/link]]才十六天大，市政府还没选出来。七点半，有人叫醒了省政府的克拉里伯爵。他正犯痛风，还是起来了。\n\n老城的许多烤炉泡在水里。克拉里下令，新城的面包师把面包全送到市政厅来。军队的面包房通宵开工，又从新城调去六十个伙计帮忙。船不够，就把街上漂着的木料钉成筏子。[[b]]新布拉格齐心协力干的第一件事，是烤面包。[[/b]]\n\n克拉里的同事赫尔曼坐船去犹太城查看，被另一条船一撞，掉进了水里。报纸是这样写的：\n\n[[quote:1]]\n\n小伙子其实什么也没忘：按犹太教规，救人本来就比安息日要紧。[[b]]没被并进布拉格的那座城，把布拉格派来视察的官员捞了上来。[[/b]]\n\n星期天水退了，星期一河面又冻上了。全城淹了785栋房子。大家为灾民募捐，十分之一分给了犹太城。也有人改名换姓，想领两份。\n\n河上的水坝冲垮了，那年夏天水浅得能看见河底[[link:judith-bridge-1170]]朱迪斯桥[[/link]]的老桥拱。查理大桥修了五年，花了十三万盾，差不多够盖两座伯爵的剧院。桥上新开了一条通往坎帕岛的路，人行道也加宽了：\n\n[[quote:2]]\n\n走人行道，一律靠右。\n\n大水还带走了桥上的一尊石头天使。[[b]]2004年，潜水员找到了它。[[/b]]",
+      "de": "Der Winter 1784 war so hart, dass beladene Wagen über das Eis der Moldau fuhren. Heute gibt man oft einem Vulkan die Schuld, der im Sommer davor auf Island ausgebrochen war. In der letzten Februarwoche wurde es dann warm, es goss in Strömen, und aller Schnee in Böhmen begann auf einmal zu schmelzen.\n\nAm Morgen des 27. brach in Prag das Eis und trieb ruhig davon. Am Abend war das Wasser sogar ein wenig gefallen. Es sah aus, als sei das Schlimmste vorbei.\n\nUm elf Uhr nachts begann der Fluss zu steigen, dreißig Zentimeter in der Stunde. Um vier war er am Palais Clam-Gallas, und er kam bis an die Stufen von St. Ägidius. Ein Bänkellied sang davon:\n\n[[quote:0]]\n\nUm sechs Uhr früh rissen Eis und Holz einen Teil eines Pfeilers der Karlsbrücke weg, und das Wachhaus darauf stürzte in den Fluss. Fünf Soldaten waren darin. [[b]]Vier von ihnen starben.[[/b]] Der fünfte klammerte sich an den Pfeiler und wurde gerettet.\n\nAuf der Schützeninsel hatten neun Menschen die Nacht in den Baumkronen verbracht. Am Morgen holten Boote sie ab. Um das Palais Nostitz, notierte der Historiker Pelzel, fuhr man in kleinen Booten.\n\n[[link:four-towns-one-city-1784]]Die vereinigte Stadt[[/link]] war sechzehn Tage alt und hatte noch keinen Magistrat gewählt. Also weckte jemand um halb acht den Grafen Clary vom Landesgubernium. Er hatte die Gicht, stand aber auf.\n\nViele Altstädter Backöfen standen unter Wasser. Clary ließ die Neustädter Bäcker ihr ganzes Brot zum Rathaus bringen. Die Militärbäckerei arbeitete die Nacht durch, und sechzig Neustädter Gesellen halfen mit. Boote gab es zu wenige, also nagelte man das Holz, das durch die Straßen trieb, zu Flößen zusammen. [[b]]Das Erste, was die neue Stadt gemeinsam tat, war Brotbacken.[[/b]]\n\nClarys Kollege Hermann fuhr mit dem Boot in die Judenstadt, um nach dem Rechten zu sehen. Ein anderes Boot rammte seines, und er ging über Bord. Die Zeitung berichtete:\n\n[[quote:1]]\n\nDer junge Mann hatte nichts vergessen: Nach jüdischem Gesetz geht die Rettung eines Lebens dem Sabbat vor. [[b]]Die einzige Stadt, die man nicht ins neue Prag aufgenommen hatte, zog dessen Inspektor aus dem Wasser.[[/b]]\n\nAm Sonntag fiel das Wasser schon, und am Montag war der Fluss wieder zugefroren. In Prag waren 785 Häuser überschwemmt worden. Man sammelte für die Opfer, und ein Zehntel ging an die Judenstadt. Manche änderten ihren Namen, um zweimal Hilfe zu bekommen.\n\nDie Wehre waren gebrochen, und im Sommer stand der Fluss so niedrig, dass man auf dem Grund die Bögen der alten [[link:judith-bridge-1170]]Judithbrücke[[/link]] sah. Die Reparatur der Karlsbrücke dauerte fünf Jahre und kostete 130.000 Gulden, etwa so viel wie zwei Theater des Grafen. Sie bekam einen neuen Zugang zur Insel Kampa und breitere Gehwege:\n\n[[quote:2]]\n\nUnd auf den Gehwegen sollte man sich rechts halten.\n\nDie Flut hatte auch einen steinernen Engel von der Brücke gerissen. [[b]]Taucher fanden ihn 2004.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "No one is so old that he could remember the water ever rising so… This year it grew worse still, for as the marks show, it stood an ell higher.",
+          "cz": "Žádný není tak starý, jenž by to pamatoval, že by se tak voda zdvihla… Nynějšího přece roku ještě hůřeji vzrostla, neb jak známky ukazují, o loket vejše byla.",
+          "zh": "再老的老人也不记得，河水几时涨成这样……今年涨得更凶，看那水位刻痕，又高出一肘。",
+          "de": "Keiner ist so alt, dass er sich erinnern könnte, dass das Wasser je so gestiegen wäre… In diesem Jahr wuchs es noch ärger, denn wie die Marken zeigen, stand es eine Elle höher."
+        },
+        "attribution": {
+          "en": "Sorrowful News of This Year’s Memorable Flood, broadside ballad, 1784 (abridged)",
+          "cz": "Truchlivá novina o letošní pamětihodné povodni, kramářská píseň, 1784 (kráceno)",
+          "zh": "街头歌谣《今年难忘大水之哀讯》，1784年（有删节）",
+          "de": "Traurige Zeitung von der diesjährigen denkwürdigen Flut, tschechisches Bänkellied, 1784 (gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "He would have lost his life, had there not been in the same boat a young Jew who, out of love for his neighbour, forgot his Talmud and Sabbath and pulled him out by the pigtail.",
+          "cz": "Byl by přišel o život, kdyby na téže loďce nebyl mladý žid, který z lásky k bližnímu zapomněl na svůj talmud i šábes a vytáhl ho za cop.",
+          "zh": "若不是同船有一位年轻的犹太人，他早已丧命。这位青年出于对邻人的爱，忘了自己的《塔木德》和安息日，揪住他的辫子，把他拉了上来。",
+          "de": "Er würde das Leben eingebüßt haben, wenn sich nicht auf dem nämlichen Kahne ein junger Jude befunden hätte, der aus Nächstenliebe seinen Talmud und Schabbas vergaß und denselben beim Haarzopfe herauszog."
+        },
+        "attribution": {
+          "en": "Prager Zeitung, supplement, 6 March 1784",
+          "cz": "Prager Zeitung, příloha, 6. března 1784",
+          "zh": "《布拉格报》增刊，1784年3月6日",
+          "de": "Prager Zeitung, Beilage, 6. März 1784"
+        }
+      },
+      {
+        "text": {
+          "en": "So that in such events the people there may flee to the bridge, and thus be able to save their lives.",
+          "cz": "Aby se odtud lidé při podobných událostech mohli utéci na most, a tak si zachránit život.",
+          "zh": "以便再遇此类事件时，那里的人可以逃到桥上，保全性命。",
+          "de": "Damit sich die Leute von dannen bei dergleichen Vorfällen nach der Brücke flüchten und also ihr Leben retten könnten."
+        },
+        "attribution": {
+          "en": "Jaroslaus Schaller on the new way from Kampa, Description of Prague, vol. 2, 1795",
+          "cz": "Jaroslav Schaller o novém přístupu z Kampy, Popis Prahy, sv. 2, 1795",
+          "zh": "雅罗斯拉夫·沙勒谈坎帕岛的新桥口，《王家首都布拉格记述》第二卷，1795年",
+          "de": "Jaroslaus Schaller über den neuen Zugang von der Kampa, Beschreibung der königlichen Haupt- und Residenzstadt Prag, Bd. 2, 1795"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "clam-gallasuv-palac",
+        "relation": {
+          "en": "The water was here by four in the morning",
+          "cz": "Ve čtyři ráno byla voda tady",
+          "zh": "凌晨四点，水漫到了这里",
+          "de": "Um vier Uhr früh war das Wasser hier"
+        }
+      },
+      {
+        "slug": "kostel-sv-jilji",
+        "relation": {
+          "en": "The flood came up to its steps",
+          "cz": "Povodeň došla až k jeho schodům",
+          "zh": "大水淹到了教堂的台阶",
+          "de": "Die Flut kam bis an seine Stufen"
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "It lost part of a pier and its guardhouse; the repairs took five years",
+          "cz": "Přišel o část pilíře a strážnici, opravoval se pět let",
+          "zh": "塌了半个桥墩和岗亭，修了五年",
+          "de": "Sie verlor einen Teil eines Pfeilers und das Wachhaus; die Reparatur dauerte fünf Jahre"
+        }
+      },
+      {
+        "slug": "strelecky-ostrov",
+        "relation": {
+          "en": "Nine people spent the night in the trees here",
+          "cz": "Devět lidí tu strávilo noc na stromech",
+          "zh": "九个人在这里的树上熬了一夜",
+          "de": "Neun Menschen verbrachten hier die Nacht auf den Bäumen"
+        }
+      },
+      {
+        "slug": "nostick-palace-ministry-of-culture-of-the-czech-republic-1782395857267",
+        "relation": {
+          "en": "People went round it in little boats",
+          "cz": "Jezdilo se kolem něj na lodičkách",
+          "zh": "发大水时，周围能划小船",
+          "de": "Man fuhr in kleinen Booten darum herum"
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "The bread from the New Town was brought here",
+          "cz": "Sem se vozil chléb z Nového Města",
+          "zh": "新城烤的面包送到这里",
+          "de": "Hierher brachte man das Brot aus der Neustadt"
+        }
+      },
+      {
+        "slug": "zidovska-radnice",
+        "relation": {
+          "en": "The whole Jewish Town was flooded",
+          "cz": "Celé Židovské Město bylo pod vodou",
+          "zh": "整个犹太城都淹了",
+          "de": "Die ganze Judenstadt stand unter Wasser"
+        }
+      },
+      {
+        "slug": "socha-sv-ludmily-karluv-most",
+        "relation": {
+          "en": "She took the place of the St Wenceslas group that lost its angel",
+          "cz": "Stojí na místě sousoší sv. Václava, které přišlo o anděla",
+          "zh": "丢了天使的圣瓦茨拉夫群像撤走后，由她补了位",
+          "de": "Sie nahm den Platz der Wenzelsgruppe ein, die ihren Engel verloren hatte"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-river-comes-to-town-1784.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A flooded street in Prague, 28 February 1784. The young man, the pigtail and the bread rafts are all in the records, and so is the count's gout. The cat is not.",
+        "cz": "Zatopená pražská ulice, 28. února 1784. Mladík, cop i prámy s chlebem jsou doložené, hraběcí dna také. Kočka ne.",
+        "zh": "1784年2月28日，布拉格一条淹了水的街。小伙子、辫子和运面包的木筏都有记载，伯爵的痛风也是真的。猫是编的。",
+        "de": "Eine überschwemmte Straße in Prag, 28. Februar 1784. Der junge Mann, der Zopf und die Brotflöße sind belegt, die Gicht des Grafen auch. Die Katze nicht."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Bridge",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1784",
+          "description": {
+            "en": "Wikipedia: the flood of 1784 in Bohemia (in Czech)",
+            "cz": "Wikipedie: povodeň v Čechách roku 1784",
+            "zh": "维基百科：1784年波希米亚大洪水（捷克语）",
+            "de": "Wikipedia: die Flut von 1784 in Böhmen (auf Tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Povode%C5%88_v_%C4%8Cech%C3%A1ch_(1784)"
+        },
+        {
+          "label": "1783",
+          "description": {
+            "en": "Wikipedia: Laki, the volcano in Iceland",
+            "cz": "Wikipedie: islandská sopka Laki (anglicky)",
+            "zh": "维基百科：冰岛的拉基火山（英语）",
+            "de": "Wikipedia: der isländische Vulkan Laki (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Laki"
+        }
+      ]
+    }
+  },
+  // Sources: A. Fischel, Das oesterreichische Sprachenrecht, 1910, introduction pp. XXXVII-XLII (forms for petitions
+  // 23 Jan 1782 in German only, summary on the outside in Bohemia 25 Oct 1785, interpreters and German records, Joseph's
+  // rescript of late 1782, university 12 July 1784, grammar schools), archive.org dassterreichis00fisc; dml.cz 400983
+  // (the Prague normal school, "like parrots", after V. Gabriel 1891); prazskypantheon.cz Karel Tham; M. Hroch, Na prahu
+  // narodni existence (the diet of Nov 1790, the prelates); J. Rak, introduction to Pelcl's Nova kronika ceska IV,
+  // acecs.cz (the 1788 prediction); Nase rec art. 6500 (lecture of 13 Mar 1793 in German, over 300 listeners); V. Zeleny,
+  // Zivot Josefa Jungmanna, 1873, pp. 17-18 (Pelcl on "Jdete na pany", Jungmann's Zapisky pp. 38-39). The often quoted
+  // "German is the universal language of my empire" has no traceable source and is left out. Hook for the revival: Jungmann.
+  {
+    "slug": "please-complain-in-german-1785",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1784.53,
+    "year": {
+      "en": "1784–1793",
+      "cz": "1784–1793",
+      "zh": "1784–1793年",
+      "de": "1784–1793"
+    },
+    "title": {
+      "en": "Please Complain in German",
+      "cz": "Stěžujte si, prosím, německy",
+      "zh": "请用德语抱怨",
+      "de": "Beschweren Sie sich bitte auf Deutsch"
+    },
+    "hookLine": {
+      "en": "The emperor wants one language for all his offices. A village boy learns it far too well.",
+      "cz": "Císař chce pro všechny úřady jeden jazyk. Jeden vesnický kluk se ho naučí až příliš dobře.",
+      "zh": "皇帝要所有衙门只讲一种语言。有个乡下孩子，学得太好了。",
+      "de": "Der Kaiser will für alle Ämter eine einzige Sprache. Ein Dorfjunge lernt sie viel zu gut."
+    },
+    "summary": {
+      "en": "Joseph spoke some Czech. The historian Pelcl used to tell what came of it. Before [[link:the-golden-patent-1775]]the revolt of 1775[[/link]] some peasants had brought him their complaints, and he meant to tell them: go to your lords. He got one small word wrong. What they heard was: go and get your lords.\n\nAn emperor could draw two conclusions from that. He could improve his Czech, or everybody else could learn German.\n\n[[quote:0]]\n\nHe had nothing against Czech. He ruled over a dozen languages and wanted offices that could read each other's letters. From 1784 the professors in Prague lectured in German instead of Latin. Boys who knew no German were not to be admitted to a grammar school at all.\n\nThe courts took only what was written in German. From October 1785 a summary in German had to go on the outside as well. If a peasant spoke Czech, he was heard through an interpreter, and the record was kept in German. [[b]]You could complain about anything, as long as somebody wrote it down in German first.[[/b]]\n\nIn Prague's [[link:off-to-school-1774]]model school[[/link]] most of the pupils were Czech and all of the lessons were in German. According to one chronicle they learned everything by heart like parrots, and did not understand a word.\n\nKarel Thám was not going to put up with it. A cook's son of about twenty, he was cataloguing old books in the Klementinum, and in 1783 he published a defence of Czech. He began with the nobility:\n\n[[quote:1]]\n\nThe nobility did not blush. It used Czech for talking to servants and peasants. Only when Joseph was dead did the estates ask for Czech to be allowed back into the grammar schools, and even that was the prelates' idea: their priests had to be able to talk to the congregation. Vienna said no.\n\nPelcl had given up. In 1788 he wrote, in German, that in a few decades nothing but place names would recall that Czech had once been spoken in the towns of Bohemia.\n\nFive years later he became the first professor of Czech at Prague University. More than three hundred people came to the Karolinum to hear him praise the language. [[b]]He praised it in German.[[/b]]\n\nJoseph's schools, meanwhile, had done their work. In 1784 a village shoemaker's son, aged eleven, had entered the German school in Beroun. He learned so well that about the time of Pelcl's lecture, as a student in Prague, he got stuck in the middle of a sentence at his uncle's table. A woman from another village said she had always thought people stammered only where she came from.\n\n[[quote:2]]\n\nHis name was Josef too: Josef Jungmann. He went on to compile a dictionary of 120,000 words, Czech and German. [[b]]This time the Czech word came first.[[/b]]",
+      "cz": "Josef uměl trochu česky. Co z toho vzešlo, vyprávěl historik Pelcl. Před [[link:the-golden-patent-1775]]povstáním roku 1775[[/link]] za ním přišli sedláci se stížnostmi a on je chtěl poslat k jejich pánům. Spletl si jedno slůvko a řekl: „Jděte na pány.“\n\nCísař z toho mohl vyvodit dvojí. Buď si zlepší češtinu, nebo se všichni ostatní naučí německy.\n\n[[quote:0]]\n\nProti češtině nic neměl. Vládl zemím, kde se mluvilo tuctem jazyků, a chtěl úřady, které si navzájem přečtou dopisy. Od roku 1784 přednášeli pražští profesoři místo latiny německy. Chlapci, kteří německy neuměli, neměli být na gymnázium vůbec přijímáni.\n\nSoudy braly jen to, co bylo napsáno německy. Od října 1785 musel být stručný obsah německy i na vnější straně. Když sedlák mluvil česky, vyslechli ho přes tlumočníka a zápis se vedl německy. [[b]]Stěžovat si mohl každý na cokoli, jen to za něj musel někdo nejdřív napsat německy.[[/b]]\n\nDo pražské [[link:off-to-school-1774]]vzorné školy[[/link]] chodili většinou Češi a učilo se v ní jen německy. Podle jedné kroniky se žáci učili všemu nazpaměť jako papoušci a nerozuměli tomu.\n\nKarel Thám se s tím smířit nehodlal. Bylo mu asi dvacet, byl synem kuchaře, v Klementinu katalogizoval staré knihy a roku 1783 vydal obranu češtiny. Začal u šlechty:\n\n[[quote:1]]\n\nŠlechta se nerděla. Češtinu potřebovala na služebnictvo a na sedláky. Teprve po Josefově smrti požádali stavové, aby se čeština směla vrátit na gymnázia, a i to byl nápad prelátů: jejich kněží se museli domluvit s farníky. Vídeň řekla ne.\n\nPelcl to vzdal. Roku 1788 napsal, německy, že za několik desítek let budou v českých městech češtinu připomínat už jen místní názvy.\n\nO pět let později se stal prvním profesorem češtiny na pražské univerzitě. Do Karolina přišlo přes tři sta lidí, aby si poslechli, jak ten jazyk chválí. [[b]]Chválil ho německy.[[/b]]\n\nJosefovy školy mezitím odvedly své. Roku 1784 nastoupil do německé školy v Berouně jedenáctiletý syn vesnického ševce. Naučil se tak dobře, že zhruba v době Pelclovy přednášky, už jako pražský student, uvázl u strýcova stolu uprostřed věty. Jedna žena z jiné vsi poznamenala, že vždycky slýchala, že se koktá jen u nich.\n\n[[quote:2]]\n\nJmenoval se také Josef: Josef Jungmann. Později sestavil slovník o 120 000 heslech, česko-německý. [[b]]Tentokrát stálo na prvním místě české slovo.[[/b]]",
+      "zh": "约瑟夫会一点捷克语。历史学家佩尔策尔讲过，这点捷克语惹了什么祸。[[link:the-golden-patent-1775]]1775年农民起事[[/link]]之前，有农民来找他诉苦，他想说的是“去找你们的老爷”，结果用错了一个小词，听上去成了“去收拾你们的老爷”。\n\n从这件事里，皇帝可以得出两个结论：要么自己把捷克语学好，要么让别人都学德语。\n\n[[quote:0]]\n\n他倒不是讨厌捷克语。他治下有十几种语言，他只希望各地衙门看得懂彼此的公文。1784年起，布拉格的教授讲课不用拉丁语，改用德语。不会德语的孩子，中学一概不收。\n\n法院只收德语写的状子。1785年10月起，封面上还得用德语写明内容提要。农民要是只会讲捷克语，就由翻译传话，记录照样用德语。[[b]]什么都可以抱怨，只要先找个人替你写成德语。[[/b]]\n\n布拉格那所[[link:off-to-school-1774]]师范学校[[/link]]里，学生大多是捷克人，课却全用德语上。据当时的一部编年史说，孩子们像鹦鹉一样什么都背了下来，可一句也不懂。\n\n有个叫卡雷尔·塔姆的年轻人忍不下去。他二十岁上下，是厨子的儿子，在克莱门特学院给旧书编目。1783年，他出了一本书为捷克语辩护，第一个骂的就是贵族：\n\n[[quote:1]]\n\n贵族们没有脸红。捷克语，他们只用来跟仆人和农民说话。直到约瑟夫死后，议会才请求让捷克语回到中学，这还是高级教士们的主意：神父总得跟教民说得上话。维也纳没答应。\n\n佩尔策尔已经死心了。1788年，他用德语写道，再过几十年，波希米亚的城市里就只剩地名还记得，这里曾经讲过捷克语。\n\n五年后，他当上了布拉格大学第一位捷克语教授。三百多人挤进卡罗利努姆，听他赞美捷克语。[[b]]他是用德语赞美的。[[/b]]\n\n皇帝的学校倒是很成功。1784年，一个乡下鞋匠的儿子进了贝隆的德语学校，那年他十一岁。他学得太好了，差不多就在佩尔策尔演讲的那阵子，他已经在布拉格上大学，到叔叔家吃饭，一句捷克语说到一半就卡住了。外村来的一位女客说，她还以为只有她们村的人才结巴。\n\n[[quote:2]]\n\n他也叫约瑟夫，全名约瑟夫·荣格曼。后来他编了一部捷克语德语词典，收了十二万个词。[[b]]这一回，捷克语排在前面。[[/b]]",
+      "de": "Joseph konnte ein wenig Tschechisch. Was dabei herauskam, erzählte der Historiker Pelzel. Vor [[link:the-golden-patent-1775]]dem Aufstand von 1775[[/link]] waren Bauern mit ihren Klagen zu ihm gekommen, und er wollte sagen: Geht zu euren Herren. Er vertat sich in einem kleinen Wort. Es klang wie: Geht los auf eure Herren.\n\nDaraus konnte ein Kaiser zweierlei schließen. Entweder er verbesserte sein Tschechisch, oder alle anderen lernten Deutsch.\n\n[[quote:0]]\n\nGegen das Tschechische hatte er nichts. In seinen Ländern sprach man ein Dutzend Sprachen, und er wollte Ämter, die einander die Briefe lesen konnten. Ab 1784 hielten die Prager Professoren ihre Vorlesungen auf Deutsch statt auf Latein. Knaben, die kein Deutsch konnten, sollten am Gymnasium gar nicht erst aufgenommen werden.\n\nDie Gerichte nahmen nur an, was auf Deutsch geschrieben war. Ab Oktober 1785 musste auch außen eine kurze Inhaltsangabe auf Deutsch stehen. Sprach ein Bauer Tschechisch, hörte man ihn über einen Dolmetscher an, und das Protokoll wurde deutsch geführt. [[b]]Beschweren durfte man sich über alles, es musste nur vorher jemand auf Deutsch aufschreiben.[[/b]]\n\nIn der Prager [[link:off-to-school-1774]]Musterschule[[/link]] waren die meisten Schüler Tschechen, und unterrichtet wurde nur auf Deutsch. Einer Chronik zufolge lernten sie alles auswendig wie Papageien und verstanden nichts davon.\n\nKarel Thám wollte sich damit nicht abfinden. Er war um die zwanzig, Sohn eines Kochs, katalogisierte im Klementinum alte Bücher und ließ 1783 eine Verteidigung des Tschechischen drucken. Er begann mit dem Adel:\n\n[[quote:1]]\n\nDer Adel errötete nicht. Tschechisch brauchte er für die Dienerschaft und die Bauern. Erst als Joseph tot war, baten die Stände, das Tschechische wieder an die Gymnasien zu lassen, und selbst das war ein Einfall der Prälaten: Ihre Priester mussten mit der Gemeinde reden können. Wien sagte nein.\n\nPelzel hatte aufgegeben. 1788 schrieb er, auf Deutsch, in einigen Jahrzehnten würden in den Städten Böhmens nur noch Ortsnamen an das Tschechische erinnern.\n\nFünf Jahre später wurde er der erste Professor für Tschechisch an der Prager Universität. Mehr als dreihundert Menschen kamen ins Karolinum, um zu hören, wie er diese Sprache lobte. [[b]]Er lobte sie auf Deutsch.[[/b]]\n\nJosephs Schulen hatten inzwischen ganze Arbeit geleistet. 1784 war der elfjährige Sohn eines Dorfschusters in die deutsche Schule in Beroun gekommen. Er lernte so gut, dass er ungefähr zur Zeit von Pelzels Vorlesung, als Student in Prag, am Tisch seines Onkels mitten im Satz stecken blieb. Eine Frau aus einem anderen Dorf meinte, sie habe immer gehört, nur bei ihr zu Hause werde gestottert.\n\n[[quote:2]]\n\nAuch er hieß Josef: Josef Jungmann. Später verfasste er ein Wörterbuch mit 120.000 Einträgen, Tschechisch und Deutsch. [[b]]Diesmal stand das tschechische Wort vorn.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Besides, German is the true language of the land and mother tongue, in which one can write prescriptions in medicine just as well as cite syllogisms and moral maxims in philosophy.",
+          "cz": "Ostatně němčina je pravým zemským a mateřským jazykem, v němž lze v medicíně psát recepty stejně dobře jako ve filozofii uvádět sylogismy a mravní zásady.",
+          "zh": "况且德语才是真正的国语和母语。用它在医学上开药方，同在哲学上引用三段论和道德格言一样好使。",
+          "de": "Übrigens ist die deutsche Sprache die wahre Landes- und Muttersprache, in welcher man so gut Rezepte schreiben kann in der Medizin, als Syllogismos und Moralsätze anführen kann in der Philosophie."
+        },
+        "attribution": {
+          "en": "Joseph II to the Commission on Studies, on replacing Latin at the universities, late 1782",
+          "cz": "Josef II. studijní komisi o nahrazení latiny na univerzitách, konec roku 1782",
+          "zh": "约瑟夫二世致教育委员会，谈大学里以德语取代拉丁语，1782年底",
+          "de": "Joseph II. an die Studienkommission, über die Ablösung des Lateins an den Universitäten, Ende 1782"
+        }
+      },
+      {
+        "text": {
+          "en": "Blush with shame, descendants strayed far, far from the footsteps of your glorious forefathers! It is you I accuse, O accursed squires and nobles. You have turned to flint, you wretches.",
+          "cz": "Rděte se hanbou, potomkové daleko, daleko od šlépějí slavných předků uchýleni! Vás viním, ó kletí zemané a šlechtici. Skřemeněli jste se, bídníci.",
+          "zh": "羞红了脸吧，你们这些子孙，竟偏离光荣先祖的足迹这么远、这么远！我控诉的就是你们，该受诅咒的乡绅和贵族。你们已经变成了燧石，可怜虫们。",
+          "de": "Errötet vor Scham, ihr Nachkommen, die ihr weit, weit von den Spuren eurer ruhmreichen Vorfahren abgewichen seid! Euch klage ich an, o verfluchte Landjunker und Edelleute. Ihr seid zu Kiesel geworden, ihr Elenden."
+        },
+        "attribution": {
+          "en": "Karel Thám, A Defence of the Czech Language against Its Malicious Detractors, 1783",
+          "cz": "Karel Hynek Thám, Obrana jazyka českého proti zlobivým jeho utrhačům, 1783",
+          "zh": "卡雷尔·塔姆《为捷克语辩护，驳其恶意诋毁者》，1783年",
+          "de": "Karel Thám, Verteidigung der tschechischen Sprache gegen ihre böswilligen Verleumder, 1783"
+        }
+      },
+      {
+        "text": {
+          "en": "Nine German expressions always came to my mind before one Czech… I blushed with shame and anger, and feeling how much of my mother tongue I lacked, I resolved at once to learn it better. From that time on I truly became a Czech, at least in sincere intent.",
+          "cz": "Vždy mně devět německých výrazů tanulo na mysl než jeden český… Já se pýřil hanbou a zlostí, a cítiv nedostatek mateřčiny, hned jsem sobě umínil jí se lépe přiučiti. Od té doby jsem v pravdě stal se Čechem, aspoň vůlí upřímnou.",
+          "zh": "我脑子里总是先冒出九个德语词，才想起一个捷克语词……我又羞又恼，满脸通红。我觉出自己的母语竟这样欠缺，当即下定决心，要把它学好。从那时起，我才真正成了捷克人，至少在诚心上是如此。",
+          "de": "Immer kamen mir neun deutsche Ausdrücke in den Sinn, ehe mir ein tschechischer einfiel… Ich errötete vor Scham und Zorn, und da ich spürte, wie sehr es mir an der Muttersprache fehlte, nahm ich mir sogleich vor, sie besser zu lernen. Von da an wurde ich in Wahrheit ein Tscheche, wenigstens dem aufrichtigen Willen nach."
+        },
+        "attribution": {
+          "en": "Josef Jungmann, Notes, written in 1845 (abridged)",
+          "cz": "Josef Jungmann, Zápisky, sepsané roku 1845 (kráceno)",
+          "zh": "约瑟夫·荣格曼《札记》，写于1845年（有删节）",
+          "de": "Josef Jungmann, Aufzeichnungen, geschrieben 1845 (gekürzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "Several hundred peasants were locked up here in 1775",
+          "cz": "Roku 1775 tu zavřeli několik set sedláků",
+          "zh": "1775年，几百个农民关在这里",
+          "de": "1775 sperrte man hier mehrere hundert Bauern ein"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "Lectures in German instead of Latin from 1784, and Karel Thám among the old books",
+          "cz": "Od roku 1784 přednášky německy místo latinsky, a mezi starými knihami Karel Thám",
+          "zh": "1784年起，这里讲课改用德语；塔姆就在这里整理旧书",
+          "de": "Ab 1784 Vorlesungen auf Deutsch statt Latein, und Karel Thám zwischen den alten Büchern"
+        }
+      },
+      {
+        "slug": "narodni-pedagogicke-muzeum-komenskeho",
+        "relation": {
+          "en": "The history of Czech schools, parrots included",
+          "cz": "Dějiny českých škol, i s papoušky",
+          "zh": "捷克学校的历史，包括那些“鹦鹉”",
+          "de": "Die Geschichte der tschechischen Schulen, Papageien inbegriffen"
+        }
+      },
+      {
+        "slug": "nostick-palace-ministry-of-culture-of-the-czech-republic-1782395857267",
+        "relation": {
+          "en": "Pelcl lived here as the count's tutor and librarian",
+          "cz": "Pelcl tu žil jako hraběcí vychovatel a knihovník",
+          "zh": "佩尔策尔住在这里，给伯爵当家庭教师和图书管理员",
+          "de": "Hier lebte Pelzel als Hauslehrer und Bibliothekar des Grafen"
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "Pelcl's lecture of 13 March 1793",
+          "cz": "Pelclova přednáška 13. března 1793",
+          "zh": "1793年3月13日，佩尔策尔在这里演讲",
+          "de": "Pelzels Vorlesung vom 13. März 1793"
+        }
+      }
+    ],
+    "images": [
+      "/history/please-complain-in-german-1785.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A government office, 1785. The peasant has said a great deal, the interpreter has got two words out of it. On the left the emperor is practising his Czech, with consequences. The parrot is ours, the comparison comes from a chronicle.",
+        "cz": "Úřad, 1785. Sedlák toho řekl spoustu, tlumočník z toho má dvě slova. Vlevo si císař cvičí češtinu, a má to následky. Papoušek je náš, přirovnání je z kroniky.",
+        "zh": "1785年的一间衙门。农民说了一大通，翻译只译出两个词。左边，皇帝正在练捷克语，后果已经看得见了。鹦鹉是我们画上去的，那个比喻是编年史里的。",
+        "de": "Ein Amt, 1785. Der Bauer hat sehr viel gesagt, der Dolmetscher macht zwei Wörter daraus. Links übt der Kaiser sein Tschechisch, und das hat Folgen. Der Papagei ist von uns, der Vergleich aus einer Chronik."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Czech_National_Revival",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1773",
+          "description": {
+            "en": "Wikipedia: Josef Jungmann",
+            "cz": "Wikipedie: Josef Jungmann",
+            "zh": "维基百科：约瑟夫·荣格曼（英语）",
+            "de": "Wikipedia: Josef Jungmann (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Josef_Jungmann"
+        },
+        {
+          "label": "1793",
+          "description": {
+            "en": "Naše řeč: Pelcl and his defences of Czech (in Czech)",
+            "cz": "Naše řeč: Jubileum Františka Martina Pelcla",
+            "zh": "《我们的语言》杂志：佩尔策尔如何为捷克语辩护（捷克语）",
+            "de": "Naše řeč: Pelzel und seine Verteidigungen des Tschechischen (auf Tschechisch)"
+          },
+          "url": "http://nase-rec.ujc.cas.cz/archiv.php?art=6500"
+        }
+      ]
+    }
+  },
+  // Sources: O. Teuber, Geschichte des Prager Theaters II pp. 164-172 (premiere of 10 Jan 1786, the engaged girl, the
+  // petition, permission 6 June, opening 8 July, 19 Sept 1786, 30 ducats; Czech Radio has 25), archive.org
+  // geschichtedespr02teubgoog; dvojka.rozhlas.cz 634. schuzka (size, hay and straw, Kramerius, 73 plays, German review,
+  // "Vitam te, Josifku", rent, begging, demolition, no picture survives, the privilege and the National Theatre);
+  // prazskypantheon.cz Karel Tham (Macbeth).
+  {
+    "slug": "the-shed-on-the-horse-market-1786",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1786.52,
+    "year": {
+      "en": "1786–1789",
+      "cz": "1786–1789",
+      "zh": "1786–1789年",
+      "de": "1786–1789"
+    },
+    "title": {
+      "en": "Czech in the Shed",
+      "cz": "Čeština v Boudě",
+      "zh": "木棚里的捷克语",
+      "de": "Tschechisch in der Bude"
+    },
+    "hookLine": {
+      "en": "Four actors lose their jobs and build a theatre out of planks. It plays in Czech, and even the emperor comes.",
+      "cz": "Čtyři herci přijdou o místo a postaví si divadlo z prken. Hraje se v něm česky a přijde i císař.",
+      "zh": "四个演员丢了饭碗，用木板搭了座剧院，演捷克语的戏。连皇帝都来了。",
+      "de": "Vier Schauspieler verlieren ihre Stelle und bauen ein Theater aus Brettern. Gespielt wird auf Tschechisch, und sogar der Kaiser kommt."
+    },
+    "summary": {
+      "en": "In January 1786 [[link:the-count-builds-a-theatre-1783]]the count's theatre[[/link]] had a hit in Czech: Břetislav and Jitka, about a prince who carries his bride off from a convent. The author was Václav Thám, a young police commissioner and the brother of [[link:please-complain-in-german-1785]]the angry librarian[[/link]]. One reviewer reported that a Prague girl, engaged to a very rich man of seventy, saw it and would not hear of the wedding any more.\n\nThat spring the manager dismissed the company that had played it. Four of its members wrote to the authorities:\n\n[[quote:0]]\n\nThey were allowed to play. There was only nowhere to do it. So in June they got a patch of ground on the Horse Market, today's Wenceslas Square, and in about a month a carpenter had built them a theatre there. It was made entirely of planks, about twenty metres long, with hay and straw stuffed between the double walls. [[b]]Its name was the Patriotic Theatre. Everybody called it Bouda, the Shed.[[/b]]\n\nOn 8 July it opened with a Czech play, a German comedy about wigs and a ballet called The Kitchen Maids of Prague. The journalist Kramerius was there:\n\n[[quote:1]]\n\nThey played in Czech four times a week and in German on the other days, because Czech alone would not have paid. In two years seventy-three Czech plays were written or translated. Karel Thám even produced a Czech Macbeth.\n\nWhat people liked best was their own history. One of the great successes was about the peasant revolt. [[link:the-golden-patent-1775]]The real one[[/link]] was eleven years back, and many in the audience could remember the hangings.\n\nA German paper found it all wretched, and explained the full house by the low prices and the many pretty girls.\n\nOn 19 September the emperor came, with three field marshals. In the count's theatre he had lasted half an hour. [[b]]In the Shed he sat through the whole evening, in Czech, and paid thirty ducats.[[/b]]\n\nIt is said that he came again, unannounced. The comedian broke off his song and called up to the box: \"Welcome, Joey, our most gracious king!\" Joseph laughed, and the house roared.\n\nIt did not last. War with the Turks filled the newspapers, the audience stayed away, and there was not even a stove. The rent was four gulden a month, and the company paid it only when the town threatened to put a collector beside the box office. Some of the actors went begging.\n\nIn September 1789 the Shed was pulled down, by the same carpenter who had put it up. A newspaper was pleased:\n\n[[quote:2]]\n\nThe company moved into the Hybernian monastery, which [[link:the-useless-monasteries-1782]]the emperor had closed[[/link]]. Czech plays were now given only on Sundays and holidays, because on other days the audience had to work.\n\nNo picture of the Shed has survived, only a piece of paper: the emperor's permission to play. [[b]]A hundred years later it was still being cited, on behalf of the National Theatre.[[/b]]",
+      "cz": "V lednu 1786 mělo [[link:the-count-builds-a-theatre-1783]]hraběcí divadlo[[/link]] český trhák: hru Břetislav a Jitka o knížeti, který si unese nevěstu z kláštera. Napsal ji Václav Thám, mladý policejní komisař a bratr [[link:please-complain-in-german-1785]]rozzlobeného knihovníka[[/link]]. Jeden referent tvrdil, že ji viděla pražská dívka zasnoubená s velmi bohatým sedmdesátníkem a o svatbě pak už nechtěla slyšet.\n\nNa jaře ředitel soubor, který ji hrál, propustil. Čtyři jeho členové napsali úřadům:\n\n[[quote:0]]\n\nHrát směli. Jen nebylo kde. V červnu tedy dostali kus místa na Koňském trhu, dnešním Václavském náměstí, a tesař jim tam asi za měsíc postavil divadlo. Bylo celé z prken, dlouhé necelých dvacet metrů, a mezi dvojité stěny se nacpalo seno a sláma. [[b]]Jmenovalo se Vlastenské divadlo. Nikdo mu neřekl jinak než Bouda.[[/b]]\n\n8. července zahájila česká hra, německá veselohra o parukách a balet Pražské kuchyňky. Byl u toho novinář Kramerius:\n\n[[quote:1]]\n\nČesky se hrálo čtyřikrát týdně, v ostatní dny německy, protože čeština sama by divadlo neuživila. Za dva roky se napsalo nebo přeložilo třiasedmdesát českých her. Karel Thám pořídil dokonce českého Macbetha.\n\nNejvíc táhly vlastní dějiny. K největším úspěchům patřil kus o selském povstání. [[link:the-golden-patent-1775]]To skutečné[[/link]] bylo jedenáct let staré a mnozí v hledišti si ještě pamatovali popravy.\n\nJednomu německému listu to celé připadalo bídné a plné hlediště si vysvětloval nízkými cenami a spoustou hezkých děvčat.\n\n19. září přišel císař se třemi maršály. V hraběcím divadle vydržel půl hodiny. [[b]]V Boudě proseděl celý večer, v češtině, a zaplatil třicet dukátů.[[/b]]\n\nPodruhé prý přišel neohlášen. Komik přerušil svou árii a zvolal k lóži: „Vítám tě, Josífku, králi náš nejlaskavější!“ Josef se zasmál a divadlo bouřilo.\n\nDlouho to nevydrželo. Noviny zaplnila válka s Turky, diváci přestali chodit a v Boudě nebyla ani kamna. Nájem dělal čtyři zlaté měsíčně a herci ho zaplatili, teprve když město pohrozilo, že jim k pokladně posadí výběrčího. Někteří z nich chodili žebrat.\n\nV září 1789 Boudu strhl týž tesař, který ji postavil. Noviny měly radost:\n\n[[quote:2]]\n\nHerci se přestěhovali do kláštera hybernů, který [[link:the-useless-monasteries-1782]]císař zrušil[[/link]]. Česky se tu hrálo už jen v neděli a ve svátek, protože jindy muselo obecenstvo pracovat.\n\nŽádný obrázek Boudy se nedochoval, jen kus papíru: císařské povolení hrát. [[b]]Ještě po sto letech se jím dokládalo právo Národního divadla.[[/b]]",
+      "zh": "1786年1月，[[link:the-count-builds-a-theatre-1783]]伯爵的剧院[[/link]]里有一出捷克语戏大受欢迎，叫《布热季斯拉夫与伊特卡》，讲一位王子从修道院里抢走了新娘。作者瓦茨拉夫·塔姆是个年轻的警官，也就是[[link:please-complain-in-german-1785]]那位怒气冲冲的编目员[[/link]]的弟弟。有篇剧评说，布拉格有个姑娘，本来许给了一位七十岁的大富翁，看完戏就再也不肯提结婚的事了。\n\n到了春天，剧院经理把演这出戏的剧团辞退了。其中四个人给官府写信：\n\n[[quote:0]]\n\n演出是批准了，可是没地方演。6月，他们在马市领到一小块地，马市就是今天的瓦茨拉夫广场。木匠用了一个月左右，在那里给他们盖好了一座剧院。全是木板，不到二十米长，双层墙中间塞满干草和麦秸。[[b]]大名叫“爱国剧院”，人人都管它叫“木棚”。[[/b]]\n\n7月8日开张，先演一出捷克语戏，再来一出讲假发的德语喜剧，最后是一段芭蕾，叫《布拉格的厨娘》。报人克拉梅留斯也在场：\n\n[[quote:1]]\n\n一星期有四天演捷克语，其余的日子演德语，因为光靠捷克语养不活剧院。两年里，新写的和翻译的捷克语戏有七十三部，卡雷尔·塔姆连《麦克白》都译了出来。\n\n最叫座的是自己国家的历史。有一出讲农民起事，[[link:the-golden-patent-1775]]真事[[/link]]才过去十一年，台下不少人还记得当年的绞刑。\n\n有份德语报纸说，演得糟透了，之所以场场爆满，是因为票价便宜，漂亮姑娘又多。\n\n9月19日，皇帝带着三位元帅来了。在伯爵的剧院，他只坐了半小时。[[b]]在木棚里，他听着捷克语坐了一整晚，还付了三十个金币。[[/b]]\n\n据说他第二次来，事先没打招呼。台上的丑角唱到一半停了下来，冲包厢喊：“欢迎你，小约瑟夫，我们最仁慈的国王！”约瑟夫笑了，全场轰动。\n\n好景不长。报纸上全是跟土耳其打仗的消息，观众不来了，棚里连个炉子也没有。地租一个月四盾，他们一直拖着，直到市里扬言要派人坐在售票处旁边收钱，才付清。有的演员上街讨饭。\n\n1789年9月，木棚拆了，动手的就是当初盖它的那个木匠。报纸很高兴：\n\n[[quote:2]]\n\n剧团搬进了希伯尼亚修道院，那是[[link:the-useless-monasteries-1782]]皇帝关掉的[[/link]]。捷克语的戏从此只在星期天和节日演，因为别的日子，观众得干活。\n\n木棚长什么样，没有一张画留下来，留下的只有一纸文书：皇帝准他们演戏的许可。[[b]]一百年后，国家剧院还拿它来证明，自己有权开演。[[/b]]",
+      "de": "Im Januar 1786 hatte [[link:the-count-builds-a-theatre-1783]]das Theater des Grafen[[/link]] einen Erfolg auf Tschechisch: Břetislav und Jitka, die Geschichte eines Fürsten, der seine Braut aus dem Kloster entführt. Verfasst hatte sie Václav Thám, ein junger Polizeikommissar und der Bruder [[link:please-complain-in-german-1785]]des zornigen Bibliothekars[[/link]]. Ein Berichterstatter behauptete, eine Prager Jungfer, mit einem sehr reichen Siebzigjährigen verlobt, habe das Stück gesehen und wolle von der Hochzeit nichts mehr wissen.\n\nIm Frühjahr entließ der Direktor die Truppe, die es gespielt hatte. Vier ihrer Mitglieder schrieben an die Behörden:\n\n[[quote:0]]\n\nSpielen durften sie. Es gab nur keinen Ort dafür. Im Juni bekamen sie also ein Stück Platz auf dem Rossmarkt, dem heutigen Wenzelsplatz, und in etwa einem Monat baute ihnen ein Zimmermann dort ein Theater. Es war ganz aus Brettern, keine zwanzig Meter lang, die doppelten Wände mit Heu und Stroh ausgestopft. [[b]]Es hieß Vaterländisches Theater. Alle nannten es Bouda, die Bude.[[/b]]\n\nAm 8. Juli eröffnete man mit einem tschechischen Stück, einem deutschen Lustspiel über Perücken und einem Ballett namens Die Prager Köchinnen. Der Journalist Kramerius war dabei:\n\n[[quote:1]]\n\nViermal in der Woche spielte man tschechisch, an den anderen Tagen deutsch, denn vom Tschechischen allein hätte das Theater nicht leben können. In zwei Jahren wurden dreiundsiebzig tschechische Stücke geschrieben oder übersetzt. Karel Thám brachte sogar einen tschechischen Macbeth zustande.\n\nAm liebsten sah man die eigene Geschichte. Zu den größten Erfolgen gehörte ein Stück über den Bauernaufstand. [[link:the-golden-patent-1775]]Der wirkliche[[/link]] lag elf Jahre zurück, und viele im Publikum erinnerten sich noch an die Hinrichtungen.\n\nEin deutsches Blatt fand das alles erbärmlich und erklärte sich das volle Haus mit den niedrigen Preisen und den vielen hübschen Mädchen.\n\nAm 19. September kam der Kaiser mit drei Feldmarschällen. Im Theater des Grafen hatte er es eine halbe Stunde ausgehalten. [[b]]In der Bude blieb er den ganzen Abend, auf Tschechisch, und zahlte dreißig Dukaten.[[/b]]\n\nEin zweites Mal soll er unangemeldet gekommen sein. Der Komiker brach sein Lied ab und rief zur Loge hinauf: „Willkommen, Pepi, unser allergnädigster König!“ Joseph lachte, und das Haus tobte.\n\nEs ging nicht lange gut. Der Türkenkrieg füllte die Zeitungen, das Publikum blieb aus, und nicht einmal einen Ofen gab es. Die Platzmiete betrug vier Gulden im Monat, und bezahlt wurde sie erst, als die Stadt drohte, einen Einnehmer neben die Kasse zu setzen. Manche Schauspieler gingen betteln.\n\nIm September 1789 riss derselbe Zimmermann die Bude ab, der sie gebaut hatte. Eine Zeitung freute sich:\n\n[[quote:2]]\n\nDie Truppe zog in das Kloster der Hiberner, das [[link:the-useless-monasteries-1782]]der Kaiser geschlossen hatte[[/link]]. Tschechisch spielte man nur noch an Sonn- und Feiertagen, denn sonst musste das Publikum arbeiten.\n\nKein Bild der Bude ist erhalten, nur ein Stück Papier: die kaiserliche Erlaubnis zu spielen. [[b]]Noch hundert Jahre später berief man sich darauf, zugunsten des Nationaltheaters.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Since every nation flatters itself on having its theatre in its own mother tongue, why should one hold it against the Bohemian if he too strives to share in this instructive pleasure?",
+          "cz": "Ježto si každý národ zakládá na tom, že má divadlo ve vlastní mateřštině, proč by se mělo mít Čechovi za zlé, snaží-li se i on mít podíl na tomto poučném potěšení?",
+          "zh": "既然每个民族都以拥有自己母语的剧院为荣，那么波希米亚人也想分享这种富有教益的乐趣，又何必见怪呢？",
+          "de": "Da jede Nation sich schmeichle, in eigener Muttersprache ihr Theater zu haben, warum sollte man es also dem Böhmen verargen, wenn er sich des lehrreichen Vergnügens auch teilhaftig zu machen bestrebe?"
+        },
+        "attribution": {
+          "en": "Petition of the actors Höpfler, Antony, Sewe and Zappe, February 1786",
+          "cz": "Žádost herců Höpflera, Antonyho, Seweho a Zappeho, únor 1786",
+          "zh": "演员赫普夫勒、安东尼、塞韦和察佩的请愿书，1786年2月",
+          "de": "Gesuch der Schauspieler Höpfler, Antony, Sewe und Zappe, Februar 1786"
+        }
+      },
+      {
+        "text": {
+          "en": "We should never have said that love of country could come back to life so suddenly in our Czech nation. At the first opening of the Czech theatre in the New Town, such a number of people gathered that this fairly spacious place could in no way hold them.",
+          "cz": "Nikdy bychom neřekli, že by vlastenská láska v našem národu českém tak najednou obživnouti mohla. Při prvním otevření českého divadla na Novém Městě sešla se taková částka lidu, že jí to dosti prostranné místo nijakž stačiti nemohlo.",
+          "zh": "我们万万想不到，爱国之心竟能在我们捷克民族中这样突然地复活。新城的捷克剧院首次开门，来的人如此之多，这处颇为宽敞的地方竟怎么也容不下。",
+          "de": "Nie hätten wir gesagt, dass die Vaterlandsliebe in unserem tschechischen Volk so plötzlich wieder aufleben könnte. Bei der ersten Eröffnung des tschechischen Theaters in der Neustadt kam eine solche Menge Volk zusammen, dass dieser recht geräumige Ort sie keineswegs fassen konnte."
+        },
+        "attribution": {
+          "en": "Václav Matěj Kramerius in Schönfeld's Prague newspaper, July 1786",
+          "cz": "Václav Matěj Kramerius v Schönfeldských c. k. pražských novinách, červenec 1786",
+          "zh": "瓦茨拉夫·马捷伊·克拉梅留斯，载舍恩费尔德的《布拉格报》，1786年7月",
+          "de": "Václav Matěj Kramerius in Schönfelds Prager Zeitung, Juli 1786"
+        }
+      },
+      {
+        "text": {
+          "en": "The Patriotic Theatre was demolished on 26 September, and the place now has its former beautiful view again.",
+          "cz": "Vlastenské divadlo již 26. září zbouráno bylo a to místo nyní opět svou předešlou krásnou vyhlídku má.",
+          "zh": "爱国剧院已于9月26日拆除，此处如今又恢复了从前的美丽视野。",
+          "de": "Das Vaterländische Theater wurde bereits am 26. September abgerissen, und der Platz hat nun wieder seine frühere schöne Aussicht."
+        },
+        "attribution": {
+          "en": "A Prague newspaper, autumn 1789",
+          "cz": "Pražské noviny, podzim 1789",
+          "zh": "布拉格的一份报纸，1789年秋",
+          "de": "Eine Prager Zeitung, Herbst 1789"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-shed-on-the-horse-market-1786.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Shed on the Horse Market, 1786. No picture of it survives, so this is how we imagine it. The comedian has just called the emperor Joey, and by the door somebody is trying to complain in Czech.",
+        "cz": "Bouda na Koňském trhu, 1786. Žádný její obrázek se nedochoval, takhle si ji představujeme my. Komik právě oslovil císaře Josífku a u dveří si někdo zkouší stěžovat česky.",
+        "zh": "1786年，马市上的木棚。它没有画像传世，这是我们想象的样子。台上的丑角刚刚喊了皇帝一声“小约瑟夫”，门边有个人，正想用捷克语诉苦。",
+        "de": "Die Bude auf dem Rossmarkt, 1786. Kein Bild von ihr ist erhalten, so stellen wir sie uns vor. Der Komiker hat den Kaiser gerade Pepi genannt, und an der Tür versucht jemand, sich auf Tschechisch zu beschweren."
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Břetislav and Jitka was first given here, on 10 January 1786",
+          "cz": "Břetislav a Jitka tu měli premiéru 10. ledna 1786",
+          "zh": "1786年1月10日，《布热季斯拉夫与伊特卡》在这里首演",
+          "de": "Hier wurde Břetislav und Jitka am 10. Januar 1786 uraufgeführt"
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The square was then the Horse Market, and the Shed stood on it from 1786 to 1789",
+          "cz": "Náměstí se tehdy říkalo Koňský trh a v letech 1786–1789 na něm stála Bouda",
+          "zh": "这片广场当年叫马市，1786到1789年，木棚就立在广场上",
+          "de": "Der Platz hieß damals Rossmarkt, und von 1786 bis 1789 stand darauf die Bude"
+        }
+      },
+      {
+        "slug": "mustek",
+        "relation": {
+          "en": "The Shed's entrance faced this end of the square",
+          "cz": "Vchod do Boudy mířil k tomuto konci náměstí",
+          "zh": "木棚的大门，朝着广场的这一头",
+          "de": "Der Eingang der Bude zeigte zu diesem Ende des Platzes"
+        }
+      },
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "The real peasant revolt ended here",
+          "cz": "Tady skončilo skutečné selské povstání",
+          "zh": "真正的农民起事，就是在这里收场的",
+          "de": "Hier endete der wirkliche Bauernaufstand"
+        }
+      },
+      {
+        "slug": "divadlo-hybernia",
+        "relation": {
+          "en": "The company's next home, in a closed monastery, and a theatre again today",
+          "cz": "Další působiště souboru ve zrušeném klášteře, dnes opět divadlo",
+          "zh": "剧团的下一个家，原是关掉的修道院，如今又是剧院",
+          "de": "Die nächste Bleibe der Truppe in einem aufgehobenen Kloster, heute wieder ein Theater"
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "Its right to play was traced back to the Shed",
+          "cz": "Své právo hrát odvozovalo od Boudy",
+          "zh": "它的演出权，一直追溯到那座木棚",
+          "de": "Sein Spielrecht führte man auf die Bude zurück"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Bouda_(divadlo)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1786",
+          "description": {
+            "en": "Czech Radio: the story of the Bouda (in Czech)",
+            "cz": "Český rozhlas: příběh Boudy (Toulky českou minulostí)",
+            "zh": "捷克广播电台：木棚剧院的故事（捷克语）",
+            "de": "Tschechischer Rundfunk: die Geschichte der Bouda (auf Tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/634-schuzka-ve-stinu-tvych-kridel-vitezi-lev-7940412"
+        }
+      ]
+    }
+  },
+  // Sources: O. Teuber, Geschichte des Prager Theaters II, chapter VI, pp. 206-240 (newspaper of 12 and 19 Dec 1786,
+  // poems from the gallery, letters of 15 Jan, 15 Oct and 4 Nov 1787, "Aus Figaro!" after Stepanek, contract of 100
+  // ducats, lodgings, skittles, the overture stories, sand on the parts, review of 3 Nov, "Zeit zu kauen", the mass of
+  // 6 Dec), archive.org geschichtedespr02teubgoog; the "nichts gespielt, geblasen" sentence, missing in Teuber, after
+  // koelnklavier.de. F. X. Niemetschek's biography (1798) for the harpist and the public that understands him. The title
+  // sentence is untraced (en wiki Mozart and Prague: "difficult to confirm"), and the card says so. Bertramka is not in
+  // his letters (same article). Leporello's joke and Ponziani: en wiki Don Giovanni.
+  {
+    "slug": "my-praguers-understand-me-1787",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1787.03,
+    "year": {
+      "en": "1787",
+      "cz": "1787",
+      "zh": "1787年",
+      "de": "1787"
+    },
+    "title": {
+      "en": "My Praguers Understand Me",
+      "cz": "Moji Pražané mi rozumějí",
+      "zh": "我的布拉格人懂我",
+      "de": "Meine Prager verstehen mich"
+    },
+    "hookLine": {
+      "en": "Vienna has had enough of Figaro. Prague whistles it in the street, and orders a new opera from the composer.",
+      "cz": "Vídeň má Figara dost. Praha si ho píská na ulici a objedná si u skladatele novou operu.",
+      "zh": "维也纳听腻了《费加罗》。布拉格满街都在吹它的调子，还向作曲家订了一部新歌剧。",
+      "de": "Wien hat genug vom Figaro. Prag pfeift ihn auf der Straße und bestellt beim Komponisten eine neue Oper."
+    },
+    "summary": {
+      "en": "In 1786 Vienna took The Marriage of Figaro off the programme after a few performances. In December it was put on in Prague, in [[link:the-count-builds-a-theatre-1783]]the count's theatre[[/link]], and the city lost its head. Poems rained from the gallery. In the beer houses no harpist got a hearing until he had played the tune about the soldier's life.\n\nThe orchestra and a circle of music lovers invited the composer to come and see for himself. Mozart arrived on 11 January 1787, at noon, and stayed in Malá Strana with old Count Thun. By evening he was at Baron Bretfeld's ball:\n\n[[quote:0]]\n\nHe did not dance himself. He was too tired, he wrote, and too shy to flirt.\n\nOn 19 January he gave a concert in the theatre, with a new symphony that has been called the Prague ever since. Then he improvised at the piano. The audience would not let him go, and when he sat down for the third time, somebody shouted from the stalls: \"Something from Figaro!\" He made up a dozen variations on the spot.\n\nHe went home with a contract. For a hundred ducats he was to write Prague an opera of its own.\n\nIn October he was back, lodging at the Coal Market, and his librettist Da Ponte was put up round the corner. Out at the Bertramka lived his friends, the pianist Dušek and his wife Josefína, a singer. It is said that he finished the score there, between two turns at skittles.\n\nThe first night was set for 14 October, in honour of the emperor's niece, who was passing through on her way to her wedding. The opera was not ready, so she was to have Figaro. Some of the first ladies of Prague objected: a count chasing his servant's fiancée was hardly the thing for a bride. They had it forbidden. Then word came from the emperor that it was to be played. Mozart reported to a friend:\n\n[[quote:1]]\n\nThe new opera was called Don Giovanni. A nobleman seduces one woman after another, kills a father, invites the dead man's statue to supper and goes to hell with it. On the last evening but one there was still no overture. Mozart is said to have sat down around midnight and written it by morning. The parts came to the orchestra with the sand still on the ink.\n\n[[quote:2]]\n\nThere was one joke in it that only Prague could get. During the supper Don Giovanni's musicians strike up the tune about the soldier's life, and his servant groans: \"This one I know only too well.\" [[b]]The singer was Felice Ponziani. All winter he had been Prague's Figaro.[[/b]]\n\nThey begged him to stay and write another one. He was flattered, and went back to Vienna. Don Giovanni was given there in the spring and did not please. Joseph is supposed to have said that it was no food for the teeth of his Viennese. \"Let us give them time to chew,\" said Mozart.\n\nAnd the famous sentence, My Praguers understand me? It is in none of his letters, and nobody knows who first wrote it down. What his first biographer, a Prague schoolmaster, did record is that he would gladly write an opera for a public that understood him as Prague did. [[b]]He had said it before Don Giovanni, and he kept his word.[[/b]]",
+      "cz": "Ve Vídni roku 1786 Figarovu svatbu po několika představeních stáhli. V prosinci ji uvedli v Praze, v [[link:the-count-builds-a-theatre-1783]]hraběcím divadle[[/link]], a město ztratilo hlavu. Z galerie pršely básně. V pivnicích neposlouchali žádného harfeníka, dokud nezahrál tu melodii o vojenském životě.\n\nOrchestr a kroužek milovníků hudby pozvali skladatele, ať se přijede podívat. Mozart dorazil 11. ledna 1787 v poledne a ubytoval se na Malé Straně u starého hraběte Thuna. Večer už byl na plese barona Bretfelda:\n\n[[quote:0]]\n\nSám netančil. Na tanec byl prý příliš unavený a na flirt příliš stydlivý.\n\n19. ledna měl v divadle koncert s novou symfonií, které se od té doby říká Pražská. Potom improvizoval na klavír. Publikum ho nechtělo pustit, a když zasedl potřetí, zavolal někdo z parteru: „Z Figara!“ Spatra zahrál tucet variací.\n\nDomů si odvezl smlouvu. Za sto dukátů měl Praze napsat její vlastní operu.\n\nV říjnu byl zpátky a bydlel na Uhelném trhu, libretista Da Ponte hned za rohem. Na Bertramce měl přátele, klavíristu Duška a jeho ženu Josefínu, zpěvačku. Partituru tam prý dopisoval mezi dvěma hody v kuželkách.\n\nPremiéra se měla konat 14. října na počest císařovy neteře, která tudy jela na vlastní svatbu. Opera nebyla hotová, a tak měla dostat Figara. Některé z předních pražských dam se ohradily: hrabě, který se honí za snoubenkou svého sluhy, to pro nevěstu opravdu není. Dosáhly zákazu. Pak přišel vzkaz od císaře, že se hrát bude. Mozart to vylíčil příteli:\n\n[[quote:1]]\n\nNová opera se jmenovala Don Giovanni. Šlechtic svádí jednu ženu za druhou, zabije otce jedné z nich, pozve sochu mrtvého na večeři a skončí s ní v pekle. Předposlední večer pořád ještě chyběla předehra. Mozart prý k ní zasedl kolem půlnoci a do rána byla hotová. Hlasy dostal orchestr ještě s pískem na inkoustu.\n\n[[quote:2]]\n\nJeden vtip v ní mohla pochopit jen Praha. Při večeři spustí Giovanniho muzikanti tu melodii o vojenském životě a sluha zasténá: „Tuhle znám až moc dobře.“ [[b]]Zpíval ho Felice Ponziani. Celou zimu to byl pražský Figaro.[[/b]]\n\nProsili ho, aby zůstal a napsal další. Lichotilo mu to, a vrátil se do Vídně. Na jaře tam Dona Giovanniho dávali a nelíbil se. Josef prý řekl, že to není sousto pro zuby jeho Vídeňanů. „Dejme jim čas, ať to rozžvýkají,“ na to Mozart.\n\nA ta slavná věta, že mu jeho Pražané rozumějí? Není v žádném z jeho dopisů a nikdo neví, kdo ji zapsal první. Jeho první životopisec, pražský profesor, však zaznamenal, že pro publikum, které mu rozumí tak jako pražské, by operu napsal rád. [[b]]Řekl to ještě před Donem Giovannim a slovo dodržel.[[/b]]",
+      "zh": "1786年，《费加罗的婚礼》在维也纳没演几场就撤了。12月，它在布拉格[[link:the-count-builds-a-theatre-1783]]伯爵的剧院[[/link]]上演，全城都疯了。诗稿从楼座上像雨一样往下撒。啤酒馆里弹竖琴的，要是不先来一段那支“从军”的调子，根本没人听。\n\n剧院乐队和一群乐迷写信，请作曲家自己来看看。1787年1月11日中午，莫扎特到了，住在小城的老图恩伯爵家。当天晚上，他就去了布雷特费尔德男爵的舞会：\n\n[[quote:0]]\n\n他自己没跳。他在信里说，跳舞太累，调情又太害羞。\n\n1月19日，他在剧院开音乐会，带来一部新交响曲，后来就叫《布拉格交响曲》。接着他在钢琴上即兴弹奏，观众不放他走。他第三次坐下时，池座里有人喊：“来段《费加罗》！”他当场弹出了十几段变奏。\n\n回家时，他带走一份合同：一百金币，专门给布拉格写一部歌剧。\n\n10月他又来了，住在煤炭市场，写剧本的达·蓬特就住在拐角。城外的贝尔特拉姆卡别墅里，住着他的朋友：钢琴家杜舍克和当歌唱家的妻子约瑟芬娜。据说总谱就是在那里写完的，趁打九柱球还没轮到他的工夫。\n\n首演定在10月14日，招待皇帝的侄女，她去外地成亲，路过这里。新戏没赶出来，只好请她看《费加罗》。布拉格几位最有身份的夫人不答应：一个伯爵追着仆人的未婚妻跑，怎么能给新娘子看？她们真把戏禁了。接着皇帝传话来：照演。莫扎特写信告诉朋友：\n\n[[quote:1]]\n\n新戏叫《唐璜》。一个贵族到处勾引女人，杀了其中一位的父亲，又请死者的石像来吃晚饭，最后被石像拖进了地狱。离首演只剩一夜，序曲还没有。据说莫扎特半夜才坐下来，天亮就写完了。分谱送到乐队手里时，吸墨的沙子还粘在上面。\n\n[[quote:2]]\n\n戏里有个笑话，只有布拉格人听得懂。吃晚饭时，乐师奏起那支“从军”的调子，仆人叹了口气：“这首我可太熟了。”[[b]]唱仆人的叫蓬齐亚尼。整个冬天，在布拉格唱费加罗的就是他。[[/b]]\n\n大家求他留下来再写一部。他很得意，还是回了维也纳。第二年春天，《唐璜》在那里上演，反响平平。据说约瑟夫讲，这道菜，他的维也纳人咬不动。莫扎特说：“给他们点时间，慢慢嚼。”\n\n那么，那句名言“我的布拉格人懂我”呢？他的信里没有，也没人知道是谁最先写下来的。不过，他的第一位传记作者是布拉格的一位中学教师，倒是记过他的另一句话：观众要是都像布拉格人这样懂他，他很乐意为他们写一部歌剧。[[b]]说这话时，还没有《唐璜》。他说到做到。[[/b]]",
+      "de": "In Wien setzte man Die Hochzeit des Figaro 1786 nach wenigen Vorstellungen ab. Im Dezember kam sie in Prag heraus, im [[link:the-count-builds-a-theatre-1783]]Theater des Grafen[[/link]], und die Stadt verlor den Kopf. Von der Galerie regnete es Gedichte. In den Bierhäusern hörte man keinem Harfenisten zu, ehe er nicht die Melodie vom Soldatenleben gespielt hatte.\n\nDas Orchester und ein Kreis von Musikfreunden luden den Komponisten ein, sich das selbst anzusehen. Mozart kam am 11. Januar 1787 zu Mittag an und wohnte auf der Kleinseite beim alten Grafen Thun. Am Abend war er schon auf dem Ball des Barons Bretfeld:\n\n[[quote:0]]\n\nEr selbst tanzte nicht. Zum Tanzen sei er zu müde gewesen, schrieb er, und zum Schäkern zu schüchtern.\n\nAm 19. Januar gab er im Theater ein Konzert mit einer neuen Sinfonie, die seither die Prager heißt. Dann phantasierte er auf dem Klavier. Das Publikum ließ ihn nicht gehen, und als er sich zum dritten Mal setzte, rief jemand aus dem Parterre: „Aus Figaro!“ Er spielte aus dem Stegreif ein Dutzend Variationen.\n\nNach Hause nahm er einen Vertrag mit. Für hundert Dukaten sollte er Prag eine eigene Oper schreiben.\n\nIm Oktober war er wieder da und wohnte am Kohlmarkt, sein Textdichter Da Ponte gleich um die Ecke. Draußen auf der Bertramka lebten seine Freunde, der Pianist Duschek und dessen Frau Josepha, eine Sängerin. Dort soll er die Partitur fertig geschrieben haben, zwischen zwei Würfen beim Kegeln.\n\nDie Premiere war für den 14. Oktober angesetzt, zu Ehren der Nichte des Kaisers, die auf dem Weg zu ihrer Hochzeit durchreiste. Die Oper war nicht fertig, also sollte sie den Figaro bekommen. Einige der ersten Damen Prags protestierten: Ein Graf, der der Braut seines Dieners nachstellt, sei doch nichts für eine Braut. Sie erreichten ein Verbot. Dann ließ der Kaiser ausrichten, es werde gespielt. Mozart berichtete einem Freund:\n\n[[quote:1]]\n\nDie neue Oper hieß Don Giovanni. Ein Adliger verführt eine Frau nach der anderen, tötet den Vater der einen, lädt die Statue des Toten zum Abendessen ein und fährt mit ihr zur Hölle. Am vorletzten Abend gab es noch immer keine Ouvertüre. Mozart soll sich gegen Mitternacht hingesetzt und sie bis zum Morgen geschrieben haben. Die Stimmen kamen ins Orchester, als noch der Streusand auf der Tinte lag.\n\n[[quote:2]]\n\nEinen Witz darin konnte nur Prag verstehen. Beim Abendessen stimmen Giovannis Musikanten die Melodie vom Soldatenleben an, und der Diener stöhnt: „Die kenne ich nur allzu gut.“ [[b]]Gesungen wurde er von Felice Ponziani. Den ganzen Winter war er Prags Figaro gewesen.[[/b]]\n\nMan bat ihn, zu bleiben und noch eine zu schreiben. Er war geschmeichelt und fuhr zurück nach Wien. Im Frühjahr gab man Don Giovanni dort, und er gefiel nicht. Das sei keine Speise für die Zähne seiner Wiener, soll Joseph gesagt haben. „Lassen wir ihnen Zeit zu kauen“, sagte Mozart.\n\nUnd der berühmte Satz, seine Prager verstünden ihn? Er steht in keinem seiner Briefe, und niemand weiß, wer ihn zuerst aufschrieb. Sein erster Biograph, ein Prager Gymnasiallehrer, hielt aber fest, für ein Publikum, das ihn verstehe wie das Prager, schreibe er gern eine Oper. [[b]]Gesagt hatte er das vor Don Giovanni, und er hielt Wort.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I watched with the greatest pleasure all these people leaping about in sheer delight to the music of my Figaro, turned into nothing but contredanses and German dances. For here they talk of nothing but Figaro; nothing is played, blown, sung or whistled but Figaro; no opera is attended but Figaro, and forever Figaro.",
+          "cz": "S velkým potěšením jsem se díval, jak všichni ti lidé tak upřímně blaženě poskakují na hudbu mého Figara, předělanou na samé kontratance a německé tance. Nemluví se tu totiž o ničem než o Figarovi, nehraje, netroubí, nezpívá a nepíská se nic než Figaro, nechodí se na jinou operu než na Figara, a věčně jen Figaro.",
+          "zh": "我满心欢喜地看着这些人随着我的《费加罗》蹦蹦跳跳，开心极了，音乐全给改成了对舞和德国舞。这里的人谈的只有《费加罗》，弹的、吹的、唱的、用口哨吹的只有《费加罗》，看歌剧只看《费加罗》，永远是《费加罗》。",
+          "de": "Ich sah aber mit ganzem Vergnügen zu, wie alle diese Leute auf die Musik meines Figaro, in lauter Contretänze und Teutsche verwandelt, so innig vergnügt herumsprangen; denn hier wird von nichts gesprochen als von Figaro; nichts gespielt, geblasen, gesungen und gepfiffen als Figaro; keine Oper besucht als Figaro und ewig Figaro."
+        },
+        "attribution": {
+          "en": "Mozart to Gottfried von Jacquin, Prague, 15 January 1787",
+          "cz": "Mozart Gottfriedu von Jacquin, Praha, 15. ledna 1787",
+          "zh": "莫扎特致戈特弗里德·冯·雅坎，布拉格，1787年1月15日",
+          "de": "Mozart an Gottfried von Jacquin, Prag, 15. Januar 1787"
+        }
+      },
+      {
+        "text": {
+          "en": "Now she triumphed! But the next day came His Majesty's order: if the new opera could not be given, Figaro must be given! If only you had seen, my friend, the beautiful, magnificent nose of that lady!",
+          "cz": "A teď triumfovala! Jenže den nato přišel rozkaz Jeho Veličenstva: nemůže-li se dávat nová opera, musí se dávat Figaro! Kdybyste tak byl, příteli, viděl krásný, nádherný nos té dámy!",
+          "zh": "这下她可得意了！可是第二天，陛下的命令到了：新歌剧要是演不成，就必须演《费加罗》！我的朋友，您真该看看那位夫人漂亮、高贵的鼻子！",
+          "de": "Nun triumphierte sie! Des Tags darauf kam aber der Befehl Seiner Majestät, dass, wenn die neue Oper nicht gegeben werden könne, Figaro gegeben werden müsse! Wenn Sie, mein Freund, die schöne, herrliche Nase dieser Dame nun gesehen hätten!"
+        },
+        "attribution": {
+          "en": "Mozart to Gottfried von Jacquin, Prague, 15 October 1787",
+          "cz": "Mozart Gottfriedu von Jacquin, Praha, 15. října 1787",
+          "zh": "莫扎特致戈特弗里德·冯·雅坎，布拉格，1787年10月15日",
+          "de": "Mozart an Gottfried von Jacquin, Prag, 15. Oktober 1787"
+        }
+      },
+      {
+        "text": {
+          "en": "Connoisseurs and musicians say that nothing like it has ever been performed in Prague. Herr Mozard conducted in person, and when he entered the orchestra he was given a threefold cheer.",
+          "cz": "Znalci a hudebníci říkají, že v Praze ještě nic podobného provedeno nebylo. Pan Mozard dirigoval sám, a když vstoupil do orchestru, dostalo se mu trojího jásotu.",
+          "zh": "行家和音乐家都说，布拉格还从未上演过这样的作品。莫扎德先生亲自指挥，他走进乐池时，全场向他欢呼了三次。",
+          "de": "Kenner und Tonkünstler sagen, dass zu Prag ihresgleichen noch nicht aufgeführt worden. Herr Mozard dirigierte selbst, und als er ins Orchester trat, wurde ihm ein dreimaliger Jubel gegeben."
+        },
+        "attribution": {
+          "en": "Prager Oberpostamtszeitung on the premiere of 29 October, 3 November 1787 (spelling of the name as printed)",
+          "cz": "Prager Oberpostamtszeitung o premiéře 29. října, 3. listopadu 1787 (jméno v podobě, jak bylo vytištěno)",
+          "zh": "《布拉格邮政总局报》报道10月29日的首演，1787年11月3日（报上把名字印成了“莫扎德”）",
+          "de": "Prager Oberpostamtszeitung über die Premiere vom 29. Oktober, 3. November 1787 (Name wie gedruckt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Figaro's Prague winter and the first night of Don Giovanni, 29 October 1787",
+          "cz": "Figarova pražská zima a premiéra Dona Giovanniho 29. října 1787",
+          "zh": "《费加罗》红了一冬，1787年10月29日又首演了《唐璜》",
+          "de": "Figaros Prager Winter und die Premiere des Don Giovanni am 29. Oktober 1787"
+        }
+      },
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "The Thun family's house in Malá Strana, with an orchestra of its own",
+          "cz": "Thunovský dům na Malé Straně s vlastní kapelou",
+          "zh": "图恩家在小城的府邸，家里养着自己的乐队",
+          "de": "Das Haus der Thuns auf der Kleinseite, mit eigener Kapelle"
+        }
+      },
+      {
+        "slug": "bretfelduv-palac",
+        "relation": {
+          "en": "Home of the baron whose balls were the talk of the carnival",
+          "cz": "Dům barona, o jehož plesech se mluvilo celý masopust",
+          "zh": "男爵的家，他的舞会是狂欢节最热门的话题",
+          "de": "Das Haus des Barons, von dessen Bällen der ganze Fasching sprach"
+        }
+      },
+      {
+        "slug": "uhelny-trh",
+        "relation": {
+          "en": "Mozart's lodgings in October 1787, At the Three Lions",
+          "cz": "Mozartův byt v říjnu 1787, U Tří lvů",
+          "zh": "1787年10月莫扎特的住处，“三狮”",
+          "de": "Mozarts Quartier im Oktober 1787, bei den Drei Löwen"
+        }
+      },
+      {
+        "slug": "bertramka-villa-1782603107689",
+        "relation": {
+          "en": "The Dušeks' country house, though Mozart's letters never mention it",
+          "cz": "Letní sídlo Duškových, i když se o něm Mozart v dopisech nikde nezmiňuje",
+          "zh": "杜舍克夫妇的乡间别墅，不过莫扎特的信里一次也没提过",
+          "de": "Das Landhaus der Duscheks, obwohl Mozart es in keinem Brief erwähnt"
+        }
+      },
+      {
+        "slug": "st-nicholas-mala-strana",
+        "relation": {
+          "en": "A Mozart mass was sung here on 6 December 1787, and the newspaper approved",
+          "cz": "6. prosince 1787 tu zazněla Mozartova mše a noviny ji pochválily",
+          "zh": "1787年12月6日，这里演唱了莫扎特的弥撒曲，报纸也夸了一番",
+          "de": "Am 6. Dezember 1787 erklang hier eine Messe von Mozart, und die Zeitung lobte sie"
+        }
+      }
+    ],
+    "images": [
+      "/history/my-praguers-understand-me-1787.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The first night of Don Giovanni, 29 October 1787. The stone guest has come to supper, the servant is under the table, and the last pages of music are only just arriving. The lady behind the fan has still not got over Figaro.",
+        "cz": "Premiéra Dona Giovanniho, 29. října 1787. Kamenný host dorazil na večeři, sluha je pod stolem a poslední listy not teprve přibíhají. Dáma za vějířem Figara pořád ještě nestrávila.",
+        "zh": "1787年10月29日，《唐璜》首演。石像来赴晚宴，仆人钻到了桌子底下，最后几页乐谱才刚刚送到。扇子后面那位夫人，还在为《费加罗》生气。",
+        "de": "Die Premiere des Don Giovanni am 29. Oktober 1787. Der steinerne Gast ist zum Abendessen erschienen, der Diener sitzt unter dem Tisch, und die letzten Notenblätter kommen gerade erst angelaufen. Die Dame hinter dem Fächer hat den Figaro noch immer nicht verwunden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozart_and_Prague",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1787",
+          "description": {
+            "en": "Wikipedia: Don Giovanni",
+            "cz": "Wikipedie: Don Giovanni (anglicky)",
+            "zh": "维基百科：《唐璜》（英语）",
+            "de": "Wikipedia: Don Giovanni (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Don_Giovanni"
+        },
+        {
+          "label": "1984",
+          "description": {
+            "en": "Amadeus by Miloš Forman: its opera scenes were shot in this very theatre",
+            "cz": "Amadeus Miloše Formana: operní scény se natáčely přímo v tomto divadle",
+            "zh": "米洛什·福尔曼的电影《莫扎特传》：歌剧场面就是在这座剧院里拍的",
+            "de": "Amadeus von Miloš Forman: Die Opernszenen wurden in ebendiesem Theater gedreht"
+          },
+          "url": "https://en.wikipedia.org/wiki/Amadeus_(film)"
+        }
+      ]
+    }
+  },
+  // Sources: V. V. Tomek, Deje kralovstvi ceskeho, par. 90-91 (war, Chotek's resignation, petition of 11 Feb 1790 signed by
+  // sixty, cheers for the first decrees, Christmas rolls, diet of 22 March, labour dues back 9 May, the peasants' fears);
+  // Ottuv slovnik, Cechy; O. Teuber II pp. 255-256 (prayer hours, theatre closed, company dismissed); Vavak 1789 after
+  // cs.wikiquote; kaisergruft.com (prayer, leaflet of 14 Feb, epitaph "soll"); immuseum.at (Hungary, 28 Jan 1790);
+  // dvojka.rozhlas.cz 636. schuzka (goat's milk); en wiki Karansebes (late, embellished; losses from 538 missing to
+  // 10,000); cs wiki Josefov; en and cs wiki
+  // Vaclav Matej Kramerius (translated decrees, own newspaper from 4 July 1789; the rest is kept for his own card). The belief that he was not dead: medium.seznam.cz (Moravian singspiel, 1790s).
+  {
+    "slug": "the-emperor-who-failed-at-everything-1790",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1790.14,
+    "year": {
+      "en": "1788–1790",
+      "cz": "1788–1790",
+      "zh": "1788–1790年",
+      "de": "1788–1790"
+    },
+    "title": {
+      "en": "The Emperor Who “Failed at Everything”",
+      "cz": "Císař, kterému se „nic nepovedlo“",
+      "zh": "“一事无成”的皇帝",
+      "de": "Der Kaiser, dem „nichts gelang“"
+    },
+    "hookLine": {
+      "en": "Joseph lies dying and takes his decrees back one by one. Prague cannot agree on what to feel.",
+      "cz": "Josef umírá a bere svá nařízení zpátky jedno po druhém. Praha se nemůže shodnout, co má cítit.",
+      "zh": "约瑟夫快死了，诏令一道一道往回收。布拉格人各有各的心情。",
+      "de": "Joseph liegt im Sterben und nimmt seine Erlasse einen nach dem anderen zurück. Prag wird sich nicht einig, was es fühlen soll."
+    },
+    "summary": {
+      "en": "In 1788 Joseph went to war against the Turks, because his ally Russia had. He led the army himself, and it fell ill faster than it could fight.\n\nThe best-known battle of that war was fought without the enemy. One September night near Karánsebes, so the story goes, hussars bought a barrel of schnapps and would not share it with the infantry. A shot was fired, and somebody shouted \"Turks!\" The officers yelled \"Halt!\", and soldiers who [[link:please-complain-in-german-1785]]knew no German[[/link]] heard \"Allah!\" The army fired on itself, and the emperor got lost in the dark. The details were written down much later. Some count ten thousand dead, others a few hundred missing, most of whom turned up again. [[b]]The Turks arrived two days afterwards.[[/b]]\n\nHe came home coughing, and was put on goat's milk. In 1789 the Netherlands rose against him and Hungary was close to it. In Paris, where his sister Marie Antoinette was queen, the crowd stormed the Bastille. For ten years he had tried to change everything from above. There they were starting from below.\n\nHe had one great decree left. From 1 November 1789 labour on the lord's fields was to be replaced by a payment in money. In the village of Milčice the mayor Vavák wrote:\n\n[[quote:0]]\n\nThe lords had no masses said. The chancellor, Count Chotek, resigned rather than sign the new tax. On 11 February 1790 sixty Bohemian nobles petitioned for the old order.\n\nBy then Joseph was taking things back himself. He cancelled nearly all his decrees for Hungary and kept only toleration and the peasants' relief. In Prague prayers were ordered for him, and [[link:the-count-builds-a-theatre-1783]]the theatre[[/link]] was closed.\n\n[[quote:1]]\n\nHe died on 20 February, at forty-eight. In Vienna a rhyme had already gone round:\n\n[[quote:2]]\n\nPrague did not agree on it either. The nobles breathed again, and by March they were sitting in the diet, asking for everything back. The townspeople had cheered his first decrees, but they had not forgotten [[link:even-the-coffins-1784]]the coffins[[/link]], nor that he had forbidden the bakers to give away Christmas rolls. The peasants were afraid, and with reason: in May the labour came back. Some said that the emperor was not dead at all and would return.\n\nHe is supposed to have asked for an epitaph: here lies a prince who, with the best of intentions, never carried through a single plan.\n\nPrague still has [[link:whats-your-number-1770]]numbers on its houses[[/link]] and is still [[link:four-towns-one-city-1784]]one city[[/link]]. The general hospital he had ordered opened that same year. Protestants [[link:pray-but-no-bells-1781]]went on praying[[/link]], and in 1850 the Jewish Town was named after him: Josefov.\n\nOne plan really did fail: that everyone should write in German. In July 1789, when he was already ill, a man in Prague named [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] started a newspaper of his own. [[b]]It was in Czech.[[/b]]",
+      "cz": "Roku 1788 táhl Josef proti Turkům, protože táhlo spojenecké Rusko. Vojsko vedl sám a to stonalo rychleji, než stačilo bojovat.\n\nNejznámější bitva té války se obešla bez nepřítele. Jedné zářijové noci u Karánsebeše prý husaři koupili sud kořalky a nechtěli se rozdělit s pěchotou. Padl výstřel a někdo zařval: „Turci!“ Důstojníci křičeli „Halt!“ a vojáci, kteří [[link:please-complain-in-german-1785]]německy neuměli[[/link]], slyšeli „Alláh!“ Armáda střílela sama do sebe a císař se ve tmě ztratil. Podrobnosti někdo sepsal až mnohem později. Jedni počítají deset tisíc mrtvých, druzí pár set pohřešovaných, z nichž se většina zase našla. [[b]]Turci dorazili o dva dny později.[[/b]]\n\nDomů se vrátil s kašlem a léčili ho kozím mlékem. Roku 1789 proti němu povstalo Nizozemí a Uhry k tomu neměly daleko. V Paříži, kde byla královnou jeho sestra Marie Antoinetta, vzal dav útokem Bastilu. On se deset let snažil všechno změnit shora. Tam to vzali zdola.\n\nZbývalo mu jedno velké nařízení. Od 1. listopadu 1789 měla robotu nahradit platba v penězích. V Milčicích si rychtář Vavák zapsal:\n\n[[quote:0]]\n\nPáni mše sloužit nedali. Kancléř hrabě Chotek raději odstoupil, než by novou daň podepsal. 11. února 1790 požádalo šedesát českých šlechticů o návrat starých pořádků.\n\nTo už bral Josef věci zpátky sám. Zrušil skoro všechna svá nařízení pro Uhry a nechal jen toleranci a úlevy sedlákům. V Praze se za něj konaly nařízené modlitby a [[link:the-count-builds-a-theatre-1783]]divadlo[[/link]] zavřeli.\n\n[[quote:1]]\n\nZemřel 20. února, bylo mu osmačtyřicet. Po Vídni už kolovala říkanka:\n\n[[quote:2]]\n\nAni Praha se na tom neshodla. Šlechta si oddechla a v březnu už seděla na sněmu a chtěla všechno zpátky. Měšťané jeho prvním nařízením tleskali, jenže nezapomněli na [[link:even-the-coffins-1784]]rakve[[/link]] ani na to, že pekařům zakázal rozdávat o Vánocích housky. Sedláci se báli, a právem: v květnu se robota vrátila. Někteří říkali, že císař vůbec neumřel a že se vrátí.\n\nPrý si přál náhrobní nápis: zde leží panovník, který při nejlepší vůli neprosadil jediný svůj plán.\n\nPraha má dodnes [[link:whats-your-number-1770]]na domech čísla[[/link]] a dodnes je [[link:four-towns-one-city-1784]]jedním městem[[/link]]. Všeobecná nemocnice, kterou nařídil, otevřela ještě téhož roku. Protestanti [[link:pray-but-no-bells-1781]]se modlili dál[[/link]] a Židovské Město dostalo roku 1850 jméno po něm: Josefov.\n\nJeden plán mu opravdu nevyšel: aby všichni psali německy. V červenci 1789, když už byl nemocný, začal v Praze jistý [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] vydávat vlastní noviny. [[b]]České.[[/b]]",
+      "zh": "1788年，约瑟夫去打土耳其人，因为盟友俄国已经打起来了。他亲自带兵，可士兵病倒得比打仗还快。\n\n这场战争里最出名的一仗，敌人没有到场。据说9月的一个夜里，在卡兰塞贝什附近，骠骑兵买到一桶烈酒，不肯分给步兵。有人开了枪，有人大喊“土耳其人来了！”军官喊“Halt！”（站住），[[link:please-complain-in-german-1785]]不懂德语[[/link]]的士兵听成了“安拉！”军队自己打起了自己，皇帝也在黑夜里走丢了。这些细节是很久以后才写下来的。有人说死了一万人，也有人说只失踪了几百个，大多后来又回来了。[[b]]土耳其人两天后才到。[[/b]]\n\n他咳着嗽回了家，医生让他喝羊奶。1789年，尼德兰起来反他，匈牙利也快了。在巴黎，他的妹妹玛丽·安托瓦内特正当着王后，人群攻占了巴士底狱。十年来，他想从上面把一切都改掉；那边是从下面动手的。\n\n他还有最后一道大诏令：1789年11月1日起，农民不用再给领主干活，改成交钱。米尔奇采村的村长瓦瓦克写道：\n\n[[quote:0]]\n\n老爷们可没有去做弥撒。首相霍泰克伯爵宁可辞职，也不肯在新税法上签字。1790年2月11日，六十位波希米亚贵族联名上书，要求恢复旧制度。\n\n这时约瑟夫自己也在往回收了。给匈牙利的诏令几乎全部作废，只留下宗教宽容和对农民的好处。布拉格奉命为他祈祷，[[link:the-count-builds-a-theatre-1783]]剧院[[/link]]也关了门。\n\n[[quote:1]]\n\n2月20日，他去世了，四十八岁。维也纳早已传开一首顺口溜：\n\n[[quote:2]]\n\n布拉格人的心情也不一样。贵族松了口气，3月就坐进议会，要把一切都讨回来。市民当初为他最早的诏令叫过好，可也没忘记[[link:even-the-coffins-1784]]棺材那件事[[/link]]，还有他连面包师圣诞节送顾客小面包都不许。农民害怕了，他们怕得有道理：5月，劳役又回来了。有人说，皇帝根本没死，他还会回来。\n\n据说他想要这样一句墓志铭：这里躺着一位君主，他用心再好，也没有办成一件事。\n\n可是布拉格的[[link:whats-your-number-1770]]房子至今有门牌号[[/link]]，四座城至今还是[[link:four-towns-one-city-1784]]一座城[[/link]]。他下令办的总医院，当年就开了门。新教徒[[link:pray-but-no-bells-1781]]照样祷告[[/link]]。1850年，犹太城改用他的名字，叫约瑟夫城。\n\n有一件事，他倒是真的没办成：让所有人都写德语。1789年7月，他已经病了，布拉格有个叫[[link:the-shed-on-the-horse-market-1786]]克拉梅留斯[[/link]]的人办起了一份自己的报纸。[[b]]是捷克语的。[[/b]]",
+      "de": "1788 zog Joseph gegen die Türken, weil das verbündete Russland es tat. Er führte das Heer selbst, und es wurde schneller krank, als es kämpfen konnte.\n\nDie bekannteste Schlacht dieses Krieges kam ohne den Feind aus. In einer Septembernacht bei Karánsebes, so erzählt man, kauften Husaren ein Fass Schnaps und wollten es nicht mit der Infanterie teilen. Ein Schuss fiel, und jemand schrie: „Türken!“ Die Offiziere brüllten „Halt!“, und Soldaten, die [[link:please-complain-in-german-1785]]kein Deutsch konnten[[/link]], hörten „Allah!“ Das Heer schoss auf sich selbst, und der Kaiser verirrte sich im Dunkeln. Die Einzelheiten wurden erst viel später aufgeschrieben. Die einen zählen zehntausend Tote, die anderen ein paar hundert Vermisste, von denen die meisten wieder auftauchten. [[b]]Die Türken kamen zwei Tage danach.[[/b]]\n\nEr kam hustend nach Hause und bekam Ziegenmilch verordnet. 1789 erhoben sich die Niederlande gegen ihn, und Ungarn war nahe daran. In Paris, wo seine Schwester Marie Antoinette Königin war, stürmte die Menge die Bastille. Zehn Jahre lang hatte er alles von oben ändern wollen. Dort fing man unten an.\n\nEinen großen Erlass hatte er noch. Vom 1. November 1789 an sollte eine Zahlung in Geld die Fronarbeit ersetzen. Im Dorf Milčice schrieb der Richter Vavák:\n\n[[quote:0]]\n\nDie Herren ließen keine Messen lesen. Der Kanzler, Graf Chotek, trat lieber zurück, als die neue Steuer zu unterschreiben. Am 11. Februar 1790 baten sechzig böhmische Adlige um die alte Ordnung.\n\nDa nahm Joseph schon selbst zurück. Fast alle Erlasse für Ungarn hob er auf und behielt nur die Toleranz und die Erleichterungen für die Bauern. In Prag wurden Betstunden für ihn angeordnet, und [[link:the-count-builds-a-theatre-1783]]das Theater[[/link]] blieb geschlossen.\n\n[[quote:1]]\n\nEr starb am 20. Februar, mit achtundvierzig Jahren. In Wien war längst ein Reim im Umlauf:\n\n[[quote:2]]\n\nAuch Prag war sich nicht einig. Der Adel atmete auf, saß im März schon im Landtag und wollte alles zurück. Die Bürger hatten seinen ersten Erlassen zugejubelt, aber sie hatten [[link:even-the-coffins-1784]]die Särge[[/link]] nicht vergessen, und auch nicht, dass er den Bäckern verboten hatte, zu Weihnachten Semmeln zu verschenken. Die Bauern hatten Angst, und das zu Recht: Im Mai kam die Fronarbeit wieder. Manche sagten, der Kaiser sei gar nicht tot und werde zurückkehren.\n\nEr soll sich eine Grabinschrift gewünscht haben: Hier liegt ein Fürst, der trotz der besten Meinung keinen seiner Pläne durchsetzen konnte.\n\nPrag hat bis heute [[link:whats-your-number-1770]]Nummern an den Häusern[[/link]] und ist bis heute [[link:four-towns-one-city-1784]]eine einzige Stadt[[/link]]. Das Allgemeine Krankenhaus, das er befohlen hatte, öffnete noch im selben Jahr. Die Protestanten [[link:pray-but-no-bells-1781]]beteten weiter[[/link]], und die Judenstadt bekam 1850 seinen Namen: Josefov, Josefstadt.\n\nEin Plan ist ihm wirklich misslungen: dass alle deutsch schreiben. Im Juli 1789, als er schon krank war, gründete in Prag ein gewisser [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] seine eigene Zeitung. [[b]]Sie war tschechisch.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "What joy there was among these village people when, after that Sunday, nobody ordered them to drive or walk to the labour dues, no one can believe who has never known them. Many had holy masses said in thanks to the Lord God and for the health and happy reign of our monarch.",
+          "cz": "…jaká radost u toho vesnického lidu byla, když jim po té neděli žádný na robotu jeti a jíti neporoučel, nelze věřiti tomu, kdo jakživ roboty nezkusil. Mnozí na poděkování Pánu Bohu a za zdraví a šťastné panování monarchy našeho mše svaté dali sloužiti.",
+          "zh": "过了那个星期天，再也没有人命令他们赶车、走路去服劳役，乡下人有多高兴，没尝过劳役滋味的人是不会相信的。许多人出钱做弥撒，感谢天主，祈求我们的君主身体健康，治世顺遂。",
+          "de": "Welche Freude unter diesen Dorfleuten herrschte, als ihnen nach jenem Sonntag niemand mehr befahl, zur Fron zu fahren und zu gehen, das kann nicht glauben, wer die Fron nie gekostet hat. Viele ließen heilige Messen lesen, zum Dank an den Herrgott und für die Gesundheit und glückliche Regierung unseres Monarchen."
+        },
+        "attribution": {
+          "en": "František Jan Vavák, mayor of Milčice, memoirs, 1789",
+          "cz": "František Jan Vavák, rychtář v Milčicích, Paměti, 1789",
+          "zh": "米尔奇采村长弗兰蒂谢克·扬·瓦瓦克的回忆录，1789年",
+          "de": "František Jan Vavák, Richter in Milčice, Erinnerungen, 1789"
+        }
+      },
+      {
+        "text": {
+          "en": "Thou who alone knowest my heart, I call Thee to witness that all I undertook and ordered was meant for nothing but the welfare and good of my subjects.",
+          "cz": "Ty, který jediný znáš mé srdce, Tebe volám za svědka, že vše, co jsem podnikl a nařídil, jsem nemyslel jinak než k blahu a prospěchu svých poddaných.",
+          "zh": "只有你知道我的心。我请你作证，我所做的、所命令的一切，都只是为了臣民的幸福和利益，别无他意。",
+          "de": "Du, der Du allein mein Herz kennst, Dich rufe ich zum Zeugen an, dass ich alles, was ich unternahm und befahl, aus keinen anderen Absichten als zum Wohl und Besten meiner Untertanen meinte."
+        },
+        "attribution": {
+          "en": "Joseph II's prayer on his deathbed, February 1790, as handed down",
+          "cz": "Modlitba Josefa II. na smrtelném loži, únor 1790, podle tradice",
+          "zh": "相传是约瑟夫二世临终前的祷告，1790年2月",
+          "de": "Gebet Josephs II. auf dem Sterbebett, Februar 1790, wie überliefert"
+        }
+      },
+      {
+        "text": {
+          "en": "The peasants' god, the burghers' plight, the nobles' laughing-stock lies dying tonight.",
+          "cz": "Sedláků bůh, měšťanů kříž, šlechticům pro smích, smrti je blíž.",
+          "zh": "农民的神，市民的苦，贵族的笑柄，就快入土。",
+          "de": "Der Bauern Gott, der Bürger Not, des Adels Spott liegt auf den Tod."
+        },
+        "attribution": {
+          "en": "Leaflet, Vienna, 14 February 1790",
+          "cz": "Leták, Vídeň, 14. února 1790",
+          "zh": "维也纳传单，1790年2月14日",
+          "de": "Flugblatt, Wien, 14. Februar 1790"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Closed in February 1790 for the prayers and then for the mourning. The director had to dismiss his company",
+          "cz": "V únoru 1790 zavřeno kvůli modlitbám a pak kvůli smutku. Ředitel musel soubor propustit",
+          "zh": "1790年2月先为祈祷关门，又为国丧关门，经理只好把演员都辞退了",
+          "de": "Im Februar 1790 geschlossen, erst für die Betstunden, dann wegen der Trauer. Der Direktor musste seine Truppe entlassen"
+        }
+      },
+      {
+        "slug": "vseobecna-fakultni-nemocnice",
+        "relation": {
+          "en": "The general hospital Joseph ordered, opened in the year of his death. His statue has stood in the courtyard since 2014",
+          "cz": "Všeobecná nemocnice, kterou Josef nařídil, otevřená v roce jeho smrti. Na nádvoří stojí od roku 2014 jeho socha",
+          "zh": "约瑟夫下令办的总医院，在他去世那年开了门。2014年起，院子里立着他的雕像",
+          "de": "Das Allgemeine Krankenhaus, das Joseph befahl, eröffnet in seinem Todesjahr. Im Hof steht seit 2014 seine Statue"
+        }
+      },
+      {
+        "slug": "josefov",
+        "relation": {
+          "en": "The former Jewish Town, named after Joseph in 1850",
+          "cz": "Bývalé Židovské Město, od roku 1850 pojmenované po Josefovi",
+          "zh": "从前的犹太城，1850年起以约瑟夫命名",
+          "de": "Die frühere Judenstadt, seit 1850 nach Joseph benannt"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-emperor-who-failed-at-everything-1790.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "February 1790. The nobles bring the decrees back, the goat helps clear them away, and the baker cannot decide how he feels. Joseph really died in Vienna. We have put Prague outside his window.",
+        "cz": "Únor 1790. Šlechta nosí nařízení zpátky, koza je pomáhá uklízet a pekař se nemůže rozhodnout, co cítí. Josef ve skutečnosti zemřel ve Vídni. Prahu jsme mu za okno dali my.",
+        "zh": "1790年2月。贵族们把诏令一摞摞抱回来，山羊帮着清理，面包师也说不清自己是什么心情。约瑟夫其实是在维也纳去世的，窗外的布拉格，是我们替他画上的。",
+        "de": "Februar 1790. Der Adel trägt die Erlasse zurück, die Ziege hilft beim Aufräumen, und der Bäcker weiß nicht recht, was er fühlen soll. Gestorben ist Joseph in Wahrheit in Wien. Prag haben wir ihm vors Fenster gemalt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_II,_Holy_Roman_Emperor",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1788",
+          "description": {
+            "en": "Wikipedia: the Battle of Karánsebes, and how little is certain about it",
+            "cz": "Wikipedie: bitva u Karánsebeše a jak málo je o ní jisté (anglicky)",
+            "zh": "维基百科：卡兰塞贝什之战，以及有多少细节说不准（英语）",
+            "de": "Wikipedia: die Schlacht bei Karánsebes und wie wenig daran gesichert ist (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Kar%C3%A1nsebes"
+        },
+        {
+          "label": "1789",
+          "description": {
+            "en": "Wikipedia: Václav Matěj Kramerius",
+            "cz": "Wikipedie: Václav Matěj Kramerius (anglicky)",
+            "zh": "维基百科：瓦茨拉夫·马捷伊·克拉梅留斯（英语）",
+            "de": "Wikipedia: Václav Matěj Kramerius (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/V%C3%A1clav_Mat%C4%9Bj_Kramerius"
+        }
+      ]
+    }
+  },
   // Sources: court decrees of 23 Aug 1784 and 20 Jan 1785 (Kropatschek, Handbuch) after M. Lorenz, "Mozart and the
   // Myth of Reusable Coffins" (Vienna dropped paragraphs 4-6; Richter 1787); kulanuvrodopisnyblog.blogspot.com 2014/03
   // (Vavak, Pameti II/1, pp. 46-52: the coffin floor opening "like a little door", women weeping in church, Smrkovice,

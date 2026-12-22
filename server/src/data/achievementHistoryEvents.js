@@ -10,10 +10,11 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   iron_and_golden_king: ['iron-and-golden-king-1266', 'battle-of-marchfeld-1278'],
   generalissimo: ['war-feeds-war-1625', 'the-stars-saw-it-coming-1630', 'the-night-at-eger-1634'],
   cabinet_of_curiosities: ['the-vegetable-emperor-1591'],
-  aeiou: ['the-habsburgs-come-in-1526', 'queen-and-stepmother-1780'],
+  aeiou: ['the-habsburgs-come-in-1526', 'queen-and-stepmother-1780', 'the-emperor-who-failed-at-everything-1790'],
   aula_regia: ['aula-regia-1292'],
   king_died_of_anger: ['the-king-who-was-frightened-to-death-1419'],
   // Charles University: its founding, Hus as rector (the 1409 decree is told
   // there) and the 1654 merger. Add 1882, 1939 and 1989 when those eras exist.
   alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654'],
+  prague_understands_me: ['my-praguers-understand-me-1787'],
 };

@@ -845,6 +845,9 @@ export const SECRET_SLUGS = new Set([
   // Same kind of card: a battlefield memorial for one 1757 event (user's call,
   // 2026-12-21).
   'pamatnik-bitvy-u-kolina',
+  // The memorial on the Austerlitz battlefield (1805), in Moravia; user's call,
+  // 2026-12-22.
+  'mohyla-miru',
   // Three more near ones with little weight of their own, each tied to a
   // History event (user's call, 2026-11-16): the 1179 battle village, the spa
   // town and the chateau that named the Lobkowicz family.

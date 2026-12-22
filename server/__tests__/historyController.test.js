@@ -1,3 +1,4 @@
+import { jest } from '@jest/globals';
 import request from 'supertest';
 
 const { default: app } = await import('../src/app.js');
@@ -139,6 +140,35 @@ describe('GET /api/history caching', () => {
 
     const second = await request(app).get('/api/history?lang=en');
     expect(second.body.events[0].title).toEqual({ en: 'Edited' });
+  });
+
+  test('fetches only the changed events after an edit, and drops deleted ones', async () => {
+    await createEvent();
+    await createEvent({ slug: 'second', startYear: 800, relatedLandmarks: [] });
+    await createEvent({ slug: 'third', startYear: 900, relatedLandmarks: [] });
+    await request(app).get('/api/history?lang=en');
+
+    const find = jest.spyOn(HistoryEvent, 'find');
+    await new Promise(r => setTimeout(r, 5));
+    await HistoryEvent.updateOne({ slug: 'second' }, { $set: { 'title.en': 'Edited' } });
+    await HistoryEvent.deleteOne({ slug: 'third' });
+    const res = await request(app).get('/api/history?lang=en');
+    const asked = find.mock.calls.map(([filter]) => filter._id.$in.length);
+    find.mockRestore();
+
+    expect(asked).toEqual([1]);
+    expect(res.body.events.map(e => [e.slug, e.title.en])).toEqual([['libuse-prophecy', "Libuše's Prophecy"], ['second', 'Edited']]);
+  });
+
+  test('requests arriving together share one load', async () => {
+    await createEvent();
+    const find = jest.spyOn(HistoryEvent, 'find');
+    const all = await Promise.all(['en', 'zh', 'cz'].map(lang => request(app).get(`/api/history?lang=${lang}`)));
+    const loads = find.mock.calls.length;
+    find.mockRestore();
+
+    expect(loads).toBe(1);
+    expect(all.map(r => r.body.events.length)).toEqual([1, 1, 1]);
   });
 });
 

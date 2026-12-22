@@ -1034,6 +1034,8 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   cursor: pointer;
 }
 .history-book__turn:last-child { justify-self: end; }
+/* HistoryPage, when the timeline can't be fetched and there is nothing to show. */
+.history-load-failed { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 18vh 20px; font-size: 18px; text-align: center; color: var(--text-primary); }
 .history-book__next { justify-self: end; display: flex; align-items: center; gap: 14px; }
 .history-book__keys { font-size: 15px; color: var(--text-muted); white-space: nowrap; }
 @media (min-width: 2400px) and (min-height: 1200px) { .history-book__keys { font-size: 18px; } }

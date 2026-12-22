@@ -4,7 +4,7 @@ import { useSearchParams } from 'react-router-dom';
 import { historyAPI, userAPI, saveHistoryProgressOnExit } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { loadLocalHistoryProgress, saveLocalHistoryProgress, newerHistoryProgress } from '../utils/historyProgress';
-import { useLang, LanguageOverride } from '../context/LanguageContext';
+import { useLang, useT, LanguageOverride } from '../context/LanguageContext';
 import { IS_APPLE } from '../utils/fitPage';
 import LocationDetail from '../components/locations/LocationDetail';
 import PackDetail from '../components/packs/PackDetail';
@@ -30,6 +30,9 @@ function useIsBook() {
   return isBook;
 }
 
+// Waits before asking again after a failed load, in ms; the last one repeats.
+const RETRY_DELAYS = [1500, 3000, 6000, 12000, 24000];
+
 // Whether a refetched payload is what is already on screen. A few ms for the
 // whole timeline, far less than drawing the book again.
 const sameJSON = (a, b) => a === b || JSON.stringify(a) === JSON.stringify(b);
@@ -40,6 +43,7 @@ export default function HistoryPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const urlSlug = searchParams.get('event');
   const { lang } = useLang();
+  const t = useT();
 
   const [data, setData] = useState(() => pageCache.get(`history:${lang}`) ?? null);
   // Language `data` is in. The API sends one language only, so right after a
@@ -47,6 +51,9 @@ export default function HistoryPage() {
   // rendering in `dataLang` until the new payload arrives (reading the new
   // language's keys from old data found nothing and crashed the page).
   const [dataLang, setDataLang] = useState(() => (pageCache.get(`history:${lang}`) ? lang : null));
+  // Nothing to show yet and the server didn't answer; reload asks again.
+  const [loadFailed, setLoadFailed] = useState(false);
+  const [reload, setReload] = useState(0);
   // The event being read.
   const [activeSlug, setActiveSlug] = useState(null);
   // Slug of a related landmark opened from a section. Rendering
@@ -152,7 +159,8 @@ export default function HistoryPage() {
   wantedSlug.current = activeSlug ?? urlSlug ?? resumeSlug ?? null;
   useEffect(() => {
     let cancelled = false;
-    historyAPI.getAll(lang)
+    let timer;
+    const load = (failures) => historyAPI.getAll(lang)
       .then(res => {
         const wanted = wantedSlug.current ?? loadLocalHistoryProgress()?.slug;
         if (cancelled || !wanted || res.data.events.some(e => e.slug === wanted)) return res;
@@ -170,10 +178,19 @@ export default function HistoryPage() {
           setData(res.data);
         }
         setDataLang(lang);
+        setLoadFailed(false);
       })
-      .catch(() => {});
-    return () => { cancelled = true; };
-  }, [lang]);
+      .catch(() => {
+        if (cancelled) return;
+        // A restarting server or a dropped connection: this used to leave the
+        // page empty for good (2026-12-22). The message waits for the second
+        // failure, so a short gap doesn't flash it.
+        if (failures >= 1) setLoadFailed(true);
+        timer = setTimeout(() => load(failures + 1), RETRY_DELAYS[Math.min(failures, RETRY_DELAYS.length - 1)]);
+      });
+    load(0);
+    return () => { cancelled = true; clearTimeout(timer); };
+  }, [lang, reload]);
 
   useEffect(() => {
     if (restored || !data || resumeSlug === undefined) return;
@@ -230,6 +247,12 @@ export default function HistoryPage() {
 
   return (
     <div className={`guide-page history-page${isBook ? ' history-page--book' : ''}`}>
+      {!data && loadFailed && (
+        <div className="history-load-failed" role="alert">
+          <p>{t('history.loadFailed')}</p>
+          <button type="button" className="history-book__turn" onClick={() => setReload(n => n + 1)}>{t('history.reload')}</button>
+        </div>
+      )}
       {!restored ? null : data ? (
         <LanguageOverride lang={dataLang}>
         {(() => {

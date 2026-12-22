@@ -11,6 +11,9 @@
     "sync:expedition": "node src/data/syncExpedition.js",
     "purge:hunt-positions": "node src/data/purgeHuntPositions.js"
   },
+  "nodemonConfig": {
+    "ignore": ["src/data/seed*.js", "__tests__/**"]
+  },
   "dependencies": {
     "@google/generative-ai": "^0.21.0",
     "bcryptjs": "^2.4.3",

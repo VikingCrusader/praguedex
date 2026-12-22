@@ -26,6 +26,27 @@ test.beforeEach(async ({ page }) => {
   await page.addInitScript(() => sessionStorage.setItem('guest', 'true'));
 });
 
+test.describe('History when the server does not answer', () => {
+  test('a short gap mends itself without a reload', async ({ page }) => {
+    let calls = 0;
+    await page.route('**/api/history*', route => (++calls === 1 ? route.abort('connectionrefused') : route.fulfill({ json: DATA })));
+    await page.goto('/history');
+    await expect(page.locator('.history-paged__page .history-event__title')).toHaveText('Title first');
+    await expect(page.locator('.history-load-failed')).toHaveCount(0);
+  });
+
+  test('a longer one says so, and the button loads the page', async ({ page }) => {
+    let down = true;
+    await page.route('**/api/history*', route => (down ? route.abort('connectionrefused') : route.fulfill({ json: DATA })));
+    await page.goto('/history');
+    await expect(page.locator('.history-load-failed')).toBeVisible();
+    down = false;
+    await page.getByRole('button', { name: 'Load again' }).click();
+    await expect(page.locator('.history-paged__page .history-event__title')).toHaveText('Title first');
+    await expect(page.locator('.history-load-failed')).toHaveCount(0);
+  });
+});
+
 test.describe('History below 2K', () => {
   test('one event a time under the timeline, its extras after the text; turned with buttons and keys', async ({ page }) => {
     await page.goto('/history');

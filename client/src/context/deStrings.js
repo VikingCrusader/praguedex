@@ -452,6 +452,8 @@ export default {
   'detail.huntFindHardcore': ', bei einer Hardcore-Suche im {n}. Versuch gefunden, +{xp} XP',
   'detail.bonusApplied': '🎲 3× Bonus durch Zufallsziehung!',
   'history.title': 'Stadtgeschichte',
+  'history.loadFailed': "Die Stadtgeschichte konnte nicht geladen werden. Wir versuchen es weiter.",
+  'history.reload': 'Neu laden',
   'history.heroTitle': 'Eine Geschichte Prags',
   'history.heroIntro': 'Von Libušes Prophezeiung auf dem Vyšehrad bis zum Prag von heute: mehr als tausend Jahre Geschichten, Epoche für Epoche. Jede Karte erzählt eine Episode und zeigt dir dann, wo in der Stadt sie sich abgespielt hat.',
   'history.tagline': 'Von einer Prophezeiung auf einem Felsen bis zur Gründung einer Nation: Zieh dich durch Prags Geschichte und sieh, wo sie wirklich passiert ist.',

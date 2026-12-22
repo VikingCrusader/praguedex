@@ -1,3 +1,6 @@
+import fs from 'fs/promises';
+import os from 'os';
+import path from 'path';
 import HistoryEvent from '../models/HistoryEvent.js';
 import Location from '../models/Location.js';
 import CheckIn from '../models/CheckIn.js';
@@ -58,6 +61,7 @@ function pickLang(value, lang) {
 // shows up on the very next request. Per-user `unlocked` flags are applied
 // on top of the cached payload.
 let cache = { version: null, byLang: new Map() };
+let building = null;
 
 async function dataVersion() {
   const stamp = model => model.aggregate([
@@ -67,8 +71,40 @@ async function dataVersion() {
   return `${events}|${locations}`;
 }
 
+// The events themselves, by _id, kept between rebuilds so that only the changed
+// ones are fetched: Atlas can hand the whole timeline (7.6 MB) over at under
+// 0.2 MB/s, 40 s and more (measured 2026-12-22), and one edited card used to
+// pull all of it again. A change shows as a new updatedAt or a new size (a raw
+// updateOne may leave updatedAt alone). On a developer's machine the store is also
+// kept on disk, since nodemon empties the memory at every restart; in the temp
+// folder, as nodemon would restart for a file written under server/.
+let eventStore = null;
+const STORE_FILE = !['production', 'test'].includes(process.env.NODE_ENV)
+  ? path.join(os.tmpdir(), 'praguedex-history-events.json')
+  : null;
+
+async function loadEvents() {
+  if (!eventStore) {
+    const saved = STORE_FILE && await fs.readFile(STORE_FILE, 'utf8').then(JSON.parse).catch(() => null);
+    eventStore = new Map(Array.isArray(saved) ? saved : []);
+  }
+  const store = eventStore;
+  const stamps = new Map((await HistoryEvent.aggregate([
+    { $project: { updatedAt: 1, size: { $bsonSize: '$$ROOT' } } },
+  ])).map(d => [String(d._id), `${d.updatedAt?.getTime?.() ?? 0}:${d.size}`]));
+  const changed = [...stamps.keys()].filter(id => store.get(id)?.stamp !== stamps.get(id));
+  const gone = [...store.keys()].filter(id => !stamps.has(id));
+  const docs = changed.length ? await HistoryEvent.find({ _id: { $in: changed } }).lean() : [];
+  for (const event of docs) store.set(String(event._id), { stamp: stamps.get(String(event._id)), event });
+  for (const id of gone) store.delete(id);
+  if (STORE_FILE && (docs.length || gone.length)) {
+    await fs.writeFile(STORE_FILE, JSON.stringify([...store])).catch(() => {});
+  }
+  return [...store.values()].map(s => s.event);
+}
+
 async function buildPayload() {
-  const events = await HistoryEvent.find().sort({ startYear: 1 }).lean();
+  const events = await loadEvents();
   // Era order first, then each era's overview card, then startYear. Sorting
   // by startYear alone can't place an era's overview ahead of a neighbouring
   // era's events when the two eras share a boundary year (1346).
@@ -118,10 +154,18 @@ async function buildPayload() {
 async function getCachedPayload(lang) {
   const version = await dataVersion();
   if (version !== cache.version) {
-    cache = { version, byLang: new Map([['all', await buildPayload()]]) };
+    // Requests that come in while it is being built wait for the same build.
+    if (building?.version !== version) {
+      const promise = buildPayload().then(payload => {
+        cache = { version, byLang: new Map([['all', payload]]) };
+      }).finally(() => { if (building?.promise === promise) building = null; });
+      building = { version, promise };
+    }
+    await building.promise;
   }
-  if (!cache.byLang.has(lang)) cache.byLang.set(lang, pickLang(cache.byLang.get('all'), lang));
-  return cache.byLang.get(lang);
+  const { byLang } = cache;
+  if (!byLang.has(lang)) byLang.set(lang, pickLang(byLang.get('all'), lang));
+  return byLang.get(lang);
 }
 
 // How far a reader at `slug` has got: dated events read so far (background and
@@ -144,6 +188,8 @@ export async function historyReadingSummary(slug) {
 // whenever two tests happen to produce the same count/updatedAt stamp.
 export function clearHistoryCache() {
   cache = { version: null, byLang: new Map() };
+  building = null;
+  eventStore = null;
 }
 
 export async function getHistoryEvents(req, res, next) {

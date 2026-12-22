@@ -48633,6 +48633,87 @@ Kinder lernten hier bis 1973. Dann zog aus Dejvice eine Handelsakademie ein, und
 🎁 Bonus: Die erste Schule an dieser Stelle war ein Häuschen neben der Kirche, in den 1790er Jahren bei einer Versteigerung gekauft. Es hatte zwei Stuben, einen kleinen Hof und eine Kammer mit Brotbackofen. So etwas Gutes wie diesen Ofen hat keine spätere Schule in Bubeneč ihren Schülern geboten.`,
     },
   },
+  {
+    // 2026-12-22, user's coordinates. Sources: cs.wikipedia (Ondřejovská hvězdárna, J. J. Frič), astro.cz 18 Oct 2018,
+    // mistopis.eu (Manda: the councillors, the singer, the monument), asu.cas.cz (free park, guided buildings); flag: Czech Astronomical Society press release 176, 2012.
+    name: 'Ondřejov Observatory',
+    slug: 'ondrejovska-hvezdarna',
+    localizedNames: { cz: 'Ondřejovská hvězdárna', zh: '翁德热约夫天文台', de: 'Sternwarte Ondřejov' },
+    labels: ['cultural', 'park', 'outside'],
+    coordinates: { lat: 49.90804640134776, lng: 14.781208933689676 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Ond%C5%99ejov_Observatory',
+    rarity: 'rare',
+    description: {
+      en: `Astronomers need darkness, quiet and a clear sky. Prague has street lamps, pubs and fog. So two brothers from Vinohrady, who made fine scientific instruments for a living, began looking for a hill of their own. It had to be as high as possible, and yet close enough to reach within a day by horse and carriage.
+
+Jan Frič did not live to see it. He died suddenly in 1897, and the next January his brother Josef bought this hilltop and named it Žalov, after the word for grief. The village councillors were uneasy. What if the gentleman from Prague was going to build a factory? The opera singer Eleonora Ehrenbergová, the first ever Mařenka in The Bartered Bride, had a villa at the foot of the hill and put in a word for him. He got the land on condition that it would serve science only. Josef Fanta, the architect of Prague's main railway station, designed the Art Nouveau buildings and domes, and one of the domes is dedicated to Jan. On 28 October 1928, the tenth birthday of Czechoslovakia, Josef Frič gave the whole observatory to the state.
+
+Astronomers still work here. Among the later additions is a telescope with a two-metre mirror, from 1967. The grounds are a park with rare trees and modern sculptures, and you can walk through them for free; the buildings open only on guided tours. By the grand staircase down to the village stands a monument older than any of the domes. The parish priest Václav Horáček put it up in 1843 for the battalion of Prague students he had marched with in 1800. They set out against the French and never met a single one. The monument used to stand on the very top, until the stars needed the space.
+
+🎁 Bonus: the observatory keeps a small Czechoslovak flag that has been further than any of its telescopes can travel. Eugene Cernan, the commander of Apollo 17, whose mother was Czech and father Slovak, had it with him on the Moon and brought it over in 1974.`,
+      cz: `Astronomové potřebují tmu, klid a jasnou oblohu. Praha má pouliční lampy, hospody a mlhu. A tak si dva bratři z Vinohrad, kteří se živili výrobou jemných vědeckých přístrojů, začali hledat vlastní kopec. Měl být co nejvyšší, ale zase tak blízko, aby se k němu dalo za den dojet bryčkou.
+
+Jan Frič se ho nedočkal. Roku 1897 náhle zemřel a hned v lednu koupil jeho bratr Josef tenhle vrchol a pojmenoval ho Žalov, podle žalu. Obecní radní byli nesví. Co když tu chce pan továrník z Prahy postavit fabriku? Přimluvila se za něj operní pěvkyně Eleonora Ehrenbergová, vůbec první Mařenka z Prodané nevěsty, která měla pod kopcem vilu. Pozemek dostal s podmínkou, že bude sloužit jen vědě. Secesní budovy a kopule navrhl Josef Fanta, architekt pražského hlavního nádraží, a jedna z kopulí je věnovaná Janovi. 28. října 1928, k desátým narozeninám Československa, daroval Josef Frič celou hvězdárnu státu.
+
+Astronomové tu pracují dodnes. K pozdějším přírůstkům patří dalekohled s dvoumetrovým zrcadlem z roku 1967. Areál je park se vzácnými stromy a moderními plastikami a projít se jím můžete zadarmo; do budov se chodí jen s průvodcem. U velkého schodiště dolů do obce stojí pomník, který je starší než všechny kopule. Roku 1843 ho dal postavit farář Václav Horáček na památku praporu pražských studentů, s nímž roku 1800 sám vytáhl. Šli na Francouze a nepotkali ani jednoho. Pomník stával úplně nahoře, než to místo začaly potřebovat hvězdy.
+
+🎁 Bonus: hvězdárna opatruje malou československou vlaječku, která se dostala dál než kterýkoli zdejší dalekohled. Na Měsíci ji měl s sebou Eugene Cernan, velitel Apolla 17, po matce Čech a po otci Slovák, a roku 1974 ji sem přivezl.`,
+      zh: `天文学家要的是黑暗、安静和晴朗的夜空。布拉格有的是路灯、酒馆和雾。于是，维诺赫拉迪有一对靠制造精密仪器谋生的兄弟，动手给自己找一座山。山要尽量高，又不能太远，坐马车一天之内得能赶到。
+
+弟弟扬·弗里奇没能等到这一天。1897年，他突然去世。第二年1月，哥哥约瑟夫买下了这个山头，给它取名“扎洛夫”，在捷克语里，这个名字来自“哀伤”一词。村里的议员们有点不放心：这位布拉格来的老板，不会是想盖工厂吧？山脚下有座别墅，主人是歌剧演员埃伦贝尔戈娃，《被出卖的新嫁娘》里的第一位玛仁卡。她替约瑟夫说了话，地才卖成，条件是只能用来搞科学。新艺术风格的房子和圆顶，出自布拉格中央火车站的建筑师约瑟夫·范塔之手，其中一座圆顶是献给扬的。1928年10月28日，捷克斯洛伐克十岁生日那天，约瑟夫把整座天文台送给了国家。
+
+天文学家至今还在这里工作。后来添的设备里，有一架1967年的望远镜，镜面直径两米。园区是一座公园，种着珍稀树木，摆着现代雕塑，可以免费散步；要进建筑里面，得跟着导览走。通往村里的大台阶旁边立着一座纪念碑，比所有圆顶都老。那是村里的神父瓦茨拉夫·霍拉切克1843年立的，纪念他1800年待过的布拉格学生营。他们出发去打法国人，结果一个也没碰上。纪念碑本来立在山顶正中，后来星星要用那块地方，它就搬了下来。
+
+🎁 彩蛋：天文台收藏着一面小小的捷克斯洛伐克国旗，它去过的地方，这里哪架望远镜都没去过。阿波罗17号的指令长尤金·塞尔南带着它上了月球，1974年又把它送到了捷克斯洛伐克。他的母亲是捷克人，父亲是斯洛伐克人。`,
+      de: `Astronomen brauchen Dunkelheit, Ruhe und klaren Himmel. Prag hat Straßenlaternen, Wirtshäuser und Nebel. Also suchten zwei Brüder aus Vinohrady, die vom Bau feiner wissenschaftlicher Instrumente lebten, nach einem eigenen Hügel. Er sollte möglichst hoch sein und doch so nah, dass man ihn mit der Kutsche an einem Tag erreichte.
+
+Jan Frič erlebte es nicht mehr. Er starb 1897 plötzlich, und schon im Januar darauf kaufte sein Bruder Josef diese Kuppe und nannte sie Žalov, nach dem tschechischen Wort für Gram. Den Gemeinderäten war nicht wohl dabei. Und wenn der Herr aus Prag hier eine Fabrik bauen wollte? Die Opernsängerin Eleonora Ehrenbergová, die allererste Mařenka in der Verkauften Braut, hatte am Fuß des Hügels eine Villa und legte ein gutes Wort für ihn ein. Er bekam das Land unter der Bedingung, dass es nur der Wissenschaft dienen werde. Die Jugendstilbauten und Kuppeln entwarf Josef Fanta, der Architekt des Prager Hauptbahnhofs, und eine der Kuppeln ist Jan gewidmet. Am 28. Oktober 1928, dem zehnten Geburtstag der Tschechoslowakei, schenkte Josef Frič die ganze Sternwarte dem Staat.
+
+Astronomen arbeiten hier bis heute. Zu den späteren Zugängen gehört ein Teleskop mit einem Zwei-Meter-Spiegel von 1967. Das Gelände ist ein Park mit seltenen Bäumen und modernen Skulpturen, durch den man kostenlos spazieren kann; in die Gebäude kommt man nur mit Führung. An der großen Treppe hinunter ins Dorf steht ein Denkmal, das älter ist als alle Kuppeln. Der Pfarrer Václav Horáček ließ es 1843 für das Bataillon Prager Studenten errichten, mit dem er 1800 selbst ausgezogen war. Sie marschierten gegen die Franzosen und trafen keinen einzigen. Früher stand das Denkmal ganz oben, bis die Sterne den Platz brauchten.
+
+🎁 Bonus: Die Sternwarte hütet eine kleine tschechoslowakische Fahne, die weiter gereist ist als jedes Teleskop hier. Eugene Cernan, der Kommandant von Apollo 17, Sohn einer Tschechin und eines Slowaken, hatte sie auf dem Mond dabei und brachte sie 1974 mit.`,
+    },
+  },
+  {
+    name: 'Cairn of Peace',
+    slug: 'mohyla-miru',
+    localizedNames: { cz: 'Mohyla míru', zh: '和平纪念冢', de: 'Friedensdenkmal' },
+    labels: ['monument', 'art-nouveau', 'outside'],
+    coordinates: { lat: 49.128198969813106, lng: 16.762475921082114 },
+    rarity: 'epic',
+    xpReward: 50,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Mohyla_m%C3%ADru',
+    description: {
+      en: `In 1805 three emperors fought over this hill, and thousands of their soldiers never left it. A century later France, Austria-Hungary and Russia all helped to pay for a memorial to the dead, a monument to peace. It was to be consecrated in 1914. That summer the three of them were at war again.
+
+The Battle of Austerlitz was fought on 2 December 1805, a year to the day after Napoleon's coronation. The Russians and Austrians held this high ground, then sent much of their army down from it to attack. Napoleon had been waiting for that. His men came up out of the morning fog, took the hill and cut the enemy army in two. By evening about nine thousand French and some fifteen thousand Russians and Austrians were dead or wounded.
+
+The memorial was the idea of Alois Slovák, a priest and teacher from Brno who had spent years studying the battle and leading his students across these fields. Josef Fanta, the architect of Prague's main railway station, gave it the shape of an ancient burial mound, twenty-six metres high with a great copper cross on top. It was built between 1910 and 1912. Four shield-bearers stand at the corners, for France, Austria, Russia and Moravia, whose fields the others had come to fight on. Bones found on the battlefield lie beneath the chapel floor, with no telling whose side they were on. The consecration finally took place in 1923. By then two of the three empires were gone.
+
+🎁 Bonus: The chapel vault carries sound from corner to corner. Whisper to the wall in one corner, and a friend in the corner diagonally opposite will hear every word.`,
+      cz: `Roku 1805 se o tento kopec bili tři císaři a tisíce jejich vojáků už z něj neodešly. O sto let později přispěly Francie, Rakousko-Uhersko i Rusko na památník padlým, na pomník míru. Vysvětit se měl roku 1914. Toho léta už byly všechny tři zase ve válce.
+
+Bitva u Slavkova se odehrála 2. prosince 1805, přesně rok po Napoleonově korunovaci. Rusové a Rakušané drželi tuto výšinu, pak ale poslali velkou část vojska dolů do útoku. Na to Napoleon čekal. Jeho muži se vynořili z ranní mlhy, kopec obsadili a rozťali nepřátelskou armádu vedví. Do večera bylo mrtvých nebo raněných asi devět tisíc Francouzů a kolem patnácti tisíc Rusů a Rakušanů.
+
+S nápadem na památník přišel Alois Slovák, brněnský kněz a učitel, který bitvu léta studoval a vodil po zdejších polích své studenty. Josef Fanta, architekt pražského hlavního nádraží, mu dal podobu dávné mohyly, vysoké šestadvacet metrů, s velkým měděným křížem na vrcholu. Stavělo se v letech 1910 až 1912. V rozích stojí čtyři štítonoši: za Francii, Rakousko, Rusko a za Moravu, na jejíchž polích se ostatní přišli bít. Pod podlahou kaple leží kosti nalezené na bojišti a nikdo už nepozná, na čí straně bojovali. K vysvěcení došlo až roku 1923. To už dvě ze tří říší neexistovaly.
+
+🎁 Bonus: Klenba kaple přenáší zvuk z rohu do rohu. Zašeptej do zdi v jednom rohu a kamarád v rohu úhlopříčně naproti uslyší každé slovo.`,
+      zh: `1805年，三位皇帝为了这座山丘打了一仗，成千上万的士兵再也没能离开。一百年后，法国、奥匈帝国和俄国都出了钱，一起给死去的人修一座纪念碑，纪念和平。祝圣典礼原定在1914年举行。那年夏天，这三个国家又打起来了。
+
+奥斯特里茨战役发生在1805年12月2日，正好是拿破仑加冕一周年。俄奥联军本来占着这片高地，却把大批部队调下山去进攻。拿破仑等的就是这一步。他的士兵从晨雾里冲上来，占领山丘，把联军切成了两半。到了晚上，法军死伤约九千人，俄奥联军死伤约一万五千人。
+
+建纪念碑是阿洛伊斯·斯洛瓦克的主意。他是布尔诺的神父，也是老师，研究这场战役多年，常带着学生走遍这片田野。设计者约瑟夫·凡塔也是布拉格火车总站的建筑师。他把纪念碑做成古代坟丘的样子，高二十六米，顶上立着一座巨大的铜十字架。工程从1910年做到1912年。四个角上各站着一位执盾人，代表法国、奥地利、俄国和摩拉维亚，前三家是跑到最后这家的田里来打仗的。小教堂的地板下，安放着战场上找到的遗骨，已经分不清谁是哪一边的。祝圣典礼拖到1923年才举行，那时三个帝国已经没了两个。
+
+🎁 彩蛋：小教堂的拱顶会把声音从一个墙角送到另一个墙角。对着一角的墙轻声说句话，站在斜对角的朋友能听得一清二楚。`,
+      de: `1805 kämpften drei Kaiser um diesen Hügel, und Tausende ihrer Soldaten verließen ihn nie wieder. Hundert Jahre später gaben Frankreich, Österreich-Ungarn und Russland gemeinsam Geld für ein Denkmal der Gefallenen, ein Denkmal des Friedens. 1914 sollte es geweiht werden. In jenem Sommer waren alle drei wieder im Krieg.
+
+Die Schlacht bei Austerlitz fand am 2. Dezember 1805 statt, auf den Tag genau ein Jahr nach Napoleons Krönung. Russen und Österreicher hielten diese Anhöhe, schickten dann aber einen großen Teil ihres Heeres zum Angriff hinunter. Darauf hatte Napoleon gewartet. Seine Männer kamen aus dem Morgennebel herauf, nahmen den Hügel und spalteten das feindliche Heer in zwei Teile. Am Abend waren rund neuntausend Franzosen und etwa fünfzehntausend Russen und Österreicher tot oder verwundet.
+
+Die Idee zu dem Denkmal hatte Alois Slovák, ein Priester und Lehrer aus Brünn, der die Schlacht jahrelang erforscht und seine Schüler über diese Felder geführt hatte. Josef Fanta, der Architekt des Prager Hauptbahnhofs, gab ihm die Form eines alten Grabhügels, sechsundzwanzig Meter hoch, mit einem großen Kupferkreuz an der Spitze. Gebaut wurde von 1910 bis 1912. An den Ecken stehen vier Schildträger: für Frankreich, Österreich, Russland und für Mähren, auf dessen Feldern die anderen gekämpft hatten. Unter dem Boden der Kapelle ruhen Gebeine vom Schlachtfeld, und niemand weiß mehr, auf welcher Seite sie standen. Geweiht wurde das Denkmal erst 1923. Da gab es zwei der drei Kaiserreiche schon nicht mehr.
+
+🎁 Bonus: Das Gewölbe der Kapelle trägt den Schall von Ecke zu Ecke. Wer in einer Ecke gegen die Wand flüstert, ist in der Ecke schräg gegenüber Wort für Wort zu verstehen.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

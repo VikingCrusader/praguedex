@@ -931,6 +931,13 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   cursor: pointer;
 }
 .history-book__links-pager button:disabled { opacity: 0.35; cursor: default; }
+/* Centred like every other heading (2026-12-22, user's call), with the arrows'
+   width kept free on both sides so the two never overlap. On phones it stays left. */
+.history-book__links:has(.history-book__links-pager) .history-event__landmarks-label { padding-inline: 90px; text-wrap: balance; }
+.history-paged__side .history-book__links:has(.history-book__links-pager) .history-event__landmarks-label { padding-inline: 104px; }
+@media (max-width: 600px) {
+  .history-paged__side .history-book__links:has(.history-book__links-pager) .history-event__landmarks-label { padding-inline: 0 104px; }
+}
 /* LandmarkPager's moving row (.is-carousel): one row of --visible cards out of
    all of them, shifted by --offset cards; the slide is slow on purpose (user:
    "not dazzling"), 1800ms = SLIDE_MS. Cards out of view fade with the same
@@ -1097,7 +1104,8 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 .history-paged__images .history-event__image-figure { margin: 0; min-width: 0; }
 .history-paged__side .history-book__links { flex: none; margin-top: 18px; padding: 0; background: none; border: 0; border-radius: 0; overflow: visible; }
 .history-paged__side .history-book__links .history-landmark-caption { height: auto; }
-.history-paged__side .history-book__links-pager { top: 0; right: 0; }
+.history-paged__side .history-book__links-pager { top: 0; right: 0; gap: 7px; }
+.history-paged__side .history-book__links-pager button { width: 28px; }
 .history-paged__side .history-book__links .history-event__landmarks-label { margin-top: 0; }
 /* Cards per row: two on phones (the base grid), three on an upright tablet, then
    by how wide the right column is. */
@@ -1146,7 +1154,6 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 
 /* The book view on a Mac or iPad (HistoryPage): shorter than a 2K screen, so the
    images and their captions give up height to the landmarks, which turn pages. */
-.history-book__links:has(.history-book__links-pager) .history-event__landmarks-label { text-align: left; }
 @media (max-width: 2399px), (max-height: 1199px) {
   .history-book { gap: 8px; padding: 8px 24px; }
   .history-book__page, .history-book__columns, .history-book__main, .history-book__side, .history-book__bottom { gap: 8px; }

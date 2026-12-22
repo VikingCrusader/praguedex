@@ -104,7 +104,8 @@ export const packAPI = {
 };
 
 export const historyAPI = {
-  getAll: (lang) => api.get('/history', { params: { lang } }),
+  // `fresh` adds a unique parameter, so the browser's cached copy isn't used.
+  getAll: (lang, { fresh = false } = {}) => api.get('/history', { params: { lang, ...(fresh ? { fresh: Date.now() } : null) } }),
 };
 
 export const userAPI = {

@@ -70,7 +70,7 @@ function LandmarkWall({ event, onOpenLandmark, panelRef }) {
           <button type="button" aria-label={t('history.nextPage')} disabled={page === pages - 1} onClick={() => setPage(page + 1)}>›</button>
         </div>
       )}
-      <EventLandmarks event={{ ...event, relatedLandmarks: shown }} onOpenLandmark={onOpenLandmark} />
+      <EventLandmarks event={{ ...event, relatedLandmarks: shown }} count={event.relatedLandmarks.length} onOpenLandmark={onOpenLandmark} />
     </div>
   );
 }

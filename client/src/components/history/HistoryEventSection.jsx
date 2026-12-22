@@ -424,7 +424,8 @@ export function EventReferences({ event, onOpenArtefact }) {
   );
 }
 
-export function EventLandmarks({ event, onOpenLandmark }) {
+// `count`: how many landmarks the event has, when the list passed in repeats some (the book's moving row) or is one page of them.
+export function EventLandmarks({ event, onOpenLandmark, count = event.relatedLandmarks.length }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -434,7 +435,7 @@ export function EventLandmarks({ event, onOpenLandmark }) {
     <>
       {event.relatedLandmarks.length > 0 && (
         <div className="history-event__landmarks">
-          <div className="history-event__landmarks-label">{t('history.relatedLandmarksLabel')}</div>
+          <div className="history-event__landmarks-label">{t('history.relatedLandmarksLabel')}{lang === 'zh' ? `（${count}）` : ` (${count})`}</div>
 
           <div className="location-grid history-landmark-grid">
             {event.relatedLandmarks.map(({ landmark, relation }, i, all) => {

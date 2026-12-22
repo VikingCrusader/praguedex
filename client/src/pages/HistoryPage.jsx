@@ -143,9 +143,21 @@ export default function HistoryPage() {
   // The API returns only the current language's text (see historyController),
   // so switching language refetches. The previous language stays on screen
   // until the new payload arrives, rather than flashing the spinner.
+  //
+  // The browser may answer from its own copy, up to a day old and separate for
+  // each language (Cache-Control in historyController). A copy older than the
+  // event being read doesn't have it, and the book fell back to its first page
+  // (2026-12-22): ask again past the cache before showing it.
+  const wantedSlug = useRef(null);
+  wantedSlug.current = activeSlug ?? urlSlug ?? resumeSlug ?? null;
   useEffect(() => {
     let cancelled = false;
     historyAPI.getAll(lang)
+      .then(res => {
+        const wanted = wantedSlug.current ?? loadLocalHistoryProgress()?.slug;
+        if (cancelled || !wanted || res.data.events.some(e => e.slug === wanted)) return res;
+        return historyAPI.getAll(lang, { fresh: true }).catch(() => res);
+      })
       .then(res => {
         if (cancelled) return;
         // The same content as the copy already shown (the usual case on a

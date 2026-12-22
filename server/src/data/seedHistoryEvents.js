@@ -41084,6 +41084,746 @@ export const historyEvents = [
       ]
     }
   },
+  // Sources: Toleration Patent, 13 Oct 1781 (G. Frank 1882, via GHDI doc. 3643); Maria Theresa and Joseph,
+  // letters of 1777 (Arneth II, pp. 140ff, via GHDI doc. 3637); Bishop Hay's circular of 20 Nov 1781 (Vienna 1781,
+  // digital.wienbibliothek.at 4889091, p. 7); Landau's sermon of 23 Mar 1782, Hebrew text and translation in a
+  // Univ. of Maryland diss. (also: the Bohemian decree for Jews of 19 Oct 1781, the school of May 1782);
+  // Prague congregation: dk.upce.cz article on toleration preachers (Markovic, the mixed liturgy, his removal and
+  // return in 1783); evangelisch.de 143649 and cs.wikipedia "Dum Truhlarska 8" (dance hall, 1784, 1863);
+  // cs.wikipedia, St Michael in Jirchare (the tower); kudyznudy.cz (Morzin Palace, General Wurmser);
+  // Nekvapil, VCSH 22 (120 deists deported, April 1783). Slavata owned the Thun palace site, NOT Morzin.
+  {
+    "slug": "pray-but-no-bells-1781",
+    "era": "age-of-absolutism",
+    "startYear": 1781.78,
+    "year": {
+      "en": "1781–1784",
+      "cz": "1781–1784",
+      "zh": "1781–1784年",
+      "de": "1781–1784"
+    },
+    "title": {
+      "en": "Pray, but No Bells",
+      "cz": "Modlit se ano, zvonit ne",
+      "zh": "可以信，别太显眼",
+      "de": "Beten ja, läuten nein"
+    },
+    "hookLine": {
+      "en": "Joseph finally has the desk to himself, and allows what his mother never would: Protestants may pray in the open, as long as it doesn't look like a church.",
+      "cz": "Josef má konečně psací stůl sám pro sebe a dovolí to, co by matka nikdy nedovolila: evangelíci se smějí modlit veřejně, jen to nesmí vypadat jako kostel.",
+      "zh": "约瑟夫终于一个人说了算，头一件大事就是母亲死也不肯答应的：新教徒可以公开做礼拜了，只要那地方看上去不像教堂。",
+      "de": "Joseph hat den Schreibtisch endlich für sich und erlaubt, was seine Mutter nie erlaubt hätte: Protestanten dürfen offen beten, solange es nicht nach Kirche aussieht."
+    },
+    "summary": {
+      "en": "For fifteen years Joseph had been his mother's co-ruler, which meant that he had ideas and she had the last word. When she [[link:queen-and-stepmother-1780]]died in November 1780[[/link]], he was thirty-nine, and there was nobody left to say no.\n\nMaria Theresa changed things one step at a time and would go round an obstacle if she had to. Her son had no patience for that. Decrees now came out by the hundred every year. He did not even come to Prague to put on [[link:crowned-at-last-1743]]the crown his mother had worn[[/link]]: a king being crowned must swear to respect the country's old rights, and he was planning to change them.\n\nWhat the two had fought over most bitterly was religion. In 1777, when secret Protestants came to light in Moravia, Joseph wrote to her that he did not believe in half-measures: either you allow complete freedom of worship, or you drive out everyone who believes differently, good workmen included. His mother was horrified:\n\n[[quote:0]]\n\nNow she was gone. On 13 October 1781, less than a year later, Joseph signed the Patent of Toleration. Lutherans, Calvinists and Orthodox Christians could worship in their own way, buy houses, become master craftsmen, take degrees and enter state service. More than a hundred and fifty years after Bohemia was told to [[link:convert-or-leave-1627]]convert or leave[[/link]], its Protestants could stop hiding.\n\nThere were conditions. It took a hundred families to build a prayer house, and the law also had views on its looks:\n\n[[quote:1]]\n\nThe fees for weddings and funerals still went to the Catholic priest. And in the land of Jan Hus, the Hussites were not on the list: anyone who held to the old faith of their forefathers had to pick Luther or Calvin. Some picked neither and said they simply believed in one God. In 1783, a hundred and twenty of them were deported to Hungary and Transylvania. [[b]]Toleration, too, came with a list.[[/b]]\n\nSome in the Church took it well. Bishop Hay of Hradec Králové told his priests to stop preaching against Protestants and to tolerate \"what God himself tolerates\".\n\nSix days after the patent came a decree for the Jews of Bohemia. The yellow badge was abolished, more ways of earning a living were opened, and Jewish children were to learn proper German at school. The number of families allowed to exist stayed capped as before. In Prague, Chief Rabbi Landau praised the emperor from the pulpit in March 1782, and then turned to his congregation:\n\n[[quote:2]]\n\nIn May the school opened all the same. Landau came, and had written a prayer for the occasion.\n\nPrague's Protestants had a different problem: there were hardly enough of them. They only reached a hundred families because Czech and German speakers joined forces. A cavalry general, Wurmser, set up their first prayer room in the Morzin Palace. Pastor Markovič, who took office in January 1783, preached in both languages and gave communion in two ways: Lutherans knelt for a wafer, Calvinists stood for a piece of bread. The Germans had to do without a crucifix and an organ. That summer he was accused of spreading forbidden books and dismissed; an inquiry found nothing in it, and by November he was back.\n\nIn January 1784 the congregation bought a house in Truhlářská Street. Upstairs was a dance hall, which they turned into a prayer room for three hundred. [[b]]From the street it looked like any other house, exactly as the emperor required.[[/b]]\n\nIn 1791 the German speakers bought St Michael's, a church Joseph had closed. It had a tower, so by the rules the tower had to go. After long negotiations it was allowed to stay.\n\nThe Czech speakers stayed in Truhlářská Street until 1863, when they moved to the Church of the Holy Saviour. The house was let, [[b]]and upstairs, after eighty years of prayer, people went back to dancing.[[/b]]",
+      "cz": "Patnáct let byl Josef matčiným spoluvladařem, což znamenalo, že on měl nápady a ona poslední slovo. Když [[link:queen-and-stepmother-1780]]v listopadu 1780 zemřela[[/link]], bylo mu devětatřicet a nezbyl nikdo, kdo by mu řekl ne.\n\nMarie Terezie měnila věci krok za krokem, a když to jinak nešlo, překážku obešla. Syn na to neměl trpělivost. Dekretů teď vycházely stovky ročně. Do Prahy si ani nepřijel pro [[link:crowned-at-last-1743]]korunu, kterou nosila matka[[/link]]: král při korunovaci přísahá, že bude ctít stará práva země, a on je hodlal změnit.\n\nNejhůř se ti dva hádali o náboženství. Když roku 1777 vyšli na Moravě najevo tajní evangelíci, napsal jí Josef, že na polovičatá opatření nevěří: buď se dovolí úplná svoboda bohoslužeb, nebo se musí vyhnat každý, kdo věří jinak, i s dobrými řemeslníky. Matka se zhrozila:\n\n[[quote:0]]\n\nTeď tu nebyla. 13. října 1781, ani ne za rok, podepsal Josef toleranční patent. Luteráni, kalvinisté a pravoslavní se směli modlit po svém, kupovat domy, stávat se mistry, získávat akademické hodnosti a vstupovat do státních služeb. Víc než sto padesát let poté, co Čechy dostaly na vybranou [[link:convert-or-leave-1627]]konvertovat, nebo odejít[[/link]], se jejich evangelíci mohli přestat skrývat.\n\nMělo to podmínky. Na modlitebnu bylo potřeba sto rodin a zákon měl názor i na to, jak má vypadat:\n\n[[quote:1]]\n\nPoplatky za svatby a pohřby dál dostával katolický farář. A v zemi Jana Husa nebyli na seznamu husité: kdo se držel staré víry předků, musel si vybrat Luthera, nebo Kalvína. Někteří si nevybrali nic a řekli, že prostě věří v jednoho Boha. Roku 1783 jich sto dvacet vystěhovali do Uher a Sedmihradska. [[b]]I tolerance měla svůj seznam.[[/b]]\n\nNěkteří v církvi to přijali dobře. Královéhradecký biskup Hay nařídil svým kněžím, ať přestanou kázat proti evangelíkům a snášejí, „co snáší sám Bůh“.\n\nŠest dní po patentu přišel dekret pro české Židy. Zrušilo se žluté označení, otevřelo se víc způsobů obživy a židovské děti se měly ve škole naučit pořádně německy. Počet povolených rodin zůstal omezený jako dřív. V Praze vrchní rabín Landau v březnu 1782 v kázání císaře pochválil a pak se obrátil ke své obci:\n\n[[quote:2]]\n\nV květnu se škola stejně otevřela. Landau přišel a k té příležitosti složil modlitbu.\n\nPražští evangelíci měli jinou potíž: sotva jich bylo dost. Sto rodin dali dohromady jen proto, že se spojili Češi s Němci. První modlitebnu jim v Morzinském paláci zřídil generál jízdy Wurmser. Kazatel Markovič, který se úřadu ujal v lednu 1783, kázal v obou jazycích a večeři Páně podával dvojím způsobem: luteráni klečeli a dostali hostii, reformovaní stáli a dostali kousek chleba. Němci se museli obejít bez krucifixu a varhan. V létě ho obvinili z šíření zakázaných knih a odvolali; vyšetřování nic nenašlo a v listopadu byl zpátky.\n\nV lednu 1784 koupil sbor dům v Truhlářské ulici. V patře byl taneční sál a z něj udělali modlitebnu pro tři sta lidí. [[b]]Z ulice vypadal jako každý jiný dům, přesně jak si císař přál.[[/b]]\n\nRoku 1791 koupili Němci kostel svatého Michala, který Josef zrušil. Měl věž, takže podle předpisů musela dolů. Po dlouhém vyjednávání směla zůstat.\n\nČeši zůstali v Truhlářské do roku 1863, kdy se přestěhovali ke Svatému Salvátoru. Dům pronajali [[b]]a v patře se po osmdesáti letech modliteb zase tančilo.[[/b]]",
+      "zh": "约瑟夫当了十五年共治者，主意是他出，拍板的是母亲。1780年11月，[[link:queen-and-stepmother-1780]]母亲去世[[/link]]，三十九岁的他终于一个人坐到了书桌前，再也没有人跟他说“不行”了。\n\n玛丽亚·特蕾莎改革，走一步看一步，碰上阻力，也肯绕个弯。儿子没这个耐心，诏令一年就下好几百道。[[link:crowned-at-last-1743]]母亲戴过的王冠[[/link]]，他也不肯来布拉格戴：国王加冕，得宣誓尊重当地的老规矩，而他正打算把老规矩改掉。\n\n母子俩吵得最凶的，是宗教。1777年，摩拉维亚查出一批暗中信新教的人。约瑟夫写信给母亲，说他不赞成半吊子的办法：要么彻底放开，要么把信得不一样的人全赶走，连好工匠也一起赶走。母亲吓坏了：\n\n[[quote:0]]\n\n如今母亲不在了。不到一年，1781年10月13日，约瑟夫颁布了《宽容诏书》。路德宗、加尔文宗和东正教徒可以照自己的方式礼拜，可以买房子、当师傅、拿学位、做官。从[[link:convert-or-leave-1627]]要么改宗、要么离开[[/link]]的那道命令算起，过了一百五十多年，波希米亚的新教徒终于不用躲了。\n\n不过有条件。凑够一百户人家，才能盖一间祈祷所，长什么样也有规定：\n\n[[quote:1]]\n\n结婚下葬的费用，照旧交给天主教神父。这里是胡斯的故乡，名单上却没有胡斯派，想守着祖上那套信仰的人，只能在路德和加尔文里挑一个。有人哪个都不挑，说自己就信一位上帝。1783年，一百二十个这样的人被送去了匈牙利和特兰西瓦尼亚。[[b]]宽容，也是有名单的。[[/b]]\n\n教会里也有人想得开。赫拉德茨-克拉洛韦的主教海伊吩咐神父们，别再在讲台上骂新教徒了，“上帝自己都容忍的”，大家也该容忍。\n\n诏书之后六天，波希米亚的犹太人也等来一道法令：不用再戴黄色标记，谋生的路子宽了些，孩子要进学校学好德语。准许成家的户数，还是和从前一样卡死。1782年3月，布拉格首席拉比兰道在布道时先把皇帝夸了一番，然后转过来叮嘱自己人：\n\n[[quote:2]]\n\n5月，学校还是开了。兰道到了场，还专门写了一篇祷文。\n\n布拉格的新教徒，愁的是人不够。讲捷克语的和讲德语的合到一起，才凑满一百户。骑兵将军武尔姆泽出面，在莫尔辛宫给他们设了第一间祈祷所。1783年1月上任的牧师马尔科维奇，两种语言都讲，圣餐也备两种：路德宗跪着领薄饼，加尔文宗站着领面包。没有十字架，也没有管风琴，德国人只好忍着。当年夏天，他被人告发传播禁书，丢了职位。查来查去没有这回事，11月又官复原职。\n\n1784年1月，教友们在细木匠街买下一栋房子。二楼本来是舞厅，他们把它改成了能坐三百人的祈祷所。[[b]]从街上看，就是一栋普普通通的民宅，完全符合皇帝的要求。[[/b]]\n\n1791年，讲德语的教友买下了圣米迦勒教堂，那是约瑟夫关掉的。教堂有塔楼，按规定得拆。交涉了很久，总算保了下来。\n\n讲捷克语的教友在细木匠街一直待到1863年，才搬进圣救世主教堂。老房子租了出去，[[b]]二楼祈祷了八十年，又跳起了舞。[[/b]]",
+      "de": "Fünfzehn Jahre lang war Joseph Mitregent seiner Mutter gewesen, das hieß: Er hatte die Ideen und sie das letzte Wort. Als sie [[link:queen-and-stepmother-1780]]im November 1780 starb[[/link]], war er neununddreißig, und niemand war mehr da, der Nein sagte.\n\nMaria Theresia veränderte die Dinge Schritt für Schritt und ging um ein Hindernis notfalls herum. Dem Sohn fehlte dafür die Geduld. Dekrete erschienen nun zu Hunderten im Jahr. Er kam nicht einmal nach Prag, um sich [[link:crowned-at-last-1743]]die Krone seiner Mutter[[/link]] aufzusetzen: Wer gekrönt wird, muss schwören, die alten Rechte des Landes zu achten, und er hatte vor, sie zu ändern.\n\nAm erbittertsten hatten die beiden über Religion gestritten. Als 1777 in Mähren heimliche Protestanten entdeckt wurden, schrieb Joseph ihr, von halben Maßnahmen halte er nichts: Entweder man erlaube völlige Freiheit des Gottesdienstes, oder man müsse alle vertreiben, die anders glaubten, die guten Handwerker eingeschlossen. Die Mutter war entsetzt:\n\n[[quote:0]]\n\nNun war sie nicht mehr da. Am 13. Oktober 1781, kein ganzes Jahr später, erließ Joseph das Toleranzpatent. Lutheraner, Calvinisten und Orthodoxe durften auf ihre Weise Gottesdienst halten, Häuser kaufen, Meister werden, akademische Grade erwerben und in den Staatsdienst treten. Mehr als hundertfünfzig Jahre nachdem man Böhmen vor die Wahl gestellt hatte, [[link:convert-or-leave-1627]]katholisch zu werden oder zu gehen[[/link]], mussten sich seine Protestanten nicht mehr verstecken.\n\nEs gab Bedingungen. Für ein Bethaus brauchte es hundert Familien, und auch zum Aussehen hatte das Gesetz eine Meinung:\n\n[[quote:1]]\n\nDie Gebühren für Hochzeiten und Begräbnisse bekam weiterhin der katholische Pfarrer. Und im Land des Jan Hus standen die Hussiten nicht auf der Liste: Wer am alten Glauben der Vorfahren hing, musste sich für Luther oder Calvin entscheiden. Manche entschieden sich für keinen von beiden und sagten, sie glaubten einfach an einen Gott. 1783 wurden hundertzwanzig von ihnen nach Ungarn und Siebenbürgen abgeschoben. [[b]]Auch die Toleranz hatte ihre Liste.[[/b]]\n\nManche in der Kirche nahmen es gut auf. Bischof Hay von Königgrätz wies seine Priester an, nicht mehr gegen Protestanten zu predigen und zu dulden, „was Gott selbst duldet“.\n\nSechs Tage nach dem Patent folgte ein Dekret für die Juden Böhmens. Das gelbe Abzeichen wurde abgeschafft, mehr Erwerbszweige standen offen, und jüdische Kinder sollten in der Schule ordentliches Deutsch lernen. Die Zahl der erlaubten Familien blieb begrenzt wie zuvor. In Prag lobte Oberrabbiner Landau im März 1782 in seiner Predigt den Kaiser und wandte sich dann an die eigene Gemeinde:\n\n[[quote:2]]\n\nIm Mai wurde die Schule trotzdem eröffnet. Landau kam und hatte eigens ein Gebet verfasst.\n\nPrags Protestanten hatten eine andere Sorge: Es gab kaum genug von ihnen. Hundert Familien brachten sie nur zusammen, weil sich Tschechen und Deutsche zusammentaten. Den ersten Betsaal richtete ihnen der Kavalleriegeneral Wurmser im Palais Morzin ein. Pfarrer Markovič, seit Januar 1783 im Amt, predigte in beiden Sprachen und reichte das Abendmahl auf zweierlei Weise: Lutheraner knieten und bekamen eine Hostie, Reformierte standen und bekamen ein Stück Brot. Die Deutschen mussten ohne Kruzifix und Orgel auskommen. Im Sommer wurde er beschuldigt, verbotene Bücher zu verbreiten, und abgesetzt; die Untersuchung ergab nichts, und im November war er wieder da.\n\nIm Januar 1784 kaufte die Gemeinde ein Haus in der Tischlergasse. Im Obergeschoss lag ein Tanzsaal, aus dem sie einen Betsaal für dreihundert Menschen machte. [[b]]Von der Gasse aus sah es aus wie jedes andere Haus, genau wie der Kaiser es verlangte.[[/b]]\n\n1791 kauften die Deutschen die Michaelskirche, die Joseph geschlossen hatte. Sie besaß einen Turm, und nach der Vorschrift musste er weg. Nach langen Verhandlungen durfte er bleiben.\n\nDie Tschechen blieben bis 1863 in der Tischlergasse und zogen dann in die Salvatorkirche um. Das Haus wurde vermietet, [[b]]und im Obergeschoss wurde nach achtzig Jahren Gebet wieder getanzt.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Without a dominant religion? Toleration, indifference: these are exactly the right means to undermine everything… Will you let everyone make up a religion to suit his own fancy? No fixed worship, no submission to the Church: what will become of us then?",
+          "cz": "Bez panujícího náboženství? Tolerance, lhostejnost, to jsou právě ty pravé prostředky, jak všechno podkopat… Chceš dovolit, aby si každý vymyslel náboženství podle vlastní fantazie? Žádný pevný kult, žádná podřízenost církvi, co s námi potom bude?",
+          "zh": "没有一个占主导的宗教？宽容、无所谓，这恰恰是挖空一切根基的好办法……你要让每个人都凭自己的想象造一门宗教吗？没有固定的礼拜，也不服从教会，那我们会变成什么样？",
+          "de": "Ohne herrschende Religion? Die Toleranz, die Gleichgültigkeit, das sind gerade die wahren Mittel, Alles zu untergraben… Willst Du zugeben, daß Jeder sich eine solche nach seiner eigenen Phantasie entwerfe? Keinen festgestellten Cultus, keine Unterordnung unter die Kirche, was soll dann aus uns werden?"
+        },
+        "attribution": {
+          "en": "Maria Theresa to Joseph, late July 1777",
+          "cz": "Marie Terezie Josefovi, konec července 1777",
+          "zh": "玛丽亚·特蕾莎致约瑟夫，1777年7月底",
+          "de": "Maria Theresia an Joseph, Ende Juli 1777"
+        }
+      },
+      {
+        "text": {
+          "en": "As regards the prayer house, We expressly command that, where it is not already otherwise, it shall have no chimes, no bells, no towers and no public entrance from the street such as would suggest a church.",
+          "cz": "Co se týče modlitebny, nařizujeme výslovně, aby, kde toho ještě není, taková modlitebna neměla žádného zvonění, žádných zvonů, věží, ani veřejného vchodu z ulice, jenž by chrám představoval.",
+          "zh": "至于祈祷所，朕明令：凡尚无先例之处，不得鸣钟，不得有钟、有塔楼，亦不得临街开设公众出入之门，以致形似教堂。",
+          "de": "In Ansehung des Bethhauses befehlen Wir ausdrücklich, dass, wo es nicht schon anders ist, solches kein Geläute, keine Glocken, Thürme, und keinen öffentlichen Eingang von der Gasse, so eine Kirche vorstelle, haben [soll]."
+        },
+        "attribution": {
+          "en": "Joseph II, Patent of Toleration, 13 October 1781",
+          "cz": "Josef II., toleranční patent, 13. října 1781",
+          "zh": "约瑟夫二世，《宽容诏书》，1781年10月13日",
+          "de": "Joseph II., Toleranzpatent, 13. Oktober 1781"
+        }
+      },
+      {
+        "text": {
+          "en": "Do the will of His Majesty our king, but be very, very careful to fear the Lord. For once you grow used to the language, you will also want to read books that are no help in learning it, but only inquire into matters of faith and Torah.",
+          "cz": "Plňte vůli Jeho Veličenstva našeho krále, ale velice, velice dbejte na bázeň před Hospodinem. Neboť až si na ten jazyk zvyknete, budete chtít číst i knihy, které vám v něm nepomohou a jen hloubají o víře a Tóře.",
+          "zh": "要遵行我们国王陛下的旨意，但千万、千万要敬畏上主。因为这门语言一旦用惯了，你们就会想去读另一些书，它们对学语言没有帮助，只会对信仰和《托拉》刨根问底。",
+          "de": "Tut den Willen Seiner Majestät, unseres Königs, aber achtet sehr, sehr darauf, den Herrn zu fürchten. Denn habt ihr euch erst an die Sprache gewöhnt, werdet ihr auch Bücher lesen wollen, die zum Erlernen der Sprache nichts nützen, sondern nur über Glauben und Tora grübeln."
+        },
+        "attribution": {
+          "en": "Ezekiel Landau, Chief Rabbi of Prague, sermon of 23 March 1782 (from the Hebrew)",
+          "cz": "Ezechiel Landau, pražský vrchní rabín, kázání z 23. března 1782 (z hebrejštiny)",
+          "zh": "布拉格首席拉比耶赫兹克尔·兰道，1782年3月23日布道（译自希伯来文）",
+          "de": "Ezechiel Landau, Prager Oberrabbiner, Predigt vom 23. März 1782 (aus dem Hebräischen)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "evangelicky-kostel-branik",
+        "relation": {
+          "en": "A 20th-century church modelled on the plain toleration prayer houses",
+          "cz": "Kostel z 20. století inspirovaný prostými tolerančními modlitebnami",
+          "zh": "20世纪的教堂，仿的就是当年朴素的宽容祈祷所",
+          "de": "Kirche des 20. Jahrhunderts nach dem Vorbild der schlichten Toleranzbethäuser"
+        }
+      },
+      {
+        "slug": "morzin-palace-1782409018600",
+        "relation": {
+          "en": "Prague's first Protestant prayer room after the patent was set up here",
+          "cz": "Po vydání patentu tu vznikla první pražská evangelická modlitebna",
+          "zh": "诏书颁布后，布拉格第一间新教祈祷所就设在这里",
+          "de": "Hier entstand nach dem Patent Prags erster evangelischer Betsaal"
+        }
+      },
+      {
+        "slug": "tolerancni-modlitebna-truhlarska",
+        "relation": {
+          "en": "The house with the dance hall, bought by the congregation in January 1784",
+          "cz": "Dům s tanečním sálem, který sbor koupil v lednu 1784",
+          "zh": "1784年1月教友们买下的那栋房子，二楼原来是舞厅",
+          "de": "Das Haus mit dem Tanzsaal, das die Gemeinde im Januar 1784 kaufte"
+        }
+      },
+      {
+        "slug": "kostel-sv-michala-v-jircharich",
+        "relation": {
+          "en": "Closed by Joseph in 1787, bought by German Lutherans in 1791, tower and all",
+          "cz": "Josef ho roku 1787 zrušil, roku 1791 ho koupili němečtí luteráni i s věží",
+          "zh": "1787年被约瑟夫关闭，1791年由讲德语的路德宗信徒连塔楼一起买下",
+          "de": "1787 von Joseph geschlossen, 1791 von deutschen Lutheranern samt Turm gekauft"
+        }
+      },
+      {
+        "slug": "kostel-sv-salvatora-salvatorska",
+        "relation": {
+          "en": "The Czech congregation moved here from Truhlářská Street in 1863",
+          "cz": "Roku 1863 se sem z Truhlářské přestěhoval český sbor",
+          "zh": "1863年，讲捷克语的教友从细木匠街搬到了这里",
+          "de": "1863 zog die tschechische Gemeinde aus der Tischlergasse hierher"
+        }
+      }
+    ],
+    "images": [
+      "/history/pray-but-no-bells-1781.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Truhlářská Street, 1784, with a little imagination: the emperor himself comes to check for a bell tower and is delighted to find none. Upstairs, in the old dance hall, Lutherans kneel, Calvinists stand, and one small girl remembers what the floor was for.",
+        "cz": "Truhlářská ulice roku 1784, s trochou fantazie: sám císař přišel zkontrolovat, jestli tu není zvonice, a je nadšený, že žádnou nenašel. V patře, v bývalém tanečním sále, luteráni klečí, reformovaní stojí a jedna holčička si vzpomněla, k čemu ta podlaha bývala.",
+        "zh": "1784年的细木匠街，带一点想象：皇帝亲自来检查有没有钟楼，没找到，十分满意。二楼的旧舞厅里，路德宗跪着，加尔文宗站着，还有个小姑娘想起了这地板原来是干什么用的。",
+        "de": "Die Tischlergasse 1784, mit ein wenig Fantasie: Der Kaiser selbst sucht nach einem Glockenturm und ist entzückt, keinen zu finden. Oben im alten Tanzsaal knien die Lutheraner, die Reformierten stehen, und ein kleines Mädchen weiß noch, wozu der Boden einmal da war."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1784",
+          "description": {
+            "en": "How the forgotten prayer house in Truhlářská Street was found again (in German)",
+            "cz": "Jak byla znovu objevena zapomenutá modlitebna v Truhlářské ulici (německy)",
+            "zh": "细木匠街那间被遗忘的祈祷所，是怎么重新找到的（德语）",
+            "de": "Wie das vergessene Bethaus in der Tischlergasse wiederentdeckt wurde"
+          },
+          "url": "https://www.evangelisch.de/inhalte/143649/09-07-2017/wiederentdecktes-bethaus-steht-fuer-die-wurzeln-der-neuzeitlichen-evangelischen-geschichte-prags"
+        }
+      ]
+    }
+  },
+  // Sources: patent of 1 Nov 1781, German (Kropatschek 1785 I, pp. 74-77, via GHDI doc. 3607) and the period
+  // Czech text (Caskova, BA thesis, Univ. of West Bohemia 2014, pp. 28-34; also the April 1781 rescript, the
+  // Estates' replies, the 1 Sept patents, the 1785 replacement rule, the 1789 fruit trees, after Krofta and Haubelt);
+  // stoplusjednicka.cz (Prague's reply, "no serfdom here", hand-kissing ban, no mass move to towns);
+  // reflex.cz 110374 and theses.cz ph97gp (Slavikovice 1769, five monuments); Vavak: dvojka.rozhlas.cz 641
+  // (praised this patent, condemned toleration) and stoplusjednicka.cz (the "old fields, old faith" passage).
+  {
+    "slug": "no-need-to-ask-1781",
+    "era": "age-of-absolutism",
+    "startYear": 1781.84,
+    "year": {
+      "en": "1781",
+      "cz": "1781",
+      "zh": "1781年",
+      "de": "1781"
+    },
+    "title": {
+      "en": "Goodbye, Serfdom",
+      "cz": "Sbohem, nevolnictví",
+      "zh": "再见，农奴制",
+      "de": "Leb wohl, Leibeigenschaft"
+    },
+    "hookLine": {
+      "en": "Joseph abolishes serfdom in Bohemia. The nobles write back that Bohemia has no serfs.",
+      "cz": "Josef ruší v Čechách nevolnictví. Šlechta mu odpovídá, že v Čechách žádní nevolníci nejsou.",
+      "zh": "约瑟夫要在波希米亚废除农奴制。贵族们回信说，波希米亚根本没有农奴。",
+      "de": "Joseph hebt in Böhmen die Leibeigenschaft auf. Der Adel antwortet, in Böhmen gebe es keine Leibeigenen."
+    },
+    "summary": {
+      "en": "On 19 August 1769 Joseph was on his way to inspect the army in Moravia when a wheel of his carriage broke outside the village of Slavíkovice. Waiting by the roadside bored him. Across the way a farmhand was ploughing, so he walked over, borrowed the plough and turned a few furrows himself.\n\nBohemia's [[link:premysl-the-ploughman]]first ruler[[/link]] had been fetched from the plough to the throne. This one went the other way. Five monuments have stood on the spot since, and local people will still tell you that it was here he decided to free the peasants.\n\nHis real reasons were less touching. He wanted better harvests, more craftsmen and more taxes, and none of that comes from people tied to one lord's land. To marry, a peasant needed the lord's consent. To move away, the lord's consent. To send a child to learn a trade, the lord's consent again. [[link:the-golden-patent-1775]]The revolt of 1775[[/link]] had won them a limit on forced labour, and nothing else.\n\nIn April 1781 Joseph asked the Estates what they thought of abolishing serfdom. Prague's reply was most polite: they agreed, provided it was done the way Prague proposed. They also wished to point out that Bohemia had no serfs, only \"hereditary subjects\". The nobles in Brno had none in Moravia either. [[b]]And what does not exist need not be abolished.[[/b]]\n\nJoseph stopped asking. On 1 November, less than three weeks after [[link:pray-but-no-bells-1781]]the Patent of Toleration[[/link]], he signed the second great decree of his reign. It agreed, he explained, both with \"sound reason\" and with \"love of one's neighbour\":\n\n[[quote:0]]\n\nUntil then, lords had sold their permission to leave. Now all they could do was keep a list and hand out the papers free of charge. Later the emperor even forbade peasants to bow to officials and kiss their hands.\n\nThe last article, though, was plain. Forced labour, dues and taxes stayed exactly as they were. In 1785 a new rule was added: a farmer who wanted to leave had to find someone to take his place. Lords had also been forbidden to beat their subjects with sticks, and before long that was allowed again in certain cases. [[b]]You were free to go. If you stayed, the work was waiting.[[/b]]\n\nVavák, [[link:queen-and-stepmother-1780]]the magistrate of Milčice[[/link]], praised the patent. The one on toleration had made him furious. In his memoirs he explained how a farmer sees the world:\n\n[[quote:1]]\n\nNobody stormed the gates of Prague this time. Most people stayed on their land. But from now on a village boy could come to the city and be an apprentice, a factory hand or a student, and nobody could call him back. He brought his Czech with him. Over the next generations, more and more of it would be heard in Prague's streets.\n\nSo marrying no longer took his lordship's blessing. The emperor did have one small request: from 1789, newly-weds were to plant a few fruit trees. [[b]]The lord had let go. The emperor had not.[[/b]]",
+      "cz": "19. srpna 1769 jel Josef na Moravu na vojenskou přehlídku, když se mu před vsí Slavíkovice polámalo kolo u kočáru. Čekání na mezi ho nudilo. Naproti oral podomek, a tak k němu zašel, půjčil si pluh a pár brázd vyoral sám.\n\n[[link:premysl-the-ploughman]]Prvního českého panovníka[[/link]] si přivedli od pluhu na trůn. Tenhle to vzal opačně. Na tom místě stálo od té doby pět pomníků a místní vám dodnes řeknou, že právě tady ho napadlo osvobodit sedláky.\n\nSkutečné důvody byly méně dojemné. Chtěl lepší úrodu, víc řemeslníků a víc daní, a nic z toho nečekejte od lidí připoutaných k půdě jednoho pána. Ke svatbě potřeboval poddaný souhlas vrchnosti. K odstěhování souhlas vrchnosti. Aby dal dítě na řemeslo, zase souhlas vrchnosti. [[link:the-golden-patent-1775]]Povstání roku 1775[[/link]] jim vyneslo omezení roboty a nic víc.\n\nV dubnu 1781 se Josef zeptal stavů, co by řekli zrušení nevolnictví. Praha odpověděla velmi zdvořile: souhlasí, pokud se to provede tak, jak navrhne Praha. Dále si dovolila upozornit, že v Čechách žádní nevolníci nejsou, jen „dědiční poddaní“. Páni v Brně je na Moravě také neměli. [[b]]A co neexistuje, to se přece nemusí rušit.[[/b]]\n\nJosef se přestal ptát. 1. listopadu, necelé tři týdny po [[link:pray-but-no-bells-1781]]tolerančním patentu[[/link]], podepsal druhý velký dekret své vlády. Srovnává se prý „s zdravým rozumem“ i „s láskou bližního“:\n\n[[quote:0]]\n\nDo té doby vrchnost svolení k odchodu prodávala. Teď směla jen vést seznam a zdarma vydávat papíry. Později císař sedlákům dokonce zakázal klanět se úředníkům a líbat jim ruce.\n\nPoslední článek ale mluvil jasně. Robota, dávky a daně zůstaly přesně takové, jaké byly. Roku 1785 přibylo pravidlo, že sedlák, který chce odejít, za sebe musí najít náhradu. Vrchnostem se také zakázalo bít poddané holí a zanedlouho se to v jistých případech zase povolilo. [[b]]Odejít jste směli. Kdo zůstal, na toho čekala práce.[[/b]]\n\n[[link:queen-and-stepmother-1780]]Milčický rychtář[[/link]] Vavák patent pochválil. Ten o toleranci ho rozzuřil. V pamětech vysvětlil, jak vidí svět sedlák:\n\n[[quote:1]]\n\nPražské brány tentokrát nikdo nebral útokem. Většina lidí zůstala na svém. Od té chvíle ale mohl kluk z vesnice přijít do města jako učedník, dělník v manufaktuře nebo student a nikdo ho nemohl povolat zpátky. Češtinu si přinesl s sebou. V dalších generacích jí bude v pražských ulicích slyšet čím dál víc.\n\nKe svatbě už tedy nebylo třeba panského požehnání. Jen císař měl jednu malou prosbu: od roku 1789 měli novomanželé vysázet několik ovocných stromů. [[b]]Pán povolil. Císař ne.[[/b]]",
+      "zh": "1769年8月19日，约瑟夫去摩拉维亚检阅军队，走到斯拉维科维采村外，马车坏了一个轮子。他坐在路边等得无聊，看见对面有个雇工在耕地，就走过去借来了犁，自己犁了几道沟。\n\n波希米亚的[[link:premysl-the-ploughman]]头一位君主[[/link]]，是从犁边请上宝座的。这一位正好反过来。那地方前后立过五座纪念碑，当地人到今天还会告诉你，他就是在这儿想到要解放农民的。\n\n真正的原因没这么感人。他想要更好的收成、更多的工匠和更多的税，可农民全拴在领主的地上。要结婚，得老爷点头；要搬家，得老爷点头；想送孩子学门手艺，还是得老爷点头。[[link:the-golden-patent-1775]]1775年那场起义[[/link]]，只换来了劳役的上限，别的一样没变。\n\n1781年4月，约瑟夫去问各地的贵族：废除农奴制，诸位怎么看？布拉格的答复很客气：赞成，只要照布拉格提的办法来办。另外还想提醒一句，波希米亚没有农奴，只有“世袭的臣民”。布尔诺的贵族也说，摩拉维亚同样没有。[[b]]没有的东西，自然就用不着废除了。[[/b]]\n\n约瑟夫不问了。11月1日，离[[link:pray-but-no-bells-1781]]《宽容诏书》[[/link]]还不到三个星期，他签下了在位的第二道大诏令，说这样做既合乎“健全的理智”，也合乎“对邻人的爱”：\n\n[[quote:0]]\n\n从前，老爷点一次头是要收钱的。现在他们只能登记，再免费发一张证明。后来，皇帝还不准农民向管事的鞠躬、吻手。\n\n不过最后一条也写得很清楚：劳役、租子、赋税，一样不少。1785年又添了一条，农户想搬走，得先找到人来顶替。领主原本已经不许用棍子打人，没过多久，有些情况下又可以打了。[[b]]要走，可以走。留下来，活照干。[[/b]]\n\n[[link:queen-and-stepmother-1780]]米尔奇采的村长[[/link]]瓦瓦克称赞了这道诏书。讲宽容的那一道，却把他气坏了。他在回忆录里解释过，庄稼人是怎么看这个世界的：\n\n[[quote:1]]\n\n这一回，没有人涌到布拉格城门口，大多数人还是守着自己的地。可是从此以后，村里的孩子可以进城当学徒，进工场，上学堂，谁也不能把他叫回去。他把捷克语也带进了城。往后一代又一代，布拉格街上的捷克语会越来越多。\n\n结婚不用再问老爷了。皇帝倒还有个小小的要求：从1789年起，新婚夫妇得种上几棵果树。[[b]]老爷不管了，皇帝接着管。[[/b]]",
+      "de": "Am 19. August 1769 war Joseph auf dem Weg zu einer Truppeninspektion in Mähren, als vor dem Dorf Slawikowitz ein Rad seines Wagens brach. Das Warten am Wegrand langweilte ihn. Gegenüber pflügte ein Knecht, also ging er hinüber, lieh sich den Pflug und zog selbst ein paar Furchen.\n\nBöhmens [[link:premysl-the-ploughman]]ersten Herrscher[[/link]] hatte man vom Pflug auf den Thron geholt. Dieser nahm den umgekehrten Weg. Fünf Denkmäler haben seither an der Stelle gestanden, und die Leute dort erzählen bis heute, hier sei ihm der Gedanke gekommen, die Bauern zu befreien.\n\nDie wahren Gründe waren weniger rührend. Er wollte bessere Ernten, mehr Handwerker und mehr Steuern, und nichts davon bekommt man von Menschen, die an den Boden eines Herrn gebunden sind. Zum Heiraten brauchte ein Untertan die Zustimmung des Herrn. Zum Wegziehen die Zustimmung des Herrn. Um ein Kind in die Lehre zu geben, wieder die Zustimmung des Herrn. [[link:the-golden-patent-1775]]Der Aufstand von 1775[[/link]] hatte ihnen eine Obergrenze für die Robot gebracht und sonst nichts.\n\nIm April 1781 fragte Joseph die Stände, was sie von der Aufhebung der Leibeigenschaft hielten. Prag antwortete überaus höflich: Man sei einverstanden, sofern es so geschehe, wie Prag es vorschlage. Im Übrigen erlaube man sich den Hinweis, dass es in Böhmen keine Leibeigenen gebe, nur „erbliche Untertanen“. Auch die Herren in Brünn hatten in Mähren keine. [[b]]Und was es nicht gibt, muss man ja nicht aufheben.[[/b]]\n\nJoseph fragte nicht weiter. Am 1. November, keine drei Wochen nach [[link:pray-but-no-bells-1781]]dem Toleranzpatent[[/link]], unterschrieb er den zweiten großen Erlass seiner Regierung. Er entspreche, so erklärte er, der „gesunden Vernunft“ ebenso wie der „Nächstenliebe“:\n\n[[quote:0]]\n\nBis dahin hatten die Herren ihre Erlaubnis zum Wegzug verkauft. Nun durften sie nur noch Listen führen und die Papiere kostenlos ausstellen. Später verbot der Kaiser den Bauern sogar, sich vor Beamten zu verbeugen und ihnen die Hand zu küssen.\n\nDer letzte Artikel aber war deutlich. Robot, Abgaben und Steuern blieben genau, wie sie waren. 1785 kam eine Regel hinzu: Ein Bauer, der wegziehen wollte, musste erst einen Ersatz finden. Den Herren war auch verboten worden, ihre Untertanen mit Stöcken zu schlagen, und bald war es in bestimmten Fällen wieder erlaubt. [[b]]Gehen durfte man. Wer blieb, auf den wartete die Arbeit.[[/b]]\n\nVavák, [[link:queen-and-stepmother-1780]]der Dorfrichter von Milčice[[/link]], lobte das Patent. Das über die Toleranz hatte ihn erzürnt. In seinen Memoiren erklärte er, wie ein Bauer die Welt sieht:\n\n[[quote:1]]\n\nDiesmal stürmte niemand die Tore von Prag. Die meisten blieben auf ihrem Land. Aber von nun an konnte ein Dorfjunge in die Stadt kommen, als Lehrling, Manufakturarbeiter oder Schüler, und niemand konnte ihn zurückrufen. Sein Tschechisch brachte er mit. In den nächsten Generationen sollte in Prags Straßen immer mehr davon zu hören sein.\n\nZum Heiraten brauchte es also keinen Segen des Herrn mehr. Nur der Kaiser hatte noch eine kleine Bitte: Ab 1789 sollten Neuvermählte ein paar Obstbäume pflanzen. [[b]]Der Herr hatte losgelassen. Der Kaiser nicht.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Every subject is entitled to marry, merely upon prior notice and a certificate issued free of charge… Every subject is free to move away from his lord's estate and to settle elsewhere in the country, or to seek service there… Subjects may learn crafts and arts as they please, and earn their living wherever they find it.",
+          "cz": "Má jeden každý poddaný právo, jedině na předběžné ohlášení a neodplatně k obdržení mající ceduli, v stav manželský vstoupiti… Jednomu každýmu poddanýmu na vůli se zanechává, že on… i také z panství se odstěhovati, a někde jinde v zemi se usaditi anebo službu hledati může… Můžou se poddaní dle libosti řemeslům a kunstům učiti.",
+          "zh": "凡臣民，只须事先申报，并领取免费证明，即有权结婚……凡臣民，皆可自由离开领主的庄园，在国内别处安家，或另寻差事……臣民可随自己的意愿学习手艺与技艺，何处能谋生，便往何处去。",
+          "de": "Ist ieder Unterthan bloß gegen vorhergehende Anzeige und unentgeltlichen Meldzettel sich zu verehelichen berechtiget… Jedem Unterthan freisteht… auch von der Herrschaft wegzuziehen, und innerhalb des Landes sich niederzulassen, oder Dienste zu suchen… Können die Unterthanen nach Willkür Handwerke und Künste erlernen, und… ihrem Nahrungsverdienste da, wo sie ihn finden, nachgehen."
+        },
+        "attribution": {
+          "en": "Joseph II, patent of 1 November 1781, articles 1–3 (abridged)",
+          "cz": "Josef II., patent z 1. listopadu 1781, články 1–3 (kráceno)",
+          "zh": "约瑟夫二世，1781年11月1日诏书，第一至三条（有删节）",
+          "de": "Joseph II., Patent vom 1. November 1781, Artikel 1–3 (gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "It seems to me that we farmers should simply stay with the old ways. Our fields are old, truly old, so let us have the old faith too. On those fields shine the old sun and the old moon.",
+          "cz": "Tuším, my, sedláci abychom jen zůstali při starém. My máme naše pole stará, ba právě stará – mějme taky starou víru. Na ta pole svítí staré slunce, starý měsíc.",
+          "zh": "依我看，我们庄稼人还是守着老样子好。我们的地是老的，实实在在是老的，那就让信仰也是老的吧。照在这些地上的，是老太阳，老月亮。",
+          "de": "Mir scheint, wir Bauern sollten einfach beim Alten bleiben. Unsere Felder sind alt, ja wirklich alt, so wollen wir auch den alten Glauben haben. Auf diese Felder scheinen die alte Sonne und der alte Mond."
+        },
+        "attribution": {
+          "en": "František Jan Vavák, farmer and magistrate of Milčice, memoirs",
+          "cz": "František Jan Vavák, sedlák a rychtář v Milčicích, Paměti",
+          "zh": "米尔奇采农民、村长弗朗蒂舍克·扬·瓦瓦克，《回忆录》",
+          "de": "František Jan Vavák, Bauer und Dorfrichter in Milčice, Memoiren"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-premysla-orace",
+        "relation": {
+          "en": "Where, by legend, Bohemia's first ruler left his plough",
+          "cz": "Místo, kde podle pověsti první český panovník opustil pluh",
+          "zh": "传说中，波希米亚的头一位君主就是在这里放下了犁",
+          "de": "Hier ließ der Sage nach Böhmens erster Herrscher den Pflug stehen"
+        }
+      },
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "Hundreds of the rebels of 1775 were locked up here",
+          "cz": "Roku 1775 tu byly zavřeny stovky povstalců",
+          "zh": "1775年，几百名起义农民被关在这里",
+          "de": "Hier waren 1775 Hunderte Aufständische eingesperrt"
+        }
+      },
+      {
+        "slug": "old-royal-palace",
+        "relation": {
+          "en": "The seat of the Bohemian Estates, who found no serfs in Bohemia",
+          "cz": "Sídlo českých stavů, které v Čechách žádné nevolníky nenašly",
+          "zh": "波希米亚贵族议事的地方，他们说这里没有农奴",
+          "de": "Sitz der böhmischen Stände, die in Böhmen keine Leibeigenen fanden"
+        }
+      },
+      {
+        "slug": "podebrady",
+        "relation": {
+          "en": "Vavák's village of Milčice lies not far from here",
+          "cz": "Nedaleko odtud leží Vavákovy Milčice",
+          "zh": "瓦瓦克的村子米尔奇采就在这附近",
+          "de": "Unweit von hier liegt Vaváks Dorf Milčice"
+        }
+      }
+    ],
+    "images": [
+      "/history/goodbye-serfdom-1781.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Left: in 1769 Joseph tries his hand at the plough while his carriage waits for a new wheel. Right: twelve years later, with the patent in force, the young people set off without paying. The two scenes were never this close together.",
+        "cz": "Vlevo: roku 1769 si Josef zkouší orat, zatímco jeho kočár čeká na nové kolo. Vpravo: o dvanáct let později, když už platí patent, odcházejí mladí do světa a nic neplatí. Tak blízko u sebe ty dva výjevy ve skutečnosti nebyly.",
+        "zh": "左：1769年，马车等着换轮子，约瑟夫下地试了试犁。右：十二年后，诏书生效，年轻人不用交钱就能走了。这两幕当然不是同一天的事，画家把它们凑到了一起。",
+        "de": "Links: 1769 versucht sich Joseph am Pflug, während sein Wagen auf ein neues Rad wartet. Rechts: Zwölf Jahre später gilt das Patent, und die jungen Leute ziehen los, ohne zu bezahlen. So nah beieinander lagen die beiden Szenen in Wirklichkeit nie."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Serfdom_Patent_(1781)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1769",
+          "description": {
+            "en": "A period print of Joseph at the plough near Slavíkovice",
+            "cz": "Dobová rytina: Josef za pluhem u Slavíkovic",
+            "zh": "当时的版画：约瑟夫在斯拉维科维采扶犁",
+            "de": "Zeitgenössischer Druck: Joseph am Pflug bei Slawikowitz"
+          },
+          "url": "https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/joseph-ii-plows-a-field-near-slavikovice-on-august-19-1769-late-18th-century"
+        }
+      ]
+    }
+  },
+  // Sources: imperial resolution of 6 Dec 1781 (Austrian State Archives, AVA Kultus, Mauerbach, oe99.staatsarchiv.at
+  // doc. 32); L. Heilandova, R. Modrakova et al., Odkazy zenskych klasteru v Klementinu (Prague 2025), pp. 14-16,
+  // 45-49 (St George's: 37 nuns, Abbess Harnach, artillery barracks; the 1825 letter, AHMP 2307), 148 (St Anne's sold
+  // 7 Dec 1784 for 19,100 zl.), 225-226 (Discalced Carmelites); F. Ekert, Posvatna mista (1884), p. 532 (23 closed
+  // without the Jesuit houses, 14 kept); prague.eu and cs.wikipedia (Strahov library, medallion 1783); V&A blog and
+  // dvojka.rozhlas.cz 594 (Rudolf's collection 1782, manuscripts as wrapping paper, the Religious Fund).
+  // The closing decree for St George's is dated 7, 8 or 22 March in different sources, so only the month is given.
+  {
+    "slug": "the-useless-monasteries-1782",
+    "era": "age-of-absolutism",
+    "tone": "humorous",
+    "startYear": 1782.03,
+    "year": {
+      "en": "1782–1789",
+      "cz": "1782–1789",
+      "zh": "1782–1789年",
+      "de": "1782–1789"
+    },
+    "title": {
+      "en": "The “Useless” Monasteries",
+      "cz": "„Neužitečné“ kláštery",
+      "zh": "“没用”的修道院",
+      "de": "Die „nutzlosen“ Klöster"
+    },
+    "hookLine": {
+      "en": "Praying is not enough, the emperor decides. Prague loses twenty-three religious houses.",
+      "cz": "Jen se modlit nestačí, rozhodl císař. Praha přijde o třiadvacet klášterů.",
+      "zh": "皇帝认为，光会祈祷可不够。布拉格一下子少了二十三座修道院。",
+      "de": "Beten allein genügt nicht, findet der Kaiser. Prag verliert dreiundzwanzig Klöster."
+    },
+    "summary": {
+      "en": "In 1782 Joseph began closing monasteries. By the end of the decade nearly half of those in Bohemia were gone.\n\nIt began with a complaint. In 1781 two monks from a charterhouse near Vienna went to the emperor to denounce their prior. On 6 December Joseph wrote his answer on the file. He had little to say about the prior. He had come to a much larger conclusion:\n\n[[quote:0]]\n\nHe was quite specific about what counted as useless: any order that kept no school, nursed no sick and did no scholarly work, but only prayed and contemplated. The decree followed on 12 January 1782. The procedure was the one tried out [[link:class-dismissed-1773]]on the Jesuits[[/link]]. Commissioners came to the door, took the keys, sealed the library, made a full inventory and gave everyone a pension.\n\nThe oldest convent in Bohemia was on the list too. St George's at Prague Castle was some eight hundred years old, and its abbess had the right to crown Bohemia's queens. Nobles, clergy and Rome all pleaded for it. That spring Pope Pius VI even travelled to Vienna in person. The emperor received him, and went on closing.\n\nThe last abbess had been in office for a few weeks. Her name, as it happened, was Maria Theresa. She never accepted the decision. She moved to the New Town with some of her nuns and signed herself \"abbess\" until she died in 1803. The artillery moved into St George's. The right to crown queens went next door, to [[link:the-queen-does-up-the-house-1763]]the home for noblewomen[[/link]] that the other Maria Theresa had founded.\n\nThe Carmelite nuns of Malá Strana could go back to the world, go abroad or change orders. They chose a quieter convent in the country, and took their first prioress along. She had been dead for more than a hundred years, but her body was said never to have decayed.\n\nAfter that it went quickly. A wine merchant bought St Anne's at auction for 19,100 gulden. [[link:st-agnes-of-bohemia-1211]]St Agnes's convent[[/link]] filled up with workshops and poor families, and St Catherine's with army stores. The Bethlehem Chapel, where [[link:who-is-jan-hus-1412]]Hus[[/link]] once preached, was largely pulled down in 1786. A priest later counted them up: leaving out the Jesuits, twenty-three houses in Prague were closed and fourteen survived.\n\nTo survive, you had to be useful. The Elizabethan nuns nursed the sick, so they stayed. At Strahov, Abbot Mayer turned a granary into a library, opened it to the public and had a gilded portrait of Joseph set high on the front. [[b]]Strahov was not closed.[[/b]]\n\nThe books of the closed houses went to the Klementinum. Duplicates were auctioned, and whatever seemed worthless was sold as waste paper. Shopkeepers are said to have wrapped their goods in old manuscripts. In the same year, 1782, the rooms of [[link:the-emperors-storeroom-1590]]Rudolf II's storeroom[[/link]] were wanted for a barracks, and what the Swedes had left of it was sold off.\n\nIn Bohemia the closures brought in nearly twelve million gulden. Joseph did not keep the money. It paid for new parishes and for priests in out-of-the-way villages. [[b]]He had nothing against the Church. He just wanted to see what it did all day.[[/b]]\n\nHe did not stop at monasteries, either. Before long he was regulating [[link:even-the-coffins-1784]]candles, corsets and coffins[[/link]].\n\nIn 1825 two of the nuns of St George's were still alive, both past seventy, and still hoping to bring their convent back. An abbess from the Adriatic wrote to say that she could not help:\n\n[[quote:1]]",
+      "cz": "Roku 1782 začal Josef rušit kláštery. Do konce desetiletí jich v Čechách zmizela skoro polovina.\n\nZačalo to stížností. Roku 1781 přišli k císaři dva mniši z kartouzy u Vídně žalovat na svého představeného. 6. prosince napsal Josef na spis odpověď. O představeném toho moc neřekl. Došel k mnohem většímu závěru:\n\n[[quote:0]]\n\nCo je neužitečné, vyjmenoval docela přesně: každý řád, který nevede školu, nestará se o nemocné ani se nevěnuje vědě a jen se modlí a rozjímá. Dekret následoval 12. ledna 1782. Postup už byl vyzkoušený [[link:class-dismissed-1773]]na jezuitech[[/link]]. Přišli komisaři, vzali si klíče, zapečetili knihovnu, sepsali veškerý majetek a každému vyměřili penzi.\n\nNa seznamu byl i nejstarší klášter v Čechách. Svatý Jiří na Pražském hradě měl za sebou asi osm set let a jeho abatyše měla právo korunovat české královny. Přimlouvala se šlechta, duchovenstvo i Řím. Papež Pius VI. se na jaře dokonce sám vypravil do Vídně. Císař ho přijal a rušil dál.\n\nPoslední abatyše byla v úřadu pár týdnů. Shodou okolností se jmenovala Marie Terezie. S rozhodnutím se nikdy nesmířila. S částí sester se přestěhovala na Nové Město a až do smrti roku 1803 se podepisovala jako abatyše. Do Svatého Jiří se nastěhovali dělostřelci. Právo korunovat královny přešlo do sousedství, na [[link:the-queen-does-up-the-house-1763]]ústav šlechtičen[[/link]], který založila ta druhá Marie Terezie.\n\nMalostranské karmelitky se mohly vrátit do světa, odejít do ciziny nebo změnit řád. Vybraly si klidnější klášter na venkově a vzaly s sebou i svou první převorku. Byla přes sto let mrtvá, ale její tělo se prý nikdy nerozpadlo.\n\nPak už to šlo rychle. Svatou Annu vydražil obchodník s vínem za 19 100 zlatých. [[link:st-agnes-of-bohemia-1211]]Anežský klášter[[/link]] zaplnily dílny a chudé rodiny, Svatou Kateřinu vojenské zásoby. Betlémská kaple, kde kdysi kázal [[link:who-is-jan-hus-1412]]Hus[[/link]], byla roku 1786 z větší části zbořena. Jeden kněz to později spočítal: bez jezuitů bylo v Praze zrušeno třiadvacet klášterů a čtrnáct jich zůstalo.\n\nKdo chtěl přežít, musel být užitečný. Alžbětinky ošetřovaly nemocné, a tak zůstaly. Na Strahově přestavěl opat Mayer sýpku na knihovnu, otevřel ji veřejnosti a vysoko na průčelí dal umístit zlacený portrét Josefa. [[b]]Strahov zrušen nebyl.[[/b]]\n\nKnihy ze zrušených klášterů putovaly do Klementina. Duplikáty šly do dražby, a co vypadalo bezcenně, prodalo se jako starý papír. Do rukopisů prý pak kupci balili zboží. Téhož roku 1782 byly místnosti po [[link:the-emperors-storeroom-1590]]skladišti Rudolfa II.[[/link]] potřeba na kasárna, a co z něj Švédové nechali, se rozprodalo.\n\nV Čechách rušení vyneslo skoro dvanáct milionů zlatých. Josef si je nenechal. Platily se z nich nové fary a kněží v zapadlých vesnicích. [[b]]Proti církvi nic neměl. Jen chtěl vidět, co celý den dělá.[[/b]]\n\nA u klášterů neskončil. Zanedlouho řídil i [[link:even-the-coffins-1784]]svíčky, šněrovačky a rakve[[/link]].\n\nRoku 1825 ještě žily dvě svatojiřské sestry, oběma bylo přes sedmdesát a pořád doufaly, že se klášter obnoví. Jedna abatyše od Jadranu odepsala, že pomoci nemůže:\n\n[[quote:1]]",
+      "zh": "1782年起，约瑟夫开始关闭修道院。不到十年，波希米亚的修道院就少了将近一半。\n\n事情是从告状开始的。1781年，维也纳附近的两个修士跑到皇帝面前，告自己的院长管得不像话。12月6日，约瑟夫在卷宗上写了批复。院长的事他没说几句，倒是得出了一个大得多的结论：\n\n[[quote:0]]\n\n什么叫没用，他列得很清楚：不办学校，不照顾病人，也不做学问，只管祈祷和默想的，都算。1782年1月12日，命令下来了。办法是现成的，[[link:class-dismissed-1773]]对付耶稣会士[[/link]]时就用过：专员上门，收走钥匙，封上藏书室，把家当一件件登记造册，再给每个人发一笔养老钱。\n\n波希米亚最老的修道院也在名单上。城堡里的圣乔治女修道院，有八百来年的历史，院长还有权给波希米亚的王后加冕。贵族、教士、罗马都来说情。那年春天，教皇庇护六世甚至亲自跑了一趟维也纳。皇帝接待了他，然后接着关。\n\n最后一任院长才上任几个星期，名字刚好也叫玛丽亚·特蕾莎。她一直没认这个账，带着一些修女搬到新城，签名照旧写“院长”，写到1803年去世。圣乔治住进了炮兵。给王后加冕的权利转到了隔壁，归了另一位玛丽亚·特蕾莎办的[[link:the-queen-does-up-the-house-1763]]贵族女子院[[/link]]。\n\n小城的加尔默罗会修女可以还俗，可以出国，也可以换个修会。她们挑了乡下一座清静的修道院，把第一任院长也带上了。这位院长已经去世一百多年，据说遗体一直没有腐坏。\n\n后面就快了。圣安妮修道院被一个酒商拍走，19100古尔登。[[link:st-agnes-of-bohemia-1211]]圣阿格尼丝修道院[[/link]]挤满了作坊和穷人家，圣凯瑟琳修道院堆上了军需品。[[link:who-is-jan-hus-1412]]胡斯[[/link]]讲过道的伯利恒礼拜堂，1786年拆得没剩多少。后来有位神父数了数：不算耶稣会，布拉格关了二十三座，留下十四座。\n\n想留下，就得有用。伊丽莎白会的修女照顾病人，留下了。斯特拉霍夫的院长迈尔把谷仓改成图书馆，向公众开放，还在正面高处挂上一枚约瑟夫的镀金像。[[b]]斯特拉霍夫没有关。[[/b]]\n\n各家的藏书运到克莱门特学院，重复的拍卖，看着不值钱的当废纸卖，据说有铺子拿古老的手稿包东西。也是在1782年，[[link:the-emperors-storeroom-1590]]鲁道夫二世的储物间[[/link]]要腾出来当兵营，瑞典人抢剩下的那些收藏，也一并卖掉了。\n\n光是波希米亚，就收上来将近一千二百万古尔登。约瑟夫没有自己留着，拿去给偏远的村子设教区、养神父。[[b]]他不讨厌教会，他只是想知道，教会一天到晚都在干什么。[[/b]]\n\n他管的还不止修道院。没过多久，连[[link:even-the-coffins-1784]]蜡烛、紧身衣和棺材[[/link]]都归他管了。\n\n1825年，圣乔治还有两位修女在世，都七十多岁了，仍然盼着修道院能恢复。亚得里亚海边的一位院长回信说，自己帮不上忙：\n\n[[quote:1]]",
+      "de": "1782 begann Joseph, Klöster aufzuheben. Bis zum Ende des Jahrzehnts war in Böhmen fast die Hälfte verschwunden.\n\nEs begann mit einer Beschwerde. 1781 kamen zwei Mönche aus einer Kartause bei Wien zum Kaiser und klagten ihren Vorsteher an. Am 6. Dezember schrieb Joseph seine Antwort auf den Akt. Über den Vorsteher hatte er wenig zu sagen. Er war zu einem viel größeren Schluss gekommen:\n\n[[quote:0]]\n\nWas als unnütz galt, zählte er recht genau auf: jeder Orden, der keine Schule hielt, keine Kranken pflegte und keine Wissenschaft trieb, sondern nur betete und betrachtete. Das Dekret folgte am 12. Januar 1782. Das Verfahren war [[link:class-dismissed-1773]]an den Jesuiten[[/link]] schon erprobt. Kommissare kamen an die Tür, nahmen die Schlüssel, versiegelten die Bibliothek, verzeichneten den ganzen Besitz und setzten jedem eine Pension aus.\n\nAuch das älteste Kloster Böhmens stand auf der Liste. St. Georg auf der Prager Burg war rund achthundert Jahre alt, und seine Äbtissin hatte das Recht, Böhmens Königinnen zu krönen. Adel, Geistlichkeit und Rom baten für das Kloster. Im Frühjahr reiste Papst Pius VI. sogar selbst nach Wien. Der Kaiser empfing ihn und hob weiter Klöster auf.\n\nDie letzte Äbtissin war erst seit ein paar Wochen im Amt. Zufällig hieß sie Maria Theresia. Sie fand sich nie damit ab. Mit einem Teil der Schwestern zog sie in die Neustadt und unterschrieb bis zu ihrem Tod 1803 als Äbtissin. In St. Georg zog die Artillerie ein. Das Recht, Königinnen zu krönen, ging nach nebenan, an [[link:the-queen-does-up-the-house-1763]]das Damenstift[[/link]], das die andere Maria Theresia gegründet hatte.\n\nDie Karmelitinnen der Kleinseite konnten in die Welt zurückkehren, ins Ausland gehen oder den Orden wechseln. Sie wählten ein ruhigeres Kloster auf dem Land und nahmen ihre erste Priorin mit. Sie war seit über hundert Jahren tot, doch ihr Leib soll nie verwest sein.\n\nDanach ging es schnell. St. Anna ersteigerte ein Weinhändler für 19 100 Gulden. [[link:st-agnes-of-bohemia-1211]]Das Agneskloster[[/link]] füllte sich mit Werkstätten und armen Familien, St. Katharina mit Heeresvorräten. Die Bethlehemskapelle, in der einst [[link:who-is-jan-hus-1412]]Hus[[/link]] gepredigt hatte, wurde 1786 zum größten Teil abgerissen. Ein Priester zählte später nach: Ohne die Jesuiten wurden in Prag dreiundzwanzig Klöster aufgehoben, vierzehn blieben.\n\nWer bleiben wollte, musste nützlich sein. Die Elisabethinen pflegten Kranke, also blieben sie. Auf dem Strahov baute Abt Mayer einen Getreidespeicher zur Bibliothek um, öffnete sie dem Publikum und ließ hoch oben an der Fassade ein vergoldetes Bildnis Josephs anbringen. [[b]]Strahov wurde nicht aufgehoben.[[/b]]\n\nDie Bücher der aufgehobenen Klöster kamen ins Klementinum. Dubletten wurden versteigert, und was wertlos aussah, ging als Altpapier weg. Krämer sollen ihre Ware in alte Handschriften gewickelt haben. Im selben Jahr 1782 brauchte man die Räume von [[link:the-emperors-storeroom-1590]]Rudolfs II. Abstellkammer[[/link]] als Kaserne, und was die Schweden davon übrig gelassen hatten, wurde verkauft.\n\nAllein in Böhmen brachten die Aufhebungen fast zwölf Millionen Gulden. Joseph behielt sie nicht. Bezahlt wurden davon neue Pfarreien und Priester in abgelegenen Dörfern. [[b]]Er hatte nichts gegen die Kirche. Er wollte nur sehen, was sie den ganzen Tag tat.[[/b]]\n\nBei den Klöstern blieb es nicht. Bald regelte er auch [[link:even-the-coffins-1784]]Kerzen, Mieder und Särge[[/link]].\n\n1825 lebten noch zwei Schwestern von St. Georg, beide über siebzig, und hofften immer noch, dass ihr Kloster wiedererstehen würde. Eine Äbtissin von der Adria schrieb zurück, sie könne nicht helfen:\n\n[[quote:1]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Those orders which are wholly useless to their neighbour cannot be pleasing to God.",
+          "cz": "Ty řády, které jsou bližnímu docela neužitečné, nemohou být milé Bohu.",
+          "zh": "那些对邻人毫无用处的修会，不可能是上帝所喜悦的。",
+          "de": "Diejenigen Orden, die dem Nächsten ganz oder gar unnütz sind, können nicht Gott gefällig sein."
+        },
+        "attribution": {
+          "en": "Joseph II, resolution of 6 December 1781",
+          "cz": "Josef II., rezoluce z 6. prosince 1781",
+          "zh": "约瑟夫二世批复，1781年12月6日",
+          "de": "Joseph II., Resolution vom 6. Dezember 1781"
+        }
+      },
+      {
+        "text": {
+          "en": "It moved me to tears, and it pains me that I can do nothing towards the pious wish of you and my dear sisters to restore the Prague convent of St George. But let us not lose heart; God's ways are past finding out.",
+          "cz": "Jeho obsah mne pohnul k slzám a je mi bolestně líto, že ke splnění zbožných přání Vás a mých drahých sester obnovit pražský klášter u sv. Jiří nejsem s to nijak přispět. Neklesejme však na mysli; vždyť Boží cesty jsou nevyzpytatelné.",
+          "zh": "来信使我落泪。您和我亲爱的姐妹们怀着虔诚的心愿，想恢复布拉格的圣乔治修道院，我却丝毫帮不上忙，心中十分难过。但我们不要灰心，上帝的道路是无法测度的。",
+          "de": "Es hat mich zu Tränen gerührt, und es schmerzt mich, dass ich zu dem frommen Wunsch, den Sie und meine lieben Schwestern hegen, das Prager Kloster St. Georg wiederherzustellen, nichts beitragen kann. Verzagen wir aber nicht; Gottes Wege sind unergründlich."
+        },
+        "attribution": {
+          "en": "Abbess Marie Celestina, letter from Fiume (Rijeka), 1825 (abridged)",
+          "cz": "Abatyše Marie Celestina, dopis z Fiume (Rijeky), 1825 (kráceno)",
+          "zh": "院长玛丽亚·切莱斯蒂娜，1825年寄自阜姆（今里耶卡）的信（有删节）",
+          "de": "Äbtissin Marie Celestina, Brief aus Fiume (Rijeka), 1825 (gekürzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "st-georges-basilica",
+        "relation": {
+          "en": "The church of Bohemia's oldest convent; the convent next door became a barracks",
+          "cz": "Kostel nejstaršího kláštera v Čechách; ze sousedního konventu se stala kasárna",
+          "zh": "波希米亚最老的修道院的教堂，隔壁的修道院成了兵营",
+          "de": "Kirche des ältesten Klosters Böhmens; nebenan zog die Artillerie ein"
+        }
+      },
+      {
+        "slug": "st-josephs-church-1782390038875",
+        "relation": {
+          "en": "The Carmelite nuns had to leave in 1782",
+          "cz": "Karmelitky odtud musely roku 1782 odejít",
+          "zh": "1782年，加尔默罗会修女被迫离开这里",
+          "de": "Die Karmelitinnen mussten 1782 gehen"
+        }
+      },
+      {
+        "slug": "prague-crossroads",
+        "relation": {
+          "en": "St Anne's, sold to a wine merchant for 19,100 gulden",
+          "cz": "Svatá Anna, prodaná obchodníkovi s vínem za 19 100 zlatých",
+          "zh": "圣安妮教堂，连同修道院以19100古尔登卖给了酒商",
+          "de": "St. Anna, für 19 100 Gulden an einen Weinhändler verkauft"
+        }
+      },
+      {
+        "slug": "klaster-sv-anezky-ceske",
+        "relation": {
+          "en": "Closed in 1782, then workshops and lodgings for the poor",
+          "cz": "Zrušen 1782, potom dílny a byty chudých",
+          "zh": "1782年关闭，后来成了作坊和穷人的住处",
+          "de": "1782 aufgehoben, danach Werkstätten und Armenwohnungen"
+        }
+      },
+      {
+        "slug": "chram-sv-kateriny",
+        "relation": {
+          "en": "The convent became an army store, later a hospital",
+          "cz": "Z kláštera byl vojenský sklad, později nemocnice",
+          "zh": "修道院先当军用仓库，后来成了医院",
+          "de": "Aus dem Kloster wurde ein Heereslager, später ein Krankenhaus"
+        }
+      },
+      {
+        "slug": "bethlehem-chapel",
+        "relation": {
+          "en": "Largely demolished in 1786; what stands today is a reconstruction",
+          "cz": "Roku 1786 z větší části zbořena; dnes stojí rekonstrukce",
+          "zh": "1786年大部分拆毁，今天看到的是重建的",
+          "de": "1786 größtenteils abgerissen; heute steht hier ein Wiederaufbau"
+        }
+      },
+      {
+        "slug": "divadlo-hybernia",
+        "relation": {
+          "en": "The Irish Franciscans' church, closed in 1786",
+          "cz": "Kostel irských františkánů, zrušený 1786",
+          "zh": "爱尔兰方济各会的教堂，1786年关闭",
+          "de": "Kirche der irischen Franziskaner, 1786 aufgehoben"
+        }
+      },
+      {
+        "slug": "karlov-church",
+        "relation": {
+          "en": "The monastery here was closed in 1785",
+          "cz": "Zdejší klášter byl zrušen 1785",
+          "zh": "这里的修道院1785年关闭",
+          "de": "Das Kloster hier wurde 1785 aufgehoben"
+        }
+      },
+      {
+        "slug": "kostel-svateho-michaela-archandela-stare-mesto",
+        "relation": {
+          "en": "Closed in 1789 and turned into a warehouse",
+          "cz": "Zrušen 1789 a proměněn ve skladiště",
+          "zh": "1789年关闭，改成了仓库",
+          "de": "1789 geschlossen und zum Lagerhaus gemacht"
+        }
+      },
+      {
+        "slug": "klaster-a-nemocnice-sv-alzbety",
+        "relation": {
+          "en": "The nuns nursed the sick, so they were allowed to stay",
+          "cz": "Sestry ošetřovaly nemocné, a tak směly zůstat",
+          "zh": "修女们照顾病人，所以留了下来",
+          "de": "Die Schwestern pflegten Kranke und durften bleiben"
+        }
+      },
+      {
+        "slug": "strahov-library",
+        "relation": {
+          "en": "The library that helped save its monastery",
+          "cz": "Knihovna, která pomohla zachránit svůj klášter",
+          "zh": "这座图书馆帮修道院逃过一劫",
+          "de": "Die Bibliothek, die ihr Kloster retten half"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "Where the books of the closed houses were taken",
+          "cz": "Sem putovaly knihy ze zrušených klášterů",
+          "zh": "各家修道院的藏书都运到了这里",
+          "de": "Hierher kamen die Bücher der aufgehobenen Klöster"
+        }
+      }
+    ],
+    "images": [
+      "/history/useless-monasteries-1782.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "St George's Convent at Prague Castle, 1782. The artist has squeezed the story into one morning: the emperor never came to count the candlesticks himself, and the artillery moved in only after the nuns had left.",
+        "cz": "Klášter svatého Jiří na Pražském hradě, 1782. Malíř vtěsnal celý příběh do jednoho dopoledne: císař svícny osobně počítat nechodil a dělostřelci se nastěhovali, až když byly sestry pryč.",
+        "zh": "布拉格城堡的圣乔治修道院，1782年。画家把整件事挤进了同一个上午：皇帝没有亲自来数过烛台，炮兵也是等修女搬走以后才住进来的。",
+        "de": "Das Georgskloster auf der Prager Burg, 1782. Der Maler hat die ganze Geschichte in einen Vormittag gedrängt: Der Kaiser kam nicht selbst zum Leuchterzählen, und die Artillerie zog erst ein, als die Schwestern fort waren."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Josephinism"
+  },
+  // Sources: O. Teuber, Geschichte des Prager Theaters II (1885), pp. 64-124, 157-165 (archive.org), after the Prague
+  // city archive and the Nostitz family archive: the protests, the university's report on shade, the order of 11 May
+  // 1781 to settle or report within eight days, the foundation stone of 7 June, the denarii of 1178, the night gangs
+  // ("es sollen sich"), Joseph's visits of 25 Sept 1781 and Sept 1783 (left after half an hour), the count's open
+  // letter of 1782, the cost (Pelcl's fear for 25,000; "generally put at 60,000"), the opening of 21 Apr 1783, the
+  // lease to Bondini of 1 Oct 1783 (clause 6 on the acoustics), the Czech performances from 20 Jan 1785 and the
+  // confectioner's poem at the second one; prague.eu (the objections, inscriptions). An earlier single play in Czech
+  // was given in the Kotce theatre in 1771, so this is only the first Czech play in this house.
+  {
+    "slug": "the-count-builds-a-theatre-1783",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1783.3,
+    "year": {
+      "en": "1781–1785",
+      "cz": "1781–1785",
+      "zh": "1781–1785年",
+      "de": "1781–1785"
+    },
+    "title": {
+      "en": "The Count Builds a Theatre",
+      "cz": "Hrabě staví divadlo",
+      "zh": "伯爵盖了座剧院",
+      "de": "Der Graf baut ein Theater"
+    },
+    "hookLine": {
+      "en": "A count offers Prague a theatre at his own expense. Prague lodges an objection.",
+      "cz": "Hrabě chce Praze na vlastní náklady postavit divadlo. Praha podává námitky.",
+      "zh": "伯爵自掏腰包，要送布拉格一座剧院。布拉格表示抗议。",
+      "de": "Ein Graf will Prag auf eigene Kosten ein Theater schenken. Prag erhebt Einspruch."
+    },
+    "summary": {
+      "en": "In 1781 Count Franz Anton Nostitz decided to build Prague a grand new theatre and to pay for it himself. Prague protested.\n\nThe site was the square beside the Karolinum, today's Fruit Market. It was home to puppet booths, tightrope walkers and menageries, and the neighbours left their rubbish there for months at a time. Nobody, one would think, was going to miss it.\n\nEverybody was. People who liked to stroll there complained about the view, and those who lived there about their dark rooms. The puppeteers saw ruin ahead. The university hired a master builder, who proved in great detail that the theatre would cast a shadow on the Karolinum. The Old Town councillors were the most aggrieved of all, because they owned a theatre themselves, a few steps away in Kotce:\n\n[[quote:0]]\n\nThe count, however, had the emperor behind him. Joseph demanded that the matter be settled within eight days, or that he be told who was holding it up. The lectures were to move to the Klementinum anyway, [[link:class-dismissed-1773]]where the Jesuits had left plenty of room[[/link]]. The university withdrew its shadow.\n\nThe foundation stone was laid on 7 June. The diggers found ten silver coins from the twelfth century. At night, it was said, gangs came and pulled down what had been built by day, and soldiers had to guard the site. In September Joseph came to have a look and was delighted. He only remarked that the theatre would have been better on the Old Town Square.\n\nIn 1782 the count apologised for the delay in an open letter to the people of Prague. It began with great frankness:\n\n[[quote:1]]\n\nHe also promised them plays in their mother tongue. [[b]]By that he meant German.[[/b]] It was the language of educated Prague, although most of the city spoke Czech.\n\n[[quote:2]]\n\nThe theatre opened on Easter Monday, 21 April 1783, with Lessing's tragedy Emilia Galotti. When the curtain rose, the audience applauded the scenery. The original estimate had been 25,000 gulden, and the historian Pelcl, who had taught the count's sons, feared it would come to twice that. He was an optimist. People put the final bill at 60,000.\n\nIn September Joseph was back. An Italian named Bondini was running a company in the Thun Palace in Malá Strana, and the emperor did not miss a single performance. He went to the count's theatre once and left after half an hour. Then he advised Nostitz to let the house to Bondini.\n\nIn his letter the count had complained that theatres were always run by foreigners, who then went bankrupt. [[b]]On 1 October he signed a lease with the Italian.[[/b]] One clause admitted that the voices on stage were hard to make out, and carried better in some places than in others.\n\nOn 20 January 1785 a play was given there in Czech for the first time. The regular audience was not enthusiastic. At the second performance a confectioner named Melezinek was so moved that he handed out a poem he had written himself.\n\nThe front of the theatre still bears the count's Latin dedication, To the Homeland and the Muses. [[b]]It does not say which language the homeland speaks.[[/b]]",
+      "cz": "Roku 1781 se hrabě František Antonín Nostic rozhodl, že Praze postaví velké nové divadlo a sám ho zaplatí. Praha protestovala.\n\nStát mělo na náměstí vedle Karolina, na dnešním Ovocném trhu. Stávaly tam loutkářské boudy, provazochodci a zvěřince a sousedé tam nechávali celé měsíce ležet odpadky. Člověk by řekl, že to místo nikomu chybět nebude.\n\nChybělo všem. Kdo se tam rád procházel, stěžoval si na výhled, kdo tam bydlel, na tmu v pokojích. Loutkáři viděli svou zkázu. Univerzita si najala stavitele, který velmi podrobně dokázal, že divadlo bude vrhat na Karolinum stín. Nejukřivděnější byli staroměstští radní, protože sami jedno divadlo měli, o pár kroků dál v Kotcích:\n\n[[quote:0]]\n\nZa hrabětem ale stál císař. Josef žádal, aby se věc do osmi dnů vyřídila, nebo aby se mu oznámilo, kdo ji zdržuje. Přednášky se stejně měly stěhovat do Klementina, [[link:class-dismissed-1773]]kde po jezuitech zbylo místa dost[[/link]]. Univerzita svůj stín stáhla.\n\nZákladní kámen byl položen 7. června. Kopáči našli deset stříbrných mincí z dvanáctého století. V noci prý chodily tlupy bourat, co se ve dne postavilo, a staveniště museli hlídat vojáci. V září se přijel podívat Josef a měl velkou radost. Jen podotkl, že na Staroměstském náměstí by divadlo stálo lépe.\n\nRoku 1782 se hrabě v otevřeném listu Pražanům omluvil za zpoždění. Začal velmi upřímně:\n\n[[quote:1]]\n\nSlíbil jim také hry v mateřském jazyce. [[b]]Myslel tím němčinu.[[/b]] Mluvila tak vzdělaná Praha, i když většina města mluvila česky.\n\n[[quote:2]]\n\nDivadlo se otevřelo na Velikonoční pondělí 21. dubna 1783 Lessingovou tragédií Emilia Galotti. Když šla opona nahoru, obecenstvo tleskalo dekoracím. Původní rozpočet zněl na 25 000 zlatých a historik Pelcl, který učil hraběcí syny, se bál, že to bude dvojnásobek. Byl to optimista. Nakonec se mluvilo o 60 000.\n\nV září přijel Josef znovu. V Thunovském paláci na Malé Straně hrála společnost Itala Bondiniho a císař si nenechal ujít jediné představení. Do hraběcího divadla zašel jednou a po půl hodině odešel. Potom Nosticovi poradil, ať dům Bondinimu pronajme.\n\nHrabě si ve svém listu stěžoval, že divadla vedou samí cizinci, kteří pak zkrachují. [[b]]1. října podepsal s Italem nájemní smlouvu.[[/b]] Jeden její bod přiznával, že hlasům z jeviště je špatně rozumět a že je někde slyšet lépe a někde hůř.\n\n20. ledna 1785 se tu poprvé hrálo česky. Stálé obecenstvo nadšené nebylo. Na druhém představení byl cukrář jménem Melezinek tak dojatý, že rozdával báseň, kterou sám složil.\n\nNa průčelí je dodnes latinské věnování hraběte, Vlasti a múzám. [[b]]Kterým jazykem vlast mluví, tam nestojí.[[/b]]",
+      "zh": "1781年，弗朗茨·安东·诺斯蒂茨伯爵决定自掏腰包，给布拉格盖一座气派的新剧院。布拉格的反应是抗议。\n\n地方选在卡罗利努姆旁边的广场，也就是今天的水果市场。那里平时是木偶戏棚、走钢丝的和动物展，街坊的垃圾一堆就是几个月。照理说，没人会舍不得。\n\n结果人人都舍不得。爱散步的说挡了视线，住在旁边的说屋里要变黑，演木偶戏的说活路要断了。大学请来一位建筑师，写了份详细的鉴定，证明剧院的影子会落在卡罗利努姆上。最委屈的是老城的市议员，因为几步之外的科茨街上，就有他们自己的一座剧院：\n\n[[quote:0]]\n\n可是伯爵背后有皇帝。约瑟夫要求八天之内把事情办妥，办不妥就报上来，是谁在拖。反正大学的课要搬去克莱门特学院，[[link:class-dismissed-1773]]耶稣会士走后[[/link]]，那里空得很。大学收回了它的影子。\n\n6月7日奠基。挖地基的工人挖出十枚12世纪的银币。据说夜里常有人结伙跑来，把白天砌好的拆掉，工地只好派兵看守。9月，约瑟夫来视察，非常满意，只是说了一句：盖在老城广场会更好。\n\n1782年，伯爵给布拉格人写了封公开信，为工期太长道歉。开头十分坦白：\n\n[[quote:1]]\n\n他还答应大家，要演母语的戏。[[b]]他说的母语，是德语。[[/b]]布拉格读过书的人都讲德语，虽然城里多数人讲的是捷克语。\n\n[[quote:2]]\n\n1783年4月21日，复活节星期一，剧院开张，演的是莱辛的悲剧《艾米莉亚·加洛蒂》。大幕一拉开，观众先给布景鼓起了掌。当初的预算是两万五千盾，教过伯爵儿子的历史学家佩尔策尔担心，最后要翻一倍。他还是太乐观了，大家后来都说，花了六万。\n\n9月，约瑟夫又来了。小城的图恩宫里，有个叫邦迪尼的意大利人带着剧团在演出，皇帝一场没落。伯爵的剧院他只去了一次，坐了半小时就走了。然后他劝伯爵，把剧院租给邦迪尼。\n\n伯爵在公开信里抱怨过，剧院老板大多是外国人，最后总是破产。[[b]]10月1日，他和这个意大利人签了租约。[[/b]]其中一条老实承认：台上的声音听不清楚，而且有的座位响，有的座位轻。\n\n1785年1月20日，这里第一次演了捷克语的戏。老观众不怎么热心。演到第二场，一位叫梅莱齐内克的糖果师傅太激动了，在场内发起了自己写的诗。\n\n剧院正面至今刻着伯爵的拉丁文题词：献给祖国与缪斯。[[b]]祖国讲哪种语言，上面没写。[[/b]]",
+      "de": "1781 beschloss Graf Franz Anton Nostitz, Prag ein großes neues Theater zu bauen und es selbst zu bezahlen. Prag protestierte.\n\nStehen sollte es auf dem Platz neben dem Karolinum, dem heutigen Obstmarkt. Dort gab es Marionettenbuden, Seiltänzer und Menagerien, und die Nachbarn ließen ihren Unrat monatelang liegen. Man sollte meinen, der Platz würde niemandem fehlen.\n\nEr fehlte allen. Wer dort gern spazieren ging, klagte über die Aussicht, wer dort wohnte, über dunkle Zimmer. Die Marionettenspieler sahen ihren Ruin kommen. Die Universität beauftragte einen Baumeister, der sehr ausführlich nachwies, dass das Theater einen Schatten auf das Karolinum werfen werde. Am schwersten gekränkt waren die Altstädter Ratsherren, denn sie besaßen selbst ein Theater, ein paar Schritte weiter in den Kotzen:\n\n[[quote:0]]\n\nHinter dem Grafen aber stand der Kaiser. Joseph verlangte, die Sache binnen acht Tagen zu erledigen oder ihm zu melden, wer sie aufhalte. Die Vorlesungen sollten ohnehin ins Klementinum umziehen, [[link:class-dismissed-1773]]wo die Jesuiten reichlich Platz hinterlassen hatten[[/link]]. Die Universität zog ihren Schatten zurück.\n\nAm 7. Juni wurde der Grundstein gelegt. Beim Graben fand man zehn Silbermünzen aus dem zwölften Jahrhundert. Nachts sollen Banden eingerissen haben, was am Tag gebaut worden war, und Soldaten mussten den Bauplatz bewachen. Im September kam Joseph zur Besichtigung und war sehr angetan. Er bemerkte nur, auf dem Altstädter Ring hätte das Theater besser gestanden.\n\n1782 entschuldigte sich der Graf in einem offenen Brief an die Prager für die Verzögerung. Er begann sehr freimütig:\n\n[[quote:1]]\n\nEr versprach ihnen auch Stücke in der Muttersprache. [[b]]Gemeint war Deutsch.[[/b]] So sprach das gebildete Prag, auch wenn die meisten in der Stadt Tschechisch sprachen.\n\n[[quote:2]]\n\nEröffnet wurde das Theater am Ostermontag, dem 21. April 1783, mit Lessings Trauerspiel Emilia Galotti. Als der Vorhang aufging, klatschte das Publikum für die Dekoration. Veranschlagt waren anfangs 25.000 Gulden, und der Historiker Pelzel, der die Söhne des Grafen unterrichtet hatte, fürchtete, es werde das Doppelte kosten. Er war ein Optimist. Am Ende sprach man von 60.000.\n\nIm September war Joseph wieder da. Im Palais Thun auf der Kleinseite spielte die Truppe des Italieners Bondini, und der Kaiser versäumte keine einzige Vorstellung. Im Theater des Grafen war er einmal und ging nach einer halben Stunde. Dann riet er Nostitz, das Haus an Bondini zu verpachten.\n\nIn seinem Brief hatte der Graf geklagt, Theater würden immer von Ausländern geführt, die dann Bankrott machten. [[b]]Am 1. Oktober schloss er mit dem Italiener einen Pachtvertrag.[[/b]] Ein Punkt darin räumte ein, dass die Stimmen auf der Bühne schlecht zu verstehen und nicht überall gleich gut zu hören seien.\n\nAm 20. Januar 1785 wurde hier zum ersten Mal auf Tschechisch gespielt. Das Stammpublikum war wenig begeistert. Bei der zweiten Vorstellung war ein Zuckerbäcker namens Melezinek so ergriffen, dass er ein selbst verfasstes Gedicht verteilte.\n\nAn der Front steht bis heute die lateinische Widmung des Grafen, Dem Vaterland und den Musen. [[b]]Welche Sprache das Vaterland spricht, steht nicht dabei.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Now the community is to give up a site of its own, and indeed the finest in the town, practically free of charge for a new playhouse, so that its own theatre may be ruined by it.",
+          "cz": "Nyní má obec téměř zadarmo dát vlastní místo, a to nejkrásnější ve městě, na nové divadlo, aby tím bylo zničeno její vlastní.",
+          "zh": "如今竟要本市把自己的一块地，而且是全城最好的一块，几乎白白让出来盖新剧院，好让本市自己的剧院就此完蛋。",
+          "de": "Nun soll die Gemeinde einen eigenen, und zwar den schönsten Platz der Stadt zur Errichtung eines neuen Spektakelhauses gleichsam unentgeltlich hergeben, damit hierdurch ihr eigenes Theater zugrunde gerichtet werde."
+        },
+        "attribution": {
+          "en": "The Old Town council to the provincial government, 1781 (abridged)",
+          "cz": "Staroměstská rada zemskému guberniu, 1781 (kráceno)",
+          "zh": "老城市议会致省政府，1781年（有删节）",
+          "de": "Der Altstädter Magistrat an das Landesgubernium, 1781 (gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "Since the moment I renounced my youthful excesses, I have devoted myself wholly to the good of my fatherland… At present three theatres are open in Prague, two of which play at my expense. I frankly confess that both are bad.",
+          "cz": "Od chvíle, kdy jsem se zřekl výstředností svého mládí, zasvětil jsem se cele blahu své vlasti… Nyní jsou v Praze otevřena tři divadla, z nichž dvě hrají na mé náklady. Upřímně přiznávám, že obě jsou špatná.",
+          "zh": "自从告别了年轻时的放荡生活，我便全心全意为祖国的福祉效力……眼下布拉格有三座剧院在演出，其中两座由我出钱。我坦率承认，这两座都很糟糕。",
+          "de": "Von dem Zeitpunkte an, da ich meinen jugendlichen Ausschweifungen entsaget, habe ich mich ganz dem Wohle meines Vaterlands gewidmet… Dermalen stehen in Prag drei Theater offen, von welchen zwei auf meine Kosten spielen. Ich bekenne freimütig, dass beide schlecht sind."
+        },
+        "attribution": {
+          "en": "Count Nostitz, open letter, 1782 (abridged)",
+          "cz": "Hrabě Nostic, otevřený list, 1782 (kráceno)",
+          "zh": "诺斯蒂茨伯爵的公开信，1782年（有删节）",
+          "de": "Graf Nostitz, offener Brief, 1782 (gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "Should we Bohemians alone be an exception and feel less German blood in our veins? To avoid this reproach, national plays in our mother tongue will be my chief concern. If they prosper, I exclude no kind of permitted play, and no language.",
+          "cz": "Máme snad jen my Čechové být výjimkou a cítit v žilách méně německé krve? Abych se této výtce vyhnul, bude mým hlavním zřetelem národní divadlo v naší mateřštině. Bude-li se mu dařit, nevylučuji žádný druh dovolených her ani žádný jazyk.",
+          "zh": "难道唯独我们波希米亚人要成为例外，觉得自己血管里的德意志血液比别人少吗？为免受这样的指责，我将首先致力于用我们的母语演出民族戏剧。如果办得顺利，凡是准许上演的戏，我一概不排斥，哪种语言都行。",
+          "de": "Sollten wir Böhmen allein eine Ausnahme machen und weniger deutsches Blut in unsern Adern fühlen? Diesen Vorwurf zu vermeiden, wird das Nationalspektakel in unsrer Muttersprache mein Hauptaugenmerk sein. Hat dieses seinen guten Fortgang, so nehme ich keine Art von erlaubten Schauspielen, keine Sprache aus."
+        },
+        "attribution": {
+          "en": "Count Nostitz, from the same letter",
+          "cz": "Hrabě Nostic, z téhož listu",
+          "zh": "诺斯蒂茨伯爵，出自同一封信",
+          "de": "Graf Nostitz, aus demselben Brief"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The count's theatre, opened on 21 April 1783",
+          "cz": "Hraběcí divadlo, otevřené 21. dubna 1783",
+          "zh": "伯爵盖的剧院，1783年4月21日开张",
+          "de": "Das Theater des Grafen, eröffnet am 21. April 1783"
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "The university feared the theatre's shadow",
+          "cz": "Univerzita se bála stínu divadla",
+          "zh": "大学担心剧院的影子落到这里",
+          "de": "Die Universität fürchtete den Schatten des Theaters"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The university's lectures were to move here",
+          "cz": "Sem se měly přestěhovat univerzitní přednášky",
+          "zh": "大学的课要搬到这里来上",
+          "de": "Hierher sollten die Vorlesungen umziehen"
+        }
+      },
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "Bondini's company played here, and Joseph never missed a night",
+          "cz": "Hrála tu Bondiniho společnost a Josef nevynechal ani večer",
+          "zh": "邦迪尼的剧团在这里演出，约瑟夫一场没落",
+          "de": "Hier spielte Bondinis Truppe, und Joseph versäumte keinen Abend"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-count-builds-a-theatre-1783.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The building site beside the Karolinum, September 1781. Joseph really did come, and really did say the theatre would be better elsewhere. The professor's candle is invented; the complaint about the shadow is not.",
+        "cz": "Staveniště vedle Karolina, září 1781. Josef opravdu přijel a opravdu řekl, že by divadlo jinde stálo lépe. Profesorova svíčka je vymyšlená, stížnost na stín ne.",
+        "zh": "卡罗利努姆旁的工地，1781年9月。约瑟夫确实来过，也确实说过剧院盖在别处更好。教授的蜡烛是编的，嫌影子太大是真的。",
+        "de": "Die Baustelle neben dem Karolinum, September 1781. Joseph war wirklich da und sagte wirklich, anderswo stünde das Theater besser. Die Kerze des Professors ist erfunden, die Beschwerde über den Schatten nicht."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Estates_Theatre"
+  },
+  // Sources: court decrees of 23 Aug 1784 and 20 Jan 1785 (Kropatschek, Handbuch) after M. Lorenz, "Mozart and the
+  // Myth of Reusable Coffins" (Vienna dropped paragraphs 4-6; Richter 1787); kulanuvrodopisnyblog.blogspot.com 2014/03
+  // (Vavak, Pameti II/1, pp. 46-52: the coffin floor opening "like a little door", women weeping in church, Smrkovice,
+  // 25 strokes, "in Prague they still bury the old way"; Prague instructions of 7 Oct and 10 Dec 1784);
+  // kaisergruft.com (Joseph's "stinkendes Aas" note); Vorarlberger Landesarchiv, 125 Geschichten (girls' corsets,
+  // 14 Aug 1783); dvojka.rozhlas.cz 606 after H. Magenschab (gingerbread 1786, soon withdrawn); austria-forum.org
+  // Devotionalien (statues' clothes, wigs and shoes, 1784); pragjesu.cz (Infant Jesus, Carmelites closed 1784);
+  // habsburger.net (feast days, pilgrimages, candles, clogs, maypoles, bonfires); magazin.wienmuseum.at (storm bells,
+  // 26 Nov 1783 and 1786); de.wikipedia Josephinismus ("Bruder Sakristan"); cs.wikipedia Olsanske hrbitovy (1786).
+  // The story of corsets cut open in the street is told without a source, so it is left out.
+  {
+    "slug": "even-the-coffins-1784",
+    "era": "age-of-absolutism",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1783.2, // before the theatre: it continues the reforms (user's order)
+    "year": {
+      "en": "1783–1787",
+      "cz": "1783–1787",
+      "zh": "1783–1787年",
+      "de": "1783–1787"
+    },
+    "title": {
+      "en": "The Emperor Who Minded Everything",
+      "cz": "Císař, který řídil všechno",
+      "zh": "什么都要管的皇帝",
+      "de": "Der Kaiser, der alles regeln wollte"
+    },
+    "hookLine": {
+      "en": "Candles, corsets, clogs, gingerbread. In the end Joseph gets as far as the coffins.",
+      "cz": "Svíčky, šněrovačky, dřeváky, perník. Nakonec dojde i na rakve.",
+      "zh": "蜡烛、紧身衣、木鞋、姜饼，约瑟夫都要管。管到最后，管到了棺材。",
+      "de": "Kerzen, Mieder, Holzschuhe, Lebkuchen. Am Ende ist Joseph bei den Särgen angelangt."
+    },
+    "summary": {
+      "en": "In ten years Joseph issued some six thousand decrees, more than one and a half a day. No state has that many affairs of state, so everything else got its turn as well.\n\nHe began with the churches. The number of candles at Mass was fixed, and their length too. Each parish was allowed two pilgrimages a year, and all the parish fairs were moved to the same Sunday in October. In 1784 it was forbidden to dress statues of saints in clothes, shoes and wigs. Prague's most famous dressed statue, the Infant Jesus, owned a whole wardrobe, including a robe said to have been embroidered by Joseph's own mother. That same year the monastery that looked after it was closed.\n\nNext came health. In August 1783 schools and convents were told to keep girls out of corsets, which were bad for growing bodies. In 1786, it is said, he banned gingerbread, because it could upset the stomach. That ban was soon withdrawn.\n\nThen there was wood, which was running short. He and his mother before him tried to put a stop to maypoles, midsummer bonfires and clogs. Nothing came of it.\n\nMany villages rang the church bells to drive away storms. In 1783 this was forbidden, since the man most likely to be struck by lightning was the one holding the rope. In 1786 it had to be forbidden again. Frederick of Prussia called Joseph \"our brother the sacristan\".\n\nThe living were not enough for him. On 23 August 1784 it was the turn of the dead. A burial, as Joseph saw it, had only one purpose, to let the body decay as fast as possible, and nothing got in the way of that like a coffin. The dead were to be sewn naked into a linen sack, taken to the grave in a coffin belonging to the parish, and covered with quicklime. According to [[link:queen-and-stepmother-1780]]the magistrate Vavák[[/link]], its floor opened like a little door. Then it was pulled up again for the next one.\n\nWhen the order was read out in church, women wept. In the village of Smrkovice they pushed aside the men who were about to pull the coffin out, and shovelled earth over the body, coffin and all. By January 1785 there were penalties:\n\n[[quote:0]]\n\nThat autumn the officials in Prague had sent out two sets of instructions on how to carry out the decree. [[b]]Prague itself went on using coffins.[[/b]] Vienna had simply left those paragraphs out when it announced the law.\n\nOn 20 January 1785 Joseph backed down. Everyone could be buried as they pleased. He could not resist adding what he thought of them:\n\n[[quote:1]]\n\n[[b]]The trouble was that he was often right.[[/b]] Graveyards in the middle of a crowded city really were unhealthy, and the rule that moved them out stayed in force. From 1786 the people of the Old and New Towns were buried at Olšany, and in 1787 Malá Strana got a cemetery outside the walls. That year the last grave was dug in the Old Jewish Cemetery.\n\nAlso in 1787, a Viennese writer published a pamphlet called Why Is Emperor Joseph Not Loved by His People? He asked for a little patience with human weaknesses:\n\n[[quote:2]]\n\nUnder his mother, a pamphlet like that would hardly have been printed. Joseph had relaxed the censorship himself. [[b]]Nobody complained about that decree.[[/b]]",
+      "cz": "Za deset let vydal Josef na šest tisíc nařízení, víc než jedno a půl denně. Tolik státních záležitostí žádný stát nemá, a tak přišlo na řadu i všechno ostatní.\n\nZačal v kostelích. Určil, kolik svíček smí hořet při mši a jak mají být dlouhé. Každá farnost směla dvakrát do roka na pouť a všechna posvícení se přesunula na stejnou říjnovou neděli. Roku 1784 se zakázalo oblékat sochy svatých do šatů, bot a paruk. Nejslavnější oblékaná soška v Praze, Jezulátko, měla celý šatník a v něm i šatičky, které prý vyšila Josefova vlastní matka. Téhož roku byl klášter, který o ni pečoval, zrušen.\n\nPak došlo na zdraví. V srpnu 1783 dostaly školy a kláštery příkaz nedávat dívkám šněrovačky, protože škodí rostoucímu tělu. Roku 1786 prý zakázal perník, protože by si jím lidé mohli zkazit žaludek. Tenhle zákaz brzy odvolal.\n\nPotom dřevo, kterého začínalo být málo. On i jeho matka před ním se snažili skoncovat s májkami, svatojánskými ohni a dřeváky. Nic z toho nebylo.\n\nV mnoha vesnicích se zvonilo proti bouřce. Roku 1783 se to zakázalo, protože blesk nejspíš zasáhl právě toho, kdo držel provaz. Roku 1786 se to muselo zakázat znovu. Pruský Fridrich říkal Josefovi „náš bratr kostelník“.\n\nŽiví mu nestačili. 23. srpna 1784 přišli na řadu mrtví. Pohřeb měl podle Josefa jediný účel, aby se tělo co nejrychleji rozložilo, a nic tomu nebránilo tolik jako rakev. Mrtví se měli nazí zašít do plátěného pytle, dovézt k hrobu v rakvi, která patřila obci, a zasypat nehašeným vápnem. Dno se podle [[link:queen-and-stepmother-1780]]rychtáře Vaváka[[/link]] otvíralo „jako dvířce nějaké“. Pak se rakev zase vytáhla pro dalšího.\n\nKdyž se to v kostelích četlo, ženy plakaly. Ve Smrkovicích odstrčily ty, kdo chtěli rakev vytáhnout, a zaházely tělo zemí i s ní. V lednu 1785 už za to byly tresty:\n\n[[quote:0]]\n\nPražské úřady přitom na podzim rozeslaly hned dvoje pokyny, jak nařízení provádět. [[b]]Praha sama pohřbívala dál v rakvích.[[/b]] Vídeň ty odstavce při vyhlášení zákona rovnou vynechala.\n\n20. ledna 1785 Josef ustoupil. Každý se mohl dát pohřbít, jak chtěl. Neodpustil si ale poznámku, co si o lidech myslí:\n\n[[quote:1]]\n\n[[b]]Potíž byla v tom, že měl často pravdu.[[/b]] Hřbitovy uprostřed přelidněného města opravdu nebyly zdravé a příkaz přesunout je ven zůstal v platnosti. Od roku 1786 se obyvatelé Starého a Nového Města pohřbívali na Olšanech, roku 1787 dostala hřbitov za hradbami i Malá Strana. Ten rok se naposledy pohřbívalo na Starém židovském hřbitově.\n\nTaké roku 1787 vydal jeden vídeňský spisovatel brožuru s názvem Proč císaře Josefa jeho lid nemiluje? Prosil v ní o trochu shovívavosti k lidským slabostem:\n\n[[quote:2]]\n\nZa jeho matky by se taková brožura sotva vytiskla. Cenzuru uvolnil sám Josef. [[b]]Na tohle nařízení si nikdo nestěžoval.[[/b]]",
+      "zh": "十年里，约瑟夫发了大约六千道诏令，平均一天一道半还多。哪个国家也没有那么多国家大事，所以别的事也都轮上了。\n\n先从教堂管起。弥撒点几根蜡烛、蜡烛多长，有规定。朝圣，每个教区一年两次。各地的教堂庙会，全挪到十月的同一个星期天。1784年起，不准给圣像穿衣服、穿鞋、戴假发。布拉格最出名的那尊“圣婴像”，衣服有一整柜，其中一件据说还是约瑟夫的母亲亲手绣的。同一年，照看它的修道院也被关了。\n\n接着管健康。1783年8月，学校和修道院接到命令，不准让女孩子穿紧身衣，说是妨碍发育。据说1786年，他还禁过姜饼，怕大家吃坏肚子。这一条很快就收回了。\n\n然后是省木头。他和他母亲都想禁掉五月柱、仲夏篝火和木鞋。没禁住。\n\n很多村子一打雷就敲教堂的钟，想把雷雨赶走。1783年，这也不许了，因为最容易被雷劈的，就是拉着钟绳的那个人。1786年，只好再禁一遍。普鲁士的腓特烈管约瑟夫叫“我们那位管圣器室的兄弟”。\n\n管完活人还不够，1784年8月23日，轮到死人了。在约瑟夫看来，下葬只有一个目的，就是让遗体尽快烂掉，而最碍事的就是棺材。死者要光着身子缝进麻布袋，用公家的棺材送到墓穴，再盖上生石灰。[[link:queen-and-stepmother-1780]]村长瓦瓦克[[/link]]说，这种棺材的底像小门一样能打开，人留在下面，棺材拉上来，给下一位用。\n\n神父在教堂里念这道命令时，妇女们都哭了。斯姆尔科维采村的女人推开要拉棺材的人，连人带棺材一起埋了。到了1785年1月，已经有了罚则：\n\n[[quote:0]]\n\n这年秋天，布拉格的衙门连发两份细则，教大家怎么执行。[[b]]布拉格人自己，照样用棺材。[[/b]]维也纳更干脆，公布法令时直接把这几条删了。\n\n1785年1月20日，约瑟夫让步了，谁想怎么葬，就怎么葬。只是他忍不住，要说说自己的看法：\n\n[[quote:1]]\n\n[[b]]麻烦的是，他常常是对的。[[/b]]城里挤满了人，墓地夹在中间，确实不卫生，所以墓地外迁那一条没有收回。1786年起，老城和新城的人葬在奥尔萨内。1787年，小城也有了城外的墓地，老犹太公墓从此不再下葬。\n\n也是在1787年，维也纳一位作家出了本小册子，书名叫《为什么约瑟夫皇帝不受人民爱戴？》。他请皇帝对人的小毛病宽容一点：\n\n[[quote:2]]\n\n要是在他母亲的时代，这种小册子多半印不出来。放松审查的，正是约瑟夫自己。[[b]]这道诏令，倒没有人抱怨。[[/b]]",
+      "de": "In zehn Jahren erließ Joseph rund sechstausend Verordnungen, mehr als anderthalb am Tag. So viele Staatsangelegenheiten hat kein Staat, also kam auch alles andere an die Reihe.\n\nEr begann in den Kirchen. Die Zahl der Kerzen bei der Messe wurde festgelegt und ihre Länge auch. Jeder Pfarre standen zwei Wallfahrten im Jahr zu, und alle Kirchweihfeste wurden auf denselben Sonntag im Oktober verlegt. 1784 wurde verboten, Heiligenfiguren Kleider, Schuhe und Perücken anzuziehen. Prags berühmteste bekleidete Figur, das Jesulein, besaß eine ganze Garderobe, darunter ein Kleidchen, das Josephs eigene Mutter bestickt haben soll. Im selben Jahr wurde das Kloster aufgehoben, das sich darum kümmerte.\n\nDann kam die Gesundheit. Im August 1783 wurden Schulen und Klöster angewiesen, Mädchen keine Mieder tragen zu lassen, weil sie dem Wachstum schadeten. 1786 soll er den Lebkuchen verboten haben, weil man sich damit den Magen verderben könne. Dieses Verbot nahm er bald zurück.\n\nDann das Holz, das knapp wurde. Er und vor ihm schon seine Mutter wollten Maibäume, Johannisfeuer und Holzschuhe abschaffen. Daraus wurde nichts.\n\nViele Dörfer läuteten die Kirchenglocken, um Gewitter zu vertreiben. 1783 wurde das verboten, denn am ehesten traf der Blitz den Mann am Glockenseil. 1786 musste man es noch einmal verbieten. Friedrich von Preußen nannte Joseph „unseren Bruder, den Sakristan“.\n\nDie Lebenden genügten ihm nicht. Am 23. August 1784 waren die Toten an der Reihe. Ein Begräbnis hatte für Joseph nur einen Zweck, den Körper möglichst schnell verwesen zu lassen, und nichts war dabei so hinderlich wie ein Sarg. Die Toten sollten nackt in einen Leinensack genäht, in einem Sarg der Gemeinde zum Grab gebracht und mit ungelöschtem Kalk bedeckt werden. Der Boden ließ sich laut [[link:queen-and-stepmother-1780]]Dorfrichter Vavák[[/link]] öffnen wie eine kleine Tür. Dann zog man den Sarg wieder herauf, für den Nächsten.\n\nAls die Anordnung in den Kirchen verlesen wurde, weinten die Frauen. Im Dorf Smrkovice stießen sie die Männer beiseite, die den Sarg herausziehen wollten, und schaufelten das Grab mitsamt dem Sarg zu. Im Januar 1785 gab es bereits Strafen:\n\n[[quote:0]]\n\nDabei hatten die Prager Behörden im Herbst gleich zwei Anleitungen verschickt, wie das Dekret auszuführen sei. [[b]]Prag selbst begrub weiter in Särgen.[[/b]] Wien hatte diese Absätze bei der Verkündung einfach weggelassen.\n\nAm 20. Januar 1785 gab Joseph nach. Jeder durfte sich begraben lassen, wie er wollte. Was er davon hielt, konnte er allerdings nicht für sich behalten:\n\n[[quote:1]]\n\n[[b]]Das Ärgerliche war, dass er oft recht hatte.[[/b]] Friedhöfe mitten in einer überfüllten Stadt waren wirklich ungesund, und die Anordnung, sie hinauszuverlegen, blieb in Kraft. Ab 1786 begrub man die Alt- und Neustädter in Olšany, 1787 bekam auch die Kleinseite einen Friedhof vor den Mauern. In jenem Jahr wurde zum letzten Mal auf dem Alten Jüdischen Friedhof begraben.\n\nEbenfalls 1787 veröffentlichte ein Wiener Schriftsteller eine Flugschrift mit dem Titel Warum wird Kaiser Joseph von seinem Volke nicht geliebt? Er bat um etwas Nachsicht mit den menschlichen Schwächen:\n\n[[quote:2]]\n\nUnter seiner Mutter wäre eine solche Schrift kaum gedruckt worden. Gelockert hatte die Zensur Joseph selbst. [[b]]Über diese Verordnung beschwerte sich niemand.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "From the 2nd of January, no dead person in the Hradec region could be buried in a coffin any more, and whoever tried to bring it about by force was to take 25 strokes in the public square… In Prague, though, they still bury in the old way.",
+          "cz": "Od dne 2. ledna v hradeckém kraji žádný víc mrtvý v truhle pohřben býti nesměl a jestli by kdo mocí to způsobiti chtěl, tehdy 25 ran na veřejném rynku a place má vydržet… V Praze pak vždy přece dle starého způsobu pohřbívají.",
+          "zh": "从1月2日起，赫拉德茨地区的死者一律不准再装棺下葬。谁要硬来，就在集市广场上当众挨二十五下……可是在布拉格，大家照旧按老办法下葬。",
+          "de": "Vom 2. Januar an durfte im Königgrätzer Kreis kein Toter mehr in einer Truhe begraben werden, und wer es mit Gewalt durchsetzen wollte, sollte auf dem öffentlichen Marktplatz 25 Hiebe aushalten… In Prag aber begräbt man doch immer noch auf die alte Weise."
+        },
+        "attribution": {
+          "en": "František Jan Vavák, memoirs (abridged)",
+          "cz": "František Jan Vavák, Paměti (kráceno)",
+          "zh": "弗朗蒂舍克·扬·瓦瓦克《回忆录》（有删节）",
+          "de": "František Jan Vavák, Memoiren (gekürzt)"
+        }
+      },
+      {
+        "text": {
+          "en": "The notions of the living are, alas, still so material that they set an infinite price on having their bodies rot more slowly after death and remain a stinking carcass for longer.",
+          "cz": "Pojmy živých jsou bohužel stále ještě tak hmotné, že nekonečně lpějí na tom, aby jejich těla po smrti hnila pomaleji a zůstala déle páchnoucí mršinou.",
+          "zh": "可惜活人的观念仍然太看重皮囊，他们把这件事看得无比要紧：让自己的身体死后烂得慢一些，好多当一阵子发臭的腐肉。",
+          "de": "Die Begriffe der Lebendigen sind leider noch so materiell, dass sie einen unendlichen Preis darauf setzen, dass ihre Körper nach dem Tode langsamer faulen und länger ein stinkendes Aas bleiben."
+        },
+        "attribution": {
+          "en": "Joseph II, on withdrawing the coffin rule, January 1785",
+          "cz": "Josef II. při odvolání zákazu rakví, leden 1785",
+          "zh": "约瑟夫二世撤回棺材禁令时所写，1785年1月",
+          "de": "Joseph II. bei der Rücknahme des Sargverbots, Januar 1785"
+        }
+      },
+      {
+        "text": {
+          "en": "Among these weaknesses is the reluctance to be sewn into a sack and then flung in a heap into a lime pit.",
+          "cz": "K těmto slabostem patří i nechuť dát se zašít do pytle a pak být jeden přes druhého vhozen do vápenné jámy.",
+          "zh": "这些小毛病里就有一条：人们不大情愿被缝进口袋，再横七竖八地扔进石灰坑。",
+          "de": "Unter diese Schwachheiten gehört die Abneigung, sich in Säcke einnähen, und dann durcheinander in eine Kalkgrube hinschleudern zu lassen."
+        },
+        "attribution": {
+          "en": "Joseph Richter, Why Is Emperor Joseph Not Loved by His People?, 1787",
+          "cz": "Joseph Richter, Proč císaře Josefa jeho lid nemiluje?, 1787",
+          "zh": "约瑟夫·里希特《为什么约瑟夫皇帝不受人民爱戴？》，1787年",
+          "de": "Joseph Richter, Warum wird Kaiser Joseph von seinem Volke nicht geliebt?, 1787"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "church-of-our-lady-victorious-and-the-infant-jesus-of-prague-1782392094990",
+        "relation": {
+          "en": "Home of the Infant Jesus and its wardrobe; the monastery was closed in 1784",
+          "cz": "Domov Jezulátka a jeho šatníku; klášter byl zrušen 1784",
+          "zh": "圣婴像和它那一柜衣服都在这里，修道院1784年关闭",
+          "de": "Heimat des Jesuleins und seiner Garderobe; das Kloster wurde 1784 aufgehoben"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "The cemetery of the Old and New Towns from 1786",
+          "cz": "Od roku 1786 hřbitov Starého a Nového Města",
+          "zh": "1786年起，老城和新城的人葬在这里",
+          "de": "Ab 1786 der Friedhof der Alt- und Neustadt"
+        }
+      },
+      {
+        "slug": "malostransky-hrbitov",
+        "relation": {
+          "en": "From 1787 the cemetery of Malá Strana, outside the walls",
+          "cz": "Od roku 1787 hřbitov Malé Strany za hradbami",
+          "zh": "1787年起，小城的人葬在这里",
+          "de": "Ab 1787 der Friedhof der Kleinseite vor den Mauern"
+        }
+      },
+      {
+        "slug": "old-jewish-cemetery",
+        "relation": {
+          "en": "Burials here ended in 1787",
+          "cz": "Roku 1787 se tu přestalo pohřbívat",
+          "zh": "1787年起不再下葬",
+          "de": "1787 endeten hier die Begräbnisse"
+        }
+      }
+    ],
+    "images": [
+      "/history/emperor-who-minded-everything-1784.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "An imagined afternoon in Prague: an official demonstrates the coffin with the opening floor, and Joseph checks the length of a candle. Behind his back the people of Prague carry off an ordinary coffin. That last part is true.",
+        "cz": "Vymyšlené pražské odpoledne: úředník předvádí rakev s otevíracím dnem a Josef kontroluje délku svíčky. Za jeho zády si Pražané odnášejí obyčejnou rakev. To poslední je pravda.",
+        "zh": "布拉格的一个下午，纯属想象：官员在演示活底棺材，约瑟夫在量蜡烛的长短。在他背后，布拉格人抬走了一口普通棺材。只有最后这件事是真的。",
+        "de": "Ein erfundener Prager Nachmittag: Ein Beamter führt den Sarg mit dem Klappboden vor, und Joseph prüft die Länge einer Kerze. Hinter seinem Rücken tragen die Prager einen gewöhnlichen Sarg davon. Letzteres stimmt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Economy_coffin"
+  },
   // Sources: J. Schaller, Beschreibung der koenigl. Haupt- und Residenzstadt Prag I (1794), pp. 449-458
   // (giants at the gate, 1757 damage in the Royal Garden, the Institute inscription);
   // cs.wikipedia: Tereziansky ustav slechticen (Latin inscription), Prasny most (dung, 1757 fire,

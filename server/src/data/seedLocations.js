@@ -48384,6 +48384,51 @@ Gleich neben den Kämpfern wird das Tor höflich. Im vergoldeten Bogen über dem
 🎁 Bonus: Streng genommen ist der Name falsch, denn die Kämpfer sollen eher Titanen als Giganten sein. Eine Beschreibung von Prag aus dem Jahr 1794 hielt sich aus dem Streit heraus. Dort heißt es nur, dass die beiden kolossalen Statuen „mordende Personen vorstellen“.`,
     },
   },
+  // Sources: cs.wikipedia "Dum Truhlarska 8 (Praha)"; prazdnedomy.cz 4593 (crowding, 1861 engraving, 1905 sale);
+  // propamatky.info interview with the restorer M. Fortikova (murals, facade paintings). Interior access not
+  // confirmed: the card promises only the outside. Completion given as 2021 or 2023, so no year in the text.
+  {
+    name: 'Former Toleration Prayer House (Truhlářská)',
+    slug: 'tolerancni-modlitebna-truhlarska',
+    localizedNames: { cz: 'Bývalá toleranční modlitebna (Truhlářská)', zh: '细木匠街旧祈祷所', de: 'Ehemaliges Toleranzbethaus (Tischlergasse)' },
+    labels: ['church', 'baroque', 'hidden-gem'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.090033649720596, lng: 14.429347587584266 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/D%C5%AFm_Truhl%C3%A1%C5%99sk%C3%A1_8_(Praha)',
+    description: {
+      en: `If you walk past this house and notice nothing, it is doing its job. For eighty years it was a church under strict orders not to look like one: no tower, no bells, no grand door on the street. Before that, the holy room upstairs had been a dance hall.
+
+In 1781 Emperor Joseph II allowed Protestants to worship again, provided their prayer houses kept a low profile. Prague's new congregation bought this house in January 1784. It had grown out of two or three Gothic houses, later rebuilt in Baroque style, and had a dance hall on the first floor. Benches, a table and a low pulpit went in, and there was room for three hundred. Czech and German speakers shared it at first. Soon it was too small: people stood in the hallway, on the stairs and in the courtyard, and in summer some fainted in the crush.
+
+In 1863 the congregation moved to the Church of the Holy Saviour in the Old Town, and the house was let. Upstairs, people started dancing again. Later the hall was divided into flats, and for a long time the floor stood empty and its story was forgotten. During the recent restoration the old wall paintings came to light almost complete. Today the house is a leisure centre for children and young people, and a plaque on the front tells what it used to be.
+
+🎁 Bonus: restorers also found two Baroque paintings under the plaster of the street front. One shows the Virgin Mary, the other a pope or St Nicholas giving his blessing. For a Protestant prayer house, it was an excellent disguise.`,
+      cz: `Jestli kolem tohoto domu projdete a ničeho si nevšimnete, plní svůj úkol. Osmdesát let to byl kostel, který měl přísně nařízeno, že tak nesmí vypadat: žádná věž, žádné zvony, žádný slavnostní vchod z ulice. A předtím se v té posvátné místnosti v patře tančilo.
+
+Roku 1781 dovolil císař Josef II. evangelíkům znovu se scházet k bohoslužbám, pokud jejich modlitebny nebudou nápadné. Nový pražský sbor koupil tento dům v lednu 1784. Vznikl ze dvou nebo tří gotických domů, později byl barokně přestavěn a v prvním patře měl taneční sál. Přibyly lavice, stůl a nízká kazatelna a vešlo se sem tři sta lidí. Zpočátku se o něj dělili Češi s Němci. Brzy přestal stačit: lidé stáli v předsíni, na schodech i na dvoře a v létě někteří v tlačenici omdlévali.
+
+Roku 1863 se sbor přestěhoval ke Svatému Salvátoru na Starém Městě a dům pronajal. V patře se zase začalo tančit. Později sál rozdělily příčky na byty, patro dlouho zelo prázdnotou a na jeho příběh se zapomnělo. Při nedávné obnově se objevily staré nástěnné malby, téměř kompletní. Dnes je v domě středisko volného času pro děti a mládež a na průčelí připomíná jeho minulost pamětní deska.
+
+🎁 Bonus: pod omítkou uličního průčelí našli restaurátoři také dva barokní obrazy. Na jednom je Panna Maria, na druhém žehnající papež nebo svatý Mikuláš. Na evangelickou modlitebnu výborné maskování.`,
+      zh: `如果你从这栋房子门前走过，什么也没注意到，那就对了。整整八十年，它是一座奉命不许像教堂的教堂：不能有塔楼，不能有钟，临街也不能开气派的大门。更早以前，二楼那间神圣的屋子，是个舞厅。
+
+1781年，皇帝约瑟夫二世准许新教徒重新做礼拜，条件是祈祷所不能太显眼。1784年1月，布拉格新成立的教会买下了这栋房子。它由两三座哥特式老屋拼合而成，后来改成巴洛克式，二楼有一间舞厅。教友们搬来长椅、一张桌子和一座低矮的讲道台，能坐三百人。起初，讲捷克语的和讲德语的合用这里。没过多久就不够坐了：有人站在过道里，有人站在楼梯上，还有人站到了院子里，夏天挤得有人当场晕倒。
+
+1863年，教会搬去老城的圣救世主教堂，房子租了出去，二楼又跳起了舞。后来，大厅被隔成一间间公寓，再后来长年空着，这段往事也被人忘了。近年整修时，墙上的老壁画重见天日，几乎完好无缺。如今这里是孩子和年轻人的活动中心，外墙上有一块纪念牌，讲的就是它的过去。
+
+🎁 彩蛋：修复师还在临街外墙的灰泥底下，发现了两幅巴洛克壁画。一幅是圣母玛利亚，另一幅是正在祝福的教皇，也可能是圣尼古拉。对一间新教祈祷所来说，这伪装真是到位。`,
+      de: `Wer an diesem Haus vorbeigeht und nichts bemerkt, für den hat es seine Aufgabe erfüllt. Achtzig Jahre lang war es eine Kirche mit der strengen Auflage, nicht wie eine auszusehen: kein Turm, keine Glocken, kein prächtiges Portal zur Straße. Und davor war der heilige Raum im Obergeschoss ein Tanzsaal.
+
+1781 erlaubte Kaiser Joseph II. den Protestanten wieder den Gottesdienst, sofern ihre Bethäuser unauffällig blieben. Prags neue Gemeinde kaufte dieses Haus im Januar 1784. Es war aus zwei oder drei gotischen Häusern zusammengewachsen, später barock umgebaut worden und besaß im ersten Stock einen Tanzsaal. Hinein kamen Bänke, ein Tisch und eine niedrige Kanzel, und dreihundert Menschen fanden Platz. Anfangs teilten sich Tschechen und Deutsche den Raum. Bald reichte er nicht mehr: Die Leute standen im Vorraum, auf der Treppe und im Hof, und im Sommer fielen im Gedränge manche in Ohnmacht.
+
+1863 zog die Gemeinde in die Salvatorkirche in der Altstadt um, und das Haus wurde vermietet. Oben wurde wieder getanzt. Später teilte man den Saal in Wohnungen auf, lange stand das Stockwerk leer, und seine Geschichte geriet in Vergessenheit. Bei der jüngsten Restaurierung kamen die alten Wandmalereien fast vollständig zum Vorschein. Heute ist das Haus ein Freizeitzentrum für Kinder und Jugendliche, und eine Tafel an der Fassade erzählt, was es einmal war.
+
+🎁 Bonus: Unter dem Putz der Straßenfassade fanden die Restauratoren außerdem zwei barocke Gemälde. Das eine zeigt die Jungfrau Maria, das andere einen segnenden Papst oder den heiligen Nikolaus. Für ein protestantisches Bethaus eine vorzügliche Tarnung.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

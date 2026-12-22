@@ -126,6 +126,7 @@ test.describe('History below 2K', () => {
     await page.getByRole('button', { name: 'Next ›' }).click();
     await expect(cards).toHaveCount(9);
     await expect(page.locator('.history-book__links-pager span')).toHaveText('1 / 2');
+    await expect(page.locator('.history-event__landmarks .history-event__landmarks-label')).toContainText('(10)'); // all of them, not the nine shown
     const before = await page.locator('.history-book__links').boundingBox();
     await page.locator('.history-book__links-pager button').last().click();
     await expect(cards).toHaveCount(1);
@@ -193,9 +194,69 @@ test('a Mac or iPad gets the book view below 2K, and a tap opens a cut-off capti
   await context.close();
 });
 
+test('the book view counts each landmark once, though its moving row repeats the first ones', async ({ page }) => {
+  const many = Array.from({ length: 30 }, (_, i) => ({ landmark: { ...landmark, slug: `b${i}`, name: `B${i}` }, relation: T('A crossing') }));
+  await page.route('**/api/history*', route => route.fulfill({ json: { ...DATA, events: [event('first', 1, { relatedLandmarks: many })] } }));
+  await page.setViewportSize({ width: 2560, height: 1300 });
+  await page.goto('/history');
+  await expect(page.locator('.history-book__links.is-carousel')).toBeVisible();
+  await expect.poll(() => page.locator('.history-book__links .history-landmark-item').count()).toBeGreaterThan(30);
+  await expect(page.locator('.history-event__landmarks .history-event__landmarks-label')).toContainText('(30)');
+});
+
 test('a 2K screen keeps the one-screen book view', async ({ page }) => {
   await page.setViewportSize({ width: 2560, height: 1300 });
   await page.goto('/history');
   await expect(page.locator('.history-book')).toBeVisible();
   await expect(page.locator('.history-paged')).toHaveCount(0);
 });
+
+// The browser keeps its own copy of each language for up to a day; one from
+// before the event was added sent the reader back to the first page.
+test('switching language to an outdated cached copy asks again and stays on the event', async ({ page }) => {
+  const asked = [];
+  await page.route('**/api/history*', route => {
+    const url = new URL(route.request().url());
+    const lang = url.searchParams.get('lang');
+    const fresh = url.searchParams.has('fresh');
+    asked.push(`${lang}${fresh ? ' fresh' : ''}`);
+    const outdated = lang === 'cz' && !fresh;
+    route.fulfill({ json: outdated ? { ...DATA, events: DATA.events.filter(e => e.slug !== 'third') } : DATA });
+  });
+  await page.goto('/history?event=third');
+  await expect(page.locator('.history-paged__page .history-event__title')).toHaveText('Title third');
+  await page.getByRole('button', { name: 'CZ', exact: true }).first().click();
+  await expect.poll(() => asked).toContain('cz fresh');
+  await expect(page.locator('.history-book__count')).toHaveText('3 / 3');
+  await expect(page.locator('.history-paged__page .history-event__title')).toHaveText('Title third');
+  expect(asked).not.toContain('en fresh');
+});
+
+// The heading above landmarks that turn pages or move sits in the middle, clear of the arrows.
+for (const [width, height, mac, lang = 'en'] of [[2560, 1300], [1920, 950], [1440, 790], [1440, 790, true], [1100, 790, true], [1100, 790], [1100, 790, false, 'zh'], [1300, 790, false, 'cz'], [1300, 790, false, 'de']]) {
+  test(`the landmarks heading is centred beside its arrows at ${width}x${height}${mac ? ' (Mac)' : ''} in ${lang}`, async ({ browser }) => {
+    const context = await browser.newContext({
+      viewport: { width, height }, baseURL: 'http://localhost:5173',
+      ...(mac ? { userAgent: 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15' } : {}),
+      storageState: { cookies: [], origins: [{ origin: 'http://localhost:5173', localStorage: [{ name: 'locationConsent', value: JSON.stringify({ granted: true, version: 2, at: '2026-10-22T00:00:00.000Z' }) }] }] },
+    });
+    const page = await context.newPage();
+    const many = Array.from({ length: 30 }, (_, i) => ({ landmark: { ...landmark, slug: `b${i}`, name: `B${i}` }, relation: T('A crossing') }));
+    await page.route('**/api/history*', route => route.fulfill({ json: { ...DATA, events: [event('first', 1, { relatedLandmarks: many })] } }));
+    await page.route('**/api/locations', route => route.fulfill({ json: [] }));
+    await page.route('**/api/user/achievements', route => route.fulfill({ json: { achievements: [] } }));
+    await page.addInitScript((l) => { sessionStorage.setItem('guest', 'true'); localStorage.setItem('lang', l); }, lang);
+    await page.goto('/history');
+    await expect(page.locator('.history-book__links-pager')).toBeVisible();
+    await expect.poll(() => page.evaluate(() => {
+      const label = document.querySelector('.history-book__links .history-event__landmarks-label');
+      const range = document.createRange();
+      range.selectNodeContents(label);
+      const text = range.getBoundingClientRect();
+      const box = label.getBoundingClientRect();
+      const pager = document.querySelector('.history-book__links-pager').getBoundingClientRect();
+      return { centred: Math.abs((text.left + text.right) / 2 - (box.left + box.right) / 2) < 3, clear: text.right <= pager.left, lines: Math.round(text.height / parseFloat(getComputedStyle(label).fontSize) / 1.3) };
+    })).toEqual({ centred: true, clear: true, lines: width === 1100 && !mac && lang === 'en' ? 2 : 1 }); // the longer English heading wraps in the narrow column
+    await context.close();
+  });
+}

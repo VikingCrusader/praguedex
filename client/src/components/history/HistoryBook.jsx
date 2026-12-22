@@ -215,7 +215,7 @@ function LandmarkPager({ event, onOpenLandmark }) {
           <button type="button" aria-label={t('history.nextPage')} onClick={() => press(1)}>›</button>
         </div>
       )}
-      <EventLandmarks event={{ ...event, relatedLandmarks: landmarks }} onOpenLandmark={onOpenLandmark} />
+      <EventLandmarks event={{ ...event, relatedLandmarks: landmarks }} count={n} onOpenLandmark={onOpenLandmark} />
     </div>
   );
 }

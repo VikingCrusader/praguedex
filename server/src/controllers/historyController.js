@@ -172,7 +172,8 @@ export async function getHistoryEvents(req, res, next) {
 
     // Short private cache: lets a reload render from the browser cache while
     // the next request revalidates. Private because `unlocked` is per-user.
-    res.set('Cache-Control', 'private, max-age=60, stale-while-revalidate=86400');
+    // Outside production the browser asks every time, so a card just written shows on the first reload.
+    res.set('Cache-Control', process.env.NODE_ENV === 'production' ? 'private, max-age=60, stale-while-revalidate=86400' : 'private, no-cache');
     res.json(body);
   } catch (err) {
     next(err);

@@ -48719,7 +48719,12 @@ async function run() {
   await connectDB();
   let added = 0, updated = 0, failed = 0;
 
+  // Cards that are already there are skipped before the upsert, which would stamp
+  // a new `updatedAt` on every one of them (see seedHistoryEvents.js).
+  const existing = new Set(await Location.distinct('slug'));
+
   for (const data of locations) {
+    if (existing.has(data.slug)) { console.log(`SKIP   ${data.slug}`); continue; }
     try {
       const result = await Location.findOneAndUpdate(
         { slug: data.slug },

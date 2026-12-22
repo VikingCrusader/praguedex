@@ -1123,11 +1123,13 @@ export const PACKS = [
     // plant on the island's tip and the Exhibition Grounds stay out. Took over
     // the one-point park card's slug and cover (one check-in), the card
     // deleted, so its two History links (1390s Wenceslas IV, 1429 ride into
-    // Saxony) now open the pack.
+    // Saxony) now open the pack. The well house of 1802 joined
+    // on 2026-12-22 (user's call).
     members: [
       'novogoticka-brana-do-stromovky', 'mistodrzitelsky-letohradek', 'slechtova-restaurace', 'rudolfova-stola',
       'rudolfuv-rybnik', 'prague-planetarium', 'cisarsky-ostrov', 'novy-most-cisarsky-ostrov',
       'stara-cistirna-odpadnich-vod', 'cisarsky-mlyn', 'mala-ricka', 'brana-kralovske-obory-gotthardska',
+      'studnicni-domek-stromovka',
     ],
   }),
   pack({
@@ -1147,11 +1149,14 @@ export const PACKS = [
     // the old village church, joined the same day once the user fixed its
     // coordinates (they had duplicated the Academy of Fine Arts'), and two new
     // cards the same day: the Pellé Villa and Stanice 6, the old station. New slug.
+    // On 2026-12-22 the Orthodox Church of St Ludmila and the business academy
+    // in the old town hall joined (user's call).
     members: [
       'villa-lanna', 'vila-otto-petschka', 'muzeum-literatury', 'velvyslanectvi-cinske-lidove-republiky',
       'velvyslanectvi-ruske-federace', 'velvyslanectvi-slovenske-republiky', 'puskinovo-namesti-park',
       'namesti-svobody-bubenec', 'namesti-interbrigady', 'park-lotysska', 'brana-kralovske-obory-gotthardska',
       'kostel-svateho-gotharda', 'pelleova-vila', 'nadrazi-praha-bubenec',
+      'pravoslavny-chram-svate-ludmily', 'obchodni-akademie-bubenec',
     ],
   }),
   pack({

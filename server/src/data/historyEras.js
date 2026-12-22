@@ -765,7 +765,7 @@ export const HISTORY_ERAS = [
     key: 'revival-industrialization',
     order: 17,
     themeClass: 'era-revival-industrialization',
-    hasContent: false,
+    hasContent: true,
     title: {
       en: 'The National Revival',
       cz: 'Národní obrození',

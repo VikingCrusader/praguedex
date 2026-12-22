@@ -85,4 +85,7 @@ export const BACKGROUND_HOSTS = {
 
   // Enlightened absolutism (1763–1790)
   'what-was-the-enlightenment-1770': ['whats-your-number-1770', 'class-dismissed-1773'],
+
+  // National revival (1790–1848)
+  'what-happened-in-paris-1789': ['news-from-paris-1793', 'dont-explain-it-too-well-1793'],
 };

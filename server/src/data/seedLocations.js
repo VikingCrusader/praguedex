@@ -48429,6 +48429,210 @@ Roku 1863 se sbor přestěhoval ke Svatému Salvátoru na Starém Městě a dům
 🎁 Bonus: Unter dem Putz der Straßenfassade fanden die Restauratoren außerdem zwei barocke Gemälde. Das eine zeigt die Jungfrau Maria, das andere einen segnenden Papst oder den heiligen Nikolaus. Für ein protestantisches Bethaus eine vorzügliche Tarnung.`,
     },
   },
+  {
+    name: 'House at the Three Silver Roses and Kramerius Plaque',
+    slug: 'pametni-deska-vaclava-mateje-krameria',
+    localizedNames: { cz: 'Dům U Tří stříbrných růží a pamětní deska V. M. Krameria', zh: '三朵银玫瑰楼与克拉梅留斯纪念牌', de: 'Haus Zu den drei silbernen Rosen und Kramerius-Gedenktafel' },
+    labels: ['national-revival', 'monument', 'house'],
+    coordinates: { lat: 50.08565939258853, lng: 14.4183642173873 },
+    district: 'Praha 1',
+    quarter: 'Staré Město',
+    rarity: 'common',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/V%C3%A1clav_Mat%C4%9Bj_Kramerius',
+    description: {
+      en: `Look up, or you will miss it. One floor above the street, on the front of number 10, hangs a small stone plaque. It says that Václav Matěj Kramerius lived and died here on 22 March 1808. Read strictly, that was a very busy day. What he did for a living, the plaque keeps to itself.
+
+He sold Czech. The house was called At the Three Silver Roses, and from the 1790s it was home to his Czech Expedition: newspaper office, publisher, bookshop and second-hand bookshop in one. At a time when educated people in Prague spoke German, almost everything on its shelves was in Czech. Kramerius wrote and edited his own weekly newspaper and published about ninety books, from old chronicles and travel accounts to fairy tales, knights and ghosts.
+
+His customers were not only Praguers. Newspapers, calendars and books went out from here by cart to villages all over Bohemia and Moravia, and letters and money came back. At first he only rented the place. When the lease ran out, he moved twice within Bartolomějská Street, then bought the house and came back in 1806. He had it for barely two years. In his last weeks he dictated the newspaper from his bed to his teenage son, while his wife looked after the shop.
+
+🎁 Bonus: his books told readers where to buy them: at the Czech Expedition, Dominican Street, number 232. The street has a new name now, after Jan Hus. But find the older house number beside the 10 in the address: it is still 232. If you have a book to order, you are only about two hundred years late.`,
+      cz: `Zvedněte hlavu, jinak ji minete. O patro výš nad ulicí visí na průčelí čísla 10 malá kamenná deska. Stojí na ní: „Zde žil a zemřel Vácslav Mat. Kramerius dne 22. března 1808.“ Vzato doslova to byl velmi nabitý den. Čím se dotyčný živil, to si deska nechává pro sebe.
+
+Prodával češtinu. Dům se jmenoval U Tří stříbrných růží a od devadesátých let 18. století v něm sídlila jeho Česká expedice: redakce, nakladatelství, knihkupectví a antikvariát v jednom. V době, kdy vzdělaní Pražané mluvili německy, bylo v jejích regálech skoro všechno česky. Kramerius psal a redigoval vlastní týdeník a vydal na devadesát knih, od starých kronik a cestopisů po pohádky, rytíře a strašidla.
+
+Nekupovali u něj jen Pražané. Noviny, kalendáře a knihy odtud odjížděly na vozech do vesnic po celých Čechách a na Moravu a zpátky přicházely dopisy a peníze. Zpočátku tu byl jen v nájmu. Když smlouva vypršela, stěhoval se dvakrát v rámci Bartolomějské ulice, pak dům koupil a roku 1806 se vrátil. Užil si ho sotva dva roky. V posledních týdnech diktoval noviny z postele dospívajícímu synovi, zatímco o krám se starala manželka.
+
+🎁 Bonus: jeho knihy čtenářům sdělovaly, kde jsou k dostání: „v České Expedici na starém městě v Dominikánské ulici Nře. 232“. Ulice se dnes jmenuje Husova. Ale podívejte se na číslo popisné, je to pořád 232. Pokud si chcete objednat knihu, máte jen asi dvě stě let zpoždění.`,
+      zh: `记得抬头，不然准会错过。胡斯街10号的外墙上，比街面高一层的地方，挂着一块小小的石牌。上面说，瓦茨拉夫·马捷伊·克拉梅留斯1808年3月22日在这里生活并去世。照字面读，那一天可真够忙的。至于他是做什么的，牌子上一个字也没提。
+
+他是卖捷克语的。这栋楼叫“三朵银玫瑰”，从1790年代起，他的“捷克发行所”就开在这里：报社、出版社、书店、旧书店，全在一处。那时布拉格的读书人都说德语，他架子上的书却几乎全是捷克语。克拉梅留斯自己写稿、编稿，办了一份周报，还出版了大约九十种书，从古老的编年史和游记，到童话、骑士和鬼怪。
+
+顾客也不只是布拉格人。报纸、日历和书从这里装上马车，送往波希米亚和摩拉维亚各地的村子，信和钱再从村里送回来。起初他只是租客。租约到期后，他在巴尔托洛梅伊街上搬了两次家，后来干脆把这栋楼买下，1806年搬了回来。可惜只住了不到两年。最后几个星期，他躺在床上口述报纸，让十几岁的儿子记下来，铺子由妻子照看。
+
+🎁 彩蛋：他的书上印着购买地址：旧城，多明我街232号，捷克发行所。街名后来改了，现在叫胡斯街。可是看看这栋楼的旧门牌，还是232号。想订书的话，你只迟到了两百来年。`,
+      de: `Schauen Sie nach oben, sonst gehen Sie daran vorbei. Ein Stockwerk über der Straße hängt an der Fassade von Nummer 10 eine kleine Steintafel. Sie besagt, dass Václav Matěj Kramerius hier am 22. März 1808 lebte und starb. Wörtlich genommen war das ein sehr voller Tag. Womit er sein Geld verdiente, behält die Tafel für sich.
+
+Er verkaufte Tschechisch. Das Haus hieß Zu den drei silbernen Rosen, und seit den 1790er Jahren war hier seine Tschechische Expedition untergebracht: Redaktion, Verlag, Buchhandlung und Antiquariat in einem. Zu einer Zeit, als die Gebildeten in Prag Deutsch sprachen, stand in ihren Regalen fast alles auf Tschechisch. Kramerius schrieb und redigierte seine eigene Wochenzeitung und verlegte rund neunzig Bücher, von alten Chroniken und Reiseberichten bis zu Märchen, Rittern und Gespenstern.
+
+Seine Kunden waren nicht nur Prager. Zeitungen, Kalender und Bücher fuhren von hier auf Wagen in die Dörfer Böhmens und Mährens, Briefe und Geld kamen zurück. Anfangs war er nur Mieter. Als der Vertrag auslief, zog er zweimal innerhalb der Bartholomäusgasse um, dann kaufte er das Haus und kehrte 1806 zurück. Es blieben ihm keine zwei Jahre. In den letzten Wochen diktierte er die Zeitung vom Bett aus seinem halbwüchsigen Sohn, während seine Frau sich um den Laden kümmerte.
+
+🎁 Bonus: In seinen Büchern stand, wo man sie kaufen konnte: in der Tschechischen Expedition, Dominikanergasse Nr. 232. Die Straße heißt heute nach Jan Hus. Aber achten Sie auf die alte Hausnummer: Es ist noch immer die 232. Wer ein Buch bestellen möchte, kommt nur etwa zweihundert Jahre zu spät.`,
+    },
+  },
+  {
+    name: 'Martinic Palace',
+    slug: 'martinicky-palac',
+    localizedNames: { cz: 'Martinický palác', zh: '马丁尼茨宫', de: 'Palais Martinitz' },
+    labels: ['palace', 'renaissance'],
+    coordinates: { lat: 50.08999534495649, lng: 14.39520283758133 },
+    district: 'Praha 1',
+    quarter: 'Hradčany',
+    rarity: 'rare',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Martinick%C3%BD_pal%C3%A1c',
+    description: {
+      en: `In May 1618 the owner of this palace was thrown out of a window of Prague Castle. He fell more than fifteen metres, got up, fled the country and later came back to finish his house. Most people would have asked for a ground-floor flat. Jaroslav Bořita of Martinic added a storey.
+
+The palace stands where a great fire burned down the houses of Hradčany in 1541. The Martinic family bought it in the 1580s and had it covered with sgraffito, pictures scratched into plaster: light figures on a dark ground, like a comic strip for people who had no comics yet. On the front you can follow the story of Joseph in Egypt. In the courtyard Samson and Hercules show off their muscles.
+
+Jaroslav inherited the house from his uncle and rebuilt it in the 1620s and 1630s. Only at the end of the 20th century did somebody notice something about the plan. It is said to follow the Royal Palace at the Castle, at exactly half the size. That is the building he had been thrown out of. After the family died out in 1788 things went downhill: the new owners cut the palace into rented flats, in the end about seventy of them, and put an extra floor through the middle of the great hall. The last tenants left in 1967. Today it is hired out for weddings and conferences, so the inside is only open now and then. The best part, the pictures on the front, hangs outside day and night.
+
+🎁 Bonus: a ghost is said to live here as well, a court lady named Ovka, who walks after midnight with a dog on fire. And in 1993 an American architect called Frank Gehry came to this palace to show Prague a model for the first time. It looked like a house that had been dancing.`,
+      cz: `V květnu 1618 vyhodili majitele tohoto paláce z okna Pražského hradu. Spadl z výšky přes patnáct metrů, vstal, uprchl ze země a později se vrátil dostavět si dům. Většina lidí by si řekla o byt v přízemí. Jaroslav Bořita z Martinic přistavěl patro.
+
+Palác stojí tam, kde roku 1541 velký požár zničil hradčanské domy. Martinicové ho koupili v osmdesátých letech 16. století a dali ho pokrýt sgrafity, obrázky vyškrábanými do omítky: světlé postavy na tmavém pozadí, takový komiks pro lidi, kteří komiksy ještě neměli. Na průčelí můžete sledovat příběh Josefa Egyptského. Na nádvoří předvádějí svaly Samson a Herkules.
+
+Jaroslav dům zdědil po strýci a ve dvacátých a třicátých letech 17. století ho přestavěl. Teprve koncem 20. století si někdo na jeho půdorysu něčeho všiml. Prý odpovídá Královskému paláci na Hradě, přesně v poloviční velikosti. To je ta budova, ze které ho vyhodili. Když rod roku 1788 vymřel, šlo to s domem z kopce: noví majitelé ho rozdělili na nájemní byty, nakonec jich bylo kolem sedmdesáti, a velký sál přepůlili dalším patrem. Poslední nájemníci odešli roku 1967. Dnes se palác pronajímá na svatby a konference, takže dovnitř se člověk dostane jen občas. To nejlepší, obrázky na průčelí, visí venku ve dne v noci.
+
+🎁 Bonus: prý tu bydlí i strašidlo, dvorní dáma Ovka, která po půlnoci chodí na procházku s ohnivým psem. A roku 1993 přijel do tohoto paláce americký architekt Frank Gehry a poprvé tu Praze ukázal jeden návrh. Vypadal jako dům, který tančí.`,
+      zh: `1618年5月，这座宫殿的主人被人从布拉格城堡的窗户扔了出去。他摔下十五米多，爬起来，逃出国，后来又回来接着盖房子。换了别人，大概会要一间底楼的屋子。马丁尼茨的雅罗斯拉夫·博日塔却给自己加盖了一层。
+
+1541年，一场大火烧掉了城堡区的房子，宫殿就盖在火场上。马丁尼茨家在1580年代把它买下，让人在外墙上做满刮画，也就是在灰泥上刮出来的图画：深色的底，浅色的人，像是给还没见过连环画的人看的连环画。正面讲的是约瑟在埃及的故事，院子里则是参孙和赫拉克勒斯在展示肌肉。
+
+雅罗斯拉夫从伯父手里继承了这栋房子，1620到1630年代又把它改建了一番。直到20世纪末，才有人看出它的格局有点眼熟：据说，它跟城堡里的旧王宫一样，大小正好是一半。他当年就是从那座王宫里被扔出来的。1788年，这一家绝了后，宫殿也走了下坡路：新主人把它隔成出租房，最多时有七十来套，大厅中间还硬加了一层楼板。最后一批房客1967年才搬走。如今这里出租办婚礼和会议，平时不一定进得去。好在最精彩的刮画就在外墙上，白天黑夜都能看。
+
+🎁 彩蛋：据说这里还住着一位鬼魂，是名叫奥夫卡的宫廷女官，半夜会牵着一条浑身冒火的狗出来散步。1993年，美国建筑师弗兰克·盖里也来过这座宫殿，第一次向布拉格人展示了他的一个设计。那栋楼，看上去像在跳舞。`,
+      de: `Im Mai 1618 warf man den Besitzer dieses Palais aus einem Fenster der Prager Burg. Er fiel über fünfzehn Meter tief, stand auf, floh außer Landes und kam später zurück, um sein Haus fertig zu bauen. Die meisten hätten um eine Wohnung im Erdgeschoss gebeten. Jaroslav Bořita von Martinitz setzte ein Stockwerk drauf.
+
+Das Palais steht dort, wo 1541 ein großer Brand die Häuser des Hradschin zerstörte. Die Familie Martinitz kaufte es in den 1580er Jahren und ließ es mit Sgraffiti überziehen, in den Putz gekratzten Bildern: helle Figuren auf dunklem Grund, eine Art Comic für Leute, die noch keine Comics hatten. An der Fassade kann man die Geschichte von Joseph in Ägypten verfolgen. Im Hof lassen Samson und Herkules die Muskeln spielen.
+
+Jaroslav erbte das Haus von seinem Onkel und baute es in den 1620er und 1630er Jahren um. Erst Ende des 20. Jahrhunderts fiel jemandem am Grundriss etwas auf. Er soll dem Königspalast auf der Burg entsprechen, genau in halber Größe. Das ist das Gebäude, aus dem man ihn geworfen hatte. Als die Familie 1788 ausstarb, ging es bergab: Die neuen Besitzer teilten das Palais in Mietwohnungen auf, am Ende waren es rund siebzig, und zogen mitten durch den großen Saal eine Zwischendecke. Die letzten Mieter gingen 1967. Heute wird es für Hochzeiten und Konferenzen vermietet, hinein kommt man also nur manchmal. Das Beste, die Bilder an der Fassade, ist Tag und Nacht von außen zu sehen.
+
+🎁 Bonus: Hier soll auch ein Gespenst wohnen, die Hofdame Ovka, die nach Mitternacht mit einem brennenden Hund spazieren geht. Und 1993 kam der amerikanische Architekt Frank Gehry in dieses Palais und zeigte Prag zum ersten Mal einen Entwurf. Er sah aus wie ein Haus, das tanzt.`,
+    },
+  },
+  {
+    name: 'Stromovka Well House',
+    slug: 'studnicni-domek-stromovka',
+    localizedNames: { cz: 'Studniční domek ve Stromovce', zh: '斯特罗莫夫卡泉水小屋', de: 'Brunnenhaus in der Stromovka' },
+    labels: ['fountain', 'classicism', 'hidden-gem'],
+    coordinates: { lat: 50.10491233883296, lng: 14.408384658601335 },
+    district: 'Praha 7',
+    quarter: 'Bubeneč',
+    rarity: 'rare',
+    description: {
+      en: `At the foot of a slope in Stromovka stands a yellow Roman temple about the size of a garden shed. No god lives in it. It was built for a puddle, or, to be more polite, for a spring. Water in Prague has rarely been given such a smart front door, and it did not even have to pay rent.
+
+There was once a spring up on the hill, near the church, which the villagers of Bubeneč called the Blessed Spring. In 1585 Emperor Rudolf II had a wall built around his enlarged game park, and the spring disappeared. The water did not take it personally. It probably just came out lower down, on the emperor's side of the wall.
+
+Two hundred years later Count Rottenhan, the highest official in Bohemia, rented this part of the park and began turning it into an English garden where anyone could walk. In 1802 he had this little house put over the spring, with a stepped stone roof and a Latin plaque above the door. The line is by the Roman poet Horace: happy is he to whom God, with a sparing hand, has given just as much as is enough. The gardens have changed since then, but the house still stands. Please don't test the water, though. It is not fit to drink.
+
+🎁 Bonus: the spring has taken the poem very seriously. When the city had it examined, the water at the bottom was only a few centimetres deep. The stonemason was sparing too: he ran some of the Latin words together without a gap.`,
+      cz: `Pod svahem ve Stromovce stojí žlutý římský chrámek velký asi jako zahradní kůlna. Žádný bůh v něm nebydlí. Postavili ho pro louži, nebo slušněji řečeno pro studánku. Málokterá voda v Praze dostala tak elegantní vchod, a ještě k tomu nemusela platit nájem.
+
+Kdysi býval pramen nahoře na kopci u kostela a lidé z Bubenče mu říkali Svěcená studánka neboli Světička. Roku 1585 dal císař Rudolf II. obehnat zvětšenou oboru zdí a studánka zmizela. Voda si to nebrala osobně. Nejspíš prostě vyvěrá o kus níž, na císařově straně zdi.
+
+O dvě stě let později si tuhle část obory pronajal nejvyšší purkrabí hrabě Rottenhan a začal z ní dělat anglický park, kam mohl na procházku každý. Roku 1802 dal nad pramenem postavit tenhle domek s kamennou stupňovitou střechou a latinskou deskou nad vchodem. Verš je od římského básníka Horatia: šťasten je ten, komu Bůh střídmě dal právě tolik, kolik je třeba. Park se od té doby změnil, ale domek stojí dál. Vodu ale prosím nezkoušejte, pitná není.
+
+🎁 Bonus: studánka vzala tu báseň velmi vážně. Když ji město nechalo prozkoumat, bylo na dně jen pár centimetrů vody. Střídmý byl i kameník: některá latinská slova vytesal dohromady bez mezery.`,
+      zh: `斯特罗莫夫卡的一处山坡脚下，立着一座黄色的罗马小神庙，个头跟花园里的工具棚差不多。里面没有住神。它是给一汪水坑盖的，说得客气一点，是给一眼泉水盖的。在布拉格，很少有水能住上门面这么体面的房子，还不用交房租。
+
+从前，山坡上的教堂旁边有一眼泉，布贝内奇的村民管它叫“圣泉”。1585年，皇帝鲁道夫二世扩建猎苑，砌起一圈围墙，那眼泉就不见了。泉水倒没往心里去，很可能只是换到坡下，从皇帝那一侧的墙里冒了出来。
+
+两百年后，波希米亚的最高官员罗滕汉伯爵租下了猎苑的这一角，动手把它改成一座谁都能进来散步的英式花园。1802年，他让人在泉水上盖了这座小屋，屋顶是一级一级的石台阶，门上嵌着一块拉丁文石牌。上面是罗马诗人贺拉斯的诗句：神用节俭的手，给了他刚好够用的东西，这样的人是有福的。后来花园变了样，小屋却一直留到今天。不过，水请不要尝，它不能喝。
+
+🎁 彩蛋：这眼泉把那句诗听进去了。市里派人来勘查的时候，井底的水只有几厘米深。刻字的石匠也很节俭：有几个拉丁文单词，他直接连在一起刻，中间的空格都省了。`,
+      de: `Am Fuß eines Hangs in der Stromovka steht ein gelber römischer Tempel, ungefähr so groß wie ein Gartenschuppen. Ein Gott wohnt nicht darin. Gebaut wurde er für eine Pfütze oder, höflicher gesagt, für eine Quelle. Selten hat Wasser in Prag eine so elegante Haustür bekommen, und Miete musste es auch nicht zahlen.
+
+Früher gab es oben auf dem Hügel bei der Kirche eine Quelle, die die Leute von Bubeneč die Geweihte Quelle nannten. 1585 ließ Kaiser Rudolf II. seinen vergrößerten Tiergarten mit einer Mauer umgeben, und die Quelle verschwand. Das Wasser nahm es nicht persönlich. Wahrscheinlich kam es einfach weiter unten wieder heraus, auf der Seite des Kaisers.
+
+Zweihundert Jahre später pachtete Graf Rottenhan, der höchste Beamte Böhmens, diesen Teil des Parks und begann, daraus einen englischen Garten zu machen, in dem jeder spazieren gehen durfte. 1802 ließ er dieses Häuschen über die Quelle setzen, mit einem gestuften Steindach und einer lateinischen Tafel über der Tür. Der Vers stammt vom römischen Dichter Horaz: Wohl dem, dem Gott mit sparsamer Hand gerade so viel gegeben hat, wie genug ist. Der Park hat sich seitdem verändert, das Häuschen steht noch. Das Wasser bitte trotzdem nicht probieren, trinkbar ist es nicht.
+
+🎁 Bonus: Die Quelle hat das Gedicht sehr ernst genommen. Als die Stadt sie untersuchen ließ, stand das Wasser am Boden nur ein paar Zentimeter hoch. Sparsam war auch der Steinmetz: Einige lateinische Wörter meißelte er ohne Lücke aneinander.`,
+    },
+  },
+  {
+    name: 'Orthodox Church of St. Ludmila',
+    slug: 'pravoslavny-chram-svate-ludmily',
+    localizedNames: { cz: 'Pravoslavný chrám svaté Ludmily', zh: '圣鲁德米拉东正教堂', de: 'Orthodoxe Kirche der heiligen Ludmila' },
+    labels: ['church', 'hidden-gem'],
+    coordinates: { lat: 50.10501037378153, lng: 14.406681709826257 },
+    district: 'Praha 6',
+    quarter: 'Bubeneč',
+    rarity: 'rare',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Chr%C3%A1m_svat%C3%A9_Ludmily_(Praha)',
+    description: {
+      en: `Churches usually begin with a saint, a miracle or at least a rich widow. This one began with farm machinery. The round building under the domes was put up in the 1970s as a showroom for the Soviet trade mission, and the first things people came here to admire were made of steel and had engines.
+
+The pavilion was built between 1972 and 1975 to a design by Vladimír Mošna, Boris Rákosník and Vratislav Růžička. They gave it a drum-shaped hall with a hanging roof, aluminium strips and blue tiles in two shades. After 1989 there was no more call for Soviet machines. The building sold aquarium supplies for a time, and it was also a car showroom.
+
+In 2012 it changed jobs once more. The Russian Orthodox Church turned the round hall into a church, and domes and a bell tower grew on the outside. It was consecrated on 29 December that year. The patron is a local: St Ludmila, the grandmother of St Wenceslas, who was murdered in 921. The Eastern and Western Churches only parted ways more than a century later, so both of them count her as their own.
+
+🎁 Bonus: the trade mission's pavilion also had a small cinema in the basement, with a spiral staircase and exactly 67 seats. And before the pavilion there was a concrete lady here, a sculpture called Seated Woman. In 1972 the builders arrived, and she had to get up and go.`,
+      cz: `Kostely obvykle začínají světcem, zázrakem nebo aspoň bohatou vdovou. Tenhle začal zemědělskými stroji. Kulatá stavba pod kupolemi vznikla v sedmdesátých letech jako výstavní síň sovětského obchodního zastupitelství a první věci, které sem lidé chodili obdivovat, byly z oceli a měly motor.
+
+Pavilon vyrostl v letech 1972 až 1975 podle návrhu Vladimíra Mošny, Borise Rákosníka a Vratislava Růžičky. Dostal válcovitý sál se zavěšenou střechou, hliníkové lamely a modrý obklad ve dvou odstínech. Po roce 1989 už o sovětské stroje nikdo nestál. V budově se nějaký čas prodávaly potřeby pro akvaristy a fungoval tu i autosalon.
+
+V roce 2012 změnila zaměstnání ještě jednou. Ruská pravoslavná církev udělala z kulatého sálu chrám a zvenku přibyly kupole a zvonice. Vysvěcen byl 29. prosince téhož roku. Patronka je místní: svatá Ludmila, babička svatého Václava, zavražděná roku 921. Východní a západní církev se rozešly až o víc než sto let později, takže ji za svou považují obě.
+
+🎁 Bonus: v suterénu pavilonu bylo i malé kino s točitým schodištěm a přesně 67 sedadly. A ještě před pavilonem tu bývala betonová dáma, plastika jménem Sedící žena. Roku 1972 přišli stavbaři a ona musela vstát a jít.`,
+      zh: `教堂的来历，一般是一位圣人、一个奇迹，至少也得有一位有钱的寡妇。这一座的来历是农业机械。圆顶下面这座圆形建筑，是1970年代给苏联贸易代表处盖的展厅。最早来这里参观的人，欣赏的都是钢铁做的、带发动机的东西。
+
+展厅建于1972到1975年，设计者是弗拉基米尔·莫什纳、鲍里斯·拉科斯尼克和弗拉季斯拉夫·鲁日奇卡。他们设计了一个圆筒形的大厅，屋顶是悬挂式的，外墙用了铝条和深浅两种蓝色的瓷砖。1989年以后，苏联机器没人要看了。这里卖过一阵子水族用品，也当过汽车展厅。
+
+2012年，它又换了一次工作。俄罗斯东正教会把圆形大厅改成了教堂，外面也长出了圆顶和钟楼，当年12月29日举行了祝圣礼。主保圣人倒是本地人：圣鲁德米拉，圣瓦茨拉夫的奶奶，921年遇害。东西方教会要再过一百多年才分家，所以两边都把她算作自己人。
+
+🎁 彩蛋：当年的展厅地下还有一间小电影院，配了一道旋转楼梯，不多不少67个座位。而在展厅之前，这里还有过一位水泥女士，是一座名叫《坐着的女人》的雕塑。1972年施工队来了，她只好站起来走人。`,
+      de: `Kirchen beginnen meist mit einem Heiligen, einem Wunder oder wenigstens einer reichen Witwe. Diese hier begann mit Landmaschinen. Der Rundbau unter den Kuppeln entstand in den 1970er Jahren als Ausstellungshalle der sowjetischen Handelsvertretung, und das Erste, was man hier bewundern kam, war aus Stahl und hatte einen Motor.
+
+Der Pavillon wurde von 1972 bis 1975 nach einem Entwurf von Vladimír Mošna, Boris Rákosník und Vratislav Růžička gebaut. Er bekam einen trommelförmigen Saal mit Hängedach, Lamellen aus Aluminium und blaue Fliesen in zwei Tönen. Nach 1989 wollte niemand mehr sowjetische Maschinen sehen. Eine Zeit lang gab es hier Aquarienbedarf zu kaufen, und auch ein Autohaus war das Gebäude einmal.
+
+2012 wechselte es noch einmal den Beruf. Die russisch-orthodoxe Kirche machte aus dem runden Saal ein Gotteshaus, und außen kamen Kuppeln und ein Glockenturm dazu. Geweiht wurde es am 29. Dezember desselben Jahres. Die Patronin ist von hier: die heilige Ludmila, Großmutter des heiligen Wenzel, ermordet im Jahr 921. Ost- und Westkirche trennten sich erst über hundert Jahre später, deshalb zählen beide sie zu den Ihren.
+
+🎁 Bonus: Im Keller des Pavillons gab es auch ein kleines Kino mit Wendeltreppe und genau 67 Plätzen. Und noch vor dem Pavillon war hier eine Dame aus Beton zu Hause, eine Plastik namens Sitzende Frau. 1972 kamen die Bauarbeiter, und sie musste aufstehen und gehen.`,
+    },
+  },
+  {
+    name: 'Bubeneč Business Academy',
+    slug: 'obchodni-akademie-bubenec',
+    localizedNames: { cz: 'Obchodní akademie Bubeneč', zh: '布贝内奇商业学校', de: 'Handelsakademie Bubeneč' },
+    labels: ['academy', 'municipal', 'historicism', 'art-nouveau'],
+    coordinates: { lat: 50.10440804143416, lng: 14.408143239222357 },
+    district: 'Praha 6',
+    quarter: 'Bubeneč',
+    rarity: 'common',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Radnice_a_%C5%A1kola_v_Buben%C4%8Di',
+    description: {
+      en: `In 1904 the village of Bubeneč was promoted to a town. A town needs a town hall, so a splendid one was opened a year later, with a turret, gables and a bay window. The town then lasted eighteen years. In 1922 Prague swallowed it, and Bubeneč was left with a town hall and no town.
+
+The building went up under Mayor Raimond Kubík, who held the office from 1886 to 1912 and owned a paper mill as well, so the clerks can hardly have run short. The plans were signed by the builder Václav Ort. In 1909 he added a school next door in matching style, and later the two houses were joined inside. The result is a cheerful mixture: gables borrowed from the Renaissance, a Baroque lantern on the tower and Art Nouveau stucco wherever there was room left.
+
+Children had lessons here until 1973, when a business school moved in from Dejvice, and it is still here. Look for the figures on the outside: Bohemia and Moravia with their coats of arms guard the town hall door, and a woman's head in a wreath of flowers watches over the school's. On the south side there is a girl with a hammer.
+
+🎁 Bonus: the first school on this spot was a cottage by the church, bought at auction in the 1790s. It had two rooms, a small yard and an alcove with a bread oven. No later school in Bubeneč has offered pupils anything as good as that oven.`,
+      cz: `Roku 1904 byla vesnice Bubeneč povýšena na město. Město potřebuje radnici, a tak se o rok později otevřela jedna velmi honosná, s věžičkou, štíty a arkýřem. Město pak vydrželo osmnáct let. V roce 1922 ho spolkla Praha a Bubenči zůstala radnice bez města.
+
+Stavělo se za starosty Raimonda Kubíka, který úřadoval v letech 1886 až 1912 a kromě toho vlastnil papírnu, takže papír na radnici asi nedocházel. Plány podepsal stavitel Václav Ort. Roku 1909 k radnici přistavěl ve stejném duchu školu a později se oba domy uvnitř propojily. Vznikla veselá směs: štíty vypůjčené z renesance, na věži barokní lucerna a secesní štuky všude, kde ještě zbylo místo.
+
+Děti se tu učily do roku 1973. Tehdy se sem z Dejvic přistěhovala obchodní akademie a je tu dodnes. Všimněte si postav na fasádě: dveře radnice hlídají Čechy a Morava se svými erby, na vchod do školy dohlíží ženská hlava v květinovém věnci. A na jižní straně je dívka s kladivem.
+
+🎁 Bonus: první školou na tomhle místě byla chalupa u kostela, koupená v devadesátých letech 18. století v dražbě. Měla dvě světnice, dvorek a přístěnek s chlebovou pecí. Nic tak dobrého jako tu pec už žádná další bubenečská škola žákům nenabídla.`,
+      zh: `1904年，布贝内奇村升格成了市。既然是市，就得有市政厅。第二年，一座气派的市政厅开张了，小塔楼、山墙、凸窗，样样都有。可这个市只当了十八年。1922年，布拉格把它一口吞了下去，布贝内奇剩下一座市政厅，市却没了。
+
+盖楼时的市长叫雷蒙德·库比克，从1886年一直干到1912年，自己还开着一家造纸厂，市政厅的办事员大概从来不愁没纸用。图纸上签的是建筑商瓦茨拉夫·奥尔特的名字。1909年，他又在隔壁照着差不多的样子加盖了一所学校，后来两栋楼里面也打通了。成品是一锅热闹的大杂烩：山墙是从文艺复兴借来的，塔顶是巴洛克的，剩下有空的地方，全贴上了新艺术风格的灰泥花饰。
+
+孩子们在这里上课上到1973年，那一年一所商业学校从代伊维采搬进来，一直待到今天。经过时可以找找墙上的人物：市政厅大门由波希米亚和摩拉维亚拿着各自的纹章把守，学校大门上则有一个戴花环的女子头像盯着进出的人。南墙上，还有一个拿锤子的姑娘。
+
+🎁 彩蛋：这个位置上的第一所学校，是教堂边的一间农舍，1790年代从拍卖会上买来的。里面有两间屋子、一个小院子，还有一个带面包炉的小隔间。后来布贝内奇的学校越盖越大，却再也没有哪一所给学生配过面包炉。`,
+      de: `1904 wurde das Dorf Bubeneč zur Stadt erhoben. Eine Stadt braucht ein Rathaus, also öffnete ein Jahr später ein prächtiges, mit Türmchen, Giebeln und Erker. Die Stadt hielt danach noch achtzehn Jahre. 1922 wurde sie von Prag geschluckt, und Bubeneč hatte ein Rathaus, aber keine Stadt mehr.
+
+Gebaut wurde unter Bürgermeister Raimond Kubík, der von 1886 bis 1912 im Amt war und nebenbei eine Papierfabrik besaß, an Papier wird es den Beamten also kaum gefehlt haben. Die Pläne unterschrieb der Baumeister Václav Ort. 1909 setzte er im gleichen Geist eine Schule daneben, und später wurden beide Häuser innen verbunden. Heraus kam eine fröhliche Mischung: Giebel aus der Renaissance geliehen, eine barocke Laterne auf dem Turm und Jugendstilstuck überall, wo noch Platz war.
+
+Kinder lernten hier bis 1973. Dann zog aus Dejvice eine Handelsakademie ein, und die ist bis heute da. Achten Sie auf die Figuren an der Fassade: Böhmen und Mähren bewachen mit ihren Wappen die Rathaustür, über den Schuleingang wacht ein Frauenkopf im Blumenkranz. Und an der Südseite gibt es ein Mädchen mit Hammer.
+
+🎁 Bonus: Die erste Schule an dieser Stelle war ein Häuschen neben der Kirche, in den 1790er Jahren bei einer Versteigerung gekauft. Es hatte zwei Stuben, einen kleinen Hof und eine Kammer mit Brotbackofen. So etwas Gutes wie diesen Ofen hat keine spätere Schule in Bubeneč ihren Schülern geboten.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

@@ -42580,10 +42580,10 @@ export const historyEvents = [
       "de": "Joseph liegt im Sterben und nimmt seine Erlasse einen nach dem anderen zurück. Prag wird sich nicht einig, was es fühlen soll."
     },
     "summary": {
-      "en": "In 1788 Joseph went to war against the Turks, because his ally Russia had. He led the army himself, and it fell ill faster than it could fight.\n\nThe best-known battle of that war was fought without the enemy. One September night near Karánsebes, so the story goes, hussars bought a barrel of schnapps and would not share it with the infantry. A shot was fired, and somebody shouted \"Turks!\" The officers yelled \"Halt!\", and soldiers who [[link:please-complain-in-german-1785]]knew no German[[/link]] heard \"Allah!\" The army fired on itself, and the emperor got lost in the dark. The details were written down much later. Some count ten thousand dead, others a few hundred missing, most of whom turned up again. [[b]]The Turks arrived two days afterwards.[[/b]]\n\nHe came home coughing, and was put on goat's milk. In 1789 the Netherlands rose against him and Hungary was close to it. In Paris, where his sister Marie Antoinette was queen, the crowd stormed the Bastille. For ten years he had tried to change everything from above. There they were starting from below.\n\nHe had one great decree left. From 1 November 1789 labour on the lord's fields was to be replaced by a payment in money. In the village of Milčice the mayor Vavák wrote:\n\n[[quote:0]]\n\nThe lords had no masses said. The chancellor, Count Chotek, resigned rather than sign the new tax. On 11 February 1790 sixty Bohemian nobles petitioned for the old order.\n\nBy then Joseph was taking things back himself. He cancelled nearly all his decrees for Hungary and kept only toleration and the peasants' relief. In Prague prayers were ordered for him, and [[link:the-count-builds-a-theatre-1783]]the theatre[[/link]] was closed.\n\n[[quote:1]]\n\nHe died on 20 February, at forty-eight. In Vienna a rhyme had already gone round:\n\n[[quote:2]]\n\nPrague did not agree on it either. The nobles breathed again, and by March they were sitting in the diet, asking for everything back. The townspeople had cheered his first decrees, but they had not forgotten [[link:even-the-coffins-1784]]the coffins[[/link]], nor that he had forbidden the bakers to give away Christmas rolls. The peasants were afraid, and with reason: in May the labour came back. Some said that the emperor was not dead at all and would return.\n\nHe is supposed to have asked for an epitaph: here lies a prince who, with the best of intentions, never carried through a single plan.\n\nPrague still has [[link:whats-your-number-1770]]numbers on its houses[[/link]] and is still [[link:four-towns-one-city-1784]]one city[[/link]]. The general hospital he had ordered opened that same year. Protestants [[link:pray-but-no-bells-1781]]went on praying[[/link]], and in 1850 the Jewish Town was named after him: Josefov.\n\nOne plan really did fail: that everyone should write in German. In July 1789, when he was already ill, a man in Prague named [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] started a newspaper of his own. [[b]]It was in Czech.[[/b]]",
-      "cz": "Roku 1788 táhl Josef proti Turkům, protože táhlo spojenecké Rusko. Vojsko vedl sám a to stonalo rychleji, než stačilo bojovat.\n\nNejznámější bitva té války se obešla bez nepřítele. Jedné zářijové noci u Karánsebeše prý husaři koupili sud kořalky a nechtěli se rozdělit s pěchotou. Padl výstřel a někdo zařval: „Turci!“ Důstojníci křičeli „Halt!“ a vojáci, kteří [[link:please-complain-in-german-1785]]německy neuměli[[/link]], slyšeli „Alláh!“ Armáda střílela sama do sebe a císař se ve tmě ztratil. Podrobnosti někdo sepsal až mnohem později. Jedni počítají deset tisíc mrtvých, druzí pár set pohřešovaných, z nichž se většina zase našla. [[b]]Turci dorazili o dva dny později.[[/b]]\n\nDomů se vrátil s kašlem a léčili ho kozím mlékem. Roku 1789 proti němu povstalo Nizozemí a Uhry k tomu neměly daleko. V Paříži, kde byla královnou jeho sestra Marie Antoinetta, vzal dav útokem Bastilu. On se deset let snažil všechno změnit shora. Tam to vzali zdola.\n\nZbývalo mu jedno velké nařízení. Od 1. listopadu 1789 měla robotu nahradit platba v penězích. V Milčicích si rychtář Vavák zapsal:\n\n[[quote:0]]\n\nPáni mše sloužit nedali. Kancléř hrabě Chotek raději odstoupil, než by novou daň podepsal. 11. února 1790 požádalo šedesát českých šlechticů o návrat starých pořádků.\n\nTo už bral Josef věci zpátky sám. Zrušil skoro všechna svá nařízení pro Uhry a nechal jen toleranci a úlevy sedlákům. V Praze se za něj konaly nařízené modlitby a [[link:the-count-builds-a-theatre-1783]]divadlo[[/link]] zavřeli.\n\n[[quote:1]]\n\nZemřel 20. února, bylo mu osmačtyřicet. Po Vídni už kolovala říkanka:\n\n[[quote:2]]\n\nAni Praha se na tom neshodla. Šlechta si oddechla a v březnu už seděla na sněmu a chtěla všechno zpátky. Měšťané jeho prvním nařízením tleskali, jenže nezapomněli na [[link:even-the-coffins-1784]]rakve[[/link]] ani na to, že pekařům zakázal rozdávat o Vánocích housky. Sedláci se báli, a právem: v květnu se robota vrátila. Někteří říkali, že císař vůbec neumřel a že se vrátí.\n\nPrý si přál náhrobní nápis: zde leží panovník, který při nejlepší vůli neprosadil jediný svůj plán.\n\nPraha má dodnes [[link:whats-your-number-1770]]na domech čísla[[/link]] a dodnes je [[link:four-towns-one-city-1784]]jedním městem[[/link]]. Všeobecná nemocnice, kterou nařídil, otevřela ještě téhož roku. Protestanti [[link:pray-but-no-bells-1781]]se modlili dál[[/link]] a Židovské Město dostalo roku 1850 jméno po něm: Josefov.\n\nJeden plán mu opravdu nevyšel: aby všichni psali německy. V červenci 1789, když už byl nemocný, začal v Praze jistý [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] vydávat vlastní noviny. [[b]]České.[[/b]]",
-      "zh": "1788年，约瑟夫去打土耳其人，因为盟友俄国已经打起来了。他亲自带兵，可士兵病倒得比打仗还快。\n\n这场战争里最出名的一仗，敌人没有到场。据说9月的一个夜里，在卡兰塞贝什附近，骠骑兵买到一桶烈酒，不肯分给步兵。有人开了枪，有人大喊“土耳其人来了！”军官喊“Halt！”（站住），[[link:please-complain-in-german-1785]]不懂德语[[/link]]的士兵听成了“安拉！”军队自己打起了自己，皇帝也在黑夜里走丢了。这些细节是很久以后才写下来的。有人说死了一万人，也有人说只失踪了几百个，大多后来又回来了。[[b]]土耳其人两天后才到。[[/b]]\n\n他咳着嗽回了家，医生让他喝羊奶。1789年，尼德兰起来反他，匈牙利也快了。在巴黎，他的妹妹玛丽·安托瓦内特正当着王后，人群攻占了巴士底狱。十年来，他想从上面把一切都改掉；那边是从下面动手的。\n\n他还有最后一道大诏令：1789年11月1日起，农民不用再给领主干活，改成交钱。米尔奇采村的村长瓦瓦克写道：\n\n[[quote:0]]\n\n老爷们可没有去做弥撒。首相霍泰克伯爵宁可辞职，也不肯在新税法上签字。1790年2月11日，六十位波希米亚贵族联名上书，要求恢复旧制度。\n\n这时约瑟夫自己也在往回收了。给匈牙利的诏令几乎全部作废，只留下宗教宽容和对农民的好处。布拉格奉命为他祈祷，[[link:the-count-builds-a-theatre-1783]]剧院[[/link]]也关了门。\n\n[[quote:1]]\n\n2月20日，他去世了，四十八岁。维也纳早已传开一首顺口溜：\n\n[[quote:2]]\n\n布拉格人的心情也不一样。贵族松了口气，3月就坐进议会，要把一切都讨回来。市民当初为他最早的诏令叫过好，可也没忘记[[link:even-the-coffins-1784]]棺材那件事[[/link]]，还有他连面包师圣诞节送顾客小面包都不许。农民害怕了，他们怕得有道理：5月，劳役又回来了。有人说，皇帝根本没死，他还会回来。\n\n据说他想要这样一句墓志铭：这里躺着一位君主，他用心再好，也没有办成一件事。\n\n可是布拉格的[[link:whats-your-number-1770]]房子至今有门牌号[[/link]]，四座城至今还是[[link:four-towns-one-city-1784]]一座城[[/link]]。他下令办的总医院，当年就开了门。新教徒[[link:pray-but-no-bells-1781]]照样祷告[[/link]]。1850年，犹太城改用他的名字，叫约瑟夫城。\n\n有一件事，他倒是真的没办成：让所有人都写德语。1789年7月，他已经病了，布拉格有个叫[[link:the-shed-on-the-horse-market-1786]]克拉梅留斯[[/link]]的人办起了一份自己的报纸。[[b]]是捷克语的。[[/b]]",
-      "de": "1788 zog Joseph gegen die Türken, weil das verbündete Russland es tat. Er führte das Heer selbst, und es wurde schneller krank, als es kämpfen konnte.\n\nDie bekannteste Schlacht dieses Krieges kam ohne den Feind aus. In einer Septembernacht bei Karánsebes, so erzählt man, kauften Husaren ein Fass Schnaps und wollten es nicht mit der Infanterie teilen. Ein Schuss fiel, und jemand schrie: „Türken!“ Die Offiziere brüllten „Halt!“, und Soldaten, die [[link:please-complain-in-german-1785]]kein Deutsch konnten[[/link]], hörten „Allah!“ Das Heer schoss auf sich selbst, und der Kaiser verirrte sich im Dunkeln. Die Einzelheiten wurden erst viel später aufgeschrieben. Die einen zählen zehntausend Tote, die anderen ein paar hundert Vermisste, von denen die meisten wieder auftauchten. [[b]]Die Türken kamen zwei Tage danach.[[/b]]\n\nEr kam hustend nach Hause und bekam Ziegenmilch verordnet. 1789 erhoben sich die Niederlande gegen ihn, und Ungarn war nahe daran. In Paris, wo seine Schwester Marie Antoinette Königin war, stürmte die Menge die Bastille. Zehn Jahre lang hatte er alles von oben ändern wollen. Dort fing man unten an.\n\nEinen großen Erlass hatte er noch. Vom 1. November 1789 an sollte eine Zahlung in Geld die Fronarbeit ersetzen. Im Dorf Milčice schrieb der Richter Vavák:\n\n[[quote:0]]\n\nDie Herren ließen keine Messen lesen. Der Kanzler, Graf Chotek, trat lieber zurück, als die neue Steuer zu unterschreiben. Am 11. Februar 1790 baten sechzig böhmische Adlige um die alte Ordnung.\n\nDa nahm Joseph schon selbst zurück. Fast alle Erlasse für Ungarn hob er auf und behielt nur die Toleranz und die Erleichterungen für die Bauern. In Prag wurden Betstunden für ihn angeordnet, und [[link:the-count-builds-a-theatre-1783]]das Theater[[/link]] blieb geschlossen.\n\n[[quote:1]]\n\nEr starb am 20. Februar, mit achtundvierzig Jahren. In Wien war längst ein Reim im Umlauf:\n\n[[quote:2]]\n\nAuch Prag war sich nicht einig. Der Adel atmete auf, saß im März schon im Landtag und wollte alles zurück. Die Bürger hatten seinen ersten Erlassen zugejubelt, aber sie hatten [[link:even-the-coffins-1784]]die Särge[[/link]] nicht vergessen, und auch nicht, dass er den Bäckern verboten hatte, zu Weihnachten Semmeln zu verschenken. Die Bauern hatten Angst, und das zu Recht: Im Mai kam die Fronarbeit wieder. Manche sagten, der Kaiser sei gar nicht tot und werde zurückkehren.\n\nEr soll sich eine Grabinschrift gewünscht haben: Hier liegt ein Fürst, der trotz der besten Meinung keinen seiner Pläne durchsetzen konnte.\n\nPrag hat bis heute [[link:whats-your-number-1770]]Nummern an den Häusern[[/link]] und ist bis heute [[link:four-towns-one-city-1784]]eine einzige Stadt[[/link]]. Das Allgemeine Krankenhaus, das er befohlen hatte, öffnete noch im selben Jahr. Die Protestanten [[link:pray-but-no-bells-1781]]beteten weiter[[/link]], und die Judenstadt bekam 1850 seinen Namen: Josefov, Josefstadt.\n\nEin Plan ist ihm wirklich misslungen: dass alle deutsch schreiben. Im Juli 1789, als er schon krank war, gründete in Prag ein gewisser [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] seine eigene Zeitung. [[b]]Sie war tschechisch.[[/b]]"
+      "en": "In 1788 Joseph went to war against the Turks, because his ally Russia had. He led the army himself, and it fell ill faster than it could fight.\n\nThe best-known battle of that war was fought without the enemy. One September night near Karánsebes, so the story goes, hussars bought a barrel of schnapps and would not share it with the infantry. A shot was fired, and somebody shouted \"Turks!\" The officers yelled \"Halt!\", and soldiers who [[link:please-complain-in-german-1785]]knew no German[[/link]] heard \"Allah!\" The army fired on itself, and the emperor got lost in the dark. The details were written down much later. Some count ten thousand dead, others a few hundred missing, most of whom turned up again. [[b]]The Turks arrived two days afterwards.[[/b]]\n\nHe came home coughing, and was put on goat's milk. In 1789 the Netherlands rose against him and Hungary was close to it. In Paris, where his sister Marie Antoinette was queen, the crowd stormed the Bastille. For ten years he had tried to change everything from above. There they were starting from below.\n\nHe had one great decree left. From 1 November 1789 labour on the lord's fields was to be replaced by a payment in money. In the village of Milčice the mayor Vavák wrote:\n\n[[quote:0]]\n\nThe lords had no masses said. The chancellor, Count Chotek, resigned rather than sign the new tax. On 11 February 1790 sixty Bohemian nobles petitioned for the old order.\n\nBy then Joseph was taking things back himself. He cancelled nearly all his decrees for Hungary and kept only toleration and the peasants' relief. In Prague prayers were ordered for him, and [[link:the-count-builds-a-theatre-1783]]the theatre[[/link]] was closed.\n\n[[quote:1]]\n\nHe died on 20 February, at forty-eight. In Vienna a rhyme had already gone round:\n\n[[quote:2]]\n\nPrague did not agree on it either. The nobles breathed again, and by March they were sitting in the diet, asking for everything back. The townspeople had cheered his first decrees, but they had not forgotten [[link:even-the-coffins-1784]]the coffins[[/link]], nor that he had forbidden the bakers to give away Christmas rolls. The peasants were afraid, and with reason: in May the labour came back. Some said that the emperor was not dead at all and would return.\n\nHe is supposed to have asked for an epitaph: here lies a prince who, with the best of intentions, never carried through a single plan.\n\nPrague still has [[link:whats-your-number-1770]]numbers on its houses[[/link]] and is still [[link:four-towns-one-city-1784]]one city[[/link]]. The general hospital he had ordered opened that same year. Protestants [[link:pray-but-no-bells-1781]]went on praying[[/link]].\n\nThe Jews remembered him too. His mother had once [[link:ten-thousand-neighbours-1744]]driven them out of Prague[[/link]]. He took the yellow badge off their clothes, opened more trades to them and sent their children to school. It was no pure kindness: he wanted useful subjects, and the number of families allowed to marry stayed as it was. But when the Jewish Town became part of Prague in 1850 and needed a new name, it was given his, in gratitude: Josefov.\n\nOne plan really did fail: that everyone should write in German. In July 1789, when he was already ill, a man in Prague named [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] started a newspaper of his own. [[b]]It was in Czech.[[/b]]",
+      "cz": "Roku 1788 táhl Josef proti Turkům, protože táhlo spojenecké Rusko. Vojsko vedl sám a to stonalo rychleji, než stačilo bojovat.\n\nNejznámější bitva té války se obešla bez nepřítele. Jedné zářijové noci u Karánsebeše prý husaři koupili sud kořalky a nechtěli se rozdělit s pěchotou. Padl výstřel a někdo zařval: „Turci!“ Důstojníci křičeli „Halt!“ a vojáci, kteří [[link:please-complain-in-german-1785]]německy neuměli[[/link]], slyšeli „Alláh!“ Armáda střílela sama do sebe a císař se ve tmě ztratil. Podrobnosti někdo sepsal až mnohem později. Jedni počítají deset tisíc mrtvých, druzí pár set pohřešovaných, z nichž se většina zase našla. [[b]]Turci dorazili o dva dny později.[[/b]]\n\nDomů se vrátil s kašlem a léčili ho kozím mlékem. Roku 1789 proti němu povstalo Nizozemí a Uhry k tomu neměly daleko. V Paříži, kde byla královnou jeho sestra Marie Antoinetta, vzal dav útokem Bastilu. On se deset let snažil všechno změnit shora. Tam to vzali zdola.\n\nZbývalo mu jedno velké nařízení. Od 1. listopadu 1789 měla robotu nahradit platba v penězích. V Milčicích si rychtář Vavák zapsal:\n\n[[quote:0]]\n\nPáni mše sloužit nedali. Kancléř hrabě Chotek raději odstoupil, než by novou daň podepsal. 11. února 1790 požádalo šedesát českých šlechticů o návrat starých pořádků.\n\nTo už bral Josef věci zpátky sám. Zrušil skoro všechna svá nařízení pro Uhry a nechal jen toleranci a úlevy sedlákům. V Praze se za něj konaly nařízené modlitby a [[link:the-count-builds-a-theatre-1783]]divadlo[[/link]] zavřeli.\n\n[[quote:1]]\n\nZemřel 20. února, bylo mu osmačtyřicet. Po Vídni už kolovala říkanka:\n\n[[quote:2]]\n\nAni Praha se na tom neshodla. Šlechta si oddechla a v březnu už seděla na sněmu a chtěla všechno zpátky. Měšťané jeho prvním nařízením tleskali, jenže nezapomněli na [[link:even-the-coffins-1784]]rakve[[/link]] ani na to, že pekařům zakázal rozdávat o Vánocích housky. Sedláci se báli, a právem: v květnu se robota vrátila. Někteří říkali, že císař vůbec neumřel a že se vrátí.\n\nPrý si přál náhrobní nápis: zde leží panovník, který při nejlepší vůli neprosadil jediný svůj plán.\n\nPraha má dodnes [[link:whats-your-number-1770]]na domech čísla[[/link]] a dodnes je [[link:four-towns-one-city-1784]]jedním městem[[/link]]. Všeobecná nemocnice, kterou nařídil, otevřela ještě téhož roku. Protestanti [[link:pray-but-no-bells-1781]]se modlili dál[[/link]].\n\nNezapomněli na něj ani Židé. Jeho matka je kdysi [[link:ten-thousand-neighbours-1744]]vyhnala z Prahy[[/link]]. On jim sundal z šatů žluté znamení, otevřel jim víc živností a poslal jejich děti do školy. Čistá laskavost to nebyla: chtěl užitečné poddané a počet rodin, které směly vzniknout, nechal, jak byl. Když se ale Židovské Město roku 1850 stalo součástí Prahy a potřebovalo nové jméno, dostalo z vděčnosti to jeho: Josefov.\n\nJeden plán mu opravdu nevyšel: aby všichni psali německy. V červenci 1789, když už byl nemocný, začal v Praze jistý [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] vydávat vlastní noviny. [[b]]České.[[/b]]",
+      "zh": "1788年，约瑟夫去打土耳其人，因为盟友俄国已经打起来了。他亲自带兵，可士兵病倒得比打仗还快。\n\n这场战争里最出名的一仗，敌人没有到场。据说9月的一个夜里，在卡兰塞贝什附近，骠骑兵买到一桶烈酒，不肯分给步兵。有人开了枪，有人大喊“土耳其人来了！”军官喊“Halt！”（站住），[[link:please-complain-in-german-1785]]不懂德语[[/link]]的士兵听成了“安拉！”军队自己打起了自己，皇帝也在黑夜里走丢了。这些细节是很久以后才写下来的。有人说死了一万人，也有人说只失踪了几百个，大多后来又回来了。[[b]]土耳其人两天后才到。[[/b]]\n\n他咳着嗽回了家，医生让他喝羊奶。1789年，尼德兰起来反他，匈牙利也快了。在巴黎，他的妹妹玛丽·安托瓦内特正当着王后，人群攻占了巴士底狱。十年来，他想从上面把一切都改掉；那边是从下面动手的。\n\n他还有最后一道大诏令：1789年11月1日起，农民不用再给领主干活，改成交钱。米尔奇采村的村长瓦瓦克写道：\n\n[[quote:0]]\n\n老爷们可没有去做弥撒。首相霍泰克伯爵宁可辞职，也不肯在新税法上签字。1790年2月11日，六十位波希米亚贵族联名上书，要求恢复旧制度。\n\n这时约瑟夫自己也在往回收了。给匈牙利的诏令几乎全部作废，只留下宗教宽容和对农民的好处。布拉格奉命为他祈祷，[[link:the-count-builds-a-theatre-1783]]剧院[[/link]]也关了门。\n\n[[quote:1]]\n\n2月20日，他去世了，四十八岁。维也纳早已传开一首顺口溜：\n\n[[quote:2]]\n\n布拉格人的心情也不一样。贵族松了口气，3月就坐进议会，要把一切都讨回来。市民当初为他最早的诏令叫过好，可也没忘记[[link:even-the-coffins-1784]]棺材那件事[[/link]]，还有他连面包师圣诞节送顾客小面包都不许。农民害怕了，他们怕得有道理：5月，劳役又回来了。有人说，皇帝根本没死，他还会回来。\n\n据说他想要这样一句墓志铭：这里躺着一位君主，他用心再好，也没有办成一件事。\n\n可是布拉格的[[link:whats-your-number-1770]]房子至今有门牌号[[/link]]，四座城至今还是[[link:four-towns-one-city-1784]]一座城[[/link]]。他下令办的总医院，当年就开了门。新教徒[[link:pray-but-no-bells-1781]]照样祷告[[/link]]。\n\n犹太人也记得他。他的母亲曾经把他们[[link:ten-thousand-neighbours-1744]]赶出布拉格[[/link]]；他让他们摘掉了衣服上的黄色标记，放宽了谋生的行当，还让孩子们进了学校。这倒不全是好心：他要的是有用的臣民，准许成家的户数一户也没多给。不过，1850年犹太城并入布拉格，需要一个新名字，为了感谢他，就叫了约瑟夫城。\n\n有一件事，他倒是真的没办成：让所有人都写德语。1789年7月，他已经病了，布拉格有个叫[[link:the-shed-on-the-horse-market-1786]]克拉梅留斯[[/link]]的人办起了一份自己的报纸。[[b]]是捷克语的。[[/b]]",
+      "de": "1788 zog Joseph gegen die Türken, weil das verbündete Russland es tat. Er führte das Heer selbst, und es wurde schneller krank, als es kämpfen konnte.\n\nDie bekannteste Schlacht dieses Krieges kam ohne den Feind aus. In einer Septembernacht bei Karánsebes, so erzählt man, kauften Husaren ein Fass Schnaps und wollten es nicht mit der Infanterie teilen. Ein Schuss fiel, und jemand schrie: „Türken!“ Die Offiziere brüllten „Halt!“, und Soldaten, die [[link:please-complain-in-german-1785]]kein Deutsch konnten[[/link]], hörten „Allah!“ Das Heer schoss auf sich selbst, und der Kaiser verirrte sich im Dunkeln. Die Einzelheiten wurden erst viel später aufgeschrieben. Die einen zählen zehntausend Tote, die anderen ein paar hundert Vermisste, von denen die meisten wieder auftauchten. [[b]]Die Türken kamen zwei Tage danach.[[/b]]\n\nEr kam hustend nach Hause und bekam Ziegenmilch verordnet. 1789 erhoben sich die Niederlande gegen ihn, und Ungarn war nahe daran. In Paris, wo seine Schwester Marie Antoinette Königin war, stürmte die Menge die Bastille. Zehn Jahre lang hatte er alles von oben ändern wollen. Dort fing man unten an.\n\nEinen großen Erlass hatte er noch. Vom 1. November 1789 an sollte eine Zahlung in Geld die Fronarbeit ersetzen. Im Dorf Milčice schrieb der Richter Vavák:\n\n[[quote:0]]\n\nDie Herren ließen keine Messen lesen. Der Kanzler, Graf Chotek, trat lieber zurück, als die neue Steuer zu unterschreiben. Am 11. Februar 1790 baten sechzig böhmische Adlige um die alte Ordnung.\n\nDa nahm Joseph schon selbst zurück. Fast alle Erlasse für Ungarn hob er auf und behielt nur die Toleranz und die Erleichterungen für die Bauern. In Prag wurden Betstunden für ihn angeordnet, und [[link:the-count-builds-a-theatre-1783]]das Theater[[/link]] blieb geschlossen.\n\n[[quote:1]]\n\nEr starb am 20. Februar, mit achtundvierzig Jahren. In Wien war längst ein Reim im Umlauf:\n\n[[quote:2]]\n\nAuch Prag war sich nicht einig. Der Adel atmete auf, saß im März schon im Landtag und wollte alles zurück. Die Bürger hatten seinen ersten Erlassen zugejubelt, aber sie hatten [[link:even-the-coffins-1784]]die Särge[[/link]] nicht vergessen, und auch nicht, dass er den Bäckern verboten hatte, zu Weihnachten Semmeln zu verschenken. Die Bauern hatten Angst, und das zu Recht: Im Mai kam die Fronarbeit wieder. Manche sagten, der Kaiser sei gar nicht tot und werde zurückkehren.\n\nEr soll sich eine Grabinschrift gewünscht haben: Hier liegt ein Fürst, der trotz der besten Meinung keinen seiner Pläne durchsetzen konnte.\n\nPrag hat bis heute [[link:whats-your-number-1770]]Nummern an den Häusern[[/link]] und ist bis heute [[link:four-towns-one-city-1784]]eine einzige Stadt[[/link]]. Das Allgemeine Krankenhaus, das er befohlen hatte, öffnete noch im selben Jahr. Die Protestanten [[link:pray-but-no-bells-1781]]beteten weiter[[/link]].\n\nAuch die Juden vergaßen ihn nicht. Seine Mutter hatte sie einst [[link:ten-thousand-neighbours-1744]]aus Prag vertrieben[[/link]]. Er nahm ihnen das gelbe Zeichen von den Kleidern, öffnete ihnen mehr Gewerbe und schickte ihre Kinder zur Schule. Reine Güte war das nicht: Er wollte nützliche Untertanen, und die Zahl der Familien, die gegründet werden durften, blieb, wie sie war. Doch als die Judenstadt 1850 zu Prag kam und einen neuen Namen brauchte, bekam sie aus Dankbarkeit seinen: Josefov, Josefstadt.\n\nEin Plan ist ihm wirklich misslungen: dass alle deutsch schreiben. Im Juli 1789, als er schon krank war, gründete in Prag ein gewisser [[link:the-shed-on-the-horse-market-1786]]Kramerius[[/link]] seine eigene Zeitung. [[b]]Sie war tschechisch.[[/b]]"
     },
     "quotes": [
       {
@@ -42691,6 +42691,1069 @@ export const historyEvents = [
             "de": "Wikipedia: Václav Matěj Kramerius (auf Englisch)"
           },
           "url": "https://en.wikipedia.org/wiki/V%C3%A1clav_Mat%C4%9Bj_Kramerius"
+        }
+      ]
+    }
+  },
+  // ── The National Revival (1790–1848) ──
+  // Sources: Tomek par. 91 (crown back 9 Aug, coronation 6 Sept, death); cs wiki Ceske korunovacni klenoty (decree 26 Aug
+  // 1790, seven keys), Prumyslova vystava v Praze 1791; cestipanovnici.estranky.cz (six horses, eleven coaches);
+  // dvojka.rozhlas.cz 637. schuzka (lodging prices after Jirasek, donkeys at Konopiste, chess automaton, horses as camels,
+  // diamond and worms); casopisharmonie.cz on Kozeluh (lights taken for a fire); "Mozart's La clemenza di Tito: A
+  // Reappraisal" (oapen.org 649677), documents 8, 9, 15, 16: Zinzendorf, the empress's letter, Mozart's letter, Rottenhan
+  // on the empty house, "porcheria tedesca" spurious (Meissner 1871); en wiki Coronation of the Bohemian monarch and
+  // Archduchess Maria Anna (abbess from 1791); M. Bednar, Ceske mysleni, p. 24-25 after Francev 1926 (speech; Tham's Czech
+  // version, Kramerius 7 Jan 1792); ztratyanalezy.info (addendum not read aloud, 6000 gulden, chair promised 28 Oct);
+  // Pelcl's Akademische Antrittsrede, 13 March 1793.
+  {
+    "slug": "the-crown-comes-home-1791",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1791.68,
+    "year": {
+      "en": "1791",
+      "cz": "1791",
+      "zh": "1791年",
+      "de": "1791"
+    },
+    "title": {
+      "en": "The Crown Comes Home",
+      "cz": "Koruna se vrací domů",
+      "zh": "王冠回家了",
+      "de": "Die Krone kommt nach Hause"
+    },
+    "hookLine": {
+      "en": "Leopold comes to Prague to be crowned. Mozart writes the opera, and the empress falls asleep.",
+      "cz": "Leopold se přijede do Prahy korunovat. Mozart k tomu napíše operu a císařovna usne.",
+      "zh": "利奥波德来布拉格加冕，莫扎特为他写了一部歌剧，皇后听睡着了。",
+      "de": "Leopold kommt zur Krönung nach Prag. Mozart schreibt die Oper dazu, und die Kaiserin schläft ein."
+    },
+    "summary": {
+      "en": "Joseph had never bothered to be crowned in Bohemia. The crown of St Wenceslas lay in the treasury in Vienna, where it had gone back after [[link:crowned-at-last-1743]]his mother's coronation[[/link]].\n\nHis brother Leopold was more careful. He had already been crowned in Frankfurt and in Pressburg, and he knew that a coronation is cheaper than a reform. The Bohemian nobles asked for their crown, and he gave it back. On 9 August 1791 it came home in a coach with six horses, and eleven more coaches behind it. [[b]]It was locked away, and the keys were shared out among seven people. That is still how it is done.[[/b]]\n\nPrague made ready. A Polish nobleman is said to have paid fifty ducats a day for his lodgings. By the city walls there was a Persian fair, a mechanical Swiss who played chess and, so they say, a hundred horses dressed up as camels. At Konopiště they kept donkeys, because the empress drank only donkey's milk. On the evening the court arrived, the city was lit so brightly that people in the border mountains thought it was on fire.\n\nIn the Klementinum a hundred and fifty makers showed their glass, lace and buttons, at one of the first industrial exhibitions in Europe. The learned gentlemen of Prague set fire to a diamond for the emperor, and let him look at parasitic worms under a microscope.\n\nHe was crowned on 6 September. The nobles had ordered an opera for the evening. Salieri had no time, so it went to Mozart, who had less than two months. La clemenza di Tito is about an emperor who forgives everyone. The audience was there by five, the court came after half past seven. The next day the empress wrote to her daughter:\n\n[[quote:0]]\n\nThe remark she is famous for, \"German swinishness\", was first printed eighty years later.\n\nAfter that the theatre stayed half empty. But [[link:my-praguers-understand-me-1787]]his Praguers[[/link]] came round. Mozart, back in Vienna, had the news by letter:\n\n[[quote:1]]\n\nThe new opera was The Magic Flute. [[b]]He had nine weeks left to live.[[/b]]\n\nOn 12 September it was the empress's turn. By custom the abbess of St George's helped to crown a queen, but Joseph had closed St George's. The right passed to the abbess of the Noble Ladies at the Castle, who was twenty-one and new in the post. The empress knew her well. It was her own daughter.\n\nOn 25 September Leopold visited the learned society in the Karolinum. The last to speak was Josef Dobrovský, [[link:class-dismissed-1773]]the Jesuit who never got to India[[/link]]. In polite German he explained to the emperor that most of his subjects were Slavs, and that they were loyal. What he wanted in return he did not say aloud. It stood only in the printed version:\n\n[[quote:2]]\n\nLeopold gave the society six thousand gulden, and a month later the university was promised a chair of Czech.\n\nIn March 1793 the first professor, František Martin Pelcl, gave his opening lecture, on the usefulness and importance of the Czech language. [[b]]He gave it in German.[[/b]]",
+      "cz": "Josef se českým králem korunovat nedal. Svatováclavská koruna ležela ve vídeňské klenotnici, kam se vrátila po [[link:crowned-at-last-1743]]korunovaci jeho matky[[/link]].\n\nBratr Leopold byl opatrnější. Měl už za sebou korunovaci ve Frankfurtu a v Prešpurku a věděl, že korunovace vyjde levněji než reforma. Čeští stavové si řekli o korunu a on ji vrátil. 9. srpna 1791 přijela domů v kočáře se šestispřežím a za ní jedenáct dalších kočárů. [[b]]Zamkli ji a klíče rozdělili mezi sedm lidí. Dělá se to tak dodnes.[[/b]]\n\nPraha se chystala. Jeden polský šlechtic prý platil za byt padesát dukátů denně. U hradeb byl perský trh, mechanický Švýcar, který hrál šachy, a prý také sto koní přestrojených za velbloudy. Na Konopišti chovali oslice, protože císařovna pila jen oslí mléko. Večer, kdy dvůr přijel, svítila Praha tak jasně, že si lidé v pohraničních horách mysleli, že hoří.\n\nV Klementinu ukazovalo sto padesát výrobců sklo, krajky a knoflíky na jedné z prvních průmyslových výstav v Evropě. Pražští učenci zapálili císaři diamant a dali mu pod mikroskopem prohlédnout cizopasné červy.\n\nKorunován byl 6. září. Na večer objednali stavové operu. Salieri neměl čas, a tak ji dostal Mozart, a na ni necelé dva měsíce. La clemenza di Tito je o císaři, který všem odpustí. Obecenstvo tu bylo v pět, dvůr přijel po půl osmé. Druhý den napsala císařovna dceři:\n\n[[quote:0]]\n\nVýrok, kterým se proslavila, totiž „německé svinstvo“, se poprvé objevil v tisku až o osmdesát let později.\n\nPak zůstávalo divadlo poloprázdné. Jenže [[link:my-praguers-understand-me-1787]]jeho Pražané[[/link]] si dali říct. Mozart se to dozvěděl ve Vídni z dopisu:\n\n[[quote:1]]\n\nTa nová opera byla Kouzelná flétna. [[b]]Zbývalo mu devět týdnů života.[[/b]]\n\n12. září přišla na řadu císařovna. Královnu podle zvyku pomáhala korunovat abatyše od svatého Jiří, jenže klášter svatého Jiří Josef zrušil. Právo přešlo na abatyši ústavu šlechtičen na Hradě. Bylo jí jednadvacet a v úřadě byla nová. Císařovna ji dobře znala. Byla to její dcera.\n\n25. září navštívil Leopold učenou společnost v Karolinu. Jako poslední mluvil Josef Dobrovský, [[link:class-dismissed-1773]]jezuita, který se nikdy nedostal do Indie[[/link]]. Zdvořilou němčinou císaři vysvětlil, že většina jeho poddaných jsou Slované a že jsou mu věrní. Co by za to chtěl, nahlas neřekl. Stálo to až v tištěné verzi:\n\n[[quote:2]]\n\nLeopold daroval společnosti šest tisíc zlatých a za měsíc dostala univerzita slib, že bude mít stolici češtiny.\n\nV březnu 1793 měl první profesor František Martin Pelcl nástupní přednášku o užitečnosti a důležitosti českého jazyka. [[b]]Přednesl ji německy.[[/b]]",
+      "zh": "约瑟夫一直懒得来波希米亚加冕。圣瓦茨拉夫王冠自从[[link:crowned-at-last-1743]]他母亲加冕[[/link]]以后，就又回到维也纳，躺在宝库里。\n\n弟弟利奥波德比他谨慎。他已经在法兰克福和普雷斯堡各加冕过一次，知道加冕比改革便宜。波希米亚贵族来要王冠，他就还了。1791年8月9日，王冠坐着六匹马拉的车回了家，后面还跟着十一辆马车。[[b]]它被锁了起来，钥匙分给七个人保管。这个规矩一直用到今天。[[/b]]\n\n布拉格忙着准备。据说有个波兰贵族租房子，一天付五十枚金币。城墙边有波斯集市，有会下棋的机械瑞士人，据说还有一百匹扮成骆驼的马。科诺皮什捷养起了母驴，因为皇后只喝驴奶。宫廷进城那晚，全城灯火通明，边境山里的人还以为布拉格着火了。\n\n克莱门蒂努姆里，一百五十家作坊摆出玻璃、花边和纽扣，这是欧洲最早的工业展览之一。布拉格的学者们当着皇帝的面点燃了一颗钻石，又请他用显微镜看寄生虫。\n\n9月6日，他加冕了。当晚，贵族们订了一部歌剧。萨列里没空，活儿就给了莫扎特，留给他的时间不到两个月。《狄托的仁慈》讲的是一位谁都原谅的皇帝。观众五点就到了，宫廷七点半以后才来。第二天，皇后写信给女儿：\n\n[[quote:0]]\n\n她最出名的那句“德国人的猪圈货”，倒是八十年后才有人印出来的。\n\n后来几场，剧院空了一大半。可[[link:my-praguers-understand-me-1787]]他的布拉格人[[/link]]慢慢听进去了。莫扎特已经回了维也纳，是从信里知道的：\n\n[[quote:1]]\n\n那部新歌剧就是《魔笛》。[[b]]这时，他只剩下九个星期的生命。[[/b]]\n\n9月12日轮到皇后加冕。按规矩，要由圣乔治修道院的女院长帮忙，可圣乔治修道院已经被约瑟夫关掉了。这份差事转给了城堡里贵族女子学院的院长。院长二十一岁，刚刚上任，皇后跟她很熟：那是她的亲女儿。\n\n9月25日，利奥波德到卡罗利努姆看望学会。最后一个发言的是多布罗夫斯基，[[link:class-dismissed-1773]]当年没去成印度的那位耶稣会士[[/link]]。他用客气的德语告诉皇帝：您的臣民大多是斯拉夫人，而且忠心耿耿。想要什么回报，他没有当面说，只写在了后来印出来的稿子里：\n\n[[quote:2]]\n\n利奥波德赏了学会六千盾。一个月后，大学得到许诺，要设一个捷克语教授的位子。\n\n1793年3月，第一位捷克语教授佩尔茨尔登台开讲，题目是捷克语的用处和重要性。[[b]]他是用德语讲的。[[/b]]",
+      "de": "Joseph hatte sich nie die Mühe gemacht, sich in Böhmen krönen zu lassen. Die Wenzelskrone lag in der Wiener Schatzkammer, wohin sie nach [[link:crowned-at-last-1743]]der Krönung seiner Mutter[[/link]] zurückgekehrt war.\n\nSein Bruder Leopold war vorsichtiger. Er war schon in Frankfurt und in Pressburg gekrönt worden und wusste, dass eine Krönung billiger ist als eine Reform. Die böhmischen Stände baten um ihre Krone, und er gab sie zurück. Am 9. August 1791 kam sie in einer sechsspännigen Kutsche nach Hause, mit elf weiteren Kutschen dahinter. [[b]]Man schloss sie weg und verteilte die Schlüssel auf sieben Personen. So hält man es bis heute.[[/b]]\n\nPrag machte sich bereit. Ein polnischer Adliger soll für seine Unterkunft fünfzig Dukaten am Tag gezahlt haben. An der Stadtmauer gab es einen persischen Markt, einen mechanischen Schweizer, der Schach spielte, und angeblich hundert als Kamele verkleidete Pferde. In Konopiště hielt man Eselinnen, weil die Kaiserin nur Eselsmilch trank. Am Abend, als der Hof eintraf, leuchtete die Stadt so hell, dass man sie in den Grenzbergen brennen glaubte.\n\nIm Klementinum zeigten hundertfünfzig Hersteller Glas, Spitzen und Knöpfe, auf einer der ersten Industrieausstellungen Europas. Die Prager Gelehrten zündeten dem Kaiser einen Diamanten an und ließen ihn unter dem Mikroskop Schmarotzerwürmer betrachten.\n\nGekrönt wurde er am 6. September. Für den Abend hatten die Stände eine Oper bestellt. Salieri hatte keine Zeit, also bekam sie Mozart, und dazu keine zwei Monate. La clemenza di Tito handelt von einem Kaiser, der allen verzeiht. Das Publikum war um fünf da, der Hof kam nach halb acht. Am nächsten Tag schrieb die Kaiserin ihrer Tochter:\n\n[[quote:0]]\n\nDer Ausspruch, für den sie berühmt ist, „deutsche Schweinerei“, wurde erst achtzig Jahre später gedruckt.\n\nDanach blieb das Theater halb leer. Aber [[link:my-praguers-understand-me-1787]]seine Prager[[/link]] ließen sich gewinnen. Mozart erfuhr es in Wien aus einem Brief:\n\n[[quote:1]]\n\nDie neue Oper war Die Zauberflöte. [[b]]Er hatte noch neun Wochen zu leben.[[/b]]\n\nAm 12. September war die Kaiserin an der Reihe. Nach altem Brauch half die Äbtissin von St. Georg, eine Königin zu krönen, doch St. Georg hatte Joseph geschlossen. Das Recht ging an die Äbtissin des Damenstifts auf der Burg über. Sie war einundzwanzig und neu im Amt. Die Kaiserin kannte sie gut. Es war ihre Tochter.\n\nAm 25. September besuchte Leopold die gelehrte Gesellschaft im Karolinum. Als Letzter sprach Josef Dobrovský, [[link:class-dismissed-1773]]der Jesuit, der nie nach Indien kam[[/link]]. In höflichem Deutsch erklärte er dem Kaiser, dass die meisten seiner Untertanen Slawen seien, und treue dazu. Was er sich dafür wünschte, sagte er nicht laut. Es stand erst in der gedruckten Fassung:\n\n[[quote:2]]\n\nLeopold schenkte der Gesellschaft sechstausend Gulden, und einen Monat später wurde der Universität ein Lehrstuhl für Tschechisch versprochen.\n\nIm März 1793 hielt der erste Professor, František Martin Pelcl, seine Antrittsrede über den Nutzen und die Wichtigkeit der tschechischen Sprache. [[b]]Er hielt sie auf Deutsch.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "In the evening to the theatre. The grand opera is not so grand, and the music very bad, so that almost all of us fell asleep. The coronation went marvellously.",
+          "cz": "Večer do divadla. Ta velká opera nestojí za mnoho a hudba je velmi špatná, takže jsme skoro všichni usnuli. Korunovace se vydařila skvěle.",
+          "zh": "晚上去了剧院。那部大歌剧没什么了不起，音乐很糟，我们几乎全睡着了。加冕典礼倒是好极了。",
+          "de": "Abends ins Theater. Die große Oper ist nichts Besonderes und die Musik sehr schlecht, so dass wir fast alle eingeschlafen sind. Die Krönung ist wunderbar verlaufen."
+        },
+        "attribution": {
+          "en": "Empress Maria Luisa to her daughter Maria Theresa, Prague, 7 September 1791",
+          "cz": "Císařovna Marie Ludovika dceři Marii Terezii, Praha, 7. září 1791",
+          "zh": "皇后玛丽亚·路易莎写给女儿玛丽亚·特蕾莎的信，布拉格，1791年9月7日",
+          "de": "Kaiserin Maria Ludovika an ihre Tochter Maria Theresia, Prag, 7. September 1791"
+        }
+      },
+      {
+        "text": {
+          "en": "And the strangest thing of all is that on the very evening when my new opera was performed for the first time with such success, Tito was given in Prague for the last time, also with extraordinary applause.",
+          "cz": "Nejpodivnější na tom je, že právě ten večer, kdy se s takovým úspěchem poprvé hrála moje nová opera, se v Praze naposled dával Titus, a také s mimořádným potleskem.",
+          "zh": "最奇怪的是，就在我的新歌剧首演大受欢迎的那个晚上，布拉格也正好在演最后一场《狄托》，掌声同样热烈得不得了。",
+          "de": "Das Sonderbarste dabei ist, dass den Abend, als meine neue Oper mit so vielem Beifall zum ersten Male aufgeführt wurde, am nämlichen Abend in Prag der Tito zum letzten Male, auch mit außerordentlichem Beifall, aufgeführt worden."
+        },
+        "attribution": {
+          "en": "Mozart to his wife Constanze, Vienna, 7 October 1791",
+          "cz": "Mozart ženě Constanze, Vídeň, 7. října 1791",
+          "zh": "莫扎特写给妻子康斯坦策的信，维也纳，1791年10月7日",
+          "de": "Mozart an seine Frau Constanze, Wien, 7. Oktober 1791"
+        }
+      },
+      {
+        "text": {
+          "en": "…that Your Imperial Grace may most graciously protect the Czech nation in this precious inheritance from its forefathers, its mother tongue, from improper treatment and thoughtless compulsion.",
+          "cz": "…aby císařská Milost národ Český také při tomto předrahém dědictví od jich předků, totiž při jeho mateřském jazyku před neslušným nakládáním a nerozvážlivým nucením nejmilostivější ochrániti ráčila.",
+          "zh": "……恳请皇帝陛下开恩，保护捷克民族祖先传下来的这份无价遗产，也就是它的母语，使它不受粗暴的对待和轻率的强迫。",
+          "de": "…dass Eure kaiserliche Gnade die tschechische Nation auch bei diesem überaus teuren Erbe ihrer Vorfahren, nämlich bei ihrer Muttersprache, vor ungebührlicher Behandlung und unüberlegtem Zwang allergnädigst schützen möge."
+        },
+        "attribution": {
+          "en": "Josef Dobrovský's speech of 25 September 1791, after the Czech version printed in Kramerius's newspaper",
+          "cz": "Řeč Josefa Dobrovského z 25. září 1791 v českém znění z Krameriusových novin",
+          "zh": "多布罗夫斯基1791年9月25日的演讲，据克拉梅留斯报纸刊登的捷克文版",
+          "de": "Josef Dobrovskýs Rede vom 25. September 1791, nach der tschechischen Fassung in Kramerius' Zeitung"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Leopold was crowned here on 6 September 1791, and the crown has its home here again",
+          "cz": "Tady byl Leopold 6. září 1791 korunován a koruna je tu zase doma",
+          "zh": "1791年9月6日，利奥波德在这里加冕；王冠也重新以这里为家",
+          "de": "Hier wurde Leopold am 6. September 1791 gekrönt, und hier ist die Krone wieder zu Hause"
+        }
+      },
+      {
+        "slug": "astronomicka-vez-klementina",
+        "relation": {
+          "en": "The exhibition of 1791 was held in the Klementinum, in the Jesuits' former summer refectory",
+          "cz": "Výstava roku 1791 se konala v Klementinu, v někdejším letním refektáři jezuitů",
+          "zh": "1791年的工业展览就办在克莱门蒂努姆，耶稣会士从前的夏季餐厅里",
+          "de": "Die Ausstellung von 1791 fand im Klementinum statt, im einstigen Sommerrefektorium der Jesuiten"
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "La clemenza di Tito had its first performance here on the evening of the coronation",
+          "cz": "Večer v den korunovace tu měla premiéru La clemenza di Tito",
+          "zh": "加冕当晚，《狄托的仁慈》在这里首演",
+          "de": "Am Abend der Krönung wurde hier La clemenza di Tito uraufgeführt"
+        }
+      },
+      {
+        "slug": "rozmbersky-palac-ustav-slechticen",
+        "relation": {
+          "en": "The home of the Noble Ladies, whose young abbess helped to crown her own mother",
+          "cz": "Sídlo ústavu šlechtičen, jehož mladá abatyše pomáhala korunovat vlastní matku",
+          "zh": "贵族女子学院所在地，年轻的院长在这年帮忙给自己的母亲加冕",
+          "de": "Sitz des Damenstifts, dessen junge Äbtissin half, die eigene Mutter zu krönen"
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "Dobrovský spoke here before the emperor on 25 September 1791",
+          "cz": "25. září 1791 tu před císařem promluvil Dobrovský",
+          "zh": "1791年9月25日，多布罗夫斯基在这里对着皇帝发言",
+          "de": "Hier sprach Dobrovský am 25. September 1791 vor dem Kaiser"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-crown-comes-home-1791.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "6 September 1791: the emperor is enchanted, the court is asleep, and Mozart cannot believe his eyes. Leopold did not really wear his crown to the opera. The donkey and the horse dressed as a camel stayed outside too.",
+        "cz": "6. září 1791: císař je okouzlen, dvůr spí a Mozart nevěří vlastním očím. Korunu si Leopold do opery ve skutečnosti nevzal. Oslice a kůň přestrojený za velblouda zůstali také venku.",
+        "zh": "1791年9月6日：皇帝听得入迷，宫廷睡成一片，莫扎特不敢相信自己的眼睛。利奥波德其实没有戴着王冠来看戏，母驴和那匹扮成骆驼的马，也没有进过剧院。",
+        "de": "6. September 1791: Der Kaiser ist hingerissen, der Hof schläft, und Mozart traut seinen Augen nicht. Seine Krone trug Leopold in der Oper in Wahrheit nicht. Auch die Eselin und das als Kamel verkleidete Pferd blieben draußen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Leopold_II,_Holy_Roman_Emperor",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1791",
+          "description": {
+            "en": "Wikipedia: La clemenza di Tito",
+            "cz": "Wikipedie: La clemenza di Tito (anglicky)",
+            "zh": "维基百科：《狄托的仁慈》（英语）",
+            "de": "Wikipedia: La clemenza di Tito"
+          },
+          "url": "https://en.wikipedia.org/wiki/La_clemenza_di_Tito"
+        },
+        {
+          "label": "1791",
+          "description": {
+            "en": "Wikipedia: the industrial exhibition in the Klementinum (in Czech)",
+            "cz": "Wikipedie: Průmyslová výstava v Praze 1791",
+            "zh": "维基百科：克莱门蒂努姆的工业展览（捷克语）",
+            "de": "Wikipedia: die Industrieausstellung im Klementinum (auf Tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Pr%C5%AFmyslov%C3%A1_v%C3%BDstava_v_Praze_1791"
+        }
+      ]
+    }
+  },
+  // Sources: Prager Oberpostamtszeitung 17 Dec 1791 after S. E. Murray, "Das Requiem war von dem beruehmten Kapellmeister
+  // Rosetti" (d-nb.info/1284472086); Niemetschek, Lebensbeschreibung, 2nd ed. 1808 (Gutenberg 29474: tears at the
+  // farewell, players volunteered, 28 Dec concert); avcr.cz 9 Dec 2022 (Jonasova, Volek: funeral 8 fl 56 kr, twelve pupils);
+  // epochtimes.cz 14 Dec 2026 (invitation of 13 Dec, Strobach on Figaro, Requiem of 1776 for the princess of
+  // Oettingen-Wallerstein); Ulibischeff (grave could not be shown in 1808); de wiki Franz Xaver Wolfgang Mozart (Karl with
+  // Niemetschek from 1792, birdcatcher's song 15 Nov 1797, after Fuchs's obituary). The church held nearly 4000 by the
+  // paper, Niemetschek says more than 3000 came in.
+  {
+    "slug": "prague-says-goodbye-to-mozart-1791",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1791.95,
+    "year": {
+      "en": "December 1791",
+      "cz": "prosinec 1791",
+      "zh": "1791年12月",
+      "de": "Dezember 1791"
+    },
+    "title": {
+      "en": "Prague Says Goodbye to Mozart",
+      "cz": "Praha se loučí s Mozartem",
+      "zh": "布拉格送别莫扎特",
+      "de": "Prag nimmt Abschied von Mozart"
+    },
+    "hookLine": {
+      "en": "Four thousand people try to get into St Nicholas. The carriages no longer fit into the square.",
+      "cz": "Čtyři tisíce lidí se chtějí dostat ke svatému Mikuláši. Kočáry se už na náměstí nevejdou.",
+      "zh": "四千人要挤进圣尼古拉教堂，广场上连马车都停不下了。",
+      "de": "Viertausend Menschen wollen in die Nikolauskirche. Die Kutschen passen nicht mehr auf den Platz."
+    },
+    "summary": {
+      "en": "In September, when the [[link:the-crown-comes-home-1791]]coronation[[/link]] was over, Mozart said goodbye to his friends in Prague. He was pale and taking medicine, and still making jokes. The schoolmaster Niemetschek, who later wrote the first book about him, recorded:\n\n[[quote:0]]\n\nOn 5 December he died in Vienna, thirty-five years old. He was given a funeral of the cheapest class, for eight gulden and fifty-six kreuzer. That was quite usual, and it was not a pauper's burial. But no stone was set up. When people came years later to ask for the grave, nobody could show it to them.\n\nIn Prague the news reached the orchestra that had played Figaro, Don Giovanni and Tito with him. Its leader was Josef Strobach. After every Figaro, he used to say, he would gladly have started again from the beginning, however tired he was. He was also choirmaster at St Nicholas in the Lesser Town. So they chose his church.\n\nOn 13 December printed invitations went round the city. A hundred and twenty singers and players had come forward of their own accord. The next morning all the bells of St Nicholas rang for half an hour. Three days later the newspaper wrote:\n\n[[quote:1]]\n\nIn the middle of the church stood a bier surrounded by lights. It was empty. Twelve pupils from the Lesser Town school kept watch beside it, with torches and white handkerchiefs.\n\n[[link:my-praguers-understand-me-1787]]Josefa Dušková[[/link]] sang the solo. Four years earlier he had written her an aria in Prague.\n\nMozart's own Requiem lay unfinished in Vienna. They sang another one, written long before for a princess who had died in childbirth at nineteen. The newspaper called its composer the famous Rosetti, and added: we patriots call him by his own name, Rössler. He came from Litoměřice and had taken an Italian name. [[b]]Even in mourning, Prague made sure to mention that he was one of ours.[[/b]]\n\nAbout the dead man the paper said:\n\n[[quote:2]]\n\nTwo weeks later people met once more, this time in the theatre, at a concert for his widow Constanze and her two boys. The house was full, and the takings were considerable.\n\nThe boys came to Prague as well. Karl, the elder, lived for years with Niemetschek and learned the piano from Dušková's husband. The younger had been four months old when his father died. In November 1797 his mother brought him to a concert here, and he sang the birdcatcher's song from The Magic Flute.\n\nAt home they called him Wolfgang. [[b]]So a Wolfgang Mozart stood before the people of Prague once more. He was six years old.[[/b]]",
+      "cz": "V září, když bylo po [[link:the-crown-comes-home-1791]]korunovaci[[/link]], se Mozart loučil s pražskými přáteli. Byl bledý, bral léky a pořád ještě vtipkoval. Profesor Němeček, který o něm později napsal první knihu, zaznamenal:\n\n[[quote:0]]\n\n5. prosince ve Vídni zemřel. Bylo mu pětatřicet. Dostal pohřeb nejnižší třídy za osm zlatých a padesát šest krejcarů. Bylo to docela běžné a nebyl to pohřeb chudinský. Jenže nikdo nepostavil kámen. Když se po letech lidé přišli na hrob zeptat, neuměl jim ho nikdo ukázat.\n\nV Praze se zpráva donesla k orchestru, který s ním hrál Figara, Dona Giovanniho i Tita. Vedl ho Josef Strobach. Po každém Figarovi prý říkával, že by přes všechnu únavu nejraději začal znovu od začátku. Byl také ředitelem kůru u svatého Mikuláše na Malé Straně. A tak vybrali jeho kostel.\n\n13. prosince se po městě roznášely tištěné pozvánky. Sto dvacet zpěváků a hudebníků se přihlásilo samo od sebe. Druhý den dopoledne zvonily všechny zvony svatého Mikuláše půl hodiny. Za tři dny napsaly noviny:\n\n[[quote:1]]\n\nUprostřed kostela stál osvětlený katafalk. Byl prázdný. Drželo u něj stráž dvanáct žáků malostranského gymnázia, s pochodněmi a bílými šátky.\n\nSólo zpívala [[link:my-praguers-understand-me-1787]]Josefa Dušková[[/link]]. Před čtyřmi lety jí v Praze napsal árii.\n\nMozartovo vlastní Requiem leželo ve Vídni nedokončené. Zpívalo se jiné, napsané kdysi pro kněžnu, která zemřela v devatenácti při porodu. Skladatele noviny označily za slavného Rosettiho a dodaly: my vlastenci ho nazýváme jeho jménem, Rössler. Pocházel z Litoměřic a jméno si vzal italské. [[b]]I ve smutku si Praha pohlídala, aby zaznělo, že je to náš člověk.[[/b]]\n\nO zesnulém noviny napsaly:\n\n[[quote:2]]\n\nZa dva týdny se lidé sešli ještě jednou, tentokrát v divadle, na koncertě pro vdovu Constanze a její dva chlapce. Bylo plno a výtěžek byl značný.\n\nDo Prahy přišli i ti chlapci. Starší Karl bydlel několik let u Němečka a na klavír ho učil manžel Duškové. Mladšímu byly při otcově smrti čtyři měsíce. V listopadu 1797 ho tu matka vzala na koncert a on zazpíval ptáčníkovu písničku z Kouzelné flétny.\n\nDoma mu říkali Wolfgang. [[b]]A tak stál před Pražany znovu Wolfgang Mozart. Bylo mu šest let.[[/b]]",
+      "zh": "9月，[[link:the-crown-comes-home-1791]]加冕典礼[[/link]]结束了，莫扎特跟布拉格的朋友们道别。他脸色苍白，一直在吃药，还照样开玩笑。中学教师内梅切克后来写了第一本莫扎特传记，他记下了这一幕：\n\n[[quote:0]]\n\n12月5日，莫扎特在维也纳去世，三十五岁。葬礼是最便宜的那一等，八盾五十六克罗伊策。这在当时很平常，并不是穷人的葬礼。可是没有人立碑。多年以后有人来找他的墓，谁也指不出在哪里。\n\n消息传到布拉格，传到了那支乐队。《费加罗》《唐璜》《狄托》，都是他们跟他一起演的。乐队指挥叫斯特罗巴赫。他常说，每次演完《费加罗》，不管多累，他都想从头再来一遍。他还管着小城圣尼古拉教堂的唱诗班，于是大家就选了他的教堂。\n\n12月13日，印好的请帖送遍全城。一百二十位歌手和乐师是自己报名来的。第二天上午，圣尼古拉教堂所有的钟响了半个小时。三天后，报纸上写道：\n\n[[quote:1]]\n\n教堂正中的灵台点满了灯火，上面是空的。十二个小城中学的学生举着火把，拿着白手帕，守在旁边。\n\n独唱的是[[link:my-praguers-understand-me-1787]]约瑟芬娜·杜舍克[[/link]]。四年前，他在布拉格为她写过一首咏叹调。\n\n莫扎特自己的《安魂曲》还躺在维也纳，没有写完。这天唱的是另一部，多年前为一位十九岁死于难产的侯爵夫人写的。报纸说，作曲的是著名的罗塞蒂，又补上一句：我们爱国者叫他的本名，罗斯勒。他是利托梅日采人，给自己取了个意大利名字。[[b]]就算在哀悼的时候，布拉格也没忘了提一句：这是咱们自己人。[[/b]]\n\n说到死者，报纸写道：\n\n[[quote:2]]\n\n两个星期后，大家又聚了一次，这回是在剧院里，为他的遗孀康斯坦策和两个儿子办音乐会。剧院坐满了，收入很可观。\n\n两个孩子后来也到了布拉格。哥哥卡尔在内梅切克家住了好几年，跟杜舍克学钢琴。弟弟在父亲去世时才四个月大。1797年11月，母亲带他来这里参加一场音乐会，他唱了《魔笛》里捕鸟人的那首歌。\n\n家里人都叫他沃尔夫冈。[[b]]于是，布拉格人面前又站着一位沃尔夫冈·莫扎特。这一位六岁。[[/b]]",
+      "de": "Im September, als die [[link:the-crown-comes-home-1791]]Krönung[[/link]] vorbei war, nahm Mozart Abschied von seinen Prager Freunden. Er war blass, nahm Arznei und machte trotzdem noch Scherze. Der Gymnasiallehrer Niemetschek, der später das erste Buch über ihn schrieb, hielt fest:\n\n[[quote:0]]\n\nAm 5. Dezember starb er in Wien, fünfunddreißig Jahre alt. Er bekam ein Begräbnis der billigsten Klasse, für acht Gulden und sechsundfünfzig Kreuzer. Das war ganz üblich und kein Armenbegräbnis. Aber niemand setzte einen Stein. Als Jahre später Leute nach dem Grab fragten, konnte es ihnen keiner zeigen.\n\nIn Prag erreichte die Nachricht das Orchester, das mit ihm Figaro, Don Giovanni und Tito gespielt hatte. Sein Leiter war Josef Strobach. Nach jedem Figaro, pflegte er zu sagen, hätte er trotz aller Müdigkeit am liebsten wieder von vorn angefangen. Er war auch Chorregent an St. Nikolaus auf der Kleinseite. Also wählte man seine Kirche.\n\nAm 13. Dezember gingen gedruckte Einladungen durch die Stadt. Hundertzwanzig Sänger und Musiker hatten sich von selbst gemeldet. Am nächsten Vormittag läuteten alle Glocken von St. Nikolaus eine halbe Stunde lang. Drei Tage später schrieb die Zeitung:\n\n[[quote:1]]\n\nIn der Mitte der Kirche stand ein erleuchtetes Trauergerüst. Es war leer. Zwölf Schüler des Kleinseitner Gymnasiums hielten daneben Wache, mit Fackeln und weißen Tüchern.\n\nDas Solo sang [[link:my-praguers-understand-me-1787]]Josepha Duschek[[/link]]. Vier Jahre zuvor hatte er ihr in Prag eine Arie geschrieben.\n\nMozarts eigenes Requiem lag unvollendet in Wien. Man sang ein anderes, das vor langer Zeit für eine Fürstin geschrieben worden war, die mit neunzehn im Kindbett starb. Die Zeitung nannte als Komponisten den berühmten Rosetti und fügte hinzu: Wir Patrioten nennen ihn mit seinem Namen Rössler. Er stammte aus Leitmeritz und hatte sich einen italienischen Namen zugelegt. [[b]]Selbst in der Trauer legte Prag Wert darauf, dass er einer von uns war.[[/b]]\n\nÜber den Toten schrieb das Blatt:\n\n[[quote:2]]\n\nZwei Wochen später kam man noch einmal zusammen, diesmal im Theater, zu einem Konzert für seine Witwe Constanze und ihre beiden Jungen. Das Haus war voll und die Einnahme beträchtlich.\n\nAuch die Jungen kamen nach Prag. Karl, der ältere, wohnte jahrelang bei Niemetschek und lernte Klavier bei Josepha Duscheks Mann. Der jüngere war vier Monate alt gewesen, als sein Vater starb. Im November 1797 nahm ihn die Mutter hier zu einem Konzert mit, und er sang das Lied des Vogelfängers aus der Zauberflöte.\n\nZu Hause hieß er Wolfgang. [[b]]So stand noch einmal ein Wolfgang Mozart vor den Pragern. Er war sechs Jahre alt.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "When he took leave of the circle of his friends, he grew so sad that he shed tears.",
+          "cz": "Když se loučil s kruhem svých přátel, přepadl ho takový smutek, že se rozplakal.",
+          "zh": "跟这圈朋友告别时，他难过得流下了眼泪。",
+          "de": "Bei seinem Abschiede von dem Zirkel seiner Freunde ward er so wehmütig, dass er Tränen vergoss."
+        },
+        "attribution": {
+          "en": "Franz Xaver Niemetschek, Life of Mozart, Prague, 1798, after the 1808 edition",
+          "cz": "František Xaver Němeček, životopis Mozarta, Praha 1798, podle vydání z roku 1808",
+          "zh": "弗兰蒂谢克·克萨韦尔·内梅切克《莫扎特传》，布拉格，1798年初版，据1808年版",
+          "de": "Franz Xaver Niemetschek, Lebensbeschreibung Mozarts, Prag 1798, nach der Ausgabe von 1808"
+        }
+      },
+      {
+        "text": {
+          "en": "Almost the whole city streamed there, so that neither could the Italian Square hold the carriages, nor could the church, which has room for nearly 4,000 people, hold the admirers of the departed. … A solemn silence lay all around, and, what is more than everything, a thousand tears flowed for our Mozart.",
+          "cz": "Hrnulo se tam skoro celé město, takže ani Vlašské náměstí nepojalo kočáry, ani kostel, kam se jinak vejde téměř 4000 lidí, ctitele zesnulého. … Kolem vládlo slavnostní ticho, a co je nade vše, tisíc slz teklo pro našeho Mozarta.",
+          "zh": "几乎全城的人都涌来了，意大利广场停不下马车，能容近四千人的教堂也装不下敬仰逝者的人。……四周一片肃静，而最可贵的是，千百滴眼泪为我们的莫扎特而流。",
+          "de": "Fast die ganze Stadt strömte hinzu, so dass weder der Wälsche Platz die Kutschen, noch die sonst für beinahe 4000 Menschen geräumige Kirche die Verehrer des Verklärten fassen konnte. … Festliche Stille war umher, und was über alles ist, tausend Tränen flossen um unsern Mozart."
+        },
+        "attribution": {
+          "en": "Prager Oberpostamtszeitung, 17 December 1791 (the Italian Square is today's Lesser Town Square)",
+          "cz": "Prager Oberpostamtszeitung, 17. prosince 1791 (Vlašské náměstí je dnešní Malostranské)",
+          "zh": "《布拉格邮政总局报》，1791年12月17日（意大利广场就是今天的小城广场）",
+          "de": "Prager Oberpostamtszeitung, 17. Dezember 1791 (der Wälsche Platz ist der heutige Kleinseitner Ring)"
+        }
+      },
+      {
+        "text": {
+          "en": "That is why he will please for ever, because he will always seem new.",
+          "cz": "Proto se také bude líbit věčně, protože se vždycky bude zdát nový.",
+          "zh": "所以他会永远讨人喜欢，因为他听上去永远是新的。",
+          "de": "Darum wird er auch ewig gefallen, weil er immer neu scheinen wird."
+        },
+        "attribution": {
+          "en": "Prager Oberpostamtszeitung, 17 December 1791",
+          "cz": "Prager Oberpostamtszeitung, 17. prosince 1791",
+          "zh": "《布拉格邮政总局报》，1791年12月17日",
+          "de": "Prager Oberpostamtszeitung, 17. Dezember 1791"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The orchestra of this theatre called the city together, and two weeks later it played here for his widow",
+          "cz": "Orchestr tohoto divadla svolal město a za dva týdny se tu hrálo pro jeho vdovu",
+          "zh": "召集全城的，就是这座剧院的乐队；两周后，这里又为他的遗孀办了音乐会",
+          "de": "Das Orchester dieses Theaters rief die Stadt zusammen, und zwei Wochen später spielte man hier für seine Witwe"
+        }
+      },
+      {
+        "slug": "st-nicholas-mala-strana",
+        "relation": {
+          "en": "The Requiem for Mozart was sung here on 14 December 1791",
+          "cz": "14. prosince 1791 tu znělo rekviem za Mozarta",
+          "zh": "1791年12月14日，这里为莫扎特唱了安魂弥撒",
+          "de": "Hier erklang am 14. Dezember 1791 das Requiem für Mozart"
+        }
+      },
+      {
+        "slug": "malostranske-namesti",
+        "relation": {
+          "en": "The \"Italian Square\" of the newspaper, too small that morning for all the carriages",
+          "cz": "„Vlašské náměstí“ z novin, to dopoledne příliš malé pro všechny kočáry",
+          "zh": "报上说的“意大利广场”，那天上午停不下所有的马车",
+          "de": "Der „Wälsche Platz“ aus der Zeitung, an jenem Vormittag zu klein für all die Kutschen"
+        }
+      },
+      {
+        "slug": "bertramka-villa-1782603107689",
+        "relation": {
+          "en": "The country house of the Dušeks: she sang for him at St Nicholas, he taught his elder son the piano",
+          "cz": "Letní sídlo Duškových: ona mu zpívala u svatého Mikuláše, on učil jeho staršího syna na klavír",
+          "zh": "杜舍克夫妇的乡间别墅：妻子在圣尼古拉教堂为他唱安魂曲，丈夫教他的大儿子弹钢琴",
+          "de": "Das Landhaus der Duscheks: Sie sang für ihn in St. Nikolaus, er gab seinem älteren Sohn Klavierunterricht"
+        }
+      }
+    ],
+    "images": [
+      "/history/prague-says-goodbye-to-mozart-1791.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "St Nicholas in the Lesser Town, 14 December 1791. Josefa Dušková sings, twelve schoolboys keep watch, and the bier is empty: Mozart lies in Vienna.",
+        "cz": "Svatý Mikuláš na Malé Straně, 14. prosince 1791. Josefa Dušková zpívá, dvanáct gymnazistů drží stráž a katafalk je prázdný: Mozart leží ve Vídni.",
+        "zh": "小城圣尼古拉教堂，1791年12月14日。约瑟芬娜·杜舍克在歌唱，十二个学生守在一旁。灵台上是空的，莫扎特葬在维也纳。",
+        "de": "St. Nikolaus auf der Kleinseite, 14. Dezember 1791. Josepha Duschek singt, zwölf Schüler halten Wache, und das Trauergerüst ist leer: Mozart liegt in Wien."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mozart_and_Prague",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1791",
+          "description": {
+            "en": "Czech Academy of Sciences: the Prague Requiem for Mozart, with the newspaper page of 1791 (in Czech)",
+            "cz": "Akademie věd ČR: pražské rekviem za Mozarta, s dobovou stránkou novin",
+            "zh": "捷克科学院：布拉格为莫扎特举行的安魂弥撒，附1791年的报纸版面（捷克语）",
+            "de": "Tschechische Akademie der Wissenschaften: das Prager Requiem für Mozart, mit der Zeitungsseite von 1791 (auf Tschechisch)"
+          },
+          "url": "https://www.avcr.cz/cs/fotoreportaze/Malo-znama-historie-Prazsti-hudebnici-usporadali-requiem-za-Mozarta/"
+        },
+        {
+          "label": "1798",
+          "description": {
+            "en": "Project Gutenberg: Niemetschek's life of Mozart (in German)",
+            "cz": "Project Gutenberg: Němečkův životopis Mozarta (německy)",
+            "zh": "古登堡计划：内梅切克的《莫扎特传》（德语）",
+            "de": "Project Gutenberg: Niemetscheks Lebensbeschreibung Mozarts"
+          },
+          "url": "https://www.gutenberg.org/ebooks/29474"
+        }
+      ]
+    }
+  },
+  // Sources: Czech Radio, Toulky ceskou minulosti 645 (after J. Novotny's book: shop, announcement of March 1790, Macbeth
+  // affair, calendar at 10 kr and its print runs, titles, last illness, funeral); aulos.cz (Zlate pulkolo opened 27 Feb 1790,
+  // Dominikanska from Oct 1793); T. Dufka, thesis Charles University 2011 (Schoenfeld's Czech paper stopped 1792-1796 for
+  // want of subscribers); prazskypantheon.cz (second quote); euro.cz (Pelcl's advice, sale to Jakub Schoenfeld 1824;
+  // cs wiki says 1823). NB it was the son, not Kramerius, who died in the Karlov poorhouse (1861); cs wiki mixes them up.
+  {
+    "slug": "krameriuss-newspaper-1789",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1792.02,
+    "year": {
+      "en": "1789–1792",
+      "cz": "1789–1792",
+      "zh": "1789–1792年",
+      "de": "1789–1792"
+    },
+    "title": {
+      "en": "Mr Kramerius's Newspaper",
+      "cz": "Noviny pana Krameria",
+      "zh": "克拉梅留斯的报纸",
+      "de": "Die Zeitung des Herrn Kramerius"
+    },
+    "hookLine": {
+      "en": "How do you save a language? With weather forecasts, robber knights and a walled-up maiden.",
+      "cz": "Jak zachránit jazyk? Předpovědí počasí, rytíři a zazděnou slečnou.",
+      "zh": "怎样救活一门语言？靠天气预报、骑士，还有一位被砌进墙里的小姐。",
+      "de": "Wie rettet man eine Sprache? Mit Wettervorhersagen, Rittern und einem eingemauerten Fräulein."
+    },
+    "summary": {
+      "en": "At the beginning of 1792 the university was still waiting for the [[link:the-crown-comes-home-1791]]professor of Czech[[/link]] it had been promised. A farmer from Poděbrady was not going to attend lectures anyway. Somebody had to bring Czech to him, and somebody had been doing just that for two and a half years.\n\nHis name was Václav Matěj Kramerius, and he was a tailor's son from Klatovy. We last saw him in the [[link:the-shed-on-the-horse-market-1786]]wooden theatre on the Horse Market[[/link]], cheering in print. At that time he was editing the Czech newspaper of the printer Schönfeld. It all began with a quarrel: in 1789 the two men fell out.\n\nSo in July Kramerius started a newspaper of his own. He put his name in the title. At first he sold Czech books from his own flat.\n\nEarly in 1790 he found a shop in Michalská Street, in a house called the Golden Semicircle. In his paper he announced:\n\n[[quote:0]]\n\nHe called it the Czech Expedition. It had nothing to do with explorers: it was the office that sent things out. Newspapers and books went off by cart to the villages, and money and letters came back.\n\nThe new shop soon had visitors: the police. Someone had reported that Czech translations of Macbeth and Schiller's Robbers had been printed without the censor's permission. Schönfeld had printed them, and he pointed at Kramerius. The police searched and found nothing. [[b]]The reprimand went to Schönfeld.[[/b]] In 1792 his Czech newspaper ran out of subscribers and stopped for several years.\n\nWhat did Kramerius sell? His greatest success was a calendar for ten kreuzers, with Catholic and Protestant holidays side by side, the weather for the whole year, advice for the farm and a few stories. Other books had print runs of a few hundred. The calendar sold in the thousands.\n\nThen came the Bohemian Amazons, Rübezahl, Arabian tales, and The Walled-Up Maiden. Most were translated, and nobody called them great literature. But they sold, and [[b]]the ghosts and knights paid for the serious books that lost money[[/b]]: old chronicles, travel accounts, lessons for farmers. He had no doubt that Czech was up to all of it:\n\n[[quote:1]]\n\nAnd when the professor finally arrived, he told his students to read Kramerius's newspaper if they wanted to learn good Czech.\n\nIt was also a family business. In 1791 he married Jenovéfa, a goldsmith's daughter, and her dowry enlarged the shop. They kept it going for almost twenty years. When he fell ill in 1808 she stood behind the counter, while he lay in bed dictating the newspaper to their son, not yet sixteen. He died on 22 March. Crowds from Prague and from the country walked with him to Olšany.\n\nThe son had less luck. In the 1820s he had to sell the newspaper. [[b]]The buyer's name was Schönfeld.[[/b]]\n\nToday the National Library puts old Czech newspapers online for anyone to read. The system is called Kramerius.",
+      "cz": "Začátkem roku 1792 univerzita pořád čekala na slíbeného [[link:the-crown-comes-home-1791]]profesora češtiny[[/link]]. Sedlák z Poděbradska by na přednášky stejně nechodil. Někdo mu musel češtinu přivézt a někdo to už dva a půl roku dělal.\n\nJmenoval se Václav Matěj Kramerius a byl to syn krejčího z Klatov. Naposledy jsme ho viděli v [[link:the-shed-on-the-horse-market-1786]]dřevěném divadle na Koňském trhu[[/link]], jak v novinách jásá. Tehdy redigoval české noviny tiskaře Schönfelda. Všechno začalo hádkou: roku 1789 se ti dva ve zlém rozešli.\n\nA tak v červenci začal Kramerius vydávat noviny vlastní. Do názvu si dal své jméno. České knihy zpočátku prodával doma v bytě.\n\nZačátkem roku 1790 našel krám v Michalské ulici, v domě U Zlatého půlkola. V novinách oznámil:\n\n[[quote:0]]\n\nPodnik nazval Česká expedice. S cestovateli neměla nic společného, prostě se odtud expedovalo. Noviny a knihy odjížděly na vozech do vesnic, zpátky přicházely dopisy a peníze.\n\nNový krám brzy navštívila policie. Kdosi udal, že české překlady Macbetha a Schillerových Loupežníků vyšly bez povolení cenzury. Vytiskl je Schönfeld a ten ukázal na Krameria. Policie prohledala krám a nenašla nic. [[b]]Důtku dostal Schönfeld.[[/b]] Roku 1792 jeho českým novinám došli předplatitelé a na několik let přestaly vycházet.\n\nCo Kramerius prodával? Největší úspěch měl kalendář za deset krejcarů: katolické a evangelické svátky vedle sebe, počasí na celý rok, rady do hospodářství a pár povídek. Jiné knihy vycházely v několika stovkách výtisků. Kalendáře se prodávaly po tisících.\n\nPak přišly České Amazonky, Rybrcol, arabské pohádky a Zazděná slečna. Většinou to byly překlady a za velkou literaturu je nikdo nepovažoval. Ale prodávaly se a [[b]]strašidla a rytíři platili vážné knihy, které prodělávaly[[/b]]: staré kroniky, cestopisy, naučení pro sedláky. Že čeština zvládne všechno, o tom nepochyboval:\n\n[[quote:1]]\n\nA když se univerzita profesora konečně dočkala, radil studentům, ať čtou Krameriovy noviny, chtějí-li se naučit dobře česky.\n\nByl to i rodinný podnik. Roku 1791 si vzal Jenovéfu, dceru zlatníka, a její věno krám rozšířilo. Vydrželo jim to skoro dvacet let. Když roku 1808 ulehl, stála za pultem ona a on z postele diktoval noviny synovi, kterému ještě nebylo šestnáct. Zemřel 22. března. Na Olšany ho doprovázely zástupy z Prahy i z venkova.\n\nSyn už takové štěstí neměl. Ve dvacátých letech musel noviny prodat. [[b]]Kupec se jmenoval Schönfeld.[[/b]]\n\nNárodní knihovna dnes dává staré české noviny na internet, aby si je mohl přečíst každý. Ten systém se jmenuje Kramerius.",
+      "zh": "1792年初，大学还在等那位答应好的[[link:the-crown-comes-home-1791]]捷克语教授[[/link]]。不过波杰布拉迪的农民反正也不会来听课，得有人把捷克语送到他手里。有个人已经这样干了两年半。\n\n他叫瓦茨拉夫·马捷伊·克拉梅留斯，克拉托维一个裁缝的儿子。上次见到他，是在[[link:the-shed-on-the-horse-market-1786]]马市的木头剧院[[/link]]，他正在报上欢呼。那时他替印刷商舍恩费尔德编捷克语报纸。事情就是从吵架开始的：1789年，两个人闹翻了。\n\n7月，克拉梅留斯办起了自己的报纸，把名字也写进了报名。捷克语书呢，起初就在自己家里卖。\n\n1790年初，他在米哈尔街找到一间铺子，那栋房子叫“金色半圆”。他在报上宣布：\n\n[[quote:0]]\n\n铺子叫“捷克发行所”。报纸和书从这里装上马车，送到各个村子；信和钱再从村里送回来。\n\n新铺子很快来了客人：警察。有人举报，捷克语版的《麦克白》和席勒的《强盗》没经过审查就印了。书是舍恩费尔德印的，他却指向克拉梅留斯。警察搜了一遍，什么也没找到。[[b]]最后挨训的是舍恩费尔德。[[/b]]1792年，他的捷克语报纸订户太少，停了好几年。\n\n克拉梅留斯都卖什么？最成功的是一本日历，只要十个克罗伊策：天主教和新教的节日排在一起，有全年的天气，有种地的建议，还有几篇小故事。别的书一次印几百本，日历一卖就是几千本。\n\n接着是《捷克的亚马逊女战士》、山神吕贝察尔、阿拉伯童话，还有《砌进墙里的小姐》。大多是翻译来的，谁也不说它们是伟大的文学。可是它们卖得动，[[b]]鬼怪和骑士赚的钱，养活了那些赔本的正经书[[/b]]：古老的编年史、游记、给农民的知识读本。捷克语什么都能写，这一点他从不怀疑：\n\n[[quote:1]]\n\n后来大学终于等到了那位教授。教授告诉学生，想学好捷克语，就去读克拉梅留斯的报纸。\n\n这也是一门家庭生意。1791年，他娶了金匠的女儿耶诺薇法，她的嫁妆让铺子扩大了。这份报纸，他们办了快二十年。1808年他病倒，她站柜台，他躺在床上口述报纸，让还不满十六岁的儿子记下来。3月22日，他去世了。布拉格人和乡下人成群结队，送他到奥尔萨内。\n\n儿子没有这么好的运气。1820年代，他只好把报纸卖掉。[[b]]买家姓舍恩费尔德。[[/b]]\n\n今天，国家图书馆把捷克的旧报纸放到网上，谁都可以读。这套系统的名字，就叫“克拉梅留斯”。",
+      "de": "Anfang 1792 wartete die Universität noch immer auf den versprochenen [[link:the-crown-comes-home-1791]]Professor für Tschechisch[[/link]]. Ein Bauer aus der Gegend von Podiebrad hätte ohnehin keine Vorlesung besucht. Jemand musste ihm das Tschechische bringen, und jemand tat das schon seit zweieinhalb Jahren.\n\nEr hieß Václav Matěj Kramerius und war ein Schneidersohn aus Klattau. Zuletzt sahen wir ihn im [[link:the-shed-on-the-horse-market-1786]]Holztheater auf dem Rossmarkt[[/link]], wie er in der Zeitung jubelte. Damals redigierte er das tschechische Blatt des Druckers Schönfeld. Alles begann mit einem Streit: 1789 gingen die beiden im Bösen auseinander.\n\nAlso gründete Kramerius im Juli eine eigene Zeitung. Seinen Namen setzte er in den Titel. Tschechische Bücher verkaufte er anfangs in seiner Wohnung.\n\nAnfang 1790 fand er einen Laden in der Michaelsgasse, im Haus Zum Goldenen Halbkreis. In seiner Zeitung gab er bekannt:\n\n[[quote:0]]\n\nEr nannte ihn die Tschechische Expedition. Mit Forschungsreisenden hatte sie nichts zu tun, hier wurde einfach expediert. Zeitungen und Bücher fuhren auf Wagen in die Dörfer, Briefe und Geld kamen zurück.\n\nBald bekam der neue Laden Besuch: von der Polizei. Jemand hatte angezeigt, dass tschechische Übersetzungen von Macbeth und Schillers Räubern ohne Erlaubnis der Zensur gedruckt worden waren. Gedruckt hatte sie Schönfeld, und der zeigte auf Kramerius. Die Polizei suchte und fand nichts. [[b]]Den Verweis bekam Schönfeld.[[/b]] 1792 gingen seiner tschechischen Zeitung die Abonnenten aus, und sie erschien mehrere Jahre nicht mehr.\n\nWas verkaufte Kramerius? Sein größter Erfolg war ein Kalender für zehn Kreuzer: katholische und evangelische Feiertage nebeneinander, das Wetter für das ganze Jahr, Ratschläge für den Hof und ein paar Geschichten. Andere Bücher erschienen in einigen Hundert Exemplaren. Der Kalender verkaufte sich zu Tausenden.\n\nDann kamen die Böhmischen Amazonen, Rübezahl, arabische Märchen und Das eingemauerte Fräulein. Das meiste war übersetzt, und niemand hielt es für große Literatur. Aber es verkaufte sich, und [[b]]die Gespenster und Ritter bezahlten die ernsten Bücher, die Verlust machten[[/b]]: alte Chroniken, Reiseberichte, Lehrreiches für Bauern. Dass das Tschechische alles konnte, bezweifelte er nie:\n\n[[quote:1]]\n\nUnd als der Professor endlich kam, riet er seinen Studenten, die Zeitung von Kramerius zu lesen, wenn sie gutes Tschechisch lernen wollten.\n\nEs war auch ein Familienbetrieb. 1791 heiratete er Jenovéfa, die Tochter eines Goldschmieds, und ihre Mitgift vergrößerte den Laden. Fast zwanzig Jahre lang hielten sie durch. Als er 1808 krank wurde, stand sie hinter dem Ladentisch, und er diktierte die Zeitung vom Bett aus dem Sohn, der noch keine sechzehn war. Am 22. März starb er. Scharen aus Prag und vom Land begleiteten ihn nach Olšany.\n\nDer Sohn hatte weniger Glück. In den 1820er Jahren musste er die Zeitung verkaufen. [[b]]Der Käufer hieß Schönfeld.[[/b]]\n\nHeute stellt die Nationalbibliothek alte tschechische Zeitungen ins Netz, damit jeder sie lesen kann. Das System heißt Kramerius."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "To all my sincere friends, lovers of things Czech, I make known that my own Czech Expedition has been set up in the Old Town, in the house called the Golden Semicircle, next to the Iron Door. … I shall also see to it that all Czech books may be had in this newly established Expedition.",
+          "cz": "Všem svým upřímným přátelům, milovníkům českých věcí, … známo činím, že má vlastní Česká expedicí zřízena jest na Starém Městě v tak řečeném domě U Zlatého půlkola vedle Železných dveří. … Také při tom hleděti budu, aby všecky české knihy v této nově zřízené expedicí k dostání byly.",
+          "zh": "谨告知我所有真诚的朋友、捷克事物的爱好者：我自己的捷克发行所已经在旧城开张，就在铁门旁边、名叫“金色半圆”的房子里。……我也会尽力，让所有的捷克语书都能在这家新开的发行所买到。",
+          "de": "Allen meinen aufrichtigen Freunden, den Liebhabern tschechischer Dinge, gebe ich bekannt, dass meine eigene Tschechische Expedition in der Altstadt errichtet ist, im sogenannten Haus Zum Goldenen Halbkreis neben der Eisernen Tür. … Auch werde ich darauf sehen, dass alle tschechischen Bücher in dieser neu errichteten Expedition zu haben sind."
+        },
+        "attribution": {
+          "en": "Václav Matěj Kramerius in his newspaper, March 1790",
+          "cz": "Václav Matěj Kramerius ve svých novinách, březen 1790",
+          "zh": "瓦茨拉夫·马捷伊·克拉梅留斯，载于他自己的报纸，1790年3月",
+          "de": "Václav Matěj Kramerius in seiner Zeitung, März 1790"
+        }
+      },
+      {
+        "text": {
+          "en": "Our Czech language is surely so spacious and so rich in words that we can write all manner of the most beautiful stories in it.",
+          "cz": "Zajisté jazyk náš český tak jest prostranný a na slova hojný, že v něm všelijaké příběhy nejkrásnější spisovati můžeme.",
+          "zh": "我们的捷克语确实如此宽广，词汇如此丰富，各种最美的故事，都可以用它来写。",
+          "de": "Gewiss ist unsere tschechische Sprache so weit und so reich an Wörtern, dass wir in ihr allerlei der schönsten Geschichten schreiben können."
+        },
+        "attribution": {
+          "en": "Václav Matěj Kramerius",
+          "cz": "Václav Matěj Kramerius",
+          "zh": "瓦茨拉夫·马捷伊·克拉梅留斯",
+          "de": "Václav Matěj Kramerius"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pametni-deska-vaclava-mateje-krameria",
+        "relation": {
+          "en": "The house At the Three Silver Roses: the Czech Expedition moved here from Michalská Street in the 1790s, and Kramerius died here",
+          "cz": "Dům U Tří stříbrných růží: Česká expedice se sem v 90. letech přestěhovala z Michalské ulice a Kramerius tu zemřel",
+          "zh": "“三朵银玫瑰”楼：1790年代，捷克发行所从米哈尔街搬到这里，克拉梅留斯也在这里去世",
+          "de": "Das Haus Zu den drei silbernen Rosen: In den 1790er Jahren zog die Tschechische Expedition aus der Michaelsgasse hierher, und hier starb Kramerius"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Kramerius was buried here in March 1808",
+          "cz": "V březnu 1808 tu byl Kramerius pohřben",
+          "zh": "1808年3月，克拉梅留斯葬在这里",
+          "de": "Hier wurde Kramerius im März 1808 begraben"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The library's online system for old newspapers and books bears his name",
+          "cz": "Digitální knihovna starých novin a knih tu nese jeho jméno",
+          "zh": "这里的旧报刊数字图书馆，用的就是他的名字",
+          "de": "Das Online-System der Bibliothek für alte Zeitungen und Bücher trägt seinen Namen"
+        }
+      }
+    ],
+    "images": [
+      "/history/krameriuss-newspaper-1789.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Czech Expedition around 1790. The police find a cat, Schönfeld gets a cold nose, and the ghosts and knights bring in the money.",
+        "cz": "Česká expedice kolem roku 1790. Policie našla kočku, Schönfeldovi mrzne nos a strašidla s rytíři vydělávají peníze.",
+        "zh": "1790年前后的捷克发行所。警察搜出一只猫，舍恩费尔德在窗外挨冻，鬼怪和骑士负责赚钱。",
+        "de": "Die Tschechische Expedition um 1790. Die Polizei findet eine Katze, Schönfeld holt sich eine kalte Nase, und Gespenster und Ritter verdienen das Geld."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/V%C3%A1clav_Mat%C4%9Bj_Kramerius",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1790",
+          "description": {
+            "en": "Czech Radio: the story of the Czech Expedition (in Czech)",
+            "cz": "Český rozhlas: příběh České expedice",
+            "zh": "捷克广播电台：捷克发行所的故事（捷克语）",
+            "de": "Tschechischer Rundfunk: die Geschichte der Tschechischen Expedition (auf Tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/645-schuzka-ceska-expedici-7940454"
+        }
+      ]
+    }
+  },
+  // Sources: T. Dufka, thesis Charles University 2011 (Bastille report 1 Aug 1789, ban of 15 Aug until mid-1790, decree of
+  // 9 Feb 1793, Parizek's book allowed and banned in 1793, Kramerius's and Vavak's texts); P. Hubackova, thesis Charles
+  // University 2021 (coronation, feast of 12 Aug 1792 after the official Beschreibung, Vavak's count of 26,730 lamps, Jenik of
+  // Bratrice on the looted stalls and the song, ball "U Vusinu" on 20 Jan 1793). Declaration of war 20 Apr 1792. Bonaparte
+  // made brigadier general 22 Dec 1793 after Toulon.
+  // Francis, the war and the coronation: T. Hubackova, thesis, Charles University (link 1792); Joseph's letter in Wolfsgruber, Franz I., vol. 2,
+  // 1899, p. 15; Robespierre: Discours, Project Gutenberg 29775.
+  {
+    "slug": "news-from-paris-1793",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1792.3,
+    "year": {
+      "en": "1789–1792",
+      "cz": "1789–1792",
+      "zh": "1789–1792年",
+      "de": "1789–1792"
+    },
+    "title": {
+      "en": "News from Paris",
+      "cz": "Zprávy z Paříže",
+      "zh": "巴黎来的消息",
+      "de": "Nachrichten aus Paris"
+    },
+    "hookLine": {
+      "en": "Kramerius prints that the Bastille has fallen. Two weeks later he may print nothing more about France.",
+      "cz": "Kramerius otiskne, že padla Bastila. Za dva týdny už o Francii nesmí ani slovo.",
+      "zh": "巴士底狱被攻下了，克拉梅留斯登了报。两个星期后，法国的事他一个字也不能写了。",
+      "de": "Kramerius druckt, dass die Bastille gefallen ist. Zwei Wochen später darf er über Frankreich kein Wort mehr schreiben."
+    },
+    "summary": {
+      "en": "Back to the time when [[link:krameriuss-newspaper-1789]]Kramerius's newspaper[[/link]] was not yet a month old. On 1 August 1789 it carried a piece of news from Paris: the Bastille had fallen. Kramerius rather approved. A few reforms would do France good.\n\nTwo weeks later the authorities forbade Czech newspapers to write anything more about France. For almost a year his readers learned all about the Turkish war instead.\n\nIn July 1790 he was allowed to mention France again. He owed his readers an explanation, and he could not very well blame the censor:\n\n[[quote:0]]\n\nFrom then on the Revolution stood in the paper among everything else. In February 1791 French priests were refusing the new oath to the state, and in the same issue a fifteen-year-old student had run away from his parents in Prague: round face, scratch on the upper lip, green coat with yellow buttons. Anyone who caught him was to report to the Czech Expedition.\n\nKramerius's mood had changed. The French were taking away the Church's land, and he did not like that at all. In July 1791 he told his readers, over two whole issues, about another runaway: King Louis XVI of France, who had been caught too.\n\nLouis XVI had been stopped on his way to the border, where French nobles were waiting. They had fled earlier and were gathering troops on the Rhine. His wife Marie Antoinette was also the Emperor's sister.\n\nIn August 1791 Leopold stepped forward together with the King of Prussia. Some thirty years earlier the two houses had fought each other to the last over Silesia, and [[link:streets-without-paving-1757]]Prague had been shelled[[/link]] for it. Now France had made them friends. Together they declared that they would help Louis XVI, provided all the other powers joined in.\n\nLeopold knew that Britain would not. [[b]]It was meant to sound dangerous and commit him to nothing.[[/b]] In Paris they heard only the dangerous part.\n\nThere almost everyone soon wanted war, though not for the same reason. The Revolution's best speakers wanted to carry freedom to other nations. Louis XVI was still king, but had little say since his flight. He wanted a war too, but for a reason he could not say aloud. One of the few who warned against it was Robespierre:\n\n[[quote:1]]\n\nOn 1 March 1792 Leopold died after three days' illness. His son Francis was twenty-four. On 20 April France declared war on him, because Austria was sheltering the runaway nobles and stirring up Europe.\n\nUnder the new constitution only the King could propose a war. So Louis XVI went to the Assembly and proposed one against his own wife's nephew, hoping that the nephew would win, put down the rebels and give him his power back. [[b]]The Queen secretly passed French war plans to the Austrians.[[/b]]\n\nThe war was declared on the \"King of Hungary and Bohemia\" alone, so that the other German states would stay out of it. [[b]]Francis had not yet been crowned as either.[[/b]]\n\nFrancis had grown up in Florence. At sixteen he was sent to Vienna, so that his uncle [[link:the-emperor-who-failed-at-everything-1790]]Joseph[[/link]] could make an emperor of him. Joseph wrote down what he thought of the boy and gave it to him to read:\n\n[[quote:2]]\n\nThe boy was then to show it to his tutor. Francis grew up careful and thorough, liked plain clothes and feared nothing so much as a revolution. He said of himself that he would have made a good court official.\n\nIn April he had told the Bohemians that he was too busy to be crowned that year. Then came the war, and he found the time: Hungary in June, the Empire in Frankfurt on 14 July, the very anniversary of the Bastille, and Prague on 9 August.\n\nThe great bell of St Vitus rang from six in the morning. On the altar lay two gilded loaves with his name on them, beside white and red wine. Francis was anointed with oil and dried with cotton, bread and salt. When the crown was on his head, guns fired from the walls, so the whole town knew how far they had got. At the banquet in the Vladislav Hall it was taken off again and put on a little table, so that he could eat.\n\nThat day the [[link:the-count-builds-a-theatre-1783]]Nostitz Theatre[[/link]] had put a Czech play on the programme, free of charge. It had something to make up for: on his last visit Francis had left before the second act was over.\n\nKramerius left the coronation out of his paper. [[b]]It was the same as last year's, and he had described that one already.[[/b]]\n\nThe next day in Paris the crowd stormed the royal palace, and Louis XVI lost his throne. That news was still on the road, and Prague was busy [[link:the-ham-was-only-painted-1792]]giving its peasants a feast[[/link]].",
+      "cz": "Vraťme se do doby, kdy [[link:krameriuss-newspaper-1789]]Krameriovým novinám[[/link]] ještě nebyl ani měsíc. 1. srpna 1789 otiskly zprávu z Paříže: padla Bastila. Kramerius to viděl spíš vlídně. Pár reforem Francii prospěje.\n\nZa dva týdny úřady českým novinám zakázaly psát o Francii cokoli dalšího. Skoro rok se tak čtenáři dozvídali hlavně o turecké válce.\n\nV červenci 1790 směl Francii zase zmínit. Čtenářům dlužil vysvětlení a na cenzora to dost dobře svést nemohl:\n\n[[quote:0]]\n\nOd té doby stála revoluce v novinách mezi vším ostatním. V únoru 1791 odmítali francouzští kněží novou přísahu státu a v témže čísle utekl rodičům v Praze patnáctiletý student: tvář kulatá, na horním rtu škrábnutí, zelený kabát se žlutými knoflíky. Kdo by ho chytil, ať to ohlásí v České expedici.\n\nKramerius mezitím změnil náladu. Francouzi brali církvi půdu a to se mu vůbec nelíbilo. V červenci 1791 vyprávěl čtenářům ve dvou číslech o dalším uprchlíkovi: o francouzském králi Ludvíku XVI. Toho chytili také.\n\nLudvíka XVI. zastavili cestou k hranicím, kde čekali francouzští šlechtici. Ti utekli už dřív a na Rýně sbírali vojsko. Jeho žena Marie Antoinetta byla navíc císařova sestra.\n\nV srpnu 1791 vystoupil Leopold společně s pruským králem. Před nějakými třiceti lety se oba rody rvaly na život a na smrt o Slezsko a [[link:streets-without-paving-1757]]Praha kvůli tomu zažila ostřelování[[/link]]. Teď je Francie usmířila. Společně prohlásili, že Ludvíku XVI. pomohou, pokud se přidají všechny ostatní mocnosti.\n\nLeopold věděl, že Británie se nepřidá. [[b]]Mělo to znít nebezpečně a k ničemu ho to nezavazovalo.[[/b]] V Paříži slyšeli jen to nebezpečné.\n\nVálku tam brzy chtěl skoro každý, jen ne ze stejného důvodu. Nejlepší řečníci revoluce chtěli nést svobodu jiným národům. Ludvík XVI. byl pořád králem, ale od útěku měl pramálo slova. Válku chtěl také, ale důvod nahlas říct nemohl. K těm několika, kdo varovali, patřil Robespierre:\n\n[[quote:1]]\n\n1. března 1792 zemřel po třech dnech nemoci Leopold. Jeho synu Františkovi bylo čtyřiadvacet. 20. dubna mu Francie vyhlásila válku, protože Rakousko poskytovalo útočiště uprchlým šlechticům a popouzelo Evropu.\n\nPodle nové ústavy směl válku navrhnout jen král. A tak Ludvík XVI. přišel do shromáždění a navrhl válku proti synovci vlastní ženy. Doufal přitom, že synovec vyhraje, vzbouřence zkrotí a jemu vrátí moc. [[b]]Královna tajně posílala Rakušanům francouzské válečné plány.[[/b]]\n\nVálka byla vyhlášena jen „králi uherskému a českému“, aby se do ní nepletly ostatní německé státy. [[b]]František ještě nebyl korunován ani jedním z nich.[[/b]]\n\nFrantišek vyrostl ve Florencii. V šestnácti ho poslali do Vídně, aby z něj strýc [[link:the-emperor-who-failed-at-everything-1790]]Josef[[/link]] udělal císaře. Josef sepsal, co si o chlapci myslí, a dal mu to přečíst:\n\n[[quote:2]]\n\nPotom to měl ještě ukázat svému vychovateli. Z Františka vyrostl člověk opatrný a pečlivý, nosil rád prosté šaty a ničeho se nebál tolik jako revoluce. Sám o sobě říkal, že by z něj byl dobrý dvorní rada.\n\nV dubnu Čechům vzkázal, že se letos korunovat nenechá, má moc práce. Pak přišla válka a čas se našel: v červnu Uhry, 14. července ve Frankfurtu Říše, přesně na výročí Bastily, a 9. srpna Praha.\n\nNejvětší svatovítský zvon vyzváněl od šesti ráno. Na oltáři ležely dva pozlacené bochníky s jeho jménem a vedle nich bílé a červené víno. Františka pomazali olejem a osušili bavlnou, chlebem a solí. Když měl korunu na hlavě, vypálila děla z hradeb, takže celé město vědělo, jak jsou daleko. Při hostině ve Vladislavském sále mu ji zase sundali a položili na stolek, aby se mohl najíst.\n\nNa ten den nasadilo [[link:the-count-builds-a-theatre-1783]]Nosticovo divadlo[[/link]] českou hru, a to se vstupem zdarma. Mělo co napravovat: při poslední návštěvě odešel František ještě během druhého jednání.\n\nKramerius korunovaci v novinách vynechal. [[b]]Byl stejný jako loni a ten loňský už popsal.[[/b]]\n\nDen nato vzal v Paříži dav útokem královský palác a Ludvík XVI. přišel o trůn. Ta zpráva byla ještě na cestě a Praha měla plno práce: [[link:the-ham-was-only-painted-1792]]strojila hostinu pro sedláky[[/link]].",
+      "zh": "先回到[[link:krameriuss-newspaper-1789]]克拉梅留斯的报纸[[/link]]还没满月的时候。1789年8月1日，它登出一条巴黎来的消息：巴士底狱被攻下了。克拉梅留斯觉得这事还不坏，法国是该改革改革。\n\n两个星期后，官府下令，捷克语报纸不许再写法国的事。将近一年里，读者看到的主要是土耳其战争。\n\n1790年7月，他又可以提法国了。总得给读者一个交代，可又不好说是审查官不让写：\n\n[[quote:0]]\n\n从此，革命就和别的消息挤在同一份报纸上。1791年2月，法国的神父不肯向国家宣誓；同一期上，布拉格一个十五岁的学生离家出走了：圆脸，上嘴唇有道划痕，穿绿外套，黄扣子。谁抓到他，请通知捷克发行所。\n\n克拉梅留斯的心情也变了。法国人没收了教会的土地，这让他很不喜欢。1791年7月，他用了两期报纸，讲另一个离家出走的人：法国国王路易十六。这一位也被抓回来了。\n\n路易十六是在往边境跑的路上被拦下的。那边有法国贵族在等他，他们早就逃了出去，在莱茵河边招兵买马。王后玛丽·安托瓦内特，又是利奥波德皇帝的妹妹。\n\n1791年8月，利奥波德和普鲁士国王一起出面了。三十多年前，这两家还为西里西亚打得你死我活，[[link:streets-without-paving-1757]]布拉格也跟着挨了炮弹[[/link]]。现在为了法国的事，他们握手言和，联名声明：愿意帮路易十六一把，只要其他大国全都参加。\n\n利奥波德知道，英国不会参加。[[b]]这话听着吓人，其实什么也没答应。[[/b]]巴黎人只听见了吓人的那一半。\n\n那边很快几乎人人都想打仗，想的却不是一回事。革命派里最会演讲的那些人，想把自由带给别的民族。路易十六被抓回来以后，还是国王，说话却不太算数了。他也想打，理由却不能说出口。少数几个劝阻的人里，有罗伯斯庇尔：\n\n[[quote:1]]\n\n1792年3月1日，利奥波德病了三天就去世了。儿子弗朗茨二十四岁。4月20日，法国向他宣战，理由是奥地利收留逃亡的贵族，煽动全欧洲。\n\n按新宪法，只有国王才能提议开战。于是路易十六走进议会，提议攻打自己妻子的侄子，心里却盼着这个侄子打赢，把造反的人镇压下去，再把权力还给他。[[b]]王后还悄悄把法军的作战计划送给了奥地利人。[[/b]]\n\n宣战的对象只写“匈牙利和波希米亚国王”，好让别的德意志邦国不要插手。[[b]]这两顶王冠，弗朗茨还一顶都没戴上。[[/b]]\n\n弗朗茨在佛罗伦萨长大，十六岁被送到维也纳，让伯父[[link:the-emperor-who-failed-at-everything-1790]]约瑟夫[[/link]]把他教成皇帝。约瑟夫把对这孩子的看法写下来，交给他自己读：\n\n[[quote:2]]\n\n读完，还得拿去给老师看。弗朗茨长成了一个谨慎仔细的人，爱穿朴素的衣服，最怕的就是革命。他说过，自己会是个不错的宫廷参事。\n\n4月，他还告诉波希米亚人，今年太忙，不加冕了。仗一打起来，时间就有了：6月是匈牙利；7月14日在法兰克福，正好是巴士底狱被攻下的纪念日；8月9日，轮到布拉格。\n\n早上六点，圣维特最大的钟就响了。祭坛上摆着两个镀金的大面包，上面有他的名字，旁边是白葡萄酒和红葡萄酒。弗朗茨涂了圣油，再用棉花、面包和盐擦干。王冠一戴上，城墙上就放炮，全城都知道进行到哪一步了。到了弗拉迪斯拉夫大厅的宴会上，王冠又被摘下来，放在小桌子上，好让他吃饭。\n\n那天，[[link:the-count-builds-a-theatre-1783]]诺斯蒂茨剧院[[/link]]安排了一出捷克语戏，免费入场。剧院正想挽回面子：上一次弗朗茨来看戏，第二幕没演完就走了。\n\n克拉梅留斯没有写这场加冕礼。[[b]]跟去年的一样，去年他已经写过了。[[/b]]\n\n第二天，巴黎民众攻进王宫，路易十六丢了王位。消息还在路上，布拉格正忙着[[link:the-ham-was-only-painted-1792]]请农民吃大餐[[/link]]。",
+      "de": "Zurück in die Zeit, als die [[link:krameriuss-newspaper-1789]]Zeitung von Kramerius[[/link]] noch keinen Monat alt war. Am 1. August 1789 brachte sie eine Nachricht aus Paris: Die Bastille war gefallen. Kramerius fand das gar nicht so schlecht. Ein paar Reformen würden Frankreich guttun.\n\nZwei Wochen später verboten die Behörden den tschechischen Zeitungen, noch irgendetwas über Frankreich zu schreiben. Fast ein Jahr lang erfuhren die Leser dafür umso mehr über den Türkenkrieg.\n\nIm Juli 1790 durfte er Frankreich wieder erwähnen. Er schuldete seinen Lesern eine Erklärung, und dem Zensor konnte er schlecht die Schuld geben:\n\n[[quote:0]]\n\nVon nun an stand die Revolution in der Zeitung zwischen allem anderen. Im Februar 1791 verweigerten französische Priester den neuen Eid auf den Staat, und in derselben Ausgabe war in Prag ein fünfzehnjähriger Student seinen Eltern davongelaufen: rundes Gesicht, Kratzer auf der Oberlippe, grüner Rock mit gelben Knöpfen. Wer ihn fasste, sollte sich bei der Tschechischen Expedition melden.\n\nDie Stimmung von Kramerius war umgeschlagen. Die Franzosen nahmen der Kirche ihr Land, und das gefiel ihm gar nicht. Im Juli 1791 erzählte er in zwei Ausgaben von einem weiteren Ausreißer: König Ludwig XVI. von Frankreich. Auch den hatte man gefasst.\n\nLudwig XVI. hatte man auf dem Weg zur Grenze gefasst, wo französische Adlige warteten. Sie waren schon früher geflohen und sammelten am Rhein Truppen. Seine Frau Marie Antoinette war zudem die Schwester des Kaisers.\n\nIm August 1791 trat Leopold gemeinsam mit dem König von Preußen auf. Gut dreißig Jahre zuvor hatten sich die beiden Häuser erbittert um Schlesien geschlagen, und [[link:streets-without-paving-1757]]Prag war dafür beschossen worden[[/link]]. Nun hatte Frankreich sie versöhnt. Gemeinsam erklärten sie, sie würden Ludwig XVI. helfen, sofern alle anderen Mächte mitmachten.\n\nLeopold wusste, dass Großbritannien nicht mitmachen würde. [[b]]Es sollte gefährlich klingen und ihn zu nichts verpflichten.[[/b]] In Paris hörte man nur das Gefährliche.\n\nDort wollte bald fast jeder den Krieg, nur nicht aus demselben Grund. Die besten Redner der Revolution wollten anderen Völkern die Freiheit bringen. Ludwig XVI. war noch immer König, hatte seit seiner Flucht aber wenig zu sagen. Auch er wollte den Krieg, aber den Grund konnte er nicht laut sagen. Zu den wenigen, die warnten, gehörte Robespierre:\n\n[[quote:1]]\n\nAm 1. März 1792 starb Leopold nach drei Tagen Krankheit. Sein Sohn Franz war vierundzwanzig. Am 20. April erklärte Frankreich ihm den Krieg, weil Österreich die geflohenen Adligen beherberge und Europa aufhetze.\n\nNach der neuen Verfassung durfte nur der König einen Krieg vorschlagen. Also ging Ludwig XVI. in die Nationalversammlung und schlug einen gegen den Neffen seiner eigenen Frau vor, in der Hoffnung, dass der Neffe gewann, die Aufrührer niederwarf und ihm seine Macht zurückgab. [[b]]Die Königin gab den Österreichern heimlich französische Kriegspläne weiter.[[/b]]\n\nErklärt wurde der Krieg nur dem „König von Ungarn und Böhmen“, damit sich die übrigen deutschen Staaten heraushielten. [[b]]Gekrönt war Franz noch in keinem von beiden.[[/b]]\n\nFranz war in Florenz aufgewachsen. Mit sechzehn schickte man ihn nach Wien, wo sein Onkel [[link:the-emperor-who-failed-at-everything-1790]]Joseph[[/link]] einen Kaiser aus ihm machen sollte. Joseph schrieb auf, was er von dem Jungen hielt, und gab es ihm zu lesen:\n\n[[quote:2]]\n\nDanach sollte er es noch seinem Erzieher zeigen. Aus Franz wurde ein vorsichtiger, gründlicher Mann, der schlichte Kleidung mochte und nichts so fürchtete wie eine Revolution. Von sich selbst sagte er, er gäbe einen guten Hofrat ab.\n\nIm April hatte er den Böhmen mitgeteilt, für eine Krönung habe er in diesem Jahr zu viel zu tun. Dann kam der Krieg, und die Zeit fand sich: im Juni Ungarn, am 14. Juli in Frankfurt das Reich, genau am Jahrestag der Bastille, und am 9. August Prag.\n\nDie größte Glocke des Veitsdoms läutete ab sechs Uhr früh. Auf dem Altar lagen zwei vergoldete Brotlaibe mit seinem Namen, daneben weißer und roter Wein. Franz wurde mit Öl gesalbt und mit Baumwolle, Brot und Salz abgetrocknet. Als er die Krone auf dem Kopf hatte, schossen die Kanonen von den Mauern, und die ganze Stadt wusste, wie weit man war. Beim Festmahl im Wladislawsaal nahm man sie ihm wieder ab und legte sie auf ein Tischchen, damit er essen konnte.\n\nFür diesen Tag hatte das [[link:the-count-builds-a-theatre-1783]]Nostitz-Theater[[/link]] ein tschechisches Stück angesetzt, bei freiem Eintritt. Es hatte etwas gutzumachen: Bei seinem letzten Besuch war Franz noch während des zweiten Akts gegangen.\n\nKramerius ließ die Krönung in seiner Zeitung aus. [[b]]Sie war wie die vom Vorjahr, und die hatte er schon beschrieben.[[/b]]\n\nAm Tag darauf stürmte in Paris die Menge das Königsschloss, und Ludwig XVI. verlor seinen Thron. Diese Nachricht war noch unterwegs, und Prag war damit beschäftigt, [[link:the-ham-was-only-painted-1792]]seinen Bauern ein Festmahl zu geben[[/link]]."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Many important reasons have held us back, so that for a long time we have passed over the French events in silence … now that they have calmed down, we shall be free to write something more important about this kingdom from time to time.",
+          "cz": "Mnohé důležité příčiny zdržely nás, že sme francouzských příběhů za dlouhý čas mlčením pominuli … Po takovém tedy utišení volno nám bude vždy někdy cosi důležitějšího o tomto království psáti.",
+          "zh": "有许多重要的缘故拦住了我们，使我们长久以来对法国的事情闭口不提……如今既已平息，我们便可以时不时写一点关于这个王国的要紧事了。",
+          "de": "Viele wichtige Gründe haben uns zurückgehalten, sodass wir die französischen Begebenheiten lange Zeit mit Schweigen übergangen haben … Nach solcher Beruhigung wird es uns freistehen, hin und wieder etwas Wichtigeres über dieses Königreich zu schreiben."
+        },
+        "attribution": {
+          "en": "Václav Matěj Kramerius in his newspaper, 10 July 1790",
+          "cz": "Václav Matěj Kramerius ve svých novinách, 10. července 1790",
+          "zh": "瓦茨拉夫·马捷伊·克拉梅留斯，载于他自己的报纸，1790年7月10日",
+          "de": "Václav Matěj Kramerius in seiner Zeitung, 10. Juli 1790"
+        }
+      },
+      {
+        "text": {
+          "en": "The most extravagant idea that can arise in a politician's head is to believe that a people need only enter another country with weapons in hand to make it adopt their laws and their constitution. No one likes armed missionaries.",
+          "cz": "Nejvýstřednější nápad, jaký se může v hlavě politika zrodit, je věřit, že národu stačí vtrhnout se zbraní v ruce k cizímu národu, aby ho přiměl přijmout své zákony a svou ústavu. Ozbrojené misionáře nemá nikdo rád.",
+          "zh": "一个政治家的脑袋里能冒出的最荒唐的念头，就是以为一个民族只要拿着武器闯进另一个民族家里，就能让人家接受自己的法律和宪法。没有人喜欢带着武器的传教士。",
+          "de": "Die verstiegenste Idee, die im Kopf eines Politikers entstehen kann, ist der Glaube, ein Volk brauche nur mit der Waffe in der Hand bei einem fremden Volk einzudringen, um es zur Annahme seiner Gesetze und seiner Verfassung zu bringen. Niemand liebt bewaffnete Missionare."
+        },
+        "attribution": {
+          "en": "Maximilien Robespierre at the Jacobin Club, Paris, 2 January 1792",
+          "cz": "Maximilien Robespierre v klubu jakobínů, Paříž, 2. ledna 1792",
+          "zh": "马克西米连·罗伯斯庇尔，在巴黎雅各宾俱乐部的演讲，1792年1月2日",
+          "de": "Maximilien Robespierre im Jakobinerklub, Paris, 2. Januar 1792"
+        }
+      },
+      {
+        "text": {
+          "en": "… backward in strength and growth, and still far behind in skill and bearing in physical exercises; in short, a so-called spoiled mother's boy, who considers everything he does, or that concerns his own person, to be immensely great and dangerous …",
+          "cz": "… v síle a růstu opožděný, v tělesných cvičeních, obratnosti a způsobech pozadu, zkrátka představuje tak zvané zhýčkané dítko, které považuje za ohromné a nebezpečné vše, co dělá nebo co jeho osoby týká …",
+          "zh": "……力气和个头都长得慢，体操的灵巧和仪态也差得远，总之，就是所谓被妈妈宠坏的孩子，凡是他自己做的事，凡是跟他本人有关的事，都看得无比重大，无比危险……",
+          "de": "… in Kräften und Wachstum verspätet, an Geschicklichkeit und an Anstand in körperlichen Übungen noch weit zurück, kurz ein sogenanntes verzogenes Mutterkindchen, welches für unendlich groß und gefährlich alles dasjenige beurteilet, was es tut oder was seine Person betrifft …"
+        },
+        "attribution": {
+          "en": "Emperor Joseph II on his nephew Francis, aged seventeen",
+          "cz": "Císař Josef II. o svém sedmnáctiletém synovci Františkovi",
+          "zh": "皇帝约瑟夫二世评十七岁的侄子弗朗茨",
+          "de": "Kaiser Joseph II. über seinen siebzehnjährigen Neffen Franz"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Francis was crowned King of Bohemia here on 9 August 1792",
+          "cz": "František tu byl 9. srpna 1792 korunován českým králem",
+          "zh": "1792年8月9日，弗朗茨在这里加冕为波希米亚国王",
+          "de": "Hier wurde Franz am 9. August 1792 zum König von Böhmen gekrönt"
+        }
+      },
+      {
+        "slug": "vladislavsky-sal",
+        "relation": {
+          "en": "The coronation banquet of 9 August 1792 was held here",
+          "cz": "Tady se 9. srpna 1792 konala korunovační hostina",
+          "zh": "1792年8月9日的加冕宴会就在这里举行",
+          "de": "Hier fand am 9. August 1792 das Krönungsmahl statt"
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Then the Nostitz Theatre: a free Czech play was planned here for coronation day, 9 August 1792",
+          "cz": "Tehdy Nosticovo divadlo: na den korunovace 9. srpna 1792 tu chystali českou hru se vstupem zdarma",
+          "zh": "当时叫诺斯蒂茨剧院：1792年8月9日加冕当天，这里安排了一出免费的捷克语戏",
+          "de": "Damals das Nostitz-Theater: Für den Krönungstag, den 9. August 1792, war hier ein tschechisches Stück bei freiem Eintritt geplant"
+        }
+      }
+    ],
+    "images": [
+      "/history/news-from-paris-1793.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "In front of the Czech Expedition, 1791. One runaway is in the newspaper, the other is just turning the corner.",
+        "cz": "Před Českou expedicí, 1791. Jeden uprchlík je v novinách, druhý právě mizí za rohem.",
+        "zh": "捷克发行所门前，1791年。一个离家出走的在报纸上，另一个正拐过街角。",
+        "de": "Vor der Tschechischen Expedition, 1791. Der eine Ausreißer steht in der Zeitung, der andere biegt gerade um die Ecke."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1793",
+          "description": {
+            "en": "Charles University: a thesis on Czech pamphlets against the French Revolution, with Kramerius's texts (in Czech)",
+            "cz": "Univerzita Karlova: diplomová práce o českých tiscích proti Francouzské revoluci, s Krameriovými texty",
+            "zh": "查理大学：关于捷克语反法国大革命小册子的论文，附克拉梅留斯原文（捷克语）",
+            "de": "Karls-Universität: eine Arbeit über tschechische Schriften gegen die Französische Revolution, mit Texten von Kramerius (auf Tschechisch)"
+          },
+          "url": "https://dspace.cuni.cz/handle/20.500.11956/31941"
+        },
+        {
+          "label": "1792",
+          "description": {
+            "en": "Charles University: a thesis on the 1792 coronation and the Bubeneč feast (in Czech)",
+            "cz": "Univerzita Karlova: diplomová práce o korunovaci 1792 a slavnosti v Bubenči",
+            "zh": "查理大学：关于1792年加冕与布贝内奇盛宴的论文（捷克语）",
+            "de": "Karls-Universität: eine Arbeit über die Krönung von 1792 und das Fest in Bubentsch (auf Tschechisch)"
+          },
+          "url": "https://dspace.cuni.cz/handle/20.500.11956/148188"
+        }
+      ]
+    }
+  },
+  // General facts after en wiki (French Revolution, Women's March, Flight to Varennes, Reign of Terror: 16,594 sentences; Let them eat cake).
+  {
+    "slug": "what-happened-in-paris-1789",
+    "era": "revival-industrialization",
+    "cardType": "background",
+    "tone": "humorous",
+    "startYear": 1792.31,
+    "year": {
+      "en": "1789–1794",
+      "cz": "1789–1794",
+      "zh": "1789–1794年",
+      "de": "1789–1794"
+    },
+    "title": {
+      "en": "What Happened in Paris?",
+      "cz": "Co se stalo v Paříži?",
+      "zh": "巴黎发生了什么？",
+      "de": "Was geschah in Paris?"
+    },
+    "hookLine": {
+      "en": "It began with an empty treasury and dear bread. It ended with a new calendar and a great many heads.",
+      "cz": "Začalo to prázdnou pokladnou a drahým chlebem. Skončilo to novým kalendářem a spoustou hlav.",
+      "zh": "开头是国库空了，面包贵了。结尾是一本新日历，和许多落地的人头。",
+      "de": "Es begann mit einer leeren Kasse und teurem Brot. Es endete mit einem neuen Kalender und sehr vielen Köpfen."
+    },
+    "summary": {
+      "en": "In 1788 half of what the French state took in went on paying its debts. One of the reasons was a war it had won: France had helped the Americans get rid of their king.\n\nSomebody had to pay. The clergy and the nobles paid very little tax and wished to keep it that way. The harvest had failed. In Paris a worker spent about half his wages on bread.\n\nSo in May 1789 Louis XVI called the Estates General, an assembly that had last met in 1614. It had three estates: clergy, nobles and everybody else. A priest named Sieyès had just written a pamphlet about everybody else:\n\n[[quote:0]]\n\nIn June the third estate declared that it was the nation. When they found their hall locked, they moved to a nearby tennis court and swore not to part until France had a constitution.\n\nOn 14 July the people of Paris stormed the Bastille, a royal fortress. They had come mainly for gunpowder. [[b]]There were seven prisoners inside.[[/b]]\n\nIn August the assembly swept away the lords' old rights and wrote a declaration that began:\n\n[[quote:1]]\n\nIn Bohemia the peasants were still doing [[link:the-golden-patent-1775]]unpaid labour for their lords[[/link]]. It is easy to see why the officials in Prague did not want that sentence translated.\n\nIn October thousands of market women marched to Versailles in the rain, because there was no bread, and brought the King back to Paris. Marie Antoinette is supposed to have said: \"Let them eat cake.\" She never did. The story is older than her time in France.\n\nIn June 1791 the royal family fled by night in a large coach. At a posting station the postmaster recognised the King, perhaps from his portrait on a banknote.\n\nIn 1792 came the war, the storming of the palace and the republic. The republic even got a new calendar. A week now had ten days. [[b]]There was still only one day of rest.[[/b]]\n\nIn January 1793 the King was beheaded. Enemies stood at the borders, and Paris began to look for them at home. In a little over a year the courts passed more than sixteen thousand death sentences. One deputy, Vergniaud, had seen it coming:\n\n[[quote:2]]\n\nHe was guillotined that October. In July 1794 it was the turn of Robespierre, who had sent so many others there.\n\nThe terror ended. The sentence about free and equal people did not go away again. [[b]]In Bohemia unpaid labour lasted until 1848.[[/b]]",
+      "cz": "Roku 1788 padla polovina příjmů francouzského státu na splácení dluhů. Mohla za to i jedna vyhraná válka: Francie pomohla Američanům zbavit se jejich krále.\n\nNěkdo to musel zaplatit. Duchovní a šlechta platili na daních velmi málo a chtěli, aby to tak zůstalo. Úroda selhala. Pařížský dělník dával za chléb asi polovinu mzdy.\n\nA tak Ludvík XVI. v květnu 1789 svolal generální stavy, které se naposledy sešly roku 1614. Stavy byly tři: duchovní, šlechta a všichni ostatní. O těch ostatních právě napsal brožuru kněz Sieyès:\n\n[[quote:0]]\n\nV červnu třetí stav prohlásil, že národ je on. Když našel svůj sál zamčený, přesunul se do nedaleké míčovny a přísahal, že se nerozejde, dokud Francie nebude mít ústavu.\n\n14. července vzali Pařížané útokem královskou pevnost Bastilu. Přišli si hlavně pro střelný prach. [[b]]Vězňů bylo uvnitř sedm.[[/b]]\n\nV srpnu shromáždění smetlo stará panská práva a sepsalo prohlášení, které začínalo takto:\n\n[[quote:1]]\n\nV Čechách sedláci pořád [[link:the-golden-patent-1775]]robotovali na panském[[/link]]. Není těžké pochopit, proč pražští úředníci o překlad té věty nestáli.\n\nV říjnu šly tisíce trhovkyň v dešti do Versailles, protože nebyl chléb, a krále si odvedly do Paříže. Marie Antoinetta prý řekla: „Ať jedí koláče.“ Neřekla to. Ta historka je starší než její pobyt ve Francii.\n\nV červnu 1791 královská rodina v noci uprchla ve velkém kočáře. Na jedné přepřahací stanici krále poznal poštmistr, snad podle portrétu na bankovce.\n\nRok 1792 přinesl válku, útok na palác a republiku. Republika si pořídila i nový kalendář. Týden měl teď deset dní. [[b]]Volný den zůstal jen jeden.[[/b]]\n\nV lednu 1793 krále sťali. Na hranicích stáli nepřátelé a Paříž je začala hledat i doma. Za něco přes rok vynesly soudy víc než šestnáct tisíc rozsudků smrti. Jeden z poslanců, Vergniaud, to tušil:\n\n[[quote:2]]\n\nV říjnu téhož roku skončil pod gilotinou. V červenci 1794 přišel na řadu Robespierre, který tam poslal tolik jiných.\n\nTeror skončil. Ta věta o svobodných a rovných lidech už ze světa nezmizela. [[b]]V Čechách trvala robota do roku 1848.[[/b]]",
+      "zh": "1788年，法国收上来的钱，一半要拿去还债。欠债的原因之一，是一场打赢了的仗：法国帮美国人摆脱了他们的国王。\n\n总得有人出钱。教士和贵族交的税很少，也希望一直这样下去。偏偏庄稼又歉收，巴黎的工人挣的钱，大约一半都花在面包上。\n\n1789年5月，路易十六只好召开三级会议，上一次开会还是1614年。三个等级是：教士，贵族，还有其他所有人。关于这“其他所有人”，一位叫西哀士的神父刚写了本小册子：\n\n[[quote:0]]\n\n6月，第三等级宣布，他们就是国民。他们发现会场锁了门，就搬到附近一个室内网球场，发誓法国没有宪法，他们就不散会。\n\n7月14日，巴黎人攻下了王家堡垒巴士底狱。他们主要是来找火药的。[[b]]里面关着的犯人，一共七个。[[/b]]\n\n8月，议会扫掉了领主的旧特权，写了一份宣言，开头是：\n\n[[quote:1]]\n\n这时波希米亚的农民，还在[[link:the-golden-patent-1775]]给领主白干活[[/link]]。布拉格的官员为什么不愿意看到这句话译成捷克语，不难理解。\n\n10月，没有面包，几千名市场上的妇女冒雨走到凡尔赛，把国王带回了巴黎。据说玛丽·安托瓦内特讲过：“让他们吃蛋糕好了。”她没说过。这个故事，比她到法国的时间还早。\n\n1791年6月，国王一家坐着一辆大马车连夜逃跑。在一处驿站，站长认出了国王，可能是因为他的头像就印在钞票上。\n\n1792年，战争来了，王宫被攻破，法国成了共和国。共和国连日历都换了新的，一个星期改成十天。[[b]]休息日还是只有一天。[[/b]]\n\n1793年1月，国王被砍了头。敌人就在边境，巴黎开始在自己人里找敌人。一年多的时间里，法庭判了一万六千多个死刑。议员韦尼奥早就料到了：\n\n[[quote:2]]\n\n那年10月，他自己上了断头台。1794年7月，轮到了罗伯斯庇尔，把许多人送上去的，正是他。\n\n恐怖结束了。可是“自由平等”那句话，再也收不回去了。[[b]]在波希米亚，农民给领主白干活，一直干到1848年。[[/b]]",
+      "de": "1788 ging die Hälfte der französischen Staatseinnahmen für die Schulden drauf. Mit schuld war ein gewonnener Krieg: Frankreich hatte den Amerikanern geholfen, ihren König loszuwerden.\n\nJemand musste zahlen. Geistliche und Adlige zahlten sehr wenig Steuern und wollten, dass es so bleibt. Die Ernte war schlecht. Ein Pariser Arbeiter gab etwa die Hälfte seines Lohns für Brot aus.\n\nAlso berief Ludwig XVI. im Mai 1789 die Generalstände ein, die zuletzt 1614 getagt hatten. Es gab drei Stände: Geistliche, Adlige und alle anderen. Über alle anderen hatte ein Priester namens Sieyès gerade eine Broschüre geschrieben:\n\n[[quote:0]]\n\nIm Juni erklärte der dritte Stand, er sei die Nation. Als er seinen Saal verschlossen fand, zog er in ein nahes Ballhaus und schwor, nicht auseinanderzugehen, bis Frankreich eine Verfassung habe.\n\nAm 14. Juli stürmten die Pariser die Bastille, eine königliche Festung. Sie waren vor allem wegen des Schießpulvers gekommen. [[b]]Drinnen saßen sieben Gefangene.[[/b]]\n\nIm August fegte die Versammlung die alten Herrenrechte hinweg und verfasste eine Erklärung, die so begann:\n\n[[quote:1]]\n\nIn Böhmen leisteten die Bauern noch immer [[link:the-golden-patent-1775]]Fronarbeit für ihre Herren[[/link]]. Man versteht leicht, warum die Prager Beamten diesen Satz nicht übersetzt sehen wollten.\n\nIm Oktober zogen Tausende Marktfrauen im Regen nach Versailles, weil es kein Brot gab, und holten den König nach Paris. Marie Antoinette soll gesagt haben: „Dann sollen sie doch Kuchen essen.“ Das hat sie nie gesagt. Die Geschichte ist älter als ihre Zeit in Frankreich.\n\nIm Juni 1791 floh die königliche Familie bei Nacht in einer großen Kutsche. An einer Poststation erkannte der Postmeister den König, vielleicht nach seinem Bild auf einem Geldschein.\n\n1792 kamen der Krieg, der Sturm auf das Schloss und die Republik. Die Republik bekam sogar einen neuen Kalender. Eine Woche hatte nun zehn Tage. [[b]]Frei war weiterhin nur einer.[[/b]]\n\nIm Januar 1793 wurde der König enthauptet. An den Grenzen standen Feinde, und Paris begann, sie auch zu Hause zu suchen. In gut einem Jahr fällten die Gerichte mehr als sechzehntausend Todesurteile. Der Abgeordnete Vergniaud hatte es geahnt:\n\n[[quote:2]]\n\nIm Oktober desselben Jahres kam er selbst unter die Guillotine. Im Juli 1794 war Robespierre an der Reihe, der so viele andere dorthin geschickt hatte.\n\nDer Terror endete. Der Satz von den freien und gleichen Menschen verschwand nicht mehr. [[b]]In Böhmen dauerte die Fronarbeit bis 1848.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "What is the third estate? Everything. What has it been until now in the political order? Nothing. What does it ask? To become something.",
+          "cz": "Co je třetí stav? Všechno. Čím byl až dosud v politickém řádu? Ničím. Co žádá? Aby se něčím stal.",
+          "zh": "第三等级是什么？是一切。到目前为止，它在政治秩序里是什么？什么也不是。它要求什么？要求成为点什么。",
+          "de": "Was ist der dritte Stand? Alles. Was ist er bis jetzt in der politischen Ordnung gewesen? Nichts. Was verlangt er? Etwas zu werden."
+        },
+        "attribution": {
+          "en": "Emmanuel Joseph Sieyès, What Is the Third Estate?, January 1789",
+          "cz": "Emmanuel Joseph Sieyès, Co je třetí stav?, leden 1789",
+          "zh": "西哀士《第三等级是什么？》，1789年1月",
+          "de": "Emmanuel Joseph Sieyès, Was ist der dritte Stand?, Januar 1789"
+        }
+      },
+      {
+        "text": {
+          "en": "Men are born and remain free and equal in rights.",
+          "cz": "Lidé se rodí a zůstávají svobodnými a rovnými ve svých právech.",
+          "zh": "在权利方面，人生来是自由平等的，而且始终如此。",
+          "de": "Die Menschen werden frei und gleich an Rechten geboren und bleiben es."
+        },
+        "attribution": {
+          "en": "Declaration of the Rights of Man and of the Citizen, Article 1, August 1789",
+          "cz": "Deklarace práv člověka a občana, článek 1, srpen 1789",
+          "zh": "《人权和公民权宣言》第一条，1789年8月",
+          "de": "Erklärung der Menschen- und Bürgerrechte, Artikel 1, August 1789"
+        }
+      },
+      {
+        "text": {
+          "en": "It is to be feared that the Revolution, like Saturn, will devour all its children one after another.",
+          "cz": "Je třeba se obávat, že revoluce jako Saturn pohltí postupně všechny své děti.",
+          "zh": "恐怕革命会像萨图尔努斯一样，把自己的孩子一个接一个全部吞掉。",
+          "de": "Es steht zu befürchten, dass die Revolution wie Saturn nach und nach alle ihre Kinder verschlingt."
+        },
+        "attribution": {
+          "en": "Pierre Vergniaud in the National Convention, March 1793",
+          "cz": "Pierre Vergniaud v Národním konventu, březen 1793",
+          "zh": "皮埃尔·韦尼奥在国民公会上的发言，1793年3月",
+          "de": "Pierre Vergniaud im Nationalkonvent, März 1793"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "images": [],
+    "imageCaptions": [],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/French_Revolution"
+  },
+  // Source: P. Hubackova, thesis Charles University 2021, ch. 5.4 (official Beschreibung, Vavak, Jenik of Bratrice, parish register of
+  // St Nicholas: six weddings; Hroch on the brides; ball "U Vusinu" on 20 Jan 1793 after Kramerius's paper of 26 Jan).
+  {
+    "slug": "the-ham-was-only-painted-1792",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1792.61,
+    "year": {
+      "en": "12 August 1792",
+      "cz": "12. srpna 1792",
+      "zh": "1792年8月12日",
+      "de": "12. August 1792"
+    },
+    "title": {
+      "en": "The Ham Was Only Painted",
+      "cz": "Šunka byla jen malovaná",
+      "zh": "画上的火腿",
+      "de": "Der Schinken war nur gemalt"
+    },
+    "hookLine": {
+      "en": "The nobles invite the peasants to a feast in Stromovka. Forty thousand people come, and the food does not last.",
+      "cz": "Páni zvou sedláky na slavnost do Stromovky. Přijde čtyřicet tisíc lidí a jídlo nevystačí.",
+      "zh": "贵族请农民到斯特罗莫夫卡吃大餐。来了四万人，饭却没吃上。",
+      "de": "Die Herren laden die Bauern zum Fest in den Baumgarten. Vierzigtausend kommen, und das Essen reicht nicht."
+    },
+    "summary": {
+      "en": "Francis was crowned on 9 August 1792, barely six weeks after it had been announced. With [[link:news-from-paris-1793]]the news coming from Paris[[/link]], it seemed wise not to wait.\n\nThe Bohemian nobles had one more idea. In France the people had turned against their lords. In Prague the lords would show the people how much they were loved, with a harvest festival in Stromovka.\n\nA committee of five was set up, all of them counts and barons. Every district was to send ten young peasant couples in local costume, one of them about to marry. The bride had to be poor, virtuous and about twenty. She would get three hundred gulden.\n\nThe Litoměřice district found a perfect girl, poor and one of seven children. Only she had no fiancé. Prague wrote back: let her find one quickly, or at least somebody willing to play the part.\n\nOn 12 August more than forty thousand people came. The authorities had printed a leaflet, mostly about where to park the carriages. In the drained pond there was dancing around twenty-four maypoles. Vavák, the village headman of Milčice, counted 26,730 lamps around it.\n\nOxen with gilded horns pulled carts with two statues of harvest gods. They were supposed to have the faces of the King and Queen, but nobody could find a good portrait. The Queen crowned a farmer's daughter as rose queen. Francis answered a village headman in Czech.\n\nAt the hunting lodge more than three thousand bottles stood ready for the noble guests. For the country people there were wooden stalls along the avenue, each with a painted sign: a ham, a beer barrel. But others had already plundered them. The invited villagers stood in the heat, hungry and thirsty.\n\nThen a careless lamplighter set fire to a triumphal arch. The official report found a kind word for that too:\n\n[[quote:0]]\n\nThe villagers wrote a report of their own, and it could be sung:\n\n[[quote:1]]\n\nTwo days later the couples could marry in St Nicholas in the Lesser Town. There were twenty-two of them. [[b]]Six did.[[/b]] Some brides went home and declared that they would not have the man: he had been forced on them only for the trip to Prague.\n\nThe nobles had enjoyed themselves. On 20 January 1793 they gave a ball in the Old Town, dressed as peasants, and played at a village wedding. [[b]]The next morning in Paris, Louis XVI was led to the guillotine.[[/b]]",
+      "cz": "Františka korunovali 9. srpna 1792, sotva šest týdnů po ohlášení. Podle toho, [[link:news-from-paris-1793]]jaké zprávy chodily z Paříže[[/link]], se zdálo rozumné nečekat.\n\nČeští páni měli ještě jeden nápad. Ve Francii se lid obrátil proti pánům. V Praze páni lidu ukážou, jak ho mají rádi, a to dožínkami ve Stromovce.\n\nUstavili pětičlennou komisi, samé hrabata a barony. Každý kraj měl poslat deset mladých selských párů v místním kroji a jeden z nich měl být před svatbou. Nevěsta měla být chudá, počestná a kolem dvaceti. Dostane tři sta zlatých.\n\nLitoměřický kraj našel ideální dívku, chudou a ze sedmi dětí. Jen ženicha neměla. Praha odepsala: ať si ho rychle najde, nebo aspoň sežene někoho, kdo ho zahraje.\n\n12. srpna přišlo přes čtyřicet tisíc lidí. Úřady vydaly leták, většinou o tom, kde mají stát kočáry. Ve vypuštěném rybníku se tančilo kolem čtyřiadvaceti májek. Vavák, rychtář z Milčic, kolem něj napočítal 26 730 lamp.\n\nVoli s pozlacenými rohy táhli vozy, na jednom stály sochy dvou božstev úrody. Měly mít tváře krále a královny, ale nenašel se vhodný portrét. Královna korunovala selskou dceru na růžovou královnu. František odpověděl jednomu rychtáři česky.\n\nU loveckého zámečku čekalo na urozené hosty přes tři tisíce lahví. Pro venkovany stály v aleji prkenné boudy a na každé visel malovaný štít: šunka nebo pivní sud. Jenže boudy už vybrali jiní. Pozvaní venkované stáli v horku o hladu a žízni.\n\nPak nepozorný osvětlovač zapálil slavobránu. Úřední zpráva i pro to našla vlídné slovo:\n\n[[quote:0]]\n\nVenkované podali vlastní zprávu a dala se zpívat:\n\n[[quote:1]]\n\nZa dva dny se páry mohly vzít u svatého Mikuláše na Malé Straně. Bylo jich dvaadvacet. [[b]]Vzalo se šest.[[/b]] Některé nevěsty doma prohlásily, že si ženicha nevezmou: vnutili jim ho jen kvůli cestě do Prahy.\n\nPáni se bavili dobře. 20. ledna 1793 uspořádali na Starém Městě ples, převlékli se za sedláky a hráli si na selskou svatbu. [[b]]Příští ráno vedli v Paříži Ludvíka XVI. pod gilotinu.[[/b]]",
+      "zh": "1792年8月9日，弗朗茨加冕了，从宣布到办完，才六个星期。看看[[link:news-from-paris-1793]]巴黎来的消息[[/link]]，还是别拖的好。\n\n波希米亚贵族还想了个主意。在法国，老百姓起来反对老爷；在布拉格，老爷们要让老百姓看看，自己有多爱他们。办法是在斯特罗莫夫卡办一场丰收节。\n\n五位伯爵和男爵组成了委员会。每个地区要送来十对年轻农民，穿上本地的衣裳，其中一对得是快结婚的新人。新娘要穷，要品行端正，要二十岁上下，能得三百盾。\n\n利托梅日采地区找到了一位再合适不过的姑娘，家里穷，兄弟姐妹七个。只是她没有未婚夫。布拉格回信说：让她赶快找一个，实在不行，就找个人来演。\n\n8月12日，来了四万多人。官府印了传单，讲的多半是马车该停在哪里。放干了水的池塘里，大家围着二十四根五月柱跳舞。米尔奇采村的村长瓦瓦克数了数池塘边的灯：26730盏。\n\n角上镀金的牛拉着彩车，其中一辆载着两尊丰收神像。本来想照着国王和王后的脸来做，可是找不到合适的画像。王后给一位农民的女儿戴上花冠，封她做玫瑰女王。有位村长上前致意，弗朗茨用捷克语回了话。\n\n小猎宫那边，给贵客备了三千多瓶酒。给乡下人准备的，是林荫道上一排木板棚，棚上挂着画：画火腿的有肉，画酒桶的有啤酒。可是棚子早被别人抢空了。请来的客人站在大太阳底下，又饿又渴。\n\n接着，一个粗心的点灯人把凯旋门点着了。官方报告连这件事也夸了一句：\n\n[[quote:0]]\n\n乡下人也写了份报告，是可以唱的：\n\n[[quote:1]]\n\n两天后，新人们可以在小城圣尼古拉教堂成婚。一共二十二对。[[b]]真结了婚的，六对。[[/b]]有几位新娘回家就说，这个新郎她不要：是别人硬塞给她的，只为了来一趟布拉格。\n\n贵族们倒是玩得很开心。1793年1月20日，他们在旧城办舞会，扮成农民，演了一场乡下婚礼。[[b]]第二天上午，在巴黎，路易十六被送上了断头台。[[/b]]",
+      "de": "Franz wurde am 9. August 1792 gekrönt, kaum sechs Wochen nach der Ankündigung. Bei den [[link:news-from-paris-1793]]Nachrichten aus Paris[[/link]] schien es klug, nicht zu warten.\n\nDie böhmischen Herren hatten noch eine Idee. In Frankreich hatte sich das Volk gegen seine Herren gewandt. In Prag würden die Herren dem Volk zeigen, wie sehr sie es liebten, und zwar mit einem Erntefest im Baumgarten.\n\nMan setzte einen fünfköpfigen Ausschuss ein, lauter Grafen und Freiherren. Jeder Kreis sollte zehn junge Bauernpaare in Landestracht schicken, darunter ein Brautpaar. Die Braut musste arm, tugendhaft und um die zwanzig sein. Sie bekam dreihundert Gulden.\n\nDer Kreis Leitmeritz fand ein ideales Mädchen, arm und eines von sieben Kindern. Nur einen Bräutigam hatte sie nicht. Prag schrieb zurück: Sie solle rasch einen finden oder wenigstens jemanden, der ihn spielt.\n\nAm 12. August kamen mehr als vierzigtausend Menschen. Die Behörden hatten ein Flugblatt gedruckt, größtenteils darüber, wo die Kutschen parken sollten. Im trockengelegten Teich tanzte man um vierundzwanzig Maibäume. Vavák, der Dorfrichter von Milčice, zählte ringsum 26 730 Lampen.\n\nOchsen mit vergoldeten Hörnern zogen Wagen, auf einem standen zwei Erntegottheiten. Sie sollten die Gesichter von König und Königin tragen, aber es fand sich kein brauchbares Porträt. Die Königin krönte eine Bauerntochter zur Rosenkönigin. Franz antwortete einem Dorfrichter auf Tschechisch.\n\nAm Jagdschloss standen für die vornehmen Gäste über dreitausend Flaschen bereit. Für die Landleute gab es in der Allee Bretterbuden, jede mit einem gemalten Schild: ein Schinken, ein Bierfass. Doch andere hatten sie längst geplündert. Die geladenen Landleute standen hungrig und durstig in der Hitze.\n\nDann setzte ein unachtsamer Lampenanzünder einen Triumphbogen in Brand. Der amtliche Bericht fand auch dafür ein freundliches Wort:\n\n[[quote:0]]\n\nDie Landleute verfassten einen eigenen Bericht, und den konnte man singen:\n\n[[quote:1]]\n\nZwei Tage später konnten die Paare in St. Nikolaus auf der Kleinseite heiraten. Es waren zweiundzwanzig. [[b]]Sechs taten es.[[/b]] Manche Braut erklärte zu Hause, sie nehme den Mann nicht: Man habe ihn ihr nur für die Reise nach Prag aufgedrängt.\n\nDie Herren hatten sich gut unterhalten. Am 20. Januar 1793 gaben sie in der Altstadt einen Ball, verkleideten sich als Bauern und spielten Dorfhochzeit. [[b]]Am nächsten Morgen führte man in Paris Ludwig XVI. zur Guillotine.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "In a few minutes all danger was past, and the burning of the triumphal arch, 51 feet high, now offered a splendid spectacle, which the whole crowd calmly watched like a bonfire that was part of the festive arrangements.",
+          "cz": "Za pár minut veškeré nebezpečí pominulo a požár slavobrány vysoké 51 stop teď poskytoval nádhernou podívanou, na niž celý dav klidně hleděl jako na oslavný oheň, který patří k slavnostnímu programu.",
+          "zh": "几分钟后，一切危险都过去了。五十一尺高的凯旋门烧了起来，成了一幅壮丽的景象。全场的人平静地看着，仿佛这堆篝火也是庆典安排的一部分。",
+          "de": "In wenigen Minuten war alle Gefahr vorüber, und der Brand der 51 Schuhe hohen Ehrenpforte stellte nun ein prächtiges Schauspiel dar, welchem die ganze Volksmenge, als einem Freudenfeuer, das ein Teil der festlichen Anstalten wäre, ruhig zusah."
+        },
+        "attribution": {
+          "en": "Official description of the harvest and rose festival, Prague, 1792",
+          "cz": "Úřední popis dožínkové a růžové slavnosti, Praha 1792",
+          "zh": "《丰收节与玫瑰节纪事》，官方出版，布拉格，1792年",
+          "de": "Beschreibung des Ernte- und Rosenfestes, Prag 1792"
+        }
+      },
+      {
+        "text": {
+          "en": "Hark, you lads, and hear it told what happened in Bubeneč! … Only hams of paint on show, and not a scrap to swallow. … Next time leave us well alone, we'll be your fools no longer. For the honour, many thanks, but we shall not come again.",
+          "cz": "Poslechněte, mládenci! Co se stalo v Bubenči: … Jen malované šunky A k žrádlu ani bžunky. … Nás příště nechte s pokojem, My víc bláznama nebudem; Za tu slávu pěkně děkujem, Ale na věky víc nepřijdem.",
+          "zh": "小伙子们，听我说，布贝内奇出了什么事！……火腿全是画出来的，能吃的一点儿没有。……下回别再来烦我们，我们不再当傻瓜。这份光荣多谢啦，可我们永远不来了。",
+          "de": "Hört, ihr Burschen, hört mir zu, was in Bubentsch ist geschehen! … Schinken gab es nur gemalt, und zu fressen keinen Bissen. … Lasst uns nächstes Mal in Ruh, wir sind nicht mehr eure Narren. Für die Ehre schönen Dank, doch wir kommen niemals wieder."
+        },
+        "attribution": {
+          "en": "Popular song of 1792, preserved in the memoirs of Jan Jeník of Bratřice",
+          "cz": "Lidová píseň z roku 1792, dochovaná v pamětech Jana Jeníka z Bratřic",
+          "zh": "1792年民谣，见于扬·耶尼克的回忆录",
+          "de": "Volkslied von 1792, überliefert in den Erinnerungen von Jan Jeník von Bratřice"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "stromovka-park",
+        "relation": {
+          "en": "The great peasant feast of 12 August 1792 was held here, in and around the drained pond",
+          "cz": "Velká selská slavnost 12. srpna 1792 se konala tady, ve vypuštěném rybníku a kolem něj",
+          "zh": "1792年8月12日的农民盛宴就办在这里，办在放干了水的池塘里和池塘边",
+          "de": "Hier fand am 12. August 1792 das große Bauernfest statt, im trockengelegten Teich und rundherum"
+        }
+      },
+      {
+        "slug": "slechtova-restaurace",
+        "relation": {
+          "en": "Then a small hunting lodge: the King and Queen watched the feast from here and held their own ball",
+          "cz": "Tehdy malý lovecký zámeček: královský pár odtud slavnost sledoval a měl tu vlastní ples",
+          "zh": "当时是一座小猎宫：国王和王后在这里看热闹，也在这里开自己的舞会",
+          "de": "Damals ein kleines Jagdschloss: Von hier sah das Königspaar dem Fest zu, und hier gab es seinen eigenen Ball"
+        }
+      },
+      {
+        "slug": "st-nicholas-mala-strana",
+        "relation": {
+          "en": "Six of the twenty-two couples were married here on 14 August 1792",
+          "cz": "14. srpna 1792 se tu vzalo šest z dvaadvaceti párů",
+          "zh": "1792年8月14日，二十二对新人里有六对在这里成了婚",
+          "de": "Hier heirateten am 14. August 1792 sechs der zweiundzwanzig Paare"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-ham-was-only-painted-1792.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Stromovka, 12 August 1792. The court has champagne, the guests have a picture of a ham, and the triumphal arch is on fire.",
+        "cz": "Stromovka, 12. srpna 1792. Dvůr má šampaňské, hosté mají obrázek šunky a slavobrána hoří.",
+        "zh": "斯特罗莫夫卡，1792年8月12日。宫廷有香槟，客人有一幅火腿的画，凯旋门着了火。",
+        "de": "Der Baumgarten, 12. August 1792. Der Hof hat Champagner, die Gäste haben ein Bild von einem Schinken, und der Triumphbogen brennt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stromovka_(Prague)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1792",
+          "description": {
+            "en": "Charles University: a thesis on the 1792 coronation and the Bubeneč feast (in Czech)",
+            "cz": "Univerzita Karlova: diplomová práce o korunovaci 1792 a slavnosti v Bubenči",
+            "zh": "查理大学：关于1792年加冕与布贝内奇盛宴的论文（捷克语）",
+            "de": "Karls-Universität: eine Arbeit über die Krönung von 1792 und das Fest in Bubentsch (auf Tschechisch)"
+          },
+          "url": "https://dspace.cuni.cz/handle/20.500.11956/148188"
+        }
+      ]
+    }
+  },
+  // Source: T. Dufka, thesis Charles University 2011 (as for news-from-paris-1793): decree and newspaper of 9 Feb 1793, calendars for
+  // 1794 and 1795, Parizek's book allowed and then banned in 1793, his picture and its key; Vavak's book came out in 1796.
+  {
+    "slug": "dont-explain-it-too-well-1793",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1793.12,
+    "year": {
+      "en": "1793",
+      "cz": "1793",
+      "zh": "1793年",
+      "de": "1793"
+    },
+    "title": {
+      "en": "Don't Explain It Too Well",
+      "cz": "Hlavně nevysvětlovat moc dobře",
+      "zh": "不能讲得太明白",
+      "de": "Bitte nicht zu gut erklären"
+    },
+    "hookLine": {
+      "en": "A headmaster writes a book against the Revolution. It is banned, because it explains too much.",
+      "cz": "Ředitel školy napíše knížku proti revoluci. Zakážou ji, protože toho moc vysvětluje.",
+      "zh": "一位校长写书反对革命。书被禁了，因为讲得太明白。",
+      "de": "Ein Schuldirektor schreibt ein Buch gegen die Revolution. Es wird verboten, weil es zu viel erklärt."
+    },
+    "summary": {
+      "en": "On 9 February 1793 Prague could read in [[link:krameriuss-newspaper-1789]]Kramerius's newspaper[[/link]] how King Louis XVI of France had died. On the same day a decree was issued. Writing anything kind about the Revolution was forbidden. Writing how terrible it was, in simple words, was now desired.\n\nFirst the newspapers had [[link:news-from-paris-1793]]not been allowed[[/link]] to write about France. [[b]]Now they had to.[[/b]]\n\nKramerius did not need to be told. He was truly shaken:\n\n[[quote:0]]\n\nThis stood in his calendar, the most widely read Czech book of the time, along with the church holidays, the weather and the annual fairs.\n\nThe war, meanwhile, went back and forth. In September 1792 the Prussians and Austrians were on their way to Paris when they were stopped at Valmy. In November the French took Brussels, which belonged to Austria. In March 1793 the Austrians won it back.\n\nKramerius reported mostly Austrian victories. When there were not enough of those, he explained that the French ones did not amount to much.\n\nIn October Marie Antoinette followed. She was a daughter of [[link:queen-and-stepmother-1780]]Maria Theresa[[/link]] and the Emperor's aunt. For her Kramerius found quieter words. He told how they came for her at midnight, how she embraced her daughter, then took the bundle with her clothes under her arm and went down to the carriage.\n\nPamphlets were sent out to the offices, to be handed to the people and the soldiers. Aleš Pařízek, a school headmaster in the Lesser Town, wanted to help too. He wrote a book, On Civic Liberty and Equality, and explained calmly that there were two kinds of liberty. The good one allowed what was right and useful. And then:\n\n[[quote:1]]\n\nAt the front he put a picture, and at the back, to be safe, instructions on how to understand the picture.\n\nThe censor approved the book. Then it was banned the same year. Simple people might understand it differently from the way he meant it. [[b]]Even against the Revolution, one was not to explain it too well.[[/b]]\n\nVavák, the village headman of Milčice, did not explain. He told a joke about the clever gentlemen in Paris:\n\n[[quote:2]]\n\nThat was allowed to appear.\n\nIn December 1793 the French made a twenty-four-year-old artillery officer a general. Nobody in Prague had any reason to remember his name. It was Bonaparte.",
+      "cz": "9. února 1793 si Praha mohla v [[link:krameriuss-newspaper-1789]]Krameriových novinách[[/link]] přečíst, jak zemřel francouzský král Ludvík XVI. Téhož dne vyšel dekret. Psát o revoluci cokoli vlídného se zakazovalo. Psát prostými slovy, jak je hrozná, bylo teď žádoucí.\n\nNejdřív noviny o Francii psát [[link:news-from-paris-1793]]nesměly[[/link]]. [[b]]Teď musely.[[/b]]\n\nKrameria nebylo třeba pobízet. Byl opravdu otřesen:\n\n[[quote:0]]\n\nStálo to v jeho kalendáři, nejčtenější české knize té doby, spolu s církevními svátky, počasím a výročními trhy.\n\nVálka se zatím přelévala sem a tam. V září 1792 táhli Prusové a Rakušané na Paříž, ale u Valmy je zastavili. V listopadu obsadili Francouzi Brusel, který patřil Rakousku. V březnu 1793 ho Rakušané dobyli zpátky.\n\nKramerius psal většinou o rakouských vítězstvích. Když jich nebylo dost, vysvětloval, že ta francouzská za moc nestojí.\n\nV říjnu následovala Marie Antoinetta. Byla to dcera [[link:queen-and-stepmother-1780]]Marie Terezie[[/link]] a císařova teta. Pro ni našel Kramerius tišší slova. Vyprávěl, jak si pro ni o půlnoci přišli, jak objala dceru, potom vzala uzel se šaty pod paží a šla dolů ke kočáru.\n\nÚřadům se rozesílaly brožury, aby je rozdávaly lidem a vojákům. Pomoci chtěl i Aleš Pařízek, ředitel malostranské školy. Napsal knížku O svobodě a rovnosti městské a klidně v ní vysvětloval, že svoboda je dvojí. Ta dobrá dovoluje, co je správné a užitečné. A pak:\n\n[[quote:1]]\n\nDopředu dal obrázek a dozadu pro jistotu návod, jak obrázku rozumět.\n\nCenzura knížku povolila. Ještě téhož roku ji zakázala. Prostí lidé by si ji mohli vyložit jinak, než to myslel. [[b]]Ani proti revoluci se nemělo vysvětlovat moc dobře.[[/b]]\n\nVavák, rychtář z Milčic, nevysvětloval nic. O chytrých pánech v Paříži utrousil vtip:\n\n[[quote:2]]\n\nTo vyjít smělo.\n\nV prosinci 1793 povýšili Francouzi čtyřiadvacetiletého důstojníka dělostřelectva na generála. V Praze neměl nikdo důvod si jeho jméno pamatovat. Jmenoval se Bonaparte.",
+      "zh": "1793年2月9日，布拉格人在[[link:krameriuss-newspaper-1789]]克拉梅留斯的报纸[[/link]]上读到，法国国王路易十六是怎样死的。同一天，一道法令下来了：不许说革命的好话；用大白话写革命有多可怕，则大受欢迎。\n\n起先，报纸[[link:news-from-paris-1793]]不许写法国[[/link]]。[[b]]现在，非写不可。[[/b]]\n\n克拉梅留斯用不着别人催，他是真的震惊：\n\n[[quote:0]]\n\n这段话登在他的日历上，那是当时读的人最多的捷克语书。同一本里，还有教会节日、天气和各地的集市。\n\n仗呢，打得有来有回。1792年9月，普鲁士和奥地利的军队正往巴黎开，在瓦尔米被挡了回来。11月，法国人占了奥地利管的布鲁塞尔。1793年3月，奥军又把它夺了回去。\n\n克拉梅留斯报道的，多半是奥军的胜仗。胜仗不够用的时候，他就解释说，法国人的胜仗没什么了不起。\n\n10月轮到玛丽·安托瓦内特。她是[[link:queen-and-stepmother-1780]]玛丽亚·特蕾莎[[/link]]的女儿，皇帝的姑姑。写到她，克拉梅留斯的语气安静了下来。他讲半夜里有人来带她走，她抱了抱女儿，把装衣服的包袱夹在胳膊底下，下楼上了马车。\n\n小册子一批批发到各地官府，再分给老百姓和士兵。小城一所学校的校长帕日泽克也想出力。他写了一本《论公民的自由与平等》，心平气和地解释，自由有两种。好的那种，准许人做正当而有益的事。另外还有一种：\n\n[[quote:1]]\n\n他在书前面放了一幅画，为了保险，又在书后面附了说明，教人怎样看懂这幅画。\n\n审查官批准了这本书，可是当年又把它禁了：怕老百姓读出别的意思来。[[b]]哪怕是反对革命，也不能讲得太明白。[[/b]]\n\n米尔奇采村的村长瓦瓦克什么也不解释。说起巴黎那些聪明的老爷，他只讲了句笑话：\n\n[[quote:2]]\n\n这一本，准许出版。\n\n1793年12月，法国人把一个二十四岁的炮兵军官提拔成了将军。布拉格没有人有理由记住他的名字。他叫波拿巴。",
+      "de": "Am 9. Februar 1793 konnte Prag in der [[link:krameriuss-newspaper-1789]]Zeitung von Kramerius[[/link]] lesen, wie König Ludwig XVI. von Frankreich gestorben war. Am selben Tag erging ein Dekret. Freundliches über die Revolution zu schreiben war verboten. In einfachen Worten zu schreiben, wie schrecklich sie war, war nun erwünscht.\n\nErst hatten die Zeitungen [[link:news-from-paris-1793]]nicht über Frankreich schreiben dürfen[[/link]]. [[b]]Jetzt mussten sie.[[/b]]\n\nKramerius musste man nicht drängen. Er war wirklich erschüttert:\n\n[[quote:0]]\n\nDas stand in seinem Kalender, dem meistgelesenen tschechischen Buch der Zeit, zusammen mit den Kirchenfesten, dem Wetter und den Jahrmärkten.\n\nDer Krieg wogte unterdessen hin und her. Im September 1792 waren Preußen und Österreicher auf dem Weg nach Paris, als man sie bei Valmy aufhielt. Im November nahmen die Franzosen Brüssel ein, das zu Österreich gehörte. Im März 1793 eroberten die Österreicher es zurück.\n\nKramerius berichtete meist von österreichischen Siegen. Wenn es davon nicht genug gab, erklärte er, die französischen seien nicht der Rede wert.\n\nIm Oktober folgte Marie Antoinette. Sie war eine Tochter [[link:queen-and-stepmother-1780]]Maria Theresias[[/link]] und die Tante des Kaisers. Für sie fand Kramerius leisere Worte. Er erzählte, wie man sie um Mitternacht holte, wie sie ihre Tochter umarmte, dann das Bündel mit ihren Kleidern unter den Arm nahm und zur Kutsche hinunterging.\n\nBroschüren gingen an die Ämter, zum Verteilen an Volk und Soldaten. Auch Aleš Pařízek, Schuldirektor auf der Kleinseite, wollte helfen. Er schrieb ein Büchlein über die bürgerliche Freiheit und Gleichheit und erklärte in aller Ruhe, es gebe zweierlei Freiheit. Die gute erlaubte, was recht und nützlich war. Und dann:\n\n[[quote:1]]\n\nVorne setzte er ein Bild hinein und hinten sicherheitshalber eine Anleitung, wie das Bild zu verstehen sei.\n\nDie Zensur genehmigte das Buch. Noch im selben Jahr wurde es verboten. Einfache Leute könnten es anders verstehen, als er es meinte. [[b]]Selbst gegen die Revolution sollte man sie nicht zu gut erklären.[[/b]]\n\nVavák, der Dorfrichter von Milčice, erklärte gar nichts. Über die klugen Herren in Paris machte er einen Witz:\n\n[[quote:2]]\n\nDas durfte erscheinen.\n\nIm Dezember 1793 machten die Franzosen einen vierundzwanzigjährigen Artillerieoffizier zum General. In Prag hatte niemand Grund, sich seinen Namen zu merken. Er hieß Bonaparte."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Consider, people! This greatest of injustices was done at the end of this eighteenth century, … by that nation which other nations, quite mistakenly, used to regard as the most enlightened in the world.",
+          "cz": "Pomněte lidé! tato největší nepravost stala se ke konci tohoto 18ho století, … u toho národu, jejž jiní národové, ovšem omylně, na světě za nejosvícenější držívali.",
+          "zh": "大家想想吧！这桩最大的不义，竟发生在这十八世纪的末尾，……出在那个别的民族一向当作世上最开明的民族身上，当然，是他们看错了。",
+          "de": "Bedenkt es, ihr Leute! Dieses größte Unrecht geschah gegen Ende dieses 18. Jahrhunderts, … bei jenem Volk, das andere Völker, freilich irrtümlich, für das aufgeklärteste der Welt zu halten pflegten."
+        },
+        "attribution": {
+          "en": "Václav Matěj Kramerius on the death of Louis XVI, calendar for 1794",
+          "cz": "Václav Matěj Kramerius o smrti Ludvíka XVI., kalendář na rok 1794",
+          "zh": "瓦茨拉夫·马捷伊·克拉梅留斯论路易十六之死，1794年日历",
+          "de": "Václav Matěj Kramerius über den Tod Ludwigs XVI., Kalender auf das Jahr 1794"
+        }
+      },
+      {
+        "text": {
+          "en": "There is also another liberty, which foolish people have invented for themselves, so that, indulging their passions, they may do whatever they please.",
+          "cz": "Jest pak také svoboda jiná, kterouž sobě lidé nerozumní vymyslili, by tudy vášním svým hovějíce, všecko, coby se jim líbilo, činiti … mohli.",
+          "zh": "另外还有一种自由，是不明事理的人自己想出来的，好让他们放纵欲望，爱做什么就做什么。",
+          "de": "Es gibt aber auch eine andere Freiheit, die sich unvernünftige Leute ausgedacht haben, um ihren Leidenschaften zu frönen und alles tun zu können, was ihnen beliebt."
+        },
+        "attribution": {
+          "en": "Aleš Pařízek, On Civic Liberty and Equality, Prague, 1793",
+          "cz": "Aleš Pařízek, O svobodě a rovnosti městské, Praha 1793",
+          "zh": "阿莱什·帕日泽克《论公民的自由与平等》，布拉格，1793年",
+          "de": "Aleš Pařízek, Über die bürgerliche Freiheit und Gleichheit, Prag 1793"
+        }
+      },
+      {
+        "text": {
+          "en": "A strange thing, that the sun of such brilliant reason has for its dusk the arrest, for its sunset the hangman, and for its night the guillotine.",
+          "cz": "Divná věc, že tak nejjasnějšího rozumu slunce má smrknutí – arest, západ – kata, noc – gilotýnu.",
+          "zh": "真是怪事，理性的太阳那样明亮，它的黄昏却是坐牢，落山是刽子手，黑夜是断头台。",
+          "de": "Seltsam, dass die Sonne eines so hellen Verstandes als Dämmerung den Arrest hat, als Untergang den Henker und als Nacht die Guillotine."
+        },
+        "attribution": {
+          "en": "František Jan Vavák, Darkness by Day as by Night, 1796",
+          "cz": "František Jan Vavák, Tma ve dne jako v noci, 1796",
+          "zh": "弗兰蒂谢克·扬·瓦瓦克《白天黑得像夜里》，1796年",
+          "de": "František Jan Vavák, Finsternis am Tage wie in der Nacht, 1796"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pametni-deska-vaclava-mateje-krameria",
+        "relation": {
+          "en": "From 1793 Kramerius had his shop here, and from here he told his readers how the King and Queen of France had died",
+          "cz": "Od roku 1793 tu měl Kramerius krám a odtud čtenářům vyprávěl, jak zemřeli francouzský král a královna",
+          "zh": "1793年起，克拉梅留斯的铺子开在这里；法国国王和王后怎样死去，他就是从这里讲给读者听的",
+          "de": "Seit 1793 hatte Kramerius hier seinen Laden, und von hier erzählte er seinen Lesern, wie König und Königin von Frankreich gestorben waren"
+        }
+      }
+    ],
+    "images": [
+      "/history/dont-explain-it-too-well-1793.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The same censor before and after. In the middle Kramerius reads how the King of France died, and Vavák needs a lantern in broad daylight.",
+        "cz": "Tentýž cenzor předtím a potom. Uprostřed čte Kramerius, jak zemřel francouzský král, a Vavák potřebuje ve dne lucernu.",
+        "zh": "同一位审查官，从前和现在。中间，克拉梅留斯正读到法国国王的死讯；瓦瓦克大白天也得点灯。",
+        "de": "Derselbe Zensor, vorher und nachher. In der Mitte liest Kramerius, wie der König von Frankreich starb, und Vavák braucht am hellen Tag eine Laterne."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Execution_of_Louis_XVI",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1793",
+          "description": {
+            "en": "Charles University: a thesis on Czech pamphlets against the French Revolution, with Kramerius's texts (in Czech)",
+            "cz": "Univerzita Karlova: diplomová práce o českých tiscích proti Francouzské revoluci, s Krameriovými texty",
+            "zh": "查理大学：关于捷克语反法国大革命小册子的论文，附克拉梅留斯原文（捷克语）",
+            "de": "Karls-Universität: eine Arbeit über tschechische Schriften gegen die Französische Revolution, mit Texten von Kramerius (auf Tschechisch)"
+          },
+          "url": "https://dspace.cuni.cz/handle/20.500.11956/31941"
+        }
+      ]
+    }
+  },
+  // Sources: L. Vecernikova, SVPU inventory, National Gallery Archive 2017 (statutes, loans, auctions, 1809); S. Dobalova, Demokratizace
+  // Kralovske obory (Rottenhan, spring of 1802, 1804); Oesterr.-ung. Monarchie in Wort und Bild, Boehmen 2, 1896, p. 388 (Jahn, Bergler).
+  {
+    "slug": "the-nobles-open-a-gallery-1796",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1796.1,
+    "year": {
+      "en": "1796–1804",
+      "cz": "1796–1804",
+      "zh": "1796–1804年",
+      "de": "1796–1804"
+    },
+    "title": {
+      "en": "The Nobles Open a Gallery",
+      "cz": "Šlechta otevírá galerii",
+      "zh": "贵族办起了美术馆",
+      "de": "Der Adel eröffnet eine Galerie"
+    },
+    "hookLine": {
+      "en": "A gallery opens in Prague, free for everyone. It has hundreds of pictures and owns none of them.",
+      "cz": "V Praze se otevírá galerie, zdarma a pro každého. Má stovky obrazů a ani jeden jí nepatří.",
+      "zh": "布拉格有了一座美术馆，谁都能免费进。墙上挂着几百幅画，没有一幅是它自己的。",
+      "de": "In Prag öffnet eine Galerie, kostenlos und für alle. Sie hat Hunderte Bilder, und keines davon gehört ihr."
+    },
+    "summary": {
+      "en": "In Paris the guillotine finally reached Robespierre, the man who had once [[link:news-from-paris-1793]]warned against the war[[/link]]. With his death in July 1794 the Terror ended, and a year later five Directors took over.\n\nThe war went on until 1797. Then [[link:dont-explain-it-too-well-1793]]young General Bonaparte[[/link]] marched from Italy almost to Vienna, and Austria made peace. It lost Brussels and all of Belgium and was given Venice instead. The peace did not last a year and a half.\n\nIn 1796, while the fighting was still going on, eight Bohemian nobles were worried about something else: Prague's taste.\n\nThere were fewer and fewer beautiful things in town. Rudolf's collection had [[link:the-storeroom-emptied-1648]]gone to Stockholm[[/link]]. The pictures from the [[link:the-useless-monasteries-1782]]closed monasteries[[/link]] had been sold off, and the good ones left at the Castle kept travelling to Vienna. On 5 February the eight founded a Private Society of Patriotic Friends of Art. Its aim was to raise up art and taste again.\n\nA few commoners were admitted too. The painter Jan Quirin Jahn had been the last head of Prague's painters' guild. It had lasted more than four hundred years, until Joseph II abolished it.\n\nFirst came a picture gallery. Count Černín lent a few halls of his palace for nothing. Count Sternberg and his parents lent 306 pictures, Count Vrtba 152. The Emperor sent sixty-seven from the Castle, some of them from the walls of his officials' flats. [[b]]The officials presumably kept the nails.[[/b]]\n\nAdmission was free, and a custodian walked round with you. There was only one odd thing. According to its statutes, [[b]]the gallery was not allowed to own a single picture.[[/b]]\n\nSo the Society bought paintings with its members' fees and once a year auctioned them off to its members. The buyer had to leave his picture hanging in the gallery for ten years. Unfortunately the members knew a bargain when they saw one, and some paid less than the Society had. [[b]]It took until 1835 for anyone to change the rules.[[/b]]\n\nThis gallery without pictures of its own grew into today's National Gallery.\n\nNext, a school. Prague's painters had asked for an academy ninety years earlier and got nothing. In 1799 the Emperor agreed, and in 1800 lessons began in the Klementinum. The director, Josef Bergler, was fetched from Passau. He had spent ten years in Italy, loved the heroes of antiquity and thought little of nature. His pupils drew from his own drawings, and when they were good at that, from plaster casts.\n\nOne of them, Antonín Mánes, became a landscape painter all the same. His son Josef would one day paint the calendar on the Old Town clock.\n\nThen came fresh air. Count Rottenhan had rented part of the royal game park, today's Stromovka, and let people walk there. In 1802 a little house was built over a spring, with a line by the Roman poet Horace:\n\n[[quote:0]]\n\nIt is easier to say in a park rented from an emperor.\n\nIn 1804 the highest official in Bohemia, Count Chotek, had the park opened for good, \"for the recreation of the public\". Twelve years earlier [[link:the-ham-was-only-painted-1792]]peasants had been invited to a feast[[/link]] here. Now anyone could come, and bring their own ham. In Vienna the Prater had been open since 1766. [[b]]Prague was only thirty-eight years late.[[/b]]\n\nIn April 1809 the gallery had to move out, because the army needed the Černín Palace for a hospital. The pictures were stored in the Martinic Palace near by and ended up in the Sternberg Palace by the Castle, where old masters hang to this day. By then Prague was used to guests in uniform. The strangest of them had come ten years before, from Russia.",
+      "cz": "V Paříži došlo nakonec pod gilotinou i na Robespierra, který kdysi [[link:news-from-paris-1793]]před válkou varoval[[/link]]. Jeho smrtí v červenci 1794 skončil teror a za rok převzalo vládu pět direktorů.\n\nVálka trvala do roku 1797. Tehdy došel [[link:dont-explain-it-too-well-1793]]mladý generál Bonaparte[[/link]] z Itálie skoro až k Vídni a Rakousko uzavřelo mír. Přišlo o Brusel i celou Belgii a dostalo za ně Benátky. Mír nevydržel ani rok a půl.\n\nRoku 1796, když se ještě bojovalo, trápilo osm českých šlechticů něco jiného: pražský vkus.\n\nKrásných věcí ve městě ubývalo. Rudolfovy sbírky [[link:the-storeroom-emptied-1648]]odjely do Stockholmu[[/link]]. Obrazy ze [[link:the-useless-monasteries-1782]]zrušených klášterů[[/link]] se rozprodaly a to lepší, co zbylo na Hradě, putovalo do Vídně. 5. února založilo těch osm Soukromou společnost vlasteneckých přátel umění. Chtěla znovu pozvednout umění a vkus.\n\nVzali mezi sebe i pár měšťanů. Malíř Jan Quirin Jahn byl posledním představeným pražského malířského bratrstva. To vydrželo přes čtyři sta let, než ho zrušil Josef II.\n\nNejdřív přišla na řadu obrazárna. Hrabě Černín půjčil zadarmo pár sálů svého paláce. Hrabě Šternberk s rodiči půjčil 306 obrazů, hrabě z Vrtby 152. Císař poslal z Hradu šedesát sedm kusů, některé ze stěn úřednických bytů. [[b]]Hřebíky si úředníci nejspíš nechali.[[/b]]\n\nVstup byl volný a návštěvníky prováděl kustod. Jen jedna věc byla zvláštní. Podle stanov [[b]]nesměla obrazárna vlastnit ani jediný obraz.[[/b]]\n\nSpolečnost tedy za členské příspěvky obrazy kupovala a jednou za rok je v dražbě prodávala svým členům. Kdo obraz koupil, musel ho nechat deset let viset v obrazárně. Členové bohužel poznali výhodnou koupi a někteří zaplatili méně než předtím Společnost. [[b]]Pravidla se změnila až roku 1835.[[/b]]\n\nZ téhle obrazárny bez vlastních obrazů vyrostla dnešní Národní galerie.\n\nPotom škola. Pražští malíři žádali o akademii už před devadesáti lety a nedostali nic. Roku 1799 císař svolil a roku 1800 se v Klementinu začalo učit. Ředitele Josefa Berglera povolali z Pasova. Deset let strávil v Itálii, miloval antické hrdiny a příroda mu mnoho neříkala. Žáci kreslili podle jeho vlastních kreseb, a když jim to šlo, podle sádrových odlitků.\n\nZ jednoho z nich, Antonína Mánesa, se stejně stal krajinář. Jeho syn Josef jednou namaluje kalendář na staroměstský orloj.\n\nA pak čerstvý vzduch. Hrabě Rottenhan si pronajal část královské obory, dnešní Stromovky, a pouštěl tam lidi na procházku. Roku 1802 vznikla nad studánkou malá stavba s veršem římského básníka Horatia:\n\n[[quote:0]]\n\nV parku pronajatém od císaře se to říká snáz.\n\nRoku 1804 dal nejvyšší purkrabí hrabě Chotek oboru otevřít natrvalo, „k zotavení veřejnosti“. Před dvanácti lety sem [[link:the-ham-was-only-painted-1792]]zvali sedláky na hostinu[[/link]]. Teď mohl přijít každý, jen šunku si musel přinést svou. Ve Vídni byl Prátr otevřený od roku 1766. [[b]]Praha se zpozdila jen o osmatřicet let.[[/b]]\n\nV dubnu 1809 se obrazárna musela vystěhovat, protože armáda potřebovala Černínský palác na lazaret. Obrazy se nejdřív uložily v nedalekém Martinickém paláci a nakonec skončily ve Šternberském paláci u Hradu, kde staří mistři visí dodnes. Na hosty v uniformě byla Praha tou dobou zvyklá. Ten nejpodivnější přijel o deset let dřív, z Ruska.",
+      "zh": "在巴黎，断头台最后轮到了罗伯斯庇尔，就是当年[[link:news-from-paris-1793]]劝大家别打仗的那位[[/link]]。1794年7月他一死，恐怖就结束了，第二年换了五位督政官来管事。\n\n仗一直打到1797年。[[link:dont-explain-it-too-well-1793]]年轻的波拿巴将军[[/link]]从意大利打过来，眼看就要到维也纳，奥地利只好讲和：丢了布鲁塞尔和整个比利时，换来了威尼斯。这份和平，只维持了不到一年半。\n\n1796年，仗还没打完，八位波希米亚贵族操心的却是另一件事：布拉格的品味。\n\n城里好看的东西越来越少了。鲁道夫的收藏[[link:the-storeroom-emptied-1648]]去了斯德哥尔摩[[/link]]，[[link:the-useless-monasteries-1782]]被关掉的修道院[[/link]]里的画卖了，城堡里剩下的好东西，还在一批批往维也纳运。2月5日，这八位成立了“爱国艺术之友私人协会”，目标是重振艺术和品味。\n\n协会也收了几位平民。画家雅恩当过布拉格画家行会的最后一任会长，那个行会撑了四百多年，直到约瑟夫二世把它解散。\n\n第一件事是办美术馆。切尔宁伯爵免费让出宫里的几间大厅。什切尔恩贝格伯爵和父母借来三百零六幅画，弗尔特巴伯爵借来一百五十二幅。皇帝从城堡送来六十七幅，有些原本挂在官员家的墙上。[[b]]钉子大概给他们留下了。[[/b]]\n\n参观不要钱，还有管理员陪着看。只有一件事有点怪。按照章程，[[b]]美术馆一幅画都不准拥有。[[/b]]\n\n于是，协会用会费买画，每年开一次拍卖会，再卖给自己的会员。谁买下，谁就得让画在美术馆里挂满十年。可惜会员们都很会捡便宜，有人出的价，比协会买进来时还低。[[b]]这条规矩，到1835年才改掉。[[/b]]\n\n就是这家没有自己的画的美术馆，后来长成了今天的国家美术馆。\n\n接着办学校。九十年前，布拉格的画家就求过一所美术学院，什么也没求到。1799年，皇帝答应了；1800年，克莱门特学院里开了课。院长贝格勒是从帕绍请来的，在意大利待过十年，热爱古代的英雄，对大自然没什么兴趣。学生先照着他的画来画，画好了，再照着石膏像画。\n\n其中有个学生叫安东宁·马内斯，后来还是当了风景画家。他的儿子约瑟夫，将来会给老城的天文钟画上日历盘。\n\n然后是新鲜空气。罗滕汉伯爵租下了皇家猎苑的一角，也就是今天的斯特罗莫夫卡，让大家进来散步。1802年，泉水上盖起了一座小房子，刻着罗马诗人贺拉斯的一句诗：\n\n[[quote:0]]\n\n在从皇帝那儿租来的园子里，这话说起来比较容易。\n\n1804年，波希米亚最大的官霍泰克伯爵请准把猎苑正式开放，“供公众休养”。十二年前，这里[[link:the-ham-was-only-painted-1792]]请过农民吃大餐[[/link]]。现在谁都能来了，火腿请自己带。维也纳的普拉特公园，1766年就开放了。[[b]]布拉格只晚了三十八年。[[/b]]\n\n1809年4月，美术馆得搬家，军队要用切尔宁宫当医院。画先存进附近的马丁尼茨宫，最后搬到城堡边上的什切尔恩贝格宫，那里至今还挂着古典大师的画。那时候，布拉格对穿军装的客人已经见惯了。最古怪的一位，十年前就来过，是从俄国来的。",
+      "de": "In Paris kam schließlich auch Robespierre unter die Guillotine, der einst [[link:news-from-paris-1793]]vor dem Krieg gewarnt[[/link]] hatte. Mit seinem Tod im Juli 1794 endete der Terror, und ein Jahr später übernahmen fünf Direktoren die Regierung.\n\nDer Krieg dauerte bis 1797. Dann marschierte der [[link:dont-explain-it-too-well-1793]]junge General Bonaparte[[/link]] von Italien bis kurz vor Wien, und Österreich schloss Frieden. Es verlor Brüssel und ganz Belgien und bekam dafür Venedig. Der Frieden hielt keine anderthalb Jahre.\n\n1796, als noch gekämpft wurde, sorgten sich acht böhmische Adlige um etwas anderes: um den Prager Geschmack.\n\nSchöne Dinge wurden in der Stadt immer seltener. Rudolfs Sammlung war [[link:the-storeroom-emptied-1648]]nach Stockholm gegangen[[/link]]. Die Bilder aus den [[link:the-useless-monasteries-1782]]aufgehobenen Klöstern[[/link]] waren verkauft, und was auf der Burg noch gut war, reiste nach Wien. Am 5. Februar gründeten die acht eine Privatgesellschaft patriotischer Kunstfreunde. Sie wollte Kunst und Geschmack wieder emporbringen.\n\nAuch ein paar Bürgerliche durften mitmachen. Der Maler Johann Quirin Jahn war der letzte Vorsteher der Prager Malerzunft gewesen. Sie hatte über vierhundert Jahre gehalten, bis Joseph II. sie auflöste.\n\nZuerst kam eine Gemäldegalerie. Graf Czernin überließ ihr umsonst ein paar Säle seines Palais. Graf Sternberg und seine Eltern liehen 306 Bilder, Graf Wrtba 152. Der Kaiser schickte siebenundsechzig von der Burg, einige davon von den Wänden seiner Beamten. [[b]]Die Nägel durften sie vermutlich behalten.[[/b]]\n\nDer Eintritt war frei, und ein Kustos ging mit. Nur eines war seltsam. Laut Satzung [[b]]durfte die Galerie kein einziges Bild besitzen.[[/b]]\n\nAlso kaufte die Gesellschaft mit den Mitgliedsbeiträgen Bilder und versteigerte sie einmal im Jahr an ihre Mitglieder. Wer eines erwarb, musste es zehn Jahre in der Galerie hängen lassen. Leider erkannten die Mitglieder ein gutes Geschäft, und manche zahlten weniger als zuvor die Gesellschaft. [[b]]Erst 1835 änderte man die Regeln.[[/b]]\n\nAus dieser Galerie ohne eigene Bilder wurde die heutige Nationalgalerie.\n\nDann eine Schule. Schon neunzig Jahre zuvor hatten die Prager Maler um eine Akademie gebeten und nichts bekommen. 1799 stimmte der Kaiser zu, und 1800 begann im Klementinum der Unterricht. Den Direktor Josef Bergler holte man aus Passau. Er hatte zehn Jahre in Italien verbracht, liebte die Helden der Antike und hielt wenig von der Natur. Seine Schüler zeichneten nach seinen eigenen Blättern, und wenn sie das konnten, nach Gipsabgüssen.\n\nEiner von ihnen, Antonín Mánes, wurde trotzdem Landschaftsmaler. Sein Sohn Josef sollte einmal das Kalenderblatt der Altstädter Rathausuhr malen.\n\nUnd dann frische Luft. Graf Rottenhan hatte einen Teil des königlichen Tiergartens gepachtet, des heutigen Baumgartens, und ließ dort Leute spazieren gehen. 1802 entstand über einer Quelle ein kleiner Bau mit einem Vers des römischen Dichters Horaz:\n\n[[quote:0]]\n\nIn einem Park, den man vom Kaiser gepachtet hat, sagt sich das leichter.\n\n1804 ließ der höchste Beamte Böhmens, Graf Chotek, den Park endgültig öffnen, „zur Erholung des Publikums“. Zwölf Jahre zuvor hatte man hier [[link:the-ham-was-only-painted-1792]]Bauern zum Festmahl geladen[[/link]]. Jetzt durfte jeder kommen, nur den Schinken musste er selbst mitbringen. In Wien stand der Prater seit 1766 offen. [[b]]Prag war nur achtunddreißig Jahre zu spät.[[/b]]\n\nIm April 1809 musste die Galerie ausziehen, weil die Armee das Palais Czernin als Lazarett brauchte. Die Bilder lagerte man zuerst im nahen Palais Martinitz, und schließlich landeten sie im Palais Sternberg an der Burg, wo bis heute alte Meister hängen. An Gäste in Uniform war Prag da längst gewöhnt. Der seltsamste war zehn Jahre zuvor gekommen, aus Russland."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Happy is he to whom God, with a sparing hand, has given just as much as is enough.",
+          "cz": "Šťasten je ten, komu Bůh střídmě dal právě tolik, kolik je třeba.",
+          "zh": "神用节俭的手，给了他刚好够用的东西，这样的人是有福的。",
+          "de": "Wohl dem, dem Gott mit sparsamer Hand gerade so viel gegeben hat, wie genug ist."
+        },
+        "attribution": {
+          "en": "Horace, Odes III, 16; on the plaque above the spring in Stromovka, 1802",
+          "cz": "Horatius, Ódy III, 16; na desce nad studánkou ve Stromovce, 1802",
+          "zh": "贺拉斯《颂歌集》第三卷第16首，刻在斯特罗莫夫卡泉水上方的石牌上，1802年",
+          "de": "Horaz, Oden III, 16; auf der Tafel über der Quelle im Baumgarten, 1802"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "The gallery opened here in 1796, in halls lent free of charge by Count Černín",
+          "cz": "Tady se roku 1796 otevřela obrazárna, v sálech, které zdarma půjčil hrabě Černín",
+          "zh": "1796年，美术馆在这里开门，大厅由切尔宁伯爵免费出借",
+          "de": "Hier öffnete 1796 die Galerie, in Sälen, die Graf Czernin umsonst überließ"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The art school began teaching here, in the Klementinum, in 1800",
+          "cz": "Tady, v Klementinu, začala roku 1800 vyučovat umělecká škola",
+          "zh": "1800年，美术学校在这里，也就是克莱门特学院开课",
+          "de": "Hier im Klementinum begann 1800 der Unterricht der Kunstschule"
+        }
+      },
+      {
+        "slug": "akademie-vytvarnych-umeni",
+        "relation": {
+          "en": "The school founded in 1799 is today the Academy of Fine Arts",
+          "cz": "Ze školy založené roku 1799 je dnešní Akademie výtvarných umění",
+          "zh": "1799年创办的那所学校，就是今天的美术学院",
+          "de": "Aus der 1799 gegründeten Schule wurde die heutige Akademie der Bildenden Künste"
+        }
+      },
+      {
+        "slug": "stromovka-park",
+        "relation": {
+          "en": "The royal game park was opened to the public in 1804",
+          "cz": "Královská obora se roku 1804 otevřela veřejnosti",
+          "zh": "皇家猎苑于1804年向公众开放",
+          "de": "Der königliche Tiergarten wurde 1804 für alle geöffnet"
+        }
+      },
+      {
+        "slug": "studnicni-domek-stromovka",
+        "relation": {
+          "en": "The little house over the spring, built in 1802, with Horace's line still above the door",
+          "cz": "Malá stavba nad studánkou z roku 1802, Horatiův verš je nad vchodem dodnes",
+          "zh": "1802年盖在泉水上的小房子，贺拉斯的诗句至今还在门上",
+          "de": "Der kleine Bau über der Quelle von 1802, der Vers des Horaz steht noch über der Tür"
+        }
+      },
+      {
+        "slug": "novogoticka-brana-do-stromovky",
+        "relation": {
+          "en": "This gate recalls the opening of the park in 1804",
+          "cz": "Tato brána připomíná otevření obory roku 1804",
+          "zh": "这座大门纪念的就是1804年猎苑开放",
+          "de": "Dieses Tor erinnert an die Öffnung des Parks im Jahr 1804"
+        }
+      },
+      {
+        "slug": "martinicky-palac",
+        "relation": {
+          "en": "The gallery's pictures were stored here in 1809, when the army took over the Černín Palace",
+          "cz": "Roku 1809, když Černínský palác zabrala armáda, se sem uložily obrazy z obrazárny",
+          "zh": "1809年军队征用切尔宁宫后，美术馆的画就存放在这里",
+          "de": "Als die Armee 1809 das Palais Czernin übernahm, lagerten hier die Bilder der Galerie"
+        }
+      },
+      {
+        "slug": "sternbersky-palac",
+        "relation": {
+          "en": "The Society bought this palace in 1811 and reopened the gallery here in 1814",
+          "cz": "Společnost palác koupila roku 1811 a roku 1814 tu obrazárnu znovu otevřela",
+          "zh": "1811年协会买下这座宫殿，1814年美术馆在这里重新开放",
+          "de": "Die Gesellschaft kaufte dieses Palais 1811 und eröffnete die Galerie hier 1814 neu"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-nobles-open-a-gallery-1796.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Auction day at the gallery. The goose is going for less than it cost, and the treasurer has noticed.",
+        "cz": "Dražba v obrazárně. Husa jde pod cenou a pokladník si toho všiml.",
+        "zh": "美术馆的拍卖日。这只鹅要卖得比买进时还便宜，管账的已经发现了。",
+        "de": "Versteigerung in der Galerie. Die Gans geht unter dem Einkaufspreis weg, und der Kassenwart hat es gemerkt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Gallery_Prague",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1796",
+          "description": {
+            "en": "National Gallery Prague: history of the Society and its gallery, in the archive inventory (in Czech)",
+            "cz": "Národní galerie Praha: dějiny Společnosti a Obrazárny v inventáři archivu",
+            "zh": "布拉格国家美术馆：档案目录中的协会与美术馆历史（捷克语）",
+            "de": "Nationalgalerie Prag: Geschichte der Gesellschaft und ihrer Galerie im Archivinventar (auf Tschechisch)"
+          },
+          "url": "https://admin.www.ngprague.cz/storage/4148/SVPU.pdf"
+        },
+        {
+          "label": "1804",
+          "description": {
+            "en": "Czech Academy of Sciences: how the royal game park became a public park, with old pictures (Czech and English)",
+            "cz": "Akademie věd ČR: jak se z Královské obory stal veřejný park, s dobovými obrázky (česky a anglicky)",
+            "zh": "捷克科学院：皇家猎苑怎样变成公园，附旧图（捷克语、英语）",
+            "de": "Tschechische Akademie der Wissenschaften: wie aus dem Tiergarten ein öffentlicher Park wurde, mit alten Bildern (Tschechisch und Englisch)"
+          },
+          "url": "https://udu.cas.cz/archiv/content_cz/kko_wg_brozura_online_strany_v3_.pdf"
         }
       ]
     }

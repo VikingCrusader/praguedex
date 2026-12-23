@@ -32030,7 +32030,7 @@ export const historyEvents = [
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Diet_of_Regensburg_(1630)",
     "images": ["/history/the-stars-saw-it-coming-1630.webp"],
     "imageCaptions": [
-      {"en":"Memmingen, September 1630. Having heard the emperor's envoys out, Wallenstein hands over his commander's baton, his horoscope spread on the table. Beyond the window, an imagined glimpse of the Swedish army on the march under a storm sky; in fact it had just landed far to the north, in Pomerania.","cz":"Memmingen, září 1630. Valdštejn vyslechl císařské vyslance a odevzdává jim velitelskou hůl; na stole leží jeho horoskop. Za oknem je jen představa švédského vojska na pochodu pod bouřkovým nebem; ve skutečnosti se právě vylodilo daleko na severu, v Pomořansku.","zh":"1630年9月，梅明根。华伦斯坦听完皇帝使者的来意，把指挥杖交了出去，桌上摊着他的星象图。窗外暴风雨下行进的瑞典大军是想象的画面，这时他们其实刚在北方的波美拉尼亚登陆。","de":"Memmingen, September 1630. Nachdem er die Gesandten des Kaisers angehört hat, übergibt Wallenstein seinen Feldherrnstab, sein Horoskop auf dem Tisch ausgebreitet. Vor dem Fenster ein erdachter Blick auf das schwedische Heer auf dem Marsch unter einem Gewitterhimmel; in Wirklichkeit war es gerade weit im Norden, in Pommern, gelandet."}
+      {"en":"Memmingen, September 1630. Having heard the emperor's envoys out, Wallenstein hands over his commander's baton, his horoscope spread on the table. Beyond the window the Swedish army is on the march under a storm sky. It has just landed far to the north, in Pomerania.","cz":"Memmingen, září 1630. Valdštejn vyslechl císařské vyslance a odevzdává jim velitelskou hůl; na stole leží jeho horoskop. Za oknem pochoduje pod bouřkovým nebem švédské vojsko. Právě se vylodilo daleko na severu, v Pomořansku.","zh":"1630年9月，梅明根。华伦斯坦听完皇帝使者的来意，把指挥杖交了出去，桌上摊着他的星象图。窗外，瑞典大军正在暴风雨里行进，他们刚在遥远的北方、波美拉尼亚登陆。","de":"Memmingen, September 1630. Nachdem er die Gesandten des Kaisers angehört hat, übergibt Wallenstein seinen Feldherrnstab, sein Horoskop auf dem Tisch ausgebreitet. Vor dem Fenster marschiert unter einem Gewitterhimmel das schwedische Heer. Es ist gerade weit im Norden gelandet, in Pommern."}
     ]
   },
   // Background card (user's request, 2026-10-27): why Sweden came to Germany.
@@ -40547,10 +40547,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Autumn 1773, the library of the Klementinum, with a little imagination: the fathers leave with their bundles while an official writes down every bottle and his clerk checks the chocolate. The old astronomer is not going anywhere, and on the right a novice shows where he had meant to go: India.",
-        "cz": "Podzim 1773, knihovna Klementina, s trochou fantazie: otcové odcházejí s uzlíky, úředník zapisuje každou láhev a jeho písař kontroluje čokoládu. Starý astronom se nehne z místa a vpravo ukazuje novic, kam měl namířeno: do Indie.",
-        "zh": "1773年秋，克莱门特学院图书馆，画里添了些想象：神父们背着包袱往外走，官员把酒一瓶瓶记进清单，文书正在“查验”巧克力。老天文学家抱着望远镜，哪儿也不去；右边的见习修士指着地球仪，那是他本来要去的地方：印度。",
-        "de": "Herbst 1773, die Bibliothek des Klementinums, mit etwas Fantasie: Die Patres gehen mit ihren Bündeln, ein Beamter schreibt jede Flasche auf, und sein Schreiber prüft die Schokolade. Der alte Astronom rührt sich nicht vom Fleck, und rechts zeigt ein Novize, wohin er eigentlich wollte: nach Indien."
+        "en": "Autumn 1773, the library of the Klementinum: the fathers leave with their bundles while an official writes down every bottle and his clerk checks the chocolate. The old astronomer is not going anywhere, and on the right a novice shows where he had meant to go: India.",
+        "cz": "Podzim 1773, knihovna Klementina: otcové odcházejí s uzlíky, úředník zapisuje každou láhev a jeho písař kontroluje čokoládu. Starý astronom se nehne z místa a vpravo ukazuje novic, kam měl namířeno: do Indie.",
+        "zh": "1773年秋，克莱门特学院图书馆：神父们背着包袱往外走，官员把酒一瓶瓶记进清单，文书正在“查验”巧克力。老天文学家抱着望远镜，哪儿也不去；右边的见习修士指着地球仪，那是他本来要去的地方：印度。",
+        "de": "Herbst 1773, die Bibliothek des Klementinums: Die Patres gehen mit ihren Bündeln, ein Beamter schreibt jede Flasche auf, und sein Schreiber prüft die Schokolade. Der alte Astronom rührt sich nicht vom Fleck, und rechts zeigt ein Novize, wohin er eigentlich wollte: nach Indien."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Suppression_of_the_Society_of_Jesus",
@@ -41216,10 +41216,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Truhlářská Street, 1784, with a little imagination: the emperor himself comes to check for a bell tower and is delighted to find none. Upstairs, in the old dance hall, Lutherans kneel, Calvinists stand, and one small girl remembers what the floor was for.",
-        "cz": "Truhlářská ulice roku 1784, s trochou fantazie: sám císař přišel zkontrolovat, jestli tu není zvonice, a je nadšený, že žádnou nenašel. V patře, v bývalém tanečním sále, luteráni klečí, reformovaní stojí a jedna holčička si vzpomněla, k čemu ta podlaha bývala.",
-        "zh": "1784年的细木匠街，带一点想象：皇帝亲自来检查有没有钟楼，没找到，十分满意。二楼的旧舞厅里，路德宗跪着，加尔文宗站着，还有个小姑娘想起了这地板原来是干什么用的。",
-        "de": "Die Tischlergasse 1784, mit ein wenig Fantasie: Der Kaiser selbst sucht nach einem Glockenturm und ist entzückt, keinen zu finden. Oben im alten Tanzsaal knien die Lutheraner, die Reformierten stehen, und ein kleines Mädchen weiß noch, wozu der Boden einmal da war."
+        "en": "Truhlářská Street, 1784: the emperor himself comes to check for a bell tower and is delighted to find none. Upstairs, in the old dance hall, Lutherans kneel, Calvinists stand, and one small girl remembers what the floor was for.",
+        "cz": "Truhlářská ulice roku 1784: sám císař přišel zkontrolovat, jestli tu není zvonice, a je nadšený, že žádnou nenašel. V patře, v bývalém tanečním sále, luteráni klečí, reformovaní stojí a jedna holčička si vzpomněla, k čemu ta podlaha bývala.",
+        "zh": "1784年的细木匠街：皇帝亲自来检查有没有钟楼，没找到，十分满意。二楼的旧舞厅里，路德宗跪着，加尔文宗站着，还有个小姑娘想起了这地板原来是干什么用的。",
+        "de": "Die Tischlergasse 1784: Der Kaiser selbst sucht nach einem Glockenturm und ist entzückt, keinen zu finden. Oben im alten Tanzsaal knien die Lutheraner, die Reformierten stehen, und ein kleines Mädchen weiß noch, wozu der Boden einmal da war."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Patent_of_Toleration",
@@ -41345,10 +41345,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Left: in 1769 Joseph tries his hand at the plough while his carriage waits for a new wheel. Right: twelve years later, with the patent in force, the young people set off without paying. The two scenes were never this close together.",
-        "cz": "Vlevo: roku 1769 si Josef zkouší orat, zatímco jeho kočár čeká na nové kolo. Vpravo: o dvanáct let později, když už platí patent, odcházejí mladí do světa a nic neplatí. Tak blízko u sebe ty dva výjevy ve skutečnosti nebyly.",
-        "zh": "左：1769年，马车等着换轮子，约瑟夫下地试了试犁。右：十二年后，诏书生效，年轻人不用交钱就能走了。这两幕当然不是同一天的事，画家把它们凑到了一起。",
-        "de": "Links: 1769 versucht sich Joseph am Pflug, während sein Wagen auf ein neues Rad wartet. Rechts: Zwölf Jahre später gilt das Patent, und die jungen Leute ziehen los, ohne zu bezahlen. So nah beieinander lagen die beiden Szenen in Wirklichkeit nie."
+        "en": "Left: in 1769 Joseph tries his hand at the plough while his carriage waits for a new wheel. Right: twelve years later, with the patent in force, the young people set off without paying.",
+        "cz": "Vlevo: roku 1769 si Josef zkouší orat, zatímco jeho kočár čeká na nové kolo. Vpravo: o dvanáct let později, když už platí patent, odcházejí mladí do světa a nic neplatí.",
+        "zh": "左：1769年，马车等着换轮子，约瑟夫下地试了试犁。右：十二年后，诏书生效，年轻人不用交钱就能走了。",
+        "de": "Links: 1769 versucht sich Joseph am Pflug, während sein Wagen auf ein neues Rad wartet. Rechts: Zwölf Jahre später gilt das Patent, und die jungen Leute ziehen los, ohne zu bezahlen."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Serfdom_Patent_(1781)",
@@ -41548,10 +41548,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "St George's Convent at Prague Castle, 1782. The artist has squeezed the story into one morning: the emperor never came to count the candlesticks himself, and the artillery moved in only after the nuns had left.",
-        "cz": "Klášter svatého Jiří na Pražském hradě, 1782. Malíř vtěsnal celý příběh do jednoho dopoledne: císař svícny osobně počítat nechodil a dělostřelci se nastěhovali, až když byly sestry pryč.",
-        "zh": "布拉格城堡的圣乔治修道院，1782年。画家把整件事挤进了同一个上午：皇帝没有亲自来数过烛台，炮兵也是等修女搬走以后才住进来的。",
-        "de": "Das Georgskloster auf der Prager Burg, 1782. Der Maler hat die ganze Geschichte in einen Vormittag gedrängt: Der Kaiser kam nicht selbst zum Leuchterzählen, und die Artillerie zog erst ein, als die Schwestern fort waren."
+        "en": "St George's Convent at Prague Castle, 1782. The abbess raises her hand and stops a cannon at the gate, while the nuns load books, a canary and a lemon tree onto the cart. Joseph is still reading his list, and an official counts the candlesticks.",
+        "cz": "Klášter svatého Jiří na Pražském hradě, 1782. Abatyše zdviženou rukou zastavuje v bráně dělo a sestry nakládají na vůz knihy, kanárka a citroník. Josef pořád ještě čte svůj seznam a úředník počítá svícny.",
+        "zh": "布拉格城堡的圣乔治修道院，1782年。院长抬起手，把一门大炮拦在门口；修女们正往车上搬书、金丝雀和柠檬树。约瑟夫的清单还没念完，官员在一旁数烛台。",
+        "de": "Das Georgskloster auf der Prager Burg, 1782. Die Äbtissin hebt die Hand und hält eine Kanone am Tor auf, während die Schwestern Bücher, einen Kanarienvogel und ein Zitronenbäumchen auf den Wagen laden. Joseph liest noch immer seine Liste, und ein Beamter zählt die Leuchter."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Josephinism"
@@ -42296,10 +42296,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "The Shed on the Horse Market, 1786. No picture of it survives, so this is how we imagine it. The comedian has just called the emperor Joey, and by the door somebody is trying to complain in Czech.",
-        "cz": "Bouda na Koňském trhu, 1786. Žádný její obrázek se nedochoval, takhle si ji představujeme my. Komik právě oslovil císaře Josífku a u dveří si někdo zkouší stěžovat česky.",
-        "zh": "1786年，马市上的木棚。它没有画像传世，这是我们想象的样子。台上的丑角刚刚喊了皇帝一声“小约瑟夫”，门边有个人，正想用捷克语诉苦。",
-        "de": "Die Bude auf dem Rossmarkt, 1786. Kein Bild von ihr ist erhalten, so stellen wir sie uns vor. Der Komiker hat den Kaiser gerade Pepi genannt, und an der Tür versucht jemand, sich auf Tschechisch zu beschweren."
+        "en": "The Shed on the Horse Market, 1786. The comedian has just called the emperor Joey, and by the door somebody is trying to complain in Czech.",
+        "cz": "Bouda na Koňském trhu, 1786. Komik právě oslovil císaře Josífku a u dveří si někdo zkouší stěžovat česky.",
+        "zh": "1786年，马市上的木棚。台上的丑角刚刚喊了皇帝一声“小约瑟夫”，门边有个人，正想用捷克语诉苦。",
+        "de": "Die Bude auf dem Rossmarkt, 1786. Der Komiker hat den Kaiser gerade Pepi genannt, und an der Tür versucht jemand, sich auf Tschechisch zu beschweren."
       }
     ],
     "relatedLandmarks": [
@@ -44075,10 +44075,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "The Klementinum refectory, late 1800. The students drill between lectures; the scarecrow is our joke, and so is the messenger with news of the ceasefire. The uniforms, we hope, are right this time.",
-        "cz": "Refektář Klementina, konec roku 1800. Studenti cvičí mezi přednáškami; strašák je náš vtip a posel se zprávou o příměří taky. Uniformy jsou snad tentokrát správně.",
-        "zh": "1800年底，克莱门特学院的大食堂，学生们趁课间操练。稻草人是我们加的玩笑，跑来报告停火的信使也是。军装这回应该没画错。",
-        "de": "Das Refektorium des Klementinums, Ende 1800. Die Studenten exerzieren zwischen den Vorlesungen; die Vogelscheuche ist unser Scherz, der Bote mit der Nachricht vom Waffenstillstand auch. Die Uniformen stimmen diesmal hoffentlich."
+        "en": "The Klementinum refectory, late 1800. The students drill between lectures and charge a scarecrow, the only Frenchman around. A messenger is already on his way in with news of the ceasefire.",
+        "cz": "Refektář Klementina, konec roku 1800. Studenti cvičí mezi přednáškami a útočí na strašáka, jediného Francouze široko daleko. Posel se zprávou o příměří už je tu.",
+        "zh": "1800年底，克莱门特学院的大食堂，学生们趁课间操练。他们冲向一个稻草人，这是方圆百里唯一的“法国兵”。报告停火的信使已经跑进来了。",
+        "de": "Das Refektorium des Klementinums, Ende 1800. Die Studenten exerzieren zwischen den Vorlesungen; ihr Gegner ist eine Vogelscheuche, der einzige Franzose weit und breit. Der Bote mit der Nachricht vom Waffenstillstand ist schon da."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Archduke_Charles,_Duke_of_Teschen",
@@ -44393,10 +44393,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Austerlitz, 2 December 1805. The Russians and Austrians escape across the breaking ice while Napoleon watches from the hill. Alexander and Francis, on the far shore, were not really there; we needed all three emperors in one picture. The fisherman is ours too.",
-        "cz": "Slavkov, 2. prosince 1805. Rusové a Rakušané prchají po praskajícím ledu a Napoleon je pozoruje z kopce. Alexandr a František na druhém břehu tam ve skutečnosti nebyli, ale chtěli jsme mít všechny tři císaře na jednom obrázku. Rybář je také náš.",
-        "zh": "1805年12月2日，奥斯特里茨。俄国人和奥地利人踏着碎裂的冰逃跑，拿破仑在山坡上看着。对岸的亚历山大和弗朗茨当时其实不在这里，我们只是想让三位皇帝同框。渔夫也是我们加的。",
-        "de": "Austerlitz, 2. Dezember 1805. Russen und Österreicher fliehen über das brechende Eis, und Napoleon sieht vom Hügel aus zu. Alexander und Franz am anderen Ufer waren in Wirklichkeit nicht dabei; wir wollten alle drei Kaiser auf einem Bild haben. Der Fischer stammt auch von uns."
+        "en": "Austerlitz, 2 December 1805. The Russians and Austrians escape across the breaking ice while Napoleon watches from the hill. Alexander and Francis are on the far shore, so all three emperors are in one picture. The fisherman had hoped for a quiet day.",
+        "cz": "Slavkov, 2. prosince 1805. Rusové a Rakušané prchají po praskajícím ledu a Napoleon je pozoruje z kopce. Na druhém břehu jsou Alexandr a František, takže jsou všichni tři císaři na jednom obrázku. Rybář doufal v klidný den.",
+        "zh": "1805年12月2日，奥斯特里茨。俄国人和奥地利人踏着碎裂的冰逃跑，拿破仑在山坡上看着。对岸是亚历山大和弗朗茨，三位皇帝总算同框了。渔夫本来只想安安静静钓个鱼。",
+        "de": "Austerlitz, 2. Dezember 1805. Russen und Österreicher fliehen über das brechende Eis, und Napoleon sieht vom Hügel aus zu. Am anderen Ufer reiten Alexander und Franz, so sind alle drei Kaiser auf einem Bild. Der Fischer hatte auf einen ruhigen Tag gehofft."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Austerlitz",
@@ -44580,10 +44580,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Prague, August 1806. The old empire's eagle comes down and the new Austrian one goes up. The old one has halos, the new one a crown, and otherwise it is hard to tell them apart. Only Charles IV and Rudolf II, up on the roof, are truly upset. The scene is invented.",
-        "cz": "Praha, srpen 1806. Orlice staré říše jde dolů a nová rakouská nahoru. Ta stará má svatozáře, ta nová korunu, jinak je člověk sotva rozezná. Opravdu to trápí jen Karla IV. a Rudolfa II. nahoře na střeše. Výjev je vymyšlený.",
-        "zh": "1806年8月，布拉格。旧帝国的鹰摘下来，奥地利的新鹰挂上去。旧的头上有光环，新的头上有皇冠，别的地方很难分得清。真正着急的，只有屋顶上的查理四世和鲁道夫二世。这一幕是虚构的。",
-        "de": "Prag, August 1806. Der Adler des alten Reiches kommt herunter, der neue österreichische hinauf. Der alte hat Heiligenscheine, der neue eine Krone, sonst sind sie kaum zu unterscheiden. Wirklich bestürzt sind nur Karl IV. und Rudolf II. oben auf dem Dach. Die Szene ist erfunden."
+        "en": "Prague, August 1806. The old empire's eagle comes down and the new Austrian one goes up. The old one has halos, the new one a crown, and otherwise it is hard to tell them apart. Only Charles IV and Rudolf II, up on the roof, are truly upset.",
+        "cz": "Praha, srpen 1806. Orlice staré říše jde dolů a nová rakouská nahoru. Ta stará má svatozáře, ta nová korunu, jinak je člověk sotva rozezná. Opravdu to trápí jen Karla IV. a Rudolfa II. nahoře na střeše.",
+        "zh": "1806年8月，布拉格。旧帝国的鹰摘下来，奥地利的新鹰挂上去。旧的头上有光环，新的头上有皇冠，别的地方很难分得清。真正着急的，只有屋顶上的查理四世和鲁道夫二世。",
+        "de": "Prag, August 1806. Der Adler des alten Reiches kommt herunter, der neue österreichische hinauf. Der alte hat Heiligenscheine, der neue eine Krone, sonst sind sie kaum zu unterscheiden. Wirklich bestürzt sind nur Karl IV. und Rudolf II. oben auf dem Dach."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Dissolution_of_the_Holy_Roman_Empire",
@@ -44732,10 +44732,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Jungmann writes his conversation from the next world, 1806. The Czech tries to say “Prague” and it comes out as “pig”, the German says it beautifully, and Veleslavín hides in a cloud. On the desk are three borrowed words: a fan, a bay and air. The scene is imagined.",
-        "cz": "Jungmann píše svou rozmluvu z onoho světa, 1806. Čech chce říct „Praha“ a vyjde z něj „prase“, Němec to řekne krásně a Veleslavín se schovává do mraku. Na stole leží tři vypůjčená slova: vějíř, záliv a vzduch. Výjev je vymyšlený.",
-        "zh": "1806年，荣格曼在写他的阴间对话。捷克人想说“布拉格”，说出来却像“猪”；德国人说得字正腔圆；维列斯拉温羞得直往云里躲。桌上是三个借来的词：扇子、海湾和空气。画面是想象的。",
-        "de": "Jungmann schreibt sein Gespräch aus dem Jenseits, 1806. Der Tscheche will „Prag“ sagen, und heraus kommt „Schwein“, der Deutsche sagt es wunderschön, und Veleslavín versteckt sich in einer Wolke. Auf dem Tisch liegen drei geborgte Wörter: ein Fächer, eine Bucht und Luft. Die Szene ist erfunden."
+        "en": "Jungmann writes his conversation from the next world, 1806. The Czech tries to say “Prague” and it comes out as “pig”, the German says it beautifully, and Veleslavín hides in a cloud. On the desk are three borrowed words: a fan, a bay and air.",
+        "cz": "Jungmann píše svou rozmluvu z onoho světa, 1806. Čech chce říct „Praha“ a vyjde z něj „prase“, Němec to řekne krásně a Veleslavín se schovává do mraku. Na stole leží tři vypůjčená slova: vějíř, záliv a vzduch.",
+        "zh": "1806年，荣格曼在写他的阴间对话。捷克人想说“布拉格”，说出来却像“猪”；德国人说得字正腔圆；维列斯拉温羞得直往云里躲。桌上是三个借来的词：扇子、海湾和空气。",
+        "de": "Jungmann schreibt sein Gespräch aus dem Jenseits, 1806. Der Tscheche will „Prag“ sagen, und heraus kommt „Schwein“, der Deutsche sagt es wunderschön, und Veleslavín versteckt sich in einer Wolke. Auf dem Tisch liegen drei geborgte Wörter: ein Fächer, eine Bucht und Luft."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Josef_Jungmann",
@@ -44882,10 +44882,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Prague, 5 June 1812. Emperor Francis, with his back to the horses, praises his son-in-law to the skies. His daughter misses her husband, and her stepmother has heard enough. At the roadside five old banknotes become one new one. The money changer and the girl with the toy soldier are our additions.",
-        "cz": "Praha, 5. června 1812. Císař František sedí zády ke koním a vynáší zetě do nebes. Dceři se stýská po muži a její macecha už to nemůže poslouchat. U cesty se pět starých bankovek mění v jednu novou. Úředníka s penězi a holčičku s vojáčkem jsme přidali my.",
-        "zh": "1812年6月5日，布拉格。弗朗茨皇帝背朝着马，把女婿夸上了天；女儿想丈夫想得掉眼泪，继母听得直翻白眼。路边，五张旧钞换一张新钞。换钱的和拿玩具兵的小女孩是我们加的。",
-        "de": "Prag, 5. Juni 1812. Kaiser Franz sitzt mit dem Rücken zu den Pferden und lobt seinen Schwiegersohn in den Himmel. Seine Tochter vermisst ihren Mann, und ihre Stiefmutter kann es nicht mehr hören. Am Straßenrand wird aus fünf alten Scheinen ein neuer. Den Geldwechsler und das Mädchen mit dem Spielzeugsoldaten haben wir dazuerfunden."
+        "en": "Prague, 5 June 1812. Emperor Francis, with his back to the horses, praises his son-in-law to the skies. His daughter misses her husband, and her stepmother has heard enough. At the roadside five old banknotes become one new one.",
+        "cz": "Praha, 5. června 1812. Císař František sedí zády ke koním a vynáší zetě do nebes. Dceři se stýská po muži a její macecha už to nemůže poslouchat. U cesty se pět starých bankovek mění v jednu novou.",
+        "zh": "1812年6月5日，布拉格。弗朗茨皇帝背朝着马，把女婿夸上了天；女儿想丈夫想得掉眼泪，继母听得直翻白眼。路边，五张旧钞换一张新钞。",
+        "de": "Prag, 5. Juni 1812. Kaiser Franz sitzt mit dem Rücken zu den Pferden und lobt seinen Schwiegersohn in den Himmel. Seine Tochter vermisst ihren Mann, und ihre Stiefmutter kann es nicht mehr hören. Am Straßenrand wird aus fünf alten Scheinen ein neuer."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Marie_Louise,_Duchess_of_Parma",
@@ -45065,10 +45065,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Teplice, July 1812. Beethoven writes ten pages with her pencil and never mentions her name. Scholars have been searching the letter, the calendar and the lists of arrivals ever since. Nobody looks towards the door. The three detectives and the lady's back are our inventions; her face is still unknown.",
-        "cz": "Teplice, červenec 1812. Beethoven popíše její tužkou deset stran a jméno ani jednou nenapíše. Badatelé od té doby pátrají v dopise, v kalendáři i v seznamech příjezdů. Ke dveřím se nepodívá nikdo. Tři detektivy a dámu zezadu jsme si vymysleli; její tvář dodnes nikdo nezná.",
-        "zh": "1812年7月，特普利采。贝多芬用她的铅笔写了十页信，一次也没提她的名字。从那以后，学者们翻信、查日历、对旅客名单，就是没人回头看一眼门口。三位“侦探”和那位女士的背影是我们编的，她到底长什么样，至今没人知道。",
-        "de": "Teplitz, Juli 1812. Beethoven schreibt mit ihrem Bleistift zehn Seiten und nennt kein einziges Mal ihren Namen. Seither durchsuchen Forscher den Brief, den Kalender und die Ankunftslisten. Zur Tür schaut niemand. Die drei Detektive und die Dame von hinten haben wir erfunden; ihr Gesicht kennt bis heute keiner."
+        "en": "Teplice, July 1812. Beethoven writes ten pages with her pencil and never mentions her name. Scholars have been searching the letter, the calendar and the lists of arrivals ever since. Nobody looks towards the door. What the lady looked like is still unknown.",
+        "cz": "Teplice, červenec 1812. Beethoven popíše její tužkou deset stran a jméno ani jednou nenapíše. Badatelé od té doby pátrají v dopise, v kalendáři i v seznamech příjezdů. Ke dveřím se nepodívá nikdo. Jak dáma vypadala, dodnes nikdo neví.",
+        "zh": "1812年7月，特普利采。贝多芬用她的铅笔写了十页信，一次也没提她的名字。从那以后，学者们翻信、查日历、对旅客名单，就是没人回头看一眼门口。那位女士到底长什么样，至今没人知道。",
+        "de": "Teplitz, Juli 1812. Beethoven schreibt mit ihrem Bleistift zehn Seiten und nennt kein einziges Mal ihren Namen. Seither durchsuchen Forscher den Brief, den Kalender und die Ankunftslisten. Zur Tür schaut niemand. Wie die Dame aussah, weiß bis heute keiner."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Immortal_Beloved",
@@ -45217,10 +45217,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Prague, 10 August 1813, just before midnight. Metternich offers an olive branch in front and hides a torch behind his back. The Russian looks at his watch, the Prussian yawns, and the French flag has arrived without the French. Count Narbonne is only a traveller, and the man behind the column is only taking notes. We have squeezed several weeks into one evening, and the innkeeper with the money bag is our invention.",
-        "cz": "Praha, 10. srpna 1813, těsně před půlnocí. Metternich vepředu nabízí olivovou ratolest a za zády schovává pochodeň. Rus hledí na hodinky, Prus zívá a francouzská vlajka dorazila bez Francouzů. Hrabě Narbonne je jen cestovatel a muž za sloupem si jen dělá poznámky. Několik týdnů jsme vtěsnali do jednoho večera a hostinského s měšcem jsme si vymysleli.",
-        "zh": "1813年8月10日，快到午夜，布拉格。梅特涅身前递着橄榄枝，背后藏着火把。俄国人在看表，普鲁士人在打哈欠，法国的旗到了，人没到。纳博讷伯爵说他只是来旅行的，柱子后面那位只是在记笔记。我们把几个星期的事挤进了一个晚上，抱着钱袋的旅馆老板是我们编的。",
-        "de": "Prag, 10. August 1813, kurz vor Mitternacht. Vorn bietet Metternich einen Ölzweig an, hinter dem Rücken versteckt er eine Fackel. Der Russe schaut auf die Uhr, der Preuße gähnt, und die französische Fahne ist ohne die Franzosen gekommen. Graf Narbonne ist bloß ein Reisender, und der Mann hinter der Säule macht sich bloß Notizen. Wir haben mehrere Wochen in einen Abend gepresst, und den Wirt mit dem Geldbeutel haben wir erfunden."
+        "en": "Prague, 10 August 1813, just before midnight. Metternich offers an olive branch in front and hides a torch behind his back. The Russian looks at his watch, the Prussian yawns, and the French flag has arrived without the French. Count Narbonne is only a traveller, and the man behind the column is only taking notes.",
+        "cz": "Praha, 10. srpna 1813, těsně před půlnocí. Metternich vepředu nabízí olivovou ratolest a za zády schovává pochodeň. Rus hledí na hodinky, Prus zívá a francouzská vlajka dorazila bez Francouzů. Hrabě Narbonne je jen cestovatel a muž za sloupem si jen dělá poznámky.",
+        "zh": "1813年8月10日，快到午夜，布拉格。梅特涅身前递着橄榄枝，背后藏着火把。俄国人在看表，普鲁士人在打哈欠，法国的旗到了，人没到。纳博讷伯爵说他只是来旅行的，柱子后面那位只是在记笔记。",
+        "de": "Prag, 10. August 1813, kurz vor Mitternacht. Vorn bietet Metternich einen Ölzweig an, hinter dem Rücken versteckt er eine Fackel. Der Russe schaut auf die Uhr, der Preuße gähnt, und die französische Fahne ist ohne die Franzosen gekommen. Graf Narbonne ist bloß ein Reisender, und der Mann hinter der Säule macht sich bloß Notizen."
       }
     ],
     "wikipediaUrl": "https://de.wikipedia.org/wiki/Friedenskongress_von_Prag",
@@ -45369,10 +45369,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "A lane in Prague, September 1813. Rahel Levin lays clean shirts around the shoulders of a Frenchman and a Prussian, who share a blanket and a bowl of soup. On the left a midwife bandages a Russian, on the right an Austrian is given something to eat. Behind them the carts stand all the way down the street. The help in the lanes and doorways is described in Rahel's letters. The two men with one bowl are our invention.",
-        "cz": "Pražská ulička, září 1813. Rahel Levinová přikládá čisté košile na ramena Francouzovi a Prusovi, kteří mají společnou deku a jednu misku polévky. Vlevo porodní bába obvazuje Rusa, vpravo dostává najíst Rakušan. Za nimi stojí vozy až na konec ulice. O pomoci v uličkách a průjezdech píše Rahel ve svých dopisech. Dva muže s jednou miskou jsme si vymysleli.",
-        "zh": "1813年9月，布拉格的一条窄巷。拉赫尔·莱文把干净衬衫搭在一个法国兵和一个普鲁士兵的肩上，两人披着同一条毯子，分喝一碗汤。左边，接生婆在给俄国兵包扎；右边，奥地利兵领到了吃的。他们身后，马车一直排到巷子尽头。市民在巷子和门洞里救人，拉赫尔的信里写过；共喝一碗汤的两个人，是我们想象的。",
-        "de": "Eine Gasse in Prag, September 1813. Rahel Levin legt einem Franzosen und einem Preußen saubere Hemden um die Schultern. Die beiden teilen sich eine Decke und eine Schüssel Suppe. Links verbindet eine Hebamme einen Russen, rechts bekommt ein Österreicher zu essen. Dahinter stehen die Wagen bis ans Ende der Gasse. Von der Hilfe in den Gassen und Hausfluren berichtet Rahel in ihren Briefen. Die zwei Männer mit der einen Schüssel haben wir erfunden."
+        "en": "A lane in Prague, September 1813. Rahel Levin lays clean shirts around the shoulders of a Frenchman and a Prussian, who share a blanket and a bowl of soup. On the left a midwife bandages a Russian, on the right an Austrian is given something to eat. Behind them the carts stand all the way down the street. The help in the lanes and doorways is described in Rahel's letters.",
+        "cz": "Pražská ulička, září 1813. Rahel Levinová přikládá čisté košile na ramena Francouzovi a Prusovi, kteří mají společnou deku a jednu misku polévky. Vlevo porodní bába obvazuje Rusa, vpravo dostává najíst Rakušan. Za nimi stojí vozy až na konec ulice. O pomoci v uličkách a průjezdech píše Rahel ve svých dopisech.",
+        "zh": "1813年9月，布拉格的一条窄巷。拉赫尔·莱文把干净衬衫搭在一个法国兵和一个普鲁士兵的肩上，两人披着同一条毯子，分喝一碗汤。左边，接生婆在给俄国兵包扎；右边，奥地利兵领到了吃的。他们身后，马车一直排到巷子尽头。市民在巷子和门洞里救人，拉赫尔的信里写过。",
+        "de": "Eine Gasse in Prag, September 1813. Rahel Levin legt einem Franzosen und einem Preußen saubere Hemden um die Schultern. Die beiden teilen sich eine Decke und eine Schüssel Suppe. Links verbindet eine Hebamme einen Russen, rechts bekommt ein Österreicher zu essen. Dahinter stehen die Wagen bis ans Ende der Gasse. Von der Hilfe in den Gassen und Hausfluren berichtet Rahel in ihren Briefen."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Kulm",
@@ -45438,10 +45438,10 @@ export const historyEvents = [
       "de": "In Wien tanzten die Kaiser, und die Polizei durchwühlte die Papierkörbe. Als gerade niemand hinsah, kam Napoleon zurück."
     },
     "summary": {
-      "en": "In the autumn of 1814 two emperors, four kings and the envoys of more than two hundred states squeezed into Vienna. They had come to divide up Europe. [[b]]Most of them went dancing first.[[/b]]\n\nEmperor Francis had something else to see to. He wanted to know what his guests were saying. The police placed footmen, coachmen, stove-heaters and chambermaids in the envoys' houses, and had them hand in whatever was in the waste-paper baskets. Letters torn to pieces were stuck together again with tiny dots of sealing wax. [[b]]Even the fireplaces were watched, and half-burnt scraps were handed in too.[[/b]]\n\nAn old prince made a joke that went all round the town. The spies did not miss it either:\n\n[[quote:0]]\n\nIn between the dances Europe did get divided. No great power was allowed to grow too strong, and for more than thirty years they did not go to war with one another. Poland [[link:where-did-poland-go-1772]]did not come back[[/link]]. Neither did [[link:the-empire-is-gone-1806]]the Holy Roman Empire[[/link]]. In its place came a German Confederation, and Bohemia was put into it. [[b]]Hardly anyone in Prague took notice. Later there would be a tremendous row about it.[[/b]]\n\nThe congress was still sitting when Napoleon escaped from Elba and went back to Paris. The dancing stopped and the armies marched. On 18 June 1815, at Waterloo, he lost his last battle, and was sent to Saint Helena, an island in the middle of the Atlantic.\n\nPrague celebrated a little late. The music director of the Estates Theatre was then Carl Maria von Weber. He sat up night after night over a big cantata about the victory, and performed it on 22 December. It was pouring and blowing a gale, and the hall was rather empty. Those who did come were carried away. A general who had fought at Leipzig walked up to him and said:\n\n[[quote:1]]\n\nThe man who ran it all was Metternich, and he liked the result so much that he wanted nothing in it ever to change. He would stay in power for more than thirty years. His family seat was at Kynžvart in the west of Bohemia. Later he bought the old monastery at Plasy as well, and he is buried there.\n\nThere was peace, and now somebody had to keep watch over it. The next summer a real expert came to live in Prague. [[b]]He had learnt the trade under Napoleon.[[/b]]",
-      "cz": "Na podzim 1814 se do Vídně namačkali dva císaři, čtyři králové a vyslanci víc než dvou set států. Přijeli si rozdělit Evropu. [[b]]Většina z nich šla nejdřív tančit.[[/b]]\n\nCísař František měl na práci něco jiného. Chtěl vědět, o čem si jeho hosté povídají. Policie dosadila do domů vyslanců sluhy, kočí, topiče a pokojské a ti museli odevzdávat obsah odpadkových košů. Roztrhané dopisy se zase slepovaly drobnými kapkami pečetního vosku. [[b]]Hlídaly se i krby a odevzdávaly se i ohořelé útržky.[[/b]]\n\nJeden starý kníže utrousil vtip, který obletěl celé město. Ani špehům neušel:\n\n[[quote:0]]\n\nMezi tancem se Evropa přece jen rozdělila. Žádná velmoc nesměla příliš zesílit a přes třicet let spolu neválčily. Polsko se [[link:where-did-poland-go-1772]]nevrátilo[[/link]]. Nevrátila se ani [[link:the-empire-is-gone-1806]]Svatá říše římská[[/link]]. Místo ní vznikl Německý spolek a Čechy zařadili do něj. [[b]]V Praze si toho skoro nikdo nevšiml. Později kvůli tomu bude pořádný křik.[[/b]]\n\nKongres ještě zasedal, když Napoleon utekl z Elby a vrátil se do Paříže. Tanec skončil a armády vyrazily. 18. června 1815 prohrál u Waterloo svou poslední bitvu a poslali ho na Svatou Helenu, na ostrov uprostřed Atlantiku.\n\nPraha slavila trochu později. Kapelníkem Stavovského divadla byl tehdy Carl Maria von Weber. Noc co noc seděl nad velkou kantátou o vítězství a 22. prosince ji uvedl. Lilo a řádila vichřice a sál byl dost prázdný. Kdo přišel, byl nadšený. Jeden generál, který bojoval u Lipska, k němu přistoupil a řekl:\n\n[[quote:1]]\n\nCelé to řídil Metternich a výsledek se mu tak líbil, že už na něm nechtěl nikdy nic měnit. U moci zůstane ještě přes třicet let. Jeho rodovým sídlem byl Kynžvart na západě Čech. Později koupil i starý klášter v Plasích a tam je také pohřben.\n\nMír byl na světě a teď ho musel někdo hlídat. Dalšího léta se do Prahy přistěhoval opravdový odborník. [[b]]Řemeslu se vyučil u Napoleona.[[/b]]",
-      "zh": "1814年秋天，两位皇帝、四位国王，还有两百多个邦国的代表，一起挤进了维也纳。他们是来分欧洲的。[[b]]不过大多数人先去跳了舞。[[/b]]\n\n弗朗茨皇帝在忙另一件事：他想知道客人们都在说什么。警察往使节家里塞了听差、车夫、烧炉子的和女仆，叫他们把废纸篓里的东西交上来。撕碎的信，用一小点一小点的封蜡重新粘好。[[b]]连壁炉也有人盯着，没烧完的纸片照样上交。[[/b]]\n\n有位老亲王说了句俏皮话，传遍全城。密探也没有漏掉：\n\n[[quote:0]]\n\n跳归跳，欧洲总算分好了。哪个大国都不许太强，此后三十多年，它们彼此没再打过仗。波兰[[link:where-did-poland-go-1772]]没能回来[[/link]]，[[link:the-empire-is-gone-1806]]神圣罗马帝国[[/link]]也没有，换成了一个“德意志邦联”，波希米亚也被划了进去。[[b]]布拉格当时几乎没人留意，后来却为这件事吵翻了天。[[/b]]\n\n会还没散，拿破仑从厄尔巴岛逃回了巴黎。舞不跳了，各国出兵。1815年6月18日，他在滑铁卢输掉最后一仗，被送去了大西洋中间的圣赫勒拿岛。\n\n布拉格庆祝得晚了一点。韦伯当时是庄园剧院的乐队指挥，他一连熬了许多夜，写出一部庆祝胜利的大合唱，12月22日上演。那天狂风大雨，大厅里空荡荡的，来的人倒听得很激动。一位打过莱比锡的将军走过来对他说：\n\n[[quote:1]]\n\n张罗这一切的是梅特涅。他对结果满意极了，恨不得从此什么都别再变。他还要掌权三十多年。他家的城堡在波希米亚西部的金日瓦特，后来他又买下普拉西修道院，死后就葬在那里。\n\n和平有了，还得有人看着。第二年夏天，布拉格搬来了一位真正的行家。[[b]]他的手艺，是在拿破仑手下练出来的。[[/b]]",
-      "de": "Im Herbst 1814 drängten sich zwei Kaiser, vier Könige und die Gesandten von mehr als zweihundert Staaten in Wien. Sie waren gekommen, um Europa aufzuteilen. [[b]]Die meisten gingen erst einmal tanzen.[[/b]]\n\nKaiser Franz hatte etwas anderes zu tun. Er wollte wissen, worüber seine Gäste redeten. Die Polizei brachte in den Häusern der Gesandten Lakaien, Kutscher, Heizer und Stubenmädchen unter und ließ sich den Inhalt der Papierkörbe abliefern. Zerrissene Briefe wurden mit winzigen Punkten aus Siegellack wieder zusammengesetzt. [[b]]Sogar die Kamine wurden überwacht, und auch angekohlte Fetzen wurden abgegeben.[[/b]]\n\nEin alter Fürst machte einen Witz, der in der ganzen Stadt die Runde machte. Auch den Spitzeln entging er nicht:\n\n[[quote:0]]\n\nZwischen den Tänzen wurde Europa dann doch aufgeteilt. Keine Großmacht durfte zu stark werden, und mehr als dreißig Jahre lang führten sie keinen Krieg gegeneinander. Polen [[link:where-did-poland-go-1772]]kam nicht zurück[[/link]]. [[link:the-empire-is-gone-1806]]Das Heilige Römische Reich[[/link]] auch nicht. An seine Stelle trat ein Deutscher Bund, und Böhmen wurde ihm zugeteilt. [[b]]In Prag nahm kaum jemand Notiz davon. Später gab es deswegen gewaltigen Streit.[[/b]]\n\nDer Kongress tagte noch, als Napoleon von Elba floh und nach Paris zurückkehrte. Das Tanzen hörte auf, die Armeen marschierten. Am 18. Juni 1815 verlor er bei Waterloo seine letzte Schlacht und wurde nach St. Helena gebracht, auf eine Insel mitten im Atlantik.\n\nPrag feierte ein wenig später. Kapellmeister am Ständetheater war damals Carl Maria von Weber. Nacht für Nacht saß er an einer großen Kantate über den Sieg, und am 22. Dezember führte er sie auf. Es goss und stürmte, und der Saal war ziemlich leer. Wer gekommen war, war hingerissen. Ein General, der bei Leipzig gekämpft hatte, trat zu ihm und sagte:\n\n[[quote:1]]\n\nGeleitet hatte das alles Metternich, und das Ergebnis gefiel ihm so gut, dass sich daran nie wieder etwas ändern sollte. Er blieb noch mehr als dreißig Jahre an der Macht. Sein Familiensitz war Königswart im Westen Böhmens. Später kaufte er auch das alte Kloster Plass, und dort liegt er begraben.\n\nDer Friede war da, und nun musste ihn jemand bewachen. Im nächsten Sommer zog ein echter Fachmann nach Prag. [[b]]Sein Handwerk hatte er bei Napoleon gelernt.[[/b]]"
+      "en": "In the autumn of 1814 two emperors, four kings and the envoys of more than two hundred states squeezed into Vienna. They had come to divide up Europe. [[b]]Most of them went dancing first.[[/b]]\n\nEmperor Francis had something else to see to. He wanted to know what his guests were saying. The police placed footmen, coachmen, stove-heaters and chambermaids in the envoys' houses, and had them hand in whatever was in the waste-paper baskets. Letters torn to pieces were stuck together again with tiny dots of sealing wax. [[b]]Even the fireplaces were watched, and half-burnt scraps were handed in too.[[/b]]\n\nAn old prince made a joke that went all round the town. The spies did not miss it either:\n\n[[quote:0]]\n\nIn between the dances Europe did get divided. No great power was allowed to grow too strong, and for more than thirty years they did not go to war with one another. Poland [[link:where-did-poland-go-1772]]did not come back[[/link]]. Neither did [[link:the-empire-is-gone-1806]]the Holy Roman Empire[[/link]]. In its place came a German Confederation, and Bohemia was put into it. [[b]]Hardly anyone in Prague took notice. Later there would be a tremendous row about it.[[/b]]\n\nThe congress was still sitting when Napoleon escaped from Elba and went back to Paris. The dancing stopped and the armies marched. On 18 June 1815, at Waterloo, he lost his last battle, and was sent to Saint Helena, an island in the middle of the Atlantic.\n\nPrague celebrated a little late. The music director of the Estates Theatre was then Carl Maria von Weber. He sat up night after night over a big cantata about the victory, and performed it on 22 December. It was pouring and blowing a gale, and the hall was rather empty. Those who did come were carried away. A general who had fought at Leipzig walked up to him and said:\n\n[[quote:1]]\n\nThe man who ran it all was Metternich, and he liked the result so much that he wanted nothing in it ever to change. He would stay in power for more than thirty years. His family seat was at Kynžvart in the west of Bohemia. Later he bought the old monastery at Plasy as well, and he is buried there.\n\nThe war was over, but people went on singing its songs, and the tune of the best-known one was Weber's. [[b]]In Prague a student was about to find new words for it.[[/b]]",
+      "cz": "Na podzim 1814 se do Vídně namačkali dva císaři, čtyři králové a vyslanci víc než dvou set států. Přijeli si rozdělit Evropu. [[b]]Většina z nich šla nejdřív tančit.[[/b]]\n\nCísař František měl na práci něco jiného. Chtěl vědět, o čem si jeho hosté povídají. Policie dosadila do domů vyslanců sluhy, kočí, topiče a pokojské a ti museli odevzdávat obsah odpadkových košů. Roztrhané dopisy se zase slepovaly drobnými kapkami pečetního vosku. [[b]]Hlídaly se i krby a odevzdávaly se i ohořelé útržky.[[/b]]\n\nJeden starý kníže utrousil vtip, který obletěl celé město. Ani špehům neušel:\n\n[[quote:0]]\n\nMezi tancem se Evropa přece jen rozdělila. Žádná velmoc nesměla příliš zesílit a přes třicet let spolu neválčily. Polsko se [[link:where-did-poland-go-1772]]nevrátilo[[/link]]. Nevrátila se ani [[link:the-empire-is-gone-1806]]Svatá říše římská[[/link]]. Místo ní vznikl Německý spolek a Čechy zařadili do něj. [[b]]V Praze si toho skoro nikdo nevšiml. Později kvůli tomu bude pořádný křik.[[/b]]\n\nKongres ještě zasedal, když Napoleon utekl z Elby a vrátil se do Paříže. Tanec skončil a armády vyrazily. 18. června 1815 prohrál u Waterloo svou poslední bitvu a poslali ho na Svatou Helenu, na ostrov uprostřed Atlantiku.\n\nPraha slavila trochu později. Kapelníkem Stavovského divadla byl tehdy Carl Maria von Weber. Noc co noc seděl nad velkou kantátou o vítězství a 22. prosince ji uvedl. Lilo a řádila vichřice a sál byl dost prázdný. Kdo přišel, byl nadšený. Jeden generál, který bojoval u Lipska, k němu přistoupil a řekl:\n\n[[quote:1]]\n\nCelé to řídil Metternich a výsledek se mu tak líbil, že už na něm nechtěl nikdy nic měnit. U moci zůstane ještě přes třicet let. Jeho rodovým sídlem byl Kynžvart na západě Čech. Později koupil i starý klášter v Plasích a tam je také pohřben.\n\nVálka skončila, ale její písně se zpívaly dál a k té nejznámější složil hudbu právě Weber. [[b]]V Praze k ní jeden student brzy vymyslí nová slova.[[/b]]",
+      "zh": "1814年秋天，两位皇帝、四位国王，还有两百多个邦国的代表，一起挤进了维也纳。他们是来分欧洲的。[[b]]不过大多数人先去跳了舞。[[/b]]\n\n弗朗茨皇帝在忙另一件事：他想知道客人们都在说什么。警察往使节家里塞了听差、车夫、烧炉子的和女仆，叫他们把废纸篓里的东西交上来。撕碎的信，用一小点一小点的封蜡重新粘好。[[b]]连壁炉也有人盯着，没烧完的纸片照样上交。[[/b]]\n\n有位老亲王说了句俏皮话，传遍全城。密探也没有漏掉：\n\n[[quote:0]]\n\n跳归跳，欧洲总算分好了。哪个大国都不许太强，此后三十多年，它们彼此没再打过仗。波兰[[link:where-did-poland-go-1772]]没能回来[[/link]]，[[link:the-empire-is-gone-1806]]神圣罗马帝国[[/link]]也没有，换成了一个“德意志邦联”，波希米亚也被划了进去。[[b]]布拉格当时几乎没人留意，后来却为这件事吵翻了天。[[/b]]\n\n会还没散，拿破仑从厄尔巴岛逃回了巴黎。舞不跳了，各国出兵。1815年6月18日，他在滑铁卢输掉最后一仗，被送去了大西洋中间的圣赫勒拿岛。\n\n布拉格庆祝得晚了一点。韦伯当时是庄园剧院的乐队指挥，他一连熬了许多夜，写出一部庆祝胜利的大合唱，12月22日上演。那天狂风大雨，大厅里空荡荡的，来的人倒听得很激动。一位打过莱比锡的将军走过来对他说：\n\n[[quote:1]]\n\n张罗这一切的是梅特涅。他对结果满意极了，恨不得从此什么都别再变。他还要掌权三十多年。他家的城堡在波希米亚西部的金日瓦特，后来他又买下普拉西修道院，死后就葬在那里。\n\n仗打完了，战歌还在唱，最出名的那一首正是韦伯谱的曲。[[b]]布拉格有个大学生，很快要给它换上新词。[[/b]]",
+      "de": "Im Herbst 1814 drängten sich zwei Kaiser, vier Könige und die Gesandten von mehr als zweihundert Staaten in Wien. Sie waren gekommen, um Europa aufzuteilen. [[b]]Die meisten gingen erst einmal tanzen.[[/b]]\n\nKaiser Franz hatte etwas anderes zu tun. Er wollte wissen, worüber seine Gäste redeten. Die Polizei brachte in den Häusern der Gesandten Lakaien, Kutscher, Heizer und Stubenmädchen unter und ließ sich den Inhalt der Papierkörbe abliefern. Zerrissene Briefe wurden mit winzigen Punkten aus Siegellack wieder zusammengesetzt. [[b]]Sogar die Kamine wurden überwacht, und auch angekohlte Fetzen wurden abgegeben.[[/b]]\n\nEin alter Fürst machte einen Witz, der in der ganzen Stadt die Runde machte. Auch den Spitzeln entging er nicht:\n\n[[quote:0]]\n\nZwischen den Tänzen wurde Europa dann doch aufgeteilt. Keine Großmacht durfte zu stark werden, und mehr als dreißig Jahre lang führten sie keinen Krieg gegeneinander. Polen [[link:where-did-poland-go-1772]]kam nicht zurück[[/link]]. [[link:the-empire-is-gone-1806]]Das Heilige Römische Reich[[/link]] auch nicht. An seine Stelle trat ein Deutscher Bund, und Böhmen wurde ihm zugeteilt. [[b]]In Prag nahm kaum jemand Notiz davon. Später gab es deswegen gewaltigen Streit.[[/b]]\n\nDer Kongress tagte noch, als Napoleon von Elba floh und nach Paris zurückkehrte. Das Tanzen hörte auf, die Armeen marschierten. Am 18. Juni 1815 verlor er bei Waterloo seine letzte Schlacht und wurde nach St. Helena gebracht, auf eine Insel mitten im Atlantik.\n\nPrag feierte ein wenig später. Kapellmeister am Ständetheater war damals Carl Maria von Weber. Nacht für Nacht saß er an einer großen Kantate über den Sieg, und am 22. Dezember führte er sie auf. Es goss und stürmte, und der Saal war ziemlich leer. Wer gekommen war, war hingerissen. Ein General, der bei Leipzig gekämpft hatte, trat zu ihm und sagte:\n\n[[quote:1]]\n\nGeleitet hatte das alles Metternich, und das Ergebnis gefiel ihm so gut, dass sich daran nie wieder etwas ändern sollte. Er blieb noch mehr als dreißig Jahre an der Macht. Sein Familiensitz war Königswart im Westen Böhmens. Später kaufte er auch das alte Kloster Plass, und dort liegt er begraben.\n\nDer Krieg war vorbei, aber seine Lieder wurden weiter gesungen, und die Melodie des bekanntesten stammte von Weber. [[b]]In Prag sollte ein Student bald neue Worte dafür finden.[[/b]]"
     },
     "quotes": [
       {
@@ -45507,10 +45507,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "An imaginary ball in Vienna. Metternich dances with one foot on a border, while the Tsar and the King of Prussia both hold on to the same partner. On the left, spies dressed as servants piece torn letters together. On the right, the Prince de Ligne tells his joke and a waiter writes it down. Napoleon is climbing in at the window. The white lion on the floor is Bohemia.",
-        "cz": "Vymyšlený ples ve Vídni. Metternich tančí s jednou nohou na hranici a car s pruským králem se nechtějí pustit téže tanečnice. Vlevo špehové převlečení za služebnictvo skládají roztrhané dopisy. Vpravo kníže de Ligne vypráví svůj vtip a číšník si ho zapisuje. Oknem leze dovnitř Napoleon. Bílý lev na podlaze jsou Čechy.",
-        "zh": "想象中的维也纳舞会。梅特涅踩着边界跳舞，沙皇和普鲁士国王搂着同一位舞伴，谁也不松手。左边，扮成仆人的密探在拼碎信；右边，利涅亲王正讲他那句俏皮话，侍者偷偷记了下来。拿破仑从窗口翻了进来。地上的白狮子是波希米亚。",
-        "de": "Ein erfundener Ball in Wien. Metternich tanzt mit einem Fuß auf einer Grenze, der Zar und der König von Preußen halten dieselbe Tänzerin fest. Links setzen als Diener verkleidete Spitzel zerrissene Briefe zusammen. Rechts erzählt Fürst de Ligne seinen Witz, und ein Kellner schreibt ihn auf. Durchs Fenster steigt Napoleon herein. Der weiße Löwe auf dem Boden ist Böhmen."
+        "en": "A ball in Vienna. Metternich dances with one foot on a border, while the Tsar and the King of Prussia both hold on to the same partner. On the left, spies dressed as servants piece torn letters together. On the right, the Prince de Ligne tells his joke and a waiter writes it down. Napoleon is climbing in at the window. The white lion on the floor is Bohemia.",
+        "cz": "Ples ve Vídni. Metternich tančí s jednou nohou na hranici a car s pruským králem se nechtějí pustit téže tanečnice. Vlevo špehové převlečení za služebnictvo skládají roztrhané dopisy. Vpravo kníže de Ligne vypráví svůj vtip a číšník si ho zapisuje. Oknem leze dovnitř Napoleon. Bílý lev na podlaze jsou Čechy.",
+        "zh": "维也纳的一场舞会。梅特涅踩着边界跳舞，沙皇和普鲁士国王搂着同一位舞伴，谁也不松手。左边，扮成仆人的密探在拼碎信；右边，利涅亲王正讲他那句俏皮话，侍者偷偷记了下来。拿破仑从窗口翻了进来。地上的白狮子是波希米亚。",
+        "de": "Ein Ball in Wien. Metternich tanzt mit einem Fuß auf einer Grenze, der Zar und der König von Preußen halten dieselbe Tänzerin fest. Links setzen als Diener verkleidete Spitzel zerrissene Briefe zusammen. Rechts erzählt Fürst de Ligne seinen Witz, und ein Kellner schreibt ihn auf. Durchs Fenster steigt Napoleon herein. Der weiße Löwe auf dem Boden ist Böhmen."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
@@ -45529,63 +45529,80 @@ export const historyEvents = [
       ]
     }
   },
-  // Sources: Radio Prague 11 Apr 2019 after Waresquiel's biography and Novotny 1934 (Metternich's polite order, Kolowrat's spies, Thibaudeau, the rumour about the wife: never proved, keep it a rumour;
-  // Old Town, then Lesser Town); E. E. Kisch, Prager Pitaval (island flat, coded letters meant to be read, the French papers); danube-culture.org (papers burnt at Trieste). The spies are older than Fouche.
-  // Šír's Žižka poem (1817, banned, copied by hand, printed in Dennice 1825 with Jaroslav of Šternberk in Žižka's place): P. Píša's thesis, dspace.cuni.cz 20.500.11956/100049, p. 122; cs.wikipedia František Šír.
+  // Until 2026-12-23 this card was "The Spymaster Moves In" (Fouche's exile); the slug is kept.
+  // Sources: P. Pisa's thesis, dspace.cuni.cz 20.500.11956/100049, p. 123 (free adaptation of Koerner, 1817, banned, handwritten copies, Dennice 1825 with Jaroslav);
+  // V. Velek, Musicalia 1-2/2022, pp. 140-141 (Knize's choir arrangement for the 1820 anniversary, banned, some parts got out; he dates the text to 1820, Pisa to 1817);
+  // cs.wikipedia Frantisek Sir (born Oct 1796, Jungmann's pupil, university celebration), Jaroslav ze Sternberka (fictional), Rukopis kralovedvorsky (16 Sept 1817, longest poem is Jaroslav);
+  // de.wikipedia Luetzows wilde Jagd (24 Apr 1813, Weber 1814), Theodor Koerner (killed 26 Aug 1813). Sir's words are quoted after Pichl's songbook of 1851: the 1817 wording may differ.
+  // Fouche: Radio Prague 11 Apr 2019 after Waresquiel (in Prague 1816-1818, informers, opened letters).
   {
     "slug": "the-spymaster-moves-in-1816",
     "era": "revival-industrialization",
     "cardType": "event",
     "tone": "humorous",
-    "startYear": 1816.5,
+    "startYear": 1817.2,
     "year": {
-      "en": "1816–1818",
-      "cz": "1816–1818",
-      "zh": "1816–1818年",
-      "de": "1816–1818"
+      "en": "1817–1825",
+      "cz": "1817–1825",
+      "zh": "1817–1825年",
+      "de": "1817–1825"
     },
     "title": {
-      "en": "The Spymaster Moves In",
-      "cz": "Mistr špehů se stěhuje",
-      "zh": "密探头子搬来了",
-      "de": "Der oberste Spitzel zieht ein"
+      "en": "No Singing About Žižka",
+      "cz": "O Žižkovi se nezpívá",
+      "zh": "不许唱杰式卡",
+      "de": "Von Žižka wird nicht gesungen"
     },
     "hookLine": {
-      "en": "Napoleon's minister of police moved to Prague, into a house full of spies. But the people the spies were really watching were the people of Prague.",
-      "cz": "Do Prahy se přistěhoval Napoleonův ministr policie a dům měl plný špehů. Špehové ale ve skutečnosti hlídali Pražany.",
-      "zh": "拿破仑的警察总长搬到了布拉格，家里到处是密探。可密探真正盯着的，是布拉格人自己。",
-      "de": "Napoleons Polizeiminister zog nach Prag, in ein Haus voller Spitzel. Doch eigentlich passten die Spitzel auf die Prager auf."
+      "en": "A Prague student took a song against Napoleon and put Jan Žižka in it. The tune was fine. The hero was not.",
+      "cz": "Pražský student vzal píseň proti Napoleonovi a dosadil do ní Jana Žižku. Melodie nevadila. Hrdina ano.",
+      "zh": "布拉格的一个大学生拿来一首反拿破仑的战歌，把主角换成了杰式卡。曲子没问题，主角有问题。",
+      "de": "Ein Prager Student nahm ein Lied gegen Napoleon und setzte Jan Žižka hinein. Die Melodie störte niemanden. Der Held schon."
     },
     "summary": {
-      "en": "In July 1816 a French family came to live in Prague. The father was called Joseph Fouché, and he brought a young wife and several children with him. For years he had been Napoleon's minister of police, and there was hardly a secret in France that he did not know. [[b]]Now Napoleon was gone, and his spymaster needed somewhere to live.[[/b]]\n\nFouché had always been good at changing masters. He voted for the death of Louis XVI, then ran the police for Napoleon, and when Napoleon fell he ran it for Louis XVI's brother. Early in 1816 the French parliament remembered that old vote and banished him for good. Metternich wrote, very politely, that Prague was where he would feel most at home. [[b]]It was an order.[[/b]]\n\nSome other French exiles were already living in Prague. They owed it to a list of names, and Fouché had drawn up the list himself. One of them, his old friend Thibaudeau, wrote:\n\n[[quote:0]]\n\nFouché stayed at home and wrote, from six in the morning until ten at night. He told everybody that it was his memoirs. [[b]]That made people nervous in Paris and in Vienna.[[/b]]\n\nCount Kolowrat, the highest official in Bohemia, had to keep an eye on him. There were informers among the servants, letters were opened and deciphered, and reports went regularly to Vienna. [[b]]The master of spies was being spied on himself.[[/b]] The writer Egon Erwin Kisch says that Fouché often put in code the very letters he wanted the police to read.\n\nNobody today is quite sure where he lived. Some say in a grand residence in the Lesser Town, and Kisch says on the river island now called Slavonic Island. [[b]]The spies would have known.[[/b]]\n\nWhat finished him was a family matter. Thibaudeau had a handsome son, who often called on Fouché's young wife and stayed rather too long. Whether anything happened, nobody can say, but the Paris newspapers were delighted. [[b]]He had lived all his life on other people's secrets. Now everyone was reading his.[[/b]] In the summer of 1818 he moved away to Linz.\n\nThe spies did not go with him. [[b]]They had never been there for his sake.[[/b]] Emperor Francis had long had informers and censors to watch the people of Prague themselves. Books, newspapers and plays all had to be read by an official first.\n\nIn 1817 a student called František Šír wrote a poem in Czech for a university celebration. He had been a pupil of [[link:short-of-words-1805]]Jungmann[[/link]], and his poem was about Jan Žižka and [[link:victory-at-vitkov-hill-1420]]his victory on Vítkov Hill[[/link]]. It was not allowed to be printed. [[b]]Žižka had been dead for almost four hundred years.[[/b]]\n\nSo people copied it by hand and passed it on. A few years later the poem did get into print, but Žižka had vanished from it. In his place stood a hero who had beaten the Tatars. [[b]]The officials had nothing against beating Tatars.[[/b]]\n\nAnyone who wanted to talk about old heroes had better find some that were old enough. In the autumn of that same year, 1817, somebody climbed into a church tower in the north-east of Bohemia and came down with some old sheets of parchment. [[b]]They were said to be five hundred years old.[[/b]]",
-      "cz": "V červenci 1816 se v Praze usadila jedna francouzská rodina. Otec se jmenoval Joseph Fouché a přivezl si mladou ženu a několik dětí. Léta byl Napoleonovým ministrem policie a ve Francii sotva existovalo tajemství, které by neznal. [[b]]Teď byl Napoleon pryč a jeho mistr špehů potřeboval někde bydlet.[[/b]]\n\nMěnit pány uměl Fouché vždycky. Hlasoval pro smrt Ludvíka XVI., pak řídil policii Napoleonovi, a když Napoleon padl, řídil ji bratrovi Ludvíka XVI. Začátkem roku 1816 si francouzský parlament na ten dávný hlas vzpomněl a navždy ho vyhnal. Metternich mu velmi zdvořile napsal, že nejlíp se bude cítit v Praze. [[b]]Byl to rozkaz.[[/b]]\n\nV Praze už žilo několik francouzských vyhnanců. Vděčili za to seznamu jmen, který sestavil sám Fouché. Jeden z nich, jeho starý přítel Thibaudeau, napsal:\n\n[[quote:0]]\n\nFouché seděl doma a psal, od šesti ráno do deseti večer. Každému říkal, že jsou to paměti. [[b]]V Paříži i ve Vídni z toho začali být nervózní.[[/b]]\n\nHlídat ho měl hrabě Kolovrat, nejvyšší úředník v Čechách. Mezi sluhy byli donašeči, dopisy se otvíraly a luštily a do Vídně chodila pravidelná hlášení. [[b]]Mistra špehů teď sledovali špehové.[[/b]] Spisovatel Egon Erwin Kisch píše, že Fouché často šifroval právě ty dopisy, které si policie měla přečíst.\n\nKde vlastně bydlel, dnes nikdo přesně neví. Někdo říká, že v honosném sídle na Malé Straně, Kisch zase, že na říčním ostrově, který se dnes jmenuje Slovanský. [[b]]Špehové to jistě věděli.[[/b]]\n\nNakonec ho srazila rodinná záležitost. Thibaudeau měl pohledného syna, který často chodil za Fouchého mladou ženou a zdržel se vždycky trochu moc dlouho. Jestli se něco stalo, nikdo neví, ale pařížské noviny měly radost. [[b]]Celý život žil z cizích tajemství. Teď všichni četli to jeho.[[/b]] V létě 1818 se odstěhoval do Lince.\n\nŠpehové s ním neodjeli. [[b]]Kvůli němu tu totiž nikdy nebyli.[[/b]] Císař František měl už dávno donašeče i cenzory, aby hlídali samotné Pražany. Knihy, noviny i divadelní hry musel nejdřív přečíst úředník.\n\nV roce 1817 napsal student František Šír českou báseň pro univerzitní slavnost. Býval žákem [[link:short-of-words-1805]]Josefa Jungmanna[[/link]] a psal o Janu Žižkovi a [[link:victory-at-vitkov-hill-1420]]jeho vítězství na Vítkově[[/link]]. Báseň se tisknout nesměla. [[b]]Žižka byl přitom skoro čtyři sta let mrtvý.[[/b]]\n\nLidé si ji tedy opisovali a půjčovali. Po několika letech přece jen vyšla, ale Žižka z ní zmizel. Na jeho místě stál hrdina, který porazil Tatary. [[b]]Proti porážce Tatarů úřady nic neměly.[[/b]]\n\nKdo chtěl mluvit o dávných hrdinech, musel si zkrátka najít dost staré. Na podzim téhož roku 1817 někdo vylezl na severovýchodě Čech do kostelní věže a sešel dolů s pár starými pergameny. [[b]]Prý jim bylo pět set let.[[/b]]",
-      "zh": "1816年7月，一户法国人到布拉格安了家。男主人叫约瑟夫·富歇，身边是年轻的妻子和几个孩子。他当过多年拿破仑的警察总长，全法国的秘密，几乎没有他不知道的。[[b]]如今拿破仑倒了，这位密探头子得找个地方住。[[/b]]\n\n富歇一向很会换主人。他投票赞成处死路易十六，后来替拿破仑管警察；拿破仑一倒，又替路易十六的弟弟管警察。1816年初，法国议会想起了当年那一票，把他永远赶了出去。梅特涅非常客气地写信说，住布拉格最合适。[[b]]这其实是命令。[[/b]]\n\n布拉格已经住着几位流亡的法国人。他们是因为一份名单被赶出来的，拟名单的正是富歇。其中一位叫蒂博多，是他的老朋友，他写道：\n\n[[quote:0]]\n\n富歇整天待在家里，从早上六点写到晚上十点，见人就说是在写回忆录。[[b]]巴黎和维也纳听了，都紧张起来。[[/b]]\n\n波希米亚的最高长官科洛弗拉特伯爵负责看住他。仆人里有眼线，信件有人拆、有人破译，报告定期送往维也纳。[[b]]密探头子，自己也被密探盯上了。[[/b]]作家基希说，富歇常常把想让警察看到的信，特地写成密码。\n\n他到底住在哪儿，今天已经说不清了。有人说是小城的一座豪宅，基希说是今天的斯拉夫岛。[[b]]当年的密探肯定清楚。[[/b]]\n\n最后让他栽跟头的，是一桩家事。蒂博多有个英俊的儿子，常来看富歇年轻的妻子，每次都坐得久了一点。到底有没有出什么事，谁也说不准，巴黎的报纸却高兴坏了。[[b]]他一辈子靠别人的秘密吃饭，这回轮到大家来读他的。[[/b]]1818年夏天，他搬去了林茨。\n\n密探没有跟着走。[[b]]他们本来就不是为他来的。[[/b]]弗朗茨皇帝早就养着密探和审查官，盯的是布拉格人自己。书、报纸、戏本，都得先送给官员看。\n\n1817年，一个叫席尔的大学生为学校的庆典写了一首捷克语诗。他是[[link:short-of-words-1805]]荣格曼[[/link]]的学生，诗里写的是杰式卡[[link:victory-at-vitkov-hill-1420]]在维特科夫山打胜仗[[/link]]。这首诗不许印。[[b]]杰式卡已经死了快四百年了。[[/b]]\n\n大家只好用手抄，一份传一份。几年后，诗终于印了出来，杰式卡却不见了，换成了一位打败鞑靼人的英雄。[[b]]打鞑靼人，官员们没有意见。[[/b]]\n\n看来想谈古代的英雄，得找够老的才行。就在1817年秋天，有人爬上波希米亚东北部一座教堂的塔楼，拿下来几张旧羊皮纸。[[b]]据说，已经有五百年了。[[/b]]",
-      "de": "Im Juli 1816 ließ sich eine französische Familie in Prag nieder. Der Vater hieß Joseph Fouché und brachte eine junge Frau und mehrere Kinder mit. Jahrelang war er Napoleons Polizeiminister gewesen, und es gab in Frankreich kaum ein Geheimnis, das er nicht kannte. [[b]]Nun war Napoleon fort, und sein oberster Spitzel brauchte eine Wohnung.[[/b]]\n\nDie Herren zu wechseln, darin war Fouché schon immer gut. Er stimmte für den Tod Ludwigs XVI., leitete dann die Polizei für Napoleon, und als Napoleon stürzte, leitete er sie für den Bruder Ludwigs XVI. Anfang 1816 erinnerte sich das französische Parlament an jene alte Stimme und verbannte ihn für immer. Metternich schrieb ihm sehr höflich, in Prag werde er sich am wohlsten fühlen. [[b]]Das war ein Befehl.[[/b]]\n\nIn Prag lebten schon einige verbannte Franzosen. Sie verdankten es einer Namensliste, und die hatte Fouché selbst aufgestellt. Einer von ihnen, sein alter Freund Thibaudeau, schrieb:\n\n[[quote:0]]\n\nFouché saß zu Hause und schrieb, von sechs Uhr morgens bis zehn Uhr abends. Jedem erzählte er, es seien seine Memoiren. [[b]]Das machte Paris nervös und Wien auch.[[/b]]\n\nGraf Kolowrat, der höchste Beamte in Böhmen, sollte ihn im Auge behalten. Unter den Dienern waren Zuträger, Briefe wurden geöffnet und entziffert, und regelmäßig gingen Berichte nach Wien. [[b]]Der oberste Spitzel wurde nun selbst bespitzelt.[[/b]] Der Schriftsteller Egon Erwin Kisch schreibt, Fouché habe oft gerade die Briefe verschlüsselt, die die Polizei lesen sollte.\n\nWo er eigentlich wohnte, weiß heute niemand mehr genau. Manche sagen, in einer prächtigen Residenz auf der Kleinseite, Kisch sagt, auf der Moldauinsel, die heute Slawische Insel heißt. [[b]]Die Spitzel haben es bestimmt gewusst.[[/b]]\n\nZu Fall brachte ihn am Ende eine Familiensache. Thibaudeau hatte einen gut aussehenden Sohn, der Fouchés junge Frau oft besuchte und immer ein wenig zu lange blieb. Ob etwas geschehen ist, kann niemand sagen, aber die Pariser Zeitungen freuten sich. [[b]]Sein Leben lang hatte er von fremden Geheimnissen gelebt. Jetzt lasen alle seines.[[/b]] Im Sommer 1818 zog er fort nach Linz.\n\nDie Spitzel gingen nicht mit. [[b]]Seinetwegen waren sie nie da gewesen.[[/b]] Kaiser Franz hatte schon lange Zuträger und Zensoren, die auf die Prager selbst aufpassten. Bücher, Zeitungen und Theaterstücke musste erst ein Beamter lesen.\n\n1817 schrieb ein Student namens František Šír für eine Feier der Universität ein tschechisches Gedicht. Er war ein Schüler von [[link:short-of-words-1805]]Jungmann[[/link]], und es handelte von Jan Žižka und [[link:victory-at-vitkov-hill-1420]]seinem Sieg auf dem Vítkov[[/link]]. Gedruckt werden durfte es nicht. [[b]]Žižka war seit fast vierhundert Jahren tot.[[/b]]\n\nAlso schrieb man es ab und reichte es weiter. Einige Jahre später wurde das Gedicht doch gedruckt, aber Žižka war daraus verschwunden. An seiner Stelle stand ein Held, der die Tataren geschlagen hatte. [[b]]Gegen geschlagene Tataren hatten die Beamten nichts.[[/b]]\n\nWer von alten Helden reden wollte, musste eben welche finden, die alt genug waren. Im Herbst desselben Jahres 1817 stieg jemand im Nordosten Böhmens in einen Kirchturm und kam mit ein paar alten Pergamentblättern wieder herunter. [[b]]Sie sollten fünfhundert Jahre alt sein.[[/b]]"
+      "en": "The most famous song of the war was written by a poet of twenty-one. In the spring of 1813 Theodor Körner joined the volunteers to fight Napoleon. They dressed in black, and their commander was called Lützow. On a hill in Leipzig, Körner wrote them a poem:\n\n[[quote:0]]\n\nFour months later he was killed. The year after that his poem was set to music by [[link:the-congress-dances-1814]]Weber[[/link]], who was then in charge of the orchestra at Prague's Estates Theatre. [[b]]The war ended. The song did not.[[/b]]\n\nFrantišek Šír was twenty and studying in Prague. At school he had been a pupil of [[link:short-of-words-1805]]Jungmann[[/link]]. In 1817 the university was planning a celebration, and Šír took the German song and wrote Czech words for it. The dark forest became [[link:victory-at-vitkov-hill-1420]]Vítkov Hill[[/link]], and the French became simply “foreigners”. [[b]]The commander was replaced as well:[[/b]]\n\n[[quote:1]]\n\nSinging about beating the French was fine. But Žižka had fought the Church and his own king. [[b]]The poem was not allowed to be printed.[[/b]]\n\nIn those days an official had to read every book, newspaper and play before the public did. The police read letters as well. In 1816 Joseph Fouché, Napoleon's own minister of police, came to live in Prague as an exile. For two years there were informers among his servants, and his post was opened. [[b]]If even he was watched, a student had little chance.[[/b]]\n\nSo people copied the poem by hand and passed it on. In 1820 it was four hundred years since the battle on Vítkov, and the musician Max Kníže arranged Weber's tune for a choir. That was forbidden too. [[b]]But some of the singers' parts had already got out.[[/b]]\n\nIn 1825 the poem was printed at last, without Žižka. In his place stood Jaroslav of Šternberk, who was said to have [[link:mongol-invasion-1241]]beaten the Tatars in 1241[[/link]]. The officials had nothing against beating Tatars. [[b]]Žižka had really lived, and could not be sung about. Jaroslav had probably never existed, and could.[[/b]]\n\nJaroslav was in fashion just then. In September 1817, the same year Šír wrote his poem, somebody had found some old sheets of parchment in a church tower in the north-east of Bohemia. They were said to be five hundred years old, and they were covered in Czech poems. [[b]]The longest one told how Jaroslav beat the Tatars.[[/b]]",
+      "cz": "Nejslavnější píseň té války napsal jednadvacetiletý básník. Na jaře 1813 vstoupil Theodor Körner mezi dobrovolníky, aby bojoval proti Napoleonovi. Oblékali se do černého a jejich velitel se jmenoval Lützow. Na jednom kopci v Lipsku jim Körner napsal báseň:\n\n[[quote:0]]\n\nZa čtyři měsíce padl. Rok nato jeho báseň zhudebnil [[link:the-congress-dances-1814]]Weber[[/link]], tehdy kapelník pražského Stavovského divadla. [[b]]Válka skončila. Píseň ne.[[/b]]\n\nFrantišku Šírovi bylo dvacet a studoval v Praze. Na gymnáziu ho učil [[link:short-of-words-1805]]Josef Jungmann[[/link]]. V roce 1817 chystala univerzita slavnost a Šír vzal německou píseň a napsal k ní česká slova. Z temného lesa se stal [[link:victory-at-vitkov-hill-1420]]Vítkov[[/link]] a z Francouzů prostě „cizáci“. [[b]]Vyměnil i velitele:[[/b]]\n\n[[quote:1]]\n\nZpívat o tom, jak se bijí Francouzi, bylo v pořádku. Jenže Žižka bojoval proti církvi a proti vlastnímu králi. [[b]]Báseň se tisknout nesměla.[[/b]]\n\nKaždou knihu, noviny i divadelní hru tehdy musel přečíst úředník dřív než veřejnost. Policie četla i dopisy. V roce 1816 se do Prahy přistěhoval jako vyhnanec Joseph Fouché, Napoleonův ministr policie. Dva roky měl mezi sluhy donašeče a poštu mu otvírali. [[b]]Když hlídali i jeho, student mnoho nadějí neměl.[[/b]]\n\nLidé si tedy báseň opisovali a půjčovali. V roce 1820 uplynulo od bitvy na Vítkově čtyři sta let a hudebník Max Kníže upravil Weberovu melodii pro sbor. Zakázali i to. [[b]]Pár sborových hlasů se ale mezitím dostalo ven.[[/b]]\n\nV roce 1825 báseň konečně vyšla, ovšem bez Žižky. Na jeho místě stál Jaroslav ze Šternberka, který prý [[link:mongol-invasion-1241]]roku 1241 porazil Tatary[[/link]]. Proti porážce Tatarů úřady nic neměly. [[b]]Žižka opravdu žil, a zpívat se o něm nesmělo. Jaroslav nejspíš nikdy neexistoval, a smělo.[[/b]]\n\nJaroslav byl zrovna v módě. V září 1817, tedy v roce, kdy Šír svou báseň napsal, našel kdosi v kostelní věži na severovýchodě Čech staré pergameny. Prý jim bylo pět set let a byly plné českých básní. [[b]]Ta nejdelší vyprávěla, jak Jaroslav porazil Tatary.[[/b]]",
+      "zh": "这场战争里最出名的歌，词是一个二十一岁的诗人写的。1813年春天，克尔纳加入志愿军，去打拿破仑。这支队伍穿一身黑，领头的叫吕措。在莱比锡的一座小山上，克尔纳给他们写了一首诗：\n\n[[quote:0]]\n\n四个月后，他战死了。第二年，[[link:the-congress-dances-1814]]韦伯[[/link]]给这首诗谱了曲，他当时正在布拉格的庄园剧院当乐队指挥。[[b]]仗打完了，歌没有停。[[/b]]\n\n席尔那年二十岁，在布拉格上大学，中学时是[[link:short-of-words-1805]]荣格曼[[/link]]的学生。1817年，学校要办庆典，他拿来这首德语歌，填上了捷克语的词。黑森林换成了[[link:victory-at-vitkov-hill-1420]]维特科夫山[[/link]]，法国人换成了“外国人”。[[b]]领头的也换了人：[[/b]]\n\n[[quote:1]]\n\n唱打法国人，没问题。可杰式卡当年打的是教会，还有自己的国王。[[b]]这首诗不许印。[[/b]]\n\n那时候，书、报纸、戏本，都得官员先看过，大家才能看。警察连信也看。1816年，拿破仑的警察总长富歇流亡到布拉格，住了两年，仆人里有眼线，信件有人拆。[[b]]连他都有人盯着，一个大学生就更躲不过了。[[/b]]\n\n大家只好用手抄，一份传一份。1820年，维特科夫山之战满四百年，音乐家克尼热把韦伯的曲子改成了合唱。这也不许唱。[[b]]可有几份合唱谱已经传了出去。[[/b]]\n\n1825年，诗终于印了出来，杰式卡却不见了。换上来的叫雅罗斯拉夫，据说[[link:mongol-invasion-1241]]1241年打败过鞑靼人[[/link]]。打鞑靼人，官员们没有意见。[[b]]杰式卡真有其人，却不许人唱；雅罗斯拉夫多半从来没有过，倒可以随便唱。[[/b]]\n\n雅罗斯拉夫那几年正走红。就在席尔写诗的1817年，9月，有人在波希米亚东北部一座教堂的塔楼里找到几张旧羊皮纸，据说已经有五百年了，上面写满了捷克语的诗。[[b]]最长的一首，讲的就是雅罗斯拉夫大败鞑靼人。[[/b]]",
+      "de": "Das berühmteste Lied dieses Krieges schrieb ein Dichter von einundzwanzig Jahren. Im Frühjahr 1813 ging Theodor Körner zu den Freiwilligen, um gegen Napoleon zu kämpfen. Sie trugen Schwarz, und ihr Anführer hieß Lützow. Auf einem Hügel in Leipzig schrieb Körner ihnen ein Gedicht:\n\n[[quote:0]]\n\nVier Monate später fiel er. Im Jahr darauf vertonte [[link:the-congress-dances-1814]]Weber[[/link]] das Gedicht, damals Kapellmeister am Prager Ständetheater. [[b]]Der Krieg ging zu Ende. Das Lied nicht.[[/b]]\n\nFrantišek Šír war zwanzig und studierte in Prag. Auf dem Gymnasium war er ein Schüler von [[link:short-of-words-1805]]Jungmann[[/link]] gewesen. 1817 plante die Universität eine Feier, und Šír nahm das deutsche Lied und schrieb tschechische Worte dazu. Aus dem finsteren Wald wurde [[link:victory-at-vitkov-hill-1420]]der Vítkov[[/link]], aus den Franzosen wurden einfach „Fremde“. [[b]]Auch den Anführer tauschte er aus:[[/b]]\n\n[[quote:1]]\n\nVom Sieg über die Franzosen zu singen, war in Ordnung. Žižka aber hatte gegen die Kirche und den eigenen König gekämpft. [[b]]Das Gedicht durfte nicht gedruckt werden.[[/b]]\n\nJedes Buch, jede Zeitung und jedes Theaterstück musste damals ein Beamter lesen, bevor es das Publikum durfte. Die Polizei las auch Briefe. 1816 kam Joseph Fouché, Napoleons Polizeiminister, als Verbannter nach Prag. Zwei Jahre lang saßen Zuträger unter seinen Dienern, und seine Post wurde geöffnet. [[b]]Wenn man sogar ihn überwachte, hatte ein Student wenig Aussichten.[[/b]]\n\nAlso schrieb man das Gedicht ab und reichte es weiter. 1820 lag die Schlacht auf dem Vítkov vierhundert Jahre zurück, und der Musiker Max Kníže richtete Webers Melodie für Chor ein. Auch das wurde verboten. [[b]]Einige Chorstimmen waren da aber schon im Umlauf.[[/b]]\n\n1825 wurde das Gedicht endlich gedruckt, allerdings ohne Žižka. An seiner Stelle stand Jaroslav von Sternberg, der [[link:mongol-invasion-1241]]1241 die Tataren[[/link]] geschlagen haben soll. Gegen geschlagene Tataren hatten die Beamten nichts. [[b]]Žižka hatte wirklich gelebt, und man durfte nicht von ihm singen. Jaroslav hatte es wohl nie gegeben, und man durfte.[[/b]]\n\nJaroslav war gerade in Mode. Im September 1817, im selben Jahr, in dem Šír sein Gedicht schrieb, hatte jemand in einem Kirchturm im Nordosten Böhmens alte Pergamentblätter gefunden. Sie sollten fünfhundert Jahre alt sein und waren voller tschechischer Gedichte. [[b]]Das längste erzählte, wie Jaroslav die Tataren schlug.[[/b]]"
     },
     "quotes": [
       {
         "text": {
-          "en": "My neighbour is an object of terror. People look on him as a colossus. It was he who directed all of France, the people, the army, the emperor. You can imagine how flattered he is by this high opinion.",
-          "cz": "Můj soused budí hrůzu. Lidé na něj hledí jako na kolosa. To on prý řídil celou Francii, lid, vojsko i císaře. Představte si, jak mu to vysoké mínění lichotí.",
-          "zh": "我这位邻居人见人怕，大家把他当成巨人，说整个法国都归他指挥：老百姓、军队，还有皇帝。您想想，听到这样的抬举，他有多得意。",
-          "de": "Mein Nachbar ist ein Gegenstand des Schreckens. Man sieht in ihm einen Koloss. Er habe ganz Frankreich gelenkt, das Volk, die Armee, den Kaiser. Sie können sich denken, wie sehr ihm diese hohe Meinung schmeichelt."
+          "en": "What gleams from the wood there in the sunshine?\nHear it roaring nearer and nearer…\nAnd if you ask who the black fellows are:\nThat is Lützow's wild and daring hunt.",
+          "cz": "Co se to od lesa v slunci skví?\nSlyš, jak to hučí blíž a blíže…\nA zeptáš-li se těch černých chlapů:\nTo je Lützowův divoký, smělý hon.",
+          "zh": "树林边，阳光下，是什么在闪亮？\n听，那呼啸越来越近……\n你若问这些黑衣人是谁：\n那是吕措狂野大胆的追猎。",
+          "de": "Was glänzt dort vom Walde im Sonnenschein,\nHör’s näher und näher brausen …\nUnd wenn ihr die schwarzen Gesellen fragt:\nEs ist Lützows wilde verwegene Jagd."
         },
         "attribution": {
-          "en": "Antoine-Claire Thibaudeau, also exiled in Prague, on Fouché",
-          "cz": "Antoine-Claire Thibaudeau, rovněž vyhnanec v Praze, o Fouchém",
-          "zh": "安托万-克莱尔·蒂博多谈富歇，他当时也流亡在布拉格",
-          "de": "Antoine-Claire Thibaudeau, ebenfalls im Prager Exil, über Fouché"
+          "en": "Theodor Körner, “Lützow's Wild Hunt”, 1813",
+          "cz": "Theodor Körner, „Lützowův divoký hon“, 1813",
+          "zh": "克尔纳《吕措的狂野追猎》，1813年",
+          "de": "Theodor Körner, „Lützows wilde Jagd“, 1813"
+        }
+      },
+      {
+        "text": {
+          "en": "Hark, how from afar a dark rumbling\nRuns through the hills and the valleys!…\nAnd if you ask who the stalwart warriors are:\n“That is Žižka, Žižka, our leader and commander!”",
+          "cz": "Slyš, kterako zdaleka temný hluk\nTy hory a doly probíhá! …\nA pakli se zbrojnošů statných ptáš:\n„Toť jest Žižka, Žižka vůdce a ředitel náš!“",
+          "zh": "听，远处低沉的轰响，\n正穿过高山和谷地！……\n你若问这些魁梧的战士是谁：\n“那是杰式卡，杰式卡，我们的首领和统帅！”",
+          "de": "Horch, wie von fern ein dumpfes Dröhnen\nDurch Berge und Täler zieht! …\nUnd fragst du die stattlichen Krieger, wer sie sind:\n„Das ist Žižka, Žižka, unser Führer und Lenker!“"
+        },
+        "attribution": {
+          "en": "František Šír, “Žižka on Vítkov”, as printed in a songbook of 1851",
+          "cz": "František Šír, „Žižka na Vítkově“, podle zpěvníku z roku 1851",
+          "zh": "席尔《杰式卡在维特科夫山》，据1851年歌本",
+          "de": "František Šír, „Žižka auf dem Vítkov“, nach einem Liederbuch von 1851"
         }
       }
     ],
     "relatedLandmarks": [
       {
-        "slug": "slovansky-ostrov",
+        "slug": "estates-theatre",
         "relation": {
-          "en": "Fouché, Napoleon's former minister of police, lived on this island, according to Kisch",
-          "cz": "Podle Kische na tomto ostrově bydlel Fouché, bývalý Napoleonův ministr policie",
-          "zh": "据基希说，拿破仑的前警察总长富歇在这座岛上住过",
-          "de": "Nach Kisch wohnte auf dieser Insel Fouché, Napoleons früherer Polizeiminister"
+          "en": "Weber was music director here when he set Körner's song to music in 1814",
+          "cz": "Weber tu byl kapelníkem, když roku 1814 zhudebnil Körnerovu píseň",
+          "zh": "1814年给克尔纳的诗谱曲时，韦伯是这里的乐队指挥",
+          "de": "Weber war hier Kapellmeister, als er 1814 Körners Lied vertonte"
         }
       },
       {
@@ -45599,19 +45616,29 @@ export const historyEvents = [
       }
     ],
     "images": [
-      "/history/the-spymaster-moves-in-1816.webp"
+      "/history/no-singing-about-zizka-1817.webp"
     ],
     "imageCaptions": [
       {
-        "en": "Fouché writes his memoirs and holds a candle for the spy who is copying them under his desk. On the left a footman has steamed open a letter and found nothing but suns and stars, while Fouché's daughter has discovered a pair of boots behind the curtain. On the right his wife's visitor has been staying for a great many cups of coffee. The room is imaginary. The informers among the servants and the opened letters were real.",
-        "cz": "Fouché píše paměti a svítí špehovi, který je pod stolem opisuje. Vlevo sluha otevřel nad párou dopis a našel v něm jen slunce a hvězdy, zatímco Fouchého dcera objevila za závěsem pár bot. Vpravo se návštěvník jeho ženy zdržel už na hodně šálků kávy. Pokoj je vymyšlený. Donašeči mezi sluhy a otevírané dopisy ale skuteční byli.",
-        "zh": "富歇一边写回忆录，一边举着蜡烛，给桌子底下抄稿子的密探照亮。左边的听差用蒸汽拆开一封信，里面全是太阳和星星；富歇的女儿发现窗帘后面藏着一双靴子。右边，来看他妻子的客人已经喝了好多杯咖啡。这个房间是想象出来的，仆人里的眼线和被拆开的信，却是真的。",
-        "de": "Fouché schreibt seine Memoiren und leuchtet dem Spitzel, der sie unter dem Schreibtisch abschreibt. Links hat ein Diener über Dampf einen Brief geöffnet und nur Sonnen und Sterne gefunden, während Fouchés Tochter hinter dem Vorhang ein Paar Stiefel entdeckt hat. Rechts ist der Besucher seiner Frau schon viele Tassen Kaffee lang geblieben. Das Zimmer ist erfunden. Die Zuträger unter den Dienern und die geöffneten Briefe gab es wirklich."
+        "en": "A choir rehearsal in Prague is stopped in the middle of the song. On the wall a painter is turning Žižka into the golden-haired Jaroslav and has got exactly halfway. Behind the censor's back, a student hands a copy out of the window.",
+        "cz": "Zkouška sboru v Praze skončila uprostřed písně. Na stěně malíř předělává Žižku na zlatovlasého Jaroslava a je přesně v polovině. Za cenzorovými zády podává student opis z okna.",
+        "zh": "布拉格的一次合唱排练，唱到一半被叫停了。墙上，画匠正把杰式卡改成金发的雅罗斯拉夫，刚好改了一半。审查官没看见，有个学生正把抄好的歌谱递出窗外。",
+        "de": "Eine Chorprobe in Prag wird mitten im Lied abgebrochen. An der Wand macht ein Maler aus Žižka den goldlockigen Jaroslav und ist genau bei der Hälfte. Hinter dem Rücken des Zensors reicht ein Student eine Abschrift aus dem Fenster."
       }
     ],
-    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Franti%C5%A1ek_%C5%A0%C3%ADr",
     "referenceMaps": {
       "links": [
+        {
+          "label": "1813",
+          "description": {
+            "en": "“Lützow's Wild Hunt”, the full poem (in German)",
+            "cz": "„Lützows wilde Jagd“, celá báseň (německy)",
+            "zh": "《吕措的狂野追猎》全诗（德语）",
+            "de": "„Lützows wilde Jagd“, das ganze Gedicht"
+          },
+          "url": "https://de.wikipedia.org/wiki/L%C3%BCtzows_wilde_Jagd"
+        },
         {
           "label": "1816",
           "description": {
@@ -45623,14 +45650,14 @@ export const historyEvents = [
           "url": "https://radio.cz/fr/rubrique/histoire/lexil-pragois-de-fouche"
         },
         {
-          "label": "1816",
+          "label": "1817",
           "description": {
-            "en": "Egon Erwin Kisch, “The Police Minister's Young Wife”, from Prager Pitaval (in German)",
-            "cz": "Egon Erwin Kisch: „Mladá žena ministra policie“, z knihy Pražský pitaval (německy)",
-            "zh": "埃贡·埃尔温·基希《警察部长的年轻妻子》，选自《布拉格奇案录》（德语）",
-            "de": "Egon Erwin Kisch: „Des Polizeiministers junge Frau“, aus dem „Prager Pitaval“"
+            "en": "“Žižka on Vítkov”, all five verses (in Czech)",
+            "cz": "„Žižka na Vítkově“, všech pět slok",
+            "zh": "《杰式卡在维特科夫山》全诗五节（捷克语）",
+            "de": "„Žižka auf dem Vítkov“, alle fünf Strophen (tschechisch)"
           },
-          "url": "https://projekt-gutenberg.org/authors/egon-erwin-kisch/books/prager-pitaval/chapter/18"
+          "url": "https://cs.wikisource.org/wiki/%C5%BDi%C5%BEka_na_V%C3%ADtkov%C4%9B"
         },
         {
           "label": "1817",
@@ -45641,6 +45668,496 @@ export const historyEvents = [
             "de": "Dissertation der Karls-Universität über die Zensur in Böhmen vor 1848, mit der Geschichte des Žižka-Gedichts (tschechisch)"
           },
           "url": "https://dspace.cuni.cz/handle/20.500.11956/100049"
+        },
+        {
+          "label": "1820",
+          "description": {
+            "en": "Czech Radio programme on Hussite music, with the choral version by Weber and Kníže (in Czech)",
+            "cz": "Pořad Českého rozhlasu o husitských motivech v hudbě, se sborem Webera a Knížete",
+            "zh": "捷克电台节目：音乐里的胡斯派，含韦伯与克尼热的合唱版（捷克语）",
+            "de": "Sendung des Tschechischen Rundfunks über Hussitisches in der Musik, mit der Chorfassung von Weber und Kníže (tschechisch)"
+          },
+          "url": "https://vltava.rozhlas.cz/veritas-vincit-aneb-hudba-ve-znameni-plamenu-a-kalicha-8238036"
+        }
+      ]
+    }
+  },
+  // Sources: svjankrtitel.estranky.cz (parish history: the schoolfriend Sklencka's letter about Zizka's arrows, lunch with the dean, who went into the vault on 16 Sept 1817);
+  // cs.wikipedia Rukopis kralovedvorsky (14 poems, Hajek's Jaroslav), Rukopis zelenohorsky (sent anonymously Nov 1818 to Burgrave Kolowrat for the museum; written laws, votes counted; from the 9th-10th c.),
+  // Josef Linda (shared lodgings in Konviktska 16 in 1816, the song in the boards of the book under his feet, play on Jaroslav 1823), Vaclav Hanka (museum from 1819, librarian from 1823), Spor o Rukopisy (Goethe 1827);
+  // rukopisy-rkz.cz, Otta's encyclopaedia (Dobrovsky to Hanka 1821, "Hyper-Boehmen", Svoboda's attack) and d-2.htm (Dobrovsky accepted the 1817 find). Hanka's authorship is the majority view, never proved by a confession.
+  // Saved for a card on 1886: Gebauer, Masaryk, and the Prussian blue (invented after 1704) found in an initial.
+  {
+    "slug": "ancient-poems-freshly-written-1817",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1817.7,
+    "year": {
+      "en": "1816–1824",
+      "cz": "1816–1824",
+      "zh": "1816–1824年",
+      "de": "1816–1824"
+    },
+    "title": {
+      "en": "Ancient Poems, Freshly Written",
+      "cz": "Starobylé básně, čerstvě napsané",
+      "zh": "刚写好的“古诗”",
+      "de": "Uralte Gedichte, frisch geschrieben"
+    },
+    "hookLine": {
+      "en": "The Czechs badly needed some ancient poetry, and within two years three pieces of it turned up. Two of the finders had shared a flat.",
+      "cz": "Češi nutně potřebovali starobylou poezii a během dvou let se našly hned tři kusy. Dva z nálezců spolu bydleli.",
+      "zh": "捷克人正缺古诗，两年里就一连冒出来三份。其中两份的发现者，还是室友。",
+      "de": "Die Tschechen brauchten dringend uralte Dichtung, und binnen zwei Jahren tauchten gleich drei Stücke auf. Zwei der Finder hatten zusammen gewohnt."
+    },
+    "summary": {
+      "en": "In September 1817 a young man called Václav Hanka had a letter from an old schoolfriend. He should come to Dvůr Králové, a town in the north-east of Bohemia, because Žižka's arrows were lying in the church there. Hanka came, had lunch with the dean, and in the afternoon they all went to look in the vault of the church tower. He came out with a few leaves of parchment. [[b]]They were covered in Old Czech poems.[[/b]]\n\nThe longest was about [[link:the-spymaster-moves-in-1816]]Jaroslav, who beat the Tatars[[/link]]. It begins like this:\n\n[[quote:0]]\n\nIt could not have come at a better time. The Germans had their Song of the Nibelungs, the Russians had their Prince Igor, and the Czechs were still [[link:short-of-words-1805]]borrowing words[[/link]]. Now they had heroes too, five hundred years old, who beat [[link:mongol-invasion-1241]]Tatars[[/link]], Poles and Germans in verse. [[b]]Hardly anyone asked why they had turned up just now.[[/b]]\n\nHanka's circle had been lucky before. In 1816 he shared lodgings in Prague's Konviktská Street with a friend, Josef Linda. Linda was using an old book as a footrest, and in its cover he found a love song from the 13th century. [[b]]That made two roommates and two finds in two years.[[/b]]\n\nIn November 1818 came the third. Somebody sent it, without giving a name, to the highest official in the kingdom, for the new museum. It told how [[link:libuse-prophecy]]Princess Libuše[[/link]] sat in judgment, with written laws and a proper count of votes. It was said to be some nine hundred years old. [[b]]The ancient Czechs turned out to be exactly what the patriots of 1818 had hoped.[[/b]]\n\nJosef Dobrovský knew more about old Czech than anyone alive, and both roommates had sat in his lectures. He had believed in the poems from the tower. This one he took for a forgery at once, and he had a good idea whose. In 1821 he wrote to Hanka:\n\n[[quote:1]]\n\nHanka did not take the hint. In 1824 Dobrovský said it in print: a fraud, patched together by some “hyper-Bohemian” who was still alive. The patriots were outraged, though not with the forger. They called Dobrovský a renegade with fixed ideas, who put his own reputation above the glory of his country. [[b]]He had only read the thing carefully.[[/b]]\n\nThe poems, meanwhile, travelled round Europe. Goethe himself rewrote one of them. For decades Czech painters and sculptors took their heroes from them, and some of those heroes still stand in stone in the gardens of Vyšehrad. The quarrel was not settled until the end of the century. Most scholars now think that Hanka made them, probably with Linda's help. [[b]]Nobody ever confessed.[[/b]]\n\nLinda went on to write a play about Jaroslav and the Tatars. Hanka found a post at the new museum in 1819, and later ran its library, where the manuscripts were kept. [[b]]They were in the care of the man who knew them best.[[/b]]",
+      "cz": "V září 1817 dostal mladý Václav Hanka dopis od starého spolužáka. Ať přijede do Dvora Králové na severovýchodě Čech, v tamním kostele prý leží Žižkovy šípy. Hanka přijel, poobědval u děkana a odpoledne se všichni šli podívat do kobky v kostelní věži. Vyšel z ní s několika listy pergamenu. [[b]]Byly plné staročeských básní.[[/b]]\n\nTa nejdelší byla o [[link:the-spymaster-moves-in-1816]]Jaroslavovi, který porazil Tatary[[/link]]. Začíná takhle:\n\n[[quote:0]]\n\nLepší chvíli si vybrat nemohla. Němci měli svou Píseň o Nibelunzích, Rusové knížete Igora a Češi si pořád ještě [[link:short-of-words-1805]]půjčovali slova[[/link]]. Teď měli hrdiny i oni, pět set let staré, a ti ve verších poráželi [[link:mongol-invasion-1241]]Tatary[[/link]], Poláky i Němce. [[b]]Málokdo se zeptal, proč se našli zrovna teď.[[/b]]\n\nLidé kolem Hanky měli štěstí už předtím. V roce 1816 bydlel v pražské Konviktské ulici s přítelem Josefem Lindou. Linda si pod nohy dával starou knihu a v jejích deskách našel milostnou píseň ze 13. století. [[b]]Dva spolubydlící, dva nálezy, dva roky.[[/b]]\n\nV listopadu 1818 přišel třetí. Kdosi ho bez podpisu poslal nejvyššímu úředníkovi království pro nové muzeum. Vyprávělo se v něm, jak [[link:libuse-prophecy]]kněžna Libuše[[/link]] soudí, s psanými zákony a řádným sčítáním hlasů. Prý to bylo staré asi devět set let. [[b]]Staří Čechové byli přesně takoví, jaké si je vlastenci roku 1818 přáli.[[/b]]\n\nJosef Dobrovský rozuměl staré češtině líp než kdokoli jiný a oba spolubydlící chodili na jeho přednášky. Básním z věže uvěřil. Tohle měl hned za podvrh a dobře tušil čí. V roce 1821 napsal Hankovi:\n\n[[quote:1]]\n\nHanka si to k srdci nevzal. V roce 1824 to Dobrovský řekl veřejně: podvod, který slátal nějaký dosud žijící „hyper-Čech“. Vlastenci se rozhořčili, ovšem ne na padělatele. Dobrovský byl prý odrodilec s fixními idejemi, kterému jde víc o vlastní vážnost než o slávu země. [[b]]On si to jen pozorně přečetl.[[/b]]\n\nBásně mezitím putovaly Evropou. Jednu přebásnil sám Goethe. Čeští malíři a sochaři z nich desítky let brali hrdiny a několik jich dodnes stojí v kameni ve vyšehradských sadech. Spor se rozhodl až na konci století. Většina badatelů má dnes za to, že je vyrobil Hanka, nejspíš s Lindovou pomocí. [[b]]Nikdo se nikdy nepřiznal.[[/b]]\n\nLinda pak o Jaroslavovi a Tatarech napsal divadelní hru. Hanka dostal roku 1819 místo v novém muzeu a později řídil jeho knihovnu, kde rukopisy ležely. [[b]]Staral se o ně ten, kdo je znal nejlíp.[[/b]]",
+      "zh": "1817年9月，年轻的汉卡收到一位老同学的信，请他去波希米亚东北部的王后宫镇，说那儿的教堂里放着杰式卡的箭。汉卡去了，在教长家吃了午饭，下午一行人到教堂塔楼的小库房里看箭。出来的时候，他手里多了几张羊皮纸。[[b]]上面写满了古捷克语的诗。[[/b]]\n\n最长的一首，讲的是[[link:the-spymaster-moves-in-1816]]打败鞑靼人的雅罗斯拉夫[[/link]]，开头是这样的：\n\n[[quote:0]]\n\n来得正是时候。德意志人有《尼伯龙根之歌》，俄国人有伊戈尔大公，捷克人还在[[link:short-of-words-1805]]到处借词[[/link]]。这下他们也有英雄了，五百岁，在诗里打败了[[link:mongol-invasion-1241]]鞑靼人[[/link]]、波兰人，还有德意志人。[[b]]很少有人问一句：怎么偏偏这时候找到？[[/b]]\n\n汉卡身边的人，运气一向很好。1816年，他和朋友林达在布拉格的寄宿学校街合租。林达拿一本旧书垫脚，结果在书的封皮里找到了一首13世纪的情歌。[[b]]两个室友，两年，两份古诗。[[/b]]\n\n1818年11月，第三份来了。有人把它寄给王国的最高长官，请他转交新成立的博物馆，没有留名字。诗里讲[[link:libuse-prophecy]]莉布谢女大公[[/link]]怎么审案子：有成文的法律，还一票一票地数票。据说有九百来年了。[[b]]原来古代的捷克人，跟1818年的爱国者盼望的一模一样。[[/b]]\n\n当时最懂古捷克语的人是多布罗夫斯基，两个室友都听过他的课。塔楼里的那些诗，他信了。这一份，他一看就说是假的，是谁干的，心里也有数。1821年，他写信给汉卡：\n\n[[quote:1]]\n\n汉卡没有听进去。1824年，多布罗夫斯基公开说了出来：这是骗局，拼凑它的是一个还活着的“超级捷克人”。爱国者们气坏了，气的却不是造假的人。他们骂多布罗夫斯基忘了本，脑子里有怪念头，把自己的名声看得比国家的光荣还重。[[b]]他只不过是把诗仔细读了一遍。[[/b]]\n\n这些诗倒是走遍了欧洲，歌德还亲手改写过其中一首。几十年里，捷克的画家和雕塑家都从里面找英雄，有几位至今还站在维谢赫拉德的花园里。争论一直吵到世纪末才有结果。今天多数学者认为，造诗的就是汉卡，林达大概也帮了忙。[[b]]从来没有人承认过。[[/b]]\n\n林达后来写了一部戏，演的是雅罗斯拉夫打鞑靼人。汉卡1819年在新博物馆找到了差事，后来当上图书馆的主管，手稿就收在那里。[[b]]保管它们的，正是最了解它们的人。[[/b]]",
+      "de": "Im September 1817 bekam ein junger Mann namens Václav Hanka einen Brief von einem alten Schulfreund. Er solle nach Dvůr Králové (Königinhof) im Nordosten Böhmens kommen, in der Kirche dort lägen Žižkas Pfeile. Hanka kam, aß beim Dechanten zu Mittag, und am Nachmittag sahen sie alle in der Kammer des Kirchturms nach. Heraus kam er mit ein paar Blättern Pergament. [[b]]Sie waren voller alttschechischer Gedichte.[[/b]]\n\nDas längste handelte von [[link:the-spymaster-moves-in-1816]]Jaroslav, der die Tataren schlug[[/link]]. Es beginnt so:\n\n[[quote:0]]\n\nEinen besseren Zeitpunkt hätte es nicht geben können. Die Deutschen hatten ihr Nibelungenlied, die Russen ihren Fürsten Igor, und die Tschechen [[link:short-of-words-1805]]borgten sich noch Wörter[[/link]]. Nun hatten auch sie Helden, fünfhundert Jahre alt, die in Versen [[link:mongol-invasion-1241]]Tataren[[/link]], Polen und Deutsche schlugen. [[b]]Kaum jemand fragte, warum sie gerade jetzt auftauchten.[[/b]]\n\nHankas Umgebung hatte schon früher Glück gehabt. 1816 wohnte er in der Prager Konviktská-Gasse mit seinem Freund Josef Linda zusammen. Linda benutzte ein altes Buch als Fußstütze und fand in dessen Einband ein Liebeslied aus dem 13. Jahrhundert. [[b]]Zwei Mitbewohner, zwei Funde, zwei Jahre.[[/b]]\n\nIm November 1818 kam der dritte. Jemand schickte ihn ohne Namen an den höchsten Beamten des Königreichs, für das neue Museum. Er erzählte, wie [[link:libuse-prophecy]]Fürstin Libuše[[/link]] Gericht hielt, mit geschriebenen Gesetzen und ordentlicher Stimmenzählung. Rund neunhundert Jahre sollte das alt sein. [[b]]Die alten Tschechen waren genau so, wie die Patrioten von 1818 sie sich wünschten.[[/b]]\n\nVom alten Tschechisch verstand niemand mehr als Josef Dobrovský, und beide Mitbewohner hatten seine Vorlesungen besucht. Den Gedichten aus dem Turm hatte er geglaubt. Dieses hielt er sofort für eine Fälschung, und er ahnte auch, von wem. 1821 schrieb er an Hanka:\n\n[[quote:1]]\n\nHanka nahm es sich nicht zu Herzen. 1824 sagte Dobrovský es öffentlich: ein Betrug, zusammengeflickt von einem noch lebenden „Hyper-Böhmen“. Die Patrioten waren empört, allerdings nicht über den Fälscher. Dobrovský sei ein Abtrünniger mit fixen Ideen, dem das eigene Ansehen wichtiger sei als der Ruhm des Landes. [[b]]Er hatte das Ding nur aufmerksam gelesen.[[/b]]\n\nDie Gedichte reisten unterdessen durch Europa. Goethe selbst dichtete eines davon um. Jahrzehntelang holten sich tschechische Maler und Bildhauer ihre Helden daraus, und einige stehen bis heute in Stein in den Gärten des Vyšehrad. Entschieden wurde der Streit erst am Ende des Jahrhunderts. Die meisten Forscher meinen heute, dass Hanka sie gemacht hat, wahrscheinlich mit Lindas Hilfe. [[b]]Gestanden hat nie jemand.[[/b]]\n\nLinda schrieb später ein Theaterstück über Jaroslav und die Tataren. Hanka bekam 1819 eine Stelle am neuen Museum und leitete später dessen Bibliothek, in der die Handschriften lagen. [[b]]Es kümmerte sich um sie, wer sie am besten kannte.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I bring you a tale of the greatest renown,\nof mighty battles and savage fights.\nTake heed, and gather all your wits;\ntake heed, and wonder at what you hear!",
+          "cz": "Zvěstuju vám pověst veleslavnú\no velikých pótkách, lútých bojech;\nnastojte i ves svój um sbierajte,\nnastojte, i nadivno vám sluchu!",
+          "zh": "我来报告一个最有名的传说，\n讲大战，讲凶狠的厮杀。\n听好了，把心思都收拢来；\n听好了，保管叫你们惊奇！",
+          "de": "Ich künde euch eine hochberühmte Sage\nvon großen Schlachten und wilden Kämpfen.\nGebt acht und sammelt all euren Verstand,\ngebt acht, ihr werdet staunen, was ihr hört!"
+        },
+        "attribution": {
+          "en": "The opening of “Jaroslav”, from the manuscript of Dvůr Králové",
+          "cz": "Začátek básně „Jaroslav“ z Rukopisu královédvorského",
+          "zh": "《雅罗斯拉夫》开头，见王后宫镇手稿",
+          "de": "Anfang des Gedichts „Jaroslav“ aus der Königinhofer Handschrift"
+        }
+      },
+      {
+        "text": {
+          "en": "Let us take pride in what we have that is true, and leave invented things to those who have nothing older.",
+          "cz": "Honosme se tím, což pravdivého máme, a smyšlených věcí nechejmež těm, jenž nic staršího nemají.",
+          "zh": "我们为自己真有的东西骄傲就好。编出来的东西，留给那些没有更古老东西的人吧。",
+          "de": "Rühmen wir uns dessen, was wir Wahres haben, und überlassen wir Erfundenes denen, die nichts Älteres haben."
+        },
+        "attribution": {
+          "en": "Josef Dobrovský to Václav Hanka, 1821",
+          "cz": "Josef Dobrovský Václavu Hankovi, 1821",
+          "zh": "约瑟夫·多布罗夫斯基致汉卡，1821年",
+          "de": "Josef Dobrovský an Václav Hanka, 1821"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prehrada-les-kralovstvi",
+        "relation": {
+          "en": "Dvůr Králové, where Hanka brought the poems out of the church tower, is right by this dam, about 4 km downstream",
+          "cz": "Dvůr Králové, kde Hanka vynesl básně z kostelní věže, leží hned u této přehrady, asi 4 km po proudu",
+          "zh": "汉卡“找到”古诗的王后宫镇，就在这座水坝旁边，往下游约4公里",
+          "de": "Dvůr Králové (Königinhof), wo Hanka die Gedichte aus dem Kirchturm holte, liegt gleich bei dieser Talsperre, etwa 4 km flussabwärts"
+        }
+      },
+      {
+        "slug": "sousosi-premysl-a-libuse",
+        "relation": {
+          "en": "Two of the groups that stand here with Libuše, Záboj and Slavoj and the singer Lumír, come from the forged poems",
+          "cz": "Dvě ze sousoší, která tu stojí s Libuší, Záboj a Slavoj a pěvec Lumír, pocházejí z podvržených básní",
+          "zh": "和莉布谢一起立在这里的雕像里，扎博伊与斯拉沃伊、歌手卢米尔这两组，都出自那些假古诗",
+          "de": "Zwei der Gruppen, die hier neben Libuše stehen, Záboj und Slavoj und der Sänger Lumír, stammen aus den gefälschten Gedichten"
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "Hanka worked for the museum from 1819, and its library still keeps both manuscripts",
+          "cz": "Hanka pracoval pro muzeum od roku 1819 a jeho knihovna oba rukopisy dodnes opatruje",
+          "zh": "汉卡1819年起在这家博物馆工作，两份手稿至今收在它的图书馆里",
+          "de": "Hanka arbeitete ab 1819 für das Museum, dessen Bibliothek beide Handschriften bis heute verwahrt"
+        }
+      }
+    ],
+    "images": [
+      "/history/ancient-poems-freshly-written-1817.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Hanka writes a medieval poem while Linda fans the last sheet dry with a hat, his feet on the old book. Žižka's arrows are leaning in the corner, and the letter on the table gives no sender. In the doorway stands their teacher Dobrovský with a magnifying glass. He saw through one of the finds.",
+        "cz": "Hanka píše středověkou báseň a Linda suší kloboukem poslední list, nohy na staré knize. V koutě stojí Žižkovy šípy a na dopise na stole chybí odesílatel. Ve dveřích stojí jejich učitel Dobrovský s lupou. Jeden z nálezů prokoukl.",
+        "zh": "汉卡正在写一首中世纪的诗，林达脚踩旧书，拿帽子把刚写完的一张扇干。墙角靠着杰式卡的箭，桌上那封信没写寄信人。老师多布罗夫斯基拿着放大镜，已经站在门口了。其中一份，后来真被他看穿了。",
+        "de": "Hanka schreibt ein mittelalterliches Gedicht, und Linda fächelt mit einem Hut das letzte Blatt trocken, die Füße auf dem alten Buch. In der Ecke lehnen Žižkas Pfeile, und auf dem Brief auf dem Tisch fehlt der Absender. In der Tür steht ihr Lehrer Dobrovský mit einer Lupe. Einen der Funde hat er durchschaut."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Manuscripts_of_Dv%C5%AFr_Kr%C3%A1lov%C3%A9_and_Zelen%C3%A1_Hora",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1817",
+          "description": {
+            "en": "“Jaroslav”, the whole poem in its invented Old Czech",
+            "cz": "„Jaroslav“, celá báseň ve vymyšlené staré češtině",
+            "zh": "《雅罗斯拉夫》全诗，用编出来的古捷克语写成",
+            "de": "„Jaroslav“, das ganze Gedicht in erfundenem Alttschechisch"
+          },
+          "url": "https://cs.wikisource.org/wiki/Rukopis_kr%C3%A1lov%C3%A9dvorsk%C3%BD/Jaroslav"
+        },
+        {
+          "label": "1824",
+          "description": {
+            "en": "The quarrel over the manuscripts, from Dobrovský to today (in Czech)",
+            "cz": "Spor o Rukopisy od Dobrovského po dnešek",
+            "zh": "手稿之争：从多布罗夫斯基到今天（捷克语）",
+            "de": "Der Streit um die Handschriften, von Dobrovský bis heute (tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Spor_o_Rukopisy"
+        },
+        {
+          "label": "1881",
+          "description": {
+            "en": "Myslbek's statue of Záboj and Slavoj, two heroes from the poems",
+            "cz": "Myslbekovo sousoší Záboj a Slavoj, dva hrdinové z básní",
+            "zh": "米斯贝克的雕像《扎博伊与斯拉沃伊》，两位都是诗里的英雄",
+            "de": "Myslbeks Skulptur Záboj und Slavoj, zwei Helden aus den Gedichten"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Z%C3%A1boj_a_Slavoj_(souso%C5%A1%C3%AD)"
+        }
+      ]
+    }
+  },
+  // Sources: epochanacestach.cz after K. Sklenar (the grain money of 1816, Klebelsberg's proposal of 2 Apr 1818, the statutes lost in the
+  // emperor's study); cs.wikipedia Narodni muzeum (gifts: Breznice library, Hartig's 600 animals; Sternberg Palace, Na Prikope), Spolecnost
+  // vlasteneckeho muzea (open 1 May 1824, statutes 14 June 1822); prazskypantheon.cz (Goethe's minerals); dvojka.rozhlas.cz 718 (Hanka's
+  // letter, year not given) and 772 (the count's complaint before Christmas 1825).
+  {
+    "slug": "as-if-there-were-no-museum-1818",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1818.3,
+    "year": {
+      "en": "1818–1825",
+      "cz": "1818–1825",
+      "zh": "1818–1825年",
+      "de": "1818–1825"
+    },
+    "title": {
+      "en": "As If There Were No Museum",
+      "cz": "Jako by muzea nebylo",
+      "zh": "没存在感的博物馆",
+      "de": "Als gäbe es kein Museum"
+    },
+    "hookLine": {
+      "en": "Prague had a brand-new museum. It had stones, manuscripts and six hundred stuffed animals. What it did not have was visitors.",
+      "cz": "Praha měla zbrusu nové muzeum. Mělo kameny, rukopisy a šest set vycpaných zvířat. Nemělo jen návštěvníky.",
+      "zh": "布拉格有了一家崭新的博物馆，石头、手抄本、六百只动物标本，样样都有，就是没什么人来。",
+      "de": "Prag hatte ein nagelneues Museum. Es hatte Steine, Handschriften und sechshundert ausgestopfte Tiere. Was es nicht hatte, waren Besucher."
+    },
+    "summary": {
+      "en": "The museum where [[link:ancient-poems-freshly-written-1817]]Hanka found his post[[/link]] owed its start to a bad harvest. In 1816 the crops failed, and a group of nobles raised almost half a million gulden to buy grain. The next year the harvest was good. [[b]]Now they had a great deal of money and nobody to feed.[[/b]]\n\nTwo cousins, Counts František and Kašpar Sternberg, knew what to do with some of it. František kept a salon in his palace on the Lesser Town square. Kašpar had once been a canon in Regensburg, and now he owned coal mines. What he looked for in them was mostly the imprints of ancient plants. He had no children to leave his stones to. [[b]]So he left them to the country.[[/b]]\n\nOn 15 April 1818 the highest official in the kingdom, Count Kolovrat, called on all “patriotic friends of the sciences” to help found a museum. He did it in German, as one did. Presents poured in. One count gave a castle library full of medieval manuscripts, another sent six hundred stuffed animals. Later even Goethe sent some minerals.\n\nVienna was less delighted. The statutes went off to be approved by the emperor and got lost in his own study. Kolovrat had to step in before they turned up again. [[b]]It took until 1822 for the emperor to sign.[[/b]]\n\nThen there was the address. The collections were put into the Sternberg Palace by the Castle, [[link:the-nobles-open-a-gallery-1796]]where the nobles already had their picture gallery[[/link]]. It was a long way up, and tucked behind another palace. Hanka complained to Dobrovský:\n\n[[quote:0]]\n\nOn 1 May 1824 the museum opened to the public all the same. The Czech patriots stayed cool. It was run by counts, and it was run in German.\n\nThe way down the hill was a long one. Not until 1846 did the museum move to Na Příkopě, in the middle of town, and in 1891 it got the great building at the top of Wenceslas Square. [[b]]Nobody can overlook it there.[[/b]]\n\nIn 1825 that was still far off. Shortly before Christmas Kašpar Sternberg sat in his cousin's palace and complained that the nation behaved as if there were no museum at all. At the same table sat a young man who could hardly keep still. [[b]]He knew exactly what the trouble was.[[/b]]",
+      "cz": "Muzeum, ve kterém [[link:ancient-poems-freshly-written-1817]]dostal místo Hanka[[/link]], vděčí za svůj začátek neúrodě. V roce 1816 se neurodilo a skupina šlechticů dala dohromady skoro půl milionu zlatých na obilí. Příští rok se urodilo dost. [[b]]Měli teď spoustu peněz a neměli koho krmit.[[/b]]\n\nDva bratranci, hrabata František a Kašpar Šternberkové, věděli, co s částí z nich. František vedl salon ve svém paláci na Malostranském náměstí. Kašpar býval kanovníkem v Řezně a teď mu patřily uhelné doly. Hledal v nich hlavně otisky pravěkých rostlin. Děti neměl a své kameny neměl komu odkázat. [[b]]Odkázal je tedy vlasti.[[/b]]\n\n15. dubna 1818 vyzval nejvyšší úředník království, hrabě Kolovrat, všechny „vlastenecké přátele věd“, aby pomohli založit muzeum. Německy, jak se slušelo. Dary se jen hrnuly. Jeden hrabě věnoval zámeckou knihovnu plnou středověkých rukopisů, jiný poslal šest set vycpaných zvířat. Později poslal nějaké nerosty i sám Goethe.\n\nVídeň tak nadšená nebyla. Stanovy odešly ke schválení císaři a ztratily se přímo v jeho pracovně. Našly se, až když zasáhl Kolovrat. [[b]]Císař je podepsal teprve roku 1822.[[/b]]\n\nA pak ta adresa. Sbírky dostaly místo ve Šternberském paláci u Hradu, [[link:the-nobles-open-a-gallery-1796]]kde už šlechta měla svou obrazárnu[[/link]]. Bylo to daleko do kopce a ještě schované za jiným palácem. Hanka si stěžoval Dobrovskému:\n\n[[quote:0]]\n\n1. května 1824 se muzeum přesto otevřelo veřejnosti. Čeští vlastenci zůstali chladní. Řídila ho hrabata a řídila ho německy.\n\nCesta z kopce dolů byla dlouhá. Teprve roku 1846 se muzeum přestěhovalo do ulice Na Příkopě, doprostřed města, a roku 1891 dostalo velkou budovu v čele Václavského náměstí. [[b]]Tam už ho nepřehlédne nikdo.[[/b]]\n\nV roce 1825 to bylo ještě daleko. Krátce před Vánoci seděl Kašpar Šternberk v bratrancově paláci a naříkal, že se národ chová, jako by muzea nebylo. U téhož stolu seděl mladík, který sotva vydržel na židli. [[b]]Věděl přesně, v čem je potíž.[[/b]]",
+      "zh": "[[link:ancient-poems-freshly-written-1817]]汉卡找到差事[[/link]]的那家新博物馆，说起来要感谢一场歉收。1816年庄稼没长好，一群贵族凑了将近五十万金币，准备买粮。没想到第二年收成不错。[[b]]钱还有一大堆，人已经吃饱了。[[/b]]\n\n什切尔恩贝格家的两位伯爵，弗朗蒂谢克和卡什帕尔，是堂兄弟，他们想好了其中一部分该怎么花。弗朗蒂谢克常在小城广场的宫里请客谈天。卡什帕尔从前在雷根斯堡当教士，如今家里有煤矿，他下矿找的却多半是远古植物留下的印痕。他没有孩子，一屋子石头不知道传给谁。[[b]]那就传给国家吧。[[/b]]\n\n1818年4月15日，王国的最高长官科洛弗拉特伯爵发出号召，请“热爱科学的爱国朋友们”一起来办博物馆。号召是用德语写的，当时都这样。礼物源源不断地来了：一位伯爵送来整座城堡图书馆，里面有许多中世纪手抄本；另一位送来六百只动物标本。后来，连歌德也寄来了一批矿石。\n\n维也纳可没这么热心。章程送去请皇帝批准，竟然在皇帝自己的书房里弄丢了。科洛弗拉特亲自过问，才又冒了出来。[[b]]等皇帝点头，已经是1822年。[[/b]]\n\n还有地址的问题。藏品放进了城堡边上的什切尔恩贝格宫，[[link:the-nobles-open-a-gallery-1796]]贵族们的美术馆[[/link]]也在那里。要爬很长的坡，还躲在另一座宫殿后面。汉卡向多布罗夫斯基抱怨：\n\n[[quote:0]]\n\n1824年5月1日，博物馆还是对外开放了。捷克的爱国者们不太领情：管事的是伯爵，说的是德语。\n\n下山的路走了很久。直到1846年，博物馆才搬到市中心的护城河街。1891年，它又搬进瓦茨拉夫广场尽头的那座大楼。[[b]]这回谁也没法假装看不见了。[[/b]]\n\n可在1825年，这些都还早得很。圣诞节前，卡什帕尔在堂兄弟的宫里叹气，说全国上下的样子，就好像没有这家博物馆。同一张桌子边上，有个年轻人快坐不住了。[[b]]他很清楚毛病出在哪儿。[[/b]]",
+      "de": "Das Museum, an dem [[link:ancient-poems-freshly-written-1817]]Hanka seine Stelle fand[[/link]], verdankt seinen Anfang einer Missernte. 1816 fiel die Ernte aus, und eine Gruppe von Adligen brachte fast eine halbe Million Gulden für Getreide zusammen. Im Jahr darauf war die Ernte gut. [[b]]Nun hatten sie viel Geld und niemanden zu füttern.[[/b]]\n\nZwei Vettern, die Grafen Franz und Kaspar Sternberg, wussten, was man mit einem Teil davon anfangen konnte. Franz hielt Salon in seinem Palais am Kleinseitner Ring. Kaspar war früher Domherr in Regensburg gewesen und besaß jetzt Kohlengruben. Er suchte darin vor allem nach den Abdrücken urzeitlicher Pflanzen. Kinder, denen er seine Steine hätte vererben können, hatte er nicht. [[b]]Also vererbte er sie dem Land.[[/b]]\n\nAm 15. April 1818 rief der höchste Beamte des Königreichs, Graf Kolowrat, alle „vaterländischen Freunde der Wissenschaften“ auf, ein Museum zu gründen. Auf Deutsch, wie es sich gehörte. Die Geschenke strömten nur so herein. Ein Graf stiftete eine Schlossbibliothek voller mittelalterlicher Handschriften, ein anderer schickte sechshundert ausgestopfte Tiere. Später schickte sogar Goethe ein paar Mineralien.\n\nWien war weniger begeistert. Die Statuten gingen zur Genehmigung an den Kaiser und verschwanden in dessen eigenem Arbeitszimmer. Erst als Kolowrat eingriff, tauchten sie wieder auf. [[b]]Bis der Kaiser zustimmte, war es 1822.[[/b]]\n\nUnd dann die Adresse. Die Sammlungen kamen ins Palais Sternberg neben der Burg, [[link:the-nobles-open-a-gallery-1796]]wo der Adel schon seine Gemäldegalerie hatte[[/link]]. Es ging weit den Berg hinauf, und das Haus versteckte sich auch noch hinter einem anderen Palais. Hanka klagte Dobrovský:\n\n[[quote:0]]\n\nAm 1. Mai 1824 öffnete das Museum trotzdem für alle. Die tschechischen Patrioten blieben kühl. Es wurde von Grafen geleitet, und zwar auf Deutsch.\n\nDer Weg den Berg hinunter war lang. Erst 1846 zog das Museum in die Straße Na Příkopě (Am Graben) mitten in der Stadt, und 1891 bekam es das große Gebäude am oberen Ende des Wenzelsplatzes. [[b]]Dort kann es niemand mehr übersehen.[[/b]]\n\n1825 war das noch weit weg. Kurz vor Weihnachten saß Kaspar Sternberg im Palais seines Vetters und klagte, die Nation tue, als gäbe es kein Museum. Am selben Tisch saß ein junger Mann, der kaum noch stillhalten konnte. [[b]]Er wusste genau, woran es lag.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Whoever I talk to, noble or not, everyone calls it the greatest folly to have stuck such an institution away at the back of beyond, where nobody can see it or get to it.",
+          "cz": "Ať mluvím, s kým chci, buď si je urozený nebo neurozený, každý to za největší pošetilost vyhlašuje, že takový ústav až tam do horoucích pekel zastrčili, aby ho ani dozřít ani dostoupit žádný nemohl.",
+          "zh": "不管我跟谁说起，是贵族也好，不是也好，人人都说这是天下第一号傻事：好好一家机构，偏要塞到那么个鬼地方，叫人看也看不见，走也走不到。",
+          "de": "Mit wem ich auch rede, ob von Adel oder nicht, jeder erklärt es für die größte Torheit, eine solche Anstalt bis ans Ende der Welt zu verbannen, wo niemand sie sehen oder erreichen kann."
+        },
+        "attribution": {
+          "en": "Václav Hanka to Josef Dobrovský",
+          "cz": "Václav Hanka Josefu Dobrovskému",
+          "zh": "汉卡致多布罗夫斯基",
+          "de": "Václav Hanka an Josef Dobrovský"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "sternbersky-palac-mala-strana",
+        "relation": {
+          "en": "František Sternberg's palace, where the founders of the museum used to meet",
+          "cz": "Palác Františka Šternberka, kde se scházeli zakladatelé muzea",
+          "zh": "弗朗蒂谢克·什切尔恩贝格的宫殿，博物馆的创办人常在这里碰头",
+          "de": "Das Palais Franz Sternbergs, in dem sich die Gründer des Museums trafen"
+        }
+      },
+      {
+        "slug": "sternbersky-palac",
+        "relation": {
+          "en": "The museum's first home, “at the back of beyond”, until 1846",
+          "cz": "První sídlo muzea, „v horoucích peklech“, až do roku 1846",
+          "zh": "博物馆的第一个家，汉卡说的“鬼地方”，一直待到1846年",
+          "de": "Das erste Haus des Museums, „am Ende der Welt“, bis 1846"
+        }
+      },
+      {
+        "slug": "palac-sylva-taroucca",
+        "relation": {
+          "en": "The museum's second home, from 1846 to 1892, at last in the middle of town",
+          "cz": "Druhé sídlo muzea v letech 1846 až 1892, konečně uprostřed města",
+          "zh": "博物馆的第二个家，1846到1892年，总算搬到了市中心",
+          "de": "Das zweite Haus des Museums von 1846 bis 1892, endlich mitten in der Stadt"
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "The museum's own building, opened in 1891",
+          "cz": "Vlastní budova muzea, otevřená roku 1891",
+          "zh": "博物馆自己的大楼，1891年开放",
+          "de": "Das eigene Gebäude des Museums, eröffnet 1891"
+        }
+      }
+    ],
+    "images": [
+      "/history/as-if-there-were-no-museum-1818.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Vienna, 1822. The clerks look for the museum's lost statutes under the carpet and on the shelves. They are on the desk, under the emperor's own elbow, with a fossil from Bohemia as a paperweight. Only Count Kolovrat has noticed. The statutes really did go missing in the emperor's study, and turned up when Kolovrat stepped in.",
+        "cz": "Vídeň, 1822. Úředníci hledají ztracené stanovy muzea pod kobercem i v regálech. Leží na stole, přímo pod císařovým loktem, a jako těžítko na nich slouží zkamenělina z Čech. Všiml si jen hrabě Kolovrat. Stanovy se v císařově pracovně opravdu ztratily a našly se, až když Kolovrat zasáhl.",
+        "zh": "1822年，维也纳。官员们翻地毯、爬书架，到处找博物馆的章程。章程就在桌上，压在皇帝自己的胳膊肘底下，上面还搁着一块波希米亚的化石当镇纸。只有科洛弗拉特伯爵看见了。章程确实是在皇帝的书房里丢的，科洛弗拉特过问以后才又冒出来。",
+        "de": "Wien, 1822. Die Beamten suchen die verlorenen Statuten des Museums unter dem Teppich und in den Regalen. Sie liegen auf dem Schreibtisch, unter dem Ellbogen des Kaisers, mit einem Fossil aus Böhmen als Briefbeschwerer. Nur Graf Kolowrat hat es bemerkt. Die Statuten gingen im Arbeitszimmer des Kaisers wirklich verloren und tauchten auf, als Kolowrat eingriff."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Museum_(Prague)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1818",
+          "description": {
+            "en": "Kašpar Sternberg, the count with the stones (in German)",
+            "cz": "Kašpar Šternberk, hrabě s kameny (německy)",
+            "zh": "卡什帕尔·什切尔恩贝格，收藏石头的伯爵（德语）",
+            "de": "Kaspar Sternberg, der Graf mit den Steinen"
+          },
+          "url": "https://de.wikipedia.org/wiki/Kaspar_Maria_von_Sternberg"
+        }
+      ]
+    }
+  },
+  // Split from the museum card on 2026-12-23 (user's call), placed right after it. Sources: cs.wikipedia Frantisek Palacky (tutor in Hungary, 1819,
+  // 11 Apr 1823, history in German from 1836, in Czech from 1848), Casopis spolecnosti vlastenskeho Museum (two journals, censorship);
+  // dvojka.rozhlas.cz 772 (two years at most, 200 gulden, Trebon 75 days and 382 copies, the quarrel, "one preface"); T. Berkes 2010 (from Palacky's
+  // autobiography, 40 years later; Frantisek Sternberg took his side); the quote as in Masaryk, Ceska otazka, its end from Wikiquote.
+  {
+    "slug": "even-if-i-were-the-last-1819",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1819.2,
+    "year": {
+      "en": "1819–1836",
+      "cz": "1819–1836",
+      "zh": "1819–1836年",
+      "de": "1819–1836"
+    },
+    "title": {
+      "en": "Even If I Were the Last",
+      "cz": "I kdybych byl poslední",
+      "zh": "哪怕只剩我一个",
+      "de": "Und wäre ich der Letzte"
+    },
+    "hookLine": {
+      "en": "He told the greatest expert on Czech that he had published one single preface in it. Then he wrote his own great work in German.",
+      "cz": "Největšímu znalci češtiny vytkl, že v ní vydal jedinou předmluvu. Své velké dílo pak začal psát německy.",
+      "zh": "他当面数落最懂捷克语的人，说人家只用捷克语发表过一篇序言。后来他自己的大作，先用德语出版。",
+      "de": "Er hielt dem besten Kenner des Tschechischen vor, er habe darin nur ein einziges Vorwort veröffentlicht. Sein eigenes großes Werk erschien dann zuerst auf Deutsch."
+    },
+    "summary": {
+      "en": "The count sighed that nobody took any notice of [[link:as-if-there-were-no-museum-1818]]his museum[[/link]], and the young man at his table knew why. [[b]]But how did he come to be sitting at a count's table?[[/b]]\n\nFrantišek Palacký is an old acquaintance: he was the student who once had to [[link:short-of-words-1805]]explain the hard words in Atala[[/link]]. His father, a village schoolmaster in Moravia, wanted him to be a Protestant pastor. He became a tutor in noble houses in Hungary instead. In 1819 he made up his mind to give his life to Czech history, and wrote to Jungmann for advice. In April 1823 he arrived in Prague. He meant to stay two years at the most. [[b]]He stayed for the rest of his life.[[/b]]\n\nOld Dobrovský taught him how to read old documents and how to distrust them, and found him work: the Sternbergs wanted their family tree put in order. The pay was two hundred gulden a year. The real reward was the key to the archive. Other noble families wanted a family tree too, and one locked door after another opened. In the archive at Třeboň he once sat for seventy-five days on end and copied out 382 documents by hand. [[b]]The nobles got their ancestors, and Palacký got the history of the country.[[/b]]\n\nSo there he was, shortly before Christmas 1825. The museum was too far away, he told the count, and it did nothing for the Czech language.\n\nThe count and old Dobrovský sighed. It was too late to bring the Czech nation back to life. Palacký lost his temper. He told Dobrovský, the greatest expert on Czech there was, that in all his life he had published just one preface in it. [[b]]If everybody did the same, the nation really would starve.[[/b]] Then he said:\n\n[[quote:0]]\n\nNobody threw him out. His host took his side, and Dobrovský went on calling him his dearest pupil. By the end of the evening the museum was to have a magazine, or rather two: a German monthly for the educated and a Czech quarterly for everyone else. [[b]]Palacký was to edit both.[[/b]]\n\nThey came out from 1827, under strict censorship and with few readers. Everyone expected the Czech one to die first. The German one was gone within five years. [[b]]The Czech one is still being published today.[[/b]]\n\nThat leaves the matter of the languages. In 1836 the first volume of Palacký's great history of Bohemia came out, the work of his life. It was in German. The estates of the kingdom were paying for it, and German was what they read. [[b]]The Czech version only began to appear in 1848.[[/b]] Dobrovský would have enjoyed that, but he had died in 1829.\n\nThe Czechs call Palacký the Father of the Nation. For him the Czechs were a nation of their own, with a history of their own. A few years earlier a priest at Prague University had seen it differently: Czechs and Germans in Bohemia, he told his students, were one people. He also taught them to think for themselves. [[b]]That gave Vienna a far worse headache than any museum.[[/b]]",
+      "cz": "Hrabě si povzdechl, že si [[link:as-if-there-were-no-museum-1818]]jeho muzea[[/link]] nikdo nevšímá, a mladík u stolu věděl proč. [[b]]Jak se ale ke stolu hraběte vůbec dostal?[[/b]]\n\nFrantišek Palacký je starý známý: je to ten student, který kdysi musel [[link:short-of-words-1805]]vysvětlovat těžká slova v Atale[[/link]]. Otec, vesnický učitel na Moravě, z něj chtěl mít evangelického pastora. On se místo toho stal vychovatelem v uherských šlechtických rodinách. V roce 1819 se rozhodl věnovat českým dějinám a napsal si o radu Jungmannovi. V dubnu 1823 dorazil do Prahy. Chtěl tu zůstat nanejvýš dva roky. [[b]]Zůstal na celý život.[[/b]]\n\nStarý Dobrovský ho naučil staré listiny číst i jim nevěřit a našel mu práci: Šternberkové chtěli mít v pořádku rodokmen. Platili dvě stě zlatých ročně. Skutečnou odměnou byl klíč od archivu. Rodokmen chtěly i další šlechtické rody a zamčené dveře se otevíraly jedny po druhých. V třeboňském archivu jednou proseděl pětasedmdesát dní v kuse a vlastní rukou opsal 382 listin. [[b]]Šlechta dostala předky a Palacký dějiny celé země.[[/b]]\n\nA tak tu krátce před Vánoci 1825 seděl. Muzeum je moc daleko, řekl hraběti, a pro češtinu nic nedělá.\n\nHrabě a starý Dobrovský si povzdechli. Na vzkříšení českého národa už je pozdě. Palacký se rozčilil. Dobrovskému, největšímu znalci češtiny, řekl do očí, že za celý život v ní vydal jedinou předmluvu. [[b]]Kdyby to tak dělali všichni, národ by opravdu zahynul hladem.[[/b]] A dodal:\n\n[[quote:0]]\n\nNikdo ho nevyhodil. Hostitel se postavil na jeho stranu a Dobrovský o něm dál mluvil jako o svém nejmilejším žákovi. Na konci večera bylo jasné, že muzeum bude mít časopis, vlastně dva: německý měsíčník pro vzdělance a český čtvrtletník pro ostatní. [[b]]Redigovat měl oba Palacký.[[/b]]\n\nVycházely od roku 1827, pod přísnou cenzurou a s hrstkou čtenářů. Kdekdo čekal, že první zajde ten český. Německý skončil do pěti let. [[b]]Český vychází dodnes.[[/b]]\n\nZbývá ta věc s jazyky. V roce 1836 vyšel první díl Palackého velkých dějin Čech, jeho životního díla. Byl německy. Platily ho stavy království a ty četly německy. [[b]]České vydání začalo vycházet až roku 1848.[[/b]] Dobrovský by si to užil, jenže zemřel už roku 1829.\n\nČeši Palackému říkají Otec národa. Češi pro něj byli samostatný národ s vlastními dějinami. O pár let dřív to jeden kněz na pražské univerzitě viděl jinak: Češi a Němci v Čechách, říkal studentům, jsou jeden lid. A učil je také myslet vlastní hlavou. [[b]]Z toho bolela Vídeň hlava mnohem víc než z nějakého muzea.[[/b]]",
+      "zh": "伯爵叹气，说没人理[[link:as-if-there-were-no-museum-1818]]他的博物馆[[/link]]。桌边的年轻人知道为什么。[[b]]不过，他是怎么坐到伯爵家桌边的？[[/b]]\n\n弗朗蒂谢克·帕拉茨基是我们的老熟人，就是当年被请去[[link:short-of-words-1805]]讲解《阿达拉》里那些难词[[/link]]的学生。他父亲是摩拉维亚的乡村教师，盼着儿子当新教牧师，儿子却跑到匈牙利的贵族家里当了家庭教师。1819年，他下决心研究捷克历史，写信向荣格曼请教。1823年4月，他来到布拉格，打算最多待两年。[[b]]结果待了一辈子。[[/b]]\n\n老多布罗夫斯基教他怎么读古文书，也教他别太相信古文书，还给他找了份活儿：什切尔恩贝格家想把家谱理清楚。工钱一年两百金币，真正值钱的，是档案室的钥匙。别的贵族也想要家谱，一扇扇锁着的门就这样打开了。在特热邦的档案馆，他有一回连坐七十五天，亲手抄下382份文书。[[b]]贵族得到了祖宗，帕拉茨基得到了整个国家的历史。[[/b]]\n\n1825年圣诞节前，他就这么坐在了那张桌子边上。他告诉伯爵：博物馆太偏了，而且没替捷克语做过什么事。\n\n伯爵和老多布罗夫斯基直叹气：要让捷克民族活过来，已经太晚了。帕拉茨基火了。多布罗夫斯基是最懂捷克语的人，他却当面说，您这辈子用捷克语只发表过一篇序言。[[b]]要是人人都这样，这个民族可真要饿死了。[[/b]]他接着说：\n\n[[quote:0]]\n\n没人赶他出去。主人站到了他这边，多布罗夫斯基以后照样说他是自己最喜爱的学生。那天谈到最后，博物馆决定办杂志，一办就是两份：德语月刊给读书人看，捷克语季刊给其他人看。[[b]]两份都归帕拉茨基编。[[/b]]\n\n1827年，两份杂志一起上市，审查很严，读者很少。照理说，先撑不住的该是捷克语那份。结果德语那份不到五年就停了，[[b]]捷克语那份一直出到今天。[[/b]]\n\n还剩语言这笔账。1836年，帕拉茨基的波希米亚史出了第一卷，那是他一生的大作。用的是德语。出钱的是王国的等级会议，他们读的就是德语。[[b]]捷克语版要到1848年才开始出。[[/b]]多布罗夫斯基要是看到，准会乐坏了，可惜他1829年就去世了。\n\n捷克人把帕拉茨基叫作“民族之父”。在他看来，捷克人是一个独立的民族，有自己的历史。几年前，布拉格大学里有位神父不这么看。他对学生说，波希米亚的捷克人和德意志人，本来就是一国人。他还教学生自己动脑子。[[b]]这可比什么博物馆都更让维也纳头疼。[[/b]]",
+      "de": "Der Graf seufzte, dass niemand [[link:as-if-there-were-no-museum-1818]]sein Museum[[/link]] beachte, und der junge Mann an seinem Tisch wusste, warum. [[b]]Aber wie kam er überhaupt an den Tisch eines Grafen?[[/b]]\n\nFrantišek Palacký ist ein alter Bekannter: Er ist der Student, der einst [[link:short-of-words-1805]]die schwierigen Wörter in Atala erklären[[/link]] musste. Sein Vater, ein Dorfschullehrer in Mähren, wollte einen evangelischen Pastor aus ihm machen. Er wurde stattdessen Hauslehrer in ungarischen Adelsfamilien. 1819 beschloss er, sich der tschechischen Geschichte zu widmen, und bat Jungmann brieflich um Rat. Im April 1823 kam er nach Prag. Er wollte höchstens zwei Jahre bleiben. [[b]]Er blieb sein Leben lang.[[/b]]\n\nDer alte Dobrovský brachte ihm bei, alte Urkunden zu lesen und ihnen zu misstrauen, und besorgte ihm Arbeit: Die Sternbergs wollten ihren Stammbaum in Ordnung haben. Dafür gab es zweihundert Gulden im Jahr. Der wahre Lohn war der Schlüssel zum Archiv. Auch andere Adelsfamilien wollten einen Stammbaum, und eine verschlossene Tür nach der anderen ging auf. Im Archiv von Třeboň (Wittingau) saß er einmal fünfundsiebzig Tage am Stück und schrieb 382 Urkunden mit der Hand ab. [[b]]Der Adel bekam seine Ahnen, und Palacký bekam die Geschichte des Landes.[[/b]]\n\nSo saß er also da, kurz vor Weihnachten 1825. Das Museum sei zu abgelegen, sagte er dem Grafen, und es tue nichts für die tschechische Sprache.\n\nDer Graf und der alte Dobrovský seufzten. Um die tschechische Nation wieder zum Leben zu erwecken, sei es zu spät. Da platzte Palacký der Kragen. Dobrovský, dem besten Kenner des Tschechischen, sagte er ins Gesicht, er habe in seinem ganzen Leben nur ein einziges Vorwort auf Tschechisch veröffentlicht. [[b]]Wenn das alle so machten, müsse die Nation wirklich verhungern.[[/b]] Und er fügte hinzu:\n\n[[quote:0]]\n\nNiemand warf ihn hinaus. Der Gastgeber schlug sich auf seine Seite, und Dobrovský nannte ihn weiterhin seinen liebsten Schüler. Am Ende des Abends stand fest, dass das Museum eine Zeitschrift bekam, genauer gesagt zwei: eine deutsche Monatsschrift für die Gebildeten und eine tschechische Vierteljahrsschrift für alle anderen. [[b]]Redakteur von beiden wurde Palacký.[[/b]]\n\nSie erschienen ab 1827, unter strenger Zensur und mit wenigen Lesern. Man hätte erwartet, dass die tschechische zuerst eingeht. Die deutsche war nach nicht einmal fünf Jahren am Ende. [[b]]Die tschechische erscheint bis heute.[[/b]]\n\nBleibt die Sache mit den Sprachen. 1836 erschien der erste Band von Palackýs großer Geschichte Böhmens, seinem Lebenswerk. Auf Deutsch. Bezahlt wurde sie von den Ständen des Königreichs, und die lasen Deutsch. [[b]]Die tschechische Ausgabe begann erst 1848 zu erscheinen.[[/b]] Dobrovský hätte seine Freude daran gehabt, doch er war schon 1829 gestorben.\n\nDie Tschechen nennen Palacký den Vater der Nation. Für ihn waren die Tschechen eine eigene Nation mit einer eigenen Geschichte. Ein paar Jahre zuvor hatte ein Priester an der Prager Universität das anders gesehen: Tschechen und Deutsche in Böhmen, sagte er seinen Studenten, seien ein Volk. Außerdem brachte er ihnen bei, selbst zu denken. [[b]]Das bereitete Wien weit mehr Kopfschmerzen als jedes Museum.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "As for me, even if I were of Gypsy stock and the very last of the line, I would still think it my duty to do all I could so that at least an honourable memory of it remained in the history of mankind.",
+          "cz": "Já aspoň, kdybych byl třebas cikánského rodu a poslední jeho potomek, ještě za povinnost bych si pokládal, přičiniti všemožně k tomu, aby aspoň čestná památka po něm zůstala v dějinách člověčenstva.",
+          "zh": "至于我，哪怕我出身吉普赛人，又是这一族的最后一个，我还是会觉得自己有责任尽一切努力，至少让它在人类的历史上留下一份光荣的记忆。",
+          "de": "Ich jedenfalls würde es, selbst wenn ich aus einem Zigeunergeschlecht stammte und dessen letzter Nachkomme wäre, noch für meine Pflicht halten, alles zu tun, damit wenigstens ein ehrenvolles Andenken an es in der Geschichte der Menschheit bleibt."
+        },
+        "attribution": {
+          "en": "František Palacký, December 1825, as he remembered it some forty years later",
+          "cz": "František Palacký, prosinec 1825, jak na to vzpomínal asi po čtyřiceti letech",
+          "zh": "帕拉茨基，1825年12月，大约四十年后的回忆",
+          "de": "František Palacký, Dezember 1825, wie er sich rund vierzig Jahre später erinnerte"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "sternbersky-palac-mala-strana",
+        "relation": {
+          "en": "The Sternbergs' palace, where Palacký lost his temper before Christmas 1825",
+          "cz": "Palác Šternberků, kde se Palacký před Vánoci 1825 rozčilil",
+          "zh": "什切尔恩贝格家的宫殿，1825年圣诞节前，帕拉茨基就是在这里发的火",
+          "de": "Das Palais der Sternbergs, in dem Palacký vor Weihnachten 1825 der Kragen platzte"
+        }
+      },
+      {
+        "slug": "pomnik-frantiska-palackeho",
+        "relation": {
+          "en": "His monument, unveiled in 1912. Here he is sitting still at last",
+          "cz": "Jeho pomník odhalený roku 1912. Tady už sedí v klidu",
+          "zh": "他的纪念碑，1912年揭幕。这里的他，总算坐得住了",
+          "de": "Sein Denkmal, enthüllt 1912. Hier sitzt er endlich still"
+        }
+      },
+      {
+        "slug": "zamek-lobkovice",
+        "relation": {
+          "en": "He loved to work here in later years",
+          "cz": "V pozdějších letech tu rád pracoval",
+          "zh": "他晚年爱来这里写作",
+          "de": "Hier arbeitete er in späteren Jahren gern"
+        }
+      }
+    ],
+    "images": [
+      "/history/even-if-i-were-the-last-1819.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Shortly before Christmas 1825. Count Sternberg and old Dobrovský have just agreed that it is too late to save the Czech nation. Palacký, twenty-seven years old, has jumped up and will not hear of it: he would do his duty even if he were the last one left. Dobrovský forgets his coffee. On the table lies the Sternbergs' family tree, the job that brought Palacký to this house.",
+        "cz": "Krátce před Vánoci 1825. Hrabě Šternberk a starý Dobrovský se právě shodli, že na záchranu českého národa už je pozdě. Sedmadvacetiletý Palacký vyskočil a nechce o tom ani slyšet: svou povinnost by udělal, i kdyby zbyl poslední. Dobrovský zapomněl na kávu. Na stole leží rodokmen Šternberků, práce, která Palackého do tohoto domu přivedla.",
+        "zh": "1825年圣诞节前。什切尔恩贝格伯爵和老多布罗夫斯基刚刚说到一块儿去：要救捷克民族，已经太晚了。二十七岁的帕拉茨基噌地站起来，偏不信这个：哪怕只剩他一个，该做的他也要做。多布罗夫斯基连咖啡都忘了喝。桌上摊着什切尔恩贝格家的家谱，帕拉茨基就是靠这份活儿进的这个家门。",
+        "de": "Kurz vor Weihnachten 1825. Graf Sternberg und der alte Dobrovský sind sich gerade einig geworden, dass es für die Rettung der tschechischen Nation zu spät ist. Der siebenundzwanzigjährige Palacký ist aufgesprungen und will davon nichts hören: Er täte seine Pflicht, und wäre er der Letzte. Dobrovský vergisst seinen Kaffee. Auf dem Tisch liegt der Stammbaum der Sternbergs, die Arbeit, die Palacký in dieses Haus gebracht hat."
+      }
+    ],
+
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franti%C5%A1ek_Palack%C3%BD",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1827",
+          "description": {
+            "en": "The Czech magazine, volumes from 1827 to 1830 scanned",
+            "cz": "Český časopis, naskenované ročníky 1827 až 1830",
+            "zh": "那份捷克语杂志，1827到1830年的扫描件",
+            "de": "Die tschechische Zeitschrift, Jahrgänge 1827 bis 1830 als Scan"
+          },
+          "url": "https://www.digitalniknihovna.cz/nm/periodical/uuid:b6da9cc0-8967-11dd-b6b1-000d606f5dc6"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "His history of the Czech nation, volume by volume (in Czech)",
+            "cz": "Dějiny národu českého, díl po díle",
+            "zh": "他的《捷克民族史》，各卷介绍（捷克语）",
+            "de": "Seine Geschichte der tschechischen Nation, Band für Band (tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/D%C4%9Bjiny_n%C3%A1rodu_%C4%8Desk%C3%A9ho_v_%C4%8Cech%C3%A1ch_a_v_Morav%C4%9B"
+        }
+      ]
+    }
+  },
+  // Sources: SEP "Bernard Bolzano" (the chairs of 1804, Stifft's report of 2 Feb 1819 with the passage from the 1813 addresses, signed 24 Dec 1819,
+  // served 20 Jan 1820, retraction refused); avcr.cz (stamping plan, no orator, the ban covers mathematics, censors keep manuscripts, biography 1881);
+  // S. Hoehne, Bohemia 55 (2015) (half Czech and half German listeners; the quote, Erbauungsreden 21/2, 1816.43, p. 432, with "so leichte, schon in
+  // jedem Augenblick sich belohnende" left out); zeitungderarbeit.at (offices held by Germans, 1816); pragerzeitung.cz after P. Demetz (rights for Jews, Techobuz).
+  {
+    "slug": "a-christmas-present-from-the-emperor-1819",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1819.9,
+    "year": {
+      "en": "1805–1820",
+      "cz": "1805–1820",
+      "zh": "1805–1820年",
+      "de": "1805–1820"
+    },
+    "title": {
+      "en": "A Christmas Present from the Emperor",
+      "cz": "Vánoční dárek od císaře",
+      "zh": "皇帝的圣诞礼物",
+      "de": "Ein Weihnachtsgeschenk vom Kaiser"
+    },
+    "hookLine": {
+      "en": "A priest told his students that one day all people would treat each other as brothers. The emperor's doctor found this alarming.",
+      "cz": "Kněz řekl studentům, že se k sobě lidé jednou budou chovat jako bratři. Císařova lékaře to znepokojilo.",
+      "zh": "神父对学生说，总有一天，人人都会像兄弟一样相待。皇帝的医生一听，觉得病得不轻。",
+      "de": "Ein Priester sagte seinen Studenten, eines Tages würden alle Menschen einander wie Brüder behandeln. Den Leibarzt des Kaisers beunruhigte das sehr."
+    },
+    "summary": {
+      "en": "Emperor Francis had seen what [[link:what-was-the-enlightenment-1770]]thinking for yourself[[/link]] could lead to: his own aunt, Marie Antoinette, had lost her head in Paris. In 1804 he took precautions. Every university was to have a professor of religion, who would turn the students into good Christians and law-abiding citizens. [[b]]In Prague the post went to the wrong man.[[/b]]\n\nBernard Bolzano was twenty-three, the son of an Italian art dealer and a Prague German mother. He had applied for the chair of mathematics as well, and could just as easily have got that one. The students expected a government puppet. They agreed to stamp their feet at the first sentence that annoyed them. [[b]]Nobody stamped.[[/b]]\n\nEvery Sunday he spoke to them in the Church of the Holy Saviour by Charles Bridge. He was no great orator, but the church was full. The students copied out his addresses and passed them on. He told them that the rich lived at the expense of the poor. He told them that Jews should have the same rights as Christians.\n\nIn 1816 he took on the most delicate subject of all: Czechs and Germans. About half his listeners spoke one language at home and half the other. Bolzano asked who in Bohemia had the money and the offices. The Germans. And who had to bring his complaint to an official [[link:please-complain-in-german-1785]]who didn't understand a word of it[[/link]]? The Czechs. Yet the two were one people, he said, and they should learn each other's language. [[b]]He even worked out how long it would take:[[/b]]\n\n[[quote:0]]\n\nTwo decades later, the quarrel was only just warming up.\n\nWhat brought him down, though, was another sentence. Early in 1819 the emperor's personal physician, Baron Stifft, laid a book of Bolzano's addresses before his patient. In it the priest promised that a time would come when rank would matter far less and everyone would treat his neighbour as a brother. There would also be constitutions, less terribly open to abuse than the present ones. Bolzano hardly ever read a newspaper and had no idea how that sounded in Vienna. [[b]]The doctor had made his diagnosis.[[/b]]\n\nThe emperor signed the dismissal on 24 December 1819, [[b]]Christmas Eve.[[/b]] It reached Prague in January. Bolzano was no longer allowed to teach, to preach or to publish.\n\nNot even mathematics. Two years earlier he had proved that a line which starts below zero and ends above it, without a break, must cross zero somewhere. Everyone knew that. He was the one who found that nobody had proved it properly. Today students all over the world learn the theorem, but at the time hardly anyone noticed. [[b]]Now the censors simply kept whatever he sent them.[[/b]]\n\nLosing the post didn't trouble him much. The Church wanted him to take back his views in public, and he refused. Friends, the Hoffmanns, took him in on their estate at Těchobuz. He spent the best part of twenty years there, taught the lady of the house astronomy and thought about infinity. [[b]]He finally had time for it.[[/b]]\n\nHe died in Prague in December 1848, at the end of a year in which half of Europe had been shouting for constitutions. In 1881 a book in Czech told the story of his life. Its author, Marie Červinková-Riegrová, was the granddaughter of [[link:even-if-i-were-the-last-1819]]Palacký[[/link]], for whom the Czechs were a nation of their own. [[b]]It must have been a lively family table.[[/b]]",
+      "cz": "Císař František viděl, kam může vést [[link:what-was-the-enlightenment-1770]]samostatné myšlení[[/link]]: jeho vlastní teta Marie Antoinetta přišla v Paříži o hlavu. V roce 1804 se pojistil. Každá univerzita měla dostat profesora náboženství, který ze studentů vychová dobré křesťany a poslušné občany. [[b]]V Praze to místo dostal ten nepravý.[[/b]]\n\nBernardu Bolzanovi bylo třiadvacet. Otec byl italský obchodník s uměním, matka pražská Němka. Zároveň se hlásil na profesuru matematiky a klidně mohl dostat tu. Studenti čekali loutku úřadů. Domluvili se, že začnou dupat při první větě, která je naštve. [[b]]Nezadupal nikdo.[[/b]]\n\nKaždou neděli k nim mluvil v kostele Nejsvětějšího Salvátora u Karlova mostu. Velký řečník to nebyl, ale kostel byl plný. Studenti si jeho promluvy opisovali a půjčovali dál. Říkal jim, že bohatí žijí na úkor chudých. Říkal jim, že Židé mají mít stejná práva jako křesťané.\n\nV roce 1816 si vybral to nejchoulostivější téma: Čechy a Němce. Asi polovina posluchačů mluvila doma jedním jazykem, polovina druhým. Bolzano se ptal, kdo má v Čechách peníze a úřady. Němci. A kdo musí nosit stížnosti úředníkovi, [[link:please-complain-in-german-1785]]který z nich nerozumí ani slovo[[/link]]? Češi. Jsou ale jeden lid, říkal, a mají se navzájem učit svým jazykům. [[b]]Dokonce spočítal, jak dlouho to potrvá:[[/b]]\n\n[[quote:0]]\n\nO dvě desetiletí později se ten spor teprve rozehříval.\n\nZlomila mu ale vaz jiná věta. Začátkem roku 1819 předložil císařův osobní lékař, baron Stifft, svému pacientovi knihu Bolzanových promluv. Kněz v ní sliboval, že přijde čas, kdy rozdíly v postavení budou znamenat mnohem méně a každý bude jednat se svým bližním jako s bratrem. A přijdou i ústavy, které nepůjde tak strašně zneužívat jako ty dnešní. Bolzano noviny skoro nečetl a netušil, jak to zní ve Vídni. [[b]]Pan doktor stanovil diagnózu.[[/b]]\n\nCísař podepsal propuštění 24. prosince 1819, [[b]]na Štědrý den.[[/b]] Do Prahy dorazilo v lednu. Bolzano už nesměl učit, kázat ani publikovat.\n\nAni matematiku. Dva roky předtím dokázal, že čára, která začíná pod nulou a bez přerušení skončí nad ní, musí nulu někde protnout. To věděl každý. Teprve on si všiml, že to nikdo pořádně nedokázal. Dnes se tu větu učí studenti po celém světě, tehdy si jí skoro nikdo nevšiml. [[b]]A teď si cenzoři prostě nechávali všechno, co jim poslal.[[/b]]\n\nZtráta místa ho nijak zvlášť netrápila. Církev chtěla, aby své názory veřejně odvolal, a on odmítl. Přátelé Hoffmannovi ho vzali k sobě na statek v Těchobuzi. Strávil tam skoro dvacet let, učil paní domu astronomii a přemýšlel o nekonečnu. [[b]]Konečně na ně měl čas.[[/b]]\n\nZemřel v Praze v prosinci 1848, na konci roku, kdy půl Evropy hlasitě volalo po ústavách. V roce 1881 vyšel jeho životopis v češtině. Napsala ho Marie Červinková-Riegrová, vnučka [[link:even-if-i-were-the-last-1819]]Palackého[[/link]], pro něhož byli Češi samostatný národ. [[b]]U nich doma muselo být u stolu veselo.[[/b]]",
+      "zh": "弗朗茨皇帝很清楚，[[link:what-was-the-enlightenment-1770]]让人自己动脑子[[/link]]会有什么后果：他的亲姑姑玛丽·安托瓦内特，就在巴黎掉了脑袋。1804年他先下手防着，下令每所大学都设一位宗教教授，把学生教成好基督徒、守法公民。[[b]]布拉格这个位子，偏偏给错了人。[[/b]]\n\n伯纳德·博尔扎诺那年二十三岁，父亲是意大利来的艺术品商人，母亲是布拉格的德意志人。他同时还报考了数学教授，差一点就去教数学了。学生们以为来的是官府的传声筒，事先约好：听到第一句不顺耳的，就一起跺脚。[[b]]结果谁也没跺。[[/b]]\n\n每个星期天，他在查理大桥边的至圣救主教堂给学生讲话。他口才并不出众，教堂里却坐得满满的。学生把讲稿抄下来，一个传一个。他说，富人过的好日子，是穷人在买单。他还说，犹太人应该和基督徒享有同样的权利。\n\n1816年，他挑了最烫手的题目：捷克人和德意志人。台下的学生，说这两种话的差不多各占一半。博尔扎诺问：在波希米亚，钱和官位在谁手里？德意志人。那谁去告状，碰上的官员[[link:please-complain-in-german-1785]]一个字也听不懂[[/link]]？捷克人。可他说，这两边本来是一国人，应该互相学对方的语言。[[b]]要花多久，他都算好了：[[/b]]\n\n[[quote:0]]\n\n二十年后，两边才刚吵热乎。\n\n真正让他丢了饭碗的，是另一句话。1819年初，皇帝的私人医生施蒂夫特男爵，把一本博尔扎诺的讲稿集送到了自己的病人面前。神父在里面许诺：总有一天，身份高低不再那么要紧，人人都会像对兄弟一样对待别人；到那时还会有新的宪法，不像现在的这么容易被滥用。博尔扎诺几乎从不看报，根本不知道这话在维也纳听来是什么味道。[[b]]医生的诊断就这么下了。[[/b]]\n\n1819年12月24日，皇帝在免职令上签了字。[[b]]那天是平安夜。[[/b]]一月，这份礼物送到了布拉格。从此博尔扎诺不许教书，不许布道，也不许出书。\n\n连数学书也不行。两年前他证明了一件事：一条不断开的线，从零下走到零上，中间一定会经过零。这谁不知道？可只有他发现，从来没人好好证明过。今天全世界的大学生都要学这条定理，当时却几乎没人留意。[[b]]现在他再送书稿去审查，审查官干脆扣下不还了。[[/b]]\n\n丢了职位，他倒不怎么难过。教会要他公开认错，他不肯。朋友霍夫曼一家把他接到了捷霍布兹的庄园。他在那里住了将近二十年，教女主人天文学，自己琢磨“无穷”。[[b]]这下时间总算够用了。[[/b]]\n\n1848年12月，他在布拉格去世。那一年，半个欧洲都在喊着要宪法。1881年，有人用捷克语写了一本他的传记。作者玛丽·切尔温科娃-里格罗娃，是[[link:even-if-i-were-the-last-1819]]帕拉茨基[[/link]]的外孙女，而在帕拉茨基看来，捷克人是一个独立的民族。[[b]]这家人的饭桌上，想必很热闹。[[/b]]",
+      "de": "Kaiser Franz hatte gesehen, wohin [[link:what-was-the-enlightenment-1770]]selbstständiges Denken[[/link]] führen konnte: Seine eigene Tante, Marie Antoinette, hatte in Paris den Kopf verloren. 1804 sorgte er vor. Jede Universität sollte einen Professor für Religion bekommen, der aus den Studenten gute Christen und gesetzestreue Bürger machte. [[b]]In Prag bekam die Stelle der Falsche.[[/b]]\n\nBernard Bolzano war dreiundzwanzig, Sohn eines italienischen Kunsthändlers und einer Prager Deutschen. Er hatte sich gleichzeitig um den Lehrstuhl für Mathematik beworben und hätte ebenso gut diesen bekommen können. Die Studenten rechneten mit einer Marionette der Behörden. Sie verabredeten, beim ersten Satz, der sie ärgerte, mit den Füßen zu trampeln. [[b]]Niemand trampelte.[[/b]]\n\nJeden Sonntag sprach er zu ihnen in der Salvatorkirche an der Karlsbrücke. Ein großer Redner war er nicht, aber die Kirche war voll. Die Studenten schrieben seine Reden ab und reichten sie weiter. Er sagte ihnen, dass die Reichen auf Kosten der Armen lebten. Er sagte ihnen, dass Juden dieselben Rechte haben sollten wie Christen.\n\n1816 nahm er sich das heikelste Thema vor: Tschechen und Deutsche. Etwa die Hälfte seiner Zuhörer sprach zu Hause die eine Sprache, die Hälfte die andere. Bolzano fragte, wer in Böhmen das Geld und die Ämter habe. Die Deutschen. Und wer musste seine Beschwerde einem Beamten vortragen, [[link:please-complain-in-german-1785]]der kein Wort davon verstand[[/link]]? Die Tschechen. Dabei seien sie ein Volk, sagte er, und sollten voneinander die Sprache lernen. [[b]]Er hatte sogar ausgerechnet, wie lange es dauern würde:[[/b]]\n\n[[quote:0]]\n\nZwei Jahrzehnte später lief sich der Streit gerade erst warm.\n\nZu Fall brachte ihn aber ein anderer Satz. Anfang 1819 legte der Leibarzt des Kaisers, Freiherr von Stifft, seinem Patienten ein Buch mit Bolzanos Reden vor. Darin versprach der Priester, es werde eine Zeit kommen, in der Rang und Stand viel weniger zählten und jeder seinen Nächsten wie einen Bruder behandle. Auch Verfassungen werde es geben, die sich nicht mehr so schrecklich missbrauchen ließen wie die jetzigen. Bolzano las kaum je eine Zeitung und ahnte nicht, wie das in Wien klang. [[b]]Der Doktor hatte seine Diagnose gestellt.[[/b]]\n\nDer Kaiser unterschrieb die Entlassung am 24. Dezember 1819, [[b]]an Heiligabend.[[/b]] Im Januar kam sie in Prag an. Bolzano durfte nicht mehr lehren, nicht mehr predigen und nichts mehr veröffentlichen.\n\nNicht einmal Mathematik. Zwei Jahre zuvor hatte er bewiesen, dass eine Linie, die unter null beginnt und ohne Unterbrechung über null endet, irgendwo durch die Null gehen muss. Das wusste jeder. Erst ihm fiel auf, dass es noch niemand ordentlich bewiesen hatte. Heute lernen Studenten in aller Welt diesen Satz, damals bemerkte ihn kaum jemand. [[b]]Und nun behielt die Zensur einfach alles, was er ihr schickte.[[/b]]\n\nDer Verlust der Stelle bekümmerte ihn wenig. Die Kirche verlangte, dass er seine Ansichten öffentlich widerrief, und er weigerte sich. Seine Freunde, die Hoffmanns, nahmen ihn auf ihrem Gut in Těchobuz auf. Fast zwanzig Jahre verbrachte er dort, brachte der Hausherrin Astronomie bei und dachte über die Unendlichkeit nach. [[b]]Endlich hatte er Zeit dafür.[[/b]]\n\nEr starb im Dezember 1848 in Prag, am Ende eines Jahres, in dem halb Europa nach Verfassungen gerufen hatte. 1881 erschien seine Lebensgeschichte auf Tschechisch. Geschrieben hatte sie Marie Červinková-Riegrová, die Enkelin von [[link:even-if-i-were-the-last-1819]]Palacký[[/link]], für den die Tschechen eine eigene Nation waren. [[b]]Bei dieser Familie muss es am Esstisch lebhaft zugegangen sein.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Let every Czech among us use every chance heaven sends him to show the German kindness and love, and let every German do the same for the Czech. If only the little band gathered here will follow this rule, I am certain that in less than two decades all hatred between the two peoples of our country must be extinguished and gone.",
+          "cz": "Ať každý Čech mezi námi při každé příležitosti, kterou mu nebe sešle, prokazuje Němci dobrotu a lásku a každý Němec ať činí totéž Čechovi. Bude-li se tímto pravidlem řídit jen ten hlouček, který se tu sešel, jsem si jist, že za méně než dvě desetiletí musí všechna nenávist mezi oběma kmeny naší země vyhasnout a zmizet.",
+          "zh": "我们当中的每一个捷克人，只要上天给了机会，就去善待德意志人、爱德意志人；每一个德意志人，也这样去对待捷克人。只要今天聚在这里的这一小群人肯照着做，我敢肯定：不出二十年，我国这两支人民之间的一切仇恨，必定会熄灭，会消失。",
+          "de": "Ein jeder Böhme aus uns suche bei jeder Gelegenheit, die ihm der Himmel herbeiführt, dem Deutschen Güte und Liebe zu erweisen, ein jeder Deutsche thue ein Gleiches an dem Böhmen: und ich bin gewiß, wenn nur das kleine Häuflein der hier Versammelten diese […] Regel befolgen will – in weniger als zwei Jahrzehnten müßte aller Haß der beiden Volksstämme unseres Landes verloschen und vertilgt sein!"
+        },
+        "attribution": {
+          "en": "Bernard Bolzano to the students of Prague University, 1816",
+          "cz": "Bernard Bolzano studentům pražské univerzity, 1816",
+          "zh": "博尔扎诺对布拉格大学学生的讲话，1816年",
+          "de": "Bernard Bolzano an die Studenten der Prager Universität, 1816"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kostel-sv-salvatora",
+        "relation": {
+          "en": "Where Bolzano spoke to the students every Sunday, and nobody stamped",
+          "cz": "Tady Bolzano každou neděli mluvil ke studentům a nikdo nedupal",
+          "zh": "博尔扎诺每个星期天在这里给学生讲话，没有人跺脚",
+          "de": "Hier sprach Bolzano jeden Sonntag zu den Studenten, und niemand trampelte"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "He is buried here",
+          "cz": "Je tu pohřben",
+          "zh": "他葬在这里",
+          "de": "Hier liegt er begraben"
+        }
+      }
+    ],
+    "images": [
+      "/history/a-christmas-present-from-the-emperor-1819.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Christmas Eve 1819 in Vienna. The emperor's physician, Baron Stifft, takes the pulse of a patient in a serious condition: a book of Bolzano's addresses, which says that one day all people will treat each other as brothers. Emperor Francis is already signing the dismissal, and the present is wrapped.",
+        "cz": "Štědrý den 1819 ve Vídni. Císařův osobní lékař, baron Stifft, měří tep pacientovi ve vážném stavu: knize Bolzanových promluv, podle níž se k sobě lidé jednou budou chovat jako bratři. Císař František už podepisuje propuštění a dárek je zabalený.",
+        "zh": "1819年平安夜，维也纳。皇帝的私人医生施蒂夫特男爵，正在给一位“重病号”把脉：博尔扎诺的讲稿集，里面说总有一天，人人都会像兄弟一样相待。弗朗茨皇帝已经在签免职令，礼物也包好了。",
+        "de": "Heiligabend 1819 in Wien. Der Leibarzt des Kaisers, Freiherr von Stifft, fühlt einem Patienten in ernstem Zustand den Puls: einem Buch mit Bolzanos Reden, nach dem eines Tages alle Menschen einander wie Brüder behandeln werden. Kaiser Franz unterschreibt schon die Entlassung, und das Geschenk ist verpackt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bernard_Bolzano",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1817",
+          "description": {
+            "en": "The manuscript of one of his Sunday addresses, in the Museum of Literature",
+            "cz": "Rukopis jedné z jeho nedělních promluv v Muzeu literatury",
+            "zh": "他一篇星期天讲话的手稿，藏于文学博物馆",
+            "de": "Die Handschrift einer seiner Sonntagsreden im Literaturmuseum"
+          },
+          "url": "https://online.muzeumliteratury.cz/exhibit-rukopis-exhorty-bernarda-bolzana-o-skutecne-povaze-zla"
+        },
+        {
+          "label": "Bolzano",
+          "description": {
+            "en": "An inconvenient genius: his life and his 36,000 pages of manuscripts (Czech Academy of Sciences)",
+            "cz": "Nepohodlný génius: jeho život a 36 000 stran rukopisů (Akademie věd, anglicky)",
+            "zh": "不讨喜的天才：他的一生，和三万六千页手稿（捷克科学院，英文）",
+            "de": "Ein unbequemes Genie: sein Leben und 36 000 Seiten Handschriften (Tschechische Akademie der Wissenschaften, englisch)"
+          },
+          "url": "https://www.avcr.cz/en/news-archive/Bernard-Bolzano-An-Inconvenient-Genius-Ahead-of-His-Time/"
         }
       ]
     }
@@ -45772,10 +46289,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "An imagined afternoon in Prague: an official demonstrates the coffin with the opening floor, and Joseph checks the length of a candle. Behind his back the people of Prague carry off an ordinary coffin. That last part is true.",
-        "cz": "Vymyšlené pražské odpoledne: úředník předvádí rakev s otevíracím dnem a Josef kontroluje délku svíčky. Za jeho zády si Pražané odnášejí obyčejnou rakev. To poslední je pravda.",
-        "zh": "布拉格的一个下午，纯属想象：官员在演示活底棺材，约瑟夫在量蜡烛的长短。在他背后，布拉格人抬走了一口普通棺材。只有最后这件事是真的。",
-        "de": "Ein erfundener Prager Nachmittag: Ein Beamter führt den Sarg mit dem Klappboden vor, und Joseph prüft die Länge einer Kerze. Hinter seinem Rücken tragen die Prager einen gewöhnlichen Sarg davon. Letzteres stimmt."
+        "en": "An afternoon in Prague: an official demonstrates the coffin with the opening floor, and Joseph checks the length of a candle. Behind his back the people of Prague carry off an ordinary coffin. That last part is true.",
+        "cz": "Pražské odpoledne: úředník předvádí rakev s otevíracím dnem a Josef kontroluje délku svíčky. Za jeho zády si Pražané odnášejí obyčejnou rakev. To poslední je pravda.",
+        "zh": "布拉格的一个下午：官员在演示活底棺材，约瑟夫在量蜡烛的长短。在他背后，布拉格人抬走了一口普通棺材。只有最后这件事是真的。",
+        "de": "Ein Prager Nachmittag: Ein Beamter führt den Sarg mit dem Klappboden vor, und Joseph prüft die Länge einer Kerze. Hinter seinem Rücken tragen die Prager einen gewöhnlichen Sarg davon. Letzteres stimmt."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Economy_coffin"
@@ -45999,10 +46516,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "en": "Prague Castle gets its new front, with a little imagination. Pacassi is pleased with his straight line, and one old gable will not go down. The queen likes it very much, and is already in the carriage.",
-        "cz": "Pražský hrad dostává nové průčelí, s trochou fantazie. Pacassi je se svou rovnou čárou spokojený a jeden starý štít se nechce schovat. Královně se to moc líbí, a už sedí v kočáře.",
-        "zh": "布拉格城堡换新脸，画面略带想象。帕卡西对自己那条直线很满意，有一座老山墙怎么也按不下去。女王也很喜欢，不过她已经坐上马车了。",
-        "de": "Die Prager Burg bekommt ihre neue Front, mit etwas Fantasie. Pacassi ist mit seiner geraden Linie zufrieden, und ein alter Giebel will nicht verschwinden. Der Königin gefällt es sehr, und sie sitzt schon in der Kutsche."
+        "en": "Prague Castle gets its new front. Pacassi is pleased with his straight line, and one old gable will not go down. The queen likes it very much, and is already in the carriage.",
+        "cz": "Pražský hrad dostává nové průčelí. Pacassi je se svou rovnou čárou spokojený a jeden starý štít se nechce schovat. Královně se to moc líbí, a už sedí v kočáře.",
+        "zh": "布拉格城堡换新脸。帕卡西对自己那条直线很满意，有一座老山墙怎么也按不下去。女王也很喜欢，不过她已经坐上马车了。",
+        "de": "Die Prager Burg bekommt ihre neue Front. Pacassi ist mit seiner geraden Linie zufrieden, und ein alter Giebel will nicht verschwinden. Der Königin gefällt es sehr, und sie sitzt schon in der Kutsche."
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicol%C3%B2_Pacassi",

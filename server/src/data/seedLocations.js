@@ -48804,6 +48804,55 @@ Rund um das Schloss liegt einer der größten Schlossparks des Landes, mit Teich
 🎁 Bonus: Der Riesenbärenklau, ein übermannshohes Unkraut, dessen Saft die Haut verbrennt, wurde in diesem Park einst als Zierpflanze gehalten. Die Samen soll der russische Zar Metternich auf dem Wiener Kongress geschenkt haben. Botaniker sind der Sache nachgegangen und haben keinen Beweis gefunden. Wer der Pflanze begegnet, bewundert sie besser aus der Ferne.`,
     },
   },
+  {
+    // 2026-12-23, user's coordinates. Sources: cs.wikipedia Vodní nádrž Les Království (sizes, pseudo-Gothic, public road over the crest, monument 1964, national 2010, forest name), denik.cz and kudyznudy.cz
+    // (flood of July 1897, built 1910-1919, architect J. Valečka, power station 1920-23, open all year, no swimming; the exhibition and tower are paid and open in summer only).
+    name: 'Les Království Dam',
+    slug: 'prehrada-les-kralovstvi',
+    localizedNames: { cz: 'Přehrada Les Království', zh: '王国森林水坝', de: 'Talsperre Les Království' },
+    labels: ['waterbody', 'historicism', 'viewpoint', 'nature', 'outside'],
+    coordinates: { lat: 50.45792769274655, lng: 15.767685751640684 },
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Vodn%C3%AD_n%C3%A1dr%C5%BE_Les_Kr%C3%A1lovstv%C3%AD',
+    rarity: 'epic',
+    description: {
+      en: `Most dams look like a wall that somebody forgot to finish. This one has gate towers with pointed roofs, a small castle at one end and a road running along the top, as if a king were expected at any moment. There has never been a king here. The water board simply had very good taste.
+
+In July 1897 a terrible flood came down the Elbe and wrecked its valley as far as Pardubice. It was decided to hold the river back with two dams, and this is the lower of them. Work began in 1910, was slowed down by the First World War and finished in 1919. By then the empire that had ordered the dam no longer existed, so the new Czechoslovakia got the largest reservoir in the country as a kind of christening present. A few years later a power station was added below it, and it is still running.
+
+The wall is built of local sandstone, curves gently against the water and is 218 metres long. It could have been left plain, but everything on it was dressed up as a Gothic castle. You pass through two gates with little turrets as you cross. The small stone castle with battlements beside the dam was the home of the dam keeper, whose kingdom was a lake five kilometres long. Since 2010 the whole dam has been a National Cultural Monument.
+
+The road over the top is public, and you can walk across at any time of year for free. The view is best when a lot of water is coming down and it pours over the middle of the wall. Swimming is not allowed. In summer there is also a small exhibition in the keeper's castle, for a modest fee, and in good weather you can climb its tower.
+
+🎁 Bonus: the royal name is older than the dam by centuries. The woods on the left bank are what is left of the deep forest that once guarded the border of the kingdom, and people called them the Kingdom Forest. The dam took over the name and then did its best to look the part.`,
+      cz: `Většina přehrad vypadá jako zeď, kterou někdo zapomněl dodělat. Tahle má brány se špičatými věžičkami, na jednom konci malý hrad a nahoře silnici, jako by měl každou chvíli přijet král. Žádný král tu nikdy nebyl. Vodohospodáři prostě měli vkus.
+
+V červenci 1897 se Labem prohnala strašná povodeň a zpustošila údolí až po Pardubice. Rozhodlo se, že řeku zadrží dvě přehrady, a tohle je ta spodní. Stavět se začalo roku 1910, práce zdržela první světová válka a hotovo bylo v roce 1919. Mocnářství, které si přehradu objednalo, mezitím zaniklo, a tak nové Československo dostalo do vínku největší nádrž v zemi. O pár let později pod ní přibyla elektrárna a ta běží dodnes.
+
+Hráz je z místního pískovce, mírně se vyklenuje proti vodě a měří 218 metrů. Mohla zůstat holá, ale všechno na ní oblékli do gotického hradu. Cestou přes ni projdete dvěma branami s věžičkami. V kamenném hrádku s cimbuřím vedle hráze bydlel hrázný a jeho královstvím bylo pět kilometrů dlouhé jezero. Od roku 2010 je celá přehrada národní kulturní památkou.
+
+Silnice po hrázi je veřejná a přejít po ní můžete kdykoli během roku zadarmo. Nejhezčí je to, když přitéká hodně vody a ta se valí přes střed hráze. Koupat se tu nesmí. V létě je v hrázného hrádku ještě malá výstava za mírné vstupné a za dobrého počasí se dá vylézt i na věž.
+
+🎁 Bonus: královské jméno je o celá staletí starší než přehrada. Lesy na levém břehu jsou zbytkem hlubokého hvozdu, který kdysi chránil hranici království, a lidé jim říkali Les Království. Přehrada to jméno převzala a pak udělala všechno, aby na to vypadala.`,
+      zh: `多数水坝看上去就是一堵忘了收尾的墙。这一座却有带尖顶小塔的城门，一头立着一座小城堡，顶上还修了路，好像随时有国王要驾到。其实这里从来没住过国王，只是修水利的人品位太好。
+
+1897年7月，易北河发了一场大洪水，沿岸一直到帕尔杜比采都遭了殃。官府决定修两座水坝拦住河水，这是下游的那一座。1910年动工，第一次世界大战拖慢了工程，1919年才完工。这时候，当初下令修坝的帝国已经不在了，新成立的捷克斯洛伐克白得了一份贺礼：当时全国最大的水库。几年后，坝下又添了一座水电站，到今天还在发电。
+
+坝体用当地的砂岩砌成，迎着水微微拱起，长218米。它本来可以光秃秃的，设计的人却把上上下下都打扮成了哥特式城堡。从坝上走过去，要穿过两道带小塔的城门。旁边那座有城垛的小石堡是守坝人的家，他的王国，就是眼前这片五公里长的湖。2010年起，整座水坝都是捷克的国家文化遗产。
+
+坝顶的路是公共道路，一年四季都能免费走过去。上游来水多的时候最好看，水会从大坝正中翻涌而下。这里不能游泳。夏天，守坝人的小城堡里有个小展览，门票不贵，天气好还能爬上塔楼。
+
+🎁 彩蛋：“王国”这个名字，比水坝老了好几百年。左岸的树林，是古时候守护王国边境的那片大森林剩下来的，人们就叫它“王国森林”。水坝接过了这个名字，然后努力长成了配得上它的样子。`,
+      de: `Die meisten Staumauern sehen aus wie eine Wand, die jemand nicht fertig gebaut hat. Diese hier hat Tore mit spitzen Türmchen, an einem Ende eine kleine Burg und oben eine Straße, als würde jeden Moment ein König erwartet. Ein König war hier nie. Die Wasserbauer hatten einfach Geschmack.
+
+Im Juli 1897 kam ein verheerendes Hochwasser die Elbe herunter und verwüstete das Tal bis nach Pardubice. Man beschloss, den Fluss mit zwei Talsperren zurückzuhalten, und dies ist die untere. 1910 begann der Bau, der Erste Weltkrieg bremste ihn, und 1919 war er fertig. Das Reich, das die Sperre bestellt hatte, gab es da schon nicht mehr, und so bekam die neue Tschechoslowakei den größten Stausee des Landes gewissermaßen zur Taufe geschenkt. Wenige Jahre später kam unterhalb ein Kraftwerk dazu, das bis heute läuft.
+
+Die Mauer ist aus heimischem Sandstein, wölbt sich leicht gegen das Wasser und ist 218 Meter lang. Man hätte sie kahl lassen können, doch alles daran wurde als gotische Burg verkleidet. Wer hinübergeht, kommt durch zwei Tore mit Türmchen. In der kleinen Steinburg mit Zinnen neben der Mauer wohnte der Sperrenwärter, und sein Königreich war ein fünf Kilometer langer See. Seit 2010 ist die ganze Anlage ein Nationales Kulturdenkmal.
+
+Die Straße über die Mauer ist öffentlich, und man kann sie das ganze Jahr über kostenlos überqueren. Am schönsten ist es, wenn viel Wasser kommt und in der Mitte über die Mauer stürzt. Baden ist verboten. Im Sommer gibt es in der Burg des Wärters eine kleine Ausstellung gegen ein geringes Eintrittsgeld, und bei gutem Wetter darf man auf den Turm.
+
+🎁 Bonus: Der königliche Name ist Jahrhunderte älter als die Talsperre. Die Wälder am linken Ufer sind der Rest des tiefen Urwalds, der einst die Grenze des Königreichs schützte, und man nannte sie den Königreichwald. Die Talsperre übernahm den Namen und tat dann alles, um auch danach auszusehen.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

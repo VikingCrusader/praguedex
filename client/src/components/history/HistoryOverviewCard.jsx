@@ -55,7 +55,7 @@ export default function HistoryOverviewCard({ event, era, chapter, onNavigateToE
           <p className="history-overview__subtitle"><span>{loc(event.title)}</span></p>
         </div>
       )}
-      <p className="history-event__summary history-overview__text">
+      <p className="history-event__summary history-overview__text" data-in={event.slug}>
         {renderInlineLinks(loc(event.summary), onNavigateToEvent)}
       </p>
     </div>

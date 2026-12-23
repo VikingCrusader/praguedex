@@ -1,6 +1,6 @@
 import { pageCache, pageKey } from '../utils/pageCache';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { historyAPI, userAPI, saveHistoryProgressOnExit } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { loadLocalHistoryProgress, saveLocalHistoryProgress, newerHistoryProgress } from '../utils/historyProgress';
@@ -206,9 +206,64 @@ export default function HistoryPage() {
     setActiveSlug(urlSlug);
   }, [urlSlug]);
 
+  // The lines in-text links were clicked on, latest last (2026-12-23): the
+  // "Back to" button, or the browser's Back, returns to the latest one. Each
+  // knows its history entry (`idx`, the router's own count). `inPage` is a link
+  // to a background card opened on the same page.
+  const [trail, setTrail] = useState([]);
+  const [returnTo, setReturnTo] = useState(null);
+  const location = useLocation();
+  const navigate = useNavigate();
+  const entryIdx = () => window.history.state?.idx ?? 0;
+  const addMark = (mark, inPage) => {
+    if (!mark) return;
+    // Read now: React may run the updater after the jump has pushed its entry.
+    const entry = { ...mark, page: activeSlug, idx: entryIdx(), inPage };
+    setTrail(marks => [...marks, entry]);
+  };
+
+  // Arrived at an entry a link was clicked on, by the button or the browser.
+  useEffect(() => {
+    if (!trail.length) return;
+    const idx = entryIdx();
+    const origin = trail.find(m => !m.inPage && m.idx === idx);
+    if (origin) {
+      setActiveSlug(origin.page);
+      setReturnTo({ ...origin });
+    }
+    const kept = trail.filter(m => m.idx < idx || (m.inPage && m.idx === idx));
+    if (kept.length !== trail.length) setTrail(kept);
+  }, [location.key]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // Turned back to that page by hand, or away from a card opened on it:
+  // nothing left to go back to.
+  useEffect(() => {
+    setTrail(marks => {
+      let n = marks.length;
+      while (n && marks[n - 1].inPage === (marks[n - 1].page !== activeSlug)) n--;
+      return n === marks.length ? marks : marks.slice(0, n);
+    });
+  }, [activeSlug]);
+
+  const goBack = () => {
+    const mark = trail[trail.length - 1];
+    if (!mark.inPage) { navigate(mark.idx - entryIdx()); return; }
+    setTrail(trail.slice(0, -1));
+    setReturnTo({ ...mark });
+  };
+  const lastMark = trail[trail.length - 1];
+  const back = {
+    to: lastMark && events.find(e => e.slug === lastMark.card),
+    onBack: goBack,
+    onDismiss: () => setTrail([]),
+  };
+
   // Next/previous replace the history entry, so Back doesn't step through
   // every page read; a jump (in-text link) pushes one, so Back returns from it.
-  const goToPage = (slug, { push = false } = {}) => {
+  // A jump on the timeline goes somewhere else on purpose: the trail ends.
+  const goToPage = (slug, { push = false, mark = null } = {}) => {
+    if (mark && slug !== activeSlug) addMark(mark, false);
+    else if (push) setTrail([]);
     setActiveSlug(slug);
     setSearchParams({ event: slug }, { replace: !push });
   };
@@ -263,6 +318,9 @@ export default function HistoryPage() {
               eras={eras}
               activeSlug={activeSlug}
               onGo={goToPage}
+              onMark={mark => addMark(mark, true)}
+              returnTo={returnTo}
+              back={back}
               onOpenLandmark={openLandmark}
               onOpenAchievement={setOpenAchievement}
               paused={!!openLandmarkSlug || !!openPackSlug || !!openAchievement}

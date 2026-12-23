@@ -7,6 +7,8 @@ import HistoryEventSection, {
 import HistoryHero from './HistoryHero';
 import { groupPages, wikipediaLabel } from './HistoryBook';
 import EraIntro from './EraIntro';
+import HistoryReturn from './HistoryReturn';
+import { readingMark, findMark, scrollToMark, flashMark } from '../../utils/historyReturn';
 import { useMedia } from '../../hooks/useMedia';
 import { noteEra } from '../../utils/eraChapter';
 
@@ -83,7 +85,7 @@ function LandmarkWall({ event, onOpenLandmark, panelRef }) {
 // under a short text, else (if the columns can't stretch a little to take them)
 // across the bottom. Everything starts at the bottom,
 // is measured, and moves before the browser paints.
-function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onOpenLandmark, onOpenAchievement, firstOfEra }) {
+function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onMark, returnTo, onOpenLandmark, onOpenAchievement, firstOfEra }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -91,7 +93,7 @@ function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onOp
   const pageEra = eras.findIndex(e => e.key === event.era);
 
   const sectionEls = useRef(new Map());
-  const [openCards, setOpenCards] = useState(() => new Set());
+  const [openCards, setOpenCards] = useState(() => new Set(returnTo && returnTo.card !== event.slug ? [returnTo.card] : [])); // coming back to a line in a background card
   const scrollToCard = useRef(null);
   useEffect(() => {
     const slug = scrollToCard.current;
@@ -108,9 +110,12 @@ function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onOp
     scrollToCard.current = slug;
     setOpenCards(open => new Set(open).add(slug));
   };
-  const jump = (slug) => {
-    if (ownBackgrounds.some(card => card.slug === slug)) openCard(slug);
-    else onGo(slug, { push: true });
+  const jump = (slug, link) => {
+    const mark = readingMark(link);
+    if (ownBackgrounds.some(card => card.slug === slug)) {
+      onMark(mark);
+      openCard(slug);
+    } else onGo(slug, { push: true, mark });
   };
   const closeCard = (slug) => setOpenCards(open => {
     const next = new Set(open);
@@ -310,7 +315,7 @@ function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onOp
 // timeline, on a normal page that scrolls as far as it needs to; on narrow
 // screens everything stacks. Pages turn with the buttons, the arrow keys, or on
 // a phone by pulling on past the end of the page.
-export default function HistoryPaged({ events, eras, activeSlug, onGo, onOpenLandmark, onOpenAchievement, paused }) {
+export default function HistoryPaged({ events, eras, activeSlug, onGo, onMark, returnTo, back, onOpenLandmark, onOpenAchievement, paused }) {
   const t = useT();
   const convert = useConvert();
   // A mouse and keyboard: the arrow-key hint shows (not on phones or tablets).
@@ -330,6 +335,25 @@ export default function HistoryPaged({ events, eras, activeSlug, onGo, onOpenLan
   useLayoutEffect(() => {
     if (!hostOf.has(activeSlug)) window.scrollTo(0, 0);
   }, [activeSlug]);
+
+  // Back at the line a link was clicked on: after the scroll to the top above,
+  // and once more when the page has settled, unless the reader is already moving.
+  const rootRef = useRef(null);
+  useLayoutEffect(() => {
+    const link = returnTo && findMark(rootRef.current, returnTo);
+    if (!link) return undefined;
+    scrollToMark(link, returnTo, { smooth: returnTo.inPage });
+    flashMark(link);
+    if (returnTo.inPage) return undefined;
+    const timer = setTimeout(() => { if (link.isConnected) scrollToMark(link, returnTo); }, 350);
+    const stop = () => clearTimeout(timer);
+    const moves = ['wheel', 'touchstart', 'keydown', 'pointerdown'];
+    moves.forEach(name => window.addEventListener(name, stop, { passive: true }));
+    return () => {
+      stop();
+      moves.forEach(name => window.removeEventListener(name, stop));
+    };
+  }, [returnTo]);
 
   useEffect(() => {
     const onKey = (e) => {
@@ -386,7 +410,7 @@ export default function HistoryPaged({ events, eras, activeSlug, onGo, onOpenLan
   if (!event) return null;
 
   return (
-    <div className="history-paged">
+    <div className="history-paged" ref={rootRef}>
       {index === 0 && <HistoryHero t={t} convert={convert} />}
       <HistoryAxis pages={pages} eras={eras} index={index} onJump={(slug) => onGo(slug, { push: true })} />
       <EventPage
@@ -397,6 +421,8 @@ export default function HistoryPaged({ events, eras, activeSlug, onGo, onOpenLan
         ownBackgrounds={backgrounds.get(event.slug) ?? []}
         hostOf={hostOf}
         onGo={onGo}
+        onMark={onMark}
+        returnTo={returnTo?.page === activeSlug ? returnTo : null}
         onOpenLandmark={onOpenLandmark}
         onOpenAchievement={onOpenAchievement}
         firstOfEra={index === 0 || pages[index - 1].era !== event.era}
@@ -414,6 +440,7 @@ export default function HistoryPaged({ events, eras, activeSlug, onGo, onOpenLan
           </button>
         </div>
       </nav>
+      <HistoryReturn {...back} floating />
       {next && (
         <div className="history-paged__pull" aria-hidden="true">
           <span className="history-paged__pull-bar" style={{ width: `${Math.min(100, (pull / PULL_TO_TURN) * 100)}%` }} />

@@ -6,6 +6,8 @@ import HistoryEventSection, {
 import HistoryAxis from './HistoryAxis';
 import { groupPages } from '../../utils/historyPages';
 import EraIntro from './EraIntro';
+import HistoryReturn from './HistoryReturn';
+import { readingMark, findMark, scrollToMark, flashMark } from '../../utils/historyReturn';
 import { noteEra } from '../../utils/eraChapter';
 
 // "Wikipedia: <article>", the name read from the link (.../wiki/Great_Fire_of_Prague).
@@ -298,7 +300,7 @@ export { groupPages };
 // Background cards take no page: each opens in a floating window from a button
 // on the pages it hangs on (utils/historyPages.js), or from an in-text link
 // anywhere.
-export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLandmark, onOpenAchievement, paused }) {
+export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, returnTo, back, onOpenLandmark, onOpenAchievement, paused }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -349,6 +351,22 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
     setZoomedArtefact(null);
   }, [activeSlug, hostOf]);
 
+  // Back at the line a link was clicked on, in the text or in a background
+  // card's window, which is opened again first. After the effect above, which
+  // closes the windows.
+  const returned = useRef(null);
+  useEffect(() => {
+    if (!returnTo || returned.current === returnTo) return;
+    const card = hostOf.has(returnTo.card) ? returnTo.card : null;
+    setOpenBackground(card);
+    if (openBackground !== card) return; // again once it is open
+    const link = findMark(rootRef.current?.querySelector('.history-book__page:not([aria-hidden="true"])'), returnTo);
+    returned.current = returnTo;
+    if (!link) return;
+    scrollToMark(link, returnTo);
+    flashMark(link);
+  }, [returnTo, openBackground]); // eslint-disable-line react-hooks/exhaustive-deps
+
   // Fill the window below the navbar, whose height varies a little by language.
   useLayoutEffect(() => {
     window.scrollTo(0, 0);
@@ -380,12 +398,15 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
   if (!event) return null;
 
   // An in-text link to a background card opens it here instead of turning the page.
-  const jump = (slug) => {
+  const jump = (slug, link) => {
+    const mark = readingMark(link);
     if (hostOf.has(slug)) {
+      // From one background card to another; from the text, it stays in view.
+      if (mark && hostOf.has(mark.card)) onMark(mark);
       setZoomedImage(null);
       setZoomedArtefact(null);
       setOpenBackground(slug);
-    } else onGo(slug, { push: true });
+    } else onGo(slug, { push: true, mark });
   };
   const ownBackgrounds = backgrounds.get(event.slug) ?? [];
   const linked = openBackground && !ownBackgrounds.some(c => c.slug === openBackground)
@@ -589,9 +610,12 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onOpenLand
       </div>
 
       <nav className="history-book__nav">
-        <button type="button" className="history-book__turn" disabled={!prev} onClick={() => onGo(prev.slug)}>
-          ‹ {t('history.prevPage')}
-        </button>
+        <div className="history-book__prev">
+          <button type="button" className="history-book__turn" disabled={!prev} onClick={() => onGo(prev.slug)}>
+            ‹ {t('history.prevPage')}
+          </button>
+          <HistoryReturn {...back} />
+        </div>
         <span className="history-book__count">{index + 1} / {pages.length}</span>
         <div className="history-book__next">
           {/* Only on the very first page, on desktop (2026-11-14, user's call). */}

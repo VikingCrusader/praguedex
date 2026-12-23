@@ -266,6 +266,12 @@
   cursor: pointer;
 }
 .history-event__inline-link:hover { color: var(--gold); }
+/* The link just returned to (historyReturn.js). */
+.history-event__inline-link.is-return { border-radius: 3px; animation: history-return-flash 2.6s ease-out; }
+@keyframes history-return-flash {
+  0%, 45% { background: color-mix(in srgb, var(--gold) 45%, transparent); }
+  100% { background: transparent; }
+}
 
 /* A primary-source quote pulled out of the summary's own prose via a
    "[[quote:N]]" marker (see HistoryEventSection) and rendered as its own
@@ -1034,6 +1040,34 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   cursor: pointer;
 }
 .history-book__turn:last-child { justify-self: end; }
+.history-book__prev { display: flex; align-items: center; gap: 14px; min-width: 0; }
+.history-book__prev .history-book__turn { flex: none; }
+/* Back to the line an in-text link was clicked on (HistoryReturn): beside
+   "Previous" in the book, over the bottom edge of the scrolling page. */
+.history-return {
+  display: flex;
+  min-width: 0;
+  color: var(--gold);
+  background: var(--bg-card);
+  border: 2px solid var(--gold);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.history-return button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+.history-return button:hover { background: color-mix(in srgb, var(--gold) 16%, transparent); }
+.history-return button:focus-visible { outline: 2px solid var(--gold); outline-offset: -4px; border-radius: 999px; }
+.history-return__go { display: flex; align-items: center; gap: 8px; min-width: 0; padding: 9px 6px 9px 18px; font-size: 17px !important; font-weight: 700 !important; }
+.history-return__label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.history-return__close { flex: none; width: 44px; font-size: 20px !important; line-height: 1; }
+.history-return--floating {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--bottom-nav-h, 0px) + 18px);
+  transform: translateX(-50%);
+  z-index: 90;
+  max-width: min(560px, calc(100vw - 32px));
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35);
+}
 /* HistoryPage, when the timeline can't be fetched and there is nothing to show. */
 .history-load-failed { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 18vh 20px; font-size: 18px; text-align: center; color: var(--text-primary); }
 .history-book__next { justify-self: end; display: flex; align-items: center; gap: 14px; }

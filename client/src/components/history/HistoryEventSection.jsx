@@ -200,7 +200,7 @@ export function EventSummary({ event, onNavigateToEvent }) {
             );
           }
           return (
-            <p key={i} className="history-event__summary">{renderInlineLinks(para, onNavigateToEvent)}</p>
+            <p key={i} className="history-event__summary" data-in={event.slug}>{renderInlineLinks(para, onNavigateToEvent)}</p>
           );
         })}
     </>

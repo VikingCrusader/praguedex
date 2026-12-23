@@ -463,6 +463,8 @@ export default {
   'history.artefactsLabel': 'Kunst und Fundstücke:',
   'history.backgroundLabel': 'Hintergrund',
   'history.collapseCard': 'Einklappen',
+  'history.backTo': 'Zurück zu: {title}',
+  'history.backDismiss': 'Hier bleiben',
   'history.prevPage': 'Zurück',
   'history.nextPage': 'Weiter',
   'history.arrowKeysHint': 'Mit den Pfeiltasten ← → blätterst du um',

@@ -40,11 +40,12 @@ export function renderInlineLinks(text, onNavigateToEvent) {
           role="button"
           tabIndex={0}
           className="history-event__inline-link"
-          onClick={() => onNavigateToEvent?.(slug)}
+          data-link={slug}
+          onClick={(e) => onNavigateToEvent?.(slug, e.currentTarget)}
           onKeyDown={(e) => {
             if (e.key === 'Enter' || e.key === ' ') {
               e.preventDefault();
-              onNavigateToEvent?.(slug);
+              onNavigateToEvent?.(slug, e.currentTarget);
             }
           }}
         >

@@ -18,6 +18,8 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654', 'the-crown-comes-home-1791', 'a-christmas-present-from-the-emperor-1819'],
   art_lover: ['the-nobles-open-a-gallery-1796'],
   // "A dictionary, a history, a theatre, a museum": add those events when they are written.
-  truth_prevails: ['short-of-words-1805', 'ancient-poems-freshly-written-1817', 'as-if-there-were-no-museum-1818', 'even-if-i-were-the-last-1819'],
+  truth_prevails: ['short-of-words-1805', 'ancient-poems-freshly-written-1817', 'as-if-there-were-no-museum-1818', 'even-if-i-were-the-last-1819', 'two-languages-at-the-mill-1816'],
+  // Czechs and Germans in one city. Add 1848, the university split of 1882, the German theatre of 1888 and 1945 when those events exist.
+  bohmische_dorfer: ['two-languages-at-the-mill-1816', 'a-christmas-present-from-the-emperor-1819'],
   prague_understands_me: ['my-praguers-understand-me-1787', 'prague-says-goodbye-to-mozart-1791', 'beethoven-didnt-turn-up-1812'],
 };

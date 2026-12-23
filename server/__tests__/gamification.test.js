@@ -234,7 +234,7 @@ describe('evaluateAchievements', () => {
   });
 
   test('prague_understands_me needs all its places', () => {
-    const all = ["muzeum-antonina-dvoraka", "rudolfinum", "smetana-museum", "pomnik-bedricha-smetany", "national-theatre", "municipal-house", "vysehrad-cemetery", "bertramka-villa-1782603107689", "estates-theatre"];
+    const all = ["muzeum-antonina-dvoraka", "rudolfinum", "smetana-museum", "pomnik-bedricha-smetany", "national-theatre", "municipal-house", "vysehrad-cemetery", "bertramka-villa-1782603107689", "estates-theatre", "dum-u-zlateho-jednorozce-lazenska"];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('prague_understands_me');
     expect(ids(all.slice(1))).not.toContain('prague_understands_me');

@@ -48714,6 +48714,47 @@ Die Idee zu dem Denkmal hatte Alois Slovák, ein Priester und Lehrer aus Brünn,
 🎁 Bonus: Das Gewölbe der Kapelle trägt den Schall von Ecke zu Ecke. Wer in einer Ecke gegen die Wand flüstert, ist in der Ecke schräg gegenüber Wort für Wort zu verstehen.`,
     },
   },
+  {
+    // 2026-12-23, user's coordinates (by the Beethoven spa house). One card for the whole town. Sources: cs.wikipedia (Teplice, Katastrofa na dole Dollinger), novinky.cz 18 Mar 2009
+    // (Kolostuj fountain, plaque in the chateau garden), turistika.cz (Trinity column, 22.6 m, 1718-19), Thayer II (Goethe's letter of 19 July 1812). The bowing story rests on Bettina von Arnim alone.
+    name: 'Teplice',
+    slug: 'teplice',
+    localizedNames: { cz: 'Teplice', zh: '特普利采', de: 'Teplitz' },
+    labels: ['city', 'classicism', 'outside'],
+    coordinates: { lat: 50.63911280243136, lng: 13.8255559599993 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Teplice',
+    rarity: 'rare',
+    description: {
+      en: `According to legend, the hot springs of Teplice were discovered in 762 by a pig. It wandered off from its herd, stepped into the water and squealed so loudly that the swineherd came running. Kings, tsars and composers have been getting into the same water ever since, rather more quietly.
+
+The town is among the oldest spas in Bohemia. Around 1160 Queen Judith, who gave Prague its first stone bridge, founded a convent by the springs. In 1793 most of the wooden town burned down, and it was rebuilt in the calm Classical style you see today. Then came its golden age, when people called it Little Paris. In September 1813 the rulers of Austria, Prussia and Russia signed an alliance here against Napoleon. The summer before, Beethoven had arrived at four in the morning after his carriage broke down in the night, and he wrote his famous letter to the "immortal beloved" in the town. Two weeks later he met Goethe, who told his wife he had never seen a more concentrated, energetic or sincere artist. The big spa house now bears Beethoven's name.
+
+From here it is a short walk to Zámecké náměstí, the chateau square, and its Trinity column, more than twenty-two metres of saints and clouds from the workshop of Matthias Braun, whose statues also stand on Charles Bridge. Behind the chateau, which is now a museum, lies a garden with two ponds. In the street below the church a stone niche marks the old main spring. In February 1879 water broke into a coal mine near Duchcov and twenty-three miners drowned; soon afterwards the spring vanished too. Geologists from Vienna had to dig down to find it again.
+
+🎁 Bonus: a plaque in the chateau garden recalls the day when Goethe and Beethoven met the imperial family out walking. Goethe stepped aside and bowed, and Beethoven marched straight through the middle. It is a wonderful story, and most scholars think it was made up. The pig has a monument as well: in the spa park, water pours from pigs' heads on a fountain of 1862.`,
+      cz: `Horké prameny v Teplicích prý roku 762 objevilo prase. Zatoulalo se od stáda, šláplo do vody a začalo kvičet tak, že přiběhl pasáček. Od té doby do stejné vody lezou králové, carové a skladatelé, jen o poznání tišeji.
+
+Město patří k nejstarším lázním v Čechách. Kolem roku 1160 založila u pramenů klášter královna Judita, ta, která dala Praze první kamenný most. Roku 1793 většina dřevěného města vyhořela a znovu vyrostlo v klidném klasicistním slohu, který vidíte dnes. Pak přišla zlatá doba, kdy se mu říkalo Malá Paříž. V září 1813 tu vládci Rakouska, Pruska a Ruska podepsali spojenectví proti Napoleonovi. O léto dřív sem ve čtyři ráno dorazil Beethoven, kterému se v noci rozbil kočár, a napsal tu svůj slavný dopis „nesmrtelné milé“. Za dva týdny se setkal s Goethem a ten napsal své ženě, že soustředěnějšího, energičtějšího a upřímnějšího umělce ještě neviděl. Velký lázeňský dům dnes nese Beethovenovo jméno.
+
+Odtud je to kousek na Zámecké náměstí ke sloupu Nejsvětější Trojice, víc než dvaadvaceti metrům světců a oblaků z dílny Matyáše Brauna, jehož sochy stojí i na Karlově mostě. Za zámkem, kde je dnes muzeum, leží zahrada se dvěma rybníky. V ulici pod kostelem připomíná kamenný výklenek starý hlavní pramen, Pravřídlo. V únoru 1879 se do uhelného dolu u Duchcova provalila voda a utopilo se třiadvacet horníků; brzy nato zmizel i pramen. Geologové z Vídně ho museli hledat pod zemí.
+
+🎁 Bonus: deska v zámecké zahradě připomíná den, kdy Goethe s Beethovenem potkali na procházce císařskou rodinu. Goethe ustoupil a uklonil se, Beethoven prošel rovnou prostředkem. Je to krásná historka a většina badatelů si myslí, že je vymyšlená. Pomník má i to prase: v lázeňském parku teče na kašně z roku 1862 voda z prasečích hlav.`,
+      zh: `传说762年，特普利采的热泉是一头猪发现的。它离了群，一脚踩进水里，叫得惊天动地，猪倌赶紧跑了过来。从那以后，国王、沙皇和作曲家都来泡同一股水，只是叫得没那么响。
+
+这里是波希米亚最古老的温泉之一。1160年前后，给布拉格造了第一座石桥的尤迪特王后，在泉水边办了一座修女院。1793年，大半座木头房子的城烧光了，重建时用的是安静端庄的古典主义风格，今天看到的就是这副样子。接着它迎来了黄金时代，人称“小巴黎”。1813年9月，奥地利、普鲁士和俄国的君主在这里签了盟约，一起对付拿破仑。前一年夏天，贝多芬的马车半夜坏在路上，凌晨四点才赶到，他就在这座城里写下了给“永恒的爱人”的那封信。两个星期后，他见到了歌德。歌德写信告诉妻子，从没见过比他更专注、更有力、更真诚的艺术家。如今，城里的大疗养院就叫“贝多芬”。
+
+从这里走几步就是城堡广场。广场上的三位一体柱高二十二米多，堆满圣徒和云朵，出自马蒂亚斯·布劳恩的工坊，查理大桥上也有他的雕像。城堡现在是博物馆，后面有一座带两个池塘的花园。教堂下面的街上，一个石龛标着老主泉的位置。1879年2月，杜赫佐夫附近的煤矿突然涌水，二十三名矿工遇难；没过多久，主泉也消失了。维也纳来的地质学家只好往地下挖，才把它找回来。
+
+🎁 彩蛋：城堡花园里有一块牌子，纪念歌德和贝多芬散步时遇见皇室的那一天：歌德退到一边鞠躬，贝多芬径直从人群中间走了过去。故事很精彩，不过学者大多认为是编的。那头猪也有自己的纪念碑：温泉公园里有一座1862年的喷泉，水是从猪头嘴里流出来的。`,
+      de: `Die heißen Quellen von Teplitz soll im Jahr 762 ein Schwein entdeckt haben. Es lief von der Herde fort, trat ins Wasser und quiekte so laut, dass der Hirte angerannt kam. Seitdem steigen Könige, Zaren und Komponisten in dasselbe Wasser, nur deutlich leiser.
+
+Die Stadt gehört zu den ältesten Kurorten Böhmens. Um 1160 gründete Königin Judith, die Prag seine erste Steinbrücke schenkte, an den Quellen ein Frauenkloster. 1793 brannte der größte Teil der hölzernen Stadt ab, und sie wurde in dem ruhigen klassizistischen Stil wieder aufgebaut, den man heute sieht. Dann kam die goldene Zeit, in der man sie Klein-Paris nannte. Im September 1813 schlossen hier die Herrscher von Österreich, Preußen und Russland ihr Bündnis gegen Napoleon. Im Sommer davor war Beethoven um vier Uhr morgens angekommen, nachdem nachts sein Wagen gebrochen war, und er schrieb in der Stadt seinen berühmten Brief an die „unsterbliche Geliebte“. Zwei Wochen später traf er Goethe, der seiner Frau schrieb, er habe noch keinen zusammengeraffteren, energischeren, innigeren Künstler gesehen. Das große Kurhaus trägt heute Beethovens Namen.
+
+Von hier ist es nicht weit zum Schlossplatz mit der Dreifaltigkeitssäule, mehr als zweiundzwanzig Metern voller Heiliger und Wolken aus der Werkstatt von Matthias Braun, dessen Statuen auch auf der Karlsbrücke stehen. Hinter dem Schloss, heute ein Museum, liegt ein Garten mit zwei Teichen. In der Straße unterhalb der Kirche erinnert eine steinerne Nische an die alte Hauptquelle. Im Februar 1879 brach Wasser in ein Kohlebergwerk bei Dux ein, und dreiundzwanzig Bergleute ertranken; bald darauf verschwand auch die Quelle. Geologen aus Wien mussten in der Tiefe nach ihr suchen.
+
+🎁 Bonus: Eine Tafel im Schlossgarten erinnert an den Tag, an dem Goethe und Beethoven beim Spaziergang der kaiserlichen Familie begegneten. Goethe trat zur Seite und verbeugte sich, Beethoven ging mitten hindurch. Eine wunderbare Geschichte, und die meisten Forscher halten sie für erfunden. Auch das Schwein hat sein Denkmal: Im Kurpark fließt an einem Brunnen von 1862 das Wasser aus Schweineköpfen.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

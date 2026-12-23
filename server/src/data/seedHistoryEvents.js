@@ -44612,6 +44612,491 @@ export const historyEvents = [
       ]
     }
   },
+  // Sources: both conversations in Hlasatel cesky 1806 (texty.citanka.cz, ed. Vodicka 1948); O. Koupil, Acta MNP Hist. litt. 69 (2024): the "vynucena slova" of Atala (tklivost, zaliv, vejir) and
+  // Palacky's memory of August 1813 (Palacky 1898, p. 7); Ottuv slovnik naucny (unpaid Czech lessons from 1800, the first at any grammar school); cs.wiktionary vzduch (1811); CEU Press (no response for ten years).
+  // The uncle's dinner is told in please-complain-in-german-1785; the dictionary (1834-39) gets its own card, so it is not mentioned here.
+  {
+    "slug": "short-of-words-1805",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1806.8,
+    "year": {
+      "en": "1805–1806",
+      "cz": "1805–1806",
+      "zh": "1805–1806年",
+      "de": "1805–1806"
+    },
+    "title": {
+      "en": "Short of Words",
+      "cz": "Když chybí slova",
+      "zh": "词不够用",
+      "de": "Wenn die Wörter fehlen"
+    },
+    "hookLine": {
+      "en": "A schoolteacher sends the Czech language into the American wilderness, and then down to the underworld.",
+      "cz": "Gymnaziální učitel pošle češtinu do americké divočiny a potom do podsvětí.",
+      "zh": "一位中学老师把捷克语送进美洲的荒野，又送进了阴间。",
+      "de": "Ein Gymnasiallehrer schickt das Tschechische in die amerikanische Wildnis und danach in die Unterwelt."
+    },
+    "summary": {
+      "en": "We have met this teacher from Litoměřice before. He came out of the German school in Beroun with excellent German, and then [[link:please-complain-in-german-1785]]got stuck in the middle of a Czech sentence at his uncle's table[[/link]]. His name is Josef Jungmann.\n\nAfter that dinner he set about catching up. In 1800 he began to teach Czech at the grammar school in Litoměřice, the first such lessons at any grammar school in Bohemia. [[b]]The pupils paid nothing, and nobody paid him.[[/b]] He married the same year. His bride came from a German-speaking family and knew no Czech, so now he had a pupil at home too.\n\nTeaching Czech was the easy part. The hard part was persuading people that it was good for anything. For ploughing and quarrelling it would do, they thought, but not for fine literature. Jungmann decided to test that. He picked a French novel all Europe was reading, Atala: in the wilds by the Mississippi an Indian girl frees a prisoner of her tribe and runs away with him into the forest. It ends badly. In 1805 the Czech version came out in Prague.\n\nThe trouble started at once. [[b]]Czech farmers had never had to elope into an American forest, and the words were missing.[[/b]]\n\nSo Jungmann called on the relatives. He borrowed words from Polish and Russian and dressed them up as Czech, and when there was nothing to borrow, he made one up. He was honest about it. At the front of the book he put a list headed \"A few more words forced upon us\", which, he admitted, other Slavs knew better than the Czechs did.\n\nOn it were záliv, a bay, and vějíř, a fan. Today every Czech knows them, and nobody remembers that they came as guests. A few years later, for Milton's Paradise Lost, he fetched vzduch from Russian. It means air. [[b]]Czechs have been breathing it ever since.[[/b]]\n\nIn 1806 he published two conversations in a new magazine. The first takes place in the underworld. Veleslavín, a great Prague publisher who has been dead for two hundred years, meets two new arrivals, a German and a Czech. The Czech introduces himself:\n\n[[quote:0]]\n\nHe cannot even say Prague properly. It comes out like the Czech word for pig. His language is German, he explains, and speaking Czech is embarrassing. [[b]]It is the German who stands up for the Czechs, and he does it in beautiful Czech.[[/b]] Veleslavín is so ashamed that he wishes he could die a second time.\n\nThe second conversation is serious. Until then, anyone born in Bohemia was a Bohemian, whatever he spoke. Jungmann saw it differently. What makes a nation, he wrote, is its language:\n\n[[quote:1]]\n\nSo [[link:the-empire-is-gone-1806]]what were the people of Prague[[/link]]? It depended on what they spoke. Jungmann respected the Germans and said so. What angered him was that a man with only Czech could not even get work as a copying clerk. [[b]]But his answer also drew a line through the city, and neighbours now stood on either side of it.[[/b]]\n\nFor more than ten years hardly anybody took notice. But books travel. A few years later the river Váh flooded, and a fifteen-year-old student from Moravia was stranded for a week in what is now Slovakia. His host owned a copy of Atala and asked him to explain the difficult words. A Moravian would surely know.\n\n[[quote:2]]\n\nSoon afterwards he got hold of the two conversations, and they set him on fire. The student was called František Palacký. [[b]]One day he would write the Czechs their history.[[/b]]\n\nBut that was still to come. For now, words were not the only thing Prague was short of. It was short of money too. If you are short of words, you can make some up. [[b]]If you are short of money, Vienna thought the same way.[[/b]]",
+      "cz": "Tohohle učitele z Litoměřic už známe. Z německé školy v Berouně si odnesl výbornou němčinu a potom [[link:please-complain-in-german-1785]]se u strýce u stolu zasekl uprostřed české věty[[/link]]. Jmenuje se Josef Jungmann.\n\nPo té večeři začal dohánět, co zameškal. Roku 1800 začal na litoměřickém gymnáziu učit češtinu, jako první na všech gymnáziích v Čechách. [[b]]Žáci neplatili nic a jemu taky nikdo nic nedal.[[/b]] Téhož roku se oženil. Nevěsta byla z německy mluvící rodiny a česky neuměla, takže měl najednou žačku i doma.\n\nUčit češtinu bylo to snazší. Těžší bylo přesvědčit lidi, že k něčemu je. K orání a k hádkám prý stačí, ale na krásnou literaturu ne. Jungmann to chtěl vyzkoušet. Vybral si francouzský román, který tehdy četla celá Evropa, Atalu: v divočině u Mississippi osvobodí indiánská dívka zajatce svého kmene a uteče s ním do lesů. Dobře to nedopadne. Roku 1805 vyšla v Praze česky.\n\nPotíže přišly hned. [[b]]Čeští sedláci nikdy nemuseli prchat s milou do amerických pralesů, a tak na to chyběla slova.[[/b]]\n\nJungmann se tedy obrátil na příbuzné. Půjčoval si z polštiny a z ruštiny a slova oblékal do českého kabátu, a když nebylo co půjčit, vymyslel si vlastní. Nijak to netajil. Na začátek knihy dal seznam s nadpisem „Ještě několik vynucených slov“ a přiznal, že je jiní Slované znají líp než Češi.\n\nByl v něm záliv a taky vějíř. Dnes je zná každý a nikdo už neví, že přišly na návštěvu. O pár let později si pro Miltonův Ztracený ráj přivedl z ruštiny vzduch. [[b]]Češi ho dýchají dodnes.[[/b]]\n\nRoku 1806 vydal v novém časopise Hlasatel český dvě rozmlouvání. První se odehrává v podsvětí. Daniel Adam z Veleslavína, slavný pražský nakladatel, už dvě stě let mrtvý, tam potká dva nové příchozí, Němce a Čecha. Čech se představí:\n\n[[quote:0]]\n\nNeumí pořádně vyslovit ani Prahu, vyjde mu z toho prase. Jeho jazyk je prý němčina a mluvit česky je hanba. [[b]]Čechů se zastane ten Němec, a to krásnou češtinou.[[/b]] Veleslavín se tak stydí, že lituje, že nemůže umřít podruhé.\n\nDruhé rozmlouvání už je vážné. Do té doby byl Čechem každý, kdo se v Čechách narodil, ať mluvil jakkoli. Jungmann to viděl jinak. Národ podle něj dělá jazyk:\n\n[[quote:1]]\n\n[[link:the-empire-is-gone-1806]]Čím tedy Pražané jsou[[/link]]? Záleží na tom, jak mluví. Němců si Jungmann vážil a napsal to. Zlobilo ho, že člověk, který umí jen česky, se neuživí ani jako písař. [[b]]Jeho odpověď ale zároveň udělala přes město čáru a sousedé najednou stáli každý na jiné straně.[[/b]]\n\nVíc než deset let si toho skoro nikdo nevšiml. Jenže knihy cestují. O několik let později se rozvodnil Váh a patnáctiletý student z Moravy uvázl na týden na dnešním Slovensku. Jeho hostitel měl doma Atalu a prosil ho, aby mu vysvětlil temnější místa. Moravan tomu přece musí rozumět.\n\n[[quote:2]]\n\nBrzy nato se mu dostala do rukou obě rozmlouvání a celý se pro věc zapálil. Ten student se jmenoval František Palacký. [[b]]Jednou Čechům napíše jejich dějiny.[[/b]]\n\nTo ale přišlo až později. Praze zatím nechyběla jen slova, chyběly jí i peníze. Když chybí slova, dají se vymyslet. [[b]]S penězi to ve Vídni viděli stejně.[[/b]]",
+      "zh": "利托梅日采的这位老师，我们早就见过。他从贝隆的德语学校毕业，德语好得很，后来[[link:please-complain-in-german-1785]]在叔叔家吃饭，一句捷克语说到一半卡住了[[/link]]。他叫约瑟夫·荣格曼。\n\n那顿饭以后，他发狠补课。1800年，他在利托梅日采的中学开了捷克语课，这在波希米亚的中学里是头一回。[[b]]学生不用交钱，也没人给他发钱。[[/b]]同一年他结了婚，新娘家里说德语，捷克语一句不会。这下他在家里也有了一个学生。\n\n教捷克语还算容易，难的是让人相信它有用。种地、吵架够用了，写高雅的文学？不行。荣格曼偏要试试。他挑了当时全欧洲都在读的法国小说《阿达拉》：密西西比河边的荒野里，一位印第安姑娘放走了部落的俘虏，跟他一起逃进森林，结局很惨。1805年，捷克语版在布拉格出版。\n\n麻烦马上来了。[[b]]捷克农民从来不用私奔到美洲的森林里去，所以好些词根本没有。[[/b]]\n\n荣格曼就去找亲戚帮忙，从波兰语和俄语里借词，改成捷克语的样子，借不到再自己造。他也不瞒着。书的前面列了一张表，叫“还有几个迫不得已的词”，他承认，这些词别的斯拉夫人比捷克人更熟。\n\n表上有 záliv（海湾），还有 vějíř（扇子）。今天的捷克人个个认识，早忘了它们当初是来做客的。几年后翻译弥尔顿的《失乐园》，他又从俄语里请来了 vzduch，意思是“空气”。[[b]]捷克人一直呼吸到今天。[[/b]]\n\n1806年，他在一份新杂志上发表了两篇对话。第一篇发生在阴间。布拉格的大出版商维列斯拉温已经死了两百年，他碰见两个新来的，一个德国人，一个捷克人。捷克人自我介绍：\n\n[[quote:0]]\n\n他连“布拉格”都念不准，听起来像捷克语的“猪”。他说，自己的语言是德语，讲捷克语丢人。[[b]]替捷克人说好话的反倒是那个德国人，一口捷克语漂亮极了。[[/b]]维列斯拉温羞得只恨自己不能再死一次。\n\n第二篇就严肃了。在那以前，生在波希米亚就是波希米亚人，说什么话都行。荣格曼不这么看。他说，一个民族靠的是语言：\n\n[[quote:1]]\n\n那么，[[link:the-empire-is-gone-1806]]布拉格人算什么人[[/link]]？看他说什么话。荣格曼敬重德意志人，文章里也写了。他气的是，只会捷克语的人，连个抄写员都当不上。[[b]]可他这个答案也在城里画了一条线，街坊邻居从此分在了两边。[[/b]]\n\n之后十几年，几乎没人理会。不过书自己会走路。几年以后，瓦赫河发大水，一个十五岁的摩拉维亚学生在今天的斯洛伐克困了一个星期。主人家有一本《阿达拉》，请他讲讲那些难懂的词：你是摩拉维亚人，总该懂吧？\n\n[[quote:2]]\n\n没过多久，他读到了那两篇对话，心里一下子烧了起来。这个学生叫弗朗蒂谢克·帕拉茨基。[[b]]将来，捷克人的历史要由他来写。[[/b]]\n\n不过那是后话。眼下的布拉格，缺的不只是词，还有钱。词不够，可以自己造。[[b]]钱不够，维也纳也是这么办的。[[/b]]",
+      "de": "Diesen Lehrer aus Leitmeritz kennen wir schon. Aus der deutschen Schule in Beraun kam er mit ausgezeichnetem Deutsch, und dann [[link:please-complain-in-german-1785]]blieb er am Tisch seines Onkels mitten in einem tschechischen Satz stecken[[/link]]. Er heißt Josef Jungmann.\n\nNach diesem Essen holte er nach, was ihm fehlte. 1800 begann er am Gymnasium in Leitmeritz Tschechisch zu unterrichten, als Erster an einem Gymnasium in Böhmen. [[b]]Die Schüler zahlten nichts, und ihn bezahlte auch niemand.[[/b]] Im selben Jahr heiratete er. Die Braut kam aus einer deutschsprachigen Familie und konnte kein Tschechisch, also hatte er nun auch zu Hause eine Schülerin.\n\nTschechisch zu unterrichten war das Leichtere. Schwerer war es, die Leute zu überzeugen, dass es zu etwas taugte. Zum Pflügen und Streiten reiche es, meinten sie, aber nicht für schöne Literatur. Jungmann wollte das ausprobieren. Er nahm einen französischen Roman, den damals ganz Europa las, Atala: In der Wildnis am Mississippi befreit ein Indianermädchen einen Gefangenen seines Stammes und flieht mit ihm in die Wälder. Es geht nicht gut aus. 1805 erschien das Buch in Prag auf Tschechisch.\n\nDer Ärger begann sofort. [[b]]Tschechische Bauern hatten nie in amerikanische Wälder durchbrennen müssen, und so fehlten die Wörter dafür.[[/b]]\n\nAlso wandte sich Jungmann an die Verwandtschaft. Er borgte Wörter aus dem Polnischen und Russischen und kleidete sie tschechisch ein, und wo es nichts zu borgen gab, erfand er selbst eines. Er machte kein Geheimnis daraus. Vorn im Buch stand eine Liste mit dem Titel „Noch einige erzwungene Wörter“, und er gab zu, dass andere Slawen sie besser kannten als die Tschechen.\n\nDarauf standen záliv, die Bucht, und vějíř, der Fächer. Heute kennt sie jeder Tscheche, und niemand weiß mehr, dass sie als Gäste kamen. Ein paar Jahre später holte er für Miltons Verlorenes Paradies vzduch aus dem Russischen. Es heißt Luft. [[b]]Die Tschechen atmen sie bis heute.[[/b]]\n\n1806 veröffentlichte er in einer neuen Zeitschrift zwei Gespräche. Das erste spielt in der Unterwelt. Veleslavín, ein großer Prager Verleger, seit zweihundert Jahren tot, trifft dort zwei Neuankömmlinge, einen Deutschen und einen Tschechen. Der Tscheche stellt sich vor:\n\n[[quote:0]]\n\nNicht einmal Prag kann er richtig aussprechen, bei ihm klingt es wie das tschechische Wort für Schwein. Seine Sprache sei Deutsch, erklärt er, und Tschechisch zu reden sei eine Schande. [[b]]Für die Tschechen legt sich der Deutsche ins Zeug, und zwar in wunderschönem Tschechisch.[[/b]] Veleslavín schämt sich so, dass er am liebsten ein zweites Mal sterben würde.\n\nDas zweite Gespräch ist ernst. Bis dahin war ein Böhme, wer in Böhmen geboren war, egal, was er sprach. Jungmann sah das anders. Eine Nation, schrieb er, wird durch ihre Sprache gemacht:\n\n[[quote:1]]\n\n[[link:the-empire-is-gone-1806]]Was waren also die Prager[[/link]]? Es kam darauf an, was sie sprachen. Jungmann achtete die Deutschen und schrieb das auch. Ihn ärgerte, dass einer, der nur Tschechisch konnte, nicht einmal als Schreiber unterkam. [[b]]Doch seine Antwort zog auch einen Strich durch die Stadt, und Nachbarn standen nun auf verschiedenen Seiten.[[/b]]\n\nMehr als zehn Jahre lang nahm kaum jemand Notiz davon. Aber Bücher reisen. Ein paar Jahre später trat die Waag über die Ufer, und ein fünfzehnjähriger Schüler aus Mähren saß eine Woche lang in der heutigen Slowakei fest. Sein Gastgeber besaß Atala und bat ihn, die dunklen Stellen zu erklären. Ein Mährer musste das doch verstehen.\n\n[[quote:2]]\n\nBald darauf bekam er die beiden Gespräche in die Hand, und nun brannte er für die Sache. Der Schüler hieß František Palacký. [[b]]Eines Tages wird er den Tschechen ihre Geschichte schreiben.[[/b]]\n\nDoch das kam erst später. Vorerst fehlten in Prag nicht nur Wörter, es fehlte auch Geld. Wenn Wörter fehlen, kann man welche erfinden. [[b]]Beim Geld sah man das in Wien genauso.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I voss in Prack porn, in Prack I haff lifft and in Prack I haff tied.",
+          "cz": "Ja v Prase narotil, v Prase šiva pyl a v Prase umšel.",
+          "zh": "我森在布拉克，火在布拉克，洗在布拉克。",
+          "de": "Ich pin in Prak keporen, hap in Prak kelept und pin in Prak kestorpen."
+        },
+        "attribution": {
+          "en": "The Czech in the underworld, from Jungmann's first conversation on the Czech language, 1806",
+          "cz": "Čech v podsvětí, z Jungmannova prvního rozmlouvání o jazyku českém, 1806",
+          "zh": "阴间里的那个捷克人（他想说：生在布拉格，活在布拉格，死在布拉格），见荣格曼《论捷克语》第一篇对话，1806年",
+          "de": "Der Tscheche in der Unterwelt, aus Jungmanns erstem Gespräch über die tschechische Sprache, 1806"
+        }
+      },
+      {
+        "text": {
+          "en": "If we become Germans, we shall be a nation, but no longer Czechs!",
+          "cz": "Němci budouce, budem národ, ne však Čechové více!",
+          "zh": "变成了德意志人，我们还是一个民族，却不再是捷克人了！",
+          "de": "Werden wir Deutsche, so sind wir eine Nation, aber keine Tschechen mehr!"
+        },
+        "attribution": {
+          "en": "Josef Jungmann, second conversation on the Czech language, 1806",
+          "cz": "Josef Jungmann, druhé rozmlouvání o jazyku českém, 1806",
+          "zh": "约瑟夫·荣格曼，《论捷克语》第二篇对话，1806年",
+          "de": "Josef Jungmann, zweites Gespräch über die tschechische Sprache, 1806"
+        }
+      },
+      {
+        "text": {
+          "en": "But it soon turned out that I understood even less of it all than he did. Deeply ashamed, I resolved to practise my Czech, so that nothing of the kind would happen to me a second time.",
+          "cz": "Ale brzy ukázalo se, že já tomu všemu ještě méně rozuměl nežli on. Hluboce proniknut jsa stydem, umínil sem sobě pocvičiti se v češtině, aby se mi nestalo cos takového ještě podruhé.",
+          "zh": "可是很快就看出来，我懂的比他还少。我羞愧万分，下决心好好练捷克语，免得再出一次这样的丑。",
+          "de": "Doch bald zeigte sich, dass ich von alledem noch weniger verstand als er. Tief beschämt nahm ich mir vor, mich im Tschechischen zu üben, damit mir so etwas kein zweites Mal passierte."
+        },
+        "attribution": {
+          "en": "František Palacký, looking back on August 1813",
+          "cz": "František Palacký ve vzpomínce na srpen 1813",
+          "zh": "弗朗蒂谢克·帕拉茨基回忆1813年8月",
+          "de": "František Palacký in der Erinnerung an den August 1813"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "litomerice",
+        "relation": {
+          "en": "Jungmann taught Czech for free at the grammar school here from 1800, and translated Atala here",
+          "cz": "Na zdejším gymnáziu učil Jungmann od roku 1800 zdarma češtinu a přeložil tu Atalu",
+          "zh": "从1800年起，荣格曼在这里的中学免费教捷克语，《阿达拉》也是在这里译的",
+          "de": "Hier unterrichtete Jungmann ab 1800 am Gymnasium unentgeltlich Tschechisch und übersetzte Atala"
+        }
+      },
+      {
+        "slug": "beroun",
+        "relation": {
+          "en": "Jungmann went to the German school here from 1784",
+          "cz": "Sem chodil Jungmann od roku 1784 do německé školy",
+          "zh": "荣格曼1784年起在这里上德语学校",
+          "de": "Hier ging Jungmann ab 1784 in die deutsche Schule"
+        }
+      },
+      {
+        "slug": "pomnik-josefa-jungmanna",
+        "relation": {
+          "en": "Jungmann in bronze, unveiled in 1878 on the square that bears his name",
+          "cz": "Jungmann v bronzu, odhalený roku 1878 na náměstí, které nese jeho jméno",
+          "zh": "荣格曼的青铜坐像，1878年揭幕，广场也以他命名",
+          "de": "Jungmann in Bronze, 1878 enthüllt auf dem Platz, der seinen Namen trägt"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Jungmann is buried here",
+          "cz": "Tady je Jungmann pohřben",
+          "zh": "荣格曼葬在这里",
+          "de": "Hier liegt Jungmann begraben"
+        }
+      }
+    ],
+    "images": [
+      "/history/short-of-words-1805.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Jungmann writes his conversation from the next world, 1806. The Czech tries to say “Prague” and it comes out as “pig”, the German says it beautifully, and Veleslavín hides in a cloud. On the desk are three borrowed words: a fan, a bay and air. The scene is imagined.",
+        "cz": "Jungmann píše svou rozmluvu z onoho světa, 1806. Čech chce říct „Praha“ a vyjde z něj „prase“, Němec to řekne krásně a Veleslavín se schovává do mraku. Na stole leží tři vypůjčená slova: vějíř, záliv a vzduch. Výjev je vymyšlený.",
+        "zh": "1806年，荣格曼在写他的阴间对话。捷克人想说“布拉格”，说出来却像“猪”；德国人说得字正腔圆；维列斯拉温羞得直往云里躲。桌上是三个借来的词：扇子、海湾和空气。画面是想象的。",
+        "de": "Jungmann schreibt sein Gespräch aus dem Jenseits, 1806. Der Tscheche will „Prag“ sagen, und heraus kommt „Schwein“, der Deutsche sagt es wunderschön, und Veleslavín versteckt sich in einer Wolke. Auf dem Tisch liegen drei geborgte Wörter: ein Fächer, eine Bucht und Luft. Die Szene ist erfunden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Josef_Jungmann",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1806",
+          "description": {
+            "en": "The conversation in the underworld, in full (in Czech)",
+            "cz": "Celé rozmlouvání v podsvětí",
+            "zh": "阴间那篇对话的全文（捷克语）",
+            "de": "Das Gespräch in der Unterwelt im vollen Wortlaut (tschechisch)"
+          },
+          "url": "http://texty.citanka.cz/jungmann/2roz1-1.html"
+        },
+        {
+          "label": "1806",
+          "description": {
+            "en": "The second conversation, abridged, in English",
+            "cz": "Druhé rozmlouvání, zkráceně, v angličtině",
+            "zh": "第二篇对话的节译（英语）",
+            "de": "Das zweite Gespräch, gekürzt, auf Englisch"
+          },
+          "url": "https://books.openedition.org/ceup/2271"
+        },
+        {
+          "label": "1801",
+          "description": {
+            "en": "Atala, the French novel (Wikipedia)",
+            "cz": "Atala, francouzská předloha (Wikipedie, anglicky)",
+            "zh": "法国小说《阿达拉》（维基百科，英语）",
+            "de": "Atala, der französische Roman (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Atala_(novella)"
+        }
+      ]
+    }
+  },
+  // Sources: Imbert de Saint-Amand, The Happy Days of the Empress Marie Louise, ch. XXVIII (day-by-day programme, Otto's despatch of 5 June 1812, toy soldiers, proxy wedding);
+  // Private Diaries of Marie-Louise, ed. Masson, ch. VII (letter to Mme de Lucay; says she left at seven, Saint-Amand says six); diploma thesis Charles Univ. 20.500.11956/125528, ch. 8
+  // (patent of 20 Feb 1811, sealed until 15 March, Slany officials); cs.wikipedia Josef Wallis (highest burgrave 1805-1810); de.wikipedia Unsterbliche Geliebte
+  // (Prager Oberpostamts-Zeitung 3 July 1812: Beethoven at the Black Horse); Thayer II (Kinsky, 60 ducats, death Nov 1812, payments resumed 1815).
+  // The quoted letter went to Varnhagen, not to Rahel as en.wikipedia says in its text.
+  {
+    "slug": "napoleons-father-in-law-1812",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1812.5,
+    "year": {
+      "en": "1810–1812",
+      "cz": "1810–1812",
+      "zh": "1810–1812年",
+      "de": "1810–1812"
+    },
+    "title": {
+      "en": "Napoleon's Father-in-Law",
+      "cz": "Napoleonův tchán",
+      "zh": "拿破仑的岳父",
+      "de": "Napoleons Schwiegervater"
+    },
+    "hookLine": {
+      "en": "The state goes bankrupt, the emperor marries off his daughter, and in the summer of 1812 she comes home to visit, to Prague.",
+      "cz": "Stát zbankrotuje, císař provdá dceru a ta v létě 1812 přijede k rodičům na návštěvu. Do Prahy.",
+      "zh": "国家破了产，皇帝嫁了女儿。1812年夏天，女儿回娘家，回到了布拉格。",
+      "de": "Der Staat geht bankrott, der Kaiser verheiratet seine Tochter, und im Sommer 1812 kommt sie die Eltern besuchen, in Prag."
+    },
+    "summary": {
+      "en": "When Vienna ran out of money for the war, it printed more. By 1811 there were more than a billion gulden in paper about. The forgers kept up so well that officials in Slaný once took genuine notes for fakes.\n\nThe man who had to clear up was Count Wallis, until recently the highest official in Prague. On 20 February 1811 the emperor signed an order, and it went out to every office in sealed envelopes, not to be opened before 15 March. Inside it said that five old notes were now worth one new one. [[b]]People opened a letter and four fifths of their money was gone.[[/b]]\n\nWhere had it all gone? To Napoleon, mostly. [[link:the-empire-is-gone-1806]]The old empire was gone[[/link]], but the Austrian one was still there, with an army, and Francis wanted his lost lands back. In 1809, while Napoleon was tied down in Spain, Austria tried him once more. [[link:the-army-that-never-fought-1800]]Archduke Charles[[/link]] actually beat him at Aspern, and six weeks later lost to him at Wagram. Vienna was occupied again, and there was another bill to pay.\n\nThe new foreign minister, Metternich, had a different idea. [[b]]If you cannot beat him, marry him.[[/b]]\n\nThe emperor's eldest daughter, Marie Louise, was eighteen. As a child, the story goes, she and her brothers and sisters would pick out the ugliest of their toy soldiers, call it Napoleon and stick pins in it. In March 1810 she was married to him in Vienna. The groom did not come. Somebody had to stand in for him at the altar, and Napoleon asked for Archduke Charles, [[b]]the man he had beaten the summer before.[[/b]]\n\nSo Francis became Napoleon's father-in-law. He was only a year and a half older than his son-in-law. Six years earlier Napoleon had called him brother. [[b]]Now it would have to be Papa.[[/b]] France and Austria had been fighting on and off for nearly twenty years and had signed four peace treaties. [[b]]One wedding did more than all four.[[/b]]\n\nIn May 1812 the family met in Dresden. Then Napoleon went off to join his army and invade Russia, and his wife, in tears, went to her parents in Prague. On the evening of 5 June she drove in by open carriage, with bells, cannon and every window lit. She had the best seat. [[b]]Her father sat opposite, with his back to the horses.[[/b]] He was in excellent spirits, and told the French ambassador why the Russians had no chance:\n\n[[quote:0]]\n\nFor almost four weeks there was a dinner, a ball or a concert nearly every day. She walked in the park at Bubeneč, rode in the Wallenstein riding school and went out to Karlštejn. Her father gave her a horse, and she named it Hradschin, after the castle hill. She wrote to Paris:\n\n[[quote:1]]\n\nOn 24 June there was a gala at the theatre. [[b]]That same day her husband's army was crossing the river into Russia.[[/b]]\n\nOn 1 July, at six or seven in the morning, she left. One of the gentlemen who had waited on her in Prague was a Count Neipperg. [[b]]Years later he became her second husband.[[/b]]\n\nThat same day another visitor arrived in Prague. [[link:one-more-crown-1804]]He had once torn up a title page over Napoleon.[[/link]] [[b]]This time he had come about money.[[/b]]",
+      "cz": "Když Vídni došly peníze na válku, natiskla si další. Roku 1811 už bylo v oběhu přes miliardu zlatých v papíru. Padělatelé drželi krok tak dobře, že úředníci ve Slaném jednou pokládali pravé bankocetle za falešné.\n\nUklidit to měl hrabě Wallis, ještě nedávno nejvyšší purkrabí v Praze. Dne 20. února 1811 podepsal císař patent a ten se rozeslal všem úřadům v zapečetěných obálkách, které se směly otevřít až 15. března. Stálo v něm, že pět starých bankocetlí má teď cenu jedné nové. [[b]]Lidé otevřeli dopis a čtyři pětiny peněz byly pryč.[[/b]]\n\nKam se poděly? Většinou za Napoleonem. [[link:the-empire-is-gone-1806]]Stará říše zanikla[[/link]], ale rakouské císařství trvalo dál, i s armádou, a František chtěl ztracená území zpátky. Roku 1809, když Napoleon vězel ve Španělsku, to s ním Rakousko zkusilo ještě jednou. [[link:the-army-that-never-fought-1800]]Arcivévoda Karel[[/link]] ho u Aspernu opravdu porazil a o šest týdnů později s ním prohrál u Wagramu. Vídeň byla znovu obsazená a přišel další účet.\n\nNový ministr zahraničí Metternich dostal jiný nápad. [[b]]Když ho nemůžeme porazit, tak ho ožeňme.[[/b]]\n\nNejstarší císařově dceři Marii Luise bylo osmnáct. Jako malá prý se sourozenci vždycky vybrala z vojáčků toho nejošklivějšího, říkali mu Napoleon a píchali do něj špendlíky. V březnu 1810 ji za něj ve Vídni provdali. Ženich nepřijel. Někdo ho musel u oltáře zastoupit a Napoleon si přál arcivévodu Karla, [[b]]toho, kterého loni v létě porazil.[[/b]]\n\nTak se František stal Napoleonovým tchánem. Byl jen o rok a půl starší než zeť. Před šesti lety mu Napoleon říkal bratře. [[b]]Teď by mu měl říkat tatínku.[[/b]] Francie s Rakouskem spolu s přestávkami válčily skoro dvacet let a podepsaly čtyři mírové smlouvy. [[b]]Jedna svatba dokázala víc než všechny čtyři.[[/b]]\n\nV květnu 1812 se rodina sešla v Drážďanech. Pak Napoleon odjel za armádou, dobýt Rusko, a jeho žena s pláčem k rodičům do Prahy. Večer 5. června vjela do města v otevřeném kočáře, za hlaholu zvonů a dunění děl, a ve všech oknech se svítilo. Seděla na nejlepším místě. [[b]]Její otec seděl naproti, zády ke koním.[[/b]] Měl skvělou náladu a francouzskému vyslanci vysvětlil, proč Rusové nemají šanci:\n\n[[quote:0]]\n\nSkoro čtyři týdny se málem denně konala hostina, ples nebo koncert. Procházela se v oboře v Bubenči, jezdila ve Valdštejnské jízdárně a podívala se na Karlštejn. Od otce dostala koně a pojmenovala ho Hradschin, po Hradčanech. Do Paříže napsala:\n\n[[quote:1]]\n\nDne 24. června bylo v divadle slavnostní představení. [[b]]Týž den přecházela armáda jejího muže řeku do Ruska.[[/b]]\n\nPrvního července v šest nebo v sedm ráno odjela. Mezi pány, kteří jí byli v Praze k službám, byl i jistý hrabě Neipperg. [[b]]Po letech se stal jejím druhým mužem.[[/b]]\n\nTéhož dne přijel do Prahy jiný host. [[link:one-more-crown-1804]]Kvůli Napoleonovi kdysi roztrhl titulní list.[[/link]] [[b]]Tentokrát přijel kvůli penězům.[[/b]]",
+      "zh": "维也纳没钱打仗，就自己印。印到1811年，市面上的纸币超过了十亿盾。造假钞的也没闲着，手艺越来越好，斯拉尼的官员有一次把真钞当成了假的。\n\n收拾烂摊子的是瓦利斯伯爵，不久前他还是布拉格最大的官。1811年2月20日，皇帝签了一道命令，装进密封的信封，发给各地衙门，规定3月15日才能拆。信上说，旧钞五张，只当新钞一张。[[b]]大家拆开一封信，钱就没了五分之四。[[/b]]\n\n钱都去哪儿了？大半花在了拿破仑身上。[[link:the-empire-is-gone-1806]]没了的是神圣罗马帝国[[/link]]，奥地利帝国还在，军队也还在，弗朗茨一心想把丢掉的地盘夺回来。1809年，趁拿破仑在西班牙脱不开身，奥地利又跟他打了一次。[[link:the-army-that-never-fought-1800]]卡尔大公[[/link]]在阿斯珀恩真的赢了他，六个星期后又在瓦格拉姆输了回去。维也纳再次被占，又是一大笔赔款。\n\n新任外交大臣梅特涅换了个思路：[[b]]打不过，就结亲。[[/b]]\n\n皇帝的大女儿玛丽·路易丝，十八岁。据说小时候，她和弟弟妹妹玩玩具兵，总要挑出最丑的一个，叫它拿破仑，拿针扎。1810年3月，她在维也纳嫁给了他。新郎本人没来，得有人替他站在圣坛前。拿破仑点名要卡尔大公，[[b]]去年夏天刚输给他的那一位。[[/b]]\n\n弗朗茨就这样当上了拿破仑的岳父。他只比女婿大一岁半。六年前，拿破仑还管他叫“兄弟”，[[b]]现在得改口叫爸了。[[/b]]法国和奥地利断断续续打了快二十年，和约签了四份，[[b]]还不如一场婚礼管用。[[/b]]\n\n1812年5月，一家人在德累斯顿团聚。随后拿破仑赶去跟大军会合，要打俄国；皇后哭着来布拉格找爸妈。6月5日傍晚，她坐着敞篷马车进城，钟声、礼炮齐鸣，家家点灯。最好的座位归她，[[b]]她父亲坐在对面，背朝着马。[[/b]]他心情好极了，还给法国大使分析俄国人为什么没戏：\n\n[[quote:0]]\n\n将近四个星期，宴会、舞会、音乐会几乎天天有。她去布贝内奇的林苑散步，在华伦斯坦骑术学校骑马，还去看了卡尔什泰因。父亲送她一匹马，她给它取名“赫拉恰尼”，就是城堡区的名字。她写信回巴黎说：\n\n[[quote:1]]\n\n6月24日，剧院为贵客演了一场大戏。[[b]]同一天，她丈夫的大军正在过河，开进俄国。[[/b]]\n\n7月1日一大早，她走了。在布拉格伺候她的贵族里，有一位奈佩格伯爵。[[b]]多年以后，他成了她的第二任丈夫。[[/b]]\n\n同一天，布拉格来了另一位客人。[[link:one-more-crown-1804]]他当年为拿破仑撕过一张扉页[[/link]]，[[b]]这回是来要钱的。[[/b]]",
+      "de": "Als Wien das Geld für den Krieg ausging, druckte es neues. 1811 war mehr als eine Milliarde Gulden Papier im Umlauf. Die Fälscher hielten so gut mit, dass Beamte in Schlan einmal echte Scheine für falsche hielten.\n\nAufräumen sollte Graf Wallis, bis vor Kurzem Oberstburggraf in Prag. Am 20. Februar 1811 unterschrieb der Kaiser ein Patent, und es ging in versiegelten Umschlägen an alle Ämter, zu öffnen erst am 15. März. Darin stand, dass fünf alte Scheine nur noch einen neuen wert waren. [[b]]Man öffnete einen Brief, und vier Fünftel des Geldes waren weg.[[/b]]\n\nWo war es geblieben? Zum größten Teil bei Napoleon. [[link:the-empire-is-gone-1806]]Das alte Reich war dahin[[/link]], aber das Kaisertum Österreich bestand weiter, samt Armee, und Franz wollte seine verlorenen Länder zurück. 1809, als Napoleon in Spanien festsaß, versuchte es Österreich noch einmal mit ihm. [[link:the-army-that-never-fought-1800]]Erzherzog Karl[[/link]] schlug ihn bei Aspern tatsächlich, und sechs Wochen später verlor er gegen ihn bei Wagram. Wien war wieder besetzt, und die nächste Rechnung kam.\n\nDer neue Außenminister Metternich hatte eine andere Idee. [[b]]Wen man nicht schlagen kann, den muss man verheiraten.[[/b]]\n\nDie älteste Tochter des Kaisers, Marie Louise, war achtzehn. Als Kind soll sie mit ihren Geschwistern immer den hässlichsten Spielzeugsoldaten herausgesucht, ihn Napoleon genannt und mit Nadeln gestochen haben. Im März 1810 wurde sie in Wien mit ihm verheiratet. Der Bräutigam kam nicht. Jemand musste ihn am Altar vertreten, und Napoleon wünschte sich Erzherzog Karl, [[b]]den er im Sommer zuvor geschlagen hatte.[[/b]]\n\nSo wurde Franz Napoleons Schwiegervater. Er war nur anderthalb Jahre älter als sein Schwiegersohn. Sechs Jahre zuvor hatte Napoleon ihn noch Bruder genannt. [[b]]Jetzt müsste er Papa sagen.[[/b]] Frankreich und Österreich hatten fast zwanzig Jahre lang mit Unterbrechungen Krieg geführt und vier Friedensverträge unterschrieben. [[b]]Eine Hochzeit half mehr als alle vier.[[/b]]\n\nIm Mai 1812 traf sich die Familie in Dresden. Dann fuhr Napoleon zu seiner Armee, um in Russland einzufallen, und seine Frau unter Tränen zu den Eltern nach Prag. Am Abend des 5. Juni zog sie im offenen Wagen ein, mit Glocken, Kanonen und Lichtern in allen Fenstern. Sie hatte den besten Platz. [[b]]Ihr Vater saß ihr gegenüber, mit dem Rücken zu den Pferden.[[/b]] Er war glänzender Laune und erklärte dem französischen Botschafter, warum die Russen keine Aussicht hätten:\n\n[[quote:0]]\n\nFast vier Wochen lang gab es beinahe jeden Tag ein Diner, einen Ball oder ein Konzert. Sie ging im Baumgarten spazieren, ritt in der Waldsteinschen Reitschule und besuchte Karlstein. Ihr Vater schenkte ihr ein Pferd, und sie nannte es Hradschin, nach dem Burgberg. Nach Paris schrieb sie:\n\n[[quote:1]]\n\nAm 24. Juni gab es im Theater eine Festvorstellung. [[b]]Am selben Tag überschritt die Armee ihres Mannes den Fluss nach Russland.[[/b]]\n\nAm 1. Juli, um sechs oder sieben Uhr früh, reiste sie ab. Zu den Herren, die ihr in Prag aufgewartet hatten, gehörte ein Graf Neipperg. [[b]]Jahre später wurde er ihr zweiter Mann.[[/b]]\n\nAm selben Tag traf in Prag ein anderer Besucher ein. [[link:one-more-crown-1804]]Napoleons wegen hatte er einmal ein Titelblatt zerrissen.[[/link]] [[b]]Diesmal kam er des Geldes wegen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Your army is stronger by at least a hundred thousand men; you have far abler officers; your Emperor alone is worth eighty thousand men.",
+          "cz": "Vaše armáda je silnější nejméně o sto tisíc mužů, máte mnohem schopnější důstojníky a sám váš císař vydá za osmdesát tisíc mužů.",
+          "zh": "你们的军队至少多十万人，军官也能干得多，光你们皇帝一个人，就抵得上八万人。",
+          "de": "Ihre Armee ist um mindestens hunderttausend Mann stärker, Sie haben weit fähigere Offiziere, und Ihr Kaiser allein wiegt achtzigtausend Mann auf."
+        },
+        "attribution": {
+          "en": "Emperor Francis at Prague Castle, reported by the French ambassador, Count Otto, 5 June 1812",
+          "cz": "Císař František na Pražském hradě, podle zprávy francouzského vyslance hraběte Otta, 5. června 1812",
+          "zh": "弗朗茨皇帝在布拉格城堡说的话，见法国大使奥托伯爵的报告，1812年6月5日",
+          "de": "Kaiser Franz auf der Prager Burg, nach dem Bericht des französischen Botschafters Graf Otto, 5. Juni 1812"
+        }
+      },
+      {
+        "text": {
+          "en": "They entertain me with perpetual fêtes, which only make me sadder.",
+          "cz": "Baví mě ustavičnými slavnostmi, a já jsem z nich jen smutnější.",
+          "zh": "他们没完没了地为我办庆典，我反倒更难过了。",
+          "de": "Man unterhält mich mit unaufhörlichen Festen, die mich nur trauriger machen."
+        },
+        "attribution": {
+          "en": "Marie Louise to her lady-in-waiting Madame de Luçay, summer 1812",
+          "cz": "Marie Luisa své dvorní dámě paní de Luçay, léto 1812",
+          "zh": "玛丽·路易丝写给侍从女官吕赛夫人，1812年夏",
+          "de": "Marie Louise an ihre Hofdame Madame de Luçay, Sommer 1812"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "Marie Louise stayed here with her parents for almost four weeks in June 1812",
+          "cz": "V červnu 1812 tu Marie Luisa skoro čtyři týdny bydlela u rodičů",
+          "zh": "1812年6月，玛丽·路易丝在这里跟父母住了将近四个星期",
+          "de": "Hier wohnte Marie Louise im Juni 1812 fast vier Wochen lang bei ihren Eltern"
+        }
+      },
+      {
+        "slug": "stromovka-park",
+        "relation": {
+          "en": "The park at Bubeneč, where she was taken for an outing on 14 June",
+          "cz": "Obora v Bubenči, kam ji vzali na výlet 14. června",
+          "zh": "布贝内奇的林苑，6月14日她来这里游玩",
+          "de": "Der Baumgarten in Bubentsch, wohin man sie am 14. Juni ausführte"
+        }
+      },
+      {
+        "slug": "valdstejnska-jizdarna",
+        "relation": {
+          "en": "She rode here on 18 June",
+          "cz": "Tady jezdila 18. června na koni",
+          "zh": "6月18日，她在这里骑马",
+          "de": "Hier ritt sie am 18. Juni"
+        }
+      },
+      {
+        "slug": "karlstejn-castle",
+        "relation": {
+          "en": "An outing on 23 June",
+          "cz": "Výlet 23. června",
+          "zh": "6月23日，她出城来这里游览",
+          "de": "Ein Ausflug am 23. Juni"
+        }
+      }
+    ],
+    "images": [
+      "/history/napoleons-father-in-law-1812.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 5 June 1812. Emperor Francis, with his back to the horses, praises his son-in-law to the skies. His daughter misses her husband, and her stepmother has heard enough. At the roadside five old banknotes become one new one. The money changer and the girl with the toy soldier are our additions.",
+        "cz": "Praha, 5. června 1812. Císař František sedí zády ke koním a vynáší zetě do nebes. Dceři se stýská po muži a její macecha už to nemůže poslouchat. U cesty se pět starých bankovek mění v jednu novou. Úředníka s penězi a holčičku s vojáčkem jsme přidali my.",
+        "zh": "1812年6月5日，布拉格。弗朗茨皇帝背朝着马，把女婿夸上了天；女儿想丈夫想得掉眼泪，继母听得直翻白眼。路边，五张旧钞换一张新钞。换钱的和拿玩具兵的小女孩是我们加的。",
+        "de": "Prag, 5. Juni 1812. Kaiser Franz sitzt mit dem Rücken zu den Pferden und lobt seinen Schwiegersohn in den Himmel. Seine Tochter vermisst ihren Mann, und ihre Stiefmutter kann es nicht mehr hören. Am Straßenrand wird aus fünf alten Scheinen ein neuer. Den Geldwechsler und das Mädchen mit dem Spielzeugsoldaten haben wir dazuerfunden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Marie_Louise,_Duchess_of_Parma",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1812",
+          "description": {
+            "en": "Marie Louise in Prague, day by day (chapter XXVIII, \"Prague\")",
+            "cz": "Marie Luisa v Praze den po dni (kapitola XXVIII, anglicky)",
+            "zh": "玛丽·路易丝在布拉格的每一天（第28章，英语）",
+            "de": "Marie Louise in Prag, Tag für Tag (Kapitel XXVIII, englisch)"
+          },
+          "url": "https://www.gutenberg.org/cache/epub/8575/pg8575.html"
+        }
+      ]
+    }
+  },
+  // Split off napoleons-father-in-law-1812 at the user's wish (2026-12-23). Sources: de.wikipedia Unsterbliche Geliebte (arrivals list, letter text, Brentano, Brunsvik); Thayer I (letter of
+  // 19 Feb 1796 from the Golden Unicorn, Tomasek's memoir 1798) and II (annuity of 1809, Kinsky). The story of Goethe bowing to the imperial family in Teplice while Beethoven walks on is left
+  // out on purpose: it rests on Bettina von Arnim alone and most scholars think she invented it.
+  {
+    "slug": "beethoven-didnt-turn-up-1812",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1812.52,
+    "year": {
+      "en": "1812",
+      "cz": "1812",
+      "zh": "1812年",
+      "de": "1812"
+    },
+    "title": {
+      "en": "Beethoven Didn't Turn Up",
+      "cz": "Beethoven nepřišel",
+      "zh": "贝多芬爽约了",
+      "de": "Beethoven kommt nicht"
+    },
+    "hookLine": {
+      "en": "He came to Prague for his money, missed an appointment and then wrote a love letter. Scholars have been looking for the lady ever since.",
+      "cz": "Přijel do Prahy pro peníze, nepřišel na schůzku a pak napsal milostný dopis. Badatelé tu dámu hledají dodnes.",
+      "zh": "他来布拉格讨钱，爽了一次约，然后写了一封情书。学者们找那位女士，一直找到今天。",
+      "de": "Er kam wegen seines Geldes nach Prag, ließ eine Verabredung platzen und schrieb dann einen Liebesbrief. Die Forscher suchen die Dame bis heute."
+    },
+    "summary": {
+      "en": "Prague's newspaper used to print who had arrived in town and where they were staying. On 3 July 1812 the list said:\n\n[[quote:0]]\n\nThe Black Horse, on Na Příkopě, was the smartest hotel in the city. Chopin stayed there later too. It is long gone, [[b]]and the Czech National Bank stands on the spot.[[/b]]\n\nBut that one line in the paper would keep scholars busy for a very long time.\n\nBeethoven knew Prague. He had first come in 1796, aged twenty-five, and stayed at the Golden Unicorn in the Lesser Town. He played in the houses of the nobility and wrote to his brother:\n\n[[quote:1]]\n\nTwo years later he was back to give concerts. In the audience sat a young law student, Tomášek, who was a fine pianist himself. [[b]]After hearing Beethoven he could not touch his own piano for days.[[/b]]\n\nNow he was forty-one, famous and going deaf, and the money was in trouble. A few years earlier Napoleon's youngest brother, who had been made a king in Germany, had tried to hire him away. Three noblemen quickly clubbed together and promised him four thousand gulden a year if he stayed in Austria. [[link:napoleons-father-in-law-1812]]Then the state went bankrupt[[/link]], and the four thousand shrank.\n\nThe biggest share came from Prince Kinsky, who happened to be in Prague. He agreed to pay in new notes, and gave him sixty ducats to be going on with. In November, before it was all in order, [[b]]the prince fell from his horse near Veltrusy and died.[[/b]] Beethoven argued with the family for more than two years.\n\nOn the evening of 3 July he was to meet a friend, the writer Varnhagen. He did not turn up. The apology arrived later, by post:\n\n[[quote:2]]\n\nThe next day he left for the spa at Teplice. On the road he was warned not to drive on by night, because of a forest. [[b]]That only made him keener, and the carriage broke down.[[/b]] He got there at four in the morning. On 6 July he sat down to write a letter:\n\n[[quote:3]]\n\n[[b]]The few words came to ten pages.[[/b]] When and whether he sent it, nobody knows. It was found among his papers after his death, with no year, no place and no name. In it he calls her his \"immortal beloved\".\n\nSo the scholars turned detective. They checked calendars to see when 6 July fell on a Monday. They went through spa lists, police registers and that Prague newspaper. The year was 1812, and the letter was meant for Karlovy Vary. [[b]]And the circumstance he could not foresee was most likely her, that evening in Prague.[[/b]]\n\nBut who was she? Some say Antonie Brentano. She really did arrive in Prague on 3 July, [[b]]with her husband, her five-year-old daughter and the nursemaid, and left at six the next morning.[[/b]] Others say Josephine Brunsvik, whom he had loved years before. That June she wrote in her diary that she wanted to go to Prague. [[b]]Nobody has found any proof that she did.[[/b]]\n\nThat autumn Napoleon reached Moscow. In December [[link:napoleons-father-in-law-1812]]the man worth eighty thousand[[/link]] was back in Paris. [[b]]His army was not with him.[[/b]]\n\nThe next summer the list of arrivals in Prague grew longer and longer: diplomats, ministers, generals. They all wanted to know one thing. [[b]]Whose side was the father-in-law on?[[/b]]",
+      "cz": "Pražské noviny tehdy tiskly, kdo přijel do města a kde bydlí. Dne 3. července 1812 stálo v seznamu:\n\n[[quote:0]]\n\nČerný kůň Na Příkopě byl nejlepší hotel ve městě. Později v něm bydlel i Chopin. Hotel už dávno nestojí, [[b]]na jeho místě je dnes Česká národní banka.[[/b]]\n\nAle ten jeden řádek v novinách zaměstnal badatele na hodně dlouho.\n\nBeethoven Prahu znal. Poprvé přijel roku 1796, v pětadvaceti, a bydlel na Malé Straně u Zlatého jednorožce. Hrál v šlechtických domech a bratrovi napsal:\n\n[[quote:1]]\n\nZa dva roky přijel znovu a dával koncerty. V publiku seděl mladý student práv Tomášek, sám výborný klavírista. [[b]]Když Beethovena slyšel, několik dní se nedokázal dotknout vlastního klavíru.[[/b]]\n\nTeď mu bylo jednačtyřicet, byl slavný, hluchl a s penězi bylo zle. Před pár lety se ho pokusil přetáhnout Napoleonův nejmladší bratr, z kterého se stal král v Německu. Tři šlechtici se rychle složili a slíbili mu čtyři tisíce zlatých ročně, když zůstane v Rakousku. [[link:napoleons-father-in-law-1812]]Pak stát zbankrotoval[[/link]] a ze čtyř tisíc zbylo mnohem míň.\n\nNejvíc platil kníže Kinský a ten byl zrovna v Praze. Souhlasil, že bude platit v nových penězích, a na začátek mu dal šedesát dukátů. V listopadu, než se to stačilo zařídit, [[b]]spadl kníže u Veltrus z koně a zemřel.[[/b]] S rodinou se Beethoven přel přes dva roky.\n\nVečer 3. července se měl sejít s přítelem, spisovatelem Varnhagenem. Nepřišel. Omluva dorazila později poštou:\n\n[[quote:2]]\n\nDruhý den odjel do lázní v Teplicích. Cestou ho varovali, ať v noci nejezdí dál, že je tam les. [[b]]To ho jen popíchlo a kočár se rozbil.[[/b]] Dorazil ve čtyři ráno. Šestého července si sedl a začal psát dopis:\n\n[[quote:3]]\n\n[[b]]Z těch pár slov bylo deset stránek.[[/b]] Kdy ho poslal a jestli vůbec, nikdo neví. Našel se po jeho smrti mezi papíry, bez roku, bez místa a beze jména. Píše v něm o své „nesmrtelné milé“.\n\nA tak se z badatelů stali detektivové. Hledali v kalendářích, kdy připadl 6. červenec na pondělí. Procházeli lázeňské seznamy, policejní záznamy i ty pražské noviny. Byl to rok 1812 a dopis měl jít do Karlových Varů. [[b]]A okolnost, kterou nemohl předvídat, byla nejspíš ona, toho večera v Praze.[[/b]]\n\nAle kdo to byl? Někteří říkají Antonie Brentanová. Do Prahy opravdu přijela 3. července, [[b]]s manželem, pětiletou dcerou a chůvou, a v šest ráno zase odjela.[[/b]] Jiní říkají Josefína Brunsviková, kterou před lety miloval. Ten červen si zapsala do deníku, že chce do Prahy. [[b]]Že by tam opravdu byla, to nikdo nedoložil.[[/b]]\n\nNa podzim došel Napoleon do Moskvy. V prosinci byl [[link:napoleons-father-in-law-1812]]muž, který vydá za osmdesát tisíc[[/link]], zpátky v Paříži. [[b]]Jeho armáda s ním nebyla.[[/b]]\n\nPříští léto byl seznam příchozích v Praze čím dál delší: diplomaté, ministři, generálové. Všichni chtěli vědět jediné. [[b]]Na čí straně je tchán?[[/b]]",
+      "zh": "那时候，布拉格的报纸会登谁进了城，住在哪里。1812年7月3日的名单上有这么一行：\n\n[[quote:0]]\n\n黑马旅馆在护城河街，是城里最体面的一家，后来肖邦也住过。旅馆早就拆了，[[b]]原地盖起了今天的捷克国家银行。[[/b]]\n\n可就报上这一行字，后来让学者们忙了很久很久。\n\n贝多芬对布拉格不陌生。1796年他第一次来，二十五岁，住在小城的金独角兽旅馆，在贵族家里弹琴。他写信告诉弟弟：\n\n[[quote:1]]\n\n两年后，他又来开音乐会。台下坐着一个学法律的年轻人，叫托马谢克，自己也弹得一手好钢琴。[[b]]听完贝多芬，他好几天没敢碰自己的琴。[[/b]]\n\n如今他四十一岁，名气大了，听力越来越差，钱也出了问题。几年前，拿破仑最小的弟弟在德意志当上了国王，想把他挖过去。三位贵族赶紧凑钱留人：每年四千盾，只要他留在奥地利。[[link:napoleons-father-in-law-1812]]后来国家破产[[/link]]，这四千盾大大缩了水。\n\n出得最多的是金斯基亲王，他正好在布拉格。亲王答应改付新钞，先给了六十个金币。11月，手续还没办完，[[b]]他就在维尔特鲁西附近坠马身亡。[[/b]]贝多芬跟他家里扯了两年多。\n\n7月3日晚上，贝多芬约了朋友、作家瓦恩哈根。他没来。道歉信是后来寄到的：\n\n[[quote:2]]\n\n第二天，他动身去特普利采泡温泉。路上有人劝他夜里别走，说前面有片森林。[[b]]他一听更来劲了，结果马车坏在了半路。[[/b]]凌晨四点，他总算到了。7月6日，他坐下来写信：\n\n[[quote:3]]\n\n[[b]]这“几个字”写了十页。[[/b]]信有没有寄出去，没人知道。他死后，人们在遗物里发现了它，没有年份，没有地点，也没有名字。他在信里管她叫“永恒的爱人”。\n\n于是学者们当起了侦探。他们翻日历，看哪一年的7月6日是星期一；又去查温泉的客人名单、警察局的登记簿，还有布拉格的那份报纸。结果是：1812年，信要寄去卡罗维发利。[[b]]那件“没法预料的事”，多半就是那天晚上在布拉格遇见了她。[[/b]]\n\n可她是谁？有人说是安东妮·布伦塔诺。7月3日她真的到了布拉格，[[b]]带着丈夫、五岁的女儿和保姆，第二天早上六点就走了。[[/b]]有人说是约瑟芬·布伦斯维克，贝多芬多年前爱过她。那年6月，她在日记里说想去布拉格，[[b]]可谁也没找到她来过的证据。[[/b]]\n\n那年秋天，拿破仑打到了莫斯科。12月，这位[[link:napoleons-father-in-law-1812]]“抵得上八万人”的皇帝[[/link]]回到巴黎，[[b]]大军没有跟着回来。[[/b]]\n\n第二年夏天，布拉格的旅客名单越来越长，来的都是外交官、大臣和将军。大家只想知道一件事：[[b]]岳父到底站哪边？[[/b]]",
+      "de": "Die Prager Zeitung druckte damals, wer in der Stadt angekommen war und wo er wohnte. Am 3. Juli 1812 stand auf der Liste:\n\n[[quote:0]]\n\nDas Schwarze Ross am Graben war das vornehmste Hotel der Stadt. Später wohnte auch Chopin dort. Das Hotel steht längst nicht mehr, [[b]]an seiner Stelle ist heute die Tschechische Nationalbank.[[/b]]\n\nAber diese eine Zeile in der Zeitung sollte die Forscher sehr lange beschäftigen.\n\nBeethoven kannte Prag. Zum ersten Mal war er 1796 gekommen, mit fünfundzwanzig, und hatte auf der Kleinseite im Goldenen Einhorn gewohnt. Er spielte in den Häusern des Adels und schrieb seinem Bruder:\n\n[[quote:1]]\n\nZwei Jahre später kam er wieder und gab Konzerte. Im Publikum saß ein junger Jurastudent namens Tomášek, selbst ein ausgezeichneter Pianist. [[b]]Nachdem er Beethoven gehört hatte, rührte er tagelang sein eigenes Klavier nicht an.[[/b]]\n\nJetzt war er einundvierzig, berühmt und immer schwerhöriger, und mit dem Geld stand es schlecht. Ein paar Jahre zuvor hatte Napoleons jüngster Bruder, in Deutschland zum König gemacht, ihn abwerben wollen. Drei Adlige legten rasch zusammen und versprachen ihm viertausend Gulden im Jahr, wenn er in Österreich blieb. [[link:napoleons-father-in-law-1812]]Dann ging der Staat bankrott[[/link]], und die viertausend schrumpften.\n\nDen größten Teil zahlte Fürst Kinsky, und der war gerade in Prag. Er war bereit, in neuen Scheinen zu zahlen, und gab ihm fürs Erste sechzig Dukaten. Im November, ehe alles geregelt war, [[b]]stürzte der Fürst bei Weltrus vom Pferd und starb.[[/b]] Mit der Familie stritt Beethoven noch mehr als zwei Jahre.\n\nAm Abend des 3. Juli war er mit einem Freund verabredet, dem Schriftsteller Varnhagen. Er kam nicht. Die Entschuldigung traf später mit der Post ein:\n\n[[quote:2]]\n\nAm nächsten Tag fuhr er in den Kurort Teplitz. Unterwegs warnte man ihn, bei Nacht weiterzufahren, wegen eines Waldes. [[b]]Das reizte ihn nur, und der Wagen brach.[[/b]] Um vier Uhr morgens kam er an. Am 6. Juli setzte er sich hin und schrieb einen Brief:\n\n[[quote:3]]\n\n[[b]]Aus den paar Worten wurden zehn Seiten.[[/b]] Wann er ihn abschickte und ob überhaupt, weiß niemand. Nach seinem Tod fand man ihn unter seinen Papieren, ohne Jahr, ohne Ort und ohne Namen. Er nennt sie darin seine „unsterbliche Geliebte“.\n\nAlso wurden die Forscher zu Detektiven. Sie schlugen in Kalendern nach, wann der 6. Juli auf einen Montag fiel. Sie gingen Kurlisten, Polizeiregister und jene Prager Zeitung durch. Es war 1812, und der Brief sollte nach Karlsbad. [[b]]Und der Umstand, den er nicht vorhersehen konnte, war wohl sie, an jenem Abend in Prag.[[/b]]\n\nAber wer war sie? Manche sagen Antonie Brentano. Sie kam tatsächlich am 3. Juli in Prag an, [[b]]mit Mann, fünfjähriger Tochter und Kindermädchen, und reiste am nächsten Morgen um sechs wieder ab.[[/b]] Andere sagen Josephine Brunsvik, die er Jahre zuvor geliebt hatte. In jenem Juni schrieb sie in ihr Tagebuch, sie wolle nach Prag. [[b]]Dass sie dort war, hat noch niemand nachgewiesen.[[/b]]\n\nIm Herbst kam Napoleon bis Moskau. Im Dezember war [[link:napoleons-father-in-law-1812]]der Mann, der achtzigtausend aufwiegt[[/link]], wieder in Paris. [[b]]Seine Armee war nicht dabei.[[/b]]\n\nIm nächsten Sommer wurde die Liste der Ankommenden in Prag immer länger: Diplomaten, Minister, Generäle. Alle wollten nur eines wissen. [[b]]Auf wessen Seite steht der Schwiegervater?[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Mr v. Beethoven, composer, from Vienna, staying at the Black Horse.",
+          "cz": "Pan v. Beethoven, skladatel, z Vídně, bytem u Černého koně.",
+          "zh": "冯·贝多芬先生，作曲家，来自维也纳，住黑马旅馆。",
+          "de": "Hr. v. Beethoven, Compositeur, von Wien, wohnhaft im schwarzen Roß."
+        },
+        "attribution": {
+          "en": "Prager Oberpostamts-Zeitung, 3 July 1812",
+          "cz": "Prager Oberpostamts-Zeitung, 3. července 1812",
+          "zh": "《布拉格邮政总局报》，1812年7月3日",
+          "de": "Prager Oberpostamts-Zeitung, 3. Juli 1812"
+        }
+      },
+      {
+        "text": {
+          "en": "My art wins me friends and respect; what more do I want? This time I shall earn a good deal of money too.",
+          "cz": "Mé umění mi získává přátele a úctu, co víc si přát? Tentokrát vydělám i pěkné peníze.",
+          "zh": "我的艺术为我赢得朋友和尊敬，我还要什么呢？这一趟，我还能挣不少钱。",
+          "de": "Meine Kunst erwirbt mir Freunde und Achtung, was will ich mehr? Auch Geld werde ich diesmal ziemlich viel bekommen."
+        },
+        "attribution": {
+          "en": "Beethoven to his brother, Prague, 19 February 1796",
+          "cz": "Beethoven bratrovi, Praha, 19. února 1796",
+          "zh": "贝多芬写给弟弟，布拉格，1796年2月19日",
+          "de": "Beethoven an seinen Bruder, Prag, 19. Februar 1796"
+        }
+      },
+      {
+        "text": {
+          "en": "I was sorry, dear V., not to be able to spend the last evening in Prague with you, and I found it improper myself, but a circumstance I could not foresee kept me from it.",
+          "cz": "Bylo mi líto, milý V., že jsem s Vámi nemohl strávit poslední večer v Praze, a sám jsem to pokládal za neslušné, ale zdržela mě okolnost, kterou jsem nemohl předvídat.",
+          "zh": "亲爱的瓦，最后一晚没能在布拉格跟您一起过，我很抱歉，自己也觉得很失礼，可是有件我没法预料的事把我绊住了。",
+          "de": "Es war mir leid, lieber V., den letzten Abend in Prag nicht mit Ihnen zubringen zu können, ich fand es selbst für unanständig, allein ein Umstand, den ich nicht vorhersehn konnte, hielt mich davon ab."
+        },
+        "attribution": {
+          "en": "Beethoven to Karl August Varnhagen, Teplice, 14 July 1812",
+          "cz": "Beethoven Karlu Augustu Varnhagenovi, Teplice, 14. července 1812",
+          "zh": "贝多芬致卡尔·奥古斯特·瓦恩哈根，特普利采，1812年7月14日",
+          "de": "Beethoven an Karl August Varnhagen, Teplitz, 14. Juli 1812"
+        }
+      },
+      {
+        "text": {
+          "en": "My angel, my all, my very self. Only a few words today, and in pencil too (yours).",
+          "cz": "Můj anděli, mé všechno, mé já. Dnes jen pár slov, a ještě k tomu tužkou (tvou).",
+          "zh": "我的天使，我的一切，我的我。今天只写几个字，而且是用铅笔写的（用的是你的铅笔）。",
+          "de": "Mein Engel, mein alles, mein Ich. Nur einige Worte heute, und zwar mit Bleistift (mit deinem)."
+        },
+        "attribution": {
+          "en": "Beethoven to an unknown woman, Teplice, 6 July 1812",
+          "cz": "Beethoven neznámé ženě, Teplice, 6. července 1812",
+          "zh": "贝多芬写给一位不知名的女士，特普利采，1812年7月6日",
+          "de": "Beethoven an eine unbekannte Frau, Teplitz, 6. Juli 1812"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "czech-national-bank",
+        "relation": {
+          "en": "The Black Horse stood here, where Beethoven stayed in 1812; a plaque on the building recalls another guest, Chopin",
+          "cz": "Tady stál hotel U Černého koně, kde roku 1812 bydlel Beethoven; deska na budově připomíná jiného hosta, Chopina",
+          "zh": "黑马旅馆原来就在这里，1812年贝多芬住过；楼上的纪念牌纪念的是另一位客人肖邦",
+          "de": "Hier stand das Schwarze Ross, in dem Beethoven 1812 wohnte; eine Tafel am Gebäude erinnert an einen anderen Gast, Chopin"
+        }
+      },
+      {
+        "slug": "dum-u-zlateho-jednorozce-lazenska",
+        "relation": {
+          "en": "Beethoven stayed here on his first visit in 1796, when it was the Golden Unicorn inn",
+          "cz": "Tady bydlel Beethoven při první návštěvě roku 1796, tehdy to byl hostinec U Zlatého jednorožce",
+          "zh": "1796年贝多芬第一次来布拉格时住在这里，当时是金独角兽旅馆",
+          "de": "Hier wohnte Beethoven 1796 bei seinem ersten Besuch, damals der Gasthof Zum Goldenen Einhorn"
+        }
+      },
+      {
+        "slug": "clam-gallasuv-palac",
+        "relation": {
+          "en": "One of the noble houses where he played in 1796",
+          "cz": "Jeden ze šlechtických domů, kde roku 1796 hrál",
+          "zh": "1796年他弹过琴的贵族宅邸之一",
+          "de": "Eines der Adelshäuser, in denen er 1796 spielte"
+        }
+      },
+      {
+        "slug": "lobkowicz-palace",
+        "relation": {
+          "en": "Prince Lobkowicz was one of the three noblemen who paid Beethoven to stay",
+          "cz": "Kníže Lobkowicz byl jedním ze tří šlechticů, kteří Beethovenovi platili, aby zůstal",
+          "zh": "洛布科维茨亲王是凑钱留住贝多芬的三位贵族之一",
+          "de": "Fürst Lobkowitz war einer der drei Adligen, die Beethoven fürs Bleiben bezahlten"
+        }
+      },
+      {
+        "slug": "zamek-veltrusy",
+        "relation": {
+          "en": "Beethoven's patron Prince Kinsky was fatally injured in a fall from his horse near here in November 1812",
+          "cz": "Nedaleko odtud se v listopadu 1812 smrtelně zranil Beethovenův mecenáš kníže Kinský, když spadl z koně",
+          "zh": "1812年11月，贝多芬的资助人金斯基亲王在这附近坠马，伤重身亡",
+          "de": "In der Nähe stürzte Beethovens Gönner Fürst Kinsky im November 1812 tödlich vom Pferd"
+        }
+      },
+      {
+        "slug": "teplice",
+        "relation": {
+          "en": "Where he wrote the letter to the \"immortal beloved\" on 6 and 7 July 1812",
+          "cz": "Tady 6. a 7. července 1812 napsal dopis „nesmrtelné milé“",
+          "zh": "1812年7月6日和7日，他在这里写下给“永恒的爱人”的信",
+          "de": "Hier schrieb er am 6. und 7. Juli 1812 den Brief an die „unsterbliche Geliebte“"
+        }
+      },
+      {
+        "slug": "karlovy-vary",
+        "relation": {
+          "en": "The love letter was meant for here, scholars think: it speaks of the post to \"K.\"",
+          "cz": "Sem měl podle badatelů milostný dopis putovat, píše se v něm o poště do „K.“",
+          "zh": "学者们认为情书是要寄到这里的：信里提到了去“K.”的邮车",
+          "de": "Hierher sollte der Liebesbrief nach Meinung der Forscher gehen, er spricht von der Post nach „K.“"
+        }
+      }
+    ],
+    "images": [
+      "/history/beethoven-didnt-turn-up-1812.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Teplice, July 1812. Beethoven writes ten pages with her pencil and never mentions her name. Scholars have been searching the letter, the calendar and the lists of arrivals ever since. Nobody looks towards the door. The three detectives and the lady's back are our inventions; her face is still unknown.",
+        "cz": "Teplice, červenec 1812. Beethoven popíše její tužkou deset stran a jméno ani jednou nenapíše. Badatelé od té doby pátrají v dopise, v kalendáři i v seznamech příjezdů. Ke dveřím se nepodívá nikdo. Tři detektivy a dámu zezadu jsme si vymysleli; její tvář dodnes nikdo nezná.",
+        "zh": "1812年7月，特普利采。贝多芬用她的铅笔写了十页信，一次也没提她的名字。从那以后，学者们翻信、查日历、对旅客名单，就是没人回头看一眼门口。三位“侦探”和那位女士的背影是我们编的，她到底长什么样，至今没人知道。",
+        "de": "Teplitz, Juli 1812. Beethoven schreibt mit ihrem Bleistift zehn Seiten und nennt kein einziges Mal ihren Namen. Seither durchsuchen Forscher den Brief, den Kalender und die Ankunftslisten. Zur Tür schaut niemand. Die drei Detektive und die Dame von hinten haben wir erfunden; ihr Gesicht kennt bis heute keiner."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Immortal_Beloved",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1812",
+          "description": {
+            "en": "The whole letter and all the candidates (Wikipedia, in German)",
+            "cz": "Celý dopis a všechny kandidátky (Wikipedie, německy)",
+            "zh": "情书全文和所有候选人（维基百科，德语）",
+            "de": "Der ganze Brief und alle Kandidatinnen (Wikipedia)"
+          },
+          "url": "https://de.wikipedia.org/wiki/Unsterbliche_Geliebte"
+        },
+        {
+          "label": "1798",
+          "description": {
+            "en": "Tomášek on hearing Beethoven play in Prague, in Thayer's Life of Beethoven",
+            "cz": "Tomášek o Beethovenově hře v Praze, v Thayerově životopisu (anglicky)",
+            "zh": "托马谢克回忆在布拉格听贝多芬弹琴，见塞耶《贝多芬传》（英语）",
+            "de": "Tomášek über Beethovens Spiel in Prag, in Thayers Beethoven-Biografie (englisch)"
+          },
+          "url": "https://www.gutenberg.org/cache/epub/43591/pg43591-images.html"
+        }
+      ]
+    }
+  },
   // Sources: court decrees of 23 Aug 1784 and 20 Jan 1785 (Kropatschek, Handbuch) after M. Lorenz, "Mozart and the
   // Myth of Reusable Coffins" (Vienna dropped paragraphs 4-6; Richter 1787); kulanuvrodopisnyblog.blogspot.com 2014/03
   // (Vavak, Pameti II/1, pp. 46-52: the coffin floor opening "like a little door", women weeping in church, Smrkovice,

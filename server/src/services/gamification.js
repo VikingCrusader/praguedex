@@ -355,7 +355,8 @@ const KAFKA = ({ checkedSlugs = [] }) => ({
   slugs: KAFKA_SLUGS,
   picks: [{ need: KAFKA_HAUNTS_NEED, slugs: KAFKA_HAUNTS }],
 });
-// My Praguers Understand Me: Dvořák, Smetana and Mozart in Prague.
+// My Praguers Understand Me: Dvořák, Smetana, Mozart and Beethoven in Prague
+// (Beethoven's lodging of 1796 added 2026-12-23, user's call).
 const MUSIC_SLUGS = [
   "muzeum-antonina-dvoraka",
   "rudolfinum",
@@ -366,6 +367,7 @@ const MUSIC_SLUGS = [
   "vysehrad-cemetery",
   "bertramka-villa-1782603107689",
   "estates-theatre",
+  "dum-u-zlateho-jednorozce-lazenska",
 ];
 // Operation Anthropoid (1942): the attack, the crypt, the Gestapo and the reprisals.
 const ANTHROPOID_SLUGS = [
@@ -1615,10 +1617,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Mozart prý napsal: „Moji Pražané mi rozumějí.“ Teď rozumíte i vy jim.",
     flavor_zh: "相传莫扎特说过：“我的布拉格人懂我。”现在，你也懂他们了。",
     flavor_de: "Mozart soll geschrieben haben: „Meine Prager verstehen mich.“ Jetzt verstehst du sie auch.",
-    description: "Check in at these 9 places: Antonín Dvořák Museum, Rudolfinum, Smetana Museum, Bedřich Smetana Monument, National Theatre, Municipal House, Vyšehrad Cemetery, Bertramka Villa and Estates Theatre.",
-    description_cz: "Přihlaste se na těchto 9 místech: Muzeum Antonína Dvořáka, Rudolfinum, Muzeum Bedřicha Smetany, Pomník Bedřicha Smetany, Národní divadlo, Obecní dům, Vyšehradský hřbitov, Bertramka a Stavovské divadlo.",
-    description_zh: "打卡以下9个地点：安东宁·德沃夏克博物馆、鲁道夫音乐厅、斯美塔那博物馆、斯美塔那纪念像、国家剧院、布拉格市民会馆、维谢赫拉德公墓、贝尔特拉姆卡别墅和庄园剧院。",
-    description_de: "Checke an diesen 9 Orten ein: Antonín-Dvořák-Museum, Rudolfinum, Smetana-Museum, Bedřich-Smetana-Denkmal, Nationaltheater, Gemeindehaus, Vyšehrader Friedhof, Villa Bertramka und Ständetheater.",
+    description: "Check in at these 10 places: Antonín Dvořák Museum, Rudolfinum, Smetana Museum, Bedřich Smetana Monument, National Theatre, Municipal House, Vyšehrad Cemetery, Bertramka Villa, Estates Theatre and House at the Golden Unicorn (Beethoven's Lodging).",
+    description_cz: "Přihlaste se na těchto 10 místech: Muzeum Antonína Dvořáka, Rudolfinum, Muzeum Bedřicha Smetany, Pomník Bedřicha Smetany, Národní divadlo, Obecní dům, Vyšehradský hřbitov, Bertramka, Stavovské divadlo a Dům U Zlatého jednorožce (Beethovenův pobyt).",
+    description_zh: "打卡以下10个地点：安东宁·德沃夏克博物馆、鲁道夫音乐厅、斯美塔那博物馆、斯美塔那纪念像、国家剧院、布拉格市民会馆、维谢赫拉德公墓、贝尔特拉姆卡别墅、庄园剧院和金独角兽之家（贝多芬故居）。",
+    description_de: "Checke an diesen 10 Orten ein: Antonín-Dvořák-Museum, Rudolfinum, Smetana-Museum, Bedřich-Smetana-Denkmal, Nationaltheater, Gemeindehaus, Vyšehrader Friedhof, Villa Bertramka, Ständetheater und Haus zum Goldenen Einhorn (Beethovens Quartier).",
     difficulty: "medium",
     check: ({ checkedSlugs }) => MUSIC_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({

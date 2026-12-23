@@ -346,14 +346,22 @@ Er veröffentlichte wenig und bat vor seinem Tod 1924 seinen Freund Max Brod, de
   prague_understands_me: {
     en: `Vienna received The Marriage of Figaro politely; in January 1787 Prague went wild for it. "Nothing is played, sung or whistled here but Figaro," Mozart wrote home happily. Prague then commissioned an opera of its own, and in October 1787 Don Giovanni had its premiere at the Estates Theatre. Mozart finished it at the Dušeks' villa, Bertramka. "My Praguers understand me" is the line the city remembers, though nobody has found it in his letters.
 
+Beethoven was welcomed too. In 1796, aged twenty-five, he lodged at the Golden Unicorn in the Lesser Town and wrote to his brother that his art was winning him friends and respect.
+
 A century later Prague had its own composers: Smetana, whose Vltava every Czech can hum, and Dvořák, who conducted the first concert at the Rudolfinum in 1896.`,
     cz: `Vídeň přijala Figarovu svatbu zdvořile, Praha z ní v lednu 1787 šílela. „Nehraje se, nezpívá a nepíská nic než Figaro,“ psal Mozart spokojeně domů. Praha si pak objednala operu vlastní a v říjnu 1787 měl ve Stavovském divadle premiéru Don Giovanni, kterého Mozart dokončil na Bertramce u Duškových. „Moji Pražané mi rozumějí“ je věta, kterou si město pamatuje, i když v jeho dopisech ji nikdo nenašel.
+
+Vlídně tu přijali i Beethovena. Roku 1796, v pětadvaceti, bydlel na Malé Straně u Zlatého jednorožce a psal bratrovi, že mu jeho umění získává přátele a úctu.
 
 O sto let později měla Praha skladatele vlastní: Smetanu, jehož Vltavu si zabrouká každý Čech, a Dvořáka, který roku 1896 dirigoval první koncert v Rudolfinu.`,
     zh: `维也纳对《费加罗的婚礼》反应平平，1787年1月的布拉格却为它疯狂。莫扎特高兴地写信说，这里“除了费加罗，什么都不演、不唱、不吹口哨”。布拉格随后委托他写一部新歌剧，1787年10月《唐璜》在城邦剧院首演，莫扎特是在杜谢克夫妇的贝特拉姆卡别墅里写完它的。“我的布拉格人懂我”这句话布拉格人一直记着，虽然谁也没在他的信里找到过它。
 
+贝多芬也很受欢迎。1796年，二十五岁的他住在小城的金独角兽旅馆，写信告诉弟弟，他的艺术为他赢得了朋友和尊敬。
+
 一百年后，布拉格有了自己的作曲家：斯美塔那，他的《伏尔塔瓦河》每个捷克人都能哼上两句；还有德沃夏克，1896年鲁道夫音乐厅的第一场音乐会就是他指挥的。`,
     de: `Wien nahm „Die Hochzeit des Figaro“ höflich auf; Prag war im Januar 1787 ganz verrückt danach. „Hier wird nichts gespielt, geblasen, gesungen und gepfiffen als Figaro“, schrieb Mozart vergnügt nach Hause. Prag bestellte daraufhin eine eigene Oper, und im Oktober 1787 wurde „Don Giovanni“ im Ständetheater uraufgeführt. Mozart vollendete ihn in der Villa der Dušeks, der Bertramka. „Meine Prager verstehen mich“ ist der Satz, den die Stadt im Gedächtnis behalten hat, auch wenn ihn niemand in seinen Briefen gefunden hat.
+
+Auch Beethoven war willkommen. 1796, mit fünfundzwanzig, wohnte er auf der Kleinseite im Goldenen Einhorn und schrieb seinem Bruder, seine Kunst erwerbe ihm Freunde und Achtung.
 
 Ein Jahrhundert später hatte Prag eigene Komponisten: Smetana, dessen Moldau jeder Tscheche summen kann, und Dvořák, der 1896 das erste Konzert im Rudolfinum dirigierte.`,
   },

@@ -48853,6 +48853,49 @@ Die Straße über die Mauer ist öffentlich, und man kann sie das ganze Jahr üb
 🎁 Bonus: Der königliche Name ist Jahrhunderte älter als die Talsperre. Die Wälder am linken Ufer sind der Rest des tiefen Urwalds, der einst die Grenze des Königreichs schützte, und man nannte sie den Königreichwald. Die Talsperre übernahm den Namen und tat dann alles, um auch danach auszusehen.`,
     },
   },
+  {
+    // 2026-12-23, user's coordinates. Main source: Elleder, Tydlitát, Kourková, "Dva pražské limnigrafy", Meteorologické zprávy 77 (2024), chmi.cz (project February 1907, house up July 1908,
+    // Frič brothers' delays, twisted hands 1910, instruments running 21 January 1911, Branald's memories, automatic station since 1 March 2006); kudyznudy.cz (repair 2003, black hand). Architect uncertain, left out.
+    name: 'Výtoň River Gauge',
+    slug: 'limnigraf-na-vytoni',
+    localizedNames: { cz: 'Limnigraf na Výtoni', zh: '维托尼水位钟', de: 'Pegeluhr am Výtoň' },
+    labels: ['municipal', 'art-nouveau', 'hidden-gem'],
+    district: 'Praha 2',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.06819016676428, lng: 14.414657708567976 },
+    rarity: 'rare',
+    wikipediaUrl: '',
+    description: {
+      en: `People waiting for the tram here glance at the pretty little pavilion on the embankment to check the time, and some of them get a shock. It has two dials on every side, one above the other. The upper one is a clock. The lower one tells you how high the river is, and it has never cared whether you are late.
+
+It is a river gauge. Water from the Vltava runs through a channel into a shaft under the house, where a float rises and falls with the river and used to turn the hands above. The city designed it in 1907 as part of the new embankment, after the flood of 1890 had shown how poorly Prague was watching its own river. Towns along the Rhine already had such water clocks for their boatmen. The sandstone house was standing by the summer of 1908, but the instruments were another matter. The Frič brothers' firm kept asking for more time, explaining that nothing like this had been made in the country before. The city sent reminders and threats, and everything was finally running in January 1911.
+
+It was worth the wait. Behind the big window facing the street, passers-by could watch a pen draw the level of the river on a slowly turning drum, and beside it stood thermometers, a barometer and a hygrometer, all free of charge. The writer Adolf Branald remembered crowding round it as a boy in the 1920s while the water was rising and the violet pen trembled. By the 1960s the drum had stopped and the window was thick with dust. The house was repaired in 2003, and since 2006 an automatic station inside has been sending the river level to the weather service every ten minutes.
+
+🎁 Bonus: look right to the top. On the copper dome sits a crown, and above it a weathervane in the shape of a dog's head, still showing where the wind comes from. It was out of reach, which was lucky. In 1910, before the instruments were even running, vandals had already twisted the hands of the water dial.`,
+      cz: `Kdo tu čeká na tramvaj, mrkne na hezký domeček na nábřeží, kolik je hodin, a občas se lekne. Na každé straně má totiž dva ciferníky nad sebou. Horní jsou hodiny. Dolní ukazuje, jak vysoko je řeka, a jestli jdete pozdě, ho nikdy nezajímalo.
+
+Je to limnigraf, tedy vodočet, který si stav řeky sám zapisuje. Voda z Vltavy teče kanálem do šachty pod domkem, kde s řekou stoupá a klesá plovák, a ten kdysi otáčel ručičkami nahoře. Město ho navrhlo roku 1907 jako součást nového nábřeží, protože povodeň z roku 1890 ukázala, jak špatně Praha svou řeku hlídá. Města na Rýně už tehdy takové vodní hodiny pro lodníky měla. Pískovcový domek stál v létě 1908, s přístroji to ale bylo horší. Firma bratří Fričů žádala o další a další odklad s tím, že nic takového se u nás ještě nevyrábělo. Město urgovalo a hrozilo a v lednu 1911 bylo konečně všechno v chodu.
+
+Čekání se vyplatilo. Za velkým oknem do ulice mohli kolemjdoucí sledovat, jak pero kreslí výšku hladiny na pomalu se otáčející válec, a vedle visely teploměry, tlakoměr a vlhkoměr, všechno zadarmo. Spisovatel Adolf Branald vzpomínal, jak se tu ve 20. letech jako kluci tlačili, když voda stoupala a fialově píšící hrot se třásl. V 60. letech už válec stál a okno bylo zaprášené. Domek se opravil v roce 2003 a od roku 2006 z něj automatická stanice posílá stav řeky hydrometeorologům každých deset minut.
+
+🎁 Bonus: podívejte se až úplně nahoru. Na měděné kopuli sedí koruna a nad ní korouhvička ve tvaru psí hlavy, která dodnes ukazuje, odkud vane vítr. Naštěstí na ni nikdo nedosáhl. V roce 1910, kdy přístroje ještě ani neběžely, už totiž vandalové stihli zkroutit ručičky vodního ciferníku.`,
+      zh: `在这里等电车的人，常会瞄一眼河堤上那座漂亮的小亭子，看看几点了，有时会吓一跳。它每一面都有上下两个表盘。上面那个是钟，下面那个告诉你河水有多高。至于你会不会迟到，它从来不关心。
+
+这是一座水位站。伏尔塔瓦河的水顺着暗渠流进亭子底下的竖井，井里的浮筒随河水起落，当年就靠它带动上面的指针。1890年的大洪水让人看清，布拉格对自己的河看得有多马虎。1907年，市政府修新河堤时，便把它一起设计了进去。那时莱茵河边的城市已经有了这种给船工看的“水钟”。1908年夏天，砂岩小亭子盖好了，仪器却迟迟不到。承包的弗里奇兄弟公司一再请求宽限，理由是国内从来没人造过这种东西。市政府又是催又是吓唬，到1911年1月，全套仪器才总算运转起来。
+
+这一等倒也值得。隔着临街的大玻璃窗，路人能看着一支笔在缓缓转动的圆筒上画出河水的涨落，旁边还摆着温度计、气压计和湿度计，全都免费看。作家阿道夫·布拉纳尔德回忆说，1920年代他还是个孩子，一涨水，大家就围在窗前，看那支写紫色字的笔尖抖个不停。到了1960年代，圆筒已经不转，窗上积满了灰。2003年，亭子修缮一新。2006年起，里面的自动测站每十分钟就向水文气象部门报一次水位。
+
+🎁 彩蛋：抬头看最顶上。铜穹顶上有一顶王冠，王冠上面是一个狗头形状的风向标，到今天还在告诉你风从哪边来。幸好没人够得着它。1910年，仪器还没正式运转，水位表盘的指针就已经被人拧弯了。`,
+      de: `Wer hier auf die Straßenbahn wartet, schaut gern auf den hübschen kleinen Pavillon am Kai, um zu sehen, wie spät es ist, und erschrickt manchmal. Auf jeder Seite hat er nämlich zwei Zifferblätter übereinander. Das obere ist eine Uhr. Das untere zeigt, wie hoch der Fluss steht, und ob jemand zu spät kommt, war ihm schon immer egal.
+
+Es ist eine Pegelstation. Wasser aus der Moldau fließt durch einen Kanal in einen Schacht unter dem Häuschen, wo ein Schwimmer mit dem Fluss steigt und sinkt und früher oben die Zeiger bewegte. Die Stadt entwarf den Bau 1907 als Teil des neuen Kais, denn das Hochwasser von 1890 hatte gezeigt, wie schlecht Prag seinen eigenen Fluss im Auge behielt. Städte am Rhein hatten solche Pegeluhren für ihre Schiffer schon. Im Sommer 1908 stand das Sandsteinhäuschen, nur mit den Instrumenten haperte es. Die Firma der Brüder Frič bat immer wieder um Aufschub, weil so etwas im Land noch nie gebaut worden sei. Die Stadt mahnte und drohte, und im Januar 1911 lief endlich alles.
+
+Das Warten hatte sich gelohnt. Hinter dem großen Fenster zur Straße konnten Passanten zusehen, wie ein Stift den Wasserstand auf eine langsam rotierende Trommel zeichnete, und daneben hingen Thermometer, Barometer und Hygrometer, alles kostenlos. Der Schriftsteller Adolf Branald erinnerte sich, wie sie sich in den 1920er-Jahren als Jungen davor drängten, wenn das Wasser stieg und die violett schreibende Spitze zitterte. In den 1960er-Jahren stand die Trommel still, und das Fenster war verstaubt. 2003 wurde das Häuschen repariert, und seit 2006 meldet eine automatische Station darin den Wasserstand alle zehn Minuten an den Wetterdienst.
+
+🎁 Bonus: Schauen Sie ganz nach oben. Auf der Kupferkuppel sitzt eine Krone und darüber eine Wetterfahne in Form eines Hundekopfs, die bis heute zeigt, woher der Wind weht. Zum Glück kam niemand an sie heran. Schon 1910, als die Instrumente noch gar nicht liefen, hatten Vandalen nämlich die Zeiger der Pegeluhr verbogen.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

@@ -12,6 +12,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | Era status, structural decisions, write-back reminders | `docs/history-era-notes.md` |
 | `/history` frontend (book view, paged view, axis, progress, performance) | `docs/history-frontend.md` |
 | Illustration prompts (template, frame, style rules, character designs) | `docs/illustrations.md` |
+| Location card covers: prompt for turning a photo into a cover | `docs/cover-prompt.md` |
 | Achievements (design, tiers, stories, implementation) | `docs/achievements.md`, icons `docs/achievement-icons.md` |
 | Card packs | `docs/card-packs.md` |
 | Area guides | `docs/area-guides.md`, missing places `docs/missing-landmarks.md` |

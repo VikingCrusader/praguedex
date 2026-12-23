@@ -45097,6 +45097,534 @@ export const historyEvents = [
       ]
     }
   },
+  // Sources: V. Kessler, WBHR XIII/2023/1 (lodgings, Narbonne and the police informer, Metternich's letter of 26 July, Stvanice, Wallenstein Palace); Metternich's memoirs I (hat, marriage, signal
+  // fires, courier of 12 August with the French full powers; German original checked); Gentz to Pilat, 16 July 1813 ("er sei bloss ein Reisender"); Rahel Levin's Prague letters (the wounded).
+  // Kessler also puts Caulaincourt in Schonborn Palace, so only Metternich's stay there is told. "Furstenberg's house" is not today's palace in Valdstejnska (Furstenberg only from 1822).
+  {
+    "slug": "the-congress-that-never-met-1813",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1813.6,
+    "year": {
+      "en": "1813",
+      "cz": "1813",
+      "zh": "1813年",
+      "de": "1813"
+    },
+    "title": {
+      "en": "The Congress That Never Met",
+      "cz": "Kongres, který se nesešel",
+      "zh": "没开成的和会",
+      "de": "Der Kongress, der nie tagte"
+    },
+    "hookLine": {
+      "en": "In the summer of 1813 Prague hosted a peace congress. The envoys came, the palaces were ready, the balls began. Only the meeting never did.",
+      "cz": "V létě 1813 hostila Praha mírový kongres. Vyslanci přijeli, paláce byly připravené, začaly plesy. Jen samotné jednání nikdy nezačalo.",
+      "zh": "1813年夏天，布拉格要开一场和会。使节到了，宫殿腾好了，舞会也办起来了，就是会一直没开。",
+      "de": "Im Sommer 1813 war Prag Gastgeber eines Friedenskongresses. Die Gesandten kamen, die Palais standen bereit, die Bälle begannen. Nur die Sitzung begann nie."
+    },
+    "summary": {
+      "en": "Napoleon had counted on the tsar asking for peace once Moscow was taken. But when he rode in, almost everyone had left. That same night fires broke out all over the city, and in a few days most of it was gone. Napoleon had no reason to burn down his own winter quarters. It was most likely the Russians themselves: before the governor of Moscow left, he had the fire engines taken away. Later he denied everything.\n\nThe tsar never answered. After five weeks of waiting Napoleon had to turn back with winter coming on, hungry, freezing and chased all the way. [[b]]More than six hundred thousand men had set out. About a hundred thousand came home.[[/b]]\n\nPrussia promptly changed sides and joined the Russians. In the spring of 1813 Napoleon scraped together a new army and won two battles in a row. Then both sides ran out of breath and agreed on a truce.\n\nNow all Europe was waiting for Emperor Francis. What he had to say was this: [[b]]he was on nobody's side, he was only here to make peace.[[/b]]\n\nThe peacemaking fell to his foreign minister, Metternich. At the end of June he went to see Napoleon in Dresden, and they talked until it was dark. By Metternich's own account, Napoleon flew into a rage and threw his hat into a corner. Nobody picked it up for him. He paced the room twice and picked it up himself. Then he came to [[link:napoleons-father-in-law-1812]]that marriage[[/link]]:\n\n[[quote:0]]\n\nHe did agree to one thing: the truce would last until 10 August, and a peace congress would meet in Prague.\n\nPalaces in the Lesser Town were made ready for the envoys, and Metternich moved into Schönborn Palace. Extra guards stood at the gates, and nobody got in without a permit. By 12 July the Russians and the Prussians were in town. [[b]]Only the French were missing.[[/b]]\n\nThere was in fact one Frenchman. Count Narbonne had arrived with thirty-four attendants, put up at an inn, and told everyone he was only a traveller. Nearly every day he went to the bookshops and bought books and maps. He also hired a few locals to find things out for him. [[b]]The one he trusted had been sent by the police.[[/b]] When he was finally named a delegate, he was given no instructions. Metternich wrote to his wife:\n\n[[quote:1]]\n\nNapoleon's chief negotiator arrived on 28 July, sixteen days late. That same day Metternich asked his writer to draft the declaration of war. Besides, the Russians and Prussians would not sit at one table with the French, so everything had to go through Metternich. [[b]]In all those weeks the peace congress did not hold a single meeting.[[/b]]\n\nNobody was really in a hurry. Napoleon needed time to find horses, the Russians and Prussians to catch their breath, and Metternich to show Francis that his son-in-law did not want peace. The rest was balls and visits. [[b]]The innkeepers of Prague were probably the only ones who hoped it would go on for ever.[[/b]]\n\nThe emperor himself stayed out of town, at Brandýs, and waited for news.\n\n10 August was the last day. In the evening Metternich took a long walk on Štvanice, an island where people still paid to watch dogs set on bears. Then he went to Wallenstein Palace and waited with the others for midnight. [[b]]Nothing came from Napoleon.[[/b]]\n\n[[quote:2]]\n\nWhose side the father-in-law was on could now be seen for miles.\n\nOn the morning of the 12th a courier from Dresden arrived at last. He was bringing the French delegates [[b]]their authority to negotiate.[[/b]]\n\nA few days later the tsar and the king of Prussia came to Prague to join Francis. People lined the streets to look, above all at the tsar's Cossacks. [[b]]Two weeks after that, cart after cart came in from the north. They were full of wounded men.[[/b]]",
+      "cz": "Napoleon počítal s tím, že až bude mít Moskvu, car požádá o mír. Jenže když do ní vjel, byli skoro všichni pryč. Ještě té noci začalo na mnoha místech hořet a za pár dní byla většina města v popelu. Napoleon neměl důvod zapálit si vlastní zimní ubytování. Nejspíš to udělali sami Rusové: moskevský gubernátor dal před odchodem odvézt hasičské stříkačky. Později všechno popřel.\n\nCar se neozval. Po pěti týdnech čekání se Napoleon musel s blížící se zimou obrátit zpátky, hladový, promrzlý a celou cestu pronásledovaný. [[b]]Vyrazilo přes šest set tisíc mužů. Domů se jich vrátilo asi sto tisíc.[[/b]]\n\nPrusko hned změnilo stranu a přidalo se k Rusům. Na jaře 1813 dal Napoleon dohromady novou armádu a vyhrál dvě bitvy za sebou. Pak oběma stranám došel dech a domluvily si příměří.\n\nCelá Evropa teď čekala na císaře Františka. Vzkázal zhruba tohle: [[b]]nestraní nikomu, chce je jen usmířit.[[/b]]\n\nUsmiřování připadlo ministru zahraničí Metternichovi. Koncem června jel do Drážďan za Napoleonem a mluvili spolu až do tmy. Podle Metternichova vlastního líčení se Napoleon rozzuřil a mrštil kloboukem do kouta. Nikdo mu ho nezvedl. Dvakrát přešel pokoj a zvedl si ho sám. Pak přišla řeč na [[link:napoleons-father-in-law-1812]]onu svatbu[[/link]]:\n\n[[quote:0]]\n\nV jednom přece jen ustoupil: příměří potrvá do 10. srpna a v Praze se sejde mírový kongres.\n\nPro vyslance se připravily paláce na Malé Straně a Metternich se nastěhoval do Schönbornského. U bran přibyly stráže a bez povolení se do města nikdo nedostal. Dvanáctého července už tu byli Rusové i Prusové. [[b]]Chyběli jen Francouzi.[[/b]]\n\nJeden Francouz tu vlastně byl. Hrabě Narbonne přijel s čtyřiatřiceti lidmi, ubytoval se v hostinci a každému tvrdil, že je jen cestovatel. Skoro denně chodil po knihkupcích a kupoval knihy a mapy. Najal si taky pár místních, aby mu zjišťovali novinky. [[b]]Toho, komu věřil nejvíc, k němu poslala policie.[[/b]] Když ho konečně jmenovali vyjednavačem, nedostal žádné pokyny. Metternich napsal manželce:\n\n[[quote:1]]\n\nHlavní Napoleonův vyjednavač přijel až 28. července, o šestnáct dní později. Téhož dne si Metternich u svého pisatele objednal vyhlášení války. Rusové a Prusové navíc nechtěli sedět s Francouzi u jednoho stolu, takže všechno muselo jít přes Metternicha. [[b]]Za celé ty týdny se mírový kongres nesešel ani jednou.[[/b]]\n\nVlastně nikdo nespěchal. Napoleon potřeboval čas, aby sehnal koně, Rusové a Prusové, aby popadli dech, a Metternich, aby František pochopil, že jeho zeť mír nechce. Jinak se tančilo a chodilo na návštěvy. [[b]]Aby to trvalo věčně, si přáli snad jen pražští hostinští.[[/b]]\n\nSám císař zůstal za městem, v Brandýse, a čekal na zprávy.\n\nDesátý srpen byl poslední den. Večer se Metternich dlouho procházel po Štvanici, po ostrově, kde se tehdy ještě platilo za podívanou, jak psi štvou medvědy. Pak šel do Valdštejnského paláce a čekal s ostatními na půlnoc. [[b]]Od Napoleona nepřišlo nic.[[/b]]\n\n[[quote:2]]\n\nNa čí straně je tchán, bylo teď vidět na míle daleko.\n\nRáno 12. srpna konečně dorazil kurýr z Drážďan. Francouzským vyslancům vezl [[b]]plnou moc k vyjednávání.[[/b]]\n\nZa pár dní přijeli do Prahy car a pruský král, aby se spojili s Františkem. Lidé stáli podél ulic a nejvíc je zajímali carovi kozáci. [[b]]O dva týdny později přijížděl od severu vůz za vozem. Byly plné raněných.[[/b]]",
+      "zh": "拿破仑原以为，占了莫斯科，沙皇就会来求和。可他进城时，人几乎走光了。当天夜里，城里到处起火，几天就烧掉了大半座城。拿破仑没道理烧掉自己过冬的房子，放火的多半是俄国人自己：莫斯科总督撤走之前，先让人把救火车都弄走了。后来他死活不认账。\n\n沙皇始终没有回信。拿破仑干等了五个星期，只好在入冬时往回走，一路挨饿、受冻、被人追着打。[[b]]六十多万人出发，回来的大约只有十万。[[/b]]\n\n普鲁士马上换了边，跟俄国人一起打他。1813年春天，拿破仑又凑出一支大军，连赢两仗。接着两边都喘不上气了，先停火。\n\n这下，全欧洲都在等弗朗茨皇帝开口。他的意思是：[[b]]我谁也不帮，我是来劝架的。[[/b]]\n\n劝架的活儿交给了外交大臣梅特涅。6月底，他去德累斯顿见拿破仑，一直谈到天黑。据梅特涅自己说，拿破仑大发脾气，把帽子扔到了墙角。没人替他捡，他来回走了两圈，自己捡了起来。然后，他说到了[[link:napoleons-father-in-law-1812]]那桩婚事[[/link]]：\n\n[[quote:0]]\n\n不过有一件事他答应了：停火到8月10日，各方来布拉格开和会。\n\n小城的宫殿腾出来给使节住，梅特涅搬进了舍恩博恩宫。城门加了岗，没有许可谁也别想进。到7月12日，俄国人和普鲁士人都来了，[[b]]就缺法国人。[[/b]]\n\n其实城里有一个法国人。纳博讷伯爵带着三十四个随从住进旅馆，逢人就说自己只是来旅行的。他差不多天天逛书店，买书，买地图，还雇了几个本地人替他打听消息。[[b]]他最信任的那个，是警察派去的。[[/b]]后来他总算当上了代表，却没有接到任何指示。梅特涅写信告诉妻子：\n\n[[quote:1]]\n\n拿破仑的首席代表7月28日才到，晚了十六天。就在同一天，梅特涅吩咐手下起草宣战书。再说，俄国人和普鲁士人也不肯跟法国人坐一张桌子，有话都得由梅特涅转。[[b]]几个星期下来，这场和会一次会也没开过。[[/b]]\n\n其实谁都不急。拿破仑要时间找马，俄国人和普鲁士人要时间歇口气，梅特涅要让弗朗茨看清楚：女婿并不想讲和。剩下的时间，大家跳舞、串门。[[b]]盼着和会永远开下去的，大概只有布拉格的旅馆老板。[[/b]]\n\n皇帝自己没进城，待在城外的布兰迪斯城堡里等消息。\n\n8月10日是最后一天。晚上，梅特涅在施特万尼采岛上散了很久的步，那时候岛上还在卖票看狗斗熊。然后他去了华伦斯坦宫，和大家一起等午夜。[[b]]拿破仑那边，什么也没来。[[/b]]\n\n[[quote:2]]\n\n岳父站在哪边，这下几十里外都看得见了。\n\n12日早上，德累斯顿的信使终于到了。他给法国代表送来的，是[[b]]谈判授权书。[[/b]]\n\n几天后，沙皇和普鲁士国王来布拉格跟弗朗茨会合。大家挤在街边看热闹，最爱看的是沙皇的哥萨克。[[b]]又过了半个月，从北边进城的，是一车接一车的伤兵。[[/b]]",
+      "de": "Napoleon hatte damit gerechnet, dass der Zar um Frieden bitten würde, sobald Moskau erobert war. Doch als er einritt, waren fast alle fort. Noch in derselben Nacht brach überall Feuer aus, und nach wenigen Tagen lag der größte Teil der Stadt in Asche. Napoleon hatte keinen Grund, sein eigenes Winterquartier anzuzünden. Wahrscheinlich waren es die Russen selbst: Der Gouverneur von Moskau hatte vor seinem Abzug die Feuerspritzen wegschaffen lassen. Später stritt er alles ab.\n\nDer Zar antwortete nicht. Nach fünf Wochen Warten musste Napoleon vor dem Winter umkehren, hungrig, frierend und den ganzen Weg gejagt. [[b]]Mehr als sechshunderttausend Mann waren aufgebrochen. Etwa hunderttausend kamen zurück.[[/b]]\n\nPreußen wechselte sofort die Seite und schloss sich den Russen an. Im Frühjahr 1813 brachte Napoleon eine neue Armee zusammen und gewann zwei Schlachten hintereinander. Dann ging beiden Seiten die Luft aus, und man einigte sich auf einen Waffenstillstand.\n\nNun wartete ganz Europa auf Kaiser Franz. Er ließ ungefähr dies wissen: [[b]]Er sei auf niemandes Seite, er wolle nur Frieden stiften.[[/b]]\n\nDas Friedenstiften übernahm sein Außenminister Metternich. Ende Juni fuhr er zu Napoleon nach Dresden, und sie redeten, bis es dunkel war. Wie Metternich selbst berichtet, geriet Napoleon in Wut und warf seinen Hut in die Ecke. Niemand hob ihn auf. Er ging zweimal durchs Zimmer und hob ihn selbst auf. Dann kam er auf [[link:napoleons-father-in-law-1812]]jene Heirat[[/link]] zu sprechen:\n\n[[quote:0]]\n\nIn einem Punkt gab er nach: Der Waffenstillstand sollte bis zum 10. August dauern und in Prag ein Friedenskongress zusammentreten.\n\nAuf der Kleinseite wurden Palais für die Gesandten hergerichtet, und Metternich zog ins Palais Schönborn. An den Toren standen mehr Wachen, und ohne Erlaubnis kam niemand hinein. Am 12. Juli waren die Russen und die Preußen da. [[b]]Es fehlten nur die Franzosen.[[/b]]\n\nEinen Franzosen gab es allerdings schon. Graf Narbonne war mit vierunddreißig Begleitern gekommen, im Gasthof abgestiegen und erzählte jedem, er sei bloß ein Reisender. Fast täglich ging er in die Buchläden und kaufte Bücher und Karten. Außerdem stellte er ein paar Einheimische an, die sich für ihn umhören sollten. [[b]]Den, dem er am meisten vertraute, hatte die Polizei geschickt.[[/b]] Als man ihn endlich zum Unterhändler ernannte, bekam er keine Anweisungen. Metternich schrieb seiner Frau:\n\n[[quote:1]]\n\nNapoleons erster Unterhändler traf am 28. Juli ein, sechzehn Tage zu spät. Am selben Tag ließ Metternich seinen Schreiber die Kriegserklärung entwerfen. Außerdem wollten Russen und Preußen nicht mit den Franzosen an einem Tisch sitzen, also musste alles über Metternich laufen. [[b]]In all den Wochen hielt der Friedenskongress keine einzige Sitzung ab.[[/b]]\n\nEilig hatte es eigentlich niemand. Napoleon brauchte Zeit, um Pferde aufzutreiben, Russen und Preußen, um zu verschnaufen, und Metternich, um Franz zu zeigen, dass sein Schwiegersohn keinen Frieden wollte. Ansonsten gab es Bälle und Besuche. [[b]]Dass es ewig so weitergehen möge, hofften wohl nur die Prager Gastwirte.[[/b]]\n\nDer Kaiser selbst blieb vor der Stadt, in Brandeis, und wartete auf Nachricht.\n\nDer 10. August war der letzte Tag. Am Abend ging Metternich lange auf der Hetzinsel spazieren, wo man damals noch Eintritt zahlte, um Hunde auf Bären losgehen zu sehen. Dann begab er sich ins Palais Wallenstein und wartete mit den anderen auf Mitternacht. [[b]]Von Napoleon kam nichts.[[/b]]\n\n[[quote:2]]\n\nAuf wessen Seite der Schwiegervater stand, war jetzt meilenweit zu sehen.\n\nAm Morgen des 12. August traf endlich ein Kurier aus Dresden ein. Er brachte den französischen Gesandten [[b]]die Vollmacht zum Verhandeln.[[/b]]\n\nEin paar Tage später kamen der Zar und der König von Preußen nach Prag und trafen sich mit Franz. Die Leute säumten die Straßen, und am meisten bestaunten sie die Kosaken des Zaren. [[b]]Zwei Wochen darauf kam aus dem Norden Wagen um Wagen in die Stadt. Sie waren voller Verwundeter.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "So I have done a very stupid thing in marrying an Archduchess of Austria.",
+          "cz": "Udělal jsem tedy pořádnou hloupost, že jsem si vzal rakouskou arcivévodkyni.",
+          "zh": "这么说，我娶一位奥地利女大公，真是干了件大蠢事。",
+          "de": "So habe ich denn einen recht dummen Streich gemacht, eine Erzherzogin von Österreich zu heiraten."
+        },
+        "attribution": {
+          "en": "Napoleon to Metternich, Dresden, 26 June 1813, in Metternich's memoirs",
+          "cz": "Napoleon Metternichovi, Drážďany, 26. června 1813, podle Metternichových pamětí",
+          "zh": "拿破仑对梅特涅说，德累斯顿，1813年6月26日，见梅特涅回忆录",
+          "de": "Napoleon zu Metternich, Dresden, 26. Juni 1813, in Metternichs Memoiren"
+        }
+      },
+      {
+        "text": {
+          "en": "Narbonne is running around the city like a poisoned rat, with huge calling cards that say Count of Narbonne, Representative to the Congress. But he has no instructions, so it is as if he were not here.",
+          "cz": "Narbonne pobíhá po městě jako otrávená krysa s obrovskými vizitkami, na kterých stojí Hrabě Narbonne, zástupce na kongresu. Pokyny ale nemá žádné, takže jako by tu nebyl.",
+          "zh": "纳博讷像只吃了毒药的老鼠，在城里到处乱窜，手里拿着好大的名片，上面写着“和会代表纳博讷伯爵”。可他没有接到任何指示，来了也等于没来。",
+          "de": "Narbonne läuft in der Stadt herum wie eine vergiftete Ratte, mit riesigen Visitenkarten, auf denen steht: Graf von Narbonne, Vertreter beim Kongress. Aber er hat keine Anweisungen, also ist es, als wäre er gar nicht da."
+        },
+        "attribution": {
+          "en": "Metternich to his wife Eleonore, 26 July 1813",
+          "cz": "Metternich manželce Eleonoře, 26. července 1813",
+          "zh": "梅特涅写给妻子埃莱奥诺蕾，1813年7月26日",
+          "de": "Metternich an seine Frau Eleonore, 26. Juli 1813"
+        }
+      },
+      {
+        "text": {
+          "en": "These documents I sent off on the stroke of midnight, between 10 and 11 August. Then I had the signal fires lit that had been standing ready from Prague to the Silesian border.",
+          "cz": "Tyto listiny jsem odeslal s úderem půlnoci z 10. na 11. srpna. Pak jsem dal zapálit signální ohně, které byly připravené od Prahy až ke slezské hranici.",
+          "zh": "8月10日夜里，午夜的钟声一响，我把这些文件发了出去。然后我叫人点起烽火，它们早就备好了，从布拉格一直排到西里西亚边境。",
+          "de": "Diese Akten ließ ich mit dem Schlage der Mitternachtsstunde vom 10. auf den 11. August vom Stapel laufen, dann die von Prag bis an die schlesische Grenze in Bereitschaft gehaltenen Feuersignale anzünden."
+        },
+        "attribution": {
+          "en": "Metternich on the declaration of war, in his memoirs",
+          "cz": "Metternich o vyhlášení války, z jeho pamětí",
+          "zh": "梅特涅谈宣战那一夜，见其回忆录",
+          "de": "Metternich über die Kriegserklärung, in seinen Memoiren"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "schnborn-palace-embassy-of-the-us-1782396405461",
+        "relation": {
+          "en": "Metternich lived here during the congress",
+          "cz": "Tady během kongresu bydlel Metternich",
+          "zh": "和会期间，梅特涅就住在这里",
+          "de": "Hier wohnte Metternich während des Kongresses"
+        }
+      },
+      {
+        "slug": "zamek-brandys-nad-labem",
+        "relation": {
+          "en": "Emperor Francis stayed here and waited for news from the congress",
+          "cz": "Tady pobýval císař František a čekal na zprávy z kongresu",
+          "zh": "弗朗茨皇帝没进城，待在这里等和会的消息",
+          "de": "Hier hielt sich Kaiser Franz auf und wartete auf Nachricht vom Kongress"
+        }
+      },
+      {
+        "slug": "stvanice",
+        "relation": {
+          "en": "Metternich took a long walk here on the last evening of the congress",
+          "cz": "Tady se Metternich poslední večer kongresu dlouho procházel",
+          "zh": "和会最后一晚，梅特涅在这里散了很久的步",
+          "de": "Hier ging Metternich am letzten Abend des Kongresses lange spazieren"
+        }
+      },
+      {
+        "slug": "wallenstein-palace",
+        "relation": {
+          "en": "Metternich and his guests waited here for midnight on 10 August",
+          "cz": "Tady Metternich a jeho společnost čekali 10. srpna na půlnoc",
+          "zh": "8月10日晚上，梅特涅和客人们在这里等到午夜",
+          "de": "Hier warteten Metternich und seine Gäste am 10. August auf Mitternacht"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-congress-that-never-met-1813.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 10 August 1813, just before midnight. Metternich offers an olive branch in front and hides a torch behind his back. The Russian looks at his watch, the Prussian yawns, and the French flag has arrived without the French. Count Narbonne is only a traveller, and the man behind the column is only taking notes. We have squeezed several weeks into one evening, and the innkeeper with the money bag is our invention.",
+        "cz": "Praha, 10. srpna 1813, těsně před půlnocí. Metternich vepředu nabízí olivovou ratolest a za zády schovává pochodeň. Rus hledí na hodinky, Prus zívá a francouzská vlajka dorazila bez Francouzů. Hrabě Narbonne je jen cestovatel a muž za sloupem si jen dělá poznámky. Několik týdnů jsme vtěsnali do jednoho večera a hostinského s měšcem jsme si vymysleli.",
+        "zh": "1813年8月10日，快到午夜，布拉格。梅特涅身前递着橄榄枝，背后藏着火把。俄国人在看表，普鲁士人在打哈欠，法国的旗到了，人没到。纳博讷伯爵说他只是来旅行的，柱子后面那位只是在记笔记。我们把几个星期的事挤进了一个晚上，抱着钱袋的旅馆老板是我们编的。",
+        "de": "Prag, 10. August 1813, kurz vor Mitternacht. Vorn bietet Metternich einen Ölzweig an, hinter dem Rücken versteckt er eine Fackel. Der Russe schaut auf die Uhr, der Preuße gähnt, und die französische Fahne ist ohne die Franzosen gekommen. Graf Narbonne ist bloß ein Reisender, und der Mann hinter der Säule macht sich bloß Notizen. Wir haben mehrere Wochen in einen Abend gepresst, und den Wirt mit dem Geldbeutel haben wir erfunden."
+      }
+    ],
+    "wikipediaUrl": "https://de.wikipedia.org/wiki/Friedenskongress_von_Prag",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1813",
+          "description": {
+            "en": "Vojtěch Kessler on the Prague peace congress, \"an event full of paradoxes\" (PDF)",
+            "cz": "Vojtěch Kessler o pražském mírovém kongresu, „události plné paradoxů“ (PDF, anglicky)",
+            "zh": "沃伊捷赫·凯斯勒谈布拉格和会：“一场充满悖论的事件”（PDF，英语）",
+            "de": "Vojtěch Kessler über den Prager Friedenskongress, „ein Ereignis voller Paradoxe“ (PDF, englisch)"
+          },
+          "url": "https://dspace5.zcu.cz/bitstream/11025/54719/1/WBHR_2023_1-5-26.pdf"
+        },
+        {
+          "label": "1813",
+          "description": {
+            "en": "The talk in Dresden, the hat and the signal fires, in Metternich's Memoirs",
+            "cz": "Rozhovor v Drážďanech, klobouk a signální ohně v Metternichových pamětech (anglicky)",
+            "zh": "德累斯顿的谈话、帽子和烽火，见梅特涅回忆录（英语）",
+            "de": "Das Gespräch in Dresden, der Hut und die Signalfeuer in Metternichs Memoiren (englisch)"
+          },
+          "url": "https://archive.org/details/memoirsprinceme00mettgoog"
+        }
+      ]
+    }
+  },
+  // Sources: Rahel. Ein Buch des Andenkens (DTA text checked: 2 and 16 Sept, 4 and 12 Oct 1813; "Weisemutter" = midwife, Grimm); Gentz to Pilat, 31 Aug and 20-22 Oct 1813;
+  // Kolzakov's memoir (stones in Prague, one witness only); ucebnice.muzeumusti.cz and CT24 on Chlumec (the dinner in Prague is Z. Munzar); V. Czumalo and primaplana.cz on the
+  // Karlin cemetery (3,486 dead 27 Sept to 2 Dec, the diggers); Archaia excavation 2022. About 30,000 = Bodart, 17,000 French and 12,000 allied, killed, wounded and captured.
+  {
+    "slug": "eleven-thousand-in-the-rain-1813",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1813.7,
+    "year": {
+      "en": "1813–1814",
+      "cz": "1813–1814",
+      "zh": "1813–1814年",
+      "de": "1813–1814"
+    },
+    "title": {
+      "en": "Eleven Thousand in the Rain",
+      "cz": "Jedenáct tisíc v dešti",
+      "zh": "雨里的一万一千人",
+      "de": "Elftausend im Regen"
+    },
+    "hookLine": {
+      "en": "In September 1813 the war arrived in Prague on farm carts. The hospitals had no room, so the people of Prague came out into the street.",
+      "cz": "V září 1813 přijela válka do Prahy na selských vozech. V nemocnicích nebylo místo, a tak vyšli na ulici Pražané.",
+      "zh": "1813年9月，战争坐着马车进了布拉格。医院装不下，布拉格人就走上了街。",
+      "de": "Im September 1813 kam der Krieg auf Bauernwagen nach Prag. In den Spitälern war kein Platz, also gingen die Prager auf die Straße."
+    },
+    "summary": {
+      "en": "The wounded came from the mountains in the north. At the end of August the coalition against Napoleon attacked Dresden, and for the first time since the wedding, father-in-law and son-in-law were at war. The son-in-law defended the city himself, and won. The allies retreated to Bohemia over the mountains, in pouring rain, on roads that had turned to mud.\n\nNapoleon sent General Vandamme with more than thirty thousand men to cut them off. If he blocked the passes, the allied army was finished, and the road to Prague was open. [[b]]He is said to have counted on his officers having dinner there.[[/b]]\n\nOn 29 August, near Chlumec, he ran into a Russian force less than half the size of his own. The Russians held out all day, and their general lost an arm. Help reached them in the night. Next day Vandamme saw another army coming down from the pass behind him, and thought Napoleon had sent it to help. [[b]]They were Prussians.[[/b]]\n\nIn two days about thirty thousand men on both sides were killed, wounded or captured. One of the prisoners was Vandamme.\n\nOn the afternoon of the 31st the news was handed out all over Prague, and the city cheered. The next day Vandamme was driven through it under guard. He was notorious for bleeding German towns dry, and the crowd threw stones. A Russian officer recalled that eight of the Cossacks guarding him were hurt.\n\nBehind him came the wounded, from Dresden and from Chlumec. [[b]]Eleven thousand arrived in little more than a week, from every nation in the war.[[/b]] The hospitals were full. The carts stood jammed in the narrow lanes, and men lay in the street in the pouring rain.\n\nThe authorities were not prepared. The people of Prague did it themselves:\n\n[[quote:0]]\n\nThe writer was Rahel Levin, a Jewish woman from Berlin whose salon had once drawn half the city's famous names. She was a refugee in Prague herself, and short of money. She wrote to everyone she knew and collected more than thirteen hundred gulden, bought shirts and socks, and had meals cooked in several parts of the city. She did not ask which side a man had fought on. A wounded enemy, she said, was no longer an enemy. And she had a plan:\n\n[[quote:1]]\n\nIn September Austria, Prussia and Russia signed an alliance at Teplice and promised that none of them would make peace alone. In October came Leipzig: half a million men, four days, and Napoleon lost. The news reached Prague in the early hours of 21 October. Metternich's man in charge of the newspapers had planned the celebrations for Sunday:\n\n[[quote:2]]\n\nWhile the windows shone, men were still dying in the Invalidovna outside the walls. Most of the old soldiers had been moved out to make room for a hospital. Wounds killed some, disease killed many more. [[b]]Between 27 September and 2 December, 3,486 soldiers died in the hospitals of Prague.[[/b]]\n\nMost were buried in the military cemetery next door, in pits. A letter written on Christmas Eve says that fifty prisoners a day used to be needed to dig. Now forty were enough, and sometimes twenty.\n\nThe cemetery was later closed. Some of the dead were moved to Olšany, and factories were built on the rest. In 2022, before new offices went up, archaeologists found them again. In the largest pit lay hundreds of people, [[b]]with almost nothing beside them.[[/b]]\n\nIn the spring of 1814 the allies entered Paris. Napoleon gave up his throne and was sent to the island of Elba. Marie Louise took their son and went home to [[link:napoleons-father-in-law-1812]]her father[[/link]]. After twenty-two years of war, on and off, it was quiet.\n\nNow Europe had to be divided up again. Metternich prepared another congress, this time in Vienna. [[b]]This time everybody came.[[/b]]",
+      "cz": "Ranění přijížděli ze severu, z hor. Koncem srpna zaútočila protinapoleonská koalice na Drážďany a tchán se zetěm stáli poprvé od svatby proti sobě ve válce. Zeť bránil město sám a vyhrál. Spojenci ustupovali přes hory do Čech, v lijáku a po cestách plných bláta.\n\nNapoleon poslal generála Vandamma s více než třiceti tisíci muži, aby jim odřízl cestu. Kdyby zavřel průsmyky, bylo by po spojenecké armádě a cesta na Prahu by byla volná. [[b]]Prý už počítal s tím, že tam jeho důstojníci povečeří.[[/b]]\n\nDvacátého devátého srpna narazil u Chlumce na ruský sbor, který neměl ani polovinu jeho mužů. Rusové se drželi celý den a jejich generál přišel o ruku. V noci jim dorazila pomoc. Druhý den viděl Vandamme, jak z průsmyku za jeho zády sestupuje další vojsko, a myslel si, že mu je posílá Napoleon. [[b]]Byli to Prusové.[[/b]]\n\nZa dva dny bylo na obou stranách asi třicet tisíc mrtvých, raněných a zajatých. Mezi zajatci byl i Vandamme.\n\nOdpoledne 31. srpna se po celé Praze rozdávaly zvláštní listy a město jásalo. Druhý den tudy provezli pod dozorem Vandamma. Byl pověstný tím, jak vysával německá města, a dav po něm házel kamením. Jeden ruský důstojník vzpomínal, že zranili osm kozáků z jeho doprovodu.\n\nZa ním přijížděli ranění, od Drážďan i od Chlumce. [[b]]Za něco víc než týden jich přijelo jedenáct tisíc, ze všech národů, které válčily.[[/b]] Nemocnice byly plné. Vozy stály namačkané v úzkých uličkách a muži leželi na ulici v lijáku.\n\nÚřady na to nebyly připravené. Postarali se Pražané:\n\n[[quote:0]]\n\nPsala to Rahel Levinová, židovka z Berlína, v jejímž salonu se kdysi scházela půlka tamních slavných jmen. V Praze byla sama uprchlicí a peněz moc neměla. Napsala všem, které znala, sehnala přes třináct set zlatých, kupovala košile a ponožky a na několika místech ve městě dávala vařit. Neptala se, na čí straně kdo bojoval. Raněný nepřítel, říkala, už není nepřítel. A měla plán:\n\n[[quote:1]]\n\nV září podepsaly Rakousko, Prusko a Rusko v Teplicích spojenectví a slíbily si, že nikdo z nich neuzavře mír sám. V říjnu přišlo Lipsko: půl milionu mužů, čtyři dny a Napoleon prohrál. Do Prahy ta zpráva dorazila 21. října krátce po půlnoci. Metternichův muž, který měl na starosti noviny, naplánoval oslavy na neděli:\n\n[[quote:2]]\n\nZatímco okna zářila, za hradbami v Invalidovně se dál umíralo. Většinu vysloužilců odtud vystěhovali, aby tu mohl být lazaret. Někoho zabila zranění, mnohem víc lidí nemoci. [[b]]Od 27. září do 2. prosince zemřelo v pražských nemocnicích 3 486 vojáků.[[/b]]\n\nVětšinu pohřbili hned vedle na vojenském hřbitově, do společných jam. V přípisu ze Štědrého dne stojí, že na kopání bylo dřív potřeba padesát vězňů denně. Teď jich stačilo čtyřicet, někdy i dvacet.\n\nHřbitov později zrušili. Část mrtvých přenesli na Olšany a na zbytku vyrostly továrny. V roce 2022, než se tu začaly stavět nové kanceláře, je archeologové znovu našli. V největší jámě ležely stovky lidí [[b]]a skoro nic u sebe neměli.[[/b]]\n\nNa jaře 1814 vstoupili spojenci do Paříže. Napoleon se vzdal trůnu a poslali ho na ostrov Elba. Marie Luisa vzala syna a vrátila se domů [[link:napoleons-father-in-law-1812]]k otci[[/link]]. Po dvaadvaceti letech válek, s přestávkami, byl klid.\n\nTeď bylo potřeba Evropu znovu rozdělit. Metternich chystal další kongres, tentokrát ve Vídni. [[b]]Tentokrát přijeli všichni.[[/b]]",
+      "zh": "伤兵来自北边的山里。8月底，反法联军去打德累斯顿，岳父和女婿结亲以后头一次打了起来。女婿亲自守城，赢了。联军冒着大雨翻山退回波希米亚，路全成了泥沟。\n\n拿破仑派旺达姆将军带三万多人去截。只要堵住山口，联军就完了，去布拉格的路也就通了。[[b]]据说他已经打算好，让军官们到布拉格吃晚饭。[[/b]]\n\n29日，他在赫卢梅茨附近撞上一支俄军，人数还不到他的一半。俄国人硬撑了一整天，领兵的将军丢了一条胳膊。夜里援军赶到。第二天，旺达姆看见背后的山口下来一支大军，以为是拿破仑派来帮他的。[[b]]那是普鲁士人。[[/b]]\n\n两天里，双方死伤和被俘的约有三万人。旺达姆也在俘虏里。\n\n31日下午，号外撒遍布拉格，满城欢呼。第二天，旺达姆被押着穿城而过。他在德意志各城搜刮是出了名的，人群朝他扔石头。一位俄国军官回忆，押送他的哥萨克有八个被砸伤。\n\n跟在他后面进城的，是德累斯顿和赫卢梅茨的伤兵。[[b]]一个多星期里来了一万一千人，打仗的哪一国都有。[[/b]]医院装不下，马车挤在窄巷子里，人就躺在街上，淋着大雨。\n\n官府没有准备，动手的是布拉格人：\n\n[[quote:0]]\n\n写信的是拉赫尔·莱文，柏林的犹太女子，她家的沙龙当年名流云集。她自己也是逃难来的，手头很紧。她给认识的人挨个写信，募来一千三百多盾，买衬衫，买袜子，在城里好几处开灶做饭。她不问人家替谁打仗。她说，受了伤的敌人，就不再是敌人。她还有一个计划：\n\n[[quote:1]]\n\n9月，奥、普、俄三国在特普利采结盟，说好谁也不单独讲和。10月，莱比锡，五十万人打了四天，拿破仑败了。消息在21日凌晨传到布拉格。替梅特涅管报纸的根茨，本来打算星期天再庆祝：\n\n[[quote:2]]\n\n窗户亮着的时候，城墙外的荣军院里还在死人。老兵大多搬走了，房子腾出来当医院。有人死于伤口，更多的人死于传染病。[[b]]从9月27日到12月2日，布拉格的医院里死了3486名士兵。[[/b]]\n\n他们大多葬在旁边的军人墓地，一坑一坑地埋。圣诞前夜的一份公文说，挖坟的囚犯原来每天要五十个，现在四十个就够，有时二十个也行。\n\n后来墓地关了，一部分遗骨迁到奥尔萨内，剩下的地方盖了工厂。2022年，这里要建办公楼，考古队又找到了他们。最大的坑里有几百人，[[b]]身边几乎什么也没有。[[/b]]\n\n1814年春天，联军进了巴黎。拿破仑退位，被送去厄尔巴岛。玛丽·路易丝带着儿子，回了[[link:napoleons-father-in-law-1812]]父亲[[/link]]家。断断续续打了二十二年，总算安静了。\n\n接下来，欧洲得重新分一遍。梅特涅又张罗起一场和会，这回在维也纳。[[b]]这一次，人都到齐了。[[/b]]",
+      "de": "Die Verwundeten kamen aus den Bergen im Norden. Ende August griff die Koalition gegen Napoleon Dresden an, und zum ersten Mal seit der Hochzeit standen Schwiegervater und Schwiegersohn gegeneinander im Krieg. Der Schwiegersohn verteidigte die Stadt selbst und siegte. Die Verbündeten zogen sich über das Gebirge nach Böhmen zurück, im strömenden Regen, auf Wegen voller Schlamm.\n\nNapoleon schickte General Vandamme mit mehr als dreißigtausend Mann, um ihnen den Weg abzuschneiden. Wenn er die Pässe sperrte, war die verbündete Armee verloren und die Straße nach Prag frei. [[b]]Er soll schon damit gerechnet haben, dass seine Offiziere dort zu Abend essen.[[/b]]\n\nAm 29. August stieß er bei Kulm auf ein russisches Korps, das nicht halb so stark war wie seines. Die Russen hielten den ganzen Tag stand, ihr General verlor einen Arm. In der Nacht kam Hilfe. Am nächsten Tag sah Vandamme hinter sich ein weiteres Heer vom Pass herunterkommen und glaubte, Napoleon habe es ihm geschickt. [[b]]Es waren Preußen.[[/b]]\n\nIn zwei Tagen wurden auf beiden Seiten etwa dreißigtausend Mann getötet, verwundet oder gefangen. Unter den Gefangenen war Vandamme.\n\nAm Nachmittag des 31. wurden in ganz Prag Extrablätter verteilt, und die Stadt jubelte. Am nächsten Tag brachte man Vandamme unter Bewachung hindurch. Er war berüchtigt dafür, wie er deutsche Städte ausgepresst hatte, und die Menge warf mit Steinen. Ein russischer Offizier erinnerte sich, dass acht der Kosaken verletzt wurden, die ihn bewachten.\n\nHinter ihm kamen die Verwundeten, aus Dresden und aus Kulm. [[b]]In etwas mehr als einer Woche waren es elftausend, aus allen Nationen, die kämpften.[[/b]] Die Spitäler waren voll. Die Wagen standen dicht gedrängt in den engen Gassen, und die Männer lagen im Platzregen auf der Straße.\n\nDie Behörden waren nicht vorbereitet. Die Prager nahmen es selbst in die Hand:\n\n[[quote:0]]\n\nDas schrieb Rahel Levin, eine Jüdin aus Berlin, in deren Salon einst die halbe Prominenz der Stadt verkehrt hatte. In Prag war sie selbst ein Flüchtling und knapp bei Kasse. Sie schrieb an alle, die sie kannte, bekam über dreizehnhundert Gulden zusammen, kaufte Hemden und Socken und ließ an mehreren Stellen der Stadt kochen. Sie fragte nicht, für wen einer gekämpft hatte. Verwundete Feinde, sagte sie, sind keine Feinde mehr. Und sie hatte einen Plan:\n\n[[quote:1]]\n\nIm September schlossen Österreich, Preußen und Russland in Teplitz ein Bündnis und versprachen einander, dass keiner allein Frieden macht. Im Oktober kam Leipzig: eine halbe Million Mann, vier Tage, und Napoleon verlor. In den ersten Stunden des 21. Oktober war die Nachricht in Prag. Metternichs Mann für die Zeitungen hatte die Feier für den Sonntag geplant:\n\n[[quote:2]]\n\nWährend die Fenster leuchteten, starben draußen vor den Mauern im Invalidenhaus weiter Menschen. Die meisten alten Soldaten hatte man ausquartiert, um dort ein Lazarett einzurichten. Manche starben an ihren Wunden, viel mehr an Krankheiten. [[b]]Vom 27. September bis zum 2. Dezember starben in den Prager Spitälern 3486 Soldaten.[[/b]]\n\nDie meisten begrub man gleich nebenan auf dem Militärfriedhof, in Gruben. In einem Schreiben vom Heiligen Abend steht, früher habe man täglich fünfzig Sträflinge zum Graben gebraucht. Jetzt genügten vierzig, manchmal zwanzig.\n\nDer Friedhof wurde später aufgelassen. Einen Teil der Toten brachte man nach Olšany, auf dem Rest entstanden Fabriken. 2022, bevor hier neue Büros gebaut wurden, fanden Archäologen sie wieder. In der größten Grube lagen Hunderte Menschen, [[b]]und fast nichts lag bei ihnen.[[/b]]\n\nIm Frühjahr 1814 zogen die Verbündeten in Paris ein. Napoleon verzichtete auf den Thron und wurde auf die Insel Elba geschickt. Marie-Louise nahm ihren Sohn und kehrte heim zu [[link:napoleons-father-in-law-1812]]ihrem Vater[[/link]]. Nach zweiundzwanzig Jahren Krieg, mit Unterbrechungen, war es still.\n\nNun musste Europa neu aufgeteilt werden. Metternich bereitete den nächsten Kongress vor, diesmal in Wien. [[b]]Diesmal kamen alle.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The people of Prague did everything, as in biblical times! They bandaged them, they fed them in the lanes, in the entrance halls. Jewish girls became famous for it. One midwife bandaged three hundred in a single day. In short, the impossible was done.",
+          "cz": "Obyvatelé dělali všechno jako za biblických časů! Obvazovali je, krmili je v uličkách i v průjezdech. Proslavila se tím židovská děvčata. Jedna porodní bába jich za den ovázala tři sta. Zkrátka stalo se nemožné.",
+          "zh": "城里的居民什么都做，就像《圣经》里的时代！他们在巷子里、在门洞里给伤兵包扎，喂他们吃饭。犹太姑娘们因此出了名，有一位接生婆一天就包扎了三百个。总之，办不到的事，办到了。",
+          "de": "Die Einwohner taten wie in biblischen Zeiten alles! Man verband, man speiste sie in den Gassen, in den Hausfluren. Judenmädchen waren berühmt darin: Eine Weisemutter (Hebamme) verband dreihundert in einem Tage: kurz, das Unmögliche geschah."
+        },
+        "attribution": {
+          "en": "Rahel Levin to Karl August Varnhagen, Prague, 16 September 1813",
+          "cz": "Rahel Levinová Karlu Augustu Varnhagenovi, Praha, 16. září 1813",
+          "zh": "拉赫尔·莱文写给卡尔·奥古斯特·瓦恩哈根，布拉格，1813年9月16日",
+          "de": "Rahel Levin an Karl August Varnhagen, Prag, 16. September 1813"
+        }
+      },
+      {
+        "text": {
+          "en": "I have such a plan in my heart: to call on all the women of Europe never to go along with war, and to help everyone who suffers, together. Shouldn't something like that be possible?",
+          "cz": "Mám v srdci takový plán: vyzvat všechny evropské ženy, aby se na válce nikdy nepodílely a aby společně pomáhaly všem, kdo trpí. Copak by něco takového nešlo?",
+          "zh": "我心里有这么一个计划：号召全欧洲的女人，永远不要跟着打仗，一起去帮所有受苦的人。这样的事，难道就办不成吗？",
+          "de": "Ich habe so einen Plan im Herzen, alle europäische Frauen aufzufordern, dass sie den Krieg niemals mitmachen wollen; und gemeinsam allen Leidenden helfen wollen. Sollte so etwas nicht gehen?"
+        },
+        "attribution": {
+          "en": "Rahel Levin to Karl August Varnhagen, Prague, 4 October 1813",
+          "cz": "Rahel Levinová Karlu Augustu Varnhagenovi, Praha, 4. října 1813",
+          "zh": "拉赫尔·莱文写给卡尔·奥古斯特·瓦恩哈根，布拉格，1813年10月4日",
+          "de": "Rahel Levin an Karl August Varnhagen, Prag, 4. Oktober 1813"
+        }
+      },
+      {
+        "text": {
+          "en": "I wanted to arrange a general illumination for Sunday, but people will not wait that long. The city is being lit up at this very moment.",
+          "cz": "Chtěl jsem na neděli uspořádat všeobecné osvětlení města, ale lidé na to nechtějí čekat. Město se rozsvěcuje právě teď.",
+          "zh": "我本想安排在星期天全城点灯，可大家等不及了。就在这会儿，城里已经亮起来了。",
+          "de": "Ich wollte für den Sonntag eine allgemeine Illumination veranstalten; aber das warten die Leute nicht ab; soeben wird die Stadt schon erleuchtet."
+        },
+        "attribution": {
+          "en": "Friedrich Gentz to Joseph Anton Pilat, Prague, 22 October 1813, eight in the evening",
+          "cz": "Friedrich Gentz Josephu Antonu Pilatovi, Praha, 22. října 1813, osm hodin večer",
+          "zh": "弗里德里希·根茨写给约瑟夫·安东·皮拉特，布拉格，1813年10月22日晚8点",
+          "de": "Friedrich Gentz an Joseph Anton Pilat, Prag, 22. Oktober 1813, acht Uhr abends"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "chlumec",
+        "relation": {
+          "en": "Vandamme was stopped and captured near here on 29 and 30 August 1813",
+          "cz": "Nedaleko odtud Vandamma 29. a 30. srpna 1813 zastavili a zajali",
+          "zh": "1813年8月29日到30日，旺达姆在这附近被拦住，当了俘虏",
+          "de": "Hier in der Nähe wurde Vandamme am 29. und 30. August 1813 aufgehalten und gefangen"
+        }
+      },
+      {
+        "slug": "teplice",
+        "relation": {
+          "en": "Austria, Prussia and Russia signed their alliance here in September 1813",
+          "cz": "Tady v září 1813 podepsaly spojenectví Rakousko, Prusko a Rusko",
+          "zh": "1813年9月，奥、普、俄三国在这里结盟",
+          "de": "Hier schlossen Österreich, Preußen und Russland im September 1813 ihr Bündnis"
+        }
+      },
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "Turned into a hospital for the wounded in 1813; the military cemetery lay next to it",
+          "cz": "V roce 1813 z ní byl lazaret; vojenský hřbitov ležel hned vedle",
+          "zh": "1813年，这里腾出来当伤兵医院，军人墓地就在旁边",
+          "de": "1813 Lazarett für die Verwundeten; der Militärfriedhof lag gleich daneben"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Many of the soldiers buried in Karlín were later moved here",
+          "cz": "Mnoho vojáků pohřbených v Karlíně sem později přenesli",
+          "zh": "葬在卡尔林的士兵，有许多后来迁到了这里",
+          "de": "Viele der in Karlín begrabenen Soldaten wurden später hierher überführt"
+        }
+      }
+    ],
+    "images": [
+      "/history/eleven-thousand-in-the-rain-1813.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A lane in Prague, September 1813. Rahel Levin lays clean shirts around the shoulders of a Frenchman and a Prussian, who share a blanket and a bowl of soup. On the left a midwife bandages a Russian, on the right an Austrian is given something to eat. Behind them the carts stand all the way down the street. The help in the lanes and doorways is described in Rahel's letters. The two men with one bowl are our invention.",
+        "cz": "Pražská ulička, září 1813. Rahel Levinová přikládá čisté košile na ramena Francouzovi a Prusovi, kteří mají společnou deku a jednu misku polévky. Vlevo porodní bába obvazuje Rusa, vpravo dostává najíst Rakušan. Za nimi stojí vozy až na konec ulice. O pomoci v uličkách a průjezdech píše Rahel ve svých dopisech. Dva muže s jednou miskou jsme si vymysleli.",
+        "zh": "1813年9月，布拉格的一条窄巷。拉赫尔·莱文把干净衬衫搭在一个法国兵和一个普鲁士兵的肩上，两人披着同一条毯子，分喝一碗汤。左边，接生婆在给俄国兵包扎；右边，奥地利兵领到了吃的。他们身后，马车一直排到巷子尽头。市民在巷子和门洞里救人，拉赫尔的信里写过；共喝一碗汤的两个人，是我们想象的。",
+        "de": "Eine Gasse in Prag, September 1813. Rahel Levin legt einem Franzosen und einem Preußen saubere Hemden um die Schultern. Die beiden teilen sich eine Decke und eine Schüssel Suppe. Links verbindet eine Hebamme einen Russen, rechts bekommt ein Österreicher zu essen. Dahinter stehen die Wagen bis ans Ende der Gasse. Von der Hilfe in den Gassen und Hausfluren berichtet Rahel in ihren Briefen. Die zwei Männer mit der einen Schüssel haben wir erfunden."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Kulm",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "2022",
+          "description": {
+            "en": "Radio Prague on the mass graves of 1813 found in Karlín",
+            "cz": "Radio Praha o hromadných hrobech z roku 1813 nalezených v Karlíně (anglicky)",
+            "zh": "布拉格广播电台：卡尔林发现的1813年集体墓葬（英语）",
+            "de": "Radio Prag über die Massengräber von 1813 in Karlín (englisch)"
+          },
+          "url": "https://english.radio.cz/mass-graves-being-uncovered-archaeologists-pragues-karlin-8767191"
+        },
+        {
+          "label": "1813",
+          "description": {
+            "en": "The historian Vladimír Czumalo on the vanished cemeteries of Karlín (in Czech)",
+            "cz": "Vladimír Czumalo o zaniklých karlínských hřbitovech",
+            "zh": "历史学者弗拉迪米尔·楚马洛谈消失的卡尔林墓地（捷克语）",
+            "de": "Vladimír Czumalo über die verschwundenen Friedhöfe von Karlín (tschechisch)"
+          },
+          "url": "https://czumalo.wordpress.com/2013/01/07/karlinske-hrbitovy/"
+        },
+        {
+          "label": "1813",
+          "description": {
+            "en": "Rahel's letters from Prague, the full text (in German)",
+            "cz": "Rahelininy dopisy z Prahy, celý text (německy)",
+            "zh": "拉赫尔从布拉格写的信，全文（德语）",
+            "de": "Rahels Briefe aus Prag im vollen Wortlaut"
+          },
+          "url": "https://www.prisms.digital/static/dta-17054"
+        }
+      ]
+    }
+  },
+  // Sources: A. Fournier, Die Geheimpolizei auf dem Wiener Kongress (planted servants, waste paper, sealing wax, chimneys; report of 20 Nov 1814 with Ligne's quip); M. M. von Weber, Carl Maria
+  // von Weber I, 504-505 (22 Dec 1815, storm, half-empty hall, Nostitz); Spies and censors are older than the Congress: do not say it brought them.
+  {
+    "slug": "the-congress-dances-1814",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1814.8,
+    "year": {
+      "en": "1814–1815",
+      "cz": "1814–1815",
+      "zh": "1814–1815年",
+      "de": "1814–1815"
+    },
+    "title": {
+      "en": "Dividing Europe Between Dances",
+      "cz": "Tančí se a dělí se Evropa",
+      "zh": "一边跳舞，一边分欧洲",
+      "de": "Tanzen und Europa aufteilen"
+    },
+    "hookLine": {
+      "en": "In Vienna the emperors danced and the police went through the waste paper. While nobody was looking, Napoleon came back.",
+      "cz": "Ve Vídni císařové tančili a policie se přehrabovala v odpadkových koších. A když se nikdo nedíval, vrátil se Napoleon.",
+      "zh": "维也纳的皇帝们在跳舞，警察在翻废纸篓。趁着没人留神，拿破仑又回来了。",
+      "de": "In Wien tanzten die Kaiser, und die Polizei durchwühlte die Papierkörbe. Als gerade niemand hinsah, kam Napoleon zurück."
+    },
+    "summary": {
+      "en": "In the autumn of 1814 two emperors, four kings and the envoys of more than two hundred states squeezed into Vienna. They had come to divide up Europe. [[b]]Most of them went dancing first.[[/b]]\n\nEmperor Francis had something else to see to. He wanted to know what his guests were saying. The police placed footmen, coachmen, stove-heaters and chambermaids in the envoys' houses, and had them hand in whatever was in the waste-paper baskets. Letters torn to pieces were stuck together again with tiny dots of sealing wax. [[b]]Even the fireplaces were watched, and half-burnt scraps were handed in too.[[/b]]\n\nAn old prince made a joke that went all round the town. The spies did not miss it either:\n\n[[quote:0]]\n\nIn between the dances Europe did get divided. No great power was allowed to grow too strong, and for more than thirty years they did not go to war with one another. Poland [[link:where-did-poland-go-1772]]did not come back[[/link]]. Neither did [[link:the-empire-is-gone-1806]]the Holy Roman Empire[[/link]]. In its place came a German Confederation, and Bohemia was put into it. [[b]]Hardly anyone in Prague took notice. Later there would be a tremendous row about it.[[/b]]\n\nThe congress was still sitting when Napoleon escaped from Elba and went back to Paris. The dancing stopped and the armies marched. On 18 June 1815, at Waterloo, he lost his last battle, and was sent to Saint Helena, an island in the middle of the Atlantic.\n\nPrague celebrated a little late. The music director of the Estates Theatre was then Carl Maria von Weber. He sat up night after night over a big cantata about the victory, and performed it on 22 December. It was pouring and blowing a gale, and the hall was rather empty. Those who did come were carried away. A general who had fought at Leipzig walked up to him and said:\n\n[[quote:1]]\n\nThe man who ran it all was Metternich, and he liked the result so much that he wanted nothing in it ever to change. He would stay in power for more than thirty years. His family seat was at Kynžvart in the west of Bohemia. Later he bought the old monastery at Plasy as well, and he is buried there.\n\nThere was peace, and now somebody had to keep watch over it. The next summer a real expert came to live in Prague. [[b]]He had learnt the trade under Napoleon.[[/b]]",
+      "cz": "Na podzim 1814 se do Vídně namačkali dva císaři, čtyři králové a vyslanci víc než dvou set států. Přijeli si rozdělit Evropu. [[b]]Většina z nich šla nejdřív tančit.[[/b]]\n\nCísař František měl na práci něco jiného. Chtěl vědět, o čem si jeho hosté povídají. Policie dosadila do domů vyslanců sluhy, kočí, topiče a pokojské a ti museli odevzdávat obsah odpadkových košů. Roztrhané dopisy se zase slepovaly drobnými kapkami pečetního vosku. [[b]]Hlídaly se i krby a odevzdávaly se i ohořelé útržky.[[/b]]\n\nJeden starý kníže utrousil vtip, který obletěl celé město. Ani špehům neušel:\n\n[[quote:0]]\n\nMezi tancem se Evropa přece jen rozdělila. Žádná velmoc nesměla příliš zesílit a přes třicet let spolu neválčily. Polsko se [[link:where-did-poland-go-1772]]nevrátilo[[/link]]. Nevrátila se ani [[link:the-empire-is-gone-1806]]Svatá říše římská[[/link]]. Místo ní vznikl Německý spolek a Čechy zařadili do něj. [[b]]V Praze si toho skoro nikdo nevšiml. Později kvůli tomu bude pořádný křik.[[/b]]\n\nKongres ještě zasedal, když Napoleon utekl z Elby a vrátil se do Paříže. Tanec skončil a armády vyrazily. 18. června 1815 prohrál u Waterloo svou poslední bitvu a poslali ho na Svatou Helenu, na ostrov uprostřed Atlantiku.\n\nPraha slavila trochu později. Kapelníkem Stavovského divadla byl tehdy Carl Maria von Weber. Noc co noc seděl nad velkou kantátou o vítězství a 22. prosince ji uvedl. Lilo a řádila vichřice a sál byl dost prázdný. Kdo přišel, byl nadšený. Jeden generál, který bojoval u Lipska, k němu přistoupil a řekl:\n\n[[quote:1]]\n\nCelé to řídil Metternich a výsledek se mu tak líbil, že už na něm nechtěl nikdy nic měnit. U moci zůstane ještě přes třicet let. Jeho rodovým sídlem byl Kynžvart na západě Čech. Později koupil i starý klášter v Plasích a tam je také pohřben.\n\nMír byl na světě a teď ho musel někdo hlídat. Dalšího léta se do Prahy přistěhoval opravdový odborník. [[b]]Řemeslu se vyučil u Napoleona.[[/b]]",
+      "zh": "1814年秋天，两位皇帝、四位国王，还有两百多个邦国的代表，一起挤进了维也纳。他们是来分欧洲的。[[b]]不过大多数人先去跳了舞。[[/b]]\n\n弗朗茨皇帝在忙另一件事：他想知道客人们都在说什么。警察往使节家里塞了听差、车夫、烧炉子的和女仆，叫他们把废纸篓里的东西交上来。撕碎的信，用一小点一小点的封蜡重新粘好。[[b]]连壁炉也有人盯着，没烧完的纸片照样上交。[[/b]]\n\n有位老亲王说了句俏皮话，传遍全城。密探也没有漏掉：\n\n[[quote:0]]\n\n跳归跳，欧洲总算分好了。哪个大国都不许太强，此后三十多年，它们彼此没再打过仗。波兰[[link:where-did-poland-go-1772]]没能回来[[/link]]，[[link:the-empire-is-gone-1806]]神圣罗马帝国[[/link]]也没有，换成了一个“德意志邦联”，波希米亚也被划了进去。[[b]]布拉格当时几乎没人留意，后来却为这件事吵翻了天。[[/b]]\n\n会还没散，拿破仑从厄尔巴岛逃回了巴黎。舞不跳了，各国出兵。1815年6月18日，他在滑铁卢输掉最后一仗，被送去了大西洋中间的圣赫勒拿岛。\n\n布拉格庆祝得晚了一点。韦伯当时是庄园剧院的乐队指挥，他一连熬了许多夜，写出一部庆祝胜利的大合唱，12月22日上演。那天狂风大雨，大厅里空荡荡的，来的人倒听得很激动。一位打过莱比锡的将军走过来对他说：\n\n[[quote:1]]\n\n张罗这一切的是梅特涅。他对结果满意极了，恨不得从此什么都别再变。他还要掌权三十多年。他家的城堡在波希米亚西部的金日瓦特，后来他又买下普拉西修道院，死后就葬在那里。\n\n和平有了，还得有人看着。第二年夏天，布拉格搬来了一位真正的行家。[[b]]他的手艺，是在拿破仑手下练出来的。[[/b]]",
+      "de": "Im Herbst 1814 drängten sich zwei Kaiser, vier Könige und die Gesandten von mehr als zweihundert Staaten in Wien. Sie waren gekommen, um Europa aufzuteilen. [[b]]Die meisten gingen erst einmal tanzen.[[/b]]\n\nKaiser Franz hatte etwas anderes zu tun. Er wollte wissen, worüber seine Gäste redeten. Die Polizei brachte in den Häusern der Gesandten Lakaien, Kutscher, Heizer und Stubenmädchen unter und ließ sich den Inhalt der Papierkörbe abliefern. Zerrissene Briefe wurden mit winzigen Punkten aus Siegellack wieder zusammengesetzt. [[b]]Sogar die Kamine wurden überwacht, und auch angekohlte Fetzen wurden abgegeben.[[/b]]\n\nEin alter Fürst machte einen Witz, der in der ganzen Stadt die Runde machte. Auch den Spitzeln entging er nicht:\n\n[[quote:0]]\n\nZwischen den Tänzen wurde Europa dann doch aufgeteilt. Keine Großmacht durfte zu stark werden, und mehr als dreißig Jahre lang führten sie keinen Krieg gegeneinander. Polen [[link:where-did-poland-go-1772]]kam nicht zurück[[/link]]. [[link:the-empire-is-gone-1806]]Das Heilige Römische Reich[[/link]] auch nicht. An seine Stelle trat ein Deutscher Bund, und Böhmen wurde ihm zugeteilt. [[b]]In Prag nahm kaum jemand Notiz davon. Später gab es deswegen gewaltigen Streit.[[/b]]\n\nDer Kongress tagte noch, als Napoleon von Elba floh und nach Paris zurückkehrte. Das Tanzen hörte auf, die Armeen marschierten. Am 18. Juni 1815 verlor er bei Waterloo seine letzte Schlacht und wurde nach St. Helena gebracht, auf eine Insel mitten im Atlantik.\n\nPrag feierte ein wenig später. Kapellmeister am Ständetheater war damals Carl Maria von Weber. Nacht für Nacht saß er an einer großen Kantate über den Sieg, und am 22. Dezember führte er sie auf. Es goss und stürmte, und der Saal war ziemlich leer. Wer gekommen war, war hingerissen. Ein General, der bei Leipzig gekämpft hatte, trat zu ihm und sagte:\n\n[[quote:1]]\n\nGeleitet hatte das alles Metternich, und das Ergebnis gefiel ihm so gut, dass sich daran nie wieder etwas ändern sollte. Er blieb noch mehr als dreißig Jahre an der Macht. Sein Familiensitz war Königswart im Westen Böhmens. Später kaufte er auch das alte Kloster Plass, und dort liegt er begraben.\n\nDer Friede war da, und nun musste ihn jemand bewachen. Im nächsten Sommer zog ein echter Fachmann nach Prag. [[b]]Sein Handwerk hatte er bei Napoleon gelernt.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“The congress is getting nowhere, but it dances,” the Prince de Ligne is said to have remarked the other day. The Russian emperor heard of this joke and took him to task. The prince, they say, replied: “Yes, Sire, I may well have made a joke like that. It seems to me that is how things are.”",
+          "cz": "„Kongres nikam nejde, ale tančí,“ řekl prý nedávno kníže de Ligne. Ruský car se o tom vtipu doslechl a žádal na knížeti vysvětlení. Ten prý odpověděl: „Ano, Sire, takový žert jsem asi opravdu řekl. Připadá mi, že to tak je.“",
+          "zh": "“大会没往前走，倒是在跳舞。”据说这是利涅亲王前几天讲的。俄国皇帝听到这句俏皮话，当面质问他。亲王据说回答：“是的，陛下，这样的玩笑，我很可能说过。我看事情就是这样。”",
+          "de": "„Der Kongress kommt nicht voran, aber er tanzt“, heißt es, sagte neulich Fürst de Ligne. Der russische Kaiser, der diesen Witz vernommen hatte, setzte den Fürsten zur Rede. Der Fürst, heißt es, erwiderte: „Ja, Sire, einen solchen Scherz mag ich wohl gemacht haben. Mir scheint, so ist es.“"
+        },
+        "attribution": {
+          "en": "Report of the Vienna secret police, 20 November 1814",
+          "cz": "Hlášení vídeňské tajné policie, 20. listopadu 1814",
+          "zh": "维也纳秘密警察的报告，1814年11月20日",
+          "de": "Bericht der Wiener Geheimpolizei, 20. November 1814"
+        }
+      },
+      {
+        "text": {
+          "en": "With you I heard the nations speak. With Beethoven I heard big boys playing with rattles.",
+          "cz": "U vás jsem slyšel mluvit národy, u Beethovena si velcí kluci hráli s řehtačkami.",
+          "zh": "在您这里，我听见各个民族在说话；在贝多芬那里，我听见一群大男孩在玩拨浪鼓。",
+          "de": "Bei Ihnen habe ich die Völker reden gehört, bei Beethoven große Buben mit Ratschen spielen."
+        },
+        "attribution": {
+          "en": "General Nostitz to Weber, 22 December 1815, comparing it with Beethoven's battle piece; told by Weber's son",
+          "cz": "Generál Nostitz Weberovi 22. prosince 1815, ve srovnání s Beethovenovou bitevní skladbou; zaznamenal Weberův syn",
+          "zh": "诺斯蒂茨将军对韦伯说，1815年12月22日，拿它跟贝多芬写打仗的曲子相比；见韦伯之子的记述",
+          "de": "General Nostitz zu Weber am 22. Dezember 1815, im Vergleich mit Beethovens Schlachtmusik; überliefert von Webers Sohn"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Carl Maria von Weber was music director here from 1813 to 1816",
+          "cz": "V letech 1813–1816 tu byl kapelníkem Carl Maria von Weber",
+          "zh": "1813到1816年，韦伯在这里当乐队指挥",
+          "de": "Carl Maria von Weber war hier von 1813 bis 1816 Kapellmeister"
+        }
+      },
+      {
+        "slug": "zamek-kynzvart",
+        "relation": {
+          "en": "Metternich's family seat, which he had rebuilt from 1820",
+          "cz": "Rodové sídlo Metternichů, které dal kancléř od roku 1820 přestavět",
+          "zh": "梅特涅家族的城堡，1820年起由他改建",
+          "de": "Der Familiensitz der Metternichs, den der Kanzler ab 1820 umbauen ließ"
+        }
+      },
+      {
+        "slug": "klaster-plasy",
+        "relation": {
+          "en": "Metternich later bought this monastery and is buried here",
+          "cz": "Tento klášter později koupil Metternich a je tu pohřben",
+          "zh": "梅特涅后来买下了这座修道院，死后葬在这里",
+          "de": "Metternich kaufte dieses Kloster später und liegt hier begraben"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-congress-dances-1814.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "An imaginary ball in Vienna. Metternich dances with one foot on a border, while the Tsar and the King of Prussia both hold on to the same partner. On the left, spies dressed as servants piece torn letters together. On the right, the Prince de Ligne tells his joke and a waiter writes it down. Napoleon is climbing in at the window. The white lion on the floor is Bohemia.",
+        "cz": "Vymyšlený ples ve Vídni. Metternich tančí s jednou nohou na hranici a car s pruským králem se nechtějí pustit téže tanečnice. Vlevo špehové převlečení za služebnictvo skládají roztrhané dopisy. Vpravo kníže de Ligne vypráví svůj vtip a číšník si ho zapisuje. Oknem leze dovnitř Napoleon. Bílý lev na podlaze jsou Čechy.",
+        "zh": "想象中的维也纳舞会。梅特涅踩着边界跳舞，沙皇和普鲁士国王搂着同一位舞伴，谁也不松手。左边，扮成仆人的密探在拼碎信；右边，利涅亲王正讲他那句俏皮话，侍者偷偷记了下来。拿破仑从窗口翻了进来。地上的白狮子是波希米亚。",
+        "de": "Ein erfundener Ball in Wien. Metternich tanzt mit einem Fuß auf einer Grenze, der Zar und der König von Preußen halten dieselbe Tänzerin fest. Links setzen als Diener verkleidete Spitzel zerrissene Briefe zusammen. Rechts erzählt Fürst de Ligne seinen Witz, und ein Kellner schreibt ihn auf. Durchs Fenster steigt Napoleon herein. Der weiße Löwe auf dem Boden ist Böhmen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Congress_of_Vienna",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1814",
+          "description": {
+            "en": "August Fournier, the secret police at the Congress of Vienna, with the original reports (in German)",
+            "cz": "August Fournier: tajná policie na Vídeňském kongresu, s původními hlášeními (německy)",
+            "zh": "奥古斯特·富尼耶：维也纳会议上的秘密警察，附当年的报告原文（德语）",
+            "de": "August Fournier: Die Geheimpolizei auf dem Wiener Kongress, mit den Originalberichten"
+          },
+          "url": "https://archive.org/details/diegeheimpolizei00fouruoft"
+        }
+      ]
+    }
+  },
+  // Sources: Radio Prague 11 Apr 2019 after Waresquiel's biography and Novotny 1934 (Metternich's polite order, Kolowrat's spies, Thibaudeau, the rumour about the wife: never proved, keep it a rumour;
+  // Old Town, then Lesser Town); E. E. Kisch, Prager Pitaval (island flat, coded letters meant to be read, the French papers); danube-culture.org (papers burnt at Trieste). The spies are older than Fouche.
+  {
+    "slug": "the-spymaster-moves-in-1816",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1816.5,
+    "year": {
+      "en": "1816–1818",
+      "cz": "1816–1818",
+      "zh": "1816–1818年",
+      "de": "1816–1818"
+    },
+    "title": {
+      "en": "The Spymaster Moves In",
+      "cz": "Mistr špehů se stěhuje",
+      "zh": "密探头子搬来了",
+      "de": "Der oberste Spitzel zieht ein"
+    },
+    "hookLine": {
+      "en": "Napoleon's minister of police came to live in Prague. There were spies among his servants, and he must have known every trick they used.",
+      "cz": "Do Prahy se přistěhoval Napoleonův ministr policie. Mezi jeho sluhy byli špehové a on musel znát každý jejich trik.",
+      "zh": "拿破仑的警察总长搬到布拉格住。他的仆人里有密探，用的招数，他大概样样都认得。",
+      "de": "Napoleons Polizeiminister zog nach Prag. Unter seinen Dienern waren Spitzel, und er dürfte jeden ihrer Tricks gekannt haben."
+    },
+    "summary": {
+      "en": "In July 1816 a French family came to live in Prague. The father was called Joseph Fouché, and he brought a young wife and several children with him. For years he had been Napoleon's minister of police, and there was hardly a secret in France that he did not know. [[b]]Now Napoleon was gone, and his spymaster needed somewhere to live.[[/b]]\n\nFouché had always been good at changing masters. In the Revolution he voted for the death of Louis XVI. Then he ran the police for Napoleon. When Napoleon fell, he ran the police for Louis XVI's brother. But early in 1816 the French parliament remembered that old vote and banished him for good.\n\nNo country was keen to have him. Metternich wrote, very politely, that Prague was where he would feel most at home. [[b]]It was an order.[[/b]]\n\nSome other French exiles were already living in Prague. They owed it to a list of names, and Fouché had drawn up the list himself. One of them, Thibaudeau, was an old friend. They paid each other visits, and Thibaudeau wrote:\n\n[[quote:0]]\n\nThe nobility kept their distance. They read the French papers, and the papers were full of abuse of him. So Fouché sat at home and wrote, from six in the morning until ten at night. He told everybody that it was his memoirs. [[b]]That made people nervous in Paris and in Vienna.[[/b]]\n\nCount Kolowrat, the highest official in Bohemia, was to keep an eye on him. He recruited informers among the servants. Letters were opened, deciphered and read, and reports went regularly to Vienna. [[b]]The master of spies was being spied on himself.[[/b]] The writer Egon Erwin Kisch says that Fouché often put in code the very letters he wanted the police to read.\n\nNobody today is quite sure where he lived. Historians say first in the Old Town, then in a grand residence in the Lesser Town. Kisch says on the river island now called Slavonic Island. [[b]]The spies would have known.[[/b]]\n\nWhat finished him was a family matter. He was nearly sixty, and his wife was almost thirty years younger. Thibaudeau had a handsome son of twenty-two, who called on her often and stayed rather too long. Whether anything happened, nobody can say. But Paris heard of it, and the newspapers were delighted. [[b]]He had lived all his life on other people's secrets. Now everyone was reading his.[[/b]]\n\nIn the summer of 1818 Metternich allowed him to move to Linz. Two years later he died in Trieste. Before that he had his papers burnt.\n\nThe spies of Prague stayed where they were. Emperor Francis had had them long before Fouché came, and censors too. Books, newspapers and plays all had to be read by an official first, and politics was best left alone. It was safer to talk about old books and old songs.\n\nAnd the censors read only what was new. In the autumn of 1817, while Fouché was still busy writing, somebody climbed into a church tower in the north-east of Bohemia and came down with some old sheets of parchment. [[b]]They were said to be five hundred years old.[[/b]]",
+      "cz": "V červenci 1816 se v Praze usadila jedna francouzská rodina. Otec se jmenoval Joseph Fouché a přivezl si mladou ženu a několik dětí. Léta byl Napoleonovým ministrem policie a ve Francii sotva existovalo tajemství, které by neznal. [[b]]Teď byl Napoleon pryč a jeho mistr špehů potřeboval někde bydlet.[[/b]]\n\nMěnit pány uměl Fouché vždycky. Za revoluce hlasoval pro smrt Ludvíka XVI. Pak řídil policii Napoleonovi. Když Napoleon padl, řídil ji bratrovi Ludvíka XVI. Jenže začátkem roku 1816 si francouzský parlament na ten dávný hlas vzpomněl a navždy ho vyhnal.\n\nŽádná země o něj nestála. Metternich mu velmi zdvořile napsal, že nejlíp se bude cítit v Praze. [[b]]Byl to rozkaz.[[/b]]\n\nV Praze už žilo několik francouzských vyhnanců. Vděčili za to seznamu jmen, který sestavil sám Fouché. Jeden z nich, Thibaudeau, byl jeho starý přítel. Navštěvovali se a Thibaudeau napsal:\n\n[[quote:0]]\n\nŠlechta si držela odstup. Četla francouzské noviny a ty byly plné nadávek na jeho adresu. Fouché tedy seděl doma a psal, od šesti ráno do deseti večer. Každému říkal, že jsou to paměti. [[b]]V Paříži i ve Vídni z toho začali být nervózní.[[/b]]\n\nHlídat ho měl hrabě Kolovrat, nejvyšší úředník v Čechách. Mezi sluhy si našel donašeče. Dopisy se otvíraly, luštily a četly a do Vídně chodila pravidelná hlášení. [[b]]Mistra špehů teď sledovali špehové.[[/b]] Spisovatel Egon Erwin Kisch píše, že Fouché často šifroval právě ty dopisy, které si policie měla přečíst.\n\nKde vlastně bydlel, dnes nikdo přesně neví. Historici říkají, že nejdřív na Starém Městě a pak v honosném sídle na Malé Straně. Kisch říká, že na říčním ostrově, který se dnes jmenuje Slovanský. [[b]]Špehové to jistě věděli.[[/b]]\n\nNakonec ho srazila rodinná záležitost. Bylo mu skoro šedesát a jeho žena byla téměř o třicet let mladší. Thibaudeau měl pohledného dvaadvacetiletého syna, který za ní chodil často a zdržel se vždycky trochu moc dlouho. Jestli se něco stalo, nikdo neví. Zpráva ale došla do Paříže a noviny měly radost. [[b]]Celý život žil z cizích tajemství. Teď všichni četli to jeho.[[/b]]\n\nV létě 1818 mu Metternich dovolil přestěhovat se do Lince. O dva roky později zemřel v Terstu. Předtím si dal spálit papíry.\n\nPražští špehové zůstali. Císař František je měl dávno předtím, než Fouché přijel, a cenzory také. Knihy, noviny i divadelní hry musel nejdřív přečíst úředník a o politice bylo lepší nemluvit. Bezpečnější bylo povídat si o starých knihách a starých písních.\n\nCenzoři navíc četli jen to, co bylo nové. Na podzim 1817, když Fouché ještě pilně psal, někdo vylezl na severovýchodě Čech do kostelní věže a sešel dolů s pár starými pergameny. [[b]]Prý jim bylo pět set let.[[/b]]",
+      "zh": "1816年7月，一户法国人到布拉格安了家。男主人叫约瑟夫·富歇，身边是年轻的妻子和几个孩子。他当过多年拿破仑的警察总长，全法国的秘密，几乎没有他不知道的。[[b]]如今拿破仑倒了，这位密探头子得找个地方住。[[/b]]\n\n富歇一向很会换主人。大革命时，他投票赞成处死路易十六；后来，他替拿破仑管警察；拿破仑一倒，他又替路易十六的弟弟管警察。可是1816年初，法国议会想起了当年那一票，把他永远赶出了法国。\n\n没有哪个国家抢着要他。梅特涅非常客气地写信说，住布拉格最合适。[[b]]这其实是命令。[[/b]]\n\n布拉格已经住着几位流亡的法国人。他们是因为一份名单被赶出来的，拟名单的正是富歇。其中一位叫蒂博多，是他的老朋友。两人常常来往，蒂博多写道：\n\n[[quote:0]]\n\n贵族们不愿意理他。他们都读法国报纸，上面满是骂他的话。富歇就待在家里写东西，从早上六点写到晚上十点，见人就说是在写回忆录。[[b]]巴黎和维也纳听了，都紧张起来。[[/b]]\n\n波希米亚的最高长官科洛弗拉特伯爵负责看住他。仆人里有眼线，信件有人拆、有人破译、有人读，报告定期送往维也纳。[[b]]密探头子，自己也被密探盯上了。[[/b]]作家基希说，富歇常常把想让警察看到的信，特地写成密码。\n\n他到底住在哪儿，今天已经说不清了。历史学家说，他先住老城，后来搬进小城的一座豪宅；基希说，他住在今天的斯拉夫岛上。[[b]]当年的密探肯定清楚。[[/b]]\n\n最后让他栽跟头的，是一桩家事。他快六十岁了，妻子比他小将近三十岁。蒂博多有个英俊的儿子，二十二岁，常常来看她，每次都坐得久了一点。到底有没有出什么事，谁也说不准。可是消息传到了巴黎，报纸高兴坏了。[[b]]他一辈子靠别人的秘密吃饭，这回轮到大家来读他的。[[/b]]\n\n1818年夏天，梅特涅准许他搬去林茨。两年后，他死在的里雅斯特，死前叫人把自己的文件烧了。\n\n布拉格的密探没有走。早在富歇来之前，弗朗茨皇帝就有密探，也有审查官。书、报纸、戏本，都得先送给官员看，政治最好别谈。谈谈老书和老歌，要安全得多。\n\n何况审查官只查新写的东西。1817年秋天，富歇还在埋头写作，有人爬上波希米亚东北部一座教堂的塔楼，拿下来几张旧羊皮纸。[[b]]据说，已经有五百年了。[[/b]]",
+      "de": "Im Juli 1816 ließ sich eine französische Familie in Prag nieder. Der Vater hieß Joseph Fouché und brachte eine junge Frau und mehrere Kinder mit. Jahrelang war er Napoleons Polizeiminister gewesen, und es gab in Frankreich kaum ein Geheimnis, das er nicht kannte. [[b]]Nun war Napoleon fort, und sein oberster Spitzel brauchte eine Wohnung.[[/b]]\n\nDie Herren zu wechseln, darin war Fouché schon immer gut. In der Revolution stimmte er für den Tod Ludwigs XVI. Dann leitete er die Polizei für Napoleon. Als Napoleon stürzte, leitete er sie für den Bruder Ludwigs XVI. Doch Anfang 1816 erinnerte sich das französische Parlament an jene alte Stimme und verbannte ihn für immer.\n\nKein Land riss sich um ihn. Metternich schrieb ihm sehr höflich, in Prag werde er sich am wohlsten fühlen. [[b]]Das war ein Befehl.[[/b]]\n\nIn Prag lebten schon einige verbannte Franzosen. Sie verdankten es einer Namensliste, und die hatte Fouché selbst aufgestellt. Einer von ihnen, Thibaudeau, war ein alter Freund. Sie besuchten einander, und Thibaudeau schrieb:\n\n[[quote:0]]\n\nDer Adel hielt Abstand. Er las die französischen Zeitungen, und die waren voller Schmähungen gegen ihn. Also saß Fouché zu Hause und schrieb, von sechs Uhr morgens bis zehn Uhr abends. Jedem erzählte er, es seien seine Memoiren. [[b]]Das machte Paris nervös und Wien auch.[[/b]]\n\nGraf Kolowrat, der höchste Beamte in Böhmen, sollte ihn im Auge behalten. Er warb Zuträger unter den Dienern an. Briefe wurden geöffnet, entziffert und gelesen, und regelmäßig gingen Berichte nach Wien. [[b]]Der oberste Spitzel wurde nun selbst bespitzelt.[[/b]] Der Schriftsteller Egon Erwin Kisch schreibt, Fouché habe oft gerade die Briefe verschlüsselt, die die Polizei lesen sollte.\n\nWo er eigentlich wohnte, weiß heute niemand mehr genau. Historiker sagen, zuerst in der Altstadt, dann in einer prächtigen Residenz auf der Kleinseite. Kisch sagt, auf der Moldauinsel, die heute Slawische Insel heißt. [[b]]Die Spitzel haben es bestimmt gewusst.[[/b]]\n\nZu Fall brachte ihn am Ende eine Familiensache. Er war fast sechzig, und seine Frau war beinahe dreißig Jahre jünger. Thibaudeau hatte einen gut aussehenden Sohn von zweiundzwanzig, der sie oft besuchte und immer ein wenig zu lange blieb. Ob etwas geschehen ist, kann niemand sagen. Aber Paris erfuhr davon, und die Zeitungen freuten sich. [[b]]Sein Leben lang hatte er von fremden Geheimnissen gelebt. Jetzt lasen alle seines.[[/b]]\n\nIm Sommer 1818 erlaubte ihm Metternich, nach Linz zu ziehen. Zwei Jahre später starb er in Triest. Vorher ließ er seine Papiere verbrennen.\n\nDie Prager Spitzel blieben. Kaiser Franz hatte sie schon lange, bevor Fouché kam, und Zensoren ebenso. Bücher, Zeitungen und Theaterstücke musste erst ein Beamter lesen, und über Politik schwieg man besser. Sicherer war es, über alte Bücher und alte Lieder zu reden.\n\nDie Zensoren lasen außerdem nur, was neu war. Im Herbst 1817, als Fouché noch eifrig schrieb, stieg jemand im Nordosten Böhmens in einen Kirchturm und kam mit ein paar alten Pergamentblättern wieder herunter. [[b]]Sie sollten fünfhundert Jahre alt sein.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "My neighbour is an object of terror. People look on him as a colossus. It was he who directed all of France, the people, the army, the emperor. You can imagine how flattered he is by this high opinion.",
+          "cz": "Můj soused budí hrůzu. Lidé na něj hledí jako na kolosa. To on prý řídil celou Francii, lid, vojsko i císaře. Představte si, jak mu to vysoké mínění lichotí.",
+          "zh": "我这位邻居人见人怕，大家把他当成巨人，说整个法国都归他指挥：老百姓、军队，还有皇帝。您想想，听到这样的抬举，他有多得意。",
+          "de": "Mein Nachbar ist ein Gegenstand des Schreckens. Man sieht in ihm einen Koloss. Er habe ganz Frankreich gelenkt, das Volk, die Armee, den Kaiser. Sie können sich denken, wie sehr ihm diese hohe Meinung schmeichelt."
+        },
+        "attribution": {
+          "en": "Antoine-Claire Thibaudeau, also exiled in Prague, on Fouché",
+          "cz": "Antoine-Claire Thibaudeau, rovněž vyhnanec v Praze, o Fouchém",
+          "zh": "安托万-克莱尔·蒂博多谈富歇，他当时也流亡在布拉格",
+          "de": "Antoine-Claire Thibaudeau, ebenfalls im Prager Exil, über Fouché"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "slovansky-ostrov",
+        "relation": {
+          "en": "Fouché, Napoleon's former minister of police, lived on this island, according to Kisch",
+          "cz": "Podle Kische na tomto ostrově bydlel Fouché, bývalý Napoleonův ministr policie",
+          "zh": "据基希说，拿破仑的前警察总长富歇在这座岛上住过",
+          "de": "Nach Kisch wohnte auf dieser Insel Fouché, Napoleons früherer Polizeiminister"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-spymaster-moves-in-1816.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Fouché writes his memoirs and holds a candle for the spy who is copying them under his desk. On the left a footman has steamed open a letter and found nothing but suns and stars, while Fouché's daughter has discovered a pair of boots behind the curtain. On the right his wife's visitor has been staying for a great many cups of coffee. The room is imaginary. The informers among the servants and the opened letters were real.",
+        "cz": "Fouché píše paměti a svítí špehovi, který je pod stolem opisuje. Vlevo sluha otevřel nad párou dopis a našel v něm jen slunce a hvězdy, zatímco Fouchého dcera objevila za závěsem pár bot. Vpravo se návštěvník jeho ženy zdržel už na hodně šálků kávy. Pokoj je vymyšlený. Donašeči mezi sluhy a otevírané dopisy ale skuteční byli.",
+        "zh": "富歇一边写回忆录，一边举着蜡烛，给桌子底下抄稿子的密探照亮。左边的听差用蒸汽拆开一封信，里面全是太阳和星星；富歇的女儿发现窗帘后面藏着一双靴子。右边，来看他妻子的客人已经喝了好多杯咖啡。这个房间是想象出来的，仆人里的眼线和被拆开的信，却是真的。",
+        "de": "Fouché schreibt seine Memoiren und leuchtet dem Spitzel, der sie unter dem Schreibtisch abschreibt. Links hat ein Diener über Dampf einen Brief geöffnet und nur Sonnen und Sterne gefunden, während Fouchés Tochter hinter dem Vorhang ein Paar Stiefel entdeckt hat. Rechts ist der Besucher seiner Frau schon viele Tassen Kaffee lang geblieben. Das Zimmer ist erfunden. Die Zuträger unter den Dienern und die geöffneten Briefe gab es wirklich."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Fouch%C3%A9",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1816",
+          "description": {
+            "en": "Radio Prague on Fouché's exile in Prague (in French)",
+            "cz": "Radio Praha o Fouchého pražském vyhnanství (francouzsky)",
+            "zh": "布拉格广播电台：富歇在布拉格的流亡（法语）",
+            "de": "Radio Prag über Fouchés Prager Exil (französisch)"
+          },
+          "url": "https://radio.cz/fr/rubrique/histoire/lexil-pragois-de-fouche"
+        },
+        {
+          "label": "1816",
+          "description": {
+            "en": "Egon Erwin Kisch, “The Police Minister's Young Wife”, from Prager Pitaval (in German)",
+            "cz": "Egon Erwin Kisch: „Mladá žena ministra policie“, z knihy Pražský pitaval (německy)",
+            "zh": "埃贡·埃尔温·基希《警察部长的年轻妻子》，选自《布拉格奇案录》（德语）",
+            "de": "Egon Erwin Kisch: „Des Polizeiministers junge Frau“, aus dem „Prager Pitaval“"
+          },
+          "url": "https://projekt-gutenberg.org/authors/egon-erwin-kisch/books/prager-pitaval/chapter/18"
+        }
+      ]
+    }
+  },
   // Sources: court decrees of 23 Aug 1784 and 20 Jan 1785 (Kropatschek, Handbuch) after M. Lorenz, "Mozart and the
   // Myth of Reusable Coffins" (Vienna dropped paragraphs 4-6; Richter 1787); kulanuvrodopisnyblog.blogspot.com 2014/03
   // (Vavak, Pameti II/1, pp. 46-52: the coffin floor opening "like a little door", women weeping in church, Smrkovice,

@@ -48755,6 +48755,55 @@ Von hier ist es nicht weit zum Schlossplatz mit der Dreifaltigkeitssäule, mehr 
 🎁 Bonus: Eine Tafel im Schlossgarten erinnert an den Tag, an dem Goethe und Beethoven beim Spaziergang der kaiserlichen Familie begegneten. Goethe trat zur Seite und verbeugte sich, Beethoven ging mitten hindurch. Eine wunderbare Geschichte, und die meisten Forscher halten sie für erfunden. Auch das Schwein hat sein Denkmal: Im Kurpark fließt an einem Brunnen von 1862 das Wasser aus Schweineköpfen.`,
     },
   },
+  {
+    // 2026-12-23, user's coordinates. Sources: zamek-kynzvart.cz (history, park places, visiting rules: park open all year, free), kudyznudy.cz (mummies, daguerreotype), novinky.cz 7 Aug 2020 (Dumas's desk),
+    // cs.wikipedia (Karel Huss; Bolševník velkolepý: the tsar's gift of hogweed seeds could not be proved).
+    name: 'Kynžvart Chateau',
+    slug: 'zamek-kynzvart',
+    localizedNames: { cz: 'Zámek Kynžvart', zh: '金日瓦特城堡', de: 'Schloss Königswart' },
+    labels: ['chateau', 'museum', 'park', 'classicism', 'outside'],
+    coordinates: { lat: 50.004156822038745, lng: 12.606019253302714 },
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Kyn%C5%BEvart_Castle',
+    rarity: 'epic',
+    description: {
+      en: `Prince Metternich, chancellor of Austria, spent his working life making sure that nothing in Europe changed. At home he collected everything that was out of the ordinary. His summer house near Mariánské Lázně has two Egyptian mummies, a writer's desk and a museum that was looked after by an executioner.
+
+The Metternichs came from the Rhineland and got the estate after the Battle of White Mountain. The chancellor had their Baroque house rebuilt between 1820 and 1839 by the architect Pietro Nobile, in the calm, cream-yellow Classical style you see now. In 1848 the revolution threw him out of office and he fled to London. Three years later he was back in Austria, and he often stayed here until his death.
+
+The mummies were a present from the viceroy of Egypt. One of them was a priest some 3,500 years ago. Alexandre Dumas's desk is here too, and so is one of the oldest photographs in the world, which its inventor Daguerre dedicated to the chancellor in 1839. The first keeper of the museum was Karl Huss, the last executioner of Cheb. He had hanged his first thief before he was fifteen, but he much preferred collecting coins and minerals, and Goethe used to call on him to see them. In 1828 he brought his whole collection here on four wagons and stayed for the rest of his life.
+
+Around the house lies one of the largest chateau parks in the country, with ponds, a forest chapel and what is said to be the biggest spruce in the Czech Republic. A granite obelisk stands on a hill in honour of the two emperors Metternich served. The inscription says that justice is the foundation of government. It does not mention the secret police.
+
+🎁 Bonus: giant hogweed, the towering weed whose sap burns the skin, was once planted in this park as an ornament. People say the Russian tsar gave Metternich the seeds at the Congress of Vienna. Botanists have looked into it and found no proof. If you meet the plant, admire it from a distance.`,
+      cz: `Kníže Metternich, rakouský kancléř, se celý pracovní život staral o to, aby se v Evropě nic nezměnilo. Doma zato sbíral všechno, co bylo neobvyklé. V jeho letním sídle u Mariánských Lázní jsou dvě egyptské mumie, psací stůl slavného spisovatele a muzeum, o které se staral kat.
+
+Metternichové přišli z Porýní a panství získali po bitvě na Bílé hoře. Kancléř dal jejich barokní zámek v letech 1820 až 1839 přestavět architektem Pietrem Nobilem do klidného, krémově žlutého klasicismu, který vidíte dnes. V roce 1848 ho revoluce připravila o úřad a on uprchl do Londýna. Za tři roky byl zpátky v Rakousku a až do smrti sem často jezdil.
+
+Mumie poslal darem egyptský místokrál. Jedna z nich byla asi před 3500 lety knězem. Je tu i psací stůl Alexandra Dumase a jedna z nejstarších fotografií na světě, kterou její vynálezce Daguerre v roce 1839 kancléři věnoval. Prvním správcem muzea byl Karel Huss, poslední chebský kat. Prvního zloděje pověsil, když mu ještě nebylo patnáct, ale mnohem radši sbíral mince a minerály a chodil se na ně dívat i Goethe. V roce 1828 přivezl celou sbírku na čtyřech vozech sem a zůstal tu do konce života.
+
+Kolem zámku leží jeden z největších zámeckých parků v zemi, s rybníky, lesní kaplí a prý i největším smrkem v České republice. Na kopci stojí žulový obelisk na počest dvou císařů, kterým Metternich sloužil. Nápis říká, že spravedlnost je základem vlády. O tajné policii se nezmiňuje.
+
+🎁 Bonus: bolševník velkolepý, obří plevel, jehož šťáva pálí kůži, se v tomto parku kdysi pěstoval pro okrasu. Semena prý dal Metternichovi ruský car na Vídeňském kongresu. Botanici to prověřili a žádný důkaz nenašli. Pokud rostlinu potkáte, obdivujte ji zdálky.`,
+      zh: `奥地利首相梅特涅，一辈子的工作就是让欧洲什么都别变。回到家里，他却专爱收藏稀奇古怪的东西。这座玛丽亚温泉市附近的夏宫里，有两具埃及木乃伊、一张大作家的书桌，还有一间由刽子手看管的博物馆。
+
+梅特涅家族来自莱茵河畔，白山战役之后得到了这片领地。1820到1839年，首相请建筑师彼得罗·诺比莱改建了原来的巴洛克宅邸，成了今天这座奶黄色的古典主义城堡，端庄安静。1848年，革命把他赶下台，他逃去了伦敦。三年后他回到奥地利，直到去世前，常来这里小住。
+
+木乃伊是埃及总督送的礼物，其中一位在大约3500年前是祭司。这里还有大仲马的书桌，以及世界上最古老的照片之一，1839年由发明者达盖尔亲笔题赠给首相。博物馆的第一任管理员叫卡尔·胡斯，是海布的最后一位刽子手。他不到十五岁就绞死了第一个小偷，可他更喜欢收集钱币和矿石，歌德也常去他家看藏品。1828年，他用四辆马车把全部收藏运到这里，从此再没离开。
+
+城堡四周是全国最大的城堡园林之一，有池塘，有林中小礼拜堂，据说还有捷克最大的一棵云杉。山丘上立着一座花岗岩方尖碑，纪念梅特涅侍奉过的两位皇帝。碑文写着：公正是治国的根基。秘密警察的事，碑上没提。
+
+🎁 彩蛋：巨型独活是一种比人还高的野草，汁液会灼伤皮肤，当年却是这座园林里的观赏植物。传说种子是俄国沙皇在维也纳会议上送给梅特涅的。植物学家查了一番，没找到证据。万一碰上它，远远欣赏就好。`,
+      de: `Fürst Metternich, der österreichische Kanzler, sorgte sein ganzes Berufsleben lang dafür, dass sich in Europa nichts änderte. Zu Hause sammelte er alles, was aus dem Rahmen fiel. In seinem Sommersitz bei Marienbad gibt es zwei ägyptische Mumien, den Schreibtisch eines berühmten Schriftstellers und ein Museum, um das sich ein Scharfrichter kümmerte.
+
+Die Metternichs kamen aus dem Rheinland und erhielten die Herrschaft nach der Schlacht am Weißen Berg. Der Kanzler ließ ihr Barockschloss zwischen 1820 und 1839 vom Architekten Pietro Nobile umbauen, in dem ruhigen, cremegelben Klassizismus, den man heute sieht. 1848 brachte ihn die Revolution um sein Amt, und er floh nach London. Drei Jahre später war er wieder in Österreich und kam bis zu seinem Tod oft hierher.
+
+Die Mumien schenkte ihm der Vizekönig von Ägypten. Eine von ihnen war vor rund 3500 Jahren Priester. Auch der Schreibtisch von Alexandre Dumas steht hier, und dazu gibt es eine der ältesten Fotografien der Welt, die ihr Erfinder Daguerre dem Kanzler 1839 widmete. Der erste Verwalter des Museums war Karl Huss, der letzte Scharfrichter von Eger. Seinen ersten Dieb hatte er gehängt, als er noch keine fünfzehn war, doch viel lieber sammelte er Münzen und Mineralien, und auch Goethe kam, um sie anzusehen. 1828 brachte er seine ganze Sammlung auf vier Wagen hierher und blieb bis an sein Lebensende.
+
+Rund um das Schloss liegt einer der größten Schlossparks des Landes, mit Teichen, einer Waldkapelle und der angeblich größten Fichte Tschechiens. Auf einem Hügel steht ein Obelisk aus Granit zu Ehren der beiden Kaiser, denen Metternich diente. Die Inschrift sagt, Gerechtigkeit sei die Grundlage der Herrschaft. Die Geheimpolizei erwähnt sie nicht.
+
+🎁 Bonus: Der Riesenbärenklau, ein übermannshohes Unkraut, dessen Saft die Haut verbrennt, wurde in diesem Park einst als Zierpflanze gehalten. Die Samen soll der russische Zar Metternich auf dem Wiener Kongress geschenkt haben. Botaniker sind der Sache nachgegangen und haben keinen Beweis gefunden. Wer der Pflanze begegnet, bewundert sie besser aus der Ferne.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

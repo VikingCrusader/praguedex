@@ -43,7 +43,7 @@
   --card-bottom: #151a35;
   --zh-caption-font: "LXGW WenKai TC", "Noto Serif SC", "Noto Serif TC", serif;
   --zh-caption-weight: 300;
-  --zh-sidebar-font: "Noto Serif SC", "Noto Serif TC", "Source Han Serif SC", serif;
+  --zh-sidebar-font: var(--zh-ui-font);
   --zh-sidebar-item-weight: 400;
   --zh-sidebar-year-weight: 400;
   --rarity-common: #EBE8D9;
@@ -121,12 +121,10 @@ textarea {
 }
 
 /* ── Chinese font overrides ─────────────────────────────── */
-/* Chinese UI text was the ArkPixel pixel face; switched to LXGW WenKai TC
-   (kaishu) everywhere on 2026-10-09 at the user's request. */
+/* Chinese UI text: 霞鹜新晰黑 ("Praguedex Hei") since 2026-12-23, LXGW WenKai
+   before. The whole scheme is at the end of this file. */
 html[data-lang="zh"] body {
-  font-family:
-    "LXGW WenKai TC", "Microsoft YaHei", "ZCOOL QingKe HuangYou", "Noto Sans SC",
-    "PingFang SC", "Hiragino Sans GB", "SimHei", sans-serif;
+  font-family: var(--zh-ui-font);
   /* Latin UI fonts (Alegreya Sans) default to old-style figures, which next
      to Chinese characters look like subscripts ("布拉格1区"). */
   font-variant-numeric: lining-nums;
@@ -155,17 +153,13 @@ html[data-lang="zh"] .navbar__user,
 html[data-lang="zh"] .guide-h3,
 html[data-lang="zh"] .guide-faq__q,
 html[data-lang="zh"] .toast {
-  font-family:
-    "LXGW WenKai TC", "PingFang SC", "-apple-system", "Microsoft YaHei",
-    "Noto Sans SC", "SimHei", sans-serif !important;
+  font-family: var(--zh-ui-font) !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
 }
 
 html[data-lang="zh"] [style*="--ui-font"] {
-  font-family:
-    "LXGW WenKai TC", "PingFang SC", "-apple-system", "Microsoft YaHei",
-    "Noto Sans SC", "SimHei", sans-serif !important;
+  font-family: var(--zh-ui-font) !important;
   letter-spacing: 0 !important;
 }
 
@@ -302,14 +296,7 @@ html:not([data-lang="zh"]) .filter-bar__search,
 html:not([data-lang="zh"]) .filter-btn,
 html:not([data-lang="zh"]) .explore-stats,
 html:not([data-lang="zh"]) .guide-h2,
-html:not([data-lang="zh"]) .guide-h3,
-/* .detail-desc.detail-desc--teaser (not just .detail-desc--teaser alone):
-   the teaser <p> always carries both classes together, and .detail-desc
-   below is styled Crimson Pro — an equal-specificity single-class
-   selector would lose to it by source order. The compound selector here
-   outranks that plain .detail-desc rule so the teaser wins regardless of
-   which block comes first in the file. */
-html:not([data-lang="zh"]) .detail-desc.detail-desc--teaser {
+html:not([data-lang="zh"]) .guide-h3 {
   font-family: "Cinzel", serif;
   /* Cinzel has no true italic face and no weight below 400 — the
      font-style: italic set on these classes elsewhere was forcing a
@@ -434,63 +421,29 @@ html:not([data-lang="zh"]) .history-era-divider__title {
   font-weight: 700;
 }
 
-/* Guide, Draw and Dashboard body text in Alegreya Sans (2026-10-09, user
-   request: Cinzel and Crimson Pro read too thin there). Headings on these
-   pages keep their own faces. */
-html:not([data-lang="zh"]) .guide-body,
-html:not([data-lang="zh"]) .guide-cat,
-html:not([data-lang="zh"]) .guide-tip,
-html:not([data-lang="zh"]) .guide-faq__a,
-html:not([data-lang="zh"]) .guide-intro,
-html:not([data-lang="zh"]) .guide-challenge {
-  font-family: var(--ui-font-text);
-}
-html:not([data-lang="zh"]) .guide-challenge {
-  font-weight: 500;
-}
+html:not([data-lang="zh"]) .guide-cat { font-family: var(--ui-font-text); }
 
-/* History Timeline body copy is Alegreya (2026-10-08, user's pick, after
-   trying EB Garamond and Literata), and Location descriptions too (both
-   LocationDetail and MapPage's sidebar use .detail-desc). EN/CZ only;
-   Guide stays on Crimson Pro. The Cinzel teaser (.detail-desc--teaser)
-   still wins via its compound selector. */
-html:not([data-lang="zh"]) .detail-desc,
+/* EN/CZ/DE History body copy: Spectral, a slender screen serif that sits
+   well beside zh's 霞鹜新致宋, with open leading (2026-12-23, user's calls;
+   it was LXGW WenKai, and Alegreya before that). Hook lines, quote boxes and
+   captions are LXGW WenKai, titles Palatino. A 68ch line-length cap was tried
+   and removed: it left a gap beside the full-width hook and images. hyphens
+   relies on <html lang>, set per language in LanguageContext. The page-wide
+   History font rule near the end of this file leaves the summary out. */
 html:not([data-lang="zh"]) .history-event__summary {
-  font-family: "Alegreya", Georgia, serif;
-  /* Alegreya's word space is narrow; widened slightly (2026-10-08). */
-  word-spacing: 0.06em;
-  /* 400 read too faint; same weight in both themes (2026-10-08). */
-  font-weight: 500;
-}
-
-/* history.css sets .history-event__summary to 16px/1.6 with no explicit
-   weight (Crimson Pro's default 400), noticeably smaller/thinner/tighter
-   than the same long-form-body convention used elsewhere on the site
-   (.detail-desc and .guide-body are both 18px, see pixelart.css) — bumped
-   to match and pinned an explicit medium weight, since 400 read as too
-   thin for a full paragraph at this size. EN/CZ only, same as the family
-   swap above; ZH's body copy uses a different font stack and wasn't
-   reported as an issue. */
-html:not([data-lang="zh"]) .history-event__summary {
-  /* User's spec (2026-10-08): warm off-white, 18px/1.7. A 68ch line-length
-     cap was tried and removed: it left a gap beside the full-width hook
-     and images. hyphens relies on <html lang>, set per language in
-     LanguageContext. */
-  font-size: 1.125rem;
-  line-height: 1.7;
+  font-family: "Spectral", Georgia, serif;
+  font-weight: 400;
+  font-size: 18.5px;
+  line-height: 1.85;
   hyphens: auto;
   text-wrap: pretty;
 }
-/* Guide page body copy uses the History Timeline body spec above
-   (2026-10-09, user request): Alegreya 500, 18px/1.7, same colour and
-   spacing. EN/CZ only, like History. Draw shares .guide-body but keeps
+html:not([data-lang="zh"]) .history-event__summary .history-event__bold { font-weight: 600; }
+/* Guide page body copy (2026-10-09, user request): 18px/1.7, EN/CZ only. Draw shares .guide-body but keeps
    its own face, hence :not(.draw-page). Inline rarity colours still win. */
 html:not([data-lang="zh"]) .guide-page:not(.draw-page) .guide-body,
 html:not([data-lang="zh"]) .guide-page:not(.draw-page) .guide-tip,
 html:not([data-lang="zh"]) .guide-page:not(.draw-page) .guide-faq__a {
-  font-family: "Alegreya", Georgia, serif;
-  font-weight: 500;
-  word-spacing: 0.06em;
   font-size: 1.125rem;
   line-height: 1.7;
   color: var(--text-body);
@@ -1052,7 +1005,6 @@ html[data-lang="zh"] .explore-title {
   --zh-caption-font: "LXGW WenKai TC", "Noto Serif SC", "Noto Serif TC", serif;
   --zh-caption-weight: 400;
   --zh-caption-color: var(--gold);
-  --zh-sidebar-font: "Noto Sans SC", "Noto Sans TC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --zh-sidebar-item-weight: 500;
   --zh-sidebar-year-weight: 700;
   /* Darkened so the small rarity/distance text on cards stays >= 4.5:1
@@ -1089,13 +1041,6 @@ html:not([data-lang="zh"]) .detail-label-pill,
 html:not([data-lang="zh"]) .detail-collected,
 html[data-lang="zh"] .detail-title-czname {
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", serif !important;
-  font-weight: 700;
-}
-
-/* History Timeline quote box body text: Palatino, bold, EN/CZ
-   (2026-10-09, user request). */
-html:not([data-lang="zh"]) .history-event__quote-text {
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", serif;
   font-weight: 700;
 }
 
@@ -1181,19 +1126,81 @@ html[data-lang="zh"] .navbar .navbar__user {
   src: url("/fonts/lxgw-wenkai-tc-700-latin.woff2") format("woff2");
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
+/* Spectral (OFL), EN/CZ/DE History body text; the browser fetches it only
+   where it is used. */
+@font-face {
+  font-family: "Spectral";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/spectral-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Spectral";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/spectral-400-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/spectral-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Spectral";
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/spectral-600-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/spectral-400i-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/spectral-400i-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Ysabeau Office (OFL), one variable file per slice, the EN/CZ/DE interface. */
+@font-face {
+  font-family: "Ysabeau Office";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/ysabeau-office-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Ysabeau Office";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/ysabeau-office-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
 @font-face {
   font-family: "Reading Punctuation";
   src: local("Georgia"), local("Times New Roman"), local("Noto Serif");
   unicode-range: U+2026, U+00B7;
 }
-:root { --reading-font: "Reading Punctuation", "LXGW WenKai TC", "Alegreya Sans", sans-serif; }
-html:not([data-lang="zh"]) .detail-desc,
-html:not([data-lang="zh"]) .detail-desc p,
+:root {
+  /* LXGW WenKai: History's hook lines, quote boxes and captions in EN/CZ/DE. */
+  --hand-font: "Reading Punctuation", "LXGW WenKai TC", serif;
+  /* Everything meant to be read as a sentence, EN/CZ/DE. */
+  --reading-font: "Spectral", Georgia, serif;
+}
 html:not([data-lang="zh"]) .loc-card__story > p,
 html:not([data-lang="zh"]) .card-preview,
 html:not([data-lang="zh"]) .card-preview *,
-html:not([data-lang="zh"]) .area-guide__text p,
-html:not([data-lang="zh"]) .history-event__summary,
 html:not([data-lang="zh"]) .history-event__hook,
 html:not([data-lang="zh"]) .guide-page:not(.draw-page) .guide-body,
 html:not([data-lang="zh"]) .guide-page:not(.draw-page) .guide-intro,
@@ -1204,19 +1211,19 @@ html:not([data-lang="zh"]) .explore-side,
 /* The whole side column, its blackletter headings (.px-title) excepted. */
 html:not([data-lang="zh"]) .explore-side *:not(.px-title):not(.px-title *),
 html:not([data-lang="zh"]) .ach-modal__flavor {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
 }
 html:not([data-lang="zh"]) .explore-side input::placeholder {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
   font-weight: 400;
 }
 
-/* EN/CZ: the navbar (not the blackletter logo), in bold, and the cards on Explore. */
+/* EN/CZ: the navbar (not the blackletter logo), and the cards on Explore. */
+html:not([data-lang="zh"]) .navbar *:not(.navbar__logo):not(.navbar__logo *) {
+  font-family: var(--ui-font) !important;
+  font-weight: 600;
+}
 @media (min-width: 601px) {
-  html:not([data-lang="zh"]) .navbar *:not(.navbar__logo):not(.navbar__logo *) {
-    font-family: var(--reading-font) !important;
-    font-weight: 700;
-  }
   html:not([data-lang="zh"]) .navbar .navbar__link { font-size: 17px; }
 }
 html:not([data-lang="zh"]) .explore-page .loc-card,
@@ -1225,36 +1232,19 @@ html:not([data-lang="zh"]) .pack-detail__cards .loc-card,
 html:not([data-lang="zh"]) .pack-detail__cards .loc-card *,
 html:not([data-lang="zh"]) .card-showcase .loc-card,
 html:not([data-lang="zh"]) .card-showcase .loc-card * {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
 }
 
-/* EN/CZ: quote boxes in the same face as the History titles; Explore's count, sort button and its dropdown in the reading font. */
-html:not([data-lang="zh"]) .history-event__quote-text {
-  font-family: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", serif;
-}
+/* EN/CZ: Explore's count, sort button and its dropdown in the reading font. */
 html:not([data-lang="zh"]) .explore-page .explore-sortbar,
 html:not([data-lang="zh"]) .explore-page .explore-sortbar * {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
 }
 
 /* EN/CZ: the whole profile in the reading font, its page title in blackletter; a card's detail pop-up keeps the shared look. */
 html:not([data-lang="zh"]) .dashboard-page,
-html:not([data-lang="zh"]) .dashboard-page *:not(.dashboard-title):not(.px-modal--detail):not(.px-modal--detail *):not(.ach-row__name):not(.ach-modal__name):not(.ach-tile__name):not(.ach-unlock__name):not(.rarity-compact__name):not(.card-strip__empty):not(.card-strip__empty *):not(.stat-card--rank-top .stat-card__label) {
-  font-family: var(--reading-font) !important;
-}
-/* Too narrow for the wider face: these labels keep the original font. */
-html:not([data-lang="zh"]) .dashboard-page .rarity-compact__name,
-html:not([data-lang="zh"]) .dashboard-page .card-strip__empty,
-html:not([data-lang="zh"]) .dashboard-page .card-strip__empty * {
-  font-family: "Alegreya Sans", sans-serif !important;
-}
-html:not([data-lang="zh"]) .dashboard-page .stat-card--rank-top .stat-card__label {
-  font-family: "Alegreya Sans SC", "Alegreya Sans", sans-serif !important;
-}
-/* Narrow phones: the level badge keeps the original font, or the row runs past the screen. */
-@media (max-width: 600px) {
-  html:not([data-lang="zh"]) #root .dashboard-page .level-badge,
-  html:not([data-lang="zh"]) #root .dashboard-page .level-badge * { font-family: "Alegreya Sans", sans-serif !important; }
+html:not([data-lang="zh"]) .dashboard-page *:not(.dashboard-title):not(.px-modal--detail):not(.px-modal--detail *):not(.ach-row__name):not(.ach-modal__name):not(.ach-tile__name):not(.ach-unlock__name) {
+  font-family: var(--ui-font) !important;
 }
 html:not([data-lang="zh"]) .dashboard-title {
   font-family: "Manufacturing Consent", serif !important;
@@ -1284,7 +1274,7 @@ html:not([data-lang="zh"]) :is(#root, body) .hunt-page .hunt-title { font-size: 
   .dashboard-head { flex-wrap: wrap !important; }
   .dashboard-head .dashboard-actions { flex: 1 1 100% !important; flex-wrap: nowrap !important; gap: 5px !important; }
   .dashboard-head .dashboard-actions > .px-btn {
-    flex: 1 1 auto; min-width: 0; padding: 7px 2px; text-align: center;
+    flex: 1 1 auto; min-width: 0; padding: 7px 2px; text-align: center; justify-content: center;
     font-size: 11px !important; letter-spacing: 0 !important; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   }
 }
@@ -1304,9 +1294,9 @@ html:not([data-lang="zh"]) .explore-page .explore-sortbar .filter-btn { white-sp
 html:not([data-lang="zh"]) .explore-page .explore-header *:not(.px-title):not(.px-title *),
 html:not([data-lang="zh"]) .explore-page .filter-bar,
 html:not([data-lang="zh"]) .explore-page .filter-bar * {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
 }
-html:not([data-lang="zh"]) .explore-page .filter-bar input::placeholder { font-family: var(--reading-font) !important; font-weight: 400; }
+html:not([data-lang="zh"]) .explore-page .filter-bar input::placeholder { font-family: var(--ui-font) !important; font-weight: 400; }
 
 /* EN/CZ: the card detail, Map, Achievements and Treasure Hunt in the reading font (page titles, achievement names and difficulty badges keep theirs). */
 html:not([data-lang="zh"]) .px-modal--detail,
@@ -1321,14 +1311,14 @@ html:not([data-lang="zh"]) .ach-unlock,
 html:not([data-lang="zh"]) .ach-unlock *:not(.ach-row__name):not(.ach-modal__name):not(.ach-tile__name):not(.ach-unlock__name),
 html:not([data-lang="zh"]) .draw-page,
 html:not([data-lang="zh"]) .draw-page *:not(h1) {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
 }
 
 /* ZH: the Czech name on Explore cards in LXGW WenKai too. */
 html[data-lang="zh"] .explore-page .loc-card__cz-name,
 html[data-lang="zh"] .pack-detail__cards .loc-card__cz-name,
 html[data-lang="zh"] .card-showcase .loc-card__cz-name {
-  font-family: var(--reading-font) !important;
+  font-family: var(--hand-font) !important;
 }
 
 /* EN/CZ: a card's name is Palatino everywhere (grid, hover preview, detail, Map, profile); its Czech line stays in the reading font. :is(#root, body) outranks the page-wide rules and also reaches portals. */
@@ -1400,30 +1390,26 @@ html:not([data-lang="zh"]) #root .explore-side .explore-next__name {
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", serif !important;
 }
 
-/* EN/CZ History: everything in the reading font but the titles, quote boxes, badges and names. */
-html:not([data-lang="zh"]) .history-page *:not(.px-title):not(.history-event__title):not(.history-event__title *):not(.history-era-divider__title):not(.history-era-divider__title *):not(.history-event__quote-text):not(.history-event__quote-text *):not(.ach-badge-pill):not(.history-axis__era-label):not(.history-event__achievement-name):not(.history-axis__name) {
-  font-family: var(--reading-font) !important;
+/* EN/CZ History: everything in the interface font but the titles, body text (Spectral), badges and names. */
+html:not([data-lang="zh"]) .history-page *:not(.px-title):not(.history-event__title):not(.history-event__title *):not(.history-era-divider__title):not(.history-era-divider__title *):not(.history-event__summary):not(.history-event__summary *):not(.ach-badge-pill):not(.history-axis__era-label):not(.history-event__achievement-name) {
+  font-family: var(--ui-font) !important;
 }
 html:not([data-lang="zh"]) .history-page .history-axis__era-label,
 html:not([data-lang="zh"]) .history-page .history-event__achievement-name {
   font-family: "Palatino Linotype", "Book Antiqua", Palatino, "URW Palladio L", serif !important;
 }
-/* The timeline's event names are cut short in the wider face: they keep the original font. */
-html:not([data-lang="zh"]) .history-page .history-axis__name { font-family: "Alegreya Sans", sans-serif !important; }
 /* The treasure hunt's longer buttons wrap inside their panel. On phones the
    buttons (.hunt-panel__actions) sit outside .hunt-panel, so name them too:
    "Nächsten Hinweis kaufen: Welches Moldauufer (dann 5×)" ran off the screen. */
 html:not([data-lang="zh"]) .hunt-panel .px-btn,
 html:not([data-lang="zh"]) .hunt-panel__actions .px-btn { white-space: normal; max-width: 100%; box-sizing: border-box; justify-content: center; text-align: center; }
 
-/* EN/CZ: the reading font is now the default. Places that keep another face either name it
-   outright or, like the phone navbar, get the old values back here. */
+/* EN/CZ/DE: the interface face (navigation, buttons, filters, labels, numbers,
+   forms) is Ysabeau Office, a slender humanist sans on Garamond's skeleton
+   (2026-12-23, user's pick; LXGW WenKai before). Phones included. */
 html:not([data-lang="zh"]) {
-  --ui-font: var(--reading-font);
-  --ui-font-text: var(--reading-font);
-}
-@media (max-width: 600px) {
-  html:not([data-lang="zh"]) .navbar { --ui-font: "Alegreya Sans SC", "Alegreya Sans", sans-serif; --ui-font-text: "Alegreya Sans", sans-serif; }
+  --ui-font: "Ysabeau Office", "Alegreya Sans", sans-serif;
+  --ui-font-text: var(--ui-font);
 }
 html:not([data-lang="zh"]) .leaderboard-page *:not(h1),
 html:not([data-lang="zh"]) .auth-page *:not(h1):not(.px-title),
@@ -1431,7 +1417,7 @@ html:not([data-lang="zh"]) .privacy-page *:not(h1),
 html:not([data-lang="zh"]) .location-consent__box,
 html:not([data-lang="zh"]) .location-consent__box *,
 html:not([data-lang="zh"]) .area-guide *:not(.px-title) {
-  font-family: var(--reading-font) !important;
+  font-family: var(--ui-font) !important;
 }
 
 /* 霞鹜新致宋 ("Praguedex Song", styles/songFont.css) beyond History and the
@@ -1450,4 +1436,218 @@ html[data-lang="zh"] :is(#root, body) :is(.area-guide__title, .area-guide__headi
   font-family: "Praguedex Song", "Noto Serif SC", "Noto Serif TC", serif !important;
   font-weight: 400 !important;
   -webkit-text-stroke: 0.04em currentColor;
+}
+
+/* EN/CZ/DE: the same places in Spectral, like the History body text
+   (2026-12-23, user's call): card and pack stories with the locked teaser
+   (upright, still muted), area-guide text, achievement stories. Short or
+   practical text (guide page, hunt rules, card backs, hover previews,
+   labels) keeps its own sizes, see the next block. */
+html:not([data-lang="zh"]) :is(#root, body) :is(.detail-desc, .area-guide__section p, .ach-modal__story p) {
+  font-family: "Spectral", Georgia, serif !important;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18.5px;
+  line-height: 1.85;
+  hyphens: auto;
+  text-wrap: pretty;
+}
+/* A narrower window: a little smaller and tighter. */
+html:not([data-lang="zh"]) :is(#root, body) .ach-modal__story p { font-size: 17px; line-height: 1.75; }
+
+/* Every language, the rule for the whole interface: serif to read, sans to press
+   (2026-12-23, user's call). Every sentence is Spectral (新致宋 in Chinese), at the size its own
+   page sets; what sits inside it (bold, links, plain spans) follows. New
+   sentence-like text joins this list. Card faces keep their Cinzel labels,
+   rarity and distance (user: never change those). */
+html[data-lang] :is(#root, body) :is(
+  .guide-body, .guide-intro, .guide-tip, .guide-faq__a, .guide-challenge, .guide-tile__teaser, .guide-tile__local, .guide-board__challenge, .guide-board__tagline,
+  .guide-board__hint, .guide-welcome__lead, .guide-welcome__note, .guide-history__line, .guide-demo__hint,
+  .guide-install__caption, .guide-screens__text, .guide-window__text,
+  .ach-row__flavor, .ach-modal__flavor, .ach-modal__req, .ach-unlock__flavor, .card-ach__flavor, .history-event__achievement-flavor,
+  .explore-area-blurb, .explore-rarity-blurb, .explore-showcase-hint, .explore-applied__text, .explore-applied__default,
+  .explore-applied__note, .tag-info__blurb, .map-info__blurb, .map-info__empty, .map-bottom__empty, .district-map__caption-hint,
+  .loc-card__story > p, .card-preview__text, .card-preview__hint, .detail-story-wait, .pack-detail__hint, .pack-open__text,
+  .card-showcase__hint, .card-strip__empty, .area-guide__soon,
+  .hunt-comic__text, .hunt-comic__lead, .hunt-table__note, .hunt-finds-box__empty, .hunt-map__caption,
+  .history-hero p, .history-era-intro__line, .history-era-divider__tagline, .history-book__no-landmarks,
+  .subtitle, .ci-reward__note, .levelup-modal__subtitle, .settings-row__note, .week-card__note, .auth-prefs__note,
+  .more-tile__blurb, .install-prompt__text, .location-consent__box p, .privacy-page p, .privacy-page li, .privacy-consent__hint
+) {
+  font-family: var(--reading-font) !important;
+  font-weight: 400;
+  -webkit-text-stroke: var(--reading-stroke, 0) currentColor;
+}
+html[data-lang] :is(#root, body) :is(
+  .guide-body, .guide-intro, .guide-tip, .guide-faq__a, .guide-challenge, .guide-tile__teaser, .guide-tile__local, .guide-board__challenge, .guide-board__tagline,
+  .guide-board__hint, .guide-welcome__lead, .guide-welcome__note, .guide-history__line, .guide-demo__hint,
+  .guide-install__caption, .guide-screens__text, .guide-window__text,
+  .ach-row__flavor, .ach-modal__flavor, .ach-modal__req, .ach-unlock__flavor, .card-ach__flavor, .history-event__achievement-flavor,
+  .explore-area-blurb, .explore-rarity-blurb, .explore-showcase-hint, .explore-applied__text, .explore-applied__default,
+  .explore-applied__note, .tag-info__blurb, .map-info__blurb, .map-info__empty, .map-bottom__empty, .district-map__caption-hint,
+  .loc-card__story > p, .card-preview__text, .card-preview__hint, .detail-story-wait, .pack-detail__hint, .pack-open__text,
+  .card-showcase__hint, .card-strip__empty, .area-guide__soon,
+  .hunt-comic__text, .hunt-comic__lead, .hunt-table__note, .hunt-finds-box__empty, .hunt-map__caption,
+  .history-hero p, .history-era-intro__line, .history-era-divider__tagline, .history-book__no-landmarks,
+  .subtitle, .ci-reward__note, .levelup-modal__subtitle, .settings-row__note, .week-card__note, .auth-prefs__note,
+  .more-tile__blurb, .install-prompt__text, .location-consent__box p, .privacy-page p, .privacy-page li, .privacy-consent__hint
+) :is(strong, b, em, i, a, span:not([class])) { font-family: inherit !important; }
+html:not([data-lang="zh"]) :is(#root, body) :is(.guide-body, .guide-tip, .guide-faq__a, .location-consent__box p, .privacy-page p) :is(strong, b) { font-weight: 600; }
+
+/* EN/CZ/DE History: hook lines, quote boxes and captions stay in LXGW WenKai,
+   like notes in a book's margin. */
+html:not([data-lang="zh"]) :is(#root, body) .history-page :is(.history-event__hook, .history-event__quote-text, .history-event__quote-attribution, .history-landmark-caption, .history-event__artefact-caption) {
+  font-family: var(--hand-font) !important;
+}
+
+/* EN/CZ/DE phones: the logo, theme button, language tabs and (guests) the login
+   button always share one row, 320px and up, in Ysabeau Office. German's
+   "Anmelden" is the longest. Measured at 320-430px; recheck after changing the
+   font, the tabs or the label. */
+@media (max-width: 600px) {
+  html:not([data-lang="zh"]) .navbar .navbar__links .navbar__link { font-size: clamp(12px, 3.5vw, 15px); }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__logo { font-size: min(6.1vw, 30px); }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__right .lang-tab { padding: 5px 4px; font-size: clamp(11px, 3.1vw, 13px); }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__right .px-btn--sm { padding: 5px 6px; font-size: clamp(11px, 3.1vw, 13px); }
+}
+@media (max-width: 359px) {
+  html:not([data-lang="zh"]) .navbar { column-gap: 4px; padding-left: 8px; padding-right: 8px; }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__logo { font-size: 5.4vw; gap: 3px; }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__right { gap: 3px; }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__right .lang-tab { padding: 4px 3px; }
+  html:not([data-lang="zh"]) .navbar:not(.navbar--user) .navbar__right .px-btn--sm { padding: 4px 5px; }
+}
+/* Just above phone width the desktop sizes don't fit beside the logo yet. */
+@media (min-width: 601px) and (max-width: 767px) {
+  html:not([data-lang="zh"]) .navbar .navbar__right { gap: 8px; }
+  html:not([data-lang="zh"]) .navbar .navbar__right .lang-tab { padding: 5px 8px; font-size: 13px; }
+  html:not([data-lang="zh"]) .navbar .navbar__right .px-btn--sm { padding: 5px 10px; font-size: 13px; }
+  html:not([data-lang="zh"]) .navbar .navbar__logo { font-size: 26px; }
+  html:not([data-lang="zh"]) .navbar .navbar__user { font-size: 13px; }
+}
+@media (min-width: 601px) and (max-width: 699px) {
+  html:not([data-lang="zh"]) .navbar .navbar__logo { font-size: 20px; gap: 4px; }
+  html:not([data-lang="zh"]) .navbar .navbar__right { gap: 6px; }
+  html:not([data-lang="zh"]) .navbar .navbar__right .lang-tab { padding: 5px 4px; font-size: 12px; }
+  html:not([data-lang="zh"]) .navbar .navbar__right .px-btn--sm { padding: 5px 6px; font-size: 12px; letter-spacing: 0; }
+  html:not([data-lang="zh"]) .navbar .navbar__user { font-size: 12px; }
+  html:not([data-lang="zh"]) .navbar .navbar__links { gap: 2px; }
+  html:not([data-lang="zh"]) .navbar .navbar__links .navbar__link { font-size: 15px; padding: 6px 6px; }
+}
+@media (max-width: 343px) {
+  html:not([data-lang="zh"]) .navbar .navbar__links .navbar__link { font-size: 11.5px; padding: 5px 1px; }
+}
+
+/* ── Chinese: the same scheme (2026-12-23, user's calls) ──────────────
+   宋体 to read, 细黑 to press, 楷体 only in the margins.
+   - 朱雀仿宋: page titles (h1).
+   - 霞鹜新致宋 ("Praguedex Song"): names, section titles and every sentence
+     (the shared list above), digits and Latin in Spectral, since the Song's
+     own are typewriter-like.
+   - 霞鹜新晰黑 屏幕版 ("Praguedex Hei", heiFont.css): navigation, buttons,
+     filters, labels, numbers, forms, timeline; Latin in Ysabeau Office.
+   - LXGW WenKai: History's hook lines, quote boxes, captions, background and
+     overview cards, and the label, rarity and distance on card faces.
+   The Latin faces come without curly quotes, dashes and ellipsis, which must
+   stay full-width Chinese ones. Song and Hei have one weight each: names get
+   their bold from an outline in the text colour. */
+@font-face {
+  font-family: "Ysabeau Latin";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/ysabeau-office-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+1E00-1E9F;
+}
+@font-face {
+  font-family: "Ysabeau Latin";
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/ysabeau-office-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+20AC, U+2212;
+}
+@font-face {
+  font-family: "Spectral Latin";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/spectral-400-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+1E00-1E9F;
+}
+@font-face {
+  font-family: "Spectral Latin";
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/spectral-400-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+20AC, U+2212;
+}
+@font-face {
+  font-family: "Spectral Latin";
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("/fonts/spectral-600-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+1E00-1E9F;
+}
+@font-face {
+  font-family: "Spectral Latin";
+  font-weight: 600 700;
+  font-display: swap;
+  src: url("/fonts/spectral-600-latin.woff2") format("woff2");
+  unicode-range: U+0020-007E, U+00A0-00FF, U+0131, U+0152-0153, U+20AC, U+2212;
+}
+html[data-lang="zh"] {
+  --zh-ui-font: "Ysabeau Latin", "Praguedex Hei", "Noto Sans SC", "Noto Sans TC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --ui-font: var(--zh-ui-font);
+  --ui-font-text: var(--zh-ui-font);
+  --reading-font: "Spectral Latin", "Praguedex Song", "Noto Serif SC", "Noto Serif TC", serif;
+  --reading-stroke: 0.02em;
+  /* Neither face has an italic; a slanted one is only a distortion. */
+  font-synthesis: weight;
+}
+html[data-lang="zh"] :is(#root, body) :is(
+  .px-title, .loc-card__name, .card-strip__name, .level-badge__title, .explore-level__title,
+  .ach-row__name, .ach-tile__name, .ach-badge__name, .ach-modal__name, .ach-unlock__name, .card-ach__name,
+  .guide-tile__title, .guide-h3, .guide-faq__q, .guide-areas__name, .more-tile__title,
+  .history-sidebar__era-title, .history-era-divider__title, .history-event__landmarks-label
+) {
+  font-family: var(--reading-font) !important;
+  font-weight: 400 !important;
+  -webkit-text-stroke: 0.04em currentColor;
+}
+html[data-lang="zh"] :is(#root, body) h1.px-title:not(.app-topbar__title-text) {
+  font-family: "Title Digits", "Zhuque Title", "Praguedex Song", serif !important;
+  -webkit-text-stroke: 0.025em currentColor;
+  letter-spacing: 0.02em !important;
+}
+html[data-lang="zh"] :is(#root, body) h1:is(.achievements-title, .dashboard-title, .leaderboard-title, .privacy-title) { font-size: 32px !important; line-height: 1.2; }
+html[data-lang="zh"] :is(#root, body) :is(.history-event__year, .history-event__reference-maps-link, .history-event__reference-maps-label, .navbar__user, .lang-tab--zh) {
+  font-family: var(--zh-ui-font) !important;
+}
+/* Card faces: everything but the name keeps LXGW WenKai (user: don't change
+   the label, rarity and distance). */
+html[data-lang="zh"] .loc-card,
+html[data-lang="zh"] .loc-card [style*="--ui-font"] {
+  --ui-font: "LXGW WenKai TC", "Microsoft YaHei", "Noto Sans SC", "PingFang SC", sans-serif;
+  --ui-font-text: var(--ui-font);
+  font-family: var(--ui-font) !important;
+}
+
+/* Chinese phones: the logo, theme button and language tabs (with 简 / 繁)
+   share one row too, and for guests the login button. */
+@media (max-width: 600px) {
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__logo { font-size: min(6vw, 30px) !important; }
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__right .lang-tab { padding-left: clamp(3px, 1.2vw, 8px); padding-right: clamp(3px, 1.2vw, 8px); font-size: clamp(11px, 3.1vw, 13px) !important; }
+  html[data-lang="zh"] :is(#root, body) .navbar:not(.navbar--user) .navbar__logo { font-size: min(5.2vw, 28px) !important; }
+  html[data-lang="zh"] :is(#root, body) .navbar:not(.navbar--user) .navbar__right { gap: 3px; }
+  html[data-lang="zh"] :is(#root, body) .navbar:not(.navbar--user) .navbar__right .lang-tab { padding-left: 1vw; padding-right: 1vw; font-size: clamp(10.5px, 2.9vw, 13px) !important; }
+  html[data-lang="zh"] :is(#root, body) .navbar:not(.navbar--user) .navbar__right .px-btn--sm { padding: 5px 1.2vw; font-size: clamp(10.5px, 2.9vw, 13px) !important; }
+}
+/* Just above phone width, signed in or not. */
+@media (min-width: 601px) and (max-width: 767px) {
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__right { gap: 8px; }
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__right .lang-tab { padding: 5px 8px; font-size: 13px !important; }
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__right .px-btn--sm { padding: 5px 8px; }
+}
+@media (min-width: 601px) and (max-width: 699px) {
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__logo { font-size: 25px !important; }
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__right { gap: 5px; }
+  html[data-lang="zh"] :is(#root, body) .navbar .navbar__right .lang-tab { padding: 5px 4px; }
 }

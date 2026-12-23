@@ -2611,7 +2611,8 @@ a.week-card__n:hover, a.week-card__n:focus-visible { text-decoration: underline;
 .district-progress__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin: 0 0 14px; }
 .district-progress__head .district-map__toggle { margin: 0; }
 .district-progress__head .district-map__toggle .filter-btn { padding: 2px 12px; font-size: 13px; }
-.rarity-compact__name { font-size: 13px; max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* Full width: at its text's own width, a fraction of a pixel of overflow made fitText shrink it to the minimum. */
+.rarity-compact__name { font-size: 13px; width: 100%; max-width: 100%; overflow: hidden; text-overflow: clip; white-space: nowrap; }
 .rarity-compact__n { font-weight: 700; font-size: 22px; line-height: 1.2; }
 /* Czech and English names don't fit seven across on a phone: 4 + 3 there. */
 @media (max-width: 600px) {
@@ -4272,7 +4273,7 @@ html .explore-next .explore-next__head .ach-badge-pill:not(.ach-badge-pill--xp) 
 .explore-sortbar:not(.explore-toolbar) .explore-caret { font-size: 0.6em; vertical-align: 0.1em; }
 @media (max-width: 600px) {
   .explore-sortbar:not(.explore-toolbar) .explore-stats { font-size: 13.5px; }
-  :is(#root, body) .explore-sortbar:not(.explore-toolbar) .explore-sortbar__actions .filter-btn { font-size: 12px; }
+  :is(#root, body) .explore-sortbar:not(.explore-toolbar) .explore-sortbar__actions .filter-btn { font-size: 12px; padding-left: 9px; padding-right: 9px; }
 }
 .explore-filter-actions { flex: 1 1 100%; display: flex; gap: 8px; width: 100%; }
 .explore-filter-actions > .filter-btn { flex: 1 1 0; min-width: 0; color: var(--gold); text-align: center; }
@@ -4545,7 +4546,7 @@ html.pwa .ci-reward-wrap { bottom: calc(var(--bottom-nav-h) + 12px); }
   font-family: var(--ui-font); font-size: 12px; line-height: 1.1;
 }
 html[data-lang="zh"] .bottom-nav__label {
-  font-family: "LXGW WenKai TC", "PingFang SC", "-apple-system", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  font-family: var(--zh-ui-font);
   font-size: 13px;
 }
 html:not([data-lang="zh"]) .bottom-nav__tab--active .bottom-nav__label { font-weight: 700; }
@@ -4662,7 +4663,7 @@ button.more-tile { width: 100%; text-align: left; font: inherit; cursor: pointer
 .more-tile__icon .nav-icon { width: 56%; height: 56%; }
 .more-tile__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .more-tile__title { font-family: var(--ui-font); font-size: 18px; color: var(--gold); line-height: 1.2; }
-html[data-lang="zh"] .more-tile__title { font-family: "LXGW WenKai TC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 19px; }
+html[data-lang="zh"] .more-tile__title { font-family: var(--zh-ui-font); font-size: 19px; }
 .more-tile__blurb {
   font-size: 13px; line-height: 1.35; color: var(--text-muted);
   display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden;
@@ -4692,7 +4693,7 @@ html[data-lang="zh"] .more-tile__title { font-family: "LXGW WenKai TC", "PingFan
 .more-page__login { color: var(--gold); }
 /* A link and a button side by side: the same box, so they share a baseline. */
 .more-page__link { display: inline-flex; align-items: center; line-height: 1.4; margin: 0; font-weight: 400; }
-html[data-lang="zh"] .more-page__link { font-family: "LXGW WenKai TC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; }
+html[data-lang="zh"] .more-page__link { font-family: var(--zh-ui-font); font-size: 15px; }
 /* Log out in a muted red (2026-11-26, user's call): same size as Privacy,
    the colour says it leaves the account. Muted on both themes, so it
    doesn't shout next to the gold of the page. */

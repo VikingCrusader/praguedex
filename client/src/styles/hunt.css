@@ -6,6 +6,7 @@
 
 .hunt-header { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
 .hunt-title { font-size: 26px; margin: 0; }
+html[data-lang="zh"] .hunt-page .hunt-title.px-title { font-size: 32px !important; line-height: 1.2; }
 .hunt-tagline { margin: 0; }
 .hunt-tools { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 4px 0 2px; }
 .hunt-tools .filter-btn { min-height: 36px; }

@@ -47,7 +47,7 @@ export default function LeaderboardPage() {
   return (
     <div className="guide-page leaderboard-page">
       <div className="guide-wrap">
-        <h1 className="px-title" style={{ fontSize: 26, marginBottom: 6 }}>{t('leaderboard.title')}</h1>
+        <h1 className="px-title leaderboard-title" style={{ fontSize: 26, marginBottom: 6 }}>{t('leaderboard.title')}</h1>
         <p className="guide-intro">{t('leaderboard.tagline')}</p>
 
         {failed ? (

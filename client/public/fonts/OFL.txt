@@ -1,9 +1,13 @@
 Applies to zhuque-title.woff2 (subset of 朱雀仿宋 / Zhuque Fangsong) and
 title-digits.woff2 (subset of Manufacturing Consent), both built by
-client/scripts/subsetTitleFonts.py.
+client/scripts/subsetTitleFonts.py,
+and to spectral-*.woff2 and ysabeau-office-*.woff2 (Spectral and Ysabeau
+Office, unmodified Latin slices from Google Fonts).
 
 Copyright 2023 JadeFoci (朱雀仿宋 / Zhuque Fangsong, http://www.trionestype.com/)
 Copyright 2019 The Manufacturing Consent Project Authors (https://github.com/googlefonts/manufacturing-consent-font)
+Copyright 2017 The Spectral Project Authors (http://github.com/productiontype/spectral)
+Copyright 2023 The Ysabeau Project Authors (https://github.com/CatharsisFonts/Ysabeau)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:

@@ -678,12 +678,12 @@ html:not([data-lang="zh"]) .ach-unlock__name {
   .ach-row__tier { order: 2; margin-left: auto; }
 }
 
-/* Difficulty badge lettering (2026-11-02, user request): kaishu in Chinese,
+/* Difficulty badge lettering (2026-11-02, user request): the interface face in Chinese,
    Cinzel in English and Czech; on the row badge and the detail's
    difficulty pill (the XP pill keeps the UI font). */
 html[data-lang="zh"] .ach-row__tier,
 html[data-lang="zh"] .ach-badge-pill:not(.ach-badge-pill--xp) {
-  font-family: var(--zh-caption-font);
+  font-family: var(--zh-ui-font);
   font-weight: 700;
   letter-spacing: 0.04em;
 }

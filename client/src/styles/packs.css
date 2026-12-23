@@ -373,6 +373,7 @@
 .pack-shelf__caption { display: flex; flex-direction: column; align-items: center; gap: 0; margin-top: 4px; min-width: 0; text-align: center; }
 .pack-shelf__caption .card-strip__name { width: 100%; }
 .pack-shelf__caption .card-strip__meta { color: var(--text-muted); }
+.profile-body .pack-shelf__empty { white-space: normal; }
 .pack-shelf__empty { margin: 8px 0 0; font-size: 14px; color: var(--text-muted); }
 .pack-shelf__row { display: flex; min-width: 0; }
 .pack-shelf__item { flex: none; }

@@ -129,7 +129,7 @@ export function PrivacyContent({ titleId }) {
 
   return (
     <>
-      <h1 id={titleId} className="px-title" style={{ fontSize: 26, marginBottom: 6 }}>{t('privacy.title')}</h1>
+      <h1 id={titleId} className="px-title privacy-title" style={{ fontSize: 26, marginBottom: 6 }}>{t('privacy.title')}</h1>
       <p className="guide-intro">{t('privacy.updated', { date: UPDATED })}</p>
 
       <section className="privacy-consent" aria-labelledby="privacy-consent-title">

@@ -47,7 +47,9 @@ export default function Navbar() {
     const box = linksRef.current;
     const ro = typeof ResizeObserver !== 'undefined' && box ? new ResizeObserver(place) : null;
     if (ro) ro.observe(box);
-    return () => { window.removeEventListener('resize', place); ro?.disconnect(); };
+    // The links shift when their font arrives, though the box keeps its size.
+    document.fonts?.addEventListener?.('loadingdone', place);
+    return () => { window.removeEventListener('resize', place); document.fonts?.removeEventListener?.('loadingdone', place); ro?.disconnect(); };
   }, [place, user, guest]);
 
   return (

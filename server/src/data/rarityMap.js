@@ -795,6 +795,7 @@ export const EXPEDITION_XP_OVERRIDES = {
   'kriz-svate-ludmily-tetin':               60,  // smallest of the Tetín cards
   'kostel-sv-jana-nepomuckeho-tetin':       60,
   'socha-premysla-otakara-ii':              120, // a statue beside the ceske-budejovice card
+  'socha-jana-pernera':                     120, // a statue beside the zamek-pardubice card
   'vlassky-dvur':                           120, // Kutná Hora: five cards in one day
   'kartuziansky-klaster-valdice':           120, // beside the jicin card, seen from outside only (a prison)
   'sousosi-sv-vojtecha-a-radima-libice':    120, // a statue beside hradiste-libice (60 until it became secret, 2026-11-15)
@@ -848,6 +849,9 @@ export const SECRET_SLUGS = new Set([
   // The memorial on the Austerlitz battlefield (1805), in Moravia; user's call,
   // 2026-12-22.
   'mohyla-miru',
+  // Statue of the engineer who built the 1845 line, outside Pardubice station;
+  // user's call, 2026-12-24.
+  'socha-jana-pernera',
   // Three more near ones with little weight of their own, each tied to a
   // History event (user's call, 2026-11-16): the 1179 battle village, the spa
   // town and the chateau that named the Lobkowicz family.

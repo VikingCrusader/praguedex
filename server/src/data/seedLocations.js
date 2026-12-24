@@ -31002,6 +31002,51 @@ Unterhalb des Schlosses bauten die Pernsteiner auch die Stadt neu, in Stein und 
     },
   },
   {
+    // Secret card, added 2026-12-24 (user's call, coordinates user-supplied) for
+    // the-train-comes-to-town-1845. A second card in Pardubice beside
+    // zamek-pardubice, an exception to the one-card-per-city rule. Sources:
+    // cs.wikipedia (Socha Jana Pernera (Pardubice), Jan Perner), archiweb.cz
+    // 2016 and 2017. A second Perner statue stands at Česká Třebová station.
+    name: 'Statue of Jan Perner',
+    slug: 'socha-jana-pernera',
+    localizedNames: { cz: 'Socha Jana Pernera', zh: '扬·佩尔纳雕像', de: 'Statue von Jan Perner' },
+    labels: ['monument', 'sculpture', 'transport', 'outside'],
+    coordinates: { lat: 50.03264444384863, lng: 15.75733839056231 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Socha_Jana_Pernera_(Pardubice)',
+    description: {
+      en: `Outside Pardubice station stands a man with his feet apart and his arms folded, like someone checking whether the trains are on time. He has every right to. Jan Perner built the line behind him. He has no plinth, only the paving, so you can stand beside him and check together.
+
+Perner was born in 1815 into a family of millers. His father wanted him at the mill, but he went to the Prague polytechnic instead, and then to Germany, Belgium and England to see how railways were made. At twenty-one he was in Russia, working on the country's first railway. He lasted less than a year: he is said to have had a Russian foreman flogged, and he had to leave the country. Back home he became chief engineer of the state railways and led the building of the line from Pardubice to Prague, which opened on 20 August 1845. Three weeks later, on his way back from Moravia, he was standing on the step of a moving carriage when his head hit a post beside the track near Choceň. He rode on to Pardubice, collapsed after getting off, and died the next day at his father's house. He was thirty years and three days old.
+
+The bronze statue is the work of Jaroslav Brož, a sculptor born in Pardubice, and was unveiled on 27 June 2017. It is about 190 centimetres tall, only a little larger than life, because Brož didn't want it to tower over the people around it. Few portraits of Perner survive, so the face follows the way people have come to picture him. He wears an official's uniform with a sabre at his side, and the folded arms are meant to show pride in his work.
+
+🎁 Bonus: Perner is buried in the town cemetery, in a tomb he shares with the architect Ladislav Machoň, whose mother was a Perner. In 2015 a society named after the engineer bought the tomb for one crown, on condition that it repaired it. The statue was dearer. It was budgeted at 250,000 crowns and came to 2.3 million.`,
+      cz: `Před pardubickým nádražím stojí rozkročený muž se založenýma rukama, jako by kontroloval, jestli vlaky jezdí načas. Má na to plné právo. Trať za ním postavil Jan Perner, tedy on sám. Nemá podstavec, stojí rovnou v dlažbě, takže si můžete stoupnout vedle něj a kontrolovat s ním.
+
+Perner se narodil roku 1815 v rodině mlynářů. Otec ho chtěl mít ve mlýně, on ale odešel na pražskou polytechniku a potom do Německa, Belgie a Anglie, aby viděl, jak se staví železnice. V jednadvaceti už pracoval v Rusku na první tamní dráze. Nevydržel tam ani rok: údajně dal zbičovat ruského dozorce a musel ze země odejít. Doma se stal vrchním inženýrem státních drah a vedl stavbu trati z Pardubic do Prahy, otevřené 20. srpna 1845. O tři týdny později se vracel z Moravy, stál na schůdku jedoucího vagonu a u Chocně narazil hlavou do sloupku vedle kolejí. Dojel do Pardubic, po vystoupení se zhroutil a druhý den v otcově domě zemřel. Bylo mu třicet let a tři dny.
+
+Bronzovou sochu vytvořil pardubický rodák Jaroslav Brož a odhalena byla 27. června 2017. Měří asi 190 centimetrů, je tedy jen o málo větší než ve skutečnosti, protože sochař nechtěl, aby převyšovala lidi kolem. Pernerových podobizen se dochovalo málo, a tak tvář vychází z toho, jak si ho lidé zvykli představovat. Má na sobě úřední uniformu, u boku šavli a založené ruce mají vyjadřovat hrdost na vlastní dílo.
+
+🎁 Bonus: Perner leží na městském hřbitově v hrobce, o kterou se dělí s architektem Ladislavem Machoněm, jehož matka byla rozená Pernerová. V roce 2015 hrobku koupila společnost nesoucí inženýrovo jméno za jednu korunu a slib, že ji opraví. Socha vyšla dráž. Počítalo se s 250 tisíci korun a nakonec stála 2,3 milionu.`,
+      zh: `帕尔杜比采火车站门口站着一个男人，双脚分开，两臂抱在胸前，好像在检查火车有没有准点。他完全有资格检查：身后这条铁路，就是他扬·佩尔纳修的。他脚下没有基座，直接站在铺石地面上，你可以走过去站在他旁边，跟他一起检查。
+
+佩尔纳1815年出生在一个磨坊主家庭。父亲想让他留在磨坊，他却去了布拉格理工学校，后来又到德国、比利时和英国，看人家怎么修铁路。二十一岁时，他已经在俄国参与修建那里的第一条铁路。他在那里没待满一年：据说他叫人鞭打了一个俄国监工，只好离开。回国后，他当上国家铁路的总工程师，主持修建帕尔杜比采到布拉格的铁路，1845年8月20日通车。三个星期后，他从摩拉维亚回来，站在行驶中的车厢踏板上，在霍岑附近一头撞上了铁道边的柱子。他坚持坐到帕尔杜比采，下车后倒在地上，第二天在父亲家里去世，刚满三十岁零三天。
+
+这尊铜像出自帕尔杜比采本地出生的雕塑家雅罗斯拉夫·布罗日之手，2017年6月27日揭幕。它高约1.9米，只比真人略大一点，因为雕塑家不想让他高过周围的人。佩尔纳留下的画像很少，这张脸是照着人们习惯中的样子做的。他穿着官员制服，腰间佩刀，抱起的双臂表示他为自己的作品自豪。
+
+🎁 彩蛋：佩尔纳葬在城里的公墓，和建筑师拉迪斯拉夫·马洪合用一座墓，马洪的母亲娘家就姓佩尔纳。2015年，一个以佩尔纳命名的协会花一克朗买下了这座墓，条件是负责把它修好。雕像就贵多了：预算25万克朗，最后花了230万。`,
+      de: `Vor dem Bahnhof von Pardubitz steht ein Mann mit gespreizten Beinen und verschränkten Armen, als wollte er prüfen, ob die Züge pünktlich sind. Er hat jedes Recht dazu, denn die Strecke hinter ihm hat er gebaut: Jan Perner. Er hat keinen Sockel, sondern steht direkt auf dem Pflaster, also kann man sich danebenstellen und mitprüfen.
+
+Perner wurde 1815 in eine Müllerfamilie geboren. Der Vater wollte ihn in der Mühle haben, er aber ging ans Prager Polytechnikum und dann nach Deutschland, Belgien und England, um zu sehen, wie man Eisenbahnen baut. Mit einundzwanzig arbeitete er in Russland an der ersten Bahn des Landes. Dort hielt er es kein Jahr aus: Er soll einen russischen Aufseher haben auspeitschen lassen und musste das Land verlassen. Zu Hause wurde er Oberingenieur der Staatsbahnen und leitete den Bau der Strecke von Pardubitz nach Prag, die am 20. August 1845 eröffnet wurde. Drei Wochen später stand er auf der Rückreise aus Mähren auf dem Trittbrett eines fahrenden Wagens und schlug bei Chotzen mit dem Kopf gegen einen Pfosten neben dem Gleis. Er fuhr noch bis Pardubitz, brach nach dem Aussteigen zusammen und starb am nächsten Tag im Haus seines Vaters. Er war dreißig Jahre und drei Tage alt.
+
+Die Bronzestatue schuf der in Pardubitz geborene Bildhauer Jaroslav Brož, enthüllt wurde sie am 27. Juni 2017. Sie ist etwa 190 Zentimeter groß, nur wenig mehr als lebensgroß, denn Brož wollte nicht, dass sie die Menschen ringsum überragt. Von Perner sind nur wenige Bildnisse erhalten, das Gesicht folgt daher der Vorstellung, die man sich gemeinhin von ihm macht. Er trägt eine Beamtenuniform mit einem Säbel an der Seite, und die verschränkten Arme sollen den Stolz auf sein Werk zeigen.
+
+🎁 Bonus: Perner liegt auf dem städtischen Friedhof in einer Gruft, die er sich mit dem Architekten Ladislav Machoň teilt, dessen Mutter eine geborene Perner war. 2015 kaufte ein nach dem Ingenieur benannter Verein die Gruft für eine Krone, mit dem Versprechen, sie instand zu setzen. Die Statue war teurer. Veranschlagt waren 250.000 Kronen, am Ende kostete sie 2,3 Millionen.`,
+    },
+  },
+  {
     // Pardubice batch (see zamek-pardubice above). Out-of-town
     // castle on its own hill ~6 km north of Pardubice. Sources: cs.wikipedia
     // (Kunětická hora (hrad)), kampocesku.cz, hrad-kunetickahora.cz. Opatovice
@@ -40074,6 +40119,135 @@ Karel Hynek Mácha wurde 1810 am Fuß dieses Hügels geboren, in Újezd, und sta
 Die Statue war für einen anderen Ort gedacht. 1910, hundert Jahre nach seiner Geburt, fand der Verein Svatobor sein Grab in Litoměřice in kläglichem Zustand vor und bestellte dafür ein Denkmal bei Josef Václav Myslbek, von dem auch der heilige Wenzel auf dem Wenzelsplatz stammt. Als die Mitglieder den Entwurf sahen, gefiel er ihnen so gut, dass sie ihn für Prag behielten. Enthüllt wurde er hier am 16. Juni 1912. Litoměřice versprach man eine Kopie, doch das Geld kam nie zusammen, und die Stadt bekam sie erst 2010, mit achtundneunzig Jahren Verspätung.
 
 🎁 Bonus: Niemand weiß, wie Mácha aussah. Das bekannteste Porträt entstand erst 1860, lange nach seinem Tod, und geht auf ein Gemälde Johannes des Täufers in einer Burgkapelle zurück. Als man seiner früheren Verlobten eine ältere Fassung zeigte, soll sie gesagt haben, so habe Mácha überhaupt nicht ausgesehen.`,
+    },
+  },
+  // Inn, legend, building, cellar railway: Y. Janková, Zpráva o Zlatém beránku a Zlaté huse (Staletá Praha 1988, quoting Ruth's Kronika); facade and Králíček: prazdnedomy.cz; Faster: Krofta 1919, Toulky českou minulostí 780.
+  {
+    name: 'Hotel Ambassador Zlatá Husa',
+    slug: 'hotel-ambassador-zlata-husa',
+    localizedNames: { cz: 'Hotel Ambassador Zlatá Husa', zh: '大使金鹅酒店', de: 'Hotel Ambassador Zlatá Husa' },
+    labels: ['commercial', 'art-nouveau', 'restaurants-and-cafes'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.0839558125516, lng: 14.424727594140336 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Hotel_Zlat%C3%A1_Husa',
+    description: {
+      en: `A hotel with a name for ambassadors and another one for poultry. These were once two hotels next door to each other, and when they merged in the 1960s neither would give up its name. The goose had been here longer, by about five hundred years.
+
+An inn called the Golden Goose stood on this spot for centuries, with a gilded goose on its gable. In the 1840s its landlord was Petr Faster, whom people called the Czech king. Citizens who were unhappy with the government met over his beer, and on 11 March 1848 he helped to open the public meeting at St Wenceslas Baths where the revolution in Prague began. The square outside was still the Horse Market then. It became Wenceslas Square that same year.
+
+The old inn was pulled down in 1909, and in little over a year the Art Nouveau hotel at number 7 stood in its place. The front, with its stepped roofline and its Egyptian-looking figures, was designed by Emil Králíček, though for years the credit went to his employer, whose name was on the plans. There was a printing works at the back, so a narrow-gauge railway ran through the cellar, carrying rolls of paper and barrels of beer. The Ambassador next door was built soon after as a shopping arcade and became a hotel after the First World War, with a cinema and a cabaret called Alhambra.
+
+🎁 Bonus: Legend says the goose was a girl. A rich landlady had an only daughter, pretty but not very bright, and people called her the golden goose. A poor student fell in love with her and won over her mother with the help of a friend, who was touring Prague with an educated pony. What the pony had studied, nobody wrote down.`,
+      cz: `Hotel, který má jedno jméno po velvyslancích a druhé po drůbeži. Bývaly to dva hotely hned vedle sebe, a když se v šedesátých letech spojily, ani jeden se svého jména nevzdal. Husa tu byla déle, asi o pět set let.
+
+Hostinec U Zlaté husy tu stál celá staletí a na štítě měl pozlacenou husu. Ve čtyřicátých letech 19. století ho měl v nájmu Petr Faster, kterému se říkalo český král. U jeho piva se scházeli měšťané nespokojení s vládou a 11. března 1848 pomáhal zahájit veřejnou schůzi ve Svatováclavských lázních, kde v Praze začala revoluce. Náměstí před domem byl tehdy ještě Koňský trh. Václavským se stalo téhož roku.
+
+Starý hostinec zbourali v roce 1909 a za málo víc než rok stál na jeho místě secesní hotel, dnešní číslo 7. Průčelí se stupňovitým štítem a postavami jako z Egypta navrhl Emil Králíček, i když se dlouho připisovalo jeho zaměstnavateli, který byl podepsaný na plánech. Vzadu byla tiskárna, a tak sklepem vedla úzkokolejka, která vozila role papíru a sudy piva. Vedlejší Ambassador vznikl krátce nato jako obchodní pasáž a hotelem se stal až po první světové válce. Měl kino a kabaret Alhambra.
+
+🎁 Bonus: Podle pověsti byla ta husa dívka. Bohatá hostinská měla jedinou dceru, krásnou, ale trochu přihlouplou, a lidé jí říkali zlatá husa. Zamiloval se do ní chudý student a její matku si získal s pomocí krajana, který v Praze zrovna vystupoval s učeným koníkem. Co koník vystudoval, nikdo nezapsal.`,
+      zh: `这家酒店有两个名字，一个叫“大使”，一个叫“金鹅”。它们原本是紧挨着的两家酒店，20世纪60年代合并的时候，谁也不肯把名字让出来。论资历，鹅要老得多，大约早来了五百年。
+
+名叫“金鹅”的酒馆在这里开了好几百年，山墙上立着一只镀金的鹅。19世纪40年代，酒馆由佩特·法斯特经营，大家叫他“捷克国王”。对政府不满的市民常在他这里喝着啤酒碰头。1848年3月11日，圣瓦茨拉夫浴场举行公开集会，他是开场的人之一，布拉格的革命就从那里开始了。当时门前的广场还叫马市，同一年才改名为瓦茨拉夫广场。
+
+1909年，老酒馆拆了。只过了一年多，原地就立起了一座新艺术风格的酒店，也就是今天的7号。阶梯一样的屋顶和带埃及味道的人像，出自建筑师埃米尔·克拉利切克之手。不过很长时间里，功劳都算在他老板头上，因为图纸上签的是老板的名字。楼后面有一家印刷厂，所以地窖里铺了一条窄轨小铁路，运成卷的纸，也运成桶的啤酒。隔壁的“大使”稍晚建成，起初是一条购物拱廊，第一次世界大战以后才改成酒店，里面有电影院，还有一家叫“阿尔罕布拉”的歌舞厅。
+
+🎁 彩蛋：传说这只鹅其实是个姑娘。从前有位富有的老板娘，只有一个独生女儿，长得漂亮，就是不太聪明，大家叫她“金鹅”。一个穷学生爱上了她。他有个同乡，正带着一匹“有学问的小马”在布拉格表演，靠着这位同乡帮忙，学生打动了老板娘。至于小马学的是什么专业，没有人记下来。`,
+      de: `Ein Hotel mit einem Namen für Botschafter und einem für Geflügel. Es waren einmal zwei Hotels direkt nebeneinander, und als sie sich in den 1960er-Jahren zusammentaten, wollte keines auf seinen Namen verzichten. Die Gans war schon länger da, um etwa fünfhundert Jahre.
+
+Das Wirtshaus Zur Goldenen Gans stand hier jahrhundertelang und trug eine vergoldete Gans auf dem Giebel. In den 1840er-Jahren war Petr Faster der Wirt, den die Leute den böhmischen König nannten. Bei seinem Bier trafen sich Bürger, die mit der Regierung unzufrieden waren, und am 11. März 1848 half er, die öffentliche Versammlung im Wenzelsbad zu eröffnen, mit der in Prag die Revolution begann. Der Platz vor dem Haus war damals noch der Rossmarkt. Zum Wenzelsplatz wurde er im selben Jahr.
+
+1909 wurde das alte Wirtshaus abgerissen, und kaum mehr als ein Jahr später stand an seiner Stelle das Jugendstilhotel mit der heutigen Nummer 7. Die Fassade mit dem gestuften Giebel und den ägyptisch wirkenden Figuren entwarf Emil Králíček, auch wenn sie lange seinem Arbeitgeber zugeschrieben wurde, dessen Name auf den Plänen stand. Hinten war eine Druckerei, und so fuhr durch den Keller eine Schmalspurbahn mit Papierrollen und Bierfässern. Das Ambassador nebenan entstand kurz darauf als Einkaufspassage und wurde erst nach dem Ersten Weltkrieg ein Hotel, mit einem Kino und dem Kabarett Alhambra.
+
+🎁 Bonus: Der Sage nach war die Gans ein Mädchen. Eine reiche Wirtin hatte eine einzige Tochter, hübsch, aber nicht besonders klug, und die Leute nannten sie die goldene Gans. Ein armer Student verliebte sich in sie und gewann ihre Mutter mit Hilfe eines Landsmanns, der in Prag gerade mit einem gelehrten Pferdchen auftrat. Was das Pferdchen studiert hatte, hat niemand aufgeschrieben.`,
+    },
+  },
+  // House and plaque: pamatkovykatalog.cz (dum-u-zlate-vahy-15653657), pametni-desky-v-praze.cz; pub since 1775 and the family: prague.eu (cz/en/de pages); Repeal: Toulky českou minulostí 780-781.
+  {
+    name: 'House at the Golden Scales (U Váhy Pub)',
+    slug: 'dum-u-zlate-vahy',
+    localizedNames: { cz: 'Dům U Zlaté váhy (hostinec U Váhy)', zh: '金秤之家（U Váhy酒馆）', de: 'Haus Zur Goldenen Waage (Gasthaus U Váhy)' },
+    labels: ['house', 'restaurants-and-cafes', 'baroque', 'national-revival'],
+    district: 'Praha 1',
+    quarter: 'Staré Město',
+    coordinates: { lat: 50.08461061039353, lng: 14.420401689856549 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: '',
+    description: {
+      en: `Some houses in Prague were a pub for a while. This one started pouring beer in 1775 and has simply never stopped. Empires, wars and several currencies have come and gone, and through all of it somebody in the arcade was asking for another one.
+
+It began as two Gothic houses of the 15th century. The arcade downstairs still dates from that time, and above one of its arches you can see an older, pointed one that came to light later. In 1690 the two houses were joined behind a single Baroque front, with a big gable decorated with stone pine cones. The painting in the middle came later: an archangel with a sword in one hand and golden scales in the other. That is the house sign, from the days before house numbers.
+
+In 1848 a group of young Czechs and Germans used to meet here to talk politics, which was forbidden. They called themselves Repeal, after the Irish movement against union with Britain, and somehow the police never noticed them. In March of that year they called the people of Prague to a public meeting at St Wenceslas Baths, and the revolution in Prague began. A plaque under the arcade remembers them. The pub is called U Váhy today, and has belonged to the same family since 1917.
+
+🎁 Bonus: Under the archangel is a little prayer in rhyme, asking God to protect this dear house called the Golden Scales. It is in Czech, but it wasn't always. An older inscription on the same spot was in German.`,
+      cz: `Leckterý dům v Praze byl chvíli hospodou. Tady začali točit pivo v roce 1775 a od té doby prostě nepřestali. Říše, války i několik měn se vystřídaly a v podloubí si pořád někdo objednával ještě jedno.
+
+Na začátku tu stály dva gotické domy z 15. století. Z té doby je podloubí a nad jedním z jeho oblouků je vidět starší, hrotitý, který se objevil až později. V roce 1690 oba domy spojilo jedno barokní průčelí s velkým štítem, který zdobí kamenné piniové šišky. Malba uprostřed je mladší: archanděl drží v jedné ruce meč a ve druhé zlaté váhy. To je domovní znamení z dob, kdy domy ještě neměly čísla.
+
+V roce 1848 se tu scházela parta mladých Čechů a Němců a mluvila o politice, což se nesmělo. Říkali si Repeal podle irského hnutí proti unii s Británií a policie si jich kupodivu nevšimla. V březnu toho roku svolali Pražany na veřejnou schůzi do Svatováclavských lázní a v Praze začala revoluce. V podloubí je připomíná pamětní deska. Hospoda se dnes jmenuje U Váhy a od roku 1917 patří stejné rodině.
+
+🎁 Bonus: Pod archandělem je veršovaná modlitbička: „Ochraňuj, Bože, dům tento drahý, který se zove U zlaté váhy.“ Je česky, ale nebylo tomu tak vždycky. Starší nápis na stejném místě byl německý.`,
+      zh: `布拉格不少房子都当过一阵子酒馆。这一家从1775年开始倒啤酒，然后就再也没停过。帝国换了，仗打了，钱币也换过好几种，拱廊底下始终有人在说：再来一杯。
+
+这里最早是15世纪的两栋哥特式房子。楼下的拱廊就是那时候留下的，其中一道拱的上方，还能看到一道更早的尖拱，是后来才露出来的。1690年，两栋房子合到了同一面巴洛克门脸后面，顶上有一座大山墙，装饰着石头松果。中间的壁画年代晚一些：一位大天使，一手拿剑，一手提着金色的天平。这就是房子的招牌，那时候还没有门牌号，大家都靠图案认门。
+
+1848年，一群捷克和德意志青年常在这里碰头谈政治，这在当时是不允许的。他们学着爱尔兰人反对与英国合并的运动，给自己起名叫“Repeal”，意思是“废除”。奇怪的是，警察一直没有发现他们。那年3月，他们号召布拉格人到圣瓦茨拉夫浴场公开集会，布拉格的革命就从那里开始了。拱廊下有一块牌子纪念他们。酒馆如今叫U Váhy，意思是“秤”，1917年起一直归同一家人所有。
+
+🎁 彩蛋：大天使脚下有两句押韵的小祷词，求上帝保佑这座名叫“金秤”的珍贵房子。现在写的是捷克语，但以前不是。同一个地方更早的那一句，是用德语写的。`,
+      de: `Manches Haus in Prag war eine Zeit lang ein Wirtshaus. Hier wird seit 1775 Bier ausgeschenkt, und seitdem hat einfach niemand damit aufgehört. Reiche, Kriege und mehrere Währungen kamen und gingen, und unter den Lauben bestellte immer jemand noch eins.
+
+Am Anfang standen hier zwei gotische Häuser aus dem 15. Jahrhundert. Aus dieser Zeit stammen die Lauben, und über einem der Bögen sieht man einen älteren Spitzbogen, der erst später zum Vorschein kam. 1690 wurden beide Häuser hinter einer einzigen Barockfassade vereint, mit einem großen Giebel und steinernen Pinienzapfen. Das Bild in der Mitte ist jünger: ein Erzengel mit einem Schwert in der einen und einer goldenen Waage in der anderen Hand. Das ist das Hauszeichen aus der Zeit, als es noch keine Hausnummern gab.
+
+1848 traf sich hier eine Runde junger Tschechen und Deutscher und redete über Politik, was verboten war. Sie nannten sich Repeal, nach der irischen Bewegung gegen die Union mit Großbritannien, und die Polizei bemerkte sie erstaunlicherweise nicht. Im März jenes Jahres riefen sie die Prager zu einer öffentlichen Versammlung ins Wenzelsbad, und in Prag begann die Revolution. Eine Tafel unter den Lauben erinnert an sie. Das Wirtshaus heißt heute U Váhy, Zur Waage, und gehört seit 1917 derselben Familie.
+
+🎁 Bonus: Unter dem Erzengel steht ein kleines gereimtes Gebet: Gott möge dieses teure Haus beschützen, das Zur Goldenen Waage heißt. Es ist auf Tschechisch, aber das war nicht immer so. Eine ältere Inschrift an derselben Stelle war deutsch.`,
+    },
+  },
+  // Hall history: nfa.cz (History of Ponrepo), prague.eu, konviktpub.cz; Ponrepo: Radio Prague. The cinema's own pages say puppet film studio (Trnka), not Bratři v triku.
+  {
+    name: 'Ponrepo Cinema (Konvikt Hall)',
+    slug: 'kino-ponrepo',
+    localizedNames: { cz: 'Kino Ponrepo (Bio Konvikt)', zh: '蓬雷波电影院（康维克特大厅）', de: 'Kino Ponrepo (Konviktsaal)' },
+    labels: ['cultural', 'theatre', 'baroque', 'national-revival'],
+    district: 'Praha 1',
+    quarter: 'Staré Město',
+    coordinates: { lat: 50.083172804839045, lng: 14.417644787192275 },
+    rarity: 'superior',
+    xpReward: 30,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Jezuitsk%C3%BD_konvikt_(Praha)',
+    description: {
+      en: `Few rooms in Prague have changed jobs as often as this one. Jesuit pupils ate here in silence, or were supposed to. Later it held Beethoven, a famous ball, and a studio full of puppets. These days people sit here in the dark again and are asked to keep quiet, so it has come full circle.
+
+The hall was the dining room of a Jesuit boarding school, built after 1669. When the order was dissolved in 1773, the school closed, and in 1786 the buildings were auctioned off. Most of them went to a joiner, and the dining room became a hall for dances and concerts, for a time the best in the city. Beethoven played here in 1798. On 5 February 1840 it hosted the first public Czech ball, where even the menu was in Czech, a thing so unusual that guests took the copies home.
+
+In the 20th century it became a popular cinema, the Bio Konvikt. After 1945 Jiří Trnka's puppet film studio moved in, whose films made Czech animation famous around the world. By the 1970s the building was close to ruin. It was finally repaired, and since 1996 the hall has been the cinema of the National Film Archive, showing old films the way they were meant to be seen.
+
+🎁 Bonus: The cinema is named after a conjurer. Dismas Šlambor thought his own name wasn't mysterious enough, so he borrowed one from a little chateau called Bon Repos and became Viktor Ponrepo. In 1907 he opened Prague's first permanent cinema, a few streets from here, and greeted every guest in person. In case he missed anyone on the way out, he had himself filmed taking a bow. The film is 93 frames long and still exists.`,
+      cz: `Málokterý sál v Praze vystřídal tolik zaměstnání. Jezuitští chovanci tu mlčky jedli, nebo aspoň měli. Pak přišel Beethoven, jeden slavný bál a studio plné loutek. Dnes tu lidé zase sedí potmě a mají být zticha, takže se kruh uzavřel.
+
+Sál býval jídelnou jezuitského konviktu, internátu postaveného po roce 1669. Když byl řád v roce 1773 zrušen, škola skončila a roku 1786 šly budovy do dražby. Většinu koupil truhlář a z jídelny se stal taneční a koncertní sál, svého času nejlepší ve městě. V roce 1798 tu hrál Beethoven. A 5. února 1840 se tu konal první veřejný český bál, kde byl česky i jídelní lístek. To byla taková vzácnost, že si ho hosté odnášeli domů.
+
+Ve 20. století se ze sálu stalo oblíbené kino Bio Konvikt. Po roce 1945 se sem nastěhovalo studio loutkového filmu Jiřího Trnky, jehož filmy proslavily českou animaci po celém světě. V sedmdesátých letech byl dům skoro na spadnutí. Nakonec se opravy dočkal a od roku 1996 je tu kino Národního filmového archivu, kde se staré filmy promítají tak, jak se promítat mají.
+
+🎁 Bonus: Kino se jmenuje po kouzelníkovi. Dismas Šlambor měl pocit, že jeho vlastní jméno nezní dost tajemně, a tak si jedno vypůjčil od zámečku Bon Repos a stal se z něj Viktor Ponrepo. Roku 1907 otevřel pár ulic odtud první stálé kino v Praze a každého hosta vítal osobně. Pro případ, že by se s někým nestihl rozloučit, se dal natočit, jak se klaní. Film má 93 políček a existuje dodnes.`,
+      zh: `布拉格没有几个房间像这里一样，换过这么多份工作。耶稣会的学生在这里安安静静地吃饭，至少规矩是这样。后来贝多芬来过，办过一场出名的舞会，还住进过满屋子木偶。如今大家又摸黑坐在这里，被要求保持安静，算是绕回了原点。
+
+大厅原本是耶稣会寄宿学校的食堂，1669年以后建成。1773年修会解散，学校关了门，1786年房子拿去拍卖。大部分被一位木匠买下，食堂改成了舞厅兼音乐厅，一度是全城最好的。1798年，贝多芬在这里演奏。1840年2月5日，第一场公开的捷克舞会也在这里举行，连菜单都是捷克语的，这在当时太稀罕，客人们把菜单都拿回了家。
+
+到了20世纪，这里成了很受欢迎的康维克特电影院。1945年以后，伊日·特恩卡的木偶电影工作室搬了进来，他们的片子让捷克动画在全世界出了名。70年代，房子已经快塌了，后来总算等到了修缮。从1996年起，这里是国家电影资料馆的影院，老电影在这里照它们该有的样子放映。
+
+🎁 彩蛋：影院的名字来自一位魔术师。迪斯马斯·什兰博尔嫌自己的本名不够神秘，路过一座叫“好休息”的小城堡，就借了它的法语名字，改成了维克托·蓬雷波。1907年，他在离这里几条街的地方开了布拉格第一家固定的电影院，每位客人都亲自迎接。他怕散场时来不及一一道别，就拍了一段自己鞠躬的影片。这段影片只有93格，至今还在。`,
+      de: `Kaum ein Saal in Prag hat so oft den Beruf gewechselt. Hier aßen Jesuitenschüler schweigend, oder sollten es wenigstens. Später kamen Beethoven, ein berühmter Ball und ein Studio voller Puppen. Heute sitzt man hier wieder im Dunkeln und soll still sein, der Kreis hat sich also geschlossen.
+
+Der Saal war der Speisesaal eines Jesuiteninternats, erbaut nach 1669. Als der Orden 1773 aufgehoben wurde, schloss die Schule, und 1786 kamen die Gebäude unter den Hammer. Das meiste erwarb ein Tischler, und aus dem Speisesaal wurde ein Tanz- und Konzertsaal, eine Zeit lang der beste der Stadt. 1798 spielte hier Beethoven. Am 5. Februar 1840 fand hier der erste öffentliche tschechische Ball statt, auf dem sogar die Speisekarte tschechisch war. Das war so ungewöhnlich, dass die Gäste die Karten mit nach Hause nahmen.
+
+Im 20. Jahrhundert wurde daraus ein beliebtes Kino, das Bio Konvikt. Nach 1945 zog das Puppenfilmstudio von Jiří Trnka ein, dessen Filme den tschechischen Trickfilm in aller Welt berühmt machten. In den 1970er-Jahren war das Haus dem Verfall nahe. Schließlich wurde es doch instand gesetzt, und seit 1996 ist hier das Kino des Nationalen Filmarchivs, das alte Filme so zeigt, wie sie gedacht waren.
+
+🎁 Bonus: Das Kino ist nach einem Zauberkünstler benannt. Dismas Šlambor fand seinen eigenen Namen nicht geheimnisvoll genug, borgte sich einen von einem Schlösschen namens Bon Repos und wurde zu Viktor Ponrepo. 1907 eröffnete er ein paar Straßen weiter das erste feste Kino Prags und begrüßte jeden Gast persönlich. Falls er sich von jemandem nicht mehr verabschieden konnte, ließ er sich filmen, wie er sich verbeugt. Der Film ist 93 Bilder lang und bis heute erhalten.`,
     },
   },
   {

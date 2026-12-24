@@ -89,4 +89,5 @@ export const BACKGROUND_HOSTS = {
   // National revival (1790–1848)
   'what-happened-in-paris-1789': ['news-from-paris-1793', 'dont-explain-it-too-well-1793'],
   'where-did-poland-go-1772': ['a-russian-marshal-for-the-winter-1799'],
+  'what-happened-in-europe-1848': ['revolution-at-the-baths-1848', 'thank-you-but-i-am-not-a-german-1848'],
 };

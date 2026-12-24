@@ -957,6 +957,44 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
 @media (max-width: 600px) {
   .history-paged__side .history-book__links:has(.history-book__links-pager) .history-event__landmarks-label { padding-inline: 0 104px; }
 }
+/* Expand and collapse, on the left of the landmarks' heading (2026-12-24,
+   user's idea): the words on a 2K screen, only the arrow on a Mac or iPad. */
+.history-book__expand {
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 34px;
+  height: 30px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--gold);
+  background: var(--bg-card);
+  border: 2px solid var(--gold);
+  border-radius: 6px;
+  cursor: pointer;
+}
+.history-book__expand svg { flex: none; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.history-book__expand:hover { background: color-mix(in srgb, var(--gold) 18%, var(--bg-card)); }
+.history-book .history-book__links:has(.history-book__expand) .history-event__landmarks-label { padding-inline: 140px; text-wrap: balance; }
+/* All landmarks over the right column (AllLandmarks), growing up from the panel. */
+.history-book__all { border-style: solid; overflow: hidden; animation: history-landmarks-up 420ms cubic-bezier(0.2, 0.8, 0.2, 1); }
+.history-book__all.is-closing { animation: history-landmarks-down 300ms ease-in forwards; pointer-events: none; }
+@keyframes history-landmarks-up { from { clip-path: inset(var(--from) 0 0 0); } to { clip-path: inset(0); } }
+@keyframes history-landmarks-down { from { clip-path: inset(0); } to { clip-path: inset(var(--from) 0 0 0); } }
+.history-book__all-body { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 0 24px 20px; }
+/* The heading stays while the cards scroll under it. */
+.history-book__all .history-event__landmarks-label { position: sticky; top: 0; z-index: 2; margin: 0; padding: 12px 140px; background: var(--bg-card); }
+.history-book__all .location-grid.history-landmark-grid { grid-template-columns: repeat(auto-fit, minmax(190px, 220px)); padding-top: 4px; }
+.history-book__all .history-landmark-caption { font-size: 15px; line-height: 1.5 !important; }
+@media (prefers-reduced-motion: reduce) { .history-book__all { animation: none; } }
 /* LandmarkPager's moving row (.is-carousel): one row of --visible cards out of
    all of them, shifted by --offset cards; the slide is slow on purpose (user:
    "not dazzling"), 1800ms = SLIDE_MS. Cards out of view fade with the same
@@ -1217,6 +1255,13 @@ html[data-lang="zh"] .history-hero .explore-title { font-size: 44px !important; 
   .history-book__links .history-event__landmarks-label { margin: 0 0 4px; font-size: 20px; line-height: 1.2; }
   .history-book__links-pager { top: 4px; right: 10px; }
   .history-book__more-col { flex-basis: 240px; gap: 8px; }
+  .history-book__expand { top: 4px; left: 10px; padding: 0 8px; }
+  .history-book__expand > span { display: none; }
+  .history-book .history-book__links:has(.history-book__expand) .history-event__landmarks-label { padding-inline: 90px; }
+  .history-book__all-body { padding: 0 14px 14px; }
+  .history-book__all .history-event__landmarks-label { padding: 6px 60px; font-size: 20px; line-height: 1.2; }
+  .history-book__all .location-grid.history-landmark-grid { grid-template-columns: repeat(auto-fit, minmax(150px, 190px)); }
+  .history-book__all .history-landmark-caption { font-size: 14px; }
   .history-book__links .history-landmark-caption > span, .history-book__captions .history-landmark-caption { cursor: pointer; }
 }
 

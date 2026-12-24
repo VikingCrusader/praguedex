@@ -45,8 +45,11 @@ const CAPTION_LINE = 20; // px, as in history.css
 // tab is hidden; no autoplay and no slide with reduced motion.
 const AUTO_MS = 6000;
 const SLIDE_MS = 1800;
+// More landmarks than this and the panel gets a button on its left that opens
+// them all over the right column (AllLandmarks; 2026-12-24, user's idea).
+const EXPAND_OVER = 5;
 
-function LandmarkPager({ event, onOpenLandmark }) {
+function LandmarkPager({ event, onOpenLandmark, expanded, onExpand }) {
   const t = useT();
   const panelRef = useRef(null);
   const sizeRef = useRef('');
@@ -178,13 +181,13 @@ function LandmarkPager({ event, onOpenLandmark }) {
   };
 
   useEffect(() => {
-    if (!carousel || hold || calm()) return undefined;
+    if (!carousel || hold || expanded || calm()) return undefined;
     const id = setInterval(() => {
       if (document.hidden || panelRef.current?.querySelector('.history-landmark-caption .is-open')) return;
       moveRef.current(1);
     }, AUTO_MS);
     return () => clearInterval(id);
-  }, [carousel, hold, tick]);
+  }, [carousel, hold, expanded, tick]);
 
   // Cards outside the shown stretch are faded out (opacity has the same slow
   // transition as the row), so the leaving card fades on the left and the new
@@ -211,6 +214,19 @@ function LandmarkPager({ event, onOpenLandmark }) {
       onFocus={() => setHold(true)}
       onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget)) setHold(false); }}
     >
+      {n > EXPAND_OVER && (
+        <button
+          type="button"
+          className="history-book__expand"
+          aria-label={t('history.expandLandmarks')}
+          title={t('history.expandLandmarks')}
+          aria-expanded={expanded}
+          onClick={(e) => onExpand(panelRef.current, e.detail === 0)}
+        >
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 10.5l5-5 5 5" /></svg>
+          <span>{t('history.expandLandmarks')}</span>
+        </button>
+      )}
       {carousel && (
         <div className="history-book__links-pager">
           <button type="button" aria-label={t('history.prevPage')} onClick={() => press(-1)}>‹</button>
@@ -219,6 +235,30 @@ function LandmarkPager({ event, onOpenLandmark }) {
       )}
       <EventLandmarks event={{ ...event, relatedLandmarks: landmarks }} count={n} onOpenLandmark={onOpenLandmark} />
     </div>
+  );
+}
+
+// Every landmark of the event with its whole caption, over the right column.
+// It grows upward out of the landmark panel (`top`, where that begins) and
+// shrinks back into it. Nothing moves by itself; what doesn't fit scrolls.
+function AllLandmarks({ event, top, byKeyboard, closing, onClose, onClosed, onOpenLandmark }) {
+  const t = useT();
+  const closeRef = useRef(null);
+  useEffect(() => { if (byKeyboard) closeRef.current.focus({ preventScroll: true }); }, [byKeyboard]);
+  return (
+    <aside
+      className={`history-book__float history-book__all${closing ? ' is-closing' : ''}`}
+      style={{ '--from': `${top}px` }}
+      onAnimationEnd={(e) => { if (closing && e.target === e.currentTarget) onClosed(); }}
+    >
+      <button ref={closeRef} type="button" className="history-book__expand" aria-label={t('history.collapseCard')} title={t('history.collapseCard')} onClick={onClose}>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5.5l5 5 5-5" /></svg>
+        <span>{t('history.collapseCard')}</span>
+      </button>
+      <div className="history-book__all-body">
+        <EventLandmarks event={event} onOpenLandmark={onOpenLandmark} />
+      </div>
+    </aside>
   );
 }
 
@@ -344,11 +384,17 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, re
   const [openBackground, setOpenBackground] = useState(null);
   const [zoomedImage, setZoomedImage] = useState(null); // index into the page's images
   const [zoomedArtefact, setZoomedArtefact] = useState(null); // index into the page's artefacts
+  const [allLandmarks, setAllLandmarks] = useState(null); // { top, byKeyboard, closing } while the landmarks are expanded
+  const collapseLandmarks = () => {
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    setAllLandmarks(now => (now && !calm ? { ...now, closing: true } : null));
+  };
   const [shownImage, setShownImage] = useState({ slug: null, i: 0 }); // the image on show, any other page shows its first
   useEffect(() => {
     setOpenBackground(hostOf.has(activeSlug) ? activeSlug : null);
     setZoomedImage(null);
     setZoomedArtefact(null);
+    setAllLandmarks(null);
   }, [activeSlug, hostOf]);
 
   // Back at the line a link was clicked on, in the text or in a background
@@ -386,6 +432,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, re
         setOpenBackground(null);
         setZoomedImage(null);
         setZoomedArtefact(null);
+        collapseLandmarks();
       }
       if (e.target.closest?.('input, textarea, select, [contenteditable]')) return;
       if (e.key === 'ArrowRight' && next) onGo(next.slug);
@@ -405,6 +452,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, re
       if (mark && hostOf.has(mark.card)) onMark(mark);
       setZoomedImage(null);
       setZoomedArtefact(null);
+      setAllLandmarks(null);
       setOpenBackground(slug);
     } else onGo(slug, { push: true, mark });
   };
@@ -575,7 +623,15 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, re
               })()}
               <div className="history-book__bottom">
                 {hasLandmarks ? (
-                  <LandmarkPager event={ev} onOpenLandmark={onOpenLandmark} />
+                  <LandmarkPager
+                    event={ev}
+                    onOpenLandmark={onOpenLandmark}
+                    expanded={current && !!allLandmarks}
+                    onExpand={(panel, byKeyboard) => setAllLandmarks({
+                      top: panel.getBoundingClientRect().top - panel.closest('.history-book__page').getBoundingClientRect().top,
+                      byKeyboard,
+                    })}
+                  />
                 ) : (
                   <div className="history-book__panel history-book__links">
                     <p className="history-book__no-landmarks">{t('history.noLandmarks')}</p>
@@ -585,6 +641,9 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, re
               </div>
             </div>
           </div>
+          {current && allLandmarks && hasLandmarks && (
+            <AllLandmarks event={ev} {...allLandmarks} onClose={collapseLandmarks} onClosed={() => setAllLandmarks(null)} onOpenLandmark={onOpenLandmark} />
+          )}
           {current && backgroundWindow}
           {current && zoomedImage !== null && !openBackground && ev.images?.[zoomedImage] && (
             <ImageWindow

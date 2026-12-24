@@ -46881,10 +46881,10 @@ export const historyEvents = [
       "de": "Ein König wollte auf die Prager Burg kommen, um gekrönt zu werden. Vorher musste ein anderer König die Koffer packen."
     },
     "summary": {
-      "zh": "1836年，[[link:change-nothing-1835]]新皇帝费迪南[[/link]]要来布拉格，戴上波希米亚的王冠。城堡得收拾出来：典礼要办，宴会要开，整个宫廷都要住进来。[[b]]可是城堡里住着人，还是一位国王。[[/b]]\n\n这位查理十世，原来是法国国王。[[link:the-congress-dances-1814]]拿破仑被送去圣赫勒拿岛[[/link]]以后，波旁家的人重新坐稳了王位。[[link:the-ham-was-only-painted-1792]]上了断头台的路易十六[[/link]]，是他们的大哥。二弟路易十八当了十年国王，还算小心，保留了宪法和议会。1824年他一死，轮到了小弟查理十世。\n\n法国人能忍受国王回来，却不想把革命以前的日子也过回去。查理十世偏偏想。他拿出大笔国家的钱，补偿革命时丢了土地的贵族，又给教会撑腰，亵渎圣物可以判死刑。1830年选举，他的人输了，7月，他干脆管制报纸，解散新选出来的议会，还改了选举的规矩。法国人可不买账：仗打过了，血也流过了，他这一改，不等于又回到革命前了吗？巴黎人筑起街垒，打了三天，把他赶下了台。[[b]]查理十世的运气比他大哥好一点，至少保住了脑袋。[[/b]]\n\n他带着儿子、儿媳和两个孙辈，先逃到英格兰，又搬到苏格兰。1832年10月，费迪南的父亲弗朗茨请他们来布拉格，在城堡里让出了一层楼。\n\n王冠没了，规矩还在。想见国王，得先给一位公爵写信，等候安排，和从前在巴黎一样。[[b]]法国的宫廷，就在布拉格的这一层楼里继续开着。[[/b]]\n\n1833年5月，法国作家夏多布里昂来看望他，在查理大桥上碰见了散步的老国王：\n\n[[quote:0]]\n\n一天晚上，夏多布里昂提起一件旧事：九年前在巴黎，他去拜见，却被拦在了门外。老国王听了有些动容，安慰他说：\n\n[[quote:1]]\n\n三年后，要走的是国王自己。请他来的老皇帝已经去世，新皇帝要加冕，城堡要用。1836年春天，一家人离开了布拉格。孙子从前的家庭教师巴兰德留了下来。他在河边捡到过一块化石，从此迷上了布拉格的石头。\n\n9月1日，费迪南的车队进了城。[[link:the-winter-of-the-cholera-1831]]霍乱[[/link]]也回来了，外国贵客几乎都没敢来。[[b]]宫廷在城里的那些天，病人和死者只在夜里往外抬。[[/b]]\n\n筹备典礼的是波希米亚的最高长官霍泰克伯爵，本来该由他和大主教一起，给国王戴上王冠。加冕前两天，他的哥哥去世了，他要服丧，不能到场。[[b]]顶替他的，偏偏是他的对头科洛弗拉特伯爵。[[/b]]\n\n9月7日早上六点，炮声和钟声响遍全城。八位布拉格市民撑着华盖，费迪南走在下面，进了圣维特大教堂。仪式照的还是查理四世定下的规矩。戴上王冠以后，全场欢呼三遍，宴会摆进了旧皇宫的大厅。费迪南身体一直不好，这一天却撑了下来。梅特涅的夫人在日记里说，他很平静，看不出累。\n\n后来的阅兵和舞会，他因为感冒没有去。有一个地方，他倒去了两回：小城区的工业展览，摆的是本地工厂和作坊的新产品。[[b]]他在那里买了三千多盾的东西。[[/b]]\n\n[[link:not-czech-enough-1836]]马哈[[/link]]也想看加冕，为此推迟了去上班的日子。\n\n查理十世还在路上，躲着霍乱往南走。10月，他到了靠近亚得里亚海的戈里齐亚，没过多久就染上了霍乱。11月6日，他死在那里，七十九岁。[[b]]同一天，马哈死在利托梅日采。[[/b]]",
-      "en": "In 1836 [[link:change-nothing-1835]]the new emperor, Ferdinand[[/link]], was coming to Prague to put on the crown of Bohemia. The Castle had to be made ready. There would be ceremonies and banquets, and the whole court would need somewhere to sleep. [[b]]But somebody was living there already, and he was a king too.[[/b]]\n\nThis Charles X had been King of France. After [[link:the-congress-dances-1814]]Napoleon was shipped off to St Helena[[/link]], the Bourbon family was firmly back on the throne. [[link:the-ham-was-only-painted-1792]]Louis XVI, who died on the scaffold[[/link]], had been the eldest brother. The next one, Louis XVIII, reigned for ten years and was fairly careful: he kept a constitution and a parliament. When he died in 1824, it was the turn of the youngest, Charles X.\n\nThe French could put up with having a king again. They didn't want the old days back with him. Charles did. He spent a fortune in public money on nobles who had lost their land in the Revolution, and he backed the Church so firmly that sacrilege could be punished by death. In 1830 his side lost the elections. That July he gagged the newspapers, dissolved the new parliament and changed the voting rules. The French were having none of it. They had fought and bled for all this, and with a few strokes of the pen he was taking them back to where they had started. The people of Paris built barricades, fought for three days and threw him out. [[b]]Charles X was a little luckier than his eldest brother. At least he kept his head.[[/b]]\n\nWith his son, his daughter-in-law and two grandchildren he fled to England and then moved on to Scotland. In October 1832 Ferdinand's father, Francis, invited them to Prague and gave them a floor of the Castle.\n\nThe crown was gone, but not the rules. Anyone who wanted to see the king had to write to a duke and wait for an appointment, just as in Paris. [[b]]On one floor in Prague, the French court was still open.[[/b]]\n\nIn May 1833 the French writer Chateaubriand came to visit, and on Charles Bridge he saw the old king out for a walk:\n\n[[quote:0]]\n\nOne evening Chateaubriand brought up an old story. Nine years earlier, in Paris, he had come to pay his respects and been stopped at the door. The old king was touched, and comforted him:\n\n[[quote:1]]\n\nThree years later it was the king who had to go. The old emperor who had invited him was dead, the new one was to be crowned, and the Castle was needed. In the spring of 1836 the family left Prague. Barrande, once his grandson's tutor, stayed behind. He had picked up a fossil by the river, and he never got over the stones of Prague.\n\nOn 1 September Ferdinand's procession drove into the city. [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] was back too, and hardly any foreign guests dared to come. [[b]]While the court was in town, the sick and the dead were carried out only at night.[[/b]]\n\nThe man who had organised it all was Count Chotek, the highest official in Bohemia. He and the archbishop were to set the crown on the king's head together. Two days before the coronation his brother died, and as he was in mourning he couldn't attend. [[b]]His place was taken by Count Kolowrat, of all people, his rival.[[/b]]\n\nAt six in the morning on 7 September, cannon and bells sounded all over the city. Eight citizens of Prague carried a canopy, and under it Ferdinand walked into St Vitus Cathedral. The ceremony still followed the rules laid down by Charles IV. When the crown was on, the whole church cheered three times, and the banquet was held in the great hall of the Old Royal Palace. Ferdinand had never been strong, but he got through the day. Metternich's wife wrote in her diary that he looked calm and not at all tired.\n\nHe missed the military parade and the ball because of a cold. There was one place, though, that he visited twice: the industrial exhibition in the Lesser Town, with new products from the factories and workshops of Bohemia. [[b]]He bought more than three thousand gulden's worth.[[/b]]\n\n[[link:not-czech-enough-1836]]Mácha[[/link]] wanted to see the coronation too, and put off starting his job for it.\n\nCharles X was still on the road, heading south to keep clear of the cholera. In October he reached Gorizia, near the Adriatic, and before long he caught it there. He died on 6 November, aged seventy-nine. [[b]]On the same day Mácha died in Litoměřice.[[/b]]",
-      "cz": "Roku 1836 se [[link:change-nothing-1835]]nový císař Ferdinand[[/link]] chystal do Prahy, aby přijal českou korunu. Hrad se musel připravit: čekaly ho obřady a hostiny a ubytovat se tu měl celý dvůr. [[b]]Jenže na Hradě už někdo bydlel, a byl to taky král.[[/b]]\n\nKarel X. býval králem Francie. Když [[link:the-congress-dances-1814]]Napoleona odvezli na Svatou Helenu[[/link]], seděli Bourboni zase pevně na trůně. [[link:the-ham-was-only-painted-1792]]Ludvík XVI., který skončil na popravišti[[/link]], byl nejstarší z bratrů. Prostřední Ludvík XVIII. vládl deset let a byl celkem opatrný: ponechal zemi ústavu i parlament. Když roku 1824 zemřel, přišel na řadu nejmladší, Karel X.\n\nFrancouzi dokázali snést, že mají zase krále. Staré časy s ním zpátky nechtěli. Karel ano. Z veřejných peněz vydal obrovské sumy šlechticům, kteří za revoluce přišli o půdu, a církev podporoval tak horlivě, že se svatokrádež mohla trestat smrtí. V roce 1830 jeho lidé prohráli volby. V červenci umlčel noviny, rozpustil nový parlament a změnil volební pravidla. To si Francouzi nenechali líbit. Tolik bojů a tolik krve, a on je pár škrty pera vracel tam, kde byli před revolucí. Pařížané postavili barikády, tři dny bojovali a vyhnali ho. [[b]]Karel X. měl o trochu víc štěstí než jeho nejstarší bratr. Aspoň mu zůstala hlava.[[/b]]\n\nSe synem, snachou a dvěma vnoučaty utekl do Anglie a pak se přestěhoval do Skotska. V říjnu 1832 je Ferdinandův otec František pozval do Prahy a přenechal jim na Hradě jedno patro.\n\nKoruna byla pryč, pravidla zůstala. Kdo chtěl krále vidět, musel napsat jednomu vévodovi a čekat na slyšení, stejně jako v Paříži. [[b]]V jednom pražském patře měl francouzský dvůr pořád otevřeno.[[/b]]\n\nV květnu 1833 ho přijel navštívit francouzský spisovatel Chateaubriand a na Karlově mostě uviděl starého krále na procházce:\n\n[[quote:0]]\n\nJednou večer Chateaubriand připomněl starou historku. Před devíti lety se v Paříži přišel poklonit a u dveří ho zastavili. Starého krále to dojalo a utěšoval ho:\n\n[[quote:1]]\n\nZa tři roky musel odejít sám král. Starý císař, který ho pozval, byl mrtvý, nový se měl dát korunovat a Hrad byl potřeba. Na jaře 1836 rodina Prahu opustila. Barrande, kdysi vychovatel králova vnuka, tu zůstal. Našel u řeky zkamenělinu a pražské kameny ho už nepustily.\n\n1. září vjel Ferdinandův průvod do města. Vrátila se i [[link:the-winter-of-the-cholera-1831]]cholera[[/link]] a ze zahraničních hostů se neodvážil přijet skoro nikdo. [[b]]Dokud byl dvůr v Praze, vynášeli nemocné a mrtvé jen v noci.[[/b]]\n\nVšechno připravil hrabě Chotek, nejvyšší úředník v Čechách. Korunu měl králi nasadit spolu s arcibiskupem. Dva dny před korunovací mu zemřel bratr, a protože držel smutek, nesměl přijít. [[b]]Zastoupil ho zrovna jeho soupeř, hrabě Kolovrat.[[/b]]\n\n7. září v šest ráno se městem rozezněla děla a zvony. Osm pražských měšťanů neslo baldachýn a pod ním vešel Ferdinand do katedrály svatého Víta. Obřad se pořád řídil řádem Karla IV. Když měl korunu na hlavě, celý chrám třikrát provolal slávu a hostina se konala ve velkém sále Starého královského paláce. Ferdinand nikdy nebyl zdravý, ale ten den zvládl. Metternichova žena si do deníku zapsala, že vypadal klidně a neunaveně.\n\nVojenskou přehlídku a ples vynechal kvůli nachlazení. Na jedno místo ale zašel dvakrát: na průmyslovou výstavu na Malé Straně, kde byly k vidění nové výrobky českých továren a dílen. [[b]]Nakoupil tam za víc než tři tisíce zlatých.[[/b]]\n\nKorunovaci chtěl vidět i [[link:not-czech-enough-1836]]Mácha[[/link]] a odložil kvůli ní nástup do práce.\n\nKarel X. byl pořád na cestě a před cholerou mířil na jih. V říjnu dorazil do Gorice nedaleko Jaderského moře a zanedlouho se tam nakazil. Zemřel 6. listopadu, bylo mu devětasedmdesát. [[b]]Téhož dne zemřel v Litoměřicích Mácha.[[/b]]",
-      "de": "1836 wollte [[link:change-nothing-1835]]der neue Kaiser Ferdinand[[/link]] nach Prag kommen und die böhmische Krone empfangen. Die Burg musste hergerichtet werden: Es würde Zeremonien und Festessen geben, und der ganze Hof brauchte Quartier. [[b]]Doch auf der Burg wohnte schon jemand, und auch er war ein König.[[/b]]\n\nDieser Karl X. war einmal König von Frankreich gewesen. Seit man [[link:the-congress-dances-1814]]Napoleon nach St. Helena gebracht[[/link]] hatte, saßen die Bourbonen wieder fest auf dem Thron. [[link:the-ham-was-only-painted-1792]]Ludwig XVI., der auf dem Schafott gestorben war[[/link]], war der älteste der Brüder gewesen. Der mittlere, Ludwig XVIII., regierte zehn Jahre lang und war recht vorsichtig: Er ließ dem Land eine Verfassung und ein Parlament. Als er 1824 starb, kam der jüngste an die Reihe, Karl X.\n\nDie Franzosen konnten damit leben, wieder einen König zu haben. Die alten Zeiten wollten sie nicht zurück. Karl schon. Mit gewaltigen Summen aus der Staatskasse entschädigte er Adlige, die in der Revolution ihr Land verloren hatten, und die Kirche förderte er so eifrig, dass auf Sakrileg der Tod stehen konnte. 1830 verloren seine Leute die Wahlen. Im Juli knebelte er die Zeitungen, löste das neue Parlament auf und änderte das Wahlrecht. Das ließen sich die Franzosen nicht bieten. So viel Kampf, so viel Blut, und er warf sie mit ein paar Federstrichen in die Zeit vor der Revolution zurück. Die Pariser bauten Barrikaden, kämpften drei Tage lang und jagten ihn davon. [[b]]Karl X. hatte etwas mehr Glück als sein ältester Bruder. Immerhin behielt er seinen Kopf.[[/b]]\n\nMit Sohn, Schwiegertochter und zwei Enkeln floh er nach England und zog dann nach Schottland. Im Oktober 1832 lud Ferdinands Vater Franz sie nach Prag ein und überließ ihnen ein Stockwerk der Burg.\n\nDie Krone war weg, die Regeln blieben. Wer den König sehen wollte, musste einem Herzog schreiben und auf einen Termin warten, genau wie in Paris. [[b]]Auf einem Stockwerk in Prag hatte der französische Hof noch immer geöffnet.[[/b]]\n\nIm Mai 1833 kam der französische Schriftsteller Chateaubriand zu Besuch, und auf der Karlsbrücke sah er den alten König spazieren gehen:\n\n[[quote:0]]\n\nEines Abends erinnerte Chateaubriand an eine alte Geschichte. Neun Jahre zuvor hatte er in Paris seine Aufwartung machen wollen und war an der Tür abgewiesen worden. Der alte König war gerührt und tröstete ihn:\n\n[[quote:1]]\n\nDrei Jahre später musste der König selbst gehen. Der alte Kaiser, der ihn eingeladen hatte, war tot, der neue sollte gekrönt werden, und die Burg wurde gebraucht. Im Frühjahr 1836 verließ die Familie Prag. Barrande, früher der Hauslehrer des Enkels, blieb da. Er hatte am Fluss ein Fossil gefunden, und die Steine von Prag ließen ihn nicht mehr los.\n\nAm 1. September zog Ferdinand in die Stadt ein. Auch die [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] war zurück, und von den ausländischen Gästen wagte sich kaum einer her. [[b]]Solange der Hof in der Stadt war, trug man Kranke und Tote nur nachts hinaus.[[/b]]\n\nVorbereitet hatte das alles Graf Chotek, der höchste Beamte in Böhmen. Gemeinsam mit dem Erzbischof sollte er dem König die Krone aufsetzen. Zwei Tage vor der Krönung starb sein Bruder, und weil er in Trauer war, durfte er nicht dabei sein. [[b]]An seine Stelle trat ausgerechnet sein Rivale, Graf Kolowrat.[[/b]]\n\nAm 7. September um sechs Uhr früh hallten Kanonen und Glocken durch die Stadt. Acht Prager Bürger trugen einen Baldachin, und darunter schritt Ferdinand in den Veitsdom. Die Zeremonie folgte noch immer der Ordnung Karls IV. Als er die Krone trug, brach die ganze Kirche dreimal in Hochrufe aus, und das Festmahl fand im großen Saal des Alten Königspalasts statt. Ferdinand war nie gesund gewesen, doch er stand den Tag durch. Metternichs Frau schrieb in ihr Tagebuch, er habe ruhig und gar nicht müde gewirkt.\n\nDie Truppenparade und den Ball ließ er wegen einer Erkältung aus. An einen Ort aber ging er zweimal: in die Gewerbeausstellung auf der Kleinseite, mit neuen Erzeugnissen böhmischer Fabriken und Werkstätten. [[b]]Er kaufte dort für mehr als dreitausend Gulden ein.[[/b]]\n\nAuch [[link:not-czech-enough-1836]]Mácha[[/link]] wollte die Krönung sehen und verschob dafür den Antritt seiner Stelle.\n\nKarl X. war noch immer unterwegs und wich vor der Cholera nach Süden aus. Im Oktober erreichte er Görz, unweit der Adria, und bald steckte er sich dort an. Er starb am 6. November mit neunundsiebzig Jahren. [[b]]Am selben Tag starb Mácha in Leitmeritz.[[/b]]"
+      "zh": "1836年，[[link:change-nothing-1835]]新皇帝费迪南[[/link]]要来布拉格，戴上波希米亚的王冠。城堡得收拾出来：典礼要办，宴会要开，整个宫廷都要住进来。[[b]]可是城堡里住着人，还是一位国王。[[/b]]\n\n这位查理十世，原来是法国国王。[[link:the-congress-dances-1814]]拿破仑被送去圣赫勒拿岛[[/link]]以后，波旁家的人重新坐稳了王位。[[link:the-ham-was-only-painted-1792]]上了断头台的路易十六[[/link]]，是他们的大哥。二弟路易十八当了十年国王，还算小心，保留了宪法和议会。1824年他一死，轮到了小弟查理十世。\n\n法国人能忍受国王回来，却不想把革命以前的日子也过回去。查理十世偏偏想。他拿出大笔国家的钱，补偿革命时丢了土地的贵族，又给教会撑腰，亵渎圣物可以判死刑。1830年选举，他的人输了，7月，他干脆管制报纸，解散新选出来的议会，还改了选举的规矩。法国人可不买账：仗打过了，血也流过了，他这一改，不等于又回到革命前了吗？巴黎人筑起街垒，打了三天，把他赶下了台。[[b]]查理十世的运气比他大哥好一点，至少保住了脑袋。[[/b]]\n\n他带着儿子、儿媳和两个孙辈，先逃到英格兰，又搬到苏格兰。1832年10月，费迪南的父亲弗朗茨请他们来布拉格，在城堡里让出了一层楼。\n\n王冠没了，规矩还在。想见国王，得先给一位公爵写信，等候安排，和从前在巴黎一样。[[b]]法国的宫廷，就在布拉格的这一层楼里继续开着。[[/b]]\n\n1833年5月，法国作家夏多布里昂来看望他，在查理大桥上碰见了散步的老国王：\n\n[[quote:0]]\n\n一天晚上，夏多布里昂提起一件旧事：九年前在巴黎，他去拜见，却被拦在了门外。老国王听了有些动容，安慰他说：\n\n[[quote:1]]\n\n三年后，要走的是国王自己。请他来的老皇帝已经去世，新皇帝要加冕，城堡要用。1836年春天，一家人离开了布拉格。孙子从前的家庭教师[[link:citizens-of-prague-400-million-years-ago-1846]]巴兰德[[/link]]留了下来。他在河边捡到过一块化石，从此迷上了布拉格的石头。\n\n9月1日，费迪南的车队进了城。[[link:the-winter-of-the-cholera-1831]]霍乱[[/link]]也回来了，外国贵客几乎都没敢来。[[b]]宫廷在城里的那些天，病人和死者只在夜里往外抬。[[/b]]\n\n筹备典礼的是波希米亚的最高长官霍泰克伯爵，本来该由他和大主教一起，给国王戴上王冠。加冕前两天，他的哥哥去世了，他要服丧，不能到场。[[b]]顶替他的，偏偏是他的对头科洛弗拉特伯爵。[[/b]]\n\n9月7日早上六点，炮声和钟声响遍全城。八位布拉格市民撑着华盖，费迪南走在下面，进了圣维特大教堂。仪式照的还是查理四世定下的规矩。戴上王冠以后，全场欢呼三遍，宴会摆进了旧皇宫的大厅。费迪南身体一直不好，这一天却撑了下来。梅特涅的夫人在日记里说，他很平静，看不出累。\n\n后来的阅兵和舞会，他因为感冒没有去。有一个地方，他倒去了两回：小城区的工业展览，摆的是本地工厂和作坊的新产品。[[b]]他在那里买了三千多盾的东西。[[/b]]\n\n[[link:not-czech-enough-1836]]马哈[[/link]]也想看加冕，为此推迟了去上班的日子。\n\n查理十世还在路上，躲着霍乱往南走。10月，他到了靠近亚得里亚海的戈里齐亚，没过多久就染上了霍乱。11月6日，他死在那里，七十九岁。[[b]]同一天，马哈死在利托梅日采。[[/b]]",
+      "en": "In 1836 [[link:change-nothing-1835]]the new emperor, Ferdinand[[/link]], was coming to Prague to put on the crown of Bohemia. The Castle had to be made ready. There would be ceremonies and banquets, and the whole court would need somewhere to sleep. [[b]]But somebody was living there already, and he was a king too.[[/b]]\n\nThis Charles X had been King of France. After [[link:the-congress-dances-1814]]Napoleon was shipped off to St Helena[[/link]], the Bourbon family was firmly back on the throne. [[link:the-ham-was-only-painted-1792]]Louis XVI, who died on the scaffold[[/link]], had been the eldest brother. The next one, Louis XVIII, reigned for ten years and was fairly careful: he kept a constitution and a parliament. When he died in 1824, it was the turn of the youngest, Charles X.\n\nThe French could put up with having a king again. They didn't want the old days back with him. Charles did. He spent a fortune in public money on nobles who had lost their land in the Revolution, and he backed the Church so firmly that sacrilege could be punished by death. In 1830 his side lost the elections. That July he gagged the newspapers, dissolved the new parliament and changed the voting rules. The French were having none of it. They had fought and bled for all this, and with a few strokes of the pen he was taking them back to where they had started. The people of Paris built barricades, fought for three days and threw him out. [[b]]Charles X was a little luckier than his eldest brother. At least he kept his head.[[/b]]\n\nWith his son, his daughter-in-law and two grandchildren he fled to England and then moved on to Scotland. In October 1832 Ferdinand's father, Francis, invited them to Prague and gave them a floor of the Castle.\n\nThe crown was gone, but not the rules. Anyone who wanted to see the king had to write to a duke and wait for an appointment, just as in Paris. [[b]]On one floor in Prague, the French court was still open.[[/b]]\n\nIn May 1833 the French writer Chateaubriand came to visit, and on Charles Bridge he saw the old king out for a walk:\n\n[[quote:0]]\n\nOne evening Chateaubriand brought up an old story. Nine years earlier, in Paris, he had come to pay his respects and been stopped at the door. The old king was touched, and comforted him:\n\n[[quote:1]]\n\nThree years later it was the king who had to go. The old emperor who had invited him was dead, the new one was to be crowned, and the Castle was needed. In the spring of 1836 the family left Prague. [[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]], once his grandson's tutor, stayed behind. He had picked up a fossil by the river, and he never got over the stones of Prague.\n\nOn 1 September Ferdinand's procession drove into the city. [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] was back too, and hardly any foreign guests dared to come. [[b]]While the court was in town, the sick and the dead were carried out only at night.[[/b]]\n\nThe man who had organised it all was Count Chotek, the highest official in Bohemia. He and the archbishop were to set the crown on the king's head together. Two days before the coronation his brother died, and as he was in mourning he couldn't attend. [[b]]His place was taken by Count Kolowrat, of all people, his rival.[[/b]]\n\nAt six in the morning on 7 September, cannon and bells sounded all over the city. Eight citizens of Prague carried a canopy, and under it Ferdinand walked into St Vitus Cathedral. The ceremony still followed the rules laid down by Charles IV. When the crown was on, the whole church cheered three times, and the banquet was held in the great hall of the Old Royal Palace. Ferdinand had never been strong, but he got through the day. Metternich's wife wrote in her diary that he looked calm and not at all tired.\n\nHe missed the military parade and the ball because of a cold. There was one place, though, that he visited twice: the industrial exhibition in the Lesser Town, with new products from the factories and workshops of Bohemia. [[b]]He bought more than three thousand gulden's worth.[[/b]]\n\n[[link:not-czech-enough-1836]]Mácha[[/link]] wanted to see the coronation too, and put off starting his job for it.\n\nCharles X was still on the road, heading south to keep clear of the cholera. In October he reached Gorizia, near the Adriatic, and before long he caught it there. He died on 6 November, aged seventy-nine. [[b]]On the same day Mácha died in Litoměřice.[[/b]]",
+      "cz": "Roku 1836 se [[link:change-nothing-1835]]nový císař Ferdinand[[/link]] chystal do Prahy, aby přijal českou korunu. Hrad se musel připravit: čekaly ho obřady a hostiny a ubytovat se tu měl celý dvůr. [[b]]Jenže na Hradě už někdo bydlel, a byl to taky král.[[/b]]\n\nKarel X. býval králem Francie. Když [[link:the-congress-dances-1814]]Napoleona odvezli na Svatou Helenu[[/link]], seděli Bourboni zase pevně na trůně. [[link:the-ham-was-only-painted-1792]]Ludvík XVI., který skončil na popravišti[[/link]], byl nejstarší z bratrů. Prostřední Ludvík XVIII. vládl deset let a byl celkem opatrný: ponechal zemi ústavu i parlament. Když roku 1824 zemřel, přišel na řadu nejmladší, Karel X.\n\nFrancouzi dokázali snést, že mají zase krále. Staré časy s ním zpátky nechtěli. Karel ano. Z veřejných peněz vydal obrovské sumy šlechticům, kteří za revoluce přišli o půdu, a církev podporoval tak horlivě, že se svatokrádež mohla trestat smrtí. V roce 1830 jeho lidé prohráli volby. V červenci umlčel noviny, rozpustil nový parlament a změnil volební pravidla. To si Francouzi nenechali líbit. Tolik bojů a tolik krve, a on je pár škrty pera vracel tam, kde byli před revolucí. Pařížané postavili barikády, tři dny bojovali a vyhnali ho. [[b]]Karel X. měl o trochu víc štěstí než jeho nejstarší bratr. Aspoň mu zůstala hlava.[[/b]]\n\nSe synem, snachou a dvěma vnoučaty utekl do Anglie a pak se přestěhoval do Skotska. V říjnu 1832 je Ferdinandův otec František pozval do Prahy a přenechal jim na Hradě jedno patro.\n\nKoruna byla pryč, pravidla zůstala. Kdo chtěl krále vidět, musel napsat jednomu vévodovi a čekat na slyšení, stejně jako v Paříži. [[b]]V jednom pražském patře měl francouzský dvůr pořád otevřeno.[[/b]]\n\nV květnu 1833 ho přijel navštívit francouzský spisovatel Chateaubriand a na Karlově mostě uviděl starého krále na procházce:\n\n[[quote:0]]\n\nJednou večer Chateaubriand připomněl starou historku. Před devíti lety se v Paříži přišel poklonit a u dveří ho zastavili. Starého krále to dojalo a utěšoval ho:\n\n[[quote:1]]\n\nZa tři roky musel odejít sám král. Starý císař, který ho pozval, byl mrtvý, nový se měl dát korunovat a Hrad byl potřeba. Na jaře 1836 rodina Prahu opustila. [[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]], kdysi vychovatel králova vnuka, tu zůstal. Našel u řeky zkamenělinu a pražské kameny ho už nepustily.\n\n1. září vjel Ferdinandův průvod do města. Vrátila se i [[link:the-winter-of-the-cholera-1831]]cholera[[/link]] a ze zahraničních hostů se neodvážil přijet skoro nikdo. [[b]]Dokud byl dvůr v Praze, vynášeli nemocné a mrtvé jen v noci.[[/b]]\n\nVšechno připravil hrabě Chotek, nejvyšší úředník v Čechách. Korunu měl králi nasadit spolu s arcibiskupem. Dva dny před korunovací mu zemřel bratr, a protože držel smutek, nesměl přijít. [[b]]Zastoupil ho zrovna jeho soupeř, hrabě Kolovrat.[[/b]]\n\n7. září v šest ráno se městem rozezněla děla a zvony. Osm pražských měšťanů neslo baldachýn a pod ním vešel Ferdinand do katedrály svatého Víta. Obřad se pořád řídil řádem Karla IV. Když měl korunu na hlavě, celý chrám třikrát provolal slávu a hostina se konala ve velkém sále Starého královského paláce. Ferdinand nikdy nebyl zdravý, ale ten den zvládl. Metternichova žena si do deníku zapsala, že vypadal klidně a neunaveně.\n\nVojenskou přehlídku a ples vynechal kvůli nachlazení. Na jedno místo ale zašel dvakrát: na průmyslovou výstavu na Malé Straně, kde byly k vidění nové výrobky českých továren a dílen. [[b]]Nakoupil tam za víc než tři tisíce zlatých.[[/b]]\n\nKorunovaci chtěl vidět i [[link:not-czech-enough-1836]]Mácha[[/link]] a odložil kvůli ní nástup do práce.\n\nKarel X. byl pořád na cestě a před cholerou mířil na jih. V říjnu dorazil do Gorice nedaleko Jaderského moře a zanedlouho se tam nakazil. Zemřel 6. listopadu, bylo mu devětasedmdesát. [[b]]Téhož dne zemřel v Litoměřicích Mácha.[[/b]]",
+      "de": "1836 wollte [[link:change-nothing-1835]]der neue Kaiser Ferdinand[[/link]] nach Prag kommen und die böhmische Krone empfangen. Die Burg musste hergerichtet werden: Es würde Zeremonien und Festessen geben, und der ganze Hof brauchte Quartier. [[b]]Doch auf der Burg wohnte schon jemand, und auch er war ein König.[[/b]]\n\nDieser Karl X. war einmal König von Frankreich gewesen. Seit man [[link:the-congress-dances-1814]]Napoleon nach St. Helena gebracht[[/link]] hatte, saßen die Bourbonen wieder fest auf dem Thron. [[link:the-ham-was-only-painted-1792]]Ludwig XVI., der auf dem Schafott gestorben war[[/link]], war der älteste der Brüder gewesen. Der mittlere, Ludwig XVIII., regierte zehn Jahre lang und war recht vorsichtig: Er ließ dem Land eine Verfassung und ein Parlament. Als er 1824 starb, kam der jüngste an die Reihe, Karl X.\n\nDie Franzosen konnten damit leben, wieder einen König zu haben. Die alten Zeiten wollten sie nicht zurück. Karl schon. Mit gewaltigen Summen aus der Staatskasse entschädigte er Adlige, die in der Revolution ihr Land verloren hatten, und die Kirche förderte er so eifrig, dass auf Sakrileg der Tod stehen konnte. 1830 verloren seine Leute die Wahlen. Im Juli knebelte er die Zeitungen, löste das neue Parlament auf und änderte das Wahlrecht. Das ließen sich die Franzosen nicht bieten. So viel Kampf, so viel Blut, und er warf sie mit ein paar Federstrichen in die Zeit vor der Revolution zurück. Die Pariser bauten Barrikaden, kämpften drei Tage lang und jagten ihn davon. [[b]]Karl X. hatte etwas mehr Glück als sein ältester Bruder. Immerhin behielt er seinen Kopf.[[/b]]\n\nMit Sohn, Schwiegertochter und zwei Enkeln floh er nach England und zog dann nach Schottland. Im Oktober 1832 lud Ferdinands Vater Franz sie nach Prag ein und überließ ihnen ein Stockwerk der Burg.\n\nDie Krone war weg, die Regeln blieben. Wer den König sehen wollte, musste einem Herzog schreiben und auf einen Termin warten, genau wie in Paris. [[b]]Auf einem Stockwerk in Prag hatte der französische Hof noch immer geöffnet.[[/b]]\n\nIm Mai 1833 kam der französische Schriftsteller Chateaubriand zu Besuch, und auf der Karlsbrücke sah er den alten König spazieren gehen:\n\n[[quote:0]]\n\nEines Abends erinnerte Chateaubriand an eine alte Geschichte. Neun Jahre zuvor hatte er in Paris seine Aufwartung machen wollen und war an der Tür abgewiesen worden. Der alte König war gerührt und tröstete ihn:\n\n[[quote:1]]\n\nDrei Jahre später musste der König selbst gehen. Der alte Kaiser, der ihn eingeladen hatte, war tot, der neue sollte gekrönt werden, und die Burg wurde gebraucht. Im Frühjahr 1836 verließ die Familie Prag. [[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]], früher der Hauslehrer des Enkels, blieb da. Er hatte am Fluss ein Fossil gefunden, und die Steine von Prag ließen ihn nicht mehr los.\n\nAm 1. September zog Ferdinand in die Stadt ein. Auch die [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] war zurück, und von den ausländischen Gästen wagte sich kaum einer her. [[b]]Solange der Hof in der Stadt war, trug man Kranke und Tote nur nachts hinaus.[[/b]]\n\nVorbereitet hatte das alles Graf Chotek, der höchste Beamte in Böhmen. Gemeinsam mit dem Erzbischof sollte er dem König die Krone aufsetzen. Zwei Tage vor der Krönung starb sein Bruder, und weil er in Trauer war, durfte er nicht dabei sein. [[b]]An seine Stelle trat ausgerechnet sein Rivale, Graf Kolowrat.[[/b]]\n\nAm 7. September um sechs Uhr früh hallten Kanonen und Glocken durch die Stadt. Acht Prager Bürger trugen einen Baldachin, und darunter schritt Ferdinand in den Veitsdom. Die Zeremonie folgte noch immer der Ordnung Karls IV. Als er die Krone trug, brach die ganze Kirche dreimal in Hochrufe aus, und das Festmahl fand im großen Saal des Alten Königspalasts statt. Ferdinand war nie gesund gewesen, doch er stand den Tag durch. Metternichs Frau schrieb in ihr Tagebuch, er habe ruhig und gar nicht müde gewirkt.\n\nDie Truppenparade und den Ball ließ er wegen einer Erkältung aus. An einen Ort aber ging er zweimal: in die Gewerbeausstellung auf der Kleinseite, mit neuen Erzeugnissen böhmischer Fabriken und Werkstätten. [[b]]Er kaufte dort für mehr als dreitausend Gulden ein.[[/b]]\n\nAuch [[link:not-czech-enough-1836]]Mácha[[/link]] wollte die Krönung sehen und verschob dafür den Antritt seiner Stelle.\n\nKarl X. war noch immer unterwegs und wich vor der Cholera nach Süden aus. Im Oktober erreichte er Görz, unweit der Adria, und bald steckte er sich dort an. Er starb am 6. November mit neunundsiebzig Jahren. [[b]]Am selben Tag starb Mácha in Leitmeritz.[[/b]]"
     },
     "quotes": [
       {
@@ -47556,6 +47556,2013 @@ export const historyEvents = [
       }
     }
   },
+  // Sources: Č. Zíbrt, Jak se kdy v Čechách tancovalo (1895, pp. 306-313 and 334-340: Pichl, Květy no. 8/1840, Pospíšil's letter, dance card, menu, the 1841 ball; page scans checked); M. Otruba, Spolek českých spisovatelů v r. 1841? (Muth's report of 11 Jan 1841, Staněk's letter, the citizens' application); Openbook Publishers 0174, ch. 5 (polka in Prague 1837-38, Raab in Paris). Press articles that put Mácha at the ball are wrong: he died in 1836. The posters with the German cut off are the organisers' own memory. In 1840 the invitation to Muth is known from Pospíšil only; his report does not mention it.
+  {
+    "slug": "dancing-in-czech-1840",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1840.1,
+    "year": {
+      "en": "1840–1841",
+      "cz": "1840–1841",
+      "zh": "1840–1841年",
+      "de": "1840–1841"
+    },
+    "title": {
+      "en": "Separatism by Dance Card",
+      "cz": "Separatismus na tanečním pořádku",
+      "zh": "印张舞单，成了搞分裂",
+      "de": "Separatismus auf der Tanzkarte"
+    },
+    "hookLine": {
+      "en": "A few young writers gave a ball. By the next year it was a matter for the police.",
+      "cz": "Pár mladých literátů uspořádalo bál. Do roka se jím zabývala policie.",
+      "zh": "几个年轻作家办了一场舞会。到了第二年，这事归警察管了。",
+      "de": "Ein paar junge Schriftsteller gaben einen Ball. Ein Jahr später befasste sich die Polizei damit."
+    },
+    "summary": {
+      "en": "[[link:from-a-to-z-1839]]Jungmann's dictionary[[/link]] was barely finished when an odd story went round Prague: some young writers were giving a ball, and the guests would speak Czech. Nobody knew quite what to expect. One of the organisers, Josef Pichl, remembered the guesses:\n\n[[quote:0]]\n\nThere was nothing odd about a ball. All through carnival, Prague danced. [[b]]The odd part was the Czech.[[/b]] In good company, respectable people spoke German. Czech was for home and the tavern, and anyone who spoke it aloud in public was taken for uneducated.\n\nThe idea came from Tyl, the author of [[link:where-is-my-home-1834]]Where Is My Home[[/link]]. A few years earlier his amateur actors had held a small private ball in the Lesser Town. It went very well, except that a large pot of barley soup cracked in the kitchen and drenched the ladies. This time the ball would be public, and they had five days to arrange it.\n\nOn the evening of 5 February 1840 the Konvikt hall in the Old Town, once part of a Jesuit boarding school, was hung with the national colours. Officials, army officers, professors and burghers arrived with their daughters. The committee had invited only people who did not hate the idea. Three great men were asked as well: the governor, [[link:please-vacate-the-castle-1836]]Count Chotek[[/link]], the police chief, Muth, and the mayor. [[b]]All three promised to come, and none of them did.[[/b]]\n\nAnd the Czech? The magazine Květy was delighted. German and French dropped in only briefly, like guests. When a gentleman forgot himself, his partner put him right on the spot.\n\nEven the menu was in Czech. People had never seen such a thing, and the menus were gone from the tables before anyone sat down to eat. The waiters saved a few and sold them as souvenirs. [[b]]The most sought-after Czech reading of the night was a list with stuffed snails on it.[[/b]]\n\nThere were four polkas on the programme, more than any other dance. Three years earlier, fewer than half the guests at one Prague ball had known the steps. Then the whole city caught it. The story goes that around 1830 a maid in Kostelec, a small town on the Elbe, made it up one Sunday, singing and dancing in the yard, while a young teacher wrote down the tune. Historians have their doubts. The name most likely comes from the Czech for \"half\", after its short steps, but it also happens to mean \"Polish woman\". [[b]]The dance has been taken for Polish ever since.[[/b]] That same summer Raab, dancing master at the Estates Theatre, performed it in Paris.\n\nThe next year Tyl did things properly. He asked the police for permission to print the invitations, dance cards and menus in Czech. Muth refused. They could go to any ball they liked and speak any language they liked, but there would be no Czech in print. His reason soon went round:\n\n[[quote:1]]\n\nThe doctor who passed this on added a remark of his own: [[b]]everyone else was allowed to print dance cards in their mother tongue.[[/b]]\n\nTyl complained to Chotek, over Muth's head. Muth sent in a long report. The ball of 1840, he wrote, had been practically a public demonstration, nobody had applied for it, and by the time he heard, it was too late to stop. [[b]]According to the organisers, he had been sent an invitation.[[/b]]\n\nTyl kept accounts for an infantry regiment, so Muth went to the army, and Tyl had to withdraw. Five citizens applied in his place, among them two brewers, a miller and a butcher. [[b]]The police had got rid of one writer and got a whole street of tradesmen.[[/b]]\n\nIn the end the ball went ahead. The organisers recalled one condition: everything printed had to be in both languages. So they took the posters and snipped off the small German text at the bottom. [[b]]The ones that went up on the street corners were all in Czech.[[/b]]\n\nOn 3 February 1841 nearly 2,500 people came to Žofín, on the island in the Vltava. Each lady was given a little book of Czech poems with the dance programme inside. This time Chotek came too. After the interval the orchestra struck up \"God Save the King\", the anthem of the Austrian emperor. The hall clapped, shouted and would not let it stop. [[b]]The people Muth called separatists had the emperor's anthem played three times.[[/b]]",
+      "cz": "[[link:from-a-to-z-1839]]Jungmannův slovník[[/link]] byl sotva hotový a Prahou se roznesla podivná novina: pár mladých literátů chystá bál a mluvit se tam bude česky. Nikdo pořádně nevěděl, co čekat. Jeden z pořadatelů, Josef Bojislav Pichl, si dohady zapamatoval:\n\n[[quote:0]]\n\nNa bálu samém nebylo nic divného. O masopustu tančila celá Praha. [[b]]Divná byla ta čeština.[[/b]] V lepší společnosti se mluvilo německy. Česky se mluvilo doma a v hospodě, a kdo tak mluvil nahlas na veřejnosti, platil za nevzdělance.\n\nNápad měl Tyl, autor písně [[link:where-is-my-home-1834]]Kde domov můj[[/link]]. Před pár lety uspořádali jeho ochotníci malý soukromý ples na Malé Straně. Vydařil se, jen v kuchyni praskl veliký hrnec s krupovkou a dámy ošklivě polil. Tentokrát měl být bál veřejný a na přípravu zbývalo pět dní.\n\nVečer 5. února 1840 se konviktský sál na Starém Městě, kdysi součást jezuitského konviktu, oblékl do národních barev. Přišli úředníci, důstojníci, profesoři a měšťané s dcerami. Výbor zval jen ty, o kterých věděl, že jim taková věc nevadí. Pozvání dostali i tři velcí páni: nejvyšší purkrabí [[link:please-vacate-the-castle-1836]]hrabě Chotek[[/link]], městský hejtman Muth, šéf pražské policie, a purkmistr. [[b]]Všichni tři slíbili, že přijdou, a nepřišel ani jeden.[[/b]]\n\nA co čeština? Časopis Květy jásal. Němčina a francouzština se ozvaly jen tu a tam, jako host. Když se některý pán zapomněl, tanečnice ho na místě pokárala.\n\nČesky byl i jídelní lístek. Něco takového lidé ještě neviděli a lístky zmizely ze stolů dřív, než se začalo jíst. Číšníci pár kusů zachránili a prodávali je na památku. [[b]]Nejžádanějším českým čtením večera byl seznam jídel s nadívanými šneky.[[/b]]\n\nNa tanečním pořádku stály čtyři polky, víc než kteréhokoli jiného tance. Ještě před třemi lety ji na jednom pražském bále neuměla ani polovina hostů. Pak jí propadlo celé město. Vypráví se, že ji kolem roku 1830 vymyslela služka v Kostelci nad Labem, když si jednou v neděli na dvoře zpívala a tančila, a mladý učitel zapsal nápěv. Historici tomu moc nevěří. Jméno je nejspíš od půlky, podle krátkých kroků, jenže polka je také Polka. [[b]]A tak ji cizina dodnes pokládá za polský tanec.[[/b]] Ještě v létě ji Raab, taneční mistr Stavovského divadla, předvedl v Paříži.\n\nNapřesrok šel Tyl na to poctivě. Požádal policii, aby směl pozvánky, taneční pořádky a jídelní lístky vytisknout česky. Muth to zamítl. Ať si jdou, na který bál chtějí, a mluví, jak chtějí, ale česky se tisknout nebude. Brzy se vědělo i proč:\n\n[[quote:1]]\n\nLékař, který to psal příteli, k tomu dodal: [[b]]každý jiný smí mít taneční lístky ve své mateřštině.[[/b]]\n\nTyl si stěžoval přímo Chotkovi. Muth poslal dlouhou zprávu. Loňský ples byl prý takřka veřejnou manifestací, o povolení nikdo nežádal, a když se to úřad dozvěděl, bylo už pozdě. [[b]]Podle pořadatelů dostal pozvánku.[[/b]]\n\nTyl vedl účty u pěšího pluku, a tak se Muth obrátil na vojenské velitelství a Tyl musel ustoupit. Místo něj podalo žádost pět měšťanů, mezi nimi dva sládci, mlynář a řezník. [[b]]Policie se zbavila jednoho spisovatele a měla na krku pivovary, mlýn a řeznictví.[[/b]]\n\nPles nakonec byl. Pořadatelé vzpomínali na jednu podmínku: všechno se mělo tisknout v obou jazycích. A tak vzali plakáty a drobný německý text odstřihli. [[b]]Na nárožích visely jen české.[[/b]]\n\nDne 3. února 1841 přišlo na Žofín skoro dva a půl tisíce lidí. Každá dáma dostala knížečku českých básní s tanečním pořádkem. Tentokrát dorazil i Chotek. Po přestávce spustil orchestr „Bože, zachovej nám krále“, hymnu rakouského císaře. Sál tleskal, křičel a nechtěl přestat. [[b]]Lidé, které Muth obviňoval ze separatismu, si dali císařskou hymnu zahrát třikrát.[[/b]]",
+      "zh": "[[link:from-a-to-z-1839]]荣格曼的词典[[/link]]刚出齐，布拉格又传开一件怪事：几个年轻作家要办舞会，来的人都说捷克语。这会是什么场面，谁也想不出来。筹办人之一皮赫尔记下了当时的传言：\n\n[[quote:0]]\n\n舞会本身不奇怪，一到狂欢节，全布拉格都在跳舞。[[b]]怪的是说捷克语。[[/b]]体面人在体面场合说德语，捷克语是在家里和酒馆里说的。谁在外面大声讲捷克语，别人就当他没念过书。\n\n主意是蒂尔出的，[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]的歌词就是他写的。几年前，他的业余剧团在小城私下办过一场，样样都好，只是厨房里一大锅大麦汤裂了，泼了女士们一身。这回要公开办，准备的时间只有五天。\n\n1840年2月5日晚上，老城的康维克特大厅挂起了民族的颜色，这里从前是耶稣会的寄宿学校。官员、军官、教授来了，市民带着女儿也来了。讨厌这件事的人，筹办人一个都没请。他们倒是请了三位大人物：最高长官[[link:please-vacate-the-castle-1836]]霍泰克伯爵[[/link]]、警察局长穆特，还有市长。[[b]]三位都答应来，一位也没来。[[/b]]\n\n捷克语说得怎么样？《花》杂志很满意：德语和法语像客人一样，偶尔露个面就走了。哪位先生一时忘了，舞伴当场就说他。\n\n连菜单都是捷克语的。大家从没见过，还没坐下吃饭，桌上的菜单就被拿光了。服务员抢下几份，当纪念品卖。[[b]]那天晚上最抢手的捷克语读物，上面写着填馅蜗牛。[[/b]]\n\n舞单上有四支波尔卡，比哪种舞都多。三年前，布拉格有一场舞会，会跳它的人还不到一半，后来全城都迷上了。据说1830年前后的一个星期天，易北河边的小镇科斯特莱茨，有个女仆在院子里边唱边跳，跳出了这种舞，一位年轻老师记下了曲子。历史学家不太信。名字多半来自捷克语的“一半”，因为步子小，可这个词碰巧也是“波兰女人”。[[b]]从此，总有人以为它是波兰舞。[[/b]]这年夏天，庄园剧院的舞蹈老师拉布把它跳到了巴黎。\n\n第二年，蒂尔规规矩矩去找警察申请，请帖、舞单和菜单都想印捷克语。穆特不准：爱去哪场舞会都行，爱说什么话也行，印成捷克语不行。理由很快传了出来：\n\n[[quote:1]]\n\n转述这句话的是一位医生，他自己补了一句：[[b]]别人都可以用母语印舞单。[[/b]]\n\n蒂尔绕过穆特，告到了霍泰克那里。穆特交上一份长长的报告：去年那场舞会，简直就是公开示威，没有人来申请过，等他知道，已经拦不住了。[[b]]可是按筹办人的说法，请帖也给他送了一份。[[/b]]\n\n蒂尔在步兵团里管账，穆特就去找军方，蒂尔只好退出。接着来申请的是五位市民，里头有两个酿酒师、一个磨坊主和一个屠夫。[[b]]警察赶走了一个作家，来了半条街的老板。[[/b]]\n\n舞会最后还是办成了。筹办人回忆，条件是所有印刷品都得用两种语言。他们拿到海报，就把底下那行小小的德文剪掉了。[[b]]街角贴出来的，全是捷克语。[[/b]]\n\n1841年2月3日，将近2500人来到伏尔塔瓦河岛上的若菲因宫。每位女士领到一本小书，里面有捷克语诗，也有舞单。这回霍泰克也来了。下半场，乐队奏起《天佑吾皇》，那是奥地利皇帝的国歌。全场鼓掌叫好，不肯让它停。[[b]]穆特说他们搞分裂，他们让乐队把皇帝的国歌奏了三遍。[[/b]]",
+      "de": "[[link:from-a-to-z-1839]]Jungmanns Wörterbuch[[/link]] war kaum fertig, da machte in Prag eine seltsame Nachricht die Runde: Ein paar junge Schriftsteller wollten einen Ball geben, und dort werde man Tschechisch sprechen. Was das werden sollte, wusste niemand so recht. Josef Pichl, einer der Veranstalter, merkte sich die Gerüchte:\n\n[[quote:0]]\n\nSeltsam war nicht der Ball. Im Fasching tanzte ganz Prag. [[b]]Seltsam war das Tschechische.[[/b]] In besserer Gesellschaft sprachen anständige Leute Deutsch. Tschechisch sprach man zu Hause und im Wirtshaus, und wer es in der Öffentlichkeit laut tat, galt als ungebildet.\n\nDie Idee hatte Tyl, der Dichter von [[link:where-is-my-home-1834]]Wo ist meine Heimat[[/link]]. Ein paar Jahre zuvor hatten seine Laienschauspieler auf der Kleinseite einen kleinen privaten Ball gegeben. Alles ging gut, nur platzte in der Küche ein großer Topf Graupensuppe und übergoss die Damen. Diesmal sollte der Ball öffentlich sein, und zur Vorbereitung blieben fünf Tage.\n\nAm Abend des 5. Februar 1840 hing der Konviktsaal in der Altstadt, einst Teil eines Jesuiteninternats, voller Nationalfarben. Beamte, Offiziere und Professoren kamen, dazu Bürger mit ihren Töchtern. Eingeladen war nur, wer die Sache nicht hasste. Auch drei hohe Herren hatten eine Einladung: der Oberstburggraf [[link:please-vacate-the-castle-1836]]Graf Chotek[[/link]], der Polizeichef Muth und der Bürgermeister. [[b]]Alle drei sagten zu, und keiner kam.[[/b]]\n\nUnd das Tschechische? Die Zeitschrift Květy war entzückt. Deutsch und Französisch schauten nur kurz vorbei, wie Gäste. Vergaß sich ein Herr, wies ihn seine Tänzerin auf der Stelle zurecht.\n\nSogar die Speisekarte war tschechisch. So etwas hatte noch niemand gesehen, und die Karten waren von den Tischen verschwunden, bevor man sich zum Essen setzte. Die Kellner retteten ein paar und verkauften sie als Andenken. [[b]]Die begehrteste tschechische Lektüre des Abends war eine Liste mit gefüllten Schnecken.[[/b]]\n\nAuf der Tanzkarte standen vier Polkas, mehr als von jedem anderen Tanz. Drei Jahre zuvor hatte auf einem Prager Ball nicht einmal die Hälfte der Gäste die Schritte gekonnt. Dann packte es die ganze Stadt. Um 1830, so erzählt man, habe eine Magd in Kostelec, einem Städtchen an der Elbe, den Tanz erfunden, als sie an einem Sonntag im Hof sang und tanzte, und ein junger Lehrer habe die Melodie notiert. Historiker haben ihre Zweifel. Der Name kommt wohl vom tschechischen Wort für „Hälfte“, wegen der kurzen Schritte, bedeutet aber zufällig auch „Polin“. [[b]]Seither hält man den Tanz gern für polnisch.[[/b]] Noch im selben Sommer führte ihn Raab, Tanzmeister am Ständetheater, in Paris vor.\n\nIm Jahr darauf machte Tyl es ordentlich. Er bat die Polizei um Erlaubnis, Einladungen, Tanzkarten und Speisekarten auf Tschechisch zu drucken. Muth lehnte ab. Sie dürften auf jeden Ball gehen und jede Sprache sprechen, nur gedruckt werde nicht auf Tschechisch. Warum, sprach sich bald herum:\n\n[[quote:1]]\n\nDer Arzt, der das weitergab, fügte hinzu: [[b]]Alle anderen dürfen ihre Tanzkarten in der Muttersprache drucken.[[/b]]\n\nTyl beschwerte sich über Muths Kopf hinweg bei Chotek. Muth schickte einen langen Bericht. Der Ball von 1840 sei so gut wie eine öffentliche Demonstration gewesen, niemand habe ihn beantragt, und als das Amt davon erfuhr, sei es zu spät gewesen. [[b]]Den Veranstaltern zufolge hatte er eine Einladung bekommen.[[/b]]\n\nTyl führte die Bücher eines Infanterieregiments. Also wandte sich Muth an das Militär, und Tyl musste sich zurückziehen. An seiner Stelle stellten fünf Bürger den Antrag, darunter zwei Brauer, ein Müller und ein Metzger. [[b]]Die Polizei war einen Schriftsteller los und hatte dafür die halbe Straße am Hals.[[/b]]\n\nAm Ende fand der Ball statt. Die Veranstalter erinnerten sich an eine Bedingung: Alles Gedruckte musste zweisprachig sein. Also nahmen sie die Plakate und schnitten den kleinen deutschen Text ab. [[b]]An den Straßenecken hingen nur tschechische.[[/b]]\n\nAm 3. Februar 1841 kamen fast 2500 Menschen in den Žofín auf der Moldauinsel. Jede Dame bekam ein Büchlein mit tschechischen Gedichten und der Tanzfolge. Diesmal kam auch Chotek. Nach der Pause stimmte das Orchester „Gott erhalte den König“ an, die Hymne des österreichischen Kaisers. Der Saal klatschte, rief und wollte kein Ende. [[b]]Die Leute, denen Muth Separatismus vorwarf, ließen sich die Kaiserhymne dreimal spielen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "One young lady, when they came to invite her, asked the committee whether it was true that people would be dancing around Jungmann's dictionary, laid out in a splendid binding in the middle of the hall as if on an altar, the way the Jews used to dance around their Ark. And an army officer assured me in all seriousness that everyone would have to pass a short examination in Czech grammar before being let in.",
+          "cz": "Jedna slečna, když ji zvát přijeli, výborů se ptala, zdali pravda, že tam kol Jungmannova slovníku ve skvostné vazbě uprostřed sálu jako na oltáři vyloženého tancovati se bude, jako židé kolem archy své činívali. A jeden vojenský důstojník tvrdil v mé přítomnosti se vší opravdivostí, že prý tam každý, dříve než do sálu vpuštěn bude, krátkou zkoušku z Nejedlého gramatiky bude musit složiti.",
+          "zh": "有位小姐收到邀请时，问筹办人是不是真的：大厅正中会像祭坛一样，供着一部装帧华丽的荣格曼词典，大家围着它跳舞，就像从前犹太人围着约柜那样。还有一位军官一本正经地当着我的面说，每个人进场以前，都得先通过一场简短的捷克语语法考试。",
+          "de": "Ein Fräulein fragte die Herren vom Komitee, als sie es einluden, ob es wahr sei, dass man dort um Jungmanns Wörterbuch tanzen werde, das in prächtigem Einband mitten im Saal wie auf einem Altar liege, so wie einst die Juden um ihre Bundeslade. Und ein Offizier versicherte in meiner Gegenwart allen Ernstes, jeder müsse vor dem Einlass eine kurze Prüfung in tschechischer Grammatik ablegen."
+        },
+        "attribution": {
+          "en": "Josef Bojislav Pichl, one of the organisers, in his memoirs",
+          "cz": "Josef Bojislav Pichl, spolupořadatel bálu, ve svých vzpomínkách",
+          "zh": "约瑟夫·博伊斯拉夫·皮赫尔，舞会筹办人之一，回忆录",
+          "de": "Josef Bojislav Pichl, Mitveranstalter des Balls, in seinen Erinnerungen"
+        }
+      },
+      {
+        "text": {
+          "en": "In Austria all nations have equal rights. Why should the Czechs be an exception? This is separatism!",
+          "cz": "V Rakousku mají všechny národy stejná práva, proč se Češi vyčleňují? To je separatismus!",
+          "zh": "在奥地利，所有民族权利平等，为什么捷克人要搞特殊？这是分裂主义！",
+          "de": "In Österreich haben alle Nationen gleiche Rechte, warum nehmen sich die Böhmen aus? Das ist ein Separatismus!"
+        },
+        "attribution": {
+          "en": "Police chief Muth, as reported by Dr Václav Staněk in a letter of 6 January 1841",
+          "cz": "Městský hejtman Muth, jak ho cituje lékař Václav Staněk v dopise ze 6. ledna 1841",
+          "zh": "警察局长穆特的话，见医生瓦茨拉夫·斯塔涅克1841年1月6日的信",
+          "de": "Polizeichef Muth, zitiert vom Arzt Václav Staněk in einem Brief vom 6. Januar 1841"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "u-kajetanu",
+        "relation": {
+          "en": "Tyl's amateur actors held their private ball in the former monastery beside this church",
+          "cz": "V bývalém klášteře u tohoto kostela pořádali Tylovi ochotníci svůj soukromý ples",
+          "zh": "蒂尔的业余剧团私下办舞会，就在这座教堂旁边的旧修道院里",
+          "de": "Im ehemaligen Kloster neben dieser Kirche gaben Tyls Laienschauspieler ihren privaten Ball"
+        }
+      },
+      {
+        "slug": "kino-ponrepo",
+        "relation": {
+          "en": "The Konvikt hall, where the first Czech ball was held on 5 February 1840; it is a cinema today",
+          "cz": "Konviktský sál, kde se 5. února 1840 konal první český bál; dnes je tu kino",
+          "zh": "康维克特大厅，1840年2月5日第一场捷克舞会就在这里举行，如今是电影院",
+          "de": "Der Konviktsaal, in dem am 5. Februar 1840 der erste tschechische Ball stattfand; heute ein Kino"
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Raab, who danced the polka in Paris in 1840, was dancing master here",
+          "cz": "Tanečním mistrem tu byl Raab, který roku 1840 předvedl polku v Paříži",
+          "zh": "1840年把波尔卡跳到巴黎的拉布，是这里的舞蹈老师",
+          "de": "Hier war Raab Tanzmeister, der 1840 in Paris die Polka vorführte"
+        }
+      },
+      {
+        "slug": "slovansky-ostrov",
+        "relation": {
+          "en": "Then called Dyers' Island; on the night of the ball, fires burned in iron baskets all around it",
+          "cz": "Tehdy Barvířský ostrov; v noc plesu kolem něj plály ohně v železných koších",
+          "zh": "当时叫染匠岛，舞会那天夜里，岛的四周都点起了铁篮里的火",
+          "de": "Damals die Färberinsel; in der Ballnacht brannten ringsum Feuer in eisernen Körben"
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The second Czech ball was held here on 3 February 1841",
+          "cz": "Dne 3. února 1841 se tu konal druhý český bál",
+          "zh": "1841年2月3日，第二场捷克舞会在这里举行",
+          "de": "Hier fand am 3. Februar 1841 der zweite tschechische Ball statt"
+        }
+      }
+    ],
+    "images": [
+      "/history/dancing-in-czech-1840.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Police chief Muth examines a Czech dance card. Tyl, who wanted to print it, waits with his hat in his hands. A brewer, a miller and a butcher are next in line.",
+        "cz": "Městský hejtman Muth zkoumá český taneční pořádek. Tyl, který ho chtěl dát vytisknout, čeká s kloboukem v ruce. Za ním stojí ve frontě sládek, mlynář a řezník.",
+        "zh": "警察局长穆特在审查一张捷克语舞单。想把它印出来的蒂尔拿着帽子等在一旁，后面排着酿酒师、磨坊主和屠夫。",
+        "de": "Polizeichef Muth prüft eine tschechische Tanzkarte. Tyl, der sie drucken lassen wollte, wartet mit dem Hut in der Hand. Hinter ihm stehen ein Brauer, ein Müller und ein Metzger an."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Polka",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1838",
+          "description": {
+            "en": "Esmeralda, a polka by František Hilmar and one of the first in print (YouTube, music)",
+            "cz": "Esmeralda, polka Františka Hilmara, jedna z prvních tištěných (YouTube, hudba)",
+            "zh": "弗朗蒂谢克·希尔马尔的波尔卡《埃斯梅拉达》，最早印成乐谱的波尔卡之一（YouTube，音乐）",
+            "de": "Esmeralda, eine Polka von František Hilmar und eine der ersten gedruckten (YouTube, Musik)"
+          },
+          "url": "https://www.youtube.com/watch?v=h120D-ifFNE"
+        },
+        {
+          "label": "1840",
+          "description": {
+            "en": "Zíbrt's history of dancing in Bohemia: the first Czech ball, with its dance card and full menu (1895, in Czech)",
+            "cz": "Zíbrt, Jak se kdy v Čechách tancovalo: první český bál i s tanečním pořádkem a celým jídelním lístkem (1895)",
+            "zh": "日布尔特《波希米亚舞蹈史》：第一场捷克舞会，附舞单和整份菜单（1895年，捷克语）",
+            "de": "Zíbrts Geschichte des Tanzens in Böhmen: der erste tschechische Ball mit Tanzkarte und ganzer Speisekarte (1895, tschechisch)"
+          },
+          "url": "https://archive.org/details/jak_se_kdy_v_cechach_tancova-zibrt/page/n324/mode/1up"
+        },
+        {
+          "label": "1841",
+          "description": {
+            "en": "Tyl's complaint and Muth's report on the ball in full (PDF, in Czech)",
+            "cz": "Tylova stížnost a Muthova zpráva o plese v plném znění (PDF)",
+            "zh": "蒂尔的申诉和穆特的报告全文（PDF，捷克语）",
+            "de": "Tyls Beschwerde und Muths Bericht über den Ball im vollen Wortlaut (PDF, tschechisch)"
+          },
+          "url": "https://edicee.ucl.cas.cz/data/sborniky/strojopisne/JK60/10.pdf"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "cattle-first-1841",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1841.84,
+    "year": {
+      "en": "1826–1845",
+      "cz": "1826–1845",
+      "zh": "1826–1845年",
+      "de": "1826–1845"
+    },
+    "title": {
+      "en": "The Second Bridge",
+      "cz": "Druhý most",
+      "zh": "第二座桥",
+      "de": "Die zweite Brücke"
+    },
+    "hookLine": {
+      "en": "Prague waited nearly five hundred years for its second bridge. The first to cross it were a hundred and fifty cattle.",
+      "cz": "Na druhý most čekala Praha skoro pět set let. První po něm přešlo sto padesát kusů dobytka.",
+      "zh": "布拉格等第二座桥，等了将近五百年。第一批过桥的，是一百五十头牛。",
+      "de": "Fast fünfhundert Jahre wartete Prag auf seine zweite Brücke. Als Erste gingen hundertfünfzig Stück Vieh hinüber."
+    },
+    "summary": {
+      "en": "[[link:dancing-in-czech-1840]]A few dance cards in Czech[[/link]] had kept both the police chief and the army busy. Yet right outside the ballroom windows, something far bigger than a dance card was rising from the river: a great bridge, to be hung on iron chains. [[b]]Nobody called it separatism.[[/b]]\n\nPrague had been overdue for some growing up, but nobody had seen to it. When Count Chotek became governor of Bohemia in 1826, he started with the part no one would ever see.\n\nThe sewers had been begun in 1787, but the house owners didn't want to pay, and the work dragged on for nearly thirty years. It started in earnest in 1816 and was finished in 1828: 44 kilometres of sewers with 35 outlets, all of them into the Vltava in the middle of town. [[b]]The streets were a good deal cleaner after that. The river was another matter.[[/b]] Three years later [[link:the-winter-of-the-cholera-1831]]cholera[[/link]] arrived.\n\nNext the streets were repaved and lit, with pavements along the houses and downpipes on the roofs. The only way up to the Castle from the Lesser Town had been a steep, narrow old lane, hard going for any carriage. In 1831 workmen began to cut a new road with one great bend out of the rock. Above the bend lay a bare hillside. Chotek turned it into Prague's first public park and gave the work to the city's poor.\n\nThat left the river. [[link:the-great-bridge-1357]]Charles Bridge[[/link]] was nearly five hundred years old, and it was still the only one. Carts from every direction squeezed through the lanes of the Old Town and then squeezed onto it. [[link:the-nobles-open-a-gallery-1796]]Chotek's father[[/link]] had wanted a second bridge when he was governor. Even the emperor gave money, but his enemies in Vienna put a stop to it.\n\nThe son went about it differently. He had a company set up, with shares that anyone could buy and tolls to pay them back. Raising the money and arguing about the site took eleven years. In the end the bridge was to cross Shooters' Island, with the New Town at one end and the way to Smíchov at the other. [[b]]Smíchov had just been made a suburb, and one factory after another was opening there.[[/b]]\n\nWork began in the spring of 1839. The engineer, Bedřich Schnirch, took a chain bridge in London as his model. Chotek walked to the site every day, brought his sons along and explained it all to them. Visitors were taken to see the bridge too.\n\nPrague had never seen anything like it. Would it hold? At ten in the morning on 2 November 1841, a hundred and fifty fat cattle were driven across at a trot. [[b]]The bridge was fine, and so were the cattle.[[/b]] People had their turn the next day. Count Thun, the company's chairman, drove over in his carriage at the head of a line of heavy wagons, and crowds watched from both banks.\n\nThe bridge opened on 4 November, which happened to be Chotek's name day. He wrote about it later in his memoirs:\n\n[[quote:0]]\n\nNow that he had his bridge, he wanted an embankment to join it to the old one, with a monument to the late Emperor Franz. The nobles argued for years about what the monument should look like, and meanwhile the embankment ran over budget. They set up a commission to check the accounts, and in 1842 it reported: [[b]]too much had indeed been spent, and for good reason.[[/b]]\n\nChotek took it as an insult and gave up his part in the works. What the nobles really wanted was to win back power from Vienna, and he was standing in between. In 1843 his son Emanuel died. He took a long leave and never returned to his post. Vienna promised to call him back as soon as something came free. He waited for two years, and then wrote in his diary:\n\n[[quote:1]]\n\nThat same year the embankment was finished. [[b]]People strolled along it and looked at his bridge, and at the far end of the bridge were the factories of Smíchov.[[/b]]",
+      "cz": "[[link:dancing-in-czech-1840]]Pár českých tanečních pořádků[[/link]] zaměstnalo městského hejtmana i armádu. A přitom hned za okny plesového sálu vyrůstalo z řeky něco mnohem většího: velký most, který měl viset na železných řetězech. [[b]]Separatismus v něm neviděl nikdo.[[/b]]\n\nPraha už dávno potřebovala vyrůst, jen se o to nikdo nestaral. Když se hrabě Karel Chotek stal roku 1826 nejvyšším purkrabím, začal tím, co nikdo nikdy neuvidí.\n\nStoky se začaly stavět už roku 1787, jenže majitelům domů se nechtělo platit a práce se vlekly skoro třicet let. Naplno se rozběhly až roku 1816 a hotovo bylo roku 1828: 44 kilometrů stok a 35 výpustí, všechny do Vltavy uprostřed města. [[b]]Ulice byly od té doby o hodně čistší. S řekou to bylo horší.[[/b]] O tři roky později přišla [[link:the-winter-of-the-cholera-1831]]cholera[[/link]].\n\nPak přišla na řadu nová dlažba a osvětlení, chodníky podél domů a okapové svody na střechách. Z Malé Strany na Hrad vedl do té doby jen starý úzký a strmý úvoz, pro kočáry hotové trápení. Roku 1831 začali dělníci lámat do skály novou silnici s jednou velikou zatáčkou. Nad ní ležela pustá stráň. Chotek z ní dal udělat první veřejný park v Praze a práci v něm dostala městská chudina.\n\nZbývala řeka. [[link:the-great-bridge-1357]]Karlův most[[/link]] stál skoro pět set let a pořád byl jediný. Povozy ze všech stran se mačkaly v uličkách Starého Města a pak se namačkaly na něj. Druhý most chtěl postavit už [[link:the-nobles-open-a-gallery-1796]]Chotkův otec[[/link]], když byl sám nejvyšším purkrabím. Přispěl i císař, ale otcovi nepřátelé ve Vídni stavbu zhatili.\n\nSyn na to šel jinak. Vznikla společnost, její akcie si mohl koupit kdokoli a peníze se měly vrátit na mýtném. Shánění peněz a dohady o místo zabraly jedenáct let. Nakonec měl most vést přes Střelecký ostrov, na jednom konci Nové Město, na druhém cesta na Smíchov. [[b]]Ten se právě stal předměstím a otvírala se tam jedna továrna za druhou.[[/b]]\n\nStavět se začalo na jaře 1839. Inženýr Bedřich Schnirch si vzal za vzor řetězový most v Londýně. Chotek chodil na stavbu každý den na procházku, brával s sebou syny a všechno jim vysvětloval. Most musely vidět i návštěvy.\n\nNěco takového Praha ještě neviděla. Udrží se to vůbec? Dne 2. listopadu 1841 v deset hodin dopoledne přehnali přes most poklusem sto padesát kusů žírného skotu. [[b]]Mostu se nic nestalo a dobytku také ne.[[/b]] Na lidi došlo až druhý den. Předseda společnosti hrabě Thun projel v kočáře v čele těžkých povozů a z obou břehů se dívaly davy.\n\nMost se otevřel 4. listopadu, shodou okolností na Chotkovy jmeniny. Později o tom napsal ve vzpomínkách:\n\n[[quote:0]]\n\nMost tedy měl a teď ho chtěl s tím starým spojit nábřežím a na nábřeží postavit pomník zesnulému císaři Františkovi. O podobu pomníku se stavové přeli celé roky a nábřeží se mezitím prodražilo. Zvolili tedy komisi, která měla prověřit účty, a ta roku 1842 oznámila: [[b]]utratilo se opravdu víc, ale právem.[[/b]]\n\nChotka to urazilo a vzdal se funkce ve stavebním výboru. Stavům šlo ve skutečnosti o to, získat od Vídně zpátky moc, a on stál uprostřed. Roku 1843 mu zemřel syn Emanuel. Vzal si dlouhou dovolenou a do úřadu se už nevrátil. Vídeň slíbila, že ho povolá, jakmile se nějaké místo uvolní. Čekal dva roky a pak si zapsal do deníku:\n\n[[quote:1]]\n\nTéhož roku bylo nábřeží hotové. [[b]]Pražané se po něm procházeli a dívali se na jeho most, a na druhém konci mostu byly smíchovské továrny.[[/b]]",
+      "zh": "[[link:dancing-in-czech-1840]]印几张捷克语舞单[[/link]]，警察局长和军方都出动了。可就在舞会的窗外，河里正立起一件比舞单大得多的东西：一座用铁链吊着的大桥。[[b]]没有人说它搞分裂。[[/b]]\n\n布拉格早就该长大了，只是一直没人管。1826年，霍泰克伯爵来当波希米亚的最高长官，他先从看不见的地方管起。\n\n下水道1787年就动工了，可是房主们不肯掏钱，拖了快三十年。1816年起才认真修，1828年总算修完：四十四公里，三十五个出口，全都通进市中心的伏尔塔瓦河。[[b]]街上从此干净多了，河里就难说了。[[/b]]三年后，[[link:the-winter-of-the-cholera-1831]]霍乱[[/link]]进了城。\n\n接着，街道重新铺了石板，装了路灯，房子边上修了人行道，屋檐装上了落水管。从小城上城堡，本来只有一条又窄又陡的老路，马车爬得很吃力。1831年，工人在岩石上凿出一条带大弯的新路。弯道上面是一片荒坡，霍泰克把它改成了布拉格第一座公共公园，修园子的活给了城里的穷人。\n\n剩下的麻烦是河。[[link:the-great-bridge-1357]]查理大桥[[/link]]建了快五百年，过河还是只有它。四面八方的马车都挤进老城的小巷，再挤上这一座桥。[[link:the-nobles-open-a-gallery-1796]]霍泰克的父亲[[/link]]当最高长官时，就想造第二座，连皇帝都捐了钱，结果被维也纳的对头搅黄了。\n\n儿子换了个办法：成立公司，卖股票，谁都能买，将来靠过桥费回本。光是凑钱、吵选址，就用了十一年。最后选了射手岛这条线，一头是新城，另一头通往斯米霍夫。[[b]]那里刚升为郊区，工厂正一家接一家地开。[[/b]]\n\n1839年春天动工，工程师施尼尔赫照着伦敦的一座铁链桥来设计。霍泰克天天散步到工地，还带上儿子，讲给他们听。家里来了客人，也得去看桥。\n\n布拉格人没见过这种桥，它真的撑得住吗？1841年11月2日上午十点，工人把一百五十头肥牛赶上桥，还让它们小跑。[[b]]桥没事，牛也没事。[[/b]]第二天才轮到人：董事长图恩伯爵坐着马车，领着一队重车开过去，两岸站满了看热闹的人。\n\n11月4日，大桥通车，这天正好是霍泰克的命名日。他后来在回忆录里写道：\n\n[[quote:0]]\n\n桥有了，他还想在两座桥之间修一条河堤，立一座老皇帝弗朗茨的纪念碑。纪念碑什么样，贵族们吵了好几年，河堤的钱倒先花超了。他们成立委员会来查账，1842年得出结论：[[b]]钱确实花多了，不过花得有道理。[[/b]]\n\n霍泰克觉得受了侮辱，辞去了工程的职务。贵族们其实是想从维也纳手里要回权力，他正好挡在中间。1843年，他的儿子埃马努埃尔死了，他请了长假，再也没有回来上任。维也纳答应，一有空缺就请他回去。他等了两年，在日记里写道：\n\n[[quote:1]]\n\n那一年，河堤完工了。[[b]]布拉格人在上面散步，看着他的桥，桥那头就是斯米霍夫的工厂。[[/b]]",
+      "de": "[[link:dancing-in-czech-1840]]Ein paar tschechische Tanzkarten[[/link]] hatten den Polizeichef und das Militär beschäftigt. Dabei wuchs gleich vor den Fenstern des Ballsaals etwas viel Größeres aus dem Fluss: eine große Brücke, die an eisernen Ketten hängen sollte. [[b]]Von Separatismus sprach da niemand.[[/b]]\n\nPrag hätte längst wachsen müssen, nur kümmerte sich niemand darum. Als Graf Chotek 1826 Oberstburggraf von Böhmen wurde, begann er mit dem, was nie jemand zu sehen bekommt.\n\nMit der Kanalisation hatte man schon 1787 angefangen, doch die Hausbesitzer wollten nicht zahlen, und so zog sich die Sache fast dreißig Jahre hin. Ernst wurde es erst 1816, und 1828 war man fertig: 44 Kilometer Kanäle mit 35 Auslässen, alle mitten in der Stadt in die Moldau. [[b]]Die Straßen waren seither viel sauberer. Mit dem Fluss war das so eine Sache.[[/b]] Drei Jahre später kam die [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]].\n\nDann wurden die Straßen neu gepflastert und beleuchtet, die Häuser bekamen Gehsteige und die Dächer Fallrohre. Von der Kleinseite zur Burg führte bis dahin nur ein alter, enger und steiler Hohlweg, eine Plage für jede Kutsche. 1831 begannen Arbeiter, eine neue Straße mit einer einzigen großen Kehre aus dem Fels zu brechen. Darüber lag ein kahler Hang. Chotek machte daraus den ersten öffentlichen Park Prags und gab die Arbeit den Armen der Stadt.\n\nBlieb der Fluss. Die [[link:the-great-bridge-1357]]Karlsbrücke[[/link]] war fast fünfhundert Jahre alt und noch immer die einzige. Aus allen Richtungen zwängten sich die Wagen durch die Gassen der Altstadt und dann über diese eine Brücke. Schon [[link:the-nobles-open-a-gallery-1796]]Choteks Vater[[/link]] hatte als Oberstburggraf eine zweite bauen wollen. Sogar der Kaiser gab Geld, doch die Gegner des Vaters in Wien brachten das Vorhaben zu Fall.\n\nDer Sohn ging es anders an. Eine Gesellschaft wurde gegründet, ihre Aktien konnte jeder kaufen, und das Brückengeld sollte die Kosten wieder einbringen. Bis das Geld beisammen und der Streit um den Standort beendet war, vergingen elf Jahre. Schließlich sollte die Brücke über die Schützeninsel führen, am einen Ende die Neustadt, am anderen der Weg nach Smíchov. [[b]]Smíchov war eben Vorstadt geworden, und dort öffnete eine Fabrik nach der anderen.[[/b]]\n\nIm Frühjahr 1839 begann der Bau. Der Ingenieur Friedrich Schnirch nahm sich eine Kettenbrücke in London zum Vorbild. Chotek spazierte jeden Tag zur Baustelle, nahm seine Söhne mit und erklärte ihnen alles. Auch wer zu Besuch kam, musste die Brücke sehen.\n\nSo etwas kannte Prag noch nicht. Würde sie halten? Am 2. November 1841 um zehn Uhr vormittags trieb man hundertfünfzig Stück Mastvieh im Trab hinüber. [[b]]Der Brücke fehlte nichts, dem Vieh auch nicht.[[/b]] Die Menschen kamen erst am nächsten Tag an die Reihe. Graf Thun, der Vorsitzende der Gesellschaft, fuhr in seiner Kutsche einer Reihe schwerer Fuhrwerke voran, und von beiden Ufern sah die Menge zu.\n\nEröffnet wurde die Brücke am 4. November, zufällig an Choteks Namenstag. Später schrieb er darüber in seinen Erinnerungen:\n\n[[quote:0]]\n\nNun hatte er seine Brücke und wollte sie durch eine Uferstraße mit der alten verbinden, mit einem Denkmal für den verstorbenen Kaiser Franz. Über das Aussehen des Denkmals stritten die Stände jahrelang, und inzwischen wurde die Uferstraße teurer als geplant. Eine Kommission sollte die Rechnungen prüfen und meldete 1842: [[b]]Es sei tatsächlich zu viel ausgegeben worden, aber zu Recht.[[/b]]\n\nChotek war gekränkt und legte sein Amt im Bauausschuss nieder. In Wahrheit wollten die Stände Wien wieder Macht abringen, und er stand dazwischen. 1843 starb sein Sohn Emanuel. Er nahm langen Urlaub und kehrte nicht mehr in sein Amt zurück. Wien versprach, ihn zu rufen, sobald eine Stelle frei werde. Er wartete zwei Jahre, dann schrieb er in sein Tagebuch:\n\n[[quote:1]]\n\nIm selben Jahr war die Uferstraße fertig. [[b]]Die Prager gingen dort spazieren und blickten auf seine Brücke, und an deren anderem Ende lagen die Fabriken von Smíchov.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Strangely enough, it was I who, 38 years later, after overcoming countless intrigues, had the good fortune to build the second bridge over the Vltava, in a different place.",
+          "cz": "Kupodivu jsem to byl právě já, kdo měl o 38 let později po překonání nesčetných intrik to štěstí postavit druhý most přes Vltavu, na jiném místě.",
+          "zh": "说来也怪，三十八年以后，克服了数不清的阴谋诡计，有幸造起伏尔塔瓦河上第二座桥的，偏偏是我，只是换了个地方。",
+          "de": "Sonderbar genug war ich es, der 38 Jahre später nach Überwindung zahlloser Intrigen das Glück hatte, die zweite Brücke über die Moldau an einem anderen Ort zu erbauen."
+        },
+        "attribution": {
+          "en": "Count Karel Chotek, memoirs, on his father's plan of 1804",
+          "cz": "Karel hrabě Chotek, paměti, o otcově plánu z roku 1804",
+          "zh": "卡雷尔·霍泰克伯爵，回忆录，谈到父亲1804年的计划",
+          "de": "Karl Graf Chotek, Erinnerungen, über den Plan seines Vaters von 1804"
+        }
+      },
+      {
+        "text": {
+          "en": "A conversation with Prince Metternich gave me the certainty that those now in power (we have no emperor) have condemned me and have no thought of making use of me again. Thus passes the glory of the world!!",
+          "cz": "Rozhovor s knížetem Metternichem mi dal jistotu, že nynější mocní (císaře nemáme) nade mnou zlomili hůl a vůbec nepomýšlejí na to, že by mě ještě k něčemu užili. Tak pomíjí světská sláva!!",
+          "zh": "和梅特涅侯爵谈了一次话，我心里有数了：如今掌权的那些人（我们没有皇帝）已经给我判了罪，根本没打算再用我。尘世的荣耀，就这样过去了！！",
+          "de": "Eine Konversation mit Fürst Metternich gab mir die Gewissheit, dass die jetzigen Machthaber (wir haben keinen Kaiser) den Stab über mich gebrochen haben und gar nicht daran denken, mich wieder nützlich zu verwenden. So vergeht der Ruhm der Welt!!"
+        },
+        "attribution": {
+          "en": "Count Karel Chotek, diary, 19 October 1845",
+          "cz": "Karel hrabě Chotek, deník, 19. října 1845",
+          "zh": "卡雷尔·霍泰克伯爵，日记，1845年10月19日",
+          "de": "Karl Graf Chotek, Tagebuch, 19. Oktober 1845"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The Czech ball of 1841 was held here, beside the site of the chain bridge",
+          "cz": "Tady se roku 1841 konal český bál, hned vedle stavby řetězového mostu",
+          "zh": "1841年的捷克舞会就在这里举行，铁链桥从旁边过河",
+          "de": "Hier fand 1841 der tschechische Ball statt, gleich neben der Baustelle der Kettenbrücke"
+        }
+      },
+      {
+        "slug": "pod-bruskou-1783290906795",
+        "relation": {
+          "en": "The road Chotek had cut into the hill in 1831–1832 begins at the top of this street",
+          "cz": "Na tuto ulici navazuje silnice, kterou dal Chotek v letech 1831–1832 prolámat do svahu",
+          "zh": "霍泰克1831至1832年修的盘山路，从这条街的上头开始",
+          "de": "An diese Straße schließt die Bergstraße an, die Chotek 1831–1832 anlegen ließ"
+        }
+      },
+      {
+        "slug": "chotek-gardens-1782425484882",
+        "relation": {
+          "en": "Prague's first public park, begun in 1832 and named after Chotek in 1841",
+          "cz": "První veřejný park v Praze, založený roku 1832 a roku 1841 pojmenovaný po Chotkovi",
+          "zh": "布拉格第一座公共公园，1832年开始修建，1841年以霍泰克命名",
+          "de": "Prags erster öffentlicher Park, 1832 angelegt und 1841 nach Chotek benannt"
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "Until 1841 this was the only bridge across the river",
+          "cz": "Do roku 1841 jediný most přes řeku",
+          "zh": "1841年以前，过河只有这一座桥",
+          "de": "Bis 1841 die einzige Brücke über den Fluss"
+        }
+      },
+      {
+        "slug": "strelecky-ostrov",
+        "relation": {
+          "en": "The two halves of the chain bridge met on this island, where the chains were anchored",
+          "cz": "Na ostrově se stýkaly obě poloviny řetězového mostu a kotvily se tu řetězy",
+          "zh": "铁链桥的两段在这座岛中央会合，铁链就锚在这里",
+          "de": "Auf dieser Insel trafen sich die beiden Hälften der Kettenbrücke, hier waren die Ketten verankert"
+        }
+      },
+      {
+        "slug": "narodni-trida",
+        "relation": {
+          "en": "The east end of the chain bridge: it led straight into this avenue",
+          "cz": "Východní konec řetězového mostu: ústil přímo do této třídy",
+          "zh": "铁链桥的东头，下了桥就是这条大道",
+          "de": "Das östliche Ende der Kettenbrücke: Sie führte geradewegs auf diese Straße"
+        }
+      },
+      {
+        "slug": "stary-smichov",
+        "relation": {
+          "en": "The west end of the chain bridge: across the bridge, the road ran south to Smíchov and its factories",
+          "cz": "Západní konec řetězového mostu: odtud vedla cesta na Smíchov k továrnám",
+          "zh": "铁链桥的西头，过了桥往南走，就是斯米霍夫和它的工厂",
+          "de": "Das westliche Ende der Kettenbrücke: Von dort ging es weiter nach Smíchov zu den Fabriken"
+        }
+      },
+      {
+        "slug": "most-legii",
+        "relation": {
+          "en": "The stone bridge that stands today in place of the chain bridge",
+          "cz": "Dnešní kamenný most stojí na místě řetězového",
+          "zh": "今天的石桥，就建在铁链桥原来的位置上",
+          "de": "Die heutige Steinbrücke steht an der Stelle der Kettenbrücke"
+        }
+      },
+      {
+        "slug": "kranners-fountain-1782495170501",
+        "relation": {
+          "en": "The monument to Emperor Franz that the nobles argued about for years",
+          "cz": "Pomník císaře Františka, o jehož podobu se stavové léta přeli",
+          "zh": "贵族们吵了好几年的弗朗茨皇帝纪念碑，最后成了这座喷泉",
+          "de": "Das Denkmal für Kaiser Franz, über das die Stände jahrelang stritten"
+        }
+      }
+    ],
+    "images": [
+      "/history/cattle-first-1841.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A herd of cattle tests the new chain bridge. Count Chotek watches with his sons, while the engineer, Schnirch, keeps his eyes on the chains. On the far bank, workmen are paving a street, and the chimneys of Smíchov are smoking.",
+        "cz": "Stádo dobytka zkouší nový řetězový most. Hrabě Chotek se dívá se syny, inženýr Schnirch nespouští oči z řetězů. Na druhém břehu se dláždí ulice a ze smíchovských komínů se kouří.",
+        "zh": "一群牛在给新的铁链桥试重。霍泰克伯爵带着儿子在一旁看，工程师施尼尔赫只顾盯着铁链。对岸有工人在铺路，斯米霍夫的烟囱冒着黑烟。",
+        "de": "Eine Herde Vieh erprobt die neue Kettenbrücke. Graf Chotek sieht mit seinen Söhnen zu, der Ingenieur Schnirch lässt die Ketten nicht aus den Augen. Am anderen Ufer wird eine Straße gepflastert, und die Schornsteine von Smíchov rauchen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl,_Count_Chotek_of_Chotkow_and_Wognin",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1826–1843",
+          "description": {
+            "en": "\"The Highest and Best Burgrave of Bohemia\": the Czech Radio history series on Chotek (YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 867: Nejvyšší a nejlepší český purkrabí (YouTube)",
+            "zh": "捷克广播历史节目《最高也最好的波希米亚长官》，讲霍泰克（YouTube，捷克语）",
+            "de": "„Der höchste und beste böhmische Burggraf“: die Geschichtsreihe des Tschechischen Rundfunks über Chotek (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=ZH6d4n6ZxfM"
+        },
+        {
+          "label": "1841",
+          "description": {
+            "en": "The chain bridge: its history, the cattle test, and the ramp dug up in 2013 (PDF, in Czech, with pictures)",
+            "cz": "Řetězový most: historie, zkouška s dobytkem a rampa objevená roku 2013 (PDF s vyobrazeními)",
+            "zh": "铁链桥的历史、赶牛试桥，以及2013年挖出的引桥（PDF，捷克语，有图）",
+            "de": "Die Kettenbrücke: Geschichte, Viehprobe und die 2013 ausgegrabene Rampe (PDF, tschechisch, mit Bildern)"
+          },
+          "url": "https://staletapraha.cz/pdfs/pha/2016/02/03.pdf"
+        },
+        {
+          "label": "1841–1898",
+          "description": {
+            "en": "The Emperor Franz I chain bridge (Wikipedia, in Czech)",
+            "cz": "Most císaře Františka I. (Wikipedie)",
+            "zh": "弗朗茨一世皇帝桥，也就是那座铁链桥（维基百科，捷克语）",
+            "de": "Die Kaiser-Franz-I.-Kettenbrücke (Wikipedia, tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Most_c%C3%ADsa%C5%99e_Franti%C5%A1ka_I."
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "The Stádlec bridge, the last chain bridge left in the country (YouTube)",
+            "cz": "Stádlecký most, poslední dochovaný řetězový most v Česku (YouTube)",
+            "zh": "斯塔德莱茨桥，捷克现存的最后一座铁链桥（YouTube）",
+            "de": "Die Brücke von Stádlec, die letzte erhaltene Kettenbrücke des Landes (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=enXHZOIhjrE"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-machine-breakers-1844",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1844.46,
+    "year": {
+      "en": "1844",
+      "cz": "1844",
+      "zh": "1844年",
+      "de": "1844"
+    },
+    "title": {
+      "en": "The Machine Breakers",
+      "cz": "Rozbíječi strojů",
+      "zh": "砸机器的人",
+      "de": "Die Maschinenstürmer"
+    },
+    "hookLine": {
+      "en": "In June 1844 Prague's cotton printers went from factory to factory and smashed the machines that were taking their work.",
+      "cz": "V červnu 1844 táhli pražští tiskaři kartounu od továrny k továrně a rozbíjeli stroje, které jim braly práci.",
+      "zh": "1844年6月，布拉格的印花工人一家厂一家厂地走过去，砸掉了抢走他们饭碗的机器。",
+      "de": "Im Juni 1844 zogen die Prager Kattundrucker von Fabrik zu Fabrik und zerschlugen die Maschinen, die ihnen die Arbeit nahmen."
+    },
+    "summary": {
+      "en": "Across [[link:cattle-first-1841]]the new bridge[[/link]], a little way to the south, stood the largest cotton-printing works in Smíchov. It belonged to the Porges brothers, who had been born in the Jewish Town and had started out with a single printing table. In 1841 the emperor came to look round their factory and made them noblemen.\n\nPrinting cotton was handwork. A printer pressed a carved block onto the cloth, hundreds of times for each piece, and once more for every further colour. Children passed him the paint. Some of them were seven years old.\n\nIn 1842 the Porges works bought a French machine, the perrotine. It printed several colours at once. [[b]]One machine, a paper of the time wrote, had driven 25 to 30 printers out of the factory.[[/b]] Those who stayed were paid less.\n\nIn June 1844 another wage cut was announced. Six workers went to see Moses Porges and asked for the old wages, and for the machines to go. He told them that anyone who was dissatisfied was free to leave.\n\nOn 17 June the printers stopped work. That night the police arrested several of them. The next day four more factories came out, and the workers went from one to the next and broke the perrotines. In one place a son of the Porges family was beaten. But on the whole witnesses were surprised at how orderly the printers were:\n\n[[quote:0]]\n\nOn 19 June more than a thousand of them walked to the summer palace in Bubeneč, where Archduke Stephen, the governor of Bohemia, was staying. They asked for the prisoners to be released. The archduke sent for soldiers, and sent out this answer:\n\n[[quote:1]]\n\nBy now others had joined in, and it was no longer only about machines. Jews had long been shut out of the guilds. A factory needed no guild, and so many of Prague's cotton-printing works had Jewish owners. The anger at a few factory owners was turned on everyone who shared their faith. On 21 June a crowd pushed into the Jewish Town and smashed stalls and shops. [[b]]The people who kept those stalls owned no machines.[[/b]] Exactly a hundred years earlier, [[link:ten-thousand-neighbours-1744]]the Jewish Town had been looted[[/link]] on another pretext.\n\nOn the morning of 24 June the army closed the streets around Charles Square. The printers were taken from the inn where they met and marched to the barracks in groups of fifty, with soldiers on all four sides. Their wives tried to break through the cordon to free them. When that failed, they threw paving stones at a factory owner's palace on the square.\n\nThe authorities gave way a little. The men and women were released and given bread and beer, and the factory owners handed out some money. The next day the printers went back to work.\n\nTwo weeks later the railway builders in Karlín stopped work, also over a wage cut. This time the soldiers fired. Ten people were wounded, and a stray bullet killed a one-year-old child at home.\n\nThe printers now did as they had been told and sent in a petition: they asked for the perrotine to be banned. In July it was refused, and in November the emperor refused it too. The machines stayed.\n\nThat summer the archduke wrote to Vienna about the factory owners:\n\n[[quote:2]]",
+      "cz": "Za [[link:cattle-first-1841]]novým mostem[[/link]], kousek na jih, stála největší smíchovská kartounka. Patřila bratřím Porgesovým, kteří se narodili v Židovském Městě a začínali s jediným tiskařským stolem. Roku 1841 si jejich továrnu přijel prohlédnout císař a povýšil je do šlechtického stavu.\n\nKartoun se tiskl ručně. Tiskař přikládal na látku vyřezávanou formu, na každý kus několiksetkrát a pro každou další barvu znovu. Barvu mu podávaly děti. Některým bylo sedm let.\n\nRoku 1842 pořídili Porgesové francouzský stroj, perotinu. Tiskla několik barev najednou. [[b]]Jediný stroj, psalo se v dobovém tisku, vypudil z fabriky 25 až 30 tiskařů.[[/b]] Kdo zůstal, dostával méně.\n\nV červnu 1844 bylo ohlášeno další snížení mezd. Šest dělníků zašlo za Mosesem Porgesem a žádalo, aby se vrátily staré mzdy a stroje zmizely. Odpověděl jim, že kdo je nespokojený, může jít.\n\nSedmnáctého června přestali tiskaři pracovat. Ještě v noci policie několik z nich zatkla. Druhý den se přidaly další čtyři továrny a dělníci táhli od jedné ke druhé a rozbíjeli perotiny. Jednoho z Porgesových synů přitom zbili. Většinou ale svědky překvapilo, jak ukázněně si tiskaři počínají:\n\n[[quote:0]]\n\nDevatenáctého června se jich víc než tisíc vydalo k letohrádku v Bubenči, kde pobýval arcivévoda Štěpán, který stál v čele české zemské správy. Žádali, aby byli zatčení propuštěni. Arcivévoda povolal vojáky a dělníkům vzkázal:\n\n[[quote:1]]\n\nTo už se přidávali další lidé a nešlo jen o stroje. Židé dlouho nesměli do cechů. K založení továrny žádný cech nebyl potřeba, a tak mnoho pražských kartounek mělo židovské majitele. Zlost na pár továrníků se obrátila proti všem, kdo měli stejnou víru. Jednadvacátého června vtrhl dav do Židovského Města a rozbíjel stánky a krámy. [[b]]Lidé, kterým ty stánky patřily, žádné stroje neměli.[[/b]] Přesně před sto lety se [[link:ten-thousand-neighbours-1744]]v Židovském Městě rabovalo[[/link]] pod jinou záminkou.\n\nRáno 24. června uzavřelo vojsko ulice kolem Karlova náměstí. Tiskaře vyvedli z hostince, kde se scházeli, a po padesáti je mezi čtyřmi řadami vojáků odváděli do kasáren. Jejich ženy se pokusily kordon prorazit a osvobodit je. Když se jim to nepodařilo, zasypaly dlažebními kameny palác jednoho z továrníků na náměstí.\n\nÚřady trochu ustoupily. Muže i ženy propustily, daly jim chléb a pivo a továrníci rozdali nějaké peníze. Druhý den se tiskaři vrátili do práce.\n\nZa dva týdny zastavili práci dělníci na stavbě dráhy v Karlíně, také kvůli snížené mzdě. Tentokrát vojáci stříleli. Deset lidí bylo zraněno a zbloudilá kulka zabila roční dítě u něj doma.\n\nTiskaři teď udělali, co se po nich chtělo, a podali žádost: prosili, aby byla perotina zakázána. V červenci je úřady odmítly, v listopadu i císař. Stroje zůstaly.\n\nToho léta napsal arcivévoda do Vídně o továrnících:\n\n[[quote:2]]",
+      "zh": "[[link:cattle-first-1841]]过了新桥[[/link]]往南走一段，就是斯米霍夫最大的印花布厂。厂主是波尔格斯兄弟，他们出生在犹太城，最早只有一张印花台。1841年，皇帝来参观他们的工厂，封他们做了贵族。\n\n印花布本来全靠手工。工人拿刻好的花版往布上按，一匹布要按几百下，每多一种颜色，就从头再按一遍。给他们递颜料的是孩子，有的才七岁。\n\n1842年，波尔格斯家买进了一种法国机器，叫佩罗印花机，几种颜色一次就能印好。[[b]]当时的报刊写道，一台机器就把二十五到三十个印花工人赶出了工厂。[[/b]]留下来的人，工钱也少了。\n\n1844年6月，厂里宣布再降工钱。六个工人去见摩泽斯·波尔格斯，请他恢复原来的工钱，撤掉机器。他回答说，谁不满意，谁可以走。\n\n6月17日，印花工人停了工，当天夜里就有几个人被抓。第二天，又有四家厂加入。工人们一家一家走过去，砸掉佩罗机。波尔格斯家有个儿子挨了打。不过总的来说，这些人守规矩得让旁观者意外：\n\n[[quote:0]]\n\n6月19日，一千多人走到布贝内奇的夏宫，主管波希米亚的施特凡大公正住在那里。他们请求释放被抓的同伴。大公调来了士兵，让人带话说：\n\n[[quote:1]]\n\n这时又有别的人混了进来，事情也不再只关机器。犹太人长期进不了行会，而开工厂不需要行会点头，所以布拉格的印花布厂，不少是犹太人开的。对几个厂主的怒气，就这样撒到了所有信犹太教的人头上。6月21日，人群冲进犹太城，砸了货摊和店铺。[[b]]那些摆摊的人，一台机器也没有。[[/b]]整整一百年前，[[link:ten-thousand-neighbours-1744]]犹太城也被抢过[[/link]]，用的是另一个借口。\n\n6月24日早上，军队封锁了查理广场一带。印花工人从碰头的酒馆里被带出来，五十人一队，四面围着士兵，押往军营。他们的妻子想冲破封锁线救人，没有成功，就捡起铺路石，砸了广场上一个厂主的宫殿。\n\n官府让了一步，把男人和女人都放了，发了面包和啤酒，厂主们也掏了点钱。第二天，印花工人回去上工。\n\n两个星期后，在卡林修铁路的工人也因为降工钱停了工。这一次，士兵开了枪。十个人受伤，一颗流弹打死了一个待在家里的一岁孩子。\n\n印花工人这回照规矩递了请愿书，请求禁用佩罗机。7月，官府驳回；11月，皇帝也驳回了。机器留了下来。\n\n那年夏天，大公在给维也纳的信里这样写厂主：\n\n[[quote:2]]",
+      "de": "Jenseits [[link:cattle-first-1841]]der neuen Brücke[[/link]], ein Stück nach Süden, stand die größte Kattundruckerei von Smíchov. Sie gehörte den Brüdern Porges, die in der Judenstadt geboren waren und mit einem einzigen Drucktisch angefangen hatten. 1841 kam der Kaiser, um sich ihre Fabrik anzusehen, und erhob sie in den Adelsstand.\n\nKattun wurde von Hand bedruckt. Der Drucker setzte ein geschnitztes Model auf den Stoff, viele hundert Mal für jedes Stück und für jede weitere Farbe noch einmal. Die Farbe reichten ihm Kinder. Manche waren sieben Jahre alt.\n\n1842 schaffte die Firma Porges eine französische Maschine an, die Perrotine. Sie druckte mehrere Farben auf einmal. [[b]]Eine einzige Maschine, hieß es damals in der Presse, habe 25 bis 30 Drucker aus der Fabrik vertrieben.[[/b]] Wer blieb, bekam weniger Lohn.\n\nIm Juni 1844 wurde eine weitere Lohnkürzung angekündigt. Sechs Arbeiter gingen zu Moses Porges und baten um die alten Löhne und darum, dass die Maschinen verschwinden. Er antwortete, wer unzufrieden sei, könne gehen.\n\nAm 17. Juni legten die Drucker die Arbeit nieder. Noch in der Nacht nahm die Polizei einige von ihnen fest. Am nächsten Tag schlossen sich vier weitere Fabriken an, und die Arbeiter zogen von einer zur anderen und zerschlugen die Perrotinen. Ein Sohn der Familie Porges wurde dabei verprügelt. Im Großen und Ganzen aber staunten Augenzeugen, wie diszipliniert die Drucker auftraten:\n\n[[quote:0]]\n\nAm 19. Juni zogen mehr als tausend von ihnen zum Sommerschloss in Bubeneč, wo Erzherzog Stephan wohnte, der an der Spitze der böhmischen Landesverwaltung stand. Sie baten um die Freilassung der Verhafteten. Der Erzherzog ließ Soldaten kommen und den Arbeitern ausrichten:\n\n[[quote:1]]\n\nInzwischen hatten sich andere angeschlossen, und es ging nicht mehr nur um Maschinen. Juden waren lange von den Zünften ausgeschlossen gewesen. Für eine Fabrik brauchte man keine Zunft, und so hatten viele Prager Kattundruckereien jüdische Besitzer. Die Wut auf einige Fabrikanten richtete sich nun gegen alle, die ihren Glauben teilten. Am 21. Juni drang eine Menge in die Judenstadt ein und zerschlug Stände und Läden. [[b]]Die Leute, denen diese Stände gehörten, besaßen keine Maschinen.[[/b]] Genau hundert Jahre zuvor war [[link:ten-thousand-neighbours-1744]]die Judenstadt geplündert worden[[/link]], unter einem anderen Vorwand.\n\nAm Morgen des 24. Juni riegelte das Militär die Straßen um den Karlsplatz ab. Die Drucker wurden aus dem Wirtshaus geholt, in dem sie sich trafen, und in Gruppen zu fünfzig, auf allen vier Seiten von Soldaten umgeben, in die Kaserne geführt. Ihre Frauen versuchten, die Absperrung zu durchbrechen und sie zu befreien. Als das misslang, bewarfen sie das Palais eines Fabrikanten am Platz mit Pflastersteinen.\n\nDie Behörden gaben ein wenig nach. Männer und Frauen wurden freigelassen und bekamen Brot und Bier, und die Fabrikanten verteilten etwas Geld. Am nächsten Tag gingen die Drucker wieder an die Arbeit.\n\nZwei Wochen später legten die Arbeiter beim Bahnbau in Karlín die Arbeit nieder, auch sie wegen einer Lohnkürzung. Diesmal schossen die Soldaten. Zehn Menschen wurden verletzt, und eine verirrte Kugel tötete ein einjähriges Kind in der elterlichen Wohnung.\n\nDie Drucker taten nun, was man von ihnen verlangt hatte, und reichten ein Gesuch ein: Sie baten um ein Verbot der Perrotine. Im Juli wurde es abgelehnt, im November auch vom Kaiser. Die Maschinen blieben.\n\nIn jenem Sommer schrieb der Erzherzog über die Fabrikanten nach Wien:\n\n[[quote:2]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Wherever they passed senior officers, they took off their caps, as if at a word of command, to show them, as they said, that they did not want to insult anybody but were only fighting for their existence.",
+          "cz": "Kdekoli míjeli vyšší důstojníky, smekali jako na povel čepice, aby jim, jak říkali, ukázali, že nechtějí nikoho urážet, ale bojují jen o svou existenci.",
+          "zh": "他们每次从高级军官身边走过，都像听到口令一样摘下帽子，照他们自己的说法，是要让军官知道，他们不想冒犯任何人，只是在为活路而斗争。",
+          "de": "Wo sie an Oberoffizieren vorüber kamen, zogen sie, wie auf ein Kommandowort, ihre Mützen, um ihnen, wie sie sagten, zu zeigen, dass sie niemanden beleidigen wollten, sondern bloß um ihre Existenz kämpften."
+        },
+        "attribution": {
+          "en": "An eyewitness, on the Bohemian cotton printers, summer 1844",
+          "cz": "Očitý svědek o českých tiskařích kartounu, léto 1844",
+          "zh": "一位目击者谈波希米亚的印花工人，1844年夏",
+          "de": "Ein Augenzeuge über die böhmischen Kattundrucker, Sommer 1844"
+        }
+      },
+      {
+        "text": {
+          "en": "I will hear no one until you have worked quietly again for fourteen days and shown that you want to be peaceful subjects and industrious citizens. Then you may send a deputation of three or four men.",
+          "cz": "Nevyslechnu nikoho dříve, dokud nebudete 14 dní opět klidně pracovat a dokud neukážete, že chcete být pokojnými poddanými a pilnými občany. Potom můžete vyslat deputaci tří až čtyř lidí.",
+          "zh": "你们先安安静静地干满十四天活，让我看到你们愿意做安分的臣民、勤劳的公民。在那以前，我谁也不见。到那时，你们可以派三四个人来。",
+          "de": "Ich werde niemanden anhören, ehe ihr nicht wieder vierzehn Tage ruhig gearbeitet und gezeigt habt, dass ihr friedliche Untertanen und fleißige Bürger sein wollt. Dann könnt ihr eine Abordnung von drei bis vier Leuten schicken."
+        },
+        "attribution": {
+          "en": "Archduke Stephen to the striking printers, June 1844",
+          "cz": "Arcivévoda Štěpán stávkujícím tiskařům, červen 1844",
+          "zh": "施特凡大公给罢工工人的答复，1844年6月",
+          "de": "Erzherzog Stephan an die streikenden Drucker, Juni 1844"
+        }
+      },
+      {
+        "text": {
+          "en": "Some factory owners regard the workers as mere machines, and treat them accordingly.",
+          "cz": "Někteří továrníci pokládají dělníky za pouhé stroje a podle toho s nimi také nakládají.",
+          "zh": "有些厂主把工人仅仅看成机器，也就照这样对待他们。",
+          "de": "Manche Fabrikanten betrachten die Arbeiter als bloße Maschinen und behandeln sie auch danach."
+        },
+        "attribution": {
+          "en": "Archduke Stephen to Count Kolowrat, 1844",
+          "cz": "Arcivévoda Štěpán hraběti Kolovratovi, 1844",
+          "zh": "施特凡大公致科洛弗拉特伯爵，1844年",
+          "de": "Erzherzog Stephan an Graf Kolowrat, 1844"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "portheimka",
+        "relation": {
+          "en": "The villa that takes its name from the Porges family; their printing works stood in its garden",
+          "cz": "Vila nese jméno po Porgesech z Portheimu; jejich kartounka stála v její zahradě",
+          "zh": "别墅的名字就来自波尔格斯·冯·波特海姆家族，他们的印花布厂开在别墅的花园里",
+          "de": "Die Villa trägt den Namen der Familie Porges von Portheim; ihre Kattundruckerei stand in deren Garten"
+        }
+      },
+      {
+        "slug": "stary-smichov",
+        "relation": {
+          "en": "The old centre of Smíchov, where the strike began",
+          "cz": "Staré centrum Smíchova, kde stávka začala",
+          "zh": "斯米霍夫的老中心，罢工就是从这里开始的",
+          "de": "Der alte Kern von Smíchov, wo der Streik begann"
+        }
+      },
+      {
+        "slug": "mistodrzitelsky-letohradek",
+        "relation": {
+          "en": "Archduke Stephen's summer residence, where more than a thousand printers came on 19 June",
+          "cz": "Letní sídlo arcivévody Štěpána, kam 19. června přišlo přes tisíc tiskařů",
+          "zh": "施特凡大公的夏宫，6月19日，一千多名印花工人来到这里请愿",
+          "de": "Die Sommerresidenz Erzherzog Stephans, zu der am 19. Juni über tausend Drucker zogen"
+        }
+      },
+      {
+        "slug": "josefov",
+        "relation": {
+          "en": "The former Jewish Town, where stalls and shops were smashed on 21 June",
+          "cz": "Bývalé Židovské Město, kde dav 21. června rozbíjel stánky a krámy",
+          "zh": "当年的犹太城，6月21日，这里的货摊和店铺被砸",
+          "de": "Die frühere Judenstadt, wo am 21. Juni Stände und Läden zerschlagen wurden"
+        }
+      },
+      {
+        "slug": "karlovo-namesti",
+        "relation": {
+          "en": "Here the printers' wives tried to break through the army's cordon on 24 June",
+          "cz": "Tady se 24. června pokusily ženy tiskařů prorazit vojenský kordon",
+          "zh": "6月24日，印花工人的妻子们就在这里冲击军队的封锁线",
+          "de": "Hier versuchten die Frauen der Drucker am 24. Juni, die Absperrung des Militärs zu durchbrechen"
+        }
+      },
+      {
+        "slug": "karlin",
+        "relation": {
+          "en": "The railway builders stopped work here on 8 July 1844",
+          "cz": "Tady 8. července 1844 zastavili práci dělníci na stavbě dráhy",
+          "zh": "1844年7月8日，修铁路的工人在这里停工",
+          "de": "Hier legten am 8. Juli 1844 die Arbeiter beim Bahnbau die Arbeit nieder"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-machine-breakers-1844.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Charles Square, the morning of 24 June 1844. The printers' wives try to break through the line of soldiers. Behind it their husbands are being marched to the barracks. In the distance, the tower of the New Town Hall.",
+        "cz": "Karlovo náměstí ráno 24. června 1844. Ženy tiskařů se snaží prorazit řadu vojáků. Za ní odvádějí jejich muže do kasáren. V pozadí věž Novoměstské radnice.",
+        "zh": "1844年6月24日早上的查理广场。印花工人的妻子们想冲破士兵的封锁线，丈夫们正在另一边被押往军营。远处是新城市政厅的塔楼。",
+        "de": "Der Karlsplatz am Morgen des 24. Juni 1844. Die Frauen der Drucker versuchen, die Reihe der Soldaten zu durchbrechen. Dahinter werden ihre Männer in die Kaserne geführt. In der Ferne der Turm des Neustädter Rathauses."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Moses_Porges_von_Portheim",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Smíchov",
+          "description": {
+            "en": "The wild history of Smíchov (YouTube, in Czech)",
+            "cz": "Stověžatá vypráví: Divoké dějiny Smíchova (YouTube)",
+            "zh": "斯米霍夫的动荡往事（YouTube，捷克语）",
+            "de": "Die wilde Geschichte von Smíchov (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=aC3EellxeN8"
+        },
+        {
+          "label": "1844",
+          "description": {
+            "en": "The June unrest on Charles Square and the wives of the strikers (Encyclopedia of Prague 2, in Czech)",
+            "cz": "Červnové bouře na Karlově náměstí a ženy stávkujících (Encyklopedie Prahy 2)",
+            "zh": "查理广场的六月风潮，和罢工工人的妻子们（布拉格二区百科，捷克语）",
+            "de": "Die Juniunruhen auf dem Karlsplatz und die Frauen der Streikenden (Enzyklopädie Prag 2, tschechisch)"
+          },
+          "url": "https://encyklopedie.praha2.cz/udalosti/3798-cervnove-boure-na-karlove-namesti-v-lete-1844"
+        },
+        {
+          "label": "Kartounka",
+          "description": {
+            "en": "Cotton-printing works in the Czech lands (Wikipedia, in Czech)",
+            "cz": "Kartounka (Wikipedie)",
+            "zh": "捷克的印花布厂（维基百科，捷克语）",
+            "de": "Kattundruckereien in den böhmischen Ländern (Wikipedia, tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Kartounka"
+        }
+      ],
+      "caption": {
+        "en": "Smíchov, from gardens to factories",
+        "cz": "Smíchov od zahrad k továrnám",
+        "zh": "从花园到工厂的斯米霍夫",
+        "de": "Smíchov, von den Gärten zu den Fabriken"
+      }
+    }
+  },
+  {
+    "slug": "the-train-comes-to-town-1845",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1845.64,
+    "year": {
+      "en": "1844–1845",
+      "cz": "1844–1845",
+      "zh": "1844–1845年",
+      "de": "1844–1845"
+    },
+    "title": {
+      "en": "The Train Comes to Town",
+      "cz": "Vlak vjíždí do města",
+      "zh": "火车进城",
+      "de": "Der Zug kommt in die Stadt"
+    },
+    "hookLine": {
+      "en": "In 1844 Prague's workers smashed machines. In 1845 Prague's priests blessed one.",
+      "cz": "Roku 1844 pražští dělníci stroje rozbíjeli. Roku 1845 pražští kněží jeden posvětili.",
+      "zh": "1844年，布拉格的工人砸机器。1845年，布拉格的神父给机器洒圣水。",
+      "de": "1844 zerschlugen die Prager Arbeiter Maschinen. 1845 segneten die Prager Priester eine."
+    },
+    "summary": {
+      "en": "[[link:the-machine-breakers-1844]]Shots had been fired at the railway builders in Karlín[[/link]], but the line went on. It came from Olomouc, 250 kilometres away, where it joined the tracks to Vienna, and it was almost at the city gates. The question was whether to let it in.\n\nThe army said no. Prague was a fortress, and nobody knocks a hole in his own fortress. The trains could stop in Karlín. In those days Karlín was not part of Prague at all, but a separate little town outside the walls.\n\nThe burghers wouldn't hear of it. If the station went to Karlín, so would the money.\n\nSo the wall was opened after all. Six gates were built into it for the trains, and at night they were locked. [[b]]Prague now had the fastest connection in its history, and every evening it shut the door on it.[[/b]]\n\nBehind the wall a station was going up at a tremendous pace. Some four thousand people worked on it, and in places the ground had to be raised by fifteen metres. The chief engineer for the Prague end of the line was Jan Perner, a miller's son of twenty-nine. He had learned the trade in England, Belgium and Russia, and he had chosen the site himself.\n\nOn 20 August 1845, at about half past four in the afternoon, the guns fired a salute and a locomotive called Bohemia came through the hole in the wall. Perner was driving it. Five minutes later came the train itself, with three archdukes on board, pulled by two more engines, Prague and Olomouc. The guests had all arrived. Only the station wasn't ready: it was still unfinished.\n\nThe celebrations lasted three days. There was a banquet for 750 at the Castle, while the Czech patriots had a party of their own on Žofín. The next morning the priests blessed the station and the locomotive.\n\nAt the Estates Theatre they played [[link:where-is-my-home-1834]]\"Where Is My Home\"[[/link]], and then came a cantata about miners. The gold in their mountain is running out, and the king of the dwarfs tells them of a nobler metal: iron. The prince of the goblins is delighted, because he thinks of swords and war. No, says the dwarf, he means rails, which will join the world in peace. [[b]]The next morning there was a military parade.[[/b]]\n\nPrague was beside itself. One of those at the station was Karel Havlíček, a writer of twenty-three with a sharp pen. Everyone else was talking about how far you could now travel from Prague. He looked at who was sitting at the other end of the track, and wrote an inscription for the new station:\n\n[[quote:0]]\n\nFrom 1 September anyone with a ticket could go. Two trains a day left for Vienna, and the journey took sixteen and a quarter hours.\n\nOn 9 September Perner was on his way back from Moravia. Just after the tunnel at Choceň he was standing on the lowest step of the carriage, and his head struck a post beside the track. He got back in and rode on to Pardubice, where his father lived. On the platform he took a few steps and collapsed. He died the next day, three days after his thirtieth birthday.\n\nPerner gave his short life to the railway, and it was the railway that took it. Today his bronze statue stands outside the station in Pardubice, quietly watching the travellers come and go.\n\n[[b]]For his funeral a special train was sent from Prague, on the line he had built.[[/b]]",
+      "cz": "[[link:the-machine-breakers-1844]]Do dělníků na dráze v Karlíně se střílelo[[/link]], ale stavělo se dál. Trať vedla z 250 kilometrů vzdálené Olomouce, kde se napojovala na koleje do Vídně, a byla už skoro u městských bran. Zbývala otázka, jestli ji pustit dovnitř.\n\nArmáda byla proti. Praha byla pevnost a do vlastní pevnosti si nikdo díru neudělá. Vlaky ať zastaví v Karlíně. Ten tehdy k Praze vůbec nepatřil, byla to samostatná malá obec za hradbami.\n\nO tom nechtěli slyšet měšťané. Kdyby bylo nádraží v Karlíně, šly by tam i peníze.\n\nA tak se hradby nakonec prorazily. Pro vlaky v nich vzniklo šest bran a ty se na noc zamykaly. [[b]]Praha měla nejrychlejší spojení ve svých dějinách a každý večer před ním zavřela dveře.[[/b]]\n\nZa hradbami zatím ohromným tempem rostlo nádraží. Pracovaly na něm asi čtyři tisíce lidí a terén se místy musel zvednout až o patnáct metrů. Vrchním inženýrem pražské části trati byl Jan Perner, devětadvacetiletý syn mlynáře. Řemeslu se učil v Anglii, Belgii a Rusku a místo pro nádraží navrhl sám.\n\nDvacátého srpna 1845 kolem půl páté odpoledne zazněly salvy z děl a dírou v hradbách projela lokomotiva jménem Čechy. Řídil ji Perner. Pět minut po ní přijel samotný vlak se třemi arcivévody, tažený dalšími dvěma stroji, Prahou a Olomoucí. Hosté byli všichni na místě, jen nádraží nestihlo termín: ještě nebylo hotové.\n\nSlavilo se tři dny. Na Hradě se konala hostina pro 750 lidí, čeští vlastenci měli vlastní besedu na Žofíně. Druhý den dopoledne kněží posvětili nádraží i lokomotivu.\n\nVe Stavovském divadle zazněla píseň [[link:where-is-my-home-1834]]„Kde domov můj“[[/link]] a po ní kantáta o hornících. Zlata v jejich hoře ubývá a král trpaslíků jim prozradí, že existuje ušlechtilejší kov: železo. Kníže skřetů má radost, protože myslí na meče a na válku. Kdepak, říká trpaslík, on myslí koleje, které v míru spojí svět. [[b]]Druhý den dopoledne se konala vojenská přehlídka.[[/b]]\n\nPraha byla u vytržení. Na nádraží stál i Karel Havlíček, třiadvacetiletý spisovatel s ostrým perem. Všichni ostatní mluvili o tom, jak daleko se teď dá z Prahy dojet. On se podíval, kdo sedí na druhém konci kolejí, a složil na nové nádraží nápis:\n\n[[quote:0]]\n\nOd 1. září mohl jet každý, kdo si koupil jízdenku. Do Vídně vyjížděly dva vlaky denně a cesta trvala šestnáct a čtvrt hodiny.\n\nDevátého září se Perner vracel z Moravy. Hned za choceňským tunelem stál na nejnižším schůdku vagonu a narazil hlavou do sloupku u trati. Ještě nastoupil zpátky a dojel do Pardubic, kde žil jeho otec. Na nástupišti udělal několik kroků a zhroutil se. Zemřel příštího dne, tři dny po svých třicátých narozeninách.\n\nPerner zasvětil svůj krátký život železnici a na železnici o něj také přišel. Dnes stojí před pardubickým nádražím jeho bronzová socha a tiše se dívá, jak lidé přijíždějí a odjíždějí.\n\n[[b]]Na pohřeb byl z Prahy vypraven zvláštní vlak. Jel po trati, kterou postavil.[[/b]]",
+      "zh": "[[link:the-machine-breakers-1844]]卡林的铁路工人挨了枪子[[/link]]，铁路还是修了下去。它从250公里外的奥洛穆茨过来，在那里和通往维也纳的铁轨相接，眼看就要修到城门口了。问题是，放不放它进城？\n\n军队不答应。布拉格是要塞，哪有在自家要塞上凿洞的道理？火车停在卡林就好。那时候卡林还不归布拉格管，是城墙外一座独立的小镇。\n\n市民们更不答应。车站要是归了卡林，钱也就归了卡林。\n\n城墙最后还是凿开了。上面给火车开了六道门，到了夜里照样上锁。[[b]]布拉格有了史上最快的交通，然后每天晚上把它关在门外。[[/b]]\n\n墙里头，车站在拼命赶工。大约四千人在工地上干活，有的地方要填高十五米。布拉格这一段的总工程师叫扬·佩尔纳，二十九岁，磨坊主的儿子，在英国、比利时和俄国学的本事。车站的位置就是他选的。\n\n1845年8月20日，下午四点半左右，礼炮响了，一台名叫“波希米亚”的火车头穿过城墙上的洞，开车的是佩尔纳。五分钟后，正式的列车到了，车上坐着三位大公，拉车的两台火车头叫“布拉格”和“奥洛穆茨”。客人都到了，只有车站没准备好：它还没盖完。\n\n庆典办了三天。城堡里摆了七百五十人的宴席，捷克爱国者在若菲因岛另开了一场。第二天上午，神父们给车站和火车头祝圣。\n\n庄园剧院里奏了[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]，还演了一出讲矿工的大合唱。山里的金子快挖完了，矮人王告诉矿工，有一种金属比金子更高贵：铁。妖精的头领一听很高兴，他想到的是刀剑和打仗。矮人说不对，他说的是铁轨，不用打仗，就能把世界连在一起。[[b]]第二天上午的节目，是阅兵。[[/b]]\n\n全城都高兴坏了。车站的人群里有个二十三岁的作家，叫卡雷尔·哈夫利切克，下笔很损。别人都在说，从布拉格出发能去多远的地方。他看的是铁轨那一头坐着谁，然后给新车站题了两句：\n\n[[quote:0]]\n\n9月1日起，买了票就能坐。每天两班车开往维也纳，路上要十六个小时一刻钟。\n\n9月9日，佩尔纳从摩拉维亚回来。火车刚出霍岑的隧道，他正站在车厢最下面一级踏板上，头撞上了铁道边的一根柱子。他又爬回车里，一直坐到帕尔杜比采，他父亲家就在那里。下了车，他走了几步，倒在地上，第二天去世。三天前，他刚满三十岁。\n\n佩尔纳短暂的一生给了铁路，最后也倒在了铁路上。今天，在帕尔杜比采火车站门口，还能看到他的铜像，静静望着南来北往的人群。\n\n[[b]]9月12日，他下葬那天，布拉格专门开出一趟火车去送他，走的就是他修的那条铁路。[[/b]]",
+      "de": "[[link:the-machine-breakers-1844]]Auf die Bahnarbeiter in Karlín war geschossen worden[[/link]], doch gebaut wurde weiter. Die Strecke kam aus dem 250 Kilometer entfernten Olmütz, wo sie an die Gleise nach Wien anschloss, und stand schon fast vor den Toren der Stadt. Blieb die Frage, ob man sie hereinlassen sollte.\n\nDas Militär war dagegen. Prag war eine Festung, und niemand schlägt ein Loch in die eigene Festung. Die Züge könnten ja in Karlín halten. Das gehörte damals noch gar nicht zu Prag, sondern war ein eigenes Städtchen vor der Mauer.\n\nDavon wollten die Bürger nichts hören. Bekäme Karlín den Bahnhof, bekäme es auch das Geld.\n\nSo wurde die Mauer schließlich doch durchbrochen. Sechs Tore baute man für die Züge ein, und nachts wurden sie abgeschlossen. [[b]]Prag hatte nun die schnellste Verbindung seiner Geschichte und machte ihr jeden Abend die Tür vor der Nase zu.[[/b]]\n\nHinter der Mauer wuchs in ungeheurem Tempo der Bahnhof. Rund viertausend Menschen arbeiteten daran, stellenweise musste das Gelände um fünfzehn Meter aufgeschüttet werden. Oberingenieur des Prager Abschnitts war Jan Perner, neunundzwanzig Jahre alt, Sohn eines Müllers. Sein Handwerk hatte er in England, Belgien und Russland gelernt, und den Platz für den Bahnhof hatte er selbst ausgesucht.\n\nAm 20. August 1845 gegen halb fünf Uhr nachmittags schossen die Kanonen Salut, und eine Lokomotive namens Böhmen fuhr durch das Loch in der Mauer. Am Regler stand Perner. Fünf Minuten später kam der eigentliche Zug mit drei Erzherzögen an Bord, gezogen von zwei weiteren Maschinen, Prag und Olmütz. Die Gäste waren alle da, nur der Bahnhof war nicht so weit: Er war noch nicht fertig.\n\nGefeiert wurde drei Tage lang. Auf der Burg gab es ein Festmahl für 750 Gäste, die tschechischen Patrioten feierten für sich auf der Sophieninsel. Am nächsten Vormittag weihten die Priester den Bahnhof und die Lokomotive.\n\nIm Ständetheater erklang [[link:where-is-my-home-1834]]„Wo ist meine Heimat“[[/link]], und dann gab es eine Kantate über Bergleute. Das Gold in ihrem Berg geht zur Neige, und der Zwergenkönig verrät ihnen ein edleres Metall: Eisen. Der Fürst der Kobolde freut sich, denn er denkt an Schwerter und Krieg. Nein, sagt der Zwerg, er meine Schienen, die die Welt in Frieden verbinden. [[b]]Am nächsten Vormittag fand eine Militärparade statt.[[/b]]\n\nPrag war außer sich vor Freude. Am Bahnhof stand auch Karel Havlíček, ein dreiundzwanzigjähriger Schriftsteller mit spitzer Feder. Alle anderen redeten davon, wie weit man von Prag aus nun reisen könne. Er sah sich an, wer am anderen Ende der Gleise saß, und dichtete eine Inschrift für den neuen Bahnhof:\n\n[[quote:0]]\n\nAb dem 1. September durfte jeder mitfahren, der eine Fahrkarte hatte. Zwei Züge am Tag fuhren nach Wien, und die Reise dauerte sechzehneinviertel Stunden.\n\nAm 9. September war Perner auf dem Rückweg aus Mähren. Kurz hinter dem Tunnel von Choceň stand er auf der untersten Stufe des Wagens und schlug mit dem Kopf gegen einen Pfosten neben dem Gleis. Er stieg wieder ein und fuhr bis Pardubitz, wo sein Vater wohnte. Auf dem Bahnsteig machte er noch ein paar Schritte und brach zusammen. Am nächsten Tag starb er, drei Tage nach seinem dreißigsten Geburtstag.\n\nPerner hat sein kurzes Leben der Eisenbahn gewidmet, und durch sie hat er es auch verloren. Heute steht seine Bronzestatue vor dem Bahnhof von Pardubitz und blickt still auf die Reisenden, die kommen und gehen.\n\n[[b]]Zu seinem Begräbnis fuhr ein Sonderzug aus Prag, auf der Strecke, die er gebaut hatte.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Why so amazed, brother Czech, like some enthusiast? They've fastened Prague to Vienna with iron, and basta.",
+          "cz": "Co se divíš, bratře Čechu, jak enthusiasta? Připojili Prahu k Vídni železem — i basta.",
+          "zh": "捷克兄弟，你瞪大眼睛，激动个什么劲？不过是用铁把布拉格拴在了维也纳上，完事。",
+          "de": "Was staunst du, Bruder Tscheche, wie ein Enthusiast? Man hat Prag mit Eisen an Wien gehängt, und basta."
+        },
+        "attribution": {
+          "en": "Karel Havlíček Borovský, “Inscription for the Prague Railway Station, 1845”",
+          "cz": "Karel Havlíček Borovský, Nápis na Pražskou Dráženň 1845",
+          "zh": "卡雷尔·哈夫利切克·博罗夫斯基，《题1845年布拉格火车站》",
+          "de": "Karel Havlíček Borovský, „Inschrift für den Prager Bahnhof 1845“"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "karlin",
+        "relation": {
+          "en": "The army wanted the trains to stop here, outside the city walls",
+          "cz": "Armáda chtěla, aby vlaky končily tady, před hradbami",
+          "zh": "军队想让火车停在这里，也就是城墙外面",
+          "de": "Hier, vor den Stadtmauern, wollte das Militär die Züge enden lassen"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The station of 1845, still in use today",
+          "cz": "Nádraží z roku 1845, které slouží dodnes",
+          "zh": "1845年的那座车站，今天还在用",
+          "de": "Der Bahnhof von 1845, bis heute in Betrieb"
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The Czech patriots held their own party for the train here",
+          "cz": "Čeští vlastenci tu slavili příjezd vlaku po svém",
+          "zh": "捷克爱国者在这里另办了一场庆祝会",
+          "de": "Hier feierten die tschechischen Patrioten ihr eigenes Fest für den Zug"
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The cantata about the dwarf, the goblin and the rails was performed here",
+          "cz": "Hrála se tu kantáta o trpaslíkovi, skřetovi a kolejích",
+          "zh": "矮人、妖精和铁轨的大合唱就在这里上演",
+          "de": "Hier wurde die Kantate von Zwerg, Kobold und Schienen aufgeführt"
+        }
+      },
+      {
+        "slug": "havlickovo-namesti",
+        "relation": {
+          "en": "The square named after Karel Havlíček, who wrote the inscription",
+          "cz": "Náměstí pojmenované po Karlu Havlíčkovi, autorovi nápisu",
+          "zh": "以卡雷尔·哈夫利切克命名的广场，那两句题词就是他写的",
+          "de": "Der Platz, der nach Karel Havlíček heißt, dem Verfasser der Inschrift"
+        }
+      },
+      {
+        "slug": "socha-jana-pernera",
+        "relation": {
+          "en": "Perner died in Pardubice, at his father's house. Since 2017 he has stood in bronze outside the town's station",
+          "cz": "Perner zemřel v Pardubicích, v domě svého otce. Od roku 2017 stojí v bronzu před tamním nádražím",
+          "zh": "佩尔纳在帕尔杜比采的父亲家里去世。2017年起，他的铜像就站在当地火车站门口",
+          "de": "Perner starb in Pardubitz, im Haus seines Vaters. Seit 2017 steht er in Bronze vor dem dortigen Bahnhof"
+        }
+      },
+      {
+        "slug": "negrelliho-viadukt",
+        "relation": {
+          "en": "The line went on north from the station over this viaduct, opened in 1850. Alois Negrelli had already overseen the building of the line from Olomouc",
+          "cz": "Po tomto viaduktu, otevřeném roku 1850, pokračovala dráha z nádraží na sever. Alois Negrelli dohlížel už na stavbu trati z Olomouce",
+          "zh": "铁路从车站继续往北修，走的就是这座1850年通车的高架桥。从奥洛穆茨来的这条铁路，也是阿洛伊斯·内格雷利监管修建的",
+          "de": "Über diesen 1850 eröffneten Viadukt führte die Bahn vom Bahnhof weiter nach Norden. Alois Negrelli hatte schon den Bau der Strecke aus Olmütz beaufsichtigt"
+        }
+      },
+      {
+        "slug": "praha-liben-nadrazi",
+        "relation": {
+          "en": "The station dates from 1877, but the trains from Olomouc have been running through here since 1845",
+          "cz": "Nádraží je z roku 1877, ale vlaky z Olomouce tudy projíždějí už od roku 1845",
+          "zh": "车站是1877年建的，不过从奥洛穆茨来的火车，1845年起就从这里经过",
+          "de": "Der Bahnhof stammt von 1877, doch die Züge aus Olmütz fahren hier schon seit 1845 durch"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-train-comes-to-town-1845.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "20 August 1845: the locomotive Bohemia comes through the new gate in the city wall, with Jan Perner at the controls. The wall is packed with people and a gun fires a salute. The officer with the key is looking at his watch.",
+        "cz": "20. srpna 1845: lokomotiva Čechy projíždí novou branou v městských hradbách a řídí ji Jan Perner. Na hradbách se tísní lidé a dělo pálí na pozdrav. Důstojník s klíčem se dívá na hodinky.",
+        "zh": "1845年8月20日，“波希米亚”号火车头穿过城墙上新开的门，开车的是扬·佩尔纳。墙头挤满了人，礼炮响了。拿着钥匙的军官在看表。",
+        "de": "20. August 1845: Die Lokomotive Böhmen fährt durch das neue Tor in der Stadtmauer, am Regler steht Jan Perner. Auf der Mauer drängen sich die Menschen, eine Kanone schießt Salut. Der Offizier mit dem Schlüssel sieht auf die Uhr."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Praha_Masarykovo_n%C3%A1dra%C5%BE%C3%AD",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1841–1845",
+          "description": {
+            "en": "Jan Perner, the hole in the walls and the death of the builder (YouTube, in Czech)",
+            "cz": "Vlak do Prahy: Jan Perner, díra v hradbách a smrt stavitele (YouTube)",
+            "zh": "扬·佩尔纳、城墙上的洞和铁路建造者之死（YouTube，捷克语）",
+            "de": "Jan Perner, das Loch in der Mauer und der Tod des Erbauers (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=0ybiwHxdwYs"
+        },
+        {
+          "label": "1845",
+          "description": {
+            "en": "The three days of celebrations (Czech Radio, in Czech)",
+            "cz": "Příjezd prvního vlaku do Prahy a tři dny oslav (Český rozhlas Plus)",
+            "zh": "三天庆典的经过（捷克广播，捷克语）",
+            "de": "Die drei Festtage (Tschechischer Rundfunk, tschechisch)"
+          },
+          "url": "https://plus.rozhlas.cz/prijezd-prvniho-vlaku-do-prahy-6647418"
+        },
+        {
+          "label": "1815–1845",
+          "description": {
+            "en": "Jan Perner (Wikipedia, in Czech)",
+            "cz": "Jan Perner (Wikipedie)",
+            "zh": "扬·佩尔纳（维基百科，捷克语）",
+            "de": "Jan Perner (Wikipedia, tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Jan_Perner"
+        }
+      ],
+      "caption": {
+        "en": "The railway reaches Prague",
+        "cz": "Železnice přichází do Prahy",
+        "zh": "铁路修进布拉格",
+        "de": "Die Eisenbahn erreicht Prag"
+      }
+    }
+  },
+  // Sources: J. Kříž, Joachim Barrande (Abh. Geol. B.-A. 56/1, 1999: survey 1834, addresses, Murchison 1843, pay, Corda and Hawle, languages, Czech names); Barrande, Notice préliminaire (1846); enviweb.cz/94628 (Neruda's memory and the will, in Czech); muzeum-beroun.cz (quarrymen's names and fakes); prazskypantheon.cz (kitchen)
+  {
+    "slug": "citizens-of-prague-400-million-years-ago-1846",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1846.5,
+    "year": {
+      "en": "1834–1846",
+      "cz": "1834–1846",
+      "zh": "1834–1846年",
+      "de": "1834–1846"
+    },
+    "title": {
+      "en": "Praguers, 400 Million Years Ago",
+      "cz": "Pražští měšťané před 400 miliony let",
+      "zh": "四亿年前的布拉格市民",
+      "de": "Prager Bürger vor 400 Millionen Jahren"
+    },
+    "hookLine": {
+      "en": "In 1846 a Frenchman published a book about the oldest inhabitants of Prague. They had a great many legs.",
+      "cz": "Roku 1846 vydal jeden Francouz knihu o nejstarších obyvatelích Prahy. Měli spoustu nohou.",
+      "zh": "1846年，一个法国人出了一本书，写的是布拉格最早的居民。他们有很多条腿。",
+      "de": "1846 veröffentlichte ein Franzose ein Buch über die ältesten Einwohner Prags. Sie hatten sehr viele Beine."
+    },
+    "summary": {
+      "en": "[[link:the-train-comes-to-town-1845]]Jan Perner's railway[[/link]] was built. Another engineer had once surveyed a line out of Prague too, and that one never was. But he saw something else along the way, and he went on looking at it for more than forty years.\n\nHis name was Joachim Barrande. He was French, and he had been trained to build roads and bridges. As tutor to the grandson of the exiled King Charles X, [[link:please-vacate-the-castle-1836]]he had come to live at Prague Castle[[/link]].\n\nIn 1834, when the lessons were over, he was asked to survey a horse-drawn railway to Plzeň. The route ran through a river valley whose rocks were full of trilobites, sea creatures with armour and a great many legs. The railway came to nothing. When the king's family left Prague in 1836, Barrande stayed, and went back to the rocks with a hammer.\n\nThe quarrymen had known these creatures for a long time. They called them crayfish, flies and butterflies. Barrande hired men to collect them, and at first he paid by the week. Then he found that some were selling the best pieces to other people, so he paid by the piece, and more for the rare ones. Whole trilobites fetched good money but were hard to find. [[b]]So some of the quarrymen took a head here and a tail there, and glued a whole one together.[[/b]]\n\nIn 1843 the British geologist Roderick Murchison came to Prague. He looked at the fossils in the museum and was not impressed. In the evening he looked at the ones in Barrande's rooms, and declared them the finest collection in Europe.\n\nTwo years later the collection moved to a flat beside [[link:cattle-first-1841]]the chain bridge[[/link]]. The stones took up the rooms, and Barrande wrote in the kitchen. His housekeeper, Mrs Neruda, had a son called Jan, who had a little fossil collection of his own. He proudly brought it to show Barrande, and waited to be praised. Barrande laid the stones out on boards, had the boy help carry them into his room, and waved his hand: he could go now. Jan had come to show them, not to give them away. He left in tears, with only two stones to his name, and in his fury he threw those out of the window too. Many years later he still remembered how he had felt:\n\n[[quote:0]]\n\nIn 1846 Barrande published his first book on the trilobites of Bohemia. Scholars abroad were delighted. In Prague some people were not: these were Bohemian creatures, so why should a Frenchman name them? A curator at the museum and a collector from Beroun wrote a book of their own in less than a year, and got in first with names for 274 species. [[b]]This patriotic work was written in German.[[/b]]\n\nToday we know that when these creatures were alive, Prague lay at the bottom of a warm sea. [[b]]The citizens of Prague 400 million years ago had no walls and no emperor, and they never once argued about whether to speak Czech or German.[[/b]]\n\nBarrande spoke both. He learned Czech first, from Mrs Neruda and the newspaper, and German only afterwards, from the historian Palacký. Later he gave some of his fossil shells Czech names: Maminka, which means Mummy, and Panenka, which means Little Miss.\n\nThe boy with the two stones grew up to be a writer, and gave Barrande his first book of poems. Barrande read it and advised him to stop. Poetry was no use to his nation, he said. He should take up some strict science. Neruda took no notice.\n\nThe cliffs in the south-west of Prague are now called Barrandov. Barrande left all his fossils to the museum in Prague, and wrote in his will:\n\n[[quote:1]]",
+      "cz": "[[link:the-train-comes-to-town-1845]]Železnice Jana Pernera[[/link]] stála. Jiný inženýr kdysi také vyměřoval trať z Prahy, a z té nebylo nic. Cestou ale uviděl něco jiného a díval se na to potom přes čtyřicet let.\n\nJmenoval se Joachim Barrande. Byl to Francouz a vyučil se stavět silnice a mosty. Jako vychovatel vnuka vyhnaného krále Karla X. [[link:please-vacate-the-castle-1836]]se dostal na Pražský hrad[[/link]].\n\nRoku 1834, když už neučil, měl posoudit trať koněspřežky do Plzně. Vedla údolím řeky, kde byly skály plné trilobitů, mořských tvorů s krunýřem a spoustou nohou. Z dráhy sešlo. Když králova rodina roku 1836 z Prahy odjela, Barrande zůstal a ke skalám se vrátil s kladívkem.\n\nLamači v lomech ty tvory dávno znali. Říkali jim raci, mouchy a motýli. Barrande si najal dělníky, aby mu je sbírali, a zprvu platil po týdnu. Pak zjistil, že někteří prodávají nejlepší kousky jinam, a tak začal platit od kusu a za vzácné víc. Celý trilobit vynesl hodně, ale těžko se hledal. [[b]]Někteří skalníci tedy vzali tu hlavu, tu ocas a celého si slepili.[[/b]]\n\nRoku 1843 přijel do Prahy britský geolog Roderick Murchison. Prohlédl si zkameněliny v muzeu a nijak ho nezaujaly. Večer se podíval na ty, které měl Barrande doma, a prohlásil je za nejkrásnější sbírku v Evropě.\n\nZa dva roky se sbírka stěhovala do bytu vedle [[link:cattle-first-1841]]řetězového mostu[[/link]]. Pokoje zabraly kameny a Barrande psal v kuchyni. Jeho hospodyně, paní Nerudová, měla syna Jana. I ten měl malou sbírku zkamenělin. Pyšně ji přinesl Barrandovi ukázat a čekal pochvalu. Barrande kameny rozložil na prkýnka, nechal si je od chlapce pomoct odnést do pokoje a mávl rukou, že může jít. Jan je ale přišel ukázat, ne darovat. Odešel s pláčem, zbyly mu jen dva kameny a ty ze vzteku vyhodil z okna. Ještě po mnoha letech si pamatoval, jak mu bylo:\n\n[[quote:0]]\n\nRoku 1846 vydal Barrande první knihu o českých trilobitech. Učenci v cizině byli nadšení. V Praze někteří ne: jsou to přece čeští tvorové, tak proč je má pojmenovávat Francouz? Kustod muzea a sběratel z Berouna sepsali za necelý rok vlastní knihu a stihli jako první pojmenovat 274 druhů. [[b]]Tohle vlastenecké dílo vyšlo německy.[[/b]]\n\nDnes víme, že když tihle tvorové žili, ležela Praha na dně teplého moře. [[b]]Pražští měšťané před 400 miliony let neměli hradby ani císaře a nikdy se nepřeli, jestli mluvit česky, nebo německy.[[/b]]\n\nBarrande uměl obojí. Nejdřív se naučil česky, od paní Nerudové a z novin, a teprve potom německy, od historika Palackého. Některým zkamenělým mušlím dal později česká jména: Maminka nebo Panenka.\n\nZ chlapce se dvěma kameny vyrostl spisovatel a svou první sbírku básní Barrandovi věnoval. Ten si ji přečetl a poradil mu, ať toho nechá. Básně prý jeho národu k ničemu nejsou, má se chopit nějaké přísné vědy. Neruda neposlechl.\n\nSkalám na jihozápadě Prahy se dnes říká Barrandov. Všechny své zkameněliny odkázal Barrande pražskému muzeu a do závěti napsal:\n\n[[quote:1]]",
+      "zh": "[[link:the-train-comes-to-town-1845]]佩尔纳的铁路[[/link]]修成了。还有一位工程师，也替布拉格勘察过一条铁路，那条没修成。可他在路上看见了别的东西，一看就是四十多年。\n\n他叫约阿希姆·巴兰德，法国人，学的是修桥铺路。他给流亡国王查理十世的孙子当家庭教师，[[link:please-vacate-the-castle-1836]]跟着一家人住进了布拉格城堡[[/link]]。\n\n1834年，课教完了，有人请他去勘察一条通往比尔森的马拉铁路。沿途的河谷里，石头上全是三叶虫，一种身披硬壳、长着很多条腿的海洋动物。铁路后来没了下文。1836年，国王一家离开布拉格，巴兰德留了下来，带着锤子回到了石头跟前。\n\n采石工人早就认识这些虫子，管它们叫小龙虾、苍蝇和蝴蝶。巴兰德雇人收集，起初按周付钱。后来他发现，有人把最好的几块卖给了别人，于是改成按件付，越稀罕越贵。完整的三叶虫很值钱，也很难找。[[b]]有些采石工人就这里拿个头，那里拿条尾巴，粘出一只完整的。[[/b]]\n\n1843年，英国地质学家罗德里克·默奇森来到布拉格。他看了博物馆的化石，觉得不值一提。当天晚上，他看了巴兰德家里的化石，说这是全欧洲最漂亮的收藏。\n\n两年后，这批收藏搬到了[[link:cattle-first-1841]]铁链桥[[/link]]边的一套公寓。屋子让给石头，巴兰德在厨房里写书。管家聂鲁达太太有个儿子，叫扬，也攒了一小批化石，兴冲冲地拿来给他看，等着听夸奖。巴兰德把石头摆上木板，让扬帮着端进自己屋里，然后挥挥手：你可以走了。扬是来炫耀的，没打算送人。他含着眼泪走了，宝贝只剩下两块。一气之下，他把这两块也扔出了窗外。多年以后，他还记得当时的心情：\n\n[[quote:0]]\n\n1846年，巴兰德出版了第一本写波希米亚三叶虫的书。外国学者很高兴，布拉格有人不高兴：波希米亚的虫子，凭什么让法国人起名字？博物馆的一位管理员和贝隆的一位收藏家，不到一年就赶出了自己的书，抢先给二百七十四种三叶虫起了名。[[b]]这本爱国的书，是用德语写的。[[/b]]\n\n今天我们知道，这些虫子活着的时候，布拉格在一片温暖的海底。[[b]]四亿年前的布拉格市民没有城墙，没有皇帝，也从来不争该说捷克语还是德语。[[/b]]\n\n巴兰德两种都会。他先学的是捷克语，老师是聂鲁达太太和报纸，后来才跟历史学家帕拉茨基学了德语。他还给几种贝壳化石起了捷克名字，一种叫“妈妈”，一种叫“小姑娘”。\n\n扔石头的孩子长大后成了作家，把第一本诗集送给巴兰德。巴兰德读完，劝他别写了：诗对你们民族没什么用，不如去研究一门严谨的科学。聂鲁达没有听。\n\n布拉格西南边的那片山崖，如今叫巴兰多夫。巴兰德把所有化石都留给了布拉格的博物馆，在遗嘱里写道：\n\n[[quote:1]]",
+      "de": "[[link:the-train-comes-to-town-1845]]Jan Perners Eisenbahn[[/link]] war gebaut. Auch ein anderer Ingenieur hatte einmal eine Strecke von Prag aus vermessen, und aus der wurde nichts. Unterwegs aber sah er etwas anderes, und das ließ ihn über vierzig Jahre nicht los.\n\nEr hieß Joachim Barrande, war Franzose und hatte gelernt, Straßen und Brücken zu bauen. Als Hauslehrer des Enkels des vertriebenen Königs Karl X. [[link:please-vacate-the-castle-1836]]war er auf die Prager Burg gekommen[[/link]].\n\n1834, als der Unterricht vorbei war, sollte er die Strecke einer Pferdebahn nach Pilsen begutachten. Sie führte durch ein Flusstal, dessen Felsen voller Trilobiten steckten, Meerestiere mit Panzer und sehr vielen Beinen. Aus der Bahn wurde nichts. Als die Königsfamilie 1836 Prag verließ, blieb Barrande da und kehrte mit einem Hammer zu den Felsen zurück.\n\nDie Steinbrucharbeiter kannten diese Tiere längst. Sie nannten sie Krebse, Fliegen und Schmetterlinge. Barrande stellte Leute zum Sammeln an und zahlte zuerst nach Wochen. Dann merkte er, dass manche die besten Stücke anderswo verkauften, also zahlte er nach Stück und für seltene mehr. Ein ganzer Trilobit brachte gutes Geld, war aber schwer zu finden. [[b]]Also nahmen manche hier einen Kopf und dort einen Schwanz und klebten sich einen ganzen zusammen.[[/b]]\n\n1843 kam der britische Geologe Roderick Murchison nach Prag. Er sah sich die Fossilien im Museum an und war nicht beeindruckt. Am Abend sah er sich die in Barrandes Wohnung an und erklärte sie zur schönsten Sammlung Europas.\n\nZwei Jahre später zog die Sammlung in eine Wohnung neben [[link:cattle-first-1841]]der Kettenbrücke[[/link]]. Die Zimmer gehörten den Steinen, Barrande schrieb in der Küche. Seine Haushälterin, Frau Neruda, hatte einen Sohn namens Jan. Auch er hatte eine kleine Fossiliensammlung. Stolz brachte er sie Barrande, um sie ihm zu zeigen, und wartete auf ein Lob. Barrande legte die Steine auf Brettchen, ließ sie sich von dem Jungen mit ins Zimmer tragen und winkte ab: Er konnte gehen. Jan hatte sie zeigen wollen, nicht verschenken. Weinend ging er davon, nur zwei Steine waren ihm geblieben, und die warf er vor Wut aus dem Fenster. Noch viele Jahre später wusste er, wie ihm zumute gewesen war:\n\n[[quote:0]]\n\n1846 veröffentlichte Barrande sein erstes Buch über die Trilobiten Böhmens. Die Gelehrten im Ausland waren begeistert. In Prag waren es manche nicht: Das waren doch böhmische Tiere, warum sollte ein Franzose ihnen Namen geben? Ein Kustos des Museums und ein Sammler aus Beraun schrieben in weniger als einem Jahr ein eigenes Buch und gaben als Erste 274 Arten einen Namen. [[b]]Dieses patriotische Werk erschien auf Deutsch.[[/b]]\n\nHeute wissen wir: Als diese Tiere lebten, lag Prag auf dem Grund eines warmen Meeres. [[b]]Die Prager Bürger vor 400 Millionen Jahren hatten keine Mauern und keinen Kaiser, und sie stritten nie darüber, ob man Tschechisch oder Deutsch sprechen soll.[[/b]]\n\nBarrande konnte beides. Zuerst lernte er Tschechisch, von Frau Neruda und aus der Zeitung, und erst danach Deutsch, beim Historiker Palacký. Einigen versteinerten Muscheln gab er später tschechische Namen: Maminka, also Mama, und Panenka, kleines Fräulein.\n\nAus dem Jungen mit den zwei Steinen wurde ein Schriftsteller, und er schenkte Barrande seinen ersten Gedichtband. Barrande las ihn und riet ihm, es zu lassen. Gedichte nützten seinem Volk nichts, er solle sich an eine strenge Wissenschaft halten. Neruda hörte nicht auf ihn.\n\nDie Felsen im Südwesten Prags heißen heute Barrandov. Barrande vermachte alle seine Fossilien dem Museum in Prag und schrieb in sein Testament:\n\n[[quote:1]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I watched them go, in the lively hope that they would kill at least a few people down there. Unfortunately they didn’t.",
+          "cz": "A díval jsem se za nimi s živou nadějí, že tam zabijou alespoň několik lidí. Bohužel nezabily.",
+          "zh": "我望着它们掉下去，满心盼着至少能砸死下面几个人。可惜一个也没砸死。",
+          "de": "Ich sah ihnen nach, in der lebhaften Hoffnung, dass sie dort unten wenigstens ein paar Leute erschlagen. Leider taten sie es nicht."
+        },
+        "attribution": {
+          "en": "Jan Neruda, remembering Barrande",
+          "cz": "Jan Neruda, vzpomínka na Barranda",
+          "zh": "扬·聂鲁达，回忆巴兰德",
+          "de": "Jan Neruda in seinen Erinnerungen an Barrande"
+        }
+      },
+      {
+        "text": {
+          "en": "They come from the Czech land. Let them belong to the Czech land.",
+          "cz": "Z české země pocházejí, české zemi nechť náležejí.",
+          "zh": "它们来自捷克的土地，就让它们属于捷克的土地。",
+          "de": "Aus böhmischer Erde stammen sie, der böhmischen Erde sollen sie gehören."
+        },
+        "attribution": {
+          "en": "Joachim Barrande, from his will, 1883",
+          "cz": "Joachim Barrande, ze závěti, 1883",
+          "zh": "约阿希姆·巴兰德，遗嘱，1883年",
+          "de": "Joachim Barrande, aus seinem Testament, 1883"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "tyrov-castle",
+        "relation": {
+          "en": "Barrande came through this valley to survey the railway, and found the rocks full of trilobites",
+          "cz": "Tímhle údolím Barrande vyměřoval dráhu a našel tu skály plné trilobitů",
+          "zh": "巴兰德来这片河谷勘察铁路，发现石头里全是三叶虫",
+          "de": "Durch dieses Tal kam Barrande, um die Bahn zu vermessen, und fand Felsen voller Trilobiten"
+        }
+      },
+      {
+        "slug": "kaiserstein-palace-1782406783694",
+        "relation": {
+          "en": "Barrande lived here from 1835 to 1845, when the house was called At the Three Stars",
+          "cz": "V letech 1835 až 1845 tu Barrande bydlel, dům se tehdy jmenoval U tří hvězd",
+          "zh": "1835年到1845年，巴兰德住在这里，当时这栋房子叫“三星之家”",
+          "de": "Hier wohnte Barrande von 1835 bis 1845, das Haus hieß damals Zu den drei Sternen"
+        }
+      },
+      {
+        "slug": "dum-u-dvou-sluncu",
+        "relation": {
+          "en": "The Neruda family lived here from 1845, the housekeeper and the boy with the two stones",
+          "cz": "Od roku 1845 tu bydleli Nerudovi, hospodyně i chlapec se dvěma kameny",
+          "zh": "从1845年起，聂鲁达一家住在这里：管家太太，和那个扔石头的孩子",
+          "de": "Ab 1845 wohnten hier die Nerudas, die Haushälterin und der Junge mit den zwei Steinen"
+        }
+      },
+      {
+        "slug": "beroun",
+        "relation": {
+          "en": "The rival collector came from here, and so did many of the quarrymen, honest and otherwise",
+          "cz": "Odtud byl konkurenční sběratel i mnoho skalníků, poctivých i těch druhých",
+          "zh": "抢先起名的那位收藏家是贝隆人，不少采石工人也是，老实的和不老实的都有",
+          "de": "Von hier kamen der konkurrierende Sammler und viele Steinbrucharbeiter, ehrliche und andere"
+        }
+      },
+      {
+        "slug": "barrandov",
+        "relation": {
+          "en": "The part of Prague that carries his name",
+          "cz": "Část Prahy, která nese jeho jméno",
+          "zh": "布拉格以他命名的那片地方",
+          "de": "Der Teil Prags, der seinen Namen trägt"
+        }
+      },
+      {
+        "slug": "barrandovske-skaly",
+        "relation": {
+          "en": "The cliffs named after him, with a plaque put up in 1884",
+          "cz": "Skály pojmenované po něm, s deskou z roku 1884",
+          "zh": "以他命名的山崖，1884年在这里装上了他的纪念牌",
+          "de": "Die nach ihm benannten Felsen mit einer Tafel von 1884"
+        }
+      },
+      {
+        "slug": "tramvajova-zastavka-geologicka",
+        "relation": {
+          "en": "The tram stop named after geology, a short way from his cliffs",
+          "cz": "Zastávka pojmenovaná po geologii, kousek od jeho skal",
+          "zh": "以地质学命名的电车站，离他的山崖不远",
+          "de": "Die nach der Geologie benannte Haltestelle, nicht weit von seinen Felsen"
+        }
+      },
+      {
+        "slug": "hlubocepske-plotny",
+        "relation": {
+          "en": "The bottom of that sea, tipped up on end",
+          "cz": "Dno toho moře, postavené na výšku",
+          "zh": "那片海的海底，如今竖了起来",
+          "de": "Der Grund jenes Meeres, senkrecht gestellt"
+        }
+      },
+      {
+        "slug": "dalejsky-profil",
+        "relation": {
+          "en": "Barrande worked here too, among rocks from three ages of the Earth",
+          "cz": "I tady Barrande pracoval, mezi skalami ze tří geologických období",
+          "zh": "巴兰德也在这里工作过，一条溪边就有三个地质年代的岩层",
+          "de": "Auch hier arbeitete Barrande, zwischen Gesteinen aus drei Erdzeitaltern"
+        }
+      },
+      {
+        "slug": "hvizdalka",
+        "relation": {
+          "en": "On the slope beside it you can still see the pits where fossils were dug for him",
+          "cz": "Na svahu vedle jsou dodnes vidět jámy, kde se pro něj kopaly zkameněliny",
+          "zh": "旁边的山坡上，至今还能看到当年替他挖化石的坑",
+          "de": "Am Hang daneben sieht man noch die Gruben, in denen für ihn nach Fossilien gegraben wurde"
+        }
+      },
+      {
+        "slug": "radotinske-udoli",
+        "relation": {
+          "en": "Another of the valleys where he collected",
+          "cz": "Další z údolí, kde sbíral",
+          "zh": "他采集化石的另一条山谷",
+          "de": "Noch eines der Täler, in denen er sammelte"
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "His collection is here, just as he wished",
+          "cz": "Jeho sbírka je tady, přesně jak si přál",
+          "zh": "他的收藏就在这里，正如他所愿",
+          "de": "Hier ist seine Sammlung, genau wie er es wollte"
+        }
+      }
+    ],
+    "images": [
+      "/history/citizens-of-prague-400-million-years-ago-1846.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Barrande studies the new additions to his collection. Jan Neruda, with two stones left, studies the people under the window.",
+        "cz": "Barrande zkoumá nové přírůstky do sbírky. Jan Neruda, kterému zbyly dva kameny, zkoumá lidi pod oknem.",
+        "zh": "巴兰德在研究他的新藏品。扬·聂鲁达手里剩下两块石头，在研究窗户底下的人。",
+        "de": "Barrande studiert die Neuzugänge seiner Sammlung. Jan Neruda, dem zwei Steine geblieben sind, studiert die Leute unter dem Fenster."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joachim_Barrande",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1799–1883",
+          "description": {
+            "en": "Barrande in Bohemia (Czech Geological Survey, YouTube, in Czech)",
+            "cz": "Barrande v Čechách (Česká geologická služba, YouTube)",
+            "zh": "巴兰德在波希米亚（捷克地质局，YouTube，捷克语）",
+            "de": "Barrande in Böhmen (Tschechischer Geologischer Dienst, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=wIcuqj8ft8k"
+        },
+        {
+          "label": "1846",
+          "description": {
+            "en": "His first book on the trilobites of Bohemia, scanned (in French)",
+            "cz": "Jeho první kniha o českých trilobitech, sken (francouzsky)",
+            "zh": "他写波希米亚三叶虫的第一本书，扫描版（法语）",
+            "de": "Sein erstes Buch über die Trilobiten Böhmens, als Scan (französisch)"
+          },
+          "url": "https://archive.org/details/noticeprlimina00barr"
+        },
+        {
+          "label": "1999",
+          "description": {
+            "en": "Joachim Barrande, the man and the scientist, by Jiří Kříž (PDF, in English)",
+            "cz": "Joachim Barrande, člověk a vědec, Jiří Kříž (PDF, anglicky)",
+            "zh": "伊日·克日什：巴兰德其人与其学问（PDF，英语）",
+            "de": "Joachim Barrande, Mensch und Wissenschaftler, von Jiří Kříž (PDF, englisch)"
+          },
+          "url": "https://opac.geologie.ac.at/ais312/dokumente/AB0561_177_A.pdf"
+        }
+      ],
+      "caption": {
+        "en": "Barrande and his trilobites",
+        "cz": "Barrande a jeho trilobiti",
+        "zh": "巴兰德和他的三叶虫",
+        "de": "Barrande und seine Trilobiten"
+      }
+    }
+  },
+  // Sources: K. Krofta, 11. březen - 8. duben 1848 (1919, archive.org: text of the notice of 8 March, torn down and put up again, the authorities' notice of 9 March, Repeal, Havlíček on the Irish); Toulky českou minulostí 779-781 (Czech Radio: harvests, wages, Milan, Paris, 29 February, Golden Scales, Golden Goose, Vienna notice, handwritten leaflets, 3,000 people); Kolejka; ZČU thesis on 1848
+  {
+    "slug": "bread-and-a-constitution-1848",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1848.18,
+    "year": {
+      "en": "January–March 1848",
+      "cz": "Leden–březen 1848",
+      "zh": "1848年1月至3月",
+      "de": "Januar–März 1848"
+    },
+    "title": {
+      "en": "Bread and a Constitution",
+      "cz": "Chléb a konstituci!",
+      "zh": "要面包，要宪法",
+      "de": "Brot und eine Verfassung"
+    },
+    "hookLine": {
+      "en": "In 1848 half of Europe was angry at the same time. Prague heard about it from a very short notice in the newspaper.",
+      "cz": "Roku 1848 se půlka Evropy rozzlobila najednou. Praha se to dozvěděla z velmi krátké zprávy v novinách.",
+      "zh": "1848年，半个欧洲同时发了火。布拉格人是从报纸上短短一则消息里知道的。",
+      "de": "1848 wurde halb Europa gleichzeitig wütend. Prag erfuhr davon aus einer sehr kurzen Zeitungsnotiz."
+    },
+    "summary": {
+      "en": "After [[link:the-machine-breakers-1844]]the machines were smashed[[/link]], life did not get any better for the workers of Prague. From 1845 on nearly every harvest failed. The potatoes caught a disease and rotted in the ground, and food grew dearer and dearer. In Vienna, the capital of the empire, a factory hand worked fourteen hours, and the day's pay bought about six eggs.\n\nThe hungry wanted bread. The well fed were not happy either. Merchants and factory owners paid their taxes but had no say in how the country was run. Students and journalists had to show the censor whatever they wrote. Peasants still worked for their lords without pay.\n\nSo more and more people were talking about a constitution: rules, written down, that say what the emperor may do, what he may not do, and who speaks for everyone else. Austria had nothing of the kind. The country belonged to the emperor, the emperor could not govern, and [[link:change-nothing-1835]]Metternich and a few others decided for him[[/link]].\n\nOthers wanted a country. The Poles had lost theirs, divided up among three neighbours. The Italians and the Germans were each scattered over many states, and the north of Italy belonged to Austria. The Hungarians wanted to run their own affairs. The Czechs wanted their language to count as much as German.\n\nThey did not all want the same thing, and some of their wishes got in each other's way. [[b]]But they were all angry at the same man: Metternich.[[/b]] After Napoleon he had [[link:the-congress-dances-1814]]put Europe back in order in Vienna[[/link]], and the monarchs had agreed to help each other put down revolutions. It worked for more than thirty years. Whatever needed changing was still waiting to be changed.\n\nIn January 1848 the people of Milan gave up smoking. Tobacco was an Austrian state monopoly, so every cigar left unlit was money Vienna did not get. The Austrian soldiers were given free cigars and went out to smoke them in the street. It ended in fighting, and people died. A few days later Sicily rose as well.\n\nIn February it was the turn of Paris. The opposition had planned a banquet to talk about reform over dinner, and the government banned it. Barricades went up. [[b]]Three days later the king was on the run and France was a republic again.[[/b]]\n\nThe censors in Austria tried to keep all this quiet. But rumours got through, and people hurried to the bank to take out their savings. On 29 February Karel Havlíček printed a short report from Paris in the Prague News. In the pubs and cafés everyone began to talk about a constitution, including some people who could not quite say what it was.\n\nHavlíček already had a way around the censor. He could not write that the Czechs wanted more freedom, so he wrote about the Irish, and how badly they wanted to be rid of English rule. His readers understood perfectly. At the Golden Scales, a pub by the vegetable market, a group of young Czechs and Germans even took an Irish name: Repeal. The police had no idea they existed.\n\nAt the beginning of March a notice appeared on a city gate in Vienna: “Metternich will fall within a month!” The police tore it down. In Prague the young men of Repeal joined forces with the citizens who met at the Golden Goose on the Horse Market. Students sat up at night copying out thousands of leaflets by hand. On 8 March they were on the street corners, in Czech and in German:\n\n[[quote:0]]\n\nThe police tore those down too. The next day they were up again. The authorities then put up a notice of their own. [[b]]The Czechs, it said, love their country more than anyone, and are therefore the least inclined to disturb the peace.[[/b]]\n\nOn Saturday evening about three thousand people came to St Wenceslas Baths.",
+      "cz": "Ani potom, co [[link:the-machine-breakers-1844]]rozbili stroje[[/link]], se pražským dělníkům nežilo líp. Od roku 1845 byla skoro každá úroda špatná. Brambory napadla choroba a hnily v zemi, jídlo bylo čím dál dražší. Ve Vídni, hlavním městě říše, dělal dělník čtrnáct hodin denně a za tu mzdu dostal asi šest vajec.\n\nHladoví chtěli chléb. Ani sytí ale nebyli spokojení. Obchodníci a továrníci platili daně, ale do řízení země neměli co mluvit. Studenti a novináři museli všechno, co napsali, ukázat cenzorovi. Sedláci pořád ještě zadarmo robotovali na panském.\n\nA tak se čím dál víc mluvilo o konstituci: o sepsaných pravidlech, co císař smí, co nesmí a kdo mluví za ostatní. V Rakousku nic takového nebylo. Země patřila císaři, císař vládnout nedokázal a [[link:change-nothing-1835]]rozhodoval za něj Metternich s několika dalšími[[/link]].\n\nJiní chtěli vlastní zemi. Poláci o svou přišli, rozdělili si ji tři sousedé. Italové i Němci žili každý v mnoha státech a sever Itálie patřil Rakousku. Uhři si chtěli vládnout sami. Češi chtěli, aby jejich řeč platila stejně jako němčina.\n\nVšichni nechtěli totéž a některá přání si navzájem překážela. [[b]]Zlobili se ale na stejného člověka: na Metternicha.[[/b]] Po Napoleonovi [[link:the-congress-dances-1814]]ve Vídni znovu uspořádal Evropu[[/link]] a panovníci se dohodli, že si proti revolucím budou pomáhat. Fungovalo to přes třicet let. Co se mělo změnit, na to se pořád čekalo.\n\nV lednu 1848 přestali Milánští kouřit. Tabák byl rakouský státní monopol, takže za každý nezapálený doutník dostala Vídeň o něco míň. Rakouští vojáci vyfasovali doutníky zdarma a šli je kouřit do ulic. Skončilo to rvačkami a mrtvými. Za pár dní povstala i Sicílie.\n\nV únoru přišla na řadu Paříž. Opozice chystala banket, aby si u večeře promluvila o reformách, a vláda ho zakázala. Vyrostly barikády. [[b]]Za tři dny byl král na útěku a Francie byla zase republikou.[[/b]]\n\nCenzura v Rakousku se to snažila utajit. Něco se ale vždycky prošeptalo a lidé běželi do spořitelny pro své peníze. 29. února otiskl Karel Havlíček v Pražských novinách krátkou zprávu z Paříže. V hospodách a kavárnách začali všichni mluvit o konstituci, i ti, kdo pořádně nevěděli, co to je.\n\nHavlíček už na cenzora svůj způsob měl. Nesměl napsat, že Češi chtějí víc svobody, a tak psal o Irech a o tom, jak moc se chtějí zbavit anglické vlády. Čtenáři mu dokonale rozuměli. V hospodě U Zlaté váhy na Zeleném trhu si parta mladých Čechů a Němců dala dokonce irské jméno: Repeal, tedy odvolání. Policie o nich neměla tušení.\n\nZačátkem března se na jedné vídeňské bráně objevil plakát: „Metternich do měsíce padne!“ Policie ho strhla. V Praze se mladí z Repealu spojili s měšťany, kteří se scházeli U Zlaté husy na Koňském trhu. Studenti po nocích ručně opsali několik tisíc letáků. 8. března visely na nárožích, česky i německy:\n\n[[quote:0]]\n\nPolicie strhla i tyhle. Druhý den tam byly zas. Úřady pak vyvěsily vlastní vyhlášku. [[b]]Právě Češi prý svou vlast milují nejvíc, a proto jsou ze všech nejméně nakloněni rušit veřejný pokoj.[[/b]]\n\nV sobotu večer přišly do Svatováclavských lázní asi tři tisíce lidí.",
+      "zh": "[[link:the-machine-breakers-1844]]砸了机器[[/link]]以后，布拉格工人的日子并没有好起来。从1845年起，几乎年年歉收。土豆染了病，烂在地里，吃的东西越来越贵。在帝国的首都维也纳，工人干上十四个小时，一天的工钱大约只够买六个鸡蛋。\n\n吃不饱的人要面包，吃得饱的人也不高兴。商人和工厂主交着税，国家大事却轮不到他们开口。学生和报人不管写什么，都得先给审查官看。农民还在给领主白干活。\n\n于是，越来越多的人谈起了宪法。宪法就是一份写下来的规矩：皇帝能做什么，不能做什么，谁来替大家说话。奥地利没有这种东西。国家归皇帝，皇帝没有能力治理，[[link:change-nothing-1835]]由梅特涅几个人替他拿主意[[/link]]。\n\n还有人想要的是国家。波兰人的国家被三个邻居分光了。意大利人和德意志人各自散在许多小国里，意大利北部还归奥地利管。匈牙利人想自己管自己。捷克人希望自己的语言能和德语平起平坐。\n\n大家要的东西不一样，有些还互相冲突。[[b]]可他们恨的是同一个人：梅特涅。[[/b]]打败拿破仑以后，[[link:the-congress-dances-1814]]他在维也纳重新排好了欧洲[[/link]]，君主们说好，谁家闹革命，大家一起去扑灭。这套办法管用了三十多年。该改的事情，也就一直等着没改。\n\n1848年1月，米兰人戒烟了。烟草由奥地利国家专卖，少抽一支，维也纳就少收一份钱。奥地利士兵领到了免费的雪茄，叼着上街去抽。最后两边打了起来，死了人。几天后，西西里也起义了。\n\n2月，轮到了巴黎。反对派本来想办一场宴会，边吃边谈改革，政府不准。街上筑起了街垒。[[b]]三天以后，国王跑了，法国又成了共和国。[[/b]]\n\n奥地利的审查官想把这些事瞒住。可风声还是漏了进来，人们赶紧跑去银行取钱。2月29日，哈夫利切克在《布拉格新闻》上登了一则巴黎来的短消息。酒馆和咖啡馆里，人人都谈起了宪法，包括一些说不清宪法是什么的人。\n\n哈夫利切克早就有对付审查官的办法。他不能写捷克人想要更多自由，就写爱尔兰人，写他们多么想摆脱英国的统治。读者一看就懂。菜市场边上有家“金秤”酒馆，一群捷克和德意志青年常在那里碰头，干脆给自己起了个爱尔兰名字，叫“Repeal”，意思是“废除”。警察根本不知道有这么一伙人。\n\n3月初，维也纳的一座城门上出现了一张告示：“梅特涅一个月内必倒！”警察把它撕了。在布拉格，“金秤”的年轻人找到了马市上“金鹅”酒馆的市民，两边合伙。学生们熬夜手抄了几千份传单。3月8日，街角贴出了告示，捷克语和德语各一份：\n\n[[quote:0]]\n\n警察把这些也撕了。第二天，又有人贴了上去。官府只好自己也贴了一张，[[b]]说捷克人最爱自己的国家，所以最不愿意扰乱治安。[[/b]]\n\n星期六晚上，圣瓦茨拉夫浴场来了大约三千人。",
+      "de": "Auch nachdem [[link:the-machine-breakers-1844]]die Maschinen zerschlagen[[/link]] waren, ging es den Prager Arbeitern nicht besser. Ab 1845 war fast jede Ernte schlecht. Die Kartoffeln wurden krank und verfaulten im Boden, das Essen wurde immer teurer. In Wien, der Hauptstadt des Reiches, arbeitete ein Fabrikarbeiter vierzehn Stunden, und der Tageslohn reichte für etwa sechs Eier.\n\nDie Hungrigen wollten Brot. Aber auch die Satten waren nicht zufrieden. Kaufleute und Fabrikanten zahlten Steuern, hatten im Staat aber nichts zu sagen. Studenten und Journalisten mussten alles, was sie schrieben, dem Zensor vorlegen. Die Bauern arbeiteten noch immer unbezahlt für ihre Herren.\n\nAlso sprachen immer mehr Leute von einer Verfassung: von aufgeschriebenen Regeln, was der Kaiser darf, was er nicht darf und wer für alle anderen spricht. In Österreich gab es so etwas nicht. Das Land gehörte dem Kaiser, der Kaiser konnte nicht regieren, und [[link:change-nothing-1835]]Metternich und einige andere entschieden für ihn[[/link]].\n\nAndere wollten ein Land. Die Polen hatten ihres verloren, drei Nachbarn hatten es unter sich aufgeteilt. Italiener und Deutsche lebten jeweils über viele Staaten verstreut, und der Norden Italiens gehörte zu Österreich. Die Ungarn wollten sich selbst regieren. Die Tschechen wollten, dass ihre Sprache so viel gilt wie die deutsche.\n\nNicht alle wollten dasselbe, und manche Wünsche kamen einander in die Quere. [[b]]Aber wütend waren sie alle auf denselben Mann: Metternich.[[/b]] Nach Napoleon hatte er [[link:the-congress-dances-1814]]in Wien Europa neu geordnet[[/link]], und die Monarchen hatten vereinbart, einander gegen Revolutionen zu helfen. Das ging mehr als dreißig Jahre gut. Was sich hätte ändern müssen, wartete noch immer.\n\nIm Januar 1848 hörten die Mailänder auf zu rauchen. Tabak war österreichisches Staatsmonopol, und an jeder Zigarre, die niemand anzündete, verdiente Wien nichts. Die österreichischen Soldaten bekamen Zigarren umsonst und gingen damit rauchend auf die Straße. Es endete mit Schlägereien und Toten. Wenige Tage später erhob sich auch Sizilien.\n\nIm Februar war Paris an der Reihe. Die Opposition hatte ein Bankett geplant, um beim Essen über Reformen zu reden, und die Regierung verbot es. Barrikaden wurden gebaut. [[b]]Drei Tage später war der König auf der Flucht und Frankreich wieder eine Republik.[[/b]]\n\nDie Zensur in Österreich wollte das alles verschweigen. Doch Gerüchte drangen durch, und die Leute liefen zur Sparkasse, um ihr Geld abzuheben. Am 29. Februar druckte Karel Havlíček in der Prager Zeitung Pražské noviny eine kurze Meldung aus Paris. In den Wirtshäusern und Cafés redeten nun alle von der Verfassung, auch manche, die nicht recht sagen konnten, was das ist.\n\nHavlíček hatte schon länger ein Mittel gegen den Zensor. Dass die Tschechen mehr Freiheit wollten, durfte er nicht schreiben, also schrieb er über die Iren und wie gern sie die englische Herrschaft los wären. Seine Leser verstanden ihn sehr gut. Im Wirtshaus Zur Goldenen Waage am Gemüsemarkt gab sich eine Runde junger Tschechen und Deutscher sogar einen irischen Namen: Repeal, also Aufhebung. Die Polizei wusste nichts von ihnen.\n\nAnfang März hing an einem Wiener Stadttor ein Plakat: „Metternich stürzt binnen eines Monats!“ Die Polizei riss es ab. In Prag taten sich die jungen Leute vom Repeal mit den Bürgern zusammen, die sich in der Goldenen Gans am Rossmarkt trafen. Studenten schrieben nachts mehrere tausend Flugblätter mit der Hand ab. Am 8. März hingen sie an den Straßenecken, tschechisch und deutsch:\n\n[[quote:0]]\n\nDie Polizei riss auch diese ab. Am nächsten Tag hingen sie wieder da. Nun hängten die Behörden selbst eine Bekanntmachung aus. [[b]]Gerade die Tschechen, hieß es darin, liebten ihr Vaterland am meisten und seien deshalb am wenigsten geneigt, die öffentliche Ruhe zu stören.[[/b]]\n\nAm Samstagabend kamen etwa dreitausend Menschen ins Wenzelsbad."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The events in Paris have woken all Europe from its sleep. The whole country is looking to you, citizens of the capital. Gather on 11 March at six o’clock in the evening at St Wenceslas Baths. This act, citizens, is lawful, because it is necessary.",
+          "cz": "Události pařížské probudily ze spánku celou Evropu. Na Vás, občany hlavního města, hledí celá země. Shromážděte se dne 11. března o šesti hodinách večer v svatováclavských Lázních. Tento skutek, občané, jest zákonitý, protože nutný.",
+          "zh": "巴黎的事件把整个欧洲从睡梦中唤醒了。首都的市民们，全国都在看着你们。请于3月11日晚六点到圣瓦茨拉夫浴场集会。市民们，此举合法，因为它是必要的。",
+          "de": "Die Ereignisse in Paris haben ganz Europa aus dem Schlaf geweckt. Auf euch, Bürger der Hauptstadt, blickt das ganze Land. Versammelt euch am 11. März um sechs Uhr abends im Wenzelsbad. Diese Tat, Bürger, ist gesetzlich, weil sie notwendig ist."
+        },
+        "attribution": {
+          "en": "Notice on the street corners of Prague, 8 March 1848 (shortened)",
+          "cz": "Provolání na pražských nárožích, 8. března 1848 (zkráceno)",
+          "zh": "布拉格街角的告示，1848年3月8日（节选）",
+          "de": "Aushang an den Prager Straßenecken, 8. März 1848 (gekürzt)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-kynzvart",
+        "relation": {
+          "en": "Metternich’s country house in Bohemia",
+          "cz": "Metternichovo venkovské sídlo v Čechách",
+          "zh": "梅特涅在波希米亚的乡间府邸",
+          "de": "Metternichs Landsitz in Böhmen"
+        }
+      },
+      {
+        "slug": "klaster-plasy",
+        "relation": {
+          "en": "Metternich owned this estate too, and is buried here",
+          "cz": "I tohle panství patřilo Metternichovi a je tu pohřben",
+          "zh": "这片庄园也是梅特涅的，他就葬在这里",
+          "de": "Auch dieses Gut gehörte Metternich, und er liegt hier begraben"
+        }
+      },
+      {
+        "slug": "havlickovo-namesti",
+        "relation": {
+          "en": "The square named after the journalist who wrote about the Irish",
+          "cz": "Náměstí pojmenované po novináři, který psal o Irech",
+          "zh": "以那位写爱尔兰人的报人命名的广场",
+          "de": "Der Platz, benannt nach dem Journalisten, der über die Iren schrieb"
+        }
+      },
+      {
+        "slug": "dum-u-zlate-vahy",
+        "relation": {
+          "en": "The Golden Scales, where Repeal met. It is still a pub",
+          "cz": "Zlatá váha, kde se scházel Repeal. Hospoda je tu dodnes",
+          "zh": "Repeal碰头的“金秤”酒馆，今天还在营业",
+          "de": "Die Goldene Waage, wo sich Repeal traf. Ein Wirtshaus ist hier bis heute"
+        }
+      },
+      {
+        "slug": "uhelny-trh",
+        "relation": {
+          "en": "The vegetable market beside the pub, now called the Coal Market",
+          "cz": "Tehdejší Zelný trh hned vedle hospody, dnes Uhelný trh",
+          "zh": "酒馆旁边的菜市场，今天叫煤炭市场",
+          "de": "Der Gemüsemarkt neben dem Wirtshaus, heute Kohlenmarkt"
+        }
+      },
+      {
+        "slug": "hotel-ambassador-zlata-husa",
+        "relation": {
+          "en": "The Golden Goose stood here, on what was then the Horse Market",
+          "cz": "Tady stávala Zlatá husa, tehdy na Koňském trhu",
+          "zh": "“金鹅”酒馆当年就在这里，门前的广场那时叫马市",
+          "de": "Hier stand die Goldene Gans, damals am Rossmarkt"
+        }
+      },
+      {
+        "slug": "karlovo-namesti",
+        "relation": {
+          "en": "St Wenceslas Baths stood between this square and the river",
+          "cz": "Svatováclavské lázně stály mezi tímto náměstím a řekou",
+          "zh": "圣瓦茨拉夫浴场就在这个广场和河之间",
+          "de": "Das Wenzelsbad stand zwischen diesem Platz und dem Fluss"
+        }
+      },
+      {
+        "slug": "palackeho-namesti",
+        "relation": {
+          "en": "The baths were just behind this square. They were pulled down in the early 20th century",
+          "cz": "Lázně byly hned za tímto náměstím. Na začátku 20. století je zbourali",
+          "zh": "浴场就在这个广场背后，20世纪初拆掉了",
+          "de": "Das Bad lag gleich hinter diesem Platz. Anfang des 20. Jahrhunderts wurde es abgerissen"
+        }
+      }
+    ],
+    "images": [
+      "/history/bread-and-a-constitution-1848.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "March 1848: on one side of the corner the notices are coming down, on the other they are going up. The people in between read as fast as they can.",
+        "cz": "Březen 1848: na jedné straně nároží se plakáty strhávají, na druhé se lepí. Lidé mezi tím čtou, co nejrychleji umějí.",
+        "zh": "1848年3月，墙角的一边在撕告示，另一边在贴告示。中间的人抓紧时间读。",
+        "de": "März 1848: Auf der einen Seite der Ecke werden die Plakate abgerissen, auf der anderen angeklebt. Die Leute dazwischen lesen, so schnell sie können."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Revolutions_of_1848",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "When Europe burned, and the barricades in Prague (YouTube, in Czech)",
+            "cz": "Když Evropa hořela a barikády v Praze (Dlouhé devatenácté, YouTube)",
+            "zh": "欧洲燃烧的那一年，和布拉格的街垒（YouTube，捷克语）",
+            "de": "Als Europa brannte, und die Barrikaden in Prag (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=WGSkcw9UF9c"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "Europe Ablaze: The 1848 Revolutions (Epic History, YouTube)",
+            "cz": "Evropa v plamenech: revoluce roku 1848 (Epic History, YouTube, anglicky)",
+            "zh": "燃烧的欧洲：1848年革命（Epic History，YouTube，英语）",
+            "de": "Europa in Flammen: die Revolutionen von 1848 (Epic History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=dPUVlVmwHc0"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "The end of the good old days (Czech Radio, in Czech)",
+            "cz": "Toulky českou minulostí: Konec starých dobrých časů (Český rozhlas)",
+            "zh": "“美好旧时光”的终结（捷克广播，捷克语）",
+            "de": "Das Ende der guten alten Zeit (Tschechischer Rundfunk, tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/779-schuzka-konec-starych-dobrych-casu-7940994"
+        }
+      ],
+      "caption": {
+        "en": "Europe in early 1848",
+        "cz": "Evropa na začátku roku 1848",
+        "zh": "1848年初的欧洲",
+        "de": "Europa Anfang 1848"
+      }
+    }
+  },
+  // Sources: Toulky českou minulostí 781 and 784 (Czech Radio: landlord, rain, 3,000/800 people, Brauner's cuts and his leg, Sabina, the committee's moves, the train, Vienna 13-15 March); K. Krofta, 11. březen - 8. duben 1848 (1919: weapons, order of the evening, end at half past nine, clerks signing); ZČU thesis (mayor and governor, text of the petition)
+  {
+    "slug": "revolution-at-the-baths-1848",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1848.2,
+    "year": {
+      "en": "11–15 March 1848",
+      "cz": "11.–15. března 1848",
+      "zh": "1848年3月11日至15日",
+      "de": "11.–15. März 1848"
+    },
+    "title": {
+      "en": "Revolution at the Baths",
+      "cz": "Revoluce v lázních",
+      "zh": "浴场里的革命",
+      "de": "Revolution im Badehaus"
+    },
+    "hookLine": {
+      "en": "The revolution in Prague was due to start at six. It began an hour late, because the landlord would not light the lamps.",
+      "cz": "Pražská revoluce měla začít v šest. O hodinu se zpozdila, protože hostinský nechtěl rozsvítit.",
+      "zh": "布拉格的革命定在晚上六点，结果晚了一个钟头，因为老板不肯点灯。",
+      "de": "Die Prager Revolution sollte um sechs beginnen. Sie verspätete sich um eine Stunde, weil der Wirt kein Licht machen wollte."
+    },
+    "summary": {
+      "en": "St Wenceslas Baths stood in the New Town, not far from the river. People went there to wash, and to dance, for it also had a hall. On 11 March 1848, [[link:bread-and-a-constitution-1848]]according to the notices[[/link]], it was to hold a public meeting at six in the evening.\n\nThe authorities had worried about it for two days. The mayor was for arresting the organisers. The governor thought that would only make things worse, and let them meet if they promised to stay calm. Troops and police quietly stood by. Someone had suggested that people should come armed. The man who was to read out the petition said that in that case he would stay at home, and so the weapons did instead.\n\nAt six o'clock the doors were shut. The authorities had frightened the landlord, Mr Hošek, and he no longer wanted the business. He would not open, and he would not light the lamps. It was pouring with rain, and about three thousand people had come. After more than an hour of arguing they were let in. The hall held eight hundred. The rest stood in the garden until the rain drove them home.\n\nThe petition had been drafted by the young men of Repeal, in twenty points. To be safe, they had asked a well-known lawyer, František Brauner, to look it over. He struck out eight. One of them asked the state to see to it that workers had work and wages. [[b]]Bread was off the list before the meeting had even begun.[[/b]]\n\nWhat was left he made gentler. Unpaid labour for the lords was not to be abolished but bought out. The press was to be free, with penalties for using its freedom badly. On the evening itself Mr Brauner did not come. His leg hurt.\n\nPetr Faster, landlord of the Golden Goose, opened the meeting, and a young lawyer called Alois Trojan took Brauner's place. He read out every point twice, once in Czech and once in German: the same rights for both languages, one common assembly for Bohemia, Moravia and Silesia, seats in it for towns and peasants. The hall talked it all through and elected a committee to write it out properly for the emperor.\n\nJust as everyone was leaving, the writer Karel Sabina pushed his way to the platform and thundered:\n\n[[quote:0]]\n\nHe meant [[link:two-hours-1620]]the battle lost two hundred years before[[/link]]. He got no further. Trojan told him the meeting was over and sent him down. At half past nine they all went quietly home.\n\nTwo days later it was Vienna's turn, and there it was not quiet. In the streets people read out a speech by the Hungarian Lajos Kossuth, who wanted a constitution not only for Hungary but for the rest of Austria too. Soldiers fired into the crowd and people died. That same evening, 13 March, Metternich resigned, and soon he was on his way to England. [[b]]The notice on the gate had given him a month. It took two weeks.[[/b]]\n\nIn Prague the committee was still polishing its sentences. It had met at the Old Town Hall, until the mayor grew afraid that people would think he was sheltering rebels, and it moved to rooms by St Havel's Church. On 14 March the petition was laid out for signing. That evening [[link:the-train-comes-to-town-1845]]the train from Vienna[[/link]] came in, and the passengers, wide-eyed, told everyone that Metternich had fallen and the censorship was gone.\n\nBy now the emperor had trouble on every side. Milan had been restless since the New Year, and the Hungarians wanted to govern themselves. [[link:what-happened-in-europe-1848]]The whole empire was smouldering.[[/link]] On 15 March, the same day that revolution broke out in Pest, Ferdinand drove through Vienna in an open carriage. The students unharnessed the horses and pulled it themselves. He wept, and promised a constitution. Two archdukes are said to have begged him to remember his father's advice: [[link:change-nothing-1835]]change nothing[[/link]]. “Am I the emperor,” he asked, “or am I not?”\n\nWhen the news reached Prague, people marched through the streets with torches. Suddenly everybody wanted to sign, even clerks from the governor's office. [[b]]Some of Prague's courage had come by train.[[/b]]",
+      "cz": "Svatováclavské lázně stály na Novém Městě, kousek od řeky. Chodilo se tam mýt a také tancovat, protože měly sál. 11. března 1848 se tu [[link:bread-and-a-constitution-1848]]podle plakátů[[/link]] měla v šest večer konat veřejná schůze.\n\nÚřady si s tím dva dny lámaly hlavu. Purkmistr by pořadatele nejradši pozatýkal. Nejvyšší purkrabí se bál, že by to bylo ještě horší, a schůzi dovolil, když se bude zachovávat klid. Vojsko a policie potichu čekaly v pohotovosti. Kdosi navrhl, ať lidé přijdou se zbraní. Muž, který měl číst petici, řekl, že v tom případě zůstane doma. Doma tedy zůstaly zbraně.\n\nV šest hodin bylo zavřeno. Hostinského Hoška úřady tak vystrašily, že už o výdělek nestál. Nechtěl otevřít a nechtěl rozsvítit. Lilo jako z konve a přišly asi tři tisíce lidí. Po víc než hodině dohadování je pustili dovnitř. Do sálu se jich vešlo osm set. Ostatní stáli v zahradě, dokud je déšť nezahnal domů.\n\nPetici sepsali mladí z Repealu a měla dvacet bodů. Pro jistotu ji dali přehlédnout známému právníkovi Františku Braunerovi. Ten jich osm vyškrtl. Jeden z nich žádal, aby se stát postaral o práci a mzdy dělníků. [[b]]Chléb vypadl z programu dřív, než schůze vůbec začala.[[/b]]\n\nZbytek trochu zjemnil. Robota se neměla zrušit, ale vykoupit. Tisk měl být svobodný, ovšem s tresty pro ty, kdo by svobodu zneužili. Na samotnou schůzi pan Brauner nepřišel. Bolela ho noha.\n\nSchůzi zahájil Petr Faster, hostinský od Zlaté husy, a za Braunera zaskočil mladý právník Alois Trojan. Každý bod přečetl dvakrát, česky a německy: stejná práva pro obě řeči, společný sněm pro Čechy, Moravu a Slezsko a v něm místo i pro města a sedláky. Sál to všechno probral a zvolil výbor, který měl petici pořádně sepsat pro císaře.\n\nUž se odcházelo, když se na řečniště prodral spisovatel Karel Sabina a zahřměl:\n\n[[quote:0]]\n\nMyslel tím [[link:two-hours-1620]]bitvu prohranou před dvěma sty lety[[/link]]. Dál se nedostal. Trojan mu řekl, že je po schůzi, a poslal ho dolů. O půl desáté šli všichni v klidu domů.\n\nZa dva dny přišla na řadu Vídeň a tam klid nebyl. Na ulicích se nahlas četla řeč Maďara Lajose Kossutha, který chtěl ústavu nejen pro Uhry, ale i pro zbytek Rakouska. Vojáci stříleli do davu a byli mrtví. Ještě ten večer, 13. března, Metternich odstoupil a brzy byl na cestě do Anglie. [[b]]Plakát na bráně mu dával měsíc. Stačily dva týdny.[[/b]]\n\nV Praze výbor pořád ještě brousil věty. Scházel se na Staroměstské radnici, dokud purkmistr nedostal strach, že to vypadá, jako by dával střechu nad hlavou spiklencům. Pak se přestěhoval ke svatému Havlu. 14. března ležela petice připravená k podpisu. Večer přijel [[link:the-train-comes-to-town-1845]]vlak z Vídně[[/link]] a cestující s očima navrch hlavy vyprávěli, že Metternich padl a cenzura je zrušena.\n\nCísař už měl potíže na všech stranách. V Miláně to vřelo od Nového roku a Maďaři si chtěli vládnout sami. [[link:what-happened-in-europe-1848]]Doutnala celá říše.[[/link]] 15. března, ve stejný den, kdy vypukla revoluce i v Pešti, projel Ferdinand Vídní v otevřeném kočáře. Studenti vypřáhli koně a táhli ho sami. Císař plakal dojetím a slíbil konstituci. Dva arcivévodové ho prý zapřísahali, ať myslí na otcovu radu: [[link:change-nothing-1835]]nic neměnit[[/link]]. „Tak jsem císař, nebo nejsem?“ zeptal se.\n\nKdyž se to dozvěděla Praha, vyšli lidé do ulic s pochodněmi. Najednou chtěl podepsat každý, dokonce i úředníci z gubernia. [[b]]Kus pražské odvahy přijel vlakem.[[/b]]",
+      "zh": "圣瓦茨拉夫浴场在新城，离河边不远。大家去那里洗澡，也去那里跳舞，因为里面还有一间大厅。1848年3月11日，[[link:bread-and-a-constitution-1848]]按告示上写的[[/link]]，晚上六点，这里要开一场公开集会。\n\n官府为这件事发愁了两天。市长想干脆把组织的人抓起来。总督觉得那样只会更糟，就准许他们开会，条件是保持安静，军队和警察悄悄做好了准备。本来有人提议大家带着武器来。负责念请愿书的人说，要是这样，他就待在家里。结果，待在家里的是武器。\n\n六点到了，门关着。老板霍谢克被官府吓怕了，这笔生意也不想做了，不肯开门，也不肯点灯。外面下着大雨，来了大约三千人。拉扯了一个多钟头，大家才进了门。大厅只装得下八百人，其余的站在花园里，后来都被雨淋回了家。\n\n请愿书是Repeal的年轻人起草的，一共二十条。为了稳妥，他们请有名的律师布劳纳看一遍。他划掉了八条，其中一条，是要国家管一管工人的活计和工钱。[[b]]会还没开，“面包”就先从单子上消失了。[[/b]]\n\n剩下的，他也改得温和了些。给领主白干活这件事，不是废除，而是花钱赎买。报纸可以自由，但滥用自由要受罚。到了开会那天，布劳纳没有来。他说自己腿疼。\n\n“金鹅”的老板法斯特宣布开会，年轻的律师特罗扬替布劳纳上了台。每一条他都念两遍，一遍捷克语，一遍德语：两种语言地位平等；波希米亚、摩拉维亚和西里西亚共有一个议会；城市和农民也要有代表。大家逐条讨论，最后选出一个委员会，把请愿书好好写出来，交给皇帝。\n\n正要散会，作家萨比纳挤上讲台，大声喊道：\n\n[[quote:0]]\n\n他说的是[[link:two-hours-1620]]两百多年前输掉的那一仗[[/link]]。后面的话没能说出来。特罗扬告诉他会已经开完了，请他下去。九点半，大家安安静静地回了家。\n\n两天以后，轮到了维也纳，那边可不安静。街上有人大声念匈牙利人科苏特的演说，他不光替匈牙利要宪法，也替奥地利其他地方要。士兵朝人群开了枪，死了人。3月13日当晚，梅特涅辞职，不久就逃往英国。[[b]]城门上的告示说一个月，结果只用了两个星期。[[/b]]\n\n在布拉格，委员会还在推敲句子。他们起先在老城市政厅开会，后来市长怕别人以为他窝藏造反的人，他们就搬到了圣哈维尔教堂旁边。3月14日，请愿书摆了出来，请大家签名。傍晚，[[link:the-train-comes-to-town-1845]]维也纳来的火车[[/link]]进了站。乘客们瞪大眼睛，逢人就讲：梅特涅倒了，审查取消了。\n\n皇帝这时已经顾不过来了。米兰从年初起就不太平，匈牙利人要自己管自己，[[link:what-happened-in-europe-1848]]整个帝国到处都在冒烟[[/link]]。3月15日，就在佩斯也爆发革命的同一天，斐迪南坐着敞篷马车穿过维也纳。学生们把马解下来，自己拉车。皇帝感动得流了泪，答应给大家一部宪法。据说有两位大公苦苦劝他，别忘了父亲的嘱咐：[[link:change-nothing-1835]]什么都别改[[/link]]。他反问道：“我到底是不是皇帝？”\n\n消息传到布拉格，人们举着火把上街游行。忽然之间，谁都想来签名，连总督府的办事员也签了。[[b]]布拉格人的勇气，有一部分是坐火车来的。[[/b]]",
+      "de": "Das Wenzelsbad stand in der Neustadt, nicht weit vom Fluss. Man ging dorthin, um sich zu waschen, und auch zum Tanzen, denn es hatte einen Saal. Am 11. März 1848 sollte hier, [[link:bread-and-a-constitution-1848]]so stand es auf den Plakaten[[/link]], um sechs Uhr abends eine öffentliche Versammlung stattfinden.\n\nDie Behörden zerbrachen sich zwei Tage lang den Kopf darüber. Der Bürgermeister hätte die Veranstalter am liebsten verhaftet. Der Statthalter fürchtete, das mache alles nur schlimmer, und erlaubte das Treffen, wenn alles ruhig bliebe. Militär und Polizei standen still bereit. Jemand hatte vorgeschlagen, bewaffnet zu kommen. Der Mann, der die Petition vorlesen sollte, sagte, dann bleibe er zu Hause. Zu Hause blieben also die Waffen.\n\nUm sechs war die Tür zu. Die Behörden hatten den Wirt Hošek so erschreckt, dass er das Geschäft gar nicht mehr wollte. Er wollte nicht öffnen und kein Licht machen. Es goss in Strömen, und etwa dreitausend Menschen waren gekommen. Nach mehr als einer Stunde Streit ließ man sie hinein. In den Saal passten achthundert. Die anderen standen im Garten, bis der Regen sie nach Hause trieb.\n\nDie Petition hatten die jungen Leute vom Repeal entworfen, in zwanzig Punkten. Zur Sicherheit ließen sie den bekannten Anwalt František Brauner darüber schauen. Er strich acht. Einer davon verlangte, der Staat solle sich um Arbeit und Lohn der Arbeiter kümmern. [[b]]Das Brot war vom Programm verschwunden, ehe die Versammlung überhaupt begann.[[/b]]\n\nDen Rest machte er etwas sanfter. Die Fronarbeit sollte nicht abgeschafft, sondern abgelöst werden, gegen Geld. Die Presse sollte frei sein, mit Strafen für alle, die ihre Freiheit missbrauchten. Zur Versammlung selbst kam Herr Brauner nicht. Ihm tat das Bein weh.\n\nPetr Faster, der Wirt der Goldenen Gans, eröffnete die Versammlung, und für Brauner sprang der junge Anwalt Alois Trojan ein. Er las jeden Punkt zweimal vor, auf Tschechisch und auf Deutsch: gleiche Rechte für beide Sprachen, ein gemeinsamer Landtag für Böhmen, Mähren und Schlesien und darin auch Plätze für Städte und Bauern. Der Saal besprach alles und wählte einen Ausschuss, der die Petition für den Kaiser ordentlich aufschreiben sollte.\n\nMan brach schon auf, da drängte sich der Schriftsteller Karel Sabina aufs Podium und donnerte:\n\n[[quote:0]]\n\nEr meinte [[link:two-hours-1620]]die Schlacht, die man vor über zweihundert Jahren verloren hatte[[/link]]. Weiter kam er nicht. Trojan erklärte ihm, die Versammlung sei zu Ende, und schickte ihn hinunter. Um halb zehn gingen alle ruhig nach Hause.\n\nZwei Tage später war Wien an der Reihe, und dort blieb es nicht ruhig. Auf den Straßen las man laut eine Rede des Ungarn Lajos Kossuth vor, der nicht nur für Ungarn eine Verfassung wollte, sondern auch für das übrige Österreich. Soldaten schossen in die Menge, es gab Tote. Noch am selben Abend, dem 13. März, trat Metternich zurück, und bald war er auf dem Weg nach England. [[b]]Das Plakat am Tor hatte ihm einen Monat gegeben. Es dauerte zwei Wochen.[[/b]]\n\nIn Prag feilte der Ausschuss noch immer an seinen Sätzen. Er hatte im Altstädter Rathaus getagt, bis der Bürgermeister Angst bekam, man könnte glauben, er gebe Verschwörern ein Dach über dem Kopf. Dann zog er zur Gallikirche um. Am 14. März lag die Petition zum Unterschreiben aus. Am Abend kam [[link:the-train-comes-to-town-1845]]der Zug aus Wien[[/link]] an, und die Reisenden erzählten mit großen Augen, Metternich sei gestürzt und die Zensur abgeschafft.\n\nDer Kaiser hatte inzwischen Ärger auf allen Seiten. In Mailand gärte es seit Neujahr, und die Ungarn wollten sich selbst regieren. [[link:what-happened-in-europe-1848]]Das ganze Reich schwelte.[[/link]] Am 15. März, am selben Tag, an dem auch in Pest die Revolution ausbrach, fuhr Ferdinand im offenen Wagen durch Wien. Die Studenten spannten die Pferde aus und zogen ihn selbst. Der Kaiser weinte vor Rührung und versprach eine Verfassung. Zwei Erzherzöge sollen ihn angefleht haben, an den Rat seines Vaters zu denken: [[link:change-nothing-1835]]nichts ändern[[/link]]. „Bin ich nun der Kaiser“, fragte er, „oder nicht?“\n\nAls Prag davon erfuhr, zogen die Leute mit Fackeln durch die Straßen. Auf einmal wollte jeder unterschreiben, sogar Beamte des Statthalters. [[b]]Ein Teil des Prager Mutes war mit dem Zug gekommen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Citizens! Today the Czech nation has wiped away the shame that has clung to it since the disaster of the White Mountain!",
+          "cz": "Občané! Dnešním dnem smazal ze sebe český národ onu hanbu, jež na něm lpěla od neblahé pohromy na Bílé hoře!",
+          "zh": "市民们！从今天起，捷克民族洗掉了白山惨败以来一直背着的耻辱！",
+          "de": "Bürger! Mit dem heutigen Tag hat das tschechische Volk jene Schmach von sich abgewaschen, die seit dem Unglück am Weißen Berg an ihm haftete!"
+        },
+        "attribution": {
+          "en": "Karel Sabina, St Wenceslas Baths, 11 March 1848",
+          "cz": "Karel Sabina, Svatováclavské lázně, 11. března 1848",
+          "zh": "卡雷尔·萨比纳，圣瓦茨拉夫浴场，1848年3月11日",
+          "de": "Karel Sabina, Wenzelsbad, 11. März 1848"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kostel-sv-vaclava-na-zderaze",
+        "relation": {
+          "en": "The baths stood just below this church until they were pulled down in 1908",
+          "cz": "Lázně stály hned pod tímto kostelem, v roce 1908 je zbourali",
+          "zh": "浴场当年就在这座教堂脚下，1908年拆掉了",
+          "de": "Das Bad stand gleich unterhalb dieser Kirche, 1908 wurde es abgerissen"
+        }
+      },
+      {
+        "slug": "palackeho-namesti",
+        "relation": {
+          "en": "The street behind this square runs over the place where the baths stood",
+          "cz": "Ulice za tímto náměstím vede přes místo, kde lázně stály",
+          "zh": "广场背后的那条街，就从当年浴场的位置上穿过",
+          "de": "Die Straße hinter diesem Platz führt über die Stelle, an der das Bad stand"
+        }
+      },
+      {
+        "slug": "hotel-ambassador-zlata-husa",
+        "relation": {
+          "en": "Petr Faster, who opened the meeting, ran the inn that stood here",
+          "cz": "Petr Faster, který schůzi zahájil, měl hostinec na tomto místě",
+          "zh": "宣布开会的法斯特，当年就在这里开酒馆",
+          "de": "Petr Faster, der die Versammlung eröffnete, führte das Wirtshaus an dieser Stelle"
+        }
+      },
+      {
+        "slug": "the-pilgrimage-site-of-our-lady-of-victory-on-white-mountain-1783352113593",
+        "relation": {
+          "en": "The hill Sabina was shouting about",
+          "cz": "Hora, o které Sabina křičel",
+          "zh": "萨比纳喊的就是这座山",
+          "de": "Der Berg, von dem Sabina sprach"
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "The committee met here until the mayor lost his nerve",
+          "cz": "Výbor se scházel tady, než purkmistr dostal strach",
+          "zh": "委员会起先在这里开会，直到市长害怕了",
+          "de": "Hier tagte der Ausschuss, bis der Bürgermeister kalte Füße bekam"
+        }
+      },
+      {
+        "slug": "kostel-sv-havla",
+        "relation": {
+          "en": "The committee moved to rooms beside this church",
+          "cz": "Vedle tohoto kostela se výbor přestěhoval",
+          "zh": "委员会后来搬到了这座教堂旁边",
+          "de": "Neben diese Kirche zog der Ausschuss um"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The train with the news from Vienna came in here",
+          "cz": "Sem přijel vlak se zprávou z Vídně",
+          "zh": "带来维也纳消息的火车，就是在这里进的站",
+          "de": "Hier kam der Zug mit der Nachricht aus Wien an"
+        }
+      }
+    ],
+    "images": [
+      "/history/revolution-at-the-baths-1848.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The landlord of St Wenceslas Baths at the door with an unlit lamp, and the crowd waiting in the rain, 11 March 1848",
+        "cz": "Hostinský Svatováclavských lázní ve dveřích s nerozsvícenou lampou a dav čekající v dešti, 11. března 1848",
+        "zh": "1848年3月11日，圣瓦茨拉夫浴场的老板举着没点的灯站在门口，人群在雨里等着",
+        "de": "Der Wirt des Wenzelsbads mit einer nicht angezündeten Lampe in der Tür und die wartende Menge im Regen, 11. März 1848"
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Svatov%C3%A1clavsk%C3%A9_l%C3%A1zn%C4%9B",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "The bloodshed in Vienna and the fall of Metternich (YouTube, in German)",
+            "cz": "Krveprolití ve Vídni a pád Metternicha (YouTube, německy)",
+            "zh": "维也纳的流血事件和梅特涅下台（YouTube，德语）",
+            "de": "Das Blutbad von Wien und der Sturz Metternichs (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=fFb19ukEE6E"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "“Only in good order, citizens!” (Czech Radio, in Czech)",
+            "cz": "Toulky českou minulostí: Jen proboha spořádaně, občané! (Český rozhlas)",
+            "zh": "“市民们，千万要守秩序！”（捷克广播，捷克语）",
+            "de": "„Nur um Gottes willen ordentlich, Bürger!“ (Tschechischer Rundfunk, tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/781-schuzka-jen-proboha-sporadane-obcane-7943008"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "The street where the baths stood, and its plaque (Prague 2 encyclopedia, in Czech)",
+            "cz": "Schůze ve Svatováclavských lázních a pamětní deska v Dittrichově ulici (Encyklopedie Prahy 2)",
+            "zh": "浴场旧址上的街道和纪念牌（布拉格2区百科，捷克语）",
+            "de": "Die Straße, in der das Bad stand, und ihre Gedenktafel (Enzyklopädie Prag 2, tschechisch)"
+          },
+          "url": "https://encyklopedie.praha2.cz/pametni-deska/257-schuze-ve-svatovaclavskych-laznich-dittrichova-cp-3379"
+        }
+      ],
+      "caption": {
+        "en": "The meeting at the baths and the fall of Metternich",
+        "cz": "Schůze v lázních a pád Metternicha",
+        "zh": "浴场集会与梅特涅下台",
+        "de": "Die Versammlung im Bad und der Sturz Metternichs"
+      }
+    }
+  },
+  // Sources: Tocqueville, Souvenirs (speech and its reception; French text on Wikisource, English on Gutenberg 37892); Wikipedia (en/de/nl) on the revolutions of 1848, Berlin, the Five Days of Milan, Radetzky, the Hungarian revolution, the Frankfurt parliament, Chartism, the Young Ireland rebellion (46 policemen and a sub-inspector), Louis Philippe, William II of the Netherlands
+  {
+    "slug": "what-happened-in-europe-1848",
+    "era": "revival-industrialization",
+    "cardType": "background",
+    "tone": "humorous",
+    "startYear": 1848.21,
+    "year": {
+      "en": "1848–1849",
+      "cz": "1848–1849",
+      "zh": "1848–1849年",
+      "de": "1848–1849"
+    },
+    "title": {
+      "en": "What Happened in Europe in 1848?",
+      "cz": "Co se v roce 1848 stalo v Evropě?",
+      "zh": "1848年，欧洲怎么了？",
+      "de": "Was geschah 1848 in Europa?"
+    },
+    "hookLine": {
+      "en": "One king took off his cap, one king ran away as Mr Smith, and one king changed his mind overnight.",
+      "cz": "Jeden král smekl čepici, druhý utekl jako pan Smith a třetí změnil názor přes noc.",
+      "zh": "一个国王脱了帽，一个国王化名“史密斯先生”跑了，还有一个国王一夜之间改了主意。",
+      "de": "Ein König nahm die Mütze ab, einer floh als Mr. Smith, und einer änderte über Nacht seine Meinung."
+    },
+    "summary": {
+      "en": "At the end of January 1848 Alexis de Tocqueville stood up in the French parliament and warned his colleagues:\n\n[[quote:0]]\n\nThe majority answered with mocking cheers. A month later [[link:bread-and-a-constitution-1848]]Paris had put up its barricades[[/link]], and the king left the city in an ordinary cab. He travelled to England under the name of Mr Smith.\n\nIn Berlin the crowd had come to the palace on 18 March to hear the king promise reforms. Then two shots were fired from army muskets. Nobody was hit, but by evening there were barricades in the streets, and about three hundred people died. [[b]]The next day the dead were laid out in the palace courtyard, and the king had to come out and take off his cap to them.[[/b]]\n\nOn the same day Milan rose. In five days the city drove out the Austrian garrison and its commander, Marshal Radetzky, a Czech nobleman of eighty-one. In August he was back. Johann Strauss the Elder wrote a march for his victory, and people still clap along to it today.\n\nIn Pest a poet of twenty-five, Sándor Petőfi, went with his friends to a printing house on 15 March and had his poem printed without asking the censor. The Hungarians soon had a government of their own. The Slovaks, Croats, Serbs and Romanians who lived in Hungary asked for something similar. The Hungarians did not like that idea at all.\n\nThe Germans wanted to make one country out of several dozen. In May their elected deputies met in St Paul's Church in Frankfurt to write a constitution for it. First they had to agree on where Germany actually was. [[b]]Was Bohemia part of it? They thought so. What the Czechs thought was another matter.[[/b]]\n\nSome places managed without barricades. The king of the Netherlands had a new constitution written, and joked to the diplomats that he had turned from a conservative into a liberal in one night. In London the workers held a great meeting for the vote and then sent their petition to parliament in three cabs. In Ireland, [[link:bread-and-a-constitution-1848]]from which the young men of Prague had borrowed the name Repeal[[/link]], the rising ended in a siege of forty-seven policemen in a farmhouse. It is remembered as the battle of Widow McCormack's cabbage patch.\n\nThat February a thin pamphlet in German also came out in London. Its authors were Karl Marx and Friedrich Engels, it was called the Communist Manifesto, and at the time hardly anyone noticed it.\n\nThen things began to come apart. The well-off had their constitution, the workers still had no bread. In June the workers of Paris went back to the barricades, and this time it was the republic that fired on them. Thousands died. Nations that had cheered one another in March found that they wanted the same piece of land.\n\nThe rulers waited, and they still had their armies. The Prussian king was offered the crown of all Germany by the Frankfurt parliament and turned it down: he did not take crowns from the people. The Hungarians held out longest, until the Austrian emperor called in the Russian tsar. By the late summer of 1849 it was over almost everywhere. Tens of thousands were dead.\n\nNot everything went back. Denmark and the Netherlands kept their constitutions. In the Austrian empire the peasants never had to work for their lords for nothing again. [[b]]Most of the kings kept their beds. But now they knew what was underneath.[[/b]]",
+      "cz": "Koncem ledna 1848 vystoupil ve francouzském parlamentu Alexis de Tocqueville a varoval kolegy:\n\n[[quote:0]]\n\nVětšina odpověděla posměšným voláním. Za měsíc [[link:bread-and-a-constitution-1848]]stály v Paříži barikády[[/link]] a král odjížděl z města obyčejnou drožkou. Do Anglie cestoval jako pan Smith.\n\nV Berlíně se lidé 18. března sešli před zámkem, aby si poslechli, jak král slibuje reformy. Pak vyšly z vojenských pušek dva výstřely. Nikoho nezasáhly, ale večer stály v ulicích barikády a zahynulo asi tři sta lidí. [[b]]Druhý den mrtvé položili na zámecké nádvoří a král k nim musel vyjít a smeknout čepici.[[/b]]\n\nTýž den povstal Milán. Za pět dní vyhnal rakouskou posádku i s velitelem, maršálem Radeckým, českým šlechticem, kterému bylo jednaosmdesát. V srpnu byl zpátky. Johann Strauss starší složil k jeho vítězství pochod a lidé si k němu dodnes tleskají.\n\nV Pešti zašel 15. března pětadvacetiletý básník Sándor Petőfi s přáteli do tiskárny a dal vytisknout svou báseň, aniž se zeptal cenzora. Maďaři měli brzy vlastní vládu. Slováci, Chorvati, Srbové a Rumuni, kteří v Uhrách žili, chtěli něco podobného. To se Maďarům vůbec nelíbilo.\n\nNěmci chtěli z několika desítek států udělat jeden. V květnu se jejich zvolení poslanci sešli ve Frankfurtu v kostele svatého Pavla, aby mu napsali ústavu. Nejdřív se museli shodnout, kde vlastně Německo je. [[b]]Patří k němu Čechy? Podle nich ano. Co si o tom mysleli Češi, byla jiná věc.[[/b]]\n\nNěkde to šlo i bez barikád. Nizozemský král si nechal napsat novou ústavu a před diplomaty žertoval, že se za jedinou noc změnil z konzervativce v liberála. V Londýně uspořádali dělníci velké shromáždění za volební právo a petici pak poslali do parlamentu ve třech drožkách. V Irsku, [[link:bread-and-a-constitution-1848]]odkud si mladí Pražané půjčili jméno Repeal[[/link]], skončilo povstání obléháním sedmačtyřiceti policistů v jednom statku. Pamatuje se jako bitva na zelném záhonu vdovy McCormackové.\n\nV únoru vyšla v Londýně také tenká německá brožurka. Napsali ji Karl Marx a Friedrich Engels, jmenovala se Komunistický manifest a tehdy si jí skoro nikdo nevšiml.\n\nPak se to začalo rozpadat. Zámožní měli ústavu, dělníci pořád neměli chleba. V červnu se pařížští dělníci vrátili na barikády a tentokrát do nich střílela republika. Zahynuly tisíce lidí. A národy, které si v březnu navzájem provolávaly slávu, zjistily, že chtějí tentýž kus země.\n\nPanovníci čekali a armády jim zůstaly. Pruskému králi nabídl frankfurtský parlament korunu celého Německa a on ji odmítl: od lidu koruny nebral. Nejdéle vydrželi Maďaři, dokud si rakouský císař nezavolal na pomoc ruského cara. Koncem léta 1849 bylo skoro všude po všem. Zahynuly desítky tisíc lidí.\n\nVšechno se ale nevrátilo. Dánsku a Nizozemsku ústavy zůstaly. V rakouském císařství už sedláci nikdy nemuseli chodit na robotu. [[b]]Většina králů zůstala ve svých postelích. Teď ale věděli, co je pod nimi.[[/b]]",
+      "zh": "1848年1月底，托克维尔在法国议会里提醒同事们：\n\n[[quote:0]]\n\n多数议员起哄嘲笑他。一个月后，[[link:bread-and-a-constitution-1848]]巴黎筑起了街垒[[/link]]，国王坐着一辆普通的出租马车离开了巴黎。他逃往英国，路上化名“史密斯先生”。\n\n3月18日，柏林人聚在王宫前，听国王答应改革。这时，军队的枪响了两声。没有打中人，可到了晚上，街上已经全是街垒，死了三百人左右。[[b]]第二天，死者被抬进王宫的院子，国王只好走出来，向他们脱帽。[[/b]]\n\n同一天，米兰也起义了。五天之内，全城把奥地利驻军赶了出去，连同司令拉德茨基元帅，一位八十一岁的捷克贵族。8月，他又打了回来。老约翰·施特劳斯为他的胜利写了一首进行曲，直到今天，人们听到它还会跟着拍手。\n\n3月15日，在佩斯，二十五岁的诗人裴多菲带着朋友走进印刷厂，没问审查官，就把自己的诗印了出来。匈牙利人很快有了自己的政府。住在匈牙利的斯洛伐克人、克罗地亚人、塞尔维亚人和罗马尼亚人，也想要差不多的东西。匈牙利人听了很不高兴。\n\n德意志人想把几十个邦合成一个国家。5月，选出来的议员在法兰克福的圣保罗教堂开会，要给它写一部宪法。他们得先商量好，德国到底在哪里。[[b]]波希米亚算不算？他们觉得算。捷克人怎么想，是另一回事。[[/b]]\n\n有些地方没筑街垒，事情也办了。荷兰国王让人写了新宪法，还跟外交官开玩笑，说自己一夜之间从保守派变成了自由派。伦敦的工人为选举权开了一场大会，然后用三辆出租马车把请愿书送进了议会。[[link:bread-and-a-constitution-1848]]布拉格青年借过“Repeal”这个名字[[/link]]的爱尔兰，起义的结局是把四十七个警察围在一座农舍里，后来人们管它叫“麦科马克寡妇的白菜地之战”。\n\n这年2月，伦敦还印了一本薄薄的德语小册子，作者是马克思和恩格斯，叫《共产党宣言》。当时几乎没有人注意到它。\n\n后来，事情开始散架了。有钱人拿到了宪法，工人还是没有面包。6月，巴黎的工人又上了街垒，这回向他们开枪的是共和国，死了几千人。3月里还互相欢呼的各个民族，也发现彼此想要的是同一块地。\n\n君主们在等，军队还在他们手里。法兰克福的议会把全德国的皇冠献给普鲁士国王，他不要：老百姓给的皇冠，他不收。匈牙利人撑得最久，直到奥地利皇帝请来了俄国沙皇。到1849年夏末，几乎各地都结束了，死了好几万人。\n\n不过，有些东西回不去了。丹麦和荷兰留住了宪法。在奥地利帝国，农民再也不用给领主白干活。[[b]]国王们大多还睡在原来的床上，只是现在他们知道，床底下是什么了。[[/b]]",
+      "de": "Ende Januar 1848 stand Alexis de Tocqueville im französischen Parlament auf und warnte seine Kollegen:\n\n[[quote:0]]\n\nDie Mehrheit antwortete mit spöttischen Zurufen. Einen Monat später [[link:bread-and-a-constitution-1848]]standen in Paris die Barrikaden[[/link]], und der König verließ die Stadt in einer gewöhnlichen Droschke. Nach England reiste er als Mr. Smith.\n\nIn Berlin waren die Menschen am 18. März vor das Schloss gekommen, um zu hören, wie der König Reformen versprach. Da fielen zwei Schüsse aus Militärgewehren. Getroffen wurde niemand, aber am Abend standen überall Barrikaden, und etwa dreihundert Menschen starben. [[b]]Am nächsten Tag legte man die Toten in den Schlosshof, und der König musste herauskommen und vor ihnen die Mütze abnehmen.[[/b]]\n\nAm selben Tag erhob sich Mailand. In fünf Tagen vertrieb die Stadt die österreichische Garnison samt ihrem Befehlshaber, Marschall Radetzky, einem böhmischen Adligen von einundachtzig Jahren. Im August war er wieder da. Johann Strauss (Vater) schrieb zu seinem Sieg einen Marsch, und bis heute klatschen die Leute dazu.\n\nIn Pest ging der fünfundzwanzigjährige Dichter Sándor Petőfi am 15. März mit Freunden in eine Druckerei und ließ sein Gedicht drucken, ohne den Zensor zu fragen. Bald hatten die Ungarn eine eigene Regierung. Die Slowaken, Kroaten, Serben und Rumänen, die in Ungarn lebten, wollten etwas Ähnliches. Das gefiel den Ungarn gar nicht.\n\nDie Deutschen wollten aus mehreren Dutzend Staaten einen einzigen machen. Im Mai kamen ihre gewählten Abgeordneten in der Frankfurter Paulskirche zusammen, um ihm eine Verfassung zu schreiben. Zuerst mussten sie sich einigen, wo Deutschland überhaupt lag. [[b]]Gehörte Böhmen dazu? Sie meinten, ja. Was die Tschechen davon hielten, war eine andere Sache.[[/b]]\n\nMancherorts ging es auch ohne Barrikaden. Der König der Niederlande ließ eine neue Verfassung schreiben und scherzte vor den Diplomaten, er sei in einer einzigen Nacht vom Konservativen zum Liberalen geworden. In London hielten die Arbeiter eine große Versammlung für das Wahlrecht ab und schickten ihre Petition dann in drei Droschken ins Parlament. In Irland, [[link:bread-and-a-constitution-1848]]von dem sich die jungen Prager den Namen Repeal geborgt hatten[[/link]], endete der Aufstand mit der Belagerung von siebenundvierzig Polizisten in einem Bauernhaus. Man kennt ihn als die Schlacht im Kohlgarten der Witwe McCormack.\n\nIm Februar erschien in London auch ein dünnes Heft auf Deutsch. Die Verfasser hießen Karl Marx und Friedrich Engels, der Titel lautete „Manifest der Kommunistischen Partei“, und damals bemerkte es kaum jemand.\n\nDann begann es auseinanderzufallen. Die Wohlhabenden hatten ihre Verfassung, die Arbeiter noch immer kein Brot. Im Juni gingen die Pariser Arbeiter wieder auf die Barrikaden, und diesmal schoss die Republik auf sie. Tausende starben. Und Völker, die einander im März zugejubelt hatten, merkten, dass sie dasselbe Stück Land wollten.\n\nDie Herrscher warteten, und ihre Armeen hatten sie noch. Dem preußischen König bot das Frankfurter Parlament die Krone ganz Deutschlands an, und er lehnte ab: Vom Volk nahm er keine Kronen. Am längsten hielten die Ungarn durch, bis der österreichische Kaiser den russischen Zaren zu Hilfe rief. Im Spätsommer 1849 war es fast überall vorbei. Zehntausende waren tot.\n\nAlles kehrte aber nicht zurück. Dänemark und die Niederlande behielten ihre Verfassungen. Im Kaisertum Österreich mussten die Bauern nie wieder umsonst für ihre Herren arbeiten. [[b]]Die meisten Könige behielten ihre Betten. Nur wussten sie jetzt, was darunter lag.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I believe that we are at this very moment falling asleep on a volcano.",
+          "cz": "Věřím, že právě v této chvíli usínáme na sopce.",
+          "zh": "我相信，就在此刻，我们正在一座火山上睡过去。",
+          "de": "Ich glaube, dass wir in eben diesem Augenblick auf einem Vulkan einschlafen."
+        },
+        "attribution": {
+          "en": "Alexis de Tocqueville, speech in the French Chamber of Deputies, 27 January 1848",
+          "cz": "Alexis de Tocqueville, projev ve francouzské poslanecké sněmovně, 27. ledna 1848",
+          "zh": "托克维尔，在法国众议院的演说，1848年1月27日",
+          "de": "Alexis de Tocqueville, Rede in der französischen Abgeordnetenkammer, 27. Januar 1848"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "images": [],
+    "imageCaptions": [],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Revolutions_of_1848",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848–1849",
+          "description": {
+            "en": "Map of the revolutions of 1848 (Wikimedia Commons)",
+            "cz": "Mapa revolucí roku 1848 (Wikimedia Commons, anglicky)",
+            "zh": "1848年欧洲革命地图（维基共享资源，英语）",
+            "de": "Karte der Revolutionen von 1848 (Wikimedia Commons, englisch)"
+          },
+          "url": "https://commons.wikimedia.org/wiki/File:Revolutions_of_1848_in_Europe_(pasopt_eng).svg"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "Europe Ablaze: the revolutions of 1848 (Epic History, YouTube)",
+            "cz": "Evropa v plamenech: revoluce roku 1848 (Epic History, YouTube, anglicky)",
+            "zh": "《燃烧的欧洲：1848年革命》（Epic History，YouTube，英语）",
+            "de": "Europa in Flammen: die Revolutionen von 1848 (Epic History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=dPUVlVmwHc0"
+        }
+      ]
+    }
+  },
+  // Sources: Palacký's letter in the German print of 1848 (Wienbibliothek, Eine Stimme über Oesterreichs Anschluß an Deutschland) and the Czech text of 1848 (Wikisource); Toulky českou minulostí 785-787 (Czech Radio: theatre, umbrellas and rolls, second petition, cockades, elections, three Czech votes on 24 May); ZČU thesis (first deputation, 19-27 March)
+  {
+    "slug": "thank-you-but-i-am-not-a-german-1848",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1848.28,
+    "year": {
+      "en": "March–May 1848",
+      "cz": "březen–květen 1848",
+      "zh": "1848年3月至5月",
+      "de": "März–Mai 1848"
+    },
+    "title": {
+      "en": "Thank You, but I Am Not a German",
+      "cz": "Děkuji za pozvání, nejsem Němec",
+      "zh": "谢谢邀请，我不是德意志人",
+      "de": "Danke für die Einladung, ich bin kein Deutscher"
+    },
+    "hookLine": {
+      "en": "Frankfurt invited a Prague historian to help build Germany. He declined very politely, and in German.",
+      "cz": "Frankfurt pozval pražského historika, aby pomohl stavět Německo. Velmi zdvořile odmítl, a to německy.",
+      "zh": "法兰克福请一位布拉格的历史学家去帮忙建设德国。他非常客气地谢绝了，用的是德语。",
+      "de": "Frankfurt lud einen Prager Historiker ein, beim Bau Deutschlands zu helfen. Er lehnte sehr höflich ab, und zwar auf Deutsch."
+    },
+    "summary": {
+      "en": "On the evening of 15 March 1848 a play was being performed at the Estates Theatre. Shortly after eight the governor stepped into his box, took no notice of the actors, and read out a telegram that had just come from Vienna: the emperor had promised all his peoples a constitution. [[b]]The play was never finished.[[/b]]\n\nPrague was beside itself with joy. Everything from umbrellas to bread rolls was now called constitutional. [[link:revolution-at-the-baths-1848]]The committee elected at the baths[[/link]] took its petition to Vienna. The emperor was kind, his answer was vague. The delegates came home by train, and people cheered them at almost every station. Prague lit up its windows. [[b]]Only the men on the train knew how little they were bringing.[[/b]]\n\nIn April they went again, this time without any fuss. Vienna was in such confusion that the Czechs could more or less write the emperor's answer themselves. It was issued on 8 April: Czech and German were to be equal, and Bohemia was to elect an assembly of its own. Whether Moravia and Silesia would join it was left for later.\n\nJust then a letter from Frankfurt reached the historian František Palacký. The people there were busy [[link:what-happened-in-europe-1848]]making one country out of the German states[[/link]], and they invited him, as a German patriot, to help prepare its parliament. To them this was only natural. Bohemia had belonged to [[link:the-empire-is-gone-1806]]the Holy Roman Empire[[/link]] for centuries, and after that to the German Confederation.\n\nPalacký answered on 11 April. First he thanked them. People were always calling him an enemy of the Germans, and here was proof that he was not. Then he explained why he could not come:\n\n[[quote:0]]\n\n[[b]]He wrote the letter in German.[[/b]]\n\nThen the historian gave them some history. It was the kings who had been tied to the German Empire, never the people. If anyone doubted it, he offered to prove it in due course.\n\nHe had a second reason. In the east lay Russia, already enormous and still growing. None of the small nations along the Danube could stand up to it alone, only all of them together. And a country that held them together existed already:\n\n[[quote:1]]\n\nHe did not mean Metternich's Austria. He meant one in which every nation had the same rights, for nature, he wrote, knows neither ruling nations nor serving ones. At the end he had a suggestion. Rather than Austria joining Germany, it would make far more sense for Germany to join Austria.\n\nKarel Havlíček printed the letter in his brand-new National News. The Germans of Bohemia were furious. A few weeks earlier people had worn red-and-white and black-red-and-gold cockades side by side, and nobody had minded. [[b]]Now a cockade told you whom to quarrel with.[[/b]]\n\nIn May Bohemia was to elect its deputies for Frankfurt. Of sixty-eight districts, only about twenty managed it. In Prague, by the afternoon of election day, the number of Czechs who had voted was [[b]]three.[[/b]]",
+      "cz": "Večer 15. března 1848 se ve Stavovském divadle hrálo. Krátce po osmé vstoupil do své lóže nejvyšší purkrabí, na herce nedbal a přečetl telegram, který právě přišel z Vídně: císař slíbil všem svým národům konstituci. [[b]]Hra se už nedohrála.[[/b]]\n\nPraha byla radostí bez sebe. Všechno od deštníků po rohlíky bylo teď konstituční. [[link:revolution-at-the-baths-1848]]Výbor zvolený v lázních[[/link]] odvezl petici do Vídně. Císař byl vlídný, jeho odpověď neurčitá. Poslové se vraceli vlakem a skoro na každé zastávce jim lidé provolávali slávu. Praha rozsvítila okna. [[b]]Jen ti ve vlaku věděli, jak málo vezou.[[/b]]\n\nV dubnu jeli znovu, tentokrát bez parády. Ve Vídni vládl takový zmatek, že si Češi císařovu odpověď mohli skoro napsat sami. Vyšla 8. dubna: čeština a němčina si mají být rovny a Čechy si zvolí vlastní sněm. Jestli se k nim připojí Morava a Slezsko, to se nechalo na později.\n\nPrávě tehdy došel historikovi Františku Palackému dopis z Frankfurtu. Tam zrovna [[link:what-happened-in-europe-1848]]skládali z německých států jednu zemi[[/link]] a pozvali ho jako německého vlastence, aby pomohl připravit její parlament. Připadalo jim to přirozené. Čechy patřily po staletí ke [[link:the-empire-is-gone-1806]]Svaté říši římské[[/link]] a potom k Německému spolku.\n\nPalacký odpověděl 11. dubna. Nejdřív poděkoval. Pořád o něm někdo říkal, že je nepřítel Němců, a tady měl důkaz, že není. Pak vysvětlil, proč nemůže přijet:\n\n[[quote:0]]\n\n[[b]]Dopis napsal německy.[[/b]]\n\nPotom historik připojil trochu dějin. S německou říší byli spojeni králové, nikdy ne národ. Kdyby o tom někdo pochyboval, nabídl se, že to časem dokáže.\n\nMěl i druhý důvod. Na východě leželo Rusko, už tak obrovské, a pořád rostlo. Žádný z malých národů u Dunaje by se mu sám neubránil, jen všechny dohromady. A stát, který je drží pohromadě, už existoval:\n\n[[quote:1]]\n\nNemyslel tím Metternichovo Rakousko. Chtěl takové, kde mají všechny národy stejná práva, protože příroda, psal, nezná národy panující ani služebné. Na konec přidal návrh. Místo aby se Rakousko připojilo k Německu, mnohem větší smysl by mělo, kdyby se Německo připojilo k Rakousku.\n\nKarel Havlíček dopis otiskl ve svých zbrusu nových Národních novinách. Čeští Němci zuřili. Ještě před pár týdny lidé nosili vedle sebe kokardy červenobílé i černo-červeno-zlaté a nikomu to nevadilo. [[b]]Teď se podle kokardy poznalo, s kým se hádat.[[/b]]\n\nV květnu měly Čechy zvolit poslance do Frankfurtu. Z šedesáti osmi okresů se to podařilo asi ve dvaceti. V Praze do odpoledne volebního dne hlasovali z Čechů celkem [[b]]tři.[[/b]]",
+      "zh": "1848年3月15日晚上，庄园剧院里正在演戏。八点刚过，总督走进包厢，也不管台上的演员，当场念了一封刚从维也纳发来的电报：皇帝答应给他所有的民族一部宪法。[[b]]那场戏没有演完。[[/b]]\n\n布拉格高兴坏了。从雨伞到小面包，什么都叫“宪法牌”。[[link:revolution-at-the-baths-1848]]浴场里选出来的委员会[[/link]]把请愿书送去了维也纳。皇帝很和气，答复很含糊。代表们坐火车回来，几乎每一站都有人欢呼，布拉格家家点起了灯。[[b]]只有车上的人知道，他们没带回多少东西。[[/b]]\n\n4月，他们又去了一趟，这回没有声张。维也纳乱成一团，皇帝的答复，捷克人差不多可以自己写。4月8日，答复发了下来：捷克语和德语地位平等，波希米亚可以选出自己的议会。摩拉维亚和西里西亚要不要加进来，以后再说。\n\n就在这时，历史学家帕拉茨基收到了一封法兰克福来的信。那边的人正忙着[[link:what-happened-in-europe-1848]]把德意志各邦合成一个国家[[/link]]，请他这位“德意志爱国者”去帮忙筹备议会。在他们看来，这再自然不过：波希米亚几百年来都属于[[link:the-empire-is-gone-1806]]神圣罗马帝国[[/link]]，后来又属于德意志邦联。\n\n4月11日，帕拉茨基回了信。他先道谢：老有人说他是德意志人的敌人，现在有了这封信，可以证明他不是。然后他解释为什么不能去：\n\n[[quote:0]]\n\n[[b]]这封信，他是用德语写的。[[/b]]\n\n接着，历史学家讲起了历史：和德意志帝国有关系的，一直是国王，从来不是人民。谁要是不信，他愿意找时间证明给他看。\n\n他还有第二个理由。东边是俄国，已经大得吓人，还在不停地长。多瑙河边的小民族，哪一个都没法单独顶住它，只有合在一起才行。而把它们合在一起的国家，已经有了：\n\n[[quote:1]]\n\n他说的不是梅特涅的奥地利，而是一个各民族权利平等的奥地利。他写道，自然界里没有天生统治人的民族，也没有天生伺候人的民族。信的最后，他还提了个建议：与其让奥地利并入德国，不如让德国加入奥地利，这要合理得多。\n\n哈夫利切克把信登在了他新办的《民族报》上。波希米亚的德意志人气坏了。几个星期前，有人戴红白两色的徽章，有人戴黑红金三色的，谁也不介意。[[b]]现在，看看徽章，就知道该跟谁吵架。[[/b]]\n\n5月，波希米亚要选出去法兰克福的议员。六十八个选区，只有二十个左右选成了。在布拉格，到投票那天下午，投了票的捷克人一共有[[b]]三个。[[/b]]",
+      "de": "Am Abend des 15. März 1848 wurde im Ständetheater gespielt. Kurz nach acht trat der Statthalter in seine Loge, kümmerte sich nicht um die Schauspieler und las ein Telegramm vor, das eben aus Wien gekommen war: Der Kaiser hatte allen seinen Völkern eine Verfassung versprochen. [[b]]Das Stück wurde nicht zu Ende gespielt.[[/b]]\n\nPrag war außer sich vor Freude. Vom Regenschirm bis zum Hörnchen hieß jetzt alles „konstitutionell“. [[link:revolution-at-the-baths-1848]]Der im Bad gewählte Ausschuss[[/link]] brachte die Petition nach Wien. Der Kaiser war freundlich, seine Antwort unbestimmt. Die Gesandten fuhren mit dem Zug zurück, und fast an jeder Station jubelte man ihnen zu. Prag stellte Lichter in die Fenster. [[b]]Nur die Männer im Zug wussten, wie wenig sie mitbrachten.[[/b]]\n\nIm April fuhren sie noch einmal, diesmal ohne Aufsehen. In Wien herrschte ein solches Durcheinander, dass die Tschechen die Antwort des Kaisers fast selbst schreiben konnten. Sie erschien am 8. April: Tschechisch und Deutsch sollten gleichberechtigt sein, und Böhmen sollte einen eigenen Landtag wählen. Ob Mähren und Schlesien dazukommen, ließ man für später.\n\nGerade da bekam der Historiker František Palacký einen Brief aus Frankfurt. Dort war man dabei, [[link:what-happened-in-europe-1848]]aus den deutschen Staaten ein Land zu machen[[/link]], und lud ihn als deutschen Patrioten ein, dessen Parlament mit vorzubereiten. Das schien ganz natürlich. Böhmen hatte jahrhundertelang zum [[link:the-empire-is-gone-1806]]Heiligen Römischen Reich[[/link]] gehört und danach zum Deutschen Bund.\n\nPalacký antwortete am 11. April. Zuerst bedankte er sich. Immer wieder nannte man ihn einen Feind der Deutschen, und hier hatte er den Beweis, dass er keiner war. Dann erklärte er, warum er nicht kommen könne:\n\n[[quote:0]]\n\n[[b]]Den Brief schrieb er auf Deutsch.[[/b]]\n\nDann lieferte der Historiker etwas Geschichte. Mit dem deutschen Reich verbunden waren immer nur die Könige gewesen, nie das Volk. Wer daran zweifle, dem wolle er es zu gegebener Zeit beweisen.\n\nEr hatte noch einen zweiten Grund. Im Osten lag Russland, schon jetzt riesig, und es wuchs weiter. Keines der kleinen Völker an der Donau konnte ihm allein standhalten, nur alle zusammen. Und ein Staat, der sie zusammenhielt, war schon da:\n\n[[quote:1]]\n\nEr meinte nicht Metternichs Österreich. Er wollte eines, in dem alle Völker die gleichen Rechte haben, denn die Natur, schrieb er, kenne weder herrschende noch dienende Völker. Zum Schluss machte er einen Vorschlag. Statt dass Österreich sich Deutschland anschließe, sei es viel vernünftiger, wenn Deutschland sich Österreich anschließe.\n\nKarel Havlíček druckte den Brief in seiner nagelneuen Nationalzeitung ab. Die Deutschen in Böhmen waren empört. Noch vor wenigen Wochen hatte man rot-weiße und schwarz-rot-goldene Kokarden nebeneinander getragen, und niemand hatte sich daran gestört. [[b]]Jetzt sah man an der Kokarde, mit wem man streiten musste.[[/b]]\n\nIm Mai sollte Böhmen seine Abgeordneten für Frankfurt wählen. Von achtundsechzig Bezirken gelang es nur in etwa zwanzig. In Prag hatten bis zum Nachmittag des Wahltags an Tschechen insgesamt abgestimmt: [[b]]drei.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I am not a German, at least I do not feel myself to be one … I am a Czech of Slavic descent, and with the little I own and the little I can do, I have devoted myself entirely and for ever to the service of my nation.",
+          "cz": "Já nejsem Němec, aspoň se jím býti necítím … Jsem Čech rodu slovanského, i se vším tím nemnohým, co mám i co mohu, oddal jsem se zcela i navždy ve službu svému národu.",
+          "zh": "我不是德意志人，至少我不觉得自己是……我是一个斯拉夫血统的捷克人。我拥有的不多，能做的也不多，但我已经把这一切，完完全全、永永远远地献给了我的民族。",
+          "de": "Ich bin kein Deutscher, fühle mich wenigstens nicht als solcher … Ich bin ein Böhme slawischen Stammes, und habe mit all dem Wenigen, was ich besitze und was ich kann, mich dem Dienste meines Volkes ganz und für immer gewidmet."
+        },
+        "attribution": {
+          "en": "František Palacký, letter to Frankfurt, 11 April 1848",
+          "cz": "František Palacký, Psaní do Frankfurtu, 11. dubna 1848",
+          "zh": "弗朗蒂谢克·帕拉茨基，致法兰克福的信，1848年4月11日",
+          "de": "František Palacký, Brief nach Frankfurt, 11. April 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "Truly, if the Austrian Empire had not already existed for ages, we would have to hurry, in the interest of Europe and of humanity itself, to create it.",
+          "cz": "Zajisté, kdyby státu rakouského nebylo již od dávna, musili bychom v interesu Evropy, ba humanity samé přičiniti se co nejdříve, aby se utvořil.",
+          "zh": "真的，要是奥地利帝国不是早就存在了，那么为了欧洲，甚至为了人类，我们也得赶紧把它造出来。",
+          "de": "Wahrlich, existierte der österreichische Kaiserstaat nicht schon längst, man müsste im Interesse Europas, im Interesse der Humanität selbst sich beeilen, ihn zu schaffen."
+        },
+        "attribution": {
+          "en": "The same letter",
+          "cz": "Tamtéž",
+          "zh": "同一封信",
+          "de": "Aus demselben Brief"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Here the governor interrupted the play to announce the constitution",
+          "cz": "Tady nejvyšší purkrabí přerušil představení a oznámil konstituci",
+          "zh": "总督就是在这里打断演出，宣布了宪法的消息",
+          "de": "Hier unterbrach der Statthalter die Vorstellung und verkündete die Verfassung"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The delegates left for Vienna from this station and came back to it",
+          "cz": "Odsud delegace odjížděla do Vídně a sem se vracela",
+          "zh": "代表们从这里坐火车去维也纳，也回到这里",
+          "de": "Von hier fuhren die Gesandten nach Wien, und hierher kehrten sie zurück"
+        }
+      },
+      {
+        "slug": "pomnik-frantiska-palackeho",
+        "relation": {
+          "en": "The monument to the man who wrote the letter",
+          "cz": "Pomník muže, který dopis napsal",
+          "zh": "写信的人，纪念碑就在这里",
+          "de": "Das Denkmal für den Mann, der den Brief schrieb"
+        }
+      },
+      {
+        "slug": "zamek-lobkovice",
+        "relation": {
+          "en": "Palacký loved to withdraw to this chateau",
+          "cz": "Sem se Palacký rád uchyloval",
+          "zh": "帕拉茨基很喜欢来这座城堡躲清静",
+          "de": "In dieses Schloss zog sich Palacký gern zurück"
+        }
+      },
+      {
+        "slug": "havlickovo-namesti",
+        "relation": {
+          "en": "Named after Karel Havlíček, who printed the letter in his newspaper",
+          "cz": "Nese jméno Karla Havlíčka, který dopis otiskl ve svých novinách",
+          "zh": "以哈夫利切克命名，是他把信登在了报纸上",
+          "de": "Benannt nach Karel Havlíček, der den Brief in seiner Zeitung druckte"
+        }
+      }
+    ],
+    "images": [
+      "/history/thank-you-but-i-am-not-a-german-1848.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "“I am not a German”: Palacký writes to Frankfurt, April 1848. Across the street hang the German black, red and gold and the Bohemian lion.",
+        "cz": "„Nejsem Němec“: Palacký píše do Frankfurtu, duben 1848. Naproti visí německá černo-červeno-zlatá a český lev.",
+        "zh": "“我不是德意志人”：1848年4月，帕拉茨基给法兰克福写信。街对面，一边挂着德意志的黑红金旗，一边挂着波希米亚的狮子旗。",
+        "de": "„Ich bin kein Deutscher“: Palacký schreibt nach Frankfurt, April 1848. Gegenüber hängen das deutsche Schwarz-Rot-Gold und der böhmische Löwe."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Psan%C3%AD_do_Frankfurtu",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "The full text of the letter (Wikisource, in Czech)",
+            "cz": "Úplné znění dopisu (Wikizdroje)",
+            "zh": "信的全文（维基文库，捷克语）",
+            "de": "Der vollständige Brief (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Psan%C3%AD_ze_dne_11._dubna_1848_do_Frankfurtu"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "Palacký throws down the gauntlet, and speaks German at home (Aktuálně, YouTube, in Czech)",
+            "cz": "Palacký hodil Němcům rukavici, doma přitom mluvil německy (Aktuálně, YouTube)",
+            "zh": "帕拉茨基向德意志人下了战书，在家却说德语（Aktuálně，YouTube，捷克语）",
+            "de": "Palacký wirft den Deutschen den Handschuh hin und spricht zu Hause Deutsch (Aktuálně, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=wGRVsn05rrQ"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "“I am a Czech of Slavic descent” (Czech Radio, in Czech)",
+            "cz": "Toulky českou minulostí: Jsem Čech rodu slovanského (Český rozhlas)",
+            "zh": "“我是一个斯拉夫血统的捷克人”（捷克广播，捷克语）",
+            "de": "„Ich bin ein Böhme slawischen Stammes“ (Tschechischer Rundfunk, tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/786-schuzka-jsem-cech-rodu-slovanskeho-7941009"
+        }
+      ]
+    }
+  },
+  // Sources: Orton, Palacky at the Slav Congress (EEQ 15/1, Wikisource) and Slavic Review 1974 (German-language myth); Czech Radio Toulky 787, 788 (ball, cannon, count); Holec in HSCE 2025/1 (Stur plaque); Bakunin, Confession (1851).
+  {
+    "slug": "they-say-it-was-in-german-1848",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1848.42,
+    "year": {
+      "en": "June 1848",
+      "cz": "červen 1848",
+      "zh": "1848年6月",
+      "de": "Juni 1848"
+    },
+    "title": {
+      "en": "The Slavs Hold a Congress Too",
+      "cz": "Slované mají taky svůj sjezd",
+      "zh": "斯拉夫人也开了个会",
+      "de": "Auch die Slawen halten einen Kongress ab"
+    },
+    "hookLine": {
+      "en": "The Slavs of Austria met in Prague. The newspapers said they could not understand one another. The trouble was that they could.",
+      "cz": "Rakouští Slované se sešli v Praze. Noviny psaly, že si nerozumějí. Potíž byla v tom, že si rozuměli.",
+      "zh": "奥地利的斯拉夫人来布拉格开大会。报纸说，他们互相听不懂。麻烦的是，他们听懂了。",
+      "de": "Die Slawen Österreichs trafen sich in Prag. Die Zeitungen schrieben, sie verstünden einander nicht. Das Problem war, dass sie es taten."
+    },
+    "summary": {
+      "en": "The Germans had their parliament in Frankfurt. [[link:thank-you-but-i-am-not-a-german-1848]]Palacký had turned down their invitation[[/link]], so the Czechs of Prague held a gathering of their own. All the Slavs of Austria were invited to Prague at the end of May, to talk over what to do next.\n\nThe invitation gave Vienna a fright. Palacký quickly wrote a statement: we are loyal to the emperor and mean nothing else by it. To reassure everyone further, the organising committee had a count for its chairman. [[b]]Just before the opening, the count fell ill.[[/b]]\n\nMore than three hundred others did come: Czechs, Slovaks, Poles, Ukrainians, Croats, Serbs and Slovenes. The congress sorted them into three sections. Two men from Russia turned up as well, but there was no section for Russians, so they sat with the Poles and Ukrainians. One of them was the revolutionary Bakunin. [[b]]Nobody had sent him. He had sent himself.[[/b]]\n\nOn 2 June they set out from the Czech Museum, crossed Old Town Square and walked all the way to Žofín, an island in the Vltava. Palacký, elected president, told them that what their fathers had never dared to dream of now stood before their eyes.\n\nThe German newspapers soon had a lovely story. The Slavs, they wrote, could not understand one another and had to hold their congress in German. Even Palacký's opening speech had been given in German.\n\n[[b]]It was not true.[[/b]] Everyone spoke his own language, and now and then an interpreter was needed, but the languages were all Slavic. Sadly, the joke has lived much longer than the congress. More than a hundred years later, a historian was still writing a paper to put it right.\n\nThe real trouble was that they did understand one another. The Poles wanted back [[link:where-did-poland-go-1772]]the country that three neighbours had shared out[[/link]]. The Ukrainians did not want to be ruled by Poles again. The Czechs wanted to save Austria first. At this point a young Slovak, Ľudovít Štúr, had heard enough:\n\n[[quote:0]]\n\nBakunin, too, advised the Czechs not to trust Vienna very far. Three years later, in a Russian prison cell, he recalled what he had told them:\n\n[[quote:1]]\n\nThe congress chose Austria all the same, but an Austria in which all nations were equal. Palacký drew up a Manifesto to the Nations of Europe: the Slavs wished to conquer nobody and rule nobody, and asked only for freedom for everyone and equality among nations. It ended by proposing a congress of all the nations of Europe, and soon, before the royal courts could set the nations on to destroy one another.\n\n[[b]]It was the only document the congress ever approved.[[/b]]\n\nOn the evening of 10 June there was a ball for the delegates at Žofín. Prince Windischgrätz, who commanded the troops in Bohemia, came too.\n\n[[b]]Before he set out, he had received a letter with no signature.[[/b]]",
+      "cz": "Němci měli svůj parlament ve Frankfurtu. [[link:thank-you-but-i-am-not-a-german-1848]]Palacký jejich pozvání odmítl[[/link]], a tak pražští Češi uspořádali setkání vlastní. Na konec května pozvali do Prahy všechny rakouské Slovany, aby se poradili, co dál.\n\nPozvánka Vídeň vyděsila. Palacký rychle napsal prohlášení: jsme věrni císaři a nic jiného tím nemyslíme. Pro větší klid měl přípravný výbor v čele hraběte. [[b]]Těsně před zahájením hrabě onemocněl.[[/b]]\n\nJiných přijelo přes tři sta: Češi, Slováci, Poláci, Ukrajinci, Chorvati, Srbové a Slovinci. Sjezd je rozdělil do tří sekcí. Dorazili i dva muži z Ruska, jenže pro Rusy žádná sekce nebyla, a tak si sedli k Polákům a Ukrajincům. Jedním z nich byl revolucionář Bakunin. [[b]]Nikdo ho nevyslal. Vyslal se sám.[[/b]]\n\n2. června vyšli od Českého muzea, prošli Staroměstským náměstím a došli až na Žofín, ostrov ve Vltavě. Palacký, zvolený předsedou, jim řekl, že to, čeho se jejich otcové nikdy nenadáli, mají dnes před očima.\n\nNěmecké noviny měly brzy krásnou zprávu. Slované si prý navzájem nerozumějí, a tak musejí jednat německy. Německy prý pronesl i Palacký svou zahajovací řeč.\n\n[[b]]Nebyla to pravda.[[/b]] Každý mluvil svým jazykem a občas bylo třeba tlumočníka, ale všechny ty jazyky byly slovanské. Ten vtip bohužel přežil sjezd o hodně let. Ještě po víc než sto letech psal jeden historik odborný článek, aby ho vyvrátil.\n\nSkutečná potíž byla v tom, že si rozuměli. Poláci chtěli zpátky [[link:where-did-poland-go-1772]]zemi, kterou si rozebrali tři sousedé[[/link]]. Ukrajinci už nechtěli být pod Poláky. Češi chtěli nejdřív zachránit Rakousko. V tu chvíli došla mladému Slovákovi Ľudovítu Štúrovi trpělivost:\n\n[[quote:0]]\n\nTaké Bakunin Čechům radil, aby Vídni moc nevěřili. O tři roky později, v ruské vězeňské cele, vzpomínal, co jim tehdy řekl:\n\n[[quote:1]]\n\nSjezd si přesto vybral Rakousko, ale takové, kde si budou všechny národy rovny. Palacký sepsal Manifest k národům evropským: Slované nechtějí nikoho dobývat ani nikomu vládnout, žádají jen svobodu pro každého a rovnost mezi národy. Nakonec navrhli sjezd všech evropských národů, a to brzy, dřív než panovnické dvory poštvou národy, aby se navzájem zničily.\n\n[[b]]Byl to jediný dokument, který sjezd schválil.[[/b]]\n\n10. června večer se na Žofíně konal pro delegáty ples. Přišel i kníže Windischgrätz, velitel vojska v Čechách.\n\n[[b]]Než se tam vypravil, dostal dopis bez podpisu.[[/b]]",
+      "zh": "德意志人在法兰克福开议会。[[link:thank-you-but-i-am-not-a-german-1848]]帕拉茨基谢绝了他们的邀请[[/link]]，布拉格的捷克人干脆自己办了一场：请奥地利所有的斯拉夫人5月底到布拉格来，一起商量往后怎么办。\n\n请柬把维也纳吓了一跳。帕拉茨基赶紧写了份声明：我们忠于皇帝，绝没有别的意思。筹备委员会还请了一位伯爵当主席，好让大家放心。[[b]]开幕前，伯爵病了。[[/b]]\n\n人倒是来了三百多：捷克人、斯洛伐克人、波兰人、乌克兰人、克罗地亚人、塞尔维亚人、斯洛文尼亚人。大会把他们分成三组。俄国也来了两个人，可是没有俄国人的组，只好坐到波兰人和乌克兰人那边。其中一个是革命家巴枯宁。[[b]]没有人派他来，他自己派的自己。[[/b]]\n\n6月2日，大家从捷克博物馆出发，穿过老城广场，一路走到伏尔塔瓦河的若菲因岛上。帕拉茨基当选主席，在台上说：我们的父辈想都不敢想的事，今天就在眼前。\n\n德语报纸很快有了一条好新闻：斯拉夫人互相听不懂，开会只好讲德语，连帕拉茨基的开幕词都是用德语念的。\n\n[[b]]这是假的。[[/b]]会上各人说各人的话，有时候要请翻译，但说的都是斯拉夫语言。可惜这个笑话比大会长寿得多。一百多年以后，还有历史学家专门写论文辟谣。\n\n真正的麻烦，是互相听懂了。波兰人想要回[[link:where-did-poland-go-1772]]被三家分掉的国家[[/link]]，乌克兰人不想再归波兰人管，捷克人想先保住奥地利。听到这里，年轻的斯洛伐克人什图尔不干了：\n\n[[quote:0]]\n\n巴枯宁也劝捷克人，别太相信维也纳。三年后，他在俄国的牢房里回忆了自己当时说的话：\n\n[[quote:1]]\n\n大会还是选了奥地利，但要一个各民族平等的奥地利。帕拉茨基执笔，写了一份《告欧洲各民族书》：斯拉夫人不想征服谁，也不想统治谁，只要人人自由，民族平等。最后，他们提议召开一次全欧洲的民族大会，而且要快，趁各国宫廷还没有挑动各民族互相毁灭。\n\n[[b]]这是大会通过的唯一一份文件。[[/b]]\n\n6月10日晚上，若菲因宫为代表们办了一场舞会。波希米亚的驻军司令温迪施格雷茨公爵也来了。\n\n[[b]]来之前，他收到了一封没有署名的信。[[/b]]",
+      "de": "Die Deutschen hatten ihr Parlament in Frankfurt. [[link:thank-you-but-i-am-not-a-german-1848]]Palacký hatte ihre Einladung abgelehnt[[/link]], und so veranstalteten die Prager Tschechen ein eigenes Treffen. Für Ende Mai luden sie alle Slawen Österreichs nach Prag, um zu beraten, wie es weitergehen sollte.\n\nDie Einladung erschreckte Wien. Palacký schrieb schnell eine Erklärung: Wir sind dem Kaiser treu und meinen damit nichts anderes. Zur weiteren Beruhigung stand ein Graf an der Spitze des Vorbereitungsausschusses. [[b]]Kurz vor der Eröffnung wurde der Graf krank.[[/b]]\n\nDafür kamen über dreihundert andere: Tschechen, Slowaken, Polen, Ukrainer, Kroaten, Serben und Slowenen. Der Kongress teilte sie in drei Sektionen. Auch zwei Männer aus Russland erschienen, aber für Russen gab es keine Sektion, also setzten sie sich zu den Polen und Ukrainern. Einer von ihnen war der Revolutionär Bakunin. [[b]]Niemand hatte ihn geschickt. Er hatte sich selbst geschickt.[[/b]]\n\nAm 2. Juni zogen sie vom Böhmischen Museum über den Altstädter Ring bis auf die Sophieninsel in der Moldau. Palacký, zum Präsidenten gewählt, sagte ihnen, was ihre Väter nie zu hoffen gewagt hätten, stehe heute vor ihren Augen.\n\nDie deutschen Zeitungen hatten bald eine herrliche Meldung. Die Slawen, hieß es, verstünden einander nicht und müssten auf Deutsch tagen. Sogar seine Eröffnungsrede habe Palacký auf Deutsch gehalten.\n\n[[b]]Das stimmte nicht.[[/b]] Jeder sprach seine eigene Sprache, und manchmal brauchte man einen Dolmetscher, aber es waren lauter slawische Sprachen. Leider hat der Witz den Kongress lange überlebt. Noch mehr als hundert Jahre später schrieb ein Historiker einen Aufsatz, um ihn zu widerlegen.\n\nDas eigentliche Problem war, dass sie einander verstanden. Die Polen wollten [[link:where-did-poland-go-1772]]das Land zurück, das drei Nachbarn unter sich aufgeteilt hatten[[/link]]. Die Ukrainer wollten nicht wieder unter die Polen. Die Tschechen wollten zuerst Österreich retten. Da riss dem jungen Slowaken Ľudovít Štúr die Geduld:\n\n[[quote:0]]\n\nAuch Bakunin riet den Tschechen, Wien nicht allzu sehr zu trauen. Drei Jahre später erinnerte er sich in einer russischen Gefängniszelle, was er ihnen damals gesagt hatte:\n\n[[quote:1]]\n\nDer Kongress entschied sich trotzdem für Österreich, aber für eines, in dem alle Völker gleich sind. Palacký verfasste ein Manifest an die Völker Europas: Die Slawen wollten niemanden erobern und niemanden beherrschen, sie verlangten nur Freiheit für jeden und Gleichheit unter den Völkern. Am Ende schlugen sie einen Kongress aller Völker Europas vor, und zwar bald, ehe die Höfe die Völker dazu aufhetzten, einander zu vernichten.\n\n[[b]]Es war das einzige Dokument, das der Kongress je beschloss.[[/b]]\n\nAm Abend des 10. Juni gab es auf der Sophieninsel einen Ball für die Delegierten. Auch Fürst Windischgrätz kam, der Befehlshaber der Truppen in Böhmen.\n\n[[b]]Bevor er aufbrach, hatte er einen Brief ohne Unterschrift bekommen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Our aim should be to preserve the Austrian Empire? Our aim is to preserve ourselves. … So far Austria has stood, and we have rotted.",
+          "cz": "Naším cílem má být zachovat rakouskou říši? Naším cílem je zachovat sebe. … Dosud Rakousko stálo, a my jsme hnili.",
+          "zh": "我们的目标是保住奥地利帝国？我们的目标是保住我们自己。……一直以来，奥地利好好地站着，我们却在烂掉。",
+          "de": "Unser Ziel soll es sein, das österreichische Reich zu erhalten? Unser Ziel ist es, uns selbst zu erhalten. … Bisher stand Österreich, und wir verfaulten."
+        },
+        "attribution": {
+          "en": "Ľudovít Štúr at the Slavic Congress, June 1848",
+          "cz": "Ľudovít Štúr na Slovanském sjezdu, červen 1848",
+          "zh": "卢多维特·什图尔在斯拉夫人大会上的发言，1848年6月",
+          "de": "Ľudovít Štúr auf dem Slawenkongress, Juni 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "You will see: the Austrian dynasty will not only forget your services, it will take revenge on you for the shameful weakness that forced it to humble itself before you.",
+          "cz": "Uvidíte: rakouská dynastie nejen zapomene na vaše služby, ale pomstí se vám za hanebnou slabost, která ji donutila se před vámi ponížit.",
+          "zh": "你们等着看吧：奥地利皇室不但会忘掉你们的功劳，还会报复你们。它曾经软弱到在你们面前低头，这份耻辱，它会算在你们头上。",
+          "de": "Ihr werdet sehen: Die österreichische Dynastie wird eure Dienste nicht nur vergessen, sie wird sich an euch rächen für die schmähliche Schwäche, die sie zwang, sich vor euch zu demütigen."
+        },
+        "attribution": {
+          "en": "Mikhail Bakunin, Confession, 1851, on his words in Prague",
+          "cz": "Michail Bakunin, Zpověď, 1851, o tom, co řekl v Praze",
+          "zh": "米哈伊尔·巴枯宁，《忏悔书》，1851年，回忆他在布拉格说的话",
+          "de": "Michail Bakunin, Beichte, 1851, über seine Worte in Prag"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "dum-u-zlateho-andela-celetna",
+        "relation": {
+          "en": "Bakunin stayed in this hotel in 1848",
+          "cz": "V tomto hotelu roku 1848 bydlel Bakunin",
+          "zh": "1848年，巴枯宁就住在这家旅馆",
+          "de": "In diesem Hotel wohnte Bakunin 1848"
+        }
+      },
+      {
+        "slug": "palac-sylva-taroucca",
+        "relation": {
+          "en": "The Czech Museum was here, and the procession set out from it",
+          "cz": "Tady sídlilo České muzeum, odkud průvod vyšel",
+          "zh": "捷克博物馆当时在这里，游行队伍从这里出发",
+          "de": "Hier war das Böhmische Museum, von dem der Zug aufbrach"
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "The procession crossed the square",
+          "cz": "Průvod prošel náměstím",
+          "zh": "游行队伍从广场上穿过",
+          "de": "Der Zug führte über den Platz"
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The congress met here, and here they danced",
+          "cz": "Tady sjezd jednal a tady se tančilo",
+          "zh": "大会在这里开，舞会也在这里跳",
+          "de": "Hier tagte der Kongress, und hier wurde getanzt"
+        }
+      },
+      {
+        "slug": "slovansky-ostrov",
+        "relation": {
+          "en": "Renamed Slavonic Island in 1925 in memory of the congress",
+          "cz": "Roku 1925 přejmenován na památku sjezdu",
+          "zh": "1925年，为纪念这次大会，改名“斯拉夫岛”",
+          "de": "1925 zur Erinnerung an den Kongress in Slawische Insel umbenannt"
+        }
+      }
+    ],
+    "images": [
+      "/history/they-say-it-was-in-german-1848.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "“What did he say?” Štúr and Palacký argue over whether Austria should be saved, June 1848. Some delegates enjoy it, others are waiting for a translation.",
+        "cz": "„Co to říkal?“ Štúr a Palacký se přou, zda zachránit Rakousko, červen 1848. Jedni delegáti se baví, druzí čekají na překlad.",
+        "zh": "“他说什么？”1848年6月，什图尔和帕拉茨基为要不要保住奥地利吵了起来。有的代表看得津津有味，有的还在等翻译。",
+        "de": "„Was hat er gesagt?“ Štúr und Palacký streiten, ob Österreich gerettet werden soll, Juni 1848. Die einen Delegierten genießen es, die anderen warten auf die Übersetzung."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Slovansk%C3%BD_sjezd_v_Praze",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "“Our union is Austria”: the elections and the congress (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 787: Náš spolek je Rakousko (YouTube)",
+            "zh": "“我们的联盟就是奥地利”：选举和斯拉夫人大会（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "„Unser Bund ist Österreich“: die Wahlen und der Kongress (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=f843L6c1CJ0"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "Palacký at the Slav Congress of 1848, by Lawrence D. Orton (Wikisource, in English)",
+            "cz": "Lawrence D. Orton: Palacký na Slovanském sjezdu 1848 (Wikizdroje, anglicky)",
+            "zh": "奥顿：《1848年斯拉夫人大会上的帕拉茨基》（维基文库，英语）",
+            "de": "Lawrence D. Orton: Palacký auf dem Slawenkongress 1848 (Wikisource, englisch)"
+          },
+          "url": "https://en.wikisource.org/wiki/East_European_Quarterly/Volume_15/Number_1/Palack%C3%BD_at_the_Slav_Congress_of_1848"
+        }
+      ]
+    }
+  },
+  // Sources: Helfert, Der Prager Juni-Aufstand 1848, pp. 2-29 (students and the pistol, the speech of 12 June, Celetna without shots, barricades, Karolinum); Czech Radio Toulky 788, 789; Narodni noviny 25 May 1848 via Tuma ch. XVI.
+  {
+    "slug": "after-the-mass-1848",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1848.45,
+    "year": {
+      "en": "May–June 1848",
+      "cz": "květen–červen 1848",
+      "zh": "1848年5月至6月",
+      "de": "Mai–Juni 1848"
+    },
+    "title": {
+      "en": "Barricades After Mass",
+      "cz": "Barikády po mši",
+      "zh": "弥撒后的街垒",
+      "de": "Barrikaden nach der Messe"
+    },
+    "hookLine": {
+      "en": "In the morning the whole city prayed for peace, and strangers embraced. By the afternoon there were barricades in every street.",
+      "cz": "Dopoledne se celé město modlilo za smír a cizí lidé se objímali. Odpoledne stály v ulicích barikády.",
+      "zh": "上午，全城的人一起祈祷和平，陌生人互相拥抱。到了下午，街上已经筑满了街垒。",
+      "de": "Am Vormittag betete die ganze Stadt um Frieden, und Fremde umarmten einander. Am Nachmittag standen in den Straßen Barrikaden."
+    },
+    "summary": {
+      "zh": "[[link:they-say-it-was-in-german-1848]]舞会上的那位温迪施格雷茨公爵[[/link]]，年轻时跟拿破仑打过仗，不相信宪法，也不相信议会。布拉格人早就认识他，都说他有句名言：“人是从男爵开始算的。”三月维也纳闹革命，他主张出兵镇压，皇帝不准，他一气之下回了自己的庄园。5月20日，他回到布拉格，重新掌管军队。五天以后，《民族报》写道：\n\n[[quote:0]]\n\n街上的巡逻兵多了几倍。6月7日，他在城外办了一场盛大的阅兵，接着又把大炮拖上了维谢赫拉德和佩特任山。很多人担心，他在维也纳没做成的事，要在布拉格做了：用大炮收回三月争来的自由。\n\n10日，那封匿名信警告他，舞会上有人要当众羞辱他。他照样去了，还带去了掷弹兵，占住了整座岛和岸边。\n\n11日，学生代表来见他，请他撤走大炮，再发给他们枪。有个学生腰里别着手枪，公爵看了一眼，问：“这玩具上膛了吗？”学生的要求，他一样也没答应。当天下午，人们聚在[[link:revolution-at-the-baths-1848]]三月里的那个浴场[[/link]]，决定第二天在马市上办一场露天弥撒，让全城的人和解。说好了，谁也不带武器。\n\n6月12日是圣灵降临节的星期一，天热得厉害。圣瓦茨拉夫像前来了几千人，有学生，有带孩子的一家人，也有从城外列队走来的工人。弥撒结束时，陌生人互相握手、拥抱。\n\n同一个上午，公爵在司令部接见了一群支持他的市民。他说：\n\n[[quote:1]]\n\n弥撒散了，没有人想回家。不知是谁喊了一声：“我们从温迪施格雷茨门口走！”人群唱着歌，从两头挤进采列特纳街。掷弹兵端着刺刀冲了出来，刀尖对着手无寸铁的市民。没有人开枪，但已经有五十来人受伤。人们边跑边喊：“我们被出卖了！快筑街垒！”\n\n不到几个小时，街垒到处都是。石板撬了起来，木桶、货摊、家具堆了上去，大学生把课桌从卡罗利努姆的窗户里扔出来。谢天谢地，布拉格人这次扔出窗外的只是课桌。雪地圣母教堂的修士也帮着滚木桶。泰恩教堂后面，有个人独自拖着一只旧衣柜，在小巷里筑他自己的街垒。两个女人劝一个撬石板的年轻人住手，他说：“别拦我，全欧洲都看着我们呢！”\n\n[[b]]没有人指挥，也没有计划。[[/b]]这条街不知道那条街在做什么。很多人筑好了街垒，就回家去了。\n\n卡罗利努姆门前响起了最初的枪声，一个人倒下了。总督图恩伯爵从小城区赶来，在查理大桥的桥塔下翻街垒时，被学生认了出来。他们威胁要吊死他，然后把他送到附近的纳普尔斯泰克家，由女主人照看吃住。\n\n下午四点多，司令部门前已经安静下来。公爵的妻子埃莱奥诺蕾听见街上有动静，走到窗边，弯腰往外看。[[b]]一颗子弹穿过玻璃，她当场死去。[[/b]]\n\n据说，公爵跪在她身边，说：“这一枪是给我的，却落在了你身上。”谁开的枪，到今天也不知道。",
+      "en": "[[link:they-say-it-was-in-german-1848]]Prince Windischgrätz, the guest at the ball[[/link]], had fought Napoleon as a young man and believed in neither constitutions nor parliaments. Prague had known him for years, and everyone repeated a saying of his: “Human beings begin with barons.” When revolution came to Vienna in March, he wanted to put it down with troops. The emperor would not allow it, and he went off to his estate in a huff. On 20 May he returned to Prague and took command again. Five days later the newspaper Národní noviny wrote:\n\n[[quote:0]]\n\nThere were several times as many patrols in the streets. On 7 June he held a grand military parade outside the walls, and then he had cannon hauled up to Vyšehrad and Petřín hill. Many people feared that he would now do in Prague what he had not been able to do in Vienna: use cannon to take back the freedoms won in March.\n\nOn the 10th the unsigned letter warned him that he would be publicly insulted at the ball. He went anyway, and took grenadiers with him, who occupied the whole island and the riverbank.\n\nOn the 11th a group of students came to ask him to take the cannon away and to give them rifles. One of them had a pistol in his belt. The prince looked at it and asked: “Is that toy loaded?” He granted them nothing. That afternoon people met at [[link:revolution-at-the-baths-1848]]the same baths as in March[[/link]] and decided to hold an open-air mass on the Horse Market the next day, to bring the whole city together. Everyone was to come unarmed.\n\n12 June was Whit Monday, and it was very hot. Several thousand people came to the statue of Saint Wenceslas: students, families with children, and workers who marched in from beyond the walls. At the end of the mass, strangers shook hands and embraced.\n\nThat same morning the prince received a group of townspeople who supported him. He told them:\n\n[[quote:1]]\n\nThe mass was over and nobody wanted to go home. Somebody, no one knows who, called out: “Let's go past Windischgrätz's!” Singing, the crowd squeezed into Celetná Street from both ends. Grenadiers came out with fixed bayonets, the points turned on unarmed townspeople. Nobody fired, but some fifty people were wounded. The others ran, shouting: “Treason! Build barricades!”\n\nWithin hours there were barricades everywhere. Paving stones were torn up, and barrels, market stalls and furniture were piled on top. Students threw the benches out of the windows of the Karolinum. Thank heaven, this time all that Prague threw out of a window was benches. Friars from Our Lady of the Snows helped to roll barrels. Behind the Týn Church one man, all alone, was dragging an old wardrobe into a narrow lane to build a barricade of his own. Two women begged a young man to stop pulling up the paving. “Leave me alone,” he said, “all Europe is watching us!”\n\n[[b]]Nobody was in command and there was no plan.[[/b]] One street did not know what the next was doing. Many people finished their barricade and went home.\n\nThe first shots were fired outside the Karolinum, and a man fell. The governor, Count Thun, had hurried over from the Lesser Town, and students recognised him as he was climbing over the barricade at the bridge tower. They threatened to hang him. Then they lodged him near by with the Náprstek family, where the lady of the house looked after his meals and his bed.\n\nSoon after four in the afternoon it was quiet again outside the headquarters. The prince's wife, Eleonora, heard a noise in the street, went to the window and bent down to look out. [[b]]A bullet came through the glass and killed her at once.[[/b]]\n\nIt is said that the prince knelt beside her and said: “It was meant for me, and it struck you.” Who fired the shot is not known to this day.",
+      "cz": "[[link:they-say-it-was-in-german-1848]]Kníže Windischgrätz, host z plesu[[/link]], bojoval zamlada proti Napoleonovi a nevěřil ústavám ani parlamentům. Praha ho znala už léta a každý opakoval jeho pověstný výrok: „Člověk počíná teprve od barona.“ Když v březnu vypukla revoluce ve Vídni, chtěl ji potlačit vojskem. Císař to nedovolil, a tak uraženě odjel na svůj statek. 20. května se vrátil do Prahy a znovu převzal velení. Pět dní nato napsaly Národní noviny:\n\n[[quote:0]]\n\nHlídek v ulicích bylo několikrát víc. 7. června uspořádal za hradbami velkou vojenskou přehlídku a potom nechal vytáhnout děla na Vyšehrad a na Petřín. Mnozí se báli, že teď udělá v Praze to, co mu nevyšlo ve Vídni: že si děly vezme zpátky svobody vydobyté v březnu.\n\nDesátého ho nepodepsaný dopis varoval, že ho na plese někdo veřejně urazí. Šel tam stejně a vzal s sebou granátníky, kteří obsadili celý ostrov i nábřeží.\n\nJedenáctého k němu přišli studenti s prosbou, aby děla odvezl a jim vydal pušky. Jeden z nich měl za pasem pistoli. Kníže se na ni podíval a zeptal se: „Je ta hračka nabitá?“ Nepovolil jim nic. Odpoledne se lidé sešli ve [[link:revolution-at-the-baths-1848]]stejných lázních jako v březnu[[/link]] a rozhodli, že druhý den bude na Koňském trhu mše pod širým nebem, která usmíří celé město. Každý měl přijít beze zbraně.\n\n12. června bylo svatodušní pondělí a veliké horko. K soše svatého Václava přišlo několik tisíc lidí: studenti, rodiny s dětmi i dělníci, kteří v průvodu dorazili zpoza hradeb. Na konci mše si neznámí lidé podávali ruce a objímali se.\n\nTotéž dopoledne přijal kníže na velitelství skupinu měšťanů, kteří ho podporovali. Řekl jim:\n\n[[quote:1]]\n\nMše skončila a nikomu se nechtělo domů. Kdosi, nikdo neví kdo, zavolal: „Okolo Windischgrätze!“ Dav se se zpěvem namačkal z obou stran do Celetné ulice. Vyběhli granátníci s nasazenými bodáky a namířili je na neozbrojené měšťany. Nikdo nevystřelil, ale raněných bylo asi padesát. Ostatní utíkali a křičeli: „Zrada! Stavte barikády!“\n\nZa pár hodin stály barikády všude. Vytrhávala se dlažba, na ni se vršily sudy, stánky a nábytek. Studenti házeli z oken Karolina lavice. Zaplaťpánbůh, tentokrát v Praze letěly z okna jen lavice. Bratři od Panny Marie Sněžné pomáhali kutálet sudy. Za Týnským chrámem vlekl úplně sám jeden člověk starou almaru a stavěl si v úzké uličce vlastní barikádu. Dvě ženy přemlouvaly mladíka, aby přestal trhat dlažbu. „Nechte mě,“ řekl, „celá Evropa na nás hledí!“\n\n[[b]]Nikdo nevelel a žádný plán nebyl.[[/b]] V jedné ulici nevěděli, co se děje ve druhé. Mnozí barikádu dostavěli a šli domů.\n\nPrvní výstřely padly před Karolinem a jeden člověk zůstal ležet. Zemský správce hrabě Thun spěchal z Malé Strany, a když přelézal barikádu u mostecké věže, studenti ho poznali. Hrozili mu, že ho oběsí. Pak ho ubytovali nedaleko u Náprstků, kde se paní domu starala o jeho jídlo i nocleh.\n\nPo čtvrté hodině odpoledne byl před velitelstvím už klid. Knížetova manželka Eleonora zaslechla z ulice hluk, šla k oknu a sklonila se, aby se podívala ven. [[b]]Kulka prorazila sklo a na místě ji zabila.[[/b]]\n\nKníže prý k ní poklekl a řekl: „Mně to bylo určeno, tebe to postihlo.“ Kdo vystřelil, se neví dodnes.",
+      "de": "[[link:they-say-it-was-in-german-1848]]Fürst Windischgrätz, der Gast auf dem Ball[[/link]], hatte als junger Mann gegen Napoleon gekämpft und glaubte weder an Verfassungen noch an Parlamente. Prag kannte ihn seit Jahren, und alle wiederholten einen Ausspruch von ihm: „Der Mensch fängt erst beim Baron an.“ Als im März in Wien die Revolution ausbrach, wollte er sie mit Truppen niederschlagen. Der Kaiser erlaubte es nicht, und er zog sich gekränkt auf sein Gut zurück. Am 20. Mai kehrte er nach Prag zurück und übernahm wieder das Kommando. Fünf Tage später schrieb die Zeitung Národní noviny:\n\n[[quote:0]]\n\nAuf den Straßen gab es ein Vielfaches an Patrouillen. Am 7. Juni hielt er vor den Mauern eine große Truppenparade ab, dann ließ er Kanonen auf den Vyšehrad und den Laurenziberg schaffen. Viele fürchteten, er werde nun in Prag tun, was ihm in Wien nicht gelungen war: mit Kanonen die Freiheiten zurückholen, die man im März errungen hatte.\n\nAm 10. warnte ihn der Brief ohne Unterschrift, man werde ihn auf dem Ball öffentlich beleidigen. Er ging trotzdem hin und nahm Grenadiere mit, die die ganze Insel und das Ufer besetzten.\n\nAm 11. kamen Studenten zu ihm und baten, er möge die Kanonen abziehen und ihnen Gewehre geben. Einer von ihnen trug eine Pistole im Gürtel. Der Fürst sah sie an und fragte: „Ist das Spielzeug geladen?“ Er bewilligte ihnen nichts. Am Nachmittag versammelten sich die Leute im [[link:revolution-at-the-baths-1848]]selben Bad wie im März[[/link]] und beschlossen, am nächsten Tag auf dem Rossmarkt eine Messe unter freiem Himmel zu feiern, die die ganze Stadt versöhnen sollte. Alle sollten ohne Waffen kommen.\n\nDer 12. Juni war Pfingstmontag, und es war sehr heiß. Zur Statue des heiligen Wenzel kamen mehrere Tausend: Studenten, Familien mit Kindern und Arbeiter, die von jenseits der Stadtmauer heranzogen. Am Ende der Messe gaben sich Fremde die Hand und umarmten einander.\n\nAm selben Vormittag empfing der Fürst eine Gruppe von Bürgern, die zu ihm hielten. Er sagte ihnen:\n\n[[quote:1]]\n\nDie Messe war aus, und niemand wollte nach Hause. Irgendjemand, man weiß nicht wer, rief: „Am Windischgrätz vorbei!“ Singend drängte die Menge von beiden Seiten in die Zeltnergasse. Grenadiere kamen mit gefälltem Bajonett heraus, die Spitzen auf unbewaffnete Bürger gerichtet. Niemand schoss, aber etwa fünfzig Menschen wurden verletzt. Die anderen liefen davon und schrien: „Verrat! Baut Barrikaden!“\n\nBinnen weniger Stunden standen überall Barrikaden. Das Pflaster wurde aufgerissen, Fässer, Marktbuden und Möbel kamen obendrauf. Studenten warfen Schulbänke aus den Fenstern des Carolinums. Gott sei Dank flogen in Prag diesmal nur Bänke aus dem Fenster. Brüder von Maria Schnee halfen, Fässer zu rollen. Hinter der Teynkirche schleppte ein Mann ganz allein einen alten Schrank herbei und baute in einer engen Gasse seine eigene Barrikade. Zwei Frauen wollten einen jungen Mann davon abbringen, das Pflaster aufzureißen. „Lasst mich“, sagte er, „ganz Europa blickt auf uns!“\n\n[[b]]Niemand hatte das Kommando, und es gab keinen Plan.[[/b]] In der einen Straße wusste man nicht, was in der anderen geschah. Viele bauten ihre Barrikade fertig und gingen nach Hause.\n\nVor dem Carolinum fielen die ersten Schüsse, und ein Mann brach zusammen. Der Statthalter, Graf Thun, war von der Kleinseite herbeigeeilt. Als er am Brückenturm über die Barrikade stieg, erkannten ihn die Studenten. Sie drohten, ihn aufzuhängen. Dann brachten sie ihn in der Nähe bei der Familie Náprstek unter, wo die Hausherrin für Essen und Bett sorgte.\n\nKurz nach vier Uhr nachmittags war es vor dem Kommando wieder ruhig. Eleonora, die Frau des Fürsten, hörte auf der Straße ein Geräusch, ging zum Fenster und beugte sich hinunter, um hinauszusehen. [[b]]Eine Kugel durchschlug das Glas und tötete sie auf der Stelle.[[/b]]\n\nDer Fürst soll neben ihr niedergekniet sein und gesagt haben: „Mir war es bestimmt, dich hat es getroffen.“ Wer geschossen hat, weiß man bis heute nicht."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Whoever thinks it beneath his dignity to trust the people will not last among us, even if his every glance were a bayonet and his every thought powder and shot.",
+          "cz": "Kdo ale důvěru k lidu má za snížení své hodnosti, neobstojí mezi námi, byť i bylo každé pohlédnutí jeho bodák, každá myšlénka jeho prach a koule.",
+          "zh": "谁要是觉得信任人民有失身份，谁就在我们这里站不住脚，哪怕他每一眼都是刺刀，每一个念头都是火药和子弹。",
+          "de": "Wer es für unter seiner Würde hält, dem Volk zu vertrauen, der wird sich unter uns nicht halten, und wäre auch jeder seiner Blicke ein Bajonett und jeder seiner Gedanken Pulver und Blei."
+        },
+        "attribution": {
+          "en": "Národní noviny, 25 May 1848",
+          "cz": "Národní noviny, 25. května 1848",
+          "zh": "《民族报》，1848年5月25日",
+          "de": "Národní noviny, 25. Mai 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "I know that death is intended for me from several sides. I shall not waver in doing my duty. … The means are in my hands. But I would use them only with reluctance, and I wish the matter could be brought to a good end without bloodshed.",
+          "cz": "Vím, že mi z několika stran chystají smrt. V plnění své povinnosti nezakolísám. … Prostředky k tomu mám v ruce. Použil bych jich však jen nerad a přál bych si, aby věc dospěla k dobrému cíli bez krveprolití.",
+          "zh": "我知道，有好几方想要我的命。我要尽我的职责，不会动摇。……办法就在我手里，但我不愿意用。我希望这件事能不流血，有个好结果。",
+          "de": "Ich weiß, dass mir von mehreren Seiten Tod zugedacht ist. Ich werde nicht wanken in der Erfüllung meiner Pflicht. … Die Mittel dazu habe ich in meiner Hand. Ich würde aber nur ungern davon Gebrauch machen, ich wünschte, dass sich die Sache ohne Blutvergießen zu einem gedeihlichen Ziele führen ließe."
+        },
+        "attribution": {
+          "en": "Prince Alfred Windischgrätz, 12 June 1848",
+          "cz": "Kníže Alfred Windischgrätz, 12. června 1848",
+          "zh": "阿尔弗雷德·温迪施格雷茨公爵，1848年6月12日",
+          "de": "Alfred Fürst Windischgrätz, 12. Juni 1848"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "vysehrad",
+        "relation": {
+          "en": "Windischgrätz had cannon placed here",
+          "cz": "Sem dal Windischgrätz umístit děla",
+          "zh": "温迪施格雷茨把大炮架到了这里",
+          "de": "Hier ließ Windischgrätz Kanonen aufstellen"
+        }
+      },
+      {
+        "slug": "petrin",
+        "relation": {
+          "en": "More cannon stood on this hill",
+          "cz": "Další děla stála na tomto kopci",
+          "zh": "这座山上也架了大炮",
+          "de": "Auf diesem Hügel standen weitere Kanonen"
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The mass was held here, on the old Horse Market",
+          "cz": "Tady, na tehdejším Koňském trhu, se konala mše",
+          "zh": "弥撒就在这里举行，当时叫马市",
+          "de": "Hier, auf dem damaligen Rossmarkt, fand die Messe statt"
+        }
+      },
+      {
+        "slug": "celetna",
+        "relation": {
+          "en": "Here the grenadiers drove the crowd back with bayonets",
+          "cz": "Tady granátníci zatlačili dav bodáky",
+          "zh": "掷弹兵端着刺刀，在这条街上驱赶人群",
+          "de": "Hier trieben die Grenadiere die Menge mit Bajonetten zurück"
+        }
+      },
+      {
+        "slug": "palac-pachtu-celetna",
+        "relation": {
+          "en": "The military headquarters, where Eleonora Windischgrätz was killed",
+          "cz": "Vojenské velitelství, kde zahynula Eleonora Windischgrätzová",
+          "zh": "当时的司令部，埃莱奥诺蕾就在这里中弹",
+          "de": "Das Militärkommando, in dem Eleonora Windischgrätz starb"
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "Students threw benches out of the windows, and the first shots were fired outside",
+          "cz": "Studenti házeli z oken lavice a před budovou padly první výstřely",
+          "zh": "大学生从窗户里扔出课桌，最初的枪声就在门前响起",
+          "de": "Studenten warfen Bänke aus den Fenstern, und davor fielen die ersten Schüsse"
+        }
+      },
+      {
+        "slug": "kostel-panny-marie-snezne",
+        "relation": {
+          "en": "The friars helped to roll barrels to the barricade",
+          "cz": "Zdejší bratři pomáhali kutálet sudy na barikádu",
+          "zh": "这里的修士帮着滚木桶，筑街垒",
+          "de": "Die Brüder halfen, Fässer zur Barrikade zu rollen"
+        }
+      },
+      {
+        "slug": "tyn-church",
+        "relation": {
+          "en": "Behind it one man built a barricade all by himself",
+          "cz": "Za ním si jeden člověk úplně sám stavěl barikádu",
+          "zh": "教堂后面，有个人独自筑起了街垒",
+          "de": "Dahinter baute ein Mann ganz allein eine Barrikade"
+        }
+      },
+      {
+        "slug": "staromestska-mostecka-vez",
+        "relation": {
+          "en": "The governor was recognised as he climbed the barricade here",
+          "cz": "Tady studenti poznali správce země, když přelézal barikádu",
+          "zh": "总督在这里翻街垒时，被学生认了出来",
+          "de": "Hier erkannten die Studenten den Statthalter, als er über die Barrikade stieg"
+        }
+      },
+      {
+        "slug": "naprstek-museum",
+        "relation": {
+          "en": "The captured governor was lodged in this house",
+          "cz": "V tomto domě bydlel zajatý správce země",
+          "zh": "被扣下的总督就住在这栋房子里",
+          "de": "In diesem Haus war der festgehaltene Statthalter untergebracht"
+        }
+      }
+    ],
+    "images": [],
+    "imageCaptions": [],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A9_%C4%8Dervnov%C3%A9_povst%C3%A1n%C3%AD",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "Provocation: from the ball to the mass (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 788: Provokace (YouTube)",
+            "zh": "挑衅：从舞会到弥撒（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Provokation: vom Ball zur Messe (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=tFY4pRzglGk"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "J. A. Helfert, Der Prager Juni-Aufstand 1848 (Internet Archive, in German)",
+            "cz": "J. A. Helfert: Der Prager Juni-Aufstand 1848 (Internet Archive, německy)",
+            "zh": "赫尔费特：《1848年布拉格六月起义》（互联网档案馆，德语）",
+            "de": "J. A. Helfert: Der Prager Juni-Aufstand 1848 (Internet Archive)"
+          },
+          "url": "https://archive.org/details/bub_gb_k27RAAAAMAAJ"
+        }
+      ]
+    }
+  },
+  // Sources: Czech Radio Toulky 789, 790 (Fric, straw, shelling, Bechovice, casualties, rumours, elections); Tuma, Karel Havlicek Borovsky, ch. XVII (envoys, Havlicek quotes; he dates the mill fire to the 17th, the radio and Denik to the night of 16/17 June).
+  {
+    "slug": "straw-on-the-wheels-1848",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1848.46,
+    "year": {
+      "en": "13–17 June 1848",
+      "cz": "13.–17. června 1848",
+      "zh": "1848年6月13日至17日",
+      "de": "13.–17. Juni 1848"
+    },
+    "title": {
+      "en": "Straw on the Wheels",
+      "cz": "Sláma na kolech",
+      "zh": "裹着稻草的炮轮",
+      "de": "Stroh an den Rädern"
+    },
+    "hookLine": {
+      "en": "One morning all the soldiers were gone, and Prague thought it had won.",
+      "cz": "Jednoho rána vojáci zmizeli a Praha si myslela, že vyhrála.",
+      "zh": "一天早上，士兵全不见了。布拉格以为自己赢了。",
+      "de": "Eines Morgens waren alle Soldaten fort, und Prag dachte, es habe gesiegt."
+    },
+    "summary": {
+      "zh": "总督图恩伯爵在纳普尔斯泰克家住了一夜。第二天，帕拉茨基和哈夫利切克劝学生放了他。起义的总部设在克莱门特学院，“司令”是十八岁的大学生弗里奇。听说总督被放走了，他一气之下回了家，一整天没有露面。\n\n学生的要求其实只有一个：温迪施格雷茨公爵下台。[[link:after-the-mass-1848]]刚失去妻子的公爵[[/link]]也只有一个要求：无条件投降。\n\n14日，维也纳派来了特使。城里传说，公爵要被换掉了。下午，军队放了一些俘虏，开始收拾行装。[[b]]夜里，他们悄悄撤过了伏尔塔瓦河，炮车的轮子上裹着稻草。[[/b]]\n\n15日早上，布拉格人醒来，街上一个士兵也没有。大家都以为自己赢了。\n\n八点钟左右，大炮从河对岸开火了，从坎帕岛和克拉洛夫，一直打到中午。哈夫利切克就住在桥边的浴场楼里，窗户正对着小城区。他先把妻子送走，又回来守他的书。一颗炮弹从他书桌前的窗户飞了进来。后来他写道：\n\n[[quote:0]]\n\n16日晚上，炮弹又来了，打中了隔壁的老城磨坊。里面堆满了粮食和面粉，大火烧了一夜，水塔也着了。这一回，哈夫利切克没有开玩笑：\n\n[[quote:1]]\n\n17日，起义者投降。同一天早上，一列火车从布拉格开出，在城外第一站别霍维采被拦了下来。车上有回家的外地民兵，也有逃难的人家，巴枯宁和什图尔也在。搜查时起了争执，士兵朝车厢和人群开枪，[[b]]至少七人丧生。[[/b]]\n\n在布拉格，死去的市民后来数出四十三个：短工、工人、学徒、泥瓦匠，还有五个女人、两个男孩。军队也死了十几个人。\n\n城里戒严，报纸停了，信也不通。哈夫利切克写道：\n\n[[quote:2]]\n\n外面的报纸倒是什么都知道。它们写道，捷克人把二十三个商人淹死在伏尔塔瓦河里，还把民兵钉上了十字架。没有一件是真的。公爵也认定，背后有一个斯拉夫人的大阴谋。他抓了两百多人，查了三个月，什么也没查到。\n\n起义的那个星期，波希米亚正在选举自己的议会，那是捷克人春天里争来的。大多数地方照常投了票。[[b]]这个议会，一次会也没有开成。[[/b]]",
+      "en": "The governor, Count Thun, spent the night with the Náprsteks. The next day Palacký and Havlíček persuaded the students to let him go. The rising had its headquarters in the Klementinum, and its “commander” was an eighteen-year-old student, Josef Václav Frič. When he heard that the governor had been released, he went home in a temper and was not seen for a whole day.\n\nThe students really asked for only one thing: that Prince Windischgrätz should go. [[link:after-the-mass-1848]]The prince, who had just lost his wife[[/link]], also asked for only one thing: unconditional surrender.\n\nOn the 14th envoys arrived from Vienna. The city heard that the prince was to be replaced. In the afternoon the army released some prisoners and began to pack. [[b]]In the night it slipped away across the Vltava, with straw wrapped around the wheels of the guns.[[/b]]\n\nOn the morning of the 15th Prague woke up and there was not a soldier in the streets. Everyone believed they had won.\n\nAt about eight o'clock the cannon opened fire from across the river, from Kampa and Klárov, and went on until noon. Havlíček lived in the bathhouse by the bridge, with his windows facing the Lesser Town. He took his wife to safety and came back to look after his books. A shell flew in at the window by his desk. He wrote later:\n\n[[quote:0]]\n\nOn the evening of the 16th the shells came again and hit the Old Town mills next door. They were full of grain and flour and burned all night, and the water tower caught fire too. This time Havlíček made no jokes:\n\n[[quote:1]]\n\nOn the 17th the rebels surrendered. That same morning a train out of Prague was stopped at Běchovice, the first station beyond the city. On board were militiamen on their way home and families fleeing the city, and also Bakunin and Štúr. During the search there was a scuffle, and soldiers fired at the carriages and into the crowd. [[b]]At least seven people were killed.[[/b]]\n\nIn Prague forty-three townspeople were later counted among the dead: day labourers, workers, journeymen, bricklayers, five women and two boys. The army had lost more than a dozen men.\n\nThe city was under martial law, the newspapers had stopped and no post came. Havlíček wrote:\n\n[[quote:2]]\n\nThe papers abroad, on the other hand, knew everything. The Czechs, they wrote, had drowned twenty-three merchants in the Vltava and nailed militiamen to crosses. None of it was true. The prince, too, was certain that a great Slavic conspiracy lay behind it all. More than two hundred people were arrested. The investigation went on for three months and found nothing.\n\nIn the week of the uprising Bohemia was electing its own parliament, which the Czechs had won that spring. In most places the vote went ahead as planned. [[b]]That parliament never met.[[/b]]",
+      "cz": "Zemský správce hrabě Thun strávil noc u Náprstků. Druhý den přesvědčili Palacký s Havlíčkem studenty, aby ho pustili. Povstání mělo štáb v Klementinu a jeho „komandantem“ byl osmnáctiletý student Josef Václav Frič. Když se dozvěděl, že správce propustili, uraženě odešel domů a celý den ho nikdo neviděl.\n\nStudenti vlastně chtěli jediné: ať kníže Windischgrätz odstoupí. [[link:after-the-mass-1848]]Kníže, který právě přišel o ženu[[/link]], chtěl také jediné: bezpodmínečnou kapitulaci.\n\nČtrnáctého přijeli vyslanci z Vídně. Po městě se říkalo, že kníže bude odvolán. Odpoledne vojsko propustilo část zajatců a začalo balit. [[b]]V noci se potichu stáhlo za Vltavu, kola děl měla obalená slámou.[[/b]]\n\nPatnáctého ráno se Praha probudila a v ulicích nebyl jediný voják. Všichni věřili, že vyhráli.\n\nKolem osmé začala děla střílet z druhého břehu, z Kampy a z Klárova, a střílela až do poledne. Havlíček bydlel v lázních u mostu, okny k Malé Straně. Odvedl ženu do bezpečí a vrátil se hlídat své knihy. Oknem u jeho psacího stolu vletěl granát. Později napsal:\n\n[[quote:0]]\n\nŠestnáctého večer přiletěly granáty znovu a zasáhly Staroměstské mlýny hned vedle. Byly plné obilí a mouky a hořely celou noc, chytila i vodárenská věž. Tentokrát Havlíček nežertoval:\n\n[[quote:1]]\n\nSedmnáctého se povstalci vzdali. Téhož rána zastavili vojáci v Běchovicích, na první stanici za městem, vlak z Prahy. Jeli v něm gardisté vracející se domů, rodiny na útěku a také Bakunin a Štúr. Při prohlídce došlo ke rvačce a vojáci začali střílet do vagonů i do lidí. [[b]]Nejméně sedm jich zahynulo.[[/b]]\n\nV Praze se mrtvých měšťanů později napočítalo čtyřicet tři: nádeníci, dělníci, tovaryši, zedníci, pět žen a dva chlapci. Vojsko ztratilo přes deset mužů.\n\nVe městě platilo stanné právo, noviny nevycházely, pošta nechodila. Havlíček psal:\n\n[[quote:2]]\n\nZato noviny v cizině věděly všechno. Češi prý utopili ve Vltavě třiadvacet kupců a gardisty přibíjeli na kříž. Nic z toho nebyla pravda. Také kníže byl přesvědčen, že za vším stojí velké slovanské spiknutí. Zatčeno bylo přes dvě stě lidí. Vyšetřovalo se tři měsíce a nenašlo se nic.\n\nV týdnu povstání si Čechy právě volily vlastní sněm, který si Češi na jaře vymohli. Na většině míst volby proběhly, jak měly. [[b]]Ten sněm se nikdy nesešel.[[/b]]",
+      "de": "Der Statthalter, Graf Thun, verbrachte die Nacht bei den Náprsteks. Am nächsten Tag überredeten Palacký und Havlíček die Studenten, ihn freizulassen. Der Aufstand hatte sein Hauptquartier im Klementinum, und sein „Kommandant“ war der achtzehnjährige Student Josef Václav Frič. Als er hörte, dass der Statthalter frei war, ging er beleidigt nach Hause und ließ sich einen ganzen Tag nicht blicken.\n\nDie Studenten verlangten eigentlich nur eines: Fürst Windischgrätz solle gehen. [[link:after-the-mass-1848]]Der Fürst, der gerade seine Frau verloren hatte[[/link]], verlangte auch nur eines: bedingungslose Kapitulation.\n\nAm 14. trafen Gesandte aus Wien ein. In der Stadt hieß es, der Fürst werde abgelöst. Am Nachmittag ließ das Militär einige Gefangene frei und begann zu packen. [[b]]In der Nacht zog es sich leise über die Moldau zurück, die Räder der Geschütze mit Stroh umwickelt.[[/b]]\n\nAm Morgen des 15. erwachte Prag, und auf den Straßen war kein einziger Soldat. Alle glaubten, sie hätten gesiegt.\n\nGegen acht Uhr eröffneten die Kanonen vom anderen Ufer das Feuer, von der Kampa und vom Klárov, und schossen bis zum Mittag. Havlíček wohnte im Badehaus an der Brücke, mit Fenstern zur Kleinseite. Er brachte seine Frau in Sicherheit und kam zurück, um auf seine Bücher aufzupassen. Durch das Fenster an seinem Schreibtisch flog eine Granate. Später schrieb er:\n\n[[quote:0]]\n\nAm Abend des 16. kamen die Granaten wieder und trafen die Altstädter Mühlen gleich nebenan. Sie waren voller Getreide und Mehl und brannten die ganze Nacht, auch der Wasserturm fing Feuer. Diesmal machte Havlíček keine Scherze:\n\n[[quote:1]]\n\nAm 17. ergaben sich die Aufständischen. Am selben Morgen hielten Soldaten in Běchovice, der ersten Station hinter der Stadt, einen Zug aus Prag an. Darin saßen Gardisten auf dem Heimweg, Familien auf der Flucht und auch Bakunin und Štúr. Bei der Durchsuchung kam es zu einem Handgemenge, und die Soldaten schossen auf die Waggons und in die Menge. [[b]]Mindestens sieben Menschen starben.[[/b]]\n\nIn Prag zählte man später dreiundvierzig tote Bürger: Taglöhner, Arbeiter, Gesellen, Maurer, fünf Frauen und zwei Jungen. Das Militär hatte mehr als zehn Mann verloren.\n\nIn der Stadt galt das Standrecht, die Zeitungen erschienen nicht, die Post kam nicht. Havlíček schrieb:\n\n[[quote:2]]\n\nDie Zeitungen im Ausland dagegen wussten alles. Die Tschechen, schrieben sie, hätten dreiundzwanzig Kaufleute in der Moldau ertränkt und Gardisten ans Kreuz geschlagen. Nichts davon stimmte. Auch der Fürst war überzeugt, dass eine große slawische Verschwörung dahintersteckte. Über zweihundert Menschen wurden verhaftet. Man ermittelte drei Monate lang und fand nichts.\n\nIn der Woche des Aufstands wählte Böhmen gerade seinen eigenen Landtag, den die Tschechen im Frühjahr errungen hatten. An den meisten Orten wurde wie geplant gewählt. [[b]]Dieser Landtag trat nie zusammen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The shell was more considerate than those who sent it. Knowing that an editor's head is his most important part, it politely avoided mine and settled on the wall to one side.",
+          "cz": "Granát byl povážlivější, než ti, kteří jej poslali; věda, že jest hlava u redaktora hlavní věc, vyhnul se jí zdvořile a sedl si stranou na zeď.",
+          "zh": "这颗炮弹比派它来的人懂事。它知道，编辑最要紧的是脑袋，就客客气气地绕开了，坐到一边的墙上去了。",
+          "de": "Die Granate war bedachtsamer als die, die sie geschickt hatten. Da sie wusste, dass bei einem Redakteur der Kopf die Hauptsache ist, wich sie ihm höflich aus und setzte sich seitwärts an die Wand."
+        },
+        "attribution": {
+          "en": "Karel Havlíček, in his satirical supplement Šotek",
+          "cz": "Karel Havlíček, Šotek",
+          "zh": "卡雷尔·哈夫利切克，讽刺副刊《小精灵》",
+          "de": "Karel Havlíček, in seiner satirischen Beilage Šotek"
+        }
+      },
+      {
+        "text": {
+          "en": "Let no one ask me to describe that night, which all of Prague tasted in its full bitterness.",
+          "cz": "Popisovati tuto noc, kterou celá Praha zakusila v úplné hořkosti, toho nikdo ode mne nežádej.",
+          "zh": "那一夜，整个布拉格尝尽了苦味。请谁也不要叫我去描述它。",
+          "de": "Niemand verlange von mir, diese Nacht zu beschreiben, die ganz Prag in ihrer vollen Bitterkeit gekostet hat."
+        },
+        "attribution": {
+          "en": "Karel Havlíček, Národní noviny, June 1848",
+          "cz": "Karel Havlíček, Národní noviny, červen 1848",
+          "zh": "卡雷尔·哈夫利切克，《民族报》，1848年6月",
+          "de": "Karel Havlíček, Národní noviny, Juni 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "When the fighting stopped, we began to look around the Old and New Towns. We met one another and marvelled that the other was still alive.",
+          "cz": "Když přestal boj, počali jsme se po Starém a Novém Městě ohlížeti, potkávali jsme se a divili se jeden druhému, že ještě žijeme.",
+          "zh": "战斗停了，我们开始在老城和新城里四处看看。在街上遇见，彼此都很惊讶，对方居然还活着。",
+          "de": "Als der Kampf aufhörte, begannen wir, uns in der Alt- und Neustadt umzusehen. Wir begegneten einander und staunten, dass der andere noch lebte."
+        },
+        "attribution": {
+          "en": "Karel Havlíček, Národní noviny, June 1848",
+          "cz": "Karel Havlíček, Národní noviny, červen 1848",
+          "zh": "卡雷尔·哈夫利切克，《民族报》，1848年6月",
+          "de": "Karel Havlíček, Národní noviny, Juni 1848"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "naprstek-museum",
+        "relation": {
+          "en": "The captured governor spent the night in this house",
+          "cz": "V tomto domě strávil zajatý správce země noc",
+          "zh": "被扣下的总督在这栋房子里过了一夜",
+          "de": "In diesem Haus verbrachte der festgehaltene Statthalter die Nacht"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The students had their headquarters here",
+          "cz": "Tady měli studenti svůj štáb",
+          "zh": "学生们的总部就设在这里",
+          "de": "Hier hatten die Studenten ihr Hauptquartier"
+        }
+      },
+      {
+        "slug": "kampa-island",
+        "relation": {
+          "en": "Cannon fired on the Old Town from here",
+          "cz": "Odtud střílela děla na Staré Město",
+          "zh": "大炮从这里轰击老城",
+          "de": "Von hier schossen Kanonen auf die Altstadt"
+        }
+      },
+      {
+        "slug": "klarov",
+        "relation": {
+          "en": "More cannon stood on this stretch of the bank",
+          "cz": "Další děla stála na tomto břehu",
+          "zh": "这一带的河岸上也架着大炮",
+          "de": "Weitere Kanonen standen an diesem Ufer"
+        }
+      },
+      {
+        "slug": "karlovy-lazne",
+        "relation": {
+          "en": "Havlíček lived here, and shells flew in at his windows",
+          "cz": "Tady bydlel Havlíček a granáty mu létaly do oken",
+          "zh": "哈夫利切克当时住在这里，炮弹飞进了他的窗户",
+          "de": "Hier wohnte Havlíček, und Granaten flogen ihm in die Fenster"
+        }
+      },
+      {
+        "slug": "staromestska-vodarenska-vez",
+        "relation": {
+          "en": "The tower burned together with the mills",
+          "cz": "Věž vyhořela spolu s mlýny",
+          "zh": "水塔和磨坊一起烧了",
+          "de": "Der Turm brannte zusammen mit den Mühlen"
+        }
+      }
+    ],
+    "images": [],
+    "imageCaptions": [],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A9_%C4%8Dervnov%C3%A9_povst%C3%A1n%C3%AD",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "Barricades and cannon (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 789: Barikády a děla (YouTube)",
+            "zh": "街垒和大炮（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Barrikaden und Kanonen (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=mWq1pJFxo1E"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "Havlíček in those stormy days, with his own reports (Wikisource, in Czech)",
+            "cz": "Karel Tůma: Karel Havlíček Borovský, kapitola V dnech bouřlivých (Wikizdroje)",
+            "zh": "风暴中的哈夫利切克，附他自己的报道（维基文库，捷克语）",
+            "de": "Havlíček in jenen stürmischen Tagen, mit seinen eigenen Berichten (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Karel_Havl%C3%AD%C4%8Dek_Borovsk%C3%BD_(T%C5%AFma)/XVII._V_dnech_bou%C5%99liv%C3%BDch"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    }
+  }
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

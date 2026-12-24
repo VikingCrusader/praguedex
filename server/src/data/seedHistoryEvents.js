@@ -44716,15 +44716,6 @@ export const historyEvents = [
           "zh": "荣格曼的青铜坐像，1878年揭幕，广场也以他命名",
           "de": "Jungmann in Bronze, 1878 enthüllt auf dem Platz, der seinen Namen trägt"
         }
-      },
-      {
-        "slug": "olsanske-hrbitovy",
-        "relation": {
-          "en": "Jungmann is buried here",
-          "cz": "Tady je Jungmann pohřben",
-          "zh": "荣格曼葬在这里",
-          "de": "Hier liegt Jungmann begraben"
-        }
       }
     ],
     "images": [
@@ -47403,6 +47394,166 @@ export const historyEvents = [
           "url": "https://english.radio.cz/reconstruction-prague-castle-under-empress-maria-theresa-8192375"
         }
       ]
+    }
+  },
+  // Sources: V. Zelený, Život Josefa Jungmanna (archive.org; both quotes, pp. 297-325: progress by letter, helpers, the son's death on 24 Dec 1833, chancellor's refusal, Matice česká, Petersburg medal, Order of Leopold, the daughter); cs.wikipedia on the dictionary (slips, pluk/sleď); Acta MNP 2024 (4700 pages); Klementinum history (Academic Grammar School 1805-1883). The story that he sold a vineyard to pay for it is not in Zelený, so it is left out; čistonosoplena is not his word either.
+  {
+    "slug": "from-a-to-z-1839",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1839,
+    "year": {
+      "en": "1839",
+      "cz": "1839",
+      "zh": "1839年",
+      "de": "1839"
+    },
+    "title": {
+      "en": "A Hundred and Twenty Thousand Words",
+      "cz": "Sto dvacet tisíc slov",
+      "zh": "十二万个词",
+      "de": "Hundertzwanzigtausend Wörter"
+    },
+    "hookLine": {
+      "en": "One schoolteacher spent more than thirty years copying out a whole language, one word at a time.",
+      "cz": "Jeden gymnaziální profesor přes třicet let opisoval celý jazyk, slovo za slovem.",
+      "zh": "一位中学教师花了三十多年，把一门语言一个词一个词地抄了下来。",
+      "de": "Ein Gymnasiallehrer schrieb über dreißig Jahre lang eine ganze Sprache ab, Wort für Wort."
+    },
+    "summary": {
+      "zh": "1832年9月，[[link:short-of-words-1805]]约瑟夫·荣格曼[[/link]]给从前的学生[[link:the-spymaster-moves-in-1816]]席尔[[/link]]写信。他说，除了一样东西，自己现在什么都写不了：\n\n[[quote:0]]\n\n这是一部捷克语词典。[[link:short-of-words-1805]]当年翻译外国书，他老是缺词[[/link]]，就随手把缺的补进一本旧词典。补着补着，旧词典不够用了，他改用纸条，一个词写一张，还叫学生帮着抄。[[b]]刚动手的时候，他还不到三十岁。[[/b]]\n\n消息传开，各地的人都给他寄词。神父记下村里人的说法，当医生的弟弟从旧医书里摘词，连一位名声很坏的审查官也出了力。最肯下功夫的是施蒂里亚的一位捷克神父：他把多布罗夫斯基的德语捷克语词典整本倒过来，改成捷克语在前，抄好寄来。[[b]]可惜寄到的时候，荣格曼自己已经倒完了。[[/b]]\n\n捷克语里没有的词，他照老办法，向波兰语和俄语借。军队的“团”本来用德语词，他收进了 pluk。鲱鱼也得了个新名字，叫 sleď。有位朋友早就急了：这哪还是捷克语词典，成了全体斯拉夫人的词典。荣格曼照收不误。[[b]]今天的捷克人买鲱鱼，说的正是 sleď。[[/b]]\n\n别人写信报平安，他写信报字母。1818年，写到H。1821年，写完了L。1831年，到了U。1832年他病了三个来月，还是写满了250多个印张，[[b]]全是V开头的词。[[/b]]\n\n他儿子也叫约瑟夫，帮父亲编词典，也替父亲往外报字母。1833年12月，儿子病倒了，越来越重。就在那几天，荣格曼写完了词典，亲口告诉了他。[[b]]这是儿子听懂的最后一个消息，他很高兴。圣诞夜，他去世了。[[/b]]\n\n接下来要印，印书要钱。荣格曼请求维也纳，让各地官员帮忙征集订户。最高大臣的答复很客气：作品值得称赞，祝它顺利，[[b]]请求不予批准。[[/b]]国家博物馆有一笔专门出捷克语书的基金，愿意帮忙，可它自己也不宽裕，后来连本金都动用了。荣格曼写信给印刷所的主管：\n\n[[quote:1]]\n\n1834年10月，第一册出来了。南波希米亚一位教长感叹，自己怎么不是君主，不然就封荣格曼当亲王。俄国的科学院寄来一枚金质奖章，信上称他是“布拉格国家博物馆图书管理员”。[[b]]荣格曼在中学工作。他看出来了，院士们连扉页都没读。[[/b]]\n\n1839年，五大卷出齐，将近4700页，十二万个词。[[b]]捷克语排在前面，德语跟在后面。[[/b]]皇帝给他授了勋，以前没有哪位捷克作家得过。荣格曼自己都觉得稀奇：竟然是为了一本捷克语的书！可就在那个12月，他最疼爱的大女儿也走了。他后来说，那份高兴，几乎全被压了下去。\n\n许多年以前，[[link:please-complain-in-german-1785]]他在叔叔家吃饭，一句捷克语说到一半卡住了[[/link]]。[[b]]现在谁要是再卡住，可以去查荣格曼。[[/b]]",
+      "en": "In September 1832 [[link:short-of-words-1805]]Josef Jungmann[[/link]] wrote to [[link:the-spymaster-moves-in-1816]]František Šír[[/link]], once his pupil. There was only one thing he could still bring himself to write:\n\n[[quote:0]]\n\nIt was a dictionary of Czech. [[link:short-of-words-1805]]When he translated foreign books he kept running out of words[[/link]], so he added the missing ones to an old dictionary. Soon the old dictionary could not cope. He changed to slips of paper, one word on each, and set his pupils to copying too. [[b]]When he began, he was not yet thirty.[[/b]]\n\nWord got around, and people everywhere sent him theirs. Priests noted down how their villagers talked. His brother, a doctor, combed old medical books. Even a notorious censor helped. The hardest worker was a Czech priest in Styria, who took Dobrovský's whole German-Czech dictionary, turned it round so that the Czech came first, and posted it to Prague. [[b]]By the time it arrived, Jungmann had already done the same job himself.[[/b]]\n\nWhere Czech had no word, he did as before and borrowed from Polish and Russian. The army's regiment had gone by its German name; he put in pluk. The herring got a new name as well: sleď. One friend had protested long before that this would no longer be a Czech dictionary but one for all the Slavs. Jungmann went on borrowing. [[b]]Czechs buying herring today ask for sleď.[[/b]]\n\nOther people's letters say how they are. His said which letter he was on. In 1818 he was at H. In 1821 he finished L. In 1831 he reached U. In 1832 he was ill for some three months and still filled more than 250 printer's sheets, [[b]]all of them words beginning with V.[[/b]]\n\nHis son, another Josef, helped with the dictionary and passed on the news of the letters. In December 1833 the son fell ill, and grew worse. In those same days Jungmann finished the dictionary, and told him so himself. [[b]]It was the last news the son understood, and it made him happy. He died on Christmas Eve.[[/b]]\n\nNext it had to be printed, and printing costs money. Jungmann asked Vienna to let local officials sign up subscribers. The supreme chancellor answered most politely. The work was praiseworthy, he wished it every success, [[b]]and the request was refused.[[/b]] The National Museum had a fund for publishing books in Czech and was willing to help, but it was not rich either, and in the end it had to dip into its own capital. Jungmann wrote to the manager of the printing house:\n\n[[quote:1]]\n\nThe first part came out in October 1834. A provost in southern Bohemia sighed that if only he were a monarch, he would make Jungmann a prince. The Russian academy of sciences sent a gold medal, addressed to the \"librarian of the National Museum in Prague\". [[b]]Jungmann worked at a grammar school. The academicians, he concluded, had not even read the title page.[[/b]]\n\nBy 1839 all five volumes were out: nearly 4,700 pages and 120,000 words. [[b]]The Czech came first, and the German followed.[[/b]] The emperor gave him an order that no Czech writer had ever received. Jungmann himself could hardly get over it: and all for a Czech book! But that same December he lost his eldest daughter, his favourite. The joy, he wrote later, was almost entirely smothered.\n\nMany years before, [[link:please-complain-in-german-1785]]at dinner in his uncle's house, he had got stuck halfway through a Czech sentence[[/link]]. [[b]]Anyone who got stuck now could look it up in Jungmann.[[/b]]",
+      "cz": "V září 1832 psal [[link:short-of-words-1805]]Josef Jungmann[[/link]] [[link:the-spymaster-moves-in-1816]]Františku Šírovi[[/link]], svému někdejšímu žákovi. Psát prý už dokáže jen jednu jedinou věc:\n\n[[quote:0]]\n\nByl to slovník češtiny. [[link:short-of-words-1805]]Když překládal cizí knihy, pořád mu chyběla slova[[/link]], a tak si je doplňoval do starého slovníku. Ten brzy nestačil. Jungmann přešel na papírové cedulky, na každou jedno slovo, a opisovat dal i žákům. [[b]]Když začínal, nebylo mu ještě třicet.[[/b]]\n\nRozneslo se to a slova mu začali posílat lidé ze všech stran. Faráři zapisovali, jak se mluví na vsi. Bratr lékař vybíral slova ze starých lékařských knih. Přispěl dokonce i jeden nechvalně známý cenzor. Nejvíc se nadřel český kněz ve Štýrsku: celý Dobrovského německo-český slovník obrátil tak, aby čeština byla vpředu, a poslal ho do Prahy. [[b]]Než zásilka došla, měl Jungmann tutéž práci už hotovou.[[/b]]\n\nKde čeština slovo neměla, půjčoval si jako dřív z polštiny a z ruštiny. Vojenskému regimentu se říkalo německy; do slovníku dal pluk. Nové jméno dostal i herink: sleď. Jeden přítel už dávno protestoval, že to nebude český slovník, ale všeslovanský. Jungmann si půjčoval dál. [[b]]A Češi si dnes v obchodě říkají o sledě.[[/b]]\n\nJiní lidé v dopisech píšou, jak se mají. On psal, u kterého je písmene. Roku 1818 byl u H. Roku 1821 dokončil L. Roku 1831 došel k U. Roku 1832 asi tři měsíce prostonal, a přesto popsal přes 250 archů. [[b]]Samá slova od V.[[/b]]\n\nSe slovníkem mu pomáhal syn, také Josef, a zprávy o písmenech posílal dál i on. V prosinci 1833 syn onemocněl a bylo mu čím dál hůř. Právě v těch dnech Jungmann slovník dokončil a sám mu to řekl. [[b]]Byla to poslední zpráva, které syn rozuměl, a měl z ní radost. Na Štědrý den zemřel.[[/b]]\n\nTeď bylo třeba slovník vytisknout a tisk stojí peníze. Jungmann požádal Vídeň, aby směli předplatitele sbírat úředníci. Nejvyšší kancléř odpověděl velmi zdvořile. Dílo je chvályhodné, přeje mu mnoho zdaru [[b]]a žádosti nelze vyhovět.[[/b]] Národní muzeum mělo fond na vydávání českých knih, Matici českou. Pomoci chtěla, ale sama neměla nazbyt a nakonec musela sáhnout i do základního jmění. Jungmann napsal správci tiskárny:\n\n[[quote:1]]\n\nPrvní svazek vyšel v říjnu 1834. Probošt z Jindřichova Hradce litoval, že není mocnářem, hned by prý z Jungmanna udělal knížete. Ruská akademie věd poslala zlatou medaili a oslovila ho „pan bibliotekář Pražského národního museum“. [[b]]Jungmann působil na gymnáziu. Pochopil, že páni akademikové nečetli ani titulní list.[[/b]]\n\nRoku 1839 bylo venku všech pět dílů, skoro 4 700 stran a 120 000 slov. [[b]]Čeština stála vpředu, němčina až za ní.[[/b]] Císař mu udělil řád, jaký do té doby žádný český spisovatel nedostal. Jungmann se tomu sám divil: a to za českou knihu! Jenže téhož prosince mu zemřela nejstarší dcera, jeho miláček. Radost, napsal později, tím byla téměř celá potlačena.\n\nPřed mnoha lety [[link:please-complain-in-german-1785]]uvázl u strýce při obědě uprostřed české věty[[/link]]. [[b]]Kdo by uvázl teď, mohl se podívat do Jungmanna.[[/b]]",
+      "de": "Im September 1832 schrieb [[link:short-of-words-1805]]Josef Jungmann[[/link]] an [[link:the-spymaster-moves-in-1816]]František Šír[[/link]], seinen einstigen Schüler. Nur eines bringe er noch zu Papier:\n\n[[quote:0]]\n\nEs war ein Wörterbuch des Tschechischen. [[link:short-of-words-1805]]Beim Übersetzen fremder Bücher hatten ihm ständig Wörter gefehlt[[/link]], also trug er sie in ein altes Wörterbuch nach. Bald reichte das alte nicht mehr. Er stieg auf Zettel um, auf jeden ein Wort, und ließ auch seine Schüler abschreiben. [[b]]Als er anfing, war er noch keine dreißig.[[/b]]\n\nDas sprach sich herum, und von überall schickte man ihm Wörter. Pfarrer notierten, wie man im Dorf redete. Sein Bruder, ein Arzt, durchsuchte alte medizinische Bücher. Sogar ein berüchtigter Zensor half mit. Am fleißigsten war ein tschechischer Priester in der Steiermark: Er drehte Dobrovskýs ganzes deutsch-tschechisches Wörterbuch um, sodass das Tschechische vorn stand, und schickte es nach Prag. [[b]]Als es ankam, hatte Jungmann dieselbe Arbeit schon selbst erledigt.[[/b]]\n\nWo dem Tschechischen ein Wort fehlte, borgte er wie früher beim Polnischen und beim Russischen. Das Regiment hatte bisher seinen deutschen Namen getragen; er nahm pluk auf. Auch der Hering bekam einen neuen Namen: sleď. Ein Freund hatte schon lange vorher protestiert, das werde kein tschechisches Wörterbuch mehr, sondern eines für alle Slawen. Jungmann borgte weiter. [[b]]Wer in Tschechien heute Hering kauft, verlangt sleď.[[/b]]\n\nAndere Leute schreiben in Briefen, wie es ihnen geht. Er schrieb, bei welchem Buchstaben er war. 1818 war er bei H. 1821 wurde er mit L fertig. 1831 kam er zu U. 1832 war er rund drei Monate krank und füllte trotzdem mehr als 250 Bogen, [[b]]lauter Wörter mit V.[[/b]]\n\nSein Sohn, auch ein Josef, half am Wörterbuch mit und gab die Nachrichten von den Buchstaben weiter. Im Dezember 1833 wurde der Sohn krank, und es ging ihm immer schlechter. In denselben Tagen beendete Jungmann das Wörterbuch und sagte es ihm selbst. [[b]]Es war die letzte Nachricht, die der Sohn verstand, und er freute sich darüber. Er starb am Heiligen Abend.[[/b]]\n\nNun musste gedruckt werden, und Drucken kostet Geld. Jungmann bat Wien, die Beamten im Land Subskribenten sammeln zu lassen. Der Oberste Kanzler antwortete überaus höflich. Das Werk sei lobenswert, er wünsche ihm bestes Gedeihen, [[b]]und das Gesuch sei abgelehnt.[[/b]] Das Nationalmuseum hatte einen Fonds für Bücher auf Tschechisch und wollte helfen, war aber selbst nicht reich und musste am Ende sein eigenes Kapital angreifen. Jungmann schrieb an den Leiter der Druckerei:\n\n[[quote:1]]\n\nIm Oktober 1834 erschien das erste Heft. Ein Propst in Südböhmen seufzte, wäre er doch nur Monarch, dann würde er Jungmann zum Fürsten machen. Die russische Akademie der Wissenschaften schickte eine Goldmedaille, adressiert an den „Bibliothekar des Nationalmuseums in Prag“. [[b]]Jungmann arbeitete an einem Gymnasium. Die Herren Akademiker, folgerte er, hatten nicht einmal das Titelblatt gelesen.[[/b]]\n\n1839 lagen alle fünf Bände vor: fast 4700 Seiten und 120 000 Wörter. [[b]]Das Tschechische stand vorn, das Deutsche dahinter.[[/b]] Der Kaiser verlieh ihm einen Orden, den noch kein tschechischer Schriftsteller bekommen hatte. Jungmann staunte selbst: und das für ein tschechisches Buch! Doch im selben Dezember verlor er seine älteste Tochter, seinen Liebling. Die Freude, schrieb er später, sei dadurch fast ganz erstickt worden.\n\nViele Jahre zuvor war er [[link:please-complain-in-german-1785]]beim Essen im Haus seines Onkels mitten in einem tschechischen Satz stecken geblieben[[/link]]. [[b]]Wer jetzt stecken blieb, konnte im Jungmann nachschlagen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "When I have to write anything other than the dictionary, I feel as though I were committing sacrilege. That is how used I have grown to this yoke and this drudgery.",
+          "cz": "Jest mi, když něco jiného psáti mám nežli slovník, jako bych svatokrádež páchal; tak jsem navykl tomu jhu a té práci robotné.",
+          "zh": "要我写词典以外的东西，我就觉得自己犯了渎圣罪。这副轭，这份苦役，我已经习惯到了这个地步。",
+          "de": "Wenn ich etwas anderes schreiben soll als das Wörterbuch, ist mir, als beginge ich einen Kirchenraub. So sehr habe ich mich an dieses Joch und diese Fronarbeit gewöhnt."
+        },
+        "attribution": {
+          "en": "Josef Jungmann to František Šír, 1 September 1832",
+          "cz": "Josef Jungmann Františku Šírovi, 1. září 1832",
+          "zh": "约瑟夫·荣格曼致弗朗蒂谢克·席尔，1832年9月1日",
+          "de": "Josef Jungmann an František Šír, 1. September 1832"
+        }
+      },
+      {
+        "text": {
+          "en": "I stuff into the Dictionary every kreuzer I can scrape from my salary, all the rent from my house and whatever else I can get hold of, and I still do not know whether it will ever come back to me.",
+          "cz": "Já strkám do Slovníka každý krejcar ze salarium nuzně uspořený, celou činži z domu a kde co dobudu, a nevím posud, jestli se mi to vrátí, čili nic.",
+          "zh": "从薪水里抠出来的每一个铜板，房子收来的全部租金，还有别处弄到的钱，我统统塞进了词典。到现在还不知道，这些钱回不回得来。",
+          "de": "Ich stopfe jeden Kreuzer ins Wörterbuch, den ich mir vom Gehalt abspare, die ganze Miete aus dem Haus und was ich sonst auftreibe, und weiß noch immer nicht, ob ich es je zurückbekomme."
+        },
+        "attribution": {
+          "en": "Josef Jungmann to Václav Špinka, manager of the printing house, about 1836",
+          "cz": "Josef Jungmann Václavu Špinkovi, správci tiskárny, kolem roku 1836",
+          "zh": "约瑟夫·荣格曼致印刷所主管瓦茨拉夫·什平卡，约1836年",
+          "de": "Josef Jungmann an Václav Špinka, den Leiter der Druckerei, um 1836"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "litomerice",
+        "relation": {
+          "en": "Jungmann taught at the grammar school here when he began collecting words",
+          "cz": "Na zdejším gymnáziu Jungmann učil, když začal sbírat slova",
+          "zh": "荣格曼开始收集词的时候，正在这里的中学教书",
+          "de": "Hier unterrichtete Jungmann am Gymnasium, als er Wörter zu sammeln begann"
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "Its fund for Czech books, Matice česká, helped to pay for the printing",
+          "cz": "Jeho fond na vydávání českých knih, Matice česká, pomohl zaplatit tisk",
+          "zh": "博物馆的捷克语出版基金“捷克之母”帮忙付了印刷费",
+          "de": "Sein Fonds für tschechische Bücher, die Matice česká, half den Druck zu bezahlen"
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The grammar school in the Klementinum, where Jungmann worked from 1815",
+          "cz": "V Klementinu sídlilo gymnázium, kde Jungmann od roku 1815 působil",
+          "zh": "荣格曼从1815年起工作的中学，就在克莱门特学院里",
+          "de": "Im Klementinum war das Gymnasium untergebracht, an dem Jungmann ab 1815 wirkte"
+        }
+      },
+      {
+        "slug": "pomnik-josefa-jungmanna",
+        "relation": {
+          "en": "Jungmann in bronze, a short walk from the street where he lived and worked on the dictionary",
+          "cz": "Jungmann v bronzu, kousek od ulice, kde bydlel a psal slovník",
+          "zh": "荣格曼的青铜坐像，离他住过、编过词典的那条街没几步路",
+          "de": "Jungmann in Bronze, nur ein paar Schritte von der Straße, in der er wohnte und am Wörterbuch schrieb"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Jungmann died in November 1847 and is buried here",
+          "cz": "Jungmann zemřel v listopadu 1847 a je tu pohřben",
+          "zh": "荣格曼1847年11月去世，葬在这里",
+          "de": "Jungmann starb im November 1847 und liegt hier begraben"
+        }
+      }
+    ],
+    "images": [
+      "/history/from-a-to-z-1839.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Winter 1832, in Jungmann's study. The door opens, and the words begin to fly. His son catches one, and his daughter has nowhere to step.",
+        "cz": "Zima 1832 v Jungmannově pracovně. Otevřou se dveře a slova se rozletí. Syn jedno chytá a dcera nemá kam šlápnout.",
+        "zh": "1832年冬天，荣格曼的书房。门一开，词就飞了起来。儿子伸手抓住一个，女儿找不到地方下脚。",
+        "de": "Winter 1832 in Jungmanns Arbeitszimmer. Die Tür geht auf, und die Wörter fliegen los. Der Sohn fängt eines, und die Tochter weiß nicht, wohin sie treten soll."
+      }
+    ],
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "A–Ž",
+          "description": {
+            "en": "Leaf through volume one of the dictionary, A to J, scanned by the Bavarian State Library",
+            "cz": "První díl slovníku k prolistování, A až J, digitální kopie Bavorské státní knihovny",
+            "zh": "翻一翻这部词典的第一卷，A到J，巴伐利亚国家图书馆的扫描版",
+            "de": "Im ersten Band des Wörterbuchs blättern, A bis J, digitalisiert von der Bayerischen Staatsbibliothek"
+          },
+          "url": "https://www.digitale-sammlungen.de/en/view/bsb10810686?page=7"
+        },
+        {
+          "label": "1773–1847",
+          "description": {
+            "en": "Josef Jungmann, a short portrait from the series 72 Names of Czech History (YouTube, in Czech)",
+            "cz": "Josef Jungmann, krátký portrét z cyklu 72 jmen české historie (YouTube)",
+            "zh": "约瑟夫·荣格曼小传，选自《捷克历史上的72个名字》（YouTube，捷克语）",
+            "de": "Josef Jungmann, ein kurzes Porträt aus der Reihe 72 Namen der tschechischen Geschichte (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=k_LZJArJe-4"
+        },
+        {
+          "label": "1800",
+          "description": {
+            "en": "Jungmann the teacher and the words he brought into Czech, two minutes from Czech Radio (YouTube, in Czech)",
+            "cz": "Jungmann učitel a slova, která dal češtině, dvě minuty z Českého rozhlasu (YouTube)",
+            "zh": "教书的荣格曼和他带进捷克语的词，捷克广播电台，两分钟（YouTube，捷克语）",
+            "de": "Jungmann als Lehrer und die Wörter, die er dem Tschechischen gab, zwei Minuten vom Tschechischen Rundfunk (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=7ZcfcxN3Hpc"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
     }
   },
 ];

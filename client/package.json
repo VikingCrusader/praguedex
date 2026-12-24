@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "test": "jest",
     "test:e2e": "playwright test",
+    "audit:tw": "node --no-warnings scripts/auditZhTW.mjs",
     "generate:covers": "node scripts/generateCoverManifest.mjs",
     "generate:assets": "node scripts/generateCoverManifest.mjs && node scripts/generateHistoryImageSizes.mjs"
   },

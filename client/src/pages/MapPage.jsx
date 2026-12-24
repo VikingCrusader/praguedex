@@ -3,7 +3,7 @@ import { useState, useEffect, useLayoutEffect, useMemo, useRef, useCallback } fr
 import { useNavigate } from 'react-router-dom';
 import { locationAPI, checkinAPI } from '../services/api';
 import { loadLocation, initialLocation } from '../utils/locationCache';
-import { useLang, useT, useConvert } from '../context/LanguageContext';
+import { useLang, useT, useConvert, zhNameIncludes } from '../context/LanguageContext';
 import { useAuth } from '../context/AuthContext';
 import { getLocName } from '../utils/locName';
 import { getCurrentPosition, haversineDistance, formatDistance } from '../utils/geolocation';
@@ -192,7 +192,7 @@ export default function MapPage() {
       list = list.filter(l =>
         l.name.toLowerCase().includes(q) ||
         l.localizedNames?.cz?.toLowerCase().includes(q) || l.localizedNames?.de?.toLowerCase().includes(q) ||
-        l.localizedNames?.zh?.includes(search.trim())
+        zhNameIncludes(l.localizedNames?.zh, search.trim())
       );
     }
     return list;

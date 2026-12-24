@@ -1,3 +1,4 @@
+import { zhNameIncludes } from '../context/LanguageContext';
 import { haversineDistance } from './geolocation';
 
 // What Explore and the Map both ask of a card pack.
@@ -14,7 +15,7 @@ export function packMatches(pack, search, labels) {
   const trimmed = search.trim();
   const q = trimmed.toLowerCase();
   const named = !trimmed || pack.name.toLowerCase().includes(q)
-    || pack.localizedNames?.cz?.toLowerCase().includes(q) || pack.localizedNames?.de?.toLowerCase().includes(q) || pack.localizedNames?.zh?.includes(trimmed);
+    || pack.localizedNames?.cz?.toLowerCase().includes(q) || pack.localizedNames?.de?.toLowerCase().includes(q) || zhNameIncludes(pack.localizedNames?.zh, trimmed);
   return named && [...labels].every(label => (pack.labels || []).includes(label));
 }
 

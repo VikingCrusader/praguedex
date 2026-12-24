@@ -4,7 +4,7 @@
 
 - public/fonts/zhuque-title.woff2: 朱雀仿宋 (Zhuque Fangsong v0.212, OFL), cut
   down to the characters the Chinese titles (Explore, History) can show, in Simplified and in
-  Traditional (converted with opencc-js, as the app does): the zh title
+  Traditional (converted with src/utils/zhTW, as the app does): the zh title
   strings in LanguageContext.jsx, "布拉格{n}区", and the zh quarter names in
   utils/pragueQuarters.js. Rerun after changing any of those.
 - public/fonts/title-digits.woff2: just 0-9 from Manufacturing Consent (OFL),
@@ -43,6 +43,7 @@ Needs fontTools and brotli (pip install fonttools brotli) and node (for
 opencc-js from client/node_modules). The source fonts are downloaded into a
 temp folder on first run.
 """
+import hashlib
 import io
 import json
 import os
@@ -95,33 +96,53 @@ def title_chars():
     zh = lang[lang.index('  zh: {'):]
     zh = zh[:zh.index('\n  },')]
     text = ''
-    for key in ('explore.title', 'explore.titleCity', 'explore.titleGuest', 'detail.district',
-                'history.heroTitle', 'explore.myCollection', 'dashboard.title',
-                'dashboard.titleGuest', 'ach.title', 'leaderboard.title', 'privacy.title',
-                'nav.more', 'auth.login', 'auth.register', 'draw.modeHunt'):
+    # Every page title: all keys named *.title..., so a new one (the Packs view,
+    # My Collections, the map) can't be forgotten, and the few named otherwise.
+    keys = sorted(set(re.findall(r"'(\w+\.title\w*)': '", zh)))
+    for key in keys + ['detail.district', 'history.heroTitle', 'explore.myCollection',
+                       'nav.more', 'auth.login', 'auth.register', 'draw.modeHunt']:
         m = re.search(r"'%s': '([^']*)'" % re.escape(key), zh)
         if not m:
             sys.exit('missing zh string ' + key)
         text += m.group(1).replace('{n}', '')
+    rarity = open(os.path.join(ROOT, 'src', 'utils', 'rarity.js'), encoding='utf-8').read()
+    text += re.search(r"zh: \{[^}]*expedition: '([^']*)'", rarity).group(1)
     quarters = open(os.path.join(ROOT, 'src', 'utils', 'pragueQuarters.js'), encoding='utf-8').read()
     text += ''.join(re.findall(r"zh: '([^']*)'", quarters))
     guide = open(os.path.join(ROOT, 'src', 'utils', 'guideContent.js'), encoding='utf-8').read()
     text += re.search(r'title: "(探[^"]*)"', guide).group(1)
-    # Traditional, converted the same way LanguageContext's useConvert does.
-    js = ("const OpenCC = require('opencc-js');"
-          "const c = OpenCC.Converter({ from: 'cn', to: 'tw' });"
-          "process.stdout.write(JSON.stringify(c(JSON.parse(process.argv[1]))));")
-    tw = json.loads(subprocess.run(['node', '-e', js, json.dumps(text)], cwd=ROOT,
-                                   capture_output=True, text=True, encoding='utf-8', check=True).stdout)
-    return ''.join(sorted(set(text + tw) - set(' ')))
+    # Traditional, with the app's own converter (one title a line).
+    tw = to_traditional(text)
+    return ''.join(sorted(set(text + tw) - set(' \n')))
+
+
+def build_titles():
+    """The title fonts, plus what keeps them right: the list of characters
+    (src/__tests__/titleFont.test.js checks every title against it) and a
+    version in the CSS address. Browsers keep /fonts/ files for a week, so
+    without a new address a phone goes on using the old, smaller subset."""
+    chars = title_chars()
+    build(source('zhuque.ttf'), os.path.join(OUT, 'zhuque-title.woff2'), chars)
+    build(source('mc.ttf'), os.path.join(OUT, 'title-digits.woff2'), '0123456789')
+    with open(os.path.join(ROOT, 'scripts', 'zhuqueTitleChars.txt'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(chars + '\n')
+    path = os.path.join(ROOT, 'src', 'styles', 'global.css')
+    css = open(path, encoding='utf-8', newline='').read()
+    for name in ('zhuque-title', 'title-digits'):
+        data = open(os.path.join(OUT, name + '.woff2'), 'rb').read()
+        css, n = re.subn(r'/fonts/%s\.woff2(\?v=\w+)?' % name,
+                         '/fonts/%s.woff2?v=%s' % (name, hashlib.sha256(data).hexdigest()[:8]), css)
+        if n != 1:
+            sys.exit('expected one address of %s in global.css, found %d' % (name, n))
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        f.write(css)
 
 
 def to_traditional(text):
-    js = ("const OpenCC = require('opencc-js');"
-          "const c = OpenCC.Converter({ from: 'cn', to: 'tw' });"
+    js = ("import { toTW } from './src/utils/zhTW/index.js';"
           "let s = ''; process.stdin.on('data', d => s += d);"
-          "process.stdin.on('end', () => process.stdout.write(c(s)));")
-    return subprocess.run(['node', '-e', js], input=text, cwd=ROOT, capture_output=True,
+          "process.stdin.on('end', () => process.stdout.write(toTW(s)));")
+    return subprocess.run(['node', '--no-warnings', '--input-type=module', '-e', js], input=text, cwd=ROOT, capture_output=True,
                           text=True, encoding='utf-8', check=True).stdout
 
 
@@ -218,8 +239,7 @@ def build_slices(src, family, original, folder, css, extra='', first=250, rest=5
 
 
 PARTS = {
-    'title': lambda: (build(source('zhuque.ttf'), os.path.join(OUT, 'zhuque-title.woff2'), title_chars()),
-                      build(source('mc.ttf'), os.path.join(OUT, 'title-digits.woff2'), '0123456789')),
+    'title': build_titles,
     'history': lambda: build(source('zhuque.ttf'), os.path.join(OUT, 'zhuque-history.woff2'), history_chars()),
     'song': lambda: build_slices(source('neozhisong.ttf'), SONG_NAME, '霞鹜新致宋 (LXGW Neo ZhiSong', SONG_DIR, SONG_CSS),
     'hei': lambda: build_slices(source('neoxihei-screen.ttf'), HEI_NAME, '霞鹜新晰黑 屏幕阅读版 (LXGW Neo XiHei Screen',

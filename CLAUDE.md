@@ -19,6 +19,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | Treasure Hunt | `docs/treasure-hunt.md` |
 | Guide pictures | `docs/guide-illustrations.md` |
 | Frontend pages and components (Explore, Map, Guide, profile, showcase, detail windows, page turns, fonts, covers, PWA, consent) | `docs/frontend-ui.md` |
+| Traditional Chinese (繁體): conversion, Taiwanese words, the check after new content | `docs/zh-traditional.md` |
 | Story locking, admin-only edits, DB round trips, the card catalog | `docs/backend-notes.md` |
 
 ## Commands
@@ -117,7 +118,7 @@ Express with ES modules. Route groups:
 React 18 + Vite SPA on Vercel (`vercel.json` lives in `client/`). **Per-feature design decisions and gotchas are in `docs/frontend-ui.md` (Explore, Map, Guide, profile, card showcase, detail windows, page turns, fonts, covers, PWA, consent) and `docs/history-frontend.md`; read the relevant section before changing a page.**
 
 - **Routing** (`App.jsx`): all routes use `<ProtectedRoute guestOk>`, which auto-enters guest mode instead of redirecting to `/login`.
-- **State:** `AuthContext` (`user`, `guest`, `loading`); `LanguageContext` (`lang` en/cz/zh/de, `zhVariant` cn/tw, `useT(key)`, `useConvert()` via opencc-js).
+- **State:** `AuthContext` (`user`, `guest`, `loading`); `LanguageContext` (`lang` en/cz/zh/de, `zhVariant` cn/tw, `useT(key)`, `useConvert()` via `utils/zhTW`; after writing Chinese content run `npm run audit:tw` from `client/`, see `docs/zh-traditional.md`).
 - **German (de, since 2026-12-12):** everything but Location cards and the History Timeline has German (UI strings in `context/deStrings.js`, `de` keys/`_de` fields in the data files, `areaGuides/de.js`); card names have German (`localizedNames.de`), card stories and History fall back to English for now. New UI text or non-card/non-History content needs `de` too. Level titles via `levelTitle()`, number/date locales via `utils/langLocale.js`.
 - **API layer** (`services/api.js`): one axios instance (`localhost:5000` in dev, `prague-stories-api.onrender.com` in prod), JWT from `localStorage`; its response interceptor dispatches achievement unlocks and check-in rewards.
 - **i18n:** all UI strings are in the `T` object in `LanguageContext.jsx`. `name` IS the English display field (generic terms translated, proper names stay Czech); always set `localizedNames.cz`/`.zh`/`.de` with any name change (German: the historical pre-1939 German name where one was really in use, never an occupation-era one).

@@ -9,7 +9,7 @@ import { useExploreEntrance } from '../../hooks/useExploreEntrance';
 import { getLocalCoverPath, toThumbPath, toCloudThumbUrl } from '../../utils/localCover';
 import { useAfterTurn } from '../shared/PageTurn';
 import { viewportRect } from '../../utils/fitPage';
-import { useT, useLang, useConvert } from '../../context/LanguageContext';
+import { useT, useLang, useConvert, zhNameIncludes } from '../../context/LanguageContext';
 import LabelFilterGroups from './LabelFilterGroups';
 import { RARITY_VAR, RARITY_LABEL, RARITY_ICON, CITY_RARITIES, ALL_RARITIES, withSecret, hasSecretCard } from '../../utils/rarity';
 import { NEARBY_REVEAL_M, NEARBY_PACK_M } from '../../utils/geolocation';
@@ -173,7 +173,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
       list = list.filter(l =>
         l.name.toLowerCase().includes(q) ||
         l.localizedNames?.cz?.toLowerCase().includes(q) || l.localizedNames?.de?.toLowerCase().includes(q) ||
-        l.localizedNames?.zh?.includes(trimmed)
+        zhNameIncludes(l.localizedNames?.zh, trimmed)
       );
     }
     list = [...list].sort((a, b) => {

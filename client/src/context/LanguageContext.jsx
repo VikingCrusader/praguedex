@@ -2,13 +2,8 @@ import { createContext, useContext, useEffect, useState } from 'react';
 import { ensureFonts } from '../utils/fontLoader';
 import DE_STRINGS from './deStrings';
 
-const TW_OVERRIDES = [
-  ['服務器', '伺服器'],
-  ['軟件', '軟體'],
-  ['地鐵', '捷運'],
-];
-
-// The Simplified → Traditional dictionary (opencc-js) is about 0.5 MB gzipped,
+// The Simplified → Traditional converter (utils/zhTW: opencc-js with our own
+// dictionary of names and Taiwanese words) is about 0.5 MB gzipped,
 // half of what the app would download otherwise, and only readers of 繁體
 // need it: it is fetched on its own, once 繁體 is chosen (2026-11-27). Until
 // it is there, text stays Simplified; LanguageProvider re-renders when it lands.
@@ -16,8 +11,8 @@ let _toTW = null;
 let _twLoad = null;
 export function loadTW() {
   if (!_twLoad) {
-    _twLoad = import('opencc-js/cn2t')
-      .then(OpenCC => { _toTW = OpenCC.Converter({ from: 'cn', to: 'tw' }); })
+    _twLoad = import('../utils/zhTW')
+      .then(module => { _toTW = module.toTW; })
       .catch(err => { _twLoad = null; throw err; });
   }
   return _twLoad;
@@ -33,15 +28,13 @@ try {
 } catch (_) { /* no storage */ }
 
 export function toTW(str) {
-  if (!_toTW) return str;
-  let result = _toTW(str);
-  for (const [from, to] of TW_OVERRIDES) result = result.replaceAll(from, to);
-  // Metres are 公尺 in Taiwan. Only a 米 right after a number is a length
-  // ("100米", "三百米"), so names like 斯米霍夫 or 米蘭 stay as they are.
-  // 千米 (kilometre) becomes 公里, not 千公尺.
-  return result
-    .replace(/([0-9〇零一二三四五六七八九十百萬])(\s*)千米/g, '$1$2公里')
-    .replace(/([0-9〇零一二三四五六七八九十百千萬])(\s*)米(?![蘭開])/g, '$1$2公尺');
+  return _toTW ? _toTW(str) : str;
+}
+
+// Does a Chinese name contain what was typed? In either script: a 繁體 reader
+// types the name as it is shown (飯店), which the Simplified name lacks.
+export function zhNameIncludes(name, query) {
+  return Boolean(name) && (name.includes(query) || toTW(name).includes(query));
 }
 
 const T = {

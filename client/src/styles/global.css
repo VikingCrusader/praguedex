@@ -915,12 +915,12 @@ html[data-lang="zh"] .explore-title {
    string or quarter name. Overrides the WenKai rule above. */
 @font-face {
   font-family: "Zhuque Title";
-  src: url("/fonts/zhuque-title.woff2") format("woff2");
+  src: url("/fonts/zhuque-title.woff2?v=130edc87") format("woff2");
   font-display: swap;
 }
 @font-face {
   font-family: "Title Digits";
-  src: url("/fonts/title-digits.woff2") format("woff2");
+  src: url("/fonts/title-digits.woff2?v=fc4bbcf1") format("woff2");
   unicode-range: U+0030-0039;
   size-adjust: 115%;
   font-display: swap;
@@ -1605,6 +1605,11 @@ html[data-lang="zh"] :is(#root, body) h1.px-title:not(.app-topbar__title-text) {
   font-family: "Title Digits", "Zhuque Title", "Praguedex Song", serif !important;
   -webkit-text-stroke: 0.025em currentColor;
   letter-spacing: 0.02em !important;
+}
+/* Another player's page is headed by their name, which can hold any character,
+   so it uses the whole Song font instead of the small title subset. */
+html[data-lang="zh"] :is(#root, body) .explorer-page h1.px-title:not(.app-topbar__title-text) {
+  font-family: var(--reading-font) !important;
 }
 html[data-lang="zh"] :is(#root, body) h1:is(.achievements-title, .dashboard-title, .leaderboard-title, .privacy-title) { font-size: 32px !important; line-height: 1.2; }
 html[data-lang="zh"] :is(#root, body) :is(.history-event__year, .history-event__reference-maps-link, .history-event__reference-maps-label, .navbar__user, .lang-tab--zh) {

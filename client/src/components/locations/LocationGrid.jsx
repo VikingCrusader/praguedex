@@ -3,7 +3,10 @@ import { createPortal } from 'react-dom';
 import LocationCard from './LocationCard';
 import PackCard from '../packs/PackCard';
 import { useCardPreview } from './CardPreview';
+import { GHOST_CARD_HTML, GHOST_COUNT } from '../../utils/ghostCard';
 import { useFitRows } from '../../hooks/useFitRows';
+import { useExploreEntrance } from '../../hooks/useExploreEntrance';
+import { getLocalCoverPath, toThumbPath, toCloudThumbUrl } from '../../utils/localCover';
 import { useAfterTurn } from '../shared/PageTurn';
 import { viewportRect } from '../../utils/fitPage';
 import { useT, useLang, useConvert } from '../../context/LanguageContext';
@@ -25,11 +28,13 @@ export const SORT_KEY = { distance: 'grid.sortDistance', newest: 'grid.sortNewes
 // (each with a cover image, a label-fit measurement and a ResizeObserver) made
 // every search keystroke stall.
 const PAGE_SIZE = 60;
-// While the page turns in, only a screen of cards (see useAfterTurn): as many
-// as were in view last time plus a row, measured below, so nothing in view
-// pops in late; 40 until the first measurement.
-let firstScreenCards = 40;
 
+// The picture a card shows in the grid, as LocationCard picks it (packs: none).
+function coverThumb(item) {
+  if (!item.coordinates) return null;
+  const local = getLocalCoverPath(item.slug, item.coverImage);
+  return local ? toThumbPath(local) : item.coverImage ? toCloudThumbUrl(item.coverImage) : null;
+}
 // `onCollectionChange` (optional) hears whether "My Collections" is on, so
 // the page header can react to it (ExplorePage's showcase hint).
 // `wide` (Explore on a 2K screen) puts the search, filters and count into
@@ -37,7 +42,9 @@ let firstScreenCards = 40;
 // for the filters that are on into `appliedSlot`.
 // `initialFilter` ({ rarity, label }) opens the grid already filtered, e.g. on
 // Expedition from the nudge on the profile's empty expedition strip.
-export default function LocationGrid({ locations: scopedLocations, collectionLocations, onCardClick, scopeToggle, hideOutsideLabel, onCollectionChange, onRarityChange, onPacksChange, initialFilter, wide = false, fitRows = 0, filterSlot = null, appliedSlot = null, exitSlot = null, exitInBar = false, loadTreasures = null, renderApplied, onCountChange, filtersFolded = false, onToggleFilters, filterExtraCount = 0, onClearFilters, onViewFilters, onFilterCount, toolbarExtra = null, packs = [], onPackClick, areaChosen = false, signedIn = false, nearPacksAsBanner = false }) {
+// `loading`: the list isn't here yet, so grey ghost cards stand in the grid and a
+// grey bar where the count goes.
+export default function LocationGrid({ locations: scopedLocations, collectionLocations, onCardClick, scopeToggle, hideOutsideLabel, onCollectionChange, onRarityChange, onPacksChange, initialFilter, wide = false, fitRows = 0, filterSlot = null, appliedSlot = null, exitSlot = null, exitInBar = false, loadTreasures = null, renderApplied, onCountChange, filtersFolded = false, onToggleFilters, filterExtraCount = 0, onClearFilters, onViewFilters, onFilterCount, toolbarExtra = null, packs = [], onPackClick, areaChosen = false, signedIn = false, nearPacksAsBanner = false, loading = false }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -75,7 +82,6 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
   const [search, setSearch]                 = useState('');
   const [visibleCount, setVisibleCount]     = useState(PAGE_SIZE);
   const afterTurn = useAfterTurn();
-  const mountCount = afterTurn ? visibleCount : Math.min(visibleCount, firstScreenCards);
   // Filter against a deferred copy so the input itself stays responsive while
   // the grid catches up in a lower-priority render.
   const deferredSearch = useDeferredValue(search);
@@ -267,23 +273,17 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
   const hasSecret = hasSecretCard(scopedLocations) || hasSecretCard(collectionLocations);
   const rarityOptions = cityScoped ? CITY_RARITIES : withSecret(ALL_RARITIES, hasSecret);
 
-  // Not while the page turns in: the short first frame keeps the sentinel in
-  // view, and it would keep asking for more cards that aren't shown yet.
-  const hasMore = afterTurn && visibleCount < gridItems.length;
-  // How many cards a screen holds, for the next turn's first frame.
-  useEffect(() => {
-    if (!afterTurn) return undefined;
-    const frame = requestAnimationFrame(() => {
-      const grid = gridRef.current;
-      if (!grid || window.scrollY > 0) return;
-      const items = [...grid.children];
-      const inView = items.filter(el => viewportRect(el).top < window.innerHeight).length;
-      if (!inView || inView === items.length) return; // the grid doesn't fill the screen: nothing to learn
-      const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').length || 1;
-      firstScreenCards = Math.min(PAGE_SIZE, Math.ceil(inView / columns) * columns + columns);
-    });
-    return () => cancelAnimationFrame(frame);
-  }, [afterTurn, gridItems.length > 0]);
+  // Ghost cards while the list loads and the page turns in, then the cards row
+  // by row over them (hooks/useExploreEntrance.js).
+  const { mounted, entering } = useExploreEntrance(gridRef, {
+    ready: !loading && afterTurn,
+    page: PAGE_SIZE,
+    coversOf: n => gridItems.slice(0, n).map(coverThumb).filter(Boolean),
+  });
+  const mountCount = loading ? 0 : Math.min(visibleCount, mounted);
+  const ghosts = !loading && !entering ? 0 : loading ? GHOST_COUNT : Math.min(GHOST_COUNT, gridItems.length);
+  // Not before the first page is filled: the sentinel is in view until then.
+  const hasMore = !loading && mounted === Infinity && visibleCount < gridItems.length;
   const { handlers: previewHandlers, preview } = useCardPreview(filtered, shownPacks);
 
   useEffect(() => {
@@ -446,7 +446,9 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
     </div>
   );
   const statsOpenCollection = !discovered && unlocked > 0;
-  const stats = packsOnly ? (
+  const stats = loading ? (
+    <p className="explore-stats" style={{ margin: 0, minHeight: wide ? undefined : 36, display: 'flex', alignItems: 'center' }} aria-hidden="true"><i className="ghost-bar" style={{ width: 150, height: '1em' }} /></p>
+  ) : packsOnly ? (
     <p className="explore-stats" style={{ margin: 0 }}>{convert(t('pack.count', { n: shownPacks.length, done: shownPacks.filter(p => p.completed).length }))}</p>
   ) : (
     // Outside the collection the count opens it (2026-12-12, user's call: on a
@@ -537,7 +539,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
         </div>
       </div>
 
-      {bannerPacks.length > 0 && (
+      {!loading && bannerPacks.length > 0 && (
         <div className={`near-packs${bannerPacks.length >= 3 ? ' near-packs--many' : ''}`}>
           <span className="near-packs__label">{convert(t('pack.nearby'))}</span>
           {bannerPacks.map(p => (
@@ -548,7 +550,7 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
           ))}
         </div>
       )}
-      <div ref={gridRef} className="location-grid" {...previewHandlers}>
+      <div ref={gridRef} className="location-grid" aria-busy={loading} data-enter={ghosts > 0 ? (mountCount > 0 ? 'play' : 'wait') : undefined} {...previewHandlers}>
         {gridItems.slice(0, mountCount).map(item => (item.coordinates ? (
           <LocationCard
             key={item._id}
@@ -559,7 +561,12 @@ export default function LocationGrid({ locations: scopedLocations, collectionLoc
             previewable
           />
         ) : <PackCard key={`pack-${item.slug}`} pack={item} onClick={onPackClick} previewable />))}
-        {shownCount === 0 && (
+        {/* The places still to be filled keep the grid's height; what shows is the layer behind. */}
+        {Array.from({ length: Math.max(0, ghosts - mountCount) }, (_, i) => (
+          <div key={`ghost-${ghosts - i}`} className="ghost-card" aria-hidden="true" dangerouslySetInnerHTML={{ __html: GHOST_CARD_HTML }} />
+        ))}
+        {ghosts > 0 && <div className="location-grid__ghosts" aria-hidden="true" dangerouslySetInnerHTML={{ __html: `<div class="ghost-card">${GHOST_CARD_HTML}</div>`.repeat(ghosts) }} />}
+        {!loading && shownCount === 0 && (
           <p style={{ color: 'var(--text-muted)', gridColumn: '1/-1', padding: 24 }}>
             {t('grid.noResults')}
           </p>

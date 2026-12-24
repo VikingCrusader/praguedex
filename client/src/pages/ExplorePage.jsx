@@ -14,7 +14,6 @@ import { RARITY_LABEL, useFindable } from '../utils/rarity';
 import { RARITY_QUIP, EXPLORE_TIPS, PACK_BLURB } from '../utils/filterBlurbs';
 import { areaIn, loadPragueAreas } from '../utils/pragueAreas';
 import { useAuth } from '../context/AuthContext';
-import { useExploreEntrance } from '../hooks/useExploreEntrance';
 import { useAfterTurn } from '../components/shared/PageTurn';
 import { useUserPosition } from '../hooks/useUserPosition';
 import { haversineDistance, NEARBY_REVEAL_M, formatDistance } from '../utils/geolocation';
@@ -51,7 +50,7 @@ export default function ExplorePage() {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
-  const { user, guest } = useAuth();
+  const { user, guest, loading: checking } = useAuth();
   const { state, search, key: locationKey } = useLocation();
   const navigate = useNavigate();
   const wide = useMedia(EXPLORE_SIDE_QUERY);
@@ -125,8 +124,11 @@ export default function ExplorePage() {
 
   // Refetched when the signed-in user changes, e.g. when a sign-in that
   // was retried in the background (AuthContext) lands after the first load.
+  // The page is already up during the sign-in check (App.jsx), but whose cards
+  // these are is only known after it.
   const userId = user?._id;
   useEffect(() => {
+    if (checking) return;
     const key = pageKey('locations', userId);
     const kept = pageCache.get(key);
     setLocations(kept ?? []);
@@ -136,7 +138,7 @@ export default function ExplorePage() {
       // dropped below (utils/rarity.js isFindable).
       .then(res => { pageCache.set(key, res.data); setLocations(res.data); })
       .finally(() => setLoading(false));
-  }, [userId]);
+  }, [userId, checking]);
 
   // The side column sits right under the navbar, which is taller on some widths.
   useLayoutEffect(() => {
@@ -144,7 +146,8 @@ export default function ExplorePage() {
     if (!wide || !nav) return undefined;
     const root = document.documentElement;
     const measure = () => root.style.setProperty('--navbar-h', `${nav.offsetHeight}px`);
-    measure();
+    // The observer's first call comes before the paint, with the layout done anyway;
+    // measuring here would force one more while the page mounts.
     const ro = new ResizeObserver(measure);
     ro.observe(nav);
     return () => { ro.disconnect(); root.style.removeProperty('--navbar-h'); };
@@ -355,10 +358,7 @@ export default function ExplorePage() {
   // In the 2K side column the main title fills the column's width too.
   useFitOneLine(titleRef, [titleText, pwaCollection, lang, loading, wide], { maxScale: areaActive ? 1 : pwaCollection ? (lang === 'zh' ? 0.85 : 1.5) : wide ? 1.8 : 1.5, growBelow: wide ? Infinity : 600 });
 
-  // The opening animation (side column or stacked, by the layout at that moment).
-  const pageRef = useRef(null);
   const afterTurn = useAfterTurn();
-  useExploreEntrance(pageRef, !loading, wide, afterTurn);
 
   // A guest's first visit: the welcome board, once the cards have dropped into
   // place and nothing else is open (GuideWelcome; the location consent dialog
@@ -468,6 +468,9 @@ export default function ExplorePage() {
             {!wide && isGuest && (
               <Link to="/guide" className="px-btn px-btn--gold explore-guide-btn explore-guide-btn--bar" data-guide-anchor="">{convert(t('explore.guideLink'))}</Link>
             )}
+            {!notPhone && checking && !PWA_LAYOUT && (
+              <div className="explore-level" aria-hidden="true"><i className="ghost-bar" style={{ width: '100%', height: 14 }} /></div>
+            )}
             {!notPhone && levelInfo && !topbarSlot && (
               <button type="button" className="explore-level" aria-label={t('explore.nextUp')} onClick={() => setDrawer('next')}>
                 <span className="explore-level__lv">Lv {levelInfo.level}</span>
@@ -547,6 +550,7 @@ export default function ExplorePage() {
   const grid = (
     <LocationGrid
       key={initialFilter ? locationKey : 'grid'}
+      loading={loading}
       locations={sortedLocations}
       collectionLocations={collectionLocations}
       onCardClick={handleCardClick}
@@ -605,7 +609,7 @@ export default function ExplorePage() {
   );
 
   return (
-    <div ref={pageRef} className={`explore-page${wide ? ' explore-page--wide' : ''}`}>
+    <div className={`explore-page${wide ? ' explore-page--wide' : ''}`}>
       {wide ? (
         <>
           <aside className="explore-side">
@@ -646,7 +650,8 @@ export default function ExplorePage() {
         <AreaGuideModal kind={areaGuide.kind} value={areaGuide.value} locations={locations} onClose={() => setAreaGuide(null)} />
       )}
 
-      {selectedSlug && (
+      {/* Not before the sign-in check is done: it may check in by itself (autoCheckIn). */}
+      {selectedSlug && !checking && (
         <LocationDetail
           slug={selectedSlug}
           preview={locations.find(l => l.slug === selectedSlug)}

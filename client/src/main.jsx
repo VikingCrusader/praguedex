@@ -16,10 +16,13 @@ import { preloadPages, preloadStartPage } from './utils/lazyPage';
 import { startEarlyFetches } from './utils/earlyFetch';
 
 applyAppMode();
-startEarlyFetches();
+const cardsIn = startEarlyFetches();
 preloadStartPage();
-// The other pages once start-up is over (index.html fires this after the splash).
-window.addEventListener('bootsplashdone', () => setTimeout(preloadPages, 300), { once: true });
+// The other pages once start-up is over: the boot shell (index.html) is gone
+// and the Dex has its cards and a moment for their covers, at most 8 s.
+window.addEventListener('bootshelldone', () => {
+  Promise.race([cardsIn, new Promise(done => setTimeout(done, 8000))]).then(() => setTimeout(preloadPages, 1000));
+}, { once: true });
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.register('/sw.js').catch(() => {});

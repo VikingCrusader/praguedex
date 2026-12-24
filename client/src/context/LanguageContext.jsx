@@ -24,11 +24,11 @@ export function loadTW() {
 }
 
 // Someone who reads in 繁體 starts the download right away, and the boot
-// splash (index.html) waits for it, so the first page is never Simplified.
+// shell (index.html) waits for it, so the first page is never Simplified.
 try {
   if (localStorage.getItem('lang') === 'zh' && localStorage.getItem('zhVariant') === 'tw') {
     const load = loadTW();
-    if (typeof window !== 'undefined') (window.bootSplashHolds ||= []).push(load.catch(() => {}));
+    if (typeof window !== 'undefined') (window.bootHolds ||= []).push(load.catch(() => {}));
   }
 } catch (_) { /* no storage */ }
 

@@ -35,9 +35,10 @@ export function useFitOneLine(ref, deps, { maxScale = 1.5, growBelow = 600 } = {
         el.style.setProperty('font-size', `${size}px`, 'important');
       }
     };
-    fit();
+    // The observer's first call comes before the paint, once the page has been
+    // laid out; fitting here as well would force a layout while it mounts.
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(fit) : null;
-    ro?.observe(el.parentElement);
+    if (ro) ro.observe(el.parentElement); else fit();
     document.fonts?.ready.then(fit);
     return () => ro?.disconnect();
     // eslint-disable-next-line react-hooks/exhaustive-deps

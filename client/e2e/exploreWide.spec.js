@@ -33,6 +33,7 @@ test('with the side column My Collections stays lit and disabled, and a long Bac
   const cards = page.locator('.explore-main .loc-card');
   const map = page.locator('.district-map__svg');
   const mapTop = async () => (await map.boundingBox()).y;
+  await expect(cards.first()).toBeVisible(); // the page has been painted, sizes are settled
   const start = await mapTop();
   await page.getByRole('button', { name: 'Collected', exact: true }).click();
   const back = page.getByRole('button', { name: 'Back to the Dex' });
@@ -115,7 +116,7 @@ test.describe('Explore on a 2K screen', () => {
     await page.goto('/explore');
     await page.locator('.district-map__area').first().waitFor();
     // Measure only after the entrance: the side column's blocks slide in from the left.
-    await expect(page.locator('.explore-page[data-enter]')).toHaveCount(0, { timeout: 10000 });
+    await expect(page.locator('.location-grid[data-enter]')).toHaveCount(0, { timeout: 10000 });
   });
 
   test('the title, filters and map sit in a side column, the cards fill the rest, nine to a row', async ({ page }) => {
@@ -536,9 +537,10 @@ test('the nearest-card row opens that card, and it comes first', async ({ browse
   await page.route('**/api/auth/me', route => route.fulfill({ json: { user: USER } }));
   await page.route('**/api/locations', route => route.fulfill({ json: CARDS }));
   await page.route('**/api/locations/*', route => route.fulfill({ json: { ...CARDS[1], description: { en: 'x', cz: 'x', zh: 'x' }, storyLocked: true } }));
+  await page.route('**/api/user/achievements', route => route.fulfill({ json: { achievements: [], levels: [] } }));
   await page.goto('/explore');
-  const row = page.locator('.explore-next__row').first();
-  await expect(row).toHaveClass(/explore-next__nearest/);
+  // By name: the next-level row joins above it once the achievements have loaded.
+  const row = page.locator('.explore-next__nearest');
   await row.click();
   await expect(page.locator('.px-modal--detail')).toBeVisible();
   await context.close();

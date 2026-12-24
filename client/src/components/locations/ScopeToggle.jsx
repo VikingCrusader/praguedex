@@ -27,7 +27,9 @@ export default function ScopeToggle({ cityOnly, onChange, className = '', style 
     thumb.style.opacity = '1';
     if (!el.hasAttribute('data-ready')) requestAnimationFrame(() => el.setAttribute('data-ready', ''));
   };
-  useLayoutEffect(place, [cityOnly, short]);
+  // On mount the observer below places it (before the paint, without forcing a layout).
+  const placed = useRef(false);
+  useLayoutEffect(() => { if (placed.current || typeof ResizeObserver === 'undefined') place(); }, [cityOnly, short]);
 
   useLayoutEffect(() => {
     const el = ref.current;
@@ -43,9 +45,8 @@ export default function ScopeToggle({ cityOnly, onChange, className = '', style 
       });
       setShort(tooWide);
     };
-    fit();
-    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { fit(); place(); }) : null;
-    ro?.observe(el);
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(() => { fit(); place(); placed.current = true; }) : null;
+    if (ro) ro.observe(el); else fit();
     document.fonts?.ready.then(() => { fit(); place(); });
     return () => ro?.disconnect();
   }, [t]); // eslint-disable-line react-hooks/exhaustive-deps

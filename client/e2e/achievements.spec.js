@@ -80,6 +80,7 @@ test.describe('Achievements page', () => {
     await page.addInitScript(() => localStorage.setItem('token', 'fake-jwt-token'));
     await page.route('**/api/auth/me', route => route.fulfill({ json: { user: USER } }));
     await page.route('**/api/locations', route => route.fulfill({ json: [card(1, ['church'], 'rare'), card(2, ['church'], 'mythic'), card(3, ['park'], 'mythic')] }));
+    await page.route('**/api/packs', route => route.fulfill({ json: [] })); // or packs with these labels join the cards
     await page.route('**/api/user/achievements', route => route.fulfill({ json: { players: 4, levels: [], achievements: [
       ach('devout', 'God Be With You', { progress: { current: 3, target: 40, countsLabel: 'church' } }),
       ach('depths', 'Hidden Depths', { progress: { current: 1, target: 20, countsRarity: 'mythic' } }),

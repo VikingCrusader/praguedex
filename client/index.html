@@ -51,33 +51,23 @@
       var theme = 'light';
       try { if (localStorage.getItem('theme') === 'dark') theme = 'dark'; } catch (e) {}
       document.documentElement.setAttribute('data-theme', theme);
-      // Navy under the boot splash, also where the page doesn't reach (the
-      // strip by the iPhone's home bar showed the page's cream before).
+      // The app stays hidden under the boot shell (below) until it has rendered.
       document.documentElement.classList.add('booting');
+      // Some of the page's sizes and fonts go by language; the shell needs them too.
+      try { document.documentElement.setAttribute('data-lang', localStorage.getItem('lang') || 'en'); } catch (e) {}
       // The installed app on a phone draws under the status bar and the home
       // bar (viewport-fit=cover). Set here, before the first paint, with the
       // same test as utils/appMode.js: added later by the bundle, it made the
-      // viewport taller while the splash was up, and the emblem and wordmark
-      // (sized and centred by the viewport) jumped (user's report, 2026-11-29).
+      // viewport taller while the page was already up, and everything moved
+      // (user's report, 2026-11-29). The `pwa` class gives the shell the app's layout.
       try {
         var ua = navigator.userAgent;
         var standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
         var handheld = /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
         if (standalone && handheld && Math.min(screen.width, screen.height) < 600) {
+          document.documentElement.classList.add('pwa');
           var vp = document.querySelector('meta[name="viewport"]');
           if (vp && !/viewport-fit/.test(vp.content)) vp.setAttribute('content', vp.content + ', viewport-fit=cover');
-        }
-        // An installed app's splash is laid out on the screen, not the
-        // viewport, exactly as the iOS launch images are: iOS starts the page
-        // in a viewport a little too short and corrects it a moment later,
-        // and the splash, centred in it, jumped (user's report, 2026-11-29).
-        if (standalone && handheld) {
-          var sw = Math.min(screen.width, screen.height), sh = Math.max(screen.width, screen.height);
-          if (window.innerWidth > window.innerHeight) { var t = sw; sw = sh; sh = t; }
-          var root = document.documentElement;
-          root.classList.add('boot-screen');
-          root.style.setProperty('--boot-w', sw + 'px');
-          root.style.setProperty('--boot-h', sh + 'px');
         }
       } catch (e) {}
       if (theme === 'light') {
@@ -86,7 +76,7 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <!-- Google Fonts, not render-blocking (2026-11-27): the boot splash needs
+    <!-- Google Fonts, not render-blocking (2026-11-27): the boot shell needs
          none of them. Split by language (2026-12-02): the Chinese faces list
          hundreds of slices each, and one stylesheet for all of them was
          ~650 KB to download and 2.4 MB to parse on every start. Everyone gets
@@ -111,69 +101,87 @@
     </script>
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&family=Alegreya+Sans+SC:wght@500;700&family=Cinzel:wght@400;500;600;700&family=Manufacturing+Consent&display=swap" /></noscript>
     <style>
-      /* Boot splash: shown from the first paint until the sign-in check is
-         done (hideBootSplash in utils/bootSplash.js), at most 8 s. Same look
-         as the iOS launch images, so the hand-over is seamless. */
-      /* Navy wherever the splash might not reach: an installed app on iOS can
-         leave a strip by the home bar outside the fixed splash, showing the
-         page (cream) or the canvas behind it. The box-shadow paints past the
-         splash's own edges. The page goes back to its colour over the same
-         time as the splash fades (`unbooting`): switched at once, that strip
-         flashed cream next to the still-navy splash (user's report, 2026-11-29). */
-      html.booting, html.booting body { background: #111428; }
-      html.unbooting, html.unbooting body { transition: background-color 0.35s ease; }
-      /* The page under the splash stays invisible until the fade starts (it
-         still lays out and loads): where the splash didn't reach, by the home
-         bar while the viewport was still short, its cream showed through. */
+      /* Boot shell: the page's frame in grey (header, and on the Dex its title,
+         filters and cards), from the first paint until the app has rendered
+         underneath (App.jsx), at most 8 s. It replaced the emblem splash on
+         2026-12-24 (user's call). Its look is in pixelart.css with the parts it
+         copies; here only what must hold before that stylesheet is in. */
+      html.booting { background: #ece3cf; }
+      html.booting[data-theme="dark"] { background: #0d0f1e; }
       html.booting #root { visibility: hidden; }
-      #boot-splash { position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column;
-        align-items: center; justify-content: center; gap: 4vh;
-        background: radial-gradient(circle at 50% 44%, #1d2348 0%, #111428 62%);
-        box-shadow: 0 0 0 100vh #111428;
-        transition: opacity 0.35s ease; }
-      #boot-splash.is-hiding { opacity: 0; pointer-events: none; }
-      /* width/height on the <img>s hold their space before they load, so the
-         wordmark doesn't sit alone in the middle and then drop. */
-      #boot-splash .boot-splash__emblem { width: min(52vw, 40vh, 340px); height: auto; }
-      #boot-splash .boot-splash__wordmark { width: min(66vw, 46vh, 440px); height: auto; }
-      /* Installed app: the screen's size (set by the head script) instead of
-         the viewport's, so the splash matches the launch image and holds still. */
-      html.boot-screen #boot-splash { inset: auto; top: 0; left: 0;
-        width: var(--boot-w); height: var(--boot-h); gap: calc(var(--boot-h) * 0.04); }
-      html.boot-screen #boot-splash .boot-splash__emblem {
-        width: min(calc(var(--boot-w) * 0.52), calc(var(--boot-h) * 0.40), 340px); }
-      html.boot-screen #boot-splash .boot-splash__wordmark {
-        width: min(calc(var(--boot-w) * 0.66), calc(var(--boot-h) * 0.46), 440px); }
+      #boot-shell { position: fixed; inset: 0; z-index: 2147483000; overflow: hidden; pointer-events: none;
+        display: flex; flex-direction: column; }
     </style>
   </head>
   <body>
-    <div id="boot-splash" aria-hidden="true">
-      <img class="boot-splash__emblem" src="/brand/splash-emblem.webp" width="400" height="400" fetchpriority="high" alt="" />
-      <img class="boot-splash__wordmark" src="/brand/splash-wordmark.webp" width="900" height="193" fetchpriority="high" alt="" />
-    </div>
+    <div id="root"></div>
+    <!-- After #root on purpose: it shares class names with the app, and code
+         that looks up e.g. '.navbar' must find the real one first. -->
+    <div id="boot-shell" aria-hidden="true"></div>
     <script>
-      // Waits for anything start-up code put in window.bootSplashHolds (e.g.
-      // the 繁體 dictionary, LanguageContext.jsx), except at the 8 s cap.
-      window.hideBootSplash = function (force) {
-        var holds = window.bootSplashHolds;
+      // Fills the shell. The markup borrows the real parts' class names, so it
+      // has their sizes on every screen without a second set of rules.
+      (function () {
+        var html = document.documentElement, path = location.pathname;
+        var shell = document.getElementById('boot-shell');
+        var times = function (n, s) { return new Array(n + 1).join(s); };
+        var bar = function (w, h) { return '<i class="ghost-bar" style="width:' + w + ';height:' + h + 'px"></i>'; };
+        var mark = '<span class="navbar__logo-mark KIND"></span>Praguedex';
+        var pwa = html.classList.contains('pwa');
+        var token = null;
+        try { token = localStorage.getItem('token'); } catch (e) {}
+        var top = pwa
+          ? '<div class="app-topbar"><span class="app-topbar__logo">' + mark.replace('KIND', 'app-topbar__mark') + '</span></div>'
+          : '<div class="navbar' + (token ? ' navbar--user' : '') + '"><span class="navbar__logo">' + mark.replace('KIND', 'navbar__logo-icon') + '</span>'
+            + '<div class="navbar__links">' + times(7, '<span class="navbar__link"><i class="ghost-bar ghost-bar--link">&nbsp;</i></span>') + '</div>'
+            + '<div class="navbar__right">' + bar('96px', 24) + '</div></div>';
+        var tabs = pwa ? '<div class="bottom-nav">' + times(5, '<span class="bottom-nav__tab">' + bar('26px', 26) + bar('34px', 9) + '</span>') + '</div>' : '';
+        var page = '';
+        var dex = path === '/' || path === '/explore';
+        // The same query as utils/exploreLayout.js.
+        var wide = matchMedia('(min-width: 2400px), (min-width: 1180px) and (min-height: 700px)').matches;
+        if (dex) {
+          // As GHOST_CARD_HTML in utils/ghostCard.js.
+          var cards = '<div class="location-grid">' + times(54, '<div class="ghost-card"><div class="ghost-card__cover"></div><div class="ghost-card__body"><i></i><i></i><i></i></div></div>') + '</div>';
+          var count = '<div class="boot-count">' + bar('150px', 20) + bar('96px', 36) + '</div>';
+          page = wide
+            ? '<div class="explore-page explore-page--wide"><div class="explore-side">' + bar('90%', 44) + bar('100%', 40) + bar('100%', 84) + bar('100%', 300) + bar('100%', 120) + '</div>'
+              + '<div class="explore-main">' + count + cards + '</div></div>'
+            : '<div class="explore-page">' + (pwa ? '' : bar('100%', 44) + bar('100%', token ? 14 : 40)) + bar('80%', 24) + bar('100%', 45) + bar('100%', 88) + count + cards + '</div>';
+        }
+        shell.innerHTML = top + '<div class="boot-page">' + page + '</div>' + tabs;
+        // The side-column layout sizes its cards to the window; the numbers and
+        // the sum are gridFit's (hooks/useFitRows.js), keep them in step.
+        var grid = dex && wide && shell.querySelector('.location-grid');
+        if (!grid) return;
+        var W = grid.clientWidth, H = innerHeight - grid.getBoundingClientRect().top;
+        var rows = innerWidth < 2400 ? 2 : 3, slack = navigator.maxTouchPoints > 0 && rows === 2 ? 32 : 6;
+        var zoom = function (n) { return Math.min(1, W / (246 * n - 16)); };
+        var tall = function (n) { var z = zoom(n); return (z < 1 ? 385 * z : 385 + (W - 16 * (n - 1)) / n - 230) * rows + 16 * z * (rows - 1); };
+        var n = Math.max(1, Math.floor((W + 16) / 246));
+        while (tall(n) > H + slack && zoom(n + 1) >= 0.72) n += 1;
+        grid.style.zoom = zoom(n);
+        grid.style.gridTemplateColumns = 'repeat(' + n + ', minmax(0, 1fr))';
+      })();
+
+      // Called by App.jsx once it has rendered. Waits for anything start-up code
+      // put in window.bootHolds (the 繁體 dictionary, LanguageContext.jsx; the
+      // code of the page opened, utils/lazyPage.js), except at the 8 s cap.
+      window.hideBootShell = function (force) {
+        var holds = window.bootHolds;
         if (!force && holds && holds.length) {
-          Promise.all(holds).then(function () { window.hideBootSplash(true); });
+          Promise.all(holds).then(function () { window.hideBootShell(true); });
           return;
         }
-        var el = document.getElementById('boot-splash');
-        if (!el || el.classList.contains('is-hiding')) return;
-        el.classList.add('is-hiding');
-        document.documentElement.classList.add('unbooting');
+        var el = document.getElementById('boot-shell');
+        if (!el) return;
+        // At once, no fade: the app underneath looks the same.
+        el.parentNode.removeChild(el);
         document.documentElement.classList.remove('booting');
-        setTimeout(function () {
-          document.documentElement.classList.remove('unbooting');
-          if (el.parentNode) el.parentNode.removeChild(el);
-          window.dispatchEvent(new Event('bootsplashdone'));
-        }, 400);
+        window.dispatchEvent(new Event('bootshelldone'));
       };
-      setTimeout(function () { window.hideBootSplash(true); }, 8000);
+      setTimeout(function () { window.hideBootShell(true); }, 8000);
     </script>
-    <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

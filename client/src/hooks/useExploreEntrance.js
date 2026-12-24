@@ -1,125 +1,85 @@
-import { useEffect, useLayoutEffect, useRef } from 'react';
+import { startTransition, useEffect, useState } from 'react';
 import { viewportRect } from '../utils/fitPage';
 
-// Explore's entrance (2026-11-12, user's idea): the rows of cards in view drop
-// into place like bricks, in a diagonal wave from the top left. With the side
-// column its blocks slide in from the left one after another; without it
-// (phones, upright tablets, narrow windows: data-enter-mode="stack") the title,
-// filters and count fade down from the top, and the whole thing is shorter and
-// drops from less high, since an installed app plays it on every cold start.
-// Plays every time Explore is opened (a refresh, or coming back from another
-// page), the first time it shows its cards; a change of window width doesn't replay it.
+// Explore's entrance (2026-12-24, user's call; until then the cards dropped in
+// like bricks and the rest slid in, with everything hidden before): the header
+// is there from the first frame, grey ghost cards stand where the cards will
+// be, and the cards in view fade in over them row by row. The same on a start
+// of the app and coming back from another page.
 //
-// The state lives on the DOM, not in React: `data-enter="wait" | "play"` on the
-// page's root and `data-enter-brick` + `--enter-delay` on each card (attributes
-// React doesn't render, so it never overwrites them; the CSS is at the end of
-// pixelart.css). The bricks move with `translate` and `opacity`, never
-// `transform`, so the cards' own hover lift and flip are untouched, and nothing
-// here changes layout, so useFitRows measures as usual.
-//
-// On /explore the boot splash (index.html) stays up until this hook lets it go,
-// so the wall starts building just as the splash fades.
+// Cards are heavy (a big screen holds over 40, each with its frame and
+// textures), so none is mounted while the page turns in; mounting them in the
+// click's own task froze a desktop for 0.3 s and the turn lost its first frames.
+// Here a row is mounted at a time, then, with the entrance over, the rest of
+// the first page in small steps while the browser is idle. A scroll ends it at
+// once: everything is mounted.
 
-// step: delay between neighbouring bricks along the diagonal; base: head start
-// for the splash's fade and the header; brick: one brick's drop, which must
-// match --enter-brick in pixelart.css.
-const TIMING = {
-  side:  { step: 55, base: 180, brick: 520 },
-  stack: { step: 45, base: 120, brick: 420 },
+const ROW_GAP = 70;        // between one row's cards and the next
+const FADE = 280;          // one row's fade, as in pixelart.css
+const COVER_WAIT_MS = 200; // longest wait for the covers in view
+const FILL_STEP = 6;       // cards added per idle step afterwards
+
+const idle = (fn) => {
+  if (window.requestIdleCallback) {
+    const id = requestIdleCallback(fn, { timeout: 300 });
+    return () => cancelIdleCallback(id);
+  }
+  const id = setTimeout(fn, 60); // Safari
+  return () => clearTimeout(id);
 };
-const IMAGE_WAIT_MS = 600; // longest wait for the first covers before starting
 
-const hideSplash = () => window.hideBootSplash?.();
+// `ready`: the list is here and the page has turned in. `coversOf(n)`: the
+// cover addresses of the first n cards. `page`: how many cards to fill up to.
+// Returns `mounted`, how many cards may be mounted (Infinity in the end), and
+// `entering`, true until the rows in view are in.
+export function useExploreEntrance(gridRef, { ready, coversOf, page }) {
+  const [mounted, setMounted] = useState(0);
+  const [entering, setEntering] = useState(true);
 
-// `ready` is false while the page is still turning in (useAfterTurn): the page
-// waits hidden and the wall starts building once the turn is over, so the two
-// animations don't compete for the same frames.
-export function useExploreEntrance(rootRef, loaded, wide, ready = true) {
-  const playedHere = useRef(false);
-  // Leaving Explore before its cards arrived must not leave the splash up
-  // (checked a tick later: StrictMode unmounts and remounts once in dev).
-  useEffect(() => () => {
-    setTimeout(() => { if (window.location.pathname !== '/explore') hideSplash(); }, 0);
-  }, []);
+  useEffect(() => {
+    if (!ready || mounted === Infinity) return undefined;
+    const all = () => { setMounted(Infinity); setEntering(false); };
+    window.addEventListener('scroll', all, { passive: true, once: true });
+    return () => window.removeEventListener('scroll', all);
+  }, [ready, mounted]);
 
-  useLayoutEffect(() => {
-    if (!loaded) return undefined;
-    const root = rootRef.current;
-    const reduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (playedHere.current || !root || reduced) {
-      playedHere.current = true;
-      hideSplash();
+  useEffect(() => {
+    const grid = gridRef.current;
+    if (!ready || !entering || !grid) return undefined;
+    // The ghosts already stand in the cards' places.
+    const places = [...grid.children].filter(el => el.classList.contains('ghost-card') || el.classList.contains('loc-card'));
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').length || 1;
+    const inView = places.filter(el => viewportRect(el).top < window.innerHeight).length;
+    const first = Math.max(columns, Math.ceil(inView / columns) * columns);
+    if (window.matchMedia?.('(prefers-reduced-motion: reduce)').matches) {
+      setMounted(first);
+      setEntering(false);
       return undefined;
     }
 
-    let cancelled = false;
-    let started = false;
-    const timers = [];
-    let bricks = [];
-    const mode = wide ? 'side' : 'stack';
-    const { step, base, brick } = TIMING[mode];
-    root.setAttribute('data-enter-mode', mode);
-    root.setAttribute('data-enter', 'wait');
-    if (!ready) return () => { root.removeAttribute('data-enter'); root.removeAttribute('data-enter-mode'); };
-
-    const finish = () => {
-      root.removeAttribute('data-enter');
-      root.removeAttribute('data-enter-mode');
-      bricks.forEach(el => { el.removeAttribute('data-enter-brick'); el.style.removeProperty('--enter-delay'); });
-      bricks = [];
+    let live = true;
+    let timer = null;
+    const row = (n) => {
+      if (!live) return;
+      startTransition(() => setMounted(m => Math.max(m, n)));
+      timer = n < first
+        ? setTimeout(row, ROW_GAP, n + columns)
+        : setTimeout(() => setEntering(false), FADE + 120);
     };
-
-    const start = () => {
-      if (cancelled || started) return;
-      started = true;
-      playedHere.current = true;
-      const grid = root.querySelector('.location-grid');
-      const cards = grid ? [...grid.children].filter(el => el.classList.contains('loc-card')) : [];
-      // The rows that start inside the window, so also the one peeking in.
-      // Rows and columns go by the layout offsets; only the in-view test needs
-      // a client rect (the grid may be under CSS zoom, hence viewportRect).
-      const firstOfRow = new Map();
-      cards.forEach(el => { if (!firstOfRow.has(el.offsetTop)) firstOfRow.set(el.offsetTop, el); });
-      const tops = [...firstOfRow.keys()].sort((a, b) => a - b)
-        .filter(top => viewportRect(firstOfRow.get(top)).top < window.innerHeight)
-        .slice(0, 6);
-      const colOf = new Map();
-      let last = 0;
-      cards.forEach(el => {
-        const row = tops.indexOf(el.offsetTop);
-        if (row < 0) return;
-        const col = colOf.get(row) ?? 0;
-        colOf.set(row, col + 1);
-        const delay = base + (row + col) * step;
-        last = Math.max(last, delay);
-        el.style.setProperty('--enter-delay', `${delay}ms`);
-        el.setAttribute('data-enter-brick', '');
-        bricks.push(el);
-      });
-      root.setAttribute('data-enter', 'play');
-      hideSplash();
-      timers.push(setTimeout(finish, Math.max(last + brick, 900) + 200));
-    };
-
-    // Two frames let the grid settle its columns (useFitRows), then the first
-    // covers get a moment to load so the bricks don't land blank.
-    requestAnimationFrame(() => requestAnimationFrame(() => {
-      if (cancelled) return;
-      const imgs = [...root.querySelectorAll('.location-grid img')].slice(0, 40).filter(img => !img.complete);
-      if (!imgs.length) { start(); return; }
-      let left = imgs.length;
-      const done = () => { left -= 1; if (left === 0) start(); };
-      imgs.forEach(img => {
-        img.addEventListener('load', done, { once: true });
-        img.addEventListener('error', done, { once: true });
-      });
-      timers.push(setTimeout(start, IMAGE_WAIT_MS));
+    // Covers already in the browser's cache are decoded in a few ms.
+    const covers = Promise.all(coversOf(first).map((src) => {
+      const img = new Image();
+      img.src = src;
+      return img.decode ? img.decode().catch(() => {}) : undefined;
     }));
+    Promise.race([covers, new Promise(done => setTimeout(done, COVER_WAIT_MS))]).then(() => row(columns));
+    return () => { live = false; clearTimeout(timer); };
+  }, [ready, entering]); // eslint-disable-line react-hooks/exhaustive-deps
 
-    return () => {
-      cancelled = true;
-      timers.forEach(clearTimeout);
-      finish();
-    };
-  }, [rootRef, loaded, wide, ready]);
+  useEffect(() => {
+    if (!ready || entering || mounted === Infinity) return undefined;
+    return idle(() => startTransition(() => setMounted(n => (n + FILL_STEP >= page ? Infinity : n + FILL_STEP))));
+  }, [ready, entering, mounted, page]);
+
+  return { mounted, entering };
 }

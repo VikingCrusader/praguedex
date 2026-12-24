@@ -11,7 +11,7 @@ const AUTH_RETRY_DELAYS_MS = [5000, 10000, 15000, 30000, 60000];
 export function AuthProvider({ children }) {
   const [user, setUser]       = useState(null);
   const [guest, setGuest]     = useState(() => sessionStorage.getItem('guest') === 'true');
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(() => !!localStorage.getItem('token')); // no token, nothing to check
   const [levelUpEvent, setLevelUpEvent] = useState(null);
 
   useEffect(() => {
@@ -51,14 +51,6 @@ export function AuthProvider({ children }) {
     check(0);
     return () => { cancelled = true; clearTimeout(timer); };
   }, []);
-
-  // The boot splash in index.html stays up until the sign-in check is done,
-  // so the app opens straight on the right page instead of a spinner. On
-  // Explore it stays a little longer, until the cards are there
-  // (useExploreEntrance lets it go).
-  useEffect(() => {
-    if (!loading && window.location.pathname !== '/explore') window.hideBootSplash?.();
-  }, [loading]);
 
   const login = (token, userData) => {
     localStorage.setItem('token', token);

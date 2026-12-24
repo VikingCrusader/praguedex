@@ -4310,22 +4310,19 @@ html .explore-next .explore-next__head .ach-badge-pill:not(.ach-badge-pill--xp) 
 @container (max-width: 70px) { .explore-level--toolbar { display: none; } }
 
 /* ── Explore's entrance (hooks/useExploreEntrance.js) ───────
-   Once per page load, on every screen. data-enter-mode is "side" with the side
-   column and "stack" without it (shorter, drops from less high). data-enter is
-   "wait" while the first covers load (everything that will come in is held
-   back), then "play". Only translate and opacity move: the cards' own
-   transform (hover lift, flip) stays free, and layout never changes. */
-.explore-page[data-enter="wait"] .explore-side > *,
-.explore-page[data-enter="wait"] .explore-toolbar,
-.explore-page[data-enter="wait"] > .explore-header,
-.explore-page[data-enter="wait"] > .filter-bar,
-.explore-page[data-enter="wait"] > .explore-sortbar,
-.explore-page[data-enter="wait"] .location-grid > .loc-card { opacity: 0; }
+   The header stays put; the cards in view are mounted row by row and fade in
+   over the ghosts, a layer behind them. data-enter is "wait" with no card yet,
+   then "play"; the ghosts still among the cards only hold their places. */
+.location-grid[data-enter] { position: relative; isolation: isolate; }
+.location-grid[data-enter] > .ghost-card { visibility: hidden; }
+.location-grid[data-enter="play"] > .loc-card { animation: explore-fill-card 0.28s ease-out backwards; }
+/* The cards' own effects start once all are in: together with the fade they cost frames. */
+.location-grid[data-enter] > .loc-card *,
+.location-grid[data-enter] > .loc-card *::before,
+.location-grid[data-enter] > .loc-card *::after { animation-play-state: paused !important; }
+@keyframes explore-fill-card { from { opacity: 0; } }
 
-@keyframes explore-enter-side {
-  from { opacity: 0; translate: -56px 0; }
-  to   { translate: 0 0; }
-}
+/* Rows that drop in: the achievements list and the packs (useRowsEntrance, useBrickEntrance). */
 @keyframes explore-enter-fade {
   from { opacity: 0; translate: 0 -10px; }
   to   { translate: 0 0; }
@@ -4337,24 +4334,38 @@ html .explore-next .explore-next__head .ach-badge-pill:not(.ach-badge-pill--xp) 
   78%  { translate: 0 -2px; }
   100% { translate: 0 0; }
 }
-.explore-page[data-enter="play"] .explore-side > * { animation: explore-enter-side 0.5s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(1) { animation-delay: 0.08s; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(2) { animation-delay: 0.15s; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(3) { animation-delay: 0.22s; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(4) { animation-delay: 0.29s; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(5) { animation-delay: 0.36s; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(6) { animation-delay: 0.43s; }
-.explore-page[data-enter="play"] .explore-side > :nth-child(n+7) { animation-delay: 0.5s; }
-.explore-page[data-enter="play"] .explore-toolbar { animation: explore-enter-fade 0.4s ease-out 0.1s backwards; }
-.explore-page[data-enter="play"] .location-grid > .loc-card[data-enter-brick] {
-  animation: explore-enter-brick var(--enter-brick, 0.52s) cubic-bezier(0.3, 0.7, 0.4, 1) var(--enter-delay, 0ms) backwards;
-  animation-play-state: running;
+
+/* ── Ghosts: grey shapes where something is still loading (2026-12-24) ─────
+   Card-shaped ones in Explore's grid (utils/ghostCard.js) and bars for a line
+   of text; the boot shell in index.html is made of both. Only opacity moves. */
+.ghost-bar { display: block; border-radius: 3px; background: color-mix(in srgb, var(--text-muted) 18%, transparent); }
+.ghost-card { box-sizing: border-box; min-width: 0; border: 3px solid color-mix(in srgb, var(--text-muted) 16%, transparent); background: var(--bg-card); }
+.ghost-card__cover { aspect-ratio: 1; background: color-mix(in srgb, var(--text-muted) 15%, transparent); }
+.ghost-card__body { box-sizing: border-box; height: 155px; padding: 18px 14px; display: flex; flex-direction: column; justify-content: space-between; }
+.ghost-card__body i { display: block; height: 14px; border-radius: 3px; background: color-mix(in srgb, var(--text-muted) 18%, transparent); }
+.ghost-card__body i:nth-child(1) { width: 78%; }
+.ghost-card__body i:nth-child(2) { width: 52%; }
+.ghost-card__body i:nth-child(3) { width: 34%; }
+@keyframes ghost-pulse { from { opacity: 1; } to { opacity: 0.55; } }
+
+/* The whole layer pulses as one, and holds still once cards come in. */
+.location-grid[data-enter="wait"] > .location-grid__ghosts, #boot-shell .location-grid { animation: ghost-pulse 1.5s ease-in-out infinite alternate; }
+.location-grid__ghosts { position: absolute; inset: 0 0 auto; z-index: -1; display: grid; grid-template-columns: inherit; gap: inherit; pointer-events: none; }
+
+/* The boot shell (index.html): the real header's and page's boxes with bars in them. */
+#boot-shell { background: var(--bg-primary); }
+html.pwa #boot-shell { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); }
+#boot-shell .boot-page { flex: 1; min-height: 0; overflow: hidden; }
+#boot-shell .ghost-bar--link { width: 3.2em; line-height: 1; margin: 0.25em 0; }
+#boot-shell .navbar__right { align-self: center; }
+#boot-shell .explore-side { position: static; }
+#boot-shell .explore-page:not(.explore-page--wide) > .ghost-bar { margin-bottom: 14px; }
+#boot-shell .boot-count { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+@media (max-width: 600px) {
+  .ghost-card__body { height: 147px; }
+  #boot-shell .ghost-bar--link { width: 2.4em; }
 }
-/* Without the side column: the title, filters and count fade down in turn. */
-.explore-page[data-enter-mode="stack"] { --enter-drop: 36px; --enter-brick: 0.42s; }
-.explore-page[data-enter="play"] > .explore-header { animation: explore-enter-fade 0.35s ease-out 0.04s backwards; }
-.explore-page[data-enter="play"] > .filter-bar { animation: explore-enter-fade 0.35s ease-out 0.1s backwards; }
-.explore-page[data-enter="play"] > .explore-sortbar { animation: explore-enter-fade 0.35s ease-out 0.16s backwards; }
+@media (prefers-reduced-motion: reduce) { .location-grid[data-enter="wait"] > .location-grid__ghosts, #boot-shell .location-grid { animation: none; } }
 
 /* ── Card detail: opens filled in, the story follows (2026-11-12) ─────────
    The window shows what the list already knows and grey lines where the story

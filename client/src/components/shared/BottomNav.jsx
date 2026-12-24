@@ -23,10 +23,11 @@ export function tabOf(pathname) {
 }
 
 export default function BottomNav() {
-  const { user, guest } = useAuth();
+  const { user, guest, loading } = useAuth();
   const { pathname } = useLocation();
   const t = useT();
-  if (!user && !guest) return null;
+  // Already there during the sign-in check, except over the log-in pages.
+  if (!user && !guest && !(loading && tabOf(pathname))) return null;
   const current = tabOf(pathname);
 
   return (

@@ -45,7 +45,7 @@ export function useFitRows(ref, rows) {
       grid.style.zoom = zoom;
       grid.style.gridTemplateColumns = `repeat(${columns}, minmax(0, 1fr))`;
     };
-    apply();
+    // First called before the paint, once the page is laid out.
     const ro = new ResizeObserver(apply);
     ro.observe(grid.parentElement);
     window.addEventListener('resize', apply);

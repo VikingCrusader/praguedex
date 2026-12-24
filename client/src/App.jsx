@@ -81,6 +81,9 @@ function ProximityDetector() {
 }
 
 export default function App() {
+  // The app is on the page: the grey shell in index.html gives way to it.
+  useEffect(() => { window.hideBootShell?.(); }, []);
+
   return (
     <BrowserRouter>
       <AuthProvider>
@@ -103,7 +106,7 @@ export default function App() {
             <Route path="/"          element={<Navigate to="/explore" replace />} />
             <Route path="/login"     element={<LoginPage />} />
             <Route path="/register"  element={<RegisterPage />} />
-            <Route path="/explore"   element={<ProtectedRoute guestOk><ExplorePage /></ProtectedRoute>} />
+            <Route path="/explore"   element={<ProtectedRoute guestOk showWhileChecking><ExplorePage /></ProtectedRoute>} />
             <Route path="/map"       element={<ProtectedRoute guestOk><MapPage /></ProtectedRoute>} />
             <Route path="/dashboard" element={<ProtectedRoute guestOk><DashboardPage /></ProtectedRoute>} />
             <Route path="/guide"     element={<ProtectedRoute guestOk><GuidePage /></ProtectedRoute>} />

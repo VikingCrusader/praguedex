@@ -199,11 +199,14 @@ export default function PageTurn({ children }) {
   const pageRef = useRef(null);
   useTurnAway(pageRef);
   useSwipeTurn(pageRef, PWA_LAYOUT);
-  const turn = !mounted.current ? '' : back ? ' page-turn--back' : ' page-turn--forward';
-  const started = useRef({ path: null, at: 0 });
+  // Settled once per page: worked out on every render, the first page turned
+  // after all when the sign-in check answered and rendered this again.
+  const started = useRef({ path: null, at: 0, turn: '' });
   if (started.current.path !== pathname) {
-    started.current = { path: pathname, at: turn && !reducedMotion() ? performance.now() : 0 };
+    const turn = !mounted.current ? '' : back ? ' page-turn--back' : ' page-turn--forward';
+    started.current = { path: pathname, turn, at: turn && !reducedMotion() ? performance.now() : 0 };
   }
+  const { turn } = started.current;
   return (
     <TurnContext.Provider value={started.current.at}>
       <div key={pathname} ref={pageRef} className={`page-turn${turn}`}>{children}</div>

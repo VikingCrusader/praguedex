@@ -5,12 +5,13 @@ import { bareYear } from '../../utils/bareYear';
 // Width of one event on the axis; the track slides by whole nodes, so the
 // current one always sits in the middle, under the fixed gold frame.
 const NODE_W = 168;
-// The era band slides too, keeping the current era in the middle. Longer eras
-// are wider, but every era is wide enough for its name.
+// The era band slides too, keeping the current era in the middle. An era's
+// width follows its number of pages, by the square root: ordinary eras (13 to
+// 35 pages) come out clearly different, and the longest doesn't dwarf the rest.
+// Every era is wide enough for its name.
 const ERA_MIN_W = 170;
-const ERA_PAGE_W = 5;
 const ERA_GAP = 2;
-const eraWidth = (count) => Math.max(ERA_MIN_W, count * ERA_PAGE_W);
+const eraWidth = (count) => Math.max(ERA_MIN_W, Math.round(75 * Math.sqrt(count) - 100));
 
 const DRAG_THRESHOLD = 5; // px before a press counts as a drag, not a click
 const FRICTION_MS = 325; // how quickly a flick dies away

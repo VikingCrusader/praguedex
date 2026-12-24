@@ -510,12 +510,9 @@ html[data-lang="zh"] .detail-desc {
   letter-spacing: 0.05em;
 }
 
-/* ZH body paragraphs (event summaries, location descriptions). The face
-   is the one deliberate per-theme style difference (2026-10-08, user's
-   call): Noto Sans SC/TC (heiti) looks great on the light paper theme,
-   where Noto Serif SC's hairline horizontals read too faint, but heiti
-   glares on the dark theme, so dark keeps Noto Serif SC. Set via
-   --zh-body-font / --zh-body-weight (:root and the light theme block).
+/* ZH body paragraphs (event summaries, location descriptions): serif on
+   both themes (2026-12-24, user's call; heiti on light before). Noto Serif
+   is only the fallback behind "Praguedex Song", see below.
    Background and overview cards keep LXGW WenKai (more specific rules
    below). */
 html[data-lang="zh"] .history-event__summary,
@@ -564,10 +561,8 @@ html[data-lang="zh"] .detail-desc {
   font-weight: 400;
   -webkit-text-stroke: 0.025em currentColor;
 }
-/* Sidebar era titles, event titles and event years: heiti on the light
-   theme only (event titles 500, years 700); the dark theme keeps its
-   original Noto Serif SC at 400 (2026-10-08, user request). Era titles
-   stay 700 in both. Set via the --zh-sidebar-* variables. */
+/* Sidebar era titles, event titles and event years: the UI font, the same
+   on both themes (2026-12-24). Set via the --zh-sidebar-* variables. */
 html[data-lang="zh"] .history-sidebar__era-title,
 html[data-lang="zh"] .history-sidebar__item-title,
 html[data-lang="zh"] .history-sidebar__item-year {
@@ -640,9 +635,8 @@ html[data-lang="zh"] .history-event__quote-attribution {
    override needed here (history.css never sets italic on this class, so
    there's no synthetic-slant problem to guard against like the two rules
    above). */
-/* Face/weight come from --zh-caption-font/--zh-caption-weight: Kaiti 300
-   on dark; on light, heiti 500 from 2026-10-08 (too low-contrast), then
-   Kaiti 400 in wine red (--zh-caption-color) from 2026-10-09. Covers both the
+/* Kaiti 300 on both themes (--zh-caption-font/--zh-caption-weight), in
+   wine red on light (--zh-caption-color). Covers both the
    landmark relation captions and the image captions. */
 html[data-lang="zh"] .history-landmark-caption {
   font-family: var(--zh-caption-font) !important;
@@ -950,9 +944,10 @@ html[data-lang="zh"] .explore-title {
    place of gold (gold doesn't read on a light background; red is also
    the Bohemian heraldic colour). Everything themed goes through the
    variables below; most rules fall back to the dark value when a
-   variable is only defined here. Colours only, with three user-approved
-   exceptions: the ZH body, caption and sidebar fonts (--zh-body-font,
-   --zh-caption-font, --zh-sidebar-*, see their rules above). */
+   variable is only defined here. Colours only: the fonts are the same on
+   both themes, with no exceptions (2026-12-24, user's call). The light
+   theme's heiti --zh-body-font used to show through as the fallback while
+   the Song slices were missing, mixing two faces in one paragraph. */
 :root[data-theme="light"] {
   color-scheme: light;
   --bg-primary: #ece3cf;
@@ -999,14 +994,8 @@ html[data-lang="zh"] .explore-title {
   --card-bottom: #e8dabd;
   /* ...and a darker hard pixel shadow than the general --shadow. */
   --card-shadow: rgba(58, 38, 18, 0.6);
-  --zh-body-font: "Noto Sans SC", "Noto Sans TC", "PingFang SC", "Microsoft YaHei", sans-serif;
-  --zh-body-weight: 500;
-  /* ZH captions back on Kaiti, in wine red (2026-10-09, user request). */
-  --zh-caption-font: "LXGW WenKai TC", "Noto Serif SC", "Noto Serif TC", serif;
-  --zh-caption-weight: 400;
+  /* ZH captions in wine red (2026-10-09, user request). */
   --zh-caption-color: var(--gold);
-  --zh-sidebar-item-weight: 500;
-  --zh-sidebar-year-weight: 700;
   /* Darkened so the small rarity/distance text on cards stays >= 4.5:1
      against the rarity-tinted card surface (2026-10-08). */
   --rarity-common: #4f4639;

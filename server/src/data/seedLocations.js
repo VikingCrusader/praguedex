@@ -30454,7 +30454,7 @@ Podél Radotínského potoka, který teče 22,6 kilometru až do Berounky, stál
 
       zh: `欢迎来到拉多丁山谷，一片有褶皱岩石、隐蔽磨坊和一条溪流的自然保护区，这条溪流推了几个世纪的水轮，才有人想到把它称作风景。布拉格在这里结束，而且有一阵子你根本猜不到。
 
-保护区面积大约130公顷，位于城市西南边缘，海拔247到353米，围绕着拉多丁溪与磨坊溪的交汇处，夹在扎德尼·科帕尼纳、茨冈卡聚落和科索日之间。它最早在1950年6月7日受到保护，1975年9月17日重新确立，位于拉多丁山谷—Chuchelský háj自然公园和捷克喀斯特保护景观区之内。基岩是强烈褶皱的志留纪和泥盆纪石灰岩，所以山谷蜿蜒曲折，茨冈卡附近和扎德尼·科帕尼纳下方的岩石露头才显得那么错综复杂。这里出土过三叶虫、笔石和腕足动物，19世纪，地质学家约阿希姆·巴朗德也曾在这一带工作。
+保护区面积大约130公顷，位于城市西南边缘，海拔247到353米，围绕着拉多丁溪与磨坊溪的交汇处，夹在扎德尼·科帕尼纳、茨冈卡聚落和科索日之间。它最早在1950年6月7日受到保护，1975年9月17日重新确立，位于拉多丁山谷—Chuchelský háj自然公园和捷克喀斯特保护景观区之内。基岩是强烈褶皱的志留纪和泥盆纪石灰岩，所以山谷蜿蜒曲折，茨冈卡附近和扎德尼·科帕尼纳下方的岩石露头才显得那么错综复杂。这里出土过三叶虫、笔石和腕足动物，19世纪，地质学家约阿希姆·巴兰德也曾在这一带工作。
 
 拉多丁溪长22.6公里，一直流入贝劳恩卡河，沿岸曾经有22座水磨坊，其中塔斯拉夫磨坊和Zadní Mašek两座至今仍保留着原来的机械设备。保护区里有600多种维管植物，在这里极度濒危的奥地利龙头花，占有捷克仅有的九处种群之一。这里还是整个捷克喀斯特地区遗存昆虫最丰富的地点。在公路穿过山谷的茨冈卡，1906年曾建起一座带城堡外观的小楼，原是农业庄园。
 
@@ -30544,7 +30544,7 @@ Nedaleko, na levém břehu Vltavy mezi Malou Chuchlí a Zlíchovem, leží Barra
 
 这个名字来自这片区域。这站周围的土地拥有布拉格最特别的地质，捷克地质局的巴兰多夫基地就在附近，地址是Geologická 6，它的中心实验室在那里分析地质材料、沉积物、土壤和水。在2003年11月29日开通的赫卢博切皮－巴兰多夫住宅区电车线上，这是六对彩色站台里黄色的那一对，站台长70米、宽4.5米，无障碍通行。
 
-不远处，在伏尔塔瓦河左岸的Malá Chuchle与兹利霍夫之间，是巴兰多夫岩壁，1982年5月27日起成为国家自然遗迹，也是Barrandien地质公园的一部分。它的石灰岩和燧石，从志留纪－泥盆纪之交一直延伸到泥盆纪，呈现出地质学家所说的瓦里斯坎造山运动中的不协调褶皱，也就是不同性质的岩层各自以不同的方式弯曲，这里也是以兹利霍夫阶下界的层型剖面而闻名的经典参考剖面。1884年的一块纪念牌标记着巴兰多夫岩壁的露头，约阿希姆·巴朗德1865年就发表过关于赫卢博切皮一带地质的论著，整个街区的名字就是这样来的。
+不远处，在伏尔塔瓦河左岸的Malá Chuchle与兹利霍夫之间，是巴兰多夫岩壁，1982年5月27日起成为国家自然遗迹，也是Barrandien地质公园的一部分。它的石灰岩和燧石，从志留纪－泥盆纪之交一直延伸到泥盆纪，呈现出地质学家所说的瓦里斯坎造山运动中的不协调褶皱，也就是不同性质的岩层各自以不同的方式弯曲，这里也是以兹利霍夫阶下界的层型剖面而闻名的经典参考剖面。1884年的一块纪念牌标记着巴兰多夫岩壁的露头，约阿希姆·巴兰德1865年就发表过关于赫卢博切皮一带地质的论著，整个街区的名字就是这样来的。
 
 🎁 彩蛋：地质学家1884年就在这里的岩石上立了纪念牌，比电车到来早了119年。在巴兰多夫的这一带，地质学家先到一步。`,
       de: `Willkommen an der Geologická, einer leuchtend gelben Straßenbahnhaltestelle, die nach dem Boden benannt ist, auf dem sie steht. Bei ihr ist die Wahrscheinlichkeit größer als bei den meisten Haltestellen der Stadt, dass über ihre Umgebung in devonischen Stufen gesprochen wird.
@@ -40031,6 +40031,50 @@ Neruda, der von 1834 bis 1891 lebte, war Dichter und Journalist, und seine Klein
 🎁 Bonus: Ja, das ist der Neruda, dessen Namen sich ein junger chilenischer Dichter ausgeliehen hat. Ausgeliehen hat ihn sich Pablo, und Jan war zuerst da.`,
     },
     wikipediaUrl: 'https://en.wikipedia.org/wiki/Statue_of_Jan_Neruda,_Prague',
+  },
+  {
+    // Sources: cs.wikipedia Pomník Karla Hynka Máchy, Karel Hynek Mácha (Podoba); seznamzpravy.cz (Litoměřice origin);
+    // kudyznudy.cz (Adoptuj sochu, 2025). quarter/district from ČÚZK RÚIAN.
+    name: 'Statue of Karel Hynek Mácha',
+    slug: 'pomnik-karla-hynka-machy',
+    localizedNames: { cz: 'Pomník Karla Hynka Máchy', zh: '卡雷尔·希内克·马哈雕像', de: 'Karel-Hynek-Mácha-Denkmal' },
+    labels: ['monument', 'sculpture', 'national-revival'],
+    district: 'Praha 1',
+    quarter: 'Malá Strana',
+    coordinates: { lat: 50.081612616538436, lng: 14.401943011695415 },
+    rarity: 'superior',
+    xpReward: 30,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Pomn%C3%ADk_Karla_Hynka_M%C3%A1chy',
+    description: {
+      en: `Every first of May, couples climb Petřín to kiss in front of this young man with a bunch of lilac. He is the patron saint of Czech lovers. It is a slightly odd job for him, since the poem that got him hired is about a murderer waiting to be executed.
+
+Karel Hynek Mácha was born in 1810 at the foot of this hill, in Újezd, and died at twenty-five, a few days before his own wedding. The long poem he left behind, May, opens with "Late evening, on the first of May", a line every Czech knows by heart, and most people are happy to stop there, before the prison and the wheel.
+
+The statue was meant for somewhere else. In 1910, a hundred years after his birth, the society Svatobor found his grave in Litoměřice in a sorry state and ordered a monument for it from Josef Václav Myslbek, who also made the St Wenceslas on Wenceslas Square. When the members saw the design, they liked it so much that they kept it for Prague. It was unveiled here on 16 June 1912. Litoměřice was promised a copy, but the money never came together, and the town finally got one in 2010, ninety-eight years late.
+
+🎁 Bonus: Nobody knows what Mácha looked like. The best-known portrait was drawn in 1860, long after his death, and goes back to a painting of John the Baptist in a castle chapel. When his former fiancée was shown an earlier version of it, she reportedly said that he hadn't looked like that at all.`,
+      cz: `Každého prvního máje stoupají páry na Petřín, aby se políbily před tímhle mladíkem s kyticí šeříku. Je to patron českých zamilovaných. Trochu zvláštní zaměstnání, když báseň, která mu ho vynesla, vypráví o vrahovi čekajícím na popravu.
+
+Karel Hynek Mácha se narodil roku 1810 pod tímhle kopcem, na Újezdě, a zemřel v pětadvaceti, pár dní před vlastní svatbou. Zůstala po něm dlouhá báseň Máj. Začíná slovy „Byl pozdní večer – první máj“, která umí každý Čech nazpaměť, a většina lidí tam ráda skončí, ještě před vězením a kolem.
+
+Socha měla stát jinde. V roce 1910, sto let po básníkově narození, zjistil spolek Svatobor, že jeho hrob v Litoměřicích je v žalostném stavu, a objednal pro něj pomník u Josefa Václava Myslbeka, autora svatého Václava na Václavském náměstí. Když ale členové spolku uviděli návrh, zalíbil se jim natolik, že si ho nechali pro Prahu. Odhalen byl tady 16. června 1912. Litoměřicím slíbili kopii, jenže peníze se nesešly, a město se jí dočkalo až roku 2010, s osmadevadesátiletým zpožděním.
+
+🎁 Bonus: Nikdo neví, jak Mácha vypadal. Nejznámější podobizna vznikla až roku 1860, dávno po jeho smrti, a vychází z obrazu Jana Křtitele v hradní kapli. Když její starší verzi ukázali básníkově bývalé snoubence, prý řekla, že takhle Mácha vůbec nevypadal.`,
+      zh: `每年五月一日，情侣们都要爬上佩特任山，在这个捧着丁香的年轻人面前接吻。他是捷克恋人的保护神。这份差事落到他头上有点奇怪，因为让他出名的那首诗，写的是一个等着上刑场的杀人犯。
+
+卡雷尔·希内克·马哈1810年出生在这座山脚下的乌耶兹德，二十五岁就去世了，离自己的婚礼只差几天。他留下一首长诗《五月》，开头是“夜色已深，五月的第一天”，每个捷克人都背得出来。大多数人也乐意就背到这里，后面的牢房和刑轮就不提了。
+
+这尊雕像本来不该立在这里。1910年，马哈诞辰一百周年，斯瓦托博尔协会发现他在利托梅日采的墓破败不堪，就请约瑟夫·瓦茨拉夫·米斯尔贝克做一座纪念碑，瓦茨拉夫广场上的圣瓦茨拉夫像也是他的作品。可协会的人一看设计稿，喜欢得舍不得送走，干脆留在了布拉格。1912年6月16日，雕像在这里揭幕。他们答应给利托梅日采做一件复制品，钱却一直没凑齐，那座城等到2010年才等来，迟了九十八年。
+
+🎁 彩蛋：没有人知道马哈长什么样。流传最广的那幅肖像画于1860年，他早已去世多年，而它的源头，是一座城堡礼拜堂里的施洗约翰像。有人把更早的一个版本拿给他当年的未婚妻看，据说她回答：马哈根本不长这样。`,
+      de: `Jeden ersten Mai steigen Paare auf den Petřín, um sich vor diesem jungen Mann mit dem Fliederstrauß zu küssen. Er ist der Schutzpatron der tschechischen Verliebten. Ein etwas seltsamer Posten, denn das Gedicht, das ihm dazu verhalf, handelt von einem Mörder, der auf seine Hinrichtung wartet.
+
+Karel Hynek Mácha wurde 1810 am Fuß dieses Hügels geboren, in Újezd, und starb mit fünfundzwanzig, wenige Tage vor seiner eigenen Hochzeit. Er hinterließ das lange Gedicht Mai. Es beginnt mit „Es war später Abend, der erste Mai“, einer Zeile, die jeder Tscheche auswendig kann, und die meisten hören gern dort auf, noch vor dem Kerker und dem Rad.
+
+Die Statue war für einen anderen Ort gedacht. 1910, hundert Jahre nach seiner Geburt, fand der Verein Svatobor sein Grab in Litoměřice in kläglichem Zustand vor und bestellte dafür ein Denkmal bei Josef Václav Myslbek, von dem auch der heilige Wenzel auf dem Wenzelsplatz stammt. Als die Mitglieder den Entwurf sahen, gefiel er ihnen so gut, dass sie ihn für Prag behielten. Enthüllt wurde er hier am 16. Juni 1912. Litoměřice versprach man eine Kopie, doch das Geld kam nie zusammen, und die Stadt bekam sie erst 2010, mit achtundneunzig Jahren Verspätung.
+
+🎁 Bonus: Niemand weiß, wie Mácha aussah. Das bekannteste Porträt entstand erst 1860, lange nach seinem Tod, und geht auf ein Gemälde Johannes des Täufers in einer Burgkapelle zurück. Als man seiner früheren Verlobten eine ältere Fassung zeigte, soll sie gesagt haben, so habe Mácha überhaupt nicht ausgesehen.`,
+    },
   },
   {
     name: 'Fountain with Sculptures of Boys',

@@ -258,7 +258,8 @@ export function EventAchievements({ event, onOpen }) {
         const p = ach.progress;
         return (
           <button key={ach.id} type="button" className="history-event__achievement" onClick={() => onOpen(ach)}>
-            <span className={`ach-icon${ach.unlocked ? '' : ' ach-icon--locked'}`} data-difficulty={ach.difficulty}>
+            {/* Always in full colour here, earned or not (user's call, 2026-12-24); the tick marks an earned one. */}
+            <span className="ach-icon" data-difficulty={ach.difficulty}>
               <AchievementIcon achievement={ach} />
             </span>
             <span className="history-event__achievement-body">

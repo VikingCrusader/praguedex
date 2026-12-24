@@ -46260,6 +46260,765 @@ export const historyEvents = [
       ]
     }
   },
+  // Sources: Mémoires du Chevalier Jean de Carro (Carlsbad 1855), pp. 84-87 (the quote, Podskalí, one bed, beer and sauerkraut water, two paying patients);
+  // tribune.cz (measures lifted 10 Oct 1831, the messenger from Libice 29 Nov, six hospitals by Christmas, over by Easter, c. 25,000 dead in Bohemia);
+  // stoplusjednicka.cz (cordon, huts, twenty days, imperial family to Salzburg and Prague, the gag order of Aug 1832); ct24 (40-60 % of the sick died);
+  // Východočeský sborník historický 41 (rumours of poison, the cordon dissolved Oct 1831, cholera at the coronation of 1836).
+  // No reliable death toll for Prague was found, so none is given; the 13,000 sometimes quoted is the plague of 1713.
+  {
+    "slug": "the-winter-of-the-cholera-1831",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1831.91,
+    "year": {
+      "en": "1831–1832",
+      "cz": "1831–1832",
+      "zh": "1831–1832年",
+      "de": "1831–1832"
+    },
+    "title": {
+      "en": "The Winter of the Cholera",
+      "cz": "Zima s cholerou",
+      "zh": "霍乱进城的冬天",
+      "de": "Der Cholerawinter"
+    },
+    "hookLine": {
+      "en": "The emperor lifted the quarantine because it was ruining trade. Seven weeks later a messenger walked into Prague.",
+      "cz": "Císař zrušil karanténu, protože ničila obchod. O sedm týdnů později přišel do Prahy pěšky jeden posel.",
+      "zh": "封锁耽误生意，皇帝下令撤了。七个星期后，一个送信的人走进了布拉格。",
+      "de": "Der Kaiser hob die Quarantäne auf, weil sie den Handel ruinierte. Sieben Wochen später kam ein Bote zu Fuß nach Prag."
+    },
+    "summary": {
+      "en": "While [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] was thinking about infinity in the country, Prague was having its streets paved and its sewers dug. Nobody alive remembered [[link:good-times-dont-last-1713]]the last great plague[[/link]]. Then, in 1831, a disease came from the east that no doctor here had ever treated.\n\nIt had started in India. The Russian army carried it into Poland, and from there it moved on. Vienna drew a line of soldiers along the borders, with guard huts in sight of one another. Anyone coming from an infected place had to wait there for twenty days. In September the cholera was in Vienna all the same, and the court sent members of the imperial family to safer cities. [[b]]One of them was Prague.[[/b]]\n\nThe line hadn't stopped the disease, but it had stopped trade, and thousands had lost their living. On 10 October the emperor lifted the measures. On 29 November a man arrived in Prague on foot with a message from Libice, near Poděbrady. He fell ill and died. [[b]]By Christmas the city had opened six emergency hospitals.[[/b]]\n\nAbout half of those who fell ill died, often within a day or two. The doctors argued over whether it spread through the air or by touch. In the villages people said that the lords had poisoned the water, the beer and even the communion wafers, to be rid of the poor. [[b]]It was in the water, but nobody had put it there.[[/b]]\n\nJean de Carro was sixty-one, a doctor from Geneva who had helped bring vaccination against smallpox to Vienna and as far as India. He practised in Karlovy Vary and spent his winters in the drawing rooms of Prague. When the cholera came, he volunteered. He was given Podskalí, the raftsmen's quarter by the river:\n\n[[quote:0]]\n\nHe had an explanation for being so popular: he was more generous than the others with the free bread, firewood and blankets.\n\nWhat he saw there was cold, damp rooms with far too many people in them. More than once he found a husband, a wife and a child or two in one bed, and only one of them was ill. He tried leeches, opium and camphor, and admitted that he couldn't say what the disease was. The sick were tormented by thirst. They wanted no herbal tea, only cold water and beer.\n\nOne woman had already lost her husband and her daughter. She refused every medicine, and behind his back she drank the cheapest beer there was and the sour water from the sauerkraut barrel. She recovered. [[b]]Today we know that cholera kills by drying the body out.[[/b]]\n\nThe disease came to the fine streets too. But in the whole winter de Carro was called only twice to patients who could pay for the medicines he prescribed.\n\nBy Easter 1832 it was over in Prague. Some twenty-five thousand people had died in Bohemia. That August, so as not to cause alarm, the emperor forbade doctors to tell anyone but the authorities that a patient had cholera. [[b]]Four years later it was back, on the eve of a great celebration.[[/b]]\n\nThose who were left went on with their lives. Little by little people dared to stand in a crowd again, at a fair or in a theatre.",
+      "cz": "Zatímco [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] na venkově přemýšlel o nekonečnu, v Praze se dláždily ulice a kopaly stoky. Na [[link:good-times-dont-last-1713]]poslední velký mor[[/link]] už nikdo živý nepamatoval. V roce 1831 pak od východu přišla nemoc, kterou tu žádný lékař nikdy neléčil.\n\nZačala v Indii. Ruská armáda ji zavlekla do Polska a odtud postupovala dál. Vídeň rozestavila podél hranic vojáky, strážní boudy stály na dohled jedna od druhé. Kdo přicházel z nakaženého kraje, musel tam dvacet dní čekat. V září byla cholera ve Vídni stejně a dvůr poslal členy císařské rodiny do bezpečnějších měst. [[b]]Jedním z nich byla Praha.[[/b]]\n\nKordon nemoc nezastavil, zato zastavil obchod a tisíce lidí přišly o výdělek. 10. října císař opatření zrušil. 29. listopadu dorazil do Prahy pěšky muž se vzkazem z Libice u Poděbrad. Onemocněl a zemřel. [[b]]Do Vánoc otevřelo město šest nouzových špitálů.[[/b]]\n\nZ nemocných umírala asi polovina, často do dne nebo do dvou. Lékaři se přeli, jestli se nemoc šíří vzduchem, nebo dotykem. Po vesnicích se říkalo, že páni otrávili vodu, pivo, a dokonce i hostie, aby se zbavili chudých. [[b]]Ve vodě to bylo, jenže tam to nikdo nenasypal.[[/b]]\n\nJeanu de Carro bylo jedenašedesát. Tento lékař ze Ženevy pomohl dostat očkování proti neštovicím do Vídně, a dokonce až do Indie. Praxi měl v Karlových Varech a zimy trávil v pražských salonech. Když přišla cholera, přihlásil se jako dobrovolník. Dostal Podskalí, čtvrť vorařů u řeky:\n\n[[quote:0]]\n\nSvou oblibu si uměl vysvětlit: chléb, dříví a přikrývky zdarma rozdával štědřeji než ostatní.\n\nViděl tam studené, vlhké světnice a v nich příliš mnoho lidí. Nejednou našel v jedné posteli muže, ženu a dítě nebo dvě, a nemocný byl jen jeden z nich. Zkoušel pijavice, opium a kafr a přiznával, že neumí říct, co je to za nemoc. Nemocné trápila žízeň. Bylinkové čaje nechtěli, jen studenou vodu a pivo.\n\nJedné ženě už zemřel muž i dcera. Všechny léky odmítla a za jeho zády pila nejlacinější pivo, jaké bylo, a kyselou vodu ze sudu se zelím. Uzdravila se. [[b]]Dnes víme, že cholera zabíjí tím, že tělo vysuší.[[/b]]\n\nNemoc přišla i do výstavných ulic. Za celou zimu ale de Carra jen dvakrát zavolali k nemocným, kteří si předepsané léky mohli zaplatit.\n\nO Velikonocích 1832 bylo v Praze po všem. V Čechách zemřelo asi pětadvacet tisíc lidí. V srpnu pak císař zakázal lékařům říkat komukoli kromě úřadů, že má nemocný choleru, aby nevznikl poplach. [[b]]Za čtyři roky byla zpátky, v předvečer velké slavnosti.[[/b]]\n\nKdo zůstal, žil dál. Lidé se pomalu zase odvažovali do davu, na pouť nebo do divadla.",
+      "zh": "[[link:a-christmas-present-from-the-emperor-1819]]博尔扎诺[[/link]]在乡下琢磨“无穷”的时候，布拉格在铺马路、挖下水道。[[link:good-times-dont-last-1713]]上一场大瘟疫[[/link]]，活着的人谁也没见过。1831年，东边来了一种病，这里没有一个医生治过。\n\n它从印度起头，跟着俄国军队进了波兰，又一路往西。维也纳派兵沿边境拉起防线，岗棚一个挨一个，彼此都望得见。从疫区来的人，要在那里等满二十天。到了九月，霍乱还是进了维也纳。宫廷把皇室成员送往安全些的城市，[[b]]其中一个就是布拉格。[[/b]]\n\n防线没拦住病，倒拦住了买卖，成千上万的人断了生计。10月10日，皇帝下令撤掉。11月29日，一个人从波杰布拉迪附近的利比采步行来布拉格送信，到了就病倒，死了。[[b]]圣诞节之前，城里开了六座临时医院。[[/b]]\n\n得病的人大约死了一半，常常只有一两天的工夫。医生们争论，它到底是靠空气传染，还是靠接触传染。乡下有人说，是老爷们在水里、啤酒里，连圣餐饼里都下了毒，想除掉穷人。[[b]]病确实在水里，只是没有人下毒。[[/b]]\n\n让·德·卡罗六十一岁，是日内瓦来的医生，当年帮着把牛痘接种带到维也纳，还一直带到了印度。他在卡罗维发利行医，冬天常在布拉格的沙龙里过。霍乱来了，他自愿去看病人，分到的是河边放排工人住的波德斯卡利：\n\n[[quote:0]]\n\n为什么这么受欢迎，他自己有个解释：免费的面包、柴火和毯子，他给得比别的医生大方些。\n\n他看到的，是又冷又潮的屋子，挤着太多的人。不止一次，丈夫、妻子和一两个孩子睡在同一张床上，其中只有一个是病人。他用过水蛭、鸦片和樟脑，也承认自己说不清这究竟是什么病。病人渴得难受，草药茶不肯喝，只要凉水和啤酒。\n\n有个女人，丈夫和女儿都已经死了。她什么药也不吃，背着他喝最便宜的啤酒，还喝酸菜桶里的酸水。她活了下来。[[b]]今天我们知道，霍乱致命，是因为身体脱了水。[[/b]]\n\n体面的街道上也有人得病。可是整整一个冬天，德·卡罗只有两次被请到付得起药钱的人家里。\n\n1832年复活节，布拉格的疫情过去了。整个波希米亚死了大约两万五千人。八月，皇帝怕引起恐慌，下令医生不得说出病人得的是霍乱，只能报告官府。[[b]]四年后它又回来了，正赶上一场盛大庆典的前夕。[[/b]]\n\n留下来的人接着过日子。慢慢地，大家又敢往人堆里去了，去赶节，去看戏。",
+      "de": "Während [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] auf dem Land über die Unendlichkeit nachdachte, wurden in Prag Straßen gepflastert und Abwasserkanäle gegraben. An [[link:good-times-dont-last-1713]]die letzte große Pest[[/link]] erinnerte sich kein Lebender mehr. Dann kam 1831 von Osten eine Krankheit, die hier noch kein Arzt behandelt hatte.\n\nBegonnen hatte sie in Indien. Die russische Armee schleppte sie nach Polen ein, und von dort zog sie weiter. Wien stellte entlang der Grenzen Soldaten auf, die Wachhütten standen in Sichtweite voneinander. Wer aus einem verseuchten Gebiet kam, musste dort zwanzig Tage warten. Im September war die Cholera trotzdem in Wien, und der Hof schickte Mitglieder der kaiserlichen Familie in sicherere Städte. [[b]]Eine davon war Prag.[[/b]]\n\nDer Kordon hatte nicht die Krankheit aufgehalten, wohl aber den Handel, und Tausende hatten ihren Verdienst verloren. Am 10. Oktober hob der Kaiser die Maßnahmen auf. Am 29. November kam ein Mann mit einer Nachricht aus Libice bei Poděbrady zu Fuß nach Prag. Er wurde krank und starb. [[b]]Bis Weihnachten hatte die Stadt sechs Notspitäler eröffnet.[[/b]]\n\nVon den Kranken starb etwa die Hälfte, oft binnen ein oder zwei Tagen. Die Ärzte stritten, ob sich die Krankheit durch die Luft verbreite oder durch Berührung. Auf den Dörfern hieß es, die Herren hätten das Wasser, das Bier und sogar die Hostien vergiftet, um die Armen loszuwerden. [[b]]Im Wasser war es wirklich, nur hatte es niemand hineingetan.[[/b]]\n\nJean de Carro war einundsechzig, ein Arzt aus Genf, der geholfen hatte, die Pockenimpfung nach Wien und sogar bis nach Indien zu bringen. Er praktizierte in Karlsbad und verbrachte die Winter in den Prager Salons. Als die Cholera kam, meldete er sich freiwillig. Man gab ihm Podskalí, das Viertel der Flößer am Fluss:\n\n[[quote:0]]\n\nFür seine Beliebtheit hatte er eine Erklärung: Mit dem kostenlosen Brot, Brennholz und den Decken war er großzügiger als die anderen.\n\nWas er dort sah, waren kalte, feuchte Stuben mit viel zu vielen Menschen darin. Mehr als einmal fand er Mann, Frau und ein oder zwei Kinder in einem Bett, und nur einer von ihnen war krank. Er versuchte es mit Blutegeln, Opium und Kampfer und gab zu, dass er nicht sagen konnte, was für eine Krankheit das war. Die Kranken quälte der Durst. Kräutertee wollten sie nicht, nur kaltes Wasser und Bier.\n\nEine Frau hatte schon ihren Mann und ihre Tochter verloren. Sie lehnte jede Arznei ab und trank hinter seinem Rücken das billigste Bier, das es gab, und das saure Wasser aus dem Krautfass. Sie wurde gesund. [[b]]Heute wissen wir, dass die Cholera tötet, indem sie den Körper austrocknet.[[/b]]\n\nDie Krankheit kam auch in die vornehmen Straßen. Aber den ganzen Winter über wurde de Carro nur zweimal zu Kranken gerufen, die seine Arzneien bezahlen konnten.\n\nZu Ostern 1832 war es in Prag vorbei. In Böhmen waren rund fünfundzwanzigtausend Menschen gestorben. Im August verbot der Kaiser den Ärzten, jemand anderem als den Behörden zu sagen, dass ein Kranker die Cholera hatte, um keine Unruhe zu wecken. [[b]]Vier Jahre später war sie wieder da, am Vorabend eines großen Festes.[[/b]]\n\nWer übrig war, lebte weiter. Nach und nach trauten sich die Leute wieder unter Menschen, auf ein Volksfest oder ins Theater."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The district assigned to me was Podskalí, whose name is almost another word for the lowest class of the people. Hardly any German is understood there, so I spoke to my patients through interpreters. […] They showed me affection; at any rate, when a new patient was reported to the health committee, they often asked for “the Frenchman”.",
+          "cz": "Přidělili mi okrsek Podskalí, jehož jméno je téměř synonymem nejnižší třídy lidu. Německy se tam skoro nerozumí, a tak jsem se svými nemocnými mluvil přes tlumočníky. […] Projevovali mi náklonnost; aspoň když se zdravotnímu výboru hlásil nový nemocný, často si žádali „Francouze“.",
+          "zh": "分给我的是波德斯卡利，这个地名几乎就是“最底层百姓”的意思。那里没几个人听得懂德语，我只能靠翻译跟病人说话。……他们待我很亲。至少，每次向卫生委员会报告有了新病人，大家常常点名要那个“法国人”。",
+          "de": "Der Bezirk, der mir zugewiesen wurde, war Podskalí, dessen Name fast gleichbedeutend ist mit der untersten Klasse des Volkes. Deutsch wird dort kaum verstanden, und so sprach ich mit meinen Kranken durch Dolmetscher. […] Sie zeigten mir Zuneigung; jedenfalls verlangte man, wenn dem Sanitätskomitee ein neuer Kranker gemeldet wurde, oft nach dem „Franzosen“."
+        },
+        "attribution": {
+          "en": "Jean de Carro of Geneva, Memoirs, 1855",
+          "cz": "Jean de Carro ze Ženevy, Paměti, 1855",
+          "zh": "日内瓦人让·德·卡罗，《回忆录》，1855年",
+          "de": "Jean de Carro aus Genf, Erinnerungen, 1855"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "podskalska-celnice-na-vytoni",
+        "relation": {
+          "en": "One of the few houses left of the Podskalí where de Carro visited the sick",
+          "cz": "Jeden z mála domů, které zbyly z Podskalí, kde de Carro navštěvoval nemocné",
+          "zh": "德·卡罗出诊的波德斯卡利，如今只剩寥寥几座老房子，这是其中一座",
+          "de": "Eines der wenigen Häuser, die von dem Podskalí übrig sind, in dem de Carro die Kranken besuchte"
+        }
+      },
+      {
+        "slug": "kostel-nejsvetejsi-trojice-spalena",
+        "relation": {
+          "en": "The church of old Podskalí, still standing among the newer streets",
+          "cz": "Kostel starého Podskalí, dodnes stojí mezi novějšími ulicemi",
+          "zh": "老波德斯卡利的教堂，至今还立在新街道中间",
+          "de": "Die Kirche des alten Podskalí, sie steht noch heute zwischen den neueren Straßen"
+        }
+      },
+      {
+        "slug": "rasinovo-nabrezi",
+        "relation": {
+          "en": "The embankment that later took the place of the raftsmen's houses",
+          "cz": "Nábřeží, které později nahradilo domy vorařů",
+          "zh": "后来的河堤，占了当年放排工人的房子",
+          "de": "Die Uferstraße, die später an die Stelle der Flößerhäuser trat"
+        }
+      },
+      {
+        "slug": "nemocnice-milosrdnych-sester",
+        "relation": {
+          "en": "The nursing sisters came to Prague in 1837 and cared for the sick in later cholera epidemics",
+          "cz": "Ošetřující sestry přišly do Prahy roku 1837 a staraly se o nemocné za pozdějších epidemií cholery",
+          "zh": "修女们1837年来到布拉格，在后来的几次霍乱中照料病人",
+          "de": "Die Krankenschwestern des Ordens kamen 1837 nach Prag und pflegten die Kranken in späteren Choleraepidemien"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-winter-of-the-cholera-1831.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Podskalí, December 1831. Dr de Carro takes a raftsman's pulse; the interpreter has brought bread, a blanket and firewood. Outside the window a woman is drawing water from the river, right beside a drain.",
+        "cz": "Podskalí, prosinec 1831. Doktor de Carro měří vorařovi puls, tlumočník přinesl chléb, přikrývku a dříví. Za oknem nabírá žena vodu z řeky, hned vedle vyústění stoky.",
+        "zh": "1831年12月，波德斯卡利。德·卡罗医生在给一个放排工人把脉，翻译带来了面包、毯子和柴火。窗外，一个女人正在河边打水，旁边就是下水道的出口。",
+        "de": "Podskalí, Dezember 1831. Doktor de Carro fühlt einem Flößer den Puls, der Dolmetscher hat Brot, eine Decke und Brennholz mitgebracht. Draußen vor dem Fenster schöpft eine Frau Wasser aus dem Fluss, gleich neben einem Abwasserkanal."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/1826%E2%80%931837_cholera_pandemic",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1855",
+          "description": {
+            "en": "Jean de Carro's memoirs, with a chapter on the cholera in Prague, pages 84–87 (in French)",
+            "cz": "Paměti Jeana de Carro s kapitolou o choleře v Praze, strany 84–87 (francouzsky)",
+            "zh": "德·卡罗的回忆录，第84至87页专讲布拉格的霍乱（法语）",
+            "de": "Die Erinnerungen von Jean de Carro mit einem Kapitel über die Cholera in Prag, Seiten 84–87 (französisch)"
+          },
+          "url": "https://archive.org/details/b28035173"
+        },
+        {
+          "label": "1831",
+          "description": {
+            "en": "The first cholera epidemic in the Czech lands, in under a minute (video, in Czech)",
+            "cz": "První epidemie cholery v českých zemích za necelou minutu (video)",
+            "zh": "不到一分钟，看捷克土地上的第一次霍乱（视频，捷克语）",
+            "de": "Die erste Choleraepidemie in den böhmischen Ländern in knapp einer Minute (Video, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=nzTyR7yHtRo"
+        },
+        {
+          "label": "Podskalí",
+          "description": {
+            "en": "Memories and stories of Podskalí, 10 minutes, by the Prague 2 district (video, in Czech)",
+            "cz": "Vzpomínky a příběhy z Podskalí, 10 minut, Městská část Praha 2 (video)",
+            "zh": "波德斯卡利的回忆和故事，10分钟，布拉格2区制作（视频，捷克语）",
+            "de": "Erinnerungen und Geschichten aus Podskalí, 10 Minuten, vom Stadtbezirk Prag 2 (Video, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=FpAOdKm8uU4"
+        }
+      ]
+    }
+  },
+  // Sources: Hymna.pdf (Úřad vlády ČR: Sunday 21 Dec 1834 at four, full house, applause and hissing, German actors helping, Štěpánek directing,
+  // Müller's review and the first printing in Bohemia 23 Dec, one repeat 11 Jan 1835, next in 1917, spas 1840-43,
+  // Mácha fond of the song); advojka.cz 2021/21 (Czech critics against Müller,
+  // who stopped reviewing Czech plays); cs.wikipedia Česká hymna (barracks, ban on reuse in Lesní panna, German version 1918-38);
+  // cs.wikisource Fidlovačka, act 4, scenes 7-8 (the constable, the critic, Mareš's reply). Škroup composing at his dying wife's bed is a legend, left out.
+  {
+    "slug": "where-is-my-home-1834",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1834.97,
+    "year": {
+      "en": "1834",
+      "cz": "1834",
+      "zh": "1834年",
+      "de": "1834"
+    },
+    "title": {
+      "en": "Where Is My Home",
+      "cz": "Kde domov můj",
+      "zh": "我的家乡在哪里",
+      "de": "Wo ist meine Heimat"
+    },
+    "hookLine": {
+      "en": "A professor tore the comedy to pieces in a German newspaper. Then, to be fair, he printed its best song. It is now the Czech national anthem.",
+      "cz": "Profesor tu veselohru v německých novinách roztrhal. Aby byl spravedlivý, otiskl z ní nejlepší píseň. Dnes je to česká hymna.",
+      "zh": "教授在德语报纸上把这出喜剧骂了一通，又怕不公道，顺手登了里面最好的一首歌。那首歌，就是今天的捷克国歌。",
+      "de": "Ein Professor verriss die Komödie in einer deutschen Zeitung. Um gerecht zu sein, druckte er ihr bestes Lied ab. Heute ist es die tschechische Nationalhymne."
+    },
+    "summary": {
+      "en": "[[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] had given the hatred between Czechs and Germans less than twenty years. Eighteen of them were gone when, on Sunday 21 December 1834, a new comedy opened at the Estates Theatre. The house was packed. [[b]]At the end there was loud applause, with some hissing in it.[[/b]]\n\nThe author, Josef Kajetán Tyl, was twenty-six. He kept the accounts of an infantry regiment, and wrote plays and edited a magazine on the side. He is said to have written the words of the songs in the barracks. Czech plays were given at four in the afternoon, because the evening belonged to the German ones. The director was Štěpánek, the man behind [[link:two-languages-at-the-mill-1816]]the comedy at the mill[[/link]]. There weren't enough Czech actors, so the German company helped out.\n\nThe music was by František Škroup, and Prague already knew him. In 1826, when he was supposed to be studying law, he had written The Tinker, usually counted as the first Czech opera, and sung the leading part himself. It was a great success. A year later the theatre made him its second conductor.\n\nThe play is called Fidlovačka, after the festival of the Prague shoemakers. Every year, on the Wednesday after Easter, crowds poured into the valley at Nusle to eat, drink and dance. In the play a well-off widow mangles German to sound refined. She wants to marry her niece to a baron who can hardly speak Czech. The niece prefers a shoemaker's son.\n\nIn the fourth act, with the festival in full swing, a girl leads in her grandfather, a blind old fiddler. He doesn't know many songs, he says, but what he has comes from the heart:\n\n[[quote:0]]\n\nThe constable on duty wipes his eyes. A theatre critic in the crowd sneers at the poor things, so worked up over the ditty of a mouldy fiddler. People shout at him to shut up. The old man gets to his feet and asks them not to quarrel:\n\n[[quote:1]]\n\nTwo days later the real critics had their say. Anton Müller, a professor at the university, wrote in the German-language newspaper Bohemia that the play was coarse. He was also tired of young Czech writers and their one idea, that not speaking Czech in Bohemia was something to be ashamed of. But he wanted to be fair, so below the review he printed three of the songs, in Czech. The blind man's came first. [[b]]That is how the future Czech anthem first appeared in print: in a German newspaper, under a bad review.[[/b]]\n\nThe Czech critics rushed to defend Tyl. It began as a quarrel about a play and soon became one about who belonged to which side. In the end Müller stopped reviewing Czech plays altogether. [[b]]Twenty years, it seemed, were not going to be enough.[[/b]]\n\nThe play was given once more in January and then not again for eighty-two years. The song went off on its own. Karel Strakatý, the bass who had sung it first, took it round the concert halls and the spas, where foreign guests liked it too. [[b]]Later the censors got the point as well, and wouldn't let Tyl use it in another play.[[/b]]\n\nIt has two verses. The first has only water, pinewoods and an orchard in blossom. Anyone who lived in the country could sing it, in either language. The second gives an answer: my home is among the Czechs. The count who built the theatre had put [[link:the-count-builds-a-theatre-1783]]\"to the homeland\"[[/link]] over its door and hadn't said which language the homeland spoke. [[b]]Fifty-one years later, somebody on the stage said it for him.[[/b]]\n\nIn 1834 the official anthem in Bohemia was still “God Save Emperor Francis”. It was about an emperor, not a home. It was a long time before this song became an anthem, and neither author lived to see it. Tyl died poor in Plzeň in 1856. Škroup took a job with the German opera in Rotterdam and died there in 1862. [[b]]The man who set \"Where is my home\" to music lies abroad.[[/b]]",
+      "cz": "[[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] dával nenávisti mezi Čechy a Němci necelých dvacet let. Osmnáct už jich uběhlo, když v neděli 21. prosince 1834 uvedlo Stavovské divadlo novou veselohru. Bylo narváno. [[b]]Na konci se hlasitě tleskalo a do toho se ozýval sykot.[[/b]]\n\nAutorovi, Josefu Kajetánu Tylovi, bylo šestadvacet. Vedl účty pěšího pluku a vedle toho psal hry a redigoval časopis. Slova písní prý napsal v kasárnách. České hry se dávaly ve čtyři odpoledne, protože večer patřil německým. Režíroval Štěpánek, autor [[link:two-languages-at-the-mill-1816]]veselohry ze mlýna[[/link]]. Českých herců bylo málo, a tak vypomohl německý soubor.\n\nHudbu složil František Škroup a toho už Praha znala. V roce 1826, kdy měl vlastně studovat práva, napsal Dráteníka, který se obvykle pokládá za první českou operu, a hlavní roli si zazpíval sám. Měl velký úspěch. O rok později z něj divadlo udělalo druhého kapelníka.\n\nHra se jmenuje Fidlovačka, podle slavnosti pražských ševců. Každý rok ve středu po Velikonocích se do nuselského údolí hrnuly davy jíst, pít a tancovat. Ve hře zámožná vdova komolí němčinu, aby působila vznešeně. Neteř chce provdat za barona, který sotva umí česky. Neteř dává přednost ševcovu synovi.\n\nVe čtvrtém jednání, když je slavnost v nejlepším, přivede vnučka slepého starého houslistu. Mnoho prý toho neumí, ale co dá, jde ze srdce:\n\n[[quote:0]]\n\nDráb, který tu hlídá pořádek, si utírá oči. Jeden divadelní recenzent se ale ubožátkům posmívá, jak se rozpalují písničkou plesnivého šumaře. Lidé křičí, ať mu někdo zacpe ústa. Stařec vstane a prosí, aby se nehádali:\n\n[[quote:1]]\n\nZa dva dny přišli ke slovu skuteční kritici. Univerzitní profesor Anton Müller napsal v německých novinách Bohemia, že je hra hrubá. Také už měl dost mladých českých autorů a jejich jediné myšlenky, že neumět v Čechách česky je ostuda. Chtěl ale být spravedlivý, a tak pod recenzi otiskl tři písně, a to česky. Ta slepcova byla první. [[b]]Tak vyšla budoucí česká hymna poprvé tiskem: v německých novinách, pod špatnou recenzí.[[/b]]\n\nČeští kritici se za Tyla hned postavili. Začalo to hádkou o hru a brzy to byla hádka o to, kdo patří na kterou stranu. Müller nakonec přestal o českých hrách psát úplně. [[b]]Dvacet let, zdálo se, stačit nebude.[[/b]]\n\nHra se v lednu opakovala jednou a pak až za dvaaosmdesát let. Píseň si šla svou cestou. Basista Karel Strakatý, který ji zpíval první, ji vozil po koncertech a po lázních, kde se líbila i cizím hostům. [[b]]Později to došlo i cenzorům a do další hry už ji Tylovi nepustili.[[/b]]\n\nMá dvě sloky. V první je jen voda, bory a rozkvetlý sad. Mohl ji zpívat každý, kdo v té zemi žil, v kterémkoli z obou jazyků. Druhá dává odpověď: mezi Čechy domov můj. Hrabě, který divadlo postavil, dal nad vchod nápis [[link:the-count-builds-a-theatre-1783]]„vlasti a múzám“[[/link]] a nenapsal, jakou řečí ta vlast mluví. [[b]]O jednapadesát let později to za něj někdo řekl z jeviště.[[/b]]\n\nV roce 1834 byla v Čechách úřední hymnou ještě píseň „Bůh zachovej císaře Františka“. Zpívalo se v ní o císaři, ne o domově. Tahle píseň se hymnou stala až po dlouhé době a ani jeden z autorů se toho nedožil. Tyl zemřel v bídě v Plzni roku 1856. Škroup odešel k německé opeře do Rotterdamu a tam roku 1862 zemřel. [[b]]Ten, kdo zhudebnil Kde domov můj, leží v cizině.[[/b]]",
+      "zh": "[[link:a-christmas-present-from-the-emperor-1819]]博尔扎诺[[/link]]算过，捷克人和德意志人之间的仇恨，不出二十年就会消失。十八年过去了。1834年12月21日，星期天，庄园剧院上演了一出新喜剧，场子挤得满满的。[[b]]散场时掌声很响，里头还夹着嘘声。[[/b]]\n\n写戏的约瑟夫·卡耶坦·蒂尔二十六岁，在步兵团里管账，业余写剧本、编杂志。据说，歌词就是在兵营里写的。捷克语戏排在下午四点，因为晚上归德语戏。导演是什切潘内克，[[link:two-languages-at-the-mill-1816]]磨坊那出喜剧[[/link]]就是他写的。捷克演员不够用，德语剧团也来搭了把手。\n\n作曲的弗朗蒂谢克·什克鲁普，布拉格人早就认识了。1826年，他本该好好念法律，却写出了《补锅匠》，一般算作第一部捷克语歌剧，主角也是他自己唱的。演出大获成功，第二年，剧院就请他当了第二指挥。\n\n戏名叫《菲德洛瓦奇卡》，是布拉格鞋匠的节日。每年复活节后的星期三，大家都涌到努塞尔的山谷里，吃喝跳舞。戏里有个阔寡妇，硬要说一口蹩脚德语，好显得高贵。她想把侄女嫁给一个连捷克语都说不利索的男爵，侄女却看上了鞋匠的儿子。\n\n第四幕，节日正热闹，一个小姑娘牵着瞎眼的爷爷上场了。老人是拉小提琴的。他说自己会的不多，可唱出来的都是真心：\n\n[[quote:0]]\n\n维持秩序的差役听得直抹眼睛。人群里有位剧评家却在笑话：瞧这些可怜虫，一个发霉的琴师哼支小曲，就激动成这样。大家嚷着叫他闭嘴。老人站起来，劝他们别吵：\n\n[[quote:1]]\n\n两天后，真的剧评家开口了。大学教授安东·米勒在德语报纸《波希米亚》上说，这出戏太粗俗。他也听腻了年轻捷克作家的那一套：在波希米亚不会说捷克语，就该脸红。不过他想做到公道，就在文章后面登了戏里的三首歌，用的是捷克语。瞎眼琴师那首排在最前面。[[b]]未来的捷克国歌就这样第一次印成了铅字：在一份德语报纸上，跟在一篇差评后面。[[/b]]\n\n捷克剧评家纷纷替蒂尔出头。起先吵的是戏好不好，吵着吵着，就变成了谁是哪一边的人。米勒最后干脆不评捷克语的戏了。[[b]]二十年，看来是不够用了。[[/b]]\n\n这出戏一月又演了一场，再上舞台已经是八十二年以后。歌却自己走远了。首唱的男低音卡雷尔·斯特拉卡蒂带着它开音乐会，去温泉疗养地，外国客人也爱听。[[b]]后来审查官也听出了意思，不许蒂尔把它放进别的戏里。[[/b]]\n\n歌有两段。第一段只有流水、松林和开花的果园，住在这片土地上的人都可以唱，说哪种话都行。第二段给出了答案：我的家乡，在捷克人中间。当年盖剧院的伯爵在门上刻了[[link:the-count-builds-a-theatre-1783]]“献给祖国”[[/link]]，没写祖国讲哪种语言。[[b]]五十一年后，台上有人替他说了。[[/b]]\n\n1834年，波希米亚的正式国歌还是《天佑吾皇弗朗茨》，唱的是皇帝，不是家乡。这首歌成为国歌，是很久以后的事了，两位作者都没等到那一天。1856年，蒂尔在比尔森贫病而死。什克鲁普去了鹿特丹的德语歌剧院，1862年死在那里。[[b]]给《我的家乡在哪里》谱曲的人，葬在了异乡。[[/b]]",
+      "de": "[[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] hatte dem Hass zwischen Tschechen und Deutschen keine zwanzig Jahre mehr gegeben. Achtzehn davon waren vorbei, als am Sonntag, dem 21. Dezember 1834, im Ständetheater eine neue Komödie Premiere hatte. Das Haus war übervoll. [[b]]Am Ende gab es lauten Beifall, und mittendrin wurde gezischt.[[/b]]\n\nDer Autor, Josef Kajetán Tyl, war sechsundzwanzig. Er führte die Bücher eines Infanterieregiments, nebenher schrieb er Stücke und leitete eine Zeitschrift. Die Liedtexte soll er in der Kaserne geschrieben haben. Tschechische Stücke gab es um vier Uhr nachmittags, denn der Abend gehörte den deutschen. Regie führte Štěpánek, von dem auch [[link:two-languages-at-the-mill-1816]]die Komödie aus der Mühle[[/link]] stammt. Es fehlte an tschechischen Schauspielern, also half das deutsche Ensemble aus.\n\nDie Musik war von František Škroup, und den kannte Prag schon. 1826, als er eigentlich Jura studieren sollte, hatte er den Drahtbinder geschrieben, der meist als erste tschechische Oper gilt, und die Hauptrolle selbst gesungen. Es wurde ein großer Erfolg. Ein Jahr später machte ihn das Theater zum zweiten Kapellmeister.\n\nDas Stück heißt Fidlovačka, nach dem Fest der Prager Schuhmacher. Jedes Jahr am Mittwoch nach Ostern strömten die Leute ins Tal von Nusle, um zu essen, zu trinken und zu tanzen. Im Stück radebrecht eine wohlhabende Witwe Deutsch, um vornehm zu wirken. Ihre Nichte will sie mit einem Baron verheiraten, der kaum Tschechisch kann. Der Nichte ist ein Schustersohn lieber.\n\nIm vierten Akt, als das Fest in vollem Gang ist, führt ein Mädchen seinen Großvater herein, einen blinden alten Geiger. Viel könne er nicht, sagt er, aber was er gebe, komme von Herzen:\n\n[[quote:0]]\n\nDer Büttel, der für Ordnung sorgen soll, wischt sich die Augen. Ein Theaterkritiker in der Menge spottet über die armen Leutchen, die sich vom Liedchen eines schimmligen Fiedlers so erhitzen lassen. Man brüllt ihn an, er solle den Mund halten. Der Alte steht auf und bittet, nicht zu streiten:\n\n[[quote:1]]\n\nZwei Tage später kamen die echten Kritiker zu Wort. Der Universitätsprofessor Anton Müller schrieb in der deutschsprachigen Zeitung Bohemia, das Stück sei derb. Er hatte auch genug von den jungen tschechischen Autoren und ihrer einen Idee, dass man sich schämen müsse, wenn man in Böhmen kein Tschechisch könne. Aber er wollte gerecht sein und druckte unter der Kritik drei der Lieder ab, auf Tschechisch. Das des Blinden stand an erster Stelle. [[b]]So erschien die künftige tschechische Hymne zum ersten Mal im Druck: in einer deutschen Zeitung, unter einem Verriss.[[/b]]\n\nDie tschechischen Kritiker sprangen Tyl bei. Es begann als Streit über ein Stück, und bald ging es darum, wer auf welche Seite gehörte. Am Ende besprach Müller überhaupt keine tschechischen Stücke mehr. [[b]]Zwanzig Jahre, so schien es, würden nicht reichen.[[/b]]\n\nDas Stück wurde im Januar noch einmal gegeben und dann zweiundachtzig Jahre nicht mehr. Das Lied ging seinen eigenen Weg. Der Bassist Karel Strakatý, der es als Erster gesungen hatte, nahm es mit in die Konzertsäle und in die Kurbäder, wo es auch den ausländischen Gästen gefiel. [[b]]Später begriff auch die Zensur, worum es ging, und Tyl durfte es in kein weiteres Stück aufnehmen.[[/b]]\n\nEs hat zwei Strophen. In der ersten gibt es nur Wasser, Kiefernwälder und einen blühenden Obstgarten. Jeder, der in diesem Land lebte, konnte sie singen, in der einen Sprache oder in der anderen. Die zweite gibt eine Antwort: Unter Tschechen ist meine Heimat. Der Graf, der das Theater gebaut hatte, ließ über den Eingang [[link:the-count-builds-a-theatre-1783]]„Dem Vaterland“[[/link]] schreiben, aber nicht, welche Sprache das Vaterland spricht. [[b]]Einundfünfzig Jahre später sagte es jemand auf der Bühne für ihn.[[/b]]\n\n1834 war die offizielle Hymne in Böhmen noch „Gott erhalte Franz den Kaiser“. Darin ging es um einen Kaiser, nicht um eine Heimat. Bis dieses Lied zur Hymne wurde, verging noch viel Zeit, und keiner der beiden Autoren hat es erlebt. Tyl starb 1856 verarmt in Pilsen. Škroup ging an die deutsche Oper in Rotterdam und starb dort 1862. [[b]]Der Mann, der „Wo ist meine Heimat“ vertonte, liegt in der Fremde.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Where is my home,\nwhere is my home?\nWater murmurs across the meadows,\npinewoods rustle on the rocks,\nin the orchard shines the blossom of spring,\nan earthly paradise to see!\nAnd that is the beautiful land,\nthe Czech land, my home!",
+          "cz": "Kde domov můj,\nkde domov můj!\nVoda hučí po lučinách,\nbory šumí po skalinách.\nV sadě skví se jara květ,\nzemský ráj to na pohled!\nA to jest ta krásná země,\nzemě česká, domov můj!",
+          "zh": "我的家乡在哪里？\n我的家乡在哪里？\n流水在草地上喧响，\n松林在山岩上低语，\n果园里闪耀着春天的花，\n一眼望去，就是人间天堂！\n这就是那片美丽的土地，\n捷克的土地，我的家乡！",
+          "de": "Wo ist meine Heimat,\nwo ist meine Heimat?\nWasser rauscht durch die Wiesen,\nKiefern raunen auf den Felsen,\nim Garten leuchtet des Frühlings Blüte,\nein irdisches Paradies zu schauen!\nUnd das ist das schöne Land,\ndas böhmische Land, meine Heimat!"
+        },
+        "attribution": {
+          "en": "The song of the blind fiddler Mareš, first verse. Words by J. K. Tyl, 1834",
+          "cz": "Píseň slepého houslisty Mareše, první sloka. Slova J. K. Tyl, 1834",
+          "zh": "瞎眼琴师马雷什的歌，第一段，蒂尔作词，1834年",
+          "de": "Lied des blinden Geigers Mareš, erste Strophe. Text von J. K. Tyl, 1834"
+        }
+      },
+      {
+        "text": {
+          "en": "I can't help it if somebody doesn't like my song. I don't sing to please others, only to ease my own heart.",
+          "cz": "Nemohu za to, jestli se komu píseň moje nelíbí. Nezpívámť já jiným pro radost, nýbrž jen sobě samému pro odlevení.",
+          "zh": "要是有人不喜欢我的歌，我也没办法。我唱歌不是为了讨别人高兴，只是让自己心里好受一点。",
+          "de": "Ich kann nichts dafür, wenn jemandem mein Lied nicht gefällt. Ich singe nicht anderen zur Freude, nur mir selbst zur Erleichterung."
+        },
+        "attribution": {
+          "en": "Mareš in Tyl's Fidlovačka, act four, 1834",
+          "cz": "Mareš v Tylově Fidlovačce, čtvrté jednání, 1834",
+          "zh": "马雷什，蒂尔《菲德洛瓦奇卡》第四幕，1834年",
+          "de": "Mareš in Tyls Fidlovačka, vierter Akt, 1834"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The song was first sung here, at an afternoon performance on 21 December 1834",
+          "cz": "Tady píseň poprvé zazněla, na odpoledním představení 21. prosince 1834",
+          "zh": "1834年12月21日下午，这首歌第一次在这里唱响",
+          "de": "Hier erklang das Lied zum ersten Mal, in der Nachmittagsvorstellung am 21. Dezember 1834"
+        }
+      },
+      {
+        "slug": "palladium-prague",
+        "relation": {
+          "en": "Once the barracks where Tyl kept the regiment's accounts and is said to have written the words",
+          "cz": "Dříve kasárna, kde Tyl vedl účty pluku a kde prý napsal slova písně",
+          "zh": "从前是兵营，蒂尔在这里管账，据说歌词也是在这里写的",
+          "de": "Früher die Kaserne, in der Tyl die Bücher des Regiments führte und den Text geschrieben haben soll"
+        }
+      },
+      {
+        "slug": "divadlo-na-fidlovacce",
+        "relation": {
+          "en": "It stands where the shoemakers held their festival, and is named after it",
+          "cz": "Stojí v místech, kde ševci slavívali Fidlovačku, a nese její jméno",
+          "zh": "就建在当年鞋匠过节的地方，名字也由此而来",
+          "de": "Es steht dort, wo die Schuhmacher ihr Fest feierten, und trägt dessen Namen"
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "Karel Strakatý, the first to sing it, is buried here",
+          "cz": "Je tu pohřben Karel Strakatý, který ji zpíval jako první",
+          "zh": "首唱这首歌的斯特拉卡蒂葬在这里",
+          "de": "Hier liegt Karel Strakatý begraben, der es als Erster sang"
+        }
+      },
+      {
+        "slug": "skroupovo-namesti",
+        "relation": {
+          "en": "Named after the composer. In 1988 a protest rally here opened with his song",
+          "cz": "Nese jméno skladatele. V roce 1988 tu jeho písní začalo protestní shromáždění",
+          "zh": "以作曲者的名字命名。1988年，一场抗议集会在这里以他的歌开场",
+          "de": "Nach dem Komponisten benannt. 1988 begann hier eine Protestkundgebung mit seinem Lied"
+        }
+      }
+    ],
+    "images": [
+      "/history/where-is-my-home-1834.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Estates Theatre, 21 December 1834. Professor Müller is noting down everything that is wrong with the play. Then the blind fiddler begins to sing, and his pencil stops.",
+        "cz": "Stavovské divadlo, 21. prosince 1834. Profesor Müller si zapisuje, co všechno je na hře špatně. Pak začne zpívat slepý houslista a tužka se zastaví.",
+        "zh": "1834年12月21日，庄园剧院。米勒教授正一条一条地记这出戏的毛病。瞎眼琴师一开口，他的笔停住了。",
+        "de": "Das Ständetheater, 21. Dezember 1834. Professor Müller notiert alles, was an dem Stück schlecht ist. Dann beginnt der blinde Geiger zu singen, und der Bleistift bleibt stehen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kde_domov_m%C5%AFj",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "♪",
+          "description": {
+            "en": "Listen to the song: a recording of today's Czech national anthem",
+            "cz": "Poslechněte si píseň: nahrávka dnešní české hymny",
+            "zh": "听听这首歌：今天的捷克国歌录音",
+            "de": "Zum Anhören: eine Aufnahme des Liedes, heute die tschechische Nationalhymne"
+          },
+          "url": "https://www.youtube.com/watch?v=e12rGRO4JuA"
+        },
+        {
+          "label": "1834",
+          "description": {
+            "en": "The fourth act of the play, with the blind fiddler's scene (in Czech)",
+            "cz": "Čtvrté jednání hry s výjevem slepého houslisty",
+            "zh": "这出戏的第四幕，瞎眼琴师就在这里出场（捷克语）",
+            "de": "Der vierte Akt des Stücks mit der Szene des blinden Geigers (tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Fidlova%C4%8Dka,_neb:_%C5%BD%C3%A1dn%C3%BD_hn%C4%9Bv_a_%C5%BE%C3%A1dn%C3%A1_rva%C4%8Dka/Obraz_%C4%8Dtvrt%C3%BD"
+        },
+        {
+          "label": "Hymna",
+          "description": {
+            "en": "The Czech government's book on the anthem, with the manuscripts and the playbill of 1834 (Czech and English)",
+            "cz": "Kniha Úřadu vlády o hymně, s rukopisy a divadelní cedulí z roku 1834 (česky a anglicky)",
+            "zh": "捷克政府出版的国歌小书，里面有手稿和1834年的戏单（捷克语、英语）",
+            "de": "Das Buch der tschechischen Regierung über die Hymne, mit Handschriften und Theaterzettel von 1834 (tschechisch und englisch)"
+          },
+          "url": "https://vlada.gov.cz/assets/urad-vlady/vydavatelstvi/vydane-publikace/Hymna.pdf"
+        },
+        {
+          "label": "1930",
+          "description": {
+            "en": "Fidlovačka, the whole film by Svatopluk Innemann after Tyl's play (in Czech)",
+            "cz": "Fidlovačka, celý film Svatopluka Innemanna podle Tylovy hry",
+            "zh": "电影《菲德洛瓦奇卡》全片，斯瓦托普卢克·因内曼根据蒂尔的戏拍摄（捷克语）",
+            "de": "Fidlovačka, der ganze Film von Svatopluk Innemann nach Tyls Stück (tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=7NT7c_2I7O0"
+        }
+      ]
+    }
+  },
+  // Sources: de.wikipedia Franz II., Ferdinand I., Österreichische Kaiserhymnen (14 drafts; Holtei Apr 1835-Jan 1836, Zedlitz from Feb 1836); Cambridge, The Habsburg Monarchy 1815-1918 (testament largely by Metternich); habsburger.net; cs.wikipedia Krannerova kašna (decided Apr 1835, Palacký's Francisceum 1840, unveiled 30 May 1850; the statue's removal in 1918-19 is left for later cards).
+  {
+    "slug": "change-nothing-1835",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1835.17,
+    "year": {
+      "en": "1835",
+      "cz": "1835",
+      "zh": "1835年",
+      "de": "1835"
+    },
+    "title": {
+      "en": "Change Nothing",
+      "cz": "Nic neměnit",
+      "zh": "什么都别改",
+      "de": "Verändere nichts"
+    },
+    "hookLine": {
+      "en": "The emperor died and left his son one piece of advice: change nothing. The first thing to go was the national anthem. It had his name in it.",
+      "cz": "Císař zemřel a synovi zanechal jednu radu: nic neměnit. Jako první se musela změnit hymna. Bylo v ní jeho jméno.",
+      "zh": "皇帝去世，给儿子留下一句话：什么都别改。头一个要改的就是国歌，因为里面有他的名字。",
+      "de": "Der Kaiser starb und hinterließ seinem Sohn einen Rat: nichts verändern. Als Erstes musste die Hymne geändert werden. Sein Name kam darin vor."
+    },
+    "summary": {
+      "zh": "[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]首演以后不到三个月，正式的国歌唱不下去了。1835年3月2日凌晨，弗朗茨皇帝在维也纳去世，六十七岁。[[b]]《天佑吾皇弗朗茨》还在，弗朗茨没有了。[[/b]]\n\n他在位四十三年。在布拉格，四十岁以下的人没见过别的皇帝。他[[link:the-empire-is-gone-1806]]亲手解散了一个帝国[[/link]]，好在提前给自己备了另一个。他把女儿[[link:napoleons-father-in-law-1812]]嫁给了拿破仑[[/link]]，后来又跟这位女婿打仗。\n\n他爱穿普通人的外套，喜欢摆弄花草，大家叫他“好皇帝弗朗茨”。他也爱读警察送来的密报。[[link:a-christmas-present-from-the-emperor-1819]]博尔扎诺[[/link]]教学生自己动脑子，就是被他撤了职。\n\n临终前两天的夜里，他花了四个多小时交代后事，还给长子费迪南留了一封信：\n\n[[quote:0]]\n\n信里还嘱咐，大小事情，都要先听听梅特涅首相的意见。历史学家认为，这封信多半就是梅特涅起草的。[[b]]换句话说，梅特涅建议新皇帝多听梅特涅的。[[/b]]\n\n费迪南四十一岁，从小患有癫痫，身体一直不好。他会说五种语言，会弹琴、画画，待人和气，可是没有能力治理一个帝国。父亲心里清楚，仍然坚持让长子继位：规矩就是规矩。\n\n于是，国家交给了一个小小的会议，由两位大公、梅特涅和科洛弗拉特伯爵替皇帝拿主意。这位伯爵，就是当年号召大家[[link:as-if-there-were-no-museum-1818]]办博物馆[[/link]]的那一位。他和梅特涅合不来，一个要往东，另一个就要往西。[[b]]“什么都别改”，就这样真的做到了。[[/b]]\n\n只有国歌非改不可。海顿的曲子留着，歌词得换个名字。送上来的稿子有十四份，选中的那位作者是普鲁士国王的臣民，据说维也纳人为此很不痛快。不到一年，又换了一份。[[b]]皇帝说什么都别改，国歌先改了两回。[[/b]]\n\n在布拉格，波希米亚的贵族代表们四月就决定，要给先帝立一座纪念碑。立成什么样，商量了将近十年。历史学家帕拉茨基建议，干脆盖一座科学和艺术的宫殿，没有谈成。最后，新修的河堤上立起一座喷泉，像教堂的尖塔，皇帝骑着马待在里面，脚下围着一圈雕像，代表波希米亚的各个地区。[[b]]揭幕的时候，他已经去世十五年了。[[/b]]",
+      "en": "Less than three months after [[link:where-is-my-home-1834]]\"Where Is My Home\"[[/link]] was first sung, the official anthem could no longer be sung at all. In the early hours of 2 March 1835 Emperor Francis died in Vienna, aged sixty-seven. [[b]]\"God Save Emperor Francis\" was still there. Francis was not.[[/b]]\n\nHe had reigned for forty-three years. Nobody in Prague under forty had known another emperor. He had [[link:the-empire-is-gone-1806]]dissolved one empire with his own hand[[/link]], having taken care to get himself another one first. He had [[link:napoleons-father-in-law-1812]]married his daughter to Napoleon[[/link]] and then gone to war with his son-in-law.\n\nHe liked to wear an ordinary man's coat and to potter about with plants, and people called him \"good Emperor Francis\". He also liked to read what the police sent him. It was he who dismissed [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] for teaching students to use their own heads.\n\nTwo nights before the end he spent more than four hours putting his affairs in order. He also left a letter for his eldest son, Ferdinand:\n\n[[quote:0]]\n\nThe letter told him, too, to decide nothing without first hearing Prince Metternich, the chancellor. Historians think that most of it was drafted by Metternich. [[b]]In other words, Metternich advised the new emperor to listen to Metternich.[[/b]]\n\nFerdinand was forty-one. He had suffered from epilepsy since childhood and had never been strong. He spoke five languages, played music, drew well and was kind to everyone, but he wasn't able to govern an empire. His father knew it and still insisted that the eldest son must follow him. Rules were rules.\n\nSo the state was handed to a small conference. Two archdukes, Metternich and Count Kolowrat made up the emperor's mind for him. This was the same Kolowrat who had once called on everyone to [[link:as-if-there-were-no-museum-1818]]found a museum[[/link]]. He and Metternich couldn't stand each other, and whatever one of them wanted, the other didn't. [[b]]That is how \"change nothing\" really came true.[[/b]]\n\nOnly the anthem had to change. Haydn's tune could stay, but the words needed a new name. Fourteen drafts were on the table. The author who was chosen turned out to be a subject of the king of Prussia, and the Viennese are said to have resented it. In less than a year there was another version. [[b]]The emperor had said to change nothing, and the anthem changed twice.[[/b]]\n\nIn Prague the Bohemian Estates decided as early as April to put up a monument to him. What it should look like took them nearly ten years. The historian Palacký suggested a palace for science and the arts instead, but nothing came of it. In the end a fountain like a church spire rose on the new embankment, with the emperor on horseback inside it and a ring of statues at his feet for the regions of Bohemia. [[b]]By the time it was unveiled he had been dead for fifteen years.[[/b]]",
+      "cz": "Necelé tři měsíce po premiéře písně [[link:where-is-my-home-1834]]Kde domov můj[[/link]] už se nedala zpívat hymna úřední. Brzy ráno 2. března 1835 zemřel ve Vídni císař František, bylo mu šedesát sedm let. [[b]]„Bůh zachovej císaře Františka“ tu ještě bylo. František už ne.[[/b]]\n\nVládl třiačtyřicet let. Nikdo v Praze, komu bylo pod čtyřicet, jiného císaře nezažil. [[link:the-empire-is-gone-1806]]Jednu říši vlastní rukou rozpustil[[/link]], ale předtím si pro jistotu pořídil druhou. Dceru [[link:napoleons-father-in-law-1812]]provdal za Napoleona[[/link]] a pak šel proti zeti do války.\n\nRád nosil obyčejný občanský kabát a rád se staral o květiny, a lidé mu říkali „dobrý císař František“. Rád také četl, co mu posílala policie. Právě on odvolal [[link:a-christmas-present-from-the-emperor-1819]]Bolzana[[/link]], protože učil studenty myslet vlastní hlavou.\n\nDvě noci před smrtí přes čtyři hodiny pořádal své záležitosti. Nejstaršímu synovi Ferdinandovi zanechal dopis:\n\n[[quote:0]]\n\nDopis mu také ukládal, aby o ničem nerozhodoval, dokud nevyslechne kancléře Metternicha. Historici soudí, že většinu textu sepsal právě Metternich. [[b]]Jinými slovy, Metternich novému císaři radil, aby poslouchal Metternicha.[[/b]]\n\nFerdinandovi bylo jednačtyřicet. Od dětství trpěl epilepsií a zdraví nikdy neměl pevné. Mluvil pěti jazyky, hrál na nástroje, dobře kreslil a ke každému byl laskavý, ale řídit říši nedokázal. Otec to věděl, a přesto trval na tom, že nastoupí nejstarší syn. Pravidla jsou pravidla.\n\nStát tedy převzala malá konference. Za císaře rozhodovali dva arcivévodové, Metternich a hrabě Kolovrat, tentýž, který kdysi vyzval k [[link:as-if-there-were-no-museum-1818]]založení muzea[[/link]]. Ti dva se nesnášeli, a co chtěl jeden, to druhý nechtěl. [[b]]Tak se „nic neměnit“ doopravdy splnilo.[[/b]]\n\nZměnit se musela jen hymna. Haydnova melodie mohla zůstat, ale slova potřebovala nové jméno. Sešlo se čtrnáct návrhů. Vybraný autor byl poddaný pruského krále a Vídeňané to prý těžce nesli. Za necelý rok přišla další verze. [[b]]Císař řekl nic neměnit a hymna se změnila dvakrát.[[/b]]\n\nV Praze rozhodli čeští stavové už v dubnu, že mu postaví pomník. O tom, jak má vypadat, se radili skoro deset let. Historik Palacký navrhoval raději palác věd a umění, ale sešlo z toho. Nakonec vyrostla na novém nábřeží kašna podobná kostelní věži, uvnitř císař na koni a pod ním kruh soch za jednotlivé kraje Čech. [[b]]Když ji odhalili, byl už patnáct let po smrti.[[/b]]",
+      "de": "Keine drei Monate nachdem [[link:where-is-my-home-1834]]„Wo ist meine Heimat“[[/link]] zum ersten Mal erklungen war, ließ sich die offizielle Hymne nicht mehr singen. In den frühen Morgenstunden des 2. März 1835 starb in Wien Kaiser Franz, siebenundsechzig Jahre alt. [[b]]„Gott erhalte Franz den Kaiser“ gab es noch. Franz nicht mehr.[[/b]]\n\nEr hatte dreiundvierzig Jahre regiert. Niemand in Prag, der unter vierzig war, hatte einen anderen Kaiser erlebt. [[link:the-empire-is-gone-1806]]Ein Reich hatte er eigenhändig aufgelöst[[/link]] und sich vorher zur Sicherheit ein zweites zugelegt. Seine Tochter hatte er [[link:napoleons-father-in-law-1812]]mit Napoleon verheiratet[[/link]], um dann gegen den Schwiegersohn in den Krieg zu ziehen.\n\nEr trug gern einen einfachen bürgerlichen Rock und kümmerte sich gern um seine Pflanzen, und die Leute nannten ihn den „guten Kaiser Franz“. Gern las er auch, was die Polizei ihm schickte. Er war es, der [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] entließ, weil dieser seine Studenten lehrte, selbst zu denken.\n\nZwei Nächte vor dem Ende ordnete er mehr als vier Stunden lang seine Angelegenheiten. Seinem ältesten Sohn Ferdinand hinterließ er einen Brief:\n\n[[quote:0]]\n\nDer Brief trug ihm auch auf, nichts zu entscheiden, ohne vorher den Staatskanzler Metternich zu hören. Historiker nehmen an, dass er zum größten Teil von Metternich stammt. [[b]]Mit anderen Worten: Metternich riet dem neuen Kaiser, auf Metternich zu hören.[[/b]]\n\nFerdinand war einundvierzig. Seit der Kindheit litt er an Epilepsie, und gesund war er nie gewesen. Er sprach fünf Sprachen, musizierte, zeichnete gut und war zu jedermann freundlich, aber ein Reich regieren konnte er nicht. Sein Vater wusste das und bestand trotzdem darauf, dass der älteste Sohn ihm nachfolgte. Regel ist Regel.\n\nSo übernahm eine kleine Konferenz den Staat. Zwei Erzherzöge, Metternich und Graf Kolowrat entschieden für den Kaiser. Es war derselbe Kolowrat, der einst alle aufgerufen hatte, [[link:as-if-there-were-no-museum-1818]]ein Museum zu gründen[[/link]]. Er und Metternich konnten einander nicht ausstehen, und was der eine wollte, wollte der andere nicht. [[b]]So wurde „verändere nichts“ tatsächlich wahr.[[/b]]\n\nNur die Hymne musste geändert werden. Haydns Melodie konnte bleiben, aber der Text brauchte einen neuen Namen. Vierzehn Entwürfe lagen vor. Der Dichter, den man auswählte, war ein Untertan des Königs von Preußen, und das sollen ihm die Wiener übel genommen haben. Nach weniger als einem Jahr gab es die nächste Fassung. [[b]]Der Kaiser hatte gesagt, man solle nichts verändern, und die Hymne änderte sich zweimal.[[/b]]\n\nIn Prag beschlossen die böhmischen Stände schon im April, ihm ein Denkmal zu setzen. Wie es aussehen sollte, darüber berieten sie fast zehn Jahre. Der Historiker Palacký schlug stattdessen einen Palast der Wissenschaften und Künste vor, doch daraus wurde nichts. Am Ende wuchs an der neuen Uferstraße ein Brunnen empor wie ein Kirchturm, darin der Kaiser zu Pferd und ihm zu Füßen ein Kreis von Statuen für die Regionen Böhmens. [[b]]Als er enthüllt wurde, war der Kaiser seit fünfzehn Jahren tot.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Move nothing in the foundations of the state. Rule, and change nothing.",
+          "cz": "Nehýbej ničím v základech státní budovy. Vládni a nic neměň.",
+          "zh": "国家这座大厦的根基，一处也不要动。治理它，什么都别改。",
+          "de": "Verrücke nichts an den Grundlagen des Staatsgebäudes; regiere, und verändere nichts."
+        },
+        "attribution": {
+          "en": "Emperor Francis to his son Ferdinand, 1835",
+          "cz": "Císař František synu Ferdinandovi, 1835",
+          "zh": "弗朗茨皇帝写给儿子费迪南，1835年",
+          "de": "Kaiser Franz an seinen Sohn Ferdinand, 1835"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kranners-fountain-1782495170501",
+        "relation": {
+          "en": "The monument the Bohemian Estates put up to him, with the emperor on horseback inside",
+          "cz": "Pomník, který mu postavili čeští stavové, uvnitř s císařem na koni",
+          "zh": "波希米亚的贵族代表们给他立的纪念碑，皇帝就骑着马待在里面",
+          "de": "Das Denkmal, das ihm die böhmischen Stände setzten, mit dem Kaiser zu Pferd darin"
+        }
+      }
+    ],
+    "images": [
+      "/history/change-nothing-1835.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The new embankment in Prague, May 1850. The noblemen who decided on the monument have grown old waiting for it. One boy wants to know who the man on the horse is. When the emperor died, he hadn't been born yet.",
+        "cz": "Nové pražské nábřeží, květen 1850. Páni, kteří o pomníku rozhodli, mezitím zestárli. Jeden kluk by rád věděl, kdo je ten na koni. Když císař umíral, ještě nebyl na světě.",
+        "zh": "1850年5月，布拉格的新河堤。当年拍板立碑的贵族老爷们，已经等老了。有个孩子想知道，骑马的那个人是谁。皇帝去世的时候，他还没有出生。",
+        "de": "Die neue Uferstraße in Prag, Mai 1850. Die Herren, die das Denkmal beschlossen haben, sind darüber alt geworden. Ein Junge möchte wissen, wer der Mann auf dem Pferd ist. Als der Kaiser starb, war er noch nicht geboren."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Francis_II,_Holy_Roman_Emperor",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "♪",
+          "description": {
+            "en": "Haydn's \"Gott erhalte Franz den Kaiser\", conducted by Herbert von Karajan (video)",
+            "cz": "Haydnova píseň „Gott erhalte Franz den Kaiser“, diriguje Herbert von Karajan (video)",
+            "zh": "海顿的《天佑吾皇弗朗茨》，卡拉扬指挥（视频）",
+            "de": "Haydns „Gott erhalte Franz den Kaiser“, dirigiert von Herbert von Karajan (Video)"
+          },
+          "url": "https://www.youtube.com/watch?v=6hsf7dMGOIA"
+        },
+        {
+          "label": "1768–1835",
+          "description": {
+            "en": "The life of Emperor Francis, 41 minutes, by Histopis (video, in Czech)",
+            "cz": "Život císaře Františka, 41 minut, Histopis (video)",
+            "zh": "弗朗茨皇帝的一生，41分钟，Histopis制作（视频，捷克语）",
+            "de": "Das Leben von Kaiser Franz, 41 Minuten, von Histopis (Video, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=HapOjNyGAFM"
+        }
+      ]
+    }
+  },
+  // Sources: khe.ucl.cas.cz/macha/casova-osa.html (Czech Academy timeline: censor, printing, reviews, fire, death, burial); cs.wikipedia Máj, K. H. Mácha, Eleonora Šomková; cs.wikisource Máj. The burial of 1939 at Vyšehrad is left out on purpose (spoiler).
+  {
+    "slug": "not-czech-enough-1836",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1836.31,
+    "year": {
+      "en": "1836",
+      "cz": "1836",
+      "zh": "1836年",
+      "de": "1836"
+    },
+    "title": {
+      "en": "Not Czech Enough",
+      "cz": "Málo český Máj",
+      "zh": "不够捷克的《五月》",
+      "de": "Nicht tschechisch genug"
+    },
+    "hookLine": {
+      "en": "A law student paid for his poem to be printed himself. The nation had been waiting for a song about the homeland. He gave it one about death.",
+      "cz": "Student práv si báseň nechal vytisknout za vlastní peníze. Národ čekal na píseň o vlasti. Dostal báseň o smrti.",
+      "zh": "一个学法律的年轻人，自己掏钱印了一首诗。大家等着他歌颂祖国，他写的却是死。",
+      "de": "Ein Jurastudent ließ sein Gedicht auf eigene Kosten drucken. Die Nation wartete auf ein Lied über die Heimat. Er gab ihr eines über den Tod."
+    },
+    "summary": {
+      "zh": "1836年4月，布拉格的一家印刷所交出一本薄薄的小书，书名叫《五月》。开头是这样的：\n\n[[quote:0]]\n\n可这不是一首情诗。那天傍晚，姑娘雅尔米拉在湖边等她的恋人维莱姆，等来的却是一个报信的船夫：维莱姆是强盗头子，关在牢里，天一亮就要上刑场。\n\n雅尔米拉曾被另一个男人引诱，维莱姆为了报仇，杀了那个人。动手时他并不知道，那就是从小把他赶出家门的父亲。\n\n最后一夜，他一直在想，死了以后有什么。[[b]]他想出来的答案是：什么也没有。[[/b]]\n\n写诗的人叫卡雷尔·希内克·马哈，二十五岁，还在学法律。父亲开着一间小小的粮食铺，一家人住在牲口市场边上，《五月》就是在那里写成的。他本来想出一部小说，审查官没有批准，却好像劝过他，把手头这首诗写完。[[b]]捷克语最有名的诗，说不定还得谢谢一位审查官。[[/b]]\n\n他自己掏钱印了六百本，自己卖，还写信托外地的朋友找买主。书的最前面，他放了一首献给一位面包师的小诗，夸捷克人是个好民族。没过多久，这首小诗谱上了曲，登进一本给爱国姑娘唱的歌本。[[b]]爱国姑娘们唱的是开头这首小诗，不是后面那个死囚的故事。[[/b]]\n\n书卖得不错，评论却很难看。5月31日，第一篇登了出来：\n\n[[quote:1]]\n\n七月轮到蒂尔。马哈在他的业余剧团里演过戏，后来两人闹翻了。蒂尔承认马哈是个真正的诗人，可是眼下要对民族说的话这么多，一个有才华的年轻人，为什么偏要写车轮刑和刽子手？在他听来，这首诗不够捷克。说这话的，正是[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]的作者。[[b]]夸奖倒是从维也纳和莱比锡来的，用的是德语。[[/b]]\n\n那些年，[[link:short-of-words-1805]]词典[[/link]]、[[link:as-if-there-were-no-museum-1818]]博物馆[[/link]]、歌，样样都是为了民族。[[b]]马哈用同一种语言，写的却是一个人怎么面对死亡。[[/b]]\n\n他自己的爱情，也不像五月的夜晚。未婚妻洛丽是装订匠的女儿，始终没学会捷克语。马哈妒心很重，出门时会把她锁在家里，她怀着孩子的时候也一样。\n\n这年夏天他毕了业，九月底才去利托梅日采的律师事务所上班。没过几天，儿子在布拉格出生了。10月15日夜里，他从利托梅日采动身，一路赶回去看生病的孩子。那是他最后一次回布拉格。\n\n10月23日，利托梅日采郊外起了火，他跑去帮忙，渴了就喝救火用的水。十几天后，11月6日凌晨，他死了，再过十天才满二十六岁。登记的死因是[[link:the-winter-of-the-cholera-1831]]轻型霍乱[[/link]]。[[b]]很可能，又是水。[[/b]]\n\n他的婚礼定在11月8日。那一天，利托梅日采的人把他送进了墓地。\n\n在布拉格，他家对面的圣依纳爵教堂为他做了弥撒，里面站满了人，老荣格曼也来了。报纸上，悼念他的诗一首接着一首。同一个月，又有一篇《五月》的差评印了出来。[[b]]脚注里补了一句：诗人已经去世。[[/b]]\n\n想读一读《五月》的朋友，可以打开“关联阅读”，那里有全诗的捷克语原文，以及英语和德语译本。",
+      "en": "In April 1836 a printer in Prague delivered a thin little book called May. It begins like this:\n\n[[quote:0]]\n\nBut this is no love poem. That evening a girl named Jarmila is waiting by a lake for her lover, Vilém. A boatman comes instead, with news: Vilém, the leader of a band of robbers, is in prison and will be executed at daybreak.\n\nAnother man had seduced Jarmila, and Vilém killed him in revenge. He didn't know that it was his own father, who had driven him from home as a child.\n\nAll through his last night he wonders what comes after death. [[b]]The answer he finds is: nothing.[[/b]]\n\nThe poet, Karel Hynek Mácha, was twenty-five and still studying law. His father kept a small shop selling groats and barley, and the family lived beside the Cattle Market, where May was written. He had really meant to publish a novel. The censor refused it, but seems to have encouraged him to finish the poem he was working on. [[b]]The most famous poem in Czech may owe something to a censor.[[/b]]\n\nHe paid for six hundred copies, sold them himself and wrote to friends in the country to find him buyers. At the very front he put a short verse to a master baker, saying what a good nation the Czechs were. Before long it was set to music and printed in a songbook for patriotic girls. [[b]]What the patriotic girls sang was this little verse, not the story of the condemned man that came after it.[[/b]]\n\nThe book sold well. The reviews were another matter. The first came out on 31 May:\n\n[[quote:1]]\n\nIn July it was Tyl's turn. Mácha had once acted in his amateur company, and the two had fallen out. Tyl granted that he was a true poet. But when there was so much to say to the nation, why must a gifted young man write about the wheel and the scaffold? To his ear the poem wasn't Czech enough. This came from the author of [[link:where-is-my-home-1834]]\"Where Is My Home\"[[/link]]. [[b]]The praise came from Vienna and Leipzig, in German.[[/b]]\n\nIn those years everything was done for the nation, [[link:short-of-words-1805]]the dictionary[[/link]], [[link:as-if-there-were-no-museum-1818]]the museum[[/link]], the songs. [[b]]Mácha took the same language and wrote about one man facing death.[[/b]]\n\nHis own love wasn't much like an evening in May. His fiancée Lori was a bookbinder's daughter, and she never learned Czech. Mácha was fiercely jealous. When he went out he would lock her in, even while she was expecting their child.\n\nHe finished his studies that summer and only at the end of September went to work for a lawyer in Litoměřice. A few days later his son was born in Prague. On the night of 15 October he set out from Litoměřice and hurried all the way back to see the sick child. He never saw Prague again.\n\nOn 23 October a fire broke out on the edge of Litoměřice. He ran to help, and when he was thirsty he drank the water they were putting it out with. Two weeks later, in the early hours of 6 November, he was dead, ten days short of twenty-six. The register gives [[link:the-winter-of-the-cholera-1831]]a mild form of cholera[[/link]]. [[b]]Very likely it was the water again.[[/b]]\n\nThe wedding had been set for 8 November. On that day Litoměřice buried him.\n\nIn Prague a mass was said for him at St Ignatius, across from the family's home. The church was full, and old Jungmann came too. One poem in his memory after another appeared in the papers. The same month brought one more bad review of May. [[b]]It had a footnote: the poet had since died.[[/b]]\n\nIf you would like to read May yourself, the whole poem is under \"Related Reading\", in the original Czech and in English and German translation.",
+      "cz": "V dubnu 1836 dodala jedna pražská tiskárna tenkou knížku s názvem Máj. Začíná takhle:\n\n[[quote:0]]\n\nJenže to není milostná báseň. Dívka Jarmila toho večera čeká u jezera na svého milého Viléma. Místo něj připluje lodník se zprávou: Vilém, vůdce loupežníků, je ve vězení a za svítání ho popraví.\n\nJarmilu předtím svedl jiný muž a Vilém ho z pomsty zabil. Netušil, že je to jeho vlastní otec, který ho jako dítě vyhnal z domu.\n\nCelou poslední noc přemýšlí, co je po smrti. [[b]]Odpověď, ke které dojde, zní: nic.[[/b]]\n\nAutorovi, Karlu Hynku Máchovi, bylo pětadvacet a ještě studoval práva. Otec měl krupařský krámek a rodina bydlela u Dobytčího trhu, kde Máj vznikl. Původně chtěl vydat román. Cenzor ho nepovolil, ale zřejmě ho pobídl, ať dokončí rozepsanou báseň. [[b]]Nejslavnější česká báseň tak možná za něco vděčí cenzorovi.[[/b]]\n\nŠest set výtisků zaplatil ze svého, sám je prodával a přátelům na venkov psal, ať mu shánějí kupce. Úplně na začátek dal krátké verše věnované jednomu pekařskému mistrovi, o tom, že Čechové jsou národ dobrý. Zanedlouho je někdo zhudebnil a vyšly ve zpěvníku pro vlastenecké dívky. [[b]]Vlastenecké dívky zpívaly tyhle veršíky ze začátku knížky, ne příběh odsouzence, který následoval.[[/b]]\n\nKnížka šla na odbyt dobře. S recenzemi to bylo horší. První vyšla 31. května:\n\n[[quote:1]]\n\nV červenci přišel na řadu Tyl. Mácha kdysi hrával v jeho ochotnickém souboru a pak se spolu nepohodli. Tyl uznal, že je to opravdový básník. Ale když je potřeba národu tolik říct, proč musí nadaný mladý muž psát zrovna o kole a popravě? Na něj zněla ta báseň málo česky. Napsal to autor písně [[link:where-is-my-home-1834]]Kde domov můj[[/link]]. [[b]]Chvála přišla z Vídně a z Lipska, a to německy.[[/b]]\n\nV těch letech se všechno dělalo pro národ, [[link:short-of-words-1805]]slovník[[/link]], [[link:as-if-there-were-no-museum-1818]]muzeum[[/link]] i písně. [[b]]Mácha vzal tutéž řeč a napsal v ní o jednom člověku tváří v tvář smrti.[[/b]]\n\nJeho vlastní láska májový večer moc nepřipomínala. Snoubenka Lori byla dcera knihaře a česky se nikdy nenaučila. Mácha hrozně žárlil. Když odcházel, zamykal ji doma, i v době, kdy čekala dítě.\n\nV létě dostudoval a teprve koncem září nastoupil u advokáta v Litoměřicích. Za pár dní se mu v Praze narodil syn. V noci na 16. října vyrazil z Litoměřic a pospíchal celou cestu zpátky, aby viděl nemocné dítě. Víckrát už Prahu nespatřil.\n\n23. října vypukl na kraji Litoměřic požár. Běžel pomáhat, a když měl žízeň, pil vodu, kterou se hasilo. Za dva týdny, brzy ráno 6. listopadu, byl mrtvý, deset dní před šestadvacátými narozeninami. V matrice stojí cholerina, [[link:the-winter-of-the-cholera-1831]]mírnější podoba cholery[[/link]]. [[b]]Nejspíš zase ta voda.[[/b]]\n\nSvatbu měl mít 8. listopadu. Toho dne ho v Litoměřicích pohřbili.\n\nV Praze za něj sloužili mši u svatého Ignáce, naproti domu, kde rodina bydlela. Kostel byl plný a přišel i starý Jungmann. V novinách vycházela na jeho památku jedna báseň za druhou. Týž měsíc přinesl ještě jednu špatnou recenzi Máje. [[b]]Měla poznámku pod čarou: básník mezitím zemřel.[[/b]]\n\nKdo by si chtěl Máj přečíst, najde celou báseň v části „Související čtení“, česky i v anglickém a německém překladu.",
+      "de": "Im April 1836 lieferte eine Prager Druckerei ein dünnes Büchlein mit dem Titel Mai aus. Es beginnt so:\n\n[[quote:0]]\n\nDoch das ist kein Liebesgedicht. An jenem Abend wartet das Mädchen Jarmila am See auf ihren Geliebten Vilém. Statt seiner kommt ein Bootsmann mit einer Nachricht: Vilém, der Anführer einer Räuberbande, sitzt im Kerker und wird bei Tagesanbruch hingerichtet.\n\nEin anderer Mann hatte Jarmila verführt, und Vilém tötete ihn aus Rache. Er wusste nicht, dass es sein eigener Vater war, der ihn als Kind aus dem Haus gejagt hatte.\n\nDie ganze letzte Nacht fragt er sich, was nach dem Tod kommt. [[b]]Die Antwort, die er findet, heißt: nichts.[[/b]]\n\nDer Dichter, Karel Hynek Mácha, war fünfundzwanzig und studierte noch Jura. Sein Vater hatte einen kleinen Laden für Graupen und Grütze, und die Familie wohnte am Viehmarkt, wo der Mai entstand. Eigentlich hatte er einen Roman herausbringen wollen. Der Zensor lehnte ihn ab, ermunterte ihn aber offenbar, das angefangene Gedicht fertigzuschreiben. [[b]]Das berühmteste Gedicht in tschechischer Sprache verdankt also vielleicht einem Zensor etwas.[[/b]]\n\nSechshundert Exemplare bezahlte er selbst, verkaufte sie selbst und bat Freunde auf dem Land brieflich, ihm Käufer zu suchen. Ganz nach vorn stellte er ein paar Verse für einen Bäckermeister, in denen steht, was für ein gutes Volk die Tschechen sind. Bald darauf wurden sie vertont und erschienen in einem Liederbuch für patriotische Mädchen. [[b]]Die patriotischen Mädchen sangen diese Verse vom Anfang des Buches, nicht die Geschichte des Verurteilten, die danach kam.[[/b]]\n\nDas Buch verkaufte sich gut. Mit den Kritiken stand es schlechter. Die erste erschien am 31. Mai:\n\n[[quote:1]]\n\nIm Juli war Tyl an der Reihe. Mácha hatte früher in seiner Laientruppe gespielt, dann hatten sich die beiden zerstritten. Tyl gab zu, dass er ein wahrer Dichter sei. Aber wenn man dem Volk so viel zu sagen habe, warum müsse ein begabter junger Mann ausgerechnet über Rad und Richtplatz schreiben? In seinen Ohren klang das Gedicht nicht tschechisch genug. Das schrieb der Verfasser von [[link:where-is-my-home-1834]]„Wo ist meine Heimat“[[/link]]. [[b]]Das Lob kam aus Wien und Leipzig, auf Deutsch.[[/b]]\n\nIn jenen Jahren geschah alles für die Nation, [[link:short-of-words-1805]]das Wörterbuch[[/link]], [[link:as-if-there-were-no-museum-1818]]das Museum[[/link]], die Lieder. [[b]]Mácha nahm dieselbe Sprache und schrieb über einen einzelnen Menschen im Angesicht des Todes.[[/b]]\n\nSeine eigene Liebe hatte wenig von einem Abend im Mai. Seine Verlobte Lori war die Tochter eines Buchbinders und lernte nie Tschechisch. Mácha war rasend eifersüchtig. Wenn er ausging, schloss er sie zu Hause ein, auch als sie schon ein Kind erwartete.\n\nIm Sommer schloss er das Studium ab und trat erst Ende September seine Stelle bei einem Anwalt in Leitmeritz an. Wenige Tage später wurde in Prag sein Sohn geboren. In der Nacht des 15. Oktober brach er in Leitmeritz auf und eilte den ganzen Weg zurück, um das kranke Kind zu sehen. Danach sah er Prag nie wieder.\n\nAm 23. Oktober brach am Rand von Leitmeritz ein Feuer aus. Er lief hin, um zu helfen, und wenn er Durst hatte, trank er vom Löschwasser. Zwei Wochen später, in den frühen Morgenstunden des 6. November, war er tot, zehn Tage vor seinem sechsundzwanzigsten Geburtstag. Im Sterbebuch steht [[link:the-winter-of-the-cholera-1831]]eine leichte Form der Cholera[[/link]]. [[b]]Wahrscheinlich war es wieder das Wasser.[[/b]]\n\nDie Hochzeit war für den 8. November angesetzt. An diesem Tag wurde er in Leitmeritz begraben.\n\nIn Prag las man für ihn eine Messe in St. Ignatius, gegenüber der Wohnung der Familie. Die Kirche war voll, und auch der alte Jungmann kam. In den Zeitungen erschien ein Gedicht nach dem anderen zu seinem Andenken. Derselbe Monat brachte noch eine schlechte Kritik des Mai. [[b]]Sie hatte eine Fußnote: Der Dichter sei inzwischen verstorben.[[/b]]\n\nWer den Mai selbst lesen möchte, findet das ganze Gedicht unter „Weiterlesen“, im tschechischen Original sowie in englischer und deutscher Übersetzung."
+    },
+    "quotes": [
+      {
+        "text": {
+          "cz": "Byl pozdní večer, první máj,\nvečerní máj, byl lásky čas.\nHrdliččin zval ku lásce hlas,\nkde borový zaváněl háj.\nO lásce šeptal tichý mech;\nkvětoucí strom lhal lásky žel.",
+          "zh": "那是深夜，五月初一，\n五月的夜晚，相爱的时节。\n斑鸠声声，唤人去爱，\n松林里飘着清香。\n静静的苔藓低声说着爱，\n开花的树，谎称为爱悲伤。",
+          "en": "Late evening, on the first of May,\nan evening in May, the time of love.\nThe turtledove was calling to love\nwhere the pinewood breathed its scent.\nOf love the silent moss was whispering,\nand the tree in blossom lied of love's grief.",
+          "de": "Es war spät am Abend, der erste Mai,\nein Abend im Mai, die Zeit der Liebe.\nDie Turteltaube rief zur Liebe,\nwo der Kiefernhain duftete.\nVon Liebe flüsterte das stille Moos,\nund der blühende Baum log von Liebesleid."
+        },
+        "attribution": {
+          "en": "Karel Hynek Mácha, May, 1836",
+          "cz": "Karel Hynek Mácha, Máj, 1836",
+          "zh": "卡雷尔·希内克·马哈，《五月》，1836年",
+          "de": "Karel Hynek Mácha, Mai, 1836"
+        }
+      },
+      {
+        "text": {
+          "cz": "Jeho báseň jest škvára, která z vymřelé sopky vyhozena mezi květiny padla. […] V tomto nenalézáme nic krásného, oživujícího, nic básnického v přísném toho slova smyslu.",
+          "zh": "他的诗是一块熔渣，从一座死火山里喷出来，落在花丛中间。……我们在里面找不到一点美的、让人振奋的东西，严格说来，也没有一点诗意。",
+          "en": "His poem is a piece of slag, thrown out of a dead volcano and fallen among the flowers. […] We find nothing beautiful in it, nothing enlivening, nothing poetic in the strict sense of the word.",
+          "de": "Sein Gedicht ist ein Stück Schlacke, aus einem erloschenen Vulkan geschleudert und zwischen die Blumen gefallen. […] Wir finden darin nichts Schönes, nichts Belebendes, nichts Dichterisches im strengen Sinne des Wortes."
+        },
+        "attribution": {
+          "en": "Jan Slavomír Tomíček in Česká včela, 31 May 1836",
+          "cz": "Jan Slavomír Tomíček, Česká včela, 31. května 1836",
+          "zh": "扬·斯拉沃米尔·托米切克，《捷克蜜蜂》，1836年5月31日",
+          "de": "Jan Slavomír Tomíček in der Česká včela, 31. Mai 1836"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "lake-macha",
+        "relation": {
+          "en": "The lake country where May is set; it was later named after him",
+          "cz": "Krajina, kam je Máj zasazen; jezero po něm později dostalo jméno",
+          "zh": "《五月》的故事就发生在这一带的湖边，后来湖也用了他的名字",
+          "de": "Die Seenlandschaft, in der der Mai spielt; später erhielt der See seinen Namen"
+        }
+      },
+      {
+        "slug": "park-karlovo-namesti",
+        "relation": {
+          "en": "The former Cattle Market; Mácha wrote May in a house beside it",
+          "cz": "Bývalý Dobytčí trh; Mácha tu v jednom z domů napsal Máj",
+          "zh": "从前的牲口市场，马哈就在广场边的一栋房子里写了《五月》",
+          "de": "Der ehemalige Viehmarkt; in einem Haus daneben schrieb Mácha den Mai"
+        }
+      },
+      {
+        "slug": "litomerice",
+        "relation": {
+          "en": "He worked here for about forty days and died here",
+          "cz": "Pracoval tu asi čtyřicet dní a zemřel tu",
+          "zh": "他在这里工作了大约四十天，也死在这里",
+          "de": "Hier arbeitete er etwa vierzig Tage, und hier starb er"
+        }
+      },
+      {
+        "slug": "kostel-sv-ignace",
+        "relation": {
+          "en": "The church opposite his home, full for his requiem on 17 November 1836",
+          "cz": "Kostel naproti jeho domu, 17. listopadu 1836 plný při zádušní mši",
+          "zh": "他家对面的教堂，1836年11月17日为他做安魂弥撒时坐满了人",
+          "de": "Die Kirche gegenüber seiner Wohnung, voll bei der Totenmesse am 17. November 1836"
+        }
+      },
+      {
+        "slug": "pomnik-karla-hynka-machy",
+        "relation": {
+          "en": "He wrote about a condemned man; his statue holds a bunch of lilac",
+          "cz": "Psal o odsouzenci na smrt; jeho socha drží kytici šeříku",
+          "zh": "他写的是死囚，雕像手里却捧着丁香",
+          "de": "Er schrieb über einen zum Tode Verurteilten; seine Statue hält einen Fliederstrauß"
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "He was later moved here from Litoměřice, and this is where he lies now",
+          "cz": "Později sem byl převezen z Litoměřic a odpočívá tu dodnes",
+          "zh": "他后来从利托梅日采迁葬到这里，如今就长眠在这座墓园",
+          "de": "Später wurde er aus Litoměřice hierher überführt, und hier ruht er bis heute"
+        }
+      }
+    ],
+    "images": [
+      "/history/not-czech-enough-1836.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The opening scene of May. Jarmila is waiting for Vilém, and a boat is coming across the lake. The man in it is not Vilém. He is in the tower on the far shore, where one small window is lit.",
+        "cz": "Úvodní scéna Máje. Jarmila čeká na Viléma a po jezeře se blíží člun. Vilém v něm není. Je ve věži na druhém břehu, kde svítí jedno malé okénko.",
+        "zh": "《五月》开头的一幕。雅尔米拉在等维莱姆，湖上来了一条小船。船上的人不是他。他在对岸的塔里，那里亮着一扇小窗。",
+        "de": "Die Anfangsszene des Mai. Jarmila wartet auf Vilém, und über den See kommt ein Boot. Vilém sitzt nicht darin. Er ist im Turm am anderen Ufer, wo ein kleines Fenster leuchtet."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Karel_Hynek_M%C3%A1cha",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "CZ",
+          "description": {
+            "en": "Read the whole poem in the Czech original (Wikisource)",
+            "cz": "Celý Máj k přečtení (Wikizdroje)",
+            "zh": "《五月》全文，捷克语原文（维基文库）",
+            "de": "Das ganze Gedicht im tschechischen Original (Wikisource)"
+          },
+          "url": "https://cs.wikisource.org/wiki/M%C3%A1j_(M%C3%A1cha)"
+        },
+        {
+          "label": "CZ + EN",
+          "description": {
+            "en": "Read the whole poem in English beside the Czech, translated by James Naughton (University of Oxford)",
+            "cz": "Celý Máj česky a anglicky vedle sebe, překlad James Naughton (Oxfordská univerzita)",
+            "zh": "《五月》全文，捷克语和英语对照，詹姆斯·诺顿译（牛津大学）",
+            "de": "Das ganze Gedicht auf Tschechisch und Englisch nebeneinander, übersetzt von James Naughton (Universität Oxford)"
+          },
+          "url": "https://czech.mml.ox.ac.uk/karel-hynek-macha-maj-1836"
+        },
+        {
+          "label": "DE",
+          "description": {
+            "en": "Read the whole poem in German, translated by Alfred Waldau in the 19th century (PDF)",
+            "cz": "Celý Máj německy, překlad Alfreda Waldaua z 19. století (PDF)",
+            "zh": "《五月》全文，德语，阿尔弗雷德·瓦尔道19世纪的译本（PDF）",
+            "de": "Das ganze Gedicht auf Deutsch, übersetzt von Alfred Waldau im 19. Jahrhundert (PDF)"
+          },
+          "url": "http://vatermoerder.de/projekte/macha/Macha-Mai.pdf"
+        },
+        {
+          "label": "♪",
+          "description": {
+            "en": "The whole poem read by the actor Rudolf Hrušinský (video, in Czech)",
+            "cz": "Celý Máj čte Rudolf Hrušinský (video)",
+            "zh": "演员鲁道夫·赫鲁辛斯基朗诵《五月》全诗（视频，捷克语）",
+            "de": "Das ganze Gedicht, gelesen vom Schauspieler Rudolf Hrušinský (Video, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=2oYhynigTUY"
+        },
+        {
+          "label": "2008",
+          "description": {
+            "en": "Trailer for F. A. Brabec's film of the poem (video, in Czech)",
+            "cz": "Ukázka z filmu Máj F. A. Brabce (video)",
+            "zh": "F. A. 布拉贝茨根据这首诗拍的电影，预告片（视频，捷克语）",
+            "de": "Trailer zu F. A. Brabec' Verfilmung des Gedichts (Video, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=EkgaqUkvZeQ"
+        },
+        {
+          "label": "1836",
+          "description": {
+            "en": "The story of the manuscript of May, 11 minutes, Czech Television (video, in Czech)",
+            "cz": "Příběh rukopisu Máje, 11 minut, Reportéři ČT (video)",
+            "zh": "《五月》手稿的故事，11分钟，捷克电视台（视频，捷克语）",
+            "de": "Die Geschichte der Handschrift des Mai, 11 Minuten, Tschechisches Fernsehen (Video, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=8wtjQS8x50c"
+        },
+        {
+          "label": "1810–1836",
+          "description": {
+            "en": "Mácha's life day by day, with documents, by the Czech Academy of Sciences (in Czech)",
+            "cz": "Máchův život den po dni i s dokumenty, Akademie věd ČR",
+            "zh": "马哈生平年表，附有当年的文件，捷克科学院（捷克语）",
+            "de": "Máchas Leben Tag für Tag, mit Dokumenten, von der Tschechischen Akademie der Wissenschaften (tschechisch)"
+          },
+          "url": "https://khe.ucl.cas.cz/macha/casova-osa.html"
+        }
+      ]
+    }
+  },
+  // Sources: fr.wikisource Chateaubriand, Mémoires d'outre-tombe, 4e partie, livre IV (visit of 24-29 May 1833, both quotes, notes on arrival 25 Oct 1832 and departure 1836); seznamzpravy.cz with M. Sekyrková (coronation); en/fr/cs.wikipedia Charles X (cs and en put the departure in 1835), cs.wikipedia Joachim Barrande. That no coronation followed is left out on purpose (spoiler).
+  {
+    "slug": "please-vacate-the-castle-1836",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1836.68,
+    "year": {
+      "en": "1836",
+      "cz": "1836",
+      "zh": "1836年",
+      "de": "1836"
+    },
+    "title": {
+      "en": "The Castle Is Needed, Please Move Out",
+      "cz": "Hrad je potřeba, račte se vystěhovat",
+      "zh": "城堡要用，请搬走",
+      "de": "Die Burg wird gebraucht, bitte ausziehen"
+    },
+    "hookLine": {
+      "en": "A king was coming to Prague Castle to be crowned. First another king had to pack his bags.",
+      "cz": "Na Pražský hrad se chystal král ke korunovaci. Nejdřív si ale musel sbalit kufry jiný král.",
+      "zh": "一位国王要来布拉格城堡戴上王冠。在这之前，另一位国王得先收拾行李。",
+      "de": "Ein König wollte auf die Prager Burg kommen, um gekrönt zu werden. Vorher musste ein anderer König die Koffer packen."
+    },
+    "summary": {
+      "zh": "1836年，[[link:change-nothing-1835]]新皇帝费迪南[[/link]]要来布拉格，戴上波希米亚的王冠。城堡得收拾出来：典礼要办，宴会要开，整个宫廷都要住进来。[[b]]可是城堡里住着人，还是一位国王。[[/b]]\n\n这位查理十世，原来是法国国王。[[link:the-congress-dances-1814]]拿破仑被送去圣赫勒拿岛[[/link]]以后，波旁家的人重新坐稳了王位。[[link:the-ham-was-only-painted-1792]]上了断头台的路易十六[[/link]]，是他们的大哥。二弟路易十八当了十年国王，还算小心，保留了宪法和议会。1824年他一死，轮到了小弟查理十世。\n\n法国人能忍受国王回来，却不想把革命以前的日子也过回去。查理十世偏偏想。他拿出大笔国家的钱，补偿革命时丢了土地的贵族，又给教会撑腰，亵渎圣物可以判死刑。1830年选举，他的人输了，7月，他干脆管制报纸，解散新选出来的议会，还改了选举的规矩。法国人可不买账：仗打过了，血也流过了，他这一改，不等于又回到革命前了吗？巴黎人筑起街垒，打了三天，把他赶下了台。[[b]]查理十世的运气比他大哥好一点，至少保住了脑袋。[[/b]]\n\n他带着儿子、儿媳和两个孙辈，先逃到英格兰，又搬到苏格兰。1832年10月，费迪南的父亲弗朗茨请他们来布拉格，在城堡里让出了一层楼。\n\n王冠没了，规矩还在。想见国王，得先给一位公爵写信，等候安排，和从前在巴黎一样。[[b]]法国的宫廷，就在布拉格的这一层楼里继续开着。[[/b]]\n\n1833年5月，法国作家夏多布里昂来看望他，在查理大桥上碰见了散步的老国王：\n\n[[quote:0]]\n\n一天晚上，夏多布里昂提起一件旧事：九年前在巴黎，他去拜见，却被拦在了门外。老国王听了有些动容，安慰他说：\n\n[[quote:1]]\n\n三年后，要走的是国王自己。请他来的老皇帝已经去世，新皇帝要加冕，城堡要用。1836年春天，一家人离开了布拉格。孙子从前的家庭教师巴兰德留了下来。他在河边捡到过一块化石，从此迷上了布拉格的石头。\n\n9月1日，费迪南的车队进了城。[[link:the-winter-of-the-cholera-1831]]霍乱[[/link]]也回来了，外国贵客几乎都没敢来。[[b]]宫廷在城里的那些天，病人和死者只在夜里往外抬。[[/b]]\n\n筹备典礼的是波希米亚的最高长官霍泰克伯爵，本来该由他和大主教一起，给国王戴上王冠。加冕前两天，他的哥哥去世了，他要服丧，不能到场。[[b]]顶替他的，偏偏是他的对头科洛弗拉特伯爵。[[/b]]\n\n9月7日早上六点，炮声和钟声响遍全城。八位布拉格市民撑着华盖，费迪南走在下面，进了圣维特大教堂。仪式照的还是查理四世定下的规矩。戴上王冠以后，全场欢呼三遍，宴会摆进了旧皇宫的大厅。费迪南身体一直不好，这一天却撑了下来。梅特涅的夫人在日记里说，他很平静，看不出累。\n\n后来的阅兵和舞会，他因为感冒没有去。有一个地方，他倒去了两回：小城区的工业展览，摆的是本地工厂和作坊的新产品。[[b]]他在那里买了三千多盾的东西。[[/b]]\n\n[[link:not-czech-enough-1836]]马哈[[/link]]也想看加冕，为此推迟了去上班的日子。\n\n查理十世还在路上，躲着霍乱往南走。10月，他到了靠近亚得里亚海的戈里齐亚，没过多久就染上了霍乱。11月6日，他死在那里，七十九岁。[[b]]同一天，马哈死在利托梅日采。[[/b]]",
+      "en": "In 1836 [[link:change-nothing-1835]]the new emperor, Ferdinand[[/link]], was coming to Prague to put on the crown of Bohemia. The Castle had to be made ready. There would be ceremonies and banquets, and the whole court would need somewhere to sleep. [[b]]But somebody was living there already, and he was a king too.[[/b]]\n\nThis Charles X had been King of France. After [[link:the-congress-dances-1814]]Napoleon was shipped off to St Helena[[/link]], the Bourbon family was firmly back on the throne. [[link:the-ham-was-only-painted-1792]]Louis XVI, who died on the scaffold[[/link]], had been the eldest brother. The next one, Louis XVIII, reigned for ten years and was fairly careful: he kept a constitution and a parliament. When he died in 1824, it was the turn of the youngest, Charles X.\n\nThe French could put up with having a king again. They didn't want the old days back with him. Charles did. He spent a fortune in public money on nobles who had lost their land in the Revolution, and he backed the Church so firmly that sacrilege could be punished by death. In 1830 his side lost the elections. That July he gagged the newspapers, dissolved the new parliament and changed the voting rules. The French were having none of it. They had fought and bled for all this, and with a few strokes of the pen he was taking them back to where they had started. The people of Paris built barricades, fought for three days and threw him out. [[b]]Charles X was a little luckier than his eldest brother. At least he kept his head.[[/b]]\n\nWith his son, his daughter-in-law and two grandchildren he fled to England and then moved on to Scotland. In October 1832 Ferdinand's father, Francis, invited them to Prague and gave them a floor of the Castle.\n\nThe crown was gone, but not the rules. Anyone who wanted to see the king had to write to a duke and wait for an appointment, just as in Paris. [[b]]On one floor in Prague, the French court was still open.[[/b]]\n\nIn May 1833 the French writer Chateaubriand came to visit, and on Charles Bridge he saw the old king out for a walk:\n\n[[quote:0]]\n\nOne evening Chateaubriand brought up an old story. Nine years earlier, in Paris, he had come to pay his respects and been stopped at the door. The old king was touched, and comforted him:\n\n[[quote:1]]\n\nThree years later it was the king who had to go. The old emperor who had invited him was dead, the new one was to be crowned, and the Castle was needed. In the spring of 1836 the family left Prague. Barrande, once his grandson's tutor, stayed behind. He had picked up a fossil by the river, and he never got over the stones of Prague.\n\nOn 1 September Ferdinand's procession drove into the city. [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] was back too, and hardly any foreign guests dared to come. [[b]]While the court was in town, the sick and the dead were carried out only at night.[[/b]]\n\nThe man who had organised it all was Count Chotek, the highest official in Bohemia. He and the archbishop were to set the crown on the king's head together. Two days before the coronation his brother died, and as he was in mourning he couldn't attend. [[b]]His place was taken by Count Kolowrat, of all people, his rival.[[/b]]\n\nAt six in the morning on 7 September, cannon and bells sounded all over the city. Eight citizens of Prague carried a canopy, and under it Ferdinand walked into St Vitus Cathedral. The ceremony still followed the rules laid down by Charles IV. When the crown was on, the whole church cheered three times, and the banquet was held in the great hall of the Old Royal Palace. Ferdinand had never been strong, but he got through the day. Metternich's wife wrote in her diary that he looked calm and not at all tired.\n\nHe missed the military parade and the ball because of a cold. There was one place, though, that he visited twice: the industrial exhibition in the Lesser Town, with new products from the factories and workshops of Bohemia. [[b]]He bought more than three thousand gulden's worth.[[/b]]\n\n[[link:not-czech-enough-1836]]Mácha[[/link]] wanted to see the coronation too, and put off starting his job for it.\n\nCharles X was still on the road, heading south to keep clear of the cholera. In October he reached Gorizia, near the Adriatic, and before long he caught it there. He died on 6 November, aged seventy-nine. [[b]]On the same day Mácha died in Litoměřice.[[/b]]",
+      "cz": "Roku 1836 se [[link:change-nothing-1835]]nový císař Ferdinand[[/link]] chystal do Prahy, aby přijal českou korunu. Hrad se musel připravit: čekaly ho obřady a hostiny a ubytovat se tu měl celý dvůr. [[b]]Jenže na Hradě už někdo bydlel, a byl to taky král.[[/b]]\n\nKarel X. býval králem Francie. Když [[link:the-congress-dances-1814]]Napoleona odvezli na Svatou Helenu[[/link]], seděli Bourboni zase pevně na trůně. [[link:the-ham-was-only-painted-1792]]Ludvík XVI., který skončil na popravišti[[/link]], byl nejstarší z bratrů. Prostřední Ludvík XVIII. vládl deset let a byl celkem opatrný: ponechal zemi ústavu i parlament. Když roku 1824 zemřel, přišel na řadu nejmladší, Karel X.\n\nFrancouzi dokázali snést, že mají zase krále. Staré časy s ním zpátky nechtěli. Karel ano. Z veřejných peněz vydal obrovské sumy šlechticům, kteří za revoluce přišli o půdu, a církev podporoval tak horlivě, že se svatokrádež mohla trestat smrtí. V roce 1830 jeho lidé prohráli volby. V červenci umlčel noviny, rozpustil nový parlament a změnil volební pravidla. To si Francouzi nenechali líbit. Tolik bojů a tolik krve, a on je pár škrty pera vracel tam, kde byli před revolucí. Pařížané postavili barikády, tři dny bojovali a vyhnali ho. [[b]]Karel X. měl o trochu víc štěstí než jeho nejstarší bratr. Aspoň mu zůstala hlava.[[/b]]\n\nSe synem, snachou a dvěma vnoučaty utekl do Anglie a pak se přestěhoval do Skotska. V říjnu 1832 je Ferdinandův otec František pozval do Prahy a přenechal jim na Hradě jedno patro.\n\nKoruna byla pryč, pravidla zůstala. Kdo chtěl krále vidět, musel napsat jednomu vévodovi a čekat na slyšení, stejně jako v Paříži. [[b]]V jednom pražském patře měl francouzský dvůr pořád otevřeno.[[/b]]\n\nV květnu 1833 ho přijel navštívit francouzský spisovatel Chateaubriand a na Karlově mostě uviděl starého krále na procházce:\n\n[[quote:0]]\n\nJednou večer Chateaubriand připomněl starou historku. Před devíti lety se v Paříži přišel poklonit a u dveří ho zastavili. Starého krále to dojalo a utěšoval ho:\n\n[[quote:1]]\n\nZa tři roky musel odejít sám král. Starý císař, který ho pozval, byl mrtvý, nový se měl dát korunovat a Hrad byl potřeba. Na jaře 1836 rodina Prahu opustila. Barrande, kdysi vychovatel králova vnuka, tu zůstal. Našel u řeky zkamenělinu a pražské kameny ho už nepustily.\n\n1. září vjel Ferdinandův průvod do města. Vrátila se i [[link:the-winter-of-the-cholera-1831]]cholera[[/link]] a ze zahraničních hostů se neodvážil přijet skoro nikdo. [[b]]Dokud byl dvůr v Praze, vynášeli nemocné a mrtvé jen v noci.[[/b]]\n\nVšechno připravil hrabě Chotek, nejvyšší úředník v Čechách. Korunu měl králi nasadit spolu s arcibiskupem. Dva dny před korunovací mu zemřel bratr, a protože držel smutek, nesměl přijít. [[b]]Zastoupil ho zrovna jeho soupeř, hrabě Kolovrat.[[/b]]\n\n7. září v šest ráno se městem rozezněla děla a zvony. Osm pražských měšťanů neslo baldachýn a pod ním vešel Ferdinand do katedrály svatého Víta. Obřad se pořád řídil řádem Karla IV. Když měl korunu na hlavě, celý chrám třikrát provolal slávu a hostina se konala ve velkém sále Starého královského paláce. Ferdinand nikdy nebyl zdravý, ale ten den zvládl. Metternichova žena si do deníku zapsala, že vypadal klidně a neunaveně.\n\nVojenskou přehlídku a ples vynechal kvůli nachlazení. Na jedno místo ale zašel dvakrát: na průmyslovou výstavu na Malé Straně, kde byly k vidění nové výrobky českých továren a dílen. [[b]]Nakoupil tam za víc než tři tisíce zlatých.[[/b]]\n\nKorunovaci chtěl vidět i [[link:not-czech-enough-1836]]Mácha[[/link]] a odložil kvůli ní nástup do práce.\n\nKarel X. byl pořád na cestě a před cholerou mířil na jih. V říjnu dorazil do Gorice nedaleko Jaderského moře a zanedlouho se tam nakazil. Zemřel 6. listopadu, bylo mu devětasedmdesát. [[b]]Téhož dne zemřel v Litoměřicích Mácha.[[/b]]",
+      "de": "1836 wollte [[link:change-nothing-1835]]der neue Kaiser Ferdinand[[/link]] nach Prag kommen und die böhmische Krone empfangen. Die Burg musste hergerichtet werden: Es würde Zeremonien und Festessen geben, und der ganze Hof brauchte Quartier. [[b]]Doch auf der Burg wohnte schon jemand, und auch er war ein König.[[/b]]\n\nDieser Karl X. war einmal König von Frankreich gewesen. Seit man [[link:the-congress-dances-1814]]Napoleon nach St. Helena gebracht[[/link]] hatte, saßen die Bourbonen wieder fest auf dem Thron. [[link:the-ham-was-only-painted-1792]]Ludwig XVI., der auf dem Schafott gestorben war[[/link]], war der älteste der Brüder gewesen. Der mittlere, Ludwig XVIII., regierte zehn Jahre lang und war recht vorsichtig: Er ließ dem Land eine Verfassung und ein Parlament. Als er 1824 starb, kam der jüngste an die Reihe, Karl X.\n\nDie Franzosen konnten damit leben, wieder einen König zu haben. Die alten Zeiten wollten sie nicht zurück. Karl schon. Mit gewaltigen Summen aus der Staatskasse entschädigte er Adlige, die in der Revolution ihr Land verloren hatten, und die Kirche förderte er so eifrig, dass auf Sakrileg der Tod stehen konnte. 1830 verloren seine Leute die Wahlen. Im Juli knebelte er die Zeitungen, löste das neue Parlament auf und änderte das Wahlrecht. Das ließen sich die Franzosen nicht bieten. So viel Kampf, so viel Blut, und er warf sie mit ein paar Federstrichen in die Zeit vor der Revolution zurück. Die Pariser bauten Barrikaden, kämpften drei Tage lang und jagten ihn davon. [[b]]Karl X. hatte etwas mehr Glück als sein ältester Bruder. Immerhin behielt er seinen Kopf.[[/b]]\n\nMit Sohn, Schwiegertochter und zwei Enkeln floh er nach England und zog dann nach Schottland. Im Oktober 1832 lud Ferdinands Vater Franz sie nach Prag ein und überließ ihnen ein Stockwerk der Burg.\n\nDie Krone war weg, die Regeln blieben. Wer den König sehen wollte, musste einem Herzog schreiben und auf einen Termin warten, genau wie in Paris. [[b]]Auf einem Stockwerk in Prag hatte der französische Hof noch immer geöffnet.[[/b]]\n\nIm Mai 1833 kam der französische Schriftsteller Chateaubriand zu Besuch, und auf der Karlsbrücke sah er den alten König spazieren gehen:\n\n[[quote:0]]\n\nEines Abends erinnerte Chateaubriand an eine alte Geschichte. Neun Jahre zuvor hatte er in Paris seine Aufwartung machen wollen und war an der Tür abgewiesen worden. Der alte König war gerührt und tröstete ihn:\n\n[[quote:1]]\n\nDrei Jahre später musste der König selbst gehen. Der alte Kaiser, der ihn eingeladen hatte, war tot, der neue sollte gekrönt werden, und die Burg wurde gebraucht. Im Frühjahr 1836 verließ die Familie Prag. Barrande, früher der Hauslehrer des Enkels, blieb da. Er hatte am Fluss ein Fossil gefunden, und die Steine von Prag ließen ihn nicht mehr los.\n\nAm 1. September zog Ferdinand in die Stadt ein. Auch die [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] war zurück, und von den ausländischen Gästen wagte sich kaum einer her. [[b]]Solange der Hof in der Stadt war, trug man Kranke und Tote nur nachts hinaus.[[/b]]\n\nVorbereitet hatte das alles Graf Chotek, der höchste Beamte in Böhmen. Gemeinsam mit dem Erzbischof sollte er dem König die Krone aufsetzen. Zwei Tage vor der Krönung starb sein Bruder, und weil er in Trauer war, durfte er nicht dabei sein. [[b]]An seine Stelle trat ausgerechnet sein Rivale, Graf Kolowrat.[[/b]]\n\nAm 7. September um sechs Uhr früh hallten Kanonen und Glocken durch die Stadt. Acht Prager Bürger trugen einen Baldachin, und darunter schritt Ferdinand in den Veitsdom. Die Zeremonie folgte noch immer der Ordnung Karls IV. Als er die Krone trug, brach die ganze Kirche dreimal in Hochrufe aus, und das Festmahl fand im großen Saal des Alten Königspalasts statt. Ferdinand war nie gesund gewesen, doch er stand den Tag durch. Metternichs Frau schrieb in ihr Tagebuch, er habe ruhig und gar nicht müde gewirkt.\n\nDie Truppenparade und den Ball ließ er wegen einer Erkältung aus. An einen Ort aber ging er zweimal: in die Gewerbeausstellung auf der Kleinseite, mit neuen Erzeugnissen böhmischer Fabriken und Werkstätten. [[b]]Er kaufte dort für mehr als dreitausend Gulden ein.[[/b]]\n\nAuch [[link:not-czech-enough-1836]]Mácha[[/link]] wollte die Krönung sehen und verschob dafür den Antritt seiner Stelle.\n\nKarl X. war noch immer unterwegs und wich vor der Cholera nach Süden aus. Im Oktober erreichte er Görz, unweit der Adria, und bald steckte er sich dort an. Er starb am 6. November mit neunundsiebzig Jahren. [[b]]Am selben Tag starb Mácha in Leitmeritz.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Charles X was walking along the pavement with an umbrella under his arm. His son went with him, like a hired guide. I had once written that people would go to the window to watch the monarchy pass by. Now I watched it pass, over the bridge in Prague.",
+          "cz": "Karel X. kráčel po chodníku s deštníkem pod paží. Syn ho doprovázel jako najatý průvodce. Napsal jsem kdysi, že se lidé budou chodit dívat z okna, jak kolem jde monarchie. Teď jsem ji viděl jít přes pražský most.",
+          "zh": "查理十世走在人行道上，胳膊底下夹着一把伞。儿子陪在旁边，像个雇来的导游。我曾经写过，人们会到窗口去看王朝走过。如今我看着它，从布拉格的桥上走了过去。",
+          "de": "Karl X. ging auf dem Gehsteig, einen Regenschirm unter dem Arm. Sein Sohn begleitete ihn wie ein gemieteter Fremdenführer. Ich hatte einmal geschrieben, man werde ans Fenster treten, um die Monarchie vorübergehen zu sehen. Nun sah ich sie vorübergehen, auf der Brücke in Prag."
+        },
+        "attribution": {
+          "en": "Chateaubriand, Memoirs from Beyond the Grave",
+          "cz": "Chateaubriand, Paměti ze záhrobí",
+          "zh": "夏多布里昂，《墓畔回忆录》",
+          "de": "Chateaubriand, Erinnerungen von jenseits des Grabes"
+        }
+      },
+      {
+        "text": {
+          "en": "Nobody will throw you out of Prague Castle.",
+          "cz": "Z Pražského hradu vás nikdo nevyžene.",
+          "zh": "没有人会把您从布拉格城堡赶走。",
+          "de": "Aus der Prager Burg wird Sie niemand verjagen."
+        },
+        "attribution": {
+          "en": "Charles X to Chateaubriand, 27 May 1833",
+          "cz": "Karel X. Chateaubriandovi, 27. května 1833",
+          "zh": "查理十世对夏多布里昂说，1833年5月27日",
+          "de": "Karl X. zu Chateaubriand, 27. Mai 1833"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "Home to one king until the spring of 1836, and made ready for another by September",
+          "cz": "Do jara 1836 tu bydlel jeden král, do září se Hrad chystal pro druhého",
+          "zh": "1836年春天以前住着一位国王，到了9月，迎来了另一位",
+          "de": "Bis zum Frühjahr 1836 wohnte hier ein König, bis September machte man alles für den nächsten bereit"
+        }
+      },
+      {
+        "slug": "new-royal-palace",
+        "relation": {
+          "en": "Where the French royal family lived, one floor above the emperor's rooms",
+          "cz": "Tady bydlela francouzská královská rodina, o patro výš než císařské pokoje",
+          "zh": "法国王室一家住的地方，楼下就是皇帝的套房",
+          "de": "Hier wohnte die französische Königsfamilie, ein Stockwerk über den Zimmern des Kaisers"
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "Here Chateaubriand saw the old king walking with his umbrella",
+          "cz": "Tady Chateaubriand uviděl starého krále s deštníkem",
+          "zh": "夏多布里昂就在这座桥上，看见老国王夹着伞散步",
+          "de": "Hier sah Chateaubriand den alten König mit dem Regenschirm"
+        }
+      },
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Ferdinand was crowned here on 7 September 1836",
+          "cz": "Tady byl 7. září 1836 korunován Ferdinand",
+          "zh": "1836年9月7日，费迪南在这里戴上王冠",
+          "de": "Hier wurde Ferdinand am 7. September 1836 gekrönt"
+        }
+      },
+      {
+        "slug": "old-royal-palace",
+        "relation": {
+          "en": "The coronation banquet was held in its Vladislav Hall",
+          "cz": "Korunovační hostina se konala ve Vladislavském sále",
+          "zh": "加冕宴会就摆在这里的弗拉迪斯拉夫大厅",
+          "de": "Das Krönungsmahl fand hier im Wladislawsaal statt"
+        }
+      }
+    ],
+    "images": [
+      "/history/please-vacate-the-castle-1836.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "1836, Prague Castle changes tenants. The exiled French king leaves with his umbrella, his throne upside down on the removal cart. The new King of Bohemia arrives in a golden coach.",
+        "cz": "Rok 1836, Pražský hrad mění nájemníky. Vyhnaný francouzský král odchází s deštníkem, jeho trůn leží na stěhovacím voze nohama vzhůru. Nový český král přijíždí ve zlatém kočáře.",
+        "zh": "1836年，布拉格城堡换住客。流亡的法国国王拿着伞离开，他的王座倒扣在搬家车上。新的波希米亚国王坐着金色马车进来。",
+        "de": "1836, die Prager Burg wechselt die Bewohner. Der verbannte französische König geht mit seinem Regenschirm, sein Thron liegt verkehrt herum auf dem Umzugswagen. Der neue König von Böhmen kommt in einer goldenen Kutsche."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_X_of_France",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1836",
+          "description": {
+            "en": "The Prague coronation of 1836, from the series Toulky českou minulostí (audio on YouTube, in Czech)",
+            "cz": "Pražská korunovace 1836, Toulky českou minulostí, díl 777",
+            "zh": "1836年的布拉格加冕，《漫步捷克往事》第777集（YouTube，捷克语）",
+            "de": "Die Prager Krönung von 1836, aus der Reihe Toulky českou minulostí (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=Ow2GNPOsWDo"
+        },
+        {
+          "label": "1832–1836",
+          "description": {
+            "en": "The last exile of Charles X, told by Franck Ferrand (YouTube, in French)",
+            "cz": "Poslední exil Karla X., vypráví Franck Ferrand (YouTube, francouzsky)",
+            "zh": "查理十世的最后一次流亡，弗兰克·费朗讲述（YouTube，法语）",
+            "de": "Das letzte Exil Karls X., erzählt von Franck Ferrand (YouTube, französisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=wOk54SyrRI4"
+        },
+        {
+          "label": "1833",
+          "description": {
+            "en": "Chateaubriand's visit to Prague in his own words (in French)",
+            "cz": "Chateaubriandova návštěva Prahy jeho vlastními slovy (francouzsky)",
+            "zh": "夏多布里昂自己写的布拉格之行，回忆录原文（法语）",
+            "de": "Chateaubriands Besuch in Prag in seinen eigenen Worten (französisch)"
+          },
+          "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_d%E2%80%99outre-tombe/Quatri%C3%A8me_partie/Livre_IV"
+        }
+      ]
+    }
+  },
   // Sources: court decrees of 23 Aug 1784 and 20 Jan 1785 (Kropatschek, Handbuch) after M. Lorenz, "Mozart and the
   // Myth of Reusable Coffins" (Vienna dropped paragraphs 4-6; Richter 1787); kulanuvrodopisnyblog.blogspot.com 2014/03
   // (Vavak, Pameti II/1, pp. 46-52: the coffin floor opening "like a little door", women weeping in church, Smrkovice,

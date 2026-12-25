@@ -13,8 +13,8 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   hradcany_conqueror: ['please-vacate-the-castle-1836', 'an-emperor-at-midnight-1848'],
   aeiou: ['the-habsburgs-come-in-1526', 'queen-and-stepmother-1780', 'the-emperor-who-failed-at-everything-1790', 'one-more-crown-1804', 'the-empire-is-gone-1806', 'napoleons-father-in-law-1812', 'the-congress-that-never-met-1813', 'the-congress-dances-1814', 'change-nothing-1835', 'please-vacate-the-castle-1836', 'an-emperor-at-midnight-1848', 'the-prussians-are-back-1866', 'the-iron-chancellor-1866', 'a-dual-monarchy-minus-the-czechs-1867', 'the-emperor-nobody-noticed-1868'],
   seven_bridges: ['the-great-bridge-1357', 'cattle-first-1841'],
-  // Smíchov's factories. Add Ringhoffer and the brewery when those events exist.
-  manchester_of_prague: ['the-machine-breakers-1844'],
+  // Smíchov's factories.
+  manchester_of_prague: ['the-machine-breakers-1844', 'the-manchester-of-bohemia-1870'],
   // Add the Negrelli Viaduct (1850) and the later stations when those events exist.
   trainspotter: ['the-train-comes-to-town-1845', 'the-walls-retire-1870'],
   barrandes_apprentice: ['citizens-of-prague-400-million-years-ago-1846'],

@@ -508,7 +508,7 @@ Chimneys rose where the vineyards had been, workers' tenements filled the street
     cz: `Smíchov býval po staletí zahradami a letohrádky naproti Malé Straně. Pak přišlo 19. století: roku 1852 sem František Ringhoffer přestěhoval svou firmu a udělal z ní jeden z největších strojírenských podniků v říši, který stavěl železniční vagony i tramvaje, a roku 1869 vznikl Akciový pivovar na Smíchově, pozdější Staropramen. Následovaly lihovary, mlýny a chemičky.
 
 Kde byly vinice, vyrostly komíny, ulice zaplnily dělnické činžáky a Pražané začali Smíchovu říkat jejich Manchester.`,
-    zh: `几百年来，斯米霍夫都是小城对岸的园子和避暑别墅。然后19世纪来了：1852年林霍弗把工厂搬到这里，后来发展成帝国最大的机械厂之一，造火车车厢，也造电车；1869年，斯米霍夫股份啤酒厂成立，也就是后来的斯塔罗普拉门。酒厂、磨坊和化工厂接踵而至。
+    zh: `几百年来，斯米霍夫都是小城对岸的园子和避暑别墅。然后19世纪来了：1852年林格霍费尔把工厂搬到这里，后来发展成帝国最大的机械厂之一，造火车车厢，也造电车；1869年，斯米霍夫股份啤酒厂成立，也就是后来的斯塔罗普拉门。酒厂、磨坊和化工厂接踵而至。
 
 葡萄园变成了烟囱，街上盖满了工人公寓，布拉格人开始管这里叫“布拉格的曼彻斯特”。`,
     de: `Jahrhundertelang bestand Smíchov aus Gärten und Sommervillen gegenüber der Kleinseite. Dann kam das 19. Jahrhundert: 1852 verlegte Franz Ringhoffer sein Werk hierher und machte es zu einem der größten Maschinenbaubetriebe des Kaiserreichs, der Eisenbahnwaggons und Straßenbahnen baute, und 1869 wurde die Smíchover Aktienbrauerei gegründet, das spätere Staropramen. Brennereien, Mühlen und Chemiefabriken folgten.

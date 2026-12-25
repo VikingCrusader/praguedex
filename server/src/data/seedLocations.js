@@ -3167,9 +3167,9 @@ Dokončena byla roku 1863 na pozemku, který daroval Franz Ringhoffer, starosta 
 🎁 Bonus: Po roce 1989 se vrátila Židovské obci v Praze a od konce 90. let ji užívá Židovské muzeum, které ji obnovilo jako archiv a studovnu. Ringhofferovy závody, jejichž zakladatel pozemek daroval, se později staly součástí Tatry, takže synagoga byla nějaký čas skladem právě té továrny, kterou založil její dobrodinec.`,
       zh: `斯米霍夫犹太会堂位于斯米霍夫的斯特劳佩日尼茨凯街，是一栋白色的功能主义建筑，有着一段长长的、不为人知的历史。160年来，它先后以两种不同风格当过会堂，当过纳粹的仓库、工厂的储藏室，最后成了档案馆。
 
-它于1863年落成，土地由斯米霍夫市长弗朗茨·林霍弗捐赠，他的家族企业制造铁路车厢，后来还造了布拉格的许多电车。最初的建筑外部是新罗马式，内部是摩尔式，是当时会堂流行的搭配。20年代，社区曾考虑另建新会堂，最后却选择改造旧楼，1931年建筑师利奥波德·埃尔曼给它换上了今天这副朴素的功能主义立面。占领期间，1941年，它成了存放从犹太人那里没收来的财物的仓库。战后斯米霍夫的犹太社区再也没能重建，50年代这栋楼被附近的太脱拉工厂当作仓库。1986年它本要被拆除，靠着被列为文物才保住了。
+它于1863年落成，土地由斯米霍夫市长弗朗齐歇克·林格霍费尔捐赠，他的家族企业制造铁路车厢，后来还造了布拉格的许多电车。最初的建筑外部是新罗马式，内部是摩尔式，是当时会堂流行的搭配。20年代，社区曾考虑另建新会堂，最后却选择改造旧楼，1931年建筑师利奥波德·埃尔曼给它换上了今天这副朴素的功能主义立面。占领期间，1941年，它成了存放从犹太人那里没收来的财物的仓库。战后斯米霍夫的犹太社区再也没能重建，50年代这栋楼被附近的太脱拉工厂当作仓库。1986年它本要被拆除，靠着被列为文物才保住了。
 
-🎁 彩蛋：1989年后它回到了布拉格犹太社区手中，从90年代末起由犹太博物馆使用，博物馆把它修复成了档案馆和阅览室。捐地者创办的林霍弗工厂后来并入了太脱拉，所以这座会堂有一阵子，恰好给它的恩人创办的那家工厂当仓库。`,
+🎁 彩蛋：1989年后它回到了布拉格犹太社区手中，从90年代末起由犹太博物馆使用，博物馆把它修复成了档案馆和阅览室。捐地者创办的林格霍费尔工厂后来并入了太脱拉，所以这座会堂有一阵子，恰好给它的恩人创办的那家工厂当仓库。`,
       de: `Die Smichower Synagoge steht in der Stroupežnického-Straße in Smíchov, ein weißer funktionalistischer Bau mit einer langen, verborgenen Geschichte. In 160 Jahren war sie eine Synagoge in zwei verschiedenen Stilen, ein Lager der Nationalsozialisten, ein Fabriklager und schließlich ein Archiv.
 
 Fertiggestellt wurde sie 1863 auf einem Grundstück, das Franz Ringhoffer gestiftet hatte, der Bürgermeister von Smíchov, dessen Familienunternehmen Eisenbahnwaggons und später viele Prager Straßenbahnen baute. Der erste Bau war außen neuromanisch und innen maurisch, eine für Synagogen jener Zeit modische Mischung. In den 1920er-Jahren dachte die Gemeinde über eine neue Synagoge nach, ließ dann aber stattdessen die alte umbauen, und 1931 gab ihr der Architekt Leopold Ehrmann die schlichte funktionalistische Fassade, die sie heute hat. Während der Besatzung, 1941, wurde sie zum Lager für Besitz, der Juden geraubt worden war. Die jüdische Gemeinde von Smíchov entstand nach dem Krieg nie wieder, und in den 1950er-Jahren diente das Gebäude als Lager für das nahe Tatra-Werk. 1986 sollte es abgerissen werden und wurde nur dadurch gerettet, dass man es unter Denkmalschutz stellte.
@@ -7196,11 +7196,11 @@ The works were founded in the mid-19th century by the Ringhoffer family, who mad
 Závody založila v polovině 19. století rodina Ringhofferů, která vyráběla železniční vagony a později tramvaje, a vyrostly v průmyslového obra, který utvářel celý Smíchov. Po druhé světové válce byla továrna znárodněna a stala se z ní ČKD Tatra Smíchov, proslulá tramvajemi Tatra, které jezdily ve městech napříč celým komunistickým světem. Po roce 1989 se výroba přestěhovala na okraj města a starý tovární areál zůstal prázdný. Nákupní centrum se na něm otevřelo roku 2001 jako jedno z největších v centru Prahy s dlouhou hlavní pasáží zasazenou do okolních ulic.
 
 🎁 Bonus: Ne všechno zmizelo. Nedaleko přežily obě Ringhofferovy vily a secesní uliční průčelí staré kovárny v Plzeňské ulici bylo zachováno a vestavěno do nového centra. Když ho budete hledat, najdete kus staré továrny, který dodnes drží stráž nad nakupujícími.`,
-      zh: `新斯米霍夫购物中心位于斯米霍夫的安德尔路口，是一座大型商场。它建在林霍弗工厂的旧址上，那曾是整个奥匈帝国最大的铁路车厢制造商之一，所以你买鞋的地方，说不定当年正有整列火车从生产线上开下来。
+      zh: `新斯米霍夫购物中心位于斯米霍夫的安德尔路口，是一座大型商场。它建在林格霍费尔工厂的旧址上，那曾是整个奥匈帝国最大的铁路车厢制造商之一，所以你买鞋的地方，说不定当年正有整列火车从生产线上开下来。
 
-工厂由林霍弗家族在19世纪中叶创办，先造铁路车厢，后来造电车，发展成一个塑造了整个斯米霍夫的工业巨头。二战后工厂被收归国有，成了ČKD太脱拉斯米霍夫厂，以太脱拉电车闻名，这种电车跑遍了整个共产主义世界的城市。1989年后生产搬到了城市边缘，老厂区空了下来。2001年购物中心在这里开业，是布拉格市中心最大的商场之一，一条长长的主廊融进了周围的街道。
+工厂由林格霍费尔家族在19世纪中叶创办，先造铁路车厢，后来造电车，发展成一个塑造了整个斯米霍夫的工业巨头。二战后工厂被收归国有，成了ČKD太脱拉斯米霍夫厂，以太脱拉电车闻名，这种电车跑遍了整个共产主义世界的城市。1989年后生产搬到了城市边缘，老厂区空了下来。2001年购物中心在这里开业，是布拉格市中心最大的商场之一，一条长长的主廊融进了周围的街道。
 
-🎁 彩蛋：并不是一切都被扫除了。附近还保留着两座林霍弗别墅，普尔然斯卡街上老锻造车间那道新艺术风格的临街立面也被保留下来，砌进了新商场里。找一找，你就会发现老工厂的一角还在为购物的人们站岗。`,
+🎁 彩蛋：并不是一切都被扫除了。附近还保留着两座林格霍费尔别墅，普尔然斯卡街上老锻造车间那道新艺术风格的临街立面也被保留下来，砌进了新商场里。找一找，你就会发现老工厂的一角还在为购物的人们站岗。`,
       de: `Nový Smíchov ist ein großes Einkaufszentrum an der Kreuzung Anděl in Smíchov. Es steht auf dem Gelände der Ringhoffer-Werke, einst einer der größten Hersteller von Eisenbahnwaggons in ganz Österreich-Ungarn, und so kauft man hier vielleicht Schuhe dort, wo einst ganze Züge vom Band rollten.
 
 Die Werke wurden Mitte des 19. Jahrhunderts von der Familie Ringhoffer gegründet, die Eisenbahnwaggons und später Straßenbahnen baute, und wuchsen zu einem Industrieriesen heran, der ganz Smíchov prägte. Nach dem Zweiten Weltkrieg wurde die Fabrik verstaatlicht und hieß nun ČKD Tatra Smíchov, berühmt für die Tatra-Straßenbahnen, die in Städten der gesamten kommunistischen Welt fuhren. Nach 1989 zog die Produktion an den Stadtrand, und das alte Fabrikgelände stand leer. 2001 wurde darauf das Einkaufszentrum eröffnet, eines der größten im Zentrum Prags, mit einer langen Hauptpassage, die sich in die umliegenden Straßen einfügt.
@@ -18778,7 +18778,7 @@ Příběh začal v 18. století, kdy se v Praze usadil rakouský měditepec Fran
 🎁 Bonus: Rodinná firma, která začínala měděnými hrnci, nakonec stavěla vlaky, tramvaje a přes Tatru i jedny z nejosobitějších aut, jaká kdy ve střední Evropě vznikla. Málokterý pražský rodinný příběh se dostal tak daleko od svých kuchyňských začátků.`,
       zh: `斯米霍夫的林格霍费尔工厂曾是哈布斯堡王朝最大的机械厂之一，以铁路车厢和有轨电车闻名。如今旧厂区的大部分地方立着新斯米霍夫购物中心，但建起这座工厂的家族在这里仍被人记着。
 
-故事始于18世纪，奥地利铜匠弗朗蒂谢克·林格霍费尔在布拉格落脚，开了一家制作铜锅铜器的作坊。他的后人把它发展成一家工业企业，19世纪50年代迁到斯米霍夫，在那里成长为一座生产铁路车厢、后来也生产有轨电车的庞大工厂，电车跑遍了许多城市。1918年后，在哈努什·林格霍费尔领导下，公司继续扩张，收购了其他工厂，其中包括后来成为太脱拉的科普日夫尼采汽车厂。二战后公司被收归国有，斯米霍夫工厂作为国营机械联合企业ČKD的一部分继续运转，以太脱拉电车闻名。后来生产迁走，2001年这块地上开起了购物中心。附近立着弗朗蒂谢克·林格霍费尔二世的纪念碑。
+故事始于18世纪，奥地利铜匠弗朗齐歇克·林格霍费尔在布拉格落脚，开了一家制作铜锅铜器的作坊。他的后人把它发展成一家工业企业，19世纪50年代迁到斯米霍夫，在那里成长为一座生产铁路车厢、后来也生产有轨电车的庞大工厂，电车跑遍了许多城市。1918年后，在哈努什·林格霍费尔领导下，公司继续扩张，收购了其他工厂，其中包括后来成为太脱拉的科普日夫尼采汽车厂。二战后公司被收归国有，斯米霍夫工厂作为国营机械联合企业ČKD的一部分继续运转，以太脱拉电车闻名。后来生产迁走，2001年这块地上开起了购物中心。附近立着弗朗齐歇克·林格霍费尔二世的纪念碑。
 
 🎁 彩蛋：一家从铜锅起家的家族企业，最后造出了火车、电车，还通过太脱拉造出了中欧最具个性的一些汽车。布拉格很少有家族故事能从厨房起点走得这么远。`,
       de: `Die Ringhoffer-Werke in Smíchov waren einst eine der größten Maschinenfabriken der Habsburgermonarchie, berühmt für Eisenbahnwaggons und Straßenbahnen. Heute steht auf einem großen Teil des alten Fabrikgeländes das Einkaufszentrum Nový Smíchov, doch an die Familie, die die Werke aufgebaut hat, erinnert man sich hier noch immer.
@@ -34790,7 +34790,7 @@ Nejlepší léta zažily ve 20. a 30. letech. Architekt Rudolf Utěšil v roce 1
 
 克兰原本是兹布拉斯拉夫的一名法院书记员，后来改行做起了地产。1874年，他从列支敦士登亲王名下的伊尔尼庄园买下土地，1878年3月22日获准在这里建立定居点，起初它只是舍斯塔约维采村的一部分。真正让它兴旺起来的是铁路。1883年，布拉格到科林的铁路线上在这里设了站，林子中间的别墅一下子变成了离城里只有一小段火车路程的地方。1920年2月27日，捷克斯洛伐克建国后不久，克拉诺维采与邻近的科洛杰伊斯凯扎莱西合并，成了一个独立的镇。
 
-20世纪二三十年代是它最好的时光。建筑师鲁道夫·乌捷希尔在1919年做了一份规划，要把这里打造成花园郊区兼疗养胜地，其中一部分真的建了起来：带泳池的浴场、柱廊、旅馆和餐厅。火车站旁的公园里，立着一尊马萨里克总统的铜像。30年代末，布拉格高尔夫俱乐部从莫托尔搬到这里，支持者里有弗朗齐歇克·林霍费尔男爵，1938年8月在林子里开放了头六个洞。布拉格的有钱人来这里呼吸空气、泡水、打高尔夫。1948年之后，新政权对这些一样都不感兴趣。高尔夫俱乐部在1950年被当作资产阶级消遣取缔，浴场一路荒废，最终在1988年被拆除。1974年，克拉诺维采并入布拉格，成为全市最东边的一个区。如今这里住着大约3500人，别墅散落在树林间，布拉格最大的森林就从花园篱笆外开始。
+20世纪二三十年代是它最好的时光。建筑师鲁道夫·乌捷希尔在1919年做了一份规划，要把这里打造成花园郊区兼疗养胜地，其中一部分真的建了起来：带泳池的浴场、柱廊、旅馆和餐厅。火车站旁的公园里，立着一尊马萨里克总统的铜像。30年代末，布拉格高尔夫俱乐部从莫托尔搬到这里，支持者里有弗朗齐歇克·林格霍费尔男爵，1938年8月在林子里开放了头六个洞。布拉格的有钱人来这里呼吸空气、泡水、打高尔夫。1948年之后，新政权对这些一样都不感兴趣。高尔夫俱乐部在1950年被当作资产阶级消遣取缔，浴场一路荒废，最终在1988年被拆除。1974年，克拉诺维采并入布拉格，成为全市最东边的一个区。如今这里住着大约3500人，别墅散落在树林间，布拉格最大的森林就从花园篱笆外开始。
 
 🎁 彩蛋：克拉诺维采还给世界贡献了两个犬种。犬类育种家弗朗齐歇克·霍拉克就住在这里，他培育出了捷克梗，一种腿短、毛色灰而柔软的猎犬，还参与培育了布拉格捕鼠犬，一种从前专门养来对付老鼠的小狗。于是，这个被创始人用自己名字命名的地方，也成了两个犬种分别以自己的国家和城市命名的地方。`,
       de: `Die meisten Orte sind nach einem Heiligen, einem Fluss oder einem längst vergessenen Grundherrn benannt. Klánovice ist nach dem Mann benannt, der die Grundstücke verkaufte. Václav Klán kaufte ein Stück Wald am Ostrand Prags, teilte es in Bauparzellen für Städter auf, die ein Sommerhaus wollten, und setzte seinen eigenen Namen auf das Ergebnis.

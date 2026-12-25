@@ -52121,15 +52121,6 @@ export const historyEvents = [
           "zh": "斯美塔那新歌剧的主角，当年就关在这里。",
           "de": "Hier saß der Held von Smetanas neuer Oper gefangen."
         }
-      },
-      {
-        "slug": "stefanikuv-most",
-        "relation": {
-          "en": "The bridge the Emperor came to open stood on this spot.",
-          "cz": "Na tomto místě stál most, který přijel otevřít císař.",
-          "zh": "皇帝来揭幕的那座桥，当年就在这个位置。",
-          "de": "An dieser Stelle stand die Brücke, die der Kaiser eröffnen kam."
-        }
       }
     ],
     "startYear": 1868.37,
@@ -52148,10 +52139,526 @@ export const historyEvents = [
       "de": "16. Mai 1868"
     },
     "summary": {
-      "en": "The Hungarians had their half of the empire, the Czechs had nothing. In the spring of 1868 they decided to make a noise about it, and laid the foundation stone of the National Theatre.\n\nThey had been collecting money since 1851. They had bought a plot on the Vltava where an old salt house stood. After seventeen years there was one small temporary theatre on it.\n\nOne stone would have been enough. It was to come from Říp, the hill where, legend says, the first Czechs settled. But when word got around, everyone wanted to send one. Stones came by train, by boat, by raft and by cart: from Radhošť in Moravia, from Vyšehrad and Vítkov, from Domažlice.\n\nSome were sent back. Přibyslav, [[link:undefeated-until-the-plague-1424]]where Žižka died[[/link]], was thought too sad a place. The stone from Trocnov, where he was born, was welcome.\n\nOn the one from Říp was carved: “At Říp the Czech made his home, on the White Mountain he perished, in Mother Prague he rose from the dead.” Unfortunately it was too hard to work, and there had to be a hollow in it for a metal box. So the main stone was a piece of granite from a quarry near Prague, with no legend at all. [[b]]The mason who gave it was called Žižka.[[/b]]\n\nThe organisers chose 16 May, the feast of St John of Nepomuk, when pilgrims filled Prague anyway. [[b]]Into the box they put three chips of stone from Jan Hus's prison.[[/b]]\n\nAt five in the morning the procession formed up outside the Invalidovna: riders in folk costume, Sokols, students, butchers with axes. Between 100,000 and 150,000 people are thought to have come.\n\nThe committee belonged to a group of younger politicians who had fallen out with Palacký. Neither side wanted to leave Austria, and both wanted Bohemia to have its old rights back. They quarrelled about how to get them. Palacký relied on the nobles and stayed away from the Bohemian parliament in protest. The young ones did not trust the nobles, and wanted to go in and argue.\n\nFor the first blow of the hammer, in the name of the nation, they had picked somebody else. [[b]]The students protested until Palacký was put back.[[/b]] Smetana struck for the musicians and said: “In music is the life of the Czechs.”\n\nThat evening he conducted his new opera, Dalibor, about [[link:too-happy-to-come-home-1496]]the knight in the tower[[/link]]. The critics thought it too much like Wagner and not Czech enough.\n\nErben, who collected the Czech fairy tales, wrote to a friend:\n\n[[quote:0]]\n\nThe Emperor came five weeks later, to open Prague's third bridge. It was called the Franz Joseph Bridge. He came on 21 June, [[link:twenty-seven-1621]]the anniversary of the executions on the Old Town Square[[/link]]. The Czech papers had called for silence. He drove to the Castle through empty streets, while the clubs went on outings to the country.\n\nThen everyone went home, the money ran short, and the politicians went on quarrelling. Ten years later the theatre was still not finished, and Jan Neruda wrote:\n\n[[quote:1]]",
-      "cz": "Maďaři měli svou půlku říše, Češi neměli nic. Na jaře 1868 se rozhodli, že o sobě dají pořádně vědět, a položili základní kámen Národního divadla.\n\nPeníze sbírali od roku 1851. Koupili pozemek u Vltavy, kde stála stará solnice. Po sedmnácti letech na něm bylo jedno malé prozatímní divadlo.\n\nStačil by jeden kámen. Měl přijet z Řípu, kde se podle pověsti usadili první Čechové. Jenže jak se to rozkřiklo, chtěl nějaký poslat každý. Kameny jely vlakem, lodí, na voru i koňmo: z moravského Radhoště, z Vyšehradu a z Vítkova, z Domažlic.\n\nNěkteré odmítli. Přibyslav, [[link:undefeated-until-the-plague-1424]]kde zemřel Žižka[[/link]], jim připadala příliš smutná. Kámen z Trocnova, kde se narodil, uvítali.\n\nNa tom z Řípu stálo: „Ze Řípu Čech svůj domov vzal, na Bílé hoře dokonal, v matičce Praze z mrtvých vstal.“ Bohužel byl moc tvrdý a musela se do něj vysekat dutina na kovovou schránku. Hlavním kamenem se tak stal kus žuly z lomu nedaleko Prahy, bez jediné pověsti. [[b]]Věnoval ho kamenický mistr jménem Žižka.[[/b]]\n\nPořadatelé si vybrali 16. květen, svátek svatého Jana Nepomuckého, kdy byla Praha tak jako tak plná poutníků. [[b]]Do schránky vložili tři úlomky z vězení Jana Husa.[[/b]]\n\nV pět ráno se před Invalidovnou řadil průvod: jezdci v krojích, sokolové, studenti, řezníci se sekerami. Odhaduje se, že přišlo sto až sto padesát tisíc lidí.\n\nVe výboru seděli mladší politici, kteří se rozešli s Palackým. Z Rakouska nechtěl odejít nikdo z nich a obě strany žádaly, aby Čechy dostaly zpátky svá stará práva. Hádali se o to, jak na to. Palacký spoléhal na šlechtu a na český sněm na protest nechodil. Mladí šlechtě nevěřili a chtěli tam jít a hádat se.\n\nNa první úder kladivem, ve jménu národa, vybrali někoho jiného. [[b]]Studenti protestovali tak dlouho, až Palackého vrátili do programu.[[/b]] Za hudebníky poklepal Smetana a řekl: „V hudbě život Čechů.“\n\nVečer řídil svou novou operu Dalibor, [[link:too-happy-to-come-home-1496]]o rytíři ve věži[[/link]]. Kritikům připadala moc wagnerovská a málo česká.\n\nErben, sběratel českých pohádek, napsal příteli:\n\n[[quote:0]]\n\nCísař přijel za pět týdnů otevřít třetí pražský most. Jmenoval se most Františka Josefa. Přijel 21. června, [[link:twenty-seven-1621]]ve výroční den poprav na Staroměstském náměstí[[/link]]. České noviny vyzvaly k mlčení. Na Hrad jel prázdnými ulicemi a spolky zatím vyrazily na výlety za město.\n\nPak šli všichni domů, peníze docházely a politici se hádali dál. Za deset let divadlo pořád nebylo hotové a Jan Neruda napsal:\n\n[[quote:1]]",
-      "zh": "匈牙利人分到了半个帝国，捷克人什么也没分到。1868年春天，他们决定闹出点动静来：给国家剧院奠基。\n\n盖剧院的钱，从1851年就开始募了。地也买好了，在伏尔塔瓦河边，原来是一座旧盐仓。十七年过去，那里只有一座小小的临时剧院。\n\n奠基石本来一块就够，准备从日普山运来。传说捷克人的祖先就是在那里安的家。消息一传开，哪里都想送一块。石头坐火车、坐船、坐木筏、坐马车来了：有摩拉维亚的拉德霍什季山，有维谢赫拉德和维特科夫山，有多马日利采。\n\n也有被退回去的。普日比斯拉夫是[[link:undefeated-until-the-plague-1424]]杰式卡去世的地方[[/link]]，大家嫌太伤心，没有要。他的出生地特罗茨诺夫送来的，倒收下了。\n\n日普山的石头上刻着：“捷克人在日普山安家，在白山断气，在布拉格妈妈怀里死而复生。”可惜它太硬，凿不动，而奠基石里要挖一个洞，放一只金属盒。最后当主角的，是布拉格附近采石场的一块花岗岩，什么传说也没有。[[b]]捐石头的石匠，也姓杰式卡。[[/b]]\n\n日子选在5月16日，内波穆克的圣约翰节，这一天本来就有大批人来布拉格朝圣。[[b]]而放进盒子里的，有三小块石头，来自关过胡斯的牢房。[[/b]]\n\n早上五点，队伍在荣军院门口集合，有穿民族服装的骑手，有索科尔，有大学生，还有扛着斧头的屠夫。据估计，那天来了十万到十五万人。\n\n筹备的是一批年轻政治家，跟帕拉茨基闹翻了。两边都没想离开奥地利，也都想让波希米亚拿回原来的权利，吵的是该怎么争。帕拉茨基靠贵族帮忙，不去波希米亚议会开会，以示抗议。年轻人信不过贵族，觉得应该去会上当面吵。\n\n代表全民族敲第一锤的，他们选了别人。[[b]]大学生抗议，才把帕拉茨基加了回来。[[/b]]斯美塔那代表音乐家敲，他说：“捷克人的生命，在音乐里。”\n\n当天晚上，他指挥了自己的新歌剧《达利博尔》，讲的就是[[link:too-happy-to-come-home-1496]]关在塔里的那位骑士[[/link]]。评论家嫌它太像瓦格纳，不够捷克。\n\n收集捷克童话的埃尔本，给朋友写信说：\n\n[[quote:0]]\n\n五个星期后，皇帝来了，给布拉格的第三座桥揭幕，桥就叫弗朗茨·约瑟夫桥。他来的那天是6月21日，正好是[[link:twenty-seven-1621]]老城广场处决二十七人[[/link]]的周年。捷克报纸叫大家别出声。他坐车去城堡，街上空空荡荡，各个协会都出城玩去了。\n\n热闹过后，大家回了家，钱不够用，政治家接着吵。十年以后，剧院还没有盖好，聂鲁达写道：\n\n[[quote:1]]",
-      "de": "Die Ungarn hatten ihre Hälfte des Reiches, die Tschechen hatten nichts. Im Frühjahr 1868 beschlossen sie, von sich hören zu lassen, und legten den Grundstein zum Nationaltheater.\n\nGesammelt wurde schon seit 1851. Man hatte ein Grundstück an der Moldau gekauft, auf dem ein altes Salzhaus stand. Nach siebzehn Jahren gab es dort ein kleines provisorisches Theater.\n\nEin Stein hätte genügt. Er sollte vom Říp kommen, dem Berg, an dem sich der Sage nach die ersten Tschechen niederließen. Doch als sich das herumsprach, wollte jeder einen schicken. Die Steine kamen mit der Bahn, per Schiff, per Floß und mit Pferdewagen: vom Radhošť in Mähren, vom Vyšehrad und vom Vítkov, aus Domažlice.\n\nManche wurden abgelehnt. Přibyslav, [[link:undefeated-until-the-plague-1424]]wo Žižka gestorben war[[/link]], erschien zu traurig. Der Stein aus Trocnov, wo er geboren wurde, war willkommen.\n\nAuf dem vom Říp stand: „Am Říp nahm der Tscheche sein Heim, am Weißen Berg verschied er, in Mütterchen Prag stand er von den Toten auf.“ Leider war er zu hart zum Bearbeiten, und es musste eine Höhlung für eine Metallkassette hinein. So wurde ein Stück Granit aus einem Steinbruch bei Prag zum Hauptstein, ganz ohne Sage. [[b]]Gestiftet hatte es ein Steinmetzmeister namens Žižka.[[/b]]\n\nDie Veranstalter wählten den 16. Mai, das Fest des heiligen Johannes von Nepomuk, an dem Prag ohnehin voller Pilger war. [[b]]In die Kassette legten sie drei Steinsplitter aus dem Kerker von Jan Hus.[[/b]]\n\nUm fünf Uhr früh stellte sich vor dem Invalidenhaus der Festzug auf: Reiter in Tracht, Sokoln, Studenten, Metzger mit Beilen. Man schätzt, dass hundert- bis hundertfünfzigtausend Menschen kamen.\n\nIm Komitee saßen jüngere Politiker, die sich mit Palacký überworfen hatten. Aus Österreich austreten wollte keiner von ihnen, und beide Seiten verlangten für Böhmen die alten Rechte zurück. Gestritten wurde über den Weg dorthin. Palacký setzte auf den Adel und blieb dem böhmischen Landtag aus Protest fern. Die Jungen trauten dem Adel nicht und wollten hingehen und streiten.\n\nFür den ersten Hammerschlag, im Namen der Nation, hatten sie einen anderen ausgesucht. [[b]]Die Studenten protestierten, bis Palacký wieder ins Programm kam.[[/b]] Smetana schlug für die Musiker und sagte: „In der Musik liegt das Leben der Tschechen.“\n\nAm Abend dirigierte er seine neue Oper Dalibor, [[link:too-happy-to-come-home-1496]]über den Ritter im Turm[[/link]]. Den Kritikern klang sie zu sehr nach Wagner und zu wenig tschechisch.\n\nErben, der Sammler der tschechischen Märchen, schrieb einem Freund:\n\n[[quote:0]]\n\nDer Kaiser kam fünf Wochen später, um Prags dritte Brücke zu eröffnen. Sie hieß Franz-Joseph-Brücke. Er kam am 21. Juni, [[link:twenty-seven-1621]]dem Jahrestag der Hinrichtungen auf dem Altstädter Ring[[/link]]. Die tschechischen Zeitungen hatten zum Schweigen aufgerufen. Durch leere Straßen fuhr er zur Burg, während die Vereine Ausflüge aufs Land machten.\n\nDann gingen alle nach Hause, das Geld wurde knapp, und die Politiker stritten weiter. Zehn Jahre später war das Theater noch immer nicht fertig, und Jan Neruda schrieb:\n\n[[quote:1]]"
+      "en": "The Hungarians had their half of the empire, the Czechs had nothing. In the spring of 1868 they decided to make a noise about it, and laid the foundation stone of the National Theatre.\n\nThey had been collecting money since 1851. They had bought a plot on the Vltava where an old salt house stood. After seventeen years there was one small temporary theatre on it.\n\nOne stone would have been enough. It was to come from Říp, the hill where, legend says, the first Czechs settled. But when word got around, everyone wanted to send one. Stones came by train, by boat, by raft and by cart: from Radhošť in Moravia, from Vyšehrad and Vítkov, from Domažlice.\n\nSome were sent back. Přibyslav, [[link:undefeated-until-the-plague-1424]]where Žižka died[[/link]], was thought too sad a place. The stone from Trocnov, where he was born, was welcome.\n\nOn the one from Říp was carved: “At Říp the Czech made his home, on the White Mountain he perished, in Mother Prague he rose from the dead.” Unfortunately it was too hard to work, and there had to be a hollow in it for a metal box. So the main stone was a piece of granite from a quarry near Prague, with no legend at all. [[b]]The mason who gave it was called Žižka.[[/b]]\n\nThe organisers chose 16 May, the feast of St John of Nepomuk, when pilgrims filled Prague anyway. [[b]]Into the box they put three chips of stone from Jan Hus's prison.[[/b]]\n\nAt five in the morning the procession formed up outside the Invalidovna: riders in folk costume, Sokols, students, butchers with axes. Between 100,000 and 150,000 people are thought to have come.\n\nThe committee belonged to a group of younger politicians who had fallen out with Palacký. Neither side wanted to leave Austria, and both wanted Bohemia to have its old rights back. They quarrelled about how to get them. Palacký relied on the nobles and stayed away from the Bohemian parliament in protest. The young ones did not trust the nobles, and wanted to go in and argue.\n\nFor the first blow of the hammer, in the name of the nation, they had picked somebody else. [[b]]The students protested until Palacký was put back.[[/b]] Smetana struck for the musicians and said: “In music is the life of the Czechs.”\n\nThat evening he conducted his new opera, Dalibor, about [[link:too-happy-to-come-home-1496]]the knight in the tower[[/link]]. The critics thought it too much like Wagner and not Czech enough.\n\nErben, who collected the Czech fairy tales, wrote to a friend:\n\n[[quote:0]]\n\nThen everyone went home, the money ran short, and the politicians went on quarrelling. Ten years later the theatre was still not finished, and Jan Neruda wrote:\n\n[[quote:1]]",
+      "cz": "Maďaři měli svou půlku říše, Češi neměli nic. Na jaře 1868 se rozhodli, že o sobě dají pořádně vědět, a položili základní kámen Národního divadla.\n\nPeníze sbírali od roku 1851. Koupili pozemek u Vltavy, kde stála stará solnice. Po sedmnácti letech na něm bylo jedno malé prozatímní divadlo.\n\nStačil by jeden kámen. Měl přijet z Řípu, kde se podle pověsti usadili první Čechové. Jenže jak se to rozkřiklo, chtěl nějaký poslat každý. Kameny jely vlakem, lodí, na voru i koňmo: z moravského Radhoště, z Vyšehradu a z Vítkova, z Domažlic.\n\nNěkteré odmítli. Přibyslav, [[link:undefeated-until-the-plague-1424]]kde zemřel Žižka[[/link]], jim připadala příliš smutná. Kámen z Trocnova, kde se narodil, uvítali.\n\nNa tom z Řípu stálo: „Ze Řípu Čech svůj domov vzal, na Bílé hoře dokonal, v matičce Praze z mrtvých vstal.“ Bohužel byl moc tvrdý a musela se do něj vysekat dutina na kovovou schránku. Hlavním kamenem se tak stal kus žuly z lomu nedaleko Prahy, bez jediné pověsti. [[b]]Věnoval ho kamenický mistr jménem Žižka.[[/b]]\n\nPořadatelé si vybrali 16. květen, svátek svatého Jana Nepomuckého, kdy byla Praha tak jako tak plná poutníků. [[b]]Do schránky vložili tři úlomky z vězení Jana Husa.[[/b]]\n\nV pět ráno se před Invalidovnou řadil průvod: jezdci v krojích, sokolové, studenti, řezníci se sekerami. Odhaduje se, že přišlo sto až sto padesát tisíc lidí.\n\nVe výboru seděli mladší politici, kteří se rozešli s Palackým. Z Rakouska nechtěl odejít nikdo z nich a obě strany žádaly, aby Čechy dostaly zpátky svá stará práva. Hádali se o to, jak na to. Palacký spoléhal na šlechtu a na český sněm na protest nechodil. Mladí šlechtě nevěřili a chtěli tam jít a hádat se.\n\nNa první úder kladivem, ve jménu národa, vybrali někoho jiného. [[b]]Studenti protestovali tak dlouho, až Palackého vrátili do programu.[[/b]] Za hudebníky poklepal Smetana a řekl: „V hudbě život Čechů.“\n\nVečer řídil svou novou operu Dalibor, [[link:too-happy-to-come-home-1496]]o rytíři ve věži[[/link]]. Kritikům připadala moc wagnerovská a málo česká.\n\nErben, sběratel českých pohádek, napsal příteli:\n\n[[quote:0]]\n\nPak šli všichni domů, peníze docházely a politici se hádali dál. Za deset let divadlo pořád nebylo hotové a Jan Neruda napsal:\n\n[[quote:1]]",
+      "zh": "匈牙利人分到了半个帝国，捷克人什么也没分到。1868年春天，他们决定闹出点动静来：给国家剧院奠基。\n\n盖剧院的钱，从1851年就开始募了。地也买好了，在伏尔塔瓦河边，原来是一座旧盐仓。十七年过去，那里只有一座小小的临时剧院。\n\n奠基石本来一块就够，准备从日普山运来。传说捷克人的祖先就是在那里安的家。消息一传开，哪里都想送一块。石头坐火车、坐船、坐木筏、坐马车来了：有摩拉维亚的拉德霍什季山，有维谢赫拉德和维特科夫山，有多马日利采。\n\n也有被退回去的。普日比斯拉夫是[[link:undefeated-until-the-plague-1424]]杰式卡去世的地方[[/link]]，大家嫌太伤心，没有要。他的出生地特罗茨诺夫送来的，倒收下了。\n\n日普山的石头上刻着：“捷克人在日普山安家，在白山断气，在布拉格妈妈怀里死而复生。”可惜它太硬，凿不动，而奠基石里要挖一个洞，放一只金属盒。最后当主角的，是布拉格附近采石场的一块花岗岩，什么传说也没有。[[b]]捐石头的石匠，也姓杰式卡。[[/b]]\n\n日子选在5月16日，内波穆克的圣约翰节，这一天本来就有大批人来布拉格朝圣。[[b]]而放进盒子里的，有三小块石头，来自关过胡斯的牢房。[[/b]]\n\n早上五点，队伍在荣军院门口集合，有穿民族服装的骑手，有索科尔，有大学生，还有扛着斧头的屠夫。据估计，那天来了十万到十五万人。\n\n筹备的是一批年轻政治家，跟帕拉茨基闹翻了。两边都没想离开奥地利，也都想让波希米亚拿回原来的权利，吵的是该怎么争。帕拉茨基靠贵族帮忙，不去波希米亚议会开会，以示抗议。年轻人信不过贵族，觉得应该去会上当面吵。\n\n代表全民族敲第一锤的，他们选了别人。[[b]]大学生抗议，才把帕拉茨基加了回来。[[/b]]斯美塔那代表音乐家敲，他说：“捷克人的生命，在音乐里。”\n\n当天晚上，他指挥了自己的新歌剧《达利博尔》，讲的就是[[link:too-happy-to-come-home-1496]]关在塔里的那位骑士[[/link]]。评论家嫌它太像瓦格纳，不够捷克。\n\n收集捷克童话的埃尔本，给朋友写信说：\n\n[[quote:0]]\n\n热闹过后，大家回了家，钱不够用，政治家接着吵。十年以后，剧院还没有盖好，聂鲁达写道：\n\n[[quote:1]]",
+      "de": "Die Ungarn hatten ihre Hälfte des Reiches, die Tschechen hatten nichts. Im Frühjahr 1868 beschlossen sie, von sich hören zu lassen, und legten den Grundstein zum Nationaltheater.\n\nGesammelt wurde schon seit 1851. Man hatte ein Grundstück an der Moldau gekauft, auf dem ein altes Salzhaus stand. Nach siebzehn Jahren gab es dort ein kleines provisorisches Theater.\n\nEin Stein hätte genügt. Er sollte vom Říp kommen, dem Berg, an dem sich der Sage nach die ersten Tschechen niederließen. Doch als sich das herumsprach, wollte jeder einen schicken. Die Steine kamen mit der Bahn, per Schiff, per Floß und mit Pferdewagen: vom Radhošť in Mähren, vom Vyšehrad und vom Vítkov, aus Domažlice.\n\nManche wurden abgelehnt. Přibyslav, [[link:undefeated-until-the-plague-1424]]wo Žižka gestorben war[[/link]], erschien zu traurig. Der Stein aus Trocnov, wo er geboren wurde, war willkommen.\n\nAuf dem vom Říp stand: „Am Říp nahm der Tscheche sein Heim, am Weißen Berg verschied er, in Mütterchen Prag stand er von den Toten auf.“ Leider war er zu hart zum Bearbeiten, und es musste eine Höhlung für eine Metallkassette hinein. So wurde ein Stück Granit aus einem Steinbruch bei Prag zum Hauptstein, ganz ohne Sage. [[b]]Gestiftet hatte es ein Steinmetzmeister namens Žižka.[[/b]]\n\nDie Veranstalter wählten den 16. Mai, das Fest des heiligen Johannes von Nepomuk, an dem Prag ohnehin voller Pilger war. [[b]]In die Kassette legten sie drei Steinsplitter aus dem Kerker von Jan Hus.[[/b]]\n\nUm fünf Uhr früh stellte sich vor dem Invalidenhaus der Festzug auf: Reiter in Tracht, Sokoln, Studenten, Metzger mit Beilen. Man schätzt, dass hundert- bis hundertfünfzigtausend Menschen kamen.\n\nIm Komitee saßen jüngere Politiker, die sich mit Palacký überworfen hatten. Aus Österreich austreten wollte keiner von ihnen, und beide Seiten verlangten für Böhmen die alten Rechte zurück. Gestritten wurde über den Weg dorthin. Palacký setzte auf den Adel und blieb dem böhmischen Landtag aus Protest fern. Die Jungen trauten dem Adel nicht und wollten hingehen und streiten.\n\nFür den ersten Hammerschlag, im Namen der Nation, hatten sie einen anderen ausgesucht. [[b]]Die Studenten protestierten, bis Palacký wieder ins Programm kam.[[/b]] Smetana schlug für die Musiker und sagte: „In der Musik liegt das Leben der Tschechen.“\n\nAm Abend dirigierte er seine neue Oper Dalibor, [[link:too-happy-to-come-home-1496]]über den Ritter im Turm[[/link]]. Den Kritikern klang sie zu sehr nach Wagner und zu wenig tschechisch.\n\nErben, der Sammler der tschechischen Märchen, schrieb einem Freund:\n\n[[quote:0]]\n\nDann gingen alle nach Hause, das Geld wurde knapp, und die Politiker stritten weiter. Zehn Jahre später war das Theater noch immer nicht fertig, und Jan Neruda schrieb:\n\n[[quote:1]]"
+    }
+  },
+  // Sources: thesis on the protests of 1868, Charles University (dspace.cuni.cz 109442), ch. 3.4.2, after Národní listy 165-175/1868: the opening on 21 June (Wikipedia's 13 May is wrong), pupils threatened with expulsion, Sokol to Kolín, the cooperative Oul to the woods, Žofín, the flag of professor Kick, 500 students, White Mountain, Strahov Gate, Beust and the bouquet, Milan (after Urban, reported speech); thesis of the University of West Bohemia after Pernes (the Emperor's Czech answer, his words to rector Kostelecký); V. Řezníček, Velký Čech XXVI (Národní pokrok, Beust's failure); thesis dspace.cuni.cz 62128 (Pankrác, 20,000). His hitting the ground with a sabre is found only in a blog and is left out. English Wikipedia: the design was first meant for London's Albert Bridge.
+  {
+    "slug": "the-emperor-nobody-noticed-1868",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The Emperor came to open the bridge that bore his name. All of Prague had other plans.",
+      "cz": "Císař přijel otevřít most, který nesl jeho jméno. Celá Praha měla zrovna jiný program.",
+      "zh": "皇帝来给以自己命名的桥揭幕，全布拉格的人都说那天有事。",
+      "de": "Der Kaiser kam, um die Brücke zu eröffnen, die seinen Namen trug. Ganz Prag hatte schon etwas vor."
+    },
+    "imageCaptions": [
+      {
+        "en": "The Franz Joseph Bridge, 21 June 1868. The Emperor has his speech ready. Listening are the mayor, a priest, two officers and a few schoolboys who had to come. Everyone else is off to the country with a picnic basket, a barrel and a rolled-up club flag.",
+        "cz": "Most Františka Josefa 21. června 1868. Císař má připravenou řeč. Poslouchají purkmistr, kněz, dva důstojníci a pár školáků, kteří přijít museli. Všichni ostatní míří za město s košíkem, soudkem a svinutým spolkovým praporem.",
+        "zh": "1868年6月21日，弗朗茨·约瑟夫桥边。皇帝拿好了讲稿，听众只有市长、神父、两名军官和几个不得不来的学生。其他人提着篮子，拉着酒桶，扛着卷起来的会旗，高高兴兴地出城去了。",
+        "de": "An der Franz-Joseph-Brücke, 21. Juni 1868. Der Kaiser hält seine Rede bereit. Es hören zu: der Bürgermeister, ein Priester, zwei Offiziere und ein paar Schüler, die kommen mussten. Alle anderen ziehen mit Picknickkorb, Fass und eingerollter Vereinsfahne ins Grüne."
+      }
+    ],
+    "images": [
+      "/history/the-emperor-nobody-noticed-1868.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "We have cooled off; after these experiences it is our duty to keep silent.",
+          "cz": "Jsme ochlazeni; po těchto zkušenostech jest povinností naší — mlčet.",
+          "zh": "我们的心已经凉了。有过这些经历以后，我们的责任就是：不出声。",
+          "de": "Wir sind abgekühlt; nach diesen Erfahrungen ist es unsere Pflicht zu schweigen."
+        },
+        "attribution": {
+          "en": "Národní pokrok, Palacký's newspaper, June 1868",
+          "cz": "Národní pokrok, Palackého list, červen 1868",
+          "zh": "帕拉茨基一派的《民族进步报》，1868年6月",
+          "de": "Národní pokrok, Palackýs Blatt, Juni 1868"
+        }
+      },
+      {
+        "text": {
+          "en": "The feelings of faithful devotion which you, dear Mayor, have just expressed to me in the name of the citizens touch my heart most agreeably. Prague has always been dear to me, and still is.",
+          "cz": "City věrné oddanosti, jež, milý starosto, ve jménu občanstva mně nyní právě jste projevil, libě dotýkají se srdce mého. Praha vždy milá mně byla i jest.",
+          "zh": "亲爱的市长，你刚才代表市民向我表达的忠诚之情，让我心里十分愉快。布拉格对我来说一向亲爱，现在也是。",
+          "de": "Die Gefühle treuer Ergebenheit, die Sie, lieber Bürgermeister, mir soeben im Namen der Bürgerschaft ausgedrückt haben, berühren mein Herz auf das Angenehmste. Prag war mir immer lieb und ist es noch."
+        },
+        "attribution": {
+          "en": "Emperor Franz Joseph, at the opening of the bridge, 21 June 1868",
+          "cz": "Císař František Josef při otevření mostu, 21. června 1868",
+          "zh": "皇帝弗朗茨·约瑟夫，在桥头，1868年6月21日",
+          "de": "Kaiser Franz Joseph bei der Eröffnung der Brücke, 21. Juni 1868"
+        }
+      },
+      {
+        "text": {
+          "en": "The university here is bringing up ignoramuses and rebels. It is a downright scandal!",
+          "cz": "Univerzita zdejší vychovává nevědomce a lidi odbojné, to je pravý skandál!",
+          "zh": "这里的大学，教出来的都是无知的人和造反的人，真是丑闻！",
+          "de": "Die hiesige Universität zieht Ignoranten und Aufrührer heran, das ist ein wahrer Skandal!"
+        },
+        "attribution": {
+          "en": "Emperor Franz Joseph to the rector of Prague University, the same day",
+          "cz": "Císař František Josef rektorovi pražské univerzity, týž den",
+          "zh": "皇帝弗朗茨·约瑟夫，对布拉格大学校长说，同一天",
+          "de": "Kaiser Franz Joseph zum Rektor der Prager Universität, am selben Tag"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "London",
+          "description": {
+            "en": "The bridge's twin still stands: a short history of the Albert Bridge in London (Curious Tales and Tours, YouTube)",
+            "cz": "Dvojče tohoto mostu dodnes stojí: krátká historie londýnského Albert Bridge (Curious Tales and Tours, YouTube, anglicky)",
+            "zh": "这座桥的“双胞胎”今天还在：伦敦阿尔伯特桥小史（Curious Tales and Tours，YouTube，英语）",
+            "de": "Der Zwilling dieser Brücke steht noch: kurze Geschichte der Londoner Albert Bridge (Curious Tales and Tours, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=P86zfNmbNxA"
+        },
+        {
+          "label": "1830–1916",
+          "description": {
+            "en": "Franz Joseph: The Last Great Emperor (Biographics, YouTube)",
+            "cz": "František Josef: poslední velký císař (Biographics, YouTube, anglicky)",
+            "zh": "弗朗茨·约瑟夫：最后一位伟大的皇帝（Biographics，YouTube，英语）",
+            "de": "Franz Joseph: Der letzte große Kaiser (Biographics, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=EtJ2sbVkZGI"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "stefanikuv-most",
+        "relation": {
+          "en": "The Franz Joseph Bridge stood on this spot.",
+          "cz": "Na tomto místě stál most Františka Josefa.",
+          "zh": "弗朗茨·约瑟夫桥当年就在这个位置。",
+          "de": "An dieser Stelle stand die Franz-Joseph-Brücke."
+        }
+      },
+      {
+        "slug": "revolucni",
+        "relation": {
+          "en": "The Empress's street, now Revolution Street.",
+          "cz": "Císařovnina ulice, dnes Revoluční.",
+          "zh": "当年是皇后大街，今天叫革命大街。",
+          "de": "Einst die Straße der Kaiserin, heute Revolutionsstraße."
+        }
+      },
+      {
+        "slug": "27-krizu-staromestske-namesti",
+        "relation": {
+          "en": "Five hundred students cheered the executed men here.",
+          "cz": "Pět set studentů tu provolalo slávu popraveným.",
+          "zh": "五百个大学生来这里，向被处决的人欢呼致敬。",
+          "de": "Fünfhundert Studenten ließen hier die Hingerichteten hochleben."
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The students' meeting here was banned the day before.",
+          "cz": "Studentskou schůzi tu den předem zakázali.",
+          "zh": "大学生要在这里开会，前一天被禁了。",
+          "de": "Die Studentenversammlung hier wurde am Vortag verboten."
+        }
+      },
+      {
+        "slug": "narodni-trida",
+        "relation": {
+          "en": "The professor's German flag was torn down on this street.",
+          "cz": "Na této třídě strhli profesorovi německý prapor.",
+          "zh": "教授家的德意志旗，就是在这条街上被扯下来的。",
+          "de": "In dieser Straße wurde die deutsche Fahne des Professors heruntergerissen."
+        }
+      },
+      {
+        "slug": "mohyla-bile-hory",
+        "relation": {
+          "en": "Students and workers brought wreaths to the White Mountain.",
+          "cz": "Studenti a dělníci přinesli na Bílou horu věnce.",
+          "zh": "大学生和工人带着花圈上了白山。",
+          "de": "Studenten und Arbeiter brachten Kränze zum Weißen Berg."
+        }
+      },
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "The Emperor stayed here and received the rector.",
+          "cz": "Tady císař bydlel a přijal rektora.",
+          "zh": "皇帝住在这里，也在这里训了大学校长。",
+          "de": "Hier wohnte der Kaiser und empfing den Rektor."
+        }
+      }
+    ],
+    "startYear": 1868.47,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Joseph_Bridge",
+    "title": {
+      "en": "The Emperor Came, and Nobody Noticed",
+      "cz": "Přijel císař a nikdo si ho nevšiml",
+      "zh": "皇帝来了，没人搭理",
+      "de": "Der Kaiser kam, und keiner sah hin"
+    },
+    "year": {
+      "en": "21 June 1868",
+      "cz": "21. června 1868",
+      "zh": "1868年6月21日",
+      "de": "21. Juni 1868"
+    },
+    "summary": {
+      "en": "The Emperor had thought of coming to Prague when [[link:everyone-brings-a-stone-1868]]the foundation stone of the National Theatre[[/link]] was laid. He was talked out of it: the day would be far too Czech. So he chose something harmless instead, the opening of Prague's third bridge. It was called the Franz Joseph Bridge. The street leading to it was Elisabeth Street, after his wife, the Empress better known as Sisi.\n\nThe date was 21 June. On that day in 1621, [[link:twenty-seven-1621]]twenty-seven men had been executed[[/link]] on the Old Town Square. Apparently nobody had looked it up.\n\nTwo years before, [[link:the-prussians-are-back-1866]]just after the war[[/link]], crowds had cheered him in the streets and 3,000 torches were carried in his honour.\n\nThe two years since had been one disappointment after another. The war damage was never paid for in full, and now new taxes were on the way. The Hungarians had got a state of their own, the Czechs nothing. Their petitions to the Emperor were turned down by his ministers before they ever reached him. More than fifty court cases were running against Czech newspapers, and rallies were being banned.\n\nSo when the Emperor announced another visit, one Czech paper wrote:\n\n[[quote:0]]\n\nThe clubs were suddenly all busy. The gymnasts of the [[link:call-me-brother-1862]]Prague Sokol[[/link]] had to go to Kolín, where their fellow club was getting a new flag. The workers' cooperative was spending half the day in the woods. [[b]]Secondary-school pupils were ordered to turn up and welcome him, or be expelled.[[/b]]\n\nThe mayor thanked him for coming. The Emperor replied in Czech, from a text prepared beforehand:\n\n[[quote:1]]\n\nThe students had wanted to meet on Žofín Island, but that was banned. So they marched through the city, saw a black, red and gold German flag hanging from a professor's window, and tore it down. Then five hundred of them went to the Old Town Square and cheered the twenty-seven.\n\nIn the afternoon they went out to the White Mountain with wreaths. Gendarmes were waiting for them at the Strahov Gate on the way back. [[b]]They came home through the other gates.[[/b]]\n\nThe Emperor sent for the rector:\n\n[[quote:2]]\n\nChancellor Beust, who had arranged [[link:a-dual-monarchy-minus-the-czechs-1867]]the deal with the Hungarians[[/link]], hurried over from Vienna to talk to Palacký and Rieger. They got nowhere. On the way a flower seller took his carriage for the Emperor's and threw in a bouquet. [[b]]It hit him in the face.[[/b]]\n\nThe Emperor left on the 23rd. He is said to have complained that he had not been received like this even in Milan, and Milan had spent years trying to get rid of him.\n\nAll that summer the Czechs gathered on famous hills, thousands at a time, to demand their rights. By October [[link:a-meeting-on-the-mountain-1868]]there was a state of emergency in Prague[[/link]].\n\nAs for the bridge, people in Prague did not bother with the Emperor there either. They called it Elisabeth's Bridge, after his wife. Later it was renamed again and again. Today a new one stands in its place, called after Štefánik, one of the founders of Czechoslovakia. [[b]]The Empress's street is now called Revolution Street.[[/b]]",
+      "cz": "Císař původně uvažoval, že do Prahy přijede, až se bude pokládat [[link:everyone-brings-a-stone-1868]]základní kámen Národního divadla[[/link]]. Rozmluvili mu to, ten den prý bude příliš český. Vybral si tedy něco nevinného, otevření třetího pražského mostu. Jmenoval se most Františka Josefa. Vedla k němu Eliščina třída, pojmenovaná po jeho ženě, císařovně Alžbětě, kterou všichni znají jako Sissi.\n\nBylo to 21. června. Toho dne roku 1621 [[link:twenty-seven-1621]]popravili dvacet sedm mužů[[/link]] na Staroměstském náměstí. Nejspíš se nikdo nepodíval do kalendáře.\n\nPřed dvěma lety, [[link:the-prussians-are-back-1866]]hned po válce[[/link]], mu davy v ulicích provolávaly slávu a na jeho počest neslo průvodem tři tisíce lidí pochodně.\n\nOd té doby přicházelo jedno zklamání za druhým. Válečné škody nikdo nezaplatil v plné výši, a už se chystaly nové daně. Maďaři dostali vlastní stát, Češi nic. Jejich prosby císaři zamítli ministři dřív, než se k němu vůbec dostaly. Proti českým novinám běželo přes padesát procesů a tábory lidu úřady zakazovaly.\n\nKdyž tedy císař ohlásil další návštěvu, jedny české noviny napsaly:\n\n[[quote:0]]\n\nSpolky měly najednou všechny něco na práci. Cvičenci z [[link:call-me-brother-1862]]pražského Sokola[[/link]] museli do Kolína, kde tamní bratrský spolek dostával nový prapor. Dělnické družstvo trávilo půl dne v lese. [[b]]Středoškoláci dostali příkaz přijít císaře vítat, jinak je vyloučí.[[/b]]\n\nPurkmistr poděkoval, že přijel. Císař odpověděl česky, podle předem připraveného textu:\n\n[[quote:1]]\n\nStudenti se chtěli sejít na Žofíně, jenže to jim zakázali. Vydali se tedy do města, uviděli v okně jednoho profesora černo-červeno-zlatý německý prapor a strhli ho. Pak jich pět set došlo na Staroměstské náměstí a provolalo slávu dvaceti sedmi popraveným.\n\nOdpoledne šli s věnci na Bílou horu. Cestou zpátky na ně u Strahovské brány čekali četníci. [[b]]Vrátili se jinými branami.[[/b]]\n\nCísař si dal zavolat rektora:\n\n[[quote:2]]\n\nZ Vídně přispěchal kancléř Beust, který vyjednal [[link:a-dual-monarchy-minus-the-czechs-1867]]dohodu s Maďary[[/link]], aby si promluvil s Palackým a Riegrem. Nikam to nevedlo. Cestou si jedna květinářka spletla jeho kočár s císařovým a hodila dovnitř kytici. [[b]]Trefila ho do obličeje.[[/b]]\n\nCísař odjel 23. června. Prý si stěžoval, že takhle ho nepřijali ani v Miláně, a Milán se ho snažil zbavit celá léta.\n\nCelé to léto se Češi po tisících scházeli na slavných horách a žádali svá práva. V říjnu už byl [[link:a-meeting-on-the-mountain-1868]]v Praze výjimečný stav[[/link]].\n\nAni u mostu si Pražané s císařem hlavu nelámali. Říkali mu Eliščin, po císařovně. Později se přejmenovával znovu a znovu. Dnes na jeho místě stojí nový a jmenuje se po Štefánikovi, jednom ze zakladatelů Československa. [[b]]Císařovnina ulice je dnes Revoluční.[[/b]]",
+      "zh": "[[link:everyone-brings-a-stone-1868]]国家剧院奠基[[/link]]的时候，皇帝本来想来。有人劝他别去，那一天会太“捷克”。他就挑了一件不惹事的：给布拉格的第三座桥揭幕。桥叫弗朗茨·约瑟夫桥，通向桥头的那条街叫伊丽莎白大街，用的是皇后的名字，她就是大家熟悉的茜茜公主。\n\n日子定在6月21日。1621年的这一天，[[link:twenty-seven-1621]]二十七个人[[/link]]在老城广场被处决。看来谁也没有翻过日历。\n\n两年前，[[link:the-prussians-are-back-1866]]刚打完仗[[/link]]，皇帝来布拉格，满街的人向他欢呼，晚上还有三千支火把的游行。\n\n可是这两年里，捷克人一次又一次地失望。战争的损失没有赔够，新的税又要来了。匈牙利人有了自己的国家，捷克人什么也没得到。他们向皇帝请愿，信还没送到皇帝手里，就被大臣们驳回了。捷克报纸正吃着五十多场官司，集会也常常被禁。\n\n所以，听说皇帝又要来，一家捷克报纸写道：\n\n[[quote:0]]\n\n各个协会忽然都有事。布拉格的[[link:call-me-brother-1862]]索科尔体操协会[[/link]]得去科林，那边的兄弟协会要接一面新会旗。工人合作社要去树林里玩半天。[[b]]中学生接到命令，必须去欢迎皇帝，不去就开除。[[/b]]\n\n市长感谢皇帝光临。皇帝照着事先备好的稿子，用捷克语回答：\n\n[[quote:1]]\n\n大学生本来要在若菲因岛上开会，被禁了，就上街游行。他们看见一位教授家的窗口挂着黑红金的德意志旗，把它扯了下来。然后五百个人走到老城广场，为那二十七个人欢呼。\n\n下午，他们带着花圈去了白山。回来的时候，宪兵在斯特拉霍夫门等着他们。[[b]]他们从别的城门进了城。[[/b]]\n\n皇帝把大学校长叫来，说：\n\n[[quote:2]]\n\n宰相博伊斯特从维也纳赶来，找帕拉茨基和里格尔谈。[[link:a-dual-monarchy-minus-the-czechs-1867]]跟匈牙利人的那笔交易[[/link]]，就是他谈成的，这一次却什么也没谈成。路上，一个卖花的女人把他的马车当成了皇帝的，扔进去一束花。[[b]]花砸在了他脸上。[[/b]]\n\n23日，皇帝走了。据说他抱怨，就连在米兰，也没有人这样对他。而米兰人盼着他走，盼了好多年。\n\n整个夏天，捷克人成千上万地聚到有名的山上，要自己的权利。到了10月，[[link:a-meeting-on-the-mountain-1868]]布拉格进入紧急状态[[/link]]。\n\n至于那座桥，布拉格人也没搭理皇帝，平时就叫它伊丽莎白桥，用的还是皇后的名字。后来它又一次又一次地改名。今天立在原地的是一座新桥，叫斯特凡尼克桥，纪念捷克斯洛伐克的一位创建者。[[b]]而皇后的那条街，现在叫革命大街。[[/b]]",
+      "de": "Eigentlich hatte der Kaiser nach Prag kommen wollen, wenn [[link:everyone-brings-a-stone-1868]]der Grundstein des Nationaltheaters[[/link]] gelegt würde. Man redete es ihm aus, der Tag werde viel zu tschechisch. Also wählte er etwas Harmloses, die Eröffnung der dritten Prager Brücke. Sie hieß Franz-Joseph-Brücke. Die Straße dorthin war die Elisabethstraße, benannt nach seiner Frau, der Kaiserin, die alle als Sisi kennen.\n\nEs war der 21. Juni. An diesem Tag wurden 1621 [[link:twenty-seven-1621]]siebenundzwanzig Männer hingerichtet[[/link]], auf dem Altstädter Ring. Offenbar hatte niemand in den Kalender gesehen.\n\nZwei Jahre zuvor, [[link:the-prussians-are-back-1866]]gleich nach dem Krieg[[/link]], hatten ihm die Menschen auf den Straßen zugejubelt, und dreitausend Fackeln wurden ihm zu Ehren durch die Stadt getragen.\n\nSeitdem war eine Enttäuschung auf die andere gefolgt. Die Kriegsschäden wurden nie voll ersetzt, und schon standen neue Steuern bevor. Die Ungarn hatten einen eigenen Staat bekommen, die Tschechen nichts. Ihre Bittschriften an den Kaiser lehnten die Minister ab, bevor sie ihn überhaupt erreichten. Gegen tschechische Zeitungen liefen mehr als fünfzig Prozesse, und Versammlungen wurden verboten.\n\nAls der Kaiser nun wieder seinen Besuch ankündigte, schrieb eine tschechische Zeitung:\n\n[[quote:0]]\n\nDie Vereine hatten plötzlich alle etwas vor. Die Turner vom [[link:call-me-brother-1862]]Prager Sokol[[/link]] mussten nach Kolín, wo der dortige Bruderverein eine neue Fahne bekam. Die Arbeitergenossenschaft verbrachte den halben Tag im Wald. [[b]]Die Mittelschüler erhielten den Befehl, den Kaiser zu begrüßen, sonst würden sie von der Schule verwiesen.[[/b]]\n\nDer Bürgermeister dankte für den Besuch. Der Kaiser antwortete auf Tschechisch, nach einem vorbereiteten Text:\n\n[[quote:1]]\n\nDie Studenten hatten sich auf der Sophieninsel treffen wollen, doch das wurde verboten. Also zogen sie durch die Stadt, sahen am Fenster eines Professors eine schwarz-rot-goldene deutsche Fahne und rissen sie herunter. Dann gingen fünfhundert von ihnen zum Altstädter Ring und ließen die Siebenundzwanzig hochleben.\n\nAm Nachmittag zogen sie mit Kränzen zum Weißen Berg. Auf dem Rückweg warteten am Strahover Tor Gendarmen auf sie. [[b]]Sie kamen durch die anderen Tore nach Hause.[[/b]]\n\nDer Kaiser ließ den Rektor kommen:\n\n[[quote:2]]\n\nAus Wien eilte Kanzler Beust herbei, der [[link:a-dual-monarchy-minus-the-czechs-1867]]den Handel mit den Ungarn[[/link]] ausgemacht hatte, um mit Palacký und Rieger zu reden. Es kam nichts dabei heraus. Unterwegs hielt eine Blumenfrau seinen Wagen für den des Kaisers und warf einen Strauß hinein. [[b]]Er traf ihn mitten ins Gesicht.[[/b]]\n\nAm 23. reiste der Kaiser ab. Er soll geklagt haben, so habe man ihn nicht einmal in Mailand empfangen, und Mailand hatte jahrelang versucht, ihn loszuwerden.\n\nDen ganzen Sommer über versammelten sich die Tschechen zu Tausenden auf berühmten Bergen und verlangten ihre Rechte. Im Oktober [[link:a-meeting-on-the-mountain-1868]]herrschte in Prag der Ausnahmezustand[[/link]].\n\nAuch bei der Brücke kümmerten sich die Prager nicht um den Kaiser. Sie nannten sie Elisabethbrücke, nach seiner Frau. Später wurde sie wieder und wieder umbenannt. Heute steht dort eine neue, benannt nach Štefánik, einem der Gründer der Tschechoslowakei. [[b]]Die Straße der Kaiserin heißt jetzt Revolutionsstraße.[[/b]]"
+    }
+  },
+  // Sources: L. Kubíček's two theses, Charles University (dspace.cuni.cz 109442: ch. 4.3 Říp, the atlas, Sabina, Goll, ch. 4.7 state of emergency, Koller's proclamation after Národní noviny 13 Oct 1868, the boys at Bohdalec; 62128: ch. 5.3 Pankrác, 5.3.3, the lifting on 28 Apr 1869, the application of 1 May, ch. 6.1 Letná with the speeches of Sabina and Grégr after Národní listy 17 May 1869); Czech Wikipedia, Táborové hnutí (143 rallies); English Wikipedia, Karel Sabina. The pro-government press also reported an attack on a Jewish man at Pankrác, which the thesis holds unproven; left out.
+  {
+    "slug": "a-meeting-on-the-mountain-1868",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Twenty thousand people came to the first one, below Mount Říp. In Prague the cavalry came too.",
+      "cz": "Na první přišlo pod Říp dvacet tisíc lidí. V Praze dorazila i jízda.",
+      "zh": "第一场在日普山，来了两万人。到了布拉格，骑兵也来了。",
+      "de": "Zur ersten kamen zwanzigtausend Menschen an den Fuß des Říp. In Prag kam auch die Kavallerie."
+    },
+    "imageCaptions": [
+      {
+        "en": "Pankrác, outside the walls of Prague, 4 October 1868. An old worker is speaking of his loyalty to the Emperor, and whole families are listening on the grass. A police officer has a question. Behind him the hussars are lined up, and one of the horses has found some bread.",
+        "cz": "Pankrác za pražskými hradbami, 4. října 1868. Starý dělník mluví o své oddanosti císaři a na trávě ho poslouchají celé rodiny. Policejní důstojník má dotaz. Za ním stojí v řadě husaři a jeden z koní si našel chleba.",
+        "zh": "1868年10月4日，布拉格城外的潘克拉茨。一位老工人正说到自己对皇帝的忠心，一家一家的人坐在草地上听。警官举起手，有个问题想问。他身后，骑兵已经排好了队，有匹马找到了一块面包。",
+        "de": "Pankrác vor den Mauern Prags, 4. Oktober 1868. Ein alter Arbeiter spricht von seiner Treue zum Kaiser, und ganze Familien hören ihm im Gras zu. Ein Polizeioffizier hat eine Frage. Hinter ihm stehen die Husaren in einer Reihe, und eines der Pferde hat Brot gefunden."
+      }
+    ],
+    "images": [
+      "/history/a-meeting-on-the-mountain-1868.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Nor shall I hesitate to put a stop to any violent breach of public peace and order, should it be necessary, with the full force of arms.",
+          "cz": "Nebudu též váhati, abych násilnému rušení veřejného pokoje a pořádku, bude-li toho třeba, plnou mocí zbraní přítrž učinil.",
+          "zh": "如有必要，我将毫不犹豫地动用全部武力，制止一切扰乱公共安宁和秩序的暴力行为。",
+          "de": "Auch werde ich nicht zögern, jeder gewaltsamen Störung der öffentlichen Ruhe und Ordnung, falls nötig, mit voller Waffengewalt ein Ende zu machen."
+        },
+        "attribution": {
+          "en": "Alexander Koller, the new governor of Bohemia, October 1868",
+          "cz": "Alexandr Koller, nový český místodržitel, říjen 1868",
+          "zh": "亚历山大·科勒，新任波希米亚总督，1868年10月",
+          "de": "Alexander Koller, der neue Statthalter von Böhmen, Oktober 1868"
+        }
+      },
+      {
+        "text": {
+          "en": "Every nation has a sacred, natural right to demand that nothing be done about it without it.",
+          "cz": "Každý národ má svaté přirozené právo žádat, aby se nic nedělo o něm, bez něho.",
+          "zh": "每个民族都有一项神圣的、天生的权利：关于它的事，不能不问它就决定。",
+          "de": "Jedes Volk hat das heilige, natürliche Recht zu verlangen, dass nichts über es geschehe ohne es."
+        },
+        "attribution": {
+          "en": "Eduard Grégr, at the rally on Letná, 16 May 1869",
+          "cz": "Eduard Grégr na táboru lidu na Letné, 16. května 1869",
+          "zh": "爱德华·格雷格尔，在莱特纳的集会上，1869年5月16日",
+          "de": "Eduard Grégr auf der Versammlung auf der Letná, 16. Mai 1869"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Ireland",
+          "description": {
+            "en": "Where the “meetings” came from: Daniel O'Connell and the Fight for Repeal (Ger Kelly, YouTube)",
+            "cz": "Odkud se vzaly „meetingy“: Daniel O'Connell a boj za Repeal (Ger Kelly, YouTube, anglicky)",
+            "zh": "“meeting”是从哪儿来的：丹尼尔·奥康奈尔与爱尔兰的“废除”运动（Ger Kelly，YouTube，英语）",
+            "de": "Woher die „Meetings“ kamen: Daniel O'Connell und der Kampf um Repeal (Ger Kelly, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=ODRWbzkMdLs"
+        },
+        {
+          "label": "Karel Sabina",
+          "description": {
+            "en": "The writer who spoke at Říp and on Letná (Wikipedia)",
+            "cz": "Spisovatel, který řečnil pod Řípem i na Letné (Wikipedie, anglicky)",
+            "zh": "在日普山和莱特纳都上台演讲的作家（维基百科，英语）",
+            "de": "Der Schriftsteller, der am Říp und auf der Letná sprach (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Karel_Sabina"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pankrac",
+        "relation": {
+          "en": "Soldiers broke up a rally of 20,000 people here.",
+          "cz": "Tady vojáci rozehnali tábor dvaceti tisíc lidí.",
+          "zh": "两万人在这里集会，被军队驱散。",
+          "de": "Hier lösten Soldaten eine Versammlung von 20 000 Menschen auf."
+        }
+      },
+      {
+        "slug": "rotunda-svateho-jiri-rip",
+        "relation": {
+          "en": "The first rally was held below this mountain.",
+          "cz": "První tábor lidu se konal pod touto horou.",
+          "zh": "第一场集会，就在这座山的脚下。",
+          "de": "Die erste Versammlung fand am Fuß dieses Berges statt."
+        }
+      },
+      {
+        "slug": "tabor",
+        "relation": {
+          "en": "The Hussite town whose name the rallies took.",
+          "cz": "Husitské město, jehož jméno shromáždění převzala.",
+          "zh": "胡斯派建的城，集会借用了它的名字。",
+          "de": "Die Hussitenstadt, deren Namen die Versammlungen übernahmen."
+        }
+      },
+      {
+        "slug": "vysehrad",
+        "relation": {
+          "en": "The crowd walked to Pankrác through its gate.",
+          "cz": "Lidé šli na Pankrác jeho branou.",
+          "zh": "人群穿过这里的城门，走去潘克拉茨。",
+          "de": "Durch sein Tor zog die Menge nach Pankrác."
+        }
+      },
+      {
+        "slug": "slovansky-dum",
+        "relation": {
+          "en": "Then the German Casino. Its windows were smashed.",
+          "cz": "Tehdy Německé kasino. Vytloukli mu okna.",
+          "zh": "当年的德意志俱乐部，窗户被砸了。",
+          "de": "Damals das Deutsche Casino. Ihm wurden die Fenster eingeworfen."
+        }
+      },
+      {
+        "slug": "kostel-sv-ignace",
+        "relation": {
+          "en": "The Jesuits' church lost its windows the same evening.",
+          "cz": "Jezuitský kostel přišel o okna téhož večera.",
+          "zh": "耶稣会的教堂，当晚也丢了玻璃。",
+          "de": "Die Jesuitenkirche verlor am selben Abend ihre Scheiben."
+        }
+      },
+      {
+        "slug": "novomestska-radnice",
+        "relation": {
+          "en": "Convicted newspaper editors served their time here.",
+          "cz": "Odsouzení redaktoři si tu odpykávali tresty.",
+          "zh": "被判刑的报纸编辑，就关在这里。",
+          "de": "Verurteilte Redakteure saßen hier ihre Strafe ab."
+        }
+      },
+      {
+        "slug": "letna",
+        "relation": {
+          "en": "In May 1869 at least 30,000 people met here, with permission.",
+          "cz": "V květnu 1869 se tu sešlo nejméně 30 000 lidí, s povolením.",
+          "zh": "1869年5月，至少三万人在这里集会，这次有许可。",
+          "de": "Im Mai 1869 trafen sich hier mindestens 30 000 Menschen, mit Genehmigung."
+        }
+      }
+    ],
+    "startYear": 1868.76,
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/T%C3%A1borov%C3%A9_hnut%C3%AD",
+    "title": {
+      "en": "A Meeting on the Mountain",
+      "cz": "Schůze pod širým nebem",
+      "zh": "在山上开会",
+      "de": "Sitzung auf dem Berg"
+    },
+    "year": {
+      "en": "4 October 1868",
+      "cz": "4. října 1868",
+      "zh": "1868年10月4日",
+      "de": "4. Oktober 1868"
+    },
+    "summary": {
+      "en": "On 10 May 1868, twenty thousand people gathered below Mount Říp. They had come to see off [[link:everyone-brings-a-stone-1868]]a foundation stone for the National Theatre[[/link]], but first there was a meeting. One farmer after another climbed onto the platform. They wanted no new taxes, a parliament of their own, votes for everybody and a king who would come to Prague and be crowned.\n\nThey had learned this from the Irish, who had been holding huge rallies against London, and they borrowed the English word as well: “meeting”. [[link:bread-and-a-constitution-1848]]Young people in Prague had looked to Ireland once before[[/link]], in 1848. But a historian of 22, Jaroslav Goll, thought Czech had a better word. Four and a half centuries earlier [[link:the-rise-of-tabor-1419]]the Hussites had gathered on a hill[[/link]] and called it Tábor. So the meetings became tábory.\n\nSince the empire had been cut in two, the Czechs lived in the half known as Cisleithania, “the lands on this side of the river Leitha”. One speaker at Říp said he had looked for this country and could not find it in any atlas. The crowd jeered. The official on duty threatened to close the meeting.\n\nThe last speaker was the writer Karel Sabina. He had written the libretto of Smetana's Bartered Bride, and he had spent eight years in prison after 1848. The nation, he said, must know what its enemies were planning.\n\nMore than 140 such rallies were held in four years. When the authorities refused permission, people came anyway.\n\nOn Sunday 4 October it was Prague's turn. Twenty thousand people, many of them workers, some with the whole family, walked out through the gate of Vyšehrad to the heights of Pankrác. They sang, burned a newspaper that sided with the government and shouted: “Long live harmony between Czechs and Germans!” An old worker spoke of his loyalty to the Emperor and hoped to see him crowned. [[b]]It happened to be the Emperor's name day.[[/b]]\n\nAt four o'clock the hussars and the infantry arrived. Nobody had applied for permission, a police officer explained, so would they please go home. They stayed. Some threw stones. Others shouted “Hradec Králové!” at the soldiers, the name of the place where [[link:the-prussians-are-back-1866]]the Prussians had beaten the Austrian army[[/link]] two years before. The soldiers fired into the air. A boy was hurt. It took three hours to clear the hill.\n\nSome of the crowd went on into the city and smashed the windows of the German Casino, the German theatre and the Jesuit church. [[b]]On 11 October a state of emergency was declared in Prague.[[/b]] The new governor was a general, and he introduced himself with a proclamation:\n\n[[quote:0]]\n\nEditors went to prison in the New Town Hall. The two big Czech newspapers were stopped on the 20th. [[b]]Before two weeks were out, both were back under new names.[[/b]]\n\nOn the 18th there was talk of another rally outside the city. Soldiers were posted everywhere. Only a few boys turned up, and they ran as soon as they saw a uniform.\n\nThe state of emergency ended on 28 April 1869. Three days later the police received a letter: some people would like to hold a rally on Letná. This time they had applied for permission, and they got it.\n\nOn 16 May at least thirty thousand came. [[link:call-me-brother-1862]]Miroslav Tyrš of the Sokol[[/link]] was in the chair. Karel Sabina spoke again and quoted Jan Hus: live for the truth, die for the truth. The last speaker was the politician Eduard Grégr:\n\n[[quote:1]]\n\nA hundred and twenty years later, in November 1989, hundreds of thousands of people stood on Letná again and demanded freedom.",
+      "cz": "10. května 1868 se pod Řípem sešlo dvacet tisíc lidí. Přišli vyprovodit [[link:everyone-brings-a-stone-1868]]základní kámen Národního divadla[[/link]], ale nejdřív se schůzovalo. Na tribunu lezl jeden sedlák za druhým. Nechtěli nové daně, chtěli vlastní sněm, hlasovací právo pro všechny a krále, který se přijede do Prahy dát korunovat.\n\nNaučili se to od Irů, kteří pořádali obrovská shromáždění proti Londýnu, a půjčili si i anglické slovo „meeting“. [[link:bread-and-a-constitution-1848]]Mladí Pražané se v Irsku zhlédli už jednou[[/link]], v roce 1848. Dvaadvacetiletý historik Jaroslav Goll ale usoudil, že čeština má lepší slovo. Před čtyřmi a půl stoletími se [[link:the-rise-of-tabor-1419]]na jedné hoře scházeli husité[[/link]] a říkali jí Tábor. A tak se z meetingů staly tábory lidu.\n\nOd rozdělení říše žili Češi v polovině, které se říkalo Cislajtánie, tedy „země na této straně řeky Litavy“. Jeden z řečníků pod Řípem prohlásil, že takovou zemi hledal, ale v žádném atlase ji nenašel. Dav se posmíval. Přítomný úředník pohrozil, že shromáždění ukončí.\n\nPoslední mluvil spisovatel Karel Sabina. Napsal Smetanovi libreto k Prodané nevěstě a po roce 1848 seděl osm let ve vězení. Národ prý musí vědět, čeho chtějí dosáhnout jeho nepřátelé.\n\nZa čtyři roky se takových táborů konalo přes sto čtyřicet. Když je úřady nepovolily, lidé přišli stejně.\n\nV neděli 4. října přišla řada na Prahu. Dvacet tisíc lidí, mezi nimi mnoho dělníků a někteří s celou rodinou, vyšlo vyšehradskou branou na pankrácké výšiny. Zpívali, spálili výtisk provládních novin a volali: „Ať žije svornost mezi Čechy a Němci!“ Starý dělník mluvil o své oddanosti císaři a přál si dočkat se jeho korunovace. [[b]]Císař měl shodou okolností zrovna svátek.[[/b]]\n\nVe čtyři hodiny přijeli husaři a s nimi pěchota. Policejní důstojník vysvětlil, že o povolení nikdo nepožádal, a tak ať se laskavě rozejdou. Zůstali. Někdo házel kamením. Jiní na vojáky křičeli „Hradec Králové!“, jméno místa, kde před dvěma lety [[link:the-prussians-are-back-1866]]Prusové porazili rakouskou armádu[[/link]]. Vojáci stříleli do vzduchu. Jeden chlapec byl zraněn. Vyklidit kopec trvalo tři hodiny.\n\nČást davu pokračovala do města a vytloukla okna německému kasinu, německému divadlu a jezuitskému kostelu. [[b]]11. října byl nad Prahou vyhlášen výjimečný stav.[[/b]] Novým místodržitelem se stal generál a představil se vyhláškou:\n\n[[quote:0]]\n\nRedaktoři šli do vězení na Novoměstskou radnici. Dvoje velké české noviny byly 20. října zastaveny. [[b]]Než uplynuly dva týdny, vycházely obojí znovu, jen pod novým jménem.[[/b]]\n\nNa 18. října se povídalo o dalším táboru za městem. Všude stály vojenské hlídky. Přišlo jen pár kluků a ti utekli, sotva uviděli uniformu.\n\nVýjimečný stav skončil 28. dubna 1869. Za tři dny dostala policie dopis: pár lidí by rádo uspořádalo tábor na Letné. Tentokrát si o povolení požádali a dostali ho.\n\n16. května přišlo nejméně třicet tisíc lidí. Předsedal [[link:call-me-brother-1862]]Miroslav Tyrš ze Sokola[[/link]]. Znovu mluvil i Karel Sabina a připomněl Jana Husa: pro pravdu žít, pro pravdu umírat. Jako poslední promluvil politik Eduard Grégr:\n\n[[quote:1]]\n\nO sto dvacet let později, v listopadu 1989, stály na Letné znovu statisíce lidí a žádaly svobodu.",
+      "zh": "1868年5月10日，两万人聚到日普山脚下。他们是来给[[link:everyone-brings-a-stone-1868]]国家剧院的奠基石[[/link]]送行的，不过先要开个会。农民一个接一个走上讲台。他们不要新的税，要自己的议会，要人人都能投票，还要一位肯来布拉格加冕的国王。\n\n这是跟爱尔兰人学的。爱尔兰人为了反对伦敦，办过许多场这样的大集会。捷克人把英语词也借了来，就叫“meeting”。[[link:bread-and-a-constitution-1848]]1848年，布拉格的青年已经学过一次爱尔兰[[/link]]。可是22岁的历史学家戈尔觉得，捷克语里有更好的词。四百多年前，[[link:the-rise-of-tabor-1419]]胡斯派在一座山上集会[[/link]]，管那座山叫塔博尔。从此，这种集会也叫“塔博尔”。\n\n帝国一分为二以后，捷克人住的这一半叫“内莱塔尼亚”，意思是“莱塔河这边的土地”。日普山下，一位演讲的人说，他找过这个国家，哪一本地图册上都没有。台下一片嘲笑，在场的官员威胁说要散会。\n\n最后讲话的是作家萨比纳。斯美塔那的《被出卖的新嫁娘》，剧本就是他写的。1848年以后，他还坐过八年牢。他说，民族必须知道敌人在打什么主意。\n\n四年里，这样的集会开了一百四十多场。官府不批准，大家照样来。\n\n10月4日是星期天，轮到布拉格了。两万人走出维谢赫拉德的城门，来到潘克拉茨的高地上，有很多工人，有的带着全家。他们唱歌，烧了一份替政府说话的报纸，还喊：“捷克人和德意志人和睦万岁！”一位老工人说，他忠于皇帝，盼着看到皇帝加冕。[[b]]那天正好是皇帝的命名日。[[/b]]\n\n下午四点，骑兵和步兵来了。警官解释说，没有人申请过，请大家回家。没有人走。有人扔石头，有人冲着士兵喊“赫拉德茨-克拉洛韦！”两年前，[[link:the-prussians-are-back-1866]]普鲁士人就是在那里打垮了奥军[[/link]]。士兵朝天开枪，一个男孩受了伤。人群花了三个小时才散。\n\n有些人又进了城，砸了德意志俱乐部、德意志剧院和耶稣会教堂的窗户。[[b]]11日，布拉格进入紧急状态。[[/b]]新来的总督是一位将军，他贴出告示：\n\n[[quote:0]]\n\n报纸编辑进了新城市政厅的牢房。20日，两家捷克大报被停刊。[[b]]不到两个星期，两家都换了个名字，又出来了。[[/b]]\n\n18日，听说城外又要集会，到处都是士兵站岗。来的只有几个男孩，一看见军装，撒腿就跑。\n\n1869年4月28日，紧急状态结束了。三天以后，警察局收到一封信：有人想在莱特纳办一场集会。这一次，他们先递了申请，警察局也批准了。\n\n5月16日，至少来了三万人，主持的是[[link:call-me-brother-1862]]索科尔体操协会的泰尔什[[/link]]。萨比纳又上了台，他引用胡斯的话：为真理而生，为真理而死。最后演讲的是政治家格雷格尔，他说：\n\n[[quote:1]]\n\n一百二十年后，1989年11月，几十万人又站在莱特纳，要求自由。",
+      "de": "Am 10. Mai 1868 versammelten sich zwanzigtausend Menschen am Fuß des Berges Říp. Sie wollten [[link:everyone-brings-a-stone-1868]]einen Grundstein für das Nationaltheater[[/link]] verabschieden, aber zuerst wurde getagt. Ein Bauer nach dem anderen stieg auf die Tribüne. Sie wollten keine neuen Steuern, sie wollten einen eigenen Landtag, das Wahlrecht für alle und einen König, der nach Prag kommt und sich krönen lässt.\n\nGelernt hatten sie das von den Iren, die riesige Versammlungen gegen London abgehalten hatten, und auch das englische Wort borgten sie sich: „Meeting“. [[link:bread-and-a-constitution-1848]]Schon einmal hatten junge Prager nach Irland geblickt[[/link]], im Jahr 1848. Der Historiker Jaroslav Goll, 22 Jahre alt, fand jedoch, das Tschechische habe ein besseres Wort. Viereinhalb Jahrhunderte zuvor [[link:the-rise-of-tabor-1419]]hatten sich die Hussiten auf einem Berg versammelt[[/link]] und ihn Tábor genannt. So wurden aus den Meetings Tábory.\n\nSeit der Teilung des Reiches lebten die Tschechen in der Hälfte, die man Cisleithanien nannte, „die Länder diesseits der Leitha“. Ein Redner am Říp sagte, er habe dieses Land gesucht und in keinem Atlas gefunden. Die Menge spottete. Der anwesende Beamte drohte, die Versammlung zu schließen.\n\nAls Letzter sprach der Schriftsteller Karel Sabina. Er hatte für Smetana das Libretto der Verkauften Braut geschrieben und nach 1848 acht Jahre im Gefängnis gesessen. Das Volk, sagte er, müsse wissen, was seine Feinde vorhätten.\n\nMehr als 140 solcher Versammlungen gab es in vier Jahren. Wenn die Behörden sie nicht genehmigten, kamen die Leute trotzdem.\n\nAm Sonntag, dem 4. Oktober, war Prag an der Reihe. Zwanzigtausend Menschen, viele Arbeiter darunter, manche mit der ganzen Familie, zogen durch das Tor des Vyšehrad auf die Höhen von Pankrác. Sie sangen, verbrannten eine regierungstreue Zeitung und riefen: „Es lebe die Eintracht zwischen Tschechen und Deutschen!“ Ein alter Arbeiter sprach von seiner Treue zum Kaiser und hoffte, dessen Krönung noch zu erleben. [[b]]Der Kaiser hatte an diesem Tag zufällig Namenstag.[[/b]]\n\nUm vier Uhr kamen die Husaren und die Infanterie. Niemand habe eine Genehmigung beantragt, erklärte ein Polizeioffizier, man möge bitte nach Hause gehen. Sie blieben. Einige warfen Steine. Andere riefen den Soldaten „Königgrätz!“ zu, den Namen des Ortes, an dem zwei Jahre zuvor [[link:the-prussians-are-back-1866]]die Preußen das österreichische Heer geschlagen hatten[[/link]]. Die Soldaten schossen in die Luft. Ein Junge wurde verletzt. Es dauerte drei Stunden, den Hügel zu räumen.\n\nEin Teil der Menge zog weiter in die Stadt und warf dem Deutschen Casino, dem deutschen Theater und der Jesuitenkirche die Fenster ein. [[b]]Am 11. Oktober wurde über Prag der Ausnahmezustand verhängt.[[/b]] Der neue Statthalter war ein General und stellte sich mit einer Kundmachung vor:\n\n[[quote:0]]\n\nRedakteure kamen im Neustädter Rathaus in Haft. Die beiden großen tschechischen Zeitungen wurden am 20. eingestellt. [[b]]Keine zwei Wochen später erschienen beide wieder, nur unter neuem Namen.[[/b]]\n\nFür den 18. war von einer weiteren Versammlung vor der Stadt die Rede. Überall standen Soldaten. Es kamen nur ein paar Jungen, und die rannten davon, sobald sie eine Uniform sahen.\n\nDer Ausnahmezustand endete am 28. April 1869. Drei Tage später erhielt die Polizei einen Brief: Einige Leute würden gern auf der Letná eine Versammlung abhalten. Diesmal hatten sie einen Antrag gestellt, und er wurde genehmigt.\n\nAm 16. Mai kamen mindestens dreißigtausend. Den Vorsitz führte [[link:call-me-brother-1862]]Miroslav Tyrš vom Sokol[[/link]]. Auch Karel Sabina sprach wieder und zitierte Jan Hus: für die Wahrheit leben, für die Wahrheit sterben. Als Letzter sprach der Politiker Eduard Grégr:\n\n[[quote:1]]\n\nHundertzwanzig Jahre später, im November 1989, standen wieder Hunderttausende auf der Letná und verlangten Freiheit."
+    }
+  },
+  // Sources: Y. Janková, Novostavby na novoměstských hradbách, Staletá Praha 1989 (1749, 25,240 mulberry trees, promenade of 1827, cafés Viktoria and Bohemia, the duty to build new walls in a war, the order of demolition); J. Pešek's review in Pražský sborník historický XLIX, 2021 (several times the usual price, loan of five million in autumn 1874); P. Scheufler, Reportér (first promised as a gift, army lobbying, seven years of talks until spring 1875, night gates); ČTK/Archiweb (20 July 1874 at four in the morning, passengers through the Horse Gate); praha4d.net (Pták's photographs ordered by the city); České noviny (building ban, plots sold for houses); Toulky českou minulostí 1028 (by hand and dynamite); Vinohrady Theatre bulletin 10/2012 (Arena on the walls, 1869); thesis dspace.cuni.cz 109442 after Národní listy 301/1866 (telegram of 1 Nov); J. Heller 1896, ch. X (crowds on the walls); T. Nováková, Karolina Světlá, 1890 (quote; "ulicích" stands for "v nich"). The Horse Gate fell in 1875 or 1876, sources differ.
+  {
+    "slug": "the-walls-retire-1870",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The telegram said the walls could go. It did not say that Prague would have to buy them first.",
+      "cz": "V telegramu stálo, že se hradby smějí zbourat. Nestálo v něm, že si je Praha musí nejdřív koupit.",
+      "zh": "电报上说，城墙可以拆了。电报上没说，得先掏钱把它买下来。",
+      "de": "Im Telegramm stand, die Mauern dürften weg. Es stand nicht darin, dass Prag sie vorher kaufen musste."
+    },
+    "imageCaptions": [
+      {
+        "en": "1874, the Horse Gate at the top of Wenceslas Square. The photographer Karel Pták has only just set up his camera, and there is already a big hole in the wall beside it. Behind it a train from Vienna is pulling in at the new station. Most people are enjoying the show, a few are covering their ears.",
+        "cz": "Rok 1874, Koňská brána na horním konci Václavského náměstí. Fotograf Karel Pták sotva postavil přístroj a ve zdi vedle brány už zeje velká díra. Za ní přijíždí k novému nádraží vlak z Vídně. Většina lidí se dobře baví, pár si jich zacpává uši.",
+        "zh": "1874年，瓦茨拉夫广场顶上的马门。摄影师卡雷尔·普塔克刚架好相机，城门旁边的墙已经拆出了一个大口子。口子外面，维也纳来的火车正开进新车站。围观的人大多看得高兴，也有几个嫌吵，捂住了耳朵。",
+        "de": "1874, das Rosstor am oberen Ende des Wenzelsplatzes. Der Fotograf Karel Pták hat kaum seine Kamera aufgebaut, da klafft in der Mauer daneben schon ein großes Loch. Dahinter fährt ein Zug aus Wien in den neuen Bahnhof ein. Die meisten haben ihren Spaß, ein paar halten sich die Ohren zu."
+      }
+    ],
+    "images": [
+      "/history/the-walls-retire-1870.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Let us picture our Slavic Prague as it looked sixty years ago. It was ringed all round with bastions. […] At certain hours such a sacred, lulling silence reigned in [its streets] as today, amid the general bustle of industry and the multitude of vehicles, hardly any small-town square can offer.",
+          "cz": "Mysleme si naši slovanskou Prahu, jak vyhlížela před šedesáti lety. Kol do kola obklíčena byla baštami. […] V některou hodinu panovalo v [ulicích] tak posvátné, uspávající ticho, jaké dnešního dne za všeobecného průmyslného ruchu a množství dopravních prostředků poskytuje sotva některé náměstí maloměstské.",
+          "zh": "让我们想一想，六十年前，我们这座斯拉夫的布拉格是什么模样。它四面都被棱堡围着。……有些时辰，[街上]静得那么神圣，静得催人入睡。如今到处是工业的喧闹，车马又那么多，这样的安静，恐怕连小镇的广场上也难找了。",
+          "de": "Stellen wir uns unser slawisches Prag vor, wie es vor sechzig Jahren aussah. Ringsum war es von Basteien umschlossen. […] Zu mancher Stunde herrschte in [den Straßen] eine so heilige, einschläfernde Stille, wie sie heute, beim allgemeinen Treiben der Industrie und der Menge der Verkehrsmittel, kaum ein Kleinstadtplatz mehr bietet."
+        },
+        "attribution": {
+          "en": "Teréza Nováková, writer, 1890",
+          "cz": "Teréza Nováková, spisovatelka, 1890",
+          "zh": "特蕾莎·诺瓦科娃，作家，1890年",
+          "de": "Teréza Nováková, Schriftstellerin, 1890"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "The Baroque ramparts",
+          "description": {
+            "en": "Prague's forgotten fortifications: the Baroque ramparts in a hidden park (Radio Prague International, YouTube)",
+            "cz": "Zapomenuté pražské opevnění: barokní hradby v ukrytém parku (Radio Prague International, YouTube, anglicky)",
+            "zh": "被遗忘的布拉格城防：藏在公园里的巴洛克城墙（布拉格国际广播电台，YouTube，英语）",
+            "de": "Prags vergessene Befestigung: die barocken Wälle in einem versteckten Park (Radio Prague International, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=Axe5UgQX5Rg"
+        },
+        {
+          "label": "The Horse Gate",
+          "description": {
+            "en": "The gate at the top of Wenceslas Square, where the National Museum stands today (Wikipedia, in Czech)",
+            "cz": "Koňská brána na horním konci Václavského náměstí, kde dnes stojí Národní muzeum (Wikipedie)",
+            "zh": "瓦茨拉夫广场顶上的马门，今天国家博物馆所在的地方（维基百科，捷克语）",
+            "de": "Das Rosstor am oberen Ende des Wenzelsplatzes, wo heute das Nationalmuseum steht (Wikipedia, tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Ko%C5%88sk%C3%A1_br%C3%A1na"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "bastion-u-bozich-muk",
+        "relation": {
+          "en": "A piece of the New Town walls that was never pulled down.",
+          "cz": "Kus novoměstských hradeb, který se nikdy nezboural.",
+          "zh": "新城城墙的一段，一直没有拆。",
+          "de": "Ein Stück der Neustädter Mauern, das nie abgerissen wurde."
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "It opened in 1871, still outside the walls.",
+          "cz": "Otevřelo se roku 1871, ještě za hradbami.",
+          "zh": "1871年通车时，还在城墙外面。",
+          "de": "1871 eröffnet, damals noch vor den Mauern."
+        }
+      },
+      {
+        "slug": "city-of-prague-museum",
+        "relation": {
+          "en": "The demolition began here, at four in the morning.",
+          "cz": "Tady se začalo bourat, ve čtyři hodiny ráno.",
+          "zh": "凌晨四点，城墙从这里开始拆。",
+          "de": "Hier begann der Abriss, um vier Uhr morgens."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "It stands where the Horse Gate stood.",
+          "cz": "Stojí na místě Koňské brány.",
+          "zh": "它所在的地方，原来是马门。",
+          "de": "Es steht an der Stelle des Rosstors."
+        }
+      },
+      {
+        "slug": "vrchlickeho-sady",
+        "relation": {
+          "en": "A park laid out where the walls had been.",
+          "cz": "Park založený na místě hradeb.",
+          "zh": "城墙拆掉以后，这里修成了公园。",
+          "de": "Ein Park, angelegt an der Stelle der Mauern."
+        }
+      },
+      {
+        "slug": "vysehrad-wall-walkway",
+        "relation": {
+          "en": "These walls stayed, and people still walk on them.",
+          "cz": "Tyhle hradby zůstaly a dodnes se po nich chodí na procházku.",
+          "zh": "这里的城墙留了下来，今天还可以上去散步。",
+          "de": "Diese Mauern blieben, und man geht bis heute auf ihnen spazieren."
+        }
+      },
+      {
+        "slug": "psek-gate-1782393038404",
+        "relation": {
+          "en": "The only gate of the Baroque walls left outside Vyšehrad.",
+          "cz": "Jediná brána barokních hradeb, která se dochovala mimo Vyšehrad.",
+          "zh": "除了维谢赫拉德，巴洛克城墙只剩下这一座城门。",
+          "de": "Das einzige Tor der barocken Mauern, das außerhalb des Vyšehrad erhalten ist."
+        }
+      }
+    ],
+    "startYear": 1870,
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Opevn%C4%9Bn%C3%AD_Prahy",
+    "title": {
+      "en": "The Walls Retire",
+      "cz": "Hradby jdou do výslužby",
+      "zh": "城墙退役",
+      "de": "Die Mauern nehmen ihren Abschied"
+    },
+    "year": {
+      "en": "1866–1875",
+      "cz": "1866–1875",
+      "zh": "1866–1875年",
+      "de": "1866–1875"
+    },
+    "summary": {
+      "en": "In July 1866 [[link:the-prussians-are-back-1866]]the Prussians were back[[/link]]. The walls of Prague were black with people. [[b]]They had not come to defend them. They had come for the view.[[/b]]\n\nAfter the war the Emperor came to comfort the city. On 30 October he decided that Prague was no longer a fortress and that its walls could be pulled down. Two days later a telegram told the mayor. Prague was delighted.\n\nStrictly speaking, it was the walls' second retirement. Queen Maria Theresa had already retired them [[link:not-an-inch-1763]]in 1749[[/link]], and more than 25,000 mulberry trees were planted on the ramparts and in the ditches, for silkworms. A few years later there was another war, and the walls were called back to duty.\n\nThe people of Prague had long stopped seeing them as walls. From 1827 the top of the eastern stretch was a promenade, with sanded paths, poplars and flowers, and later two cafés. In 1869 a wooden theatre went up there as well and played Offenbach's operettas. [[b]]Few fortresses can have been so relaxed.[[/b]]\n\nBut the walls still took their rules seriously. The gates were locked at night, and anyone late home from the theatre or the pub had to talk their way in. For 600 metres outside, nothing could be built without the army's consent, and if war came, the owner had to pull the house down at his own expense.\n\nIn December 1871 the Franz Joseph Station opened, today's Main Station. It stood outside the walls. To travel to Vienna, you first had to leave Prague through the Horse Gate, at the top of Wenceslas Square.\n\nWhy did it take so long? Because of the price. At first there was talk of giving Prague the walls. Then the army refused to part with them for nothing and asked several times the usual price of land. The haggling lasted seven years. There was a condition, too: [[b]]if war came again, the city would have to build new ones.[[/b]]\n\nOn 20 July 1874, at four in the morning, the workmen began, near today's City of Prague Museum. Most of it was done by hand, some of it with dynamite. That autumn the city borrowed five million gulden. Old soldiers have their picture taken before they go, so Prague hired the photographer Karel Pták to take portraits of its gates. [[b]]By the time he set up his camera, the walls on either side were already coming down.[[/b]]\n\nThen the Horse Gate went, and the cafés, and the theatre. The National Museum stands there now, and a park was laid out in front of the station. Most of the rest was sold for building, because the debt had to be paid. [[b]]Vienna pulled down its walls and got a grand boulevard. Prague got blocks of flats.[[/b]]\n\nVinohrady and Žižkov, once outside, grew together with the city. At Vyšehrad and across the river the walls were in nobody's way, and much of them is still standing. People go there for a walk, as they always did.\n\nIn 1890 the writer Teréza Nováková told her readers what Prague used to be like:\n\n[[quote:0]]\n\n[[b]]Once the gates were gone, there was no keeping the quiet in.[[/b]]",
+      "cz": "V červenci 1866 [[link:the-prussians-are-back-1866]]tu byli Prusové zase[[/link]]. Pražské hradby byly černé lidmi. [[b]]Nepřišli je bránit. Přišli se dívat.[[/b]]\n\nPo válce přijel císař město utěšit. 30. října rozhodl, že Praha už není pevnost a hradby se smějí zbourat. O dva dny později to purkmistrovi oznámil telegram. Praha měla radost.\n\nPřísně vzato to byla už druhá výslužba. Královna Marie Terezie hradby propustila [[link:not-an-inch-1763]]v roce 1749[[/link]] a na valech a v příkopech se pro bource morušového vysázelo přes 25 000 morušovníků. Za pár let přišla další válka a hradby musely zpátky do služby.\n\nPražané je za hradby dávno nepovažovali. Od roku 1827 vedla po východním úseku promenáda s pískovými cestičkami, topoly a květinami, později přibyly dvě kavárny. V roce 1869 tam vyrostlo i dřevěné divadlo a hrálo Offenbachovy operety. [[b]]Tak pohodových pevností asi mnoho nebylo.[[/b]]\n\nSvá pravidla ale hradby pořád braly vážně. Brány se na noc zavíraly, a kdo se opozdil v divadle nebo v hospodě, musel strážné nějak přemluvit. Do vzdálenosti 600 metrů se venku nesmělo bez souhlasu armády nic postavit, a kdyby přišla válka, musel majitel dům na vlastní náklady strhnout.\n\nV prosinci 1871 se otevřelo nádraží Františka Josefa, dnešní hlavní nádraží. Stálo za hradbami. Kdo chtěl do Vídně, musel nejdřív odejít z Prahy Koňskou branou na horním konci Václavského náměstí.\n\nProč to trvalo tak dlouho? Kvůli ceně. Zpočátku se mluvilo o tom, že Praha dostane hradby darem. Armáda je pak zadarmo dát nechtěla a řekla si o několikanásobek obvyklé ceny pozemků. Smlouvalo se sedm let. A byla tu ještě jedna podmínka: [[b]]kdyby zase přišla válka, musí město postavit nové.[[/b]]\n\n20. července 1874 ve čtyři hodiny ráno se dělníci pustili do práce, poblíž dnešního Muzea hlavního města Prahy. Většinou bourali ručně, někde pomohl dynamit. Na podzim si město půjčilo pět milionů zlatých. Starý voják se dá před odchodem vyfotografovat, a tak si Praha na portréty svých bran najala fotografa Karla Ptáka. [[b]]Než postavil přístroj, hradby po stranách se už rozebíraly.[[/b]]\n\nPak zmizela Koňská brána, kavárny i divadlo. Dnes tam stojí Národní muzeum a před nádražím vznikl park. Většina ostatních pozemků se prodala na stavbu domů, protože dluh se musel splatit. [[b]]Vídeň zbourala hradby a má velkolepou okružní třídu. Praha má činžáky.[[/b]]\n\nVinohrady a Žižkov, kdysi za branami, s městem srostly. Na Vyšehradě a na druhém břehu hradby nikomu nepřekážely a velká část jich stojí dodnes. Lidé tam chodí na procházku, jako vždycky.\n\nV roce 1890 připomněla spisovatelka Teréza Nováková čtenářům, jaká Praha bývala:\n\n[[quote:0]]\n\n[[b]]Když zmizely brány, neměl už to ticho kdo zavřít uvnitř.[[/b]]",
+      "zh": "1866年7月，[[link:the-prussians-are-back-1866]]普鲁士人又来了[[/link]]。布拉格的城墙上黑压压地站满了人。[[b]]他们不是来守城的，是来看热闹的。[[/b]]\n\n仗打完了，皇帝来布拉格慰问。10月30日，他决定：布拉格不再是要塞，城墙可以拆了。两天后，市长收到电报，全城都很高兴。\n\n严格说，这是城墙第二次退役。[[link:not-an-inch-1763]]1749年[[/link]]，玛丽亚·特蕾莎女王就让它退过一次，还在墙头和壕沟里种了两万五千多棵桑树，准备养蚕。没过几年又打仗，只好把它叫了回来。\n\n布拉格人早就不把它当城墙了。从1827年起，东边那段墙顶成了散步的地方，铺了沙子小路，种了白杨和花，后来还开了两家咖啡馆。1869年，上面又搭起一座木头剧场，演奥芬巴赫的轻歌剧。[[b]]这么悠闲的要塞，恐怕不多见。[[/b]]\n\n可它管起人来还是很认真。城门夜里要关，看戏、喝酒回来晚了，就得跟守门的人求情。墙外六百米以内，军队不点头，什么房子也不能盖；真打起仗来，房主还得自己花钱拆掉。\n\n1871年12月，弗朗茨·约瑟夫车站通车，就是今天的主火车站。它在城墙外面。想坐火车去维也纳，得先从瓦茨拉夫广场顶上的马门走出布拉格。\n\n为什么拖了这么久？因为价钱。起初说的是把城墙送给布拉格，后来军队不肯白送，开价是普通地价的好几倍。双方谈了七年。而且还有一个条件：[[b]]万一再打仗，市里得重新修一圈。[[/b]]\n\n1874年7月20日凌晨四点，工人们在今天的城市博物馆附近动手了。大多靠手工，有的地方用了炸药。那年秋天，市里借了五百万古尔登。老兵退役，总要照张相，市里就请摄影师卡雷尔·普塔克给城门拍照。[[b]]等他架好相机，城门两边的墙已经在拆了。[[/b]]\n\n接着，马门没了，咖啡馆没了，剧场也没了。那里后来盖起了国家博物馆，火车站前面修了公园。剩下的地皮大多卖给人盖房子，因为债总得还。[[b]]维也纳拆了城墙，有了一条气派的环城大道；布拉格拆了城墙，有了一排排公寓楼。[[/b]]\n\n原来在墙外的维诺赫拉迪和日什科夫，跟城里连成了一片。维谢赫拉德和河对岸的城墙没碍着谁，很多到今天还在。人们照样去那里散步。\n\n1890年，作家特蕾莎·诺瓦科娃告诉读者，从前的布拉格是什么样子：\n\n[[quote:0]]\n\n[[b]]城门没了，那份安静也就关不住了。[[/b]]",
+      "de": "Im Juli 1866 [[link:the-prussians-are-back-1866]]waren die Preußen wieder da[[/link]]. Die Prager Mauern waren schwarz von Menschen. [[b]]Sie waren nicht gekommen, um sie zu verteidigen. Sie wollten etwas sehen.[[/b]]\n\nNach dem Krieg kam der Kaiser, um die Stadt zu trösten. Am 30. Oktober entschied er, dass Prag keine Festung mehr sei und die Mauern fallen dürften. Zwei Tage später erfuhr es der Bürgermeister per Telegramm. Prag freute sich.\n\nGenau genommen war es schon der zweite Abschied. Königin Maria Theresia hatte die Mauern [[link:not-an-inch-1763]]1749[[/link]] entlassen, und auf den Wällen und in den Gräben pflanzte man über 25 000 Maulbeerbäume für Seidenraupen. Wenige Jahre später kam der nächste Krieg, und die Mauern mussten zurück in den Dienst.\n\nDie Prager sahen in ihnen längst keine Mauern mehr. Seit 1827 war der östliche Abschnitt oben eine Promenade mit Sandwegen, Pappeln und Blumen, später kamen zwei Cafés dazu. 1869 entstand dort auch ein hölzernes Theater und spielte Operetten von Offenbach. [[b]]So entspannte Festungen gab es wohl nicht viele.[[/b]]\n\nIhre Regeln nahmen die Mauern aber noch immer ernst. Nachts wurden die Tore geschlossen, und wer spät aus dem Theater oder dem Wirtshaus kam, musste die Wachen irgendwie überreden. Bis 600 Meter vor den Mauern durfte ohne Zustimmung der Armee nichts gebaut werden, und im Kriegsfall musste der Besitzer sein Haus auf eigene Kosten abreißen.\n\nIm Dezember 1871 wurde der Franz-Josefs-Bahnhof eröffnet, der heutige Hauptbahnhof. Er lag vor den Mauern. Wer nach Wien wollte, musste Prag zuerst durch das Rosstor am oberen Ende des Wenzelsplatzes verlassen.\n\nWarum dauerte es so lange? Wegen des Preises. Anfangs hieß es, Prag bekomme die Mauern geschenkt. Dann wollte die Armee sie nicht umsonst hergeben und verlangte ein Mehrfaches des üblichen Bodenpreises. Sieben Jahre wurde gefeilscht. Und es gab noch eine Bedingung: [[b]]Käme wieder ein Krieg, müsste die Stadt neue bauen.[[/b]]\n\nAm 20. Juli 1874 um vier Uhr morgens fingen die Arbeiter an, in der Nähe des heutigen Museums der Hauptstadt Prag. Das meiste geschah von Hand, manches mit Dynamit. Im Herbst lieh sich die Stadt fünf Millionen Gulden. Ein alter Soldat lässt sich vor dem Abschied fotografieren, also beauftragte Prag den Fotografen Karel Pták mit Porträts seiner Tore. [[b]]Als er seine Kamera aufbaute, wurden die Mauern links und rechts schon abgetragen.[[/b]]\n\nDann verschwanden das Rosstor, die Cafés und das Theater. Heute steht dort das Nationalmuseum, und vor dem Bahnhof entstand ein Park. Das meiste andere wurde als Bauland verkauft, denn die Schulden mussten bezahlt werden. [[b]]Wien riss seine Mauern ab und bekam eine prächtige Ringstraße. Prag bekam Mietshäuser.[[/b]]\n\nVinohrady und Žižkov, einst draußen vor den Toren, wuchsen mit der Stadt zusammen. Auf dem Vyšehrad und am anderen Ufer standen die Mauern niemandem im Weg, und vieles davon steht bis heute. Man geht dort spazieren, wie eh und je.\n\n1890 erzählte die Schriftstellerin Teréza Nováková ihren Lesern, wie Prag einmal gewesen war:\n\n[[quote:0]]\n\n[[b]]Als die Tore weg waren, ließ sich auch die Stille nicht mehr einschließen.[[/b]]"
     }
   },
 ];

@@ -247,6 +247,20 @@ describe('evaluateAchievements', () => {
     expect(ids(all.slice(1))).not.toContain('operation_anthropoid');
   });
 
+  test('wallet_celebrities needs all six people on the banknotes', () => {
+    const all = ["monument-to-charles-iv-1783353104539", "komensky-se-louci-s-vlasti", "pomnik-bozeny-nemcove", "pomnik-frantiska-palackeho", "pametni-deska-emy-destinnove", "pamatnik-tg-masaryka"];
+    const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
+    expect(ids(all)).toContain('wallet_celebrities');
+    expect(ids(all.slice(1))).not.toContain('wallet_celebrities');
+  });
+
+  test('hundred_days_of_constitution needs all its places', () => {
+    const all = ["dum-u-zlate-vahy", "hotel-ambassador-zlata-husa", "kostel-sv-vaclava-na-zderaze", "palac-zofin", "pomnik-frantiska-palackeho", "dum-u-zlateho-andela-celetna", "pomnik-sv-vaclava", "palac-pachtu-celetna", "national-library-czech-republic", "novomestska-radnice", "havlickovo-namesti"];
+    const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
+    expect(ids(all)).toContain('hundred_days_of_constitution');
+    expect(ids(all.slice(1))).not.toContain('hundred_days_of_constitution');
+  });
+
   test('may_barricades needs all its places', () => {
     const all = ["czech-radio-building-1782668063575", "socha-barikadniku", "pomnik-padlych-barikadniku", "most-barikadniku", "old-town-hall", "stanice-metra-prazskeho-povstani", "pomnik-obetem-prazskeho-povstani-doudlebska", "valecny-hrbitov-olsany"];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
@@ -488,11 +502,11 @@ describe('evaluateAchievements', () => {
 
   test('the 2026-11-04 batch', () => {
     const ids = s => evaluateAchievements({ ...baseStats, ...s }, []).map(a => a.id);
-    const truth = ['pamatnik-jana-husa', 'pomnik-frantiska-palackeho', 'pomnik-josefa-jungmanna', 'national-museum', 'national-theatre',
-      'vysehrad-cemetery', 'pamatnik-tg-masaryka', 'zamek-lany'];
+    const truth = ['pamatnik-jana-husa', 'pomnik-frantiska-palackeho', 'pomnik-josefa-jungmanna', 'pomnik-bozeny-nemcove', 'national-museum',
+      'national-theatre', 'vysehrad-cemetery', 'pamatnik-tg-masaryka', 'zamek-lany'];
     expect(ids({ checkedSlugs: truth, labelCount: { 'national-revival': 20 } })).toContain('truth_prevails');
     expect(ids({ checkedSlugs: truth, labelCount: { 'national-revival': 19 } })).not.toContain('truth_prevails');
-    expect(ids({ checkedSlugs: truth.slice(0, 7), labelCount: { 'national-revival': 25 } })).not.toContain('truth_prevails');
+    expect(ids({ checkedSlugs: truth.slice(0, 8), labelCount: { 'national-revival': 25 } })).not.toContain('truth_prevails');
     expect(ids({ labelCount: { renaissance: 13 } })).toContain('renaissance_man');
     expect(ids({ labelCount: { baroque: 49 } })).not.toContain('all_that_glitters');
     expect(ids({ labelCount: { baroque: 50 } })).toContain('all_that_glitters');

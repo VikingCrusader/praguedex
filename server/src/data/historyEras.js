@@ -789,7 +789,7 @@ export const HISTORY_ERAS = [
     key: 'chimneys-and-song',
     order: 18,
     themeClass: 'era-chimneys-and-song',
-    hasContent: false,
+    hasContent: true,
     title: {
       en: 'Smokestacks and Songs',
       cz: 'Komíny a písně',

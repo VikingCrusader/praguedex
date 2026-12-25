@@ -596,3 +596,15 @@ symbol is the rector's sceptre, so that is the big central object.
 ```
 alma_mater: a large ornate golden university sceptre, a rector's ceremonial mace with a Gothic crown-shaped head, lying diagonally across the whole square and filling it; under it an unfolded old paper city map of Prague with the winding blue river and a handful of tiny university buildings (a Gothic house with an oriel window, a Baroque palace, a tall concrete tower block) dotted far apart from each other at the map's corners. The joke: a paper tram ticket tied to the sceptre's shaft with a red string, because getting from one faculty to the next takes a tram ride. No letters, words or numbers anywhere.
 ```
+
+### Group 57: 一百天的宪法, done (2026-12-25; first try, not cropped)
+
+```
+hundred_days_of_constitution: a large old bronze field cannon from the 1840s seen from the side, filling the square, its wooden wheels wrapped in bundles of yellow straw tied with rope; the joke: a rolled parchment scroll with a big red wax seal is stuffed into the cannon's mouth like a cork. In front of it a low heap of grey paving stones with one school desk on top; behind it a dark rainy sky and the silhouette of the Old Town Bridge Tower in Prague. No flags, no people, no letters, words or numbers anywhere.
+```
+
+### Group 58: 钱包里的名人, done (2026-12-25; first try, cropped closer round the wallet)
+
+```
+wallet_celebrities: a big old brown leather wallet standing wide open, large and filling the square, and six tiny people from Czech history sitting squeezed side by side in its pocket as if in a theatre box, with only their heads and shoulders showing: a bearded medieval king with a golden crown; an old scholar with a long beard and a black skullcap; a young woman with smooth dark hair parted in the middle and drop earrings; a gentleman of the 1840s with side-whiskers and a black cravat; an opera singer in a big feathered hat, singing with her mouth open; an old gentleman with a white moustache, a pointed white beard and small round glasses. The joke: the young woman with the parted hair has turned the little coin pocket of the wallet inside out, and a single small coin drops out of it. No banknotes, no letters, words or numbers anywhere.
+```

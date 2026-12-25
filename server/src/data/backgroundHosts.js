@@ -90,4 +90,7 @@ export const BACKGROUND_HOSTS = {
   'what-happened-in-paris-1789': ['news-from-paris-1793', 'dont-explain-it-too-well-1793'],
   'where-did-poland-go-1772': ['a-russian-marshal-for-the-winter-1799'],
   'what-happened-in-europe-1848': ['revolution-at-the-baths-1848', 'thank-you-but-i-am-not-a-german-1848'],
+
+  // Chimneys and Song (1848–1918)
+  'who-was-austria-fighting-1859': ['the-mayor-who-spoke-czech-1861', 'beginning-to-finish-1859'],
 };

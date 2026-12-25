@@ -817,7 +817,7 @@ export const EXPEDITION_XP_OVERRIDES = {
 // and Golden King's towns (user's call, 2026-11-15: a clue there is fine).
 export const SECRET_SLUGS = new Set([
   // Outside Bohemia (Moravia)
-  'jihlava', 'veveri-castle', 'znojmo', 'brno', 'olomouc',
+  'jihlava', 'veveri-castle', 'znojmo', 'brno', 'olomouc', 'kromeriz',
   // Known mostly for one event in the History Timeline
   'hora-vladar', 'krasikov-castle', 'primda', 'ovci-vrch', 'stribro', 'tachov', 'husinec',
   // Second batch (2026-11-15, user's picks). Kept visible on purpose: the

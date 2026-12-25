@@ -57,7 +57,7 @@ export const HISTORY_ERA_LINES = [
     line: { en: 'Czech comes back as a language of books and theatre: the revivalists, the National Museum, the first Czech plays.', cz: 'Čeština se vrací do knih a divadla: obrozenci, Národní muzeum, první česká představení.', zh: '捷克语重新回到书本和舞台：民族复兴运动的学者们、国家博物馆、最早的捷克语戏剧。', de: "Das Tschechische kehrt als Sprache der Bücher und des Theaters zurück: die Erwecker, das Nationalmuseum, die ersten tschechischen Theaterstücke." } },
   { key: 'chimneys-and-song', years: { en: '1848–1918', cz: '1848–1918', zh: '1848年－1918年', de: "1848–1918" },
     title: { en: 'Smokestacks and Songs', cz: 'Komíny a písně', zh: '烟囱与歌', de: "Schlote und Lieder" },
-    line: { en: '1848 on the barricades, factories and railways, the National Theatre, and the First World War.', cz: 'Rok 1848 na barikádách, továrny a železnice, Národní divadlo a první světová válka.', zh: '1848年的街垒、工厂和铁路、国家剧院，以及第一次世界大战。', de: "1848 auf den Barrikaden, Fabriken und Eisenbahnen, das Nationaltheater und der Erste Weltkrieg." } },
+    line: { en: 'A parliament sent home, factories and railways, the National Theatre, the First World War, and the end of the empire.', cz: 'Rozehnaný sněm, továrny a železnice, Národní divadlo, první světová válka a konec říše.', zh: '被解散的议会、工厂和铁路、国家剧院、第一次世界大战，以及帝国的终结。', de: "Ein aufgelöster Reichstag, Fabriken und Eisenbahnen, das Nationaltheater, der Erste Weltkrieg und das Ende des Kaiserreichs." } },
   { key: 'brief-independence', years: { en: '1918–1938', cz: '1918–1938', zh: '1918年－1938年', de: "1918–1938" },
     title: { en: 'The First Republic', cz: 'První republika', zh: '第一共和', de: "Die Erste Republik" },
     line: { en: 'Independent Czechoslovakia under Masaryk, functionalist Prague, and the Munich Agreement.', cz: 'Samostatné Československo za Masaryka, funkcionalistická Praha a Mnichovská dohoda.', zh: '马萨里克领导下独立的捷克斯洛伐克、功能主义建筑的布拉格，以及慕尼黑协定。', de: "Die unabhängige Tschechoslowakei unter Masaryk, das funktionalistische Prag und das Münchner Abkommen." } },
@@ -87,4 +87,5 @@ export const WRITTEN_ERAS = new Set([
   'rule-of-the-lords', 'habsburgs-move-in', 'age-of-wonders', 'fire-and-ashes',
   'voiceless-years', 'baroque-and-darkness', 'prague-under-siege', 'age-of-absolutism',
   'revival-industrialization',
+  'chimneys-and-song',
 ]);

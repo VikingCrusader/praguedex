@@ -203,10 +203,12 @@ export const PACKS = [
     labels: ['square', 'baroque', 'early-modern', 'palace'],
     // The square round St. Nicholas and what stands on it, plus St. Thomas on
     // the corner of Letenská (2026-11-10, user's call). The square had no card of its own.
+    // Emmy Destinn's bust on the Kaiserstein Palace added 2026-12-25.
     members: [
       'st-nicholas-mala-strana', 'svatomikulasska-zvonice', 'holy-trinity-column-of-lesser-town-1782494475173',
       'liechtenstein-palace-mala-strana-1782581902637', 'sternbersky-palac-mala-strana', 'palc-smiickch-czech-parliament-1782397003111',
-      'malostranska-beseda', 'palac-gromlingovsky', 'kaiserstein-palace-1782406783694', 'st-thomas-church-1782394995826',
+      'malostranska-beseda', 'palac-gromlingovsky', 'kaiserstein-palace-1782406783694', 'pametni-deska-emy-destinnove',
+      'st-thomas-church-1782394995826',
       'profesni-dum',
     ],
   }),
@@ -1055,14 +1057,14 @@ export const PACKS = [
     // President's House (all moved out of the castle pack), the new Singing
     // Fountain card, and east of it the
     // Chotek Gardens with the Zeyer monument, Sophie Chotek's fan, the Písek
-    // Gate, the Bílek Villa, the Czech Lion on Chotkova, the Famous Log and the
+    // Gate, the Bílek Villa with its Comenius group (2026-12-25), the Czech Lion on Chotkova, the Famous Log and the
     // Bořek Šípek footbridge over to Letná (new card, shared with the Letná pack).
     // Took over the one-point Royal Garden card's slug and cover (two
     // check-ins), the card deleted.
     members: [
       'jeleni-prikop', 'prasny-most', 'jizdarna-prazskeho-hradu', 'queen-annes-summer-palace-1782584407663', 'zpivajici-fontana',
       'micovna-prazskeho-hradu', 'nova-oranzerie', 'prezidentsky-domek', 'chotek-gardens-1782425484882',
-      'pomnik-julia-zeyera', 'vejir-zofie-chotkove', 'psek-gate-1782393038404', 'bilkova-vila',
+      'pomnik-julia-zeyera', 'vejir-zofie-chotkove', 'psek-gate-1782393038404', 'bilkova-vila', 'komensky-se-louci-s-vlasti',
       'socha-cesky-lev', 'the-famous-log', 'lavka-borka-sipka',
     ],
   }),

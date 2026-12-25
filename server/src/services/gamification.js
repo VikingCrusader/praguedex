@@ -378,6 +378,33 @@ const ANTHROPOID_SLUGS = [
   "pankrc-prison-1782564726175",
   "zamek-panenske-brezany",
 ];
+// Celebrities in Your Wallet (user's idea, 2026-12-25): the six people on the
+// Czech banknotes, in the order of value. Comenius is
+// Bílek's group in front of the Bílek Villa, Emmy Destinn her bust on the
+// Kaiserstein Palace, where she lived.
+const BANKNOTE_SLUGS = [
+  "monument-to-charles-iv-1783353104539",
+  "komensky-se-louci-s-vlasti",
+  "pomnik-bozeny-nemcove",
+  "pomnik-frantiska-palackeho",
+  "pametni-deska-emy-destinnove",
+  "pamatnik-tg-masaryka",
+];
+// A Hundred Days of Constitution: Prague in 1848, from the meeting at the baths
+// (11 March) to the surrender (17 June), in the order of the events.
+const REVOLUTION_1848_SLUGS = [
+  "dum-u-zlate-vahy",
+  "hotel-ambassador-zlata-husa",
+  "kostel-sv-vaclava-na-zderaze",
+  "palac-zofin",
+  "pomnik-frantiska-palackeho",
+  "dum-u-zlateho-andela-celetna",
+  "pomnik-sv-vaclava",
+  "palac-pachtu-celetna",
+  "national-library-czech-republic",
+  "novomestska-radnice",
+  "havlickovo-namesti",
+];
 // Barricades in May: the Prague Uprising of 5-9 May 1945.
 const UPRISING_SLUGS = [
   "czech-radio-building-1782668063575",
@@ -727,9 +754,10 @@ function STARTING_ZONE({ checkedSlugs = [] }) {
 // the revival (its men and houses, Vyšehrad Cemetery where many of them lie)
 // and the First Republic, which put it on the presidential standard in 1920
 // (Masaryk, and Lány, where he died and is buried); 20 National Revival cards.
+// Božena Němcová's statue on Slavonic Island added 2026-12-25 (user's idea).
 const TRUTH_PREVAILS = placesAndLabels(
-  ["pamatnik-jana-husa", "pomnik-frantiska-palackeho", "pomnik-josefa-jungmanna", "national-museum", "national-theatre",
-    "vysehrad-cemetery", "pamatnik-tg-masaryka", "zamek-lany"],
+  ["pamatnik-jana-husa", "pomnik-frantiska-palackeho", "pomnik-josefa-jungmanna", "pomnik-bozeny-nemcove", "national-museum",
+    "national-theatre", "vysehrad-cemetery", "pamatnik-tg-masaryka", "zamek-lany"],
   [["national-revival", 20]]);
 // Alma Mater (2026-11-23, user's idea): Charles University across the city,
 // an exception to packs being one walkable area, so an achievement instead.
@@ -1650,6 +1678,52 @@ export const ACHIEVEMENTS = [
       current: ANTHROPOID_SLUGS.filter((slug) => checkedSlugs.includes(slug)).length,
       target: ANTHROPOID_SLUGS.length,
       slugs: ANTHROPOID_SLUGS,
+    }),
+  },
+  {
+    id: "wallet_celebrities",
+    icon: "👛",
+    name: "Celebrities in Your Wallet",
+    name_cz: "Celebrity v peněžence",
+    name_zh: "钱包里的名人",
+    name_de: "Promis im Portemonnaie",
+    flavor: "Six faces, 8,800 crowns in all. Unfortunately you can't spend any of it.",
+    flavor_cz: "Šest tváří, dohromady 8 800 korun. Utratit se z toho bohužel nedá nic.",
+    flavor_zh: "六张脸，一共八千八百克朗。可惜一分也花不出去。",
+    flavor_de: "Sechs Gesichter, zusammen 8.800 Kronen. Ausgeben kann man davon leider nichts.",
+    description: "Find the six people on the Czech banknotes: Charles IV (100) at the Monument to Charles IV, Comenius (200) at Comenius Bids Farewell to His Homeland by the Bílek Villa, Božena Němcová (500) at her statue, František Palacký (1000) at the Palacký Monument, Emmy Destinn (2000) at her memorial bust on the Kaiserstein Palace and T. G. Masaryk (5000) at the T. G. Masaryk Memorial.",
+    description_cz: "Najděte šest osobností z českých bankovek: Karla IV. (100) u Pomníku Karla IV., Komenského (200) u sousoší Komenský se loučí s vlastí před Bílkovou vilou, Boženu Němcovou (500) u jejího pomníku, Františka Palackého (1000) u Pomníku Františka Palackého, Emu Destinnovou (2000) u pamětní desky s bustou na Kaiserštejnském paláci a T. G. Masaryka (5000) u Památníku Tomáše Garrigua Masaryka.",
+    description_zh: "找到捷克钞票上的六个人：查理四世（100）在查理四世纪念碑，夸美纽斯（200）在比尔克别墅前的群像《夸美纽斯告别祖国》，鲍日娜·聂姆佐娃（500）在她的铜像，帕拉茨基（1000）在帕拉茨基纪念碑，埃米·德斯汀（2000）在凯撒斯坦宫墙上的纪念胸像，马萨里克（5000）在托马斯·马萨里克纪念像。",
+    description_de: "Finde die sechs Menschen auf den tschechischen Banknoten: Karl IV. (100) am Karl-IV.-Denkmal, Comenius (200) an der Figurengruppe Comenius nimmt Abschied von der Heimat vor der Bílek-Villa, Božena Němcová (500) an ihrem Denkmal, František Palacký (1000) am Palacký-Denkmal, Emmy Destinn (2000) an ihrer Büste am Palais Kaiserstein und T. G. Masaryk (5000) am T.-G.-Masaryk-Denkmal.",
+    difficulty: "medium",
+    check: ({ checkedSlugs }) => BANKNOTE_SLUGS.every((slug) => checkedSlugs.includes(slug)),
+    progress: ({ checkedSlugs }) => ({
+      current: BANKNOTE_SLUGS.filter((slug) => checkedSlugs.includes(slug)).length,
+      target: BANKNOTE_SLUGS.length,
+      slugs: BANKNOTE_SLUGS,
+    }),
+  },
+  {
+    id: "hundred_days_of_constitution",
+    icon: "📜",
+    name: "A Hundred Days of Constitution",
+    name_cz: "Sto dní konstituce",
+    name_zh: "一百天的宪法",
+    name_de: "Hundert Tage Konstitution",
+    flavor: "In March 1848 Praguers met in the rain to ask for a constitution. About a hundred days later, the cannons replied.",
+    flavor_cz: "V březnu 1848 se Pražané sešli v dešti, aby žádali o konstituci. Asi za sto dní jim odpověděla děla.",
+    flavor_zh: "1848年3月，布拉格人冒着雨开会，要一部宪法。大约一百天以后，大炮答复了他们。",
+    flavor_de: "Im März 1848 trafen sich die Prager im Regen, um eine Verfassung zu fordern. Etwa hundert Tage später antworteten die Kanonen.",
+    description: "Check in at these 11 places of 1848: House at the Golden Scales (U Váhy Pub), Hotel Ambassador Zlatá Husa, Church of St. Wenceslas at Zderaz, Palác Žofín, Palacký Monument, House at the Golden Angel, St. Wenceslas Statue, Pachta Palace (New Mint), Klementinum, New Town Hall and Havlíčkovo náměstí.",
+    description_cz: "Přihlaste se na těchto 11 místech roku 1848: Dům U Zlaté váhy (hostinec U Váhy), Hotel Ambassador Zlatá Husa, Kostel sv. Václava na Zderaze, Palác Žofín, Pomník Františka Palackého, Dům U Zlatého anděla, Pomník svatého Václava, Palác Pachtů z Rájova (Nová mincovna), Klementinum, Novoměstská radnice a Havlíčkovo náměstí.",
+    description_zh: "打卡1848年的11个地点：金秤之家（U Váhy酒馆）、大使金鹅酒店、泽德拉兹圣瓦茨拉夫教堂、若菲因宫、帕拉茨基纪念碑、金天使之家、圣瓦茨拉夫骑马雕像、帕赫塔宫（新铸币厂）、克莱门特学院、新城市政厅和哈夫利切科广场。",
+    description_de: "Checke an diesen 11 Orten des Jahres 1848 ein: Haus Zur Goldenen Waage (Gasthaus U Váhy), Hotel Ambassador Zlatá Husa, St. Wenzel am Zderaz, Palais Žofín, Palacký-Denkmal, Haus zum Goldenen Engel, St.-Wenzels-Denkmal, Palais Pachta (Neue Münze), Klementinum, Neustädter Rathaus und Havlíček-Platz.",
+    difficulty: "hard",
+    check: ({ checkedSlugs }) => REVOLUTION_1848_SLUGS.every((slug) => checkedSlugs.includes(slug)),
+    progress: ({ checkedSlugs }) => ({
+      current: REVOLUTION_1848_SLUGS.filter((slug) => checkedSlugs.includes(slug)).length,
+      target: REVOLUTION_1848_SLUGS.length,
+      slugs: REVOLUTION_1848_SLUGS,
     }),
   },
   {
@@ -2811,10 +2885,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Slovník, dějiny, divadlo, muzeum a na konci toho všeho republika.",
     flavor_zh: "一部词典，一部历史，一座剧院，一座博物馆，最后换来一个共和国。",
     flavor_de: "Ein Wörterbuch, eine Geschichte, ein Theater, ein Museum und am Ende eine Republik.",
-    description: "Check in at the Jan Hus Monument, Palacký Square, the Josef Jungmann Monument, the National Museum, the National Theatre, Vyšehrad Cemetery, the T. G. Masaryk Memorial and Lány Chateau, and collect at least 20 National Revival cards.",
-    description_cz: "Přihlaste se u Památníku Jana Husa, na Palackého náměstí, u Pomníku Josefa Jungmanna, v Národním muzeu, v Národním divadle, na Vyšehradském hřbitově, u Památníku Tomáše Garrigua Masaryka a na zámku Lány a sesbírejte alespoň 20 karet Národní obrození.",
-    description_zh: "打卡扬·胡斯纪念碑、帕拉茨基广场、约瑟夫·荣格曼纪念碑、国家博物馆、国家剧院、维谢赫拉德公墓、托马斯·马萨里克纪念像和拉尼城堡，并收集至少20张“民族复兴”卡片。",
-    description_de: "Checke am Jan-Hus-Denkmal, am Palacký-Platz, am Josef-Jungmann-Denkmal, im Nationalmuseum, im Nationaltheater, auf dem Vyšehrader Friedhof, an der T.-G.-Masaryk-Gedenkstätte und im Schloss Lány ein, und sammle mindestens 20 Karten der Kategorie Nationale Wiedergeburt.",
+    description: "Check in at the Jan Hus Monument, Palacký Square, the Josef Jungmann Monument, the Božena Němcová Statue, the National Museum, the National Theatre, Vyšehrad Cemetery, the T. G. Masaryk Memorial and Lány Chateau, and collect at least 20 National Revival cards.",
+    description_cz: "Přihlaste se u Památníku Jana Husa, na Palackého náměstí, u Pomníku Josefa Jungmanna, u Pomníku Boženy Němcové, v Národním muzeu, v Národním divadle, na Vyšehradském hřbitově, u Památníku Tomáše Garrigua Masaryka a na zámku Lány a sesbírejte alespoň 20 karet Národní obrození.",
+    description_zh: "打卡扬·胡斯纪念碑、帕拉茨基广场、约瑟夫·荣格曼纪念碑、鲍日娜·聂姆佐娃铜像、国家博物馆、国家剧院、维谢赫拉德公墓、托马斯·马萨里克纪念像和拉尼城堡，并收集至少20张“民族复兴”卡片。",
+    description_de: "Checke am Jan-Hus-Denkmal, am Palacký-Platz, am Josef-Jungmann-Denkmal, am Božena-Němcová-Denkmal, im Nationalmuseum, im Nationaltheater, auf dem Vyšehrader Friedhof, an der T.-G.-Masaryk-Gedenkstätte und im Schloss Lány ein, und sammle mindestens 20 Karten der Kategorie Nationale Wiedergeburt.",
     difficulty: "hard",
     check: (stats) => done(TRUTH_PREVAILS(stats)),
     progress: TRUTH_PREVAILS,

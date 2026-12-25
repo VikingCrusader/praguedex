@@ -65,6 +65,36 @@ Sedm parašutistů se pak ukrylo v kryptě pravoslavného chrámu v Resslově ul
 Danach versteckten sich sieben Fallschirmjäger in der Krypta der orthodoxen Kathedrale in der Resslova-Straße. Von einem aus den eigenen Reihen verraten, wurden sie am 18. Juni umstellt und hielten stundenlang gegen Hunderte SS-Männer stand. Die Einschusslöcher sind noch heute in der Mauer draußen zu sehen.`,
   },
 
+  wallet_celebrities: {
+    en: `All six portraits are the work of one man, the graphic artist Oldřich Kulhánek. In 1971 the secret police arrested him for his prints: he had drawn Stalin's face twisted out of shape. He spent a month in prison, and a court ordered eleven of his prints to be destroyed. Some twenty years later he was given the job of drawing the faces that every Czech carries around.
+
+An emperor, a teacher, a writer, a historian, an opera singer and a president. The writer, Božena Němcová, was short of money all her life. She now lives in everyone's wallet, and never stays there long.`,
+    cz: `Všech šest portrétů je dílem jednoho člověka, grafika Oldřicha Kulhánka. Roku 1971 ho StB zatkla kvůli jeho grafikám: nakreslil na nich pokřivenou Stalinovu tvář. Strávil měsíc ve vězení a soud nařídil jedenáct jeho listů zničit. Zhruba o dvacet let později dostal za úkol nakreslit tváře, které u sebe nosí každý Čech.
+
+Císař, učitel, spisovatelka, historik, operní pěvkyně a prezident. Spisovatelka Božena Němcová neměla celý život peníze. Dnes bydlí v každé peněžence a nikdy se tam dlouho nezdrží.`,
+    zh: `这六幅头像都出自同一个人，版画家奥尔德日赫·库尔哈内克。1971年，秘密警察因为他的版画逮捕了他：他把斯大林的脸画得歪七扭八。他坐了一个月的牢，法院还下令销毁他的十一幅作品。大约二十年后，他接到一份工作：画出每个捷克人都要随身带着的几张脸。
+
+一位皇帝，一位教育家，一位作家，一位历史学家，一位歌剧演员，一位总统。其中的作家鲍日娜·聂姆佐娃，一辈子都缺钱。如今她住在每个人的钱包里，只是从来住不久。`,
+    de: `Alle sechs Porträts stammen von einem Mann, dem Grafiker Oldřich Kulhánek. 1971 verhaftete ihn die Geheimpolizei wegen seiner Grafiken: Er hatte Stalins Gesicht verzerrt gezeichnet. Er saß einen Monat im Gefängnis, und ein Gericht ordnete an, elf seiner Blätter zu vernichten. Rund zwanzig Jahre später bekam er den Auftrag, die Gesichter zu zeichnen, die jeder Tscheche bei sich trägt.
+
+Ein Kaiser, ein Lehrer, eine Schriftstellerin, ein Historiker, eine Opernsängerin und ein Präsident. Der Schriftstellerin Božena Němcová fehlte es ihr Leben lang an Geld. Heute wohnt sie in jedem Portemonnaie und bleibt dort nie lange.`,
+  },
+
+  hundred_days_of_constitution: {
+    en: `On 11 March 1848 some three thousand people came to the St Wenceslas Baths in the rain and drew up a petition to the emperor. Two days later Metternich fell in Vienna, and on 15 March the emperor promised a constitution. In June the Slavs of the empire held a congress in Prague.
+
+It ended in June as well. After an open-air mass on the Horse Market, soldiers charged the crowd on Celetná Street, and barricades went up all over the city. The army shelled the Old Town from across the river, and on 17 June the insurgents surrendered. Ninety-eight days had passed since the meeting at the baths.`,
+    cz: `Jedenáctého března 1848 přišly do Svatováclavských lázní v dešti asi tři tisíce lidí a sestavily petici císaři. O dva dny později padl ve Vídni Metternich a 15. března císař slíbil konstituci. V červnu se v Praze sešel sjezd Slovanů z celé říše.
+
+V červnu to také skončilo. Po mši pod širým nebem na Koňském trhu zaútočili vojáci v Celetné ulici na dav a po celém městě vyrostly barikády. Armáda ostřelovala Staré Město přes řeku a 17. června se povstalci vzdali. Od schůze v lázních uplynulo devadesát osm dní.`,
+    zh: `1848年3月11日，大约三千人冒着雨来到圣瓦茨拉夫浴场，商量出一份给皇帝的请愿书。两天后，梅特涅在维也纳倒台；3月15日，皇帝答应给一部宪法。6月，帝国各地的斯拉夫人来布拉格开了大会。
+
+事情也在6月结束。马市上的露天弥撒散场后，士兵在采列特纳街冲向人群，街垒随即筑满全城。军队隔着河炮轰老城，6月17日，起义者投降。从浴场集会算起，一共九十八天。`,
+    de: `Am 11. März 1848 kamen im Regen rund dreitausend Menschen zum Wenzelsbad und stellten eine Petition an den Kaiser zusammen. Zwei Tage später stürzte in Wien Metternich, und am 15. März versprach der Kaiser eine Verfassung. Im Juni hielten die Slawen des Reiches in Prag einen Kongress ab.
+
+Im Juni war es auch zu Ende. Nach einer Messe unter freiem Himmel auf dem Rossmarkt gingen Soldaten in der Zeltnergasse auf die Menge los, und in der ganzen Stadt entstanden Barrikaden. Die Armee beschoss die Altstadt über den Fluss hinweg, und am 17. Juni ergaben sich die Aufständischen. Seit der Versammlung im Bad waren achtundneunzig Tage vergangen.`,
+  },
+
   may_barricades: {
     en: `On the morning of 5 May 1945, with the war almost over, Czech Radio broke into its broadcast with a call to every Czech to rise. Prague did: people tore up paving stones, overturned trams and threw up barricades across the city, and the radio building itself was fought over room by room.
 
@@ -128,16 +158,16 @@ Es folgten Schauprozesse. Die Politikerin Milada Horáková wurde 1950 in Pankr�
   truth_prevails: {
     en: `"Truth prevails" goes back to Jan Hus, who wrote in 1413 that truth conquers all, and to the Hussites who took up the words after him. Since the first years of the republic it has stood on the president's flag.
 
-The road from Hus to that flag ran through the National Revival: Josef Jungmann proved with his five-volume dictionary that Czech could carry science and poetry, František Palacký gave the nation its history, the National Museum and the National Theatre gave it a home. In 1918 the republic followed.`,
+The road from Hus to that flag ran through the National Revival: Josef Jungmann proved with his five-volume dictionary that Czech could carry science and poetry, František Palacký gave the nation its history, Božena Němcová gave it the book everyone loves, The Grandmother, and the National Museum and the National Theatre gave it a home. In 1918 the republic followed.`,
     cz: `Heslo „Pravda vítězí“ sahá k Janu Husovi, který roku 1413 napsal, že pravda vítězí nade vším, a k husitům, kteří ta slova převzali. Od prvních let republiky stojí na prezidentské standartě.
 
-Cesta od Husa k té standartě vedla přes národní obrození: Josef Jungmann svým pětisvazkovým slovníkem dokázal, že čeština unese vědu i poezii, František Palacký dal národu dějiny, Národní muzeum a Národní divadlo mu daly domov. V roce 1918 přišla republika.`,
+Cesta od Husa k té standartě vedla přes národní obrození: Josef Jungmann svým pětisvazkovým slovníkem dokázal, že čeština unese vědu i poezii, František Palacký dal národu dějiny, Božena Němcová knihu, kterou mají všichni rádi, Babičku, a Národní muzeum a Národní divadlo mu daly domov. V roce 1918 přišla republika.`,
     zh: `“真理必胜”可以追溯到扬·胡斯。他在1413年写道，真理战胜一切，后来胡斯派把这句话举了起来。从共和国建立之初起，它就写在总统旗上。
 
-从胡斯到这面旗，中间隔着整个民族复兴：荣格曼用五卷本词典证明了捷克语既能写科学也能写诗，帕拉茨基给这个民族写出了历史，国家博物馆和民族剧院给了它一个家。1918年，共和国来了。`,
+从胡斯到这面旗，中间隔着整个民族复兴：荣格曼用五卷本词典证明了捷克语既能写科学也能写诗，帕拉茨基给这个民族写出了历史，鲍日娜·聂姆佐娃写出了人人喜爱的《外祖母》，国家博物馆和国家剧院给了它一个家。1918年，共和国来了。`,
     de: `„Die Wahrheit siegt“ geht auf Jan Hus zurück, der 1413 schrieb, dass die Wahrheit alles besiegt, und auf die Hussiten, die die Worte nach ihm aufgriffen. Seit den ersten Jahren der Republik steht der Spruch auf der Standarte des Präsidenten.
 
-Der Weg von Hus zu dieser Standarte führte über die Nationale Wiedergeburt: Josef Jungmann bewies mit seinem fünfbändigen Wörterbuch, dass das Tschechische Wissenschaft und Dichtung tragen kann, František Palacký gab der Nation ihre Geschichte, das Nationalmuseum und das Nationaltheater gaben ihr ein Zuhause. 1918 folgte die Republik.`,
+Der Weg von Hus zu dieser Standarte führte über die Nationale Wiedergeburt: Josef Jungmann bewies mit seinem fünfbändigen Wörterbuch, dass das Tschechische Wissenschaft und Dichtung tragen kann, František Palacký gab der Nation ihre Geschichte, Božena Němcová das Buch, das alle lieben, Die Großmutter, und das Nationalmuseum und das Nationaltheater gaben ihr ein Zuhause. 1918 folgte die Republik.`,
   },
 
   mind_the_window: {

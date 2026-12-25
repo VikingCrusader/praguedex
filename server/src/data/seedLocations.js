@@ -833,22 +833,22 @@ Die Jubiläumsausstellung hinterließ Prag noch einige andere bleibende Geschenk
     description: {
       en: `Havlíčkovo náměstí is a square in Žižkov named after Karel Havlíček Borovský (1821–1856), the journalist, satirist and poet who became one of the heroes of the Czech national revival.
 
-Havlíček was the most influential Czech journalist of the revolutionary years around 1848. In his newspapers he used sharp irony and satire to criticise the Habsburg authorities and to argue for Czech rights and constitutional freedom. The government closed his papers, and in 1851 police took him into exile in Brixen, in South Tyrol. He spent four years there, and while he was away his wife Julie died. He returned in 1855 already gravely ill with tuberculosis and died the next year, aged 34. The authorities tried to keep his funeral quiet, but crowds came anyway, and the writer Božena Němcová laid a crown of thorns on his coffin.
+Havlíček was the most influential Czech journalist of the revolutionary years around 1848. In his newspapers he used sharp irony and satire to criticise the Habsburg authorities and to argue for Czech rights and constitutional freedom. The government closed his papers, and in 1851 police took him into exile in Brixen, in South Tyrol. He spent four years there, and while he was away his wife Julie died. He returned in 1855 already gravely ill with tuberculosis and died the next year, aged 34. The authorities tried to keep his funeral quiet, but crowds came anyway, and the writer Božena Němcová honoured him with a laurel wreath. Legend later turned it into a crown of thorns.
 
 🎁 Bonus: In exile Havlíček wrote the Tyrolean Elegies, a witty, bitter poem about his own arrest and deportation, which mocks the police so neatly that Czechs still quote it today. It is one of the founding works of the Czech tradition of surviving oppression through irony.`,
       cz: `Havlíčkovo náměstí je náměstí na Žižkově pojmenované po Karlu Havlíčkovi Borovském (1821–1856), novináři, satirikovi a básníkovi, který se stal jedním z hrdinů českého národního obrození.
 
-Havlíček byl nejvlivnějším českým novinářem revolučních let kolem roku 1848. Ve svých novinách používal ostrou ironii a satiru ke kritice habsburských úřadů a k obhajobě českých práv a ústavní svobody. Vláda jeho noviny zakázala a roku 1851 ho policie odvezla do vyhnanství v Brixenu v jižním Tyrolsku. Strávil tam čtyři roky a během jeho nepřítomnosti mu zemřela žena Julie. Vrátil se roku 1855 už vážně nemocný tuberkulózou a následujícího roku ve věku 34 let zemřel. Úřady se snažily jeho pohřeb utajit, ale davy přišly i tak a spisovatelka Božena Němcová mu položila na rakev trnovou korunu.
+Havlíček byl nejvlivnějším českým novinářem revolučních let kolem roku 1848. Ve svých novinách používal ostrou ironii a satiru ke kritice habsburských úřadů a k obhajobě českých práv a ústavní svobody. Vláda jeho noviny zakázala a roku 1851 ho policie odvezla do vyhnanství v Brixenu v jižním Tyrolsku. Strávil tam čtyři roky a během jeho nepřítomnosti mu zemřela žena Julie. Vrátil se roku 1855 už vážně nemocný tuberkulózou a následujícího roku ve věku 34 let zemřel. Úřady se snažily jeho pohřeb utajit, ale davy přišly i tak a spisovatelka Božena Němcová mu na rakev dala vavřínový věnec. Legenda z něj později udělala trnovou korunu.
 
 🎁 Bonus: Ve vyhnanství napsal Havlíček Tyrolské elegie, vtipnou i hořkou báseň o svém zatčení a odvezení, která se policii vysmívá tak trefně, že ji Češi dodnes citují. Je jedním ze zakladatelských děl české tradice přežívat útlak pomocí ironie.`,
       zh: `哈夫利切科广场是日什科夫的一个广场，以卡雷尔·哈夫利切克·博罗夫斯基（1821–1856）命名，他是记者、讽刺作家和诗人，后来成了捷克民族复兴的英雄之一。
 
-哈夫利切克是1848年前后革命年代最有影响力的捷克记者。他在自己办的报纸上，用犀利的反讽和讽刺批评哈布斯堡当局，为捷克人的权利和宪政自由据理力争。政府查封了他的报纸，1851年警察把他押送到南蒂罗尔的布里克森流放。他在那里待了四年，其间他的妻子尤莉叶去世。1855年他回来时已身患重病，得了肺结核，次年去世，年仅34岁。当局想让他的葬礼悄无声息，人群还是来了，作家博任娜·聂姆佐娃在他的灵柩上放了一顶荆冠。
+哈夫利切克是1848年前后革命年代最有影响力的捷克记者。他在自己办的报纸上，用犀利的反讽和讽刺批评哈布斯堡当局，为捷克人的权利和宪政自由据理力争。政府查封了他的报纸，1851年警察把他押送到南蒂罗尔的布里克森流放。他在那里待了四年，其间他的妻子尤莉叶去世。1855年他回来时已身患重病，得了肺结核，次年去世，年仅34岁。当局想让他的葬礼悄无声息，人群还是来了，作家鲍日娜·聂姆佐娃为他的灵柩献上了月桂花环。后来的传说，把它说成了一顶荆冠。
 
 🎁 彩蛋：流放期间，哈夫利切克写了《蒂罗尔哀歌》，一首关于自己被捕和押送的诗，既诙谐又苦涩，把警察挖苦得恰到好处，捷克人至今还在引用。它是捷克人用反讽熬过压迫这一传统的奠基之作之一。`,
       de: `Der Havlíček-Platz ist ein Platz in Žižkov, benannt nach Karel Havlíček Borovský (1821–1856), dem Journalisten, Satiriker und Dichter, der zu einem der Helden der tschechischen nationalen Wiedergeburt wurde.
 
-Havlíček war der einflussreichste tschechische Journalist der Revolutionsjahre um 1848. In seinen Zeitungen kritisierte er mit scharfer Ironie und Satire die habsburgischen Behörden und trat für tschechische Rechte und verfassungsmäßige Freiheit ein. Die Regierung verbot seine Blätter, und 1851 brachte ihn die Polizei ins Exil nach Brixen in Südtirol. Dort verbrachte er vier Jahre, und während seiner Abwesenheit starb seine Frau Julie. 1855 kehrte er bereits schwer an Tuberkulose erkrankt zurück und starb im folgenden Jahr mit 34 Jahren. Die Behörden versuchten, sein Begräbnis geheim zu halten, doch die Menschen kamen trotzdem in Scharen, und die Schriftstellerin Božena Němcová legte ihm eine Dornenkrone auf den Sarg.
+Havlíček war der einflussreichste tschechische Journalist der Revolutionsjahre um 1848. In seinen Zeitungen kritisierte er mit scharfer Ironie und Satire die habsburgischen Behörden und trat für tschechische Rechte und verfassungsmäßige Freiheit ein. Die Regierung verbot seine Blätter, und 1851 brachte ihn die Polizei ins Exil nach Brixen in Südtirol. Dort verbrachte er vier Jahre, und während seiner Abwesenheit starb seine Frau Julie. 1855 kehrte er bereits schwer an Tuberkulose erkrankt zurück und starb im folgenden Jahr mit 34 Jahren. Die Behörden versuchten, sein Begräbnis geheim zu halten, doch die Menschen kamen trotzdem in Scharen, und die Schriftstellerin Božena Němcová schmückte seinen Sarg mit einem Lorbeerkranz. Die Legende machte daraus später eine Dornenkrone.
 
 🎁 Bonus: Im Exil schrieb Havlíček die „Tiroler Elegien“, ein witziges und bitteres Gedicht über seine eigene Verhaftung und Verbannung, das die Polizei so treffend verspottet, dass die Tschechen es bis heute zitieren. Es gehört zu den Gründungswerken der tschechischen Tradition, Unterdrückung mit Ironie zu überleben.`,
     },
@@ -1511,22 +1511,22 @@ Einen einzigen Bürgermeister hat Prag erst seit 1784, als Kaiser Joseph II. die
     description: {
       en: `Bílek Villa in Hradčany is the house that the sculptor František Bílek designed for himself in 1911 as his home, studio and, in his own mind, a kind of temple. Its front is lined with columns shaped like sheaves of wheat, and there is nothing else quite like it in Prague.
 
-František Bílek (1872–1941) was a sculptor, graphic artist and architect linked with Czech Symbolism and Art Nouveau, but his work was driven above all by his own deeply personal religious vision. The villa is low and horizontal, and its wheat-sheaf columns stand for the cycle of growth, harvest, death and renewal that runs through all his art. Bílek was a friend of the Symbolist poet Otokar Březina and returned again and again to the figure of Jan Hus, whom he saw as a prophet of Czech spiritual life. He cared little for the art market and lived modestly for much of his life, supported by a small circle of admirers. Today the villa belongs to the Prague City Gallery and shows his sculptures, drawings and the furniture he carved for the house.
+František Bílek (1872–1941) was a sculptor, graphic artist and architect linked with Czech Symbolism and Art Nouveau, but his work was driven above all by his own deeply personal religious vision. The villa is low and horizontal, and its wheat-sheaf columns stand for the cycle of growth, harvest, death and renewal that runs through all his art. Bílek was a friend of the Symbolist poet Otokar Březina and returned again and again to the figure of Jan Hus, whom he saw as a prophet of Czech spiritual life. He cared little for the art market and lived modestly for much of his life, supported by a small circle of admirers. In front of the villa stands his group Comenius Bids Farewell to His Homeland: the great teacher had to go into exile after the Battle of White Mountain and never came home. Today the villa belongs to the Prague City Gallery and shows his sculptures, drawings and the furniture he carved for the house.
 
 🎁 Bonus: Bílek designed everything here himself, down to the furniture, and he wanted the whole house to be a single work of art with a spiritual message. Walking through it feels less like visiting a museum and more like stepping inside one man's private world of faith and imagination.`,
       cz: `Bílkova vila na Hradčanech je dům, který si sochař František Bílek roku 1911 navrhl jako svůj domov, ateliér a podle svého vlastního pojetí i jakýsi chrám. Její průčelí lemují sloupy ve tvaru snopů obilí a nic podobného v Praze není.
 
-František Bílek (1872–1941) byl sochař, grafik a architekt spojovaný s českým symbolismem a secesí, jeho dílo ale hnala především jeho vlastní, hluboce osobní náboženská vize. Vila je nízká a vodorovná a její sloupy ve tvaru snopů představují koloběh růstu, sklizně, smrti a obnovy, který prostupuje celé jeho umění. Bílek byl přítelem symbolistického básníka Otokara Březiny a znovu a znovu se vracel k postavě Jana Husa, v němž viděl proroka českého duchovního života. O trh s uměním se příliš nestaral a velkou část života žil skromně, podporován malým okruhem obdivovatelů. Dnes vila patří Galerii hlavního města Prahy a ukazuje jeho sochy, kresby i nábytek, který pro dům vyřezal.
+František Bílek (1872–1941) byl sochař, grafik a architekt spojovaný s českým symbolismem a secesí, jeho dílo ale hnala především jeho vlastní, hluboce osobní náboženská vize. Vila je nízká a vodorovná a její sloupy ve tvaru snopů představují koloběh růstu, sklizně, smrti a obnovy, který prostupuje celé jeho umění. Bílek byl přítelem symbolistického básníka Otokara Březiny a znovu a znovu se vracel k postavě Jana Husa, v němž viděl proroka českého duchovního života. O trh s uměním se příliš nestaral a velkou část života žil skromně, podporován malým okruhem obdivovatelů. Před vilou stojí jeho sousoší Komenský se loučí s vlastí: velký učitel musel po bitvě na Bílé hoře do vyhnanství a domů se už nevrátil. Dnes vila patří Galerii hlavního města Prahy a ukazuje jeho sochy, kresby i nábytek, který pro dům vyřezal.
 
 🎁 Bonus: Bílek tu všechno navrhl sám, až po nábytek, a chtěl, aby celý dům byl jediným uměleckým dílem s duchovním poselstvím. Procházka jím působí méně jako návštěva muzea a víc jako vstup do soukromého světa víry a představivosti jednoho člověka.`,
       zh: `城堡区的比尔克别墅，是雕塑家弗朗蒂谢克·比尔克在1911年为自己设计的房子，既是家，也是工作室，在他自己心目中还是一座神殿。它的立面排列着麦捆形状的柱子，布拉格再找不到第二座这样的房子。
 
-弗朗蒂谢克·比尔克（1872–1941）是雕塑家、版画家和建筑师，与捷克象征主义和新艺术运动有关，但推动他创作的首先是他自己那种极为个人化的宗教愿景。别墅低矮而横向舒展，麦捆柱象征着生长、收获、死亡与新生的循环，这个主题贯穿了他的全部艺术。比尔克是象征主义诗人奥托卡尔·布热齐纳的朋友，一次又一次地回到扬·胡斯这个人物，把他视为捷克精神生活的先知。他不太在意艺术市场，一生大部分时间过得很清贫，靠一小群仰慕者接济。如今别墅属于布拉格市立美术馆，展出他的雕塑、素描，以及他为这栋房子亲手雕刻的家具。
+弗朗蒂谢克·比尔克（1872–1941）是雕塑家、版画家和建筑师，与捷克象征主义和新艺术运动有关，但推动他创作的首先是他自己那种极为个人化的宗教愿景。别墅低矮而横向舒展，麦捆柱象征着生长、收获、死亡与新生的循环，这个主题贯穿了他的全部艺术。比尔克是象征主义诗人奥托卡尔·布热齐纳的朋友，一次又一次地回到扬·胡斯这个人物，把他视为捷克精神生活的先知。他不太在意艺术市场，一生大部分时间过得很清贫，靠一小群仰慕者接济。别墅前立着他的群像《夸美纽斯告别祖国》：白山之战以后，这位大教育家被迫流亡，再也没能回来。如今别墅属于布拉格市立美术馆，展出他的雕塑、素描，以及他为这栋房子亲手雕刻的家具。
 
 🎁 彩蛋：这里的一切都是比尔克亲自设计的，连家具也不例外，他希望整栋房子成为一件传达精神信息的完整艺术品。走在里面，与其说是参观博物馆，不如说是走进了一个人关于信仰与想象的私密世界。`,
       de: `Die Bílek-Villa auf dem Hradschin ist das Haus, das der Bildhauer František Bílek 1911 für sich selbst entwarf: als Wohnhaus, Atelier und, nach seinem eigenen Verständnis, als eine Art Tempel. Ihre Front säumen Säulen in Form von Weizengarben, und nichts sonst in Prag gleicht ihr so recht.
 
-František Bílek (1872–1941) war Bildhauer, Grafiker und Architekt und wird mit dem tschechischen Symbolismus und dem Jugendstil verbunden, doch angetrieben wurde sein Werk vor allem von seiner eigenen, zutiefst persönlichen religiösen Vision. Die Villa ist niedrig und waagerecht gestreckt, und ihre Garbensäulen stehen für den Kreislauf von Wachstum, Ernte, Tod und Erneuerung, der seine ganze Kunst durchzieht. Bílek war mit dem symbolistischen Dichter Otokar Březina befreundet und kehrte immer wieder zur Gestalt des Jan Hus zurück, in dem er einen Propheten des tschechischen geistigen Lebens sah. Um den Kunstmarkt kümmerte er sich wenig und lebte einen Großteil seines Lebens bescheiden, unterstützt von einem kleinen Kreis von Bewunderern. Heute gehört die Villa der Galerie der Hauptstadt Prag und zeigt seine Skulpturen, Zeichnungen und die Möbel, die er für das Haus schnitzte.
+František Bílek (1872–1941) war Bildhauer, Grafiker und Architekt und wird mit dem tschechischen Symbolismus und dem Jugendstil verbunden, doch angetrieben wurde sein Werk vor allem von seiner eigenen, zutiefst persönlichen religiösen Vision. Die Villa ist niedrig und waagerecht gestreckt, und ihre Garbensäulen stehen für den Kreislauf von Wachstum, Ernte, Tod und Erneuerung, der seine ganze Kunst durchzieht. Bílek war mit dem symbolistischen Dichter Otokar Březina befreundet und kehrte immer wieder zur Gestalt des Jan Hus zurück, in dem er einen Propheten des tschechischen geistigen Lebens sah. Um den Kunstmarkt kümmerte er sich wenig und lebte einen Großteil seines Lebens bescheiden, unterstützt von einem kleinen Kreis von Bewunderern. Vor der Villa steht seine Figurengruppe Comenius nimmt Abschied von der Heimat: Der große Lehrer musste nach der Schlacht am Weißen Berg ins Exil und kehrte nie zurück. Heute gehört die Villa der Galerie der Hauptstadt Prag und zeigt seine Skulpturen, Zeichnungen und die Möbel, die er für das Haus schnitzte.
 
 🎁 Bonus: Bílek entwarf hier alles selbst, bis hin zu den Möbeln, und wollte, dass das ganze Haus ein einziges Kunstwerk mit geistlicher Botschaft ist. Ein Rundgang fühlt sich weniger wie ein Museumsbesuch an als wie der Schritt in die private Welt des Glaubens und der Vorstellungskraft eines einzelnen Menschen.`,
     },
@@ -47288,7 +47288,7 @@ Roku 1992 vyhrála konkurz na budovu skupina kolem Linhartovy nadace a architekt
 
 大厅大约在1927年作为Roxy电影院开张，名字借自纽约刚刚落成的那座巨型电影宫。第一共和国时期，这栋楼里还有一家餐厅和一个以舞会出名的舞厅，同时也是犹太文化协会Beth-Haam的“人民之家”。共产党时代，布拉格电影学院FAMU在这里拍片。到了九十年代初，房子已经破败不堪，地下大厅整个泡在水里。
 
-1992年，以林哈特基金会和建筑师扬·迈尔为核心的一群人赢下了这栋楼的招标，把水抽干，在这里开起了“Roxy实验空间”。1992年6月13日，美国朋克乐队Fugazi在这里演了第一场。Roxy从此成了革命后的布拉格学会“出去玩”的地方之一：Public Enemy、Faithless、弗朗兹·费迪南、Yeah Yeah Yeahs和约翰·凯尔都在这个舞台上演出过，欧洲各地的DJ也轮番登场；楼上的NoD画廊、剧场和咖啡馆，则撑起了名字里“实验”的那一半。2011年，俱乐部因为安全规定和噪音问题差点被关掉，问题整改之后，音乐照旧。同一栋楼里还有Lokál Dlouhááá，一家2009年开业、长约七十米的啤酒馆。
+1992年，以林哈特基金会和建筑师扬·迈尔为核心的一群人赢下了这栋楼的招标，把水抽干，在这里开起了“Roxy实验空间”。1992年6月13日，美国朋克乐队Fugazi在这里演了第一场。Roxy从此成了革命后的布拉格学会“出去玩”的地方之一：Public Enemy、Faithless、弗朗兹·斐迪南、Yeah Yeah Yeahs和约翰·凯尔都在这个舞台上演出过，欧洲各地的DJ也轮番登场；楼上的NoD画廊、剧场和咖啡馆，则撑起了名字里“实验”的那一半。2011年，俱乐部因为安全规定和噪音问题差点被关掉，问题整改之后，音乐照旧。同一栋楼里还有Lokál Dlouhááá，一家2009年开业、长约七十米的啤酒馆。
 
 🎁 彩蛋：布拉格人爱讲一个故事：电影院的建筑师战前移民美国，在纽约照着这里盖了一座几乎一模一样的Roxy。可惜日期不配合：纽约那座近六千座的Roxy早在1927年3月就开张了，设计师是芝加哥建筑师沃尔特·阿尔施拉格。真要说有什么东西横渡了大西洋，那也只是名字，而且是从西往东。`,
       de: `Hinter einer unscheinbaren Altstadtfassade in der Dlouhá 33 führt eine Treppe hinab in einen runden Saal, der schon Kino, Ballsaal, Drehort einer Filmhochschule und überflutete Ruine war und seit 1992 der bekannteste Club Prags ist. Das Haus hat viele Leben gelebt, und die meisten davon spielten sich nach Einbruch der Dunkelheit ab.
@@ -47634,7 +47634,7 @@ Zpěv je akustika, ne kouzlo: voda, která kape z horní mísy, dopadá na bronz
 🎁 Bonus: Zahrada kolem ní je v zimě zavřená, takže fontána zpívá jen v teplejších měsících. Poslouchej pozorně, zvuk je tichý: za rušného letního odpoledne jsou turisté obvykle hlasitější než bronz.`,
       zh: `布拉格城堡皇家花园里，安娜王后夏宫前面，立着一座青铜喷泉：上下两层水盆，顶上站着一个吹风笛的小人。它叫"歌唱喷泉"，你要是蹲下来把耳朵凑过去，就会发现它名副其实。
 
-费迪南一世国王在1562年下令建造它，放在他为王后夏宫前修建的花园里。设计者是意大利人弗朗切斯科·特尔齐，1568年由布尔诺的铸钟匠托马什·雅罗什用青铜铸成，他本来以铸教堂大钟闻名。费迪南没能等到它完工，直到16世纪70年代喷泉里才通上水。水盆上满是人物、面具和动物，它被认为是阿尔卑斯山以北最精美的文艺复兴喷泉之一。
+斐迪南一世国王在1562年下令建造它，放在他为王后夏宫前修建的花园里。设计者是意大利人弗朗切斯科·特尔齐，1568年由布尔诺的铸钟匠托马什·雅罗什用青铜铸成，他本来以铸教堂大钟闻名。斐迪南没能等到它完工，直到16世纪70年代喷泉里才通上水。水盆上满是人物、面具和动物，它被认为是阿尔卑斯山以北最精美的文艺复兴喷泉之一。
 
 所谓"唱歌"其实是声学，不是魔法：水从上层盆里滴下来，打在下面的青铜盆上，让它轻轻作响。一位铸钟匠做的喷泉，至今还有点像一口钟。
 
@@ -49112,6 +49112,234 @@ Es ist eine Pegelstation. Wasser aus der Moldau fließt durch einen Kanal in ein
 Das Warten hatte sich gelohnt. Hinter dem großen Fenster zur Straße konnten Passanten zusehen, wie ein Stift den Wasserstand auf eine langsam rotierende Trommel zeichnete, und daneben hingen Thermometer, Barometer und Hygrometer, alles kostenlos. Der Schriftsteller Adolf Branald erinnerte sich, wie sie sich in den 1920er-Jahren als Jungen davor drängten, wenn das Wasser stieg und die violett schreibende Spitze zitterte. In den 1960er-Jahren stand die Trommel still, und das Fenster war verstaubt. 2003 wurde das Häuschen repariert, und seit 2006 meldet eine automatische Station darin den Wasserstand alle zehn Minuten an den Wetterdienst.
 
 🎁 Bonus: Schauen Sie ganz nach oben. Auf der Kupferkuppel sitzt eine Krone und darüber eine Wetterfahne in Form eines Hundekopfs, die bis heute zeigt, woher der Wind weht. Zum Glück kam niemand an sie heran. Schon 1910, als die Instrumente noch gar nicht liefen, hatten Vandalen nämlich die Zeiger der Pegeluhr verbogen.`,
+    },
+  },
+  {
+    // User's coordinates, 2026-12-25 (in front of the chateau). Sources:
+    // cs/en.wikipedia (Arcibiskupský zámek Kroměříž, Kroměříž Castle,
+    // Podzámecká zahrada, Květná zahrada, Flaying of Marsyas), kromeriz.eu for
+    // the banknote. The Chateau Garden is free all year.
+    name: 'Kroměříž',
+    slug: 'kromeriz',
+    localizedNames: { cz: 'Kroměříž', zh: '克罗梅日什', de: 'Kremsier' },
+    labels: ['city', 'baroque', 'park', 'outside'],
+    coordinates: { lat: 49.29864645480166, lng: 17.393155529137385 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Kroměříž_Castle',
+    description: {
+      en: `Most small Moravian towns are content with a church and a decent pub. Kroměříž has a palace, two gardens on the UNESCO list and a Titian. The bishops of Olomouc wanted somewhere pleasant to live, preferably at a little distance from Olomouc, and they did not believe in doing things by halves.
+
+In 1643 it nearly all ended. Swedish troops took the town, plundered it and burned most of it down. Bishop Karl of Liechtenstein-Kastelkorn started again and had the palace rebuilt in the Baroque style, much as it stands today. On a marshy piece of ground he laid out the Flower Garden, with an arcade 244 metres long and forty-four statues on top. The inscription over the old entrance, from 1675, invites guests in and mentions that it was not cheap. In 1673 he also bought a large painting by the aged Titian, The Flaying of Marsyas, which had earlier been a prize in a lottery. Hardly anyone abroad knew where it was for more than two centuries.
+
+The largest hall was meant for banquets, with ceiling paintings and twenty-two chandeliers. In the winter of 1848 other guests moved in: the first elected parliament of the Austrian Empire, driven out of Vienna by the uprising there. For more than three months the deputies sat under the chandeliers and wrote a constitution. On the morning of 7 March 1849 they found the hall locked and soldiers waiting. The hall is still called the Assembly Hall, and the square in front of the palace is Assembly Square.
+
+The tower, 84 metres high, was set on fire by retreating German soldiers in the last days of the Second World War. The townspeople put the fire out. Behind the palace the Chateau Garden runs down to the river Morava, 64 hectares of old trees, ponds and peacocks, and it is free all year round.
+
+🎁 Bonus: Miloš Forman shot parts of Amadeus here, with the palace playing the emperor's residence in Vienna. Mozart himself never came to Kroměříž. If you can't come either, look in your wallet: the tower of the palace is on the back of the thousand-crown note.`,
+      cz: `Většině moravských městeček stačí kostel a slušná hospoda. Kroměříž má zámek, dvě zahrady na seznamu UNESCO a jednoho Tiziana. Olomoučtí biskupové chtěli někde příjemně bydlet, nejlépe kousek od Olomouce, a nic nedělali napůl.
+
+Roku 1643 to málem všechno skončilo. Švédské vojsko město dobylo, vyplenilo a z větší části vypálilo. Biskup Karel z Lichtensteinu-Kastelkornu začal znovu a dal zámek přestavět barokně, zhruba do dnešní podoby. Na bažinatém pozemku založil Květnou zahradu s kolonádou dlouhou 244 metrů a čtyřiačtyřiceti sochami na atice. Nápis nad starým vchodem z roku 1675 zve hosty dál a zmiňuje, že to nebylo zadarmo. Roku 1673 koupil také velký obraz starého Tiziana, Apollo a Marsyas, který byl předtím výhrou v loterii. V cizině pak víc než dvě století skoro nikdo nevěděl, kde je.
+
+Největší sál byl určený k hostinám, má malovaný strop a dvaadvacet lustrů. V zimě roku 1848 se do něj nastěhovali jiní hosté: první volený parlament Rakouského císařství, který z Vídně vyhnalo tamní povstání. Víc než tři měsíce seděli poslanci pod lustry a psali ústavu. Sedmého března 1849 ráno našli sál zamčený a před ním vojáky. Dodnes se mu říká Sněmovní sál a náměstí před zámkem je Sněmovní.
+
+Věž vysokou 84 metrů zapálili v posledních dnech druhé světové války ustupující němečtí vojáci. Kroměřížané ji uhasili. Za zámkem se až k řece Moravě táhne Podzámecká zahrada, 64 hektarů starých stromů, rybníků a pávů, a vstup je po celý rok zdarma.
+
+🎁 Bonus: Miloš Forman tu natáčel část Amadea a zámek si zahrál císařskou rezidenci ve Vídni. Mozart sám v Kroměříži nikdy nebyl. Pokud se sem nedostanete ani vy, podívejte se do peněženky: zámecká věž je na rubu tisícikoruny.`,
+      zh: `摩拉维亚的小城，大多有座教堂、有家像样的酒馆，也就满足了。克罗梅日什有一座宫殿、两座列入世界遗产的花园，还有一幅提香。奥洛穆茨的主教们想找个舒服的地方住，最好离奥洛穆茨稍远一点，而且他们做事从来不肯只做一半。
+
+1643年，这一切差点就没了。瑞典军队攻下小城，抢了一遍，又烧掉了大半。主教利希滕施泰因-卡斯特尔科恩的卡雷尔从头再来，把宫殿重建成巴洛克式，大体就是今天的样子。他又在一块沼泽地上修了花之园，柱廊长244米，顶上站着四十四尊雕像。旧入口上方有1675年的铭文，请客人进来，顺便提了一句：花了不少钱。1673年，他还买下了提香晚年的一幅大画《剥马西亚斯的皮》，这幅画之前是一次抽奖的奖品。此后两百多年，国外几乎没人知道它在哪里。
+
+最大的那间厅本来是摆宴席用的，天花板上画满了画，挂着二十二盏吊灯和壁灯。1848年冬天，搬进来另一批客人：奥地利帝国第一届选举产生的议会，因为维也纳起义，被迫换了地方。三个多月里，议员们坐在灯下写宪法。1849年3月7日早上，他们发现大厅锁上了，外面等着士兵。这间厅今天还叫议会厅，宫殿前的广场叫议会广场。
+
+城堡的塔楼高84米，二战最后几天，撤退的德军放火烧它，是城里人把火扑灭的。宫殿背后，城堡花园一直延伸到摩拉瓦河边，64公顷的老树、池塘和孔雀，全年免费开放。
+
+🎁 彩蛋：米洛什·福尔曼的《莫扎特传》有一部分就在这里拍摄，这座宫殿在片中扮演维也纳的皇宫。莫扎特本人倒是从来没到过克罗梅日什。如果你也来不了，不妨翻翻钱包：一千克朗钞票的背面，就印着这里的塔楼。`,
+      de: `Den meisten mährischen Kleinstädten genügen eine Kirche und ein anständiges Wirtshaus. Kremsier hat ein Schloss, zwei Gärten auf der Welterbeliste und einen Tizian. Die Bischöfe von Olmütz wollten angenehm wohnen, am liebsten ein Stück von Olmütz entfernt, und halbe Sachen waren nicht ihre Art.
+
+1643 wäre beinahe alles vorbei gewesen. Schwedische Truppen nahmen die Stadt ein, plünderten sie und brannten sie zum größten Teil nieder. Bischof Karl von Liechtenstein-Kastelkorn fing von vorn an und ließ das Schloss im Barockstil neu errichten, ungefähr so, wie es heute dasteht. Auf sumpfigem Boden legte er den Blumengarten an, mit einer 244 Meter langen Kolonnade und vierundvierzig Statuen obenauf. Die Inschrift über dem alten Eingang von 1675 bittet die Gäste herein und erwähnt nebenbei, dass es nicht billig war. 1673 kaufte er außerdem ein großes Gemälde des alten Tizian, Die Schindung des Marsyas, das zuvor der Preis in einer Lotterie gewesen war. Im Ausland wusste danach mehr als zwei Jahrhunderte lang kaum jemand, wo es war.
+
+Der größte Saal war für Festessen gedacht, mit Deckengemälden und zweiundzwanzig Leuchtern. Im Winter 1848 zogen andere Gäste ein: das erste gewählte Parlament des Kaisertums Österreich, das der Aufstand aus Wien vertrieben hatte. Mehr als drei Monate saßen die Abgeordneten unter den Leuchtern und schrieben an einer Verfassung. Am Morgen des 7. März 1849 fanden sie den Saal verschlossen und Soldaten davor. Er heißt bis heute Reichstagssaal, auf Tschechisch Sněmovní sál, und der Platz vor dem Schloss trägt denselben Namen.
+
+Den 84 Meter hohen Turm steckten abziehende deutsche Soldaten in den letzten Tagen des Zweiten Weltkriegs in Brand. Die Kremsierer löschten ihn. Hinter dem Schloss zieht sich der Schlossgarten bis zum Fluss March hinunter, 64 Hektar mit alten Bäumen, Teichen und Pfauen, das ganze Jahr über bei freiem Eintritt.
+
+🎁 Bonus: Miloš Forman drehte hier einen Teil von Amadeus, und das Schloss spielte die Wiener Hofburg. Mozart selbst war nie in Kremsier. Wer es auch nicht schafft, kann in den Geldbeutel schauen: Der Schlossturm ist auf der Rückseite des Tausend-Kronen-Scheins.`,
+    },
+  },
+  {
+    // Added 2026-12-25 with the user's coordinates. Sources: cs.wikipedia (Pomník
+    // Boženy Němcové (Praha), Slovanský ostrov), prague.eu for sculptor and year.
+    name: 'Božena Němcová Statue',
+    slug: 'pomnik-bozeny-nemcove',
+    localizedNames: { cz: 'Pomník Boženy Němcové', zh: '鲍日娜·聂姆佐娃铜像', de: 'Božena-Němcová-Denkmal' },
+    labels: ['monument', 'sculpture', 'national-revival'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.07989506655375, lng: 14.412643604959868 },
+    rarity: 'common',
+    xpReward: 10,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Pomn%C3%ADk_Bo%C5%BEeny_N%C4%9Bmcov%C3%A9_(Praha)',
+    description: {
+      en: `On the lawn in front of the Žofín Palace, a bronze woman strides out with her skirts flying, a book in one hand and a bunch of flowers in the other. This is Božena Němcová, author of The Grandmother, the best-loved book in Czech. She seems to be late for something, possibly for a ball.
+
+The place is well chosen. In 1843, newly arrived in Prague, she came to her first ball here on the island and met the poet Václav Bolemír Nebeský. She was soon writing in Czech herself. She collected folk tales in the villages, wrote The Grandmother in a cold rented room, and died poor in 1862.
+
+The statue took longer than the book. A competition was announced in 1940, but none of the designs was good enough. A second one, in 1941, went no better. Only the third, after 1948, had a winner, the sculptor Karel Pokorný, with the architect Jaroslav Fragner. A younger sculptor, Jan Koblasa, recalled that Pokorný made several versions: Morning, then Against the Wind, then Betrayed. The one that was cast in bronze shows Němcová the fighter, as the Communist journalist Julius Fučík had described her, and that suited the 1950s perfectly. It has stood here since 1955.
+
+🎁 Bonus: Němcová is also on the 500-koruna note. If you have one with you, hold it up next to the statue. The woman on the note looks calm and a little tired. The one on the lawn has no time for that.`,
+      cz: `Na trávníku před palácem Žofín vykračuje bronzová žena s vlajícími sukněmi, v jedné ruce knihu, v druhé kytici. Je to Božena Němcová, autorka Babičky, nejmilovanější české knihy. Vypadá, že někam jde pozdě, možná na ples.
+
+Místo je vybrané dobře. Roku 1843, krátce po příchodu do Prahy, přišla sem na ostrov na svůj první ples a seznámila se tu s básníkem Václavem Bolemírem Nebeským. Brzy sama začala psát česky. Po vesnicích sbírala pohádky, Babičku napsala ve studeném podnájmu a roku 1862 zemřela v bídě.
+
+Socha dala víc práce než kniha. Roku 1940 byla vypsána soutěž, ale žádný návrh neuspěl. Druhá, v roce 1941, nedopadla o nic lépe. Vítěze měla až třetí, po roce 1948: sochaře Karla Pokorného s architektem Jaroslavem Fragnerem. Mladší sochař Jan Koblasa vzpomínal, že Pokorný udělal několik verzí: Jitro, potom Proti větru, potom Zrazená. Do bronzu se dostala Němcová bojující, jak ji popsal komunistický novinář Julius Fučík, a to se padesátým létům náramně hodilo. Stojí tu od roku 1955.
+
+🎁 Bonus: Němcová je i na pětisetkorunové bankovce. Máte-li ji u sebe, podržte ji vedle sochy. Žena na bankovce je klidná a trochu unavená. Ta na trávníku na to nemá čas.`,
+      zh: `若菲因宫前的草坪上，一位青铜女子正大步往前走，裙摆飞扬，一手拿着书，一手握着一束花。她是鲍日娜·聂姆佐娃，《外祖母》的作者，这是捷克人最喜爱的一本书。看样子她赶着去什么地方，说不定是一场舞会。
+
+这个位置选得很好。1843年，刚到布拉格不久的她来岛上参加了自己的第一场舞会，在这里认识了诗人瓦茨拉夫·博莱米尔·内贝斯基。没过多久，她自己也开始用捷克语写作。她到乡下收集童话，在冰冷的出租屋里写出《外祖母》，1862年在贫困中去世。
+
+做这尊像，比写那本书费的时间还长。1940年办了一次征稿，没有一份方案入选。1941年再办一次，还是没有。直到1948年以后的第三次，才选出了雕塑家卡雷尔·波科尔尼和建筑师雅罗斯拉夫·弗拉格纳的方案。年轻一辈的雕塑家扬·科布拉萨回忆，波科尔尼前后做过好几稿：先是“清晨”，然后是“迎风”，再后来是“遭人背叛”。最后铸成铜像的，是“战斗的聂姆佐娃”。这个形象来自共产党记者尤利乌斯·伏契克的描写，50年代的人看了非常满意。1955年起，她就站在这里。
+
+🎁 彩蛋：聂姆佐娃的头像也印在五百克朗的钞票上。身上要是正好有一张，可以举到铜像旁边比一比。钞票上的她很平静，有一点疲倦。草坪上的这一位，可没有时间疲倦。`,
+      de: `Auf dem Rasen vor dem Palais Žofín schreitet eine Frau aus Bronze mit wehenden Röcken aus, in der einen Hand ein Buch, in der anderen einen Blumenstrauß. Es ist Božena Němcová, die Autorin von Die Großmutter, dem meistgeliebten tschechischen Buch. Sie scheint irgendwo zu spät zu kommen, vielleicht zu einem Ball.
+
+Der Ort ist gut gewählt. 1843, kurz nach ihrer Ankunft in Prag, kam sie auf die Insel zu ihrem ersten Ball und lernte hier den Dichter Václav Bolemír Nebeský kennen. Bald schrieb sie selbst auf Tschechisch. Sie sammelte in den Dörfern Märchen, schrieb Die Großmutter in einem kalten Mietzimmer und starb 1862 in Armut.
+
+Das Denkmal brauchte länger als das Buch. 1940 wurde ein Wettbewerb ausgeschrieben, doch kein Entwurf genügte. Beim zweiten, 1941, lief es nicht besser. Erst der dritte, nach 1948, hatte einen Sieger: den Bildhauer Karel Pokorný mit dem Architekten Jaroslav Fragner. Der jüngere Bildhauer Jan Koblasa erinnerte sich, dass Pokorný mehrere Fassungen schuf: Morgen, dann Gegen den Wind, dann Die Verratene. In Bronze gegossen wurde schließlich die kämpfende Němcová, wie sie der kommunistische Journalist Julius Fučík beschrieben hatte, und das passte bestens in die fünfziger Jahre. Seit 1955 steht sie hier.
+
+🎁 Bonus: Němcová ist auch auf dem 500-Kronen-Schein zu sehen. Wer einen dabeihat, kann ihn neben die Statue halten. Die Frau auf dem Schein wirkt ruhig und ein wenig müde. Die auf dem Rasen hat dafür keine Zeit.`,
+    },
+  },
+  {
+    // Added 2026-12-25 with the user's coordinates. Sources: Martin Jindra (ÚSTR),
+    // Aktuálně.cz 28 March 2022 (idea, delay, unveiling, the figures), cs.wikipedia
+    // (František Bílek; list of public art in Hradčany: 1926, sandstone).
+    name: 'Comenius Bids Farewell to His Homeland',
+    slug: 'komensky-se-louci-s-vlasti',
+    localizedNames: { cz: 'Komenský se loučí s vlastí', zh: '夸美纽斯告别祖国', de: 'Comenius nimmt Abschied von der Heimat' },
+    labels: ['monument', 'sculpture', 'early-modern'],
+    district: 'Praha 6',
+    quarter: 'Hradčany',
+    coordinates: { lat: 50.0951151028003, lng: 14.408660021475798 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: '',
+    description: {
+      en: `On a slope above the tram tracks, a tall man in a long robe looks up at the sky. He is Comenius, the great teacher, taking his leave of Bohemia. He has been taking his leave here since 1926. Few people have ever needed so long to get out of the door.
+
+Jan Amos Comenius was a priest of the Unity of the Brethren. After the Battle of White Mountain only one faith was allowed in the country, and in 1628 he went into exile. He wrote textbooks for half of Europe and never came home. The sculptor František Bílek showed him with a few of the faithful crouching at his back: a woman in pain, a child, and an older, determined man who looks remarkably like Bílek himself.
+
+Bílek decided in about 1915 to put the group in front of his own house, and he hoped for public money to pay for it. He applied more than once and never got any. It took ten years before the sandstone figures were ready. On 28 March 1926, Comenius's birthday, a procession with Hussite banners came all the way from the Hus Monument on Old Town Square to see them unveiled, and at the end everybody sang the national anthem.
+
+🎁 Bonus: This spot was first meant for somebody else, a Moses deep in thought. He stayed behind in the studio, and since 1937 he has been sitting in Pařížská Street beside the Old-New Synagogue. When you go to see him, you will know whose place he lost.`,
+      cz: `Na svahu nad tramvajovými kolejemi stojí vysoký muž v dlouhém rouchu a dívá se k nebi. Je to Komenský, učitel národů, a loučí se s vlastí. Loučí se tu od roku 1926. Málokomu trvalo tak dlouho, než vyšel ze dveří.
+
+Jan Amos Komenský byl knězem Jednoty bratrské. Po bitvě na Bílé hoře směla v zemi zůstat jen jedna víra a roku 1628 odešel do vyhnanství. Psal učebnice pro půl Evropy a domů se už nevrátil. Sochař František Bílek ho zobrazil s hloučkem věrných, kteří se mu krčí za zády: je tu žena s bolestným výrazem, dítě a starší, odhodlaný muž, nápadně podobný samotnému Bílkovi.
+
+Někdy kolem roku 1915 se Bílek rozhodl, že sousoší postaví před vlastním domem, a doufal, že na ně dostane veřejné peníze. Nedostal je ani napoprvé, ani potom. Trvalo deset let, než byly pískovcové postavy hotové. Dne 28. března 1926, v den Komenského narozenin, přišel na odhalení průvod s husitskými korouhvemi až od Husova pomníku na Staroměstském náměstí a na závěr všichni zpívali státní hymnu.
+
+🎁 Bonus: Původně tu měl být někdo jiný, zamyšlený Mojžíš. Ten zůstal v ateliéru a od roku 1937 sedí v Pařížské ulici vedle Staronové synagogy. Až se na něj půjdete podívat, budete vědět, o čí místo přišel.`,
+      zh: `电车轨道旁的斜坡上，一个身穿长袍的高个子男人正抬头望天。他是大教育家夸美纽斯，正在向祖国告别。从1926年起，他就在这里告别了。出个门要花这么久的人，实在不多见。
+
+扬·阿莫斯·夸美纽斯是弟兄会的牧师。白山之战以后，这个国家只准有一种信仰，1628年，他踏上了流亡的路。他给半个欧洲写了课本，自己却再也没有回来。雕塑家弗朗蒂谢克·比尔克让几个忠实的追随者蜷缩在他身后：一个神情痛苦的女人，一个孩子，还有一个目光坚定、上了年纪的男人，长得和比尔克本人非常像。
+
+大约1915年，比尔克决定把这组群像立在自己家门前，并指望公家出一笔钱。他申请了不止一次，一次也没有拿到。等到这几尊砂岩人像完工，已经过去了十年。1926年3月28日是夸美纽斯的生日，一支举着胡斯派旗帜的队伍从老城广场的胡斯纪念碑一路走来，参加揭幕，最后所有人一起唱了国歌。
+
+🎁 彩蛋：这个位置本来是留给别人的，那是一尊正在沉思的摩西。摩西后来一直待在工作室里，1937年才搬到巴黎大街，坐在老新犹太会堂旁边。你去看他的时候，就知道他的位置是让给谁了。`,
+      de: `Auf einem Hang über den Straßenbahngleisen steht ein großer Mann in langem Gewand und blickt zum Himmel. Es ist Comenius, der große Lehrer, und er nimmt Abschied von der Heimat. Das tut er hier seit 1926. Kaum jemand hat je so lange gebraucht, um zur Tür hinauszukommen.
+
+Johann Amos Comenius war Priester der Brüderunität. Nach der Schlacht am Weißen Berg war im Land nur noch ein Glaube erlaubt, und 1628 ging er ins Exil. Er schrieb Schulbücher für halb Europa und kehrte nie zurück. Der Bildhauer František Bílek zeigt ihn mit einigen Getreuen, die sich hinter seinem Rücken ducken: eine Frau mit schmerzvollem Gesicht, ein Kind und ein älterer, entschlossener Mann, der Bílek selbst auffallend ähnlich sieht.
+
+Um 1915 beschloss Bílek, die Gruppe vor seinem eigenen Haus aufzustellen, und hoffte auf öffentliches Geld. Er bekam es nicht, auch nicht beim nächsten Versuch. Zehn Jahre dauerte es, bis die Sandsteinfiguren fertig waren. Am 28. März 1926, dem Geburtstag von Comenius, zog eine Prozession mit hussitischen Bannern vom Hus-Denkmal auf dem Altstädter Ring bis hierher zur Enthüllung, und am Ende sangen alle die Nationalhymne.
+
+🎁 Bonus: Der Platz war ursprünglich für einen anderen gedacht, einen Moses in tiefem Nachdenken. Er blieb im Atelier zurück und sitzt seit 1937 in der Pařížská-Straße neben der Altneu-Synagoge. Wer ihn besucht, weiß nun, an wen er seinen Platz verloren hat.`,
+    },
+  },
+  {
+    // Added 2026-12-25 with the user's coordinates. Sources: cs.wikipedia
+    // (Kaiserštejnský palác: 1978, Jan Simota; Ema Destinnová), en.wikipedia
+    // (Emmy Destinn: the Met, the passport), turistika.cz and hmdb.org (the plaque).
+    name: 'Emmy Destinn Memorial Bust',
+    slug: 'pametni-deska-emy-destinnove',
+    localizedNames: { cz: 'Pamětní deska s bustou Emy Destinnové', zh: '埃米·德斯汀纪念胸像', de: 'Gedenktafel mit Büste von Emmy Destinn' },
+    labels: ['monument', 'sculpture', 'national-revival'],
+    district: 'Praha 1',
+    quarter: 'Malá Strana',
+    coordinates: { lat: 50.08794030026463, lng: 14.404713781508747 },
+    rarity: 'common',
+    xpReward: 10,
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Emmy_Destinn',
+    description: {
+      en: `Look up at the front of the Kaiserstein Palace on Malostranské Square and a bronze lady looks back over the trams. This is Emmy Destinn, one of the great sopranos of her day. She lived in this house from 1908 to 1914, when she was not singing in Berlin, London or New York, which was not often.
+
+She was born in Prague in 1878 as Emilie Kittlová and took the name of her singing teacher as a thank-you. At twenty she was turned down by the National Theatre in Prague. She went to Berlin the same year and became a star there. At the Metropolitan Opera in New York she sang with Enrico Caruso, and in 1910 the two of them gave the first performance of Puccini's The Girl of the Golden West. The National Theatre had made her an honorary member by then.
+
+During the First World War she had links with the Czech resistance. The Austrian authorities took away her passport and kept her at her chateau in South Bohemia. When she was allowed to sing again in 1918, she ended her concerts with the Czech anthem. The plaque of pink marble and the bust above it, by the sculptor Jan Simota, were put up in 1978, a hundred years after she was born.
+
+🎁 Bonus: In 1925 President Masaryk came to see her at her chateau. Today he is on the 5,000-koruna note and she is on the 2,000. It must have been one of the most valuable visits in Czech history.`,
+      cz: `Když se na Malostranském náměstí podíváte nahoru na průčelí Kaiserštejnského paláce, dívá se odtud přes tramvaje bronzová dáma. Je to Ema Destinnová, jedna z největších sopranistek své doby. V tomhle domě bydlela v letech 1908 až 1914, pokud zrovna nezpívala v Berlíně, Londýně nebo New Yorku, což nebylo často.
+
+Narodila se v Praze roku 1878 jako Emilie Kittlová a z vděčnosti přijala jméno své učitelky zpěvu. Ve dvaceti ji v pražském Národním divadle odmítli. Ještě téhož roku odešla do Berlína a stala se tam hvězdou. V Metropolitní opeře v New Yorku zpívala s Enrikem Carusem a roku 1910 spolu vystoupili v prvním provedení Pucciniho Děvčete ze Zlatého západu. To už byla čestnou členkou Národního divadla.
+
+Za první světové války byla ve spojení s českým odbojem. Rakouské úřady jí vzaly pas a musela zůstat na svém zámku v jižních Čechách. Když roku 1918 směla znovu zpívat, končila koncerty českou hymnou. Deska z růžového mramoru s bustou od sochaře Jana Simoty byla odhalena roku 1978, sto let po jejím narození.
+
+🎁 Bonus: Roku 1925 ji na zámku navštívil prezident Masaryk. Dnes je on na pětitisícové bankovce a ona na dvoutisícové. Byla to nejspíš jedna z nejcennějších návštěv v českých dějinách.`,
+      zh: `在小城广场上抬头看凯撒斯坦宫的正面，会看到一位青铜女士正越过电车望着你。她是埃米·德斯汀，那个时代最出色的女高音之一。1908年到1914年，她就住在这栋楼里。当然，得是她没在柏林、伦敦或纽约唱歌的时候，而这种时候并不多。
+
+她1878年生在布拉格，本名埃米莉·基特洛娃，为了感谢自己的声乐老师，她改用了老师的姓。二十岁那年，布拉格的国家剧院没有要她。她当年就去了柏林，在那里成了明星。在纽约大都会歌剧院，她和恩里科·卡鲁索同台，1910年，两人一起首演了普契尼的《西部女郎》。那时候，国家剧院早已请她当了荣誉成员。
+
+第一次世界大战期间，她和捷克的地下抵抗组织有来往。奥地利当局没收了她的护照，让她待在自己南波希米亚的城堡里。1918年她重新登台，每次音乐会结束，都要唱捷克国歌。墙上的粉色大理石牌和上方的胸像出自雕塑家扬·西莫塔之手，1978年揭幕，正好是她诞生一百年。
+
+🎁 彩蛋：1925年，马萨里克总统到她的城堡登门拜访。如今他印在五千克朗上，她印在两千克朗上。这大概是捷克历史上最值钱的一次做客。`,
+      de: `Wer auf dem Malostranské náměstí an der Fassade des Palais Kaiserstein hinaufschaut, dem blickt über die Straßenbahnen hinweg eine Dame aus Bronze entgegen. Es ist Emmy Destinn, eine der großen Sopranistinnen ihrer Zeit. Von 1908 bis 1914 wohnte sie in diesem Haus, wenn sie nicht gerade in Berlin, London oder New York sang, und das kam selten vor.
+
+Geboren wurde sie 1878 in Prag als Emilie Kittlová, und aus Dankbarkeit nahm sie den Namen ihrer Gesangslehrerin an. Mit zwanzig wurde sie am Prager Nationaltheater abgelehnt. Noch im selben Jahr ging sie nach Berlin und wurde dort ein Star. An der Metropolitan Opera in New York sang sie mit Enrico Caruso, und 1910 standen beide in der Uraufführung von Puccinis Das Mädchen aus dem goldenen Westen auf der Bühne. Da war sie längst Ehrenmitglied des Nationaltheaters.
+
+Im Ersten Weltkrieg hatte sie Verbindungen zum tschechischen Widerstand. Die österreichischen Behörden nahmen ihr den Pass ab, und sie musste auf ihrem Schloss in Südböhmen bleiben. Als sie 1918 wieder auftreten durfte, beendete sie ihre Konzerte mit der tschechischen Hymne. Die Tafel aus rosa Marmor mit der Büste des Bildhauers Jan Simota wurde 1978 enthüllt, hundert Jahre nach ihrer Geburt.
+
+🎁 Bonus: 1925 besuchte Präsident Masaryk sie auf ihrem Schloss. Heute ist er auf dem 5.000-Kronen-Schein zu sehen und sie auf dem 2.000er. Es war wohl einer der wertvollsten Besuche der tschechischen Geschichte.`,
+    },
+  },
+  {
+    name: 'Pštrossova Street',
+    slug: 'pstrossova-ulice',
+    localizedNames: { cz: 'Pštrossova ulice', zh: '普什特罗斯街', de: 'Pštrossova-Straße' },
+    labels: ['street', 'national-revival'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.078473481217245, lng: 14.415990911550718 },
+    rarity: 'common',
+    xpReward: 10,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Pštrossova',
+    description: {
+      en: `Two hundred years ago you could have found this street with your eyes shut. This was the tanners' quarter, and leather in the making does not smell of roses. Today the street smells of coffee, and halfway along, where it splits in two, there is a tiny square where nobody seems to be in a hurry.
+
+It used to be called Second Tanners' Street. Its present name, given in 1869, belongs to a tanning family who had their leather factory here. František Václav Pštross was born in this street, and in 1861 he became mayor of Prague. Under him the town hall began to do its business in Czech, and good Czech was required of anyone who wanted a job there. He died in office at the age of forty. Some of the houses still belonged to his family in the twentieth century.
+
+On the little square stands a low white house with red window frames, two storeys high among neighbours of four and five. The composer Josef Bohuslav Foerster lived there as a boy, and today it is a film school. The school building on the corner of Vojtěšská Street made history in September 1890. In two rented classrooms, 51 girls began their lessons at Minerva, the first grammar school for girls in Central Europe. The writer Eliška Krásnohorská had fought for it for years, while others warned that studying would make women less feminine. A plaque on the corner remembers her.
+
+🎁 Bonus: The mayor's surname sounds exactly like pštros, the Czech word for ostrich. So if a local tells you to turn left into Ostrich Street, they are not making fun of you.`,
+      cz: `Před dvěma sty lety byste tuhle ulici našli i poslepu. Bývala to čtvrť jirchářů a koželuhů a kůže při zpracování růžemi zrovna nevoní. Dnes je tu cítit káva a uprostřed, kde se ulice rozdvojuje, je malinké náměstí, na kterém jako by nikdo nikam nespěchal.
+
+Dřív se jí říkalo Druhá jirchářská. Dnešní jméno dostala roku 1869 po koželužské rodině, která tu měla továrnu na kůže. František Václav Pštross se v téhle ulici narodil a roku 1861 se stal pražským purkmistrem. Za něj začala radnice úřadovat česky a kdo na ní chtěl pracovat, musel umět dobře česky. Zemřel v úřadě, bylo mu čtyřicet. Některé domy patřily jeho rodině ještě ve dvacátém století.
+
+Na náměstíčku stojí nízký bílý dům s červenými rámy oken, jednopatrový mezi čtyř- a pětipatrovými sousedy. Jako dítě tu bydlel skladatel Josef Bohuslav Foerster, dnes je v něm filmová škola. Školní budova na rohu Vojtěšské ulice se zapsala do dějin v září 1890. Ve dvou pronajatých třídách tu začalo 51 dívek chodit do Minervy, prvního dívčího gymnázia ve střední Evropě. Spisovatelka Eliška Krásnohorská o něj bojovala celé roky, zatímco jiní varovali, že studiem žena ztrácí ženskost. Na rohu ji připomíná pamětní deska.
+
+🎁 Bonus: Purkmistrovo příjmení zní úplně stejně jako pštros. Když vás tedy někdo pošle do Pštrosí ulice, neudělal si z vás legraci.`,
+      zh: `两百年前，闭着眼睛也能找到这条街。这一带是皮匠区，鞣皮子的气味可不好闻。如今街上飘的是咖啡香，走到一半，路分成两岔，中间有个小小的广场，好像谁都不赶时间。
+
+这条街从前叫“第二皮匠街”。1869年改成现在的名字，来自在这里开皮革厂的一户人家。弗朗蒂谢克·瓦茨拉夫·普什特罗斯就生在这条街上，1861年当上了布拉格市长。在他任上，市政厅开始用捷克语办公，想进去工作，先得捷克语过关。他在任上去世，才四十岁。直到二十世纪，街上还有几栋房子归他们家所有。
+
+小广场边有一栋矮房子，白墙红窗框，只有两层，夹在四五层的邻居中间。作曲家约瑟夫·博胡斯拉夫·弗尔斯特小时候住在这里，现在是一所电影学校。沃伊切赫街拐角的那栋校舍，1890年9月创造了历史：租来的两间教室里，51个女孩开始上课。这就是“密涅瓦”，中欧第一所女子文理中学。女作家伊丽什卡·克拉斯诺霍尔斯卡为它奔走了好些年，而反对的人警告说，女人念了书，就不像女人了。街角有一块牌子纪念她。
+
+🎁 彩蛋：市长的姓，念起来和捷克语的“鸵鸟”一模一样。所以要是有本地人叫你左拐进鸵鸟街，那可不是在逗你。`,
+      de: `Vor zweihundert Jahren hätte man diese Straße mit geschlossenen Augen gefunden. Hier war das Viertel der Gerber, und Leder in Arbeit duftet nicht gerade nach Rosen. Heute riecht es nach Kaffee, und in der Mitte, wo sich die Straße teilt, liegt ein winziger Platz, auf dem es niemand eilig zu haben scheint.
+
+Früher hieß sie Zweite Gerbergasse. Den heutigen Namen bekam sie 1869 nach einer Gerberfamilie, die hier ihre Lederfabrik hatte. František Václav Pštross wurde in dieser Straße geboren und 1861 Prager Bürgermeister. Unter ihm begann das Rathaus auf Tschechisch zu arbeiten, und wer dort eine Stelle wollte, musste gut Tschechisch können. Er starb im Amt, mit vierzig Jahren. Einige Häuser gehörten seiner Familie noch im zwanzigsten Jahrhundert.
+
+An dem kleinen Platz steht ein niedriges weißes Haus mit roten Fensterrahmen, zweigeschossig zwischen vier- und fünfgeschossigen Nachbarn. Als Kind wohnte hier der Komponist Josef Bohuslav Foerster, heute ist es eine Filmschule. Das Schulgebäude an der Ecke zur Vojtěšská-Straße schrieb im September 1890 Geschichte. In zwei gemieteten Klassenzimmern begann für 51 Mädchen der Unterricht an der Minerva, dem ersten Mädchengymnasium Mitteleuropas. Die Schriftstellerin Eliška Krásnohorská hatte jahrelang dafür gekämpft, während andere warnten, das Studieren mache Frauen unweiblich. An der Ecke erinnert eine Tafel an sie.
+
+🎁 Bonus: Der Name des Bürgermeisters klingt genau wie pštros, das tschechische Wort für den Vogel Strauß. Wer also in die Straußenstraße geschickt wird, wird nicht auf den Arm genommen.`,
     },
   },
 ];

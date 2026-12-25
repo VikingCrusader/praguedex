@@ -34733,6 +34733,15 @@ export const historyEvents = [
     ],
     "relatedLandmarks": [
       {
+        "slug": "komensky-se-louci-s-vlasti",
+        "relation": {
+          "en": "Bílek's sculpture of the day he left for exile",
+          "cz": "Bílkovo sousoší o dni, kdy odcházel do vyhnanství",
+          "zh": "比尔克的群像，刻的是他离开祖国的那一刻",
+          "de": "Bíleks Figurengruppe über den Aufbruch ins Exil"
+        }
+      },
+      {
         "slug": "narodni-pedagogicke-muzeum-komenskeho",
         "relation": {
           "en": "A museum and library in the Lesser Town devoted to Comenius",
@@ -46582,7 +46591,7 @@ export const historyEvents = [
       "de": "Der Kaiser starb und hinterließ seinem Sohn einen Rat: nichts verändern. Als Erstes musste die Hymne geändert werden. Sein Name kam darin vor."
     },
     "summary": {
-      "zh": "[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]首演以后不到三个月，正式的国歌唱不下去了。1835年3月2日凌晨，弗朗茨皇帝在维也纳去世，六十七岁。[[b]]《天佑吾皇弗朗茨》还在，弗朗茨没有了。[[/b]]\n\n他在位四十三年。在布拉格，四十岁以下的人没见过别的皇帝。他[[link:the-empire-is-gone-1806]]亲手解散了一个帝国[[/link]]，好在提前给自己备了另一个。他把女儿[[link:napoleons-father-in-law-1812]]嫁给了拿破仑[[/link]]，后来又跟这位女婿打仗。\n\n他爱穿普通人的外套，喜欢摆弄花草，大家叫他“好皇帝弗朗茨”。他也爱读警察送来的密报。[[link:a-christmas-present-from-the-emperor-1819]]博尔扎诺[[/link]]教学生自己动脑子，就是被他撤了职。\n\n临终前两天的夜里，他花了四个多小时交代后事，还给长子费迪南留了一封信：\n\n[[quote:0]]\n\n信里还嘱咐，大小事情，都要先听听梅特涅首相的意见。历史学家认为，这封信多半就是梅特涅起草的。[[b]]换句话说，梅特涅建议新皇帝多听梅特涅的。[[/b]]\n\n费迪南四十一岁，从小患有癫痫，身体一直不好。他会说五种语言，会弹琴、画画，待人和气，可是没有能力治理一个帝国。父亲心里清楚，仍然坚持让长子继位：规矩就是规矩。\n\n于是，国家交给了一个小小的会议，由两位大公、梅特涅和科洛弗拉特伯爵替皇帝拿主意。这位伯爵，就是当年号召大家[[link:as-if-there-were-no-museum-1818]]办博物馆[[/link]]的那一位。他和梅特涅合不来，一个要往东，另一个就要往西。[[b]]“什么都别改”，就这样真的做到了。[[/b]]\n\n只有国歌非改不可。海顿的曲子留着，歌词得换个名字。送上来的稿子有十四份，选中的那位作者是普鲁士国王的臣民，据说维也纳人为此很不痛快。不到一年，又换了一份。[[b]]皇帝说什么都别改，国歌先改了两回。[[/b]]\n\n在布拉格，波希米亚的贵族代表们四月就决定，要给先帝立一座纪念碑。立成什么样，商量了将近十年。历史学家帕拉茨基建议，干脆盖一座科学和艺术的宫殿，没有谈成。最后，新修的河堤上立起一座喷泉，像教堂的尖塔，皇帝骑着马待在里面，脚下围着一圈雕像，代表波希米亚的各个地区。[[b]]揭幕的时候，他已经去世十五年了。[[/b]]",
+      "zh": "[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]首演以后不到三个月，正式的国歌唱不下去了。1835年3月2日凌晨，弗朗茨皇帝在维也纳去世，六十七岁。[[b]]《天佑吾皇弗朗茨》还在，弗朗茨没有了。[[/b]]\n\n他在位四十三年。在布拉格，四十岁以下的人没见过别的皇帝。他[[link:the-empire-is-gone-1806]]亲手解散了一个帝国[[/link]]，好在提前给自己备了另一个。他把女儿[[link:napoleons-father-in-law-1812]]嫁给了拿破仑[[/link]]，后来又跟这位女婿打仗。\n\n他爱穿普通人的外套，喜欢摆弄花草，大家叫他“好皇帝弗朗茨”。他也爱读警察送来的密报。[[link:a-christmas-present-from-the-emperor-1819]]博尔扎诺[[/link]]教学生自己动脑子，就是被他撤了职。\n\n临终前两天的夜里，他花了四个多小时交代后事，还给长子斐迪南留了一封信：\n\n[[quote:0]]\n\n信里还嘱咐，大小事情，都要先听听梅特涅首相的意见。历史学家认为，这封信多半就是梅特涅起草的。[[b]]换句话说，梅特涅建议新皇帝多听梅特涅的。[[/b]]\n\n斐迪南四十一岁，从小患有癫痫，身体一直不好。他会说五种语言，会弹琴、画画，待人和气，可是没有能力治理一个帝国。父亲心里清楚，仍然坚持让长子继位：规矩就是规矩。\n\n于是，国家交给了一个小小的会议，由两位大公、梅特涅和科洛弗拉特伯爵替皇帝拿主意。这位伯爵，就是当年号召大家[[link:as-if-there-were-no-museum-1818]]办博物馆[[/link]]的那一位。他和梅特涅合不来，一个要往东，另一个就要往西。[[b]]“什么都别改”，就这样真的做到了。[[/b]]\n\n只有国歌非改不可。海顿的曲子留着，歌词得换个名字。送上来的稿子有十四份，选中的那位作者是普鲁士国王的臣民，据说维也纳人为此很不痛快。不到一年，又换了一份。[[b]]皇帝说什么都别改，国歌先改了两回。[[/b]]\n\n在布拉格，波希米亚的贵族代表们四月就决定，要给先帝立一座纪念碑。立成什么样，商量了将近十年。历史学家帕拉茨基建议，干脆盖一座科学和艺术的宫殿，没有谈成。最后，新修的河堤上立起一座喷泉，像教堂的尖塔，皇帝骑着马待在里面，脚下围着一圈雕像，代表波希米亚的各个地区。[[b]]揭幕的时候，他已经去世十五年了。[[/b]]",
       "en": "Less than three months after [[link:where-is-my-home-1834]]\"Where Is My Home\"[[/link]] was first sung, the official anthem could no longer be sung at all. In the early hours of 2 March 1835 Emperor Francis died in Vienna, aged sixty-seven. [[b]]\"God Save Emperor Francis\" was still there. Francis was not.[[/b]]\n\nHe had reigned for forty-three years. Nobody in Prague under forty had known another emperor. He had [[link:the-empire-is-gone-1806]]dissolved one empire with his own hand[[/link]], having taken care to get himself another one first. He had [[link:napoleons-father-in-law-1812]]married his daughter to Napoleon[[/link]] and then gone to war with his son-in-law.\n\nHe liked to wear an ordinary man's coat and to potter about with plants, and people called him \"good Emperor Francis\". He also liked to read what the police sent him. It was he who dismissed [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] for teaching students to use their own heads.\n\nTwo nights before the end he spent more than four hours putting his affairs in order. He also left a letter for his eldest son, Ferdinand:\n\n[[quote:0]]\n\nThe letter told him, too, to decide nothing without first hearing Prince Metternich, the chancellor. Historians think that most of it was drafted by Metternich. [[b]]In other words, Metternich advised the new emperor to listen to Metternich.[[/b]]\n\nFerdinand was forty-one. He had suffered from epilepsy since childhood and had never been strong. He spoke five languages, played music, drew well and was kind to everyone, but he wasn't able to govern an empire. His father knew it and still insisted that the eldest son must follow him. Rules were rules.\n\nSo the state was handed to a small conference. Two archdukes, Metternich and Count Kolowrat made up the emperor's mind for him. This was the same Kolowrat who had once called on everyone to [[link:as-if-there-were-no-museum-1818]]found a museum[[/link]]. He and Metternich couldn't stand each other, and whatever one of them wanted, the other didn't. [[b]]That is how \"change nothing\" really came true.[[/b]]\n\nOnly the anthem had to change. Haydn's tune could stay, but the words needed a new name. Fourteen drafts were on the table. The author who was chosen turned out to be a subject of the king of Prussia, and the Viennese are said to have resented it. In less than a year there was another version. [[b]]The emperor had said to change nothing, and the anthem changed twice.[[/b]]\n\nIn Prague the Bohemian Estates decided as early as April to put up a monument to him. What it should look like took them nearly ten years. The historian Palacký suggested a palace for science and the arts instead, but nothing came of it. In the end a fountain like a church spire rose on the new embankment, with the emperor on horseback inside it and a ring of statues at his feet for the regions of Bohemia. [[b]]By the time it was unveiled he had been dead for fifteen years.[[/b]]",
       "cz": "Necelé tři měsíce po premiéře písně [[link:where-is-my-home-1834]]Kde domov můj[[/link]] už se nedala zpívat hymna úřední. Brzy ráno 2. března 1835 zemřel ve Vídni císař František, bylo mu šedesát sedm let. [[b]]„Bůh zachovej císaře Františka“ tu ještě bylo. František už ne.[[/b]]\n\nVládl třiačtyřicet let. Nikdo v Praze, komu bylo pod čtyřicet, jiného císaře nezažil. [[link:the-empire-is-gone-1806]]Jednu říši vlastní rukou rozpustil[[/link]], ale předtím si pro jistotu pořídil druhou. Dceru [[link:napoleons-father-in-law-1812]]provdal za Napoleona[[/link]] a pak šel proti zeti do války.\n\nRád nosil obyčejný občanský kabát a rád se staral o květiny, a lidé mu říkali „dobrý císař František“. Rád také četl, co mu posílala policie. Právě on odvolal [[link:a-christmas-present-from-the-emperor-1819]]Bolzana[[/link]], protože učil studenty myslet vlastní hlavou.\n\nDvě noci před smrtí přes čtyři hodiny pořádal své záležitosti. Nejstaršímu synovi Ferdinandovi zanechal dopis:\n\n[[quote:0]]\n\nDopis mu také ukládal, aby o ničem nerozhodoval, dokud nevyslechne kancléře Metternicha. Historici soudí, že většinu textu sepsal právě Metternich. [[b]]Jinými slovy, Metternich novému císaři radil, aby poslouchal Metternicha.[[/b]]\n\nFerdinandovi bylo jednačtyřicet. Od dětství trpěl epilepsií a zdraví nikdy neměl pevné. Mluvil pěti jazyky, hrál na nástroje, dobře kreslil a ke každému byl laskavý, ale řídit říši nedokázal. Otec to věděl, a přesto trval na tom, že nastoupí nejstarší syn. Pravidla jsou pravidla.\n\nStát tedy převzala malá konference. Za císaře rozhodovali dva arcivévodové, Metternich a hrabě Kolovrat, tentýž, který kdysi vyzval k [[link:as-if-there-were-no-museum-1818]]založení muzea[[/link]]. Ti dva se nesnášeli, a co chtěl jeden, to druhý nechtěl. [[b]]Tak se „nic neměnit“ doopravdy splnilo.[[/b]]\n\nZměnit se musela jen hymna. Haydnova melodie mohla zůstat, ale slova potřebovala nové jméno. Sešlo se čtrnáct návrhů. Vybraný autor byl poddaný pruského krále a Vídeňané to prý těžce nesli. Za necelý rok přišla další verze. [[b]]Císař řekl nic neměnit a hymna se změnila dvakrát.[[/b]]\n\nV Praze rozhodli čeští stavové už v dubnu, že mu postaví pomník. O tom, jak má vypadat, se radili skoro deset let. Historik Palacký navrhoval raději palác věd a umění, ale sešlo z toho. Nakonec vyrostla na novém nábřeží kašna podobná kostelní věži, uvnitř císař na koni a pod ním kruh soch za jednotlivé kraje Čech. [[b]]Když ji odhalili, byl už patnáct let po smrti.[[/b]]",
       "de": "Keine drei Monate nachdem [[link:where-is-my-home-1834]]„Wo ist meine Heimat“[[/link]] zum ersten Mal erklungen war, ließ sich die offizielle Hymne nicht mehr singen. In den frühen Morgenstunden des 2. März 1835 starb in Wien Kaiser Franz, siebenundsechzig Jahre alt. [[b]]„Gott erhalte Franz den Kaiser“ gab es noch. Franz nicht mehr.[[/b]]\n\nEr hatte dreiundvierzig Jahre regiert. Niemand in Prag, der unter vierzig war, hatte einen anderen Kaiser erlebt. [[link:the-empire-is-gone-1806]]Ein Reich hatte er eigenhändig aufgelöst[[/link]] und sich vorher zur Sicherheit ein zweites zugelegt. Seine Tochter hatte er [[link:napoleons-father-in-law-1812]]mit Napoleon verheiratet[[/link]], um dann gegen den Schwiegersohn in den Krieg zu ziehen.\n\nEr trug gern einen einfachen bürgerlichen Rock und kümmerte sich gern um seine Pflanzen, und die Leute nannten ihn den „guten Kaiser Franz“. Gern las er auch, was die Polizei ihm schickte. Er war es, der [[link:a-christmas-present-from-the-emperor-1819]]Bolzano[[/link]] entließ, weil dieser seine Studenten lehrte, selbst zu denken.\n\nZwei Nächte vor dem Ende ordnete er mehr als vier Stunden lang seine Angelegenheiten. Seinem ältesten Sohn Ferdinand hinterließ er einen Brief:\n\n[[quote:0]]\n\nDer Brief trug ihm auch auf, nichts zu entscheiden, ohne vorher den Staatskanzler Metternich zu hören. Historiker nehmen an, dass er zum größten Teil von Metternich stammt. [[b]]Mit anderen Worten: Metternich riet dem neuen Kaiser, auf Metternich zu hören.[[/b]]\n\nFerdinand war einundvierzig. Seit der Kindheit litt er an Epilepsie, und gesund war er nie gewesen. Er sprach fünf Sprachen, musizierte, zeichnete gut und war zu jedermann freundlich, aber ein Reich regieren konnte er nicht. Sein Vater wusste das und bestand trotzdem darauf, dass der älteste Sohn ihm nachfolgte. Regel ist Regel.\n\nSo übernahm eine kleine Konferenz den Staat. Zwei Erzherzöge, Metternich und Graf Kolowrat entschieden für den Kaiser. Es war derselbe Kolowrat, der einst alle aufgerufen hatte, [[link:as-if-there-were-no-museum-1818]]ein Museum zu gründen[[/link]]. Er und Metternich konnten einander nicht ausstehen, und was der eine wollte, wollte der andere nicht. [[b]]So wurde „verändere nichts“ tatsächlich wahr.[[/b]]\n\nNur die Hymne musste geändert werden. Haydns Melodie konnte bleiben, aber der Text brauchte einen neuen Namen. Vierzehn Entwürfe lagen vor. Der Dichter, den man auswählte, war ein Untertan des Königs von Preußen, und das sollen ihm die Wiener übel genommen haben. Nach weniger als einem Jahr gab es die nächste Fassung. [[b]]Der Kaiser hatte gesagt, man solle nichts verändern, und die Hymne änderte sich zweimal.[[/b]]\n\nIn Prag beschlossen die böhmischen Stände schon im April, ihm ein Denkmal zu setzen. Wie es aussehen sollte, darüber berieten sie fast zehn Jahre. Der Historiker Palacký schlug stattdessen einen Palast der Wissenschaften und Künste vor, doch daraus wurde nichts. Am Ende wuchs an der neuen Uferstraße ein Brunnen empor wie ein Kirchturm, darin der Kaiser zu Pferd und ihm zu Füßen ein Kreis von Statuen für die Regionen Böhmens. [[b]]Als er enthüllt wurde, war der Kaiser seit fünfzehn Jahren tot.[[/b]]"
@@ -46598,7 +46607,7 @@ export const historyEvents = [
         "attribution": {
           "en": "Emperor Francis to his son Ferdinand, 1835",
           "cz": "Císař František synu Ferdinandovi, 1835",
-          "zh": "弗朗茨皇帝写给儿子费迪南，1835年",
+          "zh": "弗朗茨皇帝写给儿子斐迪南，1835年",
           "de": "Kaiser Franz an seinen Sohn Ferdinand, 1835"
         }
       }
@@ -46881,7 +46890,7 @@ export const historyEvents = [
       "de": "Ein König wollte auf die Prager Burg kommen, um gekrönt zu werden. Vorher musste ein anderer König die Koffer packen."
     },
     "summary": {
-      "zh": "1836年，[[link:change-nothing-1835]]新皇帝费迪南[[/link]]要来布拉格，戴上波希米亚的王冠。城堡得收拾出来：典礼要办，宴会要开，整个宫廷都要住进来。[[b]]可是城堡里住着人，还是一位国王。[[/b]]\n\n这位查理十世，原来是法国国王。[[link:the-congress-dances-1814]]拿破仑被送去圣赫勒拿岛[[/link]]以后，波旁家的人重新坐稳了王位。[[link:the-ham-was-only-painted-1792]]上了断头台的路易十六[[/link]]，是他们的大哥。二弟路易十八当了十年国王，还算小心，保留了宪法和议会。1824年他一死，轮到了小弟查理十世。\n\n法国人能忍受国王回来，却不想把革命以前的日子也过回去。查理十世偏偏想。他拿出大笔国家的钱，补偿革命时丢了土地的贵族，又给教会撑腰，亵渎圣物可以判死刑。1830年选举，他的人输了，7月，他干脆管制报纸，解散新选出来的议会，还改了选举的规矩。法国人可不买账：仗打过了，血也流过了，他这一改，不等于又回到革命前了吗？巴黎人筑起街垒，打了三天，把他赶下了台。[[b]]查理十世的运气比他大哥好一点，至少保住了脑袋。[[/b]]\n\n他带着儿子、儿媳和两个孙辈，先逃到英格兰，又搬到苏格兰。1832年10月，费迪南的父亲弗朗茨请他们来布拉格，在城堡里让出了一层楼。\n\n王冠没了，规矩还在。想见国王，得先给一位公爵写信，等候安排，和从前在巴黎一样。[[b]]法国的宫廷，就在布拉格的这一层楼里继续开着。[[/b]]\n\n1833年5月，法国作家夏多布里昂来看望他，在查理大桥上碰见了散步的老国王：\n\n[[quote:0]]\n\n一天晚上，夏多布里昂提起一件旧事：九年前在巴黎，他去拜见，却被拦在了门外。老国王听了有些动容，安慰他说：\n\n[[quote:1]]\n\n三年后，要走的是国王自己。请他来的老皇帝已经去世，新皇帝要加冕，城堡要用。1836年春天，一家人离开了布拉格。孙子从前的家庭教师[[link:citizens-of-prague-400-million-years-ago-1846]]巴兰德[[/link]]留了下来。他在河边捡到过一块化石，从此迷上了布拉格的石头。\n\n9月1日，费迪南的车队进了城。[[link:the-winter-of-the-cholera-1831]]霍乱[[/link]]也回来了，外国贵客几乎都没敢来。[[b]]宫廷在城里的那些天，病人和死者只在夜里往外抬。[[/b]]\n\n筹备典礼的是波希米亚的最高长官霍泰克伯爵，本来该由他和大主教一起，给国王戴上王冠。加冕前两天，他的哥哥去世了，他要服丧，不能到场。[[b]]顶替他的，偏偏是他的对头科洛弗拉特伯爵。[[/b]]\n\n9月7日早上六点，炮声和钟声响遍全城。八位布拉格市民撑着华盖，费迪南走在下面，进了圣维特大教堂。仪式照的还是查理四世定下的规矩。戴上王冠以后，全场欢呼三遍，宴会摆进了旧皇宫的大厅。费迪南身体一直不好，这一天却撑了下来。梅特涅的夫人在日记里说，他很平静，看不出累。\n\n后来的阅兵和舞会，他因为感冒没有去。有一个地方，他倒去了两回：小城区的工业展览，摆的是本地工厂和作坊的新产品。[[b]]他在那里买了三千多盾的东西。[[/b]]\n\n[[link:not-czech-enough-1836]]马哈[[/link]]也想看加冕，为此推迟了去上班的日子。\n\n查理十世还在路上，躲着霍乱往南走。10月，他到了靠近亚得里亚海的戈里齐亚，没过多久就染上了霍乱。11月6日，他死在那里，七十九岁。[[b]]同一天，马哈死在利托梅日采。[[/b]]",
+      "zh": "1836年，[[link:change-nothing-1835]]新皇帝斐迪南[[/link]]要来布拉格，戴上波希米亚的王冠。城堡得收拾出来：典礼要办，宴会要开，整个宫廷都要住进来。[[b]]可是城堡里住着人，还是一位国王。[[/b]]\n\n这位查理十世，原来是法国国王。[[link:the-congress-dances-1814]]拿破仑被送去圣赫勒拿岛[[/link]]以后，波旁家的人重新坐稳了王位。[[link:the-ham-was-only-painted-1792]]上了断头台的路易十六[[/link]]，是他们的大哥。二弟路易十八当了十年国王，还算小心，保留了宪法和议会。1824年他一死，轮到了小弟查理十世。\n\n法国人能忍受国王回来，却不想把革命以前的日子也过回去。查理十世偏偏想。他拿出大笔国家的钱，补偿革命时丢了土地的贵族，又给教会撑腰，亵渎圣物可以判死刑。1830年选举，他的人输了，7月，他干脆管制报纸，解散新选出来的议会，还改了选举的规矩。法国人可不买账：仗打过了，血也流过了，他这一改，不等于又回到革命前了吗？巴黎人筑起街垒，打了三天，把他赶下了台。[[b]]查理十世的运气比他大哥好一点，至少保住了脑袋。[[/b]]\n\n他带着儿子、儿媳和两个孙辈，先逃到英格兰，又搬到苏格兰。1832年10月，斐迪南的父亲弗朗茨请他们来布拉格，在城堡里让出了一层楼。\n\n王冠没了，规矩还在。想见国王，得先给一位公爵写信，等候安排，和从前在巴黎一样。[[b]]法国的宫廷，就在布拉格的这一层楼里继续开着。[[/b]]\n\n1833年5月，法国作家夏多布里昂来看望他，在查理大桥上碰见了散步的老国王：\n\n[[quote:0]]\n\n一天晚上，夏多布里昂提起一件旧事：九年前在巴黎，他去拜见，却被拦在了门外。老国王听了有些动容，安慰他说：\n\n[[quote:1]]\n\n三年后，要走的是国王自己。请他来的老皇帝已经去世，新皇帝要加冕，城堡要用。1836年春天，一家人离开了布拉格。孙子从前的家庭教师[[link:citizens-of-prague-400-million-years-ago-1846]]巴兰德[[/link]]留了下来。他在河边捡到过一块化石，从此迷上了布拉格的石头。\n\n9月1日，斐迪南的车队进了城。[[link:the-winter-of-the-cholera-1831]]霍乱[[/link]]也回来了，外国贵客几乎都没敢来。[[b]]宫廷在城里的那些天，病人和死者只在夜里往外抬。[[/b]]\n\n筹备典礼的是波希米亚的最高长官霍泰克伯爵，本来该由他和大主教一起，给国王戴上王冠。加冕前两天，他的哥哥去世了，他要服丧，不能到场。[[b]]顶替他的，偏偏是他的对头科洛弗拉特伯爵。[[/b]]\n\n9月7日早上六点，炮声和钟声响遍全城。八位布拉格市民撑着华盖，斐迪南走在下面，进了圣维特大教堂。仪式照的还是查理四世定下的规矩。戴上王冠以后，全场欢呼三遍，宴会摆进了旧皇宫的大厅。斐迪南身体一直不好，这一天却撑了下来。梅特涅的夫人在日记里说，他很平静，看不出累。\n\n后来的阅兵和舞会，他因为感冒没有去。有一个地方，他倒去了两回：小城区的工业展览，摆的是本地工厂和作坊的新产品。[[b]]他在那里买了三千多盾的东西。[[/b]]\n\n[[link:not-czech-enough-1836]]马哈[[/link]]也想看加冕，为此推迟了去上班的日子。\n\n查理十世还在路上，躲着霍乱往南走。10月，他到了靠近亚得里亚海的戈里齐亚，没过多久就染上了霍乱。11月6日，他死在那里，七十九岁。[[b]]同一天，马哈死在利托梅日采。[[/b]]",
       "en": "In 1836 [[link:change-nothing-1835]]the new emperor, Ferdinand[[/link]], was coming to Prague to put on the crown of Bohemia. The Castle had to be made ready. There would be ceremonies and banquets, and the whole court would need somewhere to sleep. [[b]]But somebody was living there already, and he was a king too.[[/b]]\n\nThis Charles X had been King of France. After [[link:the-congress-dances-1814]]Napoleon was shipped off to St Helena[[/link]], the Bourbon family was firmly back on the throne. [[link:the-ham-was-only-painted-1792]]Louis XVI, who died on the scaffold[[/link]], had been the eldest brother. The next one, Louis XVIII, reigned for ten years and was fairly careful: he kept a constitution and a parliament. When he died in 1824, it was the turn of the youngest, Charles X.\n\nThe French could put up with having a king again. They didn't want the old days back with him. Charles did. He spent a fortune in public money on nobles who had lost their land in the Revolution, and he backed the Church so firmly that sacrilege could be punished by death. In 1830 his side lost the elections. That July he gagged the newspapers, dissolved the new parliament and changed the voting rules. The French were having none of it. They had fought and bled for all this, and with a few strokes of the pen he was taking them back to where they had started. The people of Paris built barricades, fought for three days and threw him out. [[b]]Charles X was a little luckier than his eldest brother. At least he kept his head.[[/b]]\n\nWith his son, his daughter-in-law and two grandchildren he fled to England and then moved on to Scotland. In October 1832 Ferdinand's father, Francis, invited them to Prague and gave them a floor of the Castle.\n\nThe crown was gone, but not the rules. Anyone who wanted to see the king had to write to a duke and wait for an appointment, just as in Paris. [[b]]On one floor in Prague, the French court was still open.[[/b]]\n\nIn May 1833 the French writer Chateaubriand came to visit, and on Charles Bridge he saw the old king out for a walk:\n\n[[quote:0]]\n\nOne evening Chateaubriand brought up an old story. Nine years earlier, in Paris, he had come to pay his respects and been stopped at the door. The old king was touched, and comforted him:\n\n[[quote:1]]\n\nThree years later it was the king who had to go. The old emperor who had invited him was dead, the new one was to be crowned, and the Castle was needed. In the spring of 1836 the family left Prague. [[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]], once his grandson's tutor, stayed behind. He had picked up a fossil by the river, and he never got over the stones of Prague.\n\nOn 1 September Ferdinand's procession drove into the city. [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] was back too, and hardly any foreign guests dared to come. [[b]]While the court was in town, the sick and the dead were carried out only at night.[[/b]]\n\nThe man who had organised it all was Count Chotek, the highest official in Bohemia. He and the archbishop were to set the crown on the king's head together. Two days before the coronation his brother died, and as he was in mourning he couldn't attend. [[b]]His place was taken by Count Kolowrat, of all people, his rival.[[/b]]\n\nAt six in the morning on 7 September, cannon and bells sounded all over the city. Eight citizens of Prague carried a canopy, and under it Ferdinand walked into St Vitus Cathedral. The ceremony still followed the rules laid down by Charles IV. When the crown was on, the whole church cheered three times, and the banquet was held in the great hall of the Old Royal Palace. Ferdinand had never been strong, but he got through the day. Metternich's wife wrote in her diary that he looked calm and not at all tired.\n\nHe missed the military parade and the ball because of a cold. There was one place, though, that he visited twice: the industrial exhibition in the Lesser Town, with new products from the factories and workshops of Bohemia. [[b]]He bought more than three thousand gulden's worth.[[/b]]\n\n[[link:not-czech-enough-1836]]Mácha[[/link]] wanted to see the coronation too, and put off starting his job for it.\n\nCharles X was still on the road, heading south to keep clear of the cholera. In October he reached Gorizia, near the Adriatic, and before long he caught it there. He died on 6 November, aged seventy-nine. [[b]]On the same day Mácha died in Litoměřice.[[/b]]",
       "cz": "Roku 1836 se [[link:change-nothing-1835]]nový císař Ferdinand[[/link]] chystal do Prahy, aby přijal českou korunu. Hrad se musel připravit: čekaly ho obřady a hostiny a ubytovat se tu měl celý dvůr. [[b]]Jenže na Hradě už někdo bydlel, a byl to taky král.[[/b]]\n\nKarel X. býval králem Francie. Když [[link:the-congress-dances-1814]]Napoleona odvezli na Svatou Helenu[[/link]], seděli Bourboni zase pevně na trůně. [[link:the-ham-was-only-painted-1792]]Ludvík XVI., který skončil na popravišti[[/link]], byl nejstarší z bratrů. Prostřední Ludvík XVIII. vládl deset let a byl celkem opatrný: ponechal zemi ústavu i parlament. Když roku 1824 zemřel, přišel na řadu nejmladší, Karel X.\n\nFrancouzi dokázali snést, že mají zase krále. Staré časy s ním zpátky nechtěli. Karel ano. Z veřejných peněz vydal obrovské sumy šlechticům, kteří za revoluce přišli o půdu, a církev podporoval tak horlivě, že se svatokrádež mohla trestat smrtí. V roce 1830 jeho lidé prohráli volby. V červenci umlčel noviny, rozpustil nový parlament a změnil volební pravidla. To si Francouzi nenechali líbit. Tolik bojů a tolik krve, a on je pár škrty pera vracel tam, kde byli před revolucí. Pařížané postavili barikády, tři dny bojovali a vyhnali ho. [[b]]Karel X. měl o trochu víc štěstí než jeho nejstarší bratr. Aspoň mu zůstala hlava.[[/b]]\n\nSe synem, snachou a dvěma vnoučaty utekl do Anglie a pak se přestěhoval do Skotska. V říjnu 1832 je Ferdinandův otec František pozval do Prahy a přenechal jim na Hradě jedno patro.\n\nKoruna byla pryč, pravidla zůstala. Kdo chtěl krále vidět, musel napsat jednomu vévodovi a čekat na slyšení, stejně jako v Paříži. [[b]]V jednom pražském patře měl francouzský dvůr pořád otevřeno.[[/b]]\n\nV květnu 1833 ho přijel navštívit francouzský spisovatel Chateaubriand a na Karlově mostě uviděl starého krále na procházce:\n\n[[quote:0]]\n\nJednou večer Chateaubriand připomněl starou historku. Před devíti lety se v Paříži přišel poklonit a u dveří ho zastavili. Starého krále to dojalo a utěšoval ho:\n\n[[quote:1]]\n\nZa tři roky musel odejít sám král. Starý císař, který ho pozval, byl mrtvý, nový se měl dát korunovat a Hrad byl potřeba. Na jaře 1836 rodina Prahu opustila. [[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]], kdysi vychovatel králova vnuka, tu zůstal. Našel u řeky zkamenělinu a pražské kameny ho už nepustily.\n\n1. září vjel Ferdinandův průvod do města. Vrátila se i [[link:the-winter-of-the-cholera-1831]]cholera[[/link]] a ze zahraničních hostů se neodvážil přijet skoro nikdo. [[b]]Dokud byl dvůr v Praze, vynášeli nemocné a mrtvé jen v noci.[[/b]]\n\nVšechno připravil hrabě Chotek, nejvyšší úředník v Čechách. Korunu měl králi nasadit spolu s arcibiskupem. Dva dny před korunovací mu zemřel bratr, a protože držel smutek, nesměl přijít. [[b]]Zastoupil ho zrovna jeho soupeř, hrabě Kolovrat.[[/b]]\n\n7. září v šest ráno se městem rozezněla děla a zvony. Osm pražských měšťanů neslo baldachýn a pod ním vešel Ferdinand do katedrály svatého Víta. Obřad se pořád řídil řádem Karla IV. Když měl korunu na hlavě, celý chrám třikrát provolal slávu a hostina se konala ve velkém sále Starého královského paláce. Ferdinand nikdy nebyl zdravý, ale ten den zvládl. Metternichova žena si do deníku zapsala, že vypadal klidně a neunaveně.\n\nVojenskou přehlídku a ples vynechal kvůli nachlazení. Na jedno místo ale zašel dvakrát: na průmyslovou výstavu na Malé Straně, kde byly k vidění nové výrobky českých továren a dílen. [[b]]Nakoupil tam za víc než tři tisíce zlatých.[[/b]]\n\nKorunovaci chtěl vidět i [[link:not-czech-enough-1836]]Mácha[[/link]] a odložil kvůli ní nástup do práce.\n\nKarel X. byl pořád na cestě a před cholerou mířil na jih. V říjnu dorazil do Gorice nedaleko Jaderského moře a zanedlouho se tam nakazil. Zemřel 6. listopadu, bylo mu devětasedmdesát. [[b]]Téhož dne zemřel v Litoměřicích Mácha.[[/b]]",
       "de": "1836 wollte [[link:change-nothing-1835]]der neue Kaiser Ferdinand[[/link]] nach Prag kommen und die böhmische Krone empfangen. Die Burg musste hergerichtet werden: Es würde Zeremonien und Festessen geben, und der ganze Hof brauchte Quartier. [[b]]Doch auf der Burg wohnte schon jemand, und auch er war ein König.[[/b]]\n\nDieser Karl X. war einmal König von Frankreich gewesen. Seit man [[link:the-congress-dances-1814]]Napoleon nach St. Helena gebracht[[/link]] hatte, saßen die Bourbonen wieder fest auf dem Thron. [[link:the-ham-was-only-painted-1792]]Ludwig XVI., der auf dem Schafott gestorben war[[/link]], war der älteste der Brüder gewesen. Der mittlere, Ludwig XVIII., regierte zehn Jahre lang und war recht vorsichtig: Er ließ dem Land eine Verfassung und ein Parlament. Als er 1824 starb, kam der jüngste an die Reihe, Karl X.\n\nDie Franzosen konnten damit leben, wieder einen König zu haben. Die alten Zeiten wollten sie nicht zurück. Karl schon. Mit gewaltigen Summen aus der Staatskasse entschädigte er Adlige, die in der Revolution ihr Land verloren hatten, und die Kirche förderte er so eifrig, dass auf Sakrileg der Tod stehen konnte. 1830 verloren seine Leute die Wahlen. Im Juli knebelte er die Zeitungen, löste das neue Parlament auf und änderte das Wahlrecht. Das ließen sich die Franzosen nicht bieten. So viel Kampf, so viel Blut, und er warf sie mit ein paar Federstrichen in die Zeit vor der Revolution zurück. Die Pariser bauten Barrikaden, kämpften drei Tage lang und jagten ihn davon. [[b]]Karl X. hatte etwas mehr Glück als sein ältester Bruder. Immerhin behielt er seinen Kopf.[[/b]]\n\nMit Sohn, Schwiegertochter und zwei Enkeln floh er nach England und zog dann nach Schottland. Im Oktober 1832 lud Ferdinands Vater Franz sie nach Prag ein und überließ ihnen ein Stockwerk der Burg.\n\nDie Krone war weg, die Regeln blieben. Wer den König sehen wollte, musste einem Herzog schreiben und auf einen Termin warten, genau wie in Paris. [[b]]Auf einem Stockwerk in Prag hatte der französische Hof noch immer geöffnet.[[/b]]\n\nIm Mai 1833 kam der französische Schriftsteller Chateaubriand zu Besuch, und auf der Karlsbrücke sah er den alten König spazieren gehen:\n\n[[quote:0]]\n\nEines Abends erinnerte Chateaubriand an eine alte Geschichte. Neun Jahre zuvor hatte er in Paris seine Aufwartung machen wollen und war an der Tür abgewiesen worden. Der alte König war gerührt und tröstete ihn:\n\n[[quote:1]]\n\nDrei Jahre später musste der König selbst gehen. Der alte Kaiser, der ihn eingeladen hatte, war tot, der neue sollte gekrönt werden, und die Burg wurde gebraucht. Im Frühjahr 1836 verließ die Familie Prag. [[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]], früher der Hauslehrer des Enkels, blieb da. Er hatte am Fluss ein Fossil gefunden, und die Steine von Prag ließen ihn nicht mehr los.\n\nAm 1. September zog Ferdinand in die Stadt ein. Auch die [[link:the-winter-of-the-cholera-1831]]Cholera[[/link]] war zurück, und von den ausländischen Gästen wagte sich kaum einer her. [[b]]Solange der Hof in der Stadt war, trug man Kranke und Tote nur nachts hinaus.[[/b]]\n\nVorbereitet hatte das alles Graf Chotek, der höchste Beamte in Böhmen. Gemeinsam mit dem Erzbischof sollte er dem König die Krone aufsetzen. Zwei Tage vor der Krönung starb sein Bruder, und weil er in Trauer war, durfte er nicht dabei sein. [[b]]An seine Stelle trat ausgerechnet sein Rivale, Graf Kolowrat.[[/b]]\n\nAm 7. September um sechs Uhr früh hallten Kanonen und Glocken durch die Stadt. Acht Prager Bürger trugen einen Baldachin, und darunter schritt Ferdinand in den Veitsdom. Die Zeremonie folgte noch immer der Ordnung Karls IV. Als er die Krone trug, brach die ganze Kirche dreimal in Hochrufe aus, und das Festmahl fand im großen Saal des Alten Königspalasts statt. Ferdinand war nie gesund gewesen, doch er stand den Tag durch. Metternichs Frau schrieb in ihr Tagebuch, er habe ruhig und gar nicht müde gewirkt.\n\nDie Truppenparade und den Ball ließ er wegen einer Erkältung aus. An einen Ort aber ging er zweimal: in die Gewerbeausstellung auf der Kleinseite, mit neuen Erzeugnissen böhmischer Fabriken und Werkstätten. [[b]]Er kaufte dort für mehr als dreitausend Gulden ein.[[/b]]\n\nAuch [[link:not-czech-enough-1836]]Mácha[[/link]] wollte die Krönung sehen und verschob dafür den Antritt seiner Stelle.\n\nKarl X. war noch immer unterwegs und wich vor der Cholera nach Süden aus. Im Oktober erreichte er Görz, unweit der Adria, und bald steckte er sich dort an. Er starb am 6. November mit neunundsiebzig Jahren. [[b]]Am selben Tag starb Mácha in Leitmeritz.[[/b]]"
@@ -46949,7 +46958,7 @@ export const historyEvents = [
         "relation": {
           "en": "Ferdinand was crowned here on 7 September 1836",
           "cz": "Tady byl 7. září 1836 korunován Ferdinand",
-          "zh": "1836年9月7日，费迪南在这里戴上王冠",
+          "zh": "1836年9月7日，斐迪南在这里戴上王冠",
           "de": "Hier wurde Ferdinand am 7. September 1836 gekrönt"
         }
       },
@@ -49371,8 +49380,17 @@ export const historyEvents = [
         }
       }
     ],
-    "images": [],
-    "imageCaptions": [],
+    "images": [
+      "/history/after-the-mass-1848.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "By the church of Our Lady of the Snows, two women plead with a young man to stop tearing up the paving, while two friars bring a barrel for the barricade.",
+        "cz": "U kostela Panny Marie Sněžné prosí dvě ženy mladíka, aby přestal trhat dlažbu, a dva mniši nesou na barikádu sud.",
+        "zh": "雪地圣母教堂旁，两个女人劝年轻人别再撬石板，两个修士正抬来一只木桶筑街垒。",
+        "de": "Bei der Kirche Maria Schnee bitten zwei Frauen einen jungen Mann, das Pflaster nicht weiter aufzureißen, während zwei Mönche ein Fass für die Barrikade bringen."
+      }
+    ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A9_%C4%8Dervnov%C3%A9_povst%C3%A1n%C3%AD",
     "referenceMaps": {
       "links": [
@@ -49425,10 +49443,10 @@ export const historyEvents = [
       "de": "Eines Morgens waren alle Soldaten fort, und Prag dachte, es habe gesiegt."
     },
     "summary": {
-      "zh": "总督图恩伯爵在纳普尔斯泰克家住了一夜。第二天，帕拉茨基和哈夫利切克劝学生放了他。起义的总部设在克莱门特学院，“司令”是十八岁的大学生弗里奇。听说总督被放走了，他一气之下回了家，一整天没有露面。\n\n学生的要求其实只有一个：温迪施格雷茨公爵下台。[[link:after-the-mass-1848]]刚失去妻子的公爵[[/link]]也只有一个要求：无条件投降。\n\n14日，维也纳派来了特使。城里传说，公爵要被换掉了。下午，军队放了一些俘虏，开始收拾行装。[[b]]夜里，他们悄悄撤过了伏尔塔瓦河，炮车的轮子上裹着稻草。[[/b]]\n\n15日早上，布拉格人醒来，街上一个士兵也没有。大家都以为自己赢了。\n\n八点钟左右，大炮从河对岸开火了，从坎帕岛和克拉洛夫，一直打到中午。哈夫利切克就住在桥边的浴场楼里，窗户正对着小城区。他先把妻子送走，又回来守他的书。一颗炮弹从他书桌前的窗户飞了进来。后来他写道：\n\n[[quote:0]]\n\n16日晚上，炮弹又来了，打中了隔壁的老城磨坊。里面堆满了粮食和面粉，大火烧了一夜，水塔也着了。这一回，哈夫利切克没有开玩笑：\n\n[[quote:1]]\n\n17日，起义者投降。同一天早上，一列火车从布拉格开出，在城外第一站别霍维采被拦了下来。车上有回家的外地民兵，也有逃难的人家，巴枯宁和什图尔也在。搜查时起了争执，士兵朝车厢和人群开枪，[[b]]至少七人丧生。[[/b]]\n\n在布拉格，死去的市民后来数出四十三个：短工、工人、学徒、泥瓦匠，还有五个女人、两个男孩。军队也死了十几个人。\n\n城里戒严，报纸停了，信也不通。哈夫利切克写道：\n\n[[quote:2]]\n\n外面的报纸倒是什么都知道。它们写道，捷克人把二十三个商人淹死在伏尔塔瓦河里，还把民兵钉上了十字架。没有一件是真的。公爵也认定，背后有一个斯拉夫人的大阴谋。他抓了两百多人，查了三个月，什么也没查到。\n\n起义的那个星期，波希米亚正在选举自己的议会，那是捷克人春天里争来的。大多数地方照常投了票。[[b]]这个议会，一次会也没有开成。[[/b]]",
-      "en": "The governor, Count Thun, spent the night with the Náprsteks. The next day Palacký and Havlíček persuaded the students to let him go. The rising had its headquarters in the Klementinum, and its “commander” was an eighteen-year-old student, Josef Václav Frič. When he heard that the governor had been released, he went home in a temper and was not seen for a whole day.\n\nThe students really asked for only one thing: that Prince Windischgrätz should go. [[link:after-the-mass-1848]]The prince, who had just lost his wife[[/link]], also asked for only one thing: unconditional surrender.\n\nOn the 14th envoys arrived from Vienna. The city heard that the prince was to be replaced. In the afternoon the army released some prisoners and began to pack. [[b]]In the night it slipped away across the Vltava, with straw wrapped around the wheels of the guns.[[/b]]\n\nOn the morning of the 15th Prague woke up and there was not a soldier in the streets. Everyone believed they had won.\n\nAt about eight o'clock the cannon opened fire from across the river, from Kampa and Klárov, and went on until noon. Havlíček lived in the bathhouse by the bridge, with his windows facing the Lesser Town. He took his wife to safety and came back to look after his books. A shell flew in at the window by his desk. He wrote later:\n\n[[quote:0]]\n\nOn the evening of the 16th the shells came again and hit the Old Town mills next door. They were full of grain and flour and burned all night, and the water tower caught fire too. This time Havlíček made no jokes:\n\n[[quote:1]]\n\nOn the 17th the rebels surrendered. That same morning a train out of Prague was stopped at Běchovice, the first station beyond the city. On board were militiamen on their way home and families fleeing the city, and also Bakunin and Štúr. During the search there was a scuffle, and soldiers fired at the carriages and into the crowd. [[b]]At least seven people were killed.[[/b]]\n\nIn Prague forty-three townspeople were later counted among the dead: day labourers, workers, journeymen, bricklayers, five women and two boys. The army had lost more than a dozen men.\n\nThe city was under martial law, the newspapers had stopped and no post came. Havlíček wrote:\n\n[[quote:2]]\n\nThe papers abroad, on the other hand, knew everything. The Czechs, they wrote, had drowned twenty-three merchants in the Vltava and nailed militiamen to crosses. None of it was true. The prince, too, was certain that a great Slavic conspiracy lay behind it all. More than two hundred people were arrested. The investigation went on for three months and found nothing.\n\nIn the week of the uprising Bohemia was electing its own parliament, which the Czechs had won that spring. In most places the vote went ahead as planned. [[b]]That parliament never met.[[/b]]",
-      "cz": "Zemský správce hrabě Thun strávil noc u Náprstků. Druhý den přesvědčili Palacký s Havlíčkem studenty, aby ho pustili. Povstání mělo štáb v Klementinu a jeho „komandantem“ byl osmnáctiletý student Josef Václav Frič. Když se dozvěděl, že správce propustili, uraženě odešel domů a celý den ho nikdo neviděl.\n\nStudenti vlastně chtěli jediné: ať kníže Windischgrätz odstoupí. [[link:after-the-mass-1848]]Kníže, který právě přišel o ženu[[/link]], chtěl také jediné: bezpodmínečnou kapitulaci.\n\nČtrnáctého přijeli vyslanci z Vídně. Po městě se říkalo, že kníže bude odvolán. Odpoledne vojsko propustilo část zajatců a začalo balit. [[b]]V noci se potichu stáhlo za Vltavu, kola děl měla obalená slámou.[[/b]]\n\nPatnáctého ráno se Praha probudila a v ulicích nebyl jediný voják. Všichni věřili, že vyhráli.\n\nKolem osmé začala děla střílet z druhého břehu, z Kampy a z Klárova, a střílela až do poledne. Havlíček bydlel v lázních u mostu, okny k Malé Straně. Odvedl ženu do bezpečí a vrátil se hlídat své knihy. Oknem u jeho psacího stolu vletěl granát. Později napsal:\n\n[[quote:0]]\n\nŠestnáctého večer přiletěly granáty znovu a zasáhly Staroměstské mlýny hned vedle. Byly plné obilí a mouky a hořely celou noc, chytila i vodárenská věž. Tentokrát Havlíček nežertoval:\n\n[[quote:1]]\n\nSedmnáctého se povstalci vzdali. Téhož rána zastavili vojáci v Běchovicích, na první stanici za městem, vlak z Prahy. Jeli v něm gardisté vracející se domů, rodiny na útěku a také Bakunin a Štúr. Při prohlídce došlo ke rvačce a vojáci začali střílet do vagonů i do lidí. [[b]]Nejméně sedm jich zahynulo.[[/b]]\n\nV Praze se mrtvých měšťanů později napočítalo čtyřicet tři: nádeníci, dělníci, tovaryši, zedníci, pět žen a dva chlapci. Vojsko ztratilo přes deset mužů.\n\nVe městě platilo stanné právo, noviny nevycházely, pošta nechodila. Havlíček psal:\n\n[[quote:2]]\n\nZato noviny v cizině věděly všechno. Češi prý utopili ve Vltavě třiadvacet kupců a gardisty přibíjeli na kříž. Nic z toho nebyla pravda. Také kníže byl přesvědčen, že za vším stojí velké slovanské spiknutí. Zatčeno bylo přes dvě stě lidí. Vyšetřovalo se tři měsíce a nenašlo se nic.\n\nV týdnu povstání si Čechy právě volily vlastní sněm, který si Češi na jaře vymohli. Na většině míst volby proběhly, jak měly. [[b]]Ten sněm se nikdy nesešel.[[/b]]",
-      "de": "Der Statthalter, Graf Thun, verbrachte die Nacht bei den Náprsteks. Am nächsten Tag überredeten Palacký und Havlíček die Studenten, ihn freizulassen. Der Aufstand hatte sein Hauptquartier im Klementinum, und sein „Kommandant“ war der achtzehnjährige Student Josef Václav Frič. Als er hörte, dass der Statthalter frei war, ging er beleidigt nach Hause und ließ sich einen ganzen Tag nicht blicken.\n\nDie Studenten verlangten eigentlich nur eines: Fürst Windischgrätz solle gehen. [[link:after-the-mass-1848]]Der Fürst, der gerade seine Frau verloren hatte[[/link]], verlangte auch nur eines: bedingungslose Kapitulation.\n\nAm 14. trafen Gesandte aus Wien ein. In der Stadt hieß es, der Fürst werde abgelöst. Am Nachmittag ließ das Militär einige Gefangene frei und begann zu packen. [[b]]In der Nacht zog es sich leise über die Moldau zurück, die Räder der Geschütze mit Stroh umwickelt.[[/b]]\n\nAm Morgen des 15. erwachte Prag, und auf den Straßen war kein einziger Soldat. Alle glaubten, sie hätten gesiegt.\n\nGegen acht Uhr eröffneten die Kanonen vom anderen Ufer das Feuer, von der Kampa und vom Klárov, und schossen bis zum Mittag. Havlíček wohnte im Badehaus an der Brücke, mit Fenstern zur Kleinseite. Er brachte seine Frau in Sicherheit und kam zurück, um auf seine Bücher aufzupassen. Durch das Fenster an seinem Schreibtisch flog eine Granate. Später schrieb er:\n\n[[quote:0]]\n\nAm Abend des 16. kamen die Granaten wieder und trafen die Altstädter Mühlen gleich nebenan. Sie waren voller Getreide und Mehl und brannten die ganze Nacht, auch der Wasserturm fing Feuer. Diesmal machte Havlíček keine Scherze:\n\n[[quote:1]]\n\nAm 17. ergaben sich die Aufständischen. Am selben Morgen hielten Soldaten in Běchovice, der ersten Station hinter der Stadt, einen Zug aus Prag an. Darin saßen Gardisten auf dem Heimweg, Familien auf der Flucht und auch Bakunin und Štúr. Bei der Durchsuchung kam es zu einem Handgemenge, und die Soldaten schossen auf die Waggons und in die Menge. [[b]]Mindestens sieben Menschen starben.[[/b]]\n\nIn Prag zählte man später dreiundvierzig tote Bürger: Taglöhner, Arbeiter, Gesellen, Maurer, fünf Frauen und zwei Jungen. Das Militär hatte mehr als zehn Mann verloren.\n\nIn der Stadt galt das Standrecht, die Zeitungen erschienen nicht, die Post kam nicht. Havlíček schrieb:\n\n[[quote:2]]\n\nDie Zeitungen im Ausland dagegen wussten alles. Die Tschechen, schrieben sie, hätten dreiundzwanzig Kaufleute in der Moldau ertränkt und Gardisten ans Kreuz geschlagen. Nichts davon stimmte. Auch der Fürst war überzeugt, dass eine große slawische Verschwörung dahintersteckte. Über zweihundert Menschen wurden verhaftet. Man ermittelte drei Monate lang und fand nichts.\n\nIn der Woche des Aufstands wählte Böhmen gerade seinen eigenen Landtag, den die Tschechen im Frühjahr errungen hatten. An den meisten Orten wurde wie geplant gewählt. [[b]]Dieser Landtag trat nie zusammen.[[/b]]"
+      "zh": "总督图恩伯爵在纳普尔斯泰克家住了一夜。第二天，帕拉茨基和哈夫利切克劝学生放了他。起义的总部设在克莱门特学院，“司令”是十八岁的大学生弗里奇。听说总督被放走了，他一气之下回了家，一整天没有露面。\n\n学生的要求其实只有一个：温迪施格雷茨公爵下台。[[link:after-the-mass-1848]]刚失去妻子的公爵[[/link]]也只有一个要求：无条件投降。\n\n14日，维也纳派来了特使。城里传说，公爵要被换掉了。这不全是传说，只是军队不答应。下午，军队放了一些俘虏，开始收拾行装。[[b]]夜里，他们悄悄撤过了伏尔塔瓦河，炮车的轮子上裹着稻草。[[/b]]\n\n15日早上，布拉格人醒来，街上一个士兵也没有。大家都以为自己赢了。\n\n八点钟左右，大炮从河对岸开火了，从坎帕岛和克拉洛夫，一直打到中午。哈夫利切克就住在桥边的浴场楼里，窗户正对着小城区。他先把妻子送走，又回来守他的书。一颗炮弹从他书桌前的窗户飞了进来。后来他写道：\n\n[[quote:0]]\n\n16日，学生们决定放下武器。枪打不过大炮，外地赶来的民兵也帮不上多少忙。可是到了晚上，炮弹又来了，打中了隔壁的老城磨坊。里面堆满了粮食和面粉，大火烧了一夜，水塔也着了。这一回，哈夫利切克没有开玩笑：\n\n[[quote:1]]\n\n那一夜烧掉了最后的希望。起义者守了五天，已经筋疲力尽。再打下去，还会死更多的人，这座美丽的老城也可能整个烧掉。17日上午，他们投降了，什么条件也没有争到。\n\n同一天早上，一列火车从布拉格开出，在城外第一站别霍维采被拦了下来。车上有回家的外地民兵，也有逃难的人家，巴枯宁和什图尔也在。搜查时起了争执，士兵朝车厢和人群开枪，[[b]]至少七人丧生。[[/b]]\n\n在布拉格，死去的市民后来数出四十三个：短工、工人、学徒、泥瓦匠，还有五个女人、两个男孩。军队也死了十几个人。\n\n城里戒严，报纸停了，信也不通。哈夫利切克写道：\n\n[[quote:2]]\n\n外面的报纸倒是什么都知道。它们写道，捷克人把二十三个商人淹死在伏尔塔瓦河里，还把民兵钉上了十字架。没有一件是真的。公爵也认定，背后有一个斯拉夫人的大阴谋。他抓了两百多人，查了三个月，什么也没查到。\n\n起义的那个星期，波希米亚正在选举自己的议会，那是捷克人春天里争来的。大多数地方照常投了票。[[b]]这个议会，一次会也没有开成。[[/b]]",
+      "en": "The governor, Count Thun, spent the night with the Náprsteks. The next day Palacký and Havlíček persuaded the students to let him go. The rising had its headquarters in the Klementinum, and its “commander” was an eighteen-year-old student, Josef Václav Frič. When he heard that the governor had been released, he went home in a temper and was not seen for a whole day.\n\nThe students really asked for only one thing: that Prince Windischgrätz should go. [[link:after-the-mass-1848]]The prince, who had just lost his wife[[/link]], also asked for only one thing: unconditional surrender.\n\nOn the 14th envoys arrived from Vienna. The city heard that the prince was to be replaced. It was not just a rumour, but the army would not have it. In the afternoon the army released some prisoners and began to pack. [[b]]In the night it slipped away across the Vltava, with straw wrapped around the wheels of the guns.[[/b]]\n\nOn the morning of the 15th Prague woke up and there was not a soldier in the streets. Everyone believed they had won.\n\nAt about eight o'clock the cannon opened fire from across the river, from Kampa and Klárov, and went on until noon. Havlíček lived in the bathhouse by the bridge, with his windows facing the Lesser Town. He took his wife to safety and came back to look after his books. A shell flew in at the window by his desk. He wrote later:\n\n[[quote:0]]\n\nOn the 16th the students decided to lay down their arms. Rifles were no match for cannon, and the militiamen who came from the country could do little to help. But in the evening the shells came again and hit the Old Town mills next door. They were full of grain and flour and burned all night, and the water tower caught fire too. This time Havlíček made no jokes:\n\n[[quote:1]]\n\nThat night burned up the last of their hope. The rebels had held out for five days and were exhausted. To fight on would have meant more deaths, and perhaps the whole beautiful Old Town in flames. On the morning of the 17th they surrendered. They had won no terms at all.\n\nThat same morning a train out of Prague was stopped at Běchovice, the first station beyond the city. On board were militiamen on their way home and families fleeing the city, and also Bakunin and Štúr. During the search there was a scuffle, and soldiers fired at the carriages and into the crowd. [[b]]At least seven people were killed.[[/b]]\n\nIn Prague forty-three townspeople were later counted among the dead: day labourers, workers, journeymen, bricklayers, five women and two boys. The army had lost more than a dozen men.\n\nThe city was under martial law, the newspapers had stopped and no post came. Havlíček wrote:\n\n[[quote:2]]\n\nThe papers abroad, on the other hand, knew everything. The Czechs, they wrote, had drowned twenty-three merchants in the Vltava and nailed militiamen to crosses. None of it was true. The prince, too, was certain that a great Slavic conspiracy lay behind it all. More than two hundred people were arrested. The investigation went on for three months and found nothing.\n\nIn the week of the uprising Bohemia was electing its own parliament, which the Czechs had won that spring. In most places the vote went ahead as planned. [[b]]That parliament never met.[[/b]]",
+      "cz": "Zemský správce hrabě Thun strávil noc u Náprstků. Druhý den přesvědčili Palacký s Havlíčkem studenty, aby ho pustili. Povstání mělo štáb v Klementinu a jeho „komandantem“ byl osmnáctiletý student Josef Václav Frič. Když se dozvěděl, že správce propustili, uraženě odešel domů a celý den ho nikdo neviděl.\n\nStudenti vlastně chtěli jediné: ať kníže Windischgrätz odstoupí. [[link:after-the-mass-1848]]Kníže, který právě přišel o ženu[[/link]], chtěl také jediné: bezpodmínečnou kapitulaci.\n\nČtrnáctého přijeli vyslanci z Vídně. Po městě se říkalo, že kníže bude odvolán. Nebyly to jen řeči, jenže vojsko o tom nechtělo slyšet. Odpoledne vojsko propustilo část zajatců a začalo balit. [[b]]V noci se potichu stáhlo za Vltavu, kola děl měla obalená slámou.[[/b]]\n\nPatnáctého ráno se Praha probudila a v ulicích nebyl jediný voják. Všichni věřili, že vyhráli.\n\nKolem osmé začala děla střílet z druhého břehu, z Kampy a z Klárova, a střílela až do poledne. Havlíček bydlel v lázních u mostu, okny k Malé Straně. Odvedl ženu do bezpečí a vrátil se hlídat své knihy. Oknem u jeho psacího stolu vletěl granát. Později napsal:\n\n[[quote:0]]\n\nŠestnáctého se studenti rozhodli složit zbraně. Pušky na děla nestačily a gardisté, kteří přišli z venkova, mnoho pomoci nemohli. Večer však granáty přiletěly znovu a zasáhly Staroměstské mlýny hned vedle. Byly plné obilí a mouky a hořely celou noc, chytila i vodárenská věž. Tentokrát Havlíček nežertoval:\n\n[[quote:1]]\n\nTa noc spálila poslední naději. Povstalci se drželi pět dní a byli vyčerpaní. Další boj by znamenal další mrtvé a možná i zkázu celého krásného Starého Města. Sedmnáctého dopoledne se vzdali. Nevymohli si vůbec žádné podmínky.\n\nTéhož rána zastavili vojáci v Běchovicích, na první stanici za městem, vlak z Prahy. Jeli v něm gardisté vracející se domů, rodiny na útěku a také Bakunin a Štúr. Při prohlídce došlo ke rvačce a vojáci začali střílet do vagonů i do lidí. [[b]]Nejméně sedm jich zahynulo.[[/b]]\n\nV Praze se mrtvých měšťanů později napočítalo čtyřicet tři: nádeníci, dělníci, tovaryši, zedníci, pět žen a dva chlapci. Vojsko ztratilo přes deset mužů.\n\nVe městě platilo stanné právo, noviny nevycházely, pošta nechodila. Havlíček psal:\n\n[[quote:2]]\n\nZato noviny v cizině věděly všechno. Češi prý utopili ve Vltavě třiadvacet kupců a gardisty přibíjeli na kříž. Nic z toho nebyla pravda. Také kníže byl přesvědčen, že za vším stojí velké slovanské spiknutí. Zatčeno bylo přes dvě stě lidí. Vyšetřovalo se tři měsíce a nenašlo se nic.\n\nV týdnu povstání si Čechy právě volily vlastní sněm, který si Češi na jaře vymohli. Na většině míst volby proběhly, jak měly. [[b]]Ten sněm se nikdy nesešel.[[/b]]",
+      "de": "Der Statthalter, Graf Thun, verbrachte die Nacht bei den Náprsteks. Am nächsten Tag überredeten Palacký und Havlíček die Studenten, ihn freizulassen. Der Aufstand hatte sein Hauptquartier im Klementinum, und sein „Kommandant“ war der achtzehnjährige Student Josef Václav Frič. Als er hörte, dass der Statthalter frei war, ging er beleidigt nach Hause und ließ sich einen ganzen Tag nicht blicken.\n\nDie Studenten verlangten eigentlich nur eines: Fürst Windischgrätz solle gehen. [[link:after-the-mass-1848]]Der Fürst, der gerade seine Frau verloren hatte[[/link]], verlangte auch nur eines: bedingungslose Kapitulation.\n\nAm 14. trafen Gesandte aus Wien ein. In der Stadt hieß es, der Fürst werde abgelöst. Das war nicht nur ein Gerücht, aber das Militär wollte nichts davon wissen. Am Nachmittag ließ das Militär einige Gefangene frei und begann zu packen. [[b]]In der Nacht zog es sich leise über die Moldau zurück, die Räder der Geschütze mit Stroh umwickelt.[[/b]]\n\nAm Morgen des 15. erwachte Prag, und auf den Straßen war kein einziger Soldat. Alle glaubten, sie hätten gesiegt.\n\nGegen acht Uhr eröffneten die Kanonen vom anderen Ufer das Feuer, von der Kampa und vom Klárov, und schossen bis zum Mittag. Havlíček wohnte im Badehaus an der Brücke, mit Fenstern zur Kleinseite. Er brachte seine Frau in Sicherheit und kam zurück, um auf seine Bücher aufzupassen. Durch das Fenster an seinem Schreibtisch flog eine Granate. Später schrieb er:\n\n[[quote:0]]\n\nAm 16. beschlossen die Studenten, die Waffen niederzulegen. Gewehre kamen gegen Kanonen nicht an, und die Gardisten, die vom Land zu Hilfe kamen, konnten wenig ausrichten. Doch am Abend kamen die Granaten wieder und trafen die Altstädter Mühlen gleich nebenan. Sie waren voller Getreide und Mehl und brannten die ganze Nacht, auch der Wasserturm fing Feuer. Diesmal machte Havlíček keine Scherze:\n\n[[quote:1]]\n\nIn dieser Nacht verbrannte die letzte Hoffnung. Die Aufständischen hatten fünf Tage ausgehalten und waren erschöpft. Weiterzukämpfen hätte noch mehr Tote bedeutet und vielleicht die ganze schöne Altstadt in Flammen. Am Vormittag des 17. ergaben sie sich. Sie hatten keinerlei Bedingungen erreicht.\n\nAm selben Morgen hielten Soldaten in Běchovice, der ersten Station hinter der Stadt, einen Zug aus Prag an. Darin saßen Gardisten auf dem Heimweg, Familien auf der Flucht und auch Bakunin und Štúr. Bei der Durchsuchung kam es zu einem Handgemenge, und die Soldaten schossen auf die Waggons und in die Menge. [[b]]Mindestens sieben Menschen starben.[[/b]]\n\nIn Prag zählte man später dreiundvierzig tote Bürger: Taglöhner, Arbeiter, Gesellen, Maurer, fünf Frauen und zwei Jungen. Das Militär hatte mehr als zehn Mann verloren.\n\nIn der Stadt galt das Standrecht, die Zeitungen erschienen nicht, die Post kam nicht. Havlíček schrieb:\n\n[[quote:2]]\n\nDie Zeitungen im Ausland dagegen wussten alles. Die Tschechen, schrieben sie, hätten dreiundzwanzig Kaufleute in der Moldau ertränkt und Gardisten ans Kreuz geschlagen. Nichts davon stimmte. Auch der Fürst war überzeugt, dass eine große slawische Verschwörung dahintersteckte. Über zweihundert Menschen wurden verhaftet. Man ermittelte drei Monate lang und fand nichts.\n\nIn der Woche des Aufstands wählte Böhmen gerade seinen eigenen Landtag, den die Tschechen im Frühjahr errungen hatten. An den meisten Orten wurde wie geplant gewählt. [[b]]Dieser Landtag trat nie zusammen.[[/b]]"
     },
     "quotes": [
       {
@@ -49530,8 +49548,17 @@ export const historyEvents = [
         }
       }
     ],
-    "images": [],
-    "imageCaptions": [],
+    "images": [
+      "/history/straw-on-the-wheels-1848.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The morning of 17 June 1848 on the stone bridge. The Old Town mills are still smoking, and two acquaintances are amazed to find each other alive.",
+        "cz": "Ráno 17. června 1848 na kamenném mostě. Ze Staroměstských mlýnů se ještě kouří a dva známí se diví, že ten druhý žije.",
+        "zh": "1848年6月17日早上，石桥上。老城磨坊还在冒烟，两个熟人迎面遇见，没想到对方还活着。",
+        "de": "Der Morgen des 17. Juni 1848 auf der steinernen Brücke. Aus den Altstädter Mühlen steigt noch Rauch, und zwei Bekannte staunen, dass der andere noch lebt."
+      }
+    ],
     "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A9_%C4%8Dervnov%C3%A9_povst%C3%A1n%C3%AD",
     "referenceMaps": {
       "links": [
@@ -49562,7 +49589,1362 @@ export const historyEvents = [
         "zh": ""
       }
     }
-  }
+  },
+  // Sources: Palacky, Zur boehmischen Geschichtschreibung (1871), pp. 94-107 (the censorship papers, letter of 1 Oct 1844, Metternich, reprimand signed by Muth; he says all three words were imposed, while the East European Quarterly 15/1 article says Rechthaberei was not printed); cs.wikipedia on the Dejiny. Placed after Barrande on purpose (user), though it ends in 1845.
+  {
+    "slug": "the-censor-writes-history-too-1845",
+    "era": "revival-industrialization",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1846.6,
+    "year": {
+      "en": "1843–1845",
+      "cz": "1843–1845",
+      "zh": "1843–1845年",
+      "de": "1843–1845"
+    },
+    "title": {
+      "en": "Hus on Trial Again",
+      "cz": "Hus znovu před soudem",
+      "zh": "胡斯又受审了",
+      "de": "Hus wieder vor Gericht"
+    },
+    "hookLine": {
+      "en": "Palacký was writing about people four hundred years dead. In Vienna they read it as if it were about tomorrow.",
+      "cz": "Palacký psal o lidech čtyři sta let mrtvých. Ve Vídni to četli, jako by šlo o zítřek.",
+      "zh": "帕拉茨基写的是死了四百年的人。维也纳读起来，却好像在读明天的事。",
+      "de": "Palacký schrieb über Menschen, die seit vierhundert Jahren tot waren. In Wien las man es, als ginge es um morgen."
+    },
+    "summary": {
+      "zh": "[[link:citizens-of-prague-400-million-years-ago-1846]]巴兰德[[/link]]研究四亿年前的布拉格市民，教过他德语的帕拉茨基，研究四百年前的。[[b]]石头一般不惹麻烦，人就不一样了。[[/b]]\n\n帕拉茨基的波希米亚史，1836年出了第一卷，用德语写，由波希米亚的贵族们出钱。在他看来，捷克人的历史就是和德意志人长久的来往与较量，而最高峰是胡斯派的年代：那时，捷克人爱自由、讲平等的天性又活了过来。他拿来作证的古书里，有[[link:ancient-poems-freshly-written-1817]]汉卡的手稿[[/link]]。[[b]]他深信那是真的。[[/b]]\n\n那时候，每一页书稿都得先送到维也纳去审。前面几卷还算顺利。可是官府眼里的胡斯派只有一种，就是异端，当年连[[link:the-spymaster-moves-in-1816]]写杰式卡的诗[[/link]]都不许印。1843年11月，帕拉茨基写到了胡斯。\n\n第二年四月，稿子回来了。教会当年怎么腐败，划掉了。对胡斯的评语里，倒多出几个词：“顽固”“死不回头”“自以为是”。[[b]]帕拉茨基的原稿里，一个也没有。[[/b]]\n\n下一部分写胡斯[[link:a-conscience-the-court-couldnt-break-1415]]在康斯坦茨受审[[/link]]。帕拉茨基写道，他的勇气，连最坚决的对手也不得不佩服。审查官是维也纳的一位神学教授，他批道：\n\n[[quote:0]]\n\n这位教授建议，整本书都别出了。事情闹大了，一直送到[[link:the-congress-dances-1814]]梅特涅[[/link]]首相那里。首相裁定：作者的议论可以划掉，真正发生过的事，不能不让他写。\n\n1844年9月30日下午，厚厚一份意见书送到了帕拉茨基手里。他的妻子病得很重，三天后，他就要带她去意大利过冬。第二天，他写好了回信：\n\n[[quote:1]]\n\n小地方他都让了步。审查官说，他有一处用了“固然”，别有用心。他对天发誓，实在猜不出是什么用心，[[b]]这个倒霉的词，划掉就是了。[[/b]]审查官一会儿说胡斯“动摇”，一会儿说他“顽固”，帕拉茨基问，这不是自相矛盾吗？最后他请求换一位审查官，最好除了热心，还有一点基督徒的爱心。\n\n维也纳的警察总长嫌这封信口气不好，要波希米亚的贵族们训他一顿。贵族们回答，他不是我们的官员，[[b]]恕不转达。[[/b]]1845年5月，帕拉茨基回到布拉格，还是挨了训。签字的是警察局长穆特，[[link:dancing-in-czech-1840]]不许印捷克语舞单[[/link]]的那一位。\n\n那一年，书出来了，少了好些句子。许多年以后，帕拉茨基说起被划掉的那些教会丑事，写道：\n\n[[quote:2]]\n\n这一卷写到1419年为止：一个拿不定主意的国王，一群忍无可忍的布拉格人，最后是[[link:the-first-defenestration-1419]]新城市政厅的一扇窗户[[/link]]。读书的人抬起头来，奥地利也有一个管不了事的皇帝，生气的人也一年比一年多。[[b]]原因可以划掉，结果照样会来。[[/b]]",
+      "en": "[[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]] studied the citizens of Prague of four hundred million years ago. František Palacký, who had taught him German, studied those of four hundred years ago. [[b]]Stones seldom cause trouble. People are another matter.[[/b]]\n\nThe first volume of Palacký's history of Bohemia came out in 1836, written in German and paid for by the Bohemian nobles. As he saw it, the history of the Czechs was one long meeting and contest with the Germans, and its high point was the age of the Hussites, when the Czechs' old love of freedom and equality came back to life. Among the old books he called as witnesses were [[link:ancient-poems-freshly-written-1817]]Hanka's manuscripts[[/link]]. [[b]]He was convinced that they were genuine.[[/b]]\n\nIn those days every page had to go to the censors in Vienna first. The early volumes got through fairly well. But for the authorities there was only one kind of Hussite, a heretic, and once even [[link:the-spymaster-moves-in-1816]]a poem about Žižka[[/link]] had been forbidden. In November 1843 Palacký reached Jan Hus.\n\nThe next April the manuscript came back. How corrupt the Church had been in those days was crossed out. The description of Hus, on the other hand, had gained a few words: “obstinate”, “unbending”, “always in the right”. [[b]]Not one of them had been in Palacký's text.[[/b]]\n\nThe next part told of Hus [[link:a-conscience-the-court-couldnt-break-1415]]on trial in Constance[[/link]]. His courage, Palacký wrote, forced even his most determined enemies to admire him. The censor, a professor of theology in Vienna, remarked:\n\n[[quote:0]]\n\nThe professor recommended that the whole book should not appear at all. The matter went all the way up to [[link:the-congress-dances-1814]]Metternich[[/link]], the chancellor. He ruled that the author's opinions could be struck out, but that he must not be prevented from reporting what had really happened.\n\nOn the afternoon of 30 September 1844 the long list of objections reached Palacký. His wife was gravely ill, and in three days he was to take her to Italy for the winter. The next day his answer was ready:\n\n[[quote:1]]\n\nIn small things he gave way. In one place he had written “admittedly”, and the censor suspected a hidden meaning. Palacký swore to God that he could not guess what it was. [[b]]Let the unhappy word be struck out.[[/b]] The censor accused Hus of wavering, and also of stubbornness. Was that not a contradiction, Palacký asked. Finally he begged for another censor, one who had some Christian charity as well as zeal.\n\nThe chief of police in Vienna did not like the tone of the letter and told the Bohemian nobles to give him a dressing-down. They replied that he was not an official of theirs. [[b]]Somebody else would have to do it.[[/b]] Somebody did. When Palacký came back to Prague in May 1845 a written reprimand was waiting, signed by the police chief Muth, the man who had [[link:dancing-in-czech-1840]]forbidden a dance card in Czech[[/link]].\n\nThe book came out that year, with a good many sentences missing. Many years later Palacký recalled how the scandals in the Church had been struck out, and wrote:\n\n[[quote:2]]\n\nThe volume ends in 1419, with a king who could not make up his mind, people in Prague who had had enough, and at last [[link:the-first-defenestration-1419]]a window in the New Town Hall[[/link]]. A reader who looked up from the page saw that Austria, too, had an emperor who could not rule, and more angry people every year. [[b]]You can strike out the causes. The effect comes all the same.[[/b]]",
+      "cz": "[[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]] zkoumal pražské občany staré čtyři sta milionů let. František Palacký, který ho učil německy, zkoumal ty čtyři sta let staré. [[b]]S kameny bývá málokdy potíž. S lidmi je to jiné.[[/b]]\n\nPrvní svazek Palackého dějin Čech vyšel roku 1836, německy a za peníze českých stavů. České dějiny viděl jako dlouhé stýkání a potýkání s Němci a za jejich vrchol pokládal dobu husitskou, kdy znovu ožila stará česká láska ke svobodě a rovnosti. Ke starým knihám, které volal za svědky, patřily i [[link:ancient-poems-freshly-written-1817]]Hankovy rukopisy[[/link]]. [[b]]Byl přesvědčen, že jsou pravé.[[/b]]\n\nKaždá stránka tehdy musela nejdřív do Vídně k cenzuře. První svazky prošly celkem hladce. Úřady však znaly jen jeden druh husity, kacíře, a kdysi zakázaly i [[link:the-spymaster-moves-in-1816]]báseň o Žižkovi[[/link]]. V listopadu 1843 dospěl Palacký k Janu Husovi.\n\nV dubnu se rukopis vrátil. Jak zkažená tehdy byla církev, to bylo škrtnuto. Zato v Husově charakteristice pár slov přibylo: „tvrdošíjnost“, „neústupná umíněnost“, „svéhlavost“. [[b]]V Palackého rukopise nebylo ani jedno.[[/b]]\n\nDalší část líčila Husa [[link:a-conscience-the-court-couldnt-break-1415]]před soudem v Kostnici[[/link]]. Jeho odvahu, napsal Palacký, museli obdivovat i nejrozhodnější odpůrci. Cenzor, profesor teologie ve Vídni, k tomu poznamenal:\n\n[[quote:0]]\n\nPan profesor doporučil, aby kniha nevyšla vůbec. Věc se dostala až ke kancléři [[link:the-congress-dances-1814]]Metternichovi[[/link]]. Ten rozhodl, že autorovy úvahy se škrtat mohou, ale psát o tom, co se opravdu stalo, se mu bránit nesmí.\n\n30. září 1844 odpoledne dostal Palacký dlouhý seznam výhrad. Jeho žena byla těžce nemocná a za tři dny ji měl odvézt na zimu do Itálie. Druhý den byla odpověď hotová:\n\n[[quote:1]]\n\nV maličkostech ustoupil. Na jednom místě napsal „ovšem“ a cenzor v tom větřil skrytý úmysl. Palacký přísahal při Bohu, že nemá tušení jaký. [[b]]Ať se to nešťastné slovo škrtne.[[/b]] Jednou cenzor Husovi vytýkal kolísání, podruhé umíněnost. Není to protimluv, zeptal se Palacký. Nakonec poprosil o jiného cenzora, který by měl vedle horlivosti i trochu křesťanské lásky.\n\nPolicejnímu prezidentovi ve Vídni se tón dopisu nelíbil a nařídil českým stavům, aby Palackého pokáraly. Stavy odpověděly, že to není jejich úředník. [[b]]Ať to vyřídí někdo jiný.[[/b]] Vyřídil. Když se Palacký v květnu 1845 vrátil do Prahy, čekala ho písemná důtka. Podepsán byl policejní ředitel Muth, týž, který [[link:dancing-in-czech-1840]]nepovolil český taneční pořádek[[/link]].\n\nKniha vyšla téhož roku a hezkých pár vět v ní chybělo. Po mnoha letech Palacký vzpomínal, jak mu škrtali církevní nešvary, a napsal:\n\n[[quote:2]]\n\nSvazek končí rokem 1419: nerozhodný král, Pražané, kterým došla trpělivost, a nakonec [[link:the-first-defenestration-1419]]okno Novoměstské radnice[[/link]]. Kdo zvedl oči od knihy, viděl, že i Rakousko má císaře, který nedokáže vládnout, a že rozzlobených lidí rok od roku přibývá. [[b]]Příčiny se dají škrtnout. Následek přijde stejně.[[/b]]",
+      "de": "[[link:citizens-of-prague-400-million-years-ago-1846]]Barrande[[/link]] erforschte die Prager Bürger von vor vierhundert Millionen Jahren. František Palacký, der ihm Deutsch beigebracht hatte, erforschte die von vor vierhundert Jahren. [[b]]Steine machen selten Ärger. Bei Menschen ist das anders.[[/b]]\n\nDer erste Band von Palackýs Geschichte von Böhmen erschien 1836, auf Deutsch und auf Kosten der böhmischen Stände. Für ihn war die Geschichte der Tschechen ein langes Begegnen und Ringen mit den Deutschen, und ihr Höhepunkt war die Zeit der Hussiten, in der die alte tschechische Liebe zu Freiheit und Gleichheit wieder auflebte. Zu den alten Büchern, die er als Zeugen aufrief, gehörten auch [[link:ancient-poems-freshly-written-1817]]Hankas Handschriften[[/link]]. [[b]]Er war überzeugt, dass sie echt waren.[[/b]]\n\nDamals musste jede Seite zuerst nach Wien zur Zensur. Die ersten Bände kamen recht glatt durch. Doch für die Behörden gab es nur eine Sorte Hussiten, nämlich Ketzer, und einst war sogar [[link:the-spymaster-moves-in-1816]]ein Gedicht über Žižka[[/link]] verboten worden. Im November 1843 war Palacký bei Jan Hus angelangt.\n\nIm April darauf kam das Manuskript zurück. Wie verdorben die Kirche damals war, war gestrichen. Dafür hatte die Beschreibung von Hus ein paar Wörter dazubekommen: „Hartnäckigkeit“, „unbiegsamer Eigensinn“, „Rechthaberei“. [[b]]In Palackýs Manuskript hatte keines davon gestanden.[[/b]]\n\nDer nächste Teil erzählte von Hus [[link:a-conscience-the-court-couldnt-break-1415]]vor Gericht in Konstanz[[/link]]. Sein Mut, schrieb Palacký, habe selbst den entschiedensten Gegnern laute Bewunderung abgenötigt. Der Zensor, ein Theologieprofessor in Wien, bemerkte dazu:\n\n[[quote:0]]\n\nDer Professor empfahl, das ganze Buch zu verbieten. Die Sache kam bis vor Staatskanzler [[link:the-congress-dances-1814]]Metternich[[/link]]. Er entschied: Die Betrachtungen des Verfassers dürfe man streichen, wirkliche Tatsachen zu berichten dürfe man ihm nicht verwehren.\n\nAm Nachmittag des 30. September 1844 erhielt Palacký die lange Liste der Einwände. Seine Frau war schwer krank, und in drei Tagen sollte er sie für den Winter nach Italien bringen. Am nächsten Tag war die Antwort fertig:\n\n[[quote:1]]\n\nIn Kleinigkeiten gab er nach. An einer Stelle hatte er „allerdings“ geschrieben, und der Zensor witterte einen Hintersinn. Palacký schwor bei Gott, er könne ihn nicht einmal ahnen. [[b]]Möge das unselige Wort gestrichen bleiben.[[/b]] Mal warf der Zensor Hus Schwanken vor, mal Starrsinn. Ob das nicht ein Widerspruch sei, fragte Palacký. Zuletzt bat er um einen anderen Zensor, der neben dem Eifer auch etwas christliche Liebe habe.\n\nDem Polizeipräsidenten in Wien missfiel der Ton des Briefes, und er wies die böhmischen Stände an, Palacký zu rügen. Sie antworteten, er sei kein Beamter von ihnen. [[b]]Das müsse schon jemand anders tun.[[/b]] Es tat jemand. Als Palacký im Mai 1845 nach Prag zurückkam, wartete ein schriftlicher Verweis auf ihn, unterschrieben von Polizeichef Muth, demselben, der [[link:dancing-in-czech-1840]]eine tschechische Tanzkarte verboten hatte[[/link]].\n\nDas Buch erschien noch in diesem Jahr, und etliche Sätze fehlten. Viele Jahre später erinnerte sich Palacký daran, wie man ihm die Missstände in der Kirche gestrichen hatte, und schrieb:\n\n[[quote:2]]\n\nDer Band endet im Jahr 1419: mit einem unentschlossenen König, mit Pragern, denen die Geduld ausging, und zuletzt mit [[link:the-first-defenestration-1419]]einem Fenster des Neustädter Rathauses[[/link]]. Wer vom Buch aufsah, bemerkte, dass auch Österreich einen Kaiser hatte, der nicht regieren konnte, und jedes Jahr mehr zornige Menschen. [[b]]Ursachen kann man streichen. Die Wirkung kommt trotzdem.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "In all this the Catholic Church sees not so much unshakeable courage as defiance and stubbornness, built upon deep delusion.",
+          "cz": "Katolická církev v tom všem nevidí ani tak neotřesitelnou odvahu, jako spíše vzdor a umíněnost, založené na hlubokém zaslepení.",
+          "zh": "天主教会从这一切当中看到的，与其说是不可动摇的勇气，不如说是执迷不悟的对抗和顽固。",
+          "de": "Die katholische Kirche erkennt in allem diesen nicht sowohl unerschütterlichen Mut, sondern auf tiefe Verblendung gebauten Trotz und Starrsinn."
+        },
+        "attribution": {
+          "en": "The censor's remarks on Palacký's manuscript, 1844",
+          "cz": "Připomínky cenzora k Palackého rukopisu, 1844",
+          "zh": "审查官对帕拉茨基书稿的意见，1844年",
+          "de": "Bemerkungen des Zensors zu Palackýs Manuskript, 1844"
+        }
+      },
+      {
+        "text": {
+          "en": "So one-sided and unjust an account would no longer be history, but only a party pamphlet. … I would rather abandon my whole work and withdraw my hand from all history. For a historian too has his high duties, which must be as sacred to him as an inquisitor's are to an inquisitor.",
+          "cz": "Tak jednostranné a nespravedlivé líčení by už nebylo dějinami, nýbrž jen stranickým spisem. … Raději zanechám celého svého díla a dám ruce pryč od veškerých dějin. Neboť i historik má své vysoké povinnosti, které mu musí být stejně svaté jako inkvizitorovi ty jeho.",
+          "zh": "这样片面、这样不公正地写，就不再是历史，只是替一派人说话的小册子。……我宁可放弃我的全部著作，从此不再碰历史。因为历史学家也有他崇高的职责，对他来说，这些职责同样神圣，就像宗教裁判官的职责对宗教裁判官一样。",
+          "de": "Eine so einseitige und ungerechte Darstellung wäre keine Geschichte mehr, sondern nur eine Parteischrift. … Lieber lasse ich mein ganzes Werk fallen und ziehe die Hand von aller Geschichte ab. Denn auch ein Historiker hat seine hohen umfassenden Pflichten, die ihm ebenso heilig sein müssen wie einem Inquisitor die seinigen."
+        },
+        "attribution": {
+          "en": "František Palacký, letter of 1 October 1844",
+          "cz": "František Palacký, dopis z 1. října 1844",
+          "zh": "弗朗蒂谢克·帕拉茨基，1844年10月1日的信",
+          "de": "František Palacký, Brief vom 1. Oktober 1844"
+        }
+      },
+      {
+        "text": {
+          "en": "Hussitism had to be an effect without a cause.",
+          "cz": "Husitství muselo být následkem bez příčiny.",
+          "zh": "胡斯运动只能是一个没有原因的结果。",
+          "de": "Der Hussitismus musste eine Wirkung ohne Ursache sein."
+        },
+        "attribution": {
+          "en": "František Palacký, 1871",
+          "cz": "František Palacký, 1871",
+          "zh": "弗朗蒂谢克·帕拉茨基，1871年",
+          "de": "František Palacký, 1871"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-frantiska-palackeho",
+        "relation": {
+          "en": "His monument. No censor asked for changes",
+          "cz": "Jeho pomník. Žádný cenzor už do něj nezasáhl",
+          "zh": "他的纪念碑，没有审查官来提意见",
+          "de": "Sein Denkmal. Kein Zensor verlangte Änderungen"
+        }
+      },
+      {
+        "slug": "bethlehem-chapel",
+        "relation": {
+          "en": "Jan Hus, the man all the trouble was about, preached here",
+          "cz": "Tady kázal Jan Hus, kvůli kterému byl celý ten spor",
+          "zh": "惹出这场风波的扬·胡斯，当年就在这里布道",
+          "de": "Hier predigte Jan Hus, um den sich der ganze Streit drehte"
+        }
+      },
+      {
+        "slug": "novomestska-radnice",
+        "relation": {
+          "en": "The scene that closes the volume: the window of 1419",
+          "cz": "Scéna, kterou svazek končí: okno z roku 1419",
+          "zh": "这一卷就收在这里：1419年的那扇窗户",
+          "de": "Die Szene am Ende des Bandes: das Fenster von 1419"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-censor-writes-history-too-1845.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "1 October 1844. Palacký looks for the hidden meaning that the censor saw in a single word. The trunks for Italy are packed.",
+        "cz": "1. října 1844. Palacký hledá skrytý úmysl, který cenzor našel v jediném slově. Kufry do Itálie jsou sbalené.",
+        "zh": "1844年10月1日，帕拉茨基在找审查官从一个词里看出来的“用心”。去意大利的行李已经收拾好了。",
+        "de": "1. Oktober 1844. Palacký sucht den Hintersinn, den der Zensor in einem einzigen Wort gefunden hat. Die Koffer für Italien sind gepackt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franti%C5%A1ek_Palack%C3%BD",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1845",
+          "description": {
+            "en": "“Son of the homeland, father of the nation” (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 769: Syn vlasti, otec národa (YouTube)",
+            "zh": "“祖国之子，民族之父”（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "„Sohn der Heimat, Vater der Nation“ (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=E_vqfbKL4Y4"
+        },
+        {
+          "label": "1845",
+          "description": {
+            "en": "Palacký's own collection of the censorship papers, 1871 (Internet Archive, in German)",
+            "cz": "Palacký: Zur böhmischen Geschichtschreibung, 1871, spisy o cenzuře (Internet Archive, německy)",
+            "zh": "帕拉茨基自己公布的审查文件，1871年（互联网档案馆，德语）",
+            "de": "Palacký: Zur böhmischen Geschichtschreibung, 1871, mit den Zensurakten (Internet Archive)"
+          },
+          "url": "https://archive.org/details/zurbhmischenge00palauoft"
+        }
+      ]
+    }
+  },
+  // Sources: Paměti sedláka Josefa Dlaska (ed. Kutnar, 1941, the 1848 entries partly from the Vaněk edition of 1898); parlament.gv.at, Reichstag 1848 (PK 710, 719, 726, 740 of 2008, from the stenographic records); Toulky 790; Malý, František Brauner (Osvěta 1880); Havlíček, Česká šlechta (Slovan). The Honice story by Stroupežnický is fiction, linked only.
+  {
+    "slug": "the-peasants-had-already-stopped-1848",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "revival-industrialization",
+    "hookLine": {
+      "en": "Parliament debated for more than a month whether to abolish labour service. In the villages nobody had turned up since March.",
+      "cz": "Sněm přes měsíc jednal o tom, jak zrušit robotu. Na vsi na ni nikdo nechodil už od března.",
+      "zh": "议会为取消劳役争了一个多月。村子里，从3月起就没有人去了。",
+      "de": "Der Reichstag beriet mehr als einen Monat über das Ende der Robot. In den Dörfern ging seit März niemand mehr hin."
+    },
+    "imageCaptions": [
+      {
+        "en": "Spring 1848, by a manor field. The bell has rung for labour service and nobody has come. The peasants go past with a gun, a hoe and a fish, and wish the steward good morning.",
+        "cz": "Jaro 1848 u panského pole. Na robotu odzvonili a nikdo nepřišel. Sedláci jdou kolem s flintou, motykou a rybou a přejí správci dobré jitro.",
+        "zh": "1848年春天，庄园的田边。服劳役的钟敲过了，一个人也没来。农民扛着枪和锄头，提着鱼，从管事面前走过，还向他问了声早。",
+        "de": "Frühling 1848 an einem Gutsfeld. Zur Robot wurde geläutet, und niemand ist gekommen. Die Bauern gehen mit Flinte, Hacke und Fisch vorbei und wünschen dem Verwalter einen guten Morgen."
+      }
+    ],
+    "images": [
+      "/history/the-peasants-had-already-stopped-1848.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "was not on account of labour service, but of something else.",
+          "cz": "…že to nebylo skrz robotu, ale něco jiného.",
+          "zh": "不是为了劳役，是为了别的事。",
+          "de": "sei es nicht um die Robot gegangen, sondern um etwas anderes."
+        },
+        "attribution": {
+          "en": "Josef Dlask, farmer in Dolánky near Turnov, 1848",
+          "cz": "Josef Dlask, sedlák v Dolánkách u Turnova, 1848",
+          "zh": "约瑟夫·德拉斯克，图尔诺夫附近的农民，1848年",
+          "de": "Josef Dlask, Bauer in Dolánky bei Turnau, 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "As soon as people heard of a constitution and of freedom, from the month of March 1848 on nobody drove or walked to labour service. … Almost at once the farmers shot all the hares on their fields. A farmer carried a hoe to the field on one shoulder and a gun on the other.",
+          "cz": "Jak lidé jen o konstituci, o svobodě zaslechli, tak hned od té doby, totiž od měsíce března 1848, žádný na robotu nejel ani nešel. … A hned skoro napořád všechny zajíce sedláci na svých polích pobili; neb na jednom rameni nesl sedlák na pole motyku a na druhém flintu.",
+          "zh": "人们一听说有了宪法，有了自由，从1848年3月起，就再也没有人赶车或走路去服劳役了。……农民几乎立刻就把自家地里的兔子全打光了。他们下地的时候，一个肩膀扛着锄头，另一个肩膀扛着枪。",
+          "de": "Kaum hatten die Leute von Konstitution und Freiheit gehört, da fuhr und ging vom Monat März 1848 an keiner mehr zur Robot. … Und fast sofort schossen die Bauern alle Hasen auf ihren Feldern ab; denn auf der einen Schulter trug der Bauer die Hacke aufs Feld und auf der anderen die Flinte."
+        },
+        "attribution": {
+          "en": "Josef Dlask, farmer in Dolánky near Turnov, 1848",
+          "cz": "Josef Dlask, sedlák v Dolánkách u Turnova, 1848",
+          "zh": "约瑟夫·德拉斯克，图尔诺夫附近的农民，1848年",
+          "de": "Josef Dlask, Bauer in Dolánky bei Turnau, 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "It is true that the nobles will get only a small compensation for labour service. But anyone who knows how that service was performed must agree that even this small sum is worth more than the service ever was.",
+          "cz": "Pravda také jest, že šlechta za robotu jen malou náhradu dostane, kdo ale ví, jak se robota odbývala, musí nám přisvědčiti, že i tato malá náhrada ještě větší cenu má, než měla dříve naturalní robota.",
+          "zh": "贵族为劳役只能拿到一小笔补偿，这是真的。可是谁要是知道当年劳役是怎么应付过去的，就一定会同意：就连这一小笔钱，也比劳役本身值钱。",
+          "de": "Wahr ist auch, dass der Adel für die Robot nur eine kleine Entschädigung bekommt. Wer aber weiß, wie die Robot abgeleistet wurde, muss uns zustimmen, dass selbst diese kleine Entschädigung mehr wert ist als früher die Robot."
+        },
+        "attribution": {
+          "en": "Karel Havlíček, in his magazine Slovan",
+          "cz": "Karel Havlíček, Slovan",
+          "zh": "卡雷尔·哈夫利切克，《斯拉夫人》杂志",
+          "de": "Karel Havlíček, in seiner Zeitschrift Slovan"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "7 September 1848, the final end of labour service (Kousky historie, YouTube, in Czech)",
+            "cz": "7. září 1848: Definitivní konec roboty (Kousky historie, YouTube)",
+            "zh": "1848年9月7日，劳役彻底结束（Kousky historie，YouTube，捷克语）",
+            "de": "7. September 1848, das endgültige Ende der Robot (Kousky historie, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=YSsCIGugB4A"
+        },
+        {
+          "label": "1848",
+          "description": {
+            "en": "The Last Days of Serfdom and Labour Service, a story by Ladislav Stroupežnický (Wikisource, in Czech)",
+            "cz": "Ladislav Stroupežnický: Poslední dnové poddanství a roboty, povídka (Wikizdroje)",
+            "zh": "斯特罗佩日尼茨基的小说《臣属与劳役的最后几天》（维基文库，捷克语）",
+            "de": "Die letzten Tage von Untertänigkeit und Robot, Erzählung von Ladislav Stroupežnický (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Posledn%C3%AD_dnov%C3%A9_poddanstv%C3%AD_a_roboty"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "turnov",
+        "relation": {
+          "en": "Dlask farmed and kept his notebook just outside this town",
+          "cz": "Kousek za městem hospodařil Dlask a psal si své zápisky",
+          "zh": "德拉斯克就在这座小城外种地，写他的本子",
+          "de": "Gleich vor dieser Stadt wirtschaftete Dlask und führte sein Heft"
+        }
+      },
+      {
+        "slug": "malostransky-hrbitov",
+        "relation": {
+          "en": "Strobach, who chaired the debates, is buried here",
+          "cz": "Je tu pohřben Strobach, který rozpravu řídil",
+          "zh": "主持辩论的施特罗巴赫葬在这里",
+          "de": "Hier liegt Strobach begraben, der die Debatte leitete"
+        }
+      },
+      {
+        "slug": "roztoky-u-prahy",
+        "relation": {
+          "en": "Brauner later had a mill here",
+          "cz": "Brauner tu později měl mlýn",
+          "zh": "布劳纳后来在这里有一座磨坊",
+          "de": "Brauner besaß hier später eine Mühle"
+        }
+      },
+      {
+        "slug": "chlumec-nad-cidlinou",
+        "relation": {
+          "en": "The peasants of 1775 were beaten here",
+          "cz": "Tady byli poraženi sedláci roku 1775",
+          "zh": "1775年，造反的农民在这里被打败",
+          "de": "Hier wurden die Bauern von 1775 geschlagen"
+        }
+      }
+    ],
+    "startYear": 1848.5,
+    "summary": {
+      "zh": "六月，[[link:straw-on-the-wheels-1848]]布拉格的街垒[[/link]]倒下了。北边图尔诺夫附近，六十六岁的农民德拉斯克有个本子，天气、收成、村里的事，样样都记。他写道，镇上的民兵14日出发去救布拉格，只走到半路就回来了。20日，村里来了一张告示，叫大家哪儿也别去，说布拉格那场乱子：\n\n[[quote:0]]\n\n农民在意的，正是劳役。替领主白干活，一周最多三天，干了几百年。[[link:revolution-at-the-baths-1848]]3月，皇帝什么都答应[[/link]]，也答应了这一件：一年之内取消劳役，领主会得到补偿。在那之前，大家照旧干活。\n\n后半句没有人听。德拉斯克写道：\n\n[[quote:1]]\n\n兔子很快就被打光了。有的村子办起“宪法捕鱼”，捞光了老爷的池塘。打猎的时候，农民互相称呼“阁下”。\n\n7月，维也纳开了一个议会，奥地利第一次由选举产生的议会，会场是皇宫的骑术学校。三百八十三个议员里，有九十多个农民。会议常由布拉格人施特罗巴赫主持。捷克议员里最懂劳役的是律师布劳纳，他为此写过两本书。可他来不了：六月以后，军队把他关了起来。里格尔在议会里追问，直到8月，他才无罪释放。\n\n7月26日，最年轻的议员站了起来。库德利希二十四岁，是西里西亚一户农家的第十一个孩子。他提议：从现在起，农民不再是领主的臣民，一切义务都取消。要不要补偿领主，以后再说。\n\n[[b]]没有一个人反对。然后，大家吵了一个多月。[[/b]]\n\n吵的就是那句“以后再说”。五十来人发了言，修改意见有六十多份。一位加利西亚的农民议员讲起家乡的日子：整个星期服劳役，星期天戴镣铐。凭什么还要给老爷钱？另一边说，地租也是财产，不能白拿。帕拉茨基和布劳纳都主张补偿。最后各让一步：有的要补，有的不补。\n\n9月7日，皇帝签了字。[[link:the-golden-patent-1775]]七十三年前[[/link]]，农民为了一张取消劳役的金诏书，一路闹到布拉格城下。那张诏书只是传言。[[b]]现在，它真的来了。[[/b]]\n\n贵族抱怨补偿太少。哈夫利切克后来替他们算了一笔账：\n\n[[quote:2]]\n\n1848年争来的东西，后来大多被收了回去。这一条留了下来。\n\n账单第二年才到。农民要付的那三分之一，可以分二十年还清。1849年7月，德拉斯克又记了一笔：村民领到了证明自己自由的文书。[[b]]同一天，他们还得补交1848年的劳役钱，就是谁也没去的那一年。[[/b]]",
+      "en": "In June [[link:straw-on-the-wheels-1848]]the barricades of Prague[[/link]] fell. Up north, near Turnov, a farmer of sixty-six named Josef Dlask kept a notebook of the weather, the harvest and everything that happened in the village. He wrote that the militia from the town set out on the 14th to save Prague, got halfway and came home. On the 20th a notice reached the village. Nobody was to go anywhere, for the trouble in Prague:\n\n[[quote:0]]\n\nLabour service was exactly what the peasants cared about. They worked for their lord without pay, up to three days a week, and had done so for centuries. [[link:revolution-at-the-baths-1848]]In March, when the emperor was promising everything[[/link]], he promised this too: labour service would end within a year, and the lords would be compensated. Until then, everyone was to go on working.\n\nNobody listened to the second half. Dlask wrote:\n\n[[quote:1]]\n\nThe hares were soon gone. Some villages held “constitutional fishing” and emptied the lord's ponds. Out hunting, the peasants called one another “Your Excellency”.\n\nIn July a parliament met in Vienna, the first in Austria to be elected. It sat in the riding school of the imperial palace. Of its 383 members, more than ninety were peasants. A man from Prague, Antonín Strobach, often took the chair. The Czech member who knew most about labour service was the lawyer František Brauner, who had written two books about it. But he could not come: after June the army had locked him up. Rieger pressed the matter in parliament, and only in August was Brauner found innocent and released.\n\nOn 26 July the youngest member stood up. Hans Kudlich was twenty-four, the eleventh child of a farming family in Silesia. He proposed that from now on peasants should no longer be subjects of their lords, and that all their duties should end. Whether the lords should be compensated could be settled later.\n\n[[b]]Not one person was against it. Then they argued for more than a month.[[/b]]\n\nThey argued about “later”. Some fifty members spoke, and there were more than sixty amendments. A peasant member from Galicia described life at home: labour service all week, and Sunday in irons. Why should the lords be given money on top of that? The other side said that dues from land were property too, and could not simply be taken. Palacký and Brauner were both for compensation. In the end each side gave way a little: some things would be paid for, others not.\n\nOn 7 September the emperor signed. [[link:the-golden-patent-1775]]Seventy-three years earlier[[/link]] the peasants had marched to the gates of Prague for the sake of a golden patent that abolished labour service. That patent was only a rumour. [[b]]Now it had really come.[[/b]]\n\nThe nobles complained that the compensation was too small. Havlíček later did the sum for them:\n\n[[quote:2]]\n\nMost of what was won in 1848 was later taken back. This stayed.\n\nThe bill came the next year. The peasants had to pay a third, and could spread it over twenty years. In July 1849 Dlask made another entry: the villagers were given the papers that proved they were free. [[b]]On the same day they had to pay what they still owed for the labour service of 1848, the year when nobody went.[[/b]]",
+      "cz": "V červnu [[link:straw-on-the-wheels-1848]]pražské barikády[[/link]] padly. Na severu, nedaleko Turnova, si šestašedesátiletý sedlák Josef Dlask psal do sešitu počasí, úrodu a všechno, co se ve vsi přihodilo. Zapsal, že turnovská garda vyrazila 14. června Praze na pomoc, došla do půli cesty a vrátila se. Dvacátého přišla do vsi vyhláška, aby nikdo nikam nechodil, protože ty pražské nepokoje:\n\n[[quote:0]]\n\nSedlákům šlo přitom právě o robotu. Pracovali na pánově zadarmo až tři dny v týdnu, a to po celá staletí. [[link:revolution-at-the-baths-1848]]V březnu, když císař sliboval všechno[[/link]], slíbil i tohle: robota do roka skončí a vrchnost dostane náhradu. Do té doby se má robotovat dál.\n\nTu druhou půlku nikdo neposlouchal. Dlask napsal:\n\n[[quote:1]]\n\nZajíci brzy došli. V některých vsích pořádali „konstituční výlovy“ a vybrali panské rybníky. Na honech se sedláci oslovovali „Excelence“.\n\nV červenci se ve Vídni sešel sněm, první volený parlament v Rakousku. Zasedal v jízdárně císařského hradu. Mezi 383 poslanci bylo přes devadesát sedláků. Schůze často řídil Pražan Antonín Strobach. Z českých poslanců rozuměl robotě nejlépe advokát František Brauner, který o ní napsal dvě knihy. Jenže přijet nemohl: po červnu ho vojáci zavřeli. Rieger se na sněmu domáhal vysvětlení a teprve v srpnu byl Brauner uznán nevinným a propuštěn.\n\n26. července vstal nejmladší poslanec. Hansi Kudlichovi bylo čtyřiadvacet a byl jedenáctým dítětem ze selské rodiny ve Slezsku. Navrhl, aby sedláci od této chvíle přestali být poddanými a aby všechny jejich povinnosti skončily. Zda má vrchnost dostat náhradu, to se vyřeší později.\n\n[[b]]Proti nebyl nikdo. Potom se hádali déle než měsíc.[[/b]]\n\nHádali se o to „později“. Promluvilo asi padesát poslanců a pozměňovacích návrhů bylo přes šedesát. Selský poslanec z Haliče vylíčil, jak se žije u nich doma: celý týden robota a v neděli v železech. A za to mají páni dostat ještě peníze? Druhá strana namítala, že i dávky z půdy jsou majetek a nelze je jen tak vzít. Palacký i Brauner byli pro náhradu. Nakonec každý trochu ustoupil: za něco se zaplatí, za něco ne.\n\n7. září císař podepsal. [[link:the-golden-patent-1775]]O třiasedmdesát let dříve[[/link]] táhli sedláci až k pražským branám kvůli zlatému patentu, který ruší robotu. Ten patent byl jen pověst. [[b]]Teď opravdu přišel.[[/b]]\n\nŠlechta si stěžovala, že je náhrada malá. Havlíček jí to později spočítal:\n\n[[quote:2]]\n\nVětšinu z toho, co se roku 1848 vybojovalo, zase vzali zpátky. Tohle zůstalo.\n\nÚčet přišel až za rok. Sedláci měli zaplatit třetinu a mohli ji splácet dvacet let. V červenci 1849 si Dlask zapsal ještě jednu věc: lidé ze vsi dostali listiny o své svobodě. [[b]]Týž den museli doplatit robotu za rok 1848, za ten rok, kdy na ni nikdo nešel.[[/b]]",
+      "de": "Im Juni fielen [[link:straw-on-the-wheels-1848]]die Prager Barrikaden[[/link]]. Weiter nördlich, bei Turnau, führte der sechsundsechzigjährige Bauer Josef Dlask ein Heft über das Wetter, die Ernte und alles, was im Dorf geschah. Er schrieb, die Garde aus der Stadt sei am 14. aufgebrochen, um Prag zu helfen, sei bis zur Hälfte gekommen und wieder umgekehrt. Am 20. kam eine Bekanntmachung ins Dorf. Niemand solle irgendwohin gehen, denn bei den Unruhen in Prag:\n\n[[quote:0]]\n\nDabei ging es den Bauern gerade um die Robot. Sie arbeiteten für ihren Herrn ohne Lohn, bis zu drei Tage in der Woche, und das seit Jahrhunderten. [[link:revolution-at-the-baths-1848]]Im März, als der Kaiser alles versprach[[/link]], versprach er auch das: Binnen eines Jahres sollte die Robot enden, und die Herren sollten entschädigt werden. Bis dahin hatten alle weiterzuarbeiten.\n\nAuf die zweite Hälfte hörte niemand. Dlask schrieb:\n\n[[quote:1]]\n\nDie Hasen waren bald alle. Manche Dörfer veranstalteten ein „konstitutionelles Abfischen“ und leerten die Teiche der Herrschaft. Auf der Jagd redeten sich die Bauern mit „Exzellenz“ an.\n\nIm Juli trat in Wien ein Reichstag zusammen, das erste gewählte Parlament Österreichs. Er tagte in der Reitschule der Hofburg. Unter den 383 Abgeordneten waren mehr als neunzig Bauern. Den Vorsitz führte oft ein Prager, Antonín Strobach. Von den tschechischen Abgeordneten verstand der Anwalt František Brauner am meisten von der Robot, er hatte zwei Bücher darüber geschrieben. Doch er konnte nicht kommen: Nach dem Juni hatte ihn das Militär eingesperrt. Rieger hakte im Reichstag nach, und erst im August wurde Brauner für unschuldig befunden und freigelassen.\n\nAm 26. Juli stand der jüngste Abgeordnete auf. Hans Kudlich war vierundzwanzig, das elfte Kind einer Bauernfamilie in Schlesien. Er beantragte, dass die Bauern von nun an keine Untertanen mehr sein und alle ihre Pflichten enden sollten. Ob die Herren entschädigt würden, sei später zu klären.\n\n[[b]]Niemand war dagegen. Dann stritt man mehr als einen Monat lang.[[/b]]\n\nGestritten wurde um das „später“. Rund fünfzig Abgeordnete sprachen, es gab mehr als sechzig Änderungsanträge. Ein Bauer aus Galizien schilderte das Leben bei ihm zu Hause: Robot die ganze Woche und der Sonntag in Eisen. Und dafür sollten die Herren noch Geld bekommen? Die andere Seite sagte, auch Abgaben vom Boden seien Eigentum und man könne sie nicht einfach wegnehmen. Palacký und Brauner waren beide für eine Entschädigung. Am Ende gab jede Seite ein wenig nach: Für manches sollte gezahlt werden, für anderes nicht.\n\nAm 7. September unterschrieb der Kaiser. [[link:the-golden-patent-1775]]Dreiundsiebzig Jahre zuvor[[/link]] waren die Bauern bis vor die Tore Prags gezogen, wegen eines goldenen Patents, das die Robot aufhob. Dieses Patent war nur ein Gerücht. [[b]]Jetzt war es wirklich da.[[/b]]\n\nDer Adel klagte, die Entschädigung sei zu klein. Havlíček rechnete es ihm später vor:\n\n[[quote:2]]\n\nDas meiste, was 1848 erkämpft wurde, nahm man später wieder zurück. Das hier blieb.\n\nDie Rechnung kam im Jahr darauf. Die Bauern mussten ein Drittel zahlen und durften es über zwanzig Jahre verteilen. Im Juli 1849 machte Dlask noch einen Eintrag: Die Dorfbewohner bekamen die Papiere über ihre Freiheit. [[b]]Am selben Tag mussten sie die Robot für 1848 nachzahlen, für das Jahr, in dem niemand hingegangen war.[[/b]]"
+    },
+    "title": {
+      "en": "The Golden Patent Really Comes",
+      "cz": "Zlatý patent opravdu přišel",
+      "zh": "金诏书真的来了",
+      "de": "Das goldene Patent kommt wirklich"
+    },
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Zru%C5%A1en%C3%AD_poddanstv%C3%AD_v_Rakousk%C3%A9m_c%C3%ADsa%C5%99stv%C3%AD",
+    "year": {
+      "en": "March to September 1848",
+      "cz": "březen až září 1848",
+      "zh": "1848年3月至9月",
+      "de": "März bis September 1848"
+    }
+  },
+  // Sources: Toulky 804 (after Gerd Holler, with the Czech text of the diary); Vocelka via poslednihabsburkove.webnode.cz (diary); Hübner for the words to Franz Joseph (de.wikipedia); Dan Hrubý, Neberte nám Ferdáčka (prazskepribehy.cz, after Národní listy 1875). The German diary original was not found, so EN/DE/ZH follow the Czech text. Kept for 1866: his remark when the Prussians came. Why he stayed, and the telegram to the Castle: brochure of the Malá Strana cemetery (2021), after Ségur-Cabanac 1913 and the memoirs of Joseph Rudolph, son of the Castle inspector; preferred to Toulky 804, where the steward is taken by surprise.
+  {
+    "slug": "an-emperor-at-midnight-1848",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "revival-industrialization",
+    "hookLine": {
+      "en": "In the morning he gave up an empire. At midnight he reached Prague Castle, and the rooms were not ready.",
+      "cz": "Ráno se vzdal říše. O půlnoci dorazil na Pražský hrad a pokoje nebyly připravené.",
+      "zh": "早上，他交出了一个帝国。半夜，他到了布拉格城堡，屋子还没有收拾。",
+      "de": "Am Morgen gab er ein Reich ab. Um Mitternacht kam er auf der Prager Burg an, und die Zimmer waren nicht bereit."
+    },
+    "imageCaptions": [
+      {
+        "en": "Ferdinand on his daily walk in Prague, about 1865. The child does not know who the old gentleman is.",
+        "cz": "Ferdinand na každodenní procházce Prahou, kolem roku 1865. Dítě neví, kdo ten starý pán je.",
+        "zh": "1865年前后，斐迪南在布拉格散步。孩子不知道这位老先生是谁。",
+        "de": "Ferdinand auf seinem täglichen Spaziergang in Prag, um 1865. Das Kind weiß nicht, wer der alte Herr ist."
+      }
+    ],
+    "images": [
+      "/history/an-emperor-at-midnight-1848.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "In the end the new emperor knelt before his old emperor and lord, that is, before me, and asked for my blessing. I laid my hands on his head and made the sign of the holy cross. … Soon afterwards my dear wife and I heard holy mass. Then my dear wife and I packed our things.",
+          "cz": "Skončilo to tím, že nový císař svého starého císaře a pána, totiž mne, vkleče požádal o požehnání, které jsem mu dal položením rukou na hlavu a znamením svatého kříže. … Brzy nato jsme se já i moje žena zúčastnili mše svaté. Pak jsme si s milou ženou sbalili své věci.",
+          "zh": "最后，新皇帝跪在他的老皇帝、老主人面前，也就是我面前，请我祝福。我把手放在他头上，画了圣十字。……不久，我和我亲爱的妻子去望了弥撒。然后，我和我亲爱的妻子收拾了行李。",
+          "de": "Am Ende kniete der neue Kaiser vor seinem alten Kaiser und Herrn, nämlich vor mir, und bat um meinen Segen. Ich legte ihm die Hände auf den Kopf und machte das Zeichen des heiligen Kreuzes. … Bald darauf hörten meine liebe Frau und ich die heilige Messe. Dann packten meine liebe Frau und ich unsere Sachen."
+        },
+        "attribution": {
+          "en": "Emperor Ferdinand, diary, 2 December 1848",
+          "cz": "Císař Ferdinand, deník, 2. prosince 1848",
+          "zh": "斐迪南皇帝的日记，1848年12月2日",
+          "de": "Kaiser Ferdinand, Tagebuch, 2. Dezember 1848"
+        }
+      },
+      {
+        "text": {
+          "en": "Turn back, don't take our Ferdy away!",
+          "cz": "Obraťte, neodvážejte nám Ferdáčka!",
+          "zh": "回来，别把我们的小斐迪南带走！",
+          "de": "Kehrt um, nehmt uns unseren Ferdl nicht weg!"
+        },
+        "attribution": {
+          "en": "The crowd at the station in Prague, 4 July 1875",
+          "cz": "Pražané u nádraží, 4. července 1875",
+          "zh": "火车站的人群，布拉格，1875年7月4日",
+          "de": "Die Menge am Bahnhof in Prag, 4. Juli 1875"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1848",
+          "description": {
+            "en": "A coup on the throne (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 794: Puč na trůně (YouTube)",
+            "zh": "宝座上的政变（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Putsch auf dem Thron (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=xkpTu8_EkVg"
+        },
+        {
+          "label": "1848–1875",
+          "description": {
+            "en": "Ferdinand, the last crowned king of Bohemia, who lived out his days at Hradčany (U českého trůnu, YouTube, in Czech)",
+            "cz": "Ferdinand V. Dobrotivý, poslední korunovaný český král, který dožil na Hradčanech (U českého trůnu, YouTube)",
+            "zh": "斐迪南，最后一位加冕的波希米亚国王，在城堡区度过晚年（U českého trůnu，YouTube，捷克语）",
+            "de": "Ferdinand, der letzte gekrönte König von Böhmen, der auf dem Hradschin seinen Lebensabend verbrachte (U českého trůnu, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=vA24LsA-aJE"
+        },
+        {
+          "label": "1848–1875",
+          "description": {
+            "en": "The retired emperor in Prague (Czech Radio, Toulky 804, in Czech)",
+            "cz": "Toulky českou minulostí 804: Tak to bych uměl taky (Český rozhlas Dvojka)",
+            "zh": "退休的皇帝在布拉格（捷克广播电台，Toulky第804集，捷克语）",
+            "de": "Der Kaiser im Ruhestand in Prag (Tschechischer Rundfunk, Toulky 804, tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/804-schuzka-tak-bych-umel-taky-7941072"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "olomouc",
+        "relation": {
+          "en": "Ferdinand gave up the throne in the archbishop's palace here",
+          "cz": "V tamním arcibiskupském paláci se Ferdinand vzdal trůnu",
+          "zh": "斐迪南在这里的大主教宫退位",
+          "de": "Im hiesigen erzbischöflichen Palais verzichtete Ferdinand auf den Thron"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The special train arrived here shortly before midnight",
+          "cz": "Sem krátce před půlnocí dorazil zvláštní vlak",
+          "zh": "快到半夜，专列开进了这座车站",
+          "de": "Hier kam kurz vor Mitternacht der Sonderzug an"
+        }
+      },
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "Ferdinand lived here for twenty-seven years",
+          "cz": "Ferdinand tu žil sedmadvacet let",
+          "zh": "斐迪南在这里住了二十七年",
+          "de": "Hier lebte Ferdinand siebenundzwanzig Jahre"
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "He came here for the opera",
+          "cz": "Sem chodil na operu",
+          "zh": "他常来这里看歌剧",
+          "de": "Hierher kam er in die Oper"
+        }
+      },
+      {
+        "slug": "narodni-trida",
+        "relation": {
+          "en": "The avenue where he walked, later named Ferdinand Street",
+          "cz": "Alej, kde se procházel, později Ferdinandova třída",
+          "zh": "他散步的林荫道，后来叫斐迪南大街",
+          "de": "Die Allee seiner Spaziergänge, später Ferdinandstraße"
+        }
+      },
+      {
+        "slug": "kostel-svate-mari-magdaleny-predni-kopanina",
+        "relation": {
+          "en": "Ferdinand paid for its repair, and his plaque hangs beside it",
+          "cz": "Opravu zaplatil Ferdinand a vedle visí jeho pamětní deska",
+          "zh": "斐迪南出钱修好了它，旁边挂着纪念他的牌子",
+          "de": "Ferdinand bezahlte die Instandsetzung, daneben hängt seine Gedenktafel"
+        }
+      },
+      {
+        "slug": "kaple-sv-krize-prazsky-hrad",
+        "relation": {
+          "en": "His body lay in state in this chapel",
+          "cz": "V této kapli bylo vystaveno jeho tělo",
+          "zh": "他的遗体停放在这座小教堂里，供人告别",
+          "de": "In dieser Kapelle war er aufgebahrt"
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "The funeral procession crossed the bridge",
+          "cz": "Přes most šel smuteční průvod",
+          "zh": "送葬的队伍从桥上走过",
+          "de": "Über die Brücke zog der Trauerzug"
+        }
+      }
+    ],
+    "startYear": 1848.92,
+    "summary": {
+      "zh": "六月，[[link:straw-on-the-wheels-1848]]温迪施格雷茨公爵用大炮打下了布拉格[[/link]]。10月，维也纳又起义了，皇室逃到摩拉维亚的奥洛穆茨，躲在城墙后面。月底，公爵用同样的办法打下了维也纳。\n\n掌权的是新首相施瓦岑贝格，[[link:after-the-mass-1848]]六月中弹身亡的公爵夫人[[/link]]是他的姐姐。他想把春天的让步一样样收回来。难办的是，[[link:revolution-at-the-baths-1848]]宪法是斐迪南亲口答应的[[/link]]，皇帝总不好自己反悔。换一个皇帝就好办了：新皇帝没有许过诺，也就用不着守约。\n\n斐迪南没有争。他身体不好，即位十三年，国事一直由别人替他决定，这次也一样。家里人都劝他退位，他同意了。他没有孩子，弟弟又让了位，于是轮到了侄子弗朗茨·约瑟夫，十八岁。\n\n12月2日早上八点，一家人被叫到大主教宫，许多人事先并不知道要做什么。斐迪南拿出一张纸，念完了自己的退位书。侄子跪了下来。据在场的人说，他对侄子讲：“愿上帝保佑你。要乖。不用谢。”\n\n当天的日记里，他写道：\n\n[[quote:0]]\n\n十三年前，[[link:change-nothing-1835]]父亲嘱咐他什么都别改[[/link]]。[[b]]这一回，被改掉的是他自己。[[/b]]\n\n新皇帝叫什么，也商量了一番。家里人想让他随爷爷，叫弗朗茨二世。首相说，还得加上“约瑟夫”，百姓至今怀念[[link:the-emperor-who-failed-at-everything-1790]]约瑟夫二世[[/link]]。爷爷什么都不许改，约瑟夫二世什么都要改。[[b]]两个人拼成了一个名字：弗朗茨·约瑟夫。[[/b]]\n\n弗朗茨·约瑟夫留在奥洛穆茨当他的新皇帝。斐迪南不再管事，皇帝的头衔还留着。当天，他就带着妻子坐上专列去了布拉格，深夜才到。城堡的总管几个小时前才接到一封电报，说斐迪南要来。[[b]]谁也不明白这是怎么回事。[[/b]]钥匙要现找，炉子要现生，屋子也还没打扫。凌晨三点，老两口才躺下。\n\n[[link:please-vacate-the-castle-1836]]十二年前，他要用城堡，法国的老国王只好搬走。[[/link]]现在他自己要住，城堡却满了：七百一十一间屋子，间间有人。有些人根本没有资格住在里面，谁也说不清他们是怎么搬进来的。\n\n十天以后，他第一次穿着便服露面，去看歌剧。从此以后，他几乎一场歌剧也不落下。捷克语的戏，二十多年里他一场也没看过。\n\n他本来没打算留下，心里更想去蒂罗尔。维也纳他也不肯回，免得有人疑心他要跟侄子争皇位。倒是新皇帝盼着他住在布拉格，还让人写信来劝。1850年，波希米亚有几座庄园归了他，他这才决定不走了。[[b]]起初是凑合，后来是真喜欢。[[/b]]他去世的时候，布拉格的报纸写道，他在这里就像在家里一样，从不向往外国，维也纳更是能躲就躲。\n\n布拉格人也喜欢他。他每天出来散步，见到孩子就给糖，见到穷人就给钱。冬天，他脖子上挂着一个大大的暖手筒。他常走的那条林荫道，后来改名叫斐迪南大街，就是今天的国家大道。城外有座没了屋顶的小教堂，也是他出钱修好的。布拉格纪念他的牌子，今天就挂在旁边的墓园墙上。\n\n有人说，他成天只会玩多米诺骨牌。其实他每天弹几个钟头的钢琴，还在城堡里盖了一座温室种花。从前人人都说，他管不了一个帝国。归了他的那几座庄园，本来是留给[[link:napoleons-father-in-law-1812]]拿破仑的儿子[[/link]]的，到他手里时已经破败不堪。没过几年，这些庄园一年就能挣两百万盾。[[b]]帝国不归他管了，他才第一次有东西可以自己管。[[/b]]\n\n他在布拉格住了二十七年，1875年去世，八十二岁。棺材要运回维也纳。送葬的队伍穿过查理大桥，走过斐迪南大街。到了火车站，人群喊了起来：\n\n[[quote:1]]\n\n火车还是开走了。[[b]]斐迪南是最后一位戴上波希米亚王冠的国王。[[/b]]",
+      "en": "In June [[link:straw-on-the-wheels-1848]]Prince Windischgrätz took Prague with his cannon[[/link]]. In October Vienna rose again, and the imperial family fled to Olomouc in Moravia and stayed behind its walls. At the end of the month the prince took Vienna in the same way.\n\nPower now lay with the new prime minister, Schwarzenberg. [[link:after-the-mass-1848]]The princess shot dead in June[[/link]] had been his sister. He meant to take back, one by one, the concessions made in the spring. The trouble was that [[link:revolution-at-the-baths-1848]]Ferdinand himself had promised the constitution[[/link]], and an emperor could hardly break his own word. With a different emperor it would be easier: a man who had promised nothing had no promise to keep.\n\nFerdinand did not fight it. His health was poor, and in his thirteen years on the throne others had always decided for him. So it was this time. His family advised him to step down, and he agreed. He had no children, and his brother gave up his claim, so the turn came to his nephew Franz Joseph, aged eighteen.\n\nAt eight in the morning on 2 December the family was called to the archbishop's palace. Many of them had not been told why. Ferdinand took out a sheet of paper and read his abdication to the end. His nephew knelt down. According to a witness, Ferdinand said to him: “God bless you. Be good. You are welcome.”\n\nIn his diary for that day he wrote:\n\n[[quote:0]]\n\nThirteen years before, [[link:change-nothing-1835]]his father had told him to change nothing[[/link]]. [[b]]This time, what was changed was Ferdinand himself.[[/b]]\n\nWhat to call the new emperor also took some discussion. The family wanted him to be Franz II, after his grandfather. The prime minister said that “Joseph” had to be added, because the people still remembered [[link:the-emperor-who-failed-at-everything-1790]]Joseph II[[/link]] fondly. The grandfather would not let anything be changed. Joseph II had wanted to change everything. [[b]]The two of them were joined in one name: Franz Joseph.[[/b]]\n\nFranz Joseph stayed in Olomouc as the new emperor. Ferdinand no longer ruled, but he kept the title of emperor. That same day he and his wife took a special train to Prague and arrived late at night. The steward of the Castle had received a telegram only a few hours before, saying that Ferdinand was on his way. [[b]]Nobody understood what it meant.[[/b]] The keys had to be found, the stoves lit and the rooms cleaned. It was three in the morning before the old couple could lie down.\n\n[[link:please-vacate-the-castle-1836]]Twelve years earlier he had needed the Castle, and the old king of France had to move out.[[/link]] Now he wanted to live there himself, and the Castle was full. It had 711 rooms, and there was somebody in every one. Some of these people had no right to be there at all, and nobody could explain how they had got in.\n\nTen days later he appeared in public in plain clothes for the first time, at the opera. From then on he hardly missed one. In more than twenty years he did not see a single play in Czech.\n\nHe had not meant to stay. He would rather have gone to Tyrol. Nor would he go back to Vienna, in case anyone suspected him of plotting against his nephew. It was the new emperor who hoped he would live in Prague, and had a letter sent to persuade him. In 1850 some country estates in Bohemia came to Ferdinand, and only then did he decide to stay for good. [[b]]At first Prague would do. Later he truly liked it.[[/b]] When he died, a Prague newspaper wrote that he had felt at home here, had never longed for foreign parts, and had kept well away from Vienna.\n\nThe people of Prague were fond of him too. He went out walking every day, with sweets for the children and money for the poor. In winter a huge muff hung from a cord around his neck. The avenue where he liked to walk was later named Ferdinand Street. Today it is Národní. Outside the city there was a little church without a roof, and he paid to have it repaired. Prague's plaque in his memory hangs there today, on the wall of the churchyard.\n\nPeople said that he did nothing all day but play dominoes. In fact he practised the piano for hours and had a greenhouse built at the Castle for his plants. Everyone had always said that he could not run an empire. The estates that came to him had once been meant for [[link:napoleons-father-in-law-1812]]Napoleon's son[[/link]] and were badly run down. Within a few years they were earning two million gulden a year. [[b]]Only when the empire was no longer his did he have something of his own to run.[[/b]]\n\nHe lived in Prague for twenty-seven years and died in 1875, at the age of eighty-two. The coffin was to go back to Vienna. The procession crossed Charles Bridge and passed along Ferdinand Street. At the railway station the crowd began to shout:\n\n[[quote:1]]\n\nThe train left all the same. [[b]]Ferdinand was the last king to wear the crown of Bohemia.[[/b]]",
+      "cz": "V červnu [[link:straw-on-the-wheels-1848]]dobyl kníže Windischgrätz děly Prahu[[/link]]. V říjnu znovu povstala Vídeň a císařská rodina utekla na Moravu, za hradby Olomouce. Koncem měsíce dobyl kníže stejným způsobem i Vídeň.\n\nMoc měl teď v rukou nový ministerský předseda Schwarzenberg. [[link:after-the-mass-1848]]Kněžna, kterou v červnu zasáhla smrtelná kulka[[/link]], byla jeho sestra. Jarní ústupky chtěl vzít jeden po druhém zpátky. Potíž byla v tom, že [[link:revolution-at-the-baths-1848]]ústavu slíbil sám Ferdinand[[/link]], a císař přece nemůže jen tak porušit vlastní slovo. S jiným císařem by to šlo snáz: kdo nic neslíbil, nemusí nic plnit.\n\nFerdinand se nebránil. Byl nemocný a celých třináct let na trůně za něj rozhodovali jiní. Tak to bylo i tentokrát. Rodina mu radila, aby odstoupil, a on souhlasil. Děti neměl, jeho bratr se nároku vzdal, a tak přišel na řadu synovec František Josef. Bylo mu osmnáct.\n\n2. prosince v osm ráno rodinu svolali do arcibiskupského paláce. Mnozí předem nevěděli proč. Ferdinand vytáhl list papíru a přečetl svou abdikaci až do konce. Synovec poklekl. Podle svědka mu Ferdinand řekl: „Bůh ti žehnej. Buď hodný. Rádo se stalo.“\n\nDo deníku si ten den zapsal:\n\n[[quote:0]]\n\nPřed třinácti lety mu [[link:change-nothing-1835]]otec kladl na srdce, aby nic neměnil[[/link]]. [[b]]Tentokrát vyměnili jeho samotného.[[/b]]\n\nDohadovali se i o tom, jak se bude nový císař jmenovat. Rodina chtěla, aby byl po dědovi František II. Ministerský předseda řekl, že je třeba přidat „Josef“, protože lidé dosud s láskou vzpomínají na [[link:the-emperor-who-failed-at-everything-1790]]Josefa II.[[/link]] Děd nedovolil změnit nic. Josef II. chtěl změnit všechno. [[b]]Z těch dvou složili jedno jméno: František Josef.[[/b]]\n\nFrantišek Josef zůstal v Olomouci jako nový císař. Ferdinand už nevládl, ale císařský titul mu zůstal. Ještě téhož dne nasedl s manželkou do zvláštního vlaku do Prahy a dorazili pozdě v noci. Správce Hradu dostal teprve před několika hodinami telegram, že Ferdinand přijede. [[b]]Nikdo nechápal, co to má znamenat.[[/b]] Musely se najít klíče, zatopit v kamnech a uklidit. Staří manželé ulehli až ve tři ráno.\n\n[[link:please-vacate-the-castle-1836]]Před dvanácti lety potřeboval Hrad on a starý francouzský král se musel vystěhovat.[[/link]] Teď tu chtěl bydlet sám a Hrad byl plný. Měl 711 místností a v každé někdo byl. Někteří tam vůbec neměli co dělat a nikdo neuměl vysvětlit, jak se dovnitř dostali.\n\nZa deset dní se poprvé ukázal na veřejnosti v civilu, a to v opeře. Od té doby skoro žádnou nevynechal. Českou hru za víc než dvacet let neviděl ani jednu.\n\nZůstat tu původně nechtěl, raději by býval šel do Tyrolska. Do Vídně se také vrátit nechtěl, aby ho nikdo nepodezíral, že strojí synovci úklady. Zato nový císař si přál, aby bydlel v Praze, a dal mu to napsat. Roku 1850 připadlo Ferdinandovi několik statků v Čechách a teprve tehdy se rozhodl, že zůstane natrvalo. [[b]]Zpočátku Praha postačila, později ji měl opravdu rád.[[/b]] Když zemřel, napsaly Národní listy, že se tu cítil doma, netoužil po cizině a Vídni se důsledně vyhýbal.\n\nI Pražané měli rádi jeho. Každý den chodil na procházku, dětem rozdával bonbony a chudým peníze. V zimě mu na šňůře kolem krku visel ohromný rukávník. Alej, kde se rád procházel, později dostala jméno Ferdinandova třída. Dnes je to Národní. Za městem stál kostelík bez střechy a on zaplatil jeho opravu. Právě tam, na hřbitovní zdi, má dnes v Praze pamětní desku.\n\nŘíkalo se o něm, že celé dny jen hraje domino. Ve skutečnosti cvičil několik hodin denně na klavír a na Hradě si dal postavit skleník. Vždycky se tvrdilo, že na řízení říše nestačí. Statky, které mu připadly, byly kdysi určeny [[link:napoleons-father-in-law-1812]]Napoleonovu synovi[[/link]] a byly hodně zpustlé. Za několik let vynášely dva miliony zlatých ročně. [[b]]Teprve když mu nepatřila říše, měl konečně něco, co mohl řídit sám.[[/b]]\n\nV Praze žil sedmadvacet let a zemřel roku 1875, bylo mu dvaaosmdesát. Rakev měla odjet do Vídně. Průvod přešel Karlův most a prošel Ferdinandovou třídou. U nádraží se z davu ozvalo:\n\n[[quote:1]]\n\nVlak přesto odjel. [[b]]Ferdinand byl poslední král, kterému na hlavu vložili českou korunu.[[/b]]",
+      "de": "Im Juni nahm [[link:straw-on-the-wheels-1848]]Fürst Windischgrätz mit seinen Kanonen Prag ein[[/link]]. Im Oktober erhob sich Wien von Neuem, und die kaiserliche Familie floh nach Mähren, hinter die Mauern von Olmütz. Ende des Monats nahm der Fürst auf dieselbe Weise Wien ein.\n\nDie Macht lag nun beim neuen Ministerpräsidenten Schwarzenberg. [[link:after-the-mass-1848]]Die Fürstin, die im Juni erschossen worden war[[/link]], war seine Schwester. Die Zugeständnisse vom Frühjahr wollte er eines nach dem anderen zurücknehmen. Schwierig war nur, dass [[link:revolution-at-the-baths-1848]]Ferdinand selbst die Verfassung versprochen hatte[[/link]], und ein Kaiser konnte schlecht sein eigenes Wort brechen. Mit einem anderen Kaiser ging es leichter: Wer nichts versprochen hat, muss auch nichts halten.\n\nFerdinand wehrte sich nicht. Er war krank, und in dreizehn Jahren auf dem Thron hatten immer andere für ihn entschieden. So war es auch diesmal. Die Familie riet ihm zum Rücktritt, und er willigte ein. Kinder hatte er keine, sein Bruder verzichtete, und so kam der Neffe an die Reihe: Franz Joseph, achtzehn Jahre alt.\n\nAm 2. Dezember um acht Uhr früh wurde die Familie ins erzbischöfliche Palais gerufen. Viele wussten vorher nicht, warum. Ferdinand zog ein Blatt Papier hervor und las seine Abdankung bis zum Ende vor. Der Neffe kniete nieder. Einem Zeugen zufolge sagte Ferdinand zu ihm: „Gott segne dich, sei brav, es ist gern geschehen.“\n\nIn sein Tagebuch schrieb er an diesem Tag:\n\n[[quote:0]]\n\nDreizehn Jahre zuvor hatte ihm [[link:change-nothing-1835]]sein Vater eingeschärft, nichts zu verändern[[/link]]. [[b]]Diesmal wurde er selbst ausgewechselt.[[/b]]\n\nAuch über den Namen des neuen Kaisers wurde beraten. Die Familie wollte ihn nach dem Großvater Franz II. nennen. Der Ministerpräsident meinte, „Joseph“ müsse dazu, denn das Volk denke noch immer gern an [[link:the-emperor-who-failed-at-everything-1790]]Joseph II.[[/link]] Der Großvater hatte keine Veränderung geduldet. Joseph II. hatte alles verändern wollen. [[b]]Aus den beiden wurde ein Name: Franz Joseph.[[/b]]\n\nFranz Joseph blieb als neuer Kaiser in Olmütz. Ferdinand regierte nicht mehr, den Kaisertitel aber behielt er. Noch am selben Tag stieg er mit seiner Frau in einen Sonderzug nach Prag, wo sie spät in der Nacht ankamen. Der Burgverwalter hatte erst wenige Stunden zuvor ein Telegramm erhalten, dass Ferdinand unterwegs sei. [[b]]Niemand verstand, was das bedeuten sollte.[[/b]] Man musste erst die Schlüssel suchen, einheizen und putzen. Um drei Uhr morgens konnte sich das alte Paar endlich hinlegen.\n\n[[link:please-vacate-the-castle-1836]]Zwölf Jahre zuvor hatte er die Burg gebraucht, und der alte König von Frankreich musste ausziehen.[[/link]] Nun wollte er selbst dort wohnen, und die Burg war voll. Sie hatte 711 Räume, und in jedem war jemand. Manche hatten dort gar nichts zu suchen, und niemand konnte erklären, wie sie hineingekommen waren.\n\nZehn Tage später zeigte er sich zum ersten Mal in Zivil, und zwar in der Oper. Von da an versäumte er kaum eine. Ein tschechisches Stück sah er in mehr als zwanzig Jahren kein einziges Mal.\n\nBleiben wollte er eigentlich nicht, lieber wäre er nach Tirol gegangen. Auch nach Wien wollte er nicht zurück, damit niemand ihn verdächtigte, gegen seinen Neffen zu intrigieren. Der neue Kaiser dagegen sah ihn gern in Prag und ließ ihm das schreiben. 1850 fielen Ferdinand einige Güter in Böhmen zu, und erst da beschloss er, für immer zu bleiben. [[b]]Anfangs war Prag eine Notlösung, später mochte er es wirklich.[[/b]] Als er starb, schrieb eine Prager Zeitung, er habe sich hier zu Hause gefühlt, sich nie in die Fremde gesehnt und Wien konsequent gemieden.\n\nAuch die Prager mochten ihn. Er ging jeden Tag spazieren und hatte Bonbons für die Kinder und Geld für die Armen dabei. Im Winter hing ihm an einer Schnur um den Hals ein riesiger Muff. Die Allee, in der er gern spazierte, hieß später Ferdinandstraße. Heute ist es die Národní. Vor der Stadt stand eine kleine Kirche ohne Dach, und er bezahlte ihre Instandsetzung. Dort, an der Friedhofsmauer, hängt heute die Prager Gedenktafel für ihn.\n\nMan erzählte, er spiele den ganzen Tag nur Domino. In Wahrheit übte er täglich mehrere Stunden Klavier und ließ sich auf der Burg ein Gewächshaus bauen. Immer hatte es geheißen, ein Reich könne er nicht leiten. Die Güter, die ihm zufielen, waren einst für [[link:napoleons-father-in-law-1812]]Napoleons Sohn[[/link]] bestimmt gewesen und ziemlich heruntergekommen. Nach wenigen Jahren brachten sie zwei Millionen Gulden im Jahr ein. [[b]]Erst als ihm das Reich nicht mehr gehörte, hatte er etwas, das er selbst leiten konnte.[[/b]]\n\nSiebenundzwanzig Jahre lebte er in Prag, 1875 starb er mit zweiundachtzig Jahren. Der Sarg sollte nach Wien. Der Trauerzug ging über die Karlsbrücke und durch die Ferdinandstraße. Am Bahnhof begann die Menge zu rufen:\n\n[[quote:1]]\n\nDie Eisenbahn fuhr trotzdem ab. [[b]]Ferdinand war der letzte König, dem die böhmische Krone aufgesetzt wurde.[[/b]]"
+    },
+    "title": {
+      "en": "An Emperor at Midnight",
+      "cz": "Císař o půlnoci",
+      "zh": "半夜来了一位皇帝",
+      "de": "Ein Kaiser um Mitternacht"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ferdinand_I_of_Austria",
+    "year": {
+      "en": "2 December 1848",
+      "cz": "2. prosince 1848",
+      "zh": "1848年12月2日",
+      "de": "2. Dezember 1848"
+    }
+  },
+  // Sources: Havlíček in Národní noviny, 10 Mar 1849 (cs.wikisource, with later editor's introduction: draft finished 2 Mar, to be passed 15 Mar; Stadion's night, telegram, hall occupied, trains); Rieger's speech after M. Pokorná, Acta Musei Nationalis Pragae 63 (2018), with Turnovský's mill joke; manifesto of 4 Mar (psp.cz); hall locked: Olomouc archives; Fischhof: de.wikipedia. §1 was put off on 10 Jan (cs.wikipedia after Štaif).
+  {
+    "slug": "the-door-was-locked-1849",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "On the morning of 7 March the deputies came to work. The hall was locked, and there were soldiers at the door.",
+      "cz": "Sedmého března ráno přišli poslanci do práce. Sál byl zamčený a u dveří stáli vojáci.",
+      "zh": "3月7日早上，议员们来开会。大厅锁着，门口站着士兵。",
+      "de": "Am Morgen des 7. März kamen die Abgeordneten zur Arbeit. Der Saal war verschlossen, vor der Tür standen Soldaten."
+    },
+    "imageCaptions": [
+      {
+        "en": "7 March 1849 in Kroměříž. The deputies bring months of work. The emperor sends one sheet.",
+        "cz": "Kroměříž, 7. března 1849. Poslanci přinášejí práci několika měsíců. Císař posílá jeden list.",
+        "zh": "1849年3月7日，克罗梅日什。议员们抱来几个月的心血，皇帝只送来一张纸。",
+        "de": "Kremsier, 7. März 1849. Die Abgeordneten bringen die Arbeit von Monaten. Der Kaiser schickt ein Blatt."
+      }
+    ],
+    "images": [
+      "/history/the-door-was-locked-1849.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Gentlemen, are we to draw up a servile constitution out of mere fear that we will be dissolved? What worse can happen to us after we are dissolved than to be given an illiberal constitution, one forced on us openly instead of one forced on us in secret? … We will not do as that faint-hearted man did who took his own life merely for fear that he might be shot.",
+          "cz": "Máme-liž, pánové, utvořiti ústavu servilní z pouhé bázně, že budeme rozpuštěni? Což se nám po rozpuštění může přihoditi horšího, nežli že bychom dostali ústavu nesvobodomyslnou, veřejně oktrojovanou na místo tajně oktrojované! … My neučiníme jako onen malomyslný, který jen ze strachu, že by snad mohl býti zastřelen, sám si život vzal.",
+          "zh": "先生们，难道就因为害怕被解散，我们就要写一部低三下四的宪法吗？解散以后，最坏又能怎么样？无非是得到一部不自由的宪法，公开塞给我们，而不是偷偷塞给我们。……有个胆小的人，因为害怕被枪毙，先自杀了。我们不学他。",
+          "de": "Meine Herren, sollen wir aus bloßer Furcht, aufgelöst zu werden, eine unterwürfige Verfassung schaffen? Was kann uns nach der Auflösung Schlimmeres geschehen, als dass wir eine unfreiheitliche Verfassung bekommen, öffentlich aufgezwungen statt heimlich aufgezwungen? … Wir werden es nicht machen wie jener Verzagte, der sich nur aus Angst, er könnte erschossen werden, selbst das Leben nahm."
+        },
+        "attribution": {
+          "en": "František Ladislav Rieger, speech in Kroměříž, 10 January 1849",
+          "cz": "František Ladislav Rieger, řeč v Kroměříži, 10. ledna 1849",
+          "zh": "弗朗蒂谢克·拉迪斯拉夫·里格尔，在克罗梅日什的演讲，1849年1月10日",
+          "de": "František Ladislav Rieger, Rede in Kremsier, 10. Januar 1849"
+        }
+      },
+      {
+        "text": {
+          "en": "Even if these manifestos were the very best, the way in which we have received them will always astonish us, and I doubt that the nation can ever come to trust the present government.",
+          "cz": "Ale kdyby i byly tyto manifesty nejlepší, přece vždy tento způsob, na který jsme je dostali, nás překvapuje, a pochybuji, aby se kdy v národu mohla ujmouti důvěra k této nynější vládě.",
+          "zh": "就算这些诏书再好，我们得到它们的方式也总是叫人吃惊。我怀疑，这个民族以后还能不能信任现在的政府。",
+          "de": "Selbst wenn diese Manifeste die allerbesten wären, wird uns die Art, wie wir sie bekommen haben, immer befremden, und ich bezweifle, dass das Volk zu dieser jetzigen Regierung je Vertrauen fassen kann."
+        },
+        "attribution": {
+          "en": "Karel Havlíček, Národní noviny, written on 8 March 1849",
+          "cz": "Karel Havlíček, Národní noviny, psáno 8. března 1849",
+          "zh": "卡雷尔·哈夫利切克，《民族报》，写于1849年3月8日",
+          "de": "Karel Havlíček, Národní noviny, geschrieben am 8. März 1849"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1848–1849",
+          "description": {
+            "en": "The parliament in the \"Athens of Haná\" (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 806: Sněmování v hanáckých Athénách (YouTube)",
+            "zh": "哈纳的雅典开议会（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Der Reichstag im „Athen der Hanna“ (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=_Mx7Jyz48XE"
+        },
+        {
+          "label": "1848–1849",
+          "description": {
+            "en": "Kroměříž castle: the hall where the parliament sat (Krásy ČR, YouTube, in Czech)",
+            "cz": "Zámek Kroměříž: sál, kde zasedal říšský sněm (Krásy ČR, YouTube)",
+            "zh": "克罗梅日什城堡：议会开会的大厅（Krásy ČR，YouTube，捷克语）",
+            "de": "Schloss Kremsier: der Saal, in dem der Reichstag tagte (Krásy ČR, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=hDvh8XukkUQ"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "kromeriz",
+        "relation": {
+          "en": "The parliament sat in the great hall of the palace here",
+          "cz": "Ve zdejším zámku zasedal sněm",
+          "zh": "议会就在这里的宫殿大厅开会",
+          "de": "Im hiesigen Schloss tagte der Reichstag"
+        }
+      },
+      {
+        "slug": "olomouc",
+        "relation": {
+          "en": "The other constitution was signed here on 4 March",
+          "cz": "Tady byla 4. března podepsána ta druhá ústava",
+          "zh": "另一部宪法3月4日在这里签署",
+          "de": "Hier wurde am 4. März die andere Verfassung unterzeichnet"
+        }
+      },
+      {
+        "slug": "riegrovy-sady",
+        "relation": {
+          "en": "A park named after Rieger",
+          "cz": "Park nese Riegrovo jméno",
+          "zh": "这座公园以里格尔命名",
+          "de": "Der Park trägt Riegers Namen"
+        }
+      },
+      {
+        "slug": "havlickovo-namesti",
+        "relation": {
+          "en": "Named after Havlíček, who reported the news in Prague",
+          "cz": "Nese jméno Havlíčka, který o tom v Praze psal",
+          "zh": "以哈夫利切克命名，是他在布拉格报道了这件事",
+          "de": "Benannt nach Havlíček, der in Prag darüber berichtete"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "Rieger came back to Prague by train",
+          "cz": "Rieger se vrátil do Prahy vlakem",
+          "zh": "里格尔坐火车回到了布拉格",
+          "de": "Rieger kam mit dem Zug nach Prag zurück"
+        }
+      },
+      {
+        "slug": "pomnik-frantiska-palackeho",
+        "relation": {
+          "en": "Palacký sat in the parliament too",
+          "cz": "Palacký na sněmu zasedal také",
+          "zh": "帕拉茨基也是这届议会的议员",
+          "de": "Auch Palacký saß im Reichstag"
+        }
+      }
+    ],
+    "startYear": 1849.18,
+    "summary": {
+      "zh": "退位的事在奥洛穆茨办完了，可不远处的克罗梅日什，还有一屋子人在开会。\n\n那是全国选出来的议会，7月在维也纳开张，10月维也纳起义，就搬进了摩拉维亚这座大主教的城堡。帕拉茨基在，里格尔也在。他们要办一件大事：给帝国写一部宪法。\n\n里格尔三十岁，磨坊主的儿子，嗓门洪亮，不用稿子也能讲很久。他在会上宣读的第一条，只有一句话：[[b]]国家的一切权力来自人民。[[/b]]\n\n内政大臣施塔迪翁一听就反对。皇帝的权力是祖上传下来的，怎么成了人民给的？他话里有话：再这么写下去，议会恐怕保不住。\n\n有些议员害怕了，说要不先跳过这一条。1月10日，里格尔站起来，回答他们：\n\n[[quote:0]]\n\n这一条最后还是搁下了，留到以后再说。可演讲传遍了全国。有人开玩笑说，小里格尔怕是磨不成面粉了，他在克罗梅日什，把大臣们磨得够呛。\n\n其余的条文，议员们一条一条吵，一条一条让步。3月2日，草案写完了。大家说好，3月15日一起通过。[[link:revolution-at-the-baths-1848]]一年前的这一天，斐迪南答应了宪法。[[/link]]\n\n他们不知道，奥洛穆茨早就写好了另外一部。\n\n写它的是大臣们。首相施瓦岑贝格想把整个帝国捏成一个国家，施塔迪翁替他起草。弗朗茨·约瑟夫十八岁，当皇帝才三个月，大事多半听首相的。宪法送来，他签了字。\n\n但他不是第二个斐迪南。[[b]]斐迪南一辈子让别人替他决定，弗朗茨·约瑟夫只是还在学着自己决定。[[/b]]他相信皇位来自上帝，皇帝只对上帝负责。在他看来，议会里那句“权力来自人民”，根本就说反了。\n\n3月6日夜里，施塔迪翁把一批议员叫去，说议会要解散了。连最温和的人都求他别这么做。施塔迪翁被说动了，连夜赶回奥洛穆茨。第二天早上，电报来了：照原计划办。\n\n议员们走到城堡，会议厅锁着，门口站着士兵。皇帝的诏书说，他们花了太多时间讨论理论。新宪法由皇帝自己赐给大家，上面的日期是3月4日。[[b]]议会还在开会的时候，它就已经签好了。[[/b]]\n\n有人连夜逃走，有人被捕。维也纳的医生菲施霍夫坐了将近九个月的牢，最后因为证据不足，无罪释放。\n\n3月8日早上，布拉格的街角贴出了告示，人们围过来看。哈夫利切克在《民族报》上写道：\n\n[[quote:1]]\n\n没过两天，晚上十点，里格尔和几个同伴坐火车回到了布拉格。\n\n那部没来得及通过的宪法，后来一直有人惦记。今天的一千克朗钞票上，帕拉茨基的背面，就印着克罗梅日什城堡的塔楼。\n\n[[link:an-emperor-at-midnight-1848]]当初换皇帝，图的是新皇帝没有许过诺。[[/link]]现在他也许了。不到三年，他把自己赐的宪法也收了回去。[[b]]这一回拿主意的是他自己，首相已经说不上话了。[[/b]]",
+      "en": "The abdication was over and done with in Olomouc. But not far away, in Kroměříž, a whole hall full of people was still in session.\n\nThis was the parliament elected by the country. It had opened in Vienna in July, and when Vienna rose in October it moved into the archbishop's castle in this Moravian town. Palacký was there, and so was Rieger. They had one great task: to write a constitution for the empire.\n\nRieger was thirty, a miller's son with a ringing voice, who could speak at length without notes. The first article he presented was a single sentence: [[b]]All power in the state comes from the people.[[/b]]\n\nStadion, the minister of the interior, objected at once. The emperor had inherited his power from his forefathers. Since when was it a gift from the people? And he dropped a hint: if they went on writing like this, the parliament might not last.\n\nSome deputies took fright and suggested leaving the article out for now. On 10 January Rieger stood up and answered them:\n\n[[quote:0]]\n\nIn the end the article was put aside for later. But the speech was talked about all over the country. Young Rieger would hardly be grinding grain any more, people joked, now that he had put the ministers through the mill in Kroměříž.\n\nThe deputies fought over the other articles one by one, and gave way one by one. On 2 March the draft was finished. They agreed to pass it together on 15 March. [[link:revolution-at-the-baths-1848]]On that day a year before, Ferdinand had promised a constitution.[[/link]]\n\nThey did not know that another one had already been written in Olomouc.\n\nIt was the work of the ministers. Prime minister Schwarzenberg wanted to press the whole empire into a single state, and Stadion drafted the text for him. Franz Joseph was eighteen and had been emperor for three months. In great matters he mostly followed his prime minister. The constitution was put before him, and he signed.\n\nBut he was not a second Ferdinand. [[b]]Ferdinand had let others decide for him all his life. Franz Joseph was just learning to decide for himself.[[/b]] He believed that his throne came from God and that he answered to God alone. To him, the parliament's sentence about power coming from the people had things the wrong way round.\n\nOn the night of 6 March, Stadion called a number of deputies together and told them that the parliament was to be dissolved. Even the most moderate begged him not to do it. Stadion was moved, and drove back to Olomouc that same night. In the morning a telegram came: everything would go ahead as planned.\n\nWhen the deputies reached the castle, the hall was locked and there were soldiers at the door. They had spent too much time discussing theory, said the emperor's manifesto. He was granting a new constitution himself. It was dated 4 March. [[b]]It had been signed while the parliament was still sitting.[[/b]]\n\nSome fled that night, others were arrested. Fischhof, a doctor from Vienna, spent almost nine months in prison before he was acquitted for lack of evidence.\n\nOn the morning of 8 March notices went up on the street corners of Prague, and people gathered to read them. Havlíček wrote in Národní noviny:\n\n[[quote:1]]\n\nWithin two days, at ten in the evening, Rieger and some of his companions came back to Prague by train.\n\nThe constitution that never got its vote has not been forgotten. On today's thousand-crown note, on the back of Palacký's portrait, stands the tower of Kroměříž castle.\n\n[[link:an-emperor-at-midnight-1848]]The emperor had been changed because the new one had promised nothing.[[/link]] Now he had made a promise too. Within three years he took back even the constitution he had granted himself. [[b]]This time the decision was his own, and the prime minister no longer had much say.[[/b]]",
+      "cz": "Abdikace v Olomouci byla vyřízená. Jenže nedaleko, v Kroměříži, pořád zasedal plný sál lidí.\n\nByl to sněm, který si země zvolila. V červenci začal ve Vídni, a když Vídeň v říjnu povstala, přestěhoval se do arcibiskupského zámku v tomhle moravském městě. Byl tam Palacký a byl tam i Rieger. Měli jediný velký úkol: napsat říši ústavu.\n\nRiegrovi bylo třicet, byl to mlynářův syn se zvučným hlasem a dokázal dlouho mluvit spatra. První paragraf, který přednesl, měl jedinou větu: [[b]]Všechna moc ve státě vychází z lidu.[[/b]]\n\nMinistr vnitra Stadion se hned ohradil. Císař přece zdědil moc po předcích, odkdy je to dar od lidu? A naznačil, že jestli budou takhle psát dál, sněm možná dlouho nevydrží.\n\nNěkteří poslanci dostali strach a navrhli paragraf zatím vynechat. Desátého ledna Rieger vstal a odpověděl jim:\n\n[[quote:0]]\n\nParagraf nakonec odložili na později. Zato o řeči se mluvilo po celé zemi. Mladý Rieger už sotva bude mlít obilí, žertovalo se, když umí tak pořádně namlít pánům ministrům v Kroměříži.\n\nO ostatní paragrafy se poslanci hádali jeden po druhém a jeden po druhém ustupovali. Druhého března byl návrh hotový. Dohodli se, že ho 15. března společně přijmou. [[link:revolution-at-the-baths-1848]]Přesně před rokem ten den slíbil ústavu Ferdinand.[[/link]]\n\nNevěděli, že v Olomouci už mají napsanou jinou.\n\nNapsali ji ministři. Předseda vlády Schwarzenberg chtěl z celé říše udělat jediný stát a Stadion mu text připravil. Františku Josefovi bylo osmnáct a císařem byl tři měsíce. Ve velkých věcech většinou dal na předsedu vlády. Předložili mu ústavu a on ji podepsal.\n\nDruhý Ferdinand to ale nebyl. [[b]]Za Ferdinanda celý život rozhodovali jiní. František Josef se rozhodovat sám teprve učil.[[/b]] Věřil, že trůn má od Boha a že se zodpovídá jen Bohu. Věta poslanců, že moc vychází z lidu, byla podle něj přesně naopak.\n\nV noci na 7. března si Stadion pozval skupinu poslanců a oznámil jim, že sněm bude rozpuštěn. I ti nejmírnější ho prosili, aby to nedělal. Stadion se dal obměkčit a ještě v noci odjel zpátky do Olomouce. Ráno přišel telegram: zůstane to tak, jak bylo ustanoveno.\n\nKdyž poslanci došli k zámku, byl sál zamčený a u dveří stáli vojáci. Příliš dlouho prý rozebírali teorii, stálo v císařově manifestu. Novou ústavu dává císař sám. Měla datum 4. března. [[b]]Podepsaná byla ve chvíli, kdy sněm ještě zasedal.[[/b]]\n\nNěkteří té noci uprchli, jiní byli zatčeni. Vídeňský lékař Fischhof strávil skoro devět měsíců ve vazbě, než ho pro nedostatek důkazů osvobodili.\n\nOsmého března ráno se na pražských nárožích objevily vyhlášky a lidé se sbíhali číst. Havlíček napsal do Národních novin:\n\n[[quote:1]]\n\nDo dvou dnů, v deset hodin večer, se Rieger s několika druhy vrátil vlakem do Prahy.\n\nNa ústavu, o které se už nestačilo hlasovat, se nezapomnělo. Na dnešní tisícikoruně, na rubu Palackého portrétu, stojí věž kroměřížského zámku.\n\n[[link:an-emperor-at-midnight-1848]]Císaře vyměnili proto, že ten nový nic neslíbil.[[/link]] Teď už také něco slíbil. Do tří let vzal zpátky i ústavu, kterou sám dal. [[b]]Tentokrát rozhodl on a předseda vlády už do toho neměl co mluvit.[[/b]]",
+      "de": "Die Abdankung in Olmütz war erledigt. Doch nicht weit davon, in Kremsier, tagte noch immer ein ganzer Saal voller Leute.\n\nEs war der Reichstag, den das Land gewählt hatte. Im Juli hatte er in Wien begonnen, und als Wien sich im Oktober erhob, zog er in das erzbischöfliche Schloss dieser mährischen Stadt um. Palacký war dabei, und Rieger auch. Sie hatten eine große Aufgabe: dem Reich eine Verfassung zu schreiben.\n\nRieger war dreißig, ein Müllerssohn mit klangvoller Stimme, der lange frei sprechen konnte. Der erste Paragraf, den er vortrug, war ein einziger Satz: [[b]]Alle Staatsgewalt geht vom Volke aus.[[/b]]\n\nInnenminister Stadion widersprach sofort. Der Kaiser hatte seine Macht von den Vorfahren geerbt, seit wann war sie ein Geschenk des Volkes? Und er deutete an: Wenn sie so weiterschrieben, könnte es mit dem Reichstag bald vorbei sein.\n\nEinige Abgeordnete bekamen Angst und schlugen vor, den Paragrafen vorerst wegzulassen. Am 10. Januar stand Rieger auf und antwortete ihnen:\n\n[[quote:0]]\n\nAm Ende wurde der Paragraf auf später verschoben. Von der Rede aber sprach das ganze Land. Der junge Rieger werde wohl kaum noch Korn mahlen, scherzte man, nachdem er in Kremsier die Minister durch die Mühle gedreht habe.\n\nUm die übrigen Paragrafen stritten die Abgeordneten einen nach dem anderen, und einen nach dem anderen gaben sie nach. Am 2. März war der Entwurf fertig. Sie vereinbarten, ihn am 15. März gemeinsam anzunehmen. [[link:revolution-at-the-baths-1848]]Genau ein Jahr zuvor hatte Ferdinand an diesem Tag eine Verfassung versprochen.[[/link]]\n\nSie wussten nicht, dass in Olmütz längst eine andere geschrieben war.\n\nGeschrieben hatten sie die Minister. Ministerpräsident Schwarzenberg wollte aus dem ganzen Reich einen einzigen Staat machen, und Stadion entwarf ihm den Text. Franz Joseph war achtzehn und seit drei Monaten Kaiser. In großen Dingen folgte er meist seinem Ministerpräsidenten. Man legte ihm die Verfassung vor, und er unterschrieb.\n\nEin zweiter Ferdinand war er aber nicht. [[b]]Für Ferdinand hatten sein Leben lang andere entschieden. Franz Joseph lernte es gerade erst, selbst zu entscheiden.[[/b]] Er glaubte, sein Thron komme von Gott und er sei allein Gott verantwortlich. Der Satz der Abgeordneten, die Gewalt gehe vom Volke aus, stellte für ihn die Dinge auf den Kopf.\n\nIn der Nacht des 6. März rief Stadion eine Reihe von Abgeordneten zu sich und teilte ihnen mit, dass der Reichstag aufgelöst werde. Selbst die Gemäßigtsten baten ihn, es nicht zu tun. Stadion ließ sich erweichen und fuhr noch in der Nacht nach Olmütz zurück. Am Morgen kam ein Telegramm: Es bleibe alles wie beschlossen.\n\nAls die Abgeordneten zum Schloss kamen, war der Saal verschlossen, und vor der Tür standen Soldaten. Sie hätten zu lange über Theorie geredet, hieß es im Manifest des Kaisers. Die neue Verfassung verleihe er selbst. Sie trug das Datum des 4. März. [[b]]Unterschrieben wurde sie, während der Reichstag noch tagte.[[/b]]\n\nEinige flohen in jener Nacht, andere wurden verhaftet. Der Wiener Arzt Fischhof saß fast neun Monate in Haft, bis man ihn mangels Beweisen freisprach.\n\nAm Morgen des 8. März hingen an den Prager Straßenecken Bekanntmachungen, und die Leute liefen zusammen, um sie zu lesen. Havlíček schrieb in den Národní noviny:\n\n[[quote:1]]\n\nKeine zwei Tage später, um zehn Uhr abends, kehrte Rieger mit einigen Gefährten im Zug nach Prag zurück.\n\nDie Verfassung, über die nicht mehr abgestimmt wurde, ist nicht vergessen. Auf dem heutigen Tausend-Kronen-Schein, auf der Rückseite von Palackýs Porträt, steht der Turm des Schlosses von Kremsier.\n\n[[link:an-emperor-at-midnight-1848]]Den Kaiser hatte man ausgewechselt, weil der neue nichts versprochen hatte.[[/link]] Nun hatte auch er etwas versprochen. Keine drei Jahre später nahm er sogar die Verfassung zurück, die er selbst verliehen hatte. [[b]]Diesmal entschied er selbst, und der Ministerpräsident hatte kaum noch etwas zu sagen.[[/b]]"
+    },
+    "title": {
+      "en": "One Constitution from Parliament, One from the Emperor",
+      "cz": "Jednu ústavu napsal sněm, druhou císař",
+      "zh": "议会写一部，皇帝写一部",
+      "de": "Eine Verfassung vom Reichstag, eine vom Kaiser"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kremsier_Parliament",
+    "year": {
+      "en": "January–March 1849",
+      "cz": "leden–březen 1849",
+      "zh": "1849年1月至3月",
+      "de": "Januar bis März 1849"
+    }
+  },
+  // Sources: cs.wikipedia (Karel Havlíček Borovský, František Dedera, Alexander Bach, Neoabsolutismus, Silvestrovské patenty, Zdeňka Havlíčková), Tyrolské elegie (cs.wikisource, 1934 edition). Němcová's crown of thorns on the coffin is a legend (V. Macura): it was a wreath, paid for by F. Náprstek.
+  {
+    "slug": "a-change-of-air-1851",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The minister thought Bohemia was bad for the journalist's health. The coach came at three in the morning.",
+      "cz": "Ministr usoudil, že novináři nesvědčí v Čechách zdraví. Kočár přijel ve tři ráno.",
+      "zh": "大臣认为，波希米亚对这位记者的身体不好。凌晨三点，马车到了。",
+      "de": "Der Minister fand, Böhmen bekomme dem Journalisten nicht. Die Kutsche kam um drei Uhr morgens."
+    },
+    "imageCaptions": [
+      {
+        "en": "December 1851, on the way to Brixen. The police had been ordered to look after him.",
+        "cz": "Prosinec 1851, cestou do Brixenu. Policie měla nařízeno ho opatrovat.",
+        "zh": "1851年12月，去布里克森的路上。警察奉命一路照看好他。",
+        "de": "Dezember 1851, unterwegs nach Brixen. Die Polizei hatte Befehl, auf ihn aufzupassen."
+      }
+    ],
+    "images": [
+      "/history/a-change-of-air-1851.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Bach writes to me like a doctor: Bohemia, he says, does not agree with my health, and I need a change of air. … So he has sent a coach here specially for me, that I may set out at once, at the expense of the state.",
+          "cz": "Bach mi píše jako doktor, že mi nesvědčí v Čechách zdraví, že prej potřebuju změnu povětří. … Že on tedy schválně pro mne kočár sem poslal, abych se hned na státní outraty na cestu vydal.",
+          "zh": "巴赫像医生一样写信给我，说波希米亚对我的身体不好，我需要换换空气。……所以他特地给我派了一辆马车，好让我马上动身，路费由国家出。",
+          "de": "Bach schreibt mir wie ein Doktor, dass Böhmen meiner Gesundheit nicht bekomme und ich eine Luftveränderung brauche. … Darum hat er mir eigens eine Kutsche hergeschickt, damit ich mich sogleich auf Staatskosten auf den Weg mache."
+        },
+        "attribution": {
+          "en": "Karel Havlíček Borovský, Tyrolean Elegies, 1852",
+          "cz": "Karel Havlíček Borovský, Tyrolské elegie, 1852",
+          "zh": "卡雷尔·哈夫利切克·博罗夫斯基，《蒂罗尔哀歌》，1852年",
+          "de": "Karel Havlíček Borovský, Tiroler Elegien, 1852"
+        }
+      },
+      {
+        "text": {
+          "en": "Ah, you government, you topsy-turvy government! You want to lead whole nations on a string, but you cannot manage four horses on the reins!",
+          "cz": "Ach! ty vládo, převrácená vládo! národy na šňůrce vodit chceš, ale čtyřmi koňmi na opratích vládnout nemůžeš!",
+          "zh": "唉，你这个政府，颠三倒四的政府！你想用一根绳子牵着各个民族走，却连四匹马的缰绳都拉不住！",
+          "de": "Ach, du Regierung, du verkehrte Regierung! Völker willst du an der Schnur führen, aber vier Pferde am Zügel kannst du nicht regieren!"
+        },
+        "attribution": {
+          "en": "Karel Havlíček Borovský, Tyrolean Elegies, 1852",
+          "cz": "Karel Havlíček Borovský, Tyrolské elegie, 1852",
+          "zh": "卡雷尔·哈夫利切克·博罗夫斯基，《蒂罗尔哀歌》，1852年",
+          "de": "Karel Havlíček Borovský, Tiroler Elegien, 1852"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1851",
+          "description": {
+            "en": "Shine, dear moon: Havlíček taken to Brixen (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 815: Sviť, měsíčku, polehoučku (YouTube)",
+            "zh": "月亮，轻轻地照：哈夫利切克被押往布里克森（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Leuchte, lieber Mond: Havlíčeks Weg nach Brixen (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=HCIlp5tovIQ"
+        },
+        {
+          "label": "1851–1855",
+          "description": {
+            "en": "Christmas in exile (Dějiny Na Dobrou Noc, YouTube, in Czech)",
+            "cz": "Karel Havlíček Borovský: Vánoce ve vyhnanství (Dějiny Na Dobrou Noc, YouTube)",
+            "zh": "流放中的圣诞节（Dějiny Na Dobrou Noc，YouTube，捷克语）",
+            "de": "Weihnachten in der Verbannung (Dějiny Na Dobrou Noc, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=BMfEe-hea3s"
+        },
+        {
+          "label": "1852",
+          "description": {
+            "en": "Tyrolean Elegies, full text (Wikisource, in Czech)",
+            "cz": "Tyrolské elegie, celý text (Wikizdroje)",
+            "zh": "《蒂罗尔哀歌》全文（维基文库，捷克语）",
+            "de": "Tiroler Elegien, vollständiger Text (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Tyrolské_elegie"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "kutna-hora",
+        "relation": {
+          "en": "Havlíček published Slovan here, and a jury here acquitted him",
+          "cz": "Havlíček tu vydával Slovan a zdejší porota ho osvobodila",
+          "zh": "哈夫利切克在这里办《斯拉夫人》，这里的陪审团判他无罪",
+          "de": "Hier gab Havlíček den Slovan heraus, hier sprachen ihn die Geschworenen frei"
+        }
+      },
+      {
+        "slug": "havlickuv-brod",
+        "relation": {
+          "en": "He was taken from his home here; the town now bears his name",
+          "cz": "Odtud ho odvezli; město dnes nese jeho jméno",
+          "zh": "他在这里的家中被带走，如今这座城以他命名",
+          "de": "Hier wurde er aus seiner Wohnung geholt; heute trägt die Stadt seinen Namen"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "He died in a house opposite the station",
+          "cz": "Zemřel v domě naproti nádraží",
+          "zh": "他在火车站对面的房子里去世",
+          "de": "Er starb in einem Haus gegenüber dem Bahnhof"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Havlíček and Commissioner Dedera are both buried here",
+          "cz": "Leží tu Havlíček i komisař Dedera",
+          "zh": "哈夫利切克和警官德德拉都葬在这里",
+          "de": "Hier liegen Havlíček und Kommissar Dedera begraben"
+        }
+      },
+      {
+        "slug": "havlickovo-namesti",
+        "relation": {
+          "en": "A Prague square named after Havlíček",
+          "cz": "Pražské náměstí nese Havlíčkovo jméno",
+          "zh": "布拉格以哈夫利切克命名的广场",
+          "de": "Ein Prager Platz trägt Havlíčeks Namen"
+        }
+      }
+    ],
+    "startYear": 1851.96,
+    "summary": {
+      "zh": "[[link:the-door-was-locked-1849]]皇帝赐了宪法[[/link]]，哈夫利切克还是照样批评政府。1849年6月，军方查禁了他的《民族报》。他答应少说几句，报纸才复刊。他没有少说。第二年1月，《民族报》彻底关门了。\n\n布拉格不许他住，他就搬到库特纳霍拉，办了一份新报《斯拉夫人》，每周出两期。报纸被没收，家里被搜查，他就把这些事写成笑话，登在下一期。后来政府出了新规定，警告两次就可以封报。两次警告都来了，他干脆自己停了刊。\n\n政府还是把他告上了法庭。1851年11月12日，陪审团一致判他无罪。\n\n[[b]]法庭拿他没有办法，皇帝有。[[/b]]内政大臣巴赫建议把他送到萨尔茨堡去。三年前，这位巴赫还是维也纳最受欢迎的自由派。皇帝大概觉得萨尔茨堡太便宜他了，改成了布里克森，阿尔卑斯山里的一座小城。\n\n12月16日凌晨三点，警官德德拉带着人，走进了哈夫利切克在德意志布罗德的家。后来，他把这一夜写进了《蒂罗尔哀歌》：\n\n[[quote:0]]\n\n诗里说，床底下的斗牛犬不答应，冲着官员狂叫。他抓起一本帝国法典扔过去，狗马上不出声了。\n\n母亲、妻子、妹妹和三岁的女儿围着他，静静地哭。他把帽子压得很低，不想让警察看见他的眼泪。\n\n马车进了阿尔卑斯山。一天夜里下陡坡，马惊了，车夫也不见了。警察纷纷跳车，只剩犯人一个人坐在车里，抽着雪茄，一路冲到了驿站。等他舒舒服服吃完晚饭，押送他的人才擦破了鼻子，一瘸一拐地走来。\n\n[[quote:1]]\n\n他保证，这一段连一根头发丝都没有添。\n\n两个星期以后，12月31日，皇帝收回了宪法。他二十一岁，已经把权力从首相手里一点点拿了过来，大臣们从此只对他一个人负责。此后八年，国家没有议会，到处是密探和告密的人。劳役没有恢复，生意可以照做，[[b]]只是别说话。[[/b]]后人把这些年叫作“巴赫专制”。\n\n布里克森的日子不算苦。政府每年给他四五百盾，抵得上一个高级官员的薪水。妻子尤莉叶带着女儿来了，他种花，养鸟，养蜂。只是每一封信都有人先拆开看过。\n\n1854年，尤莉叶病重，带着女儿先回了布拉格。第二年春天，哈夫利切克签了字，保证不再过问公事，才获准回家。走到半路，他听说尤莉叶一个月前已经去世了。\n\n他自己也染上了肺结核。1856年7月29日，他在布拉格去世，三十四岁，躺的就是尤莉叶去世的那张床。那座房子对面是火车站。[[link:the-train-comes-to-town-1845]]十一年前，他就在那里的人群中，写下了那两句挖苦的诗。[[/link]]\n\n送葬的人很多。警察在一旁记名字，记下了帕拉茨基，也记下了里格尔。帮忙张罗葬礼的约瑟夫·聂梅茨，为此坐了八天牢。他的妻子也写书，叫鲍日娜·聂姆佐娃。\n\n警官德德拉后来一路升迁，死后葬在奥尔萨内公墓，离哈夫利切克不远。[[b]]今天他墓前的牌子上写着，他押送过哈夫利切克。[[/b]]",
+      "en": "[[link:the-door-was-locked-1849]]The emperor had granted a constitution[[/link]], and Havlíček went on criticising the government as before. In June 1849 the army banned his Národní noviny. The paper came back once he had promised to say less. He did not say less. The following January it was closed for good.\n\nHe was not allowed to live in Prague, so he moved to Kutná Hora and started a new paper, Slovan, twice a week. Issues were confiscated and his home was searched, and he turned it all into jokes for the next issue. Then came a new rule: after two warnings a paper could be shut down. When both warnings had arrived, he stopped it himself.\n\nThe government took him to court all the same. On 12 November 1851 the jury unanimously found him not guilty.\n\n[[b]]The court could do nothing to him. The emperor could.[[/b]] Bach, the minister of the interior, suggested sending him to Salzburg. Three years earlier this same Bach had been one of the most popular liberals in Vienna. The emperor seems to have thought Salzburg too pleasant, and chose Brixen instead, a small town in the Alps.\n\nAt three in the morning on 16 December, police commissioner Dedera and his men walked into Havlíček's home in Německý Brod. He later put that night into his Tyrolean Elegies:\n\n[[quote:0]]\n\nAccording to the poem, the bulldog under the bed objected and barked at the officials. Havlíček picked up the imperial law code and threw it at him. The dog fell silent at once.\n\nHis mother, his wife, his sister and his three-year-old daughter stood around him, crying quietly. He pulled his cap down low, so that the policemen would not see his tears.\n\nThe coach drove into the Alps. One night, on a steep descent, the horses bolted, and the driver was nowhere to be seen. The policemen jumped out. The prisoner was left alone in the coach, smoking a cigar, and raced all the way to the post station. He had finished a good supper by the time his escort came limping in, with grazed noses.\n\n[[quote:1]]\n\nHe gave his word that he had not added a hair to this part.\n\nTwo weeks later, on 31 December, the emperor took the constitution back. He was twenty-one. Bit by bit he had taken power out of the prime minister's hands, and from now on the ministers answered to him alone. For the next eight years the country had no parliament, and informers were everywhere. Labour service did not return, and business could go on as usual, [[b]]as long as nobody talked.[[/b]] These years are known as Bach's absolutism.\n\nLife in Brixen was not hard. The government paid him four or five hundred gulden a year, as much as a senior official earned. His wife Julie came with their daughter. He grew flowers and kept birds and bees. But somebody else always read his letters first.\n\nIn 1854 Julie, who was seriously ill, went back to Prague with the child. The next spring Havlíček signed a promise to stay out of public affairs, and was allowed to go home. On the way he learned that Julie had died a month before.\n\nHe had tuberculosis too. He died in Prague on 29 July 1856, aged thirty-four, in the same bed as Julie. The house stood opposite the railway station. [[link:the-train-comes-to-town-1845]]Eleven years earlier he had stood in the crowd there and written his two mocking lines.[[/link]]\n\nMany people came to the funeral. The police stood by and took down names, Palacký's among them, and Rieger's. Josef Němec, who had helped to arrange it, spent eight days in jail for that. His wife was a writer. Her name was Božena Němcová.\n\nCommissioner Dedera rose steadily through the ranks and was buried in the Olšany Cemeteries, not far from Havlíček. [[b]]The sign at his grave today says that he was the man who escorted Havlíček.[[/b]]",
+      "cz": "[[link:the-door-was-locked-1849]]Císař dal zemi ústavu[[/link]] a Havlíček kritizoval vládu dál. V červnu 1849 mu armáda zakázala Národní noviny. Slíbil, že bude mluvit méně, a směly znovu vycházet. Méně nemluvil. V lednu příštího roku skončily nadobro.\n\nV Praze bydlet nesměl, a tak se přestěhoval do Kutné Hory a založil nový list, Slovan, dvakrát týdně. Čísla mu zabavovali, doma mu dělali prohlídky a on z toho všeho udělal vtipy do dalšího čísla. Pak přišlo nové nařízení: po dvou výstrahách lze noviny zakázat. Když dostal obě, zastavil list sám.\n\nVláda ho stejně postavila před soud. Porota ho 12. listopadu 1851 jednohlasně osvobodila.\n\n[[b]]Soud na něj nestačil. Císař ano.[[/b]] Ministr vnitra Bach navrhl poslat ho do Salcburku. Ještě před třemi lety patřil tenhle Bach k nejoblíbenějším vídeňským liberálům. Císaři se Salcburk zřejmě zdál příliš příjemný, a vybral Brixen, městečko v Alpách.\n\nŠestnáctého prosince ve tři ráno vstoupil policejní komisař Dedera se svými lidmi do Havlíčkova bytu v Německém Brodě. Havlíček tu noc později popsal v Tyrolských elegiích:\n\n[[quote:0]]\n\nBuldok pod postelí prý nesouhlasil a na úřední osoby se rozštěkal. Havlíček po něm hodil říšský zákoník a pes hned zmlkl.\n\nMatka, žena, sestra a tříletá dcerka stály kolem něj a tiše plakaly. Čepici si stáhl hluboko do čela, aby policajti neviděli slzy.\n\nKočár vjel do Alp. Jednou v noci se na prudkém svahu splašili koně a kočí byl ten tam. Policisté vyskákali ven. Vězeň zůstal ve voze sám, kouřil doutník a dojel tryskem až k poště. Než tam eskorta s odřenými nosy dokulhala, měl po dobré večeři.\n\n[[quote:1]]\n\nK tomuhle prý nepřibásnil ani chlup.\n\nO dva týdny později, 31. prosince, vzal císař ústavu zpátky. Bylo mu jednadvacet. Krok za krokem přebral moc předsedovi vlády a ministři se od té chvíle zodpovídali jen jemu. Dalších osm let neměla země parlament a všude bylo plno špiclů a udavačů. Robota se nevrátila, obchodovat se smělo dál, [[b]]jen se nesmělo mluvit.[[/b]] Těm letům se říká Bachův absolutismus.\n\nV Brixenu se nežilo zle. Vláda mu platila čtyři až pět set zlatých ročně, tolik co vyššímu úředníkovi. Přijela za ním žena Julie s dcerkou, zahradničil, choval ptáky a včely. Jen každý dopis četl nejdřív někdo jiný.\n\nRoku 1854 se těžce nemocná Julie vrátila s dcerkou do Prahy. Na jaře příštího roku Havlíček podepsal, že se nebude plést do veřejných věcí, a směl domů. Cestou se dozvěděl, že Julie před měsícem zemřela.\n\nTuberkulózu měl i on. Zemřel v Praze 29. července 1856, bylo mu třicet čtyři, na stejné posteli jako Julie. Dům stál naproti nádraží. [[link:the-train-comes-to-town-1845]]Před jedenácti lety tam v davu složil ty dva posměšné verše.[[/link]]\n\nNa pohřeb přišlo mnoho lidí. Policie stála opodál a zapisovala si jména, mezi nimi Palackého a Riegra. Josef Němec, který pohřeb pomáhal pořádat, si za to odseděl osm dní. Jeho žena psala knihy. Jmenovala se Božena Němcová.\n\nKomisař Dedera stoupal v hodnostech a pohřbený je na Olšanských hřbitovech, nedaleko od Havlíčka. [[b]]Na tabulce u jeho hrobu dnes stojí, že to on Havlíčka eskortoval.[[/b]]",
+      "de": "[[link:the-door-was-locked-1849]]Der Kaiser hatte eine Verfassung verliehen[[/link]], und Havlíček kritisierte die Regierung weiter wie zuvor. Im Juni 1849 verbot das Militär seine Národní noviny. Erst als er versprach, weniger zu sagen, durften sie wieder erscheinen. Er sagte nicht weniger. Im Januar darauf war endgültig Schluss.\n\nIn Prag durfte er nicht wohnen, also zog er nach Kuttenberg und gründete ein neues Blatt, den Slovan, zweimal die Woche. Ausgaben wurden beschlagnahmt, seine Wohnung durchsucht, und er machte daraus Witze für die nächste Nummer. Dann kam eine neue Vorschrift: Nach zwei Verwarnungen konnte eine Zeitung verboten werden. Als er beide hatte, stellte er das Blatt selbst ein.\n\nDie Regierung brachte ihn trotzdem vor Gericht. Am 12. November 1851 sprachen ihn die Geschworenen einstimmig frei.\n\n[[b]]Das Gericht konnte ihm nichts anhaben. Der Kaiser schon.[[/b]] Innenminister Bach schlug vor, ihn nach Salzburg zu schicken. Drei Jahre zuvor war dieser Bach noch einer der beliebtesten Liberalen Wiens gewesen. Dem Kaiser war Salzburg wohl zu angenehm, er entschied sich für Brixen, eine kleine Stadt in den Alpen.\n\nAm 16. Dezember um drei Uhr morgens betrat Polizeikommissar Dedera mit seinen Leuten Havlíčeks Wohnung in Deutschbrod. Später beschrieb Havlíček diese Nacht in seinen Tiroler Elegien:\n\n[[quote:0]]\n\nDie Bulldogge unter dem Bett, so heißt es im Gedicht, war dagegen und bellte die Beamten an. Havlíček warf das Reichsgesetzbuch nach ihr, und sofort war der Hund still.\n\nMutter, Frau, Schwester und die dreijährige Tochter standen um ihn herum und weinten leise. Er zog die Mütze tief in die Stirn, damit die Polizisten seine Tränen nicht sahen.\n\nDie Kutsche fuhr in die Alpen. Eines Nachts gingen auf einem steilen Hang die Pferde durch, und der Kutscher war verschwunden. Die Polizisten sprangen ab. Der Gefangene blieb allein im Wagen, rauchte eine Zigarre und raste bis zur Poststation. Als seine Bewacher mit zerschundenen Nasen angehinkt kamen, hatte er schon gut zu Abend gegessen.\n\n[[quote:1]]\n\nHier, versicherte er, habe er kein Haar hinzugedichtet.\n\nZwei Wochen später, am 31. Dezember, nahm der Kaiser die Verfassung zurück. Er war einundzwanzig. Schritt für Schritt hatte er dem Ministerpräsidenten die Macht aus der Hand genommen, und die Minister waren von nun an nur noch ihm verantwortlich. Die nächsten acht Jahre hatte das Land kein Parlament, und überall gab es Spitzel und Zuträger. Die Robot kehrte nicht zurück, Geschäfte durfte man weiter machen, [[b]]nur reden durfte man nicht.[[/b]] Man nennt diese Jahre den Bachschen Absolutismus.\n\nIn Brixen lebte es sich nicht schlecht. Die Regierung zahlte ihm vier- bis fünfhundert Gulden im Jahr, so viel, wie ein höherer Beamter verdiente. Seine Frau Julie kam mit der Tochter nach, er gärtnerte, hielt Vögel und Bienen. Nur las jeden Brief zuerst ein anderer.\n\n1854 kehrte die schwer kranke Julie mit dem Kind nach Prag zurück. Im Frühjahr darauf unterschrieb Havlíček, dass er sich aus öffentlichen Dingen heraushalten werde, und durfte nach Hause. Unterwegs erfuhr er, dass Julie einen Monat zuvor gestorben war.\n\nAuch er hatte Tuberkulose. Er starb am 29. Juli 1856 in Prag, mit vierunddreißig Jahren, im selben Bett wie Julie. Das Haus stand gegenüber dem Bahnhof. [[link:the-train-comes-to-town-1845]]Elf Jahre zuvor hatte er dort in der Menge gestanden und seine zwei spöttischen Zeilen gedichtet.[[/link]]\n\nZum Begräbnis kamen viele Menschen. Die Polizei stand daneben und schrieb Namen auf, darunter Palacký und Rieger. Josef Němec, der das Begräbnis mit ausgerichtet hatte, saß dafür acht Tage im Gefängnis. Seine Frau schrieb Bücher. Sie hieß Božena Němcová.\n\nKommissar Dedera stieg immer weiter auf und liegt auf den Olšany-Friedhöfen begraben, nicht weit von Havlíček. [[b]]Auf der Tafel an seinem Grab steht heute, dass er es war, der Havlíček eskortierte.[[/b]]"
+    },
+    "title": {
+      "en": "At the Expense of the State",
+      "cz": "Na státní outraty",
+      "zh": "路费由国家出",
+      "de": "Auf Staatskosten"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Karel_Havlíček_Borovský",
+    "year": {
+      "en": "1849–1856",
+      "cz": "1849–1856",
+      "zh": "1849年至1856年",
+      "de": "1849–1856"
+    }
+  },
+  // Sources: cs.wikipedia (Božena Němcová, Josef Němec, Babička, Svatobor), novinky.cz 2010 (letter to Náprstek, quoted from her correspondence), Babička ch. 18 (cs.wikisource). Age 41 follows the usual birth date of 1820; she may have been born in 1816-1818.
+  {
+    "slug": "the-woman-on-the-five-hundred-1862",
+    "artefacts": [
+      {
+        "src": "/history/the-woman-on-the-five-hundred-1862-banknote.webp",
+        "caption": {
+          "en": "Božena Němcová on the 500-koruna note, 1997 (Wikimedia Commons)",
+          "cz": "Božena Němcová na pětisetkorunové bankovce, 1997 (Wikimedia Commons)",
+          "zh": "五百克朗纸币上的鲍日娜·聂姆佐娃，1997年版（维基共享资源）",
+          "de": "Božena Němcová auf dem 500-Kronen-Schein, 1997 (Wikimedia Commons)"
+        }
+      }
+    ],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "She wrote the warmest book in Czech literature. At home there was often no money for bread.",
+      "cz": "Napsala nejlaskavější knihu české literatury. Doma často nebylo na chleba.",
+      "zh": "她写出了捷克文学里最温暖的一本书，家里却常常没有买面包的钱。",
+      "de": "Sie schrieb das wärmste Buch der tschechischen Literatur. Zu Hause fehlte oft das Geld für Brot."
+    },
+    "imageCaptions": [
+      {
+        "en": "Ječná Street, winter 1853. Božena Němcová begins to write The Grandmother.",
+        "cz": "Ječná ulice, zima 1853. Božena Němcová začíná psát Babičku.",
+        "zh": "耶奇纳街，1853年冬天。鲍日娜·聂姆佐娃开始写《外祖母》。",
+        "de": "Ječná-Straße, Winter 1853. Božena Němcová beginnt, Die Großmutter zu schreiben."
+      }
+    ],
+    "images": [
+      "/history/the-woman-on-the-five-hundred-1862.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "A happy woman!",
+          "cz": "Šťastná to žena!",
+          "zh": "这是个幸福的女人！",
+          "de": "Eine glückliche Frau!"
+        },
+        "attribution": {
+          "en": "Božena Němcová, The Grandmother, 1855, last line",
+          "cz": "Božena Němcová, Babička, 1855, poslední věta",
+          "zh": "鲍日娜·聂姆佐娃，《外祖母》，1855年，全书最后一句",
+          "de": "Božena Němcová, Die Großmutter, 1855, letzter Satz"
+        }
+      },
+      {
+        "text": {
+          "en": "But that made me so angry that I tore it out of his hand with all my strength, and when he would not let go of me, I bit his hand until it bled.",
+          "cz": "Ale to jsem se tak rozzlobila a vytrhla jsem mu to z ruky vší silou, a když mě nechtěl pustit, kousla jsem ho do ruky, až mu tekla krev.",
+          "zh": "这可把我气坏了，我用尽全身力气，从他手里把书夺了回来。他不肯放开我，我就咬他的手，咬得直流血。",
+          "de": "Aber das machte mich so zornig, dass ich es ihm mit aller Kraft aus der Hand riss, und als er mich nicht loslassen wollte, biss ich ihn in die Hand, bis das Blut lief."
+        },
+        "attribution": {
+          "en": "Božena Němcová, undelivered letter to Vojta Náprstek, November 1861",
+          "cz": "Božena Němcová, nedoručený dopis Vojtovi Náprstkovi, listopad 1861",
+          "zh": "鲍日娜·聂姆佐娃，写给沃伊塔·纳普尔斯泰克的信，没有送到，1861年11月",
+          "de": "Božena Němcová, nicht zugestellter Brief an Vojta Náprstek, November 1861"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1853–1862",
+          "description": {
+            "en": "The winding road of Mrs Božena (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 749: Klikatá životní cesta paní Boženy (YouTube)",
+            "zh": "鲍日娜曲折的一生（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Der verschlungene Lebensweg der Frau Božena (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=lnv851VkOHg"
+        },
+        {
+          "label": "1862",
+          "description": {
+            "en": "\"What ailed you, poor heart?\" (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 753: Naše paní aneb Co tě asi bolelo, ty ubohé srdce? (YouTube)",
+            "zh": "“可怜的心啊，你为什么疼？”（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "„Was schmerzte dich, du armes Herz?“ (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=BeEZxdfUar4"
+        },
+        {
+          "label": "1855",
+          "description": {
+            "en": "The Grandmother, full text (Wikisource, in Czech)",
+            "cz": "Babička, celý text (Wikizdroje)",
+            "zh": "《外祖母》全文（维基文库，捷克语）",
+            "de": "Die Großmutter, vollständiger Text (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Babička"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-bozeny-nemcove",
+        "relation": {
+          "en": "Her statue, here since 1955",
+          "cz": "Její socha, stojí tu od roku 1955",
+          "zh": "她的铜像，1955年起立在这里",
+          "de": "Ihr Denkmal, hier seit 1955"
+        }
+      },
+      {
+        "slug": "na-prikope",
+        "relation": {
+          "en": "She died in the house At the Three Lindens here",
+          "cz": "Zemřela tu v domě U Tří lip",
+          "zh": "她在这条街上的“三棵椴树”楼里去世",
+          "de": "Hier starb sie im Haus Zu den drei Linden"
+        }
+      },
+      {
+        "slug": "pomnik-karoliny-svetle",
+        "relation": {
+          "en": "Karolina Světlá, a fellow writer who came to the funeral",
+          "cz": "Karolina Světlá, spisovatelka, která přišla na pohřeb",
+          "zh": "来参加葬礼的女作家卡罗利娜·斯韦特拉",
+          "de": "Karolina Světlá, die Schriftstellerin, die zum Begräbnis kam"
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "Her grave; the relief shows the grandmother with a silver coin",
+          "cz": "Její hrob s reliéfem babičky a stříbrného tolaru",
+          "zh": "她的墓在这里，碑上刻着拿银币的外祖母",
+          "de": "Ihr Grab, mit dem Relief der Großmutter und des Silbertalers"
+        }
+      },
+      {
+        "slug": "slovansky-ostrov",
+        "relation": {
+          "en": "The island where she went dancing when she was young",
+          "cz": "Ostrov, kam v mládí chodila tančit",
+          "zh": "她年轻时常来这座岛上跳舞",
+          "de": "Die Insel, auf der sie als junge Frau tanzen ging"
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The balls of her youth were held here",
+          "cz": "Tady se konaly plesy jejího mládí",
+          "zh": "她年轻时的舞会就在这里举行",
+          "de": "Hier fanden die Bälle ihrer Jugend statt"
+        }
+      }
+    ],
+    "startYear": 1853.8,
+    "summary": {
+      "zh": "[[link:a-change-of-air-1851]]为哈夫利切克办葬礼坐了八天牢的约瑟夫·聂梅茨[[/link]]，本来在边境上抓走私。他爱谈捷克人的事，说话又冲，上司就把他从一座小城调到另一座。1853年，他被停了职，薪水先减一半，后来一分也没有了。\n\n他的妻子叫鲍日娜·聂姆佐娃，车夫和洗衣女工的女儿。她从小学的主要是德语，长大以后才学会用捷克语写作。她把乡下人讲的童话一个个记下来，印成了书，很多人都读过。\n\n1853年，她去匈牙利陪丈夫，两个儿子留在布拉格上学。大儿子海内克得了肺结核。她的信要先经过警察的手，有的晚到，有的根本不到。等她知道消息赶回来，孩子已经快不行了。海内克十五岁。办葬礼的钱，是他的同学凑的。\n\n那年年底，她在耶奇纳街的出租屋里动笔写一本书，第二年夏天写完。[[b]]门外是警察和欠下的债，书里是一个山谷，一位外祖母。[[/b]]外祖母认得草药，会讲故事，劝得了吵架的邻居，连公爵夫人也来向她请教。\n\n1855年，《外祖母》分成四册出版。书的结尾，外祖母去世了，山谷里的人都来送她。公爵夫人站在窗帘后面，看着队伍走远，叹了口气，轻声说：\n\n[[quote:0]]\n\n写下这句话的人，日子越来越难。她给朋友写信，借钱，求人帮她找份工作。朋友们接济过她，也埋怨她不会管钱。\n\n丈夫从前写信说，他为她骄傲。丢了差事以后，他的脾气越来越坏，后来动手打她。有一次，她想把自己写的童话抄一份，家里没有书，也买不起，只好向熟人借来抄。丈夫进门看见，抓起来就撕。她在一封信里写道：\n\n[[quote:1]]\n\n1861年夏天，她离开了他。秋天，她在利托米什尔替出版商整理自己的全集，人已经病得很重，钱也不够用。11月底，丈夫把她接回了布拉格。\n\n12月，帕拉茨基等人向市政府递交申请，要成立一个协会，帮助有困难的捷克作家。[[b]]申请在办公桌上等着批准，她在床上等着。[[/b]]\n\n1862年1月20日，《外祖母》第二版的头几册送到了她家。第二天早上六点，她在护城河街的家里去世，四十一岁。协会3月底才获得批准。\n\n报纸说，葬礼十分隆重。来送她的有各行各业的女人，里格尔的妻子来了，女作家卡罗利娜·斯韦特拉也来了。有名望的男人，没有来。\n\n她葬在维谢赫拉德。墓碑等了七年，是布拉格一个女子俱乐部立的。碑上刻着外祖母，正拿出一枚银币给孩子们看。\n\n她年轻时常去斯拉夫岛跳舞，今天她的铜像就站在那里。她的头像印在五百克朗的钞票上。[[b]]一辈子到处借钱的人，如今天天被人拿去付账。[[/b]]",
+      "en": "[[link:a-change-of-air-1851]]Josef Němec, who spent eight days in jail over Havlíček's funeral,[[/link]] had once chased smugglers on the border. He liked to talk about the Czech cause and he was blunt, so his superiors kept moving him from one small town to the next. In 1853 he was suspended. First his pay was halved, then it stopped altogether.\n\nHis wife was Božena Němcová, the daughter of a coachman and a laundress. As a child she had been taught mostly in German, and she only learned to write in Czech as a grown woman. She wrote down the fairy tales that country people told and had them printed, and many people read them.\n\nIn 1853 she was in Hungary with her husband, while two of their sons went to school in Prague. The eldest, Hynek, fell ill with tuberculosis. Her letters passed through the hands of the police. Some came late, some never came. By the time she heard and got back, the boy was dying. He was fifteen. His schoolmates collected the money for the funeral.\n\nAt the end of that year, in rented rooms on Ječná Street, she began to write a book. She finished it the next summer. [[b]]Outside the door were the police and the debts. In the book there was a valley, and a grandmother.[[/b]] The grandmother knew her herbs and told stories, she made peace between quarrelling neighbours, and even the duchess came to her for advice.\n\nThe Grandmother came out in 1855, in four parts. At the end of the book the grandmother dies, and the whole valley comes to see her off. The duchess stands behind the curtain, watches the procession go, sighs, and whispers:\n\n[[quote:0]]\n\nFor the woman who wrote that line, life was getting harder. She wrote to friends to borrow money and to ask for help in finding work. They did help her, and they complained that she could not manage money.\n\nHer husband had once written that he was proud of her. After he lost his post his temper grew worse and worse, and in the end he beat her. One day she wanted to copy out her own fairy tales. There was no copy in the house and she could not afford one, so she borrowed the book from an acquaintance. Her husband came in, saw it, and began to tear it up. She wrote in a letter:\n\n[[quote:1]]\n\nIn the summer of 1861 she left him. That autumn she was in Litomyšl, preparing her collected works for a publisher, by now very ill and short of money. At the end of November her husband brought her back to Prague.\n\nIn December Palacký and others asked the city authorities for permission to found a society that would help Czech writers in need. [[b]]The application lay on a desk, waiting. She lay in bed, waiting.[[/b]]\n\nOn 20 January 1862 the first parts of the second edition of The Grandmother were delivered to her home. At six the next morning she died there, on Na Příkopě, aged forty-one. The society was approved at the end of March.\n\nThe newspapers called the funeral magnificent. Women from all walks of life came to see her off. Rieger's wife was there, and so was the writer Karolina Světlá. The great men stayed away.\n\nShe was buried at Vyšehrad. The gravestone took seven years, and it was a Prague ladies' club that put it up. On it the grandmother is showing the children a silver coin.\n\nWhen she was young she often went dancing on Slavonic Island, and her bronze statue stands there today. Her portrait is on the five-hundred-crown note. [[b]]All her life she had to borrow money. Now people pay with her every day.[[/b]]",
+      "cz": "[[link:a-change-of-air-1851]]Josef Němec, který si za Havlíčkův pohřeb odseděl osm dní,[[/link]] kdysi na hranicích chytal pašeráky. Rád mluvil o české věci a nebral si servítky, a tak ho nadřízení překládali z jednoho městečka do druhého. Roku 1853 ho postavili mimo službu. Nejdřív mu vzali půl platu, pak celý.\n\nJeho žena se jmenovala Božena Němcová, byla to dcera kočího a pradleny. Jako dítě se učila hlavně německy a psát česky se naučila až v dospělosti. Zapisovala pohádky, které si vyprávěli lidé na venkově, vydala je a četlo je hodně lidí.\n\nRoku 1853 byla za mužem v Uhrách a dva synové zatím chodili do školy v Praze. Nejstarší Hynek dostal tuberkulózu. Její pošta šla přes policii, něco přišlo pozdě, něco vůbec. Než se to dozvěděla a vrátila se, chlapec umíral. Bylo mu patnáct. Na pohřeb se složili spolužáci.\n\nKoncem toho roku začala v podnájmu v Ječné ulici psát knihu a příští léto ji dopsala. [[b]]Za dveřmi byla policie a dluhy. V knize bylo údolí a babička.[[/b]] Babička se vyznala v bylinkách, uměla vyprávět, smiřovala rozhádané sousedy a pro radu si k ní chodila i paní kněžna.\n\nBabička vyšla roku 1855 ve čtyřech sešitech. Na konci knihy babička umírá a vyprovodit ji přijde celé údolí. Paní kněžna stojí za záclonou, dívá se za průvodem, povzdechne si a zašeptá:\n\n[[quote:0]]\n\nTé, která tu větu napsala, se žilo čím dál hůř. Psala přátelům o půjčku a prosila, aby jí pomohli najít místo. Přátelé jí vypomáhali a zlobili se, že neumí s penězi zacházet.\n\nMuž jí kdysi psal, že je na ni pyšný. Když přišel o místo, byl čím dál prchlivější a nakonec ji bil. Jednou si chtěla opsat vlastní pohádky. Doma knihu neměla a koupit si ji nemohla, tak si ji půjčila od známého. Muž přišel domů, uviděl ji a začal ji trhat. V jednom dopise o tom napsala:\n\n[[quote:1]]\n\nV létě 1861 od něj odešla. Na podzim připravovala v Litomyšli pro nakladatele své sebrané spisy, už velmi nemocná a bez peněz. Koncem listopadu ji muž odvezl zpátky do Prahy.\n\nV prosinci požádal Palacký s dalšími magistrát, aby směli založit spolek na pomoc českým spisovatelům v nouzi. [[b]]Žádost ležela na stole a čekala. Ona ležela v posteli a čekala.[[/b]]\n\nDvacátého ledna 1862 jí domů přinesli první sešity druhého vydání Babičky. Druhý den v šest ráno tam, Na Příkopě, zemřela. Bylo jí jednačtyřicet. Spolek povolili koncem března.\n\nNoviny psaly o velkolepém pohřbu. Přišly ženy ze všech vrstev, přišla Riegrova manželka i spisovatelka Karolina Světlá. Slavní muži nepřišli.\n\nPohřbili ji na Vyšehradě. Na náhrobek čekala sedm let a postaral se o něj pražský klub dam. Je na něm babička, jak dětem ukazuje stříbrný tolar.\n\nZamlada chodila tancovat na Slovanský ostrov a dnes tam stojí její socha. Její portrét je na pětisetkoruně. [[b]]Celý život si musela půjčovat. Dnes se jí každý den platí.[[/b]]",
+      "de": "[[link:a-change-of-air-1851]]Josef Němec, der wegen Havlíčeks Begräbnis acht Tage im Gefängnis saß,[[/link]] hatte früher an der Grenze Schmuggler gejagt. Er sprach gern von der tschechischen Sache und nahm kein Blatt vor den Mund, also versetzten ihn seine Vorgesetzten von einem Städtchen ins nächste. 1853 wurde er vom Dienst enthoben. Erst strich man ihm das halbe Gehalt, dann das ganze.\n\nSeine Frau hieß Božena Němcová und war die Tochter eines Kutschers und einer Wäscherin. Als Kind lernte sie vor allem Deutsch, auf Tschechisch schreiben lernte sie erst als Erwachsene. Sie schrieb die Märchen auf, die man sich auf dem Land erzählte, ließ sie drucken, und viele lasen sie.\n\n1853 war sie bei ihrem Mann in Ungarn, während zwei Söhne in Prag zur Schule gingen. Hynek, der älteste, erkrankte an Tuberkulose. Ihre Post ging durch die Hände der Polizei, manches kam spät, manches gar nicht. Als sie davon erfuhr und zurückkam, lag der Junge im Sterben. Er war fünfzehn. Das Geld für das Begräbnis sammelten seine Mitschüler.\n\nEnde jenes Jahres begann sie zur Miete in der Ječná-Straße ein Buch zu schreiben, im Sommer darauf war es fertig. [[b]]Vor der Tür standen die Polizei und die Schulden. Im Buch gab es ein Tal und eine Großmutter.[[/b]] Die Großmutter kannte sich mit Kräutern aus, konnte erzählen, versöhnte zerstrittene Nachbarn, und selbst die Fürstin holte sich bei ihr Rat.\n\nDie Großmutter erschien 1855 in vier Heften. Am Ende des Buches stirbt die Großmutter, und das ganze Tal gibt ihr das Geleit. Die Fürstin steht hinter dem Vorhang, blickt dem Zug nach, seufzt und flüstert:\n\n[[quote:0]]\n\nFür die Frau, die diesen Satz schrieb, wurde das Leben immer schwerer. Sie schrieb an Freunde, um sich Geld zu leihen, und bat um Hilfe bei der Suche nach einer Stelle. Die Freunde halfen ihr aus und klagten, sie könne nicht mit Geld umgehen.\n\nIhr Mann hatte ihr einst geschrieben, er sei stolz auf sie. Nachdem er seine Stelle verloren hatte, wurde er immer jähzorniger, und am Ende schlug er sie. Einmal wollte sie ihre eigenen Märchen abschreiben. Im Haus gab es kein Exemplar, und kaufen konnte sie keines, also lieh sie sich das Buch von einem Bekannten. Ihr Mann kam herein, sah es und begann es zu zerreißen. In einem Brief schrieb sie:\n\n[[quote:1]]\n\nIm Sommer 1861 verließ sie ihn. Im Herbst bereitete sie in Leitomischl für einen Verleger ihre gesammelten Werke vor, schon schwer krank und ohne Geld. Ende November holte ihr Mann sie nach Prag zurück.\n\nIm Dezember beantragten Palacký und andere beim Magistrat die Gründung eines Vereins, der tschechischen Schriftstellern in Not helfen sollte. [[b]]Der Antrag lag auf einem Schreibtisch und wartete. Sie lag im Bett und wartete.[[/b]]\n\nAm 20. Januar 1862 brachte man ihr die ersten Hefte der zweiten Auflage der Großmutter nach Hause. Am nächsten Morgen um sechs starb sie dort, in der Straße Na Příkopě, mit einundvierzig Jahren. Der Verein wurde Ende März genehmigt.\n\nDie Zeitungen nannten das Begräbnis prachtvoll. Frauen aus allen Schichten kamen, auch Riegers Frau und die Schriftstellerin Karolina Světlá. Die berühmten Männer kamen nicht.\n\nBegraben wurde sie auf dem Vyšehrad. Auf den Grabstein wartete sie sieben Jahre, gesetzt hat ihn ein Prager Damenklub. Darauf zeigt die Großmutter den Kindern einen Silbertaler.\n\nAls junge Frau ging sie oft auf der Slawischen Insel tanzen, heute steht dort ihr Denkmal. Ihr Porträt ist auf dem Fünfhundert-Kronen-Schein. [[b]]Ihr Leben lang musste sie sich Geld leihen. Heute bezahlt man jeden Tag mit ihr.[[/b]]"
+    },
+    "title": {
+      "en": "The Woman on the Five-Hundred",
+      "cz": "Žena z pětisetkoruny",
+      "zh": "五百克朗上的女人",
+      "de": "Die Frau auf dem Fünfhunderter"
+    },
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Božena_Němcová",
+    "year": {
+      "en": "1853–1862",
+      "cz": "1853–1862",
+      "zh": "1853年至1862年",
+      "de": "1853–1862"
+    }
+  },
+  // Sources: cs.wikipedia (Václav Michal Pešina z Čechorodu, Katedrála svatého Víta, Josef Kranner, Josef Mocker), Havlíček's poem Museum (1847, web.natur.cuni.cz/~herben), Petr Měchura's dissertation (dspace.cuni.cz, founding meeting 22 May 1859 after Kostílková 1999, the triforium busts by Jan Štursa). The first meeting was before Bach's fall (August 1859).
+  {
+    "slug": "beginning-to-finish-1859",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A priest dreamed that he had to finish the cathedral. Thirty years later he got as far as the first meeting.",
+      "cz": "Jednomu knězi se zdálo, že má dostavět katedrálu. Za třicet let se dostal k první schůzi.",
+      "zh": "一位神父做了个梦，梦里有人要他把大教堂盖完。三十年后，他开成了第一次会。",
+      "de": "Ein Priester träumte, er müsse den Dom vollenden. Dreißig Jahre später kam er bis zur ersten Versammlung."
+    },
+    "imageCaptions": [
+      {
+        "en": "The Old Town Hall, 28 March 1859. Canon Pešina explains how to finish the cathedral.",
+        "cz": "Staroměstská radnice, 28. března 1859. Kanovník Pešina vysvětluje, jak dostavět katedrálu.",
+        "zh": "老城市政厅，1859年3月28日。佩希纳神父讲解怎么把大教堂盖完。",
+        "de": "Altstädter Rathaus, 28. März 1859. Domherr Pešina erklärt, wie man den Dom vollendet."
+      }
+    ],
+    "images": [
+      "/history/beginning-to-finish-1859.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Then, in red gloves, pious Pešina,\nwho is beginning to finish St Vitus …\nBut even that is not enough for him:\nhe shows the holy bones to foreigners.",
+          "cz": "Pak v červených rukavičkách nábožný Pešina,\njenž svatého Víta dokončovati počíná …\nAle nemá na tom dosti,\nukazuje cizincům svaté kosti.",
+          "zh": "接着是戴红手套的，虔诚的佩希纳，\n他正开始把圣维特大教堂盖完……\n可是这样他还嫌不够，\n还要领外国人去看圣人的骨头。",
+          "de": "Dann, in roten Handschuhen, der fromme Pešina,\nder den Veitsdom zu vollenden beginnt …\nDoch das ist ihm noch nicht genug:\nEr zeigt den Fremden heilige Knochen."
+        },
+        "attribution": {
+          "en": "Karel Havlíček Borovský, Museum, 1847",
+          "cz": "Karel Havlíček Borovský, Museum, 1847",
+          "zh": "卡雷尔·哈夫利切克·博罗夫斯基，《博物馆》，1847年",
+          "de": "Karel Havlíček Borovský, Museum, 1847"
+        }
+      },
+      {
+        "text": {
+          "en": "An imposing ruin in the middle of the capital of Bohemia.",
+          "cz": "Impozantní zřícenina uprostřed hlavního města Čech.",
+          "zh": "波希米亚首都正中央，一座宏伟的废墟。",
+          "de": "Eine imposante Ruine mitten in der Hauptstadt Böhmens."
+        },
+        "attribution": {
+          "en": "Franz Bock, scholar of church art, early 1860s",
+          "cz": "Franz Bock, znalec církevního umění, počátek 60. let 19. století",
+          "zh": "弗朗茨·博克，教会艺术学者，19世纪60年代初",
+          "de": "Franz Bock, Kenner der kirchlichen Kunst, Anfang der 1860er Jahre"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1344–1929",
+          "description": {
+            "en": "St. Vitus Cathedral, 600 years of time in stone (CineVoyage, YouTube, in English)",
+            "cz": "Katedrála svatého Víta, 600 let času v kameni (CineVoyage, YouTube, anglicky)",
+            "zh": "圣维特大教堂：石头里的六百年（CineVoyage，YouTube，英语）",
+            "de": "Der Veitsdom, 600 Jahre Zeit in Stein (CineVoyage, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=JynolNLkR64"
+        },
+        {
+          "label": "1782–1859",
+          "description": {
+            "en": "Václav Michal Pešina (Wikipedia, in Czech)",
+            "cz": "Václav Michal Pešina z Čechorodu (Wikipedie)",
+            "zh": "瓦茨拉夫·米哈尔·佩希纳（维基百科，捷克语）",
+            "de": "Václav Michal Pešina (Wikipedia, tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Václav_Michal_Pešina_z_Čechorodu"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "The half built after 1873 begins west of the crossing",
+          "cz": "Polovina postavená po roce 1873 leží na západ od křížení",
+          "zh": "十字交叉处以西的那一半，是1873年以后盖的",
+          "de": "Die Hälfte aus der Zeit nach 1873 liegt westlich der Vierung"
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "Pešina made his speech here, and the society was founded here",
+          "cz": "Tady Pešina řečnil a tady byla jednota založena",
+          "zh": "佩希纳在这里演讲，协会也在这里成立",
+          "de": "Hier hielt Pešina seine Rede, hier wurde der Verein gegründet"
+        }
+      },
+      {
+        "slug": "malostransky-hrbitov",
+        "relation": {
+          "en": "Pešina is buried here",
+          "cz": "Tady je Pešina pohřben",
+          "zh": "佩希纳葬在这里",
+          "de": "Hier liegt Pešina begraben"
+        }
+      },
+      {
+        "slug": "kranners-fountain-1782495170501",
+        "relation": {
+          "en": "An earlier work by Kranner, the first architect",
+          "cz": "Starší dílo Krannera, prvního architekta dostavby",
+          "zh": "首任建筑师克兰纳更早的作品",
+          "de": "Ein früheres Werk Kranners, des ersten Baumeisters"
+        }
+      }
+    ],
+    "startYear": 1859.22,
+    "summary": {
+      "zh": "[[link:dawn-over-prague-1344]]1344年奠基[[/link]]的圣维特大教堂，到了十九世纪还只有半座，用今天的话说，就是一座烂尾楼。当年胡斯战争一来，工地停了，朝西的缺口用一道墙堵上，算是临时的。[[b]]这道临时的墙，一站就是四百多年。[[/b]]\n\n也不是没人想把它盖完。民间传说，哪位国王盖完这座教堂，哪位国王就能赶走土耳其人。1673年，[[link:meant-for-the-church-1656]]利奥波德一世[[/link]]来布拉格，亲手放下一块基石，还拨了钱。后来，工程没有开始。\n\n1828年11月21日，是大教堂奠基四百八十四周年。在摩拉维亚的乡下，神父瓦茨拉夫·佩希纳做了一个梦，梦里有人吩咐他：去把大教堂盖完。巧的是，十七世纪张罗过这件事的那位神父，[[link:running-from-the-plague-1680]]也叫佩希纳[[/link]]。\n\n这个梦后来又来了好几次，弄得他心神不宁。1832年，他受邀到圣维特大教堂任职。刚搬到布拉格，同一个梦又来了。佩希纳明白，这回躲不掉了。\n\n他先去找最有权势的人。梅特涅很客气，请他到莱茵河边的庄园做客，还介绍他认识了科隆大教堂的建筑师，那座教堂也停工了几百年，正准备接着盖。[[b]]佩希纳带回来许多宝贵的建议，没有带回来钱。[[/b]]\n\n1843年，他拉上弗朗蒂谢克·图恩伯爵，申请成立一个协会，专门负责把教堂盖完。第二年，批准下来了。接着过了十几年，什么也没有发生。\n\n1847年，[[link:a-change-of-air-1851]]哈夫利切克[[/link]]写了一首诗，挨个取笑在国家博物馆开会的先生们。轮到佩希纳，他是这么写的：\n\n[[quote:0]]\n\n佩希纳没有放弃。1859年3月28日，愿意出力的人终于在老城市政厅坐到了一起。七十六岁的佩希纳站起来，讲得慷慨激昂。他说，教堂正在一天天坏下去，今天什么都不做，将来是要后悔的。钱的事他也算好了：每个村镇出十个弗罗林，连出十五到二十年，就够了。\n\n下一次大会定在5月22日。5月7日凌晨，佩希纳中风去世。[[b]]他等了三十年，只差十五天。[[/b]]\n\n大会照常举行，协会成立了。那年夏天，[[link:who-was-austria-fighting-1859]]奥地利在意大利打了败仗[[/link]]。8月，管了大家十年的巴赫也下了台。这以后，布拉格人会一个接一个地成立协会。\n\n1861年，建筑师约瑟夫·克兰纳开始动手，先修旧的那一半。它确实等不起了。差不多就在那时，一位德意志学者这样形容它：\n\n[[quote:1]]\n\n新的一半，1873年动工，1929年完工。佩希纳估计的是十五到二十年，实际用了七十年。\n\n他自己没有看到。不过，新的一半盖起来以后，人们在高处的走廊上给他放了一尊石像，和建筑师们排在一起。[[b]]如今他就待在那里，每天看着自己没能看到的那一半。[[/b]]",
+      "en": "St Vitus Cathedral, whose [[link:dawn-over-prague-1344]]foundation stone was laid in 1344[[/link]], was still only half a cathedral in the nineteenth century. When the Hussite Wars came, the builders stopped and closed the gap on the west side with a wall. It was meant to be temporary. [[b]]The temporary wall stood for more than four hundred years.[[/b]]\n\nIt was not that nobody wanted to finish it. People said that the king who completed the cathedral would also drive away the Turks. In 1673 [[link:meant-for-the-church-1656]]Leopold I[[/link]] came to Prague, laid a foundation stone with his own hands and even set money aside. The work never began.\n\nOn 21 November 1828, 484 years to the day after the cathedral was founded, a country priest in Moravia had a dream. His name was Václav Pešina, and in the dream he was told to go and finish the cathedral. By coincidence, the priest who had tried to get it done in the seventeenth century [[link:running-from-the-plague-1680]]was called Pešina too[[/link]].\n\nThe dream came back several times and left him no peace. In 1832 he was offered a post at St Vitus. He had hardly moved to Prague when he had the same dream again. Pešina understood that there was no getting out of it.\n\nHe began with the most powerful man he could find. Metternich was very kind. He invited him to his estate on the Rhine and introduced him to the architect of Cologne Cathedral, which had also stood unfinished for centuries and was about to be continued. [[b]]Pešina came home with a great deal of valuable advice and no money.[[/b]]\n\nIn 1843 he won over Count František Thun, and together they applied to found a society for finishing the cathedral. Permission came the following year. Then, for more than ten years, nothing happened.\n\nIn 1847 [[link:a-change-of-air-1851]]Havlíček[[/link]] wrote a poem making fun, one by one, of the gentlemen who sat in the meetings of the National Museum. When he came to Pešina, he wrote:\n\n[[quote:0]]\n\nPešina did not give up. On 28 March 1859 the people who were willing to help finally sat down together in the Old Town Hall. Pešina, now seventy-six, got up and made a fiery speech. The cathedral was falling to pieces, he said, and those who did nothing today would be sorry later. He had worked out the money as well: ten florins from every town and village, for fifteen to twenty years, would do it.\n\nThe next meeting was set for 22 May. In the early hours of 7 May Pešina died of a stroke. [[b]]He had waited thirty years and missed it by fifteen days.[[/b]]\n\nThe meeting went ahead and the society was founded. That summer [[link:who-was-austria-fighting-1859]]Austria lost a war in Italy[[/link]], and in August Bach, who had kept everyone in order for ten years, lost his post. From now on the people of Prague would found one society after another.\n\nIn 1861 the architect Josef Kranner set to work, first of all on repairs to the old half. It really could not wait any longer. At about that time a German scholar described it like this:\n\n[[quote:1]]\n\nWork on the new half began in 1873 and ended in 1929. Pešina had reckoned with fifteen to twenty years. It took seventy.\n\nHe never saw it. But when the new half was up, a stone bust of him was placed in the gallery high above the floor, in a row with the architects. [[b]]There he sits to this day, looking at the half he never got to see.[[/b]]",
+      "cz": "Katedrála svatého Víta, [[link:dawn-over-prague-1344]]založená roku 1344[[/link]], byla ještě v devatenáctém století jen půlkou katedrály. Když přišly husitské války, stavba se zastavila a otvor na západní straně uzavřeli zdí. Měla být dočasná. [[b]]Dočasná zeď stála přes čtyři sta let.[[/b]]\n\nNe že by ji nikdo nechtěl dostavět. Povídalo se, že král, který katedrálu dokončí, zažene i Turky. Roku 1673 přijel do Prahy [[link:meant-for-the-church-1656]]Leopold I.[[/link]], vlastní rukou položil základní kámen a uvolnil na stavbu i peníze. Stavět se nezačalo.\n\n21. listopadu 1828, přesně 484 let po založení katedrály, měl jeden venkovský farář na Moravě sen. Jmenoval se Václav Pešina a ve snu dostal za úkol katedrálu dostavět. Shodou okolností se kněz, který se o to snažil v sedmnáctém století, [[link:running-from-the-plague-1680]]jmenoval také Pešina[[/link]].\n\nSen se několikrát vrátil a nedal mu pokoj. Roku 1832 mu nabídli místo u svatého Víta. Sotva se přestěhoval do Prahy, zdálo se mu totéž znovu. Pešina pochopil, že z toho se nevykroutí.\n\nZačal u nejmocnějšího muže, jakého znal. Metternich byl velmi laskavý. Pozval ho na své panství na Rýně a seznámil ho s architektem katedrály v Kolíně nad Rýnem, která také stála celá staletí nedokončená a mělo se v ní právě pokračovat. [[b]]Pešina si přivezl spoustu cenných rad a žádné peníze.[[/b]]\n\nRoku 1843 získal hraběte Františka Thuna a společně požádali o povolení založit jednotu, která by katedrálu dostavěla. Povolení přišlo následujícího roku. A pak se víc než deset let nedělo nic.\n\nRoku 1847 napsal [[link:a-change-of-air-1851]]Havlíček[[/link]] báseň, ve které si jednoho po druhém dobíral pány zasedající v Národním muzeu. Když došlo na Pešinu, stálo tam:\n\n[[quote:0]]\n\nPešina se nevzdal. 28. března 1859 se ti, kdo chtěli pomoci, konečně sešli na Staroměstské radnici. Šestasedmdesátiletý Pešina vstal a pronesl plamennou řeč. Katedrála se rozpadá, řekl, a kdo dnes nic neudělá, bude toho jednou litovat. Měl spočítané i peníze: stačí deset zlatých od každé obce po dobu patnácti až dvaceti let.\n\nDalší schůze byla svolána na 22. května. V noci na 7. května Pešina zemřel na mrtvici. [[b]]Čekal třicet let a chybělo mu patnáct dní.[[/b]]\n\nSchůze se konala a jednota byla založena. To léto [[link:who-was-austria-fighting-1859]]prohrálo Rakousko válku v Itálii[[/link]] a v srpnu přišel o úřad Bach, který deset let držel všechny zkrátka. Od té doby budou Pražané zakládat jeden spolek za druhým.\n\nRoku 1861 se dal do práce architekt Josef Kranner, nejdřív do oprav staré poloviny. Ta už opravdu čekat nemohla. Zhruba v té době ji jeden německý učenec popsal takto:\n\n[[quote:1]]\n\nNová polovina se začala stavět roku 1873 a hotová byla roku 1929. Pešina počítal s patnácti až dvaceti lety. Trvalo to sedmdesát.\n\nSám se toho nedočkal. Když ale nová polovina stála, dostal v ochozu vysoko nad podlahou kamennou bustu, v jedné řadě s architekty. [[b]]Sedí tam dodnes a dívá se na polovinu, kterou nikdy neviděl.[[/b]]",
+      "de": "Der Veitsdom, dessen [[link:dawn-over-prague-1344]]Grundstein 1344 gelegt worden war[[/link]], war noch im neunzehnten Jahrhundert nur ein halber Dom. Als die Hussitenkriege kamen, hörte man auf zu bauen und schloss die Lücke im Westen mit einer Mauer. Sie war als Provisorium gedacht. [[b]]Das Provisorium stand mehr als vierhundert Jahre.[[/b]]\n\nEs war nicht so, dass ihn niemand vollenden wollte. Man erzählte sich, der König, der den Dom fertig baue, werde auch die Türken vertreiben. 1673 kam [[link:meant-for-the-church-1656]]Leopold I.[[/link]] nach Prag, legte eigenhändig einen Grundstein und stellte sogar Geld bereit. Gebaut wurde nicht.\n\nAm 21. November 1828, auf den Tag 484 Jahre nach der Grundsteinlegung, hatte ein Landpfarrer in Mähren einen Traum. Er hieß Václav Pešina, und im Traum bekam er den Auftrag, den Dom zu vollenden. Zufällig hieß der Priester, der sich im siebzehnten Jahrhundert darum bemüht hatte, [[link:running-from-the-plague-1680]]ebenfalls Pešina[[/link]].\n\nDer Traum kam mehrmals wieder und ließ ihm keine Ruhe. 1832 bot man ihm eine Stelle am Veitsdom an. Kaum war er nach Prag gezogen, träumte er dasselbe noch einmal. Pešina begriff, dass er da nicht herauskam.\n\nEr fing beim mächtigsten Mann an, den er finden konnte. Metternich war sehr freundlich. Er lud ihn auf sein Gut am Rhein ein und machte ihn mit dem Baumeister des Kölner Doms bekannt, der ebenfalls jahrhundertelang unfertig dagestanden hatte und nun weitergebaut werden sollte. [[b]]Pešina brachte viele wertvolle Ratschläge mit nach Hause und kein Geld.[[/b]]\n\n1843 gewann er Graf František Thun für die Sache, und gemeinsam beantragten sie einen Verein zur Vollendung des Doms. Die Erlaubnis kam im folgenden Jahr. Danach geschah mehr als zehn Jahre lang nichts.\n\n1847 schrieb [[link:a-change-of-air-1851]]Havlíček[[/link]] ein Gedicht, in dem er sich der Reihe nach über die Herren lustig machte, die im Nationalmuseum tagten. Über Pešina hieß es darin:\n\n[[quote:0]]\n\nPešina gab nicht auf. Am 28. März 1859 saßen die Hilfswilligen endlich im Altstädter Rathaus beisammen. Der sechsundsiebzigjährige Pešina stand auf und hielt eine flammende Rede. Der Dom verfalle, sagte er, und wer heute nichts tue, werde es einmal bereuen. Auch das Geld hatte er ausgerechnet: zehn Gulden von jeder Gemeinde, fünfzehn bis zwanzig Jahre lang, das genüge.\n\nDie nächste Versammlung wurde auf den 22. Mai angesetzt. In der Nacht zum 7. Mai starb Pešina an einem Schlaganfall. [[b]]Er hatte dreißig Jahre gewartet, und es fehlten fünfzehn Tage.[[/b]]\n\nDie Versammlung fand statt, der Verein wurde gegründet. In jenem Sommer [[link:who-was-austria-fighting-1859]]verlor Österreich einen Krieg in Italien[[/link]], und im August verlor Bach sein Amt, der zehn Jahre lang alle an der kurzen Leine gehalten hatte. Von nun an gründeten die Prager einen Verein nach dem anderen.\n\n1861 machte sich der Baumeister Josef Kranner an die Arbeit, zuerst an die Reparatur der alten Hälfte. Sie konnte wirklich nicht länger warten. Etwa um diese Zeit beschrieb ein deutscher Gelehrter sie so:\n\n[[quote:1]]\n\nDer Bau der neuen Hälfte begann 1873 und endete 1929. Pešina hatte mit fünfzehn bis zwanzig Jahren gerechnet. Es wurden siebzig.\n\nEr selbst erlebte es nicht. Doch als die neue Hälfte stand, bekam er in der Galerie hoch über dem Boden eine steinerne Büste, in einer Reihe mit den Baumeistern. [[b]]Dort sitzt er bis heute und blickt auf die Hälfte, die er nie gesehen hat.[[/b]]"
+    },
+    "title": {
+      "en": "Four Hundred Years Behind Schedule",
+      "cz": "Čtyři sta let rozestavěno",
+      "zh": "四百年的工地",
+      "de": "Vierhundert Jahre Baustelle"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/St._Vitus_Cathedral",
+    "year": {
+      "en": "1859",
+      "cz": "1859",
+      "zh": "1859年",
+      "de": "1859"
+    }
+  },
+  // Sources: cs.wikipedia (František Václav Pštross, Krocínova kašna, Pštrossova), Ottův slovník naučný (Praha: the council of 1861, Czech as language of the town hall), Bohemia 52 (2012) 1 (curial vote, rise of Czech wealth), cs.wikipedia (Říjnový diplom, Únorová ústava, Národní listy, Neoabsolutismus), Kateřina Bečková, Krocínova kašna 1862–2012, Acta Musei Nationalis Pragae 57 (2012) (leaks, Vienna commission 1854, decision of 23 May 1862, Mikovec in Lumír, 34 carts). Pštross took office in April or on 6 May 1861, sources differ.
+  {
+    "slug": "the-mayor-who-spoke-czech-1861",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The Czechs won the town hall. People hoped they would take better care of the city's treasures.",
+      "cz": "Češi vyhráli radnici. Lidé doufali, že se o městské poklady postarají lépe.",
+      "zh": "捷克人赢下了市政厅。大家都盼着，他们会更爱惜城里的宝贝。",
+      "de": "Die Tschechen gewannen das Rathaus. Man hoffte, sie würden die Schätze der Stadt besser hüten."
+    },
+    "imageCaptions": [
+      {
+        "en": "The Old Town Hall, 1861. A market woman complains in Czech, and a clerk who knows no Czech searches the dictionary.",
+        "cz": "Staroměstská radnice, 1861. Trhovkyně si stěžuje česky a úředník, který česky neumí, hledá ve slovníku.",
+        "zh": "老城市政厅，1861年。女商贩用捷克语告状，不懂捷克语的办事员忙着翻词典。",
+        "de": "Altstädter Rathaus, 1861. Eine Marktfrau beschwert sich auf Tschechisch, und der Beamte, der kein Tschechisch kann, sucht im Wörterbuch."
+      }
+    ],
+    "images": [
+      "/history/the-mayor-who-spoke-czech-1861.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Pieces of the fountain can already be seen on the bastion, and they are so badly guarded that before our very eyes young rascals began to knock off the marble ornaments.",
+          "cz": "Kusy kašny již viděti na baště a tak špatně se střeží, že nezbedníci před našima očima počali otloukati mramorové ozdoby.",
+          "zh": "喷泉的碎块已经堆在棱堡上了，看管得那么马虎，就在我们眼前，一群顽童动手敲起了大理石上的雕花。",
+          "de": "Stücke des Brunnens sieht man schon auf der Bastei liegen, und sie werden so schlecht bewacht, dass Lausbuben vor unseren Augen begannen, die Marmorverzierungen abzuschlagen."
+        },
+        "attribution": {
+          "en": "Ferdinand Břetislav Mikovec, in the magazine Lumír, 1862",
+          "cz": "Ferdinand Břetislav Mikovec, časopis Lumír, 1862",
+          "zh": "费迪南德·布热季斯拉夫·米科韦茨，《卢米尔》杂志，1862年",
+          "de": "Ferdinand Břetislav Mikovec, Zeitschrift Lumír, 1862"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1860–1861",
+          "description": {
+            "en": "The end of absolutism (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 820: Konec absolutismu (YouTube)",
+            "zh": "专制的终结（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Das Ende des Absolutismus (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=lN5zuZhsorY"
+        },
+        {
+          "label": "1591–1862",
+          "description": {
+            "en": "Krocín's Fountain (Wikipedia, in Czech)",
+            "cz": "Krocínova kašna (Wikipedie)",
+            "zh": "克罗钦喷泉（维基百科，捷克语）",
+            "de": "Der Krocín-Brunnen (Wikipedia, tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Krocínova_kašna"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "Council meetings were held here, now in Czech",
+          "cz": "Tady zasedalo zastupitelstvo, nově česky",
+          "zh": "市议会在这里开会，从此改说捷克语",
+          "de": "Hier tagte der Stadtrat, nun auf Tschechisch"
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "Krocín's Fountain stood here, beside the town hall",
+          "cz": "Tady vedle radnice stála Krocínova kašna",
+          "zh": "克罗钦喷泉当年就立在这里，紧挨着市政厅",
+          "de": "Hier stand der Krocín-Brunnen, gleich neben dem Rathaus"
+        }
+      },
+      {
+        "slug": "praha-slivenec-1783284155102",
+        "relation": {
+          "en": "The red marble of the fountain came from here",
+          "cz": "Odtud pocházel červený mramor na kašnu",
+          "zh": "喷泉用的红色大理石就产自这里",
+          "de": "Von hier kam der rote Marmor des Brunnens"
+        }
+      },
+      {
+        "slug": "lapidarium-narodniho-muzea",
+        "relation": {
+          "en": "What is left of the fountain is kept here",
+          "cz": "Tady je uloženo, co z kašny zbylo",
+          "zh": "喷泉剩下的部分保存在这里",
+          "de": "Hier wird aufbewahrt, was vom Brunnen übrig ist"
+        }
+      },
+      {
+        "slug": "pstrossova-ulice",
+        "relation": {
+          "en": "The street where the mayor was born, named after him",
+          "cz": "Ulice, kde se purkmistr narodil a která nese jeho jméno",
+          "zh": "市长在这条街上出生，街名就是他的姓",
+          "de": "Die Straße, in der der Bürgermeister geboren wurde und die seinen Namen trägt"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Pštross is buried here in the family tomb",
+          "cz": "Tady je Pštross pohřben v rodinné hrobce",
+          "zh": "普什特罗斯葬在这里的家族墓室",
+          "de": "Hier liegt Pštross in der Familiengruft begraben"
+        }
+      }
+    ],
+    "startYear": 1861.35,
+    "summary": {
+      "zh": "[[link:beginning-to-finish-1859]]1859年8月，巴赫下了台[[/link]]。他管事的那十年，报纸不敢乱说，开会和结社都要看警察的脸色，布拉格的市议会从1850年以后就没有再选过。\n\n维也纳后来松了手，倒不是忽然想通了，而是[[link:who-was-austria-fighting-1859]]仗打输了[[/link]]，国库也见了底，皇帝需要大家帮忙。1860年10月，弗朗茨·约瑟夫宣布，从此不再一个人说了算，立法要和各地议会商量。第二年2月，新宪法又把大权往维也纳收了收，可是口子已经开了。\n\n憋了十年的自由派又有了声音。1861年元旦，他们在布拉格办起一份捷克语日报《国民报》，第一期印了七千份。春天，市议会终于改选。可惜[[link:a-change-of-air-1851]]哈夫利切克[[/link]]1856年就去世了，没有等到这一天。他要是还在，准会高兴坏了，说不定第一期就有他的文章。\n\n能投票的，主要是交税多的有钱男人。从前，这种规矩对讲德语的人有利。可这些年，开工厂、做买卖的捷克人也富了起来。票一数，捷克人赢了。\n\n新市长叫弗朗蒂谢克·普什特罗斯，三十八岁，开皮革厂。他的姓，念出来就是捷克语里的“鸵鸟”。1848年他就当选过议员，因为不满三十岁，只好退了出来。这一次，年纪够了。\n\n从前的市长也有会说捷克语的，只是进了办公室，还得改用德语。普什特罗斯把[[link:please-complain-in-german-1785]]“请用德语抱怨”[[/link]]的规矩倒了过来：[[b]]开会用捷克语，市里的学校主要用捷克语上课，想到市政厅工作，先得捷克语过关。[[/b]]\n\n1788年，历史学家佩尔策尔曾经预言，再过几十年，波希米亚的城市里就只剩地名还记得，这里曾经讲过捷克语。[[b]]几十年过去了，他猜错了。[[/b]]\n\n布拉格人对新市政厅期望很高。老城广场上有一座克罗钦喷泉，1591年动工，用的是斯利韦内茨的红色大理石，雕着黄道十二宫和四大元素。可惜它没过多久就开始漏水，到1790年，已经一滴水也存不住了。\n\n过去的市政厅算过好几次修理费，每次都嫌贵，又放了回去。维也纳的文物委员会则发过话：不许搬走，要留在原地。大家相信，现在捷克人自己当家，总会更爱惜自己的古迹。\n\n[[b]]1862年5月23日，捷克人的市政厅作出决定：拆。[[/b]]\n\n作家费迪南德·米科韦茨抢在动工之前，把喷泉上的雕刻仔细记了下来。没过多久，他又在城墙上见到了它：\n\n[[quote:0]]\n\n两年后的一个清早，三十四辆双驾马车把石头拉到日什科夫，填进了市煤气厂的地基。1932年煤气厂拆除，人们又把它们一块块挖出来，送进了博物馆。\n\n普什特罗斯没有当多久市长。1863年6月，他得脑膜炎去世，才四十岁。他出生的那条街，后来改叫普什特罗斯街。\n\n喷泉没有留住，语言留住了。从他开始，直到帝国解体，布拉格的市长一直由捷克人来当。",
+      "en": "[[link:beginning-to-finish-1859]]In August 1859 Bach lost his post.[[/link]] In the ten years he had been in charge, newspapers watched every word, meetings and societies depended on the mood of the police, and Prague's city council had not been re-elected for years.\n\nWhen Vienna loosened its grip, it was not because it had suddenly seen the light. [[link:who-was-austria-fighting-1859]]The war was lost[[/link]], the treasury was empty, and the Emperor needed help. In October 1860 Franz Joseph announced that he would no longer decide everything alone and would share the making of laws with the regional parliaments. The following February a new constitution pulled much of that power back to Vienna, but the door had been opened.\n\nAfter ten years of silence the liberals had a voice again. On New Year's Day 1861 they launched a Czech daily in Prague, Národní listy, and printed seven thousand copies of the first issue. In the spring the city council was at last elected anew. Sadly, [[link:a-change-of-air-1851]]Havlíček[[/link]] had died in 1856 and did not live to see it. He would have been overjoyed, and the first issue would probably have had something by him in it.\n\nThe voters were mainly wealthy men who paid a lot of tax. In the past such rules had favoured the German speakers. But by now many Czechs with factories and shops had grown rich too. When the votes were counted, the Czechs had won.\n\nThe new mayor was František Pštross, thirty-eight, the owner of a leather factory. Say his surname aloud and you have the Czech word for ostrich. He had been elected to the council once before, in 1848, but had to step down because he was not yet thirty. This time he was old enough.\n\nThere had been mayors before him who could speak Czech, but once they were in the office they had to change to German. Pštross took the old rule, [[link:please-complain-in-german-1785]]“Please Complain in German”[[/link]], and turned it round. [[b]]Meetings were held in Czech, the city's schools taught mainly in Czech, and anyone who wanted a job at the town hall had to know Czech well.[[/b]]\n\nIn 1788 the historian Pelcl had predicted that within a few decades only the place names in the towns of Bohemia would remember that Czech had once been spoken there. [[b]]The decades had passed, and he was wrong.[[/b]]\n\nThe people of Prague expected a great deal from their new town hall. On Old Town Square stood Krocín's Fountain, begun in 1591, made of red marble from Slivenec and carved with the twelve signs of the zodiac and the four elements. Unfortunately it soon began to leak, and by 1790 it could not hold any water at all.\n\nEarlier councils had worked out the cost of repairs several times, found it too high each time and put the papers back in the drawer. The commission for monuments in Vienna, for its part, had ruled that the fountain must not be moved and had to stay where it was. Now that the Czechs were masters in their own house, people thought, they would surely take better care of their own monuments.\n\n[[b]]On 23 May 1862 the Czech town hall made its decision: take it down.[[/b]]\n\nJust before the work began, the writer Ferdinand Mikovec made a careful record of the carvings. Soon afterwards he met the fountain again, up on the city walls:\n\n[[quote:0]]\n\nEarly one morning two years later, thirty-four carts, each drawn by two horses, took the stones to Žižkov, where they went into the foundations of the city gasworks. When the gasworks was pulled down in 1932, they were dug out again, piece by piece, and taken to a museum.\n\nPštross was not mayor for long. In June 1863 he died of meningitis, only forty years old. The street where he was born was later named Pštrossova after him.\n\nThe fountain was lost, but the language stayed. From Pštross until the end of the empire, every mayor of Prague was a Czech.",
+      "cz": "[[link:beginning-to-finish-1859]]V srpnu 1859 přišel Bach o úřad.[[/link]] Za deset let, kdy vládl, si noviny dávaly pozor na každé slovo, schůze a spolky závisely na náladě policie a pražské zastupitelstvo se celá léta nevolilo.\n\nKdyž pak Vídeň povolila, nebylo to proto, že by najednou prozřela. [[link:who-was-austria-fighting-1859]]Válka byla prohraná[[/link]], pokladna prázdná a císař potřeboval pomoc. V říjnu 1860 František Josef oznámil, že už nebude rozhodovat sám a o zákonodárství se podělí se zemskými sněmy. V únoru nato stáhla nová ústava velkou část moci zpátky do Vídně, ale dveře už byly pootevřené.\n\nLiberálové, kteří deset let mlčeli, zase dostali hlas. Na Nový rok 1861 začali v Praze vydávat český deník Národní listy a první číslo vytiskli v sedmi tisících výtisků. Na jaře se konečně volilo nové zastupitelstvo. Škoda že [[link:a-change-of-air-1851]]Havlíček[[/link]] zemřel už roku 1856 a nedočkal se toho. Měl by obrovskou radost a v prvním čísle by nejspíš nechyběl jeho článek.\n\nVolit směli hlavně zámožní muži, kteří platili vysoké daně. Dřív takové pravidlo nahrávalo těm, kdo mluvili německy. Jenže mezitím zbohatli i čeští továrníci a obchodníci. Když se hlasy sečetly, vyhráli Češi.\n\nNovým purkmistrem se stal František Pštross, osmatřicetiletý majitel koželužské továrny. Vyslovte jeho příjmení nahlas a máte ptáka, který neumí létat. Do zastupitelstva ho zvolili už roku 1848, jenže musel odejít, protože mu ještě nebylo třicet. Tentokrát už věk měl.\n\nI před ním byli purkmistři, kteří česky uměli, jen v úřadě museli přejít na němčinu. Pštross staré pravidlo [[link:please-complain-in-german-1785]]„Stěžujte si, prosím, německy“[[/link]] obrátil. [[b]]Jednalo se česky, na městských školách se učilo hlavně česky a kdo chtěl na radnici místo, musel umět dobře česky.[[/b]]\n\nRoku 1788 předpověděl historik Pelcl, že za několik desítek let budou už v českých městech jen místní jména připomínat, že se tu kdysi mluvilo česky. [[b]]Desítky let uplynuly a on se zmýlil.[[/b]]\n\nPražané od nové radnice čekali hodně. Na Staroměstském náměstí stála Krocínova kašna, kterou začali stavět roku 1591 z červeného sliveneckého mramoru, s dvanácti znameními zvěrokruhu a čtyřmi živly. Bohužel brzy začala prosakovat a roku 1790 už neudržela vodu žádnou.\n\nDřívější radnice několikrát spočítaly, co by stála oprava, pokaždé jim to přišlo drahé a papíry zase uklidily. Vídeňská památková komise zase rozhodla, že se kašna stěhovat nesmí a musí zůstat na svém místě. Teď, když jsou Češi pány ve vlastním domě, budou si přece svých památek víc vážit, říkali si lidé.\n\n[[b]]23. května 1862 česká radnice rozhodla: rozebrat.[[/b]]\n\nSpisovatel Ferdinand Břetislav Mikovec stačil těsně předtím výzdobu kašny pečlivě popsat. Zanedlouho se s ní setkal znovu, na městských hradbách:\n\n[[quote:0]]\n\nO dva roky později, jednou časně zrána, odvezlo třicet čtyři dvouspřežných vozů kameny na Žižkov, kde skončily v základech obecní plynárny. Když se plynárna roku 1932 bourala, zase je kus po kuse vykopali a odvezli do muzea.\n\nPštross purkmistrem dlouho nebyl. V červnu 1863 zemřel na zánět mozkových blan, bylo mu teprve čtyřicet. Ulice, kde se narodil, po něm později dostala jméno Pštrossova.\n\nKašna nezůstala, jazyk ano. Od Pštrosse až do konce monarchie byl pražským starostou vždycky Čech.",
+      "de": "[[link:beginning-to-finish-1859]]Im August 1859 verlor Bach sein Amt.[[/link]] In den zehn Jahren, in denen er das Sagen hatte, wogen die Zeitungen jedes Wort ab, Versammlungen und Vereine hingen von der Laune der Polizei ab, und der Prager Stadtrat wurde jahrelang nicht neu gewählt.\n\nWien lockerte den Griff nicht, weil es plötzlich zur Einsicht gekommen wäre. [[link:who-was-austria-fighting-1859]]Der Krieg war verloren[[/link]], die Staatskasse leer, und der Kaiser brauchte Hilfe. Im Oktober 1860 verkündete Franz Joseph, er werde nicht länger allein entscheiden und sich die Gesetzgebung mit den Landtagen teilen. Im Februar darauf holte eine neue Verfassung viel von dieser Macht nach Wien zurück, aber die Tür stand nun einen Spalt offen.\n\nNach zehn Jahren Schweigen hatten die Liberalen wieder eine Stimme. Am Neujahrstag 1861 gründeten sie in Prag eine tschechische Tageszeitung, Národní listy, und druckten von der ersten Nummer siebentausend Stück. Im Frühjahr wurde endlich ein neuer Stadtrat gewählt. Leider war [[link:a-change-of-air-1851]]Havlíček[[/link]] schon 1856 gestorben und hat es nicht mehr erlebt. Er hätte sich riesig gefreut, und in der ersten Nummer hätte wohl ein Artikel von ihm gestanden.\n\nWählen durften vor allem wohlhabende Männer, die viel Steuern zahlten. Früher hatte diese Regel den Deutschsprachigen genützt. Doch inzwischen waren auch viele tschechische Fabrikanten und Kaufleute reich geworden. Als die Stimmen ausgezählt waren, hatten die Tschechen gewonnen.\n\nNeuer Bürgermeister wurde František Pštross, achtunddreißig, Besitzer einer Lederfabrik. Spricht man seinen Namen laut aus, hört man das tschechische Wort für Strauß, den Vogel. Schon 1848 war er in den Stadtrat gewählt worden, musste aber zurücktreten, weil er noch keine dreißig war. Diesmal war er alt genug.\n\nAuch vor ihm hatte es Bürgermeister gegeben, die Tschechisch konnten, nur mussten sie im Amt ins Deutsche wechseln. Pštross drehte die alte Regel [[link:please-complain-in-german-1785]]„Beschweren Sie sich bitte auf Deutsch“[[/link]] um. [[b]]Getagt wurde auf Tschechisch, in den städtischen Schulen wurde vor allem auf Tschechisch unterrichtet, und wer im Rathaus arbeiten wollte, musste gut Tschechisch können.[[/b]]\n\n1788 hatte der Historiker Pelcl vorausgesagt, in einigen Jahrzehnten würden in den Städten Böhmens nur noch die Ortsnamen daran erinnern, dass man hier einmal Tschechisch gesprochen habe. [[b]]Die Jahrzehnte waren vergangen, und er hatte sich geirrt.[[/b]]\n\nDie Prager erwarteten viel von ihrem neuen Rathaus. Auf dem Altstädter Ring stand der Krocín-Brunnen, 1591 begonnen, aus rotem Marmor von Slivenec, mit den zwölf Tierkreiszeichen und den vier Elementen. Leider wurde er bald undicht, und 1790 hielt er überhaupt kein Wasser mehr.\n\nFrühere Stadträte hatten die Kosten der Reparatur mehrmals ausgerechnet, sie jedes Mal zu hoch gefunden und die Papiere wieder weggelegt. Die Wiener Denkmalkommission wiederum hatte entschieden, der Brunnen dürfe nicht versetzt werden und müsse an seinem Platz bleiben. Jetzt, da die Tschechen Herren im eigenen Haus waren, würden sie ihre eigenen Denkmäler doch sicher besser hüten, dachte man.\n\n[[b]]Am 23. Mai 1862 fasste das tschechische Rathaus seinen Beschluss: abreißen.[[/b]]\n\nKurz zuvor hatte der Schriftsteller Ferdinand Mikovec den Schmuck des Brunnens noch sorgfältig beschrieben. Bald darauf sah er ihn wieder, oben auf der Stadtmauer:\n\n[[quote:0]]\n\nZwei Jahre später brachten vierunddreißig Zweispänner die Steine an einem frühen Morgen nach Žižkov, wo sie im Fundament des städtischen Gaswerks verschwanden. Als das Gaswerk 1932 abgerissen wurde, grub man sie Stück für Stück wieder aus und brachte sie ins Museum.\n\nPštross blieb nicht lange Bürgermeister. Im Juni 1863 starb er an einer Hirnhautentzündung, mit nur vierzig Jahren. Die Straße, in der er geboren wurde, heißt nach ihm bis heute Pštrossova.\n\nDer Brunnen ging verloren, die Sprache blieb. Von Pštross bis zum Ende der Monarchie war jeder Prager Bürgermeister ein Tscheche."
+    },
+    "title": {
+      "en": "The Town Hall That Spoke Czech",
+      "cz": "Radnice, která mluvila česky",
+      "zh": "讲捷克语的市政厅",
+      "de": "Das Rathaus, das Tschechisch sprach"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/František_Václav_Pštross",
+    "year": {
+      "en": "1861–1863",
+      "cz": "1861–1863",
+      "zh": "1861年至1863年",
+      "de": "1861–1863"
+    }
+  },
+  // Sources: en.wikipedia (First and Second Italian War of Independence, Battle of Solferino, Crimean War, A Memory of Solferino, Radetzky March), cs.wikipedia (Josef Václav Radecký z Radče: the Prague monument from captured cannon, unveiled November 1858). Losses at Solferino: about 39,500 killed, wounded, captured and missing on both sides.
+  {
+    "slug": "who-was-austria-fighting-1859",
+    "artefacts": [],
+    "cardType": "background",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Two wars in Italy, one war it stayed out of, and an empty treasury.",
+      "cz": "Dvě války v Itálii, jedna, do které se nepustilo, a prázdná pokladna.",
+      "zh": "在意大利打了两仗，还有一仗没有参加，最后国库空了。",
+      "de": "Zwei Kriege in Italien, einer, aus dem es sich heraushielt, und eine leere Staatskasse."
+    },
+    "imageCaptions": [],
+    "images": [],
+    "quotes": [
+      {
+        "text": {
+          "en": "Would it not be possible, in time of peace and quiet, to form relief societies for the purpose of having care given to the wounded in wartime by zealous, devoted and thoroughly qualified volunteers?",
+          "cz": "Nebylo by možné zakládat v době míru a klidu pomocné společnosti, aby se za války o raněné starali horliví, obětaví a dobře připravení dobrovolníci?",
+          "zh": "能不能趁着太平日子，成立一些救护团体，等到打仗的时候，让热心、尽责、训练有素的志愿者去照顾伤员？",
+          "de": "Wäre es nicht möglich, in ruhigen Friedenszeiten Hilfsgesellschaften zu gründen, damit im Krieg eifrige, hingebungsvolle und gut vorbereitete Freiwillige die Verwundeten pflegen?"
+        },
+        "attribution": {
+          "en": "Henry Dunant, A Memory of Solferino, 1862",
+          "cz": "Henri Dunant, Vzpomínka na Solferino, 1862",
+          "zh": "亨利·杜南，《索尔费里诺回忆录》，1862年",
+          "de": "Henry Dunant, Eine Erinnerung an Solferino, 1862"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1859",
+          "description": {
+            "en": "Solferino: the end of the illusion of a strong Austria (YouTube, in Czech)",
+            "cz": "Solferino: Konec iluze o silném Rakousku (Dlouhé devatenácté, YouTube)",
+            "zh": "索尔费里诺：强大奥地利的幻想破灭（Dlouhé devatenácté，YouTube，捷克语）",
+            "de": "Solferino: das Ende der Illusion vom starken Österreich (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=hQUFJzW2TPY"
+        },
+        {
+          "label": "1859",
+          "description": {
+            "en": "The Battle of Solferino (HistoryMarche, YouTube, in English)",
+            "cz": "Bitva u Solferina (HistoryMarche, YouTube, anglicky)",
+            "zh": "索尔费里诺战役（HistoryMarche，YouTube，英语）",
+            "de": "Die Schlacht von Solferino (HistoryMarche, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=0pKWPZr-MfA"
+        }
+      ]
+    },
+    "relatedLandmarks": [],
+    "startYear": 1861.34,
+    "summary": {
+      "zh": "那时候还没有意大利这个国家，只有一堆大大小小的邦国。米兰和威尼斯归奥地利管。西北角有个撒丁王国，国王一心想把奥地利人赶走，把意大利统一起来。[[b]]奥地利这些年的仗，主要就是跟它打的。[[/b]]\n\n第一次是在1848年。趁着[[link:what-happened-in-europe-1848]]到处闹革命[[/link]]，撒丁出兵了，结果两年里连输两场大仗。打赢它的是拉德茨基元帅，一位八十多岁的捷克贵族。老约翰·施特劳斯为他写了《拉德茨基进行曲》。布拉格用缴获的大炮给他铸了一座纪念碑，1858年11月立在小城广场上。\n\n中间还有一场，奥地利没有打，却也赔了进去。1853年，俄国跟土耳其开战，后来英国和法国也加入，这就是克里米亚战争。四年前，俄国刚帮奥地利镇压了匈牙利起义。这回奥地利不但不帮忙，还把大军开到边境，逼俄国撤兵。[[b]]一场大仗没打，钱花掉一大笔，朋友也没了。[[/b]]\n\n1859年，撒丁又来了，这次带着法国。6月24日，双方在索尔费里诺会战，将近三十万人，三位君主都在场，弗朗茨·约瑟夫亲自指挥。一天下来，死伤和失踪的将近四万人。奥地利输了，俄国在一旁看着。\n\n奥地利丢了米兰，保住了威尼斯。拉德茨基的纪念碑立起来，才七个月。\n\n有个瑞士商人叫亨利·杜南，正好路过那里。伤兵躺得到处都是，几乎没有人管，他留下来帮忙，回去以后写了一本书。书里问：\n\n[[quote:0]]\n\n第二年，红十字会在日内瓦诞生了。",
+      "en": "There was no country called Italy yet, only a collection of large and small states. Milan and Venice belonged to Austria. In the north-west lay the Kingdom of Sardinia, whose king wanted to drive the Austrians out and unite Italy. [[b]]Most of Austria's fighting in these years was with him.[[/b]]\n\nThe first time was in 1848. With [[link:what-happened-in-europe-1848]]revolutions breaking out everywhere[[/link]], Sardinia sent in its army, and within two years it had lost two great battles. The man who beat it was Marshal Radetzky, a Czech nobleman of over eighty. Johann Strauss the Elder wrote the Radetzky March for him. Prague had a monument to him cast from captured cannon, and in November 1858 it was unveiled on the square in Malá Strana.\n\nIn between there was a war that Austria did not fight and still lost by. In 1853 Russia went to war with Turkey, and Britain and France later joined in: this was the Crimean War. Only four years earlier Russia had helped Austria put down the rising in Hungary. Now Austria not only refused to help but moved a large army to the border and forced the Russians to withdraw. [[b]]It fought no great battle, spent a great deal of money and lost a friend.[[/b]]\n\nIn 1859 Sardinia tried again, this time with France at its side. On 24 June the armies met at Solferino: nearly three hundred thousand men, with three monarchs on the field and Franz Joseph himself in command. By the end of the day almost forty thousand were dead, wounded or missing. Austria had lost, and Russia had looked on.\n\nAustria gave up Milan and kept Venice. Radetzky's monument had been standing for seven months.\n\nA Swiss businessman called Henry Dunant happened to be passing. The wounded lay everywhere, with hardly anyone to look after them. He stayed to help, and when he got home he wrote a book. In it he asked:\n\n[[quote:0]]\n\nThe next year the Red Cross was born in Geneva.",
+      "cz": "Žádná Itálie tehdy ještě neexistovala, jen řada větších a menších států. Milán a Benátky patřily Rakousku. Na severozápadě leželo Sardinské království, jehož král chtěl Rakušany vyhnat a Itálii sjednotit. [[b]]Právě s ním Rakousko v těch letech válčilo nejvíc.[[/b]]\n\nPoprvé to bylo roku 1848. Když [[link:what-happened-in-europe-1848]]všude propukaly revoluce[[/link]], vytáhla Sardinie do boje a během dvou let prohrála dvě velké bitvy. Porazil ji maršál Radecký, český šlechtic, kterému bylo přes osmdesát. Johann Strauss starší mu složil Radeckého pochod. Praha mu dala z ukořistěných děl odlít pomník a v listopadu 1858 ho odhalila na Malostranském náměstí.\n\nMezitím přišla válka, kterou Rakousko nevedlo, a stejně na ni doplatilo. Roku 1853 začalo Rusko válčit s Tureckem a později se přidaly Británie a Francie: byla to krymská válka. Jen čtyři roky předtím pomohlo Rusko Rakousku potlačit povstání v Uhrách. Teď mu Rakousko nejenže nepomohlo, ale poslalo k hranicím velkou armádu a donutilo Rusy stáhnout se. [[b]]Velkou bitvu nesvedlo, utratilo spoustu peněz a přišlo o přítele.[[/b]]\n\nRoku 1859 to Sardinie zkusila znovu, tentokrát s Francií. 24. června se vojska střetla u Solferina: skoro tři sta tisíc mužů, na bojišti tři panovníci a František Josef osobně v čele. Na konci dne bylo téměř čtyřicet tisíc mrtvých, raněných a nezvěstných. Rakousko prohrálo a Rusko přihlíželo.\n\nRakousko přišlo o Milán a Benátky si nechalo. Radeckého pomník stál teprve sedm měsíců.\n\nTudy zrovna projížděl švýcarský obchodník Henri Dunant. Ranění leželi všude a skoro nikdo se o ně nestaral. Zůstal a pomáhal a po návratu domů napsal knihu. V ní se ptá:\n\n[[quote:0]]\n\nPříštího roku vznikl v Ženevě Červený kříž.",
+      "de": "Ein Land namens Italien gab es damals noch nicht, nur eine Reihe größerer und kleinerer Staaten. Mailand und Venedig gehörten zu Österreich. Im Nordwesten lag das Königreich Sardinien, dessen König die Österreicher vertreiben und Italien einigen wollte. [[b]]Gegen ihn führte Österreich in diesen Jahren die meisten seiner Kämpfe.[[/b]]\n\nDas erste Mal war 1848. Als [[link:what-happened-in-europe-1848]]überall Revolutionen ausbrachen[[/link]], schickte Sardinien seine Armee los und verlor binnen zwei Jahren zwei große Schlachten. Besiegt hatte es Feldmarschall Radetzky, ein böhmischer Adliger von über achtzig Jahren. Johann Strauss Vater schrieb für ihn den Radetzkymarsch. Prag ließ ihm aus erbeuteten Kanonen ein Denkmal gießen, das im November 1858 auf dem Kleinseitner Ring enthüllt wurde.\n\nDazwischen lag ein Krieg, den Österreich nicht führte und für den es trotzdem bezahlte. 1853 zog Russland gegen die Türkei in den Krieg, später kamen Großbritannien und Frankreich dazu: Das war der Krimkrieg. Nur vier Jahre zuvor hatte Russland geholfen, den Aufstand in Ungarn niederzuschlagen. Nun half Österreich nicht nur nicht, es stellte ein großes Heer an die Grenze und zwang die Russen zum Rückzug. [[b]]Es schlug keine große Schlacht, gab sehr viel Geld aus und verlor einen Freund.[[/b]]\n\n1859 versuchte es Sardinien noch einmal, diesmal mit Frankreich. Am 24. Juni trafen die Heere bei Solferino aufeinander: fast dreihunderttausend Mann, drei Monarchen auf dem Schlachtfeld, Franz Joseph selbst als Befehlshaber. Am Ende des Tages waren fast vierzigtausend tot, verwundet oder vermisst. Österreich hatte verloren, und Russland hatte zugesehen.\n\nÖsterreich gab Mailand ab und behielt Venedig. Radetzkys Denkmal stand erst seit sieben Monaten.\n\nEin Schweizer Geschäftsmann namens Henry Dunant kam gerade vorbei. Überall lagen Verwundete, und kaum jemand kümmerte sich um sie. Er blieb und half, und als er wieder zu Hause war, schrieb er ein Buch. Darin fragt er:\n\n[[quote:0]]\n\nIm Jahr darauf entstand in Genf das Rote Kreuz."
+    },
+    "title": {
+      "en": "Who Was Austria Fighting?",
+      "cz": "S kým Rakousko válčilo?",
+      "zh": "奥地利在跟谁打仗？",
+      "de": "Gegen wen kämpfte Österreich?"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Italian_War_of_Independence",
+    "year": {
+      "en": "1848–1859",
+      "cz": "1848–1859",
+      "zh": "1848–1859年",
+      "de": "1848–1859"
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

@@ -51825,6 +51825,335 @@ export const historyEvents = [
       "de": "Zwei Tage waren die Preußen in der Stadt, da hing an den Straßenecken ein Aufruf: „Einwohner des glorreichen Königreichs Böhmen!“ Man komme nicht als Eroberer, sondern in voller Achtung vor den Rechten der Nation. Sollte Preußen siegen, so könnten vielleicht auch Tschechen und Mährer wie die Ungarn ihre nationalen Wünsche verwirklichen.\n\nDie tschechischen Politiker in Prag wollten davon nichts wissen. [[b]]Wozu das Versprechen gut war, erklärte Bismarck in einem Brief:[[/b]]\n\n[[quote:0]]\n\nPrag hatte andere Sorgen. Im Hof des Klementinums wurde Vieh geschlachtet, im Palais Clam-Gallas standen Ochsen im Stall. Die Züge fuhren nicht, die Fabriken standen still, und neben achttausend Soldaten waren auch die Arbeitslosen zu ernähren.\n\nBürgermeister Bělský schickte sie auf den Letná-Hügel, um Wege anzulegen und den kahlen Hang in einen Park zu verwandeln. Zwischen ihnen steckten Fähnchen: „Arbeit ist keine Schande.“ Am Ende waren es fast sechstausend.\n\n[[quote:1]]\n\nSo etwas habe zuletzt Karl IV. getan, schrieb die Zeitung.\n\nEnde Juli kam mit der Armee die Cholera in die Stadt. Sie fragte nicht, wer gesiegt hatte. Auch drei preußische Generäle starben daran.\n\nAm 3. August kam der König von Preußen mit der Bahn, und mit ihm Bismarck. Den Mann von [[link:the-prussians-are-back-1866]]„Eisen und Blut“[[/link]] wollte jeder sehen. Das Gedränge war so groß, dass er fürchtete, es werde jemand überfahren. Er selbst saß schon im Hotel Zum Blauen Stern und schrieb an seine Frau:\n\n[[quote:2]]\n\nEr war nicht zum ersten Mal in Prag. Damals war es ihre Hochzeitsreise gewesen. Nach dem Essen fuhr er zur Burg hinauf und schrieb dann weiter:\n\n[[quote:3]]\n\nDas soll Tschechisch sein und heißt: Fahr schnell. [[b]]Am nächsten Morgen um sieben war er fort.[[/b]]\n\nDer König hatte ein Stück von Österreich haben wollen. Ausgeredet hat es ihm Bismarck: Vielleicht brauchte er die Österreicher noch. Am 23. August wurde der Friede im Blauen Stern unterzeichnet, von zwei anderen Herren. Österreich überließ Venetien Italien und zahlte. Der Deutsche Bund wurde aufgelöst. [[b]]Wie Deutschland geeint würde, bestimmte fortan Preußen, und Österreich hielt sich heraus.[[/b]]\n\nBöhmen gehörte zu Österreich, und so ging es auch Böhmen nichts mehr an. Dass es nicht zu Deutschland gehöre, dafür hatte Palacký achtzehn Jahre zuvor [[link:thank-you-but-i-am-not-a-german-1848]]einen ganzen Brief[[/link]] gebraucht. [[b]]Nun hatte Bismarck es erledigt.[[/b]]\n\nAm 18. September zogen die letzten Preußen ab. Zweiundsiebzig Tage waren sie geblieben. Danach verteilte der Kaiser Belohnungen. Der Bürgermeister wurde in den Ritterstand erhoben. [[b]]Auch etliche der Beamten, die vor den Preußen davongelaufen waren, gingen nicht leer aus.[[/b]]"
     }
   },
+  // Sources: Národní listy 149/1867, Slavnost korunní (Wikisource): the train, Moravia, Brno, the Fruit Market, the German Turner who stayed away, St Vitus until 6, 30,000 on Letná, the firework crown, the adjustable crown; Palacký, Idea státu rakouského, 1865, as quoted by Vlček (Wikisource); B. Jezernik, Traditiones (Moscow 1867: 81 Slavs from abroad, 26 of them Czechs, press demands for prosecution; Petrovich 1956 on frightening Vienna); Czech Wikipedia on the Compromise and the crown jewels; ČTK/Blesk 2017. The seven keys date from 1868 or later and are left out. Hungary 1849 (200,000 Russians, thirteen generals and Batthyány on 6 Oct 1849) and Andrássy hanged in effigy 1851: English Wikipedia.
+  {
+    "slug": "a-dual-monarchy-minus-the-czechs-1867",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The Hungarians got half an empire. The Czechs got back a crown nobody came to wear.",
+      "cz": "Maďaři dostali půl říše. Češi dostali zpátky korunu, kterou si nikdo nepřišel nasadit.",
+      "zh": "匈牙利人分到了半个帝国，捷克人分到了一顶没人来戴的王冠。",
+      "de": "Die Ungarn bekamen ein halbes Reich. Die Tschechen bekamen eine Krone zurück, die niemand aufsetzen kam."
+    },
+    "imageCaptions": [
+      {
+        "en": "Left: June 1867, Count Andrássy and the archbishop place the Hungarian crown on Franz Joseph's head in Buda. Right: in August the Bohemian crown is back in Prague, and the Fruit Market crowds around to see it. Only two gentlemen cannot quite cheer: there is still no king to go with it.",
+        "cz": "Vlevo: červen 1867, hrabě Andrássy a arcibiskup vkládají v Budíně uherskou korunu na hlavu Františka Josefa. Vpravo: v srpnu je česká koruna zpátky v Praze a na Ovocném trhu se na ni každý chce podívat. Jen dva pánové se nějak neradují: chybí k ní král.",
+        "zh": "左：1867年6月，安德拉希伯爵和大主教在布达给弗朗茨·约瑟夫戴上匈牙利王冠。右：8月，波希米亚王冠回到了布拉格，水果市场的人都围过来看。只有两位先生高兴不起来：王冠有了，国王还没有。",
+        "de": "Links: Juni 1867, Graf Andrássy und der Erzbischof setzen Franz Joseph in Buda die ungarische Krone auf. Rechts: Im August ist die böhmische Krone zurück in Prag, und auf dem Obstmarkt drängen sich alle, um sie zu sehen. Nur zwei Herren mögen nicht jubeln: Der König dazu fehlt noch."
+      }
+    ],
+    "images": [
+      "/history/a-dual-monarchy-minus-the-czechs-1867.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "We Slavs shall look towards it with honest sorrow, but without fear. We were here before Austria, and we shall be here after it!",
+          "cz": "My Slované budeme tomu hleděti s upřímnou bolestí vstříc, ale bez bázně. Byli jsme před Rakouskem, budeme i po něm!",
+          "zh": "我们斯拉夫人会带着真诚的悲痛迎接那一天，但并不害怕。有奥地利之前，我们就在这里；没有了奥地利，我们也还在这里！",
+          "de": "Wir Slawen werden dem mit aufrichtigem Schmerz entgegensehen, aber ohne Furcht. Wir waren vor Österreich da, und wir werden auch nach ihm da sein!"
+        },
+        "attribution": {
+          "en": "František Palacký, The Idea of the Austrian State, 1865",
+          "cz": "František Palacký, Idea státu rakouského, 1865",
+          "zh": "弗兰季谢克·帕拉茨基，《奥地利国家的理念》，1865年",
+          "de": "František Palacký, Die Idee des österreichischen Staates, 1865"
+        }
+      },
+      {
+        "text": {
+          "en": "It is worth noting that our crown can easily be made larger or smaller, to suit the head.",
+          "cz": "Povšimnutí hodné jest, že koruna naše snadno dá se zvětšiti neb zmenšiti podle hlavy.",
+          "zh": "值得注意的是，我们的王冠很容易调大或调小，可以按头的尺寸来。",
+          "de": "Bemerkenswert ist, dass sich unsere Krone leicht vergrößern oder verkleinern lässt, je nach Kopf."
+        },
+        "attribution": {
+          "en": "Národní listy, 30 August 1867",
+          "cz": "Národní listy, 30. srpna 1867",
+          "zh": "《国民报》，1867年8月30日",
+          "de": "Národní listy, 30. August 1867"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1867–1918",
+          "description": {
+            "en": "How did Austria-Hungary actually work? (Look Back History, YouTube)",
+            "cz": "Jak Rakousko-Uhersko vlastně fungovalo? (Look Back History, YouTube, anglicky)",
+            "zh": "奥匈帝国到底是怎么运转的？（Look Back History，YouTube，英语）",
+            "de": "Wie funktionierte Österreich-Ungarn eigentlich? (Look Back History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=PTkgFak2gi4"
+        },
+        {
+          "label": "1867–1918",
+          "description": {
+            "en": "The Austro-Hungarian Empire in ten minutes (History Matters, YouTube)",
+            "cz": "Rakousko-Uhersko za deset minut (History Matters, YouTube, anglicky)",
+            "zh": "十分钟看完奥匈帝国（History Matters，YouTube，英语）",
+            "de": "Österreich-Ungarn in zehn Minuten (History Matters, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=745HeLp-0sA"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-frantiska-palackeho",
+        "relation": {
+          "en": "Palacký had warned against the split two years earlier.",
+          "cz": "Palacký před rozdělením varoval už dva roky předtím.",
+          "zh": "分家的两年前，帕拉茨基就警告过。",
+          "de": "Palacký hatte schon zwei Jahre vorher vor der Teilung gewarnt."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The special train with the crown arrived here from Vienna.",
+          "cz": "Sem přijel z Vídně zvláštní vlak s korunou.",
+          "zh": "王冠坐专列从维也纳回来，就停在这里。",
+          "de": "Hier kam der Sonderzug mit der Krone aus Wien an."
+        }
+      },
+      {
+        "slug": "ovocny-trh",
+        "relation": {
+          "en": "The market women decorated their stalls here with paper flags.",
+          "cz": "Prodavačky si tu ozdobily stánky papírovými praporky.",
+          "zh": "女贩们在这里给自己的摊位插上了小纸旗。",
+          "de": "Hier schmückten die Händlerinnen ihre Stände mit Papierfähnchen."
+        }
+      },
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "The crown was on show here until six in the evening. It is still kept here.",
+          "cz": "Koruna tu byla vystavena do šesti večer. Je tu uložena dodnes.",
+          "zh": "王冠在这里展出到傍晚六点，今天也还存放在这里。",
+          "de": "Hier war die Krone bis sechs Uhr abends zu sehen. Sie wird bis heute hier verwahrt."
+        }
+      },
+      {
+        "slug": "letna",
+        "relation": {
+          "en": "Thirty thousand people celebrated here in the afternoon.",
+          "cz": "Odpoledne tu slavilo třicet tisíc lidí.",
+          "zh": "那天下午，三万人在这里庆祝。",
+          "de": "Am Nachmittag feierten hier dreißigtausend Menschen."
+        }
+      }
+    ],
+    "startYear": 1867.65,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Austro-Hungarian_Compromise_of_1867",
+    "title": {
+      "en": "A Dual Monarchy, Minus the Czechs",
+      "cz": "Dvojí monarchie, a Češi nikde",
+      "zh": "二元帝国，没捷克人的份",
+      "de": "Doppelmonarchie ohne Tschechen"
+    },
+    "year": {
+      "en": "29 August 1867",
+      "cz": "29. srpna 1867",
+      "zh": "1867年8月29日",
+      "de": "29. August 1867"
+    },
+    "summary": {
+      "en": "The Prussian notices had said that the Czechs might one day fulfil their wishes [[link:the-iron-chancellor-1866]]just like the Hungarians[[/link]]. What the Hungarians wished for was to run their own country, and they had been at odds with Vienna over it for nearly twenty years.\n\nIn 1849 they declared that they no longer wanted a Habsburg on the throne. The Emperor had to call in 200,000 Russian soldiers to put them down. Then, in a single day, thirteen generals and a former prime minister were executed. The Hungarians gave up fighting and simply stopped cooperating.\n\nIn 1866 Austria lost the war to Prussia and had neither money nor friends. The Emperor could not afford to go on quarrelling with Hungary as well. So the empire was cut in two, each half with its own parliament and government. They shared the Emperor, foreign policy, the army and the bill for them.\n\nOn 8 June 1867 Franz Joseph was crowned King of Hungary in Buda. The crown was placed on his head by the Hungarian prime minister, Count Andrássy. [[b]]Sixteen years earlier Austria had sentenced Andrássy to death. He was abroad at the time, so they hanged him in effigy.[[/b]]\n\nThe Hungarian half was called Hungary. For the other half nobody could find a name, so official papers called it “the kingdoms and lands represented in the Imperial Council”. [[b]]That was where Prague was.[[/b]]\n\nPalacký had seen it coming. When the first talk of a split was heard in 1865, he warned that the Slavs would be treated as raw material for two other nations to govern. He ended like this:\n\n[[quote:0]]\n\nIn 1848 [[link:thank-you-but-i-am-not-a-german-1848]]he had still been saying[[/link]] that if there were no Austria, one would have to be made in a hurry.\n\nIn May 1867 he and some two dozen other Czechs travelled to Moscow to see an ethnographic exhibition. Many of the guests hoped mainly to give Vienna a fright. The newspapers there were duly furious and wanted them prosecuted. The Russians were delightful hosts, [[b]]and changed the subject whenever it came to politics.[[/b]]\n\nThe Czech deputies would not go to the parliament in Vienna either. They stayed away until 1879.\n\nIn August the Emperor did give the Czechs something. During the war their crown had been taken to Vienna in secret, and now they could have it back. On the evening of the 28th a special train set out. Some officials had forbidden any celebration on the way. All across Moravia fires burned on the hills, and in Brno girls in white hung a wreath on the engine.\n\nThe next morning all Prague was in the streets. The women on the Fruit Market put paper flags on the poles that usually held their sunshades. The German gymnastic club was on the programme and did not turn up. The crown lay in St Vitus until six, and anyone could go in and look. Thirty thousand people went up to Letná, and in the evening a Bohemian crown lit up the sky in fireworks.\n\nThe man from Národní listy described the real one stone by stone. He had noticed something else as well:\n\n[[quote:1]]\n\nIt had last been worn [[link:please-vacate-the-castle-1836]]in 1836[[/link]]. Franz Joseph promised more than once to come and be crowned. [[b]]The crown would have fitted any head. He never brought his.[[/b]]",
+      "cz": "Pruské vyhlášky tvrdily, že by Češi mohli jednou uskutečnit své tužby [[link:the-iron-chancellor-1866]]jako Maďaři[[/link]]. Maďaři toužili vládnout si sami a přeli se o to s Vídní už skoro dvacet let.\n\nRoku 1849 prohlásili, že Habsburky na trůně už nechtějí. Císař si musel na pomoc zavolat dvě stě tisíc ruských vojáků, aby je porazil. Potom dal v jediný den popravit třináct generálů a bývalého předsedu vlády. Maďaři přestali bojovat a prostě přestali spolupracovat.\n\nRoku 1866 prohrálo Rakousko válku s Pruskem a nemělo peníze ani přátele. Císař si nemohl dovolit hádat se dál ještě s Uhry. A tak se říše rozdělila na dvě půlky, každá se svým parlamentem a svou vládou. Společný měly císaře, zahraniční politiku, armádu a účet za ně.\n\nDne 8. června 1867 byl František Josef v Budíně korunován uherským králem. Korunu mu na hlavu vložil uherský předseda vlády, hrabě Andrássy. [[b]]Před šestnácti lety ho Rakousko odsoudilo k smrti. Byl zrovna v cizině, a tak ho oběsili aspoň symbolicky.[[/b]]\n\nUherská půlka se jmenovala Uhry. Pro tu druhou nikdo nenašel jméno, a tak se v úředních listinách psalo „království a země na říšské radě zastoupené“. [[b]]V nich ležela Praha.[[/b]]\n\nPalacký to čekal. Když se roku 1865 začalo o dělení mluvit, varoval, že Slované budou jen materiálem, kterému budou vládnout dva jiné národy. Skončil takto:\n\n[[quote:0]]\n\nRoku 1848 [[link:thank-you-but-i-am-not-a-german-1848]]ještě tvrdil[[/link]], že kdyby Rakousko nebylo, muselo by se honem vytvořit.\n\nV květnu 1867 odjel s více než dvaceti dalšími Čechy do Moskvy na národopisnou výstavu. Mnozí hosté chtěli hlavně postrašit Vídeň. Tamní noviny se opravdu rozzuřily a žádaly, aby je postavili před soud. Rusové byli skvělí hostitelé, [[b]]a kdykoli přišla řeč na politiku, začali mluvit o něčem jiném.[[/b]]\n\nAni do vídeňského parlamentu čeští poslanci nejezdili. Nepřišli tam až do roku 1879.\n\nV srpnu dal císař něco i Čechům. Za války jejich korunu potají odvezli do Vídně a teď si pro ni směli přijet. Večer 28. srpna vyjel zvláštní vlak. Někteří úředníci cestou zakázali jakékoli slavnosti. Po celé Moravě hořely na kopcích ohně a v Brně ověnčily dívky v bílém lokomotivu.\n\nDruhý den ráno byla v ulicích celá Praha. Prodavačky na Ovocném trhu daly na tyče, na kterých mívaly slunečníky, papírové praporky. Německý tělocvičný spolek byl v programu a nedostavil se. Koruna ležela do šesti ve svatém Vítu a podívat se mohl každý. Na Letnou přišlo třicet tisíc lidí a večer se nad ní v ohňostroji rozzářila česká koruna.\n\nRedaktor Národních listů popsal tu pravou kámen po kameni. A všiml si ještě něčeho:\n\n[[quote:1]]\n\nNaposledy ji měl někdo na hlavě [[link:please-vacate-the-castle-1836]]roku 1836[[/link]]. František Josef víckrát slíbil, že se přijede dát korunovat. [[b]]Koruna by padla na každou hlavu. On s tou svou nepřijel nikdy.[[/b]]",
+      "zh": "普鲁士人的告示说，捷克人说不定也能[[link:the-iron-chancellor-1866]]像匈牙利人那样[[/link]]，实现自己的愿望。匈牙利人的愿望，是自己管自己，为了这件事，他们已经跟维也纳闹了快二十年。\n\n1849年，他们干脆宣布，不要哈布斯堡家的人当国王了。皇帝请来二十万俄国军队，才把他们打下去，后来又在一天之内处决了十三位将军和一位前首相。匈牙利人不再打仗，改成了处处不合作。\n\n1866年，奥地利输给了普鲁士，没有钱，也没有朋友，皇帝不能再跟匈牙利人闹下去了。于是帝国一分为二，各有各的议会，各有各的政府。共用的只有皇帝、外交、军队，还有这几样的账单。\n\n1867年6月8日，弗朗茨·约瑟夫在布达加冕，当上了匈牙利国王。给他戴上王冠的，是匈牙利首相安德拉希伯爵。[[b]]十六年前，奥地利判过这位伯爵死刑。他人在国外，就先象征性地绞了一回。[[/b]]\n\n匈牙利那一半，就叫匈牙利。另一半叫什么，谁也想不出来，公文里只好写成“帝国议会所代表的各王国和各邦”。[[b]]布拉格就在这一半。[[/b]]\n\n帕拉茨基早就料到了。1865年，刚有人说起分家，他就警告说，斯拉夫人会变成一堆材料，由另外两个民族来管。文章是这样收尾的：\n\n[[quote:0]]\n\n1848年，[[link:thank-you-but-i-am-not-a-german-1848]]他说的还是[[/link]]：要是没有奥地利，就得赶紧造一个。\n\n1867年5月，他和二十多个捷克人去莫斯科，看一个民族学展览。很多客人其实是想吓唬一下维也纳。维也纳的报纸果然气坏了，要求把他们送上法庭。俄国人招待得非常周到，[[b]]只是一说到政治，就换话题。[[/b]]\n\n捷克议员也不肯去维也纳开会，一直到1879年都没有去。\n\n8月，皇帝总算给了捷克人一样东西。去年打仗的时候，他们的王冠被悄悄送去了维也纳，现在可以领回来了。28日晚上，专列出发。沿路有的官员不准庆祝，可是整个摩拉维亚的山头上都点着火。在布尔诺，穿白裙的姑娘给火车头戴上了花环。\n\n第二天早上，全布拉格的人都上了街。水果市场的女贩平时撑阳伞的杆子上，插满了小纸旗。德意志人的体操协会排在节目单上，没有来。王冠在圣维特大教堂摆到傍晚六点，谁都可以进去看。三万人上了莱特纳，到了晚上，烟火在天上拼出一顶波希米亚王冠。\n\n《国民报》的记者把真的那顶一颗宝石一颗宝石地写了一遍，还注意到一件事：\n\n[[quote:1]]\n\n它上一次戴在头上，是[[link:please-vacate-the-castle-1836]]1836年[[/link]]。弗朗茨·约瑟夫不止一次答应来加冕。[[b]]这顶王冠，谁的头都合适。只是他的头，一直没有来。[[/b]]",
+      "de": "Auf den preußischen Anschlägen hatte gestanden, die Tschechen könnten ihre Wünsche vielleicht einmal [[link:the-iron-chancellor-1866]]wie die Ungarn[[/link]] verwirklichen. Die Ungarn wünschten sich, ihr Land selbst zu regieren, und stritten darüber seit fast zwanzig Jahren mit Wien.\n\n1849 erklärten sie, dass sie keinen Habsburger mehr auf dem Thron haben wollten. Der Kaiser musste 200 000 russische Soldaten zu Hilfe rufen, um sie niederzuwerfen. Danach wurden an einem einzigen Tag dreizehn Generäle und ein früherer Ministerpräsident hingerichtet. Die Ungarn hörten auf zu kämpfen und machten einfach nicht mehr mit.\n\n1866 verlor Österreich den Krieg gegen Preußen und besaß weder Geld noch Freunde. Der Kaiser konnte es sich nicht leisten, auch noch mit Ungarn weiterzustreiten. Also wurde das Reich in zwei Hälften geteilt, jede mit eigenem Parlament und eigener Regierung. Gemeinsam hatten sie den Kaiser, die Außenpolitik, die Armee und die Rechnung dafür.\n\nAm 8. Juni 1867 wurde Franz Joseph in Buda zum König von Ungarn gekrönt. Die Krone setzte ihm der ungarische Ministerpräsident auf, Graf Andrássy. [[b]]Sechzehn Jahre zuvor hatte Österreich ihn zum Tode verurteilt. Weil er gerade im Ausland war, henkte man ihn symbolisch.[[/b]]\n\nDie ungarische Hälfte hieß Ungarn. Für die andere fand niemand einen Namen, und so stand in den Akten „die im Reichsrat vertretenen Königreiche und Länder“. [[b]]Dort lag Prag.[[/b]]\n\nPalacký hatte es kommen sehen. Als 1865 die ersten Gerüchte von einer Teilung umgingen, warnte er, die Slawen würden zum bloßen Material, über das zwei andere Völker regierten. Er schloss so:\n\n[[quote:0]]\n\n1848 [[link:thank-you-but-i-am-not-a-german-1848]]hatte er noch gesagt[[/link]], gäbe es Österreich nicht, so müsste man es schleunigst schaffen.\n\nIm Mai 1867 reiste er mit über zwanzig anderen Tschechen nach Moskau zu einer ethnographischen Ausstellung. Viele der Gäste wollten vor allem Wien einen Schrecken einjagen. Die Zeitungen dort waren auch wirklich außer sich und verlangten, sie vor Gericht zu stellen. Die Russen waren reizende Gastgeber, [[b]]und sobald es um Politik ging, wechselten sie das Thema.[[/b]]\n\nAuch ins Wiener Parlament gingen die tschechischen Abgeordneten nicht. Sie blieben ihm bis 1879 fern.\n\nIm August gab der Kaiser den Tschechen dann doch etwas. Während des Krieges war ihre Krone heimlich nach Wien gebracht worden, nun durften sie sie abholen. Am Abend des 28. fuhr ein Sonderzug los. Manche Beamte hatten unterwegs jede Feier verboten. In ganz Mähren brannten Feuer auf den Hügeln, und in Brünn bekränzten weiß gekleidete Mädchen die Lokomotive.\n\nAm nächsten Morgen war ganz Prag auf den Straßen. Die Händlerinnen auf dem Obstmarkt steckten Papierfähnchen an die Stangen, an denen sonst ihre Sonnenschirme hingen. Der deutsche Turnverein stand im Programm und erschien nicht. Bis sechs Uhr lag die Krone im Veitsdom, und jeder durfte sie ansehen. Dreißigtausend Menschen zogen auf den Letná-Hügel, und am Abend erstrahlte im Feuerwerk eine böhmische Krone.\n\nDer Mann von Národní listy beschrieb die echte Stein für Stein. Und noch etwas war ihm aufgefallen:\n\n[[quote:1]]\n\nZuletzt getragen hatte sie jemand [[link:please-vacate-the-castle-1836]]im Jahr 1836[[/link]]. Franz Joseph versprach mehr als einmal, zur Krönung zu kommen. [[b]]Die Krone hätte auf jeden Kopf gepasst. Mit seinem kam er nie.[[/b]]"
+    }
+  },
+  // Sources: V. Řezníček, Velký Čech XXVI, 1897 (Wikisource): Palacký first left out for Purkyně, the students' protest, the Emperor on 21 June, empty streets, club outings, the call for silence; Erben's letter to Roštlapil in Život K. J. Erbena (Wikisource); ČTK/ceskenoviny.cz (special trains, Neruda 1878, only the year is known); Plus and Radio Prague (5 a.m., Invalidovna); kudyznudy.cz and tiscali.cz (stones, inscription, Přibyslav refused, Žižka's granite from Louňovice near Říčany, Hus's prison); Doležil, Bedřich Smetana (his words). Whether Žižka owned the quarry or bought the block there differs. The Emperor's 5,000 gulden were given in 1866, not in 1868.
+  {
+    "slug": "everyone-brings-a-stone-1868",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The National Theatre needed one foundation stone. More than twenty turned up.",
+      "cz": "Národní divadlo potřebovalo jeden základní kámen. Přijelo jich přes dvacet.",
+      "zh": "国家剧院只需要一块奠基石，结果来了二十多块。",
+      "de": "Das Nationaltheater brauchte einen Grundstein. Es kamen über zwanzig."
+    },
+    "imageCaptions": [
+      {
+        "en": "The banks of the Vltava, 16 May 1868. Palacký lifts the hammer for the first blow, and Smetana, hat in hand, is waiting for his turn. The ground is already covered with stones when a wagon pulls up with another. The young man with the notebook has no idea where to put it.",
+        "cz": "Břeh Vltavy 16. května 1868. Palacký zvedá kladivo k prvnímu úderu a Smetana s kloboukem v ruce čeká, až přijde na řadu. Kamenů už je plná stavba, a právě přijíždí vůz s dalším. Mladík se zápisníkem netuší, kam s ním.",
+        "zh": "1868年5月16日，伏尔塔瓦河边的工地。帕拉茨基举起锤子，准备敲第一锤，斯美塔那拿着礼帽，等着轮到自己。地上已经到处是石头，马车又拉来了一块，拿本子的年轻人不知道该往哪儿放。",
+        "de": "Am Ufer der Moldau, 16. Mai 1868. Palacký hebt den Hammer zum ersten Schlag, Smetana wartet mit dem Hut in der Hand, bis er an der Reihe ist. Überall liegen schon Steine, da bringt ein Wagen noch einen. Der junge Mann mit dem Notizbuch weiß nicht, wohin damit."
+      }
+    ],
+    "images": [
+      "/history/everyone-brings-a-stone-1868.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "It was merely a demonstration thrown together on the spot against those Viennese who want to push us to the wall. But it came off so well that foreigners who had seen many festivities in every country of Europe confessed in amazement that they had never set eyes on anything so grand.",
+          "cz": "Bylať to pouhá jako z plotu vytažená demonstrace proti těm vídeňským kezditlačitelům, která se však podařila tak, že cizinci, kteří mnoho slavností ve všech zemích evropských viděli, s podivením vyznali, že nic tak velkolepého jim nikde na oči nepřišlo.",
+          "zh": "这不过是临时凑起来的一场示威，冲着维也纳那帮想把我们按到墙上的人。可是办得太成功了，连看遍欧洲各国庆典的外国人都惊叹，说从来没见过这么盛大的场面。",
+          "de": "Es war bloß eine aus dem Ärmel geschüttelte Demonstration gegen jene Wiener, die uns an die Wand drücken wollen. Sie gelang aber so gut, dass Ausländer, die viele Feste in allen Ländern Europas gesehen haben, staunend gestanden, etwas so Großartiges sei ihnen nirgends vor Augen gekommen."
+        },
+        "attribution": {
+          "en": "Karel Jaromír Erben, in a letter to a friend, 1868",
+          "cz": "Karel Jaromír Erben v dopise příteli, 1868",
+          "zh": "卡雷尔·雅罗米尔·埃尔本，给朋友的信，1868年",
+          "de": "Karel Jaromír Erben in einem Brief an einen Freund, 1868"
+        }
+      },
+      {
+        "text": {
+          "en": "One glory our theatre will have in any case: it will have taken longer to build than any other theatre in the world! … Our theatre is getting on just like Czech politics, and like everything else here.",
+          "cz": "Na všechen způsob bude mít naše divadlo tu slávu, že jeho stavba trvala nejdýl ze všech divadel na světě! … Jde to s naší stavbou divadelní kupředu jako s českou politikou a jako se vším u nás.",
+          "zh": "不管怎么说，我们的剧院总有一项光荣：它会是全世界盖得最久的剧院！……我们盖剧院，就跟捷克的政治一样，跟我们这儿的什么事都一样，就是这么往前走的。",
+          "de": "Einen Ruhm wird unser Theater auf jeden Fall haben: Es wird länger gebaut worden sein als jedes andere Theater der Welt! … Mit unserem Theaterbau geht es voran wie mit der tschechischen Politik und wie mit allem bei uns."
+        },
+        "attribution": {
+          "en": "Jan Neruda, Národní listy, 1878",
+          "cz": "Jan Neruda, Národní listy, 1878",
+          "zh": "扬·聂鲁达，《国民报》，1878年",
+          "de": "Jan Neruda, Národní listy, 1878"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1868",
+          "description": {
+            "en": "Music for the day: Smetana's Solemn Prelude for the laying of the foundation stone (Prague Symphony Orchestra, YouTube)",
+            "cz": "Hudba k tomu dni: Smetanova Slavnostní předehra k položení základního kamene (Symfonický orchestr FOK, YouTube)",
+            "zh": "那一天的音乐：斯美塔那为奠基写的《庄严序曲》（布拉格交响乐团，YouTube）",
+            "de": "Musik für diesen Tag: Smetanas Feierliches Vorspiel zur Grundsteinlegung (Prager Symphoniker, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=E7Xc9fLSrPA"
+        },
+        {
+          "label": "1868–1883",
+          "description": {
+            "en": "The theatre a nation built twice (NYKF, YouTube)",
+            "cz": "Divadlo, které národ postavil dvakrát (NYKF, YouTube, anglicky)",
+            "zh": "一个民族盖了两次的剧院（NYKF，YouTube，英语）",
+            "de": "Das Theater, das eine Nation zweimal baute (NYKF, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=XuuuvxodoZg"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "The stones are still down in the basement, their inscriptions facing out.",
+          "cz": "Kameny jsou dodnes ve sklepení, nápisy ven.",
+          "zh": "石头今天还在地下室里，刻字的一面朝外。",
+          "de": "Die Steine liegen bis heute im Keller, die Inschriften nach außen."
+        }
+      },
+      {
+        "slug": "rotunda-svateho-jiri-rip",
+        "relation": {
+          "en": "The stone with the famous inscription came from this hill.",
+          "cz": "Z této hory přijel kámen se slavným nápisem.",
+          "zh": "那块刻着名句的石头，就来自这座山。",
+          "de": "Von diesem Berg kam der Stein mit der berühmten Inschrift."
+        }
+      },
+      {
+        "slug": "vysehrad",
+        "relation": {
+          "en": "Vyšehrad sent two stones.",
+          "cz": "Vyšehrad poslal dva kameny.",
+          "zh": "维谢赫拉德送了两块石头。",
+          "de": "Vyšehrad schickte zwei Steine."
+        }
+      },
+      {
+        "slug": "vitkov",
+        "relation": {
+          "en": "Stone number four was broken from this hill.",
+          "cz": "Na tomto kopci vylomili kámen číslo čtyři.",
+          "zh": "四号石头是从这座山上凿下来的。",
+          "de": "Stein Nummer vier wurde an diesem Hügel gebrochen."
+        }
+      },
+      {
+        "slug": "domazlice",
+        "relation": {
+          "en": "Domažlice sent stone number seven.",
+          "cz": "Domažlice poslaly kámen číslo sedm.",
+          "zh": "多马日利采送来了七号石头。",
+          "de": "Domažlice schickte Stein Nummer sieben."
+        }
+      },
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "The procession formed up here at five in the morning.",
+          "cz": "Tady se v pět ráno řadil průvod.",
+          "zh": "早上五点，游行队伍在这里集合。",
+          "de": "Hier stellte sich um fünf Uhr früh der Festzug auf."
+        }
+      },
+      {
+        "slug": "dalibor-tower",
+        "relation": {
+          "en": "The hero of Smetana's new opera was locked up here.",
+          "cz": "Tady byl vězněn hrdina Smetanovy nové opery.",
+          "zh": "斯美塔那新歌剧的主角，当年就关在这里。",
+          "de": "Hier saß der Held von Smetanas neuer Oper gefangen."
+        }
+      },
+      {
+        "slug": "stefanikuv-most",
+        "relation": {
+          "en": "The bridge the Emperor came to open stood on this spot.",
+          "cz": "Na tomto místě stál most, který přijel otevřít císař.",
+          "zh": "皇帝来揭幕的那座桥，当年就在这个位置。",
+          "de": "An dieser Stelle stand die Brücke, die der Kaiser eröffnen kam."
+        }
+      }
+    ],
+    "startYear": 1868.37,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Theatre_(Prague)",
+    "title": {
+      "en": "Everyone Brings a Stone",
+      "cz": "Každý veze svůj kámen",
+      "zh": "人人都来送石头",
+      "de": "Jeder bringt einen Stein"
+    },
+    "year": {
+      "en": "16 May 1868",
+      "cz": "16. května 1868",
+      "zh": "1868年5月16日",
+      "de": "16. Mai 1868"
+    },
+    "summary": {
+      "en": "The Hungarians had their half of the empire, the Czechs had nothing. In the spring of 1868 they decided to make a noise about it, and laid the foundation stone of the National Theatre.\n\nThey had been collecting money since 1851. They had bought a plot on the Vltava where an old salt house stood. After seventeen years there was one small temporary theatre on it.\n\nOne stone would have been enough. It was to come from Říp, the hill where, legend says, the first Czechs settled. But when word got around, everyone wanted to send one. Stones came by train, by boat, by raft and by cart: from Radhošť in Moravia, from Vyšehrad and Vítkov, from Domažlice.\n\nSome were sent back. Přibyslav, [[link:undefeated-until-the-plague-1424]]where Žižka died[[/link]], was thought too sad a place. The stone from Trocnov, where he was born, was welcome.\n\nOn the one from Říp was carved: “At Říp the Czech made his home, on the White Mountain he perished, in Mother Prague he rose from the dead.” Unfortunately it was too hard to work, and there had to be a hollow in it for a metal box. So the main stone was a piece of granite from a quarry near Prague, with no legend at all. [[b]]The mason who gave it was called Žižka.[[/b]]\n\nThe organisers chose 16 May, the feast of St John of Nepomuk, when pilgrims filled Prague anyway. [[b]]Into the box they put three chips of stone from Jan Hus's prison.[[/b]]\n\nAt five in the morning the procession formed up outside the Invalidovna: riders in folk costume, Sokols, students, butchers with axes. Between 100,000 and 150,000 people are thought to have come.\n\nThe committee belonged to a group of younger politicians who had fallen out with Palacký. Neither side wanted to leave Austria, and both wanted Bohemia to have its old rights back. They quarrelled about how to get them. Palacký relied on the nobles and stayed away from the Bohemian parliament in protest. The young ones did not trust the nobles, and wanted to go in and argue.\n\nFor the first blow of the hammer, in the name of the nation, they had picked somebody else. [[b]]The students protested until Palacký was put back.[[/b]] Smetana struck for the musicians and said: “In music is the life of the Czechs.”\n\nThat evening he conducted his new opera, Dalibor, about [[link:too-happy-to-come-home-1496]]the knight in the tower[[/link]]. The critics thought it too much like Wagner and not Czech enough.\n\nErben, who collected the Czech fairy tales, wrote to a friend:\n\n[[quote:0]]\n\nThe Emperor came five weeks later, to open Prague's third bridge. It was called the Franz Joseph Bridge. He came on 21 June, [[link:twenty-seven-1621]]the anniversary of the executions on the Old Town Square[[/link]]. The Czech papers had called for silence. He drove to the Castle through empty streets, while the clubs went on outings to the country.\n\nThen everyone went home, the money ran short, and the politicians went on quarrelling. Ten years later the theatre was still not finished, and Jan Neruda wrote:\n\n[[quote:1]]",
+      "cz": "Maďaři měli svou půlku říše, Češi neměli nic. Na jaře 1868 se rozhodli, že o sobě dají pořádně vědět, a položili základní kámen Národního divadla.\n\nPeníze sbírali od roku 1851. Koupili pozemek u Vltavy, kde stála stará solnice. Po sedmnácti letech na něm bylo jedno malé prozatímní divadlo.\n\nStačil by jeden kámen. Měl přijet z Řípu, kde se podle pověsti usadili první Čechové. Jenže jak se to rozkřiklo, chtěl nějaký poslat každý. Kameny jely vlakem, lodí, na voru i koňmo: z moravského Radhoště, z Vyšehradu a z Vítkova, z Domažlic.\n\nNěkteré odmítli. Přibyslav, [[link:undefeated-until-the-plague-1424]]kde zemřel Žižka[[/link]], jim připadala příliš smutná. Kámen z Trocnova, kde se narodil, uvítali.\n\nNa tom z Řípu stálo: „Ze Řípu Čech svůj domov vzal, na Bílé hoře dokonal, v matičce Praze z mrtvých vstal.“ Bohužel byl moc tvrdý a musela se do něj vysekat dutina na kovovou schránku. Hlavním kamenem se tak stal kus žuly z lomu nedaleko Prahy, bez jediné pověsti. [[b]]Věnoval ho kamenický mistr jménem Žižka.[[/b]]\n\nPořadatelé si vybrali 16. květen, svátek svatého Jana Nepomuckého, kdy byla Praha tak jako tak plná poutníků. [[b]]Do schránky vložili tři úlomky z vězení Jana Husa.[[/b]]\n\nV pět ráno se před Invalidovnou řadil průvod: jezdci v krojích, sokolové, studenti, řezníci se sekerami. Odhaduje se, že přišlo sto až sto padesát tisíc lidí.\n\nVe výboru seděli mladší politici, kteří se rozešli s Palackým. Z Rakouska nechtěl odejít nikdo z nich a obě strany žádaly, aby Čechy dostaly zpátky svá stará práva. Hádali se o to, jak na to. Palacký spoléhal na šlechtu a na český sněm na protest nechodil. Mladí šlechtě nevěřili a chtěli tam jít a hádat se.\n\nNa první úder kladivem, ve jménu národa, vybrali někoho jiného. [[b]]Studenti protestovali tak dlouho, až Palackého vrátili do programu.[[/b]] Za hudebníky poklepal Smetana a řekl: „V hudbě život Čechů.“\n\nVečer řídil svou novou operu Dalibor, [[link:too-happy-to-come-home-1496]]o rytíři ve věži[[/link]]. Kritikům připadala moc wagnerovská a málo česká.\n\nErben, sběratel českých pohádek, napsal příteli:\n\n[[quote:0]]\n\nCísař přijel za pět týdnů otevřít třetí pražský most. Jmenoval se most Františka Josefa. Přijel 21. června, [[link:twenty-seven-1621]]ve výroční den poprav na Staroměstském náměstí[[/link]]. České noviny vyzvaly k mlčení. Na Hrad jel prázdnými ulicemi a spolky zatím vyrazily na výlety za město.\n\nPak šli všichni domů, peníze docházely a politici se hádali dál. Za deset let divadlo pořád nebylo hotové a Jan Neruda napsal:\n\n[[quote:1]]",
+      "zh": "匈牙利人分到了半个帝国，捷克人什么也没分到。1868年春天，他们决定闹出点动静来：给国家剧院奠基。\n\n盖剧院的钱，从1851年就开始募了。地也买好了，在伏尔塔瓦河边，原来是一座旧盐仓。十七年过去，那里只有一座小小的临时剧院。\n\n奠基石本来一块就够，准备从日普山运来。传说捷克人的祖先就是在那里安的家。消息一传开，哪里都想送一块。石头坐火车、坐船、坐木筏、坐马车来了：有摩拉维亚的拉德霍什季山，有维谢赫拉德和维特科夫山，有多马日利采。\n\n也有被退回去的。普日比斯拉夫是[[link:undefeated-until-the-plague-1424]]杰式卡去世的地方[[/link]]，大家嫌太伤心，没有要。他的出生地特罗茨诺夫送来的，倒收下了。\n\n日普山的石头上刻着：“捷克人在日普山安家，在白山断气，在布拉格妈妈怀里死而复生。”可惜它太硬，凿不动，而奠基石里要挖一个洞，放一只金属盒。最后当主角的，是布拉格附近采石场的一块花岗岩，什么传说也没有。[[b]]捐石头的石匠，也姓杰式卡。[[/b]]\n\n日子选在5月16日，内波穆克的圣约翰节，这一天本来就有大批人来布拉格朝圣。[[b]]而放进盒子里的，有三小块石头，来自关过胡斯的牢房。[[/b]]\n\n早上五点，队伍在荣军院门口集合，有穿民族服装的骑手，有索科尔，有大学生，还有扛着斧头的屠夫。据估计，那天来了十万到十五万人。\n\n筹备的是一批年轻政治家，跟帕拉茨基闹翻了。两边都没想离开奥地利，也都想让波希米亚拿回原来的权利，吵的是该怎么争。帕拉茨基靠贵族帮忙，不去波希米亚议会开会，以示抗议。年轻人信不过贵族，觉得应该去会上当面吵。\n\n代表全民族敲第一锤的，他们选了别人。[[b]]大学生抗议，才把帕拉茨基加了回来。[[/b]]斯美塔那代表音乐家敲，他说：“捷克人的生命，在音乐里。”\n\n当天晚上，他指挥了自己的新歌剧《达利博尔》，讲的就是[[link:too-happy-to-come-home-1496]]关在塔里的那位骑士[[/link]]。评论家嫌它太像瓦格纳，不够捷克。\n\n收集捷克童话的埃尔本，给朋友写信说：\n\n[[quote:0]]\n\n五个星期后，皇帝来了，给布拉格的第三座桥揭幕，桥就叫弗朗茨·约瑟夫桥。他来的那天是6月21日，正好是[[link:twenty-seven-1621]]老城广场处决二十七人[[/link]]的周年。捷克报纸叫大家别出声。他坐车去城堡，街上空空荡荡，各个协会都出城玩去了。\n\n热闹过后，大家回了家，钱不够用，政治家接着吵。十年以后，剧院还没有盖好，聂鲁达写道：\n\n[[quote:1]]",
+      "de": "Die Ungarn hatten ihre Hälfte des Reiches, die Tschechen hatten nichts. Im Frühjahr 1868 beschlossen sie, von sich hören zu lassen, und legten den Grundstein zum Nationaltheater.\n\nGesammelt wurde schon seit 1851. Man hatte ein Grundstück an der Moldau gekauft, auf dem ein altes Salzhaus stand. Nach siebzehn Jahren gab es dort ein kleines provisorisches Theater.\n\nEin Stein hätte genügt. Er sollte vom Říp kommen, dem Berg, an dem sich der Sage nach die ersten Tschechen niederließen. Doch als sich das herumsprach, wollte jeder einen schicken. Die Steine kamen mit der Bahn, per Schiff, per Floß und mit Pferdewagen: vom Radhošť in Mähren, vom Vyšehrad und vom Vítkov, aus Domažlice.\n\nManche wurden abgelehnt. Přibyslav, [[link:undefeated-until-the-plague-1424]]wo Žižka gestorben war[[/link]], erschien zu traurig. Der Stein aus Trocnov, wo er geboren wurde, war willkommen.\n\nAuf dem vom Říp stand: „Am Říp nahm der Tscheche sein Heim, am Weißen Berg verschied er, in Mütterchen Prag stand er von den Toten auf.“ Leider war er zu hart zum Bearbeiten, und es musste eine Höhlung für eine Metallkassette hinein. So wurde ein Stück Granit aus einem Steinbruch bei Prag zum Hauptstein, ganz ohne Sage. [[b]]Gestiftet hatte es ein Steinmetzmeister namens Žižka.[[/b]]\n\nDie Veranstalter wählten den 16. Mai, das Fest des heiligen Johannes von Nepomuk, an dem Prag ohnehin voller Pilger war. [[b]]In die Kassette legten sie drei Steinsplitter aus dem Kerker von Jan Hus.[[/b]]\n\nUm fünf Uhr früh stellte sich vor dem Invalidenhaus der Festzug auf: Reiter in Tracht, Sokoln, Studenten, Metzger mit Beilen. Man schätzt, dass hundert- bis hundertfünfzigtausend Menschen kamen.\n\nIm Komitee saßen jüngere Politiker, die sich mit Palacký überworfen hatten. Aus Österreich austreten wollte keiner von ihnen, und beide Seiten verlangten für Böhmen die alten Rechte zurück. Gestritten wurde über den Weg dorthin. Palacký setzte auf den Adel und blieb dem böhmischen Landtag aus Protest fern. Die Jungen trauten dem Adel nicht und wollten hingehen und streiten.\n\nFür den ersten Hammerschlag, im Namen der Nation, hatten sie einen anderen ausgesucht. [[b]]Die Studenten protestierten, bis Palacký wieder ins Programm kam.[[/b]] Smetana schlug für die Musiker und sagte: „In der Musik liegt das Leben der Tschechen.“\n\nAm Abend dirigierte er seine neue Oper Dalibor, [[link:too-happy-to-come-home-1496]]über den Ritter im Turm[[/link]]. Den Kritikern klang sie zu sehr nach Wagner und zu wenig tschechisch.\n\nErben, der Sammler der tschechischen Märchen, schrieb einem Freund:\n\n[[quote:0]]\n\nDer Kaiser kam fünf Wochen später, um Prags dritte Brücke zu eröffnen. Sie hieß Franz-Joseph-Brücke. Er kam am 21. Juni, [[link:twenty-seven-1621]]dem Jahrestag der Hinrichtungen auf dem Altstädter Ring[[/link]]. Die tschechischen Zeitungen hatten zum Schweigen aufgerufen. Durch leere Straßen fuhr er zur Burg, während die Vereine Ausflüge aufs Land machten.\n\nDann gingen alle nach Hause, das Geld wurde knapp, und die Politiker stritten weiter. Zehn Jahre später war das Theater noch immer nicht fertig, und Jan Neruda schrieb:\n\n[[quote:1]]"
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

@@ -1222,6 +1222,23 @@ export const PACKS = [
       'hradiste-zamka',
     ],
   }),
+  pack({
+    slug: 'jungmannova',
+    released: '2026-12-26T00:47:47+01:00',
+    name: 'Jungmannova',
+    localizedNames: { cz: 'Jungmannova', zh: '荣格曼街', de: 'Jungmannova' },
+    foil: '#5a2f3f',
+    labels: ['street', 'cubism', 'national-revival', 'cultural'],
+    // Jungmannova (2026-12-26, user's call, new slug), a street pack: from Hus
+    // House to the Adria Palace, and Jungmannovo náměstí at its end with the
+    // monument, Mottl House, Our Lady of the Snows and the Franciscan Garden.
+    // Three new cards the same day: Hus House, the Eurocentrum, the Mozarteum.
+    // The Adria Palace is shared with Národní. `from-a-to-z-1839` links it.
+    members: [
+      'husuv-dum-divadlo-kalich', 'koda-palace-1782566432982', 'eurocentrum-jungmannova', 'mozarteum-urbankuv-dum',
+      'palac-adria', 'pomnik-josefa-jungmanna', 'mottluv-dum', 'kostel-panny-marie-snezne', 'frantiskanska-zahrada',
+    ],
+  }),
 ];
 
 export const packsOfCard = (slug) => PACKS

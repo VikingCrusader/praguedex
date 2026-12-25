@@ -11262,9 +11262,9 @@ Postaven byl v letech 1922 až 1925 pro italskou pojišťovnu Riunione Adriatica
 Podzemní sál má za sebou rušný život. Otevřel se 18. března 1925 jako kino Bio Adria s 999 místy a po roce 1945 dostal jméno Moskva. V letech 1959 až 1990 tu sídlila Laterna magika a v letech 1965 až 1972 tu hrálo i Krejčovo Divadlo za branou, dokud ho normalizace nezavřela. V únoru 1998 se nastěhovalo Divadlo Bez zábradlí. Založil ho roku 1990 Karel Heřmánek a hraje činohru se známými herci, jako jsou Jiří Bartoška nebo Václav Vydra.
 
 🎁 Bonus: V listopadu 1989 si Občanské fórum, hnutí, které vedlo sametovou revoluci, zřídilo ústředí v divadle Laterna magika v suterénu budovy. Na několik rozhodujících týdnů se tak konec komunismu v Československu zčásti řídil ze sklepa paláce italské pojišťovny.`,
-      zh: `阿德里亚宫位于国家大道和荣格曼诺娃街的转角，看起来像一座用红白几何体垒成的堡垒。它是“圆形立体主义”最宏伟的范例，这是一种昙花一现的捷克风格，想给现代建筑加上一点民族口音。它的地下还有“无栏杆剧院”，捷克共和国第一家私营剧院。
+      zh: `阿德里亚宫位于国家大道和荣格曼街的转角，看起来像一座用红白几何体垒成的堡垒。它是“圆形立体主义”最宏伟的范例，这是一种昙花一现的捷克风格，想给现代建筑加上一点民族口音。它的地下还有“无栏杆剧院”，捷克共和国第一家私营剧院。
 
-它建于1922年至1925年，业主是意大利的亚得里亚保险公司，由帕维尔·亚纳克和约瑟夫·扎舍设计，亚纳克负责立面和室内。层层叠叠、又圆又方的造型，加上红白两色，意在既现代又捷克。当时最好的几位雕塑家都参与了装饰，包括奥托·古特弗罗因德、扬·什图尔萨和博胡米尔·卡夫卡，转角上方坐着什图尔萨塑造的巨大的“亚得里亚”像，也就是大海的化身。至今仍有一条通道直穿大楼，从荣格曼诺娃街通到国家大道。
+它建于1922年至1925年，业主是意大利的亚得里亚保险公司，由帕维尔·亚纳克和约瑟夫·扎舍设计，亚纳克负责立面和室内。层层叠叠、又圆又方的造型，加上红白两色，意在既现代又捷克。当时最好的几位雕塑家都参与了装饰，包括奥托·古特弗罗因德、扬·什图尔萨和博胡米尔·卡夫卡，转角上方坐着什图尔萨塑造的巨大的“亚得里亚”像，也就是大海的化身。至今仍有一条通道直穿大楼，从荣格曼街通到国家大道。
 
 地下大厅的经历相当热闹。1925年3月18日，它作为有999个座位的阿德里亚电影院开张，1945年后改名“莫斯科”。1959年至1990年，魔灯剧院以这里为家；1965年至1972年，奥托马尔·克雷伊恰的“门外剧院”也在这里演出，直到被“正常化”关停。1998年2月，无栏杆剧院搬了进来。它由卡雷尔·赫热马内克于1990年创办，上演话剧，台上有伊日·巴尔托什卡、瓦茨拉夫·维德拉这样的知名演员。
 
@@ -35664,7 +35664,7 @@ Po roce 1989 se klášter vrátil františkánům, zahrada ale zůstala Praze 1,
 
 花园大约始于1348年，原本是雪地圣母教堂旁修道院的菜园。修道院是查理四世为加尔默罗会建的，1604年由方济各会接手，他们一次次修缮花园，到巴洛克时期把它改成了一座规整的法式园林，正中还有一座小礼拜堂。二战期间，德国占领者在这里挖了一个大型消防蓄水池。1950年，共产党政权在取缔修道院的行动中拘禁了修士们，花园就此对公众开放，小礼拜堂也成了带小店的园中亭子。
 
-1989年后，修道院归还给了方济各会，花园却留在了布拉格1区手里，并在1989到1992年间重新整修。如今它是一座大约190米见方的街区内部公园，中央亭子周围是香草园，还有玫瑰花坛、喷泉和儿童游乐场。真正的看点其实是入口：可以从容格曼广场绕过教堂进去，也可以从瓦茨拉夫广场和沃迪奇科娃街分别穿过阿尔法拱廊和斯韦托佐尔拱廊，两条拱廊在花园门前汇合。花园全年开放，只在夜里关门。
+1989年后，修道院归还给了方济各会，花园却留在了布拉格1区手里，并在1989到1992年间重新整修。如今它是一座大约190米见方的街区内部公园，中央亭子周围是香草园，还有玫瑰花坛、喷泉和儿童游乐场。真正的看点其实是入口：可以从荣格曼广场绕过教堂进去，也可以从瓦茨拉夫广场和沃迪奇科娃街分别穿过阿尔法拱廊和斯韦托佐尔拱廊，两条拱廊在花园门前汇合。花园全年开放，只在夜里关门。
 
 🎁 彩蛋：拱廊这边的大门上有24幅圣方济各生平浮雕，参照的是乔托的壁画。雕塑家彼得·奇萨若夫斯基在90年代初，躲在科科日因森林里的一间小屋里，花了大约两年才把它们刻完。`,
       de: `Ein paar Schritte vom Wenzelsplatz, wo gefühlt zu jeder Tageszeit die Hälfte aller Touristen Europas unterwegs ist, liegt ein ummauerter Garten mit Rosen, Hecken und Bänken, in dem fast nie Gedränge herrscht. Der Grund ist einfach: Die meisten haben keine Ahnung, wie man hineinkommt.
@@ -49340,6 +49340,132 @@ Früher hieß sie Zweite Gerbergasse. Den heutigen Namen bekam sie 1869 nach ein
 An dem kleinen Platz steht ein niedriges weißes Haus mit roten Fensterrahmen, zweigeschossig zwischen vier- und fünfgeschossigen Nachbarn. Als Kind wohnte hier der Komponist Josef Bohuslav Foerster, heute ist es eine Filmschule. Das Schulgebäude an der Ecke zur Vojtěšská-Straße schrieb im September 1890 Geschichte. In zwei gemieteten Klassenzimmern begann für 51 Mädchen der Unterricht an der Minerva, dem ersten Mädchengymnasium Mitteleuropas. Die Schriftstellerin Eliška Krásnohorská hatte jahrelang dafür gekämpft, während andere warnten, das Studieren mache Frauen unweiblich. An der Ecke erinnert eine Tafel an sie.
 
 🎁 Bonus: Der Name des Bürgermeisters klingt genau wie pštros, das tschechische Wort für den Vogel Strauß. Wer also in die Straußenstraße geschickt wird, wird nicht auf den Arm genommen.`,
+    },
+  },
+  {
+    name: 'Mozarteum (Urbánek House)',
+    slug: 'mozarteum-urbankuv-dum',
+    localizedNames: { cz: 'Mozarteum (Urbánkův dům)', zh: '莫扎特之家（乌尔班内克楼）', de: 'Mozarteum (Urbánek-Haus)' },
+    labels: ['commercial', 'cultural'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.0822425395611, lng: 14.422556502481692 },
+    rarity: 'superior',
+    xpReward: 30,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Mozarteum_(Praha)',
+    description: {
+      en: `Mozart never set foot in this house. He could not have: it was finished in 1913. The name was picked by a man who sold sheet music, and it is still written across the front, just above the long window. For a shop full of notes, it was hard to think of a better sign.
+
+The man was Mojmír Urbánek, a publisher from a family of music publishers. He asked Jan Kotěra, one of the founders of modern Czech architecture, for a shop, offices, flats and a concert hall, all on one narrow plot. Kotěra left out nearly all the ornament and let the building show what it was made of: a concrete frame filled with bare brick, stepping back towards a triangular gable. Down by the entrance he allowed one exception. Orpheus and Eurydice, by the sculptor Jan Štursa, lean out of the two pillars.
+
+The hall stands at the back, reaching into the Franciscan Garden, and held up to four hundred people. Ema Destinnová sang at the opening. Arthur Rubinstein played here, Le Corbusier lectured, and Prague first heard Janáček's Diary of One Who Disappeared. In 1933 E. F. Burian moved in with his avant-garde theatre D 34. After the war the house was nationalised, and in the 1970s the hall became a Supraphon recording studio. In the 1990s the family got the house back.
+
+🎁 Bonus: The hall once presented a piano with quarter tones, built to the ideas of the composer Alois Hába. It could play the notes that lie between the keys of an ordinary piano. Most of us find those by accident.`,
+      cz: `Mozart do tohohle domu nikdy nevkročil. Ani nemohl, dostavěli ho roku 1913. Jméno mu vybral člověk, který prodával noty, a dodnes je napsané přes celé průčelí, hned nad dlouhým oknem. Lepší vývěsní štít pro krám plný not by se hledal těžko.
+
+Ten člověk byl Mojmír Urbánek, nakladatel z rodiny hudebních nakladatelů. U Jana Kotěry, jednoho ze zakladatelů moderní české architektury, si objednal obchod, kanceláře, byty a koncertní sál, a to všechno na jedné úzké parcele. Kotěra vynechal skoro všechny ozdoby a nechal dům ukázat, z čeho je: betonový rám vyplněný režnými cihlami, který postupně ustupuje až k trojúhelnému štítu. Jedinou výjimku povolil dole u vchodu. Ze dvou pilířů se tu vyklánějí Orfeus a Eurydika od sochaře Jana Štursy.
+
+Sál stojí vzadu, vybíhá do Františkánské zahrady a vešlo se do něj až čtyři sta lidí. Při otevření zpívala Ema Destinnová. Hrál tu Arthur Rubinstein, přednášel Le Corbusier a Praha tu poprvé slyšela Janáčkův Zápisník zmizelého. Roku 1933 se sem nastěhoval E. F. Burian se svým avantgardním divadlem D 34. Po válce dům znárodnili a v sedmdesátých letech se ze sálu stalo nahrávací studio Supraphonu. V devadesátých letech dostala rodina dům zpátky.
+
+🎁 Bonus: V sále kdysi představili čtvrttónový klavír, postavený podle představ skladatele Aloise Háby. Uměl zahrát tóny, které na obyčejném klavíru leží mezi klávesami. Většina z nás je nachází omylem.`,
+      zh: `莫扎特从没踏进过这栋楼。他也没法踏进来：楼是1913年才盖好的。名字是一个卖乐谱的人挑的，到今天还横写在正面，就在那排长窗上方。一家装满音符的店，很难找到比这更好的招牌了。
+
+卖乐谱的人叫莫伊米尔·乌尔班内克，出身音乐出版世家。他找到现代捷克建筑的奠基人之一扬·科特拉，要一间店铺、几层办公室和公寓，再加一座音乐厅，全部塞进一块窄窄的地皮。科特拉几乎去掉了所有装饰，让房子露出自己的材料：混凝土框架，中间填上不抹灰的砖，一层层往里收，最后收成一个三角形的山墙。只有门口破了一次例：两根柱子上探出俄耳甫斯和欧律狄刻的半身像，出自雕塑家扬·什图尔萨之手。
+
+音乐厅在后面，一直伸进方济各会花园，最多能坐四百人。开幕那天，艾玛·德斯丁诺娃在这里唱歌。阿图尔·鲁宾斯坦来弹过琴，勒·柯布西耶来做过讲座，雅纳切克的《消失者的日记》也是在这里第一次唱给布拉格听的。1933年，E. F. 布里安带着他的先锋剧团“D 34”搬了进来。战后楼被收归国有，到20世纪70年代，音乐厅改成了苏普拉丰唱片公司的录音棚。90年代，这栋楼回到了家族手里。
+
+🎁 彩蛋：这座音乐厅展示过一架四分音钢琴，是按作曲家阿洛伊斯·哈巴的设想造的，能弹出普通钢琴两个琴键之间的那些音。我们大多数人，都是一不小心才找到它们的。`,
+      de: `Mozart hat dieses Haus nie betreten. Er konnte es auch nicht: Es wurde erst 1913 fertig. Den Namen suchte ein Mann aus, der Noten verkaufte, und er steht bis heute quer über der Fassade, gleich über dem langen Fenster. Für einen Laden voller Noten ließ sich kaum ein besseres Schild denken.
+
+Der Mann hieß Mojmír Urbánek und kam aus einer Familie von Musikverlegern. Bei Jan Kotěra, einem der Begründer der modernen tschechischen Architektur, bestellte er Laden, Büros, Wohnungen und einen Konzertsaal, alles auf einem einzigen schmalen Grundstück. Kotěra ließ fast jeden Schmuck weg und zeigte, woraus das Haus gemacht ist: ein Betonrahmen, gefüllt mit unverputztem Backstein, der stufenweise bis zu einem dreieckigen Giebel zurückweicht. Nur unten am Eingang erlaubte er eine Ausnahme. Aus zwei Pfeilern beugen sich Orpheus und Eurydike, Werke des Bildhauers Jan Štursa.
+
+Der Saal liegt hinten, ragt in den Franziskanergarten hinein und fasste bis zu vierhundert Menschen. Zur Eröffnung sang Emmy Destinn. Arthur Rubinstein spielte hier, Le Corbusier hielt einen Vortrag, und Prag hörte zum ersten Mal Janáčeks Tagebuch eines Verschollenen. 1933 zog E. F. Burian mit seinem Avantgardetheater D 34 ein. Nach dem Krieg wurde das Haus verstaatlicht, und in den siebziger Jahren wurde aus dem Saal ein Aufnahmestudio von Supraphon. In den neunziger Jahren bekam die Familie das Haus zurück.
+
+🎁 Bonus: Im Saal wurde einst ein Vierteltonklavier vorgestellt, gebaut nach den Ideen des Komponisten Alois Hába. Es konnte die Töne spielen, die beim gewöhnlichen Klavier zwischen den Tasten liegen. Die meisten von uns finden sie aus Versehen.`,
+    },
+  },
+  {
+    name: 'Hus House (Kalich Theatre)',
+    slug: 'husuv-dum-divadlo-kalich',
+    localizedNames: { cz: 'Husův dům (Divadlo Kalich)', zh: '胡斯楼（圣杯剧院）', de: 'Hus-Haus (Theater Kalich)' },
+    labels: ['theatre', 'cultural', 'cubism', 'functionalism'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.080269583469615, lng: 14.42215465076062 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Husův_dům',
+    description: {
+      en: `Jan Hus stands above the street, halfway up the front, and the words Hus House are written right on the wall. It is easy to conclude that he lived here. He did not. By the time the house got his name, he had been dead for five hundred years, and he would probably have been surprised by the musicals.
+
+The idea came from Protestant students in the 1890s, who wanted a centre of their own in Prague. It took them until 1912 to buy two old houses with a large yard. By then the medieval walls had already been through a Renaissance and a Baroque rebuilding, and one more was coming. In 1923 the architect Bohumír Kozák put three new storeys on top and gave the front a touch of Cubism. Ladislav Kofránek made the statue, and beside it you can find an open Bible and a lamb. On 1 May 1924 the Evangelical Church of Czech Brethren opened its headquarters here, and it has stayed ever since.
+
+In the 1930s Kozák added a plain Functionalist building in the yard, with a large hall. From 1950 to 1995 future ministers studied in the house. Since 1 November 1999 the hall has belonged to the Kalich Theatre, which opened with a Czech musical about Hamlet. Kalich means chalice, the sign of Hus's followers, and the church's publishing house has carried the same name since 1921.
+
+🎁 Bonus: In 2007 the theatre in the yard put on a musical about Jack the Ripper. The church offices are in the same house. Neighbours in Prague have learned to live with worse.`,
+      cz: `Jan Hus stojí nad ulicí, v půli průčelí, a na zdi je rovnou napsáno Husův dům. Člověk si snadno domyslí, že tu bydlel. Nebydlel. Když dům dostal jeho jméno, byl už pět set let mrtvý a muzikály by ho nejspíš překvapily.
+
+S nápadem přišli v devadesátých letech 19. století evangeličtí studenti, kteří chtěli mít v Praze vlastní středisko. Teprve roku 1912 se podařilo koupit dva staré domy s velkým dvorem. Středověké zdi už tehdy měly za sebou renesanční a barokní přestavbu a další je čekala. Roku 1923 na ně architekt Bohumír Kozák posadil tři nová patra a průčelí dodal špetku kubismu. Sochu vytvořil Ladislav Kofránek a vedle ní najdete otevřenou Bibli a beránka. Dne 1. května 1924 tu Českobratrská církev evangelická otevřela své ústředí a sídlí tu dodnes.
+
+Ve třicátých letech Kozák přistavěl do dvora střízlivou funkcionalistickou budovu s velkým sálem. V letech 1950 až 1995 v domě studovali budoucí faráři. Od 1. listopadu 1999 patří sál Divadlu Kalich, které začalo českým muzikálem o Hamletovi. Kalich je znamením Husových stoupenců a stejné jméno nese od roku 1921 i církevní nakladatelství.
+
+🎁 Bonus: Roku 2007 uvedlo divadlo ve dvoře muzikál o Jacku Rozparovači. Církevní kanceláře jsou v tomtéž domě. Sousedé v Praze už si zvykli i na horší věci.`,
+      zh: `扬·胡斯站在半墙高的地方俯视街道，墙上还明明白白写着“胡斯楼”。看到这里，谁都会以为他在这儿住过。没有。这栋楼用上他的名字时，他已经去世五百年了。要是知道里面在演音乐剧，他大概会吃一惊。
+
+主意是19世纪90年代的一群新教学生出的，他们想在布拉格有个自己的中心。直到1912年，才买下两栋带大院子的老房子。那时候，这些中世纪的墙已经经历过文艺复兴和巴洛克两次改建，下一次也不远了。1923年，建筑师博胡米尔·科扎克在上面加了三层，又给正面添了点立体主义的味道。胡斯像是拉迪斯拉夫·科夫拉内克做的，旁边还能找到一本翻开的《圣经》和一只羔羊。1924年5月1日，捷克弟兄会福音教会的总部在这里启用，到现在也没搬走。
+
+20世纪30年代，科扎克在院子里加建了一栋朴素的功能主义楼房，里面有个大厅。1950年到1995年，未来的牧师们在这栋楼里念书。1999年11月1日起，大厅归了圣杯剧院，开张第一部戏是捷克人写的音乐剧《哈姆雷特》。圣杯是胡斯追随者的标志，教会的出版社从1921年起也叫这个名字。
+
+🎁 彩蛋：2007年，院子里的剧院上演了一部音乐剧，主角是开膛手杰克。教会的办公室就在同一栋楼里。布拉格的邻居们，比这更糟的也早就习惯了。`,
+      de: `Jan Hus steht auf halber Höhe der Fassade über der Straße, und an der Wand liest man gleich noch das Wort Hus-Haus. Da denkt man leicht, er habe hier gewohnt. Hat er nicht. Als das Haus seinen Namen bekam, war er seit fünfhundert Jahren tot, und die Musicals hätten ihn vermutlich überrascht.
+
+Die Idee stammte von evangelischen Studenten, die sich in den 1890er Jahren ein eigenes Zentrum in Prag wünschten. Erst 1912 konnten zwei alte Häuser mit großem Hof gekauft werden. Die mittelalterlichen Mauern hatten da schon einen Umbau in der Renaissance und einen im Barock hinter sich, und der nächste stand bevor. 1923 setzte der Architekt Bohumír Kozák drei neue Stockwerke darauf und gab der Fassade einen Hauch Kubismus. Die Statue schuf Ladislav Kofránek, daneben findet man eine offene Bibel und ein Lamm. Am 1. Mai 1924 eröffnete die Evangelische Kirche der Böhmischen Brüder hier ihre Zentrale, und dort sitzt sie bis heute.
+
+In den dreißiger Jahren baute Kozák ein schlichtes funktionalistisches Gebäude mit großem Saal in den Hof. Von 1950 bis 1995 studierten im Haus künftige Pfarrer. Seit dem 1. November 1999 gehört der Saal dem Theater Kalich, das mit einem tschechischen Musical über Hamlet eröffnete. Kalich heißt Kelch, das Zeichen der Anhänger von Hus, und auch der Verlag der Kirche trägt seit 1921 diesen Namen.
+
+🎁 Bonus: 2007 brachte das Theater im Hof ein Musical über Jack the Ripper auf die Bühne. Die Büros der Kirche liegen im selben Haus. Prager Nachbarn haben sich schon an Schlimmeres gewöhnt.`,
+    },
+  },
+  {
+    name: 'Eurocentrum (Jungmannova Plaza)',
+    slug: 'eurocentrum-jungmannova',
+    localizedNames: { cz: 'Eurocentrum (Jungmannova Plaza)', zh: '欧洲中心（荣格曼大厦）', de: 'Eurocentrum (Jungmannova Plaza)' },
+    labels: ['commercial', 'contemporary'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.08183426276065, lng: 14.42263592349842 },
+    rarity: 'common',
+    xpReward: 10,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Eurocentrum',
+    description: {
+      en: `From the street it looks like one more old house in a row of old houses. Walk through, and you are standing in front of steel, glass and a waterfall. The building keeps its history at the front and does its work at the back, which is an arrangement many Prague houses would recognise.
+
+The office block behind the historic front was finished in April 2004 and is called Jungmannova Plaza. It has six floors above the ground and three below, and in the courtyard water runs down a set of steps that light up at night. That same spring, on 1 May, the Czech Republic joined the European Union, and the new house soon found a use. In November 2005 the government opened the Eurocentrum here, a place where anyone could walk in and ask what the Union was good for. A free telephone line answered those who preferred not to walk.
+
+The European Commission and the European Parliament had their Prague offices at the same address, so the whole place became known as the European House. There were exhibitions, debates, film evenings and a great many leaflets. In 2024 the two institutions moved a few streets away, to the Dunaj Palace on Národní. In August 2026 the government decided to close the network of Eurocentra, saying that such advice could be given online.
+
+🎁 Bonus: The house number is 24. That does not match the number of member states, which is 27 today. But the Union has exactly 24 official languages, and Czech is one of them. On a street named after a man who helped to save Czech, that will do nicely.`,
+      cz: `Z ulice vypadá jako další starý dům v řadě starých domů. Projděte dovnitř a stojíte před ocelí, sklem a vodopádem. Dům má historii vpředu a práci vzadu, což je uspořádání, které by poznal nejeden pražský dům.
+
+Kancelářská budova za historickým průčelím byla dokončena v dubnu 2004 a jmenuje se Jungmannova Plaza. Má šest pater nad zemí a tři pod ní a ve dvoře stéká voda po stupních, které v noci svítí. Téhož jara, 1. května, vstoupilo Česko do Evropské unie a nový dům brzy našel využití. V listopadu 2005 tu vláda otevřela Eurocentrum, místo, kam mohl kdokoli přijít a zeptat se, k čemu Unie vlastně je. Komu se nechtělo chodit, tomu odpovídala bezplatná telefonní linka.
+
+Na stejné adrese měly pražské kanceláře i Evropská komise a Evropský parlament, a tak se celému místu začalo říkat Evropský dům. Pořádaly se tu výstavy, debaty a filmové večery a rozdalo se tu nesmírné množství letáků. Roku 2024 se obě instituce přestěhovaly o pár ulic dál, do paláce Dunaj na Národní. V srpnu 2026 vláda rozhodla síť Eurocenter zrušit s tím, že takhle radit se dá i po internetu.
+
+🎁 Bonus: Dům má číslo 24. Počtu členských států Unie to neodpovídá, těch je dnes 27. Zato úředních jazyků má Unie přesně 24 a čeština je jedním z nich. V ulici pojmenované po muži, který češtinu zachraňoval, to docela stačí.`,
+      zh: `从街上看，它就是一排老房子里的又一栋老房子。穿进去，眼前却是钢、玻璃，还有一道瀑布。历史摆在前面，活儿在后面干，布拉格不少房子都懂这一套。
+
+老立面后头的这栋办公楼2004年4月完工，叫荣格曼大厦。地上六层，地下三层，院子里有水顺着台阶一级级流下来，夜里还会亮灯。同一个春天，5月1日，捷克加入了欧盟，新楼很快派上了用场。2005年11月，政府在这里开了欧洲中心，谁都可以走进来问一句：欧盟到底有什么用？懒得走路的人，还有一条免费电话可以打。
+
+欧盟委员会和欧洲议会的布拉格办事处也在这个地址，大家就把整个地方叫作“欧洲之家”。这里办过展览、辩论会和电影之夜，也发掉了数不清的宣传册。2024年，两家机构搬到了几条街外、国家大道上的多瑙宫。2026年8月，政府决定撤销全国的欧洲中心，理由是这类咨询在网上也能做。
+
+🎁 彩蛋：这栋楼是24号。欧盟成员国如今有27个，对不上。可欧盟的官方语言不多不少，正好24种，捷克语就是其中一种。这条街纪念的，正是当年抢救捷克语的那个人。这么一算，门牌号也算挂对了。`,
+      de: `Von der Straße aus ist es ein altes Haus in einer Reihe alter Häuser. Geht man hindurch, steht man vor Stahl, Glas und einem Wasserfall. Vorne die Geschichte, hinten die Arbeit: Diese Aufteilung käme vielen Prager Häusern bekannt vor.
+
+Das Bürogebäude hinter der historischen Fassade wurde im April 2004 fertig und heißt Jungmannova Plaza. Es hat sechs Stockwerke über der Erde und drei darunter, und im Hof läuft Wasser über Stufen hinab, die nachts leuchten. Im selben Frühjahr, am 1. Mai, trat Tschechien der Europäischen Union bei, und das neue Haus fand bald eine Aufgabe. Im November 2005 eröffnete die Regierung hier das Eurocentrum, einen Ort, an dem jeder hereinkommen und fragen konnte, wozu die Union eigentlich gut ist. Wer nicht laufen wollte, bekam die Antwort über eine kostenlose Telefonnummer.
+
+Unter derselben Adresse hatten auch die Europäische Kommission und das Europäische Parlament ihre Prager Büros, und so hieß das Ganze bald Europäisches Haus. Es gab Ausstellungen, Debatten, Filmabende und sehr viele Broschüren. 2024 zogen die beiden Institutionen ein paar Straßen weiter, ins Palais Dunaj an der Národní. Im August 2026 beschloss die Regierung, das Netz der Eurocentra zu schließen: Solche Auskünfte könne man auch online geben.
+
+🎁 Bonus: Das Haus hat die Nummer 24. Zur Zahl der Mitgliedstaaten passt das nicht, das sind heute 27. Aber Amtssprachen hat die Union genau 24, und Tschechisch ist eine davon. In einer Straße, die nach einem Retter des Tschechischen heißt, passt das bestens.`,
     },
   },
 ];

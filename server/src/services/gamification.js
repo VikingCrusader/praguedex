@@ -941,7 +941,7 @@ function CASTLE_PROGRESS({ checkedSlugs, quarterCount = {}, quarterTotal = {} })
 // Card pack achievements (2026-11-13, user's list). Hitting the Streets: the
 // packs that follow one street. Any 4 of them; a new street pack joins this
 // list (user's call), the target stays at 4.
-export const STREET_PACK_SLUGS = ["na-prikope", "narodni-trida", "evropska-trida", "plzenska-ulice", "ujezd", "mostecka", "vlasska", "nerudova", "jindrisska", "celetna", "parizska", "dlouha"];
+export const STREET_PACK_SLUGS = ["na-prikope", "narodni-trida", "evropska-trida", "plzenska-ulice", "ujezd", "mostecka", "vlasska", "nerudova", "jindrisska", "celetna", "parizska", "dlouha", "jungmannova"];
 const STREET_PACKS_NEED = 4;
 // La Dolce Vita (2026-11-18): both packs complete plus the embassy card.
 const LITTLE_ITALY_PACKS = ["florenc", "vlasska"];

@@ -47468,6 +47468,15 @@ export const historyEvents = [
     ],
     "relatedLandmarks": [
       {
+        "slug": "jungmannova",
+        "relation": {
+          "en": "He lived in this street from 1816 and finished the dictionary here; since 1878 it has carried his name",
+          "cz": "V téhle ulici bydlel od roku 1816 a dokončil tu slovník; od roku 1878 nese jeho jméno",
+          "zh": "荣格曼从1816年起住在这条街上，词典就是在这里编完的；1878年，街改用了他的名字",
+          "de": "In dieser Straße wohnte er ab 1816 und vollendete hier das Wörterbuch; seit 1878 trägt sie seinen Namen"
+        }
+      },
+      {
         "slug": "litomerice",
         "relation": {
           "en": "Jungmann taught at the grammar school here when he began collecting words",

@@ -414,6 +414,9 @@ export const SLUG_RARITY = {
   'palac-adria':                   'epic',  // 1925 rondocubist icon, Civic Forum HQ in basement 1989
   'batuv-palac':                   'epic',  // 1929 Bata glass palace, first CZ high-speed elevator
   'mottluv-dum':                   'rare',  // 1906 Art Nouveau house, vacant for years, restored 2019
+  'mozarteum-urbankuv-dum':        'superior', // 1913 Kotěra, concert hall, first home of D 34
+  'husuv-dum-divadlo-kalich':      'rare',  // 1924 Protestant headquarters, Kalich Theatre in the yard
+  'eurocentrum-jungmannova':       'common', // 2004 offices behind an old front, former European House
   'kvetinovy-dum':                 'common', // 2020s glass infill, aka The Flow Building, "Las Vegas" lighting
 
   // ── Na Příkopě / New Town batch (2026-07) ───────────────────────────────

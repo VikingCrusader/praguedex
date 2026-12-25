@@ -51292,10 +51292,10 @@ export const historyEvents = [
       "de": "15. Januar 1865"
     },
     "summary": {
-      "en": "[[link:after-the-mass-1848]]In the June uprising, the students' prisoner, Count Thun, was put up at a house nearby and fed by its mistress.[[/link]] Her name was Anna. The family had a brewery and a tavern on Bethlehem Square, and she was one of the richest women in Prague.\n\nHer younger son was wanted by the police too, and fled to America. He glued envelopes and cut stone, and later opened a bookshop in Milwaukee. Ten years later his mother obtained a pardon for him, and he came home with several crates of books.\n\nThe family name was Fingerhut, German for thimble. He turned it into Czech and called himself Vojta Náprstek. [[b]]A man named Thimble had come back to Prague to promote the sewing machine.[[/b]]\n\nIn 1862 he visited the World Exhibition in London and brought home a sewing machine, a washing machine and an icebox. He put them on show on Střelecký Island and did a sum in front of everyone: at her housework a woman wastes four hours a day, which makes eight years in fifty.\n\nOne man feared that machines would rob the home of its old charm. Náprstek replied that they would rob it of the drudgery as well. Another said that then men would have no need to marry. He answered:\n\n[[quote:0]]\n\nFifteen hundred people came to the fourth lecture, two thirds of them women. In February some three hundred ladies thanked him in the newspaper. The writer Karolina Světlá composed the letter:\n\n[[quote:1]]\n\nThere were often gatherings at Náprstek's house, but nearly all the guests were men. It was not proper for a woman to go into company alone. At Christmas 1864 he invited Světlá to a lecture the following month and asked her to bring her friends.\n\nOn 15 January 1865, forty-nine came. The mathematician Studnička spoke about astronomy, and afterwards they agreed to go on meeting. They called themselves the American Ladies' Club. \"American\" meant \"modern\". Later a real American did join: Charlotte Garrigue, the wife of the future president Masaryk.\n\nYoung ladies could not sit in one room with strange gentlemen, so men were kept out of the lectures. [[b]]It was his own house, and Náprstek too had to listen from the next room.[[/b]] He had a little window cut in the door, so high up that the voice came through but not one lady's hat could be seen. Other gentlemen who wanted to listen took turns beneath it.\n\nThere was one exception. The physiologist Purkyně, nearly eighty, simply walked in and said his grey hair allowed it. In January 1866 he gave a lecture himself, called \"Man, Woman and Animals\". One member wrote in her diary:\n\n[[quote:2]]\n\nHer name was Josefa and she worked in the family distillery. Náprstek wanted to marry her, but his mother was against it. [[b]]He could win over fifteen hundred listeners, but not his mother.[[/b]] They waited sixteen years and married in 1875, after she had died.\n\nThe women of the club put up [[link:the-woman-on-the-five-hundred-1862]]Božena Němcová's gravestone.[[/link]] One of them went to see the emperor in person, and from 1872 women could work at the post office. Another, Eliška Krásnohorská, opened the first grammar school for girls in 1890.\n\nThe club was closed down after 1948 and revived in 1996. It still meets in Náprstek's library.",
-      "cz": "[[link:after-the-mass-1848]]Za červnového povstání ubytovali studenti zajatého hraběte Thuna v jednom domě poblíž a paní domu ho živila.[[/link]] Jmenovala se Anna. Rodina měla na Betlémském náměstí pivovar a hostinec a ona patřila k nejbohatším ženám v Praze.\n\nJejího mladšího syna hledala policie také a on uprchl do Ameriky. Lepil obálky, tesal kámen a později si v Milwaukee otevřel knihkupectví. Po deseti letech mu matka vymohla milost a on se vrátil s několika bednami knih.\n\nRodina se jmenovala Fingerhut, německy náprstek. Syn si jméno přeložil a říkal si Vojta Náprstek. [[b]]Muž jménem Náprstek se vrátil do Prahy propagovat šicí stroj.[[/b]]\n\nV roce 1862 si prohlédl světovou výstavu v Londýně a přivezl šicí stroj, pračku a lednici. Vystavil je na Střeleckém ostrově a přede všemi počítal: při domácích pracích ztrácí žena zbytečně čtyři hodiny denně, za padesát let to dělá osm roků.\n\nJeden pán se bál, že stroje připraví domácnost o její staré kouzlo. Náprstek odpověděl, že ji připraví i o dřinu. Jiný namítl, že se pak muži nebudou muset ženit. Dostal odpověď:\n\n[[quote:0]]\n\nNa čtvrtou přednášku přišlo patnáct set lidí, dvě třetiny z nich byly ženy. V únoru mu asi tři sta dam poděkovalo v novinách. Dopis napsala spisovatelka Karolina Světlá:\n\n[[quote:1]]\n\nU Náprstků se často scházela společnost, ale skoro samí muži. Aby žena chodila do společnosti sama, se neslušelo. O Vánocích 1864 pozval Světlou na přednášku, která se měla konat příští měsíc, a požádal ji, ať přivede přítelkyně.\n\n15. ledna 1865 jich přišlo čtyřicet devět. Matematik Studnička mluvil o astronomii a ony se pak dohodly, že se budou scházet dál. Nazvaly se Americký klub dam. „Americký“ znamenalo „moderní“. Později přibyla i skutečná Američanka: Charlotta Garrigue, manželka budoucího prezidenta Masaryka.\n\nMladé dámy nemohly sedět v jedné místnosti s cizími pány, a tak muži na přednášky nesměli. [[b]]Byl to jeho vlastní dům, a přesto musel i Náprstek poslouchat z vedlejšího pokoje.[[/b]] Dal do dveří vyříznout okénko tak vysoko, že hlas bylo slyšet, ale nebylo vidět ani klobouk. Ostatní pánové, kteří chtěli poslouchat, se pod ním střídali.\n\nVýjimka byla jedna. Fyziolog Purkyně, bezmála osmdesátiletý, prostě vešel a řekl, že mu to dovolují jeho šediny. V lednu 1866 sám přednášel, na téma „Muž, žena a zvířata“. Jedna z členek si zapsala do deníku:\n\n[[quote:2]]\n\nJmenovala se Josefa a pracovala v rodinné vinopalně. Náprstek si ji chtěl vzít, ale matka byla proti. [[b]]Patnáct set posluchačů přesvědčil, matku ne.[[/b]] Čekali šestnáct let a vzali se roku 1875, až po její smrti.\n\nDámy z klubu postavily [[link:the-woman-on-the-five-hundred-1862]]náhrobek Boženě Němcové.[[/link]] Jedna z nich si došla k samotnému císaři a od roku 1872 směly ženy pracovat na poště. Jiná, Eliška Krásnohorská, otevřela roku 1890 první dívčí gymnázium.\n\nPo roce 1948 klub zrušili, roku 1996 byl obnoven. Dodnes se schází v Náprstkově knihovně.",
-      "zh": "[[link:after-the-mass-1848]]六月起义时，学生把抓来的图恩伯爵送到附近一户人家，由女主人照看吃住。[[/link]]女主人叫安娜，家里在伯利恒广场酿啤酒、开酒馆，她是布拉格最有钱的女人之一。\n\n她的小儿子也遭到通缉，逃去了美国。他糊过信封，凿过石头，后来在密尔沃基开了一家书店。十年后，母亲替他求来赦免，他带着几箱书回了家。\n\n他家姓芬格胡特，在德语里是“顶针”。他把姓译成捷克语，叫沃伊塔·纳普尔斯泰克。[[b]]一个姓顶针的人，回到布拉格推广缝纫机。[[/b]]\n\n1862年，他去伦敦看世界博览会，带回了缝纫机、洗衣机和冰柜。他把它们摆在射手岛上，当众算了一笔账：女人做家务，每天白费四个小时，五十年就是八年。\n\n有位先生担心，用了机器，家里就没有从前的味道了。他说，苦活也就没有了。又有人说，那男人就用不着结婚了。他回答：\n\n[[quote:0]]\n\n第四场讲座来了一千五百人，三分之二是女人。2月，约三百位女士在报上向他道谢。信是作家卡罗利娜·斯韦特拉写的：\n\n[[quote:1]]\n\n纳普尔斯泰克家里常有聚会，来的却几乎都是男人。那时候，女人独自出门应酬不成体统。1864年圣诞节，他请斯韦特拉下个月来听讲座，把女朋友们也带来。\n\n1865年1月15日，来了四十九位。数学家斯图德尼奇卡讲了天文学，听完以后，她们约好继续聚会，取名“美国女士俱乐部”。“美国”的意思是“现代”。后来倒真来了一位美国人：夏洛特·加里格，未来总统马萨里克的妻子。\n\n年轻小姐不能和陌生先生同坐一室，所以讲座不许男士进场。[[b]]这是纳普尔斯泰克自己的家，他也得去隔壁听。[[/b]]他在门上开了一扇小窗，位置很高，声音传得过来，女士的帽子却一顶也看不见。别的先生想听，就在窗下轮流站着。\n\n只有一个例外。快八十岁的生理学家浦肯野照样走进来，说是他的白头发准许的。1866年1月，他自己也讲了一课，题目叫《男人、女人和动物》。一位会员在日记里写道：\n\n[[quote:2]]\n\n她叫约瑟法，在纳普尔斯泰克家的酒坊里干活。纳普尔斯泰克想娶她，母亲不同意。[[b]]他说服得了一千五百个听众，说服不了母亲。[[/b]]两人等了十六年，母亲去世以后，才在1875年结了婚。\n\n俱乐部的女士们[[link:the-woman-on-the-five-hundred-1862]]为聂姆佐娃立了墓碑。[[/link]]有一位会员当面去求皇帝，从1872年起，女人可以在邮局工作了。另一位会员克拉斯诺霍尔斯卡，1890年开办了第一所女子中学。\n\n1948年以后，俱乐部被取缔，1996年又恢复了。今天，她们还在纳普尔斯泰克的图书室里聚会。",
-      "de": "[[link:after-the-mass-1848]]Beim Juniaufstand brachten die Studenten den gefangenen Grafen Thun in einem Haus in der Nähe unter, wo ihn die Hausherrin verköstigte.[[/link]] Sie hieß Anna. Die Familie hatte am Bethlehemsplatz eine Brauerei und ein Wirtshaus, und sie war eine der reichsten Frauen Prags.\n\nAuch ihr jüngerer Sohn wurde gesucht und floh nach Amerika. Er klebte Umschläge, behaute Steine und eröffnete später in Milwaukee eine Buchhandlung. Nach zehn Jahren erwirkte die Mutter seine Begnadigung, und er kam mit mehreren Kisten Büchern nach Hause.\n\nDie Familie hieß Fingerhut. Der Sohn übersetzte den Namen ins Tschechische und nannte sich Vojta Náprstek. [[b]]Ein Mann namens Fingerhut kehrte nach Prag zurück, um für die Nähmaschine zu werben.[[/b]]\n\n1862 besuchte er die Weltausstellung in London und brachte eine Nähmaschine, eine Waschmaschine und einen Eisschrank mit. Er stellte sie auf der Schützeninsel aus und rechnete vor allen Leuten vor: Bei der Hausarbeit verliert eine Frau unnötig vier Stunden am Tag, das macht in fünfzig Jahren acht Jahre.\n\nEin Herr fürchtete, die Maschinen könnten dem Haushalt seinen alten Zauber nehmen. Náprstek erwiderte, sie nähmen ihm auch die Plackerei. Ein anderer meinte, dann brauchten die Männer ja nicht mehr zu heiraten. Die Antwort:\n\n[[quote:0]]\n\nZum vierten Vortrag kamen fünfzehnhundert Menschen, zwei Drittel davon Frauen. Im Februar dankten ihm etwa dreihundert Damen in der Zeitung. Den Brief schrieb die Schriftstellerin Karolina Světlá:\n\n[[quote:1]]\n\nBei Náprstek traf sich oft Gesellschaft, aber fast nur Männer. Dass eine Frau allein in Gesellschaft ging, schickte sich nicht. Zu Weihnachten 1864 lud er Světlá für den nächsten Monat zu einem Vortrag ein und bat sie, ihre Freundinnen mitzubringen.\n\nAm 15. Januar 1865 kamen neunundvierzig. Der Mathematiker Studnička sprach über Astronomie, und danach beschlossen sie, sich weiter zu treffen. Sie nannten sich Amerikanischer Damenklub. „Amerikanisch“ hieß „modern“. Später kam auch eine echte Amerikanerin dazu: Charlotte Garrigue, die Frau des künftigen Präsidenten Masaryk.\n\nJunge Damen konnten nicht mit fremden Herren in einem Raum sitzen, also durften Männer nicht zu den Vorträgen. [[b]]Es war sein eigenes Haus, und doch musste auch Náprstek vom Nebenzimmer aus zuhören.[[/b]] Er ließ ein Fensterchen in die Tür schneiden, so hoch oben, dass man die Stimme hörte, aber keinen einzigen Damenhut sah. Andere Herren, die zuhören wollten, wechselten sich darunter ab.\n\nEine Ausnahme gab es. Der fast achtzigjährige Physiologe Purkyně ging einfach hinein und sagte, sein graues Haar erlaube es ihm. Im Januar 1866 hielt er selbst einen Vortrag mit dem Titel „Mann, Frau und Tiere“. Ein Klubmitglied schrieb in sein Tagebuch:\n\n[[quote:2]]\n\nSie hieß Josefa und arbeitete in der Brennerei der Familie. Náprstek wollte sie heiraten, aber die Mutter war dagegen. [[b]]Fünfzehnhundert Zuhörer konnte er überzeugen, die Mutter nicht.[[/b]] Die beiden warteten sechzehn Jahre und heirateten 1875, nach dem Tod der Mutter.\n\nDie Damen des Klubs ließen [[link:the-woman-on-the-five-hundred-1862]]den Grabstein für Božena Němcová errichten.[[/link]] Eine von ihnen ging zum Kaiser persönlich, und ab 1872 durften Frauen bei der Post arbeiten. Eine andere, Eliška Krásnohorská, eröffnete 1890 das erste Mädchengymnasium.\n\nNach 1948 wurde der Klub aufgelöst, 1996 lebte er wieder auf. Bis heute trifft er sich in Náprsteks Bibliothek."
+      "en": "[[link:after-the-mass-1848]]In the June uprising, the students' prisoner, Count Thun, was put up at a house nearby and fed by its mistress.[[/link]] Her name was Anna. The family had a brewery and a tavern on Bethlehem Square, and she was one of the richest women in Prague.\n\nHer younger son was wanted by the police too, and fled to America. He glued envelopes and cut stone, and later opened a bookshop in Milwaukee. Ten years later his mother obtained a pardon for him, and he came home with several crates of books.\n\nThe family name was Fingerhut, German for thimble. He turned it into Czech and called himself Vojta Náprstek. [[b]]A man named Thimble had come back to Prague to promote the sewing machine.[[/b]]\n\nIn 1862 he visited the World Exhibition in London and brought home a sewing machine, a washing machine and an icebox. He put them on show on Střelecký Island and did a sum in front of everyone: at her housework a woman wastes four hours a day, which makes eight years in fifty.\n\nOne man feared that machines would rob the home of its old charm. Náprstek replied that they would rob it of the drudgery as well. Another said that then men would have no need to marry. He answered:\n\n[[quote:0]]\n\nFifteen hundred people came to the fourth lecture, two thirds of them women. In February some three hundred ladies thanked him in the newspaper. The writer Karolina Světlá composed the letter:\n\n[[quote:1]]\n\nThere were often gatherings at Náprstek's house, but nearly all the guests were men. It was not proper for a woman to go into company alone. At Christmas 1864 he invited Světlá to a lecture the following month and asked her to bring her friends.\n\nOn 15 January 1865, forty-nine came. The mathematician Studnička spoke about astronomy, and afterwards they agreed to go on meeting. They called themselves the American Ladies' Club. \"American\" meant \"modern\". Later a real American did join: Charlotte Garrigue. Her husband was called Tomáš Masaryk. Remember the name.\n\nYoung ladies could not sit in one room with strange gentlemen, so men were kept out of the lectures. [[b]]It was his own house, and Náprstek too had to listen from the next room.[[/b]] He had a little window cut in the door, so high up that the voice came through but not one lady's hat could be seen. Other gentlemen who wanted to listen took turns beneath it.\n\nThere was one exception. The physiologist Purkyně, nearly eighty, simply walked in and said his grey hair allowed it. In January 1866 he gave a lecture himself, called \"Man, Woman and Animals\". One member wrote in her diary:\n\n[[quote:2]]\n\nHer name was Josefa and she worked in the family distillery. Náprstek wanted to marry her, but his mother was against it. [[b]]He could win over fifteen hundred listeners, but not his mother.[[/b]] They waited sixteen years and married in 1875, after she had died.\n\nThe women of the club put up [[link:the-woman-on-the-five-hundred-1862]]Božena Němcová's gravestone.[[/link]] One of them went to see the emperor in person, and from 1872 women could work at the post office. Another, Eliška Krásnohorská, opened the first grammar school for girls in 1890.\n\nThe club was closed down after 1948 and revived in 1996. It still meets in Náprstek's library.",
+      "cz": "[[link:after-the-mass-1848]]Za červnového povstání ubytovali studenti zajatého hraběte Thuna v jednom domě poblíž a paní domu ho živila.[[/link]] Jmenovala se Anna. Rodina měla na Betlémském náměstí pivovar a hostinec a ona patřila k nejbohatším ženám v Praze.\n\nJejího mladšího syna hledala policie také a on uprchl do Ameriky. Lepil obálky, tesal kámen a později si v Milwaukee otevřel knihkupectví. Po deseti letech mu matka vymohla milost a on se vrátil s několika bednami knih.\n\nRodina se jmenovala Fingerhut, německy náprstek. Syn si jméno přeložil a říkal si Vojta Náprstek. [[b]]Muž jménem Náprstek se vrátil do Prahy propagovat šicí stroj.[[/b]]\n\nV roce 1862 si prohlédl světovou výstavu v Londýně a přivezl šicí stroj, pračku a lednici. Vystavil je na Střeleckém ostrově a přede všemi počítal: při domácích pracích ztrácí žena zbytečně čtyři hodiny denně, za padesát let to dělá osm roků.\n\nJeden pán se bál, že stroje připraví domácnost o její staré kouzlo. Náprstek odpověděl, že ji připraví i o dřinu. Jiný namítl, že se pak muži nebudou muset ženit. Dostal odpověď:\n\n[[quote:0]]\n\nNa čtvrtou přednášku přišlo patnáct set lidí, dvě třetiny z nich byly ženy. V únoru mu asi tři sta dam poděkovalo v novinách. Dopis napsala spisovatelka Karolina Světlá:\n\n[[quote:1]]\n\nU Náprstků se často scházela společnost, ale skoro samí muži. Aby žena chodila do společnosti sama, se neslušelo. O Vánocích 1864 pozval Světlou na přednášku, která se měla konat příští měsíc, a požádal ji, ať přivede přítelkyně.\n\n15. ledna 1865 jich přišlo čtyřicet devět. Matematik Studnička mluvil o astronomii a ony se pak dohodly, že se budou scházet dál. Nazvaly se Americký klub dam. „Americký“ znamenalo „moderní“. Později přibyla i skutečná Američanka: Charlotta Garrigue. Její manžel se jmenoval Tomáš Masaryk. To jméno si zapamatujte.\n\nMladé dámy nemohly sedět v jedné místnosti s cizími pány, a tak muži na přednášky nesměli. [[b]]Byl to jeho vlastní dům, a přesto musel i Náprstek poslouchat z vedlejšího pokoje.[[/b]] Dal do dveří vyříznout okénko tak vysoko, že hlas bylo slyšet, ale nebylo vidět ani klobouk. Ostatní pánové, kteří chtěli poslouchat, se pod ním střídali.\n\nVýjimka byla jedna. Fyziolog Purkyně, bezmála osmdesátiletý, prostě vešel a řekl, že mu to dovolují jeho šediny. V lednu 1866 sám přednášel, na téma „Muž, žena a zvířata“. Jedna z členek si zapsala do deníku:\n\n[[quote:2]]\n\nJmenovala se Josefa a pracovala v rodinné vinopalně. Náprstek si ji chtěl vzít, ale matka byla proti. [[b]]Patnáct set posluchačů přesvědčil, matku ne.[[/b]] Čekali šestnáct let a vzali se roku 1875, až po její smrti.\n\nDámy z klubu postavily [[link:the-woman-on-the-five-hundred-1862]]náhrobek Boženě Němcové.[[/link]] Jedna z nich si došla k samotnému císaři a od roku 1872 směly ženy pracovat na poště. Jiná, Eliška Krásnohorská, otevřela roku 1890 první dívčí gymnázium.\n\nPo roce 1948 klub zrušili, roku 1996 byl obnoven. Dodnes se schází v Náprstkově knihovně.",
+      "zh": "[[link:after-the-mass-1848]]六月起义时，学生把抓来的图恩伯爵送到附近一户人家，由女主人照看吃住。[[/link]]女主人叫安娜，家里在伯利恒广场酿啤酒、开酒馆，她是布拉格最有钱的女人之一。\n\n她的小儿子也遭到通缉，逃去了美国。他糊过信封，凿过石头，后来在密尔沃基开了一家书店。十年后，母亲替他求来赦免，他带着几箱书回了家。\n\n他家姓芬格胡特，在德语里是“顶针”。他把姓译成捷克语，叫沃伊塔·纳普尔斯泰克。[[b]]一个姓顶针的人，回到布拉格推广缝纫机。[[/b]]\n\n1862年，他去伦敦看世界博览会，带回了缝纫机、洗衣机和冰柜。他把它们摆在射手岛上，当众算了一笔账：女人做家务，每天白费四个小时，五十年就是八年。\n\n有位先生担心，用了机器，家里就没有从前的味道了。他说，苦活也就没有了。又有人说，那男人就用不着结婚了。他回答：\n\n[[quote:0]]\n\n第四场讲座来了一千五百人，三分之二是女人。2月，约三百位女士在报上向他道谢。信是作家卡罗利娜·斯韦特拉写的：\n\n[[quote:1]]\n\n纳普尔斯泰克家里常有聚会，来的却几乎都是男人。那时候，女人独自出门应酬不成体统。1864年圣诞节，他请斯韦特拉下个月来听讲座，把女朋友们也带来。\n\n1865年1月15日，来了四十九位。数学家斯图德尼奇卡讲了天文学，听完以后，她们约好继续聚会，取名“美国女士俱乐部”。“美国”的意思是“现代”。后来倒真来了一位美国人：夏洛特·加里格。她的丈夫叫托马斯·马萨里克，这个名字先记住。\n\n年轻小姐不能和陌生先生同坐一室，所以讲座不许男士进场。[[b]]这是纳普尔斯泰克自己的家，他也得去隔壁听。[[/b]]他在门上开了一扇小窗，位置很高，声音传得过来，女士的帽子却一顶也看不见。别的先生想听，就在窗下轮流站着。\n\n只有一个例外。快八十岁的生理学家浦肯野照样走进来，说是他的白头发准许的。1866年1月，他自己也讲了一课，题目叫《男人、女人和动物》。一位会员在日记里写道：\n\n[[quote:2]]\n\n她叫约瑟法，在纳普尔斯泰克家的酒坊里干活。纳普尔斯泰克想娶她，母亲不同意。[[b]]他说服得了一千五百个听众，说服不了母亲。[[/b]]两人等了十六年，母亲去世以后，才在1875年结了婚。\n\n俱乐部的女士们[[link:the-woman-on-the-five-hundred-1862]]为聂姆佐娃立了墓碑。[[/link]]有一位会员当面去求皇帝，从1872年起，女人可以在邮局工作了。另一位会员克拉斯诺霍尔斯卡，1890年开办了第一所女子中学。\n\n1948年以后，俱乐部被取缔，1996年又恢复了。今天，她们还在纳普尔斯泰克的图书室里聚会。",
+      "de": "[[link:after-the-mass-1848]]Beim Juniaufstand brachten die Studenten den gefangenen Grafen Thun in einem Haus in der Nähe unter, wo ihn die Hausherrin verköstigte.[[/link]] Sie hieß Anna. Die Familie hatte am Bethlehemsplatz eine Brauerei und ein Wirtshaus, und sie war eine der reichsten Frauen Prags.\n\nAuch ihr jüngerer Sohn wurde gesucht und floh nach Amerika. Er klebte Umschläge, behaute Steine und eröffnete später in Milwaukee eine Buchhandlung. Nach zehn Jahren erwirkte die Mutter seine Begnadigung, und er kam mit mehreren Kisten Büchern nach Hause.\n\nDie Familie hieß Fingerhut. Der Sohn übersetzte den Namen ins Tschechische und nannte sich Vojta Náprstek. [[b]]Ein Mann namens Fingerhut kehrte nach Prag zurück, um für die Nähmaschine zu werben.[[/b]]\n\n1862 besuchte er die Weltausstellung in London und brachte eine Nähmaschine, eine Waschmaschine und einen Eisschrank mit. Er stellte sie auf der Schützeninsel aus und rechnete vor allen Leuten vor: Bei der Hausarbeit verliert eine Frau unnötig vier Stunden am Tag, das macht in fünfzig Jahren acht Jahre.\n\nEin Herr fürchtete, die Maschinen könnten dem Haushalt seinen alten Zauber nehmen. Náprstek erwiderte, sie nähmen ihm auch die Plackerei. Ein anderer meinte, dann brauchten die Männer ja nicht mehr zu heiraten. Die Antwort:\n\n[[quote:0]]\n\nZum vierten Vortrag kamen fünfzehnhundert Menschen, zwei Drittel davon Frauen. Im Februar dankten ihm etwa dreihundert Damen in der Zeitung. Den Brief schrieb die Schriftstellerin Karolina Světlá:\n\n[[quote:1]]\n\nBei Náprstek traf sich oft Gesellschaft, aber fast nur Männer. Dass eine Frau allein in Gesellschaft ging, schickte sich nicht. Zu Weihnachten 1864 lud er Světlá für den nächsten Monat zu einem Vortrag ein und bat sie, ihre Freundinnen mitzubringen.\n\nAm 15. Januar 1865 kamen neunundvierzig. Der Mathematiker Studnička sprach über Astronomie, und danach beschlossen sie, sich weiter zu treffen. Sie nannten sich Amerikanischer Damenklub. „Amerikanisch“ hieß „modern“. Später kam auch eine echte Amerikanerin dazu: Charlotte Garrigue. Ihr Mann hieß Tomáš Masaryk. Den Namen sollte man sich merken.\n\nJunge Damen konnten nicht mit fremden Herren in einem Raum sitzen, also durften Männer nicht zu den Vorträgen. [[b]]Es war sein eigenes Haus, und doch musste auch Náprstek vom Nebenzimmer aus zuhören.[[/b]] Er ließ ein Fensterchen in die Tür schneiden, so hoch oben, dass man die Stimme hörte, aber keinen einzigen Damenhut sah. Andere Herren, die zuhören wollten, wechselten sich darunter ab.\n\nEine Ausnahme gab es. Der fast achtzigjährige Physiologe Purkyně ging einfach hinein und sagte, sein graues Haar erlaube es ihm. Im Januar 1866 hielt er selbst einen Vortrag mit dem Titel „Mann, Frau und Tiere“. Ein Klubmitglied schrieb in sein Tagebuch:\n\n[[quote:2]]\n\nSie hieß Josefa und arbeitete in der Brennerei der Familie. Náprstek wollte sie heiraten, aber die Mutter war dagegen. [[b]]Fünfzehnhundert Zuhörer konnte er überzeugen, die Mutter nicht.[[/b]] Die beiden warteten sechzehn Jahre und heirateten 1875, nach dem Tod der Mutter.\n\nDie Damen des Klubs ließen [[link:the-woman-on-the-five-hundred-1862]]den Grabstein für Božena Němcová errichten.[[/link]] Eine von ihnen ging zum Kaiser persönlich, und ab 1872 durften Frauen bei der Post arbeiten. Eine andere, Eliška Krásnohorská, eröffnete 1890 das erste Mädchengymnasium.\n\nNach 1948 wurde der Klub aufgelöst, 1996 lebte er wieder auf. Bis heute trifft er sich in Náprsteks Bibliothek."
     }
   },
   // Sources: Czech Radio, Toulky 824 (six Czech letters of about a hundred, painted in the town hall, Böhm's objections, Mánes absent on 18 August; told freely, so nothing is quoted from its dialogue); Staletá Praha 1997 (clock started 31 Dec 1865, plate mounted 18 Aug 1866, delayed by illness); Czech Radio 2023 (commission of February 1865, copies of 1882, 1948, 2018); J. Herain in Vzpomínky na paměť třicetileté činnosti Umělecké besedy, 1893, Wikisource (flight and arrest at Ronšperk, today Poběžovice, the prophecy; he misdates the war to 1865); Art & Antiques 9/2021 (Neruda); cs.wikipedia (H. Volavková on the candle legend and Aleš's drawing in Šotek, 1880); Theatrum historiae 31, 2022 (Prussians in Prague until 18 September).
@@ -52831,6 +52831,2169 @@ export const historyEvents = [
       "cz": "[[link:the-manchester-of-bohemia-1870]]Ringhofferovy vagony[[/link]] se bránou sotva protáhly. Rok poté, co se stal starostou Smíchova, ji nahradila širší. S jednou bránou to šlo snadno. Jenže celou Prahu pořád svíraly hradby.\n\nV červenci 1866 [[link:the-prussians-are-back-1866]]tu byli Prusové zase[[/link]]. Hradby byly černé lidmi, kteří je nepřišli bránit, ale dívat se. [[b]]Nepřítele hradby nezastavily. Překážely jen vlastním lidem.[[/b]]\n\nPo válce přijel císař město utěšit. 30. října rozhodl, že Praha už není pevnost a hradby se smějí zbourat. O dva dny později to purkmistrovi oznámil telegram. Praha měla radost.\n\nPřísně vzato to byla už druhá výslužba. Královna Marie Terezie hradby propustila [[link:not-an-inch-1763]]v roce 1749[[/link]] a na valech a v příkopech se pro bource morušového vysázelo přes 25 000 morušovníků. Za pár let přišla další válka a hradby musely zpátky do služby.\n\nPražané je za hradby dávno nepovažovali. Od roku 1827 vedla po východním úseku promenáda s pískovými cestičkami, topoly a květinami, později přibyly dvě kavárny. V roce 1869 tam vyrostlo i dřevěné divadlo a hrálo Offenbachovy operety. [[b]]Tak pohodových pevností asi mnoho nebylo.[[/b]]\n\nSvá pravidla ale hradby pořád braly vážně. Brány se na noc zavíraly, a kdo se opozdil v divadle nebo v hospodě, musel strážné nějak přemluvit. Do vzdálenosti 600 metrů se venku nesmělo bez souhlasu armády nic postavit, a kdyby přišla válka, musel majitel dům na vlastní náklady strhnout.\n\nV prosinci 1871 se otevřelo nádraží Františka Josefa, dnešní hlavní nádraží. Stálo za hradbami. Kdo chtěl do Vídně, musel nejdřív odejít z Prahy Koňskou branou na horním konci Václavského náměstí.\n\nProč to trvalo tak dlouho? Kvůli ceně. Zpočátku se mluvilo o tom, že Praha dostane hradby darem. Armáda je pak zadarmo dát nechtěla a řekla si o několikanásobek obvyklé ceny pozemků. Smlouvalo se sedm let. A byla tu ještě jedna podmínka: [[b]]kdyby zase přišla válka, musí město postavit nové.[[/b]]\n\n20. července 1874 ve čtyři hodiny ráno se dělníci pustili do práce, poblíž dnešního Muzea hlavního města Prahy. Většinou bourali ručně, někde pomohl dynamit. Na podzim si město půjčilo pět milionů zlatých. Starý voják se dá před odchodem vyfotografovat, a tak si Praha na portréty svých bran najala fotografa Karla Ptáka. [[b]]Než postavil přístroj, hradby po stranách se už rozebíraly.[[/b]]\n\nPak zmizela Koňská brána, kavárny i divadlo. Dnes tam stojí Národní muzeum a před nádražím vznikl park. Většina ostatních pozemků se prodala na stavbu domů, protože dluh se musel splatit. [[b]]Vídeň zbourala hradby a má velkolepou okružní třídu. Praha má činžáky.[[/b]]\n\nVinohrady a Žižkov, kdysi za branami, s městem srostly. Na Vyšehradě a na druhém břehu hradby nikomu nepřekážely a velká část jich stojí dodnes. Lidé tam chodí na procházku, jako vždycky.\n\nV roce 1890 připomněla spisovatelka Teréza Nováková čtenářům, jaká Praha bývala:\n\n[[quote:0]]\n\n[[b]]Když zmizely brány, neměl už to ticho kdo zavřít uvnitř.[[/b]]",
       "zh": "[[link:the-manchester-of-bohemia-1870]]林格霍费尔的车厢[[/link]]差点挤不过城门。他当上市长的第二年，那道门就换成了宽的。换一道门容易，可布拉格还被整整一圈城墙箍着。\n\n1866年7月，[[link:the-prussians-are-back-1866]]普鲁士人又来了[[/link]]。城墙上黑压压地站满了人，不是来守城的，是来看热闹的。[[b]]这圈墙拦不住敌人，只会挡自己人的路。[[/b]]\n\n仗打完了，皇帝来布拉格慰问。10月30日，他决定：布拉格不再是要塞，城墙可以拆了。两天后，市长收到电报，全城都很高兴。\n\n严格说，这是城墙第二次退役。[[link:not-an-inch-1763]]1749年[[/link]]，玛丽亚·特蕾莎女王就让它退过一次，还在墙头和壕沟里种了两万五千多棵桑树，准备养蚕。没过几年又打仗，只好把它叫了回来。\n\n布拉格人早就不把它当城墙了。从1827年起，东边那段墙顶成了散步的地方，铺了沙子小路，种了白杨和花，后来还开了两家咖啡馆。1869年，上面又搭起一座木头剧场，演奥芬巴赫的轻歌剧。[[b]]这么悠闲的要塞，恐怕不多见。[[/b]]\n\n可它管起人来还是很认真。城门夜里要关，看戏、喝酒回来晚了，就得跟守门的人求情。墙外六百米以内，军队不点头，什么房子也不能盖；真打起仗来，房主还得自己花钱拆掉。\n\n1871年12月，弗朗茨·约瑟夫车站通车，就是今天的主火车站。它在城墙外面。想坐火车去维也纳，得先从瓦茨拉夫广场顶上的马门走出布拉格。\n\n为什么拖了这么久？因为价钱。起初说的是把城墙送给布拉格，后来军队不肯白送，开价是普通地价的好几倍。双方谈了七年。而且还有一个条件：[[b]]万一再打仗，市里得重新修一圈。[[/b]]\n\n1874年7月20日凌晨四点，工人们在今天的城市博物馆附近动手了。大多靠手工，有的地方用了炸药。那年秋天，市里借了五百万古尔登。老兵退役，总要照张相，市里就请摄影师卡雷尔·普塔克给城门拍照。[[b]]等他架好相机，城门两边的墙已经在拆了。[[/b]]\n\n接着，马门没了，咖啡馆没了，剧场也没了。那里后来盖起了国家博物馆，火车站前面修了公园。剩下的地皮大多卖给人盖房子，因为债总得还。[[b]]维也纳拆了城墙，有了一条气派的环城大道；布拉格拆了城墙，有了一排排公寓楼。[[/b]]\n\n原来在墙外的维诺赫拉迪和日什科夫，跟城里连成了一片。维谢赫拉德和河对岸的城墙没碍着谁，很多到今天还在。人们照样去那里散步。\n\n1890年，作家特蕾莎·诺瓦科娃告诉读者，从前的布拉格是什么样子：\n\n[[quote:0]]\n\n[[b]]城门没了，那份安静也就关不住了。[[/b]]",
       "de": "[[link:the-manchester-of-bohemia-1870]]Ringhoffers Waggons[[/link]] passten kaum durch das Tor. Ein Jahr nachdem er Bürgermeister von Smíchov geworden war, wurde es durch ein breiteres ersetzt. Mit einem Tor ging das leicht. Aber ganz Prag steckte noch immer in seinen Mauern.\n\nIm Juli 1866 [[link:the-prussians-are-back-1866]]waren die Preußen wieder da[[/link]]. Die Mauern waren schwarz von Menschen, die nicht zum Verteidigen gekommen waren, sondern zum Schauen. [[b]]Den Feind hielten die Mauern nicht auf. Sie standen nur den eigenen Leuten im Weg.[[/b]]\n\nNach dem Krieg kam der Kaiser, um die Stadt zu trösten. Am 30. Oktober entschied er, dass Prag keine Festung mehr sei und die Mauern fallen dürften. Zwei Tage später erfuhr es der Bürgermeister per Telegramm. Prag freute sich.\n\nGenau genommen war es schon der zweite Abschied. Königin Maria Theresia hatte die Mauern [[link:not-an-inch-1763]]1749[[/link]] entlassen, und auf den Wällen und in den Gräben pflanzte man über 25 000 Maulbeerbäume für Seidenraupen. Wenige Jahre später kam der nächste Krieg, und die Mauern mussten zurück in den Dienst.\n\nDie Prager sahen in ihnen längst keine Mauern mehr. Seit 1827 war der östliche Abschnitt oben eine Promenade mit Sandwegen, Pappeln und Blumen, später kamen zwei Cafés dazu. 1869 entstand dort auch ein hölzernes Theater und spielte Operetten von Offenbach. [[b]]So entspannte Festungen gab es wohl nicht viele.[[/b]]\n\nIhre Regeln nahmen die Mauern aber noch immer ernst. Nachts wurden die Tore geschlossen, und wer spät aus dem Theater oder dem Wirtshaus kam, musste die Wachen irgendwie überreden. Bis 600 Meter vor den Mauern durfte ohne Zustimmung der Armee nichts gebaut werden, und im Kriegsfall musste der Besitzer sein Haus auf eigene Kosten abreißen.\n\nIm Dezember 1871 wurde der Franz-Josefs-Bahnhof eröffnet, der heutige Hauptbahnhof. Er lag vor den Mauern. Wer nach Wien wollte, musste Prag zuerst durch das Rosstor am oberen Ende des Wenzelsplatzes verlassen.\n\nWarum dauerte es so lange? Wegen des Preises. Anfangs hieß es, Prag bekomme die Mauern geschenkt. Dann wollte die Armee sie nicht umsonst hergeben und verlangte ein Mehrfaches des üblichen Bodenpreises. Sieben Jahre wurde gefeilscht. Und es gab noch eine Bedingung: [[b]]Käme wieder ein Krieg, müsste die Stadt neue bauen.[[/b]]\n\nAm 20. Juli 1874 um vier Uhr morgens fingen die Arbeiter an, in der Nähe des heutigen Museums der Hauptstadt Prag. Das meiste geschah von Hand, manches mit Dynamit. Im Herbst lieh sich die Stadt fünf Millionen Gulden. Ein alter Soldat lässt sich vor dem Abschied fotografieren, also beauftragte Prag den Fotografen Karel Pták mit Porträts seiner Tore. [[b]]Als er seine Kamera aufbaute, wurden die Mauern links und rechts schon abgetragen.[[/b]]\n\nDann verschwanden das Rosstor, die Cafés und das Theater. Heute steht dort das Nationalmuseum, und vor dem Bahnhof entstand ein Park. Das meiste andere wurde als Bauland verkauft, denn die Schulden mussten bezahlt werden. [[b]]Wien riss seine Mauern ab und bekam eine prächtige Ringstraße. Prag bekam Mietshäuser.[[/b]]\n\nVinohrady und Žižkov, einst draußen vor den Toren, wuchsen mit der Stadt zusammen. Auf dem Vyšehrad und am anderen Ufer standen die Mauern niemandem im Weg, und vieles davon steht bis heute. Man geht dort spazieren, wie eh und je.\n\n1890 erzählte die Schriftstellerin Teréza Nováková ihren Lesern, wie Prag einmal gewesen war:\n\n[[quote:0]]\n\n[[b]]Als die Tore weg waren, ließ sich auch die Stille nicht mehr einschließen.[[/b]]"
+    }
+  },
+  // Sources: karolinasvetla.cz, stop Skalákovna, texts by the Podještědské muzeum (two goldsmiths, 150 and 500 gulden, the copy the husband never knew of, letter of 15 Aug 1862, ashes in a box); Czech Wikipedia, Marie Němečková (receipt signed 'Karl Barta, recte Johann Neruda'); review of the edition Bouřky (2007) in Proudy 2/2012 (letters survive only in copies, doubts of D. Mocná, letter of 1871 refusing the money); Radio Prague, Karolina Svetla (hat and nod); Toulky českou minulostí 905 and 906; Ottův slovník naučný, Ženský výrobní spolek český (war of 1866, two departments, free places); knihyznovunalezene.eu (10,036 pupils in twenty years, 4,883 free); T. Nováková 1890 ('malá splátka na ohromný dluh', from Světlá's Upomínky, p. 83; old school by Holy Trinity); zenymohou.cz (plot of a former jail in Resslova Street); K. Kašparová, thesis, Charles University 2016, after E. Uhrová (Krásnohorská on the Prague ladies). Whether a farewell letter was undelivered, and whose, is told in contradictory ways, so it is left out.
+  {
+    "slug": "two-debts-1871",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "She sold a jewel to pay his debt. When he wanted to pay her back, she refused.",
+      "cz": "Prodala šperk, aby zaplatila jeho dluh. Když jí chtěl peníze vrátit, odmítla je.",
+      "zh": "她卖了首饰替他还债。他想把钱还给她，她不收。",
+      "de": "Sie verkaufte ein Schmuckstück, um seine Schulden zu bezahlen. Als er das Geld zurückgeben wollte, nahm sie es nicht."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague's New Town, 1871. Jan Neruda raises his hat. Karolina Světlá walks past on her husband's arm and pretends not to see him; at her collar is the jewel her husband believes to be real. Behind them, girls are going into the school she founded.",
+        "cz": "Nové Město pražské, 1871. Jan Neruda smeká klobouk. Karolina Světlá prochází kolem zavěšená do manžela a dělá, že ho nevidí. U límce má šperk, který manžel pokládá za pravý. Za nimi vcházejí dívky do školy, kterou založila.",
+        "zh": "1871年，布拉格新城。扬·聂鲁达脱帽致意，卡罗利娜·斯韦特拉挽着丈夫走过，装作没看见。她领口别着那件首饰，丈夫一直以为是真的。身后，女孩们正走进她创办的学校。",
+        "de": "Prager Neustadt, 1871. Jan Neruda zieht den Hut. Karolina Světlá geht am Arm ihres Mannes vorbei und tut, als sähe sie ihn nicht. An ihrem Kragen sitzt das Schmuckstück, das ihr Mann für echt hält. Hinter ihnen gehen Mädchen in die Schule, die sie gegründet hat."
+      }
+    ],
+    "images": [
+      "/history/two-debts-1871.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "We are the two poles: he is reason, level-headedness, prudence; I am imagination, imagination and again imagination. He walks, I want to fly.",
+          "cz": "My jsme ty dva póly: on rozum, pozitivnost, rozvaha, já fantazie, fantazie a zas fantazie, on kráčí, já chci lítat.",
+          "zh": "我们就是两极：他是理智、务实、稳重，我是幻想、幻想，还是幻想。他在走路，我想飞。",
+          "de": "Wir sind die zwei Pole: Er ist Vernunft, Nüchternheit, Bedacht, ich bin Phantasie, Phantasie und noch einmal Phantasie. Er geht, ich will fliegen."
+        },
+        "attribution": {
+          "en": "Karolina Světlá on her husband, letter to her sister, 15 August 1862",
+          "cz": "Karolina Světlá o svém muži, dopis sestře, 15. srpna 1862",
+          "zh": "卡罗利娜·斯韦特拉谈丈夫，给妹妹的信，1862年8月15日",
+          "de": "Karolina Světlá über ihren Mann, Brief an ihre Schwester, 15. August 1862"
+        }
+      },
+      {
+        "text": {
+          "en": "Every girl born to the broom and the washtub will want to put on airs beside our daughters, and perhaps even sit down with them at the piano!",
+          "cz": "Každá holka narozená k pometlu a k neckám bude se chtít domýšlivě stavět vedle našich dcer a snad si s nimi zasednout i k pianu!",
+          "zh": "每个生来就该扫地洗衣的丫头，都要神气活现地跟我们的女儿站在一起了，说不定还想跟她们一块儿坐下来弹钢琴！",
+          "de": "Jedes Mädchen, das für Besen und Waschtrog geboren ist, wird sich eingebildet neben unsere Töchter stellen und sich womöglich noch mit ihnen ans Klavier setzen wollen!"
+        },
+        "attribution": {
+          "en": "Ladies of Prague, as remembered by the writer Eliška Krásnohorská",
+          "cz": "Pražské dámy, jak na ně vzpomínala spisovatelka Eliška Krásnohorská",
+          "zh": "布拉格的太太们，据作家埃利什卡·克拉斯诺霍尔斯卡回忆",
+          "de": "Prager Damen, nach der Erinnerung der Schriftstellerin Eliška Krásnohorská"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Světlá a Neruda",
+          "description": {
+            "en": "Her letters and his, read aloud: Toulky českou minulostí, part 906 (Czech Radio, YouTube, in Czech)",
+            "cz": "Její i jeho dopisy: Toulky českou minulostí, 906. schůzka (Český rozhlas, YouTube)",
+            "zh": "听一听两个人的信：《捷克历史漫游》第906集（捷克广播电台，YouTube，捷克语）",
+            "de": "Ihre Briefe und seine: Toulky českou minulostí, Folge 906 (Tschechischer Rundfunk, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=ZDlZt4xMzvY"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-karoliny-svetle",
+        "relation": {
+          "en": "Her monument, paid for by the women of the association.",
+          "cz": "Její pomník, na který se složily ženy ze spolku.",
+          "zh": "她的纪念碑，是协会的女性们出钱建的。",
+          "de": "Ihr Denkmal, bezahlt von den Frauen des Vereins."
+        }
+      },
+      {
+        "slug": "socha-jana-nerudy-petrin",
+        "relation": {
+          "en": "The man with the debt.",
+          "cz": "Muž, který měl dluhy.",
+          "zh": "欠债的那一位。",
+          "de": "Der Mann mit den Schulden."
+        }
+      },
+      {
+        "slug": "kostel-nejsvetejsi-trojice-spalena",
+        "relation": {
+          "en": "The first classes were held in the old school by this church.",
+          "cz": "První hodiny se konaly ve staré škole u tohoto kostela.",
+          "zh": "最早的课，就在这座教堂旁边的旧校舍里上。",
+          "de": "Der erste Unterricht fand in der alten Schule bei dieser Kirche statt."
+        }
+      },
+      {
+        "slug": "ceskoslovanska-akademie-obchodni",
+        "relation": {
+          "en": "The association's own school of 1896 stands across the street and belongs to the academy today.",
+          "cz": "Vlastní škola spolku z roku 1896 stojí naproti a dnes patří k akademii.",
+          "zh": "协会1896年建成的校舍就在街对面，如今归学院使用。",
+          "de": "Die eigene Schule des Vereins von 1896 steht gegenüber und gehört heute zur Akademie."
+        }
+      },
+      {
+        "slug": "karlovo-namesti",
+        "relation": {
+          "en": "Světlá spent her last years on this square.",
+          "cz": "Na tomto náměstí prožila Světlá poslední léta.",
+          "zh": "斯韦特拉晚年就住在这个广场边上。",
+          "de": "An diesem Platz verbrachte Světlá ihre letzten Jahre."
+        }
+      }
+    ],
+    "startYear": 1871.12,
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Karolina_Sv%C4%9Btl%C3%A1",
+    "title": {
+      "en": "Two Debts",
+      "cz": "Dva dluhy",
+      "zh": "两笔债",
+      "de": "Zwei Schulden"
+    },
+    "year": {
+      "en": "1862–1871",
+      "cz": "1862–1871",
+      "zh": "1862–1871年",
+      "de": "1862–1871"
+    },
+    "summary": {
+      "zh": "1862年夏天，女作家卡罗利娜·斯韦特拉托一位朋友拿着祖传的首饰，悄悄去问了两家金匠：这件能卖多少钱？照样子做一件假的，又要多少？\n\n她急需150盾，好让一个男人不用坐牢。那时候，欠债不还是要坐牢的。这个男人，不是她的丈夫。\n\n他叫扬·聂鲁达，二十八岁，就是小时候一气之下[[link:citizens-of-prague-400-million-years-ago-1846]]把化石扔出窗外[[/link]]的那个孩子。他成了诗人，也成了欠债的人。斯韦特拉三十二岁，早早看出了他的才华。她嫁给了自己的钢琴老师，一个正派的好人。她在信里对妹妹说：\n\n[[quote:0]]\n\n聂鲁达爱上了她。她说，只能做朋友。她心里可没有这么干脆。\n\n首饰卖了，钱寄到邮局，等人来领。聂鲁达用了一个假名。收据上签的是：“卡尔·巴尔塔，真名约翰·聂鲁达”。[[b]]他用假名保密，又在后面签上了真名。[[/b]]\n\n那位朋友看见了收据，没有替她瞒着。等斯韦特拉度假回来，全布拉格都在议论。她向丈夫提出分开，丈夫不肯，只要她把信烧掉，从此不和聂鲁达来往。\n\n信烧了，灰装在一个小盒子里，今天还在博物馆。不过，她早就把聂鲁达的信一封封抄给了妹妹，所以我们还能读到。有学者怀疑，她抄的时候添过几笔。至于首饰是假的，丈夫一直不知道。\n\n另一笔债要大得多。[[link:the-prussians-are-back-1866]]1866年的战争[[/link]]留下许多寡妇和孤女，没人养活，也没人教过她们怎么挣钱。1871年2月，斯韦特拉创办了妇女生产协会，借一处旧校舍，教女孩们做生意、裁衣服。家里穷的，不收学费。有些太太听了很不高兴：\n\n[[quote:1]]\n\n斯韦特拉说，受过教育的人欠捷克人民一大笔债，办这个协会，只是还上“小小的一期”。\n\n同一年，聂鲁达把1862年的那笔钱寄了回来，她没有收。[[b]]别人欠她的，她不要；她觉得自己欠别人的，一期一期地还。[[/b]]\n\n二十年里，一万多个女孩和女人来上过学，将近一半没有交钱。1896年，协会盖起了自己的学校，那块地上原来是一座监狱。\n\n斯韦特拉和聂鲁达有时还会在街上遇见。他每次都脱帽致意。头几年，她装作没看见；后来，她会轻轻点一下头。",
+      "en": "In the summer of 1862 the writer Karolina Světlá sent a friend to two goldsmiths with a family jewel and two quiet questions. How much would it fetch? And how much would a cheap copy cost?\n\nShe needed 150 gulden to keep a man out of prison, for in those days you could be locked up for debt. The man was not her husband.\n\nHe was Jan Neruda, twenty-eight, the boy who had once [[link:citizens-of-prague-400-million-years-ago-1846]]thrown his fossils out of the window[[/link]] in a rage. He had become a poet, and a debtor. Světlá was thirty-two and had seen his talent early. She had married her piano teacher, a good and upright man. To her sister she wrote:\n\n[[quote:0]]\n\nNeruda fell in love with her. She told him they could only be friends. In her heart it was not so simple.\n\nThe jewel was sold, and the money went to the post office to be collected. Neruda used a false name. The receipt was signed: “Karl Barta, properly Johann Neruda”. [[b]]He used a false name to keep the secret, and then signed the real one after it.[[/b]]\n\nThe friend saw the receipt and did not keep quiet. By the time Světlá came back from her holiday, all Prague was talking. She offered her husband a separation. He refused. He only wanted her to burn the letters and have nothing more to do with Neruda.\n\nThe letters were burned. The ashes are in a little box, in a museum to this day. But she had been copying Neruda's letters out for her sister all along, and that is how we can still read them. Some scholars suspect that she improved them a little. That the jewel was a fake, her husband never found out.\n\nThe other debt was much bigger. [[link:the-prussians-are-back-1866]]The war of 1866[[/link]] had left many widows and orphaned girls whom nobody supported and nobody had ever taught to earn a living. In February 1871 Světlá founded the Women's Production Association. In a borrowed old school, girls learned commerce and dressmaking. The poor paid nothing. Some ladies were not pleased:\n\n[[quote:1]]\n\nSvětlá said that the educated classes owed the Czech people an enormous debt, and that the association was only “a small instalment” on it.\n\nIn the same year Neruda sent back the money from 1862. She did not take it. [[b]]What others owed her, she did not want. What she felt she owed others, she paid off, instalment by instalment.[[/b]]\n\nIn twenty years more than ten thousand girls and women came to learn, and nearly half of them paid nothing. In 1896 the association built a school of its own, on land where a prison had stood.\n\nSvětlá and Neruda still met in the street now and then. He always raised his hat. For the first few years she pretended not to see him. Later, she gave a slight nod.",
+      "cz": "V létě roku 1862 poslala spisovatelka Karolina Světlá přítelkyni ke dvěma zlatníkům s rodinným šperkem a dvěma nenápadnými otázkami. Kolik by se za něj dalo dostat? A kolik by stála levná kopie?\n\nPotřebovala 150 zlatých, aby jeden muž nemusel do vězení. Tehdy se za dluhy zavíralo. Ten muž nebyl její manžel.\n\nJmenoval se Jan Neruda, bylo mu osmadvacet a kdysi jako kluk vzteky [[link:citizens-of-prague-400-million-years-ago-1846]]vyhodil z okna své zkameněliny[[/link]]. Stal se z něj básník, a také dlužník. Světlé bylo dvaatřicet a jeho talent rozpoznala brzy. Provdala se za svého učitele klavíru, dobrého a poctivého člověka. Sestře napsala:\n\n[[quote:0]]\n\nNeruda se do ní zamiloval. Řekla mu, že mohou být jen přátelé. V srdci to tak jasné neměla.\n\nŠperk se prodal a peníze putovaly na poštu, k vyzvednutí. Neruda použil falešné jméno. Na stvrzence stálo: „Karl Barta, recte Johann Neruda“. [[b]]Kvůli utajení se podepsal falešným jménem a za ně připsal to pravé.[[/b]]\n\nPřítelkyně stvrzenku viděla a nemlčela. Než se Světlá vrátila z prázdnin, mluvila o tom celá Praha. Nabídla manželovi rozchod. Odmítl. Chtěl jen, aby dopisy spálila a s Nerudou se už nestýkala.\n\nDopisy shořely. Popel z nich leží v krabičce a dodnes je v muzeu. Jenže Světlá Nerudovy dopisy celou dobu opisovala sestře, a proto si je můžeme přečíst. Někteří badatelé ji podezírají, že je při tom trochu vylepšila. A že je šperk falešný, se manžel nikdy nedozvěděl.\n\nDruhý dluh byl mnohem větší. Po [[link:the-prussians-are-back-1866]]válce roku 1866[[/link]] zůstalo mnoho vdov a osiřelých dívek, které nikdo neživil a nikdo je nenaučil vydělávat si. V únoru 1871 založila Světlá Ženský výrobní spolek český. Ve vypůjčené staré škole se dívky učily obchodu a šití. Chudé neplatily nic. Některé dámy to nesly nelibě:\n\n[[quote:1]]\n\nSvětlá říkala, že vzdělané třídy mají k českému lidu ohromný dluh a že spolek je na něj jen „malá splátka“.\n\nTéhož roku poslal Neruda zpátky peníze z roku 1862. Nepřijala je. [[b]]Co dlužili druzí jí, to nechtěla. Co podle sebe dlužila ona druhým, to splácela, splátku po splátce.[[/b]]\n\nZa dvacet let se tu učilo přes deset tisíc dívek a žen a skoro polovina z nich neplatila nic. V roce 1896 si spolek postavil vlastní školu, na místě, kde dřív stávala věznice.\n\nSvětlá a Neruda se občas ještě potkali na ulici. On pokaždé smekl. Ona první léta dělala, že ho nevidí. Později lehce pokývla hlavou.",
+      "de": "Im Sommer 1862 schickte die Schriftstellerin Karolina Světlá eine Freundin mit einem Familienschmuck und zwei diskreten Fragen zu zwei Goldschmieden. Was würde das Stück einbringen? Und was würde eine billige Kopie kosten?\n\nSie brauchte 150 Gulden, damit ein Mann nicht ins Gefängnis musste. Damals konnte man für Schulden eingesperrt werden. Der Mann war nicht ihr Ehemann.\n\nEs war Jan Neruda, achtundzwanzig Jahre alt, der als Junge einst vor Wut [[link:citizens-of-prague-400-million-years-ago-1846]]seine Fossilien aus dem Fenster geworfen[[/link]] hatte. Aus ihm war ein Dichter geworden, und ein Schuldner. Světlá war zweiunddreißig und hatte sein Talent früh erkannt. Sie hatte ihren Klavierlehrer geheiratet, einen guten, rechtschaffenen Mann. Ihrer Schwester schrieb sie:\n\n[[quote:0]]\n\nNeruda verliebte sich in sie. Sie sagte ihm, sie könnten nur Freunde sein. In ihrem Herzen war das nicht so einfach.\n\nDer Schmuck wurde verkauft, und das Geld ging postlagernd zur Abholung. Neruda benutzte einen falschen Namen. Auf der Quittung stand: „Karl Barta, recte Johann Neruda“. [[b]]Zur Geheimhaltung unterschrieb er mit falschem Namen und setzte dann den richtigen dahinter.[[/b]]\n\nDie Freundin sah die Quittung und schwieg nicht. Als Světlá aus den Ferien zurückkam, sprach ganz Prag davon. Sie bot ihrem Mann die Trennung an. Er lehnte ab. Er verlangte nur, dass sie die Briefe verbrannte und mit Neruda nicht mehr verkehrte.\n\nDie Briefe wurden verbrannt. Die Asche liegt in einer kleinen Schachtel, bis heute in einem Museum. Aber Světlá hatte Nerudas Briefe die ganze Zeit für ihre Schwester abgeschrieben, und deshalb können wir sie noch lesen. Manche Forscher haben den Verdacht, dass sie dabei ein wenig nachgeholfen hat. Dass der Schmuck falsch war, erfuhr ihr Mann nie.\n\nDie andere Schuld war viel größer. [[link:the-prussians-are-back-1866]]Der Krieg von 1866[[/link]] hatte viele Witwen und verwaiste Mädchen zurückgelassen, die niemand versorgte und denen niemand beigebracht hatte, Geld zu verdienen. Im Februar 1871 gründete Světlá den Tschechischen Frauen-Erwerbsverein. In einer geliehenen alten Schule lernten Mädchen Handel und Schneidern. Arme zahlten nichts. Manche Damen waren davon nicht begeistert:\n\n[[quote:1]]\n\nSvětlá sagte, die gebildeten Schichten hätten beim tschechischen Volk eine ungeheure Schuld, und der Verein sei darauf nur „eine kleine Rate“.\n\nIm selben Jahr schickte Neruda das Geld von 1862 zurück. Sie nahm es nicht an. [[b]]Was andere ihr schuldeten, wollte sie nicht. Was sie nach ihrem Gefühl anderen schuldete, zahlte sie ab, Rate für Rate.[[/b]]\n\nIn zwanzig Jahren lernten hier mehr als zehntausend Mädchen und Frauen, und fast die Hälfte zahlte nichts. 1896 baute der Verein eine eigene Schule, auf einem Grundstück, auf dem früher ein Gefängnis gestanden hatte.\n\nSvětlá und Neruda begegneten sich noch ab und zu auf der Straße. Er zog jedes Mal den Hut. In den ersten Jahren tat sie, als sähe sie ihn nicht. Später nickte sie leicht."
+    }
+  },
+  // Sources: V. Řezníček, Velký Čech (1897), ch. XXXI and XXXII, Czech Wikisource (finished 28 Jan 1876, 'politika nečinnosti', speech of 23 April (the book prints 24, but the Sunday was the 23rd), granddaughter's record, 50,000 in the procession, six abreast, an hour and a half, no such funeral since Charles IV, Gindely's omitted passage on White Mountain on 4 April 1876); Novinky.cz 6 Nov 2022 after J. Štaif and the Časopis Národního muzea (wreaths, scuffle at Lobkovice, brain, poll of 2015, granddaughter's note); Czech Wikipedia, František Palacký ('mozku mnoho a týž také velmi pěkný'); marwick.cz, Stvořitelé nových světů (300 guests, the joke about the ceiling); Toulky 889. Whether the family agreed to the removal of the brain is not known: J. Štaif thinks the son did, the daughter and Rieger not.
+  {
+    "slug": "farewell-to-the-father-of-the-nation-1876",
+    "artefacts": [
+      {
+        "src": "/history/farewell-to-the-father-of-the-nation-1876-banknote.webp",
+        "caption": {
+          "en": "František Palacký on the 1000-koruna note, 1996",
+          "cz": "František Palacký na tisícikorunové bankovce, 1996",
+          "zh": "一千克朗纸币上的弗朗蒂谢克·帕拉茨基，1996年版",
+          "de": "František Palacký auf dem 1000-Kronen-Schein, 1996"
+        }
+      }
+    ],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Prague had seen no such funeral, people said, since the Emperor Charles.",
+      "cz": "Takový pohřeb prý Praha neviděla od dob císaře Karla.",
+      "zh": "人们说，这样的葬礼，布拉格上一次见到，还是送查理四世。",
+      "de": "So ein Begräbnis, hieß es, habe Prag seit Kaiser Karl nicht mehr gesehen."
+    },
+    "imageCaptions": [
+      {
+        "en": "The Old Town Square, 31 May 1876. Palacký's hearse is about to set off, and the city councillors hold the black ribbons of the wreaths. The whole square is bareheaded and silent, and a small boy with tears in his eyes bows to the coffin.",
+        "cz": "Staroměstské náměstí, 31. května 1876. Palackého pohřební vůz se chystá vyjet a městští radní drží černé stuhy věnců. Celé náměstí mlčky smeklo a malý chlapec se slzami v očích se klaní rakvi.",
+        "zh": "1876年5月31日，老城广场。帕拉茨基的灵车就要出发，市议员们牵着花圈上垂下的黑缎带。整个广场脱帽默哀，一个小男孩两眼含泪，朝灵柩深深鞠了一躬。",
+        "de": "Der Altstädter Ring am 31. Mai 1876. Palackýs Leichenwagen soll gleich abfahren, die Stadträte halten die schwarzen Bänder der Kränze. Der ganze Platz steht schweigend und barhäuptig da, und ein kleiner Junge mit Tränen in den Augen verbeugt sich vor dem Sarg."
+      }
+    ],
+    "images": [
+      "/history/farewell-to-the-father-of-the-nation-1876.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "What is needed now is that we educate ourselves and act according to an educated reason. That is the only testament I would leave to my nation, as it were on my deathbed.",
+          "cz": "Teď potřebí, abychom se vzdělávali a dle vzdělaného rozumu jednali. To jest jediná závěť, kterou bych národu svému, takřka umíraje, odkázal.",
+          "zh": "现在需要的，是我们都去读书受教育，再照着受过教育的头脑去做事。我好比是个临终的人，能留给我的民族的遗嘱，只有这一条。",
+          "de": "Jetzt tut not, dass wir uns bilden und nach gebildeter Vernunft handeln. Das ist das einzige Vermächtnis, das ich meinem Volk, gleichsam sterbend, hinterlassen möchte."
+        },
+        "attribution": {
+          "en": "František Palacký at Žofín, 23 April 1876",
+          "cz": "František Palacký na Žofíně, 23. dubna 1876",
+          "zh": "弗朗蒂谢克·帕拉茨基，若菲因宫，1876年4月23日",
+          "de": "František Palacký auf der Sophieninsel, 23. April 1876"
+        }
+      },
+      {
+        "text": {
+          "en": "I would not have minded dying. But now that I see how fond people are of me, I should rather like to go on living.",
+          "cz": "Nebyl bych si z toho nic dělal umříti, ale nyní, když vidím, jak mne mají lidé rádi, tu bych rád ještě živ byl.",
+          "zh": "死，我本来不在乎。可现在看见大家这么喜欢我，我倒还想再活一阵。",
+          "de": "Das Sterben hätte mir nichts ausgemacht. Aber jetzt, da ich sehe, wie gern mich die Leute haben, möchte ich doch noch leben."
+        },
+        "attribution": {
+          "en": "František Palacký after the banquet, recorded by his granddaughter",
+          "cz": "František Palacký po banketu, zaznamenala jeho vnučka",
+          "zh": "弗朗蒂谢克·帕拉茨基，庆功宴之后，由他的外孙女记下",
+          "de": "František Palacký nach dem Festmahl, aufgezeichnet von seiner Enkelin"
+        }
+      },
+      {
+        "text": {
+          "en": "I was sorry that they treated Grandfather's body as if it belonged to them.",
+          "cz": "Líto mi bylo, že s dědečkovou mrtvolou tak zacházeli, jako by jim náležela.",
+          "zh": "看到他们这样摆弄外公的遗体，好像那是他们的东西，我心里很难过。",
+          "de": "Es tat mir leid, dass sie mit Großvaters Leichnam umgingen, als gehörte er ihnen."
+        },
+        "attribution": {
+          "en": "Marie Červinková-Riegrová, private notes",
+          "cz": "Marie Červinková-Riegrová, soukromé zápisky",
+          "zh": "玛丽·切尔温科娃-里格罗娃，私人笔记",
+          "de": "Marie Červinková-Riegrová, private Aufzeichnungen"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1898",
+          "description": {
+            "en": "One of the first Czech films: the foundation ceremony of Palacký's monument, shot by Jan Kříženecký in 1898 (National Film Archive, YouTube, no words)",
+            "cz": "Jeden z prvních českých filmů: kladení základního kamene Palackého pomníku, natočil Jan Kříženecký v roce 1898 (Národní filmový archiv, YouTube, beze slov)",
+            "zh": "最早的捷克电影之一：帕拉茨基纪念碑奠基，扬·克日热内茨基拍摄于1898年（捷克国家电影资料馆，YouTube，无对白）",
+            "de": "Einer der ersten tschechischen Filme: die Grundsteinlegung des Palacký-Denkmals, gedreht 1898 von Jan Kříženecký (Nationales Filmarchiv, YouTube, ohne Worte)"
+          },
+          "url": "https://www.youtube.com/watch?v=jOwoXYt5Xbw"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-frantiska-palackeho",
+        "relation": {
+          "en": "His monument. The foundation stone was laid in 1898, a hundred years after his birth.",
+          "cz": "Jeho pomník. Základní kámen byl položen v roce 1898, sto let po jeho narození.",
+          "zh": "他的纪念碑，1898年他诞辰一百年时奠基。",
+          "de": "Sein Denkmal. Der Grundstein wurde 1898 gelegt, hundert Jahre nach seiner Geburt."
+        }
+      },
+      {
+        "slug": "mohyla-bile-hory",
+        "relation": {
+          "en": "The one battlefield he refused to see.",
+          "cz": "Jediné bojiště, které nechtěl vidět.",
+          "zh": "他一辈子不肯去看的战场。",
+          "de": "Das eine Schlachtfeld, das er nicht sehen wollte."
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The banquet for the finished book was held on this island.",
+          "cz": "Na tomto ostrově se slavilo dokončení Dějin.",
+          "zh": "《民族史》写完后，庆功宴就在这座岛上举行。",
+          "de": "Auf dieser Insel wurde das fertige Werk gefeiert."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "He lay in state here for three days.",
+          "cz": "Tři dny tu byl vystaven.",
+          "zh": "他的遗体在这里停放了三天。",
+          "de": "Hier war er drei Tage lang aufgebahrt."
+        }
+      },
+      {
+        "slug": "zamek-lobkovice",
+        "relation": {
+          "en": "He was buried beside his wife in Lobkovice, where the family had this château.",
+          "cz": "Pohřbili ho vedle manželky v Lobkovicích, kde rodině patřil tento zámek.",
+          "zh": "他葬在洛布科维采，和妻子在一起，这座城堡当年是他们家的。",
+          "de": "Er wurde neben seiner Frau in Lobkovice begraben, wo der Familie dieses Schloss gehörte."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "His brain was given to the museum.",
+          "cz": "Muzeum dostalo jeho mozek.",
+          "zh": "他的大脑交给了博物馆。",
+          "de": "Das Museum bekam sein Gehirn."
+        }
+      },
+      {
+        "slug": "palackeho-most",
+        "relation": {
+          "en": "The bridge founded thirteen days before his death and named after him.",
+          "cz": "Most založený třináct dní před jeho smrtí, který dostal jeho jméno.",
+          "zh": "他去世前十三天奠基的桥，后来以他命名。",
+          "de": "Die Brücke, dreizehn Tage vor seinem Tod begonnen und nach ihm benannt."
+        }
+      },
+      {
+        "slug": "palackeho-namesti",
+        "relation": {
+          "en": "The square that bears his name.",
+          "cz": "Náměstí, které nese jeho jméno.",
+          "zh": "以他命名的广场。",
+          "de": "Der Platz, der seinen Namen trägt."
+        }
+      }
+    ],
+    "startYear": 1876.4,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franti%C5%A1ek_Palack%C3%BD",
+    "title": {
+      "en": "Farewell to the Father of the Nation",
+      "cz": "Loučení s Otcem národa",
+      "zh": "告别民族之父",
+      "de": "Abschied vom Vater der Nation"
+    },
+    "year": {
+      "en": "1876",
+      "cz": "1876",
+      "zh": "1876年",
+      "de": "1876"
+    },
+    "summary": {
+      "zh": "1876年1月28日，七十七岁的历史学家弗朗蒂谢克·帕拉茨基写完了《捷克民族史》。从第一卷出版算起，整整四十年。他常说，只盼能活到写完那一天。现在写完了，他开玩笑说，往后可以专心偷懒，搞“无为政治”了。他那一派抗议的办法，就是[[link:everyone-brings-a-stone-1868]]多年不去开会[[/link]]。\n\n五大卷，五千页，停在1526年，[[link:the-habsburgs-come-in-1526]]哈布斯堡进门[[/link]]的那一年。后面的事，他连听都听不得。他从不去白山，也没人敢告诉他自己去过。那年4月，一位同行当着他的面讲[[link:two-hours-1620]]白山之战[[/link]]，把布拉格遭劫的一段悄悄跳了过去，怕老人家伤心。[[b]]他一辈子研究历史，历史里却有一座山不能提。[[/b]]\n\n4月23日，三百位客人在若菲因岛上设宴，庆祝全书完成。帕拉茨基说自己不会演讲，然后讲了一段大家都记住了的话：\n\n[[quote:0]]\n\n回到家里，他对家人说：\n\n[[quote:1]]\n\n那年春天特别冷。两个星期后，他病倒了，再也没有出过门。5月26日，他去世了。\n\n他年轻的时候，流传过一个笑话：酒馆的天花板要是塌下来，砸中那一桌爱国者，捷克民族就没有了。他自己也说过，[[link:even-if-i-were-the-last-1819]]哪怕只剩他一个[[/link]]，他也要尽力。[[b]]现在，来送他的有五万人。[[/b]]\n\n送葬的队伍六人一排，走得很快，还是过了一个半小时才走完。人们说，这样的葬礼，布拉格上一次见到，还是送查理四世。那一位叫[[link:father-of-the-fatherland-1378]]“祖国之父”[[/link]]，这一位叫“民族之父”。[[b]]查理留下了一个王国，帕拉茨基留下了一个民族。[[/b]]\n\n这个民族对他实在太热情了。一路上，有人趁灵车出故障，从花圈上扯东西留作纪念。到了墓地，大家干脆扑上去抢，葬礼只好暂停。\n\n有一样东西没有下葬。前一天晚上，医生取出了他的大脑，说它分量很足，“也非常漂亮”，装进玻璃罐，送给了博物馆。他的外孙女写道：\n\n[[quote:2]]\n\n2015年博物馆大修，罐子要搬家。馆方在网上请大家投票，决定它以后放在哪里。[[b]]民族之父归了民族，家里人要看新闻才知道。[[/b]]\n\n他去世前十三天，城南一座新桥刚刚奠基，后来就叫帕拉茨基大桥。蓝灰的花岗岩，白色的大理石，红色的砂岩，正好是民族的三种颜色，可惜烟尘一熏，很快就看不出来了。桥的四角后来立起石像，其中一对是扎博伊和斯拉沃伊，出自[[link:ancient-poems-freshly-written-1817]]汉卡“找到”的古诗[[/link]]。帕拉茨基一直护着那些诗，说它们是真的。\n\n1912年，桥头又立起了他自己的纪念碑。三十年后，占领者把它拆了，铜像要毁掉。仓库管理员和帮手们把铜像藏进杂草丛，一直藏到战争结束。[[b]]他护着诗里的英雄，后来的人护住了他。[[/b]]\n\n他留下的遗嘱，是要大家多读书。如今人人都认得他的脸，因为他印在一千克朗的钞票上。",
+      "en": "On 28 January 1876 the historian František Palacký, aged seventy-seven, finished his History of the Czech Nation. Forty years had passed since the first volume. He used to say that he only wished to live until it was done. Now it was done, and he joked that from here on he would devote himself to idleness and the politics of inaction. His party's way of protesting was, after all, [[link:everyone-brings-a-stone-1868]]to stay away from the meetings[[/link]], year after year.\n\nFive volumes, five thousand pages, and they stop in 1526, the year [[link:the-habsburgs-come-in-1526]]the Habsburgs came in[[/link]]. Some of what came later he could not even bear to hear. He never went to White Mountain, and nobody dared to tell him that they had been there. That April a colleague gave a talk on [[link:two-hours-1620]]the battle[[/link]] in his presence and quietly skipped the plundering of Prague, so as not to upset the old gentleman. [[b]]He had studied history all his life, and there was one hill in it that nobody could mention.[[/b]]\n\nOn 23 April three hundred guests sat down to a banquet on Žofín island to celebrate the finished work. Palacký said that he was no speaker, and then said something that everyone remembered:\n\n[[quote:0]]\n\nAt home he told his family:\n\n[[quote:1]]\n\nThat spring was unusually cold. Two weeks later he fell ill, and he never left the house again. On 26 May he died.\n\nIn his youth there had been a joke: if the ceiling of the tavern fell on that one table of patriots, it would be the end of the Czech nation. He himself had said that [[link:even-if-i-were-the-last-1819]]even if he were the last[[/link]], he would still do his utmost. [[b]]Now fifty thousand people came to see him off.[[/b]]\n\nThey marched six abreast and at a good pace, and it still took an hour and a half for them all to pass. Prague, people said, had seen no such funeral since that of Charles IV. He was [[link:father-of-the-fatherland-1378]]the Father of the Fatherland[[/link]], this was the Father of the Nation. [[b]]Charles left a kingdom behind. Palacký left a nation.[[/b]]\n\nThe nation was a little too fond of him. Whenever the hearse broke down on the way, people pulled bits off the wreaths as keepsakes. At the cemetery they simply threw themselves on the flowers, and the ceremony had to be stopped for a while.\n\nOne thing was not buried. The evening before, a doctor had taken out his brain, declared that there was plenty of it and that it was “also very handsome”, and put it in a glass jar for the museum. His granddaughter wrote:\n\n[[quote:2]]\n\nIn 2015 the museum was being rebuilt and the jar had to move. The museum held an online poll on where it should go in future. [[b]]The Father of the Nation belonged to the nation. His family learned of it from the news.[[/b]]\n\nThirteen days before he died, the foundation stone of a new bridge had been laid in the south of the city, and it was soon named after him. Blue-grey granite, white marble and red sandstone made up the colours of the nation, though the smoke soon covered them. Later stone figures were put up at its four corners. One pair, Záboj and Slavoj, came from [[link:ancient-poems-freshly-written-1817]]the ancient poems that Hanka had \"found\"[[/link]]. Palacký had always stood up for those poems and said that they were genuine.\n\nIn 1912 he got a monument of his own at the end of the bridge. Thirty years later the occupiers took it down, and its bronzes were to be destroyed. The keeper of the city depot and his helpers hid them among the weeds until the war was over. [[b]]He had protected the heroes of the poems, and others protected him.[[/b]]\n\nHis testament was that people should educate themselves. Today everybody knows his face, because it is on the thousand-crown note.",
+      "cz": "28. ledna 1876 dopsal sedmasedmdesátiletý historik František Palacký své Dějiny národu českého. Od prvního dílu uplynulo čtyřicet let. Říkával, že si přeje žít jen tak dlouho, aby dílo dokončil. Teď bylo hotovo a on žertoval, že se napříště dá na zahálku a na politiku nečinnosti. Jeho strana totiž protestovala tak, že [[link:everyone-brings-a-stone-1868]]na zasedání nechodila[[/link]], a to celá léta.\n\nPět dílů, pět tisíc stran, a končí rokem 1526, kdy [[link:the-habsburgs-come-in-1526]]přišli Habsburkové[[/link]]. Něco z toho, co bylo potom, nesnesl ani slyšet. Na Bílou horu nikdy nevkročil a nikdo se mu neodvážil říct, že tam byl. Toho dubna před ním jeden kolega přednášel o [[link:two-hours-1620]]bělohorské bitvě[[/link]] a plenění Prahy potichu vynechal, aby se starý pán nerozrušil. [[b]]Celý život se zabýval dějinami a byla v nich jedna hora, o které se před ním nesmělo mluvit.[[/b]]\n\n23. dubna zasedly na Žofíně tři stovky hostů k banketu na oslavu hotového díla. Palacký prohlásil, že není žádný řečník, a pak řekl něco, co si všichni zapamatovali:\n\n[[quote:0]]\n\nDoma pak rodině pověděl:\n\n[[quote:1]]\n\nTo jaro bylo neobyčejně studené. Za čtrnáct dní ulehl a z domu už nevyšel. 26. května zemřel.\n\nZa jeho mládí se vyprávěl vtip: kdyby v hospodě spadl strop na ten jeden stůl vlastenců, bylo by po českém národě. On sám řekl, že [[link:even-if-i-were-the-last-1819]]i kdyby byl poslední[[/link]], udělá, co bude v jeho silách. [[b]]Teď ho přišlo vyprovodit padesát tisíc lidí.[[/b]]\n\nŠli v šestistupech a dost rychle, a přesto trvalo půl druhé hodiny, než celý průvod přešel. Takový pohřeb prý Praha neviděla od dob Karla IV. Tomu se říkalo [[link:father-of-the-fatherland-1378]]Otec vlasti[[/link]], tomuhle Otec národa. [[b]]Po Karlovi zůstalo království. Po Palackém zůstal národ.[[/b]]\n\nTen národ ho měl rád až příliš. Když měl pohřební vůz cestou nehodu, trhali si lidé z věnců něco na památku. Na hřbitově se pak na květiny rovnou vrhli a obřad se musel na chvíli přerušit.\n\nJedna věc se nepohřbila. Večer předtím vyňal lékař Palackého mozek, prohlásil, že je ho mnoho a že je „také velmi pěkný“, a uložil ho do skleněné nádoby pro muzeum. Palackého vnučka si zapsala:\n\n[[quote:2]]\n\nV roce 2015 se muzeum přestavovalo a nádoba se musela stěhovat. Muzeum uspořádalo na internetu anketu, kde má být příště. [[b]]Otec národa patřil národu. Rodina se o tom dozvěděla z médií.[[/b]]\n\nTřináct dní před jeho smrtí byl na jihu města položen základní kámen nového mostu, který brzy dostal jeho jméno. Modrošedá žula, bílý mramor a červený pískovec skládaly barvy národa, jenže kouř je brzy zakryl. Na čtyřech rozích později přibyla kamenná sousoší. Jedna dvojice, Záboj a Slavoj, přišla ze [[link:ancient-poems-freshly-written-1817]]starobylých básní, které „našel“ Hanka[[/link]]. Palacký se těch básní vždycky zastával a tvrdil, že jsou pravé.\n\nV roce 1912 dostal u mostu vlastní pomník. O třicet let později ho okupanti rozebrali a bronzové sochy měly být zničeny. Správce městského skladu je s několika pomocníky ukryl v plevelu a tam vydržely až do konce války. [[b]]On chránil hrdiny z básní a jiní pak ochránili jeho.[[/b]]\n\nOdkázal lidem, aby se vzdělávali. Dnes zná jeho tvář každý, protože je na tisícikoruně.",
+      "de": "Am 28. Januar 1876 beendete der siebenundsiebzigjährige Historiker František Palacký seine Geschichte des tschechischen Volkes. Seit dem ersten Band waren vierzig Jahre vergangen. Er hatte oft gesagt, er wolle nur so lange leben, bis sie fertig sei. Nun war sie fertig, und er scherzte, von jetzt an werde er sich dem Müßiggang und der Politik der Untätigkeit widmen. Seine Partei protestierte nämlich, indem sie jahrelang [[link:everyone-brings-a-stone-1868]]nicht zu den Sitzungen ging[[/link]].\n\nFünf Bände, fünftausend Seiten, und sie enden 1526, in dem Jahr, als [[link:the-habsburgs-come-in-1526]]die Habsburger kamen[[/link]]. Manches von dem, was danach kam, konnte er nicht einmal hören. Er ging nie zum Weißen Berg, und niemand wagte ihm zu sagen, dass er dort gewesen war. In jenem April hielt ein Kollege in seiner Gegenwart einen Vortrag über [[link:two-hours-1620]]die Schlacht[[/link]] und ließ die Plünderung Prags stillschweigend aus, um den alten Herrn nicht aufzuregen. [[b]]Er hatte sein Leben lang Geschichte erforscht, und es gab darin einen Berg, von dem man vor ihm nicht sprechen durfte.[[/b]]\n\nAm 23. April setzten sich auf der Sophieninsel dreihundert Gäste zu einem Festmahl, um das fertige Werk zu feiern. Palacký sagte, er sei kein Redner, und sagte dann etwas, das alle behielten:\n\n[[quote:0]]\n\nZu Hause sagte er seiner Familie:\n\n[[quote:1]]\n\nDer Frühling war ungewöhnlich kalt. Zwei Wochen später wurde er krank und verließ das Haus nicht mehr. Am 26. Mai starb er.\n\nIn seiner Jugend hatte man sich einen Witz erzählt: Wenn im Wirtshaus die Decke auf den einen Tisch mit Patrioten fiele, wäre es mit dem tschechischen Volk vorbei. Er selbst hatte gesagt, [[link:even-if-i-were-the-last-1819]]auch wenn er der Letzte wäre[[/link]], würde er tun, was er könne. [[b]]Nun kamen fünfzigtausend Menschen, um ihn zu verabschieden.[[/b]]\n\nSie gingen in Sechserreihen und recht zügig, und doch dauerte es anderthalb Stunden, bis der ganze Zug vorüber war. So ein Begräbnis, hieß es, habe Prag seit Karl IV. nicht mehr gesehen. Der war [[link:father-of-the-fatherland-1378]]der Vater des Vaterlandes[[/link]], dieser hier der Vater der Nation. [[b]]Karl hinterließ ein Königreich, Palacký eine Nation.[[/b]]\n\nDie Nation hatte ihn ein wenig zu gern. Wenn der Leichenwagen unterwegs eine Panne hatte, rissen die Leute etwas von den Kränzen ab, zum Andenken. Auf dem Friedhof stürzten sie sich dann einfach auf die Blumen, und die Feier musste kurz unterbrochen werden.\n\nEines wurde nicht begraben. Am Abend zuvor hatte ein Arzt Palackýs Gehirn entnommen, erklärt, es sei reichlich vorhanden und „auch sehr schön“, und es in einem Glasgefäß für das Museum aufbewahrt. Seine Enkelin schrieb:\n\n[[quote:2]]\n\n2015 wurde das Museum umgebaut, und das Gefäß musste umziehen. Das Museum ließ im Internet darüber abstimmen, wo es künftig stehen solle. [[b]]Der Vater der Nation gehörte der Nation. Seine Familie erfuhr davon aus den Medien.[[/b]]\n\nDreizehn Tage vor seinem Tod war im Süden der Stadt der Grundstein für eine neue Brücke gelegt worden, die bald seinen Namen bekam. Blaugrauer Granit, weißer Marmor und roter Sandstein ergaben die Farben der Nation, doch der Rauch deckte sie bald zu. Später kamen an die vier Ecken steinerne Figuren. Ein Paar, Záboj und Slavoj, stammte aus [[link:ancient-poems-freshly-written-1817]]den uralten Gedichten, die Hanka „gefunden“ hatte[[/link]]. Palacký hatte diese Gedichte immer verteidigt und für echt erklärt.\n\n1912 bekam er an der Brücke sein eigenes Denkmal. Dreißig Jahre später bauten die Besatzer es ab, und die Bronzen sollten vernichtet werden. Der Verwalter des städtischen Lagers und seine Helfer versteckten sie im Unkraut, bis der Krieg vorbei war. [[b]]Er hatte die Helden der Gedichte beschützt, und andere beschützten ihn.[[/b]]\n\nSein Vermächtnis war, dass die Leute sich bilden sollten. Heute kennt jeder sein Gesicht, denn es ist auf dem Tausend-Kronen-Schein."
+    }
+  },
+  // Sources: Czech and English Wikipedia (Bedřich Smetana, Má vlast; the reaction of 5 Nov 1882 after B. Large; Smetana's own words on the Hussites in Blaník); bedrichsmetana.nm.cz no. 133 (dates from his own list: Vyšehrad 18 Nov 1874, Vltava 20 Nov to 8 Dec 1874, Blaník 9 Mar 1879); K. Teige, Bedřich Smetana, and Doležil, Czech Wikisource (letter to Thome in Hobart of 11 Dec 1881, new coins for the children, 'pan kapelník'); kudyznudy.cz and cesky.radio.cz ('V stavu ušní choroby', 'Jsa úplně hluchým'); english.radio.cz (hats and scarves, the Swedish and the children's song); novinky.cz (the flute); Nekula and Rychnovská on the letter to J. L. Procházka of 11 Mar 1860. The night of the deafness: 19/20 or 20/21 October, sources differ. The origin of the Vltava tune is disputed.
+  {
+    "slug": "my-homeland-1874",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The most famous river in Czech music was written by a man who could not hear a note.",
+      "cz": "Nejslavnější řeku české hudby napsal člověk, který neslyšel ani tón.",
+      "zh": "捷克音乐里最有名的那条河，是一个什么也听不见的人写的。",
+      "de": "Den berühmtesten Fluss der tschechischen Musik schrieb ein Mann, der keinen Ton mehr hörte."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague, a December night in 1874. Smetana, newly deaf, is writing Vltava, and the river flows straight out of the staves, past the hunters, a village wedding, the water nymphs and the rapids to the rock of Vyšehrad. The maid is calling him to supper. He does not hear a thing.",
+        "cz": "Praha, prosincová noc roku 1874. Čerstvě ohluchlý Smetana píše Vltavu a řeka teče rovnou z notové osnovy, kolem lovců, vesnické svatby, rusalek a peřejí až k vyšehradské skále. Služebná ho volá k večeři. Neslyší vůbec nic.",
+        "zh": "1874年12月的一个深夜，布拉格。刚刚失聪的斯美塔那正在写《伏尔塔瓦河》，河水从五线谱上流出来，经过猎人、乡村婚礼、水仙女和急流，流向维谢赫拉德。女仆喊他吃饭，他一点也没听见。",
+        "de": "Prag, eine Dezembernacht 1874. Der eben ertaubte Smetana schreibt an der Moldau, und der Fluss strömt geradewegs aus den Notenlinien, vorbei an Jägern, einer Dorfhochzeit, den Nixen und den Stromschnellen bis zum Felsen des Vyšehrad. Das Dienstmädchen ruft ihn zum Abendessen. Er hört nicht das Geringste."
+      }
+    ],
+    "images": [
+      "/history/my-homeland-1874.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "The humming and violent roaring in my head, as if I were standing under a great waterfall, has stayed to this day and goes on day and night without a pause… I hear nothing at all, not even my own voice!",
+          "cz": "Hučení a prudké šumění v hlavě, jakobych stál pod velkým vodopádem, zůstalo až do dneška a trvá dnem i nocí bez přestávky… Neslyším naprosto ničeho, ani svého hlasu ne!",
+          "zh": "我头里的轰鸣和呼啸，好像站在一座大瀑布底下，一直到今天也没有停，白天黑夜，一刻不歇……我什么都听不见，连自己的声音也听不见！",
+          "de": "Das Dröhnen und heftige Rauschen in meinem Kopf, als stünde ich unter einem großen Wasserfall, ist bis heute geblieben und dauert Tag und Nacht ohne Pause an… Ich höre überhaupt nichts, nicht einmal meine eigene Stimme!"
+        },
+        "attribution": {
+          "en": "Bedřich Smetana, letter to J. F. Thome in Hobart, Australia, 11 December 1881",
+          "cz": "Bedřich Smetana, dopis J. F. Thomeovi do Hobartu v Austrálii, 11. prosince 1881",
+          "zh": "贝德里赫·斯美塔那，写给澳大利亚霍巴特的托梅，1881年12月11日",
+          "de": "Bedřich Smetana, Brief an J. F. Thome in Hobart, Australien, 11. Dezember 1881"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Má vlast",
+          "description": {
+            "en": "All six pieces, played by the Czech Philharmonic under Semyon Bychkov (DW Classical Music, YouTube)",
+            "cz": "Všech šest básní v podání České filharmonie se Semjonem Byčkovem (DW Classical Music, YouTube)",
+            "zh": "全部六首，捷克爱乐乐团演奏，谢苗·毕契科夫指挥（德国之声古典音乐频道，YouTube）",
+            "de": "Alle sechs Stücke, gespielt von der Tschechischen Philharmonie unter Semyon Bychkov (DW Classical Music, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=jT9TQFMwPhA"
+        },
+        {
+          "label": "Vltava",
+          "description": {
+            "en": "An animated listening map of Vltava, in English (Join the Chorus, YouTube)",
+            "cz": "Animovaný průvodce skladbou Vltava, anglicky (Join the Chorus, YouTube)",
+            "zh": "《伏尔塔瓦河》动画导听图，英语（Join the Chorus，YouTube）",
+            "de": "Animierte Hörkarte zur Moldau, auf Englisch (Join the Chorus, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=EfKKIL4FeKc"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-bedricha-smetany",
+        "relation": {
+          "en": "His monument, right beside the river he made famous.",
+          "cz": "Jeho pomník hned vedle řeky, kterou proslavil.",
+          "zh": "他的纪念像，就在他写过的那条河边。",
+          "de": "Sein Denkmal, gleich neben dem Fluss, den er berühmt machte."
+        }
+      },
+      {
+        "slug": "smetana-museum",
+        "relation": {
+          "en": "The museum of his life and work.",
+          "cz": "Muzeum jeho života a díla.",
+          "zh": "讲他一生和作品的博物馆。",
+          "de": "Das Museum zu seinem Leben und Werk."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "The small Provisional Theatre where he conducted later became part of this building.",
+          "cz": "Malé Prozatímní divadlo, kde dirigoval, se později stalo součástí této budovy.",
+          "zh": "他当年指挥的临时剧院，后来并进了这座楼。",
+          "de": "Das kleine Interimstheater, in dem er dirigierte, wurde später Teil dieses Gebäudes."
+        }
+      },
+      {
+        "slug": "palac-lazanskych",
+        "relation": {
+          "en": "He lived in this palace in the 1860s, across the street from the theatre.",
+          "cz": "V 60. letech 19. století v tomhle paláci bydlel, hned naproti divadlu.",
+          "zh": "1860年代他住在这座楼里，剧院就在街对面。",
+          "de": "In den 1860er Jahren wohnte er in diesem Palais, dem Theater gleich gegenüber."
+        }
+      },
+      {
+        "slug": "vysehrad",
+        "relation": {
+          "en": "The first of the six pieces, and the place where he is buried.",
+          "cz": "První ze šesti básní a místo, kde je pohřben.",
+          "zh": "六首里的第一首，也是他安葬的地方。",
+          "de": "Das erste der sechs Stücke und der Ort, an dem er begraben liegt."
+        }
+      },
+      {
+        "slug": "divoka-sarka",
+        "relation": {
+          "en": "The valley of the third piece, where legend sets the trap.",
+          "cz": "Údolí třetí básně, kde se podle pověsti odehrála lest.",
+          "zh": "第三首写的山谷，传说中的埋伏就设在这里。",
+          "de": "Das Tal des dritten Stücks, wo der Sage nach die Falle gestellt wurde."
+        }
+      },
+      {
+        "slug": "tabor",
+        "relation": {
+          "en": "The Hussite town of the fifth piece.",
+          "cz": "Husitské město páté básně.",
+          "zh": "第五首写的胡斯派之城。",
+          "de": "Die Hussitenstadt des fünften Stücks."
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "All six pieces were first played together here on 5 November 1882.",
+          "cz": "5. listopadu 1882 tu poprvé zaznělo všech šest básní najednou.",
+          "zh": "1882年11月5日，六首在这里第一次连着演完。",
+          "de": "Hier erklangen am 5. November 1882 zum ersten Mal alle sechs Stücke zusammen."
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "His grave.",
+          "cz": "Jeho hrob.",
+          "zh": "他的墓在这里。",
+          "de": "Sein Grab."
+        }
+      }
+    ],
+    "startYear": 1876.9,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/M%C3%A1_vlast",
+    "title": {
+      "en": "My Homeland",
+      "cz": "Má vlast",
+      "zh": "我的祖国",
+      "de": "Mein Vaterland"
+    },
+    "year": {
+      "en": "1874–1879",
+      "cz": "1874–1879",
+      "zh": "1874–1879年",
+      "de": "1874–1879"
+    },
+    "summary": {
+      "zh": "[[link:everyone-brings-a-stone-1868]]给国家剧院奠基[[/link]]的时候，贝德里赫·斯美塔那代表音乐家敲了一锤，说捷克人的生命在音乐里。六年后，1874年夏天，他开始听见根本不存在的笛声，接着是没完没了的轰鸣。右耳先聋了，10月的一个夜里，左耳也聋了。那年他五十岁。\n\n当时他是临时剧院的首席指挥。反对他的人正闹着要换掉他，嫌他太像德国的瓦格纳，不够捷克。现在不用闹了，他自己辞了职。剧院每年给他一笔养老金，条件是他以前的四部歌剧随便演，不再另外付钱。\n\n其实，他的捷克语也是半路补的。他从小受的是德语教育，三十六岁用捷克语给朋友写信，先为自己的拼写和语法道歉。[[b]]可后来大家公认最“捷克”的音乐，就是他写的。[[/b]]\n\n耳朵聋掉的时候，他手上有一首曲子正写到一半，叫《维谢赫拉德》，讲的是[[link:founding-of-vysehrad]]传说中捷克人最早的王城[[/link]]。他在谱子上注了一笔：“耳病之中。”写完才歇了一天，他又动手写下一首，十九天写完，再注一笔：“已经全聋。”[[b]]这一首，就是《伏尔塔瓦河》。[[/b]]\n\n两股泉水汇成一条河，流过打猎的森林、乡下的婚礼和月光下的水仙女，冲过急流，最后宽宽地流进布拉格。这段旋律是从哪儿来的，到今天也没吵清楚。有人说是捷克儿歌《小猫钻洞》，有人说是他在瑞典工作时听来的，还有人说是一首意大利老歌。\n\n布拉格的开销太大，1876年，他搬到乡下的女儿家，住在林务官的房子里。村里的孩子叫他“乐长先生”，他每次从布拉格回来，都给他们带崭新的硬币。他在那里写完了歌剧《吻》，故事来自[[link:two-debts-1871]]斯韦特拉[[/link]]的小说。只是耳朵里的声音，从来没有停过：\n\n[[quote:0]]\n\n那套曲子，他也接着往下写：有[[link:girls-war]]沙尔卡设下的埋伏[[/link]]，有波希米亚的田野和森林，有[[link:the-rise-of-tabor-1419]]塔博尔[[/link]]的胡斯派战歌。最后一首叫《布拉尼克》，是布拉格东南边乡下的一座山，跟布拉格的布拉尼克区不是一回事。老传说讲，圣瓦茨拉夫的骑士睡在山里，等祖国最危急的那一天出来救人。[[b]]斯美塔那让胡斯派的战士睡了进去。[[/b]]\n\n1879年，六首写完，合起来叫《我的祖国》，献给布拉格。\n\n1882年11月5日，六首第一次连着演，地点在若菲因岛。每演完一首，全场都站起来鼓掌。演到最后，人们挥着帽子和围巾，舍不得跟他告别。他就在现场，看得见，听不见。\n\n一年半以后，他在布拉格的一家精神病院去世，葬在维谢赫拉德，就是第一首写的那个地方。如今每年5月12日，他的忌日，“布拉格之春”音乐节都用《我的祖国》开场。[[b]]捷克人没有不会哼这条河的，只有写它的人，一次也没听过。[[/b]]",
+      "en": "When [[link:everyone-brings-a-stone-1868]]the foundation stone of the National Theatre was laid[[/link]], Bedřich Smetana struck it with a hammer on behalf of the musicians and said that the life of the Czechs was in music. Six years later, in the summer of 1874, he began to hear a flute that was not there, and then a roaring that would not stop. The right ear went first. One night in October the left ear went too. He was fifty.\n\nHe was chief conductor of the Provisional Theatre at the time. His opponents were busy trying to have him replaced, because he sounded too much like the German Wagner and not Czech enough. Now they could stop, for he resigned himself. The theatre gave him a yearly pension, on condition that it could play his first four operas without paying him any more for them.\n\nHis Czech, as it happens, was something he had caught up on later. He had been schooled in German, and when he wrote to a friend in Czech at the age of thirty-six, he began by apologising for his spelling and grammar. [[b]]And yet the music that everybody came to call the most Czech of all was his.[[/b]]\n\nWhen he went deaf, he was in the middle of a piece called Vyšehrad, about [[link:founding-of-vysehrad]]the legendary first seat of the Czech rulers[[/link]]. On the score he noted: “Suffering from an ear disease.” He finished it, rested for one day, and began the next. That one took him nineteen days, and he noted again: “Completely deaf.” [[b]]It was Vltava.[[/b]]\n\nTwo springs join to make a river, which runs past a hunt in the forest, a village wedding and water nymphs in the moonlight, tumbles through the rapids and flows broad and calm into Prague. Where the tune came from is still being argued about. Some say it is the Czech children's song about a cat crawling through a hole, some that he picked it up while working in Sweden, and some that it is an old Italian song.\n\nPrague was too expensive, and in 1876 he moved to his daughter's in the country, to live in a forester's house. The village children called him “Mr Bandmaster”, and whenever he came back from Prague he brought them brand-new coins. There he finished his opera The Kiss, from a story by [[link:two-debts-1871]]Karolina Světlá[[/link]]. Only the noise in his ears never stopped:\n\n[[quote:0]]\n\nHe went on with the cycle as well: [[link:girls-war]]the trap set by Šárka[[/link]], the woods and fields of Bohemia, the Hussite battle hymn of [[link:the-rise-of-tabor-1419]]Tábor[[/link]]. The last piece is called Blaník, after a hill in the countryside south-east of Prague. According to the old legend, the knights of Saint Wenceslas sleep inside it until the day when the country needs them most. [[b]]Smetana put the Hussite warriors to sleep there instead.[[/b]]\n\nIn 1879 all six were finished. Together he called them Má vlast, My Homeland, and dedicated them to Prague.\n\nOn 5 November 1882 the six were played together for the first time, on Žofín island. After each of them the whole audience rose and applauded. At the end people waved their hats and scarves and could not bring themselves to part from him. He was there. He could see it, but he could not hear it.\n\nA year and a half later he died in a mental hospital in Prague, and was buried at Vyšehrad, the place of the first piece. Every year on 12 May, the day of his death, the Prague Spring festival opens with My Homeland. [[b]]There is hardly a Czech who cannot hum that river. Only the man who wrote it never heard it once.[[/b]]",
+      "cz": "Když se [[link:everyone-brings-a-stone-1868]]kladl základní kámen Národního divadla[[/link]], poklepal na něj za hudebníky Bedřich Smetana a prohlásil, že v hudbě je život Čechů. O šest let později, v létě 1874, začal slyšet flétnu, která nikde nehrála, a pak hučení, které nepřestávalo. Nejdřív ohluchl na pravé ucho. Jedné říjnové noci i na levé. Bylo mu padesát.\n\nTehdy byl prvním kapelníkem Prozatímního divadla. Odpůrci se ho právě snažili vystrnadit, protože zněl příliš jako Němec Wagner a málo česky. Teď už nemuseli, odešel sám. Divadlo mu dávalo roční penzi a za to smělo hrát jeho první čtyři opery, aniž by mu za ně dál platilo.\n\nOstatně i češtinu doháněl až později. Školy měl německé, a když v šestatřiceti psal příteli česky, hned se omlouval za pravopis a mluvnici. [[b]]A přece hudbu, kterou všichni pokládají za nejčeštější, napsal právě on.[[/b]]\n\nKdyž ohluchl, měl rozepsanou skladbu Vyšehrad o [[link:founding-of-vysehrad]]bájném prvním sídle českých knížat[[/link]]. Do partitury si poznamenal: „V stavu ušní choroby.“ Dopsal ji, den si odpočinul a začal další. Té věnoval devatenáct dní a připsal: „Jsa úplně hluchým.“ [[b]]Byla to Vltava.[[/b]]\n\nDva prameny se spojí v řeku, ta teče kolem lesního honu, vesnické svatby a rusalek v měsíčním světle, prožene se peřejemi a široce a klidně vplyne do Prahy. Odkud se ta melodie vzala, o tom se lidé přou dodnes. Jedni říkají, že je to Kočka leze dírou, druzí, že ji pochytil, když pracoval ve Švédsku, a další, že je to stará italská píseň.\n\nPraha byla drahá, a tak se v roce 1876 odstěhoval k dceři na venkov, do myslivny. Děti z vesnice mu říkaly „pan kapelník“ a on jim z Prahy vozil novoučké krejcary. Tam dopsal operu Hubička podle povídky [[link:two-debts-1871]]Karoliny Světlé[[/link]]. Jen hluk v uších nikdy neustal:\n\n[[quote:0]]\n\nPokračoval i v cyklu: přišla [[link:girls-war]]Šárčina lest[[/link]], české luhy a háje i husitský chorál [[link:the-rise-of-tabor-1419]]Tábora[[/link]]. Poslední báseň se jmenuje po hoře Blaník, která leží na venkově jihovýchodně od Prahy. Podle staré pověsti v ní spí svatováclavští rytíři a čekají, až bude vlasti nejhůř. [[b]]Smetana tam místo nich uložil husitské bojovníky.[[/b]]\n\nV roce 1879 bylo všech šest hotových. Dohromady je nazval Má vlast a věnoval je Praze.\n\n5. listopadu 1882 se všech šest hrálo poprvé za sebou, na Žofíně. Po každé básni celý sál vstal a tleskal. Na konci lidé mávali klobouky a šátky a nemohli se s ním rozloučit. Byl u toho. Viděl to, ale neslyšel.\n\nO rok a půl později zemřel v pražském ústavu pro choromyslné a pohřbili ho na Vyšehradě, tam, kde se odehrává první báseň. Každý rok 12. května, v den jeho smrti, zahajuje Má vlast Pražské jaro. [[b]]Tu řeku si umí zabroukat snad každý Čech. Jen ten, kdo ji napsal, ji nikdy neslyšel.[[/b]]",
+      "de": "Als [[link:everyone-brings-a-stone-1868]]der Grundstein des Nationaltheaters gelegt wurde[[/link]], schlug Bedřich Smetana im Namen der Musiker mit dem Hammer darauf und sagte, das Leben der Tschechen liege in der Musik. Sechs Jahre später, im Sommer 1874, begann er eine Flöte zu hören, die niemand spielte, und dann ein Dröhnen, das nicht mehr aufhörte. Zuerst ertaubte er auf dem rechten Ohr, in einer Oktobernacht auch auf dem linken. Er war fünfzig.\n\nDamals war er erster Kapellmeister am Interimstheater. Seine Gegner versuchten gerade, ihn loszuwerden, weil er zu sehr nach dem Deutschen Wagner klang und nicht tschechisch genug. Das war nun nicht mehr nötig, er ging von selbst. Das Theater zahlte ihm eine jährliche Pension und durfte dafür seine ersten vier Opern spielen, ohne ihm weiter etwas dafür zu geben.\n\nAuch sein Tschechisch hatte er übrigens erst später nachgeholt. Er war auf Deutsch unterrichtet worden, und als er mit sechsunddreißig einem Freund auf Tschechisch schrieb, entschuldigte er sich gleich für Rechtschreibung und Grammatik. [[b]]Und doch ist die Musik, die allen als die tschechischste gilt, von ihm.[[/b]]\n\nAls er ertaubte, saß er gerade an einem Stück namens Vyšehrad, über [[link:founding-of-vysehrad]]den sagenhaften ersten Sitz der tschechischen Herrscher[[/link]]. In die Partitur schrieb er: „Im Zustand der Ohrenkrankheit.“ Er beendete es, ruhte einen Tag und begann das nächste. Dafür brauchte er neunzehn Tage und vermerkte: „Völlig taub.“ [[b]]Es war die Moldau.[[/b]]\n\nZwei Quellen vereinigen sich zu einem Fluss, der an einer Jagd im Wald, einer Dorfhochzeit und Nixen im Mondschein vorbeifließt, durch die Stromschnellen stürzt und breit und ruhig nach Prag strömt. Woher die Melodie stammt, darüber wird bis heute gestritten. Die einen sagen, aus dem tschechischen Kinderlied von der Katze, die durch ein Loch kriecht, die anderen, er habe sie bei seiner Arbeit in Schweden aufgeschnappt, und wieder andere, sie sei ein altes italienisches Lied.\n\nPrag war zu teuer, und 1876 zog er zu seiner Tochter aufs Land, in ein Forsthaus. Die Dorfkinder nannten ihn „Herr Kapellmeister“, und wenn er aus Prag zurückkam, brachte er ihnen nagelneue Münzen mit. Dort beendete er die Oper Der Kuss nach einer Erzählung von [[link:two-debts-1871]]Karolina Světlá[[/link]]. Nur der Lärm in seinen Ohren hörte nie auf:\n\n[[quote:0]]\n\nAuch den Zyklus setzte er fort: mit [[link:girls-war]]Šárkas Falle[[/link]], mit Böhmens Hain und Flur, mit dem hussitischen Kampflied von [[link:the-rise-of-tabor-1419]]Tábor[[/link]]. Das letzte Stück heißt Blaník, nach einem Berg auf dem Land südöstlich von Prag. Der alten Sage nach schlafen darin die Ritter des heiligen Wenzel bis zu dem Tag, an dem das Land sie am dringendsten braucht. [[b]]Smetana legte stattdessen die Hussitenkrieger hinein.[[/b]]\n\n1879 waren alle sechs fertig. Zusammen nannte er sie Má vlast, Mein Vaterland, und widmete sie der Stadt Prag.\n\nAm 5. November 1882 erklangen die sechs zum ersten Mal hintereinander, auf der Sophieninsel. Nach jedem Stück erhob sich der ganze Saal und applaudierte. Am Ende schwenkten die Leute Hüte und Tücher und konnten sich nicht von ihm trennen. Er war dabei. Er sah es, aber er hörte es nicht.\n\nAnderthalb Jahre später starb er in einer Prager Nervenheilanstalt und wurde auf dem Vyšehrad begraben, dort, wo das erste Stück spielt. Jedes Jahr am 12. Mai, seinem Todestag, eröffnet Mein Vaterland das Festival Prager Frühling. [[b]]Diesen Fluss kann wohl jeder Tscheche summen. Nur der Mann, der ihn schrieb, hat ihn kein einziges Mal gehört.[[/b]]"
+    }
+  },
+  // Sources: Jan Neruda, Povídky malostranské, Czech Wikisource (Jak si nakouřil pan Vorel pěnovku; Pan Ryšánek a pan Schlegl; Přivedla žebráka na mizinu; Hastrman; Jak to přišlo, že dne 20. srpna 1849...); Czech Wikipedia (Jan Neruda: addresses, the father's shop from 1838, Konviktská from 1874; Povídky malostranské: first book edition 1878, dates of the stories).
+  {
+    "slug": "tales-of-the-lesser-town-1878",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "He moved across the river, then put all his old neighbours in a book.",
+      "cz": "Odstěhoval se za řeku a pak dal všechny staré sousedy do knihy.",
+      "zh": "他搬到了河对岸，然后把老街坊全写进了书里。",
+      "de": "Er zog über den Fluss und steckte dann alle alten Nachbarn in ein Buch."
+    },
+    "imageCaptions": [
+      {
+        "en": "1878. Neruda stands on Petřín hill with his new book, looking down on the Lesser Town where he lived for decades. In the sky are his old neighbours: the gentlemen who do not speak, the beggar shut out, the schoolboys about to destroy Austria, and the Water Sprite throwing out his stones.",
+        "cz": "Rok 1878. Neruda stojí na Petříně s novou knihou a dívá se na Malou Stranu, kde žil desítky let. Na obloze jsou jeho staří sousedé: pánové, kteří spolu nemluví, žebrák za zavřenými dveřmi, studentíci, co chtějí rozbořit Rakousko, a hastrman, který vyhazuje své kameny.",
+        "zh": "1878年，聂鲁达拿着新书《小城故事》，站在佩特任山上，望着他住过几十年的小城区。天上是书里的老街坊：互不说话的老先生、被关在门外的乞丐、要摧毁奥地利的中学生，还有扔石头的“水怪”。",
+        "de": "1878. Neruda steht mit seinem neuen Buch auf dem Petřín und blickt auf die Kleinseite, wo er jahrzehntelang lebte. Am Himmel seine alten Nachbarn: die Herren, die nicht miteinander reden, der ausgesperrte Bettler, die Schüler, die Österreich zerstören wollen, und der Wassermann, der seine Steine hinauswirft."
+      }
+    ],
+    "images": [
+      "/history/tales-of-the-lesser-town-1878.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "In those days, when a countryman had not been in Prague for perhaps twenty years and then came through the Strahov Gate into Ostruhová Street, the merchant was on the same corner as twenty years before, the baker under the same sign and the grocer in the same house.",
+          "cz": "Tenkrát, když venkovan snad po dvacet let nebyl v Praze a pak Strahovskou branou přišel do Ostruhové ulice, byl zde kupec na témž rohu jako před dvaceti lety, pekař pod tímž štítem a hokynář v tomtéž domě.",
+          "zh": "那时候，要是有个乡下人大概二十年没来布拉格，再从斯特拉霍夫门走进马刺街，就会看到：商店还在二十年前的那个街角，面包师还挂着同一块招牌，杂货铺还在同一栋房子里。",
+          "de": "Wenn damals ein Bauer vielleicht zwanzig Jahre nicht in Prag gewesen war und dann durch das Strahover Tor in die Spornergasse kam, war der Kaufmann an derselben Ecke wie vor zwanzig Jahren, der Bäcker unter demselben Schild und der Krämer im selben Haus."
+        },
+        "attribution": {
+          "en": "Jan Neruda, How Mr Vorel Broke In His Meerschaum, 1876",
+          "cz": "Jan Neruda, Jak si nakouřil pan Vorel pěnovku, 1876",
+          "zh": "扬·聂鲁达，《沃雷尔先生的海泡石烟斗》，1876年",
+          "de": "Jan Neruda, Wie sich Herr Vorel seine Meerschaumpfeife anrauchte, 1876"
+        }
+      },
+      {
+        "text": {
+          "en": "I have never seen a meerschaum so beautifully smoked. Just look at it!",
+          "cz": "Tak krásně nakouřenou pěnovku jsem ještě neviděl — podívejte se!",
+          "zh": "抽得这么漂亮的海泡石烟斗，我还从来没见过。你们快看！",
+          "de": "Eine so schön angerauchte Meerschaumpfeife habe ich noch nie gesehen. Schauen Sie nur!"
+        },
+        "attribution": {
+          "en": "The police commissioner, in the same story",
+          "cz": "Policejní komisař v téže povídce",
+          "zh": "警察局长，同一篇故事",
+          "de": "Der Polizeikommissar in derselben Geschichte"
+        }
+      },
+      {
+        "text": {
+          "en": "I no longer know what Austria had done wrong at the time, but I do not doubt in the least that the decision was taken after deep reflection.",
+          "cz": "Nevím už ani, čím se tenkráte Rakousko provinilo, ale nepochybuju ani dost málo, že rozhodnuto tak po úvaze hluboké.",
+          "zh": "奥地利当时到底犯了什么错，我已经不记得了，不过我一点也不怀疑，这个决定是经过深思熟虑的。",
+          "de": "Ich weiß nicht mehr, was Österreich damals verbrochen hatte, aber ich zweifle nicht im Geringsten, dass der Beschluss nach reiflicher Überlegung gefasst wurde."
+        },
+        "attribution": {
+          "en": "Jan Neruda, How It Came About That Austria Was Not Destroyed on 20 August 1849 at Half Past Twelve",
+          "cz": "Jan Neruda, Jak to přišlo, že dne 20. srpna 1849, o půl jedné s poledne, Rakousko nebylo rozbořeno",
+          "zh": "扬·聂鲁达，《1849年8月20日中午十二点半，奥地利为什么没有被摧毁》",
+          "de": "Jan Neruda, Wie es kam, dass Österreich am 20. August 1849 um halb eins mittags nicht zerstört wurde"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Mala Strana",
+          "description": {
+            "en": "Twenty places to see in the Lesser Town, in English (Real Prague Guides, YouTube)",
+            "cz": "Dvacet míst na Malé Straně, anglicky (Real Prague Guides, YouTube)",
+            "zh": "小城区值得一看的二十个地方，英语（Real Prague Guides，YouTube）",
+            "de": "Zwanzig sehenswerte Orte auf der Kleinseite, auf Englisch (Real Prague Guides, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=Xa9jMPDb_nM"
+        },
+        {
+          "label": "Povídky malostranské",
+          "description": {
+            "en": "All thirteen stories in the original Czech (Wikisource)",
+            "cz": "Všech třináct povídek v původním znění (Wikizdroje)",
+            "zh": "十三个故事的捷克语原文（维基文库）",
+            "de": "Alle dreizehn Geschichten im tschechischen Original (Wikisource)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Pov%C3%ADdky_malostransk%C3%A9"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "socha-jana-nerudy-petrin",
+        "relation": {
+          "en": "His statue, on the slope above the streets he wrote about.",
+          "cz": "Jeho socha na svahu nad ulicemi, o kterých psal.",
+          "zh": "他的雕像，就在山坡上，底下是他写过的那些街道。",
+          "de": "Sein Denkmal am Hang über den Gassen, von denen er schrieb."
+        }
+      },
+      {
+        "slug": "nerudova",
+        "relation": {
+          "en": "Ostruhová in the book. It has carried his name since 1895.",
+          "cz": "V knize Ostruhová. Od roku 1895 nese jeho jméno.",
+          "zh": "书里的马刺街，1895年起改用他的名字。",
+          "de": "Im Buch die Spornergasse. Seit 1895 trägt sie seinen Namen."
+        }
+      },
+      {
+        "slug": "dum-u-dvou-sluncu",
+        "relation": {
+          "en": "The house where he grew up. His father's tobacco shop was here too.",
+          "cz": "Dům, kde vyrůstal a kde měl otec trafiku.",
+          "zh": "他长大的那栋房子，父亲的烟草铺也在这里。",
+          "de": "Das Haus, in dem er aufwuchs und sein Vater den Tabakladen hatte."
+        }
+      },
+      {
+        "slug": "ujezd",
+        "relation": {
+          "en": "Neruda was born here, in the barracks. In the book, Mr Vojtíšek freezes to death beside them.",
+          "cz": "Neruda se tu narodil v kasárnách. V knize u nich zmrzne pan Vojtíšek.",
+          "zh": "聂鲁达就出生在这条街的兵营里。书中的沃伊季谢克先生，冻死在兵营旁边。",
+          "de": "Hier in der Kaserne wurde Neruda geboren. Im Buch erfriert neben ihr Herr Vojtíšek."
+        }
+      }
+    ],
+    "startYear": 1878,
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pov%C3%ADdky_malostransk%C3%A9",
+    "title": {
+      "en": "Tales of the Lesser Town",
+      "cz": "Povídky malostranské",
+      "zh": "小城故事",
+      "de": "Kleinseitner Geschichten"
+    },
+    "year": {
+      "en": "1878",
+      "cz": "1878",
+      "zh": "1878年",
+      "de": "1878"
+    },
+    "summary": {
+      "zh": "作家扬·聂鲁达和斯韦特拉断了来往，后来一直没有结婚。在街上遇见她，[[link:two-debts-1871]]他就脱帽致意[[/link]]。1878年，他四十多岁，已经是《国民报》的名笔，出了一本书。书里写的，是认识她以前的日子。\n\n聂鲁达在小城区长大，那是布拉格城堡脚下斜坡上的一片老街。它跟老城只隔一条河，可在老街坊嘴里，对岸就是“水那边”。[[b]]这里是首都，过的却是小镇的日子。[[/b]]\n\n他四岁搬到这里的马刺街。父亲是退伍炮兵，开了一间小烟草铺。开小铺子的人家，消息总是灵通的。\n\n如今他自己也住到了“水那边”。他把小时候记得的人写成十三个故事，合成一本书，就叫《小城故事》。书里的马刺街是这样的：\n\n[[quote:0]]\n\n什么都不变，人也不变。两位老先生爱过同一个女人，一个娶了她，另一个记了仇。两人每天傍晚在同一家酒馆、同一张小桌边坐两个钟头，[[b]]十一年没说过一句话。[[/b]]直到有一天，一个忘了带烟叶，另一个把自己的烟袋推了过去。\n\n可是闲话也能杀人。老乞丐沃伊季谢克人人喜欢，直到有人造谣，说他在水那边有两栋房子。门一扇扇关上了。二月的一个清晨，人们发现他冻死在街上，连件衬衫都没有。\n\n沃雷尔先生从乡下来，开了一家粮铺，偏偏开在从来没有过铺子的地方。一位小姐说，店里全是他的烟斗味。到了晚上，整条街都管他叫“熏粮铺的”，再也没有街坊进门。几个月后，他上吊了。警察局长从他口袋里摸出一支海泡石烟斗，这种烟斗本来是白的，抽得越久，颜色越漂亮。局长对着光看了看：\n\n[[quote:1]]\n\n聂鲁达也没放过自己。书里有四个中学生，决定在1849年8月20日中午十二点半摧毁奥地利，带头的就是“我”。他们的军火是一把手枪，没有火药。买火药的钱交给了一个卖鸡的老汉，老汉喝醉了，被警察领走。[[b]]帝国逃过一劫。[[/b]]\n\n[[quote:2]]\n\n还有一位老先生，穿绿色燕尾服，总念叨大海，外号“水怪”。捷克传说里的水怪，就爱穿绿的。大家都说他藏着一屋子宝石。有一天，他捧着一盒去请教授估价，才知道几乎全不值钱。\n\n半夜里，他打开窗，抓起石头往外扔。亲戚赶来拦住他，说：有您在，我们不就很富有了吗？\n\n聂鲁达小时候，也[[link:citizens-of-prague-400-million-years-ago-1846]]把自己的宝贝石头扔出过窗外[[/link]]。那一次，可没有人对他说这样的话。",
+      "en": "After the break with Karolina Světlá, the writer Jan Neruda never married. When he met her in the street, [[link:two-debts-1871]]he raised his hat[[/link]]. In 1878, in his forties and by now a star writer of Národní listy, he brought out a book. It was about the days before he knew her.\n\nNeruda grew up in the Lesser Town, an old quarter on the slope below Prague Castle. Only a river parts it from the Old Town, but to the old neighbours the far bank was \"over the water\". [[b]]This was a capital city, living the life of a small town.[[/b]]\n\nHe came to live here, in Ostruhová Street, when he was four. His father, a retired gunner, opened a little tobacco shop. A family with a small shop is always well informed.\n\nNow he lived \"over the water\" himself. He turned the people he remembered from childhood into thirteen stories and put them in one book, Tales of the Lesser Town. This is Ostruhová Street as he tells it:\n\n[[quote:0]]\n\nNothing changed, and nor did the people. Two old gentlemen had loved the same woman. One married her, the other bore the grudge. Every evening they sat for two hours in the same pub at the same small table, and [[b]]for eleven years they did not say a word to each other.[[/b]] Then one day one of them forgot his tobacco, and the other pushed his own pouch across.\n\nBut gossip could also kill. Everyone was fond of the old beggar Mr Vojtíšek, until somebody spread the word that he owned two houses over the water. One by one the doors closed. Early one February morning he was found frozen to death in the street, without even a shirt.\n\nMr Vorel came from the country and opened a shop selling flour and groats, in a house where there had never been a shop. A young lady remarked that the place was full of his pipe smoke. By evening the whole street was calling him \"the smoked grocer\", and no neighbour came in again. A few months later he hanged himself. The police commissioner drew a meerschaum pipe from his pocket. Such pipes start out white, and the longer they are smoked, the finer the colour. He held it up to the light:\n\n[[quote:1]]\n\nNeruda did not spare himself either. In one story four schoolboys resolve to destroy Austria on 20 August 1849, at half past twelve, and their leader is \"I\". Their arsenal is one pistol and no gunpowder. The money for powder goes to an old man who sells chickens. He gets drunk and is led away by a policeman. [[b]]The Empire has a narrow escape.[[/b]]\n\n[[quote:2]]\n\nThen there is the old gentleman in a green tailcoat who is always sighing for the sea. They call him the Water Sprite, because in Czech legend water sprites wear green. Everyone says he has a room full of jewels. One day he takes a box of them to a professor to be valued, and learns that almost none are worth anything.\n\nAt midnight he opens the window and starts throwing the stones out. A relative hurries in to stop him, and says: are we not rich because we have you?\n\nAs a boy, Neruda too [[link:citizens-of-prague-400-million-years-ago-1846]]threw his treasured stones out of a window[[/link]]. That time, nobody said anything of the kind to him.",
+      "cz": "Po rozchodu s Karolinou Světlou se spisovatel Jan Neruda nikdy neoženil. Když ji potkal na ulici, [[link:two-debts-1871]]smekl klobouk[[/link]]. V roce 1878, to už mu bylo přes čtyřicet a patřil k hvězdám Národních listů, vydal knihu. Psal v ní o dobách, kdy ji ještě neznal.\n\nNeruda vyrostl na Malé Straně, ve staré čtvrti na svahu pod Pražským hradem. Od Starého Města ji dělí jen řeka, ale pro staré sousedy byl druhý břeh „za vodou“. [[b]]Bylo to hlavní město, a žilo se tu jako na malém městě.[[/b]]\n\nDo zdejší Ostruhové ulice se přistěhoval ve čtyřech letech. Otec, vysloužilý dělostřelec, si tu otevřel krámek s tabákem. Kdo má malý krám, ten vždycky všechno ví.\n\nTeď už sám bydlel „za vodou“. Z lidí, které si pamatoval z dětství, udělal třináct příběhů a vydal je v jedné knize: Povídky malostranské. Ostruhová ulice v ní vypadá takhle:\n\n[[quote:0]]\n\nNic se neměnilo a lidé také ne. Dva staří páni kdysi milovali tutéž ženu. Jeden si ji vzal, druhému zůstala zášť. Každý večer spolu seděli dvě hodiny v téže hospodě u téhož stolku a [[b]]jedenáct let na sebe nepromluvili ani slovo.[[/b]] Až si jednou jeden zapomněl tabák a druhý k němu přistrčil svůj váček.\n\nJenže klepy uměly i zabíjet. Starého žebráka pana Vojtíška měli všichni rádi, dokud někdo neroznesl, že má za vodou dva domy. Dveře se zavíraly jedny po druhých. Jednoho únorového rána ho našli na ulici zmrzlého, neměl ani košili.\n\nPan Vorel přišel z venkova a otevřel si krupařský krám v domě, kde nikdy žádný krám nebyl. Jedna slečna poznamenala, že je tam plno kouře z jeho dýmky. Do večera mu celá ulice říkala „uzený krupař“ a ze sousedů už k němu nikdo nepřišel. Po několika měsících se oběsil. Policejní komisař mu vytáhl z kapsy pěnovku. Taková dýmka je zprvu bílá, a čím déle se z ní kouří, tím krásnější má barvu. Podržel ji proti světlu:\n\n[[quote:1]]\n\nNeruda nešetřil ani sebe. V jedné povídce se čtyři studentíci rozhodnou, že 20. srpna 1849 o půl jedné odpoledne rozboří Rakousko, a v čele stojí „já“. Jejich zbrojnice, to je jedna bambitka a žádný prach. Peníze na prach svěří starému prodavači kuřat. Ten se opije a odvede ho policajt. [[b]]Říše vyvázla o vlásek.[[/b]]\n\n[[quote:2]]\n\nA pak je tu starý pán v zeleném fráčku, který pořád vzdychá po moři. Říkají mu hastrman, protože hastrmani přece chodí v zeleném. Všichni tvrdí, že má doma plno drahokamů. Jednou vezme krabici kamenů k profesorovi, aby mu je ocenil, a dozví se, že skoro žádný nemá cenu.\n\nO půlnoci otevře okno a začne kameny vyhazovat. Příbuzný přiběhne, zadrží ho a řekne: copak nejsme bohatí tím, že máme vás?\n\nTaké Neruda jako kluk [[link:citizens-of-prague-400-million-years-ago-1846]]vyhodil své vzácné kameny z okna[[/link]]. Tenkrát mu nikdo nic takového neřekl.",
+      "de": "Nach dem Bruch mit Karolina Světlá heiratete der Schriftsteller Jan Neruda nie. Traf er sie auf der Straße, [[link:two-debts-1871]]zog er den Hut[[/link]]. 1878, mit über vierzig und inzwischen eine der ersten Federn der Zeitung Národní listy, brachte er ein Buch heraus. Es handelte von der Zeit, als er sie noch nicht kannte.\n\nNeruda wuchs auf der Kleinseite auf, einem alten Viertel am Hang unter der Prager Burg. Nur ein Fluss trennt sie von der Altstadt, doch für die alten Nachbarn lag das andere Ufer „überm Wasser“. [[b]]Es war eine Hauptstadt, und man lebte darin wie in einer Kleinstadt.[[/b]]\n\nMit vier Jahren zog er hierher in die Spornergasse. Der Vater, ein ausgedienter Artillerist, eröffnete einen kleinen Tabakladen. Wer einen kleinen Laden hat, ist immer gut unterrichtet.\n\nNun wohnte er selbst „überm Wasser“. Aus den Menschen, an die er sich aus der Kindheit erinnerte, machte er dreizehn Geschichten und gab sie in einem Buch heraus: Kleinseitner Geschichten. So sieht die Spornergasse darin aus:\n\n[[quote:0]]\n\nNichts änderte sich, auch die Menschen nicht. Zwei alte Herren hatten einst dieselbe Frau geliebt. Der eine heiratete sie, dem anderen blieb der Groll. Jeden Abend saßen sie zwei Stunden im selben Gasthaus am selben Tischchen und [[b]]sprachen elf Jahre lang kein Wort miteinander.[[/b]] Bis der eine eines Tages seinen Tabak vergaß und der andere ihm den eigenen Beutel hinschob.\n\nAber Klatsch konnte auch töten. Den alten Bettler Herrn Vojtíšek mochten alle, bis jemand verbreitete, er besitze überm Wasser zwei Häuser. Eine Tür nach der anderen ging zu. An einem Februarmorgen fand man ihn erfroren auf der Straße, nicht einmal ein Hemd hatte er an.\n\nHerr Vorel kam vom Land und eröffnete einen Laden für Mehl und Graupen, in einem Haus, in dem es nie einen Laden gegeben hatte. Ein Fräulein bemerkte, dort sei alles voll von seinem Pfeifenrauch. Bis zum Abend hieß er in der ganzen Gasse „der geräucherte Graupenhändler“, und kein Nachbar kam mehr herein. Ein paar Monate später erhängte er sich. Der Polizeikommissar zog ihm eine Meerschaumpfeife aus der Tasche. Solche Pfeifen sind anfangs weiß, und je länger man sie raucht, desto schöner wird die Farbe. Er hielt sie gegen das Licht:\n\n[[quote:1]]\n\nAuch sich selbst schonte Neruda nicht. In einer Geschichte beschließen vier Schüler, am 20. August 1849 um halb eins Österreich zu zerstören, und ihr Anführer heißt „ich“. Ihr Arsenal besteht aus einer Pistole und keinem Pulver. Das Geld für das Pulver bekommt ein alter Hühnerverkäufer. Der betrinkt sich und wird von einem Polizisten abgeführt. [[b]]Das Kaiserreich kommt noch einmal davon.[[/b]]\n\n[[quote:2]]\n\nUnd dann ist da der alte Herr im grünen Frack, der immerzu nach dem Meer seufzt. Man nennt ihn den Wassermann, denn der trägt in den tschechischen Sagen Grün. Alle sagen, er habe ein Zimmer voller Edelsteine. Eines Tages bringt er eine Schachtel davon zu einem Professor, um sie schätzen zu lassen, und erfährt, dass fast keiner etwas wert ist.\n\nUm Mitternacht öffnet er das Fenster und wirft die Steine hinaus. Ein Verwandter eilt herbei, hält ihn auf und sagt: Sind wir denn nicht reich, weil wir Sie haben?\n\nAuch Neruda [[link:citizens-of-prague-400-million-years-ago-1846]]warf als Junge seine kostbaren Steine aus dem Fenster[[/link]]. Damals sagte niemand so etwas zu ihm."
+    }
+  },
+  // Sources: Czech Wikipedia (Národní divadlo, Požár Národního divadla, Josef Zítek, Libuše: conducted by Adolf Čech, Rudolf left during act two); narodni-divadlo.cz history; cnn.iprima.cz (Národní listy of 13 and 18 Aug 1881, the lists of donors); ct24.ceskatelevize.cz (alarm, water main, expert test for M. Ivanov); dvojka.rozhlas.cz 860th Toulky after Z. Mahler (Smetana not invited, side door, borrowed top hat, own box in 1883; a popular retelling, its date '11 July' is a slip).
+  {
+    "slug": "one-fire-two-openings-1881",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Thirteen years to build, two months to enjoy, one afternoon to burn.",
+      "cz": "Třináct let se stavělo, dva měsíce stálo, za jediné odpoledne shořelo.",
+      "zh": "盖了十三年，用了两个月，烧掉它只要一个下午。",
+      "de": "Dreizehn Jahre gebaut, zwei Monate offen, an einem Nachmittag verbrannt."
+    },
+    "imageCaptions": [
+      {
+        "en": "Left: after the fire the whole country gives money again, and the theatre is rebuilt in two years. Right: 18 November 1883. Libuše has sung her prophecy and the house rises to applaud. Smetana cannot hear it, but he can see it, and a tear runs down his cheek.",
+        "cz": "Vlevo: po požáru se celá země znovu skládá a divadlo je za dva roky obnovené. Vpravo: 18. listopadu 1883. Libuše dozpívala své proroctví a celé hlediště vstává a tleská. Smetana to neslyší, ale vidí, a po tváři mu stéká slza.",
+        "zh": "左：大火之后，全国又一次捐钱，两年就把剧院重新盖好。右：1883年11月18日，莉布谢唱完最后的预言，全场起立鼓掌。斯美塔那听不见，可是他看见了，眼泪流了下来。",
+        "de": "Links: Nach dem Brand spendet das ganze Land noch einmal, und in zwei Jahren steht das Theater wieder. Rechts: 18. November 1883. Libuše hat ihre Prophezeiung gesungen, das ganze Haus steht auf und klatscht. Smetana hört es nicht, aber er sieht es, und eine Träne läuft ihm über die Wange."
+      }
+    ],
+    "images": [
+      "/history/one-fire-two-openings-1881.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "With tears in our eyes and a trembling heart we bring our countrymen this unexpected, terrible news! Our great National Theatre, the pride and at times the only comfort of our sorely tried nation, the work and care of two whole generations… weep, all you who have a Czech heart… it is no more, it is a ruin!",
+          "cz": "Se slzami v očích, s chvějícím srdcem zvěstujeme krajanům svým tuto neočekávanou, strašnou zprávu! Národní naše velké divadlo, tato chlouba a časem jediná potěcha těžce zkoušeného národa našeho, tato práce a starost celých dvou pokolení… ó zalkejte, kdož máte srdce české… ono není více, ono je zříceninou!",
+          "zh": "我们含着眼泪，心在颤抖，向同胞报告这个意外的可怕消息！我们伟大的国家剧院，这个多灾多难的民族的骄傲，有时也是它唯一的安慰，整整两代人的心血……哭吧，每一个有捷克心的人……它不在了，它成了废墟！",
+          "de": "Mit Tränen in den Augen und bebendem Herzen verkünden wir unseren Landsleuten diese unerwartete, schreckliche Nachricht! Unser großes Nationaltheater, der Stolz und zuzeiten der einzige Trost unserer schwer geprüften Nation, die Arbeit und Sorge zweier ganzer Generationen… weint, die ihr ein tschechisches Herz habt… es ist nicht mehr, es ist eine Ruine!"
+        },
+        "attribution": {
+          "en": "Národní listy, 13 August 1881",
+          "cz": "Národní listy, 13. srpna 1881",
+          "zh": "《国民报》，1881年8月13日",
+          "de": "Národní listy, 13. August 1881"
+        }
+      },
+      {
+        "text": {
+          "en": "My dear Czech nation shall not perish, it shall gloriously overcome the terrors of hell!",
+          "cz": "Můj drahý národ český neskoná, on pekla hrůzy slavně překoná!",
+          "zh": "我亲爱的捷克民族不会灭亡，地狱的恐怖，它也会光荣地战胜！",
+          "de": "Mein teures tschechisches Volk wird nicht vergehen, die Schrecken der Hölle wird es ruhmreich bestehen!"
+        },
+        "attribution": {
+          "en": "Bedřich Smetana, Libuše, the closing prophecy",
+          "cz": "Bedřich Smetana, Libuše, závěrečné proroctví",
+          "zh": "贝德里赫·斯美塔那，《莉布谢》，剧终的预言",
+          "de": "Bedřich Smetana, Libuše, die Prophezeiung am Schluss"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1868–1883",
+          "description": {
+            "en": "The theatre a nation built twice (NYKF, YouTube)",
+            "cz": "Divadlo, které národ postavil dvakrát (NYKF, YouTube, anglicky)",
+            "zh": "一个民族盖了两次的剧院（NYKF，YouTube，英语）",
+            "de": "Das Theater, das eine Nation zweimal baute (NYKF, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=XuuuvxodoZg"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "Opened twice, in 1881 and in 1883, both times with Libuše.",
+          "cz": "Otevřelo se dvakrát, 1881 a 1883, a pokaždé Libuší.",
+          "zh": "1881年和1883年两次开幕，演的都是《莉布谢》。",
+          "de": "Zweimal eröffnet, 1881 und 1883, beide Male mit Libuše."
+        }
+      },
+      {
+        "slug": "narodni-trida",
+        "relation": {
+          "en": "The avenue that leads to the theatre and is named after it.",
+          "cz": "Třída, která vede k divadlu a nese jeho jméno.",
+          "zh": "通向剧院的大道，名字也是跟着剧院来的。",
+          "de": "Die Straße, die zum Theater führt und nach ihm heißt."
+        }
+      },
+      {
+        "slug": "sousosi-premysl-a-libuse",
+        "relation": {
+          "en": "Libuše and her Přemysl, the couple from the opera.",
+          "cz": "Libuše a její Přemysl, dvojice z opery.",
+          "zh": "歌剧里的那一对：莉布谢和普热米斯尔。",
+          "de": "Libuše und ihr Přemysl, das Paar aus der Oper."
+        }
+      },
+      {
+        "slug": "pomnik-bedricha-smetany",
+        "relation": {
+          "en": "The composer who sat in the box and heard nothing.",
+          "cz": "Skladatel, který seděl v lóži a nic neslyšel.",
+          "zh": "坐在包厢里，却什么也听不见的作曲家。",
+          "de": "Der Komponist, der in der Loge saß und nichts hörte."
+        }
+      }
+    ],
+    "startYear": 1881.45,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/National_Theatre_(Prague)",
+    "title": {
+      "en": "One Fire, Two Openings",
+      "cz": "Jeden požár, dvě otevření",
+      "zh": "一次大火，两次开幕",
+      "de": "Ein Brand, zwei Eröffnungen"
+    },
+    "year": {
+      "en": "1881–1883",
+      "cz": "1881–1883",
+      "zh": "1881–1883年",
+      "de": "1881–1883"
+    },
+    "summary": {
+      "zh": "1868年，全国各地[[link:everyone-brings-a-stone-1868]]送来石头，给国家剧院奠基[[/link]]。十三年后，剧院还没有完工，却等不及了：皇帝的独子鲁道夫刚结婚，要带新娘来布拉格。\n\n1881年6月11日，剧院提前开幕，演的是斯美塔那的《莉布谢》。女主角就是传说中[[link:libuse-prophecy]]预言了布拉格的那位女大公[[/link]]。舞台上方写着“民族献给自己”，台下坐的却是贵族、将军和宫廷里的人。[[b]]攒了三十年钱的那个民族，没有座位。[[/b]]\n\n作曲家也没有收到请柬。[[link:my-homeland-1874]]他已经聋了六年多[[/link]]，剧院怕他在贵客面前失礼。据说他从侧门溜进去，在后台转来转去，最后有人让他坐进了经理的包厢。幕间，鲁道夫忽然想见见他。他没有礼帽，临时去邻居家借了一顶。皇储夸了他几句，他说：殿下，我听不见。皇储又大声说了一遍，他还是听不见。第二幕没演完，鲁道夫就走了。\n\n演了十二场，剧院关门，继续收尾。8月12日傍晚，屋顶起了火。两个工人刚在上面装好了避雷针。[[b]]避雷针，本来是用来防火的。[[/b]]\n\n那天什么都不对。消防员正在给一位同事送葬。两个人同时发电报报警，信号撞在一起，谁也看不懂。水管前一天裂了，水压不够。屋顶、舞台和观众席全烧了。第二天，报上写道：\n\n[[quote:0]]\n\n法院认定，是那两个工人没把焊接用的炭火浇灭。他们的老板是维也纳的公司，于是很多人说，是德意志人放的火。一百年后有人做了鉴定，说那点炭火点不着屋顶。真正的原因，到今天也没人知道。\n\n废墟还没凉，捐款就来了。《国民报》每天登名单，有人只拿得出一个盾，布拉格市拿出了十八万，皇帝也捐了一万三千。四十七天，一共一百万。[[b]]之前募捐了三十年，也没有募到这么多。[[/b]]\n\n建筑师齐泰克却没有回来。起火的时候，他在国外度蜜月，有人连这也怪他。他交的重建方案被退了回来，他就辞了职，发誓再也不踏进这座剧院。替他盖完的，是他的学生舒尔茨。\n\n1883年11月18日，剧院第二次开幕，有了电灯，演的还是《莉布谢》。这一次，斯美塔那有了自己的包厢。最后一幕，女大公望着远方，说出她的预言：\n\n[[quote:1]]\n\n包厢里的那个人，一个音也没有听见。",
+      "en": "In 1868 people from all over the country [[link:everyone-brings-a-stone-1868]]sent stones for the foundations of the National Theatre[[/link]]. Thirteen years later it was still not finished, but it could not wait. Rudolf, the Emperor's only son, had just married and was bringing his bride to Prague.\n\nOn 11 June 1881 the theatre opened early, with Smetana's Libuše. Its heroine is the legendary princess who [[link:libuse-prophecy]]foretold the city of Prague[[/link]]. Above the stage stood the words \"The Nation to Itself\", but the seats were filled with nobles, generals and people from the court. [[b]]The nation that had been saving up for thirty years had no seat.[[/b]]\n\nNor had the composer been invited. [[link:my-homeland-1874]]He had been deaf for more than six years[[/link]], and the theatre was afraid he would embarrass it in front of the guests. The story goes that he slipped in by a side door and wandered about backstage until somebody let him sit in the directors' box. In the interval Rudolf suddenly wished to meet him. He had no top hat, so one was borrowed from a neighbour. The Crown Prince paid him a compliment. Your Highness, he said, I cannot hear. The Crown Prince said it again, louder. He still could not hear. Before the second act was over, Rudolf had left.\n\nAfter twelve performances the theatre closed so that it could be finished. Early in the evening of 12 August the roof caught fire. Two workmen had just been putting up the lightning conductor. [[b]]Lightning conductors are meant to prevent fires.[[/b]]\n\nEverything went wrong that day. The firemen were at the funeral of a colleague. Two people telegraphed the alarm at the same moment, the signals ran together, and nobody could read them. A water main had burst the day before and there was not enough pressure. The roof, the stage and the auditorium were all destroyed. Next day the paper wrote:\n\n[[quote:0]]\n\nThe court found that the two workmen had not properly put out the charcoal they used for soldering. Their employer was a firm from Vienna, so many people said the Germans had done it. A hundred years later an expert test found that those embers could not have set the roof alight. To this day nobody knows the real cause.\n\nThe ruins were still warm when the money began to come in. Národní listy printed the names every day. Some people could spare only a single gulden, the City of Prague gave a hundred and eighty thousand, and the Emperor gave thirteen thousand too. In forty-seven days it came to a million. [[b]]Thirty years of collecting had not brought in as much.[[/b]]\n\nThe architect Josef Zítek did not come back. When the fire broke out he had been abroad on his honeymoon, and some people blamed him even for that. His plan for the rebuilding was turned down, so he resigned and swore never to set foot in the theatre again. It was finished by his pupil, Josef Schulz.\n\nOn 18 November 1883 the theatre opened for the second time, now with electric light, and again with Libuše. This time Smetana had a box of his own. In the last act the princess looks into the distance and speaks her prophecy:\n\n[[quote:1]]\n\nThe man in the box did not hear a single note.",
+      "cz": "V roce 1868 [[link:everyone-brings-a-stone-1868]]přicházely z celé země kameny do základů Národního divadla[[/link]]. Po třinácti letech ještě nebylo hotové, ale nedalo se čekat. Rudolf, jediný císařův syn, se právě oženil a vezl nevěstu do Prahy.\n\n11. června 1881 se divadlo otevřelo předčasně, a to Smetanovou Libuší. Hrdinkou je bájná kněžna, která [[link:libuse-prophecy]]předpověděla Prahu[[/link]]. Nad jevištěm stálo „Národ sobě“, v sedadlech ale seděla šlechta, generálové a lidé ode dvora. [[b]]Na národ, který třicet let střádal, místo nezbylo.[[/b]]\n\nPozvánku nedostal ani skladatel. [[link:my-homeland-1874]]Byl už přes šest let hluchý[[/link]] a divadlo se bálo, že mu před hosty udělá ostudu. Vypráví se, že proklouzl postranním vchodem a bloudil za jevištěm, až ho pánové usadili v ředitelské lóži. O přestávce si ho Rudolf najednou přál poznat. Neměl cylindr, a tak mu ho někdo půjčil v sousedství. Princ ho pochválil. Výsosti, řekl Smetana, já neslyším. Princ to zopakoval hlasitěji. Neslyšel ani tak. Než skončilo druhé jednání, byl Rudolf pryč.\n\nPo dvanácti představeních se divadlo zavřelo, aby se dodělalo. 12. srpna v podvečer začala hořet střecha. Dva dělníci tam právě dokončili hromosvod. [[b]]Hromosvod má přitom před požárem chránit.[[/b]]\n\nTen den nevyšlo nic. Hasiči byli na pohřbu kolegy. Dva lidé telegrafovali poplach ve stejnou chvíli, signály se slily a nikdo je nepřečetl. Den předtím prasklo potrubí a voda neměla tlak. Shořela střecha, jeviště i hlediště. Druhý den noviny napsaly:\n\n[[quote:0]]\n\nSoud rozhodl, že dělníci špatně uhasili dřevěné uhlí, na kterém si hřáli páječky. Zaměstnávala je vídeňská firma, a tak se hodně říkalo, že divadlo zapálili Němci. O sto let později ukázal znalecký posudek, že od těch uhlíků střecha chytit nemohla. Skutečnou příčinu dodnes nikdo nezná.\n\nSpáleniště ještě nevychladlo a už se sbíralo. Národní listy tiskly jména dárců každý den. Někdo mohl dát jen jedinou zlatku, Praha dala sto osmdesát tisíc a třináct tisíc poslal i císař. Za čtyřicet sedm dní byl pohromadě milion. [[b]]Tolik nevynesly sbírky za celých třicet let předtím.[[/b]]\n\nArchitekt Josef Zítek se ale nevrátil. Když hořelo, byl v cizině na svatební cestě, a někteří mu měli za zlé i to. Jeho plán na obnovu odmítli, a tak odstoupil a zapřisáhl se, že do toho divadla už nikdy nevkročí. Dokončil je jeho žák Josef Schulz.\n\n18. listopadu 1883 se divadlo otevřelo podruhé, tentokrát s elektrickým světlem, a znovu Libuší. Smetana už měl vlastní lóži. V posledním jednání se kněžna zahledí do dálky a věští:\n\n[[quote:1]]\n\nMuž v lóži neslyšel jediný tón.",
+      "de": "1868 [[link:everyone-brings-a-stone-1868]]kamen aus dem ganzen Land Steine für das Fundament des Nationaltheaters[[/link]]. Dreizehn Jahre später war es noch immer nicht fertig, aber es konnte nicht warten. Rudolf, der einzige Sohn des Kaisers, hatte eben geheiratet und brachte seine Braut nach Prag.\n\nAm 11. Juni 1881 wurde das Theater vorzeitig eröffnet, mit Smetanas Libuše. Die Heldin ist die sagenhafte Fürstin, die [[link:libuse-prophecy]]die Stadt Prag vorhersagte[[/link]]. Über der Bühne stand „Die Nation sich selbst“, doch auf den Plätzen saßen Adlige, Generäle und Leute vom Hof. [[b]]Für die Nation, die dreißig Jahre gespart hatte, war kein Platz.[[/b]]\n\nAuch der Komponist war nicht eingeladen. [[link:my-homeland-1874]]Er war seit über sechs Jahren taub[[/link]], und das Theater fürchtete, er könnte es vor den Gästen blamieren. Es heißt, er sei durch einen Seiteneingang hineingeschlüpft und hinter der Bühne umhergeirrt, bis man ihn in der Direktionsloge Platz nehmen ließ. In der Pause wünschte Rudolf ihn plötzlich kennenzulernen. Er hatte keinen Zylinder, also lieh man einen in der Nachbarschaft. Der Kronprinz machte ihm ein Kompliment. Hoheit, sagte er, ich höre nichts. Der Kronprinz wiederholte es lauter. Er hörte noch immer nichts. Ehe der zweite Akt zu Ende war, war Rudolf gegangen.\n\nNach zwölf Vorstellungen schloss das Theater, um fertig gebaut zu werden. Am frühen Abend des 12. August fing das Dach Feuer. Zwei Arbeiter hatten dort eben den Blitzableiter angebracht. [[b]]Ein Blitzableiter soll eigentlich vor Feuer schützen.[[/b]]\n\nAn diesem Tag ging alles schief. Die Feuerwehrleute waren auf der Beerdigung eines Kollegen. Zwei Leute telegrafierten im selben Augenblick Alarm, die Zeichen flossen ineinander, und niemand konnte sie lesen. Am Tag zuvor war ein Wasserrohr geplatzt, und der Druck reichte nicht. Dach, Bühne und Zuschauerraum verbrannten. Am nächsten Tag schrieb die Zeitung:\n\n[[quote:0]]\n\nDas Gericht befand, die beiden Arbeiter hätten die Holzkohle vom Löten nicht richtig gelöscht. Sie waren bei einer Wiener Firma angestellt, und so sagten viele, die Deutschen hätten das Theater angezündet. Hundert Jahre später ergab ein Gutachten, dass diese Glut das Dach gar nicht in Brand setzen konnte. Die wahre Ursache kennt bis heute niemand.\n\nDie Ruine war noch warm, da kam schon das Geld. Národní listy druckte jeden Tag die Namen der Spender. Manche hatten nur einen einzigen Gulden übrig, die Stadt Prag gab hundertachtzigtausend, und auch der Kaiser gab dreizehntausend. In siebenundvierzig Tagen war es eine Million. [[b]]So viel hatten dreißig Jahre Sammeln nicht eingebracht.[[/b]]\n\nDer Architekt Josef Zítek aber kam nicht zurück. Als es brannte, war er im Ausland auf Hochzeitsreise, und manche nahmen ihm sogar das übel. Sein Plan für den Wiederaufbau wurde abgelehnt. Da trat er zurück und schwor, dieses Theater nie wieder zu betreten. Vollendet hat es sein Schüler Josef Schulz.\n\nAm 18. November 1883 wurde das Theater zum zweiten Mal eröffnet, nun mit elektrischem Licht und wieder mit Libuše. Diesmal hatte Smetana eine eigene Loge. Im letzten Akt blickt die Fürstin in die Ferne und spricht ihre Prophezeiung:\n\n[[quote:1]]\n\nDer Mann in der Loge hörte keinen einzigen Ton."
+    }
+  },
+  // Sources: Charles University press release for the 130th anniversary (cuni.cz UK-3925: decree, professors' choice, insignia, Tomek, numbers); Josef Neuwirth, "Blutige Krawalle", Bohemia, 29 June 1881; cs.wikipedia Chuchelská bitva, Německá univerzita v Praze; Masaryk's first lecture 16 Oct 1882.
+  {
+    "slug": "the-university-gets-a-divorce-1882",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "One university became two. Neither would give up the name, so both kept it.",
+      "cz": "Z jedné univerzity byly dvě. Jména se nechtěla vzdát žádná, a tak zůstalo oběma.",
+      "zh": "一所大学分成两所，校名谁也不肯让，只好两边都用。",
+      "de": "Aus einer Universität wurden zwei. Den Namen wollte keine hergeben, also behielten ihn beide."
+    },
+    "imageCaptions": [
+      {
+        "en": "A corridor in the Klementinum, autumn 1882. The German professor on the left studies the ceiling, the Czech professor on the right studies his watch, and neither has seen the other. The students behind them are taking a good look at the other side.",
+        "cz": "Chodba v Klementinu, podzim 1882. Německý profesor vlevo studuje strop, český profesor vpravo studuje hodinky a ani jeden toho druhého neviděl. Studenti za nimi si druhou stranu zvědavě prohlížejí.",
+        "zh": "1882年秋天，克莱门特学院的走廊。左边的德意志教授抬头研究天花板，右边的捷克教授低头看怀表，谁也没看见谁。身后的学生倒是在好奇地打量对面的人。",
+        "de": "Ein Gang im Klementinum, Herbst 1882. Der deutsche Professor links studiert die Decke, der tschechische Professor rechts seine Taschenuhr, und keiner hat den anderen gesehen. Die Studenten hinter ihnen mustern neugierig die andere Seite."
+      }
+    ],
+    "images": [
+      "/history/the-university-gets-a-divorce-1882.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "A little rendezvous in Chuchle this afternoon! Come by four if you can; the screw steamers run all afternoon.",
+          "cz": "Dnes dostaveníčko odpoledne v Chuchli! Kdo můžeš, přijeď do 4 hodin, parníky šroubové jezdí po celé odpoledne.",
+          "zh": "今天下午，胡赫莱见！能来的，四点以前到，螺旋桨汽船整个下午都开。",
+          "de": "Heute Nachmittag Stelldichein in Kuchelbad! Wer kann, komme bis 4 Uhr, die Schraubendampfer fahren den ganzen Nachmittag."
+        },
+        "attribution": {
+          "en": "Notice in Národní listy, 28 June 1881",
+          "cz": "Inzerát v Národních listech, 28. června 1881",
+          "zh": "《国民报》上的启事，1881年6月28日",
+          "de": "Anzeige in den Národní listy, 28. Juni 1881"
+        }
+      },
+      {
+        "text": {
+          "en": "…that there be in Prague one university with German and one with Czech as the language of instruction, and that both continue to use the name Charles-Ferdinand.",
+          "cz": "…aby v Praze existovala jedna univerzita s německým a jedna s českým jazykem vyučovacím a obě nadále užívaly jména Karlo-Ferdinandova.",
+          "zh": "……布拉格应有一所用德语授课的大学，一所用捷克语授课的大学，两所今后都继续使用“查理-斐迪南”这个名字。",
+          "de": "…dass in Prag eine Universität mit deutscher und eine mit böhmischer Unterrichtssprache bestehe und beide weiterhin den Namen Karl-Ferdinands-Universität führen."
+        },
+        "attribution": {
+          "en": "Decree of Emperor Franz Joseph I, 11 April 1881",
+          "cz": "Výnos císaře Františka Josefa I., 11. dubna 1881",
+          "zh": "皇帝弗朗茨·约瑟夫一世的诏令，1881年4月11日",
+          "de": "Erlass Kaiser Franz Josephs I., 11. April 1881"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1911",
+          "description": {
+            "en": "Being German or Jewish in Prague: Einstein at the German University, a talk by Michael Gordin (YouTube)",
+            "cz": "Být v Praze Němcem, nebo Židem: Einstein na německé univerzitě, přednáška Michaela Gordina (YouTube, anglicky)",
+            "zh": "在布拉格当德意志人还是犹太人：德语大学里的爱因斯坦，迈克尔·戈丁讲座（YouTube，英语）",
+            "de": "Deutsch oder jüdisch in Prag: Einstein an der deutschen Universität, Vortrag von Michael Gordin (YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=GXXAj4Dl9vg"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "Two law faculties under one roof, and a great hall used in turns.",
+          "cz": "Dvě právnické fakulty pod jednou střechou a aula, ve které se střídaly.",
+          "zh": "一个屋檐下两个法学院，礼堂轮流用。",
+          "de": "Zwei juristische Fakultäten unter einem Dach und eine Aula, in der man sich abwechselte."
+        }
+      },
+      {
+        "slug": "kostel-narozeni-panny-marie-mala-chuchle",
+        "relation": {
+          "en": "The church of Malá Chuchle, the village where the students fought in 1881.",
+          "cz": "Kostel v Malé Chuchli, kde se v roce 1881 studenti pobili.",
+          "zh": "小胡赫莱的教堂，1881年学生们就是在这个村子里打起来的。",
+          "de": "Die Kirche von Kuchelbad, dem Dorf, in dem sich 1881 die Studenten prügelten."
+        }
+      },
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The Klementinum: two faculties of philosophy and the library they shared.",
+          "cz": "Klementinum: dvě filozofické fakulty a knihovna, o kterou se dělily.",
+          "zh": "克莱门特学院：两个哲学院，和两边共用的图书馆。",
+          "de": "Das Klementinum: zwei philosophische Fakultäten und die gemeinsame Bibliothek."
+        }
+      },
+      {
+        "slug": "prirodovedecka-fakulta-uk",
+        "relation": {
+          "en": "A plaque in Viničná Street remembers Einstein, professor at the German University.",
+          "cz": "Deska ve Viničné ulici připomíná Einsteina, profesora německé univerzity.",
+          "zh": "维尼奇纳街上有块牌子，纪念在德语大学当过教授的爱因斯坦。",
+          "de": "Eine Tafel in der Viničná erinnert an Einstein, Professor der deutschen Universität."
+        }
+      }
+    ],
+    "startYear": 1882.16,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Karl-Ferdinands-Universit%C3%A4t",
+    "title": {
+      "en": "The University Gets a Divorce",
+      "cz": "Univerzita se rozvádí",
+      "zh": "大学分家",
+      "de": "Die Universität lässt sich scheiden"
+    },
+    "year": {
+      "en": "1881–1882",
+      "cz": "1881–1882",
+      "zh": "1881–1882年",
+      "de": "1881–1882"
+    },
+    "summary": {
+      "zh": "1881年6月28日，[[link:one-fire-two-openings-1881]]国家剧院第一次开幕[[/link]]才过了十七天。一个叫“奥地利”的德意志学生社团过二十岁生日，包了一条汽船，去布拉格南边的小胡赫莱喝酒，还请了军乐队。当天的《国民报》上登了一条启事：\n\n[[quote:0]]\n\n下午，捷克学生一群一群地来了，坐进了同一个花园。他们先唱自己的歌，又唱起歌颂皇帝的国歌，起立，脱帽，还捎话过去：我们唱的时候，你们也得站起来。德意志学生对皇帝没意见，可是轮不到捷克人来下命令。他们叫自己的乐队把国歌再奏一遍，自己起劲地唱。安静了一会儿，捷克那边有人喊：把帽子摘下来！德意志学生头上戴的是社团的彩帽，当然不摘。[[b]]两边刚唱完同一首国歌，杯子就飞起来了。[[/b]]\n\n德意志学生把椅子顶在头上，往船那边撤。老板追了出来：椅子得留下。酒瓶和石头跟着飞过来，好几个人伤得很重，有两个当场昏了过去。夜里汽船回到布拉格，桥上还有人等着往下扔石头。后来，这一天有了个名字，叫“胡赫莱之战”。\n\n他们争的是一所大学。课大多用德语上，捷克学生却已经比德意志学生多。德意志教授怕被淹没，提出分家，老字号归自己。捷克教授不答应：查理四世[[link:central-europes-first-university-1348]]1348年办的学校[[/link]]，凭什么只归你们？\n\n最后拍板的是政治。维也纳的首相塔费需要捷克议员支持他，就拿大学来换。打架之前两个多月，皇帝已经点了头：\n\n[[quote:1]]\n\n1882年2月28日，分家写进了法律。1409年，[[link:who-is-jan-hus-1412]]德意志师生一气之下离开了布拉格[[/link]]，这一回谁也不走。1654年，皇帝[[link:two-schools-become-one-1654]]把两所学校并成一所[[/link]]，才有了“查理-斐迪南”这个名字。[[b]]现在一所又变回两所，两所都叫这个名字。[[/b]]\n\n接下来分家产。教授自己选去哪边，选好了，就把研究室和诊所一起带走。教授多半是德意志人，好东西也就多半去了那边。图书馆共用，卡罗利努姆的礼堂轮流用。古老的权杖归德语大学使用，捷克大学只好照着做一套。第一任捷克校长、历史学家托梅克，等到12月19日才正式就职。\n\n捷克大学缺教授，就从维也纳请来一位三十二岁的讲师教哲学。10月16日他上了第一课，讲的是概率。他叫托马斯·马萨里克，太太是[[link:gentlemen-next-door-1865]]那位美国人夏洛特[[/link]]。三十六年后，他的名字会在整个捷克和斯洛伐克地区家喻户晓。\n\n1883年，捷克大学有1481名学生，德语大学有1368名。到1910年，变成了七比三。德语大学成了小的那一所，名气却不小：1911年，那里来了一位新教授，叫爱因斯坦。\n\n两边的法学院都在卡罗利努姆，两边的哲学院都在克莱门特学院。同一个校名，同一栋楼，教授们却几乎不来往。",
+      "en": "On 28 June 1881 the National Theatre had been [[link:one-fire-two-openings-1881]]open for the first time[[/link]] for just seventeen days. A German student corps called Austria was turning twenty. It hired a steamer and a military band and went drinking in Malá Chuchle, south of Prague. That day a notice appeared in the newspaper Národní listy:\n\n[[quote:0]]\n\nIn the afternoon Czech students arrived, group after group, and sat down in the same garden. They sang their own songs, then the anthem in praise of the Emperor, standing, hats off, and sent word across: when we sing it, you stand up too. The Germans had nothing against the Emperor, but they were not going to take orders from Czechs. They had their own band play the anthem again and sang it with gusto. For a while it was quiet. Then someone on the Czech side shouted: caps off! The Germans were wearing the coloured caps of their corps, and of course they kept them on. [[b]]Both sides had only just sung the same anthem, and now the glasses began to fly.[[/b]]\n\nThe Germans retreated towards the boat with chairs over their heads. The landlord came running: the chairs stay here. Bottles and stones followed. Several people were badly hurt, and two were knocked unconscious. When the steamer reached Prague that night, more stones were waiting on a bridge. Later the day got a name, the Battle of Chuchle.\n\nThey were fighting over a university. Most lectures were in German, yet Czech students already outnumbered the Germans. The German professors, afraid of being swamped, proposed a split in which they would keep the old firm. The Czech professors refused: why should [[link:central-europes-first-university-1348]]the school Charles IV founded in 1348[[/link]] belong only to you?\n\nIn the end politics decided. Taaffe, the prime minister in Vienna, needed the votes of the Czech deputies and offered the university in return. More than two months before the brawl, the Emperor had already agreed:\n\n[[quote:1]]\n\nOn 28 February 1882 the split became law. In 1409 [[link:who-is-jan-hus-1412]]German masters and students had left Prague in anger[[/link]]. This time nobody was leaving. In 1654 an emperor had [[link:two-schools-become-one-1654]]merged two schools into one[[/link]], and that was how the name Charles-Ferdinand came about. [[b]]Now the one was two again, and both were called that.[[/b]]\n\nThen came the dividing of the household. Each professor chose a side and took his institute or clinic with him. Most professors were German, so most of the good things went that way. The library was shared, and the great hall of the Karolinum was used in turns. The right to use the ancient sceptres went to the German university, so the Czech one had copies made. Its first rector, the historian Václav Vladivoj Tomek, was not installed until 19 December.\n\nThe Czech university was short of professors, so it called a lecturer of thirty-two from Vienna to teach philosophy. He gave his first lecture on 16 October, on probability. His name was Tomáš Masaryk, and his wife was [[link:gentlemen-next-door-1865]]Charlotte, the American[[/link]]. Thirty-six years later every household in the Czech lands and Slovakia would know his name.\n\nIn 1883 the Czech university had 1,481 students and the German one 1,368. By 1910 it was seven to three. The German university was the smaller one, but not the less famous: in 1911 a new professor arrived there, called Einstein.\n\nBoth law faculties were in the Karolinum, and both faculties of philosophy in the Klementinum. The same name, the same buildings, and the professors hardly ever met.",
+      "cz": "28. června 1881 to bylo teprve sedmnáct dní, co se Národní divadlo [[link:one-fire-two-openings-1881]]poprvé otevřelo[[/link]]. Německý studentský spolek jménem Austria slavil dvacet let. Najal si parník a vojenskou kapelu a vyjel popíjet do Malé Chuchle na jih od Prahy. Týž den vyšel v Národních listech inzerát:\n\n[[quote:0]]\n\nOdpoledne začali po skupinkách přicházet čeští studenti a usadili se ve stejné zahradě. Zpívali své písně, pak i hymnu na oslavu císaře, vestoje a s kloboukem v ruce, a vzkázali druhé straně: až ji budeme zpívat, vstaňte také. Němci proti císaři nic neměli, ale od Čechů si poroučet nenechali. Dali hymnu zahrát znovu vlastní kapelou a zpívali ji s nadšením. Chvíli byl klid. Pak někdo z české strany zakřičel: Čepice dolů! Němci měli na hlavách barevné čepice svého spolku a samozřejmě si je nechali. [[b]]Obě strany právě dozpívaly stejnou hymnu, a už létaly sklenice.[[/b]]\n\nNěmci ustupovali k lodi se židlemi nad hlavou. Přiběhl hostinský: židle zůstanou tady. Za nimi letěly lahve a kameny. Několik lidí bylo těžce zraněno, dva upadli do bezvědomí. Když parník v noci doplul do Prahy, čekaly na něj na mostě další kameny. Později dostal ten den jméno: Chuchelská bitva.\n\nŠlo o univerzitu. Přednášelo se většinou německy, ale českých studentů už bylo víc než německých. Němečtí profesoři se báli, že je Češi převálcují, a navrhli rozdělení, při kterém by stará firma zůstala jim. Čeští profesoři odmítli: proč by [[link:central-europes-first-university-1348]]škola, kterou Karel IV. založil roku 1348[[/link]], měla patřit jen vám?\n\nNakonec rozhodla politika. Předseda vídeňské vlády Taaffe potřeboval hlasy českých poslanců a nabídl za ně univerzitu. Víc než dva měsíce před rvačkou už císař souhlasil:\n\n[[quote:1]]\n\n28. února 1882 se rozdělení stalo zákonem. V roce 1409 [[link:who-is-jan-hus-1412]]němečtí mistři a studenti z Prahy rozzlobeně odešli[[/link]]. Tentokrát neodcházel nikdo. V roce 1654 císař [[link:two-schools-become-one-1654]]spojil dvě školy v jednu[[/link]] a tak vzniklo jméno Karlo-Ferdinandova. [[b]]Teď byly z jedné zase dvě a jmenovaly se tak obě.[[/b]]\n\nPotom se dělila domácnost. Každý profesor si vybral stranu a svůj ústav nebo kliniku vzal s sebou. Většina profesorů byli Němci, a tak tam putovala i většina dobrých věcí. Knihovna zůstala společná a v aule Karolina se obě školy střídaly. Právo užívat starobylá žezla dostala německá univerzita, česká si dala vyrobit kopie. Její první rektor, historik Václav Vladivoj Tomek, byl slavnostně uveden až 19. prosince.\n\nČeské univerzitě chyběli profesoři, a tak povolala z Vídně dvaatřicetiletého docenta, aby učil filozofii. První přednášku měl 16. října, o pravděpodobnosti. Jmenoval se Tomáš Masaryk a jeho ženou byla [[link:gentlemen-next-door-1865]]Američanka Charlotte[[/link]]. Za šestatřicet let bude jeho jméno znát každá domácnost v českých zemích i na Slovensku.\n\nV roce 1883 měla česká univerzita 1481 studentů a německá 1368. V roce 1910 to bylo sedm ku třem. Německá univerzita byla menší, ale ne méně slavná: v roce 1911 tam nastoupil nový profesor, nějaký Einstein.\n\nObě právnické fakulty sídlily v Karolinu, obě filozofické v Klementinu. Stejné jméno, stejné budovy, a profesoři se spolu skoro nestýkali.",
+      "de": "Am 28. Juni 1881 war es erst siebzehn Tage her, dass das Nationaltheater [[link:one-fire-two-openings-1881]]zum ersten Mal eröffnet[[/link]] hatte. Ein deutsches Studentencorps namens Austria wurde zwanzig. Es mietete einen Dampfer und eine Militärkapelle und fuhr zum Trinken nach Kuchelbad, südlich von Prag. Am selben Tag stand in den Národní listy eine Anzeige:\n\n[[quote:0]]\n\nAm Nachmittag kamen tschechische Studenten, Gruppe um Gruppe, und setzten sich in denselben Garten. Sie sangen ihre eigenen Lieder, dann die Hymne auf den Kaiser, stehend und ohne Hut, und ließen ausrichten: Wenn wir sie singen, steht ihr auch auf. Gegen den Kaiser hatten die Deutschen nichts, aber von Tschechen ließen sie sich nichts befehlen. Sie ließen ihre eigene Kapelle die Hymne noch einmal spielen und sangen begeistert mit. Eine Weile war Ruhe. Dann rief jemand auf der tschechischen Seite: Kappen herunter! Die Deutschen trugen die bunten Kappen ihres Corps und behielten sie natürlich auf. [[b]]Eben noch hatten beide Seiten dieselbe Hymne gesungen, nun flogen die Gläser.[[/b]]\n\nDie Deutschen zogen sich mit Stühlen über dem Kopf zum Schiff zurück. Der Wirt kam gelaufen: Die Stühle bleiben hier. Flaschen und Steine flogen hinterher. Mehrere wurden schwer verletzt, zwei verloren das Bewusstsein. Als der Dampfer nachts in Prag ankam, warteten auf einer Brücke weitere Steine. Später bekam der Tag einen Namen: die Kuchelbader Schlacht.\n\nEs ging um eine Universität. Die meisten Vorlesungen waren auf Deutsch, doch tschechische Studenten waren längst in der Überzahl. Die deutschen Professoren fürchteten unterzugehen und schlugen eine Teilung vor, bei der die alte Firma ihnen bliebe. Die tschechischen Professoren lehnten ab: Warum sollte [[link:central-europes-first-university-1348]]die Schule, die Karl IV. 1348 gegründet hat[[/link]], nur euch gehören?\n\nAm Ende entschied die Politik. Taaffe, der Ministerpräsident in Wien, brauchte die Stimmen der tschechischen Abgeordneten und bot dafür die Universität. Mehr als zwei Monate vor der Schlägerei hatte der Kaiser schon zugestimmt:\n\n[[quote:1]]\n\nAm 28. Februar 1882 wurde die Teilung Gesetz. 1409 hatten [[link:who-is-jan-hus-1412]]deutsche Magister und Studenten Prag im Zorn verlassen[[/link]]. Diesmal ging niemand. 1654 hatte ein Kaiser [[link:two-schools-become-one-1654]]zwei Schulen zu einer vereint[[/link]], daher der Name Karl-Ferdinand. [[b]]Nun waren es wieder zwei, und beide hießen so.[[/b]]\n\nDann wurde der Hausrat geteilt. Jeder Professor wählte eine Seite und nahm sein Institut oder seine Klinik mit. Die meisten Professoren waren Deutsche, also ging auch das meiste Gute dorthin. Die Bibliothek blieb gemeinsam, in der Aula des Karolinums wechselte man sich ab. Das Recht, die alten Zepter zu benutzen, bekam die deutsche Universität, die tschechische ließ Kopien anfertigen. Ihr erster Rektor, der Historiker Václav Vladivoj Tomek, wurde erst am 19. Dezember ins Amt eingeführt.\n\nDer tschechischen Universität fehlten Professoren, und so berief sie aus Wien einen zweiunddreißigjährigen Dozenten für Philosophie. Am 16. Oktober hielt er seine erste Vorlesung, über Wahrscheinlichkeit. Er hieß Tomáš Masaryk, und seine Frau war [[link:gentlemen-next-door-1865]]Charlotte, die Amerikanerin[[/link]]. Sechsunddreißig Jahre später sollte jeder Haushalt in den böhmischen Ländern und der Slowakei seinen Namen kennen.\n\n1883 hatte die tschechische Universität 1481 Studenten, die deutsche 1368. 1910 stand es sieben zu drei. Die deutsche Universität war die kleinere, aber nicht die weniger berühmte: 1911 kam ein neuer Professor namens Einstein.\n\nBeide juristischen Fakultäten saßen im Karolinum, beide philosophischen im Klementinum. Derselbe Name, dieselben Gebäude, und die Professoren verkehrten kaum miteinander."
+    }
+  },
+  // Sources: Jan Herben, Boj o podvržené rukopisy (1911; Grégr's insults, the "Maffia", the parody); Karel Čapek, Hovory s T. G. Masarykem (motives, pub, tram, 11:11 vote); cs.wikipedia Spor o rukopisy, Athenaeum (časopis), Jan Gebauer (1893 decree, Seydler).
+  {
+    "slug": "patriotic-fakes-1886",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The poems were wonderful, and the grammar was suspicious.",
+      "cz": "Básně byly nádherné, zato gramatika podezřelá.",
+      "zh": "诗写得真好，可惜语法露了馅。",
+      "de": "Die Gedichte waren wunderbar, nur die Grammatik war verdächtig."
+    },
+    "imageCaptions": [
+      {
+        "en": "A horse tram in Prague, 1886. The passengers are busy cursing the traitor Masaryk. The bearded man in the middle, raising a finger and cursing most earnestly of all, is Masaryk himself. Only the conductor has recognised him.",
+        "cz": "Koňská tramvaj v Praze, 1886. Cestující horlivě nadávají na zrádce Masaryka. Vousatý muž uprostřed, který zvedá prst a nadává ze všech nejvážněji, je Masaryk sám. Poznal ho jen průvodčí.",
+        "zh": "1886年，布拉格的一节有轨马车里，乘客们骂卖国贼马萨里克，骂得正起劲。坐在中间、竖着手指、骂得最认真的大胡子，就是马萨里克本人。只有售票员认出了他。",
+        "de": "Eine Pferdebahn in Prag, 1886. Die Fahrgäste schimpfen eifrig auf den Verräter Masaryk. Der Bärtige in der Mitte, der den Finger hebt und am ernstesten von allen schimpft, ist Masaryk selbst. Nur der Schaffner hat ihn erkannt."
+      }
+    ],
+    "images": [
+      "/history/patriotic-fakes-1886.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "For me the question of the Manuscripts was first of all a moral one. If they are forged, we must confess it before the world. Our pride, our education must not rest on a lie.",
+          "cz": "Pro mne otázka Rukopisů byla v první řadě otázkou mravní – jsou-li podvržené, musíme se z toho před světem vyznat. Naše hrdost, naše výchova nesmí spočívat na lži.",
+          "zh": "对我来说，手稿的问题首先是个道德问题。如果它们是伪造的，我们就必须当着全世界承认。我们的骄傲，我们的教育，不能建立在谎言上。",
+          "de": "Für mich war die Frage der Handschriften zuallererst eine moralische. Sind sie gefälscht, müssen wir uns vor der Welt dazu bekennen. Unser Stolz, unsere Erziehung dürfen nicht auf einer Lüge beruhen."
+        },
+        "attribution": {
+          "en": "Tomáš Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "Tomáš Masaryk, in: Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "托马斯·马萨里克，见卡雷尔·恰佩克《马萨里克谈话录》",
+          "de": "Tomáš Masaryk, in: Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "…he dares to enter the sacred quiet of our Pantheon, to gnaw and defile, like a hyena, the bones of our most famous and best patriots!",
+          "cz": "…odvažuje se až do posvátného zátiší našeho Pantheonu, aby jako hyena ohlodala a zohavila kosti nejslavnějších a nejlepších našich vlastenců!",
+          "zh": "……他竟敢闯进我们先贤祠的神圣净地，像鬣狗一样，啃咬、糟蹋我们最著名、最优秀的爱国者的骨头！",
+          "de": "…er wagt sich bis in die heilige Stille unseres Pantheons, um wie eine Hyäne die Gebeine unserer berühmtesten und besten Patrioten zu benagen und zu schänden!"
+        },
+        "attribution": {
+          "en": "Julius Grégr on Masaryk, Národní listy, 1886",
+          "cz": "Julius Grégr o Masarykovi, Národní listy, 1886",
+          "zh": "尤利乌斯·格雷格尔评马萨里克，《国民报》，1886年",
+          "de": "Julius Grégr über Masaryk, Národní listy, 1886"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1817–1886",
+          "description": {
+            "en": "The forgery a nation believed in: the Czech Manuscripts (Blank Spots, YouTube)",
+            "cz": "Padělek, kterému uvěřil národ: české Rukopisy (Blank Spots, YouTube, anglicky)",
+            "zh": "一个民族相信过的赝品：捷克手稿（Blank Spots，YouTube，英语）",
+            "de": "Die Fälschung, an die eine Nation glaubte: die tschechischen Handschriften (Blank Spots, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=bHBjHKcY6ak"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-tg-masaryka",
+        "relation": {
+          "en": "The professor who would not have his nation be proud of a lie.",
+          "cz": "Profesor, který nechtěl, aby byl jeho národ hrdý na lež.",
+          "zh": "那位不肯让自己的民族靠谎言骄傲的教授。",
+          "de": "Der Professor, der nicht wollte, dass seine Nation auf eine Lüge stolz ist."
+        }
+      },
+      {
+        "slug": "palackeho-most",
+        "relation": {
+          "en": "Its statues, now at Vyšehrad, include Záboj and Slavoj, two heroes from the poems.",
+          "cz": "Mezi jeho sochami, dnes na Vyšehradě, jsou i Záboj a Slavoj, dva hrdinové z básní.",
+          "zh": "桥上的雕像如今在维谢赫拉德，其中的扎博伊和斯拉沃伊，就是诗里的英雄。",
+          "de": "Zu seinen Statuen, heute auf dem Vyšehrad, gehören Záboj und Slavoj, zwei Helden aus den Gedichten."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "It opened, twice, with an opera inspired by one of the poems.",
+          "cz": "Otevřelo se, dokonce dvakrát, operou inspirovanou jednou z básní.",
+          "zh": "两次开幕，演的都是受其中一首诗启发的歌剧。",
+          "de": "Es eröffnete, sogar zweimal, mit einer Oper, die eines der Gedichte angeregt hatte."
+        }
+      },
+      {
+        "slug": "naprstek-museum",
+        "relation": {
+          "en": "The family house of the brewer who told Masaryk what he thought of Masaryk.",
+          "cz": "Rodinný dům sládka, který Masarykovi vyložil, co si myslí o Masarykovi.",
+          "zh": "当着马萨里克的面骂马萨里克的那位啤酒厂老板，老家就在这里。",
+          "de": "Das Familienhaus des Brauers, der Masaryk erklärte, was er von Masaryk hielt."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "The manuscripts are still kept in its library.",
+          "cz": "Rukopisy dodnes uchovává jeho knihovna.",
+          "zh": "两份手稿至今收藏在它的图书馆里。",
+          "de": "Die Handschriften liegen bis heute in seiner Bibliothek."
+        }
+      }
+    ],
+    "startYear": 1886.12,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Manuscripts_of_Dv%C5%AFr_Kr%C3%A1lov%C3%A9_and_of_Zelen%C3%A1_Hora",
+    "title": {
+      "en": "Patriotic Fakes",
+      "cz": "Vlastenecké padělky",
+      "zh": "爱国的假货",
+      "de": "Patriotische Fälschungen"
+    },
+    "year": {
+      "en": "1886",
+      "cz": "1886",
+      "zh": "1886年",
+      "de": "1886"
+    },
+    "summary": {
+      "zh": "1817年，汉卡[[link:ancient-poems-freshly-written-1817]]“找到”了写满古诗的羊皮纸[[/link]]。快七十年过去，这些诗成了民族的传家宝。[[link:farewell-to-the-father-of-the-nation-1876]]帕拉茨基大桥[[/link]]的雕像从诗里挑英雄，国家剧院[[link:one-fire-two-openings-1881]]两次开幕的《莉布谢》[[/link]]，灵感也来自其中一首。谁说它们不对劲，谁就是不爱国。\n\n扬·格鲍尔原来也相信。他是最懂古捷克语的人，读得比谁都细，问题就出在这儿。诗里有许多怪语法，真正的古书里找不到，[[b]]汉卡自己写的东西里倒有。[[/b]]1886年2月，他写了一篇很客气的文章，说手稿需要进一步检验。他自己参与编的学刊不敢登。\n\n肯登的，是[[link:the-university-gets-a-divorce-1882]]三年多前从维也纳请来的马萨里克[[/link]]。他手里有一份杂志，叫《雅典娜神庙》。后来他对作家恰佩克说：\n\n[[quote:0]]\n\n三月，《国民报》的老板格雷格尔开火了，到五月写了将近三十篇。格鲍尔从前还在这家报社当过编辑，照样被说成假惺惺掉眼泪的鳄鱼。轮到马萨里克：\n\n[[quote:1]]\n\n天文学家塞德勒站出来，支持格鲍尔和马萨里克。他用概率算了一遍：诗里这么多怪语法，偏偏跟汉卡写的一样，碰巧的可能性有多大？几乎没有。换句话说，诗是假的。《国民报》说他是小丑，还劝他用这套公式，替菜市场上的太太们算彩票。\n\n报纸骂他们是“文学黑手党”。他们听了挺喜欢，干脆把自己的聚会叫作“黑手党”。有个成员照着手稿的腔调，写了一首大战鞑靼人的新“古诗”，把吵架的两边都编了进去。印刷所怕惹祸，封面上写的是在莱比锡印的。[[b]]这首假古诗很快印了三版。[[/b]]\n\n街上的人可不是开玩笑。有一回，马萨里克在酒馆里等朋友，邻桌有个人说，那个马萨里克收了德国人的钱，来糟蹋捷克的过去。说话的是个啤酒厂老板，[[link:gentlemen-next-door-1865]]纳普尔斯泰克[[/link]]的兄弟，不认识他。马萨里克没有说破，还逗他多说几句。还有一回在有轨马车上，大家骂卖国贼马萨里克，[[b]]他也帮着一起骂。[[/b]]\n\n他付的代价是真的。本来说好三年就升正教授，投票结果是十一比十一，一拖就是十多年。\n\n后来，历史学家和文学家也一个个拿出证据，多数学者不再争了。1893年，维也纳的教育部下令：学校里要把这些诗从古代捷克文学，挪到近代捷克文学。[[b]]诗还是那些诗，只是一下子年轻了五百岁。[[/b]]",
+      "en": "In 1817 Hanka [[link:ancient-poems-freshly-written-1817]]\"found\" parchments full of ancient poems[[/link]]. Almost seventy years later they were a family treasure of the nation. The statues for [[link:farewell-to-the-father-of-the-nation-1876]]Palacký Bridge[[/link]] took heroes from them, and one of them had inspired Libuše, the opera of [[link:one-fire-two-openings-1881]]both openings of the National Theatre[[/link]]. Anyone who said something was wrong with them was no patriot.\n\nJan Gebauer had believed in them too. Nobody knew Old Czech better, and nobody read more closely, and that was the trouble. The poems were full of odd grammar that no genuine old book had. [[b]]Hanka's own writings did.[[/b]] In February 1886 Gebauer wrote a very polite article saying that the manuscripts needed further tests. The journal he helped to edit did not dare to print it.\n\nThe man who did was Masaryk, [[link:the-university-gets-a-divorce-1882]]called from Vienna just over three years before[[/link]]. He had a journal of his own, Athenaeum. Later he told the writer Karel Čapek:\n\n[[quote:0]]\n\nIn March Julius Grégr, the owner of Národní listy, opened fire. By May he had written nearly thirty articles. Gebauer had once been an editor at that very paper, but he was called a crocodile shedding tears all the same. Then it was Masaryk's turn:\n\n[[quote:1]]\n\nThe astronomer August Seydler came out in support of Gebauer and Masaryk. He worked it out with probability: the poems had so many oddities, and Hanka's writings had the same ones. How likely was it that this was pure chance? Hardly at all. In other words, the poems were fakes. Národní listy called him a jester and suggested that he use his formula to help the ladies at the vegetable market with the lottery.\n\nThe paper called them a \"literary Mafia\". They rather liked it, and began to call their meetings the Mafia. One member wrote a new \"ancient\" poem in the style of the manuscripts, about a great battle with the Tatars, and put both sides of the quarrel into it. The printer was afraid of trouble, so the cover said Leipzig. [[b]]This fake went through three editions in no time.[[/b]]\n\nIn the streets it was no joke. Once Masaryk was waiting for a friend in a pub when a man at the next table said that this Masaryk was paid by the Germans to trample on the Czech past. The man owned a brewery, was the brother of [[link:gentlemen-next-door-1865]]Vojta Náprstek[[/link]], and did not recognise him. Masaryk said nothing and egged him on. Another time, on the horse tram, people were cursing the traitor Masaryk, [[b]]and he helped them curse.[[/b]]\n\nThe price he paid was real. He had been promised a full professorship in three years. The vote was eleven to eleven, and it took more than ten.\n\nIn time historians and literary scholars brought their own evidence, one after another, and most scholars stopped arguing. In 1893 the ministry of education in Vienna gave an order: in schools the poems were to be moved from Old Czech literature to modern Czech literature. [[b]]They were the same poems, only suddenly five hundred years younger.[[/b]]",
+      "cz": "V roce 1817 Hanka [[link:ancient-poems-freshly-written-1817]]„našel“ pergameny plné starobylých básní[[/link]]. Po bezmála sedmdesáti letech z nich byl rodinný poklad národa. Sochy pro [[link:farewell-to-the-father-of-the-nation-1876]]Palackého most[[/link]] si z nich braly hrdiny a jedna z nich inspirovala Libuši, operu [[link:one-fire-two-openings-1881]]obou otevření Národního divadla[[/link]]. Kdo řekl, že s nimi něco není v pořádku, nebyl vlastenec.\n\nJan Gebauer jim původně věřil také. Staré češtině nikdo nerozuměl lépe a nikdo nečetl pozorněji, a v tom byl ten háček. V básních byla spousta podivné gramatiky, kterou žádná pravá stará kniha neměla. [[b]]Hankovy vlastní texty ano.[[/b]] V únoru 1886 napsal Gebauer velmi zdvořilý článek, že Rukopisy potřebují další zkoušky. Časopis, který sám pomáhal redigovat, se ho neodvážil otisknout.\n\nOdvážil se Masaryk, [[link:the-university-gets-a-divorce-1882]]kterého před více než třemi lety povolali z Vídně[[/link]]. Měl vlastní časopis, Athenaeum. Později řekl spisovateli Karlu Čapkovi:\n\n[[quote:0]]\n\nV březnu zahájil palbu Julius Grégr, majitel Národních listů. Do května napsal skoro třicet článků. Gebauer v těch novinách kdysi sám redigoval, a přesto z něj byl krokodýl, který prolévá slzy. Pak přišel na řadu Masaryk:\n\n[[quote:1]]\n\nGebauera a Masaryka podpořil astronom August Seydler. Spočítal to pravděpodobností: v básních je tolik podivností a Hanka má ve svých textech tytéž. Jak je pravděpodobné, že je to náhoda? Skoro vůbec. Jinými slovy, básně jsou padělek. Národní listy ho nazvaly šaškem a poradily mu, ať svým vzorcem pomáhá dámám na Zelném trhu s loterií.\n\nNoviny jim říkaly „literární Maffia“. Jim se to docela líbilo a začali tak říkat svým schůzkám. Jeden z nich složil ve stylu Rukopisů novou „starobylou“ báseň o velikém boji s Tatary a dal do ní obě znepřátelené strany. Tiskárna se bála potíží, a tak na obálce stálo Lipsko. [[b]]Tenhle padělek vyšel rychle za sebou třikrát.[[/b]]\n\nNa ulici to žádná legrace nebyla. Jednou čekal Masaryk v hospodě na přítele a muž u vedlejšího stolu vykládal, že je ten Masaryk podplacený od Němců, aby pošlapal českou minulost. Muži patřil pivovar, byl to bratr [[link:gentlemen-next-door-1865]]Vojty Náprstka[[/link]] a nepoznal ho. Masaryk nic neprozradil a ještě ho popichoval. Jindy v koňské tramvaji lidé nadávali na zrádce Masaryka [[b]]a on jim pomáhal.[[/b]]\n\nZaplatil za to doopravdy. Řádným profesorem se měl stát za tři roky. Hlasování dopadlo jedenáct ku jedenácti a trvalo to přes deset let.\n\nPostupně přicházeli s důkazy i historikové a literární vědci, jeden za druhým, a většina učenců se přestala přít. V roce 1893 nařídilo vídeňské ministerstvo vyučování, aby se ve školách básně přesunuly ze staročeské literatury do novočeské. [[b]]Byly to pořád tytéž básně, jen naráz o pět set let mladší.[[/b]]",
+      "de": "1817 [[link:ancient-poems-freshly-written-1817]]„fand“ Hanka Pergamente voller uralter Gedichte[[/link]]. Fast siebzig Jahre später waren sie ein Familienschatz der Nation. Die Statuen für die [[link:farewell-to-the-father-of-the-nation-1876]]Palacký-Brücke[[/link]] holten sich ihre Helden daraus, und eines der Gedichte hatte Libuše angeregt, die Oper [[link:one-fire-two-openings-1881]]beider Eröffnungen des Nationaltheaters[[/link]]. Wer sagte, dass mit ihnen etwas nicht stimmte, war kein Patriot.\n\nAuch Jan Gebauer hatte an sie geglaubt. Niemand verstand mehr vom Alttschechischen, niemand las genauer, und das war das Problem. Die Gedichte steckten voll seltsamer Grammatik, die in keinem echten alten Buch vorkam. [[b]]In Hankas eigenen Texten schon.[[/b]] Im Februar 1886 schrieb er einen sehr höflichen Aufsatz: Die Handschriften müssten weiter geprüft werden. Die Zeitschrift, die er selbst mit herausgab, traute sich nicht, ihn zu drucken.\n\nEs traute sich Masaryk, [[link:the-university-gets-a-divorce-1882]]vor gut drei Jahren aus Wien berufen[[/link]]. Er hatte eine eigene Zeitschrift, das Athenaeum. Später sagte er dem Schriftsteller Karel Čapek:\n\n[[quote:0]]\n\nIm März eröffnete Julius Grégr, der Besitzer der Národní listy, das Feuer. Bis Mai schrieb er fast dreißig Artikel. Gebauer war einst selbst Redakteur dieser Zeitung gewesen, trotzdem war er nun ein Krokodil, das Tränen vergießt. Dann kam Masaryk an die Reihe:\n\n[[quote:1]]\n\nDer Astronom August Seydler stellte sich auf die Seite von Gebauer und Masaryk. Er rechnete es mit der Wahrscheinlichkeit durch: In den Gedichten stecken so viele Seltsamkeiten, und Hankas Texte haben dieselben. Wie wahrscheinlich ist da ein Zufall? So gut wie gar nicht. Mit anderen Worten, die Gedichte sind gefälscht. Die Národní listy nannten ihn einen Hofnarren und rieten ihm, mit seiner Formel den Damen vom Gemüsemarkt beim Lotto zu helfen.\n\nDie Zeitung nannte sie eine „literarische Maffia“. Ihnen gefiel das, und sie nannten ihre Treffen fortan so. Einer von ihnen schrieb im Stil der Handschriften ein neues „uraltes“ Gedicht über eine große Schlacht gegen die Tataren und brachte beide Streitparteien darin unter. Die Druckerei fürchtete Ärger, also stand auf dem Umschlag Leipzig. [[b]]Diese Fälschung erschien rasch in drei Auflagen.[[/b]]\n\nAuf der Straße war es kein Spaß. Einmal wartete Masaryk im Wirtshaus auf einen Freund, und am Nebentisch erklärte ein Mann, dieser Masaryk sei von den Deutschen bezahlt, um die tschechische Vergangenheit in den Schmutz zu treten. Der Mann besaß eine Brauerei, war der Bruder von [[link:gentlemen-next-door-1865]]Vojta Náprstek[[/link]] und erkannte ihn nicht. Masaryk verriet nichts und stachelte ihn noch an. Ein andermal schimpften die Leute in der Pferdebahn auf den Verräter Masaryk, [[b]]und er schimpfte mit.[[/b]]\n\nDer Preis war echt. In drei Jahren hätte er ordentlicher Professor werden sollen. Die Abstimmung endete elf zu elf, und es dauerte über zehn.\n\nMit der Zeit brachten auch Historiker und Literaturforscher ihre Beweise, einer nach dem anderen, und die meisten Gelehrten hörten auf zu streiten. 1893 ordnete das Unterrichtsministerium in Wien an, die Gedichte in den Schulen von der alttschechischen in die neutschechische Literatur zu verschieben. [[b]]Es waren noch dieselben Gedichte, nur auf einen Schlag fünfhundert Jahre jünger.[[/b]]"
+    }
+  },
+  // Sources: denik.cz 4 Sep 2022 (Jan V. Veselý, Věstník Klubu Za starou Prahu 2003: tin plate, millstones); cnn.iprima.cz (Národní politika, Národní listy, 4 Sep 1890); reportermagazin.cz, Pavel Scheufler (eyewitness from Povodeň v Čechách 1890, photo of the evening before, dynamite); ct24; cs.wikipedia Karlův most.
+  {
+    "slug": "charles-bridge-breaks-1890",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "For five hundred years nobody asked what the bridge was standing on.",
+      "cz": "Pět set let se nikdo neptal, na čem ten most vlastně stojí.",
+      "zh": "五百年来，没有人问过，这座桥脚下踩的是什么。",
+      "de": "Fünfhundert Jahre lang fragte niemand, worauf die Brücke eigentlich steht."
+    },
+    "imageCaptions": [
+      {
+        "en": "The morning of 4 September 1890: people have run to the river in the rain and stare at the broken Charles Bridge. Between the two gaps a single pier is left standing, with John the Baptist on top. In the crowd an old man has taken off his hat.",
+        "cz": "Dopoledne 4. září 1890: lidé přiběhli v dešti k řece a dívají se na zbořený Karlův most. Mezi dvěma mezerami zůstal stát jediný pilíř a na něm Jan Křtitel. Starý pán v davu smekl klobouk.",
+        "zh": "1890年9月4日上午，人们冒雨赶到河边，看着断成几截的查理大桥。两个缺口中间，只剩一根桥墩还立着，上面站着施洗约翰。人群里，一位老人摘下了帽子。",
+        "de": "Der Vormittag des 4. September 1890: Die Menschen sind im Regen zum Fluss gelaufen und blicken auf die zerbrochene Karlsbrücke. Zwischen den beiden Lücken steht noch ein einziger Pfeiler, darauf Johannes der Täufer. In der Menge hat ein alter Mann den Hut abgenommen."
+      }
+    ],
+    "images": [
+      "/history/charles-bridge-breaks-1890.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "It was all over in a moment. A few steps ahead of us the stone parapets ran apart to the right and left, as if the bridge had been torn in two in the very middle… I remember quite clearly that some fifteen or twenty people were running with me. When I looked back at the bridge, I saw a yawning gap in the roadway, with ominous clouds of dust drifting in the middle of it.",
+          "cz": "Vše bylo dílem jednoho okamžení. Několik kroků před námi rozběhnou se kamenná zábradlí napravo a nalevo, jako by most byl ve dví právě v polovici roztržen… Pamatuju si zcela dobře, že zároveň se mnou běželo asi 15–20 lidí. Když jsem se pak ohlédl na most, viděl jsem zející prázdnotu komunikační dráhy, uprostřed níž poletovaly zlověstné mraky prachu.",
+          "zh": "一切都在一瞬间。就在我们前面几步远，左右两边的石栏杆突然向两旁裂开，好像桥从正中间被撕成了两半……我记得很清楚，跟我一起跑的大概有十五到二十个人。等我回头看桥，路面上张着一个大口子，不祥的尘土在中间翻滚。",
+          "de": "Alles war das Werk eines Augenblicks. Wenige Schritte vor uns fuhren die steinernen Brüstungen nach rechts und links auseinander, als wäre die Brücke genau in der Mitte entzweigerissen… Ich erinnere mich ganz genau, dass etwa 15 bis 20 Menschen mit mir liefen. Als ich mich dann nach der Brücke umsah, erblickte ich eine gähnende Leere in der Fahrbahn, über der unheilvolle Staubwolken trieben."
+        },
+        "attribution": {
+          "en": "A man who was on the bridge, in The Flood in Bohemia 1890",
+          "cz": "Očitý svědek, Povodeň v Čechách 1890",
+          "zh": "当时走在桥上的人，见《1890年波希米亚洪水》",
+          "de": "Ein Augenzeuge, der auf der Brücke war, in: Die Überschwemmung in Böhmen 1890"
+        }
+      },
+      {
+        "text": {
+          "en": "Many of them thought that now all was lost: if even that giant of stone, whose strength and safety nobody had doubted, could not withstand the raging currents, it would be a foolish hope to rely on the strength of decrepit human dwellings.",
+          "cz": "Mnozí z nich mysleli nejinak, než že teď je všechno ztraceno, že když ani kamenný ten obr, o jehož pevnosti a bezpečnosti nikdo nepochyboval, nemohl odolat dravým proudům, byla by bláhová naděje spoléhat se na pevnost vetchých příbytků lidských.",
+          "zh": "许多人只想到一件事：这下全完了。那个石头巨人，谁也没有怀疑过它的坚固和安全，连它都挡不住激流，还指望人住的破旧房子牢靠，那真是痴心妄想。",
+          "de": "Viele von ihnen dachten nichts anderes, als dass nun alles verloren sei: Wenn selbst jener steinerne Riese, an dessen Festigkeit und Sicherheit niemand gezweifelt hatte, den reißenden Fluten nicht standhielt, wäre es eine törichte Hoffnung, sich auf die Festigkeit altersschwacher menschlicher Behausungen zu verlassen."
+        },
+        "attribution": {
+          "en": "Jan V. Veselý on the people in the flooded houses",
+          "cz": "Jan V. Veselý o lidech v zatopených domech",
+          "zh": "扬·V·韦塞利，写被水围困的居民",
+          "de": "Jan V. Veselý über die Menschen in den überfluteten Häusern"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1890",
+          "description": {
+            "en": "A walk along the river through the history of Prague's floods and bridges (Real Prague Guides, YouTube)",
+            "cz": "Procházka podél řeky dějinami pražských povodní a mostů (Real Prague Guides, YouTube, anglicky)",
+            "zh": "沿河走一趟，讲布拉格的洪水和桥（Real Prague Guides，YouTube，英语）",
+            "de": "Ein Spaziergang am Fluss durch die Geschichte der Prager Hochwasser und Brücken (Real Prague Guides, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=Qz2r_k1o1Zk"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "Three of its arches are not medieval at all, they date from 1892.",
+          "cz": "Tři z jeho oblouků nejsou středověké, jsou z roku 1892.",
+          "zh": "其中三个桥拱不是中世纪的，是1892年重修的。",
+          "de": "Drei seiner Bögen sind gar nicht mittelalterlich, sie stammen von 1892."
+        }
+      },
+      {
+        "slug": "invalidovna-1782562891060",
+        "relation": {
+          "en": "The engineers were quartered here. A memorial to the twenty dead stands in the park in front.",
+          "cz": "Tady byli ženisté ubytovaní. V parku před budovou stojí pomník dvaceti mrtvých.",
+          "zh": "工兵营就驻扎在这里，楼前的公园里立着二十名死者的纪念碑。",
+          "de": "Hier waren die Pioniere untergebracht. Im Park davor steht das Denkmal für die zwanzig Toten."
+        }
+      },
+      {
+        "slug": "velkoprevorsky-mlyn",
+        "relation": {
+          "en": "The mill by the bridge, damaged by the same flood.",
+          "cz": "Mlýn u mostu, který poškodila stejná povodeň.",
+          "zh": "桥边的磨坊，也被这场大水冲坏了。",
+          "de": "Die Mühle an der Brücke, vom selben Hochwasser beschädigt."
+        }
+      },
+      {
+        "slug": "hlavkuv-most",
+        "relation": {
+          "en": "A bridge named after the architect who wanted the old one back as it was.",
+          "cz": "Most pojmenovaný po architektovi, který chtěl ten starý zpátky takový, jaký byl.",
+          "zh": "以那位坚持照原样修老桥的建筑师命名的桥。",
+          "de": "Eine Brücke, benannt nach dem Architekten, der die alte so zurückhaben wollte, wie sie war."
+        }
+      },
+      {
+        "slug": "limnigraf-na-vytoni",
+        "relation": {
+          "en": "After 1890 the city began to keep a closer eye on its river. This is the river's clock.",
+          "cz": "Po roce 1890 začalo město svou řeku lépe hlídat. Tohle jsou její hodiny.",
+          "zh": "1890年以后，城里才认真盯起这条河，这是河的“钟”。",
+          "de": "Nach 1890 begann die Stadt, ihren Fluss genauer zu beobachten. Das hier ist seine Uhr."
+        }
+      }
+    ],
+    "startYear": 1890.68,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Bridge",
+    "title": {
+      "en": "Charles Bridge Breaks",
+      "cz": "Karlův most se zbořil",
+      "zh": "查理大桥断了",
+      "de": "Die Karlsbrücke bricht"
+    },
+    "year": {
+      "en": "1890",
+      "cz": "1890",
+      "zh": "1890年",
+      "de": "1890"
+    },
+    "summary": {
+      "zh": "1890年8月，雨几乎没有停过。9月1日起，又是四天暴雨。伏尔塔瓦河从南边冲下来，把沿岸的木筏和成堆的原木一起卷走，直奔布拉格。\n\n9月3日凌晨，卡尔林的工兵摸黑下河，抢救军队的东西。上游漂来的木筏撞翻了他们的船。[[b]]二十个士兵淹死了。[[/b]]\n\n白天，全城的人都去看水。[[link:the-great-bridge-1357]]查理大桥[[/link]]上挤满了打伞的人，看着原木在桥墩前面越堆越高。没有人替桥担心，1845年和1872年的大水，它都扛过来了。\n\n4日清晨五点半，堤岸上的一个巡警看见一辆马车正从桥上过。突然一声可怕的断裂声，尘土冲上天，两个桥拱掉进了河里。当时走在桥上的一个人说：\n\n[[quote:0]]\n\n“石桥塌了！”消息一条街一条街地传开。有些人家的房子还泡在水里：\n\n[[quote:1]]\n\n大家冒着雨往河边跑，有人哭了起来。九点三刻，第三个桥拱当着几千人的面塌了下去。两个缺口中间，只剩一根孤零零的桥墩，上面站着施洗约翰。另外两位圣人掉进了河里，依纳爵和沙勿略，都是耶稣会的。\n\n那天晚上，水涨到最高，布拉格淹了将近三分之一。报纸说，自从[[link:one-fire-two-openings-1881]]国家剧院那场火[[/link]]，捷克人还没有这样伤心过。桥的事，一连登了好几天。[[b]]淹死的二十个士兵，只有短短几行。[[/b]]\n\n修桥的时候，有位工程师建议把塌掉的三个拱改成两个，让水流得痛快些。建筑师赫拉夫卡要它跟从前一样。老桥墩硬得很，只能用炸药拆，可是地基很浅。工人在底下找到一块锡牌，写着1784年，是[[link:the-river-comes-to-town-1784]]上一次大水[[/link]]以后修桥的人埋的。有一处更老的地基，不过是几块磨盘石，直接铺在泥沙上。[[b]]五百年来谁也没怀疑过的桥，有一只脚踩在沙子里。[[/b]]\n\n此后两年，过桥的人走到缺口，要从旁边的木头便桥绕过去。1892年11月19日，桥又接上了。两位圣人在河底多躺了九年，1901年才被捞上来。",
+      "en": "In August 1890 it hardly ever stopped raining. From 1 September it poured for four more days. The Vltava came down from the south, swept up the rafts and the stacks of timber along its banks, and headed for Prague.\n\nIn the early hours of 3 September army engineers in Karlín went out on the river in the dark to save the army's property. Rafts drifting down from upstream overturned their boats. [[b]]Twenty soldiers drowned.[[/b]]\n\nBy day the whole city went to look at the water. [[link:the-great-bridge-1357]]Charles Bridge[[/link]] was packed with people under umbrellas, watching the logs pile up in front of the piers. Nobody worried about the bridge. It had stood up to the floods of 1845 and 1872.\n\nAt half past five in the morning on the 4th, a policeman on the embankment saw a cab crossing the bridge. Suddenly there was a terrible crack, dust shot into the sky, and two arches fell into the river. A man who was on the bridge said:\n\n[[quote:0]]\n\n“The stone bridge has fallen!” The news went from street to street, and it reached people whose houses were still under water:\n\n[[quote:1]]\n\nPeople ran to the river in the rain, and some of them wept. At a quarter to ten a third arch went down before the eyes of thousands. Between the two gaps one lonely pier was left standing, with John the Baptist on top. Two other saints had gone into the river, Ignatius and Francis Xavier, both Jesuits.\n\nThat evening the water reached its peak, with nearly a third of Prague flooded. Nothing since [[link:one-fire-two-openings-1881]]the fire at the National Theatre[[/link]], it was said, had hurt the Czechs so much. The papers wrote about the bridge for days. [[b]]The twenty drowned soldiers got a few lines.[[/b]]\n\nWhen it came to repairs, one engineer proposed two arches in place of the three, so that the water could pass more easily. The architect Josef Hlávka wanted the bridge as it had been. The old piers were so hard that they had to be blown up, but their foundations were shallow. Down there the workers found a tin plate with the date 1784, left by the men who had mended the bridge after [[link:the-river-comes-to-town-1784]]the last great flood[[/link]]. One older foundation was nothing but millstones, laid straight on sand and mud. [[b]]The bridge that nobody had doubted for five hundred years had one foot in the sand.[[/b]]\n\nFor the next two years people who came to the gap had to go round it on a wooden footway. On 19 November 1892 the bridge was whole again. The two saints lay on the riverbed for another nine years and were not pulled out until 1901.",
+      "cz": "V srpnu 1890 skoro nepřestalo pršet. Od 1. září lilo další čtyři dny. Vltava se přihnala z jihu, pobrala vory i hromady klád na březích a hnala se na Prahu.\n\n3. září v noci vyjeli karlínští ženisté potmě na řeku zachraňovat vojenský majetek. Vory, které připluly shora, jim převrátily lodě. [[b]]Dvacet vojáků se utopilo.[[/b]]\n\nVe dne se šlo celé město dívat na vodu. [[link:the-great-bridge-1357]]Karlův most[[/link]] byl plný lidí s deštníky a ti sledovali, jak se před pilíři vrší klády. O most se nikdo nebál. Velkou vodu v letech 1845 i 1872 vydržel.\n\nČtvrtého o půl šesté ráno viděl strážník na nábřeží, jak po mostě jede drožka. Vtom zaslechl strašlivý praskot, k nebi se vyvalil prach a dva oblouky spadly do řeky. Muž, který po mostě právě šel, vyprávěl:\n\n[[quote:0]]\n\n„Kamenný most se zbořil!“ letělo z ulice do ulice. Dozvěděli se to i lidé, jejichž domy stály ve vodě:\n\n[[quote:1]]\n\nLidé běželi v dešti k řece a někteří plakali. Ve tři čtvrtě na deset se před očima tisíců zřítil třetí oblouk. Mezi oběma mezerami zůstal trčet jediný pilíř a na něm Jan Křtitel. Jiní dva světci skončili v řece, Ignác a František Xaverský, oba jezuité.\n\nVečer voda vystoupila nejvýš a zaplavila skoro třetinu Prahy. Od [[link:one-fire-two-openings-1881]]požáru Národního divadla[[/link]] prý nic Čechy tolik nezabolelo. Noviny psaly o mostě několik dní. [[b]]Na dvacet utonulých vojáků zbylo pár řádků.[[/b]]\n\nPři opravě navrhl jeden inženýr místo tří zřícených oblouků dva, aby voda lépe odtékala. Architekt Josef Hlávka chtěl most takový, jaký býval. Staré pilíře byly tak tvrdé, že se musely trhat dynamitem, jenže základy měly mělké. Dělníci v nich našli cínovou desku s datem 1784. Nechali ji tam ti, kdo most opravovali po [[link:the-river-comes-to-town-1784]]minulé velké vodě[[/link]]. Jeden ještě starší základ tvořily jen mlýnské kameny, položené rovnou na písek a bahno. [[b]]Most, o kterém pět set let nikdo nepochyboval, stál jednou nohou v písku.[[/b]]\n\nDalší dva roky se mezera obcházela po dřevěné lávce. 19. listopadu 1892 byl most zase celý. Oba světci si na dně poleželi ještě devět let, vytáhli je až v roce 1901.",
+      "de": "Im August 1890 hörte es kaum auf zu regnen. Vom 1. September an goss es noch einmal vier Tage. Die Moldau kam von Süden, riss die Flöße und die Holzstapel an den Ufern mit und schoss auf Prag zu.\n\nIn der Nacht zum 3. September fuhren Pioniere in Karolinenthal im Dunkeln auf den Fluss hinaus, um Eigentum der Armee zu retten. Flöße, die von oben kamen, warfen ihre Boote um. [[b]]Zwanzig Soldaten ertranken.[[/b]]\n\nAm Tag ging die ganze Stadt das Wasser ansehen. Die [[link:the-great-bridge-1357]]Karlsbrücke[[/link]] war voller Menschen mit Regenschirmen, die zusahen, wie sich vor den Pfeilern die Stämme türmten. Um die Brücke hatte niemand Angst. Sie hatte die Hochwasser von 1845 und 1872 überstanden.\n\nAm 4. sah ein Polizist am Kai um halb sechs Uhr früh eine Droschke über die Brücke fahren. Plötzlich krachte es furchtbar, Staub schoss in den Himmel, und zwei Bögen stürzten in den Fluss. Ein Mann, der gerade auf der Brücke ging, berichtete:\n\n[[quote:0]]\n\n„Die steinerne Brücke ist eingestürzt!“ Die Nachricht lief von Straße zu Straße und erreichte auch die, deren Häuser noch im Wasser standen:\n\n[[quote:1]]\n\nDie Leute liefen im Regen zum Fluss, manche weinten. Um Viertel vor zehn stürzte vor den Augen von Tausenden ein dritter Bogen ein. Zwischen den beiden Lücken blieb ein einsamer Pfeiler stehen, darauf Johannes der Täufer. Zwei andere Heilige lagen im Fluss, Ignatius und Franz Xaver, beide Jesuiten.\n\nAm Abend stand das Wasser am höchsten, fast ein Drittel von Prag war überflutet. Seit [[link:one-fire-two-openings-1881]]dem Brand des Nationaltheaters[[/link]], hieß es, habe nichts die Tschechen so geschmerzt. Die Zeitungen schrieben tagelang über die Brücke. [[b]]Für die zwanzig ertrunkenen Soldaten blieben ein paar Zeilen.[[/b]]\n\nBeim Wiederaufbau schlug ein Ingenieur vor, die drei eingestürzten Bögen durch zwei zu ersetzen, damit das Wasser besser abfließt. Der Architekt Josef Hlávka wollte die Brücke so, wie sie gewesen war. Die alten Pfeiler waren so hart, dass man sie sprengen musste, doch ihre Fundamente waren flach. Dort unten fanden die Arbeiter eine Zinnplatte mit der Jahreszahl 1784, hinterlassen von denen, die die Brücke nach [[link:the-river-comes-to-town-1784]]dem letzten großen Hochwasser[[/link]] repariert hatten. Ein noch älteres Fundament bestand nur aus Mühlsteinen, direkt auf Sand und Schlamm gelegt. [[b]]Die Brücke, an der fünfhundert Jahre lang niemand gezweifelt hatte, stand mit einem Fuß im Sand.[[/b]]\n\nIn den nächsten zwei Jahren musste man die Lücke auf einem hölzernen Steg umgehen. Am 19. November 1892 war die Brücke wieder ganz. Die beiden Heiligen lagen noch neun Jahre länger auf dem Grund des Flusses und wurden erst 1901 geborgen."
+    }
+  },
+  // Sources: J. Menhard, thesis, Charles University 2021 (Neruda via Novák 1921; "bubenečský jarmark" via Kronbauer 1892; German exhibitors); cs.wikipedia Jubilejní zemská výstava v Praze 1891, Balon Kysibelka, Petřínská rozhledna, Elektrická dráha na Letné, Křižíkova fontána; C. Albrecht, Austrian History Yearbook; stoplusjednicka.cz.
+  {
+    "slug": "the-exhibition-without-the-germans-1891",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "They only asked for one more year.",
+      "cz": "Chtěli jen o rok déle.",
+      "zh": "他们只要求晚一年。",
+      "de": "Sie wollten nur ein Jahr mehr."
+    },
+    "imageCaptions": [
+      {
+        "en": "A summer evening at the exhibition of 1891: the fountain keeps changing its colours and people stand around it in rows. Behind it glows the Industrial Palace, and the new tower on Petřín can be seen in the distance. The three in the lower left corner are Germans. Officially, they did not come.",
+        "cz": "Letní večer na výstavě roku 1891: fontána pořád mění barvy a lidé kolem ní stojí v řadách. Za ní svítí Průmyslový palác a v dálce je vidět nová rozhledna na Petříně. Ti tři v levém dolním rohu jsou Němci. Oficiálně nepřišli.",
+        "zh": "1891年夏天的傍晚，博览会的喷泉不停地变着颜色，人们围得里三层外三层。后面是亮着灯的工业宫，远处能看见佩特任山上的新铁塔。左下角那三位是德意志人，按说是没有来的。",
+        "de": "Ein Sommerabend auf der Ausstellung von 1891: Die Fontäne wechselt ständig die Farben, und die Leute stehen in Reihen um sie herum. Dahinter leuchtet der Industriepalast, in der Ferne sieht man den neuen Turm auf dem Laurenziberg. Die drei in der linken unteren Ecke sind Deutsche. Offiziell sind sie nicht gekommen."
+      }
+    ],
+    "images": [
+      "/history/the-exhibition-without-the-germans-1891.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "It was the Germans who brought it about that the exhibition is entirely our own, Czech, national. They left us, they did not want to work with us. That is how everything in the world repeats itself! When there was to be a world exhibition in Vienna in 1873, a stupid slogan was given out here: do not take part, to the immeasurable harm of the Czech nation! And now the Germans are paying us back, they are copying us!",
+          "cz": "Němci pak způsobili, že máme výstavu docela svou, českou, národní. Opustili nás, nechtěli spolupůsobiti s námi. Tak se opakuje všechno na světě! Když měla být r. 1873 ve Vídni světová výstava, vydáno u nás blbé heslo: nezúčastniti se – na nezměrnou škodu českého národa! A Němci nám to teď „oplácejí“, dělají to po nás!",
+          "zh": "多亏了德意志人，这个展览才完完全全是我们自己的，捷克的，民族的。他们丢下我们，不肯跟我们一起办。世上的事就是这样来回重演！1873年维也纳要办世界博览会，我们这边喊出一句愚蠢的口号：不参加。捷克民族为此吃了数不清的亏！现在德意志人来“回敬”我们了，他们在学我们！",
+          "de": "Die Deutschen haben es fertiggebracht, dass die Ausstellung ganz unsere eigene ist, tschechisch, national. Sie haben uns verlassen, sie wollten nicht mit uns zusammenwirken. So wiederholt sich alles auf der Welt! Als 1873 in Wien die Weltausstellung stattfinden sollte, gab man bei uns die dumme Losung aus: nicht teilnehmen, zum unermesslichen Schaden des tschechischen Volkes! Und jetzt „zahlen“ es uns die Deutschen heim, sie machen es uns nach!"
+        },
+        "attribution": {
+          "en": "Jan Neruda, newspaper column on the exhibition",
+          "cz": "Jan Neruda, fejeton o výstavě",
+          "zh": "扬·聂鲁达，关于展览的专栏",
+          "de": "Jan Neruda, Feuilleton über die Ausstellung"
+        }
+      },
+      {
+        "text": {
+          "en": "Is it grand? Is it beautiful? Grand? I do not know: we do not compare it with world exhibitions, and of provincial ones I have never seen any, I lack a yardstick. Beautiful? Yes, beautiful it is, indeed surprisingly beautiful!",
+          "cz": "Je velkolepá? Je krásná? Velkolepá? Nevím: s výstavami světovými ji neporovnáváme, a z výstav zemských jsem žádné neviděl – schází mi měřítko. Krásná? Ano, krásná jest, ba překvapujíc krásná!",
+          "zh": "宏伟吗？美吗？宏伟？我不知道：我们不拿它跟世界博览会比，地方上的博览会我又一个也没见过，手里没有尺子。美吗？美，真美，美得叫人吃惊！",
+          "de": "Ist sie großartig? Ist sie schön? Großartig? Ich weiß es nicht: Mit Weltausstellungen vergleichen wir sie nicht, und von Landesausstellungen habe ich noch keine gesehen, mir fehlt der Maßstab. Schön? Ja, schön ist sie, ja überraschend schön!"
+        },
+        "attribution": {
+          "en": "Jan Neruda after his visit",
+          "cz": "Jan Neruda po návštěvě výstavy",
+          "zh": "扬·聂鲁达，参观之后",
+          "de": "Jan Neruda nach seinem Besuch"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1891",
+          "description": {
+            "en": "The inventions shown at the exhibition of 1891 (InsightCities, YouTube)",
+            "cz": "Vynálezy na výstavě roku 1891 (InsightCities, YouTube, anglicky)",
+            "zh": "1891年博览会上的发明（InsightCities，YouTube，英语）",
+            "de": "Die Erfindungen auf der Ausstellung von 1891 (InsightCities, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=P7c4oy5RTlE"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "vystaviste-praha",
+        "relation": {
+          "en": "The grounds were laid out for this exhibition.",
+          "cz": "Areál vznikl pro tuto výstavu.",
+          "zh": "这片展览场就是为这次博览会建的。",
+          "de": "Das Gelände wurde für diese Ausstellung angelegt."
+        }
+      },
+      {
+        "slug": "prumyslovy-palac",
+        "relation": {
+          "en": "The great hall of iron and glass. Four of its arches fell after the flood of 1890.",
+          "cz": "Velká hala ze železa a skla. Po povodni 1890 se čtyři její oblouky zřítily.",
+          "zh": "那座铁和玻璃的大厅，1890年大水以后倒过四个铁拱。",
+          "de": "Die große Halle aus Eisen und Glas. Nach dem Hochwasser von 1890 stürzten vier ihrer Bögen ein."
+        }
+      },
+      {
+        "slug": "krizikova-fontana",
+        "relation": {
+          "en": "Křižík's fountain, first lit in May 1891.",
+          "cz": "Křižíkova fontána, poprvé rozsvícená v květnu 1891.",
+          "zh": "克日日克的喷泉，1891年5月第一次亮灯。",
+          "de": "Křižíks Fontäne, im Mai 1891 zum ersten Mal beleuchtet."
+        }
+      },
+      {
+        "slug": "letensky-zamecek",
+        "relation": {
+          "en": "Prague's first electric tram set off from here.",
+          "cz": "Odtud vyjížděla první pražská elektrická tramvaj.",
+          "zh": "布拉格第一条有轨电车，就从这里出发。",
+          "de": "Von hier fuhr Prags erste elektrische Straßenbahn ab."
+        }
+      },
+      {
+        "slug": "petrin-tower",
+        "relation": {
+          "en": "Opened on 20 August 1891, three months after the exhibition.",
+          "cz": "Otevřena 20. srpna 1891, tři měsíce po začátku výstavy.",
+          "zh": "1891年8月20日开放，比博览会晚了三个月。",
+          "de": "Eröffnet am 20. August 1891, drei Monate nach der Ausstellung."
+        }
+      },
+      {
+        "slug": "lanova-draha-petrin",
+        "relation": {
+          "en": "The funicular has been taking people up to the tower since July 1891.",
+          "cz": "Lanovka vozí lidi k rozhledně od července 1891.",
+          "zh": "从1891年7月起，缆车就把人送上山。",
+          "de": "Seit Juli 1891 bringt die Seilbahn die Leute den Berg hinauf."
+        }
+      },
+      {
+        "slug": "hanavsky-pavilon",
+        "relation": {
+          "en": "A cast-iron pavilion from the exhibition, later moved to Letná.",
+          "cz": "Litinový pavilon z výstavy, později přenesený na Letnou.",
+          "zh": "展览上的铸铁亭子，后来搬到了莱特纳。",
+          "de": "Ein gusseiserner Pavillon der Ausstellung, später auf die Letná versetzt."
+        }
+      },
+      {
+        "slug": "mirror-maze-petrin",
+        "relation": {
+          "en": "The Czech hikers' pavilion from the exhibition, moved up the hill afterwards.",
+          "cz": "Výstavní pavilon českých turistů, po výstavě přestěhovaný na kopec.",
+          "zh": "捷克旅游俱乐部的展馆，展览后搬上了山。",
+          "de": "Der Ausstellungspavillon des tschechischen Touristenklubs, danach auf den Berg versetzt."
+        }
+      }
+    ],
+    "startYear": 1891.37,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/General_Land_Centennial_Exhibition",
+    "title": {
+      "en": "The Exhibition Without the Germans",
+      "cz": "Výstava bez Němců",
+      "zh": "德意志人没来的博览会",
+      "de": "Die Ausstellung ohne die Deutschen"
+    },
+    "year": {
+      "en": "1891",
+      "cz": "1891",
+      "zh": "1891年",
+      "de": "1891"
+    },
+    "summary": {
+      "zh": "1791年，[[link:the-crown-comes-home-1791]]利奥波德二世来布拉格加冕[[/link]]，克莱门蒂努姆里办过一场小小的工业展览，一间餐厅就装下了。一百年后，捷克人想再办一次，这回要大得多。\n\n波希米亚的德意志人不乐意。纪念1791年，就等于提醒大家，波希米亚是个王国，而在这个王国里，德意志人是少数。他们说，展场来不及盖好，不如推到1892年。捷克人听懂了：[[b]]晚一年，就不是一百周年了。[[/b]]\n\n1890年9月，[[link:charles-bridge-breaks-1890]]冲断查理大桥的那场大水[[/link]]也淹了工地，展览大厅刚立起来，就倒了四个铁拱。捷克人冒着严寒接着盖。11月，德意志委员集体辞职。展场在布贝内奇村，他们就管它叫“布贝内奇的集市”。\n\n[[link:tales-of-the-lesser-town-1878]]写小城故事的聂鲁达[[/link]]在报上提醒捷克人，这一招是谁先用的：\n\n[[quote:0]]\n\n1891年5月15日，博览会开幕了。除了铁和玻璃的大厅，还有一百多座房子。有日本茶馆，有美国酒吧，造纸商盖了一座埃及神庙。一位伯爵拿出一件血衣，主人是[[link:the-good-old-bohemian-way-1618]]1618年被扔出城堡窗户的斯拉瓦塔[[/link]]。聂鲁达也去看了：\n\n[[quote:1]]\n\n天一黑，人都往喷泉跑。工程师克日日克把电灯装在水底下，水柱不停地变颜色。其实是工人躲在水池下面，用手一片一片地换彩色玻璃。他还让布拉格有了第一条有轨电车，全长七百多米。\n\n会场后面有一只大气球，拴着绳子，给矿泉水做广告。观众嫌不过瘾，要看它自己飞。6月16日，绳子解开了。气球升到将近两千米，破了，掉在一家铁厂的烟囱上，烧了起来。三个乘客都活着，因为破布兜住了风，像一顶降落伞。老板自己没上去，他说得有人在地面指挥。[[b]]法庭查明，气球是用便宜棉布缝的，判他坐牢八天。[[/b]]\n\n佩特任山上也添了新东西。两年前，捷克旅游俱乐部去巴黎看了埃菲尔铁塔，回来就想要一座。他们用了不到四个月，8月20日开放，还有缆车送人上山。两天以后，聂鲁达去世了。\n\n9月，皇帝来了。德意志人的报纸怪他不该去看捷克人的展览。他后来又去了利贝雷茨，那里是德意志人的城市。\n\n10月闭幕时，一共来了两百五十万人次，而整个波希米亚还不到六百万人。不少德意志厂商悄悄参了展，来看热闹的德意志人也很多。[[b]]德意志人没来的博览会，其实来了不少德意志人。[[/b]]\n\n“集市”散了，喷泉、铁塔、缆车和那座大厅都留了下来。",
+      "en": "In 1791, when [[link:the-crown-comes-home-1791]]Leopold II came to Prague to be crowned[[/link]], a small industrial exhibition was held in the Klementinum. It fitted into one dining hall. A hundred years later the Czechs wanted to do it again, and much bigger.\n\nThe Germans of Bohemia were not keen. To celebrate 1791 was to remind everyone that Bohemia was a kingdom, and that in this kingdom the Germans were a minority. They said the grounds could not be ready in time, so why not wait until 1892? The Czechs understood: [[b]]a year later it would no longer be a centenary.[[/b]]\n\nIn September 1890 [[link:charles-bridge-breaks-1890]]the flood that broke Charles Bridge[[/link]] drowned the building site too, and four iron arches of the new exhibition hall came down. The Czechs went on building through a bitter winter. In November the German members of the committee resigned in a body. The grounds lay in the village of Bubeneč, so they called the whole thing “the Bubeneč fair”.\n\n[[link:tales-of-the-lesser-town-1878]]Jan Neruda, the teller of Lesser Town tales,[[/link]] reminded the Czechs in his newspaper who had played this trick first:\n\n[[quote:0]]\n\nOn 15 May 1891 the exhibition opened. Besides the hall of iron and glass there were more than a hundred other buildings. There was a Japanese tea house and an American bar, and the paper makers had put up an Egyptian temple. A count displayed a set of bloodstained clothes that had belonged to [[link:the-good-old-bohemian-way-1618]]Slavata, thrown out of the Castle window in 1618[[/link]]. Neruda went to see it too:\n\n[[quote:1]]\n\nAfter dark everybody ran to the fountain. The engineer František Křižík had put electric lamps under the water, and the jets kept changing colour. In fact there were workmen hidden below the basin, changing panes of coloured glass by hand. He also gave Prague its first electric tram line, all of 766 metres long.\n\nAt the back of the grounds stood a big balloon on a rope, advertising mineral water. The public found this tame and wanted to see it fly free. On 16 June the rope was untied. The balloon rose to nearly two thousand metres, burst, came down on the chimney of an ironworks and caught fire. All three passengers survived, because the torn cloth caught the air like a parachute. The captain had not gone up himself. Somebody, he said, had to give orders on the ground. [[b]]The court found that the balloon had been sewn from cheap cotton and gave him eight days in prison.[[/b]]\n\nThere was something new on Petřín hill as well. Two years earlier the Czech Hiking Club had been to Paris, seen the Eiffel Tower and come home wanting one. It took them less than four months. The tower opened on 20 August, with a funicular to carry people up. Two days later Neruda died.\n\nIn September the Emperor came. The German papers blamed him for visiting the Czechs' exhibition. Afterwards he also went to Liberec, a German city.\n\nBy the time it closed in October there had been two and a half million visits, and all Bohemia had fewer than six million people. Quite a few German firms had quietly taken part, and many Germans had come to look. [[b]]At the exhibition without the Germans there were a good many Germans.[[/b]]\n\nThe “fair” packed up. The fountain, the tower, the funicular and the great hall stayed.",
+      "cz": "Když roku 1791 [[link:the-crown-comes-home-1791]]přijel do Prahy na korunovaci Leopold II.[[/link]], konala se v Klementinu malá průmyslová výstava. Vešla se do jedné jídelny. Po sto letech ji Češi chtěli zopakovat, jenže mnohem větší.\n\nNěmcům v Čechách se do toho nechtělo. Slavit rok 1791 znamenalo připomínat, že Čechy jsou království a že v tom království jsou Němci menšina. Říkali, že se výstaviště nestihne postavit, a co takhle počkat do roku 1892. Češi pochopili: [[b]]o rok později už to nebude sté výročí.[[/b]]\n\nV září 1890 zaplavila [[link:charles-bridge-breaks-1890]]povodeň, která zbořila Karlův most[[/link]], i staveniště a z nové výstavní haly spadly čtyři železné oblouky. Češi stavěli dál, i v třeskuté zimě. V listopadu němečtí členové výboru hromadně odstoupili. Výstaviště leželo v Bubenči, a tak celému podniku říkali „bubenečský jarmark“.\n\n[[link:tales-of-the-lesser-town-1878]]Jan Neruda, vypravěč malostranských povídek,[[/link]] Čechům v novinách připomněl, kdo s tím začal:\n\n[[quote:0]]\n\n15. května 1891 se výstava otevřela. Vedle haly ze železa a skla tu stála stovka dalších staveb. Byla tu japonská čajovna i americký bar a papírníci si postavili egyptský chrám. Jeden hrabě vystavil zkrvavené šaty, které patřily [[link:the-good-old-bohemian-way-1618]]Slavatovi, vyhozenému roku 1618 z okna Hradu[[/link]]. Podívat se přišel i Neruda:\n\n[[quote:1]]\n\nPo setmění běželi všichni k fontáně. Inženýr František Křižík dal pod vodu elektrické lampy a vodotrysky pořád měnily barvu. Ve skutečnosti se pod bazénem schovávali dělníci a barevná skla vyměňovali ručně. Křižík dal Praze i první elektrickou tramvaj. Trať měřila celých 766 metrů.\n\nVzadu na výstavišti stál velký balon na laně a dělal reklamu minerálce. Publiku to bylo málo, chtělo ho vidět letět volně. 16. června lano odvázali. Balon vystoupal skoro do dvou tisíc metrů, praskl, spadl na komín železárny a začal hořet. Všichni tři pasažéři přežili, protože se do potrhané látky opřel vzduch jako do padáku. Kapitán sám nahoru neletěl. Někdo prý musel velet ze země. [[b]]Soud zjistil, že balon byl ušitý z laciné bavlny, a dal mu osm dní vězení.[[/b]]\n\nNěco nového přibylo i na Petříně. Klub českých turistů si o dva roky dřív prohlédl v Paříži Eiffelovu věž a vrátil se s tím, že ji chce taky. Stihli to za necelé čtyři měsíce. Rozhledna se otevřela 20. srpna a nahoru vozila lidi lanovka. O dva dny později Neruda zemřel.\n\nV září přijel císař. Německé noviny mu vyčítaly, že šel na českou výstavu. Potom se zajel podívat i do Liberce, a to bylo město německé.\n\nNež se v říjnu zavřelo, napočítali dva a půl milionu návštěv, a přitom celé Čechy neměly ani šest milionů obyvatel. Nemálo německých firem se potichu zúčastnilo a spousta Němců se přišla podívat. [[b]]Na výstavě bez Němců bylo Němců docela dost.[[/b]]\n\n„Jarmark“ skončil. Fontána, rozhledna, lanovka i velká hala zůstaly.",
+      "de": "Als 1791 [[link:the-crown-comes-home-1791]]Leopold II. zur Krönung nach Prag kam[[/link]], gab es im Klementinum eine kleine Gewerbeausstellung. Sie passte in einen einzigen Speisesaal. Hundert Jahre später wollten die Tschechen das wiederholen, nur viel größer.\n\nDie Deutschen in Böhmen hatten keine Lust. 1791 zu feiern hieß, daran zu erinnern, dass Böhmen ein Königreich war und dass die Deutschen in diesem Königreich eine Minderheit waren. Das Gelände werde nicht rechtzeitig fertig, sagten sie, warum also nicht bis 1892 warten? Die Tschechen verstanden: [[b]]Ein Jahr später wäre es kein hundertster Jahrestag mehr.[[/b]]\n\nIm September 1890 überschwemmte [[link:charles-bridge-breaks-1890]]das Hochwasser, das die Karlsbrücke zerbrach,[[/link]] auch die Baustelle, und vier Eisenbögen der neuen Ausstellungshalle stürzten ein. Die Tschechen bauten weiter, mitten im strengen Winter. Im November traten die deutschen Mitglieder des Komitees geschlossen zurück. Das Gelände lag im Dorf Bubentsch, also nannten sie das Ganze den „Bubentscher Jahrmarkt“.\n\n[[link:tales-of-the-lesser-town-1878]]Jan Neruda, der Erzähler der Kleinseitner Geschichten,[[/link]] erinnerte die Tschechen in der Zeitung daran, wer damit angefangen hatte:\n\n[[quote:0]]\n\nAm 15. Mai 1891 wurde die Ausstellung eröffnet. Neben der Halle aus Eisen und Glas standen dort über hundert weitere Bauten. Es gab ein japanisches Teehaus und eine amerikanische Bar, und die Papierfabrikanten hatten einen ägyptischen Tempel errichtet. Ein Graf zeigte blutbefleckte Kleider. Sie hatten [[link:the-good-old-bohemian-way-1618]]Slavata gehört, den man 1618 aus dem Burgfenster geworfen hatte[[/link]]. Auch Neruda sah sich alles an:\n\n[[quote:1]]\n\nNach Einbruch der Dunkelheit liefen alle zur Fontäne. Der Ingenieur František Křižík hatte elektrische Lampen unter das Wasser gesetzt, und die Strahlen wechselten ständig die Farbe. In Wirklichkeit saßen unter dem Becken Arbeiter und tauschten die farbigen Gläser von Hand aus. Křižík schenkte Prag auch die erste elektrische Straßenbahn, ganze 766 Meter lang.\n\nHinten auf dem Gelände stand ein großer Ballon an einem Seil und machte Reklame für Mineralwasser. Dem Publikum war das zu zahm, es wollte ihn frei fliegen sehen. Am 16. Juni wurde das Seil gelöst. Der Ballon stieg auf fast zweitausend Meter, platzte, fiel auf den Schornstein eines Eisenwerks und fing Feuer. Alle drei Passagiere überlebten, weil der zerrissene Stoff die Luft wie ein Fallschirm auffing. Der Kapitän selbst war nicht mitgeflogen. Jemand müsse ja am Boden das Kommando führen, sagte er. [[b]]Das Gericht stellte fest, dass der Ballon aus billiger Baumwolle genäht war, und gab ihm acht Tage Haft.[[/b]]\n\nAuch auf dem Laurenziberg gab es Neues. Zwei Jahre zuvor hatte sich der Klub der tschechischen Touristen in Paris den Eiffelturm angesehen und wollte seither auch einen haben. Sie brauchten dafür keine vier Monate. Am 20. August wurde der Turm eröffnet, und eine Seilbahn brachte die Leute hinauf. Zwei Tage später starb Neruda.\n\nIm September kam der Kaiser. Die deutschen Zeitungen nahmen ihm übel, dass er die Ausstellung der Tschechen besuchte. Danach fuhr er auch nach Reichenberg, und das war eine deutsche Stadt.\n\nBis zum Ende im Oktober zählte man zweieinhalb Millionen Besuche, dabei hatte ganz Böhmen keine sechs Millionen Einwohner. Etliche deutsche Firmen hatten still und leise mitgemacht, und viele Deutsche waren zum Schauen gekommen. [[b]]Auf der Ausstellung ohne die Deutschen waren ziemlich viele Deutsche.[[/b]]\n\nDer „Jahrmarkt“ war vorbei. Die Fontäne, der Turm, die Seilbahn und die große Halle blieben."
+    }
+  },
+  // Sources: National Museum, muzeum3000.nm.cz (trains, Michl 1917, ships); antonin-dvorak.cz (New York, 40 concerts, departure); casopisharmonie.cz (family vote, 25 times the Prague pay, State Station, letter to Rus); polyharmonie.cz (theatre ticket for the children); cs.wikipedia Symfonie č. 9 (4 Jan 1896, Armstrong); slavkov-austerlitz.com (return).
+  {
+    "slug": "from-prague-to-new-york-1892",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "He would have given all his symphonies for a locomotive.",
+      "cz": "Za lokomotivu by dal všechny své symfonie.",
+      "zh": "为了一台火车头，他愿意交出所有的交响曲。",
+      "de": "Für eine Lokomotive hätte er alle seine Sinfonien hergegeben."
+    },
+    "imageCaptions": [
+      {
+        "en": "Left: September 1892, friends have come to the station in Prague to say goodbye, while Dvořák is up at the front copying the number of the locomotive. Right: in New York his students follow him all the way to the pier with their questions, but he is busy looking at a steamship.",
+        "cz": "Vlevo: září 1892, přátelé se přišli na pražské nádraží rozloučit, jenže Dvořák si vpředu opisuje číslo lokomotivy. Vpravo: v New Yorku za ním studenti s otázkami došli až na molo, ale on se zrovna dívá na parník.",
+        "zh": "左：1892年9月，朋友们到布拉格的车站送行，德沃夏克却在最前面抄火车头的车号。右：到了纽约，学生们追到码头上请教，他正忙着看轮船。",
+        "de": "Links: September 1892, die Freunde sind zum Abschied auf den Prager Bahnhof gekommen, doch Dvořák schreibt vorn die Nummer der Lokomotive ab. Rechts: In New York sind ihm die Studenten mit ihren Fragen bis auf den Pier gefolgt, aber er schaut sich gerade einen Dampfer an."
+      }
+    ],
+    "images": [
+      "/history/from-prague-to-new-york-1892.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "It is made of so many parts, of so many different pieces, and each has its importance, each is in its place. Even the smallest screw is in its place and holds something! … One man moves a small lever, the big ones begin to move, and though the carriages weigh thousands of hundredweights, the locomotive runs off with them like a hare. I would give all my symphonies for it, if I had invented the locomotive!",
+          "cz": "Je složena z tolika částí z tolika rozličných dílů a každý má svou důležitost, každý je na svém místě. I ten nejmenší šroubek je na svém místě a něco drží! … Jeden člověk pohne malou pákou, velké se začnou hýbat, a třebaže vagony mají váhu pár tisíc metrických centů, lokomotiva s nimi utíká jako zajíc. Všechny svoje symfonie bych za to dal, kdybych byl vynašel lokomotivu!",
+          "zh": "它由那么多部分、那么多不同的零件拼成，每一个都重要，每一个都在自己的位置上。连最小的一颗螺丝也在自己的位置上，固定着什么东西！……一个人扳动一根小杆，大杆就动起来，后面的车厢有几百吨重，火车头拉着它们跑得像兔子一样快。要是火车头是我发明的，我愿意拿我所有的交响曲去换！",
+          "de": "Sie besteht aus so vielen Teilen, aus so vielen verschiedenen Stücken, und jedes hat seine Bedeutung, jedes ist an seinem Platz. Selbst das kleinste Schräubchen ist an seinem Platz und hält etwas! … Ein Mensch bewegt einen kleinen Hebel, die großen fangen an sich zu bewegen, und obwohl die Waggons ein paar Tausend Doppelzentner wiegen, läuft die Lokomotive mit ihnen davon wie ein Hase. Alle meine Sinfonien gäbe ich dafür, wenn ich die Lokomotive erfunden hätte!"
+        },
+        "attribution": {
+          "en": "Dvořák, as remembered by his pupil Josef Michl, 1917",
+          "cz": "Dvořák ve vzpomínkách žáka Josefa Michla, 1917",
+          "zh": "德沃夏克，学生约瑟夫·米赫尔回忆，1917年",
+          "de": "Dvořák in den Erinnerungen seines Schülers Josef Michl, 1917"
+        }
+      },
+      {
+        "text": {
+          "en": "I have seen a nice bit of the world here, but the nicest will be when I see you again in that world of ours.",
+          "cz": "Už jsem zde hezkej kus světa viděl, ale to nejhezčí bude, až opět uvidím Vás v tom našem světě.",
+          "zh": "我在这里已经看过好大一块世界了，可最好看的，要等我在我们自己那个世界里再见到您。",
+          "de": "Ich habe hier schon ein hübsches Stück Welt gesehen, aber das Schönste wird sein, wenn ich Sie wiedersehe, in dieser unserer Welt."
+        },
+        "attribution": {
+          "en": "Dvořák to his friend Antonín Rus, 1893",
+          "cz": "Dvořák příteli Antonínu Rusovi, 1893",
+          "zh": "德沃夏克致友人安东宁·鲁斯，1893年",
+          "de": "Dvořák an seinen Freund Antonín Rus, 1893"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1841–1904",
+          "description": {
+            "en": "Dvořák and his obsession with trains (Classical Footnotes, YouTube)",
+            "cz": "Dvořák a jeho posedlost vlaky (Classical Footnotes, YouTube, anglicky)",
+            "zh": "德沃夏克和他对火车的痴迷（Classical Footnotes，YouTube，英语）",
+            "de": "Dvořák und seine Leidenschaft für Züge (Classical Footnotes, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=K2rqdTG9CJM"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "muzeum-antonina-dvoraka",
+        "relation": {
+          "en": "His museum is in a villa that happens to be called America.",
+          "cz": "Jeho muzeum sídlí v letohrádku, který se shodou okolností jmenuje Amerika.",
+          "zh": "他的博物馆设在一栋别墅里，别墅碰巧就叫“美洲”。",
+          "de": "Sein Museum ist in einem Lustschlösschen, das zufällig Amerika heißt."
+        }
+      },
+      {
+        "slug": "dvorakuv-dum-zitna",
+        "relation": {
+          "en": "Dvořák lived here from 1877 until his death.",
+          "cz": "Tady Dvořák bydlel od roku 1877 až do smrti.",
+          "zh": "德沃夏克从1877年起住在这里，一直到去世。",
+          "de": "Hier wohnte Dvořák von 1877 bis zu seinem Tod."
+        }
+      },
+      {
+        "slug": "dvorakovo-nabrezi",
+        "relation": {
+          "en": "The embankment was named after him in 1904, the year he died.",
+          "cz": "Nábřeží dostalo jeho jméno v roce 1904, kdy zemřel.",
+          "zh": "1904年他去世，这条河堤就以他命名。",
+          "de": "1904, in seinem Todesjahr, wurde das Ufer nach ihm benannt."
+        }
+      },
+      {
+        "slug": "socha-antonina-dvoraka",
+        "relation": {
+          "en": "He stands in front of the concert hall, with no station in sight.",
+          "cz": "Stojí před koncertní síní, nádraží odtud vidět není.",
+          "zh": "他站在音乐厅门前，从这里看不见火车站。",
+          "de": "Er steht vor dem Konzerthaus, ein Bahnhof ist von hier nicht zu sehen."
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Then the Franz Joseph Station, the goal of his morning walks. He came back from America here in 1895.",
+          "cz": "Tehdy nádraží Františka Josefa, cíl jeho ranních procházek. V roce 1895 se sem vrátil z Ameriky.",
+          "zh": "当时叫弗朗茨·约瑟夫车站，他每天早上散步的终点。1895年，他从美国回到这里。",
+          "de": "Damals der Franz-Josephs-Bahnhof, das Ziel seiner Morgenspaziergänge. 1895 kam er hier aus Amerika zurück."
+        }
+      },
+      {
+        "slug": "zamek-nelahozeves",
+        "relation": {
+          "en": "He was born in the village below this castle.",
+          "cz": "Narodil se ve vsi pod tímhle zámkem.",
+          "zh": "他就出生在这座城堡脚下的村子里。",
+          "de": "Im Dorf unter diesem Schloss kam er zur Welt."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "Then the State Station. He set off for New York from here on 15 September 1892.",
+          "cz": "Tehdy Státní nádraží. Odtud 15. září 1892 odjel do New Yorku.",
+          "zh": "当时叫国家火车站，1892年9月15日，他从这里动身去纽约。",
+          "de": "Damals der Staatsbahnhof. Von hier fuhr er am 15. September 1892 nach New York ab."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "The Prague Conservatory was in this building and Dvořák taught composition here. On 4 January 1896 he also conducted the first concert of the Czech Philharmonic here.",
+          "cz": "V této budově tehdy sídlila pražská konzervatoř a Dvořák tu učil skladbu. 4. ledna 1896 tu také řídil první koncert České filharmonie.",
+          "zh": "当年布拉格音乐学院就在这座楼里，德沃夏克在这里教作曲。1896年1月4日，他又在这里指挥了捷克爱乐乐团的第一场音乐会。",
+          "de": "In diesem Gebäude war damals das Prager Konservatorium, und Dvořák unterrichtete hier Komposition. Am 4. Januar 1896 dirigierte er hier auch das erste Konzert der Tschechischen Philharmonie."
+        }
+      },
+      {
+        "slug": "kostel-sv-vojtecha",
+        "relation": {
+          "en": "He was the organist here in the 1870s, before he became famous.",
+          "cz": "V 70. letech 19. století tu byl varhaníkem, ještě než se proslavil.",
+          "zh": "1870年代，还没出名的他在这里当管风琴师。",
+          "de": "In den 1870er Jahren war er hier Organist, noch bevor er berühmt wurde."
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "His grave.",
+          "cz": "Jeho hrob.",
+          "zh": "他长眠于此。",
+          "de": "Sein Grab."
+        }
+      }
+    ],
+    "startYear": 1892.7,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anton%C3%ADn_Dvo%C5%99%C3%A1k",
+    "title": {
+      "en": "From Prague to New York",
+      "cz": "Z Prahy do New Yorku",
+      "zh": "从布拉格到纽约",
+      "de": "Von Prag nach New York"
+    },
+    "year": {
+      "en": "1892–1895",
+      "cz": "1892–1895",
+      "zh": "1892–1895年",
+      "de": "1892–1895"
+    },
+    "summary": {
+      "zh": "安东宁·德沃夏克年轻时在临时剧院拉中提琴，指挥常常是[[link:my-homeland-1874]]斯美塔那[[/link]]。到了1891年，他五十岁，名声已经传遍欧洲。他在布拉格音乐学院教作曲，学校就在鲁道夫音乐厅里，家住日特纳街。每天早上，他先去一趟火车站。\n\n他是屠夫的儿子，出生在布拉格北边的内拉霍泽维斯。九岁那年，[[link:the-train-comes-to-town-1845]]铁路[[/link]]修到了村里，他从此再也没有看够。布拉格的火车司机他个个认识，出门在外还给他们写信。开往维也纳的快车，今天是哪一台火车头拉的，他都要记下来。\n\n自己走不开，他就派孩子去抄车号。有一回派的是学生约瑟夫·苏克，后来成了他的女婿。苏克带着看戏用的望远镜，认认真真抄回来一个号码。[[b]]抄的是后面那节煤水车的。[[/b]]\n\n火车头到底好在哪里？有个学生记下了他的回答：\n\n[[quote:0]]\n\n1891年，纽约来找他了。富商太太珍妮特·瑟伯办了一所音乐学院，请他去当院长，年薪一万五千美元，是他在布拉格的二十五倍。他先是不肯，瑟伯夫人就不停地写信、发电报。最后全家投票，他输了。\n\n临走以前，他在波希米亚和摩拉维亚开了四十场告别音乐会。他还写信求国家剧院的经理一件事：我不在的时候，请照旧给我的孩子们留着戏票。\n\n1892年9月15日，朋友们到国家火车站送他，就是今天的马萨里克火车站。车开动了，他从窗口喊：“夏天见！”到了海上，家里人晕船晕得两天吃不下饭，只有他一点事都没有。\n\n纽约什么都好，就是看火车不方便。中央车站没有票不让进站台，想看一眼快车，得跑到城边上，搭进去一个下午。他只好改看轮船，不久就把常来的船和船长认了个遍。给家里写信，他还要交代这封信坐的是哪一条船。\n\n美国人请他来，是想要一种属于美国的音乐。德沃夏克告诉他们，你们早就有了，去听听黑人唱的歌。很多人听了直摇头。1893年12月，他的《自新大陆》在纽约首演。[[b]]美国最有名的一部交响曲，是一个想家的捷克人写的。[[/b]]1969年，阿姆斯特朗飞往月球，把它的录音也带上了。\n\n后来美国闹经济危机，他的薪水常常拖着不发，家里又有几个孩子留在布拉格。1895年4月，他回来了。第二年1月4日，捷克爱乐乐团在鲁道夫音乐厅开第一场音乐会，指挥就是他，曲目里就有《自新大陆》。\n\n还在美国的时候，他给一位老朋友写过这样一句话：\n\n[[quote:1]]",
+      "en": "As a young man Antonín Dvořák played the viola in the Provisional Theatre, often with [[link:my-homeland-1874]]Smetana[[/link]] conducting. By 1891 he was fifty and famous all over Europe. He taught composition at the Prague Conservatory, which was then in the Rudolfinum, and lived in Žitná Street. Every morning, before anything else, he went to the railway station.\n\nHe was a butcher's son, born in Nelahozeves, north of Prague. When he was nine [[link:the-train-comes-to-town-1845]]the railway[[/link]] reached the village, and he never got tired of looking at it. He knew all the engine drivers in Prague and wrote to them when he was away. He kept a record of the express trains to Vienna and of the locomotives that pulled them.\n\nWhen he could not go himself he sent his children to take down the number. Once he sent his pupil Josef Suk, who later became his son-in-law. Suk took a pair of opera glasses along and carefully brought back a number. [[b]]It was the number of the tender behind the engine.[[/b]]\n\nWhat was so good about a locomotive? One of his pupils wrote down the answer:\n\n[[quote:0]]\n\nIn 1891 New York came calling. Jeannette Thurber, a rich merchant's wife, had founded a conservatory and wanted him as its director, for 15,000 dollars a year, twenty-five times what he earned in Prague. At first he refused, and Mrs Thurber kept on sending letters and telegrams. In the end the family took a vote, and he lost.\n\nBefore leaving he gave forty farewell concerts in Bohemia and Moravia. He also wrote to the director of the National Theatre with one request: while I am away, please go on keeping a theatre ticket for my children.\n\nOn 15 September 1892 his friends saw him off at the State Station, today's Masaryk Station. As the train pulled out he called from the window: “See you in the summer!” At sea his family were so sick that they ate nothing for two days. He alone felt perfectly well.\n\nNew York had everything, but it was a bad place for watching trains. At the Grand Central Station nobody got onto the platform without a ticket, and to see an express go by he had to travel to the edge of the city and give up a whole afternoon. So he turned to steamships, and before long he knew every regular ship and its captain. In his letters home he reported which ship the letter was travelling on.\n\nThe Americans had invited him because they wanted a music of their own. Dvořák told them they already had it: listen to what the Black people sing. Many shook their heads. In December 1893 his symphony “From the New World” had its premiere in New York. [[b]]America's most famous symphony was written by a homesick Czech.[[/b]] In 1969 Neil Armstrong took a recording of it along to the Moon.\n\nThen America went through an economic crisis, his salary was often late, and some of his children had stayed behind in Prague. In April 1895 he came back. On 4 January of the next year the Czech Philharmonic gave its first concert in the Rudolfinum. He conducted, and “From the New World” was on the programme.\n\nWhile he was still in America he had written to an old friend:\n\n[[quote:1]]",
+      "cz": "Zamlada hrál Antonín Dvořák na violu v Prozatímním divadle a často ho řídil [[link:my-homeland-1874]]Smetana[[/link]]. V roce 1891 mu bylo padesát a znala ho celá Evropa. Učil skladbu na pražské konzervatoři, která tehdy sídlila v Rudolfinu, a bydlel v Žitné ulici. Každé ráno šel ale nejdřív na nádraží.\n\nByl to syn řezníka z Nelahozevsi na sever od Prahy. Když mu bylo devět, dorazila do vsi [[link:the-train-comes-to-town-1845]]železnice[[/link]] a on se na ni nikdy nevynadíval. Znal se se všemi pražskými strojvůdci a z cest jim psal dopisy. O rychlících do Vídně si vedl přesnou evidenci, i s tím, která lokomotiva je táhla.\n\nKdyž nemohl jít sám, posílal pro číslo děti. Jednou poslal žáka Josefa Suka, pozdějšího zetě. Suk si vzal divadelní kukátko a svědomitě přinesl číslo. [[b]]Bylo to číslo tendru za lokomotivou.[[/b]]\n\nCo je na lokomotivě tak krásného? Jeden z žáků si odpověď zapamatoval:\n\n[[quote:0]]\n\nV roce 1891 se ozval New York. Jeannette Thurberová, žena bohatého obchodníka, založila konzervatoř a chtěla ho za ředitele. Nabízela 15 000 dolarů ročně, pětadvacetkrát víc, než bral v Praze. Nejdřív odmítl, a tak ho paní Thurberová zasypávala dopisy a telegramy. Nakonec se doma hlasovalo a on prohrál.\n\nPřed odjezdem dal po Čechách a Moravě čtyřicet koncertů na rozloučenou. Řediteli Národního divadla napsal ještě s jednou prosbou: ponechte mým dětem vstupenku do divadla po ten čas, co tu nebudu.\n\n15. září 1892 ho přátelé vyprovodili na Státním nádraží, dnešním Masarykově. Vlak se rozjel a on zavolal z okna: „Na shledanou v létě!“ Na moři byla rodina tak nemocná, že dva dny nic nejedla. Jen jemu nebylo vůbec nic.\n\nNew York měl všechno, jenom vlaky se tam pozorovaly špatně. Na Grand Central Station nikoho bez jízdenky na nástupiště nepustili, a kdo chtěl vidět projet rychlík, musel až na kraj města a padlo na to celé odpoledne. Přešel tedy na parníky a brzy znal všechny pravidelné lodě i jejich kapitány. Do dopisů domů psal, která loď je poveze.\n\nAmeričané ho pozvali, protože chtěli mít vlastní hudbu. Dvořák jim řekl, že ji už dávno mají, ať si poslechnou, co zpívají černoši. Mnozí nad tím kroutili hlavou. V prosinci 1893 měla v New Yorku premiéru jeho symfonie „Z Nového světa“. [[b]]Nejslavnější americkou symfonii napsal Čech, kterému se stýskalo.[[/b]] V roce 1969 si její nahrávku vzal Neil Armstrong na cestu k Měsíci.\n\nPak přišla do Ameriky hospodářská krize, plat se opožďoval a část dětí zůstala v Praze. V dubnu 1895 se vrátil. 4. ledna následujícího roku dávala Česká filharmonie v Rudolfinu svůj první koncert. Dirigoval on a na programu byla i „Novosvětská“.\n\nJeště z Ameriky napsal starému příteli:\n\n[[quote:1]]",
+      "de": "Als junger Mann spielte Antonín Dvořák Bratsche im Interimstheater, oft dirigierte dort [[link:my-homeland-1874]]Smetana[[/link]]. 1891 war er fünfzig und in ganz Europa berühmt. Er unterrichtete Komposition am Prager Konservatorium, das damals im Rudolfinum war, und wohnte in der Žitná-Straße. Jeden Morgen aber ging er zuerst zum Bahnhof.\n\nEr war der Sohn eines Metzgers aus Nelahozeves nördlich von Prag. Als er neun war, kam [[link:the-train-comes-to-town-1845]]die Eisenbahn[[/link]] ins Dorf, und er konnte sich nie daran sattsehen. Er kannte alle Prager Lokomotivführer und schrieb ihnen von seinen Reisen. Über die Schnellzüge nach Wien führte er genau Buch, samt der Lokomotive, die sie zog.\n\nKonnte er nicht selbst gehen, schickte er seine Kinder nach der Nummer. Einmal schickte er seinen Schüler Josef Suk, der später sein Schwiegersohn wurde. Suk nahm ein Opernglas mit und brachte gewissenhaft eine Nummer zurück. [[b]]Es war die Nummer des Tenders hinter der Lokomotive.[[/b]]\n\nWas war an einer Lokomotive so schön? Einer seiner Schüler hat die Antwort überliefert:\n\n[[quote:0]]\n\n1891 meldete sich New York. Jeannette Thurber, die Frau eines reichen Kaufmanns, hatte ein Konservatorium gegründet und wollte ihn als Direktor, für 15 000 Dollar im Jahr, das Fünfundzwanzigfache seines Prager Gehalts. Zuerst lehnte er ab, und Frau Thurber schickte Briefe und Telegramme ohne Ende. Schließlich stimmte die Familie ab, und er verlor.\n\nVor der Abreise gab er in Böhmen und Mähren vierzig Abschiedskonzerte. Den Direktor des Nationaltheaters bat er in einem Brief noch um etwas: Lassen Sie meinen Kindern die Theaterkarte, solange ich fort bin.\n\nAm 15. September 1892 verabschiedeten ihn seine Freunde auf dem Staatsbahnhof, dem heutigen Masaryk-Bahnhof. Der Zug fuhr an, und er rief aus dem Fenster: „Auf Wiedersehen im Sommer!“ Auf See war die Familie so krank, dass sie zwei Tage nichts aß. Nur ihm fehlte überhaupt nichts.\n\nNew York hatte alles, nur Züge konnte man dort schlecht beobachten. Am Grand Central kam niemand ohne Fahrkarte auf den Bahnsteig, und wer einen Schnellzug vorbeifahren sehen wollte, musste bis an den Stadtrand und verlor einen ganzen Nachmittag. Also stieg er auf Dampfer um und kannte bald alle Linienschiffe und ihre Kapitäne. In seinen Briefen nach Hause stand auch, mit welchem Schiff sie reisten.\n\nDie Amerikaner hatten ihn geholt, weil sie eine eigene Musik wollten. Dvořák sagte ihnen, sie hätten sie längst, sie sollten hören, was die Schwarzen singen. Viele schüttelten den Kopf. Im Dezember 1893 wurde in New York seine Sinfonie „Aus der Neuen Welt“ uraufgeführt. [[b]]Amerikas berühmteste Sinfonie schrieb ein Tscheche mit Heimweh.[[/b]] 1969 nahm Neil Armstrong eine Aufnahme davon mit auf den Weg zum Mond.\n\nDann kam über Amerika eine Wirtschaftskrise, das Gehalt blieb oft aus, und ein Teil der Kinder war in Prag geblieben. Im April 1895 kehrte er zurück. Am 4. Januar des folgenden Jahres gab die Tschechische Philharmonie im Rudolfinum ihr erstes Konzert. Er dirigierte, und auf dem Programm stand auch „Aus der Neuen Welt“.\n\nNoch aus Amerika hatte er einem alten Freund geschrieben:\n\n[[quote:1]]"
+    }
+  },
+  // Sources: K. Bečková, Asanace, zastarouprahu.cz (competition 1887, Neruda, tours of 6 Dec 1896, rubble, typhus, tenants, Mrštík 1896); temata.rozhlas.cz (1889 share, 1822 people per hectare, lodgers); cs.wikipedia Pražská asanace, Josefov, Klub Za starou Prahu, Franz Kafka (birthplace, Mikulášská 36).
+  {
+    "slug": "knocked-down-and-started-again-1893",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Before the houses came down, the visitors were let in with candles in their hands.",
+      "cz": "Než domy padly, pustili do nich návštěvníky se svíčkami v ruce.",
+      "zh": "拆房子之前，先卖门票，让大家拿着蜡烛进去参观。",
+      "de": "Bevor die Häuser fielen, ließ man Besucher mit Kerzen in der Hand hinein."
+    },
+    "imageCaptions": [
+      {
+        "en": "A Sunday in December 1896: people in Prague have bought tickets and candles and queue to see the empty houses of the Jewish Town, soon to be pulled down. The old resident in the bottom right corner has not moved out yet.",
+        "cz": "Neděle v prosinci 1896: Pražané si koupili vstupenky a svíčky a ve frontě si prohlížejí prázdné domy Židovského Města, které se mají brzy zbourat. Starousedlík vpravo dole se ještě neodstěhoval.",
+        "zh": "1896年12月的一个星期天，布拉格人买了门票和蜡烛，排着队参观犹太城里快要拆掉的空房子。右下角那位老住户，还没有搬走。",
+        "de": "Ein Sonntag im Dezember 1896: Die Prager haben Eintrittskarten und Kerzen gekauft und besichtigen in langer Schlange die leeren Häuser der Judenstadt, die bald abgerissen werden. Der Alteingesessene unten rechts ist noch nicht ausgezogen."
+      }
+    ],
+    "images": [
+      "/history/knocked-down-and-started-again-1893.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "And then these plans have one more fault in common … a lack of manliness. There is devilish little courage in them! … And yet every reasonably cool observer must admit that the Týn Church, the Powder Tower … and a whole row of other old buildings are just as much in one's way and hinder the free movement of air, light and so on!",
+          "cz": "A pak mají ty plány ještě společnou vadu … společnou vadu nemužnosti. Po čertech málo kuráže je v nich! … A přece musí každý jen poněkud chladně soudící pozorovatel přiznat, že stejně např. i … chrám Týnský, Prašná brána … a celá řada jiných ještě budov starých stojí člověku v cestě, a že vadí volnému postupu vzduchu, světla atd.!",
+          "zh": "这几份方案还有一个共同的毛病……没有男子气概。胆子小得见鬼！……随便哪个稍微冷静一点的人都得承认，泰恩教堂、火药塔……还有一大堆别的老房子，同样挡着人的路，同样妨碍空气和阳光自由通行！",
+          "de": "Und dann haben diese Pläne noch einen gemeinsamen Fehler … den Mangel an Mannhaftigkeit. Verteufelt wenig Courage steckt darin! … Und doch muss jeder halbwegs kühl urteilende Beobachter zugeben, dass die Teynkirche, der Pulverturm … und eine ganze Reihe weiterer alter Bauten dem Menschen ebenso im Weg stehen und den freien Zug von Luft, Licht usw. behindern!"
+        },
+        "attribution": {
+          "en": "Jan Neruda, Národní listy, 12 March 1887",
+          "cz": "Jan Neruda, Národní listy, 12. března 1887",
+          "zh": "扬·聂鲁达，《民族报》，1887年3月12日",
+          "de": "Jan Neruda, Národní listy, 12. März 1887"
+        }
+      },
+      {
+        "text": {
+          "en": "Few of yesterday's visitors would have dared to enter these places even a short time ago. Yesterday, armed with small candles which were sold at the entrance, even many ladies walked … up impassable steps and along rickety galleries from one house to a second and a third.",
+          "cz": "Však z návštěvnictva včerejšího asi málokdo byl by se odvážil v místa tato ještě před krátkem. Včera vyzbrojeny malými svícemi, jež prodávaly se u vchodu, i četné dámy … procházely se po neschůdných stupních, po vratkých pavlačích z jednoho domu do druhého a třetího.",
+          "zh": "昨天来参观的人，不久以前大概没几个敢踏进这种地方。昨天，连许多太太小姐也举着门口买来的小蜡烛……踩着难走的台阶和摇摇晃晃的外廊，从一栋房子走到第二栋、第三栋。",
+          "de": "Von den gestrigen Besuchern hätte sich wohl kaum einer noch vor Kurzem an diese Orte gewagt. Gestern gingen, bewaffnet mit kleinen Kerzen, die am Eingang verkauft wurden, sogar zahlreiche Damen … über unwegsame Stufen und wacklige Pawlatschen von einem Haus ins zweite und dritte."
+        },
+        "attribution": {
+          "en": "A Prague newspaper, December 1896",
+          "cz": "Pražské noviny z prosince 1896",
+          "zh": "布拉格报纸，1896年12月",
+          "de": "Eine Prager Zeitung, Dezember 1896"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1893–1913",
+          "description": {
+            "en": "What happened to Prague's Jewish Quarter (Real Prague Guides, YouTube)",
+            "cz": "Co se stalo s pražskou židovskou čtvrtí (Real Prague Guides, YouTube, anglicky)",
+            "zh": "布拉格犹太区后来怎么了（Real Prague Guides，YouTube，英语）",
+            "de": "Was mit dem Prager Judenviertel geschah (Real Prague Guides, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=XExeSeoaH8g"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "josefov",
+        "relation": {
+          "en": "The synagogues, the town hall and the cemetery that were left standing.",
+          "cz": "Synagogy, radnice a hřbitov, které zůstaly stát.",
+          "zh": "留下来的会堂、市政厅和墓地，都在这里。",
+          "de": "Die Synagogen, das Rathaus und der Friedhof, die stehen blieben."
+        }
+      },
+      {
+        "slug": "parizska",
+        "relation": {
+          "en": "The new avenue cut straight through the old lanes.",
+          "cz": "Nová třída proražená rovnou přes staré uličky.",
+          "zh": "从老巷子中间直直劈出来的新大道。",
+          "de": "Die neue Allee, mitten durch die alten Gassen geschlagen."
+        }
+      },
+      {
+        "slug": "tyn-church",
+        "relation": {
+          "en": "In the way of air and light, according to Neruda.",
+          "cz": "Podle Nerudy překáží vzduchu a světlu.",
+          "zh": "聂鲁达“建议”一起拆掉的，挡空气也挡光。",
+          "de": "Laut Neruda der Luft und dem Licht im Weg."
+        }
+      },
+      {
+        "slug": "powder-tower",
+        "relation": {
+          "en": "In the way as well.",
+          "cz": "Překáží taky.",
+          "zh": "同样挡路。",
+          "de": "Ebenfalls im Weg."
+        }
+      },
+      {
+        "slug": "bubny",
+        "relation": {
+          "en": "The rubble of the Jewish Town, more than twenty thousand carts of it, was mostly brought here to fill in the river bank.",
+          "cz": "Suť ze Židovského Města, přes dvacet tisíc povozů, se většinou vozila sem a zasypával se jí břeh.",
+          "zh": "犹太城拆下来的碎砖烂瓦装了两万多车，大半拉到这里填河滩。",
+          "de": "Der Schutt der Judenstadt, über zwanzigtausend Fuhren, wurde größtenteils hierher gebracht, um das Ufer aufzufüllen."
+        }
+      },
+      {
+        "slug": "schieruv-dum",
+        "relation": {
+          "en": "One of the first new houses, finished in 1897.",
+          "cz": "Jeden z prvních nových domů, hotový roku 1897.",
+          "zh": "最早盖好的新楼之一，1897年完工。",
+          "de": "Eines der ersten neuen Häuser, fertig 1897."
+        }
+      }
+    ],
+    "startYear": 1893.27,
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A1_asanace",
+    "title": {
+      "en": "Knocked Down and Started Again",
+      "cz": "Zbourat a začít znovu",
+      "zh": "推倒重来",
+      "de": "Abgerissen und neu begonnen"
+    },
+    "year": {
+      "en": "1893–1913",
+      "cz": "1893–1913",
+      "zh": "1893–1913年",
+      "de": "1893–1913"
+    },
+    "summary": {
+      "zh": "[[link:josefov-asanace-1893]]犹太城[[/link]]在老城边上挤了好几百年。1850年，它并入布拉格，成了第五区，改名约瑟夫城，用来感谢[[link:the-emperor-who-failed-at-everything-1790]]约瑟夫二世[[/link]]。那时犹太人已经可以随便住在哪里，有钱的人家便一户一户搬走了。\n\n空出来的房子，住进了全布拉格最穷的人。到1889年，这里的居民只有一成左右是犹太人。每四套住房里，就有一套是三个人以上挤一间屋。没有下水道，井水是脏的，地窖一年到头不干。而几步之外，就是老城广场。\n\n市政府觉得丢脸。1887年，它给重建办了一次设计比赛，头奖的名字叫“隔都的终结”，画得兴起，连老城也差不多拆光了。[[link:tales-of-the-lesser-town-1878]]聂鲁达[[/link]]看完图纸，在报上发表了意见。他说的全是反话：\n\n[[quote:0]]\n\n老城总算没有全拆。1893年，法律生效，要拆的主要是约瑟夫城和旁边的几条街，一共六百来栋房子。房客怎么办？市政府讨论过，结论是不用管，问题会自己解决。\n\n1896年底，第一批二十八栋房子搬空了。动工以前，有个办学的协会想出一个主意：卖门票，带大家进去参观。12月6日是星期天，一天就来了两千多人。\n\n[[quote:1]]\n\n然后就开始拆。报上天天有新消息：地下挖出了犹太人行洁净礼的浴池，二十二个工人得了伤寒，大老鼠白天就跑出来找吃的。第一批拆下来的碎砖烂瓦，装了两万多车，大半拉到布布尼去填河滩。\n\n反对的人也越来越多，不过他们心疼的多半不是这几条巷子，而是整个老布拉格。作家维莱姆·姆尔什季克写文章痛骂市政府，说他们偷走了布拉格最值钱的宝贝，换上一堆难看的出租楼。1900年，一群人成立了“为了老布拉格”协会。这个协会今天还在，还在跟人吵该不该拆。\n\n拆拆盖盖，前后二十年。九座会堂拆了三座，留下的六座，加上犹太市政厅和老墓地，都围在新楼中间。一条笔直的大道从老城广场通到河边，两旁是带塔楼、雕像和马赛克的公寓，后来取名叫巴黎大街。\n\n1897年拆掉的房子里，有一栋是弗朗茨·卡夫卡出生的地方，那年他十四岁。他家做服饰用品的批发生意，1907年搬进了大道靠河那头的一栋新楼。白天，他去保险公司上班；晚上，他关起门来写东西。\n\n[[b]]从前，这里有全布拉格最便宜的过夜铺位。现在，这是全国最贵的一条街。[[/b]]",
+      "en": "[[link:josefov-asanace-1893]]The Jewish Town[[/link]] had been squeezed in beside the Old Town for centuries. In 1850 it was joined to Prague as its fifth quarter and renamed Josefov, as a thank-you to [[link:the-emperor-who-failed-at-everything-1790]]Joseph II[[/link]]. By then Jews could live wherever they liked, and the families with money moved out one after another.\n\nThe empty rooms were taken by the poorest people in Prague. By 1889 only about one resident in ten was Jewish. In one flat out of four, three or more people shared a room. There were no sewers, the wells were dirty and the cellars never dried out. And the Old Town Square was only a few steps away.\n\nThe city was ashamed. In 1887 it held a competition for the rebuilding. The winning plan was called “Finis Ghetto”, and once its authors had got going they knocked down most of the Old Town as well. [[link:tales-of-the-lesser-town-1878]]Neruda[[/link]] looked at the drawings and gave his opinion in the newspaper. He meant the exact opposite:\n\n[[quote:0]]\n\nThe Old Town did get away in the end. The law of 1893 was mainly about Josefov and the streets next to it, some six hundred houses in all. And the tenants? The city council discussed the matter and decided to do nothing. The problem would solve itself.\n\nAt the end of 1896 the first twenty-eight houses stood empty. Before the work began, a society that raised money for schools had an idea: sell tickets and show people round. On one single Sunday, 6 December, more than two thousand came.\n\n[[quote:1]]\n\nThen the demolition began, and the papers had news every day. Jewish ritual baths were found under the ground, twenty-two workers caught typhus, and large rats came out in broad daylight to look for food. The rubble of these first houses filled more than twenty thousand carts, most of which went to Bubny to fill in the river bank.\n\nMore and more people protested, though most of them were not sorry for these lanes but for old Prague as a whole. The writer Vilém Mrštík thundered against the city council: it was stealing Prague's dearest jewel and putting up ugly blocks of flats instead. In 1900 the Club for Old Prague was founded. It still exists, and it is still arguing about what should be pulled down.\n\nThe pulling down and building up took twenty years. Three of the nine synagogues went. The other six, the Jewish Town Hall and the old cemetery were left standing among the new houses. A straight avenue now ran from the Old Town Square to the river, lined with flats with turrets, statues and mosaics. Later it was named Pařížská, Paris Street.\n\nOne of the houses pulled down in 1897 was the one where Franz Kafka had been born. He was fourteen that year. His family ran a wholesale business in haberdashery, and in 1907 they moved into a new house at the river end of the avenue. By day he went to work at an insurance company. At night he shut his door and wrote.\n\n[[b]]This used to be the cheapest place in Prague to spend the night. Today it is the most expensive street in the country.[[/b]]",
+      "cz": "[[link:josefov-asanace-1893]]Židovské Město[[/link]] se tísnilo vedle Starého Města celá staletí. V roce 1850 ho připojili k Praze jako pátou čtvrť a z vděčnosti k [[link:the-emperor-who-failed-at-everything-1790]]Josefu II.[[/link]] dostalo jméno Josefov. Židé už tehdy směli bydlet, kde chtěli, a kdo měl peníze, postupně se odstěhoval.\n\nDo prázdných bytů přišli nejchudší lidé z celé Prahy. V roce 1889 byl Židem už jen asi každý desátý obyvatel. Ve čtvrtině bytů se v jedné místnosti tísnili tři lidé a víc. Kanalizace tu nebyla, voda ve studních byla špinavá a sklepy nikdy nevyschly. A Staroměstské náměstí bylo jen pár kroků odtud.\n\nRadnice se styděla. V roce 1887 vypsala na přestavbu soutěž. Vítězný plán se jmenoval „Finis Ghetto“ a autoři se tak rozjeli, že zbourali i většinu Starého Města. [[link:tales-of-the-lesser-town-1878]]Neruda[[/link]] si výkresy prohlédl a napsal o nich do novin. Myslel to přesně naopak:\n\n[[quote:0]]\n\nStaré Město nakonec vyvázlo. Zákon z roku 1893 se týkal hlavně Josefova a sousedních ulic, dohromady asi šesti set domů. A co nájemníci? Městská rada o tom jednala a usnesla se, že není třeba nic podnikat. Věc se prý vyřeší sama.\n\nKoncem roku 1896 zůstalo prvních osmadvacet domů prázdných. Než se začalo bourat, dostal spolek, který sbíral peníze na školy, nápad: prodávat vstupenky a lidi domy provést. Za jedinou neděli, 6. prosince, jich přišlo přes dva tisíce.\n\n[[quote:1]]\n\nPak se začalo bourat a noviny měly každý den co psát. Pod zemí se našly židovské rituální lázně, dvaadvacet dělníků onemocnělo tyfem a velké krysy si chodily pro jídlo za bílého dne. Suť z těch prvních domů odvezlo přes dvacet tisíc povozů, většinou do Buben, kde se jí zasypával břeh.\n\nPřibývalo i odpůrců, jenže většině nebylo líto těchhle uliček, ale celé staré Prahy. Spisovatel Vilém Mrštík se do radnice pustil naplno: okrádá prý Prahu o nejdražší skvost a místo něj staví ohavné činžáky. V roce 1900 vznikl Klub Za starou Prahu. Existuje dodnes a dodnes se pře o to, co se smí zbourat.\n\nBouralo se a stavělo dvacet let. Z devíti synagog zmizely tři. Zbylých šest, Židovská radnice a starý hřbitov zůstaly stát mezi novými domy. Od Staroměstského náměstí vedla k řece rovná třída lemovaná domy s věžičkami, sochami a mozaikami. Později dostala jméno Pařížská.\n\nMezi domy zbouranými v roce 1897 byl i ten, kde se narodil Franz Kafka. Bylo mu tehdy čtrnáct. Rodina měla velkoobchod s galanterií a v roce 1907 se nastěhovala do nového domu na konci třídy u řeky. Ve dne chodil do práce do pojišťovny. V noci za sebou zavřel dveře a psal.\n\n[[b]]Kdysi se tu dalo přespat nejlevněji z celé Prahy. Dnes je to nejdražší ulice v zemi.[[/b]]",
+      "de": "[[link:josefov-asanace-1893]]Die Judenstadt[[/link]] drängte sich seit Jahrhunderten neben der Altstadt. 1850 kam sie als fünfter Stadtteil zu Prag und erhielt aus Dankbarkeit gegenüber [[link:the-emperor-who-failed-at-everything-1790]]Joseph II.[[/link]] den Namen Josefstadt, tschechisch Josefov. Juden durften damals schon wohnen, wo sie wollten, und wer Geld hatte, zog nach und nach weg.\n\nIn die leeren Wohnungen zogen die ärmsten Leute von ganz Prag. 1889 war nur noch etwa jeder zehnte Bewohner Jude. In jeder vierten Wohnung teilten sich drei oder mehr Menschen ein Zimmer. Es gab keine Kanalisation, das Brunnenwasser war schmutzig, und die Keller wurden nie trocken. Und der Altstädter Ring lag nur ein paar Schritte entfernt.\n\nDas Rathaus schämte sich. 1887 schrieb es für den Umbau einen Wettbewerb aus. Der Siegerplan hieß „Finis Ghetto“, und seine Verfasser waren so in Schwung, dass sie den größten Teil der Altstadt gleich mit abrissen. [[link:tales-of-the-lesser-town-1878]]Neruda[[/link]] sah sich die Zeichnungen an und schrieb darüber in der Zeitung. Er meinte das genaue Gegenteil:\n\n[[quote:0]]\n\nDie Altstadt kam am Ende davon. Das Gesetz von 1893 betraf vor allem die Josefstadt und die Straßen daneben, zusammen etwa sechshundert Häuser. Und die Mieter? Der Stadtrat beriet darüber und beschloss, nichts zu unternehmen. Die Sache werde sich von selbst lösen.\n\nEnde 1896 standen die ersten achtundzwanzig Häuser leer. Bevor der Abriss begann, hatte ein Verein, der Geld für Schulen sammelte, eine Idee: Eintrittskarten verkaufen und die Leute herumführen. An einem einzigen Sonntag, dem 6. Dezember, kamen über zweitausend.\n\n[[quote:1]]\n\nDann wurde abgerissen, und die Zeitungen hatten jeden Tag etwas zu berichten. Unter der Erde fand man jüdische Ritualbäder, zweiundzwanzig Arbeiter erkrankten an Typhus, und große Ratten kamen am helllichten Tag heraus, um Futter zu suchen. Der Schutt dieser ersten Häuser füllte über zwanzigtausend Fuhren, die meisten gingen nach Bubny, um das Ufer aufzufüllen.\n\nAuch die Gegner wurden mehr, nur tat es den meisten nicht um diese Gassen leid, sondern um das alte Prag überhaupt. Der Schriftsteller Vilém Mrštík wetterte gegen das Rathaus: Es raube Prag sein kostbarstes Juwel und stelle dafür hässliche Mietshäuser hin. 1900 entstand der Klub für das alte Prag. Es gibt ihn bis heute, und bis heute streitet er darüber, was abgerissen werden darf.\n\nZwanzig Jahre lang wurde abgerissen und gebaut. Von neun Synagogen verschwanden drei. Die übrigen sechs, das Jüdische Rathaus und der alte Friedhof blieben zwischen den neuen Häusern stehen. Vom Altstädter Ring führte nun eine gerade Allee zum Fluss, gesäumt von Häusern mit Türmchen, Statuen und Mosaiken. Später bekam sie den Namen Pařížská, Pariser Straße.\n\nUnter den Häusern, die 1897 abgerissen wurden, war auch das Geburtshaus von Franz Kafka. Er war damals vierzehn. Seine Familie führte einen Großhandel mit Galanteriewaren und zog 1907 in ein neues Haus am Flussende der Allee. Tagsüber ging er zur Arbeit in eine Versicherung. Nachts schloss er die Tür hinter sich und schrieb.\n\n[[b]]Früher konnte man nirgends in Prag billiger übernachten. Heute ist es die teuerste Straße des Landes.[[/b]]"
+    }
+  },
+  // Sources: Prosincové nepokoje 1897 v Praze, bachelor thesis, Charles University 2015, dspace.cuni.cz 20.500.11956/87286 (police report of 6 Jan 1898, students, theatre, Podlipný, shops, synagogues, Fischer, Schablinová, März, martial law); Mark Twain, Stirring Times in Austria (Wikisource); cs.wikipedia Badeniho jazyková nařízení (370 houses, 51 shops; gives 3 dead).
+  {
+    "slug": "from-shouting-to-martial-law-1897",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Vienna lost a prime minister, Prague lost four days of peace.",
+      "cz": "Vídeň přišla o předsedu vlády, Praha o čtyři dny klidu.",
+      "zh": "维也纳丢了一位首相，布拉格丢了四天太平。",
+      "de": "Wien verlor einen Ministerpräsidenten, Prag vier Tage Frieden."
+    },
+    "imageCaptions": [
+      {
+        "en": "1897. Top left: uproar in the parliament in Vienna, with Mark Twain taking notes in the gallery. Bottom left: a Jewish shop in Prague is smashed while the family hides behind the counter. Right: under martial law only a patrol is left in the street, and a shopkeeper sweeping up glass by a neighbour's lantern.",
+        "cz": "Rok 1897. Vlevo nahoře: vřava ve vídeňském parlamentu, na galerii si píše poznámky Mark Twain. Vlevo dole: v Praze dav ničí židovský obchod, rodina se skrývá za pultem. Vpravo: za stanného práva zbyla v ulici jen hlídka a obchodník, který při světle sousedovy lucerny zametá sklo.",
+        "zh": "1897年。左上：维也纳议会里吵翻了天，马克·吐温在旁听席上做笔记。左下：布拉格的犹太人店铺被砸，一家人躲在柜台后面。右：戒严了，街上只剩巡逻兵，店主扫着碎玻璃，邻居在一旁提灯照亮。",
+        "de": "1897. Oben links: Tumult im Wiener Parlament, auf der Galerie macht sich Mark Twain Notizen. Unten links: In Prag wird ein jüdisches Geschäft zerstört, die Familie versteckt sich hinter der Theke. Rechts: Unter dem Standrecht sind nur noch eine Patrouille auf der Straße und ein Händler, der im Licht der Laterne eines Nachbarn die Scherben zusammenfegt."
+      }
+    ],
+    "images": [
+      "/history/from-shouting-to-martial-law-1897.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "We were born in Bohemia, we write and speak the Czech language just as the Czechs do. Only, we belong to the persecuted people.",
+          "cz": "Jsme rození Češi, píšeme a mluvíme českou řečí stejně jako sami Češi, ale jen my patříme k pronásledovanému kmeni.",
+          "zh": "我们生在波希米亚，说的写的都是捷克话，和捷克人一模一样。只是，我们属于那个受迫害的民族。",
+          "de": "Wir sind geborene Böhmen, schreiben und sprechen die böhmische Sprache gleich den Čechen, allein wir gehören dem verfolgten Stamme an."
+        },
+        "attribution": {
+          "en": "Helena Schablinová of Košíře, letter to the Emperor, 3 December 1897",
+          "cz": "Helena Schablinová z Košíř, dopis císaři, 3. prosince 1897",
+          "zh": "科希热的海伦娜·沙布利诺娃，致皇帝的信，1897年12月3日",
+          "de": "Helena Schablin aus Košíře, Brief an den Kaiser, 3. Dezember 1897"
+        }
+      },
+      {
+        "text": {
+          "en": "There were three or four days of furious rioting in Prague, followed by the establishing there of martial law; the Jews and Germans were harried and plundered, and their houses destroyed; in other Bohemian towns there was rioting – in some cases the Germans being the rioters, in others the Czechs – and in all cases the Jew had to roast, no matter which side he was on.",
+          "cz": "V Praze následovaly tři nebo čtyři dny zuřivých bouří a po nich vyhlášení stanného práva; Židy a Němce štvali a plenili a jejich domy ničili; bouřilo se i v jiných českých městech, někde Němci, jinde Češi, a ve všech případech to odnesl Žid, ať stál na kterékoli straně.",
+          "zh": "布拉格疯狂地闹了三四天，接着就戒严了；犹太人和德意志人被追打、被抢劫，房子也被毁了；波希米亚别的城镇也在闹，有的地方是德意志人闹，有的地方是捷克人闹。可不管哪里，遭殃的都有犹太人，无论他站在哪一边。",
+          "de": "In Prag folgten drei oder vier Tage wütender Krawalle und danach das Standrecht; Juden und Deutsche wurden gehetzt und geplündert, ihre Häuser zerstört; auch in anderen böhmischen Städten gab es Krawalle, hier waren es die Deutschen, dort die Tschechen, und in allen Fällen musste der Jude büßen, ganz gleich, auf welcher Seite er stand."
+        },
+        "attribution": {
+          "en": "Mark Twain, Stirring Times in Austria, 1898",
+          "cz": "Mark Twain, Stirring Times in Austria, 1898",
+          "zh": "马克·吐温，《奥地利的动荡岁月》，1898年",
+          "de": "Mark Twain, Stirring Times in Austria, 1898"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1897",
+          "description": {
+            "en": "What Mark Twain saw in Vienna in 1897, with the language decree and the police in parliament (John Walk, YouTube)",
+            "cz": "Co viděl Mark Twain ve Vídni roku 1897, i s jazykovým nařízením a policií v parlamentu (John Walk, YouTube, anglicky)",
+            "zh": "马克·吐温1897年在维也纳看到了什么，讲到语言法令和警察进议会（John Walk，YouTube，英语）",
+            "de": "Was Mark Twain 1897 in Wien sah, mit Sprachenverordnung und Polizei im Parlament (John Walk, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=a_0JFeBT9zE"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "The German students sang here at the open windows on 29 November.",
+          "cz": "29. listopadu tu u otevřených oken zpívali němečtí studenti.",
+          "zh": "11月29日，德意志学生在这里开着窗唱歌。",
+          "de": "Hier sangen am 29. November die deutschen Studenten bei offenen Fenstern."
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The crowds gathered here every day, and so did the soldiers.",
+          "cz": "Dav se tu scházel každý den a vojáci také.",
+          "zh": "那几天，人群天天聚在这里，军队也守在这里。",
+          "de": "Hier sammelte sich jeden Tag die Menge, und ebenso die Soldaten."
+        }
+      },
+      {
+        "slug": "state-opera",
+        "relation": {
+          "en": "Then the New German Theatre. Stones broke its windows during a performance.",
+          "cz": "Tehdy Nové německé divadlo. Kameny mu rozbily okna během představení.",
+          "zh": "当时叫新德意志剧院，里面正演着戏，石头就砸破了窗户。",
+          "de": "Damals das Neue Deutsche Theater. Während einer Vorstellung zertrümmerten Steine seine Fenster."
+        }
+      },
+      {
+        "slug": "slovansky-dum",
+        "relation": {
+          "en": "Then the German Casino, the club of the Prague Germans. Its windows were smashed too.",
+          "cz": "Tehdy Německé kasino, klub pražských Němců. I jemu vytloukli okna.",
+          "zh": "当时是德意志人的俱乐部，叫“德意志会所”，窗户也被砸了。",
+          "de": "Damals das Deutsche Kasino, der Klub der Prager Deutschen. Auch hier gingen die Fenster zu Bruch."
+        }
+      },
+      {
+        "slug": "maiselova-synagoga",
+        "relation": {
+          "en": "One of the synagogues attacked on 1 December.",
+          "cz": "Jedna ze synagog napadených 1. prosince.",
+          "zh": "12月1日被砸的会堂之一。",
+          "de": "Eine der am 1. Dezember angegriffenen Synagogen."
+        }
+      },
+      {
+        "slug": "smichovska-synagoga",
+        "relation": {
+          "en": "Attacked twice on 2 December.",
+          "cz": "2. prosince napadena dvakrát.",
+          "zh": "12月2日，一天之内被砸了两次。",
+          "de": "Am 2. Dezember zweimal angegriffen."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "Martial law was proclaimed on the square in front of it.",
+          "cz": "Na náměstí před ní se vyhlašovalo stanné právo.",
+          "zh": "戒严令就在它前面的广场上宣读。",
+          "de": "Auf dem Platz davor wurde das Standrecht verkündet."
+        }
+      }
+    ],
+    "startYear": 1897.91,
+    "tone": "serious",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Badeniho_jazykov%C3%A1_na%C5%99%C3%ADzen%C3%AD",
+    "title": {
+      "en": "From Shouting to Martial Law",
+      "cz": "Od křiku ke stannému právu",
+      "zh": "吵到戒严",
+      "de": "Vom Geschrei zum Standrecht"
+    },
+    "year": {
+      "en": "1897",
+      "cz": "1897",
+      "zh": "1897年",
+      "de": "1897"
+    },
+    "summary": {
+      "zh": "1897年4月，首相巴德尼出了一道法令：在波希米亚，公文用哪种语言递进来，衙门里就用哪种语言办到底。从1901年起，当官的捷克语和德语都得会。\n\n捷克人很高兴，他们的公务员本来就会两种话。德意志人气坏了，他们的公务员大多不会捷克语，眼看饭碗要丢，而且有些地方几乎见不到一个捷克人。\n\n于是德意志议员在维也纳的议会里闹，什么法案都不让过。有人一口气讲了十二个小时；有人拿桌板敲个不停；还有一位跟巴德尼决斗，一枪打中了他的胳膊。旁听席上天天坐满人，其中一个是美国作家马克·吐温。\n\n11月26日，六十个警察开进会场，把议员一个个拖了出去。维也纳的街头也炸了。两天后，巴德尼下台。[[b]]德意志人赢了，捷克人觉得到手的东西被抢走了。[[/b]]\n\n11月29日，几百个德意志学生聚在布拉格的[[link:the-university-gets-a-divorce-1882]]德语大学[[/link]]，开着窗户高唱德意志的爱国歌，窗外围满了愤怒的捷克人。学生戴着彩帽走上街，一路挨打。到了晚上，石头已经飞向新德意志剧院，里面正演着戏。\n\n市长波德利普尼出来劝架，却先怪警察对老百姓太粗暴，喊道：“我不许你们这样！”警官回答：“市长先生，我可不在您的办公室上班。”\n\n头两天，砸的是德意志人的会所、学校和饭馆。到了12月1日，砸变成了抢，抢变成了放火，而且专找犹太人的店铺。约瑟夫城有三座会堂遭到攻击。不少犹太人说德语，捷克人就把他们都算成德意志人。可有个被抢光的杂货商，捷克文写得无可挑剔；还有一位母亲，把五个孩子送出城躲避，自己写信向皇帝求救：\n\n[[quote:0]]\n\n[[link:the-machine-breakers-1844]]半个世纪前[[/link]]，犹太人的店铺也这样被抢过，那次的由头是印花机。\n\n12月2日下午，布拉格戒严。戒严法庭只有一种刑罚：死刑。晚上九点，家家锁门，酒馆关张，街上一下子空了。最后谁也没有被处死。可是四天里，砸坏了三百七十栋房子，抢了五十一家店，至少死了一个人：一个五十岁的裁缝帮工，背上挨了一刺刀。马克·吐温在维也纳写道：\n\n[[quote:1]]\n\n那道法令先是改松，两年后干脆废除。当官的照旧不用学邻居的话，[[b]]两边的人也越来越不想跟对方说话了。[[/b]]",
+      "en": "In April 1897 the prime minister, Count Badeni, issued a decree. In Bohemia, whichever language a request came in, the office had to deal with it in that language from start to finish. And from 1901 every official had to know both Czech and German.\n\nThe Czechs were delighted. Their officials spoke both languages anyway. The Germans were furious. Most of their officials knew no Czech and saw their jobs disappearing, and in some districts there was hardly a Czech to be found.\n\nSo the German deputies made trouble in the parliament in Vienna and let no bill pass. One of them spoke for twelve hours on end. Others hammered away with the boards of their desks. One fought a duel with Badeni and shot him in the arm. The public gallery was full every day, and one of the people sitting there was the American writer Mark Twain.\n\nOn 26 November sixty policemen marched into the chamber and dragged the deputies out one by one. The streets of Vienna erupted as well. Two days later Badeni was gone. [[b]]The Germans had won, and the Czechs felt that something already theirs had been taken away.[[/b]]\n\nOn 29 November several hundred German students met in Prague's [[link:the-university-gets-a-divorce-1882]]German university[[/link]] and sang German patriotic songs at the open windows, while an angry Czech crowd gathered outside. When the students went out into the streets in their coloured caps, they were beaten on the way. By evening stones were flying at the New German Theatre, where a performance was going on.\n\nThe mayor, Jan Podlipný, came out to calm things down, but began by blaming the police for being too rough with the people. “I forbid you to do this!” he shouted. The officer replied: “Mr Mayor, I am not in your office.”\n\nFor the first two days the targets were German clubs, schools and restaurants. On 1 December smashing turned into looting and looting into arson, and the crowd went for Jewish shops in particular. Three synagogues were attacked in Josefov. Many Jews spoke German, so the Czechs counted them all as Germans. But one grocer whose shop was stripped bare wrote perfect Czech. And one mother, who had sent her five children out of the city to safety, wrote to the Emperor for help:\n\n[[quote:0]]\n\n[[link:the-machine-breakers-1844]]Half a century earlier[[/link]] Jewish shops had been looted in the same way. That time the excuse was a printing machine.\n\nOn the afternoon of 2 December martial law was declared in Prague. Its courts knew only one punishment, death. At nine in the evening every house was locked, the pubs closed, and the streets were suddenly empty. In the end nobody was executed. But in four days 370 houses had been damaged and 51 shops looted, and at least one man was dead, a tailor's assistant of fifty, stabbed in the back with a bayonet. In Vienna, Mark Twain wrote:\n\n[[quote:1]]\n\nThe decree was first watered down and two years later abolished. Officials still did not have to learn their neighbours' language, [[b]]and people on both sides had less and less wish to speak to each other.[[/b]]",
+      "cz": "V dubnu 1897 vydal předseda vlády hrabě Badeni nařízení. V jakém jazyce v Čechách žádost přijde, v tom ji má úřad také od začátku do konce vyřídit. A od roku 1901 musí každý úředník umět česky i německy.\n\nČeši měli radost. Jejich úředníci uměli obojí tak jako tak. Němci zuřili. Většina jejich úředníků česky neuměla a viděla, jak přichází o místo, a v některých krajích se Čech skoro nenašel.\n\nNěmečtí poslanci tedy začali ve vídeňském parlamentu dělat potíže a nepustili dál žádný zákon. Jeden mluvil dvanáct hodin v kuse. Jiní bez přestání tloukli deskami svých lavic. A jeden se s Badenim utkal v souboji a postřelil ho do ruky. Na galerii bylo každý den plno a seděl tam i americký spisovatel Mark Twain.\n\n26. listopadu vpochodovalo do sálu šedesát policistů a poslance jednoho po druhém vyvlekli ven. Bouřit se začalo i v ulicích Vídně. Za dva dny Badeni padl. [[b]]Němci vyhráli a Češi měli pocit, že jim někdo sebral, co už měli v ruce.[[/b]]\n\n29. listopadu se několik set německých studentů sešlo na pražské [[link:the-university-gets-a-divorce-1882]]německé univerzitě[[/link]] a u otevřených oken zpívalo německé vlastenecké písně. Venku se zatím scházeli rozzlobení Češi. Když pak studenti vyšli v barevných čepicích do ulic, cestou je bili. Večer už létaly kameny na Nové německé divadlo, kde se zrovna hrálo.\n\nStarosta Jan Podlipný přišel lidi uklidnit, ale nejdřív vyčinil policii, že je na ně moc hrubá. „Já vám to zakazuji!“ zvolal. Komisař odpověděl: „Pane purkmistře, já nejsem u Vás v kanceláři.“\n\nPrvní dva dny to odnášely německé spolky, školy a hospody. 1. prosince se z rozbíjení stalo rabování a z rabování žhářství a dav si vybíral hlavně židovské obchody. V Josefově napadl tři synagogy. Mnoho Židů mluvilo německy, a tak je Češi počítali všechny k Němcům. Jenže jeden vyrabovaný kupec psal dokonale česky. A jedna matka, která svých pět dětí poslala do bezpečí mimo město, napsala o pomoc císaři:\n\n[[quote:0]]\n\n[[link:the-machine-breakers-1844]]O půl století dřív[[/link]] se židovské obchody rabovaly stejně. Tenkrát byl záminkou tiskařský stroj na látky.\n\n2. prosince odpoledne bylo v Praze vyhlášeno stanné právo. Znalo jediný trest, smrt. V devět večer se zamykaly domy, hospody zavřely a ulice byly rázem prázdné. Popraven nakonec nebyl nikdo. Za čtyři dny však bylo poškozeno 370 domů, vyrabováno 51 obchodů a zemřel nejméně jeden člověk, padesátiletý krejčovský pomocník, kterého bodli bajonetem do zad. Mark Twain ve Vídni napsal:\n\n[[quote:1]]\n\nNařízení nejdřív změkčili a za dva roky zrušili úplně. Úředníci se dál nemuseli učit jazyk svých sousedů [[b]]a lidem na obou stranách se spolu chtělo mluvit čím dál míň.[[/b]]",
+      "de": "Im April 1897 erließ Ministerpräsident Graf Badeni eine Verordnung. In welcher Sprache auch immer in Böhmen ein Gesuch einging, in dieser Sprache musste das Amt es von Anfang bis Ende bearbeiten. Und ab 1901 sollte jeder Beamte Tschechisch und Deutsch können.\n\nDie Tschechen freuten sich. Ihre Beamten konnten ohnehin beides. Die Deutschen waren außer sich. Die meisten ihrer Beamten konnten kein Tschechisch und sahen ihre Stelle dahinschwinden, und in manchen Gegenden gab es kaum einen Tschechen.\n\nAlso machten die deutschen Abgeordneten im Wiener Parlament Krawall und ließen kein Gesetz mehr durch. Einer redete zwölf Stunden am Stück. Andere hämmerten unaufhörlich mit ihren Pultbrettern. Einer duellierte sich mit Badeni und schoss ihn in den Arm. Die Galerie war jeden Tag voll, und dort saß auch der amerikanische Schriftsteller Mark Twain.\n\nAm 26. November marschierten sechzig Polizisten in den Saal und schleppten die Abgeordneten einen nach dem anderen hinaus. Auch auf den Straßen Wiens brach es los. Zwei Tage später war Badeni gestürzt. [[b]]Die Deutschen hatten gewonnen, und die Tschechen hatten das Gefühl, man habe ihnen genommen, was sie schon in der Hand hielten.[[/b]]\n\nAm 29. November trafen sich einige Hundert deutsche Studenten in der Prager [[link:the-university-gets-a-divorce-1882]]deutschen Universität[[/link]] und sangen bei offenen Fenstern deutsche patriotische Lieder, während sich draußen wütende Tschechen sammelten. Als die Studenten mit ihren bunten Mützen auf die Straße gingen, wurden sie unterwegs verprügelt. Am Abend flogen schon Steine auf das Neue Deutsche Theater, wo gerade gespielt wurde.\n\nBürgermeister Jan Podlipný kam, um die Leute zu beruhigen, schimpfte aber zuerst mit der Polizei, sie sei zu grob zum Volk. „Ich verbiete Ihnen das!“, rief er. Der Kommissar antwortete: „Herr Bürgermeister, ich bin nicht bei Ihnen in der Kanzlei.“\n\nIn den ersten zwei Tagen traf es deutsche Vereine, Schulen und Gasthäuser. Am 1. Dezember wurde aus dem Zerschlagen Plündern und aus dem Plündern Brandstiftung, und die Menge suchte sich vor allem jüdische Geschäfte. In der Josefstadt wurden drei Synagogen angegriffen. Viele Juden sprachen Deutsch, also rechneten die Tschechen sie alle zu den Deutschen. Doch ein Händler, dessen Laden leergeräumt wurde, schrieb tadelloses Tschechisch. Und eine Mutter, die ihre fünf Kinder aus der Stadt in Sicherheit gebracht hatte, bat den Kaiser in einem Brief um Hilfe:\n\n[[quote:0]]\n\n[[link:the-machine-breakers-1844]]Ein halbes Jahrhundert zuvor[[/link]] waren jüdische Geschäfte genauso geplündert worden. Damals war der Vorwand eine Druckmaschine für Stoffe.\n\nAm Nachmittag des 2. Dezember wurde in Prag das Standrecht verhängt. Es kannte nur eine Strafe, den Tod. Um neun Uhr abends wurden die Häuser abgeschlossen, die Wirtshäuser machten zu, und die Straßen waren auf einmal leer. Hingerichtet wurde am Ende niemand. Doch in vier Tagen waren 370 Häuser beschädigt und 51 Geschäfte geplündert worden, und mindestens ein Mensch war tot, ein fünfzigjähriger Schneidergehilfe, dem man ein Bajonett in den Rücken gestoßen hatte. In Wien schrieb Mark Twain:\n\n[[quote:1]]\n\nDie Verordnung wurde erst abgeschwächt und zwei Jahre später ganz aufgehoben. Die Beamten mussten die Sprache ihrer Nachbarn weiterhin nicht lernen, [[b]]und auf beiden Seiten hatte man immer weniger Lust, miteinander zu reden.[[/b]]"
+    }
+  },
+  // Sources: K. Čapek, Hovory s T. G. Masarykem (mlp.cz; childhood, blackboard, wife, two weeks, last quote); thesis Charles University 20.500.11956/118728 citing J. Kovtun, Tajuplná vražda (judge, 676 m, experts, blackboard text, booklet, faculty report); blisty.cz 31209 (16 Nov); cs./en.wikipedia Hilsneriáda (trials, pardon 1918, refusal 2023-24).
+  {
+    "slug": "convicted-by-prejudice-1899",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A young man was sentenced to death. An old lie helped to convict him.",
+      "cz": "Mladý muž byl odsouzen k smrti. Pomohla k tomu stará lež.",
+      "zh": "一个年轻人被判了死刑，帮着定罪的，是一个古老的谎言。",
+      "de": "Ein junger Mann wurde zum Tode verurteilt. Eine alte Lüge half dabei."
+    },
+    "imageCaptions": [
+      {
+        "en": "16 November 1899, the Klementinum. The students shout so loudly that nobody can hear the lecture, so Professor Masaryk turns away and writes what he has to say on the blackboard. In the front row two young men are not shouting. They only watch him.",
+        "cz": "16. listopadu 1899, Klementinum. Studenti křičí tak, že přednášku nikdo neslyší, a tak se profesor Masaryk otočí a píše, co chce říct, na tabuli. V první řadě dva mladíci nekřičí, jen se na něj dívají.",
+        "zh": "1899年11月16日，克莱门特学院。学生喊得谁也听不见讲课，马萨里克教授就转过身，把要说的话写在黑板上。前排有两个年轻人没有喊，只是看着他。",
+        "de": "16. November 1899, Klementinum. Die Studenten schreien so laut, dass niemand die Vorlesung hören kann, also dreht sich Professor Masaryk um und schreibt an die Tafel, was er zu sagen hat. In der ersten Reihe schreien zwei junge Männer nicht mit. Sie sehen ihn nur an."
+      }
+    ],
+    "images": [
+      "/history/convicted-by-prejudice-1899.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "I was afraid of Jews; I believed that they needed Christian blood, and so I would rather go a few streets out of my way than walk past their houses.",
+          "cz": "Židů, těch jsem se bál; věřil jsem, že potřebují křesťanské krve, a proto jsem si raději zašel o pár ulic, než abych šel podle jejich stavení.",
+          "zh": "我怕犹太人。我相信他们需要基督徒的血，所以宁可多绕几条街，也不从他们的房子旁边走。",
+          "de": "Vor den Juden hatte ich Angst; ich glaubte, dass sie Christenblut brauchen, und so machte ich lieber einen Umweg von ein paar Straßen, als an ihren Häusern vorbeizugehen."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk to Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk Karlu Čapkovi, Hovory s T. G. Masarykem",
+          "zh": "马萨里克对恰佩克说，《马萨里克谈话录》",
+          "de": "T. G. Masaryk zu Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "When did I overcome this popular antisemitism in myself? My dear sir, in my feelings perhaps never, only by reason; after all, my own mother kept me in the blood superstition.",
+          "cz": "Kdyže jsem v sobě překonal ten lidový antisemitism? Panáčku, citem snad nikdy, jen rozumem; vždyť vlastní matka mě udržovala v krevní pověře.",
+          "zh": "您问我什么时候克服了心里这种民间的反犹情绪？先生，在感情上也许从来没有，只是靠理智。要知道，就连我自己的母亲，也一直让我相信那个关于血的迷信。",
+          "de": "Wann ich diesen volkstümlichen Antisemitismus in mir überwunden habe? Mein Lieber, im Gefühl vielleicht nie, nur mit dem Verstand; hat mich doch die eigene Mutter im Blutaberglauben gehalten."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk to Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk Karlu Čapkovi, Hovory s T. G. Masarykem",
+          "zh": "马萨里克对恰佩克说，《马萨里克谈话录》",
+          "de": "T. G. Masaryk zu Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1899",
+          "description": {
+            "en": "The murder at Polná, the trial and Masaryk’s stand (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Vražda v Polné, proces a Masarykovo vystoupení (Toulky českou minulostí, YouTube)",
+            "zh": "波尔纳的凶案、审判和马萨里克的抗争（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Der Mord in Polná, der Prozess und Masaryks Einspruch (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=yzFnuaLNinU"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "In the Klementinum the students shouted Masaryk down on 16 November 1899.",
+          "cz": "V Klementinu studenti 16. listopadu 1899 Masaryka ukřičeli.",
+          "zh": "1899年11月16日，学生就在克莱门特学院把马萨里克轰得讲不了课。",
+          "de": "Im Klementinum brüllten die Studenten Masaryk am 16. November 1899 nieder."
+        }
+      },
+      {
+        "slug": "kutna-hora",
+        "relation": {
+          "en": "The first trial was held here in September 1899.",
+          "cz": "V září 1899 se tu konal první proces.",
+          "zh": "1899年9月，第一次审判在这里进行。",
+          "de": "Hier fand im September 1899 der erste Prozess statt."
+        }
+      },
+      {
+        "slug": "thunovska-palace-british-embassy-1783493904319",
+        "relation": {
+          "en": "Masaryk lived in this street, and the demonstrators came to his windows.",
+          "cz": "V této ulici Masaryk bydlel a demonstranti mu přišli pod okna.",
+          "zh": "马萨里克当时就住在这条街上，示威的人一直闹到他家窗下。",
+          "de": "In dieser Straße wohnte Masaryk, und die Demonstranten zogen vor seine Fenster."
+        }
+      },
+      {
+        "slug": "pisek",
+        "relation": {
+          "en": "The second trial was held here in autumn 1900.",
+          "cz": "Na podzim 1900 se tu konal druhý proces.",
+          "zh": "1900年秋天，第二次审判在这里进行。",
+          "de": "Hier fand im Herbst 1900 der zweite Prozess statt."
+        }
+      },
+      {
+        "slug": "pankrc-prison-1782564726175",
+        "relation": {
+          "en": "Hilsner was brought to this prison in June 1901.",
+          "cz": "Do této věznice Hilsnera v červnu 1901 převezli.",
+          "zh": "1901年6月，希尔斯纳被押到这座监狱。",
+          "de": "In dieses Gefängnis wurde Hilsner im Juni 1901 gebracht."
+        }
+      },
+      {
+        "slug": "pamatnik-tg-masaryka",
+        "relation": {
+          "en": "A statue of the professor who spoke out.",
+          "cz": "Socha profesora, který se ozval.",
+          "zh": "那位站出来说话的教授的雕像。",
+          "de": "Ein Denkmal für den Professor, der das Wort ergriff."
+        }
+      }
+    ],
+    "startYear": 1899.87,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hilsner_affair",
+    "title": {
+      "en": "Convicted by Prejudice",
+      "cz": "Odsouzen předsudkem",
+      "zh": "偏见定罪",
+      "de": "Vom Vorurteil verurteilt"
+    },
+    "year": {
+      "en": "1899–1901",
+      "cz": "1899–1901",
+      "zh": "1899–1901年",
+      "de": "1899–1901"
+    },
+    "summary": {
+      "zh": "1899年春天，复活节前，波尔纳镇外的树林里发现了一具尸体。死者叫阿涅日卡·赫鲁佐娃，十九岁，是个裁缝。她喉咙被割开，周围的血看上去不多。\n\n镇上很快传开一个说法：是犹太人杀了她，要取基督徒的血过节。这个谣言在欧洲流传了几百年，没有一次是真的。[[link:jewish-community-charter-1254]]早在1254年[[/link]]，波希米亚国王就立过法，不许随便拿它告人。\n\n宪兵抓了利奥波德·希尔斯纳。他二十二岁，犹太人，家里很穷，没有固定的工作，也说不清那天下午自己在哪里。有个证人说看见他在树林边，可两人隔着六百多米。他的裤子上有污渍，专家也只敢说“很可能是血”。\n\n9月，案子在库特纳霍拉开庭。死者家属的律师在庭上一再暗示，这是宗教仪式杀人。审判长对希尔斯纳说：“那一刀是不是您割的，我们不知道，但您参与了，这是肯定的。”[[b]]没有凶器，没有同伙，没有口供，法庭还是判了他死刑。[[/b]]\n\n在布拉格，[[link:patriotic-fakes-1886]]马萨里克教授[[/link]]读完了庭审记录。他太熟悉这个谣言了，他自己小时候就信过：\n\n[[quote:0]]\n\n11月，他出了一本小册子，要求重审。他说，他写这个不是为了替希尔斯纳辩护，而是为了保护基督徒不受迷信的害。小册子大半被检察机关没收，报纸骂他拿了犹太人的钱。\n\n11月16日，他走进克莱门特学院的教室，一千多人在等着他，大多是来轰他的。口哨和叫骂声里，谁也听不见他说话。他转身在黑板上写：“我没有害怕，我来了，所以请让我说话。”然后他绕着教室走了一圈，请人站出来讲道理。[[b]]没有一个人站出来。[[/b]]\n\n人群还闹到他家楼下。他病在床上，妻子[[link:gentlemen-next-door-1865]]夏洛特[[/link]]一个人下楼，请他们派代表上去谈。没有人去。大学没有管那些学生，倒把他的课停了两个星期。\n\n第二年，布拉格的医学院重新核查，结论是血并没有少：血在她的衣服上、头发里，也渗在地上。维也纳的最高法院撤销了判决。可是重审的时候，法庭又把另一个姑娘的死也算到希尔斯纳头上，再次判他死刑。1901年，皇帝把死刑改成了终身监禁。\n\n他在牢里一共过了将近十九年。[[b]]真凶始终没有查清，对他的判决也从来没有撤销。[[/b]]2023年，有律师申请重审，被检察院驳回。\n\n很多年以后，作家恰佩克问马萨里克，是什么时候摆脱这种偏见的。他回答：\n\n[[quote:1]]",
+      "en": "In the spring of 1899, just before Easter, a body was found in the woods outside the town of Polná. It was Anežka Hrůzová, a seamstress of nineteen. Her throat had been cut, and there seemed to be little blood around her.\n\nA story soon went round the town. The Jews had killed her because they needed Christian blood for their feast. This lie had been told in Europe for centuries, and it had never once been true. [[link:jewish-community-charter-1254]]As early as 1254[[/link]] a king of Bohemia had made a law against bringing such charges lightly.\n\nThe gendarmes arrested Leopold Hilsner. He was twenty-two, a Jew from a poor family with no steady work, and he could not prove where he had been that afternoon. One witness said he had seen him at the edge of the woods, but from more than 600 metres away. There were stains on his trousers, and even the experts would only say that they were “most probably” blood.\n\nIn September the case was tried in Kutná Hora. The lawyer for the victim's family hinted again and again at a ritual murder. The presiding judge told Hilsner: “Whether you made that cut, we do not know, but that you took part is certain.” [[b]]There was no weapon, no accomplice and no confession, and the court still sentenced him to death.[[/b]]\n\nIn Prague, [[link:patriotic-fakes-1886]]Professor Masaryk[[/link]] read through the record of the trial. He knew this lie very well. As a child he had believed it himself:\n\n[[quote:0]]\n\nIn November he published a booklet calling for a new trial. He said he had written it not to defend Hilsner, but to defend Christians against superstition. The prosecutor's office confiscated a large part of the copies, and newspapers claimed that the Jews had paid him.\n\nOn 16 November he walked into his lecture room in the Klementinum. More than a thousand people were waiting, most of them to shout him down. Through the whistling and abuse nobody could hear a word he said. So he turned and wrote on the blackboard: “I was not afraid to come, and so I ask to be heard.” Then he walked all round the room and asked for someone to come forward with an argument. [[b]]Nobody did.[[/b]]\n\nThe crowd also came to his house. He was ill in bed, so his wife [[link:gentlemen-next-door-1865]]Charlotte[[/link]] went down to them alone and asked them to send someone up to talk. Nobody went. The university did nothing about the students. It suspended his lectures for two weeks instead.\n\nThe next year the medical faculty in Prague went over the evidence again and found that no blood was missing. It was in her clothes, in her hair and in the ground. The supreme court in Vienna threw out the verdict. But at the second trial Hilsner was blamed for the death of another young woman as well and sentenced to death again. In 1901 the Emperor changed the sentence to life in prison.\n\nHe spent almost nineteen years behind bars in all. [[b]]The real killer was never found for certain, and the verdict against him has never been overturned.[[/b]] In 2023 a lawyer asked for the case to be reopened, and the prosecutors refused.\n\nMany years later the writer Karel Čapek asked Masaryk when he had got over this prejudice. He answered:\n\n[[quote:1]]",
+      "cz": "Na jaře 1899, těsně před Velikonocemi, našli v lese za Polnou mrtvou dívku. Byla to devatenáctiletá švadlena Anežka Hrůzová. Měla proříznuté hrdlo a krve kolem ní se zdálo být málo.\n\nMěstem se brzy začalo šířit, že ji zabili Židé, protože k svátkům potřebují křesťanskou krev. Tahle lež se v Evropě vyprávěla po staletí a ani jednou nebyla pravdivá. [[link:jewish-community-charter-1254]]Už roku 1254[[/link]] vydal český král zákon, aby s takovým obviněním nemohl přijít jen tak někdo.\n\nČetníci zatkli Leopolda Hilsnera. Bylo mu dvaadvacet, byl to Žid z chudé rodiny, bez stálé práce, a nedokázal doložit, kde to odpoledne byl. Jeden svědek tvrdil, že ho viděl u lesa, jenže na více než šest set metrů. Na kalhotách měl skvrny a i znalci řekli jen to, že je to „s největší pravděpodobností“ krev.\n\nV září se případ dostal před soud v Kutné Hoře. Advokát rodiny zavražděné znovu a znovu naznačoval rituální vraždu. Předseda soudu Hilsnerovi řekl: „Jestli jste jí tu ránu zasadil, nevíme, ale že jste spolupůsobil, to je jistá věc.“ [[b]]Nebyla tu zbraň, spolupachatel ani doznání, a soud ho přesto odsoudil k smrti.[[/b]]\n\nV Praze si [[link:patriotic-fakes-1886]]profesor Masaryk[[/link]] pročetl záznam z procesu. Tu lež znal až příliš dobře. Jako dítě jí sám věřil:\n\n[[quote:0]]\n\nV listopadu vydal brožuru, v níž žádal nový proces. Řekl, že ji nenapsal proto, aby bránil Hilsnera, ale aby bránil křesťany před pověrou. Značnou část brožur státní zastupitelství zabavilo a noviny psaly, že ho zaplatili Židé.\n\n16. listopadu vešel do posluchárny v Klementinu. Čekalo tam přes tisíc lidí a většina ho přišla ukřičet. Přes pískot a nadávky nebylo slyšet, co říká. Otočil se tedy a napsal na tabuli: „Já jsem se nebál přijít, žádám tedy o slovo.“ Pak obešel celou posluchárnu a vyzýval, ať někdo vystoupí s argumenty. [[b]]Nevystoupil nikdo.[[/b]]\n\nDav přišel i k jeho domu. Ležel nemocný, a tak za nimi dolů sešla sama jeho žena [[link:gentlemen-next-door-1865]]Charlotta[[/link]] a vyzvala je, ať pošlou někoho nahoru, že si promluví. Nešel nikdo. Univerzita proti studentům nezakročila. Zato jemu na dva týdny zastavila přednášky.\n\nPříští rok pražská lékařská fakulta vše znovu prověřila a zjistila, že žádná krev nechybí. Byla v šatech, ve vlasech a v zemi. Nejvyšší soud ve Vídni rozsudek zrušil. Při novém procesu však Hilsnerovi přičetli i smrt další dívky a znovu ho odsoudili k smrti. Roku 1901 změnil císař trest na doživotí.\n\nVe vězení strávil celkem skoro devatenáct let. [[b]]Kdo vraždil, se nikdy s jistotou nezjistilo a rozsudek nad ním nebyl nikdy zrušen.[[/b]] Roku 2023 požádal jeden advokát o obnovu řízení a státní zastupitelství ho odmítlo.\n\nO mnoho let později se spisovatel Karel Čapek Masaryka zeptal, kdy ten předsudek překonal. Odpověděl:\n\n[[quote:1]]",
+      "de": "Im Frühjahr 1899, kurz vor Ostern, fand man im Wald vor der Stadt Polná eine Tote. Es war Anežka Hrůzová, eine neunzehnjährige Näherin. Man hatte ihr die Kehle durchgeschnitten, und um sie herum schien wenig Blut zu sein.\n\nBald ging in der Stadt die Rede um, die Juden hätten sie getötet, weil sie für ihr Fest Christenblut brauchten. Diese Lüge wurde in Europa seit Jahrhunderten erzählt, und kein einziges Mal war sie wahr. [[link:jewish-community-charter-1254]]Schon 1254[[/link]] hatte ein böhmischer König per Gesetz verhindert, dass man solche Anklagen leichtfertig erhob.\n\nDie Gendarmen verhafteten Leopold Hilsner. Er war zweiundzwanzig, Jude, aus armer Familie, ohne feste Arbeit, und konnte nicht belegen, wo er an jenem Nachmittag gewesen war. Ein Zeuge wollte ihn am Waldrand gesehen haben, allerdings aus mehr als 600 Metern Entfernung. Auf seiner Hose waren Flecken, und selbst die Gutachter sagten nur, es sei „höchstwahrscheinlich“ Blut.\n\nIm September kam der Fall in Kutná Hora vor Gericht. Der Anwalt der Familie des Opfers deutete immer wieder einen Ritualmord an. Der Vorsitzende sagte zu Hilsner: „Ob Sie ihr diese Wunde beigebracht haben, wissen wir nicht, aber dass Sie mitgewirkt haben, das ist sicher.“ [[b]]Es gab keine Waffe, keinen Mittäter und kein Geständnis, und trotzdem verurteilte ihn das Gericht zum Tode.[[/b]]\n\nIn Prag las [[link:patriotic-fakes-1886]]Professor Masaryk[[/link]] das Protokoll des Prozesses. Er kannte diese Lüge nur zu gut. Als Kind hatte er sie selbst geglaubt:\n\n[[quote:0]]\n\nIm November veröffentlichte er eine Broschüre und verlangte darin einen neuen Prozess. Er habe sie nicht geschrieben, um Hilsner zu verteidigen, sagte er, sondern um die Christen vor dem Aberglauben zu schützen. Die Staatsanwaltschaft beschlagnahmte einen großen Teil der Auflage, und Zeitungen behaupteten, die Juden hätten ihn bezahlt.\n\nAm 16. November betrat er seinen Hörsaal im Klementinum. Mehr als tausend Menschen warteten, die meisten, um ihn niederzuschreien. Vor Pfiffen und Beschimpfungen war kein Wort von ihm zu verstehen. Also drehte er sich um und schrieb an die Tafel: „Ich habe mich nicht gefürchtet zu kommen, also bitte ich ums Wort.“ Dann ging er durch den ganzen Saal und forderte die Leute auf, Argumente vorzubringen. [[b]]Niemand trat vor.[[/b]]\n\nDie Menge zog auch vor sein Haus. Er lag krank im Bett, und so ging seine Frau [[link:gentlemen-next-door-1865]]Charlotte[[/link]] allein hinunter und bat sie, jemanden zum Gespräch hinaufzuschicken. Niemand ging. Die Universität unternahm nichts gegen die Studenten. Stattdessen setzte sie seine Vorlesungen für zwei Wochen aus.\n\nIm Jahr darauf prüfte die Prager medizinische Fakultät alles noch einmal und stellte fest, dass kein Blut fehlte. Es war in den Kleidern, in den Haaren und im Boden. Das oberste Gericht in Wien hob das Urteil auf. Im zweiten Prozess aber lastete man Hilsner auch noch den Tod einer weiteren jungen Frau an und verurteilte ihn erneut zum Tode. 1901 wandelte der Kaiser die Strafe in lebenslange Haft um.\n\nInsgesamt saß er fast neunzehn Jahre im Gefängnis. [[b]]Wer der Mörder war, wurde nie mit Sicherheit geklärt, und das Urteil gegen ihn ist nie aufgehoben worden.[[/b]] 2023 beantragte ein Anwalt die Wiederaufnahme, und die Staatsanwaltschaft lehnte ab.\n\nViele Jahre später fragte der Schriftsteller Karel Čapek Masaryk, wann er dieses Vorurteil überwunden habe. Er antwortete:\n\n[[quote:1]]"
+    }
+  },
+  // Sources: Bohemian Diet record of 7 Nov 1905 (psp.cz, 022schuz, s022005: 5 Nov; names the dead Josef Hubáček, 18, later sources Jan Hubač, 15); i-sn.cz (funeral); cnn.iprima.cz (28 Nov, 200,000 after Národní listy, excluded groups); cs.wikipedia Všeobecné a rovné volební právo v Předlitavsku, Česká strana pokroková; forbes.cz (Tůmová quote); en.wikipedia Marie Tůmová; L. Velek, ÖZG 26/2015 (1912); english.radio.cz (Plamínková); K. Čapek, Hovory s T. G. Masarykem (campaign of 1907); de.wikipedia Reichsratswahl 1897 (women landowners), Abgeordnetenhaus (Österreich) (85 and 72 seats).
+  {
+    "slug": "one-man-one-vote-1905",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A man fined twice for drunkenness could vote. A woman who never touched a drop could not.",
+      "cz": "Muž dvakrát trestaný za opilství volit směl. Žena, která se pití ani nedotkla, ne.",
+      "zh": "因为醉酒被罚过两次的男人可以投票，滴酒不沾的女人不行。",
+      "de": "Ein Mann, der zweimal wegen Trunkenheit bestraft worden war, durfte wählen. Eine Frau, die keinen Tropfen anrührte, nicht."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague, May 1907, at the door of a polling station. The gentleman with the crooked hat is politely helped in to vote, while two sober teachers, Františka Plamínková in green and Marie Tůmová in grey-blue, are kept outside. Nobody stops the dog.",
+        "cz": "Praha, květen 1907, u dveří volební místnosti. Pánovi s kloboukem nakřivo zdvořile pomáhají dovnitř k volbě, dvě střízlivé učitelky, Františka Plamínková v zeleném a Marie Tůmová v šedomodrém, musí zůstat venku. Psa nezastavuje nikdo.",
+        "zh": "1907年5月，布拉格的一个投票站门口。帽子戴歪的先生被客客气气地扶进去投票，两位滴酒未沾的女教师却被拦在外面：穿绿衣的是普拉明科娃，穿灰蓝衣的是图莫娃。那只狗也在往里走，没人拦它。",
+        "de": "Prag, Mai 1907, an der Tür eines Wahllokals. Dem Herrn mit dem schiefen Hut hilft man höflich hinein zur Wahl, zwei nüchterne Lehrerinnen, Františka Plamínková in Grün und Marie Tůmová in Graublau, müssen draußen bleiben. Den Hund hält niemand auf."
+      }
+    ],
+    "images": [
+      "/history/one-man-one-vote-1905.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "I went to those election meetings with the Bible in my pocket; when some priest or chaplain defended the indissolubility of marriage, I read out from the Gospel of Matthew that Jesus allows divorce; and that was the end of the reverend father.",
+          "cz": "Na ty volební schůze jsem jezdil s Písmem v kapse; když některý farář nebo kaplan hájil nerozlučitelnost manželství, přečetl jsem v evangeliu Matoušově, že Ježíš rozluku připouští; pan páter byl hotov.",
+          "zh": "去那些竞选集会，我口袋里总揣着《圣经》。要是哪个神父说婚姻不可拆散，我就念一段《马太福音》，里面耶稣是准许离婚的。神父大人就没话说了。",
+          "de": "Zu diesen Wahlversammlungen fuhr ich mit der Heiligen Schrift in der Tasche; wenn ein Pfarrer oder Kaplan die Unauflöslichkeit der Ehe verteidigte, las ich aus dem Matthäusevangelium vor, dass Jesus die Scheidung zulässt; und der Herr Pater war erledigt."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk to Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk Karlu Čapkovi, Hovory s T. G. Masarykem",
+          "zh": "马萨里克对恰佩克说，《马萨里克谈话录》",
+          "de": "T. G. Masaryk zu Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "At a time when Europe looks with respect to Finland, in whose parliament nineteen women sit, it would be a downright disgrace for Czech women if we neglected our ancient rights.",
+          "cz": "V této době, kdy Evropa pohlíží s úctou k Finsku, v jehož sněmu zasedá 19 žen, by bylo přímo hanbou českých žen, kdybychom nedbaly dávných svých práv.",
+          "zh": "如今全欧洲都敬重芬兰，因为那里的议会坐着十九位女议员。这个时候，我们要是不把自己古老的权利当回事，那就真是捷克女人的耻辱了。",
+          "de": "In einer Zeit, da Europa mit Achtung auf Finnland blickt, in dessen Landtag neunzehn Frauen sitzen, wäre es geradezu eine Schande für die tschechischen Frauen, wenn wir unsere alten Rechte nicht beachteten."
+        },
+        "attribution": {
+          "en": "Marie Tůmová at an election meeting, 1908",
+          "cz": "Marie Tůmová na voličské schůzi, 1908",
+          "zh": "玛丽·图莫娃在竞选集会上，1908年",
+          "de": "Marie Tůmová auf einer Wählerversammlung, 1908"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1907",
+          "description": {
+            "en": "How the parliament in Vienna worked and how ordinary men won the vote (Sir Manatee, YouTube)",
+            "cz": "Jak fungoval vídeňský parlament a jak obyčejní muži získali volební právo (Sir Manatee, YouTube, anglicky)",
+            "zh": "维也纳的议会怎么运转，普通男人又怎么争到了选票（Sir Manatee，YouTube，英语）",
+            "de": "Wie das Wiener Parlament funktionierte und wie einfache Männer das Wahlrecht erkämpften (Sir Manatee, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=MziuyxVbtjQ"
+        },
+        {
+          "label": "Františka Plamínková",
+          "description": {
+            "en": "The teacher who fought for the women’s vote (Czech Radio, YouTube, in Czech)",
+            "cz": "Učitelka, která bojovala za volební právo žen (Český rozhlas Dvojka, YouTube)",
+            "zh": "为女性争取选票的女教师普拉明科娃（捷克广播电台，YouTube，捷克语）",
+            "de": "Die Lehrerin, die für das Frauenwahlrecht kämpfte (Tschechischer Rundfunk, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=yl-BQtuvEeE"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "The great rally for the vote was held here on 28 November 1905.",
+          "cz": "28. listopadu 1905 se tu konalo velké shromáždění za hlasovací právo.",
+          "zh": "1905年11月28日，争取选票的大集会就在这里举行。",
+          "de": "Hier fand am 28. November 1905 die große Kundgebung für das Wahlrecht statt."
+        }
+      },
+      {
+        "slug": "slovansky-dum",
+        "relation": {
+          "en": "Then the German Casino. The police attacked the crowd near it on 5 November 1905.",
+          "cz": "Tehdy Německé kasino. Poblíž něj 5. listopadu 1905 zaútočila na dav policie.",
+          "zh": "当时是德意志会所。1905年11月5日，警察就在它附近向人群动手。",
+          "de": "Damals das Deutsche Kasino. In seiner Nähe ging die Polizei am 5. November 1905 auf die Menge los."
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Fifty thousand people came to the funeral of the apprentice Jan Hubač.",
+          "cz": "Na pohřeb učně Jana Hubače přišlo padesát tisíc lidí.",
+          "zh": "学徒胡巴奇葬在这里，五万人来送葬。",
+          "de": "Zum Begräbnis des Lehrlings Jan Hubač kamen fünfzigtausend Menschen."
+        }
+      },
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "The Bohemian Diet met here. A woman was elected to it in 1912 and not let in.",
+          "cz": "Tady zasedal český zemský sněm. Roku 1912 do něj byla zvolena žena, ale nepustili ji dovnitř.",
+          "zh": "波希米亚议会就在这里开会。1912年有一位女性当选，却没能进门。",
+          "de": "Hier tagte der böhmische Landtag. 1912 wurde eine Frau hineingewählt, aber nicht eingelassen."
+        }
+      }
+    ],
+    "startYear": 1905.9,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/1907_Cisleithanian_legislative_election",
+    "title": {
+      "en": "One Man, One Vote",
+      "cz": "Jeden muž, jeden hlas",
+      "zh": "一个男人一张票",
+      "de": "Ein Mann, eine Stimme"
+    },
+    "year": {
+      "en": "1905–1912",
+      "cz": "1905–1912",
+      "zh": "1905–1912年",
+      "de": "1905–1912"
+    },
+    "summary": {
+      "zh": "1907年，奥地利有了新的选举法：年满二十四岁的男人，不分贫富，一人一票。法律还细心地列出了谁不能投：囚犯，吃救济的，现役军人，还有因为醉酒被罚过两次以上的人。[[b]]只罚过两次的，还行。女人，一次没罚过也不行。[[/b]]\n\n这在当时是件新鲜事。从前的选票和火车票一样，分等级。头等车厢坐的是大地主，人不多，却能选出八十五个议员。后面几节是商会、城里人和乡下人，交税不够的不让上车。直到1896年，才在车尾加挂了一节，二十四岁以上的男人都能上。几百万人挤在里面，只能选七十二个。[[b]]头等的老爷要是有兴致，还可以走到车尾，再投一次。[[/b]]\n\n头等车厢里倒坐着几位女士，因为女地主也算地主。新法律讲究平等，把车厢全拆了，也把她们请下了车。[[b]]这下，女人和女人之间总算平等了。[[/b]]\n\n男人的这张票，是走上街要来的。1905年11月5日，工人游行到[[link:from-shouting-to-martial-law-1897]]德意志会所[[/link]]附近。捷克议员后来说，起因不过是那里碎了一扇窗。为了这扇窗，警察拔出马刀，又掏出手枪。子弹打中了一个看热闹的门房，打中了停在岔道上的电车，也打中了扬·胡巴奇。他是个学徒，才十几岁，没有活下来。\n\n第二天，报纸把这些写了出来，报纸就被没收了。[[b]]报上读不到，人们就自己走来。五万人把他送到了墓地。[[/b]]\n\n三个星期后，工厂停了，商店也关了门，人群涌向老城广场。据说来了二十万人，抵得上布拉格连郊区人口的三分之一。这一回，警察站着没动。二十万人，马刀是数不过来的。首相当天就在维也纳答应了改革。\n\n[[link:convicted-by-prejudice-1899]]马萨里克教授[[/link]]也去参选了。希尔斯纳案里，两个捷克大党都没有站在他这边，他就自己建了一个党。对手里有不少神父，到处说他要拆散别人的家庭。他早有准备：\n\n[[quote:0]]\n\n别人在台上喊口号，他在台上讲喝酒的害处。他居然选上了。[[b]]全党一共当选两个人，开会一张小桌子就够。[[/b]]\n\n布拉格的女教师弗兰季什卡·普拉明科娃，决定去翻法律。帝国的门关上了，可波希米亚自己的议会还在用几十年前的老规矩，里面从来没写女人不能参选。[[b]]大概写的人根本没想到，这还需要写。[[/b]]\n\n1908年，她的同事玛丽·图莫娃去钻这个空子：\n\n[[quote:1]]\n\n图莫娃得了大约两百票，没选上。1912年，轮到姆拉达-博莱斯拉夫补选一名议员，几个党在布拉格商量好，推女作家博热娜·维科娃-库涅季茨卡。\n\n当地的市长不答应，他也想当议员，而且和她是同一个党的。市政厅撕了她的海报，投票那天，还有个警官站在门口，想把投给女人的票换掉。结果市长还是输给了她，气得退出了。第二轮只剩她一个候选人，对手就劝大家别去投票。[[b]]她照样当选，成了整个帝国第一位女议员。[[/b]]\n\n总督拒绝给她发证书，她一天议员也没当成。其实库涅季茨卡一点也不激进，她常说，女人最要紧的是孩子和家庭。[[b]]连这样一位，总督也没敢放进门。[[/b]]",
+      "en": "In 1907 Austria got a new election law. Every man over twenty-four, rich or poor, had one vote. The law also took care to list those who did not: prisoners, people on poor relief, serving soldiers, and anyone punished more than twice for drunkenness. [[b]]Twice was still all right. A woman could not vote even if she had never been punished at all.[[/b]]\n\nThis was something new. Until then votes had been like railway tickets, and they came in classes. The great landowners travelled first class. There were not many of them, but they chose eighty-five deputies. Behind them came the chambers of commerce, the townsmen and the countrymen, and nobody got on without paying enough tax. Only in 1896 was one more carriage hitched to the end of the train, open to every man over twenty-four. Millions squeezed into it, and they chose seventy-two. [[b]]If a gentleman from first class felt like it, he could stroll down to the last carriage and vote again.[[/b]]\n\nA few ladies did sit in first class, because a landowner in skirts was still a landowner. The new law believed in equality. It did away with the classes and asked the ladies to get off. [[b]]Now at last all women were equal to each other.[[/b]]\n\nThe men had won their vote in the streets. On 5 November 1905 a workers' march came near the [[link:from-shouting-to-martial-law-1897]]German Casino[[/link]]. Czech deputies said later that it had all been about one broken window. For that window the police drew their sabres, and then their revolvers. The bullets hit a porter who was only looking on. They hit a tram standing in a siding. And they hit Jan Hubač, an apprentice still in his teens. He did not live.\n\nThe next day the newspapers wrote about it, and the newspapers were confiscated. [[b]]What people could not read, they came to see for themselves. Fifty thousand walked with him to the cemetery.[[/b]]\n\nThree weeks later the factories stopped, the shops closed, and the crowds poured into the Old Town Square. There were said to be two hundred thousand of them, as many as a third of Prague with all its suburbs. This time the police stood still. There are not enough sabres for two hundred thousand people. That same day in Vienna the prime minister promised a reform.\n\n[[link:convicted-by-prejudice-1899]]Professor Masaryk[[/link]] stood for election too. In the Hilsner case neither of the big Czech parties had been on his side, so he had founded one of his own. Many of his opponents were priests, and they told everyone that he wanted to break up families. He came prepared:\n\n[[quote:0]]\n\nOther candidates shouted slogans. He gave talks on the evils of drink. And he was elected. [[b]]His whole party won two seats, so a small table was enough for its meetings.[[/b]]\n\nFrantiška Plamínková, a teacher in Prague, decided to read the laws. The empire had shut its door, but Bohemia's own assembly still used rules that were decades old, and nowhere did they say that a woman could not stand. [[b]]Whoever wrote them had probably never imagined that it needed saying.[[/b]]\n\nIn 1908 her colleague Marie Tůmová tried the loophole:\n\n[[quote:1]]\n\nTůmová got about two hundred votes and was not elected. In 1912 a seat fell vacant in Mladá Boleslav, and in Prague several parties agreed to put up a woman, the writer Božena Viková-Kunětická.\n\nThe local mayor would not have it. He wanted the seat himself, and he belonged to the same party as she did. The town hall tore down her posters. On election day a police officer stood outside the polling station and tried to swap the ballots that were marked for a woman. The mayor still came second and withdrew in a huff. That left her as the only candidate in the second round, so his friends told people to stay at home. [[b]]She won all the same, the first woman elected to any parliament in the empire.[[/b]]\n\nThe governor refused to give her the certificate, and she did not sit as a deputy for a single day. Yet Kunětická was no radical. She liked to say that what mattered most for a woman was her children and her home. [[b]]Even she was too much for the governor to let in.[[/b]]",
+      "cz": "Roku 1907 dostalo Rakousko nový volební zákon. Každý muž starší čtyřiadvaceti let, bohatý i chudý, měl jeden hlas. Zákon také pečlivě vypočítal, kdo ho nemá: vězni, lidé na chudinské podpoře, vojáci v činné službě a každý, kdo byl víc než dvakrát trestán za opilství. [[b]]Dvakrát ještě prošlo. Žena volit nesměla, ani kdyby ji netrestali nikdy.[[/b]]\n\nTo byla novinka. Do té doby to s hlasy bylo jako s jízdenkami na vlak, měly třídy. V první třídě seděli velkostatkáři. Moc jich nebylo, ale volili pětaosmdesát poslanců. Za nimi jely obchodní komory, měšťané a venkované, a kdo neplatil dost na daních, toho dovnitř nepustili. Teprve roku 1896 připojili na konec vlaku ještě jeden vagon, do kterého směli všichni muži starší čtyřiadvaceti let. Mačkaly se v něm miliony lidí a volily jich dvaasedmdesát. [[b]]Když měl pán z první třídy chuť, mohl si dojít až dozadu a volit ještě jednou.[[/b]]\n\nV první třídě přece jen sedělo pár dam, protože velkostatkář v sukních byl pořád velkostatkář. Nový zákon si zakládal na rovnosti, třídy zrušil a dámy požádal, aby vystoupily. [[b]]Teď si byly ženy konečně rovny aspoň mezi sebou.[[/b]]\n\nMuži si svůj hlas vybojovali na ulici. 5. listopadu 1905 došel dělnický průvod do blízkosti [[link:from-shouting-to-martial-law-1897]]Německého kasina[[/link]]. Čeští poslanci později říkali, že za vším bylo jedno rozbité okno. Kvůli tomu oknu policie tasila šavle a potom i revolvery. Kulky zasáhly vrátného, který se jen díval. Zasáhly tramvaj, která stála na slepé koleji. A zasáhly Jana Hubače, učně, kterému ještě nebylo dvacet. Nepřežil.\n\nDruhý den o tom noviny napsaly a noviny byly zabaveny. [[b]]Co si lidé nemohli přečíst, na to se přišli podívat sami. Na hřbitov ho doprovodilo padesát tisíc lidí.[[/b]]\n\nZa tři týdny se zastavily továrny, zavřely obchody a davy zamířily na Staroměstské náměstí. Prý jich bylo dvě stě tisíc, tolik co třetina Prahy i se všemi předměstími. Tentokrát policie stála a ani se nehnula. Na dvě stě tisíc lidí se šavlí nedostává. Předseda vlády téhož dne ve Vídni slíbil reformu.\n\nKandidoval i [[link:convicted-by-prejudice-1899]]profesor Masaryk[[/link]]. V Hilsnerově případu nestála na jeho straně ani jedna velká česká strana, a tak si založil vlastní. Mezi jeho protivníky bylo hodně kněží a ti všude vykládali, že rozvrací rodiny. Byl na to připraven:\n\n[[quote:0]]\n\nJiní na schůzích vykřikovali hesla, on přednášel o škodlivosti alkoholu. A zvolili ho. [[b]]Celá jeho strana získala dva mandáty, takže na schůzi klubu stačil malý stolek.[[/b]]\n\nPražská učitelka Františka Plamínková se pustila do čtení zákonů. Říše jí dveře zavřela, ale český zemský sněm měl pořád desítky let starý volební řád a v něm nikde nestálo, že žena nesmí kandidovat. [[b]]Toho, kdo ho psal, nejspíš ani nenapadlo, že by to tam být mělo.[[/b]]\n\nRoku 1908 tu mezeru vyzkoušela její kolegyně Marie Tůmová:\n\n[[quote:1]]\n\nTůmová dostala asi dvě stě hlasů a neuspěla. Roku 1912 se uvolnilo místo za Mladou Boleslav a několik stran se v Praze dohodlo, že postaví ženu, spisovatelku Boženu Vikovou-Kunětickou.\n\nTamní starosta byl proti. Chtěl být poslancem sám, a navíc byl s ní ve stejné straně. Radnice strhala její plakáty a v den voleb stál před volební místností policejní úředník a snažil se vyměňovat lístky vyplněné pro ženu. Starosta stejně skončil druhý a uraženě odstoupil. Ve druhém kole tak zbyla sama, a jeho přátelé proto lidem radili, ať nechodí volit. [[b]]Přesto vyhrála a stala se první zvolenou poslankyní v celé říši.[[/b]]\n\nMístodržitel jí odmítl vydat osvědčení a poslankyní nebyla ani jediný den. Přitom Kunětická nebyla žádná radikálka. Ráda říkala, že pro ženu jsou nejdůležitější děti a domov. [[b]]Místodržitel se neodvážil pustit dovnitř ani ji.[[/b]]",
+      "de": "1907 bekam Österreich ein neues Wahlgesetz. Jeder Mann über vierundzwanzig, ob reich oder arm, hatte eine Stimme. Das Gesetz zählte auch sorgfältig auf, wer keine hatte: Häftlinge, Menschen, die von der Armenfürsorge lebten, Soldaten im aktiven Dienst und jeder, der mehr als zweimal wegen Trunkenheit bestraft worden war. [[b]]Zweimal ging noch durch. Eine Frau durfte nicht wählen, auch wenn sie nie bestraft worden war.[[/b]]\n\nDas war etwas Neues. Bis dahin war es mit den Stimmen wie mit Fahrkarten gewesen, es gab Klassen. In der ersten Klasse saßen die Großgrundbesitzer. Viele waren es nicht, aber sie wählten fünfundachtzig Abgeordnete. Dahinter kamen die Handelskammern, die Städter und die Landbewohner, und wer nicht genug Steuern zahlte, durfte nicht einsteigen. Erst 1896 hängte man hinten noch einen Wagen an, in den jeder Mann über vierundzwanzig durfte. Millionen drängten sich darin, und sie wählten zweiundsiebzig. [[b]]Hatte ein Herr aus der ersten Klasse Lust, konnte er nach hinten spazieren und noch einmal wählen.[[/b]]\n\nIn der ersten Klasse saßen immerhin ein paar Damen, denn ein Großgrundbesitzer im Rock war immer noch ein Großgrundbesitzer. Das neue Gesetz hielt viel von Gleichheit, schaffte die Klassen ab und bat die Damen auszusteigen. [[b]]Nun waren die Frauen wenigstens untereinander gleich.[[/b]]\n\nDie Männer hatten sich ihre Stimme auf der Straße geholt. Am 5. November 1905 kam ein Arbeiterzug in die Nähe des [[link:from-shouting-to-martial-law-1897]]Deutschen Kasinos[[/link]]. Tschechische Abgeordnete sagten später, es sei um eine einzige zerbrochene Scheibe gegangen. Wegen dieser Scheibe zog die Polizei die Säbel und dann die Revolver. Die Kugeln trafen einen Pförtner, der nur zusah. Sie trafen eine Straßenbahn, die auf dem Abstellgleis stand. Und sie trafen Jan Hubač, einen Lehrling, der noch keine zwanzig war. Er überlebte nicht.\n\nAm nächsten Tag schrieben die Zeitungen darüber, und die Zeitungen wurden beschlagnahmt. [[b]]Was die Leute nicht lesen durften, das kamen sie selbst ansehen. Fünfzigtausend gingen mit ihm zum Friedhof.[[/b]]\n\nDrei Wochen später standen die Fabriken still, die Geschäfte schlossen, und die Menge strömte auf den Altstädter Ring. Zweihunderttausend sollen es gewesen sein, so viele wie ein Drittel von Prag samt allen Vororten. Diesmal blieb die Polizei stehen. Für zweihunderttausend Menschen reichen die Säbel nicht. Noch am selben Tag versprach der Ministerpräsident in Wien eine Reform.\n\nAuch [[link:convicted-by-prejudice-1899]]Professor Masaryk[[/link]] trat zur Wahl an. Im Fall Hilsner hatte keine der beiden großen tschechischen Parteien auf seiner Seite gestanden, also hatte er seine eigene gegründet. Unter seinen Gegnern waren viele Priester, und die erzählten überall, er wolle die Familien zerstören. Er war vorbereitet:\n\n[[quote:0]]\n\nAndere riefen auf den Versammlungen Parolen, er hielt Vorträge über die Schäden des Alkohols. Und er wurde gewählt. [[b]]Seine ganze Partei gewann zwei Sitze, für ihre Sitzungen reichte also ein kleiner Tisch.[[/b]]\n\nDie Prager Lehrerin Františka Plamínková machte sich daran, die Gesetze zu lesen. Das Reich hatte seine Tür zugeschlagen, aber Böhmens eigener Landtag benutzte noch eine jahrzehntealte Wahlordnung, und nirgends stand darin, dass eine Frau nicht kandidieren dürfe. [[b]]Wer sie geschrieben hatte, war wohl gar nicht auf den Gedanken gekommen, dass man das hinschreiben müsste.[[/b]]\n\n1908 probierte ihre Kollegin Marie Tůmová die Lücke aus:\n\n[[quote:1]]\n\nTůmová bekam rund zweihundert Stimmen und wurde nicht gewählt. 1912 wurde in Mladá Boleslav ein Sitz frei, und in Prag einigten sich mehrere Parteien darauf, eine Frau aufzustellen, die Schriftstellerin Božena Viková-Kunětická.\n\nDer Bürgermeister des Ortes war dagegen. Er wollte selbst Abgeordneter werden, und obendrein war er in derselben Partei wie sie. Das Rathaus riss ihre Plakate ab, und am Wahltag stand ein Polizeibeamter vor dem Wahllokal und versuchte, die für eine Frau ausgefüllten Stimmzettel auszutauschen. Der Bürgermeister wurde trotzdem nur Zweiter und zog beleidigt zurück. Im zweiten Wahlgang war sie also die einzige Kandidatin, und seine Freunde rieten den Leuten, zu Hause zu bleiben. [[b]]Sie gewann trotzdem, als erste gewählte Abgeordnete im ganzen Reich.[[/b]]\n\nDer Statthalter weigerte sich, ihr die Wahlurkunde auszustellen, und sie war keinen einzigen Tag Abgeordnete. Dabei war Kunětická alles andere als radikal. Sie sagte gern, das Wichtigste für eine Frau seien Kinder und Heim. [[b]]Selbst sie hineinzulassen, traute sich der Statthalter nicht.[[/b]]"
     }
   },
 ];

@@ -452,7 +452,7 @@ export function EventLandmarks({ event, onOpenLandmark, count = event.relatedLan
                   style={{ '--start-3': start3 ?? 'auto', '--start-2': start2 ?? 'auto' }}
                 >
                   {landmark.isPack ? (
-                    <PackCard pack={landmark} onClick={onOpenLandmark} />
+                    <PackCard pack={{ ...landmark, unlocked: true }} holdable={!!landmark.unlocked} onClick={onOpenLandmark} />
                   ) : (
                   <LocationCard
                     location={{ ...landmark, unlocked: true }}

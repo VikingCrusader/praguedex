@@ -374,7 +374,7 @@ inside it, and a small cheerful man standing in the middle with arms and legs
 spread to touch the lines, as if measuring the building with himself.
 ```
 
-### Group 28: Old Town, Lesser Town, Baroque (老城常客 · 小城不小 · 金碧辉煌), all three done (the first altar try came back as a giant key; it was redone with the altar spelled out and "NOT a key, NOT a castle, NOT soldiers")
+### Group 28: Old Town, Lesser Town, Baroque (老城常客 · 小城故事 · 金碧辉煌), all three done (the first altar try came back as a giant key; it was redone with the altar spelled out and "NOT a key, NOT a castle, NOT soldiers")
 
 ```
 LEFT (old_town_regular): a big astronomical clock dial in blue and gold with

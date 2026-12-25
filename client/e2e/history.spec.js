@@ -215,6 +215,26 @@ test('a Mac or iPad gets the book view below 2K, and a tap opens a cut-off capti
   await context.close();
 });
 
+test('a pack among the related landmarks looks unlocked, with its true progress', async ({ page }) => {
+  const pack = (slug) => ({ slug, name: slug, localizedNames: { cz: slug, zh: slug }, foil: '#7a2f2f' });
+  const landmarks = ['sealed-pack', 'open-pack'].map(slug => ({ landmark: { ...pack(slug), isPack: true }, relation: T('A crossing') }));
+  await page.route('**/api/history*', route => route.fulfill({ json: { ...DATA, events: [event('first', 1, { relatedLandmarks: landmarks })] } }));
+  await page.route('**/api/packs', route => route.fulfill({ json: [
+    { ...pack('sealed-pack'), total: 8, collected: 2, unlocked: false, completed: false },
+    { ...pack('open-pack'), total: 4, collected: 3, unlocked: true, completed: false },
+  ] }));
+  await page.goto('/history');
+  const sealed = page.locator('.history-landmark-item [data-pack="sealed-pack"]').first();
+  const open = page.locator('.history-landmark-item [data-pack="open-pack"]').first();
+  await expect(sealed).toContainText('2/8');
+  await expect(sealed).toHaveClass(/pack-card--open/);
+  await expect(sealed.locator('.pack-card__lock')).toHaveCount(0);
+  await expect(sealed.locator('.pack-card__fill')).toHaveAttribute('style', /width: 25%/);
+  await expect(sealed).not.toHaveClass(/loc-card--holdable/); // the showcase is still for those who unlocked it
+  await expect(open).toContainText('3/4');
+  await expect(open).toHaveClass(/loc-card--holdable/);
+});
+
 test('the book view counts each landmark once, though its moving row repeats the first ones', async ({ page }) => {
   const many = Array.from({ length: 30 }, (_, i) => ({ landmark: { ...landmark, slug: `b${i}`, name: `B${i}` }, relation: T('A crossing') }));
   await page.route('**/api/history*', route => route.fulfill({ json: { ...DATA, events: [event('first', 1, { relatedLandmarks: many })] } }));

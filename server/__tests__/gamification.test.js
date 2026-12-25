@@ -512,6 +512,7 @@ describe('evaluateAchievements', () => {
     expect(ids({ labelCount: { baroque: 50 } })).toContain('all_that_glitters');
     const art = ['filmove-ateliery-barrandov', 'dox-centre', 'state-opera', 'estates-theatre', 'miminka-kampa'];
     expect(ids({ artCount: 50, checkedSlugs: art })).toContain('art_lover');
+    expect(ids({ artCount: 50, checkedSlugs: [...art.slice(0, 4), 'josef-manes-monument-1782932267279'] })).toContain('art_lover');
     expect(ids({ artCount: 50, checkedSlugs: art.slice(1) })).not.toContain('art_lover');
     expect(ids({ artCount: 50, checkedSlugs: [...art.slice(0, 4), 'rudolfinum'] })).not.toContain('art_lover');
     expect(ids({ artCount: 49, checkedSlugs: art })).not.toContain('art_lover');

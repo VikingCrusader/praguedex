@@ -50088,10 +50088,10 @@ export const historyEvents = [
     },
     "imageCaptions": [
       {
-        "en": "7 March 1849 in Kroměříž. The deputies bring months of work. The emperor sends one sheet.",
-        "cz": "Kroměříž, 7. března 1849. Poslanci přinášejí práci několika měsíců. Císař posílá jeden list.",
-        "zh": "1849年3月7日，克罗梅日什。议员们抱来几个月的心血，皇帝只送来一张纸。",
-        "de": "Kremsier, 7. März 1849. Die Abgeordneten bringen die Arbeit von Monaten. Der Kaiser schickt ein Blatt."
+        "en": "Kroměříž Castle, 7 March 1849. The deputies bring the work of months, and the emperor's officer hands them a single sheet. The bearded man with the drafts is Rieger. The hall is locked, the old servant on the far right has the key, and on the wall hangs the black and yellow flag of the empire.",
+        "cz": "Zámek v Kroměříži, 7. března 1849. Poslanci přinášejí práci několika měsíců a císařův důstojník jim podává jediný list. Vousatý muž s návrhy je Rieger. Sál je zamčený, klíč drží starý sluha úplně vpravo a na zdi visí černožlutá vlajka císařství.",
+        "zh": "1849年3月7日，克罗梅日什城堡。议员们抱来几个月的心血，皇帝的军官只递过来一张纸。抱着草案的大胡子是里格尔。会议厅的门锁着，钥匙在最右边那位老仆人手里，墙上挂的是帝国的黑黄旗。",
+        "de": "Schloss Kremsier, 7. März 1849. Die Abgeordneten bringen die Arbeit von Monaten, der Offizier des Kaisers reicht ihnen ein einziges Blatt. Der Bärtige mit den Entwürfen ist Rieger. Der Saal ist verschlossen, den Schlüssel hält der alte Diener ganz rechts, und an der Wand hängt die schwarz-gelbe Fahne des Kaiserreichs."
       }
     ],
     "images": [
@@ -50248,10 +50248,10 @@ export const historyEvents = [
     },
     "imageCaptions": [
       {
-        "en": "December 1851, on the way to Brixen. The police had been ordered to look after him.",
-        "cz": "Prosinec 1851, cestou do Brixenu. Policie měla nařízeno ho opatrovat.",
-        "zh": "1851年12月，去布里克森的路上。警察奉命一路照看好他。",
-        "de": "Dezember 1851, unterwegs nach Brixen. Die Polizei hatte Befehl, auf ihn aufzupassen."
+        "en": "December 1851, a snowy night in the Alps on the way to Brixen. The horses have bolted, the coachman is gone, and the policemen who were ordered to look after the prisoner have jumped out one by one. Havlíček sits alone in the coach, smoking a cigar. The man in the snow who has lost his top hat is Commissioner Dedera.",
+        "cz": "Prosinec 1851, zasněžená noc v Alpách cestou do Brixenu. Koně se splašili, kočí zmizel a policisté, kteří měli vězně opatrovat, jeden po druhém vyskákali. Havlíček sedí v kočáře sám a kouří doutník. Muž ve sněhu, který přišel o cylindr, je komisař Dedera.",
+        "zh": "1851年12月，去布里克森的路上，阿尔卑斯山的雪夜。马惊了，车夫不见了，奉命看好犯人的警察一个个跳了车。哈夫利切克独自坐在车里抽雪茄。雪地里丢了礼帽的，是警官德德拉。",
+        "de": "Dezember 1851, eine verschneite Nacht in den Alpen auf dem Weg nach Brixen. Die Pferde sind durchgegangen, der Kutscher ist fort, und die Polizisten, die auf den Gefangenen aufpassen sollten, sind einer nach dem anderen abgesprungen. Havlíček sitzt allein in der Kutsche und raucht eine Zigarre. Der Mann im Schnee, der seinen Zylinder verloren hat, ist Kommissar Dedera."
       }
     ],
     "images": [
@@ -50419,10 +50419,10 @@ export const historyEvents = [
     },
     "imageCaptions": [
       {
-        "en": "Ječná Street, winter 1853. Božena Němcová begins to write The Grandmother.",
-        "cz": "Ječná ulice, zima 1853. Božena Němcová začíná psát Babičku.",
-        "zh": "耶奇纳街，1853年冬天。鲍日娜·聂姆佐娃开始写《外祖母》。",
-        "de": "Ječná-Straße, Winter 1853. Božena Němcová beginnt, Die Großmutter zu schreiben."
+        "en": "Ječná Street, winter 1853. In a rented room Božena Němcová begins to write The Grandmother, and the summer of the book opens up beside her. On the wall hangs the cap of her eldest son Hynek, tied with a black ribbon: he had died that autumn. Under the street lamp outside, someone is watching the window.",
+        "cz": "Ječná ulice, zima 1853. V pronajatém pokoji začíná Božena Němcová psát Babičku a vedle ní se otevírá léto z její knihy. Na zdi visí čepice nejstaršího syna Hynka s černou stuhou, na podzim toho roku zemřel. Venku pod lucernou někdo sleduje její okno.",
+        "zh": "耶奇纳街，1853年冬天。鲍日娜·聂姆佐娃在出租屋里动笔写《外祖母》，书里的夏天在她身边展开。墙上挂着大儿子海内克的帽子，系着黑丝带，那年秋天他刚去世。窗外路灯下，有人在盯着这扇窗。",
+        "de": "Ječná-Straße, Winter 1853. In einem gemieteten Zimmer beginnt Božena Němcová, Die Großmutter zu schreiben, und neben ihr öffnet sich der Sommer des Buches. An der Wand hängt die Mütze ihres ältesten Sohnes Hynek mit einem schwarzen Band, er war in jenem Herbst gestorben. Draußen unter der Laterne beobachtet jemand das Fenster."
       }
     ],
     "images": [
@@ -50589,10 +50589,10 @@ export const historyEvents = [
     },
     "imageCaptions": [
       {
-        "en": "The Old Town Hall, 28 March 1859. Canon Pešina explains how to finish the cathedral.",
-        "cz": "Staroměstská radnice, 28. března 1859. Kanovník Pešina vysvětluje, jak dostavět katedrálu.",
-        "zh": "老城市政厅，1859年3月28日。佩希纳神父讲解怎么把大教堂盖完。",
-        "de": "Altstädter Rathaus, 28. März 1859. Domherr Pešina erklärt, wie man den Dom vollendet."
+        "en": "The Old Town Hall, 28 March 1859. Canon Pešina, aged seventy-six, explains how to finish the cathedral. On the drawing, the solid half on the right has stood for more than four hundred years, and the dotted half on the left has yet to be built. The red gloves on the table are the ones Havlíček made fun of in his poem.",
+        "cz": "Staroměstská radnice, 28. března 1859. Šestasedmdesátiletý kanovník Pešina vysvětluje, jak dostavět katedrálu. Plná polovina výkresu vpravo stojí už přes čtyři sta let, tečkovaná vlevo teprve čeká na stavbu. Červené rukavice na stole jsou ty, kterým se ve své básni smál Havlíček.",
+        "zh": "老城市政厅，1859年3月28日。七十六岁的佩希纳神父讲解怎么把大教堂盖完。图纸上，右边画实的一半已经立了四百多年，左边的虚线是还没有盖的一半。桌上那双红手套，哈夫利切克曾经在诗里取笑过。",
+        "de": "Altstädter Rathaus, 28. März 1859. Der sechsundsiebzigjährige Domherr Pešina erklärt, wie man den Dom vollendet. Die durchgezeichnete Hälfte rechts auf dem Plan steht seit über vierhundert Jahren, die gepunktete links muss erst noch gebaut werden. Über die roten Handschuhe auf dem Tisch hat sich Havlíček in seinem Gedicht lustig gemacht."
       }
     ],
     "images": [
@@ -50731,10 +50731,10 @@ export const historyEvents = [
     },
     "imageCaptions": [
       {
-        "en": "The Old Town Hall, 1861. A market woman complains in Czech, and a clerk who knows no Czech searches the dictionary.",
-        "cz": "Staroměstská radnice, 1861. Trhovkyně si stěžuje česky a úředník, který česky neumí, hledá ve slovníku.",
-        "zh": "老城市政厅，1861年。女商贩用捷克语告状，不懂捷克语的办事员忙着翻词典。",
-        "de": "Altstädter Rathaus, 1861. Eine Marktfrau beschwert sich auf Tschechisch, und der Beamte, der kein Tschechisch kann, sucht im Wörterbuch."
+        "en": "The Old Town Hall, 1861. A market woman has brought her goose and complains in Czech, while an old clerk who knows no Czech searches the dictionary. The interpreter, once indispensable, has nothing left to do and has fallen asleep on the chair on the left. Through the door on the right, Mayor Pštross is addressing the council.",
+        "cz": "Staroměstská radnice, 1861. Trhovkyně si přinesla husu a stěžuje si česky, starý úředník, který česky neumí, hledá ve slovníku. Tlumočník, bez kterého to dřív nešlo, už nemá co dělat a usnul na židli vlevo. Ve dveřích vpravo je vidět purkmistr Pštross, jak mluví k zastupitelům.",
+        "zh": "老城市政厅，1861年。女商贩带着大白鹅，用捷克语告状，不懂捷克语的老办事员忙着翻词典。从前要靠翻译，现在用不着了，他在左边的椅子上睡着了。右边门里，普什特罗斯市长正在对议员们讲话。",
+        "de": "Altstädter Rathaus, 1861. Eine Marktfrau hat ihre Gans mitgebracht und beschwert sich auf Tschechisch, der alte Beamte, der kein Tschechisch kann, sucht im Wörterbuch. Der Dolmetscher, ohne den früher nichts ging, hat nichts mehr zu tun und ist links auf dem Stuhl eingeschlafen. Durch die Tür rechts sieht man Bürgermeister Pštross vor den Stadträten sprechen."
       }
     ],
     "images": [
@@ -50943,6 +50943,886 @@ export const historyEvents = [
       "cz": "1848–1859",
       "zh": "1848–1859年",
       "de": "1848–1859"
+    }
+  },
+  // Sources: J. Schůtová, study of the presidents of Sokol Pražský, Časopis Národního muzea 2024/1-2, pp. 45-68 (German held as club language, 75 members, Fügner absent and never learned Czech, 'born a German, died a Czech', debts, Sokol buys the hall); cs.wikipedia Sokol (bank manager Seutter's condition, both clubs' statutes, friendly contacts, Pštross's funeral: it gives 13 July 1863, but he died on 12 June, so no date in the text); cs.wikipedia Jindřich Fügner and wikisource Vzpomínky sokolské (letter of 12 May 1862, red shirt, 27 March 1862); Czech Radio, Toulky 828 (Střelecký Island, Jungmann's dictionary, Barák's nazdar, Neruda); ÚSTR panel 4 (200 members dug on 3 July 1863).
+  {
+    "slug": "call-me-brother-1862",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The first Czech gymnastics club chose a president who could not speak Czech.",
+      "cz": "První český tělocvičný spolek si zvolil starostu, který neuměl česky.",
+      "zh": "第一个捷克体操协会，选了一位不会说捷克语的会长。",
+      "de": "Der erste tschechische Turnverein wählte einen Vorsitzenden, der kein Tschechisch konnte."
+    },
+    "imageCaptions": [
+      {
+        "en": "Střelecký Island, 27 March 1862. A factory owner and his worker are to call each other brother for the first time, and neither finds it easy. On the left, with the beer mug, stands Fügner, whose idea it was; Tyrš sits beside him taking notes. The old waiter on the right wonders whom to serve first.",
+        "cz": "Střelecký ostrov, 27. března 1862. Továrník a jeho dělník si mají poprvé říkat bratře a ani jednomu to nejde snadno. Vlevo stojí s pivem Fügner, který to vymyslel, vedle něj sedí Tyrš a zapisuje. Starý číšník vpravo neví, koho má obsloužit dřív.",
+        "zh": "射手岛，1862年3月27日。工厂主和他的工人，第一次要互叫兄弟，两个人都很不习惯。左边举着啤酒杯的是菲格纳，这是他出的主意；坐着做记录的是泰尔什。右边的老服务员端着啤酒，不知道该先给谁上。",
+        "de": "Schützeninsel, 27. März 1862. Ein Fabrikant und sein Arbeiter sollen sich zum ersten Mal Bruder nennen, und beiden fällt es schwer. Links steht mit dem Bierkrug Fügner, der die Idee hatte, neben ihm sitzt Tyrš und macht Notizen. Der alte Kellner rechts weiß nicht, wen er zuerst bedienen soll."
+      }
+    ],
+    "images": [
+      "/history/call-me-brother-1862.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Let love of our country and love of our language bind us firmly together. Let us be a society of brothers in harmony, divided neither by politics nor by religion. Let the rich man be a brother to him whom fate has given less.",
+          "cz": "Nechť nás v pevný celek váže láska k vlasti, láska k řeči naší, nechť jsme spolek bratrů svorných, nerozdvojných ni náhledy politickými, ni náboženstvím, budiž bohatý bratrem toho, jemuž osudem méně přisouzeno.",
+          "zh": "愿我们因为爱祖国、爱我们的语言，紧紧连成一体。愿我们是一群同心的兄弟，不因政见分裂，也不因信仰分裂。愿富人把命运亏待的人当作兄弟。",
+          "de": "Die Liebe zur Heimat und die Liebe zu unserer Sprache möge uns fest verbinden. Seien wir ein Bund einträchtiger Brüder, entzweit weder durch politische Ansichten noch durch die Religion. Der Reiche sei dem ein Bruder, dem das Schicksal weniger zugeteilt hat."
+        },
+        "attribution": {
+          "en": "Jindřich Fügner, letter to the members, 12 May 1862",
+          "cz": "Jindřich Fügner, dopis členům, 12. května 1862",
+          "zh": "因德日赫·菲格纳，致会员的信，1862年5月12日",
+          "de": "Jindřich Fügner, Brief an die Mitglieder, 12. Mai 1862"
+        }
+      },
+      {
+        "text": {
+          "en": "Fügner was the first to prove that among us, too, a man can be born who is ready to sacrifice everything, and whose noble heart equals that of the noblest sons of great and wealthy nations.",
+          "cz": "Fügner byl první, který dokázal, že také mezi námi může zrodit se muž, hotový obětovat vše, který v šlechetnosti své vyrovnal se nejšlechetnějším synům bohatých velkých národů.",
+          "zh": "菲格纳第一个证明了，我们中间也能生出这样的人：他愿意献出一切，论高尚，比得上那些富裕大民族最高尚的儿子。",
+          "de": "Fügner war der Erste, der bewies, dass auch unter uns ein Mann geboren werden kann, der bereit ist, alles zu opfern, und der an Edelmut den edelsten Söhnen reicher, großer Völker gleichkommt."
+        },
+        "attribution": {
+          "en": "Jan Neruda, in the newspaper Národní listy, 1865",
+          "cz": "Jan Neruda, Národní listy, 1865",
+          "zh": "扬·聂鲁达，《国民报》，1865年",
+          "de": "Jan Neruda, Zeitung Národní listy, 1865"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1862",
+          "description": {
+            "en": "The founding of Sokol (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 826: V mysli vlast, v paži sílu (YouTube)",
+            "zh": "索科尔的诞生（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Die Gründung des Sokol (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=8zJF4ZesHnQ"
+        },
+        {
+          "label": "1898",
+          "description": {
+            "en": "Sokol members of Malá Strana swinging Indian clubs, one of the first Czech films (National Film Archive, YouTube)",
+            "cz": "Jan Kříženecký: Cvičení s kužely Sokolů malostranských (Národní filmový archiv, YouTube)",
+            "zh": "小城区的索科尔会员练体操棒，最早的捷克电影之一（捷克国家电影档案馆，YouTube）",
+            "de": "Sokol-Turner der Kleinseite beim Keulenschwingen, einer der ersten tschechischen Filme (Nationales Filmarchiv, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=M_ouVgNTnaM"
+        },
+        {
+          "label": "1862–1865",
+          "description": {
+            "en": "Fügner's letter and Eduard Grégr's speech at his grave (Wikisource, in Czech)",
+            "cz": "Jindřich Fügner: Vzpomínky sokolské (Wikizdroje)",
+            "zh": "菲格纳的信，以及爱德华·格雷格尔在他墓前的讲话（维基文库，捷克语）",
+            "de": "Fügners Brief und Eduard Grégrs Rede an seinem Grab (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Jindřich_Fügner_:_Vzpomínky_sokolské"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "tyrs-house-1782409888726",
+        "relation": {
+          "en": "Sokol's headquarters, with a monument to Tyrš and Fügner in front",
+          "cz": "Sídlo Sokola, před ním pomník Tyrše a Fügnera",
+          "zh": "索科尔的总部，门前立着泰尔什和菲格纳的纪念碑",
+          "de": "Sitz des Sokol, davor das Denkmal für Tyrš und Fügner"
+        }
+      },
+      {
+        "slug": "kostel-sv-krize",
+        "relation": {
+          "en": "The club was founded in the school right behind this church",
+          "cz": "Spolek vznikl ve škole hned za tímto kostelem",
+          "zh": "协会就成立在教堂背后的学校里",
+          "de": "Der Verein entstand in der Schule gleich hinter dieser Kirche"
+        }
+      },
+      {
+        "slug": "strelecky-ostrov",
+        "relation": {
+          "en": "Here they first called each other brother, and here the first slet was held in 1882",
+          "cz": "Tady si poprvé řekli bratře a tady se roku 1882 konal první slet",
+          "zh": "他们在这里第一次互叫兄弟，1882年又在这里办了第一次大会",
+          "de": "Hier nannten sie sich zum ersten Mal Bruder, und hier fand 1882 das erste Turnfest statt"
+        }
+      },
+      {
+        "slug": "palac-zofin",
+        "relation": {
+          "en": "The Czech gymnasts invited the German ones to a dance here",
+          "cz": "Sem pozvali čeští cvičenci ty německé na taneční zábavu",
+          "zh": "捷克体操协会请德意志同行来这里跳舞",
+          "de": "Hierher luden die tschechischen Turner die deutschen zum Tanz ein"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Fügner and Tyrš share one grave here",
+          "cz": "Fügner a Tyrš tu leží ve společném hrobě",
+          "zh": "菲格纳和泰尔什合葬在这里",
+          "de": "Fügner und Tyrš liegen hier in einem gemeinsamen Grab"
+        }
+      },
+      {
+        "slug": "strahov-stadium",
+        "relation": {
+          "en": "Built for the later slets, when no island was big enough",
+          "cz": "Postaven pro pozdější slety, na které už žádný ostrov nestačil",
+          "zh": "后来的大会，小岛装不下了，就为它盖了这座球场",
+          "de": "Gebaut für die späteren Turnfeste, für die keine Insel mehr reichte"
+        }
+      },
+      {
+        "slug": "libenska-sokolovna",
+        "relation": {
+          "en": "One of the many halls that Sokol clubs later built for themselves",
+          "cz": "Jedna z mnoha sokoloven, které si jednoty později postavily",
+          "zh": "索科尔后来在各地盖了许多体操馆，这是其中一座",
+          "de": "Eine der vielen Turnhallen, die sich die Sokol-Vereine später bauten"
+        }
+      }
+    ],
+    "startYear": 1862.13,
+    "summary": {
+      "zh": "巴赫下台以后，[[link:beginning-to-finish-1859]]布拉格人一个接一个地成立协会[[/link]]。1861年夏天，轮到了练体操的人。捷克人和德意志人本来就在同一家体操馆锻炼。馆主身体不好，来的人越来越少，大家就商量自己办一个协会，两种语言都用。\n\n缺的是钱。他们去找一位银行经理，经理答应出钱，只有一个条件：协会得是德意志人的。\n\n馆里有位年轻的哲学博士，叫米罗斯拉夫·泰尔什，靠教体操过日子，一向把自己当捷克人。说好是两边合办，银行经理一句话，就成了德意志人的协会，还要他把德语章程译成捷克语。他替捷克人咽不下这口气，不肯动笔。[[b]]一个协会还没办成，就变成了两个。[[/b]]德意志人的1862年1月成立，捷克人的晚了一个月。泰尔什起草捷克语章程，参考的还是德意志人的那一份，只是添上了击剑，还有远足时要唱歌。\n\n2月16日，七十五个人在潘斯卡街一所学校的体操房里开会，选出了会长。会长本人没有来，泰尔什跑到他家去报喜。他叫因德日赫·菲格纳，做保险生意，[[b]]是个德意志人，本名海因里希。[[/b]]他请过老师教捷克语，一直没有学会，跟女儿说话也用德语。泰尔什其实也出生在讲德语的家庭，小时候叫弗里德里希。他父母早逝，是爱国的捷克舅舅把他养大的。\n\n3月27日，会员们在射手岛聚会。那时候，跟不熟的人说话要用“您”。菲格纳提议，不管是老板还是伙计，彼此都说“你”，互叫“兄弟”。5月，大家第一次集体出游，第二天他写信给会员：\n\n[[quote:0]]\n\n[[b]]号召大家爱“我们的语言”的，正是那位没学会捷克语的会长。[[/b]]\n\n队服也是他的主意：红衬衫，学的是意大利的加里波第，[[link:who-was-austria-fighting-1859]]三年前[[/link]]刚跟奥地利打过仗的那一位。画家约瑟夫·马内斯设计了会旗，红绸上飞着一只白色的雄鹰。雄鹰在捷克语里叫“索科尔”，两年后，这成了协会的正式名字。\n\n体操口令原先都是德语。泰尔什翻开[[link:from-a-to-z-1839]]荣格曼的词典[[/link]]，一条一条换成捷克语。会员见面喊 nazdar，意思是“祝顺利”。今天的捷克人打招呼，还在这么说。\n\n两个协会倒没有结仇。德意志人请捷克人参加庆典，捷克人请德意志人到若菲因宫跳舞。1863年[[link:the-mayor-who-spoke-czech-1861]]普什特罗斯市长[[/link]]出殡，[[b]]两边一起送了他最后一程。[[/b]]\n\n那一年，捷克人租的大厅不让用了。菲格纳告诉大家，地他已经买好了，要自己掏钱盖一座体操馆。7月，两百名会员动手挖地基，12月，大家就在里面练上了。\n\n为了盖它，菲格纳欠下一大笔债，后来他的保险公司也出了问题。1865年11月，他因血液感染去世，才四十三岁。捷克报纸说，他生为德意志人，死为捷克人。聂鲁达写道：\n\n[[quote:1]]\n\n索科尔把体操馆买了下来，替他还债。1882年，索科尔举办第一次大会，七百来人一起做操。地点选在射手岛，[[b]]二十年前，他们就是在这座岛上开始互叫兄弟的。[[/b]]",
+      "en": "After Bach fell, [[link:beginning-to-finish-1859]]the people of Prague founded one society after another[[/link]]. In the summer of 1861 it was the turn of the gymnasts. Czechs and Germans had long been exercising in the same gymnasium. Its owner was ill and fewer and fewer people came, so they agreed to start a club of their own and to use both languages.\n\nWhat they lacked was money. They went to a bank manager, who was willing to pay on one condition: the club had to be German.\n\nOne of the instructors was a young doctor of philosophy called Miroslav Tyrš, who lived by teaching gymnastics and thought of himself as a Czech. The club was to have belonged to both sides. Now a banker had made it German with a single sentence, and Tyrš was expected to translate its German statutes into Czech. He took it as a slight to the Czechs and refused. [[b]]Before there was one club, there were two.[[/b]] The German one was founded in January 1862, the Czech one a month later. When Tyrš drew up the Czech statutes, he still used the German ones as his model. He only added fencing, and singing on country walks.\n\nOn 16 February seventy-five people met in the gym of a school on Panská Street and elected a president. The president was not there, so Tyrš went to his home to tell him. His name was Jindřich Fügner, he was in insurance, [[b]]and he was a German, born Heinrich.[[/b]] He had hired teachers of Czech and never managed to learn it, and he spoke German even with his daughter. Tyrš, too, came from a German-speaking home, and as a child he had been Friedrich. His parents died early, and a patriotic Czech uncle brought him up.\n\nOn 27 March the members met on Střelecký Island. In those days one addressed people one did not know well in the formal way. Fügner proposed that all of them, employers and employees alike, should use the familiar \"you\" and call each other \"brother\". In May they went on their first outing together, and the next day he wrote to the members:\n\n[[quote:0]]\n\n[[b]]The man who called on everyone to love \"our language\" was the president who had never learned Czech.[[/b]]\n\nThe uniform was his idea too: a red shirt like that of Garibaldi, the Italian who had fought Austria [[link:who-was-austria-fighting-1859]]three years before[[/link]]. The painter Josef Mánes designed the banner, a white falcon flying on red silk. The Czech for falcon is \"sokol\", and two years later that became the official name of the club.\n\nUntil then gymnastic commands had been in German. Tyrš opened [[link:from-a-to-z-1839]]Jungmann's dictionary[[/link]] and replaced them with Czech ones, one by one. The members greeted each other with \"nazdar\", which means something like \"good luck\". Czechs still say hello that way today.\n\nThe two clubs did not become enemies. The Germans invited the Czechs to their celebrations, and the Czechs invited the Germans to a dance at Žofín. When [[link:the-mayor-who-spoke-czech-1861]]Mayor Pštross[[/link]] was buried in 1863, [[b]]they walked behind his coffin together.[[/b]]\n\nThat same year the Czechs lost the hall they had been renting. Fügner told them that he had already bought a piece of land and would build a gymnasium with his own money. In July two hundred members dug the foundations, and in December they were exercising inside.\n\nThe building left Fügner deep in debt, and then his insurance company ran into trouble as well. In November 1865 he died of blood poisoning, aged only forty-three. He was born a German, the Czech papers said, and died a Czech. Neruda wrote:\n\n[[quote:1]]\n\nSokol bought the gymnasium and took on his debts. In 1882 it held its first great festival, the slet, with some seven hundred people exercising together. The place was Střelecký Island, [[b]]where twenty years earlier they had begun to call each other brother.[[/b]]",
+      "cz": "Po Bachově pádu [[link:beginning-to-finish-1859]]zakládali Pražané jeden spolek za druhým[[/link]]. V létě 1861 přišla řada na cvičence. Češi a Němci do té doby cvičili ve stejném ústavu. Jeho majitel byl nemocný, lidí ubývalo, a tak se dohodli, že si založí vlastní spolek a budou v něm používat oba jazyky.\n\nChyběly jen peníze. Zašli za ředitelem banky a ten byl ochoten zaplatit, měl ale jednu podmínku: spolek musí být německý.\n\nMezi cvičiteli byl mladý doktor filozofie Miroslav Tyrš, který se tělocvikem živil a cítil se jako Čech. Spolek měl patřit oběma stranám. Teď z něj bankéř jedinou větou udělal německý a Tyrš měl jeho německé stanovy přeložit do češtiny. Bral to jako urážku Čechů a odmítl. [[b]]Ještě nevznikl jeden spolek a už byly dva.[[/b]] Německý byl založen v lednu 1862, český o měsíc později. I české stanovy psal Tyrš podle těch německých. Přidal jen šerm a k vycházkám zpěv.\n\n16. února se v tělocvičně školy v Panské ulici sešlo pětasedmdesát lidí a zvolili si starostu. Ten ale na schůzi nebyl, a tak mu to Tyrš šel oznámit domů. Jmenoval se Jindřich Fügner, podnikal v pojišťovnictví [[b]]a byl to Němec, původním jménem Heinrich.[[/b]] Platil si učitele češtiny, ale nikdy se česky nenaučil a německy mluvil i s dcerou. Také Tyrš pocházel z německy mluvící rodiny a jako dítě se jmenoval Friedrich. Rodiče mu brzy zemřeli a vychoval ho strýc, český vlastenec.\n\n27. března se členové sešli na Střeleckém ostrově. Lidé, kteří se dobře neznali, si tehdy vykali. Fügner navrhl, aby si všichni, páni i zaměstnanci, tykali a říkali si „bratře“. V květnu vyrazili na první společný výlet a druhý den napsal členům:\n\n[[quote:0]]\n\n[[b]]K lásce k „řeči naší“ vyzýval starosta, který se česky nikdy nenaučil.[[/b]]\n\nTaké kroj byl jeho nápad: červená košile, jakou nosil Garibaldi, Ital, který [[link:who-was-austria-fighting-1859]]tři roky předtím[[/link]] bojoval proti Rakousku. Prapor navrhl malíř Josef Mánes: na červeném hedvábí letí bílý sokol. O dva roky později se Sokol stal i úředním jménem spolku.\n\nDo té doby se cvičilo podle německých povelů. Tyrš otevřel [[link:from-a-to-z-1839]]Jungmannův slovník[[/link]] a jeden po druhém je nahradil českými. Členové se zdravili „nazdar“, tedy přáním zdaru. Češi se tak zdraví dodnes.\n\nNepřátelé se z obou spolků nestali. Němci zvali Čechy na své slavnosti a Češi pozvali Němce na taneční zábavu na Žofín. Když roku 1863 pohřbívali [[link:the-mayor-who-spoke-czech-1861]]purkmistra Pštrosse[[/link]], [[b]]vyprovodili ho na poslední cestě společně.[[/b]]\n\nTéhož roku přišli Češi o najatý sál. Fügner jim oznámil, že už koupil pozemek a tělocvičnu postaví ze svého. V červenci vykopalo dvě stě členů základy a v prosinci se uvnitř cvičilo.\n\nStavba Fügnera uvrhla do velkých dluhů a pak se do potíží dostala i jeho pojišťovna. V listopadu 1865 zemřel na otravu krve, bylo mu teprve třiačtyřicet. Narodil se jako Němec, zemřel jako Čech, psal český tisk. A Neruda napsal:\n\n[[quote:1]]\n\nSokol tělocvičnu koupil a převzal jeho dluhy. Roku 1882 uspořádal první slet, na kterém společně cvičilo asi sedm set lidí. Konal se na Střeleckém ostrově, [[b]]kde si před dvaceti lety začali říkat bratře.[[/b]]",
+      "de": "Nach Bachs Sturz [[link:beginning-to-finish-1859]]gründeten die Prager einen Verein nach dem anderen[[/link]]. Im Sommer 1861 waren die Turner an der Reihe. Tschechen und Deutsche hatten bis dahin in derselben Turnanstalt geübt. Ihr Besitzer war krank, es kamen immer weniger Leute, und so beschlossen sie, einen eigenen Verein zu gründen und beide Sprachen zu verwenden.\n\nWas fehlte, war Geld. Sie gingen zu einem Bankdirektor, und der wollte zahlen, unter einer Bedingung: Der Verein musste deutsch sein.\n\nEiner der Turnlehrer war ein junger Doktor der Philosophie namens Miroslav Tyrš, der vom Turnunterricht lebte und sich als Tscheche fühlte. Der Verein hatte beiden Seiten gehören sollen. Nun hatte ihn ein Bankier mit einem einzigen Satz zu einem deutschen gemacht, und Tyrš sollte dessen deutsche Satzung ins Tschechische übersetzen. Er empfand das als Kränkung der Tschechen und lehnte ab. [[b]]Noch gab es keinen Verein, da waren es schon zwei.[[/b]] Der deutsche entstand im Januar 1862, der tschechische einen Monat später. Auch die tschechische Satzung schrieb Tyrš nach dem deutschen Vorbild. Er fügte nur das Fechten hinzu, und das Singen beim Wandern.\n\nAm 16. Februar trafen sich fünfundsiebzig Leute im Turnsaal einer Schule in der Panská-Straße und wählten einen Vorsitzenden. Der war gar nicht da, also ging Tyrš zu ihm nach Hause, um es ihm zu sagen. Er hieß Jindřich Fügner, war im Versicherungsgeschäft [[b]]und ein Deutscher, geboren als Heinrich.[[/b]] Er hatte sich Tschechischlehrer genommen und die Sprache doch nie gelernt, und auch mit seiner Tochter sprach er Deutsch. Tyrš kam ebenfalls aus einem deutschsprachigen Elternhaus und hieß als Kind Friedrich. Seine Eltern starben früh, und ein Onkel, ein tschechischer Patriot, zog ihn auf.\n\nAm 27. März trafen sich die Mitglieder auf der Schützeninsel. Wer sich nicht gut kannte, siezte sich damals. Fügner schlug vor, dass sich alle, Chefs wie Angestellte, duzen und „Bruder“ nennen sollten. Im Mai machten sie ihren ersten gemeinsamen Ausflug, und am Tag darauf schrieb er den Mitgliedern:\n\n[[quote:0]]\n\n[[b]]Zur Liebe zu „unserer Sprache“ rief der Vorsitzende auf, der nie Tschechisch gelernt hatte.[[/b]]\n\nAuch die Tracht war seine Idee: ein rotes Hemd wie das von Garibaldi, dem Italiener, der [[link:who-was-austria-fighting-1859]]drei Jahre zuvor[[/link]] gegen Österreich gekämpft hatte. Der Maler Josef Mánes entwarf die Fahne, einen weißen Falken im Flug auf roter Seide. Falke heißt auf Tschechisch „sokol“, und zwei Jahre später wurde das der amtliche Name des Vereins.\n\nGeturnt wurde bis dahin nach deutschen Kommandos. Tyrš schlug [[link:from-a-to-z-1839]]Jungmanns Wörterbuch[[/link]] auf und ersetzte sie eines nach dem anderen durch tschechische. Die Mitglieder grüßten sich mit „nazdar“, was so viel wie „gutes Gelingen“ heißt. So grüßen sich Tschechen bis heute.\n\nFeinde wurden die beiden Vereine nicht. Die Deutschen luden die Tschechen zu ihren Feiern ein, die Tschechen die Deutschen zum Tanz in den Žofín. Als 1863 [[link:the-mayor-who-spoke-czech-1861]]Bürgermeister Pštross[[/link]] beerdigt wurde, [[b]]gaben sie ihm gemeinsam das letzte Geleit.[[/b]]\n\nIm selben Jahr verloren die Tschechen ihren gemieteten Saal. Fügner teilte ihnen mit, er habe schon ein Grundstück gekauft und werde aus eigener Tasche eine Turnhalle bauen. Im Juli hoben zweihundert Mitglieder die Fundamente aus, im Dezember wurde drinnen geturnt.\n\nDer Bau stürzte Fügner in hohe Schulden, und dann geriet auch noch seine Versicherung in Schwierigkeiten. Im November 1865 starb er an einer Blutvergiftung, mit nur dreiundvierzig Jahren. Er sei als Deutscher geboren und als Tscheche gestorben, schrieb die tschechische Presse. Und Neruda schrieb:\n\n[[quote:1]]\n\nDer Sokol kaufte die Turnhalle und übernahm seine Schulden. 1882 veranstaltete er sein erstes großes Turnfest, den Slet, bei dem rund siebenhundert Menschen gemeinsam turnten. Ort war die Schützeninsel, [[b]]auf der sie zwanzig Jahre zuvor begonnen hatten, sich Bruder zu nennen.[[/b]]"
+    },
+    "title": {
+      "en": "Call Me Brother",
+      "cz": "Říkej mi bratře",
+      "zh": "叫一声兄弟",
+      "de": "Nenn mich Bruder"
+    },
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sokol_movement",
+    "year": {
+      "en": "1862–1865",
+      "cz": "1862–1865",
+      "zh": "1862年至1865年",
+      "de": "1862–1865"
+    }
+  },
+  // Sources: bachelor's thesis, Charles University 2010 (dspace 50507: lectures of 21 Dec 1862 and Jan 1863 after the Památník of 1896, Světlá's address of 3 Feb 1863, 1500 listeners); M. Secká, Živa 6/2017 (49 ladies, F. J. Studnička, Purkyně, Josefa's diary, London purchases); Muzeum 3000 of the National Museum (Náprstek not admitted, the little window near the ceiling); euro.cz 2010 (Christmas 1864, men taking turns at the window, mother against the marriage); Czech Radio 17 Jan 2025 (Bozděchová and the emperor, post office from 1 Jan 1872). Attendance is also given as 30 or 39; the museum says 49.
+  {
+    "slug": "gentlemen-next-door-1865",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A Prague man opened a ladies' club in his own house and was not allowed in.",
+      "cz": "Pražan založil ve vlastním domě klub dam a sám do něj nesměl.",
+      "zh": "一位布拉格先生在自己家里开了女士俱乐部，自己却不许进场。",
+      "de": "Ein Prager gründete im eigenen Haus einen Damenklub und durfte selbst nicht hinein."
+    },
+    "imageCaptions": [
+      {
+        "en": "Bethlehem Square, 1865. In the library the ladies hear a lecture on astronomy, and gentlemen are not admitted. The man on the stool with his hand to his ear is Náprstek, and this is his own house. The white-haired gentleman in the front row is Purkyně, the only man allowed to sit inside.",
+        "cz": "Betlémské náměstí, 1865. V knihovně poslouchají dámy přednášku o astronomii a pánové tam nesmějí. Na stoličce stojí s rukou u ucha Náprstek, a přitom je to jeho vlastní dům. Bělovlasý pán v první řadě je Purkyně, jediný muž, který smí sedět uvnitř.",
+        "zh": "伯利恒广场，1865年。女士们在图书室里听天文学讲座，男士不许进场。左边踩着凳子、竖起耳朵的是纳普尔斯泰克，这是他自己的家。前排那位白发先生是浦肯野，只有他可以坐在里面。",
+        "de": "Bethlehemsplatz, 1865. In der Bibliothek hören die Damen einen Vortrag über Astronomie, Herren haben keinen Zutritt. Auf dem Hocker steht mit der Hand am Ohr Náprstek, dabei ist es sein eigenes Haus. Der weißhaarige Herr in der ersten Reihe ist Purkyně, der einzige Mann, der drinnen sitzen darf."
+      }
+    ],
+    "images": [
+      "/history/gentlemen-next-door-1865.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Surely it is unthinkable that any man would marry a woman so that she might do work which any simple little machine can do.",
+          "cz": "Snad nelze si mysliti, že by si který muž bral proto ženu, aby mu konala práce, které může vykonati každý jednoduchý strojek.",
+          "zh": "总不能设想，会有哪个男人娶妻，是为了让她干一台简单的小机器就能干的活。",
+          "de": "Es ist doch wohl undenkbar, dass ein Mann eine Frau nur deshalb nähme, damit sie ihm Arbeiten verrichtet, die jede einfache kleine Maschine verrichten kann."
+        },
+        "attribution": {
+          "en": "Vojta Náprstek, lecture on Střelecký Island, January 1863",
+          "cz": "Vojta Náprstek, přednáška na Střeleckém ostrově, leden 1863",
+          "zh": "沃伊塔·纳普尔斯泰克，射手岛上的讲座，1863年1月",
+          "de": "Vojta Náprstek, Vortrag auf der Schützeninsel, Januar 1863"
+        }
+      },
+      {
+        "text": {
+          "en": "Many saw only machines and reckoned up the advantages that flow from them. But we understood that you were really showing us how they open that stubborn gate of centuries-old prejudice which shuts the world of the mind away from us.",
+          "cz": "Mnozí viděli jen stroje a vypočítávali výhody z nich vyplývající, my ale porozuměly, že nám vlastně ukazujete, jak se jimi otvírá ona tuhá brána stoletých předsudků, která před námi duševní uzavírá svět.",
+          "zh": "许多人只看见机器，计算着机器带来的好处。我们却听懂了：您其实是在告诉我们，机器怎样打开那扇沉重的大门。那是几百年的偏见筑成的，把我们挡在精神世界之外。",
+          "de": "Viele sahen nur Maschinen und rechneten die Vorteile aus, die sich daraus ergeben. Wir aber verstanden, dass Sie uns eigentlich zeigen, wie sich durch sie jenes schwere Tor jahrhundertealter Vorurteile öffnet, das uns die geistige Welt verschließt."
+        },
+        "attribution": {
+          "en": "Karolina Světlá, open letter to Náprstek, 3 February 1863",
+          "cz": "Karolina Světlá, Adresa českých paní, 3. února 1863",
+          "zh": "卡罗利娜·斯韦特拉，致纳普尔斯泰克的公开信，1863年2月3日",
+          "de": "Karolina Světlá, offener Brief an Náprstek, 3. Februar 1863"
+        }
+      },
+      {
+        "text": {
+          "en": "He compared man and woman, for they say it has never yet been settled which of them stands higher. He says it is the woman, because no man could ever bear all that women endure.",
+          "cz": "Porovnal muže se ženou, neb prý dosud není určitě udáno, kdo stojí na vyšším stupni; on udává, že žena, neb vše, co ženy snášejí a jaké nepříjemnosti mají, nikdy by nevydržel mužský.",
+          "zh": "他比较了男人和女人，说到现在也没有定论，谁的地位更高。他说是女人，因为女人忍受的一切，男人绝对受不了。",
+          "de": "Er verglich den Mann mit der Frau, denn es sei bis heute nicht entschieden, wer von beiden höher steht. Er sagt, die Frau, denn alles, was Frauen ertragen, hielte ein Mann niemals aus."
+        },
+        "attribution": {
+          "en": "Josefa Křížková, diary, January 1866",
+          "cz": "Josefa Křížková, deník, leden 1866",
+          "zh": "约瑟法·克日日科娃，日记，1866年1月",
+          "de": "Josefa Křížková, Tagebuch, Januar 1866"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1865",
+          "description": {
+            "en": "The American Ladies' Club (Dlouhé devatenácté, YouTube, in Czech)",
+            "cz": "Dlouhé devatenácté: Americký klub dam, první česká ženská revoluce (YouTube)",
+            "zh": "美国女士俱乐部（Dlouhé devatenácté，YouTube，捷克语）",
+            "de": "Der Amerikanische Damenklub (Dlouhé devatenácté, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=8KrLxSCHBWk"
+        },
+        {
+          "label": "1826–1894",
+          "description": {
+            "en": "Vojta Náprstek and the house U Halánků (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 886: V domě U Halánků (YouTube)",
+            "zh": "沃伊塔·纳普尔斯泰克和他家的老宅（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Vojta Náprstek und das Haus U Halánků (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=I9dBCsxzV7w"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "naprstek-museum",
+        "relation": {
+          "en": "Náprstek's family home, where the club met in the library",
+          "cz": "Rodný dům Náprstkových, klub se scházel v knihovně",
+          "zh": "纳普尔斯泰克家的老宅，俱乐部就在图书室里聚会",
+          "de": "Das Haus der Familie Náprstek, der Klub traf sich in der Bibliothek"
+        }
+      },
+      {
+        "slug": "strelecky-ostrov",
+        "relation": {
+          "en": "Here Náprstek showed Prague the sewing machine",
+          "cz": "Tady Náprstek předváděl Praze šicí stroj",
+          "zh": "纳普尔斯泰克在这里向布拉格人展示缝纫机",
+          "de": "Hier führte Náprstek den Pragern die Nähmaschine vor"
+        }
+      },
+      {
+        "slug": "pomnik-karoliny-svetle",
+        "relation": {
+          "en": "She wrote the thank-you letter and brought her friends to the first lecture",
+          "cz": "Napsala děkovný dopis a na první přednášku přivedla přítelkyně",
+          "zh": "感谢信是她写的，第一场讲座的听众也是她带来的",
+          "de": "Sie schrieb den Dankesbrief und brachte ihre Freundinnen zum ersten Vortrag mit"
+        }
+      },
+      {
+        "slug": "pomnik-jana-evangelisty-purkyne",
+        "relation": {
+          "en": "The only man allowed into the lectures",
+          "cz": "Jediný muž, který směl na přednášky",
+          "zh": "唯一可以进场听讲座的男士",
+          "de": "Der einzige Mann, der zu den Vorträgen durfte"
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "The club put up Božena Němcová's gravestone here",
+          "cz": "Klub tu dal postavit náhrobek Boženě Němcové",
+          "zh": "俱乐部在这里为鲍日娜·聂姆佐娃立了墓碑",
+          "de": "Der Klub ließ hier den Grabstein für Božena Němcová errichten"
+        }
+      },
+      {
+        "slug": "pstrossova-ulice",
+        "relation": {
+          "en": "Club member Eliška Krásnohorská opened the first grammar school for girls here",
+          "cz": "Členka klubu Eliška Krásnohorská tu otevřela první dívčí gymnázium",
+          "zh": "会员克拉斯诺霍尔斯卡在这里开办了第一所女子中学",
+          "de": "Klubmitglied Eliška Krásnohorská eröffnete hier das erste Mädchengymnasium"
+        }
+      }
+    ],
+    "startYear": 1865.04,
+    "tone": "humorous",
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Americk%C3%BD_klub_dam",
+    "title": {
+      "en": "The American Ladies' Club",
+      "cz": "Americký klub dam",
+      "zh": "美国女士俱乐部",
+      "de": "Der Amerikanische Damenklub"
+    },
+    "year": {
+      "en": "15 January 1865",
+      "cz": "15. ledna 1865",
+      "zh": "1865年1月15日",
+      "de": "15. Januar 1865"
+    },
+    "summary": {
+      "en": "[[link:after-the-mass-1848]]In the June uprising, the students' prisoner, Count Thun, was put up at a house nearby and fed by its mistress.[[/link]] Her name was Anna. The family had a brewery and a tavern on Bethlehem Square, and she was one of the richest women in Prague.\n\nHer younger son was wanted by the police too, and fled to America. He glued envelopes and cut stone, and later opened a bookshop in Milwaukee. Ten years later his mother obtained a pardon for him, and he came home with several crates of books.\n\nThe family name was Fingerhut, German for thimble. He turned it into Czech and called himself Vojta Náprstek. [[b]]A man named Thimble had come back to Prague to promote the sewing machine.[[/b]]\n\nIn 1862 he visited the World Exhibition in London and brought home a sewing machine, a washing machine and an icebox. He put them on show on Střelecký Island and did a sum in front of everyone: at her housework a woman wastes four hours a day, which makes eight years in fifty.\n\nOne man feared that machines would rob the home of its old charm. Náprstek replied that they would rob it of the drudgery as well. Another said that then men would have no need to marry. He answered:\n\n[[quote:0]]\n\nFifteen hundred people came to the fourth lecture, two thirds of them women. In February some three hundred ladies thanked him in the newspaper. The writer Karolina Světlá composed the letter:\n\n[[quote:1]]\n\nThere were often gatherings at Náprstek's house, but nearly all the guests were men. It was not proper for a woman to go into company alone. At Christmas 1864 he invited Světlá to a lecture the following month and asked her to bring her friends.\n\nOn 15 January 1865, forty-nine came. The mathematician Studnička spoke about astronomy, and afterwards they agreed to go on meeting. They called themselves the American Ladies' Club. \"American\" meant \"modern\". Later a real American did join: Charlotte Garrigue, the wife of the future president Masaryk.\n\nYoung ladies could not sit in one room with strange gentlemen, so men were kept out of the lectures. [[b]]It was his own house, and Náprstek too had to listen from the next room.[[/b]] He had a little window cut in the door, so high up that the voice came through but not one lady's hat could be seen. Other gentlemen who wanted to listen took turns beneath it.\n\nThere was one exception. The physiologist Purkyně, nearly eighty, simply walked in and said his grey hair allowed it. In January 1866 he gave a lecture himself, called \"Man, Woman and Animals\". One member wrote in her diary:\n\n[[quote:2]]\n\nHer name was Josefa and she worked in the family distillery. Náprstek wanted to marry her, but his mother was against it. [[b]]He could win over fifteen hundred listeners, but not his mother.[[/b]] They waited sixteen years and married in 1875, after she had died.\n\nThe women of the club put up [[link:the-woman-on-the-five-hundred-1862]]Božena Němcová's gravestone.[[/link]] One of them went to see the emperor in person, and from 1872 women could work at the post office. Another, Eliška Krásnohorská, opened the first grammar school for girls in 1890.\n\nThe club was closed down after 1948 and revived in 1996. It still meets in Náprstek's library.",
+      "cz": "[[link:after-the-mass-1848]]Za červnového povstání ubytovali studenti zajatého hraběte Thuna v jednom domě poblíž a paní domu ho živila.[[/link]] Jmenovala se Anna. Rodina měla na Betlémském náměstí pivovar a hostinec a ona patřila k nejbohatším ženám v Praze.\n\nJejího mladšího syna hledala policie také a on uprchl do Ameriky. Lepil obálky, tesal kámen a později si v Milwaukee otevřel knihkupectví. Po deseti letech mu matka vymohla milost a on se vrátil s několika bednami knih.\n\nRodina se jmenovala Fingerhut, německy náprstek. Syn si jméno přeložil a říkal si Vojta Náprstek. [[b]]Muž jménem Náprstek se vrátil do Prahy propagovat šicí stroj.[[/b]]\n\nV roce 1862 si prohlédl světovou výstavu v Londýně a přivezl šicí stroj, pračku a lednici. Vystavil je na Střeleckém ostrově a přede všemi počítal: při domácích pracích ztrácí žena zbytečně čtyři hodiny denně, za padesát let to dělá osm roků.\n\nJeden pán se bál, že stroje připraví domácnost o její staré kouzlo. Náprstek odpověděl, že ji připraví i o dřinu. Jiný namítl, že se pak muži nebudou muset ženit. Dostal odpověď:\n\n[[quote:0]]\n\nNa čtvrtou přednášku přišlo patnáct set lidí, dvě třetiny z nich byly ženy. V únoru mu asi tři sta dam poděkovalo v novinách. Dopis napsala spisovatelka Karolina Světlá:\n\n[[quote:1]]\n\nU Náprstků se často scházela společnost, ale skoro samí muži. Aby žena chodila do společnosti sama, se neslušelo. O Vánocích 1864 pozval Světlou na přednášku, která se měla konat příští měsíc, a požádal ji, ať přivede přítelkyně.\n\n15. ledna 1865 jich přišlo čtyřicet devět. Matematik Studnička mluvil o astronomii a ony se pak dohodly, že se budou scházet dál. Nazvaly se Americký klub dam. „Americký“ znamenalo „moderní“. Později přibyla i skutečná Američanka: Charlotta Garrigue, manželka budoucího prezidenta Masaryka.\n\nMladé dámy nemohly sedět v jedné místnosti s cizími pány, a tak muži na přednášky nesměli. [[b]]Byl to jeho vlastní dům, a přesto musel i Náprstek poslouchat z vedlejšího pokoje.[[/b]] Dal do dveří vyříznout okénko tak vysoko, že hlas bylo slyšet, ale nebylo vidět ani klobouk. Ostatní pánové, kteří chtěli poslouchat, se pod ním střídali.\n\nVýjimka byla jedna. Fyziolog Purkyně, bezmála osmdesátiletý, prostě vešel a řekl, že mu to dovolují jeho šediny. V lednu 1866 sám přednášel, na téma „Muž, žena a zvířata“. Jedna z členek si zapsala do deníku:\n\n[[quote:2]]\n\nJmenovala se Josefa a pracovala v rodinné vinopalně. Náprstek si ji chtěl vzít, ale matka byla proti. [[b]]Patnáct set posluchačů přesvědčil, matku ne.[[/b]] Čekali šestnáct let a vzali se roku 1875, až po její smrti.\n\nDámy z klubu postavily [[link:the-woman-on-the-five-hundred-1862]]náhrobek Boženě Němcové.[[/link]] Jedna z nich si došla k samotnému císaři a od roku 1872 směly ženy pracovat na poště. Jiná, Eliška Krásnohorská, otevřela roku 1890 první dívčí gymnázium.\n\nPo roce 1948 klub zrušili, roku 1996 byl obnoven. Dodnes se schází v Náprstkově knihovně.",
+      "zh": "[[link:after-the-mass-1848]]六月起义时，学生把抓来的图恩伯爵送到附近一户人家，由女主人照看吃住。[[/link]]女主人叫安娜，家里在伯利恒广场酿啤酒、开酒馆，她是布拉格最有钱的女人之一。\n\n她的小儿子也遭到通缉，逃去了美国。他糊过信封，凿过石头，后来在密尔沃基开了一家书店。十年后，母亲替他求来赦免，他带着几箱书回了家。\n\n他家姓芬格胡特，在德语里是“顶针”。他把姓译成捷克语，叫沃伊塔·纳普尔斯泰克。[[b]]一个姓顶针的人，回到布拉格推广缝纫机。[[/b]]\n\n1862年，他去伦敦看世界博览会，带回了缝纫机、洗衣机和冰柜。他把它们摆在射手岛上，当众算了一笔账：女人做家务，每天白费四个小时，五十年就是八年。\n\n有位先生担心，用了机器，家里就没有从前的味道了。他说，苦活也就没有了。又有人说，那男人就用不着结婚了。他回答：\n\n[[quote:0]]\n\n第四场讲座来了一千五百人，三分之二是女人。2月，约三百位女士在报上向他道谢。信是作家卡罗利娜·斯韦特拉写的：\n\n[[quote:1]]\n\n纳普尔斯泰克家里常有聚会，来的却几乎都是男人。那时候，女人独自出门应酬不成体统。1864年圣诞节，他请斯韦特拉下个月来听讲座，把女朋友们也带来。\n\n1865年1月15日，来了四十九位。数学家斯图德尼奇卡讲了天文学，听完以后，她们约好继续聚会，取名“美国女士俱乐部”。“美国”的意思是“现代”。后来倒真来了一位美国人：夏洛特·加里格，未来总统马萨里克的妻子。\n\n年轻小姐不能和陌生先生同坐一室，所以讲座不许男士进场。[[b]]这是纳普尔斯泰克自己的家，他也得去隔壁听。[[/b]]他在门上开了一扇小窗，位置很高，声音传得过来，女士的帽子却一顶也看不见。别的先生想听，就在窗下轮流站着。\n\n只有一个例外。快八十岁的生理学家浦肯野照样走进来，说是他的白头发准许的。1866年1月，他自己也讲了一课，题目叫《男人、女人和动物》。一位会员在日记里写道：\n\n[[quote:2]]\n\n她叫约瑟法，在纳普尔斯泰克家的酒坊里干活。纳普尔斯泰克想娶她，母亲不同意。[[b]]他说服得了一千五百个听众，说服不了母亲。[[/b]]两人等了十六年，母亲去世以后，才在1875年结了婚。\n\n俱乐部的女士们[[link:the-woman-on-the-five-hundred-1862]]为聂姆佐娃立了墓碑。[[/link]]有一位会员当面去求皇帝，从1872年起，女人可以在邮局工作了。另一位会员克拉斯诺霍尔斯卡，1890年开办了第一所女子中学。\n\n1948年以后，俱乐部被取缔，1996年又恢复了。今天，她们还在纳普尔斯泰克的图书室里聚会。",
+      "de": "[[link:after-the-mass-1848]]Beim Juniaufstand brachten die Studenten den gefangenen Grafen Thun in einem Haus in der Nähe unter, wo ihn die Hausherrin verköstigte.[[/link]] Sie hieß Anna. Die Familie hatte am Bethlehemsplatz eine Brauerei und ein Wirtshaus, und sie war eine der reichsten Frauen Prags.\n\nAuch ihr jüngerer Sohn wurde gesucht und floh nach Amerika. Er klebte Umschläge, behaute Steine und eröffnete später in Milwaukee eine Buchhandlung. Nach zehn Jahren erwirkte die Mutter seine Begnadigung, und er kam mit mehreren Kisten Büchern nach Hause.\n\nDie Familie hieß Fingerhut. Der Sohn übersetzte den Namen ins Tschechische und nannte sich Vojta Náprstek. [[b]]Ein Mann namens Fingerhut kehrte nach Prag zurück, um für die Nähmaschine zu werben.[[/b]]\n\n1862 besuchte er die Weltausstellung in London und brachte eine Nähmaschine, eine Waschmaschine und einen Eisschrank mit. Er stellte sie auf der Schützeninsel aus und rechnete vor allen Leuten vor: Bei der Hausarbeit verliert eine Frau unnötig vier Stunden am Tag, das macht in fünfzig Jahren acht Jahre.\n\nEin Herr fürchtete, die Maschinen könnten dem Haushalt seinen alten Zauber nehmen. Náprstek erwiderte, sie nähmen ihm auch die Plackerei. Ein anderer meinte, dann brauchten die Männer ja nicht mehr zu heiraten. Die Antwort:\n\n[[quote:0]]\n\nZum vierten Vortrag kamen fünfzehnhundert Menschen, zwei Drittel davon Frauen. Im Februar dankten ihm etwa dreihundert Damen in der Zeitung. Den Brief schrieb die Schriftstellerin Karolina Světlá:\n\n[[quote:1]]\n\nBei Náprstek traf sich oft Gesellschaft, aber fast nur Männer. Dass eine Frau allein in Gesellschaft ging, schickte sich nicht. Zu Weihnachten 1864 lud er Světlá für den nächsten Monat zu einem Vortrag ein und bat sie, ihre Freundinnen mitzubringen.\n\nAm 15. Januar 1865 kamen neunundvierzig. Der Mathematiker Studnička sprach über Astronomie, und danach beschlossen sie, sich weiter zu treffen. Sie nannten sich Amerikanischer Damenklub. „Amerikanisch“ hieß „modern“. Später kam auch eine echte Amerikanerin dazu: Charlotte Garrigue, die Frau des künftigen Präsidenten Masaryk.\n\nJunge Damen konnten nicht mit fremden Herren in einem Raum sitzen, also durften Männer nicht zu den Vorträgen. [[b]]Es war sein eigenes Haus, und doch musste auch Náprstek vom Nebenzimmer aus zuhören.[[/b]] Er ließ ein Fensterchen in die Tür schneiden, so hoch oben, dass man die Stimme hörte, aber keinen einzigen Damenhut sah. Andere Herren, die zuhören wollten, wechselten sich darunter ab.\n\nEine Ausnahme gab es. Der fast achtzigjährige Physiologe Purkyně ging einfach hinein und sagte, sein graues Haar erlaube es ihm. Im Januar 1866 hielt er selbst einen Vortrag mit dem Titel „Mann, Frau und Tiere“. Ein Klubmitglied schrieb in sein Tagebuch:\n\n[[quote:2]]\n\nSie hieß Josefa und arbeitete in der Brennerei der Familie. Náprstek wollte sie heiraten, aber die Mutter war dagegen. [[b]]Fünfzehnhundert Zuhörer konnte er überzeugen, die Mutter nicht.[[/b]] Die beiden warteten sechzehn Jahre und heirateten 1875, nach dem Tod der Mutter.\n\nDie Damen des Klubs ließen [[link:the-woman-on-the-five-hundred-1862]]den Grabstein für Božena Němcová errichten.[[/link]] Eine von ihnen ging zum Kaiser persönlich, und ab 1872 durften Frauen bei der Post arbeiten. Eine andere, Eliška Krásnohorská, eröffnete 1890 das erste Mädchengymnasium.\n\nNach 1948 wurde der Klub aufgelöst, 1996 lebte er wieder auf. Bis heute trifft er sich in Náprsteks Bibliothek."
+    }
+  },
+  // Sources: Czech Radio, Toulky 824 (six Czech letters of about a hundred, painted in the town hall, Böhm's objections, Mánes absent on 18 August; told freely, so nothing is quoted from its dialogue); Staletá Praha 1997 (clock started 31 Dec 1865, plate mounted 18 Aug 1866, delayed by illness); Czech Radio 2023 (commission of February 1865, copies of 1882, 1948, 2018); J. Herain in Vzpomínky na paměť třicetileté činnosti Umělecké besedy, 1893, Wikisource (flight and arrest at Ronšperk, today Poběžovice, the prophecy; he misdates the war to 1865); Art & Antiques 9/2021 (Neruda); cs.wikipedia (H. Volavková on the candle legend and Aleš's drawing in Šotek, 1880); Theatrum historiae 31, 2022 (Prussians in Prague until 18 September).
+  {
+    "slug": "twelve-months-on-the-clock-1866",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The man who painted the calendar on Prague's Astronomical Clock was arrested as a Prussian spy.",
+      "cz": "Malíř, který namaloval kalendář na pražský orloj, byl zatčen jako pruský vyzvědač.",
+      "zh": "给布拉格天文钟画日历盘的人，被当成普鲁士间谍抓了起来。",
+      "de": "Der Maler des Kalenders an der Prager Rathausuhr wurde als preußischer Spion verhaftet."
+    },
+    "imageCaptions": [
+      {
+        "en": "Left: spring 1866, Mánes paints the calendar plate in the Old Town Hall. Professor Böhm, with a watch behind his back, finds him too slow. Right: that summer, in the small town of Ronšperk, the officials study his sketchbook and take him for a Prussian spy. The watchman has the keys ready.",
+        "cz": "Vlevo: jaro 1866, Mánes maluje na Staroměstské radnici kalendářní desku. Profesor Böhm drží za zády hodinky a Mánes je mu moc pomalý. Vpravo: téhož léta v městečku Ronšperk zkoumají úředníci jeho skicák a mají ho za pruského vyzvědače. Hlídač už má připravené klíče.",
+        "zh": "左：1866年春天，马内斯在老城市政厅画日历盘。伯姆教授背着手，手里攥着表，嫌他太慢。右：同一年夏天，在小镇龙斯佩尔克，镇公所的人研究着他的速写本，认定他是普鲁士间谍。看守已经拿好了钥匙。",
+        "de": "Links: Frühjahr 1866, Mánes malt im Altstädter Rathaus die Kalenderscheibe. Professor Böhm hält hinter dem Rücken eine Uhr und findet ihn zu langsam. Rechts: im selben Sommer studieren die Beamten im Städtchen Ronsperg sein Skizzenbuch und halten ihn für einen preußischen Spion. Der Wächter hat die Schlüssel schon bereit."
+      }
+    ],
+    "images": [
+      "/history/twelve-months-on-the-clock-1866.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Honord frend! I alow myself to ask if I may today in afternoon at about two oclock bring him a pictur.",
+          "cz": "Cteni pritel! Ja si douvoluju jesli smi dnes odpoledne as dvou hodin mu obraz prinést.",
+          "zh": "尊敬的盆友！我冒味地问，今天下午两点左有，可不可以把一付画给他送来。",
+          "de": "Geerter Freunt! Ich erlaupe mir ob ich heute nachmitag gegen zwei Uhr ihm ein Bilt bringen darf."
+        },
+        "attribution": {
+          "en": "Josef Mánes, letter in Czech to Dr Procházka (spelling as in the original)",
+          "cz": "Josef Mánes, dopis doktoru Procházkovi (původní pravopis)",
+          "zh": "约瑟夫·马内斯，用捷克语写给普罗哈兹卡医生的信（原信就有这么多错字）",
+          "de": "Josef Mánes, tschechischer Brief an Doktor Procházka (Fehler wie im Original)"
+        }
+      },
+      {
+        "text": {
+          "en": "He aroused suspicion in the heads of the cautious town council, which recognised in the stranger's striking behaviour the unmistakable signs of a Prussian spy, and all of a sudden dear Josef Mánes found himself in the town jail.",
+          "cz": "Vzbudil podezření v hlavách tamní opatrné správy obecní, která v nápadném jednání cizincově poznala neklamné známky pruského vyzvědače, a milý Josef Mánes z čista jasna ocítil se v obecní šatlavě.",
+          "zh": "他引起了镇公所那些谨慎脑袋的怀疑。他们从这个陌生人古怪的举动里，认出了普鲁士间谍确凿无疑的特征。于是，亲爱的约瑟夫·马内斯忽然就进了镇上的牢房。",
+          "de": "Er erregte Verdacht in den Köpfen der vorsichtigen Gemeindeverwaltung, die im auffälligen Benehmen des Fremden die untrüglichen Zeichen eines preußischen Spions erkannte, und der gute Josef Mánes fand sich aus heiterem Himmel im Gemeindekerker wieder."
+        },
+        "attribution": {
+          "en": "Jan Herain, after a local bookkeeper who remembered Mánes, 1893",
+          "cz": "Jan Herain podle vyprávění účetního Václava Pazderníka, 1893",
+          "zh": "扬·赫赖因，根据当地一位老会计的回忆，1893年",
+          "de": "Jan Herain nach den Erinnerungen eines örtlichen Buchhalters, 1893"
+        }
+      },
+      {
+        "text": {
+          "en": "Thank God, his suffering is over!",
+          "cz": "Bohu dík – již dotrpěl!",
+          "zh": "感谢上帝，他的苦受完了！",
+          "de": "Gott sei Dank, er hat ausgelitten!"
+        },
+        "attribution": {
+          "en": "Jan Neruda, in the newspaper Národní listy, 13 December 1871",
+          "cz": "Jan Neruda, Národní listy, 13. prosince 1871",
+          "zh": "扬·聂鲁达，《国民报》，1871年12月13日",
+          "de": "Jan Neruda, Zeitung Národní listy, 13. Dezember 1871"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1820–1871",
+          "description": {
+            "en": "Josef Mánes and the calendar plate (Toulky českou minulostí, YouTube, in Czech)",
+            "cz": "Toulky českou minulostí 824: Když je život neveselý, zkusme jej zkrášlit (YouTube)",
+            "zh": "约瑟夫·马内斯和日历盘（Toulky českou minulostí，YouTube，捷克语）",
+            "de": "Josef Mánes und die Kalenderscheibe (Toulky českou minulostí, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=WL4d-nqQmBk"
+        },
+        {
+          "label": "2023",
+          "description": {
+            "en": "The exhibition Josef Mánes: Man, Artist, Legend (National Gallery Prague, YouTube)",
+            "cz": "Josef Mánes: Člověk, umělec, legenda (Národní galerie Praha, YouTube)",
+            "zh": "马内斯回顾展：人、艺术家、传奇（布拉格国家美术馆，YouTube）",
+            "de": "Die Ausstellung Josef Mánes: Mensch, Künstler, Legende (Nationalgalerie Prag, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=RTFVD136ZOM"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "josef-manes-monument-1782932267279",
+        "relation": {
+          "en": "Mánes with his palette, by the bridge that bears his name",
+          "cz": "Mánes s paletou u mostu, který nese jeho jméno",
+          "zh": "手拿画笔的马内斯，站在以他命名的桥边",
+          "de": "Mánes mit der Palette, an der Brücke, die seinen Namen trägt"
+        }
+      },
+      {
+        "slug": "astronomical-clock",
+        "relation": {
+          "en": "His twelve months are on the lower dial, today as a copy",
+          "cz": "Jeho dvanáct měsíců je na spodní desce, dnes jako kopie",
+          "zh": "下面那块圆盘上就是他画的十二个月，如今是复制品",
+          "de": "Seine zwölf Monate sind auf der unteren Scheibe, heute als Kopie"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "Mánes is buried here",
+          "cz": "Tady je Mánes pohřben",
+          "zh": "马内斯葬在这里",
+          "de": "Hier liegt Mánes begraben"
+        }
+      },
+      {
+        "slug": "manesuv-most",
+        "relation": {
+          "en": "Named after him since 1920",
+          "cz": "Od roku 1920 nese jeho jméno",
+          "zh": "1920年起以他命名",
+          "de": "Seit 1920 nach ihm benannt"
+        }
+      },
+      {
+        "slug": "galerie-manes",
+        "relation": {
+          "en": "The home of an artists' society that took his name",
+          "cz": "Sídlo spolku umělců, který si vzal jeho jméno",
+          "zh": "一个用他的名字命名的艺术家协会，就设在这里",
+          "de": "Sitz eines Künstlervereins, der seinen Namen annahm"
+        }
+      }
+    ],
+    "startYear": 1865.15,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Josef_M%C3%A1nes",
+    "title": {
+      "en": "The “Spy” Who Painted the Clock",
+      "cz": "„Špion“, který maloval orloj",
+      "zh": "画天文钟的“间谍”",
+      "de": "Der „Spion“, der die Rathausuhr bemalte"
+    },
+    "year": {
+      "en": "1865–1866",
+      "cz": "1865–1866",
+      "zh": "1865年至1866年",
+      "de": "1865–1866"
+    },
+    "summary": {
+      "en": "In February 1865 the city asked the painter Josef Mánes to make a new calendar plate for the Astronomical Clock. The clock had not worked properly for years and was being repaired from top to bottom.\n\nMánes was forty-four, tall, thin, fair-haired and blue-eyed. He had designed [[link:call-me-brother-1862]]the Sokol flag[[/link]] and drawn country people and their costumes all over Moravia. [[b]]When later generations thought of what a Czech looked like, they were mostly thinking of the people he had painted.[[/b]]\n\nHe himself had grown up speaking German. About a hundred of his letters survive, and only six are in Czech. One begins like this:\n\n[[quote:0]]\n\nThe copper disc was too big for his studio, so he painted it in the Old Town Hall, outside the great council hall. He came at dawn and left after dark.\n\nHe filled the twelve months with work in the fields: ploughing in March, haymaking in June, the harvest in July, grapes in October, and in December they kill the pig.\n\nThe committee was chaired by Professor Böhm, director of the observatory. He found the paintings too rustic and too Slavic, with no thought for the Germans. He also found Mánes too slow and proposed giving the job to someone else.\n\nAt midnight on New Year's Day 1866 the clock started again, without the calendar, which was not finished. There was an old prophecy in Prague: whoever repaired this clock would come to grief, and the year it ran again would bring disaster to the whole country.\n\nIn the summer came the war. The Prussian army was nearing Prague, and Mánes fled west, to a friend near the border. The passenger trains had stopped, so he travelled on a coal wagon and then went on by foot. He always dressed a little oddly. In the small town of Ronšperk he was stopped:\n\n[[quote:1]]\n\nA few hours later his friend vouched for him and he was let go. [[b]]The painter who had spent his life drawing the Czechs had been locked up in Bohemia as a foreign spy.[[/b]]\n\nOn 18 August, the emperor's birthday, the plate was mounted on the clock. Prussian soldiers were still in the city. Mánes did not come.\n\nSince 1882 a copy has hung there, and the original is in a museum. The copy made in 2018 gave some of the figures new faces and new hairstyles, and four years passed before anyone made a fuss. The city then ordered another.\n\nThe calendar was his last great work. From that year on his speech began to fail, and in the end he could no longer draw. A patron paid for a journey to Rome. He collapsed there, and his elder sister went to bring him home.\n\nHe died on 9 December 1871, aged fifty-one. Neruda's obituary opened with the words:\n\n[[quote:2]]\n\nPeople later said they had seen him walking through Prague in broad daylight with a lighted candle. It probably never happened. In 1880 the young painter Mikoláš Aleš drew Mánes crossing Old Town Square with a candle, searching the crowd for someone who would understand him. [[b]]The story most likely comes from that drawing.[[/b]]",
+      "cz": "V únoru 1865 zadala Praha malíři Josefu Mánesovi novou kalendářní desku pro staroměstský orloj. Orloj už léta pořádně nešel a právě se od základu opravoval.\n\nMánesovi bylo čtyřiačtyřicet, byl vysoký, hubený, plavovlasý a modrooký. Navrhl [[link:call-me-brother-1862]]sokolský prapor[[/link]] a po celé Moravě kreslil venkovany a jejich kroje. [[b]]Když si pozdější generace představily, jak vypadá Čech, viděly většinou lidi z jeho obrazů.[[/b]]\n\nSám vyrostl v němčině. Dochovala se asi stovka jeho dopisů a jen šest z nich je česky. Jeden začíná takhle:\n\n[[quote:0]]\n\nMěděný kotouč se mu nevešel do ateliéru, a tak ho maloval na Staroměstské radnici, v předsíni velké zasedací síně. Přicházel za svítání a odcházel po setmění.\n\nDvanáct měsíců zaplnil prací na venkově: v březnu se oře, v červnu seče tráva, v červenci žne obilí, v říjnu sklízí víno a v prosinci se zabíjí prase.\n\nKomisi předsedal profesor Böhm, ředitel hvězdárny. Obrazy mu připadaly příliš lidové a příliš slovanské, bez ohledu na Němce. Mánes mu byl také moc pomalý a navrhl, ať práci dostane někdo jiný.\n\nO silvestrovské půlnoci na rok 1866 se orloj znovu rozešel, zatím bez kalendáře, který nebyl hotový. V Praze se vyprávělo staré proroctví: kdo orloj spraví, bude nešťasten, a rok, kdy se znovu rozejde, přinese neštěstí celé zemi.\n\nV létě přišla válka. Pruské vojsko se blížilo k Praze a Mánes prchal na západ, k příteli poblíž hranic. Osobní vlaky už nejezdily, a tak jel na uhelném vagonu a dál šel pěšky. Oblékal se vždycky trochu nápadně. V městečku Ronšperk ho zastavili:\n\n[[quote:1]]\n\nPo několika hodinách se za něj přítel zaručil a pustili ho. [[b]]Malíře, který celý život kreslil Čechy, zavřeli v Čechách jako cizího vyzvědače.[[/b]]\n\n18. srpna, v den císařových narozenin, desku osadili na orloj. Ve městě ještě stáli pruští vojáci. Mánes nepřišel.\n\nOd roku 1882 tam visí kopie, originál je v muzeu. Kopie z roku 2018 dala některým postavám nové tváře a nové účesy a trvalo čtyři roky, než se kvůli tomu strhl povyk. Město pak objednalo další.\n\nKalendář byl jeho poslední velké dílo. Od toho roku se mu zhoršovala řeč a nakonec už nedokázal kreslit. Mecenáš mu zaplatil cestu do Říma. Tam se zhroutil a jeho starší sestra pro něj musela dojet.\n\nZemřel 9. prosince 1871, bylo mu jedenapadesát let. Nerudův nekrolog začíná slovy:\n\n[[quote:2]]\n\nPozději se vyprávělo, že ho lidé vídali chodit po Praze za bílého dne se zapálenou svíčkou. Nejspíš se to nikdy nestalo. V roce 1880 nakreslil mladý malíř Mikoláš Aleš Mánesa, jak jde se svíčkou po Staroměstském náměstí a hledá v davu někoho, kdo by mu porozuměl. [[b]]Ta historka má původ nejspíš v téhle kresbě.[[/b]]",
+      "zh": "1865年2月，布拉格市政府请画家约瑟夫·马内斯，给老城天文钟画一块新的日历盘。这座钟好多年没有正常走过，正在从头到脚大修。\n\n马内斯四十四岁，又高又瘦，金发蓝眼。[[link:call-me-brother-1862]]索科尔的会旗[[/link]]是他设计的，他还走遍摩拉维亚，画乡下人和他们的衣裳。[[b]]后来的人想到捷克人的模样，想到的多半是他画的人。[[/b]]\n\n他自己是说德语长大的。他的信留下来大约一百封，用捷克语写的只有六封。其中一封这样开头：\n\n[[quote:0]]\n\n铜盘太大，画室里放不下，他就在老城市政厅画，在大会议厅的门外。天一亮就来，天黑了才走。\n\n十二个月，他画的都是乡下的活计：3月犁地，6月割草，7月收麦，10月摘葡萄，12月杀猪。\n\n修钟委员会的主席是天文台台长伯姆教授。他嫌这些画太土气，太斯拉夫，没有顾到德意志人，又嫌马内斯画得慢，提议换人。\n\n1866年元旦零点，钟又走了起来，日历盘却还没有画完。布拉格流传着一个老预言：谁修好这座钟，谁就要倒霉；钟重新走动的那一年，全国要遭大难。\n\n夏天，战争来了。普鲁士军队逼近布拉格，马内斯往西逃，去投奔边境附近的朋友。客车已经停开，他坐上一节运煤的车皮，下了车又接着步行。他平时就穿得有点怪，走到小镇龙斯佩尔克，被人拦住了：\n\n[[quote:1]]\n\n几个小时以后，朋友替他作保，他才被放了出来。[[b]]画了一辈子捷克人的画家，在波希米亚被当成外国间谍关了起来。[[/b]]\n\n8月18日是皇帝的生日，日历盘装上了天文钟。城里还驻着普鲁士兵。马内斯没有来。\n\n从1882年起，钟上挂的是复制品，原作进了博物馆。2018年换上的那一块，有些人物换了脸，也换了发型，过了四年才闹开。市政府只好再订一块。\n\n日历盘是他最后一件大作品。从那年起，他说话越来越吃力，后来画也画不成了。有人出钱送他去罗马，他在那里病倒，姐姐赶去把他接回了家。\n\n1871年12月9日，马内斯去世，五十一岁。聂鲁达的悼文，第一句是：\n\n[[quote:2]]\n\n后来有人说，见过他大白天举着点亮的蜡烛，在布拉格街上走。这件事多半没有发生过。1880年，年轻的画家阿莱什画过一幅画：马内斯举着蜡烛走过老城广场，在人群里找一个懂他的人。[[b]]传说大概就是从这幅画来的。[[/b]]",
+      "de": "Im Februar 1865 beauftragte die Stadt den Maler Josef Mánes mit einer neuen Kalenderscheibe für die astronomische Uhr am Altstädter Rathaus. Die Uhr war seit Jahren nicht mehr richtig gegangen und wurde gerade von Grund auf repariert.\n\nMánes war vierundvierzig, groß, dünn, blond und blauäugig. Er hatte [[link:call-me-brother-1862]]die Fahne des Sokol[[/link]] entworfen und in ganz Mähren Landleute und ihre Trachten gezeichnet. [[b]]Wenn sich spätere Generationen vorstellten, wie ein Tscheche aussieht, dachten sie meist an die Menschen auf seinen Bildern.[[/b]]\n\nEr selbst war mit Deutsch aufgewachsen. Etwa hundert seiner Briefe sind erhalten, nur sechs davon auf Tschechisch. Einer beginnt so:\n\n[[quote:0]]\n\nDie Kupferscheibe war zu groß für sein Atelier, also malte er sie im Altstädter Rathaus, vor dem großen Sitzungssaal. Er kam im Morgengrauen und ging nach Einbruch der Dunkelheit.\n\nDie zwölf Monate füllte er mit Landarbeit: Im März wird gepflügt, im Juni Gras gemäht, im Juli Korn geschnitten, im Oktober Wein gelesen und im Dezember ein Schwein geschlachtet.\n\nDen Vorsitz der Kommission führte Professor Böhm, der Direktor der Sternwarte. Ihm waren die Bilder zu volkstümlich und zu slawisch, ohne Rücksicht auf die Deutschen. Außerdem war ihm Mánes zu langsam, und er schlug vor, die Arbeit einem anderen zu geben.\n\nIn der Neujahrsnacht 1866 ging die Uhr wieder, noch ohne den Kalender, der nicht fertig war. In Prag erzählte man sich eine alte Prophezeiung: Wer diese Uhr repariert, wird unglücklich, und das Jahr, in dem sie wieder geht, bringt Unheil über das ganze Land.\n\nIm Sommer kam der Krieg. Die preußische Armee näherte sich Prag, und Mánes floh nach Westen, zu einem Freund nahe der Grenze. Personenzüge fuhren nicht mehr, also reiste er auf einem Kohlenwagen und ging dann zu Fuß weiter. Er kleidete sich immer ein wenig auffällig. Im Städtchen Ronsperg hielt man ihn an:\n\n[[quote:1]]\n\nNach einigen Stunden bürgte der Freund für ihn, und er kam frei. [[b]]Den Maler, der sein Leben lang die Tschechen gezeichnet hatte, sperrte man in Böhmen als ausländischen Spion ein.[[/b]]\n\nAm 18. August, dem Geburtstag des Kaisers, wurde die Scheibe an der Uhr angebracht. In der Stadt standen noch preußische Soldaten. Mánes kam nicht.\n\nSeit 1882 hängt dort eine Kopie, das Original ist im Museum. Die Kopie von 2018 gab manchen Figuren neue Gesichter und neue Frisuren, und erst nach vier Jahren gab es Ärger. Die Stadt bestellte daraufhin eine weitere.\n\nDer Kalender war sein letztes großes Werk. Von diesem Jahr an fiel ihm das Sprechen immer schwerer, und am Ende konnte er nicht mehr zeichnen. Ein Gönner bezahlte ihm eine Reise nach Rom. Dort brach er zusammen, und seine ältere Schwester holte ihn nach Hause.\n\nEr starb am 9. Dezember 1871 mit einundfünfzig Jahren. Nerudas Nachruf beginnt mit den Worten:\n\n[[quote:2]]\n\nSpäter hieß es, man habe ihn am hellen Tag mit einer brennenden Kerze durch Prag gehen sehen. Wahrscheinlich ist das nie geschehen. 1880 zeichnete der junge Maler Mikoláš Aleš, wie Mánes mit einer Kerze über den Altstädter Ring geht und in der Menge jemanden sucht, der ihn versteht. [[b]]Die Geschichte stammt wohl von dieser Zeichnung.[[/b]]"
+    }
+  },
+  // Sources: Servác Heller, Válka z roku 1866 v Čechách (1896, Wikisource), chapters II and X: Czech indifference to Schleswig-Holstein, King John in Prague, 13,000 leaving on 1 July (other accounts spread them over a week), the unlabelled keys, Neruda's feuilleton, Národní listy on the white flags, the talks at Chvaly, the shop notices, the entry on 8 July, the soldiers and the clock; Czech Wikipedia on the war and the battle (436,000 men, needle gun); German Wikipedia, Blut und Eisen. Occupation, the proclamation and the Peace of Prague are left for the next card.
+  {
+    "slug": "the-prussians-are-back-1866",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "On the morning the Prussians marched in, Prague's shops put up a notice: closed for the holiday.",
+      "cz": "To ráno, kdy do Prahy vešli Prusové, visel na obchodech lístek: za příčinou svátku uzavřeno.",
+      "zh": "普鲁士军队进城的那天早上，布拉格的店铺贴出了纸条：因节日停业。",
+      "de": "Am Morgen, als die Preußen einmarschierten, hing an Prags Läden ein Zettel: wegen des Feiertags geschlossen."
+    },
+    "imageCaptions": [
+      {
+        "en": "The Old Town Square on the morning of 8 July 1866. Prussian hussars in red gallop up to a shop and find a notice on the door: closed for the holiday. On the right, infantrymen in blue cannot take their eyes off the Astronomical Clock. A bed sheet hangs from a window in surrender, and in the distance people are still fleeing.",
+        "cz": "Staroměstské náměstí ráno 8. července 1866. Pruští husaři v červeném přicválali k obchodu a na dveřích našli lístek: za příčinou svátku uzavřeno. Vpravo pěšáci v modrém nemohou odtrhnout oči od orloje. Z okna visí na znamení kapitulace prostěradlo a v dálce lidé ještě prchají.",
+        "zh": "1866年7月8日早上的老城广场。普鲁士的红衣骠骑兵冲到一家店门口，门上贴着纸条：因节日停业。右边的蓝衣步兵仰头看天文钟，怎么也看不够。楼上有人伸出白床单表示投降，远处还有人在逃。",
+        "de": "Der Altstädter Ring am Morgen des 8. Juli 1866. Preußische Husaren in Rot sind vor einen Laden galoppiert und finden an der Tür einen Zettel: wegen des Feiertags geschlossen. Rechts können Infanteristen in Blau den Blick nicht von der Rathausuhr wenden. Aus einem Fenster hängt zum Zeichen der Kapitulation ein Bettlaken, und in der Ferne fliehen noch Leute."
+      }
+    ],
+    "images": [
+      "/history/the-prussians-are-back-1866.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "It is not by speeches and majority votes that the great questions of the time are decided, that was the great mistake of 1848 and 1849, but by iron and blood.",
+          "cz": "O velkých otázkách doby se nerozhoduje řečmi a usneseními většiny, to byl velký omyl let 1848 a 1849, nýbrž železem a krví.",
+          "zh": "这个时代的大问题，不是靠演讲和多数票决定的，1848年和1849年就大错在这里；要靠铁和血。",
+          "de": "Nicht durch Reden und Majoritätsbeschlüsse werden die großen Fragen der Zeit entschieden, das ist der große Fehler von 1848 und 1849 gewesen, sondern durch Eisen und Blut."
+        },
+        "attribution": {
+          "en": "Otto von Bismarck to the budget committee of the Prussian parliament, 30 September 1862",
+          "cz": "Otto von Bismarck v rozpočtovém výboru pruského sněmu, 30. září 1862",
+          "zh": "奥托·冯·俾斯麦，在普鲁士议会预算委员会的讲话，1862年9月30日",
+          "de": "Otto von Bismarck vor der Budgetkommission des preußischen Abgeordnetenhauses, 30. September 1862"
+        }
+      },
+      {
+        "text": {
+          "en": "Fear has moved out of Prague. There is room now for good spirits to move in.",
+          "cz": "Strach se z Prahy vystěhoval, dobrá mysl má místo, aby se vestěhovala.",
+          "zh": "恐惧已经从布拉格搬走了。好心情有地方搬进来了。",
+          "de": "Die Angst ist aus Prag ausgezogen. Nun hat die gute Laune Platz, um einzuziehen."
+        },
+        "attribution": {
+          "en": "Jan Neruda, in the newspaper Národní listy, 3 July 1866",
+          "cz": "Jan Neruda, Národní listy, 3. července 1866",
+          "zh": "扬·聂鲁达，《国民报》，1866年7月3日",
+          "de": "Jan Neruda, Zeitung Národní listy, 3. Juli 1866"
+        }
+      },
+      {
+        "text": {
+          "en": "Was it the townspeople here who waged war on the Prussian army? Was it they who lost the battle, that they are now tripping over themselves to surrender?",
+          "cz": "Což měšťané zdejší vedli válku s pruským vojskem? Což oni prohráli bitvu, že nyní o překot kapitulují?",
+          "zh": "难道是这里的市民在跟普鲁士军队打仗吗？难道是他们打输了，现在要争先恐后地投降？",
+          "de": "Haben etwa die hiesigen Bürger mit dem preußischen Heer Krieg geführt? Haben etwa sie die Schlacht verloren, dass sie nun um die Wette kapitulieren?"
+        },
+        "attribution": {
+          "en": "Národní listy, 7 July 1866",
+          "cz": "Národní listy, 7. července 1866",
+          "zh": "《国民报》，1866年7月7日",
+          "de": "Národní listy, 7. Juli 1866"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1866",
+          "description": {
+            "en": "The Austro-Prussian War in 11 minutes, from the quarrel over Denmark's duchies to the peace (Knowledgia, YouTube)",
+            "cz": "Prusko-rakouská válka za 11 minut, od sporu o dánská vévodství až k míru (Knowledgia, YouTube, anglicky)",
+            "zh": "11分钟讲清普奥战争的来龙去脉（Knowledgia，YouTube，英语）",
+            "de": "Der Deutsche Krieg in 11 Minuten, vom Streit um die Herzogtümer bis zum Frieden (Knowledgia, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=eoBPj88YXaY"
+        },
+        {
+          "label": "1866",
+          "description": {
+            "en": "The Battle of Königgrätz (HistoryMarche, YouTube)",
+            "cz": "Bitva u Hradce Králové (HistoryMarche, YouTube, anglicky)",
+            "zh": "克尼格雷茨战役，也就是赫拉德茨-克拉洛韦那一仗（HistoryMarche，YouTube，英语）",
+            "de": "Die Schlacht bei Königgrätz (HistoryMarche, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=2iY1DrjsdEk"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "dum-u-zlateho-andela-celetna",
+        "relation": {
+          "en": "The King of Saxony stayed here after losing Dresden.",
+          "cz": "Tady bydlel saský král, když přišel o Drážďany.",
+          "zh": "萨克森国王丢了德累斯顿以后，就住在这里。",
+          "de": "Hier wohnte der König von Sachsen, nachdem er Dresden verloren hatte."
+        }
+      },
+      {
+        "slug": "hradec-kralove",
+        "relation": {
+          "en": "The battle was fought in the fields north-west of the town.",
+          "cz": "Bitva se odehrála na polích severozápadně od města.",
+          "zh": "决战就在城西北的田野上。",
+          "de": "Die Schlacht wurde auf den Feldern nordwestlich der Stadt geschlagen."
+        }
+      },
+      {
+        "slug": "smichovske-nadrazi",
+        "relation": {
+          "en": "On 1 July 1866 the carriages of those fleeing rolled here all afternoon.",
+          "cz": "Dne 1. července 1866 sem celé odpoledne jely vozy uprchlíků.",
+          "zh": "1866年7月1日，逃难的马车整个下午都在往这里赶。",
+          "de": "Am 1. Juli 1866 rollten den ganzen Nachmittag die Wagen der Flüchtenden hierher."
+        }
+      },
+      {
+        "slug": "kostel-sv-ludmily-chvaly",
+        "relation": {
+          "en": "In this village the mayor and the archbishop met the Prussians.",
+          "cz": "V této vsi se purkmistr a arcibiskup sešli s Prusy.",
+          "zh": "市长和大主教就是到这个村子来见普鲁士人的。",
+          "de": "In diesem Dorf trafen der Bürgermeister und der Erzbischof die Preußen."
+        }
+      },
+      {
+        "slug": "astronomical-clock",
+        "relation": {
+          "en": "The sight the Prussian soldiers never tired of.",
+          "cz": "Na orloj se pruští vojáci nemohli vynadívat.",
+          "zh": "普鲁士兵怎么也看不够的那座钟。",
+          "de": "An ihr konnten sich die preußischen Soldaten nicht sattsehen."
+        }
+      }
+    ],
+    "startYear": 1866.5,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Austro-Prussian_War",
+    "title": {
+      "en": "The Prussians Are Back",
+      "cz": "Prusové jsou tu zas",
+      "zh": "普鲁士人又来了",
+      "de": "Die Preußen sind wieder da"
+    },
+    "year": {
+      "en": "8 July 1866",
+      "cz": "8. července 1866",
+      "zh": "1866年7月8日",
+      "de": "8. Juli 1866"
+    },
+    "summary": {
+      "en": "How did the Prussians get here again?\n\nThe last time they had [[link:frederick-s-lesson-1744]]marched into Prague[[/link]] was in 1744. Their last war with Austria had been [[link:the-potato-war-1778]]about potatoes[[/link]], more or less. Later the two had beaten Napoleon together, and together they sat in the German Confederation, a club of more than thirty states. Austria had the chair. [[b]]Prussia wanted it.[[/b]]\n\nIn 1848 the deputies in Frankfurt had tried to [[link:thank-you-but-i-am-not-a-german-1848]]unite Germany[[/link]] by holding meetings. It had not worked. In 1862 Prussia got a new prime minister, a landowner called Otto von Bismarck. He had been in office a week when he told the deputies where they had gone wrong:\n\n[[quote:0]]\n\nFor his first war he took Austria along. In 1864 the two of them beat Denmark and came away with two duchies, Schleswig and Holstein. The next year they divided the job: Austria was to run Holstein, [[b]]far up in the north, with Prussia all around it.[[/b]]\n\nThey quarrelled about it constantly. In June 1866 Prussian troops moved into Holstein, Austria called on the other states to mobilise, and Prussia declared the Confederation dead. The war was on.\n\nWho should be first among the Germans was all the same to the Czechs. [[b]]But the fighting was going to be done in their house.[[/b]]\n\nSaxony sided with Austria and promptly lost Dresden. Its old King John fled to Prague, stayed at the Golden Angel in Celetná Street and went for a walk every day. He had learned Czech, and people cheered him wherever he went.\n\nOn 3 July more than four hundred thousand men fought all day near Hradec Králové. In the morning Austria still had the upper hand. But the new Prussian rifle was loaded from the back, and a man could do it lying down. The Austrians loaded standing up, and charged shoulder to shoulder. In the afternoon another Prussian army arrived from the north. [[b]]By evening the war was as good as decided.[[/b]]\n\nPrague had not waited for that. On 1 July alone some thirteen thousand people left, and carriages rolled towards the Smíchov station all afternoon. Among those who fled west was the painter [[link:twelve-months-on-the-clock-1866]]Josef Mánes[[/link]].\n\nThe city was declared open, and the troops, the police and the officials moved out as well. They left the keys to their offices at the Town Hall, great heaps of them, [[b]]with no word as to which door was which.[[/b]] Neruda wrote in the paper:\n\n[[quote:1]]\n\nThe man left in charge was the mayor, Václav Bělský. The Town Hall hung out a white flag, and a good many householders did the same. The newspaper Národní listy had had enough:\n\n[[quote:2]]\n\nOn 7 July the mayor and the archbishop drove out to the village of Chvaly to meet the Prussian officers. Private property would not be touched. In return Prague was to feed eight thousand men: coffee and a roll in the morning, soup and half a pound of meat at noon, meat and a glass of beer at night.\n\n8 July was a fine, quiet Sunday. Nearly all the shops were shut, and many had a notice on the door: “Closed for the holiday.” [[b]]In other words: not on your account.[[/b]] At nine o'clock a hundred Prussian hussars came galloping in through the Poříčí Gate. Nobody stood in their way.\n\nThe next day the soldiers strolled about town with rifles on their shoulders. What they never tired of was the old Astronomical Clock. Mánes's new calendar plate was not on it yet. [[b]]They had no idea that they had frightened the painter away.[[/b]]",
+      "cz": "Jak to, že jsou tu Prusové zas?\n\nNaposledy [[link:frederick-s-lesson-1744]]vtáhli do Prahy[[/link]] roku 1744. Poslední válku s Rakouskem vedli tak trochu [[link:the-potato-war-1778]]o brambory[[/link]]. Potom spolu obě země porazily Napoleona a spolu seděly v Německém spolku, klubu více než třiceti států. Předsedalo mu Rakousko. [[b]]Prusko chtělo předsedat samo.[[/b]]\n\nRoku 1848 se poslanci ve Frankfurtu pokusili [[link:thank-you-but-i-am-not-a-german-1848]]sjednotit Německo[[/link]] schůzemi. Nevyšlo to. Roku 1862 dostalo Prusko nového ministerského předsedu, statkáře Otto von Bismarcka. Byl v úřadě týden, když poslancům vysvětlil, kde udělali chybu:\n\n[[quote:0]]\n\nDo první války si vzal Rakousko s sebou. Roku 1864 porazili společně Dánsko a získali dvě vévodství, Šlesvicko a Holštýnsko. Rok nato si práci rozdělili: Rakousko mělo spravovat Holštýnsko, [[b]]daleko na severu a kolem dokola samé Prusko.[[/b]]\n\nHádali se o ně neustále. V červnu 1866 vstoupilo pruské vojsko do Holštýnska, Rakousko vyzvalo ostatní státy k mobilizaci a Prusko prohlásilo spolek za zrušený. Byla válka.\n\nKdo má být mezi Němci první, bylo Čechům úplně jedno. [[b]]Jenže bojovat se mělo u nich doma.[[/b]]\n\nSasko stálo při Rakousku a vzápětí přišlo o Drážďany. Starý král Jan utekl do Prahy, bydlel U Zlatého anděla v Celetné ulici a každý den chodil na procházku. Naučil se kdysi česky a lidé ho všude zdravili s jásotem.\n\nDne 3. července se u Hradce Králové celý den bilo přes čtyři sta tisíc mužů. Dopoledne mělo Rakousko ještě navrch. Nová pruská puška se ale nabíjela zezadu a šlo to i vleže. Rakušané nabíjeli vestoje a útočili rameno na rameni. Odpoledne dorazila od severu další pruská armáda. [[b]]Večer bylo o válce v podstatě rozhodnuto.[[/b]]\n\nPraha na to nečekala. Jen 1. července odjelo asi třináct tisíc lidí a vozy hrčely ke smíchovskému nádraží celé odpoledne. Na západ prchal i malíř [[link:twelve-months-on-the-clock-1866]]Josef Mánes[[/link]].\n\nPraha byla prohlášena za otevřené město a vojsko, policie i úředníci odešli také. Klíče od kanceláří nechali na radnici, celé hromady, [[b]]a nikde ani slovo, které jsou od čeho.[[/b]] Neruda napsal do novin:\n\n[[quote:1]]\n\nVládu nad městem měl teď purkmistr Václav Bělský. Radnice vyvěsila bílý prapor a řada domácích pánů udělala totéž. Národním listům došla trpělivost:\n\n[[quote:2]]\n\nDne 7. července vyjeli purkmistr a arcibiskup kočárem do vsi Chvaly za pruskými důstojníky. Soukromého majetku se nikdo nedotkne. Praha bude za to živit osm tisíc mužů: ráno káva a houska, v poledne polévka a půl libry masa, večer maso a sklenice piva.\n\nOsmý červenec byl krásná tichá neděle. Skoro všechny obchody měly zavřeno a na mnohých dveřích visel lístek: „Za příčinou svátku uzavřeno.“ [[b]]Rozumějte: ne kvůli vám.[[/b]] V devět hodin přicválala Poříčskou branou stovka pruských husarů. Nikdo jim nestál v cestě.\n\nDruhý den se vojáci procházeli městem s puškami na ramenou. Nejvíc se nemohli vynadívat na starý orloj. Mánesova nová kalendářní deska na něm ještě nebyla. [[b]]Neměli tušení, že malíře sami zahnali.[[/b]]",
+      "zh": "普鲁士人怎么又打过来了？\n\n他们上一次[[link:frederick-s-lesson-1744]]开进布拉格[[/link]]，是1744年。上一次跟奥地利开战，两边[[link:the-potato-war-1778]]忙着挖土豆[[/link]]。后来，两家一起打败了拿破仑，又一起进了德意志邦联。邦联有三十多个成员，主席是奥地利。[[b]]这个位子，普鲁士也想坐。[[/b]]\n\n1848年，法兰克福的议员们想靠开会[[link:thank-you-but-i-am-not-a-german-1848]]把德意志统一起来[[/link]]，没有成功。1862年，普鲁士换了一位首相，地主出身，叫奥托·冯·俾斯麦。上任才一个星期，他就告诉议员们错在哪里：\n\n[[quote:0]]\n\n第一仗，他拉上了奥地利。1864年，两家联手打败丹麦，拿到了石勒苏益格和荷尔斯泰因两个公国。第二年分工，荷尔斯泰因归奥地利管。[[b]]那地方远在北边，周围全是普鲁士。[[/b]]\n\n两家为这件事吵个没完。1866年6月，普军开进荷尔斯泰因，奥地利号召各邦动员，普鲁士宣布邦联作废。战争开始了。\n\n谁来当德意志的老大，捷克人根本不在乎。[[b]]可这场仗，要在他们家里打。[[/b]]\n\n萨克森站在奥地利一边，马上就丢了德累斯顿。老国王约翰逃到布拉格，住在策莱特纳街的金天使，每天出门散步。他学过捷克语，走到哪里都有人欢呼。\n\n7月3日，四十多万人在赫拉德茨-克拉洛韦附近打了一整天。上午，奥地利还占着上风。可是普鲁士的新步枪从后面装弹，趴着就能装；奥地利兵得站着装，冲锋时还肩并着肩。下午，又一支普军从北边赶到。[[b]]到了晚上，这场战争的胜负基本定了。[[/b]]\n\n布拉格没等到这一天就慌了。单是7月1日，就走了大约一万三千人，马车整个下午都在往斯米霍夫火车站赶。往西逃的人里，也有[[link:twelve-months-on-the-clock-1866]]画家马内斯[[/link]]。\n\n布拉格宣布不设防，军队、警察和官员也撤了。各个衙门的钥匙全丢在市政厅，堆成了山，[[b]]没有一把写着是开哪扇门的。[[/b]]聂鲁达在报上写道：\n\n[[quote:1]]\n\n留下来管事的，是市长贝尔斯基。市政厅挂出了白旗，不少人家也跟着挂。《国民报》看不下去了：\n\n[[quote:2]]\n\n7月7日，市长和大主教坐马车出城，到赫瓦利村去见普鲁士军官。对方答应不动私人财产，布拉格要管八千人的饭：早上咖啡和小面包，中午汤和半磅肉，晚上肉和一杯啤酒。\n\n7月8日是个晴朗安静的星期天。店铺差不多都关了，很多门上贴着纸条：“因节日停业。”[[b]]意思是：不是为你们关的。[[/b]]九点钟，一百名普鲁士骠骑兵从波日奇门飞奔进城，没有人阻拦。\n\n第二天，普鲁士兵扛着枪满城闲逛，怎么也看不够的，是老城的天文钟。马内斯的新日历盘还没有装上去。[[b]]他们并不知道，画家就是被他们吓跑的。[[/b]]",
+      "de": "Wieso sind die Preußen schon wieder da?\n\nZuletzt waren sie 1744 [[link:frederick-s-lesson-1744]]in Prag einmarschiert[[/link]]. Ihr letzter Krieg gegen Österreich war mehr oder weniger [[link:the-potato-war-1778]]um Kartoffeln[[/link]] gegangen. Danach hatten beide gemeinsam Napoleon besiegt und saßen gemeinsam im Deutschen Bund, einem Klub von über dreißig Staaten. Den Vorsitz hatte Österreich. [[b]]Preußen wollte ihn auch.[[/b]]\n\n1848 hatten die Abgeordneten in Frankfurt versucht, [[link:thank-you-but-i-am-not-a-german-1848]]Deutschland zu einigen[[/link]], indem sie Sitzungen abhielten. Es klappte nicht. 1862 bekam Preußen einen neuen Ministerpräsidenten, den Gutsbesitzer Otto von Bismarck. Er war eine Woche im Amt, da erklärte er den Abgeordneten, was sie falsch gemacht hatten:\n\n[[quote:0]]\n\nIn seinen ersten Krieg nahm er Österreich mit. 1864 besiegten beide zusammen Dänemark und bekamen zwei Herzogtümer, Schleswig und Holstein. Im Jahr darauf teilten sie sich die Arbeit: Österreich sollte Holstein verwalten, [[b]]weit oben im Norden und ringsum lauter Preußen.[[/b]]\n\nDarüber stritten sie ununterbrochen. Im Juni 1866 rückten preußische Truppen in Holstein ein, Österreich rief die anderen Staaten zur Mobilmachung auf, und Preußen erklärte den Bund für erloschen. Es war Krieg.\n\nWer unter den Deutschen der Erste sein sollte, war den Tschechen völlig gleich. [[b]]Nur gekämpft wurde bei ihnen zu Hause.[[/b]]\n\nSachsen hielt zu Österreich und verlor prompt Dresden. Der alte König Johann floh nach Prag, wohnte im Goldenen Engel in der Celetná-Gasse und ging jeden Tag spazieren. Er hatte Tschechisch gelernt, und die Leute jubelten ihm überall zu.\n\nAm 3. Juli kämpften bei Königgrätz über vierhunderttausend Mann einen ganzen Tag lang. Am Vormittag war Österreich noch im Vorteil. Doch das neue preußische Gewehr wurde von hinten geladen, und das ging auch im Liegen. Die Österreicher luden im Stehen und stürmten Schulter an Schulter. Am Nachmittag traf von Norden eine weitere preußische Armee ein. [[b]]Am Abend war der Krieg so gut wie entschieden.[[/b]]\n\nSo lange hatte Prag nicht gewartet. Allein am 1. Juli verließen rund dreizehntausend Menschen die Stadt, und den ganzen Nachmittag rollten Wagen zum Bahnhof Smíchov. Nach Westen floh auch der Maler [[link:twelve-months-on-the-clock-1866]]Josef Mánes[[/link]].\n\nPrag wurde zur offenen Stadt erklärt, und auch Truppen, Polizei und Beamte zogen ab. Die Schlüssel ihrer Ämter ließen sie im Rathaus, ganze Haufen davon, [[b]]und nirgends stand, welcher zu welcher Tür gehörte.[[/b]] Neruda schrieb in der Zeitung:\n\n[[quote:1]]\n\nDas Sagen hatte nun Bürgermeister Václav Bělský. Das Rathaus hängte eine weiße Fahne hinaus, und etliche Hausbesitzer taten es ihm nach. Der Zeitung Národní listy reichte es:\n\n[[quote:2]]\n\nAm 7. Juli fuhren der Bürgermeister und der Erzbischof im Wagen ins Dorf Chvaly, zu den preußischen Offizieren. Privateigentum werde nicht angetastet. Dafür hatte Prag achttausend Mann zu verköstigen: morgens Kaffee und eine Semmel, mittags Suppe und ein halbes Pfund Fleisch, abends Fleisch und ein Glas Bier.\n\nDer 8. Juli war ein schöner, stiller Sonntag. Fast alle Läden waren zu, und an vielen Türen hing ein Zettel: „Wegen des Feiertags geschlossen.“ [[b]]Das hieß: nicht euretwegen.[[/b]] Um neun Uhr sprengten hundert preußische Husaren durch das Poříčer Tor herein. Niemand stellte sich ihnen in den Weg.\n\nAm nächsten Tag schlenderten die Soldaten mit geschultertem Gewehr durch die Stadt. An der alten Rathausuhr konnten sie sich nicht sattsehen. Mánes' neue Kalenderscheibe war noch nicht daran. [[b]]Sie ahnten nicht, dass sie selbst den Maler verjagt hatten.[[/b]]"
+    }
+  },
+  // Sources: Servác Heller, Válka z roku 1866 v Čechách (1896, Wikisource), chapter X: the proclamation, Letná and its flags (6,000 workers in the Národní listy feuilleton; other counts 1,500 and 1,700), cattle in the Klementinum and the Clam-Gallas Palace, cholera and three generals, the royal visit of 3-4 August, 72 days; Bismarck's letter in Fürst Bismarcks Briefe an seine Braut und Gattin (1914), no. 476, and Hesekiel's biography (honeymoon through Prague, 1847); H. Raupach, Bismarck und die Tschechen im Jahre 1866 (Bohemia; letter to Eulenburg; J. V. Frič claimed to have written the proclamation); ČTK 2001 (rewards for the officials who fled); Czech Wikipedia (Bělský ennobled, buried at Vyšehrad; the hotel, demolished in 1931). Bismarck became chancellor only in 1867 and 'Iron Chancellor' is a later nickname: the title uses the name he is known by.
+  {
+    "slug": "the-iron-chancellor-1866",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "All Prague was waiting to see Bismarck. He was sitting alone in his hotel, writing a letter.",
+      "cz": "Celá Praha čekala na Bismarcka. Ten seděl sám v hotelu a psal dopis.",
+      "zh": "全布拉格都等着看俾斯麦，他一个人躲在旅馆里写信。",
+      "de": "Ganz Prag wartete auf Bismarck. Der saß allein im Hotel und schrieb einen Brief."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague's railway station, 3 August 1866. Everyone on the platform is craning to see the King of Prussia arrive. Bismarck, watch in hand and carrying nothing at all, is leaving by the side door. The travellers on the bench have recognised him, and not one of them dares to speak.",
+        "cz": "Pražské nádraží 3. srpna 1866. Na nástupišti všichni natahují krky, kdy přijede pruský král. Bismarck s hodinkami v ruce a bez jediného zavazadla odchází bočními dveřmi. Cestující na lavici ho poznali, ale nikdo se neodváží promluvit.",
+        "zh": "1866年8月3日，布拉格火车站。月台上的人都伸长脖子等普鲁士国王，俾斯麦却拿着怀表，什么行李也没带，从侧门先走了。长椅上候车的人认出了他，谁也没敢开口。",
+        "de": "Prags Bahnhof am 3. August 1866. Auf dem Bahnsteig recken alle die Hälse nach dem König von Preußen. Bismarck geht, die Uhr in der Hand und ohne jedes Gepäck, durch die Seitentür davon. Die Reisenden auf der Bank haben ihn erkannt, aber keiner wagt ihn anzusprechen."
+      }
+    ],
+    "images": [
+      "/history/the-iron-chancellor-1866.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "The passage in the Czech proclamation had at first only a passing military purpose: to put the population in a friendlier mood, since people were leaving their villages and making it hard to feed the troops.",
+          "cz": "Ta pasáž v české proklamaci měla zprvu jen přechodný vojenský význam: naladit přátelštěji obyvatelstvo, které opouštělo své obce, a tím ztěžovalo zásobování.",
+          "zh": "捷克语告示里的那一段，起初只有暂时的军事用途：老百姓纷纷离开村子，军队吃饭成了问题，所以要让他们态度友好一点。",
+          "de": "Der Passus in der Czechischen Proklamation hatte zunächst nur eine vorübergehende militärische Bedeutung, um die Bevölkerung, welche die Ortschaften verließ und dadurch die Verpflegung erschwerte, freundlicher zu stimmen."
+        },
+        "attribution": {
+          "en": "Otto von Bismarck, letter to Count Eulenburg, 16 July 1866",
+          "cz": "Otto von Bismarck, dopis hraběti Eulenburgovi, 16. července 1866",
+          "zh": "奥托·冯·俾斯麦，写给奥伊伦堡伯爵的信，1866年7月16日",
+          "de": "Otto von Bismarck, Brief an Graf Eulenburg, 16. Juli 1866"
+        }
+      },
+      {
+        "text": {
+          "en": "Here an upholsterer is digging, there a locksmith is wheeling away earth in a barrow.",
+          "cz": "Tu kope čalouník, tam odváží na kolečku hlínu zámečník.",
+          "zh": "这边，一个软垫匠在挖土；那边，一个锁匠推着一车泥。",
+          "de": "Hier gräbt ein Polsterer, dort fährt ein Schlosser Erde im Schubkarren fort."
+        },
+        "attribution": {
+          "en": "Národní listy, July 1866",
+          "cz": "Národní listy, červenec 1866",
+          "zh": "《国民报》，1866年7月",
+          "de": "Národní listy, Juli 1866"
+        }
+      },
+      {
+        "text": {
+          "en": "I have stolen away from the station ahead of the others and am waiting here alone and without luggage, until the King comes, and after him my things.",
+          "cz": "Vytratil jsem se z nádraží napřed a teď tu čekám sám a bez věcí, až přijede král a po něm moje zavazadla.",
+          "zh": "我抢先从火车站溜了出来，现在一个人在这里等着，什么行李也没有。要等国王到了，我的东西才会到。",
+          "de": "Ich habe mich vom Bahnhofe vorweggestohlen, warte nun hier allein und ohne Sachen, bis der König kommt und nach ihm das Meinige."
+        },
+        "attribution": {
+          "en": "Otto von Bismarck to his wife Johanna, Prague, 3 August 1866",
+          "cz": "Otto von Bismarck manželce Johanně, Praha 3. srpna 1866",
+          "zh": "奥托·冯·俾斯麦，写给妻子约翰娜的信，布拉格，1866年8月3日",
+          "de": "Otto von Bismarck an seine Frau Johanna, Prag, 3. August 1866"
+        }
+      },
+      {
+        "text": {
+          "en": "In a few days it will be nineteen years since we saw all this together. How many strange things had to happen to bring me back to the same spot today, and in this fashion. To my coachman's delight, I still remembered “Jed' cerstwa”.",
+          "cz": "Za pár dní to bude devatenáct let, co jsme si to všechno spolu prohlíželi. Co podivuhodného se muselo stát, aby mě to dnes takto přivedlo zase na totéž místo. K radosti svého kočího jsem si ještě pamatoval „Jed' cerstwa“.",
+          "zh": "再过几天，就是我们一起看这些地方的十九周年了。要发生多少离奇的事，才能让我今天以这种方式，又回到同一个地方。让我的车夫高兴的是，我还记得那句“Jed' cerstwa”。",
+          "de": "In wenig Tagen sind es 19 Jahr, dass wir dies alles zusammen besichtigten. Wie viel Wunderliches musste geschehn, um mich heut in dieser Art wieder an dieselbe Stelle zu führen. „Jed' cerstwa“ hatte ich zur Freude meines Kutschers noch behalten."
+        },
+        "attribution": {
+          "en": "From the same letter, that evening",
+          "cz": "Z téhož dopisu, večer",
+          "zh": "同一封信，当天晚上",
+          "de": "Aus demselben Brief, am Abend"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1815–1898",
+          "description": {
+            "en": "Otto von Bismarck, the Iron Chancellor (The People Profiles, documentary, YouTube)",
+            "cz": "Otto von Bismarck, železný kancléř (The People Profiles, dokument, YouTube, anglicky)",
+            "zh": "铁血宰相俾斯麦（The People Profiles，纪录片，YouTube，英语）",
+            "de": "Otto von Bismarck, der Eiserne Kanzler (The People Profiles, Dokumentation, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=AcynW19Uri4"
+        },
+        {
+          "label": "1866",
+          "description": {
+            "en": "The Peace of Prague and what came of it (Jonny Sofa, YouTube)",
+            "cz": "Pražský mír a co z něj vzešlo (Jonny Sofa, YouTube, anglicky)",
+            "zh": "《布拉格和约》和它的后果（Jonny Sofa，YouTube，英语）",
+            "de": "Der Prager Frieden und seine Folgen (Jonny Sofa, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=n_K_JOYIhGk"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "national-library-czech-republic",
+        "relation": {
+          "en": "The Prussian army slaughtered its cattle in the courtyard.",
+          "cz": "Na nádvoří porážela pruská armáda dobytek.",
+          "zh": "普鲁士军队在院子里宰牛。",
+          "de": "Im Hof schlachtete die preußische Armee ihr Vieh."
+        }
+      },
+      {
+        "slug": "clam-gallasuv-palac",
+        "relation": {
+          "en": "Stables for the army's oxen were set up in the palace.",
+          "cz": "V paláci zřídili stáje pro vojenské voly.",
+          "zh": "宫里设了牛棚，养军队的牛。",
+          "de": "Im Palast richtete man Ställe für die Ochsen der Armee ein."
+        }
+      },
+      {
+        "slug": "letna",
+        "relation": {
+          "en": "Thousands of unemployed laid out the paths and slopes here in the summer of 1866.",
+          "cz": "V létě 1866 tu cesty a stráně upravovaly tisíce nezaměstnaných.",
+          "zh": "1866年夏天，几千名失业的人在这里修路、整理山坡。",
+          "de": "Im Sommer 1866 legten hier Tausende Arbeitslose Wege und Hänge an."
+        }
+      },
+      {
+        "slug": "hunger-wall-1782410203381",
+        "relation": {
+          "en": "Built by Charles IV, and said to have fed the poor.",
+          "cz": "Postavil ji Karel IV. a prý živila chudé.",
+          "zh": "查理四世修的墙，据说给穷人挣来了一口饭。",
+          "de": "Karl IV. ließ sie bauen, und sie soll die Armen ernährt haben."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "Bismarck slipped away from this station before the King arrived.",
+          "cz": "Z tohoto nádraží se Bismarck vytratil dřív, než přijel král.",
+          "zh": "国王还没到，俾斯麦就从这座车站溜走了。",
+          "de": "Aus diesem Bahnhof stahl sich Bismarck davon, bevor der König eintraf."
+        }
+      },
+      {
+        "slug": "czech-national-bank",
+        "relation": {
+          "en": "The Blue Star Hotel stood here until 1931.",
+          "cz": "Do roku 1931 tu stál hotel U Modré hvězdy.",
+          "zh": "1931年以前，蓝星旅馆就在这里。",
+          "de": "Hier stand bis 1931 das Hotel Zum Blauen Stern."
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "Mayor Václav Bělský is buried here.",
+          "cz": "Je tu pohřben purkmistr Václav Bělský.",
+          "zh": "市长瓦茨拉夫·贝尔斯基葬在这里。",
+          "de": "Hier liegt Bürgermeister Václav Bělský begraben."
+        }
+      }
+    ],
+    "startYear": 1866.6,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Peace_of_Prague_(1866)",
+    "title": {
+      "en": "The Iron Chancellor Slips Away",
+      "cz": "Železný kancléř se vytratil",
+      "zh": "铁血宰相溜了",
+      "de": "Der Eiserne Kanzler macht sich davon"
+    },
+    "year": {
+      "en": "23 August 1866",
+      "cz": "23. srpna 1866",
+      "zh": "1866年8月23日",
+      "de": "23. August 1866"
+    },
+    "summary": {
+      "en": "The Prussians had been in the city two days when a notice went up at the street corners: “Inhabitants of the glorious Kingdom of Bohemia!” They had come not as conquerors, it said, but with full respect for the nation's rights. If Prussia won, the Czechs and Moravians might get their chance to fulfil their national wishes, just like the Hungarians.\n\nThe Czech politicians in Prague would have nothing to do with it. [[b]]In a letter, Bismarck explained what the promise had been for:[[/b]]\n\n[[quote:0]]\n\nPrague had other worries. Cattle were being slaughtered in the courtyard of the Klementinum, and oxen were stabled in the Clam-Gallas Palace. No trains ran, the factories stood still, and besides eight thousand soldiers there were the unemployed to feed.\n\nMayor Bělský sent them up to Letná to lay out paths and turn the bare slope into a park. Little flags stood among them: “Work is no disgrace.” In the end there were almost six thousand.\n\n[[quote:1]]\n\nThe last man to do anything like it, the paper said, had been Charles IV.\n\nAt the end of July cholera came into the city with the army. It did not ask who had won. Three Prussian generals died of it too.\n\nOn 3 August the King of Prussia arrived by train, and Bismarck with him. Everyone wanted to see the man of [[link:the-prussians-are-back-1866]]“iron and blood”[[/link]]. The crowds were so thick that he feared somebody would be run over. He himself was already sitting in the Blue Star Hotel, writing to his wife:\n\n[[quote:2]]\n\nHe had been to Prague before. That had been their honeymoon. After dinner he took a drive to the Castle and went on with the letter:\n\n[[quote:3]]\n\nIt is meant to be Czech, and it means: drive fast. [[b]]At seven the next morning he was gone.[[/b]]\n\nThe King had wanted a piece of Austria. It was Bismarck who talked him out of it: he might need the Austrians again. On 23 August the peace was signed at the Blue Star, by two other gentlemen. Austria gave Venice to Italy and paid up. The German Confederation was dissolved. [[b]]From now on Prussia would decide how Germany was to be united, and Austria would keep out of it.[[/b]]\n\nBohemia, being part of Austria, was out of it too. Eighteen years earlier Palacký had needed [[link:thank-you-but-i-am-not-a-german-1848]]a whole letter[[/link]] to explain that it did not belong to Germany. [[b]]Now Bismarck had seen to it.[[/b]]\n\nOn 18 September the last Prussians marched off. They had stayed seventy-two days. Then the Emperor handed out rewards. The mayor was made a knight. [[b]]Several of the officials who had run away before the Prussians arrived got theirs too.[[/b]]",
+      "cz": "Prusové byli ve městě dva dny, když se na nárožích objevilo provolání: „Obyvatelé slavného království Českého!“ Nepřicházejí prý jako dobyvatelé, nýbrž s plnou úctou k národním právům. Zvítězí-li Prusko, nadejde snad také Čechům a Moravanům chvíle, kdy by jako Maďaři mohli uskutečnit své národní tužby.\n\nČeští politici v Praze o tom nechtěli ani slyšet. [[b]]K čemu ten slib byl, vysvětlil Bismarck v dopise:[[/b]]\n\n[[quote:0]]\n\nPraha měla jiné starosti. Na nádvoří Klementina se porážel dobytek a v Clam-Gallasově paláci stáli ve stájích voli. Vlaky nejezdily, továrny stály a kromě osmi tisíc vojáků bylo třeba živit i nezaměstnané.\n\nPurkmistr Bělský je poslal na Letnou zakládat cesty a měnit holou stráň v park. Mezi nimi stály praporečky: „Práce nehaní člověka.“ Nakonec jich bylo skoro šest tisíc.\n\n[[quote:1]]\n\nNaposledy prý něco takového udělal Karel IV., psaly noviny.\n\nKoncem července přišla s vojskem do města cholera. Neptala se, kdo vyhrál. Zemřeli na ni i tři pruští generálové.\n\nDne 3. srpna přijel vlakem pruský král a s ním Bismarck. Muže [[link:the-prussians-are-back-1866]]„železa a krve“[[/link]] chtěl vidět každý. Lidí bylo tolik, že se bál, aby někoho nepřejeli. Sám už seděl v hotelu U Modré hvězdy a psal manželce:\n\n[[quote:2]]\n\nV Praze nebyl poprvé. Tehdy to byla jejich svatební cesta. Po večeři se projel na Hrad a psal dál:\n\n[[quote:3]]\n\nMá to být česky a znamená to: jeď rychle. [[b]]Druhý den v sedm ráno byl pryč.[[/b]]\n\nKrál chtěl kus Rakouska. Rozmluvil mu to právě Bismarck: Rakušany bude možná ještě potřebovat. Mír byl podepsán 23. srpna U Modré hvězdy, podepsali ho dva jiní pánové. Rakousko přenechalo Benátky Itálii a zaplatilo. Německý spolek byl rozpuštěn. [[b]]Jak se Německo sjednotí, o tom napříště rozhodne Prusko a Rakousko se do toho nebude plést.[[/b]]\n\nČechy patřily k Rakousku, a tak se jich to už také netýkalo. Že do Německa nepatří, na to Palacký před osmnácti lety potřeboval [[link:thank-you-but-i-am-not-a-german-1848]]celý dopis[[/link]]. [[b]]Teď to zařídil Bismarck.[[/b]]\n\nDne 18. září odtáhli poslední Prusové. Zůstali dvaasedmdesát dní. Potom císař rozdával odměny. Purkmistra povýšil do rytířského stavu. [[b]]Dostalo se i na několik úředníků, kteří před Prusy utekli.[[/b]]",
+      "zh": "普鲁士军队进城才两天，街头就贴出了告示：“光荣的波希米亚王国的居民们！”上面说，他们不是来征服的，他们充分尊重这个民族的权利。要是普鲁士打赢了，捷克人和摩拉维亚人说不定也能像匈牙利人那样，实现自己的民族愿望。\n\n布拉格的捷克政治家不肯理会。[[b]]这个许诺是干什么用的，俾斯麦在信里说得很明白：[[/b]]\n\n[[quote:0]]\n\n布拉格有别的事要操心。克莱门特学院的院子里在宰牛，克拉姆-加拉斯宫里在养牛。火车停了，工厂也停了，除了八千名士兵，还有失业的人要养。\n\n市长贝尔斯基让他们去莱特纳修路，把光秃秃的山坡变成公园。工地上插着小旗，写着“劳动不丢人”。最后去了将近六千人。\n\n[[quote:1]]\n\n报上说，上一个这么做的，是查理四世。\n\n7月底，霍乱跟着军队进了城。它不管谁赢了，普鲁士的将军也死了三个。\n\n8月3日，普鲁士国王坐火车来了，俾斯麦也来了。人人都想看看那个讲[[link:the-prussians-are-back-1866]]“铁和血”[[/link]]的人。街上挤得他担心会轧到人。他自己呢，已经坐在蓝星旅馆里，给妻子写信了：\n\n[[quote:2]]\n\n他不是第一次来布拉格，上一次是和妻子度蜜月。晚饭后，他坐车去城堡转了一圈，回来接着写：\n\n[[quote:3]]\n\n这是一句走了样的捷克语，意思是：快点走。[[b]]第二天早上七点，他就走了。[[/b]]\n\n国王本来想要奥地利割地，是俾斯麦劝住的：以后说不定还用得着奥地利。8月23日，和约在蓝星旅馆签订，签字的是另外两位先生。奥地利把威尼斯让给意大利，赔了一笔钱。德意志邦联解散了。[[b]]以后德意志怎么统一，由普鲁士说了算，奥地利不再插手。[[/b]]\n\n波希米亚属于奥地利，这件事也就跟它没关系了。十八年前，帕拉茨基写了[[link:thank-you-but-i-am-not-a-german-1848]]整整一封信[[/link]]，说的就是捷克人不该算进德意志。[[b]]现在，俾斯麦替他办到了。[[/b]]\n\n9月18日，最后一批普军离开，前后一共七十二天。接着，皇帝论功行赏。市长封了爵。[[b]]普鲁士人还没到就先跑掉的官员，也有好几位受了奖。[[/b]]",
+      "de": "Zwei Tage waren die Preußen in der Stadt, da hing an den Straßenecken ein Aufruf: „Einwohner des glorreichen Königreichs Böhmen!“ Man komme nicht als Eroberer, sondern in voller Achtung vor den Rechten der Nation. Sollte Preußen siegen, so könnten vielleicht auch Tschechen und Mährer wie die Ungarn ihre nationalen Wünsche verwirklichen.\n\nDie tschechischen Politiker in Prag wollten davon nichts wissen. [[b]]Wozu das Versprechen gut war, erklärte Bismarck in einem Brief:[[/b]]\n\n[[quote:0]]\n\nPrag hatte andere Sorgen. Im Hof des Klementinums wurde Vieh geschlachtet, im Palais Clam-Gallas standen Ochsen im Stall. Die Züge fuhren nicht, die Fabriken standen still, und neben achttausend Soldaten waren auch die Arbeitslosen zu ernähren.\n\nBürgermeister Bělský schickte sie auf den Letná-Hügel, um Wege anzulegen und den kahlen Hang in einen Park zu verwandeln. Zwischen ihnen steckten Fähnchen: „Arbeit ist keine Schande.“ Am Ende waren es fast sechstausend.\n\n[[quote:1]]\n\nSo etwas habe zuletzt Karl IV. getan, schrieb die Zeitung.\n\nEnde Juli kam mit der Armee die Cholera in die Stadt. Sie fragte nicht, wer gesiegt hatte. Auch drei preußische Generäle starben daran.\n\nAm 3. August kam der König von Preußen mit der Bahn, und mit ihm Bismarck. Den Mann von [[link:the-prussians-are-back-1866]]„Eisen und Blut“[[/link]] wollte jeder sehen. Das Gedränge war so groß, dass er fürchtete, es werde jemand überfahren. Er selbst saß schon im Hotel Zum Blauen Stern und schrieb an seine Frau:\n\n[[quote:2]]\n\nEr war nicht zum ersten Mal in Prag. Damals war es ihre Hochzeitsreise gewesen. Nach dem Essen fuhr er zur Burg hinauf und schrieb dann weiter:\n\n[[quote:3]]\n\nDas soll Tschechisch sein und heißt: Fahr schnell. [[b]]Am nächsten Morgen um sieben war er fort.[[/b]]\n\nDer König hatte ein Stück von Österreich haben wollen. Ausgeredet hat es ihm Bismarck: Vielleicht brauchte er die Österreicher noch. Am 23. August wurde der Friede im Blauen Stern unterzeichnet, von zwei anderen Herren. Österreich überließ Venetien Italien und zahlte. Der Deutsche Bund wurde aufgelöst. [[b]]Wie Deutschland geeint würde, bestimmte fortan Preußen, und Österreich hielt sich heraus.[[/b]]\n\nBöhmen gehörte zu Österreich, und so ging es auch Böhmen nichts mehr an. Dass es nicht zu Deutschland gehöre, dafür hatte Palacký achtzehn Jahre zuvor [[link:thank-you-but-i-am-not-a-german-1848]]einen ganzen Brief[[/link]] gebraucht. [[b]]Nun hatte Bismarck es erledigt.[[/b]]\n\nAm 18. September zogen die letzten Preußen ab. Zweiundsiebzig Tage waren sie geblieben. Danach verteilte der Kaiser Belohnungen. Der Bürgermeister wurde in den Ritterstand erhoben. [[b]]Auch etliche der Beamten, die vor den Preußen davongelaufen waren, gingen nicht leer aus.[[/b]]"
     }
   },
 ];

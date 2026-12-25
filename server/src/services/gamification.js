@@ -895,7 +895,7 @@ const ART_GROUPS = [
     label: { en: "Music", cz: "Hudba", zh: "音乐", de: "Musik" } },
   { slugs: ["national-theatre", "estates-theatre"],
     label: { en: "Theatre", cz: "Divadlo", zh: "戏剧", de: "Theater" } },
-  { slugs: ["kafka-rotating-head", "musoleum-david-cerny", "miminka-kampa", "curajici-postavy-david-cerny", "quo-vadis-trabant"],
+  { slugs: ["kafka-rotating-head", "musoleum-david-cerny", "miminka-kampa", "curajici-postavy-david-cerny", "quo-vadis-trabant", "josef-manes-monument-1782932267279"],
     label: { en: "Sculpture", cz: "Sochařství", zh: "雕塑", de: "Bildhauerei" } },
 ];
 function ART_PROGRESS({ checkedSlugs = [], artCount = 0 }) {

@@ -779,12 +779,12 @@ const WALLENSTEIN = placesOnly([
   "wallenstein-palace", "wallenstein-garden-1783750953785", "valdstejnska-jizdarna",
   "herkulova-fontana-valdstejnska-zahrada", "artificial-stalactite-wall-1783751377817",
 ]);
-// AEIOU: the Habsburgs from Ferdinand I to Francis I (Rudolf II has his
-// own, Cabinet of Curiosities, so the two lists don't share a place).
+// AEIOU: the Habsburgs from Ferdinand I to Franz Ferdinand, in order of time
+// (Rudolf II has his own, Cabinet of Curiosities). Konopiště makes it Gold.
 const HABSBURG = placesOnly([
   "zpivajici-fontana", "queen-annes-summer-palace-1782584407663", "hvezda-game-reserve",
   "micovna-prazskeho-hradu", "new-royal-palace", "socha-marie-terezie",
-  "kranners-fountain-1782495170501",
+  "kranners-fountain-1782495170501", "vejir-zofie-chotkove", "zamek-konopiste",
 ]);
 const RUDOLF = placesOnly([
   "new-royal-palace", "golden-lane", "jeleni-prikop", "rudolfova-stola", "rudolfuv-rybnik",
@@ -2358,7 +2358,7 @@ export const ACHIEVEMENTS = [
     flavor_de: "Euler bewies, dass man Königsbergs sieben Brücken nicht jeweils genau einmal überqueren kann. Prags sieben darfst du überqueren, so oft du willst.",
     description: "Check in at the seven central bridges over the Vltava: Štefánik Bridge, Čech Bridge, Mánes Bridge, Charles Bridge, Legion Bridge, Jirásek Bridge and Palacký Bridge.",
     description_cz: "Přihlaste se na sedmi mostech přes Vltavu v centru: Štefánikův most, Čechův most, Mánesův most, Karlův most, Most Legií, Jiráskův most a Palackého most.",
-    description_zh: "打卡市中心伏尔塔瓦河上的七座桥：斯特凡尼克桥、切赫桥、马内斯桥、查理大桥、军团桥、伊拉塞克桥和帕拉茨基大桥。",
+    description_zh: "打卡市中心伏尔塔瓦河上的七座桥：什特凡尼克桥、切赫桥、马内斯桥、查理大桥、军团桥、伊拉塞克桥和帕拉茨基大桥。",
     description_de: "Checke an den sieben zentralen Moldaubrücken ein: Štefánik-Brücke, Čech-Brücke, Mánes-Brücke, Karlsbrücke, Legionenbrücke, Jirásek-Brücke und Palacký-Brücke.",
     difficulty: "medium",
     check: ({ checkedSlugs }) => BRIDGE_SLUGS.every((slug) => checkedSlugs.includes(slug)),
@@ -2942,11 +2942,11 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Pět samohlásek, čtyři sta let, a co znamenají, neví nikdo.",
     flavor_zh: "五个字母，四百年江山，到底什么意思没人知道。",
     flavor_de: "Fünf Vokale, vierhundert Jahre, und niemand weiß, was sie bedeuten sollten.",
-    description: "Check in at the Singing Fountain in the Royal Garden, Queen Anne's Summer Palace, Hvězda Game Reserve, the Ball Game Hall of Prague Castle, the New Royal Palace, the Maria Theresa Statue and Kranner's Fountain.",
-    description_cz: "Přihlaste se u Zpívající fontány v Královské zahradě, v Letohrádku královny Anny, v oboře Hvězda, v Míčovně Pražského hradu, v Novém královském paláci, u Sochy Marie Terezie a u Krannerovy kašny.",
-    description_zh: "打卡皇家花园的歌唱喷泉、安娜王后夏宫、星形猎苑、布拉格城堡球场馆、新皇宫、玛丽亚·特蕾莎雕像和克兰纳喷泉。",
-    description_de: "Checke an der Singenden Fontäne im Königsgarten, im Lustschloss der Königin Anna, im Wildgehege Stern, im Ballhaus der Prager Burg, im Neuen Königspalast, an der Maria-Theresia-Statue und am Kranner-Brunnen ein.",
-    difficulty: "medium",
+    description: "Check in at the Singing Fountain in the Royal Garden, Queen Anne's Summer Palace, Hvězda Game Reserve, the Ball Game Hall of Prague Castle, the New Royal Palace, the Maria Theresa Statue, Kranner's Fountain, Sophie Chotek's Fan and Konopiště Castle.",
+    description_cz: "Přihlaste se u Zpívající fontány v Královské zahradě, v Letohrádku královny Anny, v oboře Hvězda, v Míčovně Pražského hradu, v Novém královském paláci, u Sochy Marie Terezie, u Krannerovy kašny, u Vějíře Žofie Chotkové a na zámku Konopiště.",
+    description_zh: "打卡皇家花园的歌唱喷泉、安娜王后夏宫、星形猎苑、布拉格城堡球场馆、新皇宫、玛丽亚·特蕾莎雕像、克兰纳喷泉、索菲·霍泰克之扇和科诺皮什捷城堡。",
+    description_de: "Checke an der Singenden Fontäne im Königsgarten, im Lustschloss der Königin Anna, im Wildgehege Stern, im Ballhaus der Prager Burg, im Neuen Königspalast, an der Maria-Theresia-Statue, am Kranner-Brunnen, am Fächer der Sophie Chotek und auf Schloss Konopischt ein.",
+    difficulty: "hard",
     check: (stats) => done(HABSBURG(stats)),
     progress: HABSBURG,
   },

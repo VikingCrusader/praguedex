@@ -93,4 +93,5 @@ export const BACKGROUND_HOSTS = {
 
   // Chimneys and Song (1848–1918)
   'who-was-austria-fighting-1859': ['the-mayor-who-spoke-czech-1861', 'beginning-to-finish-1859'],
+  'what-happened-in-russia-1917': ['czechs-on-both-sides-1917', 'even-the-bells-1918'],
 };

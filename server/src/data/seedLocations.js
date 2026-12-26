@@ -2291,7 +2291,7 @@ It was designed by the architect Josef Fanta, best known for the Art Nouveau mai
 Navrhl ji architekt Josef Fanta, známý hlavně secesním hlavním nádražím, a postavena byla v letech 1928 až 1934, s velkým zpožděním oproti plánu. Budova je dlouhá asi 107 metrů, obložená žulou a pískovcem a završená skleněnou kupolí a balustrádou s nadživotními postavami, které představují průmysl, obchod, řemesla a plavbu. Sochy, sgrafita a kovářské práce dodalo čtrnáct umělců, mezi nimi Josef Paukert a Čeněk Vosmík. Je kulturní památkou a ministerstvo průmyslu a obchodu tu sídlí od roku 1993.
 
 🎁 Bonus: Josef Fanta zjevně věřil, že ministerstvo má vypadat aspoň tak působivě jako nádraží, a navrhl obojí. Jeho dvě budovy tak spolu rozhodují o tom, jak Praha vítá cestující přijíždějící vlakem a jak ubytovává úředníky, kteří řídí obchod země.`,
-      zh: `捷克工业与贸易部坐落在老城伏尔塔瓦河滨河路上的一栋宏伟建筑里，位于斯特凡尼克桥和圣阿格尼丝修道院之间。它长长的立面和穹顶上装饰着大约120尊雕塑，是两次大战之间捷克斯洛伐克装饰最华丽的政府建筑之一。
+      zh: `捷克工业与贸易部坐落在老城伏尔塔瓦河滨河路上的一栋宏伟建筑里，位于什特凡尼克桥和圣阿格尼丝修道院之间。它长长的立面和穹顶上装饰着大约120尊雕塑，是两次大战之间捷克斯洛伐克装饰最华丽的政府建筑之一。
 
 它由建筑师约瑟夫·范塔设计，他最有名的作品是新艺术风格的中央火车站，大楼在1928年至1934年间建成，比原计划拖了很久。楼长约107米，外墙贴着花岗岩和砂岩，顶上是玻璃穹顶，栏杆上立着一排比真人还大的雕像，象征工业、贸易、手工业和航运。共有十四位艺术家参与了雕塑、五彩拉毛画和铁艺的创作，其中包括约瑟夫·保克特和切涅克·沃斯米克。它是受保护的文物，工业与贸易部从1993年起就设在这里。
 
@@ -6179,7 +6179,7 @@ Roku 1906 rozhodla městská rada postavit na náměstí velký společenský d�
 Švanda provozoval na Smíchově od roku 1871 letní arénu pod širým nebem, než se přestěhoval do této stálé budovy, kterou navrhl místní architekt Josef Záhorský. Smíchov byl tehdy kvetoucím průmyslovým městem hned za Prahou a jeho divadlo přinášelo české drama do dělnického předměstí. V dalších desetiletích prošla budova celou řadou jmen a podob, jako Intimní divadlo, za komunistů jako Realistické divadlo a jako scéna Labyrint, než se jméno zakladatele konečně vrátilo. Dlouhý spor o vlastnictví a odkládaná rekonstrukce ho na konci 90. let zavřely a znovu se otevřelo roku 2002 opět jako Švandovo divadlo.
 
 🎁 Bonus: Dnes provozuje dvě scény, velký sál a malé studio, a je známé současným dramatem a představeními s anglickými titulky, díky nimž patří k málu pražských divadel, kde mohou návštěvníci, kteří nemluví česky, sledovat moderní českou hru.`,
-      zh: `施万达剧院位于斯米霍夫的施特凡尼科娃街，这座19世纪的剧院改名的次数几乎和换剧目一样多。它于1881年10月1日开幕，建造者是演员兼经理塞姆奇采的帕维尔·施万达。
+      zh: `施万达剧院位于斯米霍夫的什特凡尼科娃街，这座19世纪的剧院改名的次数几乎和换剧目一样多。它于1881年10月1日开幕，建造者是演员兼经理塞姆奇采的帕维尔·施万达。
 
 从1871年起，施万达就在斯米霍夫经营一个夏季露天剧场，后来才搬进这座由当地建筑师约瑟夫·扎霍尔斯基设计的永久剧院。当时的斯米霍夫是布拉格城外一座蓬勃发展的工业城镇，它的剧院把捷克戏剧带进了这个工人郊区。此后几十年，这栋楼换过一连串名字和身份，当过“亲密剧院”，共产党时代叫过“现实主义剧院”，还当过一个叫“迷宫”的舞台，最后创办人的名字才终于回来。一场漫长的产权纠纷和拖延已久的翻修让它在90年代末关门，2002年它重新以施万达剧院的名字开张。
 
@@ -6753,7 +6753,7 @@ Ab den 1860er Jahren hieß er schlicht Kirchplatz, nach der alten Kirche St. Phi
   {
     name: 'Bank Building on Štefánikova Street',
     slug: 'budova-banky-stefanikova-smichov',
-    localizedNames: { cz: 'Budova banky ve Štefánikově ulici', zh: '施特凡尼科娃街银行大楼', de: "Bankgebäude in der Štefánikova" },
+    localizedNames: { cz: 'Budova banky ve Štefánikově ulici', zh: '什特凡尼科娃街银行大楼', de: "Bankgebäude in der Štefánikova" },
     labels: ['commercial', 'communism'],
     district: 'Praha 5',
     quarter: 'Smíchov',
@@ -6772,9 +6772,9 @@ The architect was Karel Prager, the man behind the glass-and-steel Federal Assem
 Architektem byl Karel Prager, autor skleněno-ocelové budovy Federálního shromáždění vedle Národního muzea. Tady zvolil něco podivnějšího: komolý osmiboký jehlan, stojící samostatně na rohu Štefánikovy a ulice V Botanice. Projekt souvisel se stavbou linky metra B a nedaleké stanice Anděl a byl součástí většího plánu proměnit průmyslový Smíchov v moderní čtvrť, přičemž Pragerova původní vize sahala podél celé Štefánikovy ulice. Většina toho plánu nikdy nevznikla. Banka ano, pomalu. Otevřela se jako pobočka Komerční banky, která tu zůstala do roku 2022, a pak banka budovu prodala.
 
 🎁 Bonus: Od rýsovacího prkna k otevření trvala cesta zhruba patnáct let. Budova byla objednána pro socialistickou státní banku a dokončena pro kapitalistickou komerční, takže je tak trochu časovou schránkou: zapečetěnou v jednom politickém systému a otevřenou v úplně jiném.`,
-      zh: `斯米霍夫施特凡尼科娃街上这座褐色、贴满瓷砖的混凝土怪楼，看起来像一座被人削掉了尖顶的金字塔。它是20世纪70年代末为捷克斯洛伐克国家银行设计的，等到1992年终于完工时，它所服务的那个国家也快要不复存在了。
+      zh: `斯米霍夫什特凡尼科娃街上这座褐色、贴满瓷砖的混凝土怪楼，看起来像一座被人削掉了尖顶的金字塔。它是20世纪70年代末为捷克斯洛伐克国家银行设计的，等到1992年终于完工时，它所服务的那个国家也快要不复存在了。
 
-设计师是卡雷尔·普拉格，国家博物馆旁那栋玻璃加钢结构的联邦议会大楼就出自他手。在这里他选了更古怪的造型：一座独立的八边形截顶金字塔，立在施特凡尼科娃街和沃博塔尼采街的转角。这个项目和地铁B线以及附近安德尔站的修建绑在一起，属于一个更大的计划：把工业区斯米霍夫改造成现代城区，普拉格最初的构想甚至覆盖了整条施特凡尼科娃街。那个计划大部分没有实现。银行倒是建成了，只是很慢。它开业时是商业银行的一家分行，一直营业到2022年，之后银行把大楼卖掉了。
+设计师是卡雷尔·普拉格，国家博物馆旁那栋玻璃加钢结构的联邦议会大楼就出自他手。在这里他选了更古怪的造型：一座独立的八边形截顶金字塔，立在什特凡尼科娃街和沃博塔尼采街的转角。这个项目和地铁B线以及附近安德尔站的修建绑在一起，属于一个更大的计划：把工业区斯米霍夫改造成现代城区，普拉格最初的构想甚至覆盖了整条什特凡尼科娃街。那个计划大部分没有实现。银行倒是建成了，只是很慢。它开业时是商业银行的一家分行，一直营业到2022年，之后银行把大楼卖掉了。
 
 🎁 彩蛋：这栋楼从图纸到开业花了大约十五年。它是为社会主义的国家银行订制的，完工时却交给了资本主义的商业银行，算得上一个时间胶囊：在一种政治制度下封存，在另一种完全不同的制度下开启。`,
       de: `Dieses braune, mit Fliesen verkleidete Betonkuriosum in der Štefánikova-Straße in Smíchov sieht aus wie eine Pyramide, der jemand die Spitze abgeschnitten hat. Entworfen wurde es Ende der 1970er-Jahre für die Tschechoslowakische Staatsbank, und als es 1992 fertig war, stand der Staat, für den es gebaut worden war, kurz davor, nicht mehr zu existieren.
@@ -12554,7 +12554,7 @@ The street lies along the same curving line as Národní, Na Příkopě and 28. 
 Ulice leží na stejné zakřivené linii jako Národní, Na Příkopě a 28. října, kudy ve středověku vedly hradby a příkop Starého Města. Po založení Nového Města roku 1348 staré hradby ztratily smysl a tenhle úsek se změnil v zanedbaný příkop. Městská prohlídka roku 1617 ho popsala jako bahnitou strouhu plnou smetí a nánosů vedoucí od Prašné brány k řece. Pořádnou ulicí se stal až v 19. století, po zbourání Alžbětiných lázní a stavbě řetězového mostu císaře Františka Josefa přes Vltavu v letech 1865 až 1868, díky čemuž měla ulice konečně kam vést. Dnešní jméno dostala po roce 1918 na počest „revoluce“, tedy vzniku samostatného Československa.
 
 🎁 Bonus: Když přejdete Revoluční, přejdete z jednoho středověkého města do druhého: na jedné straně Staré Město, na druhé Nové. Většina lidí tuhle devět set let starou hranici překročí několikrát denně a nevšimne si ničeho kromě dopravy.`,
-      zh: `革命大街是一条宽阔繁忙的街道，从共和国广场一直通到伏尔塔瓦河和斯特凡尼克桥。它沿着从前分隔老城和新城的旧城防线延伸，至今大致仍是两者的分界。
+      zh: `革命大街是一条宽阔繁忙的街道，从共和国广场一直通到伏尔塔瓦河和什特凡尼克桥。它沿着从前分隔老城和新城的旧城防线延伸，至今大致仍是两者的分界。
 
 这条街和民族大街、纳普日科佩街、10月28日街位于同一条弧线上，中世纪时老城的城墙和护城河就从这里经过。1348年新城建立后，老城墙失去了用处，这一段变成了一条无人打理的沟渠。1617年的一份市政巡查报告形容它是一条从火药门通到河边、满是垃圾和淤泥的烂泥沟。直到19世纪，伊丽莎白浴场被拆除，弗朗茨·约瑟夫皇帝的链桥在1865年至1868年间跨过伏尔塔瓦河建成，这条街才有了值得通往的去处，成了一条像样的街道。它现在的名字是1918年后起的，纪念捷克斯洛伐克独立这场“革命”。
 
@@ -12622,7 +12622,7 @@ It went up between 1934 and 1936 on the site of five older houses, for the Merku
 Vyrostl v letech 1934 až 1936 na místě pěti starších domů pro pojišťovnu Merkur z doby první republiky, která mu dala jméno. Postavit ho šlo až poté, co bylo na počátku 30. let regulováno vltavské nábřeží, což otevřelo nové pozemky na říčním konci ulice. Fragner, jeden z nejlepších českých architektů meziválečné doby, mu dal čisté, lehké průčelí a stavba je pěknou ukázkou funkcionalistických domů, které tehdy měnily tvář Prahy.
 
 🎁 Bonus: Fragnerův plán počítal se zrcadlovou budovou na druhé straně Revoluční, aby obě tvořily jakousi bránu k mostu a k řece. Druhá polovina nikdy nevznikla a Merkur tu stojí sám už skoro sto let a pořád čeká na svou chybějící druhou půlku.`,
-      zh: `墨丘利大楼是革命大街尽头、施特凡尼克桥老城一端的一栋功能主义办公楼。它本该有个双胞胎：建筑师雅罗斯拉夫·弗拉格纳设计了两栋一模一样的楼，要对称地框住这条街，结果只建成了一栋。
+      zh: `墨丘利大楼是革命大街尽头、什特凡尼克桥老城一端的一栋功能主义办公楼。它本该有个双胞胎：建筑师雅罗斯拉夫·弗拉格纳设计了两栋一模一样的楼，要对称地框住这条街，结果只建成了一栋。
 
 它建于1934年至1936年，原址上有五栋旧房子，业主是第一共和国时期的墨丘利保险公司，大楼也因此得名。直到30年代初这一段伏尔塔瓦河岸被整治，街道靠河的一头腾出了新地块，它才得以建成。弗拉格纳是两次大战之间最优秀的捷克建筑师之一，他给大楼设计了干净轻盈的立面，它是那些年改变布拉格面貌的功能主义建筑的一个漂亮范例。
 
@@ -12637,7 +12637,7 @@ Es entstand zwischen 1934 und 1936 an der Stelle von fünf älteren Häusern fü
   {
     name: 'Štefánik Bridge',
     slug: 'stefanikuv-most',
-    localizedNames: { cz: 'Štefánikův most', zh: '斯特凡尼克桥', de: "Štefánik-Brücke" },
+    localizedNames: { cz: 'Štefánikův most', zh: '什特凡尼克桥', de: "Štefánik-Brücke" },
     labels: ['bridge'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -12656,11 +12656,11 @@ The first bridge here was an elegant chain suspension bridge designed by two you
 Prvním mostem tu byl elegantní řetězový most navržený dvěma mladými inženýry z Londýna, otevřený 13. května 1868 za přítomnosti císaře Františka Josefa I. a pojmenovaný po něm. Jak auta a tramvaje těžkly, starý most přestával stačit a po druhé světové válce byl rozebrán. Jeho nástupce, železobetonový most o třech polích, po kterém chodíte dnes, navrhli Vlastislav Hofman a Otakar Širc a pro silniční i tramvajový provoz se otevřel roku 1951.
 
 🎁 Bonus: Roku 1919 byl most přejmenován po Milanu Rastislavu Štefánikovi, slovenském astronomovi, letci a spoluzakladateli Československa. Nacističtí okupanti ho přejmenovali po skladateli Leoši Janáčkovi a po válce na krátko dostal Štefánikovo jméno zpátky. Komunisté ho pak pojmenovali po komunistickém politikovi Janu Švermovi a Štefánik se vrátil až roku 1997. Most, který chtěl jen převádět lidi přes řeku, posloužil celé století k politickým prohlášením.`,
-      zh: `斯特凡尼克桥横跨伏尔塔瓦河，连接老城河岸和莱特纳高地。它改名的频率几乎赶上了这个国家更换政权的频率，那一串名字读起来就是一部20世纪捷克斯洛伐克简史。
+      zh: `什特凡尼克桥横跨伏尔塔瓦河，连接老城河岸和莱特纳高地。它改名的频率几乎赶上了这个国家更换政权的频率，那一串名字读起来就是一部20世纪捷克斯洛伐克简史。
 
 这里的第一座桥是一座优雅的铁链悬索桥，由两位来自伦敦的年轻工程师设计，1868年5月13日在弗朗茨·约瑟夫一世皇帝的出席下通车，并以他命名。汽车和电车越来越重，老桥渐渐吃不消，二战后被拆除。取而代之的是你今天走过的这座三跨钢筋混凝土桥，由弗拉斯蒂斯拉夫·霍夫曼和奥塔卡尔·希尔茨设计，1951年对汽车和电车开放。
 
-🎁 彩蛋：1919年，大桥改以斯洛伐克天文学家、飞行员、捷克斯洛伐克共同缔造者米兰·拉斯蒂斯拉夫·斯特凡尼克命名。纳粹占领者把它改成了作曲家莱奥什·雅纳切克的名字，战后它又短暂地用回了斯特凡尼克。共产党政府随后以共产党政治家扬·什韦尔马给它命名，直到1997年斯特凡尼克的名字才又回来。一座只想把人送过河的桥，一百年来却一直被拿来表态。`,
+🎁 彩蛋：1919年，大桥改以斯洛伐克天文学家、飞行员、捷克斯洛伐克共同缔造者米兰·拉斯季斯拉夫·什特凡尼克命名。纳粹占领者把它改成了作曲家莱奥什·雅纳切克的名字，战后它又短暂地用回了什特凡尼克。共产党政府随后以共产党政治家扬·什韦尔马给它命名，直到1997年什特凡尼克的名字才又回来。一座只想把人送过河的桥，一百年来却一直被拿来表态。`,
       de: `Die Štefánik-Brücke überquert die Moldau zwischen dem Altstädter Ufer und Letná. Sie hat ihren Namen fast so oft gewechselt wie das Land sein Regime, und die Namen lesen sich wie eine kurze Geschichte der Tschechoslowakei im 20. Jahrhundert.
 
 Die erste Brücke an dieser Stelle war eine elegante Kettenbrücke, entworfen von zwei jungen Ingenieuren aus London, die am 13. Mai 1868 im Beisein von Kaiser Franz Joseph I. eröffnet und nach ihm benannt wurde. Als Autos und Straßenbahnen schwerer wurden, war die alte Brücke ihnen nicht mehr gewachsen, und nach dem Zweiten Weltkrieg wurde sie abgetragen. Ihre Nachfolgerin, die dreibogige Stahlbetonbrücke, über die man heute geht, entworfen von Vlastislav Hofman und Otakar Širc, wurde 1951 für Straßen- und Straßenbahnverkehr freigegeben.
@@ -18035,7 +18035,7 @@ V květnu 1952 měl místní učitel Zdeněk Corn veřejnou přednášku o vesm�
 🎁 Bonus: Téměř sedmdesát let poté, co ji skupina amatérů postavila z cizích přebytečných panelů, otevírá hvězdárna za jasných večerů své kopule každému, kdo se chce podívat na Měsíc a planety.`,
       zh: `达布利采天文台是布拉格北部拉德维山上的一座小型公众天文台，几乎完全是志愿者亲手建起来的。它的故事始于一场人满为患的讲座，外加无数个不拿报酬的周末。
 
-1952年5月，当地教师兹德涅克·科恩做了一场关于宇宙的公开讲座，来的人多到当年秋天就成立了一个业余天文小组。组员们没有坐等别人给他们建天文台，而是在1954年至1956年间自己在拉德维山上建了一座，用的是捷克斯洛伐克最早一批预制板住宅楼剩下的板材，每块象征性地花一克朗买来。天文台在1956年11月3日开放，有一座圆顶、一间讲堂、一个图书室和一间暗房。后来又添了两座圆顶，一座用的是一家私人天文台的设备，一座是从科林搬来的。达布利采并入布拉格后，天文台与彼得任山上的斯特凡尼克天文台、斯特罗莫夫卡的天象馆一起，成了全市公众天文台网络的一员，还专门做了改造，让坐轮椅的人也能用望远镜观星。
+1952年5月，当地教师兹德涅克·科恩做了一场关于宇宙的公开讲座，来的人多到当年秋天就成立了一个业余天文小组。组员们没有坐等别人给他们建天文台，而是在1954年至1956年间自己在拉德维山上建了一座，用的是捷克斯洛伐克最早一批预制板住宅楼剩下的板材，每块象征性地花一克朗买来。天文台在1956年11月3日开放，有一座圆顶、一间讲堂、一个图书室和一间暗房。后来又添了两座圆顶，一座用的是一家私人天文台的设备，一座是从科林搬来的。达布利采并入布拉格后，天文台与彼得任山上的什特凡尼克天文台、斯特罗莫夫卡的天象馆一起，成了全市公众天文台网络的一员，还专门做了改造，让坐轮椅的人也能用望远镜观星。
 
 🎁 彩蛋：一群业余爱好者用别人剩下的楼板建起这座天文台，将近七十年后，每逢晴朗的夜晚，它仍会打开圆顶，欢迎任何想看看月亮和行星的人。`,
       de: `Die Sternwarte Ďáblice ist eine kleine Volkssternwarte auf dem Hügel Ládví im Norden Prags, und sie wurde fast vollständig von Freiwilligen gebaut. Ihre Geschichte beginnt mit einem einzigen gut besuchten Vortrag und sehr vielen unbezahlten Wochenenden.
@@ -49642,6 +49642,94 @@ Schon in der ersten Hälfte des 13. Jahrhunderts stand auf diesem Felsen eine Bu
 Ein leeres Schloss mit einem Saal unter Glas war genau das, was Alfons Mucha brauchte. Er mietete es, um das „Slawische Epos“ zu malen, dessen größte Bilder acht Meter breit sind, und lebte hier mit seiner Familie bis 1928. Die Leute aus der Gegend steckte er in Kostüme, stellte sie in Gruppen auf, fotografierte sie und malte sie dann als alte Slawen. Im Zweiten Weltkrieg zog die SS ein. Danach kam die tschechoslowakische Armee, die von hier aus nach Flugzeugen der NATO horchte, und jahrzehntelang durfte kein Fremder in die Nähe. Erst 2005 öffneten sich die Tore für Besucher. Heute gibt es ein Hotel, eine Schenke und am Hang wieder Reben.
 
 🎁 Bonus: Der Brunnen ist 163 Meter tief und von Hand in sehr harten Fels gehauen. Soldaten hatten so viel Müll hineingeworfen, dass das Ausräumen anderthalb Jahre dauerte, und auch Teile eines Motorrads kamen ans Licht. Der Sage nach ließ man einmal eine Ente in den Brunnen hinab, und ein paar Tage später schwamm sie auf einem Teich, einen Kilometer entfernt.`,
+    },
+  },
+  {
+    name: '28th Regiment Street',
+    slug: 'ulice-28-pluku',
+    localizedNames: { cz: 'Ulice 28. pluku', zh: '第28团街', de: 'Straße des 28. Regiments' },
+    labels: ['street', 'world-wars'],
+    district: 'Praha 10',
+    quarter: 'Vršovice',
+    coordinates: { lat: 50.07081073251486, lng: 14.461700094707254 },
+    rarity: 'rare',
+    xpReward: 20,
+    description: {
+      en: `Apartment houses, parked cars, ordinary life: nothing about this street in Vršovice looks military. Yet its name is a number, and the number belongs to a regiment. An emperor once abolished that regiment in disgrace. The regiment got a street in Prague. The generals who accused it did not.
+
+The 28th Infantry Regiment was Prague's own, founded in 1698, and its soldiers were known as the Children of Prague. In April 1915 most of them were cut off by the Russians in a valley in the Carpathians and taken prisoner. The generals reported that they had given up without firing a shot, and Emperor Franz Joseph had the regiment disbanded and its flag sent to a museum in Vienna. Military courts later found that it had done its duty, but the army kept that quiet.
+
+After 1918 the same rumour was told the other way round. In the new Czechoslovakia the men were praised for having gone over to the enemy, and a picture of it even found its way into a schoolbook. Historians who read the files found neither traitors nor rebels, only men left in a hopeless place. When the soldiers came home on 4 November 1918, a film camera was waiting at the station. From then until 1939 a new 28th Regiment had its quarters in the barracks on this street, which are now a court complex.
+
+🎁 Bonus: In 1831 the regiment took on a young clerk named Josef Kajetán Tyl, who would much rather have been in the theatre. Three years later, still in its service, he wrote the words of a song called “Where Is My Home”. It is now the Czech national anthem.`,
+
+      cz: `Činžovní domy, zaparkovaná auta, obyčejný život: na téhle vršovické ulici není vojenského vůbec nic. Přesto se jmenuje po čísle a to číslo patří pluku. Císař ho kdysi s hanbou zrušil. Pluk má v Praze ulici. Generálové, kteří ho obvinili, ji nemají.
+
+Pěší pluk č. 28, založený roku 1698, byl domácím plukem Prahy a jeho vojákům se říkalo Pražské děti. V dubnu 1915 většinu z nich odřízli Rusové v karpatském údolí a zajali je. Generálové hlásili, že se vzdali bez jediného výstřelu, a císař František Josef dal pluk rozpustit a jeho prapor poslat do vídeňského muzea. Vojenské soudy později zjistily, že splnil svou povinnost, armáda si to ale nechala pro sebe.
+
+Po roce 1918 se tatáž pověst začala vyprávět obráceně. V novém Československu vojáky chválili za to, že přeběhli k nepříteli, a obrázek přeběhnutí se dostal i do školní učebnice. Historici, kteří prošli spisy, nenašli ani zrádce, ani vzbouřence, jen muže ponechané v bezvýchodném místě. Když se vojáci 4. listopadu 1918 vraceli domů, čekala na nádraží filmová kamera. Od té doby až do roku 1939 sídlil nový 28. pluk v kasárnách v této ulici, kde jsou dnes soudy.
+
+🎁 Bonus: Roku 1831 přijal pluk mladého písaře jménem Josef Kajetán Tyl, který by byl mnohem radši u divadla. O tři roky později, ještě v jeho službách, napsal slova k písni „Kde domov můj“. Dnes je to česká hymna.`,
+
+      zh: `几排公寓楼，几辆停着的车，弗尔绍维采的这条街上，看不出半点军队的影子。可它的名字是个番号，属于一个步兵团。这个团曾经被皇帝下令解散，背着一身骂名。如今，它在布拉格有了一条街，当年指控它的将军们，一条也没有。
+
+第28步兵团成立于1698年，是布拉格自己的子弟兵，人称“布拉格的孩子们”。1915年4月，他们在喀尔巴阡山的一个山谷里被俄军切断退路，大部分人当了俘虏。将军们上报说，他们一枪没放就投降了。皇帝弗朗茨·约瑟夫下令解散这个团，把团旗送进维也纳的博物馆。后来军事法庭查明，这个团尽到了职责，军队却没有声张。
+
+1918年以后，同一个谣言被反过来讲了一遍。在新成立的捷克斯洛伐克，人们夸奖他们投奔了敌人，这一幕的插图还进了课本。查过档案的历史学家发现，他们既不是叛徒，也不是义士，只是一群被丢在绝境里的人。1918年11月4日，士兵们回到布拉格，火车站上已经有摄影机在等着拍他们。从那时起到1939年，新的第28团就驻扎在这条街上的营房里，如今那里是法院。
+
+🎁 彩蛋：1831年，这个团来了个年轻的文书，名叫约瑟夫·卡耶坦·蒂尔，他一心只想着演戏。三年后，他还在团里当差，写下了一首歌的歌词：《何处是我家》。这首歌，就是今天的捷克国歌。`,
+
+      de: `Mietshäuser, parkende Autos, gewöhnliches Leben: Nichts an dieser Straße in Vršovice sieht nach Militär aus. Und doch heißt sie nach einer Nummer, und die Nummer gehört einem Regiment. Ein Kaiser löste es einst mit Schimpf und Schande auf. Das Regiment hat in Prag eine Straße. Die Generäle, die es beschuldigten, haben keine.
+
+Das 1698 gegründete Infanterieregiment Nr. 28 war das Prager Hausregiment, und seine Soldaten nannte man die Prager Kinder. Im April 1915 wurden die meisten von ihnen in einem Karpatental von den Russen abgeschnitten und gefangen genommen. Die Generäle meldeten, sie hätten sich ergeben, ohne einen Schuss abzugeben, und Kaiser Franz Joseph ließ das Regiment auflösen und seine Fahne in ein Wiener Museum bringen. Militärgerichte stellten später fest, dass es seine Pflicht getan hatte, doch die Armee behielt das für sich.
+
+Nach 1918 wurde dasselbe Gerücht andersherum erzählt. In der neuen Tschechoslowakei lobte man die Männer dafür, dass sie zum Feind übergelaufen seien, und ein Bild davon kam sogar in ein Schulbuch. Historiker, die die Akten lasen, fanden weder Verräter noch Rebellen, nur Männer, die man an einem aussichtslosen Ort gelassen hatte. Als die Soldaten am 4. November 1918 heimkehrten, wartete am Bahnhof eine Filmkamera. Von da an bis 1939 lag ein neues 28. Regiment in der Kaserne an dieser Straße, in der heute Gerichte untergebracht sind.
+
+🎁 Bonus: 1831 nahm das Regiment einen jungen Schreiber namens Josef Kajetán Tyl auf, der viel lieber beim Theater gewesen wäre. Drei Jahre später, noch immer in seinem Dienst, schrieb er den Text zu einem Lied mit dem Titel „Kde domov můj“ (Wo ist mein Heim). Heute ist es die tschechische Nationalhymne.`,
+    },
+  },
+  {
+    slug: 'socha-edvarda-benese',
+    name: 'Edvard Beneš Statue',
+    localizedNames: { cz: 'Socha Edvarda Beneše', zh: '爱德华·贝奈斯雕像', de: 'Edvard-Beneš-Denkmal' },
+    labels: ['monument', 'sculpture', 'world-wars'],
+    coordinates: { lat: 50.08847749160734, lng: 14.391276367678019 },
+    district: 'Praha 1',
+    quarter: 'Hradčany',
+    rarity: 'rare',
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Edvard_Bene%C5%A1',
+    description: {
+      en: `Most people who leave the Foreign Ministry hand in their keys and go home. Edvard Beneš has come back in bronze. He stands outside Černín Palace, where he once went to work, and looks out over the square. Few people in Prague are still argued about as much as he is.
+
+Beneš was born in 1884, a farmer's son from the village of Kožlany, and taught at a commercial school in Prague. In 1915 he escaped abroad on foot with a forged passport and joined Professor Masaryk, and together with the airman Štefánik they won the great powers over to an independent Czechoslovakia. He was foreign minister for seventeen years, and from 1935 president. In 1938 Britain and France left his country to Hitler at Munich. Beneš resigned and led the government in exile from London during the war.
+
+He came home in 1945 as a victor, and that is where the argument begins. Some three million Germans were driven out of the country, and thousands of them did not survive. In February 1948 he gave way to the communists and signed their new government. He died that September. The sculptor Karel Dvořák had made this statue in 1947 for the Pantheon of the National Museum. This cast was unveiled only in May 2005, amid loud protests. In 2020 somebody sprayed the pedestal, and historians and journalists have asked for a plaque that tells the other side too.
+
+🎁 Bonus: Before he took on the great powers, Beneš took on other football teams: as a student he played for Slavia Prague. One of his teammates later became an army doctor in the border town of Aš, and in 1915 he showed him the way across.`,
+
+      cz: `Kdo odchází z ministerstva zahraničí, obvykle odevzdá klíče a jde domů. Edvard Beneš se vrátil v bronzu. Stojí před Černínským palácem, kam kdysi chodil do práce, a dívá se na náměstí. O málokom se v Praze dodnes tolik přou.
+
+Beneš se narodil roku 1884 jako syn rolníka z Kožlan a v Praze učil na obchodní akademii. V roce 1915 utekl pěšky s falešným pasem do ciziny za profesorem Masarykem a spolu s letcem Štefánikem získali velmoci pro samostatné Československo. Sedmnáct let byl ministrem zahraničí a od roku 1935 prezidentem. V roce 1938 nechaly Británie a Francie v Mnichově jeho zemi Hitlerovi. Beneš odstoupil a za války vedl z Londýna exilovou vládu.
+
+Roku 1945 se vrátil jako vítěz, a právě tady spor začíná. Ze země byly vyhnány asi tři miliony Němců a tisíce z nich to nepřežily. V únoru 1948 ustoupil komunistům a podepsal jejich novou vládu. V září téhož roku zemřel. Sochař Karel Dvořák vytvořil sochu v roce 1947 pro Pantheon Národního muzea. Tento odlitek byl odhalen až v květnu 2005 za hlasitých protestů. V roce 2020 někdo posprejoval podstavec a historici s novináři žádají tabulku, která by připomněla i druhou stránku.
+
+🎁 Bonus: Než se Beneš pustil do velmocí, pouštěl se do soupeřů na hřišti: jako student hrál fotbal za Slavii. Jeden z jeho spoluhráčů se později stal vojenským lékařem v pohraniční Aši a v roce 1915 mu ukázal cestu přes hranici.`,
+
+      zh: `别人离开外交部，交了钥匙就回家了，爱德华·贝奈斯却又回来了，而且是青铜的。他站在切尔宁宫门前，望着广场，身后就是他当年上班的地方。直到今天，布拉格也没有几个人像他这样，一提起来就有人要吵架。
+
+贝奈斯生于1884年，是科日拉尼一个农民的儿子，在布拉格一所商业学校教过书。1915年，他揣着假护照，步行逃到国外，投奔马萨里克教授。他们和飞行员什特凡尼克一起，说服大国支持捷克斯洛伐克独立。他当了十七年外交部长，1935年起又当总统。1938年，英国和法国在慕尼黑把他的国家让给了希特勒。贝奈斯辞了职，战争期间在伦敦领导流亡政府。
+
+1945年，他以胜利者的身份回国，争议也从这里开始。大约三百万德意志人被赶出这个国家，其中成千上万的人没能活下来。1948年2月，他向共产党让步，签字批准了他们的新政府，同年9月去世。1947年，雕塑家卡雷尔·德沃夏克为国家博物馆的先贤祠塑了这座像。广场上的这一座是后来翻铸的，到2005年5月才揭幕，当时抗议声很大。2020年，有人在底座上喷了字。还有一些历史学家和记者要求在旁边立一块牌子，把另一面也讲清楚。
+
+🎁 彩蛋：跟大国打交道以前，贝奈斯先在球场上跟对手打交道：学生时代，他在布拉格斯拉维亚队踢过球。有个队友后来当了军医，驻在边境小城阿什。1915年，就是这位队友带他走小路越过了边境。`,
+
+      de: `Wer das Außenministerium verlässt, gibt gewöhnlich die Schlüssel ab und geht nach Hause. Edvard Beneš ist in Bronze zurückgekommen. Er steht vor dem Palais Czernin, wo er einst zur Arbeit ging, und blickt auf den Platz. Über kaum jemanden wird in Prag bis heute so gestritten.
+
+Beneš wurde 1884 als Bauernsohn in Kožlany geboren und unterrichtete in Prag an einer Handelsschule. 1915 floh er zu Fuß und mit falschem Pass ins Ausland zu Professor Masaryk, und gemeinsam mit dem Flieger Štefánik gewannen sie die Großmächte für eine unabhängige Tschechoslowakei. Siebzehn Jahre lang war er Außenminister, ab 1935 Präsident. 1938 überließen Großbritannien und Frankreich sein Land in München Hitler. Beneš trat zurück und führte im Krieg von London aus die Exilregierung.
+
+1945 kehrte er als Sieger heim, und genau hier beginnt der Streit. Rund drei Millionen Deutsche wurden aus dem Land vertrieben, und Tausende überlebten es nicht. Im Februar 1948 gab er den Kommunisten nach und unterschrieb ihre neue Regierung. Im September desselben Jahres starb er. Der Bildhauer Karel Dvořák hatte die Statue 1947 für das Pantheon des Nationalmuseums geschaffen. Dieser Abguss wurde erst im Mai 2005 enthüllt, unter lautem Protest. 2020 besprühte jemand den Sockel, und Historiker und Journalisten fordern eine Tafel, die auch die andere Seite zeigt.
+
+🎁 Bonus: Bevor Beneš es mit den Großmächten aufnahm, nahm er es mit anderen Fußballmannschaften auf: Als Student spielte er für Slavia Prag. Einer seiner Mitspieler wurde später Militärarzt in der Grenzstadt Asch und zeigte ihm 1915 den Weg über die Grenze.`,
     },
   },
 ];

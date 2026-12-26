@@ -23242,7 +23242,7 @@ export const historyEvents = [
       en: "A papal sentence needs someone to carry it out, and the first volunteers were already in Bohemia.\n\nTheir story had begun a year earlier. On 28 November 1465, just days after [[link:from-bohemia-to-the-end-of-the-world-1465]]Lev's embassy[[/link]] rode out of Prague, sixteen leading Catholic lords met at Zelená Hora castle and formed a league against the king. While the knights abroad smiled politely for Bohemia at every court in Europe, at home the two sides were close to fighting.\n\nTheir leader was Zdeněk of Šternberk, supreme burgrave of Prague. In 1458 this Catholic lord had backed his kinsman George for the throne, led him to his coronation and been the first to pay him homage. Now he was his chief enemy.\n\nGeorge had treated the Catholic lords generously, but their quarrel was less with his faith than with his power. He built up the royal towns, promoted capable lesser nobles, and tried to win back crown lands that earlier kings had pawned to the great families, and Zdeněk felt himself pushed aside.\n\n[[b]]Religion was simply a ready-made banner: a rebellion against a heretic king could count on the pope's support.[[/b]] And it did.\n\nIn 1467 Paul II confirmed Zdeněk as supreme captain of all Bohemians who stood in obedience to the Holy Father. Catholic Plzeň joined the league too.\n\nThe war began with words. George had Zdeněk denounced before the diet, and his tailor, one Martinek, went about nailing letters accusing Zdeněk of treachery to the pillories. On 2 March 1467 Zdeněk replied from Zelená Hora with a long letter of defiance, which ended in a threat:\n\n[[quote:0]]\n\nSeven weeks later, on 22 April 1467, George declared war on the league.\n\nThis was exactly what the pope had hoped for, and crusaders from the neighbouring lands hurried in to pour oil on the fire. In May the Catholic burghers of Wrocław, Świdnica and Nysa in Silesia attacked Ząbkowice, a town belonging to George's own family. It held out for ten days and fell only when they hauled up an enormous cannon.\n\nIn July George's army arrived, took the town back and confiscated the cannon, whose stone balls weighed a hundred kilograms each. The crusaders had brought their biggest gun to the war, and George took it home.\n\nInside Bohemia it went the same way. One after another the lords' castles fell to the king, and by the end of the year George's men were besieging Zdeněk's own seat at Konopiště.\n\nThe sixth crusade was going no better than the first five. But the pope had not yet played his strongest card.",
       cz: "Papežský rozsudek potřebuje někoho, kdo ho vykoná, a první dobrovolníci už byli v Čechách.\n\nJejich příběh začal o rok dřív. 28. listopadu 1465, jen pár dní poté, co z Prahy vyjelo [[link:from-bohemia-to-the-end-of-the-world-1465]]Lvovo poselstvo[[/link]], se na hradě Zelená Hora sešlo šestnáct předních katolických pánů a uzavřeli jednotu proti králi. Zatímco se rytíři v cizině na každém evropském dvoře za Čechy zdvořile usmívali, doma se obě strany chystaly k boji.\n\nVedl je Zdeněk ze Šternberka, nejvyšší purkrabí pražský. Roku 1458 tento katolický pán podpořil na trůn svého příbuzného Jiřího, doprovodil ho ke korunovaci a jako první mu složil hold. Teď byl jeho úhlavním nepřítelem.\n\nJiří ke katolickým pánům přitom přistupoval velkoryse, jenže jim nevadila ani tak jeho víra jako jeho moc. Podporoval královská města, povyšoval schopné nižší šlechtice a snažil se získat zpět korunní statky, které dřívější králové zastavili velkým rodům, a Zdeněk se cítil odstrčený.\n\n[[b]]Víra byla jen hotový prapor: vzpoura proti kacířskému králi se mohla spolehnout na papežovu podporu.[[/b]] A spolehla se.\n\nRoku 1467 potvrdil Pavel II. Zdeňka za nejvyššího hejtmana všech Čechů stojících v poslušenství Svatého otce. K jednotě se přidala i katolická Plzeň.\n\nVálka začala slovy. Jiří dal Zdeňka pohanět na sněmu a jeho krejčí, jakýsi Martinek, přibíjel po pranýřích listy, které Zdeňka vinily ze zrady. 2. března 1467 odpověděl Zdeněk ze Zelené Hory dlouhým odpovědním listem, který skončil výhrůžkou:\n\n[[quote:0]]\n\nO sedm týdnů později, 22. dubna 1467, vyhlásil Jiří jednotě válku.\n\nPřesně tohle si papež přál, a křižáci ze sousedních zemí se přihnali přilít olej do ohně. V květnu napadli katoličtí měšťané slezské Vratislavi, Svídnice a Nisy Frankenštejn, město patřící Jiřího vlastnímu rodu. Vydrželo deset dní a padlo, až když přivlekli obrovské dělo.\n\nV červenci dorazilo Jiřího vojsko, město dobylo zpět a dělo, jehož kamenné koule vážily po sto kilogramech, zabavilo. Křižáci si do války přivezli své největší dělo a Jiří si ho odvezl domů.\n\nV Čechách to šlo stejně. Panské hrady padaly králi jeden za druhým a do konce roku už Jiřího lidé obléhali Zdeňkovo vlastní sídlo Konopiště.\n\nŠestá křížová výprava si nevedla o nic lépe než prvních pět. Papež ale ještě nevynesl svou nejsilnější kartu.",
       zh: "教皇的判决得有人去执行，而第一批志愿者，就在波希米亚国内。\n\n他们的故事得从一年前讲起。1465年11月28日，[[link:from-bohemia-to-the-end-of-the-world-1465]]列夫的使团[[/link]]刚离开布拉格没几天，十六位天主教大贵族就在泽列纳霍拉城堡聚会，结成了反对国王的同盟。骑士们在欧洲各国的宫廷里替捷克人赔笑脸，家里却已经快打起来了。\n\n领头的是布拉格最高城堡伯爵，什特恩贝克的兹德涅克。1458年，这位天主教贵族支持自己的亲戚伊日登上王位，亲自领着他去加冕，还是第一个向他宣誓效忠的人。如今，他成了伊日头号的敌人。\n\n按理说，伊日对天主教贵族够宽厚了，可他们真正不满的不是他的信仰，而是他的权力。伊日扶持王室城市，提拔有本事的小贵族，还想把前几任国王抵押给大贵族的王室领地一块块收回来，兹德涅克觉得自己被挤到了一边。\n\n[[b]]宗教不过是一面现成的旗子：举着它反对一个“异端”国王，就能拿到教皇撑腰。[[/b]]教皇果然撑了腰。\n\n1467年，保罗二世正式确认兹德涅克为全波希米亚“服从圣父者”的最高统帅。信天主教的比尔森也加入了同盟。\n\n仗是从笔仗开始的。伊日让人在议会上痛斥兹德涅克，他手下一个叫马丁内克的裁缝，还四处往示众柱上钉告示，指控兹德涅克叛国。1467年3月2日，兹德涅克在泽列纳霍拉写了一封长长的宣战书回敬国王，结尾是一句威胁：\n\n[[quote:0]]\n\n七个星期后，1467年4月22日，伊日向同盟宣战。\n\n这正是教皇想看到的结果，邻国的十字军闻讯前来火上浇油。5月，西里西亚的天主教城市弗罗茨瓦夫、希维德尼察和尼萨的市民，围攻了伊日家族自己的城镇赞布科维采。小城守了十天，直到他们拖来一门巨炮才攻下来。\n\n7月，伊日的军队赶到，夺回了城，还顺手没收了那门巨炮，它的石弹每颗重达一百公斤。十字军把最大的炮带到了战场上，伊日把它带回了家。\n\n在波希米亚国内，情形也差不多。贵族们的城堡一座接一座落到国王手里，到年底，伊日的军队已经围住了兹德涅克自己的老窝科诺皮什切。\n\n第六次十字军，打得并不比前五次好。不过，教皇手里最大的那张牌，还没打出来。",
-      de: "Ein päpstliches Urteil braucht jemanden, der es vollstreckt, und die ersten Freiwilligen waren bereits in Böhmen.\n\nIhre Geschichte hatte ein Jahr zuvor begonnen. Am 28. November 1465, nur wenige Tage nachdem [[link:from-bohemia-to-the-end-of-the-world-1465]]Levs Gesandtschaft[[/link]] aus Prag hinausgeritten war, trafen sich sechzehn führende katholische Herren auf der Burg Zelená Hora und gründeten einen Bund gegen den König. Während die Ritter im Ausland an jedem Hof Europas für Böhmen höflich lächelten, standen die beiden Seiten zu Hause kurz vor dem Kampf.\n\nIhr Anführer war Zdeněk von Šternberk, Oberster Burggraf von Prag. 1458 hatte dieser katholische Herr seinen Verwandten Georg für den Thron unterstützt, ihn zur Krönung geführt und ihm als Erster gehuldigt. Jetzt war er sein Hauptfeind.\n\nGeorg hatte die katholischen Herren großzügig behandelt, aber ihr Streit galt weniger seinem Glauben als seiner Macht. Er stärkte die königlichen Städte, beförderte fähige Leute aus dem niederen Adel und versuchte, Kronland zurückzugewinnen, das frühere Könige an die großen Familien verpfändet hatten, und Zdeněk fühlte sich beiseitegeschoben.\n\n[[b]]Die Religion war einfach ein fertiges Banner: Eine Rebellion gegen einen Ketzerkönig konnte auf die Unterstützung des Papstes zählen.[[/b]] Und das tat sie.\n\n1467 bestätigte Paul II. Zdeněk als obersten Hauptmann aller Böhmen, die im Gehorsam gegenüber dem Heiligen Vater standen. Auch das katholische Plzeň trat dem Bund bei.\n\nDer Krieg begann mit Worten. Georg ließ Zdeněk vor dem Landtag anprangern, und sein Schneider, ein gewisser Martínek, zog umher und nagelte Briefe, die Zdeněk des Verrats beschuldigten, an die Pranger. Am 2. März 1467 antwortete Zdeněk von Zelená Hora aus mit einem langen Fehdebrief, der mit einer Drohung endete:\n\n[[quote:0]]\n\nSieben Wochen später, am 22. April 1467, erklärte Georg dem Bund den Krieg.\n\nGenau darauf hatte der Papst gehofft, und Kreuzfahrer aus den Nachbarländern eilten herbei, um Öl ins Feuer zu gießen. Im Mai griffen die katholischen Bürger von Breslau, Schweidnitz und Neisse in Schlesien Frankenstein an, eine Stadt, die Georgs eigener Familie gehörte. Sie hielt zehn Tage stand und fiel erst, als sie eine gewaltige Kanone heranschleppten.\n\nIm Juli kam Georgs Heer, nahm die Stadt zurück und beschlagnahmte die Kanone, deren Steinkugeln je hundert Kilogramm wogen. Die Kreuzfahrer hatten ihr größtes Geschütz in den Krieg mitgebracht, und Georg nahm es mit nach Hause.\n\nIn Böhmen selbst lief es genauso. Eine Burg der Herren nach der anderen fiel an den König, und am Jahresende belagerten Georgs Männer Zdeněks eigenen Sitz Konopiště.\n\nDer sechste Kreuzzug lief nicht besser als die ersten fünf. Aber der Papst hatte seine stärkste Karte noch nicht ausgespielt.",
+      de: "Ein päpstliches Urteil braucht jemanden, der es vollstreckt, und die ersten Freiwilligen waren bereits in Böhmen.\n\nIhre Geschichte hatte ein Jahr zuvor begonnen. Am 28. November 1465, nur wenige Tage nachdem [[link:from-bohemia-to-the-end-of-the-world-1465]]Levs Gesandtschaft[[/link]] aus Prag hinausgeritten war, trafen sich sechzehn führende katholische Herren auf der Burg Zelená Hora und gründeten einen Bund gegen den König. Während die Ritter im Ausland an jedem Hof Europas für Böhmen höflich lächelten, standen die beiden Seiten zu Hause kurz vor dem Kampf.\n\nIhr Anführer war Zdeněk von Šternberk, Oberster Burggraf von Prag. 1458 hatte dieser katholische Herr seinen Verwandten Georg für den Thron unterstützt, ihn zur Krönung geführt und ihm als Erster gehuldigt. Jetzt war er sein Hauptfeind.\n\nGeorg hatte die katholischen Herren großzügig behandelt, aber ihr Streit galt weniger seinem Glauben als seiner Macht. Er stärkte die königlichen Städte, beförderte fähige Leute aus dem niederen Adel und versuchte, Kronland zurückzugewinnen, das frühere Könige an die großen Familien verpfändet hatten, und Zdeněk fühlte sich beiseitegeschoben.\n\n[[b]]Die Religion war einfach ein fertiges Banner: Eine Rebellion gegen einen Ketzerkönig konnte auf die Unterstützung des Papstes zählen.[[/b]] Und das tat sie.\n\n1467 bestätigte Paul II. Zdeněk als obersten Hauptmann aller Böhmen, die im Gehorsam gegenüber dem Heiligen Vater standen. Auch das katholische Plzeň trat dem Bund bei.\n\nDer Krieg begann mit Worten. Georg ließ Zdeněk vor dem Landtag anprangern, und sein Schneider, ein gewisser Martínek, zog umher und nagelte Briefe, die Zdeněk des Verrats beschuldigten, an die Pranger. Am 2. März 1467 antwortete Zdeněk von Zelená Hora aus mit einem langen Fehdebrief, der mit einer Drohung endete:\n\n[[quote:0]]\n\nSieben Wochen später, am 22. April 1467, erklärte Georg dem Bund den Krieg.\n\nGenau darauf hatte der Papst gehofft, und Kreuzfahrer aus den Nachbarländern eilten herbei, um Öl ins Feuer zu gießen. Im Mai griffen die katholischen Bürger von Breslau, Schweidnitz und Neisse in Schlesien Frankenstein an, eine Stadt, die Georgs eigener Familie gehörte. Sie hielt zehn Tage stand und fiel erst, als sie eine gewaltige Kanone heranschleppten.\n\nIm Juli kam Georgs Heer, nahm die Stadt zurück und beschlagnahmte die Kanone, deren Steinkugeln je hundert Kilogramm wogen. Die Kreuzfahrer hatten ihr größtes Geschütz in den Krieg mitgebracht, und Georg nahm es mit nach Hause.\n\nIn Böhmen selbst lief es genauso. Eine Burg der Herren nach der anderen fiel an den König, und am Jahresende belagerten Georgs Männer Zdeněks eigenen Sitz Konopischt.\n\nDer sechste Kreuzzug lief nicht besser als die ersten fünf. Aber der Papst hatte seine stärkste Karte noch nicht ausgespielt.",
     },
     relatedLandmarks: [
       {
@@ -42742,7 +42742,7 @@ export const historyEvents = [
       "en": "Joseph had never bothered to be crowned in Bohemia. The crown of St Wenceslas lay in the treasury in Vienna, where it had gone back after [[link:crowned-at-last-1743]]his mother's coronation[[/link]].\n\nHis brother Leopold was more careful. He had already been crowned in Frankfurt and in Pressburg, and he knew that a coronation is cheaper than a reform. The Bohemian nobles asked for their crown, and he gave it back. On 9 August 1791 it came home in a coach with six horses, and eleven more coaches behind it. [[b]]It was locked away, and the keys were shared out among seven people. That is still how it is done.[[/b]]\n\nPrague made ready. A Polish nobleman is said to have paid fifty ducats a day for his lodgings. By the city walls there was a Persian fair, a mechanical Swiss who played chess and, so they say, a hundred horses dressed up as camels. At Konopiště they kept donkeys, because the empress drank only donkey's milk. On the evening the court arrived, the city was lit so brightly that people in the border mountains thought it was on fire.\n\nIn the Klementinum a hundred and fifty makers showed their glass, lace and buttons, at one of the first industrial exhibitions in Europe. The learned gentlemen of Prague set fire to a diamond for the emperor, and let him look at parasitic worms under a microscope.\n\nHe was crowned on 6 September. The nobles had ordered an opera for the evening. Salieri had no time, so it went to Mozart, who had less than two months. La clemenza di Tito is about an emperor who forgives everyone. The audience was there by five, the court came after half past seven. The next day the empress wrote to her daughter:\n\n[[quote:0]]\n\nThe remark she is famous for, \"German swinishness\", was first printed eighty years later.\n\nAfter that the theatre stayed half empty. But [[link:my-praguers-understand-me-1787]]his Praguers[[/link]] came round. Mozart, back in Vienna, had the news by letter:\n\n[[quote:1]]\n\nThe new opera was The Magic Flute. [[b]]He had nine weeks left to live.[[/b]]\n\nOn 12 September it was the empress's turn. By custom the abbess of St George's helped to crown a queen, but Joseph had closed St George's. The right passed to the abbess of the Noble Ladies at the Castle, who was twenty-one and new in the post. The empress knew her well. It was her own daughter.\n\nOn 25 September Leopold visited the learned society in the Karolinum. The last to speak was Josef Dobrovský, [[link:class-dismissed-1773]]the Jesuit who never got to India[[/link]]. In polite German he explained to the emperor that most of his subjects were Slavs, and that they were loyal. What he wanted in return he did not say aloud. It stood only in the printed version:\n\n[[quote:2]]\n\nLeopold gave the society six thousand gulden, and a month later the university was promised a chair of Czech.\n\nIn March 1793 the first professor, František Martin Pelcl, gave his opening lecture, on the usefulness and importance of the Czech language. [[b]]He gave it in German.[[/b]]",
       "cz": "Josef se českým králem korunovat nedal. Svatováclavská koruna ležela ve vídeňské klenotnici, kam se vrátila po [[link:crowned-at-last-1743]]korunovaci jeho matky[[/link]].\n\nBratr Leopold byl opatrnější. Měl už za sebou korunovaci ve Frankfurtu a v Prešpurku a věděl, že korunovace vyjde levněji než reforma. Čeští stavové si řekli o korunu a on ji vrátil. 9. srpna 1791 přijela domů v kočáře se šestispřežím a za ní jedenáct dalších kočárů. [[b]]Zamkli ji a klíče rozdělili mezi sedm lidí. Dělá se to tak dodnes.[[/b]]\n\nPraha se chystala. Jeden polský šlechtic prý platil za byt padesát dukátů denně. U hradeb byl perský trh, mechanický Švýcar, který hrál šachy, a prý také sto koní přestrojených za velbloudy. Na Konopišti chovali oslice, protože císařovna pila jen oslí mléko. Večer, kdy dvůr přijel, svítila Praha tak jasně, že si lidé v pohraničních horách mysleli, že hoří.\n\nV Klementinu ukazovalo sto padesát výrobců sklo, krajky a knoflíky na jedné z prvních průmyslových výstav v Evropě. Pražští učenci zapálili císaři diamant a dali mu pod mikroskopem prohlédnout cizopasné červy.\n\nKorunován byl 6. září. Na večer objednali stavové operu. Salieri neměl čas, a tak ji dostal Mozart, a na ni necelé dva měsíce. La clemenza di Tito je o císaři, který všem odpustí. Obecenstvo tu bylo v pět, dvůr přijel po půl osmé. Druhý den napsala císařovna dceři:\n\n[[quote:0]]\n\nVýrok, kterým se proslavila, totiž „německé svinstvo“, se poprvé objevil v tisku až o osmdesát let později.\n\nPak zůstávalo divadlo poloprázdné. Jenže [[link:my-praguers-understand-me-1787]]jeho Pražané[[/link]] si dali říct. Mozart se to dozvěděl ve Vídni z dopisu:\n\n[[quote:1]]\n\nTa nová opera byla Kouzelná flétna. [[b]]Zbývalo mu devět týdnů života.[[/b]]\n\n12. září přišla na řadu císařovna. Královnu podle zvyku pomáhala korunovat abatyše od svatého Jiří, jenže klášter svatého Jiří Josef zrušil. Právo přešlo na abatyši ústavu šlechtičen na Hradě. Bylo jí jednadvacet a v úřadě byla nová. Císařovna ji dobře znala. Byla to její dcera.\n\n25. září navštívil Leopold učenou společnost v Karolinu. Jako poslední mluvil Josef Dobrovský, [[link:class-dismissed-1773]]jezuita, který se nikdy nedostal do Indie[[/link]]. Zdvořilou němčinou císaři vysvětlil, že většina jeho poddaných jsou Slované a že jsou mu věrní. Co by za to chtěl, nahlas neřekl. Stálo to až v tištěné verzi:\n\n[[quote:2]]\n\nLeopold daroval společnosti šest tisíc zlatých a za měsíc dostala univerzita slib, že bude mít stolici češtiny.\n\nV březnu 1793 měl první profesor František Martin Pelcl nástupní přednášku o užitečnosti a důležitosti českého jazyka. [[b]]Přednesl ji německy.[[/b]]",
       "zh": "约瑟夫一直懒得来波希米亚加冕。圣瓦茨拉夫王冠自从[[link:crowned-at-last-1743]]他母亲加冕[[/link]]以后，就又回到维也纳，躺在宝库里。\n\n弟弟利奥波德比他谨慎。他已经在法兰克福和普雷斯堡各加冕过一次，知道加冕比改革便宜。波希米亚贵族来要王冠，他就还了。1791年8月9日，王冠坐着六匹马拉的车回了家，后面还跟着十一辆马车。[[b]]它被锁了起来，钥匙分给七个人保管。这个规矩一直用到今天。[[/b]]\n\n布拉格忙着准备。据说有个波兰贵族租房子，一天付五十枚金币。城墙边有波斯集市，有会下棋的机械瑞士人，据说还有一百匹扮成骆驼的马。科诺皮什捷养起了母驴，因为皇后只喝驴奶。宫廷进城那晚，全城灯火通明，边境山里的人还以为布拉格着火了。\n\n克莱门蒂努姆里，一百五十家作坊摆出玻璃、花边和纽扣，这是欧洲最早的工业展览之一。布拉格的学者们当着皇帝的面点燃了一颗钻石，又请他用显微镜看寄生虫。\n\n9月6日，他加冕了。当晚，贵族们订了一部歌剧。萨列里没空，活儿就给了莫扎特，留给他的时间不到两个月。《狄托的仁慈》讲的是一位谁都原谅的皇帝。观众五点就到了，宫廷七点半以后才来。第二天，皇后写信给女儿：\n\n[[quote:0]]\n\n她最出名的那句“德国人的猪圈货”，倒是八十年后才有人印出来的。\n\n后来几场，剧院空了一大半。可[[link:my-praguers-understand-me-1787]]他的布拉格人[[/link]]慢慢听进去了。莫扎特已经回了维也纳，是从信里知道的：\n\n[[quote:1]]\n\n那部新歌剧就是《魔笛》。[[b]]这时，他只剩下九个星期的生命。[[/b]]\n\n9月12日轮到皇后加冕。按规矩，要由圣乔治修道院的女院长帮忙，可圣乔治修道院已经被约瑟夫关掉了。这份差事转给了城堡里贵族女子学院的院长。院长二十一岁，刚刚上任，皇后跟她很熟：那是她的亲女儿。\n\n9月25日，利奥波德到卡罗利努姆看望学会。最后一个发言的是多布罗夫斯基，[[link:class-dismissed-1773]]当年没去成印度的那位耶稣会士[[/link]]。他用客气的德语告诉皇帝：您的臣民大多是斯拉夫人，而且忠心耿耿。想要什么回报，他没有当面说，只写在了后来印出来的稿子里：\n\n[[quote:2]]\n\n利奥波德赏了学会六千盾。一个月后，大学得到许诺，要设一个捷克语教授的位子。\n\n1793年3月，第一位捷克语教授佩尔茨尔登台开讲，题目是捷克语的用处和重要性。[[b]]他是用德语讲的。[[/b]]",
-      "de": "Joseph hatte sich nie die Mühe gemacht, sich in Böhmen krönen zu lassen. Die Wenzelskrone lag in der Wiener Schatzkammer, wohin sie nach [[link:crowned-at-last-1743]]der Krönung seiner Mutter[[/link]] zurückgekehrt war.\n\nSein Bruder Leopold war vorsichtiger. Er war schon in Frankfurt und in Pressburg gekrönt worden und wusste, dass eine Krönung billiger ist als eine Reform. Die böhmischen Stände baten um ihre Krone, und er gab sie zurück. Am 9. August 1791 kam sie in einer sechsspännigen Kutsche nach Hause, mit elf weiteren Kutschen dahinter. [[b]]Man schloss sie weg und verteilte die Schlüssel auf sieben Personen. So hält man es bis heute.[[/b]]\n\nPrag machte sich bereit. Ein polnischer Adliger soll für seine Unterkunft fünfzig Dukaten am Tag gezahlt haben. An der Stadtmauer gab es einen persischen Markt, einen mechanischen Schweizer, der Schach spielte, und angeblich hundert als Kamele verkleidete Pferde. In Konopiště hielt man Eselinnen, weil die Kaiserin nur Eselsmilch trank. Am Abend, als der Hof eintraf, leuchtete die Stadt so hell, dass man sie in den Grenzbergen brennen glaubte.\n\nIm Klementinum zeigten hundertfünfzig Hersteller Glas, Spitzen und Knöpfe, auf einer der ersten Industrieausstellungen Europas. Die Prager Gelehrten zündeten dem Kaiser einen Diamanten an und ließen ihn unter dem Mikroskop Schmarotzerwürmer betrachten.\n\nGekrönt wurde er am 6. September. Für den Abend hatten die Stände eine Oper bestellt. Salieri hatte keine Zeit, also bekam sie Mozart, und dazu keine zwei Monate. La clemenza di Tito handelt von einem Kaiser, der allen verzeiht. Das Publikum war um fünf da, der Hof kam nach halb acht. Am nächsten Tag schrieb die Kaiserin ihrer Tochter:\n\n[[quote:0]]\n\nDer Ausspruch, für den sie berühmt ist, „deutsche Schweinerei“, wurde erst achtzig Jahre später gedruckt.\n\nDanach blieb das Theater halb leer. Aber [[link:my-praguers-understand-me-1787]]seine Prager[[/link]] ließen sich gewinnen. Mozart erfuhr es in Wien aus einem Brief:\n\n[[quote:1]]\n\nDie neue Oper war Die Zauberflöte. [[b]]Er hatte noch neun Wochen zu leben.[[/b]]\n\nAm 12. September war die Kaiserin an der Reihe. Nach altem Brauch half die Äbtissin von St. Georg, eine Königin zu krönen, doch St. Georg hatte Joseph geschlossen. Das Recht ging an die Äbtissin des Damenstifts auf der Burg über. Sie war einundzwanzig und neu im Amt. Die Kaiserin kannte sie gut. Es war ihre Tochter.\n\nAm 25. September besuchte Leopold die gelehrte Gesellschaft im Karolinum. Als Letzter sprach Josef Dobrovský, [[link:class-dismissed-1773]]der Jesuit, der nie nach Indien kam[[/link]]. In höflichem Deutsch erklärte er dem Kaiser, dass die meisten seiner Untertanen Slawen seien, und treue dazu. Was er sich dafür wünschte, sagte er nicht laut. Es stand erst in der gedruckten Fassung:\n\n[[quote:2]]\n\nLeopold schenkte der Gesellschaft sechstausend Gulden, und einen Monat später wurde der Universität ein Lehrstuhl für Tschechisch versprochen.\n\nIm März 1793 hielt der erste Professor, František Martin Pelcl, seine Antrittsrede über den Nutzen und die Wichtigkeit der tschechischen Sprache. [[b]]Er hielt sie auf Deutsch.[[/b]]"
+      "de": "Joseph hatte sich nie die Mühe gemacht, sich in Böhmen krönen zu lassen. Die Wenzelskrone lag in der Wiener Schatzkammer, wohin sie nach [[link:crowned-at-last-1743]]der Krönung seiner Mutter[[/link]] zurückgekehrt war.\n\nSein Bruder Leopold war vorsichtiger. Er war schon in Frankfurt und in Pressburg gekrönt worden und wusste, dass eine Krönung billiger ist als eine Reform. Die böhmischen Stände baten um ihre Krone, und er gab sie zurück. Am 9. August 1791 kam sie in einer sechsspännigen Kutsche nach Hause, mit elf weiteren Kutschen dahinter. [[b]]Man schloss sie weg und verteilte die Schlüssel auf sieben Personen. So hält man es bis heute.[[/b]]\n\nPrag machte sich bereit. Ein polnischer Adliger soll für seine Unterkunft fünfzig Dukaten am Tag gezahlt haben. An der Stadtmauer gab es einen persischen Markt, einen mechanischen Schweizer, der Schach spielte, und angeblich hundert als Kamele verkleidete Pferde. In Konopischt hielt man Eselinnen, weil die Kaiserin nur Eselsmilch trank. Am Abend, als der Hof eintraf, leuchtete die Stadt so hell, dass man sie in den Grenzbergen brennen glaubte.\n\nIm Klementinum zeigten hundertfünfzig Hersteller Glas, Spitzen und Knöpfe, auf einer der ersten Industrieausstellungen Europas. Die Prager Gelehrten zündeten dem Kaiser einen Diamanten an und ließen ihn unter dem Mikroskop Schmarotzerwürmer betrachten.\n\nGekrönt wurde er am 6. September. Für den Abend hatten die Stände eine Oper bestellt. Salieri hatte keine Zeit, also bekam sie Mozart, und dazu keine zwei Monate. La clemenza di Tito handelt von einem Kaiser, der allen verzeiht. Das Publikum war um fünf da, der Hof kam nach halb acht. Am nächsten Tag schrieb die Kaiserin ihrer Tochter:\n\n[[quote:0]]\n\nDer Ausspruch, für den sie berühmt ist, „deutsche Schweinerei“, wurde erst achtzig Jahre später gedruckt.\n\nDanach blieb das Theater halb leer. Aber [[link:my-praguers-understand-me-1787]]seine Prager[[/link]] ließen sich gewinnen. Mozart erfuhr es in Wien aus einem Brief:\n\n[[quote:1]]\n\nDie neue Oper war Die Zauberflöte. [[b]]Er hatte noch neun Wochen zu leben.[[/b]]\n\nAm 12. September war die Kaiserin an der Reihe. Nach altem Brauch half die Äbtissin von St. Georg, eine Königin zu krönen, doch St. Georg hatte Joseph geschlossen. Das Recht ging an die Äbtissin des Damenstifts auf der Burg über. Sie war einundzwanzig und neu im Amt. Die Kaiserin kannte sie gut. Es war ihre Tochter.\n\nAm 25. September besuchte Leopold die gelehrte Gesellschaft im Karolinum. Als Letzter sprach Josef Dobrovský, [[link:class-dismissed-1773]]der Jesuit, der nie nach Indien kam[[/link]]. In höflichem Deutsch erklärte er dem Kaiser, dass die meisten seiner Untertanen Slawen seien, und treue dazu. Was er sich dafür wünschte, sagte er nicht laut. Es stand erst in der gedruckten Fassung:\n\n[[quote:2]]\n\nLeopold schenkte der Gesellschaft sechstausend Gulden, und einen Monat später wurde der Universität ein Lehrstuhl für Tschechisch versprochen.\n\nIm März 1793 hielt der erste Professor, František Martin Pelcl, seine Antrittsrede über den Nutzen und die Wichtigkeit der tschechischen Sprache. [[b]]Er hielt sie auf Deutsch.[[/b]]"
     },
     "quotes": [
       {
@@ -52333,7 +52333,7 @@ export const historyEvents = [
     "summary": {
       "en": "The Emperor had thought of coming to Prague when [[link:everyone-brings-a-stone-1868]]the foundation stone of the National Theatre[[/link]] was laid. He was talked out of it: the day would be far too Czech. So he chose something harmless instead, the opening of Prague's third bridge. It was called the Franz Joseph Bridge. The street leading to it was Elisabeth Street, after his wife, the Empress better known as Sisi.\n\nThe date was 21 June. On that day in 1621, [[link:twenty-seven-1621]]twenty-seven men had been executed[[/link]] on the Old Town Square. Apparently nobody had looked it up.\n\nTwo years before, [[link:the-prussians-are-back-1866]]just after the war[[/link]], crowds had cheered him in the streets and 3,000 torches were carried in his honour.\n\nThe two years since had been one disappointment after another. The war damage was never paid for in full, and now new taxes were on the way. The Hungarians had got a state of their own, the Czechs nothing. Their petitions to the Emperor were turned down by his ministers before they ever reached him. More than fifty court cases were running against Czech newspapers, and rallies were being banned.\n\nSo when the Emperor announced another visit, one Czech paper wrote:\n\n[[quote:0]]\n\nThe clubs were suddenly all busy. The gymnasts of the [[link:call-me-brother-1862]]Prague Sokol[[/link]] had to go to Kolín, where their fellow club was getting a new flag. The workers' cooperative was spending half the day in the woods. [[b]]Secondary-school pupils were ordered to turn up and welcome him, or be expelled.[[/b]]\n\nThe mayor thanked him for coming. The Emperor replied in Czech, from a text prepared beforehand:\n\n[[quote:1]]\n\nThe students had wanted to meet on Žofín Island, but that was banned. So they marched through the city, saw a black, red and gold German flag hanging from a professor's window, and tore it down. Then five hundred of them went to the Old Town Square and cheered the twenty-seven.\n\nIn the afternoon they went out to the White Mountain with wreaths. Gendarmes were waiting for them at the Strahov Gate on the way back. [[b]]They came home through the other gates.[[/b]]\n\nThe Emperor sent for the rector:\n\n[[quote:2]]\n\nChancellor Beust, who had arranged [[link:a-dual-monarchy-minus-the-czechs-1867]]the deal with the Hungarians[[/link]], hurried over from Vienna to talk to Palacký and Rieger. They got nowhere. On the way a flower seller took his carriage for the Emperor's and threw in a bouquet. [[b]]It hit him in the face.[[/b]]\n\nThe Emperor left on the 23rd. He is said to have complained that he had not been received like this even in Milan, and Milan had spent years trying to get rid of him.\n\nAll that summer the Czechs gathered on famous hills, thousands at a time, to demand their rights. By October [[link:a-meeting-on-the-mountain-1868]]there was a state of emergency in Prague[[/link]].\n\nAs for the bridge, people in Prague did not bother with the Emperor there either. They called it Elisabeth's Bridge, after his wife. Later it was renamed again and again. Today a new one stands in its place, called after Štefánik, one of the founders of Czechoslovakia. [[b]]The Empress's street is now called Revolution Street.[[/b]]",
       "cz": "Císař původně uvažoval, že do Prahy přijede, až se bude pokládat [[link:everyone-brings-a-stone-1868]]základní kámen Národního divadla[[/link]]. Rozmluvili mu to, ten den prý bude příliš český. Vybral si tedy něco nevinného, otevření třetího pražského mostu. Jmenoval se most Františka Josefa. Vedla k němu Eliščina třída, pojmenovaná po jeho ženě, císařovně Alžbětě, kterou všichni znají jako Sissi.\n\nBylo to 21. června. Toho dne roku 1621 [[link:twenty-seven-1621]]popravili dvacet sedm mužů[[/link]] na Staroměstském náměstí. Nejspíš se nikdo nepodíval do kalendáře.\n\nPřed dvěma lety, [[link:the-prussians-are-back-1866]]hned po válce[[/link]], mu davy v ulicích provolávaly slávu a na jeho počest neslo průvodem tři tisíce lidí pochodně.\n\nOd té doby přicházelo jedno zklamání za druhým. Válečné škody nikdo nezaplatil v plné výši, a už se chystaly nové daně. Maďaři dostali vlastní stát, Češi nic. Jejich prosby císaři zamítli ministři dřív, než se k němu vůbec dostaly. Proti českým novinám běželo přes padesát procesů a tábory lidu úřady zakazovaly.\n\nKdyž tedy císař ohlásil další návštěvu, jedny české noviny napsaly:\n\n[[quote:0]]\n\nSpolky měly najednou všechny něco na práci. Cvičenci z [[link:call-me-brother-1862]]pražského Sokola[[/link]] museli do Kolína, kde tamní bratrský spolek dostával nový prapor. Dělnické družstvo trávilo půl dne v lese. [[b]]Středoškoláci dostali příkaz přijít císaře vítat, jinak je vyloučí.[[/b]]\n\nPurkmistr poděkoval, že přijel. Císař odpověděl česky, podle předem připraveného textu:\n\n[[quote:1]]\n\nStudenti se chtěli sejít na Žofíně, jenže to jim zakázali. Vydali se tedy do města, uviděli v okně jednoho profesora černo-červeno-zlatý německý prapor a strhli ho. Pak jich pět set došlo na Staroměstské náměstí a provolalo slávu dvaceti sedmi popraveným.\n\nOdpoledne šli s věnci na Bílou horu. Cestou zpátky na ně u Strahovské brány čekali četníci. [[b]]Vrátili se jinými branami.[[/b]]\n\nCísař si dal zavolat rektora:\n\n[[quote:2]]\n\nZ Vídně přispěchal kancléř Beust, který vyjednal [[link:a-dual-monarchy-minus-the-czechs-1867]]dohodu s Maďary[[/link]], aby si promluvil s Palackým a Riegrem. Nikam to nevedlo. Cestou si jedna květinářka spletla jeho kočár s císařovým a hodila dovnitř kytici. [[b]]Trefila ho do obličeje.[[/b]]\n\nCísař odjel 23. června. Prý si stěžoval, že takhle ho nepřijali ani v Miláně, a Milán se ho snažil zbavit celá léta.\n\nCelé to léto se Češi po tisících scházeli na slavných horách a žádali svá práva. V říjnu už byl [[link:a-meeting-on-the-mountain-1868]]v Praze výjimečný stav[[/link]].\n\nAni u mostu si Pražané s císařem hlavu nelámali. Říkali mu Eliščin, po císařovně. Později se přejmenovával znovu a znovu. Dnes na jeho místě stojí nový a jmenuje se po Štefánikovi, jednom ze zakladatelů Československa. [[b]]Císařovnina ulice je dnes Revoluční.[[/b]]",
-      "zh": "[[link:everyone-brings-a-stone-1868]]国家剧院奠基[[/link]]的时候，皇帝本来想来。有人劝他别去，那一天会太“捷克”。他就挑了一件不惹事的：给布拉格的第三座桥揭幕。桥叫弗朗茨·约瑟夫桥，通向桥头的那条街叫伊丽莎白大街，用的是皇后的名字，她就是大家熟悉的茜茜公主。\n\n日子定在6月21日。1621年的这一天，[[link:twenty-seven-1621]]二十七个人[[/link]]在老城广场被处决。看来谁也没有翻过日历。\n\n两年前，[[link:the-prussians-are-back-1866]]刚打完仗[[/link]]，皇帝来布拉格，满街的人向他欢呼，晚上还有三千支火把的游行。\n\n可是这两年里，捷克人一次又一次地失望。战争的损失没有赔够，新的税又要来了。匈牙利人有了自己的国家，捷克人什么也没得到。他们向皇帝请愿，信还没送到皇帝手里，就被大臣们驳回了。捷克报纸正吃着五十多场官司，集会也常常被禁。\n\n所以，听说皇帝又要来，一家捷克报纸写道：\n\n[[quote:0]]\n\n各个协会忽然都有事。布拉格的[[link:call-me-brother-1862]]索科尔体操协会[[/link]]得去科林，那边的兄弟协会要接一面新会旗。工人合作社要去树林里玩半天。[[b]]中学生接到命令，必须去欢迎皇帝，不去就开除。[[/b]]\n\n市长感谢皇帝光临。皇帝照着事先备好的稿子，用捷克语回答：\n\n[[quote:1]]\n\n大学生本来要在若菲因岛上开会，被禁了，就上街游行。他们看见一位教授家的窗口挂着黑红金的德意志旗，把它扯了下来。然后五百个人走到老城广场，为那二十七个人欢呼。\n\n下午，他们带着花圈去了白山。回来的时候，宪兵在斯特拉霍夫门等着他们。[[b]]他们从别的城门进了城。[[/b]]\n\n皇帝把大学校长叫来，说：\n\n[[quote:2]]\n\n宰相博伊斯特从维也纳赶来，找帕拉茨基和里格尔谈。[[link:a-dual-monarchy-minus-the-czechs-1867]]跟匈牙利人的那笔交易[[/link]]，就是他谈成的，这一次却什么也没谈成。路上，一个卖花的女人把他的马车当成了皇帝的，扔进去一束花。[[b]]花砸在了他脸上。[[/b]]\n\n23日，皇帝走了。据说他抱怨，就连在米兰，也没有人这样对他。而米兰人盼着他走，盼了好多年。\n\n整个夏天，捷克人成千上万地聚到有名的山上，要自己的权利。到了10月，[[link:a-meeting-on-the-mountain-1868]]布拉格进入紧急状态[[/link]]。\n\n至于那座桥，布拉格人也没搭理皇帝，平时就叫它伊丽莎白桥，用的还是皇后的名字。后来它又一次又一次地改名。今天立在原地的是一座新桥，叫斯特凡尼克桥，纪念捷克斯洛伐克的一位创建者。[[b]]而皇后的那条街，现在叫革命大街。[[/b]]",
+      "zh": "[[link:everyone-brings-a-stone-1868]]国家剧院奠基[[/link]]的时候，皇帝本来想来。有人劝他别去，那一天会太“捷克”。他就挑了一件不惹事的：给布拉格的第三座桥揭幕。桥叫弗朗茨·约瑟夫桥，通向桥头的那条街叫伊丽莎白大街，用的是皇后的名字，她就是大家熟悉的茜茜公主。\n\n日子定在6月21日。1621年的这一天，[[link:twenty-seven-1621]]二十七个人[[/link]]在老城广场被处决。看来谁也没有翻过日历。\n\n两年前，[[link:the-prussians-are-back-1866]]刚打完仗[[/link]]，皇帝来布拉格，满街的人向他欢呼，晚上还有三千支火把的游行。\n\n可是这两年里，捷克人一次又一次地失望。战争的损失没有赔够，新的税又要来了。匈牙利人有了自己的国家，捷克人什么也没得到。他们向皇帝请愿，信还没送到皇帝手里，就被大臣们驳回了。捷克报纸正吃着五十多场官司，集会也常常被禁。\n\n所以，听说皇帝又要来，一家捷克报纸写道：\n\n[[quote:0]]\n\n各个协会忽然都有事。布拉格的[[link:call-me-brother-1862]]索科尔体操协会[[/link]]得去科林，那边的兄弟协会要接一面新会旗。工人合作社要去树林里玩半天。[[b]]中学生接到命令，必须去欢迎皇帝，不去就开除。[[/b]]\n\n市长感谢皇帝光临。皇帝照着事先备好的稿子，用捷克语回答：\n\n[[quote:1]]\n\n大学生本来要在若菲因岛上开会，被禁了，就上街游行。他们看见一位教授家的窗口挂着黑红金的德意志旗，把它扯了下来。然后五百个人走到老城广场，为那二十七个人欢呼。\n\n下午，他们带着花圈去了白山。回来的时候，宪兵在斯特拉霍夫门等着他们。[[b]]他们从别的城门进了城。[[/b]]\n\n皇帝把大学校长叫来，说：\n\n[[quote:2]]\n\n宰相博伊斯特从维也纳赶来，找帕拉茨基和里格尔谈。[[link:a-dual-monarchy-minus-the-czechs-1867]]跟匈牙利人的那笔交易[[/link]]，就是他谈成的，这一次却什么也没谈成。路上，一个卖花的女人把他的马车当成了皇帝的，扔进去一束花。[[b]]花砸在了他脸上。[[/b]]\n\n23日，皇帝走了。据说他抱怨，就连在米兰，也没有人这样对他。而米兰人盼着他走，盼了好多年。\n\n整个夏天，捷克人成千上万地聚到有名的山上，要自己的权利。到了10月，[[link:a-meeting-on-the-mountain-1868]]布拉格进入紧急状态[[/link]]。\n\n至于那座桥，布拉格人也没搭理皇帝，平时就叫它伊丽莎白桥，用的还是皇后的名字。后来它又一次又一次地改名。今天立在原地的是一座新桥，叫什特凡尼克桥，纪念捷克斯洛伐克的一位创建者。[[b]]而皇后的那条街，现在叫革命大街。[[/b]]",
       "de": "Eigentlich hatte der Kaiser nach Prag kommen wollen, wenn [[link:everyone-brings-a-stone-1868]]der Grundstein des Nationaltheaters[[/link]] gelegt würde. Man redete es ihm aus, der Tag werde viel zu tschechisch. Also wählte er etwas Harmloses, die Eröffnung der dritten Prager Brücke. Sie hieß Franz-Joseph-Brücke. Die Straße dorthin war die Elisabethstraße, benannt nach seiner Frau, der Kaiserin, die alle als Sisi kennen.\n\nEs war der 21. Juni. An diesem Tag wurden 1621 [[link:twenty-seven-1621]]siebenundzwanzig Männer hingerichtet[[/link]], auf dem Altstädter Ring. Offenbar hatte niemand in den Kalender gesehen.\n\nZwei Jahre zuvor, [[link:the-prussians-are-back-1866]]gleich nach dem Krieg[[/link]], hatten ihm die Menschen auf den Straßen zugejubelt, und dreitausend Fackeln wurden ihm zu Ehren durch die Stadt getragen.\n\nSeitdem war eine Enttäuschung auf die andere gefolgt. Die Kriegsschäden wurden nie voll ersetzt, und schon standen neue Steuern bevor. Die Ungarn hatten einen eigenen Staat bekommen, die Tschechen nichts. Ihre Bittschriften an den Kaiser lehnten die Minister ab, bevor sie ihn überhaupt erreichten. Gegen tschechische Zeitungen liefen mehr als fünfzig Prozesse, und Versammlungen wurden verboten.\n\nAls der Kaiser nun wieder seinen Besuch ankündigte, schrieb eine tschechische Zeitung:\n\n[[quote:0]]\n\nDie Vereine hatten plötzlich alle etwas vor. Die Turner vom [[link:call-me-brother-1862]]Prager Sokol[[/link]] mussten nach Kolín, wo der dortige Bruderverein eine neue Fahne bekam. Die Arbeitergenossenschaft verbrachte den halben Tag im Wald. [[b]]Die Mittelschüler erhielten den Befehl, den Kaiser zu begrüßen, sonst würden sie von der Schule verwiesen.[[/b]]\n\nDer Bürgermeister dankte für den Besuch. Der Kaiser antwortete auf Tschechisch, nach einem vorbereiteten Text:\n\n[[quote:1]]\n\nDie Studenten hatten sich auf der Sophieninsel treffen wollen, doch das wurde verboten. Also zogen sie durch die Stadt, sahen am Fenster eines Professors eine schwarz-rot-goldene deutsche Fahne und rissen sie herunter. Dann gingen fünfhundert von ihnen zum Altstädter Ring und ließen die Siebenundzwanzig hochleben.\n\nAm Nachmittag zogen sie mit Kränzen zum Weißen Berg. Auf dem Rückweg warteten am Strahover Tor Gendarmen auf sie. [[b]]Sie kamen durch die anderen Tore nach Hause.[[/b]]\n\nDer Kaiser ließ den Rektor kommen:\n\n[[quote:2]]\n\nAus Wien eilte Kanzler Beust herbei, der [[link:a-dual-monarchy-minus-the-czechs-1867]]den Handel mit den Ungarn[[/link]] ausgemacht hatte, um mit Palacký und Rieger zu reden. Es kam nichts dabei heraus. Unterwegs hielt eine Blumenfrau seinen Wagen für den des Kaisers und warf einen Strauß hinein. [[b]]Er traf ihn mitten ins Gesicht.[[/b]]\n\nAm 23. reiste der Kaiser ab. Er soll geklagt haben, so habe man ihn nicht einmal in Mailand empfangen, und Mailand hatte jahrelang versucht, ihn loszuwerden.\n\nDen ganzen Sommer über versammelten sich die Tschechen zu Tausenden auf berühmten Bergen und verlangten ihre Rechte. Im Oktober [[link:a-meeting-on-the-mountain-1868]]herrschte in Prag der Ausnahmezustand[[/link]].\n\nAuch bei der Brücke kümmerten sich die Prager nicht um den Kaiser. Sie nannten sie Elisabethbrücke, nach seiner Frau. Später wurde sie wieder und wieder umbenannt. Heute steht dort eine neue, benannt nach Štefánik, einem der Gründer der Tschechoslowakei. [[b]]Die Straße der Kaiserin heißt jetzt Revolutionsstraße.[[/b]]"
     }
   },
@@ -55557,10 +55557,2842 @@ export const historyEvents = [
       "de": "1912"
     },
     "summary": {
-      "zh": "1878年，十八岁的阿尔丰斯·慕夏报考布拉格的美术学院，没考上。据他儿子后来写的传记，他不死心，又跑去敲一位教授的门，五分钟就被请了出来。教授说：“画家多得很，钱却很少。你最好另找一份能做得好的工作。”\n\n他去了维也纳，又去了慕尼黑，最后在巴黎靠画插图过日子。1894年12月26日，印刷厂找到他：大明星莎拉·伯恩哈特的新戏《吉斯蒙达》要一张海报，元旦早上就得贴上街。慕夏接了。海报一贴出来，有人半夜去揭，有人干脆买通贴海报的工人。[[b]]他三十四岁，一夜成名。[[/b]]\n\n从此，香槟、饼干和卷烟纸的广告上，到处是他画的长发姑娘。1900年世博会要到了，他接下波斯尼亚馆的装饰，为此去巴尔干走了一趟，心里却越来越不踏实。他写信给一位朋友，说起画室里的一个半夜：\n\n[[quote:0]]\n\n光发誓不够，还得有钱。从1904年起，他几次去美国，教课，给有钱人画像，最后遇到了查尔斯·克兰。克兰家靠水管生意发财，他本人却对斯拉夫人着了迷，答应出钱让慕夏画二十幅巨画，讲斯拉夫人的历史，画好了送给布拉格。\n\n这时候，布拉格正在火药塔旁边盖市民会馆，要让人看看捷克人有多大本事。包工的条件是价钱低，还得是捷克人。酒馆老板们联名抗议，怕楼里的餐厅抢生意。两位建筑师越闹越僵，最后只肯写信交谈。[[b]]等楼盖好，花的钱是原计划的两倍。[[/b]]\n\n慕夏早就对市长说过，他愿意来画，不要报酬，只报销颜料、画布和脚手架。1909年，市里没有招标，直接请了他。布拉格的画家们气坏了：这个人在巴黎待了二十多年，一回来就抢活，还不收钱！[[b]]当年教授嫌画家太多，钱太少。如今倒来了一个不要钱的，大家更不高兴。[[/b]]\n\n最后各让一步：慕夏只画市长厅，别的房间归别人。这一间他就全包了。天花板上，斯拉夫人围成一圈，头顶是一只展翅的鹰。四周画着捷克历史上的人物，各代表一种美德：胡斯是正义，杰式卡是勇武，夸美纽斯是忠诚。连窗户、窗帘、灯和暖气罩，也都是他设计的。\n\n1912年1月，市民第一次进楼参观。年轻的建筑师们直摇头：满墙的花草和曲线，十年前还时髦，现在早就过时了。几步路外的采列特纳街上，立体主义的黑圣母之屋也在这一年完工。杂志《风格》甚至开了一个固定栏目，专门挑市民会馆的毛病。\n\n慕夏顾不上这些。这年夏天，[[link:call-me-brother-1862]]索科尔[[/link]]在布拉格开大会，海报由他来画。他笔下的姑娘这回不卖香槟了：她披着红斗篷，头上戴着一圈城墙。她就是布拉格。\n\n《斯拉夫史诗》也开工了。最大的几幅宽八米、高六米，他在兹比罗赫城堡租下一间大厅才画得开。市里一算，得盖多大的展厅才挂得下，就来劝他画小一点。他回答：\n\n[[quote:1]]\n\n1912年12月，头三幅正式交给了布拉格。说是交了，画还留在城堡里，因为后面的还没画，要放在一起才能配得上。[[b]]慕夏不要钱，只要布拉格盖一座专门的展厅。这座展厅，到今天也没有。[[/b]]\n\n不过这是后话了。1914年夏天，慕夏还在城堡里画他的史诗，帝国南边的巴尔干半岛出事了。",
-      "en": "In 1878 Alfons Mucha, aged eighteen, applied to the Academy of Fine Arts in Prague and was turned down. According to the biography his son wrote, he did not give up and went to knock on a professor's door. Five minutes later he was outside again. “There are many painters,” the professor had said, “but there's very little money. You'd best find other employment, where you can do better.”\n\nHe went to Vienna, then to Munich, and ended up in Paris, living on illustrations. On 26 December 1894 a printer came to him with a job. The great star Sarah Bernhardt needed a poster for her play Gismonda, and it had to be on the streets by the morning of New Year's Day. Mucha took it. When the posters went up, some people cut them down at night, and others simply bribed the men who pasted them. [[b]]He was thirty-four, and famous overnight.[[/b]]\n\nFrom then on his long-haired girls were everywhere, advertising champagne, biscuits and cigarette papers. For the World's Fair of 1900 he agreed to decorate the Bosnian pavilion and travelled through the Balkans to prepare for it, but he was growing more and more uneasy. In a letter to a friend he described one midnight in his studio:\n\n[[quote:0]]\n\nA promise was not enough. He also needed money. From 1904 he went to America several times, taught, painted portraits of the rich, and at last found Charles Crane. The Crane family had made its fortune in plumbing, but he himself was fascinated by the Slavs. He agreed to pay for twenty enormous paintings about their history, which would then be given to Prague.\n\nJust then Prague was putting up the Municipal House beside the Powder Tower, to show what the Czechs could do. Contractors had to be cheap, and they had to be Czech. The city's innkeepers protested, afraid that the restaurants inside would take their customers. The two architects fell out so badly that in the end they would only speak to each other in writing. [[b]]By the time the house was finished, it had cost twice as much as planned.[[/b]]\n\nMucha had told the mayor years before that he would gladly paint there for no fee, if the city covered the paint, the canvas and the scaffolding. In 1909 it gave him the work, without a competition. Prague's artists were furious. The man had spent more than twenty years in Paris, and now he came back, took their work and did not even charge for it! [[b]]Once a professor had complained of too many painters and too little money. Now here was a painter who wanted no money, and that was even worse.[[/b]]\n\nIn the end both sides gave way. Mucha would paint the Mayor's Hall and leave the other rooms to the others. In that one room he did everything. On the ceiling the Slavs stand in a circle under an eagle with spread wings. Around them are figures from Czech history, each standing for a virtue: Hus for justice, Žižka for fighting spirit, Comenius for fidelity. The windows, the curtains, the lamps and even the radiator grilles are his too.\n\nIn January 1912 the public was let in for the first time. The young architects shook their heads. All those flowers and curves had been the fashion ten years earlier, and now they were out of date. A few steps away, in Celetná Street, the Cubist House of the Black Madonna was finished that very year. The magazine Styl even set up a regular column just for finding fault with the Municipal House.\n\nMucha had other things to do. That summer the [[link:call-me-brother-1862]]Sokol[[/link]] held its great festival in Prague, and he made the poster. This time his girl was not selling champagne. She wears a red cloak and a crown made of city walls. She is Prague.\n\nHe had also begun The Slav Epic. The largest canvases are eight metres wide and six metres high, so he rented a hall at Zbiroh Castle to have room for them. The city worked out how big a gallery it would have to build and asked him to paint a little smaller. He answered:\n\n[[quote:1]]\n\nIn December 1912 the first three were formally handed over to Prague. They stayed at the castle all the same, because the others were still to come and they all had to match. [[b]]Mucha did not want money. He only wanted Prague to build a gallery for them. To this day there isn't one.[[/b]]\n\nBut that came later. In the summer of 1914 Mucha was still up at the castle, painting his epic, when something happened in the Balkans, at the southern edge of the empire.",
-      "cz": "Roku 1878 se osmnáctiletý Alfons Mucha hlásil na pražskou Akademii výtvarných umění a nevzali ho. Podle životopisu, který napsal jeho syn, se nevzdal a šel zaklepat na dveře jednoho profesora. Za pět minut byl zase venku. Malířů je mnoho, ale peněz velmi málo, řekl mu prý profesor. Ať si raději najde jiné zaměstnání, ve kterém se mu povede lépe.\n\nŠel do Vídně, potom do Mnichova a nakonec se v Paříži živil ilustracemi. 26. prosince 1894 za ním přišli z tiskárny. Slavná Sarah Bernhardtová potřebovala plakát ke hře Gismonda a na Nový rok ráno už měl viset v ulicích. Mucha to vzal. Když plakáty vylepili, jedni je v noci strhávali a druzí rovnou podplatili lepiče. [[b]]Bylo mu čtyřiatřicet a přes noc se proslavil.[[/b]]\n\nOd té doby byly jeho dlouhovlasé dívky všude, na reklamách na šampaňské, sušenky i cigaretové papírky. Pro světovou výstavu roku 1900 převzal výzdobu bosenského pavilonu a vydal se kvůli ní na Balkán, ale byl čím dál neklidnější. V dopise příteli popsal jednu půlnoc ve svém ateliéru:\n\n[[quote:0]]\n\nJenže slib nestačil, byly potřeba i peníze. Od roku 1904 jezdil do Ameriky, učil, portrétoval boháče a nakonec našel Charlese Cranea. Craneova rodina zbohatla na vodovodních trubkách, on sám však propadl Slovanům. Slíbil, že zaplatí dvacet obrovských obrazů o jejich dějinách a ty pak dostane darem Praha.\n\nPraha tehdy stavěla vedle Prašné brány Obecní dům, aby ukázala, co Češi dovedou. Dodavatelé museli být levní a museli být Češi. Pražští výčepníci protestovali, protože se báli, že jim restaurace v domě odlákají hosty. Oba architekti se rozhádali tak, že spolu nakonec jednali jen písemně. [[b]]A když byl dům hotový, stál dvakrát víc, než se čekalo.[[/b]]\n\nMucha už dávno řekl starostovi, že tam rád bude malovat bez honoráře, když mu město zaplatí barvy, plátna a lešení. Roku 1909 mu práci zadali, a to bez soutěže. Pražští umělci zuřili. Přes dvacet let žil v Paříži, teď se vrátí, vezme jim práci a ani za ni nic nechce! [[b]]Kdysi si profesor stěžoval, že je moc malířů a málo peněz. Teď přišel malíř, který peníze nechtěl, a to bylo ještě horší.[[/b]]\n\nNakonec obě strany ustoupily. Mucha vyzdobí Primátorský sál a ostatní místnosti nechá ostatním. V té jedné si zato udělal všechno sám. Na stropě stojí v kruhu Slované a nad nimi se vznáší orel s rozepjatými křídly. Kolem jsou postavy z českých dějin a každá představuje jednu ctnost: Hus spravedlnost, Žižka bojovnost, Komenský věrnost. I okna, závěsy, lampy a kryty topení navrhl on.\n\nV lednu 1912 pustili dovnitř poprvé veřejnost. Mladí architekti kroutili hlavou. Všechny ty květiny a křivky byly v módě před deseti lety a teď už byly zastaralé. O pár kroků dál, v Celetné, byl právě toho roku dokončen kubistický dům U Černé Matky Boží. Časopis Styl dokonce zavedl stálou rubriku jen na to, co je na Obecním domě špatně.\n\nMucha měl jiné starosti. V létě pořádal [[link:call-me-brother-1862]]Sokol[[/link]] v Praze velký slet a on k němu udělal plakát. Jeho dívka tentokrát neprodávala šampaňské. Má červený plášť a na hlavě korunu z městských hradeb. Je to Praha.\n\nZačal také pracovat na Slovanské epopeji. Největší plátna jsou osm metrů široká a šest metrů vysoká, a tak si pro ně pronajal sál na zámku Zbiroh. Město si spočítalo, jak velkou galerii by muselo postavit, a poprosilo ho, jestli by nemohl malovat o něco menší. Odpověděl:\n\n[[quote:1]]\n\nV prosinci 1912 byly první tři obrazy slavnostně předány Praze. Zůstaly ale na zámku, protože další teprve vznikaly a všechny měly ladit. [[b]]Mucha nechtěl peníze. Chtěl jen, aby pro ně Praha postavila galerii. Dodnes žádná nestojí.[[/b]]\n\nAle to předbíháme. V létě 1914 Mucha na zámku pořád ještě maloval svou epopej, když se na Balkáně, na jižním okraji říše, něco stalo.",
-      "de": "1878 bewarb sich der achtzehnjährige Alfons Mucha an der Prager Kunstakademie und wurde abgelehnt. Nach der Biografie, die sein Sohn schrieb, gab er nicht auf und klopfte bei einem Professor an. Fünf Minuten später stand er wieder draußen. Maler gebe es viele, aber nur sehr wenig Geld, soll der Professor gesagt haben. Er solle sich lieber eine andere Arbeit suchen, in der er es weiter bringe.\n\nEr ging nach Wien, dann nach München und lebte schließlich in Paris von Illustrationen. Am 26. Dezember 1894 kam eine Druckerei mit einem Auftrag zu ihm. Der große Star Sarah Bernhardt brauchte ein Plakat für ihr Stück „Gismonda“, und am Neujahrsmorgen musste es in den Straßen hängen. Mucha sagte zu. Als die Plakate klebten, lösten manche sie nachts wieder ab, und andere bestachen gleich die Plakatkleber. [[b]]Er war vierunddreißig und über Nacht berühmt.[[/b]]\n\nVon da an waren seine langhaarigen Mädchen überall und warben für Champagner, Kekse und Zigarettenpapier. Für die Weltausstellung von 1900 übernahm er die Ausstattung des bosnischen Pavillons und reiste dafür durch den Balkan, doch ihm wurde immer unwohler. In einem Brief an einen Freund beschrieb er eine Mitternacht in seinem Atelier:\n\n[[quote:0]]\n\nEin Schwur allein genügte nicht, er brauchte auch Geld. Seit 1904 fuhr er mehrmals nach Amerika, unterrichtete, porträtierte reiche Leute und fand schließlich Charles Crane. Dessen Familie war mit Wasserrohren reich geworden, er selbst aber begeisterte sich für die Slawen. Er versprach, zwanzig riesige Bilder über ihre Geschichte zu bezahlen, die dann Prag geschenkt werden sollten.\n\nIn Prag baute man damals neben dem Pulverturm das Gemeindehaus, um zu zeigen, was die Tschechen konnten. Die Firmen mussten billig sein, und sie mussten tschechisch sein. Die Prager Wirte protestierten, weil sie fürchteten, die Restaurants im Haus würden ihnen die Gäste wegnehmen. Die beiden Architekten zerstritten sich so sehr, dass sie am Ende nur noch schriftlich miteinander verkehrten. [[b]]Und als das Haus fertig war, hatte es doppelt so viel gekostet wie geplant.[[/b]]\n\nMucha hatte dem Bürgermeister schon Jahre zuvor gesagt, er würde dort gern ohne Honorar malen, wenn die Stadt Farben, Leinwand und Gerüst bezahlte. 1909 bekam er den Auftrag, ohne Ausschreibung. Die Prager Künstler waren wütend. Über zwanzig Jahre hatte der Mann in Paris gelebt, nun kam er zurück, nahm ihnen die Arbeit weg und verlangte nicht einmal etwas dafür! [[b]]Einst hatte ein Professor geklagt, es gebe zu viele Maler und zu wenig Geld. Jetzt kam ein Maler, der kein Geld wollte, und das war noch schlimmer.[[/b]]\n\nAm Ende gaben beide Seiten nach. Mucha sollte den Bürgermeistersaal ausmalen und die anderen Räume den anderen überlassen. In diesem einen Raum machte er dafür alles selbst. An der Decke stehen die Slawen im Kreis unter einem Adler mit ausgebreiteten Schwingen. Ringsum sind Gestalten der tschechischen Geschichte zu sehen, jede steht für eine Tugend: Hus für Gerechtigkeit, Žižka für Kampfgeist, Comenius für Treue. Auch die Fenster, die Vorhänge, die Lampen und sogar die Heizungsgitter sind von ihm.\n\nIm Januar 1912 durfte das Publikum zum ersten Mal hinein. Die jungen Architekten schüttelten den Kopf. All die Blumen und Kurven waren vor zehn Jahren Mode gewesen, jetzt waren sie veraltet. Ein paar Schritte weiter, in der Celetná, wurde in genau diesem Jahr das kubistische Haus zur Schwarzen Madonna fertig. Die Zeitschrift „Styl“ richtete sogar eine feste Rubrik ein, nur um am Gemeindehaus herumzukritteln.\n\nMucha hatte anderes zu tun. In diesem Sommer hielt der [[link:call-me-brother-1862]]Sokol[[/link]] in Prag sein großes Fest ab, und er entwarf das Plakat. Diesmal verkaufte sein Mädchen keinen Champagner. Sie trägt einen roten Umhang und eine Krone aus Stadtmauern. Sie ist Prag.\n\nAuch das „Slawische Epos“ hatte er begonnen. Die größten Bilder sind acht Meter breit und sechs Meter hoch, deshalb mietete er im Schloss Zbiroh einen Saal. Die Stadt rechnete aus, wie groß das Ausstellungsgebäude werden müsste, und bat ihn, etwas kleiner zu malen. Er antwortete:\n\n[[quote:1]]\n\nIm Dezember 1912 wurden die ersten drei Bilder Prag feierlich übergeben. Sie blieben trotzdem im Schloss, denn die übrigen fehlten noch, und alle sollten zusammenpassen. [[b]]Mucha wollte kein Geld. Er wollte nur, dass Prag ein eigenes Haus für die Bilder baut. Es gibt bis heute keines.[[/b]]\n\nAber das greift vor. Im Sommer 1914 malte Mucha im Schloss noch immer an seinem Epos, als auf dem Balkan, am südlichen Rand des Reiches, etwas geschah."
+      "zh": "1878年，十八岁的阿尔丰斯·慕夏报考布拉格的美术学院，没考上。据他儿子后来写的传记，他不死心，又跑去敲一位教授的门，五分钟就被请了出来。教授说：“画家多得很，钱却很少。你最好另找一份能做得好的工作。”\n\n他去了维也纳，又去了慕尼黑，最后在巴黎靠画插图过日子。1894年12月26日，印刷厂找到他：大明星莎拉·伯恩哈特的新戏《吉斯蒙达》要一张海报，元旦早上就得贴上街。慕夏接了。海报一贴出来，有人半夜去揭，有人干脆买通贴海报的工人。[[b]]他三十四岁，一夜成名。[[/b]]\n\n从此，香槟、饼干和卷烟纸的广告上，到处是他画的长发姑娘。1900年世博会要到了，他接下波斯尼亚馆的装饰，为此去巴尔干走了一趟，心里却越来越不踏实。他写信给一位朋友，说起画室里的一个半夜：\n\n[[quote:0]]\n\n光发誓不够，还得有钱。从1904年起，他几次去美国，教课，给有钱人画像，最后遇到了查尔斯·克兰。克兰家靠水管生意发财，他本人却对斯拉夫人着了迷，答应出钱让慕夏画二十幅巨画，讲斯拉夫人的历史，画好了送给布拉格。\n\n这时候，布拉格正在火药塔旁边盖市民会馆，要让人看看捷克人有多大本事。包工的条件是价钱低，还得是捷克人。酒馆老板们联名抗议，怕楼里的餐厅抢生意。两位建筑师越闹越僵，最后只肯写信交谈。[[b]]等楼盖好，花的钱是原计划的两倍。[[/b]]\n\n慕夏早就对市长说过，他愿意来画，不要报酬，只报销颜料、画布和脚手架。1909年，市里没有招标，直接请了他。布拉格的画家们气坏了：这个人在巴黎待了二十多年，一回来就抢活，还不收钱！[[b]]当年教授嫌画家太多，钱太少。如今倒来了一个不要钱的，大家更不高兴。[[/b]]\n\n最后各让一步：慕夏只画市长厅，别的房间归别人。这一间他就全包了。天花板上，斯拉夫人围成一圈，头顶是一只展翅的鹰。四周画着捷克历史上的人物，各代表一种美德：胡斯是正义，杰式卡是勇武，夸美纽斯是忠诚。连窗户、窗帘、灯和暖气罩，也都是他设计的。\n\n1912年1月，市民第一次进楼参观。年轻的建筑师们直摇头：满墙的花草和曲线，十年前还时髦，现在早就过时了。几步路外的采列特纳街上，立体主义的黑圣母之屋也在这一年完工。杂志《风格》甚至开了一个固定栏目，专门挑市民会馆的毛病。\n\n慕夏顾不上这些。这年夏天，[[link:call-me-brother-1862]]索科尔[[/link]]在布拉格开大会，海报由他来画。他笔下的姑娘这回不卖香槟了：她披着红斗篷，头上戴着一圈城墙。她就是布拉格。\n\n《斯拉夫史诗》也开工了。最大的几幅宽八米、高六米，他在兹比罗赫城堡租下一间大厅才画得开。市里一算，得盖多大的展厅才挂得下，就来劝他画小一点。他回答：\n\n[[quote:1]]\n\n1912年12月，头三幅正式交给了布拉格。说是交了，画还留在城堡里，因为后面的还没画，要放在一起才能配得上。[[b]]慕夏不要钱，只要布拉格盖一座专门的展厅。这座展厅，到今天也没有。[[/b]]\n\n不过这是后话了。1914年，慕夏还在城堡里画他的史诗。离布拉格不远的另一座城堡里，玫瑰就要开了。",
+      "en": "In 1878 Alfons Mucha, aged eighteen, applied to the Academy of Fine Arts in Prague and was turned down. According to the biography his son wrote, he did not give up and went to knock on a professor's door. Five minutes later he was outside again. “There are many painters,” the professor had said, “but there's very little money. You'd best find other employment, where you can do better.”\n\nHe went to Vienna, then to Munich, and ended up in Paris, living on illustrations. On 26 December 1894 a printer came to him with a job. The great star Sarah Bernhardt needed a poster for her play Gismonda, and it had to be on the streets by the morning of New Year's Day. Mucha took it. When the posters went up, some people cut them down at night, and others simply bribed the men who pasted them. [[b]]He was thirty-four, and famous overnight.[[/b]]\n\nFrom then on his long-haired girls were everywhere, advertising champagne, biscuits and cigarette papers. For the World's Fair of 1900 he agreed to decorate the Bosnian pavilion and travelled through the Balkans to prepare for it, but he was growing more and more uneasy. In a letter to a friend he described one midnight in his studio:\n\n[[quote:0]]\n\nA promise was not enough. He also needed money. From 1904 he went to America several times, taught, painted portraits of the rich, and at last found Charles Crane. The Crane family had made its fortune in plumbing, but he himself was fascinated by the Slavs. He agreed to pay for twenty enormous paintings about their history, which would then be given to Prague.\n\nJust then Prague was putting up the Municipal House beside the Powder Tower, to show what the Czechs could do. Contractors had to be cheap, and they had to be Czech. The city's innkeepers protested, afraid that the restaurants inside would take their customers. The two architects fell out so badly that in the end they would only speak to each other in writing. [[b]]By the time the house was finished, it had cost twice as much as planned.[[/b]]\n\nMucha had told the mayor years before that he would gladly paint there for no fee, if the city covered the paint, the canvas and the scaffolding. In 1909 it gave him the work, without a competition. Prague's artists were furious. The man had spent more than twenty years in Paris, and now he came back, took their work and did not even charge for it! [[b]]Once a professor had complained of too many painters and too little money. Now here was a painter who wanted no money, and that was even worse.[[/b]]\n\nIn the end both sides gave way. Mucha would paint the Mayor's Hall and leave the other rooms to the others. In that one room he did everything. On the ceiling the Slavs stand in a circle under an eagle with spread wings. Around them are figures from Czech history, each standing for a virtue: Hus for justice, Žižka for fighting spirit, Comenius for fidelity. The windows, the curtains, the lamps and even the radiator grilles are his too.\n\nIn January 1912 the public was let in for the first time. The young architects shook their heads. All those flowers and curves had been the fashion ten years earlier, and now they were out of date. A few steps away, in Celetná Street, the Cubist House of the Black Madonna was finished that very year. The magazine Styl even set up a regular column just for finding fault with the Municipal House.\n\nMucha had other things to do. That summer the [[link:call-me-brother-1862]]Sokol[[/link]] held its great festival in Prague, and he made the poster. This time his girl was not selling champagne. She wears a red cloak and a crown made of city walls. She is Prague.\n\nHe had also begun The Slav Epic. The largest canvases are eight metres wide and six metres high, so he rented a hall at Zbiroh Castle to have room for them. The city worked out how big a gallery it would have to build and asked him to paint a little smaller. He answered:\n\n[[quote:1]]\n\nIn December 1912 the first three were formally handed over to Prague. They stayed at the castle all the same, because the others were still to come and they all had to match. [[b]]Mucha did not want money. He only wanted Prague to build a gallery for them. To this day there isn't one.[[/b]]\n\nBut that came later. In 1914 Mucha was still up at the castle, painting his epic. At another castle, not far from Prague, the roses were about to bloom.",
+      "cz": "Roku 1878 se osmnáctiletý Alfons Mucha hlásil na pražskou Akademii výtvarných umění a nevzali ho. Podle životopisu, který napsal jeho syn, se nevzdal a šel zaklepat na dveře jednoho profesora. Za pět minut byl zase venku. Malířů je mnoho, ale peněz velmi málo, řekl mu prý profesor. Ať si raději najde jiné zaměstnání, ve kterém se mu povede lépe.\n\nŠel do Vídně, potom do Mnichova a nakonec se v Paříži živil ilustracemi. 26. prosince 1894 za ním přišli z tiskárny. Slavná Sarah Bernhardtová potřebovala plakát ke hře Gismonda a na Nový rok ráno už měl viset v ulicích. Mucha to vzal. Když plakáty vylepili, jedni je v noci strhávali a druzí rovnou podplatili lepiče. [[b]]Bylo mu čtyřiatřicet a přes noc se proslavil.[[/b]]\n\nOd té doby byly jeho dlouhovlasé dívky všude, na reklamách na šampaňské, sušenky i cigaretové papírky. Pro světovou výstavu roku 1900 převzal výzdobu bosenského pavilonu a vydal se kvůli ní na Balkán, ale byl čím dál neklidnější. V dopise příteli popsal jednu půlnoc ve svém ateliéru:\n\n[[quote:0]]\n\nJenže slib nestačil, byly potřeba i peníze. Od roku 1904 jezdil do Ameriky, učil, portrétoval boháče a nakonec našel Charlese Cranea. Craneova rodina zbohatla na vodovodních trubkách, on sám však propadl Slovanům. Slíbil, že zaplatí dvacet obrovských obrazů o jejich dějinách a ty pak dostane darem Praha.\n\nPraha tehdy stavěla vedle Prašné brány Obecní dům, aby ukázala, co Češi dovedou. Dodavatelé museli být levní a museli být Češi. Pražští výčepníci protestovali, protože se báli, že jim restaurace v domě odlákají hosty. Oba architekti se rozhádali tak, že spolu nakonec jednali jen písemně. [[b]]A když byl dům hotový, stál dvakrát víc, než se čekalo.[[/b]]\n\nMucha už dávno řekl starostovi, že tam rád bude malovat bez honoráře, když mu město zaplatí barvy, plátna a lešení. Roku 1909 mu práci zadali, a to bez soutěže. Pražští umělci zuřili. Přes dvacet let žil v Paříži, teď se vrátí, vezme jim práci a ani za ni nic nechce! [[b]]Kdysi si profesor stěžoval, že je moc malířů a málo peněz. Teď přišel malíř, který peníze nechtěl, a to bylo ještě horší.[[/b]]\n\nNakonec obě strany ustoupily. Mucha vyzdobí Primátorský sál a ostatní místnosti nechá ostatním. V té jedné si zato udělal všechno sám. Na stropě stojí v kruhu Slované a nad nimi se vznáší orel s rozepjatými křídly. Kolem jsou postavy z českých dějin a každá představuje jednu ctnost: Hus spravedlnost, Žižka bojovnost, Komenský věrnost. I okna, závěsy, lampy a kryty topení navrhl on.\n\nV lednu 1912 pustili dovnitř poprvé veřejnost. Mladí architekti kroutili hlavou. Všechny ty květiny a křivky byly v módě před deseti lety a teď už byly zastaralé. O pár kroků dál, v Celetné, byl právě toho roku dokončen kubistický dům U Černé Matky Boží. Časopis Styl dokonce zavedl stálou rubriku jen na to, co je na Obecním domě špatně.\n\nMucha měl jiné starosti. V létě pořádal [[link:call-me-brother-1862]]Sokol[[/link]] v Praze velký slet a on k němu udělal plakát. Jeho dívka tentokrát neprodávala šampaňské. Má červený plášť a na hlavě korunu z městských hradeb. Je to Praha.\n\nZačal také pracovat na Slovanské epopeji. Největší plátna jsou osm metrů široká a šest metrů vysoká, a tak si pro ně pronajal sál na zámku Zbiroh. Město si spočítalo, jak velkou galerii by muselo postavit, a poprosilo ho, jestli by nemohl malovat o něco menší. Odpověděl:\n\n[[quote:1]]\n\nV prosinci 1912 byly první tři obrazy slavnostně předány Praze. Zůstaly ale na zámku, protože další teprve vznikaly a všechny měly ladit. [[b]]Mucha nechtěl peníze. Chtěl jen, aby pro ně Praha postavila galerii. Dodnes žádná nestojí.[[/b]]\n\nAle to předbíháme. Roku 1914 Mucha na zámku pořád ještě maloval svou epopej. Na jiném zámku nedaleko Prahy se chystaly rozkvést růže.",
+      "de": "1878 bewarb sich der achtzehnjährige Alfons Mucha an der Prager Kunstakademie und wurde abgelehnt. Nach der Biografie, die sein Sohn schrieb, gab er nicht auf und klopfte bei einem Professor an. Fünf Minuten später stand er wieder draußen. Maler gebe es viele, aber nur sehr wenig Geld, soll der Professor gesagt haben. Er solle sich lieber eine andere Arbeit suchen, in der er es weiter bringe.\n\nEr ging nach Wien, dann nach München und lebte schließlich in Paris von Illustrationen. Am 26. Dezember 1894 kam eine Druckerei mit einem Auftrag zu ihm. Der große Star Sarah Bernhardt brauchte ein Plakat für ihr Stück „Gismonda“, und am Neujahrsmorgen musste es in den Straßen hängen. Mucha sagte zu. Als die Plakate klebten, lösten manche sie nachts wieder ab, und andere bestachen gleich die Plakatkleber. [[b]]Er war vierunddreißig und über Nacht berühmt.[[/b]]\n\nVon da an waren seine langhaarigen Mädchen überall und warben für Champagner, Kekse und Zigarettenpapier. Für die Weltausstellung von 1900 übernahm er die Ausstattung des bosnischen Pavillons und reiste dafür durch den Balkan, doch ihm wurde immer unwohler. In einem Brief an einen Freund beschrieb er eine Mitternacht in seinem Atelier:\n\n[[quote:0]]\n\nEin Schwur allein genügte nicht, er brauchte auch Geld. Seit 1904 fuhr er mehrmals nach Amerika, unterrichtete, porträtierte reiche Leute und fand schließlich Charles Crane. Dessen Familie war mit Wasserrohren reich geworden, er selbst aber begeisterte sich für die Slawen. Er versprach, zwanzig riesige Bilder über ihre Geschichte zu bezahlen, die dann Prag geschenkt werden sollten.\n\nIn Prag baute man damals neben dem Pulverturm das Gemeindehaus, um zu zeigen, was die Tschechen konnten. Die Firmen mussten billig sein, und sie mussten tschechisch sein. Die Prager Wirte protestierten, weil sie fürchteten, die Restaurants im Haus würden ihnen die Gäste wegnehmen. Die beiden Architekten zerstritten sich so sehr, dass sie am Ende nur noch schriftlich miteinander verkehrten. [[b]]Und als das Haus fertig war, hatte es doppelt so viel gekostet wie geplant.[[/b]]\n\nMucha hatte dem Bürgermeister schon Jahre zuvor gesagt, er würde dort gern ohne Honorar malen, wenn die Stadt Farben, Leinwand und Gerüst bezahlte. 1909 bekam er den Auftrag, ohne Ausschreibung. Die Prager Künstler waren wütend. Über zwanzig Jahre hatte der Mann in Paris gelebt, nun kam er zurück, nahm ihnen die Arbeit weg und verlangte nicht einmal etwas dafür! [[b]]Einst hatte ein Professor geklagt, es gebe zu viele Maler und zu wenig Geld. Jetzt kam ein Maler, der kein Geld wollte, und das war noch schlimmer.[[/b]]\n\nAm Ende gaben beide Seiten nach. Mucha sollte den Bürgermeistersaal ausmalen und die anderen Räume den anderen überlassen. In diesem einen Raum machte er dafür alles selbst. An der Decke stehen die Slawen im Kreis unter einem Adler mit ausgebreiteten Schwingen. Ringsum sind Gestalten der tschechischen Geschichte zu sehen, jede steht für eine Tugend: Hus für Gerechtigkeit, Žižka für Kampfgeist, Comenius für Treue. Auch die Fenster, die Vorhänge, die Lampen und sogar die Heizungsgitter sind von ihm.\n\nIm Januar 1912 durfte das Publikum zum ersten Mal hinein. Die jungen Architekten schüttelten den Kopf. All die Blumen und Kurven waren vor zehn Jahren Mode gewesen, jetzt waren sie veraltet. Ein paar Schritte weiter, in der Celetná, wurde in genau diesem Jahr das kubistische Haus zur Schwarzen Madonna fertig. Die Zeitschrift „Styl“ richtete sogar eine feste Rubrik ein, nur um am Gemeindehaus herumzukritteln.\n\nMucha hatte anderes zu tun. In diesem Sommer hielt der [[link:call-me-brother-1862]]Sokol[[/link]] in Prag sein großes Fest ab, und er entwarf das Plakat. Diesmal verkaufte sein Mädchen keinen Champagner. Sie trägt einen roten Umhang und eine Krone aus Stadtmauern. Sie ist Prag.\n\nAuch das „Slawische Epos“ hatte er begonnen. Die größten Bilder sind acht Meter breit und sechs Meter hoch, deshalb mietete er im Schloss Zbiroh einen Saal. Die Stadt rechnete aus, wie groß das Ausstellungsgebäude werden müsste, und bat ihn, etwas kleiner zu malen. Er antwortete:\n\n[[quote:1]]\n\nIm Dezember 1912 wurden die ersten drei Bilder Prag feierlich übergeben. Sie blieben trotzdem im Schloss, denn die übrigen fehlten noch, und alle sollten zusammenpassen. [[b]]Mucha wollte kein Geld. Er wollte nur, dass Prag ein eigenes Haus für die Bilder baut. Es gibt bis heute keines.[[/b]]\n\nAber das greift vor. 1914 malte Mucha im Schloss noch immer an seinem Epos. In einem anderen Schloss, nicht weit von Prag, wollten gerade die Rosen aufblühen."
+    }
+  },
+  // Sources: cs.wikipedia Mánesův most (name, opening 11 March 1914); Š. Švácha, medium.seznam.cz
+  // (barbed wire, signs, fines, village, Kisch and the fish, after Galandauer 1993); Národní listy
+  // 30 June 1914 (three open days); dvojka.rozhlas.cz 1180 (Kaiser's visit, departure 23 June);
+  // cs/de.wikipedia Sophie Chotek (locket, precedence); the 1904 letter after Archduke of Sarajevo
+  // via pbs.org and spartacus-educational. The archduke's presence at the bridge is not recorded.
+  {
+    "slug": "open-for-three-days-1914",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The heir to the throne fences himself in with barbed wire. Then, one June, he opens the gates.",
+      "cz": "Následník trůnu se obehnal ostnatým drátem. A pak jednou v červnu otevřel brány.",
+      "zh": "皇储用铁丝网把自己围了起来。有一年六月，他忽然打开了大门。",
+      "de": "Der Thronfolger umgibt sich mit Stacheldraht. Dann öffnet er in einem Juni die Tore."
+    },
+    "imageCaptions": [
+      {
+        "en": "June 1914, the garden of Konopiště is open to everyone. Franz Ferdinand and Sophie stroll among the visitors, and by the gate the “No Entry” sign is still standing.",
+        "cz": "Červen 1914, zahrada na Konopišti je otevřená všem. František Ferdinand a Žofie se procházejí mezi návštěvníky a u brány pořád stojí tabulka „Zakázaná cesta“.",
+        "zh": "1914年6月，科诺皮什捷的花园向所有人开放。斐迪南和索菲挽着手在游客中间散步，大门边，“禁止通行”的牌子还立在那里。",
+        "de": "Juni 1914, der Garten von Konopischt steht allen offen. Franz Ferdinand und Sophie spazieren zwischen den Besuchern, und am Tor steht noch immer das Schild „Verbotener Weg“."
+      }
+    ],
+    "images": [
+      "/history/open-for-three-days-1914.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "By far the cleverest thing I ever did in my life was to marry my Soph. She is everything to me: my wife, my adviser, my doctor, in a word: my entire happiness.",
+          "cz": "Zdaleka nejchytřejší věc, jakou jsem v životě udělal, bylo, že jsem se oženil se svou Soph. Je pro mě vším: mou ženou, mou rádkyní, mým lékařem, jedním slovem: celým mým štěstím.",
+          "zh": "我这辈子做过的最聪明的事，就是娶了我的索菲。她是我的一切：我的妻子，我的顾问，我的医生，一句话，我全部的幸福。",
+          "de": "Das weitaus Klügste, was ich in meinem Leben getan habe, war, meine Soph zu heiraten. Sie ist alles für mich: meine Frau, meine Beraterin, mein Arzt, mit einem Wort: mein ganzes Glück."
+        },
+        "attribution": {
+          "en": "Franz Ferdinand to his stepmother Maria Theresa, 1904",
+          "cz": "František Ferdinand nevlastní matce Marii Terezii, 1904",
+          "zh": "弗朗茨·斐迪南写给继母玛丽亚·特蕾莎的信，1904年",
+          "de": "Franz Ferdinand an seine Stiefmutter Maria Theresia, 1904"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Konopiště",
+          "description": {
+            "en": "Inside Franz Ferdinand's castle (Rick Steves' Europe, YouTube)",
+            "cz": "Na zámku Františka Ferdinanda (Rick Steves' Europe, YouTube, anglicky)",
+            "zh": "走进斐迪南的城堡（Rick Steves' Europe，YouTube，英语）",
+            "de": "Im Schloss Franz Ferdinands (Rick Steves' Europe, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=C1m04nEsJEw"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "Konopiště Castle and its gardens (Wikipedia)",
+            "cz": "Zámek Konopiště a jeho zahrady (Wikipedie, anglicky)",
+            "zh": "科诺皮什捷城堡和它的花园（维基百科，英语）",
+            "de": "Schloss Konopischt und seine Gärten (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Konopi%C5%A1t%C4%9B"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-konopiste",
+        "relation": {
+          "en": "The couple's home. In June 1914 its gardens were open to everyone for three days.",
+          "cz": "Domov obou manželů. V červnu 1914 byly zdejší zahrady na tři dny otevřené všem.",
+          "zh": "夫妻俩的家。1914年6月，这里的花园对所有人开放了三天。",
+          "de": "Das Zuhause des Paares. Im Juni 1914 standen die Gärten drei Tage lang allen offen."
+        }
+      },
+      {
+        "slug": "manesuv-most",
+        "relation": {
+          "en": "It opened in March 1914 as the Archduke Franz Ferdinand Bridge.",
+          "cz": "V březnu 1914 byl otevřen jako most arcivévody Františka Ferdinanda.",
+          "zh": "1914年3月通车，当时叫弗朗茨·斐迪南大公桥。",
+          "de": "Im März 1914 als Erzherzog-Franz-Ferdinand-Brücke eröffnet."
+        }
+      },
+      {
+        "slug": "mytni-domek-rudolfovy-lavky",
+        "relation": {
+          "en": "The toll house of the old footbridge named after Crown Prince Rudolf.",
+          "cz": "Mýtní domek staré lávky pojmenované po korunním princi Rudolfovi.",
+          "zh": "从前鲁道夫桥的收费小屋，桥没了，它还在。",
+          "de": "Das Mauthaus des alten Stegs, der nach Kronprinz Rudolf hieß."
+        }
+      },
+      {
+        "slug": "vejir-zofie-chotkove",
+        "relation": {
+          "en": "A monument to Sophie Chotek, in the shape of a lady-in-waiting's fan.",
+          "cz": "Pomník Žofie Chotkové v podobě vějíře dvorní dámy.",
+          "zh": "索菲·霍泰克的纪念碑，形状是一把宫廷女官的扇子。",
+          "de": "Ein Denkmal für Sophie Chotek in Form des Fächers einer Hofdame."
+        }
+      }
+    ],
+    "startYear": 1914.45,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sophie,_Duchess_of_Hohenberg",
+    "title": {
+      "en": "The Heir's Garden, Open for Three Days",
+      "cz": "Následníkova zahrada, tři dny otevřeno",
+      "zh": "皇储的花园开放三天",
+      "de": "Der Garten des Thronfolgers, drei Tage geöffnet"
+    },
+    "year": {
+      "en": "1914",
+      "cz": "1914",
+      "zh": "1914年",
+      "de": "1914"
+    },
+    "summary": {
+      "en": "On 11 March 1914 a new bridge opened beside the Rudolfinum. It replaced a chain footbridge named after Crown Prince Rudolf. But Rudolf had been dead for twenty-five years, so the new bridge got the name of the new heir. It was called the Archduke Franz Ferdinand Bridge, in honour of his fiftieth birthday.\n\nEmperor Franz Joseph was already eighty-three. Barring accidents, Franz Ferdinand would take over when he died and become the new emperor.\n\nThe mayor made a speech and paid tribute to the Emperor and his heir. Everybody sang the Austrian anthem and the Czech one, and walked across together. [[b]]It was all very dignified. But the Czechs did not much like their future emperor.[[/b]]\n\nHis official residence was the Belvedere in Vienna, but he much preferred Konopiště Castle, only forty kilometres south-east of Prague. It had electric light, a lift, and walls covered with antlers. He could not stop hunting, and his diaries count more than 270,000 animals. To have some peace he bought the village next door and pulled it down. Barbed wire went up along the roads, and so did signs saying “No Entry”, with the German above the Czech. You could be fined for sitting down by the road or picking a wild rose.\n\nBehind his own door he was a different man. It was at a ball in Prague, people say, that he met Sophie Chotek, granddaughter of [[link:cattle-first-1841]]the Count Chotek who built the chain bridge[[/link]]. She was lady-in-waiting to an archduchess, and Franz Ferdinand began to visit the archduchess very often. The lady was delighted. She thought he was interested in her daughter. Then one day he left a locket behind. She opened it, [[b]]and inside was a picture of the lady-in-waiting.[[/b]]\n\nThere was uproar. By the rules of the family, the heir could only marry into a royal house, and a count's daughter would not do. Franz Ferdinand said he would marry her or nobody. In 1900 the old Emperor finally gave in, on condition that the children would never inherit the throne. He did not come to the wedding. At court in Vienna Sophie had to walk behind every archduchess, even the ones who were still being carried.\n\nAt Konopiště there were no such rules, and it felt more like home to him than Vienna ever did. In 1904 he wrote to his stepmother:\n\n[[quote:0]]\n\nHe was proudest of his rose garden. The reporter Kisch had a story about it. One year a flood broke the dam of a fishpond, and gendarmes stood guard over the dead fish so that nobody would take any. The archduke wanted them as fertiliser for his roses.\n\nOn 12 June 1914 the German Kaiser, Wilhelm II, came to see the roses and brought the head of his navy with him. When the guests had gone, Franz Ferdinand did something nobody expected. [[b]]He opened the garden gates and let everyone in, for three whole days.[[/b]]\n\nThey came from Prague by train, by car and by carriage. They walked along paths where they were normally not allowed, and saw at last what was behind the barbed wire. Franz Ferdinand and Sophie strolled among them. He looked very pleased, the papers said.\n\nOn 23 June the couple left Konopiště. Franz Ferdinand was going to Bosnia to watch the army's manoeuvres. He was travelling as a soldier, so the rules of the court did not apply, [[b]]and Sophie could sit beside him.[[/b]]",
+      "cz": "Dne 11. března 1914 byl vedle Rudolfina otevřen nový most. Nahradil řetězovou lávku pojmenovanou po korunním princi Rudolfovi. Rudolf byl ale už pětadvacet let mrtvý, a tak dostal nový most jméno nového následníka. Jmenoval se most arcivévody Františka Ferdinanda, na památku jeho padesátých narozenin.\n\nCísaři Františku Josefovi bylo už třiaosmdesát. Pokud se nic nepřihodí, nastoupí po jeho smrti František Ferdinand a říše bude mít nového císaře.\n\nStarosta pronesl řeč a vzdal hold císaři i následníkovi, zazpívala se rakouská a česká hymna a všichni společně přešli na druhý břeh. [[b]]Bylo to velmi důstojné. Jenže Češi svého budoucího císaře zrovna v lásce neměli.[[/b]]\n\nÚřední sídlo měl ve vídeňském Belvederu, ale mnohem raději byl na zámku Konopiště, jen čtyřicet kilometrů jihovýchodně od Prahy. Měl tam elektrické světlo, výtah a zdi plné paroží. Bez lovu nemohl být a v denících napočítal přes 270 tisíc kusů zvěře. Aby měl klid, koupil sousední vesnici a dal ji zbourat. Podél cest se objevil ostnatý drát a tabulky „Zakázaná cesta“, německy nahoře a česky pod tím. Pokutu mohl člověk dostat i za to, že si sedl k cestě nebo utrhl šípkovou růži.\n\nDoma to byl jiný člověk. Prý na plese v Praze poznal Žofii Chotkovou, vnučku [[link:cattle-first-1841]]hraběte Chotka, který postavil řetězový most[[/link]]. Byla dvorní dámou jedné arcivévodkyně a František Ferdinand tam začal jezdit nápadně často. Arcivévodkyně byla nadšená, myslela si, že má zájem o její dceru. Jednou tam ale zapomněl medailon. Otevřela ho [[b]]a uvnitř byla podobenka dvorní dámy.[[/b]]\n\nStrhla se bouře. Podle rodinných pravidel se následník směl oženit jen do panovnického rodu a hraběnka nestačila. František Ferdinand prohlásil, že buď ona, nebo žádná. Roku 1900 starý císař konečně svolil, ale jen pod podmínkou, že děti nikdy nezdědí trůn. Na svatbu nepřijel. U dvora ve Vídni musela Žofie chodit za všemi arcivévodkyněmi, i za těmi, které ještě někdo nesl v náručí.\n\nNa Konopišti taková pravidla neplatila, a tak se tam cítil doma víc než ve Vídni. Roku 1904 napsal nevlastní matce:\n\n[[quote:0]]\n\nNejvíc si zakládal na růžové zahradě. Reportér Kisch o ní vyprávěl jednu historku. Jednou povodeň protrhla hráz rybníka a četníci hlídali leklé ryby, aby si je lidé neodnášeli. Arcivévoda je chtěl jako hnojivo ke svým růžím.\n\nDne 12. června 1914 se na růže přijel podívat německý císař Vilém II. a přivezl s sebou i šéfa svého námořnictva. Když hosté odjeli, udělal František Ferdinand něco, co nikdo nečekal. [[b]]Otevřel brány zahrad a pustil dovnitř všechny, na celé tři dny.[[/b]]\n\nZ Prahy přijížděli vlakem, autem i kočárem. Chodili po cestách, kam jindy nesměli, a konečně viděli, co je za ostnatým drátem. František Ferdinand se Žofií se procházeli mezi nimi. Podle novin měl z toho velikou radost.\n\nDne 23. června manželé z Konopiště odjeli. František Ferdinand měl v Bosně sledovat vojenské manévry. Cestoval jako voják, takže dvorská pravidla neplatila [[b]]a Žofie směla sedět vedle něj.[[/b]]",
+      "zh": "1914年3月11日，鲁道夫音乐厅旁边的新桥通车了。这里原来有一座铁链人行桥，叫鲁道夫桥，用的是皇储鲁道夫的名字。可是鲁道夫二十五年前就死了，新桥就用了新皇储的名字：弗朗茨·斐迪南大公桥，纪念他五十岁生日。\n\n皇帝弗朗茨·约瑟夫已经八十三岁了。不出意外的话，等他去世，斐迪南就会接他的班，成为帝国的新皇帝。\n\n市长讲了话，向皇帝和皇储致敬，大家唱了奥地利国歌和捷克国歌，一起走到对岸。[[b]]场面很体面，只是捷克人不怎么喜欢这位未来的皇帝。[[/b]]\n\n他在维也纳有官邸美景宫，可他更喜欢待在布拉格东南四十公里的科诺皮什捷城堡。城堡里有电灯，有电梯，墙上挂满鹿角。他打猎上了瘾，日记里记的猎物有二十七万多只。为了清静，他把旁边的村子买下来拆掉，路边拉上铁丝网，竖起牌子：“禁止通行”，德语写在捷克语前面。在路边坐一坐，摘一朵野玫瑰，都要罚款。\n\n关起门来，他却是另一个人。据说在布拉格的一次舞会上，他认识了索菲·霍泰克，[[link:cattle-first-1841]]修铁链桥的霍泰克伯爵[[/link]]是她祖父。索菲在一位大公夫人身边当女官，斐迪南就老往那位夫人家里跑。夫人很高兴，以为他看上了自己的女儿。直到有一天，他把一个挂坠盒落在了那里。夫人打开一看，[[b]]里面是女官的照片。[[/b]]\n\n皇室闹翻了天。按规矩，皇储只能娶别国王室的女儿，伯爵小姐不够格。斐迪南说，不是她，他就不结婚。1900年，老皇帝总算点了头，条件是孩子不能继承皇位。婚礼他没有来。在维也纳的正式场合，索菲得走在所有女大公后面，连还抱在怀里的都排在她前头。\n\n科诺皮什捷没有这些规矩。所以比起维也纳，他觉得这里才更像自己的家。1904年，他在信里告诉继母：\n\n[[quote:0]]\n\n他最得意的是玫瑰园。记者基希讲过一件事：有一年发大水，冲垮了鱼塘，宪兵守着满地的死鱼，不许老百姓捡。原来皇储要拿它们给玫瑰当肥料。\n\n1914年6月12日，德国皇帝威廉二世专程来看玫瑰，还带着他的海军大臣。客人走后，斐迪南做了一件谁也没想到的事。[[b]]他打开花园的大门，让所有人都进来，一连三天。[[/b]]\n\n火车、汽车、马车，从布拉格来了一批又一批人。他们走在平时不许走的路上，这才知道铁丝网后面藏着什么。斐迪南和索菲也在人群里散步，据报纸说，他看上去非常高兴。\n\n6月23日，夫妻俩离开了科诺皮什捷。斐迪南要去波斯尼亚检阅军队演习。这一趟他是以军人的身份去的，宫廷的规矩管不着，[[b]]索菲可以坐在他身边。[[/b]]",
+      "de": "Am 11. März 1914 wurde neben dem Rudolfinum eine neue Brücke eröffnet. Sie ersetzte einen Kettensteg, der nach Kronprinz Rudolf hieß. Rudolf war aber schon seit fünfundzwanzig Jahren tot, und so bekam die neue Brücke den Namen des neuen Thronfolgers. Sie hieß Erzherzog-Franz-Ferdinand-Brücke, zur Erinnerung an seinen fünfzigsten Geburtstag.\n\nKaiser Franz Joseph war schon dreiundachtzig. Wenn nichts dazwischenkam, würde Franz Ferdinand nach seinem Tod übernehmen und der neue Kaiser werden.\n\nDer Bürgermeister hielt eine Rede und huldigte dem Kaiser und dem Thronfolger, man sang die österreichische und die tschechische Hymne und ging gemeinsam ans andere Ufer. [[b]]Es war alles sehr würdevoll. Nur mochten die Tschechen ihren künftigen Kaiser nicht besonders.[[/b]]\n\nSeine offizielle Residenz war das Belvedere in Wien, viel lieber aber war er auf Schloss Konopischt, nur vierzig Kilometer südöstlich von Prag. Dort gab es elektrisches Licht, einen Aufzug und Wände voller Geweihe. Vom Jagen konnte er nicht lassen, in seinen Tagebüchern sind über 270.000 Tiere verzeichnet. Um seine Ruhe zu haben, kaufte er das Nachbardorf und ließ es abreißen. An den Straßen wurde Stacheldraht gezogen, und Schilder erschienen: „Verbotener Weg“, oben deutsch, darunter tschechisch. Eine Strafe drohte schon dem, der sich an den Wegrand setzte oder eine wilde Rose pflückte.\n\nZu Hause war er ein anderer Mensch. Auf einem Ball in Prag, so heißt es, lernte er Sophie Chotek kennen, die Enkelin [[link:cattle-first-1841]]des Grafen Chotek, der die Kettenbrücke gebaut hatte[[/link]]. Sie war Hofdame bei einer Erzherzogin, und Franz Ferdinand kam dort nun auffallend oft zu Besuch. Die Erzherzogin war entzückt, sie glaubte, er interessiere sich für ihre Tochter. Eines Tages aber ließ er ein Medaillon liegen. Sie öffnete es, [[b]]und darin war ein Bild der Hofdame.[[/b]]\n\nDie Empörung war groß. Nach den Hausgesetzen durfte der Thronfolger nur in ein Herrscherhaus einheiraten, eine Grafentochter genügte nicht. Franz Ferdinand erklärte: sie oder keine. 1900 gab der alte Kaiser endlich nach, unter der Bedingung, dass die Kinder nie den Thron erben würden. Zur Hochzeit kam er nicht. Am Wiener Hof musste Sophie hinter allen Erzherzoginnen gehen, auch hinter denen, die noch auf dem Arm getragen wurden.\n\nIn Konopischt galten solche Regeln nicht, und so fühlte er sich dort mehr zu Hause als in Wien. 1904 schrieb er seiner Stiefmutter:\n\n[[quote:0]]\n\nAm stolzesten war er auf seinen Rosengarten. Der Reporter Kisch wusste dazu eine Geschichte. Einmal riss ein Hochwasser den Damm eines Fischteichs ein, und Gendarmen bewachten die toten Fische, damit niemand welche mitnahm. Der Erzherzog wollte sie als Dünger für seine Rosen.\n\nAm 12. Juni 1914 kam der deutsche Kaiser Wilhelm II., um sich die Rosen anzusehen, und brachte den Chef seiner Marine mit. Als die Gäste fort waren, tat Franz Ferdinand etwas, womit niemand gerechnet hatte. [[b]]Er öffnete die Gartentore und ließ alle herein, drei ganze Tage lang.[[/b]]\n\nAus Prag kamen sie mit dem Zug, mit dem Auto und mit der Kutsche. Sie gingen auf Wegen, die ihnen sonst verboten waren, und sahen endlich, was hinter dem Stacheldraht lag. Franz Ferdinand und Sophie spazierten mitten unter ihnen. Er sah sehr zufrieden aus, schrieben die Zeitungen.\n\nAm 23. Juni verließ das Paar Konopischt. Franz Ferdinand sollte in Bosnien Manöver der Armee beobachten. Er reiste als Soldat, da galten die Regeln des Hofes nicht, [[b]]und Sophie durfte neben ihm sitzen.[[/b]]"
+    }
+  },
+  // Sources: en/de/cs.wikipedia Attentat (six assassins, poison, 13 cm river, town hall, governor's
+  // remark, Harrach on the left, last words, bullet at Konopiště); eyewitnesstohistory.com (Harrach);
+  // de.wikipedia Franz Ferdinand (burial at Artstetten settled beforehand); Marie Valerie's diary via
+  // roadstothegreatwar; Národní listy 30 June 1914 via researchwriter.cz. Left out on purpose: the
+  // coffin placed lower and the lady-in-waiting's gloves, which cs.wikipedia (Sophie) calls untrue.
+  {
+    "slug": "a-wrong-turn-1914",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The heir to the throne wants to go to the hospital instead. Everybody is told except the driver.",
+      "cz": "Následník trůnu chce jet jinudy, do nemocnice. Jen řidiči to nikdo neřekl.",
+      "zh": "皇储临时改道去医院，偏偏没有人告诉司机。",
+      "de": "Der Thronfolger will lieber ins Krankenhaus fahren. Nur dem Fahrer sagt es keiner."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague, the afternoon of 28 June 1914. By the Rudolfinum people fight for the special editions, and one man points at the bridge named after Franz Ferdinand. Top left: Sarajevo, a moment before the shots.",
+        "cz": "Praha, odpoledne 28. června 1914. U Rudolfina se lidé perou o zvláštní vydání a jeden pán ukazuje na most pojmenovaný po Františku Ferdinandovi. Vlevo nahoře Sarajevo, chvíli před výstřely.",
+        "zh": "1914年6月28日下午，布拉格。鲁道夫音乐厅旁，人们争抢号外，有人指着那座以斐迪南命名的桥。左上角是萨拉热窝，枪响前的一刻。",
+        "de": "Prag, am Nachmittag des 28. Juni 1914. Am Rudolfinum reißt man sich um die Extrablätter, und ein Herr zeigt auf die Brücke, die nach Franz Ferdinand heißt. Links oben Sarajevo, kurz vor den Schüssen."
+      }
+    ],
+    "images": [
+      "/history/a-wrong-turn-1914.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "Sophie, Sophie! Don't die! Stay alive for our children!",
+          "cz": "Žofinko, Žofinko! Neumírej! Zůstaň naživu pro naše děti!",
+          "zh": "索菲，索菲！不要死！为了我们的孩子，活下去！",
+          "de": "Sopherl! Sopherl! Sterbe nicht! Bleibe am Leben für unsere Kinder!"
+        },
+        "attribution": {
+          "en": "Franz Ferdinand's words, as Count Harrach remembered them",
+          "cz": "Slova Františka Ferdinanda, jak si je zapamatoval hrabě Harrach",
+          "zh": "弗朗茨·斐迪南的话，据哈拉赫伯爵回忆",
+          "de": "Worte Franz Ferdinands nach der Erinnerung des Grafen Harrach"
+        }
+      },
+      {
+        "text": {
+          "en": "A great many people in Prague remembered that only a fortnight ago they had had a rare opportunity: they saw the heir, Franz Ferdinand, at his splendid seat of Konopiště.",
+          "cz": "Přečetní Pražané vzpomenuli, že před 14 dny naskytla se jim vzácná příležitost, spatřili následníka Františka Ferdinanda v jeho nádherném sídle Konopišti.",
+          "zh": "许多布拉格人想起，就在十四天以前，他们还有过一次难得的机会，在富丽堂皇的科诺皮什捷见到了皇储弗朗茨·斐迪南。",
+          "de": "Zahlreiche Prager erinnerten sich, dass sich ihnen vor vierzehn Tagen eine seltene Gelegenheit geboten hatte: Sie sahen den Thronfolger Franz Ferdinand auf seinem prächtigen Sitz Konopischt."
+        },
+        "attribution": {
+          "en": "Národní listy, 30 June 1914",
+          "cz": "Národní listy, 30. června 1914",
+          "zh": "《民族报》，1914年6月30日",
+          "de": "Národní listy, 30. Juni 1914"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Sarajevo",
+          "description": {
+            "en": "28 June 1914, hour by hour (Extra History, YouTube)",
+            "cz": "28. červen 1914 hodinu po hodině (Extra History, YouTube, anglicky)",
+            "zh": "1914年6月28日这一天的经过（Extra History，YouTube，英语）",
+            "de": "Der 28. Juni 1914, Stunde für Stunde (Extra History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=kyCmh9G1fpo"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "The assassination in Sarajevo (Wikipedia)",
+            "cz": "Atentát v Sarajevu (Wikipedie, anglicky)",
+            "zh": "萨拉热窝刺杀事件（维基百科，英语）",
+            "de": "Das Attentat von Sarajevo (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-konopiste",
+        "relation": {
+          "en": "The couple's home. One of the bullets from Sarajevo is on display here.",
+          "cz": "Domov obou manželů. Je tu vystavena jedna z kulek ze Sarajeva.",
+          "zh": "夫妻俩的家。萨拉热窝的一颗子弹，如今就陈列在这里。",
+          "de": "Das Zuhause des Paares. Eine der Kugeln von Sarajevo ist hier ausgestellt."
+        }
+      },
+      {
+        "slug": "manesuv-most",
+        "relation": {
+          "en": "In 1914 it was still called the Archduke Franz Ferdinand Bridge.",
+          "cz": "Roku 1914 se ještě jmenoval most arcivévody Františka Ferdinanda.",
+          "zh": "1914年，它还叫弗朗茨·斐迪南大公桥。",
+          "de": "1914 hieß sie noch Erzherzog-Franz-Ferdinand-Brücke."
+        }
+      },
+      {
+        "slug": "vejir-zofie-chotkove",
+        "relation": {
+          "en": "Sophie's monument in Prague, a few steps from the Castle.",
+          "cz": "Žofiin pražský pomník, pár kroků od Hradu.",
+          "zh": "索菲在布拉格的纪念碑，离城堡只有几步路。",
+          "de": "Sophies Denkmal in Prag, wenige Schritte von der Burg."
+        }
+      }
+    ],
+    "startYear": 1914.48,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+    "title": {
+      "en": "A Wrong Turn",
+      "cz": "Špatná odbočka",
+      "zh": "拐错了一个弯",
+      "de": "Falsch abgebogen"
+    },
+    "year": {
+      "en": "1914",
+      "cz": "1914",
+      "zh": "1914年",
+      "de": "1914"
+    },
+    "summary": {
+      "en": "28 June 1914 was a Sunday. Franz Ferdinand and Sophie drove into Sarajevo, the capital of Bosnia, in an open car, [[link:open-for-three-days-1914]]side by side[[/link]]. Among the people watching along the river there were six assassins.\n\nMost of them were Bosnian Serbs. In 1878 Austria-Hungary had marched into Bosnia, and in 1908 it simply annexed it. Nobody asked the people who lived there. Many Serbs dreamed of one country together with the Kingdom of Serbia next door, and the Emperor was the man who stood in the way. And 28 June was a day that mattered to them. It was the anniversary of the Battle of Kosovo, lost to the Turks more than five hundred years before. [[b]]On that day of all days the next emperor came driving into town in an open car.[[/b]]\n\nThe cars came past. The first assassin did nothing. He said later that he had not been able to tell which car was the heir's. The second did nothing either. The third simply asked a policeman, [[b]]and the policeman told him.[[/b]]\n\nHe threw a bomb at the car. The driver saw something flying towards him and stepped on the accelerator. The bomb bounced off the folded roof and went off under the next car. The couple had escaped. The wounded were two officers of their party and more than a dozen people who had come to watch.\n\nThe man who had thrown it swallowed poison and jumped into the river. [[b]]But the poison was old and only made him sick, and after a hot, dry summer the river was thirteen centimetres deep.[[/b]]\n\nAt the town hall the mayor began to read out his speech of welcome. Franz Ferdinand interrupted him: “Mr. Mayor, I came here on a visit and I am greeted with bombs. It is outrageous!” Sophie whispered something in his ear. He was quiet for a moment, and then he told the mayor: “Now you may speak.” When his own turn came, his speech had to be fetched from the damaged car. The blood on the paper was still wet.\n\nSomebody suggested that he should wait until troops had been brought into the city. The governor of Bosnia was offended: “Do you think that Sarajevo is full of assassins?” [[b]]Of the six, only one had been caught.[[/b]]\n\nFranz Ferdinand wanted to visit the wounded in hospital, and Sophie went with him. The governor changed the route: they would keep out of the crowded centre and drive straight on along the river. Count Harrach was still uneasy. He stood on the running board on the left side of the car, to shield him with his own body.\n\nBut nobody told the driver about the new route. That would have been the job of the governor's adjutant, but he had been wounded by the bomb that morning and was lying in hospital. The car turned off as first planned, the governor shouted, and the driver braked. The place where he stopped was the place where Gavrilo Princip, nineteen years old, was standing. [[b]]He was on the right side of the car.[[/b]] He fired twice. One bullet hit Franz Ferdinand and the other hit Sophie.\n\nThe count heard Franz Ferdinand say:\n\n[[quote:0]]\n\nThe count asked him if he was in pain. “It is nothing,” he said. He said it six or seven times, more faintly each time. [[b]]Before noon they were both dead.[[/b]]\n\nThe news was brought to the Emperor, who was eighty-three. His daughter wrote in her diary that he had tears in his eyes when he spoke of the three orphans, but that his nephew's death had not struck him personally. [[b]]For him, he said, it was one great worry less.[[/b]]\n\nThe Habsburgs were buried in the Imperial Crypt in Vienna, and there was no place in it for Sophie. Franz Ferdinand had settled that long before. He would not go there either. He would be buried with her at Artstetten, his own castle. [[b]]The two stone coffins stand next to each other, still side by side.[[/b]]\n\nPrague heard on Sunday afternoon. The next day black flags hung from the public buildings, and crowds stood outside the newspaper offices from early morning until late at night. One paper alone printed two hundred thousand copies of its special editions. Národní listy wrote:\n\n[[quote:1]]\n\nThe new bridge that bore his name had been open for little more than three months. [[b]]Once again Prague had a bridge named after a dead heir.[[/b]]",
+      "cz": "28. červen 1914 byla neděle. František Ferdinand a Žofie vjeli v otevřeném autě, [[link:open-for-three-days-1914]]jeden vedle druhého[[/link]], do Sarajeva, hlavního města Bosny. Mezi lidmi, kteří se přišli podívat na nábřeží, stálo šest atentátníků.\n\nVětšinou to byli bosenští Srbové. Roku 1878 vtáhla do Bosny rakousko-uherská armáda a roku 1908 ji monarchie prostě připojila. Místních se nikdo neptal. Mnozí Srbové snili o jednom státě se sousedním Srbským královstvím a císař byl ten, kdo jim stál v cestě. A 28. červen byl pro ně důležitý den, výročí bitvy na Kosově poli, kterou před více než pěti sty lety prohráli s Turky. [[b]]Zrovna v ten den přijel příští císař do města v otevřeném autě.[[/b]]\n\nKolona projížděla kolem. První atentátník neudělal nic. Později řekl, že nepoznal, ve kterém autě následník sedí. Neudělal nic ani druhý. Třetí se prostě zeptal strážníka [[b]]a strážník mu to řekl.[[/b]]\n\nHodil po tom autě bombu. Řidič uviděl, že k němu něco letí, a šlápl na plyn. Bomba se odrazila od stažené střechy a vybuchla pod dalším autem. Následník a jeho žena vyvázli. Zranila dva důstojníky z doprovodu a přes deset lidí, kteří se přišli podívat.\n\nMuž, který ji hodil, spolkl jed a skočil do řeky. [[b]]Jenže jed byl starý a bylo mu po něm jen zle, a po horkém, suchém létě měla řeka hloubku třináct centimetrů.[[/b]]\n\nNa radnici začal starosta číst uvítací projev. František Ferdinand ho přerušil: „Pane starosto, přijedu sem na návštěvu a vítají mě bombami! To je nehorázné!“ Žofie mu něco pošeptala do ucha. Chvíli mlčel a pak starostovi řekl: „Teď můžete mluvit.“ Když měl promluvit sám, museli mu řeč přinést z poškozeného auta. Krev na papíře ještě neoschla.\n\nKdosi navrhl, aby počkal, až do města přijde vojsko. Bosenského zemského velitele se to dotklo: „Myslíte, že je Sarajevo plné atentátníků?“ [[b]]Z těch šesti zatím chytili jednoho.[[/b]]\n\nFrantišek Ferdinand chtěl navštívit raněné v nemocnici a Žofie jela s ním. Zemský velitel změnil trasu: vyhnou se přeplněnému středu města a pojedou pořád rovně podél řeky. Hrabě Harrach přesto neměl klid. Postavil se na stupátko na levé straně auta, aby ho kryl vlastním tělem.\n\nJenže řidiči o nové trase nikdo neřekl. Měl to udělat pobočník zemského velitele, jenže toho ráno zranila bomba a ležel v nemocnici. Auto odbočilo podle původního plánu, zemský velitel vykřikl a řidič dupl na brzdu. Zastavil právě tam, kde stál devatenáctiletý Gavrilo Princip. [[b]]Stál na pravé straně auta.[[/b]] Dvakrát vystřelil. Jedna kulka zasáhla Františka Ferdinanda, druhá Žofii.\n\nHrabě slyšel, jak František Ferdinand říká:\n\n[[quote:0]]\n\nHrabě se ho zeptal, jestli má bolesti. „Nic to není,“ odpověděl. Řekl to šestkrát nebo sedmkrát, pokaždé tišeji. [[b]]Do poledne byli oba mrtví.[[/b]]\n\nZprávu přinesli třiaosmdesátiletému císaři. Jeho dcera si zapsala do deníku, že měl slzy v očích, když mluvil o třech sirotcích, ale že ho synovcova smrt osobně nezasáhla. [[b]]Pro něj, řekl, je to o jednu velkou starost méně.[[/b]]\n\nHabsburkové se pohřbívali v císařské hrobce ve Vídni a pro Žofii v ní místo nebylo. František Ferdinand to vyřešil už dávno předtím. Nepůjde tam ani on. Dá se pohřbít s ní na svém zámku Artstetten. [[b]]Obě kamenné rakve tam stojí těsně u sebe, pořád jedna vedle druhé.[[/b]]\n\nPraha se to dozvěděla v neděli odpoledne. Druhý den visely na veřejných budovách černé prapory a před redakcemi stály od časného rána do pozdní noci zástupy. Jen jedna z nich vytiskla dvě stě tisíc výtisků zvláštního vydání. Národní listy napsaly:\n\n[[quote:1]]\n\nNový most, který nesl jeho jméno, byl otevřený něco přes tři měsíce. [[b]]Praha měla zase jednou most pojmenovaný po mrtvém následníkovi.[[/b]]",
+      "zh": "1914年6月28日是个星期天。斐迪南和索菲坐着敞篷车，[[link:open-for-three-days-1914]]肩并肩[[/link]]进了波斯尼亚的首府萨拉热窝。沿河的大街上，看热闹的人群里混着六个刺客。\n\n他们大多是波斯尼亚的塞尔维亚人。1878年，奥匈帝国的军队开进波斯尼亚，1908年又干脆把它吞并了，没有人问过当地人愿不愿意。许多塞尔维亚人盼着和隔壁的塞尔维亚王国合成一个国家，皇帝就是挡在中间的那个人。偏偏6月28日又是他们很看重的日子，纪念五百多年前败给土耳其人的科索沃之战。[[b]]就在这一天，下一任皇帝坐着敞篷车进城了。[[/b]]\n\n车队开过来，第一个刺客没有动手，他后来说，自己没认出哪辆车是皇储的。第二个也没有动。第三个干脆去问旁边的警察，[[b]]警察还真告诉了他。[[/b]]\n\n他朝那辆车扔出一枚炸弹。司机看见有东西飞过来，猛踩油门。炸弹从车篷上弹开，在后面一辆车底下炸了。皇储夫妇逃过一劫，受伤的是随行的两位军官，还有路边十几个看热闹的人。\n\n扔炸弹的人吞下毒药，跳进河里。[[b]]可是毒药放得太久，只让他吐了一场。那年夏天又热又旱，河水只有十三厘米深。[[/b]]\n\n到了市政厅，市长照着稿子念欢迎词，斐迪南打断了他：“市长先生，我到这里来做客，你们却用炸弹迎接我！”索菲凑到他耳边说了句话。他静了一会儿，对市长说：“现在您可以讲了。”轮到他自己致辞时，讲稿从炸坏的那辆车上取来，纸上的血还没有干。\n\n有人劝他先别走，等军队进城再说。波斯尼亚总督很不高兴：“您以为萨拉热窝满街都是刺客吗？”[[b]]六个刺客，这时只抓住了一个。[[/b]]\n\n斐迪南要去医院看望伤员，索菲陪他一起去。总督临时改了路线：不进拥挤的市中心，沿着河边一直开。哈拉赫伯爵还是不放心，站到车左边的踏板上，用自己的身体替他挡着。\n\n可是没有人把改道的事告诉司机。本该去传话的是总督的副官，可他早上刚被炸伤，正躺在医院里。车照着原来的路线拐了弯，总督大喊走错了，司机踩下刹车。车停下的地方，正好站着十九岁的普林西普。[[b]]他在车的右边。[[/b]]他开了两枪，一枪打中斐迪南，一枪打中索菲。\n\n伯爵听见斐迪南说：\n\n[[quote:0]]\n\n伯爵问他疼不疼，他说：“没什么。”他一连说了六七遍，一遍比一遍轻。[[b]]不到中午，两个人都死了。[[/b]]\n\n消息送到八十三岁的皇帝那里。他女儿在日记里说，父亲提起三个孤儿，眼里有泪，可是侄子的死并没有让他太伤心。[[b]]他说，对他来说，倒是少了一桩大心事。[[/b]]\n\n哈布斯堡家族的人都葬在维也纳的皇家墓穴里，那里却不收索菲。斐迪南早就安排好了：他也不去，他要和索菲一起葬在自家的阿尔茨特滕城堡。[[b]]两口石棺并排放着，还是肩并肩。[[/b]]\n\n布拉格是星期天下午知道的。第二天，公共建筑都挂出黑旗，报社从清早到深夜被人围得水泄不通，光一家就印了二十万份号外。《民族报》写道：\n\n[[quote:1]]\n\n以他名字命名的那座新桥，通车才三个多月。[[b]]布拉格又有了一座纪念死去皇储的桥。[[/b]]",
+      "de": "Der 28. Juni 1914 war ein Sonntag. Franz Ferdinand und Sophie fuhren im offenen Wagen, [[link:open-for-three-days-1914]]Seite an Seite[[/link]], nach Sarajevo hinein, in die Hauptstadt Bosniens. Unter den Schaulustigen am Fluss standen sechs Attentäter.\n\nDie meisten waren bosnische Serben. 1878 war Österreich-Ungarn in Bosnien einmarschiert, und 1908 annektierte es das Land einfach. Die Menschen dort fragte niemand. Viele Serben träumten von einem gemeinsamen Staat mit dem benachbarten Königreich Serbien, und der Kaiser war der Mann, der im Weg stand. Und der 28. Juni war für sie ein wichtiger Tag, der Jahrestag der Schlacht auf dem Amselfeld, die sie über fünfhundert Jahre zuvor gegen die Türken verloren hatten. [[b]]Ausgerechnet an diesem Tag kam der nächste Kaiser im offenen Wagen in die Stadt.[[/b]]\n\nDie Wagen kamen näher. Der erste Attentäter tat nichts. Später sagte er, er habe nicht erkannt, in welchem Wagen der Thronfolger saß. Auch der zweite tat nichts. Der dritte fragte einfach einen Polizisten, [[b]]und der Polizist sagte es ihm.[[/b]]\n\nEr warf eine Bombe auf den Wagen. Der Fahrer sah etwas auf sich zufliegen und gab Gas. Die Bombe prallte vom Verdeck ab und explodierte unter dem nächsten Wagen. Das Paar war davongekommen. Verletzt wurden zwei Offiziere aus dem Gefolge und mehr als ein Dutzend Schaulustige.\n\nDer Bombenwerfer schluckte Gift und sprang in den Fluss. [[b]]Aber das Gift war alt, ihm wurde davon nur schlecht, und nach dem heißen, trockenen Sommer war der Fluss dreizehn Zentimeter tief.[[/b]]\n\nIm Rathaus begann der Bürgermeister, seine Begrüßungsrede zu verlesen. Franz Ferdinand unterbrach ihn: „Herr Bürgermeister, da kommt man nach Sarajevo, um einen Besuch zu machen, und wird mit Bomben beworfen! Das ist empörend.“ Sophie flüsterte ihm etwas ins Ohr. Er schwieg einen Augenblick, dann sagte er zum Bürgermeister: „Jetzt können Sie reden.“ Als er selbst sprechen sollte, musste man seine Rede aus dem beschädigten Wagen holen. Das Blut auf dem Papier war noch feucht.\n\nJemand schlug vor, er solle warten, bis Truppen in der Stadt seien. Der Landeschef von Bosnien war gekränkt: „Glauben Sie, Sarajevo ist voller Attentäter?“ [[b]]Von den sechsen hatte man bisher einen gefasst.[[/b]]\n\nFranz Ferdinand wollte die Verwundeten im Krankenhaus besuchen, und Sophie fuhr mit. Der Landeschef änderte die Strecke: nicht durch die überfüllte Innenstadt, sondern immer geradeaus am Fluss entlang. Graf Harrach war trotzdem nicht wohl dabei. Er stellte sich auf das Trittbrett an der linken Seite des Wagens, um ihn mit seinem Körper zu decken.\n\nNur sagte niemand dem Fahrer etwas von der neuen Strecke. Das wäre Sache des Adjutanten des Landeschefs gewesen, doch den hatte am Morgen die Bombe verletzt, und er lag im Krankenhaus. Der Wagen bog ab wie ursprünglich geplant, der Landeschef rief, der Fahrer bremste. Er hielt genau dort, wo der neunzehnjährige Gavrilo Princip stand. [[b]]Princip stand auf der rechten Seite des Wagens.[[/b]] Er schoss zweimal. Eine Kugel traf Franz Ferdinand, die andere Sophie.\n\nDer Graf hörte Franz Ferdinand sagen:\n\n[[quote:0]]\n\nDer Graf fragte ihn, ob er Schmerzen habe. „Es ist nichts“, sagte er. Er sagte es sechs- oder siebenmal, jedes Mal leiser. [[b]]Noch vor Mittag waren beide tot.[[/b]]\n\nMan brachte die Nachricht dem Kaiser, der dreiundachtzig war. Seine Tochter schrieb in ihr Tagebuch, er habe Tränen in den Augen gehabt, als er von den drei Waisen sprach, doch persönlich habe ihn der Tod des Neffen nicht getroffen. [[b]]Für ihn, sagte er, sei es eine große Sorge weniger.[[/b]]\n\nDie Habsburger wurden in der Kapuzinergruft in Wien beigesetzt, und für Sophie war dort kein Platz. Franz Ferdinand hatte das längst geregelt. Auch er wollte nicht dorthin, sondern mit ihr in seinem Schloss Artstetten begraben werden. [[b]]Die beiden Steinsärge stehen nebeneinander, noch immer Seite an Seite.[[/b]]\n\nPrag erfuhr es am Sonntagnachmittag. Am nächsten Tag hingen an den öffentlichen Gebäuden schwarze Fahnen, und vor den Zeitungsredaktionen standen von früh bis spät in die Nacht die Menschen. Eine einzige druckte zweihunderttausend Extrablätter. Die Národní listy schrieben:\n\n[[quote:1]]\n\nDie neue Brücke, die seinen Namen trug, war erst gut drei Monate offen. [[b]]Wieder einmal hatte Prag eine Brücke, die nach einem toten Thronfolger hieß.[[/b]]"
+    }
+  },
+  // July 1914: de/en.wikipedia Julikrise (holidays, ultimatum points 5 and 6 in German, Berchtold to
+  // Giesl on 7 July), wwi.lib.byu.edu (ultimatum and Serbian reply in English).
+  // Sources: de.wikisource (Bülow 1897; An Meine Völker!), researchwriter.cz (Národní listy and
+  // Národní politika 30 June 1914; the official Czech manifesto), J. Galandauer, Historická sociologie
+  // 2/2014 (parades, mayor Groš, Thun), Kafka's diary at homepage.univie.ac.at/werner.haas, Pokrok
+  // Západu 30 Dec 1914 (flag of the 28th regiment), Marie Valerie's diary via roadstothegreatwar,
+  // en.wikipedia Assassination / July Crisis / Sophie. Kafka's diary goes on to blame Jewish
+  // merchants for the parades; left out on purpose.
+  {
+    "slug": "we-dont-know-why-1914",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A car takes a wrong turn in Sarajevo, and in Prague the men are called up.",
+      "cz": "V Sarajevu špatně odbočí auto a v Praze muži rukují.",
+      "zh": "萨拉热窝有辆车拐错了弯，布拉格的男人们就得去当兵了。",
+      "de": "In Sarajevo biegt ein Wagen falsch ab, und in Prag müssen die Männer einrücken."
+    },
+    "imageCaptions": [
+      {
+        "en": "Autumn 1914, a battalion leaves Prague for the front. A mother, a wife and a little girl say goodbye, and an officer orders the men to take down the flag with the red embroidery.",
+        "cz": "Podzim 1914, vojáci odjíždějí z Prahy na frontu. Loučí se matka, manželka a malá holčička a důstojník poroučí sundat prapor s červenou výšivkou.",
+        "zh": "1914年秋天，一个营的士兵从布拉格开往前线。母亲、妻子和小女儿在站台上送行，军官下令收走那面绣着红字的旗子。",
+        "de": "Herbst 1914, ein Bataillon verlässt Prag in Richtung Front. Eine Mutter, eine Ehefrau und ein kleines Mädchen nehmen Abschied, und ein Offizier befiehlt, die Fahne mit der roten Stickerei einzuholen."
+      }
+    ],
+    "images": [
+      "/history/we-dont-know-why-1914.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "In a word: we do not want to put anyone in the shade, but we too demand our place in the sun.",
+          "cz": "Jedním slovem: nechceme nikoho zatlačit do stínu, ale také žádáme své místo na slunci.",
+          "zh": "总之一句话：我们不想把谁挤到阴影里去，但我们也要阳光下的地盘。",
+          "de": "Mit einem Worte: wir wollen niemand in den Schatten stellen, aber wir verlangen auch unseren Platz an der Sonne."
+        },
+        "attribution": {
+          "en": "Bernhard von Bülow in the Reichstag, 6 December 1897",
+          "cz": "Bernhard von Bülow v Říšském sněmu, 6. prosince 1897",
+          "zh": "伯恩哈德·冯·比洛在帝国议会的演说，1897年12月6日",
+          "de": "Bernhard von Bülow im Reichstag, 6. Dezember 1897"
+        }
+      },
+      {
+        "text": {
+          "en": "The organs of the Imperial and Royal Government delegated for this purpose will take part in the proceedings held for this purpose.",
+          "cz": "Orgány k tomu delegované c. a k. vládou se zúčastní příslušného vyšetřování.",
+          "zh": "奥匈帝国政府为此委派的机关，将参加有关的调查。",
+          "de": "Von der k. u. k. Regierung hierzu delegierte Organe werden an den diesbezüglichen Erhebungen teilnehmen."
+        },
+        "attribution": {
+          "en": "Austria-Hungary's ultimatum to Serbia, point 6, 23 July 1914",
+          "cz": "Ultimátum Rakousko-Uherska Srbsku, bod 6, 23. července 1914",
+          "zh": "奥匈帝国致塞尔维亚的最后通牒，第六条，1914年7月23日",
+          "de": "Ultimatum Österreich-Ungarns an Serbien, Punkt 6, 23. Juli 1914"
+        }
+      },
+      {
+        "text": {
+          "en": "I have examined and weighed everything. With a clear conscience I set out on the path to which duty points me.",
+          "cz": "Vše Jsem prozkoumal a uvážil. S klidným svědomím nastupuji cestu, kterou Mi povinnost vykazuje.",
+          "zh": "一切我都审视过、权衡过了。我问心无愧，踏上责任为我指出的道路。",
+          "de": "Ich habe alles geprüft und erwogen. Mit ruhigem Gewissen betrete Ich den Weg, den die Pflicht Mir weist."
+        },
+        "attribution": {
+          "en": "Franz Joseph I, To My Peoples, 28 July 1914",
+          "cz": "František Josef I., Mým národům, 28. července 1914",
+          "zh": "弗朗茨·约瑟夫一世《告我的各民族》，1914年7月28日",
+          "de": "Franz Joseph I., An Meine Völker!, 28. Juli 1914"
+        }
+      },
+      {
+        "text": {
+          "en": "I stand there with my malignant look. These parades are one of the most disgusting accompaniments of the war.",
+          "cz": "Stojím u toho se svým zlým pohledem. Tyto průvody jsou jedním z nejodpornějších průvodních jevů války.",
+          "zh": "我站在一旁，眼神恶狠狠的。这些游行，是战争带来的最叫人恶心的东西之一。",
+          "de": "Ich stehe dabei mit meinem bösen Blick. Diese Umzüge sind eine der widerlichsten Begleiterscheinungen des Krieges."
+        },
+        "attribution": {
+          "en": "Franz Kafka, diary, August 1914",
+          "cz": "Franz Kafka, deník, srpen 1914",
+          "zh": "弗朗茨·卡夫卡，日记，1914年8月",
+          "de": "Franz Kafka, Tagebuch, August 1914"
+        }
+      },
+      {
+        "text": {
+          "en": "Red kerchief, twirl and fly, we're off to fight the Russians, and we don't know why.",
+          "cz": "Červený šátečku, kolem se toč, my jdeme na Rusa, nevíme proč.",
+          "zh": "红手帕啊，转呀转，我们去打俄国人，不知道为什么。",
+          "de": "Rotes Tüchlein, dreh dich im Kreis, wir ziehen gegen den Russen, warum, keiner weiß."
+        },
+        "attribution": {
+          "en": "Soldiers' verse, printed in the Czech-American newspaper Pokrok Západu, 30 December 1914",
+          "cz": "Vojenské říkadlo, otištěné v krajanských novinách Pokrok Západu, 30. prosince 1914",
+          "zh": "士兵改编的民歌，见美国捷克侨民报纸《西部进步报》，1914年12月30日",
+          "de": "Soldatenvers, gedruckt in der tschechisch-amerikanischen Zeitung Pokrok Západu, 30. Dezember 1914"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "July 1914",
+          "description": {
+            "en": "The July Crisis: how one month led to war (Extra History, YouTube)",
+            "cz": "Červencová krize: jak měsíc vedl k válce (Extra History, YouTube, anglicky)",
+            "zh": "七月危机：一个月怎样走到开战（Extra History，YouTube，英语）",
+            "de": "Die Julikrise: wie ein Monat in den Krieg führte (Extra History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=zroZqvr4whk"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "The July Crisis day by day (Wikipedia)",
+            "cz": "Červencová krize den po dni (Wikipedie, anglicky)",
+            "zh": "七月危机逐日经过（维基百科，英语）",
+            "de": "Die Julikrise Tag für Tag (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/July_Crisis"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "kasarna-na-pohorelci",
+        "relation": {
+          "en": "From here a mostly Czech regiment left for the Serbian front.",
+          "cz": "Odtud odešel na srbskou frontu pluk, ve kterém sloužili hlavně Češi.",
+          "zh": "一个大多是捷克人的步兵团，从这里开往塞尔维亚前线。",
+          "de": "Von hier zog ein überwiegend tschechisches Regiment an die serbische Front."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "From a window here the mayor cheered the Emperor in August 1914.",
+          "cz": "Z okna tu starosta v srpnu 1914 provolával slávu císaři.",
+          "zh": "1914年8月，市长就在这里的窗口高呼皇帝万岁。",
+          "de": "Aus einem Fenster ließ der Bürgermeister hier im August 1914 den Kaiser hochleben."
+        }
+      }
+    ],
+    "startYear": 1914.5,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Assassination_of_Archduke_Franz_Ferdinand",
+    "title": {
+      "en": "Off to War, and We Don't Know Why",
+      "cz": "Jdeme do války a nevíme proč",
+      "zh": "去打仗，不知道为什么",
+      "de": "In den Krieg, und keiner weiß warum"
+    },
+    "year": {
+      "en": "1914",
+      "cz": "1914",
+      "zh": "1914年",
+      "de": "1914"
+    },
+    "summary": {
+      "en": "After the shots, Europe's summer seemed to go quiet again. [[link:a-wrong-turn-1914]]Franz Ferdinand and Sophie[[/link]] were buried. The old Emperor went to his summer villa in Bad Ischl, and Wilhelm II set off by ship for Norway, as he did every year.\n\n[[b]]The quiet was put on.[[/b]] The assassins' guns had come from Serbia, and Vienna was determined to make Serbia pay. But the other countries were not to suspect anything, so the foreign minister suggested that everybody should go on holiday. Wilhelm II had just been to see Franz Ferdinand's roses. Before he left, he promised that Germany would stand by Austria whatever it did.\n\nSerbia was a small country. Why ask Germany first? Because behind Serbia stood Russia, and behind Russia stood France. [[b]]If one of them went to war, they all would.[[/b]]\n\nHow Europe came to stand in two teams is a story that begins with Germany. In 1871 [[link:the-iron-chancellor-1866]]Bismarck[[/link]] united Germany, and then he made alliances in every direction and saw to it that France had no friends. In 1888 Wilhelm II came to the throne, aged twenty-nine, and two years later he sent the old chancellor home. He thought Bismarck was too careful. Britain had colonies and a fleet. Why shouldn't Germany? In 1897 the foreign secretary, Bülow, told parliament:\n\n[[quote:0]]\n\nGermany began building warships as fast as it could, and twice it nearly came to blows with France over Morocco. Britain and France had been enemies for centuries, and now they were pushed into being friends. [[b]]The only friend Germany could count on was Austria-Hungary.[[/b]]\n\nOn 23 July Vienna sent Serbia an ultimatum with forty-eight hours to reply. It had ten points. The sixth told Serbia to investigate everybody who had been in the plot, and added:\n\n[[quote:1]]\n\nWho would let the officials of another country come and run an investigation in his own? That was exactly what Vienna was counting on. The foreign minister had told his envoy in Belgrade long before: whatever the Serbs answered, he was to leave, and there had to be a war.\n\nBut Serbia accepted almost everything. It refused only this one point, and offered to let the international court in The Hague decide. Even Wilhelm II, when he read the answer, said there was no longer any reason for war.\n\nBut the Emperor in Vienna did not need a reason. [[b]]On 28 July he declared war.[[/b]] He did it from his summer villa. His manifesto was called To My Peoples, and in it he said:\n\n[[quote:2]]\n\nThe Czechs were among those peoples. Two days earlier yellow posters had gone up in Prague, calling the reservists in. On the 31st it became a general mobilisation, and the oldest men were forty-two. The harvest was waiting in the fields, and nobody asked them whether they wanted to go. The infantry regiment in the Pohořelec barracks, most of it Czech, left for the Serbian front as well. Serbs and Russians were Slavs like them. Up at his castle, [[link:mucha-free-of-charge-1912]]Mucha[[/link]] was painting the history of them all.\n\n[[b]]Because an emperor who spoke German had signed a piece of paper, the boys of Prague had to go to a place they had never seen and fight people they had never met, who spoke a language rather like their own.[[/b]]\n\nIn the week that followed, the alliances did their work and one declaration of war came after another: Germany on Russia, Germany on France, Britain on Germany.\n\nFrom 6 August there were patriotic parades in Prague. Germans and Czechs marched together and sang German songs and then Czech ones, [[link:from-shouting-to-martial-law-1897]]which was a rare sight[[/link]]. From a window of the Old Town Hall the mayor called: “Long live our beloved Emperor!” The papers reported that he had cheered the German Kaiser too. He hadn't, but he did not dare deny it in public. [[link:the-metamorphosis-1912]]Kafka[[/link]] was in the crowd, and wrote afterwards:\n\n[[quote:3]]\n\nThe parades lasted four days. Then the governor asked people to stop. Some of them, he said later, had only come for the fun of it.\n\nAt the railway stations it looked different. Wives and mothers were crying. That autumn a battalion of Prague's 28th Infantry Regiment was due to leave for the Russian front, all of them fathers in their thirties. According to one newspaper, a man in the ranks was carrying a white flag with a folk song stitched on it in red, and the words had been changed:\n\n[[quote:4]]\n\nAn officer ordered the flag to be taken away. [[b]]It was passed to the back row, and a little later it was flying over the soldiers' heads again.[[/b]]",
+      "cz": "Po výstřelech jako by se evropské léto zase uklidnilo. [[link:a-wrong-turn-1914]]František Ferdinand a Žofie[[/link]] byli pohřbeni. Starý císař odjel do své letní vily v Bad Ischlu a Vilém II. vyplul jako každý rok do Norska.\n\n[[b]]Ten klid byl jen hraný.[[/b]] Zbraně atentátníků pocházely ze Srbska a Vídeň byla rozhodnutá, že za to Srbsko zaplatí. Ostatní země ale neměly nic tušit, a tak ministr zahraničí doporučil, aby všichni odjeli na dovolenou. Vilém II. si nedávno prohlížel růže Františka Ferdinanda. Než odjel, slíbil, že Německo bude za Rakouskem stát, ať udělá cokoli.\n\nSrbsko byla malá země. Proč se nejdřív ptát Německa? Protože za Srbskem stálo Rusko a za Ruskem Francie. [[b]]Kdyby šel do války jeden, museli by všichni.[[/b]]\n\nJak se Evropa rozdělila na dva tábory, to začíná Německem. Roku 1871 [[link:the-iron-chancellor-1866]]Bismarck[[/link]] sjednotil Německo a pak uzavíral spojenectví na všechny strany a hlídal, aby Francie nenašla přátele. Roku 1888 nastoupil na trůn devětadvacetiletý Vilém II. a za dva roky poslal starého kancléře domů. Připadal mu moc opatrný. Británie má kolonie a loďstvo, tak proč ne Německo? Roku 1897 řekl státní tajemník pro zahraničí Bülow v parlamentu:\n\n[[quote:0]]\n\nNěmecko začalo o překot stavět válečné lodě a kvůli Maroku se s Francií dvakrát málem popralo. Británie a Francie byly nepřátelé celá staletí, teď je to dotlačilo k přátelství. [[b]]Německo se mohlo spolehnout už jen na Rakousko-Uhersko.[[/b]]\n\nDne 23. července poslala Vídeň Srbsku ultimátum s lhůtou osmačtyřiceti hodin. Mělo deset bodů. Šestý ukládal Srbsku vyšetřit všechny, kdo byli do spiknutí zapleteni, a dodával:\n\n[[quote:1]]\n\nKdo by dovolil úředníkům cizího státu, aby vyšetřovali u něj doma? Právě na to Vídeň spoléhala. Ministr zahraničí už dávno předtím řekl svému vyslanci v Bělehradě: ať Srbové odpoví cokoli, odjedete a válka být musí.\n\nJenže Srbsko přijalo téměř všechno. Odmítlo jen tenhle jediný bod a navrhlo, ať rozhodne mezinárodní soud v Haagu. Když si Vilém II. odpověď přečetl, i on řekl, že teď už k válce není důvod.\n\nJenže císař ve Vídni důvod nepotřeboval. [[b]]Dne 28. července vyhlásil válku.[[/b]] Udělal to ze své letní vily. Jeho manifest se jmenoval Mým národům a stálo v něm:\n\n[[quote:2]]\n\nK těm národům patřili i Češi. O dva dny dřív se v Praze objevily žluté vyhlášky, které volaly záložníky ke zbrani. Jednatřicátého z toho byla všeobecná mobilizace a nejstarším mužům bylo dvaačtyřicet. Na polích čekala úroda a nikdo se jich neptal, jestli tam chtějí. Na srbskou frontu odešel i pěší pluk z pohořeleckých kasáren, většinou samí Češi. Srbové a Rusové byli Slované jako oni. [[link:mucha-free-of-charge-1912]]Mucha[[/link]] na svém zámku právě maloval dějiny jich všech.\n\n[[b]]Protože jeden německy mluvící císař podepsal kus papíru, museli pražští kluci do kraje, kde nikdy nebyli, bojovat s lidmi, které nikdy neviděli a kteří mluvili podobně jako oni.[[/b]]\n\nV dalším týdnu začala platit spojenectví a jedno vyhlášení války následovalo za druhým: Německo Rusku, Německo Francii, Británie Německu.\n\nOd 6. srpna chodily Prahou vlastenecké průvody. Němci a Češi šli spolu a po německých písních zpívali české, [[link:from-shouting-to-martial-law-1897]]což se jen tak nevidělo[[/link]]. Z okna Staroměstské radnice volal starosta: „Ať žije náš milovaný císař!“ Noviny pak napsaly, že provolal slávu i císaři německému. Neprovolal, ale veřejně to popřít se neodvážil. V davu stál i [[link:the-metamorphosis-1912]]Kafka[[/link]] a potom si zapsal:\n\n[[quote:3]]\n\nPrůvody vydržely čtyři dny. Pak místodržitel požádal lidi, aby toho nechali. Někteří si z nich prý dělali jen švandu, vzpomínal později.\n\nNa nádražích to vypadalo jinak. Ženy a matky plakaly. Na podzim měl na ruskou frontu odjet prapor pražského 28. pěšího pluku, samí otcové kolem třicítky a čtyřicítky. Podle jedněch novin nesl kdosi v řadách bílý prapor a na něm byla červeně vyšitá lidová písnička s pozměněnými slovy:\n\n[[quote:4]]\n\nDůstojník nařídil prapor odnést. [[b]]Putoval do zadní řady a za chvíli vlál vojákům nad hlavami znovu.[[/b]]",
+      "zh": "枪响以后，欧洲的夏天好像又恢复了平静。[[link:a-wrong-turn-1914]]斐迪南和索菲[[/link]]下葬了，老皇帝去了巴特伊施尔的避暑别墅，威廉二世照例坐船去挪威旅行。\n\n[[b]]平静是装出来的。[[/b]]刺客的枪是从塞尔维亚带来的，维也纳打定主意要跟塞尔维亚算账，又怕别国起疑心，外交大臣就劝大家都去度假。威廉二世刚看过斐迪南的玫瑰，动身前他拍了胸脯：奥地利做什么，德国都支持。\n\n塞尔维亚只是个小国，为什么还要先问德国？因为塞尔维亚背后站着俄国，俄国背后又站着法国。[[b]]一家动手，家家都得动手。[[/b]]\n\n欧洲是怎么站成两队的，得从德国说起。1871年，[[link:the-iron-chancellor-1866]]俾斯麦[[/link]]统一了德国，然后到处结盟，不让法国交到朋友。1888年，二十九岁的威廉二世登基，两年后就把这位老宰相打发回家了。他嫌俾斯麦太小心：英国有殖民地，有舰队，德国凭什么没有？1897年，外交大臣比洛在国会里说：\n\n[[quote:0]]\n\n德国开始猛造军舰，又为了摩洛哥两次差点跟法国动手。英国和法国本来是几百年的老对头，硬是被逼成了朋友。[[b]]德国身边靠得住的，只剩下奥匈帝国。[[/b]]\n\n7月23日，维也纳给塞尔维亚送去最后通牒，限四十八小时答复。通牒一共十条，第六条要塞尔维亚调查刺杀的同谋，还说：\n\n[[quote:1]]\n\n让外国的官员到自己国家来办案，谁会答应呢？维也纳要的就是这个。外交大臣早就交代过驻塞尔维亚的公使：不管塞尔维亚人怎么答复，您都得回国，仗非打不可。\n\n没想到，塞尔维亚几乎全答应了，只有这一条不肯，还提出可以请海牙的国际法庭来评理。连威廉二世读了回信都说，这下没有理由打仗了。\n\n可是维也纳的皇帝不需要理由。[[b]]7月28日，他宣战了。[[/b]]诏书是在避暑别墅里发出的，叫《告我的各民族》，里面说：\n\n[[quote:2]]\n\n“各民族”里也有捷克人。两天前，布拉格街头就贴出了黄色的布告，叫预备役军人去报到。31日又改成总动员，年纪最大的四十二岁。地里的庄稼正等着收，没有人问过他们想不想去。波霍热莱茨兵营的步兵团大多是捷克人，也开往塞尔维亚前线。塞尔维亚人和俄国人都是斯拉夫人，[[link:mucha-free-of-charge-1912]]慕夏[[/link]]在城堡里画的，正是他们大家的历史。\n\n[[b]]就因为一个讲德语的皇帝下了一纸诏书，布拉格的小伙子们要去一个从没去过的地方，跟一群素不相识、说话却有几分相像的人打仗。[[/b]]\n\n接下来的一个星期，各国照着盟约，一个接一个地宣战：德国对俄国，德国对法国，英国对德国。\n\n8月6日起，布拉格街上有了爱国游行。德意志人和捷克人走在一起，唱完德语歌唱捷克语歌，[[link:from-shouting-to-martial-law-1897]]这可是稀罕事[[/link]]。市长在老城市政厅的窗口喊：“我们敬爱的皇帝万岁！”报上却说，他还喊了德国皇帝万岁。他没有喊过，也不敢公开否认。[[link:the-metamorphosis-1912]]卡夫卡[[/link]]也在人群里，他回家写道：\n\n[[quote:3]]\n\n游行只热闹了四天，总督就请大家别再游了。他后来说，有些人纯粹是来找乐子的。\n\n火车站是另一番样子，送行的妻子和母亲在哭。入秋以后，布拉格第28步兵团的一个营要开往俄国前线，都是三四十岁的父亲。据一家报纸说，队伍里有人举着一面白旗，上面用红线绣着一首改了词的民歌：\n\n[[quote:4]]\n\n军官下令把旗子收走。[[b]]旗子递到了后排，过了一会儿，又在士兵们头顶上飘了起来。[[/b]]",
+      "de": "Nach den Schüssen schien der europäische Sommer wieder ruhig zu werden. [[link:a-wrong-turn-1914]]Franz Ferdinand und Sophie[[/link]] waren beigesetzt. Der alte Kaiser fuhr in seine Sommervilla nach Bad Ischl, und Wilhelm II. brach wie jedes Jahr mit dem Schiff nach Norwegen auf.\n\n[[b]]Die Ruhe war gespielt.[[/b]] Die Waffen der Attentäter kamen aus Serbien, und Wien war entschlossen, Serbien dafür bezahlen zu lassen. Die anderen Länder sollten aber nichts ahnen, und so empfahl der Außenminister allen, in Urlaub zu fahren. Wilhelm II. hatte gerade erst die Rosen Franz Ferdinands besichtigt. Vor der Abreise versprach er, Deutschland werde zu Österreich stehen, was immer es tue.\n\nSerbien war ein kleines Land. Warum erst Deutschland fragen? Weil hinter Serbien Russland stand und hinter Russland Frankreich. [[b]]Zog einer in den Krieg, mussten alle mit.[[/b]]\n\nWie Europa in zwei Lager geriet, das beginnt mit Deutschland. 1871 einte [[link:the-iron-chancellor-1866]]Bismarck[[/link]] Deutschland, dann schloss er Bündnisse nach allen Seiten und sorgte dafür, dass Frankreich keine Freunde fand. 1888 kam Wilhelm II. auf den Thron, mit neunundzwanzig Jahren, und zwei Jahre später schickte er den alten Kanzler nach Hause. Bismarck war ihm zu vorsichtig. England hatte Kolonien und eine Flotte, warum also nicht auch Deutschland? 1897 sagte Bülow, der Staatssekretär des Auswärtigen, im Reichstag:\n\n[[quote:0]]\n\nDeutschland baute nun Kriegsschiffe, so schnell es konnte, und wegen Marokko kam es zweimal beinahe zum Krieg mit Frankreich. England und Frankreich waren jahrhundertelang Feinde gewesen, jetzt wurden sie zu Freunden gemacht. [[b]]Verlassen konnte sich Deutschland nur noch auf Österreich-Ungarn.[[/b]]\n\nAm 23. Juli schickte Wien ein Ultimatum an Serbien, mit achtundvierzig Stunden Frist. Es hatte zehn Punkte. Der sechste verlangte von Serbien, gegen alle Mitverschwörer zu ermitteln, und fügte hinzu:\n\n[[quote:1]]\n\nWer lässt schon Beamte eines fremden Staates im eigenen Land ermitteln? Genau darauf setzte Wien. Der Außenminister hatte seinem Gesandten in Belgrad längst gesagt: Wie immer die Serben reagierten, er müsse abreisen, und es müsse zum Krieg kommen.\n\nDoch Serbien nahm fast alles an. Nur diesen einen Punkt lehnte es ab, und es schlug vor, den Internationalen Gerichtshof in Den Haag entscheiden zu lassen. Selbst Wilhelm II. meinte, als er die Antwort las, nun gebe es keinen Grund mehr zum Krieg.\n\nAber der Kaiser in Wien brauchte keinen Grund. [[b]]Am 28. Juli erklärte er den Krieg.[[/b]] Er tat es von seiner Sommervilla aus. Sein Manifest hieß „An Meine Völker!“, und darin stand:\n\n[[quote:2]]\n\nZu diesen Völkern gehörten auch die Tschechen. Zwei Tage zuvor waren in Prag gelbe Plakate erschienen, die die Reservisten einberiefen. Am 31. wurde daraus die allgemeine Mobilmachung, und die ältesten Männer waren zweiundvierzig. Auf den Feldern wartete die Ernte, und niemand fragte sie, ob sie gehen wollten. Auch das Infanterieregiment aus der Kaserne am Pohořelec, zum größten Teil Tschechen, zog an die serbische Front. Serben und Russen waren Slawen wie sie. [[link:mucha-free-of-charge-1912]]Mucha[[/link]] malte auf seinem Schloss gerade ihrer aller Geschichte.\n\n[[b]]Weil ein Kaiser, der Deutsch sprach, ein Stück Papier unterschrieben hatte, mussten die Prager Jungen an einen Ort, an dem sie nie gewesen waren, und gegen Menschen kämpfen, die sie nicht kannten und die so ähnlich sprachen wie sie selbst.[[/b]]\n\nIn der Woche darauf griffen die Bündnisse, und eine Kriegserklärung folgte der anderen: Deutschland an Russland, Deutschland an Frankreich, England an Deutschland.\n\nAb dem 6. August zogen patriotische Umzüge durch Prag. Deutsche und Tschechen gingen zusammen und sangen erst deutsche, dann tschechische Lieder, [[link:from-shouting-to-martial-law-1897]]ein seltener Anblick[[/link]]. Aus einem Fenster des Altstädter Rathauses rief der Bürgermeister: „Unser geliebter Kaiser lebe hoch!“ In den Zeitungen stand dann, er habe auch den deutschen Kaiser hochleben lassen. Das hatte er nicht, aber öffentlich zu widersprechen wagte er nicht. In der Menge stand auch [[link:the-metamorphosis-1912]]Kafka[[/link]], und danach schrieb er:\n\n[[quote:3]]\n\nVier Tage lang gab es Umzüge, dann bat der Statthalter die Leute, damit aufzuhören. Manche, sagte er später, seien nur zum Spaß mitgelaufen.\n\nAn den Bahnhöfen sah es anders aus. Frauen und Mütter weinten. Im Herbst sollte ein Bataillon des Prager Infanterieregiments Nr. 28 an die russische Front fahren, lauter Väter zwischen dreißig und vierzig. Einer Zeitung zufolge trug jemand in den Reihen eine weiße Fahne, auf die mit rotem Garn ein Volkslied gestickt war, mit verändertem Text:\n\n[[quote:4]]\n\nEin Offizier befahl, die Fahne wegzunehmen. [[b]]Sie wanderte in die hintere Reihe, und kurz darauf wehte sie wieder über den Köpfen der Soldaten.[[/b]]"
+    }
+  },
+  {
+    "slug": "home-before-the-leaves-fall-1914",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The Kaiser says it will be over by autumn. The army has eighty words to explain it.",
+      "cz": "Císař Vilém slibuje, že do podzimu bude po všem. Armáda má na vysvětlenou osmdesát slov.",
+      "zh": "德国皇帝说，秋天就打完了。军队要解释这场仗，只有八十个词。",
+      "de": "Der deutsche Kaiser sagt, im Herbst sei alles vorbei. Die Armee hat achtzig Wörter, um es zu erklären."
+    },
+    "imageCaptions": [
+      {
+        "en": "December 1914, behind the Serbian front. An officer shouts his orders in German, and every man understands something different. A soldier from Prague looks at the print of Charles Bridge that came in his Christmas parcel.",
+        "cz": "Prosinec 1914, za srbskou frontou. Důstojník křičí povely německy a každý voják jim rozumí jinak. Pražan si prohlíží litografii Karlova mostu z vánočního balíčku.",
+        "zh": "1914年12月，塞尔维亚前线后方。军官用德语喊口令，士兵们各有各的理解。一个布拉格士兵看着圣诞包裹里寄来的查理大桥版画。",
+        "de": "Dezember 1914, hinter der serbischen Front. Ein Offizier brüllt seine Kommandos auf Deutsch, und jeder versteht etwas anderes. Ein Soldat aus Prag betrachtet die Lithographie der Karlsbrücke aus seinem Weihnachtspaket."
+      }
+    ],
+    "images": [
+      "/history/home-before-the-leaves-fall-1914.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "The last month of this cruellest of all years begins today. Will it be the last month of the war? … Nowhere is there an end in sight.",
+          "cz": "Dnes začíná poslední měsíc tohoto nejkrutějšího ze všech roků. Bude to poslední měsíc války? … Konec není nikde vidět.",
+          "zh": "这最残酷的一年，今天开始了最后一个月。它会是战争的最后一个月吗？……哪里都看不到尽头。",
+          "de": "Der letzte Monat dieses grausamsten aller Jahre beginnt heute. Wird es der letzte Monat des Krieges sein? … Nirgends ist ein Ende abzusehen."
+        },
+        "attribution": {
+          "en": "Egon Erwin Kisch, war diary, 1 December 1914",
+          "cz": "Egon Erwin Kisch, válečný deník, 1. prosince 1914",
+          "zh": "埃贡·埃尔温·基希，战地日记，1914年12月1日",
+          "de": "Egon Erwin Kisch, Kriegstagebuch, 1. Dezember 1914"
+        }
+      },
+      {
+        "text": {
+          "en": "On the occasion of Emperor Franz Joseph's jubilee, the conquest of Belgrade took place this morning, with numerous guests and a rich programme of entertainment.",
+          "cz": "U příležitosti vladařského jubilea císaře Františka Josefa se dnes dopoledne za hojné účasti konalo dobytí Bělehradu s bohatým zábavním programem.",
+          "zh": "为庆祝弗朗茨·约瑟夫皇帝登基纪念日，今天上午隆重举行了攻占贝尔格莱德的活动，来宾众多，节目丰富。",
+          "de": "Anläßlich des Regierungsjubiläums Kaiser Franz Josephs fand heute vormittags unter zahlreicher Beteiligung die Eroberung von Belgrad mit reichhaltigem Vergnügungsprogramm statt."
+        },
+        "attribution": {
+          "en": "Egon Erwin Kisch, war diary, 2 December 1914",
+          "cz": "Egon Erwin Kisch, válečný deník, 2. prosince 1914",
+          "zh": "埃贡·埃尔温·基希，战地日记，1914年12月2日",
+          "de": "Egon Erwin Kisch, Kriegstagebuch, 2. Dezember 1914"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "The army",
+          "description": {
+            "en": "The Austro-Hungarian army in the First World War (Simple History, YouTube)",
+            "cz": "Rakousko-uherská armáda v první světové válce (Simple History, YouTube, anglicky)",
+            "zh": "第一次世界大战中的奥匈军队（Simple History，YouTube，英语）",
+            "de": "Die österreichisch-ungarische Armee im Ersten Weltkrieg (Simple History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=e3jbeJxcWjM"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "The Serbian campaign of 1914 (Wikipedia)",
+            "cz": "Tažení proti Srbsku roku 1914 (Wikipedie, anglicky)",
+            "zh": "1914年的塞尔维亚战役（维基百科，英语）",
+            "de": "Der Feldzug gegen Serbien 1914 (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Serbian_campaign_(1914)"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "straka-academy-1782495890343",
+        "relation": {
+          "en": "In the war this boarding school became a hospital with 470 beds.",
+          "cz": "Za války byla z tohoto internátu nemocnice se 470 lůžky.",
+          "zh": "战争期间，这所寄宿学校成了有四百七十张病床的医院。",
+          "de": "Im Krieg wurde aus diesem Internat ein Lazarett mit 470 Betten."
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "At Christmas 1914 the city sent its soldiers a print of this bridge.",
+          "cz": "O Vánocích 1914 poslalo město svým vojákům litografii tohoto mostu.",
+          "zh": "1914年圣诞节，市政府给前线士兵寄去的，就是这座桥的版画。",
+          "de": "Weihnachten 1914 schickte die Stadt ihren Soldaten eine Lithographie dieser Brücke."
+        }
+      }
+    ],
+    "startYear": 1914.9,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Austro-Hungarian_Army",
+    "title": {
+      "en": "Home Before the Leaves Fall",
+      "cz": "Než spadne listí, budete doma",
+      "zh": "落叶之前就回家",
+      "de": "Zu Hause, ehe die Blätter fallen"
+    },
+    "year": {
+      "en": "1914",
+      "cz": "1914",
+      "zh": "1914年",
+      "de": "1914"
+    },
+    "summary": {
+      "en": "In August 1914 Wilhelm II is supposed to have told his soldiers as they marched off: you will be home before the leaves have fallen from the trees. [[b]]Nearly everybody in Europe believed something of the kind.[[/b]] At the end of August the soldiers at the front were still telling each other that it would all be over tomorrow, or the day after.\n\nThe leaves fell. In the west, Germans, French and British dug themselves into the ground, and the trenches ran from the Swiss border to the sea. In the east, the Austro-Hungarian army lost more than three hundred thousand men to the Russians in three weeks, and the great city of Lemberg with them.\n\nThe refugees came to Prague by train. Galicia lay on the Empire's eastern border, in what is now south-eastern Poland and western Ukraine. When the Russians marched in, thousands of families fled west, many of them Jewish, and some camped in the streets until soup kitchens and shelters were found for them. After them came the wounded. The Straka Academy, a boarding school for young noblemen, became a Red Cross hospital with 470 beds. [[b]]The operations were done in the assembly hall.[[/b]]\n\n[[link:open-for-three-days-1914]]Egon Erwin Kisch[[/link]], the Prague reporter, was a corporal by then, on the Serbian front. He wrote a diary every day. On 1 December he noted:\n\n[[quote:0]]\n\nLittle Serbia was the enemy Vienna had expected to deal with first. The general in command there was an old acquaintance: [[link:a-wrong-turn-1914]]the governor who had changed the route in Sarajevo[[/link]].\n\nMost of Kisch's regiment were Czechs. When they came to their first Serbian village, the people were astonished: how could the enemy be Slavs like themselves?\n\nThe Serbs fell back, and at the end of November they left Belgrade empty. According to Kisch, the army waited four days before it marched in, because 2 December was the day the Emperor had come to the throne:\n\n[[quote:1]]\n\n[[b]]Thirteen days later the Serbs had Belgrade back.[[/b]] A full regiment was four thousand men. During the retreat, Kisch's counted two hundred rifles. More than half of the soldiers sent against Serbia that year were killed, wounded, sick or captured. The general was sent into retirement. For reasons of health, the announcement said.\n\nAt Christmas every soldier in Kisch's regiment got a parcel from the city council of Prague: a wooden pipe, chocolate, warm underwear, a winter cap, and a print of Charles Bridge.\n\nWhy was a great empire doing so badly? Too few guns, poor generals, and one more thing: its soldiers could not understand each other.\n\n[[b]]The army had eleven official languages, and only about one soldier in four was a German speaker.[[/b]] In one regiment from Kraków they spoke Polish, Czech and German. Kisch's regiment took its oath to the Emperor twice, first in German and then in Czech, and each time the other half stood by and waited. An officer had three years to learn the language of his men. The orders themselves were in German, and a recruit learned about eighty words of it by heart.\n\n[[b]]Eighty words were enough to make a man stand to attention, march and fire. They were not enough to tell him why.[[/b]]",
+      "cz": "V srpnu 1914 prý Vilém II. řekl vojákům, kteří odcházeli do pole: než spadne listí ze stromů, budete doma. [[b]]Něčemu takovému věřila skoro celá Evropa.[[/b]] Ještě koncem srpna si vojáci na frontě povídali, že zítra nebo pozítří bude po všem.\n\nListí spadlo. Na západě se Němci, Francouzi a Britové zakopali do země a zákopy vedly od švýcarských hranic až k moři. Na východě ztratila rakousko-uherská armáda v bojích s Rusy za tři týdny přes tři sta tisíc mužů a s nimi i velké město Lvov.\n\nDo Prahy přijížděli vlakem uprchlíci. Halič ležela na východní hranici říše, v dnešním jihovýchodním Polsku a na západní Ukrajině. Když tam vtrhli Rusové, utíkaly na západ tisíce rodin, hodně z nich židovských, a některé tábořily na ulicích, než se pro ně našly polévkové kuchyně a přístřeší. A pak ranění. Ze Strakovy akademie, internátu pro mladé šlechtice, byla nemocnice Červeného kříže se 470 lůžky. [[b]]Operovalo se v aule.[[/b]]\n\n[[link:open-for-three-days-1914]]Egon Erwin Kisch[[/link]], pražský reportér, byl tehdy desátníkem na srbské frontě. Den co den si psal deník. Prvního prosince si zapsal:\n\n[[quote:0]]\n\nS malým Srbskem chtěla být Vídeň hotová nejdřív. Velel tu starý známý: [[link:a-wrong-turn-1914]]místodržitel, který v Sarajevu změnil trasu[[/link]].\n\nV Kischově pluku sloužili hlavně Češi. Když přišli do první srbské vesnice, lidé nevěřili svým uším: nepřítel, a jsou to Slované jako my?\n\nSrbové ustupovali a koncem listopadu nechali Bělehrad prázdný. Podle Kische armáda čtyři dny počkala, než do něj vešla, protože 2. prosince bylo výročí císařova nástupu na trůn:\n\n[[quote:1]]\n\n[[b]]Za třináct dní měli Srbové Bělehrad zpátky.[[/b]] Plný pluk měl čtyři tisíce mužů. Kischův napočítal při ústupu dvě stě pušek. Víc než polovina vojáků, které tam císař toho roku poslal, padla, byla raněná, nemocná nebo v zajetí. Generál šel do penze. Ze zdravotních důvodů, stálo v oznámení.\n\nNa Vánoce dostal každý voják Kischova pluku balíček od pražské městské rady: dřevěnou dýmku, čokoládu, teplé prádlo, zimní čepici a litografii Karlova mostu.\n\nProč se velké říši vedlo tak špatně? Měla málo děl, špatné generály a k tomu ještě jednu potíž: její vojáci si navzájem nerozuměli.\n\n[[b]]Armáda měla jedenáct úředních jazyků a jen asi každý čtvrtý voják byl Němec.[[/b]] V jednom krakovském pluku se mluvilo polsky, česky a německy. Kischův pluk přísahal císaři dvakrát, nejdřív německy a pak česky, a ti druzí vždycky stáli a čekali. Důstojník měl tři roky na to, aby se naučil řeč svých mužů. Povely se ale dávaly německy a nováček se jich naučil nazpaměť asi osmdesát.\n\n[[b]]Osmdesát slov stačilo na to, aby se člověk postavil do pozoru, vykročil a vystřelil. Na to, aby mu někdo vysvětlil proč, nestačilo.[[/b]]",
+      "zh": "1914年8月，据说威廉二世对出征的士兵说：树叶落下之前，你们就回家了。[[b]]那时候，差不多整个欧洲都是这么想的。[[/b]]到了8月底，前线的士兵还在互相说：明天，最多后天，仗就打完了。\n\n树叶落光了。西边，德国人、法国人和英国人都钻进了地里，战壕从瑞士边境一直挖到海边。东边，奥匈军队碰上俄国人，三个星期就损失了三十多万人，连大城伦贝格也丢了。\n\n难民坐着火车来到了布拉格。加利西亚在帝国的东部边境，就是今天的波兰东南部和乌克兰西部。俄国人一打进来，成千上万户人家往西逃，其中很多是犹太人。有的只能先在街头落脚，等着施粥站和收容所开门。接着来的是伤兵。斯特拉卡学院本来是贵族子弟的寄宿学校，成了红十字会的医院，摆下四百七十张病床。[[b]]手术就在学校的礼堂里做。[[/b]]\n\n布拉格记者[[link:open-for-three-days-1914]]基希[[/link]]这时是个下士，正在塞尔维亚前线。他天天写日记，12月1日这天写道：\n\n[[quote:0]]\n\n小小的塞尔维亚，维也纳本来打算第一个收拾掉。在这里指挥的将军也是老熟人：[[link:a-wrong-turn-1914]]在萨拉热窝改了路线的那位总督[[/link]]。\n\n基希那个团大多是捷克人。他们走进第一个塞尔维亚村庄，村民都愣住了：来打我们的，怎么也是斯拉夫兄弟？\n\n塞尔维亚人边打边退，11月底撤出了首都贝尔格莱德，留下一座空城。据基希说，军队硬是等了四天才进城，因为12月2日是皇帝登基的纪念日：\n\n[[quote:1]]\n\n[[b]]十三天后，塞尔维亚人就把贝尔格莱德夺了回去。[[/b]]一个满员的步兵团有四千人，基希的团撤退时清点，只剩两百支枪。这一年派去打塞尔维亚的士兵，死的、伤的、病的、被俘的，加起来超过一半。那位将军退休了，公告上说是身体不好。\n\n圣诞节，基希团里的每个士兵都收到了布拉格市政府寄来的包裹：一只木烟斗、巧克力、保暖内衣、冬帽，还有一张查理大桥的版画。\n\n堂堂一个大帝国，怎么打成这样？大炮不够，将军不行，还有一个毛病：士兵们互相听不懂。\n\n[[b]]这支军队有十一种正式语言，每四个士兵里，大约只有一个是讲德语的。[[/b]]克拉科夫有个团，波兰语、捷克语、德语都有人说。基希的团向皇帝宣誓，也得宣两遍，先德语，后捷克语，没轮到的人就站在旁边等。军官得在三年里学会手下士兵的话。口令倒是统一用德语，新兵要背熟八十来个词。\n\n[[b]]八十个词，够叫一个人立正、开步走、开火。要告诉他为什么打仗，就不够用了。[[/b]]",
+      "de": "Im August 1914 soll Wilhelm II. den ausrückenden Soldaten gesagt haben: Ehe die Blätter von den Bäumen fallen, seid ihr wieder zu Hause. [[b]]So ungefähr dachte damals fast ganz Europa.[[/b]] Noch Ende August erzählten sich die Soldaten an der Front, morgen oder übermorgen sei alles zu Ende.\n\nDie Blätter fielen. Im Westen gruben sich Deutsche, Franzosen und Briten in die Erde ein, und die Schützengräben zogen sich von der Schweizer Grenze bis ans Meer. Im Osten verlor die österreichisch-ungarische Armee gegen die Russen in drei Wochen über dreihunderttausend Mann und dazu die große Stadt Lemberg.\n\nDie Flüchtlinge kamen mit der Eisenbahn nach Prag. Galizien lag an der Ostgrenze des Reiches, im heutigen Südostpolen und in der Westukraine. Als die Russen einmarschierten, flohen Tausende Familien nach Westen, viele von ihnen jüdisch, und manche lagerten auf der Straße, bis Suppenküchen und Unterkünfte für sie gefunden waren. Dann kamen die Verwundeten. Aus der Straka-Akademie, einem Internat für junge Adlige, wurde ein Lazarett des Roten Kreuzes mit 470 Betten. [[b]]Operiert wurde in der Aula.[[/b]]\n\n[[link:open-for-three-days-1914]]Egon Erwin Kisch[[/link]], der Prager Reporter, war inzwischen Korporal an der serbischen Front. Tag für Tag schrieb er Tagebuch. Am 1. Dezember notierte er:\n\n[[quote:0]]\n\nMit dem kleinen Serbien hatte Wien zuerst fertig werden wollen. Das Kommando dort führte ein alter Bekannter: [[link:a-wrong-turn-1914]]der Statthalter, der in Sarajevo die Route geändert hatte[[/link]].\n\nIn Kischs Regiment dienten vor allem Tschechen. Als sie in das erste serbische Dorf kamen, staunten die Leute: Der Feind, das sollten Slawen sein wie sie selbst?\n\nDie Serben wichen zurück und ließen Ende November Belgrad leer zurück. Kisch zufolge wartete die Armee vier Tage mit dem Einmarsch, denn der 2. Dezember war der Jahrestag der Thronbesteigung des Kaisers:\n\n[[quote:1]]\n\n[[b]]Dreizehn Tage später hatten die Serben Belgrad wieder.[[/b]] Ein volles Regiment hatte viertausend Mann. Das von Kisch zählte auf dem Rückzug zweihundert Gewehre. Mehr als die Hälfte der Soldaten, die in diesem Jahr gegen Serbien geschickt wurden, war tot, verwundet, krank oder gefangen. Der General ging in den Ruhestand. Aus gesundheitlichen Gründen, hieß es.\n\nZu Weihnachten bekam jeder Soldat in Kischs Regiment ein Paket vom Prager Stadtrat: eine hölzerne Tabakspfeife, Schokolade, warme Wäsche, eine Wintermütze und eine Lithographie der Karlsbrücke.\n\nWarum stand es um ein so großes Reich so schlecht? Es hatte zu wenige Geschütze, schlechte Generäle und noch ein Problem: Seine Soldaten verstanden einander nicht.\n\n[[b]]Die Armee hatte elf amtliche Sprachen, und nur etwa jeder vierte Soldat war Deutscher.[[/b]] In einem Krakauer Regiment sprach man Polnisch, Tschechisch und Deutsch. Kischs Regiment schwor dem Kaiser gleich zweimal, erst auf Deutsch, dann auf Tschechisch, und die jeweils anderen standen dabei und warteten. Ein Offizier hatte drei Jahre Zeit, die Sprache seiner Leute zu lernen. Die Kommandos aber waren deutsch, und ein Rekrut lernte davon etwa achtzig Wörter auswendig.\n\n[[b]]Achtzig Wörter reichten, um einen Mann strammstehen, marschieren und schießen zu lassen. Um ihm zu erklären, wozu, reichten sie nicht.[[/b]]"
+    }
+  },
+  {
+    "slug": "children-of-prague-1915",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Prague's own regiment disappears in a valley, and the army decides whose fault it was.",
+      "cz": "Pražský pluk zmizí v údolí a armáda rozhodne, čí to byla vina.",
+      "zh": "布拉格自己的步兵团消失在一个山谷里，是谁的错，军队说了算。",
+      "de": "Prags eigenes Regiment verschwindet in einem Tal, und die Armee entscheidet, wer schuld ist."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague, April 1915. An old mother, a young wife and a woman with her little girl look for the names of their own on the casualty lists. Behind them, two passers-by are already whispering.",
+        "cz": "Praha, duben 1915. Stará matka, mladá manželka a žena s holčičkou hledají na seznamech ztrát své blízké. Za nimi si už dva kolemjdoucí něco šeptají.",
+        "zh": "1915年4月的布拉格。老母亲、年轻的妻子，还有带着小女儿的母亲，在伤亡名单上寻找自己的亲人。她们身后，两个路人已经在窃窃私语。",
+        "de": "Prag, April 1915. Eine alte Mutter, eine junge Ehefrau und eine Frau mit ihrer kleinen Tochter suchen auf den Verlustlisten nach ihren Angehörigen. Hinter ihnen tuscheln schon zwei Passanten."
+      }
+    ],
+    "images": [
+      "/history/children-of-prague-1915.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "captured without firing a single shot, or rather, collected from their position.",
+          "cz": "zajaty bez jediného výstřelu, nebo spíše vyzvednuty ze svého postavení.",
+          "zh": "一枪没放就被俘了，或者不如说，是被人从阵地上领走的。",
+          "de": "ohne auch nur einen Schuß abzugeben … gefangen oder eigentlich aus der Stellung abgeholt."
+        },
+        "attribution": {
+          "en": "Report of the Army High Command to the Emperor, 14 April 1915",
+          "cz": "Zpráva vrchního velení armády císaři, 14. dubna 1915",
+          "zh": "陆军最高司令部呈皇帝的报告，1915年4月14日",
+          "de": "Vortrag des Armeeoberkommandos an den Kaiser, 14. April 1915"
+        }
+      },
+      {
+        "text": {
+          "en": "I approve the provisional disbanding of Infantry Regiment No. 28 … and command that this measure be made known throughout the army, and that the regiment's flag be deposited in the Army Museum.",
+          "cz": "Schvaluji prozatímní rozpuštění pěšího pluku č. 28 … a nařizuji, aby toto opatření bylo vyhlášeno v celé armádě a plukovní prapor uložen ve vojenském muzeu.",
+          "zh": "朕批准暂行解散第28步兵团……并命令将此项处分通告全军，该团团旗交军事博物馆存放。",
+          "de": "Ich genehmige die … vorläufige Auflösung des Infanterieregiments Nr. 28 und befehle, dass diese Maßregelung in der Armee allgemein verlautbart, die Regimentsfahne aber im Heeresmuseum deponiert werde."
+        },
+        "attribution": {
+          "en": "Franz Joseph I, 17 April 1915",
+          "cz": "František Josef I., 17. dubna 1915",
+          "zh": "弗朗茨·约瑟夫一世，1915年4月17日",
+          "de": "Franz Joseph I., 17. April 1915"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "The Carpathians",
+          "description": {
+            "en": "Bloodier than Verdun? The winter battles in the east, 1915 (The Great War, YouTube)",
+            "cz": "Krvavější než Verdun? Zimní bitvy na východě 1915 (The Great War, YouTube, anglicky)",
+            "zh": "比凡尔登还血腥？1915年东线的冬季战役（The Great War，YouTube，英语）",
+            "de": "Blutiger als Verdun? Die Winterschlachten im Osten 1915 (The Great War, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=DBpUcS-of-E"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "The 28th Infantry Regiment and the legend of its treason (Wikipedia, in German)",
+            "cz": "28. pěší pluk a legenda o jeho zradě (Wikipedie, německy)",
+            "zh": "第28步兵团和“叛变”的传说（维基百科，德语）",
+            "de": "Das Infanterieregiment Nr. 28 und die Legende vom Verrat (Wikipedia)"
+          },
+          "url": "https://de.wikipedia.org/wiki/K.u.k._Infanterieregiment_%E2%80%9EViktor_Emanuel_III._K%C3%B6nig_von_Italien%E2%80%9C_Nr._28"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "ulice-28-pluku",
+        "relation": {
+          "en": "The street named after the regiment.",
+          "cz": "Ulice pojmenovaná po tomto pluku.",
+          "zh": "这条街，就是用这个团的番号命名的。",
+          "de": "Die Straße, die nach dem Regiment benannt ist."
+        }
+      }
+    ],
+    "startYear": 1915.25,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Carpathian_Front",
+    "title": {
+      "en": "The Children of Prague",
+      "cz": "Pražské děti",
+      "zh": "布拉格的孩子们",
+      "de": "Die Prager Kinder"
+    },
+    "year": {
+      "en": "1915",
+      "cz": "1915",
+      "zh": "1915年",
+      "de": "1915"
+    },
+    "summary": {
+      "en": "Prague's 28th Infantry Regiment had a nickname: the Children of Prague. [[link:we-dont-know-why-1914]]The flag with the red embroidery[[/link]] was theirs. They were not children. Many of them had children of their own.\n\nIn the first months of the war they fought in several big battles against the Russians and were commended for it. But the trained soldiers fell, and so did the officers who spoke Czech. The recruits who took their places had hardly been taught to shoot, and the new officers could not talk to them.\n\nIn the eyes of the army, meanwhile, the Czechs were becoming suspicious. By the end of 1914 the police in Bohemia had arrested 950 people for political offences. In Karlova Street in Prague somebody emptied water from a window onto a patriotic procession. The police never found out who.\n\nAt the end of March 1915 the regiment was sent into the Carpathians to win back a lost hill near the village of Stebnícka Huta, in today's Slovakia. There was wet snow. The attack got stuck in a valley, and the order came to hold it at any price. The commander asked several times to be allowed to pull his men out. [[b]]Each time the answer was no.[[/b]]\n\nOn 3 April, the day before Easter, the Russians took the heights and closed the way out. About two thousand men were in the regiment, and eight hundred of them had only just arrived. Those in the valley fought for a short while, with heavy losses, and then surrendered. [[b]]By evening the regiment had lost nearly fifteen hundred men.[[/b]]\n\nEleven days later a report lay before the Emperor. The troops, it said, had been\n\n[[quote:0]]\n\nThe report gave this as the commander's own account. He had said no such thing. At least a hundred and fifty of his men lay dead in that valley, but the valley was now behind the Russian lines, and nobody could count them.\n\nThe Emperor took three days to decide:\n\n[[quote:1]]\n\nSo the whole army was told, and the story grew as it travelled. In the end people swore that the 28th had marched over to the Russians in step, [[b]]with its band playing.[[/b]]\n\nOne battalion was left over. It had been in training, and in June it was sent to the new front against Italy, where it held a mountain so well that the general who had disbanded the regiment now asked for it back. In December the Emperor agreed. The regiment, it was announced, had made up for its disgrace.\n\n[[b]]A year later the military courts had finished their work: on 3 April the 28th had done its duty.[[/b]] To publish that would have meant admitting that the regiment had been punished for nothing. So the army did not publish it.\n\nA Czech in uniform was now a suspect. And two months before that day in the valley, the army had called up another child of Prague. He was thirty-one, with a bad heart and rheumatism. He wrote funny stories for a living, and the police had nearly a hundred entries on him. Some were for disturbing the peace. Most only wanted to know where he was living now.\n\n[[b]]His name was Jaroslav Hašek.[[/b]]",
+      "cz": "Pražský 28. pěší pluk měl přezdívku: Pražské děti. [[link:we-dont-know-why-1914]]Prapor s červenou výšivkou[[/link]] patřil jim. Děti to nebyly. Mnozí měli doma děti vlastní.\n\nV prvních měsících války bojovali v několika velkých bitvách proti Rusům a dostali za to pochvalu. Jenže vycvičení vojáci padali a s nimi i důstojníci, kteří uměli česky. Nováčci, kteří přišli místo nich, se sotva naučili střílet a noví důstojníci se s nimi nedomluvili.\n\nV očích armády byli Češi mezitím čím dál podezřelejší. Do konce roku 1914 zatkli v Čechách pro politické přečiny 950 lidí. V Karlově ulici v Praze vylil kdosi z okna vodu na vlastenecký průvod. Policie nikdy nezjistila kdo.\n\nKoncem března 1915 poslali pluk do Karpat, aby dobyl zpátky ztracený kopec u vesnice Stebnícka Huta na dnešním Slovensku. Ležel tam mokrý sníh. Útok uvázl v údolí a přišel rozkaz držet ho za každou cenu. Velitel několikrát žádal, aby směl své muže stáhnout. [[b]]Pokaždé dostal odpověď ne.[[/b]]\n\nDne 3. dubna, den před Velikonocemi, obsadili Rusové výšiny a uzavřeli cestu ven. Pluk měl asi dva tisíce mužů a osm set z nich tam teprve dorazilo. Ti v údolí se krátce bránili, měli těžké ztráty a pak se vzdali. [[b]]Do večera přišel pluk skoro o patnáct set mužů.[[/b]]\n\nZa jedenáct dní ležela před císařem zpráva. Podle ní byly oddíly\n\n[[quote:0]]\n\nZpráva to podávala jako slova samotného velitele. Nic takového neřekl. V údolí leželo nejméně sto padesát jeho padlých, jenže to údolí bylo teď za ruskou linií a spočítat je nemohl nikdo.\n\nCísař se rozhodl za tři dny:\n\n[[quote:1]]\n\nTak se to dozvěděla celá armáda a historka cestou rostla. Nakonec se lidé dušovali, že osmadvacátníci přešli k Rusům pochodovým krokem [[b]]a s hudbou v čele.[[/b]]\n\nJeden prapor zbyl. Byl ještě ve výcviku a v červnu ho poslali na novou frontu proti Itálii. Tam uhájil horu tak dobře, že generál, který pluk rozpustil, teď žádal o jeho obnovení. V prosinci císař souhlasil. Pluk prý svou hanbu odčinil.\n\n[[b]]Za další rok byly vojenské soudy hotové: 28. pluk splnil 3. dubna svou povinnost.[[/b]] Kdyby to armáda zveřejnila, musela by přiznat, že pluk potrestala za nic. A tak to nezveřejnila.\n\nČech v uniformě byl teď podezřelý. A dva měsíce před tím dnem v údolí si armáda povolala ještě jedno pražské dítě. Bylo mu jednatřicet, měl nemocné srdce a revma. Živil se psaním legračních povídek a policie o něm měla skoro stovku záznamů. Některé byly za výtržnosti, ale většinou se jen ptala, kde zrovna bydlí.\n\n[[b]]Jmenoval se Jaroslav Hašek.[[/b]]",
+      "zh": "布拉格第28步兵团有个外号，叫“布拉格的孩子们”。[[link:we-dont-know-why-1914]]那面绣着红字的旗子[[/link]]，就是他们的。他们早就不是孩子了，很多人自己都有了孩子。\n\n开战头几个月，这个团跟俄国人打了好几场大仗，还受过嘉奖。可是老兵一批批倒下，会说捷克语的军官也一个个没了。补上来的新兵刚学会放枪，新来的军官又跟他们说不上话。\n\n在军方眼里，捷克人也越来越可疑。到1914年底，波希米亚已经有九百五十人因为政治罪名被捕。布拉格的查理街上，有人从窗口往爱国游行的队伍头上倒水，警察始终没查出是谁。\n\n1915年3月底，这个团被派进喀尔巴阡山，去夺回一处丢掉的高地，就在今天斯洛伐克的斯特布尼茨卡胡塔村附近。山里还积着湿雪。他们没攻上去，停在了一个山谷里，上面又下令：不惜一切代价守住。团长几次请求把人撤出来，[[b]]每一次都不准。[[/b]]\n\n4月3日，复活节前一天，俄国人攻下山头，堵住了谷口。全团两千来人，有八百个是刚到的新兵。困在谷里的人打了一阵，死伤很重，最后投降了。[[b]]这一天，全团少了将近一千五百人。[[/b]]\n\n十一天后，一份报告送到了皇帝面前，说这些部队是：\n\n[[quote:0]]\n\n报告说，这是团长自己讲的。团长根本没说过这种话。山谷里至少躺着他的一百五十个阵亡士兵，只是那里已经归了俄国人，没有人能去数。\n\n三天后，皇帝批复了：\n\n[[quote:1]]\n\n于是全军都知道了，故事也越传越神。传到后来，有人一口咬定，28团是迈着正步走到俄国人那边去的，[[b]]还有军乐队在前面奏乐。[[/b]]\n\n这个团还剩下一个营，当时正在后方训练。6月，这个营被派去新开的意大利前线，守一座山守得非常出色，连当初下令解散28团的那位将军，都来请求恢复这个团。12月，皇帝同意了。官方的说法是：他们已经洗刷了耻辱。\n\n[[b]]又过了一年，军事法庭终于查清楚了：4月3日那天，28团尽到了自己的职责。[[/b]]可是一公布，就等于承认这个团白白受了罚。军队就没有公布。\n\n穿军装的捷克人，从此个个都有嫌疑。而在山谷出事的两个月前，军队还征召了另一个布拉格的孩子。他三十一岁，心脏不好，还有风湿，靠写滑稽故事过日子。警察局里关于他的记录将近一百条，有些是扰乱治安，更多的只是在打听：这人现在住哪儿？\n\n[[b]]他叫雅罗斯拉夫·哈谢克。[[/b]]",
+      "de": "Das Prager Infanterieregiment Nr. 28 hatte einen Spitznamen: die Prager Kinder. [[link:we-dont-know-why-1914]]Die Fahne mit der roten Stickerei[[/link]] gehörte ihnen. Kinder waren sie nicht. Viele hatten selbst welche.\n\nIn den ersten Kriegsmonaten kämpften sie in mehreren großen Schlachten gegen die Russen und wurden dafür belobigt. Doch die ausgebildeten Soldaten fielen und mit ihnen die Offiziere, die Tschechisch konnten. Die Rekruten, die nachrückten, hatten kaum schießen gelernt, und die neuen Offiziere konnten nicht mit ihnen reden.\n\nIn den Augen der Armee wurden die Tschechen unterdessen immer verdächtiger. Bis Ende 1914 waren in Böhmen 950 Menschen wegen politischer Vergehen verhaftet worden. In der Prager Karlsgasse goss jemand aus einem Fenster Wasser auf einen patriotischen Umzug. Die Polizei fand nie heraus, wer.\n\nEnde März 1915 wurde das Regiment in die Karpaten geschickt, um eine verlorene Höhe beim Dorf Stebnícka Huta in der heutigen Slowakei zurückzuerobern. Es lag nasser Schnee. Der Angriff blieb in einem Tal stecken, und es kam der Befehl, die Stellung um jeden Preis zu halten. Mehrmals bat der Kommandant, seine Leute herausziehen zu dürfen. [[b]]Jedes Mal hieß es nein.[[/b]]\n\nAm 3. April, dem Tag vor Ostern, nahmen die Russen die Höhen und versperrten den Ausgang. Das Regiment zählte rund zweitausend Mann, achthundert davon waren gerade erst eingetroffen. Die im Tal kämpften kurz und unter schweren Verlusten, dann ergaben sie sich. [[b]]An diesem Tag verlor das Regiment fast fünfzehnhundert Mann.[[/b]]\n\nElf Tage später lag dem Kaiser ein Bericht vor. Darin hieß es, die Truppen seien\n\n[[quote:0]]\n\nDer Bericht gab das als Aussage des Kommandanten aus. So etwas hatte er nie gesagt. Mindestens hundertfünfzig seiner Leute lagen tot in jenem Tal, aber das Tal lag nun hinter den russischen Linien, und niemand konnte sie zählen.\n\nDrei Tage später entschied der Kaiser:\n\n[[quote:1]]\n\nSo erfuhr es die ganze Armee, und die Geschichte wuchs unterwegs. Am Ende schworen die Leute, die Achtundzwanziger seien im Gleichschritt zu den Russen übergelaufen, [[b]]mit klingendem Spiel.[[/b]]\n\nEin Bataillon war übrig. Es war noch in Ausbildung und kam im Juni an die neue Front gegen Italien. Dort hielt es einen Berg so gut, dass der General, der das Regiment aufgelöst hatte, nun um seine Wiederaufstellung bat. Im Dezember stimmte der Kaiser zu. Das Regiment, hieß es, habe seine Schande wettgemacht.\n\n[[b]]Ein Jahr darauf waren die Militärgerichte fertig: Das Regiment hatte am 3. April seine Pflicht erfüllt.[[/b]] Hätte die Armee das veröffentlicht, hätte sie zugeben müssen, dass es für nichts bestraft worden war. Also veröffentlichte sie es nicht.\n\nEin Tscheche in Uniform war nun verdächtig. Und zwei Monate vor jenem Tag im Tal hatte die Armee noch ein Prager Kind einberufen. Er war einunddreißig, herzkrank und hatte Rheuma. Er lebte davon, komische Geschichten zu schreiben, und die Polizei führte fast hundert Einträge über ihn. Manche wegen Ruhestörung, die meisten fragten nur, wo er gerade wohne.\n\n[[b]]Er hieß Jaroslav Hašek.[[/b]]"
+    }
+  },
+  {
+    "slug": "svejk-goes-to-the-front-1915",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The most obedient soldier in the Empire sets out for the war and cannot find it.",
+      "cz": "Nejposlušnější voják v říši se vydá do války a nemůže ji najít.",
+      "zh": "全帝国最听话的士兵动身去打仗，走来走去也没找到仗在哪儿。",
+      "de": "Der gehorsamste Soldat des Reiches zieht in den Krieg und findet ihn nicht."
+    },
+    "imageCaptions": [
+      {
+        "en": "Švejk rides off to war across Wenceslas Square in a wheelchair borrowed from a confectioner. His charwoman, Mrs Müller, pushes it in despair, and a policeman salutes.",
+        "cz": "Švejk jede na vojnu přes Václavské náměstí na vozíku půjčeném od cukráře. Tlačí ho zoufalá posluhovačka paní Müllerová a strážník salutuje.",
+        "zh": "帅克坐着从糕点师傅那儿借来的轮椅，穿过瓦茨拉夫广场去参军。推车的女佣米勒太太愁眉苦脸，路边的警察向他敬礼。",
+        "de": "Schwejk zieht über den Wenzelsplatz in den Krieg, in einem Rollstuhl, den ihm ein Konditor geliehen hat. Seine Bedienerin, Frau Müller, schiebt ihn verzweifelt, und ein Polizist salutiert."
+      }
+    ],
+    "images": [
+      "/history/svejk-goes-to-the-front-1915.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“So they've killed our Ferdinand,” said the charwoman to Mr Švejk … “Which Ferdinand, Mrs Müller?” asked Švejk, and went on rubbing his knees. “I know two Ferdinands.”",
+          "cz": "„Tak nám zabili Ferdinanda,“ řekla posluhovačka panu Švejkovi … „Kerýho Ferdinanda, paní Müllerová?“ otázal se Švejk, nepřestávaje si masírovat kolena, „já znám dva Ferdinandy.“",
+          "zh": "“这不，他们把咱们的斐迪南给杀了。”女佣对帅克先生说……“哪个斐迪南，米勒太太？”帅克一边问，一边接着揉膝盖，“我认识两个斐迪南。”",
+          "de": "„Also sie haben uns den Ferdinand erschlagen“, sagte die Bedienerin zu Herrn Schwejk … „Welchen Ferdinand, Frau Müller?“, fragte Schwejk und rieb sich weiter die Knie. „Ich kenne zwei Ferdinande.“"
+        },
+        "attribution": {
+          "en": "Jaroslav Hašek, The Good Soldier Švejk, volume 1, 1921",
+          "cz": "Jaroslav Hašek, Osudy dobrého vojáka Švejka, 1. díl, 1921",
+          "zh": "雅罗斯拉夫·哈谢克《好兵帅克》，第一卷，1921年",
+          "de": "Jaroslav Hašek, Der brave Soldat Schwejk, Band 1, 1921"
+        }
+      },
+      {
+        "text": {
+          "en": "An old woman pushing a wheelchair, and in it a man in an army cap … waving his crutches … and shouting into the streets of Prague: “To Belgrade, to Belgrade!”",
+          "cz": "Stará žena, strkající před sebou vozík, na kterém seděl muž ve vojenské čepici … A muž ten, mávaje poznovu a poznovu berlemi, křičel do pražských ulic: „Na Bělehrad, na Bělehrad!“",
+          "zh": "一个老妇人推着轮椅，上面坐着个戴军帽的男人……他一遍又一遍地挥着拐杖，朝布拉格的大街小巷喊：“打到贝尔格莱德去！打到贝尔格莱德去！”",
+          "de": "Eine alte Frau schob einen Rollstuhl, darin saß ein Mann mit Militärmütze … Und dieser Mann schwenkte immer wieder seine Krücken und schrie in die Prager Straßen: „Auf nach Belgrad, auf nach Belgrad!“"
+        },
+        "attribution": {
+          "en": "Jaroslav Hašek, The Good Soldier Švejk, volume 1, 1921",
+          "cz": "Jaroslav Hašek, Osudy dobrého vojáka Švejka, 1. díl, 1921",
+          "zh": "雅罗斯拉夫·哈谢克《好兵帅克》，第一卷，1921年",
+          "de": "Jaroslav Hašek, Der brave Soldat Schwejk, Band 1, 1921"
+        }
+      },
+      {
+        "text": {
+          "en": "“Humbly report, sir, I'm tremendously pleased … It'll be something marvellous when we both fall together for the Emperor and his family …”",
+          "cz": "„Poslušně hlásím, pane obrlajtnant, že mám náramnou radost … to bude něco nádhernýho, když voba padneme spolu za císaře pána a jeho rodinu…“",
+          "zh": "“报告中尉，我高兴得不得了……咱们俩一块儿为皇帝陛下和他全家战死，那该有多美啊……”",
+          "de": "„Melde gehorsamst, Herr Oberleutnant, dass ich mich riesig freue … Das wird was Herrliches, wenn wir beide zusammen für Seine Majestät den Kaiser und seine Familie fallen …“"
+        },
+        "attribution": {
+          "en": "Jaroslav Hašek, The Good Soldier Švejk, volume 1, 1921",
+          "cz": "Jaroslav Hašek, Osudy dobrého vojáka Švejka, 1. díl, 1921",
+          "zh": "雅罗斯拉夫·哈谢克《好兵帅克》，第一卷，1921年",
+          "de": "Jaroslav Hašek, Der brave Soldat Schwejk, Band 1, 1921"
+        }
+      },
+      {
+        "text": {
+          "en": "“He says he's going to Budějovice, to his regiment. From Tábor. And the rascal goes to Horažďovice first, and only then to Písek. Why, he's walking round the world!”",
+          "cz": "„Jde prej do Budějovic k svýmu regimentu. Z Tábora. A to jde, rošťák, napřed do Horažďovic a pak teprve na Písek. Dyť von dělá cestu kolem světa.“",
+          "zh": "“说是要去布杰约维采找他的团，从塔博尔出发。这小子倒好，先奔霍拉日焦维采，再绕到皮塞克。他这是要绕地球一圈哪！”",
+          "de": "„Nach Budweis will er, sagt er, zu seinem Regiment. Von Tábor aus. Und da geht der Lump erst nach Horažďovice und dann nach Písek. Der macht ja eine Reise um die Welt!“"
+        },
+        "attribution": {
+          "en": "Jaroslav Hašek, The Good Soldier Švejk, volume 2, 1922",
+          "cz": "Jaroslav Hašek, Osudy dobrého vojáka Švejka, 2. díl, 1922",
+          "zh": "雅罗斯拉夫·哈谢克《好兵帅克》，第二卷，1922年",
+          "de": "Jaroslav Hašek, Der brave Soldat Schwejk, Band 2, 1922"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Švejk",
+          "description": {
+            "en": "Jaroslav Hašek and The Good Soldier Švejk (Radio Prague International, YouTube)",
+            "cz": "Jaroslav Hašek a Osudy dobrého vojáka Švejka (Radio Prague International, YouTube, anglicky)",
+            "zh": "哈谢克与《好兵帅克》（布拉格国际广播电台，YouTube，英语）",
+            "de": "Jaroslav Hašek und Der brave Soldat Schwejk (Radio Prague International, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=k0qNtTaEZbY"
+        },
+        {
+          "label": "The novel",
+          "description": {
+            "en": "The whole novel in Czech, free to read (Wikisource)",
+            "cz": "Celý román volně ke čtení (Wikizdroje)",
+            "zh": "小说全文，可免费阅读（维基文库，捷克语）",
+            "de": "Der ganze Roman, frei zu lesen (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Osudy_dobr%C3%A9ho_voj%C3%A1ka_%C5%A0vejka_za_sv%C4%9Btov%C3%A9_v%C3%A1lky"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "Jaroslav Hašek (Wikipedia)",
+            "cz": "Jaroslav Hašek (Wikipedie, anglicky)",
+            "zh": "雅罗斯拉夫·哈谢克（维基百科，英语）",
+            "de": "Jaroslav Hašek (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Jaroslav_Ha%C5%A1ek"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "policejni-reditelstvi-bartolomejska",
+        "relation": {
+          "en": "Hašek was questioned here about his room at the hotel.",
+          "cz": "Tady Haška vyslýchali kvůli tomu pokoji v hotelu.",
+          "zh": "哈谢克冒充俄国商人，就是在这里受的审。",
+          "de": "Hier wurde Hašek wegen seines Hotelzimmers verhört."
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "Here Švejk rode by in his wheelchair, too ill to walk, or so he said.",
+          "cz": "Tudy jel Švejk na vozíku a tvrdil, že nemůže chodit.",
+          "zh": "帅克就是在这里坐着轮椅装病，一路喊着要去打仗。",
+          "de": "Hier fuhr Schwejk im Rollstuhl vorbei und behauptete, er könne nicht laufen."
+        }
+      },
+      {
+        "slug": "tabor",
+        "relation": {
+          "en": "Here Švejk missed his train.",
+          "cz": "Tady Švejkovi ujel vlak.",
+          "zh": "帅克就是在这里误了火车。",
+          "de": "Hier verpasste Schwejk seinen Zug."
+        }
+      },
+      {
+        "slug": "ceske-budejovice",
+        "relation": {
+          "en": "Both Hašek and Švejk had to report to their regiment here.",
+          "cz": "Sem ke svému pluku narukoval Hašek i Švejk.",
+          "zh": "哈谢克和帅克，都得到这里的步兵团报到。",
+          "de": "Hier mussten sich Hašek und Schwejk bei ihrem Regiment melden."
+        }
+      },
+      {
+        "slug": "hasek-memorial",
+        "relation": {
+          "en": "Hašek on horseback, in the quarter where he lived and drank.",
+          "cz": "Hašek na koni ve čtvrti, kde bydlel a popíjel.",
+          "zh": "骑在马上的哈谢克，就在他住过、喝过酒的街区。",
+          "de": "Hašek zu Pferd, in dem Viertel, in dem er wohnte und trank."
+        }
+      }
+    ],
+    "startYear": 1915.7,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Good_Soldier_%C5%A0vejk",
+    "title": {
+      "en": "Švejk Goes to the Front",
+      "cz": "Švejk jde na frontu",
+      "zh": "帅克上前线",
+      "de": "Schwejk zieht an die Front"
+    },
+    "year": {
+      "en": "1915",
+      "cz": "1915",
+      "zh": "1915年",
+      "de": "1915"
+    },
+    "summary": {
+      "en": "In November 1914 a Russian businessman took a room at a hotel in Prague's Old Town. Born in Kiev, he wrote in the register, arriving from Moscow. The Empire was at war with Russia, and the police rushed him to headquarters. There it turned out that he was [[link:children-of-prague-1915]]Jaroslav Hašek[[/link]]. He had only wanted to see, he explained, whether the police were on their guard. [[b]]They were. They gave him five days in jail.[[/b]]\n\nThree months later he was a soldier. In July 1915 he came to the Russian front, and in September the Russians captured him. He had been there less than three months, and it was enough for a novel. Its hero comes from Prague too, and his name is Švejk.\n\nŠvejk sells ugly mongrels with forged pedigrees. An army commission once declared him an idiot, and he is rather proud of having it in writing. The book begins with his charwoman:\n\n[[quote:0]]\n\nThen the war comes, and Švejk is called up just when his rheumatism is so bad that he cannot walk. So he borrows a wheelchair:\n\n[[quote:1]]\n\nPolicemen salute him. On Wenceslas Square several hundred people are following him, until mounted police clear the street. A newspaper collects money for the loyal cripple. The army doctors decide that he is shamming.\n\nThe military hospital is full of men who would rather be ill than go to the front, and it has a cure in five stages: three days without food, quinine, having your stomach pumped twice a day, an enema, and being wrapped in a cold wet sheet. Most of them feel much better by the enema. [[b]]Švejk reports that the wet sheet is just like the seaside.[[/b]]\n\nHe becomes servant to an army chaplain who has lost his chalice and says mass with a cup that a lieutenant won for running. One evening the chaplain is out of money at cards, so he stakes Švejk for a hundred crowns, and loses him to Lieutenant Lukáš.\n\nThe lieutenant would like a dog. Švejk gets him one. Unfortunately it is stolen, and it belongs to the colonel, who sends them both to the front. Švejk is delighted:\n\n[[quote:2]]\n\n[[b]]He never disobeys.[[/b]] He carries out every order, to the letter and with a smile, and there is nothing the army can do about it. When an officer shouts that he is an idiot, he stands to attention and says: humbly report, sir, I am. Nobody in the book ever finds out whether he means it.\n\nBut how do you get to the front? In Tábor Švejk misses his train. His regiment is in České Budějovice, some sixty kilometres to the south, so he sets out on foot, to the west. An old man he meets on the way says:\n\n[[quote:3]]\n\nThe gendarmes arrest him and are sure that they have caught a very important Russian spy. When at last he is close to the front, he tries on a Russian uniform he finds beside a pond. [[b]]His own army takes him prisoner.[[/b]]\n\nAfter the war Hašek came home and wrote all this down. There were to be six volumes. By the fourth he was too ill to hold a pen, and he dictated from his bed. He died on 3 January 1923, thirty-nine years old.\n\nThe novel stops in the middle. [[b]]Švejk has been on his way for four volumes, and he has not fought a single battle.[[/b]]",
+      "cz": "V listopadu 1914 se v jednom hotelu na Starém Městě ubytoval ruský obchodník. Narozen v Kyjevě, zapsal do knihy, přijíždí z Moskvy. Říše byla s Ruskem ve válce a policie ho honem odvedla na ředitelství. Tam se ukázalo, že je to [[link:children-of-prague-1915]]Jaroslav Hašek[[/link]]. Chtěl prý jen vyzkoušet, jestli je policie ostražitá. [[b]]Byla. Dostal pět dní.[[/b]]\n\nZa tři měsíce byl vojákem. V červenci 1915 přijel na ruskou frontu a v září ho Rusové zajali. Byl tam necelé tři měsíce a na román to stačilo. Jeho hrdina je taky z Prahy a jmenuje se Švejk.\n\nŠvejk prodává ošklivé psí míšence s padělaným rodokmenem. Vojenská komise ho kdysi prohlásila za blba a on je docela hrdý, že to má úředně. Kniha začíná slovy jeho posluhovačky:\n\n[[quote:0]]\n\nPak přijde válka a Švejka povolají zrovna ve chvíli, kdy má takové revma, že nemůže chodit. A tak si půjčí vozík:\n\n[[quote:1]]\n\nStrážníci mu salutují. Na Václavském náměstí za ním jde několik set lidí, až je rozežene jízdní policie. Noviny uspořádají sbírku pro loajálního mrzáka. Vojenští lékaři usoudí, že simuluje.\n\nVojenská nemocnice je plná mužů, kteří jsou radši nemocní než na frontě, a léčí je v pěti stupních: tři dny hladu, chinin, dvakrát denně výplach žaludku, klystýr a zabalení do studeného mokrého prostěradla. Většině se uleví už u klystýru. [[b]]Švejk hlásí, že v tom prostěradle je to jako v mořských lázních.[[/b]]\n\nStane se sluhou polního kuráta, který ztratil kalich a mši slouží s pohárem, co jeden nadporučík vyhrál v běhu. Jednou večer kurátovi dojdou v kartách peníze, a tak dá do zástavy za sto korun Švejka a prohraje ho nadporučíku Lukášovi.\n\nNadporučík by rád psa. Švejk mu ho opatří. Bohužel je kradený a patří plukovníkovi, a ten je oba pošle na frontu. Švejk má náramnou radost:\n\n[[quote:2]]\n\n[[b]]Švejk nikdy neodmítne poslušnost.[[/b]] Každý rozkaz splní, do puntíku a s úsměvem, a armáda s tím nic nesvede. Když na něj důstojník křičí, že je blb, postaví se do pozoru a řekne: poslušně hlásím, že jsem blb. Jestli to myslí vážně, se v celé knize nikdo nedozví.\n\nJenže jak se dostat na frontu? V Táboře Švejkovi ujede vlak. Jeho pluk je v Českých Budějovicích, asi šedesát kilometrů na jih, a tak se vydá pěšky, na západ. Stařík, kterého cestou potká, k tomu řekne:\n\n[[quote:3]]\n\nČetníci ho zatknou a jsou přesvědčeni, že chytili důležitého ruského špiona. Když je konečně blízko fronty, zkusí si ruskou uniformu, kterou najde u rybníka. [[b]]Zajme ho vlastní armáda.[[/b]]\n\nPo válce se Hašek vrátil domů a všechno to sepsal. Mělo to mít šest dílů. U čtvrtého už byl tak nemocný, že neudržel pero, a diktoval z postele. Zemřel 3. ledna 1923, bylo mu třicet devět let.\n\nRomán končí uprostřed. [[b]]Švejk je na cestě už čtyři díly a ještě nebyl v jediné bitvě.[[/b]]",
+      "zh": "1914年11月，布拉格老城的一家旅馆住进了一位俄国商人。他在登记簿上写着：生在基辅，从莫斯科来。帝国正跟俄国打仗，警察赶紧把人带回总局，一问才知道，他是[[link:children-of-prague-1915]]哈谢克[[/link]]。他解释说，只是想看看警察够不够警惕。[[b]]警察很警惕，关了他五天。[[/b]]\n\n三个月后，他穿上了军装。1915年7月，他上了俄国前线，9月就被俄国人俘虏了。前后不到三个月，已经够他写一部长篇小说。小说的主角也是个布拉格人，名叫帅克。\n\n帅克靠卖狗过日子，卖的都是难看的杂种狗，血统证书是他自己伪造的。军队的委员会早就鉴定过，说他是个白痴，他还挺得意：这可是官方认证。小说从女佣的一句话开始：\n\n[[quote:0]]\n\n战争来了，征召令也来了，偏偏这时帅克风湿发作，走不了路。他就借了一辆轮椅：\n\n[[quote:1]]\n\n警察向他敬礼。到了瓦茨拉夫广场，后面已经跟了好几百人，最后来了骑警，才把人群赶散。报纸还为这位忠君爱国的残疾人募捐。可军医认定，他是装病。\n\n军队医院里躺满了人，个个宁可生病，也不想上前线。医院有一套五步疗法：饿三天，吃奎宁，一天洗胃两次，灌肠，最后用冷水浸过的床单裹起来。大多数人到了灌肠这一步，病就好了。[[b]]帅克报告说，裹着湿床单，就像在海边度假。[[/b]]\n\n后来他给一位随军神父当勤务兵。神父把圣杯弄丢了，做弥撒时，用的是一位中尉赛跑赢来的奖杯。有天晚上神父打牌输光了钱，就拿帅克抵了一百克朗，把他输给了卢卡什中尉。\n\n中尉想养条狗，帅克就给他弄来一条。可惜狗是偷来的，主人正是中尉的上校。上校把两个人一起打发去前线，帅克高兴极了：\n\n[[quote:2]]\n\n[[b]]帅克从来不违抗命令。[[/b]]什么命令他都照办，办得一丝不苟，还笑眯眯的，军队拿他一点办法也没有。军官骂他白痴，他就立正回答：报告长官，我是白痴。他到底是真傻还是装傻，整本书里没有一个人弄明白。\n\n可是，前线该怎么走？帅克在塔博尔误了火车，他的团在南边的捷克布杰约维采，大约六十公里。他决定步行归队，然后往西走了。路上有个老大爷说：\n\n[[quote:3]]\n\n宪兵抓住了他，还以为逮到了一个俄国大间谍。好不容易快到前线了，他在池塘边看见一身俄国军装，就穿上试了试。[[b]]自己人把他当俄国兵俘虏了。[[/b]]\n\n战争结束后，哈谢克回到家乡，把这些都写了下来。他打算写六卷，写到第四卷，已经病得拿不动笔，只能躺在床上口述。1923年1月3日，他去世了，才三十九岁。\n\n小说停在了半路上。[[b]]帅克整整走了四卷书，一仗也没打上。[[/b]]",
+      "de": "Im November 1914 nahm sich ein russischer Geschäftsmann ein Zimmer in einem Hotel in der Prager Altstadt. Geboren in Kiew, schrieb er ins Gästebuch, angereist aus Moskau. Das Reich führte Krieg gegen Russland, und die Polizei brachte ihn eilig ins Präsidium. Dort stellte sich heraus, dass es [[link:children-of-prague-1915]]Jaroslav Hašek[[/link]] war. Er habe nur sehen wollen, erklärte er, ob die Polizei auch wachsam sei. [[b]]Sie war es. Er bekam fünf Tage Haft.[[/b]]\n\nDrei Monate später war er Soldat. Im Juli 1915 kam er an die russische Front, und im September nahmen ihn die Russen gefangen. Keine drei Monate war er dort gewesen, und für einen Roman reichte es. Dessen Held ist ebenfalls aus Prag und heißt Švejk, auf Deutsch Schwejk.\n\nSchwejk verkauft hässliche Promenadenmischungen mit gefälschtem Stammbaum. Eine Militärkommission hat ihn einst für blöd erklärt, und er ist recht stolz darauf, dass er es amtlich hat. Das Buch beginnt mit seiner Bedienerin:\n\n[[quote:0]]\n\nDann kommt der Krieg, und Schwejk wird einberufen, als sein Rheuma gerade so schlimm ist, dass er nicht laufen kann. Also leiht er sich einen Rollstuhl:\n\n[[quote:1]]\n\nPolizisten salutieren. Auf dem Wenzelsplatz folgen ihm mehrere Hundert Menschen, bis berittene Polizei die Straße räumt. Eine Zeitung sammelt Geld für den kaisertreuen Krüppel. Die Militärärzte befinden, dass er simuliert.\n\nDas Militärspital ist voll von Männern, die lieber krank sind als an der Front, und dort heilt man in fünf Stufen: drei Tage nichts zu essen, Chinin, zweimal täglich Magenspülung, ein Klistier und das Einwickeln in ein kaltes, nasses Laken. Den meisten geht es beim Klistier schon viel besser. [[b]]Schwejk meldet, in dem nassen Laken sei es wie im Seebad.[[/b]]\n\nEr wird Bursche bei einem Feldkuraten, der seinen Kelch verloren hat und die Messe mit einem Pokal liest, den ein Oberleutnant beim Wettlauf gewonnen hat. Eines Abends geht dem Kuraten beim Kartenspiel das Geld aus. Er setzt für hundert Kronen Schwejk ein und verliert ihn an Oberleutnant Lukasch.\n\nDer Oberleutnant hätte gern einen Hund. Schwejk besorgt ihm einen. Leider ist er gestohlen und gehört dem Oberst, und der schickt beide an die Front. Schwejk ist hocherfreut:\n\n[[quote:2]]\n\n[[b]]Schwejk verweigert nie den Gehorsam.[[/b]] Er führt jeden Befehl aus, haargenau und mit einem Lächeln, und die Armee kann nichts dagegen tun. Brüllt ihn ein Offizier an, er sei ein Idiot, steht er stramm und sagt: Melde gehorsamst, jawohl. Ob er das ernst meint, erfährt im ganzen Buch niemand.\n\nAber wie kommt man an die Front? In Tábor verpasst Schwejk den Zug. Sein Regiment liegt in Budweis, etwa sechzig Kilometer weiter südlich, also macht er sich zu Fuß auf den Weg, nach Westen. Ein alter Mann, dem er unterwegs begegnet, sagt dazu:\n\n[[quote:3]]\n\nDie Gendarmen verhaften ihn und sind sicher, einen wichtigen russischen Spion gefasst zu haben. Als er endlich nahe an der Front ist, probiert er eine russische Uniform an, die er an einem Teich findet. [[b]]Die eigene Armee nimmt ihn gefangen.[[/b]]\n\nNach dem Krieg kam Hašek nach Hause und schrieb das alles auf. Sechs Bände sollten es werden. Beim vierten war er so krank, dass er keine Feder mehr halten konnte, und er diktierte vom Bett aus. Er starb am 3. Januar 1923, neununddreißig Jahre alt.\n\nDer Roman bricht mittendrin ab. [[b]]Vier Bände lang ist Schwejk unterwegs, und er hat keine einzige Schlacht geschlagen.[[/b]]"
+    }
+  },
+  {
+    "slug": "the-professor-is-not-coming-back-1915",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "For twenty years he wanted to repair the Empire. Then he took his daughter to Italy.",
+      "cz": "Dvacet let chtěl říši opravit. Pak odvezl dceru do Itálie.",
+      "zh": "二十年来，他一直想修好这个帝国。后来，他带着女儿去了意大利。",
+      "de": "Zwanzig Jahre lang wollte er das Reich reparieren. Dann fuhr er mit seiner Tochter nach Italien."
+    },
+    "imageCaptions": [
+      {
+        "en": "6 July 1915, five hundred years after Hus was burned. In Geneva Masaryk speaks under his portrait against the Habsburgs. In Prague people silently cover his new monument with flowers.",
+        "cz": "6. července 1915, pět set let po Husově upálení. V Ženevě mluví Masaryk pod jeho portrétem proti Habsburkům. V Praze lidé mlčky zasypávají jeho nový pomník květinami.",
+        "zh": "1915年7月6日，胡斯被烧死五百年。左边是日内瓦，马萨里克在胡斯的画像下痛斥哈布斯堡；右边是布拉格，人们默默地给胡斯的新纪念碑献花。",
+        "de": "6. Juli 1915, fünfhundert Jahre nach der Verbrennung von Jan Hus. In Genf spricht Masaryk unter dessen Porträt gegen die Habsburger. In Prag bedecken die Menschen schweigend das neue Denkmal mit Blumen."
+      }
+    ],
+    "images": [
+      "/history/the-professor-is-not-coming-back-1915.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“Such gentlemen have no idea what misery a poor man bears in his life, when he loses his leg in battle for them and what they give him for it is – a barrel organ!”",
+          "cz": "„Nevědí ani takoví páni, co chuďas sám v životě snáší běd, když za ně v boji ztratí nohu svoji a když mu za ní dají – flašinet!“",
+          "zh": "“老爷们哪里晓得，穷人一辈子吃多少苦。他替他们打仗，丢了一条腿，他们赏给他的，是一架手摇风琴！”",
+          "de": "„Solche Herren wissen gar nicht, wie viel Elend ein armer Mann im Leben erträgt, wenn er für sie im Kampf sein Bein verliert und sie ihm dafür geben – eine Drehorgel!“"
+        },
+        "attribution": {
+          "en": "“We are Austrians, the Emperor is calling us!”, leaflet, 1914",
+          "cz": "„Jsme Rakušany, císař nás volá!“, leták, 1914",
+          "zh": "传单《我们是奥地利人，皇帝在召唤！》，1914年",
+          "de": "„Wir sind Österreicher, der Kaiser ruft uns!“, Flugblatt, 1914"
+        }
+      },
+      {
+        "text": {
+          "en": "“I simply had a bad conscience: our people were going to war and to prison, and we deputies were sitting at home.”",
+          "cz": "„Měl jsem prostě špatné svědomí, že naši lidé jdou na vojnu a do kriminálu a my poslanci že sedíme doma.“",
+          "zh": "“我就是良心不安：我们的人去打仗，去坐牢，我们这些议员却坐在家里。”",
+          "de": "„Ich hatte einfach ein schlechtes Gewissen, dass unsere Leute in den Krieg und ins Gefängnis gehen und wir Abgeordneten zu Hause sitzen.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek's Talks with T. G. Masaryk",
+          "cz": "Masaryk, in: Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in: Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“… from Prague, from Beneš, that I should not come, I was to be arrested right at the border; and from Vienna, from Machar, that an order had been given to hang me right at the border without further investigation. So I stayed.”",
+          "cz": "„… z Prahy od Beneše, abych nejezdil, že mám být hned na hranicích zatčen; a z Vídně od Machara, že je vydán rozkaz mě hned na hranicích bez dalšího vyšetřování pověsit. Tož jsem zůstal.“",
+          "zh": "“……一个是贝奈斯从布拉格捎来的，叫我别回去，一到边境就会被捕；一个是马哈尔从维也纳捎来的，说命令已经下了，在边境就把我绞死，不必再审。那我就留下了。”",
+          "de": "„… aus Prag von Beneš, ich solle nicht kommen, man werde mich gleich an der Grenze verhaften; und aus Wien von Machar, es sei Befehl ergangen, mich gleich an der Grenze ohne weitere Untersuchung zu hängen. Also bin ich geblieben.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek's Talks with T. G. Masaryk",
+          "cz": "Masaryk, in: Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in: Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“We condemn violence, we do not want it and we will not use it. But against violence we shall defend ourselves, with iron if need be.”",
+          "cz": "„Odsuzujeme násilí, nechceme a nebudeme ho užívat. Avšak proti násilí budeme se hájiti třeba železem.“",
+          "zh": "“我们谴责暴力，不想要暴力，也不会使用暴力。但是面对暴力，我们要自卫，哪怕是用铁。”",
+          "de": "„Wir verurteilen Gewalt, wir wollen sie nicht und werden sie nicht anwenden. Gegen Gewalt aber werden wir uns wehren, notfalls mit Eisen.“"
+        },
+        "attribution": {
+          "en": "Masaryk in Geneva, 6 July 1915",
+          "cz": "Masaryk v Ženevě, 6. července 1915",
+          "zh": "马萨里克在日内瓦的演讲，1915年7月6日",
+          "de": "Masaryk in Genf, 6. Juli 1915"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Jan Hus",
+          "description": {
+            "en": "The Jan Hus monument on Old Town Square (Video tours of Prague, YouTube)",
+            "cz": "Pomník Jana Husa na Staroměstském náměstí (Video tours of Prague, YouTube, anglicky)",
+            "zh": "老城广场上的胡斯纪念碑（Video tours of Prague，YouTube，英语）",
+            "de": "Das Jan-Hus-Denkmal auf dem Altstädter Ring (Video tours of Prague, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=Vv7QURsa-XA"
+        },
+        {
+          "label": "Karel Čapek",
+          "description": {
+            "en": "Masaryk tells Karel Čapek about the first months of the war (Wikisource, in Czech)",
+            "cz": "Masaryk vypráví Karlu Čapkovi o prvním čase války (Wikizdroje)",
+            "zh": "马萨里克向恰佩克讲述战争之初（维基文库，捷克语）",
+            "de": "Masaryk erzählt Karel Čapek von der ersten Kriegszeit (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Hovory_s_T._G._Masarykem/Prvn%C3%AD_%C4%8Das_v%C3%A1lky"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-jana-husa",
+        "relation": {
+          "en": "On 6 July 1915 it was unveiled without a celebration, under a heap of flowers.",
+          "cz": "6. července 1915 byl odhalen bez slavnosti, zasypaný květinami.",
+          "zh": "1915年7月6日，它在没有庆典的情况下揭幕，被鲜花盖满。",
+          "de": "Am 6. Juli 1915 wurde es ohne Feier enthüllt, von Blumen bedeckt."
+        }
+      }
+    ],
+    "startYear": 1915.8,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jan_Hus_Memorial",
+    "title": {
+      "en": "The Professor Declares War",
+      "cz": "Profesor vyhlašuje válku",
+      "zh": "教授的宣战",
+      "de": "Der Professor erklärt den Krieg"
+    },
+    "year": {
+      "en": "1914–1915",
+      "cz": "1914–1915",
+      "zh": "1914—1915年",
+      "de": "1914–1915"
+    },
+    "summary": {
+      "en": "On 17 December 1914 [[link:one-man-one-vote-1905]]Professor Masaryk[[/link]] left Prague. He was sixty-four and a member of parliament, and he was taking his daughter Olga to Italy. The newspapers had written that she was ill. They had very little luggage. [[b]]In truth he was going abroad to bring down the Empire.[[/b]]\n\nHe had never wanted that before. For more than twenty years he had treated the Empire like an old house: the roof leaked and the rooms were badly shared out, but it could be repaired. That was why he sat in the parliament in Vienna.\n\nThe first crack came in 1909. Austria had just annexed Bosnia, and its neighbour Serbia was so angry that it almost came to war. Serbs and Croats lived inside the Empire too, and Vienna suspected them of being in league with Serbia. Just then a well-known historian wrote in the newspaper that he had secret documents to prove it: politicians from Croatia were in the pay of Serbia. Masaryk had [[link:patriotic-fakes-1886]]some experience with old papers[[/link]]. He travelled to Belgrade, asked questions like a detective, and spoke in parliament. The documents were forged, and the historian had got them from the foreign minister. [[b]]This time the forger was not a dead patriot. It was the state.[[/b]]\n\nThe ministry was disgraced before all Europe, and its diplomats did not forget the professor's name.\n\nThen came the war. Czech soldiers went to the front [[link:we-dont-know-why-1914]]without knowing why[[/link]]. One evening in November Slavomír Kratochvíl, a clerk from Přerov in Moravia, sat in a pub and showed a mocking poem to a village mayor he had just met. In those days a crippled soldier could get a licence to play a barrel organ in the street and beg, and that is how the poem ends:\n\n[[quote:0]]\n\nThe mayor liked it at first. At home he grew frightened, and he reported the clerk. The Russian front was not far away, and a military court called the poem high treason. Kratochvíl was shot on the day of the sentence. He was twenty-five. [[b]]Masaryk later said that this death was one of the main reasons for his decision.[[/b]] People were being punished for things that he, as a deputy, had said aloud for years:\n\n[[quote:1]]\n\nBefore he decided, he went to Vienna once more, to see a former prime minister. If we win, he asked, will the Empire be able to reform? The old gentleman thought it over and said: no. Victory would only make the generals stronger. [[b]]The house could not be repaired.[[/b]]\n\nAt the Italian border the stationmaster stopped father and daughter. He wanted to telegraph to Prague first. For the first time in his life Masaryk boasted of being a deputy. The stationmaster shrugged. Then the train began to move, and the two of them jumped on.\n\nIn Rome he called on a professor he knew, who clapped his hands in amazement. The newspapers had said that Masaryk had been shot in Prague, and the professor had already filed the cuttings, marked: dead. The Austrian embassy knew better. It had him followed at night, and the ambassador, who had hated him since the affair of the forgeries, telegraphed home that he was committing treason. Masaryk thought he would be back in a few weeks. In Geneva two messages reached him:\n\n[[quote:2]]\n\nIn March a telegram came. His elder son Herbert was a painter. He had done all he could to stay out of the war, and he had been helping [[link:home-before-the-leaves-fall-1914]]the refugees from Galicia[[/link]], from whom he caught typhus. So as not to infect his children, he went to his mother in Prague. He died there at thirty-four. His father could not come to the funeral.\n\nAfter the telegram came letters from Prague, without a signature. Masaryk's old enemies wrote that it was the finger of God.\n\n6 July 1915 was five hundred years to the day since Jan Hus was burned. His huge monument stood finished on the Old Town Square, but the authorities had forbidden the celebration. So there were no speeches. [[b]]The people of Prague covered it with flowers.[[/b]]\n\nThe speech was made in Geneva, on the same day. In a full hall Masaryk spoke about Hus, and then about the Habsburgs:\n\n[[quote:3]]\n\nThe biggest newspaper in Vienna, the same one that had once printed the forged story, complained that this was the first declaration of war on Austria. [[b]]It had been sent by a professor who had left home for a few weeks.[[/b]]",
+      "cz": "17. prosince 1914 odjel z Prahy [[link:one-man-one-vote-1905]]profesor Masaryk[[/link]]. Bylo mu čtyřiašedesát, byl poslanec a vezl do Itálie dceru Olgu. V novinách stálo, že je nemocná. Zavazadel měli velmi málo. [[b]]Ve skutečnosti jel za hranice, aby porazil říši.[[/b]]\n\nNikdy předtím to nechtěl. Přes dvacet let se k říši choval jako ke starému domu: střechou zatéká a pokoje jsou rozdělené nespravedlivě, ale dá se opravit. Proto seděl ve vídeňském parlamentu.\n\nPrvní trhlina přišla roku 1909. Rakousko právě anektovalo Bosnu a sousední Srbsko to rozzlobilo tak, že málem došlo k válce. Srbové a Chorvati žili i v říši a Vídeň je podezírala, že jsou se Srbskem spolčení. A právě tehdy napsal známý historik do novin, že to může doložit tajnými listinami: politiky z Chorvatska platí Srbsko. Masaryk měl [[link:patriotic-fakes-1886]]se starými papíry jisté zkušenosti[[/link]]. Vypravil se do Bělehradu, vyptával se jako detektiv a promluvil v parlamentu. Listiny byly padělané a historik je měl od ministra zahraničí. [[b]]Tentokrát nebyl padělatelem mrtvý vlastenec. Byl to stát.[[/b]]\n\nMinisterstvo se blamovalo před celou Evropou a jeho diplomaté si profesorovo jméno zapamatovali.\n\nPak přišla válka. Čeští vojáci jeli na frontu [[link:we-dont-know-why-1914]]a nevěděli proč[[/link]]. Jednoho listopadového večera seděl v hospodě úředník Slavomír Kratochvíl z Přerova a ukázal posměšnou báseň starostovi z vesnice, se kterým se právě seznámil. Zmrzačený voják tehdy mohl dostat povolení hrát na ulici na flašinet a žebrat, a tím báseň končí:\n\n[[quote:0]]\n\nStarostovi se nejdřív líbila. Doma dostal strach a úředníka udal. Ruská fronta nebyla daleko a vojenský soud označil báseň za velezradu. Kratochvíla zastřelili v den rozsudku. Bylo mu dvacet pět let. [[b]]Masaryk později řekl, že tahle smrt byla jedním z hlavních důvodů jeho rozhodnutí.[[/b]] Lidi trestali za věci, které on jako poslanec léta říkal nahlas:\n\n[[quote:1]]\n\nNež se rozhodl, zajel ještě jednou do Vídně, za bývalým ministerským předsedou. Když vyhrajeme, zeptal se, bude se říše umět reformovat? Starý pán si to rozmyslel a řekl: ne. Vítězství jen posílí generály. [[b]]Dům se opravit nedal.[[/b]]\n\nNa italské hranici otce s dcerou zastavil přednosta stanice. Chtěl nejdřív telegrafovat do Prahy. Masaryk se poprvé v životě oháněl tím, že je poslanec. Přednosta pokrčil rameny. Vtom se vlak rozjel a oba naskočili.\n\nV Římě navštívil jednoho známého profesora a ten spráskl ruce. V novinách stálo, že Masaryka v Praze zastřelili, a profesor už měl výstřižky založené s poznámkou: mrtev. Rakouské velvyslanectví vědělo víc. V noci ho dávalo sledovat a velvyslanec, který ho od aféry s padělky nemohl vystát, telegrafoval domů, že páše velezradu. Masaryk myslel, že se za pár neděl vrátí. V Ženevě ho zastihly dva vzkazy:\n\n[[quote:2]]\n\nV březnu přišel telegram. Jeho starší syn Herbert byl malíř. Udělal všechno, aby nemusel na vojnu, a pomáhal [[link:home-before-the-leaves-fall-1914]]uprchlíkům z Haliče[[/link]], od kterých se nakazil tyfem. Aby nenakazil své děti, odjel k matce do Prahy. Tam ve čtyřiatřiceti letech zemřel. Otec na pohřeb přijet nemohl.\n\nPo telegramu přišly z Prahy dopisy bez podpisu. Masarykovi staří nepřátelé psali, že to byl prst boží.\n\n6. července 1915 uplynulo na den pět set let od upálení Jana Husa. Na Staroměstském náměstí stál hotový jeho obrovský pomník, ale slavnost úřady zakázaly. Nikdo tedy neřečnil. [[b]]Pražané pomník zasypali květinami.[[/b]]\n\nŘeč zazněla téhož dne v Ženevě. V plném sále mluvil Masaryk o Husovi a potom o Habsburcích:\n\n[[quote:3]]\n\nNejvětší vídeňské noviny, tytéž, které kdysi otiskly příběh z padělaných listin, si stěžovaly, že je to první vyhlášení války Rakousku. [[b]]Poslal ho profesor, který odjel z domova na pár neděl.[[/b]]",
+      "zh": "1914年12月17日，[[link:one-man-one-vote-1905]]马萨里克教授[[/link]]离开了布拉格。他六十四岁，是国会议员，这次带女儿奥尔佳去意大利。报上登过，说她病了。父女俩没带几件行李。[[b]]其实，他是要到国外去，推翻这个帝国。[[/b]]\n\n他从前可没有这个念头。二十多年来，他一直把帝国看成一座老房子：屋顶漏雨，房间也分得不公平，但总还修得好。他去维也纳当议员，就是为了修房子。\n\n第一道裂缝出现在1909年。奥地利刚刚吞并了波斯尼亚，邻国塞尔维亚气得差点开战。帝国境内也住着塞尔维亚人和克罗地亚人，维也纳疑心他们跟塞尔维亚是一伙的。就在这时，一位有名的历史学家登报说，他有秘密文件为证，克罗地亚的一些政治家拿了塞尔维亚的钱。马萨里克[[link:patriotic-fakes-1886]]对付可疑的文件很有经验[[/link]]。他跑到贝尔格莱德，像侦探一样四处打听，又在国会里发言。文件果然是伪造的，而且是外交大臣交给历史学家的。[[b]]这一回，造假的不是哪个去世的爱国者，是国家。[[/b]]\n\n外交部在全欧洲面前丢了脸，那里的外交官从此记住了这位教授。\n\n接着，战争来了。捷克士兵开赴前线，[[link:we-dont-know-why-1914]]却不知道为什么[[/link]]。11月的一个晚上，摩拉维亚小城普热罗夫的职员克拉托赫维尔坐在酒馆里，把一首讽刺诗拿给刚认识的村长看。那时候，打仗落下残疾的士兵可以领一张执照，上街摇手摇风琴讨钱，诗的结尾就是这么说的：\n\n[[quote:0]]\n\n村长起初还挺喜欢，回家越想越怕，就告发了他。那里离俄国前线不远，军事法庭认定这首诗是叛国，判决当天就把他枪决了，他才二十五岁。[[b]]马萨里克后来说，这个人的死，是他下决心的主要原因之一。[[/b]]别人受罚，为的是他当议员时公开讲了好多年的话：\n\n[[quote:1]]\n\n下决心以前，他又去了一趟维也纳，拜访一位前首相。他问：要是打赢了，帝国会改革吗？老先生想了想，说：不会。打赢了，只会让将军们说了算。[[b]]这座房子，修不好了。[[/b]]\n\n到了意大利边境，站长把父女俩拦下，要先给布拉格发电报请示。马萨里克平生头一回抬出议员的身份压人，站长只是耸耸肩。就在这时，火车开动了，两个人赶紧跳了上去。\n\n到了罗马，他去拜访一位相识的教授。对方一见他，惊得直拍手：报上说马萨里克已经在布拉格被枪毙了，剪报都归了档，上面注着“已死”。奥地利大使馆的消息要准得多。夜里有密探跟着他，大使从假文件那时起就看他不顺眼，发电报回国，告他叛国。马萨里克还以为，过几个星期就能回家。可到了日内瓦，他收到两个口信：\n\n[[quote:2]]\n\n三月，来了一封电报。他的大儿子赫伯特是个画家，想尽办法不去当兵，却一直在帮助[[link:home-before-the-leaves-fall-1914]]加利西亚来的难民[[/link]]，染上了斑疹伤寒。他怕传给自己的孩子，就回到布拉格的母亲身边，在那里去世了，才三十四岁。父亲没能回来送他。\n\n电报之后，又从布拉格来了几封信，都没有署名。马萨里克的老对头们写道：这是上帝的手指。\n\n1915年7月6日，胡斯被烧死整整五百年。老城广场上，他的巨大纪念碑已经完工，当局却禁止举行庆典，也就没有人演讲。[[b]]布拉格人用鲜花盖满了纪念碑。[[/b]]\n\n演讲在日内瓦，就在同一天。礼堂里坐满了人，马萨里克先讲胡斯，再讲哈布斯堡：\n\n[[quote:3]]\n\n维也纳最大的报纸，当年登出假文件故事的也是它，抱怨说，这是对奥地利的第一次宣战。[[b]]宣战的，是一位只打算出门几个星期的教授。[[/b]]",
+      "de": "Am 17. Dezember 1914 verließ [[link:one-man-one-vote-1905]]Professor Masaryk[[/link]] Prag. Er war vierundsechzig, Abgeordneter, und er brachte seine Tochter Olga nach Italien. In den Zeitungen hatte gestanden, sie sei krank. Gepäck hatten sie nur wenig. [[b]]In Wahrheit fuhr er ins Ausland, um das Reich zu stürzen.[[/b]]\n\nDas hatte er früher nie gewollt. Mehr als zwanzig Jahre lang war das Reich für ihn wie ein altes Haus: Es regnet durchs Dach, und die Zimmer sind ungerecht verteilt, aber man kann es reparieren. Deshalb saß er im Parlament in Wien.\n\nDer erste Riss kam 1909. Österreich hatte gerade Bosnien annektiert, und das Nachbarland Serbien war so aufgebracht, dass es beinahe zum Krieg kam. Serben und Kroaten lebten auch im Reich, und Wien verdächtigte sie, mit Serbien unter einer Decke zu stecken. Genau da schrieb ein bekannter Historiker in der Zeitung, er könne es mit geheimen Papieren belegen: Politiker aus Kroatien würden von Serbien bezahlt. Masaryk hatte [[link:patriotic-fakes-1886]]mit alten Papieren einige Erfahrung[[/link]]. Er fuhr nach Belgrad, fragte herum wie ein Detektiv und sprach im Parlament. Die Papiere waren gefälscht, und der Historiker hatte sie vom Außenminister. [[b]]Diesmal war der Fälscher kein toter Patriot. Es war der Staat.[[/b]]\n\nDas Ministerium war vor ganz Europa blamiert, und seine Diplomaten merkten sich den Namen des Professors.\n\nDann kam der Krieg. Tschechische Soldaten fuhren an die Front, [[link:we-dont-know-why-1914]]ohne zu wissen, warum[[/link]]. An einem Novemberabend saß der Angestellte Slavomír Kratochvíl aus Prerau in Mähren im Wirtshaus und zeigte einem Dorfbürgermeister, den er gerade kennengelernt hatte, ein Spottgedicht. Ein verkrüppelter Soldat konnte damals die Erlaubnis bekommen, auf der Straße Drehorgel zu spielen und zu betteln, und damit endet das Gedicht:\n\n[[quote:0]]\n\nDem Bürgermeister gefiel es zuerst. Zu Hause bekam er Angst und zeigte den Angestellten an. Die russische Front war nicht weit, und ein Militärgericht nannte das Gedicht Hochverrat. Kratochvíl wurde am Tag des Urteils erschossen. Er war fünfundzwanzig. [[b]]Masaryk sagte später, dieser Tod sei einer der Hauptgründe für seinen Entschluss gewesen.[[/b]] Man bestrafte die Leute für Dinge, die er als Abgeordneter seit Jahren laut sagte:\n\n[[quote:1]]\n\nBevor er sich entschied, fuhr er noch einmal nach Wien, zu einem früheren Ministerpräsidenten. Wenn wir siegen, fragte er, wird das Reich sich dann reformieren können? Der alte Herr überlegte und sagte: nein. Ein Sieg werde nur die Generäle stärken. [[b]]Das Haus war nicht zu reparieren.[[/b]]\n\nAn der italienischen Grenze hielt der Stationsvorsteher Vater und Tochter auf. Er wollte erst nach Prag telegrafieren. Zum ersten Mal im Leben pochte Masaryk darauf, dass er Abgeordneter war. Der Vorsteher zuckte mit den Schultern. Da setzte sich der Zug in Bewegung, und die beiden sprangen auf.\n\nIn Rom besuchte er einen Professor, den er kannte, und der schlug die Hände zusammen. In den Zeitungen hatte gestanden, Masaryk sei in Prag erschossen worden, und der Professor hatte die Ausschnitte schon abgelegt, mit dem Vermerk: tot. Die österreichische Botschaft wusste es besser. Nachts ließ sie ihn beschatten, und der Botschafter, der ihn seit der Sache mit den Fälschungen nicht ausstehen konnte, telegrafierte nach Hause, er begehe Hochverrat. Masaryk glaubte, in ein paar Wochen wieder daheim zu sein. In Genf erreichten ihn zwei Nachrichten:\n\n[[quote:2]]\n\nIm März kam ein Telegramm. Sein älterer Sohn Herbert war Maler. Er hatte alles getan, um nicht einrücken zu müssen, und half [[link:home-before-the-leaves-fall-1914]]den Flüchtlingen aus Galizien[[/link]], bei denen er sich mit Typhus ansteckte. Um seine Kinder nicht anzustecken, fuhr er zu seiner Mutter nach Prag. Dort starb er mit vierunddreißig Jahren. Sein Vater konnte nicht zum Begräbnis kommen.\n\nNach dem Telegramm kamen aus Prag Briefe ohne Unterschrift. Masaryks alte Gegner schrieben, das sei der Finger Gottes.\n\nAm 6. Juli 1915 war es auf den Tag fünfhundert Jahre her, dass Jan Hus verbrannt worden war. Sein riesiges Denkmal stand fertig auf dem Altstädter Ring, doch die Feier hatten die Behörden verboten. So hielt niemand eine Rede. [[b]]Die Prager bedeckten das Denkmal mit Blumen.[[/b]]\n\nDie Rede wurde am selben Tag in Genf gehalten. In einem vollen Saal sprach Masaryk über Hus und dann über die Habsburger:\n\n[[quote:3]]\n\nDie größte Wiener Zeitung, dieselbe, die einst die Geschichte aus den gefälschten Papieren gedruckt hatte, klagte, das sei die erste Kriegserklärung an Österreich. [[b]]Sie kam von einem Professor, der nur für ein paar Wochen verreist war.[[/b]]"
+    }
+  },
+  {
+    "slug": "one-button-1915",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Fifty buttons cross the border on one costume, and one of them is hollow.",
+      "cz": "Přes hranici jede kostým s padesáti knoflíky a jeden z nich je dutý.",
+      "zh": "一套衣裙钉着五十颗纽扣过了边境，其中一颗是空心的。",
+      "de": "Fünfzig Knöpfe reisen an einem Kostüm über die Grenze, und einer davon ist hohl."
+    },
+    "imageCaptions": [
+      {
+        "en": "October 1915, the office of the Social Democrats' newspaper. Bohumil Mareš offers the red button from Switzerland. The two politicians take him for a police spy and will not touch it.",
+        "cz": "Říjen 1915, redakce sociálnědemokratických novin. Bohumil Mareš podává červený knoflík ze Švýcarska. Oba politici ho mají za policejního špicla a nechtějí na knoflík ani sáhnout.",
+        "zh": "1915年10月，社会民主党的报社。马雷什递上从瑞士带来的红纽扣，两位政治家却把他当成警察的密探，碰都不肯碰。",
+        "de": "Oktober 1915, die Redaktion der sozialdemokratischen Zeitung. Bohumil Mareš reicht den roten Knopf aus der Schweiz. Die beiden Politiker halten ihn für einen Polizeispitzel und rühren den Knopf nicht an."
+      }
+    ],
+    "images": [
+      "/history/one-button-1915.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“The whole trick was that when somebody knocked on that wall it should not sound hollow, but positively ring – and the carpenter could do it.”",
+          "cz": "„Hlavní vtip byl, aby ta stěna při zaklepání nezněla dutě, ale aby zrovna zvonila – ten stolař to dovedl.“",
+          "zh": "“关键在于，敲那面箱壁的时候，声音不能发空，要当当响。那个木匠就有这本事。”",
+          "de": "„Der ganze Witz war, dass die Wand beim Klopfen nicht hohl klang, sondern geradezu klingelte – der Tischler konnte das.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek's Talks with T. G. Masaryk",
+          "cz": "Masaryk, in: Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in: Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“We remembered a costume of mine that was trimmed with about 50 buttons. They were wooden and covered with cloth. We unpicked one button, hollowed it out and put the coded credentials inside.”",
+          "cz": "„Vzpomněli jsme si na jeden můj kostým, který byl ozdoben asi 50 knoflíky. Tyto byly dřevěné, potažené látkou. Jeden knoflík jsme odpárali, uvnitř vyřezali a vložili do něho šifrovanou legitimaci.“",
+          "zh": "“我们想起我有一套衣裙，上面钉了大约五十颗纽扣，是木头的，外面包着布。我们拆下一颗，把里面挖空，放进了用密码写的凭证。”",
+          "de": "„Uns fiel ein Kostüm von mir ein, das mit etwa 50 Knöpfen verziert war. Sie waren aus Holz und mit Stoff bezogen. Einen Knopf trennten wir ab, höhlten ihn aus und legten die verschlüsselte Legitimation hinein.“"
+        },
+        "attribution": {
+          "en": "Aloisie Linhartová, courier",
+          "cz": "Aloisie Linhartová, kurýrka",
+          "zh": "阿洛伊西娅·林哈托娃，信使",
+          "de": "Aloisie Linhartová, Botin"
+        }
+      },
+      {
+        "text": {
+          "en": "“Personally he is a coward, with a terrible fear of prison and a fear of Šmeral, who happened to be there …”",
+          "cz": "„Osobně je zbabělý, strach strašný před kriminálem, strach před Šmeralem, který náhodou při věci byl…“",
+          "zh": "“他这个人胆小，怕坐牢怕得要命，又怕什麦拉尔，而什麦拉尔碰巧就在场……”",
+          "de": "„Persönlich ist er feige, schreckliche Angst vor dem Gefängnis, Angst vor Šmeral, der zufällig dabei war …“"
+        },
+        "attribution": {
+          "en": "Edvard Beneš to his brother Vojta",
+          "cz": "Edvard Beneš bratru Vojtovi",
+          "zh": "贝奈斯对哥哥沃伊塔说",
+          "de": "Edvard Beneš an seinen Bruder Vojta"
+        }
+      },
+      {
+        "text": {
+          "en": "“I am so sorry that I could not send you any roses. (Here at the utmost I could only decorate a straw pillow with a mouse and send it — and such an expression of reverence would hardly be allowed!)”",
+          "cz": "„Je mi tak líto, že jsem Ti nemohla poslat růže. (Tady bych mohla nanejvýš ozdobit slaměný polštář myší a poslat ho – a takový projev úcty by sotva dovolili!)“",
+          "zh": "“真抱歉，我没法送你玫瑰。（在这儿，我顶多能拿一只老鼠装饰一个稻草枕头，给你寄去。这样表达敬意，恐怕也不会获准！）”",
+          "de": "„Es tut mir so leid, dass ich dir keine Rosen schicken konnte. (Hier könnte ich höchstens ein Strohkissen mit einer Maus verzieren und schicken – und ein solcher Ausdruck der Verehrung wäre kaum erlaubt!)“"
+        },
+        "attribution": {
+          "en": "Alice Masaryk to her mother, from prison, 23 November 1915",
+          "cz": "Alice Masaryková matce z vězení, 23. listopadu 1915",
+          "zh": "爱丽丝·马萨里克狱中写给母亲，1915年11月23日",
+          "de": "Alice Masaryk an ihre Mutter, aus dem Gefängnis, 23. November 1915"
+        }
+      },
+      {
+        "text": {
+          "en": "“A man of my position has yet to get used to being searched. Surely only pickpockets bear it calmly the first time.”",
+          "cz": "„Tělesné prohlídce musí si člověk mého postavení teprve zvykati. Poprvé snesou si ji klidně jistě jen kapsáři.“",
+          "zh": "“像我这种身份的人，对搜身还得慢慢习惯。头一回就能泰然处之的，肯定只有扒手。”",
+          "de": "„An eine Leibesvisitation muss sich ein Mann meiner Stellung erst gewöhnen. Beim ersten Mal ertragen sie gewiss nur Taschendiebe mit Ruhe.“"
+        },
+        "attribution": {
+          "en": "Karel Kramář before the military court",
+          "cz": "Karel Kramář před vojenským soudem",
+          "zh": "克拉马日在军事法庭上",
+          "de": "Karel Kramář vor dem Militärgericht"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Kramář Villa",
+          "description": {
+            "en": "The villa above the Vltava that Kramář had for one week (Radio Prague International, YouTube)",
+            "cz": "Vila nad Vltavou, ze které se Kramář těšil jeden týden (Radio Prague International, YouTube, anglicky)",
+            "zh": "克拉马日只住了一个星期的河畔别墅（Radio Prague International，YouTube，英语）",
+            "de": "Die Villa über der Moldau, die Kramář eine Woche lang genoss (Radio Prague International, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=2QK4lSyeWTA"
+        },
+        {
+          "label": "Alice Masaryk",
+          "description": {
+            "en": "The letters between Alice in prison and her mother in Prague (Radio Prague International)",
+            "cz": "Dopisy mezi Alicí ve vězení a její matkou v Praze (Radio Prague International, anglicky)",
+            "zh": "狱中的爱丽丝与布拉格的母亲之间的通信（布拉格国际广播电台，英语）",
+            "de": "Die Briefe zwischen Alice im Gefängnis und ihrer Mutter in Prag (Radio Prague International, englisch)"
+          },
+          "url": "https://english.radio.cz/letters-bring-life-prison-experience-alice-masaryk-facing-execution-treason-8122404"
+        },
+        {
+          "label": "From an Austrian Prison",
+          "description": {
+            "en": "Alice's letters from prison, printed in The Atlantic Monthly in November 1920 (Internet Archive)",
+            "cz": "Aliciny dopisy z vězení, otištěné v The Atlantic Monthly v listopadu 1920 (Internet Archive, anglicky)",
+            "zh": "爱丽丝的狱中书信，1920年11月刊于《大西洋月刊》（Internet Archive，英语）",
+            "de": "Alices Briefe aus dem Gefängnis, gedruckt in The Atlantic Monthly im November 1920 (Internet Archive, englisch)"
+          },
+          "url": "https://archive.org/details/sim_atlantic_1920-11_126_5"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "bazilika-sv-ludmily",
+        "relation": {
+          "en": "By the church in Vinohrady the lady with the button waited in vain.",
+          "cz": "U vinohradského kostela marně čekala paní s knoflíkem.",
+          "zh": "带来纽扣的那位太太，在维诺赫拉迪的教堂旁白等了一场。",
+          "de": "An der Kirche in Vinohrady wartete die Dame mit dem Knopf vergeblich."
+        }
+      },
+      {
+        "slug": "policejni-reditelstvi-bartolomejska",
+        "relation": {
+          "en": "Here two politicians reported the button.",
+          "cz": "Sem přišli dva politici knoflík udat.",
+          "zh": "两位政治家就是来这里，举报了那颗纽扣。",
+          "de": "Hier zeigten zwei Politiker den Knopf an."
+        }
+      },
+      {
+        "slug": "kramarova-vila",
+        "relation": {
+          "en": "Kramář had lived here for about a week when he was arrested.",
+          "cz": "Kramář tu bydlel asi týden, když ho zatkli.",
+          "zh": "克拉马日在这里只住了大约一个星期，就被捕了。",
+          "de": "Kramář wohnte hier seit etwa einer Woche, als er verhaftet wurde."
+        }
+      }
+    ],
+    "startYear": 1915.85,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Maffia",
+    "title": {
+      "en": "The Button and the “Maffie”",
+      "cz": "Knoflík a Maffie",
+      "zh": "纽扣和“黑手党”",
+      "de": "Der Knopf und die „Maffie“"
+    },
+    "year": {
+      "en": "1915–1916",
+      "cz": "1915–1916",
+      "zh": "1915—1916年",
+      "de": "1915–1916"
+    },
+    "summary": {
+      "en": "In the days of [[link:patriotic-fakes-1886]]the false manuscripts[[/link]] Masaryk's friends had called themselves the Mafia as a joke. Now the joke was in earnest. In Prague a secret society met under the name Maffie. It collected news and sent it to Masaryk in Switzerland, and he sent instructions back.\n\nLetters had to cross the border, and Masaryk, the professor, took up smuggling as he would any other subject. Nothing was to be sewn into collars or hidden in heels, because the police knew all that. His messages travelled in watches, in drilled umbrellas and in pencils with part of the lead taken out. A Czech carpenter built suitcases with double walls:\n\n[[quote:0]]\n\nIt did not always work. One courier was bringing news out of Prague, bound into the covers of Smetana's operas. Before the border the train was searched. He was afraid they would find it, so he threw the scores out of the window with the news still inside. The courier was safe, the news was gone.\n\nIn September 1915 a woman set out from Switzerland. Aloisie Linhartová had the best of excuses: her little son was living with his grandfather in Beroun, and she was going to fetch him. She had learned thirteen secret messages by heart in one night. But the people in Prague did not know her, so she also needed some proof:\n\n[[quote:1]]\n\n[[b]]It was in her clothes after all. Nobody at the border counted the buttons.[[/b]]\n\nIn Prague she gave the button to Bohumil Mareš, the uncle of a friend in Switzerland. He took it to a newspaper office, but the men he was looking for were away. So he went on to a second newspaper, that of the Social Democrats.\n\nThe workers' party was not on Masaryk's side. Its leading man Bohumír Šmeral wanted to keep the Empire and make it democratic from within, not break it up. But not everyone in the party agreed with him. The friend in Switzerland was a Social Democrat too, yet he was working for Masaryk and wanted to win his party over. In Switzerland they believed that one of its deputies, František Soukup, was already in on the secret, so his uncle was to ask for him.\n\nMareš found Soukup, and Šmeral was there as well. He brought greetings from Switzerland, he said, for the radicals. There was something in a button. A lady was waiting by the church in Vinohrady.\n\nBut Switzerland was wrong. Nobody had ever told Soukup about secret messages, and he knew nothing of any button. He had never seen the man before either, and Mareš had a hunched back. That was his bad luck. Twenty years earlier Prague had had a police informer with a hunched back, and nobody had forgotten him. Soukup and Šmeral thought it was a trap: whoever took the button would be arrested, and so would whoever kept quiet about it.\n\nThey went round their acquaintances and asked who the man was. One of the Maffie's people even left Prague to find out, and he learned the truth: Mareš was one of their own. But it was too late. [[b]]The two politicians had already gone to the police headquarters and reported the button.[[/b]]\n\nThe young teacher Edvard Beneš, who had been running the Maffie, had escaped to Switzerland a few weeks before. It was he who had said that Soukup was in on the secret. Now he had no kind word for him, and told his brother:\n\n[[quote:2]]\n\nThe police had only to pull the thread. They took Mareš and Mrs Linhartová, and then the editors of the first newspaper. One of them was not at home, so they took his wife. They took Beneš's wife too.\n\nThey also came for Masaryk's papers. His eldest daughter Alice said she knew nothing about them. She was taken to a prison in Vienna and charged with high treason, which could mean death. Twelve women slept in one cell, on straw. On 20 November her American mother Charlotte turned sixty-five, in Prague, and Alice wrote to her:\n\n[[quote:3]]\n\nWomen in America wrote petitions for Alice, and after eight months she was let go. [[b]]Until then Charlotte sat in the flat in Prague and wrote her letters.[[/b]] One son was dead, the other was in the army, one daughter was in prison, and the other was abroad with her father.\n\nThe most famous prisoner had been sitting in Vienna since the spring. Karel Kramář, the best-known Czech politician of the time, was in the Maffie as well, but he had not wanted to go abroad. He believed that the Russians would soon be in Prague. In May 1915 he moved into his new villa above the Vltava, with the whole city at his feet. A week or so later he came home in the evening, and the police were waiting in the garden. They searched him and found a magazine that Masaryk's friends were publishing in France. Then they let him have supper with his wife and took him away.\n\nIn court he said that he had borne the arrest calmly, but not the hands in his clothes:\n\n[[quote:4]]\n\nIn June 1916 the military court sentenced Kramář and three others to death for high treason. On 20 November the sentence was confirmed.\n\n[[b]]Now only the Emperor could spare them. The Emperor was eighty-six, and he was ill.[[/b]]",
+      "cz": "V dobách [[link:patriotic-fakes-1886]]falešných Rukopisů[[/link]] si Masarykovi přátelé ze žertu říkali Maffia. Teď se z žertu stala vážná věc. V Praze se scházela tajná společnost jménem Maffie. Sbírala zprávy, posílala je Masarykovi do Švýcarska a on posílal zpátky pokyny.\n\nDopisy musely přes hranici a profesor Masaryk se do pašování pustil jako do každého jiného oboru. Nic se nesmělo zašívat do límců ani schovávat do podpatků, to všechno policie znala. Jeho zprávy cestovaly v hodinkách, v navrtaných deštnících a v tužkách, ze kterých se vyndal kousek tuhy. Jeden český stolař dělal kufry s dvojitou stěnou:\n\n[[quote:0]]\n\nVždycky to nevyšlo. Jeden posel vezl z Prahy zprávy zavázané v deskách Smetanových oper. Před hranicí začala ve vlaku prohlídka. Bál se, že je najdou, a tak vyhodil noty z okna i se zprávami uvnitř. Posel byl zachráněn, zprávy byly pryč.\n\nV září 1915 se ze Švýcarska vydala na cestu žena. Aloisie Linhartová měla tu nejlepší výmluvu: její synek žil u dědečka v Berouně a ona si pro něj jela. Třináct tajných vzkazů se za jedinou noc naučila nazpaměť. V Praze ji ale nikdo neznal, a tak potřebovala ještě nějaký důkaz:\n\n[[quote:1]]\n\n[[b]]Nakonec to tedy přece bylo v šatech. Knoflíky na hranici nikdo nepočítal.[[/b]]\n\nV Praze dala knoflík Bohumilu Marešovi, strýci jednoho přítele ze Švýcarska. Ten s ním šel do redakce, ale muži, které hledal, tam nebyli. Zašel tedy do druhých novin, k sociálním demokratům.\n\nDělnická strana na Masarykově straně nestála. Její přední muž Bohumír Šmeral chtěl říši zachovat a udělat z ní demokracii zevnitř, ne ji rozbít. Ve straně s ním ale nesouhlasili všichni. Přítel ve Švýcarsku byl také sociální demokrat, jenže pracoval pro Masaryka a chtěl pro něj získat i svou stranu. Ve Švýcarsku si mysleli, že jeden z jejích poslanců, František Soukup, už je zasvěcený, a tak se měl strýc ptát po něm.\n\nMareš Soukupa našel a byl u toho i Šmeral. Nese prý ze Švýcarska pozdravy pro radikální kruhy. Něco je v knoflíku. A u vinohradského kostela čeká jedna paní.\n\nJenže ve Švýcarsku se mýlili. Soukupovi o tajných zprávách nikdo nikdy neřekl a o žádném knoflíku nevěděl. Toho muže také viděl poprvé a Mareš byl hrbatý. To byla jeho smůla. Před dvaceti lety měla Praha hrbatého policejního donašeče a nikdo na něj nezapomněl. Soukup a Šmeral si mysleli, že je to past: kdo knoflík vezme, toho zavřou, a kdo o něm pomlčí, toho zavřou taky.\n\nObcházeli známé a ptali se, kdo ten člověk je. Jeden z lidí Maffie kvůli tomu dokonce odjel z Prahy a zjistil pravdu: Mareš byl jejich. Jenže bylo pozdě. [[b]]Oba politici už zašli na policejní ředitelství a knoflík udali.[[/b]]\n\nMladý učitel Edvard Beneš, který Maffii vedl, utekl do Švýcarska pár týdnů předtím. Právě od něj byla zpráva, že Soukup je zasvěcený. Teď pro něj neměl dobré slovo a bratrovi řekl:\n\n[[quote:2]]\n\nPolicii stačilo zatáhnout za nitku. Zatkla Mareše a paní Linhartovou a potom redaktory prvních novin. Jeden z nich nebyl doma, a tak odvedli jeho ženu. Zavřeli i ženu Benešovu.\n\nPřišli si také pro Masarykovy papíry. Nejstarší dcera Alice řekla, že o nich nic neví. Odvezli ji do vězení ve Vídni a obvinili z velezrady, za kterou hrozila smrt. V jedné cele tam spalo na slámě dvanáct žen. 20. listopadu bylo její americké matce Charlottě v Praze pětašedesát a Alice jí napsala:\n\n[[quote:3]]\n\nV Americe za Alici ženy psaly petice a po osmi měsících ji pustili. [[b]]Do té doby seděla Charlotta v pražském bytě a psala jí dopisy.[[/b]] Jeden syn byl mrtvý, druhý na vojně, jedna dcera ve vězení a druhá s otcem v cizině.\n\nNejslavnější vězeň seděl ve Vídni už od jara. Karel Kramář, nejznámější český politik té doby, byl také v Maffii, ale do ciziny odejít nechtěl. Věřil, že Rusové budou brzy v Praze. V květnu 1915 se nastěhoval do nové vily nad Vltavou a měl celé město u nohou. Asi po týdnu se večer vrátil domů a v zahradě na něj čekala policie. Prohledali ho a našli časopis, který Masarykovi přátelé vydávali ve Francii. Pak ho nechali povečeřet s manželkou a odvedli ho.\n\nU soudu řekl, že zatčení snesl klidně, ale cizí ruce ve svých šatech ne:\n\n[[quote:4]]\n\nV červnu 1916 odsoudil vojenský soud Kramáře a tři další k smrti za velezradu. 20. listopadu byl rozsudek potvrzen.\n\n[[b]]Teď je mohl zachránit jen císař. Císaři bylo šestaosmdesát a byl nemocný.[[/b]]",
+      "zh": "当年争论[[link:patriotic-fakes-1886]]假手稿[[/link]]的时候，马萨里克的朋友们开玩笑，管自己叫“黑手党”。现在，玩笑成真了。布拉格有了一个秘密组织，名字就叫“黑手党”。他们收集情报，送给瑞士的马萨里克，马萨里克再把指示送回来。\n\n信要过边境，马萨里克教授就像研究学问一样，研究起了走私。不许缝进衣领，不许藏进鞋跟，这些警察全都知道。他的密信藏在怀表里，藏在钻了孔的雨伞里，藏在抽掉一截铅芯的铅笔里。有个捷克木匠专门做夹壁箱子：\n\n[[quote:0]]\n\n也有失手的时候。有个信使从布拉格带情报出来，情报订在斯美塔那歌剧乐谱的封皮里。快到边境时，火车上开始搜查。他怕被搜出来，就把乐谱连同里面的情报，一起扔出了车窗。人保住了，情报没了。\n\n1915年9月，一个女人从瑞士出发了。林哈托娃太太的理由好得不能再好：小儿子寄养在贝龙的外公家，她要去接他。十三条秘密口信，她花一夜背了下来。可是布拉格没人认识她，还得带一样凭证：\n\n[[quote:1]]\n\n[[b]]到头来，还是藏在了衣服上。边境上，没有人去数纽扣。[[/b]]\n\n到了布拉格，她把纽扣交给了瑞士一位朋友的舅舅，马雷什。马雷什带着它去了一家报社，要找的人都不在。他又去了第二家，社会民主党的报社。\n\n社会民主党是工人的党，并没有站在马萨里克这边。党内的头面人物什麦拉尔主张保留帝国，从内部把它变成民主国家，而不是拆掉它。不过，党里并不是人人都同意他。瑞士那位朋友也是社会民主党人，却在替马萨里克做事，还想把自己的党也拉过来。瑞士那边以为，党内的议员索库普早就知情，就让马雷什去找他。\n\n马雷什找到了索库普，什麦拉尔也在场。他说，他从瑞士给激进派带来了问候；有样东西，在一颗纽扣里；还有位太太，正在维诺赫拉迪的教堂旁边等着。\n\n可是瑞士那边弄错了。从来没有人跟索库普提过密信的事，他哪里知道什么纽扣，眼前这个人也是头一回见。偏偏马雷什是个驼背，这就更倒霉了。二十年前，布拉格出过一个给警察告密的驼背，谁都没忘。索库普和什麦拉尔认定这是个圈套：谁收下纽扣，谁就会被抓；知情不报，也会被抓。\n\n两个人四处找熟人打听，这人到底是谁。“黑手党”有个成员为此专门出了趟城，打听到了实情：马雷什是自己人。可惜太晚了。[[b]]两位政治家已经走进警察总局，把纽扣举报了。[[/b]]\n\n原先领导“黑手党”的，是年轻教师贝奈斯。几个星期前，他刚逃到瑞士。索库普知情这个消息，当初正是他给的。现在说起索库普，他一句好话也没有。他对哥哥说：\n\n[[quote:2]]\n\n警察只要顺着线头往下拉就行。马雷什和林哈托娃被抓了，接着是第一家报社的编辑们。有个编辑不在家，警察就把他太太带走了。贝奈斯的太太也被抓了。\n\n警察还来搜马萨里克的文件。大女儿爱丽丝说，她什么都不知道。她被押到维也纳的监狱，罪名是叛国，可以判死刑。一间牢房里睡着十二个女人，铺的是稻草。11月20日，她的美国母亲夏洛特在布拉格过六十五岁生日，爱丽丝给她写信：\n\n[[quote:3]]\n\n美国的妇女们为爱丽丝写请愿书，八个月后，她才被放出来。[[b]]在那之前，夏洛特守在布拉格的家里，给她写信。[[/b]]四个孩子，一个死了，一个在当兵，一个在坐牢，一个跟着父亲在国外。\n\n最有名的囚犯，从春天起就关在维也纳了。克拉马日是当时最出名的捷克政治家，也是“黑手党”的成员，但他不愿意出国。他相信，俄国人很快就会打到布拉格。1915年5月，他搬进伏尔塔瓦河畔高处的新别墅，整座城市都在脚下。大约一个星期后，他晚上回到家，警察正在花园里等他。他们搜了他的身，搜出一本杂志，是马萨里克的朋友们在法国办的。然后，他们让他跟太太吃完晚饭，才把他带走。\n\n后来在法庭上，他说，被捕他倒是平静地接受了，可是有人把手伸进他的衣服，他受不了：\n\n[[quote:4]]\n\n1916年6月，军事法庭以叛国罪判处克拉马日和另外三个人死刑。11月20日，判决得到确认。\n\n[[b]]现在，只有皇帝能饶他们一命。皇帝八十六岁，正病着。[[/b]]",
+      "de": "Zur Zeit [[link:patriotic-fakes-1886]]der falschen Handschriften[[/link]] hatten sich Masaryks Freunde zum Scherz Mafia genannt. Jetzt wurde aus dem Scherz Ernst. In Prag traf sich ein Geheimbund mit dem Namen Maffie. Er sammelte Nachrichten und schickte sie Masaryk in die Schweiz, und der schickte Anweisungen zurück.\n\nBriefe mussten über die Grenze, und Professor Masaryk machte sich ans Schmuggeln wie an jedes andere Fach. Nichts durfte in Kragen eingenäht oder in Absätzen versteckt werden, das alles kannte die Polizei. Seine Nachrichten reisten in Uhren, in angebohrten Regenschirmen und in Bleistiften, aus denen man ein Stück Mine herausgenommen hatte. Ein tschechischer Tischler baute Koffer mit doppelter Wand:\n\n[[quote:0]]\n\nEs ging nicht immer gut. Ein Bote brachte Nachrichten aus Prag, eingebunden in die Einbände von Smetanas Opern. Vor der Grenze wurde der Zug durchsucht. Er fürchtete, man werde sie finden, und warf die Noten mitsamt den Nachrichten aus dem Fenster. Der Bote war gerettet, die Nachrichten waren weg.\n\nIm September 1915 machte sich in der Schweiz eine Frau auf den Weg. Aloisie Linhartová hatte die beste aller Ausreden: Ihr kleiner Sohn lebte beim Großvater in Beroun, und sie fuhr ihn abholen. Dreizehn geheime Botschaften hatte sie in einer einzigen Nacht auswendig gelernt. In Prag aber kannte sie niemand, also brauchte sie noch einen Beweis:\n\n[[quote:1]]\n\n[[b]]Am Ende steckte es also doch in der Kleidung. Die Knöpfe zählte an der Grenze niemand.[[/b]]\n\nIn Prag gab sie den Knopf Bohumil Mareš, dem Onkel eines Freundes in der Schweiz. Er ging damit in eine Redaktion, doch die Männer, die er suchte, waren nicht da. Also ging er zu einer zweiten Zeitung, der der Sozialdemokraten.\n\nDie Arbeiterpartei stand nicht auf Masaryks Seite. Ihr führender Mann Bohumír Šmeral wollte das Reich erhalten und von innen heraus demokratisch machen, nicht zerschlagen. Doch nicht alle in der Partei waren seiner Meinung. Der Freund in der Schweiz war ebenfalls Sozialdemokrat, arbeitete aber für Masaryk und wollte auch seine Partei für ihn gewinnen. In der Schweiz glaubte man, einer ihrer Abgeordneten, František Soukup, sei schon eingeweiht, also sollte der Onkel nach ihm fragen.\n\nMareš fand Soukup, und auch Šmeral war dabei. Er bringe Grüße aus der Schweiz, sagte er, für die radikalen Kreise. Da sei etwas in einem Knopf. Und an der Kirche in Vinohrady warte eine Dame.\n\nDoch in der Schweiz irrte man sich. Von geheimen Botschaften hatte Soukup nie jemand erzählt, und von einem Knopf wusste er nichts. Auch den Mann sah er zum ersten Mal, und Mareš hatte einen Buckel. Das war sein Pech. Zwanzig Jahre zuvor hatte Prag einen buckligen Polizeispitzel gehabt, und niemand hatte ihn vergessen. Soukup und Šmeral hielten das Ganze für eine Falle: Wer den Knopf nahm, würde verhaftet, und wer ihn verschwieg, auch.\n\nSie gingen von einem Bekannten zum anderen und fragten, wer der Mann sei. Einer von der Maffie fuhr deswegen sogar aus Prag hinaus und erfuhr die Wahrheit: Mareš war einer von ihnen. Doch es war zu spät. [[b]]Die beiden Politiker waren schon zur Polizeidirektion gegangen und hatten den Knopf angezeigt.[[/b]]\n\nDer junge Lehrer Edvard Beneš, der die Maffie geleitet hatte, war ein paar Wochen zuvor in die Schweiz entkommen. Von ihm stammte die Auskunft, Soukup sei eingeweiht. Jetzt hatte er kein gutes Wort für ihn und sagte zu seinem Bruder:\n\n[[quote:2]]\n\nDie Polizei brauchte nur am Faden zu ziehen. Sie holte Mareš und Frau Linhartová und dann die Redakteure der ersten Zeitung. Einer von ihnen war nicht zu Hause, da nahm sie seine Frau mit. Auch die Frau von Beneš wurde verhaftet.\n\nDie Polizei kam auch wegen Masaryks Papieren. Seine älteste Tochter Alice sagte, sie wisse nichts davon. Man brachte sie in ein Wiener Gefängnis und klagte sie des Hochverrats an, worauf der Tod stehen konnte. In einer Zelle schliefen dort zwölf Frauen auf Stroh. Am 20. November wurde ihre amerikanische Mutter Charlotte in Prag fünfundsechzig, und Alice schrieb ihr:\n\n[[quote:3]]\n\nIn Amerika schrieben Frauen Petitionen für Alice, und nach acht Monaten ließ man sie frei. [[b]]Bis dahin saß Charlotte in der Prager Wohnung und schrieb ihr Briefe.[[/b]] Ein Sohn war tot, der andere beim Militär, eine Tochter im Gefängnis und die andere mit dem Vater im Ausland.\n\nDer berühmteste Gefangene saß schon seit dem Frühjahr in Wien. Karel Kramář, der bekannteste tschechische Politiker jener Zeit, gehörte ebenfalls zur Maffie, aber ins Ausland wollte er nicht. Er glaubte, die Russen würden bald in Prag sein. Im Mai 1915 zog er in seine neue Villa über der Moldau, die ganze Stadt zu Füßen. Etwa eine Woche später kam er abends nach Hause, und im Garten wartete die Polizei. Man durchsuchte ihn und fand eine Zeitschrift, die Masaryks Freunde in Frankreich herausgaben. Dann ließ man ihn mit seiner Frau zu Abend essen und führte ihn ab.\n\nVor Gericht sagte er, die Verhaftung habe er ruhig ertragen, fremde Hände in seinen Kleidern aber nicht:\n\n[[quote:4]]\n\nIm Juni 1916 verurteilte das Militärgericht Kramář und drei andere wegen Hochverrats zum Tode. Am 20. November wurde das Urteil bestätigt.\n\n[[b]]Jetzt konnte sie nur noch der Kaiser retten. Der Kaiser war sechsundachtzig, und er war krank.[[/b]]"
+    }
+  },
+  {
+    "slug": "half-past-three-1916",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "An old man orders his valet to wake him early. The next morning a whole empire wakes up without him.",
+      "cz": "Starý pán poručí komorníkovi, ať ho ráno vzbudí, a druhý den se říše probudí bez něj.",
+      "zh": "一位老人吩咐仆人早点叫醒他。第二天，整个帝国醒来，他却没有。",
+      "de": "Ein alter Mann befiehlt seinem Diener, ihn früh zu wecken. Am nächsten Morgen wacht ein ganzes Reich ohne ihn auf."
+    },
+    "imageCaptions": [
+      {
+        "en": "Prague, 22 November 1916. The old Emperor is dead and the papers print his portrait. In front of the bakery people wait with empty baskets. Behind them the station that bears his name.",
+        "cz": "Praha, 22. listopadu 1916. Starý císař je mrtev a noviny tisknou jeho portrét. Před pekařstvím čekají lidé s prázdnými košíky. V pozadí nádraží, které nese jeho jméno.",
+        "zh": "1916年11月22日，布拉格。老皇帝去世了，报纸印出他的画像；面包店门口，人们提着空篮子在排队。远处是以他命名的火车站。",
+        "de": "Prag, 22. November 1916. Der alte Kaiser ist tot, und die Zeitungen drucken sein Porträt. Vor der Bäckerei warten Menschen mit leeren Körben. Hinten der Bahnhof, der seinen Namen trägt."
+      }
+    ],
+    "images": [
+      "/history/half-past-three-1916.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“Tomorrow morning at half past three!”",
+          "cz": "„Zítra ráno o půl čtvrté!“",
+          "zh": "“明天早上，三点半！”",
+          "de": "„Morgen früh um halb vier!“"
+        },
+        "attribution": {
+          "en": "Franz Joseph to his valet Eugen Ketterl",
+          "cz": "František Josef komorníkovi Eugenu Ketterlovi",
+          "zh": "弗朗茨·约瑟夫对贴身仆人凯特尔说",
+          "de": "Franz Joseph zu seinem Kammerdiener Eugen Ketterl"
+        }
+      },
+      {
+        "text": {
+          "en": "“Millions and millions of loyal people bow down in sorrow, shed bitter tears and, weeping, bless the glorious, radiant, eternal memory of the exalted, noble, great ruler.”",
+          "cz": "„Miliony a miliony věrného lidu sklánějí se v teskném bolu, roní hořké slzy a lkajíce žehnají slavné, zářící, věčné památce vznešeného, šlechetného, velkého vladaře.“",
+          "zh": "“千百万忠诚的人民悲痛地低下头，洒下苦涩的泪水，哭着祝福这位崇高、仁厚、伟大的君主，愿他光辉永存。”",
+          "de": "„Millionen und Abermillionen treuen Volkes verneigen sich in wehem Schmerz, vergießen bittere Tränen und segnen schluchzend das ruhmreiche, strahlende, ewige Andenken des erhabenen, edlen, großen Herrschers.“"
+        },
+        "attribution": {
+          "en": "Národní listy, 22 November 1916",
+          "cz": "Národní listy, 22. listopadu 1916",
+          "zh": "《民族报》，1916年11月22日",
+          "de": "Národní listy, 22. November 1916"
+        }
+      },
+      {
+        "text": {
+          "en": "“To few mortals has it been granted in a short human life to be a contemporary, a witness and a participant of three such tremendous epochs as are expressed by the words: feudalism, capitalism, socialism!”",
+          "cz": "„Málokomu ze smrtelníků pro krátký věk lidského života bylo popřáno, býti současníkem, svědkem, a účastníkem tak ohromných tří epoch, jaké vyjádřeny jsou slovy: feudalismus, kapitalismus, socialismus!“",
+          "zh": "“人生短暂，很少有人能像他这样，亲身经历、见证并参与三个如此伟大的时代：封建主义、资本主义、社会主义！”",
+          "de": "„Nur wenigen Sterblichen war es in der kurzen Spanne eines Menschenlebens vergönnt, Zeitgenosse, Zeuge und Teilnehmer dreier so gewaltiger Epochen zu sein, wie sie die Worte ausdrücken: Feudalismus, Kapitalismus, Sozialismus!“"
+        },
+        "attribution": {
+          "en": "Právo lidu, 22 November 1916",
+          "cz": "Právo lidu, 22. listopadu 1916",
+          "zh": "《人民权利报》，1916年11月22日",
+          "de": "Právo lidu, 22. November 1916"
+        }
+      },
+      {
+        "text": {
+          "en": "“Others are to have plenty of it without waiting, and the sick are to have nothing? Is that justice?”",
+          "cz": "„Jiný bez čekání má jej míti nadbytek a nemocné nemají mít nic? To je spravedlnost?“",
+          "zh": "“别人不用排队就多得用不完，生病的人却什么都没有？这叫公道吗？”",
+          "de": "„Andere sollen ohne Warten Überfluss haben, und die Kranken sollen nichts bekommen? Ist das Gerechtigkeit?“"
+        },
+        "attribution": {
+          "en": "A reader's letter in Právo lidu, 1916",
+          "cz": "Dopis čtenářky v Právu lidu, 1916",
+          "zh": "《人民权利报》读者来信，1916年",
+          "de": "Brief einer Leserin im Právo lidu, 1916"
+        }
+      },
+      {
+        "text": {
+          "en": "“The Czechs received the amnesty coolly and declared it to be the making good of an injustice done to them.”",
+          "cz": "„Češi přijali amnestii chladně a prohlásili ji za nápravu křivdy, která se jim stala.“",
+          "zh": "“捷克人对大赦反应冷淡，说这不过是在弥补他们受过的冤屈。”",
+          "de": "„Die Tschechen nahmen die Amnestie kühl auf und erklärten sie als die Wiedergutmachung eines ihnen angetanen Unrechts.“"
+        },
+        "attribution": {
+          "en": "Emperor Karl, personal notes",
+          "cz": "Císař Karel, osobní zápisky",
+          "zh": "皇帝卡尔的私人笔记",
+          "de": "Kaiser Karl, Persönliche Aufzeichnungen"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Franz Joseph",
+          "description": {
+            "en": "The Emperor's funeral in Vienna, film from 1916 (British Pathé, YouTube)",
+            "cz": "Císařův pohřeb ve Vídni, filmové záběry z roku 1916 (British Pathé, YouTube)",
+            "zh": "皇帝在维也纳的葬礼，1916年的影像（British Pathé，YouTube）",
+            "de": "Das Begräbnis des Kaisers in Wien, Filmaufnahmen von 1916 (British Pathé, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=KE3e6Y7MkKc"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Until 1919 it was called the Emperor Franz Joseph Station.",
+          "cz": "Do roku 1919 se jmenovalo nádraží císaře Františka Josefa.",
+          "zh": "1919年以前，它叫“皇帝弗朗茨·约瑟夫车站”。",
+          "de": "Bis 1919 hieß er Kaiser-Franz-Joseph-Bahnhof."
+        }
+      },
+      {
+        "slug": "jerusalem-synagogue",
+        "relation": {
+          "en": "Built as the Emperor Franz Joseph Jubilee Synagogue, for his fifty years on the throne.",
+          "cz": "Postavena jako Jubilejní synagoga císaře Františka Josefa I., na počest padesáti let jeho vlády.",
+          "zh": "建成时叫“皇帝弗朗茨·约瑟夫禧年会堂”，纪念他登基五十周年。",
+          "de": "Erbaut als Kaiser-Franz-Joseph-Jubiläumssynagoge, zu Ehren seiner fünfzig Jahre auf dem Thron."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "White marble busts of Franz Joseph and his wife Sisi, made in 1891, stand in its Pantheon.",
+          "cz": "V Panteonu stojí bílé mramorové busty Františka Josefa a jeho ženy Sisi z roku 1891.",
+          "zh": "先贤祠里有他和茜茜公主的白色大理石胸像，1891年雕成。",
+          "de": "Im Pantheon stehen weiße Marmorbüsten von Franz Joseph und seiner Frau Sisi aus dem Jahr 1891."
+        }
+      },
+      {
+        "slug": "most-legii",
+        "relation": {
+          "en": "The Emperor opened this bridge in 1901, and the legend of Old Procházka was born on it.",
+          "cz": "Tenhle most císař otevřel roku 1901 a zrodila se na něm pověst o starém Procházkovi.",
+          "zh": "1901年，皇帝来给这座桥揭幕，“老普罗哈兹卡”的传说就是从这里来的。",
+          "de": "Diese Brücke eröffnete der Kaiser 1901, und auf ihr entstand die Legende vom alten Procházka."
+        }
+      },
+      {
+        "slug": "new-royal-palace",
+        "relation": {
+          "en": "Its Spanish Hall was gilded for the coronation of Franz Joseph, who never came for the crown.",
+          "cz": "Španělský sál tu zlatili pro korunovaci Františka Josefa, který si pro korunu nikdy nepřijel.",
+          "zh": "宫里的西班牙厅，为弗朗茨·约瑟夫的加冕镀了金，他却一直没来戴王冠。",
+          "de": "Der Spanische Saal wurde für die Krönung Franz Josephs vergoldet, der die Krone nie holen kam."
+        }
+      },
+      {
+        "slug": "kramarova-vila",
+        "relation": {
+          "en": "In 1917 Kramář came back to the villa where he had lived for only a week.",
+          "cz": "Roku 1917 se Kramář vrátil do vily, ve které stihl bydlet jen týden.",
+          "zh": "1917年，克拉马日回到了这座只住过一个星期的别墅。",
+          "de": "1917 kehrte Kramář in die Villa zurück, in der er nur eine Woche gewohnt hatte."
+        }
+      }
+    ],
+    "startYear": 1916.89,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Joseph_I",
+    "title": {
+      "en": "Half Past Three Tomorrow",
+      "cz": "Zítra o půl čtvrté",
+      "zh": "明早三点半",
+      "de": "Morgen um halb vier"
+    },
+    "year": {
+      "en": "1916–1917",
+      "cz": "1916–1917",
+      "zh": "1916—1917年",
+      "de": "1916–1917"
+    },
+    "summary": {
+      "en": "21 November 1916, Schönbrunn Palace in Vienna. The Emperor Franz Joseph got up at half past three in the morning, as he always did, and sat down at his desk. He was eighty-six, he had a fever, and his lungs were inflamed. In the morning the heir to the throne, Karl, came to see him, and the Emperor told him that he had no time to be ill. At about four in the afternoon he signed his last paper. In the evening they finally got him to bed. He gave his valet an order:\n\n[[quote:0]]\n\nAt five past nine he was dead. [[b]]He had been Emperor for almost sixty-eight years. Most people in Prague had never known another.[[/b]]\n\nThe next day the Prague papers were full of him. Národní listy wrote:\n\n[[quote:1]]\n\nNárodní listy was the paper of [[link:one-button-1915]]Karel Kramář's[[/link]] party. Kramář himself was sitting in a cell in Vienna, and his death sentence had been confirmed the day before the Emperor died. The Emperor could no longer decide about it: his doctor let nobody disturb him. In wartime every newspaper went through the censor. [[b]]Tears could be printed.[[/b]]\n\nThe Social Democrats' paper mourned as well, and made him almost one of their own:\n\n[[quote:2]]\n\nThe city had his railway station, [[link:the-emperor-nobody-noticed-1868]]his bridge[[/link]] and a synagogue in honour of his fifty years on the throne. But among themselves the people of Prague called him Old Procházka. It is a common Czech surname, and it means “a stroll”. Everybody could tell you where it came from. In 1901 the Emperor opened a new bridge in Prague, and a newspaper printed a photograph with the caption “Procházka na mostě”: a stroll on the bridge, or Mr Procházka on the bridge. Later a historian went through all the newspapers of the time and did not find the caption. The nickname was much older. Kramář had been using it back in the 1890s. [[b]]The story is not true, but Prague would not give it up.[[/b]]\n\nThat autumn people had other worries. There were not enough potatoes, not enough flour, bread or milk. Flour was smuggled in from the country by post, in parcels marked “books”. Before Christmas the Social Democrats' paper usually printed cheap recipes for the holiday. This time it printed a letter from a mother. Her daughter was ill, she could not leave her alone for hours to stand in a queue, and so there was no milk:\n\n[[quote:3]]\n\nThe new Emperor, Karl, was twenty-nine. Without [[link:a-wrong-turn-1914]]the two shots in Sarajevo[[/link]] it would not have been his turn. He knew Prague: as a young officer he had studied here for two years. Five weeks later he had himself crowned in Budapest, as King of Hungary. [[b]]The crown in Prague was left waiting once more.[[/b]]\n\nKarl wanted to end the war, and he did not want to begin his reign with a gallows. In January 1917 Kramář's death sentence was changed to prison. On 2 July, the name day of his four-year-old son, the Emperor pardoned the political prisoners. Those who had fled abroad were not included, so Masaryk and Beneš were not among them.\n\nKramář came home to Prague. Students sang, took the horses out of the harness and pulled his carriage through the city themselves. The Emperor waited for a word of thanks. Later he wrote in his notes:\n\n[[quote:4]]\n\nIn the same notes he admitted that the case against Kramář had been built on very uncertain evidence.\n\nFor years people had been saying that Austria would last as long as its old Emperor. [[b]]Now the old Emperor was gone.[[/b]]",
+      "cz": "21. listopadu 1916, zámek Schönbrunn ve Vídni. Císař František Josef vstal jako vždycky o půl čtvrté ráno a sedl si k psacímu stolu. Bylo mu šestaosmdesát, měl horečku a zápal plic. Dopoledne za ním přišel následník trůnu Karel a císař mu řekl, že nemá kdy churavět. Kolem čtvrté odpoledne podepsal poslední listinu. Večer ho konečně dostali do postele. Komorníkovi přikázal:\n\n[[quote:0]]\n\nV devět hodin a pět minut byl mrtev. [[b]]Císařem byl skoro šedesát osm let. Většina Pražanů jiného nezažila.[[/b]]\n\nDruhý den ho byly plné pražské noviny. Národní listy napsaly:\n\n[[quote:1]]\n\nNárodní listy byly noviny strany [[link:one-button-1915]]Karla Kramáře[[/link]]. Sám Kramář seděl v cele ve Vídni a jeho rozsudek smrti byl potvrzen den před císařovou smrtí. Císař už o něm rozhodnout nemohl, lékař k němu nikoho nepustil. Za války šly každé noviny přes cenzuru. [[b]]Slzy se tisknout směly.[[/b]]\n\nTruchlily i sociálnědemokratické noviny a udělaly z něj skoro svého člověka:\n\n[[quote:2]]\n\nMěsto mělo jeho nádraží, [[link:the-emperor-nobody-noticed-1868]]jeho most[[/link]] i synagogu na počest padesáti let jeho vlády. Mezi sebou mu ale Pražané říkali starej Procházka. Odkud se to vzalo, vám pověděl každý. Roku 1901 císař otevřel v Praze nový most a jedny noviny prý otiskly fotografii s popiskem „Procházka na mostě“. Později jeden historik prošel všechny tehdejší noviny a popisek nenašel. Přezdívka byla mnohem starší. Kramář ji používal už v devadesátých letech. [[b]]Ta historka není pravdivá, ale Praha si ji nedala vzít.[[/b]]\n\nLidé měli toho podzimu jiné starosti. Chyběly brambory, mouka, chléb i mléko. Mouka se z venkova tajně posílala poštou v balících, na kterých stálo „knihy“. Sociálnědemokratické noviny otiskovaly před Vánoci obvykle levné recepty na sváteční stůl. Tentokrát místo nich otiskly dopis jedné matky. Měla nemocnou dceru, nemohla ji nechat na několik hodin samotnou a stát frontu, a tak neměla mléko:\n\n[[quote:3]]\n\nNovému císaři Karlovi bylo devětadvacet. Nebýt [[link:a-wrong-turn-1914]]dvou výstřelů v Sarajevu[[/link]], řada by na něj nepřišla. Prahu znal, jako mladý důstojník tu dva roky studoval. Za pět týdnů se dal korunovat v Budapešti, na uherského krále. [[b]]Koruna v Praze zase čekala marně.[[/b]]\n\nKarel chtěl válku skončit a nechtěl začínat vládu šibenicí. V lednu 1917 byl Kramářův trest smrti změněn na vězení. 2. července, v den jmenin svého čtyřletého syna, dal císař politickým vězňům amnestii. Kdo utekl do ciziny, na toho se nevztahovala, a tak mezi nimi Masaryk a Beneš nebyli.\n\nKramář se vrátil do Prahy. Studenti zpívali, vypřáhli koně a táhli jeho kočár městem sami. Císař čekal na slovo díků. Později si zapsal:\n\n[[quote:4]]\n\nVe stejných zápiscích přiznal, že Kramářův proces stál na velmi nejistých důkazech.\n\nLéta se říkalo, že Rakousko vydrží, dokud bude žít starý císař. [[b]]Teď tu starý císař nebyl.[[/b]]",
+      "zh": "1916年11月21日，维也纳美泉宫。皇帝弗朗茨·约瑟夫照常在凌晨三点半起床，坐到书桌前。他八十六岁，发着烧，得了肺炎。上午，皇储卡尔来看他，他说，自己忙得没空生病。下午四点左右，他签了最后一份文件。到了晚上，大家总算把他劝上了床。他吩咐仆人：\n\n[[quote:0]]\n\n九点零五分，他去世了。[[b]]他当了将近六十八年的皇帝。布拉格的大多数人，一辈子没有过第二个皇帝。[[/b]]\n\n第二天，布拉格的报纸上全是他。《民族报》写道：\n\n[[quote:1]]\n\n《民族报》是[[link:one-button-1915]]克拉马日[[/link]]那个党的报纸。克拉马日自己正坐在维也纳的牢房里，皇帝去世的前一天，他的死刑判决刚刚得到确认。皇帝已经没法替他做决定了，医生不许任何人打扰。战争时期，每份报纸都要送审。[[b]]眼泪是可以印的。[[/b]]\n\n社会民主党的报纸也在哀悼，差点把他说成了自己人：\n\n[[quote:2]]\n\n城里有他的车站，有[[link:the-emperor-nobody-noticed-1868]]他的桥[[/link]]，还有一座纪念他登基五十周年的犹太会堂。可是私底下，布拉格人管他叫“老普罗哈兹卡”。普罗哈兹卡是个常见的捷克姓，意思是“散步”。这外号怎么来的，人人都能讲给你听：1901年，皇帝来布拉格给一座新桥揭幕，报上登了照片，标题是“桥上散步”，读起来也是“桥上的普罗哈兹卡”。后来，有位历史学家把当年的报纸翻了个遍，没找到这个标题。外号其实早就有了，克拉马日在1890年代就这么叫他。[[b]]故事是假的，可是布拉格人舍不得扔。[[/b]]\n\n那年秋天，大家操心的是别的事。土豆不够，面粉、面包、牛奶也不够。有人从乡下偷偷往城里寄面粉，包裹上写的是“书”。往年快到圣诞节，社会民主党的报纸会登些省钱的节日菜谱，这一年登的却是一位母亲的来信。她女儿病了，她不能丢下孩子去排几个小时的队，也就买不到牛奶：\n\n[[quote:3]]\n\n新皇帝卡尔二十九岁。要不是[[link:a-wrong-turn-1914]]萨拉热窝的那两枪[[/link]]，还轮不到他。他熟悉布拉格，年轻时当军官，在这里读过两年书。五个星期后，他去布达佩斯加冕，当了匈牙利国王。[[b]]布拉格的那顶王冠，又白等了一回。[[/b]]\n\n卡尔想结束战争，也不想用绞刑架给自己开场。1917年1月，克拉马日的死刑改成了坐牢。7月2日，是他四岁儿子的命名日，他宣布赦免政治犯。逃到国外的人不算，所以没有马萨里克和贝奈斯的份。\n\n克拉马日回到了布拉格。学生们唱着歌，把马解下来，自己拉着他的马车穿过全城。皇帝等着有人说声谢谢。后来，他在笔记里写道：\n\n[[quote:4]]\n\n在同一份笔记里，他也承认，克拉马日的案子，证据很不可靠。\n\n多年来，人们常说，老皇帝活多久，奥地利就能撑多久。[[b]]现在，老皇帝不在了。[[/b]]",
+      "de": "21. November 1916, Schloss Schönbrunn in Wien. Kaiser Franz Joseph stand wie immer um halb vier Uhr früh auf und setzte sich an den Schreibtisch. Er war sechsundachtzig, hatte Fieber und eine Lungenentzündung. Am Vormittag besuchte ihn der Thronfolger Karl, und der Kaiser sagte ihm, er habe keine Zeit, krank zu sein. Gegen vier Uhr nachmittags unterschrieb er sein letztes Schriftstück. Am Abend brachte man ihn endlich zu Bett. Seinem Kammerdiener befahl er:\n\n[[quote:0]]\n\nUm fünf nach neun war er tot. [[b]]Fast achtundsechzig Jahre war er Kaiser gewesen. Die meisten Prager hatten nie einen anderen gekannt.[[/b]]\n\nAm nächsten Tag waren die Prager Zeitungen voll von ihm. Die Národní listy schrieben:\n\n[[quote:1]]\n\nDie Národní listy waren das Blatt der Partei von [[link:one-button-1915]]Karel Kramář[[/link]]. Kramář selbst saß in einer Zelle in Wien, und am Tag vor dem Tod des Kaisers war sein Todesurteil bestätigt worden. Der Kaiser konnte darüber nicht mehr entscheiden, sein Arzt ließ niemanden zu ihm. Im Krieg ging jede Zeitung durch die Zensur. [[b]]Tränen durften gedruckt werden.[[/b]]\n\nAuch die Zeitung der Sozialdemokraten trauerte und machte ihn beinahe zu einem der Ihren:\n\n[[quote:2]]\n\nDie Stadt hatte seinen Bahnhof, [[link:the-emperor-nobody-noticed-1868]]seine Brücke[[/link]] und eine Synagoge zu Ehren seiner fünfzig Jahre auf dem Thron. Unter sich aber nannten ihn die Prager den alten Procházka. Das ist ein häufiger tschechischer Familienname, und er bedeutet „Spaziergang“. Woher das kam, konnte einem jeder erzählen. 1901 eröffnete der Kaiser in Prag eine neue Brücke, und eine Zeitung soll ein Foto mit der Unterschrift „Procházka na mostě“ gedruckt haben: Spaziergang auf der Brücke, oder eben Herr Procházka auf der Brücke. Später sah ein Historiker alle Zeitungen jener Zeit durch und fand die Unterschrift nicht. Der Spitzname war viel älter. Kramář hatte ihn schon in den neunziger Jahren benutzt. [[b]]Die Geschichte stimmt nicht, aber Prag ließ sie sich nicht nehmen.[[/b]]\n\nIn jenem Herbst hatten die Leute andere Sorgen. Es fehlte an Kartoffeln, an Mehl, Brot und Milch. Mehl wurde heimlich vom Land geschickt, in Paketen, auf denen „Bücher“ stand. Vor Weihnachten druckte die Zeitung der Sozialdemokraten sonst billige Rezepte für das Fest. Diesmal druckte sie den Brief einer Mutter. Ihre Tochter war krank, sie konnte sie nicht stundenlang allein lassen, um Schlange zu stehen, und so gab es keine Milch:\n\n[[quote:3]]\n\nDer neue Kaiser Karl war neunundzwanzig. Ohne [[link:a-wrong-turn-1914]]die zwei Schüsse von Sarajevo[[/link]] wäre er nicht an der Reihe gewesen. Er kannte Prag, als junger Offizier hatte er hier zwei Jahre studiert. Fünf Wochen später ließ er sich in Budapest krönen, zum König von Ungarn. [[b]]Die Krone in Prag wartete wieder vergebens.[[/b]]\n\nKarl wollte den Krieg beenden, und er wollte seine Herrschaft nicht mit einem Galgen beginnen. Im Januar 1917 wurde Kramářs Todesurteil in Kerker umgewandelt. Am 2. Juli, dem Namenstag seines vierjährigen Sohnes, begnadigte der Kaiser die politischen Gefangenen. Wer ins Ausland geflohen war, blieb ausgenommen, und so waren Masaryk und Beneš nicht dabei.\n\nKramář kam nach Prag zurück. Studenten sangen, spannten die Pferde aus und zogen seinen Wagen selbst durch die Stadt. Der Kaiser wartete auf ein Wort des Dankes. Später notierte er:\n\n[[quote:4]]\n\nIn denselben Aufzeichnungen gab er zu, dass der Prozess gegen Kramář auf ganz unsicherem Beweismaterial aufgebaut war.\n\nJahrelang hatte es geheißen, Österreich halte so lange wie sein alter Kaiser. [[b]]Jetzt war der alte Kaiser nicht mehr da.[[/b]]"
+    }
+  },
+  {
+    "slug": "professor-teacher-airman-1916",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "One has the arguments, one has the stamina, one can fly. Together they talk the world into a country it has never heard of.",
+      "cz": "Jeden má argumenty, druhý výdrž, třetí umí létat. Společně přemlouvají svět k zemi, o které nikdy neslyšel.",
+      "zh": "一个有道理，一个有耐力，一个会开飞机。三个人一起劝全世界，接受一个它从没听说过的国家。",
+      "de": "Einer hat die Argumente, einer die Ausdauer, einer kann fliegen. Gemeinsam werben sie für ein Land, von dem die Welt noch nie gehört hat."
+    },
+    "imageCaptions": [
+      {
+        "en": "Paris, winter 1916. Professor Masaryk marks the new country on the map, the teacher Beneš takes notes, and the airman Štefánik already has his hand on the door. On the wall, Prague.",
+        "cz": "Paříž, zima 1916. Profesor Masaryk zakresluje do mapy novou zemi, učitel Beneš si píše poznámky a letec Štefánik už sahá po klice. Na stěně visí Praha.",
+        "zh": "1916年冬天，巴黎。马萨里克教授在地图上画出新国家，教师贝奈斯埋头做笔记，飞行员什特凡尼克的手已经搭在了门把上。墙上挂的是布拉格。",
+        "de": "Paris, Winter 1916. Professor Masaryk zeichnet das neue Land in die Karte, der Lehrer Beneš macht Notizen, und der Flieger Štefánik hat die Hand schon an der Türklinke. An der Wand hängt Prag."
+      }
+    ],
+    "images": [
+      "/history/professor-teacher-airman-1916.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“If you know your geography so well, you ought to know that the Morava is a river in Serbia, and besides, my passport is none of your business.”",
+          "cz": "„Když tak znáte zeměpis, měl byste vědět, že Morava je řeka v Srbsku, a ostatně vám do mého pasu nic není.“",
+          "zh": "“您地理这么好，就该知道，摩拉瓦是塞尔维亚的一条河。再说，我的护照不关您的事。”",
+          "de": "„Wenn Sie sich in Geografie so gut auskennen, sollten Sie wissen, dass die Morava ein Fluss in Serbien ist, und übrigens geht mein Pass Sie nichts an.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“I was not afraid of anything, I only kept urging him to make proper use of my death, if it came to that, for our propaganda.”",
+          "cz": "„Nebál jsem se nic a jen jsem mu domlouval, aby mé případné smrti pořádně využil k naší propagandě.“",
+          "zh": "“我什么都不怕，只是一再叮嘱他：万一我死了，可得好好拿去做宣传。”",
+          "de": "„Ich hatte vor nichts Angst und redete ihm nur zu, meinen etwaigen Tod ordentlich für unsere Propaganda zu nutzen.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“He really did bring me a map later, with the future borders drawn on it in pencil.”",
+          "cz": "„Opravdu mi pak přinesl mapu, na které byly nakresleny příští hranice plavajzem.“",
+          "zh": "“后来，他真的给我拿来一张地图，上面用铅笔画出了未来的边界。”",
+          "de": "„Er brachte mir dann wirklich eine Karte, auf der die künftigen Grenzen mit Bleistift eingezeichnet waren.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“… the liberation of Italians, of Slavs, of Roumanians and of Czecho-Slovaks from foreign domination.”",
+          "cz": "„… osvobození Italů, Slovanů, Rumunů a Čechoslováků z cizí nadvlády.“",
+          "zh": "“……将意大利人、斯拉夫人、罗马尼亚人和捷克斯洛伐克人，从外族统治下解放出来。”",
+          "de": "„… die Befreiung der Italiener, Slawen, Rumänen und Tschechoslowaken von der Fremdherrschaft.“"
+        },
+        "attribution": {
+          "en": "The Allies to President Wilson, 10 January 1917",
+          "cz": "Odpověď spojenců prezidentu Wilsonovi, 10. ledna 1917",
+          "zh": "协约国给威尔逊总统的回信，1917年1月10日",
+          "de": "Antwort der Alliierten an Präsident Wilson, 10. Januar 1917"
+        }
+      },
+      {
+        "text": {
+          "en": "“Is the right hon. Gentleman aware of the rumour going about that the Prime Minister has been making inquiries as to who the Czecho-Slovacs are?”",
+          "cz": "„Je váženému pánovi známo, že se povídá, že si pan ministerský předseda zjišťoval, kdo to ti Čechoslováci vlastně jsou?“",
+          "zh": "“阁下可知道，外面都在传，首相正到处打听，捷克斯洛伐克人究竟是谁？”",
+          "de": "„Ist dem ehrenwerten Herrn das Gerücht bekannt, der Premierminister habe Erkundigungen eingezogen, wer die Tschechoslowaken eigentlich sind?“"
+        },
+        "attribution": {
+          "en": "R. L. Outhwaite in the House of Commons, 14 February 1917",
+          "cz": "R. L. Outhwaite v Dolní sněmovně, 14. února 1917",
+          "zh": "议员奥思韦特在英国下议院，1917年2月14日",
+          "de": "R. L. Outhwaite im britischen Unterhaus, 14. Februar 1917"
+        }
+      },
+      {
+        "text": {
+          "en": "“The Czech nation, as always in the past, so also in the present and in times to come, sees its future … only under the Habsburg sceptre.”",
+          "cz": "„… národ český jako vždycky v minulosti, tak také v přítomnosti i v době příští jen pod žezlem habsburským vidí svou budoucnost …“",
+          "zh": "“捷克民族过去一向如此，现在和将来也是如此：只有在哈布斯堡的权杖之下，才看得到自己的未来……”",
+          "de": "„… das tschechische Volk sieht, wie stets in der Vergangenheit, so auch in der Gegenwart und in künftiger Zeit seine Zukunft nur unter dem habsburgischen Zepter …“"
+        },
+        "attribution": {
+          "en": "Presidium of the Czech Union to Foreign Minister Czernin, 31 January 1917",
+          "cz": "Předsednictvo Českého svazu ministru zahraničí Czerninovi, 31. ledna 1917",
+          "zh": "捷克议员联盟主席团致外交大臣切尔宁，1917年1月31日",
+          "de": "Präsidium des Tschechischen Verbandes an Außenminister Czernin, 31. Januar 1917"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Štefánik",
+          "description": {
+            "en": "The astronomer who became a general (Revived, YouTube)",
+            "cz": "Astronom, který se stal generálem (Revived, YouTube, anglicky)",
+            "zh": "当上将军的天文学家（Revived，YouTube，英语）",
+            "de": "Der Astronom, der General wurde (Revived, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=zWpPIyCieKQ"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-tg-masaryka",
+        "relation": {
+          "en": "The professor of this story, in front of Prague Castle.",
+          "cz": "Profesor z tohoto příběhu, před Pražským hradem.",
+          "zh": "这个故事里的教授，如今站在布拉格城堡前。",
+          "de": "Der Professor aus dieser Geschichte, vor der Prager Burg."
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "The teacher of this story, in bronze.",
+          "cz": "Učitel z tohoto příběhu, odlitý v bronzu.",
+          "zh": "这个故事里的教师，如今是一座铜像。",
+          "de": "Der Lehrer aus dieser Geschichte, in Bronze."
+        }
+      },
+      {
+        "slug": "socha-milana-rastislava-stefanika",
+        "relation": {
+          "en": "The Slovak astronomer and airman who opened the doors of ministers.",
+          "cz": "Slovenský astronom a letec, který otevíral dveře ministrů.",
+          "zh": "这位斯洛伐克天文学家兼飞行员，敲开了部长们的门。",
+          "de": "Der slowakische Astronom und Flieger, der die Türen der Minister öffnete."
+        }
+      },
+      {
+        "slug": "stefanikova-hvezdarna",
+        "relation": {
+          "en": "Named after the man who watched the stars from Mont Blanc.",
+          "cz": "Nese jméno muže, který pozoroval hvězdy z Mont Blancu.",
+          "zh": "以这位在勃朗峰上看星星的人命名。",
+          "de": "Benannt nach dem Mann, der vom Mont Blanc aus die Sterne beobachtete."
+        }
+      },
+      {
+        "slug": "stefanikuv-most",
+        "relation": {
+          "en": "It used to bear the name of Emperor Franz Joseph. In 1919 it was given Štefánik's.",
+          "cz": "Dřív nesl jméno císaře Františka Josefa. V roce 1919 dostal Štefánikovo.",
+          "zh": "原来以皇帝弗朗茨·约瑟夫命名，1919年改用什特凡尼克的名字。",
+          "de": "Früher trug sie den Namen Kaiser Franz Josephs. 1919 erhielt sie den Štefániks."
+        }
+      }
+    ],
+    "startYear": 1916.95,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Czechoslovak_National_Council",
+    "title": {
+      "en": "The Professor, the Teacher and the Airman",
+      "cz": "Profesor, učitel a letec",
+      "zh": "教授、教师和飞行员",
+      "de": "Der Professor, der Lehrer und der Flieger"
+    },
+    "year": {
+      "en": "1915–1917",
+      "cz": "1915–1917",
+      "zh": "1915—1917年",
+      "de": "1915–1917"
+    },
+    "summary": {
+      "en": "The new Emperor [[link:half-past-three-1916]]pardoned the political prisoners[[/link]], but not those who had fled abroad. Professor Masaryk could not go home, and neither could his pupil Beneš. By then they were three: a professor, a teacher and an airman. [[b]]They wanted to put a country on the map that did not exist yet.[[/b]]\n\nFirst the teacher. Edvard Beneš, thirty-one, taught at a commercial school in Prague and led [[link:one-button-1915]]the “Maffie”[[/link]]. In September 1915 he was about to be arrested. In the border town of Aš he had an old schoolmate from Prague, now an army doctor, who liked to walk over to Bavaria for a dark beer and knew every path. As they tell it in Aš, the doctor went ahead in uniform, a book in his hand. Beneš followed at a distance with a rucksack and a forged passport. If the doctor opened the book behind his back, a patrol was coming.\n\nHalfway there a gendarme appeared. Beneš dived into the bushes, and the doctor led the gendarme away. When he came back, Beneš was gone. Some time later a card arrived: he was safe. Beneš had gone to Masaryk in Geneva, and two weeks later he was in Paris.\n\nThe [[link:the-professor-is-not-coming-back-1915]]professor[[/link]] left Geneva that autumn too and moved to London. Switzerland was neutral, and the war was being decided in Paris and London. Beneš took Paris, he took London, where it was also easier to keep in touch with the Czechs in America. He travelled on a Serbian passport. He was afraid of contradicting himself if he was questioned, so he had filled in everything truthfully except his nationality: born in Moravia. At the bank the cashier shook his head. Moravia is not in Serbia. But in Czech Moravia and a Serbian river have the same name, Morava:\n\n[[quote:0]]\n\nHe rode on top of the bus because it was cheaper, and he lectured at the university. The money came from Czechs in America. He expected to be murdered one day by an Austrian agent, and he had instructions for Beneš:\n\n[[quote:1]]\n\nThe airman was a Slovak. Milan Rastislav Štefánik had studied in Prague and sat in Masaryk's lectures. Then he went to France, watched the stars from the summit of Mont Blanc and an eclipse on the other side of the world. When the war came, he learned to fly, although his stomach was so bad that two operations had not helped. Paris society adored him. [[b]]The professor had the arguments, the teacher had the stamina, and the airman had the keys to the doors.[[/b]]\n\nWhy did the Czechs want the Slovaks with them? They lived just across the hills to the east, and the two understand each other without an interpreter. They belonged to Hungary and had little hope of getting away on their own. And the Czechs needed them: in the Czech lands every third person was German. Together they were enough for a country.\n\nOn 3 February 1916 one of those doors opened. Štefánik had arranged for Masaryk to see the French Prime Minister, Briand. The professor spread out a small map of Europe: if you really want to weaken Germany, you have to take Austria-Hungary apart. Briand understood at once and gave his promise.\n\nMasaryk had long had another map. Before he left Prague he had wanted to know where the border of a new country might run. A fellow deputy knew an officer on the Imperial General Staff:\n\n[[quote:2]]\n\n[[b]]The first map of the future country was drawn by one of the Emperor's own officers.[[/b]]\n\nThat year the three founded a National Council in Paris. Masaryk was chairman, Štefánik his deputy, Beneš secretary. It sounded grand, and yet most people in Paris had never heard of the nation it spoke for.\n\nIn December 1916 the American President asked both sides what they were actually fighting for. The Allies drafted a reply, and it only mentioned “Slavs” in general. Beneš gave the French Foreign Ministry no peace. But what should it say? At a meeting in Paris they chose neither “Bohemia” nor “the Czech people”, but one word for Czechs and Slovaks together. On 10 January 1917 the reply was sent. Among the aims of the war it named\n\n[[quote:3]]\n\nMasaryk saw at first glance that the word had been squeezed into a finished text: the Czecho-Slovaks were Slavs too, so they were in it twice. [[b]]One word, and they were part of what the war was about.[[/b]]\n\nOnly nobody knew who they were. In February a member of the British Parliament asked:\n\n[[quote:4]]\n\nThe answer from home was worse. The Czech deputies in Vienna wrote to the Foreign Minister that they did not wish to be liberated at all:\n\n[[quote:5]]\n\nOne of the three signatures was Šmeral's. Vienna still had soldiers and prisons, and Kramář had only just escaped the gallows. All the same, many people in Prague were ashamed when they read it. In May more than two hundred Czech writers signed an open letter to the deputies: if they could not do what the nation asked of them, they should give up their seats.\n\nWords alone would not do. If the great powers were to take them seriously, they needed soldiers. Tens of thousands of Czechs and Slovaks were sitting in Russian prisoner-of-war camps. [[b]]In the spring of 1917 the professor set out from Scotland to fetch them.[[/b]]",
+      "cz": "Nový císař [[link:half-past-three-1916]]dal milost politickým vězňům[[/link]], ale ne těm, kdo utekli za hranice. Domů nemohl profesor Masaryk ani jeho žák Beneš. To už byli tři: profesor, učitel a letec. [[b]]Chtěli dostat na mapu zemi, která ještě neexistovala.[[/b]]\n\nNejdřív učitel. Jednatřicetiletý Edvard Beneš učil v Praze na obchodní akademii a vedl [[link:one-button-1915]]„Maffii“[[/link]]. V září 1915 mu hrozilo zatčení. V pohraniční Aši měl spolužáka z Prahy, teď vojenského lékaře, který si rád zašel do Bavorska na černé pivo a znal tam každou pěšinu. V Aši se vypráví, že doktor šel napřed v uniformě, s knihou v ruce. Beneš šel zpovzdálí za ním, s batohem a falešným pasem. Kdyby doktor za zády knihu otevřel, blíží se hlídka.\n\nV půli cesty se objevil četník. Beneš zmizel v křoví a doktor četníka odlákal. Když se vrátil, Beneš tam nebyl. Po čase přišel lístek: je v bezpečí. Beneš dojel za Masarykem do Ženevy a o dva týdny později byl v Paříži.\n\nŽenevu toho podzimu opustil i [[link:the-professor-is-not-coming-back-1915]]profesor[[/link]] a přestěhoval se do Londýna. Švýcarsko bylo neutrální a o válce se rozhodovalo v Paříži a v Londýně. Beneš si vzal na starost Paříž, on Londýn, odkud měl také blíž ke krajanům v Americe. Cestoval na srbský pas. Bál se, že se při výslechu přeřekne, a tak v něm kromě občanství vyplnil všechno podle pravdy: narozen na Moravě. Pokladník v bance nad tím kroutil hlavou. Morava přece není v Srbsku. Jenže Morava je i srbská řeka:\n\n[[quote:0]]\n\nJezdil na střeše autobusu, protože to bylo levnější, a přednášel na univerzitě. Peníze posílali Češi z Ameriky. Počítal s tím, že ho jednou zavraždí nějaký rakouský agent, a Beneše na to připravil:\n\n[[quote:1]]\n\nLetec byl Slovák. Milan Rastislav Štefánik studoval v Praze a sedával na Masarykových přednáškách. Pak odešel do Francie, pozoroval hvězdy z vrcholku Mont Blancu a zatmění Slunce na druhém konci světa. Za války se naučil létat, ačkoli měl tak nemocný žaludek, že nepomohly ani dvě operace. Pařížská společnost ho zbožňovala. [[b]]Profesor měl argumenty, učitel výdrž a letec klíče ode dveří.[[/b]]\n\nProč chtěli mít Češi s sebou Slováky? Žili hned za kopci na východě a oba národy si rozumějí bez tlumočníka. Patřili k Uhrám a sami měli jen malou naději, že se odtrhnou. A Češi je potřebovali: v českých zemích byl Němcem každý třetí. Dohromady jich na vlastní stát bylo dost.\n\n3. února 1916 se jedny z těch dveří otevřely. Štefánik domluvil Masarykovi schůzku s francouzským předsedou vlády Briandem. Profesor rozložil malou mapu Evropy: chcete-li Německo opravdu oslabit, musíte rozdělit Rakousko-Uhersko. Briand to pochopil hned a dal slib.\n\nJinou mapu měl Masaryk už dávno. Než odjel z Prahy, chtěl vědět, kudy by hranice nové země mohla vést. Jeden poslanec znal důstojníka z císařského generálního štábu:\n\n[[quote:2]]\n\n[[b]]První mapu budoucí země nakreslil císařův vlastní důstojník.[[/b]]\n\nTen rok založili ti tři v Paříži národní radu. Masaryk byl předsedou, Štefánik místopředsedou, Beneš tajemníkem. Znělo to vznešeně, jenže o národu, za který rada mluvila, většina Pařížanů nikdy neslyšela.\n\nV prosinci 1916 se americký prezident zeptal obou stran, za co vlastně bojují. Spojenci sepisovali odpověď a mluvili v ní jen obecně o „Slovanech“. Beneš nedal francouzskému ministerstvu zahraničí pokoj. Ale co tam má stát? Na poradě v Paříži nevybrali „Čechy“ ani „český národ“, ale jedno slovo pro Čechy a Slováky dohromady. 10. ledna 1917 odpověď odešla. Mezi cíli války uváděla\n\n[[quote:3]]\n\nMasaryk na první pohled poznal, že to slovo někdo vmáčkl do hotového textu: Čechoslováci jsou přece také Slované, takže tam byli dvakrát. [[b]]Jedno slovo, a patřili k tomu, oč se ve válce hrálo.[[/b]]\n\nJenže nikdo nevěděl, kdo to je. V únoru se jeden poslanec v britském parlamentu zeptal:\n\n[[quote:4]]\n\nZ domova přišla odpověď ještě horší. Čeští poslanci napsali z Vídně ministru zahraničí, že o osvobození vůbec nestojí:\n\n[[quote:5]]\n\nJeden ze tří podpisů byl Šmeralův. Vídeň měla pořád vojáky a vězení a Kramář sotva unikl šibenici. Přesto se v Praze mnoho lidí při čtení stydělo. V květnu pak přes dvě stě českých spisovatelů podepsalo poslancům otevřený dopis: nedokážou-li splnit, co po nich národ žádá, ať se vzdají mandátů.\n\nJen slovy se to vyhrát nedalo. Měly-li je velmoci brát vážně, potřebovali vojáky. V ruských zajateckých táborech seděly desetitisíce Čechů a Slováků. [[b]]Na jaře 1917 se pro ně profesor vydal ze Skotska.[[/b]]",
+      "zh": "新皇帝[[link:half-past-three-1916]]赦免了政治犯[[/link]]，逃到国外的不算。回不了家的，有马萨里克教授，还有他的学生贝奈斯。这时候，他们已经是三个人了：一位教授，一位教师，一个飞行员。[[b]]他们想把一个还不存在的国家，放到地图上去。[[/b]]\n\n先说教师。贝奈斯三十一岁，在布拉格一所商业学校教书，暗地里领导着[[link:one-button-1915]]“黑手党”[[/link]]。1915年9月，警察眼看就要来抓他了。他在边境小城阿什有个布拉格的老同学，如今是军医，常常溜达到巴伐利亚那边喝黑啤酒，哪条小路都熟。阿什人是这样讲的：医生穿着军装走在前面，手里拿一本书；贝奈斯背着背包，揣着假护照，远远跟着。要是医生把书放在背后打开，就是巡逻兵来了。\n\n走到半路，真的冒出一个宪兵。贝奈斯钻进灌木丛，医生把宪兵引开了。等他回来，人已经不见了。过了些日子，他收到一张便条：平安到了。贝奈斯先去日内瓦见了马萨里克，两个星期后，到了巴黎。\n\n那年秋天，[[link:the-professor-is-not-coming-back-1915]]教授[[/link]]也离开日内瓦，搬到了伦敦。瑞士是中立国，战争的大事都在巴黎和伦敦决定。巴黎交给贝奈斯，他自己守着伦敦，那里跟美国的侨民联系也方便。他用的是塞尔维亚护照，怕被盘问时说漏嘴，除了国籍，每一栏都照实填：生在摩拉维亚。银行的出纳看了直摇头：摩拉维亚可不在塞尔维亚。不过在捷克语里，摩拉维亚和塞尔维亚的一条河同名，都叫“摩拉瓦”：\n\n[[quote:0]]\n\n他坐最便宜的公共汽车顶层，在大学里讲课，钱靠美国的捷克侨民寄来。他料到，也许哪天会被奥地利的密探杀掉，就先跟贝奈斯交代好了：\n\n[[quote:1]]\n\n飞行员是斯洛伐克人。什特凡尼克在布拉格上过大学，听过马萨里克的课。后来他去了法国，爬上勃朗峰顶看星星，还跑到地球另一边去看日食。战争一来，他学会了开飞机，虽然他胃病很重，开了两次刀也没治好。巴黎的上流社会很喜欢他。[[b]]教授有道理，教师有耐力，飞行员有敲门的本事。[[/b]]\n\n为什么捷克人的事，要拉上斯洛伐克人？他们就住在东边的山那头，语言很像，不用翻译也能听懂。他们归匈牙利管，单靠自己很难脱身。捷克人也需要他们：在捷克各地，每三个人里就有一个是德意志人。两边合在一起，才撑得起一个国家。\n\n1916年2月3日，有一扇门开了。什特凡尼克替马萨里克约到了法国总理白里安。教授摊开一张小小的欧洲地图：你们要真想削弱德国，就得把奥匈帝国拆开。白里安一听就懂，答应了。\n\n另一张地图，马萨里克早就有了。离开布拉格以前，他就想知道，新国家的边界会在哪里。有位议员认识帝国总参谋部的一个军官：\n\n[[quote:2]]\n\n[[b]]未来国家的第一张地图，是皇帝手下的军官画的。[[/b]]\n\n这一年，三个人在巴黎成立了民族理事会。马萨里克当主席，什特凡尼克当副主席，贝奈斯当秘书。名头很响亮，可是它代表的是哪个民族，大多数巴黎人听都没听说过。\n\n1916年12月，美国总统问交战双方：你们到底为什么打仗？协约国起草回信，里面只笼统地提到“斯拉夫人”。贝奈斯缠着法国外交部不放。可是该怎么写呢？他们在巴黎商量以后，没有选“波希米亚”，也没有选“捷克民族”，而是把捷克人和斯洛伐克人合成了一个词。1917年1月10日，回信发出了。战争的目的里，有这么一条：\n\n[[quote:3]]\n\n马萨里克一眼就看出来，这个词是后来硬塞进去的：捷克斯洛伐克人本来就是斯拉夫人，等于写了两遍。[[b]]就靠这一个词，他们成了这场战争要解决的事。[[/b]]\n\n可是，没有人知道他们是谁。2月，英国议会里有位议员问道：\n\n[[quote:4]]\n\n家乡的回答更叫人难堪。捷克议员们从维也纳写信给外交大臣，说他们根本不想被解放：\n\n[[quote:5]]\n\n三个签名里，有一个是什麦拉尔。维也纳手里还有士兵和监狱，克拉马日也才刚刚躲过绞刑架。话虽如此，不少布拉格人读到这封信，还是觉得脸上发烧。到了5月，两百多位捷克作家联名写信给议员们：做不到民族要求的事，就交出席位。\n\n光靠一个词是不够的。要让大国当真，他们得有士兵。俄国的战俘营里，正关着好几万捷克人和斯洛伐克人。[[b]]1917年春天，教授动身去找他们，从苏格兰出发。[[/b]]",
+      "de": "Der neue Kaiser [[link:half-past-three-1916]]begnadigte die politischen Gefangenen[[/link]], nicht aber jene, die ins Ausland geflohen waren. Nach Hause konnten weder Professor Masaryk noch sein Schüler Beneš. Inzwischen waren sie zu dritt: ein Professor, ein Lehrer und ein Flieger. [[b]]Sie wollten ein Land auf die Karte bringen, das es noch nicht gab.[[/b]]\n\nZuerst der Lehrer. Edvard Beneš, einunddreißig, unterrichtete an einer Handelsschule in Prag und leitete [[link:one-button-1915]]die „Maffie“[[/link]]. Im September 1915 drohte ihm die Verhaftung. In der Grenzstadt Asch hatte er einen Schulfreund aus Prag, nun Militärarzt, der gern auf ein dunkles Bier nach Bayern hinüberging und jeden Pfad kannte. In Asch erzählt man es so: Der Arzt ging in Uniform voraus, ein Buch in der Hand. Beneš folgte in einigem Abstand, mit Rucksack und falschem Pass. Schlug der Arzt hinter dem Rücken das Buch auf, kam eine Streife.\n\nAuf halbem Weg tauchte ein Gendarm auf. Beneš verschwand im Gebüsch, und der Arzt lockte den Gendarmen fort. Als er zurückkam, war Beneš nicht mehr da. Einige Zeit später kam eine Karte: Er war in Sicherheit. Beneš war zu Masaryk nach Genf gefahren, und zwei Wochen später war er in Paris.\n\nAuch der [[link:the-professor-is-not-coming-back-1915]]Professor[[/link]] verließ in jenem Herbst Genf und zog nach London. Die Schweiz war neutral, und über den Krieg wurde in Paris und London entschieden. Beneš übernahm Paris, er selbst London, wo er auch leichter Verbindung zu den Tschechen in Amerika hielt. Er reiste mit einem serbischen Pass. Aus Angst, sich bei einem Verhör zu verplappern, hatte er bis auf die Staatsangehörigkeit alles wahrheitsgemäß ausgefüllt: geboren in Mähren. Der Kassierer in der Bank schüttelte den Kopf. Mähren liegt nicht in Serbien. Doch auf Tschechisch heißt Mähren genauso wie ein serbischer Fluss, Morava:\n\n[[quote:0]]\n\nEr fuhr oben auf dem Bus, weil es billiger war, und hielt Vorlesungen an der Universität. Das Geld schickten Tschechen aus Amerika. Er rechnete damit, eines Tages von einem österreichischen Agenten ermordet zu werden, und hatte für Beneš eine Anweisung:\n\n[[quote:1]]\n\nDer Flieger war Slowake. Milan Rastislav Štefánik hatte in Prag studiert und in Masaryks Vorlesungen gesessen. Dann ging er nach Frankreich, beobachtete vom Gipfel des Mont Blanc die Sterne und am anderen Ende der Welt eine Sonnenfinsternis. Als der Krieg kam, lernte er fliegen, obwohl sein Magen so krank war, dass zwei Operationen nicht geholfen hatten. Die Pariser Gesellschaft liebte ihn. [[b]]Der Professor hatte die Argumente, der Lehrer die Ausdauer und der Flieger die Schlüssel zu den Türen.[[/b]]\n\nWarum wollten die Tschechen die Slowaken dabeihaben? Sie lebten gleich hinter den Bergen im Osten, und man versteht sich ohne Dolmetscher. Sie gehörten zu Ungarn und hatten allein kaum Aussicht, sich loszumachen. Und die Tschechen brauchten sie: In den böhmischen Ländern war jeder Dritte Deutscher. Zusammen waren sie genug für einen Staat.\n\nAm 3. Februar 1916 ging eine dieser Türen auf. Štefánik hatte Masaryk ein Treffen mit dem französischen Ministerpräsidenten Briand verschafft. Der Professor breitete eine kleine Karte von Europa aus: Wer Deutschland wirklich schwächen will, muss Österreich-Ungarn zerlegen. Briand begriff sofort und gab sein Versprechen.\n\nEine andere Karte besaß Masaryk schon lange. Bevor er Prag verließ, wollte er wissen, wo die Grenze eines neuen Landes verlaufen könnte. Ein Abgeordneter kannte einen Offizier im kaiserlichen Generalstab:\n\n[[quote:2]]\n\n[[b]]Die erste Karte des künftigen Landes zeichnete ein Offizier des Kaisers.[[/b]]\n\nIn jenem Jahr gründeten die drei in Paris einen Nationalrat. Masaryk wurde Vorsitzender, Štefánik sein Stellvertreter, Beneš Sekretär. Das klang großartig, nur hatten die meisten Pariser von der Nation, für die er sprach, noch nie gehört.\n\nIm Dezember 1916 fragte der amerikanische Präsident beide Seiten, wofür sie eigentlich kämpften. Die Alliierten entwarfen eine Antwort, und darin war nur allgemein von „Slawen“ die Rede. Beneš ließ dem französischen Außenministerium keine Ruhe. Aber was sollte dort stehen? Bei einer Beratung in Paris wählten sie weder „Böhmen“ noch „das tschechische Volk“, sondern ein Wort für Tschechen und Slowaken zusammen. Am 10. Januar 1917 ging die Antwort ab. Unter den Kriegszielen nannte sie\n\n[[quote:3]]\n\nMasaryk sah auf den ersten Blick, dass jemand das Wort in einen fertigen Text gezwängt hatte: Auch Tschechoslowaken sind Slawen, also standen sie zweimal darin. [[b]]Ein Wort, und sie gehörten zu dem, worum es in diesem Krieg ging.[[/b]]\n\nNur wusste niemand, wer sie waren. Im Februar fragte ein Abgeordneter im britischen Parlament:\n\n[[quote:4]]\n\nDie Antwort aus der Heimat war noch schlimmer. Die tschechischen Abgeordneten schrieben aus Wien dem Außenminister, sie wollten gar nicht befreit werden:\n\n[[quote:5]]\n\nEine der drei Unterschriften war die von Šmeral. Wien hatte noch immer Soldaten und Gefängnisse, und Kramář war dem Galgen gerade erst entgangen. Trotzdem schämten sich in Prag viele, als sie das lasen. Im Mai unterzeichneten mehr als zweihundert tschechische Schriftsteller einen offenen Brief an die Abgeordneten: Wenn sie nicht tun könnten, was das Volk von ihnen verlange, sollten sie ihre Mandate zurückgeben.\n\nMit Worten allein war es nicht getan. Wenn die Großmächte sie ernst nehmen sollten, brauchten sie Soldaten. In russischen Kriegsgefangenenlagern saßen Zehntausende Tschechen und Slowaken. [[b]]Im Frühling 1917 machte sich der Professor von Schottland aus auf, sie zu holen.[[/b]]"
+    }
+  },
+  {
+    "slug": "czechs-on-both-sides-1917",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "Masaryk travels to Russia to find soldiers. Until now they have fought for the Emperor.",
+      "cz": "Masaryk jede do Ruska hledat vojáky. Dosud bojovali za císaře.",
+      "zh": "马萨里克去俄国找士兵。在这以前，他们都是替皇帝打仗的。",
+      "de": "Masaryk reist nach Russland, um Soldaten zu finden. Bisher haben sie für den Kaiser gekämpft."
+    },
+    "imageCaptions": [
+      {
+        "en": "Zborov, 2 July 1917. On the left, Masaryk's volunteers with white and red ribbons on their caps. On the right, the regiment from Plzeň under the Emperor's eagle. They speak the same language.",
+        "cz": "Zborov, 2. července 1917. Vlevo Masarykovi dobrovolníci s bílo-červenými stužkami na čepicích, vpravo plzeňský pluk pod císařským orlem. Mluví stejnou řečí.",
+        "zh": "1917年7月2日，兹博罗夫。左边是马萨里克的志愿兵，帽子上别着白红两色的丝带；右边是比尔森来的团，头上是皇帝的双头鹰。他们说的是同一种话。",
+        "de": "Zborow, 2. Juli 1917. Links Masaryks Freiwillige mit weiß-roten Bändern an den Mützen, rechts das Regiment aus Pilsen unter dem Adler des Kaisers. Sie sprechen dieselbe Sprache."
+      }
+    ],
+    "images": [
+      "/history/czechs-on-both-sides-1917.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“You will go hungry, you will be covered in lice in the trenches.”",
+          "cz": "„Budete trpět hlad, budete zavšiveni v zákopech.“",
+          "zh": "“你们会挨饿，会在战壕里长满虱子。”",
+          "de": "„Ihr werdet Hunger leiden, ihr werdet in den Schützengräben verlausen.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“For the first time in three hundred years a Czech national army was advancing … in its own regiments, under its own flags. Which of us suspected it then? Nobody!”",
+          "cz": "„… po prvé po 300 letech postupovalo české národní vojsko … ve svých plucích pod vlastními prapory. Kdo z nás to tehdy tušil? Nikdo!“",
+          "zh": "“三百年来头一次，捷克人的军队……编在自己的团里，打着自己的旗帜向前推进。当时我们有谁想到了呢？没有一个人！”",
+          "de": "„Zum ersten Mal seit dreihundert Jahren rückte ein tschechisches nationales Heer vor … in eigenen Regimentern, unter eigenen Fahnen. Wer von uns ahnte das damals? Niemand!“"
+        },
+        "attribution": {
+          "en": "Rudolf Dejmek, then an Austro-Hungarian artilleryman, 1923",
+          "cz": "Rudolf Dejmek, tehdy rakousko-uherský dělostřelec, 1923",
+          "zh": "鲁道夫·德伊梅克，当年的奥匈帝国炮兵，1923年",
+          "de": "Rudolf Dejmek, damals österreichisch-ungarischer Artillerist, 1923"
+        }
+      },
+      {
+        "text": {
+          "en": "“I bow low before your soldiers.”",
+          "cz": "„Klaním se hluboko před vašimi vojáky.“",
+          "zh": "“我向您的士兵们深深鞠躬。”",
+          "de": "„Ich verneige mich tief vor Ihren Soldaten.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“If I like, I'll let you go. If I like, I'll cut your throat.”",
+          "cz": "„Zachoču, pušču, zachoču, zarježu.“",
+          "zh": "“我想放，就放了你；我想宰，就宰了你。”",
+          "de": "„Wenn ich will, lass ich dich raus. Wenn ich will, stech ich dich ab.“"
+        },
+        "attribution": {
+          "en": "A guard in the Hotel Metropol, in Masaryk's telling (Čapek, Talks with T. G. Masaryk)",
+          "cz": "Strážný v hotelu Metropol, jak to vyprávěl Masaryk (Čapek, Hovory s T. G. Masarykem)",
+          "zh": "大都会旅馆的看守，据马萨里克讲述（恰佩克《与马萨里克的谈话》）",
+          "de": "Ein Wachposten im Hotel Metropol, von Masaryk erzählt (Čapek, Gespräche mit T. G. Masaryk)"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Zborov",
+          "description": {
+            "en": "Meet the Czechoslovak Legion: the Battle of Zborov re-enacted (Nikolaus Cox, YouTube)",
+            "cz": "Rekonstrukce bitvy u Zborova (Nikolaus Cox, YouTube, anglicky)",
+            "zh": "兹博罗夫战役的重演（Nikolaus Cox，YouTube，英语）",
+            "de": "Die Schlacht bei Zborow, nachgestellt (Nikolaus Cox, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=XK6aQoQCu4g"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "plzen",
+        "relation": {
+          "en": "The home of the regiment in the trenches opposite.",
+          "cz": "Odtud byl pluk v zákopech naproti.",
+          "zh": "对面战壕里的那个团，家就在这里。",
+          "de": "Von hier kam das Regiment in den Gräben gegenüber."
+        }
+      },
+      {
+        "slug": "vitkov-national-memorial",
+        "relation": {
+          "en": "A soldier who fell at Zborov has rested here since 2010.",
+          "cz": "Od roku 2010 tu odpočívá voják padlý u Zborova.",
+          "zh": "2010年起，一位在兹博罗夫阵亡的士兵长眠在这里。",
+          "de": "Seit 2010 ruht hier ein Soldat, der bei Zborow fiel."
+        }
+      },
+      {
+        "slug": "muzeum-ceskoslovenskych-legii",
+        "relation": {
+          "en": "It tells what became of the soldiers of Zborov.",
+          "cz": "Vypráví, co bylo dál s vojáky od Zborova.",
+          "zh": "兹博罗夫的那些士兵后来怎么样了，这里都有。",
+          "de": "Es erzählt, was aus den Soldaten von Zborow wurde."
+        }
+      },
+      {
+        "slug": "most-legii",
+        "relation": {
+          "en": "Named in 1919 after the legions that grew out of these volunteers.",
+          "cz": "Od roku 1919 nese jméno legií, které z těchto dobrovolníků vyrostly.",
+          "zh": "这些志愿兵后来发展成军团。1919年，这座桥用上了军团的名字。",
+          "de": "Seit 1919 trägt sie den Namen der Legionen, die aus diesen Freiwilligen entstanden."
+        }
+      }
+    ],
+    "startYear": 1917.5,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Zborov_(1917)",
+    "title": {
+      "en": "Czechs on Both Sides",
+      "cz": "Češi na obou stranách",
+      "zh": "两边都是捷克人",
+      "de": "Tschechen auf beiden Seiten"
+    },
+    "year": {
+      "en": "1917",
+      "cz": "1917",
+      "zh": "1917年",
+      "de": "1917"
+    },
+    "summary": {
+      "en": "In May 1917 [[link:professor-teacher-airman-1916]]Professor Masaryk[[/link]] arrived in Petrograd. The ship he had been waiting for in Scotland had been sunk. The next one swerved so sharply in the night that its timbers cracked: it had only just missed a mine.\n\nIn Russia he was looking for soldiers. Tens of thousands of Czechs and Slovaks had been taken prisoner in the Emperor's uniform. Some had long been fighting on the Russian side, but few. The Russian authorities did not trust them: men who had betrayed their Emperor would betray the Tsar too. And the factories did not want to lose good workers.\n\nIt was not easy for the prisoners either. Anyone who changed sides was a traitor in Austria, and that meant the gallows. The recruiting posters did not make it more tempting. Masaryk still shook his head over them years later:\n\n[[quote:0]]\n\nEven so, by the summer there were three regiments, about 3,500 men. They were named after Jan Hus, George of Poděbrady and Jan Žižka. In the machine-gun section served a writer from Prague who had lately been a prisoner himself: [[link:svejk-goes-to-the-front-1915]]Jaroslav Hašek[[/link]].\n\nIn March the Tsar had been overthrown. The new government wanted to attack once more, but many Russian soldiers had had enough. So the volunteers went to the front, among them the Czechs and Slovaks. They had old weapons, few machine guns and patched uniforms. On their caps they wore a red and white ribbon.\n\n2 July 1917, near Zborov, in today's Ukraine. Small groups with hand grenades ran from crater to crater. They jumped into the first trench, and only there, man against man, did both sides see who they were fighting. [[b]]The men opposite were from Plzeň.[[/b]]\n\nSix out of ten soldiers of the Plzeň regiment were Czechs. They had not known who was coming. A Czech gunner, whose regiment was stationed on the edge of Prague in peacetime, was standing by the Emperor's cannon that day:\n\n[[quote:1]]\n\nIn the trenches the fighting soon stopped, once both sides had understood. But by then many were dead. In the afternoon more than three thousand prisoners walked to the rear. A few Plzeň men, captured the night before, had changed sides on the spot.\n\nThe brigade had lost about 190 men. On the other side at least 140 Czechs had fallen for the Emperor. [[b]]They lie in the same fields, under different flags.[[/b]]\n\nTwo days later German deputies in Vienna were asking why Czech regiments had given way. The court found no treason. But now all Austria knew what the censors had kept quiet: there was a Czech army, and it was on the other side.\n\nMasaryk went to see the Russian generals again. This time Brusilov, the most famous of them, bowed to the waist:\n\n[[quote:2]]\n\nNow they were allowed to recruit. By the end of the year almost forty thousand men had joined.\n\nIn November the professor came to Moscow, and on the square in front of his hotel people were shooting from both sides. [[link:what-happened-in-russia-1917]]The Bolsheviks were seizing power[[/link]]. He just managed to slip into another hotel and was stuck there for a week. The guards had rifles on pieces of string and had found the wine cellar. As a joke he asked one of them whether he would let him out soon:\n\n[[quote:3]]\n\nHe let him live. [[b]]Masaryk had his army at last. Only the country it was fighting for did not want to fight any more.[[/b]]",
+      "cz": "V květnu 1917 dorazil [[link:professor-teacher-airman-1916]]profesor Masaryk[[/link]] do Petrohradu. Loď, na kterou čekal ve Skotsku, byla potopena. Ta další se v noci stočila tak prudce, až celá zapraštěla: jen taktak se vyhnula mině.\n\nV Rusku hledal vojáky. V císařově uniformě tam padly do zajetí desetitisíce Čechů a Slováků. Někteří už dávno bojovali na ruské straně, ale bylo jich málo. Ruské úřady jim nevěřily: zradili císaře, zradí cara. A továrny nechtěly přijít o šikovné dělníky.\n\nAni pro zajatce to nebylo lehké. Kdo změnil stranu, byl v Rakousku zrádce a čekala ho šibenice. Náborové letáky to nijak nepřikrašlovaly. Masaryk nad nimi ještě po letech kroutil hlavou:\n\n[[quote:0]]\n\nA přece byly v létě tři pluky, asi 3500 mužů. Jmenovaly se po Janu Husovi, Jiřím z Poděbrad a Janu Žižkovi. U kulometného oddílu sloužil pražský spisovatel, ještě nedávno sám zajatec: [[link:svejk-goes-to-the-front-1915]]Jaroslav Hašek[[/link]].\n\nV březnu byl svržen car. Nová vláda chtěla ještě jednou zaútočit, jenže mnozí ruští vojáci už měli války dost. Na frontu tak šli dobrovolníci a mezi nimi Češi a Slováci. Měli staré zbraně, málo kulometů a záplatované uniformy. Na čepicích nosili červenobílou stužku.\n\n2. července 1917 u Zborova, na dnešní Ukrajině. Malé skupinky s granáty běžely od kráteru ke kráteru. Skočily do prvního zákopu a teprve tam, muž proti muži, obě strany poznaly, s kým bojují. [[b]]Muži naproti byli z Plzně.[[/b]]\n\nŠest z deseti vojáků plzeňského pluku byli Češi. Nevěděli, kdo na ně jde. U císařových děl stál ten den český dělostřelec, jehož pluk měl v míru kasárna na kraji Prahy:\n\n[[quote:1]]\n\nV zákopech boj brzy ustal, jakmile obě strany pochopily, kdo stojí proti nim. To už ale bylo mnoho mrtvých. Odpoledne šlo do týlu přes tři tisíce zajatců. Několik Plzeňáků, zajatých už v noci předtím, se hned na místě přidalo k druhé straně.\n\nBrigáda ztratila asi 190 mužů. Na druhé straně padlo za císaře nejméně 140 Čechů. [[b]]Leží ve stejných polích, pod různými prapory.[[/b]]\n\nO dva dny později se němečtí poslanci ve Vídni ptali, proč české pluky neudržely frontu. Soud žádnou zradu nenašel. Ale celé Rakousko se teď dozvědělo, o čem cenzura mlčela: existuje české vojsko a stojí na druhé straně.\n\nMasaryk šel znovu za ruskými generály. Tentokrát se mu nejslavnější z nich, Brusilov, uklonil po pás:\n\n[[quote:2]]\n\nTeď už směli nabírat dál. Do konce roku se přihlásilo skoro čtyřicet tisíc mužů.\n\nV listopadu přijel profesor do Moskvy a na náměstí před jeho hotelem se střílelo z obou stran. [[link:what-happened-in-russia-1917]]Moc přebírali bolševici[[/link]]. Jen taktak vklouzl do jiného hotelu a zůstal tam týden zavřený. Stráže měly pušky na špagátech a našly vinný sklep. Žertem se jednoho vojáka zeptal, jestli ho brzy pustí ven:\n\n[[quote:3]]\n\nNechal ho žít. [[b]]Masaryk měl konečně vojsko. Jen země, po jejímž boku bojovalo, už bojovat nechtěla.[[/b]]",
+      "zh": "1917年5月，[[link:professor-teacher-airman-1916]]马萨里克教授[[/link]]到了彼得格勒。他在苏格兰等的那艘船，没有来，半路被击沉了。换了一艘，夜里船身猛地一歪，嘎嘎直响：刚刚擦过一颗水雷。\n\n他来俄国找士兵。好几万捷克人和斯洛伐克人，穿着皇帝的军装当了俘虏。有些人早就在替俄国打仗，但人数不多。俄国官员信不过他们：背叛了自己的皇帝，也会背叛沙皇。工厂也不愿意放人，这些俘虏里有不少能干的工人。\n\n对俘虏来说，这也不是个容易的决定。换了一边，在奥地利就是叛徒，抓住了要上绞刑架。征兵传单还写得特别老实，多年以后，马萨里克说起来还直摇头：\n\n[[quote:0]]\n\n就算这样，到了夏天，他们还是凑出了三个团，大约三千五百人。三个团分别叫扬·胡斯、波杰布拉德的伊日和扬·杰士卡。机枪队里有个布拉格作家，不久前自己也是俘虏，他就是[[link:svejk-goes-to-the-front-1915]]哈谢克[[/link]]。\n\n这年3月，沙皇被推翻了。新政府还想再进攻一次，可是许多俄国士兵已经不愿意打了。愿意上的，只有志愿的部队，其中就有捷克人和斯洛伐克人。他们武器老旧，机枪很少，军装打着补丁，帽子上别着一条红白两色的丝带。\n\n1917年7月2日，兹博罗夫，在今天的乌克兰。士兵们三五个人一组，带着手榴弹，从一个弹坑跑到下一个弹坑，跳进了第一道战壕。直到面对面交了手，两边才认出来，自己在跟谁打。[[b]]对面的人，是从比尔森来的。[[/b]]\n\n比尔森团里，十个人有六个是捷克人。他们不知道冲过来的是谁。那天，皇帝的炮兵阵地上有个捷克炮兵，他的团平时就驻扎在布拉格城边：\n\n[[quote:1]]\n\n等两边都明白过来，战壕里很快就不打了。可是这时候，已经死了很多人。下午，三千多名俘虏往后方走去。前一天夜里被俘的几个比尔森士兵，当场就报名换到了这一边。\n\n这支部队死了大约一百九十人。在对面，至少有一百四十个捷克人为皇帝阵亡。[[b]]他们倒在同一片田野里，头上是不同的旗帜。[[/b]]\n\n两天后，德意志议员在维也纳质问：捷克人的团，为什么没有守住？军事法庭查了一遍，没有发现叛变。可是审查员一直瞒着的事，这下全奥地利都知道了：有一支捷克人的军队，在对面。\n\n马萨里克又去见俄国的将军们。这一次，他们当中最有名的布鲁西洛夫，向他深深地弯下了腰：\n\n[[quote:2]]\n\n现在，他们可以放手招兵了。到年底，已经有将近四万人参加。\n\n11月，教授来到莫斯科，他订的旅馆门口，两边正隔着广场对射。[[link:what-happened-in-russia-1917]]布尔什维克在夺权[[/link]]。他好不容易钻进另一家旅馆，在里面困了一个星期。看守他们的士兵，步枪是用绳子背着的，还找到了旅馆的酒窖。教授开玩笑地问其中一个：会不会快点放我出去？\n\n[[quote:3]]\n\n他没有宰。[[b]]马萨里克终于有了军队。只是跟他们并肩作战的那个国家，已经不想打了。[[/b]]",
+      "de": "Im Mai 1917 kam [[link:professor-teacher-airman-1916]]Professor Masaryk[[/link]] in Petrograd an. Das Schiff, auf das er in Schottland gewartet hatte, war versenkt worden. Das nächste drehte in der Nacht so scharf ab, dass es in allen Fugen krachte: Es war gerade noch einer Mine ausgewichen.\n\nIn Russland suchte er Soldaten. Zehntausende Tschechen und Slowaken waren dort in der Uniform des Kaisers in Gefangenschaft geraten. Manche kämpften längst auf russischer Seite, aber es waren wenige. Die russischen Behörden trauten ihnen nicht: Wer seinen Kaiser verraten hat, verrät auch den Zaren. Und die Fabriken wollten keine guten Arbeiter verlieren.\n\nAuch für die Gefangenen war es nicht leicht. Wer die Seite wechselte, war in Österreich ein Verräter, und darauf stand der Galgen. Die Werbezettel beschönigten nichts. Masaryk schüttelte noch Jahre später den Kopf darüber:\n\n[[quote:0]]\n\nTrotzdem gab es im Sommer drei Regimenter, rund 3500 Mann. Sie hießen nach Jan Hus, Georg von Podiebrad und Jan Žižka. In der Maschinengewehrabteilung diente ein Prager Schriftsteller, vor Kurzem selbst noch Gefangener: [[link:svejk-goes-to-the-front-1915]]Jaroslav Hašek[[/link]].\n\nIm März war der Zar gestürzt worden. Die neue Regierung wollte noch einmal angreifen, doch viele russische Soldaten hatten genug. So gingen Freiwillige an die Front, darunter die Tschechen und Slowaken. Sie hatten alte Waffen, wenige Maschinengewehre und geflickte Uniformen. An den Mützen trugen sie ein rot-weißes Band.\n\n2. Juli 1917, bei Zborow in der heutigen Ukraine. Kleine Gruppen mit Handgranaten liefen von Trichter zu Trichter. Sie sprangen in den ersten Graben, und erst dort, Mann gegen Mann, erkannten beide Seiten, gegen wen sie kämpften. [[b]]Die Männer gegenüber waren aus Pilsen.[[/b]]\n\nSechs von zehn Soldaten des Pilsner Regiments waren Tschechen. Sie hatten nicht gewusst, wer da kam. Bei den Kanonen des Kaisers stand an diesem Tag ein tschechischer Artillerist, dessen Regiment im Frieden am Rand von Prag lag:\n\n[[quote:1]]\n\nIn den Gräben endete der Kampf bald, als beide Seiten begriffen hatten, wer vor ihnen stand. Doch da gab es schon viele Tote. Am Nachmittag gingen über dreitausend Gefangene nach hinten. Einige Pilsner, die schon in der Nacht zuvor gefangen worden waren, hatten auf der Stelle die Seite gewechselt.\n\nDie Brigade hatte rund 190 Mann verloren. Auf der anderen Seite waren mindestens 140 Tschechen für den Kaiser gefallen. [[b]]Sie liegen in denselben Feldern, unter verschiedenen Fahnen.[[/b]]\n\nZwei Tage später fragten deutsche Abgeordnete in Wien, warum tschechische Regimenter nicht standgehalten hatten. Das Gericht fand keinen Verrat. Doch nun wusste ganz Österreich, was die Zensur verschwiegen hatte: Es gab eine tschechische Armee, und sie stand auf der anderen Seite.\n\nMasaryk ging wieder zu den russischen Generälen. Diesmal verbeugte sich der berühmteste von ihnen, Brussilow, bis zur Hüfte:\n\n[[quote:2]]\n\nJetzt durften sie weiter werben. Bis Ende des Jahres meldeten sich fast vierzigtausend Mann.\n\nIm November kam der Professor nach Moskau, und auf dem Platz vor seinem Hotel wurde von beiden Seiten geschossen. [[link:what-happened-in-russia-1917]]Die Bolschewiki griffen nach der Macht[[/link]]. Mit knapper Not schlüpfte er in ein anderes Hotel und saß dort eine Woche fest. Die Wachen trugen ihre Gewehre an Schnüren und hatten den Weinkeller gefunden. Im Scherz fragte er einen von ihnen, ob er ihn bald hinauslassen werde:\n\n[[quote:3]]\n\nEr ließ ihn leben. [[b]]Masaryk hatte endlich seine Armee. Nur wollte das Land, an dessen Seite sie kämpfte, nicht mehr kämpfen.[[/b]]"
+    }
+  },
+  {
+    "slug": "what-happened-in-russia-1917",
+    "era": "chimneys-and-song",
+    "cardType": "background",
+    "tone": "restrained",
+    "startYear": 1917.55,
+    "year": {
+      "en": "1917",
+      "cz": "1917",
+      "zh": "1917年",
+      "de": "1917"
+    },
+    "title": {
+      "en": "What Happened in Russia in 1917?",
+      "cz": "Co se v roce 1917 stalo v Rusku?",
+      "zh": "1917年，俄国怎么了？",
+      "de": "Was geschah 1917 in Russland?"
+    },
+    "hookLine": {
+      "en": "One year, two revolutions, and the October one was in November.",
+      "cz": "Jeden rok, dvě revoluce, a ta Říjnová byla v listopadu.",
+      "zh": "一年里两次革命，而且“十月革命”发生在11月。",
+      "de": "Ein Jahr, zwei Revolutionen, und die im Oktober war im November."
+    },
+    "summary": {
+      "en": "8 March 1917, Petrograd, the capital of Russia. The women from the factories had queued for hours and still had no bread, so they went out into the streets. The factories stopped work, and the next day the crowds were bigger. Tsar Nicholas II was at army headquarters. The Empress wrote to him not to worry:\n\n[[quote:0]]\n\nAt first the army fired into the crowd. After one night the soldiers who had done the shooting could not bear it any longer, and they came over to the crowd with their rifles. Nobody in the capital was left to defend the Tsar, and his generals advised him to go. On 15 March he signed his abdication in a railway carriage. [[b]]The Romanovs had ruled Russia for three hundred years. From the bread queue to the end took one week.[[/b]]\n\nThe Tsar was gone, and two masters took his place. One was the Provisional Government, made up of gentlemen from the old parliament. The other was called the Soviet, which is simply the Russian word for a council, and its members were elected by workers and soldiers. The Provisional Government said: first we win the war, then we talk about the rest. [[b]]But the soldiers had overthrown the Tsar because they did not want to fight any more.[[/b]]\n\nThe Germans saw their chance. In Switzerland there lived a Russian exile called Lenin, who had long been saying that this war must stop at once. Germany had been fighting Russia for almost three years without beating it. So it let him and some thirty companions go home by train, straight across Germany, in the hope that they would make trouble. Winston Churchill later described it like this:\n\n[[quote:1]]\n\nLenin's party were the Bolsheviks. The name means \"the majority\", though in the Soviet they were then a minority. They believed in Marx, the author of [[link:what-happened-in-europe-1848]]that thin little booklet[[/link]]: factories should belong to the workers, not to the owners. But what made them famous was three simpler words: peace, land, bread.\n\nThe Provisional Government went on fighting for another summer. [[link:czechs-on-both-sides-1917]]Zborov[[/link]] was part of that offensive. It failed, there was still not enough bread, and the soldiers went home in crowds to share out the land. By the autumn the Bolsheviks really were the majority.\n\nOn 7 November they took the capital's stations, bridges and telephone exchange. Kerensky, the head of the government, drove out of town to fetch help, and one of the cars was borrowed from the American embassy. In the evening the cruiser Aurora fired at the Winter Palace. It was a blank. After midnight the ministers were arrested inside. In the capital there was hardly any bloodshed. In Moscow they fought for a week.\n\nRussia still used the old calendar, thirteen days behind everyone else. [[b]]That is why the revolution of November is called the October Revolution.[[/b]]\n\nThe next day the new government proposed peace to every country in the war, with no land taken and no damages paid. A few days later it declared that the peoples of Russia could decide for themselves whether to stay or go.\n\nThe news reached hungry Prague. At the end of the year the workers held a great meeting and sent greetings to their \"brothers\" in Russia. The Czech workers, they said, stood with them:\n\n[[quote:2]]\n\nNot every Czech thought so, and even among the Social Democrats there were some who were against the Bolsheviks. But peace and bread were things that everybody wanted. On 22 January 1918 workers across the Czech lands went on strike for exactly those two.\n\nIn Russia, peace did not come. The fighting with the Germans stopped, and the Russians began to fight each other. [[b]]Masaryk's forty thousand soldiers were standing right in the middle.[[/b]]",
+      "cz": "8. března 1917, Petrohrad, hlavní město Ruska. Dělnice stály hodiny ve frontě, a chleba stejně nedostaly. Tak vyšly do ulic. Továrny se zastavily a druhý den bylo lidí ještě víc. Car Mikuláš II. byl v hlavním stanu u armády. Carevna mu psala, ať je klidný:\n\n[[quote:0]]\n\nVojsko nejdřív do davu střílelo. Stačila jedna noc a vojáci, kteří stříleli, to už nevydrželi. I s puškami přešli k lidem. V hlavním městě neměl cara kdo bránit a jeho generálové mu radili, ať odejde. 15. března podepsal v železničním voze abdikaci. [[b]]Romanovci vládli Rusku tři sta let. Od fronty na chleba ke konci to trvalo týden.[[/b]]\n\nCar byl pryč a místo něj tu byli hned dva hospodáři. Jedním byla prozatímní vláda, složená z pánů ze starého parlamentu. Druhému se říkalo sovět, což je rusky prostě rada, a zástupce do něj volili dělníci a vojáci. Prozatímní vláda řekla: nejdřív vyhrajeme válku, o ostatním si promluvíme potom. [[b]]Jenže vojáci svrhli cara právě proto, že už bojovat nechtěli.[[/b]]\n\nNěmci vycítili příležitost. Ve Švýcarsku žil ruský emigrant jménem Lenin, který už dávno říkal, že tahle válka musí okamžitě skončit. Německo bojovalo s Ruskem skoro tři roky a pořád ho neporazilo. A tak nechalo Lenina a asi třicet jeho druhů projet vlakem přes Německo domů a doufalo, že v Rusku nadělají zmatek. Winston Churchill to později popsal takhle:\n\n[[quote:1]]\n\nLeninova strana se jmenovala bolševici. Znamená to „většina“, i když v sovětu byli tehdy v menšině. Věřili Marxovi, autorovi [[link:what-happened-in-europe-1848]]té tenké knížečky[[/link]]: továrny mají patřit dělníkům, ne pánům. Proslavila je ale tři jednodušší slova: mír, půda, chléb.\n\nProzatímní vláda bojovala ještě jedno léto. K té ofenzivě patřil i [[link:czechs-on-both-sides-1917]]Zborov[[/link]]. Ofenziva selhala, chleba bylo pořád málo a vojáci odcházeli v houfech domů, dělit si půdu. Na podzim už byli bolševici opravdu většinou.\n\n7. listopadu obsadili v hlavním městě nádraží, mosty a telefonní ústřednu. Předseda vlády Kerenskij odjel z města pro pomoc a jedno z aut bylo půjčené z americké ambasády. Večer vystřelil křižník Aurora na Zimní palác. Byl to slepý náboj. Po půlnoci byli ministři v paláci zatčeni. V hlavním městě skoro netekla krev. V Moskvě se bojovalo týden.\n\nRusko mělo ještě starý kalendář, o třináct dní pozadu za ostatními. [[b]]Proto se listopadové revoluci říká Říjnová.[[/b]]\n\nHned druhý den navrhla nová vláda mír všem válčícím zemím, bez zabírání území a bez náhrad. O pár dní později prohlásila, že národy Ruska si mohou samy rozhodnout, zda zůstanou, nebo odejdou.\n\nZpráva došla i do hladové Prahy. Koncem roku se dělníci sešli na velkém shromáždění a pozdravili své „bratry“ v Rusku. Čeští dělníci prý stojí s nimi:\n\n[[quote:2]]\n\nNemyslel si to každý Čech a i mezi sociálními demokraty byli takoví, kteří bolševiky odmítali. Mír a chléb ale chtěli všichni. 22. ledna 1918 vstoupili dělníci v českých zemích do generální stávky právě kvůli nim.\n\nV Rusku mír nepřišel. S Němci se bojovat přestalo a Rusové začali bojovat mezi sebou. [[b]]Masarykových čtyřicet tisíc vojáků stálo přesně uprostřed.[[/b]]",
+      "zh": "1917年3月8日，彼得格勒，俄国的首都。女工们排了几个小时的队，还是没买到面包，就上街去了。工厂跟着停工，第二天人更多。沙皇尼古拉二世在前线的大本营，皇后写信叫他放心：\n\n[[quote:0]]\n\n军队先是朝人群开了枪。过了一夜，开枪的士兵自己先受不了，带着步枪站到了人群这边。首都没有人替沙皇守了，将军们也劝他走。3月15日，他在一节火车车厢里签字退位。[[b]]统治俄国三百年的罗曼诺夫王朝，从排队买面包到结束，只用了一个星期。[[/b]]\n\n沙皇走了，来了两个当家的。一个是临时政府，由原来议会里的先生们组成。另一个叫“苏维埃”，俄语的意思就是“会议”，代表由工人和士兵自己选出来。临时政府说，先打赢这场仗，别的以后再谈。[[b]]可是士兵们推翻沙皇，正是因为不想再打了。[[/b]]\n\n德国人看到了机会。瑞士住着一个流亡的俄国人，叫列宁，他早就说这场战争应该马上停下来。德国跟俄国打了快三年，还没打赢，就让他和三十来个同伴坐火车穿过德国回家，盼着他们给俄国添乱。后来，英国的丘吉尔这样形容：\n\n[[quote:1]]\n\n列宁领导的党叫“布尔什维克”，意思是“多数派”，其实当时他们在苏维埃里是少数。他们信的是马克思，[[link:what-happened-in-europe-1848]]那本薄薄的小册子[[/link]]的作者：工厂应该归工人，不归老板。不过，让他们出名的是三个更简单的词：和平、土地、面包。\n\n临时政府又打了一个夏天，[[link:czechs-on-both-sides-1917]]兹博罗夫[[/link]]就在那次进攻里。进攻失败了，面包还是不够，士兵成群地回家去分地。到了秋天，布尔什维克真的成了多数派。\n\n11月7日，他们占了首都的车站、桥梁和电话局。政府首脑克伦斯基坐车出城去搬救兵，有一辆车还是从美国大使馆借的。晚上，“阿芙乐尔”号巡洋舰朝冬宫放了一炮，是空炮。半夜过后，部长们在宫里被捕。首都几乎没怎么流血，莫斯科却打了一个星期。\n\n俄国当时用的是旧历，比别的国家慢十三天。[[b]]所以11月的这场革命，叫“十月革命”。[[/b]]\n\n第二天，新政府就向所有交战国提议停战，不割地，不赔款。几天后又宣布，俄国境内的各个民族可以自己决定去留。\n\n消息传到了挨饿的布拉格。年底，工人们开大会，向俄国的“兄弟们”致意，说捷克工人和他们站在一起：\n\n[[quote:2]]\n\n不是每个捷克人都这么想，社会民主党里就有人反对布尔什维克。可是和平和面包，谁都想要。1918年1月22日，捷克各地的工人大罢工，要的就是这两样。\n\n在俄国，和平却没有来。跟德国人的仗停了，俄国人自己打了起来。[[b]]马萨里克的四万名士兵，正好站在中间。[[/b]]",
+      "de": "8. März 1917, Petrograd, die Hauptstadt Russlands. Die Arbeiterinnen hatten stundenlang angestanden und trotzdem kein Brot bekommen. Also gingen sie auf die Straße. Die Fabriken standen still, und am nächsten Tag waren es noch mehr Menschen. Zar Nikolaus II. war im Hauptquartier der Armee. Die Zarin schrieb ihm, er solle sich keine Sorgen machen:\n\n[[quote:0]]\n\nZuerst schoss die Armee in die Menge. Nach einer Nacht hielten es die Soldaten, die geschossen hatten, nicht mehr aus und liefen mitsamt ihren Gewehren zu den Leuten über. In der Hauptstadt war niemand mehr da, der den Zaren verteidigte, und seine Generäle rieten ihm zu gehen. Am 15. März unterschrieb er in einem Eisenbahnwagen seine Abdankung. [[b]]Dreihundert Jahre hatten die Romanows Russland regiert. Von der Brotschlange bis zum Ende dauerte es eine Woche.[[/b]]\n\nDer Zar war weg, und nun gab es gleich zwei Herren im Haus. Der eine war die Provisorische Regierung, gebildet von Herren aus dem alten Parlament. Der andere hieß Sowjet, das ist einfach das russische Wort für Rat, und seine Vertreter wurden von Arbeitern und Soldaten gewählt. Die Provisorische Regierung sagte: Erst gewinnen wir den Krieg, dann reden wir über den Rest. [[b]]Aber die Soldaten hatten den Zaren ja gestürzt, weil sie nicht mehr kämpfen wollten.[[/b]]\n\nDie Deutschen sahen ihre Chance. In der Schweiz lebte ein russischer Emigrant namens Lenin, der schon lange sagte, dieser Krieg müsse sofort aufhören. Deutschland kämpfte seit fast drei Jahren gegen Russland und hatte es noch immer nicht besiegt. Also ließ es ihn und etwa dreißig Gefährten mit dem Zug quer durch Deutschland nach Hause fahren, in der Hoffnung, dass sie dort Unruhe stifteten. Winston Churchill beschrieb das später so:\n\n[[quote:1]]\n\nLenins Partei waren die Bolschewiki. Das heißt „die Mehrheit“, obwohl sie im Sowjet damals in der Minderheit waren. Sie glaubten an Marx, den Verfasser [[link:what-happened-in-europe-1848]]jenes dünnen Büchleins[[/link]]: Die Fabriken sollen den Arbeitern gehören, nicht den Besitzern. Berühmt machten sie aber drei einfachere Wörter: Frieden, Land, Brot.\n\nDie Provisorische Regierung kämpfte noch einen Sommer weiter. Zu dieser Offensive gehörte auch [[link:czechs-on-both-sides-1917]]Zborow[[/link]]. Sie scheiterte, das Brot reichte noch immer nicht, und die Soldaten gingen scharenweise nach Hause, um das Land aufzuteilen. Im Herbst waren die Bolschewiki wirklich die Mehrheit.\n\nAm 7. November besetzten sie in der Hauptstadt die Bahnhöfe, die Brücken und das Telefonamt. Regierungschef Kerenski fuhr aus der Stadt, um Hilfe zu holen, und eines der Autos war von der amerikanischen Botschaft geliehen. Am Abend feuerte der Kreuzer Aurora auf das Winterpalais. Es war ein blinder Schuss. Nach Mitternacht wurden die Minister im Palast verhaftet. In der Hauptstadt floss kaum Blut. In Moskau wurde eine Woche lang gekämpft.\n\nRussland hatte noch den alten Kalender, dreizehn Tage hinter allen anderen. [[b]]Deshalb heißt die Revolution vom November Oktoberrevolution.[[/b]]\n\nSchon am nächsten Tag schlug die neue Regierung allen kriegführenden Ländern Frieden vor, ohne Landraub und ohne Entschädigungen. Einige Tage später erklärte sie, die Völker Russlands dürften selbst entscheiden, ob sie bleiben oder gehen.\n\nDie Nachricht erreichte das hungrige Prag. Ende des Jahres hielten die Arbeiter eine große Versammlung ab und grüßten ihre „Brüder“ in Russland. Die tschechischen Arbeiter, erklärten sie, stünden an ihrer Seite:\n\n[[quote:2]]\n\nNicht jeder Tscheche dachte so, und selbst unter den Sozialdemokraten gab es welche, die gegen die Bolschewiki waren. Aber Frieden und Brot wollten alle. Am 22. Januar 1918 traten die Arbeiter in den böhmischen Ländern genau dafür in den Generalstreik.\n\nIn Russland kam der Frieden nicht. Gegen die Deutschen wurde nicht mehr gekämpft, dafür begannen die Russen, gegeneinander zu kämpfen. [[b]]Masaryks vierzigtausend Soldaten standen genau dazwischen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“This is a hooligan movement, young people run and shout that there is no bread, simply to create excitement.”",
+          "cz": "„Je to chuligánské hnutí, mladí lidé pobíhají a křičí, že není chleba, jen aby dělali rozruch.“",
+          "zh": "“这是一场流氓闹事，年轻人跑来跑去，喊没有面包，不过是为了制造紧张。”",
+          "de": "„Das ist eine Rowdybewegung, junge Leute laufen herum und schreien, es gebe kein Brot, nur um Aufregung zu machen.“"
+        },
+        "attribution": {
+          "en": "Empress Alexandra to Nicholas II, March 1917",
+          "cz": "Carevna Alexandra Mikuláši II., březen 1917",
+          "zh": "皇后亚历山德拉写给尼古拉二世，1917年3月",
+          "de": "Zarin Alexandra an Nikolaus II., März 1917"
+        }
+      },
+      {
+        "text": {
+          "en": "“They transported Lenin in a sealed truck like a plague bacillus from Switzerland into Russia.”",
+          "cz": "„Převezli Lenina v zapečetěném vagonu jako morový bacil ze Švýcarska do Ruska.“",
+          "zh": "“他们把列宁装进一节密封车厢，像运鼠疫杆菌一样，从瑞士运进了俄国。”",
+          "de": "„Sie beförderten Lenin in einem versiegelten Waggon wie einen Pestbazillus von der Schweiz nach Russland.“"
+        },
+        "attribution": {
+          "en": "Winston Churchill, The Aftermath, 1929",
+          "cz": "Winston Churchill, The Aftermath, 1929",
+          "zh": "温斯顿·丘吉尔《战后》，1929年",
+          "de": "Winston Churchill, The Aftermath, 1929"
+        }
+      },
+      {
+        "text": {
+          "en": "“…in this great struggle which they are waging to preserve the first socialist republic in the world.”",
+          "cz": "„…v tomto velikém boji, který oni vedou, aby zachovali první socialistickou republiku světa.“",
+          "zh": "“……和他们一起投入这场伟大的斗争，保住世界上第一个社会主义共和国。”",
+          "de": "„…in diesem großen Kampf, den sie führen, um die erste sozialistische Republik der Welt zu erhalten.“"
+        },
+        "attribution": {
+          "en": "Resolution of the workers' meeting in Prague, late 1917",
+          "cz": "Rezoluce dělnického shromáždění v Praze, konec roku 1917",
+          "zh": "布拉格工人大会决议，1917年底",
+          "de": "Resolution der Arbeiterversammlung in Prag, Ende 1917"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "imageCaptions": [],
+    "images": [],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Russian_Revolution",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1917",
+          "description": {
+            "en": "Days That Shook the World: Russia's two revolutions of 1917 (Epic History, YouTube)",
+            "cz": "Dny, které otřásly světem: dvě ruské revoluce roku 1917 (Epic History, YouTube, anglicky)",
+            "zh": "《震撼世界的日子：1917年俄国的两次革命》（Epic History，YouTube，英语）",
+            "de": "Tage, die die Welt erschütterten: Russlands zwei Revolutionen von 1917 (Epic History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=j-tICpleWLI"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "even-the-bells-1918",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The guns want metal, the army wants bread, and Vienna has only paper. So the bells come down from the towers of Prague.",
+      "cz": "Děla chtějí kov, armáda chce chleba a Vídeň má jen papír. A tak mizejí zvony z pražských věží.",
+      "zh": "大炮要金属，军队要面包，维也纳只剩下纸。于是，布拉格塔楼上的大钟也保不住了。",
+      "de": "Die Kanonen brauchen Metall, die Armee braucht Brot, und Wien hat nur noch Papier. So verschwinden die Glocken aus den Prager Türmen."
+    },
+    "imageCaptions": [
+      {
+        "en": "6 November 1916, in the tower of the Týn Church. The bell called Rudolf is smashed where it hangs, and the pieces go into crates for the army. Outside the window, the Old Town Hall.",
+        "cz": "6. listopadu 1916, věž Týnského chrámu. Zvon Rudolf rozbíjejí přímo tam, kde visí, a kusy putují do beden pro armádu. Za oknem Staroměstská radnice.",
+        "zh": "1916年11月6日，泰恩教堂的塔楼里。大钟“鲁道夫”挂在原地被砸碎，碎块一块块装进木箱，交给军队。窗外是老市政厅的塔楼。",
+        "de": "6. November 1916, im Turm der Teynkirche. Die Glocke Rudolf wird zerschlagen, wo sie hängt, und die Stücke kommen in Kisten für die Armee. Vor dem Fenster das Altstädter Rathaus."
+      }
+    ],
+    "images": [
+      "/history/even-the-bells-1918.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“The 8th of August was the black day of the German army in the history of this war.”",
+          "cz": "„Osmý srpen je černým dnem německé armády v dějinách této války.“",
+          "zh": "“8月8日，是德国陆军在这场战争中最黑暗的一天。”",
+          "de": "„Der 8. August ist der schwarze Tag des deutschen Heeres in der Geschichte dieses Krieges.“"
+        },
+        "attribution": {
+          "en": "Erich Ludendorff, war memoirs, 1919",
+          "cz": "Erich Ludendorff, válečné paměti, 1919",
+          "zh": "埃里希·鲁登道夫，《战争回忆录》，1919年",
+          "de": "Erich Ludendorff, Meine Kriegserinnerungen, 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“It is quite obvious that our military strength is coming to an end.”",
+          "cz": "„Je zcela zřejmé, že naše vojenská síla se chýlí ke konci.“",
+          "zh": "“事情再明白不过，我们的军力快要耗尽了。”",
+          "de": "„Es ist vollständig klar, dass unsere militärische Kraft ihrem Ende entgegengeht.“"
+        },
+        "attribution": {
+          "en": "Count Ottokar Czernin to Emperor Karl, April 1917",
+          "cz": "Hrabě Ottokar Czernin císaři Karlovi, duben 1917",
+          "zh": "奥托卡尔·切尔宁伯爵致皇帝卡尔，1917年4月",
+          "de": "Graf Ottokar Czernin an Kaiser Karl, April 1917"
+        }
+      },
+      {
+        "text": {
+          "en": "“The misery among the population has already reached its highest point.”",
+          "cz": "„Bída v obyvatelstvu dosahuje již nejvyššího vrcholu.“",
+          "zh": "“百姓的苦难，已经到了顶点。”",
+          "de": "„Das Elend in der Bevölkerung hat bereits seinen höchsten Punkt erreicht.“"
+        },
+        "attribution": {
+          "en": "Karel Groš, mayor of Prague, to Emperor Karl, March 1918",
+          "cz": "Karel Groš, pražský starosta, císaři Karlovi, březen 1918",
+          "zh": "布拉格市长卡雷尔·格罗什对皇帝卡尔说，1918年3月",
+          "de": "Karel Groš, Bürgermeister von Prag, zu Kaiser Karl, März 1918"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1918",
+          "description": {
+            "en": "The last year of the war on every front (Epic History, YouTube)",
+            "cz": "Poslední rok války na všech frontách (Epic History, YouTube, anglicky)",
+            "zh": "战争的最后一年，各条战线（Epic History，YouTube，英语）",
+            "de": "Das letzte Kriegsjahr an allen Fronten (Epic History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=zapbLqZUwrA"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "tyn-church",
+        "relation": {
+          "en": "Its big bells were smashed in the tower on 6 November 1916.",
+          "cz": "Jeho velké zvony rozbili ve věži 6. listopadu 1916.",
+          "zh": "1916年11月6日，这里的大钟在塔楼里被砸碎。",
+          "de": "Ihre großen Glocken wurden am 6. November 1916 im Turm zerschlagen."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The pieces of the Týn bells were brought to this station, then called the State Station.",
+          "cz": "Na tohle nádraží, tehdy Státní, odvezli kusy týnských zvonů.",
+          "zh": "泰恩教堂大钟的碎块，就是运到了这座当年叫“国家火车站”的车站。",
+          "de": "Zu diesem Bahnhof, damals Staatsbahnhof, brachte man die Stücke der Teyner Glocken."
+        }
+      },
+      {
+        "slug": "lysa-nad-labem",
+        "relation": {
+          "en": "In March 1918 the mayor of Prague came here to tell the Emperor that his city was starving.",
+          "cz": "V březnu 1918 sem přijel pražský starosta říct císaři, že město hladoví.",
+          "zh": "1918年3月，布拉格市长来这里告诉皇帝：全城都在挨饿。",
+          "de": "Im März 1918 kam der Prager Bürgermeister hierher, um dem Kaiser zu sagen, dass seine Stadt hungerte."
+        }
+      }
+    ],
+    "startYear": 1918.78,
+    "tone": "serious",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/World_War_I",
+    "title": {
+      "en": "The Bells Go to War, Too",
+      "cz": "Do války šly i zvony",
+      "zh": "大钟也去打仗",
+      "de": "Auch die Glocken zogen in den Krieg"
+    },
+    "year": {
+      "en": "1916–1918",
+      "cz": "1916–1918",
+      "zh": "1916—1918年",
+      "de": "1916–1918"
+    },
+    "summary": {
+      "en": "In 1917 the war lost one country and gained another.\n\nThe Russians were hungry and wanted no more fighting. In March they overthrew the Tsar, and in November [[link:what-happened-in-russia-1917]]the Bolsheviks took power[[/link]] and promised peace. In March 1918 Russia signed and was out of the war. At last Germany had only one big front left, in France, and it moved almost fifty divisions to the west.\n\nBut German submarines had been sinking American ships too, and in April 1917 the United States entered the war. The Americans came slowly at first. By the summer of 1918 ten thousand of them were landing in France every day.\n\nGermany had to win before they were all there. In March 1918 it attacked, and at first it went fast. Then the advance got stuck. A German officer gave one reason in his diary: in the little town of Albert there was too much wine. The troops who should have marched straight through were lying in the cellars, unfit to fight. The British navy had been blockading Germany for years, and its soldiers had forgotten what plenty looked like. [[b]]On the other side, flour, tinned meat and shells kept coming across the Atlantic, ship after ship.[[/b]]\n\nIn July the Germans stood on the river Marne, not far from Paris. That was where they had been stopped in 1914, [[link:home-before-the-leaves-fall-1914]]before the leaves fell[[/link]]. Four years had passed, and they were back at the same river, only now there were Americans on the other bank. Three days later the Allies struck back, and from then on the Germans only retreated. General Ludendorff, who was running the German war, wrote about the day when his soldiers began to surrender in crowds:\n\n[[quote:0]]\n\nAt the end of September he told the government to ask for an armistice at once.\n\nVienna had been at the end of its strength long before. As early as April 1917 the foreign minister had written to the Emperor Karl:\n\n[[quote:1]]\n\nThat strength was not only coming to an end. Some of it had [[link:czechs-on-both-sides-1917]]gone over to the other side[[/link]].\n\nKarl passed the warning on to the German Emperor. The war went on.\n\nThe money was gone as well. Before the war there had been banknotes for about two billion crowns in circulation. By October 1918 there were more than thirty-one billion, and the gold in the bank covered less than one hundredth of them. [[b]]Vienna could print money. It could not print flour.[[/b]]\n\nIt had run out of metal earlier still. Where was there any left? In the churches. At nine in the morning on 6 November 1916 the big bells of the Týn Church on Prague's Old Town Square rang for the last time. The priest had written on the army's form that they could not be taken down without damaging the towers. It had not occurred to him that a bell can be smashed where it hangs. The biggest, Rudolf, weighed two and a half tonnes. It was broken into thirty-four large pieces.\n\nThe priest then tried at least to hide the candlesticks. Officers searched the church, found them out and threatened him with a court martial. In the end he got away with a written reprimand. The pieces of the bells were taken to the railway station two days after [[link:half-past-three-1916]]the old Emperor's death[[/link]]. [[b]]Prague gave up a hundred and eighty-one bells at that time, almost eighty tonnes.[[/b]] When they were cast, these bells can hardly have imagined that one day they would be carted off to an arms factory and turned into shells.\n\nAfter the bells, the bread. At the end of March 1918 the mayor of Prague went to see the Emperor Karl at Lysá nad Labem. Even in the best of times, he told him, a person in Prague got a quarter of a kilo of flour a week, a quarter of a kilo of meat, a kilo and a half of potatoes and one loaf. Often there was not even that:\n\n[[quote:2]]\n\nIt only got worse. The harvest in Bohemia that year was quite good, and the grain and the coal were taken away, to the army and to Vienna. [[b]]First the sons, then the bells, and now the bread.[[/b]]\n\nZborov was no longer a secret in Prague either. In 1914 the soldiers had sung that they were going to war and [[link:we-dont-know-why-1914]]did not know why[[/link]]. Four years later more and more people were asking: who are we actually fighting for?\n\nIn October 1918 they would give no more.",
+      "cz": "V roce 1917 jedna země z války odcházela a druhá do ní vstoupila.\n\nRusové měli hlad a nechtěli už bojovat. V březnu svrhli cara, v listopadu [[link:what-happened-in-russia-1917]]se moci chopili bolševici[[/link]] a slíbili mír. V březnu 1918 Rusko podepsalo a bylo z války venku. Německu konečně zbyla jen jedna velká fronta, ve Francii, a přesunulo na západ skoro padesát divizí.\n\nNěmecké ponorky ale potápěly i americké lodě a v dubnu 1917 vstoupily do války Spojené státy. Zpočátku Američané přijížděli pomalu. V létě 1918 jich ve Francii přistávalo deset tisíc denně.\n\nNěmecko muselo vyhrát dřív, než tam budou všichni. V březnu 1918 zaútočilo a zprvu to šlo rychle. Pak postup uvázl. Jeden německý důstojník si jeden důvod zapsal do deníku: v městečku Albert bylo příliš mnoho vína. Jednotky, které měly městem jen projít, ležely ve sklepích a nebyly schopné boje. Britské loďstvo Německo léta blokovalo a jeho vojáci zapomněli, jak vypadá hojnost. [[b]]Na druhé straně připlouvaly přes Atlantik mouka, konzervy a granáty, loď za lodí.[[/b]]\n\nV červenci stáli Němci na řece Marně, nedaleko Paříže. Tam je zastavili už v roce 1914, [[link:home-before-the-leaves-fall-1914]]než spadlo listí[[/link]]. Uplynuly čtyři roky a byli zpátky u téže řeky, jen na druhém břehu teď stáli i Američané. Za tři dny Dohoda udeřila zpátky a od té chvíle Němci už jen ustupovali. Generál Ludendorff, který německou válku řídil, napsal o dni, kdy se jeho vojáci začali houfně vzdávat:\n\n[[quote:0]]\n\nNa konci září řekl vládě, ať okamžitě požádá o příměří.\n\nVídeň byla u konce sil už dávno. V dubnu 1917 napsal ministr zahraničí císaři Karlovi:\n\n[[quote:1]]\n\nTa síla se nejen chýlila ke konci. Kus z ní [[link:czechs-on-both-sides-1917]]přešel na druhou stranu[[/link]].\n\nKarel poslal varování dál, německému císaři. Válka pokračovala.\n\nDošly i peníze. Před válkou byly v oběhu bankovky asi za dvě miliardy korun. V říjnu 1918 to bylo přes třicet jedna miliard a zlato v bance nekrylo ani setinu z nich. [[b]]Peníze si Vídeň vytisknout mohla. Mouku ne.[[/b]]\n\nKov došel ještě dřív. Kde ještě nějaký zbyl? V kostelech. 6. listopadu 1916 v devět hodin ráno zazněly naposled velké zvony Týnského chrámu na pražském Staroměstském náměstí. Farář napsal do vojenského formuláře, že je nelze sundat, aniž by se poškodily věže. Nenapadlo ho, že zvon se dá rozbít přímo tam, kde visí. Největší z nich, Rudolf, vážil dvě a půl tuny. Rozbili ho na třicet čtyři velkých kusů.\n\nFarář se pak snažil ukrýt aspoň svícny. Důstojníci kostel prohledali, přišli na to a hrozili mu vojenským soudem. Nakonec vyvázl s písemnou důtkou. Kusy zvonů odvezli na nádraží dva dny po [[link:half-past-three-1916]]smrti starého císaře[[/link]]. [[b]]Praha tehdy odevzdala sto osmdesát jedna zvonů, skoro osmdesát tun.[[/b]] Když je odlévali, sotva ty zvony mohly tušit, že je jednou odvezou do zbrojovky a udělají z nich granáty.\n\nPo zvonech přišel na řadu chléb. Na konci března 1918 jel pražský starosta do Lysé nad Labem za císařem Karlem. I za nejlepších poměrů, řekl mu, dostane člověk v Praze na týden čtvrt kila mouky, čtvrt kila masa, půldruhého kila brambor a bochník chleba. Často ani to ne:\n\n[[quote:2]]\n\nBylo jen hůř. Úroda v Čechách byla ten rok docela dobrá, obilí a uhlí ale mizely pryč, k armádě a do Vídně. [[b]]Nejdřív synové, potom zvony a teď i chléb.[[/b]]\n\nAni Zborov už v Praze nebyl tajemstvím. V roce 1914 vojáci zpívali, že jdou do války a [[link:we-dont-know-why-1914]]nevědí proč[[/link]]. Po čtyřech letech se stále víc lidí ptalo: za koho vlastně bojujeme?\n\nV říjnu 1918 už nechtěli dát nic.",
+      "zh": "1917年，战场上走了一个国家，又来了一个国家。\n\n俄国人饿着肚子，不想再打了。3月，他们推翻了沙皇；11月，[[link:what-happened-in-russia-1917]]布尔什维克夺了权[[/link]]，答应给大家和平。1918年3月，俄国签下和约，退出了战争。德国终于只剩下法国这一条大战线，把将近五十个师调到了西边。\n\n可是德国潜艇连美国船也一起击沉，1917年4月，美国参战了。美国人起初来得很慢，到了1918年夏天，每天有一万个美国兵在法国上岸。\n\n德国必须赶在他们到齐之前打赢。1918年3月，德军发起进攻，一开始推进得很快，后来却走不动了。一个德国军官在日记里写了一条原因：小城阿尔贝的酒太多了。本该穿城而过的部队，全躺在酒窖里，打不了仗。英国海军封锁了德国好几年，士兵们早就忘了什么叫应有尽有。[[b]]而在对面，面粉、罐头和炮弹正越过大西洋，一船接一船地运来。[[/b]]\n\n7月，德国人打到了离巴黎不远的马恩河。1914年秋天，[[link:home-before-the-leaves-fall-1914]]树叶还没落光[[/link]]，他们就是在这条河边被挡住的。四年过去，他们又回到了老地方，只是河对岸多了美国人。三天后，协约国反攻，从此德国人只有后退。8月，德国兵开始成群地投降。指挥德军作战的鲁登道夫将军，后来这样写那一天：\n\n[[quote:0]]\n\n9月底，他告诉政府：马上去求停战。\n\n维也纳更早就撑不住了。1917年4月，外交大臣就写信告诉皇帝卡尔：\n\n[[quote:1]]\n\n军力不仅仅是快要耗尽了，有的军力还[[link:czechs-on-both-sides-1917]]跑到对面去了[[/link]]。\n\n卡尔把这份警告转给了德国皇帝。仗还是接着打。\n\n钱也花光了。战前，市面上的钞票大约有二十亿克朗。到1918年10月，已经超过三百一十亿，银行里的黄金连百分之一都抵不上。[[b]]维也纳印得出钞票，印不出面粉。[[/b]]\n\n金属用光得更早。哪里还有金属？教堂里。1916年11月6日早上九点，布拉格老城广场旁，泰恩教堂的大钟最后一次敲响。神父在军方的表格上写过：要取下这些钟，非得损坏塔楼不可。他没有想到，钟可以挂在原地直接砸碎。最大的一口叫“鲁道夫”，重两吨半，被砸成了三十四大块。\n\n神父又想，至少把烛台藏起来吧。军官来搜教堂，发现了，威胁要送他上军事法庭，最后让他签了一份书面警告了事。大钟的碎块运往火车站时，[[link:half-past-three-1916]]老皇帝[[/link]]刚去世两天。[[b]]那一次，布拉格一共交出了一百八十一口钟，将近八十吨。[[/b]]这些钟刚铸好的时候，大概怎么也想不到，自己有一天会被拉进军工厂，变成炮弹。\n\n钟没了，接着是面包。1918年3月底，布拉格市长到拉贝河畔利萨去见皇帝卡尔。他说，就算在最好的时候，一个布拉格人每星期也只能领到半斤面粉、半斤肉、三斤土豆和一个面包。很多时候，连这些都领不到：\n\n[[quote:2]]\n\n后来只有更糟。那年波希米亚的收成其实不错，可是粮食和煤都被运走了，送去军队，送去维也纳。[[b]]先是儿子，再是大钟，现在轮到了面包。[[/b]]\n\n兹博罗夫的事，在布拉格也早就不是秘密了。1914年，士兵们唱着歌去打仗，[[link:we-dont-know-why-1914]]不知道为什么[[/link]]。四年过去，越来越多的人开始问：我们到底在替谁打仗？\n\n到了1918年10月，人们不肯再给了。",
+      "de": "1917 verlor der Krieg ein Land und gewann ein anderes.\n\nDie Russen hungerten und wollten nicht mehr kämpfen. Im März stürzten sie den Zaren, im November [[link:what-happened-in-russia-1917]]ergriffen die Bolschewiki die Macht[[/link]] und versprachen Frieden. Im März 1918 unterschrieb Russland und schied aus dem Krieg aus. Endlich blieb Deutschland nur noch eine große Front, die in Frankreich, und es verlegte fast fünfzig Divisionen nach Westen.\n\nDoch die deutschen U-Boote hatten auch amerikanische Schiffe versenkt, und im April 1917 traten die Vereinigten Staaten in den Krieg ein. Anfangs kamen die Amerikaner langsam. Im Sommer 1918 landeten in Frankreich täglich zehntausend.\n\nDeutschland musste gewinnen, bevor sie alle da waren. Im März 1918 griff es an, und zuerst ging es schnell. Dann blieb der Vormarsch stecken. Ein deutscher Offizier hielt einen Grund dafür in seinem Tagebuch fest: In der Kleinstadt Albert gab es zu viel Wein. Die Truppen, die einfach hätten durchmarschieren sollen, lagen in den Kellern und waren nicht kampffähig. Die britische Flotte blockierte Deutschland seit Jahren, und seine Soldaten hatten vergessen, wie Überfluss aussieht. [[b]]Auf der anderen Seite kamen Mehl, Konserven und Granaten über den Atlantik, Schiff um Schiff.[[/b]]\n\nIm Juli standen die Deutschen an der Marne, nicht weit von Paris. Dort waren sie schon 1914 aufgehalten worden, [[link:home-before-the-leaves-fall-1914]]bevor die Blätter fielen[[/link]]. Vier Jahre waren vergangen, und sie waren zurück am selben Fluss, nur standen am anderen Ufer jetzt auch Amerikaner. Drei Tage später schlug die Entente zurück, und von da an gingen die Deutschen nur noch zurück. General Ludendorff, der den deutschen Krieg führte, schrieb über den Tag, an dem sich seine Soldaten scharenweise zu ergeben begannen:\n\n[[quote:0]]\n\nEnde September verlangte er von der Regierung, sofort um Waffenstillstand zu bitten.\n\nWien war schon viel früher am Ende. Bereits im April 1917 schrieb der Außenminister an Kaiser Karl:\n\n[[quote:1]]\n\nDiese Kraft ging nicht nur zu Ende. Ein Teil von ihr war [[link:czechs-on-both-sides-1917]]auf die andere Seite übergelaufen[[/link]].\n\nKarl gab die Warnung an den deutschen Kaiser weiter. Der Krieg ging weiter.\n\nAuch das Geld war weg. Vor dem Krieg waren Banknoten für rund zwei Milliarden Kronen im Umlauf gewesen. Im Oktober 1918 waren es über einunddreißig Milliarden, und das Gold in der Bank deckte nicht einmal ein Hundertstel davon. [[b]]Geld konnte Wien drucken. Mehl nicht.[[/b]]\n\nDas Metall war noch früher ausgegangen. Wo gab es noch welches? In den Kirchen. Am 6. November 1916 um neun Uhr morgens läuteten die großen Glocken der Teynkirche am Altstädter Ring in Prag zum letzten Mal. Der Pfarrer hatte in das Formular der Armee geschrieben, man könne sie nicht abnehmen, ohne die Türme zu beschädigen. Dass man eine Glocke dort zerschlagen kann, wo sie hängt, war ihm nicht in den Sinn gekommen. Die größte, Rudolf, wog zweieinhalb Tonnen. Man zerschlug sie in vierunddreißig große Stücke.\n\nDanach versuchte der Pfarrer, wenigstens die Leuchter zu verstecken. Offiziere durchsuchten die Kirche, kamen dahinter und drohten ihm mit dem Kriegsgericht. Am Ende blieb es bei einem schriftlichen Verweis. Die Stücke der Glocken brachte man zwei Tage nach [[link:half-past-three-1916]]dem Tod des alten Kaisers[[/link]] zum Bahnhof. [[b]]Prag gab damals hunderteinundachtzig Glocken ab, fast achtzig Tonnen.[[/b]] Als man sie goss, hätten sich diese Glocken wohl nie träumen lassen, dass man sie eines Tages in eine Waffenfabrik karren und zu Granaten machen würde.\n\nNach den Glocken kam das Brot. Ende März 1918 fuhr der Prager Bürgermeister nach Lysá nad Labem zu Kaiser Karl. Selbst unter den besten Umständen, sagte er ihm, bekomme ein Mensch in Prag in der Woche ein Viertelkilo Mehl, ein Viertelkilo Fleisch, anderthalb Kilo Kartoffeln und einen Laib Brot. Oft nicht einmal das:\n\n[[quote:2]]\n\nEs wurde nur schlimmer. Die Ernte in Böhmen war in jenem Jahr recht gut, doch Getreide und Kohle wurden fortgeschafft, zur Armee und nach Wien. [[b]]Erst die Söhne, dann die Glocken und jetzt das Brot.[[/b]]\n\nAuch Zborow war in Prag kein Geheimnis mehr. 1914 hatten die Soldaten gesungen, sie zögen in den Krieg und [[link:we-dont-know-why-1914]]wüssten nicht, warum[[/link]]. Vier Jahre später fragten sich immer mehr Menschen: Für wen kämpfen wir eigentlich?\n\nIm Oktober 1918 wollten sie nichts mehr hergeben."
+    }
+  },
+  {
+    "slug": "two-nations-one-state-1918",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A professor travels round the world for a country that does not exist yet. He has already decided who should live in it.",
+      "cz": "Profesor objede svět kvůli zemi, která ještě neexistuje. Kdo v ní má žít, o tom už má jasno.",
+      "zh": "一位教授为了一个还不存在的国家，绕了大半个地球。谁该住在里面，他早就想好了。",
+      "de": "Ein Professor reist um die halbe Welt für ein Land, das es noch nicht gibt. Wer darin leben soll, weiß er schon."
+    },
+    "imageCaptions": [
+      {
+        "en": "Wenceslas Square, May 1918. The crowd carries the old Slovak poet Hviezdoslav from the National Museum back to his hotel. A policeman in a feathered hat can only look on.",
+        "cz": "Václavské náměstí, květen 1918. Dav nese starého slovenského básníka Hviezdoslava na ramenou z Národního muzea zpátky do hotelu. Strážník s kohoutím peřím na klobouku může jen přihlížet.",
+        "zh": "1918年5月，瓦茨拉夫广场。人群扛着斯洛伐克老诗人赫维兹多斯拉夫，从国家博物馆一路送回酒店。路边的警察帽子上插着公鸡羽毛，只能干看着。",
+        "de": "Wenzelsplatz, Mai 1918. Die Menge trägt den alten slowakischen Dichter Hviezdoslav auf den Schultern vom Nationalmuseum zurück ins Hotel. Ein Polizist mit Hahnenfedern am Hut kann nur zusehen."
+      }
+    ],
+    "images": [
+      "/history/two-nations-one-state-1918.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“Grandmother used to come to us from Kopčany, and she always brought me a present of wide Slovak trousers. I wore them to bed at night, because by day I was dressed, as they said, like the gentry.”",
+          "cz": "„K nám chodívala z Kopčan babička a mně vždycky přinesla darem široké slovenské gatě – já jsem je oblékal na noc do postele, protože jsem chodil ošacen, jak se říkalo, po pansku.“",
+          "zh": "“奶奶常从科普恰尼来看我们，每次都送我一条斯洛伐克的大裤子。我只能夜里穿着它上床，因为白天家里要我穿得，照当时的说法，像个少爷。”",
+          "de": "„Aus Kopčany kam die Großmutter zu uns und brachte mir immer weite slowakische Hosen mit. Ich zog sie nachts zum Schlafen an, denn tagsüber ging ich, wie man sagte, herrschaftlich gekleidet.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“In America our countrymen and the American reporters were waiting for me everywhere. I had to get used to that American kind of fame.”",
+          "cz": "„V Americe už na mne všude čekali naši krajané i američtí novináři – musel jsem si zvykat na tu americkou slávu.“",
+          "zh": "“到了美国，处处都有我们的同胞和美国记者等着我。这种美国式的出名，我还得慢慢习惯。”",
+          "de": "„In Amerika warteten überall schon unsere Landsleute und die amerikanischen Reporter auf mich. Ich musste mich an diese amerikanische Berühmtheit erst gewöhnen.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“… out of the cold, to warm myself at the flames of your ardour.”",
+          "cz": "„… z chladu ohřáti se k plamenům vašeho zápalu.“",
+          "zh": "“……从寒冷里来，到你们热情的火焰旁边暖一暖。”",
+          "de": "„… aus der Kälte, um mich an den Flammen eurer Begeisterung zu wärmen.“"
+        },
+        "attribution": {
+          "en": "Pavol Országh Hviezdoslav, Prague, 16 May 1918",
+          "cz": "Pavol Országh Hviezdoslav, Praha, 16. května 1918",
+          "zh": "帕沃尔·奥尔萨格·赫维兹多斯拉夫，布拉格，1918年5月16日",
+          "de": "Pavol Országh Hviezdoslav, Prag, 16. Mai 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“The thousand-year marriage with the Hungarians has not worked out. We must part.”",
+          "cz": "„Tisícileté manželství s Maďary se nevydařilo. Musíme se rozejít.“",
+          "zh": "“跟匈牙利人的千年婚姻，过不下去了。我们得分手。”",
+          "de": "„Die tausendjährige Ehe mit den Ungarn ist misslungen. Wir müssen uns trennen.“"
+        },
+        "attribution": {
+          "en": "Andrej Hlinka, 24 May 1918, from minutes reconstructed in 1924",
+          "cz": "Andrej Hlinka, 24. května 1918, podle zápisu sestaveného v roce 1924",
+          "zh": "安德烈·赫林卡，1918年5月24日，据1924年重新整理的会议记录",
+          "de": "Andrej Hlinka, 24. Mai 1918, nach einem 1924 rekonstruierten Protokoll"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Pittsburgh 1918",
+          "description": {
+            "en": "Journey to the Pittsburgh Agreement (Ben, YouTube)",
+            "cz": "Cesta k Pittsburské dohodě (Ben, YouTube, anglicky)",
+            "zh": "《匹兹堡协议》是怎样来的（Ben，YouTube，英语）",
+            "de": "Der Weg zum Pittsburgher Abkommen (Ben, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=a424PFJYJfc"
+        },
+        {
+          "label": "1918",
+          "description": {
+            "en": "How Czechoslovakia became independent in 1918 (History Hustle, YouTube)",
+            "cz": "Jak se Československo v roce 1918 osamostatnilo (History Hustle, YouTube, anglicky)",
+            "zh": "1918年，捷克斯洛伐克怎样独立（History Hustle，YouTube，英语）",
+            "de": "Wie die Tschechoslowakei 1918 unabhängig wurde (History Hustle, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=Z1phQwIUOg8"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "In May 1918 its fiftieth birthday brought the Slovaks to Prague.",
+          "cz": "V květnu 1918 přivedly oslavy jeho padesátin do Prahy i Slováky.",
+          "zh": "1918年5月，它的奠基五十周年庆典，把斯洛伐克人请到了布拉格。",
+          "de": "Im Mai 1918 führte sein fünfzigster Geburtstag auch Slowaken nach Prag."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "Here the crowd welcomed the poet Hviezdoslav. The station was named after Masaryk a year later.",
+          "cz": "Tady dav vítal básníka Hviezdoslava. O rok později dostalo nádraží jméno po Masarykovi.",
+          "zh": "人群就在这里迎接诗人赫维兹多斯拉夫。一年后，车站改以马萨里克的名字命名。",
+          "de": "Hier empfing die Menge den Dichter Hviezdoslav. Ein Jahr später erhielt der Bahnhof Masaryks Namen."
+        }
+      },
+      {
+        "slug": "hotel-ambassador-zlata-husa",
+        "relation": {
+          "en": "The poet stayed here, and people carried him back to it on their shoulders.",
+          "cz": "Básník tu bydlel a lidé ho sem odnesli na ramenou.",
+          "zh": "诗人住在这里，散会后，人们把他扛在肩上送了回来。",
+          "de": "Hier wohnte der Dichter, und hierher trugen ihn die Leute auf den Schultern zurück."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "In its Pantheon the Slovak poet spoke to the Czechs in May 1918.",
+          "cz": "V jeho Panteonu promluvil slovenský básník v květnu 1918 k Čechům.",
+          "zh": "1918年5月，斯洛伐克诗人在它的先贤祠里对捷克人讲话。",
+          "de": "In seinem Pantheon sprach der slowakische Dichter im Mai 1918 zu den Tschechen."
+        }
+      }
+    ],
+    "startYear": 1918.785,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pittsburgh_Agreement",
+    "title": {
+      "en": "Two Nations, One State",
+      "cz": "Dva národy, jeden stát",
+      "zh": "两个民族，一个国家",
+      "de": "Zwei Völker, ein Staat"
+    },
+    "year": {
+      "en": "1917–1918",
+      "cz": "1917–1918",
+      "zh": "1917—1918年",
+      "de": "1917–1918"
+    },
+    "summary": {
+      "en": "War costs money, and Vienna had long since run out. It raised taxes, even coal now cost a fifth more, but that was nowhere near enough. So it borrowed from its own people. In four years it issued eight war loans. Buying them was called voluntary. When soldiers' wives were at last paid their overdue allowances, officials urged them to put the money into the loan. Even orphans' savings went into it. [[b]]If the war was lost, all that would be left was paper.[[/b]]\n\nMeanwhile prices doubled from year to year. In April 1917 a rumour ran through Prostějov, a town of tailors in Moravia, that the extra rations were to be cut. The workers marched to the district office and smashed its windows. The next morning a company of eighteen-year-old recruits was waiting for them. The boys panicked and fired. [[b]]Twenty-three people were killed.[[/b]]\n\nMore and more Czechs now thought what [[link:the-professor-is-not-coming-back-1915]]Professor Masaryk[[/link]] had thought back in 1914: this Empire was past repair. In May 1917 their deputies had asked for one state for the Czechs and the Slovaks, under the Emperor for the time being, just like Hungary. In January 1918 they no longer mentioned the Emperor: the Czechs and the Slovaks should govern themselves. The Prime Minister had the declaration confiscated. It went from hand to hand all the same.\n\nThe secret couriers carried the news from home to Masaryk abroad. He had been away for more than three years. And he had long been sure of one thing: the new country had to include the Slovaks.\n\nThe Slovaks had a harder time than the Czechs had in Austria. For centuries they had belonged to Hungary, and the Hungarians had closed every Slovak secondary school.\n\nThe Czechs had their reasons too. In their lands there were more than six million Czechs and over three million Germans. With some two million Slovaks, the Slavs would be firmly in charge of the new country.\n\nFor Masaryk it was also a family matter. His father was a Slovak:\n\n[[quote:0]]\n\nHis ally abroad, [[link:professor-teacher-airman-1916]]the airman Štefánik[[/link]], was a Slovak too. And Czech and Slovak prisoners of war had formed an army of their own in Russia, by now some fifty thousand men.\n\nIn the spring of 1918 Masaryk travelled through Siberia and Japan to America. The police in Tokyo puzzled over him for days: the newspapers called him Masaryk, his passport said something else. On 5 May he reached Chicago, by his account the largest Czech city after Prague:\n\n[[quote:1]]\n\nAn enormous procession took him from the station to his hotel, with costumes, flags and speeches. The professor had always scolded people for waving flags. Now he admitted that a good parade can be worth as much as a speech in parliament.\n\nIn the same month Prague was celebrating too: fifty years since [[link:everyone-brings-a-stone-1868]]the foundation stone of the National Theatre[[/link]]. The most famous Slovak poet, the sixty-nine-year-old Hviezdoslav, came from Hungary. Officially he was on his way to see a doctor. A crowd met him at the station, singing songs that were allowed and songs that were not, and walked him to the Golden Goose Hotel on Wenceslas Square. The next day he spoke in the Pantheon of the National Museum. He had come, he said,\n\n[[quote:2]]\n\nAfterwards people carried him back to the hotel on their shoulders. Vienna closed down the Czech daily Národní listy and sent the foreign guests home.\n\nA week later the Slovak politicians met in secret. Some still hesitated. The priest Andrej Hlinka did not:\n\n[[quote:3]]\n\nAt the end of May Masaryk came to Pittsburgh, a city of steel where many Slovaks worked. The Czech and Slovak emigrants signed an agreement there, and he had written the text himself: one common state, in which Slovakia would have its own parliament and its own courts. Were they two nations, or two branches of one? Masaryk himself liked to speak of a “Czechoslovak nation”. On one point they agreed: [[b]]one state for both.[[/b]]\n\nOn 3 September 1918 the United States recognised the National Council of Masaryk, Beneš and Štefánik as a government. [[b]]It had an army and it had allies. The only thing it did not have was a country.[[/b]]\n\nThat part could not be settled in Washington. Masaryk had always told the emigrants: the last word belongs to Prague.",
+      "cz": "Válka stojí peníze a Vídni už dávno došly. Zvyšovala daně, i za uhlí se teď platilo o pětinu víc, ale zdaleka to nestačilo. A tak si půjčovala od vlastních lidí. Za čtyři roky vypsala osm válečných půjček. Říkalo se, že je to dobrovolné. Když ženy vojáků konečně dostaly doplatky podpory, úřady na ně naléhaly, aby je uložily do půjčky. Šly do ní i úspory sirotků. [[b]]Kdyby se válka prohrála, zbyl by z toho všeho jen papír.[[/b]]\n\nCeny se zatím rok od roku zdvojnásobovaly. V dubnu 1917 se v Prostějově, moravském městě krejčích, rozneslo, že se zruší přídavky potravin. Dělníci a dělnice táhli k okresnímu hejtmanství a vytloukli mu okna. Druhý den ráno na ně čekal oddíl osmnáctiletých nováčků. Chlapci zpanikařili a začali střílet. [[b]]Zemřelo třiadvacet lidí.[[/b]]\n\nStále víc Čechů si teď myslelo to, co si [[link:the-professor-is-not-coming-back-1915]]profesor Masaryk[[/link]] myslel už v roce 1914: tahle říše se opravit nedá. V květnu 1917 žádali jejich poslanci jeden stát pro Čechy a Slováky, zatím ještě pod císařem, tak jako Uhry. V lednu 1918 už o císaři nemluvili: Češi a Slováci si mají vládnout sami. Předseda vlády dal prohlášení zabavit. Stejně šlo z ruky do ruky.\n\nZprávy z domova nosili Masarykovi do ciziny tajní poslové. Byl pryč už přes tři roky. A jednou věcí si byl dávno jistý: k nové zemi musí patřit i Slováci.\n\nSlováci to měli těžší než Češi v Rakousku. Po staletí patřili k Uhrám a všechny slovenské střední školy jim maďarské úřady zavřely.\n\nI Češi měli své důvody. V českých zemích žilo přes šest milionů Čechů a přes tři miliony Němců. S asi dvěma miliony Slováků by v nové zemi měli pevně hlavní slovo Slované.\n\nPro Masaryka to byla i rodinná věc. Jeho otec byl Slovák:\n\n[[quote:0]]\n\nSlovák byl i jeho spojenec v cizině, [[link:professor-teacher-airman-1916]]letec Štefánik[[/link]]. A čeští a slovenští zajatci si v Rusku vytvořili vlastní vojsko, teď už asi padesát tisíc mužů.\n\nNa jaře 1918 cestoval Masaryk přes Sibiř a Japonsko do Ameriky. Tokijská policie si s ním několik dní lámala hlavu: noviny o něm psaly jako o Masarykovi, v pase měl jiné jméno. 5. května dorazil do Chicaga, podle něj největšího českého města po Praze:\n\n[[quote:1]]\n\nZ nádraží do hotelu ho doprovodil obrovský průvod s kroji, prapory a řečmi. Pan profesor lidi za mávání praporečky odjakživa káral. Teď uznal, že dobrý průvod může mít stejnou cenu jako řeč v parlamentu.\n\nTýž měsíc slavila i Praha: padesát let od [[link:everyone-brings-a-stone-1868]]položení základního kamene Národního divadla[[/link]]. Z Uher přijel nejslavnější slovenský básník, devětašedesátiletý Hviezdoslav. Úředně jel k lékaři. Na nádraží ho vítal dav, zpíval písně dovolené i zakázané a doprovodil ho do hotelu Zlatá husa na Václavském náměstí. Druhý den promluvil v Panteonu Národního muzea. Přišel prý\n\n[[quote:2]]\n\nPotom ho lidé odnesli do hotelu na ramenou. Vídeň zastavila Národní listy a zahraniční hosty poslala domů.\n\nO týden později se tajně sešli slovenští politici. Někteří ještě váhali. Kněz Andrej Hlinka ne:\n\n[[quote:3]]\n\nKoncem května přijel Masaryk do Pittsburghu, města oceli, kde pracovalo mnoho Slováků. Čeští a slovenští vystěhovalci tam podepsali dohodu, jejíž text napsal sám: společný stát, v němž bude mít Slovensko vlastní sněm a vlastní soudy. Jsou to dva národy, nebo dvě větve jednoho? Masaryk sám rád mluvil o „československém národě“. Na jednom se shodli: [[b]]jeden stát pro oba.[[/b]]\n\n3. září 1918 uznaly Spojené státy národní radu, kterou vedli Masaryk, Beneš a Štefánik, za vládu. [[b]]Měla vojsko a měla spojence. Chyběla jí už jen země.[[/b]]\n\nTo se ve Washingtonu vyřídit nedalo. Masaryk krajanům vždycky říkal: poslední slovo má Praha.",
+      "zh": "打仗要花钱，维也纳的钱早就花光了。它加了税，连煤都要多收两成，可还是远远不够。于是，它向自己的老百姓借：四年里，发行了八次战争公债。名义上，买不买自愿。可是士兵的妻子好不容易领到补发的津贴，官员就来劝她们拿去买公债。连孤儿的存款也被拿去买了。[[b]]仗要是打输了，剩下的就只是一堆纸。[[/b]]\n\n物价却一年翻一倍。1917年4月，在摩拉维亚的裁缝城普罗斯捷约夫，有传言说，额外的口粮要取消了。工人和女工涌到县政府，砸了窗户。第二天早上，等着他们的是一队十八岁的新兵。这些孩子慌了，开了枪。[[b]]二十三个人死了。[[/b]]\n\n[[link:the-professor-is-not-coming-back-1915]]马萨里克教授[[/link]]在1914年就想明白的事，现在越来越多的捷克人也想明白了：这个帝国，修不好了。1917年5月，捷克议员要求让两个民族合成一个国家，暂时还归皇帝管，就像匈牙利那样。到了1918年1月，他们不提皇帝了：捷克人和斯洛伐克人，要自己做主。首相下令没收这份声明，它还是一传十、十传百。\n\n家乡的消息，由秘密信使带到国外，带给马萨里克。他离家已经三年多了。有一件事，他早就认定了：新国家里，一定要有斯洛伐克人。\n\n斯洛伐克人的日子，比奥地利的捷克人更难过。几百年来，他们一直归匈牙利管。斯洛伐克语的中学，被匈牙利人关得一所不剩。\n\n捷克人也有自己的打算。捷克各地住着六百多万捷克人，还有三百多万德意志人。加上大约两百万斯洛伐克人，这个新国家就能稳稳地由斯拉夫人做主。\n\n对马萨里克来说，这还是家里的事。他父亲就是斯洛伐克人：\n\n[[quote:0]]\n\n他在国外的搭档，[[link:professor-teacher-airman-1916]]飞行员什特凡尼克[[/link]]，也是斯洛伐克人。在俄国，被俘的捷克士兵和斯洛伐克士兵组成了自己的军队，这时已经有大约五万人。\n\n1918年春天，马萨里克穿过西伯利亚，取道日本去美国。东京的警察为他纳闷了好几天：报纸上写的是马萨里克，护照上却是另一个名字。5月5日，他到了芝加哥。照他的说法，这是布拉格之外最大的捷克城市：\n\n[[quote:1]]\n\n浩浩荡荡的队伍把他从火车站送到旅馆，有民族服装，有旗子，还有人演讲。这位教授从前最爱数落别人挥旗子。现在他承认，一场像样的游行，不见得比不上一篇议会演说。\n\n同一个月，布拉格也在庆祝：[[link:everyone-brings-a-stone-1868]]民族剧院奠基[[/link]]五十周年。斯洛伐克最有名的诗人、六十九岁的赫维兹多斯拉夫从匈牙利赶来，对外说是去看病。人群到车站迎接他，准唱的歌、禁唱的歌一起唱，一路把他送到瓦茨拉夫广场的金鹅酒店。第二天，他在国家博物馆的先贤祠里讲话。他说，自己是\n\n[[quote:2]]\n\n散会以后，人们把他扛在肩上，一直扛回酒店。维也纳封了捷克人的大报《民族报》，把外国客人都赶回了家。\n\n一个星期后，斯洛伐克的政治家们秘密开会。有人还在犹豫，神父赫林卡不犹豫：\n\n[[quote:3]]\n\n5月底，马萨里克来到匹兹堡，这座钢铁城里有许多斯洛伐克工人。捷克侨民和斯洛伐克侨民在这里签了协议，文字是他亲自起草的：大家合建一个国家，斯洛伐克会有自己的议会和法院。他们到底是两个民族，还是一个民族的两支？马萨里克自己就爱说“捷克斯洛伐克民族”。不过有一点，大家都同意：[[b]]国家，只要一个。[[/b]]\n\n1918年9月3日，美国承认，马萨里克、贝奈斯和什特凡尼克的民族理事会是一个政府。[[b]]它有军队，有盟友，就差一个国家了。[[/b]]\n\n这件事，在华盛顿可办不成。马萨里克一直对侨民们说：最后拿主意的，得是布拉格。",
+      "de": "Krieg kostet Geld, und Wien hatte längst keines mehr. Es erhöhte die Steuern, sogar Kohle kostete nun ein Fünftel mehr, doch das reichte bei Weitem nicht. Also lieh es sich Geld bei den eigenen Leuten. In vier Jahren legte es acht Kriegsanleihen auf. Das Zeichnen galt als freiwillig. Als die Frauen der Soldaten endlich ihre ausstehende Unterstützung bekamen, drängten die Beamten sie, das Geld in der Anleihe anzulegen. Selbst die Ersparnisse von Waisen flossen hinein. [[b]]Ging der Krieg verloren, blieb davon nur Papier.[[/b]]\n\nDie Preise verdoppelten sich unterdessen von Jahr zu Jahr. Im April 1917 ging in Proßnitz, einer Stadt der Schneider in Mähren, das Gerücht um, die Zusatzrationen würden gestrichen. Arbeiter und Arbeiterinnen zogen vor die Bezirkshauptmannschaft und warfen ihr die Fenster ein. Am nächsten Morgen erwartete sie eine Abteilung achtzehnjähriger Rekruten. Die Jungen gerieten in Panik und schossen. [[b]]Dreiundzwanzig Menschen starben.[[/b]]\n\nImmer mehr Tschechen dachten nun, was [[link:the-professor-is-not-coming-back-1915]]Professor Masaryk[[/link]] schon 1914 gedacht hatte: Dieses Reich ist nicht mehr zu reparieren. Im Mai 1917 hatten ihre Abgeordneten einen gemeinsamen Staat für Tschechen und Slowaken verlangt, vorerst noch unter dem Kaiser, so wie Ungarn. Im Januar 1918 war vom Kaiser keine Rede mehr: Tschechen und Slowaken sollten sich selbst regieren. Der Ministerpräsident ließ die Erklärung beschlagnahmen. Sie ging trotzdem von Hand zu Hand.\n\nGeheime Boten brachten Masaryk die Nachrichten aus der Heimat. Er war seit mehr als drei Jahren fort. Und eines stand für ihn längst fest: Zu dem neuen Land mussten auch die Slowaken gehören.\n\nDie Slowaken hatten es schwerer als die Tschechen in Österreich. Seit Jahrhunderten gehörten sie zu Ungarn, und die Ungarn hatten alle slowakischen Mittelschulen geschlossen.\n\nAuch die Tschechen hatten ihre Gründe. In ihren Ländern lebten über sechs Millionen Tschechen und mehr als drei Millionen Deutsche. Mit rund zwei Millionen Slowaken hätten in dem neuen Land klar die Slawen das Sagen.\n\nFür Masaryk war es auch eine Familiensache. Sein Vater war Slowake:\n\n[[quote:0]]\n\nSlowake war auch sein Verbündeter im Ausland, [[link:professor-teacher-airman-1916]]der Flieger Štefánik[[/link]]. Und tschechische und slowakische Kriegsgefangene hatten in Russland eine eigene Armee gebildet, inzwischen rund fünfzigtausend Mann.\n\nIm Frühjahr 1918 reiste Masaryk durch Sibirien und über Japan nach Amerika. Die Polizei in Tokio rätselte tagelang über ihn: In den Zeitungen hieß er Masaryk, in seinem Pass stand ein anderer Name. Am 5. Mai erreichte er Chicago, seinen Worten nach die größte tschechische Stadt nach Prag:\n\n[[quote:1]]\n\nEin riesiger Zug geleitete ihn vom Bahnhof zum Hotel, mit Trachten, Fahnen und Reden. Der Professor hatte die Leute für ihre Fahnenspielerei stets gescholten. Nun gab er zu, dass ein guter Umzug so viel wert sein kann wie eine Parlamentsrede.\n\nIm selben Monat feierte auch Prag: fünfzig Jahre [[link:everyone-brings-a-stone-1868]]Grundstein des Nationaltheaters[[/link]]. Aus Ungarn kam der berühmteste slowakische Dichter, der neunundsechzigjährige Hviezdoslav. Offiziell war er unterwegs zum Arzt. Am Bahnhof empfing ihn eine Menge, sang erlaubte und verbotene Lieder und begleitete ihn zum Hotel Goldene Gans am Wenzelsplatz. Am nächsten Tag sprach er im Pantheon des Nationalmuseums. Er sei gekommen,\n\n[[quote:2]]\n\nDanach trugen ihn die Leute auf den Schultern zurück ins Hotel. Wien stellte die Zeitung Národní listy ein und schickte die ausländischen Gäste nach Hause.\n\nEine Woche später trafen sich die slowakischen Politiker heimlich. Einige zögerten noch. Der Priester Andrej Hlinka nicht:\n\n[[quote:3]]\n\nEnde Mai kam Masaryk nach Pittsburgh, in die Stahlstadt, in der viele Slowaken arbeiteten. Dort unterschrieben die tschechischen und slowakischen Auswanderer ein Abkommen, dessen Text er selbst verfasst hatte: ein gemeinsamer Staat, in dem die Slowakei ein eigenes Parlament und eigene Gerichte haben sollte. Waren sie zwei Völker oder zwei Zweige eines einzigen? Masaryk selbst sprach gern von der „tschechoslowakischen Nation“. In einem waren sie sich einig: [[b]]ein Staat für beide.[[/b]]\n\nAm 3. September 1918 erkannten die Vereinigten Staaten den Nationalrat von Masaryk, Beneš und Štefánik als Regierung an. [[b]]Er hatte eine Armee und er hatte Verbündete. Nur ein Land hatte er noch nicht.[[/b]]\n\nDas ließ sich in Washington nicht erledigen. Masaryk hatte den Auswanderern immer gesagt: Das letzte Wort hat Prag."
+    }
+  },
+  {
+    "slug": "independent-for-a-day-1918",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "In Prague the revolution is called off by telephone, by bicycle and on foot. One small town does not get the message.",
+      "cz": "V Praze revoluci odvolávají telefonem, na kole i pěšky. Do jednoho městečka zpráva nedojde.",
+      "zh": "布拉格用电话、自行车和两条腿通知各地：革命取消。只有一座小城没接到消息。",
+      "de": "In Prag wird die Revolution per Telefon, per Fahrrad und zu Fuß abgesagt. In einer kleinen Stadt kommt die Nachricht nicht an."
+    },
+    "imageCaptions": [
+      {
+        "en": "The morning of 14 October 1918. On the left, soldiers have closed off Old Town Square in Prague, and nobody comes. On the right, Písek is already celebrating the republic, and the Emperor's portrait is being carried away.",
+        "cz": "Ráno 14. října 1918. Vlevo vojáci uzavřeli Staroměstské náměstí v Praze a nikdo nepřichází. Vpravo už Písek slaví republiku a někdo odnáší císařův obraz.",
+        "zh": "1918年10月14日早上。左边，士兵封锁了布拉格老城广场，一个人也没有来。右边，皮塞克已经在庆祝共和国，有人正把皇帝的画像夹在胳膊下搬走。",
+        "de": "Der Morgen des 14. Oktober 1918. Links haben Soldaten den Altstädter Ring in Prag abgesperrt, und niemand kommt. Rechts feiert Písek schon die Republik, und jemand trägt das Bild des Kaisers weg."
+      }
+    ],
+    "images": [
+      "/history/independent-for-a-day-1918.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“We have already thrown off the shackles of serfs. … We stand here today … as citizens of a free Czechoslovak Republic.”",
+          "cz": "„Shodili jsme již okovy poddaných rabů. … stojíme tu dnes … jako občané svobodné republiky Československé.“",
+          "zh": "“我们已经甩掉了奴隶的镣铐……今天，我们站在这里……是自由的捷克斯洛伐克共和国的公民。”",
+          "de": "„Wir haben die Fesseln der Leibeigenen bereits abgeworfen. … Wir stehen heute hier … als Bürger der freien Tschechoslowakischen Republik.“"
+        },
+        "attribution": {
+          "en": "Strike leaflet, 14 October 1918",
+          "cz": "Stávkový leták, 14. října 1918",
+          "zh": "罢工传单，1918年10月14日",
+          "de": "Streikflugblatt, 14. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“I am not afraid. I will let them shoot me tomorrow, but I have to know why I am doing it and what purpose it has.”",
+          "cz": "„Já se nebojím. Já se dám zítra zastřelit, ale musím vědět, proč to dělám a jaký to má účel.“",
+          "zh": "“我不怕。明天让他们枪毙我都行，可我得知道，我为什么这么做，有什么用。”",
+          "de": "„Ich habe keine Angst. Ich lasse mich morgen erschießen, aber ich muss wissen, warum ich das tue und welchen Zweck es hat.“"
+        },
+        "attribution": {
+          "en": "Alois Rašín to František Soukup, 13 October 1918",
+          "cz": "Alois Rašín Františku Soukupovi, 13. října 1918",
+          "zh": "阿洛伊斯·拉辛对索库普说，1918年10月13日",
+          "de": "Alois Rašín zu František Soukup, 13. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“At this very moment they are proclaiming the Czechoslovak Republic on Old Town Square in Prague, and I hereby proclaim, in due form, the Czechoslovak Republic in Písek!”",
+          "cz": "„Právě v tomto okamžiku v Praze na Staroměstském náměstí vyhlašují Československou republiku a já ve vší formě vyhlašuji Československou republiku v Písku!“",
+          "zh": "“就在这一刻，布拉格老城广场上正在宣布成立捷克斯洛伐克共和国！我也在此郑重宣布，捷克斯洛伐克共和国在皮塞克成立！”",
+          "de": "„Genau in diesem Augenblick wird in Prag auf dem Altstädter Ring die Tschechoslowakische Republik ausgerufen, und ich rufe hiermit in aller Form die Tschechoslowakische Republik in Písek aus!“"
+        },
+        "attribution": {
+          "en": "František Hanzlíček, Písek, 14 October 1918",
+          "cz": "František Hanzlíček, Písek, 14. října 1918",
+          "zh": "弗朗蒂谢克·汉兹利切克，皮塞克，1918年10月14日",
+          "de": "František Hanzlíček, Písek, 14. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“Písek old and Písek dear, what a happy hour is here! First you had electric light, now the first republic, right?”",
+          "cz": "„Písku starý, Písku milý, v blažené dnes tomu chvíli, z měst měls první elektriku, teď zas první republiku.“",
+          "zh": "“老皮塞克，亲爱的皮塞克，今天这一刻多快活！论电灯，你是头一座；论共和国，你又是头一个。”",
+          "de": "„Písek alt und Písek mein, selig soll die Stunde sein: Hattest erst das Licht als Erste, nun die Republik als Erste.“"
+        },
+        "attribution": {
+          "en": "Rhyme from Písek, October 1918",
+          "cz": "Písecká básnička, říjen 1918",
+          "zh": "皮塞克的打油诗，1918年10月",
+          "de": "Vers aus Písek, Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“Austria, in accordance with the will of its peoples, is to become a federal state.”",
+          "cz": "„Rakousko se má podle vůle svých národů stát státem spolkovým.“",
+          "zh": "“遵照各民族的意愿，奥地利将成为一个联邦国家。”",
+          "de": "„Österreich soll dem Willen seiner Völker gemäß zu einem Bundesstaate werden.“"
+        },
+        "attribution": {
+          "en": "Emperor Karl, manifesto, 16 October 1918",
+          "cz": "Císař Karel, manifest, 16. října 1918",
+          "zh": "皇帝卡尔的宣言，1918年10月16日",
+          "de": "Kaiser Karl, Manifest, 16. Oktober 1918"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Písek 1918",
+          "description": {
+            "en": "How Písek proclaimed the republic two weeks early (Kousky historie, YouTube, in Czech)",
+            "cz": "Jak Písek vyhlásil republiku o čtrnáct dní dřív (Kousky historie, YouTube)",
+            "zh": "皮塞克怎样提前两周宣布了共和国（Kousky historie，YouTube，捷克语）",
+            "de": "Wie Písek die Republik zwei Wochen zu früh ausrief (Kousky historie, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=egBsQh7K3Ew"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pisek",
+        "relation": {
+          "en": "It proclaimed the republic two weeks early, from the balcony of the town hall.",
+          "cz": "Vyhlásil republiku o dva týdny dřív, z balkonu radnice.",
+          "zh": "早了两个星期，就在市政厅的阳台上宣布了共和国成立。",
+          "de": "Die Stadt rief die Republik zwei Wochen zu früh aus, vom Balkon des Rathauses."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "Hungarian soldiers stood in front of it on the day of the strike.",
+          "cz": "V den stávky před ním stáli uherští vojáci.",
+          "zh": "罢工那天，匈牙利士兵就守在它门前。",
+          "de": "Am Tag des Streiks standen ungarische Soldaten davor."
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "On the morning of the strike soldiers closed it off, under the windows of the Kafka family.",
+          "cz": "Ráno v den stávky ho uzavřeli vojáci, přímo pod okny Kafkových.",
+          "zh": "罢工那天早上，士兵封锁了这座广场，就在卡夫卡家的窗下。",
+          "de": "Am Morgen des Streiks riegelten ihn Soldaten ab, unter den Fenstern der Familie Kafka."
+        }
+      }
+    ],
+    "startYear": 1918.79,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/General_strike_of_14_October_1918",
+    "title": {
+      "en": "Independent for a Day",
+      "cz": "Samostatní na jeden den",
+      "zh": "独立了一天",
+      "de": "Einen Tag lang unabhängig"
+    },
+    "year": {
+      "en": "14 October 1918",
+      "cz": "14. října 1918",
+      "zh": "1918年10月14日",
+      "de": "14. Oktober 1918"
+    },
+    "summary": {
+      "en": "On 14 October 1918 most of the factories in Bohemia stopped work. The strikers wanted one thing: [[link:even-the-bells-1918]]no more food was to leave the country[[/link]]. In Prague alone thirty-five thousand people joined in.\n\nBut the strike also had a secret aim. It was organised by the two workers' parties, and they had a leaflet printed that was to be read out on squares all over Bohemia. It began with grain and coal. Further down it said:\n\n[[quote:0]]\n\nA republic, that is, a country without an emperor. And a new country at that, of [[link:two-nations-one-state-1918]]the Czechs together with the Slovaks[[/link]].\n\nWhy now, of all times? At the beginning of October both Germany and Austria-Hungary had asked the American President for an armistice. The war was lost, the Empire was tottering, and nobody wanted to be the last to say the word “independence” aloud. Among the names under the leaflet was Bohumír Šmeral, [[link:one-button-1915]]who three years before had wanted to keep the Empire and make it better[[/link]]. [[b]]Now even he had given it up.[[/b]]\n\nThe leaflet reached the army almost as fast as the workers. On Sunday, the day before the strike, an officer in civilian clothes called on the lawyer Alois Rašín. Rašín knew what treason cost: he had been sentenced to death together with Kramář and pardoned with him. Now he sat in the National Committee, in which all the Czech parties had joined forces. The Committee wanted independence too, but it was waiting for Vienna to give in first, so that no blood would be shed. The officer told him that the generals knew everything. Tomorrow there would be machine guns at twenty-nine places in Prague, and soldiers were on their way from other towns.\n\nRašín sent for František Soukup of the Social Democrats, and is said to have told him:\n\n[[quote:1]]\n\nSoukup had approved a leaflet about food. According to Rašín he had no idea that a republic had been added to it. [[b]]Once again nobody had told Soukup.[[/b]]\n\nHe tried to stop it, but the leaflets were already on their way. So Rašín's people set off their alarm. They telephoned, they sent out cyclists and runners, and everyone who got the message passed it on: strike, yes, republic, no.\n\nOn Monday morning sixty-one machine guns stood in the streets of Prague. Hungarian soldiers were posted in front of the National Museum on Wenceslas Square. In a flat on Old Town Square a family was woken by the clank of weapons and by shouted orders. Their name was Kafka. Soldiers were closing off the square below. That same day [[link:the-metamorphosis-1912]]their son Franz[[/link]] fell ill with the Spanish flu, and his fever would soon rise above forty degrees. In the centre of Prague nobody proclaimed anything, and nobody fired. [[b]]Vienna could still send soldiers. It could no longer send bread.[[/b]]\n\nThe message did not get everywhere. In Písek, a small town in the south of Bohemia, thousands of people had gathered on the square. The editor František Hanzlíček stepped onto the balcony of the town hall and called out:\n\n[[quote:2]]\n\nNot a word of it was true, but he did not know that. The people sang. The mayor had flags hung out. The crowd went to the district office, carried off the Emperor's portrait and the imperial flags, and planted three linden trees in the park. The news ran on to the neighbouring towns. Towards evening, it is said, the express from Prague pulled in, and the passengers wondered what everyone was celebrating.\n\nThe next morning Hungarian soldiers arrived. Hanzlíček went to prison, and the mayor was fined for the flags. Písek had been one of the first towns in Bohemia with electric street lights, and soon a rhyme was going round:\n\n[[quote:3]]\n\n[[b]]Písek had been independent for one day.[[/b]]\n\nOn 16 October the Emperor Karl tried to save what could still be saved. In a manifesto he turned to his “faithful Austrian peoples”:\n\n[[quote:4]]\n\nEvery nation was to set up a national committee of its own. [[link:a-dual-monarchy-minus-the-czechs-1867]]Fifty years earlier[[/link]] that was what the Czechs had been asking for. Now they already had a committee, and it was only waiting for the right day.",
+      "cz": "14. října 1918 zastavila práci většina továren v Čechách. Stávkující chtěli jediné: [[link:even-the-bells-1918]]ze země už nesmí odejít žádné jídlo[[/link]]. Jen v Praze se přidalo pětatřicet tisíc lidí.\n\nStávka ale měla ještě jeden cíl, tajný. Pořádaly ji dvě dělnické strany a daly vytisknout leták, který se měl číst na náměstích po celých Čechách. Začínal obilím a uhlím. O kus dál v něm stálo:\n\n[[quote:0]]\n\nRepublika, to znamená země bez císaře. A k tomu země nová, [[link:two-nations-one-state-1918]]Čechů společně se Slováky[[/link]].\n\nProč zrovna teď? Začátkem října požádalo Německo i Rakousko-Uhersko amerického prezidenta o příměří. Válka byla prohraná, říše se kymácela a nikdo nechtěl být poslední, kdo řekne slovo „samostatnost“ nahlas. Mezi jmény pod letákem byl i Bohumír Šmeral, [[link:one-button-1915]]který chtěl ještě před třemi lety říši zachovat a vylepšit[[/link]]. [[b]]Teď ji odepsal i on.[[/b]]\n\nK armádě se leták dostal skoro stejně rychle jako k dělníkům. V neděli, den před stávkou, přišel za advokátem Aloisem Rašínem důstojník v civilu. Rašín věděl, co stojí velezrada: odsoudili ho k smrti spolu s Kramářem a spolu s ním dostal milost. Teď seděl v Národním výboru, ve kterém se spojily všechny české strany. I výbor chtěl samostatnost, čekal ale, až se Vídeň vzdá první, aby netekla krev. Důstojník mu řekl, že generálové vědí všechno. Zítra budou v Praze na devětadvaceti místech strojní pušky a z jiných měst už jedou vojáci.\n\nRašín si zavolal sociálního demokrata Františka Soukupa a prý mu řekl:\n\n[[quote:1]]\n\nSoukup schválil leták o jídle. Že do něj někdo připsal republiku, o tom podle Rašína neměl tušení. [[b]]Soukupovi zase nikdo nic neřekl.[[/b]]\n\nPokusil se to zastavit, ale letáky už byly na cestě. Rašínovi lidé tedy spustili svůj „alarm“. Telefonovali, rozeslali cyklisty a běžce a každý, ke komu zpráva došla, ji předal dál: stávka ano, republika ne.\n\nV pondělí ráno stálo v pražských ulicích jednašedesát strojních pušek. Před Národním muzeem na Václavském náměstí hlídkovali uherští vojáci. V bytě na Staroměstském náměstí probudil jednu rodinu řinkot zbraní a křik povelů. Jmenovali se Kafkovi. Dole vojáci uzavírali náměstí. Téhož dne onemocněl [[link:the-metamorphosis-1912]]jejich syn Franz[[/link]] španělskou chřipkou a horečka mu brzy vystoupila přes čtyřicet. V centru Prahy nikdo nic nevyhlásil a nikdo nevystřelil. [[b]]Vojáky Vídeň ještě poslat mohla. Chleba už ne.[[/b]]\n\nVšude ale zpráva nedošla. V jihočeském Písku se na náměstí sešly tisíce lidí. Redaktor František Hanzlíček vystoupil na balkon radnice a zvolal:\n\n[[quote:2]]\n\nNebylo na tom ani slovo pravdy, jenže to on nevěděl. Lidé zpívali. Starosta dal vyvěsit prapory. Dav zašel na okresní hejtmanství, odnesl císařův portrét a rakouské vlajky a v městském sadu zasadil tři lípy. Zpráva běžela dál do okolních měst. Navečer prý přijel rychlík z Prahy a cestující se divili, co se tu slaví.\n\nDruhý den ráno přijeli uherští vojáci. Hanzlíček šel do vězení a starosta dostal za prapory pokutu. Písek měl jako jedno z prvních českých měst elektrické osvětlení ulic a brzy tu kolovala básnička:\n\n[[quote:3]]\n\n[[b]]Písek byl samostatný jeden den.[[/b]]\n\n16. října se císař Karel pokusil zachránit, co se ještě dalo. V manifestu se obrátil na své „věrné národy rakouské“:\n\n[[quote:4]]\n\nKaždý národ si měl zřídit svůj národní výbor. [[link:a-dual-monarchy-minus-the-czechs-1867]]Před padesáti lety[[/link]] by Češi právě o tohle stáli. Teď už výbor měli a ten jen čekal na správný den.",
+      "zh": "1918年10月14日，波希米亚的大部分工厂停了工。罢工的人只要求一件事：[[link:even-the-bells-1918]]粮食不能再往外运[[/link]]。光是布拉格，就有三万五千人参加。\n\n可是，这场罢工还有一个秘密的目的。组织罢工的是两个工人政党，他们印了一份传单，准备拿到波希米亚各地的广场上去念。传单开头讲的是粮食和煤，往下却写着：\n\n[[quote:0]]\n\n共和国，就是没有皇帝的国家。而且是一个新国家，由[[link:two-nations-one-state-1918]]捷克人和斯洛伐克人一起[[/link]]组成。\n\n为什么偏偏是现在？10月初，德国和奥匈帝国都向美国总统请求停战。仗打输了，帝国摇摇欲坠，谁也不想最后一个说出“独立”两个字。在传单上署名的，还有什麦拉尔，[[link:one-button-1915]]三年前他还想保住帝国，把它改好[[/link]]。[[b]]现在，连他也放弃了。[[/b]]\n\n传单传到军队手里，几乎跟传到工人手里一样快。罢工前一天是星期天，一个军官换上便衣，找到了律师拉辛。拉辛知道叛国要付什么代价：他跟克拉马日一起被判过死刑，又一起获赦。如今，他是民族委员会的成员，捷克人的各个党派都联合在这个委员会里。委员会也想独立，但要等维也纳先认输，免得流血。军官告诉他，将军们什么都知道了，明天布拉格有二十九个地方会架起机枪，外地的士兵正在赶来。\n\n拉辛把社会民主党的索库普找来，据说对他讲了这样一番话：\n\n[[quote:1]]\n\n索库普同意的，是一份讲粮食的传单。据拉辛说，他根本不知道里面又加上了共和国。[[b]]又一次，没有人告诉索库普。[[/b]]\n\n索库普想去拦，可是传单已经送出去了。拉辛的人只好拉响他们自己的“警报”：打电话，派人骑车，派人跑步，每个接到消息的人再往下传：罢工照旧，共和国取消。\n\n星期一早上，布拉格街头架着六十一挺机枪。瓦茨拉夫广场上，国家博物馆门前站着匈牙利士兵。老城广场边的一套公寓里，一家人被枪械的碰撞声和口令声吵醒了。这家人姓卡夫卡。楼下，士兵正在封锁广场。同一天，[[link:the-metamorphosis-1912]]他们的儿子弗朗茨[[/link]]染上了西班牙流感，没多久就烧到四十多度。在布拉格市中心，没有人宣布什么，也没有人开枪。[[b]]维也纳还派得出士兵，却已经拿不出面包了。[[/b]]\n\n可是，消息没有传到每个地方。在波希米亚南部的小城皮塞克，几千人聚在广场上。编辑汉兹利切克走上市政厅的阳台，高声喊道：\n\n[[quote:2]]\n\n这话没有一个字是真的，但他自己不知道。人们唱起歌来，市长让人挂出旗子。大家又涌进县政府，搬走皇帝的画像和帝国的旗子，还在公园里种下三棵椴树。消息一路传到了附近的城镇。据说到了傍晚，布拉格来的快车进站，下车的旅客都很纳闷：你们在庆祝什么？\n\n第二天一早，匈牙利士兵开进了城。汉兹利切克进了监狱，市长因为挂旗子被罚了款。皮塞克是波希米亚最早用电灯照亮街道的城市之一，城里很快传开了一首打油诗：\n\n[[quote:3]]\n\n[[b]]皮塞克独立了一天。[[/b]]\n\n10月16日，皇帝卡尔想挽救还能挽救的东西。他发表宣言，对“我忠诚的奥地利各民族”说：\n\n[[quote:4]]\n\n他让每个民族都成立自己的民族委员会。[[link:a-dual-monarchy-minus-the-czechs-1867]]五十年前[[/link]]，捷克人求的就是这个。现在，委员会他们早就有了，就等一个合适的日子。",
+      "de": "Am 14. Oktober 1918 legten die meisten Fabriken in Böhmen die Arbeit nieder. Die Streikenden wollten nur eines: [[link:even-the-bells-1918]]Es sollte kein Essen mehr aus dem Land gehen[[/link]]. Allein in Prag machten fünfunddreißigtausend Menschen mit.\n\nDoch der Streik hatte noch ein geheimes Ziel. Organisiert wurde er von den beiden Arbeiterparteien, und die ließen ein Flugblatt drucken, das auf den Plätzen in ganz Böhmen verlesen werden sollte. Es begann mit Getreide und Kohle. Weiter unten stand:\n\n[[quote:0]]\n\nEine Republik, das heißt ein Land ohne Kaiser. Und noch dazu ein neues Land, das [[link:two-nations-one-state-1918]]der Tschechen gemeinsam mit den Slowaken[[/link]].\n\nWarum gerade jetzt? Anfang Oktober hatten Deutschland und Österreich-Ungarn den amerikanischen Präsidenten um Waffenstillstand gebeten. Der Krieg war verloren, das Reich wankte, und niemand wollte der Letzte sein, der das Wort „Unabhängigkeit“ laut aussprach. Unter den Namen auf dem Flugblatt war auch Bohumír Šmeral, [[link:one-button-1915]]der das Reich drei Jahre zuvor noch erhalten und verbessern wollte[[/link]]. [[b]]Jetzt hatte auch er es aufgegeben.[[/b]]\n\nDie Armee bekam das Flugblatt fast so schnell wie die Arbeiter. Am Sonntag, dem Tag vor dem Streik, kam ein Offizier in Zivil zum Rechtsanwalt Alois Rašín. Rašín wusste, was Hochverrat kostet: Er war mit Kramář zum Tode verurteilt und mit ihm begnadigt worden. Jetzt saß er im Nationalausschuss, in dem sich alle tschechischen Parteien zusammengeschlossen hatten. Auch der Ausschuss wollte die Unabhängigkeit, wartete aber darauf, dass Wien zuerst aufgab, damit kein Blut floss. Der Offizier sagte ihm, die Generäle wüssten alles. Morgen stünden an neunundzwanzig Stellen in Prag Maschinengewehre, und aus anderen Städten seien Soldaten unterwegs.\n\nRašín ließ den Sozialdemokraten František Soukup holen und soll ihm gesagt haben:\n\n[[quote:1]]\n\nSoukup hatte ein Flugblatt über Lebensmittel gebilligt. Dass jemand eine Republik hineingeschrieben hatte, ahnte er laut Rašín nicht. [[b]]Wieder einmal hatte es Soukup niemand gesagt.[[/b]]\n\nEr versuchte, die Sache aufzuhalten, doch die Flugblätter waren schon unterwegs. Also lösten Rašíns Leute ihren „Alarm“ aus. Sie telefonierten, schickten Radfahrer und Läufer los, und jeder, den die Nachricht erreichte, gab sie weiter: Streik ja, Republik nein.\n\nAm Montagmorgen standen in den Prager Straßen einundsechzig Maschinengewehre. Vor dem Nationalmuseum am Wenzelsplatz waren ungarische Soldaten postiert. In einer Wohnung am Altstädter Ring wurde eine Familie vom Klirren der Waffen und von gebrüllten Befehlen geweckt. Sie hieß Kafka. Unten riegelten Soldaten den Platz ab. Am selben Tag erkrankte [[link:the-metamorphosis-1912]]ihr Sohn Franz[[/link]] an der Spanischen Grippe, und bald stieg sein Fieber auf über vierzig Grad. Im Zentrum von Prag rief niemand etwas aus, und niemand schoss. [[b]]Soldaten konnte Wien noch schicken. Brot nicht mehr.[[/b]]\n\nDoch die Nachricht kam nicht überall an. In Písek, einer kleinen Stadt in Südböhmen, hatten sich Tausende auf dem Platz versammelt. Der Redakteur František Hanzlíček trat auf den Balkon des Rathauses und rief:\n\n[[quote:2]]\n\nKein Wort davon stimmte, aber das wusste er nicht. Die Leute sangen. Der Bürgermeister ließ Fahnen aushängen. Die Menge zog zur Bezirkshauptmannschaft, trug das Kaiserbild und die Reichsfahnen fort und pflanzte im Stadtpark drei Linden. Die Nachricht lief weiter in die Nachbarstädte. Gegen Abend, so heißt es, fuhr der Schnellzug aus Prag ein, und die Reisenden wunderten sich, was hier gefeiert wurde.\n\nAm nächsten Morgen kamen ungarische Soldaten. Hanzlíček musste ins Gefängnis, und der Bürgermeister bekam für die Fahnen eine Geldstrafe. Písek hatte als eine der ersten Städte Böhmens elektrische Straßenlampen gehabt, und bald machte ein Vers die Runde:\n\n[[quote:3]]\n\n[[b]]Písek war einen Tag lang unabhängig gewesen.[[/b]]\n\nAm 16. Oktober versuchte Kaiser Karl zu retten, was noch zu retten war. In einem Manifest wandte er sich an seine „getreuen österreichischen Völker“:\n\n[[quote:4]]\n\nJedes Volk sollte sich einen Nationalausschuss geben. [[link:a-dual-monarchy-minus-the-czechs-1867]]Fünfzig Jahre zuvor[[/link]] war es genau das, was die Tschechen wollten. Jetzt hatten sie schon einen Ausschuss, und der wartete nur auf den richtigen Tag."
+    }
+  },
+  {
+    "slug": "closed-for-the-revolution-1918",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "An empire comes to an end between breakfast and supper. A greengrocer leads the way, a wedding band plays, and the vice-governor has not read the paper.",
+      "cz": "Říše skončí mezi snídaní a večeří. V čele jde zelinář, hraje kapela ze svatby a zástupce místodržitele nečetl noviny.",
+      "zh": "一个帝国，从早饭到晚饭之间就没了。菜贩走在最前面，婚礼上的乐队在伴奏，副总督还没看报纸。",
+      "de": "Ein Reich endet zwischen Frühstück und Abendessen. Ein Gemüsehändler geht voran, eine Hochzeitskapelle spielt, und der Vizestatthalter hat keine Zeitung gelesen."
+    },
+    "imageCaptions": [
+      {
+        "en": "Wenceslas Square, 28 October 1918. The old eagle comes down, the red and white goes up, and the band plays. The note on the shop door says: closed on account of the revolution.",
+        "cz": "Václavské náměstí, 28. října 1918. Starý orel jde dolů, červenobílá nahoru a kapela hraje. Na dveřích krámu visí sáček: zavřeno za příčinou převratu.",
+        "zh": "1918年10月28日，瓦茨拉夫广场。旧的双头鹰摘下来，新的红白旗挂上去，乐队一路吹吹打打。小店门上的纸袋写着：改朝换代，暂停营业。",
+        "de": "Wenzelsplatz, 28. Oktober 1918. Der alte Adler kommt herunter, Rot und Weiß geht hinauf, und die Kapelle spielt. Auf der Tüte an der Ladentür steht: Wegen Umsturz geschlossen."
+      }
+    ],
+    "images": [
+      "/history/closed-for-the-revolution-1918.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "“Is it going to happen?” “It is.”",
+          "cz": "„Bude to?“ „Bude.“",
+          "zh": "“会成吗？”“会成。”",
+          "de": "„Wird es was?“ „Es wird.“"
+        },
+        "attribution": {
+          "en": "Alois Rašín, recollections, 1919",
+          "cz": "Alois Rašín, vzpomínky, 1919",
+          "zh": "阿洛伊斯·拉辛的回忆，1919年",
+          "de": "Alois Rašín, Erinnerungen, 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“So we are independent!”",
+          "cz": "„Tak jsme samostatní!“",
+          "zh": "“这么说，我们独立了！”",
+          "de": "„Also sind wir selbständig!“"
+        },
+        "attribution": {
+          "en": "František Kopecký, greengrocer, 28 October 1918",
+          "cz": "František Kopecký, zelinář, 28. října 1918",
+          "zh": "菜贩弗朗蒂谢克·科佩茨基，1918年10月28日",
+          "de": "František Kopecký, Gemüsehändler, 28. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“Don't do anything stupid! Take that flag down! This is not the end of the war!”",
+          "cz": "„Nedělejte hlouposti! Dejte ten prapor dolů! To není konec války!“",
+          "zh": "“别干傻事！把那面旗子拿下来！仗还没打完呢！”",
+          "de": "„Machen Sie keine Dummheiten! Nehmen Sie die Fahne herunter! Das ist nicht das Ende des Krieges!“"
+        },
+        "attribution": {
+          "en": "Alois Rašín on the telephone, 28 October 1918",
+          "cz": "Alois Rašín do telefonu, 28. října 1918",
+          "zh": "阿洛伊斯·拉辛在电话里，1918年10月28日",
+          "de": "Alois Rašín am Telefon, 28. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“We are free. Here, on the steps of the monument to the Czech prince Saint Wenceslas, we swear that we want to be worthy of this freedom, and to defend it even with our lives.”",
+          "cz": "„Jsme svobodní. Zde u stupňů pomníku českého knížete svatého Václava přísaháme, že chceme této svobody se státi hodnými, že ji chceme hájiti i svými životy.“",
+          "zh": "“我们自由了。在捷克大公圣瓦茨拉夫纪念碑的台阶前，我们宣誓：要配得上这份自由，哪怕用生命也要保卫它。”",
+          "de": "„Wir sind frei. Hier, an den Stufen des Denkmals des böhmischen Fürsten, des heiligen Wenzel, schwören wir, dass wir dieser Freiheit würdig werden und sie auch mit unserem Leben verteidigen wollen.“"
+        },
+        "attribution": {
+          "en": "Isidor Zahradník, Wenceslas Square, 28 October 1918",
+          "cz": "Isidor Zahradník, Václavské náměstí, 28. října 1918",
+          "zh": "伊西多尔·扎赫拉德尼克，瓦茨拉夫广场，1918年10月28日",
+          "de": "Isidor Zahradník, Wenzelsplatz, 28. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“Closed on account of the revolution.”",
+          "cz": "„Zavřeno za příčinou převratu.“",
+          "zh": "“改朝换代，暂停营业。”",
+          "de": "„Wegen Umsturz geschlossen.“"
+        },
+        "attribution": {
+          "en": "A shop in Prague, remembered by Jan Werich",
+          "cz": "Pražský obchod ve vzpomínce Jana Wericha",
+          "zh": "布拉格一家店铺的告示，扬·韦里赫回忆",
+          "de": "Ein Prager Laden, aus den Erinnerungen von Jan Werich"
+        }
+      },
+      {
+        "text": {
+          "en": "“The independent Czechoslovak state has come into being.”",
+          "cz": "„Samostatný stát československý vstoupil v život.“",
+          "zh": "“独立的捷克斯洛伐克国家已经诞生。”",
+          "de": "„Der selbständige tschechoslowakische Staat ist ins Leben getreten.“"
+        },
+        "attribution": {
+          "en": "The first Czechoslovak law, 28 October 1918",
+          "cz": "První československý zákon, 28. října 1918",
+          "zh": "捷克斯洛伐克第一部法律，1918年10月28日",
+          "de": "Das erste tschechoslowakische Gesetz, 28. Oktober 1918"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1918",
+          "description": {
+            "en": "Archive film of independence in 1918 (Huntley Film Archives, YouTube)",
+            "cz": "Archivní film o samostatnosti z roku 1918 (Huntley Film Archives, YouTube)",
+            "zh": "1918年独立时的老影像（Huntley Film Archives，YouTube）",
+            "de": "Archivfilm zur Unabhängigkeit 1918 (Huntley Film Archives, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=OogLgyNMJuY"
+        },
+        {
+          "label": "Czechs and Slovaks",
+          "description": {
+            "en": "Why the Czechs and Slovaks left Austria-Hungary together (History Matters, YouTube)",
+            "cz": "Proč Češi a Slováci odešli z Rakouska-Uherska společně (History Matters, YouTube, anglicky)",
+            "zh": "捷克人和斯洛伐克人为什么一起离开奥匈帝国（History Matters，YouTube，英语）",
+            "de": "Warum Tschechen und Slowaken Österreich-Ungarn gemeinsam verließen (History Matters, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=NyJU1WWM1Ww"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "pomnik-sv-vaclava",
+        "relation": {
+          "en": "Here, at about eleven in the morning, a priest told the crowd that they were free.",
+          "cz": "Tady kolem jedenácté dopoledne oznámil kněz davu, že jsou svobodní.",
+          "zh": "上午十一点左右，一位神父在这里告诉人群：我们自由了。",
+          "de": "Hier sagte ein Priester der Menge gegen elf Uhr vormittags, dass sie frei seien."
+        }
+      },
+      {
+        "slug": "kino-lucerna",
+        "relation": {
+          "en": "The Grain Institute sat here, the first office the new state took over.",
+          "cz": "Sídlil tu Obilní ústav, první úřad, který nový stát převzal.",
+          "zh": "粮食局当年就设在这里，是新国家接管的第一个机关。",
+          "de": "Hier saß die Getreideanstalt, das erste Amt, das der neue Staat übernahm."
+        }
+      },
+      {
+        "slug": "hotel-ambassador-zlata-husa",
+        "relation": {
+          "en": "The crowd hung ribbons in the national colours on this hotel.",
+          "cz": "Tenhle hotel lidé ozdobili stuhami v národních barvách.",
+          "zh": "人群给这家酒店挂上了民族色彩的绸带。",
+          "de": "Dieses Hotel schmückte die Menge mit Bändern in den Nationalfarben."
+        }
+      },
+      {
+        "slug": "pamatnik-jana-husa",
+        "relation": {
+          "en": "The greengrocer led the parade here and back again.",
+          "cz": "Sem a zase zpátky vedl zelinář průvod.",
+          "zh": "菜贩领着游行队伍走到这里，又走了回去。",
+          "de": "Hierher und wieder zurück führte der Gemüsehändler den Umzug."
+        }
+      },
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "In the Diet hall here the new state found potatoes, flour and a bag of barley.",
+          "cz": "V místním sněmovním sále našel nový stát brambory, mouku a pytlík krup.",
+          "zh": "在这里的议会大厅，新国家找到了土豆、面粉和一小包大麦米。",
+          "de": "Im Landtagssaal fand der neue Staat hier Kartoffeln, Mehl und ein Säckchen Graupen."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "From here Soukup telephoned the general and had the Hungarian battalions called off.",
+          "cz": "Odtud Soukup telefonoval generálovi, aby odvolal uherské prapory.",
+          "zh": "索库普就是在这里打电话给将军，让匈牙利部队撤走的。",
+          "de": "Von hier aus rief Soukup den General an, damit er die ungarischen Bataillone abzog."
+        }
+      },
+      {
+        "slug": "municipal-house",
+        "relation": {
+          "en": "In the evening the first law of Czechoslovakia was passed here.",
+          "cz": "Večer tu byl přijat první československý zákon.",
+          "zh": "当天晚上，捷克斯洛伐克的第一部法律在这里通过。",
+          "de": "Am Abend wurde hier das erste tschechoslowakische Gesetz angenommen."
+        }
+      },
+      {
+        "slug": "pisek",
+        "relation": {
+          "en": "Here the same news was announced twice, and only the second time was it true.",
+          "cz": "Tady tutéž novinu oznámili dvakrát a pravda to byla až napodruhé.",
+          "zh": "同样的消息，在这里宣布了两遍，第二遍才是真的。",
+          "de": "Hier wurde dieselbe Neuigkeit zweimal verkündet, und erst beim zweiten Mal stimmte sie."
+        }
+      }
+    ],
+    "startYear": 1918.82,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Origins_of_Czechoslovakia",
+    "title": {
+      "en": "Closed on Account of the Revolution",
+      "cz": "Zavřeno za příčinou převratu",
+      "zh": "改朝换代，暂停营业",
+      "de": "Wegen Umsturz geschlossen"
+    },
+    "year": {
+      "en": "28 October 1918",
+      "cz": "28. října 1918",
+      "zh": "1918年10月28日",
+      "de": "28. Oktober 1918"
+    },
+    "summary": {
+      "en": "Two weeks after [[link:independent-for-a-day-1918]]the false alarm in Písek[[/link]] the Empire really was about to give in, and the National Committee was only waiting for that. But the great men were all away. Masaryk was in America. Karel Kramář, the chairman, was in Geneva to meet Beneš. In Prague four men were left to mind the shop: the farmer Antonín Švehla, the journalist Jiří Stříbrný, and Rašín and Soukup.\n\nOn the night of 27 October Rašín did not go to bed. Vienna might give in at any hour. He sat up with his wife, went through his plans and wrote the first law of a state that did not exist yet. In the morning he walked through the park by the National Museum. A man from the Sokol was standing guard there, and asked him in a whisper:\n\n[[quote:0]]\n\nAt nine o'clock they took over their first office. It was not the Castle and not the barracks. It was the Grain Institute in the Lucerna Palace, which decided where the flour went. Švehla had the clerks called together. By the Emperor's own manifesto, he told them, a Czechoslovak state was being formed, and they were to swear loyalty to it. That was half true at best. There was dead silence. Then the tall, thin director stepped forward and shook his hand, and the others followed. [[b]]Whoever had the bread could talk to the soldiers.[[/b]]\n\nA quarter of an hour later the telephone rang in a newspaper office. Vienna had accepted the American president's terms for peace talks, and these included the rights of the Czechoslovaks. It was not the end of the war. In Italy the fighting went on for another week. But the editors had had a big placard ready for some time, and now they hung it out: ARMISTICE! In front of the newspaper offices on Wenceslas Square people read it aloud to one another. An elderly greengrocer named František Kopecký drew his own conclusion:\n\n[[quote:1]]\n\nThe papers hung out red and white flags. Rašín was horrified. He remembered 14 October, and he rang up the other newspaper:\n\n[[quote:2]]\n\nIt was too late. People decorated the Golden Goose hotel, tore the eagles from the walls, and soldiers ripped the Emperor's initials from their caps. The greengrocer led thousands of people to the Hus Monument and back again. On the way they met a priest who was also a member of parliament, Isidor Zahradník, and made him come along. At about eleven he spoke beneath the statue of Saint Wenceslas:\n\n[[quote:3]]\n\n[[b]]So a priest proclaimed the state and a greengrocer led the parade. The four men who had been preparing it all knew nothing about it.[[/b]]\n\nWhen they heard, they put on their best manner and drove to the governor's office in the Lesser Town. The governor was in Vienna. His deputy had not read the newspapers, and said he would have to ask Vienna for instructions. Vienna's answer said nothing at all. Next door they went to see the hall of the old Bohemian Diet, where the new parliament was to meet. Potatoes were rolling about on the floor, sacks of flour sat in the deputies' seats, and on the chairman's table lay a small bag of barley.\n\nBy now people in the streets were smashing German shop signs. Before anyone could start on the Germans and the Jews, the committee ordered music. Stříbrný had brass bands sent out so that people would sing instead of fight. The first one was fetched straight from a wedding. A thirteen-year-old boy, Jan Werich, later a famous actor, was wondering why no trams were running. On the door of one shop hung a paper bag with a notice in a beautiful hand:\n\n[[quote:4]]\n\nIn the afternoon it nearly went wrong. Two battalions of Hungarian soldiers marched onto Old Town Square with fixed bayonets, and the crowd fled into the side streets. Soukup telephoned the commanding general from the Town Hall and asked him to call them back. The general wanted to speak to the major. The major could not see why he should follow a civilian to a telephone. In the end he went, and he was ordered back to barracks. [[b]]Nobody fired.[[/b]]\n\nIn the evening the National Committee met at the Municipal House and passed the law that Rašín had written in the night. The four men signed it, and so did a Slovak, Vavro Šrobár, who happened to be in Prague. It begins:\n\n[[quote:5]]\n\nThe law went on to say that all the old laws remained in force for the time being. Rašín wanted everyone to go to work on the 29th as if there had been no revolution.\n\nIn Písek they did not quite believe the news. They had been caught once before. On the morning of 29 October Hanzlíček was let out of prison, and he announced the same news a second time. [[b]]This time it was true.[[/b]]",
+      "cz": "Dva týdny po [[link:independent-for-a-day-1918]]planém poplachu v Písku[[/link]] se říše opravdu chystala vzdát a Národní výbor čekal jen na to. Velcí muži ale byli všichni pryč. Masaryk byl v Americe. Předseda Karel Kramář jel do Ženevy za Benešem. V Praze zůstali hlídat čtyři: sedlák Antonín Švehla, novinář Jiří Stříbrný, a pak Rašín a Soukup.\n\nV noci na 28. října si Rašín nešel lehnout. Vídeň se mohla vzdát každou hodinu. Seděl se ženou, procházel plány a psal první zákon státu, který ještě neexistoval. Ráno šel přes sady u Národního muzea. Stál tam na stráži jeden sokol a šeptem se ho zeptal:\n\n[[quote:0]]\n\nV devět hodin převzali první úřad. Nebyl to Hrad ani kasárna. Byl to Obilní ústav v paláci Lucerna, který rozhodoval, kam půjde mouka. Švehla si dal svolat úředníky. Na základě císařova manifestu, řekl jim, vzniká československý stát a oni mu mají složit slib věrnosti. Byla to nanejvýš polovina pravdy. Nastalo hrobové ticho. Pak přistoupil vysoký hubený ředitel, podal mu ruku a ostatní šli za ním. [[b]]Kdo měl chleba, mohl mluvit s vojáky.[[/b]]\n\nZa čtvrt hodiny zazvonil v jedné redakci telefon. Vídeň přijala podmínky amerického prezidenta pro jednání o míru a patřila k nim i práva Čechoslováků. Konec války to nebyl. V Itálii se bojovalo ještě týden. Redaktoři ale měli už nějakou dobu připravenou velkou ceduli a teď ji vyvěsili: PŘÍMĚŘÍ! Před redakcemi na Václavském náměstí si ji lidé četli nahlas. Postarší zelinář František Kopecký si z ní vyvodil své:\n\n[[quote:1]]\n\nRedakce vyvěsily červenobílé prapory. Rašín se vyděsil. Vzpomněl si na 14. říjen a zavolal do druhých novin:\n\n[[quote:2]]\n\nBylo pozdě. Lidé zdobili hotel Zlatá husa, strhávali ze zdí orly a vojáci si trhali z čepic císařovy iniciály. Zelinář vedl tisíce lidí k Husovu pomníku a zase zpátky. Cestou potkali kněze a poslance Isidora Zahradníka a vzali ho s sebou. Kolem jedenácté promluvil pod sochou svatého Václava:\n\n[[quote:3]]\n\n[[b]]Stát tedy vyhlásil kněz a průvod vedl zelinář. Čtyři muži, kteří to všechno chystali, o ničem nevěděli.[[/b]]\n\nKdyž se to dozvěděli, nasadili slavnostní tvář a jeli na místodržitelství na Malou Stranu. Místodržitel byl ve Vídni. Jeho zástupce nečetl noviny a řekl, že si musí vyžádat instrukce z Vídně. Vídeň odpověděla tak, že neřekla nic. Nedaleko si prohlédli sál starého českého sněmu, kde se měl scházet nový parlament. Po zemi se válely brambory, v poslaneckých lavicích seděly pytle mouky a na předsednickém stole ležel pytlík krup.\n\nV ulicích už lidé rozbíjeli německé vývěsní štíty. Dřív než se mohl někdo pustit do Němců a Židů, objednal výbor hudbu. Stříbrný nechal poslat do ulic kapely, aby lidé zpívali, a ne se prali. První odvolali rovnou ze svatby. Třináctiletý kluk Jan Werich, později slavný herec, se divil, proč nejezdí tramvaje. Na dveřích jednoho obchodu visel papírový pytlík a na něm krásným písmem stálo:\n\n[[quote:4]]\n\nOdpoledne to málem dopadlo zle. Na Staroměstské náměstí napochodovaly s nasazenými bajonety dva prapory uherských vojáků a lidé utíkali do postranních ulic. Soukup zavolal z radnice veliteli posádky a žádal, aby je odvolal. Generál chtěl k telefonu majora. Major nechápal, proč by měl jít s nějakým civilem k telefonu. Nakonec šel a dostal rozkaz vrátit se do kasáren. [[b]]Nikdo nevystřelil.[[/b]]\n\nVečer se Národní výbor sešel v Obecním domě a přijal zákon, který Rašín v noci napsal. Podepsali ho ti čtyři a s nimi Slovák Vavro Šrobár, který byl v Praze náhodou. Začíná takto:\n\n[[quote:5]]\n\nDál v něm stálo, že všechny dosavadní zákony zatím platí. Rašín chtěl, aby se 29. října pracovalo dál, jako by revoluce vůbec nebylo.\n\nV Písku té zprávě tak docela nevěřili. Jednou už naletěli. 29. října ráno pustili Hanzlíčka z vězení a on tutéž novinu oznámil podruhé. [[b]]Tentokrát to byla pravda.[[/b]]",
+      "zh": "[[link:independent-for-a-day-1918]]皮塞克闹出乌龙[[/link]]两个星期后，帝国真的快要认输了，民族委员会等的就是这个。可是大人物偏偏都不在。马萨里克在美国；委员会主席克拉马日去了日内瓦，跟贝奈斯碰头。留在布拉格看家的是四个人：农民什韦赫拉，记者斯特日布尔尼，还有拉辛和索库普。\n\n10月27日夜里，拉辛没有睡。维也纳随时可能认输。他和太太坐了一夜，把计划翻了一遍，还为一个尚不存在的国家写好了第一部法律。早上，他从国家博物馆旁的公园走过，一个索科尔体操协会的人正在那里放哨，悄声问他：\n\n[[quote:0]]\n\n九点，他们接管了第一个机关。不是城堡，也不是兵营，而是卢采尔纳宫里的粮食局，面粉往哪里运，由这里说了算。什韦赫拉把职员都叫来，说：按照皇帝陛下的宣言，捷克斯洛伐克国家正在成立，请各位宣誓效忠。这话顶多一半是真的。屋里一片死寂。然后，又高又瘦的局长走上前，跟他握了手，其他人也跟了上来。[[b]]谁手里有面包，谁就能跟军队谈条件。[[/b]]\n\n一刻钟后，一家报社的电话响了：维也纳接受了美国总统提出的和谈条件，其中就有捷克斯洛伐克人的权利。这还不是停战，意大利那边又打了一个星期。可是编辑们早就备好了一块大牌子，这时候就挂了出去：“停战！”瓦茨拉夫广场的报社门口，前排的人大声念给后面的人听。一个上了年纪的菜贩，名叫科佩茨基，得出了自己的结论：\n\n[[quote:1]]\n\n报社挂出了红白两色的旗子。拉辛吓坏了，他想起了10月14日，赶紧给另一家报社打电话：\n\n[[quote:2]]\n\n来不及了。人们去装点金鹅酒店，把墙上的双头鹰一只只扯下来，士兵也从军帽上撕掉皇帝的名字缩写。菜贩领着几千人走到胡斯纪念碑，又走回来。半路上碰到扎赫拉德尼克，他是神父，也是议员，大家就拉他一起走。十一点左右，他站在圣瓦茨拉夫雕像下，说：\n\n[[quote:3]]\n\n[[b]]就这样，宣布建国的是个神父，领头游行的是个菜贩。筹备了这一切的四个人，还什么都不知道。[[/b]]\n\n他们听说以后，摆出庄重的样子，坐车去了小城区的总督府。总督在维也纳，副总督没看报纸，说得先向维也纳请示。维也纳的答复，等于什么都没说。他们又到附近去看波希米亚议会的旧大厅，新国会要在这里开会。地上滚着土豆，议员的座位上坐着一袋袋面粉，主席桌上还放着一小包大麦米。\n\n这时，街上已经有人在砸德语招牌。趁着还没有人去打德国人和犹太人，委员会赶紧叫来了音乐。斯特日布尔尼派铜管乐队上街，让大家唱歌，别打架。第一支乐队是从婚礼上直接叫走的。十三岁的扬·韦里赫，后来成了有名的演员，当时正奇怪电车怎么不开了。一家店铺的门上挂着个纸袋，上面用漂亮的字写着：\n\n[[quote:4]]\n\n下午差点出事。两个营的匈牙利士兵端着刺刀，开进了老城广场，人群逃进了旁边的小巷。索库普从市政厅打电话给驻军的将军，请他把兵撤走。将军要少校来听电话。少校想不通，自己凭什么要跟一个平民去接电话。最后他还是去了，接到的命令是：回兵营。[[b]]没有人开枪。[[/b]]\n\n晚上，民族委员会在市民会馆开会，通过了拉辛夜里写的那部法律。四个人签了字，一起签字的还有斯洛伐克人什罗巴尔，他那天碰巧在布拉格。法律的开头是：\n\n[[quote:5]]\n\n后面接着写：原有的法律，暂时全部有效。拉辛希望到了29日，大家照常上班，就像根本没闹过革命一样。\n\n消息传到皮塞克，大家不太敢信，他们上过一次当了。10月29日早上，汉兹利切克从监狱里放了出来，又把同样的消息宣布了一遍。[[b]]这一次是真的。[[/b]]",
+      "de": "Zwei Wochen nach [[link:independent-for-a-day-1918]]dem falschen Alarm in Písek[[/link]] war das Reich wirklich im Begriff aufzugeben, und der Nationalausschuss wartete nur darauf. Doch die großen Männer waren alle fort. Masaryk war in Amerika. Karel Kramář, der Vorsitzende, war in Genf, um Beneš zu treffen. In Prag hielten vier Männer die Stellung: der Bauer Antonín Švehla, der Journalist Jiří Stříbrný sowie Rašín und Soukup.\n\nIn der Nacht auf den 28. Oktober ging Rašín nicht zu Bett. Wien konnte jede Stunde aufgeben. Er saß mit seiner Frau zusammen, ging seine Pläne durch und schrieb das erste Gesetz eines Staates, den es noch nicht gab. Am Morgen ging er durch den Park beim Nationalmuseum. Dort hielt ein Mann vom Sokol Wache und fragte ihn flüsternd:\n\n[[quote:0]]\n\nUm neun Uhr übernahmen sie das erste Amt. Es war nicht die Burg und nicht die Kaserne. Es war die Getreideanstalt im Lucerna-Palast, die bestimmte, wohin das Mehl ging. Švehla ließ die Beamten zusammenrufen. Aufgrund des kaiserlichen Manifests, sagte er ihnen, entstehe ein tschechoslowakischer Staat, und sie sollten ihm Treue geloben. Das war höchstens die halbe Wahrheit. Es herrschte Grabesstille. Dann trat der große, hagere Direktor vor, gab ihm die Hand, und die anderen folgten. [[b]]Wer das Brot hatte, konnte mit den Soldaten reden.[[/b]]\n\nEine Viertelstunde später klingelte in einer Redaktion das Telefon. Wien hatte die Bedingungen des amerikanischen Präsidenten für Friedensgespräche angenommen, und dazu gehörten die Rechte der Tschechoslowaken. Das Ende des Krieges war es nicht. In Italien wurde noch eine Woche gekämpft. Doch die Redakteure hatten seit einiger Zeit ein großes Schild bereit, und jetzt hängten sie es hinaus: WAFFENSTILLSTAND! Vor den Redaktionen am Wenzelsplatz lasen die Leute es einander laut vor. Ein älterer Gemüsehändler namens František Kopecký zog seinen eigenen Schluss:\n\n[[quote:1]]\n\nDie Zeitungen hängten rot-weiße Fahnen hinaus. Rašín war entsetzt. Er dachte an den 14. Oktober und rief bei der anderen Zeitung an:\n\n[[quote:2]]\n\nEs war zu spät. Die Leute schmückten das Hotel Goldene Gans, rissen die Adler von den Wänden, und Soldaten trennten sich die Initialen des Kaisers von den Mützen. Der Gemüsehändler führte Tausende zum Hus-Denkmal und wieder zurück. Unterwegs trafen sie den Priester und Abgeordneten Isidor Zahradník und nahmen ihn mit. Gegen elf Uhr sprach er unter dem Standbild des heiligen Wenzel:\n\n[[quote:3]]\n\n[[b]]So rief ein Priester den Staat aus, und ein Gemüsehändler führte den Umzug an. Die vier Männer, die alles vorbereitet hatten, wussten von nichts.[[/b]]\n\nAls sie davon hörten, setzten sie eine feierliche Miene auf und fuhren zur Statthalterei auf der Kleinseite. Der Statthalter war in Wien. Sein Stellvertreter hatte keine Zeitung gelesen und sagte, er müsse in Wien Weisungen einholen. Wiens Antwort besagte gar nichts. In der Nähe sahen sie sich den Saal des alten böhmischen Landtags an, wo das neue Parlament tagen sollte. Auf dem Boden kullerten Kartoffeln, auf den Sitzen der Abgeordneten saßen Mehlsäcke, und auf dem Tisch des Vorsitzenden lag ein Säckchen Graupen.\n\nInzwischen schlugen Leute auf den Straßen deutsche Ladenschilder ein. Bevor jemand auf die Deutschen und die Juden losgehen konnte, bestellte der Ausschuss Musik. Stříbrný ließ Blaskapellen ausschicken, damit die Leute sangen, statt sich zu prügeln. Die erste holte man direkt von einer Hochzeit. Der dreizehnjährige Jan Werich, später ein berühmter Schauspieler, wunderte sich, warum keine Straßenbahn fuhr. An der Tür eines Ladens hing eine Papiertüte, und darauf stand in schöner Handschrift:\n\n[[quote:4]]\n\nAm Nachmittag wäre es beinahe schiefgegangen. Zwei Bataillone ungarischer Soldaten marschierten mit aufgepflanztem Bajonett auf den Altstädter Ring, und die Menge floh in die Seitengassen. Soukup rief vom Rathaus aus den Stadtkommandanten an und bat ihn, sie abzuziehen. Der General wollte den Major sprechen. Der Major sah nicht ein, warum er einem Zivilisten ans Telefon folgen sollte. Schließlich ging er doch und erhielt den Befehl, in die Kaserne zurückzukehren. [[b]]Niemand schoss.[[/b]]\n\nAm Abend trat der Nationalausschuss im Gemeindehaus zusammen und nahm das Gesetz an, das Rašín in der Nacht geschrieben hatte. Die vier unterschrieben, und mit ihnen der Slowake Vavro Šrobár, der zufällig in Prag war. Es beginnt so:\n\n[[quote:5]]\n\nWeiter hieß es, alle bisherigen Gesetze blieben vorläufig in Kraft. Rašín wollte, dass man am 29. zur Arbeit ging, als hätte es gar keine Revolution gegeben.\n\nIn Písek glaubte man der Nachricht nicht so recht. Man war schon einmal hereingefallen. Am Morgen des 29. Oktober wurde Hanzlíček aus dem Gefängnis entlassen und verkündete dieselbe Neuigkeit ein zweites Mal. [[b]]Diesmal stimmte es.[[/b]]"
+    }
+  },
+  {
+    "slug": "the-column-falls-1918",
+    "era": "chimneys-and-song",
+    "cardType": "event",
+    "tone": "restrained",
+    "startYear": 1918.84,
+    "year": {
+      "en": "3 November 1918",
+      "cz": "3. listopadu 1918",
+      "zh": "1918年11月3日",
+      "de": "3. November 1918"
+    },
+    "title": {
+      "en": "The Column Falls",
+      "cz": "Sloup padl",
+      "zh": "柱子倒了",
+      "de": "Die Säule fällt"
+    },
+    "hookLine": {
+      "en": "On the first Sunday of independence, somebody gave an order in the name of the National Committee.",
+      "cz": "První neděli samostatnosti vydal někdo rozkaz jménem Národního výboru.",
+      "zh": "独立后的第一个星期天，有人替民族委员会下了一道命令。",
+      "de": "Am ersten Sonntag der Unabhängigkeit gab jemand im Namen des Nationalausschusses einen Befehl."
+    },
+    "summary": {
+      "en": "The 3rd of November 1918 was the first Sunday of independence. In one week the double-headed eagles had come down from the walls, and many a German shop sign with them. But in the very middle of Old Town Square there still stood something that an emperor had left behind: the Marian column.\n\n[[link:the-column-on-the-square-1650]]The Emperor had put the column up in 1650[[/link]] to thank the Virgin that the Swedes had not taken Prague. But two centuries and more had passed, and when many Czechs looked up at it they thought only of [[link:two-hours-1620]]White Mountain[[/link]] and the Habsburgs.\n\nIn five days it would be 298 years since that battle. Up on White Mountain the two workers' parties held a great meeting, and in the afternoon the crowd marched back into town. When they reached Old Town Square, the firemen of Žižkov were waiting with a ladder and ropes. They had been told that these were orders from the National Committee. [[b]]The National Committee knew nothing about it.[[/b]]\n\nThe column was meant to fall at the feet of Jan Hus. A man from the city works pointed out that there was a sewer underneath. So they turned it round, towards the Týn Church. [[b]]A revolution may pull down a column. It had better not break the drains.[[/b]]\n\nThe first rope was tied too low, and it broke. To make room for the ladder, the firemen pulled down one of the angels at the corners. The priest of the Týn Church ran to the Municipal House to fetch the National Committee. Three men came by car and told them to stop. The crowd is said to have answered:\n\n[[quote:0]]\n\nThere was nothing to be done. The three saved what they could carry, a painting of the Virgin and a few candlesticks. At about half past six in the evening the firemen pulled again:\n\n[[quote:1]]\n\nThe people sang [[link:where-is-my-home-1834]]“Where Is My Home”[[/link]] among the pieces. Some wanted to go on to Charles Bridge and throw all its saints into the river. Soukup made another telephone call, and soldiers took up their posts at the bridge.\n\nThe National Committee called it a historical mistake and forbade anyone to touch another monument. By the next day a green wreath lay on the rubble, with words of protest on it. Some said that the Habsburgs had fallen here. Others said that it was the Virgin. [[b]]But it was one and the same column.[[/b]]\n\nFor more than two hundred and fifty years its shadow had shown the people of Prague when it was noon. The line is still there in the paving. The next day at noon no shadow came.\n\nWhen it came again, it was 2020. The people of Prague had argued for a hundred years, and then put up another column just like the old one.",
+      "cz": "3. listopadu 1918 byla první neděle samostatnosti. Za jediný týden zmizeli ze zdí dvouhlaví orli a s nimi i mnohá německá firemní tabule. Ale přímo uprostřed Staroměstského náměstí pořád stálo něco, co tu nechal císař: mariánský sloup.\n\n[[link:the-column-on-the-square-1650]]Císař dal sloup postavit v roce 1650[[/link]] z vděčnosti Panně Marii, že Švédové Prahu nedobyli. Jenže uplynulo přes dvě stě let a mnoho Čechů při pohledu na něj myslelo jen na [[link:two-hours-1620]]Bílou horu[[/link]] a na Habsburky.\n\nZa pět dní mělo od té bitvy uplynout 298 let. Obě dělnické strany svolaly na Bílou horu velký tábor lidu a odpoledne se dav vracel průvodem do města. Když došel na Staroměstské náměstí, žižkovští hasiči už čekali s žebříkem a lany. Řekli jim, že je to příkaz Národního výboru. [[b]]Národní výbor o ničem nevěděl.[[/b]]\n\nSloup měl padnout k nohám Jana Husa. Městský zřízenec ale upozornil, že je pod dlažbou kanalizace. A tak ho obrátili na druhou stranu, k Týnskému chrámu. [[b]]Revoluce smí strhnout sloup. Kanalizaci by ale rozbít neměla.[[/b]]\n\nPrvní lano uvázali příliš nízko a prasklo. Aby měli kam postavit žebřík, strhli hasiči jednoho z andělů na nároží. Farář od Týna běžel do Obecního domu pro Národní výbor. Tři jeho členové přijeli autem a poručili, aby toho nechali. Dav jim prý odpověděl:\n\n[[quote:0]]\n\nNedalo se nic dělat. Ti tři zachránili, co unesli: obraz Panny Marie a pár svícnů. Kolem půl sedmé večer zatáhli hasiči znovu:\n\n[[quote:1]]\n\nLidé mezi troskami zpívali [[link:where-is-my-home-1834]]Kde domov můj[[/link]]. Někteří chtěli jít ještě na Karlův most a naházet všechny světce do řeky. Soukup znovu zvedl telefon a k mostu se postavili vojáci.\n\nNárodní výbor to označil za historický omyl a zakázal ničit další pomníky. Druhý den už na troskách ležel zelený věnec s protestním nápisem. Jedni říkali, že tu padli Habsburkové. Druzí, že Panna Maria. [[b]]Byl to ale jeden a týž sloup.[[/b]]\n\nPřes dvě stě padesát let ukazoval jeho stín Pražanům, kdy je poledne. Čára je v dlažbě dodnes. Druhý den v poledne na ni žádný stín nepřišel.\n\nZnovu přišel až v roce 2020. Pražané se sto let hádali a pak postavili nový sloup podle toho starého.",
+      "zh": "1918年11月3日，是独立后的第一个星期天。一个星期里，墙上的双头鹰摘了下来，德语招牌也拆了不少。可是在老城广场正中间，还立着一样皇帝留下的东西：圣母柱。\n\n[[link:the-column-on-the-square-1650]]1650年皇帝立这根柱子[[/link]]，是感谢圣母没让瑞典人拿下布拉格。可是两百多年过去，很多捷克人抬头看见它，想到的只有[[link:two-hours-1620]]白山[[/link]]和哈布斯堡。\n\n再过五天，就是那一仗的二百九十八周年。两个工人政党在白山上开大会，下午，人群列队走回城里。等他们走到老城广场，日什科夫的消防队员已经带着梯子和绳子等在那里了。有人告诉他们，这是民族委员会的命令。[[b]]民族委员会什么都不知道。[[/b]]\n\n本来，柱子要倒在胡斯脚下。一个市政工人提醒说，那下面是下水道。于是换了个方向，朝泰恩教堂倒。[[b]]革命可以推倒一根柱子，但最好别砸坏下水道。[[/b]]\n\n第一次，绳子绑得太低，断了。为了架梯子，消防队员先拉倒了柱脚的一尊天使。泰恩教堂的神父跑到市民会馆去找民族委员会。三位委员坐车赶来，叫他们住手。据说，人群是这样回答的：\n\n[[quote:0]]\n\n拦不住了。三个人能抢出多少算多少：一幅圣母画像，几个烛台。傍晚六点半左右，消防队员又拉了一次：\n\n[[quote:1]]\n\n人们站在碎石中间，唱起了[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]。有人还想去查理大桥，把桥上的圣像全扔进河里。索库普又打了一个电话，桥头站上了士兵。\n\n民族委员会说，这是一个历史性的错误，不许再动别的纪念碑。第二天，碎石堆上多了一只绿色的花环，上面写着抗议的话。有人说，倒下的是哈布斯堡。也有人说，倒下的是圣母。[[b]]可倒下来的，是同一根柱子。[[/b]]\n\n两百五十多年里，布拉格人看它的影子，就知道什么时候是正午。那道线今天还留在地上。第二天正午，影子没有来。\n\n它再来的时候，已经是2020年：布拉格人吵了一百年，照原样又立了一根。",
+      "de": "Der 3. November 1918 war der erste Sonntag der Unabhängigkeit. In einer einzigen Woche waren die Doppeladler von den Mauern verschwunden und mit ihnen so manches deutsche Ladenschild. Doch genau in der Mitte des Altstädter Rings stand noch immer etwas, das ein Kaiser hinterlassen hatte: die Mariensäule.\n\n[[link:the-column-on-the-square-1650]]Der Kaiser hatte die Säule 1650[[/link]] zum Dank dafür errichten lassen, dass die Schweden Prag nicht erobert hatten. Doch mehr als zweihundert Jahre waren vergangen, und viele Tschechen dachten bei ihrem Anblick nur noch an den [[link:two-hours-1620]]Weißen Berg[[/link]] und die Habsburger.\n\nIn fünf Tagen jährte sich die Schlacht zum 298. Mal. Die beiden Arbeiterparteien hielten auf dem Weißen Berg eine große Versammlung ab, und am Nachmittag zog die Menge zurück in die Stadt. Als sie auf dem Altstädter Ring ankam, wartete die Feuerwehr von Žižkov schon mit Leiter und Seilen. Man hatte ihr gesagt, es sei ein Befehl des Nationalausschusses. [[b]]Der Nationalausschuss wusste von nichts.[[/b]]\n\nDie Säule sollte Jan Hus zu Füßen fallen. Ein städtischer Arbeiter wies darauf hin, dass dort unten die Kanalisation liege. Also drehte man die Richtung um, zur Teynkirche hin. [[b]]Eine Revolution darf eine Säule umwerfen. Die Kanalisation sollte sie lieber ganz lassen.[[/b]]\n\nDas erste Seil war zu tief angebunden und riss. Um Platz für die Leiter zu schaffen, holte die Feuerwehr einen der Engel an den Ecken herunter. Der Pfarrer der Teynkirche lief ins Gemeindehaus, um den Nationalausschuss zu holen. Drei Männer kamen im Auto und befahlen, sofort aufzuhören. Die Menge soll geantwortet haben:\n\n[[quote:0]]\n\nDa war nichts zu machen. Die drei retteten, was sie tragen konnten: ein Marienbild und ein paar Leuchter. Gegen halb sieben am Abend zog die Feuerwehr noch einmal an:\n\n[[quote:1]]\n\nZwischen den Trümmern sangen die Leute [[link:where-is-my-home-1834]]„Wo ist meine Heimat“[[/link]]. Einige wollten weiter zur Karlsbrücke und alle Heiligen in den Fluss werfen. Soukup griff wieder zum Telefon, und an der Brücke zogen Soldaten auf.\n\nDer Nationalausschuss nannte es einen historischen Irrtum und verbot, noch ein weiteres Denkmal anzurühren. Am nächsten Tag lag auf den Trümmern ein grüner Kranz mit Worten des Protests. Die einen sagten, hier seien die Habsburger gefallen. Die anderen sagten, es sei die Jungfrau Maria gewesen. [[b]]Aber es war ein und dieselbe Säule.[[/b]]\n\nMehr als zweihundertfünfzig Jahre lang hatte ihr Schatten den Pragern gezeigt, wann Mittag war. Die Linie ist noch heute im Pflaster. Am nächsten Mittag kam kein Schatten.\n\nAls er wiederkam, war es 2020. Hundert Jahre lang hatten die Prager gestritten und dann eine neue Säule nach dem alten Vorbild aufgestellt."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“Gentlemen, you are the National Committee. But we are the nation.”",
+          "cz": "„Pánové, vy jste Národní výbor – ale my jsme národ.“",
+          "zh": "“先生们，你们是民族委员会，可我们才是民族。”",
+          "de": "„Meine Herren, Sie sind der Nationalausschuss. Aber wir sind die Nation.“"
+        },
+        "attribution": {
+          "en": "The crowd on Old Town Square, 3 November 1918",
+          "cz": "Dav na Staroměstském náměstí, 3. listopadu 1918",
+          "zh": "老城广场上的人群，1918年11月3日",
+          "de": "Die Menge auf dem Altstädter Ring, 3. November 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“The statue of the Virgin came loose in the air, the column broke in two … there was a crash like thunder, clouds of dust rose high, and it was all over.”",
+          "cz": "„Mariánská socha se ve vzduchu odloupla, sloup se rozpůlil, … zazněla hromová rána, oblaka prachu zvedla se do výše a bylo po všem.“",
+          "zh": "“圣母像在半空中脱落，柱子断成两截……一声雷鸣般的巨响，尘土高高扬起，一切就结束了。”",
+          "de": "„Die Marienstatue löste sich in der Luft, die Säule brach entzwei … ein Donnerschlag, Staubwolken stiegen auf, und alles war vorbei.“"
+        },
+        "attribution": {
+          "en": "Národní listy, November 1918",
+          "cz": "Národní listy, listopad 1918",
+          "zh": "《民族报》，1918年11月",
+          "de": "Národní listy, November 1918"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "mariansky-sloup",
+        "relation": {
+          "en": "It stood here for 268 years and fell in one evening. Today's column is a copy from 2020.",
+          "cz": "Stál tu 268 let a padl za jediný večer. Dnešní sloup je kopie z roku 2020.",
+          "zh": "它在这里站了268年，一个傍晚就倒了。现在这根是2020年重立的复制品。",
+          "de": "Sie stand hier 268 Jahre und fiel an einem einzigen Abend. Die heutige Säule ist eine Kopie von 2020."
+        }
+      },
+      {
+        "slug": "pamatnik-jana-husa",
+        "relation": {
+          "en": "The column was supposed to fall at his feet. The sewer prevented it.",
+          "cz": "Sloup mu měl padnout k nohám. Zabránila tomu kanalizace.",
+          "zh": "柱子本来要倒在他脚下，被下水道拦住了。",
+          "de": "Die Säule sollte ihm zu Füßen fallen. Die Kanalisation verhinderte es."
+        }
+      },
+      {
+        "slug": "tyn-church",
+        "relation": {
+          "en": "Its priest ran for help while the firemen were tying the ropes.",
+          "cz": "Její farář běžel pro pomoc, zatímco hasiči vázali lana.",
+          "zh": "消防队员绑绳子的时候，这里的神父跑去搬救兵。",
+          "de": "Ihr Pfarrer lief um Hilfe, während die Feuerwehr die Seile festband."
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "That evening soldiers guarded the bridge, so that its saints would not end up in the river.",
+          "cz": "Ten večer hlídali most vojáci, aby jeho světci neskončili v řece.",
+          "zh": "那天晚上，士兵守在桥头，圣像才没有被扔进河里。",
+          "de": "An diesem Abend bewachten Soldaten die Brücke, damit ihre Heiligen nicht im Fluss landeten."
+        }
+      },
+      {
+        "slug": "lapidarium-narodniho-muzea",
+        "relation": {
+          "en": "What is left of the old column is kept here.",
+          "cz": "Tady jsou uloženy zbytky původního sloupu.",
+          "zh": "老柱子剩下的残件，就保存在这里。",
+          "de": "Hier wird aufbewahrt, was von der alten Säule übrig ist."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Old Town Square, 3 November 1918. The firemen pull and the crowd cheers. The priest protests and the National Committee comes running, but too late. In the shops the German signs are being changed for Czech ones.",
+        "cz": "Staroměstské náměstí, 3. listopadu 1918. Hasiči táhnou a dav jásá. Farář protestuje a Národní výbor přibíhá, ale už pozdě. Na krámech se zatím mění německé tabule za české.",
+        "zh": "1918年11月3日，老城广场。消防队员在拉绳子，人群在叫好；神父气坏了，民族委员会的人跑来拦，已经晚了。两边的店铺，正把德语招牌换成捷克语的。",
+        "de": "Altstädter Ring, 3. November 1918. Die Feuerwehr zieht, und die Menge jubelt. Der Pfarrer protestiert, und der Nationalausschuss kommt angelaufen, aber zu spät. An den Läden werden deutsche Schilder gegen tschechische getauscht."
+      }
+    ],
+    "images": [
+      "/history/the-column-falls-1918.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Marian_Column_(Prague)",
+    "referenceMaps": {
+      "links": []
+    }
+  },
+  {
+    "slug": "the-war-is-over-1918",
+    "era": "chimneys-and-song",
+    "cardType": "event",
+    "tone": "restrained",
+    "startYear": 1918.86,
+    "year": {
+      "en": "November 1918",
+      "cz": "listopad 1918",
+      "zh": "1918年11月",
+      "de": "November 1918"
+    },
+    "title": {
+      "en": "The War Is Over",
+      "cz": "Válka skončila",
+      "zh": "仗打完了",
+      "de": "Der Krieg ist aus"
+    },
+    "hookLine": {
+      "en": "Almost three thousand men set out. The train brought back twelve hundred.",
+      "cz": "Vyjely skoro tři tisíce mužů. Vlak jich přivezl dvanáct set.",
+      "zh": "将近三千人出征，火车带回来一千二百人。",
+      "de": "Fast dreitausend Mann zogen aus. Der Zug brachte zwölfhundert zurück."
+    },
+    "summary": {
+      "en": "On the day [[link:the-column-falls-1918]]the column fell[[/link]], the war ended as well, or nearly. In a villa in Italy a general of Austria-Hungary signed an armistice. The Empire he was signing for was no longer there.\n\nEven the last day went wrong. The Austrian soldiers were ordered to stop firing at once. The Italians counted from three o'clock the next afternoon. In the meantime their army marched on and took about 380,000 prisoners. [[b]]Thirty thousand of them never came home.[[/b]]\n\nThe next day, 4 November, a train covered in slogans pulled into Prague. [[link:children-of-prague-1915]]The \"Children of Prague\"[[/link]], the 28th Infantry Regiment, had come back.\n\nWhen they left in the summer of 1914 there were almost three thousand of them. By December of that year 208 were still at the front. New men were sent up in batches, and in batches they fell. By the next spring the dead and wounded were more than four thousand, more than had set out. [[b]]Now about twelve hundred men got off the train.[[/b]] How many of them had been there in 1914, going off [[link:we-dont-know-why-1914]]without knowing why[[/link]], nobody could say.\n\nPeople cheered them all the way from the station to Wenceslas Square, and the soldiers carried their commander on their shoulders. Only a few days earlier the regiment had still been holding a mountain in Italy for the Emperor. But people preferred the old rumour of 1915, that the whole regiment had gone over to the Russians. Back then the rumour had been their disgrace. From now on it was their glory. [[b]]Neither time did anyone ask them first.[[/b]]\n\nOn 11 November the guns stopped in the west as well. The World War was over.\n\nFrom the Czech lands about 300,000 men did not come back. In later years many districts and villages of Prague put up their memorials. In Střešovice it is a bronze soldier who is just falling, his helmet beside his hand, his eyes already closed. There is only one line on it, and it does not say what they died for:\n\n[[quote:0]]\n\nThe rubble of the column lay on Old Town Square for a month and a half. Then, on the night of 18 December, the city suddenly sent men to clear it all away before morning.\n\nA visitor was expected. [[link:the-professor-is-not-coming-back-1915]]The professor who had not come back[[/link]] was on his way home.",
+      "cz": "Téhož dne, kdy [[link:the-column-falls-1918]]padl sloup[[/link]], skončila i válka. Tedy skoro. V jedné vile v Itálii podepsal rakousko-uherský generál příměří. Říše, za kterou podepisoval, už nebyla.\n\nAni poslední den se nepovedl. Rakouští vojáci dostali rozkaz okamžitě zastavit palbu. Italové počítali až od tří hodin odpoledne druhého dne. Jejich armáda mezitím postupovala dál a zajala asi 380 tisíc mužů. [[b]]Třicet tisíc z nich se domů už nevrátilo.[[/b]]\n\nDruhý den, 4. listopadu, přijel do Prahy vlak popsaný hesly. [[link:children-of-prague-1915]]„Pražské děti“[[/link]], 28. pěší pluk, se vrátily.\n\nKdyž v létě 1914 odjížděli, bylo jich skoro tři tisíce. V prosinci téhož roku jich na frontě zbývalo 208. Nové posily přicházely po stovkách a po stovkách padaly. Na jaře už bylo mrtvých a raněných přes čtyři tisíce, víc, než kolik jich tehdy vyjelo. [[b]]Teď vystoupilo z vlaku asi dvanáct set mužů.[[/b]] Kolik z nich bylo ještě mezi těmi, kdo v roce 1914 odcházeli [[link:we-dont-know-why-1914]]a nevěděli proč[[/link]], to nikdo neřekl.\n\nLidé je vítali celou cestu od nádraží na Václavské náměstí a vojáci nesli svého velitele na ramenou. Ještě před pár dny držel pluk v Itálii horu za císaře. Lidem se ale víc líbila stará pověst z roku 1915, že celý pluk přešel k Rusům. Tehdy jim přinesla hanbu. Od této chvíle jim přinášela slávu. [[b]]Ani jednou se jich nikdo nejdřív nezeptal.[[/b]]\n\n11. listopadu utichly zbraně i na západě. Světová válka skončila.\n\nZ českých zemí se nevrátilo asi tři sta tisíc mužů. Později si mnohé pražské čtvrti a vsi postavily pomníky. Ve Střešovicích je to bronzový voják, který právě padá, helmu má vedle ruky a oči už zavřené. Je na něm jediná věta a nestojí v ní, za koho zemřeli:\n\n[[quote:0]]\n\nTrosky sloupu ležely na Staroměstském náměstí měsíc a půl. V noci na 19. prosince pro ně město najednou poslalo lidi a do rána bylo uklizeno.\n\nČekala se návštěva. [[link:the-professor-is-not-coming-back-1915]]Profesor, který se nevrátil[[/link]], byl na cestě domů.",
+      "zh": "[[link:the-column-falls-1918]]柱子倒下[[/link]]的那一天，仗也打完了，差不多打完了。在意大利的一座别墅里，奥匈帝国的将军签了停战协定。他代表的那个帝国，已经不在了。\n\n最后一天也没能好好过完。奥地利士兵接到命令，马上停火；意大利人算的时间，却是第二天下午三点。趁着这段空当，意大利军队一路往前，抓了大约三十八万俘虏。[[b]]其中有三万人，再也没有回家。[[/b]]\n\n第二天，11月4日，一列写满标语的火车开进了布拉格。[[link:children-of-prague-1915]]“布拉格的孩子们”[[/link]]，第28步兵团，回来了。\n\n1914年夏天出征的时候，他们将近三千人。到了那年12月，还留在前线的，只剩两百零八个。新兵一批批补上去，又一批批倒下：第二年春天，死伤已经超过四千，比当初出发的人还多。[[b]]现在走下火车的，大约一千二百人。[[/b]]这里面还有几个是当年[[link:we-dont-know-why-1914]]唱着“不知道为什么”[[/link]]出发的，就不知道了。\n\n人们从车站一路欢呼到瓦茨拉夫广场，指挥官被士兵们扛在肩上。几天以前，这个团还在意大利的山上，替皇帝守着阵地。可是大家更爱说1915年的那个谣言，说他们整团投奔了俄国人。当年，这个谣言让他们背上了耻辱；从现在起，它成了他们的光荣。[[b]]两次都没有人先问问他们自己。[[/b]]\n\n11月11日，西线也停了火。世界大战打完了。\n\n捷克各地，大约有三十万人没有回来。后来，布拉格的许多街区和村子都立起了碑。在什特雷绍维采，是一个正在倒下的青铜士兵，头盔掉在手边，眼睛已经闭上。碑上只有一句话，没有说他们是为谁死的：\n\n[[quote:0]]\n\n老城广场上，柱子的碎石堆了一个半月。12月18日夜里，城里忽然派人来，连夜把它清走了。\n\n有客人要来。[[link:the-professor-is-not-coming-back-1915]]那位没有回来的教授[[/link]]，已经在回家的路上了。",
+      "de": "Am selben Tag, an dem [[link:the-column-falls-1918]]die Säule fiel[[/link]], ging auch der Krieg zu Ende, jedenfalls beinahe. In einer Villa in Italien unterschrieb ein General Österreich-Ungarns den Waffenstillstand. Das Reich, für das er unterschrieb, gab es nicht mehr.\n\nSelbst der letzte Tag ging schief. Die österreichischen Soldaten bekamen den Befehl, das Feuer sofort einzustellen. Die Italiener rechneten erst ab drei Uhr am nächsten Nachmittag. In der Zwischenzeit rückte ihre Armee weiter vor und nahm rund 380.000 Mann gefangen. [[b]]Dreißigtausend von ihnen kamen nie mehr nach Hause.[[/b]]\n\nAm nächsten Tag, dem 4. November, fuhr ein mit Parolen beschriebener Zug in Prag ein. [[link:children-of-prague-1915]]Die „Prager Kinder“[[/link]], das Infanterieregiment Nr. 28, waren wieder da.\n\nAls sie im Sommer 1914 auszogen, waren es fast dreitausend. Im Dezember desselben Jahres standen noch 208 von ihnen an der Front. Neue Leute kamen schubweise nach, und schubweise fielen sie. Im Frühjahr zählte man schon über viertausend Tote und Verwundete, mehr, als einst ausgezogen waren. [[b]]Jetzt stiegen etwa zwölfhundert Mann aus dem Zug.[[/b]] Wie viele von ihnen schon 1914 dabei gewesen waren, als sie loszogen [[link:we-dont-know-why-1914]]und nicht wussten, warum[[/link]], konnte niemand sagen.\n\nVom Bahnhof bis zum Wenzelsplatz jubelte man ihnen zu, und die Soldaten trugen ihren Kommandanten auf den Schultern. Noch wenige Tage zuvor hatte das Regiment in Italien für den Kaiser einen Berg gehalten. Aber die Leute mochten das alte Gerücht von 1915 lieber, das ganze Regiment sei zu den Russen übergelaufen. Damals hatte es ihnen Schande gebracht. Von nun an brachte es ihnen Ruhm. [[b]]Beide Male hatte niemand zuerst sie selbst gefragt.[[/b]]\n\nAm 11. November schwiegen die Waffen auch im Westen. Der Weltkrieg war vorbei.\n\nAus den böhmischen Ländern kehrten rund dreihunderttausend Männer nicht zurück. Später errichteten viele Prager Viertel und Dörfer ihre Denkmäler. In Střešovice ist es ein Soldat aus Bronze, der gerade fällt, der Helm neben seiner Hand, die Augen schon geschlossen. Nur eine Zeile steht darauf, und sie sagt nicht, wofür sie gestorben sind:\n\n[[quote:0]]\n\nAnderthalb Monate lagen die Trümmer der Säule auf dem Altstädter Ring. In der Nacht des 18. Dezember schickte die Stadt plötzlich Leute, und bis zum Morgen war alles weggeräumt.\n\nMan erwartete Besuch. [[link:the-professor-is-not-coming-back-1915]]Der Professor, der nicht zurückgekommen war[[/link]], war auf dem Weg nach Hause."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“Střešovice to its fallen, 1914–1918.”",
+          "cz": "„Střešovice svým padlým 1914–1918“",
+          "zh": "“什特雷绍维采献给阵亡者，1914–1918。”",
+          "de": "„Střešovice seinen Gefallenen 1914–1918“"
+        },
+        "attribution": {
+          "en": "Inscription on the memorial in Střešovice, 1929",
+          "cz": "Nápis na pomníku ve Střešovicích, 1929",
+          "zh": "什特雷绍维采纪念碑碑文，1929年",
+          "de": "Inschrift am Denkmal in Střešovice, 1929"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "The 28th Regiment came home to this station on 4 November 1918.",
+          "cz": "Na toto nádraží se 4. listopadu 1918 vrátil 28. pluk.",
+          "zh": "1918年11月4日，28团坐火车回到了这座车站。",
+          "de": "An diesem Bahnhof kam das 28. Regiment am 4. November 1918 nach Hause."
+        }
+      },
+      {
+        "slug": "ulice-28-pluku",
+        "relation": {
+          "en": "The street bears the name of the regiment that came back.",
+          "cz": "Ulice nese jméno pluku, který se vrátil.",
+          "zh": "这条街用的就是28团的名字。",
+          "de": "Die Straße trägt den Namen des Regiments, das zurückkam."
+        }
+      },
+      {
+        "slug": "pomnik-padlym-prvni-svetove-valky-stresovice",
+        "relation": {
+          "en": "The falling soldier, paid for by his neighbours.",
+          "cz": "Padající voják, kterého zaplatili jeho sousedé.",
+          "zh": "那个正在倒下的士兵，是街坊们自己出钱立的。",
+          "de": "Der fallende Soldat, bezahlt von seinen Nachbarn."
+        }
+      },
+      {
+        "slug": "kostel-nanebevzeti-panny-marie-klanovice",
+        "relation": {
+          "en": "Beside the church stands the memorial to the fallen men of Klánovice.",
+          "cz": "Vedle kostela stojí pomník padlým mužům z Klánovic.",
+          "zh": "教堂旁边，立着克拉诺维采阵亡男子的纪念碑。",
+          "de": "Neben der Kirche steht das Denkmal für die Gefallenen von Klánovice."
+        }
+      },
+      {
+        "slug": "pomnik-obetem-1-svetove-valky-zbraslav",
+        "relation": {
+          "en": "Zbraslav carved the names of its dead in stone.",
+          "cz": "Zbraslav nechala vytesat jména svých padlých do kamene.",
+          "zh": "兹布拉斯拉夫把阵亡者的名字刻在了石头上。",
+          "de": "Zbraslav ließ die Namen seiner Toten in Stein meißeln."
+        }
+      },
+      {
+        "slug": "monument-to-the-legionnaires-fallen-in-the-world-war-1783377752694",
+        "relation": {
+          "en": "For the men of Kunratice who fell in the legions.",
+          "cz": "Kunratickým mužům, kteří padli v legiích.",
+          "zh": "纪念昆拉蒂采参加军团、没能回家的人。",
+          "de": "Für die Männer aus Kunratice, die in den Legionen fielen."
+        }
+      },
+      {
+        "slug": "pomnik-praha-svym-viteznym-synum",
+        "relation": {
+          "en": "Prague's own memorial to its fallen and to the legions.",
+          "cz": "Pomník, který Praha postavila svým padlým a legiím.",
+          "zh": "布拉格城为自己的阵亡者和军团立的碑。",
+          "de": "Das Denkmal der Stadt Prag für ihre Gefallenen und die Legionen."
+        }
+      },
+      {
+        "slug": "obelisk-prague-castle",
+        "relation": {
+          "en": "The granite obelisk at the Castle remembers the dead of the war.",
+          "cz": "Žulový obelisk na Hradě připomíná padlé z války.",
+          "zh": "城堡里的花岗岩方尖碑，纪念大战中的阵亡者。",
+          "de": "Der Granitobelisk auf der Burg erinnert an die Toten des Krieges."
+        }
+      },
+      {
+        "slug": "vitkov-national-memorial",
+        "relation": {
+          "en": "The largest memorial to the legions, on the hill above Žižkov.",
+          "cz": "Největší památník legií, na kopci nad Žižkovem.",
+          "zh": "日什科夫山上，规模最大的一座军团纪念碑。",
+          "de": "Das größte Denkmal für die Legionen, auf dem Hügel über Žižkov."
+        }
+      },
+      {
+        "slug": "muzeum-ceskoslovenskych-legii",
+        "relation": {
+          "en": "The story of those who came home by the longest way.",
+          "cz": "Příběh těch, kdo se vraceli domů nejdelší cestou.",
+          "zh": "有些人回家的路最长，这里讲的是他们的故事。",
+          "de": "Die Geschichte derer, die den längsten Heimweg hatten."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "A Prague station, 4 November 1918. The old mother has her son back. The young wife knows that nobody is coming for her, and has come all the same. The girl in her father's cap is still waiting.",
+        "cz": "Pražské nádraží, 4. listopadu 1918. Stará matka má zase svého syna. Mladá žena ví, že za ní nikdo nepřijede, a přesto přišla. Holčička v tátově čepici pořád čeká.",
+        "zh": "1918年11月4日，布拉格的火车站。老母亲等到了儿子。年轻的妻子知道没有人会来，可她还是来了。戴着爸爸帽子的小女孩，还在等。",
+        "de": "Ein Prager Bahnhof, 4. November 1918. Die alte Mutter hat ihren Sohn wieder. Die junge Frau weiß, dass niemand zu ihr zurückkommt, und ist trotzdem da. Das Mädchen mit der Mütze seines Vaters wartet noch."
+      }
+    ],
+    "images": [
+      "/history/the-war-is-over-1918.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Armistice_of_Villa_Giusti",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1918",
+          "description": {
+            "en": "Armistice of Villa Giusti and the Collapse of Austria-Hungary (JarlBear's History Armada, YouTube)",
+            "cz": "Příměří z Villa Giusti a rozpad Rakouska-Uherska (JarlBear's History Armada, YouTube, anglicky)",
+            "zh": "《朱斯蒂别墅停战协定与奥匈帝国的瓦解》（JarlBear's History Armada，YouTube，英语）",
+            "de": "Der Waffenstillstand von Villa Giusti und der Zerfall Österreich-Ungarns (JarlBear's History Armada, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=7uBokKBg2To"
+        },
+        {
+          "label": "4. 11. 1918",
+          "description": {
+            "en": "Silent film of the 28th Regiment's return to Prague (Czech Television, in Czech)",
+            "cz": "Němé záběry z návratu 28. pluku do Prahy (Česká televize)",
+            "zh": "28团回到布拉格的无声影片（捷克电视台，捷克语页面）",
+            "de": "Stummfilmaufnahmen von der Rückkehr des 28. Regiments nach Prag (Tschechisches Fernsehen, tschechisch)"
+          },
+          "url": "https://edu.ceskatelevize.cz/video/18442-navrat-28-pluku-do-prahy-4-11-1918"
+        }
+      ]
     }
   },
 ];

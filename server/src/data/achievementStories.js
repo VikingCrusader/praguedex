@@ -218,16 +218,24 @@ Er baute sich sein Prager Palais, als wäre er ein König, ließ sich von Kepler
   aeiou: {
     en: `Emperor Frederick III, the first Habsburg to make the family's claim on the imperial crown stick, marked his books, buildings and silver with five vowels: A.E.I.O.U. He never said what they meant. Later readers offered dozens of answers, the most famous being "Austria is to rule the whole world".
 
-In Bohemia the Habsburgs ruled from 1526, when Ferdinand I was elected king, to 1918. Ferdinand built the Royal Garden and the summer palace for his wife Anne, his son the Star summer palace in the game reserve. The whole world it wasn't, but almost four hundred years is a long time.`,
+In Bohemia the Habsburgs ruled from 1526, when Ferdinand I was elected king, to 1918. Ferdinand built the Royal Garden and the summer palace for his wife Anne, his son the Star summer palace in the game reserve. The whole world it wasn't, but almost four hundred years is a long time.
+
+The last heir to make his home in Bohemia was Franz Ferdinand, at Konopiště. In 1900 he married Sophie Chotek, a lady-in-waiting. Her family was old and noble, but not royal, and the court in Vienna made her walk behind every archduchess. Her fan now stands a few steps from Prague Castle, and here she keeps company with emperors.`,
     cz: `Císař Fridrich III., první Habsburk, který rodu natrvalo zajistil císařskou korunu, označoval své knihy, stavby i stříbro pěti samohláskami: A.E.I.O.U. Co znamenají, nikdy neřekl. Pozdější vykladači nabídli desítky odpovědí; nejznámější zní „Rakousku je souzeno vládnout celému světu“.
 
-V Čechách vládli Habsburkové od roku 1526, kdy byl Ferdinand I. zvolen králem, do roku 1918. Ferdinand založil Královskou zahradu a pro manželku Annu letohrádek, jeho syn letohrádek Hvězda v oboře. Celý svět to nebyl, ale skoro čtyři sta let je dlouhá doba.`,
+V Čechách vládli Habsburkové od roku 1526, kdy byl Ferdinand I. zvolen králem, do roku 1918. Ferdinand založil Královskou zahradu a pro manželku Annu letohrádek, jeho syn letohrádek Hvězda v oboře. Celý svět to nebyl, ale skoro čtyři sta let je dlouhá doba.
+
+Posledním následníkem, který byl v Čechách doma, byl František Ferdinand na Konopišti. Roku 1900 se oženil s dvorní dámou Žofií Chotkovou. Pocházela ze starého šlechtického rodu, ale ne z panovnického, a tak musela u vídeňského dvora chodit za všemi arcivévodkyněmi. Její vějíř dnes stojí pár kroků od Pražského hradu a tady má místo mezi císaři.`,
     zh: `皇帝腓特烈三世是让哈布斯堡家族从此牢牢握住皇冠的第一人。他在自己的书、建筑和银器上都刻上五个元音字母：A.E.I.O.U.，却从没说过是什么意思。后人给出了几十种解法，最出名的一种是“奥地利注定统治全世界”。
 
-哈布斯堡家族从1526年斐迪南一世当选国王起统治波希米亚，直到1918年。斐迪南修了皇家花园，又给妻子安娜盖了夏宫，他的儿子在猎苑里建了星形夏宫。全世界是没统治成，不过将近四百年，也够久了。`,
+哈布斯堡家族从1526年斐迪南一世当选国王起统治波希米亚，直到1918年。斐迪南修了皇家花园，又给妻子安娜盖了夏宫，他的儿子在猎苑里建了星形夏宫。全世界是没统治成，不过将近四百年，也够久了。
+
+最后一位在波希米亚安家的皇储是弗朗茨·斐迪南，住在科诺皮什捷。1900年，他娶了宫廷女官索菲·霍泰克。她出身古老的贵族，却不是王室，在维也纳宫廷里得走在所有女大公后面。如今她的扇子立在离布拉格城堡几步远的地方，在这个成就里，她和皇帝们平起平坐。`,
     de: `Kaiser Friedrich III., der erste Habsburger, der den Anspruch seiner Familie auf die Kaiserkrone dauerhaft durchsetzte, versah seine Bücher, Bauten und sein Silber mit fünf Vokalen: A.E.I.O.U. Was sie bedeuten, sagte er nie. Spätere Leser boten Dutzende Antworten an, die berühmteste lautet „Alles Erdreich ist Österreich untertan“.
 
-In Böhmen herrschten die Habsburger von 1526, als Ferdinand I. zum König gewählt wurde, bis 1918. Ferdinand legte den Königsgarten an und baute für seine Frau Anna das Lustschloss, sein Sohn das Lustschloss Stern im Wildgehege. Die ganze Welt wurde es nicht, aber fast vierhundert Jahre sind eine lange Zeit.`,
+In Böhmen herrschten die Habsburger von 1526, als Ferdinand I. zum König gewählt wurde, bis 1918. Ferdinand legte den Königsgarten an und baute für seine Frau Anna das Lustschloss, sein Sohn das Lustschloss Stern im Wildgehege. Die ganze Welt wurde es nicht, aber fast vierhundert Jahre sind eine lange Zeit.
+
+Der letzte Thronfolger, der in Böhmen zu Hause war, war Franz Ferdinand auf Konopischt. 1900 heiratete er die Hofdame Sophie Chotek. Ihre Familie war alter Adel, aber kein Herrscherhaus, und so musste sie am Wiener Hof hinter allen Erzherzoginnen gehen. Heute steht ihr Fächer wenige Schritte von der Prager Burg, und hier hat sie ihren Platz unter den Kaisern.`,
   },
 
   cabinet_of_curiosities: {

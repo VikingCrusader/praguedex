@@ -687,12 +687,13 @@ export const PACKS = [
     // stays out; the Justice Palace and the Chasm of Time belong to Kinských
     // square. New slug. Dientzenhofer Gardens by Jirásek Bridge joined the
     // same day as a new card; the Lesser Town Water Tower, on the river, waits
-    // for a Smíchov embankment pack (user's call).
+    // for a Smíchov embankment pack (user's call). Einstein's house in
+    // Lesnická, just off the square, joined on 2026-12-26 (user's call).
     members: [
       'kostel-sv-vaclava-smichov', 'narodni-dum-na-smichove', 'smchov-market-hall-1782866198316', 'medvedi-kasna',
       'smchov-town-hall-1783626407856', 'svandovo-divadlo-smichov', 'portheimka', 'arbesovo-namesti',
       'budova-banky-stefanikova-smichov', 'krajsky-urad-stredoceskeho-kraje',
-      'dienzenhoferovy-sady',
+      'dienzenhoferovy-sady', 'einsteinuv-dum-lesnicka',
     ],
   }),
   pack({

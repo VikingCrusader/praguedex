@@ -521,6 +521,7 @@ export const SLUG_RARITY = {
 
   // ── Military museums batch (2026-07) ─────────────────────────────────────
   'klinicke-centrum-iscare':       'common',   // 1994 IVF clinic, grew into a multi-specialty medical portfolio
+  'muzeum-ceskoslovenskych-legii': 'rare',     // 2018 free museum in the basement of the 1930 officers' house (Zázvorka)
   'armadni-muzeum-zizkov':         'superior', // 1929-32 Liberation Memorial museum, free entry, VHÚ Prague
   'vojenske-technicke-muzeum-lesany': 'superior', // 700+ vehicles/tanks, ex-artillery barracks, VHÚ branch
   'letecke-muzeum-kbely':          'epic',     // 275 aircraft, largest aviation collection in Czech Republic
@@ -821,6 +822,7 @@ export const EXPEDITION_XP_OVERRIDES = {
 export const SECRET_SLUGS = new Set([
   // Outside Bohemia (Moravia)
   'jihlava', 'veveri-castle', 'znojmo', 'brno', 'olomouc', 'kromeriz',
+  'zamek-moravsky-krumlov', // Mucha's Slav Epic; user's call, 2026-12-26
   // Known mostly for one event in the History Timeline
   'hora-vladar', 'krasikov-castle', 'primda', 'ovci-vrch', 'stribro', 'tachov', 'husinec',
   // Second batch (2026-11-15, user's picks). Kept visible on purpose: the

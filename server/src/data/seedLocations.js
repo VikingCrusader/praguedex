@@ -4407,7 +4407,7 @@ Když vyhrál soutěž na pomník Jana Husa na Staroměstském náměstí, uvěd
 🎁 Bonus: Podle vzpomínek výtvarníka Josefa Váchala se v Šalounově kruhu podle tehdejší módy konaly i spiritistické seance. Budova, kde vznikal nejslavnější pražský pomník reformátora Jana Husa, tak možná mimochodem hostila i vyvolávání duchů.`,
       zh: `沙隆工作室是维诺赫拉迪斯洛文斯卡街上的一座新艺术风格别墅兼工作室，雕塑家拉迪斯拉夫·沙隆建它的理由非常实际：他原来的工作室装不下一座国家纪念碑。
 
-赢得老城广场扬·胡斯纪念碑的设计竞赛后，沙隆意识到自己的工作室根本放不下那么大的作品。于是他自己设计了一座，有一个挑高的工作大厅，旁边连着住宅，1908年至1910年建成，并用他雕塑中那种梦幻而富有象征意味的风格加以装饰。这间工作室成了当时捷克艺术界的聚会场所：画家阿尔丰斯·穆夏、歌剧演唱家埃玛·德斯丁诺娃、小提琴家扬·库贝利克、作家阿洛伊斯·伊拉塞克和雅罗斯拉夫·弗尔赫利茨基，还有雕塑家弗朗蒂谢克·比莱克都来过这里。很久以后，工作室和家宅分开，归了国家，2001年美术学院把它买下修复，如今用来接待来自国外的访问艺术家和教师。
+赢得老城广场扬·胡斯纪念碑的设计竞赛后，沙隆意识到自己的工作室根本放不下那么大的作品。于是他自己设计了一座，有一个挑高的工作大厅，旁边连着住宅，1908年至1910年建成，并用他雕塑中那种梦幻而富有象征意味的风格加以装饰。这间工作室成了当时捷克艺术界的聚会场所：画家阿尔丰斯·慕夏、歌剧演唱家埃玛·德斯丁诺娃、小提琴家扬·库贝利克、作家阿洛伊斯·伊拉塞克和雅罗斯拉夫·弗尔赫利茨基，还有雕塑家弗朗蒂谢克·比莱克都来过这里。很久以后，工作室和家宅分开，归了国家，2001年美术学院把它买下修复，如今用来接待来自国外的访问艺术家和教师。
 
 🎁 彩蛋：据艺术家约瑟夫·瓦哈尔的回忆录记载，沙隆的圈子也按当时的风尚在这里举行过招魂会。所以，布拉格那座最著名的改革家扬·胡斯纪念碑成形的地方，说不定顺带还请过几回鬼魂。`,
       de: `Das Šaloun-Atelier ist eine Jugendstilvilla mit Werkstatt in der Straße Slovenská in Vinohrady, die der Bildhauer Ladislav Šaloun aus einem sehr praktischen Grund baute: Sein altes Atelier war für ein Nationaldenkmal zu klein.
@@ -26860,7 +26860,7 @@ Jeho nejslavnějším obyvatelem 20. století přitom nebyl žádný diplomat: m
 
 这座宫殿由两栋更早的哥特式房屋合并而成，自16世纪50年代起在瓦尔德什坦家族手中开始改建，1558年后又转到赫拉德茨的雅希姆手里。他出身势力庞大的维特科维奇家族赫拉德茨支系，罗森贝格家族也出自这同一个南波希米亚家族。1563年至1596年间，意大利建筑师乌尔里科·阿奥斯塔利·德·萨拉为这座建筑赋予了鲜明的盛期文艺复兴外观：饰满灰泥浮雕的墙面、三段宽窄不一的山墙立面，以及一条悬空通道，直接连到宫外的城堡阶梯上。1602年起，宫殿归斯拉瓦塔家族所有，他们在17世纪80年代加建了一座早期巴洛克风格的塔楼；1701年转到科洛夫拉特家族手中，最终于1768年归图恩家族所有，图恩家族把宫殿与隔壁的科洛夫拉特宫在建筑上连成一体，这也是为什么这座宫殿至今有时仍被合称为"斯拉瓦塔-科洛夫拉特-图恩宫"。
 
-它在20世纪最出名的住客其实并非外交官：新艺术运动最具代表性的一批海报作品的作者、画家阿尔丰斯·穆夏，1911年至1924年间就住在这座宫殿里工作，正是他绘制大型系列画作《斯拉夫史诗》的那些年。1924年，意大利政府接管了这栋建筑，此后它便一直是意大利驻布拉格大使馆的所在地。
+它在20世纪最出名的住客其实并非外交官：新艺术运动最具代表性的一批海报作品的作者、画家阿尔丰斯·慕夏，1911年至1924年间就住在这座宫殿里工作，正是他绘制大型系列画作《斯拉夫史诗》的那些年。1924年，意大利政府接管了这栋建筑，此后它便一直是意大利驻布拉格大使馆的所在地。
 
 🎁 彩蛋：一条悬空通道把宫殿的上层直接连到城堡阶梯上，这意味着游客沿阶梯走向布拉格城堡的途中，有一段路其实是从意大利的主权领土正下方穿过的，尽管大多数人未必意识到这一点。`,
       de: `Willkommen im Palais der Herren von Neuhaus, einem Renaissancebau an der Schlossstiege unterhalb der Prager Burg, der in viereinhalb Jahrhunderten Adelsstadthaus, Diplomatenwohnsitz und Künstleratelier war und seit hundert Jahren ein echtes Stück Italien mitten auf der Kleinseite ist.
@@ -49466,6 +49466,182 @@ Das Bürogebäude hinter der historischen Fassade wurde im April 2004 fertig und
 Unter derselben Adresse hatten auch die Europäische Kommission und das Europäische Parlament ihre Prager Büros, und so hieß das Ganze bald Europäisches Haus. Es gab Ausstellungen, Debatten, Filmabende und sehr viele Broschüren. 2024 zogen die beiden Institutionen ein paar Straßen weiter, ins Palais Dunaj an der Národní. Im August 2026 beschloss die Regierung, das Netz der Eurocentra zu schließen: Solche Auskünfte könne man auch online geben.
 
 🎁 Bonus: Das Haus hat die Nummer 24. Zur Zahl der Mitgliedstaaten passt das nicht, das sind heute 27. Aber Amtssprachen hat die Union genau 24, und Tschechisch ist eine davon. In einer Straße, die nach einem Retter des Tschechischen heißt, passt das bestens.`,
+    },
+  },
+  {
+    name: 'Museum of the Czechoslovak Legions',
+    slug: 'muzeum-ceskoslovenskych-legii',
+    localizedNames: { cz: 'Muzeum československých legií', zh: '捷克斯洛伐克军团博物馆', de: 'Museum der Tschechoslowakischen Legionen' },
+    labels: ['museum', 'world-wars', 'functionalism'],
+    district: 'Praha 2',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.07526557013236, lng: 14.428789365812438 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/%C4%8Ceskoslovensk%C3%A9_legie',
+    description: {
+      en: `Above ground there is a hotel, a metro station and some of the worst traffic in Prague. In the hotel's basement there is an army. It belonged to a country that did not exist yet, and it once held the longest railway in the world. Admission is free, which for a story like this is a bargain.
+
+When the First World War began, Czechs and Slovaks were sent to fight for Austria-Hungary. Thousands of them ended up on the other side instead, as volunteers in Russia, France and Italy, fighting for a state that so far lived mostly in the heads of a few exiles. The men in Russia had the strangest war. In 1918 they were meant to travel to the front in France, and the way there led through Vladivostok. On the road they fell out with the Bolsheviks, and by September they held the Trans-Siberian Railway from end to end. The last of them sailed for home in September 1920, almost two years after the war was over.
+
+The museum opened for the hundredth anniversary of Czechoslovakia in 2018. It shows rare objects left behind by the legionaries themselves, and it has a library and a centre where old documents are scanned. The house above it was built in 1929 and 1930 for a housing cooperative of Czechoslovak officers and is named after Štefánik, one of the founders of the state. The Legionaries' Association, founded in 1921, was banned by the Nazis and dissolved again under the Communists. After 1989 it never got its old headquarters back, and received this hotel instead.
+
+🎁 Bonus: The architect, Jan Zázvorka, knew his subject. He was captured in Russia, joined the legions and commanded a company, then a battalion. He also designed the national memorial on Vítkov hill. Not many museums about an army stand in a house drawn by one of its own officers.`,
+      cz: `Nad zemí je hotel, stanice metra a jeden z nejhorších provozů v Praze. V suterénu hotelu je armáda. Patřila státu, který ještě neexistoval, a jednu dobu držela nejdelší železnici na světě. Vstup je zdarma, což je za takový příběh velmi slušná cena.
+
+Když začala první světová válka, museli Češi a Slováci bojovat za Rakousko-Uhersko. Tisíce z nich nakonec skončily na opačné straně, jako dobrovolníci v Rusku, ve Francii a v Itálii, a bojovaly za stát, který zatím žil hlavně v hlavách několika exulantů. Nejpodivnější válku měli muži v Rusku. V roce 1918 se měli přesunout na frontu do Francie a cesta tam vedla přes Vladivostok. Po cestě se dostali do sporu s bolševiky a v září už drželi Transsibiřskou magistrálu od začátku do konce. Poslední z nich vypluli domů v září 1920, skoro dva roky po konci války.
+
+Muzeum bylo otevřeno v roce 2018 ke stému výročí Československa. Vystavuje vzácné předměty z pozůstalostí samotných legionářů a patří k němu knihovna a centrum, kde se digitalizují staré dokumenty. Dům nad ním vznikl v letech 1929 a 1930 pro bytové družstvo československých důstojníků a jmenuje se po Štefánikovi, jednom ze zakladatelů státu. Československou obec legionářskou, založenou roku 1921, zakázali nacisté a za komunistů byla zrušena znovu. Po roce 1989 už své staré sídlo zpátky nedostala a místo něj získala tento hotel.
+
+🎁 Bonus: Architekt Jan Zázvorka věděl, pro koho staví. V Rusku padl do zajetí, vstoupil do legií a velel rotě a později praporu. Navrhl také Národní památník na Vítkově. Málokteré muzeum o armádě sídlí v domě, který nakreslil jeden z jejích důstojníků.`,
+      zh: `地面上是一家酒店、一个地铁站，还有布拉格数一数二糟糕的交通。酒店的地下室里，藏着一支军队。它效忠的国家当时还不存在，它却一度占着世界上最长的铁路。门票免费，听这么一个故事，实在划算。
+
+第一次世界大战爆发后，捷克人和斯洛伐克人被派去替奥匈帝国打仗。结果有成千上万人到了对面，在俄国、法国和意大利当起了志愿兵，为一个基本上还只存在于几位流亡者脑子里的国家作战。其中数俄国那一支的经历最离奇。1918年，他们本来要转移到法国前线，路线却得绕道符拉迪沃斯托克。半路上，他们和布尔什维克翻了脸，到了9月，整条西伯利亚大铁路从头到尾都在他们手里。最后一批人直到1920年9月才登船回家，那时战争已经结束快两年了。
+
+博物馆2018年开放，正赶上捷克斯洛伐克建国一百周年。这里展出军团士兵留下的珍贵遗物，还设有图书室和一个把旧档案数字化的研究中心。楼上的房子建于1929至1930年，当年是给捷克斯洛伐克军官的住房合作社盖的，以建国元勋之一什特凡尼克命名。军团老兵的协会成立于1921年，先被纳粹取缔，后来又在共产党执政时期被撤销。1989年以后，协会没能要回原来的总部，得到的补偿就是这家酒店。
+
+🎁 彩蛋：建筑师扬·扎兹沃尔卡很清楚自己在给谁盖房子。他在俄国当了俘虏，随后加入军团，先当连长，后来当营长。维特科夫山上的国家纪念碑也是他设计的。讲一支军队的博物馆，正好开在这支军队的军官亲手设计的房子里，这可不多见。`,
+      de: `Über der Erde gibt es ein Hotel, eine Metrostation und so ziemlich den schlimmsten Verkehr von Prag. Im Keller des Hotels gibt es eine Armee. Sie gehörte einem Staat, der noch gar nicht existierte, und hielt eine Zeit lang die längste Eisenbahn der Welt. Der Eintritt ist frei, für so eine Geschichte ein guter Preis.
+
+Als der Erste Weltkrieg begann, mussten Tschechen und Slowaken für Österreich-Ungarn kämpfen. Tausende landeten stattdessen auf der anderen Seite, als Freiwillige in Russland, Frankreich und Italien. Sie kämpften für einen Staat, den es bis dahin vor allem in den Köpfen einiger Exilanten gab. Den seltsamsten Krieg erlebten die Männer in Russland. 1918 sollten sie an die Front nach Frankreich verlegt werden, und der Weg dorthin führte über Wladiwostok. Unterwegs gerieten sie mit den Bolschewiki aneinander, und im September hielten sie die Transsibirische Eisenbahn von einem Ende zum anderen. Die Letzten von ihnen fuhren im September 1920 mit dem Schiff nach Hause, fast zwei Jahre nach Kriegsende.
+
+Das Museum wurde 2018 zum hundertsten Jahrestag der Tschechoslowakei eröffnet. Es zeigt seltene Stücke aus den Nachlässen der Legionäre und hat eine Bibliothek und ein Zentrum, in dem alte Dokumente digitalisiert werden. Das Haus darüber entstand 1929 und 1930 für eine Wohnungsgenossenschaft tschechoslowakischer Offiziere und trägt den Namen von Štefánik, einem der Gründer des Staates. Der 1921 gegründete Verband der Legionäre wurde von den Nationalsozialisten verboten und unter den Kommunisten ein zweites Mal aufgelöst. Seinen alten Sitz bekam er nach 1989 nicht zurück, stattdessen erhielt er dieses Hotel.
+
+🎁 Bonus: Der Architekt Jan Zázvorka wusste, für wen er baute. Er geriet in Russland in Gefangenschaft, trat in die Legionen ein und führte erst eine Kompanie, dann ein Bataillon. Er entwarf auch das Nationaldenkmal auf dem Vítkov. Nicht viele Museen über eine Armee stehen in einem Haus, das einer ihrer eigenen Offiziere gezeichnet hat.`,
+    },
+  },
+  {
+    // Sources: R. Kolomý, Pokroky MFA 17/1972; A. Šolcová, AE24.pdf (moved in
+    // April 1911, eleven papers, plaques of 1956, 1979, 1999); historyofscience.cz
+    // catalogue no. 550 (13 March 1979, inscription); expats.cz (flat, electricity,
+    // way to work; J. Podolský on the lift and the river view).
+    name: "Einstein's House and Bust",
+    slug: 'einsteinuv-dum-lesnicka',
+    localizedNames: { cz: 'Busta Alberta Einsteina', zh: '爱因斯坦故居', de: 'Einsteins Wohnhaus mit Büste' },
+    labels: ['house', 'monument'],
+    district: 'Praha 5',
+    quarter: 'Smíchov',
+    coordinates: { lat: 50.0737601426577, lng: 14.408583332944088 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Albert_Einstein',
+    description: {
+      en: `Lesnická is a quiet street of apartment houses, the kind you walk down on the way to somewhere else. Beside the door of number 7 a bronze head looks out at the parked cars. You have seen this face on posters, mugs and T-shirts. Here it is simply marking an old address.
+
+Albert Einstein moved in during April 1911, with his wife Mileva, two small sons and a maid. He was thirty-two and had just become a professor at Prague's German University. The house was brand new, and the family had electric light for the first time in their lives. There was even a lift. From the windows he liked to look at the river and its bridges. The water was another matter: he would only drink it boiled. In the mornings he walked across the Palacký Bridge and past the Faust House to his institute in Viničná Street, not quite twenty minutes away.
+
+He was not world-famous yet. That came in 1919, when astronomers confirmed that the sun bends starlight, an effect he had worked on during his time in Prague. He published eleven papers here in sixteen months. Mileva, who had studied physics with him, never felt at home in the city, and in the summer of 1912 the family went back to Zurich. The bust was unveiled on 13 March 1979, a day before his hundredth birthday. People still live in the house, so the visit ends at the front door.
+
+🎁 Bonus: In Prague Einstein was working on the idea that gravity and acceleration feel exactly the same. Textbooks usually explain it with a man in a closed lift who cannot tell which of the two is pressing him to the floor. Nobody can prove that the lift at home had anything to do with it.`,
+      cz: `Lesnická je tichá ulice činžovních domů, jakou člověk obvykle jen prochází cestou někam jinam. Vedle dveří čísla 7 se na zaparkovaná auta dívá bronzová hlava. Tuhle tvář znáte z plakátů, hrnků a triček. Tady prostě označuje jednu starou adresu.
+
+Albert Einstein se sem nastěhoval v dubnu 1911 s manželkou Milevou, dvěma malými syny a služebnou. Bylo mu dvaatřicet a právě se stal profesorem pražské německé univerzity. Dům byl úplně nový a rodina tu měla poprvé v životě elektrické světlo. Byl tu dokonce výtah. Z oken se rád díval na řeku a mosty. S vodou to bylo horší, pil ji jen převařenou. Ráno chodil přes Palackého most a kolem Faustova domu do svého ústavu ve Viničné ulici, necelých dvacet minut pěšky.
+
+Světově proslulý ještě nebyl. To přišlo až roku 1919, když astronomové potvrdili, že Slunce ohýbá světlo hvězd, jev, kterým se zabýval právě v Praze. Za šestnáct měsíců tu vydal jedenáct prací. Mileva, která s ním kdysi studovala fyziku, si na město nezvykla a v létě 1912 se rodina vrátila do Curychu. Busta byla odhalena 13. března 1979, den před jeho stými narozeninami. V domě se dál bydlí, takže prohlídka končí u domovních dveří.
+
+🎁 Bonus: V Praze Einstein rozvíjel myšlenku, že gravitace a zrychlení se nedají pocitem rozeznat. Učebnice to obvykle vysvětlují na člověku v zavřeném výtahu, který nepozná, co z toho ho tlačí k podlaze. Že v tom měl prsty výtah u nich doma, se dokázat nedá.`,
+      zh: `莱斯尼茨卡街是一条安静的住宅街，平时大家只是路过，要去的都是别的地方。7号门旁边，一个青铜脑袋正望着路边停的车。这张脸你在海报、马克杯和T恤上都见过。在这里，它只是用来标出一个旧地址。
+
+1911年4月，阿尔伯特·爱因斯坦带着妻子米列娃、两个年幼的儿子和一个女佣搬了进来。他三十二岁，刚当上布拉格德语大学的教授。楼是全新的，一家人头一回用上了电灯，楼里甚至还有电梯。他喜欢从窗口看河，看河上的桥。不过水他只喝烧开的。早上，他走过帕拉茨基大桥，经过浮士德之屋，去维尼奇纳街的研究所上班，路上不到二十分钟。
+
+那时他还没有名满天下。那要等到1919年，天文学家证实太阳会让星光拐弯，而这正是他在布拉格研究过的问题。他在这里住了十六个月，发表了十一篇论文。米列娃当年和他一起学过物理，她一直没能习惯这座城市。1912年夏天，全家搬回了苏黎世。胸像是1979年3月13日揭幕的，第二天就是他的一百岁生日。楼里现在还住着人，所以参观到大门口为止。
+
+🎁 彩蛋：在布拉格，爱因斯坦一直在琢磨一个想法：引力和加速，人是感觉不出区别的。教科书通常这样解释：一个人关在电梯里，分不清是哪一样把他压在地板上。至于这和他家楼里那部电梯有没有关系，谁也证明不了。`,
+      de: `Die Lesnická ist eine ruhige Straße mit Mietshäusern, durch die man meist nur geht, um woanders hinzukommen. Neben der Tür von Nummer 7 blickt ein Bronzekopf auf die geparkten Autos. Dieses Gesicht kennt man von Postern, Tassen und T-Shirts. Hier zeigt es einfach nur eine alte Adresse an.
+
+Albert Einstein zog im April 1911 ein, mit seiner Frau Mileva, zwei kleinen Söhnen und einem Dienstmädchen. Er war zweiunddreißig und gerade Professor an der Prager deutschen Universität geworden. Das Haus war ganz neu, und die Familie hatte zum ersten Mal im Leben elektrisches Licht. Sogar einen Aufzug gab es. Aus den Fenstern sah er gern auf den Fluss und die Brücken. Mit dem Wasser war es schwieriger, er trank es nur abgekocht. Morgens ging er über die Palacký-Brücke und am Faust-Haus vorbei zu seinem Institut in der Viničná, keine zwanzig Minuten zu Fuß.
+
+Weltberühmt war er noch nicht. Das kam erst 1919, als Astronomen bestätigten, dass die Sonne das Licht der Sterne krümmt, und genau damit hatte er sich in Prag beschäftigt. In sechzehn Monaten veröffentlichte er hier elf Arbeiten. Mileva, die einst mit ihm Physik studiert hatte, wurde in der Stadt nie heimisch, und im Sommer 1912 kehrte die Familie nach Zürich zurück. Die Büste wurde am 13. März 1979 enthüllt, einen Tag vor seinem hundertsten Geburtstag. Das Haus ist bis heute bewohnt, die Besichtigung endet also an der Haustür.
+
+🎁 Bonus: In Prag arbeitete Einstein an dem Gedanken, dass sich Schwerkraft und Beschleunigung völlig gleich anfühlen. Lehrbücher erklären das meist mit einem Menschen in einem geschlossenen Aufzug, der nicht sagen kann, was von beidem ihn auf den Boden drückt. Dass der Aufzug zu Hause etwas damit zu tun hatte, kann niemand beweisen.`,
+    },
+  },
+
+  {
+    // Sources: cs.wikipedia Moravský Krumlov (zámek), Moravský Krumlov, Slovanská epopej;
+    // mucha-epopej.cz; nasregion.cz (loan until 2031); ct24 380269 (new building at
+    // Výstaviště). Secret card, user's call 2026-12-26.
+    name: 'Moravský Krumlov Chateau',
+    slug: 'zamek-moravsky-krumlov',
+    localizedNames: { cz: 'Zámek Moravský Krumlov', zh: '摩拉维亚克鲁姆洛夫城堡', de: 'Schloss Mährisch Kromau' },
+    labels: ['chateau', 'renaissance', 'cultural', 'outside'],
+    coordinates: { lat: 49.04922182745301, lng: 16.307534163430685 },
+    rarity: 'epic',
+    xpReward: 50,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Moravsk%C3%BD_Krumlov_(z%C3%A1mek)',
+    description: {
+      en: `If you came to see bears in a castle moat, you want the other Krumlov, a long way west of here. This one is in Moravia. It has a river bend and a castle too, but far fewer tour buses, and behind its walls hang twenty enormous paintings.
+
+They are The Slav Epic, Alfons Mucha's history of the Slavs, and the largest canvases are eight metres wide. Mucha was born in Ivančice, the next town along. In 1928 he gave the whole cycle to Prague, on condition that the city put up a building for it. Prague never did. After the war the paintings came here, local people helped to restore them, and from 1963 they were on show in the castle. In 2011 and 2012 Prague took them away. In 2021 they were back. The latest loan runs until 2031, unless Prague has finished its building by then.
+
+The castle deserves a look of its own. It was built around 1240 to guard the road from Znojmo to Brno, and in the 16th century the lords of Lipá turned it into a Renaissance residence. Three sides of the courtyard are lined with arcades on every floor, and they carry the date 1562. The builder came from the lakes on the edge of Italy and stayed for good: on his tombstone in the parish church he is holding a ruler and a pair of compasses. After 1989 the castle was sold for one crown and slowly fell apart. The town bought it in 2016 and paid 135 million crowns to repair just one wing and the tower.
+
+🎁 Bonus: In the 1530s the lord of the castle was so ill that he sent for the famous doctor Paracelsus. Paracelsus moved into the tower and stayed for some time. The patient did not get better, but the doctor finished several books.`,
+      cz: `Jestli jste přijeli za medvědy v hradním příkopu, hledáte ten druhý Krumlov, daleko odtud na západ. Tenhle je na Moravě. Také má zákrut řeky a zámek, jen zájezdových autobusů je tu mnohem méně. A za jeho zdmi visí dvacet obrovských obrazů.
+
+Je to Slovanská epopej, dějiny Slovanů, jak je namaloval Alfons Mucha. Největší plátna jsou osm metrů široká. Mucha se narodil v Ivančicích, v sousedním městě. Roku 1928 celý cyklus daroval Praze pod podmínkou, že pro něj město postaví budovu. Praha ji nikdy nepostavila. Po válce se obrazy dostaly sem, místní lidé je pomáhali restaurovat a od roku 1963 se na zámku vystavovaly. V letech 2011 a 2012 si je Praha odvezla. Roku 2021 byly zpátky. Poslední výpůjčka platí do roku 2031, pokud Praha do té doby svou budovu nedostaví.
+
+Za pozornost stojí i samotný zámek. Vznikl kolem roku 1240 jako hrad, který střežil cestu ze Znojma do Brna, a v 16. století z něj páni z Lipé udělali renesanční sídlo. Tři strany nádvoří lemují arkády ve všech patrech a je na nich letopočet 1562. Stavitel přišel od jezer na okraji Itálie a už tu zůstal: na náhrobku ve farním kostele drží pravítko a kružítko. Po roce 1989 se zámek prodal za jednu korunu a pomalu chátral. Město ho koupilo roku 2016 a jen za opravu jednoho křídla s věží dalo 135 milionů korun.
+
+🎁 Bonus: Ve 30. letech 16. století byl zámecký pán tak nemocný, že si pozval slavného lékaře Paracelsa. Ten se nastěhoval do věže a nějaký čas tu zůstal. Pacient se neuzdravil, ale doktor tu dopsal několik knih.`,
+      zh: `如果你是来看护城壕里养的熊，那你找的是另一个克鲁姆洛夫，在西边，离这里远着呢。这一座在摩拉维亚，也有一道河湾和一座城堡，只是旅游大巴少得多。城堡的墙后面，挂着二十幅巨大的画。
+
+这就是阿尔丰斯·慕夏讲斯拉夫人历史的《斯拉夫史诗》，最大的几幅宽达八米。慕夏的家乡伊万契采就是隔壁的小城。1928年，他把整套画送给布拉格，条件是市里要专门为它盖一座楼。布拉格一直没盖。战后，画运到了这里，当地居民帮着修复，从1963年起在城堡里展出。2011年和2012年，布拉格把画分批接走；2021年，画又回来了。最近一次借展签到2031年，除非布拉格在那之前把楼盖好。
+
+城堡本身也值得好好看看。它建于1240年前后，原本守着从兹诺伊莫到布尔诺的大路，16世纪被利帕家族改建成文艺复兴式的府邸。庭院有三面，每一层都是拱廊，上面还刻着1562年的字样。建筑师来自意大利边上的湖区，后来就留在了这里：在教区教堂的墓碑上，他手里还拿着直尺和圆规。1989年以后，城堡以一克朗的价钱卖了出去，慢慢破败下去。2016年，镇上把它买了回来，光是修好一侧的楼和塔楼，就花了1.35亿克朗。
+
+🎁 彩蛋：16世纪30年代，城堡的主人病得很重，请来了名医帕拉塞尔苏斯。医生搬进塔楼，住了好一阵子。病人没治好，医生倒是写完了好几本书。`,
+      de: `Wer Bären im Burggraben sehen will, sucht das andere Krumlov, und das liegt weit im Westen. Dieses hier ist in Mähren. Eine Flussschleife und ein Schloss hat es auch, nur viel weniger Reisebusse. Und hinter seinen Mauern hängen zwanzig riesige Gemälde.
+
+Es ist das „Slawische Epos“, Alfons Muchas Geschichte der Slawen. Die größten Bilder sind acht Meter breit. Mucha wurde in Ivančice geboren, der Nachbarstadt. 1928 schenkte er den ganzen Zyklus der Stadt Prag, unter der Bedingung, dass sie ein eigenes Haus dafür baute. Prag tat es nie. Nach dem Krieg kamen die Bilder hierher, Einheimische halfen beim Restaurieren, und ab 1963 waren sie im Schloss zu sehen. 2011 und 2012 holte Prag sie ab. 2021 waren sie wieder da. Die jüngste Leihgabe läuft bis 2031, falls Prag sein Haus bis dahin nicht fertig hat.
+
+Auch das Schloss selbst lohnt den Blick. Es entstand um 1240 als Burg an der Straße von Znaim nach Brünn, und im 16. Jahrhundert machten die Herren von Leipa daraus eine Renaissanceresidenz. An drei Seiten des Hofes ziehen sich Arkaden durch alle Stockwerke, und an ihnen steht die Jahreszahl 1562. Der Baumeister kam von den Seen am Rand Italiens und blieb für immer: Auf seinem Grabstein in der Pfarrkirche hält er Lineal und Zirkel in der Hand. Nach 1989 wurde das Schloss für eine Krone verkauft und verfiel langsam. 2016 kaufte es die Stadt und zahlte allein für einen Flügel und den Turm 135 Millionen Kronen.
+
+🎁 Bonus: In den 1530er Jahren war der Schlossherr so krank, dass er den berühmten Arzt Paracelsus kommen ließ. Der zog in den Turm und blieb eine ganze Weile. Der Patient wurde nicht gesund, aber der Arzt schrieb mehrere Bücher fertig.`,
+    },
+  },
+
+  {
+    // Sources: cs.wikipedia Zbiroh (zámek); en.wikipedia Bethel Henry Strousberg
+    // (bankrupt 1875); zbiroh.com (history, park, opening hours). The end of
+    // Mucha's stay is 1928 everywhere, its start is given as 1910 or 1912.
+    name: 'Zbiroh Chateau',
+    slug: 'zamek-zbiroh',
+    localizedNames: { cz: 'Zámek Zbiroh', zh: '兹比罗赫城堡', de: 'Schloss Zbiroh' },
+    labels: ['chateau', 'medieval', 'historicism', 'outside'],
+    coordinates: { lat: 49.85861473349134, lng: 13.76139472303357 },
+    rarity: 'epic',
+    xpReward: 50,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Zbiroh_(z%C3%A1mek)',
+    description: {
+      en: `The castle likes to call itself the most mysterious in the country, and it has been collecting material for eight hundred years. Alchemy, Freemasons, a railway king, the SS and a secret army post have all passed through. The best evidence came out of the well, and it filled thirty lorries.
+
+A castle stood on this rock by the first half of the 13th century, and the round tower in the courtyard is left from those days. Rudolf II turned the place into a Renaissance chateau with a deer park and a vineyard. After the Battle of White Mountain it became a prison for Bohemian lords who had escaped execution. In 1868 it was bought by Bethel Henry Strousberg, known in Berlin as the railway king. He had it rebuilt in the Neo-Renaissance style you see today, and gave it a great hall with a glass roof. In 1875 he went bankrupt.
+
+An empty castle with a glass-roofed hall was exactly what Alfons Mucha needed. He rented it to paint The Slav Epic, whose largest canvases are eight metres wide, and lived here with his family until 1928. He dressed the local people in costumes, arranged them in groups and photographed them, then painted them in as ancient Slavs. During the Second World War the SS moved in. After it came the Czechoslovak army, which listened from here for NATO aircraft, and for decades no outsider was allowed near. The gates opened to the public in 2005. Now there is a hotel, a tavern, and vines on the slope again.
+
+🎁 Bonus: The well is 163 metres deep, cut by hand through very hard rock. Soldiers had thrown so much rubbish into it that clearing it took a year and a half, and pieces of motorcycle came up too. According to legend, a duck was once let down the well and turned up a few days later on a pond a kilometre away.`,
+      cz: `Zámek o sobě rád říká, že je nejzáhadnější v zemi, a materiál na to sbírá osm set let. Prošla tudy alchymie, svobodní zednáři, král železnic, SS i tajné vojenské stanoviště. Nejlepší důkazy vydala studna a naplnilo se jimi třicet nákladních aut.
+
+Hrad na téhle skále stál už v první polovině 13. století a z těch dob zbyla okrouhlá věž na nádvoří. Rudolf II. z něj udělal renesanční zámek s oborou a vinicí. Po bitvě na Bílé hoře se změnil ve vězení pro české pány, kteří unikli popravě. Roku 1868 ho koupil Bethel Henry Strousberg, kterému se v Berlíně říkalo král železnic. Dal ho přestavět do dnešní novorenesanční podoby a pořídil mu velký sál s prosklenou střechou. Roku 1875 zbankrotoval.
+
+Prázdný zámek se sálem pod skleněnou střechou, přesně to potřeboval Alfons Mucha. Pronajal si ho, aby tu namaloval Slovanskou epopej, jejíž největší plátna jsou osm metrů široká, a s rodinou tu žil až do roku 1928. Místní lidi oblékal do kostýmů, stavěl do skupin a fotografoval, a pak je maloval jako dávné Slovany. Za druhé světové války se tu usadila SS. Po ní přišla československá armáda, která odtud sledovala letadla NATO, a desítky let se sem nikdo cizí nedostal. Veřejnosti se brány otevřely až roku 2005. Dnes je tu hotel, krčma a na svahu zase roste víno.
+
+🎁 Bonus: Studna je hluboká 163 metrů a lidé ji vysekali ručně ve velmi tvrdé skále. Vojáci do ní naházeli tolik odpadu, že čištění trvalo rok a půl, a vytáhly se i kusy motocyklu. Podle pověsti do ní kdysi spustili kachnu a ta se za pár dní objevila na rybníku o kilometr dál.`,
+      zh: `这座城堡喜欢自称“全国最神秘的城堡”，为了这个名号，它攒了八百年的素材。炼金术、共济会、铁路大王、党卫军、秘密军事基地，一样都没落下。最有力的物证是从井里捞出来的，足足装了三十辆卡车。
+
+13世纪上半叶，这块岩石上就有了城堡，庭院里那座圆塔就是当年留下来的。鲁道夫二世把它改建成文艺复兴式的宫殿，还添了猎苑和葡萄园。白山战役之后，这里成了监狱，关着几位逃过死刑的波希米亚贵族。1868年，在柏林人称“铁路大王”的贝特尔·亨利·施特鲁斯贝格买下城堡，改建成今天的新文艺复兴样式，还修了一间玻璃屋顶的大厅。1875年，他破产了。
+
+一座空城堡，外加一间玻璃屋顶的大厅，正是阿尔丰斯·慕夏需要的。他租下来画《斯拉夫史诗》，最大的几幅宽达八米。他和家人在这里一直住到1928年。他给当地居民穿上戏服，摆好姿势，拍成照片，再照着画成古代的斯拉夫人。二战时，党卫军住了进来。战后又来了捷克斯洛伐克军队，在这里监听北约的飞机，几十年里外人都不得靠近。直到2005年，城堡才对公众开放。如今这里有旅馆，有酒馆，山坡上又种起了葡萄。
+
+🎁 彩蛋：城堡的井深163米，是人工在极硬的岩石里一点点凿出来的。驻军往里面扔了太多垃圾，清理花了一年半，连摩托车零件都捞了上来。传说有人把一只鸭子放进井里，几天以后，它出现在一公里外的池塘上。`,
+      de: `Das Schloss nennt sich gern das geheimnisvollste im ganzen Land, und seit achthundert Jahren sammelt es Material dafür. Alchemie, Freimaurer, ein Eisenbahnkönig, die SS und ein geheimer Armeeposten: Alles war schon da. Die besten Beweise kamen aus dem Brunnen und füllten dreißig Lastwagen.
+
+Schon in der ersten Hälfte des 13. Jahrhunderts stand auf diesem Felsen eine Burg, und der runde Turm im Hof stammt noch aus jener Zeit. Rudolf II. machte daraus ein Renaissanceschloss mit Wildgehege und Weinberg. Nach der Schlacht am Weißen Berg wurde es zum Gefängnis für böhmische Herren, die der Hinrichtung entgangen waren. 1868 kaufte es Bethel Henry Strousberg, in Berlin als Eisenbahnkönig bekannt. Er ließ es im Stil der Neorenaissance umbauen, so wie man es heute sieht, und bekam einen großen Saal mit Glasdach. 1875 war er bankrott.
+
+Ein leeres Schloss mit einem Saal unter Glas war genau das, was Alfons Mucha brauchte. Er mietete es, um das „Slawische Epos“ zu malen, dessen größte Bilder acht Meter breit sind, und lebte hier mit seiner Familie bis 1928. Die Leute aus der Gegend steckte er in Kostüme, stellte sie in Gruppen auf, fotografierte sie und malte sie dann als alte Slawen. Im Zweiten Weltkrieg zog die SS ein. Danach kam die tschechoslowakische Armee, die von hier aus nach Flugzeugen der NATO horchte, und jahrzehntelang durfte kein Fremder in die Nähe. Erst 2005 öffneten sich die Tore für Besucher. Heute gibt es ein Hotel, eine Schenke und am Hang wieder Reben.
+
+🎁 Bonus: Der Brunnen ist 163 Meter tief und von Hand in sehr harten Fels gehauen. Soldaten hatten so viel Müll hineingeworfen, dass das Ausräumen anderthalb Jahre dauerte, und auch Teile eines Motorrads kamen ans Licht. Der Sage nach ließ man einmal eine Ente in den Brunnen hinab, und ein paar Tage später schwamm sie auf einem Teich, einen Kilometer entfernt.`,
     },
   },
 ];

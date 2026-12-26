@@ -22,17 +22,18 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   king_died_of_anger: ['the-king-who-was-frightened-to-death-1419'],
   // Charles University: its founding, Hus as rector (the 1409 decree is told
   // there) and the 1654 merger, and the first chair of Czech (1791), Bolzano's dismissal (1819). Add 1882, 1939 and 1989 when those eras exist.
-  alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654', 'the-crown-comes-home-1791', 'a-christmas-present-from-the-emperor-1819', 'the-university-gets-a-divorce-1882'],
+  alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654', 'the-crown-comes-home-1791', 'a-christmas-present-from-the-emperor-1819', 'the-university-gets-a-divorce-1882', 'the-other-madmen-1911'],
   // The people on the banknotes. Add Masaryk, Emmy Destinn and Palacký's farewell (1876) when they are written.
   wallet_celebrities: ['father-of-the-fatherland-1378', 'comenius-last-years-1656', 'thank-you-but-i-am-not-a-german-1848', 'the-woman-on-the-five-hundred-1862', 'farewell-to-the-father-of-the-nation-1876'],
   hundred_days_of_constitution: ['bread-and-a-constitution-1848', 'revolution-at-the-baths-1848', 'they-say-it-was-in-german-1848', 'after-the-mass-1848', 'straw-on-the-wheels-1848'],
-  art_lover: ['the-nobles-open-a-gallery-1796', 'twelve-months-on-the-clock-1866'],
+  art_lover: ['the-nobles-open-a-gallery-1796', 'twelve-months-on-the-clock-1866', 'mucha-free-of-charge-1912'],
   // "A dictionary, a history, a theatre, a museum": add those events when they are written.
   truth_prevails: ['short-of-words-1805', 'ancient-poems-freshly-written-1817', 'as-if-there-were-no-museum-1818', 'even-if-i-were-the-last-1819', 'two-languages-at-the-mill-1816', 'where-is-my-home-1834', 'not-czech-enough-1836', 'from-a-to-z-1839', 'dancing-in-czech-1840', 'the-censor-writes-history-too-1845', 'thank-you-but-i-am-not-a-german-1848', 'the-woman-on-the-five-hundred-1862', 'gentlemen-next-door-1865', 'everyone-brings-a-stone-1868', 'a-meeting-on-the-mountain-1868', 'two-debts-1871', 'farewell-to-the-father-of-the-nation-1876', 'my-homeland-1874', 'tales-of-the-lesser-town-1878', 'one-fire-two-openings-1881', 'patriotic-fakes-1886', 'convicted-by-prejudice-1899'],
   lesser_town_not_less: ['tales-of-the-lesser-town-1878'],
   // Czechs and Germans in one city. Add 1848, the university split of 1882, the German theatre of 1888 and 1945 when those events exist.
-  bohmische_dorfer: ['two-languages-at-the-mill-1816', 'a-christmas-present-from-the-emperor-1819', 'call-me-brother-1862', 'twelve-months-on-the-clock-1866', 'the-exhibition-without-the-germans-1891', 'from-shouting-to-martial-law-1897'],
+  bohmische_dorfer: ['two-languages-at-the-mill-1816', 'a-christmas-present-from-the-emperor-1819', 'call-me-brother-1862', 'twelve-months-on-the-clock-1866', 'the-exhibition-without-the-germans-1891', 'from-shouting-to-martial-law-1897', 'the-other-madmen-1911'],
   prague_understands_me: ['my-praguers-understand-me-1787', 'prague-says-goodbye-to-mozart-1791', 'beethoven-didnt-turn-up-1812', 'my-homeland-1874', 'one-fire-two-openings-1881', 'from-prague-to-new-york-1892'],
   golem_in_the_attic: ['knocked-down-and-started-again-1893', 'convicted-by-prejudice-1899'],
+  metamorphosis: ['the-metamorphosis-1912'],
   little_eiffel: ['the-exhibition-without-the-germans-1891'],
 };

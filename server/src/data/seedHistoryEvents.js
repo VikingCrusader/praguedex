@@ -22949,7 +22949,7 @@ export const historyEvents = [
     summary: {
       en: "In the spring of 1462 George finally sent Rome the embassy of obedience that every new Catholic king owed the pope. It was a carefully mixed party: the Catholic chancellor Prokop of Rabštejn, George's trusted friend Zdeněk Kostka of Postupice, and the Utraquist priest Václav Koranda.\n\nIn Rome they were joined by Fantino de Valle, a Dalmatian lawyer who served as George's own representative at the papal court. Besides their obedience, they brought one request: please confirm the Compacts.\n\nOn 31 March 1462, in a public consistory, Pius II gave his answer. The Compacts were void. Communion under both kinds was forbidden, and the king, his family and the whole nation were to give up the chalice.\n\nSo the man who had once worked for the Council of Basel tore up the most famous thing Basel had ever signed.\n\nThe two readings of the [[link:a-king-of-our-own-1458]]coronation-eve oath[[/link]] had finally met head-on. [[b]]Rome believed George had promised long ago to give up the chalice and was simply being reminded; George believed he had never promised anything of the kind.[[/b]]\n\nThe envoys came home with the bad news. Fantino stayed behind, and when he reached Prague that summer he came as the pope's legate. It was George's own envoys who had suggested him for the job, because he spoke Czech and could talk to the king without an interpreter. The man George had paid to speak for him in Rome now spoke for Rome.\n\nOn 12 August 1462 George opened a diet at the King's Court, his residence in Prague's Old Town. Catholic lords and bishops sat there alongside Utraquists. First the king read out his own coronation oath, to show that it took the chalice for granted rather than abolishing it.\n\nThen he told them plainly: [[b]]he had been born to communion in both kinds and raised in it, he would hold to it, and he, his wife and his children would live and die with it.[[/b]] He would not, he said, sell his faith for a kingdom.\n\nThe next day Fantino had his turn. He accused the king of breaking his oath, told him to obey the pope, to send his Utraquist priests away and to take communion in one kind with his family, and threatened him with the loss of his crown, all in front of the assembly, as if lecturing a disobedient schoolboy rather than a crowned king.\n\nOn 14 August George called him before the royal council to account for his work as the king's representative in Rome. Fantino replied that he had served the king only for as long as he hoped the king would keep his promises to the Holy See. At that George lost his temper and drew his sword on him.\n\nThe council found Fantino an unfaithful servant who deserved death. George spared his life out of respect for the pope and sent him to prison instead, first in the Old Town Hall, later at Poděbrady. He was not locking up a papal legate, George explained, but his own representative who had betrayed his master. Fantino was let out on 27 October, after the emperor and Duke Louis of Bavaria asked for it.\n\nAlmost five hundred years later, Alfons Mucha chose this very scene for one of the canvases of his Slav Epic.\n\nThat autumn brought a twist. In Vienna, Emperor [[link:the-stolen-crown-1440]]Frederick III[[/link]] was besieged in his own castle by the Viennese and by his own brother, Albert VI, with his wife and his three-year-old son Maximilian shut in with him, and food running low. The only ruler who came to help was George. In November he marched to Vienna with a Bohemian army, relieved the castle and then talked the two brothers into a peace.\n\nSo in the same few months the heretic king had jailed the pope's legate and rescued the emperor. Frederick was grateful. Rome was not impressed.\n\nGeorge knew what would come next. [[b]]With the Compacts gone, his Utraquists were heretics in Rome's eyes once again, however well they got along with the Catholics at home.[[/b]]\n\nSooner or later the pope would call a crusade against him. He did not intend to sit and wait for it.\n\nInstead he came up with an idea that no king of his time had tried, and he meant to send it to every king in Europe.",
       cz: "Na jaře 1462 vyslal Jiří konečně do Říma obedienční poselstvo, které každý nový katolický král dlužil papeži. Bylo pečlivě namíchané: katolický kancléř Prokop z Rabštejna, Jiřího věrný přítel Zdeněk Kostka z Postupic a kališnický kněz Václav Koranda.\n\nV Římě se k nim přidal Fantin de Valle, dalmatský právník, který u papežské kurie zastupoval přímo Jiřího. Kromě slibu poslušnosti vezli jedinou prosbu: potvrďte, prosím, kompaktáta.\n\n31. března 1462 dal Pius II. na veřejné konzistoři odpověď. Kompaktáta jsou neplatná. Přijímání pod obojí je zakázáno a král, jeho rodina i celý národ se mají kalicha vzdát.\n\nMuž, který kdysi pracoval pro basilejský koncil, tak roztrhal nejslavnější věc, jakou kdy Basilej podepsala.\n\nDva výklady [[link:a-king-of-our-own-1458]]přísahy z předvečera korunovace[[/link]] se konečně srazily čelem. [[b]]Řím věřil, že Jiří už dávno slíbil kalicha se vzdát a teď mu to jen připomínají; Jiří věřil, že nic takového nikdy neslíbil.[[/b]]\n\nVyslanci se vrátili domů se špatnou zprávou. Fantin zůstal v Římě, a když v létě dorazil do Prahy, přijel jako papežský legát. Navrhli ho na to sami Jiřího vyslanci, protože uměl česky a mohl s králem mluvit bez tlumočníka. Muž, kterého Jiří platil, aby za něj mluvil v Římě, teď mluvil za Řím.\n\n12. srpna 1462 zahájil Jiří sněm na Králově dvoře, svém sídle na pražském Starém Městě. Katoličtí páni a biskupové tu seděli vedle kališníků. Král nejdřív přečetl svou korunovační přísahu, aby ukázal, že kalich spíš předpokládá, než ruší.\n\nPak jim jasně řekl: [[b]]pod obojí se narodil a v něm vyrostl, při něm zůstane a on, jeho manželka i jeho děti s ním budou žít i umírat.[[/b]] Svou víru prý za království neprodá.\n\nDruhý den přišel na řadu Fantin. Obvinil krále z křivé přísahy, vyzval ho k poslušnosti papeži, aby propustil své kališnické kněze a s rodinou přijímal pod jednou, a pohrozil mu ztrátou koruny, to vše před shromážděním, jako by kázal neposlušnému školákovi, a ne korunovanému králi.\n\n14. srpna ho Jiří předvolal před královskou radu, aby složil účet ze své služby královského zástupce v Římě. Fantin odpověděl, že králi sloužil jen potud, pokud doufal, že král dodrží své sliby Svaté stolici. Tu se Jiří rozlítil a tasil na něj meč.\n\nRada uznala Fantina za nevěrného služebníka hodného smrti. Jiří mu z ohledu na papeže život daroval a poslal ho místo toho do vězení, nejdřív na Staroměstskou radnici, později do Poděbrad. Nezavírá prý papežského legáta, vysvětloval Jiří, ale svého vlastního zástupce, který zradil svého pána. Fantin se dostal na svobodu 27. října, na přímluvu císaře a bavorského vévody Ludvíka.\n\nSkoro o pět set let později si právě tuto scénu vybral Alfons Mucha pro jedno z pláten své Slovanské epopeje.\n\nPodzim přinesl zvrat. Ve Vídni obléhali Vídeňané a jeho vlastní bratr Albrecht VI. císaře [[link:the-stolen-crown-1440]]Fridricha III.[[/link]] v jeho vlastním hradě a s ním byla zavřená i jeho manželka a tříletý syn Maxmilián, zatímco docházelo jídlo. Jediný panovník, který přišel na pomoc, byl Jiří. V listopadu přitáhl s českým vojskem k Vídni, hrad vysvobodil a pak oba bratry přiměl k míru.\n\nBěhem pár měsíců tak kacířský král uvěznil papežova legáta a zachránil císaře. Fridrich byl vděčný. Řím ohromený nebyl.\n\nJiří věděl, co přijde dál. [[b]]Se zrušením kompaktát byli jeho kališníci v očích Říma znovu kacíři, ať spolu s katolíky doma vycházeli sebelépe.[[/b]]\n\nDřív nebo později papež vyhlásí proti němu křížovou výpravu. Nehodlal na ni čekat se založenýma rukama.\n\nMísto toho přišel s nápadem, o jaký se žádný král jeho doby ještě nepokusil, a chtěl ho poslat všem králům Evropy.",
-      zh: "1462年春天，伊日终于向罗马派出了“效忠使团”，这是每位新登基的天主教国王都欠教皇的一份礼数。使团的人选搭配得很用心：天主教徒的首相拉布什泰因的普罗科普，伊日的老朋友波斯图皮采的兹德涅克·科斯特卡，还有圣杯派神父瓦茨拉夫·科兰达。\n\n到了罗马，又加上了范蒂诺·德·瓦莱，一位达尔马提亚出身的法学家，是伊日自己派驻教廷的代理人。除了表示效忠，他们只带了一个请求：请确认《协定》。\n\n1462年3月31日，庇护二世在公开的枢机会议上给出了答复：《协定》无效。领圣杯从此禁止，国王、他的家人和整个民族都必须放弃圣杯。\n\n于是，这个当年在巴塞尔公会议当过差的人，亲手撕掉了巴塞尔签过的最有名的一份文件。\n\n[[link:a-king-of-our-own-1458]]加冕前夜那份誓言[[/link]]的两种理解，终于正面撞上了。[[b]]罗马认为伊日早就答应过要放弃圣杯，现在只是提醒他兑现；伊日则认为，自己从来没答应过这种事。[[/b]]\n\n使节们带着坏消息回了国。范蒂诺却留在了罗马，等他夏天再到布拉格时，身份已经变成了教皇的使节。推荐他当这个使节的，还正是伊日自己的使团，理由是他会说捷克语，跟国王谈话用不着翻译。伊日花钱请他在罗马替自己说话，如今他却替罗马说话来了。\n\n1462年8月12日，伊日在老城的“国王宫廷”，也就是他在布拉格的行宫，召开了议会。天主教贵族、主教和圣杯派坐在同一个大厅里。国王先当众念了一遍自己的加冕誓词，说明这份誓词默认了圣杯，而不是要废掉它。\n\n接着，他对众人说得明明白白：[[b]]他生来就领圣杯，也是领着圣杯长大的，他会守住它；他自己，还有他的妻子和孩子，都要和圣杯同生共死。[[/b]]他还说，他不会为了一个王国出卖自己的信仰。\n\n第二天轮到范蒂诺发言。他指责国王违背誓言，要他服从教皇，把圣杯派神父赶走，全家改领一种圣餐，还威胁说国王会因此丢掉王冠。这一切都是当着满堂的人说的，训国王就像训一个不听话的学生，而不是一位戴了王冠的国王。\n\n8月14日，伊日把他叫到御前会议上，要他交代自己当国王驻罗马代理人期间都干了些什么。范蒂诺回答说，他替国王办事，只到他还指望国王兑现对教廷的承诺为止。伊日勃然大怒，当场拔剑指向了他。\n\n御前会议判定范蒂诺是个不忠的仆人，罪当处死。伊日看在教皇的面子上饶了他一命，改判关押，先关在老城市政厅，后来又押到波杰布拉迪。照伊日的说法，他关的不是教皇的使节，而是自己手下一个背叛了主人的代理人。直到10月27日，经皇帝和巴伐利亚公爵路德维希说情，范蒂诺才被放了出来。\n\n差不多五百年后，阿尔丰斯·穆夏把这一幕画进了他的《斯拉夫史诗》。\n\n到了秋天，剧情又拐了个弯。在维也纳，皇帝[[link:the-stolen-crown-1440]]腓特烈三世[[/link]]被维也纳市民和他的亲弟弟阿尔布雷希特六世围困在自己的城堡里，皇后和三岁的儿子马克西米利安也被困在里面，粮食眼看就要吃完了。唯一赶来救驾的君主，就是伊日。11月，他率领波希米亚军队开到维也纳，给城堡解了围，又说服兄弟俩讲和。\n\n短短几个月里，这位“异端”国王一边把教皇的使节关进了大牢，一边把皇帝从围城里救了出来。腓特烈很感激，罗马却一点也不领情。\n\n伊日知道接下来会发生什么。[[b]]《协定》一作废，圣杯派在罗马眼里又成了异端，不管他们在波希米亚国内和天主教徒相处得多么融洽。[[/b]]\n\n教皇迟早要号召一场针对他的十字军。他可不打算坐等。\n\n他想出了一个当时还没有哪位国王试过的主意，而且打算把它送到欧洲每一位国王的手上。",
+      zh: "1462年春天，伊日终于向罗马派出了“效忠使团”，这是每位新登基的天主教国王都欠教皇的一份礼数。使团的人选搭配得很用心：天主教徒的首相拉布什泰因的普罗科普，伊日的老朋友波斯图皮采的兹德涅克·科斯特卡，还有圣杯派神父瓦茨拉夫·科兰达。\n\n到了罗马，又加上了范蒂诺·德·瓦莱，一位达尔马提亚出身的法学家，是伊日自己派驻教廷的代理人。除了表示效忠，他们只带了一个请求：请确认《协定》。\n\n1462年3月31日，庇护二世在公开的枢机会议上给出了答复：《协定》无效。领圣杯从此禁止，国王、他的家人和整个民族都必须放弃圣杯。\n\n于是，这个当年在巴塞尔公会议当过差的人，亲手撕掉了巴塞尔签过的最有名的一份文件。\n\n[[link:a-king-of-our-own-1458]]加冕前夜那份誓言[[/link]]的两种理解，终于正面撞上了。[[b]]罗马认为伊日早就答应过要放弃圣杯，现在只是提醒他兑现；伊日则认为，自己从来没答应过这种事。[[/b]]\n\n使节们带着坏消息回了国。范蒂诺却留在了罗马，等他夏天再到布拉格时，身份已经变成了教皇的使节。推荐他当这个使节的，还正是伊日自己的使团，理由是他会说捷克语，跟国王谈话用不着翻译。伊日花钱请他在罗马替自己说话，如今他却替罗马说话来了。\n\n1462年8月12日，伊日在老城的“国王宫廷”，也就是他在布拉格的行宫，召开了议会。天主教贵族、主教和圣杯派坐在同一个大厅里。国王先当众念了一遍自己的加冕誓词，说明这份誓词默认了圣杯，而不是要废掉它。\n\n接着，他对众人说得明明白白：[[b]]他生来就领圣杯，也是领着圣杯长大的，他会守住它；他自己，还有他的妻子和孩子，都要和圣杯同生共死。[[/b]]他还说，他不会为了一个王国出卖自己的信仰。\n\n第二天轮到范蒂诺发言。他指责国王违背誓言，要他服从教皇，把圣杯派神父赶走，全家改领一种圣餐，还威胁说国王会因此丢掉王冠。这一切都是当着满堂的人说的，训国王就像训一个不听话的学生，而不是一位戴了王冠的国王。\n\n8月14日，伊日把他叫到御前会议上，要他交代自己当国王驻罗马代理人期间都干了些什么。范蒂诺回答说，他替国王办事，只到他还指望国王兑现对教廷的承诺为止。伊日勃然大怒，当场拔剑指向了他。\n\n御前会议判定范蒂诺是个不忠的仆人，罪当处死。伊日看在教皇的面子上饶了他一命，改判关押，先关在老城市政厅，后来又押到波杰布拉迪。照伊日的说法，他关的不是教皇的使节，而是自己手下一个背叛了主人的代理人。直到10月27日，经皇帝和巴伐利亚公爵路德维希说情，范蒂诺才被放了出来。\n\n差不多五百年后，阿尔丰斯·慕夏把这一幕画进了他的《斯拉夫史诗》。\n\n到了秋天，剧情又拐了个弯。在维也纳，皇帝[[link:the-stolen-crown-1440]]腓特烈三世[[/link]]被维也纳市民和他的亲弟弟阿尔布雷希特六世围困在自己的城堡里，皇后和三岁的儿子马克西米利安也被困在里面，粮食眼看就要吃完了。唯一赶来救驾的君主，就是伊日。11月，他率领波希米亚军队开到维也纳，给城堡解了围，又说服兄弟俩讲和。\n\n短短几个月里，这位“异端”国王一边把教皇的使节关进了大牢，一边把皇帝从围城里救了出来。腓特烈很感激，罗马却一点也不领情。\n\n伊日知道接下来会发生什么。[[b]]《协定》一作废，圣杯派在罗马眼里又成了异端，不管他们在波希米亚国内和天主教徒相处得多么融洽。[[/b]]\n\n教皇迟早要号召一场针对他的十字军。他可不打算坐等。\n\n他想出了一个当时还没有哪位国王试过的主意，而且打算把它送到欧洲每一位国王的手上。",
       de: "Im Frühjahr 1462 schickte Georg Rom endlich die Obödienzgesandtschaft, die jeder neue katholische König dem Papst schuldete. Sie war sorgfältig gemischt: der katholische Kanzler Prokop von Rabštejn, Georgs Vertrauter Zdeněk Kostka von Postupice und der utraquistische Priester Václav Koranda.\n\nIn Rom stieß Fantino de Valle zu ihnen, ein dalmatinischer Jurist, der als Georgs eigener Vertreter am päpstlichen Hof diente. Neben ihrem Gehorsam brachten sie eine Bitte mit: Bitte bestätigt die Kompaktaten.\n\nAm 31. März 1462 gab Pius II. in einem öffentlichen Konsistorium seine Antwort. Die Kompaktaten seien nichtig. Die Kommunion unter beiderlei Gestalt sei verboten, und der König, seine Familie und das ganze Volk hätten den Kelch aufzugeben.\n\nSo zerriss der Mann, der einst für das Konzil von Basel gearbeitet hatte, das Berühmteste, was Basel je unterschrieben hatte.\n\nDie beiden Lesarten des [[link:a-king-of-our-own-1458]]Eides am Krönungsvorabend[[/link]] waren endlich frontal aufeinandergeprallt. [[b]]Rom glaubte, Georg habe längst versprochen, den Kelch aufzugeben, und werde nur daran erinnert; Georg glaubte, er habe nie etwas dergleichen versprochen.[[/b]]\n\nDie Gesandten kamen mit der schlechten Nachricht heim. Fantino blieb zurück, und als er im Sommer Prag erreichte, kam er als Legat des Papstes. Es waren Georgs eigene Gesandte gewesen, die ihn für die Aufgabe vorgeschlagen hatten, weil er Tschechisch sprach und ohne Dolmetscher mit dem König reden konnte. Der Mann, den Georg dafür bezahlt hatte, in Rom für ihn zu sprechen, sprach jetzt für Rom.\n\nAm 12. August 1462 eröffnete Georg einen Landtag im Königshof, seiner Residenz in der Prager Altstadt. Katholische Herren und Bischöfe saßen dort neben Utraquisten. Zuerst verlas der König seinen eigenen Krönungseid, um zu zeigen, dass dieser den Kelch voraussetzte, statt ihn abzuschaffen.\n\nDann sagte er ihnen klar: [[b]]Er sei zur Kommunion unter beiderlei Gestalt geboren und darin erzogen, er werde daran festhalten, und er, seine Frau und seine Kinder würden damit leben und sterben.[[/b]] Er werde, sagte er, seinen Glauben nicht für ein Königreich verkaufen.\n\nAm nächsten Tag war Fantino an der Reihe. Er beschuldigte den König des Eidbruchs, befahl ihm, dem Papst zu gehorchen, seine utraquistischen Priester fortzuschicken und mit seiner Familie unter einer Gestalt zu kommunizieren, und drohte ihm mit dem Verlust seiner Krone, alles vor der Versammlung, als halte er einem ungehorsamen Schuljungen eine Predigt statt einem gekrönten König.\n\nAm 14. August rief Georg ihn vor den königlichen Rat, um über seine Arbeit als Vertreter des Königs in Rom Rechenschaft abzulegen. Fantino antwortete, er habe dem König nur so lange gedient, wie er hoffte, der König werde seine Versprechen gegenüber dem Heiligen Stuhl halten. Da verlor Georg die Beherrschung und zog das Schwert gegen ihn.\n\nDer Rat befand Fantino für einen untreuen Diener, der den Tod verdiene. Georg schonte sein Leben aus Achtung vor dem Papst und ließ ihn stattdessen einsperren, zuerst im Altstädter Rathaus, später in Poděbrady. Er sperre keinen päpstlichen Legaten ein, erklärte Georg, sondern seinen eigenen Vertreter, der seinen Herrn verraten habe. Fantino kam am 27. Oktober frei, nachdem der Kaiser und Herzog Ludwig von Bayern darum gebeten hatten.\n\nFast fünfhundert Jahre später wählte Alfons Mucha genau diese Szene für eines der Gemälde seines Slawischen Epos.\n\nDer Herbst brachte eine Wendung. In Wien wurde Kaiser [[link:the-stolen-crown-1440]]Friedrich III.[[/link]] in seiner eigenen Burg von den Wienern und von seinem eigenen Bruder Albrecht VI. belagert, mit seiner Frau und seinem dreijährigen Sohn Maximilian eingeschlossen und knapp an Lebensmitteln. Der einzige Herrscher, der zu Hilfe kam, war Georg. Im November marschierte er mit einem böhmischen Heer nach Wien, entsetzte die Burg und redete die beiden Brüder dann in einen Frieden hinein.\n\nSo hatte der Ketzerkönig in denselben paar Monaten den Legaten des Papstes eingesperrt und den Kaiser gerettet. Friedrich war dankbar. Rom war nicht beeindruckt.\n\nGeorg wusste, was als Nächstes kommen würde. [[b]]Ohne die Kompaktaten waren seine Utraquisten in Roms Augen wieder Ketzer, wie gut sie zu Hause auch mit den Katholiken auskamen.[[/b]]\n\nFrüher oder später würde der Papst einen Kreuzzug gegen ihn ausrufen. Er hatte nicht vor, herumzusitzen und darauf zu warten.\n\nStattdessen kam er auf eine Idee, die kein König seiner Zeit versucht hatte, und er wollte sie jedem König in Europa schicken.",
     },
     relatedLandmarks: [
@@ -22989,7 +22989,7 @@ export const historyEvents = [
           description: {
             en: "Alfons Mucha's Slav Epic canvas of this scene: The Hussite King Jiří of Poděbrady, \"Treaties Are to Be Respected\"",
             cz: "Plátno Alfonse Muchy ze Slovanské epopeje zachycující tuto scénu: Husitský král Jiří z Poděbrad (Smlouvy se mají dodržovat)",
-            zh: "穆夏《斯拉夫史诗》中描绘这一幕的画作：《胡斯派国王波杰布拉德的伊日：条约必须遵守》",
+            zh: "慕夏《斯拉夫史诗》中描绘这一幕的画作：《胡斯派国王波杰布拉德的伊日：条约必须遵守》",
             de: "Alfons Muchas Gemälde dieser Szene aus dem Slawischen Epos: Der Hussitenkönig Georg von Poděbrady, „Verträge sind zu halten“",
           },
           url: "https://www.muchafoundation.org/gallery/browse-works/object/224",
@@ -34698,7 +34698,7 @@ export const historyEvents = [
     "summary": {
       "en": "Comenius had [[link:convert-or-leave-1627]]left Bohemia[[/link]] in 1628 and settled in Leszno, a small town in western Poland. For almost thirty years it was the exiled Brethren's home: their school, their printing press, their church. From 1648 Comenius was their bishop.\n\nIn 1655 Sweden invaded Poland. Its king was now Charles X Gustav, the same Charles Gustav who had [[link:holding-the-bridge-1648]]besieged Prague[[/link]] seven years before. Comenius hoped a Protestant king might yet turn the war around for the exiles, and he wrote him a Latin panegyric, printed in Leszno without the author's name.\n\nThe Poles did not forget. In the spring of 1656, after the Swedes had pulled out, Polish troops took Leszno and the town burned for three days. Comenius escaped with his life. His house, his library and his manuscripts stayed behind.\n\nAmong them was the work of his life: the Treasure of the Czech Language, a vast dictionary that he had been gathering for decades, word by word, from books and from the mouths of ordinary people. It was nearly ready for the printer. Nothing of it survived. [[b]]The greatest dictionary of Czech ever attempted burned in a Polish town, and its author had not been allowed home for twenty-eight years.[[/b]]\n\nThat summer he reached Amsterdam, where a rich merchant, Laurens de Geer, took him in. On 31 August he wrote to a friend in London:\n\n[[quote:0]]\n\nIn Amsterdam Comenius did what he had always done: he wrote schoolbooks. In 1658 Orbis pictus, \"The World in Pictures\", came out in Nuremberg. Every page had a woodcut and, beside it, the names of the things in the picture, in Latin and German. It was one of the first picture books ever made for children, and for some two hundred years children all over Europe learned from it. It begins like this:\n\n[[quote:1]]\n\nHe was not the only Czech whose voice now carried further abroad than at home. Václav Hollar, born in Prague in 1607, had left after White Mountain and ended up in London, etching everything he saw. On a visit in 1636 he drew Prague from the hill above the Lesser Town, and in 1649 he published it in Antwerp as the largest view of the city of its age. In 1666 he drew London before and after its Great Fire.\n\nComenius died in Amsterdam on 15 November 1670 and was buried in Naarden, a small fortress town nearby. Much later Alfons Mucha painted him in his last days, sitting on the Dutch shore while a lantern burns low on the sand.\n\nIn Bohemia his Czech books, among them The Labyrinth of the World and the Paradise of the Heart, written in 1623, were heretics' books and could not be read openly. More than a century after his death, when a handful of scholars set out to bring the Czech language back to life, they found him again. One of them called the Labyrinth \"one of the most beautiful books in the whole of Czech literature\".\n\nHis dictionary had burned in Leszno. The Czech he wrote outlived it.",
       "cz": "Komenský [[link:convert-or-leave-1627]]opustil Čechy[[/link]] roku 1628 a usadil se v Lešně, malém městě v západním Polsku. Skoro třicet let tu měli exuloví bratři svůj domov: školu, tiskárnu, sbor. Od roku 1648 byl Komenský jejich biskupem.\n\nRoku 1655 vtrhli do Polska Švédové. Jejich králem byl teď Karel X. Gustav, týž Karel Gustav, který před sedmi lety [[link:holding-the-bridge-1648]]obléhal Prahu[[/link]]. Komenský doufal, že protestantský král by mohl válku ještě obrátit ve prospěch exulantů, a napsal mu latinský panegyrik, vytištěný v Lešně bez jména autora.\n\nPoláci nezapomněli. Na jaře 1656, když Švédové odtáhli, polská vojska Lešno dobyla a město hořelo tři dny. Komenský vyvázl jen se životem. Dům, knihovna i rukopisy zůstaly za ním.\n\nMezi nimi bylo dílo jeho života: Poklad jazyka českého, obrovský slovník, který desítky let sbíral slovo po slovu z knih i z úst prostých lidí. Byl už skoro připravený do tisku. Nezbylo z něj nic. [[b]]Největší slovník češtiny, o jaký se kdy kdo pokusil, shořel v polském městečku, a jeho autor se už dvacet osm let nesměl vrátit domů.[[/b]]\n\nV létě dorazil do Amsterdamu, kde ho přijal bohatý kupec Laurens de Geer. Dne 31. srpna napsal příteli do Londýna:\n\n[[quote:0]]\n\nV Amsterdamu dělal Komenský to, co vždycky: psal učebnice. Roku 1658 vyšel v Norimberku Orbis pictus, „Svět v obrazech“. Na každé stránce byl dřevoryt a vedle něj jména věcí na obrázku, latinsky a německy. Byla to jedna z prvních obrázkových knih pro děti vůbec a asi dvě stě let se z ní učily děti po celé Evropě. Začíná takto:\n\n[[quote:1]]\n\nNebyl jediný Čech, jehož hlas teď nesl dál v cizině než doma. Václav Hollar, narozený roku 1607 v Praze, odešel po Bílé hoře a skončil v Londýně, kde ryl do mědi všechno, co viděl. Při návštěvě roku 1636 nakreslil Prahu z návrší nad Malou Stranou a roku 1649 ji vydal v Antverpách jako největší pohled na město své doby. Roku 1666 kreslil Londýn před velkým požárem a po něm.\n\nKomenský zemřel v Amsterdamu 15. listopadu 1670 a byl pohřben v Naardenu, malém pevnostním městě nedaleko. Mnohem později ho Alfons Mucha namaloval v posledních dnech, jak sedí na holandském břehu a v písku dohasíná lucerna.\n\nV Čechách byly jeho české knihy, mezi nimi Labyrint světa a ráj srdce, sepsaný roku 1623, knihami kacíře a otevřeně se číst nesměly. Víc než sto let po jeho smrti, když se hrstka učenců pustila do křísení českého jazyka, objevili ho znovu. Jeden z nich o Labyrintu napsal, že „jest jedna z nejpěknějších knih celé literatury české“.\n\nJeho slovník shořel v Lešně. Čeština, kterou psal, ho přežila.",
-      "zh": "夸美纽斯1628年[[link:convert-or-leave-1627]]离开波希米亚[[/link]]，在波兰西部的小城莱什诺住了下来。近三十年里，这里就是流亡的弟兄会的家：他们的学校、印刷所、教会都在这里。从1648年起，夸美纽斯是他们的主教。\n\n1655年，瑞典人打进了波兰。瑞典这时的国王是卡尔十世·古斯塔夫，就是七年前[[link:holding-the-bridge-1648]]围攻布拉格[[/link]]的那个卡尔·古斯塔夫。夸美纽斯盼着这位新教国王能替流亡者扭转局面，给他写了一篇拉丁文颂词，在莱什诺印了出来，没署名。\n\n波兰人记住了这笔账。1656年春天，瑞典人一撤，波兰军队就攻进了莱什诺，全城烧了三天。夸美纽斯捡回了一条命，房子、藏书和手稿全都留在了火里。\n\n其中有他一辈子的心血：《捷克语宝库》，一部庞大的词典。几十年来，他一个词一个词地攒，有的从书里来，有的从老百姓嘴里来。书稿差不多可以付印了，结果一页也没剩下。[[b]]史上最宏大的一部捷克语词典，烧毁在一座波兰小城里，而它的作者，已经二十八年不能回家了。[[/b]]\n\n那年夏天，他到了阿姆斯特丹，一位富商德·吉尔收留了他。8月31日，他给伦敦的一位朋友写信说：\n\n[[quote:0]]\n\n在阿姆斯特丹，夸美纽斯还是做他一直在做的事：写课本。1658年，《世界图解》在纽伦堡出版。每一页都有一幅木刻画，旁边用拉丁文和德文写着画里各样东西的名字。这是最早专门给孩子做的图画书之一，此后两百年左右，全欧洲的孩子都用它念书。书是这样开头的：\n\n[[quote:1]]\n\n在国外说话比在家乡更有人听的捷克人，不止他一个。霍拉尔1607年生在布拉格，白山之后离开，最后落脚伦敦，看见什么就刻什么。1636年回乡时，他从小城上方的山坡画下了布拉格，1649年在安特卫普出版，是当时最大的一幅布拉格全景图。1666年，他又画下了伦敦大火前后的样子。\n\n1670年11月15日，夸美纽斯在阿姆斯特丹去世，葬在附近的要塞小城纳尔登。很久以后，穆夏画下了他最后的日子：他坐在荷兰的海边，沙地上一盏灯笼，快要燃尽了。\n\n在波希米亚，他用捷克语写的书，比如1623年写成的《世界迷宫与心的天堂》，都是异端的书，不能公开读。他去世一百多年后，有几位学者立志让捷克语重新活过来，又把他找了回来。其中一位说，《世界迷宫》是“整个捷克文学里最美的书之一”。\n\n他的词典烧在了莱什诺，可他用捷克语写下的那些话，比词典活得更久。",
+      "zh": "夸美纽斯1628年[[link:convert-or-leave-1627]]离开波希米亚[[/link]]，在波兰西部的小城莱什诺住了下来。近三十年里，这里就是流亡的弟兄会的家：他们的学校、印刷所、教会都在这里。从1648年起，夸美纽斯是他们的主教。\n\n1655年，瑞典人打进了波兰。瑞典这时的国王是卡尔十世·古斯塔夫，就是七年前[[link:holding-the-bridge-1648]]围攻布拉格[[/link]]的那个卡尔·古斯塔夫。夸美纽斯盼着这位新教国王能替流亡者扭转局面，给他写了一篇拉丁文颂词，在莱什诺印了出来，没署名。\n\n波兰人记住了这笔账。1656年春天，瑞典人一撤，波兰军队就攻进了莱什诺，全城烧了三天。夸美纽斯捡回了一条命，房子、藏书和手稿全都留在了火里。\n\n其中有他一辈子的心血：《捷克语宝库》，一部庞大的词典。几十年来，他一个词一个词地攒，有的从书里来，有的从老百姓嘴里来。书稿差不多可以付印了，结果一页也没剩下。[[b]]史上最宏大的一部捷克语词典，烧毁在一座波兰小城里，而它的作者，已经二十八年不能回家了。[[/b]]\n\n那年夏天，他到了阿姆斯特丹，一位富商德·吉尔收留了他。8月31日，他给伦敦的一位朋友写信说：\n\n[[quote:0]]\n\n在阿姆斯特丹，夸美纽斯还是做他一直在做的事：写课本。1658年，《世界图解》在纽伦堡出版。每一页都有一幅木刻画，旁边用拉丁文和德文写着画里各样东西的名字。这是最早专门给孩子做的图画书之一，此后两百年左右，全欧洲的孩子都用它念书。书是这样开头的：\n\n[[quote:1]]\n\n在国外说话比在家乡更有人听的捷克人，不止他一个。霍拉尔1607年生在布拉格，白山之后离开，最后落脚伦敦，看见什么就刻什么。1636年回乡时，他从小城上方的山坡画下了布拉格，1649年在安特卫普出版，是当时最大的一幅布拉格全景图。1666年，他又画下了伦敦大火前后的样子。\n\n1670年11月15日，夸美纽斯在阿姆斯特丹去世，葬在附近的要塞小城纳尔登。很久以后，慕夏画下了他最后的日子：他坐在荷兰的海边，沙地上一盏灯笼，快要燃尽了。\n\n在波希米亚，他用捷克语写的书，比如1623年写成的《世界迷宫与心的天堂》，都是异端的书，不能公开读。他去世一百多年后，有几位学者立志让捷克语重新活过来，又把他找了回来。其中一位说，《世界迷宫》是“整个捷克文学里最美的书之一”。\n\n他的词典烧在了莱什诺，可他用捷克语写下的那些话，比词典活得更久。",
       "de": "Comenius hatte [[link:convert-or-leave-1627]]Böhmen verlassen[[/link]], 1628, und sich in Lissa (Leszno) niedergelassen, einer kleinen Stadt im Westen Polens. Fast dreißig Jahre lang war sie die Heimat der vertriebenen Brüder: ihre Schule, ihre Druckerei, ihre Kirche. Ab 1648 war Comenius ihr Bischof.\n\n1655 fiel Schweden in Polen ein. Sein König war nun Karl X. Gustav, derselbe Karl Gustav, der sieben Jahre zuvor [[link:holding-the-bridge-1648]]Prag belagert[[/link]] hatte. Comenius hoffte, ein protestantischer König könne den Krieg doch noch zugunsten der Exilanten wenden, und schrieb ihm eine lateinische Lobrede, die in Lissa ohne Namen des Verfassers gedruckt wurde.\n\nDie Polen vergaßen das nicht. Im Frühjahr 1656, nachdem die Schweden abgezogen waren, nahmen polnische Truppen Lissa ein, und die Stadt brannte drei Tage lang. Comenius kam mit dem Leben davon. Sein Haus, seine Bibliothek und seine Manuskripte blieben zurück.\n\nDarunter war das Werk seines Lebens: der Schatz der tschechischen Sprache, ein gewaltiges Wörterbuch, das er über Jahrzehnte gesammelt hatte, Wort für Wort, aus Büchern und aus dem Mund einfacher Leute. Es war fast druckfertig. Nichts davon blieb erhalten. [[b]]Das größte Wörterbuch des Tschechischen, das je in Angriff genommen wurde, verbrannte in einer polnischen Stadt, und sein Verfasser hatte seit achtundzwanzig Jahren nicht nach Hause gedurft.[[/b]]\n\nIm Sommer erreichte er Amsterdam, wo ihn ein reicher Kaufmann, Laurens de Geer, aufnahm. Am 31. August schrieb er einem Freund in London:\n\n[[quote:0]]\n\nIn Amsterdam tat Comenius, was er immer getan hatte: Er schrieb Schulbücher. 1658 erschien in Nürnberg der Orbis pictus, „Die sichtbare Welt“. Jede Seite hatte einen Holzschnitt und daneben die Namen der Dinge auf dem Bild, lateinisch und deutsch. Es war eines der ersten Bilderbücher, die je für Kinder gemacht wurden, und rund zweihundert Jahre lang lernten Kinder in ganz Europa daraus. Es beginnt so:\n\n[[quote:1]]\n\nEr war nicht der einzige Tscheche, dessen Stimme jetzt im Ausland weiter trug als daheim. Wenzel Hollar, 1607 in Prag geboren, war nach dem Weißen Berg fortgegangen und in London gelandet, wo er alles radierte, was er sah. Bei einem Besuch 1636 zeichnete er Prag vom Hügel über der Kleinseite aus, und 1649 gab er das Blatt in Antwerpen heraus, als größte Ansicht der Stadt seiner Zeit. 1666 zeichnete er London vor und nach dem Großen Brand.\n\nComenius starb am 15. November 1670 in Amsterdam und wurde in Naarden begraben, einem kleinen Festungsstädtchen in der Nähe. Viel später malte Alfons Mucha ihn in seinen letzten Tagen, wie er am holländischen Strand sitzt, während eine Laterne im Sand herunterbrennt.\n\nIn Böhmen waren seine tschechischen Bücher, darunter „Das Labyrinth der Welt und das Paradies des Herzens“, 1623 geschrieben, Ketzerbücher und durften nicht offen gelesen werden. Mehr als ein Jahrhundert nach seinem Tod, als eine Handvoll Gelehrter daranging, die tschechische Sprache wieder zum Leben zu erwecken, fanden sie ihn wieder. Einer von ihnen nannte das Labyrinth „eines der schönsten Bücher der ganzen tschechischen Literatur“.\n\nSein Wörterbuch war in Lissa verbrannt. Das Tschechisch, das er schrieb, überlebte es."
     },
     "quotes": [
@@ -34767,7 +34767,7 @@ export const historyEvents = [
           "description": {
             "en": "Alfons Mucha's Slav Epic canvas of Comenius's last days in Naarden",
             "cz": "Plátno Alfonse Muchy ze Slovanské epopeje: Jan Amos Komenský v posledních dnech v Naardenu",
-            "zh": "穆夏《斯拉夫史诗》中描绘夸美纽斯在纳尔登最后时光的画作",
+            "zh": "慕夏《斯拉夫史诗》中描绘夸美纽斯在纳尔登最后时光的画作",
             "de": "Alfons Muchas Bild aus dem Slawischen Epos über Comenius' letzte Tage in Naarden"
           },
           "url": "https://mucha-epopej.cz/the-slav-epic/john-amos-comenius"
@@ -55003,6 +55003,564 @@ export const historyEvents = [
       "en": "In 1907 Austria got a new election law. Every man over twenty-four, rich or poor, had one vote. The law also took care to list those who did not: prisoners, people on poor relief, serving soldiers, and anyone punished more than twice for drunkenness. [[b]]Twice was still all right. A woman could not vote even if she had never been punished at all.[[/b]]\n\nThis was something new. Until then votes had been like railway tickets, and they came in classes. The great landowners travelled first class. There were not many of them, but they chose eighty-five deputies. Behind them came the chambers of commerce, the townsmen and the countrymen, and nobody got on without paying enough tax. Only in 1896 was one more carriage hitched to the end of the train, open to every man over twenty-four. Millions squeezed into it, and they chose seventy-two. [[b]]If a gentleman from first class felt like it, he could stroll down to the last carriage and vote again.[[/b]]\n\nA few ladies did sit in first class, because a landowner in skirts was still a landowner. The new law believed in equality. It did away with the classes and asked the ladies to get off. [[b]]Now at last all women were equal to each other.[[/b]]\n\nThe men had won their vote in the streets. On 5 November 1905 a workers' march came near the [[link:from-shouting-to-martial-law-1897]]German Casino[[/link]]. Czech deputies said later that it had all been about one broken window. For that window the police drew their sabres, and then their revolvers. The bullets hit a porter who was only looking on. They hit a tram standing in a siding. And they hit Jan Hubač, an apprentice still in his teens. He did not live.\n\nThe next day the newspapers wrote about it, and the newspapers were confiscated. [[b]]What people could not read, they came to see for themselves. Fifty thousand walked with him to the cemetery.[[/b]]\n\nThree weeks later the factories stopped, the shops closed, and the crowds poured into the Old Town Square. There were said to be two hundred thousand of them, as many as a third of Prague with all its suburbs. This time the police stood still. There are not enough sabres for two hundred thousand people. That same day in Vienna the prime minister promised a reform.\n\n[[link:convicted-by-prejudice-1899]]Professor Masaryk[[/link]] stood for election too. In the Hilsner case neither of the big Czech parties had been on his side, so he had founded one of his own. Many of his opponents were priests, and they told everyone that he wanted to break up families. He came prepared:\n\n[[quote:0]]\n\nOther candidates shouted slogans. He gave talks on the evils of drink. And he was elected. [[b]]His whole party won two seats, so a small table was enough for its meetings.[[/b]]\n\nFrantiška Plamínková, a teacher in Prague, decided to read the laws. The empire had shut its door, but Bohemia's own assembly still used rules that were decades old, and nowhere did they say that a woman could not stand. [[b]]Whoever wrote them had probably never imagined that it needed saying.[[/b]]\n\nIn 1908 her colleague Marie Tůmová tried the loophole:\n\n[[quote:1]]\n\nTůmová got about two hundred votes and was not elected. In 1912 a seat fell vacant in Mladá Boleslav, and in Prague several parties agreed to put up a woman, the writer Božena Viková-Kunětická.\n\nThe local mayor would not have it. He wanted the seat himself, and he belonged to the same party as she did. The town hall tore down her posters. On election day a police officer stood outside the polling station and tried to swap the ballots that were marked for a woman. The mayor still came second and withdrew in a huff. That left her as the only candidate in the second round, so his friends told people to stay at home. [[b]]She won all the same, the first woman elected to any parliament in the empire.[[/b]]\n\nThe governor refused to give her the certificate, and she did not sit as a deputy for a single day. Yet Kunětická was no radical. She liked to say that what mattered most for a woman was her children and her home. [[b]]Even she was too much for the governor to let in.[[/b]]",
       "cz": "Roku 1907 dostalo Rakousko nový volební zákon. Každý muž starší čtyřiadvaceti let, bohatý i chudý, měl jeden hlas. Zákon také pečlivě vypočítal, kdo ho nemá: vězni, lidé na chudinské podpoře, vojáci v činné službě a každý, kdo byl víc než dvakrát trestán za opilství. [[b]]Dvakrát ještě prošlo. Žena volit nesměla, ani kdyby ji netrestali nikdy.[[/b]]\n\nTo byla novinka. Do té doby to s hlasy bylo jako s jízdenkami na vlak, měly třídy. V první třídě seděli velkostatkáři. Moc jich nebylo, ale volili pětaosmdesát poslanců. Za nimi jely obchodní komory, měšťané a venkované, a kdo neplatil dost na daních, toho dovnitř nepustili. Teprve roku 1896 připojili na konec vlaku ještě jeden vagon, do kterého směli všichni muži starší čtyřiadvaceti let. Mačkaly se v něm miliony lidí a volily jich dvaasedmdesát. [[b]]Když měl pán z první třídy chuť, mohl si dojít až dozadu a volit ještě jednou.[[/b]]\n\nV první třídě přece jen sedělo pár dam, protože velkostatkář v sukních byl pořád velkostatkář. Nový zákon si zakládal na rovnosti, třídy zrušil a dámy požádal, aby vystoupily. [[b]]Teď si byly ženy konečně rovny aspoň mezi sebou.[[/b]]\n\nMuži si svůj hlas vybojovali na ulici. 5. listopadu 1905 došel dělnický průvod do blízkosti [[link:from-shouting-to-martial-law-1897]]Německého kasina[[/link]]. Čeští poslanci později říkali, že za vším bylo jedno rozbité okno. Kvůli tomu oknu policie tasila šavle a potom i revolvery. Kulky zasáhly vrátného, který se jen díval. Zasáhly tramvaj, která stála na slepé koleji. A zasáhly Jana Hubače, učně, kterému ještě nebylo dvacet. Nepřežil.\n\nDruhý den o tom noviny napsaly a noviny byly zabaveny. [[b]]Co si lidé nemohli přečíst, na to se přišli podívat sami. Na hřbitov ho doprovodilo padesát tisíc lidí.[[/b]]\n\nZa tři týdny se zastavily továrny, zavřely obchody a davy zamířily na Staroměstské náměstí. Prý jich bylo dvě stě tisíc, tolik co třetina Prahy i se všemi předměstími. Tentokrát policie stála a ani se nehnula. Na dvě stě tisíc lidí se šavlí nedostává. Předseda vlády téhož dne ve Vídni slíbil reformu.\n\nKandidoval i [[link:convicted-by-prejudice-1899]]profesor Masaryk[[/link]]. V Hilsnerově případu nestála na jeho straně ani jedna velká česká strana, a tak si založil vlastní. Mezi jeho protivníky bylo hodně kněží a ti všude vykládali, že rozvrací rodiny. Byl na to připraven:\n\n[[quote:0]]\n\nJiní na schůzích vykřikovali hesla, on přednášel o škodlivosti alkoholu. A zvolili ho. [[b]]Celá jeho strana získala dva mandáty, takže na schůzi klubu stačil malý stolek.[[/b]]\n\nPražská učitelka Františka Plamínková se pustila do čtení zákonů. Říše jí dveře zavřela, ale český zemský sněm měl pořád desítky let starý volební řád a v něm nikde nestálo, že žena nesmí kandidovat. [[b]]Toho, kdo ho psal, nejspíš ani nenapadlo, že by to tam být mělo.[[/b]]\n\nRoku 1908 tu mezeru vyzkoušela její kolegyně Marie Tůmová:\n\n[[quote:1]]\n\nTůmová dostala asi dvě stě hlasů a neuspěla. Roku 1912 se uvolnilo místo za Mladou Boleslav a několik stran se v Praze dohodlo, že postaví ženu, spisovatelku Boženu Vikovou-Kunětickou.\n\nTamní starosta byl proti. Chtěl být poslancem sám, a navíc byl s ní ve stejné straně. Radnice strhala její plakáty a v den voleb stál před volební místností policejní úředník a snažil se vyměňovat lístky vyplněné pro ženu. Starosta stejně skončil druhý a uraženě odstoupil. Ve druhém kole tak zbyla sama, a jeho přátelé proto lidem radili, ať nechodí volit. [[b]]Přesto vyhrála a stala se první zvolenou poslankyní v celé říši.[[/b]]\n\nMístodržitel jí odmítl vydat osvědčení a poslankyní nebyla ani jediný den. Přitom Kunětická nebyla žádná radikálka. Ráda říkala, že pro ženu jsou nejdůležitější děti a domov. [[b]]Místodržitel se neodvážil pustit dovnitř ani ji.[[/b]]",
       "de": "1907 bekam Österreich ein neues Wahlgesetz. Jeder Mann über vierundzwanzig, ob reich oder arm, hatte eine Stimme. Das Gesetz zählte auch sorgfältig auf, wer keine hatte: Häftlinge, Menschen, die von der Armenfürsorge lebten, Soldaten im aktiven Dienst und jeder, der mehr als zweimal wegen Trunkenheit bestraft worden war. [[b]]Zweimal ging noch durch. Eine Frau durfte nicht wählen, auch wenn sie nie bestraft worden war.[[/b]]\n\nDas war etwas Neues. Bis dahin war es mit den Stimmen wie mit Fahrkarten gewesen, es gab Klassen. In der ersten Klasse saßen die Großgrundbesitzer. Viele waren es nicht, aber sie wählten fünfundachtzig Abgeordnete. Dahinter kamen die Handelskammern, die Städter und die Landbewohner, und wer nicht genug Steuern zahlte, durfte nicht einsteigen. Erst 1896 hängte man hinten noch einen Wagen an, in den jeder Mann über vierundzwanzig durfte. Millionen drängten sich darin, und sie wählten zweiundsiebzig. [[b]]Hatte ein Herr aus der ersten Klasse Lust, konnte er nach hinten spazieren und noch einmal wählen.[[/b]]\n\nIn der ersten Klasse saßen immerhin ein paar Damen, denn ein Großgrundbesitzer im Rock war immer noch ein Großgrundbesitzer. Das neue Gesetz hielt viel von Gleichheit, schaffte die Klassen ab und bat die Damen auszusteigen. [[b]]Nun waren die Frauen wenigstens untereinander gleich.[[/b]]\n\nDie Männer hatten sich ihre Stimme auf der Straße geholt. Am 5. November 1905 kam ein Arbeiterzug in die Nähe des [[link:from-shouting-to-martial-law-1897]]Deutschen Kasinos[[/link]]. Tschechische Abgeordnete sagten später, es sei um eine einzige zerbrochene Scheibe gegangen. Wegen dieser Scheibe zog die Polizei die Säbel und dann die Revolver. Die Kugeln trafen einen Pförtner, der nur zusah. Sie trafen eine Straßenbahn, die auf dem Abstellgleis stand. Und sie trafen Jan Hubač, einen Lehrling, der noch keine zwanzig war. Er überlebte nicht.\n\nAm nächsten Tag schrieben die Zeitungen darüber, und die Zeitungen wurden beschlagnahmt. [[b]]Was die Leute nicht lesen durften, das kamen sie selbst ansehen. Fünfzigtausend gingen mit ihm zum Friedhof.[[/b]]\n\nDrei Wochen später standen die Fabriken still, die Geschäfte schlossen, und die Menge strömte auf den Altstädter Ring. Zweihunderttausend sollen es gewesen sein, so viele wie ein Drittel von Prag samt allen Vororten. Diesmal blieb die Polizei stehen. Für zweihunderttausend Menschen reichen die Säbel nicht. Noch am selben Tag versprach der Ministerpräsident in Wien eine Reform.\n\nAuch [[link:convicted-by-prejudice-1899]]Professor Masaryk[[/link]] trat zur Wahl an. Im Fall Hilsner hatte keine der beiden großen tschechischen Parteien auf seiner Seite gestanden, also hatte er seine eigene gegründet. Unter seinen Gegnern waren viele Priester, und die erzählten überall, er wolle die Familien zerstören. Er war vorbereitet:\n\n[[quote:0]]\n\nAndere riefen auf den Versammlungen Parolen, er hielt Vorträge über die Schäden des Alkohols. Und er wurde gewählt. [[b]]Seine ganze Partei gewann zwei Sitze, für ihre Sitzungen reichte also ein kleiner Tisch.[[/b]]\n\nDie Prager Lehrerin Františka Plamínková machte sich daran, die Gesetze zu lesen. Das Reich hatte seine Tür zugeschlagen, aber Böhmens eigener Landtag benutzte noch eine jahrzehntealte Wahlordnung, und nirgends stand darin, dass eine Frau nicht kandidieren dürfe. [[b]]Wer sie geschrieben hatte, war wohl gar nicht auf den Gedanken gekommen, dass man das hinschreiben müsste.[[/b]]\n\n1908 probierte ihre Kollegin Marie Tůmová die Lücke aus:\n\n[[quote:1]]\n\nTůmová bekam rund zweihundert Stimmen und wurde nicht gewählt. 1912 wurde in Mladá Boleslav ein Sitz frei, und in Prag einigten sich mehrere Parteien darauf, eine Frau aufzustellen, die Schriftstellerin Božena Viková-Kunětická.\n\nDer Bürgermeister des Ortes war dagegen. Er wollte selbst Abgeordneter werden, und obendrein war er in derselben Partei wie sie. Das Rathaus riss ihre Plakate ab, und am Wahltag stand ein Polizeibeamter vor dem Wahllokal und versuchte, die für eine Frau ausgefüllten Stimmzettel auszutauschen. Der Bürgermeister wurde trotzdem nur Zweiter und zog beleidigt zurück. Im zweiten Wahlgang war sie also die einzige Kandidatin, und seine Freunde rieten den Leuten, zu Hause zu bleiben. [[b]]Sie gewann trotzdem, als erste gewählte Abgeordnete im ganzen Reich.[[/b]]\n\nDer Statthalter weigerte sich, ihr die Wahlurkunde auszustellen, und sie war keinen einzigen Tag Abgeordnete. Dabei war Kunětická alles andere als radikal. Sie sagte gern, das Wichtigste für eine Frau seien Kinder und Heim. [[b]]Selbst sie hineinzulassen, traute sich der Statthalter nicht.[[/b]]"
+    }
+  },
+  // Sources: M. Gordin, Einstein in Bohemia (via Scientific American, The American Interest, ukforum.cz: list, oath of 23 Aug 1911, 7 percent, Kafka, Freundlich); R. Kolomý, Pokroky MFA 17/1972 (Jaumann, Frank, 1921 visit); I. Štoll, Rozhledy 97/2022 (asylum garden, the 1921 remark); J. Bičák, Einstein's Days and Works in Prague (Grossmann letter, quoted in English; the other languages are translated from that); iqoqi-vienna.at (uniform worn once, sold at half price); einstein-website.de (hat, rapier, confession); expats.cz (flat, way to work).
+  {
+    "slug": "the-other-madmen-1911",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "The garden outside the window belonged to the madmen. The man inside was working out how to bend starlight.",
+      "cz": "Zahrada za oknem patřila bláznům. Muž v pracovně počítal, jak se ohýbá světlo hvězd.",
+      "zh": "窗外的花园里住着疯子，窗里的那位在计算星光怎么拐弯。",
+      "de": "Der Garten vor dem Fenster gehörte den Verrückten. Der Mann dahinter rechnete aus, wie sich Sternenlicht krümmt."
+    },
+    "imageCaptions": [
+      {
+        "en": "Viničná Street, 1912. Einstein points out of his office window and introduces the people in the asylum garden to his visitor, Philipp Frank. On the coat stand hang the uniform, hat and sword in which he took his oath, worn exactly once.",
+        "cz": "Viničná ulice, 1912. Einstein ukazuje z okna své pracovny a představuje návštěvě, Philippu Frankovi, lidi v zahradě blázince. Na věšáku visí uniforma, klobouk a kord, ve kterých skládal přísahu. Měl je na sobě jedinkrát.",
+        "zh": "1912年，维尼奇纳街的办公室。爱因斯坦指着窗外，向来访的弗兰克介绍隔壁疯人院花园里的人。衣帽架上挂着他宣誓时穿的礼服，三角帽和佩剑也在，这一身他总共只穿过一次。",
+        "de": "Viničná-Straße, 1912. Einstein zeigt aus dem Fenster seines Arbeitszimmers und stellt seinem Besucher Philipp Frank die Leute im Garten der Irrenanstalt vor. Am Garderobenständer hängen Uniform, Hut und Degen, in denen er den Eid ablegte. Er trug sie nur ein einziges Mal."
+      }
+    ],
+    "images": [
+      "/history/the-other-madmen-1911.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "I have a magnificent institute here, in which I work very comfortably. Otherwise it is less homey (Czech language, bedbugs, awful water, etc.). By the way, the Czechs are more harmless than one thinks.",
+          "cz": "Mám tu skvělý ústav, ve kterém se mi velmi příjemně pracuje. Jinak je to tu méně útulné (čeština, štěnice, příšerná voda atd.). Češi jsou mimochodem neškodnější, než se myslí.",
+          "zh": "我在这里有一个很棒的研究所，工作得很舒服。别的方面就没那么像家了（捷克语、臭虫、难喝的水，等等）。顺便说一句，捷克人比大家想的要无害。",
+          "de": "Ich habe hier ein großartiges Institut, in dem ich sehr behaglich arbeite. Sonst ist es weniger heimelig (tschechische Sprache, Wanzen, scheußliches Wasser usw.). Die Tschechen sind übrigens harmloser, als man meint."
+        },
+        "attribution": {
+          "en": "Einstein to Marcel Grossmann, 27 April 1911",
+          "cz": "Einstein Marcelu Grossmannovi, 27. dubna 1911",
+          "zh": "爱因斯坦给马塞尔·格罗斯曼的信，1911年4月27日",
+          "de": "Einstein an Marcel Grossmann, 27. April 1911"
+        }
+      },
+      {
+        "text": {
+          "en": "Those over there are the madmen who do not occupy themselves with quantum theory.",
+          "cz": "Tamhle jsou blázni, kteří se nezabývají kvantovou teorií.",
+          "zh": "那边那些，是不研究量子论的疯子。",
+          "de": "Dort drüben sind die Verrückten, die sich nicht mit der Quantentheorie beschäftigen."
+        },
+        "attribution": {
+          "en": "Einstein, as remembered by Philipp Frank",
+          "cz": "Einstein ve vzpomínkách Philippa Franka",
+          "zh": "爱因斯坦，据菲利普·弗兰克回忆",
+          "de": "Einstein, nach der Erinnerung von Philipp Frank"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "1911",
+          "description": {
+            "en": "Being German or Jewish in Prague: Einstein at the German University, a talk by Michael Gordin (YouTube)",
+            "cz": "Být v Praze Němcem, nebo Židem: Einstein na německé univerzitě, přednáška Michaela Gordina (YouTube, anglicky)",
+            "zh": "在布拉格当德意志人还是犹太人：德语大学里的爱因斯坦，迈克尔·戈丁讲座（YouTube，英语）",
+            "de": "Deutsch oder jüdisch in Prag: Einstein an der deutschen Universität, Vortrag von Michael Gordin (YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=GXXAj4Dl9vg"
+        },
+        {
+          "label": "Einstein & Kafka",
+          "description": {
+            "en": "Einstein in Kafkaland, a graphic novel about the two of them in Prague (NPR, YouTube)",
+            "cz": "Einstein in Kafkaland, komiksový román o jejich pražském setkání (NPR, YouTube, anglicky)",
+            "zh": "图像小说《爱因斯坦在卡夫卡之乡》，讲两个人在布拉格的相遇（NPR，YouTube，英语）",
+            "de": "Einstein in Kafkaland, eine Graphic Novel über die beiden in Prag (NPR, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=HcjNyIbzqig"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "prirodovedecka-fakulta-uk",
+        "relation": {
+          "en": "Einstein's office was here, at Viničná 7. A plaque inside remembers him.",
+          "cz": "Einsteinova pracovna byla tady, ve Viničné 7. Uvnitř ho připomíná deska.",
+          "zh": "爱因斯坦的办公室就在这里，维尼奇纳街7号，楼里有一块纪念牌。",
+          "de": "Hier, in der Viničná 7, lag Einsteins Arbeitszimmer. Drinnen erinnert eine Tafel an ihn."
+        }
+      },
+      {
+        "slug": "einsteinuv-dum-lesnicka",
+        "relation": {
+          "en": "The new building where the family lived. A bronze bust marks it.",
+          "cz": "Nový dům, kde rodina bydlela. Připomíná to bronzová busta.",
+          "zh": "一家人当年住的新楼，门边有他的青铜胸像。",
+          "de": "Das neue Haus, in dem die Familie wohnte. Eine Bronzebüste erinnert daran."
+        }
+      },
+      {
+        "slug": "palackeho-most",
+        "relation": {
+          "en": "His way to work from Smíchov led across this bridge.",
+          "cz": "Přes tento most chodil ze Smíchova do práce.",
+          "zh": "他从斯米霍夫去上班，走的就是这座桥。",
+          "de": "Über diese Brücke ging er von Smíchov zur Arbeit."
+        }
+      },
+      {
+        "slug": "palac-louvre",
+        "relation": {
+          "en": "One of the cafés where he spent his free time.",
+          "cz": "Jedna z kaváren, kde trávil volný čas.",
+          "zh": "他空闲时常来坐坐的咖啡馆。",
+          "de": "Eines der Cafés, in denen er seine freie Zeit verbrachte."
+        }
+      },
+      {
+        "slug": "dum-u-bileho-jednorozce",
+        "relation": {
+          "en": "Berta Fanta's salon was here. Einstein brought his violin.",
+          "cz": "Tady měla salon Berta Fantová. Einstein si nosil housle.",
+          "zh": "范塔夫人的沙龙就在这里，爱因斯坦会带着小提琴来。",
+          "de": "Hier hatte Berta Fanta ihren Salon. Einstein brachte die Geige mit."
+        }
+      }
+    ],
+    "startYear": 1911.26,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Einstein",
+    "title": {
+      "en": "The Madmen Who Don't Do Quantum Theory",
+      "cz": "Blázni, kteří se nezabývají kvantovou teorií",
+      "zh": "不研究量子论的疯子",
+      "de": "Verrückte ohne Quantentheorie"
+    },
+    "year": {
+      "en": "1911–1912",
+      "cz": "1911–1912",
+      "zh": "1911–1912年",
+      "de": "1911–1912"
+    },
+    "summary": {
+      "zh": "1910年，布拉格的[[link:the-university-gets-a-divorce-1882]]德语大学[[/link]]要请一位物理学教授。教授们最想要苏黎世的爱因斯坦，维也纳的部长却看中了名单上的第二名，因为他是奥地利人。第二名发现自己排在第二，气得不来了。[[b]]布拉格就这样得到了爱因斯坦。[[/b]]\n\n1911年4月，三十二岁的爱因斯坦带着太太米列娃和两个儿子，搬进斯米霍夫的一栋新楼。家里头一回有了电灯，还雇了女佣。他写信给老朋友：\n\n[[quote:0]]\n\n这些“无害”的捷克人，他其实没认识几个。布拉格会说德语的人不少，可平时把它当自己的语言来说的，只有百分之七，而他一句捷克语也不会。每天走过帕拉茨基大桥去上班，[[b]]耳边十句话，有九句他听不懂。[[/b]]\n\n教授算帝国的官员，要向[[link:the-emperor-nobody-noticed-1868]]弗朗茨·约瑟夫皇帝[[/link]]宣誓效忠。宣誓得有宗教信仰，爱因斯坦在苏黎世填的一直是“无”。这里不收“无”，他就填了犹太教。8月23日，他穿上官员的礼服，配着三角帽和佩剑，去宣了誓。这身行头他只穿过一次，走的时候半价卖给了接班的人。[[b]]时间和空间都可以是相对的，表格不行。[[/b]]\n\n他的办公室在维尼奇纳街，窗外是一座漂亮的花园。他发现，上午来散步的全是女人，下午全是男人，有的独自低头沉思，有的聚在一起吵得起劲。一打听，那是疯人院的花园。后来接班的弗兰克来看他，他就指着窗外介绍：\n\n[[quote:1]]\n\n窗户里面的这一位，正从量子论转向另一件怪事：引力。1911年6月，他在这间办公室里写完一篇论文，说星光经过太阳旁边，会弯那么一点点。平时太阳太亮，看不见旁边的星星，要验证，只能等日全食。\n\n1914年8月，一位柏林的天文学家带着仪器到了克里米亚。日食还没来，世界大战先来了，俄国人把他当成敌国的人关了起来。其实爱因斯坦该谢谢俄国人：他在布拉格算出的数字，只有正确答案的一半。1919年，英国人终于量到了星光，那时他早已自己改对了。[[b]]几乎一夜之间，全世界都认识了他。[[/b]]\n\n在布拉格，认识他的人还不多。空闲时，他去卢浮宫咖啡馆坐坐，或者带上小提琴，去老城广场的范塔夫人家。那里的客人谈哲学，也演奏音乐。其中有个在保险公司上班的年轻人，叫[[link:knocked-down-and-started-again-1893]]弗朗茨·卡夫卡[[/link]]。[[b]]两个人见过面，后来谁也没想起来提一句。[[/b]]\n\n米列娃没有这样的晚上。她当年和丈夫一起学物理，如今守着两个孩子，住在一座语言不通的城市里，一心想回苏黎世。1912年夏天，全家搬了回去，在布拉格只住了十六个月。\n\n1921年，出了名的爱因斯坦回布拉格演讲。他没打招呼，就走进了捷克大学的物理研究所，当年他几乎没跟这里的人来往过。据说两位教授正坐在办公室里，墙上挂着他的像。爱因斯坦看了看墙，又看了看目瞪口呆的两个人，说：[[b]]“现在你们有活的了。”[[/b]]",
+      "en": "In 1910 the [[link:the-university-gets-a-divorce-1882]]German University[[/link]] in Prague was looking for a professor of physics. The professors wanted Einstein, from Zurich. The minister in Vienna preferred the second man on the list, because he was an Austrian. The second man found out that he was second, took offence, and refused to come. [[b]]That is how Prague got Einstein.[[/b]]\n\nIn April 1911 Einstein, aged thirty-two, moved into a new building in Smíchov with his wife Mileva and their two sons. For the first time the family had electric light, and a maid as well. He wrote to an old friend:\n\n[[quote:0]]\n\nHe hardly got to know any of these harmless Czechs. Plenty of people in Prague could speak German, but only seven in a hundred called it their everyday language, and he spoke no Czech at all. Each morning he walked to work across the Palacký Bridge, [[b]]and nine out of ten sentences he heard on the way meant nothing to him.[[/b]]\n\nA professor was a servant of the empire and had to swear loyalty to [[link:the-emperor-nobody-noticed-1868]]Emperor Franz Joseph[[/link]]. To swear an oath you needed a religion. In Zurich Einstein had always put down “none”. Here “none” was not accepted, so he put down Jewish. On 23 August he got into an official's dress uniform, which came with a three-cornered hat and a sword, and took the oath. He wore the outfit once, and when he left he sold it to his successor at half price. [[b]]Time and space may be relative. Forms are not.[[/b]]\n\nHis office was in Viničná Street, and its window looked out on a beautiful garden. He noticed that only women walked there in the morning and only men in the afternoon. Some paced alone, deep in thought. Others stood in groups and argued with great passion. He asked, and learned that the garden belonged to the lunatic asylum. When Philipp Frank, his successor, came to see him, Einstein pointed out of the window:\n\n[[quote:1]]\n\nThe man on the inside of the window was just turning from quantum theory to another strange business, gravity. In June 1911 he finished a paper here which said that starlight passing close to the sun would bend a very little. Normally the sun is too bright for anyone to see the stars beside it. To check, you had to wait for a total eclipse.\n\nIn August 1914 an astronomer from Berlin arrived in the Crimea with his instruments. The world war got there before the eclipse did, and the Russians locked him up as an enemy. In fact Einstein ought to have thanked them, because the figure he had worked out in Prague was only half of the right one. By the time the British finally measured the starlight, in 1919, he had long since corrected it himself. [[b]]Almost overnight the whole world knew who he was.[[/b]]\n\nIn Prague not many people did. In his free time he went to the Café Louvre, or took his violin to Mrs Fanta's on the Old Town Square, where the guests talked philosophy and played music. One of them was a young man who worked for an insurance company, [[link:knocked-down-and-started-again-1893]]Franz Kafka[[/link]]. [[b]]The two of them met, and later neither remembered to mention it.[[/b]]\n\nMileva had no such evenings. She had once studied physics side by side with her husband. Now she was at home with two children in a city whose language she did not speak, and she wanted to go back to Zurich. In the summer of 1912 the family returned there. They had lived in Prague for sixteen months.\n\nIn 1921 Einstein, now famous, came back to give a lecture. Without any warning he walked into the physics institute of the Czech university, whose people he had hardly ever met in his Prague days. The story goes that two professors were sitting in their office, with his portrait on the wall. Einstein looked at the wall, then at the two astonished men, and said: [[b]]“Now you have me live.”[[/b]]",
+      "cz": "Roku 1910 hledala pražská [[link:the-university-gets-a-divorce-1882]]německá univerzita[[/link]] profesora fyziky. Profesoři chtěli Einsteina z Curychu. Ministrovi ve Vídni se víc líbil druhý na seznamu, protože to byl Rakušan. Ten zjistil, že je až druhý, urazil se a odmítl přijít. [[b]]Tak Praha získala Einsteina.[[/b]]\n\nV dubnu 1911 se dvaatřicetiletý Einstein nastěhoval s manželkou Milevou a dvěma syny do nového domu na Smíchově. Rodina měla poprvé elektrické světlo a k tomu i služebnou. Starému příteli napsal:\n\n[[quote:0]]\n\nZ těch neškodných Čechů skoro nikoho nepoznal. Německy se v Praze domluvil leckdo, ale za svou běžnou řeč němčinu považovalo jen sedm lidí ze sta a on neuměl česky ani slovo. Do práce chodil každý den přes Palackého most [[b]]a z deseti vět, které cestou zaslechl, devíti nerozuměl.[[/b]]\n\nProfesor byl císařský úředník a musel přísahat věrnost [[link:the-emperor-nobody-noticed-1868]]císaři Františku Josefovi[[/link]]. K přísaze bylo potřeba náboženství. V Curychu Einstein vždycky uváděl „bez vyznání“. Tady to neprošlo, a tak uvedl židovské. 23. srpna si oblékl slavnostní úřednickou uniformu, ke které patřil třírohý klobouk a kord, a složil přísahu. Měl ji na sobě jednou a při odchodu ji za poloviční cenu prodal svému nástupci. [[b]]Čas a prostor mohou být relativní. Formuláře ne.[[/b]]\n\nPracovnu měl ve Viničné ulici a z okna viděl do krásné zahrady. Všiml si, že dopoledne se tam procházejí jen ženy a odpoledne jen muži. Někteří chodili sami, ponořeni do myšlenek, jiní postávali ve skupinkách a vášnivě se přeli. Zeptal se a dozvěděl se, že zahrada patří k blázinci. Když za ním přijel jeho nástupce Philipp Frank, ukázal mu Einstein z okna:\n\n[[quote:1]]\n\nMuž na druhé straně okna právě přecházel od kvantové teorie k jiné podivné věci, ke gravitaci. V červnu 1911 tu dokončil článek, podle kterého se světlo hvězd při průchodu kolem Slunce nepatrně ohne. Slunce je ale tak jasné, že hvězdy vedle něj nejsou vidět. Kdo to chtěl ověřit, musel počkat na úplné zatmění.\n\nV srpnu 1914 dorazil na Krym se svými přístroji astronom z Berlína. Světová válka tam byla dřív než zatmění a Rusové ho zavřeli jako nepřítele. Einstein jim měl vlastně poděkovat: číslo, které spočítal v Praze, bylo jen polovinou toho správného. Když Britové roku 1919 světlo hvězd konečně změřili, měl už výpočet dávno sám opravený. [[b]]Skoro přes noc ho znal celý svět.[[/b]]\n\nV Praze ho tehdy znal málokdo. Ve volném čase chodil do kavárny Louvre nebo s houslemi k paní Fantové na Staroměstské náměstí, kde se mluvilo o filozofii a hrála hudba. K hostům patřil i mladý muž, který pracoval v pojišťovně, [[link:knocked-down-and-started-again-1893]]Franz Kafka[[/link]]. [[b]]Ti dva se potkali a žádný z nich si na to později nevzpomněl.[[/b]]\n\nMileva takové večery neměla. Kdysi studovala fyziku po boku svého muže. Teď byla doma se dvěma dětmi ve městě, jehož řeči nerozuměla, a chtěla zpátky do Curychu. V létě 1912 se tam rodina vrátila. V Praze strávila šestnáct měsíců.\n\nRoku 1921 přijel Einstein, teď už slavný, do Prahy přednášet. Bez ohlášení vešel do fyzikálního ústavu české univerzity, se kterou se za svých pražských časů skoro nestýkal. V pracovně prý seděli dva profesoři a na stěně visel jeho portrét. Einstein se podíval na stěnu, pak na oba užaslé pány a řekl: [[b]]„Tady mě máte živého.“[[/b]]",
+      "de": "1910 suchte die [[link:the-university-gets-a-divorce-1882]]deutsche Universität[[/link]] in Prag einen Professor für Physik. Die Professoren wollten Einstein aus Zürich. Dem Minister in Wien gefiel der Zweite auf der Liste besser, denn der war Österreicher. Der Zweite erfuhr, dass er nur Zweiter war, war beleidigt und sagte ab. [[b]]So kam Prag zu Einstein.[[/b]]\n\nIm April 1911 zog der zweiunddreißigjährige Einstein mit seiner Frau Mileva und zwei Söhnen in ein neues Haus in Smíchov. Zum ersten Mal hatte die Familie elektrisches Licht und dazu ein Dienstmädchen. Einem alten Freund schrieb er:\n\n[[quote:0]]\n\nVon diesen harmlosen Tschechen lernte er kaum einen kennen. Deutsch konnten in Prag viele, aber nur für sieben von hundert war es die Alltagssprache, und er konnte kein Wort Tschechisch. Jeden Tag ging er über die Palacký-Brücke zur Arbeit, [[b]]und von zehn Sätzen, die er unterwegs hörte, verstand er neun nicht.[[/b]]\n\nEin Professor war kaiserlicher Beamter und musste [[link:the-emperor-nobody-noticed-1868]]Kaiser Franz Joseph[[/link]] die Treue schwören. Für einen Eid brauchte man eine Religion. In Zürich hatte Einstein immer „konfessionslos“ angegeben. Hier ging das nicht, also gab er „mosaisch“ an. Am 23. August zog er die Galauniform der Beamten an, zu der ein Dreispitz und ein Degen gehörten, und legte den Eid ab. Er trug sie ein einziges Mal und verkaufte sie beim Abschied zum halben Preis an seinen Nachfolger. [[b]]Zeit und Raum mögen relativ sein. Formulare sind es nicht.[[/b]]\n\nSein Arbeitszimmer lag in der Viničná-Straße, und vor dem Fenster war ein schöner Garten. Ihm fiel auf, dass dort vormittags nur Frauen spazieren gingen und nachmittags nur Männer. Manche gingen allein, tief in Gedanken, andere standen in Gruppen und stritten leidenschaftlich. Er fragte nach und erfuhr, dass der Garten zur Irrenanstalt gehörte. Als ihn sein Nachfolger Philipp Frank besuchte, zeigte Einstein aus dem Fenster:\n\n[[quote:1]]\n\nDer Mann auf der anderen Seite des Fensters wandte sich gerade von der Quantentheorie einer anderen seltsamen Sache zu, der Schwerkraft. Im Juni 1911 beendete er hier einen Aufsatz, nach dem sich das Licht der Sterne nahe an der Sonne ein klein wenig krümmt. Gewöhnlich ist die Sonne so hell, dass man die Sterne neben ihr nicht sieht. Wer es prüfen wollte, musste auf eine totale Sonnenfinsternis warten.\n\nIm August 1914 kam ein Astronom aus Berlin mit seinen Instrumenten auf die Krim. Der Weltkrieg war schneller da als die Finsternis, und die Russen sperrten ihn als Feind ein. Eigentlich hätte Einstein ihnen danken müssen: Die Zahl, die er in Prag berechnet hatte, war nur halb so groß wie die richtige. Als die Briten das Sternenlicht 1919 endlich maßen, hatte er sie längst selbst berichtigt. [[b]]Fast über Nacht kannte ihn die ganze Welt.[[/b]]\n\nIn Prag kannten ihn damals nicht viele. In seiner freien Zeit ging er ins Café Louvre oder mit der Geige zu Frau Fanta am Altstädter Ring, wo man über Philosophie sprach und Musik machte. Zu den Gästen gehörte ein junger Mann, der bei einer Versicherung arbeitete, [[link:knocked-down-and-started-again-1893]]Franz Kafka[[/link]]. [[b]]Die beiden sind sich begegnet, und später erinnerte sich keiner daran.[[/b]]\n\nMileva hatte solche Abende nicht. Sie hatte einst Seite an Seite mit ihrem Mann Physik studiert. Nun saß sie mit zwei Kindern in einer Stadt, deren Sprache sie nicht verstand, und wollte zurück nach Zürich. Im Sommer 1912 zog die Familie wieder dorthin. Sechzehn Monate hatte sie in Prag gelebt.\n\n1921 kam Einstein, nun berühmt, für einen Vortrag zurück. Ohne Anmeldung betrat er das Physikalische Institut der tschechischen Universität, mit der er in seiner Prager Zeit kaum zu tun gehabt hatte. Zwei Professoren sollen in ihrem Zimmer gesessen haben, an der Wand sein Bild. Einstein sah die Wand an, dann die beiden verblüfften Herren, und sagte: [[b]]„Hier haben Sie mich lebendig.“[[/b]]"
+    }
+  },
+  // Sources: Suhrkamp Zeittafel (dates, Judgment, Trial, Castle, 1914 diary, Golden Lane, two testaments); kafkamuseum.cz (career, residences); en/de.wikipedia Franz Kafka, Großer Lärm, Das Urteil, Felice Bauer; goethe.de Komplett Kafka (planing machines, noise, cover, laughing over The Trial); novinky.cz 40474320 (Jesenská's obituary in Czech, letters in Czech, Janouch's Conversations unreliable, so not used); english.radio.cz 8107813 (Einstein and Kafka in one room in spring 1911, no friendship).
+  {
+    "slug": "the-metamorphosis-1912",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "By day he worked out how dangerous a machine was. By night he wrote about a man who woke up as an insect.",
+      "cz": "Ve dne posuzoval, jak nebezpečné jsou stroje. V noci psal o člověku, který se probudil jako hmyz.",
+      "zh": "他白天评估机器有多危险，晚上写一个人醒来变成了虫子。",
+      "de": "Tagsüber beurteilte er, wie gefährlich Maschinen sind. Nachts schrieb er über einen Mann, der als Insekt erwacht."
+    },
+    "imageCaptions": [
+      {
+        "en": "A November night in 1912. Kafka writes The Metamorphosis while his father sleeps in the next room. In the bed lies Gregor Samsa, more worried about the alarm clock than about what he has become.",
+        "cz": "Listopadová noc 1912. Kafka píše Proměnu a vedle v ložnici spí jeho otec. V posteli leží Řehoř Samsa a budík ho trápí víc než to, v co se proměnil.",
+        "zh": "1912年11月的一个深夜，卡夫卡在写《变形记》，父亲在隔壁睡得正香。床上躺着格里高尔·萨姆沙，比起自己变成了什么，他更担心闹钟上的时间。",
+        "de": "Eine Novembernacht 1912. Kafka schreibt „Die Verwandlung“, nebenan schläft sein Vater. Im Bett liegt Gregor Samsa, und der Wecker macht ihm mehr Sorgen als das, was aus ihm geworden ist."
+      }
+    ],
+    "images": [
+      "/history/the-metamorphosis-1912.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "As Gregor Samsa awoke one morning from uneasy dreams he found himself transformed in his bed into a monstrous vermin.",
+          "cz": "Když se Řehoř Samsa jednou ráno probudil z nepokojných snů, zjistil, že se v posteli proměnil v obludný hmyz.",
+          "zh": "一天早上，格里高尔·萨姆沙从不安的梦中醒来，发现自己躺在床上，变成了一只巨大的虫子。",
+          "de": "Als Gregor Samsa eines Morgens aus unruhigen Träumen erwachte, fand er sich in seinem Bett zu einem ungeheueren Ungeziefer verwandelt."
+        },
+        "attribution": {
+          "en": "Franz Kafka, The Metamorphosis, written in 1912",
+          "cz": "Franz Kafka, Proměna, napsáno 1912",
+          "zh": "弗朗茨·卡夫卡《变形记》，写于1912年",
+          "de": "Franz Kafka, Die Verwandlung, geschrieben 1912"
+        }
+      },
+      {
+        "text": {
+          "en": "Germany has declared war on Russia. Swimming in the afternoon.",
+          "cz": "Německo vyhlásilo válku Rusku. Odpoledne plavání.",
+          "zh": "德国向俄国宣战了。下午去游泳。",
+          "de": "Deutschland hat Rußland den Krieg erklärt. – Nachmittag Schwimmschule."
+        },
+        "attribution": {
+          "en": "Franz Kafka, diary, 2 August 1914",
+          "cz": "Franz Kafka, deník, 2. srpna 1914",
+          "zh": "弗朗茨·卡夫卡日记，1914年8月2日",
+          "de": "Franz Kafka, Tagebuch, 2. August 1914"
+        }
+      },
+      {
+        "text": {
+          "en": "Few people here knew him, for he kept to himself, a man who knew and was frightened by life. … He was shy, anxious, gentle and good, but the books he wrote were cruel and painful.",
+          "cz": "Znalo ho zde málo lidí, protože byl samotářem, takovým vědoucím, životem poděšeným člověkem. … Byl plachý, úzkostlivý, mírný a dobrý, ale knihy psal kruté a bolestné.",
+          "zh": "这里认识他的人很少，因为他喜欢独处，他看得太明白，被生活吓着了。……他腼腆、胆怯、温和、善良，写出来的书却残酷而痛苦。",
+          "de": "Nur wenige kannten ihn hier, denn er war ein Einzelgänger, ein wissender, vom Leben erschreckter Mensch. … Er war scheu, ängstlich, sanft und gut, aber die Bücher, die er schrieb, waren grausam und schmerzhaft."
+        },
+        "attribution": {
+          "en": "Milena Jesenská, Národní listy, 6 June 1924",
+          "cz": "Milena Jesenská, Národní listy, 6. června 1924",
+          "zh": "米莱娜·叶森斯卡，《国民报》，1924年6月6日",
+          "de": "Milena Jesenská, Národní listy, 6. Juni 1924"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Prague",
+          "description": {
+            "en": "Walking with Kafka through Prague (DW Travel, YouTube)",
+            "cz": "S Kafkou po Praze (DW Travel, YouTube, anglicky)",
+            "zh": "跟着卡夫卡走布拉格（德国之声旅游频道，YouTube，英语）",
+            "de": "Mit Kafka durch Prag (DW Travel, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=FrFxFGM3dwc"
+        },
+        {
+          "label": "Franz Kafka",
+          "description": {
+            "en": "Kafka's life and books in ten minutes (The School of Life, YouTube)",
+            "cz": "Kafkův život a dílo za deset minut (The School of Life, YouTube, anglicky)",
+            "zh": "十分钟讲完卡夫卡的一生和作品（The School of Life，YouTube，英语）",
+            "de": "Kafkas Leben und Werk in zehn Minuten (The School of Life, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=g4LyzhkDNBM"
+        },
+        {
+          "label": "The Metamorphosis",
+          "description": {
+            "en": "The Metamorphosis, translated by Ian Johnston (free e-book, PDF)",
+            "cz": "Proměna v anglickém překladu Iana Johnstona (e-kniha zdarma, PDF)",
+            "zh": "《变形记》英译本，伊恩·约翰斯顿译（免费电子书，PDF，英语）",
+            "de": "Die Verwandlung in der englischen Übersetzung von Ian Johnston (kostenloses E-Book, PDF)"
+          },
+          "url": "https://www.planetebook.com/free-ebooks/the-metamorphosis.pdf"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "kafkuv-dum",
+        "relation": {
+          "en": "He was born on this spot. The house was pulled down, only its stone portal is left.",
+          "cz": "Na tomto místě se narodil. Dům zbourali, zůstal z něj jen kamenný portál.",
+          "zh": "他就出生在这里。原来的房子拆了，只剩下石门框。",
+          "de": "An dieser Stelle wurde er geboren. Das Haus wurde abgerissen, nur das Steinportal blieb."
+        }
+      },
+      {
+        "slug": "dum-u-minuty",
+        "relation": {
+          "en": "He lived here as a boy, and his three sisters were born here.",
+          "cz": "Bydlel tu jako chlapec a narodily se tu jeho tři sestry.",
+          "zh": "他小时候住在这里，三个妹妹都在这里出生。",
+          "de": "Hier wohnte er als Junge, und hier kamen seine drei Schwestern zur Welt."
+        }
+      },
+      {
+        "slug": "palac-goltz-kinskych",
+        "relation": {
+          "en": "He went to grammar school here, and his father later had his shop in the same building.",
+          "cz": "Chodil tu na gymnázium a jeho otec měl později v témže domě obchod.",
+          "zh": "他在这里上中学，后来父亲的店也开在这栋楼里。",
+          "de": "Hier besuchte er das Gymnasium, und später hatte sein Vater im selben Haus sein Geschäft."
+        }
+      },
+      {
+        "slug": "palac-generali",
+        "relation": {
+          "en": "His first job, from which he resigned in less than a year.",
+          "cz": "Jeho první místo, ze kterého ani ne za rok odešel.",
+          "zh": "他的第一份工作，不到一年就辞职了。",
+          "de": "Seine erste Stelle, die er nach nicht einmal einem Jahr kündigte."
+        }
+      },
+      {
+        "slug": "delnicka-urazova-pojistovna-na-porici",
+        "relation": {
+          "en": "He worked here for fourteen years.",
+          "cz": "Tady pracoval čtrnáct let.",
+          "zh": "他在这里上了十四年班。",
+          "de": "Hier arbeitete er vierzehn Jahre lang."
+        }
+      },
+      {
+        "slug": "fairmont-golden-prague",
+        "relation": {
+          "en": "The house that stood here is where he wrote The Judgment and The Metamorphosis in 1912.",
+          "cz": "V domě, který tu stával, napsal roku 1912 Ortel a Proměnu.",
+          "zh": "这里原先有一栋房子，1912年他在里面写出了《判决》和《变形记》。",
+          "de": "In dem Haus, das hier stand, schrieb er 1912 „Das Urteil“ und „Die Verwandlung“."
+        }
+      },
+      {
+        "slug": "golden-lane",
+        "relation": {
+          "en": "In the winter of 1916 he wrote in the little house at number 22.",
+          "cz": "V zimě 1916 psal v domku číslo 22.",
+          "zh": "1916年冬天，他在22号的小房子里写作。",
+          "de": "Im Winter 1916 schrieb er im Häuschen Nummer 22."
+        }
+      },
+      {
+        "slug": "schnborn-palace-embassy-of-the-us-1782396405461",
+        "relation": {
+          "en": "He rented rooms here in 1917, and it was here that he fell ill that August.",
+          "cz": "Roku 1917 tu měl pronajatý byt a v srpnu tu onemocněl.",
+          "zh": "1917年他在这里租房住，8月就是在这里发病的。",
+          "de": "1917 hatte er hier eine Wohnung gemietet, und hier wurde er im August krank."
+        }
+      },
+      {
+        "slug": "kafka-museum",
+        "relation": {
+          "en": "The museum about his life and work, with manuscripts, letters and photographs.",
+          "cz": "Muzeum o jeho životě a díle, s rukopisy, dopisy a fotografiemi.",
+          "zh": "讲他生平和作品的博物馆，展出手稿、书信和照片。",
+          "de": "Das Museum über sein Leben und Werk, mit Manuskripten, Briefen und Fotografien."
+        }
+      },
+      {
+        "slug": "kafka-rotating-head",
+        "relation": {
+          "en": "His steel head, turning layer by layer.",
+          "cz": "Jeho ocelová hlava, která se otáčí vrstva po vrstvě.",
+          "zh": "他那颗一层一层转动的不锈钢脑袋。",
+          "de": "Sein Kopf aus Stahl, der sich Schicht für Schicht dreht."
+        }
+      },
+      {
+        "slug": "kafka-statue",
+        "relation": {
+          "en": "A small Kafka riding on the shoulders of an empty suit.",
+          "cz": "Malý Kafka na ramenou prázdného obleku.",
+          "zh": "小小的卡夫卡，骑在一套空西装的肩上。",
+          "de": "Ein kleiner Kafka auf den Schultern eines leeren Anzugs."
+        }
+      },
+      {
+        "slug": "new-jewish-cemetery-1782861254358",
+        "relation": {
+          "en": "He is buried here with his parents.",
+          "cz": "Tady je pohřben spolu s rodiči.",
+          "zh": "他和父母葬在这里。",
+          "de": "Hier liegt er mit seinen Eltern begraben."
+        }
+      }
+    ],
+    "startYear": 1912.72,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Kafka",
+    "title": {
+      "en": "The Metamorphosis",
+      "cz": "Proměna",
+      "zh": "变形记",
+      "de": "Die Verwandlung"
+    },
+    "year": {
+      "en": "1912",
+      "cz": "1912",
+      "zh": "1912年",
+      "de": "1912"
+    },
+    "summary": {
+      "zh": "[[link:the-other-madmen-1911]]爱因斯坦[[/link]]在大学里琢磨星光怎么拐弯的时候，布拉格还住着另一个犹太人。他叫弗朗茨·卡夫卡，白天在保险局上班，晚上在家写小说。1912年夏天，爱因斯坦搬走了。那年秋天，[[b]]卡夫卡写出了文学史上最有名的一只虫子。[[/b]]\n\n他1883年出生在犹太城边上，[[link:knocked-down-and-started-again-1893]]那栋房子[[/link]]后来拆掉了。父亲赫尔曼开商店，脾气大，嗓门也大。卡夫卡三十六岁时给他写过一封很长的信，讲自己为什么一直怕他。这封信，父亲始终没有读到。\n\n他在[[link:the-university-gets-a-divorce-1882]]德语大学[[/link]]读了法律，先进了一家私人保险公司，从早上八点坐到傍晚六点，不到一年就辞了职。1908年，他换到工人意外保险局。他不卖保险，管的是工伤：哪家工厂有多危险，该交多少钱，老板嫌贵来申诉，都归他处理。他还写过怎样用木工刨床才不会切掉手指。[[b]]他只把这份工作当饭碗，这份工作却很看重他，一路给他升职。[[/b]]\n\n下午两点下班，可家里没法写作。他的房间夹在父母的卧室和客厅中间，他在日记里说，自己坐在“整套公寓的噪音总部”。他把关门声、喊叫声和父亲拖在地上的睡袍都写成一篇短文，登在杂志上，算是当众教训了一下全家。真要写东西，只能等他们都睡了。\n\n1912年9月22日晚上十点，他坐下来写《判决》，一口气写到第二天早上六点，两条腿都坐僵了。入冬前后，他又写了《变形记》。第一句是这样的：\n\n[[quote:0]]\n\n格里高尔是个推销员。他发现自己有了硬壳和许多条细腿，最着急的却是没赶上火车，上班要迟到了。全家本来靠他养活，等他挣不了钱，家里人就一天比一天嫌他。大家都说他变成了甲虫，卡夫卡可没这么说过。出书的时候，他还特意写信给出版社：封面上不要画那只虫子，远远地画一只也不行。\n\n卡夫卡给柏林姑娘菲利斯·鲍尔写了五百多封信，和她订了两次婚，也退了两次。1914年7月第一次退婚，是在柏林的一家旅馆里当面谈的，他说那像一场审判。三个星期后，他在日记里写道：\n\n[[quote:1]]\n\n那个夏天，他开始写《审判》：一个人早上醒来，莫名其妙被捕了，到死也没人告诉他犯了什么罪。[[b]]卡夫卡给朋友念第一章，自己笑得念不下去。[[/b]]\n\n1917年8月，他半夜咯血，查出是肺结核。在那之前的冬天，他还常去黄金巷，在妹妹租的小房子里写作。后来，记者米莱娜·叶森斯卡把他的小说译成捷克语，两个人在信里相爱，他请她用捷克语写给他。1922年他病退，同一年写了《城堡》，讲一个土地测量员怎么也进不了山上的城堡。[[b]]他写了三部长篇小说，一部也没有写完。[[/b]]\n\n1924年春天，结核到了喉咙，他几乎不能说话，也吃不下东西。他躺在病床上校对最后一本书，书名叫《饥饿艺术家》。6月3日，他在维也纳附近的一家疗养院去世，四十岁。三天后，米莱娜在《国民报》上写道：\n\n[[quote:2]]\n\n他给朋友马克斯·布罗德留了话：手稿、日记、信件，不要看，全部烧掉。布罗德没有照办，把三部小说一部一部整理出版。\n\n当年认识他的人不多。如今，市中心有一颗他的不锈钢脑袋，十一米高，一层一层转来转去，总也拼不安稳。\n\n十九岁那年，他在给朋友的信里写过：“布拉格不放人。这个小妈妈有爪子。”[[b]]他葬在布拉格的新犹太公墓，和父母在一起。[[/b]]",
+      "en": "While [[link:the-other-madmen-1911]]Einstein[[/link]] was at the university working out how starlight bends, another Jewish man in Prague was working in an insurance office by day and writing stories at home by night. His name was Franz Kafka. In the summer of 1912 Einstein moved away. That autumn [[b]]Kafka wrote the most famous insect in literature.[[/b]]\n\nHe was born in 1883 on the edge of the Jewish Town, in [[link:knocked-down-and-started-again-1893]]a house that was later pulled down[[/link]]. His father Hermann kept a shop and had a short temper and a loud voice. At thirty-six Kafka wrote him a very long letter to explain why he had always been afraid of him. His father never read it.\n\nHe took a law degree at the [[link:the-university-gets-a-divorce-1882]]German University[[/link]] and started at a private insurance company, where he sat from eight in the morning until six in the evening. He gave notice in less than a year. In 1908 he moved to the Workers' Accident Insurance Institute. He did not sell insurance. He dealt with accidents at work: how dangerous a factory was, how much it had to pay, and what to answer when the owner complained about the price. He also wrote about how to use a planing machine and keep your fingers. [[b]]To him the job was just a way to earn his bread. The office thought the world of him and kept promoting him.[[/b]]\n\nHe was free at two in the afternoon, but there was no writing at home. His room lay between his parents' bedroom and the living room, and in his diary he said he was sitting “in the headquarters of the noise of the whole flat”. He turned the slamming doors, the shouting and his father's trailing dressing gown into a short piece and had it printed in a magazine, to punish his family in public. For real writing he had to wait until they were all asleep.\n\nOn 22 September 1912, at ten in the evening, he sat down to write The Judgment. He did not stop until six in the morning, and by then his legs had gone stiff. Before the year was out he had also written The Metamorphosis. It begins like this:\n\n[[quote:0]]\n\nGregor is a travelling salesman. He finds that he has a hard shell and a great many thin legs, and what worries him most is that he has missed his train and will be late for work. The whole family has been living on his wages. Once he can no longer earn, they grow more tired of him every day. Everyone says he turned into a beetle, but Kafka never said so. When the book was coming out he even wrote to the publisher: the insect must not be drawn on the cover, not even from a distance.\n\nTo Felice Bauer in Berlin Kafka wrote more than five hundred letters. He got engaged to her twice and broke it off twice. The first engagement ended in July 1914, face to face in a Berlin hotel, and he said it was like standing before a court. Three weeks later he wrote in his diary:\n\n[[quote:1]]\n\nThat summer he began The Trial. A man wakes up one morning and is arrested for no reason, and to the day he dies nobody tells him what he is accused of. [[b]]When Kafka read the first chapter to his friends, he laughed so much that he could not go on.[[/b]]\n\nIn August 1917 he coughed up blood in the night. It was tuberculosis. Only the winter before he had still been going to Golden Lane to write in a tiny house his sister had rented. Later the journalist Milena Jesenská translated his stories into Czech. The two fell in love by letter, and he asked her to write to him in Czech. In 1922 he retired because of his illness, and in the same year he wrote The Castle, about a land surveyor who can never get into the castle on the hill. [[b]]He wrote three novels and did not finish one of them.[[/b]]\n\nIn the spring of 1924 the disease reached his throat. He could hardly speak or eat. In bed he corrected the proofs of his last book, which was called A Hunger Artist. He died on 3 June in a sanatorium near Vienna, aged forty. Three days later Milena wrote in the newspaper Národní listy:\n\n[[quote:2]]\n\nHe had left instructions for his friend Max Brod: manuscripts, diaries and letters were all to be burned, unread. Brod did not do it. He put the three novels in order and published them one after another.\n\nIn his lifetime not many people here knew him. Today a stainless steel head of him stands in the middle of the city, eleven metres high, turning layer by layer and never quite settling into a face.\n\nWhen he was nineteen he wrote to a friend: “Prague doesn't let go. This little mother has claws.” [[b]]He is buried in Prague, in the New Jewish Cemetery, together with his parents.[[/b]]",
+      "cz": "Zatímco [[link:the-other-madmen-1911]]Einstein[[/link]] na univerzitě přemýšlel, jak se ohýbá světlo hvězd, žil v Praze ještě jeden Žid, který ve dne pracoval v pojišťovně a v noci doma psal povídky. Jmenoval se Franz Kafka. V létě 1912 se Einstein odstěhoval. Na podzim toho roku [[b]]stvořil Kafka nejslavnější hmyz v dějinách literatury.[[/b]]\n\nNarodil se roku 1883 na okraji Židovského Města [[link:knocked-down-and-started-again-1893]]v domě, který později zbourali[[/link]]. Otec Hermann měl obchod, prchlivou povahu a silný hlas. V šestatřiceti mu Kafka napsal velmi dlouhý dopis, ve kterém vysvětloval, proč se ho celý život bojí. Otec ho nikdy nečetl.\n\nNa [[link:the-university-gets-a-divorce-1882]]německé univerzitě[[/link]] vystudoval práva a nastoupil do soukromé pojišťovny, kde sedával od osmi ráno do šesti večer. Ani ne za rok dal výpověď. Roku 1908 přešel do Dělnické úrazové pojišťovny. Pojistky neprodával. Měl na starosti pracovní úrazy: jak je která továrna nebezpečná, kolik má platit a co odpovědět majiteli, když se odvolá, že je to moc. Psal také o tom, jak pracovat s hoblovacím strojem a nepřijít o prsty. [[b]]On měl tu práci jen na obživu, v práci si ho však velmi vážili a pořád ho povyšovali.[[/b]]\n\nVe dvě odpoledne měl volno, jenže doma se psát nedalo. Jeho pokoj ležel mezi ložnicí rodičů a obývacím pokojem a v deníku si stěžoval, že sedí „v hlavním stanu hluku celého bytu“. Z bouchání dveří, pokřikování a otcova županu, který se vlekl po zemi, udělal krátkou prózu a dal ji otisknout v časopise, aby rodinu veřejně potrestal. Na opravdové psaní musel čekat, až všichni usnou.\n\n22. září 1912 v deset večer usedl k povídce Ortel. Psal bez přestávky do šesti do rána a nohy měl sezením úplně ztuhlé. Do konce roku napsal i Proměnu. Začíná takhle:\n\n[[quote:0]]\n\nŘehoř je obchodní cestující. Zjistí, že má tvrdý krunýř a spoustu tenkých nožiček, a nejvíc ho trápí, že zmeškal vlak a přijde pozdě do práce. Celá rodina žila z jeho platu. Když už vydělávat nemůže, je jim den ode dne víc na obtíž. Všichni říkají, že se proměnil v brouka, ale Kafka nic takového nenapsal. Když měla kniha vyjít, dokonce požádal nakladatele, aby ten hmyz na obálku nekreslili, ani zdálky ne.\n\nFelice Bauerové do Berlína napsal Kafka přes pět set dopisů. Dvakrát se s ní zasnoubil a dvakrát zasnoubení zrušil. Poprvé skončilo v červenci 1914 v berlínském hotelu, tváří v tvář, a on říkal, že to bylo jako před soudem. Za tři týdny si zapsal do deníku:\n\n[[quote:1]]\n\nTo léto začal psát Proces. Jednoho rána se člověk probudí, zatknou ho a do smrti se nedozví, z čeho je obviněn. [[b]]Když Kafka předčítal přátelům první kapitolu, smál se tak, že nemohl číst dál.[[/b]]\n\nV srpnu 1917 začal v noci chrlit krev. Byla to tuberkulóza. Ještě předchozí zimu chodil psát do Zlaté uličky, do domku, který si pronajala jeho sestra. Později přeložila jeho povídky do češtiny novinářka Milena Jesenská. Zamilovali se do sebe v dopisech a on ji požádal, aby mu psala česky. Roku 1922 odešel kvůli nemoci do penze a téhož roku psal Zámek, o zeměměřiči, který se nemůže dostat do zámku na kopci. [[b]]Napsal tři romány a ani jeden nedokončil.[[/b]]\n\nNa jaře 1924 nemoc zasáhla hrtan. Sotva mluvil a skoro nemohl jíst. V posteli ještě opravoval korektury své poslední knihy. Jmenovala se Umělec v hladovění. Zemřel 3. června v sanatoriu u Vídně, bylo mu čtyřicet. O tři dny později napsala Milena v Národních listech:\n\n[[quote:2]]\n\nPříteli Maxi Brodovi nechal vzkaz: rukopisy, deníky i dopisy, všechno spálit, a nečíst. Brod to neudělal. Všechny tři romány uspořádal a jeden po druhém vydal.\n\nZa života ho tu znalo málo lidí. Dnes stojí v centru města jeho hlava z nerezové oceli, vysoká jedenáct metrů. Otáčí se vrstva po vrstvě a tvář se v ní nikdy neudrží dlouho.\n\nV devatenácti napsal příteli: „Praha nepustí. Ta matička má drápy.“ [[b]]Pohřben je v Praze, na Novém židovském hřbitově, spolu s rodiči.[[/b]]",
+      "de": "Während [[link:the-other-madmen-1911]]Einstein[[/link]] an der Universität darüber nachdachte, wie sich Sternenlicht krümmt, lebte in Prag noch ein anderer Jude, der tagsüber in einer Versicherungsanstalt arbeitete und nachts zu Hause Geschichten schrieb. Er hieß Franz Kafka. Im Sommer 1912 zog Einstein fort. Im Herbst darauf [[b]]schuf Kafka das berühmteste Insekt der Literaturgeschichte.[[/b]]\n\nGeboren wurde er 1883 am Rand der Judenstadt, [[link:knocked-down-and-started-again-1893]]in einem Haus, das später abgerissen wurde[[/link]]. Sein Vater Hermann hatte ein Geschäft, ein aufbrausendes Wesen und eine laute Stimme. Mit sechsunddreißig schrieb Kafka ihm einen sehr langen Brief, um zu erklären, warum er sich immer vor ihm gefürchtet hatte. Der Vater hat ihn nie gelesen.\n\nAn der [[link:the-university-gets-a-divorce-1882]]deutschen Universität[[/link]] studierte er Jura und fing dann bei einer privaten Versicherung an, wo er von acht Uhr morgens bis sechs Uhr abends saß. Nach nicht einmal einem Jahr kündigte er. 1908 wechselte er zur Arbeiter-Unfall-Versicherungs-Anstalt. Versicherungen verkaufte er nicht. Er hatte mit Arbeitsunfällen zu tun: wie gefährlich eine Fabrik war, wie viel sie zahlen musste und was man dem Besitzer antwortete, wenn ihm das zu teuer war. Er schrieb auch darüber, wie man an einer Hobelmaschine arbeitet und seine Finger behält. [[b]]Für ihn war es nur ein Brotberuf. Die Anstalt aber schätzte ihn sehr und beförderte ihn immer wieder.[[/b]]\n\nUm zwei Uhr nachmittags hatte er frei, doch zu Hause ließ sich nicht schreiben. Sein Zimmer lag zwischen dem Schlafzimmer der Eltern und dem Wohnzimmer, und im Tagebuch klagte er, er sitze „im Hauptquartier des Lärms der ganzen Wohnung“. Aus schlagenden Türen, Geschrei und dem nachschleppenden Schlafrock des Vaters machte er ein kurzes Prosastück und ließ es in einer Zeitschrift drucken, um seine Familie öffentlich zu züchtigen. Zum richtigen Schreiben musste er warten, bis alle schliefen.\n\nAm 22. September 1912 um zehn Uhr abends setzte er sich hin und schrieb „Das Urteil“, ohne Pause bis sechs Uhr früh. Die Beine waren ihm vom Sitzen steif geworden. Noch vor Jahresende schrieb er auch „Die Verwandlung“. Sie beginnt so:\n\n[[quote:0]]\n\nGregor ist Handlungsreisender. Er stellt fest, dass er einen harten Panzer und sehr viele dünne Beinchen hat, und am meisten beunruhigt ihn, dass er den Zug verpasst hat und zu spät zur Arbeit kommt. Die ganze Familie hat von seinem Lohn gelebt. Als er nichts mehr verdienen kann, wird er ihr von Tag zu Tag lästiger. Alle sagen, er sei ein Käfer geworden, aber das hat Kafka nie geschrieben. Als das Buch erscheinen sollte, bat er den Verlag sogar, das Insekt nicht auf den Umschlag zu zeichnen, nicht einmal aus der Ferne.\n\nAn Felice Bauer in Berlin schrieb Kafka mehr als fünfhundert Briefe. Zweimal verlobte er sich mit ihr, und zweimal löste er die Verlobung. Die erste endete im Juli 1914 in einem Berliner Hotel, von Angesicht zu Angesicht, und er nannte das später einen „Gerichtshof“. Drei Wochen danach schrieb er ins Tagebuch:\n\n[[quote:1]]\n\nIn diesem Sommer begann er den „Process“. Ein Mann wacht eines Morgens auf, wird verhaftet und erfährt bis zu seinem Tod nicht, was man ihm vorwirft. [[b]]Als Kafka seinen Freunden das erste Kapitel vorlas, musste er so lachen, dass er nicht weiterlesen konnte.[[/b]]\n\nIm August 1917 hustete er nachts Blut. Es war Tuberkulose. Noch im Winter davor war er zum Schreiben noch ins Goldene Gässchen gegangen, in ein Häuschen, das seine Schwester gemietet hatte. Später übersetzte die Journalistin Milena Jesenská seine Erzählungen ins Tschechische. Die beiden verliebten sich in Briefen, und er bat sie, ihm tschechisch zu schreiben. 1922 ging er krank in Pension, und im selben Jahr schrieb er am „Schloss“, in dem ein Landvermesser nie in das Schloss auf dem Berg gelangt. [[b]]Drei Romane hat er geschrieben und keinen davon beendet.[[/b]]\n\nIm Frühjahr 1924 griff die Krankheit auf den Kehlkopf über. Er konnte kaum noch sprechen und essen. Im Bett las er die Korrekturen seines letzten Buches. Es hieß „Ein Hungerkünstler“. Am 3. Juni starb er in einem Sanatorium bei Wien, vierzig Jahre alt. Drei Tage später schrieb Milena in den Národní listy:\n\n[[quote:2]]\n\nSeinem Freund Max Brod hatte er aufgetragen, Manuskripte, Tagebücher und Briefe ungelesen zu verbrennen. Brod tat es nicht. Er ordnete die drei Romane und gab einen nach dem anderen heraus.\n\nZu Lebzeiten kannten ihn hier nicht viele. Heute steht mitten in der Stadt sein Kopf aus Edelstahl, elf Meter hoch. Er dreht sich Schicht für Schicht, und ein Gesicht hält sich darin nie lange.\n\nMit neunzehn hatte er einem Freund geschrieben: „Prag läßt nicht los. Dieses Mütterchen hat Krallen.“ [[b]]Begraben ist er in Prag, auf dem Neuen Jüdischen Friedhof, zusammen mit seinen Eltern.[[/b]]"
+    }
+  },
+  // Sources: prague.eu In the footsteps of Mucha (Lhota anecdote after Jiri Mucha, 1902 offer without fee, 1909 without a tender, Mayor's Hall); cs/en.wikipedia Alfons Mucha (26 Dec 1894, Balkans 1899, Crane, Zbiroh, first three canvases handed over Dec 1912, compromise over the rooms); Dusza, 19thc-artworldwide spring 2014 (both quotes, after Jiri Mucha 1989 p. 145 and Master of Art Nouveau p. 148; Sokol poster); ct24 25266 (innkeepers, Czech contractors, public from 5 Jan 1912); archiweb (architects only in writing, double cost, column in Styl). Official opening: sources differ (22 Nov / 16 Dec 1912), so not given.
+  {
+    "slug": "mucha-free-of-charge-1912",
+    "artefacts": [],
+    "cardType": "event",
+    "era": "chimneys-and-song",
+    "hookLine": {
+      "en": "A professor in Prague once told him there was no money in painting. He came back famous and offered to paint for nothing.",
+      "cz": "Profesor v Praze mu kdysi řekl, že na malování se vydělat nedá. Vrátil se slavný a nabídl, že bude malovat zadarmo.",
+      "zh": "布拉格的教授劝过他：画画挣不到钱。后来他出了名，回来说可以不要钱。",
+      "de": "Ein Prager Professor sagte ihm einst, mit Malerei sei kein Geld zu verdienen. Er kam berühmt zurück und bot an, umsonst zu malen."
+    },
+    "imageCaptions": [
+      {
+        "en": "Left: Mucha paints the ceiling of the Mayor's Hall while two colleagues look on with folded arms. Right: December 1912, he shows visitors the first three canvases of The Slav Epic, and a man from the city measures them, worried.",
+        "cz": "Vlevo Mucha maluje strop Primátorského sálu a dva kolegové ho pozorují se založenýma rukama. Vpravo v prosinci 1912 ukazuje hostům první tři plátna Slovanské epopeje a úředník z města je ustaraně měří.",
+        "zh": "左：慕夏在画市长厅的天花板，两位同行抱着胳膊在下面看。右：1912年12月，他向客人介绍《斯拉夫史诗》的头三幅，市里来的官员拿着卷尺，越量越愁。",
+        "de": "Links: Mucha malt die Decke des Bürgermeistersaals, zwei Kollegen sehen mit verschränkten Armen zu. Rechts: Im Dezember 1912 zeigt er Gästen die ersten drei Bilder des „Slawischen Epos“, und ein Beamter der Stadt misst sie sorgenvoll nach."
+      }
+    ],
+    "images": [
+      "/history/mucha-free-of-charge-1912.webp"
+    ],
+    "quotes": [
+      {
+        "text": {
+          "en": "I saw my work adorning the salons of the highest society … This was what my time, my precious time, was being spent on, when my nation was left to quench its thirst on ditch water. … It was midnight and, as I stood there looking at all these things, I swore a solemn promise that the remainder of my life would be filled exclusively with work for the nation.",
+          "cz": "Viděl jsem, jak moje dílo zdobí salony nejvyšší společnosti… Na to tedy padal můj čas, můj drahocenný čas, zatímco můj národ hasil žízeň vodou z příkopu. … Byla půlnoc, stál jsem tam, díval se na všechny ty věci a slavnostně jsem přísahal, že zbytek života naplním jedině prací pro národ.",
+          "zh": "我看见我的作品装点着上流社会的客厅……我的时间，我宝贵的时间，就花在这些东西上，而我的民族却只能喝沟里的水解渴。……那是半夜，我站在那里，看着这一切，郑重地发了誓：我的余生只为民族工作。",
+          "de": "Ich sah, wie meine Arbeit die Salons der höchsten Gesellschaft schmückte … Dafür also ging meine Zeit drauf, meine kostbare Zeit, während mein Volk seinen Durst mit Wasser aus dem Graben stillen musste. … Es war Mitternacht, ich stand da, sah all diese Dinge an und schwor feierlich, dass der Rest meines Lebens einzig der Arbeit für mein Volk gehören würde."
+        },
+        "attribution": {
+          "en": "Alfons Mucha, letter to a friend, about a night in his Paris studio",
+          "cz": "Alfons Mucha v dopise příteli o jedné noci v pařížském ateliéru",
+          "zh": "阿尔丰斯·慕夏写给一位朋友的信，回忆巴黎画室里的一夜",
+          "de": "Alfons Mucha in einem Brief an einen Freund über eine Nacht im Pariser Atelier"
+        }
+      },
+      {
+        "text": {
+          "en": "To make them smaller would be impossible. The whole point would be lost. It must either be big, or not come into being at all. It mustn't look like an illustration for a book. … Let Krakow, Warsaw, or Moscow have it.",
+          "cz": "Zmenšit je není možné. Ztratilo by to celý smysl. Buď to bude velké, nebo to nevznikne vůbec. Nesmí to vypadat jako ilustrace do knížky. … Ať si to vezme Krakov, Varšava nebo Moskva.",
+          "zh": "画小是不可能的，那就完全没有意义了。要么画大，要么干脆不画。它不能看上去像书里的插图。……那就让克拉科夫、华沙或者莫斯科拿去吧。",
+          "de": "Sie kleiner zu machen, ist unmöglich. Der ganze Sinn ginge verloren. Entweder wird es groß, oder es entsteht gar nicht. Es darf nicht aussehen wie eine Buchillustration. … Dann sollen es eben Krakau, Warschau oder Moskau haben."
+        },
+        "attribution": {
+          "en": "Alfons Mucha, on the city's wish for smaller paintings",
+          "cz": "Alfons Mucha k přání města, aby byly obrazy menší",
+          "zh": "阿尔丰斯·慕夏，回应市里请他画小一点的要求",
+          "de": "Alfons Mucha zum Wunsch der Stadt nach kleineren Bildern"
+        }
+      }
+    ],
+    "referenceMaps": {
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      },
+      "links": [
+        {
+          "label": "Mucha",
+          "description": {
+            "en": "Mucha's masterpieces in Prague (Rick Steves, YouTube)",
+            "cz": "Muchova mistrovská díla v Praze (Rick Steves, YouTube, anglicky)",
+            "zh": "慕夏在布拉格的杰作（Rick Steves，YouTube，英语）",
+            "de": "Muchas Meisterwerke in Prag (Rick Steves, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=aqyIiczSLVE"
+        },
+        {
+          "label": "Municipal House",
+          "description": {
+            "en": "Inside the Municipal House (In Your Pocket, YouTube)",
+            "cz": "Uvnitř Obecního domu (In Your Pocket, YouTube, anglicky)",
+            "zh": "走进市民会馆（In Your Pocket，YouTube，英语）",
+            "de": "Im Gemeindehaus (In Your Pocket, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=ORTq0HEtzZI"
+        }
+      ]
+    },
+    "relatedLandmarks": [
+      {
+        "slug": "municipal-house",
+        "relation": {
+          "en": "The Mayor's Hall, just above the main entrance, is his from the ceiling down to the radiator grilles.",
+          "cz": "Primátorský sál přímo nad hlavním vchodem je jeho dílo, od stropu až po kryty topení.",
+          "zh": "市长厅就在正门上方，从天花板到暖气罩都是他设计的。",
+          "de": "Der Bürgermeistersaal direkt über dem Haupteingang ist sein Werk, von der Decke bis zu den Heizungsgittern."
+        }
+      },
+      {
+        "slug": "dum-u-cerne-matky-bozi",
+        "relation": {
+          "en": "Finished in the same year, and to the young architects this was the future.",
+          "cz": "Dokončen ve stejném roce. Pro mladé architekty byl budoucností.",
+          "zh": "和市民会馆同一年完工，在年轻建筑师眼里，这才是未来。",
+          "de": "Im selben Jahr fertig geworden. Für die jungen Architekten war das die Zukunft."
+        }
+      },
+      {
+        "slug": "zamek-zbiroh",
+        "relation": {
+          "en": "He rented the glass-roofed hall here to paint The Slav Epic.",
+          "cz": "Tady si pronajal sál s prosklenou střechou a maloval v něm Slovanskou epopej.",
+          "zh": "他租下这里玻璃屋顶的大厅，画《斯拉夫史诗》。",
+          "de": "Hier mietete er den Saal mit dem Glasdach und malte das „Slawische Epos“."
+        }
+      },
+      {
+        "slug": "palac-panu-z-hradce",
+        "relation": {
+          "en": "From 1911 he lived in this palace below the Castle.",
+          "cz": "Od roku 1911 bydlel v tomto paláci pod Hradem.",
+          "zh": "1911年起，他就住在城堡下面的这座宫殿里。",
+          "de": "Ab 1911 wohnte er in diesem Palais unterhalb der Burg."
+        }
+      },
+      {
+        "slug": "zamek-moravsky-krumlov",
+        "relation": {
+          "en": "The Slav Epic hangs here, on loan from Prague.",
+          "cz": "Tady visí Slovanská epopej, kterou sem Praha půjčila.",
+          "zh": "《斯拉夫史诗》如今挂在这里，是布拉格借出来的。",
+          "de": "Hier hängt das „Slawische Epos“, eine Leihgabe aus Prag."
+        }
+      },
+      {
+        "slug": "mucha-museum",
+        "relation": {
+          "en": "A museum of his posters, drawings and photographs.",
+          "cz": "Muzeum s jeho plakáty, kresbami a fotografiemi.",
+          "zh": "陈列他的海报、素描和照片。",
+          "de": "Ein Museum mit seinen Plakaten, Zeichnungen und Fotografien."
+        }
+      },
+      {
+        "slug": "palac-sylva-taroucca",
+        "relation": {
+          "en": "The painter's family opened its own Mucha museum here in 2025.",
+          "cz": "Malířova rodina tu roku 2025 otevřela vlastní Muchovo muzeum.",
+          "zh": "2025年，画家的家人在这里开了自己的博物馆。",
+          "de": "2025 eröffnete die Familie des Malers hier ihr eigenes Mucha-Museum."
+        }
+      }
+    ],
+    "startYear": 1912.9,
+    "tone": "humorous",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Alphonse_Mucha",
+    "title": {
+      "en": "The Painter Who Wanted No Money",
+      "cz": "Malíř, který nechtěl peníze",
+      "zh": "不要钱的画家",
+      "de": "Der Maler, der kein Geld wollte"
+    },
+    "year": {
+      "en": "1912",
+      "cz": "1912",
+      "zh": "1912年",
+      "de": "1912"
+    },
+    "summary": {
+      "zh": "1878年，十八岁的阿尔丰斯·慕夏报考布拉格的美术学院，没考上。据他儿子后来写的传记，他不死心，又跑去敲一位教授的门，五分钟就被请了出来。教授说：“画家多得很，钱却很少。你最好另找一份能做得好的工作。”\n\n他去了维也纳，又去了慕尼黑，最后在巴黎靠画插图过日子。1894年12月26日，印刷厂找到他：大明星莎拉·伯恩哈特的新戏《吉斯蒙达》要一张海报，元旦早上就得贴上街。慕夏接了。海报一贴出来，有人半夜去揭，有人干脆买通贴海报的工人。[[b]]他三十四岁，一夜成名。[[/b]]\n\n从此，香槟、饼干和卷烟纸的广告上，到处是他画的长发姑娘。1900年世博会要到了，他接下波斯尼亚馆的装饰，为此去巴尔干走了一趟，心里却越来越不踏实。他写信给一位朋友，说起画室里的一个半夜：\n\n[[quote:0]]\n\n光发誓不够，还得有钱。从1904年起，他几次去美国，教课，给有钱人画像，最后遇到了查尔斯·克兰。克兰家靠水管生意发财，他本人却对斯拉夫人着了迷，答应出钱让慕夏画二十幅巨画，讲斯拉夫人的历史，画好了送给布拉格。\n\n这时候，布拉格正在火药塔旁边盖市民会馆，要让人看看捷克人有多大本事。包工的条件是价钱低，还得是捷克人。酒馆老板们联名抗议，怕楼里的餐厅抢生意。两位建筑师越闹越僵，最后只肯写信交谈。[[b]]等楼盖好，花的钱是原计划的两倍。[[/b]]\n\n慕夏早就对市长说过，他愿意来画，不要报酬，只报销颜料、画布和脚手架。1909年，市里没有招标，直接请了他。布拉格的画家们气坏了：这个人在巴黎待了二十多年，一回来就抢活，还不收钱！[[b]]当年教授嫌画家太多，钱太少。如今倒来了一个不要钱的，大家更不高兴。[[/b]]\n\n最后各让一步：慕夏只画市长厅，别的房间归别人。这一间他就全包了。天花板上，斯拉夫人围成一圈，头顶是一只展翅的鹰。四周画着捷克历史上的人物，各代表一种美德：胡斯是正义，杰式卡是勇武，夸美纽斯是忠诚。连窗户、窗帘、灯和暖气罩，也都是他设计的。\n\n1912年1月，市民第一次进楼参观。年轻的建筑师们直摇头：满墙的花草和曲线，十年前还时髦，现在早就过时了。几步路外的采列特纳街上，立体主义的黑圣母之屋也在这一年完工。杂志《风格》甚至开了一个固定栏目，专门挑市民会馆的毛病。\n\n慕夏顾不上这些。这年夏天，[[link:call-me-brother-1862]]索科尔[[/link]]在布拉格开大会，海报由他来画。他笔下的姑娘这回不卖香槟了：她披着红斗篷，头上戴着一圈城墙。她就是布拉格。\n\n《斯拉夫史诗》也开工了。最大的几幅宽八米、高六米，他在兹比罗赫城堡租下一间大厅才画得开。市里一算，得盖多大的展厅才挂得下，就来劝他画小一点。他回答：\n\n[[quote:1]]\n\n1912年12月，头三幅正式交给了布拉格。说是交了，画还留在城堡里，因为后面的还没画，要放在一起才能配得上。[[b]]慕夏不要钱，只要布拉格盖一座专门的展厅。这座展厅，到今天也没有。[[/b]]\n\n不过这是后话了。1914年夏天，慕夏还在城堡里画他的史诗，帝国南边的巴尔干半岛出事了。",
+      "en": "In 1878 Alfons Mucha, aged eighteen, applied to the Academy of Fine Arts in Prague and was turned down. According to the biography his son wrote, he did not give up and went to knock on a professor's door. Five minutes later he was outside again. “There are many painters,” the professor had said, “but there's very little money. You'd best find other employment, where you can do better.”\n\nHe went to Vienna, then to Munich, and ended up in Paris, living on illustrations. On 26 December 1894 a printer came to him with a job. The great star Sarah Bernhardt needed a poster for her play Gismonda, and it had to be on the streets by the morning of New Year's Day. Mucha took it. When the posters went up, some people cut them down at night, and others simply bribed the men who pasted them. [[b]]He was thirty-four, and famous overnight.[[/b]]\n\nFrom then on his long-haired girls were everywhere, advertising champagne, biscuits and cigarette papers. For the World's Fair of 1900 he agreed to decorate the Bosnian pavilion and travelled through the Balkans to prepare for it, but he was growing more and more uneasy. In a letter to a friend he described one midnight in his studio:\n\n[[quote:0]]\n\nA promise was not enough. He also needed money. From 1904 he went to America several times, taught, painted portraits of the rich, and at last found Charles Crane. The Crane family had made its fortune in plumbing, but he himself was fascinated by the Slavs. He agreed to pay for twenty enormous paintings about their history, which would then be given to Prague.\n\nJust then Prague was putting up the Municipal House beside the Powder Tower, to show what the Czechs could do. Contractors had to be cheap, and they had to be Czech. The city's innkeepers protested, afraid that the restaurants inside would take their customers. The two architects fell out so badly that in the end they would only speak to each other in writing. [[b]]By the time the house was finished, it had cost twice as much as planned.[[/b]]\n\nMucha had told the mayor years before that he would gladly paint there for no fee, if the city covered the paint, the canvas and the scaffolding. In 1909 it gave him the work, without a competition. Prague's artists were furious. The man had spent more than twenty years in Paris, and now he came back, took their work and did not even charge for it! [[b]]Once a professor had complained of too many painters and too little money. Now here was a painter who wanted no money, and that was even worse.[[/b]]\n\nIn the end both sides gave way. Mucha would paint the Mayor's Hall and leave the other rooms to the others. In that one room he did everything. On the ceiling the Slavs stand in a circle under an eagle with spread wings. Around them are figures from Czech history, each standing for a virtue: Hus for justice, Žižka for fighting spirit, Comenius for fidelity. The windows, the curtains, the lamps and even the radiator grilles are his too.\n\nIn January 1912 the public was let in for the first time. The young architects shook their heads. All those flowers and curves had been the fashion ten years earlier, and now they were out of date. A few steps away, in Celetná Street, the Cubist House of the Black Madonna was finished that very year. The magazine Styl even set up a regular column just for finding fault with the Municipal House.\n\nMucha had other things to do. That summer the [[link:call-me-brother-1862]]Sokol[[/link]] held its great festival in Prague, and he made the poster. This time his girl was not selling champagne. She wears a red cloak and a crown made of city walls. She is Prague.\n\nHe had also begun The Slav Epic. The largest canvases are eight metres wide and six metres high, so he rented a hall at Zbiroh Castle to have room for them. The city worked out how big a gallery it would have to build and asked him to paint a little smaller. He answered:\n\n[[quote:1]]\n\nIn December 1912 the first three were formally handed over to Prague. They stayed at the castle all the same, because the others were still to come and they all had to match. [[b]]Mucha did not want money. He only wanted Prague to build a gallery for them. To this day there isn't one.[[/b]]\n\nBut that came later. In the summer of 1914 Mucha was still up at the castle, painting his epic, when something happened in the Balkans, at the southern edge of the empire.",
+      "cz": "Roku 1878 se osmnáctiletý Alfons Mucha hlásil na pražskou Akademii výtvarných umění a nevzali ho. Podle životopisu, který napsal jeho syn, se nevzdal a šel zaklepat na dveře jednoho profesora. Za pět minut byl zase venku. Malířů je mnoho, ale peněz velmi málo, řekl mu prý profesor. Ať si raději najde jiné zaměstnání, ve kterém se mu povede lépe.\n\nŠel do Vídně, potom do Mnichova a nakonec se v Paříži živil ilustracemi. 26. prosince 1894 za ním přišli z tiskárny. Slavná Sarah Bernhardtová potřebovala plakát ke hře Gismonda a na Nový rok ráno už měl viset v ulicích. Mucha to vzal. Když plakáty vylepili, jedni je v noci strhávali a druzí rovnou podplatili lepiče. [[b]]Bylo mu čtyřiatřicet a přes noc se proslavil.[[/b]]\n\nOd té doby byly jeho dlouhovlasé dívky všude, na reklamách na šampaňské, sušenky i cigaretové papírky. Pro světovou výstavu roku 1900 převzal výzdobu bosenského pavilonu a vydal se kvůli ní na Balkán, ale byl čím dál neklidnější. V dopise příteli popsal jednu půlnoc ve svém ateliéru:\n\n[[quote:0]]\n\nJenže slib nestačil, byly potřeba i peníze. Od roku 1904 jezdil do Ameriky, učil, portrétoval boháče a nakonec našel Charlese Cranea. Craneova rodina zbohatla na vodovodních trubkách, on sám však propadl Slovanům. Slíbil, že zaplatí dvacet obrovských obrazů o jejich dějinách a ty pak dostane darem Praha.\n\nPraha tehdy stavěla vedle Prašné brány Obecní dům, aby ukázala, co Češi dovedou. Dodavatelé museli být levní a museli být Češi. Pražští výčepníci protestovali, protože se báli, že jim restaurace v domě odlákají hosty. Oba architekti se rozhádali tak, že spolu nakonec jednali jen písemně. [[b]]A když byl dům hotový, stál dvakrát víc, než se čekalo.[[/b]]\n\nMucha už dávno řekl starostovi, že tam rád bude malovat bez honoráře, když mu město zaplatí barvy, plátna a lešení. Roku 1909 mu práci zadali, a to bez soutěže. Pražští umělci zuřili. Přes dvacet let žil v Paříži, teď se vrátí, vezme jim práci a ani za ni nic nechce! [[b]]Kdysi si profesor stěžoval, že je moc malířů a málo peněz. Teď přišel malíř, který peníze nechtěl, a to bylo ještě horší.[[/b]]\n\nNakonec obě strany ustoupily. Mucha vyzdobí Primátorský sál a ostatní místnosti nechá ostatním. V té jedné si zato udělal všechno sám. Na stropě stojí v kruhu Slované a nad nimi se vznáší orel s rozepjatými křídly. Kolem jsou postavy z českých dějin a každá představuje jednu ctnost: Hus spravedlnost, Žižka bojovnost, Komenský věrnost. I okna, závěsy, lampy a kryty topení navrhl on.\n\nV lednu 1912 pustili dovnitř poprvé veřejnost. Mladí architekti kroutili hlavou. Všechny ty květiny a křivky byly v módě před deseti lety a teď už byly zastaralé. O pár kroků dál, v Celetné, byl právě toho roku dokončen kubistický dům U Černé Matky Boží. Časopis Styl dokonce zavedl stálou rubriku jen na to, co je na Obecním domě špatně.\n\nMucha měl jiné starosti. V létě pořádal [[link:call-me-brother-1862]]Sokol[[/link]] v Praze velký slet a on k němu udělal plakát. Jeho dívka tentokrát neprodávala šampaňské. Má červený plášť a na hlavě korunu z městských hradeb. Je to Praha.\n\nZačal také pracovat na Slovanské epopeji. Největší plátna jsou osm metrů široká a šest metrů vysoká, a tak si pro ně pronajal sál na zámku Zbiroh. Město si spočítalo, jak velkou galerii by muselo postavit, a poprosilo ho, jestli by nemohl malovat o něco menší. Odpověděl:\n\n[[quote:1]]\n\nV prosinci 1912 byly první tři obrazy slavnostně předány Praze. Zůstaly ale na zámku, protože další teprve vznikaly a všechny měly ladit. [[b]]Mucha nechtěl peníze. Chtěl jen, aby pro ně Praha postavila galerii. Dodnes žádná nestojí.[[/b]]\n\nAle to předbíháme. V létě 1914 Mucha na zámku pořád ještě maloval svou epopej, když se na Balkáně, na jižním okraji říše, něco stalo.",
+      "de": "1878 bewarb sich der achtzehnjährige Alfons Mucha an der Prager Kunstakademie und wurde abgelehnt. Nach der Biografie, die sein Sohn schrieb, gab er nicht auf und klopfte bei einem Professor an. Fünf Minuten später stand er wieder draußen. Maler gebe es viele, aber nur sehr wenig Geld, soll der Professor gesagt haben. Er solle sich lieber eine andere Arbeit suchen, in der er es weiter bringe.\n\nEr ging nach Wien, dann nach München und lebte schließlich in Paris von Illustrationen. Am 26. Dezember 1894 kam eine Druckerei mit einem Auftrag zu ihm. Der große Star Sarah Bernhardt brauchte ein Plakat für ihr Stück „Gismonda“, und am Neujahrsmorgen musste es in den Straßen hängen. Mucha sagte zu. Als die Plakate klebten, lösten manche sie nachts wieder ab, und andere bestachen gleich die Plakatkleber. [[b]]Er war vierunddreißig und über Nacht berühmt.[[/b]]\n\nVon da an waren seine langhaarigen Mädchen überall und warben für Champagner, Kekse und Zigarettenpapier. Für die Weltausstellung von 1900 übernahm er die Ausstattung des bosnischen Pavillons und reiste dafür durch den Balkan, doch ihm wurde immer unwohler. In einem Brief an einen Freund beschrieb er eine Mitternacht in seinem Atelier:\n\n[[quote:0]]\n\nEin Schwur allein genügte nicht, er brauchte auch Geld. Seit 1904 fuhr er mehrmals nach Amerika, unterrichtete, porträtierte reiche Leute und fand schließlich Charles Crane. Dessen Familie war mit Wasserrohren reich geworden, er selbst aber begeisterte sich für die Slawen. Er versprach, zwanzig riesige Bilder über ihre Geschichte zu bezahlen, die dann Prag geschenkt werden sollten.\n\nIn Prag baute man damals neben dem Pulverturm das Gemeindehaus, um zu zeigen, was die Tschechen konnten. Die Firmen mussten billig sein, und sie mussten tschechisch sein. Die Prager Wirte protestierten, weil sie fürchteten, die Restaurants im Haus würden ihnen die Gäste wegnehmen. Die beiden Architekten zerstritten sich so sehr, dass sie am Ende nur noch schriftlich miteinander verkehrten. [[b]]Und als das Haus fertig war, hatte es doppelt so viel gekostet wie geplant.[[/b]]\n\nMucha hatte dem Bürgermeister schon Jahre zuvor gesagt, er würde dort gern ohne Honorar malen, wenn die Stadt Farben, Leinwand und Gerüst bezahlte. 1909 bekam er den Auftrag, ohne Ausschreibung. Die Prager Künstler waren wütend. Über zwanzig Jahre hatte der Mann in Paris gelebt, nun kam er zurück, nahm ihnen die Arbeit weg und verlangte nicht einmal etwas dafür! [[b]]Einst hatte ein Professor geklagt, es gebe zu viele Maler und zu wenig Geld. Jetzt kam ein Maler, der kein Geld wollte, und das war noch schlimmer.[[/b]]\n\nAm Ende gaben beide Seiten nach. Mucha sollte den Bürgermeistersaal ausmalen und die anderen Räume den anderen überlassen. In diesem einen Raum machte er dafür alles selbst. An der Decke stehen die Slawen im Kreis unter einem Adler mit ausgebreiteten Schwingen. Ringsum sind Gestalten der tschechischen Geschichte zu sehen, jede steht für eine Tugend: Hus für Gerechtigkeit, Žižka für Kampfgeist, Comenius für Treue. Auch die Fenster, die Vorhänge, die Lampen und sogar die Heizungsgitter sind von ihm.\n\nIm Januar 1912 durfte das Publikum zum ersten Mal hinein. Die jungen Architekten schüttelten den Kopf. All die Blumen und Kurven waren vor zehn Jahren Mode gewesen, jetzt waren sie veraltet. Ein paar Schritte weiter, in der Celetná, wurde in genau diesem Jahr das kubistische Haus zur Schwarzen Madonna fertig. Die Zeitschrift „Styl“ richtete sogar eine feste Rubrik ein, nur um am Gemeindehaus herumzukritteln.\n\nMucha hatte anderes zu tun. In diesem Sommer hielt der [[link:call-me-brother-1862]]Sokol[[/link]] in Prag sein großes Fest ab, und er entwarf das Plakat. Diesmal verkaufte sein Mädchen keinen Champagner. Sie trägt einen roten Umhang und eine Krone aus Stadtmauern. Sie ist Prag.\n\nAuch das „Slawische Epos“ hatte er begonnen. Die größten Bilder sind acht Meter breit und sechs Meter hoch, deshalb mietete er im Schloss Zbiroh einen Saal. Die Stadt rechnete aus, wie groß das Ausstellungsgebäude werden müsste, und bat ihn, etwas kleiner zu malen. Er antwortete:\n\n[[quote:1]]\n\nIm Dezember 1912 wurden die ersten drei Bilder Prag feierlich übergeben. Sie blieben trotzdem im Schloss, denn die übrigen fehlten noch, und alle sollten zusammenpassen. [[b]]Mucha wollte kein Geld. Er wollte nur, dass Prag ein eigenes Haus für die Bilder baut. Es gibt bis heute keines.[[/b]]\n\nAber das greift vor. Im Sommer 1914 malte Mucha im Schloss noch immer an seinem Epos, als auf dem Balkan, am südlichen Rand des Reiches, etwas geschah."
     }
   },
 ];

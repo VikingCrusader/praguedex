@@ -649,6 +649,18 @@ describe('evaluateAchievements', () => {
     expect(ids({ checkedSlugs: ['pomnik-sv-vaclava', 'kino-lucerna'] })).toContain('two_horses');
   });
 
+  test('children_of_prague: five places, two local memorials and three of the legions and the wounded', () => {
+    const ids = s => evaluateAchievements({ ...baseStats, ...s }, []).map(a => a.id);
+    const must = ['ulice-28-pluku', 'praha-hlavni-nadrazi', 'pomnik-praha-svym-viteznym-synum', 'obelisk-prague-castle', 'vitkov-national-memorial'];
+    const villages = ['pomnik-padlym-prvni-svetove-valky-stresovice', 'pomnik-obetem-1-svetove-valky-zbraslav'];
+    const returned = ['most-legii', 'hasek-memorial', 'galerie-josefa-sudka'];
+    expect(ids({ checkedSlugs: [...must, ...villages, ...returned] })).toContain('children_of_prague');
+    expect(ids({ checkedSlugs: [...must.slice(1), ...villages, ...returned] })).not.toContain('children_of_prague');
+    // More of one group doesn't make up for the other.
+    expect(ids({ checkedSlugs: [...must, villages[0], ...returned, 'armadni-muzeum-zizkov'] })).not.toContain('children_of_prague');
+    expect(ids({ checkedSlugs: [...must, ...villages, 'kostel-nanebevzeti-panny-marie-klanovice', ...returned.slice(1)] })).not.toContain('children_of_prague');
+  });
+
   test('the_ex: the Slovak Embassy and the old Federal Assembly', () => {
     const ids = s => evaluateAchievements({ ...baseStats, ...s }, []).map(a => a.id);
     expect(ids({ checkedSlugs: ['velvyslanectvi-slovenske-republiky', 'nova-budova-narodniho-muzea'] })).toContain('the_ex');

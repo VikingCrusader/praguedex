@@ -346,6 +346,35 @@ const KAFKA_SLUGS = [
 ];
 // Plus any 2 of his haunts: Café Louvre, Berta Fanta's salon in the House at
 // the Stone Ram, and Hotel Evropa, where he read The Judgement in 1912.
+// The Children of Prague (布拉格的孩子们, 2026-12-26): Prague in the First World
+// War. Five places in town, then two groups: the memorials the old villages
+// built for their own men (far apart, so any 2 of 4), and the legions and the
+// wounded (any 3 of 7).
+const WAR_CHILDREN_SLUGS = [
+  "ulice-28-pluku", "praha-hlavni-nadrazi", "pomnik-praha-svym-viteznym-synum",
+  "obelisk-prague-castle", "vitkov-national-memorial",
+];
+const WAR_CHILDREN_VILLAGES = [
+  "pomnik-padlym-prvni-svetove-valky-stresovice", "kostel-nanebevzeti-panny-marie-klanovice",
+  "pomnik-obetem-1-svetove-valky-zbraslav", "monument-to-the-legionnaires-fallen-in-the-world-war-1783377752694",
+];
+const WAR_CHILDREN_RETURNED = [
+  "most-legii", "muzeum-ceskoslovenskych-legii", "armadni-muzeum-zizkov",
+  "czechoslovak-legion-bank-palace-archa-1782602584041", "invalidovna-1782562891060",
+  "galerie-josefa-sudka", "hasek-memorial",
+];
+const WAR_CHILDREN = ({ checkedSlugs = [] }) => {
+  const had = (slugs) => slugs.filter((slug) => checkedSlugs.includes(slug)).length;
+  return {
+    current: had(WAR_CHILDREN_SLUGS) + Math.min(2, had(WAR_CHILDREN_VILLAGES)) + Math.min(3, had(WAR_CHILDREN_RETURNED)),
+    target: WAR_CHILDREN_SLUGS.length + 5,
+    slugs: WAR_CHILDREN_SLUGS,
+    picks: [
+      { need: 2, slugs: WAR_CHILDREN_VILLAGES, label: { en: "Memorials put up by the neighbours", cz: "Pomníky od sousedů", zh: "街坊立的碑", de: "Denkmäler der Nachbarn" } },
+      { need: 3, slugs: WAR_CHILDREN_RETURNED, label: { en: "The legions and the wounded", cz: "Legie a ranění", zh: "军团与伤兵", de: "Die Legionen und die Verwundeten" } },
+    ],
+  };
+};
 const KAFKA_HAUNTS = ["palac-louvre", "dum-u-bileho-jednorozce", "hotel-evropa-1783748217364"];
 const KAFKA_HAUNTS_NEED = 2;
 const KAFKA = ({ checkedSlugs = [] }) => ({
@@ -1656,6 +1685,25 @@ export const ACHIEVEMENTS = [
       target: MUSIC_SLUGS.length,
       slugs: MUSIC_SLUGS,
     }),
+  },
+  {
+    id: "children_of_prague",
+    icon: "🎖️",
+    name: "The Children of Prague",
+    name_cz: "Pražské děti",
+    name_zh: "布拉格的孩子们",
+    name_de: "Die Prager Kinder",
+    flavor: "They went off singing that they didn't know why. The city carved their names in stone.",
+    flavor_cz: "Odcházeli s písní, že nevědí proč. Město vytesalo jejich jména do kamene.",
+    flavor_zh: "他们唱着“不知道为什么”出征。后来，城市把他们的名字刻在了石头上。",
+    flavor_de: "Sie zogen singend los und wussten nicht, warum. Die Stadt meißelte ihre Namen in Stein.",
+    description: "Check in at these 5 places: 28th Regiment Street, Prague Main Station, the Monument to Prague's Victorious Sons, the Obelisk at Prague Castle and the Vítkov National Memorial. Add any 2 of the 4 local memorials in Střešovice, Klánovice, Zbraslav and Kunratice, and any 3 of these 7: Legion Bridge, Museum of the Czechoslovak Legions, Army Museum Žižkov, Palace Archa (Legion Bank), Invalidovna, Josef Sudek Gallery and Jaroslav Hašek Memorial.",
+    description_cz: "Přihlaste se na těchto 5 místech: Ulice 28. pluku, Praha hlavní nádraží, Pomník Praha svým vítězným synům, Obelisk na Pražském hradě a Národní památník na Vítkově. K tomu na libovolných 2 ze 4 místních pomníků ve Střešovicích, Klánovicích, na Zbraslavi a v Kunraticích a na libovolných 3 z těchto 7 míst: Most Legií, Muzeum československých legií, Armádní muzeum Žižkov, Palác Archa (Legiobanka), Invalidovna, Galerie Josefa Sudka a Pamětní deska J. Haška.",
+    description_zh: "打卡以下5个地点：第28团街、布拉格主火车站、布拉格献给胜利的儿子们纪念碑、布拉格城堡方尖碑和维特科夫国家纪念碑；再从什特雷绍维采、克拉诺维采、兹布拉斯拉夫和昆拉蒂采的4座当地纪念碑中任选2座，并从军团桥、捷克斯洛伐克军团博物馆、日什科夫军事博物馆、阿尔哈宫（军团银行大楼）、布拉格荣军院、约瑟夫·苏德克画廊和哈谢克纪念碑这7处中任选3处。",
+    description_de: "Checke an diesen 5 Orten ein: Straße des 28. Regiments, Prager Hauptbahnhof, Denkmal „Prag seinen siegreichen Söhnen“, Obelisk auf der Prager Burg und Nationaldenkmal auf dem Vítkov. Dazu an 2 beliebigen der 4 örtlichen Denkmäler in Střešovice, Klánovice, Zbraslav und Kunratice und an 3 beliebigen dieser 7 Orte: Legionenbrücke, Museum der Tschechoslowakischen Legionen, Armeemuseum Žižkov, Palais Archa (Legiobank), Invalidenhaus, Josef-Sudek-Galerie und Jaroslav-Hašek-Denkmal.",
+    difficulty: "hard",
+    check: (stats) => done(WAR_CHILDREN(stats)),
+    progress: WAR_CHILDREN,
   },
   {
     id: "operation_anthropoid",

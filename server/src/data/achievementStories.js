@@ -50,6 +50,21 @@ Několik dětí uznaných za „vhodné k poněmčení“ dostaly německé rodi
 Von den Kindern wurden einige, die man für „eindeutschungsfähig“ hielt, deutschen Familien übergeben. Zweiundachtzig wurden nach Chełmno in Polen gebracht und im Laderaum eines Lastwagens vergast. Die Bildhauerin Marie Uchytilová verbrachte die letzten zwei Jahrzehnte ihres Lebens damit, sie in Bronze zu modellieren, eines nach dem anderen.`,
   },
 
+  children_of_prague: {
+    en: `The 28th Infantry Regiment was Prague's own, and people called its men the Children of Prague. In 1834 a stage-struck clerk in the regiment wrote a song that begins by asking where his home is. Eighty years later almost three thousand men left the city for the front. Some came back in November 1918. Others stayed for ever in Galicia, in the Carpathians and in Italy.
+
+By the end there were men from Prague on both sides, some fighting for the Emperor and some against him. Afterwards the city put up memorials, and so did the old villages around it, each for its own sons. The occupiers pulled down the one below Emmaus Monastery in 1940. Prague put it back in 1998, and every year people still come and lay wreaths.`,
+    cz: `Osmadvacátý pěší pluk patřil Praze a jeho vojákům se říkalo Pražské děti. V roce 1834 napsal jeden plukovní písař, blázen do divadla, píseň, která se hned na začátku ptá, kde je jeho domov. O osmdesát let později odjely z města na frontu skoro tři tisíce mužů. Někteří se v listopadu 1918 vrátili. Jiní zůstali navždy v Haliči, v Karpatech a v Itálii.
+
+Nakonec stáli Pražané na obou stranách, jedni bojovali za císaře, druzí proti němu. Po válce postavilo město pomníky a staré vsi kolem něj také, každá svým synům. Ten pod Emauzy dali okupanti v roce 1940 strhnout. Praha ho v roce 1998 postavila znovu a každý rok k němu lidé dodnes nosí věnce.`,
+    zh: `第28步兵团是布拉格自己的子弟兵，人们管他们叫“布拉格的孩子们”。1834年，团里一个爱演戏的文书写了一首歌，开头就问：我的家乡在哪里？八十年后，将近三千人从这座城市出发上了前线。1918年11月，有些人回来了。有些人永远留在了加利西亚、喀尔巴阡山和意大利。
+
+到了最后，两边都有布拉格人，有的替皇帝打仗，有的在打皇帝。战争结束后，城市立了碑，周围的老村子也立了碑，各自纪念自己的孩子。艾玛乌斯修道院脚下的那一座，1940年被占领者拆掉，1998年布拉格又把它立了回去。直到今天，每年都有人来献花圈。`,
+    de: `Das Infanterieregiment Nr. 28 gehörte zu Prag, und seine Soldaten nannte man die Prager Kinder. 1834 schrieb ein theaterbegeisterter Schreiber des Regiments ein Lied, das gleich zu Beginn fragt, wo seine Heimat ist. Achtzig Jahre später zogen fast dreitausend Mann aus der Stadt an die Front. Manche kamen im November 1918 zurück. Andere blieben für immer in Galizien, in den Karpaten und in Italien.
+
+Am Ende standen auf beiden Seiten Prager, die einen kämpften für den Kaiser, die anderen gegen ihn. Nach dem Krieg errichtete die Stadt Denkmäler, und die alten Dörfer ringsum taten es auch, jedes für seine eigenen Söhne. Das Denkmal unterhalb des Emmausklosters ließen die Besatzer 1940 abreißen. 1998 stellte Prag es wieder auf, und bis heute legen dort jedes Jahr Menschen Kränze nieder.`,
+  },
+
   operation_anthropoid: {
     en: `On 27 May 1942 two paratroopers sent from London, Jozef Gabčík and Jan Kubiš, waited at a tram bend in Libeň for Reinhard Heydrich's open car. Gabčík's Sten gun jammed; Kubiš's bomb did the job, and Heydrich died of his wounds a week later.
 

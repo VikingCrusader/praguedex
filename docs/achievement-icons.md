@@ -608,3 +608,9 @@ hundred_days_of_constitution: a large old bronze field cannon from the 1840s see
 ```
 wallet_celebrities: a big old brown leather wallet standing wide open, large and filling the square, and six tiny people from Czech history sitting squeezed side by side in its pocket as if in a theatre box, with only their heads and shoulders showing: a bearded medieval king with a golden crown; an old scholar with a long beard and a black skullcap; a young woman with smooth dark hair parted in the middle and drop earrings; a gentleman of the 1840s with side-whiskers and a black cravat; an opera singer in a big feathered hat, singing with her mouth open; an old gentleman with a white moustache, a pointed white beard and small round glasses. The joke: the young woman with the parted hair has turned the little coin pocket of the wallet inside out, and a single small coin drops out of it. No banknotes, no letters, words or numbers anywhere.
 ```
+
+### Group 59: 布拉格的孩子们, done (2026-12-26, solemn: use the TONE line; first try, cropped a little closer)
+
+```
+children_of_prague: a soldier's soft grey-blue field cap of the First World War, large and filling most of the square, resting on top of a plain block of grey granite; a fresh green linden twig with heart-shaped leaves lies across the cap, tied with a narrow white and red ribbon; behind it, small and dark against a pale dawn sky, the silhouette of Prague Castle with St Vitus' spires. No person, no weapon, no badge or eagle on the cap, no cross. The granite is blank: no letters, names or numbers anywhere in the picture.
+```

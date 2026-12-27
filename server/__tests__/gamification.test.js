@@ -661,10 +661,32 @@ describe('evaluateAchievements', () => {
     expect(ids({ checkedSlugs: [...must, ...villages, 'kostel-nanebevzeti-panny-marie-klanovice', ...returned.slice(1)] })).not.toContain('children_of_prague');
   });
 
-  test('the_ex: the Slovak Embassy and the old Federal Assembly', () => {
+  test('aeiou: all eight places in Prague and either Konopiště or Brandýs', () => {
     const ids = s => evaluateAchievements({ ...baseStats, ...s }, []).map(a => a.id);
-    expect(ids({ checkedSlugs: ['velvyslanectvi-slovenske-republiky', 'nova-budova-narodniho-muzea'] })).toContain('the_ex');
-    expect(ids({ checkedSlugs: ['velvyslanectvi-slovenske-republiky'] })).not.toContain('the_ex');
+    const must = ['zpivajici-fontana', 'queen-annes-summer-palace-1782584407663', 'hvezda-game-reserve', 'micovna-prazskeho-hradu',
+      'new-royal-palace', 'socha-marie-terezie', 'kranners-fountain-1782495170501', 'vejir-zofie-chotkove'];
+    expect(ids({ checkedSlugs: [...must, 'zamek-konopiste'] })).toContain('aeiou');
+    expect(ids({ checkedSlugs: [...must, 'zamek-brandys-nad-labem'] })).toContain('aeiou');
+    expect(ids({ checkedSlugs: must })).not.toContain('aeiou');
+    // Both chateaux don't make up for a missing place in Prague.
+    must.forEach(p => expect(ids({ checkedSlugs: [...must.filter(x => x !== p), 'zamek-konopiste', 'zamek-brandys-nad-labem'] })).not.toContain('aeiou'));
+  });
+
+  test('made_in_prague: six big factories and any three of the other six', () => {
+    const ids = s => evaluateAchievements({ ...baseStats, ...s }, []).map(a => a.id);
+    const must = ['koh-i-noor', 'pragovka-art-district', 'kolbenova', 'ringhofferovy-zavody', 'walter-praguecast-1783288126626', 'forum-karlin'];
+    const more = ['dynamitka-bohnice', 'plynarna-michle', 'nuselska-mlekarna', 'cukrovar-vysocany'];
+    expect(ids({ checkedSlugs: [...must, ...more.slice(0, 3)] })).toContain('made_in_prague');
+    expect(ids({ checkedSlugs: [...must, ...more.slice(0, 2)] })).not.toContain('made_in_prague');
+    // More of the smaller ones don't make up for a missing big one.
+    expect(ids({ checkedSlugs: [...must.slice(1), ...more] })).not.toContain('made_in_prague');
+  });
+
+  test('the_ex: the Štefánik statue, the Slovak Embassy and the old Federal Assembly', () => {
+    const ids = s => evaluateAchievements({ ...baseStats, ...s }, []).map(a => a.id);
+    const places = ['socha-milana-rastislava-stefanika', 'velvyslanectvi-slovenske-republiky', 'nova-budova-narodniho-muzea'];
+    expect(ids({ checkedSlugs: places })).toContain('the_ex');
+    places.forEach(p => expect(ids({ checkedSlugs: places.filter(x => x !== p) })).not.toContain('the_ex'));
   });
 
   test('virginia_creeper needs any one card on each of the ten hills', () => {

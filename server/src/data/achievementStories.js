@@ -235,22 +235,30 @@ Er baute sich sein Prager Palais, als wäre er ein König, ließ sich von Kepler
 
 In Bohemia the Habsburgs ruled from 1526, when Ferdinand I was elected king, to 1918. Ferdinand built the Royal Garden and the summer palace for his wife Anne, his son the Star summer palace in the game reserve. The whole world it wasn't, but almost four hundred years is a long time.
 
-The last heir to make his home in Bohemia was Franz Ferdinand, at Konopiště. In 1900 he married Sophie Chotek, a lady-in-waiting. Her family was old and noble, but not royal, and the court in Vienna made her walk behind every archduchess. Her fan now stands a few steps from Prague Castle, and here she keeps company with emperors.`,
+At the end two heirs made their home in Bohemia. One was Franz Ferdinand, at Konopiště. In 1900 he married Sophie Chotek, a lady-in-waiting. Her family was old and noble, but not royal, and the court in Vienna made her walk behind every archduchess. Her fan now stands a few steps from Prague Castle, and here she keeps company with emperors.
+
+The other was his nephew Karl. As a young officer he served with the dragoons in Brandýs nad Labem and lived in the chateau there with his new wife, Zita. He became the last of the emperors.`,
     cz: `Císař Fridrich III., první Habsburk, který rodu natrvalo zajistil císařskou korunu, označoval své knihy, stavby i stříbro pěti samohláskami: A.E.I.O.U. Co znamenají, nikdy neřekl. Pozdější vykladači nabídli desítky odpovědí; nejznámější zní „Rakousku je souzeno vládnout celému světu“.
 
 V Čechách vládli Habsburkové od roku 1526, kdy byl Ferdinand I. zvolen králem, do roku 1918. Ferdinand založil Královskou zahradu a pro manželku Annu letohrádek, jeho syn letohrádek Hvězda v oboře. Celý svět to nebyl, ale skoro čtyři sta let je dlouhá doba.
 
-Posledním následníkem, který byl v Čechách doma, byl František Ferdinand na Konopišti. Roku 1900 se oženil s dvorní dámou Žofií Chotkovou. Pocházela ze starého šlechtického rodu, ale ne z panovnického, a tak musela u vídeňského dvora chodit za všemi arcivévodkyněmi. Její vějíř dnes stojí pár kroků od Pražského hradu a tady má místo mezi císaři.`,
+Nakonec byli v Čechách doma dva následníci. Prvním byl František Ferdinand na Konopišti. Roku 1900 se oženil s dvorní dámou Žofií Chotkovou. Pocházela ze starého šlechtického rodu, ale ne z panovnického, a tak musela u vídeňského dvora chodit za všemi arcivévodkyněmi. Její vějíř dnes stojí pár kroků od Pražského hradu a tady má místo mezi císaři.
+
+Druhým byl jeho synovec Karel. Jako mladý důstojník sloužil u dragounů v Brandýse nad Labem a bydlel tam na zámku s novomanželkou Zitou. Stal se posledním z císařů.`,
     zh: `皇帝腓特烈三世是让哈布斯堡家族从此牢牢握住皇冠的第一人。他在自己的书、建筑和银器上都刻上五个元音字母：A.E.I.O.U.，却从没说过是什么意思。后人给出了几十种解法，最出名的一种是“奥地利注定统治全世界”。
 
 哈布斯堡家族从1526年斐迪南一世当选国王起统治波希米亚，直到1918年。斐迪南修了皇家花园，又给妻子安娜盖了夏宫，他的儿子在猎苑里建了星形夏宫。全世界是没统治成，不过将近四百年，也够久了。
 
-最后一位在波希米亚安家的皇储是弗朗茨·斐迪南，住在科诺皮什捷。1900年，他娶了宫廷女官索菲·霍泰克。她出身古老的贵族，却不是王室，在维也纳宫廷里得走在所有女大公后面。如今她的扇子立在离布拉格城堡几步远的地方，在这个成就里，她和皇帝们平起平坐。`,
+到了最后，有两位皇储在波希米亚安过家。一位是弗朗茨·斐迪南，住在科诺皮什捷。1900年，他娶了宫廷女官索菲·霍泰克。她出身古老的贵族，却不是王室，在维也纳宫廷里得走在所有女大公后面。如今她的扇子立在离布拉格城堡几步远的地方，在这个成就里，她和皇帝们平起平坐。
+
+另一位是他的侄子卡尔。他年轻时在拉贝河畔布兰迪斯的龙骑兵里当军官，和新婚妻子齐塔一起住在那里的城堡里。后来，他成了最后一位皇帝。`,
     de: `Kaiser Friedrich III., der erste Habsburger, der den Anspruch seiner Familie auf die Kaiserkrone dauerhaft durchsetzte, versah seine Bücher, Bauten und sein Silber mit fünf Vokalen: A.E.I.O.U. Was sie bedeuten, sagte er nie. Spätere Leser boten Dutzende Antworten an, die berühmteste lautet „Alles Erdreich ist Österreich untertan“.
 
 In Böhmen herrschten die Habsburger von 1526, als Ferdinand I. zum König gewählt wurde, bis 1918. Ferdinand legte den Königsgarten an und baute für seine Frau Anna das Lustschloss, sein Sohn das Lustschloss Stern im Wildgehege. Die ganze Welt wurde es nicht, aber fast vierhundert Jahre sind eine lange Zeit.
 
-Der letzte Thronfolger, der in Böhmen zu Hause war, war Franz Ferdinand auf Konopischt. 1900 heiratete er die Hofdame Sophie Chotek. Ihre Familie war alter Adel, aber kein Herrscherhaus, und so musste sie am Wiener Hof hinter allen Erzherzoginnen gehen. Heute steht ihr Fächer wenige Schritte von der Prager Burg, und hier hat sie ihren Platz unter den Kaisern.`,
+Am Ende waren zwei Thronfolger in Böhmen zu Hause. Der eine war Franz Ferdinand auf Konopischt. 1900 heiratete er die Hofdame Sophie Chotek. Ihre Familie war alter Adel, aber kein Herrscherhaus, und so musste sie am Wiener Hof hinter allen Erzherzoginnen gehen. Heute steht ihr Fächer wenige Schritte von der Prager Burg, und hier hat sie ihren Platz unter den Kaisern.
+
+Der andere war sein Neffe Karl. Als junger Offizier diente er bei den Dragonern in Brandeis an der Elbe und wohnte dort mit seiner frisch angetrauten Frau Zita im Schloss. Er wurde der letzte der Kaiser.`,
   },
 
   cabinet_of_curiosities: {
@@ -359,16 +367,16 @@ Zwei seiner Äbte, Otto und Peter von Zittau, schrieben die Königsaaler Chronik
   },
 
   the_ex: {
-    en: `Czechs and Slovaks set up house together in 1918 as Czechoslovakia. The marriage lasted seventy-four years, through a war, two occupations and four decades of communism. In 1992 the federal parliament, sitting in the glass-and-steel building wrapped around the old stock exchange beside the National Museum, voted it out of existence, without asking the people in a referendum.
+    en: `Czechs and Slovaks set up house together in 1918 as Czechoslovakia. One of the three men who had arranged the match from abroad was a Slovak, the airman and astronomer Milan Rastislav Štefánik; he was killed in 1919, flying home. The marriage lasted seventy-four years, through a war, two occupations and four decades of communism. In 1992 the federal parliament, sitting in the glass-and-steel building wrapped around the old stock exchange beside the National Museum, voted it out of existence, without asking the people in a referendum.
 
 The divorce came into force on 1 January 1993 without a shot fired, which is why it is called the Velvet Divorce. They still watch hockey together.`,
-    cz: `Češi a Slováci se v roce 1918 sestěhovali do společné domácnosti jménem Československo. Manželství vydrželo sedmdesát čtyři let, přes válku, dvě okupace a čtyřicet let komunismu. Roku 1992 ho federální parlament, zasedající v budově ze skla a oceli obepínající starou burzu vedle Národního muzea, odhlasoval, aniž se lidí zeptal v referendu.
+    cz: `Češi a Slováci se v roce 1918 sestěhovali do společné domácnosti jménem Československo. Jedním ze tří mužů, kteří ten sňatek ze zahraničí dojednali, byl Slovák, letec a astronom Milan Rastislav Štefánik; zahynul roku 1919 při letu domů. Manželství vydrželo sedmdesát čtyři let, přes válku, dvě okupace a čtyřicet let komunismu. Roku 1992 ho federální parlament, zasedající v budově ze skla a oceli obepínající starou burzu vedle Národního muzea, odhlasoval, aniž se lidí zeptal v referendu.
 
 Rozvod vstoupil v platnost 1. ledna 1993 bez jediného výstřelu, proto se mu říká sametový. Hokej se ale dívají pořád spolu.`,
-    zh: `1918年，捷克人和斯洛伐克人组成了一个家，叫捷克斯洛伐克。这段婚姻维持了七十四年，熬过了一场战争、两次占领和四十年共产主义。1992年，联邦议会投票解散了这个国家，开会的地方就在国家博物馆旁边那座把老证券交易所包在里面的钢和玻璃大楼里，没有举行全民公投。
+    zh: `1918年，捷克人和斯洛伐克人组成了一个家，叫捷克斯洛伐克。在国外撮合这门亲事的有三个人，其中的斯洛伐克人，是飞行员兼天文学家什特凡尼克。1919年，他在飞回家的路上遇难。这段婚姻维持了七十四年，熬过了一场战争、两次占领和四十年共产主义。1992年，联邦议会投票解散了这个国家，开会的地方就在国家博物馆旁边那座把老证券交易所包在里面的钢和玻璃大楼里，没有举行全民公投。
 
 离婚从1993年1月1日起生效，一枪没放，所以叫“天鹅绒分离”。冰球倒是还一起看。`,
-    de: `Tschechen und Slowaken gründeten 1918 als Tschechoslowakei einen gemeinsamen Haushalt. Die Ehe hielt vierundsiebzig Jahre, durch einen Krieg, zwei Besatzungen und vier Jahrzehnte Kommunismus. 1992 beschloss die Föderalversammlung, die in dem Bau aus Glas und Stahl rund um die alte Börse neben dem Nationalmuseum tagte, ihr Ende, ohne das Volk in einem Referendum zu fragen.
+    de: `Tschechen und Slowaken gründeten 1918 als Tschechoslowakei einen gemeinsamen Haushalt. Einer der drei Männer, die diese Ehe vom Ausland aus vermittelt hatten, war Slowake, der Flieger und Astronom Milan Rastislav Štefánik; er kam 1919 auf dem Heimflug ums Leben. Die Ehe hielt vierundsiebzig Jahre, durch einen Krieg, zwei Besatzungen und vier Jahrzehnte Kommunismus. 1992 beschloss die Föderalversammlung, die in dem Bau aus Glas und Stahl rund um die alte Börse neben dem Nationalmuseum tagte, ihr Ende, ohne das Volk in einem Referendum zu fragen.
 
 Die Scheidung trat am 1. Januar 1993 in Kraft, ohne dass ein Schuss fiel, deshalb heißt sie die Samtene Scheidung. Eishockey schauen die beiden immer noch zusammen.`,
   },
@@ -522,6 +530,29 @@ Jeho Silurský systém středních Čech popsal tisíce druhů, hlavně trilobit
     de: `Joachim Barrande war ein französischer Ingenieur, der in den 1830er-Jahren im Dienst der verbannten französischen Königsfamilie nach Prag kam. Als er die Trasse für eine Pferdeeisenbahn vermaß, bemerkte er Fossilien in den Felsen rund um die Stadt und verbrachte das folgende halbe Jahrhundert damit, sie zu sammeln.
 
 Sein „Silurisches System Mittelböhmens“ beschrieb Tausende Arten, vor allem Trilobiten, vom Grund eines Meeres, das dieses Land vor etwa 400 bis 500 Millionen Jahren bedeckte. Prag benannte die Barrandov-Felsen nach ihm, und später übernahm ein Filmstudio den Namen.`,
+  },
+
+  made_in_prague: {
+    en: `Prague's factories mostly began small. The Ringhoffers started with copper pots and ended up building railway carriages and trams. Jan Janka was a locksmith who made fans for inns and smithies. Josef Walter began with motorcycles, and one day his engines were flying. Jindřich Waldes stayed small on purpose: he made snap fasteners, and half the world is said to have buttoned up with them.
+
+Some of it was less harmless. In 1870 Alfred Nobel's company began making dynamite in a ravine below Bohnice, at a careful distance from everybody else. And some of it was simply odd. The first telephone line in Prague did not lead to an office but to a sugar refinery, and the new gasworks in Michle opened by presenting a minister's wife with a bottle of its own toilet water.
+
+Most of the machines are silent now. Where boilers were once riveted, bands play today, and one old dairy has left nothing behind but its chimney.`,
+    cz: `Pražské továrny většinou začínaly v malém. Ringhofferové vyráběli měděné kotle a skončili u vagonů a tramvají. Jan Janka byl zámečník, který dělal ventilátory pro hostince a kovárny. Josef Walter začal motocykly a jednoho dne jeho motory létaly. Jindřich Waldes zůstal u malých věcí schválně: vyráběl patentky a zapínalo se jimi prý půl světa.
+
+Něco už tak nevinné nebylo. Roku 1870 začala firma Alfreda Nobela vyrábět dynamit v rokli pod Bohnicemi, v opatrné vzdálenosti od všech ostatních. A něco bylo prostě zvláštní. První telefonní linka v Praze nevedla do úřadu, ale do cukrovaru, a nová plynárna v Michli při otevření věnovala ministrově ženě lahvičku vlastní toaletní vody.
+
+Většina strojů dnes mlčí. Kde se kdysi nýtovaly kotle, hrají kapely, a po jedné staré mlékárně zbyl jen komín.`,
+    zh: `布拉格的工厂，大多是从小生意做起的。林格霍费尔家最早打铜锅，后来造起了火车车厢和电车。扬·扬卡是个锁匠，给客栈和铁匠铺做风扇。约瑟夫·瓦尔特先造摩托车，后来他的发动机飞上了天。因德日赫·瓦尔德斯偏偏只做小东西：按扣。据说，半个世界的衣服都是用它扣上的。
+
+有的产品就没这么太平了。1870年，诺贝尔的公司在波赫尼采下面的山谷里开始造炸药，小心翼翼地离所有人都远远的。还有的事情，纯粹是稀奇。布拉格的第一条电话线，没有通到哪个衙门，而是通到了一家糖厂。米赫莱的新煤气厂开张，送给部长夫人的礼物，是一瓶厂里自己做的香水。
+
+如今，机器大多不响了。从前铆锅炉的地方，现在有乐队在演出；有一家老乳品厂，只剩下一根烟囱。`,
+    de: `Die Prager Fabriken fingen meist klein an. Die Ringhoffers machten Kupferkessel und bauten am Ende Eisenbahnwaggons und Straßenbahnen. Jan Janka war Schlosser und stellte Ventilatoren für Wirtshäuser und Schmieden her. Josef Walter begann mit Motorrädern, und eines Tages flogen seine Motoren. Jindřich Waldes blieb mit Absicht beim Kleinen: Er machte Druckknöpfe, und die halbe Welt soll sich damit zugeknöpft haben.
+
+Manches war weniger harmlos. 1870 begann Alfred Nobels Firma in einer Schlucht unterhalb von Bohnice Dynamit herzustellen, in vorsichtigem Abstand zu allen anderen. Und manches war einfach kurios. Die erste Telefonleitung Prags führte nicht in ein Amt, sondern in eine Zuckerfabrik, und das neue Gaswerk in Michle schenkte zur Eröffnung der Frau eines Ministers ein Fläschchen Toilettenwasser aus eigener Herstellung.
+
+Die meisten Maschinen schweigen heute. Wo einst Kessel genietet wurden, spielen jetzt Bands, und von einer alten Molkerei ist nur der Schornstein geblieben.`,
   },
 
   manchester_of_prague: {

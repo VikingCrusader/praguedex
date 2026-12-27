@@ -10,11 +10,12 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   iron_and_golden_king: ['iron-and-golden-king-1266', 'battle-of-marchfeld-1278'],
   generalissimo: ['war-feeds-war-1625', 'the-stars-saw-it-coming-1630', 'the-night-at-eger-1634'],
   cabinet_of_curiosities: ['the-vegetable-emperor-1591'],
-  hradcany_conqueror: ['please-vacate-the-castle-1836', 'an-emperor-at-midnight-1848'],
-  aeiou: ['the-habsburgs-come-in-1526', 'queen-and-stepmother-1780', 'the-emperor-who-failed-at-everything-1790', 'one-more-crown-1804', 'the-empire-is-gone-1806', 'napoleons-father-in-law-1812', 'the-congress-that-never-met-1813', 'the-congress-dances-1814', 'change-nothing-1835', 'please-vacate-the-castle-1836', 'an-emperor-at-midnight-1848', 'the-prussians-are-back-1866', 'the-iron-chancellor-1866', 'a-dual-monarchy-minus-the-czechs-1867', 'the-emperor-nobody-noticed-1868', 'open-for-three-days-1914', 'a-wrong-turn-1914', 'half-past-three-1916', 'even-the-bells-1918', 'closed-for-the-revolution-1918', 'the-column-falls-1918'],
+  hradcany_conqueror: ['please-vacate-the-castle-1836', 'an-emperor-at-midnight-1848', 'a-democratic-castle-1929'],
+  aeiou: ['the-habsburgs-come-in-1526', 'queen-and-stepmother-1780', 'the-emperor-who-failed-at-everything-1790', 'one-more-crown-1804', 'the-empire-is-gone-1806', 'napoleons-father-in-law-1812', 'the-congress-that-never-met-1813', 'the-congress-dances-1814', 'change-nothing-1835', 'please-vacate-the-castle-1836', 'an-emperor-at-midnight-1848', 'the-prussians-are-back-1866', 'the-iron-chancellor-1866', 'a-dual-monarchy-minus-the-czechs-1867', 'the-emperor-nobody-noticed-1868', 'open-for-three-days-1914', 'a-wrong-turn-1914', 'half-past-three-1916', 'even-the-bells-1918', 'closed-for-the-revolution-1918', 'the-column-falls-1918', 'let-him-finish-his-soup-1921'],
   seven_bridges: ['the-great-bridge-1357', 'cattle-first-1841', 'charles-bridge-breaks-1890', 'open-for-three-days-1914'],
   // Smíchov's factories.
   manchester_of_prague: ['the-machine-breakers-1844', 'the-manchester-of-bohemia-1870'],
+  made_in_prague: ['a-language-we-understand-1925', 'look-dont-buy-1928'],
   // Add the Negrelli Viaduct (1850) and the later stations when those events exist.
   trainspotter: ['the-train-comes-to-town-1845', 'the-walls-retire-1870', 'from-prague-to-new-york-1892'],
   barrandes_apprentice: ['citizens-of-prague-400-million-years-ago-1846'],
@@ -24,18 +25,20 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   // there) and the 1654 merger, and the first chair of Czech (1791), Bolzano's dismissal (1819). Add 1882, 1939 and 1989 when those eras exist.
   alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654', 'the-crown-comes-home-1791', 'a-christmas-present-from-the-emperor-1819', 'the-university-gets-a-divorce-1882', 'the-other-madmen-1911'],
   // Czechs and Slovaks: how they got together. Add the split of 1992 when it is written.
-  the_ex: ['two-nations-one-state-1918'],
-  // The people on the banknotes. Add Emmy Destinn when she is written.
-  wallet_celebrities: ['father-of-the-fatherland-1378', 'comenius-last-years-1656', 'thank-you-but-i-am-not-a-german-1848', 'the-woman-on-the-five-hundred-1862', 'farewell-to-the-father-of-the-nation-1876', 'the-professor-comes-home-1918'],
+  the_ex: ['two-nations-one-state-1918', 'the-airman-comes-home-1919'],
+  // The people on the banknotes, one event each (Palacký: his farewell; user's call 2026-12-27).
+  // When Masaryk's death (1937) is written, put that event in place of 'the-professor-comes-home-1918'.
+  wallet_celebrities: ['father-of-the-fatherland-1378', 'comenius-last-years-1656', 'the-woman-on-the-five-hundred-1862', 'farewell-to-the-father-of-the-nation-1876', 'the-professor-comes-home-1918', 'no-voice-at-all-1930'],
   hundred_days_of_constitution: ['bread-and-a-constitution-1848', 'revolution-at-the-baths-1848', 'they-say-it-was-in-german-1848', 'after-the-mass-1848', 'straw-on-the-wheels-1848'],
   art_lover: ['the-nobles-open-a-gallery-1796', 'twelve-months-on-the-clock-1866', 'mucha-free-of-charge-1912'],
   // "A dictionary, a history, a theatre, a museum": add those events when they are written.
-  truth_prevails: ['short-of-words-1805', 'ancient-poems-freshly-written-1817', 'as-if-there-were-no-museum-1818', 'even-if-i-were-the-last-1819', 'two-languages-at-the-mill-1816', 'where-is-my-home-1834', 'not-czech-enough-1836', 'from-a-to-z-1839', 'dancing-in-czech-1840', 'the-censor-writes-history-too-1845', 'thank-you-but-i-am-not-a-german-1848', 'the-woman-on-the-five-hundred-1862', 'gentlemen-next-door-1865', 'everyone-brings-a-stone-1868', 'a-meeting-on-the-mountain-1868', 'two-debts-1871', 'farewell-to-the-father-of-the-nation-1876', 'my-homeland-1874', 'tales-of-the-lesser-town-1878', 'one-fire-two-openings-1881', 'patriotic-fakes-1886', 'convicted-by-prejudice-1899', 'the-professor-is-not-coming-back-1915', 'professor-teacher-airman-1916', 'czechs-on-both-sides-1917', 'two-nations-one-state-1918', 'independent-for-a-day-1918', 'closed-for-the-revolution-1918', 'the-professor-comes-home-1918', 'learning-to-be-president-1918'],
-  lesser_town_not_less: ['tales-of-the-lesser-town-1878'],
+  truth_prevails: ['short-of-words-1805', 'ancient-poems-freshly-written-1817', 'as-if-there-were-no-museum-1818', 'even-if-i-were-the-last-1819', 'two-languages-at-the-mill-1816', 'where-is-my-home-1834', 'not-czech-enough-1836', 'from-a-to-z-1839', 'dancing-in-czech-1840', 'the-censor-writes-history-too-1845', 'thank-you-but-i-am-not-a-german-1848', 'the-woman-on-the-five-hundred-1862', 'gentlemen-next-door-1865', 'everyone-brings-a-stone-1868', 'a-meeting-on-the-mountain-1868', 'two-debts-1871', 'farewell-to-the-father-of-the-nation-1876', 'my-homeland-1874', 'tales-of-the-lesser-town-1878', 'one-fire-two-openings-1881', 'patriotic-fakes-1886', 'convicted-by-prejudice-1899', 'the-professor-is-not-coming-back-1915', 'professor-teacher-airman-1916', 'czechs-on-both-sides-1917', 'two-nations-one-state-1918', 'independent-for-a-day-1918', 'closed-for-the-revolution-1918', 'the-professor-comes-home-1918', 'learning-to-be-president-1918', 'one-flag-is-not-enough-1920'],
+  lesser_town_not_less: ['tales-of-the-lesser-town-1878', 'say-something-1927'],
   // Czechs and Germans in one city. Add 1848, the university split of 1882, the German theatre of 1888 and 1945 when those events exist.
-  bohmische_dorfer: ['two-languages-at-the-mill-1816', 'a-christmas-present-from-the-emperor-1819', 'call-me-brother-1862', 'twelve-months-on-the-clock-1866', 'the-exhibition-without-the-germans-1891', 'from-shouting-to-martial-law-1897', 'the-other-madmen-1911', 'colonists-put-on-a-play-1918', 'the-vote-they-could-not-cast-1919', 'drawing-maps-in-paris-1919'],
+  bohmische_dorfer: ['two-languages-at-the-mill-1816', 'a-christmas-present-from-the-emperor-1819', 'call-me-brother-1862', 'twelve-months-on-the-clock-1866', 'the-exhibition-without-the-germans-1891', 'from-shouting-to-martial-law-1897', 'the-other-madmen-1911', 'colonists-put-on-a-play-1918', 'the-vote-they-could-not-cast-1919', 'drawing-maps-in-paris-1919', 'now-everyone-is-here-1920', 'the-tickets-were-already-printed-1920', 'the-german-who-taught-czech-1926'],
   prague_understands_me: ['my-praguers-understand-me-1787', 'prague-says-goodbye-to-mozart-1791', 'beethoven-didnt-turn-up-1812', 'my-homeland-1874', 'one-fire-two-openings-1881', 'from-prague-to-new-york-1892'],
-  golem_in_the_attic: ['knocked-down-and-started-again-1893', 'convicted-by-prejudice-1899'],
+  golem_in_the_attic: ['knocked-down-and-started-again-1893', 'convicted-by-prejudice-1899', 'then-call-them-robots-1921'],
+  a_mere_twenty_two: ['greater-prague-1922'],
   metamorphosis: ['the-metamorphosis-1912'],
   children_of_prague: ['we-dont-know-why-1914', 'home-before-the-leaves-fall-1914', 'children-of-prague-1915', 'czechs-on-both-sides-1917', 'the-war-is-over-1918'],
   little_eiffel: ['the-exhibition-without-the-germans-1891'],

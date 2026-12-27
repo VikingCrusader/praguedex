@@ -614,3 +614,9 @@ wallet_celebrities: a big old brown leather wallet standing wide open, large and
 ```
 children_of_prague: a soldier's soft grey-blue field cap of the First World War, large and filling most of the square, resting on top of a plain block of grey granite; a fresh green linden twig with heart-shaped leaves lies across the cap, tied with a narrow white and red ribbon; behind it, small and dark against a pale dawn sky, the silhouette of Prague Castle with St Vitus' spires. No person, no weapon, no badge or eagle on the cap, no cross. The granite is blank: no letters, names or numbers anywhere in the picture.
 ```
+
+### Group 60: 布拉格制造, done (2026-12-27; first try, cropped closer round the fastener)
+
+```
+made_in_prague: one giant shiny brass snap fastener (a round metal press stud with a small round knob in the middle), large and filling most of the square, lying flat like a round town square; on top of it stands a tiny complete factory of red brick with a saw-tooth roof and three tall chimneys puffing cream-coloured smoke; a tiny red and cream tram drives round the rim of the fastener as if on a circular track. The joke: the whole industry of a city fits on one button. No people, no letters, words or numbers anywhere.
+```

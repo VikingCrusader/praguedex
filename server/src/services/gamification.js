@@ -375,6 +375,26 @@ const WAR_CHILDREN = ({ checkedSlugs = [] }) => {
     ],
   };
 };
+// Made in Prague (布拉格制造, 2026-12-27): one old factory for each product. Six big
+// names, then any 3 of 6 smaller or farther ones.
+const FACTORY_SLUGS = [
+  "koh-i-noor", "pragovka-art-district", "kolbenova", "ringhofferovy-zavody",
+  "walter-praguecast-1783288126626", "forum-karlin",
+];
+const FACTORY_MORE = [
+  "josef-inwald-glassworks-and-refinery-meetfactory-1783289159503", "dynamitka-bohnice",
+  "plynarna-michle", "nuselska-mlekarna", "byvala-tovarna-janka", "cukrovar-vysocany",
+];
+const FACTORY_MORE_NEED = 3;
+const FACTORIES = ({ checkedSlugs = [] }) => {
+  const had = (slugs) => slugs.filter((slug) => checkedSlugs.includes(slug)).length;
+  return {
+    current: had(FACTORY_SLUGS) + Math.min(FACTORY_MORE_NEED, had(FACTORY_MORE)),
+    target: FACTORY_SLUGS.length + FACTORY_MORE_NEED,
+    slugs: FACTORY_SLUGS,
+    picks: [{ need: FACTORY_MORE_NEED, slugs: FACTORY_MORE, label: { en: "From dynamite to smoked cheese", cz: "Od dynamitu po uzený sýr", zh: "从炸药到烟熏奶酪", de: "Vom Dynamit bis zum Räucherkäse" } }],
+  };
+};
 const KAFKA_HAUNTS = ["palac-louvre", "dum-u-bileho-jednorozce", "hotel-evropa-1783748217364"];
 const KAFKA_HAUNTS_NEED = 2;
 const KAFKA = ({ checkedSlugs = [] }) => ({
@@ -684,8 +704,10 @@ const PHO = placesOnly(["sapa-praha"]);
 // The Ex: the Slovak Embassy, and the New Building of the National Museum,
 // once the Federal Assembly, which voted Czechoslovakia out of existence on
 // 25 November 1992 (user's idea, 2026-11-04; Silver for the second place).
+// The statue of Štefánik, the Slovak among the founders, joined on 2026-12-27
+// (user's call): the beginning of the marriage beside its end.
 // To be linked to the Velvet Divorce event once the timeline gets there.
-const THE_EX = placesOnly(["velvyslanectvi-slovenske-republiky", "nova-budova-narodniho-muzea"]);
+const THE_EX = placesOnly(["socha-milana-rastislava-stefanika", "velvyslanectvi-slovenske-republiky", "nova-budova-narodniho-muzea"]);
 // Where Two Rivers Meet: the Berounka flows into the Vltava at Lahovice.
 // One card, but out of the way, hence Silver (user's call, 2026-11-04).
 const CONFLUENCE = placesOnly(["soutok-berounky-vltavy"]);
@@ -808,13 +830,23 @@ const WALLENSTEIN = placesOnly([
   "wallenstein-palace", "wallenstein-garden-1783750953785", "valdstejnska-jizdarna",
   "herkulova-fontana-valdstejnska-zahrada", "artificial-stalactite-wall-1783751377817",
 ]);
-// AEIOU: the Habsburgs from Ferdinand I to Franz Ferdinand, in order of time
-// (Rudolf II has his own, Cabinet of Curiosities). Konopiště makes it Gold.
-const HABSBURG = placesOnly([
+// AEIOU: the Habsburgs from Ferdinand I to Karl I, in order of time (Rudolf II
+// has his own, Cabinet of Curiosities). All eight places in Prague, plus one
+// of the two chateaux out of town: Konopiště (Franz Ferdinand) or Brandýs
+// (Karl and Zita). The trip makes it Gold.
+const HABSBURG_SLUGS = [
   "zpivajici-fontana", "queen-annes-summer-palace-1782584407663", "hvezda-game-reserve",
   "micovna-prazskeho-hradu", "new-royal-palace", "socha-marie-terezie",
-  "kranners-fountain-1782495170501", "vejir-zofie-chotkove", "zamek-konopiste",
-]);
+  "kranners-fountain-1782495170501", "vejir-zofie-chotkove",
+];
+const HABSBURG_CHATEAUX = ["zamek-konopiste", "zamek-brandys-nad-labem"];
+const HABSBURG = ({ checkedSlugs = [] }) => ({
+  current: HABSBURG_SLUGS.filter((slug) => checkedSlugs.includes(slug)).length
+    + (HABSBURG_CHATEAUX.some((slug) => checkedSlugs.includes(slug)) ? 1 : 0),
+  target: HABSBURG_SLUGS.length + 1,
+  slugs: HABSBURG_SLUGS,
+  picks: [{ need: 1, slugs: HABSBURG_CHATEAUX, label: { en: "The last heirs' chateaux", cz: "Zámky posledních následníků", zh: "末代皇储的城堡", de: "Die Schlösser der letzten Thronfolger" } }],
+});
 const RUDOLF = placesOnly([
   "new-royal-palace", "golden-lane", "jeleni-prikop", "rudolfova-stola", "rudolfuv-rybnik",
   "speculum-alchemiae", "tycho-brahe-kepler-monument",
@@ -2501,6 +2533,25 @@ export const ACHIEVEMENTS = [
     progress: MANCHESTER,
   },
   {
+    id: "made_in_prague",
+    icon: "🔩",
+    name: "Made in Prague",
+    name_cz: "Vyrobeno v Praze",
+    name_zh: "布拉格制造",
+    name_de: "Made in Prag",
+    flavor: "Snap fasteners, trams, aircraft engines and dynamite. Prague made everything, only not all in the same building, luckily.",
+    flavor_cz: "Patentky, tramvaje, letecké motory a dynamit. Praha vyráběla všechno, jen naštěstí ne pod jednou střechou.",
+    flavor_zh: "按扣、电车、飞机发动机，还有炸药。布拉格什么都造，幸好不在同一栋楼里。",
+    flavor_de: "Druckknöpfe, Straßenbahnen, Flugmotoren und Dynamit. Prag stellte alles her, zum Glück nur nicht unter einem Dach.",
+    description: "Check in at these 6 old factories: KOH-I-NOOR (snap fasteners), Pragovka Art District (cars), Kolbenova Street (electric motors), Ringhoffer Works (railway carriages and trams), Walter Praguecast (aircraft engines) and Forum Karlín (steam boilers). Add any 3 of these 6: Josef Inwald Glassworks (MeetFactory), Bohnice Dynamite Factory, Michle Gasworks, Nusle Dairy, Former Janka Factory (fans) and Vysočany Sugar Refinery.",
+    description_cz: "Přihlaste se v těchto 6 starých továrnách: KOH-I-NOOR (patentky), Pragovka Art District (auta), Kolbenova (elektromotory), Ringhofferovy závody (vagony a tramvaje), Walter Praguecast (letecké motory) a Forum Karlín (parní kotle). K tomu na libovolných 3 z těchto 6 míst: Sklárna Josef Inwald (MeetFactory), Dynamitka Bohnice, Plynárna Michle, Nuselská mlékárna, Bývalá továrna Janka (ventilátory) a Cukrovar Vysočany.",
+    description_zh: "打卡以下6座老工厂：光之山按扣厂（按扣）、Pragovka艺术区（汽车）、科尔本诺瓦地铁站（电机）、林格霍费尔工厂（火车车厢和电车）、瓦尔特精密铸造厂（飞机发动机）和卡林论坛（蒸汽锅炉）；再从以下6处中任选3处：约瑟夫·因瓦尔德玻璃厂（MeetFactory）、波赫尼采诺贝尔炸药厂、米赫莱煤气厂、努斯莱乳品厂、前扬卡工厂（风扇）和维索恰尼糖厂原址。",
+    description_de: "Checke in diesen 6 alten Fabriken ein: KOH-I-NOOR (Druckknöpfe), Pragovka Art District (Autos), Kolbenova-Straße (Elektromotoren), Ringhoffer-Werke (Waggons und Straßenbahnen), Walter Praguecast (Flugmotoren) und Forum Karlín (Dampfkessel). Dazu an 3 beliebigen dieser 6 Orte: Glashütte Josef Inwald (MeetFactory), Dynamitfabrik Bohnice, Gaswerk Michle, Molkerei Nusle, Ehemalige Janka-Fabrik (Ventilatoren) und Zuckerfabrik Vysočany.",
+    difficulty: "hard",
+    check: (stats) => done(FACTORIES(stats)),
+    progress: FACTORIES,
+  },
+  {
     id: "wild_prague",
     icon: "🌲",
     name: "Trailblazer",
@@ -2667,10 +2718,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Sedmdesát čtyři let spolu, v roce 1993 rozchod v dobrém. Na hokej se dívají spolu dodnes.",
     flavor_zh: "在一起七十四年，1993年和平分手。现在还常常一起看冰球。",
     flavor_de: "Vierundsiebzig Jahre zusammen, dann 1993 eine einvernehmliche Trennung. Eishockey schauen sie immer noch zusammen.",
-    description: "Check in at the Slovak Embassy and at the New Building of the National Museum, once the Federal Assembly, which voted to dissolve Czechoslovakia in November 1992.",
-    description_cz: "Přihlaste se u Velvyslanectví Slovenské republiky a v Nové budově Národního muzea, bývalém Federálním shromáždění, které v listopadu 1992 odhlasovalo zánik Československa.",
-    description_zh: "打卡斯洛伐克大使馆，以及国家博物馆新馆。新馆原是联邦议会大楼，1992年11月，联邦议会在这里投票解散了捷克斯洛伐克。",
-    description_de: "Checke in der Slowakischen Botschaft und im Neuen Gebäude des Nationalmuseums ein, einst Sitz der Föderalversammlung, die im November 1992 die Auflösung der Tschechoslowakei beschloss.",
+    description: "Check in at the statue of Milan Rastislav Štefánik on Petřín, the Slovak among the founders of Czechoslovakia, at the Slovak Embassy and at the New Building of the National Museum, once the Federal Assembly, which voted to dissolve Czechoslovakia in November 1992.",
+    description_cz: "Přihlaste se u sochy Milana Rastislava Štefánika na Petříně, Slováka mezi zakladateli Československa, u Velvyslanectví Slovenské republiky a v Nové budově Národního muzea, bývalém Federálním shromáždění, které v listopadu 1992 odhlasovalo zánik Československa.",
+    description_zh: "打卡佩特任山上的什特凡尼克雕像（他是捷克斯洛伐克缔造者中的斯洛伐克人）、斯洛伐克大使馆，以及国家博物馆新馆。新馆原是联邦议会大楼，1992年11月，联邦议会在这里投票解散了捷克斯洛伐克。",
+    description_de: "Checke an der Statue von Milan Rastislav Štefánik auf dem Laurenziberg ein, dem Slowaken unter den Gründern der Tschechoslowakei, außerdem in der Slowakischen Botschaft und im Neuen Gebäude des Nationalmuseums, einst Sitz der Föderalversammlung, die im November 1992 die Auflösung der Tschechoslowakei beschloss.",
     difficulty: "medium",
     check: (stats) => done(THE_EX(stats)),
     progress: THE_EX,
@@ -2990,10 +3041,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Pět samohlásek, čtyři sta let, a co znamenají, neví nikdo.",
     flavor_zh: "五个字母，四百年江山，到底什么意思没人知道。",
     flavor_de: "Fünf Vokale, vierhundert Jahre, und niemand weiß, was sie bedeuten sollten.",
-    description: "Check in at the Singing Fountain in the Royal Garden, Queen Anne's Summer Palace, Hvězda Game Reserve, the Ball Game Hall of Prague Castle, the New Royal Palace, the Maria Theresa Statue, Kranner's Fountain, Sophie Chotek's Fan and Konopiště Castle.",
-    description_cz: "Přihlaste se u Zpívající fontány v Královské zahradě, v Letohrádku královny Anny, v oboře Hvězda, v Míčovně Pražského hradu, v Novém královském paláci, u Sochy Marie Terezie, u Krannerovy kašny, u Vějíře Žofie Chotkové a na zámku Konopiště.",
-    description_zh: "打卡皇家花园的歌唱喷泉、安娜王后夏宫、星形猎苑、布拉格城堡球场馆、新皇宫、玛丽亚·特蕾莎雕像、克兰纳喷泉、索菲·霍泰克之扇和科诺皮什捷城堡。",
-    description_de: "Checke an der Singenden Fontäne im Königsgarten, im Lustschloss der Königin Anna, im Wildgehege Stern, im Ballhaus der Prager Burg, im Neuen Königspalast, an der Maria-Theresia-Statue, am Kranner-Brunnen, am Fächer der Sophie Chotek und auf Schloss Konopischt ein.",
+    description: "Check in at the Singing Fountain in the Royal Garden, Queen Anne's Summer Palace, Hvězda Game Reserve, the Ball Game Hall of Prague Castle, the New Royal Palace, the Maria Theresa Statue, Kranner's Fountain and Sophie Chotek's Fan, and at one of these two: Konopiště Castle or Brandýs nad Labem Castle.",
+    description_cz: "Přihlaste se u Zpívající fontány v Královské zahradě, v Letohrádku královny Anny, v oboře Hvězda, v Míčovně Pražského hradu, v Novém královském paláci, u Sochy Marie Terezie, u Krannerovy kašny a u Vějíře Žofie Chotkové a k tomu na jednom z těchto dvou zámků: Konopiště, nebo Brandýs nad Labem.",
+    description_zh: "打卡皇家花园的歌唱喷泉、安娜王后夏宫、星形猎苑、布拉格城堡球场馆、新皇宫、玛丽亚·特蕾莎雕像、克兰纳喷泉和索菲·霍泰克之扇，再从科诺皮什捷城堡和拉贝河畔布兰迪斯城堡中任选1处。",
+    description_de: "Checke an der Singenden Fontäne im Königsgarten, im Lustschloss der Königin Anna, im Wildgehege Stern, im Ballhaus der Prager Burg, im Neuen Königspalast, an der Maria-Theresia-Statue, am Kranner-Brunnen und am Fächer der Sophie Chotek ein, dazu auf einem dieser beiden Schlösser: Konopischt oder Brandeis.",
     difficulty: "hard",
     check: (stats) => done(HABSBURG(stats)),
     progress: HABSBURG,

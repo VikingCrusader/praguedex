@@ -59088,10 +59088,10 @@ export const historyEvents = [
       "de": "Jeder hatte eine Karte mitgebracht. Keine zwei stimmten überein."
     },
     "summary": {
-      "en": "In January 1919 Paris filled up with people who had come to ask for borders. [[link:the-war-is-over-1918]]The war was over[[/link]], four empires had fallen, and delegates from nearly thirty countries were sitting down to share out what was left. The losers had not been invited. They could come when the treaties were ready to be signed.\n\nPrague sent two men. One was the prime minister, Kramář. During the war he and Rašín had imagined a future state whose border, in one historian's words, ran “almost to Berlin”. The other was the foreign minister, Beneš. He asked for less, and after more than three years in Paris he knew which doors to knock on.\n\nOn 5 February they were called in to see the great powers. Beneš unfolded his map and talked for hours. The country could not live without the border lands where the Germans were, he said: that was where the glassworks and the textile mills stood. And there were not so many Germans anyway. The Austrians had counted 2.4 million in Bohemia, the Czechs made it 1.5 million.\n\nThe Germans themselves, he went on, knew very well that they had to stay, because the big factories in Germany would ruin them. Then the British prime minister, Lloyd George, asked a simple question. The minutes record it like this:\n\n[[quote:0]]\n\n[[b]]The next question was about customs duties.[[/b]]\n\nBeneš promised that nobody would oppress the Germans. Kramář wanted to speak as well, but the French prime minister, Clemenceau, is said to have cut him short: there would be a commission, he could talk to them for a couple of hours, and now they had better have a cup of tea.\n\nOne of the American experts noticed something. In Bohemia the Czechs asked for the old historic border, whoever lived behind it. In Slovakia they asked for the land where Slovaks lived, whatever the old border said.\n\nThey got both. On 4 April the great powers quickly agreed that the old border of Bohemia was the simplest. President Wilson is said to have been astonished when he heard about the three million Germans: “Why, Masaryk never told me that!”\n\nFor Slovakia the bill went to Hungary. When it signed its treaty the following year, it had lost about two thirds of its land, to its neighbours on every side. More than three million Hungarians now lived abroad without having moved house. The answer in Budapest was a slogan: “No, no, never!”\n\nIn the south, Serbs, Croats and Slovenes had joined in one kingdom, which people simply called Yugoslavia, “the land of the South Slavs”. This was what [[link:a-wrong-turn-1914]]Princip had wanted when he fired in Sarajevo[[/link]]. He had not lived to see it: he died in the prison at Terezín, north of Prague, half a year before the end of the war.\n\n[[link:where-did-poland-go-1772]]Poland had been missing from the map for 123 years[[/link]], and now it was back, put together from pieces of three empires. Five kinds of money were in use, and between some of the big cities there was not even a direct train.\n\nPoland needed a port, and the obvious one was Danzig, at the mouth of the Vistula. [[link:the-ambitious-new-king-1306]]A Czech king had once given it away[[/link]] to pay for an army. Now more than nine out of ten people there were Germans. On 25 March Lloyd George wrote a warning to the others:\n\n[[quote:1]]\n\nSo they looked for something in the middle. Poland got a strip of land down to the sea, which cut East Prussia off from the rest of Germany. Danzig went to neither. It became a “free city”, watched over by the League of Nations, a new club of states that was meant to prevent wars. In time, Lloyd George assured the others, its people would turn towards Warsaw like sunflowers.\n\nOn 28 June 1919, [[link:a-wrong-turn-1914]]five years to the day after Sarajevo[[/link]], Germany signed in the Hall of Mirrors at Versailles. It could keep an army of a hundred thousand men and no air force. It had to accept that it and its allies were responsible for the damage of the war, and to pay for it. How much? Twenty billion gold marks to begin with. The rest would be worked out later.\n\nA young economist in the British delegation, John Maynard Keynes, had resigned in protest three weeks earlier. He went home and wrote a book about it:\n\n[[quote:2]]\n\nKeynes found the treaty too harsh. The French marshal Foch found it too soft: he wanted to keep an army on the Rhine for good. When he heard that it had been signed, he is said to have remarked:\n\n[[quote:3]]\n\nIn September it was Austria's turn. It was not allowed to join Germany, [[link:the-vote-they-could-not-cast-1919]]although that was what it had written into its laws[[/link]]. The border around Bohemia was now in a treaty.\n\n[[b]]Czechoslovakia was among the winners, and it got a bill too.[[/b]] The states that had grown out of the Empire were to pay a contribution towards the cost of their own liberation. The Czechoslovak share was capped at 750 million gold francs.\n\nIt did not get a sea, but it got a piece of a harbour. Germany had to lease it a place in the port of Hamburg for ninety-nine years, so that boats from Prague could go down the Vltava and the Elbe and hand their cargo to the ocean ships. One of the basins there is called Moldauhafen, the Vltava Harbour. The lease runs until 2028.\n\nTwo days after Austria signed, a small party was holding a meeting in a Munich beer hall. In the audience sat a thirty-year-old lance corporal. He was an Austrian who had wanted to be a painter when he was young, but the academy of fine arts had not taken him. Now the army had sent him to hear what these people were saying.\n\nHalfway through he stood up and got into an argument. The party chairman was so struck by the way he talked that he invited him to join on the spot. Before long he was giving speeches of his own, [[b]]and one of the things he raged against most was the peace made in Paris.[[/b]]",
-      "cz": "V lednu 1919 se Paříž zaplnila lidmi, kteří si přijeli pro hranice. [[link:the-war-is-over-1918]]Válka skončila[[/link]], čtyři říše padly a zástupci skoro třiceti zemí zasedli, aby si rozdělili, co zbylo. Poražené nepozvali. Mohli přijet, až budou smlouvy připravené k podpisu.\n\nPraha poslala dva muže. Jedním byl předseda vlády Kramář. Za války si s Rašínem představovali budoucí stát, jehož hranice sahala podle slov jednoho historika „skoro k Berlínu“. Druhým byl ministr zahraničí Beneš. Ten žádal méně a po více než třech letech v Paříži věděl, na které dveře zaklepat.\n\n5. února je velmoci zavolaly dovnitř. Beneš rozložil mapu a mluvil několik hodin. Bez pohraničí, kde žijí Němci, země nepřežije, řekl: právě tam stojí sklárny a textilky. A Němců tam ostatně tolik není. Rakušané jich v Čechách napočítali 2,4 milionu, Čechům vyšlo 1,5 milionu.\n\nSami Němci prý dobře vědí, pokračoval, že musí zůstat, protože velké továrny v Německu by je zničily. Pak položil britský premiér Lloyd George jednoduchou otázku. V zápisu stojí:\n\n[[quote:0]]\n\n[[b]]Další otázka se týkala cel.[[/b]]\n\nBeneš slíbil, že Němce nikdo utlačovat nebude. Kramář chtěl také promluvit, ale francouzský premiér Clemenceau ho prý přerušil: bude na to komise, té může povídat pár hodin, a teď si raději dejme čaj.\n\nJeden z amerických expertů si něčeho všiml. V Čechách žádali Češi starou historickou hranici, ať za ní žije kdokoli. Na Slovensku žádali zemi, kde žijí Slováci, ať stará hranice říká cokoli.\n\nDostali obojí. 4. dubna se velmoci rychle shodly, že stará česká hranice je nejjednodušší. Prezident Wilson prý užasl, když se o třech milionech Němců dozvěděl: „To mi Masaryk nikdy neřekl!“\n\nÚčet za Slovensko dostalo Maďarsko. Když příští rok podepsalo svou smlouvu, bylo bez dvou třetin území, které připadly sousedům na všech stranách. Přes tři miliony Maďarů teď žily v cizině, aniž se přestěhovaly. Budapešť odpověděla heslem: „Ne, ne, nikdy!“\n\nNa jihu se Srbové, Chorvati a Slovinci spojili v jedno království, kterému lidé říkali prostě Jugoslávie, „země jižních Slovanů“. Právě to chtěl [[link:a-wrong-turn-1914]]Princip, když v Sarajevu střílel[[/link]]. Nedočkal se: zemřel ve vězení v Terezíně, na sever od Prahy, půl roku před koncem války.\n\n[[link:where-did-poland-go-1772]]Polsko chybělo na mapě 123 let[[/link]] a teď bylo zpátky, složené z kusů tří říší. Platilo se paterými penězi a mezi některými velkými městy nejezdil ani přímý vlak.\n\nPolsko potřebovalo přístav a nabízel se Gdaňsk v ústí Visly. [[link:the-ambitious-new-king-1306]]Jeden český král ho kdysi dal z ruky[[/link]], aby získal vojsko. Teď tam bylo víc než devět lidí z deseti německých. 25. března napsal Lloyd George ostatním varování:\n\n[[quote:1]]\n\nHledalo se tedy něco uprostřed. Polsko dostalo pruh země k moři, který odřízl Východní Prusko od zbytku Německa. Gdaňsk nedostal nikdo. Stal se „svobodným městem“ pod dohledem Společnosti národů, nového spolku států, který měl bránit válkám. Časem, ujišťoval Lloyd George ostatní, se jeho obyvatelé otočí k Varšavě jako slunečnice.\n\n28. června 1919, [[link:a-wrong-turn-1914]]na den přesně pět let po Sarajevu[[/link]], podepsalo Německo v Zrcadlovém sále ve Versailles. Smělo si nechat stotisícovou armádu a žádné letectvo. Muselo uznat, že za válečné škody odpovídá ono a jeho spojenci, a zaplatit je. Kolik? Pro začátek dvacet miliard zlatých marek. Zbytek se dopočítá později.\n\nMladý ekonom z britské delegace John Maynard Keynes tři týdny předtím na protest odstoupil. Odjel domů a napsal o tom knihu:\n\n[[quote:2]]\n\nKeynesovi připadala smlouva příliš tvrdá. Francouzskému maršálu Fochovi příliš měkká: chtěl nechat vojsko na Rýně natrvalo. Když se dozvěděl o podpisu, prý poznamenal:\n\n[[quote:3]]\n\nV září přišlo na řadu Rakousko. K Německu se připojit nesmělo, [[link:the-vote-they-could-not-cast-1919]]i když si to napsalo do zákona[[/link]]. Hranice kolem Čech teď stála ve smlouvě.\n\n[[b]]Československo patřilo k vítězům, a účet dostalo také.[[/b]] Státy, které vyrostly z říše, měly přispět na náklady svého vlastního osvobození. Československý podíl měl strop 750 milionů zlatých franků.\n\nMoře nedostalo, ale dostalo kus přístavu. Německo mu muselo na devadesát devět let pronajmout místo v Hamburku, aby lodě z Prahy mohly plout po Vltavě a Labi a předat náklad zámořským parníkům. Jeden z tamních bazénů se jmenuje Moldauhafen, Vltavský přístav. Nájem platí do roku 2028.\n\nDva dny poté, co podepsalo Rakousko, se v jedné mnichovské pivnici scházela malá strana. V publiku seděl třicetiletý svobodník. Byl to Rakušan, který chtěl být v mládí malířem, ale na akademii výtvarných umění ho nevzali. Teď ho sem poslala armáda, aby si poslechl, co ti lidé říkají.\n\nUprostřed schůze vstal a pustil se do hádky. Na předsedu strany udělala jeho výřečnost takový dojem, že ho na místě pozval, ať vstoupí. Zanedlouho už sám řečnil [[b]]a k věcem, na které nadával nejvíc, patřil mír uzavřený v Paříži.[[/b]]",
-      "zh": "1919年1月，巴黎挤满了来要国界的人。[[link:the-war-is-over-1918]]仗打完了[[/link]]，四个帝国倒了，将近三十个国家的代表坐下来，商量剩下的东西怎么分。战败的国家没有受到邀请，等条约写好了，他们再来签字。\n\n布拉格派去了两个人。一个是总理克拉马日。战争期间，他和拉辛设想过未来的国家，用一位历史学家的话说，那条国界“几乎画到了柏林”。另一个是外交部长贝奈斯。他要得少一些，而且在巴黎待了三年多，知道该去敲谁的门。\n\n2月5日，大国的首脑们叫他们进去。贝奈斯摊开地图，讲了几个小时。他说，德意志人住的那圈边境，国家缺了就活不下去，玻璃厂和纺织厂都在那里。再说，德意志人也没有那么多：奥地利人数出来，波希米亚有二百四十万，捷克人算出来，只有一百五十万。\n\n他接着说，德意志人自己也清楚，他们只能留下，不然德国的大工厂会把他们挤垮。这时，英国首相劳合·乔治问了一个简单的问题。会议记录是这样写的：\n\n[[quote:0]]\n\n[[b]]下一个问题，问的是关税。[[/b]]\n\n贝奈斯保证，不会有人欺压德意志人。克拉马日也想讲几句，据说法国总理克列孟梭打断了他：会成立一个委员会，你可以跟他们讲上几个钟头，现在我们还是喝杯茶吧。\n\n美国的一位专家看出了一点门道。在波希米亚，捷克人要的是历史上的老国界，不管里面住的是谁。在斯洛伐克，他们要的是斯洛伐克人住的地方，不管老国界在哪里。\n\n两样他们都拿到了。4月4日，几个大国很快商定，波希米亚的老国界最省事。据说威尔逊总统听到那里有三百万德意志人，大吃一惊：“马萨里克可从来没跟我说过！”\n\n斯洛伐克这笔账，算在了匈牙利头上。第二年签条约的时候，它丢了大约三分之二的土地，四面的邻居都分到了一块。三百多万匈牙利人没有搬家，就住到了外国。布达佩斯的回答是一句口号：“不，不，决不！”\n\n南边，塞尔维亚人、克罗地亚人和斯洛文尼亚人合成了一个王国，大家干脆叫它南斯拉夫，“南方斯拉夫人的国家”。[[link:a-wrong-turn-1914]]在萨拉热窝开枪的普林西普[[/link]]，要的就是这个。他没能看到，战争结束前半年，他死在布拉格北边的特雷津监狱里。\n\n[[link:where-did-poland-go-1772]]波兰从地图上消失了一百二十三年[[/link]]，现在又回来了，是用三个帝国的碎片拼起来的。市面上有五种钱，有些大城市之间，连直达的火车都没有。\n\n波兰需要一个港口，最合适的是维斯瓦河口的但泽。[[link:the-ambitious-new-king-1306]]从前有一位捷克国王，为了换军队，把它送了出去[[/link]]。如今，那里九成以上的居民是德意志人。3月25日，劳合·乔治给其他几位写了一份警告：\n\n[[quote:1]]\n\n于是他们取了个中间的办法。波兰得到一条通到海边的地带，东普鲁士从此跟德国其他地方断开了。但泽谁也不给，成了一座“自由市”，由国际联盟照看，那是各国新成立的一个组织，本意是防止打仗。劳合·乔治叫大家放心：时间一长，那里的人会像向日葵一样转向华沙。\n\n1919年6月28日，[[link:a-wrong-turn-1914]]萨拉热窝枪响整整五年之后[[/link]]，德国在凡尔赛宫的镜厅里签了字。它只能留十万人的军队，不许有空军。它还得承认，战争造成的损失由它和它的盟友负责，并且要赔钱。赔多少？先付两百亿金马克，剩下的，以后再算。\n\n英国代表团里有个年轻的经济学家，叫凯恩斯，三个星期前就辞职抗议了。他回到家，写了一本书：\n\n[[quote:2]]\n\n凯恩斯嫌这份和约太狠，法国元帅福煦却嫌它太松，他想把军队一直留在莱茵河边。据说，听到签字的消息时，他说了这么一句：\n\n[[quote:3]]\n\n9月，轮到了奥地利。它不许并入德国，[[link:the-vote-they-could-not-cast-1919]]尽管它自己的法律里是这么写的[[/link]]。波希米亚四周的国界，这下写进了条约。\n\n[[b]]捷克斯洛伐克算战胜国，可是它也收到了一张账单。[[/b]]从帝国里分出来的国家，要为自己的解放分摊一笔费用。捷克斯洛伐克的那一份，最多七亿五千万金法郎。\n\n大海它没有分到，倒是分到了一小块港口。德国得在汉堡港租给它一块地方，为期九十九年，好让布拉格的船沿着伏尔塔瓦河和易北河一路开下去，把货交给远洋的轮船。那里有一处港池就叫“伏尔塔瓦港”。租约到2028年才到期。\n\n奥地利签字两天以后，慕尼黑的一家啤酒馆里，一个小党正在开会。台下坐着一个三十岁的上等兵。他是奥地利人，年轻时想当画家，美术学院没有要他。现在，军队派他来听听这些人在讲什么。\n\n听到一半，他站起来跟人吵了一架。党主席觉得他口才了得，当场请他入党。没过多久，他就开始自己登台演讲，[[b]]骂得最凶的题目之一，就是巴黎的这份和约。[[/b]]",
-      "de": "Im Januar 1919 füllte sich Paris mit Leuten, die sich Grenzen abholen wollten. [[link:the-war-is-over-1918]]Der Krieg war vorbei[[/link]], vier Reiche waren gefallen, und Vertreter von fast dreißig Ländern setzten sich zusammen, um zu verteilen, was übrig war. Die Verlierer waren nicht eingeladen. Sie durften kommen, wenn die Verträge zur Unterschrift bereitlagen.\n\nPrag schickte zwei Männer. Der eine war Ministerpräsident Kramář. Im Krieg hatten er und Rašín sich einen künftigen Staat ausgemalt, dessen Grenze, wie ein Historiker sagt, „fast bis Berlin“ reichte. Der andere war Außenminister Beneš. Er verlangte weniger, und nach mehr als drei Jahren in Paris wusste er, an welche Türen man klopfen musste.\n\nAm 5. Februar wurden sie zu den Großmächten hereingerufen. Beneš breitete seine Karte aus und sprach stundenlang. Ohne die Randgebiete, in denen die Deutschen wohnten, könne das Land nicht leben, sagte er: Dort stünden die Glashütten und die Textilfabriken. Und so viele Deutsche seien es gar nicht. Die Österreicher hatten in Böhmen 2,4 Millionen gezählt, die Tschechen kamen auf 1,5 Millionen.\n\nDie Deutschen selbst, fuhr er fort, wüssten genau, dass sie bleiben müssten, denn die großen Fabriken in Deutschland würden sie ruinieren. Da stellte der britische Premierminister Lloyd George eine einfache Frage. Im Protokoll steht es so:\n\n[[quote:0]]\n\n[[b]]Die nächste Frage galt den Zöllen.[[/b]]\n\nBeneš versprach, niemand werde die Deutschen unterdrücken. Auch Kramář wollte etwas sagen, doch der französische Ministerpräsident Clemenceau soll ihn unterbrochen haben: Es werde eine Kommission geben, der könne er ein paar Stunden lang erzählen, und jetzt trinke man besser eine Tasse Tee.\n\nEinem der amerikanischen Experten fiel etwas auf. In Böhmen verlangten die Tschechen die alte historische Grenze, ganz gleich, wer dahinter wohnte. In der Slowakei verlangten sie das Land, in dem Slowaken wohnten, ganz gleich, was die alte Grenze sagte.\n\nSie bekamen beides. Am 4. April einigten sich die Großmächte rasch, dass die alte böhmische Grenze die einfachste sei. Präsident Wilson soll gestaunt haben, als er von den drei Millionen Deutschen hörte: „Das hat mir Masaryk nie gesagt!“\n\nDie Rechnung für die Slowakei ging an Ungarn. Als es im Jahr darauf seinen Vertrag unterschrieb, hatte es rund zwei Drittel seines Gebiets verloren, an Nachbarn auf allen Seiten. Mehr als drei Millionen Ungarn lebten nun im Ausland, ohne umgezogen zu sein. Budapest antwortete mit einer Losung: „Nein, nein, niemals!“\n\nIm Süden hatten sich Serben, Kroaten und Slowenen zu einem Königreich zusammengeschlossen, das man einfach Jugoslawien nannte, „Land der Südslawen“. Genau das hatte [[link:a-wrong-turn-1914]]Princip gewollt, als er in Sarajevo schoss[[/link]]. Er erlebte es nicht mehr: Ein halbes Jahr vor Kriegsende starb er im Gefängnis von Theresienstadt, nördlich von Prag.\n\n[[link:where-did-poland-go-1772]]Polen hatte 123 Jahre auf der Landkarte gefehlt[[/link]], und nun war es wieder da, zusammengesetzt aus Stücken dreier Reiche. Man zahlte mit fünferlei Geld, und zwischen manchen großen Städten fuhr nicht einmal ein direkter Zug.\n\nPolen brauchte einen Hafen, und der nächstliegende war Danzig an der Weichselmündung. [[link:the-ambitious-new-king-1306]]Ein böhmischer König hatte es einst weggegeben[[/link]], um ein Heer zu bekommen. Jetzt waren dort mehr als neun von zehn Menschen Deutsche. Am 25. März schrieb Lloyd George den anderen eine Warnung:\n\n[[quote:1]]\n\nAlso suchte man etwas in der Mitte. Polen bekam einen Landstreifen bis zum Meer, der Ostpreußen vom übrigen Deutschland abschnitt. Danzig bekam keiner. Es wurde eine „Freie Stadt“ unter der Aufsicht des Völkerbunds, eines neuen Vereins der Staaten, der Kriege verhindern sollte. Mit der Zeit, beruhigte Lloyd George die anderen, würden sich die Danziger wie Sonnenblumen nach Warschau drehen.\n\nAm 28. Juni 1919, [[link:a-wrong-turn-1914]]auf den Tag genau fünf Jahre nach Sarajevo[[/link]], unterschrieb Deutschland im Spiegelsaal von Versailles. Es durfte ein Heer von hunderttausend Mann behalten und keine Luftwaffe. Es musste anerkennen, dass es mit seinen Verbündeten für die Schäden des Krieges verantwortlich war, und dafür zahlen. Wie viel? Fürs Erste zwanzig Milliarden Goldmark. Der Rest werde später ausgerechnet.\n\nEin junger Ökonom der britischen Delegation, John Maynard Keynes, war drei Wochen zuvor aus Protest zurückgetreten. Er fuhr nach Hause und schrieb ein Buch darüber:\n\n[[quote:2]]\n\nKeynes fand den Vertrag zu hart. Dem französischen Marschall Foch war er zu weich: Er wollte auf Dauer ein Heer am Rhein stehen lassen. Als er von der Unterzeichnung hörte, soll er gesagt haben:\n\n[[quote:3]]\n\nIm September war Österreich an der Reihe. Es durfte sich Deutschland nicht anschließen, [[link:the-vote-they-could-not-cast-1919]]obwohl es das in sein Gesetz geschrieben hatte[[/link]]. Die Grenze um Böhmen stand nun in einem Vertrag.\n\n[[b]]Die Tschechoslowakei gehörte zu den Siegern, und eine Rechnung bekam sie auch.[[/b]] Die Staaten, die aus dem Reich hervorgegangen waren, sollten zu den Kosten ihrer eigenen Befreiung beitragen. Der tschechoslowakische Anteil war auf 750 Millionen Goldfranken begrenzt.\n\nEin Meer bekam sie nicht, aber ein Stück Hafen. Deutschland musste ihr für neunundneunzig Jahre einen Platz in Hamburg verpachten, damit Schiffe aus Prag Moldau und Elbe hinunterfahren und ihre Ladung an die Überseedampfer übergeben konnten. Eines der Becken dort heißt Moldauhafen. Der Pachtvertrag läuft bis 2028.\n\nZwei Tage nachdem Österreich unterschrieben hatte, hielt eine kleine Partei in einem Münchner Bierlokal eine Versammlung ab. Im Publikum saß ein dreißigjähriger Gefreiter. Er war Österreicher und hatte in jungen Jahren Maler werden wollen, doch die Kunstakademie hatte ihn nicht genommen. Nun hatte ihn die Armee geschickt, damit er sich anhörte, was diese Leute redeten.\n\nMittendrin stand er auf und fing einen Streit an. Der Parteivorsitzende war von seinem Redetalent so beeindruckt, dass er ihn auf der Stelle einlud, beizutreten. Bald hielt er selbst Reden, [[b]]und zu den Dingen, gegen die er am heftigsten wetterte, gehörte der Frieden von Paris.[[/b]]"
+      "en": "In January 1919 Paris filled up with people who had come to ask for borders. [[link:the-war-is-over-1918]]The war was over[[/link]], four empires had fallen, and delegates from nearly thirty countries were sitting down to share out what was left. The losers had not been invited. They could come when the treaties were ready to be signed.\n\nPrague sent two men. One was the prime minister, Kramář. During the war he and Rašín had imagined a future state whose border, in one historian's words, ran “almost to Berlin”. The other was the foreign minister, Beneš. He asked for less, and after more than three years in Paris he knew which doors to knock on.\n\nOn 5 February they were called in to see the great powers. Beneš unfolded his map and talked for hours. The country could not live without the border lands where the Germans were, he said: that was where the glassworks and the textile mills stood. And there were not so many Germans anyway. The Austrians had counted 2.4 million in Bohemia, the Czechs made it 1.5 million.\n\nThe Germans themselves, he went on, knew very well that they had to stay, because the big factories in Germany would ruin them. Then the British prime minister, Lloyd George, asked a simple question. The minutes record it like this:\n\n[[quote:0]]\n\n[[b]]The next question was about customs duties.[[/b]]\n\nBeneš promised that nobody would oppress the Germans. Kramář wanted to speak as well, but the French prime minister, Clemenceau, is said to have cut him short: there would be a commission, he could talk to them for a couple of hours, and now they had better have a cup of tea.\n\nOne of the American experts noticed something. In Bohemia the Czechs asked for the old historic border, whoever lived behind it. In Slovakia they asked for the land where Slovaks lived, whatever the old border said.\n\nThey got both. On 4 April the great powers quickly agreed that the old border of Bohemia was the simplest. President Wilson is said to have been astonished when he heard about the three million Germans: “Why, Masaryk never told me that!”\n\nFor Slovakia the bill went to Hungary. When it signed its treaty the following year, it had lost about two thirds of its land, to its neighbours on every side. More than three million Hungarians now lived abroad without having moved house. The answer in Budapest was a slogan: “No, no, never!”\n\nIn the south, Serbs, Croats and Slovenes had joined in one kingdom, which people simply called Yugoslavia, “the land of the South Slavs”. This was what [[link:a-wrong-turn-1914]]Princip had wanted when he fired in Sarajevo[[/link]]. He had not lived to see it: he died in the prison at Terezín, north of Prague, half a year before the end of the war.\n\n[[link:where-did-poland-go-1772]]Poland had been missing from the map for 123 years[[/link]], and now it was back, put together from pieces of three empires. Five kinds of money were in use, and between some of the big cities there was not even a direct train.\n\nPoland needed a port, and the obvious one was Danzig, at the mouth of the Vistula. [[link:the-ambitious-new-king-1306]]A Czech king had once given it away[[/link]] to pay for an army. Now more than nine out of ten people there were Germans. On 25 March Lloyd George wrote a warning to the others:\n\n[[quote:1]]\n\nSo they looked for something in the middle. Poland got a strip of land down to the sea, which cut East Prussia off from the rest of Germany. Danzig went to neither. It became a “free city”, watched over by the League of Nations, a new club of states that was meant to prevent wars. In time, Lloyd George assured the others, its people would turn towards Warsaw like sunflowers.\n\nOn 28 June 1919, [[link:a-wrong-turn-1914]]five years to the day after Sarajevo[[/link]], Germany signed in the Hall of Mirrors at Versailles. It could keep an army of a hundred thousand men and no air force. It had to accept that it and its allies were responsible for the damage of the war, and to pay for it. How much? Twenty billion gold marks to begin with. The rest would be worked out later.\n\nA young economist in the British delegation, John Maynard Keynes, had resigned in protest three weeks earlier. He went home and wrote a book about it:\n\n[[quote:2]]\n\nKeynes found the treaty too harsh. The French marshal Foch found it too soft: he wanted to keep an army on the Rhine for good. When he heard that it had been signed, he is said to have remarked:\n\n[[quote:3]]\n\nIn September it was Austria's turn. It was not allowed to join Germany, [[link:the-vote-they-could-not-cast-1919]]although that was what it had written into its laws[[/link]]. The border around Bohemia was now in a treaty.\n\nCzechoslovakia sat with the victors, and it owed that to its men abroad. Most Czechs and Slovaks had gone through the war in the Emperor's uniform. But [[link:czechs-on-both-sides-1917]]the legions[[/link]] had fought on the side of the Allies, and before the war was over the Allies had recognised them. Hungary had parted from Austria too and wanted to start afresh. But it had been half master of the old empire, so it was counted among the losers.\n\n[[b]]But being a victor came with a bill.[[/b]] The states that had grown out of the Empire were to pay a contribution towards the cost of their own liberation. The Czechoslovak share was capped at 750 million gold francs.\n\nIt did not get a sea, but it got a piece of a harbour. Germany had to lease it a place in the port of Hamburg for ninety-nine years, so that boats from Prague could go down the Vltava and the Elbe and hand their cargo to the ocean ships. One of the basins there is called Moldauhafen, the Vltava Harbour. The lease runs until 2028.\n\nTwo days after Austria signed, a small party was holding a meeting in a Munich beer hall. In the audience sat a thirty-year-old lance corporal. He was an Austrian who had wanted to be a painter when he was young, but the academy of fine arts had not taken him. Now the army had sent him to hear what these people were saying.\n\nHalfway through he stood up and got into an argument. The party chairman was so struck by the way he talked that he invited him to join on the spot. Before long he was giving speeches of his own, [[b]]and one of the things he raged against most was the peace made in Paris.[[/b]]",
+      "cz": "V lednu 1919 se Paříž zaplnila lidmi, kteří si přijeli pro hranice. [[link:the-war-is-over-1918]]Válka skončila[[/link]], čtyři říše padly a zástupci skoro třiceti zemí zasedli, aby si rozdělili, co zbylo. Poražené nepozvali. Mohli přijet, až budou smlouvy připravené k podpisu.\n\nPraha poslala dva muže. Jedním byl předseda vlády Kramář. Za války si s Rašínem představovali budoucí stát, jehož hranice sahala podle slov jednoho historika „skoro k Berlínu“. Druhým byl ministr zahraničí Beneš. Ten žádal méně a po více než třech letech v Paříži věděl, na které dveře zaklepat.\n\n5. února je velmoci zavolaly dovnitř. Beneš rozložil mapu a mluvil několik hodin. Bez pohraničí, kde žijí Němci, země nepřežije, řekl: právě tam stojí sklárny a textilky. A Němců tam ostatně tolik není. Rakušané jich v Čechách napočítali 2,4 milionu, Čechům vyšlo 1,5 milionu.\n\nSami Němci prý dobře vědí, pokračoval, že musí zůstat, protože velké továrny v Německu by je zničily. Pak položil britský premiér Lloyd George jednoduchou otázku. V zápisu stojí:\n\n[[quote:0]]\n\n[[b]]Další otázka se týkala cel.[[/b]]\n\nBeneš slíbil, že Němce nikdo utlačovat nebude. Kramář chtěl také promluvit, ale francouzský premiér Clemenceau ho prý přerušil: bude na to komise, té může povídat pár hodin, a teď si raději dejme čaj.\n\nJeden z amerických expertů si něčeho všiml. V Čechách žádali Češi starou historickou hranici, ať za ní žije kdokoli. Na Slovensku žádali zemi, kde žijí Slováci, ať stará hranice říká cokoli.\n\nDostali obojí. 4. dubna se velmoci rychle shodly, že stará česká hranice je nejjednodušší. Prezident Wilson prý užasl, když se o třech milionech Němců dozvěděl: „To mi Masaryk nikdy neřekl!“\n\nÚčet za Slovensko dostalo Maďarsko. Když příští rok podepsalo svou smlouvu, bylo bez dvou třetin území, které připadly sousedům na všech stranách. Přes tři miliony Maďarů teď žily v cizině, aniž se přestěhovaly. Budapešť odpověděla heslem: „Ne, ne, nikdy!“\n\nNa jihu se Srbové, Chorvati a Slovinci spojili v jedno království, kterému lidé říkali prostě Jugoslávie, „země jižních Slovanů“. Právě to chtěl [[link:a-wrong-turn-1914]]Princip, když v Sarajevu střílel[[/link]]. Nedočkal se: zemřel ve vězení v Terezíně, na sever od Prahy, půl roku před koncem války.\n\n[[link:where-did-poland-go-1772]]Polsko chybělo na mapě 123 let[[/link]] a teď bylo zpátky, složené z kusů tří říší. Platilo se paterými penězi a mezi některými velkými městy nejezdil ani přímý vlak.\n\nPolsko potřebovalo přístav a nabízel se Gdaňsk v ústí Visly. [[link:the-ambitious-new-king-1306]]Jeden český král ho kdysi dal z ruky[[/link]], aby získal vojsko. Teď tam bylo víc než devět lidí z deseti německých. 25. března napsal Lloyd George ostatním varování:\n\n[[quote:1]]\n\nHledalo se tedy něco uprostřed. Polsko dostalo pruh země k moři, který odřízl Východní Prusko od zbytku Německa. Gdaňsk nedostal nikdo. Stal se „svobodným městem“ pod dohledem Společnosti národů, nového spolku států, který měl bránit válkám. Časem, ujišťoval Lloyd George ostatní, se jeho obyvatelé otočí k Varšavě jako slunečnice.\n\n28. června 1919, [[link:a-wrong-turn-1914]]na den přesně pět let po Sarajevu[[/link]], podepsalo Německo v Zrcadlovém sále ve Versailles. Smělo si nechat stotisícovou armádu a žádné letectvo. Muselo uznat, že za válečné škody odpovídá ono a jeho spojenci, a zaplatit je. Kolik? Pro začátek dvacet miliard zlatých marek. Zbytek se dopočítá později.\n\nMladý ekonom z britské delegace John Maynard Keynes tři týdny předtím na protest odstoupil. Odjel domů a napsal o tom knihu:\n\n[[quote:2]]\n\nKeynesovi připadala smlouva příliš tvrdá. Francouzskému maršálu Fochovi příliš měkká: chtěl nechat vojsko na Rýně natrvalo. Když se dozvěděl o podpisu, prý poznamenal:\n\n[[quote:3]]\n\nV září přišlo na řadu Rakousko. K Německu se připojit nesmělo, [[link:the-vote-they-could-not-cast-1919]]i když si to napsalo do zákona[[/link]]. Hranice kolem Čech teď stála ve smlouvě.\n\nČeskoslovensko sedělo mezi vítězi a vděčilo za to svým lidem v zahraničí. Většina Čechů a Slováků prošla válkou v císařské uniformě. [[link:czechs-on-both-sides-1917]]Legie[[/link]] však bojovaly na straně Dohody a ta je uznala ještě před koncem války. Maďarsko se s Rakouskem také rozešlo a chtělo začít znovu. Jenže ve staré říši bylo napůl pánem, a tak se počítalo k poraženým.\n\n[[b]]Jenže i vítěz dostal účet.[[/b]] Státy, které vyrostly z říše, měly přispět na náklady svého vlastního osvobození. Československý podíl měl strop 750 milionů zlatých franků.\n\nMoře nedostalo, ale dostalo kus přístavu. Německo mu muselo na devadesát devět let pronajmout místo v Hamburku, aby lodě z Prahy mohly plout po Vltavě a Labi a předat náklad zámořským parníkům. Jeden z tamních bazénů se jmenuje Moldauhafen, Vltavský přístav. Nájem platí do roku 2028.\n\nDva dny poté, co podepsalo Rakousko, se v jedné mnichovské pivnici scházela malá strana. V publiku seděl třicetiletý svobodník. Byl to Rakušan, který chtěl být v mládí malířem, ale na akademii výtvarných umění ho nevzali. Teď ho sem poslala armáda, aby si poslechl, co ti lidé říkají.\n\nUprostřed schůze vstal a pustil se do hádky. Na předsedu strany udělala jeho výřečnost takový dojem, že ho na místě pozval, ať vstoupí. Zanedlouho už sám řečnil [[b]]a k věcem, na které nadával nejvíc, patřil mír uzavřený v Paříži.[[/b]]",
+      "zh": "1919年1月，巴黎挤满了来要国界的人。[[link:the-war-is-over-1918]]仗打完了[[/link]]，四个帝国倒了，将近三十个国家的代表坐下来，商量剩下的东西怎么分。战败的国家没有受到邀请，等条约写好了，他们再来签字。\n\n布拉格派去了两个人。一个是总理克拉马日。战争期间，他和拉辛设想过未来的国家，用一位历史学家的话说，那条国界“几乎画到了柏林”。另一个是外交部长贝奈斯。他要得少一些，而且在巴黎待了三年多，知道该去敲谁的门。\n\n2月5日，大国的首脑们叫他们进去。贝奈斯摊开地图，讲了几个小时。他说，德意志人住的那圈边境，国家缺了就活不下去，玻璃厂和纺织厂都在那里。再说，德意志人也没有那么多：奥地利人数出来，波希米亚有二百四十万，捷克人算出来，只有一百五十万。\n\n他接着说，德意志人自己也清楚，他们只能留下，不然德国的大工厂会把他们挤垮。这时，英国首相劳合·乔治问了一个简单的问题。会议记录是这样写的：\n\n[[quote:0]]\n\n[[b]]下一个问题，问的是关税。[[/b]]\n\n贝奈斯保证，不会有人欺压德意志人。克拉马日也想讲几句，据说法国总理克列孟梭打断了他：会成立一个委员会，你可以跟他们讲上几个钟头，现在我们还是喝杯茶吧。\n\n美国的一位专家看出了一点门道。在波希米亚，捷克人要的是历史上的老国界，不管里面住的是谁。在斯洛伐克，他们要的是斯洛伐克人住的地方，不管老国界在哪里。\n\n两样他们都拿到了。4月4日，几个大国很快商定，波希米亚的老国界最省事。据说威尔逊总统听到那里有三百万德意志人，大吃一惊：“马萨里克可从来没跟我说过！”\n\n斯洛伐克这笔账，算在了匈牙利头上。第二年签条约的时候，它丢了大约三分之二的土地，四面的邻居都分到了一块。三百多万匈牙利人没有搬家，就住到了外国。布达佩斯的回答是一句口号：“不，不，决不！”\n\n南边，塞尔维亚人、克罗地亚人和斯洛文尼亚人合成了一个王国，大家干脆叫它南斯拉夫，“南方斯拉夫人的国家”。[[link:a-wrong-turn-1914]]在萨拉热窝开枪的普林西普[[/link]]，要的就是这个。他没能看到，战争结束前半年，他死在布拉格北边的特雷津监狱里。\n\n[[link:where-did-poland-go-1772]]波兰从地图上消失了一百二十三年[[/link]]，现在又回来了，是用三个帝国的碎片拼起来的。市面上有五种钱，有些大城市之间，连直达的火车都没有。\n\n波兰需要一个港口，最合适的是维斯瓦河口的但泽。[[link:the-ambitious-new-king-1306]]从前有一位捷克国王，为了换军队，把它送了出去[[/link]]。如今，那里九成以上的居民是德意志人。3月25日，劳合·乔治给其他几位写了一份警告：\n\n[[quote:1]]\n\n于是他们取了个中间的办法。波兰得到一条通到海边的地带，东普鲁士从此跟德国其他地方断开了。但泽谁也不给，成了一座“自由市”，由国际联盟照看，那是各国新成立的一个组织，本意是防止打仗。劳合·乔治叫大家放心：时间一长，那里的人会像向日葵一样转向华沙。\n\n1919年6月28日，[[link:a-wrong-turn-1914]]萨拉热窝枪响整整五年之后[[/link]]，德国在凡尔赛宫的镜厅里签了字。它只能留十万人的军队，不许有空军。它还得承认，战争造成的损失由它和它的盟友负责，并且要赔钱。赔多少？先付两百亿金马克，剩下的，以后再算。\n\n英国代表团里有个年轻的经济学家，叫凯恩斯，三个星期前就辞职抗议了。他回到家，写了一本书：\n\n[[quote:2]]\n\n凯恩斯嫌这份和约太狠，法国元帅福煦却嫌它太松，他想把军队一直留在莱茵河边。据说，听到签字的消息时，他说了这么一句：\n\n[[quote:3]]\n\n9月，轮到了奥地利。它不许并入德国，[[link:the-vote-they-could-not-cast-1919]]尽管它自己的法律里是这么写的[[/link]]。波希米亚四周的国界，这下写进了条约。\n\n捷克斯洛伐克能坐在战胜国这一边，靠的是在国外的那些人。大多数捷克人和斯洛伐克人，是穿着皇帝的军装打这场仗的。可是[[link:czechs-on-both-sides-1917]]军团[[/link]]站在协约国一边作战，仗还没打完，协约国就承认了他们。匈牙利也跟奥地利分了家，也想从头来过。但它在旧帝国里是半个主人，所以算战败国。\n\n[[b]]可是，战胜国也收到了一张账单。[[/b]]从帝国里分出来的国家，要为自己的解放分摊一笔费用。捷克斯洛伐克的那一份，最多七亿五千万金法郎。\n\n大海它没有分到，倒是分到了一小块港口。德国得在汉堡港租给它一块地方，为期九十九年，好让布拉格的船沿着伏尔塔瓦河和易北河一路开下去，把货交给远洋的轮船。那里有一处港池就叫“伏尔塔瓦港”。租约到2028年才到期。\n\n奥地利签字两天以后，慕尼黑的一家啤酒馆里，一个小党正在开会。台下坐着一个三十岁的上等兵。他是奥地利人，年轻时想当画家，美术学院没有要他。现在，军队派他来听听这些人在讲什么。\n\n听到一半，他站起来跟人吵了一架。党主席觉得他口才了得，当场请他入党。没过多久，他就开始自己登台演讲，[[b]]骂得最凶的题目之一，就是巴黎的这份和约。[[/b]]",
+      "de": "Im Januar 1919 füllte sich Paris mit Leuten, die sich Grenzen abholen wollten. [[link:the-war-is-over-1918]]Der Krieg war vorbei[[/link]], vier Reiche waren gefallen, und Vertreter von fast dreißig Ländern setzten sich zusammen, um zu verteilen, was übrig war. Die Verlierer waren nicht eingeladen. Sie durften kommen, wenn die Verträge zur Unterschrift bereitlagen.\n\nPrag schickte zwei Männer. Der eine war Ministerpräsident Kramář. Im Krieg hatten er und Rašín sich einen künftigen Staat ausgemalt, dessen Grenze, wie ein Historiker sagt, „fast bis Berlin“ reichte. Der andere war Außenminister Beneš. Er verlangte weniger, und nach mehr als drei Jahren in Paris wusste er, an welche Türen man klopfen musste.\n\nAm 5. Februar wurden sie zu den Großmächten hereingerufen. Beneš breitete seine Karte aus und sprach stundenlang. Ohne die Randgebiete, in denen die Deutschen wohnten, könne das Land nicht leben, sagte er: Dort stünden die Glashütten und die Textilfabriken. Und so viele Deutsche seien es gar nicht. Die Österreicher hatten in Böhmen 2,4 Millionen gezählt, die Tschechen kamen auf 1,5 Millionen.\n\nDie Deutschen selbst, fuhr er fort, wüssten genau, dass sie bleiben müssten, denn die großen Fabriken in Deutschland würden sie ruinieren. Da stellte der britische Premierminister Lloyd George eine einfache Frage. Im Protokoll steht es so:\n\n[[quote:0]]\n\n[[b]]Die nächste Frage galt den Zöllen.[[/b]]\n\nBeneš versprach, niemand werde die Deutschen unterdrücken. Auch Kramář wollte etwas sagen, doch der französische Ministerpräsident Clemenceau soll ihn unterbrochen haben: Es werde eine Kommission geben, der könne er ein paar Stunden lang erzählen, und jetzt trinke man besser eine Tasse Tee.\n\nEinem der amerikanischen Experten fiel etwas auf. In Böhmen verlangten die Tschechen die alte historische Grenze, ganz gleich, wer dahinter wohnte. In der Slowakei verlangten sie das Land, in dem Slowaken wohnten, ganz gleich, was die alte Grenze sagte.\n\nSie bekamen beides. Am 4. April einigten sich die Großmächte rasch, dass die alte böhmische Grenze die einfachste sei. Präsident Wilson soll gestaunt haben, als er von den drei Millionen Deutschen hörte: „Das hat mir Masaryk nie gesagt!“\n\nDie Rechnung für die Slowakei ging an Ungarn. Als es im Jahr darauf seinen Vertrag unterschrieb, hatte es rund zwei Drittel seines Gebiets verloren, an Nachbarn auf allen Seiten. Mehr als drei Millionen Ungarn lebten nun im Ausland, ohne umgezogen zu sein. Budapest antwortete mit einer Losung: „Nein, nein, niemals!“\n\nIm Süden hatten sich Serben, Kroaten und Slowenen zu einem Königreich zusammengeschlossen, das man einfach Jugoslawien nannte, „Land der Südslawen“. Genau das hatte [[link:a-wrong-turn-1914]]Princip gewollt, als er in Sarajevo schoss[[/link]]. Er erlebte es nicht mehr: Ein halbes Jahr vor Kriegsende starb er im Gefängnis von Theresienstadt, nördlich von Prag.\n\n[[link:where-did-poland-go-1772]]Polen hatte 123 Jahre auf der Landkarte gefehlt[[/link]], und nun war es wieder da, zusammengesetzt aus Stücken dreier Reiche. Man zahlte mit fünferlei Geld, und zwischen manchen großen Städten fuhr nicht einmal ein direkter Zug.\n\nPolen brauchte einen Hafen, und der nächstliegende war Danzig an der Weichselmündung. [[link:the-ambitious-new-king-1306]]Ein böhmischer König hatte es einst weggegeben[[/link]], um ein Heer zu bekommen. Jetzt waren dort mehr als neun von zehn Menschen Deutsche. Am 25. März schrieb Lloyd George den anderen eine Warnung:\n\n[[quote:1]]\n\nAlso suchte man etwas in der Mitte. Polen bekam einen Landstreifen bis zum Meer, der Ostpreußen vom übrigen Deutschland abschnitt. Danzig bekam keiner. Es wurde eine „Freie Stadt“ unter der Aufsicht des Völkerbunds, eines neuen Vereins der Staaten, der Kriege verhindern sollte. Mit der Zeit, beruhigte Lloyd George die anderen, würden sich die Danziger wie Sonnenblumen nach Warschau drehen.\n\nAm 28. Juni 1919, [[link:a-wrong-turn-1914]]auf den Tag genau fünf Jahre nach Sarajevo[[/link]], unterschrieb Deutschland im Spiegelsaal von Versailles. Es durfte ein Heer von hunderttausend Mann behalten und keine Luftwaffe. Es musste anerkennen, dass es mit seinen Verbündeten für die Schäden des Krieges verantwortlich war, und dafür zahlen. Wie viel? Fürs Erste zwanzig Milliarden Goldmark. Der Rest werde später ausgerechnet.\n\nEin junger Ökonom der britischen Delegation, John Maynard Keynes, war drei Wochen zuvor aus Protest zurückgetreten. Er fuhr nach Hause und schrieb ein Buch darüber:\n\n[[quote:2]]\n\nKeynes fand den Vertrag zu hart. Dem französischen Marschall Foch war er zu weich: Er wollte auf Dauer ein Heer am Rhein stehen lassen. Als er von der Unterzeichnung hörte, soll er gesagt haben:\n\n[[quote:3]]\n\nIm September war Österreich an der Reihe. Es durfte sich Deutschland nicht anschließen, [[link:the-vote-they-could-not-cast-1919]]obwohl es das in sein Gesetz geschrieben hatte[[/link]]. Die Grenze um Böhmen stand nun in einem Vertrag.\n\nDie Tschechoslowakei saß bei den Siegern, und das verdankte sie ihren Leuten im Ausland. Die meisten Tschechen und Slowaken hatten den Krieg in der Uniform des Kaisers mitgemacht. Aber [[link:czechs-on-both-sides-1917]]die Legionen[[/link]] hatten auf der Seite der Entente gekämpft, und noch vor Kriegsende hatte die Entente sie anerkannt. Auch Ungarn hatte sich von Österreich getrennt und wollte neu anfangen. Doch im alten Reich war es zur Hälfte Herr im Haus gewesen, also zählte es zu den Besiegten.\n\n[[b]]Aber auch der Sieger bekam eine Rechnung.[[/b]] Die Staaten, die aus dem Reich hervorgegangen waren, sollten zu den Kosten ihrer eigenen Befreiung beitragen. Der tschechoslowakische Anteil war auf 750 Millionen Goldfranken begrenzt.\n\nEin Meer bekam sie nicht, aber ein Stück Hafen. Deutschland musste ihr für neunundneunzig Jahre einen Platz in Hamburg verpachten, damit Schiffe aus Prag Moldau und Elbe hinunterfahren und ihre Ladung an die Überseedampfer übergeben konnten. Eines der Becken dort heißt Moldauhafen. Der Pachtvertrag läuft bis 2028.\n\nZwei Tage nachdem Österreich unterschrieben hatte, hielt eine kleine Partei in einem Münchner Bierlokal eine Versammlung ab. Im Publikum saß ein dreißigjähriger Gefreiter. Er war Österreicher und hatte in jungen Jahren Maler werden wollen, doch die Kunstakademie hatte ihn nicht genommen. Nun hatte ihn die Armee geschickt, damit er sich anhörte, was diese Leute redeten.\n\nMittendrin stand er auf und fing einen Streit an. Der Parteivorsitzende war von seinem Redetalent so beeindruckt, dass er ihn auf der Stelle einlud, beizutreten. Bald hielt er selbst Reden, [[b]]und zu den Dingen, gegen die er am heftigsten wetterte, gehörte der Frieden von Paris.[[/b]]"
     },
     "quotes": [
       {
@@ -59245,6 +59245,2623 @@ export const historyEvents = [
         }
       ]
     }
+  },
+  {
+    "slug": "the-airman-comes-home-1919",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1919.34,
+    "year": {
+      "en": "4 May 1919",
+      "cz": "4. května 1919",
+      "zh": "1919年5月4日",
+      "de": "4. Mai 1919"
+    },
+    "title": {
+      "en": "The Airman Comes Home",
+      "cz": "Letec se vrací domů",
+      "zh": "飞行员回家",
+      "de": "Der Flieger kommt nach Hause"
+    },
+    "hookLine": {
+      "en": "The minister of war had never seen the country he had helped to found.",
+      "cz": "Ministr války ještě nikdy neviděl stát, který pomáhal založit.",
+      "zh": "战争部长还从来没有见过自己参与创建的国家。",
+      "de": "Der Kriegsminister hatte den Staat, den er mitgegründet hatte, noch nie gesehen."
+    },
+    "summary": {
+      "en": "Three men had built this state from abroad: [[link:professor-teacher-airman-1916]]a professor, a teacher and an airman[[/link]]. The professor was already living at the Castle. The teacher was in Paris, [[link:drawing-maps-in-paris-1919]]unfolding his map[[/link]]. The airman had not come back yet. Milan Rastislav Štefánik was the republic's minister of war, and he had never once set foot in it.\n\nHe was a Slovak, and his homeland had yet to be won. On 30 October 1918 Slovak delegates had declared that they were joining the Czechs. But the officials and the gendarmes there still belonged to Hungary. Three days later everything had changed in Hungary too. It had parted from Austria, but it still counted as defeated. The new government was tired of the war, and it hoped that if it laid down its arms first, the victors would go easy on it. The new minister of war told his own officers:\n\n[[quote:0]]\n\nThe soldiers went home, and the neighbours came in. That same day the first Czech soldiers crossed into Slovakia, a hundred and twenty of them. Soon Serbs and Romanians were marching in from two other sides. [[b]]The minister lasted nine days.[[/b]] Hungary scraped together the troops it had left and sent them back. In mid-November the Czechoslovak news agency reported how more soldiers were leaving Prague. It called the Hungarians Avars, after horsemen of the steppe who had vanished a thousand years before:\n\n[[quote:1]]\n\nIn December the Allies ordered Hungary out of Slovakia. On New Year's Day 1919 Czechoslovak troops marched into the largest city, on the Danube. The Germans called it Pressburg, the Hungarians Pozsony, the Slovaks Prešporok. Most of the people living there were Germans and Hungarians. Slovaks in America suggested a fourth name: Wilson City. [[link:the-professor-comes-home-1918]]Prague already had a Wilson Station[[/link]]. In March it was given a name that hardly anyone had used before: Bratislava.\n\nCzech teachers and clerks came by the trainload, because Hungary had left the Slovaks hardly any of their own. Some Slovaks were grateful. Others were still waiting for [[link:two-nations-one-state-1918]]the parliament they had been promised in Pittsburgh[[/link]].\n\nIn March the communists took power in Budapest, and at the end of April there was fighting again along the border. That was where Štefánik was heading. Masaryk had invited him to Prague. He was ill and exhausted, but he did not want to go by train. The Italian army lent him a three-engined bomber and three airmen.\n\nOn Sunday, 4 May 1919, at eleven in the morning, the telephone rang in Bratislava: he was on his way. The minister in charge of Slovakia was out of town, planting a lime tree. Those who were left ran to the cars. The news agency wrote:\n\n[[quote:2]]\n\nThe wind was strong. The aeroplane circled for a long time, as if it were looking for a place to land. A few kilometres from the airfield it plunged straight into a field. All four men died. Štefánik was thirty-eight. [[b]]He had come home.[[/b]]\n\nTwo days before the funeral the National Assembly in Prague rose to its feet. Its chairman said:\n\n[[quote:3]]\n\nHe was buried in Slovakia, near the village where he was born. On 10 May, the day of the funeral in Bratislava, Prague held a procession of its own, without a coffin. Legionaries, gymnasts of the Sokol and professors walked along Na Příkopě, through the Powder Tower and on to the Old Town Square.\n\nIn June the Hungarian army took back a large part of Slovakia. Then the great powers in Paris put their foot down, and in July it withdrew. Hundreds of Czechoslovak soldiers had been killed, most of them from the Czech lands. Slovakia stayed.\n\nLong before he was a general, Štefánik had studied astronomy in Prague. In 1928 an observatory opened on Petřín Hill, and it was given his name. It was not meant for scholars. Anyone can go in, on a clear evening, and look at the stars.",
+      "cz": "Tenhle stát vybudovali ze zahraničí tři muži: [[link:professor-teacher-airman-1916]]profesor, učitel a letec[[/link]]. Profesor už bydlel na Hradě. Učitel [[link:drawing-maps-in-paris-1919]]rozkládal v Paříži mapu[[/link]]. Letec se ještě nevrátil. Milan Rastislav Štefánik byl ministrem války této republiky a ještě nikdy na její půdu nevkročil.\n\nByl Slovák a jeho domov se teprve musel získat. 30. října 1918 slovenští zástupci prohlásili, že se připojují k Čechům. Úředníci a četníci tam ale pořád patřili Uhrám. O tři dny později bylo všechno jinak i v Uhrách. Rozešly se s Rakouskem, ale pořád platily za poražené. Nová vláda měla války dost a doufala, že když složí zbraně jako první, budou k ní vítězové shovívaví. Nový ministr války řekl vlastním důstojníkům:\n\n[[quote:0]]\n\nVojáci šli domů a přišli sousedé. Téhož dne přešli na Slovensko první čeští vojáci, bylo jich sto dvacet. Brzy ze dvou dalších stran vtáhli Srbové a Rumuni. [[b]]Ministr vydržel ve funkci devět dní.[[/b]] Maďaři dali dohromady, co jim z vojska zbylo, a poslali ho zpátky. V polovině listopadu psala Československá tisková kancelář, jak z Prahy odjíždějí další vojáci. Maďary nazvala Avary, podle stepních jezdců, kteří zmizeli před tisíci lety:\n\n[[quote:1]]\n\nV prosinci nařídila Dohoda Maďarům, aby Slovensko vyklidili. Na Nový rok 1919 vstoupila československá vojska do největšího města na Dunaji. Němci mu říkali Pressburg, Maďaři Pozsony, Slováci Prešporok. Většinou tam žili Němci a Maďaři. Američtí Slováci navrhli čtvrté jméno: Wilsonovo Město. [[link:the-professor-comes-home-1918]]Praha už měla Wilsonovo nádraží[[/link]]. V březnu dostalo jméno, které předtím skoro nikdo nepoužíval: Bratislava.\n\nVlaky přivážely české učitele a úředníky, protože vlastních nechaly Uhry Slovákům sotva pár. Někteří Slováci byli vděční. Jiní pořád čekali na [[link:two-nations-one-state-1918]]sněm, který jim slíbili v Pittsburghu[[/link]].\n\nV březnu se v Budapešti chopili moci komunisté a koncem dubna se na hranici znovu bojovalo. Právě tam měl Štefánik namířeno. Masaryk ho pozval do Prahy. Byl nemocný a vyčerpaný, ale vlakem jet nechtěl. Italská armáda mu půjčila třímotorový bombardér a tři letce.\n\nV neděli 4. května 1919 v jedenáct dopoledne zazvonil v Bratislavě telefon: je na cestě. Ministr pro Slovensko byl za městem, sázel lípu. Kdo zbyl, běžel k automobilům. Tisková kancelář napsala:\n\n[[quote:2]]\n\nFoukal silný vítr. Letadlo dlouho kroužilo, jako by hledalo místo k přistání. Pár kilometrů od letiště se zřítilo kolmo do pole. Zahynuli všichni čtyři. Štefánikovi bylo třicet osm let. [[b]]Vrátil se domů.[[/b]]\n\nDva dny před pohřbem povstalo v Praze Národní shromáždění. Předseda řekl:\n\n[[quote:3]]\n\nPohřbili ho na Slovensku, nedaleko rodné vesnice. 10. května, v den pohřbu v Bratislavě, šel průvod i Prahou, bez rakve. Legionáři, sokolové a profesoři prošli ulicí Na Příkopě, Prašnou branou a dál na Staroměstské náměstí.\n\nV červnu dobylo maďarské vojsko velkou část Slovenska zpátky. Pak zasáhly velmoci v Paříži a v červenci se stáhlo. Padly stovky československých vojáků, většinou z českých zemí. Slovensko zůstalo.\n\nDávno předtím, než se stal generálem, studoval Štefánik v Praze astronomii. Roku 1928 se na Petříně otevřela hvězdárna a dostala jeho jméno. Nebyla určená učencům. Za jasného večera může dovnitř kdokoli a podívat se na hvězdy.",
+      "zh": "这个国家，是三个人在国外张罗起来的：[[link:professor-teacher-airman-1916]]教授、教师和飞行员[[/link]]。教授已经住进了城堡，教师正在巴黎[[link:drawing-maps-in-paris-1919]]摊开地图[[/link]]，只有飞行员还没有回来。什特凡尼克是共和国的战争部长，可是这个共和国，他一步都还没有踏上过。\n\n他是斯洛伐克人，而他的家乡，还没有真正到手。1918年10月30日，斯洛伐克代表宣布跟捷克人合在一起。可是那里的官员和宪兵，还都是匈牙利的。三天以后，匈牙利也变了天。它跟奥地利分了家，可还是算战败国。上台的新政府厌倦了战争，指望主动放下武器，能让战胜国手下留情。新任战争部长对自己的军官们说：\n\n[[quote:0]]\n\n士兵们回家了，邻居们却来了。同一天，第一批捷克士兵进了斯洛伐克，一共一百二十个人。不久，塞尔维亚人和罗马尼亚人也从另外两边开了进来。[[b]]这位部长只当了九天。[[/b]]匈牙利把剩下的部队凑起来，又派了回去。11月中旬，捷克斯洛伐克通讯社报道，又有士兵从布拉格出发。报道把匈牙利人叫作“阿瓦尔人”，那是一千年前就消失了的草原骑兵：\n\n[[quote:1]]\n\n12月，协约国命令匈牙利撤出斯洛伐克。1919年元旦，捷克斯洛伐克军队开进了多瑙河边最大的城市。德意志人叫它普雷斯堡，匈牙利人叫它波若尼，斯洛伐克人叫它普雷什波罗克，城里住的多半是德意志人和匈牙利人。美国的斯洛伐克侨民提议了第四个名字：威尔逊城。[[link:the-professor-comes-home-1918]]布拉格已经有一座威尔逊站了[[/link]]。到了3月，它得到了一个以前几乎没人用过的名字：布拉迪斯拉发。\n\n捷克教师和职员坐着火车一批批过来，因为匈牙利几乎没有给斯洛伐克人留下自己的教师和官员。有些斯洛伐克人很感激，也有些人还在等[[link:two-nations-one-state-1918]]匹兹堡答应过的那个议会[[/link]]。\n\n3月，共产党人在布达佩斯掌了权。4月底，边境上又打了起来。什特凡尼克要去的，就是那里。马萨里克请他回布拉格。他病着，已经筋疲力尽，却不肯坐火车。意大利军队借给他一架三个发动机的轰炸机，还有三名机组人员。\n\n1919年5月4日，星期天，上午十一点，布拉迪斯拉发的电话响了：他在路上了。主管斯洛伐克的部长不在城里，正在外地种一棵椴树。留在城里的人赶紧跑去坐汽车。通讯社写道：\n\n[[quote:2]]\n\n风很大。飞机盘旋了很久，像是在找地方降落。在离机场几公里的地方，它直直地栽进了田里。四个人全部遇难。什特凡尼克三十八岁。[[b]]他到家了。[[/b]]\n\n葬礼前两天，布拉格的国民议会全体起立。议长说：\n\n[[quote:3]]\n\n他葬在斯洛伐克，离他出生的村子不远。5月10日，布拉迪斯拉发举行葬礼的那一天，布拉格也有一支送别的队伍，只是没有棺木。军团士兵、索科尔的体操队员和教授们走过护城河街，穿过火药塔，一直走到老城广场。\n\n6月，匈牙利军队又夺回了斯洛伐克的一大片土地。后来巴黎的大国出面施压，7月，匈牙利人撤走了。捷克斯洛伐克有好几百名士兵阵亡，大多来自捷克各地。斯洛伐克留了下来。\n\n早在当上将军以前，什特凡尼克在布拉格学的是天文。1928年，佩特任山上启用了一座天文台，用的就是他的名字。它不是专门给学者建的。天气晴朗的晚上，谁都可以走进去，看一看星星。",
+      "de": "Drei Männer hatten diesen Staat vom Ausland aus aufgebaut: [[link:professor-teacher-airman-1916]]ein Professor, ein Lehrer und ein Flieger[[/link]]. Der Professor wohnte schon auf der Burg. Der Lehrer [[link:drawing-maps-in-paris-1919]]breitete in Paris seine Karte aus[[/link]]. Der Flieger war noch nicht zurück. Milan Rastislav Štefánik war Kriegsminister dieser Republik und hatte sie noch kein einziges Mal betreten.\n\nEr war Slowake, und seine Heimat musste erst noch gewonnen werden. Am 30. Oktober 1918 hatten slowakische Vertreter erklärt, sich den Tschechen anzuschließen. Doch die Beamten und Gendarmen dort gehörten noch immer zu Ungarn. Drei Tage später war auch in Ungarn alles anders. Es hatte sich von Österreich getrennt, galt aber weiter als besiegt. Die neue Regierung war des Krieges müde und hoffte, die Sieger würden Nachsicht üben, wenn sie als Erste die Waffen niederlegte. Der neue Kriegsminister sagte zu seinen eigenen Offizieren:\n\n[[quote:0]]\n\nDie Soldaten gingen nach Hause, und die Nachbarn kamen. Am selben Tag überschritten die ersten tschechischen Soldaten die Grenze zur Slowakei, hundertzwanzig Mann. Bald rückten von zwei anderen Seiten Serben und Rumänen ein. [[b]]Der Minister hielt sich neun Tage im Amt.[[/b]] Ungarn kratzte zusammen, was ihm an Truppen geblieben war, und schickte sie zurück. Mitte November berichtete die Tschechoslowakische Presseagentur, wie weitere Soldaten Prag verließen. Sie nannte die Ungarn Awaren, nach Steppenreitern, die vor tausend Jahren verschwunden waren:\n\n[[quote:1]]\n\nIm Dezember befahl die Entente Ungarn, die Slowakei zu räumen. Am Neujahrstag 1919 marschierten tschechoslowakische Truppen in die größte Stadt ein, an der Donau. Die Deutschen nannten sie Pressburg, die Ungarn Pozsony, die Slowaken Prešporok. Die meisten Einwohner waren Deutsche und Ungarn. Slowaken in Amerika schlugen einen vierten Namen vor: Wilsonstadt. [[link:the-professor-comes-home-1918]]Prag hatte schon einen Wilson-Bahnhof[[/link]]. Im März bekam sie einen Namen, den zuvor kaum jemand benutzt hatte: Bratislava.\n\nZugweise kamen tschechische Lehrer und Beamte, denn eigene hatte Ungarn den Slowaken kaum gelassen. Manche Slowaken waren dankbar. Andere warteten noch immer auf [[link:two-nations-one-state-1918]]das Parlament, das man ihnen in Pittsburgh versprochen hatte[[/link]].\n\nIm März übernahmen in Budapest die Kommunisten die Macht, und Ende April wurde an der Grenze wieder gekämpft. Genau dorthin war Štefánik unterwegs. Masaryk hatte ihn nach Prag eingeladen. Er war krank und erschöpft, wollte aber nicht mit dem Zug fahren. Die italienische Armee lieh ihm einen dreimotorigen Bomber und drei Flieger.\n\nAm Sonntag, dem 4. Mai 1919, um elf Uhr vormittags klingelte in Bratislava das Telefon: Er sei unterwegs. Der Minister für die Slowakei war nicht in der Stadt, er pflanzte gerade eine Linde. Wer noch da war, lief zu den Automobilen. Die Presseagentur schrieb:\n\n[[quote:2]]\n\nDer Wind war stark. Das Flugzeug kreiste lange, als suche es einen Platz zum Landen. Wenige Kilometer vom Flugplatz entfernt stürzte es senkrecht in ein Feld. Alle vier Männer starben. Štefánik war achtunddreißig. [[b]]Er war zu Hause.[[/b]]\n\nZwei Tage vor dem Begräbnis erhob sich in Prag die Nationalversammlung. Ihr Vorsitzender sagte:\n\n[[quote:3]]\n\nBegraben wurde er in der Slowakei, unweit des Dorfes, in dem er geboren war. Am 10. Mai, dem Tag des Begräbnisses in Bratislava, zog auch durch Prag ein Trauerzug, ohne Sarg. Legionäre, Turner des Sokol und Professoren gingen über den Graben, durch den Pulverturm und weiter zum Altstädter Ring.\n\nIm Juni eroberte das ungarische Heer einen großen Teil der Slowakei zurück. Dann sprachen die Großmächte in Paris ein Machtwort, und im Juli zog es ab. Hunderte tschechoslowakische Soldaten waren gefallen, die meisten aus den böhmischen Ländern. Die Slowakei blieb.\n\nLange bevor er General wurde, hatte Štefánik in Prag Astronomie studiert. 1928 wurde auf dem Laurenziberg eine Sternwarte eröffnet, und sie bekam seinen Namen. Für Gelehrte war sie nicht gedacht. An einem klaren Abend kann jeder hineingehen und sich die Sterne ansehen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“No need for armies any more! I do not want to see any more soldiers!”",
+          "cz": "„Armády už nejsou potřeba! Už nechci vidět žádné vojáky!“",
+          "zh": "“再也不需要军队了！我不想再看见任何士兵！”",
+          "de": "„Es braucht keine Armeen mehr! Ich will keine Soldaten mehr sehen!“"
+        },
+        "attribution": {
+          "en": "Béla Linder, Budapest, 2 November 1918",
+          "cz": "Béla Linder, Budapešť, 2. listopadu 1918",
+          "zh": "林德尔·贝拉，布达佩斯，1918年11月2日",
+          "de": "Béla Linder, Budapest, 2. November 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“In a dignified mood the troops sent to Slovakia are leaving Prague […] They are going to protect Slovak souls from the talons of the Avar devils.”",
+          "cz": "„V důstojné náladě opouštějí vojska vyslaná na Slovensko Prahu […] Oni odjíždějí, aby chránili slovenské duše proti spárům avarských ďáblů.“",
+          "zh": "“派往斯洛伐克的部队，怀着庄严的心情离开布拉格……他们此去，是要保护斯洛伐克人的灵魂，不让它们落入阿瓦尔魔鬼的利爪。”",
+          "de": "„In würdiger Stimmung verlassen die in die Slowakei entsandten Truppen Prag […] Sie ziehen aus, um die slowakischen Seelen vor den Klauen der awarischen Teufel zu schützen.“"
+        },
+        "attribution": {
+          "en": "Czechoslovak News Agency, 14 November 1918",
+          "cz": "Československá tisková kancelář, 14. listopadu 1918",
+          "zh": "捷克斯洛伐克通讯社，1918年11月14日",
+          "de": "Tschechoslowakische Presseagentur, 14. November 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“The motor car had not yet left the city when a large biplane appeared above it and headed for the airfield.”",
+          "cz": "„Automobil ještě neopustil město, když se nad městem objevil velký dvouplošník a zamířil k letišti.“",
+          "zh": "“汽车还没有开出城，城市上空就出现了一架大型双翼飞机，朝机场飞去。”",
+          "de": "„Das Automobil hatte die Stadt noch nicht verlassen, als über ihr ein großer Doppeldecker erschien und auf den Flugplatz zuhielt.“"
+        },
+        "attribution": {
+          "en": "Czechoslovak News Agency, 4 May 1919",
+          "cz": "Československá tisková kancelář, 4. května 1919",
+          "zh": "捷克斯洛伐克通讯社，1919年5月4日",
+          "de": "Tschechoslowakische Presseagentur, 4. Mai 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“He hurries, he flies to meet his native soil, he arrives safely, he sees it, and at that very moment death leaps into his path.”",
+          "cz": "„Spěchá, letí vstříc rodné matce zemi, doletí šťastně, spatří ji a právě v tom okamžiku vskočí mu do cesty smrt.“",
+          "zh": "“他急着赶路，朝着故乡的土地飞来，平安地飞到了，看见了它，就在这一刻，死神跳到了他的面前。”",
+          "de": "„Er eilt, er fliegt der heimatlichen Mutter Erde entgegen, er kommt glücklich an, er erblickt sie, und genau in diesem Augenblick springt ihm der Tod in den Weg.“"
+        },
+        "attribution": {
+          "en": "The chairman of the National Assembly, Prague, 8 May 1919, from the minutes",
+          "cz": "Předseda Národního shromáždění, Praha, 8. května 1919, ze stenozáznamu",
+          "zh": "国民议会议长，布拉格，1919年5月8日，据会议速记",
+          "de": "Der Vorsitzende der Nationalversammlung, Prag, 8. Mai 1919, aus dem Stenogramm"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "socha-milana-rastislava-stefanika",
+        "relation": {
+          "en": "Štefánik in bronze, in front of the observatory that bears his name.",
+          "cz": "Štefánik v bronzu před hvězdárnou, která nese jeho jméno.",
+          "zh": "什特凡尼克的铜像，立在以他命名的天文台门前。",
+          "de": "Štefánik in Bronze, vor der Sternwarte, die seinen Namen trägt."
+        }
+      },
+      {
+        "slug": "powder-tower",
+        "relation": {
+          "en": "The mourning procession passed through it on 10 May 1919.",
+          "cz": "10. května 1919 tudy prošel smuteční průvod.",
+          "zh": "1919年5月10日，送别的队伍从这里穿过。",
+          "de": "Am 10. Mai 1919 zog der Trauerzug hier hindurch."
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "Here the procession came to say goodbye.",
+          "cz": "Sem se s ním průvod přišel rozloučit.",
+          "zh": "队伍走到这里，向他告别。",
+          "de": "Hierher kam der Trauerzug, um Abschied zu nehmen."
+        }
+      },
+      {
+        "slug": "stefanikuv-most",
+        "relation": {
+          "en": "In 1919, the year he died, the bridge that stood here was given his name.",
+          "cz": "V roce 1919, kdy zahynul, dostal jeho jméno most, který tu tehdy stál.",
+          "zh": "1919年，他遇难的那一年，当时立在这里的桥改用了他的名字。",
+          "de": "1919, im Jahr seines Todes, bekam die Brücke, die damals hier stand, seinen Namen."
+        }
+      },
+      {
+        "slug": "stefanikova-hvezdarna",
+        "relation": {
+          "en": "Opened in 1928 and named after him. Anyone can come and look at the stars.",
+          "cz": "Otevřená roku 1928 a pojmenovaná po něm. Na hvězdy se může přijít podívat každý.",
+          "zh": "1928年启用，以他命名，谁都可以来看星星。",
+          "de": "1928 eröffnet und nach ihm benannt. Jeder kann kommen und die Sterne ansehen."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 10 May 1919. Legionaries, red-shirted gymnasts of the Sokol and professors follow a wreath to the Powder Tower. In the newspaper cutting: Štefánik's aeroplane above the Danube, six days earlier.",
+        "cz": "Praha 10. května 1919. Legionáři, sokolové v červených košilích a profesoři jdou za věncem k Prašné bráně. Na novinovém výstřižku Štefánikovo letadlo nad Dunajem, o šest dní dřív.",
+        "zh": "1919年5月10日，布拉格。军团士兵、穿红衬衫的索科尔体操队员和教授们跟着花圈，走向火药塔。剪报上是六天前，多瑙河上空，什特凡尼克的飞机。",
+        "de": "Prag, 10. Mai 1919. Legionäre, Sokol-Turner in roten Hemden und Professoren folgen einem Kranz zum Pulverturm. Auf dem Zeitungsausschnitt: Štefániks Flugzeug über der Donau, sechs Tage zuvor."
+      }
+    ],
+    "images": [
+      "/history/the-airman-comes-home-1919.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Milan_Rastislav_%C5%A0tef%C3%A1nik",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1880–1919",
+          "description": {
+            "en": "General Milan Rastislav Štefánik, a documentary (VHÚ Bratislava, YouTube, English subtitles)",
+            "cz": "Generál Milan Rastislav Štefánik, dokument (VHÚ Bratislava, YouTube, anglické titulky)",
+            "zh": "什特凡尼克将军，纪录片（布拉迪斯拉发军事历史研究所，YouTube，英文字幕）",
+            "de": "General Milan Rastislav Štefánik, ein Dokumentarfilm (VHÚ Bratislava, YouTube, englische Untertitel)"
+          },
+          "url": "https://www.youtube.com/watch?v=qY2nzNqapKM"
+        },
+        {
+          "label": "10 May 1919",
+          "description": {
+            "en": "Film of the mourning procession in Prague (National Film Archive)",
+            "cz": "Filmový záznam smutečního průvodu v Praze (Národní filmový archiv)",
+            "zh": "布拉格送别队伍的影片（捷克国家电影资料馆）",
+            "de": "Filmaufnahmen vom Trauerzug in Prag (Nationales Filmarchiv)"
+          },
+          "url": "https://hdl.handle.net/20.500.12801/3901399-01"
+        },
+        {
+          "label": "1918–1919",
+          "description": {
+            "en": "The war between Hungary and Czechoslovakia (Wikipedia)",
+            "cz": "Válka mezi Maďarskem a Československem (Wikipedie, anglicky)",
+            "zh": "匈牙利与捷克斯洛伐克之间的战争（维基百科，英语）",
+            "de": "Der Krieg zwischen Ungarn und der Tschechoslowakei (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Hungarian%E2%80%93Czechoslovak_War"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "one-flag-is-not-enough-1920",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1920.245,
+    "year": {
+      "en": "30 March 1920",
+      "cz": "30. března 1920",
+      "zh": "1920年3月30日",
+      "de": "30. März 1920"
+    },
+    "title": {
+      "en": "One Flag Is Not Enough",
+      "cz": "Jedna vlajka nestačí",
+      "zh": "一面旗子不够用",
+      "de": "Eine Flagge reicht nicht"
+    },
+    "hookLine": {
+      "en": "The new country had a flag. Unfortunately, so did Poland, and the two looked alike.",
+      "cz": "Nový stát měl vlajku. Bohužel ji mělo i Polsko a obě vypadaly stejně.",
+      "zh": "新国家有一面国旗。可惜波兰也有，而且长得一样。",
+      "de": "Der neue Staat hatte eine Flagge. Leider hatte Polen auch eine, und die beiden sahen gleich aus."
+    },
+    "summary": {
+      "en": "The war was over and the borders were drawn. The country had a president and a capital, and now it could see to its front door. One thing was still missing: a flag of its own.\n\n[[link:closed-for-the-revolution-1918]]Since 28 October 1918[[/link]] Prague had been flying the old colours of Bohemia, white above red. The trouble was that Poland also flew white above red, and Austria had chosen red, white and red. Paint the posts along the border in the colours of the state, and nobody would know whose they were.\n\nThe government set up a commission of historians and experts on heraldry, and later artists too. They agreed on a third colour: blue, which stood for Slovakia. The easiest thing would have been three stripes. But Russia, the Netherlands and Yugoslavia had those already, only in a different order, and on festive days the people of Prague were forever mixing them up.\n\nThe government had thought about the evenings as well. By artificial light blue is easily taken for green, and then it would be the Hungarian flag. They had [[link:the-airman-comes-home-1919]]only just finished fighting Hungary[[/link]].\n\nIn the archive of the Ministry of the Interior worked a quiet man named Jaroslav Kursa, whose hobby was coats of arms. He drew one design after another. In one of them he pushed a blue wedge between the white and the red, from the side of the pole. The commission found it odd. A naval engineer is said to have won them over: he had seen three-cornered flags in China, and they were very practical.\n\nIt had to be tried out. On 28 and 29 September 1919 two Prague steamboats carried the new flag up and down the Vltava. The Ministry of Defence was satisfied. And the government had found one more advantage:\n\n[[quote:0]]\n\nIn other words: cut out a piece of blue cloth and sew it on. At first the wedge reached only a third of the way. Then the painter František Kysela suggested taking it to the very middle, and on 24 January 1920 the commission agreed unanimously.\n\nThe coat of arms was harder. In 1919 the government had simply taken the old Bohemian lion. The Slovaks protested: where were they? Two shields side by side would not do either, that looked like Austria-Hungary. In the end the lion was given a small shield on its breast with the Slovak double cross. [[b]]It sits on the lion's heart, the report explained, the place of greatest honour.[[/b]]\n\nOn 30 March 1920 it all came before the National Assembly. The deputy who knew the subject had been called away to Vienna. His colleague Hnídek had found out an hour earlier that he would be the one to speak. He read out the prepared report, word after word. When he came to the wedge, he added a sentence of his own. In Prague cubism was not only something to hang on the wall. [[b]]People there lived in cubist houses, all edges and slanting planes.[[/b]] So he wanted to make one thing clear:\n\n[[quote:1]]\n\nThe law was passed. The president got a flag of his own for the Castle. On it was the great coat of arms, and under that a ribbon with two words: [[link:the-goose-and-the-swan-1415]]Truth prevails[[/link]]. With that motto, the report said, the Hussites had once travelled [[link:heretics-in-basel-1433]]to the council in Basel[[/link]].\n\nNobody ever voted on the anthem. In December 1918 the Ministry of Defence had simply given its bands an order: whenever they played [[link:where-is-my-home-1834]]“Where Is My Home”[[/link]], the Slovak “Lightning over the Tatras” had to follow. The first song asks softly about brooks and pine woods. Then comes a short pause, and the thunder begins. Whether this was one anthem or two, the government only settled in 1930. It was one.\n\nHow to listen to it was explained by the master of ceremonies at the Castle, Jiří Guth-Jarkovský, in his book of manners: standing up, and out of doors with a bare head. He was strict about one point in particular:\n\n[[quote:2]]\n\nIn Prague that was asking a great deal.\n\nWhite and red for the Czechs, blue for the Slovaks, a lion and a cross. More than three million Germans looked at the new flag and did not find themselves on it. They were given a translation of the anthem, though. It began with the same question: “Wo ist mein Heim?” [[b]]For them it was still open.[[/b]]",
+      "cz": "Válka skončila a hranice byly nakreslené. Stát měl prezidenta i hlavní město a mohl se konečně postarat o svůj zevnějšek. Jedna věc mu ještě chyběla: vlastní vlajka.\n\n[[link:closed-for-the-revolution-1918]]Od 28. října 1918[[/link]] visely v Praze staré české barvy, bílá nahoře, červená dole. Potíž byla v tom, že bílou nad červenou mělo i Polsko a Rakousko si zvolilo červenou, bílou a červenou. Kdyby se sloupy na hranici natřely státními barvami, nikdo by nepoznal, čí jsou.\n\nVláda zřídila komisi z historiků a znalců heraldiky, později přibrala i umělce. Shodli se na třetí barvě: modré, která zastupovala Slovensko. Nejsnazší by byly tři pruhy. Ty už ale mělo Rusko, Nizozemsko i Jugoslávie, jen v jiném pořadí, a Pražané si je o svátcích věčně pletli.\n\nVláda myslela i na večery. Při umělém osvětlení se modrá snadno splete se zelenou, a to už by byla vlajka maďarská. S Maďarskem se přitom [[link:the-airman-comes-home-1919]]právě dobojovalo[[/link]].\n\nV archivu ministerstva vnitra pracoval nenápadný muž, Jaroslav Kursa, jehož koníčkem byly znaky. Kreslil jeden návrh za druhým. Na jednom z nich vsunul od žerdi mezi bílou a červenou modrý klín. Komisi to připadalo zvláštní. Prý ji přesvědčil jeden námořní inženýr: v Číně viděl trojúhelníkové vlajky a byly velmi praktické.\n\nMuselo se to vyzkoušet. 28. a 29. září 1919 vozily novou vlajku po Vltavě dva pražské parníky. Ministerstvo národní obrany bylo spokojeno. A vláda našla ještě jednu výhodu:\n\n[[quote:0]]\n\nJinými slovy: vystřihnout kus modré látky a přišít. Klín zprvu sahal jen do třetiny. Pak malíř František Kysela navrhl dotáhnout ho až doprostřed a 24. ledna 1920 komise jednomyslně souhlasila.\n\nSe znakem to bylo těžší. V roce 1919 vláda prostě převzala starého českého lva. Slováci se ozvali: a kde jsme my? Dva štíty vedle sebe také nešly, to připomínalo Rakousko-Uhersko. Nakonec dostal lev na prsa malý štít se slovenským dvojitým křížem. [[b]]Nosí ho na srdci, vysvětlovala zpráva, na místě nejčestnějším.[[/b]]\n\n30. března 1920 to všechno přišlo před Národní shromáždění. Poslanec, který se v tom vyznal, musel odjet do Vídně. Jeho kolega Hnídek se teprve před hodinou dozvěděl, že bude mluvit on. Předčítal připravenou zprávu, slovo za slovem. Když došel ke klínu, přidal větu ze svého. V Praze totiž kubismus nevisel jen na stěnách. [[b]]Lidé tu v kubistických domech bydleli, samá hrana a šikmá plocha.[[/b]] A tak chtěl mít v jedné věci jasno:\n\n[[quote:1]]\n\nZákon prošel. Prezident dostal pro Hrad vlastní vlajku. Byl na ní velký znak a pod ním stuha se dvěma slovy: [[link:the-goose-and-the-swan-1415]]Pravda vítězí[[/link]]. S tímto heslem, stálo ve zprávě, kdysi táhli husité [[link:heretics-in-basel-1433]]na koncil do Basileje[[/link]].\n\nO hymně nikdo nehlasoval. V prosinci 1918 dalo ministerstvo národní obrany svým kapelám prostě rozkaz: kdykoli zahrají [[link:where-is-my-home-1834]]„Kde domov můj“[[/link]], musí následovat slovenská „Nad Tatrou sa blýska“. První píseň se tiše ptá mezi potoky a bory. Pak přijde krátká pomlka a začne hřmít. Jestli je to jedna hymna, nebo dvě, rozhodla vláda až v roce 1930. Jedna.\n\nJak ji poslouchat, vysvětlil ve své knize o slušném chování hradní ceremoniář Jiří Guth-Jarkovský: vestoje, a venku s obnaženou hlavou. V jednom bodě byl zvlášť přísný:\n\n[[quote:2]]\n\nNa Prahu to byl požadavek dost odvážný.\n\nBílá a červená pro Čechy, modrá pro Slováky, lev a kříž. Přes tři miliony Němců se na novou vlajku podívaly a nenašly se na ní. Dostali ale překlad hymny. Začínal stejnou otázkou: „Wo ist mein Heim?“ [[b]]Pro ně zůstávala otevřená.[[/b]]",
+      "zh": "仗打完了，国界也画好了。总统有了，首都有了，这个国家终于可以收拾一下自己的门面。可是还缺一样东西：一面自己的国旗。\n\n[[link:closed-for-the-revolution-1918]]从1918年10月28日起[[/link]]，布拉格挂的是波希米亚的老颜色，上白下红。麻烦的是，波兰的旗也是上白下红，奥地利选的又是红白红。要是把边境上的界桩刷成国旗的颜色，谁也看不出那是谁家的。\n\n政府成立了一个委员会，里面有历史学家和纹章专家，后来还请来了艺术家。大家同意加上第三种颜色：蓝色，代表斯洛伐克。最省事的办法是做成三道横条。可是俄国、荷兰和南斯拉夫早就有了，只是次序不同，一到节日，布拉格人就老是挂错。\n\n政府连晚上都考虑到了：灯光底下，蓝色很容易看成绿色，那就成了匈牙利的旗。可他们[[link:the-airman-comes-home-1919]]才刚跟匈牙利打完仗[[/link]]。\n\n内政部的档案馆里，有个不起眼的职员，叫雅罗斯拉夫·库尔萨，业余喜欢研究纹章。他画了一张又一张草图。其中一张，从旗杆那边往白色和红色中间插进了一个蓝色的三角。委员们觉得有点怪。据说，说服他们的是一位海军工程师：他在中国见过三角形的旗子，很实用。\n\n总得先试一试。1919年9月28日和29日，两艘布拉格的轮船挂着新旗，在伏尔塔瓦河上航行。国防部很满意。政府还发现了一个好处：\n\n[[quote:0]]\n\n换句话说，剪一块蓝布，缝上去就行。起初，三角只伸到三分之一的地方。后来画家弗朗蒂谢克·基塞拉建议，让它一直伸到正中间。1920年1月24日，委员会一致同意。\n\n国徽更难办。1919年，政府干脆用了波希米亚的老狮子。斯洛伐克人不答应：那我们呢？两块盾牌并排放也不行，那就像奥匈帝国了。最后，狮子的胸前多了一面小盾牌，上面是斯洛伐克的双十字。[[b]]报告里解释说，那是狮子的心口，最尊贵的位置。[[/b]]\n\n1920年3月30日，这些东西一起摆到了国民议会面前。熟悉这件事的议员临时去了维也纳，他的同事赫尼德克一个小时以前才知道，要由自己来讲。他照着准备好的报告，一句一句往下念。念到那个三角，他自己加了一句。在布拉格，立体派不只是挂在墙上的画。[[b]]这里的人就住在立体派的房子里，到处是棱角和斜面。[[/b]]所以他要先说清楚：\n\n[[quote:1]]\n\n法律通过了。总统也有了一面自己的旗，挂在城堡上。旗上是大国徽，国徽下面的飘带写着：[[link:the-goose-and-the-swan-1415]]真理必胜[[/link]]。报告里说，当年胡斯派就是带着这句话，[[link:heretics-in-basel-1433]]去巴塞尔开会的[[/link]]。\n\n国歌倒是没有人投过票。1918年12月，国防部直接给军乐队下了命令：每次演奏[[link:where-is-my-home-1834]]《我的家乡在哪里》[[/link]]，后面都要接上斯洛伐克的《塔特拉山上电光闪闪》。前一首在溪水和松林中间轻轻地问，停一小会儿，后一首就打起雷来。这到底算一首国歌，还是两首？政府到1930年才给出答案：一首。\n\n听国歌该怎么听，城堡的礼宾官伊日·古特-亚尔科夫斯基写在了他的礼仪书里：要起立，在室外还要脱帽。有一条，他特别严格：\n\n[[quote:2]]\n\n在布拉格，这个要求可不低。\n\n白色和红色是捷克人的，蓝色是斯洛伐克人的，还有狮子和双十字。三百多万德意志人看着这面新国旗，没有找到自己。不过，国歌给他们译了一份德语的。第一句问的是同一个问题：我的家乡在哪里？[[b]]对他们来说，这个问题还没有答案。[[/b]]",
+      "de": "Der Krieg war vorbei, und die Grenzen waren gezogen. Der Staat hatte einen Präsidenten und eine Hauptstadt und konnte sich endlich um sein Äußeres kümmern. Eines fehlte ihm noch: eine eigene Flagge.\n\n[[link:closed-for-the-revolution-1918]]Seit dem 28. Oktober 1918[[/link]] wehten in Prag die alten böhmischen Farben, Weiß über Rot. Das Dumme war: Auch Polen flaggte Weiß über Rot, und Österreich hatte sich für Rot, Weiß und Rot entschieden. Hätte man die Grenzpfähle in den Staatsfarben gestrichen, hätte niemand gewusst, wem sie gehörten.\n\nDie Regierung setzte eine Kommission aus Historikern und Wappenkundlern ein, später kamen Künstler dazu. Man einigte sich auf eine dritte Farbe: Blau, das für die Slowakei stand. Am einfachsten wären drei Streifen gewesen. Doch die hatten schon Russland, die Niederlande und Jugoslawien, nur in anderer Reihenfolge, und an Festtagen brachten die Prager sie ständig durcheinander.\n\nDie Regierung hatte auch an die Abende gedacht. Bei künstlichem Licht hält man Blau leicht für Grün, und dann wäre es die ungarische Flagge. Dabei hatte man [[link:the-airman-comes-home-1919]]gerade erst gegen Ungarn gekämpft[[/link]].\n\nIm Archiv des Innenministeriums arbeitete ein unauffälliger Mann namens Jaroslav Kursa, dessen Steckenpferd Wappen waren. Er zeichnete einen Entwurf nach dem anderen. Auf einem davon schob er von der Stange her einen blauen Keil zwischen Weiß und Rot. Der Kommission kam das seltsam vor. Überzeugt haben soll sie ein Marineingenieur: Er hatte in China dreieckige Flaggen gesehen, und die waren sehr praktisch.\n\nMan musste es ausprobieren. Am 28. und 29. September 1919 fuhren zwei Prager Dampfer die neue Flagge auf der Moldau spazieren. Das Verteidigungsministerium war zufrieden. Und die Regierung hatte noch einen Vorteil entdeckt:\n\n[[quote:0]]\n\nMit anderen Worten: ein Stück blauen Stoff ausschneiden und annähen. Anfangs reichte der Keil nur bis zu einem Drittel. Dann schlug der Maler František Kysela vor, ihn bis genau in die Mitte zu ziehen, und am 24. Januar 1920 stimmte die Kommission einmütig zu.\n\nBeim Wappen war es schwieriger. 1919 hatte die Regierung einfach den alten böhmischen Löwen übernommen. Die Slowaken protestierten: Und wo sind wir? Zwei Schilde nebeneinander gingen auch nicht, das erinnerte an Österreich-Ungarn. Am Ende bekam der Löwe einen kleinen Schild mit dem slowakischen Doppelkreuz auf die Brust. [[b]]Er trägt ihn auf dem Herzen, erklärte der Bericht, am ehrenvollsten Platz.[[/b]]\n\nAm 30. März 1920 kam das alles vor die Nationalversammlung. Der Abgeordnete, der sich damit auskannte, hatte nach Wien reisen müssen. Sein Kollege Hnídek wusste erst seit einer Stunde, dass er sprechen würde. Er las den vorbereiteten Bericht vor, Wort für Wort. Als er zum Keil kam, fügte er einen eigenen Satz hinzu. In Prag hing der Kubismus nämlich nicht nur an der Wand. [[b]]Man wohnte dort in kubistischen Häusern, lauter Kanten und schräge Flächen.[[/b]] Also wollte er eines klarstellen:\n\n[[quote:1]]\n\nDas Gesetz ging durch. Der Präsident bekam für die Burg eine eigene Flagge. Darauf war das große Wappen, und darunter ein Band mit den Worten: [[link:the-goose-and-the-swan-1415]]Die Wahrheit siegt[[/link]]. Unter diesem Wahlspruch, so der Bericht, waren einst die Hussiten [[link:heretics-in-basel-1433]]zum Konzil nach Basel[[/link]] gezogen.\n\nÜber die Hymne stimmte niemand ab. Im Dezember 1918 hatte das Verteidigungsministerium seinen Kapellen einfach befohlen: Wann immer sie [[link:where-is-my-home-1834]]„Wo ist mein Heim“[[/link]] spielten, musste das slowakische „Ob der Tatra blitzt es“ folgen. Das erste Lied fragt leise zwischen Bächen und Kiefernwäldern. Dann kommt eine kurze Pause, und es beginnt zu donnern. Ob das eine Hymne war oder zwei, entschied die Regierung erst 1930. Eine.\n\nWie man sie anzuhören hatte, erklärte der Zeremonienmeister der Burg, Jiří Guth-Jarkovský, in seinem Buch über gutes Benehmen: im Stehen, und im Freien mit entblößtem Haupt. In einem Punkt war er besonders streng:\n\n[[quote:2]]\n\nFür Prag war das viel verlangt.\n\nWeiß und Rot für die Tschechen, Blau für die Slowaken, ein Löwe und ein Kreuz. Mehr als drei Millionen Deutsche sahen die neue Flagge an und fanden sich darauf nicht wieder. Eine Übersetzung der Hymne bekamen sie allerdings. Sie begann mit derselben Frage: „Wo ist mein Heim?“ [[b]]Für sie war sie noch offen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“Nor can it be overlooked in the present extraordinary conditions that the existing Czech flags can be turned into the new national ones with relative ease.”",
+          "cz": "„… čehož nelze v nynějších mimořádných poměrech přehlédnouti, bude lze poměrně snadno dosavadní vlajky a prapory české přeměniti na nové národní.“",
+          "zh": "“在眼下这种非常时期，还有一点不能忽视：现有的捷克旗帜，可以比较容易地改成新的国旗。”",
+          "de": "„Auch ist unter den gegenwärtigen außerordentlichen Verhältnissen nicht zu übersehen, dass sich die bisherigen tschechischen Flaggen verhältnismäßig leicht in die neuen nationalen umwandeln lassen.“"
+        },
+        "attribution": {
+          "en": "Government bill on the state flag, 30 October 1919",
+          "cz": "Vládní návrh zákona o státní vlajce, 30. října 1919",
+          "zh": "政府关于国旗的法律草案，1919年10月30日",
+          "de": "Regierungsvorlage über die Staatsflagge, 30. Oktober 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“The wedge is one of the oldest figures in Czech heraldry. This is therefore by no means a cubist solution, but most certainly a heraldic one.”",
+          "cz": "„Klín jest jednou z nejstarších figur české heraldiky. Není to tedy žádné řešení kubistické, nýbrž jistě heraldické.“",
+          "zh": "“楔形是捷克纹章里最古老的图案之一。所以，这绝不是什么立体派的方案，这肯定是纹章学的方案。”",
+          "de": "„Der Keil ist eine der ältesten Figuren der tschechischen Heraldik. Dies ist also keineswegs eine kubistische Lösung, sondern gewiss eine heraldische.“"
+        },
+        "attribution": {
+          "en": "Deputy Hnídek in the National Assembly, 30 March 1920, from the minutes",
+          "cz": "Poslanec Hnídek v Národním shromáždění, 30. března 1920, ze stenozáznamu",
+          "zh": "议员赫尼德克在国民议会，1920年3月30日，据会议速记",
+          "de": "Der Abgeordnete Hnídek in der Nationalversammlung, 30. März 1920, aus dem Stenogramm"
+        }
+      },
+      {
+        "text": {
+          "en": "“The anthem therefore does not belong with beer in a pub.”",
+          "cz": "„Proto hymna nepatří k pivu do hospod.“",
+          "zh": "“所以，国歌不该拿到酒馆里去配啤酒。”",
+          "de": "„Darum gehört die Hymne nicht zum Bier ins Wirtshaus.“"
+        },
+        "attribution": {
+          "en": "Jiří Guth-Jarkovský, The Social Catechism",
+          "cz": "Jiří Guth-Jarkovský, Společenský katechismus",
+          "zh": "伊日·古特-亚尔科夫斯基，《社交问答》",
+          "de": "Jiří Guth-Jarkovský, Gesellschaftlicher Katechismus"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "Here the National Assembly voted on the flag on 30 March 1920.",
+          "cz": "Tady 30. března 1920 hlasovalo Národní shromáždění o vlajce.",
+          "zh": "1920年3月30日，国民议会就在这里表决了国旗。",
+          "de": "Hier stimmte die Nationalversammlung am 30. März 1920 über die Flagge ab."
+        }
+      },
+      {
+        "slug": "rasinovo-nabrezi",
+        "relation": {
+          "en": "The Prague steamboats used to land here. Two of them tried out the new flag in September 1919.",
+          "cz": "Tady přistávaly pražské parníky. Dva z nich v září 1919 vyzkoušely novou vlajku.",
+          "zh": "布拉格的轮船从前停在这里。1919年9月，其中两艘试挂了新国旗。",
+          "de": "Hier legten die Prager Dampfer an. Zwei von ihnen erprobten im September 1919 die neue Flagge."
+        }
+      },
+      {
+        "slug": "dum-u-cerne-matky-bozi",
+        "relation": {
+          "en": "Cubism to live in, from 1912. The wedge on the flag was not supposed to be related.",
+          "cz": "Kubismus k bydlení z roku 1912. Klín na vlajce s ním prý neměl být příbuzný.",
+          "zh": "1912年的立体派楼房。国旗上的三角声明，跟它不是亲戚。",
+          "de": "Kubismus zum Bewohnen, von 1912. Der Keil auf der Flagge wollte damit nicht verwandt sein."
+        }
+      },
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "From 1920 the president's own flag flew here, with the words “Truth prevails”.",
+          "cz": "Od roku 1920 tu vlála vlastní vlajka prezidenta se slovy „Pravda vítězí“.",
+          "zh": "从1920年起，这里挂起了总统自己的旗，上面写着“真理必胜”。",
+          "de": "Seit 1920 wehte hier die eigene Flagge des Präsidenten mit den Worten „Die Wahrheit siegt“."
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The first half of the anthem was sung here for the first time in 1834.",
+          "cz": "První polovina hymny tu poprvé zazněla roku 1834.",
+          "zh": "1834年，国歌的前半首在这里第一次唱响。",
+          "de": "Die erste Hälfte der Hymne erklang hier 1834 zum ersten Mal."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 28 September 1919. A steamboat tries out the new flag, its blue wedge still short. The gentlemen of the commission wait for the verdict, and an old woman is already sewing blue onto her old flag.",
+        "cz": "Praha 28. září 1919. Parník zkouší novou vlajku, modrý klín je zatím krátký. Pánové z komise čekají na verdikt a stará paní už přišívá modrou na svou starou vlajku.",
+        "zh": "1919年9月28日，布拉格。轮船试挂新国旗，蓝三角还是短的。委员会的两位先生等着看结果，老太太已经在往自家的旧旗子上缝蓝布了。",
+        "de": "Prag, 28. September 1919. Ein Dampfer erprobt die neue Flagge, der blaue Keil ist noch kurz. Die Herren von der Kommission warten auf das Urteil, und eine alte Frau näht schon Blau an ihre alte Flagge."
+      }
+    ],
+    "images": [
+      "/history/one-flag-is-not-enough-1920.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Flag_of_the_Czech_Republic",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1920",
+          "description": {
+            "en": "Why does the flag have a blue triangle? (Central Europe Stories, YouTube)",
+            "cz": "Proč je na vlajce modrý klín? (Central Europe Stories, YouTube, anglicky)",
+            "zh": "国旗上为什么有一个蓝色三角？（Central Europe Stories，YouTube，英语）",
+            "de": "Warum hat die Flagge ein blaues Dreieck? (Central Europe Stories, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=-vvNa4umBvs"
+        },
+        {
+          "label": "1918",
+          "description": {
+            "en": "Listen: the Czechoslovak anthem, two songs in one (YouTube)",
+            "cz": "K poslechu: československá hymna, dvě písně v jedné (YouTube)",
+            "zh": "听一听：捷克斯洛伐克国歌，两首歌合成一首（YouTube）",
+            "de": "Zum Anhören: die tschechoslowakische Hymne, zwei Lieder in einem (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=M_YW_mD3OvE"
+        }
+      ]
+    },
+    "artefacts": [
+      {
+        "src": "/history/one-flag-is-not-enough-1920-arms.webp",
+        "caption": {
+          "en": "The small coat of arms of 1920: the Bohemian lion with the Slovak double cross on its heart.",
+          "cz": "Malý státní znak z roku 1920: český lev se slovenským dvojitým křížem na srdci.",
+          "zh": "1920年的小国徽：波希米亚的狮子，心口上是斯洛伐克的双十字。",
+          "de": "Das kleine Staatswappen von 1920: der böhmische Löwe mit dem slowakischen Doppelkreuz auf dem Herzen."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "now-everyone-is-here-1920",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1920.3,
+    "year": {
+      "en": "Spring 1920",
+      "cz": "Jaro 1920",
+      "zh": "1920年春",
+      "de": "Frühjahr 1920"
+    },
+    "title": {
+      "en": "The First Unanimous Vote",
+      "cz": "První jednohlasnost",
+      "zh": "头一回全体一致",
+      "de": "Die erste Einstimmigkeit"
+    },
+    "hookLine": {
+      "en": "When the constitution was written, there was not one German in the room. Three months later there were more than a hundred.",
+      "cz": "Když se psala ústava, nebyl v sále jediný Němec. O tři měsíce později jich bylo přes sto.",
+      "zh": "宪法写好的时候，屋里一个德意志人也没有。三个月后，来了一百多个。",
+      "de": "Als die Verfassung geschrieben wurde, war kein einziger Deutscher im Saal. Drei Monate später waren es mehr als hundert."
+    },
+    "summary": {
+      "en": "On Saturday 28 February 1920, at half past eight in the morning, the National Assembly in Prague sat down to finish a constitution. Until then the republic had been living with a provisional one, put together in the first days after the revolution.\n\nNobody had elected these deputies. In 1918 there had been no time for that, so the Czech parties sent their people according to the last election before the war, and the Slovak members were simply named. There were no Germans in the room, and no Hungarians. [[b]]More than three million Germans were getting a constitution as a surprise.[[/b]]\n\nThe draft said that privileges of sex, birth and occupation were not recognised. Women would vote just like men. [[link:one-man-one-vote-1905]]Thirteen years earlier[[/link]] a man who was forever being fined for drunkenness had no vote, and neither did a woman who never touched a drop.\n\nThere were already a few women in the Assembly. One was the writer Kunětická, elected in 1912 and never let in. This time nobody kept back her certificate.\n\nSome gentlemen on the constitutional committee were still uneasy, and they had brought science. Nature herself had made women unequal: their spine kept one vertebra more, and their brain weighed less. Luisa Landová-Štychová stood up to answer. She had been an anarchist, and she loved astronomy. If brains went by weight, she said, the elephant would be cleverer than any of us. As for the vertebra:\n\n[[quote:0]]\n\nAt two in the afternoon the chairman called a break, because the rooms needed airing. Then they argued on through the afternoon and the evening. At five to midnight there was another break. When they came back it was 29 February. [[b]]The constitution had picked a birthday that comes round once in four years.[[/b]]\n\nThey voted on it paragraph by paragraph, standing up and sitting down again. When it was all over, the chairman began his speech of thanks:\n\n[[quote:1]]\n\nThey sang the anthem, [[link:one-flag-is-not-enough-1920]]both halves of it[[/link]], and then the left struck up “The Red Flag”. At 3.35 in the morning everybody could go to bed.\n\nOn Sunday 18 April the country elected its first real parliament. Everyone over twenty-one had a vote, and everyone had to use it. Only the sick and people over seventy were let off. [[b]]Women had waited decades for this right, and it arrived as a duty.[[/b]] Nearly ninety voters in a hundred turned up. In Hloubětín, on the edge of Prague, nobody voted at all. The village was in quarantine with mumps.\n\nAbout fifteen women were elected to the two houses. Františka Plamínková, who had worked for that vote for so many years, was not among them. She had paid for something else as well. A woman teacher was not allowed to marry. She had once been engaged, but she chose the school. The rule was abolished in July 1919. She was forty-four.\n\nThe Germans voted too. [[link:the-vote-they-could-not-cast-1919]]A year before, they had wanted to vote in Vienna's election and were not allowed.[[/link]] Now they had to vote in Prague's, and they sent more than a hundred deputies and senators.\n\nThe new Chamber met in the Rudolfinum, in the old concert hall. The acoustics there had always been poor, but the deputies had strong voices. On 27 May they and the senators elected Masaryk again, this time by the rules of the new constitution. The Germans had a candidate of their own, a professor of theology from the German university. When the electors were called up one by one, the chairman is said to have read out the Germans' first names in Czech.\n\nOn 1 June Rudolf Lodgman rose to speak, in German. In the winter of 1918 he had been governor of a German province that wanted to belong to Austria. Nobody had asked the Germans whether they wanted this state, he said. The laws passed without them, the constitution included, were not binding on them, and they would never accept the Czechs as their masters. The chairman heard him out, and replied:\n\n[[quote:2]]\n\nThe Czechs clapped wildly, and the Germans protested just as loudly. Later that day the Chamber had to choose a committee. There were Czechs and Germans on the list, and Lodgman was one of them. The chairman asked those in favour to stand, and they stood. [[b]]“That was the first unanimous vote!” someone called out in German.[[/b]]",
+      "cz": "V sobotu 28. února 1920 o půl deváté ráno zasedlo v Praze Národní shromáždění, aby dokončilo ústavu. Republika si do té doby vystačila s prozatímní, sepsanou v prvních dnech po převratu.\n\nTyhle poslance nikdo nezvolil. V roce 1918 na to nebyl čas, a tak české strany vyslaly své lidi podle posledních předválečných voleb a slovenští členové byli prostě jmenováni. Němci v sále nebyli a Maďaři také ne. [[b]]Přes tři miliony Němců dostávaly ústavu jako překvapení.[[/b]]\n\nV návrhu stálo, že výsady pohlaví, rodu a povolání se neuznávají. Ženy měly volit stejně jako muži. [[link:one-man-one-vote-1905]]Ještě před třinácti lety[[/link]] neměl hlas muž věčně trestaný za opilství a žena, která se pití ani nedotkla, zrovna tak.\n\nNěkolik žen už ve shromáždění sedělo. Jednou z nich byla spisovatelka Kunětická, zvolená v roce 1912 a nikdy nevpuštěná. Tentokrát jí osvědčení nikdo neodepřel.\n\nNěkterým pánům z ústavního výboru to přesto nedalo a vytáhli vědu. Ženu prý učinila nerovnou sama příroda: v páteři jí zůstal o jeden obratel více a mozek má lehčí. Odpověděla jim Luisa Landová-Štychová, bývalá anarchistka a milovnice astronomie. Kdyby šlo o váhu mozku, řekla, musel by nás všechny předstihnout slon. A pokud jde o ten obratel:\n\n[[quote:0]]\n\nVe dvě odpoledne předseda schůzi přerušil, protože se muselo vyvětrat. Pak se přeli celé odpoledne a celý večer. Pět minut před půlnocí přišla další přestávka. Když se vrátili, bylo 29. února. [[b]]Ústava si vybrala narozeniny, které jsou jednou za čtyři roky.[[/b]]\n\nHlasovalo se paragraf po paragrafu, vstát a zase si sednout. Když bylo po všem, začal předseda děkovat:\n\n[[quote:1]]\n\nZazpívali hymnu, [[link:one-flag-is-not-enough-1920]]obě její půlky[[/link]], a levice pak ještě spustila „Rudý prapor“. Ve 3 hodiny 35 minut ráno mohli jít všichni spát.\n\nV neděli 18. dubna si země zvolila první opravdový parlament. Hlas měl každý, komu bylo přes jednadvacet, a každý ho musel použít. Omluveni byli jen nemocní a lidé nad sedmdesát. [[b]]Ženy na to právo čekaly desítky let a přišlo rovnou jako povinnost.[[/b]] K volbám se dostavilo skoro devadesát lidí ze sta. V Hloubětíně na okraji Prahy nevolil nikdo. Obec byla v karanténě kvůli příušnicím.\n\nDo obou komor se dostalo asi patnáct žen. Františka Plamínková, která se o ten hlas tolik let zasazovala, mezi nimi nebyla. Zaplatila i za něco jiného. Učitelka se nesměla vdát. Kdysi byla zasnoubená, ale zvolila školu. Ten zákaz padl v červenci 1919. Bylo jí čtyřiačtyřicet.\n\nVolili i Němci. [[link:the-vote-they-could-not-cast-1919]]Rok předtím chtěli hlasovat ve vídeňských volbách a nesměli.[[/link]] Teď museli hlasovat v pražských a poslali do parlamentu přes sto poslanců a senátorů.\n\nNová sněmovna zasedala v Rudolfinu, v bývalém koncertním sále. Akustika tam nikdy nebyla dobrá, poslanci však měli silné hlasy. 27. května spolu se senátory znovu zvolili Masaryka, tentokrát podle nové ústavy. Němci měli vlastního kandidáta, profesora teologie z německé univerzity. Když se volitelé vyvolávali jeden po druhém, předseda prý četl křestní jména Němců česky.\n\n1. června promluvil německy Rudolf Lodgman. V zimě 1918 byl hejtmanem německé provincie, která chtěla patřit k Rakousku. Nikdo se Němců neptal, zda o tento stát stojí, řekl. Zákony přijaté bez nich, včetně ústavy, pro ně nejsou závazné a Čechy za pány nikdy neuznají. Předseda ho vyslechl a odpověděl:\n\n[[quote:2]]\n\nČeši bouřlivě tleskali a Němci stejně hlasitě protestovali. Později téhož dne sněmovna volila výbor. Na kandidátce byli Češi i Němci a také Lodgman. Předseda požádal ty, kdo souhlasí, aby povstali, a oni povstali. [[b]]„To byla první jednohlasnost!“ zavolal kdosi německy.[[/b]]",
+      "zh": "1920年2月28日，星期六，早上八点半，国民议会在布拉格开会，要把宪法定下来。在这之前，共和国用的一直是独立头几天赶出来的临时宪法。\n\n这些议员没有一个是选出来的。1918年来不及选举，各个捷克政党就按战前最后一次选举的结果派了人，斯洛伐克的议员是直接指定的。屋里没有德意志人，也没有匈牙利人。[[b]]三百多万德意志人的宪法，对他们来说是个惊喜。[[/b]]\n\n草案里写着：不承认性别、出身和职业的特权。女人要跟男人一样投票了。[[link:one-man-one-vote-1905]]十三年前[[/link]]，老是因为醉酒挨罚的男人没有票，滴酒不沾的女人，同样没有票。\n\n国民议会里已经坐着几位女士。其中一位是女作家库涅季茨卡，1912年当选了，却没能进门。这一回，没有人扣下她的证书。\n\n宪法委员会里，有几位先生还是不放心，搬出了科学：女人不平等，是大自然定的。她们的脊椎多留了一节，大脑又比男人的轻。起来回答的是路易莎·兰多娃-什蒂霍娃，她当过无政府主义者，喜欢天文。她说，要是按大脑的重量算，大象比我们谁都聪明。至于多出来的那一节脊椎：\n\n[[quote:0]]\n\n下午两点，主席宣布休会，因为屋里得通通风。接着又吵了一个下午和一个晚上。夜里十一点五十五分，再休息一次。等大家回来，已经是2月29日了。[[b]]这部宪法给自己挑了一个四年才过一次的生日。[[/b]]\n\n条文一条一条地表决，赞成的站起来，再坐下去。全部通过以后，主席开始致谢：\n\n[[quote:1]]\n\n大家唱了国歌，[[link:one-flag-is-not-enough-1920]]前后两半都唱了[[/link]]，左派议员接着又唱起了《红旗歌》。凌晨三点三十五分，总算可以回去睡觉了。\n\n4月18日，星期天，全国第一次真正选举议会。年满二十一岁的人都有一票，而且非投不可，只有病人和七十岁以上的老人可以不去。[[b]]女人等了几十年的权利，一到手就成了义务。[[/b]]一百个选民里，有将近九十个去了。布拉格边上的赫洛乌别京一个人也没投：村里闹腮腺炎，正在隔离。\n\n两院一共选进了大约十五位女士。弗兰季什卡·普拉明科娃为这张票奔走了许多年，名单上却没有她。她还为另一件事付出过代价。从前，女教师是不许结婚的。她订过婚，最后选了学校。1919年7月，这条规矩终于废除了。那年她四十四岁。\n\n德意志人也投了票。[[link:the-vote-they-could-not-cast-1919]]一年前，他们想投维也纳的票，不许投。[[/link]]现在轮到布拉格的票，不许不投。他们选出了一百多位议员和参议员。\n\n新的众议院设在鲁道夫音乐厅，就在原来的演奏大厅里。那里的音响一直不好，好在议员们嗓门大。5月27日，他们和参议员一起，按新宪法再次选马萨里克当总统。德意志人有自己的候选人，是德语大学的一位神学教授。投票时要一个一个点名，据说主席把德意志议员的名字，全都念成了捷克语的。\n\n6月1日，鲁道夫·洛奇曼站起来，用德语发言。1918年冬天，他还是一个德意志省份的省长，那个省想归奥地利。他说，没有人问过德意志人要不要这个国家。没有他们参加就通过的法律，包括这部宪法，对他们都不算数；他们永远不会承认捷克人是主人。主席听完了，回答说：\n\n[[quote:2]]\n\n捷克议员拼命鼓掌，德意志议员也一样大声地抗议。当天晚些时候，众议院要选一个委员会，名单上有捷克人，也有德意志人，洛奇曼也在里面。主席请赞成的人起立，大家就站了起来。[[b]]有人用德语喊了一声：“这可是头一回全体一致！”[[/b]]",
+      "de": "Am Samstag, dem 28. Februar 1920, um halb neun Uhr morgens trat in Prag die Nationalversammlung zusammen, um die Verfassung fertigzustellen. Bis dahin hatte sich die Republik mit einer vorläufigen beholfen, verfasst in den ersten Tagen nach dem Umsturz.\n\nGewählt hatte diese Abgeordneten niemand. 1918 war dafür keine Zeit gewesen, also schickten die tschechischen Parteien ihre Leute nach dem Ergebnis der letzten Wahl vor dem Krieg, und die slowakischen Mitglieder wurden einfach ernannt. Deutsche saßen nicht im Saal, Ungarn auch nicht. [[b]]Mehr als drei Millionen Deutsche bekamen ihre Verfassung als Überraschung.[[/b]]\n\nIm Entwurf stand, dass Vorrechte des Geschlechts, der Geburt und des Berufs nicht anerkannt werden. Frauen sollten genauso wählen wie Männer. [[link:one-man-one-vote-1905]]Dreizehn Jahre zuvor[[/link]] hatte ein Mann, der ständig wegen Trunkenheit bestraft wurde, keine Stimme gehabt, und eine Frau, die nie einen Tropfen trank, ebenso wenig.\n\nEinige Frauen saßen bereits in der Versammlung. Eine davon war die Schriftstellerin Kunětická, 1912 gewählt und nie hineingelassen. Diesmal verweigerte ihr niemand die Bescheinigung.\n\nEinigen Herren im Verfassungsausschuss war trotzdem nicht wohl, und sie bemühten die Wissenschaft. Die Natur selbst habe die Frau ungleich gemacht: Ihr sei ein Wirbel mehr geblieben, und ihr Gehirn wiege weniger. Es antwortete Luisa Landová-Štychová, eine ehemalige Anarchistin und Freundin der Astronomie. Ginge es nach dem Gewicht des Gehirns, sagte sie, müsste uns der Elefant alle übertreffen. Und was den Wirbel betreffe:\n\n[[quote:0]]\n\nUm zwei Uhr nachmittags unterbrach der Vorsitzende die Sitzung, weil gelüftet werden musste. Dann stritt man den ganzen Nachmittag und den ganzen Abend. Fünf Minuten vor Mitternacht gab es noch eine Pause. Als alle zurückkamen, war es der 29. Februar. [[b]]Die Verfassung hatte sich einen Geburtstag ausgesucht, den es nur alle vier Jahre gibt.[[/b]]\n\nAbgestimmt wurde Paragraf für Paragraf, aufstehen und wieder hinsetzen. Als alles vorbei war, begann der Vorsitzende seine Dankesrede:\n\n[[quote:1]]\n\nMan sang die Hymne, [[link:one-flag-is-not-enough-1920]]beide Hälften[[/link]], und danach stimmte die Linke noch „Die rote Fahne“ an. Um 3 Uhr 35 morgens durften alle ins Bett.\n\nAm Sonntag, dem 18. April, wählte das Land sein erstes richtiges Parlament. Jeder über einundzwanzig hatte eine Stimme, und jeder musste sie auch abgeben. Ausgenommen waren nur Kranke und Leute über siebzig. [[b]]Die Frauen hatten Jahrzehnte auf dieses Recht gewartet, und es kam gleich als Pflicht.[[/b]] Fast neunzig von hundert gingen hin. In Hloubětín am Rand von Prag wählte niemand. Der Ort stand wegen Mumps unter Quarantäne.\n\nIn die beiden Kammern kamen etwa fünfzehn Frauen. Františka Plamínková, die sich so viele Jahre für diese Stimme eingesetzt hatte, war nicht darunter. Sie hatte noch für etwas anderes bezahlt. Eine Lehrerin durfte nicht heiraten. Sie war einmal verlobt gewesen, entschied sich aber für die Schule. Im Juli 1919 fiel das Verbot. Da war sie vierundvierzig.\n\nAuch die Deutschen wählten. [[link:the-vote-they-could-not-cast-1919]]Ein Jahr zuvor hatten sie bei der Wahl in Wien mitstimmen wollen und nicht gedurft.[[/link]] Jetzt mussten sie bei der Prager Wahl mitstimmen, und sie entsandten mehr als hundert Abgeordnete und Senatoren.\n\nDas neue Abgeordnetenhaus tagte im Rudolfinum, im früheren Konzertsaal. Die Akustik war dort nie gut gewesen, aber die Abgeordneten hatten kräftige Stimmen. Am 27. Mai wählten sie gemeinsam mit den Senatoren erneut Masaryk, diesmal nach der neuen Verfassung. Die Deutschen hatten einen eigenen Kandidaten, einen Theologieprofessor von der deutschen Universität. Als die Wähler einzeln aufgerufen wurden, soll der Vorsitzende die Vornamen der Deutschen auf Tschechisch verlesen haben.\n\nAm 1. Juni sprach Rudolf Lodgman, auf Deutsch. Im Winter 1918 war er Landeshauptmann einer deutschen Provinz gewesen, die zu Österreich gehören wollte. Niemand habe die Deutschen gefragt, ob sie diesen Staat wollten, sagte er. Die ohne sie beschlossenen Gesetze, auch die Verfassung, seien für sie nicht bindend, und die Tschechen würden sie nie als Herren anerkennen. Der Vorsitzende hörte ihn an und antwortete:\n\n[[quote:2]]\n\nDie Tschechen klatschten stürmisch, und die Deutschen protestierten ebenso laut. Später am selben Tag wählte das Haus einen Ausschuss. Auf der Liste standen Tschechen und Deutsche, darunter auch Lodgman. Der Vorsitzende bat alle, die dafür waren, sich zu erheben, und sie erhoben sich. [[b]]„Das war die erste Einstimmigkeit!“, rief jemand auf Deutsch.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“And if woman has kept one more vertebra as a souvenir, man has kept the beard on his face as a remnant of fur, a gruff voice, a love of brawling, bloodthirstiness and the herd instinct.”",
+          "cz": "„A jestli ženě zbylo na památku o 1 obratel více, zbyl muži vous na tváři jako zbytek srsti, hrubý hlas, rvavost, krvelačnost, stádnost.“",
+          "zh": "“要说女人多留了一节脊椎作纪念，那男人留下的是：脸上的胡子，也就是没褪干净的毛，还有粗嗓门、爱打架、嗜血和成群结队。”",
+          "de": "„Und wenn der Frau zum Andenken ein Wirbel mehr geblieben ist, so blieben dem Mann der Bart im Gesicht als Rest des Fells, die raue Stimme, die Rauflust, die Blutgier und der Herdentrieb.“"
+        },
+        "attribution": {
+          "en": "Deputy Luisa Landová-Štychová in the National Assembly, 28 February 1920, from the minutes",
+          "cz": "Poslankyně Luisa Landová-Štychová v Národním shromáždění, 28. února 1920, ze stenozáznamu",
+          "zh": "女议员路易莎·兰多娃-什蒂霍娃在国民议会，1920年2月28日，据会议速记",
+          "de": "Die Abgeordnete Luisa Landová-Štychová in der Nationalversammlung, 28. Februar 1920, aus dem Stenogramm"
+        }
+      },
+      {
+        "text": {
+          "en": "“… our work today, which has dragged on into such late hours of the night—” (Voices: “Of the morning!”) “—of the morning, in fact, to correct myself …”",
+          "cz": "„… té naší práce dnes, která se protáhla do tak pozdních hodin nočních,“ (Hlasy: Ranních!) „– vlastně ranních, abych se sám opravil …“",
+          "zh": "“……我们今天的工作，一直拖到了这样的深夜……”（有人喊：“是清早！”）“……其实是清早，我更正一下……”",
+          "de": "„… unsere heutige Arbeit, die sich bis in so späte Nachtstunden hingezogen hat –“ (Rufe: Morgenstunden!) „– eigentlich Morgenstunden, um mich selbst zu berichtigen …“"
+        },
+        "attribution": {
+          "en": "The chairman, František Tomášek, 29 February 1920, from the minutes",
+          "cz": "Předseda František Tomášek, 29. února 1920, ze stenozáznamu",
+          "zh": "主席弗朗季谢克·托马谢克，1920年2月29日，据会议速记",
+          "de": "Der Vorsitzende František Tomášek, 29. Februar 1920, aus dem Stenogramm"
+        }
+      },
+      {
+        "text": {
+          "en": "“I note that by setting foot in this National Assembly and exercising their mandates, the gentlemen, together with Dr Lodgman, have in fact already recognised the laws it has passed.”",
+          "cz": "„Konstatuji, že fakticky páni poslanci s p. dr. Lodgmanem tím, že vstoupili na půdu tohoto Národního shromáždění a vykonávají mandáty poslanecké, zákony usnesené už uznali.“",
+          "zh": "“我要指出，各位议员先生，连同洛奇曼博士在内，既然已经走进了这个国民议会，又在行使议员的职权，那么事实上，你们已经承认了它通过的法律。”",
+          "de": "„Ich stelle fest, dass die Herren Abgeordneten mit Herrn Dr. Lodgman dadurch, dass sie den Boden dieser Nationalversammlung betreten haben und ihre Mandate ausüben, die beschlossenen Gesetze faktisch bereits anerkannt haben.“"
+        },
+        "attribution": {
+          "en": "The chairman of the Chamber of Deputies, 1 June 1920, from the minutes",
+          "cz": "Předseda poslanecké sněmovny, 1. června 1920, ze stenozáznamu",
+          "zh": "众议院主席，1920年6月1日，据会议速记",
+          "de": "Der Vorsitzende des Abgeordnetenhauses, 1. Juni 1920, aus dem Stenogramm"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "The National Assembly sat here. The constitution was passed in the small hours of 29 February 1920.",
+          "cz": "Tady zasedalo Národní shromáždění. Ústava prošla 29. února 1920 nad ránem.",
+          "zh": "国民议会当年在这里开会。1920年2月29日凌晨，宪法就在这里通过。",
+          "de": "Hier tagte die Nationalversammlung. In den frühen Morgenstunden des 29. Februar 1920 wurde die Verfassung angenommen."
+        }
+      },
+      {
+        "slug": "stefanikova-hvezdarna",
+        "relation": {
+          "en": "Landová-Štychová, the deputy who loved astronomy, and her husband campaigned for this observatory in the 1920s.",
+          "cz": "Za stavbu téhle hvězdárny se ve dvacátých letech zasazovala poslankyně Landová-Štychová s manželem.",
+          "zh": "二十年代，喜欢天文的女议员兰多娃-什蒂霍娃和丈夫一起，为建这座天文台出过力。",
+          "de": "Für diese Sternwarte setzten sich in den Zwanzigerjahren die Abgeordnete Landová-Štychová und ihr Mann ein."
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "A plaque on the square remembers Františka Plamínková, the teacher who fought for women's votes.",
+          "cz": "Na náměstí připomíná pamětní deska Františku Plamínkovou, učitelku, která bojovala za volební právo žen.",
+          "zh": "广场上有一块纪念牌，纪念为女性争取选票的女教师普拉明科娃。",
+          "de": "Eine Gedenktafel am Platz erinnert an Františka Plamínková, die Lehrerin, die für das Frauenwahlrecht kämpfte."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "The new Chamber of Deputies met in the concert hall, and Masaryk was elected here on 27 May 1920.",
+          "cz": "V koncertním sále zasedala nová poslanecká sněmovna a 27. května 1920 tu byl zvolen Masaryk.",
+          "zh": "新的众议院就在演奏大厅里开会。1920年5月27日，马萨里克在这里当选总统。",
+          "de": "Im Konzertsaal tagte das neue Abgeordnetenhaus, und am 27. Mai 1920 wurde hier Masaryk gewählt."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "1 June 1920, the concert hall of the Rudolfinum: Germans on the left, Czechs on the right, and for once everyone is on their feet together. Lodgman, in front on the left, does not look pleased about it. Only the two stenographers stay seated.",
+        "cz": "1. června 1920, koncertní sál Rudolfina: vlevo Němci, vpravo Češi a pro jednou vstali všichni společně. Lodgman vlevo vpředu z toho radost nemá. Sedět zůstali jen dva stenografové.",
+        "zh": "1920年6月1日，鲁道夫音乐厅的演奏大厅。左边是德意志人，右边是捷克人，大家难得一起站了起来。左前方的洛奇曼不太高兴。只有两位速记员还坐着。",
+        "de": "1. Juni 1920, der Konzertsaal des Rudolfinums: links die Deutschen, rechts die Tschechen, und ausnahmsweise stehen alle gemeinsam auf. Lodgman vorne links freut das wenig. Nur die beiden Stenografen bleiben sitzen."
+      }
+    ],
+    "images": [
+      "/history/now-everyone-is-here-1920.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Czechoslovak_Constitution_of_1920",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1918",
+          "description": {
+            "en": "Did the First World War really bring women the vote? The story in Britain (Imperial War Museums, YouTube)",
+            "cz": "Přinesla ženám volební právo opravdu první světová válka? Příběh z Británie (Imperial War Museums, YouTube, anglicky)",
+            "zh": "女人的选票，真的是第一次世界大战带来的吗？英国的故事（帝国战争博物馆，YouTube，英语）",
+            "de": "Brachte wirklich der Erste Weltkrieg den Frauen das Wahlrecht? Die Geschichte in Großbritannien (Imperial War Museums, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=XULMUWmg1Uo"
+        },
+        {
+          "label": "29. 2. 1920",
+          "description": {
+            "en": "How that night ended, in the minutes of the Assembly (psp.cz, in Czech)",
+            "cz": "Jak ta noc skončila, ve stenozáznamu Národního shromáždění (psp.cz)",
+            "zh": "那一夜是怎么收场的：国民议会的会议速记（psp.cz，捷克语）",
+            "de": "Wie diese Nacht endete, im Stenogramm der Nationalversammlung (psp.cz, tschechisch)"
+          },
+          "url": "https://psp.cz/eknih/1918ns/ps/stenprot/126schuz/s126036.htm"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "let-him-finish-his-soup-1921",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1920.62,
+    "year": {
+      "en": "August 1920 – November 1921",
+      "cz": "Srpen 1920 – listopad 1921",
+      "zh": "1920年8月–1921年11月",
+      "de": "August 1920 – November 1921"
+    },
+    "title": {
+      "en": "An Alliance Made by the Emperor",
+      "cz": "Spojenectví, které dal dohromady císař",
+      "zh": "皇帝撮合的联盟",
+      "de": "Ein Bündnis, vom Kaiser gestiftet"
+    },
+    "hookLine": {
+      "en": "The emperor came back for his throne, twice. Both times he did wonders for his neighbours' alliance.",
+      "cz": "Císař se vrátil pro svůj trůn, a hned dvakrát. Spojenectví sousedů to pokaždé náramně prospělo.",
+      "zh": "皇帝回来要王位，前后来了两回。每来一回，邻居们的联盟就更结实一点。",
+      "de": "Der Kaiser kam zurück, um seinen Thron zu holen, gleich zweimal. Dem Bündnis der Nachbarn tat es jedes Mal ausgesprochen gut."
+    },
+    "summary": {
+      "en": "The powers that won the World War called themselves the Entente. In the spring of 1920 a Budapest newspaper noticed that three of Hungary's neighbours were putting their heads together: Czechoslovakia, Yugoslavia and Romania. It thought of a name to make fun of them: the Little Entente. [[b]]The three liked it and kept it.[[/b]]\n\nWhat they had in common was a worry. [[link:drawing-maps-in-paris-1919]]Each of them had been given a piece of Hungary[[/link]], and each expected Hungary to come and ask for it back. In August 1920 Foreign Minister Beneš signed the first treaty in Belgrade: if Hungary attacked one, the other would help. Romania preferred to think it over.\n\nHungary itself was a curious place. It had decided to be a kingdom again, only without a king. An admiral, Miklós Horthy, looked after the empty throne, in a country that no longer had any sea. The last man to sit on it, [[link:closed-for-the-revolution-1918]]Emperor Karl, whose empire had fallen apart in 1918[[/link]], lived in Switzerland. He had never abdicated, and he took it for granted that the admiral was keeping the seat warm for him.\n\nAt Easter 1921 he came to collect it. He shaved off his moustache and crossed half of Europe on a Spanish passport, said to be his gardener's. On Easter Sunday, 27 March, he was standing in Budapest. The Horthys were at lunch. According to one officer's memoirs, the regent's aide, Magasházy, hurried in and whispered in his ear, and Mrs Horthy sighed:\n\n[[quote:0]]\n\nThe aide liked to add that [[b]]the regent finished his soup, put down his spoon, and only then went out to meet the king.[[/b]] The aide was known for his stories. In Horthy's own memoirs there is no soup at all. There the two men embrace and talk for a long time, and the admiral explains why it cannot be done:\n\n[[quote:1]]\n\nHe was right about the neighbours. Prague and Belgrade announced that a Habsburg on the throne would mean war. Karl went back to Switzerland, and less than three weeks later Romania had finished thinking and signed as well. [[b]]Nobody did more for the Little Entente than the emperor.[[/b]]\n\nOn 20 October he tried again, this time by aeroplane, with Empress Zita beside him. Loyal officers put him on an armoured train to Budapest. It stopped at every station so that people could cheer and soldiers could swear their oath. The first eighty kilometres took ten hours.\n\nPrague was quicker. In the summer Masaryk had already told Beneš, who by now was prime minister as well, what to do if Karl came back: mobilise at once. On Monday 24 October Praguers found the notices on the walls. A quarter of a million reservists were to report. That same day, outside Budapest, Karl gave up.\n\nThe mobilisation went ahead anyway. The notice gave 27 October as its first day, and many men took that to mean they had until then. Others turned up without being called, and had to be sent home because there were no uniforms for them.\n\nOn those same two days, 24 and 25 October, a few noblemen loyal to Karl met secretly in Prague and settled the future of Europe. Germany, Austria and Bavaria would join the Habsburgs, the Poles and the Italians would march, Slovakia would break away and the republic would collapse. A report of it ended up in the president's archive. [[b]]Their emperor was already under arrest.[[/b]]\n\nIn one place it ended badly. In Kraslice, a town on the German border where almost everyone spoke German, [[link:the-vote-they-could-not-cast-1919]]many still did not think of this state as theirs[[/link]]. On 27 October a crowd turned on the soldiers sent there, and the soldiers fired. Fourteen civilians were killed.\n\nIn the parliament in Prague, Beneš explained why anyone had dared to try it at all:\n\n[[quote:2]]\n\nThe army stayed under arms until Budapest passed a law. On 6 November 1921 it took the throne away from Karl and from his whole house. Hungary remained a kingdom, and the chair remained empty. The British took Karl to the island of Madeira. [[link:the-congress-dances-1814]]Shipping an enemy emperor off to an island[[/link]] was an old British trick. Karl died there the following spring, aged thirty-four.\n\nIn January 1924 France, one of the powers of the big Entente, signed a treaty of its own with Czechoslovakia. The two agreed on two things: to act together if their safety was in danger, and to act together if a Habsburg ever came back. [[b]]The second promise France always kept very well.[[/b]]",
+      "cz": "Mocnosti, které vyhrály světovou válku, si říkaly Dohoda. Na jaře 1920 si jedny budapešťské noviny všimly, že tři sousedé Maďarska dávají hlavy dohromady: Československo, Jugoslávie a Rumunsko. Vymyslely jim posměšné jméno: Malá dohoda. [[b]]Těm třem se zalíbilo a nechali si ho.[[/b]]\n\nSpojovala je jedna starost. [[link:drawing-maps-in-paris-1919]]Každý dostal kus Uher[[/link]] a každý čekal, že si pro něj Maďarsko jednou přijde. V srpnu 1920 podepsal ministr zahraničí Beneš v Bělehradě první smlouvu: když Maďarsko napadne jednoho, druhý mu pomůže. Rumunsko si to chtělo ještě rozmyslet.\n\nMaďarsko samo bylo zvláštní země. Rozhodlo se, že bude zase královstvím, jenom bez krále. Prázdný trůn hlídal admirál Miklós Horthy, a to ve státě, který už neměl žádné moře. Poslední, kdo na něm seděl, [[link:closed-for-the-revolution-1918]]císař Karel, kterému se v roce 1918 rozpadla říše[[/link]], žil ve Švýcarsku. Nikdy se trůnu nevzdal a bral jako samozřejmost, že mu admirál jen drží místo.\n\nO Velikonocích 1921 si pro něj přijel. Oholil si knír a projel půl Evropy na španělský pas, prý po svém zahradníkovi. Na Boží hod, 27. března, stál v Budapešti. Horthyovi zrovna obědvali. Podle pamětí jednoho důstojníka přiběhl regentův pobočník Magasházy, něco mu pošeptal do ucha a paní Horthyová si povzdechla:\n\n[[quote:0]]\n\nPobočník rád dodával, že [[b]]regent dojedl polévku, odložil lžíci a teprve pak šel krále přivítat.[[/b]] Byl ovšem pověstný tím, co dovedl navykládat. V Horthyho vlastních pamětech žádná polévka není. Tam se oba obejmou, dlouho spolu mluví a admirál vysvětluje, proč to nejde:\n\n[[quote:1]]\n\nSe sousedy měl pravdu. Praha i Bělehrad oznámily, že Habsburk na trůně znamená válku. Karel se vrátil do Švýcarska a necelé tři týdny nato si to Rumunsko rozmyslelo a podepsalo taky. [[b]]Nikdo neudělal pro Malou dohodu víc než císař.[[/b]]\n\nDvacátého října to zkusil znovu, tentokrát letadlem a s císařovnou Zitou. Věrní důstojníci ho posadili do obrněného vlaku do Budapešti. Ten stavěl v každé stanici, aby lidé mohli provolávat slávu a vojáci přísahat. Prvních osmdesát kilometrů trvalo deset hodin.\n\nPraha byla rychlejší. Už v létě Masaryk Beneše, který byl mezitím i předsedou vlády, poučil, co dělat, kdyby se Karel vrátil: ihned mobilizovat. V pondělí 24. října našli Pražané na zdech vyhlášky. Nastoupit mělo čtvrt milionu záložníků. Týž den se Karel před Budapeští vzdal.\n\nMobilizace pokračovala i tak. Vyhláška uváděla jako první den 27. říjen a spousta mužů to pochopila tak, že do té doby mají čas. Jiní se hlásili, aniž je kdo volal, a armáda je musela poslat domů, protože pro ně neměla výstroj.\n\nV týchž dvou dnech, 24. a 25. října, se v Praze tajně sešlo několik šlechticů věrných Karlovi a uspořádali budoucnost Evropy. Německo, Rakousko a Bavorsko se přidají k Habsburkům, Poláci a Italové zakročí, Slovensko odpadne a republika se zhroutí. Zpráva o tom skončila v archivu prezidentské kanceláře. [[b]]Jejich císař byl mezitím zatčen.[[/b]]\n\nNa jednom místě to skončilo zle. V Kraslicích u německých hranic, kde skoro všichni mluvili německy, [[link:the-vote-they-could-not-cast-1919]]mnozí tenhle stát pořád nepovažovali za svůj[[/link]]. Dvacátého sedmého října se dav obrátil proti vojákům, které tam poslali, a vojáci začali střílet. Zahynulo čtrnáct civilistů.\n\nV pražském parlamentu Beneš vysvětloval, proč si na to vůbec někdo troufl:\n\n[[quote:2]]\n\nArmáda zůstala ve zbrani, dokud Budapešť nepřijala zákon. Ten 6. listopadu 1921 připravil o trůn Karla i celý jeho rod. Maďarsko zůstalo královstvím a křeslo zůstalo prázdné. Karla odvezli Britové na ostrov Madeira. [[link:the-congress-dances-1814]]Poslat nepřátelského císaře na ostrov[[/link]], to byl starý britský trik. Karel tam zemřel příští jaro, bylo mu čtyřiatřicet.\n\nV lednu 1924 podepsala s Československem vlastní smlouvu i Francie, jedna z mocností té velké Dohody. Obě země se domluvily na dvou věcech: že budou jednat společně, kdyby byla ohrožena jejich bezpečnost, a že budou jednat společně, kdyby se vrátil nějaký Habsburk. [[b]]Ten druhý slib Francie vždycky dodržela.[[/b]]",
+      "zh": "打赢世界大战的那几个大国，叫作“协约国”。1920年春天，布达佩斯的一家报纸发现，匈牙利的三个邻居老是凑在一起商量事情：捷克斯洛伐克、南斯拉夫和罗马尼亚。报纸给他们起了个外号，叫“小协约国”，意思是笑话他们。[[b]]三个国家觉得挺好听，就留下自己用了。[[/b]]\n\n他们有同一个心病：[[link:drawing-maps-in-paris-1919]]三家都分到了匈牙利的土地[[/link]]，都怕匈牙利有一天来讨。1920年8月，外交部长贝奈斯在贝尔格莱德签了第一份条约：匈牙利打了其中一个，另一个就来帮忙。罗马尼亚说，它还要想想。\n\n匈牙利自己也很奇怪。它决定重新当一个王国，只是没有国王。替国王看着空王座的，是海军上将霍尔蒂，可这个国家已经没有海了。上一个坐在王座上的人，[[link:closed-for-the-revolution-1918]]1918年丢了帝国的皇帝卡尔[[/link]]，正住在瑞士。他从来没有正式退位，一直以为上将只是在替他占座。\n\n1921年复活节，他来取这个座位了。他剃掉胡子，拿着一本西班牙护照穿过半个欧洲，据说护照是他家园丁的。3月27日，复活节当天，他到了布达佩斯。霍尔蒂一家正在吃午饭。照一位军官的回忆录，副官毛高什哈齐急急忙忙跑进来，凑到霍尔蒂耳边说了几句。霍尔蒂太太叹了口气：\n\n[[quote:0]]\n\n副官后来还爱补上一句：[[b]]霍尔蒂先把汤喝完，放下勺子，才出去见国王。[[/b]]不过，这位副官是出了名的会讲故事。霍尔蒂自己的回忆录里，根本没有汤。那里面，两个人拥抱，谈了很久，上将解释为什么不行：\n\n[[quote:1]]\n\n邻居的反应，他没有说错。布拉格和贝尔格莱德都宣布，哈布斯堡回到王座上，就等于开战。卡尔只好回了瑞士。不到三个星期，罗马尼亚也想好了，签了字。[[b]]为小协约国出力最多的，就是皇帝本人。[[/b]]\n\n10月20日，他又来了，这回坐的是飞机，还带着皇后齐塔。效忠他的军官把他送上装甲火车，开往布达佩斯。火车每站都停，好让百姓欢呼，让士兵宣誓。头八十公里，走了十个小时。\n\n布拉格动作快得多。还在夏天，马萨里克就交代过贝奈斯，卡尔要是再回来，马上动员。这时贝奈斯已经兼任总理了。10月24日，星期一，布拉格人在墙上看到了布告：二十五万预备役军人，前去报到。就在同一天，卡尔在布达佩斯城外认输了。\n\n动员照样进行。布告上写着，10月27日是动员第一天，很多人就以为，到那天去也不晚。也有人没被叫到，自己跑来报名，军队只好请他们回家，因为没有军装给他们穿。\n\n也是在24日和25日这两天，几个忠于卡尔的贵族在布拉格秘密开会，把欧洲的将来安排好了：德国、奥地利和巴伐利亚会倒向哈布斯堡，波兰人和意大利人会出兵，斯洛伐克会脱离，共和国会垮台。这次会议的报告，后来进了总统府的档案。[[b]]而他们的皇帝，这时已经被抓起来了。[[/b]]\n\n有一个地方出了大事。克拉斯利采靠近德国边境，城里几乎人人说德语，[[link:the-vote-they-could-not-cast-1919]]不少人仍然不认这个国家[[/link]]。10月27日，人群冲向派来的士兵，士兵开了枪。十四个平民死了。\n\n在布拉格的议会里，贝奈斯解释，为什么会有人敢这么试：\n\n[[quote:2]]\n\n军队没有马上解散，要等布达佩斯通过一条法律。1921年11月6日，匈牙利议会废掉了卡尔和他整个家族的王位。匈牙利还是王国，那把椅子还是空着。英国人把卡尔送到了马德拉岛。把死对头的皇帝[[link:the-congress-dances-1814]]送到岛上[[/link]]，是英国人的惯用伎俩。第二年春天，卡尔在那里病逝，三十四岁。\n\n1924年1月，“大”协约国里的法国，也跟捷克斯洛伐克签了条约。两国约好了两件事：安全受到威胁时，一起行动；哈布斯堡再回来时，也一起行动。[[b]]第二条，法国一直守得很好。[[/b]]",
+      "de": "Die Mächte, die den Weltkrieg gewonnen hatten, nannten sich die Entente. Im Frühjahr 1920 fiel einer Budapester Zeitung auf, dass drei Nachbarn Ungarns die Köpfe zusammensteckten: die Tschechoslowakei, Jugoslawien und Rumänien. Sie dachte sich einen Spottnamen aus: die Kleine Entente. [[b]]Den dreien gefiel er, und sie behielten ihn.[[/b]]\n\nSie verband eine Sorge. [[link:drawing-maps-in-paris-1919]]Jeder hatte ein Stück Ungarn bekommen[[/link]], und jeder rechnete damit, dass Ungarn es eines Tages zurückverlangen würde. Im August 1920 unterschrieb Außenminister Beneš in Belgrad den ersten Vertrag: Greift Ungarn den einen an, hilft der andere. Rumänien wollte es sich noch überlegen.\n\nUngarn selbst war ein sonderbares Land. Es hatte beschlossen, wieder ein Königreich zu sein, nur ohne König. Den leeren Thron hütete ein Admiral, Miklós Horthy, in einem Staat, der kein Meer mehr hatte. Der Letzte, der darauf gesessen hatte, [[link:closed-for-the-revolution-1918]]Kaiser Karl, dem 1918 sein Reich zerfallen war[[/link]], lebte in der Schweiz. Er hatte nie abgedankt und hielt es für selbstverständlich, dass der Admiral ihm nur den Platz freihielt.\n\nOstern 1921 kam er ihn holen. Er rasierte sich den Schnurrbart ab und fuhr mit einem spanischen Pass durch halb Europa, es soll der seines Gärtners gewesen sein. Am Ostersonntag, dem 27. März, stand er in Budapest. Die Horthys saßen beim Mittagessen. Nach den Memoiren eines Offiziers eilte der Adjutant des Reichsverwesers, Magasházy, herein und flüsterte ihm etwas ins Ohr, und Frau Horthy seufzte:\n\n[[quote:0]]\n\nDer Adjutant fügte gern hinzu, [[b]]der Reichsverweser habe seine Suppe aufgegessen, den Löffel hingelegt und sei erst dann zum König hinausgegangen.[[/b]] Er war allerdings bekannt für seine Geschichten. In Horthys eigenen Erinnerungen kommt keine Suppe vor. Dort umarmen sich die beiden und reden lange, und der Admiral erklärt, warum es nicht geht:\n\n[[quote:1]]\n\nMit den Nachbarn hatte er recht. Prag und Belgrad erklärten, ein Habsburger auf dem Thron bedeute Krieg. Karl kehrte in die Schweiz zurück, und keine drei Wochen später hatte Rumänien fertig überlegt und unterschrieb ebenfalls. [[b]]Niemand tat mehr für die Kleine Entente als der Kaiser.[[/b]]\n\nAm 20. Oktober versuchte er es noch einmal, diesmal mit dem Flugzeug und mit Kaiserin Zita. Treue Offiziere setzten ihn in einen Panzerzug nach Budapest. Der hielt an jeder Station, damit die Leute jubeln und die Soldaten schwören konnten. Für die ersten achtzig Kilometer brauchte er zehn Stunden.\n\nPrag war schneller. Schon im Sommer hatte Masaryk Beneš, der inzwischen auch Ministerpräsident war, gesagt, was zu tun sei, falls Karl wiederkäme: sofort mobilisieren. Am Montag, dem 24. Oktober, fanden die Prager die Bekanntmachungen an den Mauern. Eine Viertelmillion Reservisten sollte einrücken. Am selben Tag gab Karl vor Budapest auf.\n\nDie Mobilmachung lief trotzdem weiter. Die Bekanntmachung nannte den 27. Oktober als ersten Tag, und viele Männer verstanden das so, dass sie bis dahin Zeit hätten. Andere meldeten sich ungerufen und mussten heimgeschickt werden, weil es für sie keine Uniformen gab.\n\nAn denselben zwei Tagen, am 24. und 25. Oktober, trafen sich in Prag heimlich einige Adlige, die Karl treu geblieben waren, und regelten die Zukunft Europas. Deutschland, Österreich und Bayern schließen sich den Habsburgern an, Polen und Italiener greifen ein, die Slowakei fällt ab, und die Republik bricht zusammen. Ein Bericht darüber landete im Archiv der Präsidentenkanzlei. [[b]]Ihr Kaiser war inzwischen verhaftet.[[/b]]\n\nAn einem Ort ging es schlimm aus. In Kraslice, deutsch Graslitz, nahe der deutschen Grenze, wo fast alle Deutsch sprachen, [[link:the-vote-they-could-not-cast-1919]]sahen viele diesen Staat noch immer nicht als den ihren an[[/link]]. Am 27. Oktober wandte sich eine Menge gegen die Soldaten, die man geschickt hatte, und die Soldaten schossen. Vierzehn Zivilisten starben.\n\nIm Prager Parlament erklärte Beneš, warum das überhaupt jemand gewagt hatte:\n\n[[quote:2]]\n\nDie Armee blieb unter Waffen, bis Budapest ein Gesetz verabschiedete. Es nahm am 6. November 1921 Karl und seinem ganzen Haus den Thron. Ungarn blieb ein Königreich, und der Stuhl blieb leer. Die Briten brachten Karl auf die Insel Madeira. [[link:the-congress-dances-1814]]Einen feindlichen Kaiser auf eine Insel zu schaffen[[/link]], das war ein alter britischer Trick. Dort starb Karl im nächsten Frühjahr, mit vierunddreißig Jahren.\n\nIm Januar 1924 schloss auch Frankreich, eine der Mächte der großen Entente, einen eigenen Vertrag mit der Tschechoslowakei. Beide einigten sich auf zwei Dinge: gemeinsam zu handeln, wenn ihre Sicherheit bedroht wäre, und gemeinsam zu handeln, falls je ein Habsburger zurückkäme. [[b]]Das zweite Versprechen hat Frankreich immer sehr gut gehalten.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Dear Magasházy, at lunch at least, do leave my husband in peace.",
+          "cz": "Milý Magasházy, aspoň u oběda nechte mého muže na pokoji.",
+          "zh": "亲爱的毛高什哈齐，至少吃午饭的时候，让我丈夫清静清静吧。",
+          "de": "Lieber Magasházy, lassen Sie meinen Mann wenigstens beim Mittagessen in Ruhe."
+        },
+        "attribution": {
+          "en": "Magdolna Horthy, as told in the memoirs of Pál Prónay",
+          "cz": "Magdolna Horthyová, podle pamětí Pála Prónaye",
+          "zh": "霍尔蒂太太马格多尔娜，据普罗瑙伊·帕尔的回忆录",
+          "de": "Magdolna Horthy, nach den Memoiren von Pál Prónay"
+        }
+      },
+      {
+        "text": {
+          "en": "But Your Majesty should consider that the very moment I hand the reins of state over to the King, the armies of the neighbouring states will cross our frontiers.",
+          "cz": "Vaše Veličenstvo však nechť uváží, že v tom okamžiku, kdy předám otěže státu králi, překročí armády sousedních států naše hranice.",
+          "zh": "可是陛下要想一想：我把国家的缰绳交给国王的那一刻，邻国的军队就会越过我们的边境。",
+          "de": "Aber Eure Majestät mögen bedenken: In demselben Augenblick, in dem ich dem König die Zügel des Staates übergebe, werden die Armeen der Nachbarstaaten unsere Grenzen überschreiten."
+        },
+        "attribution": {
+          "en": "Miklós Horthy, Memoirs, 1953",
+          "cz": "Miklós Horthy, Paměti, 1953",
+          "zh": "霍尔蒂·米克洛什，《回忆录》，1953年",
+          "de": "Miklós Horthy, Erinnerungen, 1953"
+        }
+      },
+      {
+        "text": {
+          "en": "They are new states, and there was no confidence that they were firm and sufficiently prepared; people did not believe that the machinery of the new states, if I may put it that way, was properly running.",
+          "cz": "Jsou to nové státy, nebylo k nim důvěry, že jsou pevny a dostatečně připraveny; nevěřilo se, že ta mašinerie, abych se tak vyjádřil, nových států je dostatečně v chodu …",
+          "zh": "这些都是新国家，别人不相信它们站得稳、准备得好；他们不相信，新国家的这台机器，如果我可以这么说的话，已经真正转起来了……",
+          "de": "Es sind neue Staaten, und man hatte kein Vertrauen, dass sie fest und genügend vorbereitet seien; man glaubte nicht, dass die Maschinerie der neuen Staaten, wenn ich so sagen darf, richtig in Gang sei …"
+        },
+        "attribution": {
+          "en": "Edvard Beneš, Chamber of Deputies, 26 October 1921",
+          "cz": "Edvard Beneš, Poslanecká sněmovna, 26. října 1921",
+          "zh": "贝奈斯，众议院，1921年10月26日",
+          "de": "Edvard Beneš, Abgeordnetenhaus, 26. Oktober 1921"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "toskansky-palac",
+        "relation": {
+          "en": "The foreign ministry of the new republic, where Beneš had his office.",
+          "cz": "Ministerstvo zahraničí nové republiky, kde Beneš úřadoval.",
+          "zh": "新共和国的外交部，贝奈斯当年就在这里办公。",
+          "de": "Das Außenministerium der neuen Republik, in dem Beneš sein Büro hatte."
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "Beneš, who put the Little Entente together, in bronze.",
+          "cz": "Beneš, který dal Malou dohodu dohromady, v bronzu.",
+          "zh": "把小协约国拉到一起的贝奈斯，如今是一尊铜像。",
+          "de": "Beneš, der die Kleine Entente zusammenbrachte, in Bronze."
+        }
+      },
+      {
+        "slug": "zamek-brandys-nad-labem",
+        "relation": {
+          "en": "Karl and Zita lived here as a young couple, when he was an officer with the dragoons.",
+          "cz": "Tady bydleli Karel a Zita jako mladí manželé, když sloužil u dragounů.",
+          "zh": "卡尔年轻时在这里的龙骑兵团当军官，和齐塔新婚后就住在这座城堡。",
+          "de": "Hier lebten Karl und Zita als junges Paar, als er Offizier bei den Dragonern war."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "The parliament sat here in 1921, and here Beneš explained the mobilisation.",
+          "cz": "V roce 1921 tu zasedal parlament a Beneš tu vysvětloval mobilizaci.",
+          "zh": "1921年，议会就在这里开会，贝奈斯在这里解释为什么要动员。",
+          "de": "1921 tagte hier das Parlament, und hier erklärte Beneš die Mobilmachung."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Left: Budapest, Easter 1921. Karl wants his throne back, Horthy goes on with his soup. Right: Prague, 1924. France gives its word, hand on heart. Beneš, pen in hand, looks up at the speaker, with Romania and Yugoslavia beside him.",
+        "cz": "Vlevo: Budapešť, Velikonoce 1921. Karel chce zpátky svůj trůn, Horthy jí dál polévku. Vpravo: Praha 1924. Francie dává své slovo s rukou na srdci. Beneš s perem v ruce vzhlíží k řečníkovi, vedle něj sedí Rumunsko a Jugoslávie.",
+        "zh": "左：1921年复活节，布达佩斯。卡尔来要回王座，霍尔蒂接着喝汤。右：1924年，布拉格。法国人手按胸口，郑重担保。贝奈斯握着笔，抬头看着他，旁边坐着罗马尼亚和南斯拉夫的代表。",
+        "de": "Links: Budapest, Ostern 1921. Karl will seinen Thron zurück, Horthy isst seine Suppe weiter. Rechts: Prag, 1924. Frankreich gibt sein Wort, die Hand auf dem Herzen. Beneš, die Feder in der Hand, blickt zum Redner auf, neben ihm Rumänien und Jugoslawien."
+      }
+    ],
+    "images": [
+      "/history/let-him-finish-his-soup-1921.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Little_Entente",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1921",
+          "description": {
+            "en": "The emperor who wanted his crown back (The Great War, YouTube)",
+            "cz": "Císař, který chtěl zpátky svou korunu (The Great War, YouTube, anglicky)",
+            "zh": "想要回王冠的皇帝（The Great War，YouTube，英语）",
+            "de": "Der Kaiser, der seine Krone zurückwollte (The Great War, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=hqgcDHCvk9I"
+        },
+        {
+          "label": "1921: Karl",
+          "description": {
+            "en": "Both attempts, hour by hour, soup included (Wikipedia, in English)",
+            "cz": "Oba pokusy hodinu po hodině, i s polévkou (Wikipedie, anglicky)",
+            "zh": "两次回国的详细经过，连汤也有（维基百科，英语）",
+            "de": "Beide Versuche, Stunde für Stunde, samt Suppe (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Charles_IV_of_Hungary%27s_attempts_to_retake_the_throne"
+        },
+        {
+          "label": "Karl I",
+          "description": {
+            "en": "The last emperor: his whole life, from archduke to Madeira (Wikipedia, in English)",
+            "cz": "Poslední císař: celý jeho život, od arcivévody po Madeiru (Wikipedie, anglicky)",
+            "zh": "末代皇帝卡尔的一生，从大公到马德拉岛（维基百科，英语）",
+            "de": "Der letzte Kaiser: sein ganzes Leben, vom Erzherzog bis Madeira (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Charles_I_of_Austria"
+        }
+      ]
+    },
+    "artefacts": [
+      {
+        "src": "/history/let-him-finish-his-soup-1921-map.webp",
+        "caption": {
+          "en": "The Little Entente in 1921: Czechoslovakia, Romania and Yugoslavia, with Hungary in the middle. Only in the west does it have another neighbour, Austria.",
+          "cz": "Malá dohoda v roce 1921: Československo, Rumunsko a Jugoslávie, uprostřed Maďarsko. Jen na západě má ještě jiného souseda, Rakousko.",
+          "zh": "1921年的小协约国：捷克斯洛伐克、罗马尼亚和南斯拉夫，中间围着匈牙利。只有西边，它还挨着另一个邻居奥地利。",
+          "de": "Die Kleine Entente 1921: die Tschechoslowakei, Rumänien und Jugoslawien, in der Mitte Ungarn. Nur im Westen hat es noch einen anderen Nachbarn, Österreich."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "the-tickets-were-already-printed-1920",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1920.88,
+    "year": {
+      "en": "16 November 1920",
+      "cz": "16. listopadu 1920",
+      "zh": "1920年11月16日",
+      "de": "16. November 1920"
+    },
+    "title": {
+      "en": "The Tickets Were Already Printed",
+      "cz": "Lístky už byly vytištěné",
+      "zh": "票早就印好了",
+      "de": "Die Karten waren schon gedruckt"
+    },
+    "hookLine": {
+      "en": "In the afternoon the Germans were rehearsing in their theatre. In the evening the Czechs were playing in it.",
+      "cz": "Odpoledne v divadle zkoušeli Němci. Večer v něm hráli Češi.",
+      "zh": "下午，德意志人还在自己的剧院里排练。到了晚上，台上演的已经是捷克语的戏。",
+      "de": "Am Nachmittag probten in dem Theater die Deutschen. Am Abend spielten darin die Tschechen."
+    },
+    "summary": {
+      "en": "[[link:my-praguers-understand-me-1787]]Mozart conducted the first Don Giovanni[[/link]] in the Estates Theatre, and [[link:where-is-my-home-1834]]the Czech anthem was first sung[[/link]] there. For a long time both languages shared it: Germans in the evening, Czechs when there was a free afternoon. In 1862 the Czech actors moved out, and the old house was left to the Germans. In 1888 they built themselves a second one, today's State Opera. The Czechs had the National Theatre, where drama, opera and ballet all waited for the same stage.\n\nThen came the republic, and the sum looked wrong: two theatres for the Germans, one for the Czechs. But the German director, Leopold Kramer, had a lease until 1928, and President Masaryk assured him in person that nobody would seize his theatre. To the Czech actors he promised five million crowns towards a new one. [[b]]They would have to wait for that. The old one was already standing.[[/b]]\n\nIn the autumn of 1920 statues were falling in the border towns. In Cheb, Czech soldiers pulled down Emperor Joseph II, and angry Germans damaged the Czech school. On 16 November a crowd met on Wenceslas Square to protest. Afterwards some 1,500 people marched to the Estates Theatre, with former legionaries at the front, many still in uniform.\n\nInside, the Germans were rehearsing. Kramer and his stage director were led out into the street. Seats were smashed, and nearly two hundred thousand crowns disappeared from the building. Someone hung out Czechoslovak flags, borrowed from the houses next door. At a quarter past four the police rang the president's office:\n\n[[quote:0]]\n\nAround six the box office opened. That same evening the National Theatre company played Smetana's Bartered Bride to a full house, with the mayor of Prague in the audience. The tickets bore a date: 28 October. [[b]]For something that had just happened by itself, it had been printed remarkably early.[[/b]]\n\nMasaryk did not go. At twenty past six he had the defence minister told to send the legionary generals to their men at once and set their heads straight:\n\n[[quote:1]]\n\nEveryone in Prague knew what he meant: [[link:two-hours-1620]]the White Mountain, 1620[[/link]]. The generals did not get far. The crowd had already forced its way into the German newspapers. The next day it surrounded parliament, chased the mounted police away and demanded that two German deputies be handed over. One was Lodgman, [[link:now-everyone-is-here-1920]]who had said in June that the laws did not bind the Germans[[/link]].\n\nBy then it was no longer only about Germans. Many of Prague's Jews spoke German, and the hatred now turned on them. In Vinohrady the library of the synagogue was wrecked. In those days Franz Kafka wrote to Milena Jesenská in Vienna:\n\n[[quote:2]]\n\nAfter a few days the streets were quiet. Other occupied buildings were given back, the theatre was not. Most parties condemned the way it had been taken, but in January the ministers agreed that returning it was too great a political risk. There was a trial. The accused said they had taken the theatre in order to protect it from the crowd. After fifteen months they were acquitted.\n\nThat left the president's five million. The Czechs still wanted a modern theatre. He dictated his answer to his secretary in June 1921:\n\n[[quote:3]]\n\nNo such agreement came, and neither did the money. Meanwhile the actors had had a look around: the house was run-down and cramped, with no room for modern machinery. Jaroslav Kvapil of the ministry of education, who had wanted it for them himself, later admitted that the trouble and the expense would have paid for a new theatre. [[b]]The Czechs had won an old theatre and lost a new one.[[/b]]\n\nMasaryk is said never to have set foot in the Estates Theatre again. In 1928, the year the lease would have run out, he awarded Leopold Kramer the Order of the White Lion.",
+      "cz": "Ve Stavovském divadle [[link:my-praguers-understand-me-1787]]dirigoval Mozart prvního Dona Giovanniho[[/link]] a [[link:where-is-my-home-1834]]poprvé tu zazněla česká hymna[[/link]]. Dlouho se o ně dělily oba jazyky: večer Němci, Češi, když zbylo volné odpoledne. V roce 1862 se čeští herci odstěhovali a starý dům zůstal Němcům. V roce 1888 si k němu postavili druhý, dnešní Státní operu. Češi měli Národní divadlo, kde se o jedno jeviště přetahovala činohra, opera i balet.\n\nPak přišla republika a počty najednou neseděly: Němci dvě divadla, Češi jedno. Jenže německý ředitel Leopold Kramer měl nájemní smlouvu do roku 1928 a prezident Masaryk ho osobně ujistil, že mu divadlo nikdo nezabere. Českým hercům slíbil pět milionů korun na nové. [[b]]Na to by se muselo čekat. Staré už stálo.[[/b]]\n\nNa podzim 1920 padaly v pohraničních městech sochy. V Chebu strhli čeští vojáci císaře Josefa II. a rozzlobení Němci poničili českou školu. Šestnáctého listopadu se proto na Václavském náměstí sešel protestní tábor lidu. Po něm vytáhlo asi 1500 lidí ke Stavovskému divadlu, v čele s legionáři, často ještě v uniformách.\n\nUvnitř Němci zrovna zkoušeli. Kramera a jeho režiséra vyvedli na ulici. V hledišti se rozbíjel nábytek a z budovy zmizelo skoro dvě stě tisíc korun. Někdo vyvěsil československé vlajky, vypůjčené ze sousedních domů. Ve čtvrt na pět volala policie do prezidentské kanceláře:\n\n[[quote:0]]\n\nKolem šesté otevřela pokladna. Ještě ten večer hrál soubor Národního divadla Smetanovu Prodanou nevěstu, bylo vyprodáno a v hledišti seděl pražský primátor. Na lístcích stálo datum: 28. října. [[b]]Na věc, která se semlela jen tak sama, je vytiskli pozoruhodně brzy.[[/b]]\n\nMasaryk nepřišel. Ve dvacet minut po šesté nechal ministrovi obrany vyřídit, ať pošle legionářské generály ihned mezi jejich lidi, aby jim napravili hlavu:\n\n[[quote:1]]\n\nV Praze každý věděl, co myslí: [[link:two-hours-1620]]Bílou horu roku 1620[[/link]]. Generálové toho moc nesvedli. Dav už mezitím vnikl do německých redakcí. Druhý den obklíčil parlament, rozehnal jízdní policii a žádal, aby mu vydali dva německé poslance. Jedním byl Lodgman, [[link:now-everyone-is-here-1920]]který v červnu prohlásil, že zákony Němce nezavazují[[/link]].\n\nTo už dávno nešlo jen o Němce. Mnoho pražských Židů mluvilo německy a nenávist se teď obrátila proti nim. Na Vinohradech byla zničena knihovna synagogy. V těch dnech psal Franz Kafka Mileně Jesenské do Vídně:\n\n[[quote:2]]\n\nZa pár dní byl v ulicích klid. Jiné obsazené budovy se vrátily, divadlo ne. Většina stran způsob záboru odsoudila, ale v lednu se ministři shodli, že vrátit ho by bylo příliš velké politické riziko. Došlo i na soud. Obžalovaní uvedli, že divadlo zabrali, aby ho ochránili před davem. Po patnácti měsících je osvobodili.\n\nZbývalo prezidentových pět milionů. Češi totiž pořád chtěli moderní divadlo. Odpověď nadiktoval v červnu 1921 svému tajemníkovi:\n\n[[quote:3]]\n\nDohoda nepřišla a peníze taky ne. Herci se mezitím v domě porozhlédli: byl sešlý, těsný a moderní technika se do něj nevešla. Jaroslav Kvapil z ministerstva školství, který jim ho sám chtěl opatřit, později uznal, že za všechny ty nesnáze a výdaje se dalo pořídit divadlo nové. [[b]]Češi získali staré divadlo a přišli o nové.[[/b]]\n\nMasaryk prý do Stavovského divadla už nikdy nevkročil. V roce 1928, kdy by nájemní smlouva vypršela, udělil Leopoldu Kramerovi Řád bílého lva.",
+      "zh": "庄园剧院里，[[link:my-praguers-understand-me-1787]]莫扎特指挥过《唐璜》的首演[[/link]]，[[link:where-is-my-home-1834]]捷克国歌也是在这里头一回唱响的[[/link]]。很长时间里，两种语言合用这座剧院：晚上归德语，捷克语等下午有空再演。1862年，捷克演员搬了出去，老房子就留给了德意志人。1888年，德意志人又自己盖了一座，就是今天的国家歌剧院。捷克人有国家剧院，话剧、歌剧和芭蕾舞，全挤在一个台上。\n\n共和国来了，大家一算，觉得不对：德意志人两座剧院，捷克人一座。可是德语剧团的经理克拉默手里有租约，租到1928年。马萨里克总统还当面向他保证，没有人会来占他的剧院。捷克演员这边，总统答应出五百万克朗，帮他们盖一座新的。[[b]]新的要等，旧的已经在那儿了。[[/b]]\n\n1920年秋天，边境的城镇里，雕像一座座倒下。在海布，捷克士兵拉倒了皇帝约瑟夫二世的像，愤怒的德意志人就砸了捷克学校。11月16日，人们在瓦茨拉夫广场集会抗议。散会以后，大约一千五百人朝庄园剧院走去，领头的是军团老兵，很多人还穿着军装。\n\n里面正在排练。克拉默和他的导演被带到了街上。观众席的椅子被砸了，将近二十万克朗也被拿走了。有人在楼上挂出捷克斯洛伐克国旗，是跟隔壁几家借的。四点一刻，警察给总统办公室打来电话：\n\n[[quote:0]]\n\n六点左右，售票处开门了。当天晚上，国家剧院的人就在这里演了斯美塔那的《被出卖的新嫁娘》，座无虚席，布拉格市长也来了。戏票上印着日期：10月28日。[[b]]一件临时发生的事，票倒是早早就印好了。[[/b]]\n\n马萨里克没有去。六点二十分，他让人转告国防部长：马上派军团的将军们去见那些老兵，把他们的脑袋摆正：\n\n[[quote:1]]\n\n布拉格人都明白他指的是什么：[[link:two-hours-1620]]1620年的白山之战[[/link]]。将军们没起多大作用。人群已经闯进了德语报社。第二天，他们又包围议会，把骑警赶得到处跑，要求交出两名德意志议员。其中一个是洛奇曼，[[link:now-everyone-is-here-1920]]6月说法律管不着德意志人的就是他[[/link]]。\n\n这时候，早已不只是冲着德意志人了。布拉格的犹太人有不少说德语，仇恨又落到了他们头上。维诺赫拉迪犹太会堂的图书室被毁了。那几天，卡夫卡给维也纳的米莱娜写信：\n\n[[quote:2]]\n\n几天以后，街上平静了。别的房子都还了，剧院没有还。大多数政党都谴责这种抢法，可到了1月，部长们一致认为，还回去的政治风险太大。官司也打了。被告说，他们接管剧院，是为了保护它不受人群破坏。审了十五个月，无罪。\n\n还剩下总统的那五百万。捷克人还是想要一座现代的新剧院。1921年6月，他口授了一份答复，让秘书记下来：\n\n[[quote:3]]\n\n这样的协议没有谈成，钱也就没有给。演员们这时已经把房子里里外外看了一遍：又旧又挤，现代的舞台设备根本装不下。教育部的克瓦皮尔当初也想替他们弄到这座剧院，后来他承认，惹出这么多麻烦，花掉这么多钱，都够盖一座新的了。[[b]]捷克人得到了一座旧剧院，丢掉了一座新剧院。[[/b]]\n\n据说，马萨里克从此再也没有踏进庄园剧院。1928年，本来是租约到期的那一年，他给克拉默颁了一枚白狮勋章。",
+      "de": "Im Ständetheater [[link:my-praguers-understand-me-1787]]dirigierte Mozart den ersten Don Giovanni[[/link]], und [[link:where-is-my-home-1834]]hier erklang zum ersten Mal die tschechische Hymne[[/link]]. Lange teilten sich beide Sprachen das Haus: abends die Deutschen, die Tschechen, wenn ein Nachmittag frei war. 1862 zogen die tschechischen Schauspieler aus, und das alte Haus blieb den Deutschen. 1888 bauten sie sich ein zweites, die heutige Staatsoper. Die Tschechen hatten das Nationaltheater, in dem sich Schauspiel, Oper und Ballett eine Bühne teilten.\n\nDann kam die Republik, und die Rechnung ging nicht mehr auf: zwei Theater für die Deutschen, eines für die Tschechen. Aber der deutsche Direktor Leopold Kramer hatte einen Pachtvertrag bis 1928, und Präsident Masaryk versicherte ihm persönlich, dass ihm niemand das Theater wegnehmen werde. Den tschechischen Schauspielern versprach er fünf Millionen Kronen für ein neues. [[b]]Darauf hätte man warten müssen. Das alte stand schon.[[/b]]\n\nIm Herbst 1920 stürzten in den Grenzstädten die Denkmäler. In Cheb, deutsch Eger, rissen tschechische Soldaten Kaiser Joseph II. vom Sockel, und aufgebrachte Deutsche beschädigten die tschechische Schule. Am 16. November versammelte sich auf dem Wenzelsplatz eine Protestkundgebung. Danach zogen rund 1500 Menschen zum Ständetheater, voran Legionäre, viele noch in Uniform.\n\nDrinnen probten die Deutschen gerade. Kramer und sein Regisseur wurden auf die Straße geführt. Im Zuschauerraum ging Mobiliar zu Bruch, und fast zweihunderttausend Kronen verschwanden aus dem Haus. Jemand hängte tschechoslowakische Fahnen hinaus, geliehen aus den Nachbarhäusern. Um Viertel nach vier rief die Polizei in der Präsidentenkanzlei an:\n\n[[quote:0]]\n\nGegen sechs öffnete die Kasse. Noch am selben Abend spielte das Ensemble des Nationaltheaters Smetanas Verkaufte Braut vor vollem Haus, und im Publikum saß der Prager Oberbürgermeister. Auf den Karten stand ein Datum: 28. Oktober. [[b]]Für etwas, das sich ganz von selbst ergeben hatte, waren sie erstaunlich früh gedruckt.[[/b]]\n\nMasaryk kam nicht. Um zwanzig nach sechs ließ er dem Verteidigungsminister ausrichten, er möge die Generäle der Legion sofort zu ihren Leuten schicken, damit sie ihnen den Kopf zurechtrückten:\n\n[[quote:1]]\n\nIn Prag wusste jeder, was er meinte: [[link:two-hours-1620]]den Weißen Berg von 1620[[/link]]. Die Generäle richteten nicht viel aus. Die Menge war da schon in die deutschen Zeitungsredaktionen eingedrungen. Am nächsten Tag umstellte sie das Parlament, jagte die berittene Polizei davon und verlangte die Herausgabe zweier deutscher Abgeordneter. Einer war Lodgman, [[link:now-everyone-is-here-1920]]der im Juni erklärt hatte, die Gesetze bänden die Deutschen nicht[[/link]].\n\nDa ging es längst nicht mehr nur um Deutsche. Viele Prager Juden sprachen Deutsch, und der Hass richtete sich nun gegen sie. In Vinohrady wurde die Bibliothek der Synagoge verwüstet. In jenen Tagen schrieb Franz Kafka an Milena Jesenská in Wien:\n\n[[quote:2]]\n\nNach ein paar Tagen war es auf den Straßen ruhig. Andere besetzte Gebäude wurden zurückgegeben, das Theater nicht. Die meisten Parteien verurteilten die Art und Weise, doch im Januar waren sich die Minister einig, dass eine Rückgabe politisch zu riskant sei. Es kam zum Prozess. Die Angeklagten erklärten, sie hätten das Theater übernommen, um es vor der Menge zu schützen. Nach fünfzehn Monaten wurden sie freigesprochen.\n\nBlieben die fünf Millionen des Präsidenten. Denn ein modernes Theater wollten die Tschechen noch immer. Im Juni 1921 diktierte er seinem Sekretär die Antwort:\n\n[[quote:3]]\n\nDie Einigung kam nicht und das Geld auch nicht. Die Schauspieler hatten sich inzwischen im Haus umgesehen: Es war heruntergekommen und eng, und moderne Bühnentechnik passte nicht hinein. Jaroslav Kvapil vom Schulministerium, der es ihnen selbst hatte verschaffen wollen, räumte später ein, für all den Ärger und die Kosten hätte man ein neues Theater haben können. [[b]]Die Tschechen hatten ein altes Theater gewonnen und ein neues verloren.[[/b]]\n\nMasaryk soll das Ständetheater nie wieder betreten haben. 1928, in dem Jahr, in dem der Pachtvertrag ausgelaufen wäre, verlieh er Leopold Kramer den Orden des Weißen Löwen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "After the occupation the actors Deyl and Nový were called in. They spoke to the people from the balcony and calmed them, telling them not to destroy anything, since it would fall to them anyway. The police have the impression that the actors knew all about it.",
+          "cz": "Po obsazení zavoláni byli herci Deyl a Nový, kteří z balkonu k lidu mluvili a jej uklidňovali, aby nic neničil, ježto jim to beztoho připadne. Policie má dojem, že herci o tom všem věděli.",
+          "zh": "占领之后，叫来了演员戴尔和诺维。他们在阳台上对群众讲话，安抚大家，叫大家什么都别砸，反正这些早晚都是他们的。警方的印象是，演员们事先全都知道。",
+          "de": "Nach der Besetzung wurden die Schauspieler Deyl und Nový gerufen, die vom Balkon zu den Leuten sprachen und sie beruhigten, sie sollten nichts zerstören, da es ihnen ohnehin zufallen werde. Die Polizei hat den Eindruck, dass die Schauspieler von allem gewusst haben."
+        },
+        "attribution": {
+          "en": "Record of a telephone call from police headquarters, 16 November 1920, 4.15 pm",
+          "cz": "Záznam telefonátu z policejního ředitelství, 16. listopadu 1920, 16.15",
+          "zh": "警察总局来电记录，1920年11月16日下午4点15分",
+          "de": "Aufzeichnung eines Anrufs der Polizeidirektion, 16. November 1920, 16.15 Uhr"
+        }
+      },
+      {
+        "text": {
+          "en": "Let them tell them that by acting like this they will shatter the state and bring it back to where we were 300 years ago.",
+          "cz": "Ať jim řeknou, že takovýmto jednáním rozruší stát a přivedou to tam, kde jsme byli před 300 roky.",
+          "zh": "告诉他们，这样干会把国家搞垮，把我们带回三百年前的老地方。",
+          "de": "Sie sollen ihnen sagen, dass sie mit solchem Handeln den Staat zerrütten und es dahin bringen, wo wir vor 300 Jahren waren."
+        },
+        "attribution": {
+          "en": "Order of President Masaryk, 16 November 1920, 6.20 pm",
+          "cz": "Rozkaz prezidenta Masaryka, 16. listopadu 1920, 18.20",
+          "zh": "马萨里克总统的命令，1920年11月16日傍晚6点20分",
+          "de": "Anordnung von Präsident Masaryk, 16. November 1920, 18.20 Uhr"
+        }
+      },
+      {
+        "text": {
+          "en": "I spend every afternoon out in the streets now, bathing in hatred of the Jews. … Isn't it the natural thing to leave a place where one is so hated?",
+          "cz": "Celá odpoledne teď trávím v ulicích a koupu se v nenávisti k Židům. … Není to samozřejmé, že člověk odejde odtud, kde ho tak nenávidí?",
+          "zh": "这些天，我整个下午都在街上，泡在对犹太人的仇恨里。……一个地方这样恨你，离开它，难道不是理所当然的吗？",
+          "de": "Die ganzen Nachmittage bin ich jetzt auf den Gassen und bade im Judenhaß. … Ist es nicht das Selbstverständliche, daß man von dort weggeht, wo man so gehaßt wird?"
+        },
+        "attribution": {
+          "en": "Franz Kafka to Milena Jesenská, November 1920",
+          "cz": "Franz Kafka Mileně Jesenské, listopad 1920",
+          "zh": "弗朗茨·卡夫卡致米莱娜·耶森斯卡，1920年11月",
+          "de": "Franz Kafka an Milena Jesenská, November 1920"
+        }
+      },
+      {
+        "text": {
+          "en": "I stand by what I said. I will give the money only if a decent agreement with the Germans is reached about the Estates Theatre.",
+          "cz": "Trvám na tom, co jsem řekl. Peníze dám jen, docílí-li se slušná dohoda s Němci o Stavovském divadle.",
+          "zh": "我说过的话，我坚持。只有就庄园剧院跟德意志人达成一个像样的协议，我才出这笔钱。",
+          "de": "Ich bleibe bei dem, was ich gesagt habe. Das Geld gebe ich nur, wenn mit den Deutschen eine anständige Einigung über das Ständetheater erzielt wird."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk, 17 June 1921",
+          "cz": "T. G. Masaryk, 17. června 1921",
+          "zh": "托·加·马萨里克，1921年6月17日",
+          "de": "T. G. Masaryk, 17. Juni 1921"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "The theatre itself, a stage of the National Theatre ever since that evening.",
+          "cz": "Divadlo, o které šlo. Od toho večera v něm hraje Národní divadlo.",
+          "zh": "就是这座剧院。从那天晚上起，国家剧院的人开始在这里演戏。",
+          "de": "Das Theater, um das es ging. Seit jenem Abend spielt hier das Nationaltheater."
+        }
+      },
+      {
+        "slug": "state-opera",
+        "relation": {
+          "en": "The other German theatre. The Germans kept this one.",
+          "cz": "Druhé německé divadlo. To Němcům zůstalo.",
+          "zh": "德意志人的另一座剧院，这座他们留住了。",
+          "de": "Das andere deutsche Theater. Dieses blieb den Deutschen."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "For drama, opera and ballet there was only this one stage.",
+          "cz": "Činohra, opera i balet tu měly jediné jeviště.",
+          "zh": "话剧、歌剧和芭蕾舞，当时全挤在这一个舞台上。",
+          "de": "Schauspiel, Oper und Ballett hatten hier nur eine einzige Bühne."
+        }
+      },
+      {
+        "slug": "slovansky-dum",
+        "relation": {
+          "en": "Then the German Casino. From the theatre the crowd came here and threw out busts of the emperors.",
+          "cz": "Tehdy Německé kasino. Dav sem přišel od divadla a vyházel sochy císařů.",
+          "zh": "当时是德意志俱乐部。人群离开剧院就来了这里，把皇帝的塑像扔了出去。",
+          "de": "Damals das Deutsche Kasino. Vom Theater zog die Menge hierher und warf die Kaiserbüsten hinaus."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "Parliament sat here in 1920. On 17 November the crowd surrounded it.",
+          "cz": "V roce 1920 tu zasedal parlament. Sedmnáctého listopadu ho dav obklíčil.",
+          "zh": "1920年，议会就在这里开会。11月17日，它被人群包围了。",
+          "de": "1920 tagte hier das Parlament. Am 17. November umstellte es die Menge."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "16 November 1920, about six in the evening. The box office of the Estates Theatre is open and Czech theatregoers are buying tickets for The Bartered Bride. Upstairs a borrowed flag goes up. In the street stands Leopold Kramer, whose company was still rehearsing here that afternoon.",
+        "cz": "16. listopadu 1920, kolem šesté večer. Pokladna Stavovského divadla otevřela a české publikum kupuje lístky na Prodanou nevěstu. Nahoře se věší vypůjčená vlajka. Na ulici stojí Leopold Kramer, jehož soubor tu ještě odpoledne zkoušel.",
+        "zh": "1920年11月16日，傍晚六点左右。庄园剧院的售票处开了，捷克观众来买《被出卖的新嫁娘》的票，楼上正在挂借来的国旗。街对面站着经理克拉默，他的剧团下午还在里面排练。",
+        "de": "16. November 1920, gegen sechs Uhr abends. Die Kasse des Ständetheaters ist offen, und das tschechische Publikum kauft Karten für die Verkaufte Braut. Oben wird eine geliehene Fahne aufgehängt. Auf der Straße steht Leopold Kramer, dessen Ensemble hier am Nachmittag noch geprobt hat."
+      }
+    ],
+    "images": [
+      "/history/the-tickets-were-already-printed-1920.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Estates_Theatre",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Estates Theatre",
+          "description": {
+            "en": "Inside the Estates Theatre, backstage included (The Sound Travels, YouTube)",
+            "cz": "Uvnitř Stavovského divadla, i v zákulisí (The Sound Travels, YouTube, anglicky)",
+            "zh": "走进庄园剧院，连后台也看得到（The Sound Travels，YouTube，英语）",
+            "de": "Im Ständetheater, auch hinter der Bühne (The Sound Travels, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=4m5_OpRGagk"
+        },
+        {
+          "label": "Zábor",
+          "description": {
+            "en": "The National Theatre looks back at the takeover, in the theatre itself (YouTube, in Czech)",
+            "cz": "Národní divadlo se k záboru vrací přímo na místě činu (YouTube)",
+            "zh": "国家剧院在这座剧院里，重新讲述当年的那次强占（YouTube，捷克语）",
+            "de": "Das Nationaltheater erinnert am Ort des Geschehens an die Besetzung (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=0B0TWnkqayE"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "then-call-them-robots-1921",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1921.07,
+    "year": {
+      "en": "25 January 1921",
+      "cz": "25. ledna 1921",
+      "zh": "1921年1月25日",
+      "de": "25. Januar 1921"
+    },
+    "title": {
+      "en": "Then Call Them Robots",
+      "cz": "Tak jim řekni roboti",
+      "zh": "那就叫机器人吧",
+      "de": "Dann nenn sie Roboter"
+    },
+    "hookLine": {
+      "en": "One of the most famous words in the world was mumbled in Prague, by a painter with a brush in his mouth.",
+      "cz": "Jedno z nejslavnějších slov na světě zamumlal v Praze malíř se štětcem v ústech.",
+      "zh": "全世界最出名的词之一，是布拉格的一位画家咬着画笔，含含糊糊说出来的。",
+      "de": "Eines der berühmtesten Wörter der Welt murmelte in Prag ein Maler mit einem Pinsel im Mund."
+    },
+    "summary": {
+      "en": "Prague, 1920. The writer Karel Čapek was thirty, and he had just had an idea for a play. While it was still warm he ran with it to his brother Josef. Josef was a painter. He was standing at his easel, painting away, with a second brush between his teeth. Karel later described the scene in the newspaper:\n\n[[quote:0]]\n\nEvery Czech knew where the word came from. “Robota” was the unpaid work that peasants had owed their lords for centuries. [[link:the-peasants-had-already-stopped-1848]]In 1848 they were finally rid of it.[[/link]] [[b]]Now it was coming back to work, under a new name.[[/b]]\n\nThe play was called “R.U.R.”, short for Rossum's Universal Robots. On a distant island stands a factory that makes artificial workers. They are not made of tin. They look exactly like people, and the stuff they are made of is mixed in kneading troughs, a thousand robots at a time. On the wall of the office hang advertisements: “The cheapest labour: Rossum's Robots” and “Everyone should buy a robot of his own!”\n\nA young lady, Helena, arrives on behalf of the League of Humanity to set the robots free. The director introduces his typist. She says politely that she is a robot. Helena does not believe a word of it: the poor girl has been forced to advertise. Then several gentlemen come in. Helena calls them brothers and promises them that two hundred thousand people stand behind them. At last the director has to interrupt:\n\n[[quote:1]]\n\nAfter that it stops being funny. The robots do all the work, people have nothing left to do, and children are no longer born. Then the robots are given weapons, and one day they turn them on their makers. They spare a single man, an old builder, because he works with his hands like they do. In the end he meets two robots who are each ready to die for the other. He opens the door and lets them go, like Adam and Eve.\n\nThe National Theatre in Prague was to play it first, but it had to put the premiere off until 25 January 1921. It wrote to the amateur company in Hradec Králové, asking them to wait as well. The amateurs said that no letter had come, and on 2 January they went ahead. [[b]]The word robot was first spoken on a stage by people who did it as a hobby.[[/b]] What became of the letter is still not known.\n\nIn Prague Josef designed the costumes. The play was such a success that one evening, they say, even the author could not get a ticket. Only when it was finished did he notice that [[link:the-emperor-behind-the-curtain-1592]]Prague had already had one of these[[/link]]: a servant of clay, tremendously strong, who one day got out of hand.\n\n[[quote:2]]\n\nIn the same year another Prague writer began to publish his novel. His hero [[link:svejk-goes-to-the-front-1915]]also carried out every order[[/link]], and the army could do nothing with him. [[b]]It seems there is more than one way to rebel.[[/b]]\n\nThe robots reached New York in 1922 and London in 1923. In 1928 the Duke of York was to open an exhibition in London, but he cancelled. The organisers built a man of tin instead. He stood up, bowed and gave a speech, and on his chest were the letters R.U.R. Čapek's robots had been flesh and blood. The world preferred them in tin.\n\nBy 1933 the word was in the Oxford dictionary. Karel took the opportunity to pay an old debt. He wrote that the author of the play had not invented the word at all, he had only brought it into the world. [[b]]It came from a man who was not even listening properly, and who had a brush in his mouth.[[/b]]",
+      "cz": "Praha, 1920. Spisovateli Karlu Čapkovi bylo třicet a právě dostal nápad na hru. Ještě za tepla s ním běžel za bratrem Josefem. Josef byl malíř. Stál u štaflí, maloval, až to šustělo, a další štětec držel v zubech. Karel tu scénu později popsal v novinách:\n\n[[quote:0]]\n\nKaždý Čech věděl, odkud to slovo pochází. Robota byla práce, kterou sedláci po staletí zadarmo odváděli vrchnosti. [[link:the-peasants-had-already-stopped-1848]]V roce 1848 se jí konečně zbavili.[[/link]] [[b]]Teď se vracela do práce, jen s jinou koncovkou.[[/b]]\n\nHra se jmenovala „R.U.R.“, tedy Rossum's Universal Robots. Na vzdáleném ostrově stojí továrna na umělé dělníky. Nejsou z plechu. Vypadají přesně jako lidé a látka na ně se míchá v dížích jako těsto, vždy na tisíc robotů najednou. V kanceláři visí na zdi reklamy: „Nejlacinější práce: Rossumovi Roboti“ a „Každý si kup svého Robota!“\n\nPřijíždí mladá dáma Helena a jménem Ligy humanity chce roboty osvobodit. Ředitel jí představí svou písařku. Ta zdvořile říká, že je robot. Helena jí nevěří ani slovo: chuděru donutili dělat reklamu. Pak vejde několik pánů. Helena je oslovuje bratři a slibuje jim, že za nimi stojí dvě stě tisíc lidí. Ředitel ji nakonec musí přerušit:\n\n[[quote:1]]\n\nPak přestává legrace. Roboti udělají všechnu práci, lidem nezbývá nic na práci a děti se přestávají rodit. Roboti dostanou zbraně a jednoho dne je obrátí proti svým tvůrcům. Ušetří jediného člověka, starého stavitele, protože pracuje rukama jako oni. Nakonec potká dva roboty, z nichž každý je ochoten za druhého zemřít. Otevře jim dveře a nechá je jít, jako Adama a Evu.\n\nPrvní měla hru uvést činohra Národního divadla, musela však premiéru odložit na 25. ledna 1921. Napsala proto ochotníkům do Hradce Králové, ať také počkají. Ochotníci řekli, že žádný dopis nepřišel, a 2. ledna hráli. [[b]]Slovo robot tak na jevišti poprvé vyslovili lidé, kteří hráli jen pro radost.[[/b]] Kam se dopis poděl, se neví dodnes.\n\nV Praze navrhl kostýmy Josef. Hra měla takový úspěch, že jednou prý nesehnal lístek ani autor. Teprve když byla hotová, si všiml, že [[link:the-emperor-behind-the-curtain-1592]]jednoho takového už Praha měla[[/link]]: sluhu z hlíny, neobyčejně silného, který se jednoho dne vymkl z rukou.\n\n[[quote:2]]\n\nV témže roce začal svůj román vydávat jiný pražský spisovatel. Jeho hrdina [[link:svejk-goes-to-the-front-1915]]také splnil každý rozkaz[[/link]] a armáda si s ním nevěděla rady. [[b]]Bouřit se jde zřejmě víc způsoby.[[/b]]\n\nV roce 1922 dorazili roboti do New Yorku a o rok později do Londýna. V roce 1928 tam měl vévoda z Yorku zahájit výstavu, jenže odřekl. Pořadatelé si místo něj postavili plechového muže. Vstal, uklonil se a pronesl projev a na prsou měl písmena R.U.R. Čapkovi roboti byli z masa a kostí. Světu se víc líbili plechoví.\n\nV roce 1933 už to slovo znal i oxfordský slovník. Karel využil příležitosti a splatil starý dluh. Napsal, že autor hry slovo nevymyslel, jen je uvedl v život. [[b]]Vymyslel je člověk, který ani pořádně neposlouchal a měl v ústech štětec.[[/b]]",
+      "zh": "1920年，布拉格。作家卡雷尔·恰佩克三十岁，刚刚想到一出戏，趁热跑去告诉哥哥约瑟夫。约瑟夫是画家，正站在画架前刷刷地画，嘴里还咬着一支画笔。卡雷尔后来在报上写了当时的情形：\n\n[[quote:0]]\n\n这个词是从哪儿来的，每个捷克人都知道。“robota”就是劳役，农民替领主白干了几百年的活。[[link:the-peasants-had-already-stopped-1848]]1848年，他们总算摆脱了它。[[/link]][[b]]现在它换了个词尾，又回来上班了。[[/b]]\n\n这出戏叫《R.U.R.》，意思是“罗素姆万能机器人”。远方的一座岛上有家工厂，专门生产人造工人。他们不是铁皮做的，长得跟人一模一样，原料放在和面机里搅，一缸能做一千个。办公室的墙上贴着广告：“最便宜的劳动力：罗素姆机器人”，还有“人人都来买个机器人！”\n\n年轻的海伦娜小姐代表“人道联盟”来到岛上，要解放机器人。厂长叫来自己的女打字员，她很有礼貌地说，她是机器人。海伦娜一个字也不信：这可怜的姑娘，肯定是被逼着做广告的。接着进来几位先生，海伦娜管他们叫兄弟，还说有二十万人站在他们身后。厂长最后只好打断她：\n\n[[quote:1]]\n\n接下来就不好笑了。活都让机器人干了，人没事可做，也不再生孩子。后来有人把武器发给了机器人，有一天，它们掉转了枪口。它们只饶过一个人，一位老建筑师，因为他跟它们一样，用手干活。最后，老人遇到了两个机器人，每一个都愿意替对方去死。他打开门，放他们走了，就像亚当和夏娃。\n\n按计划，布拉格的国家剧院应该第一个演，可是首演推迟到了1921年1月25日。剧院写信给赫拉德茨-克拉洛韦的业余剧团，请他们也等一等。业余演员说没收到信，1月2日就演了。[[b]]“机器人”这个词，第一次在舞台上说出来的，是一群下了班来演戏的人。[[/b]]那封信去了哪里，至今没有人知道。\n\n布拉格的演出，服装是约瑟夫设计的。戏大受欢迎，据说有一晚，连作者自己都没买到票。戏写完以后，恰佩克才发现，[[link:the-emperor-behind-the-curtain-1592]]布拉格早就有过这么一个了[[/link]]：泥巴捏的仆人，力大无穷，有一天突然失控了。\n\n[[quote:2]]\n\n同一年，另一位布拉格作家也开始出版他的小说。他的主人公[[link:svejk-goes-to-the-front-1915]]同样什么命令都照办[[/link]]，军队却拿他没有办法。[[b]]看来，造反的办法不止一种。[[/b]]\n\n1922年，机器人到了纽约，第二年到了伦敦。1928年，伦敦有个展览，本来请了约克公爵来开幕，他来不了。主办的人就造了一个铁皮人代替他。铁皮人站起来，鞠了一躬，还致了辞，胸口写着“R.U.R.”。恰佩克的机器人本来有血有肉，可是全世界更喜欢铁皮的。\n\n到1933年，这个词已经收进了牛津词典。卡雷尔趁这个机会，还了一笔旧债。他写道，这个词并不是剧作者发明的，他只是把它带到了世上。[[b]]真正想出它的人，当时根本没好好听，嘴里还咬着画笔。[[/b]]",
+      "de": "Prag, 1920. Der Schriftsteller Karel Čapek war dreißig und hatte gerade eine Idee für ein Stück. Solange sie noch warm war, lief er damit zu seinem Bruder Josef. Josef war Maler. Er stand an der Staffelei und malte drauflos, einen zweiten Pinsel zwischen den Zähnen. Karel beschrieb die Szene später in der Zeitung:\n\n[[quote:0]]\n\nWoher das Wort kam, wusste jeder Tscheche. „Robota“ war die Fronarbeit, die Bauern ihren Herren jahrhundertelang umsonst geleistet hatten. [[link:the-peasants-had-already-stopped-1848]]1848 waren sie sie endlich losgeworden.[[/link]] [[b]]Nun kam sie zurück zur Arbeit, nur mit einer anderen Endung.[[/b]]\n\nDas Stück hieß „R.U.R.“, kurz für Rossum's Universal Robots. Auf einer fernen Insel steht eine Fabrik für künstliche Arbeiter. Sie sind nicht aus Blech. Sie sehen genau wie Menschen aus, und die Masse, aus der sie bestehen, wird in Knettrögen angerührt, gleich für tausend Roboter auf einmal. Im Büro hängt Reklame an der Wand: „Die billigste Arbeitskraft: Rossums Roboter“ und „Jedem seinen eigenen Roboter!“\n\nEine junge Dame, Helena, kommt im Namen der Liga der Humanität, um die Roboter zu befreien. Der Direktor stellt ihr seine Schreibkraft vor. Die sagt höflich, sie sei ein Roboter. Helena glaubt ihr kein Wort: Das arme Mädchen hat man gezwungen, Reklame zu machen. Dann kommen mehrere Herren herein. Helena nennt sie Brüder und verspricht ihnen, dass zweihunderttausend Menschen hinter ihnen stehen. Schließlich muss der Direktor sie unterbrechen:\n\n[[quote:1]]\n\nDanach hört der Spaß auf. Die Roboter erledigen alle Arbeit, die Menschen haben nichts mehr zu tun, und Kinder werden nicht mehr geboren. Dann gibt man den Robotern Waffen, und eines Tages richten sie sie gegen ihre Schöpfer. Sie verschonen einen einzigen Menschen, einen alten Baumeister, weil er wie sie mit den Händen arbeitet. Am Ende begegnet er zwei Robotern, von denen jeder bereit ist, für den anderen zu sterben. Er öffnet die Tür und lässt sie gehen, wie Adam und Eva.\n\nEigentlich sollte das Prager Nationaltheater das Stück zuerst spielen, doch es musste die Premiere auf den 25. Januar 1921 verschieben. Also schrieb es der Laienbühne in Hradec Králové, sie möge ebenfalls warten. Die Laien sagten, es sei kein Brief gekommen, und spielten am 2. Januar. [[b]]Das Wort Roboter sprachen auf einer Bühne also zuerst Leute aus, die das nur zum Vergnügen taten.[[/b]] Wo der Brief geblieben ist, weiß man bis heute nicht.\n\nIn Prag entwarf Josef die Kostüme. Das Stück hatte solchen Erfolg, dass eines Abends angeblich nicht einmal der Autor eine Karte bekam. Erst als es fertig war, fiel ihm auf, dass [[link:the-emperor-behind-the-curtain-1592]]Prag so einen schon einmal gehabt hatte[[/link]]: einen Diener aus Lehm, ungeheuer stark, der eines Tages außer Kontrolle geriet.\n\n[[quote:2]]\n\nIm selben Jahr begann ein anderer Prager Schriftsteller, seinen Roman zu veröffentlichen. Auch sein Held [[link:svejk-goes-to-the-front-1915]]führte jeden Befehl aus[[/link]], und die Armee wurde mit ihm nicht fertig. [[b]]Es gibt offenbar mehr als eine Art zu rebellieren.[[/b]]\n\n1922 kamen die Roboter nach New York und ein Jahr später nach London. 1928 sollte dort der Herzog von York eine Ausstellung eröffnen, doch er sagte ab. Die Veranstalter bauten sich stattdessen einen Mann aus Blech. Er stand auf, verbeugte sich und hielt eine Rede, und auf seiner Brust standen die Buchstaben R.U.R. Čapeks Roboter waren aus Fleisch und Blut. Der Welt gefielen sie aus Blech besser.\n\n1933 stand das Wort schon im Oxford-Wörterbuch. Karel nutzte die Gelegenheit und beglich eine alte Schuld. Er schrieb, der Autor des Stücks habe das Wort gar nicht erfunden, sondern nur in die Welt gesetzt. [[b]]Erfunden hatte es ein Mann, der nicht einmal richtig zuhörte und einen Pinsel im Mund hatte.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“But I don't know,” said the author, “what to call those artificial workers. I'd call them laboři, but that strikes me as a bit bookish.” “Then call them robots,” the painter mumbled with the brush in his mouth, and went on painting. And that was that.",
+          "cz": "„Ale já nevím,“ řekl autor, „jak mám ty umělé dělníky nazvat. Řekl bych jim laboři, ale připadá mně to nějak papírové.“ „Tak jim řekni roboti,“ mumlal malíř se štětcem v ústech a maloval dál. A bylo to.",
+          "zh": "“可是我不知道，”作者说，“这些人造的工人该叫什么。我本来想叫他们laboři，可总觉得有点书呆子气。”“那就叫他们roboti吧。”画家咬着画笔嘟囔了一句，又接着画。就这么定了。",
+          "de": "„Aber ich weiß nicht“, sagte der Autor, „wie ich diese künstlichen Arbeiter nennen soll. Ich würde sie Laboři nennen, aber das kommt mir irgendwie papieren vor.“ „Dann nenn sie Roboter“, murmelte der Maler mit dem Pinsel im Mund und malte weiter. Und damit war es getan."
+        },
+        "attribution": {
+          "en": "Karel Čapek, Lidové noviny, 24 December 1933",
+          "cz": "Karel Čapek, Lidové noviny, 24. prosince 1933",
+          "zh": "卡雷尔·恰佩克，《人民报》，1933年12月24日",
+          "de": "Karel Čapek, Lidové noviny, 24. Dezember 1933"
+        }
+      },
+      {
+        "text": {
+          "en": "“Those gentlemen are people like you.” “You're not robots?” “God forbid!” … “Then why did you tell me that all your clerks are robots?” “Yes, the clerks. But not the directors.”",
+          "cz": "„Ti pánové jsou totiž lidé jako vy.“ – „Vy nejste Roboti?“ – „Bůh uchovej!“ … „Proč jste mi tedy říkal, že všichni vaši úředníci jsou Roboti?“ – „Ano, úředníci. Ale ředitelové ne.“",
+          "zh": "“这几位先生跟您一样，是人。”“你们不是机器人？”“上帝保佑！”……“那您为什么告诉我，你们的职员全是机器人？”“是啊，职员是。经理不是。”",
+          "de": "„Diese Herren sind nämlich Menschen wie Sie.“ – „Sie sind keine Roboter?“ – „Gott bewahre!“ … „Warum haben Sie mir dann gesagt, alle Ihre Beamten seien Roboter?“ – „Ja, die Beamten. Aber nicht die Direktoren.“"
+        },
+        "attribution": {
+          "en": "Karel Čapek, R.U.R., prologue",
+          "cz": "Karel Čapek, R.U.R., předehra",
+          "zh": "卡雷尔·恰佩克，《R.U.R.》，序幕",
+          "de": "Karel Čapek, R.U.R., Vorspiel"
+        }
+      },
+      {
+        "text": {
+          "en": "“Damn it, I said to myself, this is really the Golem. The robot is the Golem, turned out by mass production.”",
+          "cz": "„U čerta, to je vlastně přece Golem, řekl jsem si, Robot je Golem provedený v masové tovární výrobě.“",
+          "zh": "“我对自己说：见鬼，这不就是魔像吗？机器人，就是工厂里批量生产的魔像。”",
+          "de": "„Zum Teufel, sagte ich mir, das ist ja eigentlich der Golem. Der Roboter ist der Golem in fabrikmäßiger Massenproduktion.“"
+        },
+        "attribution": {
+          "en": "Karel Čapek on his play",
+          "cz": "Karel Čapek o své hře",
+          "zh": "卡雷尔·恰佩克谈自己的戏",
+          "de": "Karel Čapek über sein Stück"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "“R.U.R.” had its Prague premiere here on 25 January 1921, with costumes by Josef Čapek.",
+          "cz": "25. ledna 1921 tu měla pražskou premiéru hra „R.U.R.“ s kostýmy Josefa Čapka.",
+          "zh": "1921年1月25日，《R.U.R.》在这里举行布拉格首演，服装由约瑟夫·恰佩克设计。",
+          "de": "Hier hatte „R.U.R.“ am 25. Januar 1921 Prager Premiere, mit Kostümen von Josef Čapek."
+        }
+      },
+      {
+        "slug": "old-new-synagogue-1782601630704",
+        "relation": {
+          "en": "The Golem is said to lie in its attic. Čapek called his robot a Golem from a factory.",
+          "cz": "Na její půdě prý leží Golem. Čapek nazval svého robota Golemem z továrny.",
+          "zh": "传说魔像就躺在它的阁楼上。恰佩克说，机器人就是工厂造的魔像。",
+          "de": "Auf ihrem Dachboden soll der Golem liegen. Čapek nannte seinen Roboter einen Golem aus der Fabrik."
+        }
+      },
+      {
+        "slug": "pomnik-bratri-capku",
+        "relation": {
+          "en": "The monument belongs to both brothers: one wrote the play, the other found the word.",
+          "cz": "Pomník patří oběma bratrům: jeden napsal hru, druhý našel slovo.",
+          "zh": "这座纪念碑属于兄弟两个人：一个写了戏，一个想出了词。",
+          "de": "Das Denkmal gehört beiden Brüdern: Der eine schrieb das Stück, der andere fand das Wort."
+        }
+      },
+      {
+        "slug": "vila-bratri-capku",
+        "relation": {
+          "en": "A few years later the brothers moved into this double house, each into his own half.",
+          "cz": "O pár let později se bratři nastěhovali do tohoto dvojdomu, každý do své půlky.",
+          "zh": "几年以后，兄弟俩搬进了这栋双拼的房子，一人一半。",
+          "de": "Ein paar Jahre später zogen die Brüder in dieses Doppelhaus, jeder in seine Hälfte."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 1920: Karel Čapek, on the right, needs a name for his artificial workers. His brother Josef answers without taking the brush out of his mouth. The workman on the canvas is listening more carefully than he is.",
+        "cz": "Praha, 1920: Karel Čapek, vpravo, potřebuje jméno pro své umělé dělníky. Bratr Josef odpovídá, aniž vyndá štětec z úst. Dělník na plátně poslouchá pozorněji než on.",
+        "zh": "1920年，布拉格。右边的卡雷尔·恰佩克急着给他的人造工人找个名字。哥哥约瑟夫没把画笔从嘴里拿出来，就回答了他。画布上的那个工人，听得比他还认真。",
+        "de": "Prag, 1920: Karel Čapek, rechts, braucht einen Namen für seine künstlichen Arbeiter. Sein Bruder Josef antwortet, ohne den Pinsel aus dem Mund zu nehmen. Der Arbeiter auf der Leinwand hört aufmerksamer zu als er."
+      }
+    ],
+    "images": [
+      "/history/then-call-them-robots-1921.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/R.U.R.",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Eric, 1928",
+          "description": {
+            "en": "Rebuilding a robot from the 1920s, R.U.R. on his chest (Science Museum, YouTube)",
+            "cz": "Jak znovu postavit robota z dvacátých let, s nápisem R.U.R. na prsou (Science Museum, YouTube, anglicky)",
+            "zh": "重造一个二十年代的机器人，胸口写着R.U.R.（英国科学博物馆，YouTube，英语）",
+            "de": "Ein Roboter aus den Zwanzigerjahren wird neu gebaut, R.U.R. auf der Brust (Science Museum, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=jbbZtQ-uXIQ"
+        },
+        {
+          "label": "robot",
+          "description": {
+            "en": "How the word robot came out of a play (Linguater, YouTube)",
+            "cz": "Jak se slovo robot zrodilo v divadelní hře (Linguater, YouTube, anglicky)",
+            "zh": "“机器人”这个词怎么从一出戏里走出来（Linguater，YouTube，英语）",
+            "de": "Wie das Wort Roboter aus einem Theaterstück kam (Linguater, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=s185kRZ6rYc"
+        },
+        {
+          "label": "R.U.R.",
+          "description": {
+            "en": "The whole play in English (Project Gutenberg)",
+            "cz": "Celá hra anglicky (Project Gutenberg)",
+            "zh": "剧本全文，英译本（古登堡计划，英语）",
+            "de": "Das ganze Stück auf Englisch (Project Gutenberg)"
+          },
+          "url": "https://www.gutenberg.org/ebooks/59112"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "greater-prague-1922",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1922.0,
+    "year": {
+      "en": "1 January 1922",
+      "cz": "1. ledna 1922",
+      "zh": "1922年1月1日",
+      "de": "1. Januar 1922"
+    },
+    "title": {
+      "en": "Greater Prague",
+      "cz": "Velká Praha",
+      "zh": "大布拉格",
+      "de": "Groß-Prag"
+    },
+    "hookLine": {
+      "en": "On New Year's morning Prague was eight times bigger than the night before. Most of it was fields.",
+      "cz": "Na Nový rok ráno byla Praha osmkrát větší než večer předtím. Většinou to byla pole.",
+      "zh": "元旦早上醒来，布拉格有昨晚的八个那么大，多出来的大半是庄稼地。",
+      "de": "Am Neujahrsmorgen war Prag achtmal so groß wie am Abend zuvor. Das meiste davon waren Felder."
+    },
+    "summary": {
+      "en": "[[link:four-towns-one-city-1784]]In 1784 four towns became one Prague.[[/link]] More than a century later it was still not a big place. The big places were growing up right outside its gates: Vinohrady, Smíchov and Žižkov, the fourth, fifth and sixth largest cities in the Czech lands. Each had its own mayor and its own town hall. [[b]]You crossed the street and you were in another city.[[/b]]\n\nPrague had been courting its neighbours since 1849. Karlín and Smíchov would not even discuss it. Vyšehrad came of its own accord and was turned away. It had to wait until 1883.\n\nPride came into it, and so did money. On a hundred crowns of rent a landlord in Prague paid more than twenty-two crowns in state tax. Across the road it was fourteen. Prague also still charged a tax on food at its boundary, and on coal and firewood as well. Vinohrady had even borrowed the money for its town hall from the Prague savings bank. [[b]]It was happy to take Prague's money, just not Prague.[[/b]]\n\nIn 1901 Libeň said yes. Karlín said no, and now it had Prague on three sides and a steep hill on the fourth. Smíchov and Žižkov watched this and grew nervous. By 1911 they were ready to join. But the merger needed the provincial assembly, and in those years the assembly was not able to pass anything.\n\nOn 28 October 1918 [[link:closed-for-the-revolution-1918]]the empire fell[[/link]]. Eight days later the mayors of Vinohrady, Karlín, Smíchov and Žižkov called for Greater Prague, and as soon as possible. In parliament it was explained that Vienna had always been against it. That was partly true. [[b]]Nobody brought up the neighbours.[[/b]]\n\nThe law came up on 6 February 1920. There had already been a lively argument over what to call the mayor. President of the council? The country already had a president. Plain mayor? In the end they dug out an old title, primátor. Some thought it did not sound democratic. The rapporteur reassured them:\n\n[[quote:0]]\n\nThen the chairman asked who wished to speak. Nobody did. After seventy years, Greater Prague was approved without a debate. The next item was how to pay for it, starting with the tax on dogs: up from twenty crowns to fifty.\n\nThe preparations took almost two years. On New Year's Day 1922 the mayor, Karel Baxa, put up a notice:\n\n[[quote:1]]\n\nThirty-seven towns and villages came in at once. Prague had three times as many people as before, 676,000, and eight times as much land. More than half of the new capital was fields and meadows. In Josefov forty-five thousand people lived on a square kilometre, in Krč a hundred. Some districts were connected to the centre only by a dusty track.\n\nThere were suddenly a great many town halls. The one in Nusle was barely thirteen years old. The one in Vysočany was not even finished, because a neighbour refused to sell the last piece of land. From now on they were branch offices.\n\nThe worst of it was the streets. Every self-respecting Czech town had named its best ones after the same great men. Years later Prague still had ten Palacký Streets, eight Hus Streets and seven Havlíček Streets. [[b]]“Meet me in Palacký Street” was no longer an address.[[/b]]\n\nOnly one district was tidied up properly: Vinohrady, which had held out the longest. It gave up its great Czechs and got the Allies of the World War instead, with their capitals: English, American, Italian, Rome and London Streets. Even Uruguay has one.\n\nFourteen years after the merger, the city's historian took stock:\n\n[[quote:2]]",
+      "cz": "[[link:four-towns-one-city-1784]]V roce 1784 se čtyři města spojila v jednu Prahu.[[/link]] O víc než sto let později to pořád nebylo nic velkého. Velká města jí rostla hned za branami: Vinohrady, Smíchov a Žižkov, čtvrté, páté a šesté největší město v českých zemích. Každé mělo vlastního starostu a vlastní radnici. [[b]]Stačilo přejít ulici a člověk byl v jiném městě.[[/b]]\n\nPraha se o sousedy ucházela od roku 1849. Karlín a Smíchov o tom nechtěly ani mluvit. Vyšehrad se přihlásil sám, a toho zase nechtěla Praha. Čekal až do roku 1883.\n\nŠlo o hrdost, ale taky o peníze. Ze sta korun nájmu platil majitel domu v Praze státu přes dvaadvacet korun. Přes ulici čtrnáct. Praha navíc pořád vybírala na své hranici daň z potravin, a k tomu i z uhlí a dříví. Vinohrady si dokonce na stavbu radnice půjčily u pražské spořitelny. [[b]]Pražské peníze jim nevadily, jen ta Praha.[[/b]]\n\nV roce 1901 řekla Libeň ano. Karlín řekl ne, a měl teď Prahu ze tří stran a ze čtvrté příkrý kopec. Smíchov a Žižkov to viděly a znervózněly. V roce 1911 už byly svolné. Jenže ke sloučení byl potřeba zemský sněm, a ten v těch letech nebyl schopen schválit vůbec nic.\n\n28. října 1918 [[link:closed-for-the-revolution-1918]]padla monarchie[[/link]]. O osm dní později vyzvali starostové Vinohrad, Karlína, Smíchova a Žižkova k vytvoření Velké Prahy, a to co nejdřív. V parlamentu se pak vysvětlovalo, že Velké Praze vždycky bránila Vídeň. Něco na tom bylo. [[b]]O sousedech se nikdo nezmínil.[[/b]]\n\nZákon přišel na řadu 6. února 1920. Živě se předtím debatovalo o tom, jak se má starosta jmenovat. Prezident zastupitelstva? Prezidenta už země měla. Prostě starosta? Nakonec vytáhli starý titul primátor. Někomu nezněl dost demokraticky. Zpravodaj je uklidnil:\n\n[[quote:0]]\n\nPak se předsedající zeptal, kdo se hlásí o slovo. Nikdo. Po sedmdesáti letech prošla Velká Praha bez debaty. Dalším bodem bylo, kdo to zaplatí, a začalo se u daně ze psů: z dvaceti korun na padesát.\n\nPřípravy trvaly skoro dva roky. Na Nový rok 1922 dal starosta Karel Baxa vyvěsit vyhlášku:\n\n[[quote:1]]\n\nNajednou přibylo sedmatřicet měst a vsí. Praha měla třikrát víc obyvatel než předtím, 676 000, a osmkrát větší rozlohu. Víc než polovinu nové metropole tvořila pole a louky. V Josefově žilo na kilometru čtverečním pětačtyřicet tisíc lidí, v Krči sto. Některé čtvrti spojovala s centrem jen prašná cesta.\n\nRadnic bylo najednou až moc. Té v Nuslích bylo sotva třináct let. Ta ve Vysočanech nebyla ani dostavěná, protože soused odmítal prodat poslední kousek pozemku. Teď z nich byly pobočky.\n\nNejhorší to bylo s ulicemi. Každé české město, které na sebe drželo, pojmenovalo ty nejlepší po stejných velikánech. Ještě po letech měla Praha deset Palackého ulic, osm Husových a sedm Havlíčkových. [[b]]„Sejdeme se v Palackého“ už nebyla adresa.[[/b]]\n\nDůkladně uklidili jen v jediné čtvrti: na Vinohradech, které se bránily nejdéle. Přišly o své české velikány a dostaly místo nich spojence ze světové války i s hlavními městy: Anglickou, Americkou, Italskou, Římskou a Londýnskou. Svou ulici tu má i Uruguay.\n\nČtrnáct let po sloučení to pražský historik shrnul:\n\n[[quote:2]]",
+      "zh": "[[link:four-towns-one-city-1784]]1784年，四座城并成了一个布拉格。[[/link]]过了一百多年，它还是不大。大的是紧挨着它长起来的邻居：维诺赫拉迪、斯米霍夫和日什科夫，捷克地区的第四、第五、第六大城市。它们各有各的市长，各有各的市政厅。[[b]]过一条马路，就到了另一座城。[[/b]]\n\n从1849年起，布拉格就想把邻居并进来。卡林和斯米霍夫连谈都不肯谈。维谢赫拉德倒是自己找上门来，结果没人要，一直等到1883年。\n\n这里面有面子，也有钱。同样收一百克朗房租，布拉格的房东要给国家交二十二克朗多，马路对面只交十四克朗。东西运进布拉格，还要在边界上交一道食品税，连煤和木柴也算在内。维诺赫拉迪盖市政厅，钱还是向布拉格的储蓄银行借的。[[b]]布拉格的钱可以要，布拉格就算了。[[/b]]\n\n1901年，利本答应了。卡林还是不答应，于是它三面都是布拉格，第四面是一座陡山。斯米霍夫和日什科夫看在眼里，心里发慌，到1911年也松了口。可合并要省议会通过，而那几年的省议会什么也通不过。\n\n1918年10月28日，[[link:closed-for-the-revolution-1918]]帝国垮了[[/link]]。八天以后，维诺赫拉迪、卡林、斯米霍夫和日什科夫的市长一起呼吁：建立大布拉格，越快越好。后来议会里有人解释说，从前一直是维也纳不让合并。这话不全错。[[b]]只是邻居们的事，没有人提。[[/b]]\n\n1920年2月6日，法案送到了议会。委员会里早就吵过一轮，吵的是市长该叫什么。叫“市议会总统”？国家已经有一位总统了。就叫市长？最后翻出一个古老的头衔，“primátor”。有人嫌它不够民主，报告人安慰大家说：\n\n[[quote:0]]\n\n接着，主席问谁要发言。没有人。争了七十年的大布拉格，一句辩论也没有就通过了。下一项议程是钱从哪儿来，第一条就是养狗税：从二十克朗涨到五十克朗。\n\n准备工作又拖了将近两年。1922年元旦，市长卡雷尔·巴克萨贴出了布告：\n\n[[quote:1]]\n\n三十七个城镇和村子一下子并了进来。人口变成原来的三倍，六十七万六千；面积变成原来的八倍。新首都一大半是庄稼地和草地。约瑟夫城一平方公里住四万五千人，克尔奇只有一百人。有些城区跟市中心之间，只有一条土路。\n\n市政厅一下子多出来好多座。努塞尔的那座才用了十三年。维索恰尼的那座还没盖完，因为邻居死活不肯卖最后一小块地。从今以后，它们都成了分店。\n\n最麻烦的是街名。凡是体面的捷克城镇，都把最好的街献给了同一批伟人。过了好些年，布拉格还有十条帕拉茨基街、八条胡斯街、七条哈夫利切克街。[[b]]“帕拉茨基街见”，这已经不算地址了。[[/b]]\n\n认真清理过的只有一个区，就是抵抗得最久的维诺赫拉迪。它交出了自己的捷克伟人，换来了世界大战的协约国和它们的首都：英国街、美国街、意大利街、罗马街、伦敦街。连乌拉圭也有一条。\n\n合并十四年以后，一位研究布拉格的历史学家总结说：\n\n[[quote:2]]",
+      "de": "[[link:four-towns-one-city-1784]]1784 wurden vier Städte zu einem Prag.[[/link]] Mehr als hundert Jahre später war es noch immer nicht groß. Groß wurden die Nachbarn gleich vor den Toren: Vinohrady, Smíchov und Žižkov, die viert-, fünft- und sechstgrößte Stadt der böhmischen Länder. Jede hatte ihren eigenen Bürgermeister und ihr eigenes Rathaus. [[b]]Man ging über die Straße und war in einer anderen Stadt.[[/b]]\n\nSeit 1849 warb Prag um seine Nachbarn. Karlín und Smíchov wollten nicht einmal darüber reden. Vyšehrad meldete sich von selbst und wurde abgewiesen. Es musste bis 1883 warten.\n\nEs ging um Stolz, aber auch um Geld. Auf hundert Kronen Miete zahlte ein Hausbesitzer in Prag über zweiundzwanzig Kronen Staatssteuer. Auf der anderen Straßenseite waren es vierzehn. Dazu erhob Prag an seiner Grenze noch immer eine Steuer auf Lebensmittel, und auf Kohle und Brennholz gleich mit. Vinohrady hatte sich das Geld für sein Rathaus sogar bei der Prager Sparkasse geliehen. [[b]]Prager Geld nahm man gern, nur Prag nicht.[[/b]]\n\n1901 sagte Libeň ja. Karlín sagte nein und hatte nun auf drei Seiten Prag und auf der vierten einen steilen Berg. Smíchov und Žižkov sahen das und wurden nervös. 1911 waren sie bereit. Doch für die Vereinigung brauchte man den Landtag, und der brachte in jenen Jahren gar nichts zustande.\n\nAm 28. Oktober 1918 [[link:closed-for-the-revolution-1918]]fiel die Monarchie[[/link]]. Acht Tage später riefen die Bürgermeister von Vinohrady, Karlín, Smíchov und Žižkov nach einem Groß-Prag, und zwar so bald wie möglich. Im Parlament hieß es dann, Wien sei immer dagegen gewesen. Ganz falsch war das nicht. [[b]]Die Nachbarn erwähnte niemand.[[/b]]\n\nAm 6. Februar 1920 kam das Gesetz an die Reihe. Lebhaft gestritten hatte man vorher darüber, wie der Bürgermeister heißen sollte. Präsident der Stadtvertretung? Einen Präsidenten hatte das Land schon. Einfach Bürgermeister? Am Ende holte man einen alten Titel hervor, Primátor. Manchen klang er nicht demokratisch genug. Der Berichterstatter beruhigte sie:\n\n[[quote:0]]\n\nDann fragte der Vorsitzende, wer das Wort wünsche. Niemand. Nach siebzig Jahren wurde Groß-Prag ohne Debatte angenommen. Der nächste Punkt war, wer das bezahlen sollte, und man begann bei der Hundesteuer: von zwanzig Kronen auf fünfzig.\n\nDie Vorbereitungen dauerten fast zwei Jahre. Am Neujahrstag 1922 ließ Bürgermeister Karel Baxa eine Bekanntmachung aushängen:\n\n[[quote:1]]\n\nSiebenunddreißig Städte und Dörfer kamen auf einmal dazu. Prag hatte dreimal so viele Einwohner wie zuvor, 676.000, und achtmal so viel Fläche. Mehr als die Hälfte der neuen Metropole bestand aus Feldern und Wiesen. In Josefov lebten fünfundvierzigtausend Menschen auf einem Quadratkilometer, in Krč hundert. Manche Viertel verband mit dem Zentrum nur ein staubiger Weg.\n\nRathäuser gab es plötzlich reichlich. Das in Nusle war kaum dreizehn Jahre alt. Das in Vysočany war nicht einmal fertig, weil ein Nachbar das letzte Stück Grund nicht verkaufen wollte. Von nun an waren sie Zweigstellen.\n\nAm schlimmsten war es mit den Straßen. Jede tschechische Stadt, die etwas auf sich hielt, hatte ihre besten nach denselben großen Männern benannt. Noch Jahre später gab es in Prag zehn Palacký-Straßen, acht Hus-Straßen und sieben Havlíček-Straßen. [[b]]„Wir treffen uns in der Palacký-Straße“ war keine Adresse mehr.[[/b]]\n\nGründlich aufgeräumt wurde nur in einem einzigen Viertel: in Vinohrady, das sich am längsten gewehrt hatte. Es gab seine großen Tschechen her und bekam dafür die Alliierten des Weltkriegs samt Hauptstädten: die Englische, die Amerikanische, die Italienische, die Römische und die Londoner Straße. Sogar Uruguay hat eine.\n\nVierzehn Jahre nach der Vereinigung zog ein Prager Historiker Bilanz:\n\n[[quote:2]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Primátor means nothing other than primus cives. It does not raise him above others, it simply puts him in order. He is simply the first citizen of the municipality.",
+          "cz": "Primátor neznamená nic jiného, než primus cives, nevyvyšuje, nýbrž prostě řadí. Prostě je to první občan obce.",
+          "zh": "“primátor”的意思不过是第一公民。它并不抬高谁，只是排个次序。他就是这座城的第一位市民，如此而已。",
+          "de": "Primátor bedeutet nichts anderes als Primus cives, es erhöht nicht, es reiht nur ein. Er ist einfach der erste Bürger der Gemeinde."
+        },
+        "attribution": {
+          "en": "Jan Brabec, National Assembly, 6 February 1920",
+          "cz": "Jan Brabec, Národní shromáždění, 6. února 1920",
+          "zh": "议员布拉贝茨，国民议会，1920年2月6日",
+          "de": "Jan Brabec, Nationalversammlung, 6. Februar 1920"
+        }
+      },
+      {
+        "text": {
+          "en": "To the inhabitants of all the municipalities of united Prague! A great historic day has come for the capital of the Czechoslovak Republic. … The long endeavours of the Czech nation are fulfilled: Greater Prague has become a fact.",
+          "cz": "Obyvatelstvu všech obcí sjednocené Prahy! Hlavnímu městu československé republiky nadešel veliký historický den. … Dlouholeté snahy českého národa jsou splněny: Velká Praha stala se skutkem.",
+          "zh": "统一的布拉格各市镇的全体居民！捷克斯洛伐克共和国的首都，迎来了伟大的历史性的一天。……捷克民族多年的努力实现了：大布拉格已经成为事实。",
+          "de": "An die Bevölkerung aller Gemeinden des vereinten Prag! Für die Hauptstadt der Tschechoslowakischen Republik ist ein großer historischer Tag gekommen. … Das langjährige Streben des tschechischen Volkes ist erfüllt: Groß-Prag ist Tatsache geworden."
+        },
+        "attribution": {
+          "en": "Karel Baxa, notice of 1 January 1922",
+          "cz": "Karel Baxa, vyhláška z 1. ledna 1922",
+          "zh": "卡雷尔·巴克萨，1922年1月1日布告",
+          "de": "Karel Baxa, Bekanntmachung vom 1. Januar 1922"
+        }
+      },
+      {
+        "text": {
+          "en": "Today we have a Greater Prague in theory, but a good many years will yet pass before the city is in practice united into a harmonious whole …",
+          "cz": "Dnes máme Velkou Prahu teoreticky, ale uplyne ještě slušná řada let, nežli město bude prakticky sloučeno v harmonický celek…",
+          "zh": "今天，我们在理论上有了一个大布拉格，可是要等这座城真正合成一个和谐的整体，还得过上好多年……",
+          "de": "Heute haben wir ein Groß-Prag in der Theorie, aber es wird noch eine ganze Reihe von Jahren vergehen, bis die Stadt praktisch zu einem harmonischen Ganzen vereint ist …"
+        },
+        "attribution": {
+          "en": "Václav Vojtíšek, 1936",
+          "cz": "Václav Vojtíšek, 1936",
+          "zh": "瓦茨拉夫·沃伊季谢克，1936年",
+          "de": "Václav Vojtíšek, 1936"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "vinohradska-radnice",
+        "relation": {
+          "en": "The town hall of Vinohrady, built with money borrowed from Prague.",
+          "cz": "Radnice Vinohrad, postavená za peníze půjčené z Prahy.",
+          "zh": "维诺赫拉迪的市政厅，盖它的钱是向布拉格借的。",
+          "de": "Das Rathaus von Vinohrady, gebaut mit Geld, das man sich in Prag geliehen hatte."
+        }
+      },
+      {
+        "slug": "smchov-town-hall-1783626407856",
+        "relation": {
+          "en": "The town hall of Smíchov, a city of its own until the last day of 1921.",
+          "cz": "Radnice Smíchova, samostatného města do posledního dne roku 1921.",
+          "zh": "斯米霍夫的市政厅。直到1921年的最后一天，斯米霍夫都是一座独立的城市。",
+          "de": "Das Rathaus von Smíchov, bis zum letzten Tag des Jahres 1921 eine eigene Stadt."
+        }
+      },
+      {
+        "slug": "vitkov",
+        "relation": {
+          "en": "Žižkov: the sixth largest city in the Czech lands, named after the victor of this hill.",
+          "cz": "Žižkov: šesté největší město v českých zemích, pojmenované po vítězi z tohoto kopce.",
+          "zh": "日什科夫：捷克地区第六大城市，名字来自这座山上的胜利者。",
+          "de": "Žižkov: die sechstgrößte Stadt der böhmischen Länder, benannt nach dem Sieger von diesem Berg."
+        }
+      },
+      {
+        "slug": "karlin",
+        "relation": {
+          "en": "Until 1922 Karlín was a separate city with Prague on three sides.",
+          "cz": "Karlín byl do roku 1922 samostatné město, které mělo Prahu ze tří stran.",
+          "zh": "1922年以前，卡林是一座独立的城市，三面都是布拉格。",
+          "de": "Bis 1922 war Karlín eine eigene Stadt mit Prag auf drei Seiten."
+        }
+      },
+      {
+        "slug": "byvala-vysehradska-radnice",
+        "relation": {
+          "en": "The town hall of Vyšehrad, which asked to join Prague and was at first turned away.",
+          "cz": "Radnice Vyšehradu, který se k Praze hlásil sám, a zprvu marně.",
+          "zh": "维谢赫拉德的旧市政厅。它主动要求并入布拉格，起初还被拒绝了。",
+          "de": "Das Rathaus von Vyšehrad, das von selbst zu Prag wollte und zunächst abgewiesen wurde."
+        }
+      },
+      {
+        "slug": "libensky-zamek-radnice",
+        "relation": {
+          "en": "Libeň said yes in 1901, and its château became a municipal office.",
+          "cz": "Libeň řekla ano už v roce 1901 a z jejího zámku se stal úřad.",
+          "zh": "利本1901年就答应了，它的城堡成了市政办公楼。",
+          "de": "Libeň sagte schon 1901 ja, und sein Schloss wurde zum Amtsgebäude."
+        }
+      },
+      {
+        "slug": "kr-castle-1782864170066",
+        "relation": {
+          "en": "Krč: a hundred people to the square kilometre, and a castle of its own.",
+          "cz": "Krč: sto lidí na kilometr čtvereční, a k tomu vlastní zámek.",
+          "zh": "克尔奇：一平方公里只住一百人，却有自己的城堡。",
+          "de": "Krč: hundert Menschen auf dem Quadratkilometer, dazu ein eigenes Schloss."
+        }
+      },
+      {
+        "slug": "nuselska-radnice",
+        "relation": {
+          "en": "The town hall of Nusle ran a town of its own for only about thirteen years.",
+          "cz": "Nuselská radnice řídila vlastní město jen asi třináct let.",
+          "zh": "努塞尔的市政厅，只管了自己的城市十三年左右。",
+          "de": "Das Rathaus von Nusle verwaltete nur etwa dreizehn Jahre lang eine eigene Stadt."
+        }
+      },
+      {
+        "slug": "vysocanska-radnice",
+        "relation": {
+          "en": "The town hall of Vysočany came to Prague unfinished, because of a stubborn neighbour.",
+          "cz": "Vysočanská radnice přišla do Prahy nedostavěná, kvůli tvrdohlavému sousedovi.",
+          "zh": "维索恰尼的市政厅并进布拉格时还没盖完，因为有一位固执的邻居。",
+          "de": "Das Rathaus von Vysočany kam unfertig zu Prag, wegen eines sturen Nachbarn."
+        }
+      },
+      {
+        "slug": "kostel-svateho-vaclava-prosek",
+        "relation": {
+          "en": "Prosek: a village with a basilica more than seven hundred years old.",
+          "cz": "Prosek: vesnice s bazilikou starou přes sedm set let.",
+          "zh": "普罗塞克：一个村子，教堂已经七百多岁了。",
+          "de": "Prosek: ein Dorf mit einer über siebenhundert Jahre alten Basilika."
+        }
+      },
+      {
+        "slug": "stanice-metra-strizkov",
+        "relation": {
+          "en": "Střížkov: a small village in 1922. Its landmark today is a metro station.",
+          "cz": "Střížkov: v roce 1922 malá ves. Dnes je její dominantou stanice metra.",
+          "zh": "斯特日日科夫：1922年还是个小村子，如今的地标是一座地铁站。",
+          "de": "Střížkov: 1922 ein kleines Dorf. Sein Wahrzeichen ist heute eine Metrostation."
+        }
+      },
+      {
+        "slug": "kobylisy",
+        "relation": {
+          "en": "Kobylisy: one of the eight places that came from the Karlín district.",
+          "cz": "Kobylisy: jedna z osmi obcí, které přišly z karlínského okresu.",
+          "zh": "科比利西：从卡林县并进来的八个地方之一。",
+          "de": "Kobylisy: einer der acht Orte, die aus dem Bezirk Karlín kamen."
+        }
+      },
+      {
+        "slug": "bohnice",
+        "relation": {
+          "en": "Bohnice: an old village on a plateau, with a brand-new hospital bigger than itself.",
+          "cz": "Bohnice: stará ves na planině a vedle ní zbrusu nová léčebna, větší než ves sama.",
+          "zh": "波赫尼采：高地上的老村子，旁边是一座崭新的精神病院，比村子还大。",
+          "de": "Bohnice: ein altes Dorf auf der Hochebene, daneben eine nagelneue Heilanstalt, größer als das Dorf."
+        }
+      },
+      {
+        "slug": "troja",
+        "relation": {
+          "en": "Troja: a palace, vineyards and a river between it and the rest of Prague.",
+          "cz": "Troja: zámek, vinice a mezi ní a zbytkem Prahy řeka.",
+          "zh": "特罗亚：有宫殿，有葡萄园，跟布拉格隔着一条河。",
+          "de": "Troja: ein Schloss, Weinberge und zwischen ihr und dem Rest von Prag der Fluss."
+        }
+      },
+      {
+        "slug": "kaple-nejsvetejsi-trojice-sedlec",
+        "relation": {
+          "en": "Sedlec: a village green with a chapel, and from 1922 a Prague address.",
+          "cz": "Sedlec: náves s kaplí, a od roku 1922 pražská adresa.",
+          "zh": "塞德莱茨：一块村中草地，一座小礼拜堂，1922年起有了布拉格的地址。",
+          "de": "Sedlec: ein Dorfanger mit Kapelle, und ab 1922 eine Prager Adresse."
+        }
+      },
+      {
+        "slug": "bubenec",
+        "relation": {
+          "en": "Bubeneč: it had agreed to join before the war, and then waited for years.",
+          "cz": "Bubeneč: ke sloučení svolila už před válkou, a pak čekala dlouhá léta.",
+          "zh": "布贝内奇：战前就答应合并了，然后等了好多年。",
+          "de": "Bubeneč: Es hatte schon vor dem Krieg zugestimmt und wartete dann jahrelang."
+        }
+      },
+      {
+        "slug": "dejvice",
+        "relation": {
+          "en": "Dejvice: fields in 1922, but the plan of a new quarter was already on the drawing board.",
+          "cz": "Dejvice: v roce 1922 ještě pole, ale plán nové čtvrti už ležel na rýsovacím prkně.",
+          "zh": "德伊维采：1922年还是田地，不过新城区的图纸已经在画了。",
+          "de": "Dejvice: 1922 noch Felder, doch der Plan des neuen Viertels lag schon auf dem Zeichenbrett."
+        }
+      },
+      {
+        "slug": "divoka-sarka",
+        "relation": {
+          "en": "Vokovice: the capital acquired a wild valley, cliffs included.",
+          "cz": "Vokovice: hlavní město získalo divoké údolí i se skalami.",
+          "zh": "沃科维采：首都从此有了一条野山谷，连悬崖一起。",
+          "de": "Vokovice: Die Hauptstadt bekam ein wildes Tal samt Felsen."
+        }
+      },
+      {
+        "slug": "zamek-veleslavin",
+        "relation": {
+          "en": "Veleslavín: Frederick the Great once besieged Prague from here. Now it was Prague.",
+          "cz": "Veleslavín: Fridrich Veliký tu bydlel, když obléhal Prahu. Teď to byla Praha.",
+          "zh": "韦莱斯拉温：腓特烈大帝围攻布拉格时在这里住过。现在，这里就是布拉格。",
+          "de": "Veleslavín: Hier wohnte Friedrich der Große, als er Prag belagerte. Nun war es Prag."
+        }
+      },
+      {
+        "slug": "kostel-svateho-fabiana-a-sebestiana-liboc",
+        "relation": {
+          "en": "Liboc: its village church was almost eighty years old at the time.",
+          "cz": "Liboc: vesnický kostel tu tehdy stál skoro osmdesát let.",
+          "zh": "利博茨：村里的教堂那时盖好快八十年了。",
+          "de": "Liboc: Die Dorfkirche stand damals seit fast achtzig Jahren."
+        }
+      },
+      {
+        "slug": "kostel-sv-norberta",
+        "relation": {
+          "en": "Střešovice: for centuries it belonged to the monks of Strahov, from 1922 to Prague.",
+          "cz": "Střešovice: po staletí patřily strahovským mnichům, od roku 1922 Praze.",
+          "zh": "斯特热绍维采：几百年来归斯特拉霍夫的修士，1922年起归布拉格。",
+          "de": "Střešovice: jahrhundertelang im Besitz der Mönche von Strahov, ab 1922 Teil von Prag."
+        }
+      },
+      {
+        "slug": "bevnov-monastery-1782583396582",
+        "relation": {
+          "en": "Břevnov: a town since 1907, with a monastery from 993.",
+          "cz": "Břevnov: městem od roku 1907, klášter má od roku 993.",
+          "zh": "布热夫诺夫：1907年才升格为城市，修道院却是993年的。",
+          "de": "Břevnov: Stadt seit 1907, das Kloster steht seit 993."
+        }
+      },
+      {
+        "slug": "zamek-motol",
+        "relation": {
+          "en": "Motol: a small village with a castle of the Knights of Malta.",
+          "cz": "Motol: malá ves se zámečkem maltézských rytířů.",
+          "zh": "莫托尔：一个小村子，有一座马耳他骑士团的城堡。",
+          "de": "Motol: ein kleines Dorf mit einem Schlösschen der Malteserritter."
+        }
+      },
+      {
+        "slug": "kostel-sv-jana-nepomuckeho-kosire",
+        "relation": {
+          "en": "Košíře: joined in 1922. Its tall modern church came later.",
+          "cz": "Košíře: připojeny v roce 1922. Vysoký moderní kostel přibyl až později.",
+          "zh": "科希热：1922年并入，这座高高的现代教堂是后来才盖的。",
+          "de": "Košíře: 1922 angeschlossen. Die hohe moderne Kirche kam erst später."
+        }
+      },
+      {
+        "slug": "radlice-1783287722484",
+        "relation": {
+          "en": "Radlice: a village in a narrow valley, already on its way to becoming a factory suburb.",
+          "cz": "Radlice: vesnice v úzkém údolí, která se už měnila v tovární předměstí.",
+          "zh": "拉德利采：窄谷里的村子，当时正在变成工厂郊区。",
+          "de": "Radlice: ein Dorf im engen Tal, schon auf dem Weg zum Fabrikvorort."
+        }
+      },
+      {
+        "slug": "jinonice-chateau-1783285307832",
+        "relation": {
+          "en": "Jinonice: a farming estate of the Schwarzenbergs, chateau included.",
+          "cz": "Jinonice: schwarzenberské hospodářství i se zámkem.",
+          "zh": "吉诺尼采：施瓦岑贝格家族的农庄，外带一座城堡。",
+          "de": "Jinonice: ein Gutsbetrieb der Schwarzenberger samt Schloss."
+        }
+      },
+      {
+        "slug": "barrandov",
+        "relation": {
+          "en": "Hlubočepy: a few years later Barrandov grew up on the cliffs of this village.",
+          "cz": "Hlubočepy: o pár let později vyrostl na skalách téhle vsi Barrandov.",
+          "zh": "赫卢博切皮：几年以后，巴兰多夫就建在这个村子的山崖上。",
+          "de": "Hlubočepy: Ein paar Jahre später entstand auf den Felsen dieses Dorfes Barrandov."
+        }
+      },
+      {
+        "slug": "kostel-narozeni-panny-marie-mala-chuchle",
+        "relation": {
+          "en": "Malá Chuchle joined Prague. Its big sister, Velká Chuchle, stayed outside.",
+          "cz": "Malá Chuchle šla k Praze. Její větší sestra Velká Chuchle zůstala venku.",
+          "zh": "小胡赫莱并进了布拉格，它的姐姐大胡赫莱留在了外面。",
+          "de": "Malá Chuchle kam zu Prag. Die große Schwester Velká Chuchle blieb draußen."
+        }
+      },
+      {
+        "slug": "hodkoviky-1783378464116",
+        "relation": {
+          "en": "Hodkovičky: a small village by the river that woke up in the capital.",
+          "cz": "Hodkovičky: malá ves u řeky, která se probudila v hlavním městě.",
+          "zh": "霍德科维奇基：河边的小村子，一觉醒来就在首都了。",
+          "de": "Hodkovičky: ein kleines Dorf am Fluss, das in der Hauptstadt aufwachte."
+        }
+      },
+      {
+        "slug": "branik",
+        "relation": {
+          "en": "Braník brought Prague a limestone cliff and a brewery.",
+          "cz": "Braník přinesl Praze vápencovou skálu a pivovar.",
+          "zh": "布拉尼克：给布拉格带来了一面石灰岩崖壁和一家啤酒厂。",
+          "de": "Braník brachte Prag eine Kalkfelswand und eine Brauerei mit."
+        }
+      },
+      {
+        "slug": "podoli",
+        "relation": {
+          "en": "Podolí: lime kilns, quarries and soon the new city's waterworks.",
+          "cz": "Podolí: vápenky, lomy a zanedlouho i vodárna pro nové velkoměsto.",
+          "zh": "波多利：有石灰窑，有采石场，没过几年又盖起了新城市的水厂。",
+          "de": "Podolí: Kalköfen, Steinbrüche und bald auch das Wasserwerk der neuen Großstadt."
+        }
+      },
+      {
+        "slug": "kostel-narozeni-panny-marie-michle",
+        "relation": {
+          "en": "Michle: until 1903 the people of Nusle came to church here too.",
+          "cz": "Michle: do roku 1903 sem patřili farou i Nuselští.",
+          "zh": "米赫莱：1903年以前，努塞尔人也归这里的堂区管。",
+          "de": "Michle: Bis 1903 gehörten auch die Leute aus Nusle zu dieser Pfarrei."
+        }
+      },
+      {
+        "slug": "kostel-narozeni-panny-marie-zabehlice",
+        "relation": {
+          "en": "Záběhlice: a village once owned by King Wenceslas IV.",
+          "cz": "Záběhlice: ves, která kdysi patřila králi Václavu IV.",
+          "zh": "萨别赫利采：这个村子从前归国王瓦茨拉夫四世所有。",
+          "de": "Záběhlice: ein Dorf, das einst König Wenzel IV. gehörte."
+        }
+      },
+      {
+        "slug": "kostel-steti-sv-jana-krtitele-hostivar",
+        "relation": {
+          "en": "Hostivař: it came to Prague without two of its hamlets, which stayed outside.",
+          "cz": "Hostivař: přišla k Praze bez dvou osad, ty zůstaly za hranicí.",
+          "zh": "霍斯蒂瓦日：并进来的时候少了两个小村落，它们留在了界线外面。",
+          "de": "Hostivař: Es kam ohne zwei seiner Siedlungen zu Prag, sie blieben draußen."
+        }
+      },
+      {
+        "slug": "vrsovice",
+        "relation": {
+          "en": "Vršovice: a town for only twenty years, then a district.",
+          "cz": "Vršovice: městem byly jen dvacet let, pak se z nich stala čtvrť.",
+          "zh": "弗尔绍维采：只当了二十年的城市，就成了一个城区。",
+          "de": "Vršovice: nur zwanzig Jahre lang Stadt, dann ein Stadtviertel."
+        }
+      },
+      {
+        "slug": "kostel-neposkvrneneho-poceti",
+        "relation": {
+          "en": "Strašnice: an old village that joined Prague without a church of its own. This one came much later.",
+          "cz": "Strašnice: stará ves, která k Praze přišla bez vlastního kostela. Tenhle vznikl mnohem později.",
+          "zh": "斯特拉什尼采：并入布拉格时，这个老村子还没有自己的教堂，这一座是很久以后才盖的。",
+          "de": "Strašnice: ein altes Dorf, das ohne eigene Kirche zu Prag kam. Diese entstand viel später."
+        }
+      },
+      {
+        "slug": "kaple-sv-vaclava-malesice",
+        "relation": {
+          "en": "Malešice: a chapel, a manor farm and a village green, now in the capital.",
+          "cz": "Malešice: kaple, dvůr a náves, od Nového roku v hlavním městě.",
+          "zh": "马莱谢采：小教堂、庄园和村中绿地，从元旦起都在首都了。",
+          "de": "Malešice: Kapelle, Gutshof und Dorfanger, seit Neujahr in der Hauptstadt."
+        }
+      },
+      {
+        "slug": "meandry-rokytky",
+        "relation": {
+          "en": "Hrdlořezy: the name means “throat-cutters”. Prague took it in all the same.",
+          "cz": "Hrdlořezy: i s takovým jménem je Praha přijala.",
+          "zh": "赫尔德洛热齐：名字的意思是“割喉的人”，布拉格照样收下了。",
+          "de": "Hrdlořezy: Der Name bedeutet „Halsabschneider“. Prag nahm es trotzdem auf."
+        }
+      },
+      {
+        "slug": "kostel-svateho-jiri-hloubetin",
+        "relation": {
+          "en": "Hloubětín: once the property of a queen, since 1922 a part of Prague.",
+          "cz": "Hloubětín: kdysi majetek královny, od roku 1922 část Prahy.",
+          "zh": "赫罗贝京：从前是王后的产业，1922年起归了布拉格。",
+          "de": "Hloubětín: einst Besitz einer Königin, seit 1922 ein Teil von Prag."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "New Year's Day 1922, in the fields of Krč. An official nails up the notice: from this morning, this too is the capital, and everyone who lives here is a Praguer. The old farmer has his doubts. His horse is reading more closely.",
+        "cz": "Nový rok 1922, na polích v Krči. Úředník přibíjí vyhlášku: od dnešního rána je i tady hlavní město a všichni, kdo tu bydlí, jsou Pražané. Starý sedlák pochybuje. Jeho kůň čte pozorněji.",
+        "zh": "1922年元旦，克尔奇的田野。市政府的人来钉布告：从今天早上起，这里也是首都了，这里住的人都是布拉格人了。老农半信半疑，他的马倒是看得很仔细。",
+        "de": "Neujahr 1922, auf den Feldern von Krč. Ein Beamter nagelt die Bekanntmachung an: Seit heute früh ist auch das hier die Hauptstadt, und alle, die hier wohnen, sind Prager. Der alte Bauer hat seine Zweifel. Sein Pferd liest genauer."
+      }
+    ],
+    "images": [
+      "/history/greater-prague-1922.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Greater_Prague",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "870–today",
+          "description": {
+            "en": "How Prague grew, year by year, in twelve minutes (Ages of the City, YouTube)",
+            "cz": "Jak Praha rok po roce rostla, za dvanáct minut (Ages of the City, YouTube, anglicky i česky)",
+            "zh": "布拉格一年一年怎么长大，十二分钟看完（Ages of the City，YouTube，英语、捷克语）",
+            "de": "Wie Prag Jahr für Jahr wuchs, in zwölf Minuten (Ages of the City, YouTube, englisch und tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=gPd1VXjiEgo"
+        },
+        {
+          "label": "1922–2022",
+          "description": {
+            "en": "The city archive's outdoor exhibition for the hundredth birthday of Greater Prague (YouTube, in Czech)",
+            "cz": "Venkovní výstava městského archivu ke stým narozeninám Velké Prahy (YouTube)",
+            "zh": "大布拉格一百岁，市档案馆办的露天展览（YouTube，捷克语）",
+            "de": "Die Freiluftausstellung des Stadtarchivs zum hundertsten Geburtstag von Groß-Prag (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=DN2DpsVGF7I"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "the-german-who-taught-czech-1926",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1926.78,
+    "year": {
+      "en": "October 1926",
+      "cz": "říjen 1926",
+      "zh": "1926年10月",
+      "de": "Oktober 1926"
+    },
+    "title": {
+      "en": "The German Minister Who Taught Czech",
+      "cz": "Německý ministr, který učil češtinu",
+      "zh": "教捷克语的德意志部长",
+      "de": "Der deutsche Minister, der Tschechisch lehrte"
+    },
+    "hookLine": {
+      "en": "The prime minister spoke hardly any German. Luckily, the first German minister was a professor of Czech.",
+      "cz": "Předseda vlády německy skoro neuměl. Naštěstí byl první německý ministr profesorem češtiny.",
+      "zh": "总理几乎不会说德语。幸好，头一位德意志部长是捷克语教授。",
+      "de": "Der Ministerpräsident sprach kaum Deutsch. Zum Glück war der erste deutsche Minister Professor für Tschechisch."
+    },
+    "summary": {
+      "en": "On 14 October 1926 the Chamber of Deputies, still meeting in the concert hall of the Rudolfinum, heard the names of the new ministers. The stenographer noted applause after two of them that nobody had ever heard in such a list: Mayr-Harting, justice, and Spina, public works. [[b]]Both were Germans.[[/b]] Six years earlier, in the same hall, [[link:now-everyone-is-here-1920]]a German deputy had declared that the laws of this state did not apply to his people[[/link]]. Now a German was in charge of justice.\n\nThe man who brought them in was the prime minister, Antonín Švehla, a farmer from Hostivař. We know him from 28 October 1918, [[link:closed-for-the-revolution-1918]]when he had the clerks of the Grain Institute swear loyalty to a state that did not yet exist[[/link]]. He was a master of compromise, with one handicap: he spoke very little German, and is said to have disliked negotiating with the German parties for that reason.\n\nFranz Spina had no such trouble. He came from a small Moravian town where people spoke both languages, and he was a professor at the German University in Prague. His subject was Czech. When a German minister was first considered in 1922, he was the favourite, because of the other German politicians it was said that none could speak decent Czech. [[b]]So a Czech who knew no German made an agreement with a German who taught Czech.[[/b]]\n\nWhat brought them together was not brotherly love but the price of grain. After the election of 1925 the old alliance of Czech parties fell apart. Then it turned out that Czech farmers and German farmers wanted the same thing, a duty on foreign grain, and that Czech Catholics and German Catholics also agreed: the state should pay priests better. In June 1926 they voted for both together, while other deputies raged. [[b]]In October they formed a government.[[/b]]\n\nThe president had wished for German ministers for years. After the two of them had called on him, he wrote to Švehla:\n\n[[quote:0]]\n\nNow Švehla stood before the deputies. Some of them shouted, the chairman rang his bell, and the prime minister said:\n\n[[quote:1]]\n\nCzechs and Germans, he added, had already lived together on this soil for more than a thousand years. The next day it was the turn of the Germans who had stayed out. Deputy Keibl remarked that he knew that phrase about the thousand years, and that the new German friends had evidently helped to write the speech. Then he counted: fourteen ministers, two of them German. To his countrymen in the government he offered a line from Goethe's Faust:\n\n[[quote:2]]\n\nFor eight years German politicians had scolded the government. [[b]]Now two Germans sat in it, and were scolded in German.[[/b]]\n\nThe Czechs had their doubts too. In November a humorous magazine drew Švehla as a farmer in clogs, with the two German ministers as new farmhands filling sacks of grain behind him. The new hands do work, the farmer is thinking. [[b]]I only dread the day they start talking about wages.[[/b]]",
+      "cz": "Dne 14. října 1926 vyslechla poslanecká sněmovna, která stále zasedala v koncertním sále Rudolfina, jména nových ministrů. Těsnopisec zapsal potlesk i po dvou, jaká v takovém seznamu ještě nikdy nezazněla: Mayr-Harting, spravedlnost, a Spina, veřejné práce. [[b]]Oba byli Němci.[[/b]] Před šesti lety v témže sále [[link:now-everyone-is-here-1920]]jeden německý poslanec prohlásil, že zákony tohoto státu pro jeho lidi neplatí[[/link]]. Teď měl spravedlnost na starosti Němec.\n\nPřivedl je předseda vlády Antonín Švehla, sedlák z Hostivaře. Známe ho z 28. října 1918, [[link:closed-for-the-revolution-1918]]kdy nechal úředníky obilního ústavu přísahat věrnost státu, který ještě neexistoval[[/link]]. Byl to mistr kompromisu s jednou slabinou: německy uměl jen velmi málo a s německými stranami prý právě proto nejednal rád.\n\nFranz Spina takové potíže neměl. Pocházel z moravského městečka, kde se mluvilo oběma jazyky, a byl profesorem německé univerzity v Praze. Jeho oborem byla čeština. Když se o německém ministrovi poprvé uvažovalo v roce 1922, byl favoritem, protože o ostatních německých politicích se říkalo, že nikdo z nich neumí slušně česky. [[b]]A tak se Čech, který neuměl německy, dohodl s Němcem, který učil češtinu.[[/b]]\n\nNesvedla je dohromady bratrská láska, ale cena obilí. Po volbách v roce 1925 se stará koalice českých stran rozpadla. A pak se ukázalo, že čeští a němečtí sedláci chtějí totéž, clo na cizí obilí, a že se shodnou i čeští a němečtí katolíci: stát má lépe platit kněze. V červnu 1926 pro obojí společně hlasovali, zatímco jiní poslanci bouřili. [[b]]V říjnu spolu sestavili vládu.[[/b]]\n\nPrezident si německé ministry přál už léta. Když ho ti dva navštívili, napsal Švehlovi:\n\n[[quote:0]]\n\nTeď stál Švehla před poslanci. Někteří pokřikovali, předseda zvonil a předseda vlády řekl:\n\n[[quote:1]]\n\nČeši a Němci, dodal, spolu na této půdě prožili už víc než tisíc let. Druhý den přišli na řadu Němci, kteří zůstali stranou. Poslanec Keibl poznamenal, že tu frázi o tisíci letech dobře zná a že na projevu zjevně pracovali noví němečtí přátelé. Pak počítal: čtrnáct ministrů, z toho dva Němci. Krajanům ve vládě věnoval větu z Goethova Fausta:\n\n[[quote:2]]\n\nOsm let němečtí politici vládě spílali. [[b]]Teď v ní dva Němci seděli a spílalo se jim německy.[[/b]]\n\nPochybnosti měli i Češi. V listopadu nakreslil jeden humoristický časopis Švehlu jako hospodáře v dřevácích a oba německé ministry jako nové čeledíny, kteří za ním plní pytle obilím. Noví čeledínové pracují, pravda, myslí si hospodář. [[b]]Jen mám strach, až začnou mluvit o mzdě.[[/b]]",
+      "zh": "1926年10月14日，众议院听主席宣读新部长的名单。会场还是鲁道夫音乐厅的演奏大厅。有两个名字，这种名单上从来没出现过：司法部长迈尔-哈廷，公共工程部长斯皮纳。速记员在后面记下：掌声。[[b]]这两位都是德意志人。[[/b]]六年前，就在这间大厅里，[[link:now-everyone-is-here-1920]]一位德意志议员宣布，这个国家的法律管不着德意志人[[/link]]。如今，管司法的就是德意志人。\n\n把他们请进来的，是总理安东宁·什韦赫拉，霍斯蒂瓦日的一个农民，也是我们的老熟人。1918年10月28日，[[link:closed-for-the-revolution-1918]]他让粮食局的职员向一个还不存在的国家宣誓效忠[[/link]]。他最会让各方各退一步，只有一个短处：德语几乎不会说。据说，他因此不爱跟德意志政党谈判。\n\n弗兰茨·斯皮纳就没有这个烦恼。他在摩拉维亚的一座小镇长大，那里两种话都有人说。他是布拉格德语大学的教授，教的是捷克语。1922年，就有人想过请一位德意志人当部长，他最被看好，因为据说其他德意志政治家，没有一个能说像样的捷克语。[[b]]于是，一个不会德语的捷克人，跟一个教捷克语的德意志人谈成了。[[/b]]\n\n让他们坐到一起的，不是手足情，是粮价。1925年选举以后，捷克各党的老联盟散了伙。这时大家才发现，捷克农民和德意志农民想要的是一样东西：对外国粮食收关税。捷克的天主教徒和德意志的天主教徒也想到了一处：国家该给神父涨工资。1926年6月，他们一起投票，两件事都通过了，别的议员在台下吵翻了天。[[b]]到了10月，他们一起组成了政府。[[/b]]\n\n马萨里克总统盼德意志部长，盼了好多年。两位部长来见过他以后，他给什韦赫拉写信：\n\n[[quote:0]]\n\n现在，什韦赫拉站在议员面前。有的议员在下面喊，主席在上面摇铃，总理说：\n\n[[quote:1]]\n\n他还说，捷克人和德意志人在这片土地上，已经一起过了一千多年。第二天，轮到没进政府的德意志人发言。议员凯布尔说，“一千年”这个词他耳熟得很，看来新来的德意志朋友帮着改过稿子。接着他算了一笔账：十四个部长，德意志人只有两个。他送给政府里的同胞一句歌德《浮士德》里的话：\n\n[[quote:2]]\n\n八年来，都是德意志人骂政府。[[b]]现在有两个德意志人坐进了政府，挨的骂，也是德语的。[[/b]]\n\n捷克人那边也有顾虑。11月，一份幽默杂志把什韦赫拉画成脚踩木鞋的农场主，两位德意志部长是新来的长工，正在他身后装粮食。农场主心想：新来的干活倒是肯干，[[b]]我就怕他们哪天开口谈工钱。[[/b]]",
+      "de": "Am 14. Oktober 1926 hörte das Abgeordnetenhaus, das noch immer im Konzertsaal des Rudolfinums tagte, die Namen der neuen Minister. Der Stenograf vermerkte Beifall auch nach zweien, wie sie auf einer solchen Liste noch nie gestanden hatten: Mayr-Harting, Justiz, und Spina, öffentliche Arbeiten. [[b]]Beide waren Deutsche.[[/b]] Sechs Jahre zuvor hatte im selben Saal [[link:now-everyone-is-here-1920]]ein deutscher Abgeordneter erklärt, die Gesetze dieses Staates gälten für seine Leute nicht[[/link]]. Nun war ein Deutscher für die Justiz zuständig.\n\nHereingeholt hatte sie der Ministerpräsident Antonín Švehla, ein Bauer aus Hostivař. Wir kennen ihn vom 28. Oktober 1918, [[link:closed-for-the-revolution-1918]]als er die Beamten der Getreideanstalt einem Staat Treue schwören ließ, den es noch gar nicht gab[[/link]]. Er war ein Meister des Kompromisses mit einer Schwäche: Er sprach kaum Deutsch und soll gerade deshalb ungern mit den deutschen Parteien verhandelt haben.\n\nFranz Spina hatte solche Sorgen nicht. Er stammte aus einem mährischen Städtchen, in dem man beide Sprachen sprach, und war Professor an der Deutschen Universität in Prag. Sein Fach war Tschechisch. Als man 1922 zum ersten Mal an einen deutschen Minister dachte, war er der Favorit, denn von den anderen deutschen Politikern hieß es, keiner könne ordentlich Tschechisch. [[b]]So einigte sich ein Tscheche, der kein Deutsch konnte, mit einem Deutschen, der Tschechisch lehrte.[[/b]]\n\nZusammengebracht hatte sie nicht brüderliche Liebe, sondern der Getreidepreis. Nach der Wahl von 1925 zerfiel das alte Bündnis der tschechischen Parteien. Da zeigte sich, dass tschechische und deutsche Bauern dasselbe wollten, einen Zoll auf ausländisches Getreide, und dass auch tschechische und deutsche Katholiken sich einig waren: Der Staat sollte die Priester besser bezahlen. Im Juni 1926 stimmten sie gemeinsam für beides, während andere Abgeordnete tobten. [[b]]Im Oktober bildeten sie zusammen eine Regierung.[[/b]]\n\nDer Präsident hatte sich seit Jahren deutsche Minister gewünscht. Nach dem Besuch der beiden schrieb er an Švehla:\n\n[[quote:0]]\n\nNun stand Švehla vor den Abgeordneten. Einige riefen dazwischen, der Vorsitzende läutete mit der Glocke, und der Ministerpräsident sagte:\n\n[[quote:1]]\n\nTschechen und Deutsche, fügte er hinzu, hätten auf diesem Boden schon mehr als tausend Jahre miteinander gelebt. Am nächsten Tag waren die Deutschen an der Reihe, die draußen geblieben waren. Der Abgeordnete Keibl bemerkte, die Phrase von den tausend Jahren kenne er gut, an der Rede hätten offenbar die neuen deutschen Freunde mitgeschrieben. Dann rechnete er: vierzehn Minister, davon zwei Deutsche. Seinen Landsleuten in der Regierung widmete er einen Satz aus Goethes Faust:\n\n[[quote:2]]\n\nAcht Jahre lang hatten deutsche Politiker auf die Regierung geschimpft. [[b]]Nun saßen zwei Deutsche darin und wurden auf Deutsch beschimpft.[[/b]]\n\nAuch die Tschechen hatten ihre Zweifel. Im November zeichnete ein Witzblatt Švehla als Bauern in Holzschuhen und die beiden deutschen Minister als neue Knechte, die hinter ihm Getreide in Säcke füllen. Die neuen Knechte arbeiten ja, denkt der Bauer. [[b]]Mir graut nur vor dem Tag, an dem sie vom Lohn anfangen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I keep seeing those Germans before me, a splendid thing and a fine one! And how glad I am that I am not alone, that you have taken the matter up so seriously and so well.",
+          "cz": "Pořád vidím ty Němce před sebou, báječná věc a pěkná! A jak jsem rád, že nejsem sám, že jste se věci ujal tak vážně a dobře.",
+          "zh": "我眼前老是那几个德意志人，真是件大好事，真漂亮！我多高兴啊，原来我不是一个人，您把这件事办得这么认真，这么好。",
+          "de": "Immerzu sehe ich diese Deutschen vor mir, eine wunderbare Sache und eine schöne! Und wie froh ich bin, dass ich nicht allein bin, dass Sie sich der Sache so ernsthaft und so gut angenommen haben."
+        },
+        "attribution": {
+          "en": "Tomáš Masaryk, letter to Antonín Švehla, October 1926",
+          "cz": "Tomáš Masaryk, dopis Antonínu Švehlovi, říjen 1926",
+          "zh": "托马什·马萨里克致安东宁·什韦赫拉的信，1926年10月",
+          "de": "Tomáš Masaryk, Brief an Antonín Švehla, Oktober 1926"
+        }
+      },
+      {
+        "text": {
+          "en": "Today … we can deal with one another in our state as free citizens, without foreign patronage, directly, openly, as equal with equal.",
+          "cz": "Dnes … můžeme jednati v našem státě jako svobodní občané bez cizí patronance, přímo, otevřeně, jako rovný s rovným.",
+          "zh": "今天……在我们的国家里，我们可以作为自由的公民，不靠外人撑腰，直接地、坦率地、平等地商量事情。",
+          "de": "Heute … können wir in unserem Staat als freie Bürger ohne fremde Patronanz verhandeln, unmittelbar, offen, als Gleiche mit Gleichen."
+        },
+        "attribution": {
+          "en": "Antonín Švehla in the Chamber of Deputies, 14 October 1926",
+          "cz": "Antonín Švehla v poslanecké sněmovně, 14. října 1926",
+          "zh": "安东宁·什韦赫拉在众议院，1926年10月14日",
+          "de": "Antonín Švehla im Abgeordnetenhaus, 14. Oktober 1926"
+        }
+      },
+      {
+        "text": {
+          "en": "You think you are pushing, and you are being pushed!",
+          "cz": "Myslíš, že strkáš, a zatím strkají tebe!",
+          "zh": "你以为是你在推，其实是别人在推你！",
+          "de": "Du glaubst zu schieben und du wirst geschoben!"
+        },
+        "attribution": {
+          "en": "Deputy Keibl, 15 October 1926, after Goethe",
+          "cz": "Poslanec Keibl, 15. října 1926, podle Goetha",
+          "zh": "议员凯布尔，1926年10月15日，语出歌德",
+          "de": "Abgeordneter Keibl, 15. Oktober 1926, nach Goethe"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "The Chamber of Deputies met in its concert hall.",
+          "cz": "V jeho koncertním sále zasedala poslanecká sněmovna.",
+          "zh": "当时众议院就在它的演奏大厅里开会。",
+          "de": "In seinem Konzertsaal tagte das Abgeordnetenhaus."
+        }
+      },
+      {
+        "slug": "pamatnik-antonina-svehly",
+        "relation": {
+          "en": "The farmer who became prime minister, in the middle of his own village.",
+          "cz": "Sedlák, který se stal předsedou vlády, uprostřed své vlastní vsi.",
+          "zh": "当上总理的农民，立在他自己的村子里。",
+          "de": "Der Bauer, der Ministerpräsident wurde, mitten in seinem eigenen Dorf."
+        }
+      },
+      {
+        "slug": "stara-hostivar",
+        "relation": {
+          "en": "Švehla's village, where he had his farm.",
+          "cz": "Švehlova rodná ves, kde měl svůj statek.",
+          "zh": "什韦赫拉的家乡，他的农庄就在村里。",
+          "de": "Švehlas Heimatdorf, in dem sein Hof stand."
+        }
+      },
+      {
+        "slug": "horejsi-a-dolejsi-mlyn-hostivar",
+        "relation": {
+          "en": "One of these mills belonged to the Švehla family.",
+          "cz": "Jeden z mlýnů patřil rodině Švehlových.",
+          "zh": "其中一座磨坊是什韦赫拉家的。",
+          "de": "Eine der Mühlen gehörte der Familie Švehla."
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "The old seat of the university, which Czechs and Germans had divided between them.",
+          "cz": "Staré sídlo univerzity, o kterou se Češi a Němci rozdělili.",
+          "zh": "大学的老校舍。捷克人和德意志人把这所大学分成了两所。",
+          "de": "Der alte Sitz der Universität, die sich Tschechen und Deutsche geteilt hatten."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "In the garden of the Švehla farm in Hostivař. From the left Švehla with a handful of wheat, Professor Spina, Mayr-Harting and President Masaryk, who sometimes rode here on Sundays on his brown horse.",
+        "cz": "V zahradě Švehlova statku v Hostivaři. Zleva Švehla s hrstí pšenice, profesor Spina, Mayr-Harting a prezident Masaryk, který sem v neděli občas přijížděl na hnědém koni.",
+        "zh": "霍斯蒂瓦日，什韦赫拉家的花园。从左到右：抓着一把麦子的什韦赫拉、斯皮纳教授、迈尔-哈廷和马萨里克总统。总统星期天有时骑着棕马来这里。",
+        "de": "Im Garten des Švehla-Hofs in Hostivař. Von links Švehla mit einer Handvoll Weizen, Professor Spina, Mayr-Harting und Präsident Masaryk, der sonntags manchmal auf seinem braunen Pferd herkam."
+      }
+    ],
+    "images": [
+      "/history/the-german-who-taught-czech-1926.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Spina",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Antonín Švehla",
+          "description": {
+            "en": "A short portrait of Antonín Švehla for the 150th anniversary of his birth (ÚZEI, YouTube, in Czech)",
+            "cz": "Krátký medailonek Antonína Švehly ke 150. výročí narození (ÚZEI, YouTube)",
+            "zh": "什韦赫拉诞辰150周年的人物短片（ÚZEI，YouTube，捷克语）",
+            "de": "Kurzes Porträt Antonín Švehlas zum 150. Geburtstag (ÚZEI, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=JbfNYuWD9YQ"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-language-we-understand-1925",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1926.9,
+    "year": {
+      "en": "1918–1926",
+      "cz": "1918–1926",
+      "zh": "1918–1926年",
+      "de": "1918–1926"
+    },
+    "title": {
+      "en": "The Workshop the Empire Left Behind",
+      "cz": "Dílna, která zbyla po říši",
+      "zh": "帝国留下的作坊",
+      "de": "Die Werkstatt, die das Reich hinterließ"
+    },
+    "hookLine": {
+      "en": "One badly answered complaint, one empire's worth of factories, and a gun maker that ended up on the front of a car.",
+      "cz": "Jedna odbytá reklamace, továrny po celé říši a zbrojovka, jejíž jméno skončilo na předku auta.",
+      "zh": "一封没人肯好好回的投诉信，一整个帝国留下的工厂，还有一家把名字挂上了车头的兵工厂。",
+      "de": "Eine schlecht beantwortete Beschwerde, die Fabriken eines ganzen Reiches und ein Kanonenbauer, dessen Name vorn auf einem Auto landete."
+    },
+    "summary": {
+      "en": "In the summer of 1894 the chain kept slipping off Václav Klement's bicycle. Klement sold books in Mladá Boleslav, north of Prague. The bicycle was German and still under warranty, so he took a sheet of squared paper, wrote a complaint in Czech and sent it to the maker's branch in Ústí nad Labem. A few days later his own letter came back. On the reverse someone had written:\n\n[[quote:0]]\n\nKlement did not write again. He found a mechanic, Václav Laurin, and they began to repair bicycles themselves, then to build them, then motorcycles, and from 1905 cars. [[b]]The Germans had saved themselves one repair and gained a competitor.[[/b]] The sheet of squared paper is now kept in the National Technical Museum in Prague.\n\nKlement and Laurin were not the only ones. When Austria-Hungary fell apart, Czechoslovakia received a fifth of its land and a quarter of its people, but 60 to 70 per cent of its industry: most of the porcelain, the glass and the sugar, and more than half of the beer. [[b]]It had inherited the workshop of an empire, but not the empire's customers.[[/b]] They now lived abroad, behind new borders.\n\nIn Prague the chimneys stood in Libeň and Vysočany. Emil Kolben, who had worked for Edison in America, built electrical machines there. Next door they made cars called Praga, which is Latin for Prague.\n\nIn Vršovice there was another factory, and what it made was the size of a fingernail: snap fasteners. Its owner, Jindřich Waldes, named them after the most famous diamond in the world, Koh-i-noor. [[b]]Half of all the snap fasteners in the world are said to have come from here.[[/b]] The Koh-i-noor that makes pencils is a different firm, down in České Budějovice. The two simply agreed to share one diamond.\n\nIn April 1919 Masaryk came to look round the Praga works, on his first visit to any factory as president. A few days later he was in Mladá Boleslav, at Laurin and Klement's. It was in one of their cars that [[link:the-professor-comes-home-1918]]he is said to have ridden home from the station[[/link]]. He told the workers what he hoped for:\n\n[[quote:1]]\n\nIndustry did catch up fast. By the end of the twenties Czechoslovakia ranked tenth in the world for industrial output. [[b]]Counted by the number of people to each car, it ranked twenty-first.[[/b]] The workers' cars would have to wait a while.\n\nThe biggest factory of all stood in Plzeň and had never made a car. Škoda had been the largest arms works in the Empire, and the heavy guns of its battleships came from there. Now the war was over, the fleet was gone, and the works were close to bankruptcy. French money came to the rescue, and so did something new: locomotives. The first was handed over in June 1920. In September 1921 the hundredth was ready, and it went to Romania. The guns were not given up either.\n\nOn a June night in 1924 a large part of Laurin and Klement's factory burned down. Business had been poor even before that, and they needed a strong partner. In 1925 they joined Škoda: about 1,100 people went in with more than 30,000. From then on the cars carried the big one's name. [[b]]That is how the name of a gun maker came to be on a family car.[[/b]] A few years later Škoda built its Prague headquarters, a palace in Jungmannova Street.\n\nThe first car to carry the Škoda badge was a huge limousine built in Plzeň under a foreign licence, a Hispano-Suiza. It went to the president in May 1926 and cost 280,000 crowns. Masaryk tried it out and wrote to his son Jan in London:\n\n[[quote:2]]\n\nSo once again something on wheels went back with a complaint. [[b]]This time the factory understood every word.[[/b]] It put the car right, and the car went back to the Castle and was given the number plate N-1.",
+      "cz": "V létě 1894 padal Václavu Klementovi z kola řetěz. Klement prodával knihy v Mladé Boleslavi severně od Prahy. Kolo bylo německé a ještě v záruce, a tak vzal čtverečkovaný papír, napsal česky reklamaci a poslal ji pobočce výrobce do Ústí nad Labem. Za pár dní se mu vrátil jeho vlastní dopis. Na rubu stálo:\n\n[[quote:0]]\n\nKlement už nic nepsal. Našel si mechanika Václava Laurina a začali kola opravovat sami, pak je i vyrábět, potom motocykly a od roku 1905 automobily. [[b]]Němci ušetřili jednu opravu a získali konkurenta.[[/b]] Čtverečkovaný papír dnes uchovává Národní technické muzeum v Praze.\n\nKlement s Laurinem nebyli sami. Když se Rakousko-Uhersko rozpadlo, připadla Československu pětina jeho území a čtvrtina obyvatel, ale 60 až 70 procent průmyslu: většina porcelánu, skla i cukru a víc než polovina piva. [[b]]Zdědilo dílnu celé říše, jen bez jejích zákazníků.[[/b]] Ti teď žili v cizině, za novými hranicemi.\n\nV Praze stály komíny v Libni a ve Vysočanech. Emil Kolben, který v Americe pracoval u Edisona, tam stavěl elektrické stroje. Hned vedle se vyráběly automobily Praga, latinsky Praha.\n\nVe Vršovicích stála ještě jedna továrna a to, co vyráběla, bylo velké jako nehet: patentky. Majitel Jindřich Waldes je pojmenoval po nejslavnějším diamantu světa, Koh-i-noor. [[b]]Odtud prý pocházela polovina všech patentek na světě.[[/b]] Koh-i-noor, který dělá tužky, je jiná firma, dole v Českých Budějovicích. Jen se spolu dohodly, že se o jeden diamant podělí.\n\nV dubnu 1919 se do pragovky přišel podívat Masaryk, byla to jeho první prezidentská návštěva v továrně. O pár dní později byl v Mladé Boleslavi u Laurina a Klementa. Právě v jejich voze prý [[link:the-professor-comes-home-1918]]odjížděl z nádraží, když se vrátil domů[[/link]]. Dělníkům řekl, v co doufá:\n\n[[quote:1]]\n\nPrůmysl doháněl svět rychle. Koncem dvacátých let bylo Československo objemem průmyslové výroby desáté na světě. [[b]]Podle toho, kolik lidí připadalo na jedno auto, bylo jednadvacáté.[[/b]] Dělníci si na svá auta museli ještě počkat.\n\nNejvětší továrna ze všech stála v Plzni a auto nikdy nevyrobila. Škodovka bývala největší zbrojovkou říše a pocházela z ní těžká děla jejích bitevních lodí. Jenže válka skončila, loďstvo bylo pryč a podniku hrozil krach. Zachránily ho francouzské peníze a také něco nového: lokomotivy. První předali v červnu 1920. V září 1921 byla hotová stá a jela do Rumunska. Děla se ovšem vyráběla dál.\n\nJedné červnové noci roku 1924 vyhořela velká část továrny Laurina a Klementa. Obchody se nehrnuly už předtím a oba potřebovali silného partnera. V roce 1925 se spojili se Škodovkou: asi 1100 lidí se přidalo k více než 30 000. Auta od té doby nesla jméno toho většího. [[b]]Tak se jméno výrobce děl dostalo na rodinné auto.[[/b]] O pár let později si Škodovka postavila pražské ústředí, palác v Jungmannově ulici.\n\nPrvní osobní vůz se značkou Škoda byla obrovská limuzína Hispano-Suiza, kterou v Plzni postavili podle cizí licence. V květnu 1926 ji dostal prezident a stála 280 000 korun. Masaryk ji vyzkoušel a napsal synovi Janovi do Londýna:\n\n[[quote:2]]\n\nA tak se zase jednou vracel stroj s reklamací. [[b]]Tentokrát v továrně rozuměli každému slovu.[[/b]] Vůz opravili, vrátil se na Hrad a dostal značku N-1.",
+      "zh": "1894年夏天，瓦茨拉夫·克莱门特的自行车老是掉链子。他在布拉格北边的姆拉达-博莱斯拉夫开书店。车是德国牌子，还在保修期，他就找了一张方格纸，用捷克语写了封投诉信，寄给厂家在拉贝河畔乌斯季的分店。过了几天，他自己的信被退了回来，背面多了一行字：\n\n[[quote:0]]\n\n克莱门特没有再写信。他找来机械师瓦茨拉夫·劳林，两个人自己修自行车，接着自己造自行车，后来造摩托车，1905年起又造汽车。[[b]]德国人省下了一次修理，多出来一个对手。[[/b]]那张方格纸，现在收藏在布拉格的国家技术博物馆。\n\n像他们这样的人还有很多。奥匈帝国散了以后，捷克斯洛伐克分到五分之一的土地、四分之一的人口，却分到了六到七成的工业。瓷器、玻璃和糖，大部分都在这里生产，啤酒也占了一半以上。[[b]]帝国的作坊留给了它，帝国的顾客却没有留下来。[[/b]]他们现在都成了外国人，中间还隔着新的国界。\n\n布拉格的烟囱，立在利本和维索恰尼。埃米尔·科尔本在美国给爱迪生干过活，回来以后在这里造电机。旁边的工厂造汽车，牌子叫“普拉加”，就是拉丁语的“布拉格”。\n\n弗尔绍维采还有一家厂，造的东西只有指甲盖大小：按扣。老板因德日赫·瓦尔德斯用世上最有名的钻石给它起名，叫Koh-i-noor。[[b]]据说，全世界的按扣，有一半是从这里出去的。[[/b]]做铅笔的那家Koh-i-noor在南边的捷克布杰约维采，跟它不是一家，只是说好了共用一颗钻石。\n\n1919年4月，马萨里克来参观普拉加的工厂，这是他当总统以后头一回进工厂。几天以后，他又去了姆拉达-博莱斯拉夫，看劳林和克莱门特的厂。据说，[[link:the-professor-comes-home-1918]]他回国那天从车站坐走的汽车[[/link]]，就是他们造的。他对工人说：\n\n[[quote:1]]\n\n工业倒是追得很快。到20年代末，捷克斯洛伐克的工业产量排到了世界第十。[[b]]可要是按多少人才有一辆汽车来算，它只排第二十一。[[/b]]工人们的汽车，还得再等等。\n\n最大的一家厂在比尔森，从来没造过汽车。斯柯达是帝国最大的兵工厂，帝国战列舰上的重炮，就是它造的。现在仗打完了，舰队没了，工厂眼看要破产。救它的是法国人的钱，还有一样新产品：火车头。1920年6月，第一台交了货。1921年9月，第一百台造好了，卖给了罗马尼亚。大炮也没有停产。\n\n1924年6月的一个夜里，劳林和克莱门特的工厂烧掉了一大半。生意本来就不好做，他们需要一个有钱的伙伴。1925年，他们并入了斯柯达：一边一千一百人左右，另一边三万多人。从此，车上挂的是大厂的名字。[[b]]造大炮的招牌，就这样挂到了家用汽车上。[[/b]]几年以后，斯柯达在布拉格的荣格曼街盖了一座大楼，当作总部。\n\n第一辆挂斯柯达标志的轿车，是比尔森造的一辆豪华大轿车，照外国牌子希斯巴诺-苏莎的图纸造，花了28万克朗。1926年5月，它交到了总统手里。马萨里克坐了坐，给在伦敦的儿子扬写信：\n\n[[quote:2]]\n\n带轮子的东西出了毛病，又是一封抱怨的信。[[b]]这一回，厂家每个字都看懂了。[[/b]]车修好以后，回到城堡，挂上了N-1号车牌。",
+      "de": "Im Sommer 1894 sprang Václav Klement ständig die Fahrradkette ab. Klement war Buchhändler in Mladá Boleslav, deutsch Jungbunzlau, nördlich von Prag. Das Rad war deutsch und hatte noch Garantie, also nahm er ein Blatt Karopapier, schrieb auf Tschechisch eine Beschwerde und schickte sie an die Filiale des Herstellers in Ústí nad Labem, deutsch Aussig. Ein paar Tage später kam sein eigener Brief zurück. Auf der Rückseite stand:\n\n[[quote:0]]\n\nKlement schrieb nicht noch einmal. Er tat sich mit dem Mechaniker Václav Laurin zusammen, und sie reparierten Fahrräder selbst, dann bauten sie welche, dann Motorräder und ab 1905 Autos. [[b]]Die Deutschen hatten sich eine Reparatur gespart und einen Konkurrenten bekommen.[[/b]] Das Blatt Karopapier liegt heute im Technischen Nationalmuseum in Prag.\n\nKlement und Laurin waren nicht die Einzigen. Als Österreich-Ungarn zerfiel, bekam die Tschechoslowakei ein Fünftel des Landes und ein Viertel der Menschen, aber 60 bis 70 Prozent der Industrie: den größten Teil von Porzellan, Glas und Zucker und mehr als die Hälfte des Biers. [[b]]Sie hatte die Werkstatt eines Reiches geerbt, nur nicht seine Kunden.[[/b]] Die lebten jetzt im Ausland, hinter neuen Grenzen.\n\nIn Prag standen die Schornsteine in Libeň und Vysočany. Emil Kolben, der in Amerika bei Edison gearbeitet hatte, baute dort elektrische Maschinen. Gleich nebenan entstanden Autos der Marke Praga, lateinisch für Prag.\n\nIn Vršovice stand noch eine Fabrik, und was sie herstellte, war so groß wie ein Fingernagel: Druckknöpfe. Der Besitzer Jindřich Waldes nannte sie nach dem berühmtesten Diamanten der Welt, Koh-i-noor. [[b]]Die Hälfte aller Druckknöpfe der Welt soll von hier gekommen sein.[[/b]] Das Koh-i-noor der Bleistifte ist eine andere Firma, unten in Budweis. Die beiden einigten sich nur darauf, sich einen Diamanten zu teilen.\n\nIm April 1919 kam Masaryk ins Praga-Werk, es war sein erster Fabrikbesuch als Präsident. Ein paar Tage später war er in Mladá Boleslav bei Laurin und Klement. In einem ihrer Wagen soll er [[link:the-professor-comes-home-1918]]bei seiner Heimkehr vom Bahnhof abgefahren sein[[/link]]. Den Arbeitern sagte er, worauf er hoffte:\n\n[[quote:1]]\n\nDie Industrie holte schnell auf. Ende der zwanziger Jahre stand die Tschechoslowakei bei der Industrieproduktion weltweit an zehnter Stelle. [[b]]Zählte man, wie viele Menschen auf ein Auto kamen, stand sie an einundzwanzigster.[[/b]] Auf ihre Autos mussten die Arbeiter noch ein wenig warten.\n\nDas größte Werk von allen stand in Pilsen und hatte noch nie ein Auto gebaut. Škoda war die größte Waffenschmiede des Reiches gewesen, die schweren Geschütze seiner Schlachtschiffe kamen von hier. Nun war der Krieg vorbei, die Flotte weg und das Werk dem Bankrott nahe. Retter waren französisches Geld und etwas Neues: Lokomotiven. Die erste wurde im Juni 1920 übergeben. Im September 1921 war die hundertste fertig, sie ging nach Rumänien. Geschütze baute man trotzdem weiter.\n\nIn einer Juninacht 1924 brannte ein großer Teil der Fabrik von Laurin und Klement ab. Schon vorher waren die Geschäfte schlecht gegangen, und sie brauchten einen starken Partner. 1925 schlossen sie sich mit Škoda zusammen: rund 1100 Leute kamen zu mehr als 30 000. Die Autos trugen fortan den Namen des Größeren. [[b]]So kam der Name eines Kanonenbauers auf ein Familienauto.[[/b]] Ein paar Jahre später baute sich Škoda seinen Prager Hauptsitz, ein Palais in der Jungmannova-Straße.\n\nDer erste Personenwagen mit dem Škoda-Zeichen war eine riesige Limousine, die man in Pilsen nach ausländischer Lizenz baute, ein Hispano-Suiza. Im Mai 1926 bekam ihn der Präsident, er kostete 280 000 Kronen. Masaryk probierte ihn aus und schrieb seinem Sohn Jan nach London:\n\n[[quote:2]]\n\nWieder ging also ein Fahrzeug mit einer Beschwerde zurück. [[b]]Diesmal verstand man im Werk jedes Wort.[[/b]] Der Wagen wurde in Ordnung gebracht, kam zurück auf die Burg und erhielt das Kennzeichen N-1."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "If you want a reply from us, we require your message in a language we understand.",
+          "cz": "Chcete-li od nás odpověď, požadujeme sdělení v jazyce nám srozumitelném.",
+          "zh": "如果您想得到我们的答复，请用我们看得懂的语言来信。",
+          "de": "Wenn Sie von uns eine Antwort wünschen, verlangen wir Ihre Mitteilung in einer uns verständlichen Sprache."
+        },
+        "attribution": {
+          "en": "Seidel & Naumann, branch in Ústí nad Labem, to Václav Klement, July 1894",
+          "cz": "Seidel & Naumann, pobočka v Ústí nad Labem, Václavu Klementovi, červenec 1894",
+          "zh": "塞德尔与瑙曼公司乌斯季分店，致瓦茨拉夫·克莱门特，1894年7月",
+          "de": "Seidel & Naumann, Filiale Aussig, an Václav Klement, Juli 1894"
+        }
+      },
+      {
+        "text": {
+          "en": "The motor car will be Americanised here too, and it will come into general use as in America, where even the workers have cars of their own.",
+          "cz": "Automobil i u nás zamerikanizuje se, dojde takového všeobecného používání jako v Americe, kde i dělníci mají svůj vlastní automobil.",
+          "zh": "汽车在我们这里也会美国化，会像在美国那样人人都用，那边连工人都有自己的汽车。",
+          "de": "Das Automobil wird sich auch bei uns amerikanisieren und so allgemein in Gebrauch kommen wie in Amerika, wo sogar die Arbeiter ihr eigenes Automobil haben."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk at the Laurin & Klement factory, 3 May 1919",
+          "cz": "T. G. Masaryk v továrně Laurin & Klement, 3. května 1919",
+          "zh": "托·加·马萨里克在劳林与克莱门特工厂的讲话，1919年5月3日",
+          "de": "T. G. Masaryk in der Fabrik Laurin & Klement, 3. Mai 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "I must tell you about the Hispano-Suiza I was given the other day: it is worse than the Praga, it jolts more, and the inside is not practical either. There are no handles for getting in and out. I have sent the car back, to see whether they can fix it.",
+          "cz": "Musím Ti říci o Hispano-Suiza, kterou jsem dostal tyto dni: je horší než Praga, více vyhazuje a zařízení uvnitř také není praktické – při vstupování a vystupování není držadel. Vrátil jsem vůz, mohou-li jej opravit.",
+          "zh": "我得跟你说说这几天拿到的那辆希斯巴诺-苏莎：它还不如普拉加，颠得更厉害，里面也不实用，上车下车连个把手都没有。我把车退回去了，看他们能不能修好。",
+          "de": "Ich muss Dir von dem Hispano-Suiza erzählen, den ich dieser Tage bekommen habe: Er ist schlechter als der Praga, er wirft einen mehr herum, und auch die Einrichtung innen ist nicht praktisch, beim Ein- und Aussteigen gibt es keine Griffe. Ich habe den Wagen zurückgegeben, ob sie ihn in Ordnung bringen können."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk to his son Jan, 1926",
+          "cz": "T. G. Masaryk synovi Janovi, 1926",
+          "zh": "托·加·马萨里克致儿子扬，1926年",
+          "de": "T. G. Masaryk an seinen Sohn Jan, 1926"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "technical-museum",
+        "relation": {
+          "en": "Klement's letter is kept in its archive. Cars by Laurin & Klement, Praga and Škoda stand in the great hall.",
+          "cz": "V jeho archivu je Klementův dopis. Ve velké hale stojí vozy Laurin & Klement, Praga i Škoda.",
+          "zh": "克莱门特的那封信就收藏在这里的档案馆。大厅里还能看到劳林与克莱门特、普拉加和斯柯达的老车。",
+          "de": "In seinem Archiv liegt Klements Brief. In der großen Halle stehen Wagen von Laurin & Klement, Praga und Škoda."
+        }
+      },
+      {
+        "slug": "skoda-museum",
+        "relation": {
+          "en": "In Mladá Boleslav, where a bookseller and a mechanic began with bicycles.",
+          "cz": "V Mladé Boleslavi, kde knihkupec s mechanikem začínali s koly.",
+          "zh": "在姆拉达-博莱斯拉夫。书店老板和机械师，就是在这座城里从自行车起家的。",
+          "de": "In Mladá Boleslav, wo ein Buchhändler und ein Mechaniker mit Fahrrädern anfingen."
+        }
+      },
+      {
+        "slug": "kolbenova",
+        "relation": {
+          "en": "Named after Emil Kolben, who came back from Edison and built his electrical works here.",
+          "cz": "Nese jméno Emila Kolbena, který se vrátil od Edisona a postavil tu elektrotechnickou továrnu.",
+          "zh": "以埃米尔·科尔本命名。他从爱迪生那里回来，在这一带办起了电机厂。",
+          "de": "Benannt nach Emil Kolben, der von Edison zurückkam und hier sein Elektrowerk baute."
+        }
+      },
+      {
+        "slug": "pragovka-art-district",
+        "relation": {
+          "en": "The halls of the Praga car works, today full of studios.",
+          "cz": "Haly automobilky Praga, dnes plné ateliérů.",
+          "zh": "普拉加汽车厂的旧厂房，如今里面都是艺术家的工作室。",
+          "de": "Die Hallen des Autowerks Praga, heute voller Ateliers."
+        }
+      },
+      {
+        "slug": "koh-i-noor",
+        "relation": {
+          "en": "Waldes's snap fastener factory in Vršovice.",
+          "cz": "Waldesova továrna na patentky ve Vršovicích.",
+          "zh": "瓦尔德斯在弗尔绍维采的按扣厂。",
+          "de": "Waldes' Druckknopffabrik in Vršovice."
+        }
+      },
+      {
+        "slug": "plzen",
+        "relation": {
+          "en": "The home of the Škoda Works: first guns, then locomotives as well.",
+          "cz": "Domov Škodových závodů: nejdřív děla, pak i lokomotivy.",
+          "zh": "斯柯达工厂的老家：先造大炮，后来也造火车头。",
+          "de": "Die Heimat der Škoda-Werke: erst Geschütze, dann auch Lokomotiven."
+        }
+      },
+      {
+        "slug": "koda-palace-1782566432982",
+        "relation": {
+          "en": "Škoda's Prague headquarters from the late 1920s.",
+          "cz": "Pražské ústředí Škodovky z konce dvacátých let.",
+          "zh": "20年代末建成的斯柯达布拉格总部。",
+          "de": "Škodas Prager Hauptsitz aus den späten Zwanzigern."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Castle, May 1926. President Masaryk tries out his new Škoda Hispano-Suiza and finds nothing to hold on to. The man from the factory takes notes. The driver stays with the old Praga.",
+        "cz": "Hrad, květen 1926. Prezident Masaryk zkouší novou Škodu Hispano-Suiza a nemá se čeho chytit. Muž z továrny si píše poznámky. Řidič zůstává u staré pragovky.",
+        "zh": "1926年5月，布拉格城堡。马萨里克总统试坐新到的斯柯达希斯巴诺-苏莎，上车时找不到可以抓的把手。工厂来的人赶紧记下来，司机还是靠着那辆旧普拉加。",
+        "de": "Die Burg, Mai 1926. Präsident Masaryk probiert seinen neuen Škoda Hispano-Suiza aus und findet nichts zum Festhalten. Der Mann aus dem Werk schreibt mit. Der Fahrer bleibt beim alten Praga."
+      }
+    ],
+    "images": [
+      "/history/a-language-we-understand-1925.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Laurin_%26_Klement",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1894",
+          "description": {
+            "en": "How a rejected letter grew into a car maker (Piston Saga, YouTube)",
+            "cz": "Jak z odmítnutého dopisu vyrostla automobilka (Piston Saga, YouTube, anglicky)",
+            "zh": "一封被退回的信，怎么变成了一家汽车厂（Piston Saga，YouTube，英语）",
+            "de": "Wie aus einem abgewiesenen Brief ein Autohersteller wurde (Piston Saga, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=WbPBbEv9BMA"
+        },
+        {
+          "label": "1926",
+          "description": {
+            "en": "Masaryk's Škoda Hispano-Suiza (Czech Television on YouTube, in Czech)",
+            "cz": "Masarykova Škoda Hispano-Suiza (Z metropole, ČT1, YouTube)",
+            "zh": "马萨里克的那辆斯柯达希斯巴诺-苏莎（捷克电视台节目，YouTube，捷克语）",
+            "de": "Masaryks Škoda Hispano-Suiza (Tschechisches Fernsehen auf YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=q2sQiYVI-0g"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "look-dont-buy-1928",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1928.72,
+    "year": {
+      "en": "1920–1928",
+      "cz": "1920–1928",
+      "zh": "1920–1928年",
+      "de": "1920–1928"
+    },
+    "title": {
+      "en": "Look, Don't Buy",
+      "cz": "Jen se dívat, nekupovat",
+      "zh": "只看不卖",
+      "de": "Nur schauen, nicht kaufen"
+    },
+    "hookLine": {
+      "en": "A fair where nothing was for sale, a building with nowhere bigger to compare it to, and a famous visitor who was a little jealous.",
+      "cz": "Veletrh, kde se nic neprodávalo, palác, který neměl na světě většího bratra, a slavný host, který trochu žárlil.",
+      "zh": "一个什么都不卖的博览会，一座全世界最大的展览楼，还有一位有点眼红的名人。",
+      "de": "Eine Messe, auf der es nichts zu kaufen gab, ein Haus, das auf der Welt kein größeres neben sich hatte, und ein berühmter Gast, der ein wenig neidisch war."
+    },
+    "summary": {
+      "en": "In September 1920 the first Prague Sample Fair opened at the exhibition grounds by Stromovka, [[link:the-exhibition-without-the-germans-1891]]where the great exhibition of 1891 had been held[[/link]]. The people of Prague came in crowds, expecting a market. There were the goods, stand after stand of them. [[b]]But nobody would sell them anything.[[/b]]\n\nA sample fair shows one of everything. The merchant looks, haggles and orders a thousand, and they arrive later by train. That was just what the country needed: [[link:a-language-we-understand-1925]]it had more factories than customers[[/link]]. The merchants signed contracts and the fair made a profit, so from then on it was held twice a year, in spring and in autumn.\n\nThe man behind it was a pharmacist, Václav Boháč. As a student in the 1890s he had walked all the way to Leipzig to see how its famous fair was run. He came home with a modest wish:\n\n[[quote:0]]\n\nBoháč did nothing by halves. He sent a whole train round southern Europe to advertise the fair, and it lost a great deal of money. Then he wanted a building of his own, right in the centre. No plot could be had there, so he bought a bankrupt factory for farm machinery in Holešovice. On that site he planned a whole business quarter, which he called by the English word City: four great buildings, A to D, with a hotel, a post office and flats.\n\nThey began with A in March 1925. The architects Oldřich Tyl and Josef Fuchs drew a white box 130 metres long, without a single statue or curl of stucco, only concrete and long bands of glass. No building of its kind anywhere was bigger. The money ran out several times, and work stood still until somebody lent some more.\n\nIn the autumn of 1928, just before the republic turned ten, the doors opened, though the building was not quite finished. In its great hall hung something no other place in Prague had room for: [[link:mucha-free-of-charge-1912]]the Slav Epic[[/link]], all twenty canvases together for the first time. Alfons Mucha, now sixty-eight, came to the opening himself. [[b]]So the biggest draw at the fair was again something to look at and not for sale.[[/b]]\n\nThe same year Le Corbusier came to look. He was the great prophet of modern architecture and had been preaching concrete, glass and plain walls for years. Here it all stood, already built, by two men from Prague. He walked through it and found fault with the proportions, the stairs and the square windows on the north side. Then he gave his verdict:\n\n[[quote:1]]\n\nAfter that he turned honest:\n\n[[quote:2]]\n\nBuildings B, C and D were never built. As for the square windows, Le Corbusier soon put up a students' house in Paris. [[b]]He gave it square windows.[[/b]]",
+      "cz": "V září 1920 se na výstavišti u Stromovky, [[link:the-exhibition-without-the-germans-1891]]kde se konala velká výstava roku 1891[[/link]], otevřel první Pražský vzorkový veletrh. Pražané přišli v houfech a čekali trh. Zboží tam bylo, stánek vedle stánku. [[b]]Jenže nikdo jim nic nechtěl prodat.[[/b]]\n\nNa vzorkovém veletrhu je od všeho jeden kus. Obchodník si ho prohlédne, smlouvá a objedná tisíc, ty pak přijedou vlakem. Přesně to země potřebovala: [[link:a-language-we-understand-1925]]továren měla víc než zákazníků[[/link]]. Obchodníci podepisovali smlouvy, veletrh vydělal, a tak se od té doby konal dvakrát do roka, na jaře a na podzim.\n\nStál za tím lékárník Václav Boháč. Jako student se v devadesátých letech vydal pěšky až do Lipska, aby viděl, jak se dělá tamní slavný veletrh. Domů si přinesl skromné přání:\n\n[[quote:0]]\n\nBoháč nic nedělal napůl. Po jižní Evropě poslal celý vlak, aby dělal veletrhu reklamu, a pořádně na něm prodělal. Pak chtěl vlastní budovu, přímo v centru. Tam se pozemek sehnat nepodařilo, a tak se koupila zkrachovalá továrna na hospodářské stroje v Holešovicích. Na jejím místě naplánoval celou obchodní čtvrť, které se říkalo anglicky City: čtyři velké budovy, A až D, s hotelem, poštou a byty.\n\nZačalo se áčkem, v březnu 1925. Architekti Oldřich Tyl a Josef Fuchs nakreslili bílou krabici dlouhou 130 metrů, bez jediné sochy a štukové kudrlinky, jen beton a dlouhé pásy skla. Větší stavba toho druhu na světě nebyla. Peníze několikrát došly a stavba pokaždé stála, dokud někdo nepůjčil další.\n\nNa podzim 1928, těsně před desátými narozeninami republiky, se palác otevřel, i když ještě nebyl docela hotový. Ve velké dvoraně viselo to, na co jinde v Praze neměli místo: [[link:mucha-free-of-charge-1912]]Slovanská epopej[[/link]], poprvé všech dvacet pláten pohromadě. Osmašedesátiletý Alfons Mucha přišel na zahájení osobně. [[b]]Největším lákadlem veletrhu tak bylo zase něco, na co se dalo jen dívat a co nebylo na prodej.[[/b]]\n\nTéhož roku se přišel podívat Le Corbusier, velký prorok moderní architektury. Beton, sklo a holé stěny hlásal už léta. Tady to všechno stálo, hotové, od dvou architektů z Prahy. Prošel si to a nelíbily se mu proporce, schody ani čtvercová okna na severní straně. Potom vynesl rozsudek:\n\n[[quote:1]]\n\nA pak zjihl:\n\n[[quote:2]]\n\nBudovy B, C a D se nikdy nepostavily. A ta čtvercová okna? Le Corbusier zanedlouho stavěl v Paříži studentskou kolej. [[b]]Dal jí čtvercová okna.[[/b]]",
+      "zh": "1920年9月，第一届布拉格样品博览会在斯特罗莫夫卡公园旁边的展览场开幕，[[link:the-exhibition-without-the-germans-1891]]1891年的大博览会也是在这里办的[[/link]]。布拉格人成群地来了，以为是个大集市。货是真多，一个摊位接一个摊位。[[b]]可是谁也不肯卖给他们。[[/b]]\n\n样品博览会，就是每样东西只摆一件。商人来看货、讲价，订上一千件，货以后再用火车运来。这个国家正需要这个：[[link:a-language-we-understand-1925]]工厂太多，顾客太少[[/link]]。商人签了合同，博览会也赚了钱，于是以后每年办两回，春天一回，秋天一回。\n\n张罗这件事的是一位药剂师，瓦茨拉夫·博哈奇。1890年代，他还是学生，就一路步行到德国的莱比锡，去看那里有名的博览会是怎么办的。回来的时候，他带着一个小小的心愿：\n\n[[quote:0]]\n\n博哈奇做事，从来不肯只做一半。他派出一整列火车，在南欧转着圈给博览会做广告，赔了一大笔钱。接着他又想要一座自己的大楼，最好就在市中心。市中心的地没弄到，就买下了霍莱绍维采一家倒闭的农机厂。他打算在那里建一整片商业区，还用了个英文名字，叫City：A、B、C、D四座大楼，外加旅馆、邮局和住宅。\n\n1925年3月，A楼先动工。建筑师奥尔德日赫·蒂尔和约瑟夫·富克斯画了一只白色的大盒子，长一百三十米。没有雕像，没有花边，只有混凝土和一长条一长条的玻璃窗。同类的大楼里，全世界没有比它更大的。钱用光了好几回，每一回都得停工，等有人再借一笔。\n\n1928年秋天，共和国快满十岁的时候，大楼开门了，其实还没有完全盖好。大厅里挂着别处都挂不下的东西：[[link:mucha-free-of-charge-1912]]《斯拉夫史诗》[[/link]]，二十幅头一回全部聚在一起。六十八岁的慕夏亲自来参加开幕。[[b]]于是，博览会上最招人看的，还是一样只看不卖的东西。[[/b]]\n\n同一年，勒·柯布西耶也来看了。他是现代建筑的大宣传家，多年来到处讲混凝土、玻璃和光光的墙面。现在这些全在眼前，已经盖好了，是两个布拉格人盖的。他走了一圈，挑出不少毛病：比例不对，楼梯不对，北面的方窗也不对。最后他下了结论：\n\n[[quote:1]]\n\n说完这些，他又讲了句老实话：\n\n[[quote:2]]\n\nB楼、C楼和D楼，后来都没有盖。至于那些方窗，没过多久，柯布西耶在巴黎盖了一座学生宿舍。[[b]]他用的也是方窗。[[/b]]",
+      "de": "Im September 1920 öffnete auf dem Ausstellungsgelände bei der Stromovka, [[link:the-exhibition-without-the-germans-1891]]wo 1891 die große Ausstellung stattgefunden hatte[[/link]], die erste Prager Mustermesse. Die Prager kamen in Scharen und erwarteten einen Markt. Waren gab es, Stand an Stand. [[b]]Nur wollte ihnen niemand etwas verkaufen.[[/b]]\n\nAuf einer Mustermesse steht von allem nur ein Stück. Der Kaufmann schaut, feilscht und bestellt tausend, die später mit der Bahn kommen. Genau das brauchte das Land: [[link:a-language-we-understand-1925]]Es hatte mehr Fabriken als Kunden[[/link]]. Die Kaufleute unterschrieben Verträge, die Messe machte Gewinn, und so fand sie fortan zweimal im Jahr statt, im Frühjahr und im Herbst.\n\nDahinter stand ein Apotheker, Václav Boháč. Als Student war er in den 1890er Jahren zu Fuß bis nach Leipzig gegangen, um zu sehen, wie man dort die berühmte Messe machte. Heim kam er mit einem bescheidenen Wunsch:\n\n[[quote:0]]\n\nBoháč machte keine halben Sachen. Er schickte einen ganzen Zug durch Südeuropa, um für die Messe zu werben, und verlor damit viel Geld. Dann wollte er ein eigenes Gebäude, mitten im Zentrum. Dort war kein Grundstück zu bekommen, also kaufte man in Holešovice eine bankrotte Landmaschinenfabrik. An ihrer Stelle plante er ein ganzes Geschäftsviertel, das er auf Englisch City nannte: vier große Gebäude, A bis D, mit Hotel, Post und Wohnungen.\n\nMit A fing man im März 1925 an. Die Architekten Oldřich Tyl und Josef Fuchs zeichneten eine weiße Kiste von 130 Metern Länge, ohne eine einzige Statue und ohne Stuckschnörkel, nur Beton und lange Bänder aus Glas. Ein größeres Gebäude dieser Art gab es auf der Welt nicht. Mehrmals ging das Geld aus, und der Bau stand still, bis jemand neues lieh.\n\nIm Herbst 1928, kurz vor dem zehnten Geburtstag der Republik, öffnete das Haus, obwohl es noch nicht ganz fertig war. In der großen Halle hing, wofür sonst nirgends in Prag Platz war: [[link:mucha-free-of-charge-1912]]das Slawische Epos[[/link]], zum ersten Mal alle zwanzig Bilder beisammen. Der achtundsechzigjährige Alfons Mucha kam selbst zur Eröffnung. [[b]]Die größte Attraktion der Messe war also wieder etwas, das man nur anschauen und nicht kaufen konnte.[[/b]]\n\nIm selben Jahr kam Le Corbusier, um es sich anzusehen. Er war der große Prophet der modernen Architektur und predigte seit Jahren Beton, Glas und glatte Wände. Hier stand das alles, fertig gebaut, von zwei Architekten aus Prag. Er ging hindurch und bemängelte die Proportionen, die Treppen und die quadratischen Fenster an der Nordseite. Dann fällte er sein Urteil:\n\n[[quote:1]]\n\nDanach wurde er ehrlich:\n\n[[quote:2]]\n\nDie Gebäude B, C und D wurden nie gebaut. Und die quadratischen Fenster? Bald darauf baute Le Corbusier in Paris ein Studentenhaus. [[b]]Er gab ihm quadratische Fenster.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Already then I was thinking of founding, or rather reviving, a fair that would surpass the one from the glorious days of the Přemyslids.",
+          "cz": "Tu již jsem myslil na to, založiti, resp. obnoviti, veletrh, který by překonal veletrh ze slavné éry Přemyslovců.",
+          "zh": "那时候我就在想，要办起一个博览会，或者说把它恢复起来，还要胜过普热米斯尔王朝鼎盛时期的那一个。",
+          "de": "Schon damals dachte ich daran, eine Messe zu gründen oder vielmehr zu erneuern, die jene aus der ruhmreichen Zeit der Přemysliden übertreffen würde."
+        },
+        "attribution": {
+          "en": "Václav Boháč, recalling his student days",
+          "cz": "Václav Boháč, vzpomínka na studentská léta",
+          "zh": "瓦茨拉夫·博哈奇回忆学生时代",
+          "de": "Václav Boháč, Erinnerung an die Studienzeit"
+        }
+      },
+      {
+        "text": {
+          "en": "It is an extraordinarily significant building, but it is still not architecture.",
+          "cz": "Je to mimořádně význačná budova, stále to však není architektura.",
+          "zh": "这是一座非常了不起的大楼，但它还不是建筑。",
+          "de": "Es ist ein außerordentlich bedeutendes Gebäude, aber Architektur ist es noch immer nicht."
+        },
+        "attribution": {
+          "en": "Le Corbusier on the Trade Fair Palace, 1928",
+          "cz": "Le Corbusier o Veletržním paláci, 1928",
+          "zh": "勒·柯布西耶谈贸易展览宫，1928年",
+          "de": "Le Corbusier über den Messepalast, 1928"
+        }
+      },
+      {
+        "text": {
+          "en": "When I saw the Trade Fair Palace, I realised that I must create great buildings, I, who until now have built only a few quite small houses on tiny budgets.",
+          "cz": "Když jsem viděl Veletržní palác, uvědomil jsem si, že musím tvořit veliké budovy. Já, který doteď postavil jen pár docela malých domů s mizivými rozpočty.",
+          "zh": "看到贸易展览宫的时候，我明白了，我必须去盖大楼。我啊，到现在只盖过几栋小小的房子，预算也少得可怜。",
+          "de": "Als ich den Messepalast sah, wurde mir klar, dass ich große Gebäude schaffen muss, ich, der bisher nur ein paar ganz kleine Häuser mit winzigen Budgets gebaut hat."
+        },
+        "attribution": {
+          "en": "Le Corbusier, 1928",
+          "cz": "Le Corbusier, 1928",
+          "zh": "勒·柯布西耶，1928年",
+          "de": "Le Corbusier, 1928"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "veletrzni-palace",
+        "relation": {
+          "en": "Building A, the only one of the four. Today it belongs to the National Gallery.",
+          "cz": "Budova A, jediná ze čtyř. Dnes patří Národní galerii.",
+          "zh": "A楼，四座里唯一盖成的一座，现在归国家美术馆。",
+          "de": "Gebäude A, das einzige der vier. Heute gehört es der Nationalgalerie."
+        }
+      },
+      {
+        "slug": "vystaviste-praha",
+        "relation": {
+          "en": "The first sample fair opened on these grounds in 1920.",
+          "cz": "Na tomto výstavišti se v roce 1920 otevřel první vzorkový veletrh.",
+          "zh": "1920年，第一届样品博览会就在这片场地上开幕。",
+          "de": "Auf diesem Gelände öffnete 1920 die erste Mustermesse."
+        }
+      },
+      {
+        "slug": "prumyslovy-palac",
+        "relation": {
+          "en": "The great hall in the middle of the grounds, on the left in the picture.",
+          "cz": "Velká hala uprostřed výstaviště, na obrázku vlevo.",
+          "zh": "展览场正中的大厅，插图左边就是它。",
+          "de": "Die große Halle in der Mitte des Geländes, im Bild links."
+        }
+      },
+      {
+        "slug": "holesovice",
+        "relation": {
+          "en": "The palace grew on the site of a bankrupt factory. The old industrial Holešovice begins a few streets away.",
+          "cz": "Palác vyrostl na místě zkrachovalé továrny. Staré průmyslové Holešovice začínají o pár ulic dál.",
+          "zh": "大楼盖在一家倒闭工厂的地上。几条街以外，就是霍莱绍维采的老工业区。",
+          "de": "Der Palast entstand auf dem Gelände einer bankrotten Fabrik. Ein paar Straßen weiter beginnt das alte Industrieviertel Holešovice."
+        }
+      },
+      {
+        "slug": "cerna-ruze",
+        "relation": {
+          "en": "Oldřich Tyl's next piece of glass and concrete, a shopping arcade in the centre.",
+          "cz": "Další Tylova stavba ze skla a betonu, pasáž v centru města.",
+          "zh": "蒂尔接下来的作品，也是玻璃和混凝土，一条市中心的购物拱廊。",
+          "de": "Tyls nächstes Werk aus Glas und Beton, eine Passage im Zentrum."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "At the sample fair somebody always wanted to buy just one. The stallholder smiles and waves it away, while next to him a merchant places his order. Behind them the old Industrial Palace and the brand-new Trade Fair Palace.",
+        "cz": "Na vzorkovém veletrhu si vždycky někdo chtěl koupit jen jeden kus. Prodavač se usmívá a mává rukama, vedle obchodník zapisuje objednávku. Vzadu starý Průmyslový palác a zbrusu nový Veletržní palác.",
+        "zh": "样品博览会上，总有人想只买一件。摊主笑着摆手，旁边的商人正在记订单。后面左边是老工业宫，右边是刚盖好的贸易展览宫。",
+        "de": "Auf der Mustermesse wollte immer jemand nur ein einziges Stück kaufen. Der Mann am Stand lacht und winkt ab, nebenan notiert ein Kaufmann seine Bestellung. Dahinter der alte Industriepalast und der nagelneue Messepalast."
+      }
+    ],
+    "images": [
+      "/history/look-dont-buy-1928.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Trade_Fair_Palace",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1928",
+          "description": {
+            "en": "A walk through the Trade Fair Palace, once the largest of its kind (Surprising Places, YouTube)",
+            "cz": "Procházka Veletržním palácem, kdysi největším svého druhu (Surprising Places, YouTube, anglicky)",
+            "zh": "走进贸易展览宫，当年同类建筑里的世界第一（Surprising Places，YouTube，英语）",
+            "de": "Ein Gang durch den Messepalast, einst der größte seiner Art (Surprising Places, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=sVToTATw7JU"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "say-something-1927",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1928.8,
+    "year": {
+      "en": "1927–1929",
+      "cz": "1927–1929",
+      "zh": "1927–1929年",
+      "de": "1927–1929"
+    },
+    "title": {
+      "en": "Theatre Instead of Law",
+      "cz": "Místo práv divadlo",
+      "zh": "不念法律来演戏",
+      "de": "Theater statt Jura"
+    },
+    "hookLine": {
+      "en": "Two law students, one bottle of rum, and a few strings that did not hold.",
+      "cz": "Dva studenti práv, jedna láhev rumu a pár špagátů, které nevydržely.",
+      "zh": "两个法律系学生，一瓶朗姆酒，还有几根不结实的绳子。",
+      "de": "Zwei Jurastudenten, eine Flasche Rum und ein paar Schnüre, die nicht hielten."
+    },
+    "summary": {
+      "en": "In 1927 Jiří Voskovec was twenty-one and studying law in Prague, not very hard. He had been to school in Dijon, and the club of old Dijon pupils had made him its chairman. The chairman now had to provide an evening's entertainment. He asked his old schoolfriend for help, Jan Werich, also a law student and no more hard-working. It was the boy who had wondered [[link:closed-for-the-revolution-1918]]on 28 October[[/link]] why the trams had stopped.\n\nHow they wrote the play, they never agreed on. One version reads like a police report:\n\n[[quote:0]]\n\nThey called it the Vest Pocket Revue, a show small enough for a waistcoat pocket. A photographer collects pictures of furious people. Only one is missing, a writer famous for never losing his temper. So he sends for his two crazy brothers-in-law to make the man angry. They chase him to Paris, across the ocean to America, to somewhere near the North Pole, to Lhasa, to Africa and home again. The last scene turned a proverb round: [[b]]“East, west, home's worst.”[[/b]]\n\nOn 19 April they hired a hall in the Lesser Town, below Petřín Hill, for one evening. They painted their faces white like the clowns Voskovec had seen in Paris. During the show something went wrong with the scenery. Werich told the story later:\n\n[[quote:1]]\n\n“Say something,” they were told. That was no problem. They had been playing the fool like this for years. Werich would ring Voskovec's doorbell, and Voskovec would open and ask what the gentleman wanted. The gentleman had come about the tomb in the advertisement. [[b]]There was no tomb. They could talk about it for as long as you liked.[[/b]]\n\nThe audience wanted it again. The Liberated Theatre was just then in need of an audience. It belonged to young avant-garde artists and had started in a little wooden house in Na Slupi Street, with Molière turned into a circus. Hardly anybody came. In May it took over the two law students. [[b]]The show for one evening was played more than two hundred times.[[/b]] The two never finished their law studies.\n\nAt first they sang Czech words to American jazz tunes. Then a third man joined them, the pianist Jaroslav Ježek. The conservatory had not wanted him as a pianist at first, because he could hardly see. In the theatre people shouted a few words at him, and by the end of the evening he had made a song out of them. Now Prague had a jazz of its own.\n\nIn October 1929 they moved to a big new theatre in Vodičkova Street, just off Wenceslas Square. The scenery was now properly fastened. But whenever it was changed, the two clowns still came out in front of the curtain and talked about whatever was in the air. Many people came just for that. Nobody knew what they would say, not even they themselves:\n\n[[quote:2]]",
+      "cz": "V roce 1927 bylo Jiřímu Voskovcovi jedenadvacet a studoval v Praze práva, nijak zvlášť pilně. Chodil předtím do školy v Dijonu a spolek bývalých dijonských žáků si ho zvolil za předsedu. Předseda teď měl obstarat zábavu na jeden večer. O pomoc požádal starého spolužáka Jana Wericha, který studoval taky práva a o nic pilněji. Byl to ten kluk, který se [[link:closed-for-the-revolution-1918]]28. října[[/link]] divil, proč nejezdí tramvaje.\n\nNa tom, jak hru napsali, se nikdy neshodli. Jedna verze zní jako policejní protokol:\n\n[[quote:0]]\n\nNazvali ji Vest pocket revue, revue tak malá, že se vejde do kapsičky u vesty. Fotograf sbírá snímky rozzuřených lidí. Chybí mu jediný: spisovatel, pověstný tím, že ho nic nerozčílí. Zavolá si proto na pomoc dva potrhlé švagry, aby ho vytočili. Honí ho do Paříže, přes oceán do Ameriky, kamsi k severnímu pólu, do Lhasy, do Afriky a zase domů. Poslední obraz obrátil přísloví naruby: [[b]]„Všude dobře, doma nejhůř.“[[/b]]\n\nNa 19. dubna si na jediný večer najali sál Umělecké besedy na Malé Straně, pod Petřínem. Nabílili si tváře jako klauni, které Voskovec viděl v Paříži. Během představení se něco stalo s kulisami. Werich to později vyprávěl:\n\n[[quote:1]]\n\n„Něco povídejte,“ řekli jim. To nebyl problém, takhle blbli už léta. Werich zazvonil u Voskovců, Voskovec otevřel a zeptal se, co si pán přeje. Pán se přišel podívat na tu hrobku z inzerátu. [[b]]Žádná hrobka nebyla. Mluvit o ní ale vydrželi, jak dlouho bylo potřeba.[[/b]]\n\nDiváci to chtěli vidět znovu. A Osvobozené divadlo zrovna potřebovalo diváky. Patřilo mladým avantgardistům a začínalo v dřevěném domku Na Slupi Molièrem předělaným na cirkus. Skoro nikdo nepřišel. V květnu si vzalo oba studenty práv k sobě. [[b]]Představení na jeden večer se hrálo víc než dvěstěkrát.[[/b]] Práva už nedostudoval ani jeden.\n\nZpočátku zpívali české texty na americké jazzové melodie. Pak se k nim přidal třetí, klavírista Jaroslav Ježek. Na konzervatoři ho nejdřív na klavír nechtěli, protože skoro neviděl. V divadle mu lidé zadali pár slov a na konci večera z nich měl písničku. Praha teď měla svůj vlastní jazz.\n\nV říjnu 1929 se přestěhovali do nového velkého sálu ve Vodičkově ulici, kousek od Václavského náměstí. Kulisy teď držely. Ale kdykoli se měnily, vyšli oba klauni zase před oponu a mluvili o tom, co bylo zrovna ve vzduchu. Mnozí chodili jen kvůli tomu. Nikdo nevěděl, co řeknou, ani oni sami:\n\n[[quote:2]]",
+      "zh": "1927年，伊日·沃斯科维茨二十一岁，在布拉格学法律，不怎么用功。他在法国的第戎念过中学，老同学会选他当了会长。现在会长得张罗一台晚会。他找来中学同学扬·韦里赫帮忙，韦里赫也学法律，也不怎么用功。他就是[[link:closed-for-the-revolution-1918]]10月28日那天[[/link]]纳闷电车怎么不开了的那个男孩。\n\n剧本是怎么写出来的，两个人的说法从来对不上。其中一个版本，写得像警察局的笔录：\n\n[[quote:0]]\n\n他们给戏取名《背心口袋滑稽戏》，意思是小得能塞进背心口袋。有个摄影师，专门收集人发火的照片，就差一张：一位出了名从不生气的作家。于是他叫来两个疯疯癫癫的小舅子，想办法把作家惹毛。他们追着作家跑到巴黎，漂洋过海到了美国，又去了北极附近、拉萨、非洲，最后回到家。最后一场的名字，把一句谚语反了过来：[[b]]“金窝银窝，就数自己的狗窝最糟。”[[/b]]\n\n4月19日，他们在佩特任山脚下的小城区租了个礼堂，只租一晚。两个人把脸涂得雪白，学的是沃斯科维茨在巴黎看过的小丑。演着演着，布景出了岔子。韦里赫后来说起这件事：\n\n[[quote:1]]\n\n后台的人说：“随便说两句。”这可难不倒他们，这种傻他们早就犯惯了。韦里赫会去按沃斯科维茨家的门铃，沃斯科维茨开门，问先生有何贵干。先生说，他是看了广告，来看那座墓室的。[[b]]墓室根本不存在，可是要聊多久，他们就能聊多久。[[/b]]\n\n观众嚷着还要看。“解放剧院”那时候正缺观众。它是一群年轻的先锋派艺术家办的，最早在斯卢皮街的一座小木屋里，把莫里哀的戏改成了马戏，几乎没人来看。5月，剧院把这两个法律系学生收了进来。[[b]]只打算演一晚的戏，演了两百多场。[[/b]]两个人的法律，谁也没有念完。\n\n起初，他们拿美国的爵士曲子，填上捷克语的词来唱。后来来了第三个人，钢琴手雅罗斯拉夫·耶热克。音乐学院一开始不肯收他学钢琴，因为他几乎看不见。在剧院里，观众随便给他几个词，等到散场，他已经用这些词写好了一首歌。这下，布拉格有了自己的爵士乐。\n\n1929年10月，他们搬进了沃迪奇科瓦街的一座新的大剧场，旁边就是瓦茨拉夫广场。布景这回拴牢了。可是每到换景，两个小丑还是走到幕布前面，城里在聊什么，他们就聊什么。不少人就是专门来听这个的。他们会说些什么，谁也不知道，连他们自己也不知道：\n\n[[quote:2]]",
+      "de": "1927 war Jiří Voskovec einundzwanzig und studierte in Prag Jura, nicht sehr fleißig. Er war in Dijon zur Schule gegangen, und der Klub der ehemaligen Dijoner Schüler hatte ihn zum Vorsitzenden gemacht. Der Vorsitzende musste nun für einen Abend Unterhaltung sorgen. Er bat seinen alten Schulfreund um Hilfe, Jan Werich, ebenfalls Jurastudent und kein bisschen fleißiger. Es war der Junge, der sich [[link:closed-for-the-revolution-1918]]am 28. Oktober[[/link]] gewundert hatte, warum die Straßenbahn nicht fuhr.\n\nWie sie das Stück geschrieben hatten, darüber wurden sie sich nie einig. Eine Fassung liest sich wie ein Polizeiprotokoll:\n\n[[quote:0]]\n\nSie nannten es Vest Pocket Revue, eine Revue, so klein, dass sie in die Westentasche passt. Ein Fotograf sammelt Bilder von wütenden Menschen. Nur eines fehlt ihm: das eines Schriftstellers, der dafür bekannt ist, dass ihn nichts aufregt. Also holt er seine zwei verrückten Schwäger, die den Mann zur Weißglut bringen sollen. Sie jagen ihn nach Paris, über den Ozean nach Amerika, irgendwohin in die Nähe des Nordpols, nach Lhasa, nach Afrika und wieder nach Hause. Das letzte Bild drehte ein Sprichwort um: [[b]]„Überall ist es schön, daheim am schlimmsten.“[[/b]]\n\nFür den 19. April mieteten sie auf der Kleinseite, am Fuß des Petřín, einen Saal, nur für einen Abend. Sie schminkten sich die Gesichter weiß wie die Clowns, die Voskovec in Paris gesehen hatte. Während der Vorstellung ging mit den Kulissen etwas schief. Werich erzählte es später so:\n\n[[quote:1]]\n\n„Sagt irgendwas“, hieß es. Das war kein Problem, solchen Unsinn trieben sie seit Jahren. Werich klingelte bei Voskovec, Voskovec machte auf und fragte, was der Herr wünsche. Der Herr kam wegen der Gruft aus der Anzeige. [[b]]Es gab keine Gruft. Aber darüber reden konnten sie, so lange es nötig war.[[/b]]\n\nDas Publikum wollte es noch einmal sehen. Und das Befreite Theater brauchte gerade Publikum. Es gehörte jungen Avantgardisten und hatte in einem Holzhäuschen in der Straße Na Slupi begonnen, mit einem Molière, der zum Zirkus umgebaut war. Kaum jemand kam. Im Mai holte es die beiden Jurastudenten zu sich. [[b]]Die Vorstellung für einen Abend wurde über zweihundertmal gespielt.[[/b]] Sein Studium beendete keiner von beiden.\n\nAnfangs sangen sie tschechische Texte zu amerikanischen Jazzmelodien. Dann kam ein dritter Mann dazu, der Pianist Jaroslav Ježek. Das Konservatorium hatte ihn zunächst nicht am Klavier haben wollen, weil er kaum etwas sah. Im Theater rief man ihm ein paar Wörter zu, und am Ende des Abends hatte er daraus ein Lied gemacht. Nun hatte Prag seinen eigenen Jazz.\n\nIm Oktober 1929 zogen sie in ein großes neues Theater in der Vodičkova-Straße, gleich beim Wenzelsplatz. Die Kulissen hielten jetzt. Doch bei jedem Umbau traten die beiden Clowns wieder vor den Vorhang und redeten über das, was gerade in der Luft lag. Viele kamen nur deswegen. Niemand wusste, was sie sagen würden, nicht einmal sie selbst:\n\n[[quote:2]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "One evening in February a bottle of rum was purchased from Mr Nepraš, in a small village in eastern Bohemia, for 24 crowns. The same evening the contents of the bottle were mixed with hot water, sweetened, lemon juice was added, and the resulting liquid was drunk. At the bottom of the empty bottle the Vest Pocket Revue was found.",
+          "cz": "Jednoho únorového večera byla zakoupena u pana Nepraše v menší obci východních Čech láhev rumu za 24 Kč. Téhož večera obsah láhve byl smíchán s horkou vodou, oslazen, přidáno citrónové šťávy a získaná kapalina byla vypita. Na dně prázdné láhve byla nalezena Vest pocket revue.",
+          "zh": "二月某晚，于东波希米亚某小村涅普拉什先生处购得朗姆酒一瓶，价二十四克朗。当晚，瓶中之物与热水混合，加糖，兑入柠檬汁，所得液体悉数饮尽。空瓶瓶底，发现《背心口袋滑稽戏》一部。",
+          "de": "An einem Februarabend wurde bei Herrn Nepraš in einer kleineren Gemeinde Ostböhmens eine Flasche Rum für 24 Kronen erworben. Am selben Abend wurde der Inhalt der Flasche mit heißem Wasser vermischt, gesüßt, mit Zitronensaft versetzt und die gewonnene Flüssigkeit getrunken. Auf dem Boden der leeren Flasche wurde die Vest Pocket Revue gefunden."
+        },
+        "attribution": {
+          "en": "How the Vest Pocket Revue was written, one of several versions",
+          "cz": "Jak vznikla Vest pocket revue, jedna z několika verzí",
+          "zh": "《背心口袋滑稽戏》诞生记，好几个版本之一",
+          "de": "Wie die Vest Pocket Revue entstand, eine von mehreren Fassungen"
+        }
+      },
+      {
+        "text": {
+          "en": "When we played the Vest Pocket Revue for the first time (and, we thought, the last), the strings that held up the scenery snapped. So they pushed us out in front of the curtain and said we had to amuse the people somehow.",
+          "cz": "Když jsme hráli poprvé (a mysleli si, že naposled) Vest Pocket Revue, utrhly se špagáty, na kterých visely kulisy. Proto nás vystrčili před oponu a řekli, že musíme lidi nějak zabavit.",
+          "zh": "我们第一次演《背心口袋滑稽戏》的时候（还以为也是最后一次），吊布景的绳子断了。他们就把我们推到幕布前面，说得想办法把观众哄住。",
+          "de": "Als wir die Vest Pocket Revue zum ersten Mal spielten (und dachten, zum letzten Mal), rissen die Schnüre, an denen die Kulissen hingen. Also schob man uns vor den Vorhang und sagte, wir müssten die Leute irgendwie unterhalten."
+        },
+        "attribution": {
+          "en": "Jan Werich, in conversation with Jiří Janoušek",
+          "cz": "Jan Werich v rozhovoru s Jiřím Janouškem",
+          "zh": "扬·韦里赫，与记者伊日·亚诺谢克的谈话",
+          "de": "Jan Werich im Gespräch mit Jiří Janoušek"
+        }
+      },
+      {
+        "text": {
+          "en": "I started something and didn't know the end. I stood there and waited to see how it would turn out. And when there was applause, I almost clapped too.",
+          "cz": "Něco jsem začal a neznal konec. Stál jsem tam a čekal, jak to dopadne. A když byl potlesk, málem jsem tleskal taky.",
+          "zh": "我起了个头，却不知道怎么收尾。我就站在那儿，等着看它会怎么样。掌声响起来的时候，我差点跟着一起鼓掌。",
+          "de": "Ich fing etwas an und kannte das Ende nicht. Ich stand da und wartete, wie es ausgeht. Und wenn Applaus kam, hätte ich fast mitgeklatscht."
+        },
+        "attribution": {
+          "en": "Jan Werich on talking in front of the curtain",
+          "cz": "Jan Werich o mluvení před oponou",
+          "zh": "扬·韦里赫谈幕前闲聊",
+          "de": "Jan Werich über das Reden vor dem Vorhang"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "werichova-vila",
+        "relation": {
+          "en": "Werich's later home on Kampa, a few minutes' walk from the hall where the strings snapped.",
+          "cz": "Pozdější Werichův domov na Kampě, pár minut chůze od sálu, kde se utrhly špagáty.",
+          "zh": "韦里赫后来住在坎帕岛上，离当年绳子断掉的那个礼堂只有几分钟的路。",
+          "de": "Werichs späteres Zuhause auf der Kampa, ein paar Gehminuten von dem Saal, in dem die Schnüre rissen."
+        }
+      },
+      {
+        "slug": "klaster-a-nemocnice-sv-alzbety",
+        "relation": {
+          "en": "The little wooden theatre of the Liberated Theatre's beginnings stood across the street from here.",
+          "cz": "Naproti přes ulici stávalo dřevěné divadélko, kde Osvobozené divadlo začínalo.",
+          "zh": "解放剧院起家的那座小木头剧场，当年就在街对面。",
+          "de": "Gegenüber stand das kleine Holztheater, in dem das Befreite Theater begann."
+        }
+      },
+      {
+        "slug": "palac-u-novaku",
+        "relation": {
+          "en": "The big theatre of 1929 was in the basement here. Today it is called ABC.",
+          "cz": "Velké divadlo z roku 1929 bylo tady v suterénu. Dnes se jmenuje ABC.",
+          "zh": "1929年的大剧场就在这里的地下室，现在叫ABC剧院。",
+          "de": "Das große Theater von 1929 lag hier im Keller. Heute heißt es ABC."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "19 April 1927, a small hall in the Lesser Town. Werich is already talking, Voskovec holds his hat and listens. Behind the curtain the ocean liner is coming down, and in the hall they think it is all part of the show.",
+        "cz": "19. dubna 1927, malý sál na Malé Straně. Werich už mluví, Voskovec drží klobouk a poslouchá. Za oponou padá zaoceánský parník a v sále si myslí, že to všechno patří ke hře.",
+        "zh": "1927年4月19日，小城区的一个小礼堂。韦里赫已经聊上了，沃斯科维茨捧着草帽听。幕布后面，远洋轮船正往下掉，台下还以为这都是戏里的。",
+        "de": "19. April 1927, ein kleiner Saal auf der Kleinseite. Werich redet schon, Voskovec hält seinen Hut und hört zu. Hinter dem Vorhang kommt der Ozeandampfer herunter, und im Saal denkt man, das gehöre alles zum Stück."
+      }
+    ],
+    "images": [
+      "/history/say-something-1927.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Osvobozen%C3%A9_divadlo",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Jazz",
+          "description": {
+            "en": "The Liberated Theatre Orchestra plays “Full Hand” (fortna4, YouTube)",
+            "cz": "Orchestr Osvobozeného divadla hraje „Full Hand“ (fortna4, YouTube)",
+            "zh": "解放剧院乐队演奏《Full Hand》（fortna4，YouTube）",
+            "de": "Das Orchester des Befreiten Theaters spielt „Full Hand“ (fortna4, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=hvBZRPtEzDg"
+        },
+        {
+          "label": "Vest Pocket Revue",
+          "description": {
+            "en": "A recording from the Vest Pocket Revue (fortna4, YouTube, in Czech)",
+            "cz": "Nahrávka z Vest pocket revue (fortna4, YouTube)",
+            "zh": "《背心口袋滑稽戏》的录音（fortna4，YouTube，捷克语）",
+            "de": "Eine Aufnahme aus der Vest Pocket Revue (fortna4, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=viNpJmIGfJ8"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "a-democratic-castle-1929",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1929.74,
+    "year": {
+      "en": "1920–1929",
+      "cz": "1920–1929",
+      "zh": "1920–1929年",
+      "de": "1920–1929"
+    },
+    "title": {
+      "en": "A Democratic Castle",
+      "cz": "Demokratický hrad",
+      "zh": "民主的城堡",
+      "de": "Eine demokratische Burg"
+    },
+    "hookLine": {
+      "en": "An architect who wanted no money, a stone that kept breaking, and a cathedral that took 585 years.",
+      "cz": "Architekt, který nechtěl peníze, kámen, který se pořád lámal, a katedrála, která se stavěla 585 let.",
+      "zh": "一位不要钱的建筑师，一块老是断的石头，还有一座盖了五百八十五年的大教堂。",
+      "de": "Ein Architekt, der kein Geld wollte, ein Stein, der immer wieder brach, und ein Dom, der 585 Jahre brauchte."
+    },
+    "summary": {
+      "en": "[[link:learning-to-be-president-1918]]When Masaryk moved into Prague Castle[[/link]], it was run-down, and some of its yards looked like farmyards. No emperor had wanted to live there for a long time. The new president didn't just want it repaired. He put it in one sentence:\n\n[[quote:0]]\n\nBut what does a democratic castle look like? Nobody had ever built one. Masaryk picked Jože Plečnik, a Slovene who had taught in Prague and had just gone home to Ljubljana. Plečnik drew the plans there, his pupil Otto Rothmayer watched over the work in Prague, and Plečnik took no fee. He said the work itself was the honour. The president wrote to him:\n\n[[quote:1]]\n\nPlečnik began by lowering the ramparts on the side of the city. Behind them he laid out gardens with a view over the roofs. [[b]]From now on Prague could look at the Castle, and the Castle had to look at Prague.[[/b]]\n\nThe president also wanted a plaque for the soldiers who had fallen in the war. Plečnik suggested a granite column thirty metres high. On top there was to be a Czech lion rearing up over the Slovak cross. The Slovaks protested: why was the lion on top? The sculptor made a new lion, with the cross stuck in its back. Now Plečnik protested. [[b]]In the end nothing went on top.[[/b]]\n\nThe stone was worse. Only the quarry at Mrákotín near Telč offered one, and it was barely more than half as long. In September 1923 soldiers with tractors were hauling it up a steep hill when an iron ring burst. The stone rolled back down and broke. The president ordered another, at his own expense. That one had cracks. The third lost its tip in the quarry.\n\nThey took it anyway. In December 1925 it set off by train, decorated with fir branches and little flags. On the wagon was written “Only a nation like granite will win”. The granite nation travelled by daylight only, at no more than fifteen kilometres an hour, and all along the line people cheered. [[b]]It took a week to reach Prague.[[/b]] In 1928, on the tenth anniversary of the republic, the obelisk was solemnly unveiled. It was only stood up a few days later.\n\nRight beside it stood an even older building site. St Vitus Cathedral had been begun in 1344, and [[link:beginning-to-finish-1859]]for seventy years people had been trying to finish it[[/link]]. The date was now fixed: 1929, a thousand years after the death of St Wenceslas. The cathedral was consecrated in May. The president stayed away. He was afraid the Catholic party would turn the whole saint's year into an election campaign.\n\nIn September he did come to the celebrations, and found a way to praise the saint that suited everyone:\n\n[[quote:2]]\n\nOn 28 September the finished cathedral opened its doors. The next day the saint's relics were carried through the city to the Castle, and three quarters of a million people are said to have watched. Eleven years earlier, [[link:the-column-falls-1918]]a crowd had pulled down the column of the Virgin Mary[[/link]]. Now a republic without a king had a castle, and in it a cathedral that no king had managed to finish. [[b]]That autumn it looked as if everything had finally been completed.[[/b]]",
+      "cz": "[[link:learning-to-be-president-1918]]Když se Masaryk nastěhoval na Pražský hrad[[/link]], byl zchátralý a některé dvorky vypadaly jako na vsi. Žádný císař tu už dávno bydlet nechtěl. Novému prezidentovi nestačilo Hrad jen opravit. Řekl to jednou větou:\n\n[[quote:0]]\n\nJenže jak vypadá demokratický hrad? Nikdo ještě žádný nepostavil. Masaryk si vybral Jožeho Plečnika, Slovince, který učil v Praze a právě se vrátil domů do Lublaně. Plečnik kreslil plány tam, v Praze na práce dohlížel jeho žák Otto Rothmayer a honorář si Plečnik nevzal. Říkal, že ta práce sama je pocta. Prezident mu napsal:\n\n[[quote:1]]\n\nPlečnik začal tím, že na straně k městu snížil hradby. Za nimi založil zahrady s vyhlídkou na střechy. [[b]]Praha se teď mohla dívat na Hrad a Hrad se musel dívat na Prahu.[[/b]]\n\nPrezident chtěl také pamětní desku pro padlé z války. Plečnik navrhl žulový sloup vysoký třicet metrů. Nahoře se měl český lev vzpínat nad slovenským křížem. Slováci protestovali: proč je lev nahoře? Sochař udělal nového lva a kříž mu zasekl do zad. Teď zase protestoval Plečnik. [[b]]Nakonec nahoru nepřišlo nic.[[/b]]\n\nS kamenem to bylo horší. Nabídl ho jen lom v Mrákotíně u Telče a byl sotva o něco delší než polovina. V září 1923 ho vojáci s traktory táhli do prudkého kopce, když praskl železný kruh. Kámen sjel zpátky dolů a zlomil se. Prezident objednal další, na vlastní útraty. Ten měl trhliny. Třetímu se ještě v lomu ulomila špička.\n\nVzali ho stejně. V prosinci 1925 vyrazil vlakem, ozdobený chvojím a praporky. Na vagonu stálo: „Jen národ jako ze žuly zvítězí“. Žulový národ jel jen za denního světla, nejvýš patnáct kilometrů za hodinu, a podél trati mu lidé mávali. [[b]]Do Prahy dorazil za týden.[[/b]] V roce 1928, k desátému výročí republiky, byl obelisk slavnostně odhalen. Postavili ho až o pár dní později.\n\nHned vedle stálo ještě starší staveniště. Katedrála sv. Víta se začala stavět v roce 1344 a [[link:beginning-to-finish-1859]]sedmdesát let se ji lidé snažili dokončit[[/link]]. Teď byl termín jasný: rok 1929, tisíc let od smrti svatého Václava. V květnu byla katedrála vysvěcena. Prezident nepřišel. Bál se, že si katolická strana udělá z celého svatého roku volební kampaň.\n\nV září už na oslavy přišel a našel způsob, jak světce pochválit, aby to vyhovovalo všem:\n\n[[quote:2]]\n\n28. září se dokončená katedrála otevřela. Den nato nesli městem na Hrad světcovy ostatky a přihlíželo prý tři čtvrtě milionu lidí. O jedenáct let dřív [[link:the-column-falls-1918]]dav strhl mariánský sloup[[/link]]. Teď měla republika bez krále hrad a v něm katedrálu, kterou žádný král nedokázal dostavět. [[b]]Toho podzimu to vypadalo, že je konečně všechno hotovo.[[/b]]",
+      "zh": "[[link:learning-to-be-president-1918]]马萨里克搬进布拉格城堡[[/link]]的时候，城堡已经破旧，有几个院子看着像农家的后院。皇帝们早就不想住在这里了。新总统要的不只是修一修，他用一句话说清楚了：\n\n[[quote:0]]\n\n可是，民主的城堡该是什么样？谁也没盖过。马萨里克选中了约热·普列赤涅克，一位斯洛文尼亚建筑师，在布拉格教过书，刚刚回到老家卢布尔雅那。普列赤涅克在那边画图，学生奥托·罗特迈耶在布拉格盯着工地。酬金他一分不要，说能做这件事，本身就是荣誉。总统写信给他：\n\n[[quote:1]]\n\n普列赤涅克先把朝着城市那一面的城墙降低，在墙后修了花园，站在那里能看见满城的屋顶。[[b]]从此，布拉格看得见城堡，城堡也得看着布拉格。[[/b]]\n\n总统还想给阵亡的士兵立一块纪念牌。普列赤涅克提议，不如立一根三十米高的花岗岩柱子，柱顶放一头捷克狮子，昂首跃起，脚下是斯洛伐克十字架。斯洛伐克人抗议了：凭什么狮子在上头？雕塑家重做了一头，这回把十字架插在狮子背上。轮到普列赤涅克抗议了。[[b]]最后，柱顶什么也没放。[[/b]]\n\n石头更不省心。只有泰尔奇附近的姆拉科京采石场肯接，长度也只有原来的一半多一点。1923年9月，士兵们用拖拉机把它往陡坡上拉，一个铁环突然崩断，石头滑回坡底，断了。总统自己掏钱，又订了一根。这根有裂纹。第三根还没离开采石场，尖就掉了。\n\n没办法，就用它了。1925年12月，石头坐上火车，车上扎着松枝和小旗，车厢上写着：“民族坚如花岗岩，才能胜利。”坚如花岗岩的民族只敢在白天赶路，时速不超过十五公里，沿途的人都来欢呼。[[b]]它走了整整一个星期，才到布拉格。[[/b]]1928年，共和国十周年，方尖碑隆重揭幕。过了几天，才把它竖起来。\n\n方尖碑旁边，还有一个更老的工地。圣维特大教堂1344年动工，[[link:beginning-to-finish-1859]]为了把它盖完，人们又忙了七十年[[/link]]。这回期限定死了：1929年，圣瓦茨拉夫去世一千周年。5月，大教堂祝圣，总统没有来。他担心天主教的政党会把这一整年的纪念，办成一场竞选。\n\n9月的庆典，他还是来了，而且想出了一句谁听了都满意的话，来称赞这位圣人：\n\n[[quote:2]]\n\n9月28日，盖完的大教堂打开了大门。第二天，圣人的遗骨由人抬着穿过全城，送上城堡，据说有七十五万人来看。十一年前，[[link:the-column-falls-1918]]人群刚刚拉倒了圣母柱[[/link]]。现在，这个没有国王的共和国有了一座城堡，城堡里还有一座历代国王都没能盖完的大教堂。[[b]]那年秋天，好像一切都终于完工了。[[/b]]",
+      "de": "[[link:learning-to-be-president-1918]]Als Masaryk auf die Prager Burg zog[[/link]], war sie heruntergekommen, und manche Höfe sahen aus wie auf dem Dorf. Schon lange hatte kein Kaiser mehr hier wohnen wollen. Dem neuen Präsidenten genügte es nicht, sie bloß zu reparieren. Er sagte es in einem Satz:\n\n[[quote:0]]\n\nAber wie sieht eine demokratische Burg aus? Niemand hatte je eine gebaut. Masaryk wählte Jože Plečnik, einen Slowenen, der in Prag unterrichtet hatte und eben erst heim nach Ljubljana gegangen war. Dort zeichnete Plečnik die Pläne, in Prag überwachte sein Schüler Otto Rothmayer die Arbeiten, und ein Honorar nahm Plečnik nicht. Die Arbeit selbst sei die Ehre, sagte er. Der Präsident schrieb ihm:\n\n[[quote:1]]\n\nPlečnik begann damit, die Mauern zur Stadtseite hin abzusenken. Dahinter legte er Gärten mit Blick über die Dächer an. [[b]]Von nun an konnte Prag die Burg ansehen, und die Burg musste Prag ansehen.[[/b]]\n\nDer Präsident wünschte sich auch eine Gedenktafel für die Gefallenen des Krieges. Plečnik schlug eine dreißig Meter hohe Granitsäule vor. Obenauf sollte sich ein böhmischer Löwe über dem slowakischen Kreuz aufbäumen. Die Slowaken protestierten: Warum ist der Löwe oben? Der Bildhauer machte einen neuen Löwen, dem das Kreuz im Rücken steckte. Nun protestierte Plečnik. [[b]]Am Ende kam gar nichts obenauf.[[/b]]\n\nMit dem Stein war es schlimmer. Nur der Steinbruch in Mrákotín bei Telč bot einen an, und der war kaum mehr als halb so lang. Im September 1923 zogen Soldaten ihn mit Traktoren einen steilen Hang hinauf, als ein Eisenring barst. Der Stein rutschte wieder hinunter und zerbrach. Der Präsident bestellte einen neuen, auf eigene Kosten. Der hatte Risse. Dem dritten brach noch im Steinbruch die Spitze ab.\n\nMan nahm ihn trotzdem. Im Dezember 1925 fuhr er mit dem Zug los, geschmückt mit Tannenzweigen und Fähnchen. Auf dem Wagen stand: „Nur ein Volk wie aus Granit wird siegen.“ Das Volk aus Granit reiste nur bei Tageslicht, mit höchstens fünfzehn Kilometern in der Stunde, und an der Strecke jubelten die Leute. [[b]]Bis Prag brauchte er eine Woche.[[/b]] 1928, zum zehnten Jahrestag der Republik, wurde der Obelisk feierlich enthüllt. Aufgestellt wurde er erst ein paar Tage später.\n\nGleich daneben lag eine noch ältere Baustelle. Der Veitsdom war 1344 begonnen worden, und [[link:beginning-to-finish-1859]]seit siebzig Jahren versuchte man, ihn fertigzubauen[[/link]]. Nun stand der Termin fest: 1929, tausend Jahre nach dem Tod des heiligen Wenzel. Im Mai wurde der Dom geweiht. Der Präsident blieb fern. Er fürchtete, die katholische Partei werde aus dem ganzen Jahr des Heiligen einen Wahlkampf machen.\n\nZu den Feiern im September kam er dann doch, und er fand einen Weg, den Heiligen so zu loben, dass es allen recht war:\n\n[[quote:2]]\n\nAm 28. September öffnete der fertige Dom seine Türen. Am Tag darauf trug man die Reliquien des Heiligen durch die Stadt auf die Burg, und eine Dreiviertelmillion Menschen soll zugesehen haben. Elf Jahre zuvor [[link:the-column-falls-1918]]hatte die Menge die Mariensäule umgerissen[[/link]]. Nun hatte eine Republik ohne König eine Burg und darin einen Dom, den kein König hatte vollenden können. [[b]]In jenem Herbst sah es aus, als sei endlich alles fertig.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "To change a monarchical castle into a democratic castle.",
+          "cz": "Hrad monarchický pozměnit na hrad demokratický.",
+          "zh": "把一座君主的城堡，改成一座民主的城堡。",
+          "de": "Die monarchische Burg in eine demokratische Burg verwandeln."
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "Something remarkable could be made of the castle and its surroundings, and I can see nobody else but you capable of carrying out this historic task.",
+          "cz": "Z Hradu a jeho okolí by se dalo udělat něco pozoruhodného a nevidím nikoho jiného než Vás, kdo by byl s to tento historický úkol splnit.",
+          "zh": "城堡和它的周围，可以做成一件了不起的事。能担起这项历史任务的人，除了您，我看不到第二个。",
+          "de": "Aus der Burg und ihrer Umgebung ließe sich etwas Bemerkenswertes machen, und ich sehe niemanden außer Ihnen, der diese historische Aufgabe erfüllen könnte."
+        },
+        "attribution": {
+          "en": "Masaryk to Plečnik, 29 March 1923",
+          "cz": "T. G. Masaryk Plečnikovi, 29. března 1923",
+          "zh": "马萨里克致普列赤涅克，1923年3月29日",
+          "de": "Masaryk an Plečnik, 29. März 1923"
+        }
+      },
+      {
+        "text": {
+          "en": "Saint Wenceslas was a prince of peace, but he bravely defended the Přemyslid state, and defended it well.",
+          "cz": "Svatý Václav byl knížetem míru, ale statečně hájil přemyslovského státu a uhájil.",
+          "zh": "圣瓦茨拉夫是一位和平的大公，可他也勇敢地保卫了普热米斯尔的国家，而且保住了。",
+          "de": "Der heilige Wenzel war ein Fürst des Friedens, aber er verteidigte den Staat der Přemysliden tapfer, und mit Erfolg."
+        },
+        "attribution": {
+          "en": "Masaryk in Wenceslas Square, September 1929",
+          "cz": "T. G. Masaryk na Václavském náměstí, září 1929",
+          "zh": "马萨里克在瓦茨拉夫广场，1929年9月",
+          "de": "Masaryk auf dem Wenzelsplatz, September 1929"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "The Castle that was to become democratic. Plečnik worked on it until 1934.",
+          "cz": "Hrad, který se měl stát demokratickým. Plečnik na něm pracoval do roku 1934.",
+          "zh": "那座要变得民主的城堡。普列赤涅克在这里一直干到1934年。",
+          "de": "Die Burg, die demokratisch werden sollte. Plečnik arbeitete bis 1934 an ihr."
+        }
+      },
+      {
+        "slug": "rothmayerova-vila",
+        "relation": {
+          "en": "The house that Otto Rothmayer, Plečnik's man in Prague, built for himself.",
+          "cz": "Dům, který si pro sebe postavil Otto Rothmayer, Plečnikův muž v Praze.",
+          "zh": "奥托·罗特迈耶给自己盖的房子。普列赤涅克不在布拉格时，就靠他盯着工地。",
+          "de": "Das Haus, das sich Otto Rothmayer, Plečniks Mann in Prag, selbst baute."
+        }
+      },
+      {
+        "slug": "zahrada-na-valech",
+        "relation": {
+          "en": "The garden behind the lowered ramparts, with the view over the roofs.",
+          "cz": "Zahrada za sníženými hradbami, s vyhlídkou na střechy.",
+          "zh": "降低了的城墙后面的花园，能看见满城的屋顶。",
+          "de": "Der Garten hinter den abgesenkten Mauern, mit dem Blick über die Dächer."
+        }
+      },
+      {
+        "slug": "obelisk-prague-castle",
+        "relation": {
+          "en": "The third stone, still standing where it was finally put up in 1928.",
+          "cz": "Třetí kámen. Stojí tam, kde ho v roce 1928 konečně vztyčili.",
+          "zh": "第三块石头。1928年终于竖起来以后，它一直立在这里。",
+          "de": "Der dritte Stein. Er steht noch dort, wo er 1928 endlich aufgerichtet wurde."
+        }
+      },
+      {
+        "slug": "pomnik-praha-svym-viteznym-synum",
+        "relation": {
+          "en": "Nothing was wasted: the memorial unveiled here in 1932 was made from the larger piece of the first stone, the one that broke on the hill.",
+          "cz": "Nic nepřišlo nazmar: pomník odhalený tu v roce 1932 vznikl z většího kusu prvního kamene, který se zlomil na kopci.",
+          "zh": "一点没浪费：1932年在这里揭幕的纪念碑，用的就是第一块石头在坡上断掉以后的大半截。",
+          "de": "Nichts wurde verschwendet: Das 1932 hier enthüllte Denkmal entstand aus dem größeren Stück des ersten Steins, der am Hang zerbrach."
+        }
+      },
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Begun in 1344, opened as a finished church on 28 September 1929.",
+          "cz": "Začatá v roce 1344, jako hotový chrám otevřená 28. září 1929.",
+          "zh": "1344年动工，1929年9月28日，作为一座盖完的教堂开了门。",
+          "de": "1344 begonnen, am 28. September 1929 als fertige Kirche eröffnet."
+        }
+      },
+      {
+        "slug": "pomnik-sv-vaclava",
+        "relation": {
+          "en": "Masaryk made his speech for the saint's thousandth anniversary by this statue.",
+          "cz": "U této sochy promluvil Masaryk k tisíciletému výročí světce.",
+          "zh": "圣人去世一千周年，马萨里克就在这座雕像旁边讲话。",
+          "de": "An diesem Denkmal sprach Masaryk zum tausendsten Todestag des Heiligen."
+        }
+      },
+      {
+        "slug": "kostel-nejsvetejsiho-srdce-pane",
+        "relation": {
+          "en": "Plečnik's church in Vinohrady, begun in 1928 while he was still rebuilding the Castle.",
+          "cz": "Plečnikův kostel na Vinohradech. Začal se stavět v roce 1928, když ještě upravoval Hrad.",
+          "zh": "普列赤涅克在维诺赫拉迪设计的教堂，1928年动工，那时他还在改造城堡。",
+          "de": "Plečniks Kirche in Vinohrady, 1928 begonnen, als er noch die Burg umbaute."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "28 October 1928, the third courtyard of the Castle. The president unveils the obelisk, and Plečnik shows how high it is going to be. For now it is still lying down. Behind them the cathedral, not quite finished either.",
+        "cz": "28. října 1928, třetí hradní nádvoří. Prezident odhaluje obelisk a Plečnik ukazuje, jak vysoký bude. Zatím ještě leží. Za nimi katedrála, taky ještě ne docela hotová.",
+        "zh": "1928年10月28日，城堡第三庭院。总统为方尖碑揭幕，普列赤涅克比划着它将来有多高。眼下，它还躺在地上。身后的大教堂，也还差一点才完工。",
+        "de": "28. Oktober 1928, der dritte Burghof. Der Präsident enthüllt den Obelisken, und Plečnik zeigt, wie hoch er einmal sein wird. Noch liegt er. Dahinter der Dom, auch noch nicht ganz fertig."
+      }
+    ],
+    "images": [
+      "/history/a-democratic-castle-1929.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jo%C5%BEe_Ple%C4%8Dnik",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Plečnik",
+          "description": {
+            "en": "The architecture of Jože Plečnik (Visit Czechia, YouTube)",
+            "cz": "Architektura Jožeho Plečnika (Visit Czechia, YouTube, anglicky)",
+            "zh": "约热·普列赤涅克的建筑（Visit Czechia，YouTube，英语）",
+            "de": "Die Architektur von Jože Plečnik (Visit Czechia, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=svGQyHIvL0M"
+        },
+        {
+          "label": "Monolith",
+          "description": {
+            "en": "“His Majesty the Monolith”: how the great stone was brought to the Castle (KP, YouTube, in Czech)",
+            "cz": "Jeho Veličenstvo Monolith: jak se velký kámen dostal na Hrad (KP, YouTube)",
+            "zh": "《巨石陛下》：大石头是怎么运上城堡的（KP，YouTube，捷克语）",
+            "de": "„Seine Majestät der Monolith“: wie der große Stein auf die Burg kam (KP, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=UlskjPEF8uM"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "too-smooth-1929",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1929.76,
+    "year": {
+      "en": "1929–1932",
+      "cz": "1929–1932",
+      "zh": "1929–1932年",
+      "de": "1929–1932"
+    },
+    "title": {
+      "en": "Too Smooth",
+      "cz": "Příliš hladká zeď",
+      "zh": "墙太光滑了",
+      "de": "Zu glatt"
+    },
+    "hookLine": {
+      "en": "A cliff without an ocean, a villa without floors, and a wall the city didn't like.",
+      "cz": "Útes bez oceánu, vila bez pater a zeď, která se městu nelíbila.",
+      "zh": "没有大洋的悬崖，没有楼层的别墅，还有一面市政府看不顺眼的墙。",
+      "de": "Eine Klippe ohne Ozean, eine Villa ohne Stockwerke und eine Wand, die der Stadt nicht gefiel."
+    },
+    "summary": {
+      "en": "[[link:a-democratic-castle-1929]]The cathedral had been finished for barely a week[[/link]] when Praguers had something new to look at. On 4 October 1929 the Barrandov Terraces were ceremonially opened on a cliff south of the city: a white restaurant with a flat roof and a small tower, and terraces with café tables, one below the other. The slogan was “Outside Prague and yet in Prague”. [[b]]In the first two days about fifty thousand people came.[[/b]]\n\nThey were built by the contractor Václav M. Havel. In 1907, when he was ten, he had passed this cliff on a steamer and read the golden name on the rock: Barrande. It was a tribute to [[link:citizens-of-prague-400-million-years-ago-1846]]the Frenchman who collected trilobites[[/link]]. The boy went looking for some himself.\n\n[[quote:0]]\n\nIn 1924 he saw a restaurant in San Francisco on a cliff above the ocean and could not get it out of his head. Prague had no ocean. “We had to be content with a rock above the Vltava,” he wrote later. On the hill behind the restaurant he planned a whole district of villas. In the very first week President Masaryk came to see the restaurant. The president remembered the name Havel. You had better remember it too.\n\nWhite walls, flat roofs, big windows and no decoration at all: this was how modern houses looked now. The style was called functionalism. A house should be shaped by what it is for, and stucco angels are for nothing.\n\nAdolf Loos had been saying this for more than twenty years. He was born in Brno, became famous in Vienna and had written a whole essay against ornament. In 1928 the building contractor František Müller asked him for a villa in Střešovice, not far from the Castle. Loos and his colleague Karel Lhota drew a white cube, and in November Müller applied for a permit.\n\nThe officials had doubts. The house was taller than its neighbours, and [[b]]wasn't the façade too smooth?[[/b]] It might disturb the other villas. In April 1929 the city said no, although Müller's own company had already begun to build. He appealed again and again, and the Prager Tagblatt ran an article called “Prague against Loos”. In June the permit came. [[b]]The wall stayed smooth.[[/b]]\n\nThe officials had only looked at the outside. Inside there were marble, mahogany, silk and two aquariums. What was missing was the floors:\n\n[[quote:1]]\n\nNot everyone could afford marble. So the Czechoslovak Werkbund, a union of architects and designers, planned an exhibition of modern housing on the hill of Baba, in the north of the city. The exhibits were to be real houses, simple ones that many people could afford.\n\nIt opened in September 1932. The white houses stood on the slope like pieces on a chessboard, so that none blocked another's view. In Stuttgart the city had paid for such an exhibition. In Prague the future owners paid: painters, professors, senior officials. For the terraced houses and the block of flats for workers nobody could be found to pay, and they were never built. [[b]]The exhibition had meant to show that good housing could be cheap. It showed that it could be very beautiful.[[/b]]",
+      "cz": "[[link:a-democratic-castle-1929]]Katedrála byla hotová sotva týden[[/link]] a Pražané už měli na co jiného koukat. 4. října 1929 se na skále na jihu města slavnostně otevřely Barrandovské terasy: bílá restaurace s plochou střechou a malou věží a pod ní terasy s kavárenskými stolky, jedna pod druhou. Heslo znělo „Za Prahou a přece v Praze“. [[b]]Za první dva dny přišlo na padesát tisíc lidí.[[/b]]\n\nPostavil je stavební podnikatel Václav M. Havel. V roce 1907, když mu bylo deset, jel kolem té skály parníkem a četl na ní zlatý nápis Barrande. Připomínal [[link:citizens-of-prague-400-million-years-ago-1846]]Francouze, který sbíral trilobity[[/link]]. Kluk se je vydal hledat taky.\n\n[[quote:0]]\n\nV roce 1924 uviděl v San Francisku restauraci na útesu nad oceánem a nemohl ji dostat z hlavy. Praha oceán neměla. „U nás bylo nutno spokojit se se skálou nad Vltavou,“ napsal později. Na kopci za restaurací naplánoval celou vilovou čtvrť. Hned v prvním týdnu se na restauraci přišel podívat prezident Masaryk. Prezident si jméno Havel zapamatoval. Radši si ho zapamatujte taky.\n\nBílé zdi, ploché střechy, velká okna a vůbec žádné ozdoby: tak teď vypadaly moderní domy. Říkalo se tomu funkcionalismus. Dům má mít tvar podle toho, k čemu slouží, a štukoví andílci neslouží k ničemu.\n\nAdolf Loos to říkal už přes dvacet let. Narodil se v Brně, proslavil se ve Vídni a proti ornamentu napsal celou esej. V roce 1928 si u něj stavební podnikatel František Müller objednal vilu ve Střešovicích, kousek od Hradu. Loos a jeho kolega Karel Lhota nakreslili bílou krychli a Müller v listopadu požádal o povolení.\n\nÚředníci měli pochybnosti. Dům byl vyšší než sousední a [[b]]nebyla ta fasáda příliš hladká?[[/b]] Mohla by mezi ostatními vilami rušit. V dubnu 1929 město řeklo ne, i když Müllerova vlastní firma už stavěla. Odvolával se znovu a znovu a Prager Tagblatt otiskl článek „Praha proti Loosovi“. V červnu povolení přišlo. [[b]]Zeď zůstala hladká.[[/b]]\n\nÚředníci se dívali jen zvenku. Uvnitř byl mramor, mahagon, hedvábí a dvě akvária. Chybělo něco jiného, a to patra:\n\n[[quote:1]]\n\nMramor si nemohl dovolit každý. Svaz československého díla, spolek architektů a návrhářů, proto chystal na kopci Baba na severu města výstavu moderního bydlení. Vystavovat se měly skutečné domy, prosté a dostupné pro mnoho lidí.\n\nOtevřela se v září 1932. Bílé domy stály na svahu jako figurky na šachovnici, aby žádný nebral druhému výhled. Ve Stuttgartu takovou výstavu zaplatilo město. V Praze platili budoucí majitelé: malíři, profesoři, vysocí úředníci. Na řadové domky a na nájemní dům pro dělníky se nikdo, kdo by je zaplatil, nenašel a nikdy se nepostavily. [[b]]Výstava chtěla ukázat, že dobré bydlení může být levné. Ukázala, že může být moc krásné.[[/b]]",
+      "zh": "[[link:a-democratic-castle-1929]]大教堂完工才一个星期[[/link]]，布拉格人又有新东西可看了。1929年10月4日，城南的悬崖上，巴兰多夫平台餐厅隆重开张：白色的房子，平平的屋顶，一座小塔楼，露台一层接一层，摆满了咖啡桌。广告词是：“出了布拉格，却还在布拉格。”[[b]]头两天，就来了大约五万人。[[/b]]\n\n餐厅是建筑商瓦茨拉夫·M·哈维尔盖的。1907年，他十岁，坐着轮船经过这片悬崖，看见石头上刻着一个金色的名字：巴兰德。那是纪念[[link:citizens-of-prague-400-million-years-ago-1846]]收集三叶虫的那个法国人[[/link]]的。男孩也跑去找三叶虫：\n\n[[quote:0]]\n\n1924年，他在旧金山看到一家餐厅，盖在大洋边的悬崖上，从此念念不忘。布拉格没有大洋。他后来写道：“在我们这里，只好将就一下，用伏尔塔瓦河上的一块岩石。”餐厅背后的山上，他还打算盖一整片别墅区。开张头一个星期，马萨里克总统也来了。总统记住了哈维尔这个姓。你最好也记一下。\n\n白墙，平顶，大窗户，一点装饰也没有：时髦的房子现在都长这样。这种风格叫功能主义。房子派什么用场，就盖成什么样子。石膏小天使派不上用场，所以没有。\n\n这话，阿道夫·路斯已经说了二十多年。他生在布尔诺，在维也纳出了名，还专门写过一篇文章骂装饰。1928年，建筑公司老板弗朗蒂谢克·穆勒请他在斯特热绍维采盖一座别墅，离城堡不远。路斯和同事卡雷尔·洛塔画了一个白色的方块。11月，穆勒去申请许可。\n\n官员们有意见。房子比邻居家高，还有，[[b]]这面墙是不是太光滑了？[[/b]]夹在别的别墅中间，怕是扎眼。1929年4月，市里决定不批，可穆勒自己的公司已经开工了。他一次又一次上诉，德语的《布拉格日报》登了一篇文章，标题就叫《布拉格反对路斯》。6月，许可总算下来了。[[b]]墙，还是那么光滑。[[/b]]\n\n官员们只看了外面。里面有大理石、桃花心木、丝绸，还有两个水族箱。缺的是另一样东西，楼层：\n\n[[quote:1]]\n\n大理石不是人人都用得起。建筑师和设计师的团体“捷克斯洛伐克制造联盟”，于是打算在城北一座叫巴巴的山坡上，办一个现代住宅展览。展品就是真房子，要简单，要让许多人都住得起。\n\n1932年9月，展览开幕。白房子像棋子一样错开，排在山坡上，谁也不挡谁的风景。在斯图加特，这样的展览是市里出的钱。在布拉格，掏钱的是未来的主人：画家、教授、高级官员。原本还想盖联排小屋和给工人住的出租公寓，可是找不到人出钱，一栋也没盖成。[[b]]展览本来想证明，好房子可以很便宜。结果它证明了，好房子可以很漂亮。[[/b]]",
+      "de": "[[link:a-democratic-castle-1929]]Der Dom war kaum eine Woche fertig[[/link]], da hatten die Prager schon etwas Neues zu sehen. Am 4. Oktober 1929 wurden auf einem Felsen im Süden der Stadt die Barrandov-Terrassen feierlich eröffnet: ein weißes Restaurant mit Flachdach und kleinem Turm und darunter Terrassen mit Kaffeehaustischen, eine unter der anderen. Der Werbespruch lautete „Außerhalb von Prag und doch in Prag“. [[b]]In den ersten zwei Tagen kamen rund fünfzigtausend Menschen.[[/b]]\n\nGebaut hatte sie der Bauunternehmer Václav M. Havel. 1907, mit zehn Jahren, war er auf einem Dampfer an diesem Felsen vorbeigefahren und hatte darauf den goldenen Namen Barrande gelesen. Er erinnerte an [[link:citizens-of-prague-400-million-years-ago-1846]]den Franzosen, der Trilobiten sammelte[[/link]]. Der Junge machte sich selbst auf die Suche.\n\n[[quote:0]]\n\n1924 sah er in San Francisco ein Restaurant auf einer Klippe über dem Ozean, und es ging ihm nicht mehr aus dem Kopf. Prag hatte keinen Ozean. „Bei uns musste man sich mit einem Felsen über der Moldau begnügen“, schrieb er später. Auf dem Hügel hinter dem Restaurant plante er ein ganzes Villenviertel. Gleich in der ersten Woche kam Präsident Masaryk, um sich das Restaurant anzusehen. Der Präsident merkte sich den Namen Havel. Merken Sie ihn sich am besten auch.\n\nWeiße Wände, flache Dächer, große Fenster und überhaupt kein Schmuck: So sahen moderne Häuser jetzt aus. Man nannte das Funktionalismus. Ein Haus soll so geformt sein, wie es gebraucht wird, und Stuckengel braucht niemand.\n\nAdolf Loos sagte das schon seit über zwanzig Jahren. Er war in Brünn geboren, in Wien berühmt geworden und hatte einen ganzen Aufsatz gegen das Ornament geschrieben. 1928 bestellte der Bauunternehmer František Müller bei ihm eine Villa in Střešovice, unweit der Burg. Loos und sein Kollege Karel Lhota zeichneten einen weißen Würfel, und im November beantragte Müller die Baugenehmigung.\n\nDie Beamten hatten Bedenken. Das Haus war höher als die Nachbarhäuser, und [[b]]war die Fassade nicht zu glatt?[[/b]] Sie könnte zwischen den anderen Villen stören. Im April 1929 sagte die Stadt Nein, obwohl Müllers eigene Firma schon baute. Er legte immer wieder Einspruch ein, und das Prager Tagblatt brachte einen Artikel mit dem Titel „Prag gegen Loos“. Im Juni kam die Genehmigung. [[b]]Die Wand blieb glatt.[[/b]]\n\nDie Beamten hatten nur von außen geschaut. Innen gab es Marmor, Mahagoni, Seide und zwei Aquarien. Was fehlte, waren die Stockwerke:\n\n[[quote:1]]\n\nMarmor konnte sich nicht jeder leisten. Der Tschechoslowakische Werkbund, ein Verein von Architekten und Gestaltern, plante deshalb auf dem Hügel Baba im Norden der Stadt eine Ausstellung über modernes Wohnen. Gezeigt werden sollten echte Häuser, einfache, die sich viele leisten konnten.\n\nSie öffnete im September 1932. Die weißen Häuser standen am Hang wie Figuren auf einem Schachbrett, damit keines dem anderen die Aussicht nahm. In Stuttgart hatte die Stadt eine solche Ausstellung bezahlt. In Prag zahlten die künftigen Besitzer: Maler, Professoren, hohe Beamte. Für die Reihenhäuser und das Mietshaus für Arbeiter fand sich niemand, der zahlte, und sie wurden nie gebaut. [[b]]Die Ausstellung hatte zeigen wollen, dass gutes Wohnen billig sein kann. Sie zeigte, dass es sehr schön sein kann.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "When I was chipping away at the weathered rock with my little hammer, I did not think that this place would be the scene of my dreams and of hard work.",
+          "cz": "Když jsem kladívkem rozklepával zvětralá skaliska, nemyslil jsem, že toto místo bude dějištěm mých snů i houževnaté práce.",
+          "zh": "我用小锤子敲着风化的岩石，当时没有想到，这个地方会是我做梦的地方，也是我埋头苦干的地方。",
+          "de": "Als ich mit dem Hämmerchen das verwitterte Gestein zerklopfte, dachte ich nicht, dass dieser Ort einmal der Schauplatz meiner Träume und zäher Arbeit sein würde."
+        },
+        "attribution": {
+          "en": "Václav M. Havel, Memoirs",
+          "cz": "Václav M. Havel, Mé vzpomínky",
+          "zh": "瓦茨拉夫·M·哈维尔《回忆录》",
+          "de": "Václav M. Havel, Erinnerungen"
+        }
+      },
+      {
+        "text": {
+          "en": "With me there is no ground floor, no first floor and so on. Every room needs a different height: the dining room is surely higher than the pantry.",
+          "cz": "U mne neexistuje žádné přízemí, první patro apod. Každý prostor potřebuje jinou výšku: jídelna je přece vyšší než spíž.",
+          "zh": "在我这里，没有什么一楼、二楼。每个房间需要的高度都不一样：餐厅总该比储藏室高吧。",
+          "de": "Bei mir gibt es kein Erdgeschoss, keinen ersten Stock und so weiter. Jeder Raum braucht eine andere Höhe: Das Esszimmer ist doch höher als die Speisekammer."
+        },
+        "attribution": {
+          "en": "Adolf Loos on the Villa Müller, Pilsen, 1930",
+          "cz": "Adolf Loos o Müllerově vile, Plzeň 1930",
+          "zh": "阿道夫·路斯谈穆勒别墅，比尔森，1930年",
+          "de": "Adolf Loos über die Villa Müller, Pilsen 1930"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "barrandovske-terasy",
+        "relation": {
+          "en": "The restaurant on the cliff, opened in October 1929. A big open-air swimming pool was added below it a year later.",
+          "cz": "Restaurace na skále, otevřená v říjnu 1929. O rok později pod ní přibylo velké koupaliště.",
+          "zh": "悬崖上的餐厅，1929年10月开张。一年后，悬崖下面又添了一座大露天泳池。",
+          "de": "Das Restaurant auf dem Felsen, eröffnet im Oktober 1929. Ein Jahr später kam darunter ein großes Freibad dazu."
+        }
+      },
+      {
+        "slug": "barrandovske-skaly",
+        "relation": {
+          "en": "The cliff itself, where the ten-year-old Havel looked for trilobites.",
+          "cz": "Sama skála, kde desetiletý Havel hledal trilobity.",
+          "zh": "就是这片悬崖，十岁的哈维尔在这里找过三叶虫。",
+          "de": "Der Felsen selbst, wo der zehnjährige Havel nach Trilobiten suchte."
+        }
+      },
+      {
+        "slug": "barrandovska-vilova-ctvrt",
+        "relation": {
+          "en": "The villas on the hill behind the restaurant.",
+          "cz": "Vily na kopci za restaurací.",
+          "zh": "餐厅背后山上的那片别墅。",
+          "de": "Die Villen auf dem Hügel hinter dem Restaurant."
+        }
+      },
+      {
+        "slug": "mullerova-vila",
+        "relation": {
+          "en": "The house with the wall that was too smooth, finished in 1930.",
+          "cz": "Dům s příliš hladkou zdí, dokončený v roce 1930.",
+          "zh": "墙太光滑的那座房子，1930年完工。",
+          "de": "Das Haus mit der zu glatten Wand, fertiggestellt 1930."
+        }
+      },
+      {
+        "slug": "winternitzova-vila",
+        "relation": {
+          "en": "Loos and Lhota built this one too, a little later and without the marble.",
+          "cz": "Také tuhle vilu postavili Loos s Lhotou, o něco později a bez mramoru.",
+          "zh": "这座也是路斯和洛塔设计的，稍晚一点，而且没用大理石。",
+          "de": "Auch diese Villa bauten Loos und Lhota, etwas später und ohne Marmor."
+        }
+      },
+      {
+        "slug": "osada-baba-1782602049700",
+        "relation": {
+          "en": "The exhibition of 1932. People still live in the exhibits.",
+          "cz": "Výstava z roku 1932. V exponátech se bydlí dodnes.",
+          "zh": "1932年的那场展览。展品里至今还住着人。",
+          "de": "Die Ausstellung von 1932. In den Ausstellungsstücken wohnt man bis heute."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Villa Müller in Střešovice, about 1930. Two officials are still looking for a fault in the wall, and the owner waits politely. The pigeons prefer the house next door, because there they have something to sit on.",
+        "cz": "Müllerova vila ve Střešovicích, kolem roku 1930. Dva úředníci pořád hledají na zdi chybu a majitel zdvořile čeká. Holubi dávají přednost sousednímu domu, tam totiž mají na čem sedět.",
+        "zh": "斯特热绍维采的穆勒别墅，1930年前后。两位官员还在墙上找毛病，主人客客气气地等着。鸽子更喜欢隔壁那座房子，那边好歹有地方落脚。",
+        "de": "Die Villa Müller in Střešovice, um 1930. Zwei Beamte suchen noch immer nach einem Fehler an der Wand, und der Hausherr wartet höflich. Die Tauben ziehen das Nachbarhaus vor, denn dort können sie sich irgendwo hinsetzen."
+      }
+    ],
+    "images": [
+      "/history/too-smooth-1929.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Villa_M%C3%BCller",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Villa Müller",
+          "description": {
+            "en": "A visit to the Villa Müller (Surprising Places, YouTube)",
+            "cz": "Návštěva Müllerovy vily (Surprising Places, YouTube, anglicky)",
+            "zh": "参观穆勒别墅（Surprising Places，YouTube，英语）",
+            "de": "Ein Besuch in der Villa Müller (Surprising Places, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=xYcqCAQRX4A"
+        },
+        {
+          "label": "Baba",
+          "description": {
+            "en": "The Baba housing estate (InkByte, YouTube)",
+            "cz": "Osada Baba (InkByte, YouTube, anglicky)",
+            "zh": "巴巴别墅区（InkByte，YouTube，英语）",
+            "de": "Die Werkbundsiedlung Baba (InkByte, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=_NXs7b2UEnY"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "no-voice-at-all-1930",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1930.08,
+    "year": {
+      "en": "1930",
+      "cz": "1930",
+      "zh": "1930年",
+      "de": "1930"
+    },
+    "title": {
+      "en": "No Voice at All",
+      "cz": "Prý nemá hlas",
+      "zh": "她没有嗓子",
+      "de": "Angeblich ohne Stimme"
+    },
+    "hookLine": {
+      "en": "Four auditions, a cage full of lions, and a procession that stopped outside a theatre.",
+      "cz": "Čtyři předzpívání, klec plná lvů a průvod, který se zastavil před divadlem.",
+      "zh": "四次试唱，一笼狮子，还有一支在剧院门前停下的队伍。",
+      "de": "Vier Mal vorsingen, ein Käfig voller Löwen und ein Trauerzug, der vor einem Theater anhielt."
+    },
+    "summary": {
+      "en": "In August 1897 a girl of nineteen sang two arias from “Carmen” to the director of the National Theatre in Prague. Her name was Ema Kittlová, she came from a rich family, and she wanted to be a singer. The director listened to the end and gave her some advice:\n\n[[quote:0]]\n\nShe tried Dresden. There they told her that [[b]]she had no voice.[[/b]] She tried a theatre in Berlin. The director told her that she couldn't sing, and that she was ugly as well. The fourth door was that of the Berlin Court Opera. In July 1898 she stood on its stage, and by the next morning she was famous. She now called herself Emmy Destinn, after her singing teacher.\n\nThat same year the director in Prague asked to hear her again. She said no.\n\nThen came London and New York. She sang with Enrico Caruso, the most famous tenor in the world, and in 1910 Puccini's new opera “The Girl of the Golden West” was heard for the first time at the Metropolitan Opera with the two of them. In 1913 she sang for a film in a cage full of lions. “As soon as I began to emphasise the notes, my lion started to growl,” she said. “You can guess that I cut it out quickly.”\n\nPrague had made peace with her by then. The National Theatre named her an honorary member. She had never been angry with the city itself. On a gloomy evening in New York she wrote:\n\n[[quote:1]]\n\nIn 1916, in the middle of the war, she went home, although a friend had warned her. She was bringing secret messages for the resistance against Austria. The police took away her passport. She could have it back, she was told, if she sang in Vienna for the Red Cross. [[b]]She refused, and New York had to do without her.[[/b]]\n\nIn December 1918 she was Princess Libuše, [[link:learning-to-be-president-1918]]on the evening when the new president went to the theatre for the first time[[/link]]. After that, things grew quiet around her. New York had found younger voices. Her country house in southern Bohemia swallowed what she had saved. She gave concerts, tried to write novels and went fishing.\n\nThe republic she had wanted gave her no pension. Nor was there a post for her at the Prague Conservatory. The officials took a long time to think about it. On 28 January 1930 she went to see her eye doctor in České Budějovice, had a stroke and died that evening. She was fifty-one. It is said that the offer from the Conservatory had only just been approved. It is also said that they planned a bust of her with this inscription:\n\n[[quote:2]]\n\nOn 3 February Prague gave her a grand funeral. The coffin was carried out of the National Museum, and in the procession people could read the names of her most famous roles. At the National Theatre the procession stopped. [[b]]Thirty-two years earlier, this theatre had advised her to take showers.[[/b]] Then it went on along the river to Vyšehrad.\n\nThe year before, she had written a poem for her own grave. It ends like this:\n\n[[quote:3]]",
+      "cz": "V srpnu 1897 zazpívala devatenáctiletá dívka řediteli Národního divadla v Praze dvě árie z „Carmen“. Jmenovala se Ema Kittlová, byla z bohaté rodiny a chtěla být zpěvačkou. Ředitel ji vyslechl do konce a něco jí poradil:\n\n[[quote:0]]\n\nZkusila Drážďany. Tam jí řekli, že [[b]]nemá hlas.[[/b]] Zkusila jedno divadlo v Berlíně. Ředitel jí řekl, že neumí zpívat a navíc je ošklivá. Čtvrté dveře patřily berlínské Dvorní opeře. V červenci 1898 stála na jejím jevišti a ráno byla slavná. Říkala si teď Destinnová, po své učitelce zpěvu.\n\nJeště téhož roku si ji pražský ředitel přál slyšet znovu. Odmítla.\n\nPak přišel Londýn a New York. Zpívala s Enrikem Carusem, nejslavnějším tenorem na světě, a v roce 1910 s nimi dvěma v Metropolitní opeře poprvé zazněla nová Pucciniho opera „Děvče ze zlatého západu“. V roce 1913 zpívala kvůli filmu v kleci plné lvů. „Jakmile jsem začala do tónů vkládat důraz, můj lev začal vrčet,“ řekla. „Asi uhodnete, že jsem toho rychle nechala.“\n\nTo už se s ní Praha usmířila a Národní divadlo ji jmenovalo čestnou členkou. Na město samo se nikdy nezlobila. Jednoho smutného večera v New Yorku napsala:\n\n[[quote:1]]\n\nV roce 1916, uprostřed války, jela domů, i když ji přítel varoval. Vezla tajné zprávy pro odboj proti Rakousku. Policie jí vzala pas. Dostane ho zpátky, řekli jí, když zazpívá ve Vídni pro Červený kříž. [[b]]Odmítla a New York se musel obejít bez ní.[[/b]]\n\nV prosinci 1918 byla kněžnou Libuší, [[link:learning-to-be-president-1918]]toho večera, kdy nový prezident poprvé přišel do divadla[[/link]]. Pak kolem ní bylo stále tišeji. New York si našel mladší hlasy. Zámek v jižních Čechách spolykal, co měla našetřeno. Pořádala koncerty, zkoušela psát romány a chodila na ryby.\n\nRepublika, po které toužila, jí nedala penzi. Místo se pro ni nenašlo ani na pražské konzervatoři. Úředníci o tom dlouho přemýšleli. 28. ledna 1930 jela v Českých Budějovicích k očnímu lékaři, ranila ji mrtvice a večer zemřela. Bylo jí jedenapadesát. Nabídka z konzervatoře prý byla zrovna schválená. A chystali prý její bustu s nápisem:\n\n[[quote:2]]\n\n3. února jí Praha vystrojila velký pohřeb. Rakev vynesli z Národního muzea a v průvodu se daly číst názvy jejích nejslavnějších rolí. U Národního divadla se průvod zastavil. [[b]]Před dvaatřiceti lety jí tohle divadlo doporučilo, aby brala sprchy.[[/b]] Pak pokračoval podél řeky na Vyšehrad.\n\nRok předtím napsala báseň na svůj vlastní hrob. Končí takhle:\n\n[[quote:3]]",
+      "zh": "1897年8月，一个十九岁的姑娘来到布拉格的国家剧院，给院长唱了两段《卡门》。她叫埃玛·基特洛娃，家里很有钱，一心想当歌唱家。院长听完，给了她一条建议：\n\n[[quote:0]]\n\n她去了德累斯顿。那边说，[[b]]她没有嗓子。[[/b]]她又去了柏林的一家剧院。经理说，她不会唱歌，而且长得丑。她敲的第四扇门，是柏林宫廷歌剧院。1898年7月，她站上了那里的舞台，一夜成名。她改用声乐老师的姓，叫埃米·德斯汀。\n\n同一年，布拉格的那位院长说，想再听她唱一次。她没答应。\n\n接着是伦敦和纽约。她和世界上最有名的男高音恩里科·卡鲁索同台，1910年，普契尼的新歌剧《西部女郎》在大都会歌剧院首演，主角就是他们俩。1913年，为了拍一部电影，她走进关满狮子的笼子里唱歌。“我一唱到用力的地方，我那头狮子就吼起来。”她说，“你们猜得到，我赶紧收住了。”\n\n这时候，布拉格已经跟她和好了，国家剧院请她当了荣誉成员。她从来没有生过这座城市的气。在纽约，一个心情低落的晚上，她写道：\n\n[[quote:1]]\n\n1916年，仗打到一半，朋友劝她别走，她还是回了家。她替反抗奥地利的秘密组织带了消息回来。警察收走了她的护照，说只要她去维也纳为红十字会唱一场，就还给她。[[b]]她拒绝了。纽约，只好没有她了。[[/b]]\n\n1918年12月，[[link:learning-to-be-president-1918]]新总统第一次去剧院的那个晚上[[/link]]，她是台上的女大公莉布谢。从那以后，她身边慢慢安静下来。纽约有了更年轻的嗓子。她在南波希米亚买的那座小城堡，把积蓄一点点吃光了。她开音乐会，试着写小说，也常常去钓鱼。\n\n她盼来的共和国，没有给她养老金。布拉格音乐学院也没有她的位置，官员们考虑了很久。1930年1月28日，她去捷克布杰约维采看眼科医生，突然中风，当晚就去世了，只有五十一岁。据说，音乐学院的聘任刚刚批下来。还据说，他们打算给她立一座胸像，刻上这样一句话：\n\n[[quote:2]]\n\n2月3日，布拉格为她办了一场隆重的葬礼。灵柩从国家博物馆抬出来，队伍里写着她最有名的那些角色。走到国家剧院门前，队伍停了下来。[[b]]三十二年前，这家剧院建议她去冲个淋浴。[[/b]]然后，队伍沿着河继续走，去维谢赫拉德。\n\n去世前一年，她给自己的坟墓写过一首诗。结尾是这样的：\n\n[[quote:3]]",
+      "de": "Im August 1897 sang ein neunzehnjähriges Mädchen dem Direktor des Nationaltheaters in Prag zwei Arien aus „Carmen“ vor. Sie hieß Ema Kittlová, kam aus einer reichen Familie und wollte Sängerin werden. Der Direktor hörte sie bis zum Ende an und gab ihr einen Rat:\n\n[[quote:0]]\n\nSie versuchte es in Dresden. Dort sagte man ihr, [[b]]sie habe keine Stimme.[[/b]] Sie versuchte es an einem Theater in Berlin. Der Direktor sagte, singen könne sie nicht, und hässlich sei sie auch. Die vierte Tür war die der Berliner Hofoper. Im Juli 1898 stand sie dort auf der Bühne, und am nächsten Morgen war sie berühmt. Sie nannte sich nun Emmy Destinn, nach ihrer Gesangslehrerin.\n\nNoch im selben Jahr wollte der Prager Direktor sie noch einmal hören. Sie lehnte ab.\n\nDann kamen London und New York. Sie sang mit Enrico Caruso, dem berühmtesten Tenor der Welt, und 1910 erklang an der Metropolitan Opera mit den beiden zum ersten Mal Puccinis neue Oper „Das Mädchen aus dem goldenen Westen“. 1913 sang sie für einen Film in einem Käfig voller Löwen. „Sobald ich anfing, die Töne stärker zu betonen, begann mein Löwe zu knurren“, sagte sie. „Sie können sich denken, dass ich es schnell sein ließ.“\n\nInzwischen hatte Prag mit ihr Frieden geschlossen, und das Nationaltheater hatte sie zum Ehrenmitglied ernannt. Auf die Stadt selbst war sie nie böse gewesen. An einem trüben Abend in New York schrieb sie:\n\n[[quote:1]]\n\n1916, mitten im Krieg, fuhr sie nach Hause, obwohl ein Freund sie gewarnt hatte. Sie brachte geheime Nachrichten für den Widerstand gegen Österreich mit. Die Polizei nahm ihr den Pass ab. Sie bekomme ihn zurück, hieß es, wenn sie in Wien für das Rote Kreuz singe. [[b]]Sie weigerte sich, und New York musste ohne sie auskommen.[[/b]]\n\nIm Dezember 1918 war sie die Fürstin Libuše, [[link:learning-to-be-president-1918]]an dem Abend, als der neue Präsident zum ersten Mal ins Theater ging[[/link]]. Danach wurde es stiller um sie. New York hatte jüngere Stimmen gefunden. Ihr Schloss in Südböhmen verschlang, was sie gespart hatte. Sie gab Konzerte, versuchte sich an Romanen und ging angeln.\n\nDie Republik, die sie sich gewünscht hatte, gab ihr keine Pension. Auch am Prager Konservatorium fand sich keine Stelle für sie. Die Beamten dachten lange darüber nach. Am 28. Januar 1930 ging sie in Budweis zum Augenarzt, erlitt einen Schlaganfall und starb am selben Abend. Sie war einundfünfzig. Das Angebot des Konservatoriums soll gerade erst bewilligt worden sein. Man soll auch eine Büste geplant haben, mit dieser Inschrift:\n\n[[quote:2]]\n\nAm 3. Februar richtete Prag ihr ein großes Begräbnis aus. Der Sarg wurde aus dem Nationalmuseum getragen, und im Zug konnte man die Namen ihrer berühmtesten Rollen lesen. Vor dem Nationaltheater hielt der Zug an. [[b]]Zweiunddreißig Jahre zuvor hatte dieses Theater ihr geraten, Duschen zu nehmen.[[/b]] Dann ging es am Fluss entlang weiter zum Vyšehrad.\n\nIm Jahr davor hatte sie ein Gedicht für ihr eigenes Grab geschrieben. Es endet so:\n\n[[quote:3]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Miss, it seems to me that you get too excited when you sing. I recommend that you take showers.",
+          "cz": "Slečno, zdá se mi, že se při zpívání rozčilujete. Doporučuji vám, abyste brala sprchy.",
+          "zh": "小姐，我看您唱歌的时候太激动了。我建议您，多冲冲淋浴。",
+          "de": "Fräulein, mir scheint, dass Sie sich beim Singen zu sehr aufregen. Ich empfehle Ihnen, Duschen zu nehmen."
+        },
+        "attribution": {
+          "en": "František Adolf Šubert, director of the National Theatre, 1897",
+          "cz": "František Adolf Šubert, ředitel Národního divadla, 1897",
+          "zh": "弗·阿·舒贝特，国家剧院院长，1897年",
+          "de": "František Adolf Šubert, Direktor des Nationaltheaters, 1897"
+        }
+      },
+      {
+        "text": {
+          "en": "That's New York, of course! In our Prague, a single glance at Petřín would put everything right.",
+          "cz": "To ovšem v New Yorku! V naší Praze jediný pohled na Petřín by všecko spravil.",
+          "zh": "当然了，这是在纽约！要是在我们布拉格，看一眼佩特任山，就什么都好了。",
+          "de": "Das ist eben New York! In unserem Prag würde ein einziger Blick auf den Petřín alles wieder gutmachen."
+        },
+        "attribution": {
+          "en": "Emmy Destinn, from a letter",
+          "cz": "Ema Destinnová, z dopisu",
+          "zh": "埃米·德斯汀，书信",
+          "de": "Emmy Destinn, aus einem Brief"
+        }
+      },
+      {
+        "text": {
+          "en": "Emmy Destinn was to have taught here, but merciless fate tore her from our midst.",
+          "cz": "Zde měla učit Ema Destinnová, ale nelítostný osud ji vyrval z našeho kruhu.",
+          "zh": "埃米·德斯汀本来要在这里任教，可是无情的命运把她从我们中间夺走了。",
+          "de": "Hier hätte Emmy Destinn unterrichten sollen, doch ein unbarmherziges Schicksal entriss sie unserem Kreis."
+        },
+        "attribution": {
+          "en": "Planned inscription at the Prague Conservatory, 1930",
+          "cz": "Zamýšlený nápis na pražské konzervatoři, 1930",
+          "zh": "布拉格音乐学院计划中的铭文，1930年",
+          "de": "Geplante Inschrift am Prager Konservatorium, 1930"
+        }
+      },
+      {
+        "text": {
+          "en": "You living ones, who may still see all these smiling beauties, when the white gulls fly over, remember my lonely soul. It surely lives in one of them.",
+          "cz": "Žijící, již smíte dosud všechny tyto krásy smavé zřít, vzpomeňte si při přeletu bílých racků samot duše mé, jež dozajista vtělena do některého z nich.",
+          "zh": "活着的人啊，你们还能看见这一切明媚的美景。白色的海鸥飞过时，请想一想我孤独的灵魂，它一定就在其中一只的身上。",
+          "de": "Ihr Lebenden, die ihr all diese lachende Schönheit noch sehen dürft, denkt, wenn die weißen Möwen vorüberfliegen, an meine einsame Seele. Sie lebt gewiss in einer von ihnen."
+        },
+        "attribution": {
+          "en": "Emmy Destinn, epitaph for herself, 1929",
+          "cz": "Ema Destinnová, epitaf na vlastní hrob, 1929",
+          "zh": "埃米·德斯汀，写给自己的墓志铭，1929年",
+          "de": "Emmy Destinn, Grabinschrift für sich selbst, 1929"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "It turned her down in 1897 and made her an honorary member in 1908. In 1930 her funeral procession stopped here.",
+          "cz": "V roce 1897 ji odmítlo, v roce 1908 jmenovalo čestnou členkou. V roce 1930 se tu zastavil její pohřební průvod.",
+          "zh": "1897年拒绝了她，1908年请她当荣誉成员。1930年，她的送葬队伍在这里停下。",
+          "de": "1897 lehnte es sie ab, 1908 ernannte es sie zum Ehrenmitglied. 1930 hielt hier ihr Trauerzug."
+        }
+      },
+      {
+        "slug": "petrin",
+        "relation": {
+          "en": "One glance at this hill, she wrote from New York, would put everything right.",
+          "cz": "Jediný pohled na tenhle kopec by všecko spravil, psala z New Yorku.",
+          "zh": "她在纽约写道，看一眼这座山，就什么都好了。",
+          "de": "Ein einziger Blick auf diesen Hügel würde alles wieder gutmachen, schrieb sie aus New York."
+        }
+      },
+      {
+        "slug": "kaiserstein-palace-1782406783694",
+        "relation": {
+          "en": "When she was in Prague, she had rooms in this palace.",
+          "cz": "Když byla v Praze, měla byt v tomto paláci.",
+          "zh": "她在布拉格的时候，就住在这座宫殿里。",
+          "de": "Wenn sie in Prag war, wohnte sie in diesem Palais."
+        }
+      },
+      {
+        "slug": "pametni-deska-emy-destinnove",
+        "relation": {
+          "en": "Her bust on the front of the palace. Her face is also on the 2,000-crown note.",
+          "cz": "Její busta na průčelí paláce. Její tvář je i na dvoutisícové bankovce.",
+          "zh": "宫殿正面她的胸像。两千克朗的纸币上，也印着她的脸。",
+          "de": "Ihre Büste an der Front des Palais. Ihr Gesicht ist auch auf dem 2000-Kronen-Schein."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "The coffin was carried out of its Pantheon on 3 February 1930.",
+          "cz": "Z jeho Panteonu vynesli 3. února 1930 rakev.",
+          "zh": "1930年2月3日，灵柩就是从这里的先贤祠大厅抬出来的。",
+          "de": "Aus seinem Pantheon wurde am 3. Februar 1930 der Sarg getragen."
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "She is buried here, high above the river.",
+          "cz": "Tady je pohřbená, vysoko nad řekou.",
+          "zh": "她葬在这里，下面就是伏尔塔瓦河。",
+          "de": "Hier liegt sie begraben, hoch über dem Fluss."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Berlin, 1897: laughed at. New York, 1910: cheered, with Caruso. The Austrian border, 1916: the messages are said to have been under the cat. Prague, 3 February 1930: her hearse outside the National Theatre.",
+        "cz": "Berlín 1897: vysmátá. New York 1910: oslavovaná, vedle Carusa. Rakouská hranice 1916: zprávy byly prý pod kočkou. Praha, 3. února 1930: pohřební vůz před Národním divadlem.",
+        "zh": "1897年，柏林，被人嘲笑。1910年，纽约，和卡鲁索一起接受欢呼。1916年，奥地利边境，据说情报就藏在猫的垫子底下。1930年2月3日，布拉格，她的灵车停在国家剧院门前。",
+        "de": "Berlin 1897: ausgelacht. New York 1910: umjubelt, neben Caruso. Die österreichische Grenze 1916: Die Nachrichten lagen angeblich unter der Katze. Prag, 3. Februar 1930: ihr Leichenwagen vor dem Nationaltheater."
+      }
+    ],
+    "images": [
+      "/history/no-voice-at-all-1930.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Emmy_Destinn",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Emmy Destinn",
+          "description": {
+            "en": "The Diva and the Spy: the story of Emmy Destinn (Czech The History, YouTube)",
+            "cz": "Diva a špionka: příběh Emy Destinnové (Czech The History, YouTube, anglicky)",
+            "zh": "《女歌唱家与间谍》：埃米·德斯汀的故事（Czech The History，YouTube，英语）",
+            "de": "Die Diva und die Spionin: die Geschichte der Emmy Destinn (Czech The History, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=tvMSEgro6z8"
+        },
+        {
+          "label": "Tosca, 1914",
+          "description": {
+            "en": "Her voice: “Vissi d'arte” from Puccini's “Tosca”, recorded in 1914 (YouTube)",
+            "cz": "Její hlas: „Vissi d'arte“ z Pucciniho „Tosky“, nahrávka z roku 1914 (YouTube)",
+            "zh": "她的嗓子：普契尼《托斯卡》中的《为艺术，为爱情》，1914年录音（YouTube）",
+            "de": "Ihre Stimme: „Vissi d'arte“ aus Puccinis „Tosca“, Aufnahme von 1914 (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=mjr--ss57IQ"
+        },
+        {
+          "label": "Newsreel, 1930",
+          "description": {
+            "en": "Her funeral in a newsreel of February 1930 (National Film Archive)",
+            "cz": "Její pohřeb ve filmovém týdeníku z února 1930 (Národní filmový archiv)",
+            "zh": "1930年2月新闻片里她的葬礼（捷克国家电影档案馆）",
+            "de": "Ihr Begräbnis in einer Wochenschau vom Februar 1930 (Nationales Filmarchiv)"
+          },
+          "url": "https://lindat.mff.cuni.cz/repository/items/01e706ef-3825-4381-8265-7891e13fb23c"
+        }
+      ]
+    },
+    "artefacts": [
+      {
+        "src": "/history/no-voice-at-all-1930-banknote.webp",
+        "caption": {
+          "en": "Emmy Destinn on the 2000-koruna note, 2007",
+          "cz": "Ema Destinnová na dvoutisícikorunové bankovce, 2007",
+          "zh": "两千克朗纸币上的埃米·德斯汀，2007年版",
+          "de": "Emmy Destinn auf dem 2000-Kronen-Schein, 2007"
+        }
+      }
+    ]
   },
 ];
 

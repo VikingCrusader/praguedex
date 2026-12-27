@@ -49732,6 +49732,100 @@ Beneš wurde 1884 als Bauernsohn in Kožlany geboren und unterrichtete in Prag a
 🎁 Bonus: Bevor Beneš es mit den Großmächten aufnahm, nahm er es mit anderen Fußballmannschaften auf: Als Student spielte er für Slavia Prag. Einer seiner Mitspieler wurde später Militärarzt in der Grenzstadt Asch und zeigte ihm 1915 den Weg über die Grenze.`,
     },
   },
+  {
+    // Sources: drobnepamatky.cz 27865 and OSM (bust, 2001, inscription); horydoly.cz (vandals, 2018; bench);
+    // prazsky.denik.cz (bench, 2023); kudyznudy.cz, cs/en.wikipedia (life). quarter/district from ČÚZK RÚIAN.
+    name: 'Antonín Švehla Memorial',
+    slug: 'pamatnik-antonina-svehly',
+    localizedNames: { cz: 'Památník Antonína Švehly', zh: '安东宁·什韦赫拉纪念碑', de: 'Antonín-Švehla-Denkmal' },
+    labels: ['monument', 'sculpture', 'world-wars'],
+    district: 'Praha 15',
+    quarter: 'Hostivař',
+    coordinates: { lat: 50.05264909740912, lng: 14.523027364914034 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Anton%C3%ADn_%C5%A0vehla',
+    description: {
+      en: `Beside a busy junction in Hostivař, a farmer looks out from the top of a slender pillar. He was prime minister of Czechoslovakia three times, and he could have become president, but he said no. What he really liked to be called was a farmer from Hostivař, and here he is still at home.
+
+Antonín Švehla was born in this village in 1873, trained as a baker, and in 1900 took over the family farm. He never went to university, but nobody was better at getting quarrelling people to sit down at one table. In October 1918 he was one of the five men who proclaimed the independent state, and in the 1920s he led three governments. When the parties could not agree on anything, he is said to have announced: "We have agreed that we will agree." He died in 1933. He had refused a state funeral and was buried in the village cemetery, like any other farmer.
+
+The bust by the sculptors Jan Bartoš and Vít Zdrůbecký was unveiled in 2001. On the pillar are words attributed to Švehla: democracy is not only a right but also a duty, so choose carefully the leaders to whom you entrust your fate.
+
+🎁 Bonus: In 2018 the prime minister lost his head. Vandals had knocked it off, and it was found in a nearby stream. Five years later a few minutes' walk away he got a second memorial as well, a bench with his silhouette in sheet metal, bowler hat and all. The people of Hostivař went online and disagreed about it at length. The great maker of compromises was not there to help.`,
+
+      cz: `U rušné křižovatky v Hostivaři shlíží ze štíhlého pylonu sedlák. Třikrát byl předsedou československé vlády a mohl být i prezidentem, jenže odmítl. Nejraději se prý hlásil k tomu, že je sedlák z Hostivaře, a tady je pořád doma.
+
+Antonín Švehla se v téhle vsi narodil v roce 1873, vyučil se pekařem a v roce 1900 převzal rodinný statek. Na univerzitu nikdy nechodil, ale nikdo neuměl líp přivést rozhádané lidi k jednomu stolu. V říjnu 1918 byl jedním z pěti mužů, kteří vyhlásili samostatný stát, a ve dvacátých letech vedl tři vlády. Když se strany nemohly shodnout vůbec na ničem, prohlásil prý: „Dohodli jsme se, že se dohodneme.“ Zemřel v roce 1933. Státní pohřeb odmítl a pochovali ho na místním hřbitově jako každého jiného sedláka.
+
+Bustu od sochařů Jana Bartoše a Víta Zdrůbeckého odhalili v roce 2001. Na pylonu stojí slova připisovaná Švehlovi: demokracie není jen právo, ale také povinnost, a proto pečlivě volte vůdce, kterým svěřujete své osudy.
+
+🎁 Bonus: V roce 2018 přišel předseda vlády o hlavu. Urazili mu ji vandalové a našla se v nedalekém potoce. O pět let později dostal pár minut chůze odtud ještě druhý památník, lavičku se svou siluetou z plechu, i s buřinkou. Lidé se o ní na internetu dlouze přeli. Velký mistr kompromisu už jim pomoci nemohl.`,
+
+      zh: `霍斯蒂瓦日一个热闹的路口旁，细高的石柱顶上，有个农民在望着来往的车。他当过三任捷克斯洛伐克总理，本来还能当总统，他没答应。据说他最喜欢的头衔，是“霍斯蒂瓦日的农民”。站在这里，他还是在自己家门口。
+
+安东宁·什韦赫拉1873年就出生在这个村子，学过面包师的手艺，1900年接手了家里的农庄。他没上过大学，可是要让吵架的人坐到一张桌子前，谁也比不过他。1918年10月，他是宣布国家独立的五个人之一；20年代，他先后领导过三届政府。有一回，各党什么都谈不拢，据说他就宣布：“我们已经达成一致：我们会达成一致的。”1933年他去世了。他生前谢绝了国葬，像村里别的农民一样，葬在了本地的墓园。
+
+这座半身像出自雕塑家扬·巴尔托什和维特·兹德鲁贝茨基之手，2001年揭幕。石柱上刻着据说是他说过的话：民主不只是权利，也是义务，所以要仔细挑选领导人，因为你们把自己的命运交给了他们。
+
+🎁 彩蛋：2018年，总理掉了脑袋。有人把雕像的头敲了下来，后来在附近的小溪里找到了。五年以后，离这里走路几分钟的地方，他又有了第二座纪念物：一张长椅，配着他的铁皮剪影，连圆顶礼帽都没落下。居民们为这张长椅在网上吵了很久。最会劝架的那个人，这回帮不上忙了。`,
+
+      de: `An einer belebten Kreuzung in Hostivař blickt ein Bauer von einem schlanken Pfeiler herab. Er war dreimal Ministerpräsident der Tschechoslowakei und hätte auch Präsident werden können, aber er lehnte ab. Am liebsten soll er sich einen Bauern aus Hostivař genannt haben, und hier ist er noch immer zu Hause.
+
+Antonín Švehla wurde 1873 in diesem Dorf geboren, lernte Bäcker und übernahm 1900 den Hof der Familie. Eine Universität besuchte er nie, aber niemand konnte zerstrittene Leute besser an einen Tisch bringen. Im Oktober 1918 war er einer der fünf Männer, die den unabhängigen Staat ausriefen, und in den zwanziger Jahren führte er drei Regierungen. Als die Parteien sich über gar nichts einigen konnten, soll er verkündet haben: „Wir haben uns geeinigt, dass wir uns einigen werden.“ Er starb 1933. Ein Staatsbegräbnis hatte er abgelehnt, und so wurde er auf dem Dorffriedhof begraben wie jeder andere Bauer.
+
+Die Büste der Bildhauer Jan Bartoš und Vít Zdrůbecký wurde 2001 enthüllt. Auf dem Pfeiler stehen Worte, die Švehla zugeschrieben werden: Demokratie ist nicht nur ein Recht, sondern auch eine Pflicht, wählt also sorgfältig die Führer, denen ihr euer Schicksal anvertraut.
+
+🎁 Bonus: 2018 verlor der Ministerpräsident den Kopf. Vandalen hatten ihn abgeschlagen, gefunden wurde er in einem nahen Bach. Fünf Jahre später bekam er ein paar Gehminuten entfernt noch ein zweites Denkmal, eine Bank mit seiner Silhouette aus Blech, samt Melone. Im Internet wurde lange darüber gestritten. Der große Meister des Kompromisses konnte diesmal nicht helfen.`,
+    },
+  },
+  {
+    // Sources: Linhartová, Obchodní dům U Nováků v Praze, Staletá Praha 32/1, 2016 (building, mosaic, collapse of the
+    // corner house, sand, theatre); forbes.cz 2022 (shop, hall); cs.wikipedia Divadlo ABC. quarter/district: Nové Město, Praha 1.
+    name: 'U Nováků Palace',
+    slug: 'palac-u-novaku',
+    localizedNames: { cz: 'Palác U Nováků', zh: '诺瓦克宫', de: 'Palais U Nováků' },
+    labels: ['commercial', 'art-nouveau', 'theatre'],
+    district: 'Praha 1',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.08078335338622, lng: 14.424780809459161 },
+    rarity: 'superior',
+    xpReward: 30,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/D%C5%AFm_U_Nov%C3%A1k%C5%AF',
+    description: {
+      en: `Look up from the trams in Vodičkova Street: across the front of an old department store, young people are dancing in a meadow while Spring scatters flowers over them. Next to them stand a shepherd, a spinner, a weaver and a merchant. It is the prettiest advertisement for textiles in Prague, and it is made of thousands of little coloured stones.
+
+Josef Novák had begun here with a small shop selling thread and toys. Between 1901 and 1904 he had the architect Osvald Polívka build him the first department store in the Czech lands in the style of the great Paris houses, with a glass-roofed hall, a grand staircase, a fountain and an aquarium. The mosaic was designed by the painter Jan Preisler, who had to fit his spring around the windows and was reportedly not happy with the result. Novák enjoyed his palace for only two years. He died in 1906, but the house still bears his name. The staircase has gone, and today an arcade leads through the building to the neighbouring Lucerna Palace.
+
+From 1929 the basement belonged to the Liberated Theatre of Jiří Voskovec and Jan Werich, two clowns who made fun of everything, and in the 1930s of dictators above all. In 1938 the authorities took away their licence. Werich came back in 1955 as the director, and the theatre has long been called ABC.
+
+🎁 Bonus: The theatre owes its home to a disaster. On the morning of 25 March 1927 the house on the corner next door suddenly collapsed. The Nováks built an extension in its place, and the ground turned out to be sand. The builders dug it out and used it for the new building. That left a very large hole, and in the hole they put a theatre.`,
+
+      cz: `Zvedněte ve Vodičkově ulici oči od tramvají: na průčelí starého obchodního domu tančí na louce mladí lidé a Jaro na ně sype květy. Vedle nich stojí ovčák, přadlena, tkadlec a obchodník. Je to nejhezčí reklama na textil v Praze a je poskládaná z tisíců barevných kamínků.
+
+Josef Novák tu začínal v malém krámku s nitěmi a hračkami. V letech 1901 až 1904 si od architekta Osvalda Polívky nechal postavit první obchodní dům v českých zemích po vzoru velkých pařížských, s dvoranou pod skleněnou střechou, velkolepým schodištěm, fontánou a akváriem. Mozaiku navrhl malíř Jan Preisler. Musel svoje jaro vtěsnat mezi okna a s výsledkem prý spokojený nebyl. Novák si paláce užil jen dva roky. Zemřel v roce 1906, dům ale nese jeho jméno dodnes. Schodiště zmizelo a domem dnes vede pasáž do sousední Lucerny.
+
+Od roku 1929 patřil suterén Osvobozenému divadlu Jiřího Voskovce a Jana Wericha, dvou klaunů, kteří si dělali legraci ze všeho a ve třicátých letech hlavně z diktátorů. V roce 1938 jim úřady vzaly koncesi. Werich se sem v roce 1955 vrátil jako ředitel a divadlo se už dávno jmenuje ABC.
+
+🎁 Bonus: Za svůj domov vděčí divadlo katastrofě. Ráno 25. března 1927 se vedlejší nárožní dům náhle zřítil. Novákovi na jeho místě stavěli přístavbu a ukázalo se, že pod ní je písek. Stavitelé ho vytěžili a použili na novou budovu. Zbyla po něm pořádná díra a do té díry dali divadlo.`,
+
+      zh: `走在沃迪奇科瓦街上，别光顾着看电车，抬头看看：一座老百货公司的正面，一群年轻人在草地上跳舞，“春天”正往他们身上撒花。旁边站着牧羊人、纺纱女、织布工和商人。这大概是布拉格最美的纺织品广告，用成千上万块彩色小石子拼成。
+
+约瑟夫·诺瓦克起家时，在这里开的是一家卖针线和玩具的小铺子。1901到1904年，他请建筑师奥斯瓦尔德·波利夫卡，照着巴黎大商场的样子，盖起了捷克土地上第一座这样的百货公司：玻璃顶的大厅，气派的楼梯，还有喷泉和水族箱。马赛克由画家扬·普赖斯勒设计，他得把整个春天塞进窗户之间的空当里，据说对成品并不满意。诺瓦克只享用了这座宫殿两年，1906年就去世了，大楼却一直用着他的名字。当年的大楼梯已经拆掉，如今楼里有一条拱廊，一直通到隔壁的卢采尔纳宫。
+
+从1929年起，地下室归了伊日·沃斯科维茨和扬·韦里赫的解放剧院。这两个小丑什么都敢拿来开玩笑，到了30年代，挖苦得最多的是独裁者。1938年，当局吊销了他们的执照。1955年，韦里赫又回到这里当院长。剧院早已改名叫ABC。
+
+🎁 彩蛋：剧院能有这个家，多亏了一场事故。1927年3月25日早上，隔壁街角的房子突然塌了。诺瓦克家在原地扩建，发现地下全是沙子。施工队把沙子挖出来，直接拿去盖新楼。沙子用完，地下留了个大坑，他们就在坑里建了一座剧院。`,
+
+      de: `Heben Sie in der Vodičkova-Straße den Blick von den Straßenbahnen: An der Front eines alten Kaufhauses tanzen junge Leute auf einer Wiese, und der Frühling streut Blumen über sie. Daneben stehen ein Schäfer, eine Spinnerin, ein Weber und ein Kaufmann. Es ist die hübscheste Textilreklame von Prag, zusammengesetzt aus Tausenden bunter Steinchen.
+
+Josef Novák hatte hier mit einem kleinen Laden für Garn und Spielzeug angefangen. Zwischen 1901 und 1904 ließ er sich vom Architekten Osvald Polívka das erste Kaufhaus der böhmischen Länder nach dem Vorbild der großen Pariser Häuser bauen, mit einer Halle unter einem Glasdach, einer Prunktreppe, einem Springbrunnen und einem Aquarium. Das Mosaik entwarf der Maler Jan Preisler. Er musste seinen Frühling zwischen den Fenstern unterbringen und soll mit dem Ergebnis nicht zufrieden gewesen sein. Novák hatte nur zwei Jahre Freude an seinem Palast. Er starb 1906, doch das Haus trägt noch immer seinen Namen. Die Treppe ist verschwunden, und heute führt eine Passage durch das Gebäude zum benachbarten Lucerna-Palast.
+
+Ab 1929 gehörte der Keller dem Befreiten Theater von Jiří Voskovec und Jan Werich, zwei Clowns, die sich über alles lustig machten, in den dreißiger Jahren vor allem über Diktatoren. 1938 entzogen ihnen die Behörden die Konzession. Werich kehrte 1955 als Direktor zurück, und das Theater heißt schon lange ABC.
+
+🎁 Bonus: Sein Zuhause verdankt das Theater einem Unglück. Am Morgen des 25. März 1927 stürzte das Eckhaus nebenan plötzlich ein. Die Nováks bauten an seiner Stelle an, und es zeigte sich, dass der Boden aus Sand bestand. Die Bauleute gruben ihn aus und verwendeten ihn für den Neubau. Zurück blieb ein sehr großes Loch, und in das Loch setzten sie ein Theater.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

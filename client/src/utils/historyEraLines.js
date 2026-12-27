@@ -88,4 +88,5 @@ export const WRITTEN_ERAS = new Set([
   'voiceless-years', 'baroque-and-darkness', 'prague-under-siege', 'age-of-absolutism',
   'revival-industrialization',
   'chimneys-and-song',
+  'brief-independence',
 ]);

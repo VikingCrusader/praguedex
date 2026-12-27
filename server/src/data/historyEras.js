@@ -813,7 +813,7 @@ export const HISTORY_ERAS = [
     key: 'brief-independence',
     order: 19,
     themeClass: 'era-brief-independence',
-    hasContent: false,
+    hasContent: true,
     title: {
       en: 'The First Republic',
       cz: 'První republika',

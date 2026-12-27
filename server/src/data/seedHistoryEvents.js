@@ -58395,6 +58395,515 @@ export const historyEvents = [
       ]
     }
   },
+  // ===== brief-independence (1918-1938) =====
+  {
+    "slug": "the-professor-comes-home-1918",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "year": {
+      "en": "November – December 1918",
+      "cz": "listopad–prosinec 1918",
+      "zh": "1918年11月—12月",
+      "de": "November–Dezember 1918"
+    },
+    "startYear": 1918.97,
+    "title": {
+      "en": "The Professor Comes Home",
+      "cz": "Profesor se vrací",
+      "zh": "教授回来了",
+      "de": "Der Professor kommt nach Hause"
+    },
+    "hookLine": {
+      "en": "He had left as a professor for a few weeks. He came back four years later as a president.",
+      "cz": "Odjížděl jako profesor na pár týdnů. Vrátil se za čtyři roky jako prezident.",
+      "zh": "出门的时候，他是教授，只打算走几个星期。四年后回来，他成了总统。",
+      "de": "Er war als Professor für ein paar Wochen weggefahren. Vier Jahre später kam er als Präsident zurück."
+    },
+    "summary": {
+      "en": "On 14 November 1918 the parliament of the new state met for the first time, in the old Diet hall in the Lesser Town. [[link:closed-for-the-revolution-1918]]Little more than two weeks before, sacks of flour had been sitting in the deputies' seats.[[/link]] Kramář declared that the Habsburgs had lost every right to the Bohemian throne. Then he asked the house to elect Masaryk president. There was no other candidate and not even a vote. Everyone clapped, and that made it unanimous. [[b]]Only one man was missing: the one who had been elected.[[/b]]\n\n[[link:two-nations-one-state-1918]]Masaryk was still in America.[[/link]] Later he remembered it like this:\n\n[[quote:0]]\n\nOn 20 November he boarded a ship in New York with his daughter Olga. It was the birthday of his wife Charlotte. [[link:one-button-1915]]On the same day three years earlier their elder daughter Alice had sent her good wishes from prison.[[/link]] On board, Masaryk rested for the first time in four years. He played chess with Olga, walked the deck and worked out in his head how one puts a state together.\n\nOn 20 December the train crossed the border and stopped at Horní Dvořiště. It was the very station [[link:the-professor-is-not-coming-back-1915]]by which he had left four years before[[/link]]: a father and a daughter without much luggage. This time it was a special train of seventeen carriages, with a military band and a gun salute. It spent the night in České Budějovice, a town where many Germans lived. That morning the police had told the German shopkeepers to take down their German signs, and that they had better stay at home.\n\nThe next day was a Saturday, and in Prague it was snowing. Shortly after one o'clock all [[link:even-the-bells-1918]]the bells that had not been sent to the war[[/link]] began to ring, and the train pulled in. The station had been named after Emperor Franz Joseph. Now people called it Wilson Station.\n\nWoodrow Wilson was the President of the United States. In January 1918 all he had asked for the peoples of Austria-Hungary was autonomy; he had not said a word about independence. In September America recognised Masaryk's government. In October, when the Empire was losing the war and wanted to negotiate on the January terms, Wilson had an answer sent: too late, autonomy was no longer enough. What the Czechs and Slovaks wanted was for them to decide:\n\n[[quote:1]]\n\nNine days later the news reached Prague that Vienna had accepted, and that same day the Czechs declared their independence. [[b]]So the Emperor's name came down from the station, and Wilson's went up.[[/b]]\n\nAlice was waiting on the platform, so moved that her knees gave way, and the mayor offered her his arm. Kramář threw his arms round Masaryk. Two years before, this new prime minister had been waiting for the gallows. Masaryk had lectured for half his life, but now he said:\n\n[[quote:2]]\n\nIn front of the station stood a carriage and four, hung with garlands, the kind kept for emperors. Masaryk would not get in. He wanted a motor car, because a motor car was democratic. [[b]]So democracy drove off by car, and the carriage went to his son Jan and his daughter Olga.[[/b]]\n\nAll the trams had stopped. The streets were packed, and people were sitting in the branches of the trees in the park. The ladies had been asked in advance: throw flowers by all means, but please do not tie them with wire. On the ramp of the National Museum stood several thousand young people in folk costume. The snow came and went, and the car took two hours to get from the station to parliament. There the chairman asked whether he promised to care for the good of the republic and to keep its laws. He answered with one word: “Slibuji.” I promise.\n\nThen he went to the sanatorium in Veleslavín, where Charlotte lay ill. In those four years she had buried her elder son and waited for a daughter to come out of prison, and she had not seen her husband once. [[b]]All Prague had seen him before it was her turn.[[/b]]",
+      "cz": "14. listopadu 1918 se ve starém sněmovním sále na Malé Straně poprvé sešel parlament nového státu. [[link:closed-for-the-revolution-1918]]Ještě před dvěma týdny a něco seděly na poslaneckých místech pytle s moukou.[[/link]] Kramář prohlásil, že Habsburkové ztratili všechna práva na český trůn. Potom požádal, aby prezidentem zvolili Masaryka. Jiný kandidát nebyl a ani se nehlasovalo. Všichni zatleskali, a tím to bylo jednohlasné. [[b]]Chyběl jediný člověk: ten, koho zvolili.[[/b]]\n\n[[link:two-nations-one-state-1918]]Masaryk byl ještě v Americe.[[/link]] Později na to vzpomínal takhle:\n\n[[quote:0]]\n\n20. listopadu nastoupil v New Yorku s dcerou Olgou na loď. Jeho žena Charlotta měla ten den narozeniny. [[link:one-button-1915]]Přesně před třemi lety jí starší dcera Alice psala přání z vězení.[[/link]] Na lodi si Masaryk poprvé za čtyři roky odpočinul. Hrál s Olgou šachy, chodil po palubě a v hlavě si skládal, jak se vlastně staví stát.\n\n20. prosince přejel vlak hranici a zastavil v Horním Dvořišti. Právě tudy [[link:the-professor-is-not-coming-back-1915]]před čtyřmi lety odjížděl[[/link]]: otec s dcerou a skoro bez zavazadel. Teď to byl zvláštní vlak o sedmnácti vagonech, s vojenskou hudbou a dělovými salvami. Na noc zůstal v Českých Budějovicích, kde žilo hodně Němců. Dopoledne tam policie nařídila německým obchodníkům sundat německé nápisy a doporučila jim, aby raději zůstali doma.\n\nDruhý den byla sobota a v Praze sněžilo. Krátce po jedné se rozezněly všechny [[link:even-the-bells-1918]]zvony, které nemusely do války[[/link]], a vlak vjel do stanice. Nádraží se dřív jmenovalo po císaři Františku Josefovi. Teď se mu říkalo Wilsonovo.\n\nWoodrow Wilson byl prezident Spojených států. V lednu 1918 žádal pro národy Rakouska-Uherska jen autonomii, o samostatnosti neřekl ani slovo. V září Amerika uznala Masarykovu vládu. V říjnu, když říše prohrávala válku a chtěla jednat podle lednových podmínek, dal Wilson odpovědět: pozdě, autonomie už nestačí. O tom, co chtějí Češi a Slováci, ať rozhodnou oni sami:\n\n[[quote:1]]\n\nZa devět dní přišla do Prahy zpráva, že to Vídeň přijala, a Češi ještě téhož dne vyhlásili samostatnost. [[b]]A tak císařovo jméno z nádraží zmizelo a nahradilo ho Wilsonovo.[[/b]]\n\nNa nástupišti čekala Alice, tak dojatá, že se jí podlamovala kolena, a starosta jí nabídl rámě. Kramář Masaryka objal. Tenhle nový předseda vlády čekal ještě před dvěma lety na šibenici. Masaryk přednášel půl života, ale teď řekl:\n\n[[quote:2]]\n\nPřed nádražím stál ověnčený kočár se čtyřspřežím, takový, jaký se chystá pro císaře. Masaryk do něj odmítl nastoupit. Chtěl automobil, protože automobil je demokratický. [[b]]A tak demokracie odjela autem a kočár zbyl na syna Jana a dceru Olgu.[[/b]]\n\nTramvaje nejezdily. Ulice byly plné a v parku seděli lidé i na větvích stromů. Dámy byly předem požádány: květiny házet můžete, ale prosíme, nesvazujte je drátem. Na rampě Národního muzea stálo několik tisíc mladých lidí v krojích. Sníh padal a zase přestával a auto jelo z nádraží do sněmovny dvě hodiny. Tam se ho předseda zeptal, jestli slibuje, že bude dbát blaha republiky a šetřit jejích zákonů. Odpověděl jediným slovem: „Slibuji.“\n\nPotom odjel do sanatoria ve Veleslavíně, kde ležela nemocná Charlotta. Za ty čtyři roky pochovala staršího syna, dočkala se dcery z vězení a muže neviděla ani jednou. [[b]]Viděla ho už celá Praha, než přišla řada na ni.[[/b]]",
+      "zh": "1918年11月14日，新国家的国会第一次开会，地点是小城区那座旧议会大厅。[[link:closed-for-the-revolution-1918]]两个多星期以前，议员的座位上还坐着一袋袋面粉。[[/link]]克拉马日宣布，哈布斯堡家对捷克王位的一切权利，到此为止。然后，他请大家选马萨里克当总统。没有别的候选人，连票都没投，大家鼓了掌，就算全体一致。[[b]]只有一个人不在场：当选的那位。[[/b]]\n\n[[link:two-nations-one-state-1918]]马萨里克还在美国。[[/link]]后来，他这样回忆：\n\n[[quote:0]]\n\n11月20日，他带着女儿奥尔佳在纽约上了船。这天是他太太夏洛特的生日。[[link:one-button-1915]]三年前的同一天，大女儿爱丽丝是从牢里写信给她祝寿的。[[/link]]在船上，马萨里克四年来头一次歇了下来。他跟奥尔佳下棋，在甲板上散步，心里盘算着，一个国家该怎么搭起来。\n\n12月20日，火车越过边境，停在霍尔尼德沃日什捷。[[link:the-professor-is-not-coming-back-1915]]四年前他出国[[/link]]，走的就是这个车站：一对父女，没几件行李。这一次，是十七节车厢的专列，有军乐队，还有礼炮。当晚，专列停在捷克布杰约维采过夜。这座城里住着许多德意志人。那天上午，警察已经通知德意志店主：德语招牌摘下来，人最好待在家里。\n\n第二天是星期六，布拉格下着雪。下午一点刚过，[[link:even-the-bells-1918]]没被拉去打仗的钟[[/link]]全敲响了，专列开进了车站。这里原来叫弗朗茨·约瑟夫皇帝站，现在大家叫它威尔逊站。\n\n威尔逊是美国总统。1918年1月，他还只要求让奥匈帝国的各个民族自治，独立两个字一句没提。9月，美国承认了马萨里克的政府。到了10月，帝国快打输了，想照1月的条件讲和，威尔逊让人答复：晚了，光有自治已经不够了。捷克人和斯洛伐克人要什么，得由他们自己说：\n\n[[quote:1]]\n\n九天以后，维也纳接受答复的消息传到布拉格，捷克人当天就宣布了独立。[[b]]于是，车站上皇帝的名字摘了下来，换成了威尔逊。[[/b]]\n\n爱丽丝等在月台上，激动得腿都软了，市长伸出胳膊让她扶着。克拉马日上前抱住了马萨里克。这位新总理，两年前还在等着上绞架。马萨里克讲了大半辈子课，这时候却说：\n\n[[quote:2]]\n\n站前停着一辆扎满花环的四驾马车，是给皇帝预备的那种。马萨里克不肯上去。他要坐汽车，汽车才民主。[[b]]于是，民主坐着汽车走了，马车归了他的儿子扬和女儿奥尔佳。[[/b]]\n\n全城的电车都停了。街上挤满了人，公园的树枝上也坐满了人。女士们事先接到过请求：花可以扔，请别用铁丝扎。国家博物馆的坡道上，站着几千个穿民族服装的年轻人。雪下下停停，汽车走了两个小时，才从车站开到议会。在那里，主席问他，能不能保证为共和国谋福利，遵守它的法律。他只答了一个词：“保证。”\n\n然后，他去了韦莱斯拉温的疗养院。夏洛特病在那里。这四年，她送走了大儿子，等回了坐牢的女儿，丈夫一次也没见到。[[b]]整个布拉格都见过他了，才轮到她。[[/b]]",
+      "de": "Am 14. November 1918 trat das Parlament des neuen Staates zum ersten Mal zusammen, im alten Landtagssaal auf der Kleinseite. [[link:closed-for-the-revolution-1918]]Gut zwei Wochen zuvor hatten auf den Plätzen der Abgeordneten noch Mehlsäcke gesessen.[[/link]] Kramář erklärte, die Habsburger hätten alle Rechte auf den böhmischen Thron verloren. Dann bat er, Masaryk zum Präsidenten zu wählen. Einen anderen Kandidaten gab es nicht, nicht einmal eine Abstimmung. Alle klatschten, und damit war es einstimmig. [[b]]Nur einer fehlte: der Gewählte.[[/b]]\n\n[[link:two-nations-one-state-1918]]Masaryk war noch in Amerika.[[/link]] Später erinnerte er sich so:\n\n[[quote:0]]\n\nAm 20. November ging er in New York mit seiner Tochter Olga an Bord. Es war der Geburtstag seiner Frau Charlotte. [[link:one-button-1915]]Genau drei Jahre zuvor hatte ihr die ältere Tochter Alice aus dem Gefängnis gratuliert.[[/link]] Auf dem Schiff ruhte sich Masaryk zum ersten Mal seit vier Jahren aus. Er spielte mit Olga Schach, ging an Deck spazieren und überlegte, wie man eigentlich einen Staat zusammenbaut.\n\nAm 20. Dezember fuhr der Zug über die Grenze und hielt in Horní Dvořiště. Genau über diesen Bahnhof [[link:the-professor-is-not-coming-back-1915]]war er vier Jahre zuvor ausgereist[[/link]]: ein Vater mit seiner Tochter, fast ohne Gepäck. Diesmal war es ein Sonderzug mit siebzehn Wagen, mit Militärkapelle und Salutschüssen. Über Nacht blieb er in Budweis, wo viele Deutsche lebten. Am Vormittag hatte die Polizei dort die deutschen Ladenbesitzer angewiesen, ihre deutschen Schilder abzunehmen, und ihnen geraten, lieber zu Hause zu bleiben.\n\nDer nächste Tag war ein Samstag, und in Prag schneite es. Kurz nach eins läuteten alle [[link:even-the-bells-1918]]Glocken, die nicht in den Krieg gemusst hatten[[/link]], und der Zug fuhr ein. Der Bahnhof hatte nach Kaiser Franz Joseph geheißen. Jetzt nannte man ihn Wilson-Bahnhof.\n\nWoodrow Wilson war der Präsident der Vereinigten Staaten. Im Januar 1918 hatte er für die Völker Österreich-Ungarns nur Autonomie verlangt, von Unabhängigkeit kein Wort. Im September erkannte Amerika Masaryks Regierung an. Im Oktober, als das Reich den Krieg verlor und zu den Bedingungen vom Januar verhandeln wollte, ließ Wilson antworten: zu spät, Autonomie genüge nicht mehr. Was die Tschechen und Slowaken wollten, sollten sie selbst entscheiden:\n\n[[quote:1]]\n\nNeun Tage später erfuhr Prag, dass Wien das angenommen hatte, und noch am selben Tag erklärten die Tschechen ihre Unabhängigkeit. [[b]]So verschwand der Name des Kaisers vom Bahnhof, und Wilsons Name trat an seine Stelle.[[/b]]\n\nAuf dem Bahnsteig wartete Alice, so bewegt, dass ihr die Knie nachgaben, und der Bürgermeister bot ihr den Arm. Kramář umarmte Masaryk. Zwei Jahre zuvor hatte dieser neue Ministerpräsident noch auf den Galgen gewartet. Masaryk hatte sein halbes Leben lang Vorlesungen gehalten, doch nun sagte er:\n\n[[quote:2]]\n\nVor dem Bahnhof stand ein bekränzter Wagen mit vier Pferden, wie man ihn für Kaiser bereithält. Masaryk weigerte sich einzusteigen. Er wollte ein Automobil, denn ein Automobil war demokratisch. [[b]]So fuhr die Demokratie im Auto davon, und die Kutsche blieb für seinen Sohn Jan und seine Tochter Olga.[[/b]]\n\nDie Straßenbahnen standen still. Die Straßen waren voll, und im Park saßen die Leute sogar auf den Ästen der Bäume. Die Damen hatte man vorher gebeten: Blumen werfen gern, aber bitte nicht mit Draht binden. Auf der Rampe des Nationalmuseums standen mehrere Tausend junge Leute in Tracht. Der Schnee kam und ging, und das Auto brauchte vom Bahnhof bis zum Parlament zwei Stunden. Dort fragte ihn der Vorsitzende, ob er gelobe, für das Wohl der Republik zu sorgen und ihre Gesetze zu achten. Er antwortete mit einem einzigen Wort: „Slibuji.“ Ich gelobe es.\n\nDann fuhr er ins Sanatorium in Veleslavín, wo Charlotte krank lag. In diesen vier Jahren hatte sie den älteren Sohn begraben und auf die Tochter im Gefängnis gewartet, und ihren Mann hatte sie kein einziges Mal gesehen. [[b]]Ganz Prag hatte ihn schon gesehen, ehe sie an der Reihe war.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“When I got the telegram that they had elected me president at home – until then I had never thought of it. When I pictured what I would do after my return, I only thought I would be a journalist.”",
+          "cz": "„Když jsem dostal telegram, že mě doma zvolili za prezidenta – já na to do té doby nemyslil; když jsem si představoval, co budu dělat po svém návratu, myslel jsem jenom, že budu žurnalistou.“",
+          "zh": "“我接到电报，说家里选了我当总统。在那以前，我想都没想过这种事。我想象过回国以后做什么，只想到会当个记者。”",
+          "de": "„Als ich das Telegramm bekam, dass man mich daheim zum Präsidenten gewählt hatte – daran hatte ich bis dahin nicht gedacht. Wenn ich mir vorstellte, was ich nach meiner Rückkehr tun würde, dachte ich nur, dass ich Journalist sein würde.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“The President is … no longer at liberty to accept the mere ‘autonomy’ of these peoples as a basis of peace, but is obliged to insist that they, and not he, shall be the judges …”",
+          "cz": "„Prezident … již nemůže přijmout pouhou ‚autonomii‘ těchto národů za základ míru, nýbrž musí trvat na tom, aby soudci byly ony, a ne on …“",
+          "zh": "“总统……已经不能再把这些民族单单得到‘自治’当作和平的基础，而必须坚持：该由他们，而不是由他，来作判断……”",
+          "de": "„Der Präsident ist … nicht mehr in der Lage, die bloße ‚Autonomie‘ dieser Völker als Grundlage des Friedens anzunehmen, sondern muss darauf bestehen, dass sie und nicht er die Richter sein sollen …“"
+        },
+        "attribution": {
+          "en": "American reply to Austria-Hungary, 19 October 1918",
+          "cz": "Americká odpověď Rakousku-Uhersku, 19. října 1918",
+          "zh": "美国给奥匈帝国的答复，1918年10月19日",
+          "de": "Amerikanische Antwort an Österreich-Ungarn, 19. Oktober 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“Forgive me if I do not say much. I do not even know what I should say to you. It is the first time in four years that I have been so moved.”",
+          "cz": "„Odpusťte, když nebudu mnoho mluviti. Ani nevím, co bych vám řekl. Je to po čtyřech letech po prvé, že jsem tak dojat.“",
+          "zh": "“请原谅，我不会讲很多话。我都不知道该对你们说什么。四年来，我头一回这样激动。”",
+          "de": "„Verzeihen Sie, wenn ich nicht viel spreche. Ich weiß gar nicht, was ich Ihnen sagen soll. Es ist das erste Mal seit vier Jahren, dass ich so bewegt bin.“"
+        },
+        "attribution": {
+          "en": "Masaryk to Karel Kramář at the station, 21 December 1918",
+          "cz": "T. G. Masaryk Karlu Kramářovi na nádraží, 21. prosince 1918",
+          "zh": "马萨里克在车站对克拉马日说，1918年12月21日",
+          "de": "Masaryk zu Karel Kramář am Bahnhof, 21. Dezember 1918"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Here he stepped off the train on 21 December 1918, at what was now Wilson Station.",
+          "cz": "Tady 21. prosince 1918 vystoupil z vlaku, na nádraží, které už bylo Wilsonovo.",
+          "zh": "1918年12月21日，他在这里下了火车。当时，这里刚改名叫威尔逊站。",
+          "de": "Hier stieg er am 21. Dezember 1918 aus dem Zug, am nunmehrigen Wilson-Bahnhof."
+        }
+      },
+      {
+        "slug": "thun-palace-embassy-of-the-uk-1782426556930",
+        "relation": {
+          "en": "Here he was elected without being there, and here he gave his promise five weeks later.",
+          "cz": "Tady ho zvolili bez něj a tady o pět týdnů později složil slib.",
+          "zh": "他人不在，就在这里当选；五个星期后，他又在这里宣誓。",
+          "de": "Hier wurde er in Abwesenheit gewählt, und hier legte er fünf Wochen später das Gelöbnis ab."
+        }
+      },
+      {
+        "slug": "ceske-budejovice",
+        "relation": {
+          "en": "The special train spent the night here before the last leg to Prague.",
+          "cz": "Zvláštní vlak tu strávil noc před poslední cestou do Prahy.",
+          "zh": "专列在这里过了一夜，第二天才开往布拉格。",
+          "de": "Hier verbrachte der Sonderzug die Nacht vor der letzten Etappe nach Prag."
+        }
+      },
+      {
+        "slug": "wilsonova-socha-vrchlickeho-sady",
+        "relation": {
+          "en": "The American president after whom the station was named.",
+          "cz": "Americký prezident, po kterém nádraží dostalo jméno.",
+          "zh": "车站改用的，就是这位美国总统的名字。",
+          "de": "Der amerikanische Präsident, nach dem der Bahnhof benannt wurde."
+        }
+      },
+      {
+        "slug": "vrchlickeho-sady",
+        "relation": {
+          "en": "Those without a ticket for the station climbed the trees here.",
+          "cz": "Kdo neměl vstupenku na nádraží, vylezl tady na strom.",
+          "zh": "没拿到车站入场券的人，就爬上了这里的树。",
+          "de": "Wer keine Karte für den Bahnhof hatte, kletterte hier auf die Bäume."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "Several thousand young people in folk costume greeted him from its ramp.",
+          "cz": "Z jeho rampy ho zdravilo několik tisíc mladých lidí v krojích.",
+          "zh": "几千个穿民族服装的年轻人，在它的坡道上迎接他。",
+          "de": "Von seiner Rampe grüßten ihn mehrere Tausend junge Leute in Tracht."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "Here he told the city that he would live up at the Castle, but his heart would be down here.",
+          "cz": "Tady městu řekl, že bude bydlet nahoře, ale srdce bude mít dole.",
+          "zh": "他在这里对全城说：我住在上面的城堡，心在下面这里。",
+          "de": "Hier sagte er der Stadt, er werde oben wohnen, sein Herz aber werde hier unten sein."
+        }
+      },
+      {
+        "slug": "zamek-veleslavin",
+        "relation": {
+          "en": "The sanatorium where Charlotte was waiting.",
+          "cz": "Sanatorium, kde čekala Charlotta.",
+          "zh": "夏洛特就在这座疗养院里等他。",
+          "de": "Das Sanatorium, in dem Charlotte wartete."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "21 December 1918, outside Wilson Station. The imperial carriage is waiting, but Masaryk points at the motor car. Jan and Olga already have their eye on the carriage.",
+        "cz": "21. prosince 1918 před Wilsonovým nádražím. Císařský kočár čeká, ale Masaryk ukazuje na automobil. Jan s Olgou už si na kočár dělají zálusk.",
+        "zh": "1918年12月21日，威尔逊站门前。给皇帝预备的马车等着他，马萨里克却指了指汽车。扬和奥尔佳已经惦记上那辆马车了。",
+        "de": "21. Dezember 1918, vor dem Wilson-Bahnhof. Die kaiserliche Kutsche wartet, doch Masaryk zeigt auf das Automobil. Jan und Olga haben schon ein Auge auf die Kutsche geworfen."
+      }
+    ],
+    "images": [
+      "/history/the-professor-comes-home-1918.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tom%C3%A1%C5%A1_Garrigue_Masaryk",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "21. 12. 1918",
+          "description": {
+            "en": "Masaryk's train arrives at Wilson Station (CriticalPast, YouTube)",
+            "cz": "Masarykův vlak přijíždí na Wilsonovo nádraží (CriticalPast, YouTube, anglicky)",
+            "zh": "马萨里克的专列开进威尔逊站（CriticalPast，YouTube，英语）",
+            "de": "Masaryks Zug fährt in den Wilson-Bahnhof ein (CriticalPast, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=icUN0UmwTCo"
+        },
+        {
+          "label": "1918",
+          "description": {
+            "en": "T. G. Masaryk returns from exile, December 1918 (Keenen 1, YouTube)",
+            "cz": "T. G. Masaryk se vrací z exilu, prosinec 1918 (Keenen 1, YouTube)",
+            "zh": "马萨里克流亡归来，1918年12月（Keenen 1，YouTube）",
+            "de": "T. G. Masaryk kehrt aus dem Exil zurück, Dezember 1918 (Keenen 1, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=MZgf8l56tQg"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "learning-to-be-president-1918",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "year": {
+      "en": "December 1918",
+      "cz": "Prosinec 1918",
+      "zh": "1918年12月",
+      "de": "Dezember 1918"
+    },
+    "startYear": 1918.975,
+    "title": {
+      "en": "Learning to Be President",
+      "cz": "Prezidentem se člověk učí",
+      "zh": "学着当总统",
+      "de": "Präsident sein will gelernt sein"
+    },
+    "hookLine": {
+      "en": "On the day after the oath he forgot that he was president.",
+      "cz": "Den po slibu zapomněl, že je prezident.",
+      "zh": "宣誓第二天，他忘了自己是总统。",
+      "de": "Am Tag nach dem Gelöbnis vergaß er, dass er Präsident war."
+    },
+    "summary": {
+      "zh": "总统该怎么当，没有人教过[[link:the-professor-comes-home-1918]]这位刚回家的教授[[/link]]，这个国家也从来没有过总统。他跟老朋友约好了，宣誓的第二天，去从前谈政治的咖啡馆坐坐：\n\n[[quote:0]]\n\n新国家成立了，布拉格理所当然地成了它的首都。总统在哪里办公呢？几天以前，国会选定了布拉格城堡。几百年来，那是国王和皇帝的家。[[b]]现在搬进去的，是一个马车夫的儿子。[[/b]]\n\n维也纳的宫廷常年空着这座城堡，房子破旧了，很多地方成了仓库。总统先住进南翼的几间临时住处。不过，对整座城堡，他有自己的打算：\n\n[[quote:1]]\n\n这要花上许多年。眼下，他得先弄明白，总统到底该做些什么。\n\n国会没有等他。12月10日，一条新法律废除了贵族、勋章和头衔。一夜之间，伯爵没有了，公爵也没有了。只有靠读书得来的头衔保住了：博士还是博士，工程师还是工程师。\n\n要是有人还自称伯爵，怎么办？法律没有写。有的议员主张罚款，甚至坐牢。向国会介绍这条法律的是法学教授魏尔，他不同意：\n\n[[quote:2]]\n\n一年多以后，罚款还是加上了。[[b]]看来，伯爵还是挺让人肃然起敬的。[[/b]]\n\n12月19日，又来了一条新法律：每天工作不得超过八小时。工人们要求了几十年，马萨里克还在当教授的时候，也为这件事出过力。两天以后，他到了布拉格。\n\n现在轮到他自己学了。前面没有人可以照着学，他做的每一件事，都可能变成后来人的规矩：\n\n[[quote:3]]\n\n也有一些规矩，他自己并不喜欢，只好忍着：\n\n[[quote:4]]\n\n星期天晚上七点，他带着女儿爱丽丝和儿子扬，坐汽车来到国家剧院。人群高喊“光荣！”剧院总监致辞欢迎，讲了剧院的使命。马萨里克回答说，在这里，每天可以对三千个人说话，希望剧院好好担起教育大家的责任。[[b]]他当了总统，可还是个教授。[[/b]]\n\n那晚演的是斯美塔那的《莉布谢》，讲的是[[link:libuse-prophecy]]预言了布拉格的那位女大公[[/link]]。唱女大公的是埃米·德斯汀，她在纽约大都会歌剧院当过多年的明星。\n\n[[link:one-fire-two-openings-1881]]1881年，这座剧院开幕，演的也是《莉布谢》。[[/link]]那天晚上，台下坐满了贵族和将军，攒钱盖剧院的人却没有座位。[[b]]三十七年后，包厢里坐着马车夫的儿子，台下一个贵族也没有了。至少，法律上没有了。[[/b]]",
+      "en": "Nobody had taught [[link:the-professor-comes-home-1918]]the professor who had just come home[[/link]] how to be a president, and the country had never had one. He had arranged with old friends that on the day after the oath he would drop in at the café where they used to talk politics:\n\n[[quote:0]]\n\nThe new state had been founded, and Prague became its capital as a matter of course. And where was the president to work? A few days earlier parliament had chosen Prague Castle. For centuries it had been the home of kings and emperors. [[b]]Now a coachman's son was moving in.[[/b]]\n\nThe court in Vienna had left the Castle empty for years. It was run-down, and much of it served as a storehouse. The president moved into temporary rooms in the south wing. But he already had plans for the whole place:\n\n[[quote:1]]\n\nThat would take years. First he had to find out what a president actually does.\n\nParliament had not waited for him. On 10 December a new law abolished the nobility, orders and titles. From one day to the next there were no more counts and no more princes. Only titles that people had studied for were safe: a doctor was still a doctor, an engineer still an engineer.\n\nAnd what if somebody went on calling himself a count? The law did not say. Some deputies wanted fines or prison. František Weyr, a professor of law who presented the bill, was against it:\n\n[[quote:2]]\n\nLittle more than a year later the fines were added after all. [[b]]Apparently a count was still impressive.[[/b]]\n\nOn 19 December came another law: nobody was to work more than eight hours a day. Workers had been demanding it for decades, and Masaryk had campaigned for it too when he was still a professor. Two days later he was in Prague.\n\nNow it was his turn to learn. There was nobody before him whom he could copy, and anything he did could become the rule for those who came after:\n\n[[quote:3]]\n\nThere were rules he did not care for himself, and he put up with them:\n\n[[quote:4]]\n\nAt seven on Sunday evening he drove up to the National Theatre with his daughter Alice and his son Jan. The crowd shouted “Sláva!” The director welcomed him with a speech on the theatre's mission. Masaryk replied that from here one could speak to three thousand people every day, and that he hoped the theatre would do its part in educating them. [[b]]He was president now, but still a professor.[[/b]]\n\nThey played Smetana's Libuše, about [[link:libuse-prophecy]]the princess who foretold Prague[[/link]]. She was sung by Emmy Destinn, who had been a star at the Metropolitan Opera in New York for years.\n\n[[link:one-fire-two-openings-1881]]Libuše had also opened this theatre in 1881.[[/link]] On that evening the seats were full of nobles and generals, and there was no room for the people who had saved up to build it. [[b]]Thirty-seven years later a coachman's son sat in the box, and there were no nobles left in the house. At least not by law.[[/b]]",
+      "cz": "Jak se dělá prezident, [[link:the-professor-comes-home-1918]]profesora, který se právě vrátil[[/link]], nikdo neučil a tahle země ještě žádného neměla. Se starými přáteli se domluvil, že den po slibu zajde do kavárny, kde kdysi probírali politiku:\n\n[[quote:0]]\n\nNový stát vznikl a Praha se samozřejmě stala jeho hlavním městem. A kde bude úřadovat prezident? Před pár dny vybral parlament Pražský hrad. Po staletí to byl domov králů a císařů. [[b]]Teď se tam stěhoval syn kočího.[[/b]]\n\nVídeňský dvůr nechával Hrad celá léta prázdný. Byl zchátralý a z velké části sloužil jako skladiště. Prezident se nastěhoval do provizorního bytu v jižním křídle. S celým Hradem měl ale své plány:\n\n[[quote:1]]\n\nTo mělo trvat roky. Nejdřív musel zjistit, co vlastně prezident dělá.\n\nParlament na něj nečekal. 10. prosince zrušil nový zákon šlechtictví, řády a tituly. Ze dne na den nebyla žádná hrabata a žádná knížata. Zůstaly jen tituly, které si člověk vystudoval: doktor byl dál doktor a inženýr inženýr.\n\nA co když si někdo bude dál říkat hrabě? To v zákoně nestálo. Někteří poslanci chtěli pokuty nebo vězení. Profesor práv František Weyr, který návrh předkládal, byl proti:\n\n[[quote:2]]\n\nZa něco víc než rok se pokuty do zákona přece jen dostaly. [[b]]Hrabě zřejmě imponoval dál.[[/b]]\n\n19. prosince přišel další zákon: nikdo nemá pracovat víc než osm hodin denně. Dělníci to žádali desítky let a Masaryk se za to bral také, ještě jako profesor. O dva dny později byl v Praze.\n\nTeď se musel učit on. Neměl před sebou nikoho, od koho by to okoukal, a cokoli udělal, mohlo se stát pravidlem pro ty po něm:\n\n[[quote:3]]\n\nNěkterá pravidla mu samotnému po chuti nebyla, a tak se s nimi smířil:\n\n[[quote:4]]\n\nV neděli v sedm večer přijel autem k Národnímu divadlu s dcerou Alicí a synem Janem. Lidé volali „Sláva!“. Intendant ho přivítal řečí o poslání divadla. Masaryk odpověděl, že se tu dá denně mluvit ke třem tisícům lidí a že doufá, že divadlo splní svůj úkol při jejich výchově. [[b]]Byl prezident, ale pořád také profesor.[[/b]]\n\nHrála se Smetanova Libuše, opera o [[link:libuse-prophecy]]kněžně, která předpověděla Prahu[[/link]]. Zpívala ji Ema Destinnová, po léta hvězda Metropolitní opery v New Yorku.\n\n[[link:one-fire-two-openings-1881]]Libuší se tohle divadlo v roce 1881 také otevíralo.[[/link]] Tenkrát seděli v hledišti šlechtici a generálové a na ty, kdo si na divadlo našetřili, místo nezbylo. [[b]]Po sedmatřiceti letech seděl v lóži syn kočího a v hledišti nebyl jediný šlechtic. Aspoň podle zákona.[[/b]]",
+      "de": "Wie man Präsident ist, hatte [[link:the-professor-comes-home-1918]]dem eben heimgekehrten Professor[[/link]] niemand beigebracht, und das Land hatte noch nie einen gehabt. Mit alten Freunden hatte er ausgemacht, am Tag nach dem Gelöbnis in das Café zu kommen, in dem sie früher über Politik geredet hatten:\n\n[[quote:0]]\n\nDer neue Staat war gegründet, und Prag wurde ganz selbstverständlich seine Hauptstadt. Und wo sollte der Präsident arbeiten? Ein paar Tage zuvor hatte das Parlament die Prager Burg ausgewählt. Jahrhundertelang war sie das Zuhause von Königen und Kaisern gewesen. [[b]]Nun zog der Sohn eines Kutschers ein.[[/b]]\n\nDer Wiener Hof hatte die Burg jahrelang leer stehen lassen. Sie war heruntergekommen und diente zu einem großen Teil als Lager. Der Präsident zog in eine provisorische Wohnung im Südflügel. Mit der ganzen Burg hatte er aber seine Pläne:\n\n[[quote:1]]\n\nDas sollte Jahre dauern. Erst einmal musste er herausfinden, was ein Präsident eigentlich tut.\n\nDas Parlament hatte nicht auf ihn gewartet. Am 10. Dezember schaffte ein neues Gesetz Adel, Orden und Titel ab. Von einem Tag auf den anderen gab es keine Grafen und keine Fürsten mehr. Nur Titel, für die man studiert hatte, blieben: Ein Doktor war weiter ein Doktor, ein Ingenieur ein Ingenieur.\n\nUnd wenn sich jemand weiter Graf nannte? Davon stand im Gesetz nichts. Einige Abgeordnete wollten Geldstrafen oder Gefängnis. Der Rechtsprofessor František Weyr, der den Entwurf vorstellte, war dagegen:\n\n[[quote:2]]\n\nGut ein Jahr später kamen die Geldstrafen doch noch ins Gesetz. [[b]]Offenbar machte ein Graf noch immer Eindruck.[[/b]]\n\nAm 19. Dezember folgte das nächste Gesetz: Niemand sollte mehr als acht Stunden am Tag arbeiten. Die Arbeiter hatten es seit Jahrzehnten gefordert, und auch Masaryk hatte sich dafür eingesetzt, noch als Professor. Zwei Tage später war er in Prag.\n\nNun musste er selbst lernen. Vor ihm gab es niemanden, dem er etwas hätte abschauen können, und alles, was er tat, konnte zur Regel für seine Nachfolger werden:\n\n[[quote:3]]\n\nManche Regeln mochte er selbst nicht, und er fand sich mit ihnen ab:\n\n[[quote:4]]\n\nAm Sonntagabend um sieben fuhr er mit seiner Tochter Alice und seinem Sohn Jan im Auto beim Nationaltheater vor. Die Menge rief „Sláva!“. Der Intendant begrüßte ihn mit einer Rede über die Aufgabe des Theaters. Masaryk antwortete, hier könne man jeden Tag zu dreitausend Menschen sprechen, und er hoffe, das Theater werde seinen Teil zu ihrer Bildung beitragen. [[b]]Er war Präsident, aber immer noch Professor.[[/b]]\n\nGespielt wurde Smetanas Libuše, die Oper über [[link:libuse-prophecy]]die Fürstin, die Prag vorhersagte[[/link]]. Es sang Emmy Destinn, jahrelang ein Star der Metropolitan Opera in New York.\n\n[[link:one-fire-two-openings-1881]]Mit Libuše war dieses Theater 1881 auch eröffnet worden.[[/link]] Damals saßen im Saal Adlige und Generäle, und für die Leute, die das Geld zusammengespart hatten, war kein Platz. [[b]]Siebenunddreißig Jahre später saß der Sohn eines Kutschers in der Loge, und im Saal gab es keinen einzigen Adligen mehr. Jedenfalls nicht nach dem Gesetz.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“I forgot about being president and promised my friends that the day after the oath I would come to the café … I walk from the Castle into town – a crowd gathers. That is how I learned to be president.”",
+          "cz": "„Zapomněl jsem na prezidentství a slíbil kamarádům, že den po přísaze přijdu do kavárny … Jdu z Hradu do města – sběh lidu. Tak jsem se učil být prezidentem.“",
+          "zh": "“我忘了自己是总统，答应了朋友们，宣誓第二天去咖啡馆……我从城堡往城里走，人群就围了上来。我就是这样学着当总统的。”",
+          "de": "„Ich vergaß, dass ich Präsident war, und versprach meinen Freunden, am Tag nach dem Eid ins Café zu kommen … Ich gehe von der Burg in die Stadt – ein Menschenauflauf. So habe ich gelernt, Präsident zu sein.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“Another chapter of my politics is the Castle, that is, its rebuilding: to make it a monument to our history, an image of our old and new state, a symbol not only of the past but of the future too. In concrete terms: to change a monarchical castle into a democratic castle.”",
+          "cz": "„Jiná kapitola mé politiky, to je Hrad, totiž jeho úprava; udělat z něho památník naší historie, obraz našeho staronového státu, symbol nejen minulosti, ale i budoucnosti. In concreto: hrad monarchický pozměnit na hrad demokratický.“",
+          "zh": "“我的政治里还有另一章，那就是城堡，也就是对它的改造：把它变成我们历史的纪念碑，我们这个又老又新的国家的写照，不只象征过去，也象征未来。具体说来：把一座君主的城堡，改成一座民主的城堡。”",
+          "de": "„Ein anderes Kapitel meiner Politik ist die Burg, das heißt ihre Umgestaltung: aus ihr ein Denkmal unserer Geschichte zu machen, ein Bild unseres altneuen Staates, ein Symbol nicht nur der Vergangenheit, sondern auch der Zukunft. In concreto: die monarchische Burg in eine demokratische Burg zu verwandeln.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“As long as the title of count or prince impresses these people more than an ordinary citizen does, gentlemen, not even a penalty will help us.”",
+          "cz": "„Pokud tomuto obyvatelstvu bude … titul hraběcí nebo knížecí atd. imponovati více než obyčejný občan, potud, pánové, ani trestní sankce nám nepomůže.“",
+          "zh": "“先生们，只要伯爵、公爵的头衔还比一个普通公民更让老百姓肃然起敬，那就连刑罚也帮不了我们。”",
+          "de": "„Solange dieser Bevölkerung der Titel eines Grafen oder Fürsten mehr imponiert als ein gewöhnlicher Bürger, meine Herren, so lange hilft uns auch keine Strafe.“"
+        },
+        "attribution": {
+          "en": "František Weyr in the National Assembly, 3 December 1918",
+          "cz": "František Weyr v Národním shromáždění, 3. prosince 1918",
+          "zh": "弗兰季谢克·魏尔在国会，1918年12月3日",
+          "de": "František Weyr in der Nationalversammlung, 3. Dezember 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“In everything I did, I had to consider what precedent or custom it was creating; and these were often hard nuts to crack. A tradition had to be made on purpose.”",
+          "cz": "„Ve všem, co jsem konal, jsem musel uvažovat, jaké se tím utváří praeiudicium nebo zvyk; a byly to často oříšky tvrdé. Musela se vědomě tvořit tradice.“",
+          "zh": "“我做每一件事，都得想一想，这会造成什么先例，什么习惯。这些常常是难啃的硬骨头。传统，得有意识地去创造。”",
+          "de": "„Bei allem, was ich tat, musste ich überlegen, welcher Präzedenzfall oder Brauch dadurch entsteht; und das waren oft harte Nüsse. Eine Tradition musste bewusst geschaffen werden.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      },
+      {
+        "text": {
+          "en": "“… I had to make my peace with those guards downstairs, with parades, receptions and all that show; what can you do, I sometimes say, it goes with the business.”",
+          "cz": "„… jsem se musel smířit s těmi strážemi dole, s parádami, recepcemi a se vší tou reprezentací; co dělat, říkám někdy, to patří ke kšeftu.“",
+          "zh": "“……我只好认了：楼下的卫兵，检阅，招待会，还有所有那些排场。有什么办法呢，我有时候说，干这一行就得这样。”",
+          "de": "„… ich musste mich abfinden mit den Wachen unten, mit Paraden, Empfängen und der ganzen Repräsentation; was soll man machen, sage ich manchmal, das gehört zum Geschäft.“"
+        },
+        "attribution": {
+          "en": "Masaryk, in Karel Čapek, Talks with T. G. Masaryk",
+          "cz": "T. G. Masaryk, in Karel Čapek, Hovory s T. G. Masarykem",
+          "zh": "马萨里克口述，卡雷尔·恰佩克《与马萨里克的谈话》",
+          "de": "Masaryk, in Karel Čapek, Gespräche mit T. G. Masaryk"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "The home of kings and emperors, and from December 1918 the president's.",
+          "cz": "Domov králů a císařů a od prosince 1918 i prezidenta.",
+          "zh": "从前是国王和皇帝的家，1918年12月起，成了总统府。",
+          "de": "Das Zuhause von Königen und Kaisern und seit Dezember 1918 des Präsidenten."
+        }
+      },
+      {
+        "slug": "new-royal-palace",
+        "relation": {
+          "en": "Masaryk's first rooms at the Castle were in its south wing.",
+          "cz": "V jižním křídle měl Masaryk svůj první byt na Hradě.",
+          "zh": "马萨里克在城堡里的第一处住所，就在它的南翼。",
+          "de": "Im Südflügel lag Masaryks erste Wohnung auf der Burg."
+        }
+      },
+      {
+        "slug": "pamatnik-tg-masaryka",
+        "relation": {
+          "en": "The first president stands in front of the Castle, where he went to work.",
+          "cz": "První prezident stojí před Hradem, kam chodil do práce.",
+          "zh": "第一任总统的雕像站在城堡门前，他就在里面上班。",
+          "de": "Der erste Präsident steht vor der Burg, wo er arbeitete."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "On 22 December 1918 it played Smetana's Libuše for the new president.",
+          "cz": "22. prosince 1918 tu novému prezidentovi zahráli Smetanovu Libuši.",
+          "zh": "1918年12月22日，这里为新总统演了斯美塔那的《莉布谢》。",
+          "de": "Am 22. Dezember 1918 spielte man hier für den neuen Präsidenten Smetanas Libuše."
+        }
+      },
+      {
+        "slug": "pametni-deska-emy-destinnove",
+        "relation": {
+          "en": "A bust of the singer who was Libuše that evening.",
+          "cz": "Busta zpěvačky, která byla toho večera Libuší.",
+          "zh": "那天晚上唱莉布谢的，就是这位歌唱家。",
+          "de": "Eine Büste der Sängerin, die an diesem Abend Libuše war."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Sunday, 22 December 1918. The new president is only walking down from the Castle to have coffee with his old friends, and half the city comes along. The waiter in the doorway is counting his chairs.",
+        "cz": "Neděle 22. prosince 1918. Nový prezident jde z Hradu jen na kávu se starými přáteli a půl města jde s ním. Číšník ve dveřích přepočítává židle.",
+        "zh": "1918年12月22日，星期天。新总统从城堡走下来，只想跟老朋友喝杯咖啡，身后却跟来了半座城的人。门口的侍者正在心里数椅子够不够。",
+        "de": "Sonntag, der 22. Dezember 1918. Der neue Präsident geht nur von der Burg hinunter, um mit alten Freunden Kaffee zu trinken, und die halbe Stadt kommt mit. Der Kellner in der Tür zählt im Kopf die Stühle."
+      }
+    ],
+    "images": [
+      "/history/learning-to-be-president-1918.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Libu%C5%A1e_(opera)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Emmy Destinn",
+          "description": {
+            "en": "Emmy Destinn herself sings Libuše's prophecy, an old recording (AchillesValda, YouTube)",
+            "cz": "Libušino proroctví zpívá sama Ema Destinnová, stará nahrávka (AchillesValda, YouTube)",
+            "zh": "埃米·德斯汀本人演唱莉布谢的预言，老录音（AchillesValda，YouTube）",
+            "de": "Emmy Destinn selbst singt Libušes Prophezeiung, eine alte Aufnahme (AchillesValda, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=LVkmHj_Qf1A"
+        },
+        {
+          "label": "Libuše",
+          "description": {
+            "en": "The overture to Libuše, Vienna Philharmonic, 1987 (Wahnfried, YouTube)",
+            "cz": "Předehra k Libuši, Vídeňští filharmonikové, 1987 (Wahnfried, YouTube)",
+            "zh": "《莉布谢》序曲，维也纳爱乐乐团，1987年（Wahnfried，YouTube）",
+            "de": "Die Ouvertüre zu Libuše, Wiener Philharmoniker, 1987 (Wahnfried, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=RKHYzSnhoP4"
+        },
+        {
+          "label": "3. 12. 1918",
+          "description": {
+            "en": "The debate on abolishing the nobility, word for word (Czech parliament, in Czech)",
+            "cz": "Rozprava o zrušení šlechtictví slovo od slova (Poslanecká sněmovna)",
+            "zh": "废除贵族那天的国会辩论记录（捷克众议院，捷克语）",
+            "de": "Die Debatte über die Abschaffung des Adels im Wortlaut (tschechisches Parlament, tschechisch)"
+          },
+          "url": "https://www.psp.cz/eknih/1918ns/ps/stenprot/007schuz/s007002.htm"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "colonists-put-on-a-play-1918",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "year": {
+      "en": "22–23 December 1918",
+      "cz": "22.–23. prosince 1918",
+      "zh": "1918年12月22日—23日",
+      "de": "22.–23. Dezember 1918"
+    },
+    "startYear": 1918.977,
+    "title": {
+      "en": "The “Colonists” Put On a Play",
+      "cz": "„Kolonisté“ hrají divadlo",
+      "zh": "“殖民者”演了出戏",
+      "de": "Die „Kolonisten“ geben ein Stück"
+    },
+    "hookLine": {
+      "en": "The first act was over, and nobody clapped.",
+      "cz": "První dějství skončilo a nikdo netleskal.",
+      "zh": "第一幕演完了，没有一个人鼓掌。",
+      "de": "Der erste Akt war zu Ende, und niemand klatschte."
+    },
+    "summary": {
+      "zh": "12月22日，星期天，[[link:learning-to-be-president-1918]]刚搬进布拉格城堡的总统[[/link]]第一次对议员们讲话。他问：我们是活在童话里吗？\n\n可是，新国家里还有三百多万德意志人，对他们来说，这不是童话。两个月前，他们还属于帝国里说话最响的民族，现在一下子成了少数。新议会里，没有一个他们的代表。\n\n有些人干脆不认这个新国家。10月29日，布拉格庆祝独立的第二天，北方的德意志政治家在利贝雷茨成立了自己的政府，宣布那一带属于奥地利。12月16日，捷克斯洛伐克军队开进利贝雷茨，没有遇到抵抗，那个政府逃去了维也纳。[[b]]五天以后，马萨里克到了布拉格。[[/b]]\n\n布拉格的德意志人住在捷克人中间，没有边境可划。他们的大报《布拉格日报》在星期天写道：这是捷克人的胜利，我们是输家，也不知道等着我们的是什么。不过它也说，相信这位教授讲公道，不会让德意志人变成二等公民。\n\n马萨里克在城堡里也讲到了他们。他答应给他们平等的权利，土地却一寸也不让。接着，他说了这么一句：\n\n[[quote:0]]\n\n他说的“当初”，是大约七百年前。[[link:stone-prague-1230]]请他们来的，正是波希米亚的国王。[[/link]]那天的演说很长，他还说，希望尽快跟德意志人谈拢。[[b]]可是很多德意志人记住的，只有“殖民者”这个词。[[/b]]\n\n又过了一天，他去了新德意志剧院，就是今天的国家歌剧院。前一天晚上，国家剧院为他演了斯美塔那的《莉布谢》，今晚轮到德意志人。剧院坐得满满的，观众热烈鼓掌。他用德语致辞，保证德意志人会得到完全的平等，还说，他希望今天晚上\n\n[[quote:1]]\n\n那晚演的是贝多芬的《费德里奥》：一个女人扮成男人，混进监狱，救出了被政敌关押的丈夫。据说第一幕落下，全场没有一个人鼓掌。马萨里克愣了一下，才明白过来：照老规矩，得等皇帝先拍手。\n\n他拍了手，掌声立刻响成一片。[[b]]皇帝没有了，可是大家还在等包厢里的那个人。[[/b]]",
+      "en": "On Sunday 22 December [[link:learning-to-be-president-1918]]the president who had just moved into Prague Castle[[/link]] spoke to the deputies for the first time. Are we living in a fairy tale? he asked.\n\nBut there were also more than three million Germans in the new state, and to them it was no fairy tale. Two months earlier they had belonged to the nation with the loudest voice in the Empire. Now, all at once, they were a minority. In the new parliament they did not have a single deputy.\n\nSome of them simply refused to recognise the new state. On 29 October, the day after Prague celebrated independence, German politicians in the north set up a government of their own in Liberec and declared that the region belonged to Austria. On 16 December Czechoslovak troops marched into Liberec. They met no resistance, and the government fled to Vienna. [[b]]Five days later Masaryk arrived in Prague.[[/b]]\n\nThe Germans of Prague lived among the Czechs and had no border to draw. That Sunday their great newspaper, the Prager Tagblatt, wrote that this was a victory for the Czechs, that the Germans were the losers and did not know what awaited them. But it also said that it trusted the professor's sense of justice: he would not let them become second-class citizens.\n\nAt the Castle Masaryk spoke about them too. He promised them equal rights, but not an inch of land. Then came this sentence:\n\n[[quote:0]]\n\n“Originally” was about seven hundred years ago. [[link:stone-prague-1230]]It was the kings of Bohemia who had invited them.[[/link]] The speech was a long one, and he also said that he hoped to come to an understanding with the Germans soon. [[b]]But the word many Germans remembered was “colonists”.[[/b]]\n\nA day later he went to the New German Theatre, today's State Opera. The evening before, the National Theatre had played Smetana's Libuše for him, and now it was the Germans' turn. The house was full, and the audience gave him a warm ovation. He spoke in German, promised the Germans full equality, and said he hoped that this evening would be\n\n[[quote:1]]\n\nThe opera was Beethoven's Fidelio, in which a woman dressed as a man gets into a prison and saves her husband, locked up by a political enemy. It is said that when the first act ended, nobody clapped. Masaryk was puzzled for a moment, and then he understood: by the old custom, they were waiting for the Emperor to clap first.\n\nHe clapped, and the applause broke out at once. [[b]]The Emperor was gone, but everyone was still waiting for the man in the box.[[/b]]",
+      "cz": "V neděli 22. prosince promluvil [[link:learning-to-be-president-1918]]prezident, který se právě nastěhoval na Pražský hrad[[/link]], poprvé k poslancům. Žijeme v pohádce? ptal se.\n\nV novém státě ale žily také více než tři miliony Němců a pro ně to pohádka nebyla. Ještě před dvěma měsíci patřili k národu, který měl v říši nejhlasitější slovo. Teď byli najednou menšina. V novém parlamentu neměli ani jednoho poslance.\n\nNěkteří nový stát prostě neuznali. 29. října, den poté, co Praha slavila samostatnost, si němečtí politici na severu ustavili v Liberci vlastní vládu a prohlásili, že tamní kraj patří k Rakousku. 16. prosince vpochodovalo do Liberce československé vojsko. Na odpor nenarazilo a vláda uprchla do Vídně. [[b]]O pět dní později přijel Masaryk do Prahy.[[/b]]\n\nPražští Němci žili mezi Čechy a žádnou hranici si vytyčit nemohli. Jejich velký list Prager Tagblatt v neděli napsal, že je to vítězství Čechů, že Němci jsou ti poražení a nevědí, co je čeká. Napsal ale také, že věří v profesorův smysl pro spravedlnost: občany druhého řádu z nich udělat nenechá.\n\nMasaryk o nich na Hradě mluvil také. Slíbil jim rovná práva, ale z území ani píď. A pak přišla tahle věta:\n\n[[quote:0]]\n\nTo „původně“ bylo asi před sedmi sty lety. [[link:stone-prague-1230]]Pozvali je sami čeští králové.[[/link]] Projev byl dlouhý a Masaryk v něm také řekl, že by se s Němci rád co nejdřív dohodl. [[b]]Mnozí Němci si ale zapamatovali jen to slovo „kolonisté“.[[/b]]\n\nO den později přišel do Nového německého divadla, dnešní Státní opery. Večer předtím mu Národní divadlo zahrálo Smetanovu Libuši, teď byli na řadě Němci. Bylo plno a publikum mu bouřlivě tleskalo. Promluvil německy, slíbil Němcům plnou rovnoprávnost a řekl, že by si přál, aby tento večer byl\n\n[[quote:1]]\n\nHrál se Beethovenův Fidelio: žena se v mužském převleku dostane do vězení a zachrání manžela, kterého tam zavřel politický nepřítel. Po prvním dějství prý nikdo netleskal. Masaryk se na chvíli zarazil a pak pochopil: podle starého zvyku se čekalo, až začne tleskat císař.\n\nZatleskal a sál se hned přidal. [[b]]Císař byl pryč, ale všichni pořád čekali na toho muže v lóži.[[/b]]",
+      "de": "Am Sonntag, dem 22. Dezember, sprach [[link:learning-to-be-president-1918]]der Präsident, der eben auf die Prager Burg gezogen war[[/link]], zum ersten Mal zu den Abgeordneten. Leben wir in einem Märchen?, fragte er.\n\nDoch im neuen Staat lebten auch mehr als drei Millionen Deutsche, und für sie war es kein Märchen. Zwei Monate zuvor hatten sie noch zu dem Volk gehört, das im Reich die lauteste Stimme hatte. Nun waren sie auf einmal eine Minderheit. Im neuen Parlament hatten sie keinen einzigen Abgeordneten.\n\nManche erkannten den neuen Staat gar nicht erst an. Am 29. Oktober, einen Tag nachdem Prag die Unabhängigkeit gefeiert hatte, bildeten deutsche Politiker im Norden in Reichenberg eine eigene Regierung und erklärten, die Gegend gehöre zu Österreich. Am 16. Dezember marschierten tschechoslowakische Truppen in Reichenberg ein. Sie stießen auf keinen Widerstand, und die Regierung floh nach Wien. [[b]]Fünf Tage später kam Masaryk in Prag an.[[/b]]\n\nDie Prager Deutschen lebten mitten unter den Tschechen und konnten keine Grenze ziehen. Ihre große Zeitung, das Prager Tagblatt, schrieb am Sonntag, dies sei ein Sieg der Tschechen, die Deutschen seien die Verlierer und wüssten nicht, was sie erwarte. Sie schrieb aber auch, sie vertraue auf den Gerechtigkeitssinn des Professors: Zu Bürgern zweiter Klasse werde er sie nicht machen lassen.\n\nAuf der Burg sprach Masaryk auch über sie. Er versprach ihnen gleiche Rechte, aber keinen Fußbreit Boden. Dann kam dieser Satz:\n\n[[quote:0]]\n\nDieses „ursprünglich“ lag etwa siebenhundert Jahre zurück. [[link:stone-prague-1230]]Eingeladen hatten sie die böhmischen Könige selbst.[[/link]] Die Rede war lang, und er sagte auch, er wünsche sich eine baldige Verständigung mit den Deutschen. [[b]]Doch viele Deutsche behielten nur das Wort „Kolonisten“.[[/b]]\n\nEinen Tag später kam er ins Neue Deutsche Theater, die heutige Staatsoper. Am Abend zuvor hatte das Nationaltheater für ihn Smetanas Libuše gespielt, nun waren die Deutschen an der Reihe. Das Haus war voll, und das Publikum feierte ihn stürmisch. Er sprach deutsch, versprach den Deutschen volle Gleichberechtigung und sagte, er wünsche sich, dieser Abend sei\n\n[[quote:1]]\n\nGegeben wurde Beethovens Fidelio: Eine Frau gelangt in Männerkleidern in ein Gefängnis und rettet ihren Mann, den ein politischer Feind eingesperrt hat. Nach dem ersten Akt soll niemand geklatscht haben. Masaryk stutzte einen Augenblick, dann verstand er: Nach altem Brauch wartete man, bis der Kaiser zu klatschen begann.\n\nEr klatschte, und der Saal fiel sofort ein. [[b]]Der Kaiser war fort, aber alle warteten noch immer auf den Mann in der Loge.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“It was we who created our state; this determines the constitutional position of our Germans, who originally came to the country as emigrants and colonists.”",
+          "cz": "„My jsme vytvořili náš stát; tím se určuje státoprávní postavení našich Němců, kteří původně do země přišli jako emigranti a kolonisté.“",
+          "zh": "“这个国家是我们建立的。我国德意志人在国家里的地位，也就由此而定：他们当初来到这里，是移民和殖民者。”",
+          "de": "„Wir haben unseren Staat geschaffen; dadurch bestimmt sich die staatsrechtliche Stellung unserer Deutschen, die ursprünglich als Emigranten und Kolonisten ins Land kamen.“"
+        },
+        "attribution": {
+          "en": "Masaryk's first message, Prague Castle, 22 December 1918",
+          "cz": "První poselství prezidenta Masaryka, Pražský hrad, 22. prosince 1918",
+          "zh": "马萨里克的第一篇总统咨文，布拉格城堡，1918年12月22日",
+          "de": "Masaryks erste Botschaft, Prager Burg, 22. Dezember 1918"
+        }
+      },
+      {
+        "text": {
+          "en": "“… only a prologue, if I may put it that way, to the great political drama that we and the Germans of our country could and should perform together.”",
+          "cz": "„… jen prologem – smím-li se tak vyjádřiti – k velkému politickému dramatu, jež bychom společně my a Němci naší vlasti mohli a směli sehrát.“",
+          "zh": "“……只是一场序幕，如果可以这么说的话，后面是一出伟大的政治剧，由我们和我国的德意志人一起来演。”",
+          "de": "„… nur ein Prolog, wenn ich so sagen darf, zu dem großen politischen Drama, das wir und die Deutschen unserer Heimat gemeinsam aufführen könnten und dürften.“"
+        },
+        "attribution": {
+          "en": "Masaryk at the New German Theatre, 23 December 1918, reported by Lidové noviny",
+          "cz": "T. G. Masaryk v Novém německém divadle, 23. prosince 1918, podle Lidových novin",
+          "zh": "马萨里克在新德意志剧院，1918年12月23日，据《人民报》报道",
+          "de": "Masaryk im Neuen Deutschen Theater, 23. Dezember 1918, nach Lidové noviny"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "state-opera",
+        "relation": {
+          "en": "The New German Theatre of 1918. Here he spoke German and clapped first.",
+          "cz": "V roce 1918 Nové německé divadlo. Tady promluvil německy a zatleskal první.",
+          "zh": "1918年的新德意志剧院。他在这里讲了德语，也是他先鼓的掌。",
+          "de": "1918 das Neue Deutsche Theater. Hier sprach er deutsch und klatschte als Erster."
+        }
+      },
+      {
+        "slug": "liberec",
+        "relation": {
+          "en": "The Germans of the north had their own government here for seven weeks.",
+          "cz": "Němci ze severu tu měli sedm týdnů vlastní vládu.",
+          "zh": "北方的德意志人在这里有过自己的政府，前后七个星期。",
+          "de": "Hier hatten die Deutschen des Nordens sieben Wochen lang eine eigene Regierung."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "The New German Theatre, 23 December 1918. The first act is over and nobody claps: the whole house is watching Masaryk's box. The singers peep out from behind the curtain and cannot understand it.",
+        "cz": "Nové německé divadlo, 23. prosince 1918. První dějství skončilo a nikdo netleská: celý sál se dívá na Masarykovu lóži. Zpěváci vykukují zpoza opony a nechápou to.",
+        "zh": "1918年12月23日，新德意志剧院。第一幕演完了，没有人鼓掌，全场都望着马萨里克的包厢。歌手从幕布后面探出头来，怎么也想不通。",
+        "de": "Das Neue Deutsche Theater, 23. Dezember 1918. Der erste Akt ist zu Ende, und niemand klatscht: Das ganze Haus schaut auf Masaryks Loge. Die Sänger lugen hinter dem Vorhang hervor und verstehen es nicht."
+      }
+    ],
+    "images": [
+      "/history/colonists-put-on-a-play-1918.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/State_Opera_(Prague)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Prague Germans",
+          "description": {
+            "en": "Czechs and Germans in Prague and the forgotten German quarter (Real Prague Guides, YouTube)",
+            "cz": "Češi a Němci v Praze a zapomenutá německá čtvrť (Real Prague Guides, YouTube, anglicky)",
+            "zh": "布拉格的捷克人和德意志人，以及被遗忘的德意志街区（Real Prague Guides，YouTube，英语）",
+            "de": "Tschechen und Deutsche in Prag und das vergessene deutsche Viertel (Real Prague Guides, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=U1U_Q8jRsoc"
+        },
+        {
+          "label": "Fidelio",
+          "description": {
+            "en": "The story of Beethoven's Fidelio, told quickly (Ian Mac: The Arts Edge, YouTube)",
+            "cz": "Děj Beethovenova Fidelia ve zkratce (Ian Mac: The Arts Edge, YouTube, anglicky)",
+            "zh": "贝多芬《费德里奥》的故事，快速讲一遍（Ian Mac: The Arts Edge，YouTube，英语）",
+            "de": "Die Handlung von Beethovens Fidelio, kurz erzählt (Ian Mac: The Arts Edge, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=WXLBNbdJ8AA"
+        },
+        {
+          "label": "22. 12. 1918",
+          "description": {
+            "en": "Masaryk's first message in full (Wikisource, in Czech)",
+            "cz": "První poselství prezidenta Masaryka v plném znění (Wikizdroje)",
+            "zh": "马萨里克第一篇总统咨文全文（维基文库，捷克语）",
+            "de": "Masaryks erste Botschaft im Wortlaut (Wikisource, tschechisch)"
+          },
+          "url": "https://cs.wikisource.org/wiki/Prvn%C3%AD_poselstv%C3%AD_presidenta_T._G._Masaryka"
+        }
+      ]
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

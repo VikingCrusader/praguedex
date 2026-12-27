@@ -58904,6 +58904,348 @@ export const historyEvents = [
       ]
     }
   },
+  {
+    "slug": "the-vote-they-could-not-cast-1919",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "year": {
+      "en": "4 March 1919",
+      "cz": "4. března 1919",
+      "zh": "1919年3月4日",
+      "de": "4. März 1919"
+    },
+    "startYear": 1919.17,
+    "title": {
+      "en": "They Did Not Want to Be Czechoslovaks",
+      "cz": "Nechtěli být Čechoslováky",
+      "zh": "他们不想当捷克斯洛伐克人",
+      "de": "Sie wollten keine Tschechoslowaken sein"
+    },
+    "hookLine": {
+      "en": "In Vienna a parliament met. In Bohemia people went out into the streets.",
+      "cz": "Ve Vídni se sešel parlament. V Čechách vyšli lidé do ulic.",
+      "zh": "维也纳的议会开幕了，波希米亚的人们走上了街。",
+      "de": "In Wien trat ein Parlament zusammen. In Böhmen gingen die Menschen auf die Straße."
+    },
+    "summary": {
+      "en": "While [[link:colonists-put-on-a-play-1918]]an audience in Prague was waiting for the Emperor to clap first[[/link]], the Emperor had long since given up. On 11 November 1918 Karl signed a paper renouncing any part in affairs of state, and that evening he left Schönbrunn with his family.\n\nThe next day Vienna became a republic. The rest of the Empire had already gone its own ways, and what was left was Austria. It did not want to be left: article 2 of its law said that it was part of Germany. The reason was simple. It could not feed itself. Its flour used to come from Hungary and its coal from the Czech lands, and both were now on the other side of a border. The writer Stefan Zweig later put it like this:\n\n[[quote:0]]\n\n[[b]]What the Czechs had been longing for for three hundred years, the Austrians woke up to one morning. And they did not want it.[[/b]]\n\nIn Prague the Germans had at least [[link:colonists-put-on-a-play-1918]]sat in one theatre with the new president[[/link]] and clapped with him. Not far from Prague, in the ring of country along the mountains, people were less pleased. Most of the more than three million Germans of the Czech lands lived there, and they wanted to belong to this Austria. They did not want to move there. They wanted Austria to move to them. The law in Vienna said that their districts were Austrian. But the soldiers in their streets were Czechoslovak.\n\nPrague would not let go. Czechoslovakia had inherited most of the Empire's industry, and many of the factories and mines stood right there, in the border districts where the Germans lived. Without that ring the new state would have been not only smaller but much poorer.\n\nLater this ring was given one name: the Sudetenland. It comes from [[link:sudetes-to-adriatic-1272]]the Sudetes, the mountains on the northern border[[/link]]. In 1919 it still meant only the north of Moravia and Silesia.\n\nIn February 1919 Austria elected a new parliament, and they wanted to vote too. Prague forbade it. In its eyes they were citizens of Czechoslovakia, and citizens do not elect the parliament of another country. Anyone preparing the election was threatened with charges of disturbing the peace and high treason.\n\nThen came the money. All the countries of the old Empire were still paying with the same notes, and these were worth less every month. [[link:closed-for-the-revolution-1918]]Rašín, now minister of finance,[[/link]] had stamps printed in secret. From 3 March everyone had seven days to have their banknotes stamped. After that, notes without a stamp were no longer money. Only half came back. The other half was kept as a loan to the state.\n\nThat hurt the Czechs as well. But for the Germans the stamp meant something more: whoever took it was recognising the new state. Whoever refused lost everything.\n\nOn 4 March 1919 the new parliament opened in Vienna. The Germans of the Czech lands had not been able to vote, and so not one of its members had been elected by them.\n\nThey could not vote, but there were other ways. The local German parties together called on people to come out into the streets. That day factories stood still, shops were closed, children stayed at home. They demanded what President Wilson had promised: that nations should decide for themselves. [[b]]Four months earlier, the Czechs had won their independence with the same words.[[/b]]\n\nAt six minutes past eleven the session in Vienna began. The oldest member said:\n\n[[quote:1]]\n\nIn most towns people held their meeting and went home. In some, the soldiers opened fire. In Cheb it had begun the evening before: a schoolboy and a girl had been shot.\n\nThe worst was Kadaň, a small town in the north-west. The German flag on the town hall tower had been taken down, then raised again with the commander's permission. The crowd on the square was singing. At the door some young men back from the war were arguing with the sentries, and, by a local account, a boy threw a piece of plaster at a soldier. A shot rang out. Then rifles and three machine guns fired into the square, without a call to clear it, without a warning shot. Twenty-five people died. Thirteen were women. The youngest was eleven.\n\nIn Šternberk in Moravia the demonstrators were disarming soldiers. A Czech prosecutor later recalled that a lance corporal who kept asking people in good German to go home was shot in the forehead. Then the soldiers fired into the crowd.\n\nBy the official count fifty-seven people died, two of them soldiers. Prague spoke of a revolt planned from Vienna and Berlin. The minister of defence declared that his men had used their weapons only after they were attacked. The Prager Tagblatt, the big German paper in Prague, replied:\n\n[[quote:2]]\n\nNo one was punished. The stamping went on until 9 March, and the Germans had to have their notes stamped like everyone else. [[b]]They had wanted to decide for themselves which country they lived in, and nobody had asked them.[[/b]] Where the border would run was being decided by other people, in Paris.",
+      "cz": "Když [[link:colonists-put-on-a-play-1918]]publikum v Praze čekalo, až začne tleskat císař[[/link]], císař už dávno skončil. 11. listopadu 1918 podepsal Karel, že se vzdává podílu na státních záležitostech, a ještě večer odjel s rodinou ze Schönbrunnu.\n\nDruhý den se Vídeň stala republikou. Zbytek říše se už rozešel a zbylo Rakousko. To ale zbýt nechtělo: druhý článek jeho zákona říkal, že je součástí Německa. Důvod byl prostý. Neuživilo by se. Mouku mívalo z Uher a uhlí z českých zemí a obojí teď bylo za hranicí. Spisovatel Stefan Zweig to později napsal takhle:\n\n[[quote:0]]\n\n[[b]]Po čem Češi toužili tři sta let, to měli Rakušané jednoho rána po probuzení. A nechtěli to.[[/b]]\n\nV Praze Němci aspoň [[link:colonists-put-on-a-play-1918]]seděli s novým prezidentem v jednom divadle[[/link]] a tleskali spolu s ním. Nedaleko od Prahy, v prstenci podél hor, už lidé tak spokojení nebyli. Žila tam většina z víc než tří milionů Němců v českých zemích a ti chtěli patřit k tomuto Rakousku. Stěhovat se tam nechtěli. Chtěli, aby se Rakousko přistěhovalo k nim. Podle vídeňského zákona byly jejich okresy rakouské. Vojáci v jejich ulicích však byli českoslovenští.\n\nPraha je pustit nechtěla. Československo zdědilo většinu průmyslu říše a mnohé továrny a doly stály právě tam, v pohraničí, kde žili Němci. Bez tohoto prstence by nový stát byl nejen menší, ale i mnohem chudší.\n\nPozději dostal tento prstenec jedno společné jméno: Sudety. Původně se tak jmenovalo [[link:sudetes-to-adriatic-1272]]pohoří na severní hranici[[/link]] a v roce 1919 to slovo označovalo ještě jen sever Moravy a Slezsko.\n\nV únoru 1919 si Rakousko volilo nový parlament a oni chtěli volit také. Praha to zakázala. V jejích očích to byli občané Československa a občané nevolí parlament cizího státu. Kdo volby připravoval, tomu hrozilo stíhání pro rušení veřejného klidu a velezradu.\n\nPak přišly na řadu peníze. Všechny země bývalé říše pořád platily stejnými bankovkami a ty měly každý měsíc menší cenu. [[link:closed-for-the-revolution-1918]]Rašín, teď ministr financí,[[/link]] dal potají natisknout kolky. Od 3. března měl každý sedm dní na to, aby si dal bankovky okolkovat. Bankovky bez kolku pak už nebyly penězi. Vrátila se jen polovina. Druhou si stát nechal jako půjčku.\n\nBolelo to i Čechy. Pro Němce však kolek znamenal ještě něco navíc: kdo ho přijal, uznával nový stát. Kdo ho odmítl, přišel o všechno.\n\n4. března 1919 se ve Vídni sešel nový parlament. Němci z českých zemí volit nemohli, a tak v něm nebyl jediný poslanec, kterého by si zvolili.\n\nVolit nemohli, ale byly i jiné způsoby. Místní německé strany společně vyzvaly lidi, aby vyšli do ulic. Toho dne továrny stály, obchody byly zavřené, děti zůstaly doma. Žádali to, co slíbil prezident Wilson: aby národy rozhodovaly samy o sobě. [[b]]Před čtyřmi měsíci si týmiž slovy vydobyli samostatnost Češi.[[/b]]\n\nV jedenáct hodin a šest minut začalo ve Vídni zasedání. Nejstarší poslanec řekl:\n\n[[quote:1]]\n\nVe většině měst se lidé sešli a zase šli domů. V některých začali vojáci střílet. V Chebu to začalo už večer předtím: zastřelili tam studenta a dívku.\n\nNejhorší to bylo v Kadani, malém městě na severozápadě. Německou vlajku na radniční věži nejdřív sundali a pak ji se souhlasem velitele znovu vztyčili. Dav na náměstí zpíval. U vchodu se pár mladých mužů, kteří se vrátili z války, hádalo se strážemi a podle místního podání hodil jeden chlapec po vojákovi kus omítky. Padl výstřel. Pak začaly do náměstí střílet pušky a tři kulomety, bez výzvy k rozchodu, bez varovného výstřelu. Zemřelo dvacet pět lidí. Třináct z nich byly ženy. Nejmladšímu bylo jedenáct.\n\nV moravském Šternberku demonstranti odzbrojovali vojáky. Český státní zástupce později vzpomínal, že svobodníka, který lidi dobrou němčinou pořád vyzýval, aby se rozešli, někdo střelil do čela. Pak vojáci začali střílet do davu.\n\nPodle úředních údajů zemřelo padesát sedm lidí, z toho dva vojáci. Praha mluvila o vzpouře připravené z Vídně a Berlína. Ministr národní obrany prohlásil, že jeho muži sáhli ke zbraním, až když na ně někdo zaútočil. Prager Tagblatt, velké pražské německé noviny, na to odpověděl:\n\n[[quote:2]]\n\nNikdo nebyl potrestán. Kolkovalo se do 9. března a Němci si museli dát okolkovat peníze jako všichni ostatní. [[b]]Chtěli sami rozhodnout, ve kterém státě budou žít, a nikdo se jich nezeptal.[[/b]] O tom, kudy povede hranice, rozhodovali jiní lidé, v Paříži.",
+      "zh": "[[link:colonists-put-on-a-play-1918]]布拉格的观众等着皇帝先鼓掌[[/link]]的时候，皇帝早就不管事了。1918年11月11日，卡尔签了字，放弃参与国事，当晚就带着家人离开了美泉宫。\n\n第二天，维也纳成了共和国。帝国的其他部分早就各走各的了，剩下来的就是奥地利。可它不想被剩下：它的法律第二条写着，它是德国的一部分。原因很简单，它养不活自己。面粉从前来自匈牙利，煤来自捷克，现在都到了国界另一边。作家茨威格后来写道：\n\n[[quote:0]]\n\n[[b]]捷克人盼了三百年的东西，奥地利人一觉醒来就有了，还不想要。[[/b]]\n\n在布拉格，德意志人好歹跟新总统[[link:colonists-put-on-a-play-1918]]坐进了同一家剧院[[/link]]，一起鼓了掌。可是离布拉格不远，挨着群山的那一圈，人们就没那么高兴了。捷克土地上的三百多万德意志人，大多住在那里，他们想属于这个奥地利。他们不想搬过去，他们想让奥地利搬过来。维也纳的法律说，他们住的地方归奥地利。可是站在街上的，是捷克斯洛伐克的士兵。\n\n布拉格不肯放手。捷克斯洛伐克继承了帝国大部分的工业，而许多工厂和矿山，就在德意志人住的边境上。少了这一圈，新国家不光会小一块，还会穷很多。\n\n后来，这一圈有了一个共同的名字：苏台德。它本来是[[link:sudetes-to-adriatic-1272]]北部边境上一道山脉的名字[[/link]]，在1919年，还只指摩拉维亚北部和西里西亚那一块。\n\n1919年2月，奥地利选举新议会，他们也想投票。布拉格不许。在布拉格看来，他们是捷克斯洛伐克的公民，没有公民替别的国家选议会的道理。谁敢筹备选举，就可能按扰乱治安和叛国论处。\n\n接着轮到了钱。从前帝国的各国还在花同一种钞票，一个月比一个月不值钱。[[link:closed-for-the-revolution-1918]]已经当上财政部长的拉辛[[/link]]悄悄叫人印好了印花。从3月3日起，七天之内，每个人都得把钞票拿去贴上印花。过了期限，没有印花的钞票就不再是钱。交上去的钱只还一半，另一半算是借给国家。\n\n捷克人也心疼。可是对德意志人来说，这枚印花还有一层意思：贴了，就等于承认这个新国家；不贴，积蓄就全没了。\n\n1919年3月4日，维也纳的新议会开幕了。捷克土地上的德意志人没能投票，议会里也就没有一个他们选出来的议员。\n\n投不了票，他们还有别的方式。当地的德意志政党一起号召大家上街。这一天，工厂停工，店铺关门，孩子不上学。他们要的，是威尔逊总统答应过的事：每个民族自己决定自己的命运。[[b]]四个月前，捷克人争取独立，讲的也是这句话。[[/b]]\n\n上午十一点零六分，维也纳的会议开始了。年纪最大的议员说：\n\n[[quote:1]]\n\n大多数城市里，人们开完会就回家了。在有些地方，士兵开了枪。海布前一天晚上就出了事：一个男学生和一个女孩中弹身亡。\n\n最惨的是西北部的小城卡丹。市政厅塔楼上的德意志旗子先被降下，经指挥官同意，又升了上去。广场上的人群唱起歌来。门口，几个刚从战场回来的年轻人跟哨兵吵了起来，据当地人的说法，一个男孩朝士兵扔了一块墙灰。一声枪响，接着，步枪和三挺机枪朝着广场开火。没有人喊话叫大家散开，也没有人鸣枪示警。二十五个人死了，其中十三个是女人，最小的十一岁。\n\n在摩拉维亚的什滕贝克，示威的人缴士兵的枪。据一位捷克检察官回忆，一个上等兵用流利的德语一路劝大家散开，被人一枪打中额头。随后，士兵向人群开火。\n\n据官方统计，一共死了五十七个人，其中两个是士兵。布拉格说，这是维也纳和柏林策划的暴动。国防部长宣称，他的士兵是在遭到攻击以后才动用武器的。布拉格的德语大报《布拉格日报》回了一句：\n\n[[quote:2]]\n\n没有人受到处罚。贴印花一直贴到3月9日，德意志人也只能跟大家一样，把钞票拿去贴。[[b]]他们想自己决定住在哪个国家，可是从头到尾，没有人问过他们。[[/b]]国界画在哪里，正由另一些人在巴黎决定。",
+      "de": "Als [[link:colonists-put-on-a-play-1918]]das Publikum in Prag darauf wartete, dass der Kaiser zu klatschen begann[[/link]], hatte der Kaiser längst aufgehört. Am 11. November 1918 unterschrieb Karl, dass er auf jeden Anteil an den Staatsgeschäften verzichte, und noch am Abend verließ er mit seiner Familie Schönbrunn.\n\nAm nächsten Tag wurde Wien Republik. Der Rest des Reiches war schon seiner Wege gegangen, übrig blieb Österreich. Doch es wollte nicht übrig bleiben: Artikel 2 seines Gesetzes besagte, dass es ein Teil Deutschlands sei. Der Grund war einfach. Es konnte sich nicht ernähren. Das Mehl war aus Ungarn gekommen, die Kohle aus den böhmischen Ländern, und beides lag nun hinter einer Grenze. Der Schriftsteller Stefan Zweig schrieb später:\n\n[[quote:0]]\n\n[[b]]Was die Tschechen dreihundert Jahre lang ersehnt hatten, das hatten die Österreicher eines Morgens beim Aufwachen. Und sie wollten es nicht.[[/b]]\n\nIn Prag hatten die Deutschen immerhin [[link:colonists-put-on-a-play-1918]]mit dem neuen Präsidenten in einem Theater gesessen[[/link]] und mit ihm geklatscht. Nicht weit von Prag, in dem Ring entlang der Berge, war man weniger zufrieden. Dort lebten die meisten der über drei Millionen Deutschen in den böhmischen Ländern, und sie wollten zu diesem Österreich gehören. Sie wollten nicht dorthin ziehen. Sie wollten, dass Österreich zu ihnen kam. Nach dem Wiener Gesetz waren ihre Bezirke österreichisch. Doch die Soldaten in ihren Straßen waren tschechoslowakische.\n\nPrag wollte sie nicht gehen lassen. Die Tschechoslowakei hatte den größten Teil der Industrie des Reiches geerbt, und viele Fabriken und Bergwerke standen gerade dort, im Grenzland, wo die Deutschen lebten. Ohne diesen Ring wäre der neue Staat nicht nur kleiner gewesen, sondern auch viel ärmer.\n\nSpäter bekam dieser Ring einen gemeinsamen Namen: das Sudetenland. Er stammt von [[link:sudetes-to-adriatic-1272]]den Sudeten, dem Gebirge an der Nordgrenze[[/link]]. 1919 meinte man damit noch allein Nordmähren und Schlesien.\n\nIm Februar 1919 wählte Österreich ein neues Parlament, und sie wollten mitwählen. Prag verbot es. In seinen Augen waren sie Bürger der Tschechoslowakei, und Bürger wählen nicht das Parlament eines anderen Staates. Wer die Wahl vorbereitete, dem drohte eine Anklage wegen Störung der öffentlichen Ruhe und Hochverrat.\n\nDann kam das Geld an die Reihe. Alle Länder des alten Reiches zahlten noch mit denselben Banknoten, und die waren jeden Monat weniger wert. [[link:closed-for-the-revolution-1918]]Rašín, nun Finanzminister,[[/link]] ließ heimlich Marken drucken. Vom 3. März an hatte jeder sieben Tage, um seine Banknoten abstempeln zu lassen. Danach waren Scheine ohne Marke kein Geld mehr. Zurück kam nur die Hälfte. Die andere behielt der Staat als Anleihe.\n\nDas schmerzte auch die Tschechen. Für die Deutschen aber bedeutete die Marke noch etwas mehr: Wer sie nahm, erkannte den neuen Staat an. Wer sie ablehnte, verlor alles.\n\nAm 4. März 1919 trat in Wien das neue Parlament zusammen. Die Deutschen der böhmischen Länder hatten nicht wählen können, und so saß dort kein einziger Abgeordneter, den sie gewählt hatten.\n\nWählen konnten sie nicht, aber es gab andere Wege. Die örtlichen deutschen Parteien riefen gemeinsam dazu auf, auf die Straße zu gehen. An diesem Tag standen die Fabriken still, die Geschäfte blieben zu, die Kinder zu Hause. Sie forderten, was Präsident Wilson versprochen hatte: dass die Völker über sich selbst bestimmen. [[b]]Vier Monate zuvor hatten die Tschechen mit denselben Worten ihre Unabhängigkeit errungen.[[/b]]\n\nUm elf Uhr sechs begann in Wien die Sitzung. Der älteste Abgeordnete sagte:\n\n[[quote:1]]\n\nIn den meisten Städten hielten die Leute ihre Versammlung ab und gingen nach Hause. In einigen schossen die Soldaten. In Eger hatte es schon am Abend zuvor begonnen: Dort wurden ein Schüler und ein Mädchen erschossen.\n\nAm schlimmsten war es in Kaaden, einer kleinen Stadt im Nordwesten. Die deutsche Fahne auf dem Rathausturm war eingeholt und mit Erlaubnis des Kommandanten wieder gehisst worden. Die Menge auf dem Platz sang. Am Eingang stritten einige junge Kriegsheimkehrer mit den Posten, und nach örtlicher Darstellung warf ein Junge ein Stück Mörtel nach einem Soldaten. Ein Schuss fiel. Dann feuerten Gewehre und drei Maschinengewehre auf den Platz, ohne Aufforderung zu gehen, ohne Warnschuss. Fünfundzwanzig Menschen starben. Dreizehn waren Frauen. Das jüngste Opfer war elf.\n\nIm mährischen Sternberg entwaffneten die Demonstranten Soldaten. Ein tschechischer Staatsanwalt erinnerte sich später, dass ein Gefreiter, der die Leute in gutem Deutsch immer wieder bat, auseinanderzugehen, in die Stirn geschossen wurde. Dann feuerten die Soldaten in die Menge.\n\nNach amtlicher Zählung starben siebenundfünfzig Menschen, zwei davon Soldaten. Prag sprach von einer Revolte, geplant in Wien und Berlin. Der Verteidigungsminister erklärte, seine Leute hätten erst zur Waffe gegriffen, als sie angegriffen wurden. Das Prager Tagblatt, die große deutsche Zeitung in Prag, erwiderte:\n\n[[quote:2]]\n\nNiemand wurde bestraft. Die Abstempelung lief bis zum 9. März, und die Deutschen mussten ihre Scheine stempeln lassen wie alle anderen. [[b]]Sie hatten selbst entscheiden wollen, in welchem Staat sie lebten, und niemand hatte sie gefragt.[[/b]] Wo die Grenze verlaufen sollte, entschieden andere, in Paris."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“For the first time in history, as far as I know, there arose the paradoxical case of a country being forced into an independence which it bitterly rejected itself.”",
+          "cz": "„Poprvé v dějinách, pokud vím, nastal paradoxní případ, že byla nějaké zemi vnucena samostatnost, kterou sama zarputile odmítala.“",
+          "zh": "“据我所知，历史上头一回出现了这样荒唐的事：人们硬逼一个国家独立，而它自己却拼命不肯。”",
+          "de": "„Zum erstenmal meines Wissens im Lauf der Geschichte ergab sich der paradoxe Fall, daß man ein Land zu einer Selbständigkeit zwang, die es selber erbittert ablehnte.“"
+        },
+        "attribution": {
+          "en": "Stefan Zweig, The World of Yesterday",
+          "cz": "Stefan Zweig, Svět včerejška",
+          "zh": "斯特凡·茨威格《昨日的世界》",
+          "de": "Stefan Zweig, Die Welt von Gestern"
+        }
+      },
+      {
+        "text": {
+          "en": "“I am confident that before long, together with the representatives of German Bohemia, with the representatives of the Sudeten lands […], we shall find ourselves in the constituent National Assembly of the great German fatherland.”",
+          "cz": "„Pevně doufám, že se v dohledné době spolu se zástupci Německých Čech, se zástupci sudetských zemí […] sejdeme v ústavodárném Národním shromáždění velké německé vlasti.“",
+          "zh": "“我满怀信心地期待，用不了多久，我们就会同德意志波希米亚的代表、苏台德地区的代表……一起，在伟大的德意志祖国的制宪国民议会里相聚。”",
+          "de": "„Ich gebe mich der zuversichtlichen Erwartung hin, daß wir in absehbar kurzer Zeit vereint mit den Vertretern Deutschböhmens, mit den Vertretern der Sudetenländer […] uns in der konstituierenden Nationalversammlung des großen deutschen Vaterlandes zusammenfinden werden.“"
+        },
+        "attribution": {
+          "en": "Anton David, Vienna, 4 March 1919, from the minutes of parliament",
+          "cz": "Anton David, Vídeň, 4. března 1919, z protokolu parlamentu",
+          "zh": "安东·达维德，维也纳，1919年3月4日，据议会会议记录",
+          "de": "Anton David, Wien, 4. März 1919, aus dem Sitzungsprotokoll"
+        }
+      },
+      {
+        "text": {
+          "en": "“It would have cost the minister nothing to admit that his soldiers, too, had made mistakes.”",
+          "cz": "„Pan ministr by si nijak nezadal, kdyby připustil, že i jeho vojáci udělali chyby.“",
+          "zh": "“部长先生要是承认，他的士兵也犯了错，并不会丢什么面子。”",
+          "de": "„Der Minister hätte sich nichts vergeben, wenn er zugegeben hätte, daß auch seine Soldaten Fehler begangen haben.“"
+        },
+        "attribution": {
+          "en": "Prager Tagblatt, 20 March 1919",
+          "cz": "Prager Tagblatt, 20. března 1919",
+          "zh": "《布拉格日报》，1919年3月20日",
+          "de": "Prager Tagblatt, 20. März 1919"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "ministerstvo-financi",
+        "relation": {
+          "en": "The ministry of Alois Rašín, who had half of everyone's money held back. It moved into this former convent soon afterwards.",
+          "cz": "Ministerstvo Aloise Rašína, který dal zadržet polovinu peněz. Do bývalého kláštera se přestěhovalo krátce nato.",
+          "zh": "拉辛的财政部，就是它扣下了每个人一半的钱。不久以后，它搬进了这座从前的修道院。",
+          "de": "Das Ministerium von Alois Rašín, der die Hälfte des Geldes einbehalten ließ. Bald darauf zog es in dieses ehemalige Kloster."
+        }
+      },
+      {
+        "slug": "rasinovo-nabrezi",
+        "relation": {
+          "en": "Named after the finance minister who gave the country its own money.",
+          "cz": "Jmenuje se po ministru financí, který dal zemi vlastní měnu.",
+          "zh": "以那位财政部长命名，是他让这个国家有了自己的钱。",
+          "de": "Benannt nach dem Finanzminister, der dem Land eine eigene Währung gab."
+        }
+      },
+      {
+        "slug": "cheb",
+        "relation": {
+          "en": "Here the soldiers opened fire on the evening before, 3 March.",
+          "cz": "Tady vojáci stříleli už předchozího večera, 3. března.",
+          "zh": "在这里，前一天晚上，也就是3月3日，士兵就开了枪。",
+          "de": "Hier schossen die Soldaten schon am Vorabend, dem 3. März."
+        }
+      },
+      {
+        "slug": "karlovy-vary",
+        "relation": {
+          "en": "More than twenty thousand people demonstrated here. Six of them died.",
+          "cz": "Demonstrovalo tu přes dvacet tisíc lidí. Šest jich zemřelo.",
+          "zh": "这里有两万多人上街，六个人丧生。",
+          "de": "Hier demonstrierten über zwanzigtausend Menschen. Sechs von ihnen starben."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Kadaň, 4 March 1919, a moment before the first shot. The flag is up again and the square is singing. A mother is watching the soldiers at the town hall, and a boy has picked up a piece of plaster.",
+        "cz": "Kadaň 4. března 1919, chvíli před prvním výstřelem. Vlajka je zase nahoře a náměstí zpívá. Matka se dívá na vojáky u radnice a chlapec zvedl kousek omítky.",
+        "zh": "1919年3月4日的卡丹，第一声枪响之前。旗子又升了起来，广场上的人在唱歌。一位母亲望着市政厅门口的士兵，一个男孩捡起了一块墙灰。",
+        "de": "Kaaden, 4. März 1919, kurz vor dem ersten Schuss. Die Fahne weht wieder, und der Platz singt. Eine Mutter blickt zu den Soldaten am Rathaus, und ein Junge hat ein Stück Mörtel aufgehoben."
+      }
+    ],
+    "images": [
+      "/history/the-vote-they-could-not-cast-1919.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Province_of_German_Bohemia",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1918–1919",
+          "description": {
+            "en": "The republic that wanted to be part of Germany (History Hustle, YouTube)",
+            "cz": "Republika, která chtěla být součástí Německa (History Hustle, YouTube, anglicky)",
+            "zh": "想并入德国的共和国（History Hustle，YouTube，英语）",
+            "de": "Die Republik, die zu Deutschland gehören wollte (History Hustle, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=QJweazY6r_8"
+        },
+        {
+          "label": "3–9 March 1919",
+          "description": {
+            "en": "How half of everyone's savings was held back in 1919 (Licia's Chronicles, YouTube)",
+            "cz": "Jak se v roce 1919 zadržela polovina úspor (Licia's Chronicles, YouTube, anglicky)",
+            "zh": "1919年，每个人的积蓄怎样被扣下一半（Licia's Chronicles，YouTube，英语）",
+            "de": "Wie 1919 die Hälfte aller Ersparnisse einbehalten wurde (Licia's Chronicles, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=2fuZsFL1ZFg"
+        },
+        {
+          "label": "4 March 1919",
+          "description": {
+            "en": "The opening session in Vienna, the original minutes (Austrian Parliament, in German)",
+            "cz": "Zahajovací schůze ve Vídni, původní protokol (rakouský parlament, německy)",
+            "zh": "维也纳议会首次会议的原始记录（奥地利议会，德语）",
+            "de": "Die Eröffnungssitzung in Wien, das Originalprotokoll (Österreichisches Parlament)"
+          },
+          "url": "https://www.parlament.gv.at/dokument/KN/KNSITZ/1/imfname_714273.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "drawing-maps-in-paris-1919",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1919.2,
+    "year": {
+      "en": "1919",
+      "cz": "1919",
+      "zh": "1919年",
+      "de": "1919"
+    },
+    "title": {
+      "en": "Drawing Maps in Paris",
+      "cz": "V Paříži se kreslí mapy",
+      "zh": "在巴黎画地图",
+      "de": "In Paris werden Karten gezeichnet"
+    },
+    "hookLine": {
+      "en": "Everyone had brought a map. No two of them matched.",
+      "cz": "Každý si přivezl mapu. Žádné dvě se neshodovaly.",
+      "zh": "人人都带了一张地图来，没有两张对得上。",
+      "de": "Jeder hatte eine Karte mitgebracht. Keine zwei stimmten überein."
+    },
+    "summary": {
+      "en": "In January 1919 Paris filled up with people who had come to ask for borders. [[link:the-war-is-over-1918]]The war was over[[/link]], four empires had fallen, and delegates from nearly thirty countries were sitting down to share out what was left. The losers had not been invited. They could come when the treaties were ready to be signed.\n\nPrague sent two men. One was the prime minister, Kramář. During the war he and Rašín had imagined a future state whose border, in one historian's words, ran “almost to Berlin”. The other was the foreign minister, Beneš. He asked for less, and after more than three years in Paris he knew which doors to knock on.\n\nOn 5 February they were called in to see the great powers. Beneš unfolded his map and talked for hours. The country could not live without the border lands where the Germans were, he said: that was where the glassworks and the textile mills stood. And there were not so many Germans anyway. The Austrians had counted 2.4 million in Bohemia, the Czechs made it 1.5 million.\n\nThe Germans themselves, he went on, knew very well that they had to stay, because the big factories in Germany would ruin them. Then the British prime minister, Lloyd George, asked a simple question. The minutes record it like this:\n\n[[quote:0]]\n\n[[b]]The next question was about customs duties.[[/b]]\n\nBeneš promised that nobody would oppress the Germans. Kramář wanted to speak as well, but the French prime minister, Clemenceau, is said to have cut him short: there would be a commission, he could talk to them for a couple of hours, and now they had better have a cup of tea.\n\nOne of the American experts noticed something. In Bohemia the Czechs asked for the old historic border, whoever lived behind it. In Slovakia they asked for the land where Slovaks lived, whatever the old border said.\n\nThey got both. On 4 April the great powers quickly agreed that the old border of Bohemia was the simplest. President Wilson is said to have been astonished when he heard about the three million Germans: “Why, Masaryk never told me that!”\n\nFor Slovakia the bill went to Hungary. When it signed its treaty the following year, it had lost about two thirds of its land, to its neighbours on every side. More than three million Hungarians now lived abroad without having moved house. The answer in Budapest was a slogan: “No, no, never!”\n\nIn the south, Serbs, Croats and Slovenes had joined in one kingdom, which people simply called Yugoslavia, “the land of the South Slavs”. This was what [[link:a-wrong-turn-1914]]Princip had wanted when he fired in Sarajevo[[/link]]. He had not lived to see it: he died in the prison at Terezín, north of Prague, half a year before the end of the war.\n\n[[link:where-did-poland-go-1772]]Poland had been missing from the map for 123 years[[/link]], and now it was back, put together from pieces of three empires. Five kinds of money were in use, and between some of the big cities there was not even a direct train.\n\nPoland needed a port, and the obvious one was Danzig, at the mouth of the Vistula. [[link:the-ambitious-new-king-1306]]A Czech king had once given it away[[/link]] to pay for an army. Now more than nine out of ten people there were Germans. On 25 March Lloyd George wrote a warning to the others:\n\n[[quote:1]]\n\nSo they looked for something in the middle. Poland got a strip of land down to the sea, which cut East Prussia off from the rest of Germany. Danzig went to neither. It became a “free city”, watched over by the League of Nations, a new club of states that was meant to prevent wars. In time, Lloyd George assured the others, its people would turn towards Warsaw like sunflowers.\n\nOn 28 June 1919, [[link:a-wrong-turn-1914]]five years to the day after Sarajevo[[/link]], Germany signed in the Hall of Mirrors at Versailles. It could keep an army of a hundred thousand men and no air force. It had to accept that it and its allies were responsible for the damage of the war, and to pay for it. How much? Twenty billion gold marks to begin with. The rest would be worked out later.\n\nA young economist in the British delegation, John Maynard Keynes, had resigned in protest three weeks earlier. He went home and wrote a book about it:\n\n[[quote:2]]\n\nKeynes found the treaty too harsh. The French marshal Foch found it too soft: he wanted to keep an army on the Rhine for good. When he heard that it had been signed, he is said to have remarked:\n\n[[quote:3]]\n\nIn September it was Austria's turn. It was not allowed to join Germany, [[link:the-vote-they-could-not-cast-1919]]although that was what it had written into its laws[[/link]]. The border around Bohemia was now in a treaty.\n\n[[b]]Czechoslovakia was among the winners, and it got a bill too.[[/b]] The states that had grown out of the Empire were to pay a contribution towards the cost of their own liberation. The Czechoslovak share was capped at 750 million gold francs.\n\nIt did not get a sea, but it got a piece of a harbour. Germany had to lease it a place in the port of Hamburg for ninety-nine years, so that boats from Prague could go down the Vltava and the Elbe and hand their cargo to the ocean ships. One of the basins there is called Moldauhafen, the Vltava Harbour. The lease runs until 2028.\n\nTwo days after Austria signed, a small party was holding a meeting in a Munich beer hall. In the audience sat a thirty-year-old lance corporal. He was an Austrian who had wanted to be a painter when he was young, but the academy of fine arts had not taken him. Now the army had sent him to hear what these people were saying.\n\nHalfway through he stood up and got into an argument. The party chairman was so struck by the way he talked that he invited him to join on the spot. Before long he was giving speeches of his own, [[b]]and one of the things he raged against most was the peace made in Paris.[[/b]]",
+      "cz": "V lednu 1919 se Paříž zaplnila lidmi, kteří si přijeli pro hranice. [[link:the-war-is-over-1918]]Válka skončila[[/link]], čtyři říše padly a zástupci skoro třiceti zemí zasedli, aby si rozdělili, co zbylo. Poražené nepozvali. Mohli přijet, až budou smlouvy připravené k podpisu.\n\nPraha poslala dva muže. Jedním byl předseda vlády Kramář. Za války si s Rašínem představovali budoucí stát, jehož hranice sahala podle slov jednoho historika „skoro k Berlínu“. Druhým byl ministr zahraničí Beneš. Ten žádal méně a po více než třech letech v Paříži věděl, na které dveře zaklepat.\n\n5. února je velmoci zavolaly dovnitř. Beneš rozložil mapu a mluvil několik hodin. Bez pohraničí, kde žijí Němci, země nepřežije, řekl: právě tam stojí sklárny a textilky. A Němců tam ostatně tolik není. Rakušané jich v Čechách napočítali 2,4 milionu, Čechům vyšlo 1,5 milionu.\n\nSami Němci prý dobře vědí, pokračoval, že musí zůstat, protože velké továrny v Německu by je zničily. Pak položil britský premiér Lloyd George jednoduchou otázku. V zápisu stojí:\n\n[[quote:0]]\n\n[[b]]Další otázka se týkala cel.[[/b]]\n\nBeneš slíbil, že Němce nikdo utlačovat nebude. Kramář chtěl také promluvit, ale francouzský premiér Clemenceau ho prý přerušil: bude na to komise, té může povídat pár hodin, a teď si raději dejme čaj.\n\nJeden z amerických expertů si něčeho všiml. V Čechách žádali Češi starou historickou hranici, ať za ní žije kdokoli. Na Slovensku žádali zemi, kde žijí Slováci, ať stará hranice říká cokoli.\n\nDostali obojí. 4. dubna se velmoci rychle shodly, že stará česká hranice je nejjednodušší. Prezident Wilson prý užasl, když se o třech milionech Němců dozvěděl: „To mi Masaryk nikdy neřekl!“\n\nÚčet za Slovensko dostalo Maďarsko. Když příští rok podepsalo svou smlouvu, bylo bez dvou třetin území, které připadly sousedům na všech stranách. Přes tři miliony Maďarů teď žily v cizině, aniž se přestěhovaly. Budapešť odpověděla heslem: „Ne, ne, nikdy!“\n\nNa jihu se Srbové, Chorvati a Slovinci spojili v jedno království, kterému lidé říkali prostě Jugoslávie, „země jižních Slovanů“. Právě to chtěl [[link:a-wrong-turn-1914]]Princip, když v Sarajevu střílel[[/link]]. Nedočkal se: zemřel ve vězení v Terezíně, na sever od Prahy, půl roku před koncem války.\n\n[[link:where-did-poland-go-1772]]Polsko chybělo na mapě 123 let[[/link]] a teď bylo zpátky, složené z kusů tří říší. Platilo se paterými penězi a mezi některými velkými městy nejezdil ani přímý vlak.\n\nPolsko potřebovalo přístav a nabízel se Gdaňsk v ústí Visly. [[link:the-ambitious-new-king-1306]]Jeden český král ho kdysi dal z ruky[[/link]], aby získal vojsko. Teď tam bylo víc než devět lidí z deseti německých. 25. března napsal Lloyd George ostatním varování:\n\n[[quote:1]]\n\nHledalo se tedy něco uprostřed. Polsko dostalo pruh země k moři, který odřízl Východní Prusko od zbytku Německa. Gdaňsk nedostal nikdo. Stal se „svobodným městem“ pod dohledem Společnosti národů, nového spolku států, který měl bránit válkám. Časem, ujišťoval Lloyd George ostatní, se jeho obyvatelé otočí k Varšavě jako slunečnice.\n\n28. června 1919, [[link:a-wrong-turn-1914]]na den přesně pět let po Sarajevu[[/link]], podepsalo Německo v Zrcadlovém sále ve Versailles. Smělo si nechat stotisícovou armádu a žádné letectvo. Muselo uznat, že za válečné škody odpovídá ono a jeho spojenci, a zaplatit je. Kolik? Pro začátek dvacet miliard zlatých marek. Zbytek se dopočítá později.\n\nMladý ekonom z britské delegace John Maynard Keynes tři týdny předtím na protest odstoupil. Odjel domů a napsal o tom knihu:\n\n[[quote:2]]\n\nKeynesovi připadala smlouva příliš tvrdá. Francouzskému maršálu Fochovi příliš měkká: chtěl nechat vojsko na Rýně natrvalo. Když se dozvěděl o podpisu, prý poznamenal:\n\n[[quote:3]]\n\nV září přišlo na řadu Rakousko. K Německu se připojit nesmělo, [[link:the-vote-they-could-not-cast-1919]]i když si to napsalo do zákona[[/link]]. Hranice kolem Čech teď stála ve smlouvě.\n\n[[b]]Československo patřilo k vítězům, a účet dostalo také.[[/b]] Státy, které vyrostly z říše, měly přispět na náklady svého vlastního osvobození. Československý podíl měl strop 750 milionů zlatých franků.\n\nMoře nedostalo, ale dostalo kus přístavu. Německo mu muselo na devadesát devět let pronajmout místo v Hamburku, aby lodě z Prahy mohly plout po Vltavě a Labi a předat náklad zámořským parníkům. Jeden z tamních bazénů se jmenuje Moldauhafen, Vltavský přístav. Nájem platí do roku 2028.\n\nDva dny poté, co podepsalo Rakousko, se v jedné mnichovské pivnici scházela malá strana. V publiku seděl třicetiletý svobodník. Byl to Rakušan, který chtěl být v mládí malířem, ale na akademii výtvarných umění ho nevzali. Teď ho sem poslala armáda, aby si poslechl, co ti lidé říkají.\n\nUprostřed schůze vstal a pustil se do hádky. Na předsedu strany udělala jeho výřečnost takový dojem, že ho na místě pozval, ať vstoupí. Zanedlouho už sám řečnil [[b]]a k věcem, na které nadával nejvíc, patřil mír uzavřený v Paříži.[[/b]]",
+      "zh": "1919年1月，巴黎挤满了来要国界的人。[[link:the-war-is-over-1918]]仗打完了[[/link]]，四个帝国倒了，将近三十个国家的代表坐下来，商量剩下的东西怎么分。战败的国家没有受到邀请，等条约写好了，他们再来签字。\n\n布拉格派去了两个人。一个是总理克拉马日。战争期间，他和拉辛设想过未来的国家，用一位历史学家的话说，那条国界“几乎画到了柏林”。另一个是外交部长贝奈斯。他要得少一些，而且在巴黎待了三年多，知道该去敲谁的门。\n\n2月5日，大国的首脑们叫他们进去。贝奈斯摊开地图，讲了几个小时。他说，德意志人住的那圈边境，国家缺了就活不下去，玻璃厂和纺织厂都在那里。再说，德意志人也没有那么多：奥地利人数出来，波希米亚有二百四十万，捷克人算出来，只有一百五十万。\n\n他接着说，德意志人自己也清楚，他们只能留下，不然德国的大工厂会把他们挤垮。这时，英国首相劳合·乔治问了一个简单的问题。会议记录是这样写的：\n\n[[quote:0]]\n\n[[b]]下一个问题，问的是关税。[[/b]]\n\n贝奈斯保证，不会有人欺压德意志人。克拉马日也想讲几句，据说法国总理克列孟梭打断了他：会成立一个委员会，你可以跟他们讲上几个钟头，现在我们还是喝杯茶吧。\n\n美国的一位专家看出了一点门道。在波希米亚，捷克人要的是历史上的老国界，不管里面住的是谁。在斯洛伐克，他们要的是斯洛伐克人住的地方，不管老国界在哪里。\n\n两样他们都拿到了。4月4日，几个大国很快商定，波希米亚的老国界最省事。据说威尔逊总统听到那里有三百万德意志人，大吃一惊：“马萨里克可从来没跟我说过！”\n\n斯洛伐克这笔账，算在了匈牙利头上。第二年签条约的时候，它丢了大约三分之二的土地，四面的邻居都分到了一块。三百多万匈牙利人没有搬家，就住到了外国。布达佩斯的回答是一句口号：“不，不，决不！”\n\n南边，塞尔维亚人、克罗地亚人和斯洛文尼亚人合成了一个王国，大家干脆叫它南斯拉夫，“南方斯拉夫人的国家”。[[link:a-wrong-turn-1914]]在萨拉热窝开枪的普林西普[[/link]]，要的就是这个。他没能看到，战争结束前半年，他死在布拉格北边的特雷津监狱里。\n\n[[link:where-did-poland-go-1772]]波兰从地图上消失了一百二十三年[[/link]]，现在又回来了，是用三个帝国的碎片拼起来的。市面上有五种钱，有些大城市之间，连直达的火车都没有。\n\n波兰需要一个港口，最合适的是维斯瓦河口的但泽。[[link:the-ambitious-new-king-1306]]从前有一位捷克国王，为了换军队，把它送了出去[[/link]]。如今，那里九成以上的居民是德意志人。3月25日，劳合·乔治给其他几位写了一份警告：\n\n[[quote:1]]\n\n于是他们取了个中间的办法。波兰得到一条通到海边的地带，东普鲁士从此跟德国其他地方断开了。但泽谁也不给，成了一座“自由市”，由国际联盟照看，那是各国新成立的一个组织，本意是防止打仗。劳合·乔治叫大家放心：时间一长，那里的人会像向日葵一样转向华沙。\n\n1919年6月28日，[[link:a-wrong-turn-1914]]萨拉热窝枪响整整五年之后[[/link]]，德国在凡尔赛宫的镜厅里签了字。它只能留十万人的军队，不许有空军。它还得承认，战争造成的损失由它和它的盟友负责，并且要赔钱。赔多少？先付两百亿金马克，剩下的，以后再算。\n\n英国代表团里有个年轻的经济学家，叫凯恩斯，三个星期前就辞职抗议了。他回到家，写了一本书：\n\n[[quote:2]]\n\n凯恩斯嫌这份和约太狠，法国元帅福煦却嫌它太松，他想把军队一直留在莱茵河边。据说，听到签字的消息时，他说了这么一句：\n\n[[quote:3]]\n\n9月，轮到了奥地利。它不许并入德国，[[link:the-vote-they-could-not-cast-1919]]尽管它自己的法律里是这么写的[[/link]]。波希米亚四周的国界，这下写进了条约。\n\n[[b]]捷克斯洛伐克算战胜国，可是它也收到了一张账单。[[/b]]从帝国里分出来的国家，要为自己的解放分摊一笔费用。捷克斯洛伐克的那一份，最多七亿五千万金法郎。\n\n大海它没有分到，倒是分到了一小块港口。德国得在汉堡港租给它一块地方，为期九十九年，好让布拉格的船沿着伏尔塔瓦河和易北河一路开下去，把货交给远洋的轮船。那里有一处港池就叫“伏尔塔瓦港”。租约到2028年才到期。\n\n奥地利签字两天以后，慕尼黑的一家啤酒馆里，一个小党正在开会。台下坐着一个三十岁的上等兵。他是奥地利人，年轻时想当画家，美术学院没有要他。现在，军队派他来听听这些人在讲什么。\n\n听到一半，他站起来跟人吵了一架。党主席觉得他口才了得，当场请他入党。没过多久，他就开始自己登台演讲，[[b]]骂得最凶的题目之一，就是巴黎的这份和约。[[/b]]",
+      "de": "Im Januar 1919 füllte sich Paris mit Leuten, die sich Grenzen abholen wollten. [[link:the-war-is-over-1918]]Der Krieg war vorbei[[/link]], vier Reiche waren gefallen, und Vertreter von fast dreißig Ländern setzten sich zusammen, um zu verteilen, was übrig war. Die Verlierer waren nicht eingeladen. Sie durften kommen, wenn die Verträge zur Unterschrift bereitlagen.\n\nPrag schickte zwei Männer. Der eine war Ministerpräsident Kramář. Im Krieg hatten er und Rašín sich einen künftigen Staat ausgemalt, dessen Grenze, wie ein Historiker sagt, „fast bis Berlin“ reichte. Der andere war Außenminister Beneš. Er verlangte weniger, und nach mehr als drei Jahren in Paris wusste er, an welche Türen man klopfen musste.\n\nAm 5. Februar wurden sie zu den Großmächten hereingerufen. Beneš breitete seine Karte aus und sprach stundenlang. Ohne die Randgebiete, in denen die Deutschen wohnten, könne das Land nicht leben, sagte er: Dort stünden die Glashütten und die Textilfabriken. Und so viele Deutsche seien es gar nicht. Die Österreicher hatten in Böhmen 2,4 Millionen gezählt, die Tschechen kamen auf 1,5 Millionen.\n\nDie Deutschen selbst, fuhr er fort, wüssten genau, dass sie bleiben müssten, denn die großen Fabriken in Deutschland würden sie ruinieren. Da stellte der britische Premierminister Lloyd George eine einfache Frage. Im Protokoll steht es so:\n\n[[quote:0]]\n\n[[b]]Die nächste Frage galt den Zöllen.[[/b]]\n\nBeneš versprach, niemand werde die Deutschen unterdrücken. Auch Kramář wollte etwas sagen, doch der französische Ministerpräsident Clemenceau soll ihn unterbrochen haben: Es werde eine Kommission geben, der könne er ein paar Stunden lang erzählen, und jetzt trinke man besser eine Tasse Tee.\n\nEinem der amerikanischen Experten fiel etwas auf. In Böhmen verlangten die Tschechen die alte historische Grenze, ganz gleich, wer dahinter wohnte. In der Slowakei verlangten sie das Land, in dem Slowaken wohnten, ganz gleich, was die alte Grenze sagte.\n\nSie bekamen beides. Am 4. April einigten sich die Großmächte rasch, dass die alte böhmische Grenze die einfachste sei. Präsident Wilson soll gestaunt haben, als er von den drei Millionen Deutschen hörte: „Das hat mir Masaryk nie gesagt!“\n\nDie Rechnung für die Slowakei ging an Ungarn. Als es im Jahr darauf seinen Vertrag unterschrieb, hatte es rund zwei Drittel seines Gebiets verloren, an Nachbarn auf allen Seiten. Mehr als drei Millionen Ungarn lebten nun im Ausland, ohne umgezogen zu sein. Budapest antwortete mit einer Losung: „Nein, nein, niemals!“\n\nIm Süden hatten sich Serben, Kroaten und Slowenen zu einem Königreich zusammengeschlossen, das man einfach Jugoslawien nannte, „Land der Südslawen“. Genau das hatte [[link:a-wrong-turn-1914]]Princip gewollt, als er in Sarajevo schoss[[/link]]. Er erlebte es nicht mehr: Ein halbes Jahr vor Kriegsende starb er im Gefängnis von Theresienstadt, nördlich von Prag.\n\n[[link:where-did-poland-go-1772]]Polen hatte 123 Jahre auf der Landkarte gefehlt[[/link]], und nun war es wieder da, zusammengesetzt aus Stücken dreier Reiche. Man zahlte mit fünferlei Geld, und zwischen manchen großen Städten fuhr nicht einmal ein direkter Zug.\n\nPolen brauchte einen Hafen, und der nächstliegende war Danzig an der Weichselmündung. [[link:the-ambitious-new-king-1306]]Ein böhmischer König hatte es einst weggegeben[[/link]], um ein Heer zu bekommen. Jetzt waren dort mehr als neun von zehn Menschen Deutsche. Am 25. März schrieb Lloyd George den anderen eine Warnung:\n\n[[quote:1]]\n\nAlso suchte man etwas in der Mitte. Polen bekam einen Landstreifen bis zum Meer, der Ostpreußen vom übrigen Deutschland abschnitt. Danzig bekam keiner. Es wurde eine „Freie Stadt“ unter der Aufsicht des Völkerbunds, eines neuen Vereins der Staaten, der Kriege verhindern sollte. Mit der Zeit, beruhigte Lloyd George die anderen, würden sich die Danziger wie Sonnenblumen nach Warschau drehen.\n\nAm 28. Juni 1919, [[link:a-wrong-turn-1914]]auf den Tag genau fünf Jahre nach Sarajevo[[/link]], unterschrieb Deutschland im Spiegelsaal von Versailles. Es durfte ein Heer von hunderttausend Mann behalten und keine Luftwaffe. Es musste anerkennen, dass es mit seinen Verbündeten für die Schäden des Krieges verantwortlich war, und dafür zahlen. Wie viel? Fürs Erste zwanzig Milliarden Goldmark. Der Rest werde später ausgerechnet.\n\nEin junger Ökonom der britischen Delegation, John Maynard Keynes, war drei Wochen zuvor aus Protest zurückgetreten. Er fuhr nach Hause und schrieb ein Buch darüber:\n\n[[quote:2]]\n\nKeynes fand den Vertrag zu hart. Dem französischen Marschall Foch war er zu weich: Er wollte auf Dauer ein Heer am Rhein stehen lassen. Als er von der Unterzeichnung hörte, soll er gesagt haben:\n\n[[quote:3]]\n\nIm September war Österreich an der Reihe. Es durfte sich Deutschland nicht anschließen, [[link:the-vote-they-could-not-cast-1919]]obwohl es das in sein Gesetz geschrieben hatte[[/link]]. Die Grenze um Böhmen stand nun in einem Vertrag.\n\n[[b]]Die Tschechoslowakei gehörte zu den Siegern, und eine Rechnung bekam sie auch.[[/b]] Die Staaten, die aus dem Reich hervorgegangen waren, sollten zu den Kosten ihrer eigenen Befreiung beitragen. Der tschechoslowakische Anteil war auf 750 Millionen Goldfranken begrenzt.\n\nEin Meer bekam sie nicht, aber ein Stück Hafen. Deutschland musste ihr für neunundneunzig Jahre einen Platz in Hamburg verpachten, damit Schiffe aus Prag Moldau und Elbe hinunterfahren und ihre Ladung an die Überseedampfer übergeben konnten. Eines der Becken dort heißt Moldauhafen. Der Pachtvertrag läuft bis 2028.\n\nZwei Tage nachdem Österreich unterschrieben hatte, hielt eine kleine Partei in einem Münchner Bierlokal eine Versammlung ab. Im Publikum saß ein dreißigjähriger Gefreiter. Er war Österreicher und hatte in jungen Jahren Maler werden wollen, doch die Kunstakademie hatte ihn nicht genommen. Nun hatte ihn die Armee geschickt, damit er sich anhörte, was diese Leute redeten.\n\nMittendrin stand er auf und fing einen Streit an. Der Parteivorsitzende war von seinem Redetalent so beeindruckt, dass er ihn auf der Stelle einlud, beizutreten. Bald hielt er selbst Reden, [[b]]und zu den Dingen, gegen die er am heftigsten wetterte, gehörte der Frieden von Paris.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“Mr. Lloyd George enquired whether the inhabitants of these districts, if offered the choice, would vote for exclusion from the Czechoslovak State or for inclusion. M. Benes replied that they would vote for exclusion […].”",
+          "cz": "„Pan Lloyd George se otázal, zda by obyvatelé těchto okresů, kdyby dostali na vybranou, hlasovali pro vyloučení z československého státu, nebo pro začlenění. Pan Beneš odpověděl, že by hlasovali pro vyloučení […].“",
+          "zh": "“劳合·乔治先生问，如果让这些地区的居民自己选择，他们会投票离开捷克斯洛伐克国家，还是加入。贝奈斯先生回答说，他们会投票离开……”",
+          "de": "„Herr Lloyd George erkundigte sich, ob die Bewohner dieser Bezirke, wenn man ihnen die Wahl ließe, für den Ausschluss aus dem tschechoslowakischen Staat stimmen würden oder für die Eingliederung. Herr Beneš antwortete, sie würden für den Ausschluss stimmen […].“"
+        },
+        "attribution": {
+          "en": "Minutes of the Paris Peace Conference, 5 February 1919",
+          "cz": "Zápis z pařížské mírové konference, 5. února 1919",
+          "zh": "巴黎和会会议记录，1919年2月5日",
+          "de": "Protokoll der Pariser Friedenskonferenz, 5. Februar 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“I cannot conceive any greater cause of future war than that the German people […] should be surrounded by a number of small States […] each of them containing large masses of Germans clamouring for reunion with their native land.”",
+          "cz": "„Neumím si představit větší příčinu budoucí války, než kdyby byl německý národ […] obklopen řadou malých států […], z nichž každý by obsahoval velké masy Němců volajících po opětovném spojení s rodnou zemí.“",
+          "zh": "“德意志民族……四周围着许多小国，每个小国里又有大批德意志人，吵着要跟故土团聚。我想不出，将来还有什么比这更容易引起战争。”",
+          "de": "„Ich kann mir keine größere Ursache für einen künftigen Krieg vorstellen, als dass das deutsche Volk […] von einer Anzahl kleiner Staaten umgeben wäre […], von denen jeder große Massen von Deutschen enthielte, die lautstark die Wiedervereinigung mit ihrem Heimatland fordern.“"
+        },
+        "attribution": {
+          "en": "David Lloyd George, memorandum of 25 March 1919",
+          "cz": "David Lloyd George, memorandum z 25. března 1919",
+          "zh": "戴维·劳合·乔治，1919年3月25日的备忘录",
+          "de": "David Lloyd George, Memorandum vom 25. März 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“If we aim deliberately at the impoverishment of Central Europe, vengeance, I dare predict, will not limp.”",
+          "cz": "„Budeme-li záměrně usilovat o zbídačení střední Evropy, pomsta, troufám si předpovědět, nebude kulhat.“",
+          "zh": "“如果我们存心要让中欧变穷，那么我敢断言，报复的脚步不会慢。”",
+          "de": "„Wenn wir vorsätzlich auf die Verarmung Mitteleuropas hinarbeiten, dann wird die Rache, das wage ich vorauszusagen, nicht hinken.“"
+        },
+        "attribution": {
+          "en": "John Maynard Keynes, The Economic Consequences of the Peace, 1919",
+          "cz": "John Maynard Keynes, Hospodářské důsledky míru, 1919",
+          "zh": "约翰·梅纳德·凯恩斯《和约的经济后果》，1919年",
+          "de": "John Maynard Keynes, Die wirtschaftlichen Folgen des Friedensvertrages, 1919"
+        }
+      },
+      {
+        "text": {
+          "en": "“This is not peace. It is an armistice for twenty years.”",
+          "cz": "„To není mír. To je příměří na dvacet let.“",
+          "zh": "“这不是和平，这是二十年的停战。”",
+          "de": "„Das ist kein Frieden. Das ist ein Waffenstillstand auf zwanzig Jahre.“"
+        },
+        "attribution": {
+          "en": "attributed to Marshal Ferdinand Foch, 1919",
+          "cz": "připisováno maršálu Ferdinandu Fochovi, 1919",
+          "zh": "据说出自费迪南·福煦元帅，1919年",
+          "de": "Marschall Ferdinand Foch zugeschrieben, 1919"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kramarova-vila",
+        "relation": {
+          "en": "The home of Karel Kramář, the prime minister who went to Paris.",
+          "cz": "Dům Karla Kramáře, předsedy vlády, který jel do Paříže.",
+          "zh": "去巴黎谈判的总理克拉马日，家就在这里。",
+          "de": "Das Haus von Karel Kramář, dem Ministerpräsidenten, der nach Paris fuhr."
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "Beneš, who unfolded the map, stands in front of the foreign ministry.",
+          "cz": "Beneš, který rozložil mapu, stojí před ministerstvem zahraničí.",
+          "zh": "摊开地图的贝奈斯，如今站在外交部门前。",
+          "de": "Beneš, der die Karte ausbreitete, steht vor dem Außenministerium."
+        }
+      },
+      {
+        "slug": "wilsonova-socha-vrchlickeho-sady",
+        "relation": {
+          "en": "President Wilson, who is said to have been surprised by the three million Germans.",
+          "cz": "Prezident Wilson, kterého prý tři miliony Němců překvapily.",
+          "zh": "威尔逊总统，据说那三百万德意志人让他吃了一惊。",
+          "de": "Präsident Wilson, den die drei Millionen Deutschen überrascht haben sollen."
+        }
+      },
+      {
+        "slug": "holesovice-docks",
+        "relation": {
+          "en": "Prague's own river port, at the other end of the route to Hamburg.",
+          "cz": "Pražský říční přístav na druhém konci cesty do Hamburku.",
+          "zh": "布拉格自己的河港，通往汉堡的水路，另一头就在这里。",
+          "de": "Prags eigener Flusshafen, am anderen Ende des Wegs nach Hamburg."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Paris, 5 February 1919. Beneš points at the border and Lloyd George asks his question. Kramář, with a map of his own, is waiting to speak; Wilson listens, and Clemenceau in his grey gloves would rather have tea.",
+        "cz": "Paříž 5. února 1919. Beneš ukazuje na hranici a Lloyd George klade svou otázku. Kramář s vlastní mapou čeká na slovo, Wilson poslouchá a Clemenceau v šedých rukavicích by si raději dal čaj.",
+        "zh": "1919年2月5日，巴黎。贝奈斯指着国界，劳合·乔治正在提问。克拉马日拿着自己的地图，等着插话；威尔逊在听，戴灰手套的克列孟梭只想喝茶。",
+        "de": "Paris, 5. Februar 1919. Beneš zeigt auf die Grenze, und Lloyd George stellt seine Frage. Kramář wartet mit seiner eigenen Karte darauf, etwas zu sagen; Wilson hört zu, und Clemenceau in grauen Handschuhen hätte lieber Tee."
+      }
+    ],
+    "images": [
+      "/history/drawing-maps-in-paris-1919.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Paris_Peace_Conference_(1919%E2%80%931920)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1919",
+          "description": {
+            "en": "The end of Austria-Hungary: the Treaty of Saint-Germain (The Great War, YouTube)",
+            "cz": "Konec Rakouska-Uherska: smlouva ze Saint-Germain (The Great War, YouTube, anglicky)",
+            "zh": "奥匈帝国的终结：圣日耳曼条约（The Great War，YouTube，英语）",
+            "de": "Das Ende Österreich-Ungarns: der Vertrag von Saint-Germain (The Great War, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=ERdLrzAEv3w"
+        },
+        {
+          "label": "1918",
+          "description": {
+            "en": "The collapse of Austria-Hungary on the map, day by day (EmperorTigerstar, YouTube)",
+            "cz": "Rozpad Rakouska-Uherska na mapě den po dni (EmperorTigerstar, YouTube, anglicky)",
+            "zh": "地图上的奥匈帝国解体，一天一天看（EmperorTigerstar，YouTube，英语）",
+            "de": "Der Zerfall Österreich-Ungarns auf der Karte, Tag für Tag (EmperorTigerstar, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=BdAzbjMdhnk"
+        },
+        {
+          "label": "5 February 1919",
+          "description": {
+            "en": "Beneš before the great powers, the original minutes (US Office of the Historian)",
+            "cz": "Beneš před velmocemi, původní zápis (Office of the Historian, USA, anglicky)",
+            "zh": "贝奈斯在大国面前发言的原始会议记录（美国国务院历史文献办公室，英语）",
+            "de": "Beneš vor den Großmächten, das Originalprotokoll (Office of the Historian, USA, englisch)"
+          },
+          "url": "https://history.state.gov/historicaldocuments/frus1919Parisv03/d60"
+        },
+        {
+          "label": "Moldauhafen",
+          "description": {
+            "en": "The Czech corner of the port of Hamburg (Wikipedia)",
+            "cz": "Český kout hamburského přístavu (Wikipedie, anglicky)",
+            "zh": "汉堡港里属于捷克的角落（维基百科，英语）",
+            "de": "Die tschechische Ecke des Hamburger Hafens (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Moldauhafen"
+        }
+      ]
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

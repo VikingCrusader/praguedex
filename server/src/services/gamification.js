@@ -1014,7 +1014,7 @@ const ITALIAN_EMBASSY = "thun-hohenstejnsky-palac";
 // Heydrich's sites were left out on purpose: they belong to Operation
 // Anthropoid, and this one is about living side by side (user agreed).
 const GERMAN_SLUGS = [
-  "saxon-house-1782424496089", "slovansky-dum", "state-opera", "maly-berlin",
+  "saxon-house-1782424496089", "slovansky-dum", "state-opera", "exilove-sidlo-spd-karlin", "maly-berlin", "socha-edvarda-benese",
   "lobkovick-palace-german-embassy-1782395580834", "quo-vadis-trabant",
   "fragment-berlinske-zdi-strasnice", "goethe-institut-prag",
 ];
@@ -2335,10 +2335,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Němcům je nesrozumitelné „české vesnice“, nám „španělské“. Čas to prozkoumat.",
     flavor_zh: "德国人把看不懂的东西叫“波希米亚村庄”，那就去看个明白。",
     flavor_de: "Für Deutsche ist alles Unverständliche „böhmische Dörfer“. Zeit, sie dir anzusehen.",
-    description: "Complete the Poříčí pack and check in at Saxon House, the Slavonic House, the State Opera, Malý Berlín, the Lobkowicz Palace (German Embassy), Quo Vadis, the Berlin Wall fragment in Strašnice and the Goethe-Institut.",
-    description_cz: "Dokončete balíček Poříčí a přihlaste se u Saského domu, Slovanského domu, Státní opery, Malého Berlína, Lobkovického paláce (německého velvyslanectví), sochy Quo Vadis, fragmentu Berlínské zdi ve Strašnicích a Goethe-Institutu.",
-    description_zh: "集齐泊日奇卡包，并在萨克森之家、斯拉夫宫、布拉格国家歌剧院、小柏林、洛布科维奇宫（德国大使馆）、长腿特拉比、斯特拉什尼采柏林墙残片和布拉格歌德学院打卡。",
-    description_de: "Vervollständige das Paket Poříčí und checke ein im Sächsischen Haus, im Slawischen Haus, in der Staatsoper, im Malý Berlín, im Palais Lobkowicz (Deutsche Botschaft), bei Quo Vadis, am Fragment der Berliner Mauer in Strašnice und im Goethe-Institut.",
+    description: "Complete the Poříčí pack and check in at Saxon House, the Slavonic House, the State Opera, the house of the German Social Democrats in Exile in Karlín, Malý Berlín, the Edvard Beneš statue, the Lobkowicz Palace (German Embassy), Quo Vadis, the Berlin Wall fragment in Strašnice and the Goethe-Institut.",
+    description_cz: "Dokončete balíček Poříčí a přihlaste se u Saského domu, Slovanského domu, Státní opery, exilového sídla německé sociální demokracie v Karlíně, Malého Berlína, sochy Edvarda Beneše, Lobkovického paláce (německého velvyslanectví), sochy Quo Vadis, fragmentu Berlínské zdi ve Strašnicích a Goethe-Institutu.",
+    description_zh: "集齐泊日奇卡包，并在萨克森之家、斯拉夫宫、布拉格国家歌剧院、德国社民党流亡总部旧址、小柏林、爱德华·贝奈斯雕像、洛布科维奇宫（德国大使馆）、长腿特拉比、斯特拉什尼采柏林墙残片和布拉格歌德学院打卡。",
+    description_de: "Vervollständige das Paket Poříčí und checke ein im Sächsischen Haus, im Slawischen Haus, in der Staatsoper, am Exilsitz der SPD in Karlín, im Malý Berlín, am Edvard-Beneš-Denkmal, im Palais Lobkowicz (Deutsche Botschaft), bei Quo Vadis, am Fragment der Berliner Mauer in Strašnice und im Goethe-Institut.",
     difficulty: "hard",
     check: ({ checkedSlugs = [], completedPackSlugs = [] }) =>
       GERMAN_PACKS.every((s) => completedPackSlugs.includes(s)) && GERMAN_SLUGS.every((s) => checkedSlugs.includes(s)),

@@ -305,7 +305,7 @@ export const PACKS = [
       'karlinska-kasarna', 'karlinska-synagoga', 'church-st-cyril-methodius-karlin', 'main-point-karlin',
       'corso-karln-1782667255750', 'palac-karlin', 'forum-karlin', 'afi-karlin-butterfly', 'lyckovo-namesti-inteligence',
       'zakladni-skola-lyckovo-namesti', 'cesky-rozhlas-stredni-cechy', 'invalidovna-1782562891060', 'futurama-business-park',
-      'lilith-david-cerny', 'hotel-olympik',
+      'lilith-david-cerny', 'hotel-olympik', 'exilove-sidlo-spd-karlin',
     ],
   }),
   pack({
@@ -437,6 +437,7 @@ export const PACKS = [
     members: [
       'zbraslavsky-zamek', 'kostel-svateho-jakuba-vetsiho-zbraslav', 'pomnik-obetem-1-svetove-valky-zbraslav',
       'kostel-svateho-havla-zbraslav', 'karluv-stanek', 'vila-vladislava-vancury', 'ottova-vila-zbraslav',
+      'byvaly-hotel-ritz-zbraslav',
       'most-zavodu-miru', 'praha-zbraslav-nadrazi', 'zbraslavske-namesti', 'zvonarna-manousek-zbraslav',
       'storchova-vila', 'klasterni-pivovar-zbraslav', 'myslivna-zbraslav', 'vila-plana-ruze',
     ],

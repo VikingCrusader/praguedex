@@ -578,11 +578,23 @@ hundred_spires: a crowded skyline of many different towers squeezed shoulder to 
 dolce_vita: a small Prague street corner turned Italian, large and filling the square: a Baroque house front with green shutters and a little balcony, an Italian tricolour flag (three vertical stripes, green, white and red, no letters) hanging from it, and on the cobbles in front a tiny café table with a steaming espresso cup and a plate of spaghetti; behind the rooftops a red-tiled Baroque dome, so it is clearly Prague, not Rome.
 ```
 
-### Group 55: Böhmische Dörfer, done (2026-11-19)
+### Group 55: Böhmische Dörfer, redrawn (2026-12-28)
 
 The first idea (a village under a magnifying glass, after the saying) was
 dropped by the user: with a German flag on it the joke no longer works, so the
 icon shows the achievement's real subject, Czechs and Germans as neighbours.
+
+**Redrawn 2026-12-28.** The first icon (2026-11-19: two neighbours handing
+each other a dumpling and a pretzel across a lane) was dropped by the user:
+too friendly for a story that also tells of the occupation and the expulsion,
+and too busy. The new one is neutral: one roof, two flags, two directions.
+Cropped to (62, 106, 962, 1006) of 1024.
+
+```
+bohmische_dorfer: one small old Bohemian village house, seen straight from the front, simple and symmetrical, in the lower half of the square: parchment-coloured walls, one steep brick-red tiled roof, two identical wooden doors side by side. From the ridge rise two flagpoles of the same height, close together in the middle. Two large flags of the same size fill the upper half and fly in opposite directions: left the Czech flag (white over red, blue triangle with its base along the pole), right the German flag (black, red, gold). Calm and neutral; no people, no food. Plain deep navy background.
+```
+
+The dropped first version:
 
 ```
 bohmische_dorfer: two old Prague houses, large and filling the square, leaning towards each other across a very narrow cobbled lane so their top windows almost touch; from the left window hangs a Czech flag (two horizontal stripes, white on top and red below, with a blue triangle pointing in from the pole side), from the right window a German flag (three horizontal stripes, black, red and gold); a neighbour leans out of each window and they hand each other a plate across the gap, a Czech dumpling going one way and a pretzel the other; behind and between the roofs the silhouette of Prague Castle with St Vitus' spires. No letters, words or labels anywhere in the picture.

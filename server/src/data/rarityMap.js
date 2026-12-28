@@ -216,6 +216,7 @@ export const SLUG_RARITY = {
   // ── Karlín / Smíchov batch (2026-07) ────────────────────────────────────
   'danube-house':                 'epic',  // River City Prague office tower, LEED renovation
   'main-point-karlin':            'epic',  // curved office building, first LEED Platinum in CEE
+  'exilove-sidlo-spd-karlin':      'rare',  // 1933-38 headquarters of the German SPD in exile (Sopade), Brandt's plaque 1990
   'karlinska-synagoga':           'epic',  // 1861 synagogue, now a Hussite church, off Jewish Quarter
   'palac-ferra':                  'epic',  // 1928 functionalist iron-trade office palace, Na Florenci
   'masarycka-building':           'epic',  // Zaha Hadid Architects, golden fins, above Masaryk station
@@ -610,6 +611,7 @@ export const SLUG_RARITY = {
   'lom-zbraslav':                  'rare',     // working quarry since ~1900, now KÁMEN Zbraslav
   'pomnik-obetem-1-svetove-valky-zbraslav': 'rare', // 1921-1928 Zbraslav WWI memorial, J. F. Žák sculpture
   'kostel-svateho-jakuba-vetsiho-zbraslav': 'epic', // pre-monastery chapel turned Přemyslid royal burial church
+  'byvaly-hotel-ritz-zbraslav':    'rare',     // 1923-24 hotel built by the spy Emanuel Voska, home for refugees from Germany from 1933
   'ottova-vila-zbraslav':          'superior', // 1909-11 Art Nouveau villa, publisher Jan Otto, Nazi/socialist seizure
   'karluv-stanek':                 'rare',     // 1870s pavilion commemorating a Charles IV legend, Havlín hill
   'kostel-svateho-havla-zbraslav': 'superior', // Romanesque church, first mentioned 1115, now a cemetery chapel

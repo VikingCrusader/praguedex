@@ -2429,20 +2429,28 @@ Das Palais wurde in den 1620er-Jahren für Albrecht von Wallenstein gebaut, eine
 
 It was built between 1927 and 1930 by the architect Otakar Novotný for the Mánes Union of Fine Arts, the leading Czech artists' society, named after the painter Josef Mánes. Its long, light body rests on concrete piers over the water, and at one end it joins the Šítkov water tower, a stout tower that once pumped river water to the fountains of the New Town and has stood here in one form or another since the 15th century. The meeting of a plain white modernist box and an old tower with an onion-shaped Baroque top is the whole point of the building. Between the wars the gallery was a centre of the Czech avant-garde, linking Prague artists with modern art across Europe.
 
+In the spring of 1934 it held an international exhibition of caricatures, among them photomontages by John Heartfield, who had fled from Berlin. His Hitler, with a belly full of coins, stood in the window facing the street. The German legation protested, and the police took seven works away; more protests followed, and five more went. It was the best advertisement imaginable. So many people came to see what was left that the exhibition was extended twice.
+
 🎁 Bonus: Building right over a river has its drawbacks. The great flood of 2002 swept through the lower floor, and the gallery had to be repaired before it could reopen. It still shows contemporary art today, with the Vltava flowing directly beneath the exhibition rooms.`,
       cz: `Galerie Mánes je bílá funkcionalistická budova natažená přes boční rameno Vltavy vedle Slovanského ostrova, přimknutá ke staré renesanční vodárenské věži. Pražští architekti meziválečné doby se zjevně neostýchali míchat staletí.
 
 Postavil ji v letech 1927 až 1930 architekt Otakar Novotný pro Spolek výtvarných umělců Mánes, přední sdružení českých umělců, pojmenované po malíři Josefu Mánesovi. Její dlouhé, lehké tělo spočívá na betonových pilířích nad vodou a na jednom konci se napojuje na Šítkovskou vodárenskou věž, mohutnou věž, která kdysi čerpala říční vodu do novoměstských kašen a v té či oné podobě tu stojí od 15. století. Setkání prosté bílé modernistické krabice se starou věží s cibulovitou barokní bání je celou podstatou stavby. Mezi válkami byla galerie centrem české avantgardy a propojovala pražské umělce s moderním uměním celé Evropy.
+
+Na jaře 1934 tu byla mezinárodní výstava karikatur a na ní i fotomontáže Johna Heartfielda, který uprchl z Berlína. Jeho Hitler s břichem plným mincí visel ve výloze do ulice. Německé vyslanectví protestovalo a policie odnesla sedm děl; přišly další protesty a zmizelo dalších pět. Lepší reklamu si nešlo přát. Na to, co zbylo, se přišlo podívat tolik lidí, že výstavu dvakrát prodloužili.
 
 🎁 Bonus: Stavět přímo nad řekou má své stinné stránky. Velká povodeň roku 2002 se prohnala spodním podlažím a galerie musela být opravena, než se mohla znovu otevřít. Současné umění tu vystavuje dodnes a Vltava teče přímo pod výstavními sály.`,
       zh: `马奈斯画廊是一栋白色的功能主义建筑，横跨在斯拉夫岛旁伏尔塔瓦河的一条支流上，紧贴着一座古老的文艺复兴时期水塔。看得出来，两次大战之间的布拉格建筑师们并不忌讳把几个世纪混搭在一起。
 
 它由建筑师奥塔卡尔·诺沃特尼在1927年至1930年间为马奈斯美术家协会建造，这是捷克最重要的艺术家团体，以画家约瑟夫·马奈斯命名。修长轻盈的楼身架在水面上的混凝土墩柱上，一端连着希特科夫水塔，这座敦实的塔楼过去负责把河水抽到新城的喷泉里，从15世纪起就以这样那样的形式立在这里。一个朴素的白色现代主义方盒子，和一座顶着巴洛克洋葱顶的老塔相遇，这正是整栋建筑的要义所在。两次大战之间，画廊是捷克先锋艺术的中心，把布拉格的艺术家和整个欧洲的现代艺术连在了一起。
 
+1934年春天，这里办了一场国际漫画展，展品里有约翰·哈特菲尔德的照片拼贴，他是从柏林逃来的。他拼的希特勒肚子里装满金币，就摆在临街的橱窗里。德国使馆提出抗议，警察摘走了七件作品；抗议接着来，又摘走五件。这简直是最好的广告：赶来看剩下那些画的人太多，展览延期了两次。
+
 🎁 彩蛋：直接把房子盖在河上自有它的麻烦。2002年的大洪水冲过了底层，画廊修好之后才得以重新开放。如今它仍在展出当代艺术，伏尔塔瓦河就从展厅正下方流过。`,
       de: `Die Galerie Mánes ist ein weißer funktionalistischer Bau, der sich neben der Slawischen Insel über einen Seitenarm der Moldau spannt und sich um einen alten Renaissance-Wasserturm legt. Prags Architekten der Zwischenkriegszeit hatten offensichtlich keine Scheu, Jahrhunderte zu mischen.
 
 Erbaut wurde sie 1927 bis 1930 von dem Architekten Otakar Novotný für den Verein bildender Künstler Mánes, die führende tschechische Künstlervereinigung, benannt nach dem Maler Josef Mánes. Ihr langer, leichter Baukörper ruht auf Betonpfeilern über dem Wasser und schließt an einem Ende an den Šítkov-Wasserturm an, einen wuchtigen Turm, der einst Flusswasser zu den Brunnen der Neustadt pumpte und in der einen oder anderen Form seit dem 15. Jahrhundert hier steht. Die Begegnung einer schlichten weißen modernistischen Kiste mit einem alten Turm mit zwiebelförmiger Barockhaube ist der ganze Sinn des Gebäudes. Zwischen den Kriegen war die Galerie ein Zentrum der tschechischen Avantgarde und verband Prager Künstler mit der modernen Kunst in ganz Europa.
+
+Im Frühjahr 1934 zeigte sie eine internationale Karikaturenausstellung, darunter Fotomontagen von John Heartfield, der aus Berlin geflohen war. Sein Hitler mit dem Bauch voller Münzen stand im Schaufenster zur Straße. Die deutsche Gesandtschaft protestierte, und die Polizei holte sieben Werke ab; weitere Proteste folgten, und fünf weitere verschwanden. Eine bessere Werbung hätte man sich nicht wünschen können. So viele Leute wollten sehen, was übrig war, dass die Ausstellung zweimal verlängert wurde.
 
 🎁 Bonus: Direkt über einem Fluss zu bauen, hat seine Nachteile. Das große Hochwasser von 2002 fegte durch das Untergeschoss, und die Galerie musste repariert werden, bevor sie wieder öffnen konnte. Sie zeigt bis heute zeitgenössische Kunst, und die Moldau fließt direkt unter den Ausstellungsräumen hindurch.`,
     },
@@ -5629,6 +5637,131 @@ Gebaut wurde sie für die jüdische Gemeinde von Karlín, damals eine selbständ
 Nach dem Krieg wurde das Gebäude der stark geschrumpften Prager jüdischen Gemeinde zurückgegeben, die es weder nutzen noch erhalten konnte, und 1950 wurde es an die Tschechoslowakische Hussitische Kirche verkauft. Seitdem dient es als hussitische Kirche, und so erzählen der Davidstern außen und die christlichen Gottesdienste innen die ganze Geschichte des 20. Jahrhunderts in einem einzigen Gebäude.
 
 🎁 Bonus: Für die meisten Besucher endet das jüdische Prag am Rand der Josefstadt. Die Synagoge in Karlín erinnert daran, dass jüdisches Leben sich einst quer durch die ganze Stadt zog, bis in ihre Vororte und Industriestädte, lange bevor diese Städte zu Prag gehörten.`,
+    },
+  },
+  // Two bunkers of the 1930s for the History card the-planes-were-our-own-1936
+  // (coordinates by the user, 2026-12-28): the biggest fort on the border and
+  // the restored bunker of the Prague Line.
+  {
+    name: 'Stachelberg Fortress',
+    slug: 'tvrz-stachelberg',
+    localizedNames: { cz: 'Dělostřelecká tvrz Stachelberg', zh: '施塔赫尔贝格要塞', de: 'Festung Stachelberg' },
+    labels: ['castle and fortress', 'world-wars', 'museum', 'outside'],
+    coordinates: { lat: 50.630486737888575, lng: 15.912031113170753 },
+    rarity: 'epic',
+    xpReward: 50,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Stachelberg_(d%C4%9Blost%C5%99eleck%C3%A1_tvrz)',
+    description: {
+      en: `On a grassy ridge above the village of Babí stands a grey block of concrete the size of a house. It looks finished and ready for anything. It is the only big bunker of this fort that ever was. The rest of the greatest artillery fortress in Czechoslovakia is a set of holes in the ground, and they are splendid holes.
+
+The mountains leave a gap here between the Krkonoše and Silesia, and armies have been marching through it for centuries. In 1936 the generals chose this hill to close it. Work began in October 1937, with fifteen hundred men in three shifts, day and night. The plan was for twelve big bunkers, most of them joined underground, with ten howitzers, a power station, barracks for hundreds of men and enough supplies to hold out for two months. In a single year they dug three and a half kilometres of tunnels and halls, up to fifty-two metres below the grass. Only about a tenth of it had been lined with concrete when mobilisation stopped the work in September 1938. Soldiers from Trutnov moved into the building site and made ready to defend it. A few days later the Munich Agreement gave the whole region to Germany. The army left without a battle for the fort, and the tunnels were left to fill with water.
+
+After the war nobody knew what to do with it. In 1966 the one finished bunker was used to store more than a hundred tonnes of poison, meant for the Colorado beetle. A handful of volunteers turned up in 1988, cleared the poison out and opened a museum in 1993. In 2000 the water broke through a cave-in and began to run off by itself, and a year later the first visitors walked into the depths.
+
+🎁 Bonus: The underground tour needs a ticket, warm clothes and good shoes, because it is about seven degrees down there all year. The lookout tower next door costs nothing. It is called Eliška, after Queen Elizabeth Richeza, who was born in Poland and wore the crown of Bohemia: a friendlier way of dealing with a border.`,
+      cz: `Na travnatém hřbetu nad vesnicí Babí stojí šedý kvádr betonu velký jako dům. Vypadá hotově a připraveně na všechno. Je to jediný velký srub téhle tvrze, který se podařilo dokončit. Zbytek největší dělostřelecké tvrze v Československu tvoří díry v zemi, a jsou to díry nádherné.
+
+Hory tu mezi Krkonošemi a Slezskem nechávají mezeru a armády jí procházely po staletí. V roce 1936 vybrali generálové tenhle kopec, aby ji zavřeli. Stavět se začalo v říjnu 1937, patnáct set dělníků na tři směny, ve dne v noci. V plánu bylo dvanáct velkých srubů, většinou propojených pod zemí, deset houfnic, elektrárna, kasárna pro stovky mužů a zásoby na dva měsíce obléhání. Za jediný rok tu vylámali tři a půl kilometru chodeb a sálů, až dvaapadesát metrů pod trávou. Vybetonovat stihli asi desetinu, když práce v září 1938 zastavila mobilizace. Vojáci z Trutnova obsadili staveniště a chystali se ho bránit. O pár dní později připadl celý kraj podle mnichovské dohody Německu. Armáda odešla bez boje o pevnost a chodby zůstaly napospas vodě.
+
+Po válce si s tvrzí nikdo nevěděl rady. V roce 1966 uložili do jediného hotového srubu přes sto tun jedu na mandelinku bramborovou. V roce 1988 přišla hrstka nadšenců, jed vyklidila a v roce 1993 otevřela muzeum. V roce 2000 si voda sama prorazila cestu závalem a začala odtékat. O rok později vstoupili do hlubin první návštěvníci.
+
+🎁 Bonus: Na prohlídku podzemí potřebujete vstupenku, teplé oblečení a pevné boty, protože je tam celý rok kolem sedmi stupňů. Rozhledna hned vedle je zadarmo. Jmenuje se Eliška podle královny Elišky Rejčky, která se narodila v Polsku a nosila českou korunu. I tak se dá naložit s hranicí.`,
+      zh: `在巴比村上方长满青草的山脊上，立着一大块灰色的混凝土，有一栋房子那么大。它看上去早就完工了，什么都不怕。其实，整座要塞里的大碉堡，只建成了这一座。捷克斯洛伐克最大的炮兵要塞，剩下的部分是地底下的一堆洞，不过，那是一堆非常壮观的洞。
+
+克尔科诺谢山和西里西亚之间，群山在这里留了个缺口，几百年来，军队总从这里进进出出。1936年，将军们选中这座山，要把缺口堵上。1937年10月动工，一千五百个工人分三班，日夜不停。按计划，这里要有十二座大碉堡，大多在地下相通，配上十门榴弹炮，还有发电站、几百人的营房，存粮和弹药够撑两个月。只用了一年，他们就挖出三公里半的隧道和大厅，最深的地方在草地下五十二米。混凝土才浇了一成左右，1938年9月，全国总动员，工程停了下来。特鲁特诺夫的士兵进驻工地，准备死守。几天以后，《慕尼黑协定》把这一带整个划给了德国。军队没有打要塞保卫战就撤走了，隧道慢慢灌满了水。
+
+战后，谁也不知道该拿它怎么办。1966年，那座唯一建成的碉堡里，存进了一百多吨毒药，原本是用来对付马铃薯甲虫的。1988年来了一小群爱好者，他们清走毒药，1993年开了博物馆。2000年，积水自己冲开塌方，流了出去。第二年，第一批游客走进了地底。
+
+🎁 彩蛋：参观地下要买票，还要穿暖和的衣服和结实的鞋，下面一年到头都是七度左右。旁边的瞭望塔不要钱。塔的名字叫埃利什卡，纪念的是王后伊丽莎白·里切扎，她生在波兰，戴的是波希米亚的王冠。跟邻国打交道，原来也可以用这种办法。`,
+      de: `Auf einem grasbewachsenen Höhenrücken über dem Dorf Babí steht ein grauer Betonblock, groß wie ein Haus. Er sieht fertig aus und auf alles gefasst. Er ist das einzige große Werk dieser Festung, das je vollendet wurde. Der Rest der größten Artilleriefestung der Tschechoslowakei besteht aus Löchern im Boden, und es sind großartige Löcher.
+
+Zwischen dem Riesengebirge und Schlesien lassen die Berge hier eine Lücke, durch die seit Jahrhunderten Heere zogen. 1936 wählten die Generäle diesen Hügel, um sie zu schließen. Im Oktober 1937 begann der Bau, mit fünfzehnhundert Mann in drei Schichten, Tag und Nacht. Geplant waren zwölf große Werke, die meisten unter der Erde verbunden, dazu zehn Haubitzen, ein Kraftwerk, Kasernen für Hunderte von Männern und Vorräte für zwei Monate Belagerung. In einem einzigen Jahr brachen sie dreieinhalb Kilometer Gänge und Säle aus dem Fels, bis zu zweiundfünfzig Meter unter dem Gras. Erst etwa ein Zehntel war betoniert, als die Mobilmachung im September 1938 die Arbeit beendete. Soldaten aus Trautenau besetzten die Baustelle und bereiteten sich darauf vor, sie zu verteidigen. Wenige Tage später sprach das Münchner Abkommen die ganze Gegend Deutschland zu. Die Armee zog ab, ohne dass um die Festung gekämpft worden wäre, und die Gänge liefen voll Wasser.
+
+Nach dem Krieg wusste niemand etwas mit ihr anzufangen. 1966 lagerte man in dem einen fertigen Werk mehr als hundert Tonnen Gift gegen den Kartoffelkäfer ein. 1988 kam eine Handvoll Freiwilliger, räumte das Gift aus und eröffnete 1993 ein Museum. Im Jahr 2000 brach das Wasser von selbst durch einen Einsturz und begann abzulaufen. Ein Jahr später stiegen die ersten Besucher in die Tiefe.
+
+🎁 Bonus: Für die Führung unter Tage braucht man eine Eintrittskarte, warme Kleidung und feste Schuhe, denn dort unten hat es das ganze Jahr etwa sieben Grad. Der Aussichtsturm nebenan kostet nichts. Er heißt Eliška, nach Königin Elisabeth Richza, die in Polen geboren wurde und die böhmische Krone trug. Auch so kann man mit einer Grenze umgehen.`,
+    },
+  },
+  {
+    name: 'Smečno Bunker (Prague Line)',
+    slug: 'vojensky-skanzen-smecno',
+    localizedNames: { cz: 'Vojenský skanzen Smečno', zh: '斯梅奇诺碉堡（布拉格线）', de: 'Bunker Smečno (Prager Linie)' },
+    labels: ['castle and fortress', 'world-wars', 'museum', 'outside'],
+    coordinates: { lat: 50.18828956624676, lng: 14.033062799070354 },
+    rarity: 'superior',
+    xpReward: 30,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Pra%C5%BEsk%C3%A1_%C4%8D%C3%A1ra',
+    description: {
+      en: `Most castle gardens have a summer house by the wall. The one in Smečno has a bunker. It is small and squat, and its front wall is up to a metre and twenty thick. It was built to keep enemy guns away from Prague, and in the end it was rescued by its neighbours, a few Baroque statues.
+
+It belonged to the Prague Line, a chain of more than eight hundred small bunkers that curved around the capital from the west, from Mělník to Slapy. Work on the line began in the summer of 1936. If the border fell, the line was to slow the enemy down and keep the city out of range of his artillery. This bunker, number 41 of its section, was one of those ordered in 1937. In September 1938 it stood armed and ready, and nobody attacked it. After the occupation the Germans feared that the Czechs might use the bunkers in an uprising, and in June 1939 they had them blown up one after another. This one was due on Friday the 23rd. The mayor asked for some other way, because the blast would have damaged the castle and the statues. So the bunker was packed with stone, the stone was drowned in mortar, and the openings were sealed with concrete.
+
+Around 1990 an enthusiast called Jan Krinke set about it with a pneumatic drill. He cut out the filling, then spent years looking for the original equipment in army stores, until it was the first bunker of its kind in the country to look as it had in 1938. Volunteers look after it now, together with a yard of old military vehicles.
+
+🎁 Bonus: The museum opens from May to October, usually on Saturdays, and charges a small fee. Ring before you set out: visitors keep finding the gate shut. It is, after all, a bunker, and keeping people out is the one thing it was really built for.`,
+      cz: `Ve většině zámeckých zahrad stojí u zdi altán. Ve Smečně tam mají bunkr. Je malý, podsaditý a jeho čelní stěna měří až metr dvacet. Postavili ho, aby držel nepřátelská děla dál od Prahy, a nakonec ho zachránili sousedé, pár barokních soch.
+
+Patřil k Pražské čáře, řetězu více než osmi set malých bunkrů, který obepínal hlavní město od západu, od Mělníka až ke Slapům. Stavět se začala v létě 1936. Kdyby padla hranice, měla nepřítele zdržet a udržet město mimo dostřel jeho dělostřelectva. Tenhle bunkr, číslo 41 svého úseku, patří k těm, které se zadaly v roce 1937. V září 1938 tu stál vyzbrojený a připravený a nikdo na něj nezaútočil. Po okupaci se Němci báli, že by bunkry mohly posloužit při povstání, a v červnu 1939 je dávali jeden po druhém odstřelit. Na tenhle mělo dojít v pátek 23. Starosta požádal o jiný způsob, protože výbuch by poškodil zámek i sochy. A tak bunkr naplnili kamenem, kámen zalili maltou a otvory zabetonovali.
+
+Kolem roku 1990 se do něj pustil nadšenec Jan Krinke se sbíječkou. Vysekal výplň a pak roky sháněl po armádních skladech původní vybavení, až byl z bunkru první svého druhu v zemi, který vypadal jako v roce 1938. Dnes se o něj starají dobrovolníci, a s ním i o dvůr plný staré vojenské techniky.
+
+🎁 Bonus: Muzeum mívá otevřeno od května do října, většinou v sobotu, a vybírá malé vstupné. Než vyrazíte, zavolejte. Návštěvníci tu znovu a znovu stojí před zavřenou branou. Je to konec konců bunkr a nepouštět lidi dovnitř je to jediné, k čemu ho opravdu postavili.`,
+      zh: `城堡花园的墙边，一般有座凉亭。斯梅奇诺的墙边，是一座碉堡。它又矮又敦实，正面的墙最厚有一米二。修它是为了不让敌人的大炮靠近布拉格，到头来，救了它的却是旁边的几尊巴洛克雕像。
+
+它属于“布拉格线”。八百多座小碉堡，从梅尔尼克排到斯拉皮，在西边围着首都绕了半圈。这条线1936年夏天动工，万一边境失守，就靠它拖住敌人，让大炮打不到城里。这一座是本段的四十一号，属于1937年开工的那一批。1938年9月，它架好了枪，等着，没有人来进攻。德国占领以后，怕捷克人起义时用上这些碉堡，1939年6月开始一座接一座地炸。轮到这一座，是23日，星期五。镇长请求换个办法，因为一炸，城堡和雕像也要遭殃。于是，碉堡里塞满了石头，石头缝里灌了灰浆，洞口用混凝土封死。
+
+1990年前后，一个叫扬·克林克的爱好者，拿着风镐来了。他把里面填的东西一点点凿出来，又花了好些年，到军队的仓库里找原来的装备。最后，它成了全国同类碉堡里第一座恢复成1938年模样的。现在照看它的是一群志愿者，旁边还有一院子老军车。
+
+🎁 彩蛋：博物馆5月到10月开放，一般是星期六，要收一点门票。出发前先打个电话，常有人大老远跑来，却发现大门关着。它毕竟是座碉堡，不让人进去，本来就是它的本职工作。`,
+      de: `In den meisten Schlossgärten steht an der Mauer ein Pavillon. In Smečno steht dort ein Bunker. Er ist klein und gedrungen, und seine Vorderwand ist bis zu einen Meter zwanzig dick. Gebaut wurde er, um feindliche Geschütze von Prag fernzuhalten, und gerettet haben ihn am Ende seine Nachbarn, ein paar Barockstatuen.
+
+Er gehörte zur Prager Linie, einer Kette von mehr als achthundert kleinen Bunkern, die sich im Westen um die Hauptstadt zog, von Mělník bis Slapy. Im Sommer 1936 begann der Bau. Fiel die Grenze, sollte die Linie den Feind aufhalten und die Stadt außer Reichweite seiner Artillerie halten. Dieser Bunker, Nummer 41 seines Abschnitts, gehört zu denen, die 1937 in Auftrag gingen. Im September 1938 stand er bewaffnet bereit, und niemand griff ihn an. Nach der Besetzung fürchteten die Deutschen, die Tschechen könnten die Bunker bei einem Aufstand nutzen, und ließen im Juni 1939 einen nach dem anderen sprengen. Dieser war am Freitag, dem 23., an der Reihe. Der Bürgermeister bat um einen anderen Weg, denn die Sprengung hätte auch das Schloss und die Statuen beschädigt. Also füllte man den Bunker mit Steinen, goss Mörtel darüber und verschloss die Öffnungen mit Beton.
+
+Um 1990 machte sich ein Liebhaber namens Jan Krinke mit dem Presslufthammer an die Arbeit. Er brach die Füllung heraus und suchte dann jahrelang in Armeelagern nach der alten Ausrüstung, bis der Bunker als erster seiner Art im Land wieder aussah wie 1938. Heute kümmern sich Freiwillige um ihn und um einen Hof voll alter Militärfahrzeuge.
+
+🎁 Bonus: Das Museum hat von Mai bis Oktober geöffnet, meist samstags, und verlangt einen kleinen Eintritt. Rufen Sie vorher an, denn immer wieder stehen Besucher vor verschlossenem Tor. Es ist eben ein Bunker, und Leute nicht hereinzulassen ist das Einzige, wofür er wirklich gebaut wurde.`,
+    },
+  },
+  {
+    name: 'German Social Democrats in Exile (Karlín)',
+    slug: 'exilove-sidlo-spd-karlin',
+    localizedNames: { cz: 'Exilové sídlo německé sociální demokracie', zh: '德国社民党流亡总部旧址', de: 'Exilsitz der SPD (Karlín)' },
+    labels: ['house', 'world-wars'],
+    district: 'Praha 8',
+    quarter: 'Karlín',
+    coordinates: { lat: 50.091899529202635, lng: 14.448990811153081 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://en.wikipedia.org/wiki/Sopade',
+    description: {
+      en: `A corner house in Karlín, with rounded balconies at the top and arched doors at the bottom. People come here to eat, and hardly anyone looks at the small metal plate on the wall. It says that Germany's oldest party once had its headquarters here. Not a branch office: the headquarters.
+
+In the spring of 1933 Hitler was crushing his opponents one after another. The leaders of the Social Democrats, among them the party chairman Otto Wels, fled first to Saarbrücken and then to Prague, where one could still speak freely, and in German too. They set up in a flat in this house. On 18 June the first issue of their newspaper came out; four days later the party was banned in Germany. The paper was probably put together here and printed in Karlovy Vary. Couriers smuggled it over the border, and news from inside Germany came back the same way. From 1934 the exiles turned that news into thick reports on life under Hitler, which people called the Green Reports after the colour of their covers.
+
+Berlin was not pleased, and the pressure on Czechoslovakia grew. In 1938 the exiles had to move on, this time to Paris. The plate was put up on 14 May 1990 by Willy Brandt, once chancellor of West Germany. He knew what it was about: he had spent the Nazi years in exile himself.
+
+🎁 Bonus: The party's old paper was called Vorwärts, "Forward". In exile it became the New Vorwärts, and not out of optimism: Czechoslovakia already had a newspaper called Vorwärts. Even a party on the run has to check whether the name is taken.`,
+      cz: `Nárožní dům v Karlíně, nahoře se zaoblenými balkony, dole s klenutými dveřmi. Lidé sem chodí na jídlo a malé kovové tabulky na zdi si skoro nikdo nevšimne. Stojí na ní, že tu kdysi sídlilo vedení nejstarší německé strany. Žádná pobočka, rovnou ústředí.
+
+Na jaře 1933 Hitler drtil jednoho odpůrce za druhým. Vedoucí sociální demokraté, mezi nimi předseda strany Otto Wels, utekli nejdřív do Saarbrückenu a odtud do Prahy, kde se ještě dalo mluvit svobodně, a k tomu německy. Zařídili se v bytě v tomto domě. 18. června vyšlo první číslo jejich novin a o čtyři dny později byla strana v Německu zakázána. Noviny se nejspíš připravovaly tady a tiskly v Karlových Varech. Kurýři je pašovali přes hranici a stejnou cestou přicházely zprávy z Německa. Od roku 1934 z nich exulanti sestavovali tlusté zprávy o životě za Hitlera. Podle barvy obálky se jim říkalo zelené.
+
+Berlín z toho radost neměl a tlak na Československo rostl. V roce 1938 se museli stěhovat znovu, tentokrát do Paříže. Tabulku sem 14. května 1990 umístil Willy Brandt, někdejší západoněmecký kancléř. Věděl, o čem je řeč: léta nacismu strávil v exilu i on.
+
+🎁 Bonus: Starý stranický list se jmenoval Vorwärts, tedy Vpřed. V exilu z něj byl Nový Vorwärts, a ne z optimismu: noviny jménem Vorwärts už v Československu vycházely. I strana na útěku si musí ověřit, jestli je jméno volné.`,
+      zh: `卡林的一栋街角楼，上面是圆弧形的阳台，下面是拱形的门。人们来这里吃饭，几乎没人留意墙上那块小小的金属牌。牌子上说，德国历史最悠久的政党，曾经把领导机构设在这里。不是分部，是总部。
+
+1933年春天，希特勒正把反对他的人一个个打垮。社会民主党的领导人，包括党主席奥托·韦尔斯，先逃到萨尔布吕肯，又逃到布拉格。在这里还能自由说话，而且可以说德语。他们在这栋楼的一套公寓里安顿下来。6月18日，流亡中的党报出了第一期；四天以后，这个党在德国被取缔。报纸大概就是在这里编的，拿到卡罗维发利去印，再由信使偷偷带过边境。德国国内的消息，也沿着同样的路传回来。从1934年起，他们把这些消息编成厚厚的报告，讲希特勒统治下的日子是什么样。因为封面是绿色的，大家就叫它“绿色报告”。
+
+柏林当然不高兴，对捷克斯洛伐克的压力越来越大。1938年，他们只好再搬一次家，这回去了巴黎。门口的牌子是1990年5月14日挂上的，挂牌的人是前西德总理维利·勃兰特。他很懂这块牌子的分量：纳粹统治的那些年，他自己也在流亡。
+
+🎁 彩蛋：这个党的老报纸叫《前进报》。到了布拉格，改叫《新前进报》，倒不是因为乐观，而是捷克斯洛伐克已经有一份《前进报》了。就算是逃亡中的政党，起名字也得先看看有没有重名。`,
+      de: `Ein Eckhaus in Karlín, oben mit runden Balkonen, unten mit Bogentüren. Man kommt zum Essen her, und kaum jemand beachtet die kleine Metalltafel an der Wand. Darauf steht, dass hier einmal der Vorstand der ältesten deutschen Partei saß. Keine Zweigstelle, sondern die Zentrale.
+
+Im Frühjahr 1933 schaltete Hitler einen Gegner nach dem anderen aus. Führende Sozialdemokraten, unter ihnen der Parteivorsitzende Otto Wels, flohen erst nach Saarbrücken und dann nach Prag, wo man noch frei sprechen konnte, und das auch noch auf Deutsch. Sie richteten sich in einer Wohnung in diesem Haus ein. Am 18. Juni erschien die erste Nummer ihrer Zeitung; vier Tage später wurde die Partei in Deutschland verboten. Das Blatt entstand wohl hier und wurde in Karlsbad gedruckt. Kuriere schmuggelten es über die Grenze, und auf demselben Weg kamen Nachrichten aus Deutschland zurück. Ab 1934 machten die Exilanten daraus dicke Berichte über das Leben unter Hitler, die nach der Farbe ihres Umschlags „grüne Berichte“ hießen.
+
+Berlin war nicht erfreut, und der Druck auf die Tschechoslowakei wuchs. 1938 mussten sie wieder umziehen, diesmal nach Paris. Die Tafel brachte am 14. Mai 1990 Willy Brandt an, der frühere Bundeskanzler. Er wusste, worum es ging: Auch er hatte die NS-Zeit im Exil verbracht.
+
+🎁 Bonus: Die alte Parteizeitung hieß Vorwärts. Im Exil wurde daraus der Neue Vorwärts, und zwar nicht aus Optimismus: In der Tschechoslowakei gab es schon eine Zeitung namens Vorwärts. Auch eine Partei auf der Flucht muss prüfen, ob der Name noch frei ist.`,
     },
   },
   {
@@ -16944,6 +17077,48 @@ Historie samotné vily byla od té doby výrazně méně poklidná než její za
 Die Geschichte der Villa selbst verlief seitdem deutlich weniger gelassen als ihre Gartenlage nahe der heutigen Brücke der Arbeit. Ottos Familie nutzte das Haus bis 1920, vier Jahre nach seinem Tod, dann wurde das Anwesen verkauft; 1935 kaufte es der tschechoslowakische Staat; im Krieg beschlagnahmten es die Nazis für das Großdeutsche Reich; und ab den 1950er Jahren diente es dem Verkehrsministerium und den Tschechoslowakischen Staatsbahnen als Eisenbahnschule, eine Nutzung, die die sozialistische Ära nur überdauerte, indem sie zusah, wie das Gebäude brannte und stetig verfiel. Erst 1995 übernahm ein belgisches Ehepaar, die Borensteins, die Villa von der Stadt und stellte ihr ursprüngliches Aussehen wieder her; seit 1991 steht sie unter Denkmalschutz, und heute gehört sie dem Stadtteil Prag-Zbraslav.
 
 🎁 Bonus: Eine Villa, gebaut für die gemächlichen Sommer eines Verlegers, verbrachte die Mitte des 20. Jahrhunderts als faschistische Beschlagnahme und danach als sozialistische Eisenbahnschule, ein Beweis dafür, dass selbst die dekorativste Jugendstilfassade nicht immer bestimmen kann, was drinnen tatsächlich geschieht.`,
+    },
+  },
+  {
+    name: 'Former Hotel Ritz (Zbraslav)',
+    slug: 'byvaly-hotel-ritz-zbraslav',
+    localizedNames: { cz: 'Bývalý hotel Ritz (Zbraslav)', zh: '丽兹旅馆旧址（兹布拉斯拉夫）', de: 'Ehemaliges Hotel Ritz (Königsaal)' },
+    labels: ['commercial', 'world-wars'],
+    district: 'Praha 16',
+    quarter: 'Zbraslav',
+    coordinates: { lat: 49.97308848067409, lng: 14.395211603520545 },
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Emanuel_Viktor_Voska',
+    description: {
+      en: `Paris has a Ritz, London has a Ritz, and in 1924 Zbraslav had one too. You could easily walk past it today: a plain house, number 499, with a curly iron grille in the doorway. But read the brass plate beside the door. This hotel was built by a spy.
+
+Emanuel Voska was a stonecutter from Kutná Hora. At nineteen he spoke up about the working conditions in a tobacco factory, was advised to leave the country, and landed in New York with a few dollars and no English. By his mid-twenties he had his own marble company. When the First World War came, he turned his fellow countrymen in America into a private spy ring, with people even inside the German embassy, and helped to expose German sabotage. He had once carried secret messages out of Austria-Hungary in the soles of his boots. After the war he came home as an American captain and built a hotel. It did not pay, probably because the popular Vejvoda stood just down the street, so he gave it to the veterans of the Czechoslovak Legions as a place to rest.
+
+From July 1933 the house took in people fleeing from the Nazis in Germany. The best known of them was Philipp Scheidemann, once head of the German government, who stayed for two months with his daughter and worked on his memoirs. He remembered the lovely countryside and bathing in the Vltava, and also that there were no saucers, and hardly any meat. In the next war Voska was hunting German agents again, this time in Turkey. In 1950 the Communists arrested him; he was sentenced to ten years and let out only in 1960, gravely ill, shortly before he died. In 1998 the state gave him one of its highest orders.
+
+🎁 Bonus: The plate says that he took in Germans fleeing from Nazism in 1938. In fact they had been living here since 1933. Even a spy's own front door can carry slightly inaccurate information.`,
+      cz: `Ritz má Paříž, Ritz má Londýn a od roku 1924 ho měla i Zbraslav. Dnes kolem něj snadno projdeš bez povšimnutí: obyčejný dům číslo 499 s kudrlinkami na kované mříži. Přečti si ale mosaznou tabulku vedle dveří. Tenhle hotel postavil špion.
+
+Emanuel Voska byl kameník z Kutné Hory. V devatenácti se ozval kvůli poměrům v tabákové továrně, dostal radu, aby opustil zemi, a přistál v New Yorku s pár dolary v kapse a bez angličtiny. Kolem pětadvaceti už měl vlastní firmu na mramor. Za první světové války udělal z krajanů v Americe soukromou výzvědnou síť, která měla své lidi i na německém velvyslanectví, a pomáhal odhalovat německé sabotáže. Tajné zprávy z Rakouska-Uherska kdysi vyvezl v podrážkách bot. Po válce se vrátil jako americký kapitán a postavil hotel. Ten nevynášel, nejspíš proto, že kousek odtud stál oblíbený Vejvoda, a tak ho Voska věnoval legionářům k odpočinku.
+
+Od července 1933 dům přijímal lidi, kteří utíkali z Německa před nacisty. Nejznámější z nich byl Philipp Scheidemann, kdysi šéf německé vlády, který tu s dcerou strávil dva měsíce a pracoval na svých pamětech. Vzpomínal na krásnou krajinu a koupání ve Vltavě, ale také na to, že chyběly podšálky a masa bylo pomálu. V další válce Voska znovu lovil německé agenty, tentokrát v Turecku. V roce 1950 ho zatkli komunisté. Dostal deset let a domů ho pustili až v roce 1960, těžce nemocného, krátce před smrtí. V roce 1998 mu stát udělil jeden ze svých nejvyšších řádů.
+
+🎁 Bonus: Na tabulce stojí, že tu Němce prchající před nacismem ubytoval v roce 1938. Ve skutečnosti tu bydleli už od roku 1933. I na vlastních dveřích špiona se občas objeví ne úplně přesná informace.`,
+      zh: `巴黎有丽兹，伦敦有丽兹，1924年，兹布拉斯拉夫也有了一家丽兹。今天从门口走过，你多半不会多看一眼：普普通通的一栋房子，门牌499号，门上有一道卷曲花纹的铁栅栏。不过，请读一读门边那块铜牌。这家旅馆，是一个间谍盖的。
+
+埃马努埃尔·沃斯卡是库特纳霍拉的石匠。十九岁那年，他为烟草厂的工人说了几句话，有人劝他最好离开这个国家。他到了纽约，口袋里只有几美元，一句英语也不会。二十多岁，他已经有了自己的大理石公司。第一次世界大战爆发，他把在美国的同乡组织成一张私人情报网，连德国大使馆里都有他的人，揭穿了不少德国人的破坏活动。他还曾把密信藏在靴子底里，带出奥匈帝国。战后，他以美国上尉的身份回到家乡，盖了这家旅馆。生意不好，大概是因为热闹的维沃达旅馆就在附近，他便把房子送给了捷克斯洛伐克军团的老兵休养。
+
+从1933年7月起，这里住进了从德国逃出来躲避纳粹的人。最有名的一位是菲利普·谢德曼，他当过德国的总理，带着女儿住了两个月，在这里写回忆录。他记得风景很美，记得在伏尔塔瓦河里游泳，也记得杯子没有碟子，肉少得可怜。下一场大战里，沃斯卡又去抓德国间谍，这回是在土耳其。1950年，共产党政权逮捕了他，后来判了十年，直到1960年才放出来，那时已经病重，不久就去世了。1998年，国家追授给他一枚最高等级的勋章之一。
+
+🎁 彩蛋：牌子上说，他在1938年收留了逃避纳粹的德国人。其实从1933年起，他们就住在这里了。看来，就算是间谍自家的门口，情报也不一定准确。`,
+      de: `Paris hat ein Ritz, London hat ein Ritz, und ab 1924 hatte auch Zbraslav eines. Heute läuft man leicht daran vorbei: ein schlichtes Haus mit der Nummer 499 und einem verschnörkelten Eisengitter in der Tür. Aber lies die Messingtafel daneben. Dieses Hotel hat ein Spion gebaut.
+
+Emanuel Voska war Steinmetz aus Kutná Hora. Mit neunzehn kritisierte er die Zustände in einer Tabakfabrik, bekam den Rat, das Land zu verlassen, und landete mit ein paar Dollar und ohne Englisch in New York. Mit Mitte zwanzig hatte er seine eigene Marmorfirma. Im Ersten Weltkrieg machte er aus seinen Landsleuten in Amerika ein privates Agentennetz, das sogar in der deutschen Botschaft seine Leute hatte, und half, deutsche Sabotage aufzudecken. Geheime Nachrichten hatte er einst in den Sohlen seiner Stiefel aus Österreich-Ungarn geschmuggelt. Nach dem Krieg kam er als amerikanischer Hauptmann zurück und baute ein Hotel. Es lohnte sich nicht, wohl weil das beliebte Vejvoda ganz in der Nähe lag, und so schenkte er es den Veteranen der Tschechoslowakischen Legionen zur Erholung.
+
+Ab Juli 1933 nahm das Haus Menschen auf, die aus Deutschland vor den Nazis flohen. Der bekannteste war Philipp Scheidemann, einst deutscher Regierungschef, der mit seiner Tochter zwei Monate blieb und an seinen Memoiren arbeitete. Er erinnerte sich an die schöne Landschaft und das Baden in der Moldau, aber auch daran, dass es keine Untertassen gab und kaum Fleisch. Im nächsten Krieg jagte Voska wieder deutsche Agenten, diesmal in der Türkei. 1950 verhafteten ihn die Kommunisten. Er wurde zu zehn Jahren verurteilt und kam erst 1960 frei, schwer krank und kurz vor seinem Tod. 1998 verlieh ihm der Staat einen seiner höchsten Orden.
+
+🎁 Bonus: Auf der Tafel steht, er habe 1938 Deutsche auf der Flucht vor dem Nationalsozialismus aufgenommen. Tatsächlich wohnten sie schon seit 1933 hier. Selbst an der Haustür eines Spions sind die Informationen nicht immer ganz genau.`,
     },
   },
   {

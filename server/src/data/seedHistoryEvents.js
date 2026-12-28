@@ -61863,6 +61863,2029 @@ export const historyEvents = [
       }
     ]
   },
+  {
+    "slug": "the-films-spoke-german-1930",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1930.73,
+    "year": {
+      "en": "1930",
+      "cz": "1930",
+      "zh": "1930年",
+      "de": "1930"
+    },
+    "title": {
+      "en": "Four Nights of Broken Glass",
+      "cz": "Čtyři noci rozbitého skla",
+      "zh": "四个晚上的碎玻璃",
+      "de": "Vier Nächte voller Scherben"
+    },
+    "hookLine": {
+      "en": "A musical comedy, an old map on a classroom wall, and two slogans shouted in the street.",
+      "cz": "Hudební komedie, stará mapa na zdi třídy a dvě hesla, která se křičela na ulici.",
+      "zh": "一部歌舞喜剧，教室墙上的一幅旧地图，还有街上喊出来的两句“打倒”。",
+      "de": "Eine Filmoperette, eine alte Karte an der Klassenwand und zwei Parolen, die auf der Straße gerufen wurden."
+    },
+    "summary": {
+      "en": "A silent film had no nationality. In 1929 the screen in the Lucerna cinema began to talk, and from then on every film had to choose a language. Many people in Czechoslovakia understood German, so Hollywood simply sent the German version, and Germany's own films came on top of that. [[b]]Soon no language was heard more often in the country's cinemas, not even Czech.[[/b]]\n\nIn September 1930 the Avion cinema on Wenceslas Square was showing “The Immortal Vagabond”, a musical comedy made in Berlin about a village schoolmaster in love. The censors had found nothing in it that could offend a Czech. It ran for almost a week and nobody minded. But in one scene the schoolchildren sing a song in praise of Austria, and behind them hangs a map from before 1918. [[b]]On that map, Prague still belonged to Vienna.[[/b]]\n\nOn the evening of Monday, 22 September, a crowd gathered outside the Avion. At its head were Czech radical nationalists, a small party, and students joined them. Over the next evenings they went from cinema to cinema, tore down posters and broke windows. A newspaper praised the police for their new, tactful methods:\n\n[[quote:0]]\n\nSoon it was no longer about films. The crowd shouted “Down with the Germans!” and smashed the windows of the New German Theatre, of the German club and of the cafés.\n\nThen they shouted “Down with the Jews!” and “Palestine to the Jews, Prague to the Czechs!” Jewish guests were thrown out of cinemas and cafés. Jewish shops had their windows broken because the name on the sign sounded German. [[b]]They had not made the film, and they had not drawn the map.[[/b]]\n\nTen years earlier, [[link:the-tickets-were-already-printed-1920]]when a crowd seized the Estates Theatre[[/link]], it had also begun with the Germans and gone on to the Jews. This time not even the order had changed. Ludvík Singer, a Jewish member of parliament, went to the minister of the interior and demanded protection for the lives and property of Prague's Jews. The minister promised it. About sixty people were arrested.\n\nOn 25 September parliament argued about it. The German deputy Keibl, [[link:the-german-who-taught-czech-1926]]the one who had quoted “Faust” four years earlier[[/link]], asked:\n\n[[quote:1]]\n\nThen the leader of the radical nationalists spoke, Radola Gajda, once a general of the legions. The Germans, he said, had brought it on themselves. A German deputy shouted that Gajda was a German himself, he should ask his relative, Dr Geidl. [[b]]Geidl was indeed the name Gajda had been born with.[[/b]] A little later he said:\n\n[[quote:2]]\n\nThe city council welcomed the demonstrations, because they protected the Slavic character of Prague. The foreign ministry told Berlin that it was sorry. Many Czechs were ashamed. A German journalist had looked at the crowd and seen a few hundred young people who otherwise spent their time at football grounds. The cinemas took the German films off the programme all the same.\n\nAfter a while the German films came back, and the cinemas were as full as before. New glass was put into the windows. [[b]]What had been shouted in the streets, nobody took back.[[/b]]",
+      "cz": "Němý film neměl národnost. V roce 1929 začalo plátno v kině Lucerna mluvit a od té chvíle si každý film musel vybrat jazyk. V Československu rozuměla německy spousta lidí, Hollywood sem tedy posílal rovnou německou verzi a k tomu přibyly filmy přímo z Německa. [[b]]Brzy nezněl v kinech žádný jazyk častěji, ani čeština.[[/b]]\n\nV září 1930 dávalo kino Avion na Václavském náměstí „Nesmrtelného lumpa“, hudební komedii z Berlína o zamilovaném vesnickém učiteli. Cenzoři v ní nenašli nic, co by mohlo Čechy urazit. Hrála se skoro týden a nikomu nevadila. V jedné scéně ale školáci zpívají píseň na oslavu Rakouska a za nimi visí mapa z doby před rokem 1918. [[b]]Na té mapě patřila Praha ještě k Vídni.[[/b]]\n\nV pondělí 22. září večer se před Avionem sešel dav. V čele stáli čeští radikální nacionalisté, malá strana, a přidali se studenti. Další večery táhli od kina ke kinu, strhávali plakáty a rozbíjeli okna. Jedny noviny chválily policii za novou, taktní metodu:\n\n[[quote:0]]\n\nBrzy už nešlo o filmy. Dav křičel „Pryč s Němci!“ a rozbíjel okna Nového německého divadla, německého spolkového domu i kaváren.\n\nPotom křičeli „Pryč se Židy!“ a „Palestinu Židům, Prahu Čechům!“. Židovské hosty vyhazovali z kin a kaváren. Židovským obchodům rozbíjeli výlohy, protože jméno na štítě znělo německy. [[b]]Ten film nenatočili a tu mapu nenakreslili.[[/b]]\n\nPřed deseti lety, [[link:the-tickets-were-already-printed-1920]]když dav zabral Stavovské divadlo[[/link]], to také začalo Němci a pokračovalo Židy. Tentokrát se nezměnilo ani pořadí. Židovský poslanec Ludvík Singer šel za ministrem vnitra a žádal ochranu životů a majetku pražských Židů. Ministr ji slíbil. Zatčeno bylo asi šedesát lidí.\n\n25. září se o tom hádal parlament. Německý poslanec Keibl, [[link:the-german-who-taught-czech-1926]]ten, který před čtyřmi lety citoval „Fausta“[[/link]], se ptal:\n\n[[quote:1]]\n\nPotom mluvil vůdce radikálních nacionalistů Radola Gajda, bývalý generál legií. Němci si to prý způsobili sami. Jeden německý poslanec na něj zavolal, že přece sám patří k Němcům, ať se zeptá svého příbuzného, doktora Geidla. [[b]]Gajda se skutečně narodil jako Geidl.[[/b]] O chvíli později řekl:\n\n[[quote:2]]\n\nMěstská rada demonstrace uvítala, protože prý chránily slovanský ráz Prahy. Ministerstvo zahraničí vyjádřilo Berlínu politování. Mnoho Čechů se stydělo. Jeden německý novinář viděl v davu pár set mladíků, kteří jinak tráví čas na fotbalových hřištích. Kina přesto německé filmy stáhla z programu.\n\nPo čase se německé filmy vrátily a do kin se na ně chodilo jako dřív. Do oken přišlo nové sklo. [[b]]Co se křičelo na ulici, to nikdo nevzal zpátky.[[/b]]",
+      "zh": "默片没有国籍。1929年，卢采尔纳电影院的银幕开口说话了，从此每部电影都得选一种语言。捷克斯洛伐克懂德语的人很多，好莱坞干脆就寄德语版过来，再加上德国自己拍的片子，[[b]]没过多久，这个国家的电影院里最常听见的就是德语，连捷克语都比不上。[[/b]]\n\n1930年9月，瓦茨拉夫广场的阿维翁电影院在放《不朽的流浪汉》。这是柏林拍的一部歌舞喜剧，讲一个乡村教师的爱情。审查官看过，没找到什么会得罪捷克人的地方。片子放了快一个星期，也没人说什么。不过有一场戏，孩子们在教室里唱歌赞美奥地利，身后挂着一幅1918年以前的地图。[[b]]在那幅地图上，布拉格还归维也纳管。[[/b]]\n\n9月22日，星期一晚上，一群人聚到阿维翁门口。领头的是捷克的激进民族主义者，一个人数不多的小党，也有大学生加入。接下来几个晚上，他们一家影院接一家影院地走，撕海报，砸玻璃。有一份报纸夸警察用了新办法，很有分寸：\n\n[[quote:0]]\n\n很快，事情就跟电影没关系了。人群喊着“打倒德意志人！”，砸了新德意志剧院、德意志俱乐部和咖啡馆的玻璃。\n\n接着，口号变成了“打倒犹太人！”，还有“巴勒斯坦归犹太人，布拉格归捷克人！”犹太客人被赶出影院和咖啡馆。犹太人开的店，只因为招牌上的姓听着像德语，橱窗就被砸了。[[b]]电影不是他们拍的，地图也不是他们画的。[[/b]]\n\n十年前，[[link:the-tickets-were-already-printed-1920]]人群夺下庄园剧院的时候[[/link]]，也是先冲着德意志人，接着就轮到了犹太人。这一回，连顺序都没变。犹太议员路德维克·辛格去找内政部长，要求保护布拉格犹太人的生命和财产。部长答应了。前后抓了大约六十人。\n\n9月25日，议会为这件事吵了起来。德意志议员凯布尔，[[link:the-german-who-taught-czech-1926]]就是四年前引用《浮士德》的那一位[[/link]]，问道：\n\n[[quote:1]]\n\n接着发言的是激进民族主义者的头目拉多拉·盖达，从前是军团的将军。他说，这都是德意志人自己惹出来的。一位德意志议员朝他喊：你自己就是德意志人，去问问你的亲戚盖德尔博士！[[b]]盖达出生的时候，确实姓盖德尔。[[/b]]过了一会儿，他说：\n\n[[quote:2]]\n\n布拉格市议会对示威表示欢迎，说这是在保护布拉格的斯拉夫面貌。外交部向柏林表示遗憾。不少捷克人觉得丢脸。一位德国记者看了看人群，说不过是几百个年轻人，平时都泡在足球场。可是，影院还是把德语片撤了下来。\n\n过了一阵，德语片又回来了，影院里照样坐满了人。窗户都换上了新玻璃。[[b]]街上喊过的那些话，却没有人收回去。[[/b]]",
+      "de": "Ein Stummfilm hatte keine Nationalität. 1929 begann die Leinwand im Kino Lucerna zu sprechen, und von da an musste sich jeder Film für eine Sprache entscheiden. In der Tschechoslowakei verstanden viele Leute Deutsch, also schickte Hollywood gleich die deutsche Fassung, und dazu kamen die Filme aus Deutschland selbst. [[b]]Bald war in den Kinos des Landes keine Sprache öfter zu hören, nicht einmal Tschechisch.[[/b]]\n\nIm September 1930 lief im Kino Avion am Wenzelsplatz „Der unsterbliche Lump“, eine Filmoperette aus Berlin über einen verliebten Dorfschullehrer. Die Zensoren hatten nichts gefunden, was Tschechen kränken könnte. Der Film lief fast eine Woche, und niemand störte sich daran. In einer Szene aber singen die Schulkinder ein Loblied auf Österreich, und hinter ihnen hängt eine Karte aus der Zeit vor 1918. [[b]]Auf dieser Karte gehörte Prag noch zu Wien.[[/b]]\n\nAm Abend des 22. September, einem Montag, sammelte sich vor dem Avion eine Menge. An der Spitze standen tschechische radikale Nationalisten, eine kleine Partei, und Studenten schlossen sich an. An den folgenden Abenden zogen sie von Kino zu Kino, rissen Plakate ab und warfen Scheiben ein. Eine Zeitung lobte die Polizei für ihre neue, taktvolle Methode:\n\n[[quote:0]]\n\nBald ging es nicht mehr um Filme. Die Menge rief „Nieder mit den Deutschen!“ und warf die Scheiben des Neuen Deutschen Theaters, des Deutschen Hauses und der Cafés ein.\n\nDann rief sie „Nieder mit den Juden!“ und „Palästina den Juden, Prag den Tschechen!“. Jüdische Gäste wurden aus Kinos und Cafés geworfen. Jüdischen Geschäften schlug man die Schaufenster ein, weil der Name auf dem Schild deutsch klang. [[b]]Sie hatten den Film nicht gedreht und die Karte nicht gezeichnet.[[/b]]\n\nZehn Jahre zuvor, [[link:the-tickets-were-already-printed-1920]]als eine Menge das Ständetheater besetzte[[/link]], hatte es auch mit den Deutschen begonnen und bei den Juden weitergemacht. Diesmal war sogar die Reihenfolge dieselbe. Der jüdische Abgeordnete Ludwig Singer ging zum Innenminister und verlangte Schutz für Leben und Eigentum der Prager Juden. Der Minister versprach ihn. Etwa sechzig Menschen wurden verhaftet.\n\nAm 25. September stritt das Parlament darüber. Der deutsche Abgeordnete Keibl, [[link:the-german-who-taught-czech-1926]]derselbe, der vier Jahre zuvor den „Faust“ zitiert hatte[[/link]], fragte:\n\n[[quote:1]]\n\nDann sprach der Anführer der radikalen Nationalisten, Radola Gajda, früher General der Legionen. Die Deutschen hätten es selbst herausgefordert, sagte er. Ein deutscher Abgeordneter rief ihm zu, er gehöre doch selbst zu den Deutschen, er solle nur seinen Verwandten fragen, den Doktor Geidl. [[b]]Tatsächlich war Gajda als Geidl geboren.[[/b]] Wenig später sagte er:\n\n[[quote:2]]\n\nDer Stadtrat begrüßte die Demonstrationen, weil sie den slawischen Charakter Prags schützten. Das Außenministerium sprach Berlin sein Bedauern aus. Viele Tschechen schämten sich. Ein deutscher Journalist sah in der Menge ein paar Hundert junge Leute, die ihre Zeit sonst auf Fußballplätzen verbrachten. Die Kinos nahmen die deutschen Filme trotzdem aus dem Programm.\n\nNach einiger Zeit kamen die deutschen Filme zurück, und die Kinos waren so voll wie zuvor. In die Fenster kam neues Glas. [[b]]Was auf der Straße gerufen worden war, nahm niemand zurück.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "They called on the young demonstrators in the English manner: “Please, gentlemen, move along!” … A young man asked a police commissioner to have the posters of one cinema removed. The commissioner ran off at once and gladly did as he was asked.",
+          "cz": "Mladé demonstranty po anglickém způsobu vyzývala: „Prosím, pánové, rozejděte se!“ … Jakýsi mladý muž požádal policejního komisaře, aby dal odstraniti plakáty jednoho biografu. Policejní komisař na toto vyzvání ihned běžel a žádost ochotně splnil.",
+          "zh": "警察照英国人的样子，对年轻的示威者说：“先生们，请散开吧！”……有个年轻人请警官把一家影院的海报拿掉。警官一听，马上跑过去，很乐意地照办了。",
+          "de": "Die jungen Demonstranten forderte sie nach englischer Art auf: „Bitte, meine Herren, gehen Sie auseinander!“ … Ein junger Mann bat einen Polizeikommissar, die Plakate eines Kinos entfernen zu lassen. Der Kommissar lief sofort los und erfüllte die Bitte bereitwillig."
+        },
+        "attribution": {
+          "en": "The evening paper of České slovo, read out in parliament on 25 September 1930",
+          "cz": "Večerník Českého slova, přečteno v parlamentu 25. září 1930",
+          "zh": "《捷克言论报》晚报，1930年9月25日在议会上被人念了出来",
+          "de": "Abendblatt des České slovo, im Parlament verlesen am 25. September 1930"
+        }
+      },
+      {
+        "text": {
+          "en": "What on earth does the German theatre have to do with sound film?",
+          "cz": "Co má proboha dělati se zvukovým filmem německé divadlo?",
+          "zh": "老天，德意志剧院跟有声电影有什么关系？",
+          "de": "Was um Gottes willen hat das deutsche Theater mit dem Tonfilm zu tun?"
+        },
+        "attribution": {
+          "en": "Deputy Keibl, in the Chamber of Deputies, 25 September 1930",
+          "cz": "Poslanec Keibl v poslanecké sněmovně, 25. září 1930",
+          "zh": "议员凯布尔在众议院的发言，1930年9月25日",
+          "de": "Der Abgeordnete Keibl im Abgeordnetenhaus, 25. September 1930"
+        }
+      },
+      {
+        "text": {
+          "en": "That may be, but today I am a Czech. We are all Czechs.",
+          "cz": "To je možné, ale dnes jsem já Čech, my jsme všichni Češi.",
+          "zh": "也许吧，可是今天，我是捷克人，我们都是捷克人。",
+          "de": "Das mag sein, aber heute bin ich Tscheche, wir sind alle Tschechen."
+        },
+        "attribution": {
+          "en": "Radola Gajda, in the Chamber of Deputies, 25 September 1930",
+          "cz": "Radola Gajda v poslanecké sněmovně, 25. září 1930",
+          "zh": "拉多拉·盖达在众议院的发言，1930年9月25日",
+          "de": "Radola Gajda im Abgeordnetenhaus, 25. September 1930"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kino-lucerna",
+        "relation": {
+          "en": "The first sound film in Prague was shown here in 1929.",
+          "cz": "V roce 1929 se tu promítal první zvukový film v Praze.",
+          "zh": "1929年，布拉格的第一部有声片在这里放映。",
+          "de": "1929 lief hier der erste Tonfilm in Prag."
+        }
+      },
+      {
+        "slug": "palac-knih-luxor",
+        "relation": {
+          "en": "The Avion cinema was in the basement, where the bookshop is now.",
+          "cz": "Kino Avion bylo v suterénu, kde je dnes knihkupectví.",
+          "zh": "阿维翁电影院就在地下，现在是书店。",
+          "de": "Das Kino Avion lag im Untergeschoss, wo heute die Buchhandlung ist."
+        }
+      },
+      {
+        "slug": "state-opera",
+        "relation": {
+          "en": "Then the New German Theatre. Its windows were smashed.",
+          "cz": "Tehdy Nové německé divadlo. Vytloukli mu okna.",
+          "zh": "当时的新德意志剧院，玻璃被砸了。",
+          "de": "Damals das Neue Deutsche Theater. Man warf ihm die Scheiben ein."
+        }
+      },
+      {
+        "slug": "slovansky-dum",
+        "relation": {
+          "en": "The club of Prague's Germans in those days.",
+          "cz": "Tehdy spolkový dům pražských Němců.",
+          "zh": "当时是布拉格德意志人的俱乐部。",
+          "de": "Damals das Vereinshaus der Prager Deutschen."
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Seized by a crowd in 1920. Then, too, the Jews came next.",
+          "cz": "V roce 1920 ho zabral dav. I tehdy přišli na řadu Židé.",
+          "zh": "1920年被人群夺走。那一次，接下来遭殃的也是犹太人。",
+          "de": "1920 von einer Menge besetzt. Auch damals kamen danach die Juden an die Reihe."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "Parliament met here, and argued about the riots on 25 September.",
+          "cz": "Zasedal tu parlament a 25. září se o výtržnostech hádal.",
+          "zh": "议会在这里开会，9月25日为骚乱吵了一场。",
+          "de": "Hier tagte das Parlament und stritt am 25. September über die Krawalle."
+        }
+      }
+    ],
+    "imageCaptions": [
+      {
+        "en": "Wenceslas Square, September 1930, outside the Avion cinema. A policeman politely asks the young men to move along; one of them is still holding a piece of the poster. Across the street a hatter sweeps up his own shop window.",
+        "cz": "Václavské náměstí, září 1930, před kinem Avion. Strážník zdvořile žádá mladíky, aby se rozešli; jeden ještě drží kus plakátu. Naproti zametá kloboučník svou vlastní výlohu.",
+        "zh": "1930年9月，瓦茨拉夫广场，阿维翁电影院门口。警察客客气气地请年轻人散开，其中一个手里还拿着撕下来的海报。街对面，帽子店的店主在扫自己橱窗的碎玻璃。",
+        "de": "Wenzelsplatz, September 1930, vor dem Kino Avion. Ein Polizist bittet die jungen Männer höflich, weiterzugehen; einer hält noch ein Stück vom Plakat. Gegenüber fegt ein Hutmacher sein eigenes Schaufenster zusammen."
+      }
+    ],
+    "images": [
+      "/history/the-films-spoke-german-1930.webp"
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Immortal_Vagabond_(1930_film)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Sound film",
+          "description": {
+            "en": "Breaking the Silence: how films learned to talk (CrashCourse, YouTube)",
+            "cz": "Jak se film naučil mluvit (CrashCourse, YouTube, anglicky)",
+            "zh": "《打破沉默》：电影是怎么学会说话的（CrashCourse，YouTube，英语）",
+            "de": "Wie der Film sprechen lernte (CrashCourse, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=lY_AilCb6gk"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "ten-crowns-a-week-1931",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1931.2,
+    "year": {
+      "en": "1930–1933",
+      "cz": "1930–1933",
+      "zh": "1930—1933年",
+      "de": "1930–1933"
+    },
+    "title": {
+      "en": "Beggar's Tickets",
+      "cz": "Žebračenky",
+      "zh": "讨饭票",
+      "de": "Bettelkarten"
+    },
+    "hookLine": {
+      "en": "A slip of paper with an ugly name, a road mended in turns, and a promise from the country next door.",
+      "cz": "Papírek s ošklivým jménem, cesta, která se opravovala na střídačku, a slib ze sousední země.",
+      "zh": "一张名字难听的纸片，一条轮流来修的路，还有邻国传来的一句许诺。",
+      "de": "Ein Zettel mit einem hässlichen Namen, ein Weg, der abwechselnd ausgebessert wurde, und ein Versprechen aus dem Nachbarland."
+    },
+    "summary": {
+      "en": "In October 1929 the stock exchange in New York crashed. The crisis took its time to reach Czechoslovakia, but this was a country that lived on selling things abroad, and now one country after another stopped buying. In Prague, the company behind [[link:look-dont-buy-1928]]the great white Trade Fair Palace[[/link]] was 110 million crowns in debt. In December 1930 its founder, Václav Boháč, was sent on leave.\n\nThose who lost their jobs and belonged to a trade union received an allowance. Only about one in three did. For the others there was a food voucher from the state: ten crowns a week for a single person, twenty for a married one. At the prices of 1929, ten crowns bought not quite three kilos of bread. [[b]]And then the week's money was gone.[[/b]]\n\nPeople already had a name for such slips. For some years Prague had been selling little coupons to give to beggars instead of money, and they were called “žebračenky”, beggar's tickets. Now men who had worked all their lives held one in their hands.\n\nStodůlky, today a part of Prague, was then a village just outside it. In the spring of 1931 it had its roads repaired so that its poorest people could earn something. The village chronicler wrote:\n\n[[quote:0]]\n\nOn 6 May the money ran out, and the work stopped.\n\nOn the edges of Prague there were more than twenty colonies of people who could not pay for a flat. By the early thirties over fifteen thousand lived there, in huts of planks and tin, in old railway carriages, even in caves. One of the colonies stood at Krejcárek below Žižkov. The name comes from a small coin, the kreuzer.\n\nIt was worst along the border, where mostly Germans lived. That was [[link:drawing-maps-in-paris-1919]]where the glassworks and the textile mills stood[[/link]], and they had worked for customers abroad. People there began to march to the nearest town, and Communists often led the way.\n\nOn 4 February 1931, gendarmes stopped such a march by the railway viaduct in Duchcov and opened fire. Four people died. On 25 November, quarry workers were marching to Frývaldov, today's Jeseník. The gendarmes fired again. [[b]]Eight people died.[[/b]] Whether stones had been thrown first was argued about for a long time.\n\nČeské slovo, the paper that had [[link:the-films-spoke-german-1930]]praised the police for their politeness[[/link]] a year earlier, counted how many of the dead had had a job and how many had not. A reader of the magazine Přítomnost could not get over it:\n\n[[quote:1]]\n\nIn February 1933 the labour offices counted 920,182 people without work. In neighbouring Germany there were six million.\n\nA few days earlier, on 30 January, Berlin had been given a new chancellor. He was born in Austria, and as a young man he had wanted to be a painter, but the academy in Vienna turned him down twice. [[b]]He promised the Germans work and bread.[[/b]]",
+      "cz": "V říjnu 1929 se zhroutila burza v New Yorku. Do Československa krize dorazila se zpožděním, jenže tahle země žila z toho, co prodala do ciziny, a teď přestával kupovat jeden stát za druhým. V Praze dlužila společnost, které patřil [[link:look-dont-buy-1928]]velký bílý Veletržní palác[[/link]], 110 milionů korun. V prosinci 1930 poslali jejího zakladatele Václava Boháče na dovolenou.\n\nKdo přišel o práci a byl v odborech, dostával podporu. Týkalo se to asi jen každého třetího. Pro ostatní měl stát poukázky na potraviny: deset korun týdně pro svobodného, dvacet pro ženatého. Za deset korun se v cenách roku 1929 daly koupit necelé tři kilogramy chleba. [[b]]A bylo po penězích na celý týden.[[/b]]\n\nLidé už pro takový papírek měli jméno. Praha několik let prodávala malé lístky, které se dávaly žebrákům místo peněz, a říkalo se jim žebračenky. Teď je drželi v ruce lidé, kteří celý život pracovali.\n\nStodůlky, dnes část Prahy, byly tehdy vesnice hned za městem. Na jaře 1931 daly opravovat cesty, aby si nejchudší mohli něco vydělat. Obecní kronikář zapsal:\n\n[[quote:0]]\n\nŠestého května peníze došly a práce skončily.\n\nNa okrajích Prahy stálo přes dvacet nouzových kolonií pro lidi, kteří neměli na byt. Začátkem třicátých let v nich žilo víc než patnáct tisíc lidí, v boudách z prken a plechu, ve starých železničních vagonech, dokonce i v jeskyních. Jedna z kolonií byla na Krejcárku pod Žižkovem. Jméno má po drobné minci, po krejcaru.\n\nNejhůř bylo v pohraničí, kde žili hlavně Němci. Právě [[link:drawing-maps-in-paris-1919]]tam stály sklárny a textilky[[/link]] a pracovaly pro zákazníky v cizině. Lidé začali chodit v průvodech do nejbližšího města a v čele šli často komunisté.\n\nČtvrtého února 1931 zastavili četníci takový průvod u železničního viaduktu v Duchcově a začali střílet. Zemřeli čtyři lidé. Pětadvacátého listopadu šli dělníci z kamenolomů do Frývaldova, dnešního Jeseníku. Četníci stříleli znovu. [[b]]Zemřelo osm lidí.[[/b]] Jestli předtím létaly kameny, o tom se vedly dlouhé spory.\n\nČeské slovo, list, který rok předtím [[link:the-films-spoke-german-1930]]chválil policii za zdvořilost[[/link]], počítalo, kolik mrtvých mělo práci a kolik ne. Čtenář časopisu Přítomnost to nemohl přejít:\n\n[[quote:1]]\n\nV únoru 1933 napočítaly úřady práce 920 182 lidí bez zaměstnání. V sousedním Německu jich bylo šest milionů.\n\nO pár dní dřív, 30. ledna, dostal Berlín nového kancléře. Narodil se v Rakousku a jako mladík chtěl být malířem, vídeňská akademie ho však dvakrát odmítla. [[b]]Němcům sliboval práci a chléb.[[/b]]",
+      "zh": "1929年10月，纽约的股市崩了。危机过了一阵才传到捷克斯洛伐克，可是这个国家靠把东西卖到国外过日子，现在，外国一个接一个地不买了。在布拉格，[[link:look-dont-buy-1928]]那座白色的贸易展览宫[[/link]]背后的公司，欠了一亿一千万克朗。1930年12月，创办人博哈奇被打发去“休假”。\n\n丢了工作的人，要是工会会员，还能领到一份补助，可这样的人大约只有三分之一。其余的人，国家发一张食品券：单身的每星期十克朗，结了婚的二十克朗。照1929年的价钱，十克朗买不到三公斤面包。[[b]]买完，这个星期的钱就没了。[[/b]]\n\n这种纸片，老百姓早就有名字叫它。前几年，布拉格卖过一种小票，给乞丐的时候用它代替钱，大家管它叫“讨饭票”。现在，手里捏着讨饭票的，是干了一辈子活的人。\n\n斯托杜尔基如今是布拉格的一部分，当时还是城外的一个村子。1931年春天，村里雇人修路，好让最穷的人挣一点钱。村里的编年史作者写道：\n\n[[quote:0]]\n\n5月6日，钱用完了，路也不修了。\n\n布拉格城边有二十多片棚户区，住的都是付不起房租的人。到三十年代初，那里住了一万五千多人，有的住木板和铁皮搭的棚子，有的住旧火车车厢，还有人住在山洞里。其中一片在日什科夫山坡下的克莱采拉雷克。这个地名，来自一种叫克莱采的小硬币。\n\n最难的是边境，那里住的多半是德意志人。[[link:drawing-maps-in-paris-1919]]玻璃厂和纺织厂都在那一圈[[/link]]，做的正是外国人的生意。人们开始排着队往附近的城里走，带头的常常是共产党人。\n\n1931年2月4日，在杜赫佐夫的铁路高架桥旁，宪兵拦住这样一支队伍，开了枪，打死四个人。11月25日，采石场的工人往弗里瓦尔多夫走，就是今天的耶塞尼克。宪兵又开了枪。[[b]]这一次，死了八个人。[[/b]]在那之前到底有没有人扔石头，后来争了很久。\n\n《捷克言论报》，就是一年前[[link:the-films-spoke-german-1930]]夸警察有分寸[[/link]]的那一家，数了数死者里有几个有工作，几个没工作。《当下》杂志的一位读者实在看不下去：\n\n[[quote:1]]\n\n1933年2月，登记在册的失业者有920182人。隔壁的德国，有六百万。\n\n就在几天以前，1月30日，柏林有了一位新总理。他出生在奥地利，年轻时想当画家，维也纳的美术学院两次都没有收他。[[b]]他向德国人许诺：工作和面包。[[/b]]",
+      "de": "Im Oktober 1929 brach die Börse in New York zusammen. Bis in die Tschechoslowakei brauchte die Krise eine Weile, aber dieses Land lebte davon, im Ausland zu verkaufen, und nun hörte ein Land nach dem anderen auf zu kaufen. In Prag hatte die Gesellschaft hinter dem [[link:look-dont-buy-1928]]großen weißen Messepalast[[/link]] 110 Millionen Kronen Schulden. Im Dezember 1930 schickte man ihren Gründer Václav Boháč in den Urlaub.\n\nWer seine Arbeit verlor und in der Gewerkschaft war, bekam eine Unterstützung. Das traf nur auf etwa jeden Dritten zu. Für die anderen gab es vom Staat Lebensmittelkarten: zehn Kronen in der Woche für Ledige, zwanzig für Verheiratete. Nach den Preisen von 1929 bekam man für zehn Kronen nicht ganz drei Kilo Brot. [[b]]Damit war das Geld für die Woche weg.[[/b]]\n\nFür solche Zettel hatten die Leute schon einen Namen. Seit einigen Jahren verkaufte Prag kleine Scheine, die man Bettlern statt Geld gab, und sie hießen „žebračenky“, Bettelkarten. Nun hielten Menschen sie in der Hand, die ihr Leben lang gearbeitet hatten.\n\nStodůlky, heute ein Teil von Prag, war damals ein Dorf gleich vor der Stadt. Im Frühjahr 1931 ließ es seine Wege ausbessern, damit die Ärmsten etwas verdienen konnten. Der Dorfchronist schrieb:\n\n[[quote:0]]\n\nAm 6. Mai war das Geld aufgebraucht, und die Arbeit hörte auf.\n\nAm Rand von Prag lagen über zwanzig Notsiedlungen für Menschen, die sich keine Wohnung leisten konnten. Anfang der dreißiger Jahre lebten dort mehr als fünfzehntausend, in Hütten aus Brettern und Blech, in alten Eisenbahnwagen, sogar in Höhlen. Eine der Siedlungen lag am Krejcárek unterhalb von Žižkov. Der Name kommt von einer kleinen Münze, dem Kreuzer.\n\nAm schlimmsten war es an der Grenze, wo vor allem Deutsche lebten. Dort [[link:drawing-maps-in-paris-1919]]standen die Glashütten und die Textilfabriken[[/link]], und sie hatten für Kunden im Ausland gearbeitet. Die Menschen begannen, in die nächste Stadt zu marschieren, und oft gingen Kommunisten voran.\n\nAm 4. Februar 1931 hielten Gendarmen einen solchen Zug am Eisenbahnviadukt in Duchcov (Dux) auf und schossen. Vier Menschen starben. Am 25. November zogen Arbeiter aus den Steinbrüchen nach Frývaldov (Freiwaldau), dem heutigen Jeseník. Wieder schossen die Gendarmen. [[b]]Acht Menschen starben.[[/b]] Ob vorher Steine geflogen waren, darüber stritt man noch lange.\n\nČeské slovo, die Zeitung, die ein Jahr zuvor [[link:the-films-spoke-german-1930]]die Polizei für ihre Höflichkeit gelobt[[/link]] hatte, zählte nach, wie viele der Toten Arbeit gehabt hatten und wie viele nicht. Ein Leser der Zeitschrift Přítomnost kam darüber nicht hinweg:\n\n[[quote:1]]\n\nIm Februar 1933 zählten die Arbeitsämter 920.182 Menschen ohne Arbeit. Im benachbarten Deutschland waren es sechs Millionen.\n\nWenige Tage zuvor, am 30. Januar, hatte Berlin einen neuen Reichskanzler bekommen. Er war in Österreich geboren und wollte als junger Mann Maler werden, doch die Wiener Akademie lehnte ihn zweimal ab. [[b]]Den Deutschen versprach er Arbeit und Brot.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "As there were many of these too, they had to take turns by the week. One week one group worked, and the next week the other. But even this measure did not lessen the misery of the poor.",
+          "cz": "Poněvadž však i těch bylo mnoho, museli se po týdnu střídat. Jeden týden pracovala jedna část a druhý týden zase další. Ani toto opatření však nesnížilo bídu drobného lidu.",
+          "zh": "可是连这样的人也太多，只好按星期轮流。这个星期一批人干活，下个星期换另一批。就连这个办法，也没能减轻小百姓的穷苦。",
+          "de": "Da aber auch von diesen viele waren, mussten sie sich wochenweise abwechseln. Eine Woche arbeitete der eine Teil, die nächste Woche der andere. Doch auch diese Maßnahme linderte das Elend der kleinen Leute nicht."
+        },
+        "attribution": {
+          "en": "Chronicle of the village of Stodůlky, 1931",
+          "cz": "Kronika obce Stodůlky, 1931",
+          "zh": "斯托杜尔基村编年史，1931年",
+          "de": "Chronik der Gemeinde Stodůlky, 1931"
+        }
+      },
+      {
+        "text": {
+          "en": "It is a wonder it did not ask for a chemical analysis of the victims' stomachs, to find out which of the demonstrators had eaten their fill.",
+          "cz": "Div že nežádalo chemický rozbor žaludků obětí, aby se zjistilo, kteří z demonstrantů byli najedeni.",
+          "zh": "就差没要求化验死者的胃，好查清楚示威的人里，有哪几个是吃饱了的。",
+          "de": "Es fehlte nur, dass sie eine chemische Untersuchung der Mägen der Opfer verlangte, um festzustellen, welche der Demonstranten satt waren."
+        },
+        "attribution": {
+          "en": "Ž. Vodseďálek, letter to Přítomnost, 16 December 1931",
+          "cz": "Ž. Vodseďálek, dopis časopisu Přítomnost, 16. prosince 1931",
+          "zh": "Ž. 沃德塞贾莱克写给《当下》杂志的信，1931年12月16日",
+          "de": "Ž. Vodseďálek, Leserbrief an die Zeitschrift Přítomnost, 16. Dezember 1931"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "veletrzni-palace",
+        "relation": {
+          "en": "The company behind it was 110 million crowns in debt.",
+          "cz": "Společnost, které patřil, dlužila 110 milionů korun.",
+          "zh": "它背后的公司欠了一亿一千万克朗。",
+          "de": "Die Gesellschaft dahinter hatte 110 Millionen Kronen Schulden."
+        }
+      },
+      {
+        "slug": "stare-stodulky",
+        "relation": {
+          "en": "The poorest of the village mended its roads here, one week on, one week off.",
+          "cz": "Nejchudší ze vsi tu opravovali cesty, týden ano, týden ne.",
+          "zh": "村里最穷的人在这里修路，干一个星期，歇一个星期。",
+          "de": "Die Ärmsten des Dorfes besserten hier die Wege aus, eine Woche ja, eine Woche nein."
+        }
+      },
+      {
+        "slug": "park-krejcarek",
+        "relation": {
+          "en": "One of Prague's emergency colonies stood on this slope.",
+          "cz": "Na tomhle svahu stála jedna z pražských nouzových kolonií.",
+          "zh": "这片山坡上，曾有布拉格的一处棚户区。",
+          "de": "An diesem Hang stand eine der Prager Notsiedlungen."
+        }
+      }
+    ],
+    "images": [
+      "/history/ten-crowns-a-week-1931.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Stodůlky near Prague, spring 1931. A worker looks at his food voucher: ten crowns, for the whole week. Behind him some are mending the road, while the others stand by and wait for their turn next week.",
+        "cz": "Stodůlky u Prahy, jaro 1931. Dělník se dívá na svou poukázku na potraviny: deset korun na celý týden. Za ním jedni opravují cestu a druzí stojí opodál a čekají, až na ně příští týden přijde řada.",
+        "zh": "1931年春天，布拉格城外的斯托杜尔基。一位工人看着手里的食品券：十克朗，要过一个星期。他身后，一批人在修路，另一批人站在路边，等下个星期轮到自己。",
+        "de": "Stodůlky bei Prag, Frühjahr 1931. Ein Arbeiter blickt auf seine Lebensmittelkarte: zehn Kronen für die ganze Woche. Hinter ihm bessern die einen den Weg aus, die anderen stehen daneben und warten, bis sie nächste Woche an der Reihe sind."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Great_Depression",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The Great Depression",
+          "description": {
+            "en": "How did the Great Depression affect the rest of the world? (History Matters, YouTube)",
+            "cz": "Jak velká hospodářská krize zasáhla zbytek světa (History Matters, YouTube, anglicky)",
+            "zh": "大萧条怎样影响了世界其他地方？（History Matters，YouTube，英语）",
+            "de": "Wie die Weltwirtschaftskrise den Rest der Welt traf (History Matters, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=q9Rs9NvSWeM"
+        },
+        {
+          "label": "Velká hospodářská krize",
+          "description": {
+            "en": "The Great Depression in the cartoon History of the Brave Czech Nation (Pavel Koutský, YouTube, in Czech)",
+            "cz": "Velká hospodářská krize v kresleném seriálu Dějiny udatného českého národa (Pavel Koutský, YouTube)",
+            "zh": "动画片《英勇的捷克民族史》讲大萧条的一集（帕维尔·科乌茨基，YouTube，捷克语）",
+            "de": "Die Weltwirtschaftskrise in der Zeichentrickserie über die Geschichte des tapferen tschechischen Volkes (Pavel Koutský, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=Z_4ygw2Ll24"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "how-to-be-a-refugee-1933",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1933.2,
+    "year": {
+      "en": "1933",
+      "cz": "1933",
+      "zh": "1933年",
+      "de": "1933"
+    },
+    "title": {
+      "en": "How to Be a Refugee",
+      "cz": "Jak být uprchlíkem",
+      "zh": "怎样当一个难民",
+      "de": "Wie man sich als Emigrant benimmt"
+    },
+    "hookLine": {
+      "en": "A hotel called the Ritz, coffee without beans, and a book that nobody wanted to write.",
+      "cz": "Hotel jménem Ritz, káva bez zrnek a kniha, kterou nikdo nechtěl napsat.",
+      "zh": "一家叫“丽兹”的旅馆，没有咖啡豆的咖啡，还有一本谁也不想写的书。",
+      "de": "Ein Hotel namens Ritz, Kaffee ohne Bohnen und ein Buch, das niemand schreiben wollte."
+    },
+    "summary": {
+      "en": "The new chancellor in Berlin was called Adolf Hitler. His party was known for short as the Nazis. [[link:ten-crowns-a-week-1931]]He had promised work and bread[[/link]], but he began with something else. On 27 February 1933 the parliament building burned. He blamed the Communists, and his opponents were arrested by the thousand. In May the trade unions were broken up, and students threw books into the fire. [[b]]By July only one party was still allowed in Germany.[[/b]]\n\nNor did he wait with the Jews. On 1 April Nazi guards stood outside Jewish shops to keep the customers away. A week later a law drove Jews out of public service. [[b]]The work and bread he had promised were not meant for them.[[/b]]\n\nThose who could, fled. Many came to Czechoslovakia: the border was long, no visa was needed, and one could get by in German. There were Social Democrats, Communists and writers, and many of them were Jews. The German Social Democrats moved their whole headquarters to Karlín in Prague, made a newspaper there and smuggled it back into Germany. When the Nazis broke into his flat in Berlin, the artist John Heartfield got away and crossed the mountains on foot to Prague.\n\nMost of them were not allowed to work here. Aid committees gave them what they could. In July 1933 one refugee did the sums for a Prague magazine:\n\n[[quote:0]]\n\nThat was more than the ten crowns of the beggar's ticket. But this money came from donations, and it depended on which committee one had found. Another one paid eight crowns a week. [[b]]In December it announced that soon it would not have even those.[[/b]]\n\nSome lived in a home in Stodůlky, the same village that had run out of money for its road. Others were put up in Zbraslav, in a hotel called the Ritz, which its owner had opened to them. It was the best of all the homes. One of the guests was Philipp Scheidemann, the man who had proclaimed the German Republic in 1918. They grew their own potatoes in the garden. The cups had no saucers, he wrote, and the coffee had no beans.\n\nBy day they sat in the cafés, where it was warm and there were newspapers. The Café Continental held a bridge evening every Friday, and the players gave part of their winnings to the refugees. Not everyone was so kind. The left welcomed its comrades. The right feared Communists, and some simply did not want any more Jews.\n\nIn one committee's dining room a sign on the wall said: when you have eaten, make room for the next. There a young man told his table that somebody ought to write a book:\n\n[[quote:1]]\n\nA few people laughed. Then someone left, and two slices of dumpling remained on the plate. A young woman looked round to see if anyone was watching and reached out her hand. The waiter came and cleared the plate away. [[b]]She drew back her hand and apologised to her neighbours.[[/b]]",
+      "cz": "Nový kancléř v Berlíně se jmenoval Adolf Hitler. Jeho straně se zkráceně říkalo nacisté. [[link:ten-crowns-a-week-1931]]Sliboval práci a chléb[[/link]], ale začal něčím jiným. Dne 27. února 1933 hořela budova parlamentu. Vinu svedl na komunisty a jeho odpůrce zatýkali po tisících. V květnu zrušili odbory a studenti házeli do ohně knihy. [[b]]V červenci už byla v Německu povolená jen jediná strana.[[/b]]\n\nAni s Židy neotálel. Prvního dubna stály před židovskými obchody nacistické hlídky, aby odradily zákazníky. O týden později vyhnal zákon Židy ze státních služeb. [[b]]Práce a chléb, které sliboval, pro ně nebyly.[[/b]]\n\nKdo mohl, utekl. Mnozí zamířili do Československa: hranice byla dlouhá, vízum nebylo potřeba a člověk se tu domluvil německy. Přicházeli sociální demokraté, komunisté i spisovatelé a hodně z nich byli Židé. Německá sociální demokracie přestěhovala do pražského Karlína celé své ústředí, dělala tu noviny a pašovala je zpátky do Německa. Výtvarník John Heartfield unikl, když mu nacisté vtrhli do berlínského bytu, a přes hory došel do Československa pěšky.\n\nVětšina z nich tu nesměla pracovat. Pomocné výbory jim dávaly, co mohly. V červenci 1933 to jeden uprchlík spočítal pro pražský časopis:\n\n[[quote:0]]\n\nBylo to víc než deset korun na žebračenku. Jenže tyhle peníze pocházely z darů a záleželo na tom, ke kterému výboru se člověk dostal. Jiný výbor dával osm korun týdně. [[b]]V prosinci oznámil, že brzy nebude mít ani na ně.[[/b]]\n\nNěkteří bydleli v útulku ve Stodůlkách, v té vsi, které došly peníze na cestu. Jiní na Zbraslavi, v hotelu jménem Ritz, který jim dal k dispozici majitel. Byl to nejlepší ze všech útulků. K hostům patřil Philipp Scheidemann, muž, který v roce 1918 vyhlásil německou republiku. Na zahradě si pěstovali brambory. Pod šálky chyběly podšálky, napsal, a v kávě chyběla zrnka.\n\nPřes den sedávali v kavárnách, kde bylo teplo a noviny. Café Continental pořádalo každý pátek bridžový večer a hráči dávali část výhry uprchlíkům. Tak vlídní nebyli všichni. Levice své soudruhy vítala. Pravice se bála komunistů a někteří prostě nechtěli další Židy.\n\nV jídelně jednoho výboru visel nápis: až se najíš, uvolni místo dalšímu. Mladý muž tam svému stolu vykládal, že by někdo měl napsat knihu:\n\n[[quote:1]]\n\nPár lidí se zasmálo. Pak kdosi odešel a na talíři zůstaly dva knedlíky. Mladá žena se rozhlédla, jestli se nikdo nedívá, a natáhla ruku. Přišel číšník a talíř odnesl. [[b]]Stáhla ruku a sousedům se omluvila.[[/b]]",
+      "zh": "柏林那位新总理，名叫阿道夫·希特勒。他的党简称“纳粹”。[[link:ten-crowns-a-week-1931]]他许诺过工作和面包[[/link]]，先动手的却是别的事。1933年2月27日，国会大厦起火，他说是共产党人干的，反对他的人成千上万地被抓。5月，工会被取缔，大学生把书扔进火堆。[[b]]到了7月，德国只准有一个党。[[/b]]\n\n对犹太人，他也没有等。4月1日，纳粹的人守在犹太人的店门口，不让顾客进去。一个星期后，一道法律把犹太人赶出了公职。[[b]]他许诺的工作和面包，没有他们的份。[[/b]]\n\n能逃的都逃了。很多人来了捷克斯洛伐克：边境线长，不用签证，说德语也过得下去。来的有社会民主党人、共产党人，也有作家，其中许多是犹太人。德国社会民主党干脆把总部搬到了布拉格的卡林区，在那里编报纸，再偷偷送回德国。纳粹闯进画家约翰·哈特菲尔德在柏林的家，他逃了出来，徒步翻过山，到了布拉格。\n\n他们大多不准在这里工作，只能靠救助委员会接济。1933年7月，一位难民给布拉格的一家杂志算了笔账：\n\n[[quote:0]]\n\n这比讨饭票的十克朗还多。可是这笔钱要靠人捐，拿多拿少，全看找到的是哪个委员会。另一个委员会，每人每星期只发八克朗。[[b]]到了12月，它说，连这八克朗也快发不出来了。[[/b]]\n\n有些人住在斯托杜尔基的收容所，就是修路修到没钱的那个村子。还有些人住在兹布拉斯拉夫，那家旅馆名叫“丽兹”，是老板拿出来收留他们的。这已经是最好的一处了。房客里有菲利普·谢德曼，1918年宣布德国成为共和国的，就是他。大家在院子里自己种土豆。他写道，杯子底下没有碟子，咖啡里头没有咖啡豆。\n\n白天，他们坐在咖啡馆里，那里暖和，还有报纸看。大陆咖啡馆每星期五办桥牌晚会，赢了牌的人拿出一点钱给难民。可不是人人都这么和气。左派欢迎自己的同志，右派害怕共产党，还有人就是不想再看见犹太人来。\n\n有个委员会的食堂里，墙上贴着：吃完了，给下一位让座。一个年轻人在那里对同桌的人说，应该写一本书：\n\n[[quote:1]]\n\n有几个人笑了。后来有人吃完走了，盘子里剩下两片馒头片。一位年轻女人看看四周，怕有人瞧见，然后伸出手去。这时侍者过来，把盘子收走了。[[b]]她缩回手，向旁边的人道了歉。[[/b]]",
+      "de": "Der neue Reichskanzler in Berlin hieß Adolf Hitler. Seine Partei nannte man kurz die Nazis. [[link:ten-crowns-a-week-1931]]Arbeit und Brot hatte er versprochen[[/link]], aber er fing mit etwas anderem an. Am 27. Februar 1933 brannte der Reichstag. Er gab den Kommunisten die Schuld, und seine Gegner wurden zu Tausenden verhaftet. Im Mai wurden die Gewerkschaften zerschlagen, und Studenten warfen Bücher ins Feuer. [[b]]Im Juli war in Deutschland nur noch eine einzige Partei erlaubt.[[/b]]\n\nAuch bei den Juden wartete er nicht. Am 1. April standen Posten der Nazis vor jüdischen Geschäften, um die Kunden fernzuhalten. Eine Woche später vertrieb ein Gesetz die Juden aus dem öffentlichen Dienst. [[b]]Arbeit und Brot, die er versprochen hatte, waren nicht für sie bestimmt.[[/b]]\n\nWer konnte, floh. Viele kamen in die Tschechoslowakei: Die Grenze war lang, man brauchte kein Visum, und mit Deutsch kam man durch. Es waren Sozialdemokraten, Kommunisten und Schriftsteller, und viele von ihnen waren Juden. Die deutschen Sozialdemokraten verlegten gleich ihre ganze Zentrale nach Prag-Karlín, machten dort eine Zeitung und schmuggelten sie nach Deutschland zurück. Der Künstler John Heartfield entkam, als die Nazis in seine Berliner Wohnung eindrangen, und ging zu Fuß über die Berge nach Prag.\n\nDie meisten durften hier nicht arbeiten. Hilfskomitees gaben ihnen, was sie konnten. Im Juli 1933 rechnete ein Flüchtling es einer Prager Zeitschrift vor:\n\n[[quote:0]]\n\nDas war mehr als die zehn Kronen der Bettelkarte. Aber dieses Geld kam aus Spenden, und es hing davon ab, an welches Komitee man geraten war. Ein anderes zahlte acht Kronen in der Woche. [[b]]Im Dezember gab es bekannt, dass es bald auch die nicht mehr haben werde.[[/b]]\n\nManche wohnten in einem Heim in Stodůlky, jenem Dorf, dem das Geld für den Weg ausgegangen war. Andere kamen in Zbraslav unter, in einem Hotel namens Ritz, das ihnen der Besitzer überlassen hatte. Es war das beste von allen Heimen. Zu den Gästen gehörte Philipp Scheidemann, der Mann, der 1918 die deutsche Republik ausgerufen hatte. Im Garten zogen sie ihre Kartoffeln selbst. Den Tassen fehlten die Untertassen, schrieb er, und dem Kaffee die Bohnen.\n\nTagsüber saßen sie in den Cafés, wo es warm war und Zeitungen gab. Das Café Continental veranstaltete jeden Freitag einen Bridgeabend, und die Spieler gaben einen Teil ihres Gewinns den Flüchtlingen. So freundlich waren nicht alle. Die Linke hieß ihre Genossen willkommen. Die Rechte fürchtete die Kommunisten, und manche wollten einfach nicht noch mehr Juden.\n\nIm Speiseraum eines Komitees hing ein Schild: Wenn du gegessen hast, mach dem Nächsten Platz. Dort erklärte ein junger Mann seinem Tisch, man müsste ein Buch schreiben:\n\n[[quote:1]]\n\nEinige lachten. Dann ging jemand fort, und auf dem Teller blieben zwei Semmelknödel liegen. Eine junge Frau sah sich um, ob jemand hinschaute, und streckte die Hand aus. Da kam der Kellner und räumte ab. [[b]]Sie zog die Hand zurück und entschuldigte sich bei ihren Nachbarn.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Twenty-five crowns a week and lunch: that is just enough not to starve, but it is not enough to live … My shoes are torn and I cannot have them soled, and when I want to write a letter to Germany, I don't know where to get the two crowns.",
+          "cz": "Pětadvacet korun týdně a oběd, to stačí tak akorát, aby člověk neumřel hlady, k životu to nestačí. … Boty mám roztrhané a nemůžu si je dát podrazit, a když chci napsat dopis do Německa, nevím, kde vzít ty dvě koruny.",
+          "zh": "每星期二十五克朗，外加一顿午饭，刚好饿不死，可要过日子，就不够了……我的鞋破了，没钱换底。想给德国写封信，那两克朗也不知道上哪儿去找。",
+          "de": "Fünfundzwanzig Kronen die Woche und Mittagessen, das reicht gerade, um nicht zu verhungern, zum Leben reicht's nicht. … Meine Schuhe sind zerrissen, und ich kann sie nicht besohlen lassen, und wenn ich einen Brief nach Deutschland schreiben will, dann weiß ich nicht, wo die zwei Kronen hernehmen."
+        },
+        "attribution": {
+          "en": "A refugee in Die Wahrheit, Prague, 15 July 1933",
+          "cz": "Uprchlík v časopise Die Wahrheit, Praha, 15. července 1933",
+          "zh": "一位难民的话，布拉格《真理》杂志，1933年7月15日",
+          "de": "Ein Flüchtling in: Die Wahrheit, Prag, 15. Juli 1933"
+        }
+      },
+      {
+        "text": {
+          "en": "“How Do I Behave as a Refugee?” Point one: modest, but not humble; point two: cheerful, but not boisterous; point three: not shabbily dressed, but not well dressed either. Who is in favour of this book being written?",
+          "cz": "„Jak se chovat jako uprchlík?“ Bod první: skromně, ale ne poníženě; bod druhý: vesele, ale ne rozpustile; bod třetí: neoblékat se ošuntěle, ale ani dobře. Kdo je pro, aby ta kniha byla napsána?",
+          "zh": "书名叫《我该怎样当一个难民？》。第一条：要谦虚，但不要低声下气；第二条：要开朗，但不要得意忘形；第三条：穿得不能破，也不能好。谁赞成写这本书？",
+          "de": "„Wie benehme ich mich als Emigrant?“ Punkt eins: bescheiden, aber nicht demütig; Punkt zwei: heiter, aber nicht ausgelassen; Punkt drei: nicht schäbig, aber auch nicht gut gekleidet. Wer ist dafür, daß dieses Buch geschrieben wird?"
+        },
+        "attribution": {
+          "en": "A young refugee in Die Wahrheit, Prague, 15 July 1933",
+          "cz": "Mladý uprchlík v časopise Die Wahrheit, Praha, 15. července 1933",
+          "zh": "一位年轻难民的话，布拉格《真理》杂志，1933年7月15日",
+          "de": "Ein junger Emigrant in: Die Wahrheit, Prag, 15. Juli 1933"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "exilove-sidlo-spd-karlin",
+        "relation": {
+          "en": "Headquarters of the German Social Democrats in exile.",
+          "cz": "Exilové ústředí německých sociálních demokratů.",
+          "zh": "德国社会民主党流亡时的总部，就在这栋楼里。",
+          "de": "Zentrale der deutschen Sozialdemokraten im Exil."
+        }
+      },
+      {
+        "slug": "stare-stodulky",
+        "relation": {
+          "en": "One of the homes for refugees from Germany was in this village.",
+          "cz": "V téhle vsi byl jeden z útulků pro uprchlíky z Německa.",
+          "zh": "德国难民的收容所，有一处就在这个村子。",
+          "de": "In diesem Dorf lag eines der Heime für Flüchtlinge aus Deutschland."
+        }
+      },
+      {
+        "slug": "byvaly-hotel-ritz-zbraslav",
+        "relation": {
+          "en": "The hotel in Zbraslav where the refugees lived.",
+          "cz": "Hotel na Zbraslavi, kde uprchlíci bydleli.",
+          "zh": "难民住过的丽兹旅馆，就是这栋楼。",
+          "de": "Das Hotel in Zbraslav, in dem die Flüchtlinge wohnten."
+        }
+      },
+      {
+        "slug": "hotel-julis",
+        "relation": {
+          "en": "The refugees met in its café.",
+          "cz": "V jeho kavárně se uprchlíci scházeli.",
+          "zh": "难民们常在这里的咖啡馆碰头。",
+          "de": "In seinem Café trafen sich die Flüchtlinge."
+        }
+      },
+      {
+        "slug": "palac-fenix",
+        "relation": {
+          "en": "Its café, too, was a meeting place of the refugees.",
+          "cz": "I zdejší kavárna byla místem jejich setkání.",
+          "zh": "这里的咖啡馆也是难民碰头的地方。",
+          "de": "Auch das Café hier war ein Treffpunkt der Flüchtlinge."
+        }
+      },
+      {
+        "slug": "galerie-manes",
+        "relation": {
+          "en": "Refugees also sat in the café of the Mánes building.",
+          "cz": "Uprchlíci sedávali i v kavárně Mánesa.",
+          "zh": "马奈斯楼里的咖啡馆，也常坐着难民。",
+          "de": "Auch im Café des Mánes-Hauses saßen Flüchtlinge."
+        }
+      }
+    ],
+    "images": [
+      "/history/how-to-be-a-refugee-1933.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, summer 1933, the dining room of an aid committee. Two slices of dumpling are left on a plate; a young woman reaches for them just as the waiter clears it away. On the left, a young man explains his book on how to be a refugee.",
+        "cz": "Praha, léto 1933, jídelna pomocného výboru. Na talíři zbyly dva knedlíky; mladá žena po nich sahá, právě když číšník talíř odnáší. Vlevo vykládá mladík o své knize, jak být uprchlíkem.",
+        "zh": "1933年夏天，布拉格一家救助委员会的食堂。盘子里剩下两片馒头片，一位年轻女人刚伸出手，侍者正好来收盘子。左边，一个年轻人在讲他那本教人怎样当难民的书。",
+        "de": "Prag, Sommer 1933, der Speiseraum eines Hilfskomitees. Auf einem Teller sind zwei Semmelknödel übrig; eine junge Frau greift danach, als der Kellner gerade abräumt. Links erklärt ein junger Mann sein Buch darüber, wie man sich als Emigrant benimmt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sopade",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "1933",
+          "description": {
+            "en": "How did Hitler rise to power? (TED-Ed, YouTube)",
+            "cz": "Jak se Hitler dostal k moci (TED-Ed, YouTube, anglicky)",
+            "zh": "希特勒是怎样上台的？（TED-Ed，YouTube，英语）",
+            "de": "Wie Hitler an die Macht kam (TED-Ed, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=jFICRFKtAc4"
+        },
+        {
+          "label": "SoPaDe",
+          "description": {
+            "en": "Where the German Social Democrats had their office in Prague (Prague Shared and Divided, YouTube)",
+            "cz": "Kde sídlili němečtí sociální demokraté v Praze (Praha sdílená a rozdělená, YouTube)",
+            "zh": "德国社会民主党人在布拉格的办公地点（“共享与分裂的布拉格”，YouTube）",
+            "de": "Wo die deutschen Sozialdemokraten in Prag ihren Sitz hatten (Prag – geteilt und gemeinsam, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=wysZPshantQ"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "who-sinks-first-1933",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1933.78,
+    "year": {
+      "en": "1933–1934",
+      "cz": "1933–1934",
+      "zh": "1933–1934年",
+      "de": "1933–1934"
+    },
+    "title": {
+      "en": "The Donkey and the Shadow",
+      "cz": "Osel a stín",
+      "zh": "驴子和影子",
+      "de": "Der Esel und der Schatten"
+    },
+    "hookLine": {
+      "en": "A donkey opens its mouth on a Prague stage, and the German legation recognises the voice.",
+      "cz": "Na pražském jevišti promluví osel a německé vyslanectví ten hlas pozná.",
+      "zh": "布拉格的舞台上，一头驴开口说话。德国使馆一听，就知道那是谁。",
+      "de": "Auf einer Prager Bühne spricht ein Esel, und die deutsche Gesandtschaft erkennt die Stimme."
+    },
+    "summary": {
+      "zh": "两个人为了一头驴的影子吵了起来。一位牙医雇了驴赶路，半路累了，就躺在驴的影子里歇一歇。赶驴的人说，你租的是驴，可没租影子，得加钱。\n\n这是[[link:say-something-1927]]沃斯科维茨和韦里赫[[/link]]的新戏《驴子和影子》，1933年10月13日在布拉格首演。故事发生在古希腊的阿布德拉，那里的人是出了名的傻。两个对头政客一看有架可吵，各帮一边，全城就分成了驴派和影派。牙医和赶驴的早就不想吵了，他们只想去玩九柱球。[[b]]其中一个政客还打算放火烧市政厅，再栽赃给牙医。[[/b]]这一年2月，柏林的国会大厦刚着过火。\n\n台上用的是一头真驴，名叫布比，最爱吃胡萝卜。可是在戏里，驴后来死了。没有驴，就没有架可吵，两个政客赶紧钻进驴皮，扮成一头会说话的驴。全城欢呼，举起右手向它行礼。驴说：\n\n[[quote:0]]\n\n纳粹管自己的德国叫“第三帝国”，所以谁都听得懂。紧接着，喇叭里传出一阵德语的吼叫，声音像极了希特勒。\n\n演到后面，两个小丑聊起了三位邻居。那时，墨索里尼在意大利已经独揽大权，奥地利的总理多尔富斯也关掉了议会。\n\n[[quote:1]]\n\n德国使馆一再抗议。外交部长贝奈斯也来看了戏，散场后去了后台。沃斯科维茨记得，贝奈斯说自己会维护宪法和言论自由，只有一个请求：[[b]]那头驴说话的时候，能不能别用希特勒的声音。[[/b]]后来，台词里的名字也改了，阿道夫·希特勒成了“阿道夫·某某”。\n\n第二年春天，轮到了画家。4月6日，马奈斯画廊开了一场国际漫画展。[[link:how-to-be-a-refugee-1933]]翻山逃来的哈特菲尔德[[/link]]擅长把照片剪开，重新拼贴。他让希特勒张着大嘴演讲，肚子里全是金币，题目叫《超人阿道夫：吞的是金子，吐的是废话》。这一张就摆在临街的橱窗里。\n\n德国公使要求撤画。4月17日，警察摘走了七件。接着，奥地利和意大利的使馆也来抗议，教会说有的画对教皇不敬。十天后，又摘走五件。[[b]]墙上的画越来越少，来看的人越来越多，展览延期了两次。[[/b]]\n\n哈特菲尔德又拼了一张新的。墙上的画被取走了，挂着“应德国使馆要求撤下”的牌子。画后面露出来的，是一座监狱，和一个被枪打死的人。他在上面写道：\n\n[[quote:2]]",
+      "en": "Two men are quarrelling over the shadow of a donkey. A dentist has hired the animal for a journey, gets tired on the way and lies down in its shade. The driver objects: you hired the donkey, not the shadow. That costs extra.\n\nThis is The Donkey and the Shadow, the new play by [[link:say-something-1927]]Voskovec and Werich[[/link]], first performed in Prague on 13 October 1933. It is set in Abdera in ancient Greece, a city famous for its fools. Two rival politicians see a quarrel worth having, each takes a side, and soon the whole city is split into Donkeyists and Shadowists. The dentist and the driver have long had enough; they would rather go bowling. [[b]]One of the politicians even plans to burn down the town hall and blame the dentist.[[/b]] In February of that year the Reichstag in Berlin had gone up in flames.\n\nThe donkey on stage was a real one, called Bubi, with a passion for carrots. In the play, however, the donkey dies. No donkey, no quarrel, so the two politicians quickly climb into its skin and become a donkey that can talk. The city cheers and salutes it with the right arm raised. The donkey says:\n\n[[quote:0]]\n\nThe Nazis called their Germany the Third Reich, so nobody needed an explanation. Then a loudspeaker began to roar in German, in a voice remarkably like Hitler's.\n\nLater on, the two clowns get talking about three of the neighbours. By then Mussolini ruled Italy alone, and the Austrian chancellor, Dollfuss, had shut down his parliament.\n\n[[quote:1]]\n\nThe German legation protested again and again. The foreign minister, Beneš, came to see the play too, and went backstage afterwards. As Voskovec remembered it, Beneš said that he would stand by the constitution and free speech, and had only one request: [[b]]when the donkey spoke, could it perhaps not speak in Hitler's voice?[[/b]] The name in the script was changed as well. Adolf Hitler became “Adolf Somebody”.\n\nThe next spring it was the artists' turn. On 6 April an international exhibition of caricatures opened in the Mánes building. [[link:how-to-be-a-refugee-1933]]John Heartfield, who had fled over the mountains[[/link]], cut photographs up and put them together anew. His Hitler makes a speech with his mouth wide open and his belly full of coins: “Adolf the Superman: Swallows Gold and Spouts Junk”. It stood in the window, facing the street.\n\nThe German envoy demanded that pictures be removed. On 17 April the police took away seven. Then the Austrian and Italian legations complained as well, and the Church objected to disrespect for the Pope. Ten days later five more were gone. [[b]]There was less and less on the walls, and more and more people came to look; the exhibition was extended twice.[[/b]]\n\nHeartfield made a new picture. In it, pictures have been taken off a wall and signs hang in their place: “Removed on the objection of the German legation”. What appears behind them is a prison, and a man who has been shot dead. On it he wrote:\n\n[[quote:2]]",
+      "cz": "Dva muži se hádají o oslí stín. Zubař si najal osla na cestu, cestou se unavil a lehl si do jeho stínu. Oslař protestuje: najal sis osla, ne stín. To je za příplatek.\n\nTak začíná Osel a stín, nová hra [[link:say-something-1927]]Voskovce a Wericha[[/link]], která měla v Praze premiéru 13. října 1933. Odehrává se ve starořecké Abdéře, městě proslulém svými hlupáky. Dva znepřátelení politici vycítí, že by se jim hádka hodila, každý se postaví na jednu stranu a celé město se rozdělí na Oslaře a Stínaře. Zubař s oslařem už mají sporu dávno dost a šli by radši na kuželky. [[b]]Jeden z politiků dokonce chystá zapálit radnici a svést to na zubaře.[[/b]] V únoru téhož roku hořel v Berlíně Říšský sněm.\n\nNa jevišti stál opravdový osel, jmenoval se Bubi a miloval mrkev. Ve hře ale osel umře. Bez osla není hádka, a tak oba politici rychle vlezou do jeho kůže a je z nich osel, který umí mluvit. Město jásá a zdraví ho zdviženou pravicí. Osel praví:\n\n[[quote:0]]\n\nNacisté říkali svému Německu Třetí říše, takže nikdo nepotřeboval vysvětlivky. Vzápětí začal z amplionu řvát německy hlas nápadně podobný Hitlerovu.\n\nO něco později přijde řeč na tři sousedy. Mussolini tehdy už vládl Itálii sám a rakouský kancléř Dollfuss zavřel parlament.\n\n[[quote:1]]\n\nNěmecké vyslanectví protestovalo znovu a znovu. Na hru se přišel podívat i ministr zahraničí Beneš a po představení zašel do zákulisí. Voskovec vzpomínal, jak Beneš řekl, že bude trvat na ústavě a svobodě projevu, a měl jedinou prosbu: [[b]]jestli by ten osel nemohl mluvit jiným hlasem než Hitlerovým.[[/b]] Změnilo se i jméno v textu. Z Adolfa Hitlera se stal „Adolf Kohos“.\n\nNa jaře přišli na řadu výtvarníci. 6. dubna byla v Mánesu zahájena mezinárodní výstava karikatur. [[link:how-to-be-a-refugee-1933]]John Heartfield, který utekl přes hory[[/link]], rozstříhával fotografie a skládal je nanovo. Jeho Hitler řeční s ústy dokořán a břicho má plné mincí: „Nadčlověk Adolf: polyká zlato a chrlí plech“. Visel ve výloze do ulice.\n\nNěmecký vyslanec žádal, aby se obrazy sundaly. 17. dubna jich policie odnesla sedm. Pak si přišla stěžovat i vyslanectví Rakouska a Itálie a církvi vadila neúcta k papeži. Za deset dní zmizelo dalších pět. [[b]]Na stěnách bylo čím dál méně obrazů a před nimi čím dál víc lidí; výstavu dvakrát prodloužili.[[/b]]\n\nHeartfield udělal nový obraz. Ze zdi na něm někdo sundal obrazy a místo nich visí cedulky „Odstraněno na zákrok německého vyslanectví“. Za nimi se objevuje věznice a zastřelený člověk. Připsal k tomu:\n\n[[quote:2]]",
+      "de": "Zwei Männer streiten sich um den Schatten eines Esels. Ein Zahnarzt hat das Tier für eine Reise gemietet, wird unterwegs müde und legt sich in seinen Schatten. Der Eseltreiber protestiert: Gemietet sei der Esel, nicht der Schatten. Das koste extra.\n\nSo beginnt „Der Esel und der Schatten“, das neue Stück von [[link:say-something-1927]]Voskovec und Werich[[/link]], uraufgeführt in Prag am 13. Oktober 1933. Es spielt im antiken Abdera, einer Stadt, die für ihre Narren berühmt war. Zwei verfeindete Politiker wittern einen brauchbaren Streit, jeder schlägt sich auf eine Seite, und bald ist die ganze Stadt in Eselpartei und Schattenpartei gespalten. Der Zahnarzt und der Eseltreiber haben längst genug und würden lieber kegeln gehen. [[b]]Einer der Politiker will sogar das Rathaus anzünden und es dem Zahnarzt anhängen.[[/b]] Im Februar desselben Jahres hatte in Berlin der Reichstag gebrannt.\n\nAuf der Bühne stand ein echter Esel, er hieß Bubi und liebte Möhren. Im Stück aber stirbt der Esel. Ohne Esel kein Streit, also kriechen die beiden Politiker schnell in sein Fell und werden zu einem Esel, der sprechen kann. Die Stadt jubelt und grüßt ihn mit erhobenem rechtem Arm. Der Esel spricht:\n\n[[quote:0]]\n\nDie Nazis nannten ihr Deutschland das Dritte Reich, es brauchte also niemand eine Erklärung. Gleich darauf brüllte ein Lautsprecher auf Deutsch los, mit einer Stimme, die der Hitlers auffallend ähnlich war.\n\nSpäter kommen die beiden Clowns auf drei Nachbarn zu sprechen. Mussolini herrschte damals schon allein über Italien, und der österreichische Kanzler Dollfuß hatte sein Parlament ausgeschaltet.\n\n[[quote:1]]\n\nDie deutsche Gesandtschaft protestierte immer wieder. Auch Außenminister Beneš sah sich das Stück an und ging danach hinter die Bühne. Wie Voskovec sich erinnerte, sagte Beneš, er werde auf der Verfassung und der Redefreiheit bestehen, und hatte nur eine Bitte: [[b]]ob der Esel vielleicht nicht mit Hitlers Stimme sprechen könne.[[/b]] Auch der Name im Text wurde geändert. Aus Adolf Hitler wurde „Adolf Jemand“.\n\nIm nächsten Frühjahr waren die Künstler an der Reihe. Am 6. April wurde im Mánes-Haus eine internationale Karikaturenausstellung eröffnet. [[link:how-to-be-a-refugee-1933]]John Heartfield, der über die Berge geflohen war[[/link]], zerschnitt Fotografien und setzte sie neu zusammen. Sein Hitler hält mit weit offenem Mund eine Rede und hat den Bauch voller Münzen: „Adolf, der Übermensch: Schluckt Gold und redet Blech“. Er stand im Schaufenster zur Straße.\n\nDer deutsche Gesandte verlangte, Bilder zu entfernen. Am 17. April holte die Polizei sieben ab. Dann beschwerten sich auch die Gesandtschaften Österreichs und Italiens, und die Kirche störte sich an der Respektlosigkeit gegenüber dem Papst. Zehn Tage später waren fünf weitere weg. [[b]]An den Wänden hing immer weniger, und davor standen immer mehr Leute; die Ausstellung wurde zweimal verlängert.[[/b]]\n\nHeartfield machte ein neues Bild. Darauf sind Bilder von einer Wand genommen, an ihrer Stelle hängen Schilder: „Auf Einspruch der deutschen Gesandtschaft entfernt“. Dahinter kommen ein Gefängnis und ein erschossener Mann zum Vorschein. Er schrieb dazu:\n\n[[quote:2]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Only the old, pure race of Abdera shall live. Throw away your brains, forget how to read and write, burn everything that was ever thought up and written down, and hear the voice of the new, the Third Abdera.",
+          "cz": "Jen stará čistá abdérská rasa bude žít. Zahoďte mozky, zapomeňte číst a psát, spalte vše, co bylo vymyšleno a napsáno, a slyšte hlas nové, třetí Abdéry.",
+          "zh": "只有古老纯正的阿布德拉种族才配活下去。把脑子扔掉，忘掉怎么读书写字，凡是想出来的、写下来的，统统烧光，来听新的阿布德拉，第三阿布德拉的声音！",
+          "de": "Nur die alte, reine Rasse von Abdera wird leben. Werft eure Hirne weg, verlernt das Lesen und Schreiben, verbrennt alles, was je erdacht und geschrieben wurde, und hört die Stimme des neuen, des Dritten Abdera."
+        },
+        "attribution": {
+          "en": "The donkey in The Donkey and the Shadow, 1933",
+          "cz": "Osel ve hře Osel a stín, 1933",
+          "zh": "《驴子和影子》里的驴，1933年",
+          "de": "Der Esel in „Der Esel und der Schatten“, 1933"
+        }
+      },
+      {
+        "text": {
+          "en": "“Dollfuss, Mussolini and Hitler are floating in the water. Who do you think will sink first?” “Hitler, because he always has his gob open.” “Yes. Then Mussolini, because you can't swim for long with one arm in the air.”",
+          "cz": "„Když Dollfuss, Mussolini a Hitler plavou po vodě, kdo myslíte, že se první potopí?“ „Hitler, protože má pořád otevřenou hubu.“ „Ano. Potom Mussolini, protože s jednou rukou ve vzduchu se nedá dlouho plavat.“",
+          "zh": "“多尔富斯、墨索里尼和希特勒在水里游泳，您猜谁先沉下去？”“希特勒，他那张嘴老是张着。”“对。接着是墨索里尼，举着一只手，游不了多久。”",
+          "de": "„Wenn Dollfuß, Mussolini und Hitler im Wasser schwimmen, wer, glauben Sie, geht zuerst unter?“ „Hitler, weil er immer das Maul offen hat.“ „Ja. Dann Mussolini, denn mit einem Arm in der Luft kann man nicht lange schwimmen.“"
+        },
+        "attribution": {
+          "en": "Werich and Voskovec in The Donkey and the Shadow, 1933",
+          "cz": "Werich a Voskovec ve hře Osel a stín, 1933",
+          "zh": "韦里赫和沃斯科维茨，《驴子和影子》，1933年",
+          "de": "Werich und Voskovec in „Der Esel und der Schatten“, 1933"
+        }
+      },
+      {
+        "text": {
+          "en": "The more pictures they take down, the more visible reality becomes!",
+          "cz": "Čím víc obrazů sundají, tím viditelnější je skutečnost!",
+          "zh": "他们摘下的画越多，现实就看得越清楚！",
+          "de": "Je mehr Bilder sie weghängen, umso sichtbarer wird die Wirklichkeit!"
+        },
+        "attribution": {
+          "en": "John Heartfield in the magazine AIZ, 3 May 1934",
+          "cz": "John Heartfield v časopise AIZ, 3. května 1934",
+          "zh": "约翰·哈特菲尔德，《工人画报》，1934年5月3日",
+          "de": "John Heartfield in der Zeitschrift AIZ, 3. Mai 1934"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "palac-u-novaku",
+        "relation": {
+          "en": "The donkey spoke here, in the theatre in the basement.",
+          "cz": "Osel promluvil tady, v divadle v suterénu.",
+          "zh": "驴子就是在这里的地下剧院开的口。",
+          "de": "Hier sprach der Esel, im Theater im Keller."
+        }
+      },
+      {
+        "slug": "werichova-vila",
+        "relation": {
+          "en": "Werich lived in this house later; today it has an exhibition about him and his time.",
+          "cz": "V tomto domě Werich později bydlel; dnes je tu výstava o něm a jeho době.",
+          "zh": "韦里赫后来就住在这里，如今里面有关于他和那个时代的展览。",
+          "de": "In diesem Haus wohnte Werich später; heute zeigt es eine Ausstellung über ihn und seine Zeit."
+        }
+      },
+      {
+        "slug": "galerie-manes",
+        "relation": {
+          "en": "The caricatures hung here in the spring of 1934.",
+          "cz": "Na jaře 1934 tu visely karikatury.",
+          "zh": "1934年春天，那场漫画展就办在这里。",
+          "de": "Hier hingen im Frühjahr 1934 die Karikaturen."
+        }
+      }
+    ],
+    "images": [
+      "/history/who-sinks-first-1933.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Donkey and the Shadow in Prague, autumn 1933. The two politicians in the donkey's skin make a speech and the city cheers; on the right, Voskovec and Werich cannot believe it. Bubi, the real donkey, sticks to his carrot, and one gentleman in the stalls is taking notes.",
+        "cz": "Osel a stín v Praze na podzim 1933. Dva politici v oslí kůži řeční a město jásá; vpravo Voskovec s Werichem nevěří vlastním očím. Opravdový osel Bubi se drží své mrkve a jeden pán v hledišti si dělá poznámky.",
+        "zh": "1933年秋天，《驴子和影子》正在布拉格上演。两个政客披着驴皮演讲，全城欢呼，右边的沃斯科维茨和韦里赫看傻了眼。真驴布比只管吃胡萝卜，台下有位先生在记笔记。",
+        "de": "„Der Esel und der Schatten“ in Prag, Herbst 1933. Die beiden Politiker im Eselsfell halten eine Rede, und die Stadt jubelt; rechts trauen Voskovec und Werich ihren Augen nicht. Bubi, der echte Esel, hält sich an seine Möhre, und ein Herr im Parkett macht sich Notizen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Heartfield",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "John Heartfield",
+          "description": {
+            "en": "How one man fought Hitler with scissors and glue (The Canvas, YouTube)",
+            "cz": "Jak jeden muž bojoval proti Hitlerovi nůžkami a lepidlem (The Canvas, YouTube, anglicky)",
+            "zh": "一个人怎样用剪刀和胶水对抗希特勒（The Canvas，YouTube，英语）",
+            "de": "Wie ein Mann mit Schere und Kleber gegen Hitler kämpfte (The Canvas, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=9_qOvU_-61o"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "give-back-the-sceptres-1934",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1934.9,
+    "year": {
+      "en": "1934",
+      "cz": "1934",
+      "zh": "1934年",
+      "de": "1934"
+    },
+    "title": {
+      "en": "Give Back the Sceptres",
+      "cz": "Vraťte nám žezla",
+      "zh": "把权杖还回来",
+      "de": "Gebt die Zepter heraus"
+    },
+    "hookLine": {
+      "en": "Two universities quarrel over a few old sceptres, and shop windows break all over Prague.",
+      "cz": "Dvě univerzity se přou o pár starých žezel a po celé Praze praskají výlohy.",
+      "zh": "两所大学争几根老权杖，碎的却是全布拉格的橱窗。",
+      "de": "Zwei Universitäten streiten um ein paar alte Zepter, und in ganz Prag gehen Schaufenster zu Bruch."
+    },
+    "summary": {
+      "en": "When [[link:the-university-gets-a-divorce-1882]]Prague's university was divided[[/link]] in 1882, the old sceptres went to the German half, and the Czech half had to have copies made. Then came the republic, and in 1920 a law turned the account around: [[b]]the Czech university was the heir of Charles IV's foundation, and the sceptres, the seal, the archive and the Carolinum belonged to it.[[/b]]\n\nThe German university did not hand them over. One minister of education after another did not press the matter, since nobody wanted a storm over a few sceptres. That went on for fourteen years.\n\nThen the Czech university got an impatient rector, the botanist Karel Domin. He went to court, and in February 1934 he won. On 20 November the ministry gave the order: hand them over.\n\nA German deputy said in parliament:\n\n[[quote:0]]\n\nThe Czechs had something to say too. One Czech deputy reminded the house that [[link:who-is-jan-hus-1412]]in 1409, when the Czechs got the upper hand at the university[[/link]], the German rector had refused to give up the insignia, and the king had sent armed men to fetch them. [[b]]Five centuries later, they were still fighting over the same things.[[/b]]\n\nOn Saturday 24 November about two hundred right-wing Czech students came to the Fruit Market, to the side of the Carolinum where the German rector had his office. German students were already inside, and somebody upstairs poured down hot water and slops. The gate was broken open, the two sides fought on the stairs, and the police had a hard time getting everyone out.\n\nThose who were put out did not go home. [[b]]They went through the centre smashing glass, mostly the windows of German and Jewish shops.[[/b]] It was explained later that most of Prague's Jews spoke German and the students could not tell them apart. But what they were shouting was “Out with the Jews”.\n\nThe windows of the Liberated Theatre went too. What did the sceptres have to do with [[link:who-sinks-first-1933]]Voskovec and Werich[[/link]]? Nothing. But to the Czech far right this theatre was enemy ground, a home of the left. They hated Germans, yet some of them did not mind Hitler's methods: one leader for the whole state, and the left and the Jews pushed aside.\n\nThree weeks earlier some had come with whistles and rotten fruit to the pair's new play, The Executioner and the Fool, which made fun of dictatorship, and brought the performance to a halt. The right-wing press took their side: the play was “tasteless and anti-national”.\n\nThe café at Mánes and the Café Slavia did not escape either. The journalist Eduard Bass wrote:\n\n[[quote:1]]\n\nOn Monday, in the hall of the law faculty, Domin announced that the insignia had been handed over. The new rector held them up for the students, one by one. After the celebration there was another fight outside. In Vienna, Berlin and Munich students took to the streets as well, to shout at the Czechs.\n\nČapek and more than sixty other writers published a statement condemning violence against “fellow citizens of another language”. Some had suggested putting the sceptres in a museum. The poet Rudolf Medek answered Čapek with an open letter in the newspaper:\n\n[[quote:2]]\n\nThat week parliament was supposed to be discussing next year's budget. On 30 November a German deputy from the Karlovy Vary district read out a passage the Czech critic F. X. Šalda had just written: [[b]]the German districts were going hungry, and far more people were out of work there than in the Czech ones.[[/b]]\n\nThe sceptres now belonged to the Czech university. The people in that deputy's district were still waiting for work.",
+      "cz": "Když se roku 1882 [[link:the-university-gets-a-divorce-1882]]pražská univerzita rozdělila[[/link]], stará žezla připadla německé polovině a česká si musela dát udělat nová. Pak přišla republika a zákon z roku 1920 obrátil účet naruby: [[b]]dědičkou školy Karla IV. je česká univerzita a žezla, pečeť, archiv i Karolinum patří jí.[[/b]]\n\nNěmecká univerzita nic nevydala. Jeden ministr školství za druhým na to netlačil, protože kvůli pár žezlům nikdo nestál o bouři. Trvalo to čtrnáct let.\n\nPak dostala česká univerzita netrpělivého rektora, botanika Karla Domina. Šel k soudu a v únoru 1934 vyhrál. 20. listopadu ministerstvo nařídilo: vydat.\n\nJeden německý poslanec řekl ve sněmovně:\n\n[[quote:0]]\n\nTaké Češi měli co říct. Jeden český poslanec připomněl, že [[link:who-is-jan-hus-1412]]roku 1409, když na univerzitě získali převahu Češi[[/link]], odmítl německý rektor insignie vydat a král pro ně poslal ozbrojence. [[b]]Uplynulo přes pět set let a přeli se pořád o totéž.[[/b]]\n\nV sobotu 24. listopadu přišly asi dvě stovky českých pravicových studentů na Ovocný trh, k té straně Karolina, kde úřadoval německý rektor. Němečtí studenti už byli uvnitř a z patra někdo lil horkou vodu a špínu. Brána povolila, na schodech se strhla rvačka a policie měla co dělat, aby všechny dostala ven.\n\nTi, které vytlačila, nešli domů. [[b]]Táhli centrem a rozbíjeli skla, nejvíc výlohy německých a židovských obchodů.[[/b]] Později se vysvětlovalo, že většina pražských Židů mluvila německy a studenti je nerozeznali. Jenže křičeli „Pryč s Židy“.\n\nRozbitá okna mělo i Osvobozené divadlo. Co měla žezla společného s [[link:who-sinks-first-1933]]Voskovcem a Werichem[[/link]]? Nic. Jenže pro českou krajní pravici to bylo hnízdo levice. Němce nenáviděla, ale některým z jejích lidí Hitlerovy způsoby nevadily: stát poslouchá jednoho vůdce a levice s Židy jdou stranou.\n\nO tři týdny dřív si někteří přinesli píšťalky a shnilé ovoce na novou hru obou autorů Kat a blázen, která si dělala legraci z diktatury, a představení přerušili. Pravicový tisk se jich zastal: hra je prý nevkusná a protinárodní.\n\nNeušla tomu ani kavárna v Mánesu, ani Slavie. Novinář Eduard Bass napsal:\n\n[[quote:1]]\n\nV pondělí oznámil Domin v aule právnické fakulty, že insignie jsou vydány. Nový rektor je studentům jednu po druhé ukázal. Po oslavě se venku znovu strhla rvačka. Do ulic vyšli i studenti ve Vídni, v Berlíně a v Mnichově, aby spílali Čechům.\n\nČapek a přes šedesát dalších spisovatelů odsoudili násilí proti „spoluobčanům jiného jazyka“. Někdo také navrhoval dát žezla do muzea. Básník Rudolf Medek odpověděl Čapkovi v novinách otevřeným dopisem:\n\n[[quote:2]]\n\nSněmovna měla ten týden jednat o rozpočtu na příští rok. 30. listopadu v ní německý poslanec z Karlovarska přečetl, co právě napsal český kritik F. X. Šalda: [[b]]německé kraje hladovějí a lidí bez práce je tam mnohem víc než v českých.[[/b]]\n\nŽezla teď patřila české univerzitě. Lidé z poslancova kraje dál čekali na práci.",
+      "zh": "1882年[[link:the-university-gets-a-divorce-1882]]布拉格的大学分家[[/link]]，古老的权杖归了德语大学，捷克大学只好照着做一套新的。后来有了共和国，1920年的一条法律把这笔账倒了过来：[[b]]捷克大学才是查理四世那所大学的继承人，权杖、印章、档案和卡罗利努姆都归它。[[/b]]\n\n德语大学没有交。历任教育部长也没有催，谁都不想为几根权杖惹出一场风波。一拖就是十四年。\n\n偏偏捷克大学来了一位急性子的校长，植物学家卡雷尔·多明。他上了法院，1934年2月，官司赢了。11月20日，教育部下令：交出来。\n\n一位德意志议员在议会里说：\n\n[[quote:0]]\n\n捷克人也有话说。一位捷克议员提醒大家，[[link:who-is-jan-hus-1412]]1409年，捷克人在大学里得了势[[/link]]，德意志校长就不肯交权杖，最后国王派兵去拿。[[b]]五百多年了，争的还是同一套东西。[[/b]]\n\n11月24日，星期六，大约两百名捷克右翼学生来到水果市场，德语大学的校长室就在卡罗利努姆这一侧。德意志学生已经守在里面，楼上有人往下泼热水和脏水。大门被撞开，双方在楼梯上打成一团，警察好不容易才把人赶出去。\n\n赶出去的人没有回家。[[b]]他们在市中心到处砸玻璃，挨砸的多半是德意志人和犹太人的店铺。[[/b]]有人后来解释，布拉格的犹太人大多讲德语，学生分不清。可是他们喊的是“犹太人滚出去”。\n\n解放剧院的窗户也碎了。权杖跟[[link:who-sinks-first-1933]]沃斯科维茨和韦里赫[[/link]]有什么关系？没关系。可是在捷克的极右翼看来，这家剧院是左派的地盘。他们恨德意志人，其中有些人却并不讨厌希特勒的办法：国家听一个领袖的，左派和犹太人靠边站。\n\n三个多星期前，就有人带着哨子和烂水果，去看两人讽刺独裁的新戏《刽子手与疯子》，把演出搅停了。右翼报纸替他们说话，说这出戏“没有品位，反民族”。\n\n马奈斯的咖啡馆、斯拉维亚咖啡馆，也没逃过去。记者爱德华·巴斯写道：\n\n[[quote:1]]\n\n星期一，多明在法学院的礼堂宣布：东西到手了。新校长把权杖一件一件举起来给学生看。庆祝完，外面又打了一架。维也纳、柏林和慕尼黑的学生也上了街，去骂捷克人。\n\n恰佩克和六十多位作家发表声明，谴责针对“说另一种语言的同胞”的暴力。也有人提过，不如把权杖送进博物馆。诗人麦德克在报上给恰佩克写了一封公开信：\n\n[[quote:2]]\n\n那个星期，议会本来要谈的是明年的预算。11月30日，一位从卡罗维发利一带来的德意志议员念了一段话，是捷克评论家沙尔达刚写的：[[b]]德意志人住的地方正在挨饿，失业的人比捷克人那边多得多。[[/b]]\n\n权杖从此归了捷克大学。那位议员家乡的人，还在等工作。",
+      "de": "Als [[link:the-university-gets-a-divorce-1882]]die Prager Universität 1882 geteilt wurde[[/link]], fielen die alten Zepter an die deutsche Hälfte, und die tschechische musste sich neue machen lassen. Dann kam die Republik, und ein Gesetz von 1920 drehte die Rechnung um: [[b]]Erbin der Hochschule Karls IV. ist die tschechische Universität, und Zepter, Siegel, Archiv und Carolinum gehören ihr.[[/b]]\n\nDie deutsche Universität gab nichts heraus. Ein Schulminister nach dem anderen drängte nicht darauf, denn niemand wollte einen Sturm um ein paar Zepter. So ging das vierzehn Jahre.\n\nDann bekam die tschechische Universität einen ungeduldigen Rektor, den Botaniker Karel Domin. Er zog vor Gericht, und im Februar 1934 gewann er. Am 20. November ordnete das Ministerium an: herausgeben.\n\nEin deutscher Abgeordneter sagte im Parlament:\n\n[[quote:0]]\n\nAuch die Tschechen hatten etwas zu sagen. Ein tschechischer Abgeordneter erinnerte daran, dass [[link:who-is-jan-hus-1412]]1409, als die Tschechen an der Universität die Oberhand bekamen[[/link]], der deutsche Rektor die Insignien nicht herausgeben wollte und der König Bewaffnete schickte. [[b]]Mehr als fünfhundert Jahre später stritt man noch immer um dasselbe.[[/b]]\n\nAm Samstag, dem 24. November, kamen etwa zweihundert rechte tschechische Studenten zum Obstmarkt, auf die Seite des Carolinums, wo der deutsche Rektor seine Kanzlei hatte. Deutsche Studenten waren schon im Haus, und von oben goss jemand heißes Wasser und Unrat herunter. Das Tor wurde aufgebrochen, auf der Treppe schlug man aufeinander ein, und die Polizei hatte Mühe, alle hinauszubringen.\n\nDie Hinausgedrängten gingen nicht nach Hause. [[b]]Sie zogen durch die Innenstadt und schlugen Scheiben ein, vor allem an deutschen und jüdischen Geschäften.[[/b]] Später hieß es zur Erklärung, die meisten Prager Juden hätten Deutsch gesprochen und die Studenten hätten sie nicht unterscheiden können. Gerufen aber haben sie: „Juden raus“.\n\nAuch am Befreiten Theater gingen die Fenster zu Bruch. Was hatten die Zepter mit [[link:who-sinks-first-1933]]Voskovec und Werich[[/link]] zu tun? Nichts. Aber für die tschechische extreme Rechte war dieses Theater ein Nest der Linken. Die Deutschen hasste sie, doch manche ihrer Leute störten sich nicht an Hitlers Methoden: Der Staat gehorcht einem Führer, und die Linken und die Juden werden beiseitegeschoben.\n\nDrei Wochen zuvor waren einige mit Trillerpfeifen und faulem Obst in das neue Stück der beiden gekommen, „Der Henker und der Narr“, das sich über die Diktatur lustig machte, und hatten die Vorstellung zum Stehen gebracht. Die rechte Presse nahm sie in Schutz: Das Stück sei geschmacklos und gegen die Nation gerichtet.\n\nAuch das Café im Mánes und das Café Slavia kamen nicht davon. Der Journalist Eduard Bass schrieb:\n\n[[quote:1]]\n\nAm Montag verkündete Domin in der Aula der Juristischen Fakultät, die Insignien seien übergeben. Der neue Rektor hielt sie den Studenten eine nach der anderen hoch. Nach der Feier gab es draußen wieder eine Schlägerei. Auch in Wien, Berlin und München gingen Studenten auf die Straße, um die Tschechen zu beschimpfen.\n\nČapek und mehr als sechzig weitere Schriftsteller verurteilten die Gewalt gegen „Mitbürger anderer Sprache“. Manche hatten auch vorgeschlagen, die Zepter in ein Museum zu geben. Der Dichter Rudolf Medek antwortete Čapek in der Zeitung mit einem offenen Brief:\n\n[[quote:2]]\n\nEigentlich sollte das Parlament in dieser Woche über den Haushalt des nächsten Jahres reden. Am 30. November las dort ein deutscher Abgeordneter aus der Karlsbader Gegend vor, was der tschechische Kritiker F. X. Šalda gerade geschrieben hatte: [[b]]Die deutschen Gegenden hungerten, und dort seien weit mehr Menschen ohne Arbeit als in den tschechischen.[[/b]]\n\nDie Zepter gehörten nun der tschechischen Universität. Die Leute im Bezirk des Abgeordneten warteten weiter auf Arbeit."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It is a historical heritage, nothing newly won, nothing seized, a historical heritage that we have in this state and would like to keep undiminished and in all honour.",
+          "cz": "Jest to historické dědictví, nic nově vybojovaného, nic uchváceného, historické dědictví, které máme v tomto státě a jež bychom rádi udrželi nezkrácené a se vší ctí.",
+          "zh": "这是历史留下的遗产，不是新近争来的，也不是抢来的。我们在这个国家里拥有它，希望能体面地、完整地把它保住。",
+          "de": "Es ist ein historisches Erbe, nichts neu Erkämpftes, nichts Geraubtes, ein historisches Erbe, das wir in diesem Staat haben und das wir gern ungeschmälert und in allen Ehren behalten würden."
+        },
+        "attribution": {
+          "en": "Deputy Luschka, Chamber of Deputies, 28 November 1934",
+          "cz": "Poslanec Luschka, poslanecká sněmovna, 28. listopadu 1934",
+          "zh": "议员卢施卡在众议院的发言，1934年11月28日",
+          "de": "Abgeordneter Luschka, Abgeordnetenhaus, 28. November 1934 (nach dem tschechischen Protokoll)"
+        }
+      },
+      {
+        "text": {
+          "en": "It is a long time since we saw demonstrations in Prague at which it was possible to smash up a café and break shop windows.",
+          "cz": "Už dávno jsme neviděli v Praze demonstrace, při nichž je možno vytloukat kavárnu a rozbíjet výklady.",
+          "zh": "在布拉格，我们已经很久没有见过这样的示威了：居然可以砸咖啡馆，可以敲碎橱窗。",
+          "de": "Schon lange haben wir in Prag keine Demonstrationen mehr gesehen, bei denen man ein Café zertrümmern und Schaufenster einschlagen kann."
+        },
+        "attribution": {
+          "en": "Eduard Bass on the Prague police, November 1934",
+          "cz": "Eduard Bass o pražské policii, listopad 1934",
+          "zh": "爱德华·巴斯批评布拉格警察，1934年11月",
+          "de": "Eduard Bass über die Prager Polizei, November 1934"
+        }
+      },
+      {
+        "text": {
+          "en": "The insignia! They belong in a museum, we are told. No. They are a living thing, because they are a living symbol of spiritual power. Otherwise the state flag would have to go to a museum as well.",
+          "cz": "Insignie! Patří prý do musea. Nikoli. Je to věc živá, protože je to živý symbol duchovní moci. Jinak by musila do musea i státní vlajka.",
+          "zh": "权杖！据说应该送进博物馆。不。它是活的，因为它是精神力量的活的象征。要不然，国旗也得送进博物馆了。",
+          "de": "Die Insignien! Ins Museum gehörten sie, heißt es. Nein. Sie sind etwas Lebendiges, denn sie sind ein lebendiges Symbol geistiger Macht. Sonst müsste auch die Staatsflagge ins Museum."
+        },
+        "attribution": {
+          "en": "Rudolf Medek, open letter to Karel Čapek, Národní listy, 29 November 1934",
+          "cz": "Rudolf Medek, otevřený dopis Karlu Čapkovi, Národní listy, 29. listopadu 1934",
+          "zh": "鲁道夫·麦德克致卡雷尔·恰佩克的公开信，《民族报》，1934年11月29日",
+          "de": "Rudolf Medek, offener Brief an Karel Čapek, Národní listy, 29. November 1934"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "The students fought here over who would keep the sceptres.",
+          "cz": "Tady se studenti prali o to, komu žezla zůstanou.",
+          "zh": "学生就是在这里为权杖打起来的。",
+          "de": "Hier prügelten sich die Studenten darum, wer die Zepter behält."
+        }
+      },
+      {
+        "slug": "ovocny-trh",
+        "relation": {
+          "en": "The students gathered on this square on 24 November 1934.",
+          "cz": "Na tomto náměstí se studenti 24. listopadu 1934 sešli.",
+          "zh": "1934年11月24日，学生就是在这个广场上聚集的。",
+          "de": "Auf diesem Platz versammelten sich die Studenten am 24. November 1934."
+        }
+      },
+      {
+        "slug": "galerie-manes",
+        "relation": {
+          "en": "The windows of its café were smashed.",
+          "cz": "V jeho kavárně rozbili okna.",
+          "zh": "这里的咖啡馆被砸了窗。",
+          "de": "In seinem Café wurden die Fenster eingeschlagen."
+        }
+      },
+      {
+        "slug": "palac-lazanskych",
+        "relation": {
+          "en": "The Café Slavia in this palace was smashed up as well.",
+          "cz": "Kavárnu Slavia v tomto paláci rozbili také.",
+          "zh": "宫里的斯拉维亚咖啡馆也被砸了。",
+          "de": "Auch das Café Slavia in diesem Palais wurde demoliert."
+        }
+      },
+      {
+        "slug": "pravnicka-fakulta-uk-knihovna",
+        "relation": {
+          "en": "In the hall of this faculty the students were shown the sceptres.",
+          "cz": "V aule této fakulty studentům žezla ukázali.",
+          "zh": "学生就是在法学院的礼堂里看到权杖的。",
+          "de": "In der Aula dieser Fakultät zeigte man den Studenten die Zepter."
+        }
+      }
+    ],
+    "images": [
+      "/history/give-back-the-sceptres-1934.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Fruit Market, 24 November 1934. Czech students push at the gate of the Carolinum and get a bucket of water from above; one window along, a professor holds on tight to the sceptre. On the right, the Estates Theatre and an audience that did not need tickets.",
+        "cz": "Ovocný trh, 24. listopadu 1934. Čeští studenti se tlačí na bránu Karolina a shora na ně letí kbelík vody; o okno dál profesor pevně svírá žezlo. Vpravo Stavovské divadlo a publikum, které nepotřebovalo vstupenky.",
+        "zh": "1934年11月24日，水果市场。捷克学生在撞卡罗利努姆的大门，楼上一桶水泼了下来，旁边窗口的教授紧紧抱着权杖。右边是庄园剧院，还有几位不用买票的观众。",
+        "de": "Der Obstmarkt am 24. November 1934. Tschechische Studenten drücken gegen das Tor des Carolinums und bekommen von oben einen Eimer Wasser ab; ein Fenster weiter hält ein Professor das Zepter fest umklammert. Rechts das Ständetheater und ein Publikum, das keine Karten brauchte."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Insigniáda",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Karolinum",
+          "description": {
+            "en": "A guided tour of the Carolinum with Professor Jan Royt (Charles University, YouTube, in Czech)",
+            "cz": "Komentovaná prohlídka Karolina s profesorem Janem Roytem (Univerzita Karlova, YouTube)",
+            "zh": "扬·罗伊特教授带你参观卡罗利努姆（查理大学，YouTube，捷克语）",
+            "de": "Ein Rundgang durch das Carolinum mit Professor Jan Royt (Karls-Universität, YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=ZeF8JBu9B9Q"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "two-oaths-1935",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1935.38,
+    "year": {
+      "en": "1933–1935",
+      "cz": "1933–1935",
+      "zh": "1933–1935年",
+      "de": "1933–1935"
+    },
+    "title": {
+      "en": "Money from Berlin",
+      "cz": "Peníze z Berlína",
+      "zh": "他拿了柏林的钱",
+      "de": "Geld aus Berlin"
+    },
+    "hookLine": {
+      "en": "A gymnastics teacher from a border town wins more votes than any party in the country.",
+      "cz": "Učitel tělocviku z pohraničního města získá víc hlasů než kterákoli strana v zemi.",
+      "zh": "一位边境小城的体操老师，得到的选票比全国哪个政党都多。",
+      "de": "Ein Turnlehrer aus einer Grenzstadt bekommt mehr Stimmen als jede andere Partei im Land."
+    },
+    "summary": {
+      "en": "The broken glass in Prague was swept up, but the anger stayed. It was one university that had [[link:give-back-the-sceptres-1934]]given up its sceptres[[/link]], yet many Germans felt that all of them had lost. Nationalists held it up everywhere as proof: look, this is how they treat us in this country.\n\nOne man had started gathering these angry people a year before. On 1 October 1933, in Cheb, a gymnastics teacher announced that he was going to unite the Germans of Czechoslovakia. His name was Konrad Henlein, he was thirty-five, and he taught in Aš, a small town on the border. He was not loud, and he rarely lost his temper.\n\nA few days later Prague banned two German parties that had grown too close to Berlin. [[b]]Their members had nowhere to go, and many of them joined Henlein's new movement.[[/b]]\n\nHe said again and again that he was loyal to the republic and believed in democracy. The ministers in Prague did not know whether to believe him. In May 1934 the foreign minister, Beneš, told President Masaryk that Henlein was taking money from Berlin. He was right: the German Foreign Office was quietly paying.\n\nThe next spring, with a parliamentary election coming, the government argued over whether to ban this movement too. In the end they asked the president, who was eighty-five. Masaryk thought a democracy should not stop so many people from voting for whom they liked, and he let it stand, as long as it changed its name. [[b]]So it became the Sudeten German Party.[[/b]]\n\nNot everyone who voted for it was fond of Berlin. In parts of the German border country four workers in ten had lost their jobs and were [[link:ten-crowns-a-week-1931]]living for a week on a ten-crown food ticket[[/link]]. When the state had work to give, it seemed to them, it thought of Czechs first. At Henlein's meetings somebody was handing out bread, sausages and money. And some did not vote for him freely: the boss, the neighbours and the local party men were putting pressure on them.\n\nFrom the hillsides you could see Germany. In two years the number of unemployed there had fallen from six million to about two. People on the border could see the jobs. They heard less about the price: the factories were making weapons, and the money was borrowed; Jews had been driven out of schools and offices, and there were people waiting to take over their posts and their shops on the cheap. [[link:how-to-be-a-refugee-1933]]Those who had fled from over there[[/link]] talked about it, but not many wanted to listen.\n\nOn 19 May the whole country voted. [[b]]Henlein's party won almost 1,250,000 votes, more than any Czech party.[[/b]] Two German voters in three had chosen him. Once the seats were shared out by district, the Czech farmers' party was still one ahead, and the prime minister was still their man. The Prager Tagblatt, Prague's big German daily, explained that Henlein had also been helped by\n\n[[quote:0]]\n\nThe heaviest losers were the German parties that had been willing to work with the Czechs. The Social Democrats fell from twenty-one seats to eleven. [[link:the-german-who-taught-czech-1926]]Professor Spina, who taught Czech,[[/link]] was still a minister, but his party had only five deputies left.\n\nThe day after the election Henlein sent Masaryk a telegram. He promised his loyalty once more, and said his party was ready to join the government. The government did not take it.\n\nOn 2 June the newly elected deputies met in Cheb, in a hotel called the Eternal Light, and [[b]]swore loyalty to Henlein.[[/b]]\n\nSixteen days later they came to Prague and walked into the Rudolfinum, where the Chamber of Deputies sat. An interpreter read out the oath in German:\n\n[[quote:1]]\n\nThen, one after another, they went up, shook hands with the prime minister, Malypetr, and said \"Ich gelobe\", I promise. The stenographer took down every one. [[b]]Which promise would count, if the two ever pulled in different directions, the record does not say.[[/b]]",
+      "cz": "Rozbité sklo v Praze zametli, ale zlost zůstala. [[link:give-back-the-sceptres-1934]]Žezla vydala[[/link]] jedna univerzita, mnozí Němci však měli pocit, že prohráli všichni. Nacionalisté to všude ukazovali jako důkaz: podívejte se, takhle s námi v tomhle státě zacházejí.\n\nJeden člověk začal ty rozzlobené svolávat už o rok dřív. 1. října 1933 oznámil v Chebu učitel tělocviku, že sjednotí Němce v Československu. Jmenoval se Konrad Henlein, bylo mu pětatřicet a učil v Aši, malém městě na hranici. Nemluvil hlasitě a málokdy se rozčílil.\n\nO pár dní později Praha zakázala dvě německé strany, které měly příliš blízko k Berlínu. [[b]]Jejich členové neměli kam jít a mnozí vstoupili do Henleinova nového hnutí.[[/b]]\n\nZnovu a znovu opakoval, že je věrný republice a věří v demokracii. Pražští ministři nevěděli, jestli mu mají věřit. V květnu 1934 řekl ministr zahraničí Beneš prezidentu Masarykovi, že Henlein bere peníze z Berlína. Měl pravdu, německé ministerstvo zahraničí potichu platilo.\n\nNa jaře příštího roku se blížily parlamentní volby a vláda se přela, jestli nezakázat i toto hnutí. Nakonec se zeptali prezidenta, kterému bylo pětaosmdesát. Masaryk soudil, že demokracie nemá tolika lidem bránit volit, koho chtějí, a kandidaturu dovolil. Hnutí jen muselo změnit jméno. [[b]]Tak vznikla Sudetoněmecká strana.[[/b]]\n\nNe každý, kdo ji volil, měl rád Berlín. V některých částech německého pohraničí přišli o práci čtyři lidé z deseti a [[link:ten-crowns-a-week-1931]]týden žili z poukázky na jídlo za deset korun[[/link]]. Když měl stát nějakou práci, myslel podle nich nejdřív na Čechy. Na Henleinových schůzích zato někdo rozdával chleba, uzeniny a peníze. A někteří ho nevolili dobrovolně: tlačil na ně zaměstnavatel, sousedé i místní členové strany.\n\nZe strání bylo vidět do Německa. Nezaměstnaných tam za dva roky ubylo ze šesti milionů asi na dva. Tu práci lidé na hranici viděli, o její ceně slýchali méně: továrny vyráběly zbraně a peníze na to byly půjčené, Židy vyhnali ze škol a úřadů a na jejich místa a obchody už čekal někdo, kdo je lacino převezme. [[link:how-to-be-a-refugee-1933]]Ti, kdo odtamtud utekli,[[/link]] o tom vyprávěli, ale poslouchat chtěl málokdo.\n\n19. května volila celá země. [[b]]Henleinova strana dostala skoro 1 250 000 hlasů, víc než kterákoli česká strana.[[/b]] Volili ji dva ze tří německých voličů. Po rozdělení mandátů podle krajů měli čeští agrárníci přesto o jedno křeslo víc a předsedou vlády zůstal jejich člověk. Velký pražský německý deník Prager Tagblatt vysvětloval, že Henleinovi pomohly také\n\n[[quote:0]]\n\nNejvíc prohrály německé strany, které byly ochotné s Čechy spolupracovat. Sociální demokraté spadli z jedenadvaceti křesel na jedenáct. [[link:the-german-who-taught-czech-1926]]Profesor Spina, který učil češtinu,[[/link]] byl pořád ministrem, ale jeho straně zbylo pět poslanců.\n\nDen po volbách poslal Henlein Masarykovi telegram. Znovu sliboval věrnost a dodal, že jeho strana je připravena vstoupit do vlády. Vláda ji nepřijala.\n\n2. června se nově zvolení poslanci sešli v Chebu v hotelu Věčné světlo a [[b]]přísahali věrnost Henleinovi.[[/b]]\n\nZa šestnáct dní přijeli do Prahy a vešli do Rudolfina, kde zasedala poslanecká sněmovna. Slib se četl česky a tlumočník ho přečetl i německy:\n\n[[quote:1]]\n\nPotom jeden po druhém vystupovali na tribunu, podávali ruku předsedovi vlády Malypetrovi a říkali „Ich gelobe“, slibuji. Stenograf zapsal každého. [[b]]Který slib platí, kdyby se ty dva jednou rozešly, v zápise není.[[/b]]",
+      "zh": "布拉格的碎玻璃扫干净了，火气却没有消。[[link:give-back-the-sceptres-1934]]交出权杖[[/link]]的是一所大学，可是许多德意志人觉得，输的是他们全体。民族主义者到处拿这件事作证：看，在这个国家里，他们就是这样对待我们的。\n\n有一个人，一年前就开始召集这些憋着气的人了。1933年10月1日，海布的一位体操老师宣布，他要把捷克斯洛伐克的德意志人团结到一起。他叫康拉德·亨莱因，三十五岁，在边境小城阿什教体操，说话不响，也不太会发脾气。\n\n几天以后，布拉格取缔了跟柏林走得太近的两个德意志政党。[[b]]它们的党员没了去处，不少人就加入了亨莱因的新组织。[[/b]]\n\n他一再说自己忠于共和国，拥护民主。捷克斯洛伐克的部长们不知道该不该信。1934年5月，外交部长贝奈斯告诉马萨里克总统：亨莱因拿了柏林的钱。他说得没错，德国外交部确实在悄悄付账。\n\n第二年春天，议会选举近了，政府里吵着要不要把这个组织也取缔掉。最后，他们去问八十五岁的总统。马萨里克认为，民主国家不该禁止这么多人选自己想选的人，便同意它参选，不过得改个名字。[[b]]于是，它成了“苏台德德意志人党”。[[/b]]\n\n投票给它的人，未必都喜欢柏林。德意志人住的边境，有些地方每十个干活的人里就有四个丢了工作，[[link:ten-crowns-a-week-1931]]靠十克朗的食品券过一星期[[/link]]。在他们看来，国家一有活干，总是先给捷克人。亨莱因的集会上，却有人发面包、香肠和钱。也有人不是自愿的：老板、邻居和当地的党员都在施压，要他们投亨莱因。\n\n站在山坡上，就能望见德国。那边的失业者，两年里从六百万降到了两百万左右。边境上的人看得见那些工作，却不大听得见代价：工厂在造武器，钱是借来的；犹太人被赶出了学校和机关，他们的位子和店铺，有人等着便宜接手。[[link:how-to-be-a-refugee-1933]]从那边逃过来的人[[/link]]讲过这些，可是肯听的人不多。\n\n5月19日，全国投票。[[b]]亨莱因的党得了将近一百二十五万票，比任何一个捷克政党都多。[[/b]]每三个德意志选民里，就有两个投了他。按各选区分配下来，捷克的农民党还是多出一席，总理照旧由他们的人来当。布拉格的德语大报《布拉格日报》解释说，帮了亨莱因的，还有\n\n[[quote:0]]\n\n输得最惨的，是一直愿意跟捷克人合作的德意志政党。社会民主党的席位从二十一个掉到十一个。[[link:the-german-who-taught-czech-1926]]教捷克语的斯皮纳教授[[/link]]还在当部长，可他的党只剩下五个议员。\n\n选举第二天，亨莱因给马萨里克发电报，再次保证忠诚，还表示他的党愿意进政府。政府没有要他们。\n\n6月2日，新当选的议员在海布的“长明灯”旅馆聚会，[[b]]向亨莱因宣誓效忠。[[/b]]\n\n十六天以后，他们到了布拉格，走进鲁道夫音乐厅，那里是众议院的会场。翻译用德语念了誓词：\n\n[[quote:1]]\n\n然后，他们一个接一个走上台，跟总理马利佩特尔握手，说：“Ich gelobe”，我宣誓。速记员把每一声都记了下来。[[b]]要是有一天，两个誓言对不上了，该听哪一个，记录里没有写。[[/b]]",
+      "de": "Die Scherben in Prag waren zusammengekehrt, aber der Zorn blieb. Es war eine Universität, die [[link:give-back-the-sceptres-1934]]ihre Zepter herausgegeben[[/link]] hatte, doch viele Deutsche hatten das Gefühl, sie alle hätten verloren. Nationalisten hielten es überall als Beweis hoch: Seht her, so geht man in diesem Staat mit uns um.\n\nEiner hatte schon ein Jahr zuvor begonnen, diese Zornigen zu sammeln. Am 1. Oktober 1933 verkündete in Eger ein Turnlehrer, er werde die Deutschen in der Tschechoslowakei einigen. Er hieß Konrad Henlein, war fünfunddreißig und unterrichtete in Asch, einer kleinen Stadt an der Grenze. Er sprach nicht laut und verlor selten die Beherrschung.\n\nEin paar Tage später verbot Prag zwei deutsche Parteien, die Berlin zu nahe gekommen waren. [[b]]Ihre Mitglieder wussten nicht, wohin, und viele gingen zu Henleins neuer Bewegung.[[/b]]\n\nImmer wieder sagte er, er stehe treu zur Republik und glaube an die Demokratie. Die Prager Minister wussten nicht, ob sie ihm glauben sollten. Im Mai 1934 sagte Außenminister Beneš zu Präsident Masaryk, Henlein nehme Geld aus Berlin. Er hatte recht: Das Auswärtige Amt zahlte im Stillen.\n\nIm nächsten Frühjahr stand eine Parlamentswahl bevor, und die Regierung stritt, ob man auch diese Bewegung verbieten solle. Am Ende fragte man den Präsidenten, der fünfundachtzig war. Masaryk meinte, eine Demokratie dürfe nicht so viele Menschen daran hindern, zu wählen, wen sie wollten, und ließ sie antreten. Nur den Namen musste sie ändern. [[b]]So wurde aus ihr die Sudetendeutsche Partei.[[/b]]\n\nNicht jeder, der sie wählte, mochte Berlin. In manchen Gegenden des deutschen Grenzlands hatten vier von zehn Arbeitern ihre Stelle verloren und [[link:ten-crowns-a-week-1931]]lebten eine Woche lang von einer Lebensmittelkarte zu zehn Kronen[[/link]]. Hatte der Staat Arbeit zu vergeben, dachte er, so schien es ihnen, zuerst an die Tschechen. Auf Henleins Versammlungen dagegen verteilte jemand Brot, Wurst und Geld. Und manche wählten ihn nicht freiwillig: Der Chef, die Nachbarn und die örtlichen Parteileute setzten sie unter Druck.\n\nVon den Berghängen konnte man nach Deutschland sehen. In zwei Jahren war die Zahl der Arbeitslosen dort von sechs Millionen auf etwa zwei gesunken. Die Arbeit sahen die Leute an der Grenze, vom Preis hörten sie weniger: Die Fabriken bauten Waffen, und das Geld war geborgt; Juden waren aus Schulen und Ämtern vertrieben, und auf ihre Stellen und Läden wartete schon jemand, der sie billig übernahm. [[link:how-to-be-a-refugee-1933]]Die von drüben geflohen waren[[/link]], erzählten davon, aber zuhören wollten nicht viele.\n\nAm 19. Mai wählte das ganze Land. [[b]]Henleins Partei bekam fast 1 250 000 Stimmen, mehr als jede tschechische Partei.[[/b]] Zwei von drei deutschen Wählern hatten für ihn gestimmt. Nach der Verteilung auf die Wahlkreise hatten die tschechischen Agrarier trotzdem einen Sitz mehr, und Ministerpräsident blieb ihr Mann. Das „Prager Tagblatt“, die große deutsche Zeitung der Stadt, erklärte, geholfen habe Henlein auch\n\n[[quote:0]]\n\nAm schwersten verloren die deutschen Parteien, die mit den Tschechen hatten zusammenarbeiten wollen. Die Sozialdemokraten fielen von einundzwanzig Sitzen auf elf. [[link:the-german-who-taught-czech-1926]]Professor Spina, der Tschechisch lehrte,[[/link]] war noch Minister, aber seiner Partei blieben fünf Abgeordnete.\n\nAm Tag nach der Wahl schickte Henlein Masaryk ein Telegramm. Noch einmal versprach er seine Treue und bot an, dass seine Partei in die Regierung eintrete. Die Regierung nahm sie nicht.\n\nAm 2. Juni trafen sich die neu gewählten Abgeordneten in Eger im Hotel „Ewiges Licht“ und [[b]]schworen Henlein die Treue.[[/b]]\n\nSechzehn Tage später kamen sie nach Prag und betraten das Rudolfinum, in dem das Abgeordnetenhaus tagte. Ein Dolmetscher las das Gelöbnis auf Deutsch vor:\n\n[[quote:1]]\n\nDann stiegen sie einer nach dem anderen auf die Tribüne, gaben Ministerpräsident Malypetr die Hand und sagten: „Ich gelobe.“ Der Stenograf schrieb jeden Einzelnen auf. [[b]]Welches Versprechen gilt, wenn die beiden einmal nicht zusammenpassen, steht nicht im Protokoll.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“… the severe economic distress of the Germans in Czechoslovakia” and “the many mistakes and omissions of Czech policy towards the Sudeten Germans.”",
+          "cz": "„… těžká hospodářská nouze československých Němců“ a „četné chyby a opomenutí české politiky vůči sudetským Němcům“.",
+          "zh": "“捷克斯洛伐克德意志人沉重的经济困境”，以及“捷克政策对苏台德德意志人犯下的许多错误和疏漏”。",
+          "de": "… „die schwere wirtschaftliche Not des tschechoslowakischen Deutschtums“ und „die zahlreichen Fehler und Unterlassungen der tschechischen Politik gegenüber den Sudetendeutschen“."
+        },
+        "attribution": {
+          "en": "Prager Tagblatt, after the election of May 1935",
+          "cz": "Prager Tagblatt po volbách v květnu 1935",
+          "zh": "《布拉格日报》，1935年5月选举之后",
+          "de": "Prager Tagblatt, nach der Wahl vom Mai 1935"
+        }
+      },
+      {
+        "text": {
+          "en": "I promise to be loyal to the Czechoslovak Republic, to observe its laws, and to carry out my mandate to the best of my knowledge and conscience.",
+          "cz": "Slibuji, že budu věren republice Československé a že budu zachovávati zákony a mandát svůj zastávati podle svého nejlepšího vědomí a svědomí.",
+          "zh": "我宣誓忠于捷克斯洛伐克共和国，遵守法律，并尽我所知、凭我的良心履行议员的职责。",
+          "de": "Ich gelobe, der Čechoslovakischen Republik treu zu sein und die Gesetze zu beobachten sowie mein Mandat nach bestem Wissen und Gewissen auszuüben."
+        },
+        "attribution": {
+          "en": "The deputies' oath, stenographic record of the Chamber of Deputies, 18 June 1935",
+          "cz": "Slib poslanců, stenoprotokol poslanecké sněmovny, 18. června 1935",
+          "zh": "议员誓词，据众议院速记记录，1935年6月18日",
+          "de": "Gelöbnis der Abgeordneten, stenografisches Protokoll des Abgeordnetenhauses, 18. Juni 1935"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "cheb",
+        "relation": {
+          "en": "Henlein founded his movement in this town, and his deputies swore loyalty to him here.",
+          "cz": "V tomto městě Henlein založil své hnutí a jeho poslanci mu tu přísahali věrnost.",
+          "zh": "亨莱因在这座城市成立了他的组织，他的议员也在这里向他宣誓效忠。",
+          "de": "In dieser Stadt gründete Henlein seine Bewegung, und hier schworen ihm seine Abgeordneten die Treue."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "The Chamber of Deputies sat here, and here they promised to be loyal to the republic.",
+          "cz": "Zasedala tu poslanecká sněmovna a tady slíbili věrnost republice.",
+          "zh": "众议院当时设在这里，他们就是在这里向共和国宣誓的。",
+          "de": "Hier tagte das Abgeordnetenhaus, und hier gelobten sie der Republik die Treue."
+        }
+      }
+    ],
+    "images": [
+      "/history/two-oaths-1935.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The Chamber of Deputies in the Rudolfinum, 18 June 1935. Henlein's deputies queue up to shake hands with the prime minister, Malypetr, and promise loyalty to the republic. On the right the stenographer takes down every word; on the left somebody is whispering.",
+        "cz": "Poslanecká sněmovna v Rudolfinu, 18. června 1935. Henleinovi poslanci stojí frontu, aby podali ruku předsedovi vlády Malypetrovi a slíbili věrnost republice. Vpravo stenograf zapisuje každé slovo, vlevo si kdosi šeptá.",
+        "zh": "1935年6月18日，鲁道夫音乐厅里的众议院。亨莱因的议员排着队，一个个跟总理马利佩特尔握手，宣誓忠于共和国。右边的速记员一字不落地记着，左边有人在咬耳朵。",
+        "de": "Das Abgeordnetenhaus im Rudolfinum, 18. Juni 1935. Henleins Abgeordnete stehen an, um Ministerpräsident Malypetr die Hand zu geben und der Republik Treue zu geloben. Rechts schreibt der Stenograf jedes Wort mit, links wird geflüstert."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/1935_Czechoslovak_parliamentary_election",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "How the Nazis created an economic miracle",
+          "description": {
+            "en": "Where the jobs across the border came from, and who paid for them (Money & Macro, YouTube)",
+            "cz": "Kde se vzala práce za hranicí a kdo ji zaplatil (Money & Macro, YouTube, anglicky)",
+            "zh": "边境那边的工作是从哪里来的，又是谁付的账（Money & Macro，YouTube，英语）",
+            "de": "Woher die Arbeit jenseits der Grenze kam und wer sie bezahlte (Money & Macro, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=yRlbUeji01U"
+        }
+      ]
+    }
+  },
+  {
+    "slug": "waiting-for-france-1936",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1936.18,
+    "year": {
+      "en": "1935–1936",
+      "cz": "1935–1936",
+      "zh": "1935–1936年",
+      "de": "1935–1936"
+    },
+    "title": {
+      "en": "Waiting for France",
+      "cz": "Čekání na Francii",
+      "zh": "等法国动手",
+      "de": "Warten auf Frankreich"
+    },
+    "hookLine": {
+      "en": "Germany sends soldiers where none are allowed. Prague is ready to act, if only Paris goes first.",
+      "cz": "Německo pošle vojáky tam, kde být nesmějí. Praha je připravena zakročit, jen musí začít Paříž.",
+      "zh": "德国把军队开进了不许驻军的地方。布拉格说自己可以动手，只等巴黎先动。",
+      "de": "Deutschland schickt Soldaten dorthin, wo keine sein dürfen. Prag ist bereit zu handeln, nur anfangen muss Paris."
+    },
+    "summary": {
+      "en": "At noon on 14 December 1935 the prime minister and the speakers of both houses came to Lány, the president's country house outside Prague. Masaryk was eighty-five. He had had a stroke, and speaking was hard for him. His chancellor read out a statement on his behalf: the office was a heavy one, he no longer had the strength for it, and so he was giving it up. He recommended Beneš as his successor, and ended:\n\n[[quote:0]]\n\nWhen it was over, the old man is said to have remarked: \"So, I'm free. Fine.\"\n\nFour days later parliament voted in the Vladislav Hall at Prague Castle. Of 440 valid ballots, 340 were for Beneš. He had been foreign minister for seventeen years, and most of the country's allies were his work, won one at a time. [[b]]The one that mattered most was France.[[/b]] In [[link:let-him-finish-his-soup-1921]]their treaty of 1924[[/link]] the two countries had agreed to act together if their security was threatened.\n\nWhat could France do if Germany attacked? The key was the Rhineland, the part of Germany that lay next to France. [[link:drawing-maps-in-paris-1919]]Under the peace of Versailles[[/link]] there could be no German soldiers there, and no fortifications. The Czechoslovak generals had worked it out: within three weeks of a German attack the French could march in through that empty land and cut Germany in two. All they had to do themselves was hold out for those three weeks.\n\nOn Saturday, 7 March 1936, not long after dawn, [[b]]German troops marched into the Rhineland.[[/b]] In Cologne the crowds threw flowers at them. The same day, in the Reichstag in Berlin, Hitler announced that he was ready to sign peace treaties with his neighbours.\n\nBefore the day was out Beneš had told the French envoy: [[b]]if France acts, Czechoslovakia will act with her.[[/b]] Then Prague began to wait.\n\nParis was waiting too, for London. The French generals said that doing anything meant calling up a huge army. The ministers said that nothing could be done without Britain. The British did not want a war. The Germans, one lord is said to have remarked, were only walking into their own back garden. Two days later France decided to guard its own border and leave it at that.\n\nBerlin was not so sure of itself either. A few weeks later Beneš said that, by all reports, there would have been serious trouble inside Germany if France had reacted sharply. [[b]]But France did not move.[[/b]]\n\nThe French prime minister admitted afterwards that in this crisis only one ally had been loyal: Czechoslovakia.\n\nPrague was not of one mind either. On 17 March the Communist leader, Gottwald, thundered in parliament against the newspapers of the right: Hitler tears up treaties, and they want to talk to him. He called it treason. And nobody from Czechoslovakia, he said, should set foot at the Berlin Olympics that summer. The speaker of the house reminded him to keep to the subject. In the end 190 athletes went, and came back with three gold medals and five silver.\n\nOn 20 March the foreign minister, Krofta, told the cabinet that the Germans were already building fortifications in the Rhineland. Some military experts thought these would be \"fatal\" for Czechoslovakia. [[b]]Once that wall was finished, the French would find it hard to come, even if they wanted to.[[/b]]\n\nOn 28 April Beneš told a group of journalists in Prague:\n\n[[quote:1]]\n\nGetting ready meant borrowing money and building bunkers. [[b]]It also meant teaching the whole of Prague to turn off the lights.[[/b]]",
+      "cz": "14. prosince 1935 v poledne přijeli předseda vlády a předsedové obou sněmoven na zámek v Lánech za Prahou. Masarykovi bylo pětaosmdesát, měl za sebou mrtvici a mluvilo se mu těžko. Prohlášení za něj přečetl kancléř: úřad je těžký, síly už na něj nestačí, a proto se ho vzdává. Za nástupce doporučil Beneše a na závěr dodal:\n\n[[quote:0]]\n\nKdyž bylo po všem, řekl prý starý pán: „Tak, jsem svobodný. Fajn.“\n\nZa čtyři dny volil parlament ve Vladislavském sále Pražského hradu. Ze 440 platných lístků jich 340 připadlo Benešovi. Sedmnáct let byl ministrem zahraničí a většinu spojenců země vyjednal on, jednoho po druhém. [[b]]Nejdůležitější byla Francie.[[/b]] [[link:let-him-finish-his-soup-1921]]Ve smlouvě z roku 1924[[/link]] si obě země slíbily, že budou postupovat společně, kdyby byla ohrožena jejich bezpečnost.\n\nCo by Francie mohla udělat, kdyby Německo zaútočilo? Klíčem bylo Porýní, část Německa, která leží u Francie. [[link:drawing-maps-in-paris-1919]]Podle versailleského míru[[/link]] tam nesměli být němečtí vojáci ani opevnění. Českoslovenští generálové si to spočítali: do tří týdnů od německého útoku mohou Francouzi tím prázdným územím vpadnout dovnitř a rozdělit Německo na dvě půlky. Oni sami musí jen ty tři týdny vydržet.\n\nV sobotu 7. března 1936, krátce po rozednění, [[b]]vstoupila německá vojska do Porýní.[[/b]] V Kolíně nad Rýnem na ně lidé házeli květiny. Týž den Hitler v berlínském Říšském sněmu oznámil, že je připraven podepsat se sousedy mírové smlouvy.\n\nJeště toho dne řekl Beneš francouzskému diplomatovi: [[b]]zakročí-li Francie, Československo půjde s ní.[[/b]] A pak začala Praha čekat.\n\nČekala i Paříž, a to na Londýn. Francouzští generálové tvrdili, že bez velké mobilizace se nedá dělat nic. Ministři tvrdili, že se nedá dělat nic bez Británie. Britové válku nechtěli. Jeden lord prý poznamenal, že Němci přece jen vešli na vlastní zahrádku. Za dva dny se Francie rozhodla, že bude hlídat svou hranici, a tím to skončilo.\n\nAni Berlín si nebyl tak jistý. O pár týdnů později Beneš řekl, že podle všech zpráv by v Německu nastala ostrá krize, kdyby Francie zareagovala tvrdě. [[b]]Jenže Francie se nepohnula.[[/b]]\n\nFrancouzský předseda vlády později přiznal, že v téhle krizi byl loajální jediný spojenec: Československo.\n\nAni Praha nebyla zajedno. 17. března hřměl vůdce komunistů Gottwald ve sněmovně proti pravicovým novinám: Hitler trhá smlouvy, a ony s ním chtějí jednat. Nazval to zradou. A na olympiádu, která měla být v létě v Berlíně, prý z Československa nepůjde ani noha. Předseda sněmovny ho napomenul, aby se držel tématu. Nakonec jelo 190 sportovců a přivezli tři zlaté a pět stříbrných medailí.\n\n20. března oznámil ministr zahraničí Krofta vládě, že Němci už v Porýní stavějí opevnění. Podle některých vojenských odborníků by to pro Československo bylo „zhoubné“. [[b]]Až bude ta zeď hotová, Francouzi se sem těžko dostanou, i kdyby chtěli.[[/b]]\n\n28. dubna řekl Beneš v Praze novinářům:\n\n[[quote:1]]\n\nPřipravit se znamenalo půjčit si peníze a stavět bunkry. [[b]]A taky naučit celou Prahu zhasínat.[[/b]]",
+      "zh": "1935年12月14日中午，总理和两院议长到了布拉格郊外的拉尼城堡。马萨里克八十五岁了，中过风，说话很吃力。总统府的秘书长替他念了一份声明：总统的职责很重，他的力气不够用了，所以辞职。他推荐贝奈斯接任，最后说：\n\n[[quote:0]]\n\n据说，念完以后，老人说了一句：“好，我自由了。”\n\n四天后，议员们在布拉格城堡的弗拉迪斯拉夫大厅投票，440张有效票里，贝奈斯得了340张。他当了十七年外交部长，国家的盟友，大多是他一个一个谈下来的。[[b]]其中最要紧的是法国。[[/b]]两国在[[link:let-him-finish-his-soup-1921]]1924年的盟约[[/link]]里说好，安全受到威胁时，一起行动。\n\n要是德国打过来，法国能怎么帮？关键在莱茵兰，也就是德国西边靠着法国的那片地方。[[link:drawing-maps-in-paris-1919]]按凡尔赛的和约[[/link]]，那里不许有德国士兵，也不许修工事。捷克斯洛伐克的将军们算过：德国一旦动手，不出三个星期，法军就能穿过这片空地打进来，把德国切成南北两半。他们要做的，就是撑过这三个星期。\n\n1936年3月7日，星期六，天亮不久，[[b]]德国军队开进了莱茵兰。[[/b]]科隆的人群朝士兵扔鲜花。同一天，希特勒在柏林的国会里宣布，他愿意跟邻国签订和平条约。\n\n当天，贝奈斯就告诉法国外交官：[[b]]只要法国采取行动，捷克斯洛伐克就跟着行动。[[/b]]然后，布拉格开始等。\n\n巴黎也在等，等伦敦。法国的将军说，要动手就得大规模动员；部长们说，没有英国不行。英国人不想打仗。据说有位勋爵讲，德国人不过是走进了自家的后花园。过了两天，法国决定只守住自己的边境。\n\n柏林自己心里也没底。几个星期后，贝奈斯说，从各处传来的消息看，要是法国当时强硬一点，德国内部就会出大乱子。[[b]]可是法国没有动。[[/b]]\n\n法国总理后来承认，在这场危机里，忠实的盟友只有捷克斯洛伐克一个。\n\n布拉格也不是一条心。3月17日，共产党的领袖哥特瓦尔德在议会里大骂右翼报纸：希特勒撕了条约，他们居然还想跟他谈，这是背叛。他还说，夏天的柏林奥运会，捷克斯洛伐克一个人都不该去。议长提醒他不要跑题。后来还是去了一百九十名运动员，带回来三块金牌、五块银牌。\n\n3月20日，外交部长克罗夫塔告诉内阁，德国人已经在莱茵兰修工事了。有些军事专家认为，这对捷克斯洛伐克会是“致命的”。[[b]]等那道墙修好，法国人就算想来，也很难过来了。[[/b]]\n\n4月28日，贝奈斯对布拉格的记者们说：\n\n[[quote:1]]\n\n怎么准备？[[b]]要借钱，要修碉堡，还要教会整个布拉格关灯。[[/b]]",
+      "de": "Am 14. Dezember 1935 kamen mittags der Ministerpräsident und die Präsidenten beider Kammern nach Schloss Lány bei Prag. Masaryk war fünfundachtzig, er hatte einen Schlaganfall hinter sich, und das Sprechen fiel ihm schwer. Sein Kanzler verlas für ihn eine Erklärung: Das Amt sei schwer, seine Kräfte reichten nicht mehr, und darum lege er es nieder. Als Nachfolger empfahl er Beneš, und er schloss:\n\n[[quote:0]]\n\nAls es vorbei war, soll der alte Herr gesagt haben: „So, ich bin frei. Fein.“\n\nVier Tage später stimmte das Parlament im Wladislaw-Saal der Prager Burg ab. Von 440 gültigen Stimmen entfielen 340 auf Beneš. Er war siebzehn Jahre lang Außenminister gewesen, und die meisten Verbündeten des Landes hatte er gewonnen, einen nach dem anderen. [[b]]Am wichtigsten war Frankreich.[[/b]] [[link:let-him-finish-his-soup-1921]]Im Vertrag von 1924[[/link]] hatten beide Länder vereinbart, gemeinsam zu handeln, wenn ihre Sicherheit bedroht war.\n\nWas konnte Frankreich tun, wenn Deutschland angriff? Der Schlüssel war das Rheinland, der Teil Deutschlands, der an Frankreich grenzt. [[link:drawing-maps-in-paris-1919]]Nach dem Frieden von Versailles[[/link]] durfte es dort keine deutschen Soldaten geben und keine Befestigungen. Die tschechoslowakischen Generäle hatten es ausgerechnet: Binnen drei Wochen nach einem deutschen Angriff konnten die Franzosen durch dieses leere Land einmarschieren und Deutschland in zwei Hälften teilen. Sie selbst mussten nur diese drei Wochen durchhalten.\n\nAm Samstag, dem 7. März 1936, kurz nach Tagesanbruch, [[b]]marschierten deutsche Truppen ins Rheinland ein.[[/b]] In Köln warf die Menge ihnen Blumen zu. Am selben Tag verkündete Hitler im Berliner Reichstag, er sei bereit, mit seinen Nachbarn Friedensverträge zu schließen.\n\nNoch am selben Tag sagte Beneš dem französischen Diplomaten: [[b]]Handelt Frankreich, dann handelt die Tschechoslowakei mit.[[/b]] Dann begann Prag zu warten.\n\nAuch Paris wartete, und zwar auf London. Die französischen Generäle sagten, ohne eine große Mobilmachung gehe gar nichts. Die Minister sagten, ohne Großbritannien gehe gar nichts. Die Briten wollten keinen Krieg. Die Deutschen, soll ein Lord bemerkt haben, gingen doch nur in ihren eigenen Hintergarten. Zwei Tage später beschloss Frankreich, die eigene Grenze zu bewachen, und dabei blieb es.\n\nAuch Berlin war sich seiner Sache nicht so sicher. Einige Wochen später sagte Beneš, nach allem, was man höre, wäre es in Deutschland zu einer schweren Krise gekommen, hätte Frankreich scharf reagiert. [[b]]Aber Frankreich rührte sich nicht.[[/b]]\n\nDer französische Ministerpräsident gab später zu, in dieser Krise sei nur ein Verbündeter treu gewesen: die Tschechoslowakei.\n\nAuch Prag war sich nicht einig. Am 17. März wetterte der Kommunistenführer Gottwald im Parlament gegen die Zeitungen der Rechten: Hitler zerreiße Verträge, und sie wollten mit ihm verhandeln. Er nannte es Verrat. Und zu den Olympischen Spielen im Sommer in Berlin dürfe aus der Tschechoslowakei niemand fahren. Der Präsident des Hauses ermahnte ihn, beim Thema zu bleiben. Am Ende fuhren 190 Sportler und brachten drei Gold- und fünf Silbermedaillen mit.\n\nAm 20. März teilte Außenminister Krofta der Regierung mit, dass die Deutschen im Rheinland bereits Befestigungen bauten. Nach Ansicht mancher Militärfachleute wäre das für die Tschechoslowakei „verderblich“. [[b]]War dieser Wall erst fertig, kamen die Franzosen kaum noch durch, selbst wenn sie wollten.[[/b]]\n\nAm 28. April sagte Beneš in Prag zu Journalisten:\n\n[[quote:1]]\n\nSich vorzubereiten hieß, Geld zu leihen und Bunker zu bauen. [[b]]Und ganz Prag beizubringen, das Licht auszumachen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I have full confidence that all will go well. And, God willing, I shall go on watching you for a while yet, to see how you are getting on.",
+          "cz": "Mám plnou důvěru, že vše půjde dobře. A dá-li Bůh, budu se na vás ještě chvíli dívat, jak to vedete.",
+          "zh": "我完全相信，一切都会顺利。要是上帝允许，我还会再看你们一阵子，看看你们做得怎么样。",
+          "de": "Ich habe volles Vertrauen, dass alles gut gehen wird. Und so Gott will, werde ich euch noch eine Weile zusehen, wie ihr es macht."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk, statement of resignation, 14 December 1935",
+          "cz": "T. G. Masaryk, abdikační prohlášení, 14. prosince 1935",
+          "zh": "托·加·马萨里克，辞职声明，1935年12月14日",
+          "de": "T. G. Masaryk, Rücktrittserklärung, 14. Dezember 1935"
+        }
+      },
+      {
+        "text": {
+          "en": "A state like ours must reckon that it could quite certainly come, but we can prevent a war. … One way to do that is to be ready for it.",
+          "cz": "Stát jako my musí počítat, že by to mohlo přijít docela určitě, ale můžeme zabránit válce. … Jednou cestou k tomu je, být na ni připraveni.",
+          "zh": "像我们这样的国家，必须考虑到，战争完全有可能到来，但我们可以阻止它。……办法之一，就是为它做好准备。",
+          "de": "Ein Staat wie der unsere muss damit rechnen, dass es ganz gewiss dazu kommen könnte, aber wir können den Krieg verhindern. … Ein Weg dazu ist, auf ihn vorbereitet zu sein."
+        },
+        "attribution": {
+          "en": "Edvard Beneš to journalists, Prague, 28 April 1936",
+          "cz": "Edvard Beneš v rozhovoru s novináři, Praha, 28. dubna 1936",
+          "zh": "爱德华·贝奈斯对记者的谈话，布拉格，1936年4月28日",
+          "de": "Edvard Beneš im Gespräch mit Journalisten, Prag, 28. April 1936"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-lany",
+        "relation": {
+          "en": "Masaryk gave up the presidency here on 14 December 1935.",
+          "cz": "Tady se Masaryk 14. prosince 1935 vzdal prezidentského úřadu.",
+          "zh": "1935年12月14日，马萨里克在这里辞去了总统职务。",
+          "de": "Hier legte Masaryk am 14. Dezember 1935 das Präsidentenamt nieder."
+        }
+      },
+      {
+        "slug": "vladislavsky-sal",
+        "relation": {
+          "en": "Parliament elected Beneš president in this hall four days later.",
+          "cz": "O čtyři dny později tu parlament zvolil prezidentem Beneše.",
+          "zh": "四天后，议会在这座大厅里选出贝奈斯当总统。",
+          "de": "Vier Tage später wählte das Parlament in diesem Saal Beneš zum Präsidenten."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "The Chamber of Deputies sat here when Gottwald spoke on 17 March 1936.",
+          "cz": "Tady zasedala poslanecká sněmovna, když v ní 17. března 1936 mluvil Gottwald.",
+          "zh": "1936年3月17日哥特瓦尔德发言时，众议院就设在这里。",
+          "de": "Hier tagte das Abgeordnetenhaus, als Gottwald am 17. März 1936 sprach."
+        }
+      }
+    ],
+    "images": [
+      "/history/waiting-for-france-1936.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague Castle, the evening of 7 March 1936. President Beneš has promised to act together with France and is waiting for Paris to ring. The French diplomat cannot look him in the eye; in the paper on the desk, German troops are crossing the Rhine.",
+        "cz": "Pražský hrad, večer 7. března 1936. Prezident Beneš slíbil, že půjde s Francií, a čeká, až se ozve Paříž. Francouzský diplomat se mu nedokáže podívat do očí; v novinách na stole přecházejí německá vojska Rýn.",
+        "zh": "1936年3月7日傍晚，布拉格城堡。贝奈斯总统答应了跟法国一起行动，正在等巴黎的电话。旁边的法国外交官不敢看他，桌上的报纸里，德军正走过莱茵河。",
+        "de": "Die Prager Burg am Abend des 7. März 1936. Präsident Beneš hat zugesagt, gemeinsam mit Frankreich zu handeln, und wartet auf den Anruf aus Paris. Der französische Diplomat kann ihm nicht in die Augen sehen; in der Zeitung auf dem Tisch überqueren deutsche Truppen den Rhein."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Remilitarisation_of_the_Rhineland",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Germany Marches Into The Rhineland – 1936",
+          "description": {
+            "en": "Newsreel of the march (British Movietone, YouTube)",
+            "cz": "Filmový týdeník z pochodu (British Movietone, YouTube, anglicky)",
+            "zh": "当年拍下的进军新闻片（British Movietone，YouTube，英语）",
+            "de": "Wochenschau vom Einmarsch (British Movietone, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=jpwmGIGEWmU"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    }
+  },
+  {
+    "slug": "the-planes-were-our-own-1936",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1936.88,
+    "year": {
+      "en": "1936–1937",
+      "cz": "1936–1937",
+      "zh": "1936–1937年",
+      "de": "1936–1937"
+    },
+    "title": {
+      "en": "The Planes Were Our Own",
+      "cz": "Letadla byla naše",
+      "zh": "自己人的飞机",
+      "de": "Die Flugzeuge waren unsere"
+    },
+    "hookLine": {
+      "en": "Prague is \"bombed\" for a day. Twenty-seven people are fined.",
+      "cz": "Praha zažije na zkoušku nálet. Sedmadvacet lidí dostane pokutu.",
+      "zh": "布拉格挨了一场“空袭”，二十七个人被罚了款。",
+      "de": "Prag wird zur Probe „bombardiert“. Siebenundzwanzig Menschen zahlen Strafe."
+    },
+    "summary": {
+      "en": "Masaryk had preached humanity all his life, and plenty of people took him for a man who would not hit back. Early in 1933 the German writer Emil Ludwig came to Lány to interview him. Halfway through, the old president lost his temper:\n\n[[quote:0]]\n\nThe conversations became a book, which came out in Prague in 1935. The next spring, when [[link:waiting-for-france-1936]]the French did not move[[/link]], [[b]]the country began looking for bricks of its own.[[/b]]\n\nThe biggest brick was the line of bunkers on the border. In April 1936 the government demanded fortifications at once, at every threatened point facing Germany and Hungary. Even the generals were taken aback; they had meant to block only the most dangerous stretches first. The ministers said the bunkers were also there to be seen by the people of the border lands, Czechs and Germans alike: [[b]]the state has not forgotten you, and it will defend the place where you live.[[/b]]\n\nThe first big ones were modelled on the French Maginot Line, and the engineers improved them as they went along. Steel barriers went up on the roads to the border.\n\nIn August work began to the west of Prague as well. A line of hundreds of small bunkers ran across the fields and along the rivers, all the way from Mělník to Slapy, [[b]]to keep enemy guns out of range of the capital.[[/b]] It was called the Prague Line.\n\nThe army drew up a shopping list too: 788 tanks, 232 fighter planes, 100,000 rifles, and guns and lorries besides, 9.3 billion crowns in all. In June the government asked the public for a loan, [[b]]and in five weeks it had almost two and a half billion.[[/b]] Love of country was one reason. Another was that anyone who bought one of the two kinds of bond would hear no more about taxes they had forgotten to pay. One deputy complained that such a pardon had no moral basis whatever.\n\nBut a bunker does not stop an aeroplane, and Prague had to learn to protect itself. At the central slaughterhouse in Holešovice, teams in protective suits practised clearing up poison gas. The government wanted everybody to own a gas mask, but the factories could not make them fast enough. One of these was in an old sugar works in Moravia, and it belonged to Baťa, the shoemakers.\n\nSchools had to learn as well. In February 1937 the radio broadcast a short play for children: the planes came closer, bombs went off, an ambulance wailed. The children and the teacher in the play were frightened. Only the narrator stayed perfectly calm and told everyone what to do.\n\nPrague's own big test had come on 20 November 1936. Two nights before, the radio announced it: aeroplanes would \"attack\" the city in two waves. The traffic would stop, the streets were to be empty, and after dark every light had to be out. The announcer also made quite clear what to do if the practice gas got into your eyes.\n\nThat day the journalists sat in the planes and looked at the city from above. The next morning the paper Venkov called it a success. Only twenty-seven people had been fined for ignoring orders during the alarm; 189 were reported because their windows showed a light. [[b]]And some university students would not do as they were told, and made fun of the policemen.[[/b]]\n\nPictures from the drill were cut into a ten-minute film, whose closing titles called on everyone, and women above all, to defend the country. It was called Attack on Prague. [[b]]In the film, all the planes were their own.[[/b]]",
+      "cz": "Masaryk celý život hlásal humanitu a mnozí ho měli za člověka, který ránu nevrátí. Začátkem roku 1933 za ním do Lán přijel na rozhovor německý spisovatel Emil Ludwig. Uprostřed řeči se starý prezident rozzlobil:\n\n[[quote:0]]\n\nZ rozhovorů vznikla kniha, která v Praze vyšla v roce 1935. Příští jaro, když [[link:waiting-for-france-1936]]se Francouzi nepohnuli[[/link]], [[b]]začala země shánět vlastní cihly.[[/b]]\n\nNejvětší cihlou byly bunkry na hranicích. V dubnu 1936 vláda požadovala, aby se okamžitě opevnila všechna ohrožená místa proti Německu a Maďarsku. Překvapilo to i generály, kteří chtěli zatím přehradit jen ty nejnebezpečnější úseky. Ministři říkali, že opevnění mají vidět i lidé v pohraničí, Češi stejně jako Němci: [[b]]stát na vás nezapomněl a bude bránit místo, kde žijete.[[/b]]\n\nPrvní velké sruby se učily od francouzské Maginotovy linie a inženýři je za pochodu vylepšovali. Na silnicích k hranici přibyly ocelové závory.\n\nV srpnu se začalo stavět i na západ od Prahy. Přes pole a podél řek se od Mělníka až ke Slapům táhla linie stovek malých bunkrů, [[b]]aby nepřátelská děla na hlavní město nedostřelila.[[/b]] Říkalo se jí Pražská čára.\n\nArmáda si sepsala i nákupní seznam: 788 tanků, 232 stíhaček, 100 000 pušek a k tomu děla a nákladní auta, dohromady za 9,3 miliardy korun. V červnu si vláda řekla lidem o půjčku [[b]]a za pět týdnů měla skoro dva a půl miliardy.[[/b]] Jedním důvodem byla láska k vlasti. Druhým to, že kdo koupil jeden ze dvou druhů dluhopisů, tomu stát odpustil daně, které kdysi zapomněl přiznat. Jeden poslanec si stěžoval, že taková amnestie nemá vůbec žádný morální podklad.\n\nJenže bunkr letadlo nezastaví a Praha se musela učit chránit sama. V ústředních jatkách v Holešovicích nacvičovaly čety v ochranných oblecích odstraňování bojových plynů. Vláda chtěla, aby měl plynovou masku každý, ale továrny je nestíhaly vyrábět. Jedna z nich stála v bývalém cukrovaru na Moravě a patřila Baťovi, který jinak dělal boty.\n\nUčit se musely i školy. V únoru 1937 vysílal rozhlas pro děti krátkou scénku: letadla se blíží, padají pumy, houká sanitka. Děti i učitel ve hře jsou vyděšení. Jen vypravěč zůstává úplně klidný a říká všem, co mají dělat.\n\nPraha sama skládala velkou zkoušku 20. listopadu 1936. Dva dny předem to v noci ohlásil rozhlas: letadla podniknou ve dvou vlnách „nálet“ na město. Doprava se zastaví, ulice musí být prázdné a po setmění nesmí nikde svítit světlo. Hlasatel také jasně vysvětlil, co dělat, když se někomu dostane cvičný plyn do očí.\n\nNovináři ten den seděli v letadlech a dívali se na město shora. Druhý den napsal Venkov, že se nálet podařil. Pokutu dostalo jen 27 lidí, kteří při poplachu neposlechli stráže. Kvůli špatně zatemněným oknům přišlo 189 oznámení. [[b]]A někteří vysokoškoláci nedbali nařízení a tropili si z policistů žerty.[[/b]]\n\nZe záběrů cvičení vznikl desetiminutový film, jehož závěrečné titulky vyzývaly k obraně vlasti všechny, a hlavně ženy. Jmenoval se Útok na Prahu. [[b]]Všechna letadla v něm byla vlastní.[[/b]]",
+      "zh": "马萨里克一辈子讲人道，不少人就以为，别人打过来，他是不会还手的。1933年初，德国作家埃米尔·路德维希到拉尼城堡采访他。谈到一半，老总统发了脾气：\n\n[[quote:0]]\n\n这些谈话后来印成了书，1935年在布拉格出版。第二年春天，[[link:waiting-for-france-1936]]法国人没有动手[[/link]]，[[b]]国家就自己找起砖头来了。[[/b]]\n\n最大的一块砖头，是边境上的碉堡。1936年4月，政府要求，面对德国和匈牙利的边境，凡是有危险的地方，马上全部修工事。连将军们都吃了一惊，他们本来只打算先堵住最危险的几段。部长们说，这也是修给边境上的人看的，不管他们是捷克人还是德意志人：[[b]]国家没有忘记你们，会守住你们那里。[[/b]]\n\n第一批大碉堡学的是法国的马其诺防线，后来工程师一边修一边改。通往边境的公路上，也装起了钢铁路障。\n\n8月，布拉格的西边也动工了。几百座小碉堡在田野和河边排成一条线，从梅尔尼克一直到斯拉皮，[[b]]要让敌人的大炮打不到首都。[[/b]]人们叫它“布拉格线”。\n\n军队还开出了一张购物单：七百八十八辆坦克，两百三十二架战斗机，十万支步枪，再加上大炮和卡车，总共要九十三亿克朗。6月，政府向老百姓借钱，[[b]]五个星期就借到了将近二十五亿。[[/b]]爱国是一个原因。另一个原因是，买了其中一种债券，以前漏的税就不追究了。有位议员抱怨，这种赦免一点道德根据都没有。\n\n可是碉堡挡不住飞机。布拉格也得学着保护自己。在霍勒绍维采的中央屠宰场，穿着防护服的队伍练习清除毒气。政府希望人人都有一副防毒面具，工厂却赶不出那么多。其中一家开在摩拉维亚的旧糖厂里，老板是做鞋的巴塔公司。\n\n学校也要学。1937年2月，电台给孩子们播了一出短剧：飞机越来越近，炸弹响了，救护车拉着警报。剧里的孩子和老师都慌了，只有讲解员不慌不忙，告诉大家该怎么做。\n\n布拉格自己的大考，是在1936年11月20日。两天前的夜里，电台就预告了：飞机将分两批“空袭”布拉格。到时候车辆停驶，街上不许有人，晚上家家熄灯。万一练习用的毒气进了眼睛，该怎么办，播音员也讲得清清楚楚。\n\n那天，记者们坐在飞机上，从天上看这座城市。第二天，《乡村报》说演习很成功：警报响了还不听指挥的人，只罚了二十七个；晚上没把灯光遮好、被举报的，有一百八十九起。[[b]]还有些大学生不肯听话，专拿警察开玩笑。[[/b]]\n\n演习的画面后来剪成了一部十分钟的短片，片尾的字幕号召大家保卫祖国，特别是妇女。片名叫《袭击布拉格》。[[b]]片子里，飞来的都是自己人的飞机。[[/b]]",
+      "de": "Masaryk hatte sein Leben lang Menschlichkeit gepredigt, und viele hielten ihn für einen, der nicht zurückschlägt. Anfang 1933 kam der deutsche Schriftsteller Emil Ludwig nach Lány, um ihn zu befragen. Mitten im Gespräch verlor der alte Präsident die Geduld:\n\n[[quote:0]]\n\nAus den Gesprächen wurde ein Buch, das 1935 in Prag erschien. Im nächsten Frühjahr, als [[link:waiting-for-france-1936]]die Franzosen sich nicht rührten[[/link]], [[b]]suchte sich das Land seine eigenen Ziegelsteine.[[/b]]\n\nDer größte Stein waren die Bunker an der Grenze. Im April 1936 verlangte die Regierung, sofort alle bedrohten Stellen gegenüber Deutschland und Ungarn zu befestigen. Selbst die Generäle waren überrascht, denn sie hatten vorerst nur die gefährlichsten Abschnitte sperren wollen. Die Minister sagten, die Bunker seien auch für die Augen der Menschen im Grenzland gedacht, für Tschechen wie für Deutsche: [[b]]Der Staat hat euch nicht vergessen, und er wird den Ort verteidigen, an dem ihr lebt.[[/b]]\n\nDie ersten großen Werke hatten die französische Maginot-Linie zum Vorbild, und die Ingenieure verbesserten sie beim Bauen. An den Straßen zur Grenze entstanden stählerne Sperren.\n\nIm August begann der Bau auch westlich von Prag. Eine Linie aus Hunderten kleiner Bunker zog sich über Felder und an Flüssen entlang, von Mělník bis Slapy, [[b]]damit feindliche Geschütze die Hauptstadt nicht erreichten.[[/b]] Man nannte sie die Prager Linie.\n\nAuch eine Einkaufsliste stellte die Armee auf: 788 Panzer, 232 Jagdflugzeuge, 100 000 Gewehre, dazu Geschütze und Lastwagen, zusammen für 9,3 Milliarden Kronen. Im Juni bat die Regierung die Bürger um eine Anleihe, [[b]]und in fünf Wochen hatte sie fast zweieinhalb Milliarden.[[/b]] Vaterlandsliebe war der eine Grund. Der andere: Wer eine der beiden Arten von Anleihen kaufte, hörte nichts mehr von Steuern, die er früher anzugeben vergessen hatte. Ein Abgeordneter beschwerte sich, eine solche Amnestie habe keinerlei moralische Grundlage.\n\nAber ein Bunker hält kein Flugzeug auf, und Prag musste lernen, sich selbst zu schützen. Im Zentralschlachthof in Holešovice übten Trupps in Schutzanzügen, Giftgas zu beseitigen. Die Regierung wollte, dass jeder eine Gasmaske besaß, doch die Fabriken kamen nicht nach. Eine von ihnen stand in einer alten Zuckerfabrik in Mähren und gehörte Baťa, dem Schuhmacher.\n\nAuch die Schulen mussten lernen. Im Februar 1937 sendete der Rundfunk ein kurzes Hörspiel für Kinder: Flugzeuge kommen näher, Bomben schlagen ein, ein Krankenwagen heult. Die Kinder und der Lehrer im Stück sind aufgeregt. Nur der Erzähler bleibt vollkommen ruhig und sagt allen, was zu tun ist.\n\nPrag selbst hatte seine große Prüfung am 20. November 1936 abgelegt. Zwei Nächte zuvor kündigte der Rundfunk sie an: Flugzeuge würden in zwei Wellen einen „Angriff“ auf die Stadt fliegen. Der Verkehr werde stillstehen, die Straßen müssten leer sein, und nach Einbruch der Dunkelheit dürfe nirgends Licht brennen. Der Sprecher erklärte auch ganz genau, was zu tun sei, wenn jemand das Übungsgas in die Augen bekam.\n\nAn diesem Tag saßen die Journalisten in den Flugzeugen und sahen von oben auf die Stadt. Am nächsten Morgen schrieb die Zeitung Venkov, die Übung sei gelungen. Nur siebenundzwanzig Menschen mussten Strafe zahlen, weil sie bei Alarm nicht gehorcht hatten. Wegen schlecht verdunkelter Fenster gab es 189 Anzeigen. [[b]]Und manche Studenten hielten sich an nichts und trieben ihre Späße mit den Polizisten.[[/b]]\n\nAus den Aufnahmen der Übung entstand ein Film von zehn Minuten, dessen Schlusstitel alle zur Verteidigung des Landes aufriefen, vor allem die Frauen. Er hieß Angriff auf Prag. [[b]]Alle Flugzeuge darin waren die eigenen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "If somebody attacked me personally, I might well beat him to death with a brick, even if I had to tear it out of the wall!",
+          "cz": "Mě osobně kdyby někdo napadl, já bych ho snad utloukl cihlou – kdybych ji měl ze zdi vyrvat!",
+          "zh": "要是有人来打我本人，我说不定会用砖头砸死他，哪怕那块砖得从墙上抠下来！",
+          "de": "Wenn mich persönlich jemand angriffe, würde ich ihn vielleicht mit einem Ziegelstein erschlagen, und müsste ich ihn aus der Wand reißen!"
+        },
+        "attribution": {
+          "en": "T. G. Masaryk to Emil Ludwig, Lány, 1933",
+          "cz": "T. G. Masaryk v rozhovoru s Emilem Ludwigem, Lány, 1933",
+          "zh": "托·加·马萨里克对埃米尔·路德维希说，拉尼，1933年",
+          "de": "T. G. Masaryk zu Emil Ludwig, Lány, 1933"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-lany",
+        "relation": {
+          "en": "Emil Ludwig came here in 1933 to interview Masaryk.",
+          "cz": "Sem přijel v roce 1933 Emil Ludwig na rozhovor s Masarykem.",
+          "zh": "1933年，埃米尔·路德维希就是到这里来采访马萨里克的。",
+          "de": "Hierher kam Emil Ludwig 1933, um Masaryk zu befragen."
+        }
+      },
+      {
+        "slug": "tvrz-stachelberg",
+        "relation": {
+          "en": "The largest of the border forts; the hill was chosen in the summer of 1936.",
+          "cz": "Největší z pohraničních tvrzí; kopec pro ni vybrali v létě 1936.",
+          "zh": "边境上最大的一座要塞，1936年夏天选定了这座山。",
+          "de": "Die größte der Grenzfestungen; der Hügel wurde im Sommer 1936 ausgewählt."
+        }
+      },
+      {
+        "slug": "vojensky-skanzen-smecno",
+        "relation": {
+          "en": "A bunker of the line that was to protect Prague from the west.",
+          "cz": "Bunkr z čáry, která měla chránit Prahu od západu.",
+          "zh": "从西边保护布拉格的那条防线上的一座碉堡。",
+          "de": "Ein Bunker der Linie, die Prag nach Westen schützen sollte."
+        }
+      },
+      {
+        "slug": "holesovicka-trznice",
+        "relation": {
+          "en": "This was the central slaughterhouse, where air-raid teams practised in 1936.",
+          "cz": "Bývala tu ústřední jatka, kde v roce 1936 cvičily protiletecké čety.",
+          "zh": "这里从前是中央屠宰场，1936年，防空队在这里演习。",
+          "de": "Hier war der Zentralschlachthof, in dem 1936 Luftschutztrupps übten."
+        }
+      },
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "The home of the radio that announced the \"attack\" on Prague.",
+          "cz": "Sídlo rozhlasu, který „nálet“ na Prahu ohlásil.",
+          "zh": "预告“空袭”布拉格的电台，就设在这里。",
+          "de": "Der Sitz des Rundfunks, der den „Angriff“ auf Prag ankündigte."
+        }
+      }
+    ],
+    "images": [
+      "/history/the-planes-were-our-own-1936.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "1936. On the left, workmen build a bunker in the hills while an officer studies the plan in surprise. On the right, Prague plays at an air raid: every light should be out, a student in a gas mask greets a policeman, and one lady has not drawn her curtain yet.",
+        "cz": "Rok 1936. Vlevo dělníci stavějí v horách bunkr a důstojník se překvapeně dívá do plánu. Vpravo má Praha cvičný nálet: všude se má zhasnout, student v plynové masce zdraví strážníka a jedna paní ještě nezatáhla závěs.",
+        "zh": "1936年。左边，工人在山里修碉堡，军官看着图纸，有点吃惊。右边，布拉格在演习防空：全城都该熄灯，一个大学生戴着防毒面具，向警察脱帽行礼，还有一位太太没来得及拉上窗帘。",
+        "de": "1936. Links bauen Arbeiter in den Bergen einen Bunker, und ein Offizier blickt überrascht auf den Plan. Rechts übt Prag den Luftangriff: Alle Lichter sollen aus sein, ein Student mit Gasmaske grüßt einen Polizisten, und eine Dame hat den Vorhang noch nicht zugezogen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Czechoslovak_border_fortifications",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Fort Stachelberg, the Czech Maginot Line fort",
+          "description": {
+            "en": "Inside one of the border forts (Lost Battlefields w Tino Struckmann, YouTube)",
+            "cz": "Uvnitř jedné z pohraničních pevností (Lost Battlefields w Tino Struckmann, YouTube, anglicky)",
+            "zh": "走进边境上的一座要塞（Lost Battlefields w Tino Struckmann，YouTube，英语）",
+            "de": "Im Inneren einer Grenzfestung (Lost Battlefields w Tino Struckmann, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=CdACz35s-sQ"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    }
+  },
+  {
+    "slug": "fifty-years-would-be-enough-1937",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1937.71,
+    "year": {
+      "en": "1937",
+      "cz": "1937",
+      "zh": "1937",
+      "de": "1937"
+    },
+    "title": {
+      "en": "We Are Going Home",
+      "cz": "Jedeme domů",
+      "zh": "我们回家",
+      "de": "Wir fahren nach Hause"
+    },
+    "hookLine": {
+      "en": "The old president is buried. His republic is not yet nineteen.",
+      "cz": "Starého prezidenta pohřbívají. Jeho republice ještě není ani devatenáct.",
+      "zh": "老总统下葬了，他的共和国还不满十九岁。",
+      "de": "Der alte Präsident wird begraben. Seine Republik ist noch keine neunzehn."
+    },
+    "summary": {
+      "en": "There was no panic in Prague in 1937. The factories were busy again, and far fewer people were out of work than a few years before. The air-raid drill was over and the curtains were open. In February the government even promised to take more Germans into public service. Henlein said it was nowhere near enough.\n\nTo see the unease, you had to go to the theatre. On 29 January the Estates Theatre put on The White Disease, a new play by Karel Čapek, [[link:then-call-them-robots-1921]]the man who gave the world the robot[[/link]]. A plague is spreading across the earth, and only one doctor, a doctor of the poor, can cure it. He will save everybody, on condition that the nations stop making war. The Marshal wants his war. In the end [[b]]a crowd shouting for war beats the doctor to death and crushes his medicine underfoot.[[/b]] Everyone in the audience knew whom the Marshal resembled.\n\nČapek often visited Masaryk and listened to him talk. Once, on a walk, the old man suddenly stopped and said he kept counting how many years the people he could rely on would last. Then he said:\n\n[[quote:0]]\n\nHe was good at waiting. Back in the 1880s he had said that the Czechs needed a second university. It was not founded until 1919, in Brno, and it was given his name: Masaryk University. But in 1937 [[b]]the republic was not yet nineteen.[[/b]]\n\nAt the beginning of September Masaryk, now eighty-seven, had another stroke. The radio reported on his condition every day, and people stayed close to their sets. At 3:29 in the morning on the 14th he died at Lány Chateau. He had been unconscious at the end and left no last words.\n\nAbout the funeral, though, he had spoken long before. In the summer of 1934 he thought he was dying and told Beneš what was on his mind, while his son Jan took it down in pencil. [[b]]Those few pages were later sealed in an envelope, which was not opened until 2025.[[/b]] He told Beneš to carry on, and to be careful. The Germans should stay in the country. Then he came to himself:\n\n[[quote:1]]\n\nIt was a big funeral. The coffin lay at Prague Castle, and in three days more than half a million people came. They queued four and six abreast all the way from Pohořelec, and soldiers brought them water. Early on the 20th it began to pour. People pulled their coats tight and went on shuffling forward.\n\nOn the 21st the coffin was placed on a gun carriage. Six ordinary soldiers walked beside it: [[b]]a Czech, a Slovak, a German, a Hungarian, a Rusyn and a Pole.[[/b]] At the Castle, Beneš gave the eulogy and promised that they would all stay faithful to his legacy. The streets were packed, and so quiet that you could hear the hooves and the footsteps. The veterans marched past the coffin without rifles. Some of them were grandfathers by now and could hardly keep in step.\n\nIn the afternoon the train left Wilson Station. Almost nineteen years earlier [[link:the-professor-comes-home-1918]]he had got off here, coming home to be president[[/link]]. Whenever he went back from the city to Lány, he liked to say: “We are going home.”",
+      "cz": "Praha roku 1937 nepropadala panice. Továrny měly zase práci a nezaměstnaných bylo mnohem méně než před pár lety. Cvičný nálet skončil a závěsy se roztáhly. V únoru dokonce vláda slíbila, že přijme víc Němců do státní služby. Henlein prohlásil, že to zdaleka nestačí.\n\nKdo chtěl vidět neklid, musel do divadla. Dne 29. ledna uvedlo Stavovské divadlo Bílou nemoc, novou hru Karla Čapka, [[link:then-call-them-robots-1921]]který dal světu slovo robot[[/link]]. Po světě se šíří nákaza a vyléčit ji umí jediný lékař, doktor chudých. Zachrání všechny, pokud národy přestanou válčit. Maršál ale svou válku chce. Nakonec [[b]]dav, který volá po válce, doktora ubije a jeho lék rozšlape.[[/b]] V hledišti každý věděl, komu se Maršál podobá.\n\nČapek jezdil za Masarykem často a naslouchal mu. Jednou se starý pán na procházce najednou zastavil a řekl, že pořád počítá, jak dlouho vydrží lidé, které dobře zná. A pak dodal:\n\n[[quote:0]]\n\nČekat uměl. Už v osmdesátých letech 19. století říkal, že Češi potřebují druhou univerzitu. Vznikla až v roce 1919 v Brně a dostala jeho jméno: Masarykova univerzita. Jenže v roce 1937 [[b]]nebylo republice ještě ani devatenáct.[[/b]]\n\nZačátkem září postihla sedmaosmdesátiletého Masaryka další mrtvice. Rozhlas denně hlásil, jak na tom je, a lidé nechtěli od přijímačů. Dne 14. září ve 3 hodiny 29 minut ráno na zámku v Lánech zemřel. Ke konci byl v bezvědomí a žádná poslední slova nezanechal.\n\nO svém pohřbu ale mluvil už dávno. V létě 1934 si myslel, že umírá, a řekl Benešovi, co měl na srdci. Syn Jan to zapisoval tužkou. [[b]]Těch pár listů skončilo v zapečetěné obálce, kterou otevřeli až v roce 2025.[[/b]] Beneš měl pokračovat v práci a být opatrný. Němci měli v republice zůstat. A pak přišla řeč na něj samého:\n\n[[quote:1]]\n\nPohřeb byl opravdu veliký. Rakev vystavili na Pražském hradě a za tři dny k ní přišlo přes půl milionu lidí. Stáli ve čtyřstupech a šestistupech až od Pohořelce a vojáci jim nosili vodu. Dvacátého časně ráno se spustil liják. Lidé se zachumlali do kabátů a pomalu postupovali dál.\n\nJednadvacátého položili rakev na dělovou lafetu. Vedle ní šlo šest prostých vojínů: [[b]]Čech, Slovák, Němec, Maďar, Rusín a Polák.[[/b]] Beneš na Hradě pronesl smuteční řeč a slíbil, že všichni zůstanou jeho odkazu věrni. Ulice byly plné a tak tiché, že bylo slyšet kopyta a kroky. Legionáři prošli kolem rakve beze zbraní. Někteří už byli dědečkové a sotva drželi krok.\n\nOdpoledne vyjel z Wilsonova nádraží vlak. Skoro před devatenácti lety [[link:the-professor-comes-home-1918]]tu vystoupil, když se vracel jako prezident[[/link]]. Pokaždé, když se z města vracel do Lán, říkával: „Jedeme domů.“",
+      "zh": "1937年的布拉格没有恐慌。工厂又忙了起来，失业的人比前几年少了许多。防空演习过去了，窗帘重新拉开。2月，政府还答应让更多德意志人进机关做事。亨莱因说，这远远不够。\n\n心里的不安，要到剧院里才看得见。1月29日，[[link:then-call-them-robots-1921]]写出“机器人”的恰佩克[[/link]]在庄园剧院推出新戏《白色病》：一种瘟疫传遍世界，只有一位穷人的医生会治。他愿意救所有人，条件是各国停止打仗。元帅偏要开战，最后，[[b]]一群高喊战争的人把医生活活打死，还踩碎了药瓶。[[/b]]台下的人都明白，元帅像谁。\n\n恰佩克常去看望马萨里克，听他聊天。有一次，老人在散步时忽然停下来，说他总在算，那些靠得住的人还能撑多少年。他说：\n\n[[quote:0]]\n\n他很会等。早在1880年代，他就说捷克人需要第二所大学，这所大学到1919年才在布尔诺办起来，用的就是他的名字：马萨里克大学。可是到了1937年，[[b]]共和国还不满十九岁。[[/b]]\n\n9月初，八十七岁的马萨里克又中风了。电台每天报告病情，人们守着收音机。14日凌晨3点29分，他在拉尼城堡去世，临终前一直昏迷，没有留下遗言。\n\n不过，葬礼的事，他早就说过了。三年前的夏天，他以为自己快死了，对贝奈斯交代了一番，儿子扬在旁边用铅笔记下来。[[b]]这几页纸后来封进信封，直到2025年才拆开。[[/b]]他叫贝奈斯继续干，小心些；德意志人应该留在这个国家里。然后，他说到了自己：\n\n[[quote:1]]\n\n葬礼果然很大。灵柩停在布拉格城堡，三天里来了五十多万人。队伍四个人、六个人一排，从波霍热莱茨一直排过来，士兵给大家送水。20日清早下起大雨，人们裹紧大衣，继续慢慢往前挪。\n\n21日，灵柩放上炮车，六名普通士兵走在旁边：[[b]]捷克人、斯洛伐克人、德意志人、匈牙利人、卢森尼亚人和波兰人，各一名。[[/b]]贝奈斯在城堡里致悼词，保证大家会忠于他的遗愿。街上站满了人，却静得只听见马蹄和脚步。老兵们不带枪，走过灵柩，有几个已经是爷爷了，步子都快跟不上。\n\n下午，火车从威尔逊车站开出。将近十九年前，[[link:the-professor-comes-home-1918]]他就是在这里下车，回来当总统的[[/link]]。每次从城里回拉尼，他总爱说一句：“我们回家。”",
+      "de": "Im Prag des Jahres 1937 herrschte keine Panik. Die Fabriken hatten wieder zu tun, und es gab viel weniger Arbeitslose als noch vor ein paar Jahren. Die Luftschutzübung war vorbei, die Vorhänge waren wieder offen. Im Februar versprach die Regierung sogar, mehr Deutsche in den Staatsdienst aufzunehmen. Henlein erklärte, das reiche bei weitem nicht.\n\nWer die Unruhe sehen wollte, musste ins Theater gehen. Am 29. Januar zeigte das Ständetheater „Die weiße Krankheit“, das neue Stück von Karel Čapek, [[link:then-call-them-robots-1921]]der der Welt den Roboter geschenkt hatte[[/link]]. Eine Seuche zieht um die Erde, und nur ein einziger Arzt, ein Arzt der Armen, kann sie heilen. Er will alle retten, wenn die Völker aufhören, Krieg zu führen. Der Marschall aber will seinen Krieg. Am Ende [[b]]erschlägt eine Menge, die nach Krieg schreit, den Arzt und zertritt seine Medizin.[[/b]] Im Publikum wusste jeder, wem der Marschall ähnelte.\n\nČapek besuchte Masaryk oft und hörte ihm zu. Einmal blieb der alte Herr auf einem Spaziergang plötzlich stehen und sagte, er rechne ständig nach, wie lange die Leute noch durchhalten, die er gut kenne. Dann sagte er:\n\n[[quote:0]]\n\nWarten konnte er. Schon in den 1880er Jahren hatte er gesagt, die Tschechen brauchten eine zweite Universität. Gegründet wurde sie erst 1919 in Brünn, und sie bekam seinen Namen: Masaryk-Universität. Doch 1937 [[b]]war die Republik noch keine neunzehn Jahre alt.[[/b]]\n\nAnfang September erlitt Masaryk, inzwischen siebenundachtzig, einen weiteren Schlaganfall. Das Radio berichtete täglich, wie es ihm ging, und die Leute blieben bei ihren Geräten. Am 14. um 3 Uhr 29 morgens starb er auf Schloss Lány. Zuletzt war er bewusstlos, letzte Worte hinterließ er nicht.\n\nÜber sein Begräbnis hatte er allerdings längst gesprochen. Im Sommer 1934 glaubte er zu sterben und sagte Beneš, was ihm am Herzen lag. Sein Sohn Jan schrieb mit Bleistift mit. [[b]]Die paar Blätter kamen später in einen versiegelten Umschlag, der erst 2025 geöffnet wurde.[[/b]] Beneš solle weitermachen und vorsichtig sein. Die Deutschen sollten im Land bleiben. Dann kam er auf sich selbst:\n\n[[quote:1]]\n\nEs wurde wirklich ein großes Begräbnis. Der Sarg stand auf der Prager Burg, und in drei Tagen kamen mehr als eine halbe Million Menschen. Zu viert und zu sechst nebeneinander standen sie vom Pohořelec her an, und Soldaten brachten ihnen Wasser. Am 20. begann es frühmorgens zu schütten. Die Leute zogen die Mäntel enger und rückten langsam weiter vor.\n\nAm 21. wurde der Sarg auf eine Geschützlafette gehoben. Neben ihm gingen sechs einfache Soldaten: [[b]]ein Tscheche, ein Slowake, ein Deutscher, ein Ungar, ein Ruthene und ein Pole.[[/b]] Auf der Burg hielt Beneš die Trauerrede und versprach, alle würden seinem Vermächtnis treu bleiben. Die Straßen waren voll und so still, dass man die Hufe und die Schritte hörte. Die Legionäre zogen ohne Waffen am Sarg vorbei. Manche waren schon Großväter und konnten kaum Schritt halten.\n\nAm Nachmittag verließ der Zug den Wilsonbahnhof. Fast neunzehn Jahre zuvor [[link:the-professor-comes-home-1918]]war er hier ausgestiegen, als er als Präsident heimkehrte[[/link]]. Immer wenn er aus der Stadt nach Lány zurückfuhr, sagte er gern: „Wir fahren nach Hause.“"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Fifty years of the republic, that would be enough for me. Then I’d be afraid of nothing any more… In fifty years freedom will have got into people’s blood; and if somebody comes at us then, you’ll be amazed!",
+          "cz": "Padesát let republiky, to už by mi stačilo. Pak už se ničeho nebojím… Za padesát let, to už přejde lidem svoboda do krve; ať si pak někdo na nás přijde, to budete koukat!",
+          "zh": "共和国有五十年，我就够了。到那时候，我什么都不怕了……过上五十年，自由就进了人们的血液。到时候再有人来打我们，你们等着瞧吧！",
+          "de": "Fünfzig Jahre Republik, das würde mir genügen. Dann fürchte ich nichts mehr… In fünfzig Jahren ist den Menschen die Freiheit ins Blut übergegangen; soll dann nur einer über uns kommen, da werdet ihr staunen!"
+        },
+        "attribution": {
+          "en": "T. G. Masaryk, as recorded by Karel Čapek",
+          "cz": "T. G. Masaryk, zaznamenal Karel Čapek",
+          "zh": "托·加·马萨里克，卡雷尔·恰佩克记录",
+          "de": "T. G. Masaryk, aufgezeichnet von Karel Čapek"
+        }
+      },
+      {
+        "text": {
+          "en": "They’ll make a big funeral, the first president and all that nonsense… People are stupid, the Czechs like a funeral. They like a funeral best of all, so let them have it.",
+          "cz": "Udělají veliký funus, první prezident a všechny ty hlouposti… Lidé jsou hloupí, Češi rádi funus. Nejraději mají funus, tak ať ho mají.",
+          "zh": "他们会办一场大葬礼，什么第一任总统，全是那些蠢话……人都是傻的，捷克人喜欢葬礼。他们最喜欢的就是葬礼，那就让他们办吧。",
+          "de": "Sie werden ein großes Begräbnis machen, der erste Präsident und all der Unsinn… Die Leute sind dumm, die Tschechen mögen Begräbnisse. Am liebsten haben sie ein Begräbnis, also sollen sie es haben."
+        },
+        "attribution": {
+          "en": "T. G. Masaryk to Edvard Beneš, noted down by Jan Masaryk, Lány, August 1934",
+          "cz": "T. G. Masaryk Edvardu Benešovi, zapsal Jan Masaryk, Lány, srpen 1934",
+          "zh": "托·加·马萨里克对爱德华·贝奈斯说，扬·马萨里克记录，拉尼，1934年8月",
+          "de": "T. G. Masaryk zu Edvard Beneš, notiert von Jan Masaryk, Lány, August 1934"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-lany",
+        "relation": {
+          "en": "Masaryk died here on 14 September 1937; he is buried in the village cemetery.",
+          "cz": "Tady Masaryk 14. září 1937 zemřel; pohřben je na zdejším hřbitově.",
+          "zh": "1937年9月14日，马萨里克在这里去世，就葬在村里的墓园。",
+          "de": "Hier starb Masaryk am 14. September 1937; begraben ist er auf dem Dorffriedhof."
+        }
+      },
+      {
+        "slug": "estates-theatre",
+        "relation": {
+          "en": "Čapek's The White Disease opened here on 29 January 1937.",
+          "cz": "29. ledna 1937 tu měla premiéru Čapkova Bílá nemoc.",
+          "zh": "1937年1月29日，恰佩克的《白色病》在这里首演。",
+          "de": "Hier hatte am 29. Januar 1937 Čapeks „Die weiße Krankheit“ Premiere."
+        }
+      },
+      {
+        "slug": "vyhlidka-hradcanske-namesti",
+        "relation": {
+          "en": "The square in front of the Castle was full of people on the morning of the funeral.",
+          "cz": "Náměstí před Hradem bylo ráno v den pohřbu plné lidí.",
+          "zh": "葬礼那天上午，城堡前的这座广场站满了人。",
+          "de": "Der Platz vor der Burg war am Morgen des Begräbnisses voller Menschen."
+        }
+      },
+      {
+        "slug": "pamatnik-tg-masaryka",
+        "relation": {
+          "en": "His statue stands today on the square from which the crowd watched the ceremony.",
+          "cz": "Jeho socha dnes stojí na náměstí, odkud lidé obřad sledovali.",
+          "zh": "当年人群观礼的广场上，如今立着他的雕像。",
+          "de": "Seine Statue steht heute auf dem Platz, von dem aus die Menge der Feier zusah."
+        }
+      },
+      {
+        "slug": "manesuv-most",
+        "relation": {
+          "en": "The gun carriage with the coffin crossed the river here.",
+          "cz": "Tudy přejela lafeta s rakví přes řeku.",
+          "zh": "载着灵柩的炮车从这座桥上过河。",
+          "de": "Hier überquerte die Lafette mit dem Sarg den Fluss."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "The procession stopped here at the grave of the Unknown Soldier.",
+          "cz": "Průvod se tu zastavil u hrobu Neznámého vojína.",
+          "zh": "队伍在这里的无名烈士墓前停了下来。",
+          "de": "Hier hielt der Zug am Grab des Unbekannten Soldaten."
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Then Wilson Station: from here the train took him home to Lány.",
+          "cz": "Tehdy Wilsonovo nádraží: odtud ho vlak odvezl domů do Lán.",
+          "zh": "当时叫威尔逊车站，火车从这里送他回拉尼。",
+          "de": "Damals Wilsonbahnhof: Von hier brachte ihn der Zug heim nach Lány."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The other station has carried his name since 1919; the funeral train did not leave from here.",
+          "cz": "Druhé nádraží nese jeho jméno od roku 1919; smuteční vlak ale nevyjel odtud.",
+          "zh": "另一座车站，1919年起就用他的名字；不过灵车不是从这里开出的。",
+          "de": "Der andere Bahnhof trägt seit 1919 seinen Namen; der Trauerzug fuhr aber nicht von hier ab."
+        }
+      },
+      {
+        "slug": "masarykovo-nabrezi",
+        "relation": {
+          "en": "The embankment by the National Theatre now bears his name.",
+          "cz": "Nábřeží u Národního divadla dnes nese jeho jméno.",
+          "zh": "国家剧院旁的这条滨河大道，如今以他的名字命名。",
+          "de": "Der Kai am Nationaltheater trägt heute seinen Namen."
+        }
+      },
+      {
+        "slug": "namesti-prezidenta-masaryka-kunratice",
+        "relation": {
+          "en": "The bust here is by Vincenc Makovský, the sculptor who took his death mask.",
+          "cz": "Zdejší bustu vytvořil Vincenc Makovský, sochař, který sňal jeho posmrtnou masku.",
+          "zh": "这里的胸像出自文岑茨·马科夫斯基之手，马萨里克的遗容面模也是他做的。",
+          "de": "Die Büste hier stammt von Vincenc Makovský, dem Bildhauer, der seine Totenmaske abnahm."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Death_and_state_funeral_of_Tom%C3%A1%C5%A1_Masaryk",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "President Masaryk's Funeral, 1937",
+          "description": {
+            "en": "Newsreel of the funeral, without sound (British Movietone, YouTube)",
+            "cz": "Filmový týdeník z pohřbu, beze zvuku (British Movietone, YouTube)",
+            "zh": "葬礼的新闻片，无声（British Movietone，YouTube）",
+            "de": "Wochenschau vom Begräbnis, ohne Ton (British Movietone, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=EAHLdao42Jo"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "artefacts": [
+      {
+        "src": "/history/fifty-years-would-be-enough-1937-banknote.webp",
+        "caption": {
+          "en": "T. G. Masaryk on the 5000-koruna note, 2009",
+          "cz": "T. G. Masaryk na pětitisícikorunové bankovce, 2009",
+          "zh": "五千克朗纸币上的托·加·马萨里克，2009年版",
+          "de": "T. G. Masaryk auf dem 5000-Kronen-Schein, 2009"
+        }
+      }
+    ],
+    "images": [
+      "/history/fifty-years-would-be-enough-1937.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "21 September 1937. The train is taking Masaryk home to Lány. The coffin lies under the flag, with four soldiers standing guard. Along the track wait countrywomen, miners, gamekeepers and railwaymen, and a little girl waves to him.",
+        "cz": "21. září 1937. Vlak veze Masaryka domů do Lán. Rakev je přikrytá vlajkou a stráží ji čtyři vojáci. Podél trati čekají venkovské ženy, horníci, hajní a železničáři a malá holčička mu mává.",
+        "zh": "1937年9月21日，火车送马萨里克回拉尼。灵柩上盖着国旗，四名士兵守在旁边。铁路沿线站着农妇、矿工、护林员和铁路工人，一个小女孩向他挥手。",
+        "de": "21. September 1937. Der Zug bringt Masaryk heim nach Lány. Der Sarg liegt unter der Flagge, vier Soldaten halten Wache. Entlang der Strecke warten Bäuerinnen, Bergleute, Förster und Eisenbahner, und ein kleines Mädchen winkt ihm zu."
+      }
+    ]
+  },
+  {
+    "slug": "my-word-of-honour-1938",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.19,
+    "year": {
+      "en": "1937–1938",
+      "cz": "1937–1938",
+      "zh": "1937–1938年",
+      "de": "1937–1938"
+    },
+    "title": {
+      "en": "“My Word of Honour”",
+      "cz": "„Mé čestné slovo“",
+      "zh": "“我以名誉担保”",
+      "de": "„Mein Ehrenwort“"
+    },
+    "hookLine": {
+      "en": "Göring makes a promise, and a night train is turned back.",
+      "cz": "Göring něco slíbí a noční vlak pošlou zpátky.",
+      "zh": "戈林许下一个诺言，一列夜车被赶了回去。",
+      "de": "Göring gibt ein Versprechen, und ein Nachtzug wird zurückgeschickt."
+    },
+    "summary": {
+      "en": "On Sunday, 17 October 1937, the great steeplechase was run at Pardubice. German riders had been winning it year after year. This time Lata Brandisová, forty-two years old, came in first on the Czech mare Norma. [[b]]The crowd of forty thousand would not go home.[[/b]] On the same day, in Teplice near the border, [[link:two-oaths-1935]]Henlein[[/link]]'s right-hand man Karl Hermann Frank got into a scuffle with the police and was led away. In the days that followed, the Berlin papers raged about Czechs oppressing Germans.\n\nOn 5 November the doors of the Chancellery in Berlin stayed shut for more than four hours. Hitler told his foreign minister and the heads of the armed forces that Germany needed more land, and that only force would get it. Austria and Czechoslovakia had to be taken first, [[b]]the Czechs with “lightning speed”.[[/b]] [[link:fifty-years-would-be-enough-1937]]President Masaryk[[/link]] never knew any of this. Hitler also believed that Britain, and probably France as well, [[link:waiting-for-france-1936]]had already quietly given up on the Czechs[[/link]]. The meeting was not made public.\n\nAt Christmas Beneš said on the radio that the most dangerous year since the war had been 1936, and that 1938 ought to be a year of negotiations.\n\nOn the evening of 11 March 1938 the Austrian chancellor announced on the radio that he was yielding to force, so that no soldiers' blood would be shed. The German army was to march in the next morning. That same evening Göring was giving a grand reception in Berlin. The Czechoslovak minister, Vojtěch Mastný, came to him in alarm: were they next? Göring said no, as long as Prague did not mobilise. And he added:\n\n[[quote:0]]\n\nPrague promised not to mobilise. Mastný himself did not believe Göring.\n\nAt daybreak the German army marched into Austria, and people threw flowers along the way. Hitler, too, came back to the country where he was born. On 13 March Austria became part of Germany. On the 15th more than two hundred thousand people packed Heroes’ Square in Vienna and cheered him wildly. From the balcony of the palace he said:\n\n[[quote:1]]\n\n[[b]]Not everyone in Vienna was cheering, of course.[[/b]] In those same days Jews were forced to kneel on the pavements and scrub off slogans for an independent Austria, while crowds stood around and watched.\n\nSome had seen it coming. On the evening of the 11th, before the army arrived, the station in Vienna was already packed. At 11.15 the night train left for Prague, crammed with Jews, socialists and journalists. Nazi stormtroopers searched it on the way and took whatever was worth taking. On board was Fritz Grünbaum, the most popular comedian in Vienna, born in Brno. At a show not long before, the lights had suddenly gone out, and he had said into the darkness:\n\n[[quote:2]]\n\nThe first stop across the border was Břeclav, in Czechoslovakia. [[link:how-to-be-a-refugee-1933]]Five years earlier, people fleeing to this country had not even needed a visa[[/link]]. But there were more and more refugees, and fewer and fewer countries willing to take them. [[b]]Prague was afraid that those who came would never be able to leave.[[/b]] That day the Ministry of the Interior had just given an order: no Austrians were to be let in, without exception. The police told them to get off and wait for the next train back. The writer Richard Bermann hurried to send President Beneš a telegram:\n\n[[quote:3]]\n\n[[b]]A hundred and eighty people were sent back all the same.[[/b]] A few of them slipped off at the first station in Austria and made their way back across the border through the woods.\n\nIt took Bermann three attempts to get out. On 3 May he crossed the border with a Czech passport, issued at Beneš's personal request. [[b]]Grünbaum had no such passport.[[/b]] That same month he was taken to the concentration camp at Dachau.\n\nAustria was gone, and Bohemia and Moravia now had Germany on three sides. By the end of March the German farmers' party and then the German Catholic party had merged into Henlein's. [[link:the-german-who-taught-czech-1926]]Professor Spina, who taught Czech,[[/link]] gave up all his offices. Of the German parties, only the Social Democrats still stood by the Czechs.\n\nOn 28 March Hitler received Henlein in Berlin and told him to keep making demands on Prague, demands that Prague could not possibly accept. Henlein understood perfectly and summed it up in one sentence: [[b]]“We must always demand so much that they can never satisfy us.”[[/b]]",
+      "cz": "V neděli 17. října 1937 se v Pardubicích jela Velká steeplechase. Rok co rok ji vyhrávali němečtí jezdci, ale tentokrát doběhla první česká klisna Norma a v sedle měla dvaačtyřicetiletou Latu Brandisovou. [[b]]Čtyřicet tisíc diváků se nechtělo rozejít.[[/b]] Tentýž den se v Teplicích u hranic pravá ruka [[link:two-oaths-1935]]Konrada Henleina[[/link]] Karl Hermann Frank porval s policisty a ti ho odvedli. V dalších dnech berlínské noviny zuřily, jak Češi utlačují Němce.\n\nDne 5. listopadu zůstaly dveře berlínského kancléřství přes čtyři hodiny zavřené. Hitler řekl ministru zahraničí a velitelům armády, že Německo potřebuje víc půdy a že ji získá jedině silou. Nejdřív je třeba zabrat Rakousko a Československo, [[b]]a to Čechy „bleskově“.[[/b]] O tom všem se [[link:fifty-years-would-be-enough-1937]]prezident Masaryk[[/link]] už nedozvěděl. Hitler také věřil, že Británie a nejspíš i Francie [[link:waiting-for-france-1936]]už Čechy v duchu odepsaly[[/link]]. O schůzce se veřejnost nedozvěděla.\n\nO Vánocích řekl Beneš v rozhlase, že nejnebezpečnějším rokem od války byl rok 1936 a že rok 1938 by měl být rokem jednání.\n\nVečer 11. března 1938 oznámil rakouský kancléř v rozhlase, že ustupuje násilí, aby netekla krev vojáků. Druhý den ráno měla německá armáda vpochodovat. Tentýž večer pořádal Göring v Berlíně velkou recepci. Československý vyslanec Vojtěch Mastný za ním přišel celý rozrušený: jsme na řadě my? Göring řekl, že ne, pokud Praha nevyhlásí mobilizaci. A dodal:\n\n[[quote:0]]\n\nPraha slíbila, že mobilizovat nebude. Mastný sám Göringovi nevěřil.\n\nZa svítání vpochodovala německá armáda do Rakouska a lidé jí cestou házeli květiny. Do země, kde se narodil, se vrátil i Hitler. Dne 13. března se Rakousko stalo součástí Německa. Patnáctého se na vídeňském náměstí Hrdinů tísnilo přes dvě stě tisíc lidí a nadšeně ho vítalo. Z balkonu paláce řekl:\n\n[[quote:1]]\n\n[[b]]Ne každý ve Vídni ovšem jásal.[[/b]] V týchž dnech museli Židé vkleče drhnout z chodníků hesla pro samostatné Rakousko a kolem stály davy zvědavců.\n\nNěkteří to tušili předem. Večer 11. března, ještě než armáda přišla, bylo na nádraží ve Vídni už plno. Ve 23.15 vyjel noční vlak do Prahy, nacpaný Židy, socialisty a novináři. Úderníci SA ho cestou prohledávali a brali, co mělo cenu. Jel v něm i Fritz Grünbaum, nejoblíbenější vídeňský komik, rodák z Brna. Krátce předtím při jednom představení najednou zhaslo světlo a on řekl do tmy:\n\n[[quote:2]]\n\nPrvní stanicí za hranicí byla Břeclav, už v Československu. [[link:how-to-be-a-refugee-1933]]Před pěti lety lidé na útěku do téhle země nepotřebovali ani vízum[[/link]]. Jenže uprchlíků přibývalo a zemí ochotných je přijmout ubývalo. [[b]]Praha se bála, že kdo přijde, už nebude mít kam odejít.[[/b]] Toho dne vydalo ministerstvo vnitra příkaz: žádného Rakušana nepouštět, bez výjimky. Policisté jim řekli, ať vystoupí a počkají na další vlak zpátky. Spisovatel Richard Bermann běžel poslat prezidentu Benešovi telegram:\n\n[[quote:3]]\n\n[[b]]Sto osmdesát lidí stejně poslali zpátky.[[/b]] Několik jich v první rakouské stanici vyklouzlo z vlaku a vrátilo se přes hranici lesem.\n\nBermannovi se podařilo uprchnout až napotřetí. Dne 3. května přejel hranici s českým pasem, který mu vystavili na osobní Benešovo přání. [[b]]Grünbaum takový pas neměl.[[/b]] Ještě ten měsíc ho odvezli do koncentračního tábora Dachau.\n\nRakousko zmizelo a Čechy s Moravou měly teď Německo ze tří stran. Koncem března splynula s Henleinovou stranou německá strana zemědělců a po ní i německá katolická strana. [[link:the-german-who-taught-czech-1926]]Profesor Spina, který učil češtinu,[[/link]] se vzdal všech funkcí. Z německých stran stáli při Češích už jen sociální demokraté.\n\nDne 28. března přijal Hitler v Berlíně Henleina a uložil mu, aby Praze předkládal stále nové požadavky, a to takové, jaké Praha nemůže přijmout. Henlein dobře pochopil a shrnul to do jediné věty: [[b]]„Musíme vždycky žádat tolik, aby nás nikdy nemohli uspokojit.“[[/b]]",
+      "zh": "1937年10月17日，星期天，帕尔杜比采举行障碍赛马。这些年总是德国骑手赢，这一次，四十二岁的拉塔·布兰迪索娃骑着捷克母马诺尔玛，第一个冲过终点。[[b]]四万观众久久不肯散去。[[/b]]同一天，在边境的特普利采，[[link:two-oaths-1935]]亨莱因[[/link]]的助手弗兰克跟警察扭打起来，被带走了。接下来几天，柏林的报纸大骂捷克人欺压德意志人。\n\n11月5日，柏林总理府的门关了四个多小时。希特勒对外交部长和军队的首脑们说，德国需要更多土地，只能靠武力。最先要拿下的是奥地利和捷克斯洛伐克，[[b]]对捷克人，要“快得像闪电”。[[/b]]这些，[[link:fifty-years-would-be-enough-1937]]马萨里克总统[[/link]]都不知道。希特勒还相信，英国，多半也包括法国，[[link:waiting-for-france-1936]]心里早就放弃了捷克人[[/link]]。这次谈话没有公开。\n\n圣诞节，贝奈斯在电台里说，战后最危险的一年是1936年，1938年应该会是谈判的一年。\n\n1938年3月11日晚上，奥地利总理在电台里宣布，他向武力让步，不让士兵流血。第二天早上，德国军队就要开进去了。同一个晚上，戈林在柏林大宴宾客。捷克斯洛伐克公使马斯特尼慌忙来问，会不会也打我们。戈林说不会，只要布拉格不动员。他还加了一句：\n\n[[quote:0]]\n\n布拉格答应不动员。马斯特尼自己并不相信戈林。\n\n天一亮，德国军队开进了奥地利，一路有人献花。希特勒也回到了他出生的国家。13日，奥地利成了德国的一部分。15日，维也纳的英雄广场上挤了二十多万人，对着他狂热地欢呼。他站在皇宫的阳台上说：\n\n[[quote:1]]\n\n[[b]]当然，不是每个维也纳人都在欢呼。[[/b]]就在这几天，犹太人被逼着跪在人行道上，擦洗拥护奥地利独立的标语，旁边站满了看热闹的人。\n\n有些人早就料到了。11日晚上，军队还没进来，维也纳的车站已经挤满了人。11点15分，开往布拉格的夜车出发，车厢里塞满了犹太人、社会党人和记者。纳粹冲锋队一路搜查，拿走值钱的东西。车上有维也纳最红的喜剧演员弗里茨·格林鲍姆，他是布尔诺人。不久前有一场演出，剧场忽然停电，他在黑暗里说：\n\n[[quote:2]]\n\n过了边境，就是捷克斯洛伐克的小站布热茨拉夫。[[link:how-to-be-a-refugee-1933]]五年前，逃到这个国家还不用签证[[/link]]。可是难民越来越多，肯接收他们的国家越来越少，[[b]]布拉格怕他们来了以后，没有别的国家可去，只能一直留下。[[/b]]这天，内政部刚刚下令，奥地利人一律不准入境。警察让他们下车，等下一班火车回去。作家里夏德·伯尔曼跑去给贝奈斯总统发电报：\n\n[[quote:3]]\n\n[[b]]一百八十个人，还是被送了回去。[[/b]]有几个在奥地利的第一站溜下车，穿过树林，又偷偷走了回来。\n\n伯尔曼试到第三次才逃出来。5月3日，他带着一本捷克护照过了境，那是贝奈斯亲自过问才办成的。[[b]]格林鲍姆没有这样的护照。[[/b]]同一个月，他被送进了达豪集中营。\n\n奥地利没有了，捷克和摩拉维亚的三面，如今都是德国。3月底，德意志农民党和天主教党先后并进了亨莱因的党。[[link:the-german-who-taught-czech-1926]]教捷克语的斯皮纳教授[[/link]]辞去了所有职务。还肯跟捷克人站在一起的，只剩下社会民主党。\n\n3月28日，希特勒在柏林接见了亨莱因，要他不断向布拉格提要求，而且要提得布拉格没法答应。亨莱因心领神会，归纳成一句话：[[b]]“我们必须总是要得那么多，让他们永远没法满足我们。”[[/b]]",
+      "de": "Am Sonntag, dem 17. Oktober 1937, lief in Pardubice das große Hindernisrennen. Jahr für Jahr hatten es deutsche Reiter gewonnen, doch diesmal kam die zweiundvierzigjährige Lata Brandisová auf der tschechischen Stute Norma als Erste ins Ziel. [[b]]Die vierzigtausend Zuschauer wollten nicht nach Hause gehen.[[/b]] Am selben Tag geriet in Teplitz nahe der Grenze [[link:two-oaths-1935]]Henleins[[/link]] rechte Hand Karl Hermann Frank mit der Polizei aneinander und wurde abgeführt. In den Tagen danach tobten die Berliner Zeitungen über Tschechen, die Deutsche unterdrückten.\n\nAm 5. November blieben die Türen der Reichskanzlei in Berlin mehr als vier Stunden geschlossen. Hitler sagte dem Außenminister und den Spitzen der Wehrmacht, Deutschland brauche mehr Land und werde es nur mit Gewalt bekommen. Zuerst müsse man Österreich und die Tschechoslowakei nehmen, [[b]]die Tschechen „blitzartig schnell“.[[/b]] Von alldem erfuhr [[link:fifty-years-would-be-enough-1937]]Präsident Masaryk[[/link]] nichts mehr. Hitler glaubte auch, dass England und wahrscheinlich auch Frankreich [[link:waiting-for-france-1936]]die Tschechen im Stillen schon abgeschrieben[[/link]] hätten. Von dem Treffen erfuhr die Öffentlichkeit nichts.\n\nZu Weihnachten sagte Beneš im Radio, das gefährlichste Jahr seit dem Krieg sei 1936 gewesen, und 1938 solle ein Jahr der Verhandlungen werden.\n\nAm Abend des 11. März 1938 erklärte der österreichische Kanzler im Radio, er weiche der Gewalt, damit kein Soldatenblut fließe. Am nächsten Morgen sollte die deutsche Armee einmarschieren. Am selben Abend gab Göring in Berlin einen großen Empfang. Der tschechoslowakische Gesandte Vojtěch Mastný kam aufgeregt zu ihm: Sind wir die Nächsten? Göring verneinte, solange Prag nicht mobil mache. Und er fügte hinzu:\n\n[[quote:0]]\n\nPrag versprach, nicht zu mobilisieren. Mastný selbst glaubte Göring nicht.\n\nIm Morgengrauen marschierte die deutsche Armee in Österreich ein, und am Weg warfen Menschen Blumen. Auch Hitler kam in das Land zurück, in dem er geboren war. Am 13. März wurde Österreich ein Teil Deutschlands. Am 15. drängten sich auf dem Wiener Heldenplatz mehr als zweihunderttausend Menschen und jubelten ihm begeistert zu. Vom Balkon der Hofburg sagte er:\n\n[[quote:1]]\n\n[[b]]Natürlich jubelte nicht ganz Wien.[[/b]] In denselben Tagen mussten Juden auf den Gehsteigen knien und Parolen für ein unabhängiges Österreich wegschrubben, und ringsum standen Schaulustige.\n\nManche hatten es kommen sehen. Am Abend des 11. März, noch bevor die Armee da war, war der Bahnhof in Wien schon überfüllt. Um 23.15 Uhr fuhr der Nachtzug nach Prag ab, vollgestopft mit Juden, Sozialisten und Journalisten. SA-Männer durchsuchten ihn unterwegs und nahmen mit, was etwas wert war. Im Zug saß Fritz Grünbaum, Wiens beliebtester Komiker, geboren in Brünn. Kurz zuvor war bei einer Vorstellung plötzlich das Licht ausgegangen, und er hatte ins Dunkel gesagt:\n\n[[quote:2]]\n\nDie erste Station hinter der Grenze war Břeclav, schon in der Tschechoslowakei. [[link:how-to-be-a-refugee-1933]]Fünf Jahre zuvor hatte man für die Flucht in dieses Land nicht einmal ein Visum gebraucht[[/link]]. Doch es kamen immer mehr Flüchtlinge, und immer weniger Länder wollten sie aufnehmen. [[b]]Prag fürchtete, wer einmal da sei, werde nie wieder fortkönnen.[[/b]] An diesem Tag hatte das Innenministerium befohlen, Österreicher ausnahmslos nicht einreisen zu lassen. Die Polizei ließ sie aussteigen und auf den nächsten Zug zurück warten. Der Schriftsteller Richard Bermann lief los, um Präsident Beneš ein Telegramm zu schicken:\n\n[[quote:3]]\n\n[[b]]Hundertachtzig Menschen wurden trotzdem zurückgeschickt.[[/b]] Einige schlüpften an der ersten Station in Österreich aus dem Zug und kamen durch den Wald wieder über die Grenze.\n\nBermann gelang die Flucht erst beim dritten Mal. Am 3. Mai kam er mit einem tschechischen Pass über die Grenze, ausgestellt auf Beneš' persönlichen Wunsch. [[b]]Grünbaum hatte keinen solchen Pass.[[/b]] Noch im selben Monat brachte man ihn ins Konzentrationslager Dachau.\n\nÖsterreich gab es nicht mehr, und Böhmen und Mähren hatten nun auf drei Seiten Deutschland. Ende März gingen erst die deutsche Bauernpartei und dann die deutsche katholische Partei in Henleins Partei auf. [[link:the-german-who-taught-czech-1926]]Professor Spina, der Tschechisch gelehrt hatte,[[/link]] legte alle Ämter nieder. Von den deutschen Parteien standen nur noch die Sozialdemokraten zu den Tschechen.\n\nAm 28. März empfing Hitler Henlein in Berlin und trug ihm auf, Prag immer neue Forderungen zu stellen, und zwar solche, die Prag unmöglich annehmen konnte. Henlein verstand und fasste es in einem Satz zusammen: [[b]]„Wir müssen also immer so viel fordern, dass wir nicht zufriedengestellt werden können.“[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I give you my word of honour.",
+          "cz": "Dávám vám své čestné slovo.",
+          "zh": "我以名誉向您担保。",
+          "de": "Ich gebe Ihnen mein Ehrenwort."
+        },
+        "attribution": {
+          "en": "Hermann Göring to Vojtěch Mastný, Berlin, March 1938",
+          "cz": "Hermann Göring Vojtěchu Mastnému, Berlín, březen 1938",
+          "zh": "赫尔曼·戈林对沃伊捷赫·马斯特尼说，柏林，1938年3月",
+          "de": "Hermann Göring zu Vojtěch Mastný, Berlin, März 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "I now report before history the entry of my homeland into the German Reich.",
+          "cz": "Hlásím nyní před dějinami vstup své vlasti do Německé říše.",
+          "zh": "我现在向历史报告：我的家乡加入了德意志帝国。",
+          "de": "Als Führer und Kanzler der deutschen Nation und des Reiches melde ich vor der Geschichte nunmehr den Eintritt meiner Heimat in das Deutsche Reich."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, Heroes’ Square, Vienna, 15 March 1938",
+          "cz": "Adolf Hitler, náměstí Hrdinů, Vídeň, 15. března 1938",
+          "zh": "阿道夫·希特勒，维也纳英雄广场，1938年3月15日",
+          "de": "Adolf Hitler, Heldenplatz, Wien, 15. März 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "I see nothing, absolutely nothing. I must have strayed into National Socialist culture.",
+          "cz": "Nevidím nic, vůbec nic. To jsem se asi zatoulal do nacionálněsocialistické kultury.",
+          "zh": "我什么都看不见，一点都看不见。我准是误闯进了纳粹的文化。",
+          "de": "Ich sehe nichts, absolut gar nichts, da muss ich mich in die nationalsozialistische Kultur verirrt haben."
+        },
+        "attribution": {
+          "en": "Fritz Grünbaum at the Simpl cabaret, Vienna",
+          "cz": "Fritz Grünbaum v kabaretu Simpl, Vídeň",
+          "zh": "弗里茨·格林鲍姆，维也纳“辛普尔”小剧场",
+          "de": "Fritz Grünbaum im Kabarett Simpl, Wien"
+        }
+      },
+      {
+        "text": {
+          "en": "In the name of the Austrian refugees held up at the border station of Břeclav, and in my own, I appeal to the humanity of Czechoslovak democracy.",
+          "cz": "Jménem rakouských uprchlíků zadržených v pohraniční stanici Břeclav i jménem svým apeluji na lidskost československé demokracie.",
+          "zh": "我以被扣在布热茨拉夫边境站的奥地利难民的名义，也以我自己的名义，向捷克斯洛伐克民主的人道之心呼吁。",
+          "de": "Im Namen der an der Grenzstation Břeclav aufgehaltenen österreichischen Flüchtlinge und im eigenen appelliere ich an die Menschlichkeit der tschechoslowakischen Demokratie."
+        },
+        "attribution": {
+          "en": "Richard Bermann, telegram to President Beneš, night of 11–12 March 1938",
+          "cz": "Richard Bermann, telegram prezidentu Benešovi, noc z 11. na 12. března 1938",
+          "zh": "里夏德·伯尔曼致贝奈斯总统的电报，1938年3月11日至12日夜间",
+          "de": "Richard Bermann, Telegramm an Präsident Beneš, Nacht vom 11. auf den 12. März 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "zamek-pardubice",
+        "relation": {
+          "en": "Pardubice: here Lata Brandisová won the Velká pardubická on 17 October 1937.",
+          "cz": "Pardubice: 17. října 1937 tu Lata Brandisová vyhrála Velkou pardubickou.",
+          "zh": "帕尔杜比采：1937年10月17日，拉塔·布兰迪索娃在这座城市赢下了障碍大赛。",
+          "de": "Pardubice: Hier gewann Lata Brandisová am 17. Oktober 1937 das große Hindernisrennen."
+        }
+      },
+      {
+        "slug": "teplice",
+        "relation": {
+          "en": "On the same Sunday Karl Hermann Frank scuffled with the police here.",
+          "cz": "Tutéž neděli se tu Karl Hermann Frank porval s policisty.",
+          "zh": "同一个星期天，弗兰克在这里跟警察扭打起来。",
+          "de": "Am selben Sonntag geriet Karl Hermann Frank hier mit der Polizei aneinander."
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "President Beneš, to whom the telegram from Břeclav was addressed.",
+          "cz": "Prezident Beneš, jemuž byl telegram z Břeclavi určen.",
+          "zh": "布热茨拉夫的那封电报，就是发给贝奈斯总统的。",
+          "de": "Präsident Beneš, an den das Telegramm aus Břeclav gerichtet war."
+        }
+      },
+      {
+        "slug": "brno",
+        "relation": {
+          "en": "Fritz Grünbaum was born here in 1880.",
+          "cz": "V roce 1880 se tu narodil Fritz Grünbaum.",
+          "zh": "1880年，弗里茨·格林鲍姆在这里出生。",
+          "de": "Hier wurde 1880 Fritz Grünbaum geboren."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anschluss",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "German Troops March Into Austria (1938)",
+          "description": {
+            "en": "Newsreel of March 1938 (British Pathé, YouTube)",
+            "cz": "Filmový týdeník z března 1938 (British Pathé, YouTube, anglicky)",
+            "zh": "1938年3月的新闻片（British Pathé，YouTube，英语）",
+            "de": "Wochenschau vom März 1938 (British Pathé, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=k6Wa4BL28OM"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/my-word-of-honour-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "On the night train from Vienna to Prague some pray and some sit in silence; on the right, in glasses, the comedian Fritz Grünbaum. Far off in the window, the crowd fills Heroes’ Square.",
+        "cz": "V nočním vlaku z Vídně do Prahy se jedni modlí a druzí mlčí; vpravo s brýlemi komik Fritz Grünbaum. Daleko za oknem zaplnil dav náměstí Hrdinů.",
+        "zh": "从维也纳开往布拉格的夜车上，有人祈祷，有人沉默。右边戴眼镜的是喜剧演员弗里茨·格林鲍姆。远远的车窗外，人群挤满了英雄广场。",
+        "de": "Im Nachtzug von Wien nach Prag beten die einen, die anderen schweigen; rechts mit Brille der Komiker Fritz Grünbaum. Weit draußen vor dem Fenster füllt die Menge den Heldenplatz."
+      }
+    ]
+  },
+  {
+    "slug": "the-last-summer-1938",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.31,
+    "year": {
+      "en": "April–August 1938",
+      "cz": "duben–srpen 1938",
+      "zh": "1938年4月至8月",
+      "de": "April–August 1938"
+    },
+    "title": {
+      "en": "They Thought He Was Scared",
+      "cz": "Mysleli si, že se zalekl",
+      "zh": "他们以为他怕了",
+      "de": "Sie dachten, er hätte Angst"
+    },
+    "hookLine": {
+      "en": "Thirty thousand men exercise in step, and Prague believes it can hold.",
+      "cz": "Třicet tisíc mužů cvičí jako jeden a Praha věří, že se ubrání.",
+      "zh": "三万人整齐地做操，布拉格相信自己守得住。",
+      "de": "Dreißigtausend Männer turnen im Gleichtakt, und Prag glaubt, dass es standhält."
+    },
+    "summary": {
+      "en": "On 24 April 1938, in Karlovy Vary, Henlein presented eight demands: the German districts were to govern themselves, with German officials only, and with the freedom to profess the “German world view”. Put plainly, he wanted a small Third Reich inside the republic. Prague refused, but was willing to talk. It did not know that [[link:my-word-of-honour-1938]]these demands were never meant to be accepted[[/link]].\n\nOn 20 May the army received reports that German troops were gathering across the border. Austria had been only two months ago. That evening the government met and called up a class of reservists. [[b]]Within a day the army was holding the whole border.[[/b]] France and Britain warned Berlin as well. Two or three days went by, and nothing happened.\n\nMany people believed that Hitler had been frightened off. The army's spirits soared, and people felt that if it did come to war, they would not be alone. They did not know what the British prime minister, Neville Chamberlain, had written to his sister back in March:\n\n[[quote:0]]\n\nIn fact the reports had most likely been misread: the German troops were only moving to their training grounds. But Hitler felt he had lost face. On 30 May he signed a secret order to strike by 1 October at the latest:\n\n[[quote:1]]\n\nNobody in Prague knew of this order. Early that summer it was hard to find a hotel room anywhere in the city. [[link:call-me-brother-1862]]The Sokol gymnasts[[/link]] were holding their great festival, as they did every six years, and guests came from Yugoslavia, France and America. A Czech emigrant back from St Louis said into the radio microphone that they were almost crying with joy.\n\nOn the afternoon of 3 July [[b]]nearly thirty thousand men marched into the Strahov stadium[[/b]] and exercised together in front of President Beneš. The band played the old war hymn of the Hussites. At the end came the words of an oath. It first remembered the brothers of the Czechoslovak Legions, who had died for independence far from home in the First World War, and went on:\n\n[[quote:2]]\n\nThe festival parade took four hours to pass through the city. [[b]]The Sokol members from Austria had to march under the Nazi flag.[[/b]]\n\nAt the beginning of August Lord Runciman arrived from Britain to mediate, as a private person, or so it was said. In his first public words in Prague he thanked Henlein's people for meeting him at the station, which the Czechs did not enjoy. He settled into the Alcron Hotel, fifteen rooms, the bill paid by the British government. He spent most weekends at castles in the country, where nearly all his hosts were German nobles, many of them supporters of Henlein. He pressed Beneš again and again to give way. [[b]]He did not press Henlein like that.[[/b]]\n\nStill, foreign tourists were back overnight. They were wolfing down Prague ham with Pilsner beer, the American magazine Time wrote, convinced that they were safe as long as the lord went on studying the problem.",
+      "cz": "Dne 24. dubna 1938 předložil Henlein v Karlových Varech osm požadavků: německé kraje se mají spravovat samy, úředníky v nich mají být jen Němci a každý má mít svobodu hlásit se k „německému světovému názoru“. Jinými slovy chtěl uvnitř republiky malou Třetí říši. Praha odmítla, ale jednat byla ochotná. Nevěděla, že [[link:my-word-of-honour-1938]]ty požadavky nikdo nemyslel tak, aby se daly přijmout[[/link]].\n\nDne 20. května dostala armáda zprávy, že se za hranicemi soustřeďují německé jednotky. Od Rakouska uplynuly teprve dva měsíce. Vláda se večer sešla a povolala jeden ročník záložníků. [[b]]Během jediného dne držela armáda celou hranici.[[/b]] Berlín varovala i Francie a Británie. Uběhly dva tři dny a nestalo se nic.\n\nMnozí věřili, že se Hitler zalekl. Armádě stouplo sebevědomí a lidé měli pocit, že kdyby došlo na nejhorší, nezůstanou sami. Nevěděli, co už v březnu napsal britský premiér Neville Chamberlain své sestře:\n\n[[quote:0]]\n\nZprávy si ve skutečnosti nejspíš někdo špatně vyložil, německé jednotky se jen přesouvaly do výcvikových prostorů. Hitler ale měl pocit, že ztratil tvář. Dne 30. května podepsal tajný rozkaz udeřit nejpozději 1. října:\n\n[[quote:1]]\n\nO tom rozkazu v Praze nikdo nevěděl. Začátkem toho léta se ve městě těžko sháněl hotel. [[link:call-me-brother-1862]]Sokolové[[/link]] tu pořádali svůj slet jako každých šest let a hosté přijížděli z Jugoslávie, Francie i Ameriky. Krajanka ze St. Louis řekla do rozhlasového mikrofonu, že skoro pláčou radostí.\n\nOdpoledne 3. července [[b]]nastoupilo na strahovský stadion téměř třicet tisíc mužů[[/b]] a cvičilo společně před prezidentem Benešem. Hrál k tomu starý husitský chorál. Na konci zazněla slova přísahy. Nejdřív vzpomínala na bratry legionáře, kteří za světové války padli daleko od domova za samostatnost, a pokračovala:\n\n[[quote:2]]\n\nSletový průvod procházel městem čtyři hodiny. [[b]]Sokolové z Rakouska museli jít pod nacistickou vlajkou.[[/b]]\n\nZačátkem srpna přijel z Británie zprostředkovat dohodu lord Runciman, prý jako soukromá osoba. Když v Praze poprvé veřejně promluvil, poděkoval Henleinovým lidem, že ho přišli přivítat na nádraží, a Čechům to nebylo po chuti. Ubytoval se v hotelu Alcron, v patnácti pokojích na účet britské vlády. Víkendy trávil většinou na venkovských zámcích, skoro vždy u německých šlechticů, z nichž mnozí stáli za Henleinem. Na Beneše znovu a znovu naléhal, aby ustoupil. [[b]]Na Henleina takhle nenaléhal.[[/b]]\n\nZahraničních turistů ovšem přes noc zase přibylo. Hltají pražskou šunku, zapíjejí ji plzeňským pivem, psal americký časopis Time, a jsou přesvědčeni, že dokud lord problém studuje, jsou v bezpečí.",
+      "zh": "1938年4月24日，亨莱因在卡罗维发利开出八条要求：德意志人的地区自己管自己，官员只用德意志人，还要有信奉“德意志世界观”的自由。说白了，就是要在共和国里面，再建一个小小的第三帝国。布拉格不答应，但愿意谈。它不知道，[[link:my-word-of-honour-1938]]这些要求本来就不是给人答应的[[/link]]。\n\n5月20日，军方收到情报，说德军正在边境对面集结。奥地利的事才过去两个月。当天晚上，政府开会，召回一批预备役军人。[[b]]一天之内，军队守住了整条边境。[[/b]]法国和英国也警告了柏林。两三天过去，什么都没有发生。\n\n很多人相信，希特勒被吓退了。军队士气大涨，大家觉得，真打起来，自己不会孤单。他们不知道，早在3月，英国首相张伯伦就在给妹妹的信里写过：\n\n[[quote:0]]\n\n其实那份情报多半看错了，德军只是在往训练场调动。可是希特勒觉得丢了脸。5月30日，他签了一道密令，最迟10月1日动手：\n\n[[quote:1]]\n\n这道命令，布拉格没有人知道。那年初夏，城里连一间旅馆都难找。[[link:call-me-brother-1862]]索科尔体操协会[[/link]]六年一次的大会开幕了，客人从南斯拉夫、法国和美国赶来。一位从圣路易斯回来的捷克侨民对着电台的话筒说，大家高兴得快要哭了。\n\n7月3日下午，[[b]]近三万名男子走进斯特拉霍夫大球场[[/b]]，在贝奈斯总统面前一起做操。乐队奏起胡斯派的战歌。最后响起一段誓词，先怀念一战时在异国为独立牺牲的军团弟兄，接着说：\n\n[[quote:2]]\n\n大会的游行队伍在城里走了四个小时。[[b]]从奥地利来的索科尔会员，只能走在纳粹的旗帜下面。[[/b]]\n\n8月初，英国的朗西曼勋爵来了，据说是以私人身份来调解的。他在布拉格第一次公开讲话，就感谢亨莱因的人到车站接他，捷克人听了很不是滋味。他在阿尔克龙饭店住下，十五个房间，账单由英国政府付。周末他多半去乡下的城堡做客，主人几乎都是德意志贵族，好些人支持亨莱因。他一再要贝奈斯让步，[[b]]对亨莱因却没有这样催过。[[/b]]\n\n不过，外国游客一夜之间又多了起来。美国的《时代》周刊写道，游客们大口吃着布拉格火腿，喝着比尔森啤酒，相信只要那位勋爵还在研究问题，仗就打不起来。",
+      "de": "Am 24. April 1938 stellte Henlein in Karlsbad acht Forderungen: Die deutschen Gebiete sollten sich selbst verwalten, mit ausschließlich deutschen Beamten und mit der Freiheit, sich zur „deutschen Weltanschauung“ zu bekennen. Kurz gesagt wollte er ein kleines Drittes Reich mitten in der Republik. Prag lehnte ab, war aber zu Gesprächen bereit. Es wusste nicht, dass [[link:my-word-of-honour-1938]]diese Forderungen gar nicht dafür gedacht waren, angenommen zu werden[[/link]].\n\nAm 20. Mai erhielt die Armee Meldungen, jenseits der Grenze sammelten sich deutsche Truppen. Österreich war erst zwei Monate her. Am Abend trat die Regierung zusammen und rief einen Jahrgang Reservisten ein. [[b]]Binnen eines Tages hielt die Armee die ganze Grenze.[[/b]] Auch Frankreich und Großbritannien warnten Berlin. Zwei, drei Tage vergingen, und nichts geschah.\n\nViele glaubten, Hitler habe es mit der Angst bekommen. In der Armee stieg die Zuversicht, und die Menschen hatten das Gefühl, im Ernstfall nicht allein zu sein. Sie wussten nicht, was der britische Premierminister Neville Chamberlain schon im März an seine Schwester geschrieben hatte:\n\n[[quote:0]]\n\nIn Wahrheit hatte man die Meldungen wohl falsch gedeutet, die deutschen Truppen zogen nur auf ihre Übungsplätze. Hitler aber fühlte sich bloßgestellt. Am 30. Mai unterschrieb er einen geheimen Befehl, spätestens am 1. Oktober loszuschlagen:\n\n[[quote:1]]\n\nVon diesem Befehl wusste in Prag niemand. In jenem Frühsommer war in der Stadt kaum ein Hotelzimmer zu finden. [[link:call-me-brother-1862]]Die Turner des Sokol[[/link]] hielten wie alle sechs Jahre ihr großes Fest ab, und die Gäste kamen aus Jugoslawien, Frankreich und Amerika. Eine Auslandstschechin aus St. Louis sagte ins Radiomikrofon, sie weinten fast vor Freude.\n\nAm Nachmittag des 3. Juli [[b]]zogen fast dreißigtausend Männer in das Strahov-Stadion ein[[/b]] und turnten gemeinsam vor Präsident Beneš. Dazu erklang der alte Kampfchoral der Hussiten. Am Ende folgten die Worte eines Schwurs. Er gedachte zuerst der Brüder aus den Tschechoslowakischen Legionen, die im Ersten Weltkrieg fern der Heimat für die Unabhängigkeit gefallen waren, und fuhr fort:\n\n[[quote:2]]\n\nVier Stunden lang zog der Festzug durch die Stadt. [[b]]Die Sokol-Mitglieder aus Österreich mussten unter der Fahne der Nationalsozialisten gehen.[[/b]]\n\nAnfang August kam Lord Runciman aus Großbritannien, um zu vermitteln, angeblich als Privatmann. Bei seinen ersten öffentlichen Worten in Prag dankte er Henleins Leuten dafür, dass sie ihn am Bahnhof empfangen hatten, was den Tschechen wenig gefiel. Er bezog das Hotel Alcron, fünfzehn Zimmer auf Kosten der britischen Regierung. Die Wochenenden verbrachte er meist auf Schlössern auf dem Land, fast immer bei deutschen Adligen, von denen viele zu Henlein hielten. Beneš drängte er immer wieder zum Nachgeben. [[b]]Henlein drängte er so nicht.[[/b]]\n\nImmerhin kamen über Nacht wieder mehr ausländische Touristen. Sie verschlängen Prager Schinken und spülten ihn mit Pilsner Bier hinunter, schrieb das amerikanische Magazin Time, überzeugt, dass sie sicher seien, solange der Lord das Problem studiere."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "You have only to look at the map to see that nothing that France or we could do could possibly save Czechoslovakia from being overrun by the Germans, if they wanted to do it.",
+          "cz": "Stačí se podívat na mapu a je jasné, že nic, co bychom my nebo Francie mohli udělat, by Československo nezachránilo před tím, aby je Němci obsadili, kdyby chtěli.",
+          "zh": "只要看一眼地图就明白：如果德国人想要占领捷克斯洛伐克，无论法国还是我们，做什么都救不了它。",
+          "de": "Man braucht nur auf die Karte zu schauen, um zu sehen, dass nichts, was Frankreich oder wir tun könnten, die Tschechoslowakei davor bewahren würde, von den Deutschen überrannt zu werden, wenn sie es wollten."
+        },
+        "attribution": {
+          "en": "Neville Chamberlain to his sister, March 1938",
+          "cz": "Neville Chamberlain své sestře, březen 1938",
+          "zh": "内维尔·张伯伦致妹妹，1938年3月",
+          "de": "Neville Chamberlain an seine Schwester, März 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "It is my unalterable decision to smash Czechoslovakia by military action in the near future.",
+          "cz": "Je mým nezměnitelným rozhodnutím rozbít Československo v dohledné době vojenskou akcí.",
+          "zh": "在不久的将来用军事行动打垮捷克斯洛伐克，是我不可更改的决定。",
+          "de": "Es ist mein unabänderlicher Entschluss, die Tschechoslowakei in absehbarer Zeit durch eine militärische Aktion zu zerschlagen."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, secret directive, 30 May 1938",
+          "cz": "Adolf Hitler, tajná směrnice, 30. května 1938",
+          "zh": "阿道夫·希特勒，密令，1938年5月30日",
+          "de": "Adolf Hitler, geheime Weisung, 30. Mai 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "We stand firm in their places, ready with new strength to fight, too, for a better future of our dear homeland.",
+          "cz": "Stojíme pevně na jejich místech připraveni s novou silou za lepší příští své drahé vlasti i bojovati.",
+          "zh": "我们坚定地站在他们的位置上，准备好用新的力量，为亲爱的祖国有更好的明天，也去战斗。",
+          "de": "Wir stehen fest an ihrem Platz, bereit, mit neuer Kraft für eine bessere Zukunft unserer teuren Heimat auch zu kämpfen."
+        },
+        "attribution": {
+          "en": "“The Oath to the Republic”, Strahov, 3 July 1938",
+          "cz": "„Přísaha republice“, Strahov, 3. července 1938",
+          "zh": "《向共和国宣誓》，斯特拉霍夫，1938年7月3日",
+          "de": "„Schwur an die Republik“, Strahov, 3. Juli 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "strahov-stadium",
+        "relation": {
+          "en": "On 3 July 1938 nearly thirty thousand men performed “The Oath to the Republic” here.",
+          "cz": "3. července 1938 tu téměř třicet tisíc mužů cvičilo „Přísahu republice“.",
+          "zh": "1938年7月3日，近三万名男子在这里表演了《向共和国宣誓》。",
+          "de": "Am 3. Juli 1938 turnten hier fast dreißigtausend Männer den „Schwur an die Republik“."
+        }
+      },
+      {
+        "slug": "karlovy-vary",
+        "relation": {
+          "en": "Henlein announced his eight demands here on 24 April 1938.",
+          "cz": "24. dubna 1938 tu Henlein vyhlásil svých osm požadavků.",
+          "zh": "1938年4月24日，亨莱因在这里宣布了八条要求。",
+          "de": "Hier verkündete Henlein am 24. April 1938 seine acht Forderungen."
+        }
+      },
+      {
+        "slug": "tyrs-house-1782409888726",
+        "relation": {
+          "en": "The home of the Sokol movement in Prague.",
+          "cz": "Pražské sídlo Sokola.",
+          "zh": "索科尔在布拉格的总部。",
+          "de": "Der Prager Sitz des Sokol."
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Runciman was met here by two rival welcoming parties: the government’s and Henlein’s.",
+          "cz": "Runcimana tu vítaly dvě strany najednou: vládní i Henleinova.",
+          "zh": "迎接朗西曼的有两拨人：政府的，和亨莱因的。",
+          "de": "Runciman wurde hier gleich doppelt empfangen: von der Regierung und von Henleins Leuten."
+        }
+      },
+      {
+        "slug": "cesky-krumlov",
+        "relation": {
+          "en": "Runciman spent one of his weekends here as a guest of Adolf Schwarzenberg.",
+          "cz": "Jeden z víkendů tu Runciman strávil jako host Adolfa Schwarzenberga.",
+          "zh": "有一个周末，朗西曼在这里做客，主人是阿道夫·施瓦岑贝格。",
+          "de": "Eines seiner Wochenenden verbrachte Runciman hier als Gast von Adolf Schwarzenberg."
+        }
+      },
+      {
+        "slug": "teplice",
+        "relation": {
+          "en": "Another weekend took him to the Clary-Aldringen family here.",
+          "cz": "Další víkend strávil u rodiny Clary-Aldringenů.",
+          "zh": "另一个周末，他去了这里的克拉里-阿尔德林根家。",
+          "de": "Ein anderes Wochenende führte ihn zur Familie Clary-Aldringen."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Runciman_Mission",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Lord Runciman – Prague (1938)",
+          "description": {
+            "en": "Newsreel of August 1938 (British Pathé, YouTube)",
+            "cz": "Filmový týdeník ze srpna 1938 (British Pathé, YouTube, anglicky)",
+            "zh": "1938年8月的新闻片（British Pathé，YouTube，英语）",
+            "de": "Wochenschau vom August 1938 (British Pathé, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=a66StKYo3zc"
+        },
+        {
+          "label": "Průvod X. všesokolského sletu Prahou v roce 1938 v barvě",
+          "description": {
+            "en": "The Sokol parade through Prague, in colour (YouTube, Czech)",
+            "cz": "Sokolský průvod Prahou v barvě (YouTube)",
+            "zh": "索科尔游行穿过布拉格，彩色影像（YouTube，捷克语）",
+            "de": "Der Sokol-Festzug durch Prag, in Farbe (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=1bOVfMgIJoc"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/the-last-summer-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Strahov stadium, 3 July 1938: nearly thirty thousand gymnasts stand still for the oath to the republic. In the stand an old legionary has taken off his hat, and his grandson copies the men on the field.",
+        "cz": "Strahovský stadion, 3. července 1938: téměř třicet tisíc cvičenců stojí při přísaze republice. Starý legionář na tribuně smekl a vnuk stojí v pozoru jako muži na ploše.",
+        "zh": "1938年7月3日，斯特拉霍夫大球场，近三万名体操队员肃立，向共和国宣誓。看台上的老军团士兵脱下了帽子，小孙子学着场上的人，站得笔直。",
+        "de": "Strahov-Stadion, 3. Juli 1938: Fast dreißigtausend Turner stehen still beim Schwur an die Republik. Auf der Tribüne hat ein alter Legionär den Hut abgenommen, und sein Enkel steht so stramm wie die Männer auf dem Feld."
+      }
+    ]
+  },
+  {
+    "slug": "give-us-weapons-1938",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.7,
+    "year": {
+      "en": "September 1938",
+      "cz": "září 1938",
+      "zh": "1938年9月",
+      "de": "September 1938"
+    },
+    "title": {
+      "en": "“Give Us Weapons, We Paid for Them”",
+      "cz": "„Dejte nám zbraně, dali jsme si na ně“",
+      "zh": "“给我们武器，我们付过钱了”",
+      "de": "„Gebt uns Waffen, wir haben sie bezahlt“"
+    },
+    "hookLine": {
+      "en": "Each time Prague says yes, the price goes up.",
+      "cz": "Pokaždé, když Praha přikývne, cena stoupne.",
+      "zh": "布拉格每答应一次，价码就再涨一次。",
+      "de": "Jedes Mal, wenn Prag Ja sagt, steigt der Preis."
+    },
+    "summary": {
+      "en": "On the evening of 12 September 1938 Hitler raged against Beneš in Nuremberg, and the broadcast carried all the way to Prague. That same night the border was in uproar, with Henlein's people attacking police stations and customs posts. Two days later the army had put the rising down, and Henlein fled to Germany.\n\n[[link:the-last-summer-1938]]Back in April[[/link]] they had only been asking for self-government. On 15 September the British prime minister, Neville Chamberlain, flew to see Hitler, and Hitler told him: [[b]]the Sudetenland must go to Germany.[[/b]]\n\nSo Britain and France came to persuade Prague to hand over every district where more than half the people were German. Prague refused. At two in the morning on the 21st their envoys walked into the Castle and had Beneš woken. If you still say no, they told him, the war will be your fault, and [[link:waiting-for-france-1936]]France[[/link]] will not come.\n\nTo Beneš this was betrayal by his own allies. He asked the Soviet envoy whether the Red Army would come, and got a vague answer: under the treaty, the Soviet Union was only bound to march if France marched first.\n\nThe government had been meeting since early morning. The generals wanted to mobilise at once and fight. But [[b]]Germany now surrounded the country on three sides, and if it came to war there would be nobody to help[[/b]], and the blame for starting it would be Prague's as well.\n\nAt five in the afternoon, Prague said yes.\n\nAt seven in the evening the voice of Zdeněk Štěpánek, an actor of the National Theatre, came over the radio. The year before, in [[link:fifty-years-would-be-enough-1937]]The White Disease[[/link]], he had played the marshal who wants his war. Now he was reading out the government's announcement that the border lands would be given up. [[b]]He had hardly finished when the streets were full of people.[[/b]] They gathered in front of the Rudolfinum, where parliament sat in those days, and shouted: “Give us weapons, [[link:the-planes-were-our-own-1936]]we paid for them[[/link]]!” At eleven that night the crowd pushed past the guards into the courtyards of the Castle. The one-eyed general Jan Syrový came out to calm them: to fight alone, he said, would be suicide.\n\nOn the 22nd the people were back in front of parliament. The government resigned that evening, and Syrový became prime minister. In that day's Lidové noviny Karel Čapek printed a prayer:\n\n[[quote:0]]\n\nOn that same day Chamberlain flew to Hitler a second time, with good news: they have agreed to what you wanted. [[b]]Hitler said that this was no longer enough.[[/b]] His army must march in at once, and Poland and Hungary must have the land they wanted too.\n\nThis time even Britain and France could not bring themselves to ask for it. On the 23rd they let Prague know that they no longer objected if it wished to mobilise.",
+      "cz": "Večer 12. září 1938 spílal Hitler v Norimberku Benešovi a rozhlas to nesl až do Prahy. Ještě té noci zachvátily pohraničí nepokoje, Henleinovi lidé přepadali četnické stanice a celnice. Za dva dny armáda vzpouru potlačila a Henlein utekl do Německa.\n\n[[link:the-last-summer-1938]]V dubnu[[/link]] přitom žádali jen samosprávu. Dne 15. září letěl za Hitlerem britský premiér Neville Chamberlain a Hitler mu oznámil: [[b]]Sudety musí připadnout Německu.[[/b]]\n\nBritánie a Francie tedy začaly Prahu přemlouvat, ať odevzdá všechna území, kde žije víc než polovina Němců. Praha odmítla. Dne 21. září ve dvě hodiny ráno vešli oba vyslanci na Hrad a dali Beneše vzbudit. Jestli zase řeknete ne, sdělili mu, ponesete za válku vinu vy a [[link:waiting-for-france-1936]]Francie[[/link]] nepřijde.\n\nBeneš to považoval za zradu spojenců. Zeptal se ještě sovětského vyslance, jestli přijde Rudá armáda, a dočkal se jen vyhýbavé odpovědi: podle smlouvy musel Sovětský svaz pomoci teprve tehdy, když jako první pomůže Francie.\n\nVláda zasedala od časného rána. Generálové chtěli okamžitě mobilizovat a bojovat. Jenže [[b]]Německo už svíralo zemi ze tří stran a ve válce by jí nepomohl nikdo[[/b]], a ještě by nesla vinu za to, že ji vyvolala.\n\nV pět hodin odpoledne Praha přikývla.\n\nV sedm večer se z rozhlasu ozval Zdeněk Štěpánek, herec Národního divadla. Rok předtím hrál v [[link:fifty-years-would-be-enough-1937]]Bílé nemoci[[/link]] maršála, který chce svou válku. Teď četl vládní oznámení, že se pohraničí odstoupí. [[b]]Sotva skončil, byly ulice plné lidí.[[/b]] Shromáždili se před Rudolfinem, kde tehdy sídlil parlament, a volali: „Dejte nám zbraně, [[link:the-planes-were-our-own-1936]]dali jsme si na ně[[/link]]!“ V jedenáct v noci prorazil dav kolem stráží až na hradní nádvoří. Uklidnit ho přišel jednooký generál Jan Syrový: osamocená válka by podle něj byla sebevražda.\n\nDne 22. září stáli lidé před parlamentem znovu. Vláda večer podala demisi a předsedou nové se stal Syrový. V Lidových novinách vyšla toho dne modlitba Karla Čapka:\n\n[[quote:0]]\n\nTéhož dne letěl Chamberlain za Hitlerem podruhé a vezl dobrou zprávu: souhlasí s tím, co jste chtěl. [[b]]Hitler odpověděl, že už to nestačí.[[/b]] Jeho armáda musí vpochodovat okamžitě a území, o která stojí, mají dostat i Polsko a Maďarsko.\n\nTohle už nedokázaly žádat ani Británie s Francií. Dne 23. září vzkázaly Praze, že proti mobilizaci už nic nenamítají.",
+      "zh": "1938年9月12日晚上，希特勒在纽伦堡大骂贝奈斯，广播一直传到布拉格。边境当夜就乱了，亨莱因的人袭击警察局和海关。两天后，军队把暴动压了下去，亨莱因逃往德国。\n\n[[link:the-last-summer-1938]]4月的时候[[/link]]，他们要的还只是自治。9月15日，英国首相张伯伦飞去见希特勒，希特勒告诉他：[[b]]苏台德要归德国。[[/b]]\n\n英国和法国便来劝布拉格：凡是德意志人过半的地方，都交出去。布拉格不肯。21日凌晨两点，两国公使走进城堡，把贝奈斯叫了起来。他们说，再不答应，打起仗来就是你们的责任，[[link:waiting-for-france-1936]]法国[[/link]]不会来。\n\n贝奈斯觉得，这是盟友的背叛。他又去问苏联公使，红军会不会来，得到的回答含含糊糊：按照条约，要法国先出兵，苏联才有义务出兵。\n\n政府从清早开始开会。将军们主张马上动员，打。可是[[b]]德国已经从三面围住了这个国家，真打起来，一个帮手都没有[[/b]]，“挑起战争”的罪名还要自己背。\n\n下午五点，布拉格答应了。\n\n晚上七点，电台里响起国家剧院演员什捷潘内克的声音。去年他刚在[[link:fifty-years-would-be-enough-1937]]《白色病》[[/link]]里演过那个要打仗的元帅，今天他念的，是政府让出边境的通告。[[b]]他还没念完多久，街上已经全是人。[[/b]]他们聚在当时的议会鲁道夫宫门前，喊着：“给我们武器，[[link:the-planes-were-our-own-1936]]我们付过钱了[[/link]]！”夜里十一点，人群冲过卫兵，涌进城堡的院子。独眼将军瑟罗维出来劝他们：孤军作战，等于自杀。\n\n22日，议会门前又站满了人，政府当晚辞职，瑟罗维当了总理。这一天的《人民报》上，恰佩克写了一篇祷文：\n\n[[quote:0]]\n\n也是这一天，张伯伦第二次飞去见希特勒，带去了好消息：您要的，他们答应了。[[b]]希特勒说，现在这样不够了。[[/b]]他要军队马上开进去，波兰和匈牙利想要的地，也得一起给。\n\n这回连英国和法国也说不出口了。23日，他们通知布拉格：你们要动员，我们不再反对。",
+      "de": "Am Abend des 12. September 1938 wetterte Hitler in Nürnberg gegen Beneš, und das Radio trug es bis nach Prag. Noch in derselben Nacht war das Grenzland in Aufruhr, Henleins Leute überfielen Polizeiwachen und Zollhäuser. Zwei Tage später hatte die Armee den Aufstand niedergeschlagen, und Henlein floh nach Deutschland.\n\n[[link:the-last-summer-1938]]Im April[[/link]] hatten sie nur Selbstverwaltung verlangt. Am 15. September flog der britische Premierminister Neville Chamberlain zu Hitler, und Hitler erklärte ihm: [[b]]Das Sudetenland muss an Deutschland fallen.[[/b]]\n\nAlso redeten Großbritannien und Frankreich Prag zu, alle Gebiete abzutreten, in denen mehr als die Hälfte der Menschen Deutsche waren. Prag lehnte ab. Am 21. um zwei Uhr nachts kamen die beiden Gesandten auf die Burg und ließen Beneš wecken. Wenn Sie wieder Nein sagen, erklärten sie ihm, tragen Sie die Schuld am Krieg, und [[link:waiting-for-france-1936]]Frankreich[[/link]] wird nicht kommen.\n\nFür Beneš war das ein Verrat der eigenen Verbündeten. Er fragte noch den sowjetischen Gesandten, ob die Rote Armee kommen werde, und bekam eine ausweichende Antwort: Laut Vertrag musste die Sowjetunion erst helfen, wenn Frankreich als Erstes half.\n\nDie Regierung tagte seit dem frühen Morgen. Die Generäle wollten sofort mobilmachen und kämpfen. Doch [[b]]Deutschland umschloss das Land inzwischen von drei Seiten, und im Krieg würde niemand helfen[[/b]], und die Schuld daran müsste Prag auch noch selbst tragen.\n\nUm fünf Uhr nachmittags sagte Prag Ja.\n\nUm sieben Uhr abends war im Radio die Stimme von Zdeněk Štěpánek zu hören, einem Schauspieler des Nationaltheaters. Im Jahr zuvor hatte er in der [[link:fifty-years-would-be-enough-1937]]„Weißen Krankheit“[[/link]] den Marschall gespielt, der seinen Krieg will. Nun verlas er die Erklärung der Regierung, dass das Grenzland abgetreten werde. [[b]]Kaum war er fertig, waren die Straßen voller Menschen.[[/b]] Sie versammelten sich vor dem Rudolfinum, in dem damals das Parlament saß, und riefen: „Gebt uns Waffen, [[link:the-planes-were-our-own-1936]]wir haben sie bezahlt[[/link]]!“ Um elf Uhr nachts drängte die Menge an den Wachen vorbei in die Höfe der Burg. Der einäugige General Jan Syrový kam heraus und beschwichtigte sie: Allein zu kämpfen wäre Selbstmord.\n\nAm 22. standen die Menschen wieder vor dem Parlament. Am Abend trat die Regierung zurück, und Syrový wurde Ministerpräsident. In der Zeitung Lidové noviny erschien an diesem Tag ein Gebet von Karel Čapek:\n\n[[quote:0]]\n\nAm selben Tag flog Chamberlain ein zweites Mal zu Hitler und brachte gute Nachricht: Sie haben zugestimmt. [[b]]Hitler sagte, das reiche nun nicht mehr.[[/b]] Seine Armee müsse sofort einmarschieren, und auch Polen und Ungarn müssten das Land bekommen, das sie haben wollten.\n\nDas mochten nun selbst Großbritannien und Frankreich nicht mehr verlangen. Am 23. ließen sie Prag wissen, gegen eine Mobilmachung hätten sie nichts mehr einzuwenden."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Our nation has lost nothing of its honour; it has lost only a piece of its body.",
+          "cz": "Náš národ neztratil nic ze své cti; ztratil jen kus svého těla.",
+          "zh": "我们的民族没有丢掉一点荣誉，丢掉的只是身上的一块肉。",
+          "de": "Unser Volk hat nichts von seiner Ehre verloren; es hat nur ein Stück seines Körpers verloren."
+        },
+        "attribution": {
+          "en": "Karel Čapek, “Prayer for This Evening”, Lidové noviny, 22 September 1938",
+          "cz": "Karel Čapek, Modlitba tohoto večera, Lidové noviny, 22. září 1938",
+          "zh": "卡雷尔·恰佩克，《今晚的祷告》，《人民报》，1938年9月22日",
+          "de": "Karel Čapek, „Gebet dieses Abends“, Lidové noviny, 22. September 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "On the evening of 21 September Czech Radio announced that the border lands would be given up.",
+          "cz": "Večer 21. září tu rozhlas oznámil, že se pohraničí odstoupí.",
+          "zh": "9月21日晚上，捷克广播电台播出了让出边境的通告。",
+          "de": "Am Abend des 21. September meldete der Rundfunk, dass das Grenzland abgetreten werde."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "The stage of Zdeněk Štěpánek, whose voice announced the news.",
+          "cz": "Jeviště Zdeňka Štěpánka, jehož hlas tu zprávu oznámil.",
+          "zh": "念通告的什捷潘内克，就是这里的演员。",
+          "de": "Die Bühne von Zdeněk Štěpánek, dessen Stimme die Nachricht verkündete."
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "Parliament sat here in 1938; the crowds shouted for weapons outside.",
+          "cz": "V roce 1938 tu sídlil parlament; davy před ním volaly po zbraních.",
+          "zh": "1938年，议会就设在这里，人群在门前高喊要武器。",
+          "de": "1938 tagte hier das Parlament; davor rief die Menge nach Waffen."
+        }
+      },
+      {
+        "slug": "vyhlidka-hradcanske-namesti",
+        "relation": {
+          "en": "The square in front of the Castle, on the way of the crowd on the night of 21 September.",
+          "cz": "Náměstí před Hradem, kudy dav v noci 21. září mířil.",
+          "zh": "9月21日夜里，人群涌向的城堡就在这座广场边上。",
+          "de": "Der Platz vor der Burg, zu der die Menge in der Nacht des 21. September zog."
+        }
+      },
+      {
+        "slug": "vila-bratri-capku",
+        "relation": {
+          "en": "The home of Karel Čapek, who wrote the prayer.",
+          "cz": "Dům Karla Čapka, autora modlitby.",
+          "zh": "写下祷文的恰佩克，家就在这里。",
+          "de": "Das Haus von Karel Čapek, der das Gebet schrieb."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Godesberg_Memorandum",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "National Defence In Czechoslovakia (1938)",
+          "description": {
+            "en": "Newsreel of 1938 (British Pathé, YouTube)",
+            "cz": "Filmový týdeník z roku 1938 (British Pathé, YouTube, anglicky)",
+            "zh": "1938年的新闻片（British Pathé，YouTube，英语）",
+            "de": "Wochenschau von 1938 (British Pathé, YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=SRnJ3rXx370"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/give-us-weapons-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The third courtyard of Prague Castle, about eleven at night on 21 September 1938. General Syrový, who lost his right eye at Zborov, faces the people asking for weapons; the old woman in front holds the receipt for her donation to the army.",
+        "cz": "Třetí nádvoří Pražského hradu, 21. září 1938 kolem jedenácté večer. Generál Syrový, který u Zborova přišel o pravé oko, stojí před lidmi volajícími po zbraních; stařena vpředu drží potvrzení o svém daru armádě.",
+        "zh": "1938年9月21日夜里十一点左右，布拉格城堡第三庭院。在兹博罗夫失去右眼的瑟罗维将军，面对着来要武器的人群；前排的老太太手里，是她当年给军队捐款的收据。",
+        "de": "Der dritte Burghof in Prag, 21. September 1938, gegen elf Uhr nachts. General Syrový, der bei Zborów sein rechtes Auge verlor, steht vor den Menschen, die Waffen fordern; die alte Frau vorn hält die Quittung für ihre Spende an die Armee."
+      }
+    ]
+  },
+  {
+    "slug": "six-hours-to-leave-1938",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.73,
+    "year": {
+      "en": "23 September 1938",
+      "cz": "23. září 1938",
+      "zh": "1938年9月23日",
+      "de": "23. September 1938"
+    },
+    "title": {
+      "en": "Six Hours to Leave",
+      "cz": "Do šesti hodin",
+      "zh": "六小时内动身",
+      "de": "Binnen sechs Stunden"
+    },
+    "hookLine": {
+      "en": "Bring food for two days, a spoon, and a form to post your clothes home.",
+      "cz": "S sebou jídlo na dva dny, lžíci a průvodku, abyste mohli poslat šaty domů.",
+      "zh": "带上两天的干粮、一把汤匙，和一张把便服寄回家的邮单。",
+      "de": "Mitzubringen: Essen für zwei Tage, ein Löffel und eine Paketkarte, um die Kleider heimzuschicken."
+    },
+    "summary": {
+      "en": "Friday, 23 September 1938. The radio had promised important news for ten in the evening. In Kyjov, a small town in Moravia, a restaurant was packed with people around the wireless, talking in whispers. Ten o'clock came, and there was nothing but the call sign of Prague, over and over again.\n\nAbout half an hour later the news came: [[b]]mobilisation.[[/b]]\n\nThere was not a sound in the restaurant. Then the anthem was played, and everyone stood up. A student who was there remembered how many eyes were wet. When it was over, the men kissed their wives and sweethearts and went straight to the station.\n\nReservists up to the age of forty had to set out within six hours. The posters thought of everything: come in old clothes, bring food for two days, a blanket, a spoon, needles, thread and buttons, and a postal form for sending your civilian clothes home. [[b]]The clothes would go home. When the men would, the posters did not say.[[/b]]\n\nPrague put out its lights that same night. Headlamps were covered with blue paper, and the streets were so dark that you could not see your hand in front of your face. Through that darkness men with small suitcases walked to the barracks, and trams and taxis took no money from them. [[b]]In less than an hour the first of them had reported for duty.[[/b]]\n\nIn Smíchov stood the Women's Homes, a building with rooms for single working women. That night young men with suitcases came running, one after another, to say goodbye. The telephone kept ringing too: “So long, keep your fingers crossed for us, we're off to the front.” In Běchovice, east of Prague, the girls called to the passing soldiers: “Bring me back one of Hitler's ears!”\n\nNot everyone could laugh. At the station in Kolovraty a boy called Rudolf, who had only just started school, came with his mother to see his father off. She cried and cried. [[link:home-before-the-leaves-fall-1914]]The last war[[/link]] had taken her father and her brother. [[b]]Now a train had come for her husband.[[/b]]\n\nAcross the country more than 1.1 million men put on uniform. Henlein had ordered the Germans not to go, and yet around four in ten of them came. The generals did not trust them, and some suggested not giving them any weapons at all. [[b]]They stayed all the same, kept discipline and obeyed orders.[[/b]]\n\nOn the border, soldiers moved into [[link:the-planes-were-our-own-1936]]the bunkers begun two years earlier[[/link]]. At the fortress of Stachelberg only one had been finished, so the local garrison marched into the building site and prepared to hold it to the last. Many of the men should have been going home at the end of that month, their service done. The commander of one bunker said later:\n\n[[quote:0]]\n\nIn the trenches outside lay farmers who had come straight from their fields. They grew impatient and went to ask the men in the bunker: “So where are these Germans? We'll finish them off and go, the harvest is waiting.”\n\nThe whole army was under General Ludvík Krejčí. That month he had written a memorandum to the president and the government: Germany was not as strong as it boasted, and the country should defend itself. One sentence in it reads:\n\n[[quote:1]]\n\nA day went by, and then another. [[b]]The guns pointed at the border, and more than a million men waited for one order.[[/b]]",
+      "cz": "Pátek 23. září 1938. Rozhlas ohlásil na desátou večer důležitou zprávu. V jedné restauraci v moravském Kyjově se kolem přijímače tísnili lidé a mluvili šeptem. Odbila desátá a z reproduktoru se ozývala jen znělka Prahy, pořád dokola.\n\nAsi za půl hodiny zpráva přišla: [[b]]mobilizace.[[/b]]\n\nV restauraci bylo úplné ticho. Pak zazněla hymna a všichni vstali. Student, který tam byl, si pamatoval, kolik lidí mělo vlhké oči. Když hymna dozněla, muži políbili své ženy a dívky a šli rovnou na nádraží.\n\nZáložníci do čtyřiceti let museli vyrazit do šesti hodin. Vyhláška myslela na všechno: přijďte v obnošeném obleku, vezměte si jídlo na dva dny, přikrývku, lžíci, jehly, nitě a knoflíky a k tomu poštovní průvodku, abyste mohli poslat civilní šaty domů. [[b]]Šaty se vrátí domů. Kdy se vrátí muži, to na vyhlášce nestálo.[[/b]]\n\nPraha zhasla ještě téže noci. Reflektory aut zakryl modrý papír a v ulicích nebylo vidět ani na krok. Tou tmou šli muži s kufříky do kasáren a tramvaje ani taxíky od nich nechtěly peníze. [[b]]Ani ne za hodinu se první z nich hlásili do služby.[[/b]]\n\nNa Smíchově stály Ženské domovy, dům s pokoji pro svobodné pracující ženy. Ten večer tam jeden po druhém dobíhali mladíci s kufříkem, aby se rozloučili. Telefon nepřestával zvonit: „Nazdar, nazdar, držte nám palce, vydržte, my jdeme na frontu.“ A v Běchovicích na východ od Prahy volala děvčata na projíždějící vojáky: „Přivezte mi ucho z Hitlera!“\n\nNěkomu do smíchu nebylo. Na nádraží v Kolovratech vyprovázel prvňáček Rudolf s maminkou tatínka. Maminka plakala. [[link:home-before-the-leaves-fall-1914]]Minulá válka[[/link]] jí vzala otce i bratra. [[b]]Teď si vlak přijel pro jejího muže.[[/b]]\n\nUniformu si v celé zemi obléklo přes 1,1 milionu mužů. Henlein Němcům zakázal nastoupit, a přesto jich asi čtyři z deseti přišli. Generálové jim nevěřili a někdo navrhoval nedávat jim vůbec zbraně. [[b]]Oni přesto zůstali, drželi kázeň a poslouchali rozkazy.[[/b]]\n\nNa hranicích se vojáci nastěhovali do [[link:the-planes-were-our-own-1936]]pevnůstek, které se začaly stavět před dvěma lety[[/link]]. Na tvrzi Stachelberg byl hotový jediný srub, a tak místní posádka obsadila staveniště a chystala se ho držet do posledního muže. Mnozí měli koncem toho měsíce jít do civilu. Velitel jednoho srubu později řekl:\n\n[[quote:0]]\n\nV zákopech venku leželi sedláci, kteří přišli rovnou od polí. Ztráceli trpělivost a chodili se mužů ze srubu ptát: „Tak kde jsou ti Němci? Postřílíme je a jdeme. Čekají nás žně.“\n\nCelé armádě velel generál Ludvík Krejčí. V tom měsíci napsal prezidentovi a vládě memorandum: Německo není tak silné, jak se chlubí, a země se má bránit. Stojí v něm i tahle věta:\n\n[[quote:1]]\n\nUplynul den a po něm další. [[b]]Hlavně mířily k hranici a víc než milion mužů čekal na jediný rozkaz.[[/b]]",
+      "zh": "1938年9月23日，星期五。电台预告，晚上十点有重要消息。摩拉维亚小城基约夫的一家饭馆里挤满了人，都围着收音机，说话压低了嗓子。十点到了，喇叭里只有布拉格的呼号，一遍又一遍。\n\n大约半小时后，消息来了：[[b]]总动员。[[/b]]\n\n饭馆里没有一点声音。接着响起了国歌，所有人都站了起来。在场的一个大学生记得，很多人眼里含着泪。国歌一停，男人们吻别妻子和恋人，直接去了火车站。\n\n四十岁以下的预备役军人，六小时内就要动身。布告上交代得很细：穿旧衣服来，带上两天的干粮、毯子、汤匙、针线和扣子，还要带一张邮寄单，好把换下来的便服寄回家。[[b]]衣服会寄回去，人什么时候回去，布告上没有写。[[/b]]\n\n布拉格当晚就熄了灯。汽车的大灯蒙上蓝纸，街上黑得伸手不见五指。黑暗里，拎着小箱子的男人往兵营走，电车和出租车都不收他们的钱。[[b]]不到一个小时，第一批人已经报到了。[[/b]]\n\n斯米霍夫有一栋楼叫“妇女之家”，专门租给单身的职业女性。那天晚上，小伙子们拎着箱子，一个接一个跑来告别。电话也响个不停：“再见了，祝我们好运，你们要挺住，我们上前线去了。”在布拉格东边的贝霍维采，姑娘们朝经过的士兵喊：“给我带一只希特勒的耳朵回来！”\n\n也有人笑不出来。在科洛夫拉蒂火车站，刚上一年级的鲁道夫跟着妈妈，送爸爸上车。妈妈一直在哭。[[link:home-before-the-leaves-fall-1914]]上一次大战[[/link]]，夺走了她的父亲和兄弟。[[b]]现在，火车又来接她的丈夫了。[[/b]]\n\n全国有一百一十多万人穿上了军装。亨莱因命令德意志人不许去，可是他们当中，还是有四成左右来了。将军们信不过他们，有人提议，干脆别给他们发枪。[[b]]他们还是留了下来，守纪律，听命令。[[/b]]\n\n边境上，[[link:the-planes-were-our-own-1936]]两年前开始修的碉堡[[/link]]里，住进了士兵。施塔赫尔贝格要塞才建成一座碉堡，附近的守军就开进工地，准备死守。很多人本来这个月底就该退伍回家。一位碉堡指挥官后来说：\n\n[[quote:0]]\n\n守在外面战壕里的，是刚从田里赶来的农民。他们等得不耐烦了，跑去问碉堡里的人：“德国人到底在哪儿？打完我们就走，家里还等着收庄稼呢。”\n\n全军的指挥官是克雷伊契将军。这个月，他给总统和政府写过一份备忘录，说德国没有它吹嘘的那么强，这个国家应该抵抗。里面有一句话：\n\n[[quote:1]]\n\n一天过去了，又一天过去了。[[b]]枪口对着边界，一百多万人在等一道命令。[[/b]]",
+      "de": "Freitag, 23. September 1938. Das Radio hatte für zehn Uhr abends eine wichtige Nachricht angekündigt. Im mährischen Städtchen Kyjov drängten sich die Menschen in einem Gasthaus um den Empfänger und sprachen im Flüsterton. Es wurde zehn, und aus dem Lautsprecher kam nur das Pausenzeichen von Prag, wieder und wieder.\n\nEtwa eine halbe Stunde später kam die Nachricht: [[b]]Mobilmachung.[[/b]]\n\nIm Gasthaus war es vollkommen still. Dann erklang die Hymne, und alle standen auf. Ein Student, der dabei war, erinnerte sich, wie viele feuchte Augen er sah. Als sie verklungen war, küssten die Männer ihre Frauen und Freundinnen und gingen geradewegs zum Bahnhof.\n\nReservisten bis vierzig mussten binnen sechs Stunden aufbrechen. Der Anschlag dachte an alles: Kommt in abgetragener Kleidung, bringt Essen für zwei Tage mit, eine Decke, einen Löffel, Nadeln, Faden und Knöpfe, dazu eine Paketkarte, um die Zivilkleider nach Hause zu schicken. [[b]]Die Kleider würden heimkehren. Wann die Männer heimkehren würden, stand nicht auf dem Anschlag.[[/b]]\n\nPrag löschte noch in derselben Nacht die Lichter. Die Scheinwerfer der Autos waren mit blauem Papier verklebt, und auf den Straßen sah man die Hand vor Augen nicht. Durch dieses Dunkel gingen Männer mit kleinen Koffern zu den Kasernen, und Straßenbahnen und Taxis nahmen kein Geld von ihnen. [[b]]Keine Stunde verging, da meldeten sich die Ersten zum Dienst.[[/b]]\n\nIn Smíchov standen die „Frauenheime“, ein Haus mit Zimmern für alleinstehende berufstätige Frauen. An jenem Abend kamen junge Männer mit Koffern gelaufen, einer nach dem anderen, um Abschied zu nehmen. Auch das Telefon stand nicht still: „Macht's gut, drückt uns die Daumen, wir gehen an die Front.“ In Běchovice, östlich von Prag, riefen die Mädchen den vorbeiziehenden Soldaten zu: „Bringt mir ein Ohr von Hitler mit!“\n\nNicht allen war zum Lachen. Am Bahnhof von Kolovraty brachte der kleine Rudolf, der gerade erst in die Schule gekommen war, mit seiner Mutter den Vater zum Zug. Die Mutter weinte und weinte. [[link:home-before-the-leaves-fall-1914]]Der letzte Krieg[[/link]] hatte ihr den Vater und den Bruder genommen. [[b]]Nun war ein Zug gekommen, um ihren Mann zu holen.[[/b]]\n\nIm ganzen Land zogen mehr als 1,1 Millionen Männer die Uniform an. Henlein hatte den Deutschen befohlen, nicht hinzugehen, und doch kamen etwa vier von zehn. Die Generäle trauten ihnen nicht, manche schlugen vor, ihnen gar keine Waffen zu geben. [[b]]Sie blieben trotzdem, hielten Disziplin und befolgten die Befehle.[[/b]]\n\nAn der Grenze bezogen Soldaten [[link:the-planes-were-our-own-1936]]die Bunker, an denen seit zwei Jahren gebaut wurde[[/link]]. In der Festung Stachelberg war erst ein einziger fertig, also rückte die örtliche Garnison auf die Baustelle und machte sich bereit, sie bis zum Letzten zu halten. Viele hätten Ende des Monats nach Hause gehen sollen, ihr Dienst war zu Ende. Der Kommandant eines Bunkers sagte später:\n\n[[quote:0]]\n\nIn den Gräben davor lagen Bauern, die geradewegs von den Feldern gekommen waren. Sie wurden ungeduldig und fragten die Männer im Bunker: „Wo bleiben denn diese Deutschen? Wir erledigen sie und gehen, die Ernte wartet.“\n\nDie ganze Armee stand unter General Ludvík Krejčí. In diesem Monat hatte er dem Präsidenten und der Regierung eine Denkschrift geschrieben: Deutschland sei nicht so stark, wie es prahle, und das Land solle sich verteidigen. Darin steht der Satz:\n\n[[quote:1]]\n\nEin Tag verging und dann noch einer. [[b]]Die Rohre zeigten zur Grenze, und mehr als eine Million Männer warteten auf einen einzigen Befehl.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "There were only patriots there with us. Czechs, Moravians, Slovaks. We believed that we would hold.",
+          "cz": "Byli jsme tam samí vlastenci. Češi, Moraváci, Slováci. Věřili jsme tomu, že se ubráníme.",
+          "zh": "我们那里全是爱国的人，捷克人、摩拉维亚人、斯洛伐克人。我们相信，自己守得住。",
+          "de": "Bei uns waren lauter Patrioten. Tschechen, Mährer, Slowaken. Wir glaubten daran, dass wir standhalten."
+        },
+        "attribution": {
+          "en": "Lieutenant Antonín Maršík, commander of an infantry bunker in the Orlické Mountains",
+          "cz": "poručík Antonín Maršík, velitel pěchotního srubu Modřín v Orlických horách",
+          "zh": "安东宁·马尔希克中尉，奥尔利采山区一座碉堡的指挥官",
+          "de": "Leutnant Antonín Maršík, Kommandant eines Infanteriebunkers im Adlergebirge"
+        }
+      },
+      {
+        "text": {
+          "en": "If we are to die, then with honour.",
+          "cz": "Když zemřít, tak čestně.",
+          "zh": "如果要死，就死得有尊严。",
+          "de": "Wenn sterben, dann in Ehren."
+        },
+        "attribution": {
+          "en": "General Ludvík Krejčí, memorandum, September 1938",
+          "cz": "generál Ludvík Krejčí, memorandum, září 1938",
+          "zh": "卢德维克·克雷伊契将军，备忘录，1938年9月",
+          "de": "General Ludvík Krejčí, Denkschrift, September 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "Czech Radio announced the mobilisation late on the evening of 23 September.",
+          "cz": "Rozhlas 23. září pozdě večer vyhlásil mobilizaci.",
+          "zh": "9月23日深夜，捷克广播电台播出了总动员令。",
+          "de": "Der Tschechoslowakische Rundfunk gab am späten Abend des 23. September die Mobilmachung bekannt."
+        }
+      },
+      {
+        "slug": "zenske-domovy",
+        "relation": {
+          "en": "Young men with suitcases came here to say goodbye before leaving for the army.",
+          "cz": "Sem se přibíhali rozloučit mladíci s kufříkem, než odešli na vojnu.",
+          "zh": "小伙子们拎着箱子跑来这里，和姑娘们告别，然后去了部队。",
+          "de": "Hierher kamen junge Männer mit Koffern, um sich zu verabschieden, bevor sie einrückten."
+        }
+      },
+      {
+        "slug": "kolovraty",
+        "relation": {
+          "en": "Little Rudolf saw his father off at the station here.",
+          "cz": "Na zdejším nádraží vyprovázel malý Rudolf tatínka.",
+          "zh": "小鲁道夫就是在这里的火车站，送走了爸爸。",
+          "de": "Am hiesigen Bahnhof brachte der kleine Rudolf seinen Vater zum Zug."
+        }
+      },
+      {
+        "slug": "tvrz-stachelberg",
+        "relation": {
+          "en": "The unfinished fortress that soldiers occupied in September 1938.",
+          "cz": "Nedostavěná tvrz, kterou vojáci v září 1938 obsadili.",
+          "zh": "1938年9月，士兵们开进了这座还没完工的要塞。",
+          "de": "Die unfertige Festung, die Soldaten im September 1938 besetzten."
+        }
+      },
+      {
+        "slug": "vojensky-skanzen-smecno",
+        "relation": {
+          "en": "A bunker of the Prague Line; in September 1938 its guns were ready too.",
+          "cz": "Bunkr Pražské čáry; v září 1938 v něm byly zbraně také připravené.",
+          "zh": "“布拉格线”上的碉堡，1938年9月，它也架好了枪。",
+          "de": "Ein Bunker der Prager Linie; auch hier standen im September 1938 die Waffen bereit."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mobilizace_1938",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Mobilizace 1938 (VHÚ)",
+          "description": {
+            "en": "Film by the Czech Military History Institute (YouTube, in Czech)",
+            "cz": "Film Vojenského historického ústavu (YouTube)",
+            "zh": "捷克军事历史研究所的影片（YouTube，捷克语）",
+            "de": "Film des tschechischen Militärhistorischen Instituts (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=QE2i_HjIDkc"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/six-hours-to-leave-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The station at Kolovraty near Prague, September 1938. A father called up for the army says goodbye to his son, who has just started school; behind him stands his wife, who lost her own father in the last war. The boy wears an old cap that is far too big.",
+        "cz": "Nádraží v Kolovratech u Prahy, září 1938. Povolaný otec se loučí se synem, který právě začal chodit do školy; za ním stojí jeho žena, které minulá válka vzala tatínka. Chlapec má na hlavě starou čepici, o hodně větší než on.",
+        "zh": "1938年9月，布拉格郊外的科洛夫拉蒂火车站。应征的父亲抱着刚上学的儿子告别，身后是他的妻子，上一次大战夺走了她的父亲。男孩头上那顶旧帽子，大了好几号。",
+        "de": "Der Bahnhof von Kolovraty bei Prag, September 1938. Ein einberufener Vater nimmt Abschied von seinem Sohn, der gerade erst in die Schule gekommen ist; dahinter steht seine Frau, der der letzte Krieg den Vater nahm. Der Junge trägt eine alte Mütze, die ihm viel zu groß ist."
+      }
+    ]
+  },
+  {
+    "slug": "peace-for-our-time-1938",
+    "era": "brief-independence",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.74,
+    "year": {
+      "en": "30 September 1938",
+      "cz": "30. září 1938",
+      "zh": "1938年9月30日",
+      "de": "30. September 1938"
+    },
+    "title": {
+      "en": "“Peace for Our Time”",
+      "cz": "„Mír pro naši dobu“",
+      "zh": "“我们这个时代的和平”",
+      "de": "„Frieden für unsere Zeit“"
+    },
+    "hookLine": {
+      "en": "Four powers met in Munich, and the fifth was told to wait in a hotel.",
+      "cz": "V Mnichově se sešli čtyři a pátému řekli, ať počká v hotelu.",
+      "zh": "慕尼黑来了四个大国，第五个国家，被告知在旅馆里等着。",
+      "de": "In München trafen sich vier Mächte, und die fünfte ließ man im Hotel warten."
+    },
+    "summary": {
+      "en": "On the evening of 26 September 1938 Hitler spoke at the Sportpalast in Berlin, and the whole world sat by the radio. It was still the Sudetenland he wanted:\n\n[[quote:0]]\n\nLondon was preparing for war too. Trenches were being dug in the parks, and every household was given gas masks. The next evening the prime minister, Neville Chamberlain, told the British on the radio:\n\n[[quote:1]]\n\nThe faraway country he meant was Czechoslovakia.\n\nOn 28 September, with only hours left before his deadline, Hitler suddenly agreed to talk once more. The leaders of Germany, Britain, France and Italy would meet in Munich the next day. [[b]]The land to be given away was Czechoslovak, but nobody had invited Czechoslovakia.[[/b]]\n\nPrague sent two diplomats all the same. They were not let into the conference and could only wait for news in a hotel. At ten in the evening a British official handed them a map with the districts they were to give up. They tried to protest. He had nothing more to say, he told them, and left the room.\n\nThat same day the generals came to see Beneš at Prague Castle, in the room that had been Masaryk's library. The army on the border would not stand for one more step back, they said; even if we are left alone, we must fight. [[b]]Beneš saw tears in the eyes of some of them.[[/b]] He admitted later that for a moment he had wavered. But his answer was no: Britain and France would not follow, and they would say that we had started the war.\n\nAt half past one in the morning of the 30th the two Czech diplomats were at last taken into the hall. The agreement had already been signed. Chamberlain and the French prime minister were sitting there. One of the two, Hubert Masařík, wrote in his report that the air was heavy, as if a sentence was about to be passed. [[b]]While they asked their questions, Chamberlain yawned again and again and did not try to hide it.[[/b]] Masařík asked whether an answer from our government was expected. The man from [[link:waiting-for-france-1936]]our ally France[[/link]] said no, that was not needed, they regarded the plan as accepted.\n\nIn the morning Prague accepted. The radio cancelled all its programmes as a sign of mourning. General Syrový, [[link:give-us-weapons-1938]]who had calmed the crowd at the Castle nine days before[[/link]] and was now prime minister, came to the microphone:\n\n[[quote:2]]\n\nOn the border more than a million men had been waiting for one order. Now it came. [[b]]It was not to fire. It was to withdraw.[[/b]]\n\nSome units refused to go; they occupied a storehouse and demanded weapons. Some men smashed their guns so that the Germans would not have them. Officers cut their own leather coats to pieces. A girl in the Šumava hills saw the soldiers coming back from the bunkers, grown men, wailing. And [[link:six-hours-to-leave-1938]]Rudolf from Kolovraty[[/link]] never forgot what an old gentleman at the train window had told his mother on the day his father left: “Don't cry, madam. They will all leave us in the lurch.”\n\nOn that same 30th Chamberlain flew home to London, waving a sheet of paper with Hitler's signature on it. It said that Britain and Germany would never go to war with each other again. Downing Street was full of cheering people. From a window he told them:\n\n[[quote:3]]\n\nThe next day the German army crossed the border. [[link:closed-for-the-revolution-1918]]In twenty-seven days[[/link]] [[b]]the republic would have been twenty years old.[[/b]]",
+      "cz": "Večer 26. září 1938 mluvil Hitler v berlínském Sportovním paláci a celý svět seděl u rozhlasu. Pořád chtěl Sudety:\n\n[[quote:0]]\n\nNa válku se chystal i Londýn. V parcích se kopaly zákopy a každá domácnost dostávala plynové masky. Druhý den večer řekl premiér Neville Chamberlain Britům v rozhlase:\n\n[[quote:1]]\n\nTou dalekou zemí myslel Československo.\n\nDne 28. září, pár hodin před vypršením lhůty, Hitler najednou svolil, že se bude ještě jednou jednat. Představitelé Německa, Británie, Francie a Itálie se měli sejít hned druhý den v Mnichově. [[b]]Odevzdat se měla československá země, Československo ale nikdo nepozval.[[/b]]\n\nPraha přesto poslala dva diplomaty. Na konferenci je nepustili, směli jen čekat na zprávy v hotelu. V deset večer jim britský úředník předal mapu s územím, které mají odevzdat. Chtěli se ohradit. Odpověděl, že k tomu nemá co dodat, a odešel.\n\nTéhož dne přišli za Benešem na Pražský hrad generálové, do sálu, kde bývala Masarykova knihovna. Armáda na hranicích prý další ústupek nesnese; i kdybychom zůstali sami, musíme do boje. [[b]]Beneš viděl některým z nich v očích slzy.[[/b]] Později přiznal, že na okamžik zaváhal. Přesto odmítl: Británie a Francie se k nám nepřidají a řeknou, že jsme válku zavinili my.\n\nDne 30. září v půl druhé ráno oba české diplomaty konečně uvedli do sálu. Dohoda už byla podepsaná. Seděl tam Chamberlain a francouzský premiér. Hubert Masařík napsal ve zprávě, že ovzduší bylo tíživé, jako by měl být vynesen rozsudek. [[b]]Když se ptali, Chamberlain zíval, jednou za druhou, a ani to neskrýval.[[/b]] Masařík chtěl vědět, zda se čeká na odpověď naší vlády. Zástupce [[link:waiting-for-france-1936]]spojenecké Francie[[/link]] řekl, že není třeba, plán považují za přijatý.\n\nDopoledne Praha přijala. Rozhlas na znamení smutku zrušil všechny pořady. K mikrofonu přišel generál Syrový, [[link:give-us-weapons-1938]]který před devíti dny uklidnil dav na Hradě[[/link]] a teď byl předsedou vlády:\n\n[[quote:2]]\n\nNa hranicích čekal víc než milion mužů na jediný rozkaz. Teď přišel. [[b]]Nebyl to rozkaz k palbě. Byl to rozkaz k ústupu.[[/b]]\n\nNěkde vojáci odmítli odejít, obsadili skladiště a chtěli zbraně. Jinde je ničili, aby nepadly do rukou Němcům. Důstojníci rozřezávali své kožené kabáty. Děvče ze Šumavy vidělo, jak se vojáci vracejí z bunkrů a jak ti chlapi strašně naříkají. A [[link:six-hours-to-leave-1938]]Rudolf z Kolovrat[[/link]] nezapomněl, co v den, kdy tatínek odjížděl, řekl mamince starší pán z okénka vlaku: „Paní, nebrečte. Všichni se na nás vykašlou.“\n\nPrávě toho 30. září přiletěl Chamberlain domů do Londýna a mával listem papíru s Hitlerovým podpisem. Stálo na něm, že Británie a Německo už spolu nikdy nebudou válčit. Downing Street byla plná jásajících lidí. Z okna jim řekl:\n\n[[quote:3]]\n\nPříštího dne překročila německá armáda hranice. [[link:closed-for-the-revolution-1918]]Za sedmadvacet dní[[/link]] [[b]]by republice bylo dvacet let.[[/b]]",
+      "zh": "1938年9月26日晚上，希特勒在柏林体育宫演讲，全世界都守在收音机旁。他要的还是苏台德：\n\n[[quote:0]]\n\n伦敦也在准备打仗，公园里挖起了战壕，家家户户领防毒面具。第二天晚上，首相张伯伦在电台里对英国人说：\n\n[[quote:1]]\n\n他说的那个遥远国家，就是捷克斯洛伐克。\n\n9月28日，离希特勒定下的期限只剩几个小时，他忽然答应再谈一次。德国、英国、法国和意大利的首脑，第二天在慕尼黑碰头。[[b]]要割让的是捷克斯洛伐克的土地，可是没有人请捷克斯洛伐克。[[/b]]\n\n布拉格还是派了两位外交官去。他们进不了会场，只能在旅馆里等消息。晚上十点，一个英国官员交给他们一张地图，上面画好了要交出去的地方。他们想争辩，那人说，自己没有别的话要讲，转身就走了。\n\n同一天，将军们在布拉格城堡求见贝奈斯，地点是马萨里克当年的书房。他们说，军队守在边境上，不会答应再退一步，就算只剩我们自己，也要打。[[b]]贝奈斯看见，有几位将军眼里含着泪。[[/b]]他后来承认，那一刻他动摇过。可他还是回答：英国和法国不会跟来，还会说这场仗是我们挑起的。\n\n30日凌晨一点半，两位捷克外交官终于被带进会场。协定已经签完了，张伯伦和法国总理坐在那里。外交官马萨日克在报告里写道，屋子里的气氛很压抑，好像马上就要宣判。[[b]]他们提问的时候，张伯伦一个接一个地打哈欠，也不遮掩一下。[[/b]]马萨日克问，要不要等我们的政府答复。[[link:waiting-for-france-1936]]盟友法国[[/link]]的代表说，不用了，我们当你们已经接受了。\n\n上午，布拉格接受了。电台取消了所有节目，为国家致哀。[[link:give-us-weapons-1938]]九天前在城堡里劝住人群[[/link]]的瑟罗维将军，如今是总理，他走到话筒前：\n\n[[quote:2]]\n\n边境上，一百多万人等来了那道命令。[[b]]不是开火，是撤退。[[/b]]\n\n有的部队不肯走，占了仓库，要拿武器。有人把枪砸坏，免得落到德国人手里。军官们割破了自己的皮大衣。舒马瓦山里的一个小姑娘看见士兵们从碉堡回来，那些大男人哭得很惨。[[link:six-hours-to-leave-1938]]科洛夫拉蒂的鲁道夫[[/link]]也一直记得，爸爸走的那天，车窗里有位老先生对妈妈说：“太太，别哭了。他们都会丢下我们不管的。”\n\n就在30日这天，张伯伦飞回了伦敦，手里挥着一张纸，上面有希特勒的签名，说英国和德国永远不再打仗。唐宁街上挤满了欢呼的人。他站在窗口说：\n\n[[quote:3]]\n\n第二天，德国军队开过了边界。[[link:closed-for-the-revolution-1918]]再过二十七天[[/link]]，[[b]]就是共和国二十岁的生日。[[/b]]",
+      "de": "Am Abend des 26. September 1938 sprach Hitler im Berliner Sportpalast, und die ganze Welt saß am Radio. Er wollte noch immer das Sudetenland:\n\n[[quote:0]]\n\nAuch London bereitete sich auf den Krieg vor. In den Parks wurden Gräben ausgehoben, jeder Haushalt bekam Gasmasken. Am nächsten Abend sagte Premierminister Neville Chamberlain den Briten im Radio:\n\n[[quote:1]]\n\nDas ferne Land, das er meinte, war die Tschechoslowakei.\n\nAm 28. September, wenige Stunden vor Ablauf seiner Frist, willigte Hitler plötzlich ein, noch einmal zu verhandeln. Schon am nächsten Tag sollten sich die Regierungschefs von Deutschland, Großbritannien, Frankreich und Italien in München treffen. [[b]]Es war tschechoslowakisches Land, das abgetreten werden sollte, doch die Tschechoslowakei hatte niemand eingeladen.[[/b]]\n\nPrag schickte trotzdem zwei Diplomaten. Zur Konferenz ließ man sie nicht vor, sie durften nur in einem Hotel auf Nachricht warten. Um zehn Uhr abends übergab ihnen ein britischer Beamter eine Karte mit den Gebieten, die sie abzutreten hatten. Sie wollten widersprechen. Er habe dem nichts hinzuzufügen, sagte er und verließ den Raum.\n\nAm selben Tag kamen die Generäle zu Beneš auf die Prager Burg, in den Saal, der einmal Masaryks Bibliothek gewesen war. Die Armee an der Grenze ertrage keinen weiteren Schritt zurück, sagten sie; selbst wenn wir allein bleiben, müssen wir kämpfen. [[b]]Beneš sah einigen von ihnen Tränen in den Augen stehen.[[/b]] Später gab er zu, dass er einen Moment lang geschwankt hatte. Doch er lehnte ab: Großbritannien und Frankreich würden nicht folgen und sagen, wir hätten den Krieg verschuldet.\n\nAm 30. um halb zwei Uhr nachts führte man die beiden tschechischen Diplomaten endlich in den Saal. Das Abkommen war bereits unterschrieben. Chamberlain und der französische Ministerpräsident saßen da. Hubert Masařík schrieb in seinem Bericht, die Stimmung sei bedrückend gewesen, als werde gleich ein Urteil verkündet. [[b]]Während sie ihre Fragen stellten, gähnte Chamberlain ein ums andere Mal und verbarg es nicht einmal.[[/b]] Masařík wollte wissen, ob man eine Antwort unserer Regierung erwarte. Der Vertreter [[link:waiting-for-france-1936]]des verbündeten Frankreich[[/link]] sagte, das sei nicht nötig, man betrachte den Plan als angenommen.\n\nAm Vormittag nahm Prag an. Das Radio strich zum Zeichen der Trauer alle Sendungen. General Syrový, [[link:give-us-weapons-1938]]der neun Tage zuvor die Menge auf der Burg beruhigt hatte[[/link]] und nun Ministerpräsident war, trat ans Mikrofon:\n\n[[quote:2]]\n\nAn der Grenze hatten mehr als eine Million Männer auf einen einzigen Befehl gewartet. Nun kam er. [[b]]Er lautete nicht Feuer. Er lautete Rückzug.[[/b]]\n\nMancherorts wollten die Soldaten nicht gehen, sie besetzten ein Lager und verlangten Waffen. Andere zerstörten ihre Gewehre, damit sie nicht den Deutschen in die Hände fielen. Offiziere zerschnitten ihre Ledermäntel. Ein Mädchen im Böhmerwald sah die Soldaten aus den Bunkern zurückkommen, erwachsene Männer, die laut klagten. Und [[link:six-hours-to-leave-1938]]Rudolf aus Kolovraty[[/link]] vergaß nie, was ein älterer Herr am Zugfenster an dem Tag, als der Vater fortfuhr, zu seiner Mutter gesagt hatte: „Weinen Sie nicht, gnädige Frau. Die lassen uns doch alle im Stich.“\n\nAn eben diesem 30. flog Chamberlain nach London zurück und schwenkte ein Blatt Papier mit Hitlers Unterschrift. Darauf stand, dass Großbritannien und Deutschland nie wieder gegeneinander Krieg führen würden. Die Downing Street war voller jubelnder Menschen. Von einem Fenster aus sagte er ihnen:\n\n[[quote:3]]\n\nAm nächsten Tag überschritt die deutsche Armee die Grenze. [[link:closed-for-the-revolution-1918]]In siebenundzwanzig Tagen[[/link]] [[b]]wäre die Republik zwanzig Jahre alt geworden.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It is the last territorial claim which I have to make in Europe, but it is a claim from which I will not swerve and which I will satisfy, God willing.",
+          "cz": "Je to poslední územní požadavek, který mám v Evropě vznést, ale je to požadavek, od něhož neustoupím a který, dá-li Bůh, splním.",
+          "zh": "这是我在欧洲要提出的最后一个领土要求，但这个要求我绝不退让，愿上帝保佑，我一定会实现它。",
+          "de": "Es ist die letzte territoriale Forderung, die ich in Europa zu stellen habe, aber es ist die Forderung, von der ich nicht abgehe und die ich, so Gott will, erfüllen werde."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, Berlin Sportpalast, 26 September 1938",
+          "cz": "Adolf Hitler, Sportovní palác v Berlíně, 26. září 1938",
+          "zh": "阿道夫·希特勒，柏林体育宫，1938年9月26日",
+          "de": "Adolf Hitler, Berliner Sportpalast, 26. September 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "How horrible, fantastic, incredible it is that we should be digging trenches and trying on gas-masks here because of a quarrel in a far-away country between people of whom we know nothing.",
+          "cz": "Jak strašné, neskutečné a neuvěřitelné je, že tu máme kopat zákopy a zkoušet si plynové masky kvůli sporu v daleké zemi mezi lidmi, o nichž nic nevíme.",
+          "zh": "多么可怕、荒诞、不可思议，我们竟要在这里挖战壕、试戴防毒面具，就因为一个遥远的国家里，一群我们一无所知的人在争吵。",
+          "de": "Wie schrecklich, unwirklich und unglaublich ist es, dass wir hier Gräben ausheben und Gasmasken anprobieren sollen wegen eines Streits in einem fernen Land zwischen Menschen, von denen wir nichts wissen."
+        },
+        "attribution": {
+          "en": "Neville Chamberlain, BBC radio, 27 September 1938",
+          "cz": "Neville Chamberlain, rozhlas BBC, 27. září 1938",
+          "zh": "内维尔·张伯伦，英国广播公司，1938年9月27日",
+          "de": "Neville Chamberlain, Rundfunk der BBC, 27. September 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "I am living through the hardest moment of my life, for I am carrying out my most painful task, one beside which it would be easier to die. We were left alone.",
+          "cz": "Prožívám nejtěžší chvíli svého života, neboť plním svůj nejbolestnější úkol, nad kterým lehčí by bylo zemřít. Zůstali jsme sami.",
+          "zh": "这是我一生中最难熬的时刻，因为我在完成一项最痛苦的任务，比起它来，死还要轻松些。只剩下我们自己了。",
+          "de": "Ich durchlebe den schwersten Augenblick meines Lebens, denn ich erfülle meine schmerzlichste Aufgabe, neben der es leichter wäre zu sterben. Wir sind allein geblieben."
+        },
+        "attribution": {
+          "en": "General Jan Syrový, address to the nation, 30 September 1938",
+          "cz": "generál Jan Syrový, projev k národu, 30. září 1938",
+          "zh": "扬·瑟罗维将军，告全国人民，1938年9月30日",
+          "de": "General Jan Syrový, Ansprache an die Nation, 30. September 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "I believe it is peace for our time… Now I recommend you go home and sleep quietly in your beds.",
+          "cz": "Věřím, že je to mír pro naši dobu… A teď vám doporučuji, jděte domů a klidně spěte ve svých postelích.",
+          "zh": "我相信，这是我们这个时代的和平……现在，我建议大家回家去，安安稳稳地睡一觉。",
+          "de": "Ich glaube, es ist Frieden für unsere Zeit … Nun empfehle ich Ihnen, nach Hause zu gehen und ruhig in Ihren Betten zu schlafen."
+        },
+        "attribution": {
+          "en": "Neville Chamberlain, 10 Downing Street, London, 30 September 1938",
+          "cz": "Neville Chamberlain, Downing Street 10, Londýn, 30. září 1938",
+          "zh": "内维尔·张伯伦，伦敦唐宁街10号，1938年9月30日",
+          "de": "Neville Chamberlain, Downing Street 10, London, 30. September 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "vyhlidka-hradcanske-namesti",
+        "relation": {
+          "en": "On this square stands the Castle where the generals begged Beneš to fight.",
+          "cz": "Na tomto náměstí stojí Hrad, kde generálové prosili Beneše, aby se bojovalo.",
+          "zh": "广场旁边就是城堡，将军们在那里恳求贝奈斯抵抗。",
+          "de": "An diesem Platz steht die Burg, auf der die Generäle Beneš baten zu kämpfen."
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "He wavered for a moment, and then said no to his generals.",
+          "cz": "Na okamžik zaváhal a pak svým generálům řekl ne.",
+          "zh": "贝奈斯动摇过一刻，最后还是拒绝了他的将军们。",
+          "de": "Er schwankte einen Augenblick und sagte seinen Generälen dann Nein."
+        }
+      },
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "On 30 September the radio cancelled its programmes and Syrový spoke to the nation.",
+          "cz": "Dne 30. září rozhlas zrušil pořady a k národu promluvil Syrový.",
+          "zh": "9月30日，捷克广播电台取消了所有节目，瑟罗维向全国讲话。",
+          "de": "Am 30. September strich der Rundfunk seine Sendungen, und Syrový sprach zur Nation."
+        }
+      },
+      {
+        "slug": "tvrz-stachelberg",
+        "relation": {
+          "en": "The soldiers left this fortress without firing a shot.",
+          "cz": "Tuto tvrz vojáci opustili bez jediného výstřelu.",
+          "zh": "守在这里的士兵一枪没放，就撤走了。",
+          "de": "Diese Festung verließen die Soldaten, ohne einen Schuss abzugeben."
+        }
+      },
+      {
+        "slug": "kolovraty",
+        "relation": {
+          "en": "At the station here an old gentleman told Rudolf's mother what would happen.",
+          "cz": "Na zdejším nádraží řekl starší pán Rudolfově mamince, jak to dopadne.",
+          "zh": "就在这里的火车站，一位老先生对鲁道夫的妈妈说中了结局。",
+          "de": "Am hiesigen Bahnhof sagte ein älterer Herr Rudolfs Mutter, wie es enden würde."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Munich_Agreement",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Mr Chamberlain Returns From Munich (British Movietone)",
+          "description": {
+            "en": "Newsreel of 1938 (YouTube)",
+            "cz": "Filmový týdeník z roku 1938 (YouTube, anglicky)",
+            "zh": "1938年的新闻片（YouTube，英语）",
+            "de": "Wochenschau von 1938 (YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=t_EEhUgon7w"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/peace-for-our-time-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Heston aerodrome near London, 30 September 1938. Neville Chamberlain, just back from Munich, shows the crowd the paper signed by Hitler; a few hours later, in Downing Street, he spoke of “peace for our time”. The man behind him holds a map with the Czechoslovak border lands in red.",
+        "cz": "Letiště Heston u Londýna, 30. září 1938. Neville Chamberlain se právě vrátil z Mnichova a ukazuje lidem papír s Hitlerovým podpisem; o několik hodin později mluvil v Downing Street o „míru pro naši dobu“. Muž za ním drží mapu, na níž je československé pohraničí červeně.",
+        "zh": "1938年9月30日，伦敦附近的赫斯顿机场。刚从慕尼黑回来的张伯伦，向人群举起希特勒签过名的那张纸；几个小时后，他在唐宁街说出了“我们这个时代的和平”。身后的人夹着一张地图，捷克斯洛伐克的边境涂成了红色。",
+        "de": "Der Flugplatz Heston bei London, 30. September 1938. Neville Chamberlain, eben aus München zurück, zeigt der Menge das von Hitler unterschriebene Papier; wenige Stunden später sprach er in der Downing Street vom „Frieden für unsere Zeit“. Der Mann hinter ihm hält eine Karte, auf der das tschechoslowakische Grenzland rot ist."
+      }
+    ]
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

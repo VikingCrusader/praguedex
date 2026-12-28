@@ -89,4 +89,5 @@ export const WRITTEN_ERAS = new Set([
   'revival-industrialization',
   'chimneys-and-song',
   'brief-independence',
+  'nazi-nightmare',
 ]);

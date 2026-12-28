@@ -837,7 +837,7 @@ export const HISTORY_ERAS = [
     key: 'nazi-nightmare',
     order: 20,
     themeClass: 'era-nazi-nightmare',
-    hasContent: false,
+    hasContent: true,
     title: {
       en: 'Occupation and Resistance',
       cz: 'Okupace a odboj',

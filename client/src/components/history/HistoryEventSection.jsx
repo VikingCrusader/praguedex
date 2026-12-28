@@ -384,6 +384,7 @@ export function EventReferences({ event, onOpenArtefact }) {
                   }
                 })()
               );
+              const isArchiveFilm = /\/\/hdl\.handle\.net\/20\.500\.12801\//.test(map.url);
               return (
                 <li key={map.url}>
                   <a
@@ -405,6 +406,19 @@ export function EventReferences({ event, onOpenArtefact }) {
                       >
                         <rect width="24" height="17" rx="4" fill="#FF0000" />
                         <polygon points="9.5,4.5 9.5,12.5 16,8.5" fill="#FFFFFF" />
+                      </svg>
+                    ) : isArchiveFilm ? (
+                      // Films in the Czech National Film Archive's online
+                      // collection: a play button too, in the app's gold.
+                      <svg
+                        className="history-event__reference-maps-icon"
+                        viewBox="0 0 24 17"
+                        width="24"
+                        height="17"
+                        aria-label={map.label}
+                      >
+                        <rect width="24" height="17" rx="4" fill="var(--gold)" />
+                        <polygon points="9.5,4.5 9.5,12.5 16,8.5" fill="var(--bg-card)" />
                       </svg>
                     ) : (
                       <span className="history-event__reference-maps-year">{map.label}</span>

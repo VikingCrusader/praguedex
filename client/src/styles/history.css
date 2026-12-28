@@ -349,6 +349,7 @@
 }
 .history-event__reference-maps-link {
   display: flex;
+  flex-wrap: wrap; /* a long label takes its own line, the description goes under it */
   align-items: center;
   gap: 8px;
   font-size: 14px;
@@ -366,7 +367,6 @@
 .history-event__reference-maps-year {
   font-weight: 700;
   color: var(--gold);
-  flex-shrink: 0;
 }
 .history-event__reference-maps-icon {
   flex-shrink: 0;
@@ -374,6 +374,8 @@
 }
 .history-event__reference-maps-desc {
   color: inherit;
+  flex: 1 1 10em;
+  min-width: 0;
 }
 /* Photos of real things under related reading (2026-12-03): each on a row
    of its own, the picture across the full width and its caption under it

@@ -63886,6 +63886,556 @@ export const historyEvents = [
       }
     ]
   },
+  {
+    "slug": "the-train-back-to-eger-1938",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.76,
+    "year": {
+      "en": "October 1938",
+      "cz": "Říjen 1938",
+      "zh": "1938年10月",
+      "de": "Oktober 1938"
+    },
+    "title": {
+      "en": "The Train Back to Eger",
+      "cz": "Vlak zpátky do Chebu",
+      "zh": "回海布的火车",
+      "de": "Der Zug zurück nach Eger"
+    },
+    "hookLine": {
+      "en": "In the border towns people throw flowers at the German soldiers. In Prague, the Germans who hate Hitler are being put on trains home.",
+      "cz": "V pohraničí házejí lidé německým vojákům květiny. V Praze zatím posazují do vlaků domů Němce, kteří Hitlera nenávidí.",
+      "zh": "边境的城镇里，人们朝德国士兵扔鲜花；布拉格的车站上，痛恨希特勒的德意志人，正被送上回家的火车。",
+      "de": "In den Grenzstädten wirft man den deutschen Soldaten Blumen zu. In Prag setzt man die Deutschen, die Hitler hassen, in Züge nach Hause."
+    },
+    "summary": {
+      "en": "On 1 October 1938 the German army crossed the border. In ten days it took over the edges of Czechoslovakia, one piece at a time.\n\nA soldier named Wetzig wrote in his diary that people threw flowers, cigarettes, biscuits and sandwiches into the ranks. On 3 October Hitler came to [[link:my-word-of-honour-1938]]Cheb[[/link]], which the Germans called Eger, and the country around it Egerland. The square was packed, and the crowd chanted: “We thank our Führer!” He told them:\n\n[[quote:0]]\n\n[[b]]Most of the Sudeten Germans truly believed they had been saved.[[/b]] What that last sentence meant, they would only understand later.\n\nBut one night a week later Wetzig's column marched up into the forest, and the people by the road were different:\n\n[[quote:1]]\n\nIn the village of Valeč three Nazi officials goose-stepped up to the house of ten-year-old Josef. They ordered the family to hang out flags and to put Hitler's portrait in the window. Josef's mother was German, and she did as she was told. On the evening before the army arrived, the three came back. Only “pure German” families were allowed to show flags, they said; take them down at once. Josef's father was Czech.\n\n[[b]]His mother went into the yard, picked up a rake and tore the whole lot down.[[/b]] That was a provocation, said one of the officials, and she must do it again with dignity. Another muttered in the local dialect: “That's enough, leave her alone.”\n\nIn Odry, fifteen-year-old Herta was making hay for the rabbits with her family, on a hillside above the cheering town. They were Germans too. They stood there and wept.\n\nHerta's father had been to Prague to see whether they could flee there. The night before the army marched in, he came back and said: “Unpack the suitcases, we're staying.” [[b]]What had he seen in Prague?[[/b]]\n\nHe had seen a city full to bursting. By the end of the year well over a hundred thousand people had left the border lands, most of them Czechs, but also more than ten thousand Germans who opposed the Nazis, and several thousand Jews. They slept in schools, and thousands were crammed into camps. At the beginning of November refugees were living in six thousand railway carriages.\n\nAnd at that very time, some trains were going the other way.\n\nUnder the [[link:peace-for-our-time-1938]]Munich Agreement[[/link]] the people of some districts were to vote on which country they belonged to. On 1 October the government gave an order: everyone who had fled, of whatever nationality, must go home, so that they could vote. That evening the minister of the interior told the German Social Democrats that only a few, those in the greatest danger, could stay.\n\nTrains were leaving from more than ten stations in and around Prague. Day and night the Social Democrats' members of parliament ran from one to the next, begging officials to let people go. [[b]]They had just saved a few at the main station when a far longer train pulled out of a small one in the suburbs.[[/b]] Their newspaper wrote on its front page: “We demand our rights!”\n\nTwo days later the government gave way a little. Anyone with a certificate from the party could stay, and some ten thousand people were kept off the trains by that piece of paper. Ten days after that, the international commission in Berlin announced its decision: [[b]]there would be no vote.[[/b]]\n\nGeorg Rubner, a Social Democrat from Cheb, did not get to stay. In September Henlein's men had smashed every window of the building where he lived and fired shots into it, and he had fled with his wife and children. Now he had nowhere else to go, and he took the train back to Eger.\n\nWhen Hitler came, the town met him with flowers. [[b]]Rubner had barely left the train when he was arrested at the station.[[/b]] He spent two years in concentration camps.",
+      "cz": "Prvního října 1938 překročila německá armáda hranici. Za deset dní převzala československé pohraničí, kus po kuse.\n\nVoják Wetzig si do deníku zapsal, že lidé házeli do řad květiny, cigarety, sušenky a obložené chleby. Třetího října přijel Hitler do [[link:my-word-of-honour-1938]]Chebu[[/link]], německy Egeru; celému kraji se říkalo Egerland. Náměstí bylo plné a dav skandoval: „Děkujeme svému vůdci!“ Hitler jim řekl:\n\n[[quote:0]]\n\n[[b]]Většina sudetských Němců opravdu věřila, že je zachráněna.[[/b]] Co znamenala ta poslední věta, měli pochopit až později.\n\nJedné noci o týden později ale Wetzigova kolona vystoupala do lesa a lidé u cesty byli jiní:\n\n[[quote:1]]\n\nVe Valči došli tři nacističtí funkcionáři pochodovým krokem až k domu desetiletého Josefa. Poručili rodině vyvěsit prapory a do okna dát Hitlerův portrét. Josefova maminka byla Němka a poslechla. Večer před příchodem armády přišli ti tři znovu. Prapory prý smějí vyvěsit jen „čistě německé rodiny“, ať je okamžitě sundá. Josefův tatínek byl Čech.\n\n[[b]]Maminka šla na dvůr, vzala hrábě a všechno strhala.[[/b]] To je provokace, řekl jeden z funkcionářů, a musí to udělat znovu a důstojně. Druhý zabručel místním nářečím: „Už dost, nech ji být.“\n\nV Odrách sušila patnáctiletá Herta s rodinou na stráni nad městem seno pro králíky a dívala se, jak dole lidé jásají. Byli to také Němci. Stáli tam a plakali.\n\nHertin tatínek se předtím vypravil do Prahy zjistit, jestli by se tam dalo utéct. V noci před příchodem armády se vrátil a řekl: „Vybalte kufry, zůstáváme.“ [[b]]Co v Praze viděl?[[/b]]\n\nViděl město, které praskalo ve švech. Do konce roku opustilo pohraničí hodně přes sto tisíc lidí, většinou Čechů, ale také přes deset tisíc Němců, kteří byli proti nacistům, a několik tisíc Židů. Spalo se ve školách a tisíce lidí se tísnily v táborech. Začátkem listopadu bydleli uprchlíci v šesti tisících železničních vagonů.\n\nA právě tehdy jezdily některé vlaky opačným směrem.\n\nPodle [[link:peace-for-our-time-1938]]mnichovské dohody[[/link]] měli lidé v některých okresech hlasovat, ke kterému státu budou patřit. Prvního října vydala vláda nařízení: všichni uprchlíci bez ohledu na národnost se musí vrátit, aby mohli hlasovat. Ministr vnitra ještě ten večer oznámil německým sociálním demokratům, že zůstat smí jen malá část, ti nejohroženější.\n\nVlaky odjížděly z více než deseti nádraží v Praze a okolí. Poslanci německé sociální demokracie běhali ve dne v noci od jednoho k druhému a prosili úředníky, aby lidi pustili. [[b]]Sotva na hlavním nádraží několik lidí zachránili, vyjel z malého nádraží na předměstí mnohem delší vlak.[[/b]] Jejich noviny napsaly na první straně: „Žádáme svá práva!“\n\nZa dva dny vláda trochu ustoupila. Kdo měl potvrzení od strany, směl zůstat, a tenhle papír uchránil před cestou zpátky asi deset tisíc lidí. O dalších deset dní později oznámila mezinárodní komise v Berlíně, [[b]]že se hlasovat nebude.[[/b]]\n\nGeorg Rubner, sociální demokrat z Chebu, zůstat nemohl. V září Henleinovi lidé vytloukli všechna okna domu, kde bydlel, a stříleli dovnitř, a on s ženou a dětmi utekl. Teď už neměl kam jít, a tak nastoupil do vlaku zpátky do Chebu.\n\nKdyž přijel Hitler, vítalo ho město květinami. [[b]]Rubnera zatkli hned na nádraží, sotva vystoupil z vlaku.[[/b]] Dva roky strávil v koncentračních táborech.",
+      "zh": "1938年10月1日，德国军队开过了边界。十天里，他们一块一块地接收了捷克斯洛伐克的边境。\n\n士兵韦齐希在日记里写，路边的人朝队伍里扔花、香烟、饼干和夹好的面包。10月3日，希特勒来到[[link:my-word-of-honour-1938]]海布[[/link]]，德语里这座城叫埃格，这一带叫埃格兰。广场上挤满了人，齐声喊着“我们感谢我们的元首！”他对他们说：\n\n[[quote:0]]\n\n[[b]]苏台德的德意志人，大多真心觉得自己得救了。[[/b]]最后那句话，要到后来才听得懂。\n\n可是一周后的一个夜里，韦齐希的队伍走进山间的树林，路边的人变了：\n\n[[quote:1]]\n\n在瓦莱奇村，三个纳粹干部踏着正步，走到十岁的约瑟夫家门口。他们命令这家人挂旗，还要在窗口摆上希特勒的像。约瑟夫的妈妈是德意志人，照办了。德军进村的前一晚，三个人又来了，说只有“纯德意志家庭”才配挂旗，马上摘掉。约瑟夫的爸爸是捷克人。\n\n[[b]]妈妈走进院子，拿起一把耙子，把旗子全扯了下来。[[/b]]一个干部说，这是挑衅，要她恭恭敬敬地重新摘一遍。另一个用本地话嘟囔了一句：“算了，别管她了。”\n\n在奥德里，十五岁的赫塔和家人在山坡上割草喂兔子，看着山下的人欢呼。他们也是德意志人，站在那里哭了。\n\n赫塔的爸爸去过布拉格，想看看能不能逃过去。德军进城的前一晚，他赶了回来，说：“把箱子打开，我们不走了。”[[b]]他在布拉格看到了什么？[[/b]]\n\n他看到的是一座挤满了人的城市。到年底，十几万人离开了边境，大多是捷克人，也有上万名反对纳粹的德意志人，还有几千名犹太人。学校里睡着人，收容营里挤着几千人。11月初，光是停在铁轨上的火车车厢，就有六千节住着难民。\n\n就在这时候，有些火车却在往回开。\n\n按照[[link:peace-for-our-time-1938]]慕尼黑的协定[[/link]]，有些地方要由居民投票，决定归哪个国家。10月1日，政府下令：逃出来的人，不分民族，一律回去，好参加投票。内政部长当晚告诉德意志社会民主党人，只有处境最危险的少数人可以留下。\n\n布拉格城里城外，十几个车站都在发车。社民党的议员们不分昼夜，从一个车站跑到另一个车站，求官员放人。[[b]]他们在主火车站刚拦下几个，郊外的小站又开走了更长的一列。[[/b]]他们的报纸在头版写道：“我们要求我们的权利！”\n\n两天以后，政府松了口，有党部开的证明就可以留下，一万来人靠这张纸没有上车。又过了十天，柏林的国际委员会宣布，[[b]]投票不办了。[[/b]]\n\n海布的社民党人格奥尔格·鲁布纳，没能留下。9月里，亨莱因的人砸碎了他家楼里所有的窗户，还朝里面开枪，他带着妻儿逃了出来。现在他没有别的地方可去，只好坐上回海布的火车。\n\n希特勒来的时候，这座城市用鲜花迎接他。[[b]]鲁布纳刚下火车，就在车站被抓走了。[[/b]]他在集中营里关了两年。",
+      "de": "Am 1. Oktober 1938 überschritt die deutsche Armee die Grenze. In zehn Tagen übernahm sie die Randgebiete der Tschechoslowakei, Stück für Stück.\n\nDer Soldat Wetzig schrieb in sein Tagebuch, die Leute hätten Blumen, Zigaretten, Kekse und belegte Brote in die Reihen geworfen. Am 3. Oktober kam Hitler nach [[link:my-word-of-honour-1938]]Eger[[/link]], in die Hauptstadt des Egerlands. Der Marktplatz war voll, und die Menge rief im Chor: „Wir danken unserm Führer!“ Er sagte zu ihnen:\n\n[[quote:0]]\n\n[[b]]Die meisten Sudetendeutschen glaubten wirklich, sie seien gerettet.[[/b]] Was der letzte Satz bedeutete, sollten sie erst später verstehen.\n\nDoch eines Nachts, eine Woche später, marschierte Wetzigs Kolonne hinauf in den Wald, und die Menschen am Weg waren andere:\n\n[[quote:1]]\n\nIm Dorf Waltsch marschierten drei NS-Funktionäre im Gleichschritt vor das Haus des zehnjährigen Josef. Sie befahlen der Familie, Fahnen herauszuhängen und ein Bild Hitlers ins Fenster zu stellen. Josefs Mutter war Deutsche und gehorchte. Am Abend vor dem Einmarsch kamen die drei wieder. Nur „rein deutsche Familien“ dürften flaggen, sagten sie, die Fahnen müssten sofort herunter. Josefs Vater war Tscheche.\n\n[[b]]Die Mutter ging in den Hof, nahm einen Rechen und riss alles herunter.[[/b]] Das sei eine Provokation, sagte einer der Funktionäre, sie müsse es noch einmal und in Würde tun. Ein anderer brummte im Dialekt der Gegend: „Es reicht, lass sie in Ruhe.“\n\nIn Odrau machte die fünfzehnjährige Herta mit ihrer Familie am Hang über der Stadt Heu für die Kaninchen und sah, wie die Leute unten jubelten. Auch sie waren Deutsche. Sie standen da und weinten.\n\nHertas Vater war nach Prag gefahren, um zu sehen, ob man dorthin fliehen konnte. In der Nacht vor dem Einmarsch kam er zurück und sagte: „Koffer auspacken, wir bleiben!“ [[b]]Was hatte er in Prag gesehen?[[/b]]\n\nEr hatte eine Stadt gesehen, die aus allen Nähten platzte. Bis zum Jahresende verließen weit über hunderttausend Menschen das Grenzland, die meisten waren Tschechen, dazu mehr als zehntausend deutsche Gegner der Nationalsozialisten und einige tausend Juden. Man schlief in Schulen, und Tausende drängten sich in Sammellagern. Anfang November wohnten Flüchtlinge in sechstausend Eisenbahnwagen.\n\nUnd gerade in diesen Tagen fuhren manche Züge in die andere Richtung.\n\nNach dem [[link:peace-for-our-time-1938]]Münchner Abkommen[[/link]] sollten die Bewohner mancher Bezirke abstimmen, zu welchem Staat sie gehören wollten. Am 1. Oktober ordnete die Regierung an: Alle Geflohenen, gleich welcher Nationalität, müssten zurück, damit sie abstimmen könnten. Noch am selben Abend teilte der Innenminister den deutschen Sozialdemokraten mit, nur ein kleiner Teil, die am stärksten Bedrohten, dürfe bleiben.\n\nDie Züge fuhren von mehr als zehn Bahnhöfen in und um Prag ab. Tag und Nacht eilten die Abgeordneten der Partei von einem zum anderen und baten die Beamten, die Menschen gehen zu lassen. [[b]]Kaum hatten sie am Hauptbahnhof einige gerettet, da rollte aus einem kleinen Vorstadtbahnhof ein viel längerer Zug.[[/b]] Ihre Zeitung schrieb auf der ersten Seite: „Wir fordern unser Recht!“\n\nZwei Tage später gab die Regierung ein wenig nach. Wer eine Bescheinigung der Partei besaß, durfte bleiben, und dieses Stück Papier bewahrte rund zehntausend Menschen vor der Rückfahrt. Weitere zehn Tage später gab die internationale Kommission in Berlin bekannt: [[b]]Abgestimmt wird nicht.[[/b]]\n\nGeorg Rubner, ein Sozialdemokrat aus Eger, konnte nicht bleiben. Im September hatten Henleins Leute alle Fenster des Hauses eingeschlagen, in dem er wohnte, und hineingeschossen, und er war mit Frau und Kindern geflohen. Jetzt wusste er nicht mehr, wohin, und stieg in den Zug zurück nach Eger.\n\nAls Hitler kam, empfing ihn die Stadt mit Blumen. [[b]]Rubner war kaum ausgestiegen, da wurde er am Bahnhof verhaftet.[[/b]] Zwei Jahre verbrachte er in Konzentrationslagern."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Today, for the first time, I may greet you as my Egerlanders! … For you the nation was ready to draw the sword! You will be just as ready to do so, if ever, anywhere, German land and German people are threatened.",
+          "cz": "Dnes vás smím poprvé pozdravit jako své Egerlanďany! … Kvůli vám byl národ připraven tasit meč! Vy k tomu budete připraveni právě tak, kdykoli a kdekoli bude ohrožena německá země a německý lid.",
+          "zh": "今天，我第一次可以把你们称作我的埃格兰人！……为了你们，这个民族准备好了拔剑！将来无论什么地方，只要德意志的土地和人民受到威胁，你们也要同样准备好。",
+          "de": "Ich darf euch heute zum ersten Male als meine Egerländer begrüßen! … Für euch war die Nation bereit, das Schwert zu ziehen! Ihr werdet genau so dazu bereit sein, wenn jemals irgendwo deutsches Land und deutsches Volk bedroht ist."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, on the market square in Cheb (Eger), 3 October 1938",
+          "cz": "Adolf Hitler, na náměstí v Chebu, 3. října 1938",
+          "zh": "阿道夫·希特勒，海布广场，1938年10月3日",
+          "de": "Adolf Hitler, auf dem Marktplatz in Eger, 3. Oktober 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "Off the road stand single groups, pressed close together in the shadow of the trees. They do not call out to us, and they do not wave. … They are Czechs.",
+          "cz": "Stranou cesty stojí jednotlivé hloučky, těsně namačkané ve stínu stromů. Nic na nás nevolají a ani nemávají. … Jsou to Češi.",
+          "zh": "离路远一点的地方，站着一小群一小群的人，在树影里紧紧挤在一起。他们不向我们喊什么，也不招手……他们是捷克人。",
+          "de": "Abseits des Weges stehen einzelne Gruppen, dicht zusammengedrängt im Schatten der Bäume. Sie rufen uns nichts zu und sie winken auch nicht. … Es sind Tschechen."
+        },
+        "attribution": {
+          "en": "Herbert Wetzig, German soldier, diary, 10 October 1938",
+          "cz": "Herbert Wetzig, německý voják, deník, 10. října 1938",
+          "zh": "德国士兵赫伯特·韦齐希的日记，1938年10月10日",
+          "de": "Herbert Wetzig, deutscher Soldat, Tagebuch, 10. Oktober 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "cheb",
+        "relation": {
+          "en": "Hitler was cheered on the square here, and Georg Rubner was arrested at the station.",
+          "cz": "Na zdejším náměstí jásali Hitlerovi, na nádraží zatkli Georga Rubnera.",
+          "zh": "希特勒在这里的广场上受到欢呼，鲁布纳在这里的车站被捕。",
+          "de": "Auf dem Marktplatz jubelte man Hitler zu, am Bahnhof wurde Georg Rubner verhaftet."
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Refugees arrived here from the border, and from here they were also sent back.",
+          "cz": "Sem přijížděli uprchlíci z pohraničí a odtud je také posílali zpátky.",
+          "zh": "难民从边境逃到这里，也从这里被送回去。",
+          "de": "Hier kamen die Flüchtlinge aus dem Grenzland an, und von hier schickte man sie auch zurück."
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "A plaque in the hall remembers the Czechs, Jews and anti-Nazi Germans driven from the border lands in 1938.",
+          "cz": "Pamětní deska v hale připomíná Čechy, Židy a protinacisticky smýšlející Němce vyhnané z pohraničí v roce 1938.",
+          "zh": "大厅里有一块牌子，纪念1938年被赶出边境的捷克人、犹太人和反对纳粹的德意志人。",
+          "de": "Eine Tafel in der Halle erinnert an die Tschechen, Juden und NS-Gegner unter den Deutschen, die 1938 aus dem Grenzland vertrieben wurden."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/German_occupation_of_Czechoslovakia",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Czechoslovakian Refugees (British Movietone)",
+          "description": {
+            "en": "Newsreel of October 1938: refugees on the roads outside Prague (YouTube)",
+            "cz": "Filmový týdeník z října 1938: uprchlíci na silnicích u Prahy (YouTube, anglicky)",
+            "zh": "1938年10月的新闻片：布拉格城外公路上的难民（YouTube，英语）",
+            "de": "Wochenschau vom Oktober 1938: Flüchtlinge auf den Straßen vor Prag (YouTube, englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=UnXQ5sNj3tE"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/the-train-back-to-eger-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Autumn 1938, a train pulls into Eger, as the Germans called Cheb. On the platform hang the garlands and flags put up to welcome Hitler. Georg Rubner has nowhere else to go; two men in dark overcoats are already waiting for him.",
+        "cz": "Podzim 1938, vlak vjíždí do Chebu. Na nástupišti ještě visí girlandy a prapory, kterými město vítalo Hitlera. Georg Rubner už nemá kam jinam jít; dva muži v tmavých kabátech na něj čekají.",
+        "zh": "1938年秋天，火车开进海布。月台上还挂着迎接希特勒的花环和旗子。格奥尔格·鲁布纳已经没有别的地方可去，两个穿深色大衣的人，正在等他。",
+        "de": "Herbst 1938, ein Zug fährt in Eger ein. Auf dem Bahnsteig hängen noch die Girlanden und Fahnen, mit denen die Stadt Hitler empfing. Georg Rubner weiß nicht mehr, wohin; zwei Männer in dunklen Mänteln warten schon auf ihn."
+      }
+    ]
+  },
+  {
+    "slug": "sorry-about-your-christmas-1938",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.77,
+    "year": {
+      "en": "October–December 1938",
+      "cz": "Říjen–prosinec 1938",
+      "zh": "1938年10月－12月",
+      "de": "Oktober–Dezember 1938"
+    },
+    "title": {
+      "en": "“Sorry to Have Spoiled Your Christmas”",
+      "cz": "„Nerad jsem vám zkazil Vánoce“",
+      "zh": "“很抱歉，搅了你们的圣诞节”",
+      "de": "„Es tut mir leid, dass ich Ihnen Weihnachten verdorben habe“"
+    },
+    "hookLine": {
+      "en": "Masaryk is dead, Beneš has flown away. Prague needs someone to hate, and remembers the address of the kindest writer in the city.",
+      "cz": "Masaryk je mrtvý, Beneš odletěl. Praha potřebuje někoho nenávidět a vzpomene si na adresu svého nejlaskavějšího spisovatele.",
+      "zh": "马萨里克死了，贝奈斯飞走了。布拉格需要一个人来恨，于是想起了城里最和气的那位作家住在哪里。",
+      "de": "Masaryk ist tot, Beneš ist fortgeflogen. Prag braucht jemanden zum Hassen und erinnert sich an die Adresse seines freundlichsten Schriftstellers."
+    },
+    "summary": {
+      "en": "On 5 October 1938 Beneš resigned in a speech on the radio. The crown of our country's tree has been cut away, he said, but the roots of the nation hold firm in the earth. A little over two weeks later he boarded an aeroplane and left for London.\n\nBefore Munich he had said: “I have a plan for every case.” Now the people of Prague jeered: [[b]]so that was his plan, an aeroplane.[[/b]] In Czech the two words even rhyme: plán, aeroplán. Not many knew that Germany had forced him to resign.\n\nThe country had lost nearly a third of its land without a battle, and somebody had to be to blame. But [[link:fifty-years-would-be-enough-1937]]Masaryk was dead[[/link]] and Beneš was gone. Of those who remained, the one whom everybody knew was [[link:then-call-them-robots-1921]]Karel Čapek, who gave the world the robot[[/link]]. He had been Masaryk's friend, and for twenty years he had spoken up for this republic.\n\nSome newspapers called him an enemy of the nation. He was afraid of bombs, they said, and had run away to the country. In fact, during the mobilisation he had given his own car to the army. Then came the anonymous letters and the threatening telephone calls. [[b]]Somebody smashed the windows of his house.[[/b]] What hurt him most was that Munich seemed to have come at just the right time for some Czechs: now at last they were free to hate.\n\nThe daughter of the German writer Thomas Mann urged him to go to America. He said no. To his wife Olga he said:\n\n[[quote:0]]\n\nAll the same, he went on writing, and begged people to stop hunting for the guilty. At the beginning of December he wrote in the newspaper Lidové noviny:\n\n[[quote:1]]\n\nThat winter he was clearing up his garden in the country, which a flood had ruined, and caught a chill. It turned into pneumonia, and there were no antibiotics yet. On Christmas Eve the professors came to see him at his home in Vinohrady.\n\nThe next day was Christmas Day. He sat up in bed, his mind quite clear. In the afternoon he was still apologising for dying. He said to Olga: “Tell the professors I am sorry to have spoiled their Christmas.”\n\n[[b]]That evening Čapek died. He was only forty-eight.[[/b]]\n\nThe National Theatre had staged several of his plays, and by custom the National Museum should have given him a funeral. But the newspapers had been attacking him all autumn, and whoever buried him now would be taking his side. Both were afraid of trouble, and both found some petty excuse. [[b]]Čapek was dead, and people still kept clear of his name.[[/b]]\n\nIn the end it was an abbot who stepped in, a friend of his. Among those who had shouted loudest against Čapek that autumn were Catholic writers; now it was a Catholic priest who opened the church to him and saw him to his grave.\n\nOn 29 December it rained at Vyšehrad. It did not stop, and hundreds of people stood in it all the same. Beside the grave Eduard Bass, the editor of Lidové noviny, spoke to him: even if all your books were swept away by barbarians, one sentence of yours would stay in our hearts:\n\n[[quote:2]]",
+      "cz": "Pátého října 1938 Beneš v rozhlase oznámil, že odstupuje. Koruna stromu naší vlasti je osekána, řekl, ale kořeny národa tkví pevně v zemi. O něco víc než dva týdny později nastoupil do letadla a odletěl do Londýna.\n\nPřed Mnichovem říkal: „Mám plán pro všechny případy.“ Teď se mu Pražané posmívali: [[b]]tak to byl ten jeho plán, letadlo.[[/b]] A ještě se jim to rýmovalo: plán, aeroplán. Málokdo věděl, že ho k odstoupení přinutilo Německo.\n\nZemě přišla skoro o třetinu území a nesvedla jedinou bitvu. Někdo za to přece musel moct. Jenže [[link:fifty-years-would-be-enough-1937]]Masaryk byl mrtvý[[/link]] a Beneš pryč. Z těch, kdo zůstali, znal každý [[link:then-call-them-robots-1921]]Karla Čapka, který dal světu robota[[/link]]. Byl to Masarykův přítel a dvacet let se té republiky zastával.\n\nNěkteré noviny mu nadávaly do nepřátel národa. Prý se bál bombardování a utekl na venkov. Ve skutečnosti dal při mobilizaci armádě vlastní auto. Pak přišly anonymní dopisy a výhružné telefonáty. [[b]]Někdo mu vytloukl okna.[[/b]] Nejvíc ho bolelo, že některým Čechům jako by Mnichov přišel vhod: konečně mohli nenávidět naplno.\n\nDcera německého spisovatele Thomase Manna ho přemlouvala, aby odjel do Ameriky. Odmítl. Své ženě Olze řekl:\n\n[[quote:0]]\n\nA přece psal dál a prosil lidi, aby přestali hledat viníky. Začátkem prosince napsal do Lidových novin:\n\n[[quote:1]]\n\nTu zimu uklízel na venkově zahradu zničenou povodní a nachladil se. Z nachlazení byl zápal plic a antibiotika ještě nebyla. Na Štědrý den za ním přišli páni profesoři domů na Vinohrady.\n\nDruhý den byl Boží hod. Seděl na posteli a byl při plném vědomí. Ještě odpoledne se omlouval za to, že umírá. Řekl Olze: „Řekni pánům profesorům, že jsem jim nerad zkazil Vánoce.“\n\n[[b]]Večer Čapek zemřel. Bylo mu teprve čtyřicet osm let.[[/b]]\n\nNárodní divadlo hrálo několik jeho her a Národní muzeum mu mělo podle zvyku vypravit pohřeb. Jenže noviny do něj celý podzim bušily, a kdo by mu teď vystrojil pohřeb, ten by se postavil na jeho stranu. Divadlo i muzeum se bály nepříjemností a vymluvily se na nějakou malichernost. [[b]]Čapek byl mrtvý, a jeho jménu se lidé pořád vyhýbali.[[/b]]\n\nNakonec se toho ujal opat, jeho přítel. Mezi těmi, kdo na Čapka toho podzimu křičeli nejhlasitěji, byli katoličtí spisovatelé; a byl to katolický kněz, kdo mu teď otevřel kostel a doprovodil ho k hrobu.\n\nDne 29. prosince na Vyšehradě pršelo. Nepřestávalo to a stovky lidí v tom dešti stály. Šéfredaktor Lidových novin Eduard Bass mu nad hrobem řekl, že i kdyby barbaři smetli celé jeho dílo, jedna jeho věta v nás zůstane:\n\n[[quote:2]]",
+      "zh": "1938年10月5日，贝奈斯在电台里向全国辞职。他说，祖国这棵树，树冠被砍掉了，民族的根还牢牢扎在土里。两个多星期以后，他登上飞机，去了伦敦。\n\n慕尼黑以前，他说过：“我什么情况都有计划。”现在布拉格人挖苦他：[[b]]原来他的计划，就是一架飞机。[[/b]]在捷克语里，这两个词还押韵：plán，aeroplán。没有多少人知道，他是被德国逼着辞职的。\n\n国家丢了三成的土地，没有打一仗，总得有个人来负责。可是[[link:fifty-years-would-be-enough-1937]]马萨里克死了[[/link]]，贝奈斯走了。留下来的人里，谁都认得的，是[[link:then-call-them-robots-1921]]写出“机器人”的卡雷尔·恰佩克[[/link]]。他是马萨里克的朋友，替这个共和国说了二十年的话。\n\n有的报纸骂他是民族的敌人，说他怕轰炸，早就躲到乡下去了。其实动员的时候，他把自己的汽车交给了军队。匿名信来了，恐吓电话也来了。[[b]]有人砸碎了他家的窗户。[[/b]]最让他难受的是，有些捷克人好像就盼着慕尼黑，这下终于可以放开手去恨了。\n\n德国作家托马斯·曼的女儿劝他去美国，他没有答应。他对妻子奥尔加说：\n\n[[quote:0]]\n\n话是这么说，他还是接着写，劝大家别再忙着找罪人。12月初，他在《人民报》上写道：\n\n[[quote:1]]\n\n那年冬天，他在乡下收拾被洪水冲坏的花园，着了凉，后来变成肺炎。当时还没有抗生素。平安夜，教授们到维诺赫拉迪的家里来看他。\n\n第二天是圣诞节。他坐在床上，头脑很清醒。下午，他还在为自己快要死了道歉。他对奥尔加说：“告诉教授先生们，很抱歉，我搅了他们的圣诞节。”\n\n[[b]]那天晚上，恰佩克去世了，只有四十八岁。[[/b]]\n\n国家剧院演过他好几出戏，国家博物馆按规矩也该为他送葬。可是报纸围攻了他一个秋天，这时候谁出面办葬礼，就等于站到他那一边。两家都怕惹麻烦，找了些小借口，推掉了。[[b]]恰佩克人已经死了，他的名字还是让人躲着走。[[/b]]\n\n最后出面的，是一位修道院院长，他的朋友。那年秋天骂恰佩克骂得最响的人里，就有天主教的作家；如今打开教堂的门，送他最后一程的，也是天主教的神父。\n\n12月29日，维谢赫拉德下着雨，几百个人一直站在雨里。《人民报》的主编爱德华·巴斯在墓前对他说，就算你所有的书都被野蛮人毁掉，你也有一句话会留在我们心里：\n\n[[quote:2]]",
+      "de": "Am 5. Oktober 1938 trat Beneš in einer Rundfunkrede zurück. Die Krone am Baum unserer Heimat sei abgehauen, sagte er, doch die Wurzeln der Nation säßen fest in der Erde. Gut zwei Wochen später stieg er in ein Flugzeug und flog nach London.\n\nVor München hatte er gesagt: „Ich habe einen Plan für alle Fälle.“ Nun spotteten die Prager: [[b]]Das also war sein Plan, ein Flugzeug.[[/b]] Auf Tschechisch reimen sich die beiden Wörter sogar: plán, aeroplán. Nur wenige wussten, dass Deutschland ihn zum Rücktritt gezwungen hatte.\n\nDas Land hatte fast ein Drittel seines Gebiets verloren, ohne eine einzige Schlacht, und irgendjemand musste schuld sein. Aber [[link:fifty-years-would-be-enough-1937]]Masaryk war tot[[/link]] und Beneš fort. Unter denen, die blieben, kannte jeder [[link:then-call-them-robots-1921]]Karel Čapek, der der Welt den Roboter gegeben hatte[[/link]]. Er war Masaryks Freund gewesen und hatte zwanzig Jahre lang für diese Republik gesprochen.\n\nManche Zeitungen nannten ihn einen Feind der Nation. Er habe Angst vor Bomben gehabt, hieß es, und sei aufs Land geflohen. In Wahrheit hatte er bei der Mobilmachung sein eigenes Auto der Armee überlassen. Dann kamen die anonymen Briefe und die Drohanrufe. [[b]]Jemand schlug ihm die Fenster ein.[[/b]] Am meisten schmerzte ihn, dass München manchen Tschechen gerade recht zu kommen schien: Endlich durften sie nach Herzenslust hassen.\n\nDie Tochter des deutschen Schriftstellers Thomas Mann drängte ihn, nach Amerika zu gehen. Er lehnte ab. Zu seiner Frau Olga sagte er:\n\n[[quote:0]]\n\nTrotzdem schrieb er weiter und bat die Leute, nicht länger nach Schuldigen zu suchen. Anfang Dezember schrieb er in der Zeitung Lidové noviny:\n\n[[quote:1]]\n\nIn jenem Winter räumte er auf dem Land seinen Garten auf, den ein Hochwasser verwüstet hatte, und erkältete sich. Daraus wurde eine Lungenentzündung, und Antibiotika gab es noch nicht. Am Heiligen Abend kamen die Professoren zu ihm nach Hause in die Weinberge.\n\nAm nächsten Tag war Weihnachten. Er saß im Bett und war bei vollem Bewusstsein. Noch am Nachmittag entschuldigte er sich dafür, dass er starb. Er sagte zu Olga: „Sag den Herren Professoren, es tut mir leid, dass ich ihnen Weihnachten verdorben habe.“\n\n[[b]]Am Abend starb Čapek. Er war erst achtundvierzig.[[/b]]\n\nDas Nationaltheater hatte mehrere seiner Stücke gespielt, und das Nationalmuseum hätte ihm nach altem Brauch das Begräbnis ausrichten müssen. Doch die Zeitungen hatten ihn den ganzen Herbst über angegriffen, und wer ihn jetzt begrub, stellte sich auf seine Seite. Beide fürchteten Ärger und fanden eine kleinliche Ausrede. [[b]]Čapek war tot, und noch immer machte man um seinen Namen einen Bogen.[[/b]]\n\nSchließlich nahm sich ein Abt der Sache an, ein Freund. Unter denen, die in jenem Herbst am lautesten gegen Čapek geschrien hatten, waren katholische Schriftsteller; nun war es ein katholischer Priester, der ihm die Kirche öffnete und ihn zum Grab geleitete.\n\nAm 29. Dezember regnete es auf dem Vyšehrad. Es hörte nicht auf, und Hunderte standen trotzdem im Regen. Am Grab sagte Eduard Bass, der Chefredakteur der Lidové noviny, zu ihm: Selbst wenn Barbaren dein ganzes Werk hinwegfegten, ein Satz von dir bliebe in unseren Herzen:\n\n[[quote:2]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It seems to me there is nothing left for me to do here. I should be a ridiculous little figure; my world has died. You see, I believed in certain obligations, in so-called honour in a treaty and things like that.",
+          "cz": "Zdá se mi, že už tu nemám co dělat, byl bych tu směšnou figurkou, můj svět umřel, věřil jsem totiž v jakési závazky, v takzvanou čest ve smlouvě a podobné věci.",
+          "zh": "我觉得，我在这里已经没什么可做的了，留下来也只是个可笑的小人物。我的世界死了。你看，我居然相信过承诺，相信过条约里的所谓信誉，还有诸如此类的东西。",
+          "de": "Mir scheint, ich habe hier nichts mehr zu tun, ich wäre nur eine lächerliche kleine Figur; meine Welt ist gestorben. Ich habe nämlich an gewisse Verpflichtungen geglaubt, an die sogenannte Ehre in einem Vertrag und dergleichen."
+        },
+        "attribution": {
+          "en": "Karel Čapek, as his wife Olga Scheinpflugová remembered it",
+          "cz": "Karel Čapek, jak to zaznamenala jeho žena Olga Scheinpflugová",
+          "zh": "卡雷尔·恰佩克，妻子奥尔加·沙因普夫卢戈娃的回忆",
+          "de": "Karel Čapek, wie es seine Frau Olga Scheinpflugová festhielt"
+        }
+      },
+      {
+        "text": {
+          "en": "Yes, much has changed, but people have stayed the same; only now we know better who is who. Whoever was decent was always decent; whoever was faithful is faithful still. Whoever turns with the wind turned with the wind before.",
+          "cz": "Ano, mnoho se změnilo, ale lidé zůstali stejní; jenomže teď víme lépe, kdo je kdo. Kdo byl slušný, byl slušný vždycky; kdo byl věrný, je věrný i teď. Kdo se točí s větrem, točil se s větrem i dřív.",
+          "zh": "是的，很多事情变了，人却还是原来的人；只不过现在我们更清楚，谁是谁了。正派的人，从来都正派；忠诚的人，现在也忠诚。随风转的人，以前就随风转。",
+          "de": "Ja, vieles hat sich geändert, aber die Menschen sind dieselben geblieben; nur wissen wir jetzt besser, wer wer ist. Wer anständig war, war es immer; wer treu war, ist es auch jetzt. Wer sich nach dem Wind dreht, hat sich schon früher nach dem Wind gedreht."
+        },
+        "attribution": {
+          "en": "Karel Čapek, “Who Is Who”, Lidové noviny, December 1938",
+          "cz": "Karel Čapek, Kdo je kdo, Lidové noviny, prosinec 1938",
+          "zh": "卡雷尔·恰佩克《谁是谁》，《人民报》，1938年12月",
+          "de": "Karel Čapek, „Wer ist wer“, Lidové noviny, Dezember 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "Not everything is lost yet; there is still hope.",
+          "cz": "Ještě není vše ztraceno, doposud zbývá naděje.",
+          "zh": "还没有全完，还有希望。",
+          "de": "Noch ist nicht alles verloren, noch bleibt Hoffnung."
+        },
+        "attribution": {
+          "en": "Karel Čapek, quoted by Eduard Bass at his grave, 29 December 1938",
+          "cz": "Karel Čapek, jak ho nad hrobem citoval Eduard Bass, 29. prosince 1938",
+          "zh": "卡雷尔·恰佩克的话，爱德华·巴斯在他墓前引述，1938年12月29日",
+          "de": "Karel Čapek, von Eduard Bass an seinem Grab zitiert, 29. Dezember 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "vila-bratri-capku",
+        "relation": {
+          "en": "The house whose windows were smashed, and where Karel Čapek died on Christmas Day.",
+          "cz": "Dům, kterému vytloukli okna a kde Karel Čapek na Boží hod zemřel.",
+          "zh": "被人砸了窗户的就是这座房子，恰佩克也是在这里，在圣诞节那天去世的。",
+          "de": "Das Haus, dem man die Fenster einschlug und in dem Karel Čapek am Weihnachtstag starb."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "It had staged his plays, but found an excuse when it came to his funeral.",
+          "cz": "Hrálo jeho hry, ale když šlo o pohřeb, našlo si výmluvu.",
+          "zh": "这里演过他的戏，到了他的葬礼，却找借口推掉了。",
+          "de": "Es spielte seine Stücke, doch als es um sein Begräbnis ging, fand es eine Ausrede."
+        }
+      },
+      {
+        "slug": "national-museum",
+        "relation": {
+          "en": "His coffin should have left from the Pantheon here. It did not.",
+          "cz": "Rakev měla vyjít z jeho Pantheonu. Nevyšla.",
+          "zh": "他的灵柩本该从这里的先贤厅出发，结果没有。",
+          "de": "Aus dem Pantheon hier hätte sein Sarg getragen werden sollen. Es kam nicht dazu."
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "Hundreds stood in the rain here on 29 December 1938. His grave is still here.",
+          "cz": "Dne 29. prosince 1938 tu v dešti stály stovky lidí. Jeho hrob je tu dodnes.",
+          "zh": "1938年12月29日，几百个人站在这里的雨中。恰佩克的墓现在还在。",
+          "de": "Am 29. Dezember 1938 standen hier Hunderte im Regen. Sein Grab ist noch heute hier."
+        }
+      },
+      {
+        "slug": "pomnik-bratri-capku",
+        "relation": {
+          "en": "His name, once avoided, is now cut right through the stone, beside his brother Josef's.",
+          "cz": "Jeho jméno, kterému se kdysi lidé vyhýbali, je dnes provrtané skrz kámen, spolu se jménem bratra Josefa.",
+          "zh": "那个曾经让人躲着走的名字，如今和哥哥约瑟夫的名字一起，凿穿了整块石头。",
+          "de": "Sein Name, um den man einst einen Bogen machte, ist heute durch den ganzen Stein gebohrt, zusammen mit dem seines Bruders Josef."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Karel_%C4%8Capek",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Pohřeb Karla Čapka, 29. prosince 1938",
+          "description": {
+            "en": "Film of the funeral at Vyšehrad (YouTube, in Czech)",
+            "cz": "Záběry z pohřbu na Vyšehradě (YouTube)",
+            "zh": "维谢赫拉德葬礼的影像（YouTube，捷克语）",
+            "de": "Aufnahmen vom Begräbnis auf dem Vyšehrad (YouTube, tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=KJvFXrp1TOg"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/sorry-about-your-christmas-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Christmas Day 1938. Karel Čapek apologises to his wife Olga for dying. One window pane is patched with cardboard, and the chairs where the professors sat the day before are empty.",
+        "cz": "Boží hod vánoční 1938. Karel Čapek se své ženě Olze omlouvá za to, že umírá. Jedna okenní tabulka je zalepená lepenkou a židle, na kterých den předtím seděli páni profesoři, jsou prázdné.",
+        "zh": "1938年圣诞节，卡雷尔·恰佩克为自己快要死了，向妻子奥尔加道歉。窗户有一格补着硬纸板，教授们前一天坐过的椅子空着。",
+        "de": "Weihnachten 1938. Karel Čapek entschuldigt sich bei seiner Frau Olga dafür, dass er stirbt. Eine Fensterscheibe ist mit Pappe geflickt, und die Stühle, auf denen am Tag zuvor die Professoren saßen, sind leer."
+      }
+    ]
+  },
+  {
+    "slug": "christmas-under-the-wings-1938",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.9,
+    "year": {
+      "en": "Christmas 1938",
+      "cz": "Vánoce 1938",
+      "zh": "1938年圣诞节",
+      "de": "Weihnachten 1938"
+    },
+    "title": {
+      "en": "The Christmas Tree under the Wings",
+      "cz": "Stromeček pod křídly",
+      "zh": "飞机翅膀下的圣诞树",
+      "de": "Der Weihnachtsbaum unter den Flügeln"
+    },
+    "hookLine": {
+      "en": "Refugees pour into Prague with what they could carry. It is fifteen below zero, and three thousand families open their doors.",
+      "cz": "Do Prahy proudí uprchlíci s tím, co unesli. Mrzne patnáct stupňů a tři tisíce rodin otevírají dveře.",
+      "zh": "难民涌进布拉格，只带着自己拿得动的东西。外面零下十五度，有三千户人家打开了门。",
+      "de": "Flüchtlinge strömen nach Prag, mit dem, was sie tragen konnten. Es sind fünfzehn Grad unter null, und dreitausend Familien öffnen ihre Tür."
+    },
+    "summary": {
+      "zh": "同一个圣诞节，有三千户人家打开了门。他们向慈善组织“捷克之心”报名，要接一个难民孩子回家过节。\n\n边境没了，那里的人涌进了内地。学校、仓库和体操馆里铺满了床，还有人住在停着不开的火车车厢里。有一处收容难民的学校，墙上写着：“让我们回去，我们要自己的家。”\n\n小玛丽从拉贝河畔乌斯季来，那年刚要上小学。一天夜里，有人来报信，说她家在“敌视德国”的名单上。妈妈把她叫醒，说得赶快逃。她肩上挎着一只干粮袋，里面装着她的防毒面具。出门的时候，妈妈哭了。玛丽对她说：\n\n[[quote:0]]\n\n到了布拉格，玛丽换了五所学校，才念完一年级。她记得，女老师们都很体谅她。维诺赫拉迪的一所小学收了十五个难民孩子，学期末打分的时候，也想着他们过的是什么日子。\n\n十六岁的伊日娜从卡丹附近来。家里的东西装进一节没有顶的货车，在挤满车的铁路上转来转去，等找回来，全都发了霉。爸爸是铁匠，他心爱的齐特琴也毁了。一家六口走了很长的路，才挤上火车，夜里到了马萨里克火车站。“捷克之心”的人接到他们，安排他们住进了一座体操馆。[[b]]她记得，那一路上，连男人都在哭。[[/b]]\n\n也不是每扇门都会打开。有的房东趁机把房租抬得老高，政府只好规定，最重可以判六个月监禁。还有骗子假装募捐，把钱装进了自己的口袋。十五岁的玛吉塔在装订作坊干活，妈妈给洋娃娃粘鞋子，两个人挣的钱，刚够付房租。\n\n圣诞节前的星期天，冷到零下十五度。童子军挨家挨户去募捐，心里还挺高兴：天这么冷，差不多家家都有人。人们早就把钱、衣服和玩具准备好了。\n\n广场上立起了“共和国圣诞树”。这个风俗，是从一个婴儿开始的。1919年圣诞节前，作家特斯诺赫利德克和朋友在布尔诺附近的雪林里，发现了一个快冻僵的小女孩，把她救了回来。后来，每到圣诞节，许多城市都在广场上立一棵树，树下募捐，帮助没人管的孩子。这一年，钱给了难民的孩子。\n\n《人民报》的主编爱德华·巴斯在圣诞节写道：\n\n[[quote:1]]\n\n在边境的那一边，十四岁的安娜也在过圣诞节。她爸爸是捷克人，被盖世太保抓走了。平安夜那天上午，他回来了，整个人都垮了。弟弟跑进树林，去弄一棵圣诞树。安娜后来写道，[[b]]那也许是他们过得最美的圣诞节。[[/b]]\n\n平安夜，布拉格机场的机库里摆开了晚饭。飞行员的头儿开着机场大巴，一整天都在接难民孩子。[[b]]圣诞树和礼物，就放在飞机的翅膀底下。[[/b]]",
+      "en": "That same Christmas, three thousand families opened their doors. They put their names down with the charity České srdce, the Czech Heart, to take a refugee child home for the holidays.\n\nThe borderlands were gone, and their people poured into the interior. Schools, warehouses and gymnasiums filled with beds, and some people lived in railway carriages that no longer went anywhere. In one school that took refugees in, a sign on the wall said: “Let us go back, we want our homes.”\n\nLittle Marie came from Ústí nad Labem and was just about to start school. One night somebody came to warn them that the family was on a list of people “hostile to Germany”. Her mother woke her and said they had to run. Over her shoulder Marie carried a bread bag with her gas mask in it. As they left, her mother was crying. Marie said to her:\n\n[[quote:0]]\n\nIn Prague Marie went through five schools before she had finished the first form. The teachers, she remembered, were understanding. One primary school in Vinohrady took in fifteen refugee children, and when the half-year marks were given, it too kept in mind what kind of life they had.\n\nJiřina, sixteen, came from near Kadaň. The family's things were loaded into an open goods wagon, which wandered about on the crowded lines; by the time they got them back, everything was mouldy. Her father was a blacksmith, and his beloved zither was ruined too. The six of them walked a long way before they could squeeze into a train, and reached Masaryk Station at night. People from the Czech Heart took care of them there and found them a place in a gymnasium. [[b]]All along the way, she remembered, even the men were crying.[[/b]]\n\nNot every door opened. Some landlords pushed their rents sky-high, until the government threatened them with up to six months in prison. Swindlers pretended to collect for the refugees and kept the money. Margita, fifteen, worked in a bookbinder's shop, and her mother glued shoes for dolls; what the two of them earned was just enough for the rent.\n\nOn the Sunday before Christmas it was fifteen degrees below zero. The scouts who went from door to door collecting were rather pleased: in such cold, almost everybody was at home. People had money, clothes and toys waiting for them.\n\nOn the squares stood the Christmas Trees of the Republic. The custom had begun with a baby. Just before Christmas 1919 the writer Rudolf Těsnohlídek and his friends found a little girl, almost frozen, in a snowy wood near Brno, and saved her. After that many towns put up a tree on the square every Christmas and collected money under it for children who had nobody. This year the money went to the children of the refugees.\n\nAt Christmas Eduard Bass, the editor of Lidové noviny, wrote:\n\n[[quote:1]]\n\nOn the other side of the new border Anna, fourteen, was having Christmas too. Her father was Czech, and the Gestapo had taken him away. On the morning of Christmas Eve he came back, a broken man. Her brother ran into the woods to get a tree. [[b]]Perhaps, Anna wrote later, it was the most beautiful Christmas they ever had.[[/b]]\n\nOn Christmas Eve dinner was laid in a hangar at Prague airport. The chief pilot spent the whole day at the wheel of the airport bus, fetching refugee children. [[b]]The tree and the presents stood right under the wings of the aeroplanes.[[/b]]",
+      "cz": "O týchž Vánocích otevřely dveře tři tisíce rodin. Přihlásily se spolku České srdce, že si na svátky vezmou domů jedno uprchlické dítě.\n\nPohraničí bylo pryč a lidé odtamtud zaplavili vnitrozemí. Školy, sklady a sokolovny se plnily postelemi a někdo bydlel ve vagonech, které už nikam nejely. V jedné škole, která uprchlíky přijala, stálo na zdi, ať je pustí zpátky, že chtějí své domovy.\n\nMalá Marie byla z Ústí nad Labem a měla jít teprve do první třídy. Jednou v noci je někdo přišel varovat, že jsou na seznamu lidí s „nepřátelským vztahem k Německu“. Maminka ji vzbudila a řekla, že musí utéct. Marie nesla přes rameno chlebník a v něm svou plynovou masku. Při odchodu maminka plakala. Marie jí řekla:\n\n[[quote:0]]\n\nV Praze vychodila Marie první třídu postupně v pěti školách. Učitelky pro ni prý měly pochopení. Jedna obecná škola na Vinohradech přijala patnáct uprchlických dětí a i tam se při pololetním známkování hledělo na to, v jakých poměrech žijí.\n\nŠestnáctiletá Jiřina byla z Dolan u Kadaně. Věci jim naložili do otevřeného vagonu, který pak bloudil po přeplněných tratích, a než se k nim vrátily, všechno zplesnivělo. Tatínek byl kovář a zničená byla i jeho oblíbená citera. Všech šest šlo velký kus cesty pěšky, než se dostali do vlaku, a v noci dojeli na Masarykovo nádraží. Tam se jich ujalo České srdce a ubytovalo je v sokolovně. [[b]]Vzpomínala, že cestou plakali i muži.[[/b]]\n\nNe všechny dveře se otevřely. Někteří domácí vyhnali nájmy do závratných výšek, až jim vláda pohrozila vězením až na šest měsíců. Podvodníci vybírali na uprchlíky a peníze si nechávali. Patnáctiletá Margita pracovala v knihařství, maminka lepila boty pro panenky a obě dohromady vydělaly tak akorát na nájem.\n\nPoslední neděli před svátky mrzlo patnáct stupňů. Skauti, kteří obcházeli domácnosti se sbírkou, si to ještě pochvalovali: v takovém mrazu zastihli skoro každého doma. Lidé už měli připravené peníze, šaty i hračky.\n\nNa náměstích stály vánoční stromy republiky. Ten zvyk začal jedním nemluvnětem. Těsně před Vánocemi 1919 našel spisovatel Rudolf Těsnohlídek s přáteli v zasněženém lese u Brna skoro zmrzlou holčičku a zachránili ji. Od té doby stavěla o Vánocích řada měst na náměstí strom a vybíralo se pod ním na opuštěné děti. Letos šly peníze dětem uprchlíků.\n\nO Vánocích napsal šéfredaktor Lidových novin Eduard Bass:\n\n[[quote:1]]\n\nNa druhé straně nové hranice měla Vánoce i čtrnáctiletá Anna. Tatínek byl Čech a odvedlo ho gestapo. Na Štědrý den dopoledne se vrátil, úplně zničený. Bratr utíkal do lesa pro stromek. [[b]]Snad to byly naše nejkrásnější Vánoce, napsala Anna později.[[/b]]\n\nNa Štědrý den se prostřelo v hangáru na pražském letišti. Šéf pilotů celý den svážel letištním autobusem uprchlické děti. [[b]]Stromeček a dárky stály přímo pod křídly letadel.[[/b]]",
+      "de": "An denselben Weihnachten öffneten dreitausend Familien ihre Tür. Sie meldeten sich bei der Wohltätigkeitsorganisation České srdce, dem Tschechischen Herzen, um über die Feiertage ein Flüchtlingskind zu sich zu nehmen.\n\nDas Grenzland war verloren, und seine Menschen strömten ins Landesinnere. Schulen, Lagerhäuser und Turnhallen füllten sich mit Betten, und manche wohnten in Eisenbahnwagen, die nirgendwohin mehr fuhren. In einer Schule, die Flüchtlinge aufnahm, stand an der Wand: „Lasst uns zurück, wir wollen unser Zuhause.“\n\nDie kleine Marie kam aus Aussig und sollte gerade erst eingeschult werden. Eines Nachts wurde die Familie gewarnt, sie stehe auf einer Liste von Leuten, die „Deutschland feindlich gesinnt“ seien. Die Mutter weckte Marie und sagte, sie müssten fliehen. Über der Schulter trug Marie einen Brotbeutel, darin ihre Gasmaske. Beim Weggehen weinte die Mutter. Marie sagte zu ihr:\n\n[[quote:0]]\n\nIn Prag besuchte Marie die erste Klasse nacheinander in fünf Schulen. Die Lehrerinnen, so erinnerte sie sich, hatten Verständnis für sie. Eine Volksschule in den Weinbergen nahm fünfzehn Flüchtlingskinder auf, und auch dort dachte man bei den Halbjahresnoten daran, wie diese Kinder lebten.\n\nDie sechzehnjährige Jiřina kam aus der Gegend von Kaaden. Die Sachen der Familie wurden auf einen offenen Güterwagen geladen, der dann auf den überfüllten Strecken umherirrte; als sie sie wiederbekamen, war alles verschimmelt. Der Vater war Schmied, und auch seine geliebte Zither war dahin. Die sechs gingen ein weites Stück zu Fuß, bis sie in einen Zug kamen, und erreichten nachts den Masaryk-Bahnhof. Dort nahm sich das Tschechische Herz ihrer an und brachte sie in einer Turnhalle unter. [[b]]Unterwegs, so erinnerte sie sich, weinten sogar die Männer.[[/b]]\n\nNicht jede Tür ging auf. Manche Hausbesitzer trieben die Mieten in schwindelnde Höhen, bis die Regierung ihnen mit bis zu sechs Monaten Gefängnis drohte. Betrüger sammelten angeblich für die Flüchtlinge und behielten das Geld. Die fünfzehnjährige Margita arbeitete in einer Buchbinderei, ihre Mutter klebte Schuhe für Puppen; was beide verdienten, reichte gerade für die Miete.\n\nAm Sonntag vor Weihnachten herrschten fünfzehn Grad Frost. Die Pfadfinder, die von Tür zu Tür sammelten, waren darüber ganz froh: Bei dieser Kälte war fast jeder zu Hause. Geld, Kleider und Spielzeug lagen schon bereit.\n\nAuf den Plätzen standen die Weihnachtsbäume der Republik. Der Brauch hatte mit einem Säugling begonnen. Kurz vor Weihnachten 1919 fand der Schriftsteller Rudolf Těsnohlídek mit Freunden in einem verschneiten Wald bei Brünn ein fast erfrorenes kleines Mädchen, und sie retteten es. Seitdem stellten viele Städte zu Weihnachten einen Baum auf den Platz und sammelten darunter für verlassene Kinder. In diesem Jahr ging das Geld an die Kinder der Flüchtlinge.\n\nZu Weihnachten schrieb Eduard Bass, der Chefredakteur der Lidové noviny:\n\n[[quote:1]]\n\nJenseits der neuen Grenze feierte auch die vierzehnjährige Anna Weihnachten. Ihr Vater war Tscheche, und die Gestapo hatte ihn abgeholt. Am Vormittag des Heiligen Abends kam er zurück, ein gebrochener Mann. Der Bruder lief in den Wald, um einen Baum zu holen. [[b]]Vielleicht war es unser schönstes Weihnachten, schrieb Anna später.[[/b]]\n\nAm Heiligen Abend wurde in einem Hangar des Prager Flughafens gedeckt. Der Chefpilot holte den ganzen Tag mit dem Flughafenbus Flüchtlingskinder ab. [[b]]Der Baum und die Geschenke standen direkt unter den Flügeln der Flugzeuge.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Mum, don't cry, we'll come back here one day.",
+          "cz": "Mami, nebreč, my se sem někdy vrátíme.",
+          "zh": "妈妈，别哭，我们以后会回来的。",
+          "de": "Mama, wein nicht, wir kommen irgendwann hierher zurück."
+        },
+        "attribution": {
+          "en": "Marie Krejčová, remembering autumn 1938",
+          "cz": "Marie Krejčová, vzpomínka na podzim 1938",
+          "zh": "玛丽·克雷伊乔娃，回忆1938年秋天",
+          "de": "Marie Krejčová, Erinnerung an den Herbst 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "Twenty years ago we told each other that this was our first Czech and Slovak Christmas. After twenty years we can only wish that it may remain true.",
+          "cz": "Před dvaceti lety jsme si říkali, že poprvé slavíme české a slovenské Vánoce. Po dvaceti letech si můžeme jen přáti, aby to zůstalo pravda.",
+          "zh": "二十年前，我们彼此说，这是我们第一次过捷克人和斯洛伐克人自己的圣诞节。二十年后，我们只能盼望，这句话以后仍然是真的。",
+          "de": "Vor zwanzig Jahren sagten wir einander, dass wir zum ersten Mal tschechische und slowakische Weihnachten feiern. Nach zwanzig Jahren können wir nur wünschen, dass es wahr bleibt."
+        },
+        "attribution": {
+          "en": "Eduard Bass, Christmas 1938",
+          "cz": "Eduard Bass, Vánoce 1938",
+          "zh": "爱德华·巴斯，1938年圣诞节",
+          "de": "Eduard Bass, Weihnachten 1938"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "Jiřina's family arrived here at night. A plaque in the hall remembers the people driven out of the borderlands in 1938.",
+          "cz": "Sem v noci přijela Jiřinina rodina. Lidi vyhnané v roce 1938 z pohraničí připomíná v hale pamětní deska.",
+          "zh": "伊日娜一家就是夜里到的这里。大厅里有一块牌子，纪念1938年被赶出边境的人。",
+          "de": "Hier kam Jiřinas Familie nachts an. Eine Tafel in der Halle erinnert an die Menschen, die 1938 aus dem Grenzland vertrieben wurden."
+        }
+      },
+      {
+        "slug": "vaclav-havel-airport",
+        "relation": {
+          "en": "At this airport the refugee children found their Christmas tree under the wings of an aeroplane.",
+          "cz": "Na tomhle letišti našly uprchlické děti stromeček pod křídly letadla.",
+          "zh": "难民孩子们的圣诞树，就摆在这座机场的飞机翅膀底下。",
+          "de": "Auf diesem Flughafen stand der Weihnachtsbaum der Flüchtlingskinder unter den Flügeln eines Flugzeugs."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Social Care for Refugees from the Borders",
+          "description": {
+            "en": "Silent film, 1938: everyday life of refugees in a school in Central Bohemia (National Film Archive)",
+            "cz": "Němý film, 1938: všední den uprchlíků ve škole ve středních Čechách (Národní filmový archiv)",
+            "zh": "1938年的无声影片：难民在中波希米亚一所学校里的日常生活（捷克国家电影档案馆）",
+            "de": "Stummfilm, 1938: Alltag der Flüchtlinge in einer Schule in Mittelböhmen (Nationales Filmarchiv)"
+          },
+          "url": "http://hdl.handle.net/20.500.12801/3900992-02"
+        },
+        {
+          "label": "Help the Refugee Children From the Sudetenland",
+          "description": {
+            "en": "Newsreel, December 1938: collecting toys for refugee children (in Czech)",
+            "cz": "Týdeník Aktualita, prosinec 1938: sbírka hraček pro děti uprchlíků",
+            "zh": "1938年12月的新闻片：为难民孩子募集玩具（捷克语）",
+            "de": "Wochenschau, Dezember 1938: Spielzeugsammlung für Flüchtlingskinder (tschechisch)"
+          },
+          "url": "http://hdl.handle.net/20.500.12801/3900408-07"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/christmas-under-the-wings-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1938年平安夜，布拉格机场的机库。飞行员的头儿抱着最小的孩子来看圣诞树，礼物就摆在飞机的翅膀底下。门外，机场大巴又送来了几个难民孩子。",
+        "en": "Christmas Eve 1938, a hangar at Prague airport. The chief pilot has carried in the smallest child to see the tree, and the presents lie under the aeroplane's wing. Outside, the airport bus has brought a few more refugee children.",
+        "cz": "Štědrý večer 1938, hangár pražského letiště. Šéf pilotů přinesl ke stromečku nejmenší dítě a dárky leží pod křídlem letadla. Venku přivezl letištní autobus další děti uprchlíků.",
+        "de": "Heiliger Abend 1938, ein Hangar am Prager Flughafen. Der Chefpilot hat das kleinste Kind zum Baum getragen, die Geschenke liegen unter dem Flügel. Draußen hat der Flughafenbus noch ein paar Flüchtlingskinder gebracht."
+      }
+    ]
+  },
+  {
+    "slug": "winter-in-prague-1938",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1938.98,
+    "year": {
+      "en": "Autumn 1938 – early 1939",
+      "cz": "Podzim 1938 – začátek roku 1939",
+      "zh": "1938年秋－1939年初",
+      "de": "Herbst 1938 – Anfang 1939"
+    },
+    "title": {
+      "en": "Winter in Prague",
+      "cz": "Pražská zima",
+      "zh": "布拉格的冬天",
+      "de": "Prager Winter"
+    },
+    "hookLine": {
+      "en": "The shops are full and the lights are on. But piece by piece, the republic is being taken off the wall.",
+      "cz": "V obchodech je všeho dost a světla svítí. Republiku ale kus po kuse sundávají ze zdi.",
+      "zh": "商店里什么都有，灯也还亮着。可是这个共和国，正被人一点一点从墙上摘下来。",
+      "de": "Die Läden sind voll, und das Licht brennt. Doch Stück für Stück wird die Republik von der Wand genommen."
+    },
+    "summary": {
+      "en": "Abroad there were rumours that Prague had no food and no coal, and that even the lights had gone out. Soon after Munich the British journalist Jonathan Griffin answered them on the radio from Prague:\n\n[[quote:0]]\n\nLife seemed to go on as usual. But the power station at Ervěnice, which supplied Prague with electricity, now stood in Germany. So did almost all the brown coal that heated the city's homes, and the main railway line to Brno was cut by the new border. [[b]]The lights in Prague were still on, but somebody else had his hand on the switch.[[/b]]\n\nIn November [[link:who-sinks-first-1933]]the Liberated Theatre, which had played The Donkey and the Shadow[[/link]], lost its licence on the eve of a new premiere. That same month eight Sudeten German members of parliament founded a Nazi club in Prague, to look after the Germans who had stayed, they said; in Prague alone there were still about fifty thousand.\n\nAt the end of November the country got a new president. Emil Hácha was a Czech, sixty-six years old, head of the Supreme Administrative Court, and with his brother he had translated Three Men in a Boat into Czech. [[b]]Berlin had not sent him; parliament elected him.[[/b]] He was the only candidate, and the big parties could all accept him because he had never been in politics. The government meant him to be a dignified head of state who would not have to decide anything important.\n\nHe did not want the post. His wife had died that February, his health was poor and he was looking forward to his pension. They wanted him, he told an adviser, to be the receiver of a bankrupt estate. When he heard that he had been elected, he said:\n\n[[quote:1]]\n\nThe newspapers had to pass the censor. Many people were uneasy: how long could what was left of the country last?\n\nA primary school in Vinohrady wrote the year down in its chronicle. On 28 October the republic was twenty years old; there was no celebration, and lessons went on as usual. Married women teachers had to leave. At the end of November the Ministry of Education ordered the portraits of Masaryk and Beneš to be taken out of their frames and put away in the archive. Then came another rule: a crucifix had to hang at the front of every classroom.\n\nWhy take them down? The land was lost, and somebody had to be blamed. The evening papers said that Beneš had stolen national treasures and was living in style in London. Even Masaryk, dead for more than a year, was made to pay: streets were renamed, and some of his monuments were pulled down. The people now in power wanted to turn the page on the twenty years of the republic and go back to nation and faith. [[b]]It was not only two portraits that came off the wall, but the country they had believed in.[[/b]]\n\nMost teachers did it very unwillingly. One old soldier said that when Masaryk came down in his son's school, the children burst into tears. The boy came home with wet eyes and asked what was going on. A paper in the small town of Benešov wrote:\n\n[[quote:2]]\n\nSome lawyers and doctors denounced their Jewish colleagues, and once these had been expelled from the professional chamber, took over their clients. [[link:the-train-back-to-eger-1938]]German refugees who had opposed Hitler[[/link]], and Jewish ones, were often left to themselves, in the hope that they would go abroad. But few countries would take them.\n\nOne evening in February 1939 the National Theatre was playing [[link:then-call-them-robots-1921]]R.U.R.[[/link]], whose author, [[link:sorry-about-your-christmas-1938]]Karel Čapek[[/link]], had not long been dead. The Jewish actor Hugo Haas was waiting backstage for his entrance when somebody handed him a letter: because he was a Jew, the theatre was dismissing him at once, and another actor would play the next performance. [[b]]It was not Germans who threw him out. It was Czechs.[[/b]] None of his colleagues spoke up for him. Only the director Karel Dostal came to him in the dark, put an arm round his neck and whispered:\n\n[[quote:3]]\n\nEva, seventeen, was Jewish too, and came from Žatec. That autumn her German classmates and teachers stopped speaking to her, and every day she came home in tears. One day her grandmother said to her:\n\n[[quote:4]]\n\nEva was happy: no more school. [[b]]They never went back.[[/b]] Her father and uncle got out on the last refugee train and arrived in Prague dirty and hungry. Five people now lived in one tiny room, without a single dish.\n\nOn New Year's Day they moved into a small flat with a kitchen, furnished by friends. Not long afterwards Eva met a young man. They got engaged, and planned to go abroad together.",
+      "cz": "V cizině se povídalo, že v Praze není co jíst, není uhlí a že tam dokonce zhasla světla. Krátce po Mnichovu na to v pražském rozhlase odpověděl britský novinář Jonathan Griffin:\n\n[[quote:0]]\n\nŽivot šel zdánlivě dál. Jenže elektrárna v Ervěnicích, která zásobovala Prahu proudem, stála teď v Německu. Za hranicí zůstalo i skoro všechno hnědé uhlí, kterým se v Praze topilo, a hlavní trať do Brna nová hranice přeťala. [[b]]V Praze se pořád svítilo, ale vypínač držel v ruce někdo jiný.[[/b]]\n\nV listopadu přišlo [[link:who-sinks-first-1933]]Osvobozené divadlo, které hrálo Osla a stín[[/link]], v předvečer nové premiéry o koncesi. Téhož měsíce založilo osm sudetoněmeckých poslanců a senátorů v Praze nacistický klub, prý aby se staral o Němce, kteří tu zůstali; jen v Praze jich bylo pořád asi padesát tisíc.\n\nKoncem listopadu dostala země nového prezidenta. Emil Hácha byl Čech, bylo mu šestašedesát, stál v čele Nejvyššího správního soudu a s bratrem přeložil do češtiny Tři muže ve člunu. [[b]]Neposlal ho Berlín, zvolil ho parlament.[[/b]] Byl jediným kandidátem a velké strany ho mohly přijmout všechny, protože se nikdy nevěnoval politice. Vláda s ním počítala jako s důstojnou hlavou státu, která o ničem zásadním rozhodovat nebude.\n\nSám o úřad nestál. V únoru mu zemřela žena, zdraví mu nesloužilo a těšil se do penze. Svému poradci řekl, že z něj chtějí mít správce konkursní podstaty. Když se dozvěděl, že je zvolen, řekl:\n\n[[quote:1]]\n\nNoviny musely projít cenzurou. Mnoha lidem bylo úzko: jak dlouho ten zbytek republiky vydrží?\n\nJedna obecná škola na Vinohradech si ten rok zapsala do kroniky. Dne 28. října bylo republice dvacet let, žádná oslava se nekonala a vyučovalo se. Vdané učitelky musely ze školy odejít. Koncem listopadu ministerstvo školství nařídilo vyjmout obrazy Masaryka a Beneše z rámů a uložit je do archivu. Pak přišel další výnos: na čelné stěně každé učebny musí viset kříž s ukřižovaným Kristem.\n\nProč je sundávali? Země přišla o pohraničí a někdo za to musel moct. Večerníky psaly, že Beneš ukradl cenné národní sbírky a v Londýně si velkopansky žije. Odnesl to i Masaryk, který byl přes rok po smrti: ulicím se měnila jména a některé jeho pomníky byly strženy. Ti, kdo teď vládli, chtěli za dvaceti lety republiky udělat tlustou čáru a vrátit se k národu a k víře. [[b]]Ze zdi nezmizely jen dva obrazy, ale i stát, kterému ti dva věřili.[[/b]]\n\nUčitelé to dělali většinou s velkým sebezapřením. Jeden legionář vyprávěl, že když ve škole jeho syna sundali Masaryka, děti se daly do pláče. Kluk přišel domů se slzami v očích a ptal se, co se to vlastně děje. Benešovský časopis Blaník napsal:\n\n[[quote:2]]\n\nNěkteří advokáti a lékaři udávali své židovské kolegy, a když je komora vyloučila, převzali jejich klienty. [[link:the-train-back-to-eger-1938]]Němečtí uprchlíci, kteří byli proti Hitlerovi[[/link]], i uprchlíci židovští zůstávali často odkázáni sami na sebe: počítalo se s tím, že odejdou do ciziny. Jenže málokterá země je chtěla přijmout.\n\nJednoho únorového večera roku 1939 hráli v Národním divadle [[link:then-call-them-robots-1921]]R.U.R.[[/link]] Autor, [[link:sorry-about-your-christmas-1938]]Karel Čapek[[/link]], byl krátce po smrti. Židovský herec Hugo Haas čekal v zákulisí na svůj výstup, když mu někdo podal dopis: protože je Žid, divadlo ho s okamžitou platností propouští a příští představení za něj odehraje někdo jiný. [[b]]Nevyhodili ho Němci. Vyhodili ho Češi.[[/b]] Nikdo z kolegů se ho nezastal. Jen režisér Karel Dostal za ním v přítmí přišel, vzal ho kolem krku a zašeptal:\n\n[[quote:3]]\n\nŽidovka byla i sedmnáctiletá Eva ze Žatce. Toho podzimu s ní němečtí spolužáci i profesoři přestali mluvit a každý den chodila domů s pláčem. Jednou jí babička řekla:\n\n[[quote:4]]\n\nEva byla šťastná, nemusela do školy. [[b]]Domů už se nevrátily.[[/b]] Tatínek a strýc stihli poslední vlak s uprchlíky a do Prahy přijeli špinaví a hladoví. V jednom maličkém pokoji jich teď bylo pět a neměli ani jediný talíř.\n\nOd Nového roku si najali malý byt, pokoj s kuchyní, a přátelé jim darovali nejnutnější zařízení. Zakrátko se Eva seznámila s mládencem. Zasnoubili se a chtěli spolu odjet do ciziny.",
+      "zh": "外面传说，布拉格没有吃的，没有煤，连灯都灭了。慕尼黑以后不久，英国记者乔纳森·格里芬在布拉格的电台里辟谣：\n\n[[quote:0]]\n\n日子看上去照常过。可是给布拉格送电的埃尔韦尼采发电厂，现在到了德国境内。烧暖气用的褐煤，几乎全在边境那边。去布尔诺的铁路干线，也被新边境切断了。[[b]]布拉格的灯还亮着，开关却在别人手里。[[/b]]\n\n11月，[[link:who-sinks-first-1933]]演过《驴子和影子》的解放剧院[[/link]]，在新戏首演的前一天被吊销了执照。同一个月，八名苏台德德意志议员在布拉格成立了纳粹俱乐部，说是要照顾留下来的德意志人，光布拉格就还有大约五万。\n\n11月底，国家有了新总统。埃米尔·哈卡是捷克人，六十六岁，最高行政法院的院长，还和弟弟一起把英国小说《三怪客泛舟记》译成了捷克语。[[b]]他不是柏林派来的，是国会选出来的。[[/b]]候选人只有他一个，几个大党都能接受，因为他从来不搞政治。照政府的打算，他只要当个体面的国家元首，大事不用他来定。\n\n他自己并不想当。那年2月，妻子刚去世，他身体不好，正盼着退休。他对身边的人说，这是要他来当破产管理人。得知当选，他说：\n\n[[quote:1]]\n\n报纸登什么，要先经过审查。很多人心里发慌：剩下的这点国土，还能保多久？\n\n维诺赫拉迪的一所小学，把这个学年写进了校志。10月28日，共和国满二十岁，学校没有庆祝，照常上课。结了婚的女老师，得离开学校。11月底，教育部下令，把马萨里克和贝奈斯的画像从镜框里取出来，收进档案室。接着又规定，每间教室的正面，都要挂上耶稣受难像。\n\n为什么要摘呢？国土丢了，总得找个人来怪。小报上说，贝奈斯偷走了国家的珍宝，在伦敦过着阔日子。连去世一年多的马萨里克也受了牵连，有的街道改了名，有的纪念碑被推倒。如今掌权的人，想把共和国这二十年翻过去，重新讲民族，讲信仰。[[b]]墙上换下来的不只是两张画像，还有他们相信过的那个国家。[[/b]]\n\n老师们大多摘得很不情愿。有个老兵说，儿子的学校摘下马萨里克的时候，孩子们哭了起来。儿子含着眼泪回家，问他这到底是怎么了。小城贝内绍夫的一份报纸写道：\n\n[[quote:2]]\n\n有些律师和医生去告发犹太同行，等他们被行会开除，就把客人接过来。[[link:the-train-back-to-eger-1938]]反对希特勒的德意志难民[[/link]]和犹太难民常常没人管，大家只盼着他们自己到国外去。可是愿意收留他们的国家很少。\n\n1939年2月的一个晚上，国家剧院在演[[link:then-call-them-robots-1921]]《机器人》[[/link]]，作者[[link:sorry-about-your-christmas-1938]]恰佩克[[/link]]刚去世不久。犹太演员胡戈·哈斯在后台等着上场，有人递给他一封信：因为他是犹太人，剧院解雇他，立刻生效，下一场换人演。[[b]]赶走他的不是德国人，是捷克人。[[/b]]没有一个同事替他说话。只有导演卡雷尔·多斯塔尔在黑暗里走过来，搂住他的脖子，低声说：\n\n[[quote:3]]\n\n十七岁的艾娃也是犹太人，家在扎泰茨。那年秋天，德意志同学和老师都不再跟她说话，她每天哭着回家。有一天，外婆对她说：\n\n[[quote:4]]\n\n艾娃很高兴，因为不用上学了。[[b]]她们再也没有回去。[[/b]]爸爸和舅舅坐最后一班难民车逃出来，到布拉格的时候又脏又饿。五个人挤在一间小屋里，连一只碗也没有。\n\n元旦那天，他们搬进了一套带厨房的小公寓，家具是朋友送的。没过多久，艾娃认识了一个小伙子。他们订了婚，打算一起到国外去。",
+      "de": "Im Ausland hieß es, in Prag gebe es nichts zu essen und keine Kohle, und sogar das Licht sei ausgegangen. Kurz nach München antwortete der britische Journalist Jonathan Griffin darauf im Prager Rundfunk:\n\n[[quote:0]]\n\nDas Leben ging scheinbar weiter wie immer. Doch das Kraftwerk in Seestadtl, das Prag mit Strom versorgte, stand jetzt in Deutschland. Jenseits der Grenze lag auch fast die ganze Braunkohle, mit der man in Prag heizte, und die Hauptstrecke nach Brünn war von der neuen Grenze durchschnitten. [[b]]In Prag brannte noch Licht, aber den Schalter hatte ein anderer in der Hand.[[/b]]\n\nIm November verlor [[link:who-sinks-first-1933]]das Befreite Theater, das den Esel und den Schatten gespielt hatte[[/link]], am Vorabend einer Premiere seine Konzession. Im selben Monat gründeten acht sudetendeutsche Abgeordnete und Senatoren in Prag einen nationalsozialistischen Klub, angeblich um sich um die gebliebenen Deutschen zu kümmern; allein in Prag waren es noch etwa fünfzigtausend.\n\nEnde November bekam das Land einen neuen Präsidenten. Emil Hácha war Tscheche, sechsundsechzig Jahre alt, Präsident des Obersten Verwaltungsgerichts, und mit seinem Bruder hatte er „Drei Mann in einem Boot“ ins Tschechische übersetzt. [[b]]Nicht Berlin hatte ihn geschickt, das Parlament hatte ihn gewählt.[[/b]] Er war der einzige Kandidat, und die großen Parteien konnten ihn alle annehmen, weil er nie Politik gemacht hatte. Die Regierung dachte ihn sich als würdiges Staatsoberhaupt, das nichts Wichtiges zu entscheiden hätte.\n\nEr selbst wollte das Amt nicht. Im Februar war seine Frau gestorben, seine Gesundheit war schlecht, und er freute sich auf den Ruhestand. Man wolle ihn als Konkursverwalter, sagte er zu einem Berater. Als er von seiner Wahl erfuhr, sagte er:\n\n[[quote:1]]\n\nDie Zeitungen mussten durch die Zensur. Vielen war bange: Wie lange würde der Rest der Republik noch halten?\n\nEine Volksschule in den Weinbergen hielt das Jahr in ihrer Chronik fest. Am 28. Oktober wurde die Republik zwanzig; gefeiert wurde nicht, der Unterricht lief wie immer. Verheiratete Lehrerinnen mussten gehen. Ende November ordnete das Schulministerium an, die Bilder von Masaryk und Beneš aus den Rahmen zu nehmen und ins Archiv zu legen. Dann kam die nächste Vorschrift: An der Stirnwand jedes Klassenzimmers musste ein Kruzifix hängen.\n\nWarum nahm man sie ab? Das Grenzland war verloren, und irgendjemand musste schuld sein. Die Abendblätter schrieben, Beneš habe wertvolle nationale Sammlungen gestohlen und lebe in London auf großem Fuß. Auch Masaryk, seit über einem Jahr tot, bekam es ab: Straßen wurden umbenannt, einige seiner Denkmäler gestürzt. Wer jetzt regierte, wollte unter die zwanzig Jahre der Republik einen Strich ziehen und zu Nation und Glauben zurück. [[b]]Von der Wand verschwanden nicht nur zwei Bilder, sondern auch der Staat, an den die beiden geglaubt hatten.[[/b]]\n\nDie meisten Lehrer taten es sehr ungern. Ein alter Soldat erzählte, als man in der Schule seines Sohnes Masaryk von der Wand nahm, seien die Kinder in Tränen ausgebrochen. Der Junge kam mit nassen Augen nach Hause und fragte, was denn da los sei. Eine Zeitung in der Kleinstadt Beneschau schrieb:\n\n[[quote:2]]\n\nManche Anwälte und Ärzte zeigten ihre jüdischen Kollegen an, und wenn die Kammer sie ausgeschlossen hatte, übernahmen sie deren Kundschaft. [[link:the-train-back-to-eger-1938]]Deutsche Flüchtlinge, die gegen Hitler gewesen waren[[/link]], und jüdische blieben oft sich selbst überlassen, in der Hoffnung, sie würden ins Ausland gehen. Doch nur wenige Länder wollten sie aufnehmen.\n\nAn einem Februarabend 1939 spielte das Nationaltheater [[link:then-call-them-robots-1921]]R.U.R.[[/link]] Der Autor, [[link:sorry-about-your-christmas-1938]]Karel Čapek[[/link]], war noch nicht lange tot. Der jüdische Schauspieler Hugo Haas wartete hinter der Bühne auf seinen Auftritt, als ihm jemand einen Brief gab: Weil er Jude sei, entlasse ihn das Theater mit sofortiger Wirkung, die nächste Vorstellung spiele ein anderer. [[b]]Es waren nicht Deutsche, die ihn hinauswarfen. Es waren Tschechen.[[/b]] Kein Kollege trat für ihn ein. Nur der Regisseur Karel Dostal kam im Halbdunkel zu ihm, legte ihm den Arm um den Hals und flüsterte:\n\n[[quote:3]]\n\nJüdin war auch die siebzehnjährige Eva aus Saaz. In jenem Herbst sprachen die deutschen Mitschüler und Lehrer nicht mehr mit ihr, und jeden Tag kam sie weinend nach Hause. Eines Tages sagte die Großmutter zu ihr:\n\n[[quote:4]]\n\nEva war glücklich: keine Schule mehr. [[b]]Sie kehrten nie zurück.[[/b]] Vater und Onkel erwischten den letzten Flüchtlingszug und kamen schmutzig und hungrig in Prag an. Zu fünft wohnten sie nun in einem winzigen Zimmer, ohne einen einzigen Teller.\n\nAm Neujahrstag zogen sie in eine kleine Wohnung mit Küche, das Nötigste schenkten ihnen Freunde. Bald darauf lernte Eva einen jungen Mann kennen. Sie verlobten sich und wollten zusammen ins Ausland gehen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Prague is a sad place now, but not a dangerous place, not even an uncomfortable one. Food here is plentiful and good as usual, prices are so far pretty normal, there is not so far a shortage of coal, and the electric light has not been cut off.",
+          "cz": "Praha je teď smutné místo, ale není nebezpečná, dokonce ani nepohodlná. Jídla je tu dost a je dobré jako vždycky, ceny jsou zatím celkem normální, uhlí zatím nechybí a elektrické světlo nám nevypnuli.",
+          "zh": "布拉格现在是个悲伤的地方，但是并不危险，甚至谈不上不舒服。吃的很多，和平时一样好，物价到现在还算正常，煤到现在还不缺，电灯也没有断。",
+          "de": "Prag ist jetzt ein trauriger Ort, aber kein gefährlicher, nicht einmal ein unbequemer. Essen gibt es reichlich und gut wie immer, die Preise sind bisher ziemlich normal, an Kohle fehlt es bisher nicht, und das elektrische Licht ist nicht abgeschaltet."
+        },
+        "attribution": {
+          "en": "Jonathan Griffin, Radio Prague, autumn 1938",
+          "cz": "Jonathan Griffin, pražský rozhlas, podzim 1938",
+          "zh": "乔纳森·格里芬，布拉格电台，1938年秋天",
+          "de": "Jonathan Griffin, Prager Rundfunk, Herbst 1938"
+        }
+      },
+      {
+        "text": {
+          "cz": "Je mi 66 let, připravoval jsem se na odpočinek. Místo toho mám být prezidentem republiky v těžkých dobách, v nichž se neví dnes, co všechno může být zítra. Je to velká oběť, ale přinesu ji, je-li to nutné v zájmu národa a státu.",
+          "zh": "我六十六岁了，本来准备休息。现在却要在艰难的日子里当共和国的总统，今天谁也不知道，明天会发生什么。这是很大的牺牲，但是如果为了民族和国家必须这样，我愿意承担。",
+          "en": "I am 66 years old and was preparing to rest. Instead I am to be president of the republic in hard times, when nobody knows today what may come tomorrow. It is a great sacrifice, but I will make it if the nation and the state need it.",
+          "de": "Ich bin 66 Jahre alt und bereitete mich auf den Ruhestand vor. Stattdessen soll ich Präsident der Republik sein, in schweren Zeiten, in denen man heute nicht weiß, was morgen alles sein kann. Es ist ein großes Opfer, aber ich bringe es, wenn es im Interesse von Volk und Staat nötig ist."
+        },
+        "attribution": {
+          "cz": "Emil Hácha, 30. listopadu 1938",
+          "zh": "埃米尔·哈卡，1938年11月30日",
+          "en": "Emil Hácha, 30 November 1938",
+          "de": "Emil Hácha, 30. November 1938"
+        }
+      },
+      {
+        "text": {
+          "cz": "I když zmizí obraz — nezmizí ještě duch!",
+          "zh": "就算画像不见了，精神也不会消失！",
+          "en": "Even if the picture disappears, the spirit does not!",
+          "de": "Auch wenn das Bild verschwindet, der Geist verschwindet noch nicht!"
+        },
+        "attribution": {
+          "cz": "Blaník, Benešov, 1938",
+          "zh": "贝内绍夫的《布拉尼克》报，1938年",
+          "en": "Blaník, Benešov, 1938",
+          "de": "Blaník, Beneschau, 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "Haas, forgive us. I am so ashamed. Please, forgive us.",
+          "cz": "Haasi, odpusťte nám. Já se tolik stydím, prosím vás, odpusťte nám.",
+          "zh": "哈斯，原谅我们。我太羞愧了，求您，原谅我们。",
+          "de": "Haas, verzeihen Sie uns. Ich schäme mich so sehr, bitte, verzeihen Sie uns."
+        },
+        "attribution": {
+          "en": "Karel Dostal, as Hugo Haas remembered it",
+          "cz": "Karel Dostal, jak na to vzpomínal Hugo Haas",
+          "zh": "卡雷尔·多斯塔尔，胡戈·哈斯的回忆",
+          "de": "Karel Dostal, nach der Erinnerung von Hugo Haas"
+        }
+      },
+      {
+        "text": {
+          "en": "Pack a few things you need in your school bag, mostly your textbooks. We are going to Prague with your mother for a few days.",
+          "cz": "Sbal si do aktovky nějaké nutné věci, hlavně učebnice, pojedeme s maminkou na několik dnů do Prahy.",
+          "zh": "往书包里装点要紧的东西，主要是课本。我们跟妈妈去布拉格住几天。",
+          "de": "Pack ein paar nötige Sachen in deine Schultasche, vor allem die Schulbücher. Wir fahren mit Mama für ein paar Tage nach Prag."
+        },
+        "attribution": {
+          "en": "Eva's grandmother, as Eva Roubíčková remembered it",
+          "cz": "Evina babička, jak na ni vzpomínala Eva Roubíčková",
+          "zh": "艾娃的外婆，艾娃·鲁比奇科娃的回忆",
+          "de": "Evas Großmutter, nach der Erinnerung von Eva Roubíčková"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "palac-u-novaku",
+        "relation": {
+          "en": "The Liberated Theatre played here until it lost its licence in November 1938.",
+          "cz": "Tady hrálo Osvobozené divadlo, než v listopadu 1938 přišlo o koncesi.",
+          "zh": "解放剧院就在这里演出，直到1938年11月被吊销执照。",
+          "de": "Hier spielte das Befreite Theater, bis es im November 1938 seine Konzession verlor."
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "Hugo Haas was dismissed here in February 1939, in the middle of a performance.",
+          "cz": "Tady dostal Hugo Haas v únoru 1939 výpověď, uprostřed představení.",
+          "zh": "1939年2月，胡戈·哈斯就是在这里被解雇的，戏才演到一半。",
+          "de": "Hier wurde Hugo Haas im Februar 1939 entlassen, mitten in der Vorstellung."
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Second_Czechoslovak_Republic",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Prague: New President Dr Emil Hacha (1938)",
+          "description": {
+            "en": "Newsreel: the new president Emil Hácha in Prague, 1938 (YouTube)",
+            "cz": "Dobový týdeník: nový prezident Emil Hácha v Praze, 1938 (YouTube)",
+            "zh": "新闻片：新总统埃米尔·哈卡在布拉格，1938年（YouTube）",
+            "de": "Wochenschau: der neue Präsident Emil Hácha in Prag, 1938 (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=97UONDBwxgQ"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": ""
+      }
+    },
+    "images": [
+      "/history/winter-in-prague-1938.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1938年12月，布拉格的一间教室。校长把马萨里克的照片从镜框里取出来，墙上只剩两块浅色的印子。桌上放着耶稣受难像，等着挂上去。",
+        "en": "December 1938, a classroom in Prague. The headmaster takes the photograph of Masaryk out of its frame, and only two pale patches are left on the wall. The crucifix lies on the desk, waiting to be hung.",
+        "cz": "Prosinec 1938, třída v Praze. Řídící učitel vyndává Masarykovu fotografii z rámu a na zdi zůstala jen dvě světlá místa. Na stole leží kříž, který se má pověsit.",
+        "de": "Dezember 1938, ein Klassenzimmer in Prag. Der Schulleiter nimmt Masaryks Fotografie aus dem Rahmen, an der Wand bleiben nur zwei helle Flecken. Auf dem Tisch liegt das Kruzifix, das aufgehängt werden soll."
+      }
+    ]
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

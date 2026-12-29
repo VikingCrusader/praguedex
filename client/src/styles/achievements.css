@@ -221,6 +221,7 @@
   color: var(--text-muted);
 }
 .ach-modal__date { color: var(--gold); }
+.ach-modal__meta .share-button { margin-left: auto; }
 
 /* ── Dashboard: rarest achievements, one row only ────────── */
 .ach-showcase {
@@ -383,6 +384,7 @@
   100% { transform: rotate(var(--a)) translateY(calc(-1 * var(--d))) scale(0.2); opacity: 0; }
 }
 .ach-unlock__text { position: relative; min-width: 0; }
+.ach-unlock__share { margin-top: 10px; }
 .ach-unlock__label {
   font-family: var(--ui-font);
   font-size: 13px;
@@ -835,6 +837,7 @@ html[data-lang="zh"] .ach-badge-pill:not(.ach-badge-pill--xp) { width: 108px; }
 .ci-reward__xp { font-size: 22px; font-weight: 700; color: var(--gold); line-height: 1.1; white-space: nowrap; }
 .ci-reward__level { font-size: 13px; color: var(--text-muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
+.ci-reward__share { margin-top: 10px; }
 .ci-reward__group { margin-top: 8px; padding-top: 8px; border-top: 1px solid var(--border); }
 .ci-reward__heading { font-size: 12px; letter-spacing: 1px; color: var(--gold); line-height: 1.2; }
 .ci-reward__row { display: flex; align-items: center; gap: 10px; margin-top: 6px; }

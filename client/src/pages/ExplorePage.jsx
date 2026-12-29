@@ -30,6 +30,8 @@ import ExploreMap from '../components/locations/ExploreMap';
 import ExploreDrawer from '../components/locations/ExploreDrawer';
 import ExploreApplied, { NextUp } from '../components/locations/ExploreApplied';
 import { guideWelcomeSeen } from '../utils/guideWelcome';
+import { rememberGift } from '../utils/shareLink';
+import { areaFromSlug } from '../utils/areaGuides';
 import AchievementModal from '../components/achievements/AchievementModal';
 import LevelsModal from '../components/dashboard/LevelsModal';
 import { closestAchievements } from '../utils/achievementText';
@@ -195,6 +197,21 @@ export default function ExplorePage() {
     if (checkinSlug) {
       setSelectedSlug(checkinSlug);
       setAutoCheckIn(true);
+      navigate('.', { replace: true, search: '' });
+      return;
+    }
+    // A shared card, pack or area guide (utils/shareLink.js): open it, a card or
+    // pack with its gift if it carries one.
+    const kind = ['card', 'pack', 'district', 'quarter'].find(k => params.get(k));
+    const sharedSlug = kind && params.get(kind);
+    if (sharedSlug) {
+      if (kind === 'card' || kind === 'pack') {
+        rememberGift(kind, sharedSlug, params.get('gift'));
+        (kind === 'card' ? setSelectedSlug : setOpenPack)(sharedSlug);
+      } else {
+        const value = areaFromSlug(kind, sharedSlug);
+        if (value) setAreaGuide({ kind, value });
+      }
       navigate('.', { replace: true, search: '' });
     }
   }, []);

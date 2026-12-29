@@ -1,6 +1,7 @@
 import axios from 'axios';
 import { announceAchievements, announceAchievementProgress, announceCheckInReward, announcePacks, PACK_SHOW_MS } from '../utils/achievementEvents';
 import { HUNT_WIN_SOUND_MS } from '../utils/sound';
+import { giftFor } from '../utils/shareLink';
 
 const BASE_URL = import.meta.env.PROD
   ? 'https://prague-stories-api.onrender.com/api'
@@ -71,9 +72,15 @@ export const authAPI = {
   getMe:    ()     => api.get('/auth/me'),
 };
 
+// The key of a link shared by someone who has this card or pack, if it came through one.
+const withGift = (kind, slug) => {
+  const gift = giftFor(kind, slug);
+  return gift ? { params: { gift } } : undefined;
+};
+
 export const locationAPI = {
   getAll:       (params)       => (params ? api.get('/locations', { params }) : sharedGet('/locations')),
-  getOne:       (slug)         => api.get(`/locations/${slug}`),
+  getOne:       (slug)         => api.get(`/locations/${slug}`, withGift('card', slug)),
   create:       (data)         => api.post('/locations', data),
   update:       (slug, data)   => api.put(`/locations/${slug}`, data),
   remove:       (slug)         => api.delete(`/locations/${slug}`),
@@ -100,7 +107,7 @@ export const checkinAPI = {
 
 export const packAPI = {
   getAll: ()     => sharedGet('/packs'),
-  getOne: (slug) => api.get(`/packs/${slug}`),
+  getOne: (slug) => api.get(`/packs/${slug}`, withGift('pack', slug)),
 };
 
 export const historyAPI = {

@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { getProfile, getProgress, getAchievements, getRandomDraw, drawRandomLocation, getTreasures, getExpeditions, guessHiddenDraw, takeHuntClue, getHistoryProgress, saveHistoryProgress, markAreaGuideRead, savePreferences, saveLocationConsent,getLeaderboard, getExplorer } from '../controllers/userController.js';
+import { getProfile, getProgress, getAchievements, getAchievementPreview, getRandomDraw, drawRandomLocation, getTreasures, getExpeditions, guessHiddenDraw, takeHuntClue, getHistoryProgress, saveHistoryProgress, markAreaGuideRead, savePreferences, saveLocationConsent,getLeaderboard, getExplorer } from '../controllers/userController.js';
 import { protect, optionalAuth } from '../middleware/auth.js';
 
 const router = Router();
@@ -7,6 +7,7 @@ const router = Router();
 router.get('/profile',      protect,      getProfile);
 router.get('/progress',     optionalAuth, getProgress);
 router.get('/achievements', optionalAuth, getAchievements);
+router.get('/achievements/:id', getAchievementPreview);
 router.get('/random-draw',  protect,      getRandomDraw);
 router.post('/random-draw', protect,      drawRandomLocation);
 router.get('/treasures', protect, getTreasures);

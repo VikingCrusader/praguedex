@@ -17,6 +17,7 @@ import MapBoundaries from '../components/map/MapBoundaries';
 import MapAreaInfo from '../components/map/MapAreaInfo';
 import MapBottomBar from '../components/map/MapBottomBar';
 import PackLinks from '../components/packs/PackLinks';
+import ShareButton from '../components/shared/ShareButton';
 import PackCard from '../components/packs/PackCard';
 import { PackPanel } from '../components/packs/PackDetail';
 import { usePacks } from '../hooks/usePacks';
@@ -593,7 +594,7 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
       const res = await checkinAPI.checkIn(slug, coords);
       setLoc(prev => ({ ...prev, unlocked: true, checkedInAt: new Date().toISOString(), guessAttempt: res.data.guessAttempt, huntMode: res.data.huntMode, xpEarned: res.data.xpEarned }));
       // The server only sent a preview of the story until now: fetch it whole.
-      loadLocation(slug, { fresh: true }).then(r => setLoc(prev => ({ ...prev, description: r.description, storyLocked: r.storyLocked }))).catch(() => {});
+      loadLocation(slug, { fresh: true }).then(r => setLoc(prev => ({ ...prev, description: r.description, storyLocked: r.storyLocked, shareKey: r.shareKey }))).catch(() => {});
       playUnlockSound(loc.rarity);
       applyProgress(res.data.levelInfo, res.data.totalXP);
       onCheckIn(slug, res.data);
@@ -710,13 +711,16 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
           const firstEnWords = enParas[0] ? enParas[0].trim().split(/\s+/).length : 0;
           const showCount = paras.length <= 3 || firstEnWords > 30 ? 1 : 2;
           // storyLocked: the server already cut it to the preview.
-          const visible = loc.unlocked || loc.storyLocked ? paras : paras.slice(0, showCount);
+          const visible = loc.unlocked || loc.storyLocked || loc.storyGift ? paras : paras.slice(0, showCount);
           return (
             <div style={{ marginTop: 14, marginBottom: 16 }}>
               {visible.map((para, i) => (
                 <p key={i} className="detail-desc" style={{ marginBottom: 10 }}>{para}</p>
               ))}
-              {!loc.unlocked && (TEASER[lang] || TEASER.en).map((line, i, arr) => (
+              {!loc.unlocked && loc.storyGift && (
+                <p className="detail-desc" style={{ color: 'var(--text-muted)' }}>{t('share.storyGift')}</p>
+              )}
+              {!loc.unlocked && !loc.storyGift && (TEASER[lang] || TEASER.en).map((line, i, arr) => (
                 <p key={i} className="detail-desc detail-desc--teaser" style={{ marginBottom: i === arr.length - 1 ? 10 : 4, color: 'var(--text-muted)' }}>
                   {convert(line)}
                 </p>
@@ -739,6 +743,7 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
           >
             {t('common.googleMaps')}
           </a>
+          <ShareButton className="detail-wiki" kind="card" slug={loc.slug} title={convert(getLocName(loc, lang))} gift={loc.shareKey} disabled={!full} />
           {loc.createdAt && (
             <div style={{ textAlign: 'right' }}>
               <span style={{ fontSize: 13, color: 'var(--gold)', fontFamily: "var(--ui-font)" }}>

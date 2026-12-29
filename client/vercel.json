@@ -1,5 +1,9 @@
 {
+  "functions": {
+    "api/share.mjs": { "includeFiles": "src/utils/{coverManifest,areaPreviews}.json" }
+  },
   "rewrites": [
+    { "source": "/s/:kind(card|event|pack|achievement|district|quarter)/:slug", "destination": "/api/share?kind=:kind&slug=:slug" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [

@@ -697,6 +697,15 @@ function achievementEntry(ach, earned, rates) {
   };
 }
 
+// Name, tagline and picture of one achievement, for a shared link's preview
+// (client/api/share.mjs).
+export function getAchievementPreview(req, res) {
+  const ach = ACHIEVEMENTS.find(a => a.id === req.params.id);
+  if (!ach) return res.status(404).json({ code: 'achievementNotFound', message: 'Achievement not found' });
+  const inLang = field => (['cz', 'zh', 'de'].includes(req.query.lang) && ach[`${field}_${req.query.lang}`]) || ach[field] || '';
+  res.json({ id: ach.id, name: inLang('name'), flavor: inLang('flavor'), image: `/achievements/${ach.id}.webp` });
+}
+
 export async function getAchievements(req, res, next) {
   try {
     const user = req.user;

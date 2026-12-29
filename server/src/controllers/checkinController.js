@@ -6,6 +6,7 @@ import { buildAchievementStats } from '../services/achievementStats.js';
 import { haversineDistance } from '../utils/geo.js';
 import { awardPacks } from '../services/packs.js';
 import { achievementGains, packGains } from '../services/checkinGains.js';
+import { shareKey } from '../utils/shareKey.js';
 
 const MAX_DISTANCE_METERS = 100;
 
@@ -113,5 +114,7 @@ export async function recordCheckIn(user, location, { note = '', xpEarned, guess
     // Progress this card made that unlocked nothing (CheckInReward.jsx).
     ...gains,
     packProgress,
+    // For the share button there.
+    card: { slug: location.slug, name: location.name, localizedNames: location.localizedNames, shareKey: shareKey(location.slug) },
   };
 }

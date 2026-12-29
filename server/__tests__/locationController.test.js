@@ -135,6 +135,34 @@ describe('GET /api/locations/:slug', () => {
     expect(mine.body.description.en).toBe(story('EN'));
   });
 
+  test('a link shared by a collector opens the whole story, for that card only', async () => {
+    const long = 'One.\n\nTwo.\n\nThree.\n\nFour.';
+    const description = { en: long, cz: long, zh: long };
+    const location = await createLocation({ description });
+    await createLocation({ slug: 'other-bridge', name: 'Other Bridge', description });
+    const { token, user } = await createAuthedUser();
+    const read = (slug, gift, auth) => {
+      const req = request(app).get(`/api/locations/${slug}`).query(gift ? { gift } : {});
+      return (auth ? req.set('Authorization', `Bearer ${auth}`) : req).then(r => r.body);
+    };
+    expect((await read('charles-bridge', null, token)).shareKey).toBeUndefined();
+    await CheckIn.create({ user: user._id, location: location._id });
+    const { shareKey } = await read('charles-bridge', null, token);
+    expect(shareKey).toMatch(/^[\w-]{22}$/);
+
+    const gifted = await read('charles-bridge', shareKey);
+    expect(gifted.description.en).toBe(long);
+    expect(gifted).toMatchObject({ unlocked: false, storyGift: true });
+    expect(gifted.storyLocked).toBeUndefined();
+    expect(gifted.shareKey).toBeUndefined(); // a gift can't be turned into new ones
+
+    for (const [slug, gift] of [['other-bridge', shareKey], ['charles-bridge', 'x'.repeat(22)], ['charles-bridge', 'short']]) {
+      const body = await read(slug, gift);
+      expect(body.storyLocked).toBe(true);
+      expect(body.description.en).not.toContain('Four.');
+    }
+  });
+
   test('the user who added a card can read its whole story', async () => {
     const { token, user } = await createAuthedUser();
     await createLocation({ addedBy: user._id, description: { en: 'One.\n\nTwo.\n\nThree.\n\nFour.', cz: '', zh: '' } });

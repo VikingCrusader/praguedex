@@ -11,6 +11,7 @@ import HISTORY_IMAGE_SIZES from '../../utils/historyImageSizes.json';
 import { renderInlineLinks } from '../../utils/historyMarkup';
 import { achField } from '../../utils/achievementText';
 import AchievementIcon from '../achievements/AchievementIcon';
+import ShareButton from '../shared/ShareButton';
 import HistoryOverviewCard from './HistoryOverviewCard';
 
 // A background or era-overview card as one panel, and the pieces of an event
@@ -112,6 +113,10 @@ export function EventTitle({ event, link = true }) {
 
   return (
     <>
+      {/* In the panel's top right corner; takes no height, so no layout moves. */}
+      <div className="history-event__share">
+        <ShareButton kind="event" slug={event.slug} title={convert(event.title[lang] || event.title.en)} />
+      </div>
       {isBackground ? (
         <div className="history-event__background-tag">
           <span>{t('history.backgroundLabel')}</span>

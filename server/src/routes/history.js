@@ -1,5 +1,5 @@
 import { Router } from 'express';
-import { getHistoryEvents } from '../controllers/historyController.js';
+import { getHistoryEvents, getHistoryEventPreview } from '../controllers/historyController.js';
 import { optionalAuth } from '../middleware/auth.js';
 
 const router = Router();
@@ -10,5 +10,6 @@ const router = Router();
 // the read so relatedLandmarks can report each one's real unlocked state
 // for the logged-in requester, same as GET /api/locations does.
 router.get('/', optionalAuth, getHistoryEvents);
+router.get('/:slug', getHistoryEventPreview);
 
 export default router;

@@ -255,6 +255,10 @@ export const AREA_LANDMARKS = {
 
 export const hasAreaGuide = (kind, value) => !!value && AREA_GUIDE_KEYS[kind]?.includes(value);
 
+// An area's name in a shared link: "Praha 7" → praha-7, "Staré Město" → stare-mesto.
+export const areaSlug = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+export const areaFromSlug = (kind, slug) => AREA_GUIDE_KEYS[kind]?.find(value => areaSlug(value) === slug) ?? null;
+
 const loaders = {
   en: () => import('./en.js'),
   cz: () => import('./cz.js'),

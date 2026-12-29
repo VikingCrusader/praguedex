@@ -10,6 +10,7 @@ import { BIG_BATCH } from '../utils/dbBatch.js';
 import { generateLocationDescription } from '../services/claudeService.js';
 import { RARITY_XP } from '../data/rarityMap.js';
 import { packsOfCard } from '../data/packs.js';
+import { shareKey, isShareKey } from '../utils/shareKey.js';
 import cloudinary from '../config/cloudinary.js';
 import { writeCoverThumb, removeCoverThumb } from '../utils/coverThumb.js';
 
@@ -164,7 +165,12 @@ export async function getLocation(req, res, next) {
     }
 
     const body = { ...location.toObject(), unlocked, checkedInAt, guessAttempt, xpEarned, huntMode, packs: packsOfCard(location.slug) };
-    if (!unlocked && !isOwnCard(location, req.user)) {
+    if (unlocked || isOwnCard(location, req.user)) {
+      // For the share button: a link with it opens the whole story (utils/shareKey.js).
+      body.shareKey = shareKey(location.slug);
+    } else if (isShareKey(location.slug, req.query.gift)) {
+      body.storyGift = true; // the whole story to read; the card stays uncollected
+    } else {
       body.description = storyTeaser(body.description);
       body.storyLocked = true;
     }

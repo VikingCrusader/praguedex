@@ -4730,3 +4730,11 @@ html.pwa .auth-page { flex-direction: column; }
    #root's sides keeps the page at the screen's width. `clip`, not `hidden`:
    no scroll container, so sticky toolbars and the tab bar still work. */
 #root { overflow-x: clip; }
+
+/* Share (components/shared/ShareButton.jsx): a plain .px-btn beside Edit in a card's
+   detail, elsewhere like the links beside it (.detail-wiki). */
+.share-button:not(.px-btn) { padding: 0; background: none; border: 0; color: var(--gold); font-family: var(--ui-font); cursor: pointer; }
+.share-button.detail-wiki { align-self: flex-start; border-bottom: 2px solid var(--gold-dark); line-height: inherit; }
+.share-button.detail-wiki:hover { border-bottom-color: var(--gold); }
+.share-button:disabled { opacity: 0.5; cursor: default; }
+.share-manual { display: block; flex-basis: 100%; font-size: 14px; color: var(--text-muted); }

@@ -7,6 +7,7 @@ import { getLocName } from '../../utils/locName';
 import { playHuntWinSound, playUnlockSound, playPackTearSound, PACK_FAN_AT_MS } from '../../utils/sound';
 import PackCard from './PackCard';
 import PackDetail from './PackDetail';
+import ShareButton from '../shared/ShareButton';
 
 const LEAVE_MS = 300;
 
@@ -23,6 +24,7 @@ export default function PackUnlocked() {
   const [current, setCurrent] = useState(null);
   const [leaving, setLeaving] = useState(false);
   const [openSlug, setOpenSlug] = useState(null);
+  const [clock, setClock] = useState(0); // sharing starts the time on screen again
   const timers = useRef([]);
   // A response repeated (/auth/me fetched twice) must not bring it back.
   const seen = useRef(new Set());
@@ -66,7 +68,7 @@ export default function PackUnlocked() {
     if (!current) return undefined;
     const id = setTimeout(dismiss, PACK_SHOW_MS);
     return () => clearTimeout(id);
-  }, [current]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [current, clock]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const complete = current?.stage === 'complete';
   return (
@@ -96,6 +98,14 @@ export default function PackUnlocked() {
             <button type="button" className="px-btn px-btn--gold pack-open__go" onClick={(e) => { e.stopPropagation(); dismiss(); setOpenSlug(current.slug); }}>
               {convert(t('pack.open'))}
             </button>
+            <ShareButton
+              className="px-btn px-btn--outline pack-open__share"
+              kind="pack"
+              slug={current.slug}
+              title={convert(getLocName(current, lang))}
+              gift={current.shareKey}
+              onShare={() => setClock(n => n + 1)}
+            />
           </div>
         </div>
       )}

@@ -3,13 +3,14 @@ import { createPortal } from 'react-dom';
 import { useT, useLang, useConvert } from '../../context/LanguageContext';
 import { useAuth } from '../../context/AuthContext';
 import { locationAPI, userAPI } from '../../services/api';
-import { loadAreaGuide, hasAreaGuide, AREA_LANDMARKS } from '../../utils/areaGuides';
+import { loadAreaGuide, hasAreaGuide, areaSlug, AREA_LANDMARKS } from '../../utils/areaGuides';
 import { getLocName } from '../../utils/locName';
 import { quarterName } from '../../utils/pragueQuarters';
 import { DISTRICT_COLORS } from './DistrictLine';
 import FullCardGrid from './FullCardGrid';
 import LocationDetail from './LocationDetail';
 import PackDetail from '../packs/PackDetail';
+import ShareButton from '../shared/ShareButton';
 import { usePacks } from '../../hooks/usePacks';
 import { useWindowEntrance } from '../../hooks/useModalEntrance';
 
@@ -203,6 +204,11 @@ export default function AreaGuideModal({ kind, value, locations, withCollection 
         <button type="button" className="area-guide-link area-guide__more" aria-expanded={expanded} onClick={() => setExpanded(v => !v)}>
           {convert(t(expanded ? 'areaGuide.readLess' : 'areaGuide.readMore'))}
         </button>
+      )}
+      {sections?.length > 0 && (
+        <div className="area-guide__share">
+          <ShareButton className="detail-wiki" kind={kind} slug={areaSlug(value)} title={convert(title)} />
+        </div>
       )}
     </>
   );

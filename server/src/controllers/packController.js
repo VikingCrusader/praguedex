@@ -1,6 +1,7 @@
 import { PACK_UNLOCK_AT, PACK_UNLOCK_XP, packCompleteXp } from '../data/packs.js';
 import { livePacks, collectedIds, packStatus } from '../services/packs.js';
 import { storyTeaser } from './locationController.js';
+import { shareKey, isShareKey } from '../utils/shareKey.js';
 
 const summary = (pack, status) => ({
   slug: pack.slug,
@@ -29,17 +30,21 @@ export async function getPacks(req, res, next) {
   }
 }
 
-// Like a card's story, a pack's text stays with the server until it is unlocked.
+// Like a card's story, a pack's text stays with the server until it is unlocked,
+// or read through a link shared by someone who has (utils/shareKey.js).
 export async function getPack(req, res, next) {
   try {
     const [live, collected] = await Promise.all([livePacks('-description'), collectedIds(req.user?._id)]);
     const pack = live.find(p => p.slug === req.params.slug);
     if (!pack) return res.status(404).json({ message: 'Pack not found' });
     const status = packStatus(pack, collected, recordOf(req.user, pack.slug));
+    const gifted = !status.unlocked && isShareKey(pack.slug, req.query.gift, 'pack');
     res.json({
       ...summary(pack, status),
-      description: status.unlocked ? pack.description : storyTeaser(pack.description),
-      storyLocked: !status.unlocked,
+      description: status.unlocked || gifted ? pack.description : storyTeaser(pack.description),
+      storyLocked: !status.unlocked && !gifted,
+      ...(status.unlocked ? { shareKey: shareKey(pack.slug, 'pack') } : null),
+      ...(gifted ? { storyGift: true } : null),
       members: pack.docs.map(d => ({ ...d, unlocked: collected.has(String(d._id)) })),
     });
   } catch (err) {

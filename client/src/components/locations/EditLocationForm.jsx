@@ -108,7 +108,7 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
         rarity:         form.rarity,
         // Uncollected card: the server only sent a preview of the story and
         // won't take a new one, so leave the story out (cover, names etc. still save).
-        ...(location.storyLocked ? {} : { description: { en: form.descEn, cz: form.descCz, zh: form.descZh } }),
+        ...(location.storyLocked || location.storyGift ? {} : { description: { en: form.descEn, cz: form.descCz, zh: form.descZh } }),
       });
       let updated = res.data;
       if (coverFile) {
@@ -222,7 +222,7 @@ export default function EditLocationForm({ location, onClose, onUpdated }) {
               <input className="px-input" name="wikipediaUrl" value={form.wikipediaUrl} onChange={handle} type="url" placeholder="https://en.wikipedia.org/wiki/..." />
             </div>
 
-            {location.storyLocked ? (
+            {location.storyLocked || location.storyGift ? (
               <p className="form-label" style={{ color: 'var(--text-muted)' }}>Description: collect this card to edit its story.</p>
             ) : (<>
             <div className="form-group">

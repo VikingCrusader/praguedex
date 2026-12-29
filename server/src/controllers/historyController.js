@@ -192,6 +192,25 @@ export function clearHistoryCache() {
   eventStore = null;
 }
 
+// What a shared link's preview needs (client/api/share.mjs): title, hook line
+// and picture of one card, without the whole timeline.
+export async function getHistoryEventPreview(req, res, next) {
+  try {
+    const lang = LANGS.includes(req.query.lang) ? req.query.lang : 'en';
+    const { events } = await getCachedPayload(lang);
+    const event = events.find(e => e.slug === req.params.slug);
+    if (!event) return res.status(404).json({ code: 'eventNotFound', message: 'Event not found' });
+    res.json({
+      slug: event.slug,
+      title: event.title?.[lang] ?? '',
+      hookLine: event.hookLine?.[lang] ?? '',
+      image: event.images?.[0] ?? null,
+    });
+  } catch (err) {
+    next(err);
+  }
+}
+
 export async function getHistoryEvents(req, res, next) {
   try {
     const lang = LANGS.includes(req.query.lang) ? req.query.lang : 'all';

@@ -10,6 +10,7 @@ import { RARITY_LABEL, RARITY_ICON, RARITY_VAR } from '../../utils/rarity';
 import { LABEL_DEFINITIONS } from '../../utils/pixelArtMap';
 import { achField, formatPercent, formatAchDate, SHOW_UNLOCK_RATE } from '../../utils/achievementText';
 import AchievementIcon from './AchievementIcon';
+import ShareButton from '../shared/ShareButton';
 
 // The History Timeline's first event, which links a Secret card (Pičhora).
 const SECRET_HISTORY_EVENT = 'early-history';
@@ -232,6 +233,7 @@ export default function AchievementModal({ achievement: ach, onClose }) {
             ? <span className="ach-modal__date">{t('ach.unlockedOn', { date: formatAchDate(ach.unlockedAt, lang) })}</span>
             : <span>{t('common.locked')}</span>}
           {SHOW_UNLOCK_RATE && ach.unlockRate != null && <span>{t('ach.rate', { pct: formatPercent(ach.unlockRate, lang) })}</span>}
+          <ShareButton className="detail-wiki" kind="achievement" slug={ach.id} title={text('name')} />
         </div>
         {ach.historyEvents?.length > 0 && (
           <div className="ach-modal__section ach-modal__history">

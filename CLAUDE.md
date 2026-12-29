@@ -18,7 +18,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | Area guides | `docs/area-guides.md`, missing places `docs/missing-landmarks.md` |
 | Treasure Hunt | `docs/treasure-hunt.md` |
 | Guide pictures | `docs/guide-illustrations.md` |
-| Frontend pages and components (Explore, Map, Guide, profile, showcase, detail windows, page turns, fonts, covers, PWA, consent) | `docs/frontend-ui.md` |
+| Frontend pages and components (Explore, Map, Guide, profile, showcase, detail windows, page turns, sharing, fonts, covers, PWA, consent) | `docs/frontend-ui.md` |
 | Traditional Chinese (繁體): conversion, Taiwanese words, the check after new content | `docs/zh-traditional.md` |
 | Story locking, admin-only edits, DB round trips, the card catalog | `docs/backend-notes.md` |
 
@@ -75,7 +75,7 @@ Express with ES modules. Route groups:
 **Key patterns:**
 - Location slugs are the canonical identifier throughout (not `_id`). All routes are `:slug`-based.
 - `GET /api/locations` excludes `description`. `GET /api/locations/:slug` includes it and lazily generates missing languages with Gemini (saves and returns in the same request).
-- **Stories are only for those who collected the card:** for anyone who hasn't checked in there (and didn't add it), the server cuts `description` to a teaser and sets `storyLocked: true`. Details in `docs/backend-notes.md`.
+- **Stories are only for those who collected the card:** for anyone who hasn't checked in there (and didn't add it), the server cuts `description` to a teaser and sets `storyLocked: true`. The one exception is a link shared by a collector (`gift`, see "Sharing" in `docs/frontend-ui.md`). Details in `docs/backend-notes.md`.
 - **Database round trips:** start independent queries together (`Promise.all`), reuse loaded lists, use `batchSize(BIG_BATCH)` on big finds. Cards come from the in-memory catalog (`services/locationCatalog.js`, `withLocations` instead of `populate('location')`); its objects are shared between requests, never mutate them. Details in `docs/backend-notes.md`.
 - GPS distance validation is in the checkin controller; skipped in `NODE_ENV=development`.
 - **Treasure Hunt (寻宝)** on `/treasure-hunt`: **read `docs/treasure-hunt.md` before changing anything about the hunt** (the rules' clue table and `utils/huntRules.js` must mirror the server constants; don't tune it toward quick or easy).

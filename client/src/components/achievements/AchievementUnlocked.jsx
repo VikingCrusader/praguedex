@@ -6,6 +6,7 @@ import { ACHIEVEMENTS_UNLOCKED_EVENT } from '../../utils/achievementEvents';
 import { achField } from '../../utils/achievementText';
 import { playAchievementSound } from '../../utils/sound';
 import AchievementIcon from './AchievementIcon';
+import ShareButton from '../shared/ShareButton';
 
 // The "achievement unlocked" moment (2026-11-02, user's call: stronger than
 // the level-up). A gold flash over the whole screen, then a banner that
@@ -27,6 +28,7 @@ export default function AchievementUnlocked() {
   const [queue, setQueue] = useState([]);
   const [current, setCurrent] = useState(null);
   const [leaving, setLeaving] = useState(false);
+  const [clock, setClock] = useState(0); // sharing starts the time on screen again
   const timers = useRef([]);
   // Ids already announced this session: a response repeated (e.g. /auth/me
   // fetched twice) must not bring the same banner back.
@@ -67,7 +69,7 @@ export default function AchievementUnlocked() {
     if (!current) return;
     const id = setTimeout(dismiss, SHOW_MS);
     return () => clearTimeout(id);
-  }, [current]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [current, clock]); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!current) return null;
 
@@ -97,6 +99,7 @@ export default function AchievementUnlocked() {
           <div className="ach-unlock__label">🏆 {t('ach.unlockedBanner')}{current.xp > 0 && <span className="ach-unlock__xp"> · +{current.xp} XP</span>}</div>
           <div className="ach-unlock__name">{convert(achField(current, 'name', lang))}</div>
           {current.flavor && <div className="ach-unlock__flavor">{convert(achField(current, 'flavor', lang))}</div>}
+          <ShareButton className="px-btn px-btn--outline px-btn--sm ach-unlock__share" kind="achievement" slug={current.id} title={convert(achField(current, 'name', lang))} onShare={() => setClock(n => n + 1)} />
         </div>
         <button
           type="button"
@@ -104,7 +107,7 @@ export default function AchievementUnlocked() {
           aria-label="✕"
           onClick={(e) => { e.stopPropagation(); dismiss(); }}
         >✕</button>
-        <div className="ach-unlock__timer" style={{ animationDuration: `${SHOW_MS}ms` }} aria-hidden="true" />
+        <div key={clock} className="ach-unlock__timer" style={{ animationDuration: `${SHOW_MS}ms` }} aria-hidden="true" />
       </div>
     </div>
   );

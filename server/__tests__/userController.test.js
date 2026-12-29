@@ -987,3 +987,11 @@ describe('GET /api/user/explorers/:username', () => {
     }
   });
 });
+
+describe('GET /api/user/achievements/:id', () => {
+  test('returns the preview of one achievement in the language asked for', async () => {
+    const res = await request(app).get('/api/user/achievements/first_step?lang=zh');
+    expect(res.body).toEqual({ id: 'first_step', name: '第一步', flavor: '千里之行，始于第一张卡。', image: '/achievements/first_step.webp' });
+    expect((await request(app).get('/api/user/achievements/nope')).status).toBe(404);
+  });
+});

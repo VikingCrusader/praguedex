@@ -61,6 +61,24 @@ describe('card packs', () => {
     expect((await User.findById(user._id)).packs).toHaveLength(1);
   });
 
+  test('a link shared by someone who unlocked the pack opens its whole text', async () => {
+    await seedMembers();
+    const { token } = await createAuthedUser();
+    expect((await request(app).get('/api/packs/vysehrad').set(...auth(token))).body.shareKey).toBeUndefined();
+    let last;
+    for (const slug of members.slice(0, 3)) last = await checkIn(token, slug);
+    const { shareKey } = (await request(app).get('/api/packs/vysehrad').set(...auth(token))).body;
+    expect(last.body.newPacks[0].shareKey).toBe(shareKey);
+    expect((await request(app).get(`/api/locations/${members[2]}`).set(...auth(token))).body.shareKey).toBe(last.body.card.shareKey);
+    const gifted = (await request(app).get('/api/packs/vysehrad').query({ gift: shareKey })).body;
+    expect(gifted).toMatchObject({ unlocked: false, storyLocked: false, storyGift: true });
+    expect(gifted.description.en).toBe(PACK.description.en);
+    expect(gifted.shareKey).toBeUndefined();
+    // A card's key (here of a card in the pack) doesn't open a pack.
+    const card = (await request(app).get(`/api/locations/${members[0]}`).set(...auth(token))).body;
+    expect((await request(app).get('/api/packs/vysehrad').query({ gift: card.shareKey })).body.storyLocked).toBe(true);
+  });
+
   test('the last card pays by the number of cards', async () => {
     await seedMembers();
     const { token } = await createAuthedUser();

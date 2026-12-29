@@ -4,6 +4,7 @@ import { CHECKIN_REWARD_EVENT } from '../../utils/achievementEvents';
 import { achField } from '../../utils/achievementText';
 import { getLocName } from '../../utils/locName';
 import AchievementIcon from '../achievements/AchievementIcon';
+import ShareButton from './ShareButton';
 import { getLocalCoverPath, toThumbPath } from '../../utils/localCover';
 import { lockClosedIcon } from '../../utils/rarity';
 import { levelTitle } from '../../utils/langLocale';
@@ -43,6 +44,7 @@ export default function CheckInReward() {
   const convert = useConvert();
   const [reward, setReward] = useState(null);
   const [leaving, setLeaving] = useState(false);
+  const [clock, setClock] = useState(0); // sharing starts the time on screen again
   const leaveTimer = useRef(null);
 
   useEffect(() => {
@@ -73,12 +75,12 @@ export default function CheckInReward() {
       if (left <= 0) { clearInterval(id); dismiss(); }
     }, 200);
     return () => clearInterval(id);
-  }, [reward?.key]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [reward?.key, clock]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useEffect(() => () => clearTimeout(leaveTimer.current), []);
 
   if (!reward) return null;
-  const { xpEarned, levelInfo, achievementGains = [], moreAchievementGains = 0, packProgress = [] } = reward;
+  const { xpEarned, levelInfo, achievementGains = [], moreAchievementGains = 0, packProgress = [], card } = reward;
   const levelTitleText = levelInfo ? levelTitle(levelInfo, lang) : null;
 
   return (
@@ -153,6 +155,17 @@ export default function CheckInReward() {
               );
             })}
           </div>
+        )}
+
+        {card && (
+          <ShareButton
+            className="px-btn px-btn--outline px-btn--sm ci-reward__share"
+            kind="card"
+            slug={card.slug}
+            title={convert(getLocName(card, lang))}
+            gift={card.shareKey}
+            onShare={() => setClock(n => n + 1)}
+          />
         )}
       </div>
     </div>

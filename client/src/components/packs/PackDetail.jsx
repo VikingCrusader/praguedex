@@ -16,6 +16,7 @@ import AreaGuideModal from '../locations/AreaGuideModal';
 import TagButton from '../locations/TagInfo';
 import { PackAreaLine } from '../locations/DistrictLine';
 import PackCard from './PackCard';
+import ShareButton from '../shared/ShareButton';
 
 // One pack with this player's progress; null until it (not the previous one) has
 // arrived. `refresh`: fetch again when it changes.
@@ -119,8 +120,10 @@ function PackBody({ pack, onOpenCard, onGuide, artOnly = false, cardsReady = tru
               </div>
             </div>
           )}
-          <p className="pack-detail__hint">{convert(hint)}</p>
+          {!pack.storyGift && <p className="pack-detail__hint">{convert(hint)}</p>}
           {paragraphs.map((para, i) => <p key={i} className="detail-desc pack-detail__para">{convert(para)}</p>)}
+          {pack.storyGift && <p className="detail-desc pack-detail__para" style={{ color: 'var(--text-muted)' }}>{t('share.packGift')}</p>}
+          <ShareButton className="detail-wiki" kind="pack" slug={pack.slug} title={name} gift={pack.shareKey} />
         </div>
       </div>
       <h3 className="px-title pack-detail__cards-title">{convert(t('pack.cards'))}</h3>

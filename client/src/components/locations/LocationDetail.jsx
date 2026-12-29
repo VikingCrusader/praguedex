@@ -18,6 +18,7 @@ import EditLocationForm from "./EditLocationForm";
 import DistrictLine, { descriptiveLabels } from "./DistrictLine";
 import TagButton from "./TagInfo";
 import PackLinks from "../packs/PackLinks";
+import ShareButton from "../shared/ShareButton";
 import CardAchievements from "./CardAchievements";
 import {
   RARITY_VAR,
@@ -124,7 +125,7 @@ export default function LocationDetail({
       setCheckInResult(res.data);
       // The server only sent a preview of the story until now: fetch it whole.
       loadLocation(slug, { fresh: true })
-        .then((r) => setLoc((prev) => ({ ...prev, description: r.description, storyLocked: r.storyLocked })))
+        .then((r) => setLoc((prev) => ({ ...prev, description: r.description, storyLocked: r.storyLocked, shareKey: r.shareKey })))
         .catch(() => {});
       applyProgress(res.data.levelInfo, res.data.totalXP);
       onCheckIn(slug, res.data); // update grid immediately
@@ -620,7 +621,7 @@ export default function LocationDetail({
                 const showCount =
                   paras.length <= 3 || firstEnWords > 20 ? 1 : 2;
                 // storyLocked: the server already cut it to the preview.
-                const visible = loc.unlocked || loc.storyLocked
+                const visible = loc.unlocked || loc.storyLocked || loc.storyGift
                   ? paras
                   : paras.slice(0, showCount);
                 return (
@@ -637,7 +638,12 @@ export default function LocationDetail({
                         {para}
                       </p>
                     ))}
-                    {!loc.unlocked &&
+                    {!loc.unlocked && loc.storyGift && (
+                      <p className="detail-desc" style={{ color: "var(--text-muted)" }}>
+                        {t("share.storyGift")}
+                      </p>
+                    )}
+                    {!loc.unlocked && !loc.storyGift &&
                       (TEASER[lang] || TEASER.en).map((line, i, arr) => (
                         <p
                           key={i}
@@ -756,18 +762,19 @@ export default function LocationDetail({
                 </p>
               )}
 
-              {!checkInResult && (user || loc.createdAt) && (
-                <div
-                  style={{
-                    display: "flex",
-                    justifyContent: user ? "space-between" : "flex-end",
-                    alignItems: "center",
-                    marginTop: 16,
-                    paddingTop: 12,
-                    borderTop: "1px solid var(--divider, #222)",
-                  }}
-                >
-                  {user?.isAdmin && (
+              <div
+                style={{
+                  display: "flex",
+                  justifyContent: "space-between",
+                  alignItems: "center",
+                  gap: 10,
+                  marginTop: 16,
+                  paddingTop: 12,
+                  borderTop: "1px solid var(--divider, #222)",
+                }}
+              >
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                  {user?.isAdmin && !checkInResult && (
                     <button
                       className="px-btn px-btn--outline px-btn--sm"
                       onClick={() => setShowEdit(true)}
@@ -776,7 +783,16 @@ export default function LocationDetail({
                       Edit
                     </button>
                   )}
-                  {loc.createdAt && (
+                  <ShareButton
+                    className="px-btn px-btn--outline px-btn--sm"
+                    kind="card"
+                    slug={loc.slug}
+                    title={locName}
+                    gift={loc.shareKey}
+                    disabled={!full}
+                  />
+                </div>
+                  {!checkInResult && loc.createdAt && (
                     <span
                       style={{
                         fontSize: 13,
@@ -787,8 +803,7 @@ export default function LocationDetail({
                       {`${t("detail.added")}${lang === "zh" ? "" : " "}${t("detail.at")}${lang === "zh" ? "" : " "}${formatDate(loc.createdAt)}`}
                     </span>
                   )}
-                </div>
-              )}
+              </div>
             </div>
           </>
         ) : null}

@@ -196,3 +196,12 @@ test('a background card lists the events it hangs on, leaving out those that do 
   expect(bySlug['an-unlisted-aside'].attachedTo).toBeUndefined();
   expect(bySlug['mongol-invasion-1241'].attachedTo).toBeUndefined();
 });
+
+describe('GET /api/history/:slug', () => {
+  test('returns the preview of one event in the language asked for', async () => {
+    await createEvent({ images: ['/history/libuse.webp'] });
+    const res = await request(app).get('/api/history/libuse-prophecy?lang=zh');
+    expect(res.body).toEqual({ slug: 'libuse-prophecy', title: '莉布谢的预言', hookLine: 'hook', image: '/history/libuse.webp' });
+    expect((await request(app).get('/api/history/nothing-here')).status).toBe(404);
+  });
+});

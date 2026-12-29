@@ -313,6 +313,9 @@
 .pack-open__name { color: #fff; font-size: 30px; margin: 2px 0; }
 .pack-open__xp { color: var(--pack-gold); font-size: 22px; margin-bottom: 12px; }
 .pack-open__go { min-width: 170px; }
+/* On the dark overlay in both themes. */
+.pack-open .pack-open__share { margin-left: 10px; color: #fff; border-color: var(--pack-gold); background: transparent; box-shadow: none; }
+.area-guide__share { margin-top: 18px; }
 
 @media (prefers-reduced-motion: reduce) {
   .pack-open, .pack-open__pack, .pack-open__text { animation: none; }

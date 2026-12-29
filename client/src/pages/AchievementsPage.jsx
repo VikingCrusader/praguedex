@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { userAPI } from '../services/api';
 import { useAuth } from '../context/AuthContext';
 import { pageCache, pageKey } from '../utils/pageCache';
@@ -76,6 +76,15 @@ export default function AchievementsPage() {
       .then(res => { pageCache.set(key, res.data); setData(res.data); })
       .catch(() => setFailed(true));
   }, [user]);
+
+  // A shared achievement (utils/shareLink.js) opens once the list is in.
+  const [params, setParams] = useSearchParams();
+  const sharedId = params.get('achievement');
+  useEffect(() => {
+    if (!sharedId || !data) return;
+    setOpen(data.achievements.find(a => a.id === sharedId) ?? null);
+    setParams({}, { replace: true });
+  }, [sharedId, data]); // eslint-disable-line react-hooks/exhaustive-deps
 
   useRowsEntrance(pageRef, !!data && !failed);
 

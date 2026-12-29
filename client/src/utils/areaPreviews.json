@@ -1,0 +1,2441 @@
+{
+ "district": {
+  "praha-1": {
+   "title": {
+    "en": "Prague 1",
+    "cz": "Praha 1",
+    "zh": "布拉格1区",
+    "de": "Prag 1"
+   },
+   "text": {
+    "en": "Prague 1 is the city's shop window, and also its strangest place to live. It takes in the Old Town, the Lesser Town, Hradčany, Josefov and the northern half of the New Town, plus small corners of Vinohrady and Holešovice",
+    "cz": "Praha 1 je výkladní skříň města a zároveň jeho nejpodivnější místo k bydlení. Patří k ní Staré Město, Malá Strana, Hradčany, Josefov a severní polovina Nového Města, k tomu malé cípy Vinohrad a Holešovic. Na něco málo př",
+    "zh": "1区是布拉格的门面，也是全城最奇怪的一个居住区。它下辖老城、小城、城堡区、约瑟夫城和新城的北半部，维诺赫拉迪和霍莱绍维采也各有一小块边角划在区内。总面积五平方公里多，常住居民只有三万左右，白天涌进来的上班族和游客却是这个数字的好多倍。",
+    "de": "Prag 1 ist das Schaufenster der Stadt und zugleich ihr seltsamster Wohnort. Dazu gehören die Altstadt, die Kleinseite, Hradčany, Josefov und die nördliche Hälfte der Neustadt, außerdem kleine Ecken von Vinohrady und Hole"
+   },
+   "landmarks": []
+  },
+  "praha-2": {
+   "title": {
+    "en": "Prague 2",
+    "cz": "Praha 2",
+    "zh": "布拉格2区",
+    "de": "Prag 2"
+   },
+   "text": {
+    "en": "Prague 2 is the smallest of the numbered districts, just over four square kilometres, yet more than fifty thousand people are squeezed into it. It is stitched together from the southern half of the New Town, Vyšehrad, th",
+    "cz": "Praha 2 je nejmenší z číslovaných obvodů, má jen něco přes čtyři kilometry čtvereční, a přesto se do ní vejde přes padesát tisíc lidí. Je poskládaná z jižní poloviny Nového Města, Vyšehradu, západní poloviny Vinohrad a k",
+    "zh": "2区是编号城区里最小的，只有四平方公里出头，却挤了五万多人。它由新城的南半部、维谢赫拉德、维诺赫拉迪的西半部和努斯莱的一角拼成。",
+    "de": "Prag 2 ist der kleinste der nummerierten Bezirke, gerade mal gut vier Quadratkilometer, und doch drängen sich hier mehr als fünfzigtausend Menschen. Zusammengenäht ist er aus der südlichen Hälfte der Neustadt, Vyšehrad, "
+   },
+   "landmarks": []
+  },
+  "praha-3": {
+   "title": {
+    "en": "Prague 3",
+    "cz": "Praha 3",
+    "zh": "布拉格3区",
+    "de": "Prag 3"
+   },
+   "text": {
+    "en": "Prague 3 is essentially Žižkov plus the eastern half of Vinohrady, home to more than seventy thousand people. The whole district sprawls over a ridge and several steep slopes, and cyclists sigh when they mention it.",
+    "cz": "Praha 3 je v podstatě Žižkov plus východní polovina Vinohrad a žije v ní přes sedmdesát tisíc lidí. Celý obvod se rozkládá na hřbetu a několika prudkých svazích a cyklisté při zmínce o něm vzdychají.",
+    "zh": "3区基本上就是日什科夫，外加维诺赫拉迪的东半部，住着七万多人。它整个趴在一道山脊和几道陡坡上，街道上坡下坡，骑自行车的人提起它都会叹气。",
+    "de": "Prag 3 ist im Grunde Žižkov plus die östliche Hälfte von Vinohrady, Heimat von mehr als siebzigtausend Menschen. Der ganze Bezirk zieht sich über einen Bergrücken und mehrere steile Hänge, und Radfahrer seufzen, wenn sie"
+   },
+   "landmarks": []
+  },
+  "praha-4": {
+   "title": {
+    "en": "Prague 4",
+    "cz": "Praha 4",
+    "zh": "布拉格4区",
+    "de": "Prag 4"
+   },
+   "text": {
+    "en": "Prague 4 is the city's most populous district, around 130,000 people, practically a mid-sized town of its own. It takes in Nusle, Braník, Podolí, Krč, Michle, Hodkovičky, Lhotka and part of Záběhlice, plus Kunratice in t",
+    "cz": "Praha 4 je nejlidnatější obvod města, žije tu kolem 130 tisíc lidí, tedy skoro jako ve středně velkém městě. Patří k ní Nusle, Braník, Podolí, Krč, Michle, Hodkovičky, Lhotka a část Záběhlic, a na jihu ještě Kunratice, k",
+    "zh": "4区是布拉格人口最多的城区，十三万人左右，几乎是一座中等城市。它下辖努斯莱、布拉尼克、波多利、克尔奇、米赫莱、霍德科维奇基、洛特卡和扎别赫利采的一部分，再加上南边自成一个小镇的昆拉蒂采。",
+    "de": "Prag 4 ist der bevölkerungsreichste Bezirk der Stadt, rund 130.000 Menschen, praktisch eine eigene Mittelstadt. Dazu gehören Nusle, Braník, Podolí, Krč, Michle, Hodkovičky, Lhotka und ein Teil von Záběhlice, außerdem im "
+   },
+   "landmarks": []
+  },
+  "praha-5": {
+   "title": {
+    "en": "Prague 5",
+    "cz": "Praha 5",
+    "zh": "布拉格5区",
+    "de": "Prag 5"
+   },
+   "text": {
+    "en": "Prague 5 has two faces. By the river is Smíchov: a transport hub, shopping centres, office buildings and a brewery, busy from morning to night. Climb west up the hill and you are in another world: the villas and slopes o",
+    "cz": "Praha 5 má dvě tváře. U řeky je Smíchov: dopravní uzel, obchodní centra, kancelářské budovy a pivovar, ruch od rána do noci. Vystoupejte na západ do kopce a jste v jiném světě: vily a svahy Košíř a Motola, velké sídliště",
+    "zh": "5区有两张脸。河边是斯米霍夫：交通枢纽、购物中心、写字楼和啤酒厂，一天到晚人来人往。往西一上坡就是另一个世界：科希热和摩托尔的别墅和山坡，巴兰多夫悬崖顶上的大型住宅区，赫卢博切皮、伊诺尼采和拉德利采的老村子，以及一片石灰岩峡谷。再往西南，斯利韦内茨和霍利涅还带着几分农村的样子。",
+    "de": "Prag 5 hat zwei Gesichter. Am Fluss liegt Smíchov: Verkehrsknoten, Einkaufszentren, Bürogebäude und eine Brauerei, von morgens bis abends betriebsam. Steig westwärts den Hügel hinauf, und du bist in einer anderen Welt: d"
+   },
+   "landmarks": []
+  },
+  "praha-6": {
+   "title": {
+    "en": "Prague 6",
+    "cz": "Praha 6",
+    "zh": "布拉格6区",
+    "de": "Prag 6"
+   },
+   "text": {
+    "en": "Prague 6 is the largest of the numbered districts by area, over forty square kilometres with about a hundred thousand people, and it has traditionally been seen as the most respectable district in the city. It takes in D",
+    "cz": "Praha 6 je rozlohou největší z číslovaných obvodů, má přes čtyřicet kilometrů čtverečních a kolem sta tisíc obyvatel, a tradičně platí za nejsolidnější obvod města. Patří k ní Dejvice, Bubeneč, Břevnov, Střešovice, Liboc",
+    "zh": "6区是编号城区里面积最大的，四十多平方公里，住着十万人左右，传统上也是布拉格公认最体面的一个区。它下辖德伊维采、布贝内奇、布热夫诺夫、什特雷绍维采、利博茨、鲁津、韦莱斯拉温、沃科维采、塞德莱茨，城堡区也有一角在区内，边缘还有苏赫多尔、利索拉耶、内布希采、前科帕尼纳这几个小村子。",
+    "de": "Prag 6 ist flächenmäßig der größte der nummerierten Bezirke, über vierzig Quadratkilometer mit etwa hunderttausend Menschen, und gilt traditionell als der respektabelste Bezirk der Stadt. Dazu gehören Dejvice, Bubeneč, B"
+   },
+   "landmarks": []
+  },
+  "praha-7": {
+   "title": {
+    "en": "Prague 7",
+    "cz": "Praha 7",
+    "zh": "布拉格7区",
+    "de": "Prag 7"
+   },
+   "text": {
+    "en": "Prague 7 sits almost entirely inside one big bend of the Vltava, with water on three sides, like a peninsula. It takes in Holešovice, the eastern half of Bubeneč and Troja across the river, plus a corner of Libeň, and ab",
+    "cz": "Praha 7 leží skoro celá v jednom velkém meandru Vltavy, ze tří stran obklopená vodou jako poloostrov. Patří k ní Holešovice, východní polovina Bubenče a Troja na druhém břehu, k tomu kousek Libně, a žije tu kolem pětačty",
+    "zh": "7区几乎整个被伏尔塔瓦河的一个大河湾抱着，三面是水，像一座半岛。它下辖霍莱绍维采、布贝内奇的东半部和对岸的特罗亚，利本也有一角在区内，住着四万五千人左右。南边是高高的莱特纳高地，北边是斯特罗莫夫卡公园，河对岸有动物园、植物园和葡萄园。",
+    "de": "Prag 7 liegt fast vollständig in einer großen Schleife der Moldau, auf drei Seiten von Wasser umgeben wie eine Halbinsel. Dazu gehören Holešovice, die östliche Hälfte von Bubeneč und Troja auf der anderen Flussseite, auß"
+   },
+   "landmarks": []
+  },
+  "praha-8": {
+   "title": {
+    "en": "Prague 8",
+    "cz": "Praha 8",
+    "zh": "布拉格8区",
+    "de": "Prag 8"
+   },
+   "text": {
+    "en": "Prague 8 is long, reaching from the edge of the centre all the way to the northern edge of the city, and with over a hundred thousand residents it has a bit of every kind of Prague. In the south is Karlín, an old riversi",
+    "cz": "Praha 8 je dlouhá, táhne se od okraje centra až k severní hranici města a se svými víc než sto tisíci obyvateli má od každé podoby Prahy něco. Na jihu je Karlín, stará průmyslová čtvrť u řeky, dnes plná kanceláří a loftů",
+    "zh": "8区很长，从市中心的边上一路伸到城市的北缘，十万多人住在里面，什么样的布拉格都有一点。南边是卡林，河边的老工业区如今满是写字楼和阁楼公寓；中间是利本，有老街、老桥和老酒馆；北边的高地上是科贝利西、博赫尼采和齐米采的大片住宅区，再往外是达布利采、下哈布里、布热吉涅韦斯几个小村子。",
+    "de": "Prag 8 ist lang, es reicht vom Rand des Zentrums bis an den Nordrand der Stadt, und mit über hunderttausend Einwohnern hat es von jeder Art Prag ein bisschen. Im Süden liegt Karlín, ein altes Industrieviertel am Fluss, h"
+   },
+   "landmarks": []
+  },
+  "praha-9": {
+   "title": {
+    "en": "Prague 9",
+    "cz": "Praha 9",
+    "zh": "布拉格9区",
+    "de": "Prag 9"
+   },
+   "text": {
+    "en": "Prague 9 is the old industrial heart of the city's north-east, home to about sixty thousand people. It takes in Vysočany, Prosek, Střížkov and parts of Libeň, Hloubětín and Hrdlořezy.",
+    "cz": "Praha 9 je staré průmyslové srdce severovýchodu města a žije tu kolem šedesáti tisíc lidí. Patří k ní Vysočany, Prosek, Střížkov a části Libně, Hloubětína a Hrdlořez.",
+    "zh": "9区是布拉格东北边的老工业心脏，住着六万人左右。它下辖维索恰尼、普罗塞克、斯特日日科夫，以及利本、赫罗贝京和赫尔德洛热齐的一部分。",
+    "de": "Prag 9 ist das alte industrielle Herz des Prager Nordostens, Heimat von etwa sechzigtausend Menschen. Dazu gehören Vysočany, Prosek, Střížkov und Teile von Libeň, Hloubětín und Hrdlořezy."
+   },
+   "landmarks": []
+  },
+  "praha-10": {
+   "title": {
+    "en": "Prague 10",
+    "cz": "Praha 10",
+    "zh": "布拉格10区",
+    "de": "Prag 10"
+   },
+   "text": {
+    "en": "Prague 10 is one of the city's most populous districts, around 110,000 people, reaching from the eastern edge of Vinohrady to the south-east of the city. It takes in Vršovice, Strašnice, Malešice and parts of Záběhlice, ",
+    "cz": "Praha 10 patří k nejlidnatějším obvodům města, žije tu kolem 110 tisíc lidí a táhne se od východního okraje Vinohrad až na jihovýchod města. Patří k ní Vršovice, Strašnice, Malešice a části Záběhlic, Michle a Vinohrad.",
+    "zh": "10区是布拉格人口最多的城区之一，十一万人左右，从维诺赫拉迪的东边一直伸到城市的东南。它下辖弗尔绍维采、斯特拉什尼采、马莱谢采，以及扎别赫利采、米赫莱和维诺赫拉迪的一部分。",
+    "de": "Prag 10 ist einer der bevölkerungsreichsten Bezirke der Stadt, rund 110.000 Menschen, und reicht vom Ostrand von Vinohrady bis in den Südosten der Stadt. Dazu gehören Vršovice, Strašnice, Malešice und Teile von Záběhlice"
+   },
+   "landmarks": []
+  },
+  "praha-11": {
+   "title": {
+    "en": "Prague 11",
+    "cz": "Praha 11",
+    "zh": "布拉格11区",
+    "de": "Prag 11"
+   },
+   "text": {
+    "en": "Prague 11 is essentially Jižní Město, \"South Town\", the largest housing estate in the Czech Republic, where about eighty thousand people live in rows of tower blocks. It takes in Chodov and Háje, plus the small villages ",
+    "cz": "Praha 11 je v podstatě Jižní Město, největší sídliště v Česku, kde v řadách panelových domů žije kolem osmdesáti tisíc lidí. Patří k ní Chodov a Háje a na okraji města malé obce Křeslice, Šeberov a Újezd u Průhonic.",
+    "zh": "11区几乎就是「南城」，捷克最大的住宅区，八万人左右住在一栋栋高楼里。它下辖霍多夫和哈耶，以及城市边缘的克热斯利采、舍贝罗夫和普鲁霍尼采旁乌耶兹德几个小村子。",
+    "de": "Prag 11 ist im Grunde Jižní Město, die „Südstadt“, die größte Plattenbausiedlung Tschechiens, in der etwa achtzigtausend Menschen in Reihen von Hochhäusern leben. Dazu gehören Chodov und Háje sowie die kleinen Dörfer Kře"
+   },
+   "landmarks": []
+  },
+  "praha-12": {
+   "title": {
+    "en": "Prague 12",
+    "cz": "Praha 12",
+    "zh": "布拉格12区",
+    "de": "Prag 12"
+   },
+   "text": {
+    "en": "Prague 12 lies in the south of the city on the right bank of the Vltava. It takes in Modřany, Komořany, Cholupice, Točná and Kamýk, plus Libuš and Písnice, more than sixty thousand people in all. By the river are flat ol",
+    "cz": "Praha 12 leží na jihu města na pravém břehu Vltavy. Patří k ní Modřany, Komořany, Cholupice, Točná a Kamýk, k tomu Libuš a Písnice, dohromady přes šedesát tisíc lidí. U řeky jsou rovinaté staré vesnice a cyklostezky, nah",
+    "zh": "12区在布拉格的南边，伏尔塔瓦河的右岸，下辖莫德扎尼、科莫尔扎尼、霍卢皮采、托奇纳和卡米克，再加上利布什和皮斯尼采，六万多人。河边是平坦的老村子和自行车道，高处是莫德扎尼的大型住宅区，再往南就是田野、树林和几个小村子。",
+    "de": "Prag 12 liegt im Süden der Stadt am rechten Moldauufer. Dazu gehören Modřany, Komořany, Cholupice, Točná und Kamýk sowie Libuš und Písnice, insgesamt mehr als sechzigtausend Menschen. Am Fluss liegen flache alte Dörfer u"
+   },
+   "landmarks": []
+  },
+  "praha-13": {
+   "title": {
+    "en": "Prague 13",
+    "cz": "Praha 13",
+    "zh": "布拉格13区",
+    "de": "Prag 13"
+   },
+   "text": {
+    "en": "Prague 13 is \"South-West Town\", centred on Stodůlky and its housing estates of Lužiny, Nové Butovice and Velká Ohrada, plus Třebonice and, further west, Řeporyje and Zadní Kopanina, more than sixty thousand people in all",
+    "cz": "Praha 13 je Jihozápadní Město se Stodůlkami a jejich sídlišti Lužiny, Nové Butovice a Velká Ohrada, k tomu Třebonice a dál na západ Řeporyje a Zadní Kopanina, dohromady přes šedesát tisíc lidí. Patří k posledním velkým p",
+    "zh": "13区是布拉格西南的「西南城」，以斯托杜尔基为中心，包括卢日尼、新布托维采、大欧赫拉达这些住宅区，再加上特热博尼采和西边的热波里耶、后科帕尼纳，住着六万多人。它是布拉格最后一批大型住宅区之一，1980年代才建成，地铁B线把它和市中心连了起来。",
+    "de": "Prag 13 ist die „Südwest-Stadt“, mit Stodůlky und seinen Plattenbausiedlungen Lužiny, Nové Butovice und Velká Ohrada im Zentrum, dazu Třebonice und weiter westlich Řeporyje und Zadní Kopanina, insgesamt mehr als sechzigt"
+   },
+   "landmarks": []
+  },
+  "praha-14": {
+   "title": {
+    "en": "Prague 14",
+    "cz": "Praha 14",
+    "zh": "布拉格14区",
+    "de": "Prag 14"
+   },
+   "text": {
+    "en": "Prague 14 lies in the north-east of the city and takes in Černý Most, Hloubětín, Kyje, Hostavice and, further out, Dolní Počernice, more than forty thousand people in all. Černý Most is one of Prague's youngest large hou",
+    "cz": "Praha 14 leží na severovýchodě města a patří k ní Černý Most, Hloubětín, Kyje, Hostavice a dál venku Dolní Počernice, dohromady přes čtyřicet tisíc lidí. Černý Most patří k nejmladším velkým pražským sídlištím a končí tu",
+    "zh": "14区在城东北，下辖黑桥、赫罗贝京、基耶、霍斯塔维采，以及外面的下波切尔尼采，四万多人。黑桥是布拉格最年轻的大型住宅区之一，地铁B线的东端就在这里；老的赫罗贝京和基耶还留着村子的教堂和池塘。",
+    "de": "Prag 14 liegt im Nordosten der Stadt und umfasst Černý Most, Hloubětín, Kyje, Hostavice und weiter draußen Dolní Počernice, insgesamt mehr als vierzigtausend Menschen. Černý Most ist eine der jüngsten großen Plattenbausi"
+   },
+   "landmarks": []
+  },
+  "praha-15": {
+   "title": {
+    "en": "Prague 15",
+    "cz": "Praha 15",
+    "zh": "布拉格15区",
+    "de": "Prag 15"
+   },
+   "text": {
+    "en": "Prague 15 lies in the south-east and takes in Hostivař, Horní and Dolní Měcholupy, Štěrboholy, Petrovice and Dubeč, about fifty thousand people. It is half housing estates and half industrial zones and shopping centres, ",
+    "cz": "Praha 15 leží na jihovýchodě a patří k ní Hostivař, Horní a Dolní Měcholupy, Štěrboholy, Petrovice a Dubeč, kolem padesáti tisíc lidí. Napůl jsou to sídliště, napůl průmyslové zóny a obchodní centra, a mezi tím leží přeh",
+    "zh": "15区在城东南，下辖霍斯蒂瓦日、上梅霍卢皮、下梅霍卢皮、什捷尔博霍利、彼得罗维采和杜贝奇，五万人左右。这里一半是住宅区，一半是工业区和商场，中间夹着一座水库和一大片森林公园。",
+    "de": "Prag 15 liegt im Südosten und umfasst Hostivař, Horní und Dolní Měcholupy, Štěrboholy, Petrovice und Dubeč, etwa fünfzigtausend Menschen. Es ist halb Plattenbausiedlung, halb Industriegebiet und Einkaufszentrum, mit eine"
+   },
+   "landmarks": []
+  },
+  "praha-16": {
+   "title": {
+    "en": "Prague 16",
+    "cz": "Praha 16",
+    "zh": "布拉格16区",
+    "de": "Prag 16"
+   },
+   "text": {
+    "en": "Prague 16 is the southernmost part of the city, where the Vltava and the Berounka meet. It takes in Radotín, Zbraslav, Velká and Malá Chuchle, Lipence, Lochkov and Lahovice, more than twenty thousand people. It feels mor",
+    "cz": "Praha 16 je nejjižnější část města, kde se Vltava potkává s Berounkou. Patří k ní Radotín, Zbraslav, Velká a Malá Chuchle, Lipence, Lochkov a Lahovice, přes dvacet tisíc lidí. Připomíná spíš řadu městeček u řeky než měst",
+    "zh": "16区在布拉格的最南端，伏尔塔瓦河和贝龙卡河在这里汇合。它下辖拉多丁、兹布拉斯拉夫、大胡赫莱、小胡赫莱、利彭采、洛赫科夫和拉霍维采，两万多人。这里更像一串河边小镇，而不是城区：兹布拉斯拉夫和拉多丁直到1974年才划进布拉格。",
+    "de": "Prag 16 ist der südlichste Teil der Stadt, dort wo Moldau und Beraun zusammenfließen. Dazu gehören Radotín, Zbraslav, Velká und Malá Chuchle, Lipence, Lochkov und Lahovice, mehr als zwanzigtausend Menschen. Es wirkt eher"
+   },
+   "landmarks": []
+  },
+  "praha-17": {
+   "title": {
+    "en": "Prague 17",
+    "cz": "Praha 17",
+    "zh": "布拉格17区",
+    "de": "Prag 17"
+   },
+   "text": {
+    "en": "Prague 17 lies in the west of the city and takes in Řepy and Zličín (with Sobín), more than thirty thousand people. Řepy is a 1980s housing estate right next to an old battlefield; Zličín is the western end of metro line",
+    "cz": "Praha 17 leží na západě města a patří k ní Řepy a Zličín (se Sobínem), přes třicet tisíc lidí. Řepy jsou sídliště z osmdesátých let hned vedle starého bojiště; Zličín je západní konečná béčka s obchodním centrem, IKEA a ",
+    "zh": "17区在布拉格的西边，下辖热皮和兹利钦（包括索宾），三万多人。热皮是1980年代建的住宅区，紧挨着一片古战场；兹利钦是地铁B线的西端，旁边是购物中心、宜家和大片仓库，再往外就是田野。",
+    "de": "Prag 17 liegt im Westen der Stadt und umfasst Řepy und Zličín (mit Sobín), mehr als dreißigtausend Menschen. Řepy ist eine Plattenbausiedlung aus den 1980er-Jahren direkt neben einem alten Schlachtfeld; Zličín ist die we"
+   },
+   "landmarks": []
+  },
+  "praha-18": {
+   "title": {
+    "en": "Prague 18",
+    "cz": "Praha 18",
+    "zh": "布拉格18区",
+    "de": "Prag 18"
+   },
+   "text": {
+    "en": "Prague 18 lies in the north of the city and takes in Letňany and Čakovice (with Miškovice and Třeboradice), more than thirty thousand people. Letňany is the northern end of metro line C, with an exhibition centre and an ",
+    "cz": "Praha 18 leží na severu města a patří k ní Letňany a Čakovice (s Miškovicemi a Třeboradicemi), přes třicet tisíc lidí. Letňany jsou severní konečnou céčka, s výstavištěm a starým letištěm; Čakovice si zachovaly ráz měste",
+    "zh": "18区在布拉格的北边，下辖莱特尼和查科维采（包括米什科维采和特热博拉迪采），三万多人。莱特尼是地铁C线的北端，有一座展览中心和一座老机场；查科维采还带着小镇的样子，有城堡、教堂和火车站。",
+    "de": "Prag 18 liegt im Norden der Stadt und umfasst Letňany und Čakovice (mit Miškovice und Třeboradice), mehr als dreißigtausend Menschen. Letňany ist die nördliche Endstation der Metrolinie C, mit einem Messegelände und eine"
+   },
+   "landmarks": []
+  },
+  "praha-19": {
+   "title": {
+    "en": "Prague 19",
+    "cz": "Praha 19",
+    "zh": "布拉格19区",
+    "de": "Prag 19"
+   },
+   "text": {
+    "en": "Prague 19 lies in the north-east of the city and takes in Kbely, Satalice and Vinoř, about sixteen thousand people. It is best known for Kbely airport, the first airport of Czechoslovakia after independence in 1918 and s",
+    "cz": "Praha 19 leží na severovýchodě města a patří k ní Kbely, Satalice a Vinoř, kolem šestnácti tisíc lidí. Nejznámější je kbelské letiště, první letiště Československa po vzniku republiky v roce 1918, dodnes vojenské.",
+    "zh": "19区在布拉格的东北边，下辖克贝利、萨塔利采和维诺日，一万六千人左右。这里最有名的是克贝利机场，捷克斯洛伐克1918年建国后的第一座机场，至今还是军用机场。",
+    "de": "Prag 19 liegt im Nordosten der Stadt und umfasst Kbely, Satalice und Vinoř, etwa sechzehntausend Menschen. Am bekanntesten ist es für den Flughafen Kbely, den ersten Flughafen der Tschechoslowakei nach der Unabhängigkeit"
+   },
+   "landmarks": []
+  },
+  "praha-20": {
+   "title": {
+    "en": "Prague 20",
+    "cz": "Praha 20",
+    "zh": "布拉格20区",
+    "de": "Prag 20"
+   },
+   "text": {
+    "en": "Prague 20 is Horní Počernice, on the north-eastern edge of the city, about seventeen thousand people. It is a district with the character of a small town: family houses, gardens, an old church and an old chateau, with th",
+    "cz": "Praha 20 jsou Horní Počernice na severovýchodním okraji města, kolem sedmnácti tisíc lidí. Je to obvod s povahou městečka: rodinné domy, zahrady, starý kostel a starý zámek, kolem kterého vede dálnice.",
+    "zh": "20区就是上波切尔尼采，在布拉格的东北边缘，一万七千人左右。这是一座带着小镇性格的城区：独栋房、花园、老教堂，还有一座古老的城堡，高速公路从旁边经过。",
+    "de": "Prag 20 ist Horní Počernice am nordöstlichen Stadtrand, etwa siebzehntausend Menschen. Ein Bezirk mit dem Charakter einer Kleinstadt: Einfamilienhäuser, Gärten, eine alte Kirche und ein altes Schloss, und nebenan die Aut"
+   },
+   "landmarks": []
+  },
+  "praha-21": {
+   "title": {
+    "en": "Prague 21",
+    "cz": "Praha 21",
+    "zh": "布拉格21区",
+    "de": "Prag 21"
+   },
+   "text": {
+    "en": "Prague 21 is the easternmost part of the city and takes in Újezd nad Lesy, Běchovice, Klánovice and Koloděje, nearly twenty thousand people. It is a world of forests and villas, cut off from the city by the great Klánovi",
+    "cz": "Praha 21 je nejvýchodnější část města a patří k ní Újezd nad Lesy, Běchovice, Klánovice a Koloděje, skoro dvacet tisíc lidí. Je to svět lesů a vil, od města oddělený velkým Klánovickým lesem.",
+    "zh": "21区在布拉格的最东边，下辖乌耶兹德、贝霍维采、克拉诺维采和科洛杰耶，近两万人。这里是森林和别墅的世界，大片的克拉诺维采森林把它和城市隔开。",
+    "de": "Prag 21 ist der östlichste Teil der Stadt und umfasst Újezd nad Lesy, Běchovice, Klánovice und Koloděje, knapp zwanzigtausend Menschen. Eine Welt aus Wäldern und Villen, von der Stadt abgeschnitten durch den großen Wald "
+   },
+   "landmarks": []
+  },
+  "praha-22": {
+   "title": {
+    "en": "Prague 22",
+    "cz": "Praha 22",
+    "zh": "布拉格22区",
+    "de": "Prag 22"
+   },
+   "text": {
+    "en": "Prague 22 lies on the south-eastern edge of the city and takes in Uhříněves, Kolovraty, Benice, Královice, Nedvězí and a few other places, about fifteen thousand people. This is Prague's countryside: fields, ponds, farms",
+    "cz": "Praha 22 leží na jihovýchodním okraji města a patří k ní Uhříněves, Kolovraty, Benice, Královice, Nedvězí a několik dalších míst, kolem patnácti tisíc lidí. Tohle je pražský venkov: pole, rybníky, statky a pár městeček, ",
+    "zh": "22区在布拉格的东南边缘，下辖乌赫日涅维斯、科洛夫拉蒂、贝尼采、克拉洛维采、内德维耶齐等地，一万五千人左右。这里是布拉格的乡下：田野、池塘、农场和几个小镇，最近二十年又长出了不少新住宅区。",
+    "de": "Prag 22 liegt am südöstlichen Stadtrand und umfasst Uhříněves, Kolovraty, Benice, Královice, Nedvězí und ein paar weitere Orte, etwa fünfzehntausend Menschen. Das ist Prags Land: Felder, Teiche, Bauernhöfe und ein paar K"
+   },
+   "landmarks": []
+  }
+ },
+ "quarter": {
+  "stare-mesto": {
+   "title": {
+    "en": "Old Town",
+    "cz": "Staré Město",
+    "zh": "老城",
+    "de": "Altstadt"
+   },
+   "text": {
+    "en": "The Old Town is Prague's oldest town. It nestles in a bend on the right bank of the Vltava, with the river to the north and west; to the east and south its edge is the curve now traced by Národní, Na Příkopě and Revolučn",
+    "cz": "Staré Město je nejstarší pražské město. Leží v ohybu na pravém břehu Vltavy, na severu a západě ho obtéká řeka; na východě a jihu ho ohraničuje oblouk dnešních ulic Národní, Na Příkopě a Revoluční, kudy kdysi vedly hradb",
+    "zh": "老城是布拉格最古老的城市。它窝在伏尔塔瓦河右岸的一个河弯里，北面和西面是河；东面和南面的边界，就是今天民族大街、护城河街和革命大街连起来的那条弧线，那里原本是城墙和护城河。整个老城只有一平方公里多一点，却挤着一座大广场、几十座教堂和一张像蜘蛛网一样的小巷网，几乎每栋房子都比它门口的路还要老。",
+    "de": "Die Altstadt ist Prags älteste Stadt. Sie schmiegt sich in eine Biegung am rechten Moldauufer, der Fluss liegt im Norden und Westen; im Osten und Süden endet sie an dem Bogen, den heute die Straßen Národní, Na Příkopě un"
+   },
+   "landmarks": [
+    "old-town-square",
+    "old-town-hall",
+    "astronomical-clock",
+    "tyn-church"
+   ]
+  },
+  "mala-strana": {
+   "title": {
+    "en": "Lesser Town",
+    "cz": "Malá Strana",
+    "zh": "小城",
+    "de": "Kleinseite"
+   },
+   "text": {
+    "en": "The Lesser Town is squeezed in below the castle hill on the left bank of the Vltava, with the river on one side and a steep slope on the other, its streets climbing all the way up to the castle gates. It is about the siz",
+    "cz": "Malá Strana se tiskne pod hradním kopcem na levém břehu Vltavy, z jedné strany řeka, z druhé prudký svah, a její ulice stoupají až k hradní bráně. Je asi stejně velká jako Staré Město, a přece se do ní vejdou desítky bar",
+    "zh": "小城挤在城堡山下、伏尔塔瓦河左岸，一边是河，一边是陡坡，街道一路往上爬，一直爬到城堡门口。它的面积和老城差不多，却装下了几十座巴洛克宫殿、一层层的台地花园、一座河中的小岛和半座彼得任山。现在的小城看起来像一件规划好的巴洛克杰作，其实它是被一场大火和一场战争逼成这个样子的。",
+    "de": "Die Kleinseite drängt sich am linken Moldauufer unter den Burgberg, auf der einen Seite der Fluss, auf der anderen ein steiler Hang, und ihre Straßen klettern bis hinauf zu den Burgtoren. Sie ist etwa so groß wie die Alt"
+   },
+   "landmarks": [
+    "malostranske-namesti",
+    "st-nicholas-mala-strana",
+    "wallenstein-palace",
+    "wallenstein-garden-1783750953785"
+   ]
+  },
+  "nove-mesto": {
+   "title": {
+    "en": "New Town",
+    "cz": "Nové Město",
+    "zh": "新城",
+    "de": "Neustadt"
+   },
+   "text": {
+    "en": "The New Town is not new at all: it was founded in 1348, more than four hundred years before the United States. It is the largest of Prague's historic towns, about three times the size of the Old Town, and wraps around it",
+    "cz": "Nové Město není vůbec nové: založili ho v roce 1348, o víc než čtyři sta let dřív, než vznikly Spojené státy. Je největším z pražských historických měst, zhruba třikrát větší než Staré Město, a obepíná ho jako srpek měsí",
+    "zh": "新城一点也不新：它建于1348年，比美国早了四百多年。它是布拉格几座老城里最大的一座，面积差不多是老城的三倍，像一弯新月一样，从北边的河岸绕过老城，一直伸到南边的维谢赫拉德脚下。它和老城相接的地方，原本是老城的护城河，这条线至今仍是两城的分界：国家大道、10月28日大街、护城河街和革命大街。今天它分属1区、2区和8区，是全城最热闹的商业中心，也是布拉格大多数游行、庆典和抗议聚集的地方。",
+    "de": "Die Neustadt ist alles andere als neu: Sie wurde 1348 gegründet, mehr als vierhundert Jahre vor den Vereinigten Staaten. Sie ist die größte der historischen Prager Städte, etwa dreimal so groß wie die Altstadt, und legt "
+   },
+   "landmarks": [
+    "wenceslas-square",
+    "namesti-republiky",
+    "pomnik-sv-vaclava",
+    "national-museum"
+   ]
+  },
+  "josefov": {
+   "title": {
+    "en": "Josefov",
+    "cz": "Josefov",
+    "zh": "约瑟夫城",
+    "de": "Josefov"
+   },
+   "text": {
+    "en": "Josefov is Prague's smallest quarter, the size of a handful of football pitches, tucked into the river bend of the Old Town. For more than eight hundred years this was the Jewish Town. What you see today is mostly grand ",
+    "cz": "Josefov je nejmenší pražské katastrální území, velké jako pár fotbalových hřišť, schované v říčním ohybu Starého Města. Přes osm set let tu stálo židovské město. Dnes tu vidíte hlavně okázalé činžovní domy postavené před",
+    "zh": "约瑟夫城是布拉格最小的地籍区，只有几个足球场那么大，藏在老城的河湾里。这里曾经是犹太城，有八百多年的历史；今天你看到的，大多是一百多年前盖的气派公寓楼，夹在它们中间的，是六座犹太会堂、一座犹太市政厅和一片古老的墓地。它们是一整座城留下来的东西。",
+    "de": "Josefov ist Prags kleinstes Viertel, so groß wie eine Handvoll Fußballfelder, eingeklemmt in die Flussbiegung der Altstadt. Über achthundert Jahre lang war hier die Judenstadt. Was du heute siehst, sind vor allem prächti"
+   },
+   "landmarks": [
+    "josefov",
+    "old-new-synagogue-1782601630704",
+    "old-jewish-cemetery",
+    "spanelska-synagoga"
+   ]
+  },
+  "hradcany": {
+   "title": {
+    "en": "Hradčany",
+    "cz": "Hradčany",
+    "zh": "城堡区",
+    "de": "Hradčany"
+   },
+   "text": {
+    "en": "Hradčany takes in Prague Castle and the little castle town to its west, reaching as far as Strahov Monastery at the top of the hill, split between Prague 1 and Prague 6. For more than eleven hundred years nearly every du",
+    "cz": "K Hradčanům patří Pražský hrad a malé hradčanské město na západ od něj až ke Strahovskému klášteru na vrcholu kopce; dělí se o ně Praha 1 a Praha 6. Přes jedenáct set let sedí na tomhle kopci skoro každý kníže, král, cís",
+    "zh": "城堡区包括布拉格城堡，以及城堡西边那座小小的城堡区镇，一直延伸到山顶的斯特拉霍夫修道院，分属1区和6区。一千一百多年来，统治这片土地的公爵、国王、皇帝和总统，几乎都坐在这座山上。布拉格城堡是世界上最大的古城堡建筑群之一，与其说是一座城堡，不如说是一座建在山脊上的小城，宫殿、教堂、广场和花园一应俱全。",
+    "de": "Hradčany umfasst die Prager Burg und die kleine Burgstadt westlich davon, bis hinauf zum Kloster Strahov oben auf dem Hügel, aufgeteilt zwischen Prag 1 und Prag 6. Seit über elfhundert Jahren hat fast jeder Herzog, König"
+   },
+   "landmarks": [
+    "prague-castle",
+    "st-vitus-cathedral",
+    "old-royal-palace",
+    "golden-lane"
+   ]
+  },
+  "vysehrad": {
+   "title": {
+    "en": "Vyšehrad",
+    "cz": "Vyšehrad",
+    "zh": "维谢赫拉德",
+    "de": "Vyšehrad"
+   },
+   "text": {
+    "en": "Vyšehrad is a great rock on the bank of the Vltava south of the New Town. On top sits a walled fortress, and inside the walls a park, a basilica, a cemetery and a few ancient chapels. It belongs to Prague 2 and is not la",
+    "cz": "Vyšehrad je mohutná skála na břehu Vltavy jižně od Nového Města. Nahoře stojí opevněná pevnost a uvnitř hradeb park, bazilika, hřbitov a několik starobylých kaplí. Patří k Praze 2 a není velký, a přece je to místo s nejv",
+    "zh": "维谢赫拉德是新城南边伏尔塔瓦河岸上的一块巨岩，岩顶是一座带城墙的要塞，要塞里是一座公园、一座教堂、一片墓地和几座古老的小教堂。它属于2区，面积不大，却是布拉格传说最多的地方：据说布拉格的故事就是从这块岩石上开始的。今天它安静得出奇，本地人来这里散步、遛狗、看日落，游客反而不多。",
+    "de": "Der Vyšehrad ist ein großer Felsen am Moldauufer südlich der Neustadt. Oben thront eine ummauerte Festung, und innerhalb der Mauern liegen ein Park, eine Basilika, ein Friedhof und ein paar uralte Kapellen. Er gehört zu "
+   },
+   "landmarks": [
+    "vysehrad",
+    "basilika-sv-petra-pavla",
+    "rotunda-sv-martina",
+    "vysehrad-cemetery"
+   ]
+  },
+  "vinohrady": {
+   "title": {
+    "en": "Vinohrady",
+    "cz": "Vinohrady",
+    "zh": "维诺赫拉迪",
+    "de": "Vinohrady"
+   },
+   "text": {
+    "en": "Vinohrady is a large 19th-century district east of the New Town, and its name means \"vineyards\". It is divided between Prague 2, 3 and 10, with a small corner in Prague 1. Its streets run in a straight grid lined with fi",
+    "cz": "Vinohrady jsou rozlehlá čtvrť z 19. století východně od Nového Města a jejich jméno mluví samo za sebe. Dělí se o ně Praha 2, 3 a 10, malý cíp patří i Praze 1. Ulice tvoří pravidelnou síť lemovanou pěti- a šestipatrovými",
+    "zh": "维诺赫拉迪是新城东边一大片19世纪的城区，名字的意思是「葡萄园」。它被分到了2区、3区和10区，还有一小角在1区。街道横平竖直，两旁是五六层高的公寓楼，中间点缀着广场、教堂和几座大公园，城区的西边缘是布拉格的主火车站。它没有中世纪的老城，却是布拉格最完整、最气派的一片19世纪城市。",
+    "de": "Vinohrady ist ein großes Viertel aus dem 19. Jahrhundert östlich der Neustadt, und sein Name bedeutet „Weinberge“. Es verteilt sich auf Prag 2, 3 und 10, mit einem kleinen Zipfel in Prag 1. Die Straßen laufen in einem ge"
+   },
+   "landmarks": [
+    "namesti-miru",
+    "bazilika-sv-ludmily",
+    "kostel-nejsvetejsiho-srdce-pane",
+    "namesti-jiriho-z-podebrad"
+   ]
+  },
+  "zizkov": {
+   "title": {
+    "en": "Žižkov",
+    "cz": "Žižkov",
+    "zh": "日什科夫",
+    "de": "Žižkov"
+   },
+   "text": {
+    "en": "Žižkov sprawls over the ridge of Vítkov hill and the slope south of it, a densely packed 19th-century working-class district. Most of it belongs to Prague 3, with a small piece in the north belonging to Prague 8. Its str",
+    "cz": "Žižkov se rozkládá na hřbetu Vítkova a na svahu jižně od něj, hustě zastavěná dělnická čtvrť z 19. století. Většina patří k Praze 3, malý kousek na severu k Praze 8. Ulice jsou strmé, domy natěsnané a hospod spousta; na ",
+    "zh": "日什科夫趴在维特科夫山脊和它南边的坡上，是一片密密麻麻的19世纪工人城区。它大部分属于3区，北边一小块属于8区。街道陡、房子挤、酒馆多，山顶是一座巨大的纪念馆，东边是两片大墓园，城区中间立着一座布拉格人一抬头就能看见的电视塔。",
+    "de": "Žižkov breitet sich über den Rücken des Vítkov und den Hang südlich davon aus, ein dicht gepacktes Arbeiterviertel des 19. Jahrhunderts. Das meiste gehört zu Prag 3, ein kleines Stück im Norden zu Prag 8. Die Straßen sin"
+   },
+   "landmarks": [
+    "zizkov-tv-tower",
+    "vitkov",
+    "vitkov-national-memorial",
+    "zizkov-horse-statue"
+   ]
+  },
+  "smichov": {
+   "title": {
+    "en": "Smíchov",
+    "cz": "Smíchov",
+    "zh": "斯米霍夫",
+    "de": "Smíchov"
+   },
+   "text": {
+    "en": "Smíchov lies on the left bank of the Vltava south of the Lesser Town, squeezed between the river and the slopes of Petřín and Strahov, and belongs to Prague 5. A century ago it was Prague's most important industrial subu",
+    "cz": "Smíchov leží na levém břehu Vltavy jižně od Malé Strany, sevřený mezi řekou a svahy Petřína a Strahova, a patří k Praze 5. Před sto lety to bylo nejdůležitější pražské průmyslové předměstí, komín vedle komínu; dnes na mí",
+    "zh": "斯米霍夫在伏尔塔瓦河左岸、小城的南边，夹在河和彼得任、斯特拉霍夫的山坡之间，属于5区。一百多年前，这里是布拉格最重要的工业郊区，烟囱一根挨着一根；今天，旧工厂的地皮上立起了购物中心、写字楼和玻璃大楼，安德尔路口是全城最繁忙的交通枢纽之一。在山坡脚下，还藏着几座巴洛克别墅和花园，那是斯米霍夫更早的样子。",
+    "de": "Smíchov liegt am linken Moldauufer südlich der Kleinseite, eingeklemmt zwischen dem Fluss und den Hängen von Petřín und Strahov, und gehört zu Prag 5. Vor hundert Jahren war es Prags wichtigste Industrievorstadt, Schorns"
+   },
+   "landmarks": [
+    "andel",
+    "zlaty-andel",
+    "staropramen-navstevnicke-centrum",
+    "bertramka-villa-1782603107689"
+   ]
+  },
+  "karlin": {
+   "title": {
+    "en": "Karlín",
+    "cz": "Karlín",
+    "zh": "卡林",
+    "de": "Karlín"
+   },
+   "text": {
+    "en": "Karlín is a flat strip of land north-east of the New Town, between the Vltava and Vítkov hill, and belongs to Prague 8. Its streets run in a straight grid lined with neat 19th-century apartment blocks, with a large squar",
+    "cz": "Karlín je rovinatý pás země severovýchodně od Nového Města, mezi Vltavou a Vítkovem, a patří k Praze 8. Ulice tvoří pravidelnou síť lemovanou úhlednými činžáky z 19. století a uprostřed je velké náměstí s velkým kostelem",
+    "zh": "卡林是新城东北边、伏尔塔瓦河和维特科夫山之间的一条平坦地带，属于8区。它的街道横平竖直，两旁是19世纪整齐的公寓楼，中间有一座大广场和一座大教堂。曾经，这里是布拉格的工厂区；今天，它是全城最受欢迎的街区之一，写字楼、餐馆和音乐厅一家挨着一家。",
+    "de": "Karlín ist ein flacher Landstreifen nordöstlich der Neustadt, zwischen Moldau und Vítkov, und gehört zu Prag 8. Die Straßen laufen in einem geraden Raster, gesäumt von ordentlichen Mietshäusern des 19. Jahrhunderts, mit "
+   },
+   "landmarks": [
+    "karlin",
+    "rohan-and-liben-islands",
+    "church-st-cyril-methodius-karlin",
+    "invalidovna-1782562891060"
+   ]
+  },
+  "holesovice": {
+   "title": {
+    "en": "Holešovice",
+    "cz": "Holešovice",
+    "zh": "霍莱绍维采",
+    "de": "Holešovice"
+   },
+   "text": {
+    "en": "Holešovice lies inside the great bend of the Vltava, with the high Letná plain to the south and flat riverside land to the north, mostly in Prague 7. It used to be Prague's district of factories, slaughterhouses and rive",
+    "cz": "Holešovice leží ve velkém meandru Vltavy, na jihu se zvedá Letenská pláň a na severu se táhne rovný břeh, a patří převážně k Praze 7. Dřív to byla pražská čtvrť továren, jatek a přístavu; dnes jsou staré haly plné galeri",
+    "zh": "霍莱绍维采在伏尔塔瓦河的大河湾里，南边是高高的莱特纳高地，北边是平坦的河滩，大部分属于7区。这里曾经是布拉格的工厂、屠宰场和港口，如今旧厂房里装满了画廊、艺术中心和设计工作室，是布拉格当代艺术的大本营。",
+    "de": "Holešovice liegt in der großen Moldauschleife, mit der hohen Letná-Ebene im Süden und flachem Uferland im Norden, größtenteils in Prag 7. Früher war es Prags Viertel der Fabriken, Schlachthöfe und Flusshäfen; heute sind "
+   },
+   "landmarks": [
+    "letna",
+    "letna-park",
+    "letn-plain-1782906159291",
+    "letensky-zamecek"
+   ]
+  },
+  "liben": {
+   "title": {
+    "en": "Libeň",
+    "cz": "Libeň",
+    "zh": "利本",
+    "de": "Libeň"
+   },
+   "text": {
+    "en": "Libeň lies on the right bank of the Vltava north-east of Karlín, stretching from the river up the slopes to the east, and is split between Prague 7, 8 and 9. It has an old chateau, an old bridge and a few bumpy old stree",
+    "cz": "Libeň leží na pravém břehu Vltavy severovýchodně od Karlína, táhne se od řeky do svahů na východě a dělí se o ni Praha 7, 8 a 9. Má starý zámek, starý most a několik hrbolatých starých ulic, vedle nich nové kancelářské b",
+    "zh": "利本在伏尔塔瓦河右岸、卡林的东北边，从河边一直伸到东边的山坡上，被分到了7区、8区和9区。这里有一座老城堡、一座老桥、几条坑坑洼洼的老街，也有新盖的写字楼和一座大体育馆。它从来不是布拉格漂亮的一面，却可能是最有故事的郊区之一。",
+    "de": "Libeň liegt am rechten Moldauufer nordöstlich von Karlín, reicht vom Fluss die Hänge nach Osten hinauf und verteilt sich auf Prag 7, 8 und 9. Es hat ein altes Schlösschen, eine alte Brücke und ein paar holprige alte Stra"
+   },
+   "landmarks": [
+    "libensky-zamek-radnice",
+    "heydrich-assassination-site",
+    "hrabalova-zed",
+    "libensky-most"
+   ]
+  },
+  "bubenec": {
+   "title": {
+    "en": "Bubeneč",
+    "cz": "Bubeneč",
+    "zh": "布贝内奇",
+    "de": "Bubeneč"
+   },
+   "text": {
+    "en": "Bubeneč lies to the north-west of the great bend of the Vltava and is split between Prague 6 and Prague 7. In the east are Stromovka, one of the largest parks in Prague, and the exhibition grounds; in the west are quiet ",
+    "cz": "Bubeneč leží severozápadně od velkého vltavského meandru a dělí se o ni Praha 6 a Praha 7. Na východě je Stromovka, jeden z největších pražských parků, a výstaviště; na západě klidné vilové ulice a řady ambasád; mezi nim",
+    "zh": "布贝内奇在伏尔塔瓦河大河湾的西北边，被分到了6区和7区。东边是布拉格最大的公园之一斯特罗莫夫卡和展览中心，西边是安静的别墅街和一排排大使馆，中间夹着体育场、美术学院和天文馆。它是布拉格最绿、也最体面的地方之一。",
+    "de": "Bubeneč liegt nordwestlich der großen Moldauschleife und verteilt sich auf Prag 6 und Prag 7. Im Osten liegen die Stromovka, einer der größten Parks Prags, und das Ausstellungsgelände; im Westen ruhige Villenstraßen und "
+   },
+   "landmarks": [
+    "bubenec",
+    "stromovka-park",
+    "vystaviste-praha",
+    "prumyslovy-palac"
+   ]
+  },
+  "dejvice": {
+   "title": {
+    "en": "Dejvice",
+    "cz": "Dejvice",
+    "zh": "德伊维采",
+    "de": "Dejvice"
+   },
+   "text": {
+    "en": "Dejvice lies north-west of Prague Castle and belongs to Prague 6. Its centre is a huge round square with avenues radiating from it, lined with university buildings, ministries and orderly apartment blocks; to the north a",
+    "cz": "Dejvice leží severozápadně od Pražského hradu a patří k Praze 6. Jejich středem je obrovské kruhové náměstí, z něhož se paprskovitě rozbíhají třídy lemované budovami univerzity, ministerstvy a úhlednými činžáky; na sever",
+    "zh": "德伊维采在布拉格城堡的西北边，属于6区。它的中心是一座巨大的圆形广场，几条大街从广场向外辐射，两旁是大学、部委和整齐的公寓楼；往北是带花园的别墅区和陡峭的山谷。德伊维采是布拉格的大学城，也是20世纪规划得最认真的一片城区。",
+    "de": "Dejvice liegt nordwestlich der Prager Burg und gehört zu Prag 6. Sein Zentrum ist ein riesiger runder Platz, von dem Alleen strahlenförmig abgehen, gesäumt von Universitätsgebäuden, Ministerien und ordentlichen Mietshäus"
+   },
+   "landmarks": [
+    "dejvice",
+    "vitezne-namesti",
+    "cvut",
+    "narodni-technicka-knihovna"
+   ]
+  },
+  "brevnov": {
+   "title": {
+    "en": "Břevnov",
+    "cz": "Břevnov",
+    "zh": "布热夫诺夫",
+    "de": "Břevnov"
+   },
+   "text": {
+    "en": "Břevnov lies west of Hradčany and belongs to Prague 6. On one side is a thousand-year-old monastery with its gardens, on the other a 1960s housing estate and the largest student halls in the country, and on the hillside ",
+    "cz": "Břevnov leží západně od Hradčan a patří k Praze 6. Na jedné straně je tisíciletý klášter se zahradami, na druhé sídliště ze šedesátých let a největší studentské koleje v zemi a na svahu obrovský starý stadion. Bydlí tu s",
+    "zh": "布热夫诺夫在城堡区的西边，属于6区，一边是一座千年修道院和它的花园，另一边是一片1960年代的住宅区和全国最大的学生宿舍群，山坡上还有一座巨大的老体育场。这里住着老布拉格人、学生和年轻家庭，安静、绿，生活节奏比城中心慢得多。",
+    "de": "Břevnov liegt westlich von Hradčany und gehört zu Prag 6. Auf der einen Seite steht ein tausendjähriges Kloster mit seinen Gärten, auf der anderen eine Siedlung aus den 1960er-Jahren samt dem größten Studentenwohnheim de"
+   },
+   "landmarks": [
+    "bevnov-monastery-1782583396582",
+    "strahov-stadium",
+    "kajetanka-park",
+    "vetrny-mlyn-brevnov"
+   ]
+  },
+  "troja": {
+   "title": {
+    "en": "Troja",
+    "cz": "Troja",
+    "zh": "特罗亚",
+    "de": "Troja"
+   },
+   "text": {
+    "en": "Troja lies on the north bank of the Vltava, facing Stromovka across the river, and is split between Prague 7 and Prague 8. It is Prague's garden district: a red Baroque chateau, vineyards on the hillside, the city's zoo ",
+    "cz": "Troja leží na severním břehu Vltavy naproti Stromovce a dělí se o ni Praha 7 a Praha 8. Je to pražská čtvrť zahrad: červený barokní zámek, vinice na svahu, městská zoo a botanická zahrada, skoro žádní obyvatelé a o víken",
+    "zh": "特罗亚在伏尔塔瓦河北岸，隔河与斯特罗莫夫卡相望，被分到了7区和8区。这里是布拉格的「花园区」：一座红色的巴洛克宫殿，山坡上的葡萄园，全城最大的动物园和植物园，几乎没有居民，周末却挤满了来散步的人。",
+    "de": "Troja liegt am Nordufer der Moldau, gegenüber der Stromovka auf der anderen Flussseite, und teilt sich zwischen Prag 7 und Prag 8 auf. Es ist Prags Gartenviertel: ein rotes Barockschloss, Weinberge am Hang, der Zoo und d"
+   },
+   "landmarks": [
+    "troja",
+    "troja-chateau-garden",
+    "prague-zoo",
+    "botanical-garden"
+   ]
+  },
+  "nusle": {
+   "title": {
+    "en": "Nusle",
+    "cz": "Nusle",
+    "zh": "努斯莱",
+    "de": "Nusle"
+   },
+   "text": {
+    "en": "Nusle is a deep valley with the little Botič stream running along the bottom, old apartment blocks on its steep sides, and the Pankrác plateau on top to the south. It is split between Prague 2 and Prague 4. A huge bridge",
+    "cz": "Nusle jsou hluboké údolí, jehož dnem protéká potok Botič, na strmých svazích stojí staré činžáky a nahoře na jihu se rozkládá pankrácká pláň. Dělí se o ně Praha 2 a Praha 4. Přes údolí se klene obrovský most, na pláni st",
+    "zh": "努斯莱是一条深深的山谷，博季奇小河从谷底流过，两边是陡坡上的老公寓楼，谷顶的南边是潘克拉茨高地。它被分到了2区和4区。山谷上空横跨着一座巨大的大桥，高地上立着布拉格最高的一群楼，谷底则还留着老啤酒厂、老市政厅和窄窄的老街。",
+    "de": "Nusle ist ein tiefes Tal, unten fließt der kleine Bach Botič, an den steilen Hängen stehen alte Mietshäuser, und oben im Süden liegt die Hochebene von Pankrác. Es teilt sich zwischen Prag 2 und Prag 4 auf. Eine riesige B"
+   },
+   "landmarks": [
+    "nusle-bridge",
+    "nuselske-udoli",
+    "pankrc-prison-1782564726175",
+    "namesti-hrdinu"
+   ]
+  },
+  "vrsovice": {
+   "title": {
+    "en": "Vršovice",
+    "cz": "Vršovice",
+    "zh": "弗尔绍维采",
+    "de": "Vršovice"
+   },
+   "text": {
+    "en": "Vršovice lies south-east of Vinohrady and belongs to Prague 10. It is a lively old neighbourhood of five- and six-storey apartment blocks, corner pubs and cafés, with a handsome church in the middle and two football grou",
+    "cz": "Vršovice leží jihovýchodně od Vinohrad a patří k Praze 10. Je to živá stará čtvrť pěti- a šestipatrových činžáků, hospod a kaváren na rozích, s honosným kostelem uprostřed a dvěma fotbalovými stadiony a velkým nádražím p",
+    "zh": "弗尔绍维采在维诺赫拉迪的东南边，属于10区。这里是一片热闹的老城区，五六层的公寓楼，街角的小酒馆和咖啡馆，中间有一座气派的教堂，边上有两座足球场和一座大火车站。它比维诺赫拉迪随意一点，也比维诺赫拉迪更像一个街坊。",
+    "de": "Vršovice liegt südöstlich von Vinohrady und gehört zu Prag 10. Es ist ein lebendiges altes Viertel mit fünf- und sechsstöckigen Mietshäusern, Eckkneipen und Cafés, einer schönen Kirche in der Mitte und zwei Fußballstadie"
+   },
+   "landmarks": [
+    "kostel-sv-vaclava-vrsovice",
+    "fortuna-arena",
+    "vrovice-castle-1782567405263",
+    "koh-i-noor"
+   ]
+  },
+  "zbraslav": {
+   "title": {
+    "en": "Zbraslav",
+    "cz": "Zbraslav",
+    "zh": "兹布拉斯拉夫",
+    "de": "Zbraslav"
+   },
+   "text": {
+    "en": "Zbraslav lies at the southern tip of Prague, where the Vltava meets the Berounka, and belongs to Prague 16. It feels more like a small town than a city district, with its own square, churches and a great monastery turned",
+    "cz": "Zbraslav leží na jižním cípu Prahy, kde se Vltava potkává s Berounkou, a patří k Praze 16. Působí spíš jako městečko než jako městská čtvrť, s vlastním náměstím, kostely a velkým klášterem přestavěným na zámek, obklopená",
+    "zh": "兹布拉斯拉夫在布拉格的最南端，伏尔塔瓦河和贝龙卡河在这里汇合，属于16区。它更像一座小城，而不是城区：有自己的广场、教堂和一座大修道院改成的宫殿，四周是山坡和树林，1974年才划进布拉格。",
+    "de": "Zbraslav liegt an der Südspitze Prags, wo die Moldau auf die Berounka trifft, und gehört zu Prag 16. Es wirkt eher wie eine Kleinstadt als wie ein Stadtteil, mit eigenem Marktplatz, Kirchen und einem großen Kloster, aus "
+   },
+   "landmarks": [
+    "zbraslavsky-zamek",
+    "kostel-svateho-jakuba-vetsiho-zbraslav",
+    "jizni-pol-prahy",
+    "vila-vladislava-vancury"
+   ]
+  },
+  "branik": {
+   "title": {
+    "en": "Braník",
+    "cz": "Braník",
+    "zh": "布拉尼克",
+    "de": "Braník"
+   },
+   "text": {
+    "en": "Braník lies on the right bank of the Vltava south of Podolí and belongs to Prague 4. By the river rises a pale grey limestone cliff, and below it are the lanes of the old village, an old brewery and a row of ice houses, ",
+    "cz": "Braník leží na pravém břehu Vltavy jižně od Podolí a patří k Praze 4. U řeky se zvedá šedobílá vápencová skála a pod ní jsou uličky staré vesnice, starý pivovar a řada ledáren, nahoře ve svazích sídliště. Patří k místům,",
+    "zh": "布拉尼克在伏尔塔瓦河右岸、波多利的南边，属于4区。河边是一道灰白色的石灰岩峭壁，峭壁下是老村子的街巷、一座老啤酒厂和一排排冰库，山坡上是住宅区。这里是布拉格离河最近、也最像郊外小镇的地方之一。",
+    "de": "Braník liegt am rechten Moldauufer südlich von Podolí und gehört zu Prag 4. Am Fluss ragt eine hellgraue Kalksteinwand auf, darunter liegen die Gassen des alten Dorfs, eine alte Brauerei und eine Reihe Eishäuser, an den "
+   },
+   "landmarks": [
+    "brank-rock-cliff-1783427336440",
+    "viewpoint-dobeka-1782864480282",
+    "branik",
+    "dominikansky-dvur"
+   ]
+  },
+  "krc": {
+   "title": {
+    "en": "Krč",
+    "cz": "Krč",
+    "zh": "克尔奇",
+    "de": "Krč"
+   },
+   "text": {
+    "en": "Krč lies south of Pankrác and belongs to Prague 4. To the north are office blocks, metro stations and Prague's tallest residential tower, to the south a large forest, and in between a little neo-Gothic castle, several bi",
+    "cz": "Krč leží jižně od Pankráce a patří k Praze 4. Na severu jsou kancelářské budovy, stanice metra a nejvyšší obytná věž Prahy, na jihu velký les a mezi nimi malý novogotický zámek, několik velkých nemocnic a skupina výzkumn",
+    "zh": "克尔奇在潘克拉茨的南边，属于4区。北边是写字楼、地铁站和布拉格最高的住宅楼，南边是一大片森林，中间夹着一座新哥特式的小城堡、几家大医院和一片科研院所。克尔奇是布拉格看病和做研究的地方，也是4区人周末钻进森林的地方。",
+    "de": "Krč liegt südlich von Pankrác und gehört zu Prag 4. Im Norden stehen Bürotürme, Metrostationen und Prags höchstes Wohnhochhaus, im Süden ein großer Wald, und dazwischen eine kleine neugotische Burg, mehrere große Kranken"
+   },
+   "landmarks": [
+    "kr-castle-1782864170066",
+    "rybnik-sykorka-a-zamecky-rybnik",
+    "nemocnice-krc",
+    "v-tower"
+   ]
+  },
+  "podoli": {
+   "title": {
+    "en": "Podolí",
+    "cz": "Podolí",
+    "zh": "波多利",
+    "de": "Podolí"
+   },
+   "text": {
+    "en": "Podolí is a narrow strip of riverside between the rock of Vyšehrad and Braník, and belongs to Prague 4. The Vltava on one side and a steep slope on the other squeeze in a waterworks that looks like a palace, a large swim",
+    "cz": "Podolí je úzký pruh břehu mezi vyšehradskou skálou a Braníkem a patří k Praze 4. Mezi Vltavou a strmým svahem se tu tísní vodárna, která vypadá jako palác, velký plavecký stadion, porodnice a Česká televize. Spousta Praž",
+    "zh": "波多利是维谢赫拉德岩石和布拉尼克之间的一条河边窄地，属于4区。一边是伏尔塔瓦河，一边是陡峭的山坡，中间挤着一座宫殿一样的水厂、一座大游泳馆、一家妇产医院和捷克电视台。很多布拉格人第一次来到这个世界，就是在波多利。",
+    "de": "Podolí ist ein schmaler Uferstreifen zwischen dem Vyšehrad-Felsen und Braník und gehört zu Prag 4. Zwischen der Moldau auf der einen und einem steilen Hang auf der anderen Seite drängen sich ein Wasserwerk, das wie ein P"
+   },
+   "landmarks": [
+    "podolska-vodarna",
+    "podol-swimming-stadium-1783209825060",
+    "zlute-lazne",
+    "porodnice-podoli"
+   ]
+  },
+  "michle": {
+   "title": {
+    "en": "Michle",
+    "cz": "Michle",
+    "zh": "米赫莱",
+    "de": "Michle"
+   },
+   "text": {
+    "en": "Michle lies south-east of Nusle and is split between Prague 4 and Prague 10. It has the church of the old village, a former great gasworks and its water tower, a few small hills, and one of the largest office complexes i",
+    "cz": "Michle leží jihovýchodně od Nuslí a dělí se o ni Praha 4 a Praha 10. Je tu kostel staré vesnice, bývalá velká plynárna s vodárenskou věží, několik malých kopců a jeden z největších kancelářských komplexů v Praze. Michle ",
+    "zh": "米赫莱在努斯莱的东南边，被分到了4区和10区。这里有老村子的教堂、一座曾经的大煤气厂和它的水塔、几座小山，还有一片布拉格最大的写字楼群。米赫莱不算漂亮，却很能说明布拉格是怎么从村子长成大城市的。",
+    "de": "Michle liegt südöstlich von Nusle und teilt sich zwischen Prag 4 und Prag 10 auf. Es hat die Kirche des alten Dorfs, ein ehemaliges großes Gaswerk mit seinem Wasserturm, ein paar kleine Hügel und einen der größten Büroko"
+   },
+   "landmarks": [
+    "michelska-vodarenska-vez",
+    "plynarna-michle",
+    "sbor-alberta-schweitzera-michle",
+    "kostel-narozeni-panny-marie-michle"
+   ]
+  },
+  "kunratice": {
+   "title": {
+    "en": "Kunratice",
+    "cz": "Kunratice",
+    "zh": "昆拉蒂采",
+    "de": "Kunratice"
+   },
+   "text": {
+    "en": "Kunratice lies in the south of Prague, under the administration of Prague 4, but it is a borough of its own, with its own square, church and an old castle. To the north is a large forest. Kunratice still feels like a sma",
+    "cz": "Kunratice leží na jihu Prahy ve správním obvodu Prahy 4, ale jsou samostatnou městskou částí s vlastním náměstím, kostelem a starým zámkem. Na severu je velký les. Kunratice dodnes působí jako městečko a součástí Prahy s",
+    "zh": "昆拉蒂采在布拉格的南边，属于4区的管辖范围，但它自己是一个独立的小城区，有自己的广场、教堂和一座老城堡。北边是一大片森林。昆拉蒂采到今天还像一座小镇，1968年才并入布拉格。",
+    "de": "Kunratice liegt im Süden Prags und wird von Prag 4 verwaltet, ist aber ein eigener Stadtteil mit eigenem Marktplatz, eigener Kirche und einer alten Burg. Im Norden liegt ein großer Wald. Kunratice fühlt sich noch immer w"
+   },
+   "landmarks": [
+    "new-castle-ruins-near-kunratice-1783003399902",
+    "st-james-apostle",
+    "kunratice-fortress-1783377528490",
+    "monument-to-the-legionnaires-fallen-in-the-world-war-1783377752694"
+   ]
+  },
+  "zabehlice": {
+   "title": {
+    "en": "Záběhlice",
+    "cz": "Záběhlice",
+    "zh": "扎别赫利采",
+    "de": "Záběhlice"
+   },
+   "text": {
+    "en": "Záběhlice lies in the valley of the little Botič stream and is split between Prague 4 and Prague 10. It has an old village, a small Baroque chateau, a large pond, and the 1920s garden suburb of Spořilov: row upon row of ",
+    "cz": "Záběhlice leží v údolí potoka Botiče a dělí se o ně Praha 4 a Praha 10. Je tu stará vesnice, malý barokní zámek, velký rybník a zahradní město Spořilov z dvacátých let: řady řadových domků s malými zahradami, tiché jako ",
+    "zh": "扎别赫利采在博季奇小河流过的山谷里，被分到了4区和10区。这里有一座老村子、一座巴洛克小城堡、一个大池塘，还有1920年代规划的花园城斯波日洛夫：一排排带小院子的联排房，安静得像另一个时代。",
+    "de": "Záběhlice liegt im Tal des kleinen Bachs Botič und teilt sich zwischen Prag 4 und Prag 10 auf. Es hat ein altes Dorf, ein kleines Barockschloss, einen großen Teich und die Gartenstadt Spořilov aus den 1920er-Jahren: Reih"
+   },
+   "landmarks": [
+    "zabehlicky-zamek",
+    "hamersky-rybnik",
+    "kostel-sv-anezky-ceske-sporilov",
+    "kostel-narozeni-panny-marie-zabehlice"
+   ]
+  },
+  "hlubocepy": {
+   "title": {
+    "en": "Hlubočepy",
+    "cz": "Hlubočepy",
+    "zh": "赫卢博切皮",
+    "de": "Hlubočepy"
+   },
+   "text": {
+    "en": "Hlubočepy lies on the left bank of the Vltava south of Smíchov and belongs to Prague 5. It takes in an old village tucked into a valley, ranks of limestone cliffs, the Barrandov film studios and a large housing estate on",
+    "cz": "Hlubočepy leží na levém břehu Vltavy jižně od Smíchova a patří k Praze 5. Patří k nim stará vesnice schovaná v údolí, řady vápencových skal, barrandovské filmové ateliéry a velké sídliště na vrcholu skal. Málokde v Praze",
+    "zh": "赫卢博切皮在伏尔塔瓦河左岸、斯米霍夫的南边，属于5区。它包括一个藏在山谷里的老村子、一道道石灰岩峭壁、巴兰多夫电影制片厂，以及峭壁顶上的大型住宅区。这里的风景变化之大，在布拉格数一数二：从谷底的老农舍到崖顶的高楼，只隔着一段电车路。",
+    "de": "Hlubočepy liegt am linken Moldauufer südlich von Smíchov und gehört zu Prag 5. Dazu gehören ein altes Dorf in einem Tal, Reihen von Kalksteinfelsen, die Filmstudios Barrandov und eine große Siedlung oben auf den Felsen. "
+   },
+   "landmarks": [
+    "old-hluboepy-town-1783210594463",
+    "hlubocepske-viadukty",
+    "barrandovske-skaly",
+    "barrandovske-terasy"
+   ]
+  },
+  "kosire": {
+   "title": {
+    "en": "Košíře",
+    "cz": "Košíře",
+    "zh": "科希热",
+    "de": "Košíře"
+   },
+   "text": {
+    "en": "Košíře lies west of Smíchov and belongs to Prague 5. It stretches along the old road to Plzeň, with old apartment blocks and villas in the valley and a romantic estate park on the hillside. Košíře is not large, but it is",
+    "cz": "Košíře leží západně od Smíchova a patří k Praze 5. Táhnou se podél staré cesty na Plzeň, v údolí jsou staré činžáky a vily a ve svahu romantický zámecký park. Košíře nejsou velké, ale patří k nejzelenějším starým pražský",
+    "zh": "科希热在斯米霍夫的西边，属于5区。它沿着通往比尔森的老路伸展，山谷里是老公寓楼和别墅，山坡上是一座浪漫的庄园公园。科希热不大，却是布拉格最绿的老郊区之一。",
+    "de": "Košíře liegt westlich von Smíchov und gehört zu Prag 5. Es zieht sich an der alten Straße nach Plzeň entlang, mit alten Mietshäusern und Villen im Tal und einem romantischen Landschaftspark am Hang. Košíře ist nicht groß"
+   },
+   "landmarks": [
+    "cibulka-manor-1782666966501",
+    "rozhledna-cibulka",
+    "cinsky-pavilon-cibulka",
+    "kostel-sv-jana-nepomuckeho-kosire"
+   ]
+  },
+  "motol": {
+   "title": {
+    "en": "Motol",
+    "cz": "Motol",
+    "zh": "摩托尔",
+    "de": "Motol"
+   },
+   "text": {
+    "en": "Motol lies in the west of Prague in a valley with a stream running through it, and belongs to Prague 5. In the valley are an old chateau, an old mill and one of Prague's oldest golf courses; on the hillside stands the la",
+    "cz": "Motol leží na západě Prahy v údolí, kterým protéká potok, a patří k Praze 5. V údolí je starý zámek, starý mlýn a jedno z nejstarších pražských golfových hřišť; ve svahu stojí největší nemocnice v zemi. Pro většinu Praža",
+    "zh": "摩托尔在布拉格的西边，一条小溪流过的山谷里，属于5区。山谷里有一座老城堡、一座老磨坊和布拉格最老的高尔夫球场之一，山坡上则是全国最大的医院。对大多数布拉格人来说，「摩托尔」三个字就等于「医院」。",
+    "de": "Motol liegt im Westen Prags in einem Tal mit einem Bach und gehört zu Prag 5. Im Tal gibt es ein altes Schloss, eine alte Mühle und einen der ältesten Golfplätze Prags; am Hang steht das größte Krankenhaus des Landes. Fü"
+   },
+   "landmarks": [
+    "nemocnice-motol",
+    "zamek-motol",
+    "krematorium-motol",
+    "krucifix-motol"
+   ]
+  },
+  "jinonice": {
+   "title": {
+    "en": "Jinonice",
+    "cz": "Jinonice",
+    "zh": "伊诺尼采",
+    "de": "Jinonice"
+   },
+   "text": {
+    "en": "Jinonice lies in the west of Prague 5. On one side are new office blocks and housing; on the other is one of the most beautiful valleys in Prague, the Prokop valley, with limestone cliffs, meadows and woods along its sid",
+    "cz": "Jinonice leží na západě Prahy 5. Na jedné straně jsou nové kancelářské budovy a bydlení, na druhé jedno z nejkrásnějších pražských údolí, Prokopské údolí, s vápencovými skalami, loukami a lesy po stranách a hluboko uvnit",
+    "zh": "伊诺尼采在5区的西边，一边是新盖的写字楼和住宅区，一边是布拉格最美的峡谷之一，普罗科普峡谷。峡谷两侧是石灰岩峭壁、草地和树林，深处还藏着一座一千多年前的斯拉夫人城堡遗址。",
+    "de": "Jinonice liegt im Westen von Prag 5. Auf der einen Seite stehen neue Bürohäuser und Wohnungen, auf der anderen liegt eines der schönsten Täler Prags, das Prokop-Tal, mit Kalksteinfelsen, Wiesen und Wäldern an den Hängen "
+   },
+   "landmarks": [
+    "prokopske-valley",
+    "butovicke-hradiste",
+    "jinonice-chateau-1783285307832",
+    "aviatica"
+   ]
+  },
+  "liboc": {
+   "title": {
+    "en": "Liboc",
+    "cz": "Liboc",
+    "zh": "利博茨",
+    "de": "Liboc"
+   },
+   "text": {
+    "en": "Liboc lies in the west of Prague 6, between the Šárka valley and White Mountain. It is best known for an ancient game reserve enclosed by a high wall, with a star-shaped summer palace in the middle. The village itself is",
+    "cz": "Liboc leží na západě Prahy 6 mezi Šáreckým údolím a Bílou horou. Proslavila ji hlavně prastará obora obehnaná vysokou zdí s letohrádkem ve tvaru hvězdy uprostřed. Samotná ves je malá a tak tichá, že skoro zapomenete, že ",
+    "zh": "利博茨在6区的西边，夹在沙尔卡山谷和白山之间。这里最有名的是一片用高墙围起来的古老林苑，林苑中间立着一座六角星形的夏宫。村子本身很小，安静得几乎让人忘记这里离机场只有几公里。",
+    "de": "Liboc liegt im Westen von Prag 6, zwischen dem Šárka-Tal und dem Weißen Berg. Am bekanntesten ist es für ein altes, von einer hohen Mauer umschlossenes Wildgehege mit einem sternförmigen Lustschloss in der Mitte. Das Dor"
+   },
+   "landmarks": [
+    "hvezda-game-reserve",
+    "libocka-brana",
+    "hradiste-sarka",
+    "nebusicka-vyhlidka"
+   ]
+  },
+  "ruzyne": {
+   "title": {
+    "en": "Ruzyně",
+    "cz": "Ruzyně",
+    "zh": "鲁津",
+    "de": "Ruzyně"
+   },
+   "text": {
+    "en": "Ruzyně lies at the western edge of Prague and belongs to Prague 6. It is almost entirely taken up by one thing: Václav Havel Airport. Next to the airport are a barracks, a prison and a burial mound commemorating the Batt",
+    "cz": "Ruzyně leží na západním okraji Prahy a patří k Praze 6. Skoro celou ji zabírá jediná věc: Letiště Václava Havla. Vedle letiště jsou kasárna, věznice a mohyla připomínající bitvu na Bílé hoře a leží tu i nejzápadnější bod",
+    "zh": "鲁津在布拉格的最西边，属于6区。这里几乎被一样东西占满了：瓦茨拉夫·哈维尔国际机场。机场旁边还有一座兵营、一座监狱和一座纪念白山战役的土冢，布拉格的最西端也在这里。",
+    "de": "Ruzyně liegt am Westrand Prags und gehört zu Prag 6. Es wird fast vollständig von einer einzigen Sache eingenommen: dem Flughafen Václav Havel. Neben dem Flughafen liegen eine Kaserne, ein Gefängnis und ein Grabhügel zum"
+   },
+   "landmarks": [
+    "vaclav-havel-airport",
+    "mohyla-bile-hory",
+    "zapadni-pol-prahy",
+    "kasarna-ruzyne"
+   ]
+  },
+  "stresovice": {
+   "title": {
+    "en": "Střešovice",
+    "cz": "Střešovice",
+    "zh": "什特雷绍维采",
+    "de": "Střešovice"
+   },
+   "text": {
+    "en": "Střešovice lies north-west of Hradčany and belongs to Prague 6. It is a quiet quarter of villas and a garden suburb, its streets lined with houses with little gardens, among them a world-famous modernist villa. It is als",
+    "cz": "Střešovice leží severozápadně od Hradčan a patří k Praze 6. Je to klidná vilová čtvrť a zahradní město s ulicemi lemovanými domy se zahrádkami, mezi nimiž stojí světoznámá modernistická vila. Sídlí tu i Ústřední vojenská",
+    "zh": "什特雷绍维采在城堡区的西北边，属于6区。这是一片安静的别墅区和花园城，街道两旁是带小花园的房子，其中有一座世界知名的现代主义别墅。这里还有布拉格的军队中央医院，以及一座停满了老电车的博物馆。",
+    "de": "Střešovice liegt nordwestlich von Hradčany und gehört zu Prag 6. Es ist ein ruhiges Viertel aus Villen und Gartenstadt, die Straßen gesäumt von Häusern mit kleinen Gärten, darunter eine weltberühmte moderne Villa. Außerd"
+   },
+   "landmarks": [
+    "mullerova-vila",
+    "muzeum-mhd",
+    "ustredni-budova-orechovka",
+    "kostel-sv-norberta"
+   ]
+  },
+  "vokovice": {
+   "title": {
+    "en": "Vokovice",
+    "cz": "Vokovice",
+    "zh": "沃科维采",
+    "de": "Vokovice"
+   },
+   "text": {
+    "en": "Vokovice lies in the west of Prague 6. On one side are 1960s housing and new office blocks; on the other is Prague's wildest valley, Divoká Šárka, with steep rock faces, a stream and a reservoir that is one of the city's",
+    "cz": "Vokovice leží na západě Prahy 6. Na jedné straně je sídliště ze šedesátých let a nové kancelářské budovy, na druhé nejdivočejší pražské údolí, Divoká Šárka, se strmými skalami, potokem a nádrží, která patří v létě k nejo",
+    "zh": "沃科维采在6区的西边，一边是1960年代的住宅区和新写字楼，一边是布拉格最野的山谷，野沙尔卡。山谷里有陡峭的岩壁、溪流和一座水库，夏天是全城最受欢迎的游泳地之一。",
+    "de": "Vokovice liegt im Westen von Prag 6. Auf der einen Seite stehen Wohnblocks aus den 1960er-Jahren und neue Bürohäuser, auf der anderen liegt Prags wildestes Tal, die Divoká Šárka, mit steilen Felswänden, einem Bach und ei"
+   },
+   "landmarks": [
+    "divoka-sarka",
+    "lake-dzban",
+    "sidliste-cerveny-vrch",
+    "evropska-trida"
+   ]
+  },
+  "sedlec": {
+   "title": {
+    "en": "Sedlec",
+    "cz": "Sedlec",
+    "zh": "塞德莱茨",
+    "de": "Sedlec"
+   },
+   "text": {
+    "en": "Sedlec is a small village in the north of Prague on the left bank of the Vltava, belonging to Prague 6. Squeezed between the river and steep rock faces, it has just one old street, a small manor, a little chapel and a sm",
+    "cz": "Sedlec je malá vesnice na severu Prahy na levém břehu Vltavy a patří k Praze 6. Sevřený mezi řekou a strmými skalami má jen jednu starou ulici, malý zámeček, kapličku a malé nádraží. Pozor, není to tentýž Sedlec jako ten",
+    "zh": "塞德莱茨在布拉格的北边，伏尔塔瓦河左岸的一个小村子，属于6区。它夹在河和陡峭的岩壁之间，只有一条老街、一座小庄园、一座小教堂和一个小火车站。注意，它跟库特纳霍拉那个有人骨教堂的塞德莱茨不是同一个地方，虽然名字一样。",
+    "de": "Sedlec ist ein kleines Dorf im Norden Prags am linken Moldauufer und gehört zu Prag 6. Eingezwängt zwischen Fluss und steilen Felswänden hat es nur eine einzige alte Straße, einen kleinen Gutshof, eine kleine Kapelle und"
+   },
+   "landmarks": [
+    "v-sedlci",
+    "zamek-sedlec",
+    "kaple-nejsvetejsi-trojice-sedlec",
+    "nadrazi-praha-sedlec"
+   ]
+  },
+  "suchdol": {
+   "title": {
+    "en": "Suchdol",
+    "cz": "Suchdol",
+    "zh": "苏赫多尔",
+    "de": "Suchdol"
+   },
+   "text": {
+    "en": "Suchdol lies on the north-western edge of Prague, under the administration of Prague 6, but it is a borough of its own. On the plateau are the village and an agricultural university, and at the foot of the plateau the de",
+    "cz": "Suchdol leží na severozápadním okraji Prahy ve správním obvodu Prahy 6, ale je samostatnou městskou částí. Na planině je vesnice a zemědělská univerzita, pod planinou hluboké údolí Vltavy. K Praze se připojil až v roce 1",
+    "zh": "苏赫多尔在布拉格的西北边缘，属于6区的管辖范围，但它是一个独立的小城区。高原上是村子和一所农业大学，高原脚下是伏尔塔瓦河的深谷。1968年它才并入布拉格，至今还带着一点乡下的味道。",
+    "de": "Suchdol liegt am nordwestlichen Rand Prags und wird von Prag 6 verwaltet, ist aber ein eigener Stadtteil. Auf der Hochebene liegen das Dorf und eine Agraruniversität, am Fuß der Hochebene das tiefe Tal der Moldau. Erst s"
+   },
+   "landmarks": [
+    "suchdol",
+    "czech-university-of-life-sciences-prague-1782583672397",
+    "kaple-svateho-vaclava-suchdol",
+    "komunitni-zahrada-suchdol"
+   ]
+  },
+  "bohnice": {
+   "title": {
+    "en": "Bohnice",
+    "cz": "Bohnice",
+    "zh": "博赫尼采",
+    "de": "Bohnice"
+   },
+   "text": {
+    "en": "Bohnice lies in the north of Prague on the high bank of the Vltava and belongs to Prague 8. It has an old village, a large 1970s housing estate, and a psychiatric hospital that is like a small town: inside its walls are ",
+    "cz": "Bohnice leží na severu Prahy na vysokém břehu Vltavy a patří k Praze 8. Je tu stará vesnice, velké sídliště ze sedmdesátých let a psychiatrická nemocnice, která připomíná malé město: za její zdí jsou desítky budov, koste",
+    "zh": "博赫尼采在布拉格的北边，伏尔塔瓦河的高岸上，属于8区。这里有一座老村子、一大片1970年代的住宅区，还有一座像小城一样的精神病院：院墙里有几十栋楼、一座教堂、一个农场和一座剧院。博赫尼采的名字在捷克几乎人人知道，原因就是这座医院。",
+    "de": "Bohnice liegt im Norden Prags am Hochufer der Moldau und gehört zu Prag 8. Es hat ein altes Dorf, eine große Siedlung aus den 1970er-Jahren und eine psychiatrische Klinik, die wie eine kleine Stadt ist: Hinter ihren Maue"
+   },
+   "landmarks": [
+    "bohnice",
+    "psychiatricka-nemocnice-bohnice",
+    "kostel-svateho-vaclava-bohnice",
+    "divadlo-za-plotem"
+   ]
+  },
+  "kobylisy": {
+   "title": {
+    "en": "Kobylisy",
+    "cz": "Kobylisy",
+    "zh": "科贝利西",
+    "de": "Kobylisy"
+   },
+   "text": {
+    "en": "Kobylisy lies on the heights of Prague 8 between Libeň and Bohnice, mostly 20th-century apartment blocks and housing estates with a square in the middle. It is an ordinary Prague neighbourhood, yet it holds a place Pragu",
+    "cz": "Kobylisy leží na výšinách Prahy 8 mezi Libní a Bohnicemi, jsou to hlavně činžáky a sídliště z 20. století s náměstím uprostřed. Je to obyčejná pražská čtvrť, a přece je tu místo, na které Pražané nikdy nezapomenou.",
+    "zh": "科贝利西在8区的高地上，夹在利本和博赫尼采之间，大部分是20世纪的公寓楼和住宅区，中间有一座广场。它是一个普通的布拉格街区，却有一处布拉格人永远不会忘记的地方。",
+    "de": "Kobylisy liegt auf den Anhöhen von Prag 8 zwischen Libeň und Bohnice, größtenteils Mietshäuser und Wohnsiedlungen aus dem 20. Jahrhundert mit einem Platz in der Mitte. Es ist ein gewöhnliches Prager Viertel, und doch lie"
+   },
+   "landmarks": [
+    "-1782584125681",
+    "kobylisy"
+   ]
+  },
+  "vysocany": {
+   "title": {
+    "en": "Vysočany",
+    "cz": "Vysočany",
+    "zh": "维索恰尼",
+    "de": "Vysočany"
+   },
+   "text": {
+    "en": "Vysočany lies in the north-east of Prague, belongs to Prague 9 and is one of the oldest industrial districts in the city. For a hundred years its great factories built cars, locomotives, trams and tanks; today the old ha",
+    "cz": "Vysočany leží na severovýchodě Prahy, patří k Praze 9 a jsou jednou z nejstarších průmyslových čtvrtí města. Sto let tu velké továrny vyráběly auta, lokomotivy, tramvaje i tanky; dnes se staré haly jedna po druhé mění v ",
+    "zh": "维索恰尼在布拉格的东北边，属于9区，是这座城市最老的工业区之一。一百年来，这里的大工厂造过汽车、机车、电车和坦克；今天，旧厂房一座座变成了写字楼、公寓和艺术空间，地铁B线沿着它的主街一路穿过。",
+    "de": "Vysočany liegt im Nordosten Prags, gehört zu Prag 9 und ist eines der ältesten Industrieviertel der Stadt. Hundert Jahre lang bauten seine großen Fabriken Autos, Lokomotiven, Straßenbahnen und Panzer; heute werden die al"
+   },
+   "landmarks": [
+    "pragovka-art-district",
+    "vysocanska-radnice",
+    "lidovy-dum-vysocany",
+    "cukrovar-vysocany"
+   ]
+  },
+  "prosek": {
+   "title": {
+    "en": "Prosek",
+    "cz": "Prosek",
+    "zh": "普罗塞克",
+    "de": "Prosek"
+   },
+   "text": {
+    "en": "Prosek lies on the heights in the north of Prague 9, with one of the oldest churches in Prague, a large 1960s housing estate and a sandstone cliff looking out over the east of the city. It is quiet and green, with parks ",
+    "cz": "Prosek leží na výšině na severu Prahy 9 a má jeden z nejstarších pražských kostelů, velké sídliště ze šedesátých let a pískovcové skály s výhledem na východ města. Je tu klid a zeleň a parky začínají hned pod paneláky.",
+    "zh": "普罗塞克在9区北边的高地上，有一座布拉格最古老的教堂之一，一片1960年代的大型住宅区，还有一道能俯瞰城东的砂岩崖。这里安静、绿，住宅区的楼下就是公园。",
+    "de": "Prosek liegt auf den Anhöhen im Norden von Prag 9, mit einer der ältesten Kirchen Prags, einer großen Siedlung aus den 1960er-Jahren und einer Sandsteinwand, die über den Osten der Stadt blickt. Es ist ruhig und grün, mi"
+   },
+   "landmarks": [
+    "kostel-svateho-vaclava-prosek",
+    "prosecka-vyhlidka",
+    "vinarsky-sloup-prosek"
+   ]
+  },
+  "hloubetin": {
+   "title": {
+    "en": "Hloubětín",
+    "cz": "Hloubětín",
+    "zh": "赫罗贝京",
+    "de": "Hloubětín"
+   },
+   "text": {
+    "en": "Hloubětín lies on the Rokytka stream in the east of the city and is split between Prague 9 and Prague 14. It has an old village, a small chateau, a farmstead that once belonged to an order of knights, old factory hostels",
+    "cz": "Hloubětín leží na potoce Rokytce na východě města a dělí se o něj Praha 9 a Praha 14. Je tu stará ves, malý zámek, dvůr, který kdysi patřil rytířskému řádu, staré tovární ubytovny a zlom, který dobře znají geologové.",
+    "zh": "赫罗贝京在城东的罗基特卡小河边，被分到了9区和14区。这里有一座老村子、一座小城堡、一座曾经属于骑士团的庄园，还有工厂的旧宿舍和一道地质上很有名的断层。",
+    "de": "Hloubětín liegt am Bach Rokytka im Osten der Stadt und teilt sich zwischen Prag 9 und Prag 14 auf. Es hat ein altes Dorf, ein kleines Schloss, einen Hof, der einst einem Ritterorden gehörte, alte Arbeiterwohnheime und ei"
+   },
+   "landmarks": [
+    "prazsky-zlom",
+    "krizovnicky-dvur-hloubetin",
+    "hloubetinsky-zamek",
+    "kostel-svateho-jiri-hloubetin"
+   ]
+  },
+  "strasnice": {
+   "title": {
+    "en": "Strašnice",
+    "cz": "Strašnice",
+    "zh": "斯特拉什尼采",
+    "de": "Strašnice"
+   },
+   "text": {
+    "en": "Strašnice lies in Prague 10, between Vinohrady and the housing estates of the east. It has quiet villa streets, several large cemeteries, one of Prague's first modern villas and the headquarters of an international broad",
+    "cz": "Strašnice leží v Praze 10 mezi Vinohrady a sídlišti na východě. Jsou tu klidné vilové ulice, několik velkých hřbitovů, jedna z prvních moderních vil v Praze a centrála mezinárodní rozhlasové stanice. Jméno zní trochu str",
+    "zh": "斯特拉什尼采在10区，夹在维诺赫拉迪和城东的住宅区之间。这里有安静的别墅街、几座大墓园、一座布拉格最早的现代别墅，以及一家国际广播电台的总部。名字听起来有点吓人，地方却出奇地平和。",
+    "de": "Strašnice liegt in Prag 10, zwischen Vinohrady und den Siedlungen im Osten. Es hat ruhige Villenstraßen, mehrere große Friedhöfe, eine der ersten modernen Villen Prags und den Sitz eines internationalen Senders. Der Name"
+   },
+   "landmarks": [
+    "trmalova-vila",
+    "radio-free-europe",
+    "fragment-berlinske-zdi-strasnice",
+    "hagibor"
+   ]
+  },
+  "malesice": {
+   "title": {
+    "en": "Malešice",
+    "cz": "Malešice",
+    "zh": "马莱谢采",
+    "de": "Malešice"
+   },
+   "text": {
+    "en": "Malešice lies in the east of the city and is split between Prague 9 and Prague 10. It has an old village, a 1960s housing estate, a waste incinerator that heats a good part of the city, and a railway viaduct striding acr",
+    "cz": "Malešice leží na východě města a dělí se o ně Praha 9 a Praha 10. Je tu stará ves, sídliště ze šedesátých let, spalovna odpadu, která vytápí velkou část města, a železniční viadukt překračující údolí.",
+    "zh": "马莱谢采在城东，被分到了9区和10区。这里有一座老村子、一片1960年代的住宅区、一座给全城供暖的垃圾焚烧厂，还有一座横跨山谷的铁路高架桥。",
+    "de": "Malešice liegt im Osten der Stadt und teilt sich zwischen Prag 9 und Prag 10 auf. Es hat ein altes Dorf, eine Siedlung aus den 1960er-Jahren, eine Müllverbrennungsanlage, die einen guten Teil der Stadt heizt, und einen E"
+   },
+   "landmarks": [
+    "byty-malesice",
+    "spalovna-malesice",
+    "malesicky-viadukt",
+    "vyklenkova-kaple-malesice"
+   ]
+  },
+  "hostivar": {
+   "title": {
+    "en": "Hostivař",
+    "cz": "Hostivař",
+    "zh": "霍斯蒂瓦日",
+    "de": "Hostivař"
+   },
+   "text": {
+    "en": "Hostivař lies in the south-east of Prague and belongs to Prague 15. It has an old village, a large reservoir, a big forest park and a string of bends on the little Botič stream, as well as housing estates, an industrial ",
+    "cz": "Hostivař leží na jihovýchodě Prahy a patří k Praze 15. Je tu stará ves, velká přehrada, rozlehlý lesopark a řada meandrů potoka Botiče, ale také sídliště, průmyslová zóna a obchodní centrum. V létě sem Pražané jezdí opal",
+    "zh": "霍斯蒂瓦日在布拉格的东南边，属于15区。这里有一座老村子、一座大水库、一大片森林公园和博季奇小河的一串河湾，也有住宅区、工业区和购物中心。夏天，布拉格人来这里的水库边晒太阳。",
+    "de": "Hostivař liegt im Südosten Prags und gehört zu Prag 15. Es hat ein altes Dorf, einen großen Stausee, einen großen Waldpark und eine Kette von Windungen des kleinen Bachs Botič, dazu Wohnsiedlungen, ein Gewerbegebiet und "
+   },
+   "landmarks": [
+    "hostiva-reservoir-1783430212752",
+    "meandry-botice",
+    "stara-hostivar",
+    "hostiva-hillfort-1783430582163"
+   ]
+  },
+  "cerny-most": {
+   "title": {
+    "en": "Černý Most",
+    "cz": "Černý Most",
+    "zh": "黑桥",
+    "de": "Černý Most"
+   },
+   "text": {
+    "en": "Černý Most lies in the north-east of Prague, belongs to Prague 14 and is one of the city's youngest large housing estates. The eastern end of metro line B is here, with a big shopping centre and a coach station beside th",
+    "cz": "Černý Most leží na severovýchodě Prahy, patří k Praze 14 a je jedním z nejmladších velkých pražských sídlišť. Končí tu linka metra B, vedle konečné je velké obchodní centrum a autobusové nádraží a za nimi dálnice a pole.",
+    "zh": "黑桥在布拉格的东北边，属于14区，是布拉格最年轻的大型住宅区之一。地铁B线的东端就在这里，终点站旁边是一座大购物中心和一个长途汽车站，再往外就是高速公路和田野。",
+    "de": "Černý Most liegt im Nordosten Prags, gehört zu Prag 14 und ist eine der jüngsten großen Wohnsiedlungen der Stadt. Hier endet die Metrolinie B im Osten, mit einem großen Einkaufszentrum und einem Busbahnhof neben der Ends"
+   },
+   "landmarks": [
+    "rajsk-zahrada-metro-station-1783287225844",
+    "cerny-most"
+   ]
+  },
+  "dolni-pocernice": {
+   "title": {
+    "en": "Dolní Počernice",
+    "cz": "Dolní Počernice",
+    "zh": "下波切尔尼采",
+    "de": "Dolní Počernice"
+   },
+   "text": {
+    "en": "Dolní Počernice lies in the east of Prague, under the administration of Prague 14, but it is a borough of its own. It has a chateau and chateau park, an old church, a few woods and the largest pond in Prague. It only joi",
+    "cz": "Dolní Počernice leží na východě Prahy ve správním obvodu Prahy 14, ale jsou samostatnou městskou částí. Je tu zámek se zámeckým parkem, starý kostel, několik lesíků a největší rybník v Praze. K Praze se připojily až v ro",
+    "zh": "下波切尔尼采在布拉格的东边，属于14区的管辖范围，但它是一个独立的小城区。这里有一座城堡和城堡公园、一座老教堂、几片树林，还有布拉格最大的池塘。1974年它才并入布拉格，至今还是一座小镇的样子。",
+    "de": "Dolní Počernice liegt im Osten Prags und wird von Prag 14 mitverwaltet, ist aber ein eigenständiger Stadtteil. Es hat ein Schloss mit Schlosspark, eine alte Kirche, ein paar Wäldchen und den größten Teich Prags. Erst 197"
+   },
+   "landmarks": [
+    "zamek-dolni-pocernice",
+    "park-u-cenku",
+    "vybeh-pro-zubry-dolni-pocernice",
+    "kostel-nanebevzeti-panny-marie-dolni-pocernice"
+   ]
+  },
+  "kyje": {
+   "title": {
+    "en": "Kyje",
+    "cz": "Kyje",
+    "zh": "基耶",
+    "de": "Kyje"
+   },
+   "text": {
+    "en": "Kyje lies in the east of Prague and belongs to Prague 14. It has an eight-hundred-year-old Romanesque church, a large pond, a little railway station and a newly built lookout tower. The tower blocks of Černý Most are rig",
+    "cz": "Kyje leží na východě Prahy a patří k Praze 14. Je tu osm set let starý románský kostel, velký rybník, malé nádraží a nově postavená rozhledna. Paneláky Černého Mostu jsou hned vedle, a přece si Kyje zachovaly ráz staré v",
+    "zh": "基耶在布拉格的东边，属于14区。这里有一座八百年前的罗曼式教堂、一个大池塘、一个小火车站，还有一座新建的观景塔。黑桥的高楼就在隔壁，可基耶自己还保留着老村子的样子。",
+    "de": "Kyje liegt im Osten Prags und gehört zu Prag 14. Es hat eine achthundert Jahre alte romanische Kirche, einen großen Teich, einen kleinen Bahnhof und einen neu gebauten Aussichtsturm. Die Hochhäuser von Černý Most stehen "
+   },
+   "landmarks": [
+    "kostel-svateho-bartolomeje-kyje",
+    "kyjsky-rybnik",
+    "rozhledna-doubravka",
+    "praha-kyje-zeleznicni-zastavka"
+   ]
+  },
+  "chodov": {
+   "title": {
+    "en": "Chodov",
+    "cz": "Chodov",
+    "zh": "霍多夫",
+    "de": "Chodov"
+   },
+   "text": {
+    "en": "Chodov lies in the south-east of Prague, belongs to Prague 11 and forms the northern half of the Jižní Město (\"South Town\") housing estate. It has a small medieval castle, one of the largest shopping centres in the count",
+    "cz": "Chodov leží na jihovýchodě Prahy, patří k Praze 11 a tvoří severní polovinu sídliště Jižní Město. Je tu malá středověká tvrz, jedno z největších obchodních center v zemi, kancelářský park a Národní archiv a hned na západ",
+    "zh": "霍多夫在布拉格的东南边，属于11区，是「南城」住宅区的北半部。这里有一座中世纪的小城堡、全国最大的购物中心之一、一片写字楼和国家档案馆，西边紧挨着一大片森林。",
+    "de": "Chodov liegt im Südosten Prags, gehört zu Prag 11 und bildet die nördliche Hälfte der Großsiedlung Jižní Město („Südstadt“). Es hat eine kleine mittelalterliche Burg, eines der größten Einkaufszentren des Landes, einen B"
+   },
+   "landmarks": [
+    "chodovska-tvrz",
+    "narodni-archiv",
+    "westfield-chodov",
+    "kunraticky-forest"
+   ]
+  },
+  "haje": {
+   "title": {
+    "en": "Háje",
+    "cz": "Háje",
+    "zh": "哈耶",
+    "de": "Háje"
+   },
+   "text": {
+    "en": "Háje lies in the south-east of Prague, belongs to Prague 11 and forms the southern half of the South Town housing estate. It is the end of metro line C, tower block after tower block, with a forest and a little zoo to th",
+    "cz": "Háje leží na jihovýchodě Prahy, patří k Praze 11 a tvoří jižní polovinu Jižního Města. Je tu konečná linky metra C, panelák vedle paneláku, a na východě les s malou zoo.",
+    "zh": "哈耶在布拉格的东南边，属于11区，是「南城」住宅区的南半部。这里是地铁C线的终点，高楼一栋挨一栋，东边是一片带小动物园的森林。",
+    "de": "Háje liegt im Südosten Prags, gehört zu Prag 11 und bildet die südliche Hälfte der Südstadt. Hier endet die Metrolinie C, Hochhaus reiht sich an Hochhaus, und im Osten liegen ein Wald und ein kleiner Zoo."
+   },
+   "landmarks": [
+    "cosmonauts-monument-1783380746060",
+    "haje",
+    "zoopark-milicov",
+    "-1783379166594"
+   ]
+  },
+  "modrany": {
+   "title": {
+    "en": "Modřany",
+    "cz": "Modřany",
+    "zh": "莫德扎尼",
+    "de": "Modřany"
+   },
+   "text": {
+    "en": "Modřany lies in the south of Prague on the right bank of the Vltava and belongs to Prague 12. By the river are a long cycle path and the old village, on the slopes a large housing estate, and in between a deep gorge and ",
+    "cz": "Modřany leží na jihu Prahy na pravém břehu Vltavy a patří k Praze 12. U řeky je dlouhá cyklostezka a stará ves, ve svazích velké sídliště a mezi nimi hluboká rokle a vinice.",
+    "zh": "莫德扎尼在布拉格的南边，伏尔塔瓦河的右岸，属于12区。河边是一条长长的自行车道和老村子，山坡上是一大片住宅区，中间有一道深深的峡谷和一片葡萄园。",
+    "de": "Modřany liegt im Süden Prags am rechten Moldauufer und gehört zu Prag 12. Am Fluss verlaufen ein langer Radweg und das alte Dorf, an den Hängen liegt eine große Plattenbausiedlung, und dazwischen gibt es eine tiefe Schlu"
+   },
+   "landmarks": [
+    "modranska-rokle",
+    "modranska-vinice",
+    "kostel-panny-marie-modrany",
+    "radnice-prahy-12"
+   ]
+  },
+  "stodulky": {
+   "title": {
+    "en": "Stodůlky",
+    "cz": "Stodůlky",
+    "zh": "斯托杜尔基",
+    "de": "Stodůlky"
+   },
+   "text": {
+    "en": "Stodůlky lies in the south-west of Prague, belongs to Prague 13 and is the centre of Jihozápadní Město, \"South-West Town\". It takes in the housing estates of Lužiny, Nové Butovice, Velká Ohrada and others, with a very la",
+    "cz": "Stodůlky leží na jihozápadě Prahy, patří k Praze 13 a jsou středem Jihozápadního Města. Patří k nim sídliště Lužiny, Nové Butovice, Velká Ohrada a další, uprostřed s velkým Centrálním parkem a na okraji s kostelem a stat",
+    "zh": "斯托杜尔基在布拉格的西南边，属于13区，是「西南城」的中心。这里包括卢日尼、新布托维采、大欧赫拉达等几片住宅区，中间有一座很大的中央公园，边上还留着老斯托杜尔基村子的教堂和农庄。",
+    "de": "Stodůlky liegt im Südwesten Prags, gehört zu Prag 13 und ist das Zentrum von Jihozápadní Město, der „Südweststadt“. Dazu gehören die Siedlungen Lužiny, Nové Butovice, Velká Ohrada und weitere, mit einem sehr großen Zentr"
+   },
+   "landmarks": [
+    "centralni-park-praha",
+    "stredoveky-skanzen-repora",
+    "stare-stodulky",
+    "church-of-st-james-the-greater-in-stodlky-1783286156715"
+   ]
+  },
+  "reporyje": {
+   "title": {
+    "en": "Řeporyje",
+    "cz": "Řeporyje",
+    "zh": "热波里耶",
+    "de": "Řeporyje"
+   },
+   "text": {
+    "en": "Řeporyje lies on the south-western edge of Prague, under the administration of Prague 13, but it is a borough of its own. It is an old village tucked into a valley, surrounded by limestone, old lime kilns and a railway v",
+    "cz": "Řeporyje leží na jihozápadním okraji Prahy ve správním obvodu Prahy 13, ale jsou samostatnou městskou částí. Je to stará ves schovaná v údolí, obklopená vápencem, starými vápenkami a železničním viaduktem, a kolem vede P",
+    "zh": "热波里耶在布拉格的西南边缘，属于13区的管辖范围，但它是一个独立的小城区。这是一座藏在山谷里的老村子，周围是石灰岩、老石灰窑和一条铁路高架桥，布拉格的环城公路从旁边经过。",
+    "de": "Řeporyje liegt am südwestlichen Rand Prags und wird von Prag 13 mitverwaltet, ist aber ein eigenständiger Stadtteil. Es ist ein altes Dorf, eingebettet in ein Tal, umgeben von Kalkstein, alten Kalköfen und einem Eisenbah"
+   },
+   "landmarks": [
+    "dalejsky-profil",
+    "vapenka-biskup-kvis-kotrba",
+    "zeleznicni-viadukt-reporyje",
+    "kostel-svateho-petra-a-pavla-reporyje"
+   ]
+  },
+  "radotin": {
+   "title": {
+    "en": "Radotín",
+    "cz": "Radotín",
+    "zh": "拉多丁",
+    "de": "Radotín"
+   },
+   "text": {
+    "en": "Radotín lies in the south-western corner of Prague on the Berounka river and belongs to Prague 16. It is a small town with its own square and church, surrounded by limestone cliffs, quarries and a big cement works, yet i",
+    "cz": "Radotín leží v jihozápadním cípu Prahy na Berounce a patří k Praze 16. Je to městečko s vlastním náměstím a kostelem, obklopené vápencovými skalami, lomy a velkou cementárnou, a přitom je jeho údolí přírodní rezervací s ",
+    "zh": "拉多丁在布拉格的西南角，贝龙卡河边，属于16区。它是一座有自己广场和教堂的小城，四周是石灰岩峭壁、采石场和一座大水泥厂，山谷里却是自然保护区，还有一个天然的游泳池塘。",
+    "de": "Radotín liegt in der südwestlichen Ecke Prags an der Berounka und gehört zu Prag 16. Es ist eine Kleinstadt mit eigenem Platz und eigener Kirche, umgeben von Kalksteinfelsen, Steinbrüchen und einem großen Zementwerk, und"
+   },
+   "landmarks": [
+    "radotinske-skaly",
+    "radotinske-udoli",
+    "hvizdalka",
+    "biotop-radotin"
+   ]
+  },
+  "velka-chuchle": {
+   "title": {
+    "en": "Velká Chuchle",
+    "cz": "Velká Chuchle",
+    "zh": "大胡赫莱",
+    "de": "Velká Chuchle"
+   },
+   "text": {
+    "en": "Velká Chuchle lies on the left bank of the Vltava in the south of Prague, under the administration of Prague 16, but it is a borough of its own. It is best known for its racecourse, and also has an old village, an old li",
+    "cz": "Velká Chuchle leží na levém břehu Vltavy na jihu Prahy ve správním obvodu Prahy 16, ale je samostatnou městskou částí. Nejznámější je dostihovým závodištěm, a má i starou ves, starou vápenku a kostel na malém kopci.",
+    "zh": "大胡赫莱在伏尔塔瓦河左岸、布拉格的南边，属于16区的管辖范围，但它是一个独立的小城区。这里最有名的是一座赛马场，还有一个老村子、一座老石灰窑和一座小山上的教堂。",
+    "de": "Velká Chuchle liegt am linken Moldauufer im Süden Prags und wird von Prag 16 mitverwaltet, ist aber ein eigenständiger Stadtteil. Bekannt ist es vor allem für seine Pferderennbahn; dazu gibt es ein altes Dorf, einen alte"
+   },
+   "landmarks": [
+    "dostihove-zavodiste-velka-chuchle",
+    "velka-chuchle",
+    "pacold-lime-kiln-1783428336935",
+    "church-of-st-john-of-nepomuk-1783465388619"
+   ]
+  },
+  "mala-chuchle": {
+   "title": {
+    "en": "Malá Chuchle",
+    "cz": "Malá Chuchle",
+    "zh": "小胡赫莱",
+    "de": "Malá Chuchle"
+   },
+   "text": {
+    "en": "Malá Chuchle lies just north of Velká Chuchle, squeezed between the Vltava and a steep hillside, and belongs to Prague 16. It has an old church, a spring said to have healing powers, an old mill and sugar factory, and a ",
+    "cz": "Malá Chuchle leží kousek na sever od Velké Chuchle, sevřená mezi Vltavou a strmým svahem, a patří k Praze 16. Je tu starý kostel, pramen s prý léčivými účinky, starý mlýn a cukrovar a malý zookoutek.",
+    "zh": "小胡赫莱在大胡赫莱的北边，夹在伏尔塔瓦河和陡峭的山坡之间，属于16区。这里有一座老教堂、一眼据说能治病的泉水、一座旧磨坊和糖厂，还有一个小小的动物角。",
+    "de": "Malá Chuchle liegt gleich nördlich von Velká Chuchle, eingezwängt zwischen Moldau und einem steilen Hang, und gehört zu Prag 16. Es hat eine alte Kirche, eine Quelle, der Heilkräfte nachgesagt werden, eine alte Mühle und"
+   },
+   "landmarks": [
+    "marys-spring-1783463381068",
+    "chuchelske-lazne",
+    "kostel-narozeni-panny-marie-mala-chuchle",
+    "mlyn-a-cukrovar-mala-chuchle"
+   ]
+  },
+  "repy": {
+   "title": {
+    "en": "Řepy",
+    "cz": "Řepy",
+    "zh": "热皮",
+    "de": "Řepy"
+   },
+   "text": {
+    "en": "Řepy lies in the west of Prague and belongs to Prague 17. It has a 1980s housing estate, a forest park, the old home of a religious order of sisters and a Baroque pilgrimage church on White Mountain. The battlefield of W",
+    "cz": "Řepy leží na západě Prahy a patří k Praze 17. Je tu sídliště z osmdesátých let, lesopark, starý domov řádových sester a barokní poutní kostel na Bílé hoře. Bělohorské bojiště je hned vedle.",
+    "zh": "热皮在布拉格的西边，属于17区。这里有一片1980年代的住宅区、一座森林公园、一座修女会的老院子，还有白山上的一座巴洛克朝圣教堂。白山古战场就在旁边。",
+    "de": "Řepy liegt im Westen Prags und gehört zu Prag 17. Es hat eine Plattenbausiedlung aus den 1980er-Jahren, einen Waldpark, das alte Haus eines Schwesternordens und eine barocke Wallfahrtskirche am Weißen Berg. Das Schlachtf"
+   },
+   "landmarks": [
+    "the-pilgrimage-site-of-our-lady-of-victory-on-white-mountain-1783352113593",
+    "domov-sv-karla-boromejskeho",
+    "lesopark-repy",
+    "repy"
+   ]
+  },
+  "letnany": {
+   "title": {
+    "en": "Letňany",
+    "cz": "Letňany",
+    "zh": "莱特尼",
+    "de": "Letňany"
+   },
+   "text": {
+    "en": "Letňany lies in the north of Prague and belongs to Prague 18. It is the northern end of metro line C, with an exhibition centre and an old airfield, surrounded by new apartment blocks, older estates and fields.",
+    "cz": "Letňany leží na severu Prahy a patří k Praze 18. Jsou severní konečnou linky metra C, s výstavištěm a starým letištěm, obklopené novými bytovými domy, staršími sídlišti a poli.",
+    "zh": "莱特尼在布拉格的北边，属于18区。这里是地铁C线的北端，有一座展览中心和一座老机场，周围是新公寓、老住宅区和田野。",
+    "de": "Letňany liegt im Norden Prags und gehört zu Prag 18. Hier endet die Metrolinie C im Norden, es gibt ein Messegelände und einen alten Flugplatz, ringsum neue Wohnblocks, ältere Siedlungen und Felder."
+   },
+   "landmarks": [
+    "letiste-letnany",
+    "pva-expo-praha",
+    "kaple-svateho-krize-letnany",
+    "letňany"
+   ]
+  },
+  "cakovice": {
+   "title": {
+    "en": "Čakovice",
+    "cz": "Čakovice",
+    "zh": "查科维采",
+    "de": "Čakovice"
+   },
+   "text": {
+    "en": "Čakovice lies in the north of Prague and belongs to Prague 18, with a Baroque chateau and its park, an old church and a railway station. It still feels like a small town, and neighbouring Miškovice and Třeboradice are st",
+    "cz": "Čakovice leží na severu Prahy a patří k Praze 18, s barokním zámkem a parkem, starým kostelem a nádražím. Pořád působí jako městečko a sousední Miškovice a Třeboradice jsou dodnes tiché vesničky.",
+    "zh": "查科维采在布拉格的北边，属于18区，有一座巴洛克城堡和城堡公园、一座老教堂和一个火车站。它至今还带着小镇的样子，旁边的米什科维采和特热博拉迪采还是安静的小村子。",
+    "de": "Čakovice liegt im Norden Prags und gehört zu Prag 18, mit einem Barockschloss samt Park, einer alten Kirche und einem Bahnhof. Es fühlt sich noch wie ein Städtchen an, und die benachbarten Miškovice und Třeboradice sind "
+   },
+   "landmarks": [
+    "zamek-cakovice",
+    "kostel-svateho-remigia-cakovice",
+    "akovice-1782388528328",
+    "urad-mc-praha-cakovice"
+   ]
+  },
+  "kbely": {
+   "title": {
+    "en": "Kbely",
+    "cz": "Kbely",
+    "zh": "克贝利",
+    "de": "Kbely"
+   },
+   "text": {
+    "en": "Kbely lies in the north-east of Prague and belongs to Prague 19. It is almost entirely taken up by a military airfield and its aviation museum, surrounded by family houses and gardens.",
+    "cz": "Kbely leží na severovýchodě Prahy a patří k Praze 19. Skoro celé je zabírá vojenské letiště a jeho letecké muzeum, obklopené rodinnými domy a zahradami.",
+    "zh": "克贝利在布拉格的东北边，属于19区。这里几乎被一座军用机场和它的航空博物馆占满了，周围是独栋房和花园。",
+    "de": "Kbely liegt im Nordosten Prags und gehört zu Prag 19. Fast der ganze Ort wird von einem Militärflugplatz und seinem Luftfahrtmuseum eingenommen, ringsum Einfamilienhäuser und Gärten."
+   },
+   "landmarks": [
+    "letecke-muzeum-kbely",
+    "praha-kbely-airport-1783209394743"
+   ]
+  },
+  "horni-pocernice": {
+   "title": {
+    "en": "Horní Počernice",
+    "cz": "Horní Počernice",
+    "zh": "上波切尔尼采",
+    "de": "Horní Počernice"
+   },
+   "text": {
+    "en": "Horní Počernice lies on the north-eastern edge of Prague and is Prague 20 all by itself, about seventeen thousand people. It grew out of the old villages of Horní Počernice, Chvaly and Svépravice, and has its own theatre",
+    "cz": "Horní Počernice leží na severovýchodním okraji Prahy a jsou samy o sobě Prahou 20, kolem sedmnácti tisíc lidí. Vyrostly ze starých vsí Horní Počernice, Chvaly a Svépravice a mají vlastní divadlo, kulturní centrum a starý",
+    "zh": "上波切尔尼采在布拉格的东北边缘，自己就是20区，一万七千人左右。它由上波切尔尼采、赫瓦利和斯韦普拉维采几个老村子连成，有自己的剧院、文化中心和一座古老的城堡，高速公路从旁边经过。",
+    "de": "Horní Počernice liegt am nordöstlichen Rand Prags und ist ganz allein Prag 20, mit rund siebzehntausend Einwohnern. Es ist aus den alten Dörfern Horní Počernice, Chvaly und Svépravice zusammengewachsen und hat ein eigene"
+   },
+   "landmarks": [
+    "chvalsky-zamek"
+   ]
+  },
+  "klanovice": {
+   "title": {
+    "en": "Klánovice",
+    "cz": "Klánovice",
+    "zh": "克拉诺维采",
+    "de": "Klánovice"
+   },
+   "text": {
+    "en": "Klánovice lies at the eastern edge of Prague, belongs to Prague 21 and is a villa quarter hidden in a forest. All around is the great Klánovice forest, its streets are lined with villas more than a century old, and the s",
+    "cz": "Klánovice leží na východním okraji Prahy, patří k Praze 21 a jsou vilovou čtvrtí schovanou v lese. Kolem dokola je velký Klánovický les, ulice lemují víc než sto let staré vily a příměstské nádraží stojí na kraji lesa.",
+    "zh": "克拉诺维采在布拉格的最东边，属于21区，是一片藏在森林里的别墅区。四周是大片的克拉诺维采森林，街道两旁是一百多年前的老别墅，郊区火车站就在森林边上。",
+    "de": "Klánovice liegt am östlichen Rand Prags, gehört zu Prag 21 und ist ein Villenviertel, versteckt in einem Wald. Rundherum liegt der große Klánovice-Wald, die Straßen sind von über hundert Jahre alten Villen gesäumt, und d"
+   },
+   "landmarks": [
+    "klanovsky-les",
+    "klanovice",
+    "kostel-nanebevzeti-panny-marie-klanovice"
+   ]
+  },
+  "uhrineves": {
+   "title": {
+    "en": "Uhříněves",
+    "cz": "Uhříněves",
+    "zh": "乌赫日涅维斯",
+    "de": "Uhříněves"
+   },
+   "text": {
+    "en": "Uhříněves lies on the south-eastern edge of Prague and is the centre of Prague 22, a small town with its own square, church and railway station. It is surrounded by fields, ponds and a few small villages, with plenty of ",
+    "cz": "Uhříněves leží na jihovýchodním okraji Prahy a je středem Prahy 22, městečkem s vlastním náměstím, kostelem a nádražím. Obklopují ji pole, rybníky a několik malých vsí a za posledních dvacet let k ní přibylo hodně nové v",
+    "zh": "乌赫日涅维斯在布拉格的东南边缘，是22区的中心，一座有自己广场、教堂和火车站的小城。周围是田野、池塘和几座小村子，最近二十年又长出了不少新住宅区。",
+    "de": "Uhříněves liegt am südöstlichen Rand Prags und ist das Zentrum von Prag 22, eine Kleinstadt mit eigenem Platz, eigener Kirche und eigenem Bahnhof. Ringsum liegen Felder, Teiche und ein paar Dörfchen, dazu viele Neubauten"
+   },
+   "landmarks": [
+    "uhrineves",
+    "kostel-vsech-svatych-uhrineves",
+    "vila-na-zamecku-uhrineves",
+    "evangelicky-kostel-uhrineves"
+   ]
+  },
+  "hodkovicky": {
+   "title": {
+    "en": "Hodkovičky",
+    "cz": "Hodkovičky",
+    "zh": "霍德科维奇基",
+    "de": "Hodkovičky"
+   },
+   "text": {
+    "en": "Hodkovičky is a narrow riverside strip on the right bank of the Vltava between Braník and Modřany, belonging to Prague 4. It is mostly quiet villas and gardens, with a cycle path along the river and a railway bridge span",
+    "cz": "Hodkovičky jsou úzký pruh břehu na pravé straně Vltavy mezi Braníkem a Modřany a patří k Praze 4. Jsou tu hlavně klidné vily a zahrady, podél řeky cyklostezka a nad hlavou železniční most přes vodu.",
+    "zh": "霍德科维奇基是伏尔塔瓦河右岸、布拉尼克和莫德扎尼之间的一条窄窄的河边地带，属于4区。这里大多是安静的别墅和花园，河边是自行车道，一座铁路桥从头顶跨过河面。",
+    "de": "Hodkovičky ist ein schmaler Uferstreifen am rechten Moldauufer zwischen Braník und Modřany und gehört zu Prag 4. Hier gibt es vor allem ruhige Villen und Gärten, einen Radweg am Fluss und eine Eisenbahnbrücke, die sich ü"
+   },
+   "landmarks": [
+    "hodkoviky-1783378464116",
+    "branicky-most"
+   ]
+  },
+  "lhotka": {
+   "title": {
+    "en": "Lhotka",
+    "cz": "Lhotka",
+    "zh": "洛特卡",
+    "de": "Lhotka"
+   },
+   "text": {
+    "en": "Lhotka lies south of Krč in Prague 4, half old village and half 1970s housing estate. It has an old farmstead, a new church and a natural swimming pond where the neighbourhood cools off in summer.",
+    "cz": "Lhotka leží jižně od Krče v Praze 4, napůl stará ves a napůl sídliště ze sedmdesátých let. Je tu starý dvůr, nový kostel a přírodní koupací biotop, kde se okolí v létě osvěží.",
+    "zh": "洛特卡在克尔奇的南边，属于4区，一半是老村子，一半是1970年代的住宅区。这里有一座老庄园、一座新教堂，还有一个天然的游泳池塘，夏天是附近居民的消暑去处。",
+    "de": "Lhotka liegt südlich von Krč in Prag 4, halb altes Dorf, halb Plattenbausiedlung aus den 1970er-Jahren. Es hat einen alten Gutshof, eine neue Kirche und einen Naturbadeteich, in dem sich die Nachbarschaft im Sommer abküh"
+   },
+   "landmarks": [
+    "lhotka",
+    "novy-dvur-lhotka",
+    "koupaliste-lhotka"
+   ]
+  },
+  "holyne": {
+   "title": {
+    "en": "Holyně",
+    "cz": "Holyně",
+    "zh": "霍利涅",
+    "de": "Holyně"
+   },
+   "text": {
+    "en": "Holyně is a small village on the plateau in the south-west of Prague, part of the Slivenec borough in Prague 5, surrounded by fields with a limestone valley next to it. It is one of the smallest and quietest quarters in ",
+    "cz": "Holyně je malá ves na planině na jihozápadě Prahy, součást městské části Slivenec v Praze 5, obklopená poli, s vápencovým údolím hned vedle. Patří k nejmenším a nejtišším pražským katastrálním územím.",
+    "zh": "霍利涅是布拉格西南高原上的一个小村子，属于5区的斯利韦内茨区，四周是田野，旁边是一道石灰岩山谷。它是布拉格最小、最安静的地籍区之一。",
+    "de": "Holyně ist ein kleines Dorf auf der Hochebene im Südwesten Prags, Teil des Stadtteils Slivenec in Prag 5, umgeben von Feldern, mit einem Kalksteintal daneben. Es ist eines der kleinsten und ruhigsten Viertel Prags."
+   },
+   "landmarks": [
+    "holyne"
+   ]
+  },
+  "radlice": {
+   "title": {
+    "en": "Radlice",
+    "cz": "Radlice",
+    "zh": "拉德利采",
+    "de": "Radlice"
+   },
+   "text": {
+    "en": "Radlice lies in a valley between Smíchov and Jinonice and belongs to Prague 5. At the bottom of the valley are old factories and new office blocks, on the slopes villas and little woods. In recent years a big bank moved ",
+    "cz": "Radlice leží v údolí mezi Smíchovem a Jinonicemi a patří k Praze 5. Na dně údolí jsou staré továrny a nové kancelářské budovy, ve svazích vily a lesíky. V posledních letech sem velká banka přestěhovala své sídlo a z Radl",
+    "zh": "拉德利采在斯米霍夫和伊诺尼采之间的一条山谷里，属于5区。谷底是老工厂和新写字楼，山坡上是别墅和小树林。这几年，一家大银行把总部搬到了这里，拉德利采成了布拉格新的办公区之一。",
+    "de": "Radlice liegt in einem Tal zwischen Smíchov und Jinonice und gehört zu Prag 5. Unten im Tal stehen alte Fabriken und neue Bürohäuser, an den Hängen Villen und kleine Wäldchen. In den letzten Jahren hat eine große Bank ih"
+   },
+   "landmarks": [
+    "radlice-1783287722484",
+    "walter-praguecast-1783288126626",
+    "maidens-castles-dvn-1783211067574"
+   ]
+  },
+  "slivenec": {
+   "title": {
+    "en": "Slivenec",
+    "cz": "Slivenec",
+    "zh": "斯利韦内茨",
+    "de": "Slivenec"
+   },
+   "text": {
+    "en": "Slivenec is a small borough on the south-western edge of Prague, under the administration of Prague 5. It has an old Gothic church, a few farmsteads and open fields, and beneath the surrounding slopes lies a red limeston",
+    "cz": "Slivenec je malá městská část na jihozápadním okraji Prahy ve správním obvodu Prahy 5. Je tu starý gotický kostel, několik statků a pole a pod okolními svahy leží červený vápenec.",
+    "zh": "斯利韦内茨是布拉格西南边缘的一个小城区，属于5区的管辖范围。这里有一座哥特式的老教堂、几座农庄和一片片田野，周围的山坡下埋着一种红色的石灰岩。",
+    "de": "Slivenec ist ein kleiner Stadtteil am südwestlichen Rand Prags, den Prag 5 mitverwaltet. Er hat eine alte gotische Kirche, ein paar Gehöfte und offene Felder, und unter den Hängen ringsum liegt ein roter Kalkstein."
+   },
+   "landmarks": [
+    "praha-slivenec-1783284155102",
+    "rozvodna-reporyje"
+   ]
+  },
+  "lysolaje": {
+   "title": {
+    "en": "Lysolaje",
+    "cz": "Lysolaje",
+    "zh": "利索拉耶",
+    "de": "Lysolaje"
+   },
+   "text": {
+    "en": "Lysolaje is a small village in a valley on the north-western edge of Prague, under the administration of Prague 6 but a borough of its own. The valley has a convent, a natural swimming pond and a nature reserve, surround",
+    "cz": "Lysolaje jsou malá ves v údolí na severozápadním okraji Prahy ve správním obvodu Prahy 6, ale samostatná městská část. V údolí je klášter, přírodní koupací biotop a přírodní rezervace, kolem lesy a pole.",
+    "zh": "利索拉耶是布拉格西北边缘一条山谷里的小村子，属于6区的管辖范围，但它是一个独立的小城区。山谷里有一座修女院、一个天然游泳池塘和一片自然保护区，周围是树林和田野。",
+    "de": "Lysolaje ist ein kleines Dorf in einem Tal am nordwestlichen Rand Prags, von Prag 6 mitverwaltet, aber ein eigenständiger Stadtteil. Im Tal gibt es ein Kloster, einen Naturbadeteich und ein Naturschutzgebiet, umgeben von"
+   },
+   "landmarks": [
+    "klaster-dominikanek-lysolaje",
+    "lysolajsky-biotop",
+    "bozi-muka-lysolaje"
+   ]
+  },
+  "nebusice": {
+   "title": {
+    "en": "Nebušice",
+    "cz": "Nebušice",
+    "zh": "内布希采",
+    "de": "Nebušice"
+   },
+   "text": {
+    "en": "Nebušice lies in the north-west of Prague, north of the Šárka valley, under the administration of Prague 6 but a borough of its own. It is a quiet area of villas and new housing, with a church, an international school an",
+    "cz": "Nebušice leží na severozápadě Prahy severně od Šáreckého údolí ve správním obvodu Prahy 6, ale jsou samostatnou městskou částí. Je to klidná oblast vil a nových domů s kostelem, mezinárodní školou a výšinami s výhledem d",
+    "zh": "内布希采在布拉格的西北边，沙尔卡山谷的北边，属于6区的管辖范围，但它是一个独立的小城区。这里是一片安静的别墅和新住宅，有一座教堂、一所国际学校，还有能俯瞰山谷的高地。",
+    "de": "Nebušice liegt im Nordwesten Prags, nördlich des Šárka-Tals, von Prag 6 mitverwaltet, aber ein eigenständiger Stadtteil. Es ist eine ruhige Gegend mit Villen und Neubauten, mit einer Kirche, einer internationalen Schule "
+   },
+   "landmarks": [
+    "kostel-svateho-cyrila-a-metodeje-nebusice",
+    "nebusicke-oko"
+   ]
+  },
+  "predni-kopanina": {
+   "title": {
+    "en": "Přední Kopanina",
+    "cz": "Přední Kopanina",
+    "zh": "前科帕尼纳",
+    "de": "Přední Kopanina"
+   },
+   "text": {
+    "en": "Přední Kopanina is a small village beside the airport runway, under the administration of Prague 6. Its most striking sight is an ancient church on a small hill, with planes sweeping overhead from time to time.",
+    "cz": "Přední Kopanina je malá ves vedle letištní ranveje ve správním obvodu Prahy 6. Nejnápadnější je tu starobylý kostel na malém pahorku, nad kterým občas prolétají letadla.",
+    "zh": "前科帕尼纳是机场跑道旁边的一个小村子，属于6区的管辖范围。村里最显眼的，是一座建在小山丘上的古老教堂，头顶上时不时有飞机掠过。",
+    "de": "Přední Kopanina ist ein kleines Dorf neben der Start- und Landebahn des Flughafens, von Prag 6 mitverwaltet. Sein auffälligster Anblick ist eine uralte Kirche auf einem kleinen Hügel, über die immer wieder Flugzeuge hinw"
+   },
+   "landmarks": [
+    "kostel-svate-mari-magdaleny-predni-kopanina"
+   ]
+  },
+  "veleslavin": {
+   "title": {
+    "en": "Veleslavín",
+    "cz": "Veleslavín",
+    "zh": "韦莱斯拉温",
+    "de": "Veleslavín"
+   },
+   "text": {
+    "en": "Veleslavín lies in Prague 6 between Vokovice and Ruzyně, with a small chateau, a few housing estates and a metro station. It is a quiet residential area, and the road to the airport runs right through it.",
+    "cz": "Veleslavín leží v Praze 6 mezi Vokovicemi a Ruzyní a má malý zámek, několik sídlišť a stanici metra. Je to klidná obytná čtvrť a vede jí silnice na letiště.",
+    "zh": "韦莱斯拉温在6区，夹在沃科维采和鲁津之间，有一座小城堡、几片住宅区和一座地铁站。它是一片安静的居住区，去机场的路正好从这里经过。",
+    "de": "Veleslavín liegt in Prag 6 zwischen Vokovice und Ruzyně, mit einem kleinen Schloss, ein paar Siedlungen und einer Metrostation. Es ist eine ruhige Wohngegend, und die Straße zum Flughafen führt mitten hindurch."
+   },
+   "landmarks": [
+    "zamek-veleslavin",
+    "hotel-krystal"
+   ]
+  },
+  "brezineves": {
+   "title": {
+    "en": "Březiněves",
+    "cz": "Březiněves",
+    "zh": "布热吉涅韦斯",
+    "de": "Březiněves"
+   },
+   "text": {
+    "en": "Březiněves is a small village on the northern edge of Prague, under the administration of Prague 8 but a borough of its own, surrounded by fields, a few country lanes and some newly built houses.",
+    "cz": "Březiněves je malá ves na severním okraji Prahy ve správním obvodu Prahy 8, ale samostatná městská část, obklopená poli, několika polními cestami a pár novými domy.",
+    "zh": "布热吉涅韦斯是布拉格北边缘的一个小村子，属于8区的管辖范围，但它是一个独立的小城区。四周是田野，几条乡间小路，几座新盖的房子。",
+    "de": "Březiněves ist ein kleines Dorf am nördlichen Rand Prags, von Prag 8 mitverwaltet, aber ein eigenständiger Stadtteil, umgeben von Feldern, ein paar Feldwegen und einigen neu gebauten Häusern."
+   },
+   "landmarks": [
+    "brezineves"
+   ]
+  },
+  "dolni-chabry": {
+   "title": {
+    "en": "Dolní Chabry",
+    "cz": "Dolní Chabry",
+    "zh": "下哈布里",
+    "de": "Dolní Chabry"
+   },
+   "text": {
+    "en": "Dolní Chabry lies in the north of Prague, under the administration of Prague 8, a borough of its own. It has an old church, some new housing, and a big stone said once to have been a man.",
+    "cz": "Dolní Chabry leží na severu Prahy ve správním obvodu Prahy 8 a jsou samostatnou městskou částí. Je tu starý kostel, nějaká nová zástavba a velký kámen, o kterém se říká, že býval člověkem.",
+    "zh": "下哈布里在布拉格的北边，属于8区的管辖范围，是一个独立的小城区。这里有一座老教堂、一些新住宅，还有一块据说是人变成的大石头。",
+    "de": "Dolní Chabry liegt im Norden Prags, von Prag 8 mitverwaltet, ein eigenständiger Stadtteil. Es hat eine alte Kirche, einige Neubauten und einen großen Stein, der einmal ein Mensch gewesen sein soll."
+   },
+   "landmarks": [
+    "zkamenely-slouha",
+    "kostel-steti-sv-jana-krtitele-dolni-chabry"
+   ]
+  },
+  "cimice": {
+   "title": {
+    "en": "Čimice",
+    "cz": "Čimice",
+    "zh": "齐米采",
+    "de": "Čimice"
+   },
+   "text": {
+    "en": "Čimice lies east of Bohnice in Prague 8, with an old village and a housing estate on one side and a deep valley on the other, a nature reserve of rocks, a stream and woods.",
+    "cz": "Čimice leží východně od Bohnic v Praze 8, na jedné straně stará ves a sídliště, na druhé hluboké údolí, přírodní rezervace se skalami, potokem a lesy.",
+    "zh": "齐米采在博赫尼采的东边，属于8区，一边是老村子和住宅区，一边是一条深深的山谷，山谷里是自然保护区，有岩石、小溪和树林。",
+    "de": "Čimice liegt östlich von Bohnice in Prag 8, mit einem alten Dorf und einer Siedlung auf der einen Seite und einem tiefen Tal auf der anderen, einem Naturschutzgebiet aus Felsen, einem Bach und Wald."
+   },
+   "landmarks": [
+    "cimicke-udoli"
+   ]
+  },
+  "dablice": {
+   "title": {
+    "en": "Ďáblice",
+    "cz": "Ďáblice",
+    "zh": "达布利采",
+    "de": "Ďáblice"
+   },
+   "text": {
+    "en": "Ďáblice lies in the north of Prague, under the administration of Prague 8, a borough of its own. It has an observatory, a surveying tower, a large wood, and a cemetery with a heavy history.",
+    "cz": "Ďáblice leží na severu Prahy ve správním obvodu Prahy 8 a jsou samostatnou městskou částí. Je tu hvězdárna, geodetická věž, velký háj a hřbitov s těžkou historií.",
+    "zh": "达布利采在布拉格的北边，属于8区的管辖范围，是一个独立的小城区。这里有一座天文台、一座测量塔、一片大树林，还有一座有着沉重历史的公墓。",
+    "de": "Ďáblice liegt im Norden Prags, von Prag 8 mitverwaltet, ein eigenständiger Stadtteil. Es hat eine Sternwarte, einen Vermessungsturm, einen großen Wald und einen Friedhof mit schwerer Geschichte."
+   },
+   "landmarks": [
+    "hvezdarna-dablice",
+    "geodeticka-vez-ladvi",
+    "dablicky-hrbitov"
+   ]
+  },
+  "hrdlorezy": {
+   "title": {
+    "en": "Hrdlořezy",
+    "cz": "Hrdlořezy",
+    "zh": "赫尔德洛热齐",
+    "de": "Hrdlořezy"
+   },
+   "text": {
+    "en": "Hrdlořezy lies on the Rokytka stream in the east of the city and belongs to Prague 9, a small old neighbourhood beside a nature park.",
+    "cz": "Hrdlořezy leží na potoce Rokytce na východě města a patří k Praze 9; je to malá stará čtvrť vedle přírodního parku.",
+    "zh": "赫尔德洛热齐在城东的罗基特卡小河边，属于9区，是一个小小的老街区，旁边是一片自然公园。",
+    "de": "Hrdlořezy liegt am Bach Rokytka im Osten der Stadt und gehört zu Prag 9, ein kleines altes Viertel neben einem Naturpark."
+   },
+   "landmarks": [
+    "prirodni-park-smetanka",
+    "meandry-rokytky"
+   ]
+  },
+  "strizkov": {
+   "title": {
+    "en": "Střížkov",
+    "cz": "Střížkov",
+    "zh": "斯特日日科夫",
+    "de": "Střížkov"
+   },
+   "text": {
+    "en": "Střížkov lies on the heights in the north of Prague 9, right next to Prosek, an area of housing estates and new apartment blocks. Its metro station has a vault like a giant glass caterpillar and is one of the most distin",
+    "cz": "Střížkov leží na výšinách na severu Prahy 9 hned vedle Proseka a tvoří ho sídliště a nové bytové domy. Zdejší stanice metra má klenbu jako obří skleněná housenka a patří k nejosobitějším stanicím v Praze.",
+    "zh": "斯特日日科夫在9区北边的高地上，紧挨着普罗塞克，是一片住宅区和新公寓楼。这里的地铁站有一个像巨大玻璃毛毛虫一样的拱顶，是布拉格最有个性的地铁站之一。",
+    "de": "Střížkov liegt auf den Anhöhen im Norden von Prag 9, direkt neben Prosek, eine Gegend aus Plattenbausiedlungen und neuen Wohnblocks. Seine Metrostation hat ein Gewölbe wie eine riesige gläserne Raupe und gehört zu den ma"
+   },
+   "landmarks": [
+    "stanice-metra-strizkov",
+    "dablicky-hrbitov"
+   ]
+  },
+  "kreslice": {
+   "title": {
+    "en": "Křeslice",
+    "cz": "Křeslice",
+    "zh": "克热斯利采",
+    "de": "Křeslice"
+   },
+   "text": {
+    "en": "Křeslice is a small village on the south-eastern edge of Prague, under the administration of Prague 11, a borough of its own. Surrounded by fields and woods, it is only a few kilometres from the tower blocks of South Tow",
+    "cz": "Křeslice jsou malá ves na jihovýchodním okraji Prahy ve správním obvodu Prahy 11 a samostatná městská část. Obklopené poli a lesy jsou jen pár kilometrů od paneláků Jižního Města, a přece úplně venkovské.",
+    "zh": "克热斯利采是布拉格东南边缘的一个小村子，属于11区的管辖范围，是一个独立的小城区。四周是田野和树林，离南城的高楼只有几公里，却完全是乡下的样子。",
+    "de": "Křeslice ist ein kleines Dorf am südöstlichen Rand Prags, von Prag 11 mitverwaltet, ein eigenständiger Stadtteil. Umgeben von Feldern und Wäldern liegt es nur ein paar Kilometer von den Hochhäusern der Südstadt entfernt "
+   },
+   "landmarks": [
+    "kameny-pruhonicky-stonehenge"
+   ]
+  },
+  "ujezd-u-pruhonic": {
+   "title": {
+    "en": "Újezd u Průhonic",
+    "cz": "Újezd u Průhonic",
+    "zh": "普鲁霍尼采旁乌耶兹德",
+    "de": "Újezd u Průhonic"
+   },
+   "text": {
+    "en": "Újezd u Průhonic lies on the south-eastern edge of Prague, under the administration of Prague 11, a borough of its own. It borders the Průhonice park just outside the city, with houses, ponds and fields all around.",
+    "cz": "Újezd u Průhonic leží na jihovýchodním okraji Prahy ve správním obvodu Prahy 11 a je samostatnou městskou částí. Sousedí s Průhonickým parkem hned za hranicí města a kolem jsou domy, rybníky a pole.",
+    "zh": "普鲁霍尼采旁乌耶兹德在布拉格的东南边缘，属于11区的管辖范围，是一个独立的小城区。它紧挨着布拉格城外的普鲁霍尼采公园，四周是住宅、池塘和田野。",
+    "de": "Újezd u Průhonic liegt am südöstlichen Rand Prags, von Prag 11 mitverwaltet, ein eigenständiger Stadtteil. Er grenzt an den Park von Průhonice gleich hinter der Stadtgrenze, ringsum Häuser, Teiche und Felder."
+   },
+   "landmarks": []
+  },
+  "seberov": {
+   "title": {
+    "en": "Šeberov",
+    "cz": "Šeberov",
+    "zh": "舍贝罗夫",
+    "de": "Šeberov"
+   },
+   "text": {
+    "en": "Šeberov lies on the south-eastern edge of Prague, under the administration of Prague 11, a borough of its own. It has several ponds, a wood and quiet family houses, and a pond nearby is a popular natural swimming spot in",
+    "cz": "Šeberov leží na jihovýchodním okraji Prahy ve správním obvodu Prahy 11 a je samostatnou městskou částí. Má několik rybníků, les a klidné rodinné domy a nedaleký rybník je v létě oblíbeným přírodním koupalištěm.",
+    "zh": "舍贝罗夫在布拉格的东南边缘，属于11区的管辖范围，是一个独立的小城区。这里有几个池塘、一片树林和安静的独栋房，附近的池塘夏天是很受欢迎的天然游泳场。",
+    "de": "Šeberov liegt am südöstlichen Rand Prags, von Prag 11 mitverwaltet, ein eigenständiger Stadtteil. Es hat mehrere Teiche, einen Wald und ruhige Einfamilienhäuser, und ein Teich in der Nähe ist im Sommer ein beliebter Bade"
+   },
+   "landmarks": []
+  },
+  "cholupice": {
+   "title": {
+    "en": "Cholupice",
+    "cz": "Cholupice",
+    "zh": "霍卢皮采",
+    "de": "Cholupice"
+   },
+   "text": {
+    "en": "Cholupice is one of the southernmost places in Prague and belongs to Prague 12, a small village on the plateau surrounded by fields, a pheasantry forest and a small reservoir.",
+    "cz": "Cholupice patří k nejjižnějším místům Prahy a k Praze 12; je to malá ves na planině obklopená poli, bažantnicí a malou nádrží.",
+    "zh": "霍卢皮采在布拉格的最南边之一，属于12区，是高原上的一个小村子，四周是田野、一片雉苑森林和一座小水库。",
+    "de": "Cholupice ist einer der südlichsten Orte Prags und gehört zu Prag 12, ein kleines Dorf auf der Hochebene, umgeben von Feldern, einem Fasanerie-Wald und einem kleinen Stausee."
+   },
+   "landmarks": [
+    "cholupice",
+    "cholupicka-bazantnice",
+    "libusska-prehrada"
+   ]
+  },
+  "kamyk": {
+   "title": {
+    "en": "Kamýk",
+    "cz": "Kamýk",
+    "zh": "卡米克",
+    "de": "Kamýk"
+   },
+   "text": {
+    "en": "Kamýk lies in Prague 12 north of Modřany and is mostly a 1980s housing estate. It also has a weather station that sends weather balloons up every day, and an avenue of old oaks.",
+    "cz": "Kamýk leží v Praze 12 severně od Modřan a je hlavně sídlištěm z osmdesátých let. Je tu také meteorologická stanice, která každý den vypouští meteorologické balony, a alej starých dubů.",
+    "zh": "卡米克在12区，莫德扎尼的北边，大部分是1980年代的住宅区。这里还有一座气象台，每天往天上放探空气球，以及一条老栎树的林荫道。",
+    "de": "Kamýk liegt in Prag 12 nördlich von Modřany und besteht vor allem aus einer Plattenbausiedlung der 1980er-Jahre. Außerdem gibt es hier eine Wetterstation, die jeden Tag Wetterballons aufsteigen lässt, und eine Allee alte"
+   },
+   "landmarks": [
+    "meteorologicka-vez-libus",
+    "stromoradi-dubu-letnich-hodkovicky"
+   ]
+  },
+  "komorany": {
+   "title": {
+    "en": "Komořany",
+    "cz": "Komořany",
+    "zh": "科莫尔扎尼",
+    "de": "Komořany"
+   },
+   "text": {
+    "en": "Komořany is a small riverside village on the right bank of the Vltava south of Modřany, belonging to Prague 12. There is a cycle path along the river, a memorial in the village, and the headquarters of the Czech Hydromet",
+    "cz": "Komořany jsou malá ves u řeky na pravém břehu Vltavy jižně od Modřan a patří k Praze 12. Podél řeky vede cyklostezka, ve vsi stojí pomník a sídlí tu Český hydrometeorologický ústav.",
+    "zh": "科莫尔扎尼是伏尔塔瓦河右岸、莫德扎尼南边的一个河边小村子，属于12区。河边是自行车道，村里有一座纪念碑，捷克水文气象局的总部也设在这里。",
+    "de": "Komořany ist ein kleines Dorf am rechten Moldauufer südlich von Modřany und gehört zu Prag 12. Am Fluss verläuft ein Radweg, im Dorf steht ein Denkmal, und hier sitzt das Tschechische Hydrometeorologische Institut."
+   },
+   "landmarks": [
+    "komorany",
+    "pomnik-neznamemu-padlemu-sance"
+   ]
+  },
+  "libus": {
+   "title": {
+    "en": "Libuš",
+    "cz": "Libuš",
+    "zh": "利布什",
+    "de": "Libuš"
+   },
+   "text": {
+    "en": "Libuš lies in the south of Prague, under the administration of Prague 12, a borough of its own, with an old village, new housing estates and wide fields. Metro line D, planned for decades, will one day have a station her",
+    "cz": "Libuš leží na jihu Prahy ve správním obvodu Prahy 12 a je samostatnou městskou částí se starou vsí, novými sídlišti a rozlehlými poli. Linka metra D, plánovaná celá desetiletí, tu jednou bude mít stanici.",
+    "zh": "利布什在布拉格的南边，属于12区的管辖范围，是一个独立的小城区，有老村子、新住宅区和大片的田野。规划了几十年的地铁D线，将来会在这里设站。",
+    "de": "Libuš liegt im Süden Prags, von Prag 12 mitverwaltet, ein eigenständiger Stadtteil, mit einem alten Dorf, neuen Siedlungen und weiten Feldern. Die seit Jahrzehnten geplante Metrolinie D soll hier eines Tages eine Station"
+   },
+   "landmarks": [
+    "libu-1782390702981"
+   ]
+  },
+  "pisnice": {
+   "title": {
+    "en": "Písnice",
+    "cz": "Písnice",
+    "zh": "皮斯尼采",
+    "de": "Písnice"
+   },
+   "text": {
+    "en": "Písnice is one of the southernmost places in Prague and belongs to Prague 12, an old village surrounded by new housing and fields. The 50th parallel runs right past the village, where a monument marks it, and just to the",
+    "cz": "Písnice patří k nejjižnějším místům Prahy a k Praze 12; je to stará ves obklopená novou zástavbou a poli. Kolem vsi vede přímo 50. rovnoběžka a označuje ji pomník a kousek severněji leží největší vietnamská tržnice ve mě",
+    "zh": "皮斯尼采在布拉格的最南边之一，属于12区，是一个老村子，四周是新住宅和田野。北纬50度线正好从村边穿过，那里立着一块纪念碑；再往北一点，就是城里最大的越南市场。",
+    "de": "Písnice ist einer der südlichsten Orte Prags und gehört zu Prag 12, ein altes Dorf, umgeben von Neubauten und Feldern. Direkt am Dorf verläuft der 50. Breitengrad, den ein Denkmal markiert, und gleich nördlich liegt der "
+   },
+   "landmarks": [
+    "sapa-praha",
+    "prubeh-50-rovnobezky",
+    "psnice-1783428724036",
+    "cesky-svaz-zpracovatelu-masa"
+   ]
+  },
+  "tocna": {
+   "title": {
+    "en": "Točná",
+    "cz": "Točná",
+    "zh": "托奇纳",
+    "de": "Točná"
+   },
+   "text": {
+    "en": "Točná lies on the plateau in the south of Prague and belongs to Prague 12. It has an old village, a small airfield and a nature reserve hiding the earthworks of an ancient stronghold.",
+    "cz": "Točná leží na planině na jihu Prahy a patří k Praze 12. Je tu stará ves, malé letiště a přírodní rezervace, která skrývá valy dávného hradiště.",
+    "zh": "托奇纳在布拉格南边的高原上，属于12区。这里有一个老村子、一座小机场，还有一片自然保护区，保护区里藏着一座古老城堡的土墙遗迹。",
+    "de": "Točná liegt auf der Hochebene im Süden Prags und gehört zu Prag 12. Es hat ein altes Dorf, einen kleinen Flugplatz und ein Naturschutzgebiet, in dem sich die Erdwälle einer uralten Burgstätte verbergen."
+   },
+   "landmarks": [
+    "tocna",
+    "prirodni-rezervace-sance",
+    "tocensky-havlickuv-orloj"
+   ]
+  },
+  "trebonice": {
+   "title": {
+    "en": "Třebonice",
+    "cz": "Třebonice",
+    "zh": "特热博尼采",
+    "de": "Třebonice"
+   },
+   "text": {
+    "en": "Třebonice is an old village in the west of Prague, belonging to Prague 13. The village itself is tiny, but its land holds a big IKEA and a warehouse district, so many Praguers have been here without knowing its name.",
+    "cz": "Třebonice jsou stará ves na západě Prahy a patří k Praze 13. Samotná ves je maličká, ale na jejím katastru stojí velká IKEA a skladový areál, takže tu spousta Pražanů byla, aniž by znali její jméno.",
+    "zh": "特热博尼采是布拉格西边的一个老村子，属于13区。村子本身很小，可它的地界上有一座大宜家和一片仓库区，所以很多布拉格人其实来过这里，只是不知道它的名字。",
+    "de": "Třebonice ist ein altes Dorf im Westen Prags und gehört zu Prag 13. Das Dorf selbst ist winzig, aber auf seinem Gebiet liegen ein großes IKEA und ein Lagerhallenviertel, und so waren viele Prager schon hier, ohne den Nam"
+   },
+   "landmarks": [
+    "trebonice",
+    "kostel-svateho-jana-a-pavla-krten",
+    "kamenny-stul-dolmen-bel",
+    "ikea-zlicin"
+   ]
+  },
+  "zadni-kopanina": {
+   "title": {
+    "en": "Zadní Kopanina",
+    "cz": "Zadní Kopanina",
+    "zh": "后科帕尼纳",
+    "de": "Zadní Kopanina"
+   },
+   "text": {
+    "en": "Zadní Kopanina is a small village on the south-western edge of Prague, part of the Řeporyje borough, surrounded by fields and valleys, with an old clay pit on its edge.",
+    "cz": "Zadní Kopanina je malá ves na jihozápadním okraji Prahy, součást městské části Řeporyje, obklopená poli a údolími, se starou hliníkovou jámou na okraji.",
+    "zh": "后科帕尼纳是布拉格西南边缘的一个小村子，属于热波里耶区，四周是田野和山谷，村边有一个老的黏土采石坑。",
+    "de": "Zadní Kopanina ist ein kleines Dorf am südwestlichen Rand Prags, Teil des Stadtteils Řeporyje, umgeben von Feldern und Tälern, mit einer alten Tongrube am Rand."
+   },
+   "landmarks": [
+    "zadni-kopanina",
+    "lom-na-hlinu"
+   ]
+  },
+  "hostavice": {
+   "title": {
+    "en": "Hostavice",
+    "cz": "Hostavice",
+    "zh": "霍斯塔维采",
+    "de": "Hostavice"
+   },
+   "text": {
+    "en": "Hostavice lies in the east of Prague and belongs to Prague 14, between Černý Most and Dolní Počernice: a small village and a new housing development.",
+    "cz": "Hostavice leží na východě Prahy a patří k Praze 14, mezi Černým Mostem a Dolními Počernicemi: malá ves a nová obytná zástavba.",
+    "zh": "霍斯塔维采在布拉格的东边，属于14区，夹在黑桥和下波切尔尼采之间，是一个小村子和一片新住宅区。",
+    "de": "Hostavice liegt im Osten Prags und gehört zu Prag 14, zwischen Černý Most und Dolní Počernice: ein kleines Dorf und ein neues Wohngebiet."
+   },
+   "landmarks": []
+  },
+  "dolni-mecholupy": {
+   "title": {
+    "en": "Dolní Měcholupy",
+    "cz": "Dolní Měcholupy",
+    "zh": "下梅霍卢皮",
+    "de": "Dolní Měcholupy"
+   },
+   "text": {
+    "en": "Dolní Měcholupy lies in the south-east of Prague, under the administration of Prague 15, a borough of its own, with an old village, new housing and a large industrial zone.",
+    "cz": "Dolní Měcholupy leží na jihovýchodě Prahy ve správním obvodu Prahy 15 a jsou samostatnou městskou částí se starou vsí, novou zástavbou a velkou průmyslovou zónou.",
+    "zh": "下梅霍卢皮在布拉格的东南边，属于15区的管辖范围，是一个独立的小城区。这里有老村子、新住宅和一大片工业区。",
+    "de": "Dolní Měcholupy liegt im Südosten Prags, von Prag 15 mitverwaltet, ein eigenständiger Stadtteil, mit einem alten Dorf, Neubauten und einem großen Industriegebiet."
+   },
+   "landmarks": [
+    "dolni-mecholupy"
+   ]
+  },
+  "dubec": {
+   "title": {
+    "en": "Dubeč",
+    "cz": "Dubeč",
+    "zh": "杜贝奇",
+    "de": "Dubeč"
+   },
+   "text": {
+    "en": "Dubeč lies on the south-eastern edge of Prague, under the administration of Prague 15, a borough of its own. It is made up of two small villages, Dubeč and Dubeček, surrounded by fields and ponds.",
+    "cz": "Dubeč leží na jihovýchodním okraji Prahy ve správním obvodu Prahy 15 a je samostatnou městskou částí. Tvoří ji dvě vesničky, Dubeč a Dubeček, obklopené poli a rybníky.",
+    "zh": "杜贝奇在布拉格的东南边缘，属于15区的管辖范围，是一个独立的小城区。它由杜贝奇和杜贝切克两个小村子组成，四周是田野和池塘。",
+    "de": "Dubeč liegt am südöstlichen Rand Prags, von Prag 15 mitverwaltet, ein eigenständiger Stadtteil. Es besteht aus zwei Dörfchen, Dubeč und Dubeček, umgeben von Feldern und Teichen."
+   },
+   "landmarks": [
+    "church-of-st-peter-in-dubeek-1782865438795"
+   ]
+  },
+  "horni-mecholupy": {
+   "title": {
+    "en": "Horní Měcholupy",
+    "cz": "Horní Měcholupy",
+    "zh": "上梅霍卢皮",
+    "de": "Horní Měcholupy"
+   },
+   "text": {
+    "en": "Horní Měcholupy lies in the south-east of Prague and belongs to Prague 15. It is mostly a 1980s housing estate that runs into the Petrovice estate, and the old village still has a little bell tower.",
+    "cz": "Horní Měcholupy leží na jihovýchodě Prahy a patří k Praze 15. Jsou to hlavně sídliště z osmdesátých let, které navazuje na petrovické, a ve staré vsi stojí malá zvonička.",
+    "zh": "上梅霍卢皮在布拉格的东南边，属于15区，大部分是1980年代的住宅区，跟彼得罗维采的住宅区连在一起。老村子里还有一座小钟楼。",
+    "de": "Horní Měcholupy liegt im Südosten Prags und gehört zu Prag 15. Es besteht vor allem aus einer Plattenbausiedlung der 1980er-Jahre, die in die Siedlung Petrovice übergeht, und das alte Dorf hat noch einen kleinen Glockent"
+   },
+   "landmarks": [
+    "krtkuv-svet",
+    "zvonicka-dacicka-horni-mecholupy"
+   ]
+  },
+  "petrovice": {
+   "title": {
+    "en": "Petrovice",
+    "cz": "Petrovice",
+    "zh": "彼得罗维采",
+    "de": "Petrovice"
+   },
+   "text": {
+    "en": "Petrovice lies in the south-east of Prague, under the administration of Prague 15, a borough of its own, with a small chateau, an old church and a large 1980s housing estate.",
+    "cz": "Petrovice leží na jihovýchodě Prahy ve správním obvodu Prahy 15 a jsou samostatnou městskou částí s malým zámkem, starým kostelem a velkým sídlištěm z osmdesátých let.",
+    "zh": "彼得罗维采在布拉格的东南边，属于15区的管辖范围，是一个独立的小城区。这里有一座小城堡、一座老教堂和一大片1980年代的住宅区。",
+    "de": "Petrovice liegt im Südosten Prags, von Prag 15 mitverwaltet, ein eigenständiger Stadtteil, mit einem kleinen Schloss, einer alten Kirche und einer großen Plattenbausiedlung der 1980er-Jahre."
+   },
+   "landmarks": [
+    "zamek-petrovice",
+    "kostel-svateho-jakuba-starsiho-petrovice"
+   ]
+  },
+  "sterboholy": {
+   "title": {
+    "en": "Štěrboholy",
+    "cz": "Štěrboholy",
+    "zh": "什捷尔博霍利",
+    "de": "Štěrboholy"
+   },
+   "text": {
+    "en": "Štěrboholy lies in the east of Prague, under the administration of Prague 15, a borough of its own. Today it is known for two things: a big outlet centre and a big shopping centre.",
+    "cz": "Štěrboholy leží na východě Prahy ve správním obvodu Prahy 15 a jsou samostatnou městskou částí. Dnes jsou známé dvěma věcmi: velkým outletem a velkým obchodním centrem.",
+    "zh": "什捷尔博霍利在布拉格的东边，属于15区的管辖范围，是一个独立的小城区。今天它以两样东西出名：一座大奥特莱斯和一座大购物中心。",
+    "de": "Štěrboholy liegt im Osten Prags, von Prag 15 mitverwaltet, ein eigenständiger Stadtteil. Heute ist es für zwei Dinge bekannt: ein großes Outlet-Center und ein großes Einkaufszentrum."
+   },
+   "landmarks": [
+    "pamatnik-bitvy-u-sterbohol",
+    "sterboholy",
+    "fashion-arena-prague-outlet",
+    "europark-praha"
+   ]
+  },
+  "lahovice": {
+   "title": {
+    "en": "Lahovice",
+    "cz": "Lahovice",
+    "zh": "拉霍维采",
+    "de": "Lahovice"
+   },
+   "text": {
+    "en": "Lahovice is a small village where the Berounka meets the Vltava, belonging to Prague 16. The village is tiny, surrounded by riverbanks, meadows and a motorway bridge.",
+    "cz": "Lahovice jsou malá ves, kde se Berounka vlévá do Vltavy, a patří k Praze 16. Ves je maličká, kolem jsou břehy, louky a dálniční most.",
+    "zh": "拉霍维采是贝龙卡河和伏尔塔瓦河交汇处的一个小村子，属于16区。村子很小，四周是河岸、草地和一座高速公路大桥。",
+    "de": "Lahovice ist ein kleines Dorf, wo die Berounka in die Moldau mündet, und gehört zu Prag 16. Das Dorf ist winzig, umgeben von Flussufern, Wiesen und einer Autobahnbrücke."
+   },
+   "landmarks": [
+    "soutok-berounky-vltavy",
+    "radotinsky-most"
+   ]
+  },
+  "lipence": {
+   "title": {
+    "en": "Lipence",
+    "cz": "Lipence",
+    "zh": "利彭采",
+    "de": "Lipence"
+   },
+   "text": {
+    "en": "Lipence is a small borough on the Berounka at the south-western edge of Prague, under the administration of Prague 16. It has an old village and an old watermill, surrounded by hillsides and woods.",
+    "cz": "Lipence jsou malá městská část na Berounce na jihozápadním okraji Prahy ve správním obvodu Prahy 16. Je tu stará ves a starý vodní mlýn, kolem svahy a lesy.",
+    "zh": "利彭采是贝龙卡河边的一个小城区，属于16区的管辖范围，在布拉格的西南边缘。这里有老村子、一座老水磨，四周是山坡和树林。",
+    "de": "Lipence ist ein kleiner Stadtteil an der Berounka am südwestlichen Rand Prags, von Prag 16 mitverwaltet. Er hat ein altes Dorf und eine alte Wassermühle, umgeben von Hängen und Wäldern."
+   },
+   "landmarks": [
+    "lipence",
+    "bluksky-mlyn"
+   ]
+  },
+  "lochkov": {
+   "title": {
+    "en": "Lochkov",
+    "cz": "Lochkov",
+    "zh": "洛赫科夫",
+    "de": "Lochkov"
+   },
+   "text": {
+    "en": "Lochkov is a small village on the south-western edge of Prague, under the administration of Prague 16, a borough of its own. It has a small chateau, surrounded by limestone quarries and fields.",
+    "cz": "Lochkov je malá ves na jihozápadním okraji Prahy ve správním obvodu Prahy 16 a samostatná městská část. Má malý zámek a kolem vápencové lomy a pole.",
+    "zh": "洛赫科夫是布拉格西南边缘的一个小村子，属于16区的管辖范围，是一个独立的小城区。村里有一座小城堡，周围是石灰岩采石场和田野。",
+    "de": "Lochkov ist ein kleines Dorf am südwestlichen Rand Prags, von Prag 16 mitverwaltet, ein eigenständiger Stadtteil. Es hat ein kleines Schloss, umgeben von Kalksteinbrüchen und Feldern."
+   },
+   "landmarks": [
+    "zamek-lochkov"
+   ]
+  },
+  "sobin": {
+   "title": {
+    "en": "Sobín",
+    "cz": "Sobín",
+    "zh": "索宾",
+    "de": "Sobín"
+   },
+   "text": {
+    "en": "Sobín is a small village in the west of Prague, part of the Zličín borough in Prague 17, surrounded by fields. It is best known for Prague's highest point.",
+    "cz": "Sobín je malá ves na západě Prahy, součást městské části Zličín v Praze 17, obklopená poli. Nejznámější je nejvyšším bodem Prahy.",
+    "zh": "索宾是布拉格西边的一个小村子，属于17区的兹利钦区，四周是田野。它最有名的，是布拉格的最高点。",
+    "de": "Sobín ist ein kleines Dorf im Westen Prags, Teil des Stadtteils Zličín in Prag 17, umgeben von Feldern. Bekannt ist es vor allem für den höchsten Punkt Prags."
+   },
+   "landmarks": [
+    "telecek-nejvyssi-bod-prahy",
+    "sobin"
+   ]
+  },
+  "zlicin": {
+   "title": {
+    "en": "Zličín",
+    "cz": "Zličín",
+    "zh": "兹利钦",
+    "de": "Zličín"
+   },
+   "text": {
+    "en": "Zličín lies in the west of Prague, under the administration of Prague 17, and is the western end of metro line B. Beside the station are a big shopping centre and a warehouse district, with the old village tucked away be",
+    "cz": "Zličín leží na západě Prahy ve správním obvodu Prahy 17 a je západní konečnou linky metra B. Vedle stanice je velké obchodní centrum a skladový areál a stará ves se schovává za nimi.",
+    "zh": "兹利钦在布拉格的西边，属于17区的管辖范围，是地铁B线的西端。车站旁边是一座大购物中心和一片仓库区，老村子则藏在后面。",
+    "de": "Zličín liegt im Westen Prags, von Prag 17 mitverwaltet, und ist die westliche Endstation der Metrolinie B. Neben der Station liegen ein großes Einkaufszentrum und ein Lagerhallenviertel, und dahinter versteckt sich das a"
+   },
+   "landmarks": [
+    "stary-zlicin"
+   ]
+  },
+  "miskovice": {
+   "title": {
+    "en": "Miškovice",
+    "cz": "Miškovice",
+    "zh": "米什科维采",
+    "de": "Miškovice"
+   },
+   "text": {
+    "en": "Miškovice is a small village in the north of Prague, part of the Čakovice borough in Prague 18, surrounded by fields.",
+    "cz": "Miškovice jsou malá ves na severu Prahy, součást městské části Čakovice v Praze 18, obklopená poli.",
+    "zh": "米什科维采是布拉格北边的一个小村子，属于18区的查科维采区，四周是田野。",
+    "de": "Miškovice ist ein kleines Dorf im Norden Prags, Teil des Stadtteils Čakovice in Prag 18, umgeben von Feldern."
+   },
+   "landmarks": []
+  },
+  "treboradice": {
+   "title": {
+    "en": "Třeboradice",
+    "cz": "Třeboradice",
+    "zh": "特热博拉迪采",
+    "de": "Třeboradice"
+   },
+   "text": {
+    "en": "Třeboradice is a small village in the north of Prague, part of the Čakovice borough in Prague 18. It has an old church, a heating plant and Prague's northernmost point.",
+    "cz": "Třeboradice jsou malá ves na severu Prahy, součást městské části Čakovice v Praze 18. Je tu starý kostel, teplárna a nejsevernější bod Prahy.",
+    "zh": "特热博拉迪采是布拉格北边的一个小村子，属于18区的查科维采区。这里有一座老教堂、一座供热厂，还有布拉格的最北端。",
+    "de": "Třeboradice ist ein kleines Dorf im Norden Prags, Teil des Stadtteils Čakovice in Prag 18. Es hat eine alte Kirche, ein Heizwerk und den nördlichsten Punkt Prags."
+   },
+   "landmarks": [
+    "severni-pol-prahy",
+    "kostel-nanebevzeti-panny-marie-treboradice",
+    "teplarna-treboradice"
+   ]
+  },
+  "satalice": {
+   "title": {
+    "en": "Satalice",
+    "cz": "Satalice",
+    "zh": "萨塔利采",
+    "de": "Satalice"
+   },
+   "text": {
+    "en": "Satalice lies in the north-east of Prague, under the administration of Prague 19, a borough of its own. It has an ancient pheasantry forest, a small chapel and quiet family houses.",
+    "cz": "Satalice leží na severovýchodě Prahy ve správním obvodu Prahy 19 a jsou samostatnou městskou částí. Je tu starobylá bažantnice, malá kaple a klidné rodinné domy.",
+    "zh": "萨塔利采在布拉格的东北边，属于19区的管辖范围，是一个独立的小城区。这里有一片古老的雉苑森林、一座小教堂和安静的独栋房。",
+    "de": "Satalice liegt im Nordosten Prags, von Prag 19 mitverwaltet, ein eigenständiger Stadtteil. Es hat einen uralten Fasanerie-Wald, eine kleine Kapelle und ruhige Einfamilienhäuser."
+   },
+   "landmarks": [
+    "bazantnice-v-satalicich",
+    "kaple-sv-anny-satalice"
+   ]
+  },
+  "vinor": {
+   "title": {
+    "en": "Vinoř",
+    "cz": "Vinoř",
+    "zh": "维诺日",
+    "de": "Vinoř"
+   },
+   "text": {
+    "en": "Vinoř lies in the north-east of Prague, under the administration of Prague 19, a borough of its own. It has two chateaux, Vinoř's own and the one at neighbouring Ctěnice, surrounded by fields and ponds.",
+    "cz": "Vinoř leží na severovýchodě Prahy ve správním obvodu Prahy 19 a je samostatnou městskou částí. Má dva zámky, vlastní vinořský a sousední v Ctěnicích, obklopené poli a rybníky.",
+    "zh": "维诺日在布拉格的东北边，属于19区的管辖范围，是一个独立的小城区。这里有两座城堡：维诺日自己的一座，和旁边采特尼采的一座，四周是田野和池塘。",
+    "de": "Vinoř liegt im Nordosten Prags, von Prag 19 mitverwaltet, ein eigenständiger Stadtteil. Es hat zwei Schlösser, das eigene und das im benachbarten Ctěnice, umgeben von Feldern und Teichen."
+   },
+   "landmarks": [
+    "zamek-vinor",
+    "zamecky-areal-ctenice",
+    "vinorsky-rondel"
+   ]
+  },
+  "bechovice": {
+   "title": {
+    "en": "Běchovice",
+    "cz": "Běchovice",
+    "zh": "贝霍维采",
+    "de": "Běchovice"
+   },
+   "text": {
+    "en": "Běchovice lies in the east of Prague, under the administration of Prague 21, a borough of its own. The old post road runs through it, and the village still has an old coaching inn.",
+    "cz": "Běchovice leží na východě Prahy ve správním obvodu Prahy 21 a jsou samostatnou městskou částí. Vede jimi stará poštovní silnice a ve vsi je dodnes starý zájezdní hostinec.",
+    "zh": "贝霍维采在布拉格的东边，属于21区的管辖范围，是一个独立的小城区。老驿道从这里经过，村里还有一座老驿站客栈。",
+    "de": "Běchovice liegt im Osten Prags, von Prag 21 mitverwaltet, ein eigenständiger Stadtteil. Die alte Poststraße führt hindurch, und im Dorf steht noch ein altes Postgasthaus."
+   },
+   "landmarks": [
+    "hostinec-na-stare-poste-bechovice"
+   ]
+  },
+  "kolodeje": {
+   "title": {
+    "en": "Koloděje",
+    "cz": "Koloděje",
+    "zh": "科洛杰耶",
+    "de": "Koloděje"
+   },
+   "text": {
+    "en": "Koloděje lies in the east of Prague, under the administration of Prague 21, a borough of its own, with a Baroque chateau and a small church, surrounded by fields and woods.",
+    "cz": "Koloděje leží na východě Prahy ve správním obvodu Prahy 21 a jsou samostatnou městskou částí s barokním zámkem a malým kostelem, obklopené poli a lesy.",
+    "zh": "科洛杰耶在布拉格的东边，属于21区的管辖范围，是一个独立的小城区。这里有一座巴洛克城堡、一座小教堂，四周是田野和树林。",
+    "de": "Koloděje liegt im Osten Prags, von Prag 21 mitverwaltet, ein eigenständiger Stadtteil, mit einem Barockschloss und einer kleinen Kirche, umgeben von Feldern und Wäldern."
+   },
+   "landmarks": [
+    "zamek-kolodeje",
+    "kostel-povyseni-svateho-krize-kolodeje"
+   ]
+  },
+  "ujezd-nad-lesy": {
+   "title": {
+    "en": "Újezd nad Lesy",
+    "cz": "Újezd nad Lesy",
+    "zh": "乌耶兹德",
+    "de": "Újezd nad Lesy"
+   },
+   "text": {
+    "en": "Újezd nad Lesy lies at the eastern edge of Prague and is the centre of Prague 21, next to the Klánovice forest. It is a quiet area of family houses and gardens, and Prague's easternmost point is here too.",
+    "cz": "Újezd nad Lesy leží na východním okraji Prahy a je středem Prahy 21, hned vedle Klánovického lesa. Je to klidná oblast rodinných domů a zahrad a je tu i nejvýchodnější bod Prahy.",
+    "zh": "乌耶兹德在布拉格的最东边，是21区的中心，挨着克拉诺维采森林。这里是一片安静的独栋房和花园，布拉格的最东端也在这里。",
+    "de": "Újezd nad Lesy liegt am östlichen Rand Prags und ist das Zentrum von Prag 21, neben dem Klánovice-Wald. Es ist eine ruhige Gegend mit Einfamilienhäusern und Gärten, und auch der östlichste Punkt Prags liegt hier."
+   },
+   "landmarks": [
+    "vychodni-pol-prahy",
+    "ujezd-nad-lesy"
+   ]
+  },
+  "benice": {
+   "title": {
+    "en": "Benice",
+    "cz": "Benice",
+    "zh": "贝尼采",
+    "de": "Benice"
+   },
+   "text": {
+    "en": "Benice is a small village on the south-eastern edge of Prague, under the administration of Prague 22, a borough of its own and one of the least populated in the city, surrounded by fields.",
+    "cz": "Benice jsou malá ves na jihovýchodním okraji Prahy ve správním obvodu Prahy 22, samostatná městská část a jedna z nejméně obydlených v Praze, obklopená poli.",
+    "zh": "贝尼采是布拉格东南边缘的一个小村子，属于22区的管辖范围，是一个独立的小城区，也是布拉格人口最少的城区之一，四周是田野。",
+    "de": "Benice ist ein kleines Dorf am südöstlichen Rand Prags, von Prag 22 mitverwaltet, ein eigenständiger Stadtteil und einer der am dünnsten besiedelten der Stadt, umgeben von Feldern."
+   },
+   "landmarks": []
+  },
+  "hajek-u-uhrinevsi": {
+   "title": {
+    "en": "Hájek u Uhříněvsi",
+    "cz": "Hájek u Uhříněvsi",
+    "zh": "哈耶克",
+    "de": "Hájek u Uhříněvsi"
+   },
+   "text": {
+    "en": "Hájek is a small village next to Uhříněves, belonging to Prague 22, surrounded by fields and ponds.",
+    "cz": "Hájek je malá ves vedle Uhříněvsi, patří k Praze 22 a obklopují ho pole a rybníky.",
+    "zh": "哈耶克是乌赫日涅维斯旁边的一个小村子，属于22区，四周是田野和池塘。",
+    "de": "Hájek ist ein kleines Dorf neben Uhříněves und gehört zu Prag 22, umgeben von Feldern und Teichen."
+   },
+   "landmarks": [
+    "hajek-u-uhrinevsi"
+   ]
+  },
+  "kolovraty": {
+   "title": {
+    "en": "Kolovraty",
+    "cz": "Kolovraty",
+    "zh": "科洛夫拉蒂",
+    "de": "Kolovraty"
+   },
+   "text": {
+    "en": "Kolovraty is a small borough on the south-eastern edge of Prague, under the administration of Prague 22, with its own railway station, an old village and new housing.",
+    "cz": "Kolovraty jsou malá městská část na jihovýchodním okraji Prahy ve správním obvodu Prahy 22, s vlastním nádražím, starou vsí a novou zástavbou.",
+    "zh": "科洛夫拉蒂是布拉格东南边缘的一个小城区，属于22区的管辖范围，有自己的火车站、老村子和新住宅。",
+    "de": "Kolovraty ist ein kleiner Stadtteil am südöstlichen Rand Prags, von Prag 22 mitverwaltet, mit eigenem Bahnhof, einem alten Dorf und Neubauten."
+   },
+   "landmarks": [
+    "kolovraty"
+   ]
+  },
+  "kralovice": {
+   "title": {
+    "en": "Královice",
+    "cz": "Královice",
+    "zh": "克拉洛维采",
+    "de": "Královice"
+   },
+   "text": {
+    "en": "Královice is a small village on the south-eastern edge of Prague, under the administration of Prague 22, a borough of its own, with a well-preserved small Gothic castle.",
+    "cz": "Královice jsou malá ves na jihovýchodním okraji Prahy ve správním obvodu Prahy 22 a samostatná městská část s dobře zachovanou gotickou tvrzí.",
+    "zh": "克拉洛维采是布拉格东南边缘的一个小村子，属于22区的管辖范围，是一个独立的小城区，村里有一座保存得很好的哥特式小城堡。",
+    "de": "Královice ist ein kleines Dorf am südöstlichen Rand Prags, von Prag 22 mitverwaltet, ein eigenständiger Stadtteil, mit einer gut erhaltenen kleinen gotischen Feste."
+   },
+   "landmarks": [
+    "tvrz-kralovice"
+   ]
+  },
+  "lipany": {
+   "title": {
+    "en": "Lipany",
+    "cz": "Lipany",
+    "zh": "利帕尼",
+    "de": "Lipany"
+   },
+   "text": {
+    "en": "Lipany is a small village on the south-eastern edge of Prague, belonging to Prague 22, surrounded by fields.",
+    "cz": "Lipany jsou malá ves na jihovýchodním okraji Prahy, patří k Praze 22 a obklopují je pole.",
+    "zh": "利帕尼是布拉格东南边缘的一个小村子，属于22区，四周是田野。",
+    "de": "Lipany ist ein kleines Dorf am südöstlichen Rand Prags und gehört zu Prag 22, umgeben von Feldern."
+   },
+   "landmarks": []
+  },
+  "nedvezi-u-rican": {
+   "title": {
+    "en": "Nedvězí",
+    "cz": "Nedvězí u Říčan",
+    "zh": "内德维耶齐",
+    "de": "Nedvězí"
+   },
+   "text": {
+    "en": "Nedvězí is a small village on the south-eastern edge of Prague, under the administration of Prague 22, a borough of its own, surrounded by fields and woods.",
+    "cz": "Nedvězí je malá ves na jihovýchodním okraji Prahy ve správním obvodu Prahy 22, samostatná městská část obklopená poli a lesy.",
+    "zh": "内德维耶齐是布拉格东南边缘的一个小村子，属于22区的管辖范围，是一个独立的小城区，四周是田野和树林。",
+    "de": "Nedvězí ist ein kleines Dorf am südöstlichen Rand Prags, von Prag 22 mitverwaltet, ein eigenständiger Stadtteil, umgeben von Feldern und Wäldern."
+   },
+   "landmarks": []
+  },
+  "pitkovice": {
+   "title": {
+    "en": "Pitkovice",
+    "cz": "Pitkovice",
+    "zh": "皮特科维采",
+    "de": "Pitkovice"
+   },
+   "text": {
+    "en": "Pitkovice is a small village on the south-eastern edge of Prague, belonging to Prague 22, right next to a slope covered with wild flowers, which is a protected nature site.",
+    "cz": "Pitkovice jsou malá ves na jihovýchodním okraji Prahy, patří k Praze 22 a hned vedle je svah plný lučních květin, chráněné přírodní místo.",
+    "zh": "皮特科维采是布拉格东南边缘的一个小村子，属于22区，紧挨着一道长满野花的山坡，那里是一片自然保护地。",
+    "de": "Pitkovice ist ein kleines Dorf am südöstlichen Rand Prags und gehört zu Prag 22, direkt neben einem Hang voller Wildblumen, der unter Naturschutz steht."
+   },
+   "landmarks": [
+    "pitkovicka-stran"
+   ]
+  }
+ }
+}

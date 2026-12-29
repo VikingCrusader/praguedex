@@ -5,6 +5,7 @@ import Location from '../models/Location.js';
 import User from '../models/User.js';
 import { PACKS, PACK_UNLOCK_AT, PACK_UNLOCK_XP, packCompleteXp } from '../data/packs.js';
 import { calculateLevel } from './gamification.js';
+import { shareKey } from '../utils/shareKey.js';
 
 // Every pack with the cards that exist right now, in `docs` (members' order).
 // Fields the in-memory card catalog holds come from there (no database round
@@ -80,6 +81,7 @@ const describe = ({ pack, owned, complete, xp }) => ({
   collected: owned.length,
   total: pack.docs.length,
   cards: owned.slice(-3).map(d => d.slug),
+  shareKey: shareKey(pack.slug, 'pack'),
 });
 
 // During a check-in: changes the user document, which the caller then saves.

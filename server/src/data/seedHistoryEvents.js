@@ -64436,6 +64436,2034 @@ export const historyEvents = [
       }
     ]
   },
+  {
+    "slug": "five-to-four-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.2,
+    "year": {
+      "en": "March 1939",
+      "cz": "Březen 1939",
+      "zh": "1939年3月",
+      "de": "März 1939"
+    },
+    "title": {
+      "en": "Five to Four",
+      "cz": "Tři hodiny pětapadesát",
+      "zh": "三点五十五分",
+      "de": "Drei Uhr fünfundfünfzig"
+    },
+    "hookLine": {
+      "en": "An old judge takes the train to Berlin to talk about Slovakia. Flowers and chocolates are waiting for him, and a sheet of paper.",
+      "cz": "Starý soudce jede vlakem do Berlína mluvit o Slovensku. Čekají tam na něj květiny, bonbony a list papíru.",
+      "zh": "一个老法官坐火车去柏林，想谈谈斯洛伐克。等着他的有鲜花、糖果，还有一张纸。",
+      "de": "Ein alter Richter fährt mit dem Zug nach Berlin, um über die Slowakei zu reden. Dort warten Blumen, Pralinen und ein Blatt Papier."
+    },
+    "summary": {
+      "en": "All winter Prague had been worrying about Germany, to the west. But when trouble came, in March 1939, it came first from the east of the republic: from Slovakia.\n\nThe Slovaks had long complained that Prague ran too much of their lives. After Munich, with the state weakened, they won their autonomy and a government of their own. Now Prague suspected that government of planning to break away, and [[link:winter-in-prague-1938]]President Hácha[[/link]] dismissed the Slovak prime minister, Jozef Tiso. It was the chance Hitler had been waiting for. On the 13th he called Tiso to Berlin and told him:\n\n[[quote:0]]\n\nJust then a report was handed over: Hungarian troops were moving on the Slovak border. [[b]]At noon the next day Slovakia declared its independence.[[/b]]\n\nAt four that afternoon a special train pulled out of Masaryk Station. Hácha was going to Berlin to see Hitler, and he thought they would talk about Slovakia. The Germans had wanted him to come by aeroplane; he had not agreed. His daughter Milada went with him.\n\nThere had been a warning. František Moravec, head of military intelligence, had said that the German army would march in on the 15th. The foreign minister, František Chvalkovský, replied:\n\n[[quote:1]]\n\nNow he was sitting in the president's train. Towards evening Moravec flew to Britain with the most important files. The Germans did not even wait for the 15th: that same evening they marched into Ostrava.\n\nLate that night Berlin put on a fine show. A guard of honour saluted Hácha, the Czechoslovak flag hung outside the hotel, and Milada was given flowers from Hitler and a large box of chocolates. Only Hitler himself did not appear. Hácha was sixty-six and had spent hours on the train, and all he could do was wait.\n\nAfter one in the morning he was called to the Chancellery at last. Hitler, Göring and a circle of ministers and generals were waiting. Hácha began by introducing himself: he was only an old judge and had never been in politics. Then he spoke about Slovakia. Hitler told him that at six in the morning the German army would march into the Czech lands, and that anyone who resisted would be crushed. [[b]]The decision would not be changed.[[/b]]\n\nHácha said there were only a few hours left, and he was afraid he could not reach the army in time. Hitler told him he was welcome to use the telephone.\n\nGöring, the field marshal in command of the air force, had something to say to him too:\n\n[[quote:2]]\n\nIt was too much for Hácha. A photographer who was there saw him slumped in an armchair, breathing heavily. A doctor felt his pulse, said it was irregular and offered him an injection. Hácha refused at first and gave in later. By his own account, it was grape sugar.\n\nHe telephoned Prague and ordered [[link:give-us-weapons-1938]]General Syrový[[/link]] not to resist. The ministers, called together in the middle of the night, sent word that they agreed. He was handed a declaration, already written, which said that the president placed the fate of the Czech people and country with full confidence in the hands of the Führer. [[b]]At five to four in the morning Hácha signed.[[/b]]\n\nTwo secretaries had been waiting all night in a small room next door, ready to type. Shortly after half past four Hitler came in beaming, pointed to his cheeks, right and left, and asked each of them for a kiss. He said:\n\n[[quote:3]]\n\nIt was nearly light when Hácha came back to the hotel. As his daughter later remembered, he said:\n\n[[quote:4]]\n\nYears later, in the courtroom at Nuremberg, Göring said in his own defence that he had never given any order to bomb Prague, and had only said so to speed things up. True or not, Hácha had no way of knowing that night.\n\nThat same night in Prague, from three o'clock on, one window after another lit up. It was the journalist Milena Jesenská, [[link:the-tickets-were-already-printed-1920]]to whom Kafka had once written his letters[[/link]], who described it:\n\n[[quote:5]]\n\nAt half past four the radio told people to keep calm. It was an hour and a half to six.",
+      "cz": "Celou zimu se Praha bála Německa na západě. Když ale v březnu 1939 přišly potíže, začaly na východě republiky: na Slovensku.\n\nSlováci si už dlouho stěžovali, že o nich Praha moc rozhoduje. Po Mnichovu, když byl stát oslabený, dosáhli autonomie a měli vlastní vládu. Teď Praha tuhle vládu podezírala, že se chce odtrhnout, a [[link:winter-in-prague-1938]]prezident Hácha[[/link]] odvolal slovenského premiéra Jozefa Tisa. Na takovou příležitost Hitler čekal. Třináctého si Tisa zavolal do Berlína a řekl mu:\n\n[[quote:0]]\n\nVtom byla předložena zpráva: na slovenských hranicích se dávají do pohybu maďarské jednotky. [[b]]Druhý den v poledne Slovensko vyhlásilo samostatnost.[[/b]]\n\nTýž den ve čtyři odpoledne vyjel z Masarykova nádraží zvláštní vlak. Hácha jel do Berlína za Hitlerem a myslel si, že se bude mluvit o Slovensku. Němci původně chtěli, aby letěl; to odmítl. Jela s ním dcera Milada.\n\nVarování přitom přišlo. Šéf vojenské rozvědky František Moravec hlásil, že Němci vtrhnou do země patnáctého. Ministr zahraničí František Chvalkovský odpověděl:\n\n[[quote:1]]\n\nTeď seděl v prezidentově vlaku. K večeru odletěl Moravec s nejdůležitějšími spisy do Británie. Němci ani na patnáctého nečekali: ještě ten večer vstoupili do Ostravy.\n\nBerlín si pozdě v noci dal na uvítání záležet. Čestná jednotka vzdala Háchovi poctu, před hotelem visela československá vlajka a Milada dostala květiny od Hitlera a velkou bonboniéru. Jen Hitler sám se neukázal. Šestašedesátiletý Hácha měl za sebou hodiny ve vlaku a nezbývalo mu než čekat.\n\nPo jedné v noci ho konečně zavolali do říšského kancléřství. Čekali tam Hitler, Göring a kruh ministrů a generálů. Hácha se nejdřív představil: je jen starý soudce a politikou se nikdy nezabýval. Pak začal mluvit o Slovensku. Hitler mu oznámil, že v šest ráno překročí německé vojsko hranice a kdo se postaví na odpor, bude rozdrcen. [[b]]Na tom rozhodnutí se už nic nezmění.[[/b]]\n\nHácha namítl, že zbývá jen pár hodin a že se bojí, že armádu nestihne včas zpravit. Hitler odpověděl, že mu dává k dispozici telefon.\n\nPromluvil s ním i Göring, polní maršál a velitel letectva:\n\n[[quote:2]]\n\nNa Háchu toho bylo moc. Fotograf, který byl u toho, ho viděl sedět v křesle a těžce dýchat. Lékař mu sáhl na tep, řekl, že je nepravidelný, a nabídl mu injekci. Hácha nejdřív odmítl, nakonec svolil. Podle jeho vlastních slov v ní byl hroznový cukr.\n\nZavolal do Prahy a nařídil [[link:give-us-weapons-1938]]generálu Syrovému[[/link]], aby se armáda nebránila. Ministři, svolaní uprostřed noci, vzkázali, že souhlasí. Předložili mu hotové prohlášení, že prezident klade osud českého národa a země s plnou důvěrou do rukou Vůdce. [[b]]Ve tři hodiny pětapadesát minut ráno Hácha podepsal.[[/b]]\n\nVe vedlejším pokojíku čekaly celou noc dvě sekretářky, připravené psát. Krátce po půl páté k nim vešel rozzářený Hitler, ukázal si na pravou a levou tvář a chtěl od každé pusu. Řekl:\n\n[[quote:3]]\n\nKdyž se Hácha vrátil do hotelu, už skoro svítalo. Jak později vzpomínala jeho dcera, řekl:\n\n[[quote:4]]\n\nO mnoho let později, před soudem v Norimberku, Göring na svou obhajobu tvrdil, že rozkaz bombardovat Prahu nikdy nevydal a že to řekl jen proto, aby věc urychlil. Ať to byla pravda, nebo ne, Hácha to té noci nemohl vědět.\n\nTéže noci se v Praze od tří hodin rozsvěcelo jedno okno za druhým. Popsala to novinářka Milena Jesenská, [[link:the-tickets-were-already-printed-1920]]ta, které kdysi psal dopisy Kafka[[/link]]:\n\n[[quote:5]]\n\nO půl páté rozhlas vyzval lidi, aby zachovali klid. Do šesti zbývala hodina a půl.",
+      "zh": "整个冬天，布拉格担心的都是西边的德国。到了1939年3月，先出事的却是共和国的东边：斯洛伐克。\n\n斯洛伐克人早就嫌布拉格管得太多。慕尼黑以后，他们趁国家虚弱，要到了自治，有了自己的政府。现在，布拉格怀疑这个政府想闹独立，[[link:winter-in-prague-1938]]哈卡总统[[/link]]撤了斯洛伐克总理蒂索的职。希特勒等的就是这个机会。13日，他把蒂索叫到柏林：\n\n[[quote:0]]\n\n这时有人递上一份报告：匈牙利军队正在边境上调动。[[b]]第二天中午，斯洛伐克宣布独立。[[/b]]\n\n当天下午四点，一列专车从马萨里克火车站开了出去。哈卡要去柏林见希特勒，他以为，要谈的是斯洛伐克。对方本来想让他坐飞机，他没有答应。女儿米拉达陪着他。\n\n其实早就有人报过信。军事情报处的处长莫拉维茨警告说，德军15日就要打进来。外交部长赫瓦尔科夫斯基回答：\n\n[[quote:1]]\n\n这会儿，他就坐在总统的车上。傍晚，莫拉维茨带着最要紧的档案，飞去了英国。德军连15日都没有等到，当晚就开进了俄斯特拉发。\n\n深夜的柏林，排场很足。仪仗队向哈卡敬礼，旅馆门口挂着捷克斯洛伐克的国旗，米拉达收到了希特勒送的鲜花，还有一大盒糖果。只是希特勒一直没有露面。六十六岁的哈卡坐了大半天火车，也只能等着。\n\n凌晨一点多，总理府终于叫他过去。希特勒、戈林和一圈部长、将军都在等他。哈卡先介绍自己：他只是个老法官，从来不搞政治。接着，他谈起了斯洛伐克。希特勒却告诉他，早上六点，德军就要开进捷克，谁抵抗，就打垮谁。[[b]]这个决定，不会改了。[[/b]]\n\n哈卡说，只剩几个钟头，他怕来不及通知军队。希特勒说，这里的电话，您随便用。\n\n空军元帅戈林也来跟他说话：\n\n[[quote:2]]\n\n哈卡撑不住了。在场的摄影师看见他瘫在椅子里，喘着粗气。医生摸了摸他的脉，说跳得不齐，要给他打一针。哈卡先是不肯，后来还是答应了。照他自己的说法，打的是葡萄糖。\n\n他打电话到布拉格，命令[[link:give-us-weapons-1938]]瑟罗维将军[[/link]]：不许抵抗。部长们半夜赶来开会，回话说，他们同意。对方递过来一份写好的声明，说总统把捷克民族和国家的命运，满怀信心地交到元首手里。[[b]]凌晨三点五十五分，哈卡签了字。[[/b]]\n\n两个女秘书在隔壁小房间里等了一夜，随时准备打字。四点半刚过，希特勒满面春风地走进来，指着自己的两边脸颊，要她们一人亲一下。他说：\n\n[[quote:3]]\n\n哈卡回到旅馆，天已经快亮了。据女儿后来回忆，他说：\n\n[[quote:4]]\n\n多年以后在纽伦堡的法庭上，戈林为自己辩解，说他从来没有下过轰炸布拉格的命令，那样说，只是想让事情办得快一点。是真是假，那天夜里的哈卡无从知道。\n\n同一个夜里，布拉格的窗户从三点起，一扇接一扇亮了。写下这一幕的，是记者米莱娜·耶森斯卡，[[link:the-tickets-were-already-printed-1920]]当年和卡夫卡通信的那位[[/link]]：\n\n[[quote:5]]\n\n四点半，广播里叫大家保持镇静。离六点，还有一个半小时。",
+      "de": "Den ganzen Winter über hatte sich Prag vor Deutschland im Westen gefürchtet. Doch als es im März 1939 ernst wurde, begann es im Osten der Republik: in der Slowakei.\n\nDie Slowaken klagten seit Langem, dass Prag zu viel über sie bestimme. Nach München, als der Staat geschwächt war, erreichten sie ihre Autonomie und bekamen eine eigene Regierung. Nun verdächtigte Prag diese Regierung, sich loslösen zu wollen, und [[link:winter-in-prague-1938]]Präsident Hácha[[/link]] setzte den slowakischen Ministerpräsidenten Jozef Tiso ab. Auf diese Gelegenheit hatte Hitler gewartet. Am 13. bestellte er Tiso nach Berlin und sagte zu ihm:\n\n[[quote:0]]\n\nIn diesem Moment wurde eine Meldung vorgelegt: An der slowakischen Grenze bewegten sich ungarische Truppen. [[b]]Am nächsten Tag um die Mittagszeit erklärte die Slowakei ihre Unabhängigkeit.[[/b]]\n\nUm vier Uhr nachmittags verließ ein Sonderzug den Masaryk-Bahnhof. Hácha fuhr nach Berlin zu Hitler und dachte, man werde über die Slowakei sprechen. Die Deutschen hatten gewollt, dass er fliegt; er hatte abgelehnt. Seine Tochter Milada begleitete ihn.\n\nDabei hatte es eine Warnung gegeben. František Moravec, der Chef des militärischen Nachrichtendienstes, hatte gemeldet, die deutsche Armee werde am 15. einmarschieren. Außenminister František Chvalkovský antwortete:\n\n[[quote:1]]\n\nNun saß er im Zug des Präsidenten. Gegen Abend flog Moravec mit den wichtigsten Akten nach Großbritannien. Die Deutschen warteten nicht einmal den 15. ab: Noch am selben Abend rückten sie in Mährisch-Ostrau ein.\n\nSpät in der Nacht gab sich Berlin viel Mühe. Eine Ehrenwache salutierte vor Hácha, am Hotel hing die tschechoslowakische Fahne, und Milada bekam Blumen von Hitler und eine große Schachtel Pralinen. Nur Hitler selbst ließ sich nicht blicken. Der sechsundsechzigjährige Hácha hatte Stunden im Zug gesessen und konnte nichts tun als warten.\n\nNach ein Uhr nachts rief man ihn endlich in die Reichskanzlei. Dort warteten Hitler, Göring und ein Kreis von Ministern und Generälen. Hácha stellte sich zuerst vor: Er sei nur ein alter Richter und habe sich nie mit Politik befasst. Dann sprach er über die Slowakei. Hitler teilte ihm mit, dass die deutsche Armee um sechs Uhr früh in die böhmischen Länder einmarschieren werde; wer Widerstand leiste, werde zerschlagen. [[b]]An diesem Entschluss sei nichts mehr zu ändern.[[/b]]\n\nHácha wandte ein, es blieben nur ein paar Stunden, und er fürchte, die Armee nicht rechtzeitig zu erreichen. Hitler antwortete, das Telefon stehe ihm zur Verfügung.\n\nAuch Göring, Feldmarschall und Chef der Luftwaffe, sprach mit ihm:\n\n[[quote:2]]\n\nFür Hácha war es zu viel. Ein Fotograf, der dabei war, sah ihn schwer atmend in einem Sessel sitzen. Ein Arzt fühlte ihm den Puls, fand ihn unregelmäßig und bot ihm eine Spritze an. Hácha lehnte erst ab und willigte dann doch ein. Nach seinen eigenen Worten war es Traubenzucker.\n\nEr rief in Prag an und befahl [[link:give-us-weapons-1938]]General Syrový[[/link]], keinen Widerstand zu leisten. Die Minister, mitten in der Nacht zusammengerufen, ließen ausrichten, sie seien einverstanden. Man legte ihm eine fertige Erklärung vor, wonach der Präsident das Schicksal des tschechischen Volkes und Landes vertrauensvoll in die Hände des Führers lege. [[b]]Um drei Uhr fünfundfünfzig unterschrieb Hácha.[[/b]]\n\nIn einem kleinen Zimmer nebenan warteten die ganze Nacht zwei Sekretärinnen, bereit zum Diktat. Kurz nach halb fünf kam Hitler strahlend herein, zeigte auf seine rechte und linke Wange und wollte von jeder einen Kuss. Er sagte:\n\n[[quote:3]]\n\nEs wurde schon fast hell, als Hácha ins Hotel zurückkam. Wie sich seine Tochter später erinnerte, sagte er:\n\n[[quote:4]]\n\nJahre später, vor dem Gericht in Nürnberg, sagte Göring zu seiner Verteidigung, er habe nie befohlen, Prag zu bombardieren, und es nur gesagt, um die Sache zu beschleunigen. Ob das stimmte oder nicht, konnte Hácha in jener Nacht nicht wissen.\n\nIn derselben Nacht ging in Prag ab drei Uhr ein Fenster nach dem anderen an. Beschrieben hat es die Journalistin Milena Jesenská, [[link:the-tickets-were-already-printed-1920]]der Kafka einst seine Briefe schrieb[[/link]]:\n\n[[quote:5]]\n\nUm halb fünf forderte das Radio die Menschen auf, Ruhe zu bewahren. Bis sechs waren es noch anderthalb Stunden."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It is not a question of days, but of hours. If Slovakia hesitates, or does not wish to break with Prague, I shall leave its fate to events, for which I am no longer responsible.",
+          "cz": "Nejde o dny, ale o hodiny. Bude-li Slovensko váhat nebo se nebude chtít od Prahy odloučit, ponechám jeho osud událostem, za které už nenesu odpovědnost.",
+          "zh": "这不是几天的事，是几个钟头的事。斯洛伐克要是犹豫，或者不肯离开布拉格，我就听凭它的命运，往后出了什么事，我不再负责。",
+          "de": "Es geht nicht um Tage, sondern um Stunden. Wenn die Slowakei zögert oder sich nicht von Prag lösen will, überlasse ich ihr Schicksal den Ereignissen, für die ich nicht mehr verantwortlich bin."
+        },
+        "attribution": {
+          "en": "Adolf Hitler to Jozef Tiso, 13 March 1939, after the German minutes",
+          "cz": "Adolf Hitler Jozefu Tisovi, 13. března 1939, podle německého záznamu",
+          "zh": "阿道夫·希特勒对约瑟夫·蒂索说，1939年3月13日，据德方会谈记录",
+          "de": "Adolf Hitler zu Jozef Tiso, 13. März 1939, nach dem deutschen Protokoll"
+        }
+      },
+      {
+        "text": {
+          "en": "I do not believe this report. According to my information, Berlin is perfectly calm.",
+          "cz": "Té zprávě nevěřím. Mám informace, že v Berlíně je naprostý klid.",
+          "zh": "这个消息我不信。据我所知，柏林一片平静。",
+          "de": "Ich glaube dieser Meldung nicht. Nach meinen Informationen herrscht in Berlin völlige Ruhe."
+        },
+        "attribution": {
+          "en": "František Chvalkovský, foreign minister, March 1939",
+          "cz": "František Chvalkovský, ministr zahraničí, březen 1939",
+          "zh": "弗兰季谢克·赫瓦尔科夫斯基，外交部长，1939年3月",
+          "de": "František Chvalkovský, Außenminister, März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "I have a hard job. I should be extremely sorry if I had to destroy this beautiful city. But I would have to do it, so that the English and the French know that my air force can do a hundred per cent job.",
+          "cz": "Mám těžký úkol. Bylo by mi nesmírně líto, kdybych musel to krásné město zničit. Ale musel bych to udělat, aby Angličané a Francouzi věděli, že moje letectvo umí odvést stoprocentní práci.",
+          "zh": "我的差事很难。要是不得不毁掉这座美丽的城市，我会非常难过。可我只能这么做，好让英国人和法国人知道，我的空军干起活来，百分之百可靠。",
+          "de": "Ich habe ein schweres Amt. Es würde mir ungemein leid tun, wenn ich diese schöne Stadt vernichten müsste. Aber ich müsste es tun, damit die Engländer und Franzosen wissen, dass meine Luftwaffe eine hundertprozentige Arbeit zu leisten vermag."
+        },
+        "attribution": {
+          "en": "Hermann Göring, as Emil Hácha wrote it down, 20 March 1939",
+          "cz": "Hermann Göring, podle záznamu Emila Háchy z 20. března 1939",
+          "zh": "赫尔曼·戈林，据埃米尔·哈卡1939年3月20日的记录",
+          "de": "Hermann Göring, nach der Aufzeichnung Emil Háchas vom 20. März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "This is the finest day of my life. What people have striven for in vain for centuries, I have achieved. […] I shall go down in history as the greatest German.",
+          "cz": "Tohle je nejkrásnější den mého života. Co se po staletí marně zkoušelo, mně se podařilo. […] Vejdu do dějin jako největší Němec.",
+          "zh": "这是我一生中最幸福的一天。几百年来，人们一直想做却没做成的事，我做成了。……我会作为最伟大的德国人载入史册。",
+          "de": "Dies ist der schönste Tag in meinem Leben. Was seit Jahrhunderten immer vergeblich angestrebt wurde, ist mir geglückt. […] Ich werde als der größte Deutsche in die Geschichte eingehen."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, as remembered by his secretary Christa Schroeder",
+          "cz": "Adolf Hitler, podle vzpomínek jeho sekretářky Christy Schroederové",
+          "zh": "阿道夫·希特勒，据女秘书克丽斯塔·施罗德回忆",
+          "de": "Adolf Hitler, nach den Erinnerungen seiner Sekretärin Christa Schroeder"
+        }
+      },
+      {
+        "text": {
+          "en": "For what I have done, the nation will one day call me a traitor.",
+          "cz": "Za to, co jsem učinil, mě jednou národ nazve zrádcem.",
+          "zh": "为了我做的事，总有一天，人民会叫我叛徒。",
+          "de": "Für das, was ich getan habe, wird mich das Volk einmal einen Verräter nennen."
+        },
+        "attribution": {
+          "en": "Emil Hácha, as remembered by his daughter Milada Rádlová",
+          "cz": "Emil Hácha, podle vzpomínky dcery Milady Rádlové",
+          "zh": "埃米尔·哈卡，据女儿米拉达·拉德洛娃回忆",
+          "de": "Emil Hácha, nach der Erinnerung seiner Tochter Milada Rádlová"
+        }
+      },
+      {
+        "text": {
+          "en": "At the neighbours', across the way, downstairs, upstairs, then in the whole street. We stood at the window and said to each other: they know by now. We woke people by telephone: do you know? They answered: yes.",
+          "cz": "U sousedů, naproti, dole, nahoře, pak v celé ulici. Stáli jsme u okna a říkali jsme si: už to vědí. Budili jsme lidi telefonem: víte to? Odpovídali: ano.",
+          "zh": "先是邻居家，然后是对面、楼下、楼上，最后整条街都亮了。我们站在窗前，互相说：他们也知道了。我们打电话把人叫醒：您知道了吗？那边回答：知道了。",
+          "de": "Bei den Nachbarn, gegenüber, unten, oben, dann in der ganzen Straße. Wir standen am Fenster und sagten uns: Jetzt wissen sie es. Wir weckten die Leute mit dem Telefon: Wissen Sie es? Sie antworteten: Ja."
+        },
+        "attribution": {
+          "en": "Milena Jesenská, March 1939",
+          "cz": "Milena Jesenská, březen 1939",
+          "zh": "米莱娜·耶森斯卡，1939年3月",
+          "de": "Milena Jesenská, März 1939"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The president's special train left from here at four in the afternoon on 14 March 1939.",
+          "cz": "Odtud odjel 14. března 1939 ve čtyři odpoledne prezidentův zvláštní vlak.",
+          "zh": "1939年3月14日下午四点，总统的专车从这里开往柏林。",
+          "de": "Von hier fuhr am 14. März 1939 um vier Uhr nachmittags der Sonderzug des Präsidenten ab."
+        }
+      },
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "Before dawn on 15 March 1939 the radio asked people to keep calm.",
+          "cz": "15. března 1939 před svítáním vyzval rozhlas lidi, aby zachovali klid.",
+          "zh": "1939年3月15日天亮以前，广播请大家保持镇静。",
+          "de": "Vor Tagesanbruch des 15. März 1939 bat das Radio die Menschen, Ruhe zu bewahren."
+        }
+      }
+    ],
+    "images": [
+      "/history/five-to-four-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1939年3月15日凌晨，柏林的总理府。钟指着三点五十五分，哈卡拿起了笔。打到布拉格的电话，已经打过了。",
+        "en": "The Chancellery in Berlin, before dawn on 15 March 1939. The clock says five to four, and Hácha has picked up the pen. The call to Prague is over.",
+        "cz": "Říšské kancléřství v Berlíně, 15. března 1939 před svítáním. Hodiny ukazují tři hodiny pětapadesát minut a Hácha vzal do ruky pero. Hovor s Prahou už skončil.",
+        "de": "Die Reichskanzlei in Berlin, 15. März 1939 vor Tagesanbruch. Die Uhr zeigt drei Uhr fünfundfünfzig, und Hácha hat zur Feder gegriffen. Das Gespräch mit Prag ist beendet."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Emil_H%C3%A1cha",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The Forgotten President Who Faced Hitler Alone",
+          "description": {
+            "en": "Emil Hácha, the president nobody envied, by Czech The History (YouTube)",
+            "cz": "Emil Hácha, prezident, kterému nikdo nezáviděl; kanál Czech The History, anglicky (YouTube)",
+            "zh": "埃米尔·哈卡，一个没有人羡慕的总统，Czech The History 频道，英语（YouTube）",
+            "de": "Emil Hácha, der Präsident, den niemand beneidete; Kanal Czech The History, englisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=ymPx6nXDy0E"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "so-many-people-silent-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.21,
+    "year": {
+      "en": "15 March 1939",
+      "cz": "15. března 1939",
+      "zh": "1939年3月15日",
+      "de": "15. März 1939"
+    },
+    "title": {
+      "en": "So Many People Silent",
+      "cz": "Tolik lidí mlčelo",
+      "zh": "这么多人一起沉默",
+      "de": "So viele Menschen schwiegen"
+    },
+    "hookLine": {
+      "en": "The trams run on time, and the children go to school. The German army is on its way to Prague in the snow.",
+      "cz": "Tramvaje jezdí na čas a děti jdou do školy. Sněhem jede do Prahy německá armáda.",
+      "zh": "电车准点开来，孩子们照常上学。大雪里，德国军队正往布拉格来。",
+      "de": "Die Straßenbahnen fahren pünktlich, die Kinder gehen zur Schule. Durch den Schnee kommt die deutsche Armee nach Prag."
+    },
+    "summary": {
+      "en": "On 15 March 1939, before it was light, heavy snow began to fall on Prague. The radio was playing Smetana's My Homeland, and again and again a man's voice broke in:\n\n[[quote:0]]\n\nEvery five minutes the radio reported how far the German army had come, and then asked people to go to work as usual and send their children to school. At seven in the morning the American diplomat George Kennan took a ride around town:\n\n[[quote:1]]\n\nAt half past seven the children left home with their satchels, and workers and clerks squeezed into the trams. [[link:five-to-four-1939]]Milena, who had watched the windows light up[[/link]], was out in the streets now too:\n\n[[quote:2]]\n\nThe German army put up its notices on the street corners. Under the German text there was a Czech one, so full of mistakes that even the word “order” was wrong:\n\n[[quote:3]]\n\nEveryone understood it, and nobody could laugh.\n\nAfter half past eight the first Germans drove up Národní třída. Milena saw that the people on the pavements went on walking as before. Nobody stopped to look, and nobody turned round.\n\nSome people were glad. The Germans of Prague had gathered early along the streets and cheered the column.\n\nThe news editor Pavol Donner was a Slovak and worked in the Radio building. As the soldiers came in, he jumped from a window and died in the courtyard.\n\nA few streets away a crowd had gathered in front of the Savarin café. Some had put on their best clothes and pinned the national colours to their lapels. Landa, a pupil of the technical school, had run out of class with his friends and pushed his way through until he stood right behind the police. The column came up and stopped for a moment:\n\n[[quote:4]]\n\n[[b]]At the corner of Můstek the silence ended.[[/b]] People wept, cursed and raised their fists. Apples, oranges and bread lay all over the ground. Several women tried to pull a German soldier off his motorcycle, and the Czech police held them back.\n\nA press photographer took a picture. In it, policemen hold hands to keep the crowd back. The man shouting under his hat is Landa. The tallest one, with his fist in the air, is Bučukov, a student from Bulgaria. The girl in the hat, with her hand over her face, is Marie Červenková, from a commercial school:\n\n[[quote:5]]\n\nThe photographer worked for the Czech news agency. The next day the same agency told the newspapers that the morning had been “completely calm”.\n\nAt midday school was over. Zdeněk Kukal was in the second year and lived in Jindřišská Street, just off the square. [[b]]In the morning the radio had asked parents to send their children to school. Now the parents were standing at the school gate, waiting.[[/b]]\n\n[[quote:6]]",
+      "cz": "15. března 1939, ještě za tmy, začalo v Praze hustě sněžit. Rozhlas hrál Smetanovu Mou vlast a do ní se znovu a znovu ozýval mužský hlas:\n\n[[quote:0]]\n\nKaždých pět minut rozhlas hlásil, kam až německá armáda došla, a pak lidi prosil, aby šli jako obvykle do práce a poslali děti do školy. V sedm ráno se městem projel americký diplomat George Kennan:\n\n[[quote:1]]\n\nO půl osmé vyšly děti s aktovkami z domu a dělníci a úředníci se natlačili do tramvají. [[link:five-to-four-1939]]Milena, která v noci sledovala, jak se rozsvěcují okna[[/link]], byla teď také v ulicích:\n\n[[quote:2]]\n\nNa nárožích se objevily vyhlášky německé armády. Pod německým textem byl český, tak plný chyb, že ani slovo „rozkaz“ nebylo správně:\n\n[[quote:3]]\n\nRozuměli tomu všichni a nikomu nebylo do smíchu.\n\nPo půl deváté vjeli první Němci na Národní třídu. Milena viděla, že lidé na chodnících jdou dál svou cestou. Nikdo se nezastavil, nikdo se neohlédl.\n\nNěkteří měli radost. Pražští Němci se brzy ráno sešli podél ulic a kolonu vítali jásotem.\n\nRedaktor zpravodajství Pavol Donner byl Slovák a pracoval v budově rozhlasu. Když do ní vešli němečtí vojáci, skočil z okna a zemřel na dvoře.\n\nO pár ulic dál se před kavárnou Savarin shromáždil dav. Někteří si vzali sváteční šaty a na klopu si připnuli trikoloru. Student průmyslovky Landa utekl se spolužáky z vyučování a protlačil se až těsně za policisty. Kolona přijela a na chvíli se zastavila:\n\n[[quote:4]]\n\n[[b]]Na Můstku ticho skončilo.[[/b]] Lidé plakali, nadávali, zvedali pěsti. Po zemi se válela jablka, pomeranče a chleba. Několik žen se pokusilo strhnout německého vojáka z motocyklu, ale čeští strážníci jim v tom zabránili.\n\nFotoreportér stiskl spoušť. Na snímku drží strážníci ruku v ruce a zadržují dav. Ten, kdo křičí pod kloboukem, je Landa. Nejvyšší, se vztyčenou pěstí, je Bučukov, student z Bulharska. Dívka v klobouku, která si zakrývá tvář, je Marie Červenková z obchodní akademie:\n\n[[quote:5]]\n\nFotoreportér pracoval pro Českou tiskovou kancelář. Druhý den táž kancelář v novinách oznámila, že dopoledne mělo „naprosto klidný průběh“.\n\nV poledne skončila škola. Zdeněk Kukal chodil do druhé třídy a bydlel v Jindřišské ulici, hned vedle náměstí. [[b]]Ráno rozhlas prosil rodiče, aby poslali děti do školy. Teď rodiče stáli před školou a čekali.[[/b]]\n\n[[quote:6]]",
+      "zh": "1939年3月15日，天还没亮，布拉格下起了大雪。广播里放着斯美塔那的《我的祖国》，中间不断插进一个男人的声音：\n\n[[quote:0]]\n\n每隔五分钟，广播就报一次德军走到了哪里，然后请大家照常上班，送孩子上学。清早七点，美国外交官乔治·凯南上街转了一圈：\n\n[[quote:1]]\n\n七点半，孩子们背着书包出了门，工人和职员挤上了电车。[[link:five-to-four-1939]]看着窗户一扇扇亮起来的米莱娜[[/link]]，这会儿也在路上：\n\n[[quote:2]]\n\n街角贴出了德军的告示。德语下面是捷克语，错得离谱，连“命令”两个字都没有写对：\n\n[[quote:3]]\n\n谁都看懂了，可谁也笑不出来。\n\n八点半过后，第一批德军开上了国家大道。米莱娜看见，人行道上的人照旧走自己的路，没有人停下来看，也没有人回头。\n\n也有人高兴。布拉格的德意志人早早聚在路边，向车队欢呼。\n\n新闻编辑帕沃尔·多纳是斯洛伐克人，在广播大楼里上班。德军走进大楼的时候，他从窗口跳了下去，死在院子里。\n\n几条街以外，萨瓦兰咖啡馆门前挤满了人。有人特意穿上了最好的衣服，翻领上别着国旗三色的徽章。工业学校的学生兰达和同学从课堂上跑了出来，一直挤到警察身后。车队开过来，停了一下：\n\n[[quote:4]]\n\n[[b]]到了小桥街口，沉默到了头。[[/b]]有人哭，有人骂，有人举起拳头。苹果、橘子和面包扔了一地。几个女人想把德国兵从摩托车上拽下来，被捷克警察拦住了。\n\n一个摄影记者按下了快门。照片里，警察手拉着手，挡住人群。戴帽子大喊的，是兰达。个子最高、举着拳头的，是保加利亚来的留学生布丘科夫。戴着帽子、用手捂住脸的姑娘，是商校学生玛丽·切尔文科娃：\n\n[[quote:5]]\n\n这位摄影记者是捷克通讯社的。第二天，同一家通讯社在报纸上说，这个上午“完全平静”。\n\n中午，学校放学了。兹德涅克·库卡尔上二年级，家就在广场旁边的印德日赫街。[[b]]早上，广播请父母把孩子送去上学。现在，父母们都站在校门口等着。[[/b]]\n\n[[quote:6]]",
+      "de": "Am 15. März 1939, noch vor Tagesanbruch, begann es in Prag heftig zu schneien. Das Radio spielte Smetanas „Mein Vaterland“, und immer wieder sprach eine Männerstimme dazwischen:\n\n[[quote:0]]\n\nAlle fünf Minuten meldete das Radio, wie weit die deutsche Armee gekommen war, und bat die Menschen dann, wie gewohnt zur Arbeit zu gehen und die Kinder in die Schule zu schicken. Um sieben Uhr früh fuhr der amerikanische Diplomat George Kennan durch die Stadt:\n\n[[quote:1]]\n\nUm halb acht gingen die Kinder mit ihren Schultaschen aus dem Haus, Arbeiter und Angestellte drängten sich in die Straßenbahnen. [[link:five-to-four-1939]]Milena, die in der Nacht gesehen hatte, wie die Fenster hell wurden[[/link]], war nun auch unterwegs:\n\n[[quote:2]]\n\nAn den Straßenecken hingen Anschläge der deutschen Armee. Unter dem deutschen Text stand ein tschechischer, so voller Fehler, dass nicht einmal das Wort „Befehl“ stimmte:\n\n[[quote:3]]\n\nAlle verstanden es, und niemandem war zum Lachen zumute.\n\nNach halb neun fuhren die ersten Deutschen durch die Národní třída. Milena sah, dass die Menschen auf den Gehsteigen einfach weitergingen. Niemand blieb stehen, niemand drehte sich um.\n\nManche freuten sich. Die Prager Deutschen hatten sich früh an den Straßen versammelt und jubelten der Kolonne zu.\n\nDer Nachrichtenredakteur Pavol Donner war Slowake und arbeitete im Rundfunkgebäude. Als die Soldaten hereinkamen, sprang er aus einem Fenster und starb im Hof.\n\nEin paar Straßen weiter drängten sich die Menschen vor dem Café Savarin. Manche hatten ihre besten Kleider angezogen und sich die Landesfarben ans Revers gesteckt. Landa, Schüler einer Gewerbeschule, war mit Mitschülern aus dem Unterricht gelaufen und hatte sich bis dicht hinter die Polizisten vorgedrängt. Die Kolonne kam und hielt einen Augenblick an:\n\n[[quote:4]]\n\n[[b]]An der Ecke Můstek war das Schweigen zu Ende.[[/b]] Die Menschen weinten, schimpften, hoben die Fäuste. Auf dem Boden lagen überall Äpfel, Orangen und Brot. Einige Frauen versuchten, einen deutschen Soldaten vom Motorrad zu zerren, doch die tschechischen Polizisten hielten sie zurück.\n\nEin Pressefotograf drückte auf den Auslöser. Auf dem Bild halten sich Polizisten an den Händen und drängen die Menge zurück. Der Mann, der unter seinem Hut schreit, ist Landa. Der Größte, mit erhobener Faust, ist Bučukov, ein Student aus Bulgarien. Das Mädchen mit Hut, das sich die Hand vors Gesicht hält, ist die Handelsschülerin Marie Červenková:\n\n[[quote:5]]\n\nDer Fotograf arbeitete für die tschechische Nachrichtenagentur. Am nächsten Tag meldete dieselbe Agentur in den Zeitungen, der Vormittag sei „völlig ruhig“ verlaufen.\n\nMittags war die Schule aus. Zdeněk Kukal ging in die zweite Klasse und wohnte in der Jindřišská, gleich neben dem Platz. [[b]]Am Morgen hatte das Radio die Eltern gebeten, ihre Kinder in die Schule zu schicken. Jetzt standen die Eltern vor der Schule und warteten.[[/b]]\n\n[[quote:6]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Citizens, keep calm. Those who are already on our soil must be met with dignified calm.",
+          "cz": "Občané a občanky, zachovejte klid. S těmi, kdo už jsou na našem území, musíme se setkat s důstojným klidem.",
+          "zh": "公民们，请保持镇静。对那些已经踏上我们国土的人，我们必须用有尊严的平静来面对。",
+          "de": "Bürgerinnen und Bürger, bewahren Sie Ruhe. Denen, die schon auf unserem Boden sind, müssen wir mit würdevoller Ruhe begegnen."
+        },
+        "attribution": {
+          "en": "Czech Radio, 15 March 1939, as remembered by Helena Pražáková",
+          "cz": "Český rozhlas, 15. března 1939, ve vzpomínce Heleny Pražákové",
+          "zh": "捷克广播电台，1939年3月15日，据海伦娜·普拉扎科娃回忆",
+          "de": "Tschechischer Rundfunk, 15. März 1939, nach der Erinnerung von Helena Pražáková"
+        }
+      },
+      {
+        "text": {
+          "en": "A full blizzard was blowing, by this time, and the snow was staying on the streets. Many of the women were weeping into their handkerchiefs, as they walked.",
+          "cz": "To už zuřila pořádná vánice a sníh zůstával ležet na ulicích. Mnohé ženy šly a plakaly do kapesníků.",
+          "zh": "这时候已经是漫天大雪，街上积了起来。许多女人一边走，一边捂着手帕哭。",
+          "de": "Inzwischen tobte ein richtiger Schneesturm, und der Schnee blieb auf den Straßen liegen. Viele Frauen weinten im Gehen in ihre Taschentücher."
+        },
+        "attribution": {
+          "en": "George F. Kennan, March 1939",
+          "cz": "George F. Kennan, březen 1939",
+          "zh": "乔治·凯南，1939年3月",
+          "de": "George F. Kennan, März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "The trams were full, as usual. Only the people were different. They stood and kept silent. I had never heard so many people keep silent before.",
+          "cz": "Elektriky byly plné, jako jindy. Jenom lidé byli jiní. Stáli a mlčeli. Nikdy jsem neslyšela tolik lidí mlčet.",
+          "zh": "电车坐得满满的，跟平时一样。只有人变了。他们站着，不说话。我从来没有听过这么多人一起沉默。",
+          "de": "Die Straßenbahnen waren voll, wie immer. Nur die Menschen waren anders. Sie standen da und schwiegen. Nie zuvor hatte ich so viele Menschen schweigen hören."
+        },
+        "attribution": {
+          "en": "Milena Jesenská, March 1939",
+          "cz": "Milena Jesenská, březen 1939",
+          "zh": "米莱娜·耶森斯卡，1939年3月",
+          "de": "Milena Jesenská, März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "Ordar for the Inhabitents! By ordar of the Fürer and the hihgest President of the German Army I have from todays day takken over the hole power in the Czech land.",
+          "cz": "Rozkas pro Obyvatele! Na rozkas Votze a neivršiho Prezidenta německé Armady převzal sem v zemi česke nešnim dnem celou moc.",
+          "zh": "居民命另！奉元手和德国军队最高总统之命另，本人从近天起，在捷克土地上接馆全部权利。",
+          "de": "Befel an die Einwoner! Auf Befel des Fürers und des höksten Präsidenten der deutschen Armee habe ich mit heutigen Tag im tschechischen Land die ganze Macht übernomen."
+        },
+        "attribution": {
+          "en": "Notice signed by General Blaskowitz, Prague, 15 March 1939",
+          "cz": "Vyhláška podepsaná generálem Blaskowitzem, Praha, 15. března 1939",
+          "zh": "布拉斯科维茨将军署名的告示，布拉格，1939年3月15日",
+          "de": "Anschlag, unterzeichnet von General Blaskowitz, Prag, 15. März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "Right in front of me I saw an open army car with two soldiers in field grey, numb with cold, helmets on their heads.",
+          "cz": "Těsně před sebou jsem uviděl otevřený vojenský vůz se dvěma zkřehlými vojáky v polní šedi a s přilbami na hlavách.",
+          "zh": "就在我眼前，是一辆敞篷军车，上面坐着两个冻僵了的士兵，穿着灰军装，头上戴着钢盔。",
+          "de": "Dicht vor mir sah ich einen offenen Militärwagen mit zwei durchgefrorenen Soldaten in Feldgrau, Helme auf dem Kopf."
+        },
+        "attribution": {
+          "en": "Jaroslav Landa, a pupil at a Prague technical school",
+          "cz": "Jaroslav Landa, student průmyslové školy v Praze",
+          "zh": "雅罗斯拉夫·兰达，布拉格工业学校学生",
+          "de": "Jaroslav Landa, Schüler einer Prager Gewerbeschule"
+        }
+      },
+      {
+        "text": {
+          "en": "We could not see for tears. Words of hatred poured out, not only in Czech but also in Slovak and in other languages.",
+          "cz": "Pro slzy jsme neviděli. Slova nenávisti se sypala nejen v češtině, ale i slovenštině a v jiných jazycích.",
+          "zh": "泪水让我们什么也看不见。愤恨的话一句接一句，不光有捷克语，还有斯洛伐克语和别的语言。",
+          "de": "Vor Tränen sahen wir nichts mehr. Worte des Hasses prasselten nieder, nicht nur auf Tschechisch, sondern auch auf Slowakisch und in anderen Sprachen."
+        },
+        "attribution": {
+          "en": "Marie Červenková, a pupil at the commercial school in Beroun",
+          "cz": "Marie Červenková, studentka obchodní akademie v Berouně",
+          "zh": "玛丽·切尔文科娃，贝龙商校学生",
+          "de": "Marie Červenková, Schülerin der Handelsakademie in Beroun"
+        }
+      },
+      {
+        "text": {
+          "en": "All the mothers were crying, and the fathers too. Then we saw the Germans moving along Wenceslas Square. That was when we understood that we were occupied.",
+          "cz": "Všechny maminky plakaly, otcové taky. Pak jsme viděli, jak po Václavském náměstí táhnou Němci. Tehdy jsme pochopili, že jsme okupovaní.",
+          "zh": "所有的妈妈都在哭，爸爸们也是。然后我们看见，德国人正从瓦茨拉夫广场上开过去。这时候我们才明白，我们被占领了。",
+          "de": "Alle Mütter weinten, die Väter auch. Dann sahen wir, wie die Deutschen über den Wenzelsplatz zogen. Da begriffen wir, dass wir besetzt waren."
+        },
+        "attribution": {
+          "en": "Zdeněk Kukal, a schoolboy in Prague",
+          "cz": "Zdeněk Kukal, pražský školák",
+          "zh": "兹德涅克·库卡尔，布拉格小学生",
+          "de": "Zdeněk Kukal, ein Prager Schuljunge"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "narodni-trida",
+        "relation": {
+          "en": "The first Germans drove along here after half past eight in the morning. Nobody turned round.",
+          "cz": "Tudy po půl deváté ráno projeli první Němci. Nikdo se neohlédl.",
+          "zh": "早上八点半过后，第一批德军从这里开过。没有人回头。",
+          "de": "Hier fuhren nach halb neun Uhr früh die ersten Deutschen durch. Niemand drehte sich um."
+        }
+      },
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "Pavol Donner jumped from a window here on 15 March 1939, as the German soldiers came in.",
+          "cz": "Tady 15. března 1939 skočil z okna Pavol Donner, když do budovy vešli němečtí vojáci.",
+          "zh": "1939年3月15日，德军走进这座大楼的时候，帕沃尔·多纳从窗口跳了下去。",
+          "de": "Hier sprang Pavol Donner am 15. März 1939 aus dem Fenster, als die deutschen Soldaten hereinkamen."
+        }
+      },
+      {
+        "slug": "palac-sylva-taroucca",
+        "relation": {
+          "en": "The crowd waited for the German column in front of the Savarin café.",
+          "cz": "Před kavárnou Savarin čekal dav na německou kolonu.",
+          "zh": "人群就挤在萨瓦兰咖啡馆门前，等着德军的车队开过来。",
+          "de": "Vor dem Café Savarin wartete die Menge auf die deutsche Kolonne."
+        }
+      },
+      {
+        "slug": "mustek",
+        "relation": {
+          "en": "The well-known photograph of the weeping and shouting crowd was taken here.",
+          "cz": "Tady vznikl známý snímek plačícího a křičícího davu.",
+          "zh": "那张人群流泪、呼喊的著名照片，就是在这里拍下的。",
+          "de": "Hier entstand das bekannte Foto der weinenden und schreienden Menge."
+        }
+      }
+    ],
+    "images": [
+      "/history/so-many-people-silent-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1939年3月15日早晨，国家大道上的一辆电车。车里站满了人，谁也不说话。只有一个小男孩贴着玻璃，望着外面的德国兵。",
+        "en": "A tram on Národní třída on the morning of 15 March 1939. It is full, and nobody speaks. Only a small boy at the window looks out at the German soldiers.",
+        "cz": "Tramvaj na Národní třídě ráno 15. března 1939. Je plná a nikdo nemluví. Jen malý chlapec u okna se dívá ven na německé vojáky.",
+        "de": "Eine Straßenbahn auf der Národní třída am Morgen des 15. März 1939. Sie ist voll, und niemand spricht. Nur ein kleiner Junge am Fenster schaut hinaus auf die deutschen Soldaten."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/German_occupation_of_Czechoslovakia",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Nazi occupation of Prague, March 1939",
+          "description": {
+            "en": "Archive film: German tanks and cavalry in the streets of Prague, the crowd silent (YouTube)",
+            "cz": "Archivní film: německé tanky a jízda v pražských ulicích, dav mlčí (YouTube)",
+            "zh": "档案影片：德军的坦克和骑兵开过布拉格的街道，人群沉默（YouTube）",
+            "de": "Archivfilm: deutsche Panzer und Kavallerie in den Straßen von Prag, die Menge schweigt (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=NB5aKwzM19M"
+        },
+        {
+          "label": "15. březen 1939 (JSNS)",
+          "description": {
+            "en": "The photograph from Můstek, with the memories of the people in it (PDF, in Czech)",
+            "cz": "Fotografie z Můstku a vzpomínky lidí, kteří jsou na ní (PDF)",
+            "zh": "小桥街口的那张照片，以及照片里的人的回忆（PDF，捷克语）",
+            "de": "Das Foto vom Můstek mit den Erinnerungen der Menschen darauf (PDF, auf Tschechisch)"
+          },
+          "url": "https://www.jsns.cz/nove/projekty/pribehy-bezpravi/bulletin-pb/2018/unor/brezen_fin.pdf"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-black-crow-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.212,
+    "year": {
+      "en": "March – April 1939",
+      "cz": "Březen – duben 1939",
+      "zh": "1939年3月－4月",
+      "de": "März – April 1939"
+    },
+    "title": {
+      "en": "The Black Crow",
+      "cz": "Černá vrána",
+      "zh": "黑乌鸦",
+      "de": "Die schwarze Krähe"
+    },
+    "hookLine": {
+      "en": "The Germans order Czech Radio to describe their parade. The reporter describes a bird.",
+      "cz": "Němci nařídí českému rozhlasu, aby popsal jejich přehlídku. Reportér popíše ptáka.",
+      "zh": "德国人要捷克电台讲讲他们的阅兵。记者讲了一只鸟。",
+      "de": "Die Deutschen befehlen dem tschechischen Rundfunk, ihre Parade zu beschreiben. Der Reporter beschreibt einen Vogel."
+    },
+    "summary": {
+      "en": "On the evening of 15 March a supper was laid out at Prague Castle: open sandwiches, ham, cheese and fruit, all meant for Hitler. The German officers who arrived first thought it was for them and finished everything within minutes. The kitchen had to start again, and this time the table was guarded.\n\nAt a quarter past seven Hitler's column drove into the Castle. A quarter of an hour later the train of [[link:five-to-four-1939]]President Hácha[[/link]] reached Prague, nearly three hours late. The Germans had held it up on purpose, so that Hitler would be there first. [[b]]The president came back to his own Castle by a side entrance.[[/b]] That night the two men slept in the same castle.\n\nAfter nine in the evening nobody was allowed out. A reporter of Lidové noviny wrote:\n\n[[quote:0]]\n\nThe next day Hitler stood at a window and looked at Prague. He said that the city was beautiful. Then he pointed to Petřín hill and [[link:the-exhibition-without-the-germans-1891]]the little Eiffel Tower the people of Prague had built for themselves[[/link]]:\n\n[[quote:1]]\n\nOn the same day he signed a decree: the Czech lands were now under German “protection”. Its first sentence read:\n\n[[quote:2]]\n\n[[b]]One tower spoiled his view. A thousand years of history he rewrote in a single sentence.[[/b]] From now on the Germans also read the newspapers before they were printed.\n\nMilena noted down something small that happened on Wenceslas Square. A Czech girl met a group of German soldiers, and tears ran down her face. A freckled soldier came up to her and said, as if he were comforting a child:\n\n[[quote:3]]\n\nOn Old Town Square there was a Tomb of the Unknown Soldier. One after another the people of Prague came and each of them laid down a small bunch of snowdrops:\n\n[[quote:4]]\n\nA German soldier passed behind the crowd, stopped and saluted. Milena watched him go and wondered: Germans, Czechs, French, Russians, English, would they ever manage to live next to one another without doing one another harm?\n\nOn 19 March, a Sunday, the German army held a parade on Wenceslas Square. Czech Radio had to broadcast it live, and the Germans themselves chose the reporter: Franta Kocourek, whom listeners loved. He stood on the balcony of the Hotel Šroubek with German officers beside him. He spoke good German but pretended not to know a word and had every question translated. When the anti-aircraft guns came past, he asked an officer to help him count the tyres. He told his listeners:\n\n[[quote:5]]\n\nGun after gun was still rolling by. Then Kocourek asked if he might mention something that had nothing to do with the army:\n\n[[quote:6]]\n\nTwo days later a Paris newspaper ran the headline: a Czech reporter who cannot defend himself can at least mock.\n\nAt the beginning of April Kocourek spoke on the radio once more. This time his subject was how to speak:\n\n[[quote:7]]",
+      "cz": "Večer 15. března byla na Pražském hradě prostřená večeře: obložené chleby, šunka, sýry a ovoce, všechno pro Hitlera. Němečtí důstojníci, kteří dorazili první, si mysleli, že je to pro ně, a za pár minut všechno snědli. Kuchyně musela začít znovu a stůl už tentokrát někdo hlídal.\n\nVe čtvrt na osm vjela na Hrad Hitlerova kolona. O čtvrt hodiny později dorazil do Prahy vlak [[link:five-to-four-1939]]prezidenta Háchy[[/link]], skoro o tři hodiny opožděný. Němci ho zdržovali schválně, aby byl Hitler na místě první. [[b]]Prezident se na svůj vlastní Hrad vrátil bočním vchodem.[[/b]] Tu noc spali oba na stejném hradě.\n\nPo deváté hodině večer nesměl nikdo na ulici. Reportér Lidových novin napsal:\n\n[[quote:0]]\n\nDruhý den stál Hitler u okna a díval se na Prahu. Řekl, že je to krásné město. Pak ukázal na Petřín, [[link:the-exhibition-without-the-germans-1891]]na malou Eiffelovku, kterou si Pražané sami postavili[[/link]]:\n\n[[quote:1]]\n\nTéhož dne podepsal výnos: české země jsou odteď pod německou „ochranou“. Jeho první věta zněla:\n\n[[quote:2]]\n\n[[b]]Jedna věž mu kazila výhled. Tisíc let dějin přepsal jedinou větou.[[/b]] A noviny si Němci napříště četli dřív, než vyšly.\n\nMilena si zapsala drobnou příhodu z Václavského náměstí. Česká dívka tam potkala skupinu německých vojáků a po tvářích jí tekly slzy. Přistoupil k ní pihovatý voják a řekl, jako by utěšoval dítě:\n\n[[quote:3]]\n\nNa Staroměstském náměstí byl hrob Neznámého vojína. Pražané přicházeli jeden za druhým a každý položil malou kytičku sněženek:\n\n[[quote:4]]\n\nZa zástupem prošel německý voják, zastavil se a zasalutoval. Milena se za ním dívala a přemýšlela: Němci, Češi, Francouzi, Rusové, Angličané, dokážou někdy žít vedle sebe a neubližovat si?\n\nV neděli 19. března uspořádala německá armáda na Václavském náměstí přehlídku. Český rozhlas ji musel vysílat živě a reportéra si Němci vybrali sami: Frantu Kocourka, kterého měli posluchači rádi. Stál na balkoně hotelu Šroubek a vedle něj němečtí důstojníci. Uměl dobře německy, ale tvářil se, že nerozumí ani slovo, a každou otázku si nechal překládat. Když jela kolem protiletadlová děla, poprosil důstojníka, aby mu pomohl spočítat pneumatiky. Posluchačům řekl:\n\n[[quote:5]]\n\nDělo za dělem projíždělo dál. A tu Kocourek požádal, aby směl zmínit něco, co s armádou vůbec nesouvisí:\n\n[[quote:6]]\n\nZa dva dny vyšel v jednom pařížském listu titulek: Český reportér, nemůže-li se bránit, alespoň se vysmívá.\n\nZačátkem dubna promluvil Kocourek v rozhlase znovu. Tentokrát o tom, jak mluvit:\n\n[[quote:7]]",
+      "zh": "3月15日傍晚，布拉格城堡里摆好了一桌晚饭，有面包片、火腿、奶酪和水果，是给希特勒准备的。先到的德国军官以为是招待自己的，几分钟就吃了个精光。厨房只好重做一桌，这回派了人看着。\n\n七点一刻，希特勒的车队开进了城堡。一刻钟以后，[[link:five-to-four-1939]]哈卡总统[[/link]]的火车才到站，在路上晚了将近三个小时。德国人是故意拖延的，好让希特勒先到。[[b]]总统回到自己的城堡，走的是侧门。[[/b]]那天夜里，两个人睡在同一座城堡里。\n\n晚上九点以后，谁也不许上街。《人民报》的记者写道：\n\n[[quote:0]]\n\n第二天，希特勒站在窗前看布拉格。他说这座城市很美，又指着彼得任山上[[link:the-exhibition-without-the-germans-1891]]布拉格人自己的那座小埃菲尔铁塔[[/link]]说：\n\n[[quote:1]]\n\n同一天，他签了一道法令，宣布捷克从此归德国“保护”。法令的第一句话是：\n\n[[quote:2]]\n\n[[b]]一座塔，他嫌碍眼。一千年的历史，他一句话就改写了。[[/b]]从此，报纸要登什么，也得先让德国人看过。\n\n米莱娜记下了瓦茨拉夫广场上的一件小事。一个捷克姑娘迎面碰上一群德国兵，眼泪流了下来。一个长着雀斑的士兵走过来，像哄孩子一样对她说：\n\n[[quote:3]]\n\n老城广场上有一座无名战士墓。布拉格人一个接一个走来，每人放下一小束雪花莲：\n\n[[quote:4]]\n\n一个德国兵从人群背后走过，停下来，敬了个礼。米莱娜看着他走远，心里想：德国人、捷克人、法国人、俄国人、英国人，会不会有一天做得成邻居，谁也不伤害谁？\n\n3月19日是星期天，德军在瓦茨拉夫广场上阅兵。他们要捷克电台做直播，还亲自挑了记者弗兰塔·科措雷克，听众都喜欢他。他站在什劳贝克旅馆的阳台上，旁边有德国军官盯着。他德语很好，却装作一句也听不懂，每个问题都要人翻译。高射炮开过来，他请军官帮他数一数有几个轮胎。他对听众说：\n\n[[quote:5]]\n\n大炮还在一门接一门地开过去。科措雷克忽然说，请允许他讲一件跟军队毫不相干的小事：\n\n[[quote:6]]\n\n两天以后，巴黎的一家报纸登出了标题：捷克记者不能还手，至少还能嘲笑。\n\n四月初，科措雷克又上了一次广播，这回讲的是怎样说话：\n\n[[quote:7]]",
+      "de": "Am Abend des 15. März stand auf der Prager Burg ein Abendessen bereit: belegte Brote, Schinken, Käse und Obst, alles für Hitler. Die deutschen Offiziere, die zuerst eintrafen, hielten es für ihres und aßen in wenigen Minuten alles auf. Die Küche musste von vorn anfangen, und diesmal wurde der Tisch bewacht.\n\nUm Viertel nach sieben fuhr Hitlers Kolonne in die Burg ein. Eine Viertelstunde später kam der Zug von [[link:five-to-four-1939]]Präsident Hácha[[/link]] in Prag an, fast drei Stunden zu spät. Die Deutschen hatten ihn absichtlich aufgehalten, damit Hitler zuerst da war. [[b]]Der Präsident kehrte durch einen Seiteneingang in seine eigene Burg zurück.[[/b]] In dieser Nacht schliefen beide in derselben Burg.\n\nNach neun Uhr abends durfte niemand mehr auf die Straße. Ein Reporter der Lidové noviny schrieb:\n\n[[quote:0]]\n\nAm nächsten Tag stand Hitler am Fenster und blickte auf Prag. Er sagte, die Stadt sei schön. Dann zeigte er auf den Laurenziberg, [[link:the-exhibition-without-the-germans-1891]]auf den kleinen Eiffelturm, den sich die Prager selbst gebaut hatten[[/link]]:\n\n[[quote:1]]\n\nAm selben Tag unterschrieb er einen Erlass: Die böhmischen Länder standen nun unter deutschem „Schutz“. Der erste Satz lautete:\n\n[[quote:2]]\n\n[[b]]Ein Turm störte seine Aussicht. Tausend Jahre Geschichte schrieb er mit einem einzigen Satz um.[[/b]] Von da an lasen die Deutschen auch die Zeitungen, bevor sie erschienen.\n\nMilena notierte eine kleine Begebenheit vom Wenzelsplatz. Eine junge Tschechin begegnete einer Gruppe deutscher Soldaten, und Tränen liefen ihr über die Wangen. Ein sommersprossiger Soldat trat zu ihr und sagte, als tröste er ein Kind:\n\n[[quote:3]]\n\nAuf dem Altstädter Ring gab es ein Grab des Unbekannten Soldaten. Einer nach dem anderen kamen die Prager und legten jeder ein Sträußchen Schneeglöckchen nieder:\n\n[[quote:4]]\n\nHinter der Menge ging ein deutscher Soldat vorbei, blieb stehen und salutierte. Milena sah ihm nach und fragte sich: Deutsche, Tschechen, Franzosen, Russen, Engländer, werden sie es je schaffen, nebeneinander zu leben, ohne einander wehzutun?\n\nAm Sonntag, dem 19. März, hielt die deutsche Armee auf dem Wenzelsplatz eine Parade ab. Der tschechische Rundfunk musste sie live übertragen, und den Reporter suchten die Deutschen selbst aus: Franta Kocourek, den die Hörer liebten. Er stand auf dem Balkon des Hotels Šroubek, neben ihm deutsche Offiziere. Er sprach gut Deutsch, tat aber so, als verstünde er kein Wort, und ließ sich jede Frage übersetzen. Als die Flakgeschütze vorbeifuhren, bat er einen Offizier, ihm beim Zählen der Reifen zu helfen. Seinen Hörern sagte er:\n\n[[quote:5]]\n\nGeschütz um Geschütz rollte weiter vorbei. Da bat Kocourek, etwas erwähnen zu dürfen, das mit dem Militär gar nichts zu tun habe:\n\n[[quote:6]]\n\nZwei Tage später brachte eine Pariser Zeitung die Schlagzeile: Kann sich ein tschechischer Reporter nicht wehren, so spottet er wenigstens.\n\nAnfang April sprach Kocourek noch einmal im Rundfunk. Diesmal ging es darum, wie man sprechen soll:\n\n[[quote:7]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Here and there a lone figure moved along the houses. The deserted taxi ranks looked strange, and so did the streets without trams, the closed restaurants and cafés.",
+          "cz": "Tu a tam se podél domů táhly ojedinělé postavy. Neobvykle vyhlížela opuštěná stanoviště taxíků, ulice bez tramvají, zavřené automaty, restaurace a kavárny.",
+          "zh": "偶尔有一两个人影贴着房子走过。空荡荡的出租车站，没有电车的街道，关了门的饭馆和咖啡馆，看上去都很陌生。",
+          "de": "Hier und da huschte eine einzelne Gestalt an den Häusern entlang. Ungewohnt sahen die verlassenen Taxistände aus, die Straßen ohne Straßenbahnen, die geschlossenen Restaurants und Cafés."
+        },
+        "attribution": {
+          "en": "Lidové noviny, March 1939",
+          "cz": "Lidové noviny, březen 1939",
+          "zh": "《人民报》，1939年3月",
+          "de": "Lidové noviny, März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "That metal tower must go. It spoils the view.",
+          "cz": "Ta kovová konstrukce rozhledny musí zmizet. Ruší.",
+          "zh": "那座铁架子瞭望塔必须消失。碍眼。",
+          "de": "Diese Eisenkonstruktion von einem Aussichtsturm muss verschwinden. Sie stört."
+        },
+        "attribution": {
+          "en": "Adolf Hitler to K. H. Frank, Prague Castle, 16 March 1939, as later retold",
+          "cz": "Adolf Hitler K. H. Frankovi, Pražský hrad, 16. března 1939, podle pozdějšího vyprávění",
+          "zh": "阿道夫·希特勒对卡·赫·弗兰克说，布拉格城堡，1939年3月16日，据后人转述",
+          "de": "Adolf Hitler zu K. H. Frank, Prager Burg, 16. März 1939, nach späterer Überlieferung"
+        }
+      },
+      {
+        "text": {
+          "en": "For a thousand years the lands of Bohemia and Moravia belonged to the living space of the German people.",
+          "cz": "Po tisíc let náležely česko-moravské země k životnímu prostoru německého národa.",
+          "zh": "一千年来，波希米亚和摩拉维亚一直属于德意志民族的生存空间。",
+          "de": "Ein Jahrtausend lang gehörten zum Lebensraum des deutschen Volkes die böhmisch-mährischen Länder."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, decree on the “Protectorate”, Prague, 16 March 1939",
+          "cz": "Adolf Hitler, výnos o „protektorátu“, Praha, 16. března 1939",
+          "zh": "阿道夫·希特勒，建立“保护国”的法令，布拉格，1939年3月16日",
+          "de": "Adolf Hitler, Erlass über das „Protektorat“, Prag, 16. März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "But miss, it isn't our fault!",
+          "cz": "Ale slečno, my za to přece nemůžeme!",
+          "zh": "可是小姐，这也怪不得我们啊！",
+          "de": "Aber Fräulein, wir können doch nichts dafür!"
+        },
+        "attribution": {
+          "en": "A German soldier on Wenceslas Square, as noted by Milena Jesenská, March 1939",
+          "cz": "Německý voják na Václavském náměstí, zapsala Milena Jesenská, březen 1939",
+          "zh": "瓦茨拉夫广场上的一个德国兵，米莱娜·耶森斯卡记录，1939年3月",
+          "de": "Ein deutscher Soldat auf dem Wenzelsplatz, notiert von Milena Jesenská, März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "Today you cannot see it at all, only a huge heap of snowdrops. People stand around it, and tears run down their faces. It is not wailing, it is not fear, it is not despair. It is only sorrow.",
+          "cz": "Dnes z něho není nic vidět, jen obrovská hromada sněženek. Lidé stojí kolem a slzy jim kanou po tvářích. Není to vůbec naříkání, není to ani strach, není to zoufalství. Je to jenom smutek.",
+          "zh": "今天已经看不见墓了，只有一座雪花莲堆成的小山。人们站在四周，眼泪顺着脸往下淌。这不是哀号，不是害怕，也不是绝望。只是悲伤。",
+          "de": "Heute sieht man nichts mehr davon, nur einen riesigen Berg Schneeglöckchen. Die Menschen stehen ringsum, und Tränen laufen ihnen über die Wangen. Es ist kein Wehklagen, es ist keine Angst, es ist keine Verzweiflung. Es ist nur Trauer."
+        },
+        "attribution": {
+          "en": "Milena Jesenská, March 1939",
+          "cz": "Milena Jesenská, březen 1939",
+          "zh": "米莱娜·耶森斯卡，1939年3月",
+          "de": "Milena Jesenská, März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "It is all a little like a dream. Which of us would have thought, only a week ago, that we would see such a parade in Prague, on Wenceslas Square?",
+          "cz": "Je to všechno trochu jako sen. Kdo z nás byl by si pomyslil, že uvidíme takovou přehlídku v Praze na Václavském náměstí, ještě před týdnem?",
+          "zh": "这一切有点像做梦。就在一个星期以前，我们谁想得到，会在布拉格，在瓦茨拉夫广场上，看见这样一场阅兵？",
+          "de": "Das alles ist ein wenig wie ein Traum. Wer von uns hätte noch vor einer Woche gedacht, dass wir in Prag, auf dem Wenzelsplatz, eine solche Parade sehen würden?"
+        },
+        "attribution": {
+          "en": "Franta Kocourek, 19 March 1939",
+          "cz": "Franta Kocourek, 19. března 1939",
+          "zh": "弗兰塔·科措雷克，1939年3月19日",
+          "de": "Franta Kocourek, 19. März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "From somewhere far away a big black crow has flown to Prague too. It came gliding down from the Museum, over the searchlights and listening devices of the German army, towards Můstek. It was probably surprised at the noise it heard and at the picture it saw below.",
+          "cz": "Odkudsi zdaleka přiletěla nad Prahu také velká černá vrána, která se spustila a plachtila od Muzea nad letícími světlomety a odposlouchávacími přístroji německé armády dolů k Můstku. Divila se asi tomu hluku, který zde slyšela, a obrazu, který viděla pod sebou.",
+          "zh": "不知从哪个很远的地方，也有一只大黑乌鸦飞到了布拉格。它从博物馆那边滑翔下来，掠过德军的探照灯和听音器，一直飞向小桥街口。它听见这里的吵闹声，看见底下的这番景象，大概也很吃惊。",
+          "de": "Von irgendwo weit her ist auch eine große schwarze Krähe nach Prag geflogen. Sie glitt vom Museum herab, über die Scheinwerfer und Horchgeräte der deutschen Armee, hinunter zum Můstek. Sie hat sich wohl gewundert über den Lärm, den sie hier hörte, und über das Bild, das sie unter sich sah."
+        },
+        "attribution": {
+          "en": "Franta Kocourek, live on Czech Radio, 19 March 1939",
+          "cz": "Franta Kocourek, živé vysílání Českého rozhlasu, 19. března 1939",
+          "zh": "弗兰塔·科措雷克，捷克广播电台直播，1939年3月19日",
+          "de": "Franta Kocourek, live im Tschechischen Rundfunk, 19. März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "Whatever the times, let the Czech word be not only pure but upright. Let it not stoop, crawl or flatter. And when you cannot speak with honour, be silent!",
+          "cz": "Nechť za každých poměrů je české slovo nejen čisté, ale i rovné. Nechť se nehrbí, nepodlézá a nepochlebuje. A když se ctí nemůžete mluvit, mlčte!",
+          "zh": "不管世道怎样，愿捷克语不光说得干净，还要挺得直。不弯腰，不巴结，不讨好。要是不能有尊严地说话，那就沉默！",
+          "de": "In welchen Zeiten auch immer: Das tschechische Wort sei nicht nur rein, sondern auch aufrecht. Es krümme sich nicht, es krieche nicht, es schmeichle nicht. Und wenn ihr nicht in Ehren sprechen könnt, dann schweigt!"
+        },
+        "attribution": {
+          "en": "Franta Kocourek, On the Glory of the Living Word, April 1939",
+          "cz": "Franta Kocourek, O slávě živého slova, duben 1939",
+          "zh": "弗兰塔·科措雷克，《论活的语言的荣耀》，1939年4月",
+          "de": "Franta Kocourek, Vom Ruhm des lebendigen Wortes, April 1939"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "petrin-tower",
+        "relation": {
+          "en": "Hitler wanted it pulled down, because it spoiled his view from the Castle.",
+          "cz": "Hitler ji chtěl zbourat, protože mu kazila výhled z Hradu.",
+          "zh": "希特勒嫌它碍眼，想把它拆掉。",
+          "de": "Hitler wollte ihn abreißen lassen, weil er ihm die Aussicht von der Burg verdarb."
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The German army held its parade here on 19 March 1939.",
+          "cz": "Tady se 19. března 1939 konala přehlídka německé armády.",
+          "zh": "1939年3月19日，德军在这里阅兵。",
+          "de": "Hier hielt die deutsche Armee am 19. März 1939 ihre Parade ab."
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "The Tomb of the Unknown Soldier was here, covered with snowdrops in March 1939.",
+          "cz": "Tady byl hrob Neznámého vojína, v březnu 1939 zasypaný sněženkami.",
+          "zh": "无名战士墓当时就在这里，1939年3月被雪花莲盖满了。",
+          "de": "Hier lag das Grab des Unbekannten Soldaten, im März 1939 bedeckt mit Schneeglöckchen."
+        }
+      },
+      {
+        "slug": "vitkov-national-memorial",
+        "relation": {
+          "en": "The tomb in the Old Town did not survive. Today the Tomb of the Unknown Soldier is here.",
+          "cz": "Hrob na Starém Městě se nedochoval. Dnes je hrob Neznámého vojína tady.",
+          "zh": "老城的那座墓后来没有保住。今天的无名战士墓在这里。",
+          "de": "Das Grab in der Altstadt blieb nicht erhalten. Heute ist das Grab des Unbekannten Soldaten hier."
+        }
+      },
+      {
+        "slug": "hotel-evropa-1783748217364",
+        "relation": {
+          "en": "Franta Kocourek described the parade, and the crow, from the balcony here. The hotel was then called Šroubek.",
+          "cz": "Z tohoto balkonu popisoval Franta Kocourek přehlídku i vránu. Hotel se tehdy jmenoval Šroubek.",
+          "zh": "科措雷克就是在这里的阳台上，讲了阅兵和那只乌鸦。旅馆当时叫什劳贝克。",
+          "de": "Vom Balkon hier beschrieb Franta Kocourek die Parade und die Krähe. Das Hotel hieß damals Šroubek."
+        }
+      }
+    ],
+    "images": [
+      "/history/the-black-crow-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1939年3月19日，瓦茨拉夫广场上的阅兵。弗兰塔·科措雷克站在旅馆阳台上做直播，两个德国军官就在旁边。他望着的不是大炮，是那只乌鸦。",
+        "en": "The parade on Wenceslas Square, 19 March 1939. Franta Kocourek is on the air from a hotel balcony, with two German officers beside him. He is not looking at the guns but at the crow.",
+        "cz": "Přehlídka na Václavském náměstí 19. března 1939. Franta Kocourek vysílá z hotelového balkonu, hned vedle něj stojí dva němečtí důstojníci. Nedívá se na děla, ale na vránu.",
+        "de": "Die Parade auf dem Wenzelsplatz am 19. März 1939. Franta Kocourek berichtet von einem Hotelbalkon, neben ihm zwei deutsche Offiziere. Er sieht nicht auf die Geschütze, sondern auf die Krähe."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Franti%C5%A1ek_Kocourek",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "František Kocourek, 19. března 1939",
+          "description": {
+            "en": "The original broadcast from Wenceslas Square, with the black crow, in Czech (YouTube)",
+            "cz": "Původní reportáž z Václavského náměstí i s černou vránou (YouTube)",
+            "zh": "瓦茨拉夫广场那场直播的原声，里面就有黑乌鸦，捷克语（YouTube）",
+            "de": "Die Originalreportage vom Wenzelsplatz mit der schwarzen Krähe, auf Tschechisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=bN_K_GKXGZI"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "those-who-left-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.22,
+    "year": {
+      "en": "March – July 1939",
+      "cz": "Březen – červenec 1939",
+      "zh": "1939年3月－7月",
+      "de": "März – Juli 1939"
+    },
+    "title": {
+      "en": "Those Who Left, Those Who Stayed",
+      "cz": "Kdo odešel a kdo zůstal",
+      "zh": "走的人，留下的人",
+      "de": "Wer ging und wer blieb"
+    },
+    "hookLine": {
+      "en": "One left with a suitcase that was not his own. One was already safe and came back. One was too old to go.",
+      "cz": "Jeden odjel s kufrem, ve kterém nebylo skoro nic jeho. Jedna už byla v bezpečí a vrátila se. Jeden byl na cestu příliš starý.",
+      "zh": "一个提着别人的手稿走了，一个已经安全了却又回来，一个老得走不动了。",
+      "de": "Einer ging mit einem Koffer voller fremder Manuskripte. Eine war schon in Sicherheit und kam zurück. Einer war zu alt zum Gehen."
+    },
+    "summary": {
+      "en": "On the night before the Germans marched in, a couple stood on platform 2 of Wilson Station. The man was fifty-four and carried a bulging leather suitcase that he would let nobody take from him. He was the writer Max Brod. [[b]]Almost everything in the suitcase had been written by someone else.[[/b]]\n\nThat someone was [[link:the-metamorphosis-1912]]Franz Kafka[[/link]]. Before he died he had asked Brod to burn all his manuscripts, and Brod had not done it. Fifteen years later he was saving them a second time: novels, diaries and hundreds of letters.\n\nHis brother Otto and his family were not on the platform. There had been no time to get visas for them all. An old friend of Kafka's was travelling too, Felix Weltsch, who had just said goodbye to the university library where he worked.\n\nThe train left at eleven at night. At four in the morning it reached Ostrava. [[link:five-to-four-1939]]In Berlin Hácha had only just signed[[/link]], but there were already German soldiers in the town. The train was still allowed across the border, and a few minutes later the border closed. [[b]]It was the last train let through to Poland, and Brod did not know it.[[/b]]\n\nThe journey went on through Poland to the south, and then by ship to Palestine. A woman who travelled with them for part of the way remembered him:\n\n[[quote:0]]\n\nMany years later he wrote himself:\n\n[[quote:1]]\n\nOthers left and came back. Františka Plamínková was sixty-four, a former teacher who [[link:one-man-one-vote-1905]]had spent half her life fighting for women's right to vote[[/link]] and had become a senator. In September 1938, when Hitler insulted President Beneš in a speech, she wrote him an open letter:\n\n[[quote:2]]\n\nThe letter ended:\n\n[[quote:3]]\n\nIn 1939 she was given a passport and travelled, quite legally, to Sweden, Norway and Denmark. At a women's congress in Copenhagen her friends begged her not to go home. She answered that in hard times she wanted to be with her people. [[b]]So many were trying to get out and could not find a visa. She was already out, and she went back to Prague.[[/b]]\n\nAlfons Mucha went nowhere. He was seventy-eight and ill. With the German army the Gestapo had come to Prague, the German secret police, and that same afternoon it began arresting people from its lists. Mucha had painted twenty enormous pictures of the history of the Slavs and given them to Prague, and he was the leading Freemason in the country. Either was reason enough. He was one of the first to be taken in, and was questioned for several days before they let him go home.\n\nAt eighteen Mucha had [[link:mucha-free-of-charge-1912]]applied to the art academy in Prague[[/link]]. He was turned down and told to find other work. Almost thirty years later the academy in Vienna turned down another young man from the provinces, and did so twice. His name was Adolf Hitler. [[b]]Both had failed the same kind of exam. One gave Prague twenty paintings. The other sent it an army.[[/b]]\n\nMucha died of pneumonia on 14 July 1939, ten days before his seventy-ninth birthday. Whether the questioning killed him, nobody can say for certain. He was a sick old man when they came for him, and he did not get better.\n\nThe Germans allowed the burial, but no gathering and no speeches. Only the closest family was supposed to come. On 19 July people climbed the hill to Vyšehrad. The city gazette put their number at perhaps a hundred thousand.\n\nThere was a speech, too. Beside the coffin stood the painter Max Švabinský, who had once been one of Mucha's opponents. That day he said:\n\n[[quote:4]]",
+      "cz": "V noci před příchodem Němců stáli na druhém nástupišti Wilsonova nádraží manželé. Muži bylo čtyřiapadesát a nesl nacpaný kožený kufr, který nechtěl dát z ruky. Byl to spisovatel Max Brod. [[b]]Skoro všechno, co v kufru měl, napsal někdo jiný.[[/b]]\n\nTen někdo byl [[link:the-metamorphosis-1912]]Franz Kafka[[/link]]. Před smrtí Broda prosil, aby všechny jeho rukopisy spálil, a Brod to neudělal. Po patnácti letech je zachraňoval podruhé: romány, deníky a stovky dopisů.\n\nJeho bratr Otto s rodinou na nástupišti nebyl. Víza pro všechny se už nestihla vyřídit. Jel s nimi Kafkův starý přítel Felix Weltsch, který se právě rozloučil s univerzitní knihovnou, kde pracoval.\n\nVlak odjel v jedenáct v noci. Ve čtyři ráno byl v Ostravě. [[link:five-to-four-1939]]Hácha v Berlíně sotva podepsal[[/link]], ale v ostravských ulicích už byli němečtí vojáci. Vlak ještě směl přes hranice a pár minut nato se hranice zavřely. [[b]]Byl to poslední vlak, který pustili do Polska, a Brod to nevěděl.[[/b]]\n\nCesta vedla přes Polsko na jih a pak lodí do Palestiny. Žena, která s nimi kus cesty jela, na něj vzpomínala:\n\n[[quote:0]]\n\nPo mnoha letech to sám napsal takhle:\n\n[[quote:1]]\n\nJiní odjeli a vrátili se. Františce Plamínkové bylo čtyřiašedesát. Bývalá učitelka [[link:one-man-one-vote-1905]]půl života bojovala za volební právo žen[[/link]] a stala se senátorkou. V září 1938, když Hitler v projevu urazil prezidenta Beneše, mu napsala otevřený dopis:\n\n[[quote:2]]\n\nDopis končil slovy:\n\n[[quote:3]]\n\nRoku 1939 dostala pas a docela legálně odjela do Švédska, Norska a Dánska. Na ženském kongresu v Kodani ji přátelé prosili, aby se domů nevracela. Odpověděla, že v těžkých chvílích chce být se svým národem. [[b]]Tolik lidí se snažilo dostat ven a nemohlo sehnat vízum. Ona už venku byla, a vrátila se do Prahy.[[/b]]\n\nAlfons Mucha neodjel nikam. Bylo mu osmasedmdesát a byl nemocný. S německou armádou přišlo do Prahy i gestapo, německá tajná policie, a ještě to odpoledne začalo zatýkat podle seznamů. Mucha namaloval dvacet obrovských obrazů z dějin Slovanů a daroval je Praze a byl hlavou českých svobodných zednářů. Stačilo jedno i druhé. Patřil k prvním, které odvedli, a vyslýchali ho několik dní, než ho pustili domů.\n\nV osmnácti se Mucha [[link:mucha-free-of-charge-1912]]hlásil na pražskou akademii[[/link]]. Nevzali ho a poradili mu, ať si najde jinou práci. Skoro po třiceti letech odmítla vídeňská akademie jiného mladíka z venkova, a to hned dvakrát. Jmenoval se Adolf Hitler. [[b]]Oba propadli u stejné zkoušky. Jeden dal Praze dvacet obrazů. Druhý na ni poslal armádu.[[/b]]\n\nMucha zemřel 14. července 1939 na zápal plic, deset dní před devětasedmdesátými narozeninami. Jestli ho zabil výslech, to nikdo s jistotou neví. Když si pro něj přišli, byl to nemocný starý člověk, a už se neuzdravil.\n\nPohřeb Němci dovolili, shromáždění a projevy ne. Přijít měla jen nejbližší rodina. Devatenáctého července stoupali lidé na Vyšehrad. Městský věstník jich napočítal snad sto tisíc.\n\nA promluvilo se také. U rakve stál malíř Max Švabinský, kdysi Muchův odpůrce. Ten den řekl:\n\n[[quote:4]]",
+      "zh": "德军进城的前一夜，威尔逊火车站的2号站台上，站着一对夫妻。男的五十四岁，提着一只塞得鼓鼓的皮箱，谁要帮忙他都不肯放手。他是作家马克斯·布罗德。[[b]]箱子里装的，几乎都是另一个人写的字。[[/b]]\n\n那个人是[[link:the-metamorphosis-1912]]卡夫卡[[/link]]。他临终前请布罗德把手稿全部烧掉，布罗德没有烧。十五年后，布罗德又救了它们一次：小说、日记，还有几百封信。\n\n弟弟奥托一家没有来。全家人的签证，已经来不及办了。同行的还有卡夫卡的老朋友费利克斯·韦尔奇，他在大学图书馆工作，那天刚刚跟那里道了别。\n\n火车夜里十一点开出，凌晨四点到了俄斯特拉发。[[link:five-to-four-1939]]哈卡在柏林刚签完字[[/link]]，这座城里却已经有了德国兵。火车还是获准开过了边境，几分钟以后，边境就关了。[[b]]这是最后一班放行到波兰的火车，布罗德自己并不知道。[[/b]]\n\n他们穿过波兰往南走，再坐船去巴勒斯坦。有个女人和他们同走了一段路，她记得布罗德的样子：\n\n[[quote:0]]\n\n多年以后，布罗德自己写道：\n\n[[quote:1]]\n\n也有人走了，又回来。弗兰季什卡·普拉明科娃六十四岁，当过老师，[[link:one-man-one-vote-1905]]为女人的选票争了半辈子[[/link]]，后来当上了参议员。1938年9月，希特勒在演讲里辱骂贝奈斯总统，她给他写了一封公开信：\n\n[[quote:2]]\n\n信的结尾是：\n\n[[quote:3]]\n\n1939年，她拿到护照，合法地去了瑞典、挪威和丹麦。在哥本哈根的妇女大会上，朋友们劝她别回去了。她说，日子艰难的时候，她要和自己的民族在一起。[[b]]多少人想出去，却弄不到一张签证。她人已经在外面了，却回了布拉格。[[/b]]\n\n阿尔丰斯·慕夏哪里也没有去。他七十八岁，还生着病。和德军一起进布拉格的，还有盖世太保，也就是德国的秘密警察，当天下午就开始按名单抓人。慕夏画了二十幅巨画，讲斯拉夫人的历史，送给了布拉格；他又是捷克共济会的领袖。这两件事，哪一件都够了。他是最早被带走的人之一，审了好几天才放回家。\n\n十八岁那年，慕夏[[link:mucha-free-of-charge-1912]]报考过布拉格的美术学院[[/link]]，没考上，人家劝他另找一份工作。将近三十年后，维也纳的美术学院也回绝了一个外省来的年轻人，而且回绝了两次。他叫阿道夫·希特勒。[[b]]两个人都落过榜。一个送给布拉格二十幅画，一个给布拉格派来了军队。[[/b]]\n\n1939年7月14日，慕夏因肺炎去世，再过十天就满七十九岁。是不是审问要了他的命，没有人说得准。他们来带人的时候，他已经是个生病的老人，后来再也没有好起来。\n\n德国人准许下葬，但不许集会，也不许演讲，来的只能是近亲。7月19日，人们一群一群走上维谢赫拉德的山坡。据市里的公报说，大约来了十万人。\n\n演讲也有。站在棺木旁边的是画家马克斯·什瓦宾斯基，他从前是反对慕夏的。这一天，他说：\n\n[[quote:4]]",
+      "de": "In der Nacht vor dem Einmarsch der Deutschen stand auf Bahnsteig 2 des Wilsonbahnhofs ein Ehepaar. Der Mann war vierundfünfzig und trug einen prall gefüllten Lederkoffer, den er nicht aus der Hand geben wollte. Es war der Schriftsteller Max Brod. [[b]]Fast alles in diesem Koffer hatte ein anderer geschrieben.[[/b]]\n\nDieser andere war [[link:the-metamorphosis-1912]]Franz Kafka[[/link]]. Vor seinem Tod hatte er Brod gebeten, alle Manuskripte zu verbrennen, und Brod hatte es nicht getan. Fünfzehn Jahre später rettete er sie ein zweites Mal: Romane, Tagebücher und Hunderte von Briefen.\n\nSein Bruder Otto stand mit seiner Familie nicht auf dem Bahnsteig. Für Visa für alle hatte die Zeit nicht mehr gereicht. Mit ihnen fuhr Kafkas alter Freund Felix Weltsch, der sich gerade von der Universitätsbibliothek verabschiedet hatte, in der er arbeitete.\n\nDer Zug fuhr um elf Uhr nachts ab. Um vier Uhr früh war er in Mährisch-Ostrau. [[link:five-to-four-1939]]In Berlin hatte Hácha eben erst unterschrieben[[/link]], doch in der Stadt standen schon deutsche Soldaten. Der Zug durfte noch über die Grenze, wenige Minuten später wurde sie geschlossen. [[b]]Es war der letzte Zug, den man nach Polen ließ, und Brod wusste es nicht.[[/b]]\n\nDie Reise ging durch Polen nach Süden und dann mit dem Schiff nach Palästina. Eine Frau, die ein Stück des Weges mit ihnen fuhr, erinnerte sich an ihn:\n\n[[quote:0]]\n\nViele Jahre später schrieb er selbst:\n\n[[quote:1]]\n\nAndere gingen und kamen zurück. Františka Plamínková war vierundsechzig, eine frühere Lehrerin, die [[link:one-man-one-vote-1905]]ihr halbes Leben für das Wahlrecht der Frauen gekämpft[[/link]] hatte und Senatorin geworden war. Als Hitler im September 1938 in einer Rede Präsident Beneš beleidigte, schrieb sie ihm einen offenen Brief:\n\n[[quote:2]]\n\nDer Brief endete so:\n\n[[quote:3]]\n\n1939 bekam sie einen Pass und reiste ganz legal nach Schweden, Norwegen und Dänemark. Auf einem Frauenkongress in Kopenhagen baten ihre Freundinnen sie, nicht heimzufahren. Sie antwortete, in schweren Zeiten wolle sie bei ihrem Volk sein. [[b]]So viele wollten hinaus und bekamen kein Visum. Sie war schon draußen und ging zurück nach Prag.[[/b]]\n\nAlfons Mucha ging nirgendwohin. Er war achtundsiebzig und krank. Mit der deutschen Armee war auch die Gestapo nach Prag gekommen, die deutsche Geheimpolizei, und noch am selben Nachmittag begann sie, Menschen nach Listen zu verhaften. Mucha hatte zwanzig riesige Bilder zur Geschichte der Slawen gemalt und sie Prag geschenkt, und er stand an der Spitze der tschechischen Freimaurer. Schon eines von beidem genügte. Er war einer der Ersten, die geholt wurden, und wurde mehrere Tage verhört, bevor man ihn nach Hause ließ.\n\nMit achtzehn hatte sich Mucha [[link:mucha-free-of-charge-1912]]an der Prager Kunstakademie beworben[[/link]]. Man nahm ihn nicht und riet ihm, sich eine andere Arbeit zu suchen. Fast dreißig Jahre später wies die Wiener Akademie einen anderen jungen Mann aus der Provinz ab, und das gleich zweimal. Er hieß Adolf Hitler. [[b]]Beide waren an der gleichen Prüfung gescheitert. Der eine schenkte Prag zwanzig Bilder. Der andere schickte ihm eine Armee.[[/b]]\n\nMucha starb am 14. Juli 1939 an einer Lungenentzündung, zehn Tage vor seinem neunundsiebzigsten Geburtstag. Ob ihn das Verhör umgebracht hat, kann niemand mit Sicherheit sagen. Er war ein kranker alter Mann, als sie ihn holten, und er erholte sich nicht mehr.\n\nDas Begräbnis erlaubten die Deutschen, eine Versammlung und Reden nicht. Nur die engsten Verwandten sollten kommen. Am 19. Juli stiegen die Menschen zum Vyšehrad hinauf. Das Amtsblatt der Stadt schätzte ihre Zahl auf etwa hunderttausend.\n\nEine Rede gab es auch. Am Sarg stand der Maler Max Švabinský, früher ein Gegner Muchas. An diesem Tag sagte er:\n\n[[quote:4]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Before us the figure of Max Brod, bent low. Stubbornly he held his head up, and with clenched teeth he carried the heavy luggage that he would not let out of his hands. […] He seemed to be smiling, but the tears that ran and ran from his eyes said something else.",
+          "cz": "Před námi hluboce sehnutá postava Maxe Broda. Houževnatě držel hlavu vzhůru a se zaťatými zuby nesl těžké zavazadlo, které nechtěl pustit z rukou. […] Zdálo se, že se usmívá, ale slzy, které mu bez ustání tekly z očí, říkaly něco jiného.",
+          "zh": "走在我们前面的，是马克斯·布罗德深深弯下去的身影。他倔强地抬着头，咬紧牙关，提着那件沉重的行李，不肯让它离手。……他好像在微笑，可是眼泪不停地从他眼里流下来，说的是另一回事。",
+          "de": "Vor uns die tiefgebeugte Gestalt Max Brods. Zäh und aufrecht hielt er den Kopf, mit zusammengebissenen Zähnen trug er das schwere Gepäck, das er nicht aus den Händen lassen wollte. […] Er schien zu lächeln, doch die Tränen, die unaufhörlich aus seinen Augen rannen, sagten es anders."
+        },
+        "attribution": {
+          "en": "Emma Kruzinsky, a fellow traveller",
+          "cz": "Emma Kruzinsky, spolucestující",
+          "zh": "埃玛·克鲁津斯基，同行的旅客",
+          "de": "Emma Kruzinsky, eine Mitreisende"
+        }
+      },
+      {
+        "text": {
+          "en": "From then on I regarded the rest of my life as a pure gift. […] By rights I was executed long ago.",
+          "cz": "Od té chvíle jsem svůj další život pokládal za čirý dar. […] Po právu jsem už dávno popraven.",
+          "zh": "从那时起，我把余下的生命看作一份纯粹的礼物。……按理说，我早就被处决了。",
+          "de": "Ich selbst betrachtete von da ab mein weiteres Leben als reines Geschenk. […] Von rechtswegen bin ich längst hingerichtet."
+        },
+        "attribution": {
+          "en": "Max Brod, memoirs, 1960",
+          "cz": "Max Brod, paměti, 1960",
+          "zh": "马克斯·布罗德，回忆录，1960年",
+          "de": "Max Brod, Streitbares Leben, 1960"
+        }
+      },
+      {
+        "text": {
+          "en": "Chancellor, among the many errors in your speech on Monday […] you gravely insulted our President, Dr Beneš. Perhaps even this insult can be explained by a lack of information. That is what a dictator suffers from, when the people around him tell him only what he wishes to hear. That is why I am writing.",
+          "cz": "Pane kancléři, v řadě nesprávností, jež jste vyslovil ve své pondělní řeči […], dotkl jste se těžkou urážkou našeho prezidenta doktora Beneše. I tato urážka snad je vysvětlitelnou nedostatkem informací, jimž podléhá diktátor, jehož okolí ho informuje toliko o věcech, které jsou ve směru jeho přání. Proto píši.",
+          "zh": "总理先生，您星期一的演讲里错误很多……您还重重地侮辱了我们的总统贝奈斯博士。就连这个侮辱，也许都可以解释为消息不灵。独裁者就有这个毛病：身边的人只把合他心意的事告诉他。所以我给您写信。",
+          "de": "Herr Reichskanzler, unter den vielen Unrichtigkeiten Ihrer Rede vom Montag […] haben Sie unseren Präsidenten Dr. Beneš schwer beleidigt. Auch diese Beleidigung lässt sich vielleicht mit einem Mangel an Informationen erklären. Daran leidet ein Diktator, dessen Umgebung ihm nur meldet, was seinen Wünschen entspricht. Darum schreibe ich."
+        },
+        "attribution": {
+          "en": "Františka Plamínková to Adolf Hitler, 14 September 1938",
+          "cz": "Františka Plamínková Adolfu Hitlerovi, 14. září 1938",
+          "zh": "弗兰季什卡·普拉明科娃致阿道夫·希特勒，1938年9月14日",
+          "de": "Františka Plamínková an Adolf Hitler, 14. September 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "As an honest democrat I consider it my human duty to write you these words, Chancellor, in the firm belief that even against superior military force the truth will prevail.",
+          "cz": "Jako poctivá demokratka považuji za svoji lidskou povinnost Vám, pane kancléři, napsat tato slova s pevnou vírou, že i proti vojenské přesile pravda zvítězí.",
+          "zh": "总理先生，我是一个诚实的民主主义者，写下这些话，是我做人的责任。我坚信，就算面对优势的军力，真理也必胜。",
+          "de": "Als ehrliche Demokratin halte ich es für meine menschliche Pflicht, Ihnen, Herr Reichskanzler, diese Worte zu schreiben, in dem festen Glauben, dass die Wahrheit auch gegen militärische Übermacht siegen wird."
+        },
+        "attribution": {
+          "en": "From the same letter",
+          "cz": "Z téhož dopisu",
+          "zh": "出自同一封信",
+          "de": "Aus demselben Brief"
+        }
+      },
+      {
+        "text": {
+          "en": "Master, you have completed a great work and are departing for eternal sleep. The Czech nation and Prague are burying you in the most sacred place, at Vyšehrad. […] The Czech nation has never forgotten its great sons, and it never will.",
+          "cz": "Mistře, dokončil jste veliké dílo a odcházíte k věčnému spánku. Český národ a Praha vás pohřbívá na místo nejposvátnější, na Vyšehrad […] Národ český nikdy nezapomněl svých velkých synů a nikdy jich nezapomene.",
+          "zh": "大师，您完成了伟大的作品，如今要去长眠了。捷克民族和布拉格，把您安葬在最神圣的地方，在维谢赫拉德。……捷克民族从来没有忘记过自己伟大的儿子，也永远不会忘记。",
+          "de": "Meister, Sie haben ein großes Werk vollendet und gehen in den ewigen Schlaf. Das tschechische Volk und Prag begraben Sie am heiligsten Ort, auf dem Vyšehrad. […] Das tschechische Volk hat seine großen Söhne nie vergessen und wird sie nie vergessen."
+        },
+        "attribution": {
+          "en": "Max Švabinský at Alfons Mucha's coffin, 19 July 1939",
+          "cz": "Max Švabinský nad rakví Alfonse Muchy, 19. července 1939",
+          "zh": "马克斯·什瓦宾斯基，在阿尔丰斯·慕夏棺木旁的讲话，1939年7月19日",
+          "de": "Max Švabinský am Sarg von Alfons Mucha, 19. Juli 1939"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "This was Wilson Station. Max Brod left from here with Kafka's manuscripts.",
+          "cz": "Tehdy Wilsonovo nádraží. Max Brod odtud odjel s Kafkovými rukopisy.",
+          "zh": "当时叫威尔逊火车站。布罗德带着卡夫卡的手稿，从这里离开。",
+          "de": "Damals der Wilsonbahnhof. Von hier fuhr Max Brod mit Kafkas Manuskripten ab."
+        }
+      },
+      {
+        "slug": "mucha-museum",
+        "relation": {
+          "en": "A museum of Alfons Mucha's life and work.",
+          "cz": "Muzeum života a díla Alfonse Muchy.",
+          "zh": "可以在这里看看慕夏的一生和作品。",
+          "de": "Ein Museum über Leben und Werk von Alfons Mucha."
+        }
+      },
+      {
+        "slug": "basilika-sv-petra-pavla",
+        "relation": {
+          "en": "Mucha's funeral service was held here on 19 July 1939.",
+          "cz": "Tady se 19. července 1939 konal Muchův smuteční obřad.",
+          "zh": "1939年7月19日，慕夏的葬礼在这里举行。",
+          "de": "Hier fand am 19. Juli 1939 die Trauerfeier für Mucha statt."
+        }
+      },
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "Mucha is buried here, in the shared tomb called Slavín.",
+          "cz": "Mucha tu leží ve společné hrobce Slavín.",
+          "zh": "慕夏就葬在这里的名人合葬墓“斯拉温”。",
+          "de": "Mucha liegt hier in der gemeinsamen Gruft Slavín."
+        }
+      }
+    ],
+    "images": [
+      "/history/those-who-left-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1939年3月14日深夜，威尔逊火车站。搬运工想帮忙提箱子，马克斯·布罗德抱着不肯放，里面是卡夫卡的手稿。月台另一边，是留下来的人。",
+        "en": "Wilson Station, late on 14 March 1939. A porter offers to carry the suitcase, but Max Brod will not let go of it: Kafka's manuscripts are inside. Across the platform stand those who are staying.",
+        "cz": "Wilsonovo nádraží, pozdě večer 14. března 1939. Nosič chce pomoct s kufrem, ale Max Brod ho nepustí z rukou: jsou v něm Kafkovy rukopisy. Opodál stojí ti, kdo zůstávají.",
+        "de": "Der Wilsonbahnhof, spät am Abend des 14. März 1939. Ein Gepäckträger will den Koffer nehmen, doch Max Brod lässt ihn nicht los: Darin sind Kafkas Manuskripte. Gegenüber stehen die, die bleiben."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Max_Brod",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Max Brod on Franz Kafka",
+          "description": {
+            "en": "Max Brod himself talks about Kafka, in German with English subtitles (YouTube)",
+            "cz": "Sám Max Brod vypráví o Kafkovi, německy s anglickými titulky (YouTube)",
+            "zh": "布罗德本人讲卡夫卡，德语，英文字幕（YouTube）",
+            "de": "Max Brod erzählt selbst von Kafka, auf Deutsch mit englischen Untertiteln (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=v8iNnpP5tc4"
+        },
+        {
+          "label": "Františka Plamínková",
+          "description": {
+            "en": "The senator who wrote to Hitler (Wikipedia)",
+            "cz": "Senátorka, která napsala Hitlerovi (Wikipedie)",
+            "zh": "给希特勒写信的女参议员（维基百科）",
+            "de": "Die Senatorin, die an Hitler schrieb (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Franti%C5%A1ka_Plam%C3%ADnkov%C3%A1"
+        },
+        {
+          "label": "Alphonse Mucha",
+          "description": {
+            "en": "The painter's life and work (Wikipedia)",
+            "cz": "Malířův život a dílo (Wikipedie)",
+            "zh": "慕夏的生平和作品（维基百科）",
+            "de": "Leben und Werk des Malers (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Alphonse_Mucha"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-so-called-protectorate-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.23,
+    "year": {
+      "en": "March – June 1939",
+      "cz": "Březen – červen 1939",
+      "zh": "1939年3月－6月",
+      "de": "März – Juni 1939"
+    },
+    "title": {
+      "en": "The So-Called “Protectorate”",
+      "cz": "Takzvaný „protektorát“",
+      "zh": "所谓“保护国”",
+      "de": "Das sogenannte „Protektorat“"
+    },
+    "hookLine": {
+      "en": "The decree said the country governed itself. The people of Prague said: just for this once.",
+      "cz": "Výnos říkal, že se země spravuje sama. Lidé říkali: pro tentokrát.",
+      "zh": "法令说，它自己管理自己。布拉格人说：就这一回。",
+      "de": "Im Erlass stand, das Land verwalte sich selbst. Die Leute sagten: nur für dieses Mal."
+    },
+    "summary": {
+      "en": "In September 1938 Hitler said that the Sudetenland was his last territorial demand in Europe. [[link:peace-for-our-time-1938]]Munich[[/link]] gave it to him. Less than six months later he took the rest of the Czech lands as well, and gave them a new name: the Protectorate of Bohemia and Moravia.\n\nThe [[link:the-black-crow-1939]]decree he signed at the Castle[[/link]] put it very politely. Article 3 says:\n\n[[quote:0]]\n\nThe other articles were plainer. Foreign affairs went to Germany. So did the supervision of transport, post and telegraph. The president kept the honours of a head of state, but he needed Hitler's confidence to stay in office. Germans living in the country became German citizens, and everyone else became a “subject of the Protectorate”. [[b]]It governed itself, and there was not much left to govern.[[/b]]\n\nGermany set the exchange rate too. One mark now bought ten crowns, though it was really worth six or seven. German soldiers were suddenly well off, and they crowded into the pastry shops. Václav Táborský was about ten and often walked past a barracks. The soldiers called to the children through the bars, gave them money and asked them to fetch ham and whipped-cream cakes. The children thought it was a great adventure, until they told their parents:\n\n[[quote:1]]\n\nAt three in the morning on Sunday 26 March, Prague began to drive on the right. The republic had already fixed the change for 1 May, but the Germans did not want to wait. The trams carried signs saying “We drive on the right!” Even so there were 26 accidents on the first day, most of them people walking into the path of a tram. In Kobylisy, 49-year-old Josef Lhotský stepped into the road without remembering that the traffic now came from the other side. A number 14 tram killed him.\n\nBefore long there was a joke about it. A little girl is out with her mother:\n\n[[quote:2]]\n\nIn Czech the Protectorate was called Protektorát. People changed a few letters and called it Protentokrát, which means “just for this once”.\n\n[[link:five-to-four-1939]]The night President Hácha signed in Berlin[[/link]] became a joke too. Those who told it did not know what had been done to him before he picked up the pen:\n\n[[quote:3]]\n\nOn 5 April the “Protector” sent by Germany arrived. He was Konstantin von Neurath, a former foreign minister, a nobleman with excellent manners, and his office moved into Černín Palace. The day was a holiday, and flags had to be hung out. Pupils were lined up on the embankment to welcome him. František Hercl was one of them, and each was handed a small swastika flag:\n\n[[quote:4]]\n\nOn 20 April Hitler turned fifty. A newspaper printed a large photograph of him with its good wishes. On the next page was an advertisement for mineral water:\n\n[[quote:5]]\n\nHácha and Neurath went to Berlin with their congratulations. Thousands of Praguers went to Old Town Square instead and laid bunches of primroses at the feet of Jan Hus. Someone brought a wreath a metre wide with the words “Truth prevails”. The Czech police thought it safer to take it away. [[b]]Almost at once a chalice stood in its place.[[/b]]\n\nOnly one political organisation was now allowed, the National Partnership. At the end of April its people went from door to door with forms, and about 97 per cent of Czech men signed. Jews were not allowed to join.\n\nOn 21 June the well-mannered Protector signed an order. Without permission, Jews could no longer sell their houses or businesses, and they could not buy new ones at all. Their gold, silver and jewels had to be registered by the end of July. The order rested on Article 5 of the decree, and there it had been written from the start whom the Protector was there to protect:\n\n[[quote:6]]",
+      "cz": "V září 1938 Hitler řekl, že Sudety jsou jeho poslední územní požadavek v Evropě. [[link:peace-for-our-time-1938]]Mnichov[[/link]] mu je dal. Ani ne za půl roku si vzal i zbytek českých zemí a dal jim nové jméno: Protektorát Čechy a Morava.\n\n[[link:the-black-crow-1939]]Výnos, který podepsal na Hradě[[/link]], to říká velmi zdvořile. Ve třetím článku stojí:\n\n[[quote:0]]\n\nOstatní články mluvily jasněji. Zahraniční věci převzalo Německo a s nimi i dohled nad dopravou, poštou a telegrafem. Prezidentovi zůstaly pocty hlavy státu, ale k úřadu potřeboval Hitlerovu důvěru. Zdejší Němci se stali německými občany, všichni ostatní „státními příslušníky Protektorátu“. [[b]]Spravoval se sám, jen už skoro nebylo co.[[/b]]\n\nNěmecko určilo i kurz. Za marku se teď platilo deset korun, i když měla cenu šesti nebo sedmi. Němečtí vojáci rázem zbohatli a nahrnuli se do cukráren. Václavu Táborskému bylo asi deset a chodíval kolem kasáren. Vojáci na děti volali přes mříže, dávali jim peníze a prosili je, aby jim skočily pro šunku a šlehačkové dorty. Pro děti to byla velká novinka, dokud to večer neřekly rodičům:\n\n[[quote:1]]\n\nV neděli 26. března ve tři hodiny ráno se v Praze začalo jezdit vpravo. Republika už předtím změnu stanovila na 1. května, ale Němci nechtěli čekat. Na tramvajích byly nápisy „Jezdí se vpravo!“. Přesto se první den stalo 26 nehod, většinou srážek chodců s tramvajemi. V Kobylisích vstoupil do silnice devětačtyřicetiletý Josef Lhotský a neuvědomil si, že se už jezdí po druhé straně. Zabila ho čtrnáctka.\n\nBrzy se o tom vyprávěl vtip. Malá Irenka jde s maminkou po ulici:\n\n[[quote:2]]\n\nLidé vyměnili v Protektorátu pár písmen a začali mu říkat Protentokrát.\n\nVtipem se stala i [[link:five-to-four-1939]]noc, kdy prezident Hácha v Berlíně podepsal[[/link]]. Kdo ho vyprávěl, nevěděl, co s ním tehdy dělali, než vzal do ruky pero:\n\n[[quote:3]]\n\n5. dubna přijel „protektor“, kterého poslalo Německo. Byl to Konstantin von Neurath, bývalý ministr zahraničí, šlechtic s vybraným chováním, a jeho úřad se usadil v Černínském paláci. Ten den se nepracovalo a povinně se vyvěšovaly prapory. Žáky postavili na nábřeží, aby ho vítali. Byl mezi nimi i František Hercl a každý dostal praporek s hákovým křížem:\n\n[[quote:4]]\n\n20. dubna bylo Hitlerovi padesát. Polední list otiskl k výročí jeho velkou fotografii. Hned na dalším listu byl inzerát na minerálku:\n\n[[quote:5]]\n\nHácha s Neurathem odjeli blahopřát do Berlína. Tisíce Pražanů šly raději na Staroměstské náměstí a položily Janu Husovi k nohám svazky petrklíčů. Objevil se tam i metrový věnec s nápisem „Pravda vítězí“. Česká policie ho raději odstranila. [[b]]Vzápětí stál na jeho místě kalich.[[/b]]\n\nPovolena teď byla jediná politická organizace, Národní souručenství. Koncem dubna se s přihláškami chodilo dům od domu a podepsalo asi 97 procent českých mužů. Židé vstoupit nesměli.\n\n21. června podepsal protektor s vybraným chováním nařízení. Židé už nesměli bez povolení prodat dům ani obchod a nové nesměli kupovat vůbec. Zlato, stříbro a šperky museli do konce července přihlásit. Nařízení se opíralo o pátý článek výnosu. Tam od začátku stálo, koho má protektor chránit:\n\n[[quote:6]]",
+      "zh": "1938年9月，希特勒说，苏台德是他在欧洲的最后一个领土要求。[[link:peace-for-our-time-1938]]慕尼黑[[/link]]满足了他。不到半年，他把捷克剩下的土地也拿走了，还起了一个新名字：波希米亚和摩拉维亚保护国。\n\n[[link:the-black-crow-1939]]他在城堡里签的那道法令[[/link]]，话说得很客气。第三条写着：\n\n[[quote:0]]\n\n别的条文就直白多了。外交归德国管，交通、邮政和电报也由德国监管。总统照样享受国家元首的礼遇，可是希特勒不信任他，他就当不下去。住在这里的德意志人成了德国公民，其他人只是“保护国属民”。[[b]]自己管理自己，只是能管的事已经不多了。[[/b]]\n\n钱怎么换，也由德国定。一马克换十克朗，其实它只值六七克朗。德国兵一下子阔了，纷纷挤进甜品店。瓦茨拉夫·塔博尔斯基那年十岁上下，常常路过一座兵营。士兵隔着栅栏招呼孩子们，塞给他们钱，请他们帮忙买火腿和奶油蛋糕。孩子们觉得新鲜极了，晚上回家一说，挨了一顿骂：\n\n[[quote:1]]\n\n3月26日，星期天，从凌晨三点起，布拉格改成了靠右行驶。共和国原来就定好5月1日要改，德国人不愿意等。电车上写着“靠右行驶！”，可第一天还是出了26起事故，大多是电车撞了行人。在科比利西，四十九岁的约瑟夫·洛茨基走下马路，没有想起车已经改走另一边，被一辆14路电车撞死了。\n\n没过多久，就有了一个笑话。小女孩跟妈妈走在街上：\n\n[[quote:2]]\n\n“保护国”在捷克语里叫 Protektorát。人们改了几个字母，叫它 Protentokrát，意思是“就这一回”。\n\n[[link:five-to-four-1939]]哈卡总统在柏林签字的那一夜[[/link]]，也成了笑话。讲笑话的人并不知道，他拿起笔之前经历了什么：\n\n[[quote:3]]\n\n4月5日，德国派来的“保护者”到了。他叫康斯坦丁·冯·牛赖特，当过德国外交部长，贵族出身，举止斯文。他的衙门设在切尔宁宫。那天全城放假，必须挂旗，学生们被叫到河边欢迎他。弗兰季谢克·赫茨尔也在里面，每人都领到一面小小的万字旗：\n\n[[quote:4]]\n\n4月20日，希特勒满五十岁。有家报纸登了他的大照片，向他祝寿。翻过一页，是一则矿泉水广告：\n\n[[quote:5]]\n\n哈卡和牛赖特去柏林祝寿。成千上万的布拉格人却去了老城广场，把一束束报春花放在胡斯像脚下。有人送来一个一米大的花环，上面写着“真理必胜”。捷克警察怕惹麻烦，把花环拿走了。[[b]]马上又有人在原处摆上了一个圣杯。[[/b]]\n\n从这时起，只准有一个政治组织，叫“民族共同体”。四月底，有人拿着表格挨家挨户上门，大约97%的捷克成年男人签了名。犹太人不准参加。\n\n6月21日，这位举止斯文的保护者签了一道命令：没有批准，犹太人不能卖掉自己的房子和店铺，新的一律不准买；家里的金银珠宝，7月底以前全部要登记。命令的依据，是那道法令的第五条。“保护者”要保护的是谁，那里从一开始就写明白了：\n\n[[quote:6]]",
+      "de": "Im September 1938 sagte Hitler, das Sudetenland sei seine letzte territoriale Forderung in Europa. [[link:peace-for-our-time-1938]]München[[/link]] gab es ihm. Kein halbes Jahr später nahm er sich auch den Rest der böhmischen Länder und gab ihnen einen neuen Namen: Protektorat Böhmen und Mähren.\n\nDer [[link:the-black-crow-1939]]Erlass, den er auf der Burg unterschrieb[[/link]], drückt es sehr höflich aus. In Artikel 3 steht:\n\n[[quote:0]]\n\nDie übrigen Artikel waren deutlicher. Die Außenpolitik übernahm Deutschland, ebenso die Aufsicht über Verkehr, Post und Telegrafen. Der Präsident behielt die Ehren eines Staatsoberhaupts, brauchte für sein Amt aber Hitlers Vertrauen. Die Deutschen im Land wurden deutsche Staatsbürger, alle anderen „Staatsangehörige des Protektorates“. [[b]]Es verwaltete sich selbst, nur gab es kaum noch etwas zu verwalten.[[/b]]\n\nAuch den Wechselkurs bestimmte Deutschland. Eine Mark brachte nun zehn Kronen, obwohl sie eigentlich nur sechs oder sieben wert war. Die deutschen Soldaten waren auf einmal reich und drängten in die Konditoreien. Václav Táborský war ungefähr zehn und kam oft an einer Kaserne vorbei. Die Soldaten riefen die Kinder ans Gitter, gaben ihnen Geld und baten sie, Schinken und Sahnetorten zu holen. Für die Kinder war das ein Abenteuer, bis sie es abends den Eltern erzählten:\n\n[[quote:1]]\n\nAm Sonntag, dem 26. März, um drei Uhr früh begann in Prag der Rechtsverkehr. Die Republik hatte die Umstellung schon für den 1. Mai beschlossen, aber die Deutschen wollten nicht warten. An den Straßenbahnen stand „Es wird rechts gefahren!“. Trotzdem gab es am ersten Tag 26 Unfälle, meist zwischen Fußgängern und Straßenbahnen. In Kobylisy trat der 49-jährige Josef Lhotský auf die Straße und dachte nicht daran, dass der Verkehr nun auf der anderen Seite fuhr. Eine Bahn der Linie 14 überfuhr ihn tödlich.\n\nBald gab es dazu einen Witz. Ein kleines Mädchen geht mit seiner Mutter spazieren:\n\n[[quote:2]]\n\nAuf Tschechisch hieß das Protektorat „Protektorát“. Die Leute vertauschten ein paar Buchstaben und nannten es „Protentokrát“, das heißt: „nur für dieses Mal“.\n\nAuch [[link:five-to-four-1939]]die Nacht, in der Präsident Hácha in Berlin unterschrieb[[/link]], wurde zum Witz. Wer ihn erzählte, wusste nicht, was man mit ihm gemacht hatte, bevor er zur Feder griff:\n\n[[quote:3]]\n\nAm 5. April traf der „Protektor“ ein, den Deutschland geschickt hatte. Es war Konstantin von Neurath, früher Außenminister, ein Adliger mit besten Manieren, und sein Amt bezog das Palais Czernin. Der Tag war arbeitsfrei, und es musste geflaggt werden. Schüler wurden am Ufer aufgestellt, um ihn zu begrüßen. Einer von ihnen war František Hercl, und jeder bekam ein Hakenkreuzfähnchen:\n\n[[quote:4]]\n\nAm 20. April wurde Hitler fünfzig. Eine Zeitung druckte zu diesem Anlass ein großes Foto von ihm. Gleich auf dem nächsten Blatt stand eine Anzeige für Mineralwasser:\n\n[[quote:5]]\n\nHácha und Neurath fuhren zum Gratulieren nach Berlin. Tausende Prager gingen lieber auf den Altstädter Ring und legten Jan Hus Sträuße von Schlüsselblumen zu Füßen. Jemand brachte einen metergroßen Kranz mit der Aufschrift „Die Wahrheit siegt“. Die tschechische Polizei räumte ihn vorsichtshalber weg. [[b]]Gleich darauf stand an seiner Stelle ein Kelch.[[/b]]\n\nErlaubt war nun nur noch eine einzige politische Organisation, die „Nationale Gemeinschaft“. Ende April ging man mit Formularen von Haus zu Haus, und rund 97 Prozent der tschechischen Männer unterschrieben. Juden durften nicht beitreten.\n\nAm 21. Juni unterschrieb der Protektor mit den besten Manieren eine Verordnung. Juden durften ihre Häuser und Geschäfte nicht mehr ohne Genehmigung verkaufen und neue überhaupt nicht erwerben. Gold, Silber und Schmuck mussten sie bis Ende Juli anmelden. Die Verordnung stützte sich auf Artikel 5 des Erlasses. Dort stand von Anfang an, wen der Protektor schützen sollte:\n\n[[quote:6]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The Protectorate of Bohemia and Moravia is autonomous and governs itself. It exercises its sovereign rights in conformity with the political, military and economic interests of the Reich.",
+          "cz": "Protektorát Čechy a Morava jest autonomní a spravuje se sám. Vykonává svá výsostná práva […] ve shodě s politickými, vojenskými a hospodářskými potřebami Říše.",
+          "zh": "波希米亚和摩拉维亚保护国是自治的，自己管理自己。它行使主权，须符合德国的政治、军事和经济利益。",
+          "de": "Das Protektorat Böhmen und Mähren ist autonom und verwaltet sich selbst. Es übt seine […] Hoheitsrechte im Einklang mit den politischen, militärischen und wirtschaftlichen Belangen des Reiches aus."
+        },
+        "attribution": {
+          "en": "Decree on the Protectorate, 16 March 1939, Article 3",
+          "cz": "Výnos o Protektorátu, 16. března 1939, článek 3",
+          "zh": "《保护国法令》第三条，1939年3月16日",
+          "de": "Erlass über das Protektorat, 16. März 1939, Artikel 3"
+        }
+      },
+      {
+        "text": {
+          "en": "You idiots, where have you been going? Those are the enemy!",
+          "cz": "Vy pitomci, kam to chodíte? Vždyť to jsou nepřátelé!",
+          "zh": "你们这些笨蛋，都跑到哪儿去了？那些人是敌人！",
+          "de": "Ihr Dummköpfe, wo treibt ihr euch herum? Das sind doch Feinde!"
+        },
+        "attribution": {
+          "en": "Václav Táborský, remembering his parents’ words",
+          "cz": "Václav Táborský vzpomíná na slova rodičů",
+          "zh": "瓦茨拉夫·塔博尔斯基回忆父母的话",
+          "de": "Václav Táborský über die Worte seiner Eltern"
+        }
+      },
+      {
+        "text": {
+          "en": "“Mummy, why does everyone drive on the right now?” “Because the Germans ordered it.” The girl thinks for a while. “Mummy, and afterwards will we drive on the left again?”",
+          "cz": "„Mami, a proč se teď jezdí vpravo?“ – „No, to tak Němci nařídili.“ Děcko chvíli přemítá: „Mami, a potom se zase bude jezdit vlevo?“",
+          "zh": "“妈妈，为什么现在要靠右走？”“德国人规定的。”小女孩想了一会儿：“妈妈，那以后还会改回靠左吗？”",
+          "de": "„Mama, warum fährt man jetzt rechts?“ – „Das haben die Deutschen so angeordnet.“ Das Kind überlegt eine Weile: „Mama, und danach fährt man dann wieder links?“"
+        },
+        "attribution": {
+          "en": "A joke of the time",
+          "cz": "Dobový vtip",
+          "zh": "当时流传的笑话",
+          "de": "Ein Witz aus jener Zeit"
+        }
+      },
+      {
+        "text": {
+          "en": "Hácha is at a banquet in Berlin, looking gloomy. Hitler says to Goebbels: “The old man isn’t enjoying his food. Get him a menu in Czech. The whole dinner comes from the Protectorate anyway.” The waiter brings the menu. Hácha doesn’t even look at it. He takes out his fountain pen, signs it and hands it back.",
+          "cz": "Hácha sedí v Berlíně na slavnostní hostině a tváří se smutně. Hitler povídá Goebbelsovi: „Tomu starému nějak nechutná. Dej mu přinést český jídelní lístek, beztoho je celá ta večeře z Protektorátu.“ Číšník lístek přinese. Hácha se ani nepodívá, vytáhne z kapsy plnicí pero, podepíše se a vrátí ho.",
+          "zh": "哈卡在柏林赴宴，愁眉苦脸。希特勒对戈培尔说：“老头子好像没胃口。给他拿份捷克语菜单来吧，反正这一桌菜都是从保护国弄来的。”侍者递上菜单。哈卡看也不看，掏出钢笔，签了字，还了回去。",
+          "de": "Hácha sitzt in Berlin bei einem Festessen und macht ein trauriges Gesicht. Hitler sagt zu Goebbels: „Dem Alten schmeckt es nicht. Lass ihm eine tschechische Speisekarte bringen, das ganze Essen kommt ja sowieso aus dem Protektorat.“ Der Kellner bringt die Karte. Hácha sieht gar nicht hin, zieht den Füller aus der Tasche, unterschreibt und gibt sie zurück."
+        },
+        "attribution": {
+          "en": "A joke of the time",
+          "cz": "Dobový vtip",
+          "zh": "当时流传的笑话",
+          "de": "Ein Witz aus jener Zeit"
+        }
+      },
+      {
+        "text": {
+          "en": "Somehow or other those little flags went into the river in great numbers, and a sort of red island floated down the Vltava.",
+          "cz": "Tak nějak se ty praporky masově naházely do řeky, po Vltavě plul takový červený ostrůvek.",
+          "zh": "也不知怎么的，那些小旗就成批成批地进了河里。伏尔塔瓦河上，漂着一座红色的小岛。",
+          "de": "Irgendwie landeten diese Fähnchen massenhaft im Fluss, und auf der Moldau schwamm so eine kleine rote Insel."
+        },
+        "attribution": {
+          "en": "František Hercl, then a grammar-school pupil",
+          "cz": "František Hercl, tehdy gymnazista",
+          "zh": "弗兰季谢克·赫茨尔，当时是中学生",
+          "de": "František Hercl, damals Gymnasiast"
+        }
+      },
+      {
+        "text": {
+          "en": "At fifty a man’s prime comes to an end and ageing begins.",
+          "cz": "Padesátkou končí mužný věk a začíná stárnutí.",
+          "zh": "一到五十岁，男人的壮年就结束了，衰老开始了。",
+          "de": "Mit fünfzig endet das Mannesalter, und das Altern beginnt."
+        },
+        "attribution": {
+          "en": "Advertisement for Šaratice water, Polední list, 20 April 1939",
+          "cz": "Inzerát na Šaratici, Polední list, 20. dubna 1939",
+          "zh": "沙拉季采矿泉水广告，《午间报》，1939年4月20日",
+          "de": "Anzeige für Šaratice-Wasser, Polední list, 20. April 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "As guardian of the interests of the Reich, the Führer and Reich Chancellor appoints a “Reich Protector in Bohemia and Moravia”.",
+          "cz": "Jako zastánce říšských zájmů jmenuje Vůdce a říšský kancléř Říšského protektora pro Čechy a Moravu.",
+          "zh": "元首兼总理任命一位“波希米亚和摩拉维亚保护者”，作为德国利益的维护者。",
+          "de": "Als Wahrer der Reichsinteressen ernennt der Führer und Reichskanzler einen „Reichsprotektor in Böhmen und Mähren“."
+        },
+        "attribution": {
+          "en": "Decree on the Protectorate, 16 March 1939, Article 5",
+          "cz": "Výnos o Protektorátu, 16. března 1939, článek 5",
+          "zh": "《保护国法令》第五条，1939年3月16日",
+          "de": "Erlass über das Protektorat, 16. März 1939, Artikel 5"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kobylisy",
+        "relation": {
+          "en": "A pedestrian was killed by a number 14 tram here on the first day of driving on the right",
+          "cz": "První den jízdy vpravo tu čtrnáctka zabila chodce",
+          "zh": "改成靠右行驶的第一天，一位行人在这里被14路电车撞死",
+          "de": "Am ersten Tag des Rechtsverkehrs wurde hier ein Fußgänger von einer Bahn der Linie 14 getötet"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "Seat of the Reich Protector’s office from 1939",
+          "cz": "Od roku 1939 sídlo úřadu říšského protektora",
+          "zh": "1939年起，“保护者”的衙门设在这里",
+          "de": "Ab 1939 Sitz des Amtes des Reichsprotektors"
+        }
+      },
+      {
+        "slug": "pamatnik-jana-husa",
+        "relation": {
+          "en": "On Hitler’s fiftieth birthday, Praguers covered it with primroses",
+          "cz": "V den Hitlerových padesátin ho Pražané zasypali petrklíči",
+          "zh": "希特勒五十岁生日那天，布拉格人在这里摆满了报春花",
+          "de": "An Hitlers fünfzigstem Geburtstag legten die Prager hier Schlüsselblumen nieder"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-so-called-protectorate-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Old Town Square, 20 April 1939, Hitler’s birthday. Two Czech policemen carry off the wreath that said “Truth prevails”. Behind their backs, an old woman is already putting a chalice in its place.",
+        "cz": "Staroměstské náměstí, 20. dubna 1939, den Hitlerových narozenin. Dva čeští strážníci odnášejí věnec s nápisem „Pravda vítězí“. Za jejich zády už stará žena staví na jeho místo kalich.",
+        "zh": "1939年4月20日，希特勒生日这天的老城广场。两个捷克警察正把写着“真理必胜”的花环抬走，他们身后，一位老太太已经在原处摆上了圣杯。",
+        "de": "Altstädter Ring, 20. April 1939, Hitlers Geburtstag. Zwei tschechische Polizisten tragen den Kranz mit der Aufschrift „Die Wahrheit siegt“ weg. Hinter ihrem Rücken stellt eine alte Frau schon einen Kelch an seine Stelle."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Protectorate_of_Bohemia_and_Moravia",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The first Protector arrives in Prague, 1939",
+          "description": {
+            "en": "British newsreel on Neurath’s arrival (YouTube)",
+            "cz": "Britský filmový týdeník o Neurathově příjezdu (YouTube)",
+            "zh": "英国新闻片，讲牛赖特到任（YouTube）",
+            "de": "Britische Wochenschau über Neuraths Ankunft (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=N_X13xv7huw"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-poets-second-funeral-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.35,
+    "year": {
+      "en": "6–7 May 1939",
+      "cz": "6.–7. května 1939",
+      "zh": "1939年5月6日－7日",
+      "de": "6.–7. Mai 1939"
+    },
+    "title": {
+      "en": "The Poet’s Second Funeral",
+      "cz": "Druhý pohřeb básníka",
+      "zh": "诗人的第二次葬礼",
+      "de": "Das zweite Begräbnis des Dichters"
+    },
+    "hookLine": {
+      "en": "He had been dead for more than a hundred years. Two hundred thousand people came out to walk him home.",
+      "cz": "Byl přes sto let mrtvý. Domů ho přišlo doprovodit dvě stě tisíc lidí.",
+      "zh": "他已经死了一百多年，二十万人走上街头，送他回家。",
+      "de": "Er war seit über hundert Jahren tot. Zweihunderttausend Menschen kamen, um ihn heimzubegleiten."
+    },
+    "summary": {
+      "en": "In 1836 a critic complained that [[link:not-czech-enough-1836]]Karel Hynek Mácha’s poem May[[/link]] was not Czech enough. A hundred and two years later the Czechs were digging up his grave, to get him away before the German army came.\n\nIt was 1 October 1938, the day after [[link:peace-for-our-time-1938]]Munich[[/link]]. Mácha had died in Litoměřice and was buried there, and the town was about to go to Germany. Karel Engliš, governor of the National Bank, was the man who looked after the state’s treasure. What worried him now was a poet:\n\n[[quote:0]]\n\nThe gravedigger, Hans Knobloch, was at his lunch when the order came. He got up and started digging. A woman he did not know was standing nearby, as if she were looking for something. When he spoke to her, she admitted that she had come to say goodbye to Mácha. He let her stay until the end, and then he gave her [[b]]a small piece of wood from the rotten coffin.[[/b]]\n\nThe bones were put into a paper bag, and then into a metal coffin. Fifteen artillerymen took the gravestone apart and loaded it onto a lorry. At six in the evening the poet left Litoměřice. The hearse broke down on the way and reached Prague only at nine. It had all been done quietly. A few days later the director of the town archive, Heinrich Ankert, wrote in the local German newspaper:\n\n[[quote:1]]\n\nThe remains went first to the crematorium in Strašnice. An anthropologist examined them and confirmed that they were Mácha’s. Someone even proposed burying him among the Bohemian kings in St Vitus. That did not happen, but the cloth laid over him was [[b]]an exact copy of the one from the coffin of Charles IV.[[/b]]\n\nBefore his new grave was ready, [[link:so-many-people-silent-1939]]the German army had come to Prague as well[[/link]].\n\nThe occupiers allowed the funeral all the same. A poet who had been dead for more than a hundred years probably did not look dangerous. On Saturday 6 May 1939 the coffin lay in the National Museum under the national flag. More than fifty thousand people filed past it, and President Hácha was one of them.\n\nThen six white horses drew a black hearse across Wenceslas Square, along National Avenue and beside the river to Vyšehrad. Every church in the city rang its bells. Some two hundred thousand people stood along the way. [[b]]Seven weeks earlier, German guns had rolled across the same square.[[/b]]\n\nThe burial was on Sunday. The cemetery was so small that people were let in only with a ticket, but the radio broadcast it live for the whole country. One of the three commentators was [[link:the-black-crow-1939]]Franta Kocourek[[/link]]. The coffin was carried by writers, among them the poets Josef Hora, František Halas and Jaroslav Seifert. An actor read out what Hora had written for the day:\n\n[[quote:2]]\n\nHora wished him light earth. The writer Rudolf Medek, a retired general, said it was not light at all:\n\n[[quote:3]]\n\nThe coffin was lowered. [[b]]For a while nobody spoke, and only the birds could be heard.[[/b]] Then a choir of Prague teachers sang the national anthem, “Where Is My Home”. It ends with these words:\n\n[[quote:4]]\n\nThe words are by Josef Kajetán Tyl. He was the critic who, in 1836, had found May not Czech enough.",
+      "cz": "V roce 1836 jeden kritik vytýkal [[link:not-czech-enough-1836]]Máchovu Máji[[/link]], že není dost český. O sto dva let později Češi kopali na jeho hrobě, aby ho odvezli dřív, než přijde německá armáda.\n\nBylo 1. října 1938, den po [[link:peace-for-our-time-1938]]Mnichovu[[/link]]. Mácha zemřel v Litoměřicích, tam byl i pohřben a město mělo připadnout Německu. Karel Engliš, guvernér Národní banky, se jinak staral o státní poklad. Teď mu dělal starosti básník:\n\n[[quote:0]]\n\nHrobník Hans Knobloch právě obědval, když přišel příkaz. Zvedl se a začal kopat. Opodál stála neznámá žena, jako by něco hledala. Když se s ní dal do řeči, přiznala, že by se ráda rozloučila s Máchou. Nechal ji tam až do konce a pak jí daroval [[b]]kousek dřeva ze ztrouchnivělé rakve.[[/b]]\n\nKosti uložili do papírového pytle a potom do kovové rakve. Patnáct dělostřelců rozebralo náhrobek a naložilo ho na nákladní auto. V šest večer básník opustil Litoměřice. Pohřební vůz se cestou porouchal a do Prahy dojel až v devět. Všechno proběhlo potichu. O pár dní později napsal v místních německých novinách ředitel městského archivu Heinrich Ankert:\n\n[[quote:1]]\n\nOstatky nejdřív uložili ve strašnickém krematoriu. Antropolog je prozkoumal a potvrdil, že jsou Máchovy. Padl dokonce návrh pohřbít ho ve svatovítském chrámu mezi českými králi. K tomu nedošlo, ale látka, kterou ho přikryli, byla [[b]]přesná kopie té z rakve Karla IV.[[/b]]\n\nNež byl nový hrob připraven, [[link:so-many-people-silent-1939]]přišla německá armáda i do Prahy[[/link]].\n\nOkupanti pohřeb přesto povolili. Básník, který byl přes sto let mrtvý, jim nejspíš nepřipadal nebezpečný. V sobotu 6. května 1939 stála rakev pod státní vlajkou v Národním muzeu. Prošlo kolem ní přes padesát tisíc lidí a byl mezi nimi i prezident Hácha.\n\nPotom šest běloušů táhlo černý pohřební vůz přes Václavské náměstí, po Národní třídě a po nábřeží na Vyšehrad. Zvonily všechny kostely ve městě. Podél cesty stálo asi dvě stě tisíc lidí. [[b]]Před sedmi týdny projížděla týmž náměstím německá děla.[[/b]]\n\nPohřeb byl v neděli. Na malý hřbitov se smělo jen se vstupenkou, ale rozhlas ho přenášel živě pro celou zemi. Jedním ze tří komentátorů byl [[link:the-black-crow-1939]]Franta Kocourek[[/link]]. Rakev nesli spisovatelé, mezi nimi básníci Josef Hora, František Halas a Jaroslav Seifert. Herec přednesl, co pro ten den napsal Hora:\n\n[[quote:2]]\n\nHora mu přál lehkou hlínu. Spisovatel Rudolf Medek, generál ve výslužbě, řekl, že lehká není:\n\n[[quote:3]]\n\nRakev spustili do hrobu. [[b]]Chvíli nikdo nemluvil a bylo slyšet jen ptáky.[[/b]] Potom sbor pražských učitelů zazpíval státní hymnu Kde domov můj. Končí slovy:\n\n[[quote:4]]\n\nSlova napsal Josef Kajetán Tyl. To on v roce 1836 vytýkal Máji, že není dost český.",
+      "zh": "1836年，有人嫌[[link:not-czech-enough-1836]]马哈的《五月》[[/link]]不够捷克。一百零二年以后，捷克人却去挖开了他的坟，要抢在德国军队前面把他接走。\n\n那是1938年10月1日，[[link:peace-for-our-time-1938]]慕尼黑协定[[/link]]签字的第二天。马哈死在利托梅日采，也葬在那里，这座城马上就要归德国了。国家银行行长恩格利什平时看管的是国库，这时候他放心不下的，是一位诗人：\n\n[[quote:0]]\n\n命令送到的时候，掘墓人汉斯·克诺布洛赫正在吃午饭。他起身就去挖。旁边站着一个陌生女人，好像在找什么。他上前一问，她才承认，自己是来跟马哈告别的。掘墓人让她一直看到最后，然后送给她[[b]]一小块木头，是从朽烂的棺材上取下来的。[[/b]]\n\n骨头先装进一个纸袋，再放进一口金属棺材。十五个炮兵拆下墓碑，抬上了卡车。傍晚六点，诗人离开了利托梅日采。灵车半路抛了锚，晚上九点才到布拉格。这件事办得很安静。几天以后，市档案馆馆长海因里希·安克特在当地的德语报纸上写道：\n\n[[quote:1]]\n\n遗骨先存放在斯特拉什尼采火葬场。一位人类学家检查以后，确认就是马哈。有人甚至提议，让他和历代国王一起，葬在圣维特大教堂里。这件事没有办成，不过盖在他身上的那块布，[[b]]是照着查理四世棺材里的那块，一模一样仿制的。[[/b]]\n\n新坟还没有准备好，[[link:so-many-people-silent-1939]]德国军队也到了布拉格[[/link]]。\n\n不过，占领者还是批准了这场葬礼。一个死了一百多年的诗人，在他们看来大概没有什么危险。1939年5月6日，星期六，棺材盖着国旗，停在国家博物馆里。五万多人排着队从旁边走过，哈卡总统也来了。\n\n接着，六匹白马拉着黑色的灵车，走过瓦茨拉夫广场和国家大道，再沿着河岸去维谢赫拉德。全城的教堂一起敲钟。一路上，站着大约二十万人。[[b]]七个星期以前，从同一个广场上开过去的，是德军的大炮。[[/b]]\n\n第二天是星期天，诗人下葬。墓地很小，要有票才能进去，但是电台向全国直播。三位解说员里，有一位就是[[link:the-black-crow-1939]]弗兰塔·科措雷克[[/link]]。抬棺材的是作家们，其中有诗人霍拉、哈拉斯和塞弗特。一位演员朗诵了霍拉为这一天写的诗：\n\n[[quote:2]]\n\n霍拉愿泥土轻轻地盖着他。退役将军、作家梅德克却说，这片泥土并不轻：\n\n[[quote:3]]\n\n棺材放了下去。[[b]]有一会儿，谁也没有说话，只听见鸟在叫。[[/b]]然后，布拉格教师合唱团唱起了国歌《我的家乡在哪里》。最后一句是：\n\n[[quote:4]]\n\n歌词是蒂尔写的。1836年，嫌《五月》不够捷克的，就是他。",
+      "de": "1836 bemängelte ein Kritiker, [[link:not-czech-enough-1836]]Máchas „Mai“[[/link]] sei nicht tschechisch genug. Hundertzwei Jahre später gruben die Tschechen sein Grab auf, um ihn fortzubringen, bevor die deutsche Armee kam.\n\nEs war der 1. Oktober 1938, der Tag nach [[link:peace-for-our-time-1938]]München[[/link]]. Mácha war in Litoměřice gestorben und lag dort begraben, und die Stadt sollte an Deutschland fallen. Karel Engliš, der Gouverneur der Nationalbank, hütete sonst den Staatsschatz. Jetzt sorgte er sich um einen Dichter:\n\n[[quote:0]]\n\nDer Totengräber Hans Knobloch saß gerade beim Mittagessen, als der Befehl kam. Er stand auf und begann zu graben. In der Nähe stand eine fremde Frau, als suche sie etwas. Als er sie ansprach, gab sie zu, dass sie sich von Mácha verabschieden wollte. Er ließ sie bis zum Schluss dabei sein und schenkte ihr dann [[b]]ein Stückchen Holz vom morschen Sarg.[[/b]]\n\nDie Gebeine kamen in eine Papiertüte und dann in einen Metallsarg. Fünfzehn Artilleristen zerlegten den Grabstein und luden ihn auf einen Lastwagen. Um sechs Uhr abends verließ der Dichter Litoměřice. Unterwegs blieb der Leichenwagen liegen und kam erst um neun in Prag an. Alles geschah in der Stille. Einige Tage später schrieb der Direktor des Stadtarchivs, Heinrich Ankert, in der örtlichen deutschen Zeitung:\n\n[[quote:1]]\n\nDie Gebeine kamen zunächst ins Krematorium von Strašnice. Ein Anthropologe untersuchte sie und bestätigte, dass es Máchas waren. Jemand schlug sogar vor, ihn im Veitsdom bei den böhmischen Königen zu bestatten. Dazu kam es nicht, doch das Tuch, das man über ihn breitete, war [[b]]eine genaue Kopie des Tuches aus dem Sarg Karls IV.[[/b]]\n\nNoch bevor das neue Grab bereit war, [[link:so-many-people-silent-1939]]kam die deutsche Armee auch nach Prag[[/link]].\n\nDie Besatzer erlaubten das Begräbnis trotzdem. Ein Dichter, der seit über hundert Jahren tot war, erschien ihnen wohl nicht gefährlich. Am Samstag, dem 6. Mai 1939, stand der Sarg unter der Staatsflagge im Nationalmuseum. Mehr als fünfzigtausend Menschen zogen an ihm vorbei, auch Präsident Hácha.\n\nDann zogen sechs Schimmel den schwarzen Leichenwagen über den Wenzelsplatz, durch die Nationalstraße und am Ufer entlang zum Vyšehrad. Alle Kirchen der Stadt läuteten. Rund zweihunderttausend Menschen standen am Weg. [[b]]Sieben Wochen zuvor waren über denselben Platz deutsche Geschütze gerollt.[[/b]]\n\nAm Sonntag wurde er begraben. Auf den kleinen Friedhof kam man nur mit Eintrittskarte, doch der Rundfunk übertrug live für das ganze Land. Einer der drei Reporter war [[link:the-black-crow-1939]]Franta Kocourek[[/link]]. Den Sarg trugen Schriftsteller, darunter die Dichter Josef Hora, František Halas und Jaroslav Seifert. Ein Schauspieler trug vor, was Hora für diesen Tag geschrieben hatte:\n\n[[quote:2]]\n\nHora wünschte ihm leichte Erde. Der Schriftsteller Rudolf Medek, General im Ruhestand, sagte, leicht sei sie nicht:\n\n[[quote:3]]\n\nDer Sarg wurde hinabgelassen. [[b]]Eine Weile sprach niemand, man hörte nur die Vögel.[[/b]] Dann sang ein Chor Prager Lehrer die Nationalhymne „Wo ist meine Heimat“. Sie endet mit den Worten:\n\n[[quote:4]]\n\nDen Text schrieb Josef Kajetán Tyl. Er war es, dem der „Mai“ 1836 nicht tschechisch genug gewesen war."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "But we have Mácha in the cemetery at Litoměřice, who sang our love and our youth for ever, for all of us. Surely we can’t leave him to the Germans!",
+          "cz": "Máme přece v Litoměřicích na hřbitově Máchu, co za nás za všechny na věky vyzpíval naši lásku a naše mládí, toho přece Němcům nesmíme nechat!",
+          "zh": "利托梅日采的墓地里，还有我们的马哈啊。他替我们所有人，永远唱出了我们的爱和青春。怎么能把他留给德国人呢！",
+          "de": "Wir haben doch in Litoměřice auf dem Friedhof Mácha, der für uns alle auf ewig unsere Liebe und unsere Jugend besungen hat. Den dürfen wir doch nicht den Deutschen lassen!"
+        },
+        "attribution": {
+          "en": "Karel Engliš, as recalled by Václav Chytil",
+          "cz": "Karel Engliš, jak to zaznamenal Václav Chytil",
+          "zh": "卡雷尔·恩格利什，瓦茨拉夫·希蒂尔记述",
+          "de": "Karel Engliš, überliefert von Václav Chytil"
+        }
+      },
+      {
+        "text": {
+          "en": "But in the grave at Litoměřice there remained the remnants of the coffin, and that part of the poet’s body which had turned to dust and ashes: his brain, which created May, and his heart, burning with love.",
+          "cz": "Ale v litoměřickém hrobě zůstaly zbytky rakve a z básníkova těla to, co se proměnilo v prach a popel, jeho mozek, jenž vytvořil „Máj“, a jeho srdce, planoucí láskou.",
+          "zh": "但是在利托梅日采的墓里，留下了棺材的残片，也留下了诗人身上已经化成灰土的部分：他那写出《五月》的头脑，和他那颗燃烧着爱的心。",
+          "de": "Doch im Grab von Litoměřice blieben die Reste des Sarges und das, was vom Leib des Dichters zu Staub und Asche geworden war: sein Hirn, das den „Mai“ erschuf, und sein Herz, das vor Liebe brannte."
+        },
+        "attribution": {
+          "en": "Heinrich Ankert, Leitmeritzer Zeitung, 5 October 1938",
+          "cz": "Heinrich Ankert, Leitmeritzer Zeitung, 5. října 1938",
+          "zh": "海因里希·安克特，《利托梅日采报》，1938年10月5日",
+          "de": "Heinrich Ankert, Leitmeritzer Zeitung, 5. Oktober 1938"
+        }
+      },
+      {
+        "text": {
+          "en": "May your native soil lie light on you.\nAh, to love, to understand,\nwhen the native land takes in its son.",
+          "cz": "Budiž ti lehká rodná hlína.\nAch, milovati, rozumět,\nkdyž rodná zem přijímá syna.",
+          "zh": "愿故乡的泥土，轻轻盖着你。\n啊，去爱，去懂得，\n当故乡的土地，收下它的儿子。",
+          "de": "Leicht sei dir die Heimaterde.\nAch, lieben und verstehen,\nwenn die Heimat ihren Sohn aufnimmt."
+        },
+        "attribution": {
+          "en": "Josef Hora, 7 May 1939",
+          "cz": "Josef Hora, 7. května 1939",
+          "zh": "约瑟夫·霍拉，《1939年5月7日》",
+          "de": "Josef Hora, 7. Mai 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "What nobody can take from us is love. […] The earth in which we lay you is not light. The whole fate of our nation has been harder still than this earth. But we have lived, we have worked, we have fought.",
+          "cz": "Co nám nikdo vzíti nemůže, je láska. […] Není lehká země, do které Tě ukládáme. Celý náš národní osud byl ještě tvrdší než tato země. Ale žili jsme, pracovali jsme, bojovali jsme.",
+          "zh": "谁也夺不走我们的，是爱。……我们把你放进的这片土地，并不轻。我们整个民族的命运，比这片土地还要硬。可是我们活着，我们劳动，我们战斗。",
+          "de": "Was uns niemand nehmen kann, ist die Liebe. […] Sie ist nicht leicht, die Erde, in die wir Dich legen. Das ganze Schicksal unseres Volkes war noch härter als diese Erde. Aber wir haben gelebt, wir haben gearbeitet, wir haben gekämpft."
+        },
+        "attribution": {
+          "en": "Rudolf Medek at Mácha’s grave, 7 May 1939",
+          "cz": "Rudolf Medek nad Máchovým hrobem, 7. května 1939",
+          "zh": "鲁道夫·梅德克在马哈墓前，1939年5月7日",
+          "de": "Rudolf Medek an Máchas Grab, 7. Mai 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "The Czech land, my home!",
+          "cz": "Země česká, domov můj!",
+          "zh": "捷克的土地，我的家乡！",
+          "de": "Das böhmische Land, meine Heimat!"
+        },
+        "attribution": {
+          "en": "Josef Kajetán Tyl, Where Is My Home, 1834",
+          "cz": "Josef Kajetán Tyl, Kde domov můj, 1834",
+          "zh": "约瑟夫·卡耶坦·蒂尔，《我的家乡在哪里》，1834年",
+          "de": "Josef Kajetán Tyl, Kde domov můj, 1834"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "vysehrad-cemetery",
+        "relation": {
+          "en": "Mácha has been buried here since 7 May 1939",
+          "cz": "Od 7. května 1939 je tu Mácha pohřben",
+          "zh": "1939年5月7日，马哈安葬在这里",
+          "de": "Seit dem 7. Mai 1939 liegt Mácha hier begraben"
+        }
+      },
+      {
+        "slug": "litomerice",
+        "relation": {
+          "en": "He died here in 1836, and his first grave was here",
+          "cz": "Zde v roce 1836 zemřel a měl tu první hrob",
+          "zh": "1836年他死在这座城里，第一座坟也在这里",
+          "de": "Hier starb er 1836, und hier war sein erstes Grab"
+        }
+      },
+      {
+        "slug": "strasnice-crematorium",
+        "relation": {
+          "en": "His remains were kept here after they came to Prague",
+          "cz": "Zde byly jeho ostatky uloženy po převozu do Prahy",
+          "zh": "遗骨运回布拉格以后，先存放在这里",
+          "de": "Hier wurden seine Gebeine nach der Ankunft in Prag verwahrt"
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The coffin lay in the museum here, and the procession set out across the square",
+          "cz": "V muzeu tu stála rakev a přes náměstí vyšel průvod",
+          "zh": "棺材停在广场顶端的博物馆里，送葬队伍从这里出发",
+          "de": "Im Museum hier stand der Sarg, und über den Platz zog der Trauerzug"
+        }
+      },
+      {
+        "slug": "vysehrad",
+        "relation": {
+          "en": "The coffin spent the night in the church here, and was buried the next day",
+          "cz": "Rakev tu strávila noc v kostele a druhý den byla uložena do hrobu",
+          "zh": "灵车到了这里，棺材在教堂里停了一夜，第二天下葬",
+          "de": "Hier stand der Sarg über Nacht in der Kirche und wurde am nächsten Tag beigesetzt"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-poets-second-funeral-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Vyšehrad Cemetery, 7 May 1939. Writers lower Mácha’s coffin into the grave. Nobody speaks, the radio reporter has fallen silent too, and a chaffinch is singing on the edge of the grave.",
+        "cz": "Vyšehradský hřbitov, 7. května 1939. Spisovatelé spouštějí Máchovu rakev do hrobu. Nikdo nemluví, zmlkl i rozhlasový reportér a na okraji hrobu zpívá pěnkava.",
+        "zh": "1939年5月7日，维谢赫拉德公墓。作家们正把马哈的棺材放进墓里，谁也没有说话，电台解说员也停了下来，一只苍头燕雀在墓边唱歌。",
+        "de": "Wyschehrader Friedhof, 7. Mai 1939. Schriftsteller lassen Máchas Sarg ins Grab hinab. Niemand spricht, auch der Rundfunkreporter ist verstummt, und am Rand des Grabes singt ein Buchfink."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Karel_Hynek_M%C3%A1cha",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Video: Mácha’s funeral, 1939 newsreel",
+          "description": {
+            "en": "Original Czech newsreel of the procession and the burial (National Film Archive)",
+            "cz": "Původní filmový týdeník s průvodem a pohřbem (Národní filmový archiv)",
+            "zh": "当年的捷克新闻片，拍下了送葬队伍和下葬（国家电影档案馆）",
+            "de": "Originale tschechische Wochenschau mit Trauerzug und Begräbnis (Nationales Filmarchiv)"
+          },
+          "url": "https://lindat.mff.cuni.cz/repository/handle/20.500.12801/3901075-01"
+        },
+        {
+          "label": "Radio: the live broadcast of 7 May 1939",
+          "description": {
+            "en": "Original recording with Cincibus, Disman and Kocourek, in Czech (Czech Radio)",
+            "cz": "Původní nahrávka s Cincibusem, Dismanem a Kocourkem (Český rozhlas)",
+            "zh": "当年直播的录音，解说员里有科措雷克，捷克语（捷克电台）",
+            "de": "Originalaufnahme mit Cincibus, Disman und Kocourek, auf Tschechisch (Tschechischer Rundfunk)"
+          },
+          "url": "https://temata.rozhlas.cz/druhy-pohreb-karla-hynka-machy-1939-7984263"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-list-in-the-briefcase-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.36,
+    "year": {
+      "en": "March – May 1939",
+      "cz": "Březen – květen 1939",
+      "zh": "1939年3月－5月",
+      "de": "März – Mai 1939"
+    },
+    "title": {
+      "en": "The List in the Briefcase",
+      "cz": "Seznam v aktovce",
+      "zh": "公文包里的名单",
+      "de": "Die Liste in der Aktentasche"
+    },
+    "hookLine": {
+      "en": "They arrived at nine. By ten they were making arrests.",
+      "cz": "Přijeli v devět. V deset už zatýkali.",
+      "zh": "他们九点进城，十点就开始抓人。",
+      "de": "Sie kamen um neun. Um zehn verhafteten sie schon."
+    },
+    "summary": {
+      "en": "Back to the morning of 15 March. While [[link:so-many-people-silent-1939]]the German columns were rolling through the streets[[/link]], two Gestapo men walked into the Hotel Palace in Panská Street and asked for twenty rooms. “The rooms must be free in two hours!”\n\nBefore long two more officers came, this time in [[link:gestapo-and-ss-1939]]SS uniform[[/link]]. Now they wanted the whole hotel. The manager said that nearly all his guests were out. They gave him until five o’clock in the afternoon.\n\nOne of those guests wrote it all down. Nobody knows today who he was. Later, with the help of the Dutch consul, he got a pass to leave the country, and he reported what he had seen in Prague:\n\n[[quote:0]]\n\nThe lists had been in the making since the summer of 1938. German agents had mixed with the refugees and passed on their names. The Czech police had files of their own on political troublemakers. Most of them were not destroyed in time, and they too ended up in German hands. [[b]]One list had even been printed openly: the candidates in the Republic’s own elections.[[/b]]\n\nWithin days several thousand people had been arrested across the country: Communists, Social Democrats, Jews, and [[link:how-to-be-a-refugee-1933]]the Germans who had fled to Prague[[/link]]. Most were let go sooner or later. About fifteen hundred were sent to concentration camps.\n\nKarel Čapek was on the list. On the 15th, it is said, two Gestapo men rang the bell at his house. His widow told them that he was dead. [[link:sorry-about-your-christmas-1938]]He had died at Christmas[[/link]]. [[b]]All Prague knew it. The men with the list did not.[[/b]]\n\nThe journalist Ferdinand Peroutka was taken on the 18th, to the police headquarters in Bartolomějská Street, which Prague simply called “Number Four”. After a few days he was let out, and he went on writing.\n\nMarie Schmolková was in charge of helping refugees. Her friends abroad had begged her to stay there, but she had come back to Prague. Now she was one of the first to be arrested. Doreen Warriner, a relief worker from Britain, went to see her at home and found only broken glass.\n\nSchmolková had diabetes. In Pankrác prison she was questioned for six to eight hours at a time. Many people pleaded for her, among them [[link:those-who-left-1939]]Senator Plamínková[[/link]]. In May she was released, and went straight back to finding ways out for refugees.\n\nSome were not found. Wenzel Jaksch, the leader of the German Social Democrats from the Sudetenland, hid in the British legation. He left it dressed as a workman, and crossed the mountains into Poland on skis.\n\nAnyone who wanted to leave legally first had to ask the Gestapo for a blue pass. The office was at 9 Perštýn, and it closed whenever the officials felt like it. The man from the hotel saw the queue:\n\n[[quote:1]]\n\nOn 30 March a sign was hung out: no more passes for Jews.\n\nCamill Hoffmann, a Jew from Bohemia who wrote in German, had been press attaché at the Czechoslovak legation in Berlin for eighteen years. In May he wrote an article that nobody could print, about how the Czechs were treating the Germans:\n\n[[quote:2]]\n\nThat same month the Gestapo found a building to its taste. Near Wenceslas Square stood the bank of the Petscheks, a Jewish family who had left the country in 1938. It had air conditioning, pneumatic post and a lift that never stopped moving. In the basement were vaults for the bank’s best customers. [[b]]The vaults were turned into cells, one prisoner to each.[[/b]]\n\nNext to them was a waiting room with rows of long benches. People waiting to be questioned had to sit up straight, hands on their knees, eyes on the wall in front of them. Talking was forbidden. They called the room “the cinema”. A few years later the journalist Julius Fučík sat there too. He wrote:\n\n[[quote:3]]",
+      "cz": "Vraťme se do rána 15. března. Zatímco [[link:so-many-people-silent-1939]]ulicemi projížděly německé kolony[[/link]], vešli do hotelu Palace v Panské ulici dva gestapáci a chtěli dvacet pokojů. „Za dvě hodiny musí být pokoje volné!“\n\nZanedlouho přišli další dva důstojníci, tentokrát v [[link:gestapo-and-ss-1939]]uniformách SS[[/link]]. Ti už chtěli celý hotel. Ředitel namítl, že skoro všichni hosté jsou venku. Dali mu čas do pěti odpoledne.\n\nJeden z těch hostů to všechno zapsal. Kdo to byl, to dnes nikdo neví. Později mu nizozemský konzul pomohl získat propustku k odjezdu a on popsal, co v Praze viděl:\n\n[[quote:0]]\n\nSeznamy vznikaly už od léta 1938. Mezi uprchlíky se vmísili němečtí agenti a hlásili jejich jména. Vlastní kartotéky politicky nepohodlných lidí měla i česká policie. Většinou se je nepodařilo včas zničit a skončily v německých rukou. [[b]]Jeden seznam dokonce kdysi vyšel veřejně tiskem: kandidátní listiny z voleb za republiky.[[/b]]\n\nBěhem několika dní bylo po celé zemi zatčeno několik tisíc lidí: komunisté, sociální demokraté, židé a [[link:how-to-be-a-refugee-1933]]Němci, kteří do Prahy uprchli[[/link]]. Většinu z nich dříve nebo později pustili. Asi patnáct set jich poslali do koncentračních táborů.\n\nNa seznamu byl i Karel Čapek. Patnáctého prý u jeho domu zazvonili dva gestapáci. Vdova jim řekla, že je mrtvý. [[link:sorry-about-your-christmas-1938]]Zemřel o Vánocích[[/link]]. [[b]]Věděla to celá Praha. Muži se seznamem ne.[[/b]]\n\nNovináře Ferdinanda Peroutku odvedli osmnáctého na policejní ředitelství v Bartolomějské, kterému Praha neřekla jinak než „Čtyřka“. Za pár dní ho pustili a on psal dál.\n\nMarie Schmolková měla na starosti pomoc uprchlíkům. Přátelé ji prosili, ať zůstane v cizině, ale ona se do Prahy vrátila. Teď ji zatkli mezi prvními. Doreen Warrinerová, která přijela pomáhat z Británie, ji šla navštívit domů a našla jen rozbité sklo.\n\nSchmolková měla cukrovku. Na Pankráci ji vyslýchali šest až osm hodin v kuse. Přimlouvalo se za ni mnoho lidí, mezi nimi [[link:those-who-left-1939]]senátorka Plamínková[[/link]]. V květnu ji pustili a ona hned zase hledala uprchlíkům cestu ven.\n\nNěkteré nenašli. Wenzel Jaksch, vůdce německých sociálních demokratů ze Sudet, se schoval na britském vyslanectví. Odešel odtud převlečený za řemeslníka a přes hory se dostal na lyžích do Polska.\n\nKdo chtěl odjet legálně, musel nejdřív na gestapo pro modrou propustku. Úřadovna byla Na Perštýně 9 a zavírala, kdy se úředníkům zachtělo. Muž z hotelu tu frontu viděl:\n\n[[quote:1]]\n\nTřicátého března tam vyvěsili ceduli: židům se propustky už nevydávají.\n\nCamill Hoffmann, český žid, který psal německy, byl osmnáct let tiskovým atašé na československém vyslanectví v Berlíně. V květnu napsal článek, který nikdo nemohl otisknout. Byl o tom, jak se Češi chovají k Němcům:\n\n[[quote:2]]\n\nVe stejném měsíci si gestapo našlo budovu podle svého gusta. Nedaleko Václavského náměstí stála banka Petschků, židovské rodiny, která ze země odešla už roku 1938. Měla klimatizaci, potrubní poštu a výtah, který se nikdy nezastavil. V suterénu byly trezory pro nejlepší klienty. [[b]]Z trezorů se staly cely, každá pro jednoho vězně.[[/b]]\n\nHned vedle byla čekárna s řadami dlouhých lavic. Kdo čekal na výslech, musel sedět zpříma, s rukama na kolenou a očima upřenýma na zeď před sebou. Mluvit se nesmělo. Vězni té místnosti říkali „biograf“. O pár let později tu seděl i novinář Julius Fučík. Napsal:\n\n[[quote:3]]",
+      "zh": "回到3月15日上午。[[link:so-many-people-silent-1939]]德军的车队正开过布拉格的街道[[/link]]，两个盖世太保走进潘斯卡街的宫殿酒店，要二十个房间。“两小时之内，房间必须腾出来！”\n\n没过多久，又来了两个军官，穿着[[link:gestapo-and-ss-1939]]党卫军的制服[[/link]]。这回他们要的是整座酒店。经理说，客人几乎都出门了。他们给了他一个期限：下午五点。\n\n有一位客人把这些都记了下来。他是谁，今天已经没有人知道。后来，荷兰领事帮他弄到一张出境的通行证，他写下了自己在布拉格看到的事：\n\n[[quote:0]]\n\n这些名单，从1938年夏天就开始准备了。德国人派特务混在难民中间，把他们的名字报上去。捷克警察也有自己的档案，记着那些政治上不安分的人。档案大多没有来得及销毁，也落到了德国人手里。[[b]]还有一份名单，当年是公开印出来的：共和国历次选举的候选人名单。[[/b]]\n\n几天之内，全国有几千人被捕：共产党人、社会民主党人、犹太人，还有[[link:how-to-be-a-refugee-1933]]逃到布拉格的德国人[[/link]]。大多数人后来陆续放了出来，大约一千五百人被送进了集中营。\n\n名单上也有卡雷尔·恰佩克。据说15日那天，两个盖世太保按响了他家的门铃。他的遗孀告诉他们，人已经不在了。[[link:sorry-about-your-christmas-1938]]他死在去年圣诞节[[/link]]。[[b]]整个布拉格都知道这件事，拿着名单的人却不知道。[[/b]]\n\n记者费迪南德·佩劳特卡是18日被带走的，关在巴尔托洛梅斯卡街的警察总局，布拉格人管那里叫“四号”。过了几天，他被放了出来，接着写他的文章。\n\n玛丽·施莫尔科娃负责救助难民。朋友们劝她留在国外，她还是回了布拉格。现在，她是最早被捕的人之一。从英国来帮忙的多琳·沃里纳去家里看她，只看到一地碎玻璃。\n\n施莫尔科娃有糖尿病。在潘克拉茨监狱，她一次要受审六到八个小时。许多人替她求情，其中就有[[link:those-who-left-1939]]参议员普拉明科娃[[/link]]。5月，她被放了出来，马上又去给难民找出路。\n\n也有人没被找到。文策尔·亚克施是苏台德的德国社会民主党领袖，他躲进了英国使馆，后来扮成工匠离开，滑着雪翻过大山，到了波兰。\n\n想合法出国的人，得先去找盖世太保，领一张蓝色的通行证。办公室在佩尔什廷街9号，什么时候关门，全看里面的人高兴。酒店里的那位客人，看到了门外的长队：\n\n[[quote:1]]\n\n3月30日，门口挂出一块牌子：通行证不再发给犹太人。\n\n卡米尔·霍夫曼是波希米亚的犹太人，用德语写作，在捷克斯洛伐克驻柏林的使馆当过十八年新闻专员。5月，他写了一篇没有地方能发表的文章，讲捷克人怎样对待德国人：\n\n[[quote:2]]\n\n也是在这个月，盖世太保找到了一座合意的大楼。它在瓦茨拉夫广场附近，本来是佩切克家的银行。这家人是犹太人，1938年就离开了这个国家。楼里有空调，有用气压送信的管道，还有一部从不停下的电梯。地下室里，是给大客户用的保险库。[[b]]保险库改成了牢房，一间关一个人。[[/b]]\n\n牢房旁边是一间候审室，摆着一排排长凳。等着受审的人要坐得笔直，双手放在膝盖上，眼睛望着前面的墙，不许说话。他们把这间屋子叫作“电影院”。几年以后，记者尤利乌斯·伏契克也坐在这里。他写道：\n\n[[quote:3]]",
+      "de": "Zurück zum Vormittag des 15. März. Während [[link:so-many-people-silent-1939]]die deutschen Kolonnen durch die Straßen rollten[[/link]], betraten zwei Gestapobeamte das Hotel Palace in der Panská-Straße und verlangten zwanzig Zimmer. „In zwei Stunden müssen die Zimmer frei sein!“\n\nBald darauf kamen zwei weitere Offiziere, diesmal in [[link:gestapo-and-ss-1939]]SS-Uniform[[/link]]. Sie wollten nun das ganze Hotel. Der Direktor wandte ein, seine Gäste seien fast alle unterwegs. Man gab ihm Zeit bis fünf Uhr nachmittags.\n\nEiner dieser Gäste schrieb alles auf. Wer er war, weiß heute niemand. Später half ihm der niederländische Konsul zu einem Durchlassschein, und er berichtete, was er in Prag gesehen hatte:\n\n[[quote:0]]\n\nAn den Listen war seit dem Sommer 1938 gearbeitet worden. Deutsche Agenten hatten sich unter die Flüchtlinge gemischt und ihre Namen gemeldet. Auch die tschechische Polizei führte Karteien über politisch Unbequeme. Die meisten konnten nicht mehr rechtzeitig vernichtet werden und gerieten in deutsche Hände. [[b]]Eine Liste war sogar einmal öffentlich gedruckt worden: die Kandidatenlisten der Wahlen in der Republik.[[/b]]\n\nBinnen weniger Tage wurden im ganzen Land mehrere tausend Menschen verhaftet: Kommunisten, Sozialdemokraten, Juden und [[link:how-to-be-a-refugee-1933]]die Deutschen, die nach Prag geflohen waren[[/link]]. Die meisten kamen früher oder später wieder frei. Etwa fünfzehnhundert wurden in Konzentrationslager gebracht.\n\nAuch Karel Čapek stand auf der Liste. Am 15., so heißt es, klingelten zwei Gestapobeamte an seinem Haus. Seine Witwe sagte ihnen, dass er tot sei. [[link:sorry-about-your-christmas-1938]]Er war an Weihnachten gestorben[[/link]]. [[b]]Ganz Prag wusste es. Die Männer mit der Liste wussten es nicht.[[/b]]\n\nDer Journalist Ferdinand Peroutka wurde am 18. abgeholt und in die Polizeidirektion in der Bartholomäusgasse gebracht, die in Prag nur „die Vier“ hieß. Nach ein paar Tagen ließ man ihn frei, und er schrieb weiter.\n\nMarie Schmolková leitete die Hilfe für Flüchtlinge. Freunde hatten sie gebeten, im Ausland zu bleiben, doch sie war nach Prag zurückgekehrt. Nun gehörte sie zu den Ersten, die verhaftet wurden. Doreen Warriner, die aus Großbritannien gekommen war, um zu helfen, wollte sie zu Hause besuchen und fand nur zerbrochenes Glas.\n\nSchmolková war zuckerkrank. Im Gefängnis Pankrác verhörte man sie sechs bis acht Stunden am Stück. Viele setzten sich für sie ein, unter ihnen [[link:those-who-left-1939]]die Senatorin Plamínková[[/link]]. Im Mai kam sie frei und suchte sofort wieder nach Auswegen für Flüchtlinge.\n\nManche fand man nicht. Wenzel Jaksch, der Führer der deutschen Sozialdemokraten aus den Sudetengebieten, versteckte sich in der britischen Gesandtschaft. Er verließ sie als Handwerker verkleidet und kam auf Skiern über die Berge nach Polen.\n\nWer legal ausreisen wollte, musste sich bei der Gestapo erst einen blauen Schein holen. Das Büro lag am Perštýn 9 und schloss, wann es den Beamten gefiel. Der Mann aus dem Hotel sah die Schlange:\n\n[[quote:1]]\n\nAm 30. März wurde ein Schild herausgehängt: keine Scheine mehr für Juden.\n\nCamill Hoffmann, ein böhmischer Jude, der deutsch schrieb, war achtzehn Jahre lang Presseattaché der tschechoslowakischen Gesandtschaft in Berlin gewesen. Im Mai schrieb er einen Artikel, den niemand drucken konnte. Er handelte davon, wie die Tschechen den Deutschen begegneten:\n\n[[quote:2]]\n\nIm selben Monat fand die Gestapo ein Gebäude nach ihrem Geschmack. Unweit des Wenzelsplatzes stand die Bank der Petscheks, einer jüdischen Familie, die das Land schon 1938 verlassen hatte. Es gab dort eine Klimaanlage, Rohrpost und einen Aufzug, der nie anhielt. Im Keller lagen die Tresore für die besten Kunden. [[b]]Aus den Tresoren wurden Zellen, jede für einen Gefangenen.[[/b]]\n\nDaneben lag ein Warteraum mit Reihen langer Bänke. Wer auf sein Verhör wartete, musste aufrecht sitzen, die Hände auf den Knien, die Augen auf die Wand vor sich gerichtet. Sprechen war verboten. Die Gefangenen nannten den Raum „das Kino“. Einige Jahre später saß auch der Journalist Julius Fučík hier. Er schrieb:\n\n[[quote:3]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The Gestapo appeared with finished arrest lists in their briefcases, so that the arrests could begin only an hour after they arrived. Henlein’s people, who knew their way around Prague, went along in the Gestapo’s cars on these journeys.",
+          "cz": "Gestapo se objevilo s hotovými zatýkacími seznamy v aktovkách, takže už hodinu po příjezdu se mohlo začít zatýkat. Henleinovci, kteří se v Praze vyznali, jezdili při těchto cestách v autech gestapa s nimi.",
+          "zh": "盖世太保来的时候，公文包里就装着写好的逮捕名单，所以到了才一个小时，就可以开始抓人。熟悉布拉格的亨莱因党人，坐着盖世太保的汽车一路陪同。",
+          "de": "Die Gestapo erschien mit fertigen Verhaftungslisten in ihren Aktentaschen, so daß schon eine Stunde nach ihrer Ankunft mit den Verhaftungen begonnen werden konnte. Henleinleute, die in Prag Bescheid wußten, begleiteten die Automobile der Gestapo bei diesen Fahrten."
+        },
+        "attribution": {
+          "en": "An unknown guest at the Hotel Palace, report on March 1939",
+          "cz": "Neznámý host hotelu Palace, zpráva o březnu 1939",
+          "zh": "宫殿酒店的一位无名客人，关于1939年3月的报告",
+          "de": "Ein unbekannter Gast des Hotels Palace, Bericht über den März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "Hundreds who are waiting outside must then go home with nothing done. But most of them do not. They stay standing there and go on waiting […], many stand there all through the night in snow, rain and wind until the next morning.",
+          "cz": "Stovky lidí, kteří čekají venku, pak musí jít domů s nepořízenou. Většina to ale neudělá, zůstanou stát a čekají dál […], mnozí tam stojí celou noc ve sněhu, dešti a větru až do rána.",
+          "zh": "几百个等在外面的人，这时只能空着手回家。可是大多数人不走，他们站在那里继续等……许多人在雪里、雨里、风里站一整夜，一直站到第二天早上。",
+          "de": "Hunderte, die dort draußen warten, müssen dann unverrichteter Sache nach Hause gehen. Das tun aber die meisten nicht, sondern sie bleiben stehen und warten weiter […], viele stehen dort die Nacht hindurch in Schnee, Regen und Wind bis zum anderen Morgen."
+        },
+        "attribution": {
+          "en": "An unknown guest at the Hotel Palace, report on March 1939",
+          "cz": "Neznámý host hotelu Palace, zpráva o březnu 1939",
+          "zh": "宫殿酒店的一位无名客人，关于1939年3月的报告",
+          "de": "Ein unbekannter Gast des Hotels Palace, Bericht über den März 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "The rejection of the Germans became ever firmer, ever icier. It does not show itself in explosive outbursts, but in silent demonstrations. The Czechs keep their discipline. They are closing ranks.",
+          "cz": "Odmítání Němců bylo stále rozhodnější, stále ledovější. Neprojevuje se výbuchy, ale tichými demonstracemi. Češi zachovávají kázeň. Semkli se.",
+          "zh": "对德国人的拒绝越来越坚决，越来越冰冷。它不是一下子爆发出来的，而是一次次无声的示威。捷克人守着自己的纪律。他们靠得更紧了。",
+          "de": "Die Ablehnung der Deutschen wurde immer entschiedener, immer eisiger. Sie äussert sich nicht in explosiven Ausbrüchen, sondern in stillen Demonstrationen. Die Tschechen bewahren ihre Disziplin. Sie rücken zusammen."
+        },
+        "attribution": {
+          "en": "Camill Hoffmann, Prague, May 1939",
+          "cz": "Camill Hoffmann, Praha, květen 1939",
+          "zh": "卡米尔·霍夫曼，布拉格，1939年5月",
+          "de": "Camill Hoffmann, Prag, im Mai 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "A spacious room, six long benches one behind another, filled with the rigid bodies of people under investigation, and in front of them a bare wall like a cinema screen. All the studios in the world have not made as many films as the eyes of these people projected onto this wall […], films about a mother, a wife, children, a ruined home, […] films full of terror and resolve, hatred and love, anguish and hope.",
+          "cz": "Prostorná místnost, šest dlouhých lavic za sebou, obsazených strnulými těly vyšetřovanců, a před nimi holá stěna jako plátno kina. Všecky produkce světa nenatočily tolik filmů, kolik si jich na tuto stěnu promítly oči vyšetřovanců […], filmy o matce, o ženě, o dětech, o zničeném domově, […] filmy plné děsu a odhodlání, nenávisti i lásky, úzkosti i naděje.",
+          "zh": "一间宽敞的屋子，六条长凳，一条接一条，坐满了受审的人，身体僵直。他们面前是一堵光秃秃的墙，就像电影院的银幕。全世界的制片厂拍过的电影，也没有这些人的眼睛投在这面墙上的多……有母亲的电影、妻子的电影、孩子的电影、被毁掉的家的电影……电影里满是恐惧和决心，恨和爱，焦虑和希望。",
+          "de": "Ein geräumiges Zimmer, sechs lange Bänke hintereinander, besetzt mit den starren Körpern der Untersuchungshäftlinge, und vor ihnen eine kahle Wand wie eine Kinoleinwand. Alle Studios der Welt haben nicht so viele Filme gedreht, wie die Augen dieser Menschen auf diese Wand geworfen haben […], Filme über die Mutter, die Frau, die Kinder, das zerstörte Heim, […] Filme voller Entsetzen und Entschlossenheit, Hass und Liebe, Angst und Hoffnung."
+        },
+        "attribution": {
+          "en": "Julius Fučík, Notes from the Gallows",
+          "cz": "Julius Fučík, Reportáž psaná na oprátce",
+          "zh": "尤利乌斯·伏契克《绞刑架下的报告》",
+          "de": "Julius Fučík, Reportage unter dem Strang geschrieben"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "petschek-palace-1782567720752",
+        "relation": {
+          "en": "From May 1939 the headquarters of the Prague Gestapo, with “the cinema” in the basement",
+          "cz": "Od května 1939 sídlo pražského gestapa, v suterénu byl „biograf“",
+          "zh": "1939年5月起是布拉格盖世太保的总部，“电影院”就在地下室",
+          "de": "Ab Mai 1939 Sitz der Prager Gestapo, im Keller lag „das Kino“"
+        }
+      },
+      {
+        "slug": "hotel-palace-panska",
+        "relation": {
+          "en": "The Gestapo’s first quarters in Prague, cleared of guests on 15 March",
+          "cz": "První sídlo gestapa v Praze, hosté ho museli vyklidit 15. března",
+          "zh": "盖世太保在布拉格的第一个落脚处，3月15日清空了客人",
+          "de": "Das erste Quartier der Gestapo in Prag, am 15. März von Gästen geräumt"
+        }
+      },
+      {
+        "slug": "vila-bratri-capku",
+        "relation": {
+          "en": "The Gestapo came here for Karel Čapek, who was already dead",
+          "cz": "Sem si gestapo přišlo pro Karla Čapka, který už nežil",
+          "zh": "盖世太保来这里抓恰佩克，他已经去世了",
+          "de": "Hier suchte die Gestapo Karel Čapek, der schon tot war"
+        }
+      },
+      {
+        "slug": "policejni-reditelstvi-bartolomejska",
+        "relation": {
+          "en": "Ferdinand Peroutka was held here in March 1939",
+          "cz": "V březnu 1939 tu drželi Ferdinanda Peroutku",
+          "zh": "1939年3月，佩劳特卡关在这里",
+          "de": "Hier wurde im März 1939 Ferdinand Peroutka festgehalten"
+        }
+      },
+      {
+        "slug": "pankrc-prison-1782564726175",
+        "relation": {
+          "en": "Marie Schmolková was held and questioned here for two months",
+          "cz": "Marii Schmolkovou tu dva měsíce věznili a vyslýchali",
+          "zh": "施莫尔科娃在这里关了两个月，反复受审",
+          "de": "Marie Schmolková wurde hier zwei Monate festgehalten und verhört"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-list-in-the-briefcase-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The waiting room in the basement of the Petschek Palace. The guard watched the prisoners, and the prisoners had to stare at a bare wall. On it they saw a mother, a wife, a child, a home.",
+        "cz": "Čekárna v suterénu Petschkova paláce. Dozorce hlídal vězně a ti museli hledět na holou zeď. Viděli na ní matku, ženu, dítě, domov.",
+        "zh": "佩切克宫地下室的候审室。看守盯着囚犯，囚犯必须盯着一堵光秃秃的墙。他们在墙上看见了母亲、妻子、孩子和家。",
+        "de": "Der Warteraum im Keller des Petschek-Palais. Der Wachmann beobachtete die Gefangenen, und sie mussten auf eine kahle Wand starren. Darauf sahen sie die Mutter, die Frau, das Kind, das Zuhause."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Petschek_Palace",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Petschek’s Palace, once the headquarters of the Nazi secret police",
+          "description": {
+            "en": "Radio report with František Wretzl, a former prisoner, in English (Radio Prague)",
+            "cz": "Rozhlasová reportáž s bývalým vězněm Františkem Wretzlem, anglicky (Radio Prague)",
+            "zh": "电台报道，曾经关在这里的弗兰季谢克·弗雷茨尔带你走进地下室，英语（布拉格电台）",
+            "de": "Radioreportage mit dem ehemaligen Häftling František Wretzl, auf Englisch (Radio Prague)"
+          },
+          "url": "https://english.radio.cz/petscheks-palace-once-headquarters-nazi-secret-police-8560321"
+        },
+        {
+          "label": "Petschkův palác",
+          "description": {
+            "en": "A film about the building by the ministry that uses it today, in Czech (YouTube)",
+            "cz": "Film o budově od ministerstva, které v ní dnes sídlí (YouTube)",
+            "zh": "今天在这里办公的部委拍的大楼介绍片，捷克语（YouTube）",
+            "de": "Film über das Gebäude vom Ministerium, das heute dort sitzt, auf Tschechisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=WJsIekMqF1E"
+        },
+        {
+          "label": "Marie Schmolka",
+          "description": {
+            "en": "The woman who helped the refugees (Wikipedia)",
+            "cz": "Žena, která pomáhala uprchlíkům (Wikipedie)",
+            "zh": "救助难民的施莫尔科娃（维基百科）",
+            "de": "Die Frau, die den Flüchtlingen half (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Marie_Schmolka"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "gestapo-and-ss-1939",
+    "era": "nazi-nightmare",
+    "cardType": "background",
+    "tone": "serious",
+    "startYear": 1939.365,
+    "year": {
+      "en": "1925 – 1939",
+      "cz": "1925–1939",
+      "zh": "1925年－1939年",
+      "de": "1925–1939"
+    },
+    "title": {
+      "en": "Who Were the Gestapo and the SS?",
+      "cz": "Kdo byli gestapo a SS?",
+      "zh": "盖世太保和党卫军是什么人？",
+      "de": "Wer waren Gestapo und SS?"
+    },
+    "hookLine": {
+      "en": "One was the state’s secret police, the other was the Party’s guard. They had the same chief.",
+      "cz": "Jedno byla tajná policie státu, druhé stranická garda. Velel jim tentýž člověk.",
+      "zh": "一个是国家的秘密警察，一个是党的卫队，头目是同一个人。",
+      "de": "Die eine war die Geheimpolizei des Staates, die andere die Garde der Partei. Sie hatten denselben Chef."
+    },
+    "summary": {
+      "en": "In April 1933, three months after [[link:how-to-be-a-refugee-1933]]Hitler became Chancellor[[/link]], Hermann Göring took the political police of Prussia out of the ordinary police and made it an office of its own: the Geheime Staatspolizei, the Secret State Police. The name was too long for a rubber stamp. The story goes that a post office clerk shortened it. [[b]]That is how it came to be called the Gestapo.[[/b]]\n\nThe Gestapo was an office of the state. Its officers mostly wore plain clothes, sat at desks, kept card files and opened other people’s letters. Many of them had been policemen before.\n\nThe SS belonged to the Nazi Party. The two letters stand for “Protection Squad”, and at first it really was only a bodyguard for Hitler. At the beginning of 1929 it had 280 men. Then a new chief took over, Heinrich Himmler. He dressed his men in black and chose them by “blood”: an ordinary member had to prove that his ancestors were “Aryan” back to 1800, an officer back to 1750. By 1936 there were about two hundred thousand of them.\n\nIn the summer of 1934 Hitler wanted to be rid of the leaders of his own stormtroopers. The SS and the Gestapo did the killing. The concentration camps were put under the SS as well. In 1936 Hitler gave Himmler all the police in Germany. [[b]]From then on, one man commanded both the state’s police and the Party’s guard.[[/b]] More and more Gestapo officers held SS ranks, and that is why some of the men who came to the hotel in Prague were wearing SS uniform.\n\nThat year Himmler wrote:\n\n[[quote:0]]\n\nThe same year a law put the Gestapo out of reach of the courts. It could lock people up without charge or trial, and no lawyer could help them. This was called “protective custody”, and it usually ended in a concentration camp. The Gestapo’s own lawyer, Werner Best, explained why that was legal:\n\n[[quote:1]]\n\nPeople believed that the Gestapo was everywhere and heard everything. In fact it was not large. In 1937 it had about seven thousand people for the whole of Germany. In Berlin, where it was strongest, there was one officer for every four thousand inhabitants. Much of what it knew came from letters and visits: from neighbours, colleagues, sometimes relatives. [[b]]It did not have to hear everything. It was enough that people believed it did, and that somebody was willing to tell.[[/b]]\n\nIn 1938 both followed the German army into Austria and then into the Sudetenland. In March 1939 they came to Prague. People here had a name of their own for the building where it worked, after the Petscheks who had built it: Pečkárna.",
+      "cz": "V dubnu 1933, tři měsíce poté, co se [[link:how-to-be-a-refugee-1933]]Hitler stal kancléřem[[/link]], vyňal Hermann Göring pruskou politickou policii z běžné policie a udělal z ní samostatný úřad: Geheime Staatspolizei, tajnou státní policii. Na razítko byl ten název moc dlouhý. Zkrátil ho prý jeden poštovní úředník. [[b]]Tak vzniklo slovo gestapo.[[/b]]\n\nGestapo byl státní úřad. Jeho lidé většinou chodili v civilu, seděli u psacích stolů, vedli kartotéky a otevírali cizí dopisy. Mnozí z nich byli policisty už dřív.\n\nSS patřily nacistické straně. Ta dvě písmena znamenají „ochranný oddíl“ a zpočátku to opravdu byla jen Hitlerova osobní stráž. Začátkem roku 1929 měla 280 mužů. Pak dostala nového velitele, Heinricha Himmlera. Oblékl své muže do černého a vybíral je podle „krve“: řadový člen musel doložit „árijské“ předky až do roku 1800, důstojník do roku 1750. V roce 1936 jich bylo kolem dvou set tisíc.\n\nV létě 1934 se Hitler chtěl zbavit velitelů vlastních úderných oddílů SA. Vraždily SS a gestapo. Pod SS přešly i koncentrační tábory. V roce 1936 svěřil Hitler Himmlerovi celou německou policii. [[b]]Od té chvíle velel státní policii i stranické gardě jeden člověk.[[/b]] Stále víc lidí z gestapa mělo hodnost SS, a proto také někteří z těch, kdo přišli do pražského hotelu, měli na sobě uniformu SS.\n\nTéhož roku Himmler napsal:\n\n[[quote:0]]\n\nVe stejném roce vyňal zákon gestapo z dosahu soudů. Mohlo lidi zavírat bez obvinění a bez procesu a žádný advokát jim nepomohl. Říkalo se tomu „ochranná vazba“ a obvykle končila v koncentračním táboře. Právník gestapa Werner Best vysvětlil, proč je to v souladu se zákonem:\n\n[[quote:1]]\n\nLidé věřili, že gestapo je všude a všechno slyší. Ve skutečnosti nebylo velké. V roce 1937 mělo na celé Německo asi sedm tisíc lidí. V Berlíně, kde bylo nejsilnější, připadal jeden gestapák na čtyři tisíce obyvatel. Hodně z toho, co vědělo, se dozvídalo z dopisů a návštěv: od sousedů, kolegů, někdy od příbuzných. [[b]]Nemuselo slyšet všechno. Stačilo, že tomu lidé věřili a že se našel někdo, kdo mu to řekl.[[/b]]\n\nRoku 1938 přišly gestapo a SS za německou armádou do Rakouska a pak do Sudet. V březnu 1939 přišly do Prahy. Dům, kde gestapo úřadovalo, dostal od lidí jméno po Petschcích, kteří ho postavili: Pečkárna.",
+      "zh": "1933年4月，[[link:how-to-be-a-refugee-1933]]希特勒当上总理[[/link]]才三个月，赫尔曼·戈林把普鲁士的政治警察从普通警察里分了出来，单独设了一个机关，叫“秘密国家警察”。德语的全名太长，刻不进一枚图章。据说是邮局的一个职员把它缩短了。[[b]]这就是“盖世太保”，中文名字是照着缩写的读音译出来的。[[/b]]\n\n盖世太保是国家的机关。里面的人多半穿便衣，坐在办公桌后面，整理卡片，拆别人的信。他们当中有很多人，以前就是警察。\n\n党卫军属于纳粹党。它的德语名字是“护卫队”，一开始也确实只是希特勒的保镖。1929年初，它只有280个人。这时候来了一个新首领，叫海因里希·希姆莱。他让手下穿上黑制服，还按“血统”挑人：普通成员要证明祖先从1800年起都是“雅利安人”，军官要查到1750年。到了1936年，党卫军已经有二十万人左右。\n\n1934年夏天，希特勒要除掉自己的冲锋队的头目，动手杀人的就是党卫军和盖世太保。集中营也归了党卫军管。1936年，希特勒把全德国的警察都交给了希姆莱。[[b]]从此，国家的警察和党的卫队，听同一个人指挥。[[/b]]越来越多的盖世太保有了党卫军的军衔，所以走进布拉格那家酒店的人里，有几个穿着党卫军的制服。\n\n希姆莱在这一年写道：\n\n[[quote:0]]\n\n也是在这一年，一条法律让法院再也管不了盖世太保。他们抓人不需要罪名，也不需要审判，律师也帮不上忙。这叫“保护性拘留”，被“保护”的人，往往进了集中营。盖世太保自己的法律专家维尔纳·贝斯特解释过，为什么这样做是合法的：\n\n[[quote:1]]\n\n人们相信盖世太保无处不在，什么都听得见。其实他们的人并不多。1937年，整个德国的盖世太保大约只有七千人。柏林人手最足，也是四千个居民才摊上一个。他们知道的事情，有很多是别人写信或者上门来说的：邻居，同事，有时候是亲戚。[[b]]他们用不着什么都听见。只要大家相信他们听得见，又总有人愿意去说，就够了。[[/b]]\n\n1938年，盖世太保和党卫军跟着德军进了奥地利，又进了苏台德。1939年3月，他们来到布拉格。他们办公的那座大楼，是佩切克家盖的，布拉格人就从这个姓氏给它起了个外号：“佩奇卡尔纳”。",
+      "de": "Im April 1933, drei Monate nachdem [[link:how-to-be-a-refugee-1933]]Hitler Reichskanzler geworden war[[/link]], löste Hermann Göring die politische Polizei Preußens aus der gewöhnlichen Polizei heraus und machte aus ihr eine eigene Behörde: die Geheime Staatspolizei. Für einen Stempel war der Name zu lang. Ein Postbeamter soll ihn abgekürzt haben. [[b]]So entstand das Wort Gestapo.[[/b]]\n\nDie Gestapo war eine staatliche Behörde. Ihre Leute trugen meist Zivil, saßen an Schreibtischen, führten Karteien und öffneten fremde Briefe. Viele von ihnen waren schon vorher Polizisten gewesen.\n\nDie SS gehörte der NSDAP. Die zwei Buchstaben stehen für „Schutzstaffel“, und anfangs war sie wirklich nur Hitlers Leibwache. Anfang 1929 hatte sie 280 Mann. Dann bekam sie einen neuen Chef, Heinrich Himmler. Er kleidete seine Männer in Schwarz und wählte sie nach dem „Blut“ aus: Ein einfaches Mitglied musste „arische“ Vorfahren bis 1800 nachweisen, ein Offizier bis 1750. 1936 waren es rund zweihunderttausend.\n\nIm Sommer 1934 wollte Hitler die Führer seiner eigenen SA loswerden. Das Morden übernahmen SS und Gestapo. Auch die Konzentrationslager kamen unter die SS. 1936 übergab Hitler Himmler die gesamte deutsche Polizei. [[b]]Von da an befehligte ein einziger Mann die Polizei des Staates und die Garde der Partei.[[/b]] Immer mehr Gestapoleute hatten einen SS-Rang, und deshalb trugen einige der Männer, die in das Prager Hotel kamen, SS-Uniform.\n\nIn jenem Jahr schrieb Himmler:\n\n[[quote:0]]\n\nIm selben Jahr entzog ein Gesetz die Gestapo den Gerichten. Sie konnte Menschen ohne Anklage und ohne Prozess einsperren, und kein Anwalt konnte ihnen helfen. Das hieß „Schutzhaft“ und endete meist im Konzentrationslager. Der Jurist der Gestapo, Werner Best, erklärte, warum das rechtmäßig sei:\n\n[[quote:1]]\n\nDie Leute glaubten, die Gestapo sei überall und höre alles. In Wirklichkeit war sie nicht groß. 1937 hatte sie für ganz Deutschland etwa siebentausend Leute. In Berlin, wo sie am stärksten war, kam ein Beamter auf viertausend Einwohner. Vieles von dem, was sie wusste, erfuhr sie aus Briefen und Besuchen: von Nachbarn, Kollegen, manchmal Verwandten. [[b]]Sie musste nicht alles hören. Es genügte, dass die Leute es glaubten und dass sich jemand fand, der redete.[[/b]]\n\n1938 kamen Gestapo und SS hinter der deutschen Armee nach Österreich und dann ins Sudetenland. Im März 1939 kamen sie nach Prag. Das Haus, in dem die Gestapo saß, bekam von den Pragern einen eigenen Namen, nach den Petscheks, die es gebaut hatten: Pečkárna."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I know that there are some people in Germany who feel sick when they see this black tunic. We understand that, and we do not expect to be loved by all too many.",
+          "cz": "Vím, že jsou v Německu lidé, kterým se udělá špatně, když vidí tuhle černou uniformu. Máme pro to pochopení a nečekáme, že nás bude mít příliš mnoho lidí rádo.",
+          "zh": "我知道，德国有些人一看到这身黑制服就觉得恶心。我们能理解，也不指望有太多人爱我们。",
+          "de": "Ich weiß, daß es manche Leute in Deutschland gibt, denen es schlecht wird, wenn sie diesen schwarzen Rock sehen; wir haben Verständnis dafür und erwarten nicht, daß wir von allzu vielen geliebt werden."
+        },
+        "attribution": {
+          "en": "Heinrich Himmler, 1936",
+          "cz": "Heinrich Himmler, 1936",
+          "zh": "海因里希·希姆莱，1936年",
+          "de": "Heinrich Himmler, 1936"
+        }
+      },
+      {
+        "text": {
+          "en": "As long as the police carry out this will of the leadership, they are acting lawfully.",
+          "cz": "Dokud policie vykonává tuto vůli vedení, jedná v souladu s právem.",
+          "zh": "只要警察执行的是领袖的意志，警察的行为就是合法的。",
+          "de": "Solange die Polizei diesen Willen der Führung vollzieht, handelt sie rechtmäßig."
+        },
+        "attribution": {
+          "en": "Werner Best, The German Police",
+          "cz": "Werner Best, Německá policie",
+          "zh": "维尔纳·贝斯特《德国警察》",
+          "de": "Werner Best, Die Deutsche Polizei"
+        }
+      }
+    ],
+    "relatedLandmarks": [],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Gestapo",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The Myth of the Nazi Police State",
+          "description": {
+            "en": "Documentary by World War Two on how the Gestapo really worked (YouTube)",
+            "cz": "Dokument kanálu World War Two o tom, jak gestapo opravdu fungovalo, anglicky (YouTube)",
+            "zh": "纪录片：盖世太保实际上是怎么运作的，World War Two 频道，英语（YouTube）",
+            "de": "Dokumentation des Kanals World War Two darüber, wie die Gestapo wirklich arbeitete, auf Englisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=oEs3hMp60JM"
+        },
+        {
+          "label": "Schutzstaffel",
+          "description": {
+            "en": "The SS (Wikipedia)",
+            "cz": "SS (Wikipedie)",
+            "zh": "党卫军（维基百科）",
+            "de": "Die SS (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Schutzstaffel"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "read-it-and-pass-it-on-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.4,
+    "year": {
+      "en": "Spring and Summer 1939",
+      "cz": "Jaro a léto 1939",
+      "zh": "1939年春夏",
+      "de": "Frühjahr und Sommer 1939"
+    },
+    "title": {
+      "en": "Read It and Pass It On",
+      "cz": "Přečti a podej dál",
+      "zh": "看完传给下一个人",
+      "de": "Lesen und weitergeben"
+    },
+    "hookLine": {
+      "en": "An army without uniforms, and a magazine that no one was allowed to read.",
+      "cz": "Armáda bez uniforem a časopis, který nikdo nesměl číst.",
+      "zh": "一支没有军装的军队，一份不许看的杂志。",
+      "de": "Eine Armee ohne Uniformen und eine Zeitschrift, die niemand lesen durfte."
+    },
+    "summary": {
+      "en": "Late in the night of 14 March, files were burning in the courtyard of the General Staff. Outside the gate stood an officer, Lieutenant Colonel Josef Balabán. Towards dawn he said to a friend:\n\n[[quote:0]]\n\nMany officers thought the same. The army was disbanded, [[b]]but a few generals met in secret and decided to build a new one underground.[[/b]] Before the Germans entered the city, five truckloads of guns and ammunition had already left the Ruzyně barracks, to be packed in iron barrels and buried. The organisation came to be called Defence of the Nation.\n\nThe politicians of the old days came together too, and looked for ways to reach Beneš abroad. And there were trade unionists, teachers and intellectuals, who a year earlier had published a manifesto of loyalty to the Republic. Its title now became their name: We Remain Faithful.\n\nOrdinary people had no guns, and they did not know Beneš. [[b]]But somebody had a duplicating machine.[[/b]]\n\nJosef Škalda was a retired police official who lived in Vinohrady. When Beneš spoke on American radio in March, he ran off about a hundred copies of the speech for his friends. A few of them reached the memorial on Vítkov Hill, and from there an old painter of sixty-five, Vojtěch Preissig.\n\nThey talked it over. Leaflets were not enough; it had to be a magazine. They borrowed the name from a paper of the Czech legions in the last war: V boj, Into Battle.\n\nOn the president’s flag stood the words Pravda vítězí, truth prevails. Preissig put them on the magazine and added one letter: Pravda [[b]]z[[/b]]vítězí. The old sentence spoke of the present. [[b]]With one more letter it spoke of the future: truth will prevail.[[/b]]\n\nThe first issue was printed at the home of the printer Krupička, with his wife and son helping. The painter’s three daughters typed the stencils. To be safe, the machine moved to a new flat every week or two.\n\nThe magazine was full of articles from foreign newspapers. Where did those come from? From the censor’s office at police headquarters. [[b]]Everything people were not allowed to read was sent there first.[[/b]] A police official quietly carried it out again.\n\nAn issue from early August spoke to housewives. There would be less and less to eat, it said, and they had better be ready:\n\n[[quote:1]]\n\nA publishing house’s truck took the magazines to the railway stations, and railwaymen carried them all over the country. At first there were a few hundred copies, later a few thousand, and still not enough. The editors asked people not to keep it: read it, and pass it on.\n\nSome slipped it inside another magazine and took it to colleagues at the office. Some could not get one, so they borrowed a copy and typed the whole thing out.\n\n[[quote:2]]\n\nThose who had only read it, or handed it to a friend, could go to prison just the same.\n\n[[b]]Issue after issue went from hand to hand.[[/b]] How many people were reading, the editors did not know. Nor did they know what those readers might be willing to do.",
+      "cz": "Pozdě v noci na 15. března se na dvoře generálního štábu pálily spisy. Před branou stál důstojník, podplukovník Josef Balabán. K ránu řekl přítelkyni, která byla s ním:\n\n[[quote:0]]\n\nTakhle uvažovalo mnoho důstojníků. Armáda byla rozpuštěna, [[b]]ale několik generálů se tajně sešlo a rozhodlo se postavit v podzemí novou.[[/b]] Ještě než Němci vjeli do města, zmizelo z ruzyňských kasáren pět aut zbraní a střeliva. Skončily v železných barelech pod zemí. Organizace dostala později jméno Obrana národa.\n\nSešli se i politici z dřívějška a hledali cestu, jak se spojit s Benešem v cizině. A pak tu byli odboráři, učitelé a intelektuálové, kteří rok předtím vydali manifest o věrnosti republice. Z jeho názvu se teď stalo jejich jméno: Věrni zůstaneme.\n\nObyčejní lidé zbraně neměli a Beneše neznali. [[b]]Někdo z nich ale měl cyklostyl.[[/b]]\n\nJosef Škalda byl policejní úředník v penzi a bydlel na Vinohradech. Když Beneš v březnu promluvil v americkém rozhlase, rozmnožil Škalda jeho řeč asi ve stu výtisků pro přátele. Několik se jich dostalo do památníku na Vítkově a odtud k pětašedesátiletému malíři Vojtěchu Preissigovi.\n\nDali hlavy dohromady. Letáky nestačí, musí to být časopis. Jméno si vypůjčili od listu československých legií z minulé války: V boj.\n\nNa prezidentské vlajce stálo Pravda vítězí. Preissig to dal na časopis a přidal jedno písmeno: Pravda [[b]]z[[/b]]vítězí. Stará věta mluvila o přítomnosti. [[b]]S jedním písmenem navíc mluvila o budoucnosti.[[/b]]\n\nPrvní číslo se tisklo doma u tiskaře Krupičky a pomáhala mu žena i syn. Tři malířovy dcery přepisovaly texty na blány. Cyklostyl se pro jistotu každý týden nebo dva stěhoval jinam.\n\nV časopise bylo plno článků ze zahraničních novin. Kde se vzaly? V cenzurním oddělení policejního ředitelství. [[b]]Všechno, co lidé nesměli číst, šlo nejdřív tam.[[/b]] Jeden policejní úředník to zase potichu vynášel ven.\n\nČíslo ze začátku srpna promluvilo k hospodyním. Jídla bude čím dál míň, psalo se tam, a je lepší se připravit:\n\n[[quote:1]]\n\nHotové časopisy odvezl na nádraží náklaďák jednoho nakladatelství a železničáři je rozvezli po celé zemi. Nejdřív jich bylo pár set, potom pár tisíc, a pořád to nestačilo. Redakce prosila, ať si je lidé nenechávají: přečti a podej dál.\n\nNěkdo časopis vložil do jiného a přinesl ho kolegům do kanceláře. Na někoho se nedostalo, a tak si ho půjčil a celý opsal na stroji.\n\n[[quote:2]]\n\nI ten, kdo ho jen četl nebo podal známému, mohl skončit ve vězení.\n\n[[b]]Číslo za číslem šlo z ruky do ruky.[[/b]] Kolik lidí je čte, to redaktoři nevěděli. A nevěděli ani, co by ti lidé byli ochotni udělat.",
+      "zh": "3月14日深夜，总参谋部的院子里在烧文件。大门外站着一位军官，约瑟夫·巴拉班中校。天快亮的时候，他对身边的朋友说：\n\n[[quote:0]]\n\n很多军官都是这样想的。军队解散了，[[b]]几位将军却悄悄见了面，决定在地下重新建一支军队。[[/b]]德国人进城以前，鲁济涅兵营里已经有五车枪支弹药运了出去，装进铁桶，埋进地里。这个组织后来叫“保卫民族”。\n\n从前的政治家也聚到一起，想办法和国外的贝奈斯联络。还有一群工会会员、教师和知识分子，前一年他们发表过一份宣言，说要忠于共和国。现在，宣言的标题成了组织的名字：“我们依然忠诚”。\n\n普通人没有枪，也不认识贝奈斯。[[b]]不过，有人有一台油印机。[[/b]]\n\n约瑟夫·什卡尔达是退休的警官，住在维诺赫拉迪。3月，贝奈斯在美国发表广播讲话，他把讲稿印了一百来份，分给朋友。其中几份传到了维特科夫山上的纪念馆，又从那里传到六十五岁的老画家沃伊捷赫·普赖西格手里。\n\n几个人一商量，光印传单不够，要办就办一份杂志。名字借用上次大战时捷克军团的一份报纸：《投入战斗》。\n\n总统旗上有一句话，Pravda vítězí，真理必胜。普赖西格把它印上杂志，往里加了一个字母：Pravda [[b]]z[[/b]]vítězí。原来那句说的是现在，真理正在取胜。[[b]]加了这个字母，就成了将来：真理会胜利的。[[/b]]\n\n第一期是在印刷工克鲁皮奇卡家里印的，妻子和儿子都来帮忙。画家的三个女儿把稿子打在蜡纸上。为了安全，油印机每隔一两个星期就要搬一次家。\n\n杂志上有很多外国报纸的文章。这些报纸是从哪里来的？是从警察局的审查处来的。[[b]]不许大家看的，都先送到了那里。[[/b]]有个警官把它们偷偷带了出来。\n\n8月初的一期，有一篇是写给主妇们的，说吃的会越来越少，要早作准备：\n\n[[quote:1]]\n\n印好的杂志，由一家出版社的卡车送到火车站，铁路工人再把它带到全国各地。开始只有几百份，后来有几千份，还是不够。编辑部请大家看完别留着，传给下一个人。\n\n有人把它夹在别的杂志里，带给办公室的同事。有人等不到，就借来一本，用打字机从头抄一遍。\n\n[[quote:2]]\n\n只是看过，或者传给了朋友，也一样要坐牢。\n\n[[b]]杂志一期一期地传下去。[[/b]]有多少人在看，编辑们不知道。看的人愿意做些什么，他们也不知道。",
+      "de": "Spät in der Nacht zum 15. März brannten im Hof des Generalstabs die Akten. Vor dem Tor stand ein Offizier, Oberstleutnant Josef Balabán. Gegen Morgen sagte er zu einer Freundin:\n\n[[quote:0]]\n\nSo dachten viele Offiziere. Die Armee wurde aufgelöst, [[b]]aber einige Generäle trafen sich heimlich und beschlossen, im Untergrund eine neue aufzubauen.[[/b]] Noch bevor die Deutschen in die Stadt kamen, waren fünf Lastwagen mit Waffen und Munition aus der Kaserne Ruzyně verschwunden. Sie wurden in Eisenfässer gepackt und vergraben. Später hieß die Organisation Verteidigung der Nation.\n\nAuch die Politiker von früher fanden sich zusammen und suchten einen Weg zu Beneš im Ausland. Und da waren Gewerkschafter, Lehrer und Intellektuelle, die ein Jahr zuvor ein Manifest der Treue zur Republik veröffentlicht hatten. Sein Titel wurde nun ihr Name: Wir bleiben treu.\n\nGewöhnliche Leute hatten keine Waffen, und Beneš kannten sie auch nicht. [[b]]Aber jemand hatte einen Vervielfältigungsapparat.[[/b]]\n\nJosef Škalda war pensionierter Polizeibeamter und wohnte in Vinohrady. Als Beneš im März im amerikanischen Radio sprach, vervielfältigte er die Rede für seine Freunde, etwa hundertmal. Einige Exemplare kamen in die Gedenkstätte auf dem Vítkov und von dort zu einem alten Maler von fünfundsechzig Jahren, Vojtěch Preissig.\n\nSie berieten sich. Flugblätter reichten nicht, es musste eine Zeitschrift sein. Den Namen liehen sie sich von einem Blatt der tschechoslowakischen Legionen aus dem letzten Krieg: V boj, In den Kampf.\n\nAuf der Präsidentenflagge stand Pravda vítězí, die Wahrheit siegt. Preissig setzte den Satz auf die Zeitschrift und fügte einen Buchstaben hinzu: Pravda [[b]]z[[/b]]vítězí. Der alte Satz sprach von der Gegenwart. [[b]]Mit einem Buchstaben mehr sprach er von der Zukunft: Die Wahrheit wird siegen.[[/b]]\n\nDie erste Nummer wurde beim Drucker Krupička zu Hause gedruckt, Frau und Sohn halfen mit. Die drei Töchter des Malers tippten die Matrizen. Zur Sicherheit zog der Apparat alle ein, zwei Wochen um.\n\nDie Zeitschrift war voller Artikel aus ausländischen Zeitungen. Woher kamen die? Aus der Zensurstelle der Polizeidirektion. [[b]]Alles, was die Leute nicht lesen durften, ging zuerst dorthin.[[/b]] Ein Polizeibeamter trug es heimlich wieder hinaus.\n\nEine Nummer von Anfang August wandte sich an die Hausfrauen. Es werde immer weniger zu essen geben, hieß es, man solle sich darauf einstellen:\n\n[[quote:1]]\n\nDer Lastwagen eines Verlags brachte die Hefte zu den Bahnhöfen, und Eisenbahner trugen sie durchs ganze Land. Anfangs waren es ein paar Hundert, später ein paar Tausend, und es reichte noch immer nicht. Die Redaktion bat die Leute, das Heft nicht zu behalten: lesen und weitergeben.\n\nManche legten es in eine andere Zeitschrift und nahmen es den Kollegen im Büro mit. Manche bekamen keines, also liehen sie sich eines und tippten es von vorn bis hinten ab.\n\n[[quote:2]]\n\nAuch wer es nur gelesen oder einem Freund gegeben hatte, konnte ins Gefängnis kommen.\n\n[[b]]Nummer um Nummer ging von Hand zu Hand.[[/b]] Wie viele Menschen sie lasen, wussten die Redakteure nicht. Und auch nicht, was diese Menschen zu tun bereit wären."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It will be hard work, you know, we may be staking our lives, it’s a terrible fight, but we simply can’t leave this nation to the Germans. Everyone has to do something.",
+          "cz": "Bude to těžká práce, to víš, možná, že nasazujeme život, je to strašnej boj, ale ten národ prostě nemůžeme nechat Němcům napospas. Každý musí něco dělat.",
+          "zh": "这会很难，你知道，也许要把命搭上，这是一场可怕的仗。可我们就是不能把这个民族扔给德国人不管。每个人都得做点什么。",
+          "de": "Das wird schwere Arbeit, weißt du, vielleicht setzen wir unser Leben ein, es ist ein furchtbarer Kampf, aber wir können dieses Volk einfach nicht den Deutschen überlassen. Jeder muss etwas tun."
+        },
+        "attribution": {
+          "en": "Josef Balabán, morning of 15 March 1939, remembered by J. Nebřenská",
+          "cz": "Josef Balabán ráno 15. března 1939, vzpomínka J. Nebřenské",
+          "zh": "约瑟夫·巴拉班，1939年3月15日清晨，J. 内布任斯卡回忆",
+          "de": "Josef Balabán am Morgen des 15. März 1939, erinnert von J. Nebřenská"
+        }
+      },
+      {
+        "text": {
+          "en": "Get ready, so that you are not surprised to find yourselves one day like the housewives in the Reich, who, to judge at least by the propaganda, need only look at the red flag with the black swastika to feel full.",
+          "cz": "Připravte se, abyste nebyly překvapeny, že jste na tom jednoho dne jako hospodyně v říši, kterým ovšem – aspoň podle propagandy soudíc – stačí k nasycení pohled na rudou vlajku s černým hákovým křížem.",
+          "zh": "早作准备，免得有一天吃惊地发现，你们过得和帝国的主妇一样了。当然，照宣传上的说法，她们只要看一眼那面带黑色万字的红旗，就饱了。",
+          "de": "Bereitet euch vor, damit ihr nicht überrascht seid, wenn es euch eines Tages geht wie den Hausfrauen im Reich, denen freilich, nach der Propaganda zu urteilen, ein Blick auf die rote Fahne mit dem schwarzen Hakenkreuz genügt, um satt zu werden."
+        },
+        "attribution": {
+          "en": "“To Czech Women”, V boj no. 14, August 1939, probably written by Milena Jesenská",
+          "cz": "„Českým ženám“, V boj č. 14, srpen 1939, autorkou byla zřejmě Milena Jesenská",
+          "zh": "《致捷克妇女》，《投入战斗》第14期，1939年8月，作者可能是米莱娜·耶森斯卡",
+          "de": "„An die tschechischen Frauen“, V boj Nr. 14, August 1939, vermutlich von Milena Jesenská"
+        }
+      },
+      {
+        "text": {
+          "en": "All this work had to be done in secret, and in our free time as well, with a single prospect of reward: hard prison, if not death.",
+          "cz": "Všecky tyto práce se musely podnikat tajně a k tomu ve volném čase – s jedinou vyhlídkou na odměnu: těžký žalář, ne-li snad dokonce smrt.",
+          "zh": "这些活都得偷偷地干，而且只能用业余时间干。能指望的报酬只有一种：坐大牢，说不定还是死。",
+          "de": "All diese Arbeit musste heimlich getan werden und noch dazu in der Freizeit, mit einer einzigen Aussicht auf Lohn: schwerer Kerker, wenn nicht gar der Tod."
+        },
+        "attribution": {
+          "en": "Arnošt Polavský, one of the people around the magazine",
+          "cz": "Arnošt Polavský, jeden z lidí kolem časopisu",
+          "zh": "阿诺什特·波拉夫斯基，参与办杂志的人之一",
+          "de": "Arnošt Polavský, einer aus dem Kreis der Zeitschrift"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "dum-casopisu-v-boj",
+        "relation": {
+          "en": "Josef Škalda’s flat, where the magazine was founded; there is a plaque",
+          "cz": "Byt Josefa Škaldy, kde byl časopis založen; na domě je pamětní deska",
+          "zh": "什卡尔达的家，杂志在这里创办，楼上有铭牌",
+          "de": "Josef Škaldas Wohnung, wo die Zeitschrift gegründet wurde; am Haus hängt eine Gedenktafel"
+        }
+      },
+      {
+        "slug": "ministry-of-defense-of-the-czech-republic-bubene-building-1782425858361",
+        "relation": {
+          "en": "The General Staff, where the files burned on the night of 14 March",
+          "cz": "Generální štáb, kde se v noci na 15. března pálily spisy",
+          "zh": "总参谋部，3月14日夜里在这里烧文件",
+          "de": "Der Generalstab, wo in der Nacht zum 15. März die Akten brannten"
+        }
+      },
+      {
+        "slug": "kasarna-ruzyne",
+        "relation": {
+          "en": "Five truckloads of guns were taken away from here",
+          "cz": "Odtud zmizelo pět aut zbraní",
+          "zh": "五车枪支弹药从这里运走",
+          "de": "Von hier verschwanden fünf Lastwagen Waffen"
+        }
+      },
+      {
+        "slug": "vitkov-national-memorial",
+        "relation": {
+          "en": "The magazine’s people met in the memorial, and the first cover was drawn here",
+          "cz": "V památníku se scházeli lidé kolem časopisu a vznikla tu první obálka",
+          "zh": "办杂志的人在纪念馆里碰头，第一期的封面也是在这里画的",
+          "de": "In der Gedenkstätte traf sich der Kreis der Zeitschrift, hier entstand das erste Titelblatt"
+        }
+      },
+      {
+        "slug": "melantrich",
+        "relation": {
+          "en": "The publisher whose truck took the magazine to the stations",
+          "cz": "Nakladatelství, jehož náklaďák vozil časopis na nádraží",
+          "zh": "把杂志送到火车站的，就是这家出版社的卡车",
+          "de": "Der Verlag, dessen Lastwagen die Zeitschrift zu den Bahnhöfen brachte"
+        }
+      }
+    ],
+    "images": [
+      "/history/read-it-and-pass-it-on-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A kitchen in Prague, spring 1939. The printer Krupička turns the duplicator, his wife sorts the pages, their son folds them, and a railwayman takes the finished copies away in his bag.",
+        "cz": "Pražská kuchyně na jaře 1939. Tiskař Krupička točí klikou cyklostylu, žena rovná listy, syn je skládá a železničář si hotové výtisky odnáší v brašně.",
+        "zh": "1939年春天，布拉格的一间厨房。印刷工克鲁皮奇卡摇着油印机，妻子理纸，儿子折页，铁路工人把印好的杂志装进背包带走。",
+        "de": "Eine Küche in Prag, Frühjahr 1939. Der Drucker Krupička dreht die Kurbel, seine Frau ordnet die Blätter, der Sohn faltet sie, und ein Eisenbahner nimmt die fertigen Hefte in seiner Tasche mit."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/V_boj",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "V boj, 26. duben 1939",
+          "description": {
+            "en": "The first issue read aloud, in Czech (YouTube)",
+            "cz": "První číslo časopisu, namluvené (YouTube)",
+            "zh": "第一期杂志的朗读，捷克语（YouTube）",
+            "de": "Die erste Nummer, vorgelesen, auf Tschechisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=ixXxpjk0AsI"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "going-on-a-trip-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.66,
+    "year": {
+      "en": "December 1938 – September 1939",
+      "cz": "Prosinec 1938 – září 1939",
+      "zh": "1938年12月－1939年9月",
+      "de": "Dezember 1938 – September 1939"
+    },
+    "title": {
+      "en": "Six Hundred and Sixty-Nine Children",
+      "cz": "Šest set šedesát devět dětí",
+      "zh": "六百六十九个孩子",
+      "de": "Sechshundertneunundsechzig Kinder"
+    },
+    "hookLine": {
+      "en": "One small suitcase, a name tag, and the parents left on the platform.",
+      "cz": "Jeden malý kufr, jmenovka a rodiče, kteří zůstali na nástupišti.",
+      "zh": "一只小箱子，一张名牌，父母留在了站台上。",
+      "de": "Ein kleiner Koffer, ein Namensschild, und die Eltern blieben auf dem Bahnsteig zurück."
+    },
+    "summary": {
+      "en": "Just before Christmas 1938, a London stockbroker named Nicholas Winton was getting ready to go skiing. He was twenty-nine, and he and his friend Martin Blake were due to take a party of schoolboys to the mountains. Then Blake telephoned. The skiing was off, he was in Prague, and Winton should come and see for himself.\n\nPrague was full of [[link:the-train-back-to-eger-1938]]people who had fled the border lands[[/link]]. Marie Schmolková and Doreen Warriner had been at work for months, trying to get those in the greatest danger out first. The children had to wait. Blake, Schmolková and others sent a telegram to London:\n\n[[quote:0]]\n\nWinton arrived on New Year’s Eve. He stayed at the Hotel Šroubek on Wenceslas Square, and parents came to his room to ask him to take their children away.\n\nHe needed a list, but the refugee groups did not trust one another, and none wanted to be the first to hand one over. So Winton told them that others had already done so, and that those children would go first. In fact he did not have a single list. [[b]]Five days later he had the names of more than seven hundred children.[[/b]]\n\nOn 21 January he went back to London, where he did his job and looked for homes for the children alongside it. The British government agreed to let them in, provided that each child had someone to take them, and a guarantee of fifty pounds. Winton had the children’s photographs printed on cards and sent them out for people to choose from. Some thought he was in too much of a hurry:\n\n[[quote:1]]\n\n[[b]]The work in Prague fell to those who stayed.[[/b]] Trevor Chadwick was an English schoolmaster who had only come to fetch two boys for his own school. On 14 March he flew to Britain with twenty children. They were all cheerfully sick, he said later, except for a baby of one, who slept peacefully in his lap the whole way. The next morning [[link:so-many-people-silent-1939]]the German army entered Prague[[/link]].\n\nChadwick came back. From now on, every group of children needed a permit from the Gestapo before it could leave. Schmolková [[link:the-list-in-the-briefcase-1939]]was in prison[[/link]], Warriner was forced to leave in April, and in June Chadwick went too. Winton always said afterwards that they were the ones who deserved the praise:\n\n[[quote:2]]\n\nMost of the trains left from Wilson Station, today’s main station. The children wore name tags, and each could take one small suitcase and a bag of food for the journey.\n\nWhen Nina Klein set out at seventeen, her mother gave her a diamond and told her to keep it under her tongue all the way to London, and to let no one see it.\n\nEmmy Zucker was thirteen. Her mother had lost her husband a few months before, her son was already in England, and she could not bear to send her daughter away as well. In the end a German woman persuaded her: “If she were my child, I would send her.” On 1 July she stood on the dark platform and watched Emmy go.\n\nAlf Dubs was six. His father had already escaped to London, but his mother had been refused permission to leave:\n\n[[quote:3]]\n\nMany of the children did not know where they were going. Zuzana Marešová was one of them:\n\n[[quote:4]]\n\n[[b]]Between March and August, six hundred and sixty-nine children left[[/b]], most of them Jewish.\n\nThe biggest train was due to go on 1 September, with about two hundred and fifty children.\n\n[[b]]The train did not leave.[[/b]]\n\n[[quote:5]]",
+      "cz": "Krátce před Vánocemi 1938 se londýnský burzovní makléř Nicholas Winton chystal na lyže. Bylo mu devětadvacet a s přítelem Martinem Blakem měli vzít na hory skupinu školáků. Pak Blake zatelefonoval: lyžování se ruší, je v Praze a Winton ať se přijede podívat.\n\nPraha byla plná [[link:the-train-back-to-eger-1938]]lidí, kteří uprchli z pohraničí[[/link]]. Marie Schmolková a Doreen Warrinerová se už měsíce snažily dostat ven nejdřív ty, kterým hrozilo největší nebezpečí. Děti musely počkat. Blake, Schmolková a další poslali do Londýna telegram:\n\n[[quote:0]]\n\nWinton přijel na Silvestra. Bydlel v hotelu Šroubek na Václavském náměstí a rodiče za ním chodili do pokoje s prosbou, aby jejich děti odvezl.\n\nPotřeboval seznam, jenže uprchlické skupiny si navzájem nevěřily a žádná ho nechtěla odevzdat jako první. Winton jim tedy řekl, že jiní už ho odevzdali a jejich děti pojedou dřív. Ve skutečnosti neměl ani jeden. [[b]]Za pět dní měl jména víc než sedmi set dětí.[[/b]]\n\n21. ledna se vrátil do Londýna, chodil do práce a přitom hledal dětem nové domovy. Britská vláda souhlasila, že je pustí do země, pokud se každého dítěte někdo ujme a složí se za ně záruka padesát liber. Winton dal fotografie dětí natisknout na kartičky a posílal je zájemcům, aby si vybrali. Někomu připadalo, že moc spěchá:\n\n[[quote:1]]\n\n[[b]]Práce v Praze zůstala na těch, kdo tu byli dál.[[/b]] Trevor Chadwick byl anglický učitel, který si původně přijel jen pro dva chlapce do své školy. 14. března odletěl do Británie s dvaceti dětmi. Později vyprávěl, že všem bylo celou cestu vesele špatně, jen roční miminko mu klidně spalo na klíně. Druhý den ráno [[link:so-many-people-silent-1939]]vstoupila do Prahy německá armáda[[/link]].\n\nChadwick se vrátil. Od té chvíle potřebovala každá skupina dětí k odjezdu povolení od gestapa. Schmolková [[link:the-list-in-the-briefcase-1939]]byla ve vězení[[/link]], Warrinerová musela v dubnu odjet a v červnu odešel i Chadwick. Winton pak vždycky říkal, že chválu si zaslouží oni:\n\n[[quote:2]]\n\nVlaky většinou odjížděly z Wilsonova nádraží, dnešního hlavního. Děti měly na sobě jmenovky a každé smělo mít jeden malý kufr a tašku s jídlem na cestu.\n\nKdyž odjížděla sedmnáctiletá Nina Kleinová, dala jí matka diamant. Měla ho mít pod jazykem až do Londýna a nikomu ho neukázat.\n\nEmmy Zuckerové bylo třináct. Její matka před pár měsíci ztratila muže, syn už byl v Anglii a ona nedokázala poslat pryč i dceru. Nakonec ji přesvědčila jedna Němka: „Kdyby to bylo moje dítě, poslala bych ho.“ 1. července stála matka na tmavém nástupišti a dívala se, jak Emmy odjíždí.\n\nAlfu Dubsovi bylo šest. Otec už utekl do Londýna, ale matce povolení k odjezdu nedali:\n\n[[quote:3]]\n\nMnohé děti nevěděly, kam jedou. Patřila k nim i Zuzana Marešová:\n\n[[quote:4]]\n\n[[b]]Od března do srpna odjelo šest set šedesát devět dětí[[/b]], většinou židovských.\n\nNejvětší vlak měl odjet 1. září, asi s dvěma sty padesáti dětmi.\n\n[[b]]Vlak neodjel.[[/b]]\n\n[[quote:5]]",
+      "zh": "1938年圣诞节前，伦敦的股票经纪人尼古拉斯·温顿正准备去滑雪。他二十九岁，本来要和朋友马丁·布莱克一起带一群学生进山。布莱克却打来电话：滑雪取消了，他人在布拉格，你也过来看看。\n\n布拉格挤满了[[link:the-train-back-to-eger-1938]]从边境逃来的人[[/link]]。玛丽·施莫尔科娃和多琳·沃里纳已经忙了几个月，要把处境最危险的人先送出去，孩子只能往后排。布莱克和施莫尔科娃等人向伦敦发了一封电报：\n\n[[quote:0]]\n\n新年夜，温顿到了布拉格。他住在瓦茨拉夫广场的什劳贝克旅馆，父母们到房间里来找他，求他把孩子带走。\n\n他需要一份名单，可是几个难民团体互不信任，谁也不肯先交。温顿就对他们说，别家已经交了，再不交，就让别家的孩子先走。其实他手里一份也没有。[[b]]五天以后，他有了七百多个孩子的名字。[[/b]]\n\n1月21日，他回了伦敦，一边上班，一边替孩子们找人家。英国政府同意让孩子入境，条件是每个孩子都有人收留，外加五十英镑担保金。温顿把孩子的照片印成卡片，寄给愿意收留的人挑选。也有人觉得，他太着急了：\n\n[[quote:1]]\n\n[[b]]布拉格这边的事，落在了留下的人身上。[[/b]]特雷弗·查德威克是个英国教师，本来只是来接两个男孩去自己的学校读书。3月14日，他带着二十个孩子飞往英国。他后来说，孩子们一路高高兴兴地晕机，只有一个一岁的宝宝，在他腿上安安稳稳地睡了全程。第二天早晨，[[link:so-many-people-silent-1939]]德军开进了布拉格[[/link]]。\n\n查德威克又回来了。从此，每一批孩子要走，都得先去盖世太保那里拿许可。施莫尔科娃[[link:the-list-in-the-briefcase-1939]]进了监狱[[/link]]，沃里纳4月被迫离开，查德威克6月也走了。温顿后来总说，该受称赞的是他们：\n\n[[quote:2]]\n\n火车大多从威尔逊车站开出，那就是今天的主火车站。孩子们身上挂着名牌，每人只能带一只小箱子和一袋路上吃的。\n\n十七岁的尼娜·克莱因出发时，母亲给了她一颗钻石，叫她含在舌头底下，一直含到伦敦，别让任何人看见。\n\n埃米·楚克十三岁。她的母亲几个月前失去了丈夫，儿子也已经去了英国，实在舍不得再送走女儿。最后，一位德国妇女劝她：“她要是我的孩子，我就送她走。”7月1日，母亲站在昏暗的站台上，目送埃米离开。\n\n阿尔夫·达布斯六岁。父亲已经逃到了伦敦，母亲却没有拿到离开的许可：\n\n[[quote:3]]\n\n很多孩子并不知道自己要去哪里。祖扎娜·马雷绍娃也是其中一个：\n\n[[quote:4]]\n\n[[b]]从3月到8月，一共走了六百六十九个孩子[[/b]]，大多是犹太孩子。\n\n最大的一趟车定在9月1日，大约有二百五十个孩子要走。\n\n[[b]]火车没有开。[[/b]]\n\n[[quote:5]]",
+      "de": "Kurz vor Weihnachten 1938 wollte der Londoner Börsenmakler Nicholas Winton gerade zum Skifahren aufbrechen. Er war neunundzwanzig und sollte mit seinem Freund Martin Blake eine Gruppe Schüler in die Berge begleiten. Da rief Blake an: Das Skifahren falle aus, er sei in Prag, und Winton solle kommen und sich selbst ein Bild machen.\n\nPrag war voller [[link:the-train-back-to-eger-1938]]Menschen, die aus den Grenzgebieten geflohen waren[[/link]]. Marie Schmolková und Doreen Warriner bemühten sich seit Monaten, zuerst jene hinauszubringen, die am meisten gefährdet waren. Die Kinder mussten warten. Blake, Schmolková und andere schickten ein Telegramm nach London:\n\n[[quote:0]]\n\nAn Silvester traf Winton ein. Er wohnte im Hotel Šroubek am Wenzelsplatz, und Eltern kamen zu ihm aufs Zimmer und baten ihn, ihre Kinder fortzubringen.\n\nEr brauchte eine Liste, doch die Flüchtlingsgruppen misstrauten einander, und keine wollte ihre als Erste abgeben. Also erzählte Winton ihnen, andere hätten das schon getan, und deren Kinder kämen zuerst an die Reihe. In Wahrheit hatte er keine einzige. [[b]]Fünf Tage später hatte er die Namen von mehr als siebenhundert Kindern.[[/b]]\n\nAm 21. Januar kehrte er nach London zurück, ging zur Arbeit und suchte nebenher ein Zuhause für die Kinder. Die britische Regierung war bereit, sie einreisen zu lassen, wenn jedes Kind bei jemandem unterkam und eine Bürgschaft von fünfzig Pfund hinterlegt wurde. Winton ließ die Fotos der Kinder auf Karten drucken und verschickte sie zur Auswahl. Manche fanden, er habe es zu eilig:\n\n[[quote:1]]\n\n[[b]]Die Arbeit in Prag blieb an denen hängen, die dort ausharrten.[[/b]] Trevor Chadwick war ein englischer Lehrer, der eigentlich nur zwei Jungen für seine Schule hatte abholen wollen. Am 14. März flog er mit zwanzig Kindern nach Großbritannien. Allen sei unterwegs fröhlich übel gewesen, erzählte er später, nur ein einjähriges Kind habe die ganze Zeit friedlich auf seinem Schoß geschlafen. Am nächsten Morgen [[link:so-many-people-silent-1939]]marschierte die deutsche Armee in Prag ein[[/link]].\n\nChadwick kam zurück. Von nun an brauchte jede Kindergruppe eine Genehmigung der Gestapo, bevor sie abfahren durfte. Schmolková [[link:the-list-in-the-briefcase-1939]]saß im Gefängnis[[/link]], Warriner musste im April das Land verlassen, und im Juni ging auch Chadwick. Winton sagte später immer, das Lob gebühre ihnen:\n\n[[quote:2]]\n\nDie meisten Züge fuhren vom Wilson-Bahnhof ab, dem heutigen Hauptbahnhof. Die Kinder trugen Namensschilder, und jedes durfte einen kleinen Koffer und eine Tasche mit Proviant mitnehmen.\n\nAls die siebzehnjährige Nina Klein aufbrach, gab ihre Mutter ihr einen Diamanten. Sie sollte ihn bis London unter der Zunge behalten und niemandem zeigen.\n\nEmmy Zucker war dreizehn. Ihre Mutter hatte wenige Monate zuvor ihren Mann verloren, der Sohn war schon in England, und sie brachte es nicht über sich, auch die Tochter fortzuschicken. Schließlich überzeugte sie eine Deutsche: „Wenn sie mein Kind wäre, würde ich sie schicken.“ Am 1. Juli stand die Mutter auf dem dunklen Bahnsteig und sah Emmy nach.\n\nAlf Dubs war sechs. Sein Vater war schon nach London entkommen, der Mutter aber hatte man die Ausreise verweigert:\n\n[[quote:3]]\n\nViele Kinder wussten nicht, wohin die Reise ging. Eines von ihnen war Zuzana Marešová:\n\n[[quote:4]]\n\n[[b]]Von März bis August fuhren sechshundertneunundsechzig Kinder ab[[/b]], die meisten von ihnen jüdisch.\n\nDer größte Zug sollte am 1. September fahren, mit etwa zweihundertfünfzig Kindern.\n\n[[b]]Der Zug fuhr nicht ab.[[/b]]\n\n[[quote:5]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "600 children in Prague and elsewhere in Czechoslovakia urgently require emigration to England. … Real danger.",
+          "cz": "600 dětí v Praze a jinde v Československu naléhavě potřebuje vystěhování do Anglie. … Skutečné nebezpečí.",
+          "zh": "布拉格和捷克斯洛伐克各地有600名儿童，急需移居英国。……危险确实存在。",
+          "de": "600 Kinder in Prag und anderswo in der Tschechoslowakei müssen dringend nach England auswandern. … Wirkliche Gefahr."
+        },
+        "attribution": {
+          "en": "Telegram signed by Martin Blake, Marie Schmolková and Hannah Steiner, winter 1938–39",
+          "cz": "Telegram podepsaný Martinem Blakem, Marií Schmolkovou a Hannah Steinerovou, zima 1938–39",
+          "zh": "马丁·布莱克、玛丽·施莫尔科娃和汉娜·施泰纳署名的电报，1938年至1939年冬",
+          "de": "Telegramm, unterzeichnet von Martin Blake, Marie Schmolková und Hannah Steiner, Winter 1938/39"
+        }
+      },
+      {
+        "text": {
+          "en": "What’s the big rush? Nothing bad will happen in Europe. Hitler will be satisfied with what he already had, and no harm will come to these children of yours.",
+          "cz": "Nač ten spěch? V Evropě se nic zlého nestane. Hitler se spokojí s tím, co už má, a těm vašim dětem se nic nestane.",
+          "zh": "急什么呢？欧洲不会出什么坏事的。希特勒有了现在这些，就会满足了，你们那些孩子不会有事的。",
+          "de": "Wozu die Eile? In Europa wird nichts Schlimmes geschehen. Hitler wird mit dem zufrieden sein, was er schon hat, und Ihren Kindern wird nichts passieren."
+        },
+        "attribution": {
+          "en": "A woman in Britain, replying to Winton’s appeal, 1939",
+          "cz": "Jedna Britka v odpovědi na Wintonovu výzvu, 1939",
+          "zh": "一位英国妇女给温顿的答复，1939年",
+          "de": "Eine Britin in ihrer Antwort auf Wintons Aufruf, 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "I wasn’t heroic because I was never in danger.",
+          "cz": "Nebyl jsem hrdina, protože jsem nikdy nebyl v nebezpečí.",
+          "zh": "我不算英雄，因为我从来没有遇到过危险。",
+          "de": "Ich war kein Held, denn ich war nie in Gefahr."
+        },
+        "attribution": {
+          "en": "Nicholas Winton, in The Guardian, 2014",
+          "cz": "Nicholas Winton v deníku The Guardian, 2014",
+          "zh": "尼古拉斯·温顿，《卫报》，2014年",
+          "de": "Nicholas Winton im Guardian, 2014"
+        }
+      },
+      {
+        "text": {
+          "en": "My mother … put me on a kindertransport train with a knapsack of food for the journey – which I forgot to open. I can still clearly see my mother in my mind standing on the platform waving me off, surrounded by German soldiers in uniforms and swastikas.",
+          "cz": "Matka … mě posadila do vlaku s batůžkem jídla na cestu, který jsem zapomněl otevřít. Dodnes ji jasně vidím, jak stojí na nástupišti a mává mi, kolem ní němečtí vojáci v uniformách a hákové kříže.",
+          "zh": "母亲……把我送上火车，给了我一背包路上吃的，我忘了打开。直到今天，我还能清清楚楚地看见母亲站在站台上向我挥手，周围是穿制服的德国兵和万字标志。",
+          "de": "Meine Mutter … setzte mich in einen Kindertransportzug, mit einem Rucksack voll Proviant, den ich zu öffnen vergaß. Ich sehe sie noch heute deutlich vor mir, wie sie auf dem Bahnsteig steht und mir nachwinkt, umgeben von deutschen Soldaten in Uniform und Hakenkreuzen."
+        },
+        "attribution": {
+          "en": "Alf Dubs, recalling June 1939",
+          "cz": "Alf Dubs, vzpomínka na červen 1939",
+          "zh": "阿尔夫·达布斯，回忆1939年6月",
+          "de": "Alf Dubs, Erinnerung an den Juni 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "All the children share the memory of seeing their weeping parents through the train window. We didn’t know why they were crying, because they had told us we were going on a trip.",
+          "cz": "Všechny děti mají společnou vzpomínku na pohled na plačící rodiče skrze okno vlaku. My jsme nevěděli, proč pláčou, protože nám řekli, že jedeme na výlet.",
+          "zh": "所有的孩子都有一个共同的记忆：隔着车窗，看见父母在哭。我们不知道他们为什么哭，因为他们告诉我们，是去郊游。",
+          "de": "Alle Kinder teilen die Erinnerung an den Blick durch das Zugfenster auf die weinenden Eltern. Wir wussten nicht, warum sie weinten, denn sie hatten uns gesagt, wir machen einen Ausflug."
+        },
+        "attribution": {
+          "en": "Zuzana Marešová, Prague, 2017",
+          "cz": "Zuzana Marešová, Praha, 2017",
+          "zh": "祖扎娜·马雷绍娃，布拉格，2017年",
+          "de": "Zuzana Marešová, Prag, 2017"
+        }
+      },
+      {
+        "text": {
+          "en": "We had 250 families waiting at Liverpool Street that day in vain. If the train had been a day earlier, it would have come through.",
+          "cz": "Na nádraží Liverpool Street ten den marně čekalo 250 rodin. Kdyby vlak jel o den dřív, byl by projel.",
+          "zh": "那天，有250户人家在利物浦街车站等着，白等了一场。火车要是早开一天，就能过来了。",
+          "de": "An jenem Tag warteten 250 Familien vergeblich am Bahnhof Liverpool Street. Wäre der Zug einen Tag früher gefahren, wäre er durchgekommen."
+        },
+        "attribution": {
+          "en": "Nicholas Winton",
+          "cz": "Nicholas Winton",
+          "zh": "尼古拉斯·温顿",
+          "de": "Nicholas Winton"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Then Wilson Station, where most of the children’s trains left from",
+          "cz": "Tehdy Wilsonovo nádraží, odkud odjížděla většina dětských vlaků",
+          "zh": "当年的威尔逊车站，孩子们的火车大多从这里开出",
+          "de": "Damals der Wilson-Bahnhof, von dem die meisten Kinderzüge abfuhren"
+        }
+      },
+      {
+        "slug": "hotel-evropa-1783748217364",
+        "relation": {
+          "en": "Then the Hotel Šroubek, where Winton stayed and met the parents",
+          "cz": "Tehdy hotel Šroubek, kde Winton bydlel a přijímal rodiče",
+          "zh": "当年的什劳贝克旅馆，温顿住在这里，也在这里见孩子们的父母",
+          "de": "Damals das Hotel Šroubek, wo Winton wohnte und die Eltern empfing"
+        }
+      },
+      {
+        "slug": "socha-nicholase-wintona",
+        "relation": {
+          "en": "Winton with two of the children, on Platform 1",
+          "cz": "Winton se dvěma dětmi, na 1. nástupišti",
+          "zh": "温顿和两个孩子的雕像，立在1号站台",
+          "de": "Winton mit zwei Kindern, auf Bahnsteig 1"
+        }
+      },
+      {
+        "slug": "ulice-nicholase-wintona",
+        "relation": {
+          "en": "Named after Winton in 2024",
+          "cz": "Po Wintonovi pojmenovaná v roce 2024",
+          "zh": "2024年以温顿的名字命名",
+          "de": "2024 nach Winton benannt"
+        }
+      }
+    ],
+    "images": [
+      "/history/going-on-a-trip-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Left: Prague, the children on the train, the parents on the platform. Right: Nicholas Winton at Liverpool Street Station in London with the same brother and sister, and the couple who will take them in.",
+        "cz": "Vlevo Praha, děti ve vlaku, rodiče na nástupišti. Vpravo Nicholas Winton na londýnském nádraží Liverpool Street s týmiž sourozenci a s manželi, kteří se jich ujmou.",
+        "zh": "左：布拉格，孩子上了车，父母留在站台上。右：伦敦利物浦街车站，温顿牵着同一对姐弟，面前是准备收留他们的夫妇。",
+        "de": "Links: Prag, die Kinder im Zug, die Eltern auf dem Bahnsteig. Rechts: Nicholas Winton am Londoner Bahnhof Liverpool Street mit denselben Geschwistern und dem Ehepaar, das sie aufnimmt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nicholas_Winton",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "BBC That’s Life! Nicholas Winton, 1988",
+          "description": {
+            "en": "The television programme in which Winton met the children again, in English (YouTube)",
+            "cz": "Televizní pořad, v němž se Winton s dětmi znovu setkal, anglicky (YouTube)",
+            "zh": "温顿与当年的孩子们重逢的电视节目，英语（YouTube）",
+            "de": "Die Fernsehsendung, in der Winton die Kinder wiedersah, auf Englisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=zcGKvkjlDME"
+        },
+        {
+          "label": "Doreen Warriner",
+          "description": {
+            "en": "The woman who ran the rescue office in Prague (Wikipedia)",
+            "cz": "Žena, která v Praze vedla záchrannou kancelář (Wikipedie)",
+            "zh": "在布拉格主持救援办公室的沃里纳（维基百科）",
+            "de": "Die Frau, die das Rettungsbüro in Prag leitete (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Doreen_Warriner"
+        },
+        {
+          "label": "Trevor Chadwick",
+          "description": {
+            "en": "The schoolmaster who came for two boys (Wikipedia)",
+            "cz": "Učitel, který přijel pro dva chlapce (Wikipedie)",
+            "zh": "本来只是来接两个男孩的查德威克（维基百科）",
+            "de": "Der Lehrer, der wegen zweier Jungen kam (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Trevor_Chadwick"
+        },
+        {
+          "label": "Památník rozloučení",
+          "description": {
+            "en": "The memorial to the parents at the main station, made at the wish of the children, in Czech",
+            "cz": "Památník rodičům na hlavním nádraží, postavený na přání dětí",
+            "zh": "主火车站里献给父母的“告别纪念碑”，由当年的孩子们发起，捷克语",
+            "de": "Das Denkmal für die Eltern im Hauptbahnhof, auf Wunsch der Kinder errichtet, auf Tschechisch"
+          },
+          "url": "http://pamatnikrozlouceni.cz/"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "empty-trams-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.67,
+    "year": {
+      "en": "September 1939",
+      "cz": "Září 1939",
+      "zh": "1939年9月",
+      "de": "September 1939"
+    },
+    "title": {
+      "en": "Empty Trams",
+      "cz": "Prázdné tramvaje",
+      "zh": "空电车",
+      "de": "Leere Straßenbahnen"
+    },
+    "hookLine": {
+      "en": "The war they would not fight last year had begun this year.",
+      "cz": "Válka, do které se loni nechtělo, letos začala.",
+      "zh": "去年没有打的仗，今年打起来了。",
+      "de": "Der Krieg, den man voriges Jahr nicht führen wollte, begann in diesem."
+    },
+    "summary": {
+      "en": "On 1 September [[link:going-on-a-trip-1939]]the train did not leave[[/link]] because the border was closed. The border was closed because there was a war again.\n\nA year earlier Hitler had said that the Sudetenland was his [[link:peace-for-our-time-1938]]last territorial claim[[/link]] in Europe. Then he took Prague. [[b]]Now there was one more.[[/b]] He wanted Danzig, and a corridor across Poland. Poland said no.\n\nEarly that morning the German army marched into Poland. Later in the morning Hitler spoke in the Reichstag, and gave another assurance while he was at it:\n\n[[quote:0]]\n\nThat day’s Národní politika in Prague did not mention the war. When it went to press, the news had not arrived. It did carry an order: blackout.\n\nThe Gestapo went out that day too. As in March, they had [[link:the-list-in-the-briefcase-1939]]lists[[/link]]. Journalists, writers, painters, officers, priests, members of Sokol: across the country more than a thousand people were taken away. They had not done anything. [[b]]They were hostages, to keep the other Czechs quiet.[[/b]]\n\n[[link:the-list-in-the-briefcase-1939]]Peroutka[[/link]] was taken for the second time. [[link:those-who-left-1939]]Senator Plamínková[[/link]] was taken too. [[link:then-call-them-robots-1921]]Josef Čapek[[/link]] was arrested in Želiv, out in the country. In March the Gestapo had come for [[link:sorry-about-your-christmas-1938]]his brother[[/link]], three months too late. This time they took Josef.\n\n[[b]]And yet this city was not afraid of war.[[/b]] The American diplomat George Kennan was in Prague that year:\n\n[[quote:1]]\n\nMany Czechs thought it would all be over in a few months. Germany would lose, and the Republic would come back. Prague was on Poland’s side with all its heart, and even began to talk with a Polish accent:\n\n[[quote:2]]\n\nOn 3 September Britain and France declared war on Germany. Chamberlain, who a year earlier had come home with “[[link:peace-for-our-time-1938]]peace for our time[[/link]]”, said on the radio:\n\n[[quote:3]]\n\n[[b]]Last year they would not fight for Czechoslovakia. This year they declared war for Poland.[[/b]] Declaring it was one thing, fighting it another. The last war had been too terrible, and neither the British nor the French wanted to go through it again.\n\nBritish planes flew over Germany and mostly dropped leaflets, more than six million on the first night alone. This war, they said, was utterly unnecessary:\n\n[[quote:4]]\n\nThe Sudetenland, given away last year, was printed on a leaflet this year, to show how reasonable Britain had been.\n\nThe French army crossed the border, went a few kilometres, stopped, and later went back. On 17 September Soviet troops marched into Poland from the east. In Warsaw people overturned trams in the streets to stop the tanks. At the end of the month the city surrendered. Poland had been gone from the map for 123 years and back for twenty. Now it was gone again.\n\nThe nights in Prague turned dark. Taxi drivers said they could not see the road and charged extra, which was solemnly recorded in a secret German report. Jews were not allowed out after eight in the evening, and their radios were taken away. By the end of the month, food was rationed.\n\n30 September was the first anniversary of the Munich Agreement. [[link:read-it-and-pass-it-on-1939]]The underground[[/link]] called on people not to take the tram that day.\n\nThat morning Prague walked to work. The trams ran as usual, [[b]]one after another, almost all of them empty.[[/b]]\n\nThe occupiers needed an explanation. The Czechs, they said, were not taking the tram because they did not want to sit with Jews.\n\nWhat the organisers had wanted to know was something else: whether anyone was listening to them. Now they knew.",
+      "cz": "1. září [[link:going-on-a-trip-1939]]vlak neodjel[[/link]], protože se zavřela hranice. A hranice se zavřela, protože zase začala válka.\n\nRok předtím Hitler říkal, že Sudety jsou jeho [[link:peace-for-our-time-1938]]poslední územní požadavek[[/link]] v Evropě. Potom si vzal Prahu. [[b]]Teď měl ještě jeden.[[/b]] Chtěl Gdaňsk a koridor přes Polsko. Polsko odmítlo.\n\nToho dne brzy ráno vtrhla německá armáda do Polska. Dopoledne mluvil Hitler v Říšském sněmu a při té příležitosti dal další ujištění:\n\n[[quote:0]]\n\nPražská Národní politika se toho dne o válce nezmínila. Když šla do tisku, zpráva ještě nedorazila. Zato otiskla nařízení: zatemnit.\n\nI gestapo toho dne vyrazilo. Stejně jako v březnu mělo [[link:the-list-in-the-briefcase-1939]]seznamy[[/link]]. Novináři, spisovatelé, malíři, důstojníci, kněží, sokolové: v celé zemi odvedli víc než tisíc lidí. Nic neudělali. [[b]]Byli to rukojmí, aby se ostatní Češi nehýbali.[[/b]]\n\n[[link:the-list-in-the-briefcase-1939]]Peroutku[[/link]] odvedli podruhé. Odvedli i [[link:those-who-left-1939]]senátorku Plamínkovou[[/link]]. [[link:then-call-them-robots-1921]]Josefa Čapka[[/link]] zatkli na venkově, v Želivě. V březnu si gestapo přišlo pro [[link:sorry-about-your-christmas-1938]]jeho bratra[[/link]], o tři měsíce pozdě. Tentokrát si odvedlo Josefa.\n\n[[b]]A přece se tohle město války nebálo.[[/b]] Toho roku byl v Praze americký diplomat George Kennan:\n\n[[quote:1]]\n\nMnozí Češi věřili, že bude za pár měsíců po všem. Německo prohraje a republika se vrátí. Praha držela celým srdcem s Polskem a začala dokonce mluvit s polským přízvukem:\n\n[[quote:2]]\n\n3. září vyhlásily Británie a Francie Německu válku. Chamberlain, který si před rokem přivezl domů „[[link:peace-for-our-time-1938]]mír pro naši dobu[[/link]]“, řekl v rozhlase:\n\n[[quote:3]]\n\n[[b]]Loni za Československo bojovat nechtěli. Letos kvůli Polsku vyhlásili válku.[[/b]] Vyhlásit ji byla jedna věc, bojovat druhá. Minulá válka byla příliš strašná a Britové ani Francouzi ji nechtěli zažít znovu.\n\nBritská letadla létala nad Německo a shazovala většinou letáky, jen první noc přes šest milionů. Stálo v nich, že tahle válka je úplně zbytečná:\n\n[[quote:4]]\n\nSudety, loni odevzdané, se letos ocitly na letáku, aby bylo vidět, jak byla Británie rozumná.\n\nFrancouzská armáda překročila hranici, ušla pár kilometrů, zastavila se a později se zase vrátila. 17. září vstoupila do Polska z východu sovětská vojska. Ve Varšavě lidé převraceli tramvaje, aby zastavili tanky. Koncem měsíce město kapitulovalo. Polsko chybělo na mapě 123 let, na dvacet let se vrátilo, a teď zase zmizelo.\n\nPražské noci potemněly. Taxikáři tvrdili, že není vidět na cestu, a brali si víc peněz, což bylo s vážnou tváří zaznamenáno v tajném německém hlášení. Židé nesměli po osmé večer ven a přišli o rádia. Koncem měsíce bylo jídlo na lístky.\n\n30. září uplynul rok od Mnichovské dohody. [[link:read-it-and-pass-it-on-1939]]Podzemí[[/link]] vyzvalo lidi, aby ten den nejezdili tramvají.\n\nToho rána šla Praha do práce pěšky. Tramvaje jezdily jako jindy, [[b]]jedna za druhou, skoro všechny prázdné.[[/b]]\n\nOkupanti to museli nějak vysvětlit. Češi prý nejezdí tramvají proto, že nechtějí sedět vedle Židů.\n\nOrganizátoři chtěli vědět něco jiného: jestli je někdo poslouchá. Teď to věděli.",
+      "zh": "9月1日，[[link:going-on-a-trip-1939]]火车没有开[[/link]]，是因为边境关了。边境关了，是因为战争又开始了。\n\n一年前，希特勒说，苏台德是他在欧洲的[[link:peace-for-our-time-1938]]最后一个领土要求[[/link]]。后来，他拿走了布拉格。[[b]]现在，又多了一个。[[/b]]他要但泽，还要一条穿过波兰的通道。波兰没有答应。\n\n这天凌晨，德国军队开进了波兰。上午，希特勒在国会演讲，顺便又作了一个保证：\n\n[[quote:0]]\n\n布拉格当天的《民族政治报》没有提到开战，付印的时候，消息还没有到。报上倒是登了一条命令：灯火管制。\n\n盖世太保也在这一天出动了。和3月一样，他们手里拿着[[link:the-list-in-the-briefcase-1939]]名单[[/link]]。记者、作家、画家、军官、神父和索科尔会员，全国被抓走了一千多人。他们并没有做什么。[[b]]他们是人质，好让其他捷克人不敢乱动。[[/b]]\n\n[[link:the-list-in-the-briefcase-1939]]佩劳特卡[[/link]]又一次被带走了，参议员[[link:those-who-left-1939]]普拉明科娃[[/link]]也被带走了。[[link:then-call-them-robots-1921]]约瑟夫·恰佩克[[/link]]是在乡下的热利夫被捕的。3月，盖世太保来抓[[link:sorry-about-your-christmas-1938]]他的弟弟[[/link]]，晚了三个月。这一次，他们带走了哥哥。\n\n[[b]]可是，这座城市并不害怕打仗。[[/b]]那一年，美国外交官乔治·凯南就在布拉格：\n\n[[quote:1]]\n\n许多捷克人以为，这场仗几个月就能打完，德国会输，共和国就会回来。布拉格人一心向着波兰，连说话都带上了波兰腔：\n\n[[quote:2]]\n\n9月3日，英国和法国向德国宣战。一年前带回“[[link:peace-for-our-time-1938]]我们这个时代的和平[[/link]]”的张伯伦，在广播里说：\n\n[[quote:3]]\n\n[[b]]去年，他们不肯为捷克斯洛伐克打仗。今年，他们为波兰宣了战。[[/b]]宣战归宣战，仗却没怎么打。上一次大战太惨了，英国人和法国人，谁也不想再来一次。\n\n英国飞机飞到德国上空，扔下去的多半是传单，头一夜就撒了六百多万张。上面说，这场仗完全没有必要：\n\n[[quote:4]]\n\n去年让出去的苏台德，今年印在了传单上，用来说明英国有多讲道理。\n\n法国军队越过边境，走了几公里，停下来，后来又退了回去。9月17日，苏联军队也从东边开进了波兰。华沙人把电车推翻在街上，挡住坦克。月底，华沙投降了。波兰从地图上消失了123年，回来了20年，现在又不见了。\n\n布拉格的夜晚黑了下来。出租车司机说天黑看不清路，要多收钱，这件事认真地写进了德国人的秘密报告。犹太人晚上八点以后不许出门，收音机也被收走了。到了月底，买吃的要凭票。\n\n9月30日，慕尼黑协定签订满一年。[[link:read-it-and-pass-it-on-1939]]地下组织[[/link]]号召大家，这一天不坐电车。\n\n那天早上，布拉格人走路去上班。电车照常开，[[b]]一辆接一辆，几乎都是空的。[[/b]]\n\n占领当局总得给个说法。他们说，捷克人不坐电车，是因为不愿意和犹太人坐在一起。\n\n组织者想知道的，其实是另一件事：他们说的话，有没有人听。现在，他们知道了。",
+      "de": "Am 1. September [[link:going-on-a-trip-1939]]fuhr der Zug nicht ab[[/link]], weil die Grenze geschlossen war. Die Grenze war geschlossen, weil wieder Krieg war.\n\nEin Jahr zuvor hatte Hitler gesagt, das Sudetenland sei seine [[link:peace-for-our-time-1938]]letzte territoriale Forderung[[/link]] in Europa. Dann nahm er sich Prag. [[b]]Jetzt gab es noch eine.[[/b]] Er wollte Danzig und einen Korridor durch Polen. Polen lehnte ab.\n\nAm frühen Morgen dieses Tages marschierte die deutsche Armee in Polen ein. Am Vormittag sprach Hitler im Reichstag und gab bei der Gelegenheit gleich eine weitere Zusicherung:\n\n[[quote:0]]\n\nDie Prager Národní politika erwähnte an diesem Tag den Krieg nicht. Als sie in Druck ging, war die Nachricht noch nicht da. Dafür druckte sie eine Anordnung: Verdunkelung.\n\nAuch die Gestapo rückte an diesem Tag aus. Wie im März hatte sie [[link:the-list-in-the-briefcase-1939]]Listen[[/link]] dabei. Journalisten, Schriftsteller, Maler, Offiziere, Priester, Mitglieder des Sokol: Im ganzen Land wurden über tausend Menschen abgeholt. Sie hatten nichts getan. [[b]]Sie waren Geiseln, damit die anderen Tschechen stillhielten.[[/b]]\n\n[[link:the-list-in-the-briefcase-1939]]Peroutka[[/link]] wurde zum zweiten Mal abgeholt, auch die [[link:those-who-left-1939]]Senatorin Plamínková[[/link]]. [[link:then-call-them-robots-1921]]Josef Čapek[[/link]] wurde auf dem Land verhaftet, in Želiv. Im März war die Gestapo zu [[link:sorry-about-your-christmas-1938]]seinem Bruder[[/link]] gekommen, drei Monate zu spät. Diesmal nahm sie Josef mit.\n\n[[b]]Und doch hatte diese Stadt keine Angst vor dem Krieg.[[/b]] In jenem Jahr war der amerikanische Diplomat George Kennan in Prag:\n\n[[quote:1]]\n\nViele Tschechen glaubten, in ein paar Monaten sei alles vorbei. Deutschland werde verlieren und die Republik zurückkehren. Prag hielt von ganzem Herzen zu Polen und fing sogar an, mit polnischem Akzent zu reden:\n\n[[quote:2]]\n\nAm 3. September erklärten Großbritannien und Frankreich Deutschland den Krieg. Chamberlain, der ein Jahr zuvor mit dem „[[link:peace-for-our-time-1938]]Frieden für unsere Zeit[[/link]]“ heimgekehrt war, sagte im Radio:\n\n[[quote:3]]\n\n[[b]]Voriges Jahr wollten sie nicht für die Tschechoslowakei kämpfen. Dieses Jahr erklärten sie wegen Polen den Krieg.[[/b]] Ihn zu erklären war das eine, ihn zu führen das andere. Der letzte Krieg war zu schrecklich gewesen, und weder Briten noch Franzosen wollten ihn noch einmal erleben.\n\nBritische Flugzeuge flogen über Deutschland und warfen meist Flugblätter ab, allein in der ersten Nacht über sechs Millionen. Dieser Krieg, stand darauf, sei völlig unnötig:\n\n[[quote:4]]\n\nDas Sudetenland, voriges Jahr hergegeben, stand dieses Jahr auf einem Flugblatt, um zu zeigen, wie vernünftig Großbritannien gewesen war.\n\nDie französische Armee überschritt die Grenze, ging ein paar Kilometer weit, blieb stehen und zog sich später wieder zurück. Am 17. September marschierten sowjetische Truppen von Osten in Polen ein. In Warschau stürzten die Menschen Straßenbahnen um, um die Panzer aufzuhalten. Ende des Monats kapitulierte die Stadt. 123 Jahre lang hatte Polen auf der Landkarte gefehlt, zwanzig Jahre war es wieder da gewesen, nun war es erneut verschwunden.\n\nDie Prager Nächte wurden dunkel. Taxifahrer sagten, man sehe die Straße nicht, und verlangten mehr Geld, was mit allem Ernst in einem geheimen deutschen Bericht festgehalten wurde. Juden durften nach acht Uhr abends nicht mehr hinaus, und man nahm ihnen die Radios weg. Ende des Monats gab es Lebensmittel nur noch auf Marken.\n\nAm 30. September jährte sich das Münchner Abkommen zum ersten Mal. [[link:read-it-and-pass-it-on-1939]]Der Untergrund[[/link]] rief dazu auf, an diesem Tag nicht Straßenbahn zu fahren.\n\nAn jenem Morgen ging Prag zu Fuß zur Arbeit. Die Straßenbahnen fuhren wie immer, [[b]]eine nach der anderen, fast alle leer.[[/b]]\n\nDie Besatzer brauchten eine Erklärung. Die Tschechen, sagten sie, führen nicht Straßenbahn, weil sie nicht neben Juden sitzen wollten.\n\nDie Organisatoren hatten etwas anderes wissen wollen: ob ihnen jemand zuhörte. Jetzt wussten sie es."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I have solemnly assured them, and I repeat it, that we ask nothing of those Western States and never will ask anything.",
+          "cz": "Slavnostně jsem je ujistil a opakuji to: od těchto západních států nic nežádáme a nikdy nic žádat nebudeme.",
+          "zh": "我郑重地向他们保证过，现在再说一遍：我们对这些西方国家什么也不要求，以后也永远不会要求。",
+          "de": "Ich habe es ihnen feierlich versichert und wiederhole es: Wir fordern von diesen Weststaaten nichts und werden nie etwas von ihnen fordern."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, speech in the Reichstag, 1 September 1939",
+          "cz": "Adolf Hitler, projev v Říšském sněmu, 1. září 1939",
+          "zh": "阿道夫·希特勒，国会演讲，1939年9月1日",
+          "de": "Adolf Hitler, Rede vor dem Reichstag, 1. September 1939 (nach der englischen Übersetzung)"
+        }
+      },
+      {
+        "text": {
+          "en": "Just as they once waited for a world war to free them from Austrian rule, the Czechs are now again placing their hopes in a war to restore their political freedom. There is probably no country in Europe where war, and war as soon as possible, is wished for more spontaneously than in the Protectorate of Bohemia and Moravia.",
+          "cz": "Právě tak jako očekávali světovou válku, aby je osvobodila z rakouského panství, vkládají nyní Češi znovu své naděje do války, aby jim obnovila politickou svobodu. Neexistuje pravděpodobně žádná evropská země, kde by si přáli válku – a to válku v co nejkratší době – spontánněji nežli v Protektorátu Čechy a Morava.",
+          "zh": "当年，捷克人盼着世界大战把他们从奥地利的统治下解放出来。现在，他们又把希望寄托在战争上，盼它带回政治自由。欧洲大概没有哪个国家，像波希米亚和摩拉维亚保护国这样自发地盼望战争，而且盼它越快越好。",
+          "de": "So wie sie einst auf einen Weltkrieg warteten, der sie von der österreichischen Herrschaft befreien sollte, setzen die Tschechen ihre Hoffnung nun wieder auf einen Krieg, der ihnen die politische Freiheit zurückgibt. Es gibt wohl kein Land in Europa, in dem man sich den Krieg, und zwar so bald wie möglich, spontaner wünscht als im Protektorat Böhmen und Mähren."
+        },
+        "attribution": {
+          "en": "George F. Kennan, American diplomat in Prague, 1939 (translated from the Czech)",
+          "cz": "George F. Kennan, americký diplomat v Praze, 1939",
+          "zh": "乔治·凯南，美国驻布拉格外交官，1939年",
+          "de": "George F. Kennan, amerikanischer Diplomat in Prag, 1939 (aus dem Tschechischen)"
+        }
+      },
+      {
+        "text": {
+          "en": "When war broke out between Poland and Germany, the people of Prague began to rename streets, things, people and everything possible after the Polish fashion. The German army was called the tin circus, Hitler the loony on the loose, Hácha the signing grandpa, and the radio the lying box.",
+          "cz": "Když vzplanula válka mezi Polskem a Německem, začali pražáci přejmenovávati ulice, věci, lidi a všechno možné po polském vzoru. Tak se německé armádě říkalo cirkus plechówy, Hitlerovi cwok na swobódě, Háchovi děda podpisówy, radiu se říkalo kysna prolhána atd.",
+          "zh": "波兰和德国一开战，布拉格人就开始照着波兰话的样子，给街道、东西、人，什么都改了名字。德国军队叫“铁皮马戏团”，希特勒叫“放出来的疯子”，哈卡叫“签字老爷爷”，收音机叫“撒谎匣子”。",
+          "de": "Als der Krieg zwischen Polen und Deutschland ausbrach, begannen die Prager, Straßen, Dinge, Leute und alles Mögliche nach polnischem Muster umzubenennen. Die deutsche Armee hieß Blechzirkus, Hitler der freigelassene Spinner, Hácha der Unterschriftenopa und das Radio die Lügenkiste."
+        },
+        "attribution": {
+          "en": "From a collection of jokes from the occupation, The Protectorate Laughs",
+          "cz": "Ze sbírky vtipů z okupace Protektorát se směje",
+          "zh": "占领时期笑话集《保护国在笑》",
+          "de": "Aus der Witzsammlung der Besatzungszeit Das Protektorat lacht"
+        }
+      },
+      {
+        "text": {
+          "en": "You can imagine what a bitter blow it is to me that all my long struggle to win peace has failed.",
+          "cz": "Dovedete si představit, jaká je to pro mne trpká rána, že celý můj dlouhý boj o mír selhal.",
+          "zh": "你们可以想象，我为争取和平奋斗了这么久，结果全都失败了，这对我是多么沉重的打击。",
+          "de": "Sie können sich vorstellen, welch bitterer Schlag es für mich ist, dass mein ganzes langes Ringen um den Frieden gescheitert ist."
+        },
+        "attribution": {
+          "en": "Neville Chamberlain, radio address, 3 September 1939",
+          "cz": "Neville Chamberlain, projev v rozhlase, 3. září 1939",
+          "zh": "内维尔·张伯伦，广播讲话，1939年9月3日",
+          "de": "Neville Chamberlain, Rundfunkansprache, 3. September 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "Germany was in no way threatened or deprived of justice. Was she not allowed to re-enter the Rhineland, to achieve the Anschluss, and to take back the Sudeten Germans in peace?",
+          "cz": "Německo nebylo nijak ohroženo ani se mu nestala křivda. Copak mu nebylo dovoleno vrátit se do Porýní, uskutečnit anšlus a v míru si vzít zpátky sudetské Němce?",
+          "zh": "德国没有受到任何威胁，也没有受到不公正的对待。重新进驻莱茵兰，德奥合并，把苏台德的德国人要回去，哪一件不是让德国和平地办成了？",
+          "de": "Deutschland war in keiner Weise bedroht, noch wurde ihm Unrecht getan. Durfte es nicht wieder ins Rheinland einrücken, den Anschluss vollziehen und die Sudetendeutschen in Frieden zurückholen?"
+        },
+        "attribution": {
+          "en": "“Warning: A Message from Great Britain”, leaflet dropped over Germany from the night of 3 September 1939",
+          "cz": "„Varování. Velká Británie německému lidu“, leták shazovaný nad Německem od noci 3. září 1939",
+          "zh": "传单《警告：英国致德国人民》，1939年9月3日夜起撒在德国上空",
+          "de": "„Warnung. Großbritannien an das deutsche Volk“, Flugblatt, ab der Nacht des 3. September 1939 abgeworfen (nach der englischen Fassung)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "vila-bratri-capku",
+        "relation": {
+          "en": "Josef Čapek’s home; he was arrested in the country on 1 September",
+          "cz": "Domov Josefa Čapka, zatčeného 1. září na venkově",
+          "zh": "约瑟夫·恰佩克的家，9月1日他在乡下被捕",
+          "de": "Das Zuhause von Josef Čapek, der am 1. September auf dem Land verhaftet wurde"
+        }
+      },
+      {
+        "slug": "muzeum-mhd",
+        "relation": {
+          "en": "Prague’s old trams, kept in a 1909 depot",
+          "cz": "Staré pražské tramvaje ve vozovně z roku 1909",
+          "zh": "布拉格的老电车，停在1909年的车库里",
+          "de": "Die alten Prager Straßenbahnen in einem Depot von 1909"
+        }
+      }
+    ],
+    "images": [
+      "/history/empty-trams-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "September 1939. Left: Warsaw after the siege, a tram overturned as a barricade against the tanks. Right: Prague, 30 September, the trams run empty and people walk to work.",
+        "cz": "Září 1939. Vlevo Varšava po obléhání, tramvaj převrácená jako barikáda proti tankům. Vpravo Praha 30. září, tramvaje jezdí prázdné a lidé jdou do práce pěšky.",
+        "zh": "1939年9月。左：围城之后的华沙，推翻的电车曾是挡坦克的路障。右：9月30日的布拉格，电车空着开过，人们走路去上班。",
+        "de": "September 1939. Links: Warschau nach der Belagerung, eine Straßenbahn, umgestürzt als Barrikade gegen die Panzer. Rechts: Prag am 30. September, die Bahnen fahren leer, und die Menschen gehen zu Fuß zur Arbeit."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Invasion_of_Poland",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Chamberlain’s speech, 3 September 1939",
+          "description": {
+            "en": "The British declaration of war, sound and transcript, in English (YouTube)",
+            "cz": "Britské vyhlášení války, zvuk a přepis, anglicky (YouTube)",
+            "zh": "英国宣战的广播原声，带文字，英语（YouTube）",
+            "de": "Die britische Kriegserklärung, Ton und Text, auf Englisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=t2qlZHW-fDI"
+        },
+        {
+          "label": "Warning: A Message from Great Britain",
+          "description": {
+            "en": "The whole leaflet, as read into the record of the House of Commons (Hansard)",
+            "cz": "Celý leták v záznamu britské Dolní sněmovny, anglicky (Hansard)",
+            "zh": "传单全文，收在英国下议院的记录里，英语",
+            "de": "Das ganze Flugblatt im Protokoll des Unterhauses, auf Englisch (Hansard)"
+          },
+          "url": "https://api.parliament.uk/historic-hansard/commons/1939/sep/07/a-message-from-great-britain"
+        },
+        {
+          "label": "Phoney War",
+          "description": {
+            "en": "The war that was declared and hardly fought (Wikipedia)",
+            "cz": "Válka, která se vyhlásila a skoro nevedla (Wikipedie, anglicky)",
+            "zh": "宣了战却几乎没打的“假战争”（维基百科）",
+            "de": "Der erklärte und kaum geführte Krieg (Wikipedia)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Phoney_War"
+        },
+        {
+          "label": "Akce Albrecht I.",
+          "description": {
+            "en": "The arrests of 1 September, in Czech (Wikipedia)",
+            "cz": "Zatýkání 1. září (Wikipedie)",
+            "zh": "9月1日的大逮捕，捷克语（维基百科）",
+            "de": "Die Verhaftungen vom 1. September, auf Tschechisch (Wikipedia)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Akce_Albrecht_I."
+        },
+        {
+          "label": "Protektorát se směje",
+          "description": {
+            "en": "The jokes of the occupation, in Czech",
+            "cz": "Vtipy z doby okupace",
+            "zh": "占领时期的笑话集，捷克语",
+            "de": "Die Witze der Besatzungszeit, auf Tschechisch"
+          },
+          "url": "https://www.praguecoldwar.cz/protektorat_se_smeje.htm"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

@@ -50001,6 +50001,48 @@ Ab 1929 gehörte der Keller dem Befreiten Theater von Jiří Voskovec und Jan We
 🎁 Bonus: Sein Zuhause verdankt das Theater einem Unglück. Am Morgen des 25. März 1927 stürzte das Eckhaus nebenan plötzlich ein. Die Nováks bauten an seiner Stelle an, und es zeigte sich, dass der Boden aus Sand bestand. Die Bauleute gruben ihn aus und verwendeten ihn für den Neubau. Zurück blieb ein sehr großes Loch, und in das Loch setzten sie ein Theater.`,
     },
   },
+  {
+    slug: 'dum-casopisu-v-boj',
+    name: 'Birthplace of the Magazine V boj',
+    localizedNames: { cz: 'Dům časopisu V boj', zh: '《投入战斗》杂志诞生地', de: 'Geburtshaus der Zeitschrift V boj' },
+    labels: ['world-wars', 'monument', 'house'],
+    rarity: 'rare',
+    xpReward: 20,
+    coordinates: { lat: 50.07426040251028, lng: 14.442258026106964 },
+    district: 'Praha 2',
+    quarter: 'Vinohrady',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Josef_%C5%A0kalda',
+    description: {
+      en: `Budečská 14 is an ordinary apartment house on an ordinary Vinohrady street, and you could walk past it every day without looking up. In March 1939 a handful of men swore an oath in a flat here and started a magazine. It was one of the most dangerous things in Prague to have in your bag.
+
+The flat belonged to Josef Škalda. He had trained as a tailor, joined the French Foreign Legion in 1914, fought in Algeria and Morocco, and later served in the Prague police. By 1939 he was retired. On 15 March, the day the German army marched in, he called his friends together, most of them former soldiers. The magazine was named V boj, Into Battle, after a paper of the Czechoslovak legions. It was run off on duplicating machines that moved from flat to flat every week or two, and this one took its turn. Railwaymen carried the copies across the country, and readers passed them on.
+
+On 10 November 1939 Škalda was stopped on Wenceslas Square with parcels of the latest issue. An informer had given him away. He drew a revolver, but it misfired. He was beheaded in Berlin on 23 January 1942. By then others had taken over the duplicator, and the magazine went on appearing until 1941. A plaque with his portrait marks the house.
+
+🎁 Bonus: The magazine carried the motto from the president’s flag, “Pravda vítězí”, truth prevails, with one letter added: “Pravda zvítězí”, truth will prevail. In 1939 the present tense was hard to defend.`,
+      cz: `Budečská 14 je obyčejný činžovní dům v obyčejné vinohradské ulici a dá se kolem něj chodit každý den, aniž by člověk zvedl hlavu. V březnu 1939 tu v jednom bytě složilo několik mužů přísahu a založilo časopis. Mít ho v tašce patřilo k nejnebezpečnějším věcem v Praze.
+
+Byt patřil Josefu Škaldovi. Vyučil se krejčím, v roce 1914 vstoupil do francouzské cizinecké legie, bojoval v Alžírsku a Maroku a později sloužil u pražské policie. V roce 1939 už byl v penzi. 15. března, v den, kdy přišla německá armáda, svolal přátele, většinou bývalé vojáky. Časopis dostal jméno V boj, podle listu československých legií. Rozmnožoval se na cyklostylech, které se každý týden nebo dva stěhovaly z bytu do bytu, a řada přišla i na tento. Železničáři rozváželi výtisky po celé zemi a čtenáři si je podávali dál.
+
+10. listopadu 1939 zastavilo gestapo Škaldu na Václavském náměstí s balíky nejnovějšího čísla. Udal ho konfident. Vytáhl revolver, ale rána nevyšla. 23. ledna 1942 byl v Berlíně sťat. To už cyklostyl převzali jiní a časopis vycházel dál až do roku 1941. Dům připomíná pamětní deska s jeho portrétem.
+
+🎁 Bonus: Časopis nesl heslo z prezidentské vlajky „Pravda vítězí“, jen s jedním písmenem navíc: „Pravda zvítězí“. V roce 1939 se přítomný čas hájil těžko.`,
+      zh: `布杰茨卡街14号是一栋普通的公寓楼，在维诺赫拉迪一条普通的街上，天天路过也未必会抬头看一眼。1939年3月，几个男人在楼里的一间公寓宣了誓，办起一份杂志。那时候在布拉格，包里装着这份杂志，是件会要命的事。
+
+公寓的主人叫约瑟夫·什卡尔达。他学过裁缝，1914年加入法国外籍兵团，在阿尔及利亚和摩洛哥打过仗，后来在布拉格当警察，1939年已经退休。3月15日德军进城，他当天就把朋友们叫到家里，来的大多是老兵。杂志取名《投入战斗》，借用的是捷克斯洛伐克军团一份报纸的名字。油印机每隔一两个星期就换一间公寓，这里也轮到过。铁路工人把杂志带到全国，读者看完再传给下一个人。
+
+1939年11月10日，什卡尔达带着几包刚印好的杂志，在瓦茨拉夫广场被盖世太保拦住。有人告了密。他拔出左轮手枪，枪却没有打响。1942年1月23日，他在柏林被斩首。那时候，油印机早已由别人接手，杂志一直办到了1941年。如今楼上有一块铭牌，刻着他的头像。
+
+🎁 彩蛋：总统旗上的格言是“Pravda vítězí”，真理必胜。这份杂志把它印在封面上，还加了一个字母：“Pravda zvítězí”，真理将会胜利。1939年，要说真理正在取胜，实在说不出口。`,
+      de: `Die Budečská 14 ist ein gewöhnliches Mietshaus in einer gewöhnlichen Straße in Vinohrady, an dem man jeden Tag vorbeigehen kann, ohne den Kopf zu heben. Im März 1939 legte hier in einer Wohnung eine Handvoll Männer einen Eid ab und gründete eine Zeitschrift. Sie in der Tasche zu haben, gehörte zum Gefährlichsten, was man in Prag tun konnte.
+
+Die Wohnung gehörte Josef Škalda. Er hatte Schneider gelernt, war 1914 in die französische Fremdenlegion eingetreten, hatte in Algerien und Marokko gekämpft und später bei der Prager Polizei gedient. 1939 war er schon pensioniert. Am 15. März, dem Tag des deutschen Einmarschs, rief er seine Freunde zusammen, die meisten ehemalige Soldaten. Die Zeitschrift hieß V boj, In den Kampf, nach einem Blatt der tschechoslowakischen Legionen. Gedruckt wurde sie auf Vervielfältigungsapparaten, die alle ein, zwei Wochen in eine andere Wohnung umzogen, und auch diese kam an die Reihe. Eisenbahner brachten die Hefte durchs ganze Land, und die Leser gaben sie weiter.
+
+Am 10. November 1939 hielt die Gestapo Škalda auf dem Wenzelsplatz an, mit Paketen der neuesten Nummer. Ein Spitzel hatte ihn verraten. Er zog einen Revolver, doch der Schuss ging nicht los. Am 23. Januar 1942 wurde er in Berlin enthauptet. Da hatten längst andere den Apparat übernommen, und die Zeitschrift erschien weiter bis 1941. Am Haus erinnert eine Gedenktafel mit seinem Porträt an ihn.
+
+🎁 Bonus: Die Zeitschrift trug den Wahlspruch der Präsidentenflagge, „Pravda vítězí“, die Wahrheit siegt, mit einem Buchstaben mehr: „Pravda zvítězí“, die Wahrheit wird siegen. 1939 ließ sich die Gegenwartsform schwer verteidigen.`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

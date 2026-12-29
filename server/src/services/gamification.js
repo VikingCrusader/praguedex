@@ -418,6 +418,24 @@ const MUSIC_SLUGS = [
   "estates-theatre",
   "dum-u-zlateho-jednorozce-lazenska",
 ];
+// Into Battle: the resistance at home from 1939 (students, clerks, a writer, the
+// radio men). The paratroopers of 1942 are Operation Anthropoid, the rising of
+// 1945 Barricades in May. Add new cards of the occupation when they fit (user, 2026-12-29).
+const HOME_RESISTANCE_SLUGS = [
+  "hlavkova-kolej",
+  "kampus-albertov",
+  "kasarna-ruzyne",
+  "palac-ymca",
+  "ministerstvo-financi",
+  "dum-casopisu-v-boj",
+  "pomnik-hrdinum-jinonickeho-akcizu",
+  "vila-vladislava-vancury",
+  "svedske-velvyslanectvi",
+  "petschek-palace-1782567720752",
+  "pankrc-prison-1782564726175",
+  "na-valech-1782498423159",
+  "memorial-of-the-second-resistance-movement-1782425088643",
+];
 // Operation Anthropoid (1942): the attack, the crypt, the Gestapo and the reprisals.
 const ANTHROPOID_SLUGS = [
   "heydrich-assassination-site",
@@ -1736,6 +1754,29 @@ export const ACHIEVEMENTS = [
     difficulty: "hard",
     check: (stats) => done(WAR_CHILDREN(stats)),
     progress: WAR_CHILDREN,
+  },
+  {
+    id: "into_battle",
+    icon: "📰",
+    name: "Into Battle",
+    name_cz: "V boj",
+    name_zh: "投入战斗",
+    name_de: "In den Kampf",
+    flavor: "They had a duplicator, a transmitter, and neighbours who kept quiet.",
+    flavor_cz: "Měli cyklostyl, vysílačku a sousedy, kteří mlčeli.",
+    flavor_zh: "他们有一台油印机、一部电台，和守口如瓶的邻居。",
+    flavor_de: "Sie hatten einen Vervielfältiger, ein Funkgerät und Nachbarn, die schwiegen.",
+    description: "Check in at these 13 places: Hlávka College, Albertov Campus, Ruzyně Barracks, YMCA Palace, Ministry of Finance, Birthplace of the Magazine V boj, Monument to the Heroes of the Jinonice Excise House, Vladislav Vančura Villa, Swedish Embassy, Petschek Palace, Pankrác Prison, Czech Ministry of Defence Building and Memorial of the Second Resistance Movement.",
+    description_cz: "Přihlaste se na těchto 13 místech: Hlávkova kolej, Kampus Albertov, Kasárna Ruzyně, Palác YMCA, Ministerstvo financí, Dům časopisu V boj, Pomník hrdinům z jinonického akcízu, Vila Vladislava Vančury, Švédské velvyslanectví, Petschkův palác, Vazební věznice Praha Pankrác, Budova Ministerstva obrany ČR a Památník obětí a vítězů druhého odboje na Klárově.",
+    description_zh: "打卡以下13个地点：赫拉夫卡学生公寓、阿尔贝托夫校区、鲁济涅兵营、YMCA宫、财政部、《投入战斗》杂志诞生地、伊诺尼采关税站英雄纪念碑、瓦迪斯拉夫·万楚拉别墅、瑞典大使馆、佩切克宫(前布拉格盖世太保总部)、潘克拉茨监狱、捷克国防部大楼和二战抵抗运动纪念碑。",
+    description_de: "Checke an diesen 13 Orten ein: Hlávka-Kolleg, Campus Albertov, Kaserne Ruzyně, Palais YMCA, Finanzministerium, Geburtshaus der Zeitschrift V boj, Denkmal für die Helden des Akzisehauses Jinonice, Vladislav-Vančura-Villa, Schwedische Botschaft, Palais Petschek, Gefängnis Pankratz, Verteidigungsministerium und Denkmal des Zweiten Widerstands.",
+    difficulty: "hard",
+    check: ({ checkedSlugs }) => HOME_RESISTANCE_SLUGS.every((slug) => checkedSlugs.includes(slug)),
+    progress: ({ checkedSlugs }) => ({
+      current: HOME_RESISTANCE_SLUGS.filter((slug) => checkedSlugs.includes(slug)).length,
+      target: HOME_RESISTANCE_SLUGS.length,
+      slugs: HOME_RESISTANCE_SLUGS,
+    }),
   },
   {
     id: "operation_anthropoid",

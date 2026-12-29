@@ -94,4 +94,7 @@ export const BACKGROUND_HOSTS = {
   // Chimneys and Song (1848–1918)
   'who-was-austria-fighting-1859': ['the-mayor-who-spoke-czech-1861', 'beginning-to-finish-1859'],
   'what-happened-in-russia-1917': ['czechs-on-both-sides-1917', 'even-the-bells-1918'],
+
+  // Occupation and resistance (1938–1945)
+  'gestapo-and-ss-1939': ['the-list-in-the-briefcase-1939'],
 };

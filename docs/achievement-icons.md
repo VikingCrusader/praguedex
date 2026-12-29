@@ -632,3 +632,9 @@ children_of_prague: a soldier's soft grey-blue field cap of the First World War,
 ```
 made_in_prague: one giant shiny brass snap fastener (a round metal press stud with a small round knob in the middle), large and filling most of the square, lying flat like a round town square; on top of it stands a tiny complete factory of red brick with a saw-tooth roof and three tall chimneys puffing cream-coloured smoke; a tiny red and cream tram drives round the rim of the fastener as if on a circular track. The joke: the whole industry of a city fits on one button. No people, no letters, words or numbers anywhere.
 ```
+
+### Group 61: 投入战斗, done (2026-12-29, solemn: use the TONE line; first try, cropped closer round the machine)
+
+```
+into_battle: an old hand-cranked office duplicator of the 1930s, a black machine with a big ink drum and a wooden crank handle, seen from the side, large and filling most of the square, standing on a small kitchen table; a sheet of cream paper with rows of plain grey dashes instead of writing is just coming out of it onto a neat stack; beside it a single small desk lamp with a dark cloth draped over its shade throws a narrow pool of warm gold light on the paper; behind it a night window with the blackout blind pulled down almost to the sill, and in the narrow gap the dark roofs of Prague. No person, no weapon, no flag, no emblem, no letters, words or numbers anywhere.
+```

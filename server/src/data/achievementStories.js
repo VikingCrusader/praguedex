@@ -65,6 +65,29 @@ Nakonec stáli Pražané na obou stranách, jedni bojovali za císaře, druzí p
 Am Ende standen auf beiden Seiten Prager, die einen kämpften für den Kaiser, die anderen gegen ihn. Nach dem Krieg errichtete die Stadt Denkmäler, und die alten Dörfer ringsum taten es auch, jedes für seine eigenen Söhne. Das Denkmal unterhalb des Emmausklosters ließen die Besatzer 1940 abreißen. 1998 stellte Prag es wieder auf, und bis heute legen dort jedes Jahr Menschen Kränze nieder.`,
   },
 
+  into_battle: {
+    en: `In March 1939, on the day the German army arrived, a group of friends met in a flat in Vinohrady and swore an oath. That spring they were running off a magazine on a duplicator. It was called V boj, Into Battle, after a paper of the Czechoslovak legions in the First World War. The first issue came to about 500 copies; by autumn there were thousands. Railwaymen took them out of Prague, and readers were asked to pass them on.
+
+There were many ways to resist. Clerks at the Ministry of Finance formed a group of their own. Leaflets were printed in the YMCA. In a customs house on the edge of the city a handful of men sent more than eight thousand coded messages to London, until the Gestapo found them in October 1941. A lawyer obtained Panamanian papers for people who had to get out.
+
+Many of them passed through the Petschek Palace and Pankrác. Many never came home.`,
+    cz: `V březnu 1939, v den příchodu německé armády, se v jednom vinohradském bytě sešlo pár přátel a složilo přísahu. Na jaře už rozmnožovali na cyklostylu časopis. Jmenoval se V boj, podle listu československých legií z první světové války. První číslo mělo asi 500 výtisků, na podzim jich byly tisíce. Z Prahy je rozváželi železničáři a čtenáři je měli posílat dál.
+
+Vzdorovat se dalo mnoha způsoby. Úředníci ministerstva financí vytvořili vlastní skupinu. V YMCA se tiskly letáky. Z celního domku na okraji města poslala hrstka mužů do Londýna přes osm tisíc šifrovaných zpráv, než je v říjnu 1941 našlo gestapo. Jeden advokát sháněl panamské doklady lidem, kteří museli pryč.
+
+Mnozí z nich prošli Petschkovým palácem a Pankrácí. Mnozí se domů nevrátili.`,
+    zh: `1939年3月，德军进城那天，几个朋友在维诺赫拉迪的一间公寓里宣了誓。那年春天，他们用油印机印出了一本杂志。它叫《投入战斗》，用的是一战时捷克斯洛伐克军团一份刊物的名字。第一期大约印了500份，到秋天已经有几千份。铁路工人把它们带出布拉格，读者看完再传给下一个人。
+
+抵抗有很多种方式。财政部的职员组成了自己的小组。YMCA宫里有人印传单。在城边的一座关税站，几个人向伦敦发出了八千多份密码电报，直到1941年10月被盖世太保找到。还有一位律师，替必须逃走的人弄来了巴拿马证件。
+
+他们当中，许多人进过佩切克宫和潘克拉茨监狱。许多人再也没有回家。`,
+    de: `Im März 1939, am Tag des deutschen Einmarschs, trafen sich ein paar Freunde in einer Wohnung in Vinohrady und legten einen Eid ab. Im Frühjahr vervielfältigten sie schon eine Zeitschrift. Sie hieß V boj, In den Kampf, nach einem Blatt der tschechoslowakischen Legionen im Ersten Weltkrieg. Die erste Nummer hatte etwa 500 Exemplare, im Herbst waren es Tausende. Eisenbahner brachten sie aus Prag hinaus, und die Leser sollten sie weitergeben.
+
+Widerstand hatte viele Formen. Beamte des Finanzministeriums bildeten eine eigene Gruppe. Im YMCA wurden Flugblätter gedruckt. Aus einem Zollhaus am Stadtrand schickte eine Handvoll Männer über achttausend verschlüsselte Meldungen nach London, bis die Gestapo sie im Oktober 1941 fand. Ein Anwalt besorgte panamaische Papiere für Menschen, die fortmussten.
+
+Viele von ihnen kamen durch das Palais Petschek und durch Pankratz. Viele kehrten nicht nach Hause zurück.`,
+  },
+
   operation_anthropoid: {
     en: `On 27 May 1942 two paratroopers sent from London, Jozef Gabčík and Jan Kubiš, waited at a tram bend in Libeň for Reinhard Heydrich's open car. Gabčík's Sten gun jammed; Kubiš's bomb did the job, and Heydrich died of his wounds a week later.
 

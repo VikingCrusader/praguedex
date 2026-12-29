@@ -66188,6 +66188,15 @@ export const historyEvents = [
         }
       },
       {
+        "slug": "pamatnik-rozlouceni",
+        "relation": {
+          "en": "A carriage door with the hands of children and parents on the glass",
+          "cz": "Dveře vagonu, na skle ruce dětí a rodičů",
+          "zh": "一扇车门，玻璃两面是孩子和父母的手",
+          "de": "Eine Wagentür, am Glas die Hände von Kindern und Eltern"
+        }
+      },
+      {
         "slug": "socha-nicholase-wintona",
         "relation": {
           "en": "Winton with two of the children, on Platform 1",

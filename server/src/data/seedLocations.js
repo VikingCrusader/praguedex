@@ -44889,28 +44889,28 @@ Der Ort wurde mit Bedacht gewählt. Ein paar hundert Meter entfernt, vom Bahnhof
 
 Winton was a 29-year-old London stockbroker who, at the end of 1938, came to Prague instead of going skiing in Switzerland. The city was full of refugees from the Sudetenland, which Germany had just taken, many of them Jewish families who could see what was coming. Winton started listing children whose parents wanted them out. Back in London he found British foster families and the £50 guarantee each child needed, and when the Home Office paperwork was too slow he had some of it forged. In Prague the dangerous work was done by Trevor Chadwick and others. Between March and August 1939 eight transports, the first by plane and the rest by train, took 669 children to Britain. Most of them never saw their parents again.
 
-Then Winton said nothing for almost fifty years. In 1988 his wife found a scrapbook in the attic, full of lists and photographs, and the BBC programme That's Life told the story with Winton in the studio audience. Asked whether anyone present owed their life to him, the people all around him stood up. He was knighted in 2003 and received the Czech Order of the White Lion in 2014. The statue, by the sculptor Flor Kent, was unveiled on 1 September 2009, on the day a vintage train full of his "children" and their families set off from here to retrace the journey to London. Vandals stole the bronze glasses three times, the last time for about five years, until a public collection paid the restorer Pavel Schreiber to put them back.
+Then Winton said nothing for almost fifty years. In 1988 his scrapbook, full of lists and photographs, reached the BBC, and the programme That's Life told the story with Winton in the studio audience. Asked whether anyone present owed their life to him, the people all around him stood up. He was knighted in 2003 and received the Czech Order of the White Lion in 2014. The statue, by the sculptor Flor Kent, was unveiled on 1 September 2009, on the day a vintage train full of his "children" and their families set off from here to retrace the journey to London. Vandals stole the bronze glasses three times, the last time for about five years, until a public collection paid the restorer Pavel Schreiber to put them back.
 
 🎁 Bonus: Nicholas Winton died on 1 July 2015, at the age of 106. It was 76 years to the day since one of his trains had left this station with 241 children aboard.`,
       cz: `Na prvním nástupišti pražského hlavního nádraží, mezi dojíždějícími a kufry na kolečkách, stojí v bronzu muž v obleku, vedle něj malý chlapec a holčička, u nohou kufr, a dívá se podél kolejí. Je to Nicholas Winton a v roce 1939 odtud vyjížděly jeho vlaky, které odvezly 669 dětí z dosahu nacistů.
 
 Winton byl devětadvacetiletý londýnský makléř, který na konci roku 1938 místo na lyže do Švýcarska přijel do Prahy. Město bylo plné uprchlíků ze Sudet, které právě zabralo Německo, mezi nimi mnoha židovských rodin, které tušily, co přijde. Winton začal sepisovat děti, které rodiče chtěli dostat pryč. V Londýně pak hledal britské pěstounské rodiny a záruku 50 liber, kterou každé dítě potřebovalo, a když byly papíry z ministerstva vnitra příliš pomalé, nechal některé zfalšovat. Nebezpečnou práci v Praze odvedl Trevor Chadwick a další. Mezi březnem a srpnem 1939 odvezlo osm transportů, první letadlem a ostatní vlakem, 669 dětí do Británie. Většina z nich už své rodiče nikdy neviděla.
 
-Pak Winton skoro padesát let mlčel. V roce 1988 našla jeho žena na půdě album plné seznamů a fotografií a pořad BBC That's Life příběh odvysílal s Wintonem v publiku. Když se moderátorka zeptala, jestli tu je někdo, kdo mu vděčí za život, lidé všude kolem něj vstali. V roce 2003 byl pasován na rytíře a v roce 2014 dostal Řád Bílého lva. Socha od sochařky Flor Kent byla odhalena 1. září 2009, v den, kdy odtud historický vlak plný jeho „dětí“ a jejich rodin vyrazil znovu projet cestu do Londýna. Vandalové bronzové brýle ukradli třikrát, naposledy asi na pět let, než veřejná sbírka zaplatila restaurátorovi Pavlu Schreiberovi, aby je vrátil.
+Pak Winton skoro padesát let mlčel. V roce 1988 se jeho album plné seznamů a fotografií dostalo do BBC a pořad That's Life příběh odvysílal s Wintonem v publiku. Když se moderátorka zeptala, jestli tu je někdo, kdo mu vděčí za život, lidé všude kolem něj vstali. V roce 2003 byl pasován na rytíře a v roce 2014 dostal Řád Bílého lva. Socha od sochařky Flor Kent byla odhalena 1. září 2009, v den, kdy odtud historický vlak plný jeho „dětí“ a jejich rodin vyrazil znovu projet cestu do Londýna. Vandalové bronzové brýle ukradli třikrát, naposledy asi na pět let, než veřejná sbírka zaplatila restaurátorovi Pavlu Schreiberovi, aby je vrátil.
 
 🎁 Bonus: Nicholas Winton zemřel 1. července 2015 ve věku 106 let. Bylo to přesně 76 let ode dne, kdy z tohoto nádraží odjel jeden z jeho vlaků s 241 dětmi.`,
       zh: `在布拉格中央火车站的1号站台，通勤的人群和滚轮行李箱之间，站着一个穿西装的青铜男人，身边是一个小男孩和一个小女孩，脚边放着一只手提箱，他望着铁轨的远方。他就是尼古拉斯·温顿。1939年，他的火车就从这里开出，把669个孩子带离了纳粹的魔爪。
 
 温顿当时是一位29岁的伦敦股票经纪人。1938年底，他没去瑞士滑雪，而是来了布拉格。城里挤满了从苏台德地区逃来的难民，那片地方刚被德国占去，难民中有许多犹太家庭已经看清了接下来会发生什么。温顿开始登记那些父母想送走的孩子。回到伦敦，他为孩子们找英国寄养家庭，筹措每个孩子必需的50英镑担保金；内政部的文件办得太慢时，他干脆让人伪造了一部分。在布拉格，冒险的实际工作由特雷弗·查德威克等人完成。1939年3月到8月间，八批转运，第一批坐飞机，其余坐火车，把669个孩子送到了英国。他们中的大多数，再也没见到自己的父母。
 
-之后，温顿沉默了将近五十年。1988年，他的妻子在阁楼里发现了一本剪贴簿，里面满是名单和照片。英国广播公司的节目《这就是生活》讲述了这个故事，温顿本人就坐在观众席里。主持人问在场有没有人的性命是他救下的，他周围的人全都站了起来。2003年他被封为爵士，2014年获得捷克白狮勋章。这座雕像出自雕塑家弗洛尔·肯特之手，2009年9月1日揭幕，那一天，一列满载他当年救下的“孩子”及其家人的老式列车从这里出发，重走当年去伦敦的路。青铜眼镜被人偷走过三次，最后一次丢了大约五年，直到一次公开募捐出钱，请修复师帕维尔·施赖伯把它装了回去。
+之后，温顿沉默了将近五十年。1988年，他那本满是名单和照片的剪贴簿到了英国广播公司手里，节目《这就是生活》讲述了这个故事，温顿本人就坐在观众席里。主持人问在场有没有人的性命是他救下的，他周围的人全都站了起来。2003年他被封为爵士，2014年获得捷克白狮勋章。这座雕像出自雕塑家弗洛尔·肯特之手，2009年9月1日揭幕，那一天，一列满载他当年救下的“孩子”及其家人的老式列车从这里出发，重走当年去伦敦的路。青铜眼镜被人偷走过三次，最后一次丢了大约五年，直到一次公开募捐出钱，请修复师帕维尔·施赖伯把它装了回去。
 
 🎁 彩蛋：尼古拉斯·温顿于2015年7月1日去世，享年106岁。那一天，正好是他的一列火车载着241个孩子从这个车站出发的76周年。`,
       de: `Auf Gleis 1 des Prager Hauptbahnhofs, zwischen Pendlern und rollenden Koffern, steht ein Mann im Anzug aus Bronze, neben ihm ein kleiner Junge und ein kleines Mädchen, ein Koffer zu seinen Füßen, den Blick die Gleise entlang. Es ist Nicholas Winton, und 1939 fuhren von hier seine Züge ab, die 669 Kinder vor den Nazis in Sicherheit brachten.
 
 Winton war ein 29-jähriger Londoner Börsenmakler, der Ende 1938 nach Prag kam, statt in der Schweiz Ski zu fahren. Die Stadt war voller Flüchtlinge aus dem Sudetenland, das Deutschland gerade an sich gerissen hatte, viele von ihnen jüdische Familien, die ahnten, was kommen würde. Winton begann, Kinder aufzulisten, deren Eltern sie in Sicherheit bringen wollten. Zurück in London fand er britische Pflegefamilien und die Bürgschaft von 50 £, die jedes Kind brauchte, und als die Papiere des Innenministeriums zu langsam kamen, ließ er einen Teil davon fälschen. In Prag erledigten Trevor Chadwick und andere die gefährliche Arbeit. Zwischen März und August 1939 brachten acht Transporte, der erste per Flugzeug, die übrigen per Zug, 669 Kinder nach Großbritannien. Die meisten von ihnen sahen ihre Eltern nie wieder.
 
-Danach schwieg Winton fast fünfzig Jahre lang. 1988 fand seine Frau auf dem Dachboden ein Album voller Listen und Fotos, und die BBC-Sendung That's Life erzählte die Geschichte, mit Winton im Studiopublikum. Auf die Frage, ob jemand im Saal ihm sein Leben verdanke, standen die Menschen rings um ihn auf. 2003 wurde er zum Ritter geschlagen, 2014 erhielt er den tschechischen Orden des Weißen Löwen. Die Statue der Bildhauerin Flor Kent wurde am 1. September 2009 enthüllt, an dem Tag, an dem ein historischer Zug voller seiner „Kinder“ und ihrer Familien von hier aufbrach, um die Reise nach London nachzufahren. Vandalen stahlen die bronzene Brille dreimal, beim letzten Mal für rund fünf Jahre, bis eine öffentliche Sammlung den Restaurator Pavel Schreiber bezahlte, der sie wieder anbrachte.
+Danach schwieg Winton fast fünfzig Jahre lang. 1988 gelangte sein Album voller Listen und Fotos zur BBC, und die Sendung That's Life erzählte die Geschichte, mit Winton im Studiopublikum. Auf die Frage, ob jemand im Saal ihm sein Leben verdanke, standen die Menschen rings um ihn auf. 2003 wurde er zum Ritter geschlagen, 2014 erhielt er den tschechischen Orden des Weißen Löwen. Die Statue der Bildhauerin Flor Kent wurde am 1. September 2009 enthüllt, an dem Tag, an dem ein historischer Zug voller seiner „Kinder“ und ihrer Familien von hier aufbrach, um die Reise nach London nachzufahren. Vandalen stahlen die bronzene Brille dreimal, beim letzten Mal für rund fünf Jahre, bis eine öffentliche Sammlung den Restaurator Pavel Schreiber bezahlte, der sie wieder anbrachte.
 
 🎁 Bonus: Nicholas Winton starb am 1. Juli 2015 im Alter von 106 Jahren. Auf den Tag genau 76 Jahre zuvor hatte einer seiner Züge diesen Bahnhof mit 241 Kindern an Bord verlassen.`,
     },
@@ -50041,6 +50041,48 @@ Die Wohnung gehörte Josef Škalda. Er hatte Schneider gelernt, war 1914 in die 
 Am 10. November 1939 hielt die Gestapo Škalda auf dem Wenzelsplatz an, mit Paketen der neuesten Nummer. Ein Spitzel hatte ihn verraten. Er zog einen Revolver, doch der Schuss ging nicht los. Am 23. Januar 1942 wurde er in Berlin enthauptet. Da hatten längst andere den Apparat übernommen, und die Zeitschrift erschien weiter bis 1941. Am Haus erinnert eine Gedenktafel mit seinem Porträt an ihn.
 
 🎁 Bonus: Die Zeitschrift trug den Wahlspruch der Präsidentenflagge, „Pravda vítězí“, die Wahrheit siegt, mit einem Buchstaben mehr: „Pravda zvítězí“, die Wahrheit wird siegen. 1939 ließ sich die Gegenwartsform schwer verteidigen.`,
+    },
+  },
+  {
+    slug: 'pamatnik-rozlouceni',
+    name: 'Farewell Memorial',
+    localizedNames: { cz: 'Památník rozloučení', zh: '告别纪念碑', de: 'Denkmal des Abschieds' },
+    labels: ['monument', 'sculpture', 'world-wars', 'jewish'],
+    rarity: 'superior',
+    xpReward: 30,
+    coordinates: { lat: 50.08315385941925, lng: 14.43525141466026 },
+    district: 'Praha 2',
+    quarter: 'Vinohrady',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Pam%C3%A1tn%C3%ADk_rozlou%C4%8Den%C3%AD',
+    description: {
+      en: `In the passage from the old station hall to the platforms, under the dome of the Fanta Café, stands the door of a railway carriage. It leads nowhere. Thousands of people hurry past it every day. Go closer and you will see hands on the window: children’s hands on one side of the glass, grown-up hands on the other.
+
+This is the Farewell Memorial. In 1939 the trains organised by Nicholas Winton and his helpers left this station for Britain with 669 children, most of them Jewish. The rescuer has his statue on platform 1. This memorial belongs to the parents, who brought their children here, put them on the train and waved. Most of those parents died in the Holocaust. The idea came from the children themselves, by then very old. Among all the thanks given to Winton, they felt, their mothers and fathers had been forgotten.
+
+A public collection brought in three million crowns, and about ten of the children were there when the memorial was unveiled on 27 May 2017. The designer Stuart Mason drew it as an exact copy of a third-class carriage door of the kind used on those trains. The Czech glassmaker Jan Huňát made the window. In June 2019 somebody smashed the glass, and nobody was ever caught. Huňát cast a new pane, and since February 2020 the hands have been back in place.
+
+🎁 Bonus: The hands belong to real people. Huňát modelled them on Zuzana Marešová and Milena Grenfell-Baines, two of the girls who left from here in 1939, and on the great-grandchildren of one of them.`,
+      cz: `V průchodu ze staré nádražní haly k nástupištím, pod kupolí Fantovy kavárny, stojí dveře železničního vagonu. Nikam nevedou. Denně kolem nich spěchají tisíce lidí. Když přijdete blíž, uvidíte na okně ruce: z jedné strany skla dětské, z druhé dospělé.
+
+Je to Památník rozloučení. V roce 1939 odtud odjížděly do Británie vlaky, které vypravil Nicholas Winton se svými pomocníky, a v nich 669 dětí, většinou židovských. Zachránce má svou sochu na prvním nástupišti. Tenhle památník patří rodičům, kteří sem děti přivedli, posadili je do vlaku a zamávali jim. Většina z nich zahynula za holokaustu. Nápad přišel od samotných dětí, tehdy už velmi starých. Mezi všemi díky, které patřily Wintonovi, se podle nich na jejich mámy a táty zapomnělo.
+
+Ve veřejné sbírce se sešly tři miliony korun a u odhalení 27. května 2017 stála asi desítka těch dětí. Návrh vypracoval Stuart Mason: přesnou repliku dveří vagonu třetí třídy, jaké v těch vlacích jezdily. Okno vytvořil sklář Jan Huňát. V červnu 2019 někdo sklo rozbil a pachatel se nikdy nenašel. Huňát vyrobil nové a od února 2020 jsou ruce zpátky.
+
+🎁 Bonus: Ty ruce patří skutečným lidem. Huňát je vytvořil podle rukou Zuzany Marešové a Mileny Grenfell-Bainesové, dvou z dívek, které odtud v roce 1939 odjely, a pravnoučat jedné z nich.`,
+      zh: `从老站厅走向站台，在范塔咖啡馆的穹顶下面，立着一扇火车车门。它不通向任何地方。每天有成千上万的人从旁边匆匆走过。走近一点，会看见车窗上有手：玻璃这一面是孩子的手，那一面是大人的手。
+
+这是告别纪念碑。1939年，尼古拉斯·温顿和帮手们安排的火车从这里开往英国，送走了669个孩子，大多是犹太人。救人的温顿，雕像立在1号站台。这座纪念碑是给父母们的。他们把孩子带到这里，送上火车，挥手告别。这些父母，大多数死于大屠杀。出主意建碑的，正是当年的孩子们，那时他们已经很老了。他们觉得，人们一直在感谢温顿，却忘了他们的爸爸妈妈。
+
+公开募捐筹到了三百万克朗。2017年5月27日揭幕时，当年的孩子来了十来位。设计出自斯图尔特·梅森，照着当年那种三等车厢的门，一模一样地复制出来。车窗是玻璃艺术家扬·胡尼亚特做的。2019年6月，有人把玻璃砸坏了，始终没有抓到是谁。胡尼亚特重新做了一块，2020年2月，这些手又回到了车窗上。
+
+🎁 彩蛋：这些手是真人的手。胡尼亚特照着祖扎娜·马雷绍娃和米莱娜·格伦费尔-贝恩斯的手做了模子，1939年，她们俩就是从这里坐火车离开的小女孩。另外几只，是其中一位的曾孙辈的手。`,
+      de: `Im Durchgang von der alten Bahnhofshalle zu den Bahnsteigen, unter der Kuppel des Fanta-Cafés, steht die Tür eines Eisenbahnwagens. Sie führt nirgendwohin. Jeden Tag eilen Tausende Menschen an ihr vorbei. Wer näher kommt, sieht Hände am Fenster: auf der einen Seite des Glases Kinderhände, auf der anderen die Hände von Erwachsenen.
+
+Es ist das Denkmal des Abschieds. 1939 fuhren von hier die Züge nach Großbritannien, die Nicholas Winton und seine Helfer organisiert hatten, mit 669 Kindern, die meisten von ihnen jüdisch. Der Retter hat seine Statue auf Bahnsteig 1. Dieses Denkmal gehört den Eltern, die ihre Kinder hierherbrachten, in den Zug setzten und winkten. Die meisten dieser Eltern kamen im Holocaust ums Leben. Die Idee hatten die Kinder selbst, die da schon sehr alt waren. Bei all dem Dank an Winton, fanden sie, seien ihre Mütter und Väter vergessen worden.
+
+Eine öffentliche Sammlung brachte drei Millionen Kronen ein, und bei der Enthüllung am 27. Mai 2017 waren etwa zehn der Kinder dabei. Den Entwurf machte Stuart Mason: die genaue Kopie einer Tür der dritten Klasse, wie es sie in jenen Zügen gab. Das Fenster schuf der Glaskünstler Jan Huňát. Im Juni 2019 zerschlug jemand das Glas, der Täter wurde nie gefunden. Huňát fertigte ein neues an, und seit Februar 2020 sind die Hände wieder da.
+
+🎁 Bonus: Die Hände gehören wirklichen Menschen. Huňát formte sie nach den Händen von Zuzana Marešová und Milena Grenfell-Baines, zwei der Mädchen, die 1939 von hier abfuhren, und nach denen der Urenkel einer von ihnen.`,
     },
   },
 ];

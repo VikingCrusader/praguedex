@@ -423,6 +423,8 @@ const MUSIC_SLUGS = [
 // 1945 Barricades in May. Add new cards of the occupation when they fit (user, 2026-12-29).
 const HOME_RESISTANCE_SLUGS = [
   "hlavkova-kolej",
+  "svehlova-kolej",
+  "pamatnik-opletala-a-sedlacka",
   "kampus-albertov",
   "kasarna-ruzyne",
   "palac-ymca",
@@ -1766,10 +1768,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Měli cyklostyl, vysílačku a sousedy, kteří mlčeli.",
     flavor_zh: "他们有一台油印机、一部电台，和守口如瓶的邻居。",
     flavor_de: "Sie hatten einen Vervielfältiger, ein Funkgerät und Nachbarn, die schwiegen.",
-    description: "Check in at these 13 places: Hlávka College, Albertov Campus, Ruzyně Barracks, YMCA Palace, Ministry of Finance, Birthplace of the Magazine V boj, Monument to the Heroes of the Jinonice Excise House, Vladislav Vančura Villa, Swedish Embassy, Petschek Palace, Pankrác Prison, Czech Ministry of Defence Building and Memorial of the Second Resistance Movement.",
-    description_cz: "Přihlaste se na těchto 13 místech: Hlávkova kolej, Kampus Albertov, Kasárna Ruzyně, Palác YMCA, Ministerstvo financí, Dům časopisu V boj, Pomník hrdinům z jinonického akcízu, Vila Vladislava Vančury, Švédské velvyslanectví, Petschkův palác, Vazební věznice Praha Pankrác, Budova Ministerstva obrany ČR a Památník obětí a vítězů druhého odboje na Klárově.",
-    description_zh: "打卡以下13个地点：赫拉夫卡学生公寓、阿尔贝托夫校区、鲁济涅兵营、YMCA宫、财政部、《投入战斗》杂志诞生地、伊诺尼采关税站英雄纪念碑、瓦迪斯拉夫·万楚拉别墅、瑞典大使馆、佩切克宫(前布拉格盖世太保总部)、潘克拉茨监狱、捷克国防部大楼和二战抵抗运动纪念碑。",
-    description_de: "Checke an diesen 13 Orten ein: Hlávka-Kolleg, Campus Albertov, Kaserne Ruzyně, Palais YMCA, Finanzministerium, Geburtshaus der Zeitschrift V boj, Denkmal für die Helden des Akzisehauses Jinonice, Vladislav-Vančura-Villa, Schwedische Botschaft, Palais Petschek, Gefängnis Pankratz, Verteidigungsministerium und Denkmal des Zweiten Widerstands.",
+    description: "Check in at these 15 places: Hlávka College, Švehla Dormitory, Opletal and Sedláček Memorial, Albertov Campus, Ruzyně Barracks, YMCA Palace, Ministry of Finance, Birthplace of the Magazine V boj, Monument to the Heroes of the Jinonice Excise House, Vladislav Vančura Villa, Swedish Embassy, Petschek Palace, Pankrác Prison, Czech Ministry of Defence Building and Memorial of the Second Resistance Movement.",
+    description_cz: "Přihlaste se na těchto 15 místech: Hlávkova kolej, Švehlova kolej, Památník Jana Opletala a Václava Sedláčka, Kampus Albertov, Kasárna Ruzyně, Palác YMCA, Ministerstvo financí, Dům časopisu V boj, Pomník hrdinům z jinonického akcízu, Vila Vladislava Vančury, Švédské velvyslanectví, Petschkův palác, Vazební věznice Praha Pankrác, Budova Ministerstva obrany ČR a Památník obětí a vítězů druhého odboje na Klárově.",
+    description_zh: "打卡以下15个地点：赫拉夫卡学生公寓、什韦赫拉学生公寓、奥普莱塔尔与塞德拉切克纪念碑、阿尔贝托夫校区、鲁济涅兵营、YMCA宫、财政部、《投入战斗》杂志诞生地、伊诺尼采关税站英雄纪念碑、瓦迪斯拉夫·万楚拉别墅、瑞典大使馆、佩切克宫(前布拉格盖世太保总部)、潘克拉茨监狱、捷克国防部大楼和二战抵抗运动纪念碑。",
+    description_de: "Checke an diesen 15 Orten ein: Hlávka-Kolleg, Švehla-Studentenheim, Denkmal für Jan Opletal und Václav Sedláček, Campus Albertov, Kaserne Ruzyně, Palais YMCA, Finanzministerium, Geburtshaus der Zeitschrift V boj, Denkmal für die Helden des Akzisehauses Jinonice, Vladislav-Vančura-Villa, Schwedische Botschaft, Palais Petschek, Gefängnis Pankratz, Verteidigungsministerium und Denkmal des Zweiten Widerstands.",
     difficulty: "hard",
     check: ({ checkedSlugs }) => HOME_RESISTANCE_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({

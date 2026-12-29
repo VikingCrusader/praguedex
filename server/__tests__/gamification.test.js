@@ -261,8 +261,8 @@ describe('evaluateAchievements', () => {
     expect(ids(all.slice(1))).not.toContain('hundred_days_of_constitution');
   });
 
-  test('into_battle needs all thirteen places', () => {
-    const all = ['hlavkova-kolej', 'kampus-albertov', 'kasarna-ruzyne', 'palac-ymca', 'ministerstvo-financi', 'dum-casopisu-v-boj', 'pomnik-hrdinum-jinonickeho-akcizu', 'vila-vladislava-vancury', 'svedske-velvyslanectvi', 'petschek-palace-1782567720752', 'pankrc-prison-1782564726175', 'na-valech-1782498423159', 'memorial-of-the-second-resistance-movement-1782425088643'];
+  test('into_battle needs all fifteen places', () => {
+    const all = ['hlavkova-kolej', 'svehlova-kolej', 'pamatnik-opletala-a-sedlacka', 'kampus-albertov', 'kasarna-ruzyne', 'palac-ymca', 'ministerstvo-financi', 'dum-casopisu-v-boj', 'pomnik-hrdinum-jinonickeho-akcizu', 'vila-vladislava-vancury', 'svedske-velvyslanectvi', 'petschek-palace-1782567720752', 'pankrc-prison-1782564726175', 'na-valech-1782498423159', 'memorial-of-the-second-resistance-movement-1782425088643'];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('into_battle');
     expect(ids(all.slice(1))).not.toContain('into_battle');

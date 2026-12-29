@@ -23,7 +23,7 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   king_died_of_anger: ['the-king-who-was-frightened-to-death-1419'],
   // Charles University: its founding, Hus as rector (the 1409 decree is told
   // there) and the 1654 merger, and the first chair of Czech (1791), Bolzano's dismissal (1819). Add 1882, 1939 and 1989 when those eras exist.
-  alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654', 'the-crown-comes-home-1791', 'a-christmas-present-from-the-emperor-1819', 'the-university-gets-a-divorce-1882', 'the-other-madmen-1911', 'give-back-the-sceptres-1934'],
+  alma_mater: ['central-europes-first-university-1348', 'who-is-jan-hus-1412', 'two-schools-become-one-1654', 'the-crown-comes-home-1791', 'a-christmas-present-from-the-emperor-1819', 'the-university-gets-a-divorce-1882', 'the-other-madmen-1911', 'give-back-the-sceptres-1934', 'nine-1939'],
   // Czechs and Slovaks: how they got together. Add the split of 1992 when it is written.
   the_ex: ['two-nations-one-state-1918', 'the-airman-comes-home-1919'],
   // The people on the banknotes, one event each (Palacký: his farewell; user's call 2026-12-27).
@@ -42,7 +42,7 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   children_of_prague: ['we-dont-know-why-1914', 'home-before-the-leaves-fall-1914', 'children-of-prague-1915', 'czechs-on-both-sides-1917', 'the-war-is-over-1918'],
   little_eiffel: ['the-exhibition-without-the-germans-1891'],
   // The resistance at home. Add 28 October and 17 November 1939, and later cards of the era, when they are written.
-  into_battle: ['the-list-in-the-briefcase-1939', 'read-it-and-pass-it-on-1939', 'empty-trams-1939'],
+  into_battle: ['the-list-in-the-briefcase-1939', 'read-it-and-pass-it-on-1939', 'empty-trams-1939', 'work-as-usual-1939', 'dont-look-back-1939', 'nine-1939', 'only-an-ox-would-believe-it-1941', 'work-slowly-1941'],
   // The children's trains (user's call 2026-12-29). Add the deportations of 1941 and after when those events exist.
   never_forget: ['going-on-a-trip-1939'],
 };

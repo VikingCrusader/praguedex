@@ -60656,7 +60656,7 @@ export const historyEvents = [
         }
       },
       {
-        "slug": "meandry-rokytky",
+        "slug": "hrdlorezy",
         "relation": {
           "en": "Hrdlořezy: the name means “throat-cutters”. Prague took it in all the same.",
           "cz": "Hrdlořezy: i s takovým jménem je Praha přijala.",
@@ -66463,6 +66463,1654 @@ export const historyEvents = [
             "de": "Die Witze der Besatzungszeit, auf Tschechisch"
           },
           "url": "https://www.praguecoldwar.cz/protektorat_se_smeje.htm"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  // 28 October 1939. Sources: ct24.ceskatelevize.cz 193419 (Koura, Kokoška, Tomeš); Reflex 73608 (Krsek, Nikl’s
+  // memory from Leikert); muzeumusti.cz (the bakery); jsns.cz PDF (Lesák, Kaska); fronta.cz (instructions); ČTK via
+  // cnn.iprima.cz 451778; plus.rozhlas.cz 8111154 (Jindra); forum24.cz (the elbow). Opletal’s death belongs to the next card.
+  {
+    "slug": "work-as-usual-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.82,
+    "year": {
+      "en": "28 October 1939",
+      "cz": "28. října 1939",
+      "zh": "1939年10月28日",
+      "de": "28. Oktober 1939"
+    },
+    "title": {
+      "en": "National Day",
+      "cz": "Státní svátek",
+      "zh": "国庆日",
+      "de": "Nationalfeiertag"
+    },
+    "hookLine": {
+      "en": "The holiday had been abolished. Prague put on its holiday clothes all the same.",
+      "cz": "Svátek zrušili. Praha se přesto oblékla svátečně.",
+      "zh": "节日取消了，布拉格人还是穿上了过节的衣服。",
+      "de": "Der Feiertag war abgeschafft. Prag zog sich trotzdem festlich an."
+    },
+    "summary": {
+      "en": "On Saturday 28 October 1939 Václav Sedláček put on his best clothes: a white silk shirt, a blue jumper, a dark grey coat. He pinned a white, red and blue ribbon to his lapel and set out with a friend from the bakery where they both worked.\n\nTwenty-one years earlier, on this day, [[link:closed-for-the-revolution-1918]]Czechoslovakia had become independent[[/link]]. 28 October was the Republic’s birthday, and every year it was a holiday. This year the Protectorate government abolished it. The instructions sent round said:\n\n[[quote:0]]\n\nThe underground was getting ready too. On 22 October its people met in the National House in Vinohrady. Leaflets [[link:read-it-and-pass-it-on-1939]]went from hand to hand[[/link]]: wear your holiday clothes, pin on the tricolour, buy nothing, take no tram. [[b]]What they wanted was a quiet celebration.[[/b]]\n\nFrom early morning people stood on the corners selling ribbons. Twenty or thirty thousand were sold in those days. Many men wore a soft cap of the kind President Masaryk used to wear. Josef Lesák was in the streets:\n\n[[quote:1]]\n\nNot every street was quiet. Stanislav Kaska was walking with three other students when they stopped and began to sing the national anthem. In a moment the whole crowd around them was singing. When Czech policemen heard the anthem, they saluted.\n\nGerman students pushed into the crowd, tore the ribbons off people’s coats and knocked the caps off their heads. After lunch the SS marched across Wenceslas Square, so that the Czechs could have a good look. [[b]]But offices and factories were just closing, and more and more people came.[[/b]] Now they were no longer silent. “We want freedom!” some shouted, and “Long live Beneš!” By the usual estimate there were a hundred thousand people in the streets of Prague that day.\n\nHitler telephoned. He could not reach the Protector, Neurath, so he spoke to Neurath’s deputy, Karl Hermann Frank, and told him to restore order by any means. Frank drove to Lány to threaten President Hácha in person. In the city, witnesses saw him lashing out at passers-by with a riding whip.\n\nThe Czech police were ordered to clear the square and did it without much zeal. A young man was filming with a camera, and the Germans came running to arrest him. [[b]]Czech policemen closed in around him and let him get away.[[/b]]\n\nTowards evening the crowd was driven off the square and into Žitná Street. From the other end more people were being driven the opposite way. A student, Josef Nikl, was caught in the middle:\n\n[[quote:2]]\n\nAbout a dozen people were hit. Jan Opletal, a medical student of twenty-four, said later that it had felt as if somebody had jabbed an elbow hard into his stomach. Two young men held him up for a few dozen metres and got him into a car. The doctors operated. He was alive.\n\nA few steps away Václav Sedláček lay on the ground. The bullet had gone into his heart, and within minutes he was dead. He was twenty-two. [[b]]Who fired has never been established.[[/b]]\n\nSedláček was born in Germany, where his father, a Czech, worked in the mines. He went to German schools, came to Bohemia with his parents at fifteen, and learned to speak Czech well only then. A year ago, when [[link:the-train-back-to-eger-1938]]the Germans took the borderlands[[/link]], he had left Ústí for Prague. At the bakery they remembered that he had one more reason for going out that day. He knew both languages, and he thought [[b]]somebody there might need a translator.[[/b]]\n\nThe friend who had set out with him ran back to the bakery alone.\n\nTwo days later the newspapers carried the official report:\n\n[[quote:3]]\n\nIt did not say that anyone had been shot. It did announce that the caps were now forbidden, and so were all badges except the official one.\n\nSedláček was buried in Braník. The Gestapo watched the cemetery, the newspapers were not allowed to print a word, and there was no priest. Four members of Sokol carried the coffin. Dozens of people came all the same.\n\nIt was 4 November, a Saturday again. An ordinary working day.",
+      "cz": "V sobotu 28. října 1939 si Václav Sedláček oblékl to nejlepší, co měl: bílou hedvábnou košili, modrý svetr a šedočerný kabát. Na klopu si připnul bílo-červeno-modrou stužku a vyrazil do města s kamarádem z pekárny, kde oba pracovali.\n\nToho dne před jednadvaceti lety [[link:closed-for-the-revolution-1918]]vzniklo samostatné Československo[[/link]]. 28. říjen byl narozeninami republiky a každý rok se slavil. Letos protektorátní vláda svátek zrušila. V pokynech, které rozeslala, stálo:\n\n[[quote:0]]\n\nChystalo se i podzemí. 22. října se jeho lidé sešli ve vinohradském Národním domě. Letáky [[link:read-it-and-pass-it-on-1939]]šly z ruky do ruky[[/link]]: oblečte se svátečně, připněte si trikoloru, nic nekupujte, nejezděte tramvají. [[b]]Přáli si tichou slavnost.[[/b]]\n\nOd časného rána stáli na rozích lidé a prodávali stužky. V těch dnech se jich prodalo dvacet nebo třicet tisíc. Mnoho mužů mělo na hlavě měkkou čepici, jakou nosíval prezident Masaryk. V ulicích byl i Josef Lesák:\n\n[[quote:1]]\n\nVšude ale ticho nebylo. Stanislav Kaska šel po ulici s dalšími třemi studenty, když se najednou zastavili a začali zpívat hymnu. Za chvilku zpíval celý dav kolem nich. Čeští policisté při hymně salutovali.\n\nNěmečtí studenti se vrhali do davu, strhávali lidem stužky z kabátů a sráželi jim čepice z hlavy. Po obědě prošly Václavským náměstím oddíly SS, aby si je Češi dobře prohlédli. [[b]]Jenže v úřadech a továrnách právě končila práce a lidí přibývalo.[[/b]] Teď už nemlčeli. „Chceme svobodu!“ volali, a „Ať žije Beneš!“ Podle obvyklých odhadů bylo ten den v pražských ulicích sto tisíc lidí.\n\nZatelefonoval Hitler. Protektora Neuratha nezastihl, a tak mluvil s jeho zástupcem Karlem Hermannem Frankem a nařídil mu zjednat pořádek všemi prostředky. Frank odjel do Lán, aby osobně pohrozil prezidentu Háchovi. V Praze ho svědci viděli, jak se po lidech ohání jezdeckým bičíkem.\n\nČeská policie dostala rozkaz náměstí vyklidit a dělala to bez velkého nadšení. Jeden mladík natáčel demonstraci na film a Němci se rozběhli, aby ho zatkli. [[b]]Čeští policisté ho obstoupili a nechali ho utéct.[[/b]]\n\nK večeru byl dav vytlačen z náměstí do Žitné ulice. Z druhého konce sem policie hnala další lidi proti němu. Student Josef Nikl uvízl uprostřed:\n\n[[quote:2]]\n\nStřely zasáhly asi tucet lidí. Medik Jan Opletal, kterému bylo čtyřiadvacet, později řekl, že měl pocit, jako by mu někdo prudce vrazil loktem do břicha. Dva mladíci ho podpírali několik desítek metrů a naložili ho do auta. Lékaři ho operovali. Žil.\n\nO pár kroků dál ležel na zemi Václav Sedláček. Kulka mu pronikla do srdce a během několika minut byl mrtvý. Bylo mu dvaadvacet. [[b]]Kdo střílel, se nikdy nezjistilo.[[/b]]\n\nSedláček se narodil v Německu, kde jeho otec, Čech, pracoval v dolech. Chodil do německých škol, do Čech přišel s rodiči v patnácti a teprve tady se pořádně naučil česky. Před rokem, když [[link:the-train-back-to-eger-1938]]Němci zabrali pohraničí[[/link]], odešel z Ústí do Prahy. V pekárně si pamatovali, že měl ten den ještě jeden důvod jít ven. Uměl oba jazyky a myslel si, [[b]]že tam třeba bude potřeba překládat.[[/b]]\n\nKamarád, který s ním vyrazil, přiběhl do pekárny sám.\n\nO dva dny později otiskly noviny úřední zprávu:\n\n[[quote:3]]\n\nŽe někoho postřelili, v ní nestálo. Zato oznamovala, že se od nynějška nesmějí nosit ty čepice ani žádné odznaky, kromě toho úředního.\n\nSedláčka pohřbili v Braníku. Na hřbitov dohlíželo gestapo, noviny nesměly napsat ani slovo a kněz tam nebyl. Rakev nesli čtyři sokolové. Přesto přišly desítky lidí.\n\nBylo 4. listopadu, zase sobota. Obyčejný pracovní den.",
+      "zh": "1939年10月28日，星期六，瓦茨拉夫·塞德拉切克穿上了自己最好的衣服：白绸衬衫，蓝毛衣，深灰色的大衣。他在衣领上别了一条白、红、蓝三色的丝带，和面包房的一个伙伴一起出了门。\n\n二十一年前的这一天，[[link:closed-for-the-revolution-1918]]捷克斯洛伐克独立了[[/link]]。10月28日是共和国的生日，年年放假。今年，保护国政府取消了这个节日。发到各处的通知说：\n\n[[quote:0]]\n\n地下组织也在准备。10月22日，他们在维诺赫拉迪国民会馆碰了头。传单[[link:read-it-and-pass-it-on-1939]]一个传一个[[/link]]：穿上过节的衣服，别上三色带，不买东西，不坐电车。[[b]]他们想要的，是一场安静的庆祝。[[/b]]\n\n一大早，街角就有人在卖三色带，那几天卖出去两三万条。许多男人戴着一种软帽，马萨里克总统从前戴的就是这种。约瑟夫·莱萨克也在街上：\n\n[[quote:1]]\n\n也不是处处都安静。斯坦尼斯拉夫·卡斯卡和另外三个学生走着走着，忽然站住，唱起了国歌。转眼间，周围的人全都跟着唱了起来。捷克警察听见国歌，敬了个礼。\n\n德国学生冲进人群，扯掉人们衣服上的丝带，打落他们的帽子。午饭过后，党卫军列队走过瓦茨拉夫广场，好让捷克人看个清楚。[[b]]可是机关和工厂正好下班，来的人越来越多。[[/b]]这时候，大家不再沉默了。有人喊“我们要自由！”，有人喊“贝奈斯万岁！”据估计，那天布拉格街上有十万人。\n\n希特勒打来了电话。他没找到保护者牛赖特，就找了牛赖特的副手弗兰克，要他不择手段恢复秩序。弗兰克赶到拉尼，当面威胁哈卡总统。在城里，有人看见他挥着马鞭抽打路人。\n\n捷克警察奉命清场，干得并不起劲。有个年轻人正拿着摄影机拍摄，德国人跑过来要抓他。[[b]]捷克警察把他团团围住，放他跑了。[[/b]]\n\n傍晚，人群被赶出广场，挤进了日特纳街。街的另一头，也有人正被往这边赶。学生约瑟夫·尼克尔夹在中间：\n\n[[quote:2]]\n\n十来个人中了枪。医学生扬·奥普莱塔尔二十四岁，他后来说，当时只觉得有人用胳膊肘狠狠撞了一下他的肚子。两个年轻人架着他走了几十米，把他扶上一辆汽车。医生给他动了手术。他还活着。\n\n几步以外，塞德拉切克倒在地上。子弹打进了心脏，没几分钟他就死了。他二十二岁。[[b]]开枪的是谁，始终没有查清。[[/b]]\n\n塞德拉切克生在德国，父亲是在那里挖煤的捷克人。他上的是德国学校，十五岁跟着父母回到捷克，这才慢慢学好了捷克语。一年前，[[link:the-train-back-to-eger-1938]]德国人拿走了边境[[/link]]，他从乌斯季来到布拉格。面包房的人记得，他那天出门还有一个理由：他两种语言都会，觉得[[b]]那里说不定有人需要翻译。[[/b]]\n\n和他一起出门的那个伙伴，是一个人跑回面包房的。\n\n两天后，报上登出了官方通报：\n\n[[quote:3]]\n\n通报没有提到有人中枪。它倒是宣布，从今以后，不许再戴那种帽子，除了官方的徽章，别的一概不许佩戴。\n\n塞德拉切克葬在布拉尼克。盖世太保守着墓地，报纸一个字也不许登，也没有神父。四个索科尔会员抬着棺材。还是来了几十个人。\n\n那天是11月4日，又是一个星期六，照常上班。",
+      "de": "Am Samstag, dem 28. Oktober 1939, zog Václav Sedláček seine besten Sachen an: ein weißes Seidenhemd, einen blauen Pullover, einen dunkelgrauen Mantel. Ans Revers steckte er ein weiß-rot-blaues Band und machte sich mit einem Freund aus der Bäckerei, in der sie beide arbeiteten, auf den Weg.\n\nAn diesem Tag vor einundzwanzig Jahren war [[link:closed-for-the-revolution-1918]]die Tschechoslowakei unabhängig geworden[[/link]]. Der 28. Oktober war der Geburtstag der Republik und jedes Jahr ein Feiertag. Dieses Jahr schaffte die Protektoratsregierung ihn ab. In den Anweisungen, die sie verschickte, hieß es:\n\n[[quote:0]]\n\nAuch der Untergrund bereitete sich vor. Am 22. Oktober trafen sich seine Leute im Nationalhaus in Vinohrady. Flugblätter [[link:read-it-and-pass-it-on-1939]]gingen von Hand zu Hand[[/link]]: Zieht euch festlich an, steckt die Trikolore an, kauft nichts, fahrt nicht Straßenbahn. [[b]]Sie wollten eine stille Feier.[[/b]]\n\nSeit dem frühen Morgen standen an den Ecken Leute und verkauften Bänder. Zwanzig- oder dreißigtausend wurden in jenen Tagen verkauft. Viele Männer trugen eine weiche Mütze, wie Präsident Masaryk sie getragen hatte. Auch Josef Lesák war unterwegs:\n\n[[quote:1]]\n\nStill war es nicht überall. Stanislav Kaska ging mit drei anderen Studenten die Straße entlang, als sie plötzlich stehen blieben und die Nationalhymne anstimmten. Im Nu sang die ganze Menge um sie herum. Wenn tschechische Polizisten die Hymne hörten, salutierten sie.\n\nDeutsche Studenten stürzten sich in die Menge, rissen den Leuten die Bänder vom Mantel und schlugen ihnen die Mützen vom Kopf. Nach dem Mittagessen marschierte die SS über den Wenzelsplatz, damit die Tschechen sie sich gut ansehen konnten. [[b]]Doch in Ämtern und Fabriken war gerade Feierabend, und es kamen immer mehr Menschen.[[/b]] Jetzt schwiegen sie nicht mehr. „Wir wollen Freiheit!“, riefen sie, und „Es lebe Beneš!“ Nach der üblichen Schätzung waren an diesem Tag hunderttausend Menschen auf den Prager Straßen.\n\nHitler rief an. Den Protektor Neurath erreichte er nicht, also sprach er mit dessen Stellvertreter Karl Hermann Frank und befahl ihm, mit allen Mitteln für Ordnung zu sorgen. Frank fuhr nach Lány, um Präsident Hácha persönlich zu drohen. In der Stadt sahen Zeugen, wie er mit einer Reitpeitsche auf Passanten einschlug.\n\nDie tschechische Polizei hatte Befehl, den Platz zu räumen, und tat es ohne großen Eifer. Ein junger Mann filmte die Demonstration, und die Deutschen liefen herbei, um ihn festzunehmen. [[b]]Tschechische Polizisten umringten ihn und ließen ihn entkommen.[[/b]]\n\nGegen Abend wurde die Menge vom Platz in die Žitná-Straße gedrängt. Vom anderen Ende trieb man ihr weitere Menschen entgegen. Der Student Josef Nikl steckte mittendrin:\n\n[[quote:2]]\n\nEtwa ein Dutzend Menschen wurden getroffen. Der vierundzwanzigjährige Medizinstudent Jan Opletal sagte später, es habe sich angefühlt, als hätte ihm jemand heftig den Ellbogen in den Bauch gestoßen. Zwei junge Männer stützten ihn ein paar Dutzend Meter weit und brachten ihn in ein Auto. Die Ärzte operierten. Er lebte.\n\nEin paar Schritte weiter lag Václav Sedláček auf dem Boden. Die Kugel war ihm ins Herz gedrungen, nach wenigen Minuten war er tot. Er war zweiundzwanzig. [[b]]Wer geschossen hat, wurde nie geklärt.[[/b]]\n\nSedláček war in Deutschland geboren, wo sein Vater, ein Tscheche, im Bergwerk arbeitete. Er ging auf deutsche Schulen, kam mit fünfzehn mit seinen Eltern nach Böhmen und lernte erst hier richtig Tschechisch. Vor einem Jahr, als [[link:the-train-back-to-eger-1938]]die Deutschen das Grenzgebiet nahmen[[/link]], war er aus Ústí nach Prag gegangen. In der Bäckerei wusste man noch, dass er an diesem Tag einen weiteren Grund hatte hinauszugehen. Er konnte beide Sprachen und dachte, [[b]]vielleicht werde dort jemand gebraucht, der übersetzt.[[/b]]\n\nDer Freund, der mit ihm losgegangen war, kam allein in die Bäckerei zurückgelaufen.\n\nZwei Tage später druckten die Zeitungen den amtlichen Bericht:\n\n[[quote:3]]\n\nDass jemand angeschossen worden war, stand nicht darin. Dafür gab er bekannt, dass die Mützen von nun an verboten waren, ebenso alle Abzeichen außer dem amtlichen.\n\nSedláček wurde in Braník begraben. Die Gestapo überwachte den Friedhof, die Zeitungen durften kein Wort drucken, und ein Priester war nicht dabei. Vier Mitglieder des Sokol trugen den Sarg. Trotzdem kamen Dutzende Menschen.\n\nEs war der 4. November, wieder ein Samstag. Ein gewöhnlicher Arbeitstag."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It is an urgent command of the times that everyone should go to his usual work on this day, for in this way he will render the best service to his nation.",
+          "cz": "Je naléhavým příkazem doby, aby každý šel tento den za svou obvyklou prací, neboť tak vykoná nejlepší službu svému národu.",
+          "zh": "时局迫切要求：这一天，人人都去做自己平日的工作，这就是对民族最好的效劳。",
+          "de": "Es ist ein dringendes Gebot der Zeit, dass an diesem Tag jeder seiner gewohnten Arbeit nachgeht, denn so leistet er seinem Volk den besten Dienst."
+        },
+        "attribution": {
+          "en": "Instructions to offices and employers, October 1939",
+          "cz": "Pokyny úřadům a zaměstnavatelům, říjen 1939",
+          "zh": "发给各机关和雇主的通知，1939年10月",
+          "de": "Anweisung an Ämter und Arbeitgeber, Oktober 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "It was a demonstration such as I had never seen before and never saw again: a silent one. Not a single shout was heard, not a single slogan, and yet Příkopy, Národní, Wenceslas Square and the side streets were full of crowds of people, walking and saying nothing.",
+          "cz": "A byla to demonstrace, jakou jsem už nikdy předtím a nikdy potom neprožil – tichá. Neozval se jediný výkřik, neozvalo se jediné heslo, přitom Příkopy, Národní třída, Václavské náměstí a tady ty ulice boční, ty byly plné pochodujících, mlčících davů lidí.",
+          "zh": "这样的示威，我以前没有见过，以后也再没有见过：它是安静的。没有一声叫喊，没有一句口号，可是壕沟街、国家大道、瓦茨拉夫广场，还有旁边的小街上，全是往前走着、一言不发的人。",
+          "de": "Es war eine Demonstration, wie ich sie nie zuvor und nie danach erlebt habe: eine stille. Kein einziger Ruf war zu hören, keine einzige Parole, und dabei waren der Graben, die Nationalstraße, der Wenzelsplatz und die Seitenstraßen voll von Menschen, die gingen und schwiegen."
+        },
+        "attribution": {
+          "en": "Josef Lesák, Memory of Nations",
+          "cz": "Josef Lesák, Paměť národa",
+          "zh": "约瑟夫·莱萨克，“民族记忆”口述档案",
+          "de": "Josef Lesák, Gedächtnis der Nation"
+        }
+      },
+      {
+        "text": {
+          "en": "What now, where can we go? Neither up nor down! … I no longer know which police shouted at us to disperse. But where to? Then the shooting started.",
+          "cz": "Co teď, kam zmizíme? Ani nahoru, ani dolů! … Už ani nevím, která policie zakřičela, abychom se rozešli. Ale kam? Vtom zazněla střelba.",
+          "zh": "现在怎么办，往哪儿躲？上不去，也下不来！……我已经记不清是哪边的警察在喊，叫我们散开。可是往哪儿散？就在这时，枪响了。",
+          "de": "Was jetzt, wohin? Weder hinauf noch hinunter! … Ich weiß nicht mehr, welche Polizei uns zurief, wir sollten auseinandergehen. Aber wohin? Da fielen Schüsse."
+        },
+        "attribution": {
+          "en": "Josef Nikl, student, recorded by the historian Jozef Leikert",
+          "cz": "Josef Nikl, student, zaznamenal historik Jozef Leikert",
+          "zh": "约瑟夫·尼克尔，学生，历史学家约瑟夫·莱克特记录",
+          "de": "Josef Nikl, Student, aufgezeichnet vom Historiker Jozef Leikert"
+        }
+      },
+      {
+        "text": {
+          "en": "On 28 October incited juvenile elements in Prague attempted to disturb law and order … It was everywhere possible for the Czech police to suppress these disruptive attempts calmly, without the use of violent means.",
+          "cz": "Dne 28. října pokusily se v Praze poštvané mladistvé živly rušiti klid a pořádek … Tyto rušivé pokusy … bylo možno potlačiti všude českou policií v klidu bez použití násilných prostředků.",
+          "zh": "10月28日，布拉格有受人煽动的年轻分子企图扰乱安宁和秩序……这些滋扰行为，各处均已由捷克警察平静地制止，没有使用暴力手段。",
+          "de": "Am 28. Oktober versuchten aufgehetzte jugendliche Elemente in Prag, Ruhe und Ordnung zu stören … Diese Störversuche konnten überall von der tschechischen Polizei ruhig und ohne Anwendung von Gewaltmitteln unterdrückt werden."
+        },
+        "attribution": {
+          "en": "Czech Press Agency, 29 October 1939, printed on 30 October",
+          "cz": "ČTK, 29. října 1939, otištěno 30. října",
+          "zh": "捷克通讯社，1939年10月29日，次日见报",
+          "de": "Tschechisches Pressebüro, 29. Oktober 1939, gedruckt am 30. Oktober"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "narodni-dum-na-vinohradech",
+        "relation": {
+          "en": "The underground met here on 22 October to prepare the day",
+          "cz": "22. října se tu sešli lidé z podzemí, aby den připravili",
+          "zh": "10月22日，地下组织在这里碰头，为这一天做准备",
+          "de": "Hier traf sich der Untergrund am 22. Oktober, um den Tag vorzubereiten"
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "Where the crowds gathered all day long",
+          "cz": "Tady se celý den scházely davy",
+          "zh": "人群整天聚集的地方",
+          "de": "Hier versammelten sich den ganzen Tag die Menschen"
+        }
+      },
+      {
+        "slug": "zamek-lany",
+        "relation": {
+          "en": "Frank came here to threaten President Hácha",
+          "cz": "Sem přijel Frank pohrozit prezidentu Háchovi",
+          "zh": "弗兰克赶到这里，威胁哈卡总统",
+          "de": "Hierher kam Frank, um Präsident Hácha zu drohen"
+        }
+      },
+      {
+        "slug": "pamatnik-opletala-a-sedlacka",
+        "relation": {
+          "en": "Two names on the wall in Žitná, where the shots were fired",
+          "cz": "Dvě jména na zdi v Žitné, kde se střílelo",
+          "zh": "日特纳街的墙上，开枪的地方，刻着两个名字",
+          "de": "Zwei Namen an der Mauer in der Žitná, wo die Schüsse fielen"
+        }
+      },
+      {
+        "slug": "hlavkova-kolej",
+        "relation": {
+          "en": "Jan Opletal lived here as a student",
+          "cz": "Tady jako student bydlel Jan Opletal",
+          "zh": "扬·奥普莱塔尔上学时住在这里",
+          "de": "Hier wohnte Jan Opletal als Student"
+        }
+      }
+    ],
+    "images": [
+      "/history/work-as-usual-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 28 October 1939. Václav Sedláček, his hand on his ribbon, sings the national anthem beside four students. Behind them German police with rifles are coming down the street, and nobody has noticed yet.",
+        "cz": "Praha, 28. října 1939. Václav Sedláček s rukou na trikoloře zpívá hymnu vedle čtyř studentů. Za nimi přichází ulicí německá policie s puškami a nikdo si jí zatím nevšiml.",
+        "zh": "1939年10月28日，布拉格。塞德拉切克手按着胸前的三色带，和四个学生一起唱国歌。端着步枪的德国警察正从他们身后走来，还没有人发觉。",
+        "de": "Prag, 28. Oktober 1939. Václav Sedláček, die Hand am Band, singt neben vier Studenten die Nationalhymne. Hinter ihnen kommt deutsche Polizei mit Gewehren die Straße herunter, und noch hat es niemand bemerkt."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Protesty_proti_nacistick%C3%A9_okupaci_v_Protektor%C3%A1tu_%C4%8Cechy_a_Morava_28._%C5%99%C3%ADjna_1939",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Petr Koura: 28. října 1939",
+          "description": {
+            "en": "The historian Petr Koura on the day that surprised even the resistance, in Czech (Czech Radio, YouTube)",
+            "cz": "Historik Petr Koura o dni, který překvapil i odboj (Český rozhlas, YouTube)",
+            "zh": "历史学家彼得·科乌拉讲这一天：连地下组织都没有料到（捷克广播电台，YouTube，捷克语）",
+            "de": "Der Historiker Petr Koura über den Tag, der selbst den Widerstand überraschte, auf Tschechisch (Tschechischer Rundfunk, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=RvqYgFBesA8"
+        },
+        {
+          "label": "Václav Sedláček",
+          "description": {
+            "en": "His life and why he was forgotten, with photographs, in Czech (Reflex)",
+            "cz": "Jeho život a proč se na něj zapomnělo, s fotografiemi (Reflex)",
+            "zh": "他的一生，以及他为什么被遗忘，有照片，捷克语（《Reflex》周刊）",
+            "de": "Sein Leben und warum er vergessen wurde, mit Fotos, auf Tschechisch (Reflex)"
+          },
+          "url": "https://www.reflex.cz/clanek/causy/73608/vaclav-sedlacek-padl-spolecne-s-janem-opletalem-na-demonstraci-proti-nacismu-vlastenec-ktery-nepravem-upadl-v-zapomneni.html"
+        },
+        {
+          "label": "The bakery photograph",
+          "description": {
+            "en": "The picture found at the bakery owner’s family, and what they remembered, in Czech (Ústí Museum)",
+            "cz": "Snímek z rodiny majitele pekárny a co si tam pamatovali (muzeum v Ústí nad Labem)",
+            "zh": "面包房老板家里找到的照片，和他们记得的事，捷克语（乌斯季博物馆）",
+            "de": "Das Bild aus der Familie des Bäckers und was man dort noch wusste, auf Tschechisch (Museum Ústí)"
+          },
+          "url": "https://www.muzeumusti.cz/clanky-archiv/objev-fotografie-vraci-tvar-usteckemu-souputniku-jana-opletala/"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  // Sources: cuni.cz UK-10076 (M. Zeman, V. Pačes jr.); HUCP 64/2 (Šimůnek, with Kropáč and Louda’s report of the funeral);
+  // english.radio.cz 8092952 (Jíra); pametnaroda.cz (Kaska).
+  {
+    "slug": "dont-look-back-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.86,
+    "year": {
+      "en": "11–15 November 1939",
+      "cz": "11.–15. listopadu 1939",
+      "zh": "1939年11月11日至15日",
+      "de": "11.–15. November 1939"
+    },
+    "title": {
+      "en": "Long Live Freedom",
+      "cz": "Ať žije svoboda",
+      "zh": "自由万岁",
+      "de": "Es lebe die Freiheit"
+    },
+    "hookLine": {
+      "en": "Thousands of students came to see one of their own off, and nobody said a word.",
+      "cz": "Tisíce studentů přišly vyprovodit jednoho z nich a nikdo neřekl ani slovo.",
+      "zh": "几千个学生来送一个同学，谁也没有说话。",
+      "de": "Tausende Studenten kamen, um einen von ihnen zu verabschieden, und niemand sagte ein Wort."
+    },
+    "summary": {
+      "en": "When [[link:work-as-usual-1939]]the shots were fired in Žitná[[/link]], Jan Opletal thought somebody had punched him. The doctors operated, and for the first week he seemed to be getting better. His fellow medical students went to see him in the hospital, and they were sure he would pull through.\n\nHe was twenty-four and lived in the Hlávka dormitory. Josef Jíra lived there too. Sixty-five years later he still remembered him:\n\n[[quote:0]]\n\nThen the wound turned septic. The surgeon’s son later recalled what his father used to say: it was bad luck that the day had been cold. Opletal was wearing a thick coat, and the bullet had probably carried fibres of it into the wound.\n\nHe was in great pain and wanted to go home. When his friends were leaving after their last visit, he said to them: [[b]]“If I call out, don’t look back.”[[/b]]\n\nHe died on 11 November, at a quarter to ten in the morning.\n\nThe students wanted to say goodbye properly. The clergyman had to promise the police that he would make no speech. On the morning of 15 November thousands of students came to Albertov and filed past the coffin. His parents had come from Moravia. Two students who were there wrote:\n\n[[quote:1]]\n\nThe service lasted ten minutes. Then his friends from the dormitory set out with the wreaths. The coffin came after them, then the family and the professors, and behind them so many students that nobody could see the end. No one wore a ribbon. [[b]]All those people were walking down the street, and there was not a sound.[[/b]]\n\nOnly when the coffin was in the car did they sing the national anthem. A few went on and started another song. The others hushed them, and after a few words they stopped.\n\nThe car drove to Masaryk Station. At noon a train took Jan Opletal home.\n\nThe students did not go home. They walked towards the centre, and now they did sing. The police drove them off Charles Square, so they went into the Czech Technical University and shouted “Long live freedom!” from the open windows. The police telephoned the rector and asked him to have the windows shut. By the river, people pulled the German and Czech signs off the trams and threw them into the Vltava. In Národní Street they met the car of Karl Hermann Frank. His driver ended up in hospital with a broken nose.\n\nThe last songs were sung outside the Faculty of Law. An SS squad drove up, and the students ran into the building with the SS behind them. Stanislav Kaska was among them:\n\n[[quote:2]]\n\nNot everyone was so lucky. The SS took three students away from the faculty. The Czech police had made arrests in the streets too, most of them students. The youngest was a girl of nineteen who studied philosophy.\n\nThat afternoon Prague was completely quiet.\n\nThe next day Neurath and Frank flew to Berlin. In the evening the committee of the Hlávka dormitory met. They remembered Opletal, set up a fund in his name and agreed on how to pay for the funeral.\n\nIt was the last meeting they ever held.",
+      "cz": "Když [[link:work-as-usual-1939]]v Žitné padly výstřely[[/link]], myslel si Jan Opletal, že ho někdo udeřil pěstí. Lékaři ho operovali a první týden se zdálo, že se zotavuje. Spolužáci z medicíny za ním chodili do nemocnice a byli si jistí, že se z toho dostane.\n\nBylo mu čtyřiadvacet a bydlel v Hlávkově koleji. Bydlel tam i Josef Jíra, který na něj vzpomínal ještě po pětašedesáti letech:\n\n[[quote:0]]\n\nPak se do rány dostala infekce. Chirurgův syn později vyprávěl, co říkával jeho otec: byla to smůla, že ten den byla zima. Opletal měl na sobě kabát z tlusté látky a kulka nejspíš zanesla do rány její vlákna.\n\nMěl velké bolesti a chtěl domů. Když od něj přátelé odcházeli z poslední návštěvy, řekl jim: [[b]]„Kdybych volal, tak se neotáčejte!“[[/b]]\n\nZemřel 11. listopadu ve tři čtvrtě na deset dopoledne.\n\nStudenti se s ním chtěli důstojně rozloučit. Farář musel policii slíbit, že nepronese žádný projev. 15. listopadu ráno přišly na Albertov tisíce studentů a procházely kolem rakve. Z Moravy přijeli jeho rodiče. Dva studenti, kteří u toho byli, napsali:\n\n[[quote:1]]\n\nObřad trval deset minut. Potom vyšli jeho přátelé z koleje s věnci. Za nimi nesli rakev, za rakví šla rodina a profesoři a po nich tolik studentů, že nebylo vidět na konec. Nikdo neměl trikoloru. [[b]]Ulicí šly tisíce lidí a nebylo slyšet nic.[[/b]]\n\nTeprve když byla rakev ve voze, zazpívali hymnu. Několik jich pokračovalo a začalo další píseň. Ostatní je utišili a oni po pár slovech přestali.\n\nVůz odjel na Masarykovo nádraží. V poledne odvezl vlak Jana Opletala domů.\n\nStudenti se domů nerozešli. Vydali se do středu města a teď už zpívali. Z Karlova náměstí je policie vytlačila, a tak se uchýlili do budovy české techniky a z otevřených oken volali: „Ať žije svoboda!“ Policie zatelefonovala rektorovi, ať dá okna zavřít. U řeky strhávali lidé z tramvají německo-české tabulky a házeli je do Vltavy. Na Národní třídě potkali vůz Karla Hermanna Franka. Jeho řidič skončil v nemocnici se zlomeným nosem.\n\nNaposledy se zpívalo před právnickou fakultou. Přijela pohotovost SS, studenti utekli do budovy a esesáci za nimi. Byl mezi nimi i Stanislav Kaska:\n\n[[quote:2]]\n\nVšichni takové štěstí neměli. Z fakulty odvezli esesáci tři studenty. V ulicích zatýkala i česká policie, většinou zase studenty. Nejmladší byla devatenáctiletá posluchačka filosofie.\n\nOdpoledne byl v celé Praze naprostý klid.\n\nDruhý den odletěli Neurath a Frank do Berlína. Večer se sešel výbor Hlávkovy koleje. Vzpomněli na Opletala, založili na jeho památku nadaci a domluvili se, jak zaplatí pohřeb.\n\nVíckrát už se nesešli.",
+      "zh": "[[link:work-as-usual-1939]]日特纳街枪响的时候[[/link]]，扬·奥普莱塔尔以为有人打了他一拳。医生动了手术，头一个星期，他看上去在慢慢好起来。医学院的同学去医院看他，都相信他能挺过来。\n\n他二十四岁，住在赫拉夫卡学生公寓。约瑟夫·伊拉也住在那里。过了六十五年，他还记得这个朋友：\n\n[[quote:0]]\n\n后来，伤口感染了。主刀医生的儿子记得，父亲常说，那天天冷，是运气不好。奥普莱塔尔穿着厚呢大衣，子弹多半把大衣上的纤维带进了伤口。\n\n他疼得厉害，想回家。朋友们最后一次来看他，要走的时候，他说：[[b]]“我要是喊你们，别回头。”[[/b]]\n\n11月11日上午九点三刻，他去世了。\n\n学生们想好好送他一程。牧师得先向警察保证，葬礼上不发表讲话。11月15日早上，几千个学生来到阿尔贝托夫，排着队从棺材旁走过。他的父母从摩拉维亚赶来了。两个在场的学生写道：\n\n[[quote:1]]\n\n仪式只有十分钟。然后，公寓里的朋友们捧着花圈走在前面，后面是棺材，再后面是家人和教授，最后是学生，多得一眼望不到头。没有人戴三色带。[[b]]几千人走在街上，一点声音也没有。[[/b]]\n\n棺材放上了车，他们才唱起国歌。唱完，有几个人又起头唱另一首歌，旁边的人示意他们安静，唱了几个字，也就停了。\n\n车开往马萨里克火车站。中午，一列火车送扬·奥普莱塔尔回家。\n\n学生们没有回家。他们往市中心走，这回唱出了声。警察把他们赶出查理广场，他们就躲进捷克理工学院，从敞开的窗户里喊：“自由万岁！”警察打电话给校长，请他把窗户关上。河边，有人扯下电车上德捷双语的牌子，扔进了伏尔塔瓦河。在国家大道，他们碰上了弗兰克的车。司机被打断了鼻梁，进了医院。\n\n最后的歌声响在法学院门口。一队党卫军开车赶到，学生们逃进楼里，党卫军追了进去。斯坦尼斯拉夫·卡斯卡也在其中：\n\n[[quote:2]]\n\n不是每个人都有这样的运气。党卫军从法学院带走了三个学生。捷克警察也在街上抓了人，多半是学生，最小的是个十九岁的女生，念哲学。\n\n那天下午，整个布拉格安安静静。\n\n第二天，牛赖特和弗兰克飞去了柏林。晚上，赫拉夫卡公寓的学生委员会开了个会。他们悼念了奥普莱塔尔，用他的名字设了一笔基金，又商量好怎么付葬礼的钱。\n\n这是他们最后一次开会。",
+      "de": "Als [[link:work-as-usual-1939]]in der Žitná die Schüsse fielen[[/link]], dachte Jan Opletal, jemand habe ihn mit der Faust geschlagen. Die Ärzte operierten, und in der ersten Woche schien es ihm besser zu gehen. Seine Kommilitonen besuchten ihn im Krankenhaus und waren sicher, dass er durchkommen würde.\n\nEr war vierundzwanzig und wohnte im Hlávka-Kolleg. Dort wohnte auch Josef Jíra, der sich noch fünfundsechzig Jahre später an ihn erinnerte:\n\n[[quote:0]]\n\nDann entzündete sich die Wunde. Der Sohn des Chirurgen erzählte später, was sein Vater immer sagte: Es war Pech, dass es an jenem Tag kalt war. Opletal trug einen Mantel aus dickem Stoff, und die Kugel hatte wohl Fasern davon in die Wunde getragen.\n\nEr hatte große Schmerzen und wollte nach Hause. Als seine Freunde nach dem letzten Besuch gingen, sagte er zu ihnen: [[b]]„Wenn ich rufe, dreht euch nicht um!“[[/b]]\n\nEr starb am 11. November um Viertel vor zehn am Vormittag.\n\nDie Studenten wollten würdig Abschied nehmen. Der Pfarrer musste der Polizei versprechen, keine Rede zu halten. Am Morgen des 15. November kamen Tausende Studenten zum Albertov und zogen am Sarg vorbei. Aus Mähren waren seine Eltern gekommen. Zwei Studenten, die dabei waren, schrieben:\n\n[[quote:1]]\n\nDie Feier dauerte zehn Minuten. Dann gingen seine Freunde aus dem Kolleg mit den Kränzen voran. Hinter ihnen kam der Sarg, dann die Familie und die Professoren und danach so viele Studenten, dass kein Ende zu sehen war. Niemand trug ein Band. [[b]]Tausende gingen durch die Straße, und es war nichts zu hören.[[/b]]\n\nErst als der Sarg im Wagen lag, sangen sie die Nationalhymne. Ein paar stimmten noch ein weiteres Lied an. Die anderen mahnten zur Ruhe, und nach wenigen Worten verstummten sie.\n\nDer Wagen fuhr zum Masaryk-Bahnhof. Um zwölf Uhr brachte ein Zug Jan Opletal nach Hause.\n\nDie Studenten gingen nicht nach Hause. Sie zogen in Richtung Zentrum, und jetzt sangen sie. Vom Karlsplatz wurden sie vertrieben, also flüchteten sie in die Tschechische Technische Hochschule und riefen aus den offenen Fenstern: „Es lebe die Freiheit!“ Die Polizei rief beim Rektor an, er möge die Fenster schließen lassen. Am Fluss rissen Leute die deutsch-tschechischen Schilder von den Straßenbahnen und warfen sie in die Moldau. In der Nationalstraße trafen sie auf den Wagen von Karl Hermann Frank. Sein Fahrer kam mit gebrochener Nase ins Krankenhaus.\n\nZum letzten Mal wurde vor der Juristischen Fakultät gesungen. Ein SS-Kommando fuhr vor, die Studenten rannten ins Gebäude und die SS hinterher. Unter ihnen war Stanislav Kaska:\n\n[[quote:2]]\n\nNicht alle hatten so viel Glück. Aus der Fakultät nahm die SS drei Studenten mit. Auch die tschechische Polizei hatte auf den Straßen Leute festgenommen, die meisten von ihnen Studenten. Die Jüngste war neunzehn und studierte Philosophie.\n\nAm Nachmittag war es in ganz Prag vollkommen ruhig.\n\nAm nächsten Tag flogen Neurath und Frank nach Berlin. Am Abend kam der Ausschuss des Hlávka-Kollegs zusammen. Sie gedachten Opletals, gründeten einen Fonds in seinem Namen und einigten sich, wie das Begräbnis zu bezahlen sei.\n\nEs war ihre letzte Sitzung."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "He was a very fine young man, very smart, a student par excellence. You know … bullets don’t choose their victims.",
+          "cz": "Byl to moc dobrý mladý muž, velmi chytrý, student par excellence. Víte … kulky si oběti nevybírají.",
+          "zh": "他是个很好的年轻人，非常聪明，是最出色的学生。你知道……子弹是不挑人的。",
+          "de": "Er war ein sehr feiner junger Mann, sehr klug, ein Student par excellence. Wissen Sie … Kugeln suchen sich ihre Opfer nicht aus."
+        },
+        "attribution": {
+          "en": "Josef Jíra, Radio Prague, 2004",
+          "cz": "Josef Jíra, Radio Praha, 2004",
+          "zh": "约瑟夫·伊拉，布拉格广播电台，2004年",
+          "de": "Josef Jíra, Radio Prag, 2004"
+        }
+      },
+      {
+        "text": {
+          "en": "The aged father of our dead friend comes to take leave of his beloved son. His grief cannot be put into words.",
+          "cz": "Stařičký otec našeho zemřelého kolegy přichází, aby se rozloučil se svým milovaným synem. Jeho zármutek se nedá slovy vyjádřit.",
+          "zh": "我们死去的同学的老父亲走了进来，来和心爱的儿子告别。他的悲痛，没有话能形容。",
+          "de": "Der greise Vater unseres verstorbenen Kollegen kommt, um von seinem geliebten Sohn Abschied zu nehmen. Sein Schmerz lässt sich nicht in Worte fassen."
+        },
+        "attribution": {
+          "en": "A. Peřina and K. Hýbek, students",
+          "cz": "A. Peřina a K. Hýbek, studenti",
+          "zh": "A. 佩日纳和K. 希贝克，学生",
+          "de": "A. Peřina und K. Hýbek, Studenten"
+        }
+      },
+      {
+        "text": {
+          "en": "Professor Tureček was there, and when he saw what was going on, and the SS burst in, he suddenly started to lecture. He lectured and lectured, and he told them: “No, these students have been here.”",
+          "cz": "Byl tam profesor Tureček a ten najednou, když viděl, o co jde, to tam vtrhli i esesáci, tak najednou začal přednášet a přednášel a říkal: „Ne, ti študenti tady byli.“",
+          "zh": "图雷切克教授在那里。他一看是怎么回事，党卫军也冲进来了，就忽然讲起课来，讲啊讲啊，还对他们说：“不，这些学生一直都在这儿。”",
+          "de": "Professor Tureček war dort, und als er sah, was los war, und die SS hereinstürmte, begann er plötzlich eine Vorlesung. Er redete und redete und sagte: „Nein, diese Studenten waren hier.“"
+        },
+        "attribution": {
+          "en": "Stanislav Kaska, Memory of Nations",
+          "cz": "Stanislav Kaska, Paměť národa",
+          "zh": "斯坦尼斯拉夫·卡斯卡，“民族记忆”口述档案",
+          "de": "Stanislav Kaska, Gedächtnis der Nation"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-opletala-a-sedlacka",
+        "relation": {
+          "en": "In Žitná, where Opletal was hit, his name is on the wall",
+          "cz": "V Žitné, kde Opletala zasáhla kulka, je na zdi jeho jméno",
+          "zh": "奥普莱塔尔在日特纳街中枪，墙上刻着他的名字",
+          "de": "In der Žitná, wo Opletal getroffen wurde, steht sein Name an der Mauer"
+        }
+      },
+      {
+        "slug": "hlavkova-kolej",
+        "relation": {
+          "en": "He lived here, and his friends carried the wreaths",
+          "cz": "Tady bydlel a jeho přátelé odtud nesli věnce",
+          "zh": "他住在这里，送葬时朋友们捧着花圈走在前面",
+          "de": "Hier wohnte er, und seine Freunde trugen die Kränze"
+        }
+      },
+      {
+        "slug": "kampus-albertov",
+        "relation": {
+          "en": "The funeral began here on 15 November",
+          "cz": "Tady začal 15. listopadu pohřeb",
+          "zh": "11月15日，葬礼从这里开始",
+          "de": "Hier begann am 15. November das Begräbnis"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "At noon the train left for Moravia",
+          "cz": "V poledne odtud odjel vlak na Moravu",
+          "zh": "中午，火车从这里开往摩拉维亚",
+          "de": "Um zwölf Uhr fuhr hier der Zug nach Mähren ab"
+        }
+      },
+      {
+        "slug": "budova-byvale-ceske-polytechniky",
+        "relation": {
+          "en": "Students shouted “Long live freedom!” from its windows",
+          "cz": "Studenti tu z oken volali „Ať žije svoboda!“",
+          "zh": "学生们从这里的窗户喊“自由万岁！”",
+          "de": "Aus diesen Fenstern riefen Studenten „Es lebe die Freiheit!“"
+        }
+      },
+      {
+        "slug": "pravnicka-fakulta-uk-knihovna",
+        "relation": {
+          "en": "Professor Tureček began his lecture here",
+          "cz": "Tady začal přednášet profesor Tureček",
+          "zh": "图雷切克教授在这里忽然讲起课来",
+          "de": "Hier begann Professor Tureček seine Vorlesung"
+        }
+      }
+    ],
+    "images": [
+      "/history/dont-look-back-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, 15 November 1939. Students shout from a window of the Czech Technical University while their friends weep over a photograph of Jan Opletal. Czech policemen look up from Charles Square, and a German patrol passes behind them.",
+        "cz": "Praha, 15. listopadu 1939. Studenti volají z okna české techniky a jejich přátelé pláčou nad fotografií Jana Opletala. Z Karlova náměstí k nim vzhlížejí čeští policisté a za nimi prochází německá hlídka.",
+        "zh": "1939年11月15日，布拉格。学生们在捷克理工学院的窗口呼喊，身后的朋友捧着扬·奥普莱塔尔的照片落泪。查理广场上，捷克警察抬头望着他们，一队德国巡逻兵正从后面走过。",
+        "de": "Prag, 15. November 1939. Studenten rufen aus einem Fenster der Tschechischen Technischen Hochschule, während ihre Freunde über einem Foto von Jan Opletal weinen. Vom Karlsplatz blicken tschechische Polizisten herauf, hinter ihnen geht eine deutsche Streife vorbei."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Jan_Opletal",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Znali jsme Jana Opletala",
+          "description": {
+            "en": "“We Knew Jan Opletal”: a performance by the Memory of Nations Theatre, in Czech (Memory of Nations, YouTube)",
+            "cz": "Představení Divadla Paměti národa (Paměť národa, YouTube)",
+            "zh": "“我们认识扬·奥普莱塔尔”：“民族记忆”剧团的演出，捷克语（“民族记忆”，YouTube）",
+            "de": "„Wir kannten Jan Opletal“: eine Aufführung des Theaters des Gedächtnisses der Nation, auf Tschechisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=hqJo--o-_5I"
+        },
+        {
+          "label": "Commemorating Jan Opletal",
+          "description": {
+            "en": "His friend Josef Jíra remembers him, in English (Radio Prague)",
+            "cz": "Vzpomíná jeho přítel Josef Jíra, anglicky (Radio Praha)",
+            "zh": "他的朋友约瑟夫·伊拉的回忆，英语（布拉格广播电台）",
+            "de": "Sein Freund Josef Jíra erinnert sich, auf Englisch (Radio Prag)"
+          },
+          "url": "https://english.radio.cz/node/8092952"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  // Sources: nacr.cz PH 29/1 2021 (Ansorgová, Hanousek: Matoušek, the keys, the audience, Ježek’s memory); HUCP 64/2 (Hitler on 16 Nov.);
+  // cs.wikipedia on each of the nine; seznamzpravy.cz 295902 (Kaska); plus.rozhlas.cz 8067621 (Srdečný). Šaffránek’s hat rests on
+  // ztratyanalezy.info alone, hence "it is said". The hour of the executions differs by source and is left out.
+  {
+    "slug": "nine-1939",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1939.88,
+    "year": {
+      "en": "16–17 November 1939",
+      "cz": "16.–17. listopadu 1939",
+      "zh": "1939年11月16日至17日",
+      "de": "16.–17. November 1939"
+    },
+    "title": {
+      "en": "Nine",
+      "cz": "Devět",
+      "zh": "九个人",
+      "de": "Neun"
+    },
+    "hookLine": {
+      "en": "On Friday they had an appointment with the President.",
+      "cz": "Na pátek byli objednaní u pana prezidenta.",
+      "zh": "他们约好了，星期五去见总统。",
+      "de": "Für Freitag hatten sie einen Termin beim Präsidenten."
+    },
+    "summary": {
+      "en": "Friday 17 November 1939 was to be an important day for the Czech student unions. They had an audience with President Hácha, and they wanted to ask him to help the students who had been arrested after [[link:dont-look-back-1939]]Jan Opletal’s funeral[[/link]].\n\nThe audience had been arranged by Josef Matoušek, a historian of thirty-three at Charles University. He knew he was in danger. Friends told him to hide in the country, and one of them gave him the keys to a weekend cottage. He put the keys in his pocket and stayed. The students were in uproar, and he was trying to hold them back:\n\n[[quote:0]]\n\nIn Prague nothing did happen. It happened in Berlin. On 16 November Hitler received Neurath and Frank, and he had the Czech envoy, Chvalkovský, called in. He closed the Czech universities for three years, and he gave Chvalkovský a message to take back to Prague:\n\n[[quote:1]]\n\nThat evening the students were still holding a meeting. The Gestapo walked in and arrested them. Jaroslav Klíma had not even been at the meeting. He had only come to see a friend. [[b]]They took him too.[[/b]]\n\nAt about four in the morning they came for Matoušek, at his parents’ flat. They found the keys to the cottage on him.\n\nMarek Frauwirth was arrested half an hour later. He was a Jew from Slovakia, he had hitchhiked half of Europe, and he played the violin and the guitar. He worked at the Slovak consulate, where he secretly helped to make false passports for people who had to get out. On the day of the funeral he had lost a briefcase full of leaflets.\n\nMeanwhile the lorries had stopped outside the student dormitories. SS men burst into Stanislav Kaska’s room and hit him with a rifle butt:\n\n[[quote:2]]\n\nThe Švehla dormitory had a cinema of its own. The SS drove the students into it, many of them still in pyjamas. The same thing was happening in the Hlávka and Masaryk dormitories, and in Brno and Příbram too.\n\nThey were taken to the barracks in Ruzyně and made to lie in the sawdust of the riding hall. Everyone was given a number on a piece of string. Then they were sorted. Foreigners and Slovaks could go, and so could those who were not yet twenty. [[b]]A birthday decided it.[[/b]]\n\nThat day nine men were shot in Ruzyně, without a trial: Josef Matoušek, Josef Adamec, Jan Černý, Marek Frauwirth, Jaroslav Klíma, Bedřich Koula, František Skorkovský, Václav Šaffránek and Jan Weinert. Their politics ran from the far right to the left. Some of them had led the students in [[link:give-back-the-sceptres-1934]]the fight over the university insignia[[/link]] five years before. Several had spent their last two days asking for others to be released.\n\nŠaffránek was the youngest. He was eighteen, and he had been a university student for six weeks. But he had not been brought in from a dormitory. He kept the minutes for the student union, and the Gestapo had come for him at two in the morning, at his parents’ flat. [[b]]His age did not save him.[[/b]]\n\nThe next morning, it is said, a Czech policeman brought his parents a hat, a notebook, a penknife and a fountain pen. For a long time they would not believe it. Everyone was saying that the youngest students had been let go.\n\nNotices signed by Neurath went up in the streets. The Czech universities were closed for three years, nine “perpetrators” had been shot, and a larger number had been arrested. Fifteen thousand students had nowhere to study.\n\nAbout twelve hundred were taken to the concentration camp at Sachsenhausen, near Berlin. They slept on the floor, five to two straw mattresses, and in the morning they tore their blankets off the boards, where they had frozen fast. Thirty-five of them died there.\n\nVojmír Srdečný from the Švehla dormitory was twenty. He remembered the first postcard he was allowed to send his parents. The text was dictated:\n\n[[quote:3]]",
+      "cz": "Pátek 17. listopadu 1939 měl být pro české studentské svazy důležitý den. Měly slíbenou audienci u prezidenta Háchy a chtěly ho požádat, aby pomohl studentům zatčeným po [[link:dont-look-back-1939]]pohřbu Jana Opletala[[/link]].\n\nAudienci vyjednal Josef Matoušek, třiatřicetiletý historik z Univerzity Karlovy. Věděl, že je v nebezpečí. Přátelé mu radili, ať se schová na venkově, a jeden z nich mu dal klíče od své chaty. Matoušek strčil klíče do kapsy a zůstal. Studenti měli rozbouřené hlavy a on se je snažil udržet v klidu:\n\n[[quote:0]]\n\nV Praze se nic nestalo. Stalo se to v Berlíně. 16. listopadu přijal Hitler Neuratha a Franka a nechal si zavolat i českého vyslance Chvalkovského. České vysoké školy uzavřel na tři roky a Chvalkovskému uložil, co má vyřídit v Praze:\n\n[[quote:1]]\n\nVečer studenti ještě schůzovali. Vtom vešlo gestapo a pozatýkalo je. Jaroslav Klíma na schůzi ani nebyl. Přišel se jen setkat s kamarádkou. [[b]]Vzali ho také.[[/b]]\n\nKolem čtvrté ráno si přišli pro Matouška do bytu jeho rodičů. Našli u něj klíče od chaty.\n\nO půl hodiny později zatkli Marka Frauwirtha. Byl to slovenský Žid, projel stopem půl Evropy a hrál na housle i na kytaru. Pracoval na slovenském konzulátě a tajně tam pomáhal vyrábět falešné pasy pro lidi, kteří museli pryč. V den pohřbu ztratil aktovku plnou letáků.\n\nMezitím zastavily nákladní vozy před studentskými kolejemi. Ke Stanislavu Kaskovi vtrhli do pokoje esesáci a udeřili ho pažbou:\n\n[[quote:2]]\n\nŠvehlova kolej měla vlastní kino. Esesáci tam studenty nahnali, mnohé ještě v pyžamu. Totéž se dělo v Hlávkově a Masarykově koleji a také v Brně a v Příbrami.\n\nOdvezli je do kasáren v Ruzyni a museli si lehnout do pilin v jízdárně. Každý dostal číslo na provázku. Potom je třídili. Cizinci a Slováci směli jít, a také ti, kterým ještě nebylo dvacet. [[b]]Rozhodovalo datum narození.[[/b]]\n\nToho dne bylo v Ruzyni bez soudu zastřeleno devět mužů: Josef Matoušek, Josef Adamec, Jan Černý, Marek Frauwirth, Jaroslav Klíma, Bedřich Koula, František Skorkovský, Václav Šaffránek a Jan Weinert. Politicky sahali od krajní pravice až k levici. Někteří z nich vedli před pěti lety studenty v [[link:give-back-the-sceptres-1934]]boji o univerzitní insignie[[/link]]. Několik jich poslední dva dny života prosilo za propuštění druhých.\n\nNejmladší byl Šaffránek. Bylo mu osmnáct a vysokoškolákem byl šest týdnů. Jenže jeho nepřivezli z koleje. Byl zapisovatelem studentského svazu a gestapo si pro něj přišlo ve dvě v noci do bytu rodičů. [[b]]Věk ho nezachránil.[[/b]]\n\nDruhý den ráno prý přinesl český policista jeho rodičům klobouk, zápisník, kapesní nůž a plnicí pero. Dlouho tomu nechtěli uvěřit. Všude se přece říkalo, že nejmladší studenty pustili.\n\nV ulicích se objevily vyhlášky s podpisem Neuratha. České vysoké školy jsou na tři roky uzavřeny, devět „pachatelů“ bylo zastřeleno a větší počet osob zatčen. Patnáct tisíc studentů nemělo kde studovat.\n\nAsi dvanáct set jich odvlekli do koncentračního tábora Sachsenhausen u Berlína. Spali na zemi, pět lidí na dvou slamnících, a ráno odtrhávali deky přimrzlé k podlaze. Pětatřicet jich tam zemřelo.\n\nVojmíru Srdečnému ze Švehlovy koleje bylo dvacet. Pamatoval si první lístek, který směl poslat rodičům. Text jim nadiktovali:\n\n[[quote:3]]",
+      "zh": "1939年11月17日，星期五，本该是捷克学生会的大日子。他们约好了去见哈卡总统，想请他出面，救出[[link:dont-look-back-1939]]扬·奥普莱塔尔葬礼[[/link]]后被抓的学生。\n\n这次会面是约瑟夫·马托谢克谈下来的。他三十三岁，是查理大学的历史学者。他知道自己有危险。朋友们劝他去乡下躲一躲，有一个还把自己小屋的钥匙给了他。他把钥匙放进口袋，留了下来。学生们群情激愤，他正忙着劝住他们：\n\n[[quote:0]]\n\n布拉格没有出事，事情出在柏林。11月16日，希特勒接见了牛赖特和弗兰克，又把捷克的使节赫瓦尔科夫斯基叫了去。他下令把捷克的大学关闭三年，还要赫瓦尔科夫斯基把一番话带回布拉格：\n\n[[quote:1]]\n\n那天晚上，学生们还在开会。盖世太保走进来，把他们抓走了。雅罗斯拉夫·克利马根本没有参加会议，只是来找一个朋友。[[b]]他们把他也带走了。[[/b]]\n\n凌晨四点左右，他们到马托谢克父母家里抓走了他。小屋的钥匙，还在他身上。\n\n半小时后，他们抓走了马雷克·弗劳维尔特。他是斯洛伐克来的犹太人，搭便车走过半个欧洲，会拉小提琴，也会弹吉他。他在斯洛伐克领事馆工作，暗地里帮忙做假护照，给那些非走不可的人。葬礼那天，他丢了一个公文包，里面全是传单。\n\n这时候，卡车已经停在了各个学生公寓门口。党卫军闯进斯坦尼斯拉夫·卡斯卡的房间，给了他一枪托：\n\n[[quote:2]]\n\n什韦赫拉公寓有自己的电影院。党卫军把学生都赶了进去，许多人还穿着睡衣。赫拉夫卡公寓、马萨里克公寓，还有布尔诺和普日布拉姆，也是一样。\n\n他们被拉到鲁济涅的兵营，躺在骑术厅的锯末上，每人领到一个拴着绳子的号码。接着开始分人。外国人和斯洛伐克人可以走，不满二十岁的也可以走。[[b]]是走是留，看的是生日。[[/b]]\n\n那一天，九个人在鲁济涅被枪杀，没有经过审判：约瑟夫·马托谢克、约瑟夫·阿达梅茨、扬·切尔尼、马雷克·弗劳维尔特、雅罗斯拉夫·克利马、贝德日赫·科乌拉、弗兰季谢克·斯科尔科夫斯基、瓦茨拉夫·沙弗拉内克、扬·魏纳特。他们的政见从极右到左派都有。五年前[[link:give-back-the-sceptres-1934]]争夺大学权杖[[/link]]的时候，其中几个人还是学生的领头人。有好几个人，生命的最后两天都在为别人求情。\n\n沙弗拉内克最小，十八岁，才上了六个星期大学。可他不是从宿舍里抓来的。他是学生会的书记员，凌晨两点，盖世太保到他父母家里抓走了他。[[b]]年纪小，没能救他的命。[[/b]]\n\n据说第二天早上，一个捷克警察给他父母送来了一顶帽子、一个笔记本、一把小刀和一支钢笔。他们很久都不肯相信。外面不是都在说，年纪小的学生已经放了吗？\n\n街上贴出了牛赖特署名的布告：捷克的大学关闭三年，九名“肇事者”已被枪决，另有较多的人被捕。一万五千名学生没有了学校。\n\n大约一千二百人被送进柏林附近的萨克森豪森集中营。他们睡在地上，五个人挤两张草垫，早上起来，得把冻在地板上的毯子一点点撕下来。有三十五个人死在了那里。\n\n住在什韦赫拉公寓的沃伊米尔·斯尔德奇尼那年二十岁。他还记得获准寄给父母的第一张明信片，内容是别人念，他们写：\n\n[[quote:3]]",
+      "de": "Freitag, der 17. November 1939, sollte für die tschechischen Studentenverbände ein wichtiger Tag werden. Sie hatten eine Audienz bei Präsident Hácha und wollten ihn bitten, den Studenten zu helfen, die nach [[link:dont-look-back-1939]]Jan Opletals Begräbnis[[/link]] verhaftet worden waren.\n\nAusgehandelt hatte die Audienz Josef Matoušek, ein dreiunddreißigjähriger Historiker der Karlsuniversität. Er wusste, dass er in Gefahr war. Freunde rieten ihm, sich auf dem Land zu verstecken, und einer gab ihm die Schlüssel zu seinem Wochenendhaus. Matoušek steckte die Schlüssel ein und blieb. Unter den Studenten gärte es, und er versuchte, sie zurückzuhalten:\n\n[[quote:0]]\n\nIn Prag geschah nichts. Es geschah in Berlin. Am 16. November empfing Hitler Neurath und Frank und ließ auch den tschechischen Gesandten Chvalkovský rufen. Die tschechischen Hochschulen schloss er für drei Jahre, und Chvalkovský trug er auf, was er in Prag auszurichten habe:\n\n[[quote:1]]\n\nAm Abend hielten die Studenten noch eine Sitzung ab. Da kam die Gestapo herein und verhaftete sie. Jaroslav Klíma hatte an der Sitzung gar nicht teilgenommen. Er war nur gekommen, um eine Freundin zu treffen. [[b]]Sie nahmen ihn auch mit.[[/b]]\n\nGegen vier Uhr früh holten sie Matoušek aus der Wohnung seiner Eltern. Die Schlüssel zum Wochenendhaus fanden sie bei ihm.\n\nEine halbe Stunde später verhafteten sie Marek Frauwirth. Er war Jude und kam aus der Slowakei, war per Anhalter durch halb Europa gereist und spielte Geige und Gitarre. Er arbeitete im slowakischen Konsulat und half dort heimlich, falsche Pässe für Menschen herzustellen, die fliehen mussten. Am Tag des Begräbnisses hatte er eine Aktentasche voller Flugblätter verloren.\n\nInzwischen hielten die Lastwagen vor den Studentenheimen. SS-Männer stürmten in Stanislav Kaskas Zimmer und schlugen ihn mit dem Gewehrkolben:\n\n[[quote:2]]\n\nDas Švehla-Studentenheim hatte ein eigenes Kino. Dort trieb die SS die Studenten hinein, viele noch im Schlafanzug. Dasselbe geschah im Hlávka-Kolleg und im Masaryk-Studentenheim, und auch in Brünn und Příbram.\n\nMan brachte sie in die Kaserne von Ruzyně, wo sie sich in der Reithalle in die Sägespäne legen mussten. Jeder bekam eine Nummer an einer Schnur. Dann wurde sortiert. Ausländer und Slowaken durften gehen, ebenso alle, die noch keine zwanzig waren. [[b]]Das Geburtsdatum entschied.[[/b]]\n\nAn diesem Tag wurden in Ruzyně neun Männer ohne Gerichtsverfahren erschossen: Josef Matoušek, Josef Adamec, Jan Černý, Marek Frauwirth, Jaroslav Klíma, Bedřich Koula, František Skorkovský, Václav Šaffránek und Jan Weinert. Politisch reichten sie von ganz rechts bis links. Einige hatten fünf Jahre zuvor die Studenten im [[link:give-back-the-sceptres-1934]]Streit um die Insignien der Universität[[/link]] angeführt. Mehrere hatten sich in ihren letzten beiden Tagen für die Freilassung anderer eingesetzt.\n\nŠaffránek war der Jüngste. Er war achtzehn und seit sechs Wochen Student. Aber ihn hatte man nicht aus einem Studentenheim gebracht. Er war Schriftführer des Studentenverbands, und die Gestapo hatte ihn um zwei Uhr nachts aus der Wohnung seiner Eltern geholt. [[b]]Sein Alter rettete ihn nicht.[[/b]]\n\nAm nächsten Morgen soll ein tschechischer Polizist seinen Eltern einen Hut, ein Notizbuch, ein Taschenmesser und einen Füllfederhalter gebracht haben. Lange wollten sie es nicht glauben. Überall hieß es doch, die jüngsten Studenten seien freigelassen worden.\n\nIn den Straßen erschienen Bekanntmachungen mit Neuraths Unterschrift. Die tschechischen Hochschulen seien für drei Jahre geschlossen, neun „Täter“ erschossen und eine größere Zahl von Personen verhaftet. Fünfzehntausend Studenten hatten keine Hochschule mehr.\n\nEtwa zwölfhundert wurden ins Konzentrationslager Sachsenhausen bei Berlin verschleppt. Sie schliefen auf dem Boden, fünf Mann auf zwei Strohsäcken, und rissen morgens die Decken los, die an den Dielen festgefroren waren. Fünfunddreißig von ihnen starben dort.\n\nVojmír Srdečný aus dem Švehla-Studentenheim war zwanzig. Er erinnerte sich an die erste Postkarte, die er seinen Eltern schicken durfte. Der Text wurde diktiert:\n\n[[quote:3]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Into the streets, against machine guns, with bare hands? … On Friday I am announced with them to the President. If only nothing happens until then!",
+          "cz": "Do ulic proti mašinkvérům s holýma rukama? … V pátek jsem ohlášen s nimi u pana presidenta. Jen aby do té doby se nic nestalo!",
+          "zh": "赤手空拳上街，去对付机关枪？……星期五我已经约好，带他们去见总统。但愿在那之前别出什么事！",
+          "de": "Auf die Straße, gegen Maschinengewehre, mit bloßen Händen? … Am Freitag bin ich mit ihnen beim Herrn Präsidenten angemeldet. Wenn bis dahin nur nichts passiert!"
+        },
+        "attribution": {
+          "en": "Josef Matoušek, as remembered by František Ježek",
+          "cz": "Josef Matoušek, jak si pamatoval František Ježek",
+          "zh": "约瑟夫·马托谢克的话，弗兰季谢克·耶热克回忆",
+          "de": "Josef Matoušek, wie František Ježek sich erinnerte"
+        }
+      },
+      {
+        "text": {
+          "en": "He regrets that he did not deal with the Czechs as he did with the Poles … He will not shrink from putting even cannon in the streets … Unless conditions change radically and fundamentally, he will have all members of the German nation moved out of Prague, and he will destroy Prague.",
+          "cz": "Lituje, že s Čechy nenaložil jako s Poláky … Nebude se ostýchati postaviti do ulic třeba i děla … Jestliže se poměry radikálně a podstatně nezmění, dá z Prahy vystěhovati všechny příslušníky německého národa a Prahu zničí.",
+          "zh": "他后悔没有像对待波兰人那样对待捷克人……他会毫不犹豫地把大炮也摆上街头……如果情况没有彻底的、根本的改变，他就把所有德国人迁出布拉格，然后毁掉布拉格。",
+          "de": "Er bedauere, mit den Tschechen nicht so verfahren zu sein wie mit den Polen … Er werde sich nicht scheuen, selbst Kanonen in die Straßen zu stellen … Wenn sich die Verhältnisse nicht radikal und grundlegend änderten, werde er alle Angehörigen des deutschen Volkes aus Prag aussiedeln und Prag zerstören."
+        },
+        "attribution": {
+          "en": "Hitler’s message to the Czech government, as brought back by Chvalkovský",
+          "cz": "Hitlerův vzkaz české vládě, jak ho vyřídil Chvalkovský",
+          "zh": "希特勒给捷克政府的口信，由赫瓦尔科夫斯基转述",
+          "de": "Hitlers Botschaft an die tschechische Regierung, überbracht von Chvalkovský"
+        }
+      },
+      {
+        "text": {
+          "en": "It was strange that there was nobody in the corridor. I said to myself: “Good God, what’s going on?” Then we got to the cinema.",
+          "cz": "Bylo divné, že na chodbě nikdo nebyl. Říkal jsem si: „Krucifix, co se děje?“ Dostali jsme se až do biografu.",
+          "zh": "奇怪的是，走廊上一个人也没有。我心想：“天哪，出什么事了？”就这样，我们一直走到了电影院。",
+          "de": "Es war seltsam, dass auf dem Gang niemand war. Ich dachte: „Kruzifix, was ist hier los?“ Dann kamen wir ins Kino."
+        },
+        "attribution": {
+          "en": "Stanislav Kaska, Memory of Nations",
+          "cz": "Stanislav Kaska, Paměť národa",
+          "zh": "斯坦尼斯拉夫·卡斯卡，“民族记忆”口述档案",
+          "de": "Stanislav Kaska, Gedächtnis der Nation"
+        }
+      },
+      {
+        "text": {
+          "en": "Dear parents, I am healthy, I am doing well.",
+          "cz": "Drazí rodiče, jsem zdráv, daří se mi dobře.",
+          "zh": "亲爱的爸爸妈妈，我很健康，我过得很好。",
+          "de": "Liebe Eltern, ich bin gesund, es geht mir gut."
+        },
+        "attribution": {
+          "en": "The dictated postcard, remembered by Vojmír Srdečný, Memory of Nations",
+          "cz": "Nadiktovaný lístek, vzpomínka Vojmíra Srdečného, Paměť národa",
+          "zh": "统一口授的明信片，沃伊米尔·斯尔德奇尼回忆，“民族记忆”口述档案",
+          "de": "Die diktierte Postkarte, erinnert von Vojmír Srdečný, Gedächtnis der Nation"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "svehlova-kolej",
+        "relation": {
+          "en": "The students were driven into the dormitory’s own cinema",
+          "cz": "Studenty tu nahnali do kolejního kina",
+          "zh": "学生们被赶进了公寓自己的电影院",
+          "de": "Hier trieb man die Studenten ins hauseigene Kino"
+        }
+      },
+      {
+        "slug": "hlavkova-kolej",
+        "relation": {
+          "en": "Raided in the same night",
+          "cz": "Přepadena téže noci",
+          "zh": "同一夜遭到突袭",
+          "de": "In derselben Nacht überfallen"
+        }
+      },
+      {
+        "slug": "masarykova-kolej",
+        "relation": {
+          "en": "Raided too, and then kept by the Gestapo",
+          "cz": "Také přepadena, budovu si pak nechalo gestapo",
+          "zh": "也遭到突袭，后来被盖世太保占用",
+          "de": "Ebenfalls überfallen, danach behielt die Gestapo das Haus"
+        }
+      },
+      {
+        "slug": "kasarna-ruzyne",
+        "relation": {
+          "en": "The students lay in the riding hall, and the nine were shot in the barracks",
+          "cz": "Studenti leželi v jízdárně a devět mužů bylo v kasárnách zastřeleno",
+          "zh": "学生们躺在骑术厅里，九个人在兵营中被枪杀",
+          "de": "Die Studenten lagen in der Reithalle, die Neun wurden in der Kaserne erschossen"
+        }
+      },
+      {
+        "slug": "karolinum",
+        "relation": {
+          "en": "Charles University was closed, like all the Czech universities",
+          "cz": "Univerzitu Karlovu zavřeli stejně jako všechny české vysoké školy",
+          "zh": "查理大学和所有捷克大学一起被关闭",
+          "de": "Die Karlsuniversität wurde geschlossen, wie alle tschechischen Hochschulen"
+        }
+      }
+    ],
+    "images": [
+      "/history/nine-1939.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, early on 18 November 1939. A Czech policeman brings Václav Šaffránek’s hat to his parents’ flat, with his notebook, penknife and fountain pen inside. He was eighteen, the youngest of the nine.",
+        "cz": "Praha, časně ráno 18. listopadu 1939. Český policista přináší do bytu rodičů klobouk Václava Šaffránka a v něm jeho zápisník, kapesní nůž a plnicí pero. Bylo mu osmnáct, z devíti byl nejmladší.",
+        "zh": "1939年11月18日清晨，布拉格。一个捷克警察把瓦茨拉夫·沙弗拉内克的帽子送到他父母家，里面放着他的笔记本、小刀和钢笔。他十八岁，是九个人里最小的一个。",
+        "de": "Prag, am frühen Morgen des 18. November 1939. Ein tschechischer Polizist bringt den Hut von Václav Šaffránek in die Wohnung seiner Eltern, darin sein Notizbuch, sein Taschenmesser und sein Füllfederhalter. Er war achtzehn, der Jüngste der neun."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Uzav%C5%99en%C3%AD_%C4%8Desk%C3%BDch_vysok%C3%BDch_%C5%A1kol_17._listopadu_1939",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Why is November 17th important?",
+          "description": {
+            "en": "An excerpt from a discussion on the students of 1939, in English (British Czech and Slovak Association, YouTube)",
+            "cz": "Ukázka z debaty o studentech roku 1939, anglicky (British Czech and Slovak Association, YouTube)",
+            "zh": "关于1939年那些学生的讨论会片段，英语（英国捷克与斯洛伐克协会，YouTube）",
+            "de": "Ausschnitt aus einer Diskussion über die Studenten von 1939, auf Englisch (British Czech and Slovak Association, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=sIlGKguYm7A"
+        },
+        {
+          "label": "Jaroslav Franc: 17. listopad 1939",
+          "description": {
+            "en": "A witness on the arrest of the students, in Czech (Memory of Nations, YouTube)",
+            "cz": "Pamětník o zatýkání studentů (Paměť národa, YouTube)",
+            "zh": "亲历者讲述学生被捕，捷克语（“民族记忆”，YouTube）",
+            "de": "Ein Zeitzeuge über die Verhaftung der Studenten, auf Tschechisch (Gedächtnis der Nation, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=_ataKq9Lcsg"
+        },
+        {
+          "label": "Vojmír Srdečný",
+          "description": {
+            "en": "The last witness of the raid, his life and letters, in Czech (Czech Radio)",
+            "cz": "Poslední pamětník razie, jeho život a dopisy (Český rozhlas)",
+            "zh": "那一夜最后一位亲历者的一生和书信，捷克语（捷克广播电台）",
+            "de": "Der letzte Zeitzeuge der Razzia, sein Leben und seine Briefe, auf Tschechisch (Tschechischer Rundfunk)"
+          },
+          "url": "https://plus.rozhlas.cz/zemrel-vojmir-srdecny-posledni-pametnik-razie-na-studentskych-kolejich-17-8067621"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "bells-for-someone-elses-victory-1940",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1940.43,
+    "year": {
+      "en": "June 1940",
+      "cz": "červen 1940",
+      "zh": "1940年6月",
+      "de": "Juni 1940"
+    },
+    "title": {
+      "en": "Unwilling Bells",
+      "cz": "Neochotné zvony",
+      "zh": "不情愿的钟声",
+      "de": "Widerwillige Glocken"
+    },
+    "hookLine": {
+      "en": "The bells rang for days, and the Czechs had won nothing.",
+      "cz": "Zvony zněly celé dny, a Češi přitom nic nevyhráli.",
+      "zh": "钟声响了好几天，可捷克人什么也没有赢。",
+      "de": "Tagelang läuteten die Glocken, und die Tschechen hatten nichts gewonnen."
+    },
+    "summary": {
+      "en": "On 1 September 1939, the day German troops marched into Poland, Hitler had a promise for the West as well:\n\n[[quote:0]]\n\nThe Czechs already knew what his promises were worth. This one lasted eight months. On 10 May 1940 German troops crossed the borders of the Netherlands, Belgium and Luxembourg, and then it was the turn of France. The French had spent ten years building the Maginot Line, and it was very strong. The Germans thought so too, and went round it.\n\nThe British army that had come to help was driven back with the French to the sea at Dunkirk. Britain sent warships, ferries, even fishing boats and yachts, and brought more than three hundred thousand men across the Channel. On 4 June the last ships left, and the town was in German hands. In the Reich and in the Protectorate, every Catholic church was ordered to [[b]]ring its bells for three days[[/b]]. For those three days, the bells of Prague rang very unwillingly.\n\nThe next day those who listened to London in secret heard Jan Masaryk, the son of the first president. He had been to a port in the south of England:\n\n[[quote:1]]\n\nIn Prague the front was moving closer to Paris in every newspaper. France had been the great ally, the country the Czechs had counted on, and the one that [[link:peace-for-our-time-1938]]signed at Munich[[/link]]. Many were still counting on it now.\n\nNobody said so aloud. But on 13 June the pro-Nazi paper Vlajka, “The Flag”, looked around Prague and was offended:\n\n[[quote:2]]\n\nThe next day German soldiers marched into Paris.\n\nTwo days later the composer Vítězslava Kaprálová died after a short illness in Montpellier, in the south of France. She was twenty-five. In November 1937 she had stood before the Czech Philharmonic in the Lucerna Palace and conducted her own “Military Sinfonietta”, with President Beneš in the audience. She had been married for not quite two months, to Jiří, the son of [[link:those-who-left-1939]]the painter Mucha[[/link]]. Her father was in Moravia. [[b]]A month later he was listening to London in secret, and heard that his daughter was dead.[[/b]]\n\nOn 18 June the Prague papers all carried the same headline: “France lays down its arms”.\n\nOn 19 June Edvard Beneš spoke from London. He did not promise that it would be short. He said that the war was not over, and that he knew what people at home were feeling:\n\n[[quote:3]]\n\nA week later came the order to celebrate. Flags were to hang from public buildings and private houses for ten days, and the bells were to ring for seven.\n\nThere was not enough cloth. In Nadějkov in southern Bohemia people took out the Czechoslovak flags they had put away, and [[b]]sewed them into flags of the Protectorate[[/b]]. The colours were the same: white, red and blue. Only the blue wedge had to become a stripe.\n\nIn Zdětín, north-east of Prague, a few houses stayed bare. The gendarmes who came to check saw it, and reported nobody. In Dolní Černůtky the flags were ordered for the whole village together, and by the end of the year they had still not been hung. The man who kept the village chronicle wrote about France:\n\n[[quote:4]]\n\nWhile the bells were ringing here, Czechoslovak soldiers stood on the quay at Sète in the south of France. Many of them had got away from the Protectorate over the borders. In June two of their regiments had fought on the French rivers, falling back from one to the next. Now France had laid down its arms, and they had not.\n\nMore than three thousand six hundred of them went aboard between 24 and 27 June. They sailed round Spain, and in July they landed in Liverpool.\n\nBeneš was waiting for them in London.",
+      "cz": "1. září 1939, v den, kdy německá vojska vpochodovala do Polska, měl Hitler slib i pro Západ:\n\n[[quote:0]]\n\nČeši už věděli, jakou cenu jeho sliby mají. Tenhle vydržel osm měsíců. 10. května 1940 překročila německá vojska hranice Nizozemska, Belgie a Lucemburska a pak přišla na řadu Francie. Francouzi stavěli deset let Maginotovu linii a byla velmi pevná. Němci si to mysleli také, a tak ji obešli.\n\nBritskou armádu, která přišla na pomoc, zatlačili Němci spolu s Francouzi až k moři u Dunkerku. Británie poslala válečné lodě, trajekty, dokonce i rybářské čluny a jachty a převezla přes průliv víc než tři sta tisíc mužů. 4. června odpluly poslední lodě a město bylo v německých rukou. Všechny katolické kostely v Říši i v protektorátu dostaly příkaz [[b]]tři dny vyzvánět[[/b]]. Ty tři dny zněly pražské zvony velmi neochotně.\n\nDruhý den slyšeli ti, kdo potají poslouchali Londýn, Jana Masaryka, syna prvního prezidenta. Byl se podívat v jednom přístavu na jihu Anglie:\n\n[[quote:1]]\n\nV pražských novinách se fronta každým dnem blížila k Paříži. Francie bývala velkým spojencem, zemí, na kterou Češi spoléhali, a také zemí, která [[link:peace-for-our-time-1938]]podepsala Mnichov[[/link]]. Mnozí na ni spoléhali i teď.\n\nNahlas to nikdo neříkal. Ale 13. června se po Praze rozhlédl pronacistický list Vlajka a urazil se:\n\n[[quote:2]]\n\nDen nato vpochodovali němečtí vojáci do Paříže.\n\nO dva dny později zemřela v Montpellieru na jihu Francie po krátké nemoci skladatelka Vítězslava Kaprálová. Bylo jí pětadvacet. V listopadu 1937 stála v pražské Lucerně před Českou filharmonií a řídila svou „Vojenskou symfonietu“, a v publiku seděl prezident Beneš. Necelé dva měsíce byla vdaná za Jiřího, syna [[link:those-who-left-1939]]malíře Muchy[[/link]]. Její otec byl na Moravě. [[b]]O měsíc později potají poslouchal Londýn a uslyšel, že jeho dcera je mrtvá.[[/b]]\n\n18. června měly pražské noviny všechny stejný titulek: „Francie skládá zbraně“.\n\n19. června promluvil z Londýna Edvard Beneš. Nesliboval, že to bude krátké. Řekl, že válka neskončila a že ví, co lidé doma cítí:\n\n[[quote:3]]\n\nO týden později přišel příkaz slavit. Na veřejných budovách i soukromých domech měly deset dní viset prapory a sedm dní měly znít zvony.\n\nNebylo dost látky. V Nadějkově v jižních Čechách lidé vytáhli schované československé vlajky a [[b]]přešívali je na protektorátní[[/b]]. Barvy byly stejné: bílá, červená a modrá. Jen z modrého klínu se musel stát pruh.\n\nVe Zdětíně severovýchodně od Prahy zůstalo několik domů prázdných. Četníci, kteří přišli na kontrolu, to viděli a neudali nikoho. V Dolních Černůtkách objednali prapory hromadně pro celou obec a do konce roku je pořád ještě nevyvěsili. Místní kronikář napsal o Francii:\n\n[[quote:4]]\n\nZatímco tady zněly zvony, stáli na nábřeží v Sète na jihu Francie českoslovenští vojáci. Mnozí se dostali přes hranice z protektorátu. Dva jejich pluky v červnu bojovaly na francouzských řekách a ustupovaly od jedné ke druhé. Francie teď zbraně složila, oni ne.\n\nMezi 24. a 27. červnem se jich nalodilo přes tři tisíce šest set. Obepluli Španělsko a v červenci přistáli v Liverpoolu.\n\nV Londýně na ně čekal Beneš.",
+      "zh": "1939年9月1日，德国军队开进波兰的那天，希特勒也给西方许了一个诺言：\n\n[[quote:0]]\n\n他的诺言值多少钱，捷克人早就领教过了。这一个，管了八个月。1940年5月10日，德军越过荷兰、比利时和卢森堡的边境，接着就轮到了法国。法国人花了十年修马奇诺防线，修得非常坚固。德国人也这么觉得，所以他们绕过去了。\n\n赶来增援的英军，和法军一起被逼到了敦刻尔克的海边。英国派出军舰和渡轮，连渔船和游艇都用上了，把三十多万人接过了海峡。6月4日，最后一批船离开，敦刻尔克落到了德国人手里。德国和保护国所有的天主教堂都接到命令：[[b]]敲钟三天[[/b]]。这三天，布拉格的钟声响得很不情愿。\n\n第二天，偷听伦敦广播的人听到了扬·马萨里克的声音，他是第一任总统的儿子。他刚去过英国南部的一个港口：\n\n[[quote:1]]\n\n布拉格的报纸上，战线一天天逼近巴黎。法国曾是最重要的盟友，是捷克人指望过的国家，也是[[link:peace-for-our-time-1938]]在慕尼黑签了字[[/link]]的国家。到了这个时候，许多人仍然指望着它。\n\n这话没有人敢大声说。可是6月13日，亲纳粹的《旗帜报》打量了一圈布拉格，很不高兴：\n\n[[quote:2]]\n\n第二天，德国军队开进了巴黎。\n\n又过了两天，作曲家维捷斯拉娃·卡普拉洛娃在法国南部的蒙彼利埃病逝，年仅二十五岁。1937年11月，她在卢采尔纳宫指挥捷克爱乐乐团，演奏自己写的《军队小交响曲》，贝奈斯总统就坐在台下。她结婚还不到两个月，丈夫伊日，是[[link:those-who-left-1939]]画家穆夏[[/link]]的儿子。她的父亲远在摩拉维亚。[[b]]一个月后，他偷听伦敦广播，听到了女儿的死讯。[[/b]]\n\n6月18日，布拉格的各家报纸登出了同一个标题：“法国放下武器”。\n\n6月19日，爱德华·贝奈斯在伦敦对国内讲话。他没有许诺战争很快就会过去。他说，仗还没有打完，他也知道家乡的人心里是什么滋味：\n\n[[quote:3]]\n\n一个星期后，庆祝的命令来了。公共建筑和私人住宅都要挂旗十天，教堂敲钟七天。\n\n布不够用。在南波希米亚的纳杰伊科夫，人们翻出收起来的捷克斯洛伐克国旗，[[b]]改缝成保护国的旗子[[/b]]。颜色是一样的，白、红、蓝，只是那个蓝色三角，得改成一道横条。\n\n在布拉格东北的兹杰廷，有几户人家什么也没挂。来检查的宪兵看见了，一个也没有告发。在下切尔努特基，旗子由村里统一订购，到了年底还没有挂出来。村里记年鉴的人这样写法国：\n\n[[quote:4]]\n\n这边钟声还在响，那边，捷克斯洛伐克士兵正站在法国南部塞特港的码头上。他们中的许多人，是翻过边境从保护国逃出来的。六月里，他们有两个团在法国的几条河边打过仗，从一条河退到下一条河。现在法国放下了武器，他们没有。\n\n6月24日到27日，三千六百多人上了船。他们绕过西班牙，七月在利物浦上岸。\n\n贝奈斯在伦敦等着他们。",
+      "de": "Am 1. September 1939, dem Tag, an dem deutsche Truppen in Polen einmarschierten, hatte Hitler auch für den Westen ein Versprechen:\n\n[[quote:0]]\n\nWas seine Versprechen wert waren, wussten die Tschechen schon. Dieses hielt acht Monate. Am 10. Mai 1940 überschritten deutsche Truppen die Grenzen der Niederlande, Belgiens und Luxemburgs, und dann war Frankreich an der Reihe. Zehn Jahre lang hatten die Franzosen an der Maginot-Linie gebaut, und sie war sehr stark. Das fanden die Deutschen auch und gingen um sie herum.\n\nDie britische Armee, die zu Hilfe gekommen war, wurde mit den Franzosen bis ans Meer bei Dünkirchen zurückgedrängt. Großbritannien schickte Kriegsschiffe, Fähren, sogar Fischerboote und Jachten und holte mehr als dreihunderttausend Mann über den Ärmelkanal. Am 4. Juni fuhren die letzten Schiffe ab, und die Stadt war in deutscher Hand. Im Reich und im Protektorat erhielten alle katholischen Kirchen den Befehl, [[b]]drei Tage lang zu läuten[[/b]]. In diesen drei Tagen läuteten die Prager Glocken sehr widerwillig.\n\nAm nächsten Tag hörten alle, die heimlich London einschalteten, Jan Masaryk, den Sohn des ersten Präsidenten. Er war in einem Hafen im Süden Englands gewesen:\n\n[[quote:1]]\n\nIn den Prager Zeitungen rückte die Front jeden Tag näher an Paris heran. Frankreich war der große Verbündete gewesen, das Land, auf das die Tschechen gezählt hatten, und auch das Land, das [[link:peace-for-our-time-1938]]in München unterschrieben[[/link]] hatte. Viele zählten noch immer darauf.\n\nLaut sagte das niemand. Doch am 13. Juni sah sich das nazifreundliche Blatt Vlajka, „Die Flagge“, in Prag um und war gekränkt:\n\n[[quote:2]]\n\nAm Tag darauf marschierten deutsche Soldaten in Paris ein.\n\nZwei Tage später starb in Montpellier in Südfrankreich nach kurzer Krankheit die Komponistin Vítězslava Kaprálová. Sie war fünfundzwanzig. Im November 1937 hatte sie im Prager Lucerna-Palast vor der Tschechischen Philharmonie gestanden und ihre eigene „Militärsinfonietta“ dirigiert, und im Publikum saß Präsident Beneš. Seit nicht ganz zwei Monaten war sie mit Jiří verheiratet, dem Sohn [[link:those-who-left-1939]]des Malers Mucha[[/link]]. Ihr Vater war in Mähren. [[b]]Einen Monat später hörte er heimlich London und erfuhr, dass seine Tochter tot war.[[/b]]\n\nAm 18. Juni trugen die Prager Zeitungen alle dieselbe Schlagzeile: „Frankreich legt die Waffen nieder“.\n\nAm 19. Juni sprach Edvard Beneš aus London. Er versprach nicht, dass es schnell gehen werde. Er sagte, der Krieg sei nicht zu Ende, und er wisse, wie den Menschen daheim zumute sei:\n\n[[quote:3]]\n\nEine Woche später kam der Befehl zu feiern. An öffentlichen Gebäuden und Privathäusern sollten zehn Tage lang Fahnen hängen, und sieben Tage lang sollten die Glocken läuten.\n\nEs gab nicht genug Stoff. In Nadějkov in Südböhmen holten die Leute ihre weggelegten tschechoslowakischen Fahnen hervor und [[b]]nähten sie zu Protektoratsfahnen um[[/b]]. Die Farben waren dieselben: Weiß, Rot und Blau. Nur aus dem blauen Keil musste ein Streifen werden.\n\nIn Zdětín nordöstlich von Prag blieben ein paar Häuser leer. Die Gendarmen, die zur Kontrolle kamen, sahen es und zeigten niemanden an. In Dolní Černůtky bestellte man die Fahnen für das ganze Dorf gemeinsam, und Ende des Jahres hingen sie noch immer nicht. Der Dorfchronist schrieb über Frankreich:\n\n[[quote:4]]\n\nWährend hier die Glocken läuteten, standen tschechoslowakische Soldaten am Kai von Sète in Südfrankreich. Viele von ihnen waren über die Grenzen aus dem Protektorat entkommen. Zwei ihrer Regimenter hatten im Juni an den französischen Flüssen gekämpft und waren von einem zum nächsten zurückgewichen. Nun hatte Frankreich die Waffen niedergelegt, sie nicht.\n\nZwischen dem 24. und 27. Juni gingen mehr als dreitausendsechshundert von ihnen an Bord. Sie fuhren um Spanien herum, und im Juli landeten sie in Liverpool.\n\nIn London wartete Beneš auf sie."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I have solemnly assured them, and I repeat it, that we ask nothing of those Western States and never will ask anything.",
+          "cz": "Slavnostně jsem to potvrdil a opakuji to: od těchto západních států nic nepožadujeme a nikdy nic požadovat nebudeme.",
+          "zh": "我已经郑重保证过，现在再说一遍：我们对这些西方国家什么也不要求，以后也永远不会要求。",
+          "de": "Ich habe es feierlich versichert, und ich wiederhole es, dass wir von diesen Weststaaten nichts fordern und nie etwas fordern werden."
+        },
+        "attribution": {
+          "en": "Adolf Hitler in the Reichstag, 1 September 1939",
+          "cz": "Adolf Hitler v Říšském sněmu, 1. září 1939",
+          "zh": "阿道夫·希特勒，德国国会演讲，1939年9月1日",
+          "de": "Adolf Hitler im Reichstag, 1. September 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "I was in one of the ports in the south of England, and I saw thousands of heroes return from Dunkirk. They were tired, terribly tired, but unbroken, and full of hope and confidence.",
+          "cz": "Byl jsem v jednom z jihoanglických přístavů a viděl jsem návrat tisíců hrdinů z Dunkerku. Byli unavení, strašně unavení, ale nezlomení a plní naděje a sebedůvěry.",
+          "zh": "我去了英国南部的一个港口，亲眼看见成千上万的英雄从敦刻尔克归来。他们累了，累极了，但没有被打垮，心里充满希望和自信。",
+          "de": "Ich war in einem der südenglischen Häfen und sah die Rückkehr Tausender Helden aus Dünkirchen. Sie waren müde, schrecklich müde, aber ungebrochen und voller Hoffnung und Selbstvertrauen."
+        },
+        "attribution": {
+          "en": "Jan Masaryk on the London radio, 5 June 1940",
+          "cz": "Jan Masaryk v londýnském rozhlase, 5. června 1940",
+          "zh": "扬·马萨里克，伦敦广播，1940年6月5日",
+          "de": "Jan Masaryk im Londoner Rundfunk, 5. Juni 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "In a Prague riddled with whispering, the Czech nationalist looks in vain for a glory of flags, and for joyful excitement in the faces and the talk of the people.",
+          "cz": "Český národovec v Praze prolezlé šuškandou marně hledá vlajkoslávu a radostné vzrušení ve tvářích a mluvě lidu.",
+          "zh": "布拉格到处是窃窃私语，一个爱国的捷克人在这里找不到旗帜飘扬的盛况，在人们的脸上和话里，也找不到喜悦的激动。",
+          "de": "In einem von Flüsterpropaganda durchsetzten Prag sucht der tschechische Nationalist vergeblich nach Fahnenpracht und nach freudiger Erregung in den Gesichtern und Reden der Leute."
+        },
+        "attribution": {
+          "en": "Vlajka, 13 June 1940",
+          "cz": "Vlajka, 13. června 1940",
+          "zh": "《旗帜报》，1940年6月13日",
+          "de": "Vlajka, 13. Juni 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "I know that you feel deeply with the French people, who are living through today what we lived through after Munich. … Events in Europe are moving on, and they will go on moving. Wait for them calmly and with confidence!",
+          "cz": "Vím, že cítíte hluboce s francouzským lidem, který prožívá dnes to, co jsme my prožívali po Mnichově. … Události evropské jdou a půjdou tudíž dál. Vyčkávejte jich v klidu a v důvěře!",
+          "zh": "我知道，你们和法国人民感同身受，他们今天经历的，正是我们在慕尼黑之后经历过的。……欧洲的局势还在变，也还会变下去。请你们镇定地、满怀信心地等待！",
+          "de": "Ich weiß, dass ihr tief mit dem französischen Volk fühlt, das heute durchlebt, was wir nach München durchlebt haben. … Die Ereignisse in Europa gehen weiter, und sie werden weitergehen. Erwartet sie ruhig und voller Vertrauen!"
+        },
+        "attribution": {
+          "en": "Edvard Beneš on the London radio, 19 June 1940",
+          "cz": "Edvard Beneš v londýnském rozhlase, 19. června 1940",
+          "zh": "爱德华·贝奈斯，伦敦广播，1940年6月19日",
+          "de": "Edvard Beneš im Londoner Rundfunk, 19. Juni 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "It was meant to be our protector, and it did not save itself.",
+          "cz": "Měla být naší ochranitelkou a nezachránila sebe.",
+          "zh": "它本该是我们的保护者，却连自己都没能救下。",
+          "de": "Es hätte unser Beschützer sein sollen und rettete sich selbst nicht."
+        },
+        "attribution": {
+          "en": "Village chronicle of Dolní Černůtky, 1940",
+          "cz": "Kronika obce Dolní Černůtky, 1940",
+          "zh": "下切尔努特基村年鉴，1940年",
+          "de": "Dorfchronik von Dolní Černůtky, 1940"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "The order to ring went to every Catholic church",
+          "cz": "Příkaz vyzvánět dostaly všechny katolické kostely",
+          "zh": "敲钟的命令发给了每一座天主教堂",
+          "de": "Der Befehl zum Läuten ging an jede katholische Kirche"
+        }
+      },
+      {
+        "slug": "buquoy-palace-embassy-of-france-1782407266228",
+        "relation": {
+          "en": "The French Embassy, the house of the great ally",
+          "cz": "Francouzské velvyslanectví, dům velkého spojence",
+          "zh": "法国大使馆，昔日最重要的盟友就在这里",
+          "de": "Die französische Botschaft, das Haus des großen Verbündeten"
+        }
+      },
+      {
+        "slug": "kino-lucerna",
+        "relation": {
+          "en": "Kaprálová conducted the Czech Philharmonic here in 1937",
+          "cz": "Kaprálová tu roku 1937 řídila Českou filharmonii",
+          "zh": "1937年，卡普拉洛娃在这里指挥捷克爱乐乐团",
+          "de": "Hier dirigierte Kaprálová 1937 die Tschechische Philharmonie"
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "Beneš spoke to his country from London",
+          "cz": "Beneš promlouval k domovu z Londýna",
+          "zh": "贝奈斯从伦敦对国内讲话",
+          "de": "Beneš sprach aus London zu seinem Land"
+        }
+      },
+      {
+        "slug": "pamatnik-ceskoslovenskym-vojakum-2-svetove-valky",
+        "relation": {
+          "en": "Remembers those who fought in France in 1940 too",
+          "cz": "Připomíná i ty, kdo bojovali roku 1940 ve Francii",
+          "zh": "也纪念1940年在法国作战的士兵",
+          "de": "Erinnert auch an jene, die 1940 in Frankreich kämpften"
+        }
+      }
+    ],
+    "images": [
+      "/history/bells-for-someone-elses-victory-1940.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A market in Prague’s Old Town, 13 June 1940. A reporter from a pro-Nazi paper looks for joy at the German victories, and his page stays empty. On the left, two passers-by before a picture of the Eiffel Tower. Paris fell the next day.",
+        "cz": "Trh na Starém Městě pražském, 13. června 1940. Redaktor pronacistického listu hledá radost z německých vítězství a stránka mu zůstává prázdná. Vlevo stojí dva kolemjdoucí před obrázkem Eiffelovy věže. Paříž padla den nato.",
+        "zh": "1940年6月13日，布拉格老城的市场。亲纳粹报纸的记者到处寻找为德国胜利高兴的人，本子上却一个字也没有。左边，两个路人站在一幅埃菲尔铁塔的画前。第二天，巴黎陷落。",
+        "de": "Ein Markt in der Prager Altstadt, 13. Juni 1940. Ein Reporter eines nazifreundlichen Blattes sucht nach Freude über die deutschen Siege, und seine Seite bleibt leer. Links zwei Passanten vor einem Bild des Eiffelturms. Tags darauf fiel Paris."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/%C4%8Ceskoslovensk%C3%A9_pozemn%C3%AD_jednotky_na_Z%C3%A1pad%C4%9B_1939%E2%80%931945",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "More Polish And Czech Troops Arrive (1940)",
+          "description": {
+            "en": "A newsreel from 1940: Polish and Czechoslovak soldiers from France come ashore in Britain, in English (British Pathé, YouTube)",
+            "cz": "Týdeník z roku 1940: polští a českoslovenští vojáci z Francie vystupují v Británii na břeh, anglicky (British Pathé, YouTube)",
+            "zh": "1940年的新闻片：从法国来的波兰和捷克斯洛伐克士兵在英国上岸，英语（British Pathé，YouTube）",
+            "de": "Eine Wochenschau von 1940: Polnische und tschechoslowakische Soldaten aus Frankreich gehen in Großbritannien an Land, auf Englisch (British Pathé, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=3qQyrfmlKME"
+        },
+        {
+          "label": "Vítězslava Kaprálová: Military Sinfonietta",
+          "description": {
+            "en": "The piece she conducted in the Lucerna in 1937, a recording with the score (YouTube)",
+            "cz": "Skladba, kterou roku 1937 řídila v Lucerně, nahrávka s partiturou (YouTube)",
+            "zh": "1937年她在卢采尔纳宫指挥的曲子，录音配总谱（YouTube）",
+            "de": "Das Stück, das sie 1937 in der Lucerna dirigierte, eine Aufnahme mit Partitur (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=Wuc46oWW_QM"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "london-calling-1940",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1940.55,
+    "year": {
+      "en": "July–October 1940",
+      "cz": "červenec–říjen 1940",
+      "zh": "1940年7月至10月",
+      "de": "Juli–Oktober 1940"
+    },
+    "title": {
+      "en": "London Calling",
+      "cz": "Volá Londýn",
+      "zh": "伦敦来电",
+      "de": "London ruft"
+    },
+    "hookLine": {
+      "en": "One country, two presidents.",
+      "cz": "Jedna země, dva prezidenti.",
+      "zh": "一个国家，两个总统。",
+      "de": "Ein Land, zwei Präsidenten."
+    },
+    "summary": {
+      "en": "When Edvard Beneš [[link:sorry-about-your-christmas-1938]]flew to London[[/link]] in the autumn of 1938, he was nobody’s president any more. On 21 July 1940 he was one again. Britain recognised his government in exile, but being careful, it put the word “provisional” in front.\n\nThe Prime Minister was a priest, Jan Šrámek, and the Foreign Minister was Jan Masaryk. From then on [[b]]the Czechs had two presidents[[/b]]. Emil Hácha lived in Prague Castle and had to listen to Berlin. Beneš lived in an ordinary house in a London suburb and had to persuade everybody else.\n\nHis first audience was his own army. The Czechoslovak soldiers evacuated from France were camping in the park of Cholmondeley Castle, and at the end of July he went to see them. About five hundred were refusing to serve. Some had fought in Spain and were Communists. Many were Jews. They said that in France officers had treated the men brutally and forbidden them to speak German or Hungarian, though for many of them it was their mother tongue.\n\nBeneš heard them out, but they did not come to terms. [[b]]The government was one week old, and it was already 539 soldiers short.[[/b]]\n\nThe other audience was at home, and could not answer. From August the new government had its own time on the BBC. On Wednesdays it was Jan Masaryk’s turn, and he talked as if he had just looked in from next door. In Prague Hácha had been saying that one must be a good Czech and a good German at the same time. Masaryk replied:\n\n[[quote:0]]\n\nListening to him could cost people their freedom, or even their lives. The German security service kept a record of how well the ban was working:\n\n[[quote:1]]\n\nIn September German bombers came to London night after night. The 30th was the second anniversary of Munich. [[link:peace-for-our-time-1938]]Two years earlier[[/link]] Prime Minister Chamberlain had spoken of a quarrel in a far-away country, between people of whom we know nothing. Now a different Prime Minister, Winston Churchill, had a message for the people of that country:\n\n[[quote:2]]\n\nTwo days later Masaryk thanked him on the air. Germany had broken the Munich Agreement, he said, and so not one of the signatures under it counted any more, Chamberlain’s included.\n\nOn 9 October he talked about [[link:nine-1939]]the Czech universities[[/link]], and promised that they would open again. Then he had to raise a more practical matter:\n\n[[quote:3]]\n\nThe next Wednesday he was there again.\n\nBy then Czechs were in the sky over London too.",
+      "cz": "Když Edvard Beneš na podzim 1938 [[link:sorry-about-your-christmas-1938]]odletěl do Londýna[[/link]], nebyl už ničím prezidentem. 21. července 1940 jím byl znovu. Británie uznala jeho exilovou vládu, ale z opatrnosti před ni připsala slovo „prozatímní“.\n\nPředsedou vlády byl kněz Jan Šrámek a ministrem zahraničí Jan Masaryk. Od té chvíle [[b]]měli Češi dva prezidenty[[/b]]. Emil Hácha bydlel na Pražském hradě a musel poslouchat Berlín. Beneš bydlel v obyčejném domě na londýnském předměstí a musel přesvědčovat všechny ostatní.\n\nJeho prvním publikem byla vlastní armáda. Českoslovenští vojáci evakuovaní z Francie tábořili v parku zámku Cholmondeley a koncem července se za nimi vypravil. Asi pět set jich odmítalo sloužit. Někteří bojovali ve Španělsku a byli to komunisté. Mnozí byli Židé. Říkali, že ve Francii zacházeli důstojníci s mužstvem hrubě a zakazovali mluvit německy a maďarsky, i když to pro mnohé byla mateřština.\n\nBeneš je vyslechl, ale nedohodli se. [[b]]Vládě byl týden a už jí chybělo 539 vojáků.[[/b]]\n\nDruhé publikum bylo doma a nemohlo odpovídat. Od srpna měla nová vláda v BBC vlastní čas. Středy patřily Janu Masarykovi a ten mluvil, jako by jen na chvíli zaskočil od sousedů. Hácha v Praze prohlašoval, že člověk musí být dobrým Čechem a zároveň dobrým Němcem. Masaryk mu odpověděl:\n\n[[quote:0]]\n\nPoslouchat ho mohlo lidi stát svobodu, a dokonce i život. Německá bezpečnostní služba si zapisovala, jak ten zákaz funguje:\n\n[[quote:1]]\n\nV září létaly německé bombardéry nad Londýn noc co noc. Třicátého bylo druhé výročí Mnichova. [[link:peace-for-our-time-1938]]Před dvěma lety[[/link]] mluvil premiér Chamberlain o hádce v daleké zemi mezi lidmi, o nichž nic nevíme. Teď měl jiný premiér, Winston Churchill, pro lid té země poselství:\n\n[[quote:2]]\n\nO dva dny později mu Masaryk ve vysílání poděkoval. Německo mnichovskou dohodu porušilo, řekl, a proto už pod ní neplatí ani jeden podpis, ani ten Chamberlainův.\n\n9. října mluvil o [[link:nine-1939]]českých vysokých školách[[/link]] a slíbil, že se zase otevřou. Pak musel přejít k praktičtější věci:\n\n[[quote:3]]\n\nPříští středu tam byl zas.\n\nTo už byli Češi i na nebi nad Londýnem.",
+      "zh": "1938年秋天，爱德华·贝奈斯[[link:sorry-about-your-christmas-1938]]坐飞机去伦敦[[/link]]的时候，已经不是谁的总统了。1940年7月21日，他又当上了总统。英国承认了他的流亡政府，不过为了谨慎，在前面加了“临时”两个字。\n\n总理是一位神父，扬·什拉梅克，外交部长是扬·马萨里克。从这天起，[[b]]捷克人有了两个总统[[/b]]。埃米尔·哈卡住在布拉格城堡里，得听柏林的话。贝奈斯住在伦敦郊区一栋普通的房子里，得说服所有的人。\n\n他要说服的第一批人，是自己的军队。从法国来的捷克斯洛伐克士兵在乔姆利城堡的园林里扎营，7月底，贝奈斯去看他们。大约五百人拒绝服役。其中有些是在西班牙打过仗的共产党员，还有许多是犹太人。他们说，在法国的时候，军官待士兵很粗暴，还不准说德语和匈牙利语，可那是许多人的母语。\n\n贝奈斯听他们讲完，但双方没有谈拢。[[b]]政府成立才一个星期，就少了539个兵。[[/b]]\n\n他要说服的另一批人在国内，而且没法回答他。从8月起，新政府在BBC有了自己的时段。星期三轮到扬·马萨里克，他说话的口气，就像隔壁邻居过来坐坐。哈卡在布拉格说，大家要做好捷克人，同时也要做好德国人。马萨里克回答：\n\n[[quote:0]]\n\n听他说话，可能要坐牢，甚至可能送命。至于这条禁令管不管用，德国保安处有记录：\n\n[[quote:1]]\n\n9月，德国轰炸机一夜接一夜地飞到伦敦上空。30日，是慕尼黑协定签订两周年。[[link:peace-for-our-time-1938]]两年前[[/link]]，首相张伯伦说，那是一个遥远的国家里，一群我们一无所知的人在争吵。现在，换了一位首相，温斯顿·丘吉尔有话要对这个国家的人说：\n\n[[quote:2]]\n\n两天后，马萨里克在广播里向他道谢。他说，德国自己撕毁了慕尼黑协定，所以上面的签名一个也不算数了，张伯伦的也一样。\n\n10月9日，他讲到了[[link:nine-1939]]捷克的大学[[/link]]，许诺说它们一定会重新开门。接着，他不得不说一件更实际的事：\n\n[[quote:3]]\n\n下一个星期三，他又来了。\n\n这时候，伦敦的天上也有了捷克人。",
+      "de": "Als Edvard Beneš im Herbst 1938 [[link:sorry-about-your-christmas-1938]]nach London flog[[/link]], war er niemandes Präsident mehr. Am 21. Juli 1940 war er es wieder. Großbritannien erkannte seine Exilregierung an, setzte aber vorsichtshalber das Wort „provisorisch“ davor.\n\nMinisterpräsident war ein Priester, Jan Šrámek, und Außenminister Jan Masaryk. Von nun an [[b]]hatten die Tschechen zwei Präsidenten[[/b]]. Emil Hácha wohnte auf der Prager Burg und musste auf Berlin hören. Beneš wohnte in einem gewöhnlichen Haus in einem Londoner Vorort und musste alle anderen überzeugen.\n\nSein erstes Publikum war die eigene Armee. Die aus Frankreich evakuierten tschechoslowakischen Soldaten lagerten im Park von Schloss Cholmondeley, und Ende Juli fuhr er zu ihnen. Etwa fünfhundert weigerten sich zu dienen. Einige hatten in Spanien gekämpft und waren Kommunisten. Viele waren Juden. Sie sagten, in Frankreich hätten Offiziere die Mannschaft roh behandelt und verboten, Deutsch und Ungarisch zu sprechen, obwohl es für viele die Muttersprache war.\n\nBeneš hörte sie an, doch sie einigten sich nicht. [[b]]Die Regierung war eine Woche alt, und schon fehlten ihr 539 Soldaten.[[/b]]\n\nDas andere Publikum saß daheim und konnte nicht antworten. Ab August hatte die neue Regierung ihre eigene Sendezeit bei der BBC. Mittwochs war Jan Masaryk an der Reihe, und er redete, als wäre er kurz von nebenan herübergekommen. In Prag erklärte Hácha, man müsse ein guter Tscheche und zugleich ein guter Deutscher sein. Masaryk antwortete:\n\n[[quote:0]]\n\nIhm zuzuhören konnte die Freiheit kosten, sogar das Leben. Der deutsche Sicherheitsdienst hielt fest, wie gut das Verbot wirkte:\n\n[[quote:1]]\n\nIm September kamen die deutschen Bomber Nacht für Nacht nach London. Am 30. jährte sich München zum zweiten Mal. [[link:peace-for-our-time-1938]]Zwei Jahre zuvor[[/link]] hatte Premierminister Chamberlain von einem Streit in einem fernen Land gesprochen, zwischen Menschen, von denen wir nichts wissen. Nun hatte ein anderer Premierminister, Winston Churchill, den Menschen dieses Landes etwas zu sagen:\n\n[[quote:2]]\n\nZwei Tage später dankte ihm Masaryk im Rundfunk. Deutschland habe das Münchner Abkommen gebrochen, sagte er, und deshalb gelte keine einzige Unterschrift darunter mehr, auch die von Chamberlain nicht.\n\nAm 9. Oktober sprach er über [[link:nine-1939]]die tschechischen Hochschulen[[/link]] und versprach, dass sie wieder öffnen würden. Dann musste er etwas Praktischeres ansprechen:\n\n[[quote:3]]\n\nAm nächsten Mittwoch war er wieder da.\n\nDa waren auch am Himmel über London schon Tschechen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "One cannot breathe with lungs and gills at the same time. … To ask me to be a good German under the Nazi regime is the same as asking Goebbels to be a good Czech. In other words, complete nonsense.",
+          "cz": "Nelze dýchat zároveň plícemi a žábrami. … Chtít ode mne za nacistického režimu, abych byl dobrým Němcem, je totéž, jako chtít od Goebbelse, aby byl dobrým Čechem – jinými slovy, úplný nesmysl.",
+          "zh": "人不能同时用肺和鳃呼吸。……在纳粹统治下要我做个好德国人，就等于要戈培尔做个好捷克人。换句话说，纯粹是胡扯。",
+          "de": "Man kann nicht gleichzeitig mit Lungen und Kiemen atmen. … Von mir unter dem Naziregime zu verlangen, ein guter Deutscher zu sein, ist dasselbe, wie von Goebbels zu verlangen, ein guter Tscheche zu sein. Mit anderen Worten, völliger Unsinn."
+        },
+        "attribution": {
+          "en": "Jan Masaryk on the BBC, 25 September 1940",
+          "cz": "Jan Masaryk v BBC, 25. září 1940",
+          "zh": "扬·马萨里克，BBC广播，1940年9月25日",
+          "de": "Jan Masaryk in der BBC, 25. September 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "Arrests of Czechs for listening to foreign radio continue. Despite this, they go on listening eagerly to the inflammatory reports from London …",
+          "cz": "Zatýkání Čechů pro poslouchání zahraničního rozhlasu dále pokračuje. Přesto se horlivě pokračuje v poslouchání štvavých zpráv z Londýna …",
+          "zh": "因收听外国广播而逮捕捷克人的行动仍在继续。尽管如此，他们照样热心地收听伦敦的煽动性消息……",
+          "de": "Die Verhaftungen von Tschechen wegen Abhörens ausländischer Sender gehen weiter. Trotzdem werden die Hetznachrichten aus London … weiterhin eifrig gehört."
+        },
+        "attribution": {
+          "en": "Situation report of the SS Security Service (SD), 3 October 1940",
+          "cz": "Situační zpráva bezpečnostní služby SS (SD), 3. října 1940",
+          "zh": "党卫军保安处（SD）情况报告，1940年10月3日",
+          "de": "Lagebericht des Sicherheitsdienstes der SS (SD), 3. Oktober 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "The battle which we in Great Britain are fighting today is not only our battle. It is your battle too. … Be of good cheer. The time of your deliverance will come. The soul of freedom is deathless; it cannot, and will not, perish.",
+          "cz": "Bitva, kterou my dnes ve Velké Britanii bojujeme, není pouze bitvou naší. Je to také Vaše bitva. … Buďte dobré mysli, hodina Vašeho osvobození přijde. Duch svobody jest nesmrtelný. Nemůže býti a nebude zničen.",
+          "zh": "我们今天在英国打的这场仗，不只是我们的仗，也是你们的仗。……振作起来，你们解放的时刻终会到来。自由的灵魂是不死的，它不可能灭亡，也绝不会灭亡。",
+          "de": "Die Schlacht, die wir heute in Großbritannien schlagen, ist nicht nur unsere Schlacht. Sie ist auch eure Schlacht. … Seid guten Mutes, die Stunde eurer Befreiung wird kommen. Die Seele der Freiheit ist unsterblich. Sie kann und wird nicht untergehen."
+        },
+        "attribution": {
+          "en": "Winston Churchill to the Czechoslovak people on the BBC, 30 September 1940",
+          "cz": "Winston Churchill československému lidu v BBC, 30. září 1940",
+          "zh": "温斯顿·丘吉尔致捷克斯洛伐克人民，BBC广播，1940年9月30日",
+          "de": "Winston Churchill an das tschechoslowakische Volk in der BBC, 30. September 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "They are bombing here a good deal again today. It makes quite a racket, but I have got used to it. I hope it doesn’t hit me. I should like to be with you again next Wednesday, and the Wednesday after that.",
+          "cz": "Tady dnes zase hodně bombardují. Rámus je to důkladný, ale už jsem si na to zvykl. Doufám, že mne to netrefí – rád bych příští středu i tu přespříští byl zase s vámi.",
+          "zh": "今天这里又炸得很厉害。动静真不小，不过我已经习惯了。希望别炸到我，下个星期三，还有再下个星期三，我都想再来陪你们。",
+          "de": "Heute bombardieren sie hier wieder kräftig. Der Lärm ist gewaltig, aber ich habe mich schon daran gewöhnt. Hoffentlich trifft es mich nicht. Ich wäre gern nächsten Mittwoch und auch den übernächsten wieder bei euch."
+        },
+        "attribution": {
+          "en": "Jan Masaryk on the BBC, 9 October 1940",
+          "cz": "Jan Masaryk v BBC, 9. října 1940",
+          "zh": "扬·马萨里克，BBC广播，1940年10月9日",
+          "de": "Jan Masaryk in der BBC, 9. Oktober 1940"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "Beneš was president again, in London",
+          "cz": "Beneš byl znovu prezidentem, v Londýně",
+          "zh": "贝奈斯又当上了总统，在伦敦",
+          "de": "Beneš war wieder Präsident, in London"
+        }
+      },
+      {
+        "slug": "thunovska-palace-british-embassy-1783493904319",
+        "relation": {
+          "en": "Britain recognised the government in exile",
+          "cz": "Británie uznala exilovou vládu",
+          "zh": "英国承认了流亡政府",
+          "de": "Großbritannien erkannte die Exilregierung an"
+        }
+      },
+      {
+        "slug": "winston-churchill-monument-1783353024666",
+        "relation": {
+          "en": "Churchill spoke to the Czechoslovaks two years after Munich",
+          "cz": "Churchill promluvil k Čechoslovákům dva roky po Mnichovu",
+          "zh": "慕尼黑两年后，丘吉尔对捷克斯洛伐克人讲话",
+          "de": "Churchill sprach zwei Jahre nach München zu den Tschechoslowaken"
+        }
+      }
+    ],
+    "images": ["/history/london-calling-1940.webp"],
+    "imageCaptions": [
+      {
+        "en": "Autumn 1940. Above, London: Jan Masaryk on the air during an air raid, and Winston Churchill. Below, a flat in Prague: father keeps his hand on the knob, and the little girl listens at the door.",
+        "cz": "Podzim 1940. Nahoře Londýn: Jan Masaryk vysílá za náletu, vedle něj Winston Churchill. Dole byt v Praze: otec drží ruku na knoflíku a holčička hlídá u dveří.",
+        "zh": "1940年秋。上面是伦敦：扬·马萨里克在空袭中播音，右边是温斯顿·丘吉尔。下面是布拉格的一间公寓：爸爸的手不离旋钮，小女儿守在门边。",
+        "de": "Herbst 1940. Oben London: Jan Masaryk spricht während eines Luftangriffs, rechts Winston Churchill. Unten eine Prager Wohnung: Der Vater hat die Hand am Knopf, das Mädchen wacht an der Tür."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Czechoslovak_government-in-exile",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Czech Troops Receive Colours (1940)",
+          "description": {
+            "en": "A newsreel from 1940 with the Czechoslovak soldiers in Britain, in English (British Pathé, YouTube)",
+            "cz": "Týdeník z roku 1940 s československými vojáky v Británii, anglicky (British Pathé, YouTube)",
+            "zh": "1940年的新闻片，在英国的捷克斯洛伐克士兵，英语（British Pathé，YouTube）",
+            "de": "Eine Wochenschau von 1940 mit den tschechoslowakischen Soldaten in Großbritannien, auf Englisch (British Pathé, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=iJ6htJU7JBY"
+        },
+        {
+          "label": "Jan Masaryk: Volá Londýn 1940",
+          "description": {
+            "en": "Jan Masaryk’s talks from London, in Czech (YouTube)",
+            "cz": "Promluvy Jana Masaryka z Londýna (YouTube)",
+            "zh": "扬·马萨里克在伦敦的广播讲话，捷克语（YouTube）",
+            "de": "Jan Masaryks Ansprachen aus London, auf Tschechisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=085bN7og52E"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "he-is-coming-1940",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1940.56,
+    "year": {
+      "en": "July–October 1940",
+      "cz": "červenec–říjen 1940",
+      "zh": "1940年7月至10月",
+      "de": "Juli–Oktober 1940"
+    },
+    "title": {
+      "en": "Keep Calm and Carry On",
+      "cz": "Keep Calm and Carry On",
+      "zh": "Keep Calm and Carry On",
+      "de": "Keep Calm and Carry On"
+    },
+    "hookLine": {
+      "en": "An invasion, a cup of tea and a rule of golf.",
+      "cz": "Jedna invaze, jeden šálek čaje a jedno golfové pravidlo.",
+      "zh": "一场入侵，一杯茶，一条高尔夫球规则。",
+      "de": "Eine Invasion, eine Tasse Tee und eine Golfregel."
+    },
+    "summary": {
+      "en": "On 19 July 1940 Hitler spoke in the Reichstag in Berlin. France had surrendered, and he thought the war might as well be over. So he turned to Britain:\n\n[[quote:0]]\n\nIn fact Winston Churchill had answered him six weeks earlier. On 4 June, as the last boats came home [[link:bells-for-someone-elses-victory-1940]]from Dunkirk[[/link]], he told the House of Commons:\n\n[[quote:1]]\n\nTo land in England, the Germans first had to control the sky above it. So the Luftwaffe came. All that summer people in the south of England could look up and see aeroplanes fighting over their fields. This was [[b]]the Battle of Britain[[/b]].\n\nBritain was short of pilots, and some had just arrived from France: Czechoslovaks, trained, experienced and impatient. There was one difficulty. They did not speak English. On 10 July No. 310 Squadron was formed at Duxford, and once a week a gentleman came over from Cambridge to give lessons.\n\nThey did not know much about the English either. One Czech pilot had read that they wore bowler hats and striped trousers, carried briefcases, and took no notice of anyone unless he was ill-treating a dog.\n\nThe aeroplanes had to be learnt again too. Some of the controls worked the opposite way from those in French machines. A pilot who meant to close the throttle could find the engine roaring at full power. Others forgot to lower the wheels, and a brand-new Hurricane landed on its belly.\n\nOn 26 August the squadron went into battle for the first time. Václav Bergman’s aeroplane caught fire. He jumped, and came down in a hayfield:\n\n[[quote:2]]\n\nHis English stretched to his name, his rank, his unit and “RAF Duxford”. The farmer marched him home at gunpoint and began to telephone. The farmer’s wife washed and dressed his wound, and then they all had a cup of tea. In the evening his British commander came to collect him by car. The commander had been shot down that afternoon as well. By eight o’clock they were standing at the bar.\n\nOn 4 September Hitler made another speech. The invasion was taking its time, and he had noticed that people were asking:\n\n[[quote:3]]\n\nThree days later hundreds of German aircraft appeared over London.\n\nThe most famous Czech in the battle was not in a Czech squadron at all. Josef František was a joiner’s son who had flown fighters from Kbely airfield in Prague. As a pilot he was brilliant, and as a soldier he was a disaster. In June 1939 [[link:those-who-left-1939]]he escaped[[/link]] to Poland, hidden on a goods train. When he joined the Polish air force, he made himself older, gave himself a higher rank and turned one year on fighters into four.\n\nIn England he stayed with the Poles, in No. 303 Squadron. He would take off with the others, leave the formation and go looking for Germans on his own. Nobody could cure him of it, so his commanders made him a “guest” of the squadron, and a guest may come and go as he likes. He waited over Kent for German aircraft on their way home, when they were short of fuel and ammunition. Between 2 and 30 September [[b]]he shot down seventeen[[/b]]. Hardly anyone in the whole RAF did better.\n\nOn the morning of 8 October, coming back from a patrol, he left the formation once more. His Hurricane crashed at Ewell, on the southern edge of London. Nobody ever found out why. The day before, he had turned twenty-six.\n\nMeanwhile bombs were falling on London. The government had prepared a poster for exactly this moment. It said: “Keep Calm and Carry On.” Almost two and a half million copies were printed in 1939 and put into storage, to be pasted up when the great raids came. In April 1940 paper was short, and nearly all of them were pulped.\n\nSo when the raids did come, hardly anyone in London had ever seen those words. They went to work all the same, and some of them went to play golf. When Richmond Golf Club was hit that autumn, its members drew up some temporary rules. During gunfire players might take cover without penalty. Delayed-action bombs were marked with red flags, at a “reasonably, but not guaranteed, safe distance”. And then there was this one:\n\n[[quote:4]]\n\nGerman radio was offended. English snobs, it said, were only pretending to be heroes, and in no danger at all, since the German air force bombed nothing but military targets. The club remarked that its laundry must have been a military target, then.\n\nThe Luftwaffe never did win control of the sky. On 17 September Hitler put off the landing indefinitely. By the end of October Germany had lost almost two thousand aircraft and Britain more than seventeen hundred. “Never in the field of human conflict,” Churchill said of the pilots, “was so much owed by so many to so few.” The few were not quite three thousand men. [[b]]Eighty-eight of them were Czechoslovaks.[[/b]]\n\nOn 23 October Jan Masaryk [[link:london-calling-1940]]told his listeners at home[[/link]] about the people who risked their lives in England every day. “I am happy,” he said, “that our airmen and soldiers are among them.”\n\nThe bombs went on falling all winter. But he did not come.",
+      "cz": "19. července 1940 promluvil Hitler v Berlíně v Říšském sněmu. Francie kapitulovala a jemu připadalo, že by válka mohla skončit. Obrátil se tedy na Británii:\n\n[[quote:0]]\n\nWinston Churchill mu vlastně odpověděl už o šest týdnů dřív. 4. června, když se [[link:bells-for-someone-elses-victory-1940]]od Dunkerku[[/link]] vracely poslední lodě, řekl v Dolní sněmovně:\n\n[[quote:1]]\n\nKdo se chtěl v Anglii vylodit, musel nejdřív ovládnout nebe nad ní. A tak přiletěla Luftwaffe. Celé to léto stačilo na jihu Anglie zvednout hlavu a člověk viděl, jak nad poli bojují letadla. Byla to [[b]]bitva o Británii[[/b]].\n\nBritánie měla málo pilotů a z Francie právě pár dorazilo: Čechoslováci, vycvičení, zkušení a netrpěliví. Byla tu jediná potíž. Neuměli anglicky. 10. července vznikla v Duxfordu 310. peruť a jednou týdně za ní z Cambridge dojížděl jistý pán učit angličtinu.\n\nO Angličanech toho také moc nevěděli. Jeden český pilot se dočetl, že nosí buřinky a pruhované kalhoty, chodí s aktovkou a nikoho si nevšímají, ledaže by týral psa.\n\nI letadla se museli učit znovu. Některé páky fungovaly obráceně než ve francouzských strojích. Pilot chtěl ubrat plyn a motor se místo toho rozeřval naplno. Jiní zapomněli vysunout podvozek a zbrusu nový Hurricane přistál na břiše.\n\n26. srpna šla peruť poprvé do boje. Václavu Bergmanovi začalo letadlo hořet. Vyskočil a snesl se na louku se senem:\n\n[[quote:2]]\n\nJeho angličtina stačila na jméno, hodnost, útvar a „RAF Duxford“. Farmář ho s namířenou zbraní odvedl domů a začal telefonovat. Farmářka mu vymyla a obvázala ránu a pak si všichni dali šálek čaje. Navečer pro něj přijel autem jeho britský velitel. Toho odpoledne sestřelili taky. V osm už stáli u baru.\n\n4. září měl Hitler další projev. Invaze si dávala na čas a on si všiml, že se lidé ptají:\n\n[[quote:3]]\n\nO tři dny později se nad Londýnem objevily stovky německých letadel.\n\nNejslavnější Čech té bitvy vůbec nelétal u české perutě. Josef František byl syn truhláře a před válkou létal na stíhačkách z pražských Kbel. Jako pilot byl skvělý, jako voják byl pohroma. V červnu 1939 [[link:those-who-left-1939]]utekl[[/link]] do Polska, schovaný v nákladním vlaku. Když vstupoval do polského letectva, přidal si roky i hodnost a z jednoho roku na stíhačkách udělal čtyři.\n\nV Anglii zůstal u Poláků, u 303. perutě. Odstartoval s ostatními, pak opustil formaci a vydal se hledat Němce sám. Nikdo ho to neodnaučil, a tak z něj velitelé udělali „hosta“ perutě. Host si může přicházet a odcházet, jak chce. Nad Kentem čekal na německá letadla, která se vracela domů a docházelo jim palivo i střelivo. Mezi 2. a 30. zářím [[b]]jich sestřelil sedmnáct[[/b]]. V celé RAF byl málokdo lepší.\n\n8. října ráno se vracel z hlídky a znovu opustil formaci. Jeho Hurricane se zřítil v Ewellu na jižním okraji Londýna. Proč, to se nikdy nezjistilo. Den předtím mu bylo dvacet šest let.\n\nNa Londýn mezitím padaly bomby. Vláda měla přesně pro tuhle chvíli připravený plakát. Stálo na něm: „Zachovejte klid a pokračujte dál.“ (Keep Calm and Carry On) V roce 1939 se ho vytisklo skoro dva a půl milionu kusů a uložily se do skladu, aby se vylepily, až přijdou velké nálety. V dubnu 1940 byl nedostatek papíru a téměř všechny skončily ve stoupě.\n\nKdyž tedy nálety opravdu přišly, neviděl ta slova v Londýně skoro nikdo. Lidé stejně chodili do práce a někteří i na golf. Když to toho podzimu schytal golfový klub v Richmondu, sepsali jeho členové dočasná pravidla. Během střelby se hráči směli bez trestu schovat. Časované bomby byly označeny červenými praporky „v přiměřeně, nikoli však zaručeně bezpečné vzdálenosti“. A pak tu bylo tohle:\n\n[[quote:4]]\n\nNěmecký rozhlas se urazil. Angličtí snobové si prý na hrdiny jen hrají a nic jim nehrozí, protože německé letectvo bombarduje výhradně vojenské cíle. Klub k tomu poznamenal, že jeho prádelna tedy zřejmě byla vojenský cíl.\n\nLuftwaffe nebe nikdy neovládla. 17. září odložil Hitler vylodění na neurčito. Do konce října přišlo Německo o téměř dva tisíce letadel a Británie o více než sedmnáct set. „Nikdy v dějinách lidských konfliktů,“ řekl o pilotech Churchill, „nevděčilo tolik lidí za tolik tak malému počtu.“ Těch několik bylo necelé tři tisíce mužů. [[b]]Osmdesát osm z nich byli Čechoslováci.[[/b]]\n\n23. října vyprávěl Jan Masaryk [[link:london-calling-1940]]posluchačům doma[[/link]] o lidech, kteří v Anglii denně nasazují život. „Jsem šťasten,“ řekl, „že mezi nimi jsou naši letci a vojáci.“\n\nBomby padaly dál celou zimu. Ale on nepřišel.",
+      "zh": "1940年7月19日，希特勒在柏林的国会讲话。法国已经投降，他觉得这场战争可以结束了，于是向英国喊话：\n\n[[quote:0]]\n\n其实，温斯顿·丘吉尔六个星期以前就回答过了。6月4日，最后一批船刚刚[[link:bells-for-someone-elses-victory-1940]]从敦刻尔克[[/link]]回来，他在下议院说：\n\n[[quote:1]]\n\n要在英国登陆，德国人得先控制英国的天空。于是，德国空军来了。整个夏天，英国南部的人一抬头，就能看见飞机在自家田地上空厮杀。这就是[[b]]不列颠之战[[/b]]。\n\n英国正缺飞行员，而法国那边刚好来了一批：捷克斯洛伐克人，受过训练，打过仗，急着再上天。只有一个问题，他们不会英语。7月10日，第310中队在达克斯福德成立，每个星期，有一位先生从剑桥过来给他们上一次课。\n\n他们对英国人也所知不多。有个捷克飞行员在书上读到，英国人戴圆顶礼帽，穿条纹裤，提着公文包，对谁都不理不睬，除非那人正在虐待狗。\n\n飞机也得重新学。有些操纵杆的方向，和法国飞机正好相反。飞行员想收油门，发动机却全力吼了起来。还有人忘了放起落架，一架崭新的飓风战斗机，就这样肚皮着了地。\n\n8月26日，中队第一次参战。瓦茨拉夫·贝格曼的飞机起了火，他跳伞逃生，落在一片干草地上：\n\n[[quote:2]]\n\n他的英语只够说出姓名、军衔、部队，还有“皇家空军达克斯福德”。农场主用枪押着他回家，然后开始打电话。女主人替他洗好伤口，包扎起来，接着大家一起喝了杯茶。傍晚，他的英国指挥官开车来接他。这位指挥官当天下午也被打了下来。晚上八点，他们已经站在基地的酒吧里了。\n\n9月4日，希特勒又讲了一次话。入侵迟迟没有动静，他也注意到有人在问：\n\n[[quote:3]]\n\n三天后，几百架德国飞机出现在伦敦上空。\n\n这场战役里最出名的捷克人，根本不在捷克中队。约瑟夫·弗兰季谢克是木匠的儿子，战前在布拉格的克贝利机场开战斗机。论飞行，他是天才；论纪律，他是灾难。1939年6月，他躲在一列货车里[[link:those-who-left-1939]]逃到了波兰[[/link]]。加入波兰空军时，他给自己加了年龄，升了军衔，还把一年的战斗机经验写成了四年。\n\n到了英国，他留在波兰人的第303中队。他和大家一起起飞，然后离开编队，自己去找德国人。谁也改不了他这个毛病，指挥官只好让他当中队的“客人”。客人嘛，想来就来，想走就走。他守在肯特郡上空，专等返航的德国飞机，那时候它们的油和子弹都快用完了。从9月2日到30日，[[b]]他击落了十七架[[/b]]。整个皇家空军里，没几个人比他更多。\n\n10月8日早上，他巡逻回来，又一次离开了编队。他的飞机坠毁在伦敦南边的尤厄尔，原因始终没有查清。前一天，他刚满二十六岁。\n\n这时候，炸弹正落在伦敦。政府其实早就为这一天准备了一张海报，上面写着：“保持冷静，照常生活。”（Keep Calm and Carry On）1939年印了将近两百五十万张，一直存在仓库里，等着大轰炸来了再贴。结果到了1940年4月，因为缺纸，它们几乎全被化成了纸浆。\n\n所以轰炸真来的时候，伦敦人几乎没见过这句话。不过他们照常上班，有些人还照常去打高尔夫。那年秋天，里士满高尔夫俱乐部挨了炸，会员们就定了几条临时规则。开炮的时候，球员可以先躲一躲，不受处罚。定时炸弹旁边插了红旗，“距离合理，但不保证安全”。还有这么一条：\n\n[[quote:4]]\n\n德国电台很生气。他们说，英国的势利鬼不过是在假扮英雄，其实一点危险也没有，因为德国空军只炸军事目标。俱乐部评论说：这么看来，我们的洗衣房一定是军事目标。\n\n德国空军始终没能控制天空。9月17日，希特勒无限期推迟了登陆。到10月底，德国损失了将近两千架飞机，英国损失了一千七百多架。丘吉尔这样说那些飞行员：“在人类战争史上，从来没有这么多的人，欠这么少的人这么多。”这“少数人”，一共不到三千个，[[b]]其中八十八个是捷克斯洛伐克人[[/b]]。\n\n10月23日，扬·马萨里克[[link:london-calling-1940]]对家乡的听众[[/link]]说起那些每天在英国拿生命冒险的人。他说：“我很高兴，他们当中有我们的飞行员和士兵。”\n\n炸弹又落了整整一个冬天。但是，他没有来。",
+      "de": "Am 19. Juli 1940 sprach Hitler in Berlin vor dem Reichstag. Frankreich hatte kapituliert, und er fand, der Krieg könne nun eigentlich zu Ende sein. Also wandte er sich an Großbritannien:\n\n[[quote:0]]\n\nDabei hatte ihm Winston Churchill schon sechs Wochen vorher geantwortet. Am 4. Juni, als die letzten Schiffe [[link:bells-for-someone-elses-victory-1940]]aus Dünkirchen[[/link]] zurückkamen, sagte er im Unterhaus:\n\n[[quote:1]]\n\nWer in England landen wollte, musste zuerst den Himmel darüber beherrschen. Also kam die Luftwaffe. Den ganzen Sommer brauchte man im Süden Englands nur den Kopf zu heben und sah Flugzeuge über den Feldern kämpfen. Das war [[b]]die Luftschlacht um England[[/b]].\n\nGroßbritannien fehlten Piloten, und aus Frankreich waren gerade welche eingetroffen: Tschechoslowaken, ausgebildet, erfahren und ungeduldig. Es gab nur eine Schwierigkeit. Sie konnten kein Englisch. Am 10. Juli wurde in Duxford die 310. Staffel aufgestellt, und einmal in der Woche kam ein Herr aus Cambridge und gab Unterricht.\n\nAuch über die Engländer wussten sie nicht viel. Ein tschechischer Pilot hatte gelesen, sie trügen Melone und gestreifte Hosen, hätten eine Aktentasche dabei und beachteten niemanden, es sei denn, er quäle einen Hund.\n\nAuch die Flugzeuge mussten sie neu lernen. Manche Hebel funktionierten genau andersherum als in den französischen Maschinen. Ein Pilot wollte Gas wegnehmen, und der Motor heulte mit voller Kraft auf. Andere vergaßen das Fahrwerk, und eine nagelneue Hurricane landete auf dem Bauch.\n\nAm 26. August zog die Staffel zum ersten Mal in den Kampf. Das Flugzeug von Václav Bergman fing Feuer. Er sprang ab und landete auf einer Heuwiese:\n\n[[quote:2]]\n\nSein Englisch reichte für seinen Namen, seinen Dienstgrad, seine Einheit und „RAF Duxford“. Der Farmer führte ihn mit vorgehaltener Waffe nach Hause und begann zu telefonieren. Die Farmersfrau wusch und verband seine Wunde, und dann tranken alle zusammen eine Tasse Tee. Am Abend holte ihn sein britischer Kommandeur mit dem Auto ab. Der war an diesem Nachmittag ebenfalls abgeschossen worden. Um acht standen sie schon an der Bar.\n\nAm 4. September hielt Hitler wieder eine Rede. Die Invasion ließ auf sich warten, und ihm war aufgefallen, dass man danach fragte:\n\n[[quote:3]]\n\nDrei Tage später erschienen Hunderte deutscher Flugzeuge über London.\n\nDer berühmteste Tscheche dieser Schlacht flog gar nicht in einer tschechischen Staffel. Josef František war der Sohn eines Tischlers und hatte vor dem Krieg vom Prager Flugplatz Kbely aus Jagdflugzeuge geflogen. Als Pilot war er glänzend, als Soldat eine Katastrophe. Im Juni 1939 [[link:those-who-left-1939]]floh er[[/link]] nach Polen, versteckt in einem Güterzug. Als er in die polnische Luftwaffe eintrat, machte er sich älter, gab sich einen höheren Dienstgrad und aus einem Jahr auf Jagdflugzeugen machte er vier.\n\nIn England blieb er bei den Polen, in der 303. Staffel. Er startete mit den anderen, verließ die Formation und suchte sich seine Deutschen allein. Niemand konnte ihm das abgewöhnen, also machten ihn seine Kommandeure zum „Gast“ der Staffel. Ein Gast kommt und geht, wie er will. Über Kent wartete er auf deutsche Flugzeuge, die auf dem Heimweg waren und kaum noch Treibstoff und Munition hatten. Zwischen dem 2. und dem 30. September [[b]]schoss er siebzehn ab[[/b]]. In der ganzen RAF war kaum jemand besser.\n\nAm Morgen des 8. Oktober kam er von einer Patrouille zurück und verließ noch einmal die Formation. Seine Hurricane stürzte in Ewell ab, am südlichen Rand von London. Warum, wurde nie geklärt. Am Tag davor war er sechsundzwanzig geworden.\n\nAuf London fielen inzwischen Bomben. Die Regierung hatte genau für diesen Moment ein Plakat vorbereitet. Darauf stand: „Ruhe bewahren und weitermachen.“ (Keep Calm and Carry On) Fast zweieinhalb Millionen Stück wurden 1939 gedruckt und eingelagert, um geklebt zu werden, wenn die großen Angriffe kämen. Im April 1940 war das Papier knapp, und fast alle wurden eingestampft.\n\nAls die Angriffe dann wirklich kamen, hatte in London kaum jemand diese Worte je gesehen. Die Leute gingen trotzdem zur Arbeit, und manche gingen Golf spielen. Als es in jenem Herbst den Golfclub von Richmond traf, stellten die Mitglieder vorläufige Regeln auf. Bei Beschuss durften die Spieler ohne Strafe in Deckung gehen. Bomben mit Zeitzünder waren mit roten Fahnen markiert, „in angemessen, aber nicht garantiert sicherem Abstand“. Und dann gab es noch diese:\n\n[[quote:4]]\n\nDer deutsche Rundfunk war beleidigt. Die englischen Snobs spielten nur die Helden, hieß es, dabei drohe ihnen gar nichts, denn die deutsche Luftwaffe bombardiere ausschließlich militärische Ziele. Der Club bemerkte dazu, dann sei seine Wäscherei wohl ein militärisches Ziel gewesen.\n\nDen Himmel hat die Luftwaffe nie beherrscht. Am 17. September verschob Hitler die Landung auf unbestimmte Zeit. Bis Ende Oktober hatte Deutschland fast zweitausend Flugzeuge verloren, Großbritannien mehr als siebzehnhundert. „Nie in der Geschichte menschlicher Konflikte“, sagte Churchill über die Piloten, „hatten so viele so wenigen so viel zu verdanken.“ Die wenigen waren nicht ganz dreitausend Mann. [[b]]Achtundachtzig von ihnen waren Tschechoslowaken.[[/b]]\n\nAm 23. Oktober erzählte Jan Masaryk [[link:london-calling-1940]]seinen Hörern daheim[[/link]] von den Menschen, die in England täglich ihr Leben einsetzten. „Ich bin glücklich“, sagte er, „dass unsere Flieger und Soldaten unter ihnen sind.“\n\nDie Bomben fielen noch den ganzen Winter. Aber er kam nicht."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I consider myself in a position to make this appeal, since I am not the vanquished, begging favors, but the victor speaking in the name of reason. I can see no reason why this war must go on.",
+          "cz": "Domnívám se, že tuto výzvu učinit mohu, protože neprosím o nic jako poražený, nýbrž mluvím jako vítěz jménem rozumu. Nevidím důvod, proč by tato válka musela pokračovat.",
+          "zh": "我认为自己可以发出这个呼吁，因为我不是战败之后来乞求恩惠的人，而是以胜利者的身份，为理性说话。我看不出这场战争有什么理由非打下去不可。",
+          "de": "Ich glaube dies tun zu können, weil ich ja nicht als Besiegter um etwas bitte, sondern als Sieger nur für die Vernunft spreche. Ich sehe keinen Grund, der zur Fortführung dieses Kampfes zwingen könnte."
+        },
+        "attribution": {
+          "en": "Adolf Hitler in the Reichstag, 19 July 1940",
+          "cz": "Adolf Hitler v Říšském sněmu, 19. července 1940",
+          "zh": "阿道夫·希特勒在国会的讲话，1940年7月19日",
+          "de": "Adolf Hitler vor dem Reichstag, 19. Juli 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "We shall defend our Island, whatever the cost may be, we shall fight on the beaches, we shall fight on the landing grounds, we shall fight in the fields and in the streets, we shall fight in the hills; we shall never surrender.",
+          "cz": "Budeme bránit svůj ostrov, ať to stojí cokoli, budeme bojovat na plážích, budeme bojovat na přistávacích plochách, budeme bojovat na polích i v ulicích, budeme bojovat v kopcích; nikdy se nevzdáme.",
+          "zh": "我们将不惜一切代价保卫我们的岛屿。我们将在海滩上战斗，我们将在敌人登陆的地方战斗，我们将在田野和街巷里战斗，我们将在山丘上战斗。我们决不投降。",
+          "de": "Wir werden unsere Insel verteidigen, was immer es kosten mag, wir werden an den Stränden kämpfen, wir werden auf den Landeplätzen kämpfen, wir werden auf den Feldern und in den Straßen kämpfen, wir werden in den Hügeln kämpfen; wir werden uns niemals ergeben."
+        },
+        "attribution": {
+          "en": "Winston Churchill in the House of Commons, 4 June 1940",
+          "cz": "Winston Churchill v Dolní sněmovně, 4. června 1940",
+          "zh": "温斯顿·丘吉尔在下议院的演讲，1940年6月4日",
+          "de": "Winston Churchill im Unterhaus, 4. Juni 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "In no time at all, I was surrounded by a number of men wielding hay forks and other farm appliances, obviously under the control of a farmer with a shotgun pointed at me. It was obvious I was assumed to be a German airman.",
+          "cz": "Než jsem se rozkoukal, obstoupilo mne několik mužů, vyzbrojených vidlemi a jiným zemědělským nářadím, které vedl farmář s brokovnicí namířenou na mne. Bylo zřejmé, že mne považují za německého letce.",
+          "zh": "一转眼，我就被好几个人围住了。他们举着干草叉和别的农具，带头的显然是那个农场主，他的猎枪正对着我。很明显，他们把我当成了德国飞行员。",
+          "de": "Im Nu war ich von mehreren Männern umringt, die Heugabeln und anderes Ackergerät schwangen, offenbar angeführt von einem Farmer, dessen Schrotflinte auf mich gerichtet war. Man hielt mich eindeutig für einen deutschen Flieger."
+        },
+        "attribution": {
+          "en": "Václav Bergman, pilot of No. 310 Squadron, memoir",
+          "cz": "Václav Bergman, pilot 310. perutě, vzpomínky",
+          "zh": "瓦茨拉夫·贝格曼，第310中队飞行员，回忆录",
+          "de": "Václav Bergman, Pilot der 310. Staffel, Erinnerungen"
+        }
+      },
+      {
+        "text": {
+          "en": "And when people in England today nosily inquire: “Well, why isn’t he coming?” Calm yourselves: he is coming!",
+          "cz": "A když jsou dnes v Anglii velmi zvědaví a ptají se: „Tak proč nepřichází?“ Uklidněte se, on přijde!",
+          "zh": "今天，英国有人很好奇，在问：“咦，他怎么还不来？”别着急，他会来的！",
+          "de": "Und wenn man in England heute sehr neugierig ist und fragt: „Ja, warum kommt er denn nicht?“ Beruhigt euch, er kommt!"
+        },
+        "attribution": {
+          "en": "Adolf Hitler in the Berlin Sportpalast, 4 September 1940",
+          "cz": "Adolf Hitler v berlínském Sportpalastu, 4. září 1940",
+          "zh": "阿道夫·希特勒在柏林体育宫的讲话，1940年9月4日",
+          "de": "Adolf Hitler im Berliner Sportpalast, 4. September 1940"
+        }
+      },
+      {
+        "text": {
+          "en": "A player whose stroke is affected by the simultaneous explosion of a bomb may play another ball from the same place. Penalty, one stroke.",
+          "cz": "Hráč, jehož úder ovlivní současný výbuch bomby, smí z téhož místa zahrát jiný míč. Trest: jedna rána.",
+          "zh": "球员击球时，若因炸弹同时爆炸而受到影响，可在原处另打一球。罚一杆。",
+          "de": "Ein Spieler, dessen Schlag durch die gleichzeitige Explosion einer Bombe beeinträchtigt wird, darf von derselben Stelle einen anderen Ball spielen. Strafe: ein Schlag."
+        },
+        "attribution": {
+          "en": "Temporary Rules of Richmond Golf Club, 1940",
+          "cz": "Dočasná pravidla golfového klubu v Richmondu, 1940",
+          "zh": "里士满高尔夫俱乐部临时规则，1940年",
+          "de": "Vorläufige Regeln des Golfclubs von Richmond, 1940"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-ceskoslovenskym-letcum-raf",
+        "relation": {
+          "en": "The memorial to the Czechoslovak airmen of the RAF",
+          "cz": "Památník československých letců v RAF",
+          "zh": "纪念在英国皇家空军服役的捷克斯洛伐克飞行员",
+          "de": "Das Denkmal für die tschechoslowakischen Flieger der RAF"
+        }
+      },
+      {
+        "slug": "winston-churchill-monument-1783353024666",
+        "relation": {
+          "en": "“We shall never surrender”",
+          "cz": "„Nikdy se nevzdáme“",
+          "zh": "“我们决不投降”",
+          "de": "„Wir werden uns niemals ergeben“"
+        }
+      },
+      {
+        "slug": "praha-kbely-airport-1783209394743",
+        "relation": {
+          "en": "František flew fighters here before the war",
+          "cz": "František tu před válkou létal na stíhačkách",
+          "zh": "弗兰季谢克战前在这里开战斗机",
+          "de": "František flog hier vor dem Krieg Jagdflugzeuge"
+        }
+      },
+      {
+        "slug": "namesti-svobody-bubenec",
+        "relation": {
+          "en": "A memorial to the airmen who died in the war",
+          "cz": "Pomník letcům padlým ve válce",
+          "zh": "纪念战争中牺牲的捷克斯洛伐克飞行员",
+          "de": "Ein Denkmal für die im Krieg gefallenen Flieger"
+        }
+      }
+    ],
+    "images": ["/history/he-is-coming-1940.webp"],
+    "imageCaptions": [
+      {
+        "en": "Over London, September 1940. Josef František in the cockpit of his Hurricane, and ahead of him a German Heinkel He 111 bomber on fire. Below, the docks are burning in a bend of the Thames.",
+        "cz": "Nad Londýnem, září 1940. Josef František v kabině svého Hurricanu, před ním hoří německý bombardér Heinkel He 111. Dole v ohybu Temže stojí v plamenech doky.",
+        "zh": "1940年9月，伦敦上空。约瑟夫·弗兰季谢克坐在飓风战斗机的驾驶舱里，前方一架德国亨克尔He 111轰炸机起了火。下面，泰晤士河河湾里的码头区正在燃烧。",
+        "de": "Über London, September 1940. Josef František im Cockpit seiner Hurricane, vor ihm ein brennender deutscher Bomber vom Typ Heinkel He 111. Unten stehen in einer Themseschleife die Docks in Flammen."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Britain",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "President Benes With Czech Air Force (1940)",
+          "description": {
+            "en": "A newsreel from 1940: President Beneš visits the Czechoslovak airmen and their Hurricanes, in English (British Pathé, YouTube)",
+            "cz": "Týdeník z roku 1940: prezident Beneš na návštěvě u československých letců a jejich Hurricanů, anglicky (British Pathé, YouTube)",
+            "zh": "1940年的新闻片：贝奈斯总统看望捷克斯洛伐克飞行员和他们的飓风战斗机，英语（British Pathé，YouTube）",
+            "de": "Eine Wochenschau von 1940: Präsident Beneš besucht die tschechoslowakischen Flieger und ihre Hurricanes, auf Englisch (British Pathé, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=tw0vmA3299c"
+        },
+        {
+          "label": "Josef František",
+          "description": {
+            "en": "The pilot who was a guest of his own squadron (Wikipedia)",
+            "cz": "Pilot, který byl hostem vlastní perutě (Wikipedie, anglicky)",
+            "zh": "在自己中队里当“客人”的飞行员（维基百科，英语）",
+            "de": "Der Pilot, der Gast in der eigenen Staffel war (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Josef_Franti%C5%A1ek"
+        },
+        {
+          "label": "Keep Calm and Carry On",
+          "description": {
+            "en": "What became of the poster (Wikipedia)",
+            "cz": "Co se s plakátem stalo potom (Wikipedie, anglicky)",
+            "zh": "那张海报后来的故事（维基百科，英语）",
+            "de": "Was aus dem Plakat wurde (Wikipedia, englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-day-will-come-1940",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.3,
+    "year": {
+      "en": "1940–1941",
+      "cz": "1940–1941",
+      "zh": "1940年至1941年",
+      "de": "1940–1941"
+    },
+    "title": {
+      "en": "The Day Will Come",
+      "cz": "Ten den přijde",
+      "zh": "那一天会来的",
+      "de": "Es kommt der Tag"
+    },
+    "hookLine": {
+      "en": "Ration cards, swing, and one line of Shakespeare.",
+      "cz": "Potravinové lístky, swing a jeden verš ze Shakespeara.",
+      "zh": "粮票、摇摆舞，还有一句莎士比亚。",
+      "de": "Lebensmittelkarten, Swing und ein Vers von Shakespeare."
+    },
+    "summary": {
+      "en": "Londoners [[link:he-is-coming-1940]]carried on under the bombs[[/link]]. The people of Prague were carrying on too, only what hung over their heads was not bombs but the swastika flag. And they had started earlier.\n\nIn April 1940 the Protectorate was collecting metal, as a birthday present for Hitler, it was said. In fact, copper, tin and lead were needed for making weapons. Prague had a pair of puppets that everyone knew, muddled father Spejbl and his son Hurvínek, and soon there was a joke in which the two of them go along to watch. Hurvínek looks at a great heap of lead and gets one letter wrong:\n\n[[quote:0]]\n\nAdd one letter to the Czech word for lead, and it means “the ox's”. An ox is also an insult. It means a blockhead.\n\nOn the night of 20 April, while metal was being collected, the statue of the French historian Ernest Denis was taken away. He had written the history of Bohemia, and he had helped the Czechs to win their independence.\n\n[[b]]The street names had to go too.[[/b]] Any that grated on German ears were changed. Smetana Square, in front of the Rudolfinum, became “Mozart Square”. The signs were in two languages, German first.\n\nThe people of Prague watched the Germans busily naming streets and “helpfully” offered some ideas of their own. They were joking, of course.\n\nTake the square in Vinohrady that was named after Scheiner, the head of the Sokol gymnasts. The Germans replaced him with the playwright Josef Kajetán Tyl. But in Czech, tyl is also tulle, the thin stuff that veils are made of. So in German, people said, it might as well be “Organdy Square”.\n\nThen there was an old part of town called Hrdlořezy, which literally means “cut-throats”. How should that be translated? They had an answer ready: “The Day Will Come”. Whose throats would be cut when it did, everybody understood. The name the Germans settled on in the end was “Kehlen”, which means “throats”. The cutting had been left out.\n\nFood and clothes were [[link:empty-trams-1939]]rationed[[/link]], and Germans got more. Having coupons did not mean there was anything to buy. The shops were sold out by noon, and whoever came in the afternoon went home empty-handed. If you really wanted something to eat, there was the black market.\n\n[[quote:1]]\n\nFootball grounds were not quiet either. Once a referee sent off a player called Beneš. “We want Beneš!” the crowd chanted. “Which one?” somebody asked. “Both!” they shouted back. The other Beneš [[link:london-calling-1940]]was in London[[/link]].\n\nThe young were busy with swing. The boys had long hair and big checked jackets, and they dipped down and came up again as they danced, so they were called “divers”, after the bird. The girls wore hats like mushrooms, so they were “parasols”. They met on Wenceslas Square and called it Trafalgar, and the German security service wrote that down too. In April 1941 dancing was banned for good, except in dancing schools. So some of them signed up for several courses at once and had a lesson every day.\n\n[[b]]Some people in Prague no longer had even this much of a life.[[/b]] From 1940 Jews could ride only at the back of the last tram car. They had an hour or two a day to do their shopping. The parks were closed to them, first Stromovka and then all of them.\n\nAt the National Theatre, meanwhile, somebody had said the thing out loud. From [[link:work-as-usual-1939]]28 October 1939[[/link]] it was playing Macbeth, and one line got louder applause than any other. In January 1940 the play was moved to another theatre. The line went like this:\n\n[[quote:2]]",
+      "cz": "Londýňané [[link:he-is-coming-1940]]žili dál pod bombami[[/link]]. Pražané žili dál také, jen jim nad hlavou nevisely bomby, ale vlajky s hákovým křížem. A začali s tím dřív.\n\nV dubnu 1940 se v protektorátu sbíraly kovy, prý jako dárek Hitlerovi k narozeninám. Ve skutečnosti chyběla měď, cín a olovo na výrobu zbraní. Popletený tatínek Spejbl a jeho syn Hurvínek byly loutky, které znal každý, a brzy koloval vtip, v němž se jdou oba podívat. Hurvínek kouká na velikou hromadu olova a splete si jedno písmenko:\n\n[[quote:0]]\n\nStačí k olovu přidat jedno písmenko a hned patří volovi. A vůl, to je také hlupák.\n\nV noci z 20. na 21. dubna, když se sbíraly kovy, zmizela i socha francouzského historika Arnošta Denise. Napsal dějiny Čech a pomáhal Čechům získat samostatnost.\n\n[[b]]Měnit se musela i jména ulic.[[/b]] Pryč šla všechna, která zněla německým uším nelibě. Ze Smetanova náměstí před Rudolfinem se stalo Mozartovo. Cedule byly ve dvou jazycích, německy napřed.\n\nPražané se dívali, jak Němci pilně pojmenovávají ulice, a „ochotně“ jim začali radit. Samozřejmě v žertu.\n\nTřeba na Vinohradech bylo Scheinerovo náměstí, pojmenované po starostovi Sokola. Němci ho nahradili dramatikem Josefem Kajetánem Tylem, jenže tyl je také tenká látka na závoje. Německy by se tedy podle nich mohlo jmenovat rovnou „Organtinplatz“, podle organtýnu.\n\nA pak tu byly staré Hrdlořezy. Jak přeložit ty? I na to měli odpověď: „Es kommt der Tag“, ten den přijde. A komu se pak budou řezat hrdla, to věděl každý. Němci nakonec vybrali jméno „Kehlen“, tedy hrdla. Řezání vynechali.\n\nJídlo i šaty byly [[link:empty-trams-1939]]na lístky[[/link]] a Němci dostávali víc. Jenže mít lístky ještě neznamenalo mít co koupit. Dopoledne bylo vyprodáno, a kdo přišel odpoledne, odešel s prázdnou. Kdo chtěl opravdu něco dobrého k jídlu, musel na černý trh.\n\n[[quote:1]]\n\nAni na hřištích nebyl klid. Jednou rozhodčí vyloučil hráče, který se jmenoval Beneš. „Chceme Beneše!“ skandovalo publikum. „Kterého?“ zeptal se někdo. „Oba! Oba!“ znělo z hlediště. Ten druhý Beneš [[link:london-calling-1940]]byl v Londýně[[/link]].\n\nMladí měli plno práce se swingem. Kluci nosili dlouhé vlasy a velká kostkovaná saka. Při tanci šli do podřepu a zase se vynořovali, a tak se jim říkalo potápky. Dívky měly klobouky jako houby, a byly to tedy bedly. Scházeli se na Václavském náměstí a říkali mu Trafalgar. Německá tajná služba si poznamenala i to. V dubnu 1941 byl tanec definitivně zakázán, učit se směl už jen v tanečních. A tak se někteří zapsali do několika kurzů najednou a měli lekci každý den.\n\n[[b]]Někteří Pražané už neměli ani takový život.[[/b]] Od roku 1940 směli Židé jezdit tramvají jen vzadu v posledním voze. Na nákupy měli hodinu nebo dvě denně. Nesměli ani do parků, nejdřív do Stromovky a potom do žádného.\n\nV Národním divadle to zatím někdo řekl nahlas. Od [[link:work-as-usual-1939]]28. října 1939[[/link]] tam hráli Macbetha a jeden verš měl větší potlesk než všechno ostatní. V lednu 1940 hru přesunuli do jiného divadla. Ten verš zněl:\n\n[[quote:2]]",
+      "zh": "伦敦人[[link:he-is-coming-1940]]顶着炸弹照常过日子[[/link]]，布拉格人也在照常过日子，只不过他们头顶上的不是炸弹，是万字旗。而且，他们开始得更早。\n\n1940年4月，保护国收起了金属，说是送给希特勒的生日礼物。其实，造武器正缺铜、锡和铅。布拉格有一对家喻户晓的木偶，糊涂爸爸施佩布尔和儿子胡尔维内克。很快就有了一个笑话，父子俩也去看热闹，胡尔维内克望着一大堆铅，说错了一个字母：\n\n[[quote:0]]\n\n捷克语里的“铅”，加一个字母就成了“牛的”。“牛”也是骂人的话，意思是蠢货。\n\n4月20日夜里，趁着收金属，法国历史学家欧内斯特·德尼的雕像被拆走了。他写过波希米亚的历史，也替捷克人争取过独立。\n\n[[b]]街名也要改。[[/b]]凡是让德国人听着刺耳的，都得换掉。鲁道夫音乐厅门前的斯美塔那广场，变成了“莫扎特广场”。路牌用两种语言写，德语在前。\n\n布拉格人看德国人忙着给街道起名，也“热心”地出起了主意，当然都是开玩笑。\n\n比如维诺赫拉迪有一座谢纳广场，纪念的是索科尔体操协会的会长。德国人把他撤下来，换成了剧作家约瑟夫·卡耶坦·蒂尔。可是“蒂尔”（tyl）在捷克语里还有一个意思，就是做面纱用的薄纱。于是有人说，译成德语，不如就叫“薄纱广场”。\n\n还有一个老地方，名叫赫尔德洛热齐，字面意思是“割喉咙的人”。这个该怎么译？他们也想好了，就叫“那一天会来的”。到了那一天，要割谁的喉咙，大家心里都明白。德国人最后定下来的名字是Kehlen，意思是“喉咙”。“割”字没了。\n\n吃的穿的，都要[[link:empty-trams-1939]]凭票[[/link]]，德国人配得更多。有票也不一定有货，铺子上午就卖光了，下午来的人空着手回家。真想吃点什么，得去黑市。\n\n[[quote:1]]\n\n球场上也不安静。有一次，裁判罚下了一个姓贝奈斯的球员。观众齐声喊：“我们要贝奈斯！”有人问：“哪一个？”全场回答：“两个都要！”另一个贝奈斯，[[link:london-calling-1940]]正在伦敦[[/link]]。\n\n年轻人忙着跳摇摆舞。男孩留长发，穿格子大外套，跳起来一蹲一起，像在水里扎猛子，所以叫“潜水鸟”。女孩的帽子像蘑菇，就叫“伞菌”。他们常在瓦茨拉夫广场碰头，管那里叫“特拉法加”。德国的密探把这个也记了下来。1941年4月，跳舞被彻底禁止，只有舞蹈学校还能教。于是有人一口气报了好几个班，天天都去上课。\n\n[[b]]有些布拉格人，连这样的日子也过不上了。[[/b]]从1940年起，犹太人坐电车，只能站在最后一节车厢里。买东西，一天只有短短的一两个小时。公园也不让进，先是斯特罗莫夫卡，后来是所有的公园。\n\n不过，国家剧院的舞台上，有人把心里话大声说了出来。[[link:work-as-usual-1939]]1939年10月28日[[/link]]起，那里上演《麦克白》，有一句台词，全场的掌声比哪里都响。1940年1月，这出戏被挪到了另一座剧场。那句台词是：\n\n[[quote:2]]",
+      "de": "Die Londoner [[link:he-is-coming-1940]]lebten unter den Bomben weiter[[/link]]. Auch die Prager lebten weiter, nur hingen über ihren Köpfen keine Bomben, sondern Hakenkreuzfahnen. Und sie hatten früher damit angefangen.\n\nIm April 1940 wurde im Protektorat Metall gesammelt, angeblich als Geburtstagsgeschenk für Hitler. In Wirklichkeit fehlten Kupfer, Zinn und Blei für die Waffenproduktion. In Prag kannte jeder zwei Marionetten, den zerstreuten Vater Spejbl und seinen Sohn Hurvínek, und bald gab es einen Witz, in dem die beiden zuschauen gehen. Hurvínek betrachtet einen großen Haufen Blei und vertut sich um einen Buchstaben:\n\n[[quote:0]]\n\nEin Buchstabe mehr, und aus dem tschechischen Wort für Blei wird „dem Ochsen seins“. Ein Ochse ist auch auf Tschechisch ein Dummkopf.\n\nIn der Nacht vom 20. auf den 21. April, während der Metallsammlung, verschwand das Denkmal des französischen Historikers Ernest Denis. Er hatte die Geschichte Böhmens geschrieben und den Tschechen geholfen, unabhängig zu werden.\n\n[[b]]Auch die Straßennamen mussten weg.[[/b]] Was in deutschen Ohren unangenehm klang, wurde geändert. Aus dem Smetanaplatz vor dem Rudolfinum wurde der „Mozartplatz“. Die Schilder waren zweisprachig, Deutsch zuerst.\n\nDie Prager sahen zu, wie die Deutschen eifrig Straßen benannten, und gaben ihnen „hilfsbereit“ ein paar Ratschläge. Natürlich nur im Scherz.\n\nDa war zum Beispiel in Vinohrady der Scheiner-Platz, benannt nach dem Vorsitzenden des Turnvereins Sokol. Die Deutschen ersetzten ihn durch den Dramatiker Josef Kajetán Tyl. Auf Tschechisch ist tyl aber auch der Tüll, der dünne Stoff für Schleier. Auf Deutsch, meinten sie, könne der Platz also gleich „Organtinplatz“ heißen.\n\nUnd dann gab es noch das alte Hrdlořezy, wörtlich „Halsabschneider“. Wie sollte man das übersetzen? Auch darauf hatten sie eine Antwort: „Es kommt der Tag“. Wem es dann an den Hals gehen würde, wusste jeder. Am Ende entschieden sich die Deutschen für den Namen „Kehlen“. Das Schneiden hatten sie weggelassen.\n\nEssen und Kleidung gab es [[link:empty-trams-1939]]auf Marken[[/link]], und Deutsche bekamen mehr. Wer Marken hatte, hatte deshalb noch lange nichts zu kaufen. Vormittags war alles ausverkauft, und wer am Nachmittag kam, ging mit leeren Händen heim. Wer wirklich etwas Gutes essen wollte, musste auf den Schwarzmarkt.\n\n[[quote:1]]\n\nAuch auf den Fußballplätzen war es nicht still. Einmal stellte der Schiedsrichter einen Spieler vom Platz, der Beneš hieß. „Wir wollen Beneš!“, rief das Publikum. „Welchen?“, fragte jemand. „Beide!“, schallte es zurück. Der andere Beneš [[link:london-calling-1940]]war in London[[/link]].\n\nDie Jugend hatte mit dem Swing zu tun. Die Jungen trugen langes Haar und große karierte Sakkos. Beim Tanzen gingen sie in die Knie und tauchten wieder auf, deshalb nannte man sie „Taucher“, nach dem Vogel. Die Mädchen hatten Hüte wie Pilze, also waren sie „Schirmlinge“. Sie trafen sich auf dem Wenzelsplatz und nannten ihn Trafalgar. Auch das schrieb der deutsche Sicherheitsdienst auf. Im April 1941 wurde das Tanzen endgültig verboten, nur in Tanzschulen durfte man es noch lernen. Also meldeten sich manche gleich in mehreren Kursen an und hatten jeden Tag Unterricht.\n\n[[b]]Manche Prager hatten nicht einmal mehr ein solches Leben.[[/b]] Seit 1940 durften Juden in der Straßenbahn nur noch hinten im letzten Wagen fahren. Zum Einkaufen blieben ihnen ein bis zwei Stunden am Tag. Auch die Parks waren ihnen verboten, zuerst die Stromovka und dann alle.\n\nAuf der Bühne des Nationaltheaters hatte es unterdessen jemand laut ausgesprochen. Seit dem [[link:work-as-usual-1939]]28. Oktober 1939[[/link]] spielte man dort Macbeth, und ein Vers bekam mehr Beifall als alles andere. Im Januar 1940 wurde das Stück in ein anderes Theater verlegt. Der Vers lautete:\n\n[[quote:2]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "“Is that the ox’s?” “Whatever are you saying, child? It’s the Führer’s!”",
+          "cz": "„To je volovo?“ „Co tě nemá, chlapče, to vůdcovo!“",
+          "zh": "“这是牛的？”\n“你说什么呢，孩子，这是元首的！”",
+          "de": "„Ist das dem Ochsen seins?“ „Was redest du da, Junge, das ist dem Führer seins!“"
+        },
+        "attribution": {
+          "en": "A joke from the Protectorate years",
+          "cz": "Vtip z protektorátu",
+          "zh": "保护国时期的笑话",
+          "de": "Witz aus der Protektoratszeit"
+        }
+      },
+      {
+        "text": {
+          "en": "Do you know why we get ration cards? So that we don’t starve if the black market lets us down.",
+          "cz": "Víte, proč dostáváme potravinové lístky? Abychom nezemřeli hladem, kdyby nám selhalo zásobování načerno.",
+          "zh": "你知道为什么要给我们发粮票吗？免得哪天黑市断了货，我们活活饿死。",
+          "de": "Wissen Sie, warum wir Lebensmittelkarten bekommen? Damit wir nicht verhungern, falls der Schwarzmarkt einmal versagt."
+        },
+        "attribution": {
+          "en": "A joke from the Protectorate years",
+          "cz": "Vtip z protektorátu",
+          "zh": "保护国时期的笑话",
+          "de": "Witz aus der Protektoratszeit"
+        }
+      },
+      {
+        "text": {
+          "en": "However long the night may be, the day will come again.",
+          "cz": "Buď sebedelší noc, den přijde zas.",
+          "zh": "黑夜无论怎样悠长，白昼总会到来。",
+          "de": "Sei die Nacht auch noch so lang, der Tag kommt wieder."
+        },
+        "attribution": {
+          "en": "Shakespeare, Macbeth, as spoken in Czech at the National Theatre",
+          "cz": "Shakespeare, Macbeth, Národní divadlo",
+          "zh": "莎士比亚《麦克白》，国家剧院的捷克语演出",
+          "de": "Shakespeare, Macbeth, in der tschechischen Fassung des Nationaltheaters"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "institut-francais-de-prague",
+        "relation": {
+          "en": "Founded in 1920, it long bore the name of Ernest Denis",
+          "cz": "Založen roku 1920, dlouho nesl jméno Arnošta Denise",
+          "zh": "1920年成立，曾长期以欧内斯特·德尼命名",
+          "de": "1920 gegründet, trug es lange den Namen von Ernest Denis"
+        }
+      },
+      {
+        "slug": "namesti-jana-palacha",
+        "relation": {
+          "en": "It was called Mozart Square from 1940",
+          "cz": "Od roku 1940 se jmenovalo Mozartovo",
+          "zh": "从1940年起，这里叫“莫扎特广场”",
+          "de": "Er hieß ab 1940 Mozartplatz"
+        }
+      },
+      {
+        "slug": "tylovo-namesti",
+        "relation": {
+          "en": "“Organdy Square”, the joke went",
+          "cz": "Ve vtipu „Organtinplatz“",
+          "zh": "笑话里的“薄纱广场”",
+          "de": "Im Witz der „Organtinplatz“"
+        }
+      },
+      {
+        "slug": "hrdlorezy",
+        "relation": {
+          "en": "“The Day Will Come”, the joke went",
+          "cz": "Ve vtipu „Es kommt der Tag“",
+          "zh": "笑话里的“那一天会来的”",
+          "de": "Im Witz: „Es kommt der Tag“"
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The swing crowd met here and called it Trafalgar",
+          "cz": "Scházeli se tu potápky a říkali mu Trafalgar",
+          "zh": "跳摇摆舞的年轻人在这里碰头，管它叫“特拉法加”",
+          "de": "Treffpunkt der Swingjugend, die ihn Trafalgar nannte"
+        }
+      },
+      {
+        "slug": "brana-kralovske-obory-gotthardska",
+        "relation": {
+          "en": "A gate to Stromovka, the first park closed to Jews",
+          "cz": "Brána do Stromovky, prvního parku, kam Židé nesměli",
+          "zh": "通向斯特罗莫夫卡，第一座禁止犹太人进入的公园",
+          "de": "Ein Tor zur Stromovka, dem ersten Park, der Juden verboten war"
+        }
+      },
+      {
+        "slug": "national-theatre",
+        "relation": {
+          "en": "Loud applause for one line of Macbeth",
+          "cz": "Hlasitý potlesk za jeden verš z Macbetha",
+          "zh": "《麦克白》的一句台词，赢得满场掌声",
+          "de": "Lauter Beifall für einen Vers aus Macbeth"
+        }
+      }
+    ],
+    "images": ["/history/the-day-will-come-1940.webp"],
+    "imageCaptions": [
+      {
+        "en": "The National Theatre after a performance of Macbeth, autumn 1939. A young man has turned his overcoat into a cloak and says the line once more, while his girlfriend tries to hush him. By the pillar, somebody is taking notes.",
+        "cz": "Národní divadlo po představení Macbetha, podzim 1939. Mladý muž si z kabátu udělal plášť a říká ten verš ještě jednou, jeho dívka ho tiší. U sloupu si někdo dělá poznámky.",
+        "zh": "1939年秋天，国家剧院演完《麦克白》，散场了。一个年轻人把大衣披成斗篷，又念了一遍那句台词，女友示意他小声点。柱子旁边，有人正在记笔记。",
+        "de": "Das Nationaltheater nach einer Vorstellung von Macbeth, Herbst 1939. Ein junger Mann hat seinen Mantel zum Umhang gemacht und spricht den Vers noch einmal, seine Freundin mahnt ihn, leiser zu sein. An der Säule macht sich jemand Notizen."
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Pot%C3%A1pka_(subkultura)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Emil Ludvík: Kongress der Tänzer (1941)",
+          "description": {
+            "en": "A Czech swing band, recorded in 1941 (YouTube)",
+            "cz": "Český swingový orchestr na nahrávce z roku 1941 (YouTube)",
+            "zh": "一支捷克摇摆乐队1941年的录音（YouTube）",
+            "de": "Eine tschechische Swingband, aufgenommen 1941 (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=E6dqjNCOWuM"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "only-an-ox-would-believe-it-1941",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.5,
+    "year": {
+      "en": "1941",
+      "cz": "1941",
+      "zh": "1941年",
+      "de": "1941"
+    },
+    "title": {
+      "en": "Only an Ox Would Believe It",
+      "cz": "Tomu věří jen volové",
+      "zh": "蠢牛才相信",
+      "de": "Das glauben nur Ochsen"
+    },
+    "hookLine": {
+      "en": "One letter on the walls, and both sides said it was theirs.",
+      "cz": "Jedno písmeno na zdech a obě strany tvrdily, že je jejich.",
+      "zh": "墙上的一个字母，两边都说是自己的。",
+      "de": "Ein Buchstabe an den Mauern, und beide Seiten sagten, er gehöre ihnen."
+    },
+    "summary": {
+      "en": "Hitler had [[link:he-is-coming-1940]]failed to cross the Channel[[/link]]. He turned round and set his sights on the Soviet Union, on the other side.\n\n[[b]]There was, however, a treaty.[[/b]] In August 1939 Germany and the Soviet Union had signed a non-aggression pact and promised not to attack each other for ten years. A few weeks later they divided Poland between them.\n\nThe ten years lasted twenty-two months. Early on 22 June 1941 more than three million soldiers crossed the Soviet border.\n\nHitler was an old hand at not keeping his word. The Sudetenland was his [[link:peace-for-our-time-1938]]last territorial demand[[/link]], and then he took Prague. Of the Western countries he [[link:empty-trams-1939]]“asked nothing”[[/link]], and then he took Paris. The people of Prague had long since lost count. This time his reason was self-defence: the Soviet Union, he said, had been about to attack Germany.\n\nThe operation was called “Barbarossa”, after [[link:vladislaus-ii-second-crown-1158]]the red-bearded emperor[[/link]] who had crowned a Bohemian duke nearly eight hundred years before. It was not really a lucky name. The last time Barbarossa led an army east, he never got there. He drowned in a river on the way.\n\nHitler was not worried. This is what he is supposed to have told his generals:\n\n[[quote:0]]\n\nIt was a Sunday. At about ten in the morning the streets of Prague came to life. The next day the evening paper České slovo wrote:\n\n[[quote:1]]\n\nWhat it was that everybody was discussing, the paper did not say. [[b]]But the German security service had heard. All around Prague there were rumours that it would soon be over.[[/b]] In Kladno they said that Soviet parachutists were about to land. The workers of Zlonice said that on 14 July all the occupied countries would rise up together. When the day came, the agents reported, noticeably more people than usual called in sick at the factories.\n\nOthers had found Hitler a predecessor. In one joke he visits the tomb of Napoleon in Paris. “You see how alike we are,” he says proudly. “You had the whole of Europe, and now I have it too.” A voice comes from the tomb:\n\n[[quote:2]]\n\nNapoleon [[link:the-congress-that-never-met-1813]]had got as far as Moscow[[/link]]. He invaded Russia on 24 June 1812. Hitler was only two days earlier.\n\nThere was a shorter one, too:\n\n[[quote:3]]\n\nThe walls were busy as well. The letter V was appearing everywhere. The BBC was asking people all over occupied Europe to write it, for victory. In Morse code V is three short signals and a long one, which sounds just like the opening of Beethoven's Fifth. So every day the British radio called to the Europe that the Germans had occupied with four notes by a German composer.\n\nIn Podolí, in Prague, somebody wrote: “V: Churchill, Stalin, Roosevelt.” Said the Czech way, the three names begin with Č, S and R, and ČSR was the Czechoslovak Republic. One night in July somebody drove along the roads near Poděbrady and painted slogans on them, some in letters two metres high. The car was long gone, but from the drips of white paint you could still see where it had turned round.\n\nThe Germans set a price. For a V on a German building, twenty radios were taken from Czech homes. For a V on a Czech building, ten.\n\nStill there were more and more of them. In his diary Goebbels wrote down a solution that he thought was very simple: [[b]]take over the V, and say that it stands for a German victory.[[/b]]\n\nOn the evening of 16 July the editors of the Prague newspapers were called to a secret meeting. The next morning the V was on the front pages. The agents wrote that when the Czechs who usually whispered the news to each other opened their papers, they could hardly believe their eyes.\n\nSoon there were Vs on tram windows, on locomotives, in the flower beds of the parks. It was all supposed to look spontaneous, said the order to the army. At night a huge V shone from the memorial on Vítkov Hill, though somebody had worried beforehand that it might break the rules of the [[link:empty-trams-1939]]blackout[[/link]]. That same year Národní, the “national” avenue, was renamed “Viktoria”, German for victory. An enormous V was painted on the paving of Old Town Square. The slogan that went with it was “Germany is victorious on all fronts for Europe”.\n\nPosters were to be put up high, and that was an order too, so that people passing by could not scribble on them. The Czechs scribbled all the same. In August a secret German report copied down what they had written:\n\n[[quote:4]]\n\nIn Czech the sentence has five words, and every one of them begins with V.\n\nOn 30 September the city of Prague ordered that all the Vs be removed without leaving a trace. The main reason was that most of them had become terribly shabby.",
+      "cz": "Hitler se [[link:he-is-coming-1940]]přes Lamanšský průliv nedostal[[/link]]. Otočil se tedy na druhou stranu a zaměřil se na Sovětský svaz.\n\n[[b]]Jenže s tím měl podepsanou smlouvu.[[/b]] V srpnu 1939 uzavřely Německo a Sovětský svaz pakt o neútočení a slíbily si, že na sebe deset let nezaútočí. Za pár týdnů si spolu rozdělily Polsko.\n\nZ deseti let bylo dvaadvacet měsíců. Brzy ráno 22. června 1941 překročily sovětské hranice víc než tři miliony vojáků.\n\nNedodržet slovo, v tom měl Hitler praxi. Sudety byly jeho [[link:peace-for-our-time-1938]]poslední územní požadavek[[/link]] a potom si vzal Prahu. Od západních zemí [[link:empty-trams-1939]]„nic nežádal“[[/link]] a potom si vzal Paříž. Pražané to už dávno přestali počítat. Tentokrát měl za důvod sebeobranu: Sovětský svaz se prý chystal Německo napadnout.\n\nOperace se jmenovala „Barbarossa“, podle [[link:vladislaus-ii-second-crown-1158]]rudovousého císaře[[/link]], který skoro před osmi sty lety korunoval českého knížete. Šťastné jméno to zrovna nebylo. Když Barbarossa naposledy táhl s vojskem na východ, nedošel. Cestou se utopil v řece.\n\nHitler si starosti nedělal. Svým generálům prý řekl:\n\n[[quote:0]]\n\nByla neděle. Kolem desáté dopoledne ožily pražské ulice. Večerní České slovo druhý den napsalo:\n\n[[quote:1]]\n\nO čem lidé diskutovali, to v novinách nestálo. [[b]]Zato německá tajná služba to slyšela. Všude kolem Prahy se povídalo, že už to brzy skončí.[[/b]] Na Kladně se říkalo, že každou chvíli seskočí sovětští parašutisté. Dělníci ve Zlonicích tvrdili, že 14. července povstanou všechny okupované země najednou. Když ten den přišel, hlásili agenti, v továrnách nápadně přibylo nemocných.\n\nJiní našli Hitlerovi předchůdce. V jednom vtipu přijde v Paříži k Napoleonovu hrobu a pyšně povídá: „Vidíš, jak jsme si podobní. Tys měl celou Evropu a já ji mám teď taky.“ Z hrobu se ozve hlas:\n\n[[quote:2]]\n\nNapoleon [[link:the-congress-that-never-met-1813]]došel až do Moskvy[[/link]]. Do Ruska vtrhl 24. června 1812. Hitler byl jen o dva dny rychlejší.\n\nA byl i jeden kratší:\n\n[[quote:3]]\n\nŽivo bylo i na zdech. Všude se objevovalo písmeno V. BBC vyzývala lidi v celé okupované Evropě, ať ho píšou jako znamení vítězství. V morseovce je V tři krátké a jedna dlouhá, a to zní přesně jako začátek Osudové. Britský rozhlas se tak do Evropy obsazené Němci každý den hlásil čtyřmi tóny od německého skladatele.\n\nV Praze v Podolí někdo napsal: „V: Churchill, Stalin, Roosevelt.“ Když se to přečte česky, začínají ta tři jména na Č, S a R. Tedy ČSR. Jedné červencové noci zase někdo jezdil autem po silnicích kolem Poděbrad a maloval na ně hesla, některá až dva metry velká. Auto bylo dávno pryč, ale podle kapek bílé barvy se ještě dalo poznat, kde se otáčelo.\n\nNěmci stanovili cenu. Za véčko na německé budově se Čechům sebralo dvacet rádií, za véčko na české budově deset.\n\nVéček přesto přibývalo. Goebbels si do deníku zapsal řešení, které mu připadalo velmi jednoduché: [[b]]písmeno V převzít a prohlásit, že znamená německé vítězství.[[/b]]\n\nVečer 16. července svolali šéfredaktory pražských novin na tajnou schůzku. Druhý den ráno bylo V na titulních stránkách. Češi, kteří si jinak zprávy šeptali, otevřeli noviny, a jak napsali agenti, sotva mohli uvěřit svým očím.\n\nPak už byla véčka na oknech tramvají, na lokomotivách, na záhonech v parcích. Celé to mělo působit spontánně, stálo v rozkazu pro armádu. V noci svítilo obrovské V na památníku na Vítkově, i když si někdo předem dělal starosti, jestli to neodporuje [[link:empty-trams-1939]]zatemnění[[/link]]. Téhož roku se Národní třída přejmenovala na třídu Viktoria, německy vítězství. Obrovské V namalovali i na dlažbu Staroměstského náměstí. K tomu patřilo heslo „Německo vítězí na všech frontách pro Evropu“.\n\nPlakáty se měly lepit hodně vysoko, i to byl příkaz, aby na ně kolemjdoucí nečmárali. Češi čmárali stejně. V srpnu si tajná německá zpráva opsala, co napsali:\n\n[[quote:4]]\n\nTa věta má v češtině pět slov a každé z nich začíná na V.\n\n30. září nařídil pražský magistrát všechna véčka odstranit tak, aby po nich nezůstala ani stopa. Hlavně proto, že většina z nich už byla v žalostném stavu.",
+      "zh": "希特勒[[link:he-is-coming-1940]]没能渡过英吉利海峡[[/link]]。他转过身，看上了另一边的苏联。\n\n[[b]]可是，苏联和他是签过约的。[[/b]]1939年8月，德国和苏联签了一份互不侵犯条约，约定十年之内谁也不打谁。几个星期后，两家一起瓜分了波兰。\n\n十年的条约，只用了二十二个月。1941年6月22日凌晨，三百多万大军越过了苏联的边境。\n\n说话不算数，希特勒是老手了。苏台德是他[[link:peace-for-our-time-1938]]最后一个领土要求[[/link]]，后来他拿走了布拉格。对西方国家，他[[link:empty-trams-1939]]“什么也不要求”[[/link]]，后来他拿走了巴黎。这是第几次了，布拉格人早就数不清了。这一回，他的理由是自卫：是苏联先准备打德国的。\n\n行动的代号叫“巴巴罗萨”，就是将近八百年前，给波希米亚公爵戴上王冠的[[link:vladislaus-ii-second-crown-1158]]那位红胡子皇帝[[/link]]。这个名字其实不太吉利。红胡子最后一次带兵东征，还没走到地方，就在半路的一条河里淹死了。\n\n希特勒倒是不担心。据说，他对将军们是这么讲的：\n\n[[quote:0]]\n\n那天是星期天。上午十点左右，布拉格的街上热闹了起来。第二天的《捷克言论晚报》写道：\n\n[[quote:1]]\n\n大家都在议论什么，报上没有写。[[b]]德国的密探倒是听见了，布拉格周围到处都在传，好日子快到了。[[/b]]克拉德诺传说，苏联的伞兵马上就要降落。兹洛尼采的工人说，7月14日，所有被占领的国家会一起起义。据密探报告，到了那一天，工厂里请病假的人明显多了起来。\n\n也有人替希特勒找了一位前辈。有个笑话说，希特勒到巴黎参观拿破仑的墓，得意地说：“你看，我们多像。你当年有整个欧洲，现在我也有了。”坟墓里传来一个声音：\n\n[[quote:2]]\n\n拿破仑[[link:the-congress-that-never-met-1813]]打到过莫斯科[[/link]]。他进攻俄国，是在1812年6月24日。希特勒只早了两天。\n\n还有一个更短的：\n\n[[quote:3]]\n\n墙上也热闹了，到处冒出字母V。英国广播公司号召被占领的欧洲人都来写它，代表胜利。在摩尔斯电码里，V是三短一长，听起来正好是《命运交响曲》的开头。于是，英国电台就用一位德国作曲家的四个音符，天天向德国人占领的欧洲报信。\n\n在布拉格的波多利，有人写的是：“V：丘吉尔、斯大林、罗斯福。”三个名字按捷克语的念法排在一起，开头正好是ČSR，捷克斯洛伐克共和国。7月的一个夜里，还有人开着车，在波杰布拉迪附近的公路上一路刷标语，有的字足有两米高。车早就没影了，可是顺着滴下来的白漆，还看得出它在哪里掉的头。\n\n德国人定了价：在德国人的楼上发现一个V，就从捷克人家里收走二十台收音机；在捷克人的楼上，收十台。\n\nV还是越来越多。戈培尔在日记里写下了一个办法，他觉得简单极了：[[b]]把V接过来，就说它是德国的“胜利”。[[/b]]\n\n7月16日晚上，布拉格的报纸主编被叫去开了一个秘密会议。第二天早上，V登上了头版。密探写道，那些平时悄悄传消息的捷克人打开报纸，简直不敢相信自己的眼睛。\n\n接下来，电车的窗户、火车头、公园的花坛，到处都是V。给军队的命令说，这一切要看起来像是自发的。夜里，维特科夫山的纪念碑上亮起了一个巨大的V，事前还有人担心，这算不算违反[[link:empty-trams-1939]]灯火管制[[/link]]。同一年，国家大道改名叫“胜利大道”，德语是Viktoria。老城广场的石头地上，也刷了一个巨大的V。旁边写着：“德国在所有战线上为欧洲取得胜利。”\n\n海报要贴得高一点，这也是命令，免得过路的人往上乱写。可捷克人还是写了。8月，一份德国秘密报告把他们写的话抄了下来：\n\n[[quote:4]]\n\n在捷克语里，这句话的五个词，每一个都以V开头。\n\n9月30日，布拉格市政府下令，把所有的V清理干净，一点痕迹也不许留。主要的原因是，它们大多已经破破烂烂了。",
+      "de": "Hitler war [[link:he-is-coming-1940]]nicht über den Ärmelkanal gekommen[[/link]]. Also drehte er sich um und nahm sich die Sowjetunion auf der anderen Seite vor.\n\n[[b]]Mit ihr hatte er allerdings einen Vertrag.[[/b]] Im August 1939 hatten Deutschland und die Sowjetunion einen Nichtangriffspakt geschlossen und einander versprochen, zehn Jahre lang nicht anzugreifen. Ein paar Wochen später teilten sie sich Polen.\n\nAus den zehn Jahren wurden zweiundzwanzig Monate. In den frühen Morgenstunden des 22. Juni 1941 überschritten mehr als drei Millionen Soldaten die sowjetische Grenze.\n\nIm Wortbruch hatte Hitler Übung. Das Sudetenland war seine [[link:peace-for-our-time-1938]]letzte territoriale Forderung[[/link]], dann nahm er sich Prag. Von den Weststaaten [[link:empty-trams-1939]]„forderte er nichts“[[/link]], dann nahm er sich Paris. Die Prager hatten längst aufgehört zu zählen. Diesmal war der Grund Notwehr: Die Sowjetunion habe Deutschland überfallen wollen.\n\nDas Unternehmen hieß „Barbarossa“, nach dem [[link:vladislaus-ii-second-crown-1158]]rotbärtigen Kaiser[[/link]], der fast achthundert Jahre zuvor einen böhmischen Herzog gekrönt hatte. Ein Glücksname war das eigentlich nicht. Als Barbarossa zum letzten Mal mit einem Heer nach Osten zog, kam er nie an. Er ertrank unterwegs in einem Fluss.\n\nHitler machte sich keine Sorgen. Seinen Generälen soll er gesagt haben:\n\n[[quote:0]]\n\nEs war ein Sonntag. Gegen zehn Uhr vormittags wurde es auf den Straßen von Prag lebendig. Am nächsten Tag schrieb die Abendzeitung České slovo:\n\n[[quote:1]]\n\nWorüber die Leute diskutierten, stand nicht in der Zeitung. [[b]]Der deutsche Sicherheitsdienst hatte es dafür gehört. Rund um Prag hieß es überall, bald sei es vorbei.[[/b]] In Kladno erzählte man, jeden Augenblick würden sowjetische Fallschirmjäger landen. Die Arbeiter in Zlonice sagten, am 14. Juli würden sich alle besetzten Länder gleichzeitig erheben. Als der Tag kam, meldeten die Agenten, gab es in den Fabriken auffallend viele Kranke.\n\nAndere hatten für Hitler einen Vorgänger gefunden. In einem Witz steht er in Paris am Grab Napoleons und sagt stolz: „Siehst du, wie ähnlich wir uns sind. Du hattest ganz Europa, und jetzt habe ich es auch.“ Aus dem Grab kommt eine Stimme:\n\n[[quote:2]]\n\nNapoleon [[link:the-congress-that-never-met-1813]]war bis Moskau gekommen[[/link]]. In Russland einmarschiert war er am 24. Juni 1812. Hitler war nur zwei Tage früher dran.\n\nUnd es gab noch einen kürzeren:\n\n[[quote:3]]\n\nAuch an den Mauern war etwas los. Überall tauchte der Buchstabe V auf. Die BBC rief die Menschen im ganzen besetzten Europa auf, ihn zu schreiben, V wie Victory, Sieg. Im Morsealphabet ist das V dreimal kurz und einmal lang, und das klingt genau wie der Anfang von Beethovens Fünfter. So meldete sich der britische Rundfunk im deutsch besetzten Europa jeden Tag mit vier Tönen eines deutschen Komponisten.\n\nIn Podolí, in Prag, schrieb jemand: „V: Churchill, Stalin, Roosevelt.“ Tschechisch ausgesprochen beginnen die drei Namen mit Č, S und R, und ČSR hieß die Tschechoslowakische Republik. In einer Julinacht fuhr jemand mit dem Auto über die Straßen bei Poděbrady und malte Parolen darauf, manche bis zu zwei Meter groß. Das Auto war längst fort, aber an den Tropfen weißer Farbe konnte man noch sehen, wo es gewendet hatte.\n\nDie Deutschen setzten einen Preis fest. Für ein V an einem deutschen Gebäude nahm man den Tschechen zwanzig Radios weg, für ein V an einem tschechischen zehn.\n\nTrotzdem wurden es immer mehr. In seinem Tagebuch notierte Goebbels eine Lösung, die er sehr einfach fand: [[b]]das V übernehmen und erklären, es stehe für den deutschen Sieg.[[/b]]\n\nAm Abend des 16. Juli wurden die Chefredakteure der Prager Zeitungen zu einer geheimen Besprechung gerufen. Am nächsten Morgen stand das V auf den Titelseiten. Die Tschechen, die sich Nachrichten sonst zuflüsterten, schlugen die Zeitung auf und trauten, so schrieben die Agenten, kaum ihren Augen.\n\nBald gab es das V auf Straßenbahnfenstern, auf Lokomotiven, in den Blumenbeeten der Parks. Das Ganze sollte spontan wirken, hieß es im Befehl an die Truppe. Nachts leuchtete ein riesiges V am Denkmal auf dem Vítkov, obwohl sich vorher jemand gesorgt hatte, ob das nicht gegen die [[link:empty-trams-1939]]Verdunkelung[[/link]] verstieß. Im selben Jahr wurde die Národní, die Nationalstraße, in „Viktoria“ umbenannt, also Sieg. Ein riesiges V malte man auch auf das Pflaster des Altstädter Rings. Die Losung dazu hieß: „Deutschland siegt an allen Fronten für Europa“.\n\nPlakate sollten möglichst hoch hängen, auch das war Vorschrift, damit niemand im Vorbeigehen darauf kritzelte. Die Tschechen kritzelten trotzdem. Im August hielt ein geheimer deutscher Bericht fest, was sie geschrieben hatten:\n\n[[quote:4]]\n\nAuf Tschechisch hat der Satz fünf Wörter, und jedes beginnt mit V.\n\nAm 30. September ordnete die Stadt Prag an, alle V spurlos zu entfernen. Hauptsächlich deshalb, weil die meisten schon in einem jämmerlichen Zustand waren."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "We have only to kick in the door and the whole rotten structure will come crashing down.",
+          "cz": "Stačí kopnout do dveří a celá ta prohnilá barabizna se zhroutí.",
+          "zh": "只要在门上踢一脚，整座破房子就会塌下来。",
+          "de": "Wir brauchen nur die Tür einzutreten, und das ganze morsche Gebäude stürzt zusammen."
+        },
+        "attribution": {
+          "en": "Attributed to Adolf Hitler, 1941",
+          "cz": "Připisováno Adolfu Hitlerovi, 1941",
+          "zh": "据传为阿道夫·希特勒所说，1941年",
+          "de": "Adolf Hitler zugeschrieben, 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Under every loudspeaker in the streets groups of people stood all day long. The special editions were sold out in no time, and the papers went from hand to hand.",
+          "cz": "Pod každým pouličním rozhlasovým tlampačem stály skupiny lidí po celý den. Zvláštní vydání novin byla rozebrána v malé chvíli a noviny šly z ruky do ruky.",
+          "zh": "街上每一个广播喇叭底下，整天都站着一群群的人。号外一会儿就被抢光了，报纸从一双手传到另一双手。",
+          "de": "Unter jedem Lautsprecher auf der Straße standen den ganzen Tag Gruppen von Menschen. Die Extrablätter waren im Nu vergriffen, und die Zeitungen gingen von Hand zu Hand."
+        },
+        "attribution": {
+          "en": "Večerní České slovo, the day after the invasion, June 1941",
+          "cz": "Večerní České slovo, den po útoku, červen 1941",
+          "zh": "《捷克言论晚报》，德国进攻苏联的第二天，1941年6月",
+          "de": "Večerní České slovo, am Tag nach dem Überfall, Juni 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "“Do you have England and Russia?” “No.” “Then be quiet and lie down here next to me.”",
+          "cz": "„Máš Anglii a Rusko?“ „Nemám.“ „Tak nemluv a lehni si tady vedle.“",
+          "zh": "“英国和俄国，你有吗？”\n“没有。”\n“那就别说话了，躺到我旁边来。”",
+          "de": "„Hast du England und Russland?“ „Nein.“ „Dann sei still und leg dich hier neben mich.“"
+        },
+        "attribution": {
+          "en": "A joke from the Protectorate years",
+          "cz": "Vtip z protektorátu",
+          "zh": "保护国时期的笑话",
+          "de": "Witz aus der Protektoratszeit"
+        }
+      },
+      {
+        "text": {
+          "en": "Which nation works the hardest? The Germans! With a single ox they managed to plough up the whole of Europe.",
+          "cz": "Který národ je nejpracovitější? Němci! Jedním volem dokázali zorat celou Evropu.",
+          "zh": "哪个民族最勤劳？德国人！他们只用一头牛，就把整个欧洲犁了一遍。",
+          "de": "Welches Volk ist das fleißigste? Die Deutschen! Mit einem einzigen Ochsen haben sie ganz Europa umgepflügt."
+        },
+        "attribution": {
+          "en": "A joke from the Protectorate years",
+          "cz": "Vtip z protektorátu",
+          "zh": "保护国时期的笑话",
+          "de": "Witz aus der Protektoratszeit"
+        }
+      },
+      {
+        "text": {
+          "en": "Oxen Believe in the Führer’s Victory",
+          "cz": "Volové Věří Ve Vítězství Vůdce",
+          "zh": "蠢牛才相信元首会胜利",
+          "de": "Ochsen glauben an den Sieg des Führers"
+        },
+        "attribution": {
+          "en": "Graffiti in the Protectorate, from a report of the Reich Security Main Office, 4 August 1941",
+          "cz": "Nápis ze zprávy Hlavního úřadu říšské bezpečnosti, 4. srpna 1941",
+          "zh": "保护国里的标语，见德国帝国保安总局的报告，1941年8月4日",
+          "de": "Aufschrift aus einer Meldung des Reichssicherheitshauptamts, 4. August 1941"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kladno",
+        "relation": {
+          "en": "In the summer of 1941 people here were waiting for Soviet parachutists",
+          "cz": "V létě 1941 se tu čekalo na sovětské parašutisty",
+          "zh": "1941年夏天，这里传说苏联伞兵马上就要降落",
+          "de": "Im Sommer 1941 wartete man hier auf sowjetische Fallschirmjäger"
+        }
+      },
+      {
+        "slug": "podoli",
+        "relation": {
+          "en": "“V: Churchill, Stalin, Roosevelt”, somebody wrote here",
+          "cz": "Někdo tu napsal „V: Churchill, Stalin, Roosevelt“",
+          "zh": "有人在这里写下“V：丘吉尔、斯大林、罗斯福”",
+          "de": "Hier schrieb jemand „V: Churchill, Stalin, Roosevelt“"
+        }
+      },
+      {
+        "slug": "vitkov-national-memorial",
+        "relation": {
+          "en": "In July 1941 a giant V shone from it at night",
+          "cz": "V červenci 1941 na něm v noci svítilo obří V",
+          "zh": "1941年7月，夜里亮起一个巨大的V",
+          "de": "Im Juli 1941 leuchtete hier nachts ein riesiges V"
+        }
+      },
+      {
+        "slug": "narodni-trida",
+        "relation": {
+          "en": "Called “Viktoria” from 1941 to 1945",
+          "cz": "V letech 1941–1945 třída Viktoria",
+          "zh": "1941年到1945年叫“胜利大道”",
+          "de": "Von 1941 bis 1945 hieß sie „Viktoria“"
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "In July 1941 a giant V was painted on this square",
+          "cz": "V červenci 1941 na tomto náměstí namalovali obří V",
+          "zh": "1941年7月，这座广场上刷了一个巨大的V",
+          "de": "Im Juli 1941 wurde auf diesen Platz ein riesiges V gemalt"
+        }
+      }
+    ],
+    "images": ["/history/only-an-ox-would-believe-it-1941.webp"],
+    "imageCaptions": [
+      {
+        "en": "Old Town Square, July 1941. The paint on the giant V is still wet when a farmer’s ox stops in the middle of it and refuses to move. A boy points at it, and his mother quickly presses his arm down.",
+        "cz": "Staroměstské náměstí, červenec 1941. Barva na obřím véčku ještě neuschla, když se uprostřed zastavil sedlákův vůl a nechce se hnout. Chlapec na něj ukazuje a maminka mu rychle stahuje ruku.",
+        "zh": "1941年7月，老城广场。巨大的V刚刷好，油漆还没干，一头拉车的牛走到中间，不肯动了。男孩指着它，妈妈赶紧按下他的手。",
+        "de": "Altstädter Ring, Juli 1941. Die Farbe auf dem riesigen V ist noch nass, da bleibt der Ochse eines Bauern mittendrin stehen und rührt sich nicht mehr. Ein Junge zeigt auf ihn, und seine Mutter drückt ihm schnell den Arm herunter."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/V_sign",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Why Hitler invaded the Soviet Union",
+          "description": {
+            "en": "The reasons behind Barbarossa, in English (Imperial War Museums, YouTube)",
+            "cz": "Proč přišla operace Barbarossa, anglicky (Imperial War Museums, YouTube)",
+            "zh": "巴巴罗萨行动背后的原因，英语（帝国战争博物馆，YouTube）",
+            "de": "Die Gründe für das Unternehmen Barbarossa, auf Englisch (Imperial War Museums, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=rpn_3Ng-6WI"
+        },
+        {
+          "label": "Where does ‘V for Victory’ come from?",
+          "description": {
+            "en": "How one letter became a weapon, in English (Imperial War Museums, YouTube)",
+            "cz": "Jak se z jednoho písmene stala zbraň, anglicky (Imperial War Museums, YouTube)",
+            "zh": "一个字母怎样成了武器，英语（帝国战争博物馆，YouTube）",
+            "de": "Wie ein Buchstabe zur Waffe wurde, auf Englisch (Imperial War Museums, YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=3BmyaP9Vj1U"
+        },
+        {
+          "label": "Operation Barbarossa",
+          "description": {
+            "en": "Wikipedia",
+            "cz": "Wikipedie, anglicky",
+            "zh": "维基百科，英语",
+            "de": "Wikipedia, auf Englisch"
+          },
+          "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "work-slowly-1941",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.6,
+    "year": {
+      "en": "1939–1941",
+      "cz": "1939–1941",
+      "zh": "1939年至1941年",
+      "de": "1939–1941"
+    },
+    "title": {
+      "en": "Work Slowly",
+      "cz": "Pracuj pomalu",
+      "zh": "慢慢干",
+      "de": "Arbeite langsam"
+    },
+    "hookLine": {
+      "en": "The gold, the factories, the tanks. And two letters on the wall.",
+      "cz": "Zlato, továrny, tanky. A dvě písmena na zdi.",
+      "zh": "黄金、工厂、坦克，还有墙上的两个字母。",
+      "de": "Das Gold, die Fabriken, die Panzer. Und zwei Buchstaben an der Wand."
+    },
+    "summary": {
+      "en": "At nine in the morning on 15 March 1939 the German army was still rolling into Prague, but some bankers from Berlin had already walked into the National Bank of Czechoslovakia. [[b]]They had come for the gold.[[/b]]\n\nMost of it was not in Prague. It had long been in London, in the Bank of England. So on 18 March two directors were forced to sign an order that handed it over to Germany. Quietly the bank sent word through the British and French legations: we were made to sign this, please do not carry it out.\n\nLondon carried it out. [[b]]Twenty-three tonnes of gold, 1,845 bars, never even left the vault. They changed accounts, and they were German.[[/b]] By the end of the month the Germans had shipped them out or sold them. Almost twenty-seven tonnes more were frozen in time by the British, and later paid for the war effort of the [[link:london-calling-1940]]government in exile in London[[/link]].\n\nAfter the gold came the factories. From June 1939 Jewish firms were to be “Aryanised”, which in plain words meant that they became German. [[link:a-language-we-understand-1925]]Emil Kolben[[/link]], who built electrical machines in Libeň, was thrown out of the company he had founded.\n\n[[b]]Jindřich Waldes, the king of snap fasteners in Vršovice, was Jewish too.[[/b]] He had sent his wife and children to America and stayed behind to look after the factory. The Germans sent a “trustee”, and the factory was no longer his to run. On [[link:empty-trams-1939]]the day the war began[[/link]] he was arrested and sent to a concentration camp. He could be released, but his family would have to pay. The asking price was a million dollars.\n\nIn 1941 he was at last on a ship to America. It got as far as Havana, and there he died.\n\nThe biggest of them all was Škoda, and it became part of the “Hermann Göring Works”. This was the Göring who had told Hácha that he would be [[link:five-to-four-1939]]extremely sorry to have to destroy Prague[[/link]].\n\nThe Czech managers of Škoda had an idea. [[b]]They got themselves a Göring too.[[/b]] Albert Göring was Hermann's own brother, and he came to them as export director. He had once said:\n\n[[quote:0]]\n\nThe brothers grew up in the same castle and went two different ways. In the First World War Hermann became a flying ace, and later he followed Hitler. Albert mended signal cables in the trenches and was shot in the stomach. He came home, studied engineering, went to work in Vienna and ended up in a film company. He refused to join the Nazi Party and made a point of becoming an Austrian citizen. When Germany swallowed Austria in 1938, his Jewish boss was arrested, and Albert got him out. [[b]]The people the Nazis were after were people he knew.[[/b]]\n\nThere was no picture of Hitler in his office. When people greeted him with “Heil Hitler”, he answered “Good day”. When the Gestapo arrested his Czech colleagues, he went and spoke up for them, and the name he gave was still that name.\n\nHe could afford to, because he had his brother. They could not agree on politics, but they had never stopped being brothers. When Albert wanted to go to Škoda as a director, Hermann, for his brother’s sake, did not stand in the way. The Gestapo is said to have wanted to arrest Albert twice, and both times Hermann put a stop to it. [[b]]It was Hermann who had founded the Gestapo.[[/b]]\n\nAfter the war the same name put him in a prison in Prague. His Czech colleagues from Škoda came to testify for him, and he was let go.\n\nThe factory in Libeň made tanks. The [[link:the-planes-were-our-own-1936]]Czechoslovak army[[/link]] had ordered them, 150 in all, and when the Germans came, not one had been delivered. The Germans told the factory to carry on, only for a different customer, because they had no light tank as good as this one.\n\nIn May 1940 Rommel [[link:bells-for-someone-elses-victory-1940]]charged into France[[/link]] with ninety-nine of them. A year later they were [[link:only-an-ox-would-believe-it-1941]]on their way into the Soviet Union[[/link]]. [[b]]The tanks that were meant to defend Prague went half way round Europe. The one thing they never did was defend Prague.[[/b]]\n\nSomebody was secretly counting them. A report that reached the Soviet Union said that Libeň was making fifteen to twenty a week and could hardly go any faster. It also said why:\n\n[[quote:1]]\n\nTwo letters appeared on the walls: PP. They were not a trademark. They stood for Pracuj pomalu, [[b]]“work slowly”[[/b]]. It took no gun and no slogans, only slightly slower hands. In 1941 the output of the factories really did begin to fall.\n\nIn September the newspapers stopped selling as well. The radio in London asked people not to buy a paper, read one or borrow one from the 14th to the 21st. According to the Gestapo, sales fell by seventy per cent. [[b]]For a whole week the Czechs did nothing at all, and the Germans were furious.[[/b]]\n\nOn 27 September the radio in Prague had some news about [[link:the-so-called-protectorate-1939]]Neurath[[/link]], the “Protector” sent by Germany:\n\n[[quote:2]]\n\nSome years later, in court in Nuremberg, Neurath told the story himself. He did not mention being ill. Hitler had sent for him, he said, and told him that he was too mild with the Czechs. When [[link:nine-1939]]the universities were closed and nine men were shot[[/link]], the “Protector” had been Neurath.\n\nHe also said that his replacement arrived in the very hour in which he left Prague.\n\nThat afternoon a plane landed at Kbely airfield. The man who got out of it was in excellent health.",
+      "cz": "15. března 1939 v devět hodin ráno ještě německé vojsko proudilo do Prahy, ale několik bankéřů z Berlína už vcházelo do Národní banky Československé. [[b]]Přišli si pro zlato.[[/b]]\n\nVětšina ho v Praze nebyla. Už dávno leželo v Londýně, v Bank of England. A tak 18. března donutili dva ředitele podepsat příkaz, kterým zlato přešlo na Německo. Banka potichu vzkázala přes britské a francouzské vyslanectví: podepsali jsme to z donucení, neprovádějte to, prosím.\n\nLondýn to provedl. [[b]]Třiadvacet tun zlata, 1845 cihel, ani neopustilo trezor. Přešly na jiný účet a byly německé.[[/b]] Do konce měsíce je Němci odvezli nebo prodali. Dalších téměř sedmadvacet tun Britové včas zmrazili a později se z nich platily válečné výdaje [[link:london-calling-1940]]exilové vlády v Londýně[[/link]].\n\nPo zlatu přišly na řadu továrny. Od června 1939 se měly židovské firmy „arizovat“, česky řečeno přejít do německých rukou. [[link:a-language-we-understand-1925]]Emila Kolbena[[/link]], který v Libni stavěl elektrické stroje, vyhodili z podniku, který sám založil.\n\n[[b]]Židem byl i Jindřich Waldes, král patentek z Vršovic.[[/b]] Ženu a děti poslal do Ameriky a sám zůstal, aby dohlížel na továrnu. Němci tam dosadili „správce“ a Waldes už ve své továrně neměl co říct. V [[link:empty-trams-1939]]den, kdy začala válka[[/link]], ho zatkli a poslali do koncentračního tábora. Propustit by ho mohli, ale rodina musí zaplatit. Řekli si o milion dolarů.\n\nV roce 1941 konečně seděl na lodi do Ameriky. Dojela do Havany a tam zemřel.\n\nNejvětší ze všech byla Škodovka a ta připadla „Říšským závodům Hermanna Göringa“. To byl ten Göring, který řekl Háchovi, že by mu bylo [[link:five-to-four-1939]]nesmírně líto, kdyby musel zničit Prahu[[/link]].\n\nČeští ředitelé Škodovky dostali nápad. [[b]]Pořídili si taky jednoho Göringa.[[/b]] Albert Göring byl Hermannův vlastní bratr a nastoupil k nim jako ředitel exportu. Kdysi řekl:\n\n[[quote:0]]\n\nBratři vyrostli na stejném hradě a každý se vydal jinou cestou. Hermann se za první světové války stal leteckým esem a později šel za Hitlerem. Albert opravoval v zákopech spojovací kabely a dostal střelu do břicha. Po návratu vystudoval strojařinu, odešel za prací do Vídně a nakonec skončil u filmové společnosti. Do nacistické strany vstoupit odmítl a schválně si vzal rakouské občanství. Když Německo v roce 1938 spolklo Rakousko, zatkli jeho židovského šéfa a Albert ho dostal ven. [[b]]Lidé, po kterých nacisté šli, byli lidé, které znal.[[/b]]\n\nHitlerův obraz v kanceláři neměl. Když ho někdo pozdravil „Heil Hitler“, odpověděl „dobrý den“. Když gestapo zatklo jeho české kolegy, šel se za ně přimluvit a představil se pořád tím stejným jménem.\n\nMohl si to dovolit, protože měl bratra. V politice se neshodli, ale bratry být nepřestali. Když chtěl Albert jít do Škodovky dělat ředitele, Hermann mu v tom kvůli bratrství nebránil. Gestapo prý chtělo Alberta dvakrát zatknout a pokaždé to Hermann zarazil. [[b]]Gestapo přitom založil právě Hermann.[[/b]]\n\nPo válce ho to jméno přivedlo do pražského vězení. Čeští kolegové ze Škodovky přišli svědčit v jeho prospěch a pustili ho.\n\nTovárna v Libni vyráběla tanky. Objednala je [[link:the-planes-were-our-own-1936]]československá armáda[[/link]], celkem sto padesát, a když přišli Němci, nebyl dodaný ani jeden. Němci poručili, ať se vyrábí dál, jen pro jiného odběratele, protože sami tak dobrý lehký tank neměli.\n\nV květnu 1940 s nimi Rommel [[link:bells-for-someone-elses-victory-1940]]vtrhl do Francie[[/link]], měl jich devětadevadesát. O rok později už [[link:only-an-ox-would-believe-it-1941]]mířily na Sovětský svaz[[/link]]. [[b]]Tanky, které měly bránit Prahu, projely půl Evropy. Jen Prahu nebránily nikdy.[[/b]]\n\nNěkdo je tajně počítal. Do Sovětského svazu se dostala zpráva, že v Libni vyrábějí patnáct až dvacet tanků týdně a rychleji to půjde jen stěží. Stálo v ní i proč:\n\n[[quote:1]]\n\nNa zdech se objevila dvě písmena: PP. Žádná firma to nebyla. Znamenalo to [[b]]„Pracuj pomalu“[[/b]]. Nepotřebovali na to pušku ani velká hesla, stačily trochu pomalejší ruce. V roce 1941 výroba v továrnách opravdu začala klesat.\n\nV září se přestaly prodávat i noviny. Londýnský rozhlas vyzval lidi, aby je od 14. do 21. září nekupovali, nečetli a ani si je nepůjčovali. Podle gestapa klesl prodej o sedmdesát procent. [[b]]Celý týden Češi vůbec nic nedělali a Němci zuřili.[[/b]]\n\n27. září měl pražský rozhlas zprávu o [[link:the-so-called-protectorate-1939]]Neurathovi[[/link]], „protektorovi“, kterého sem poslalo Německo:\n\n[[quote:2]]\n\nO pár let později o tom Neurath vyprávěl sám, u soudu v Norimberku. O nemoci se nezmínil. Hitler si ho prý zavolal a řekl mu, že je na Čechy příliš mírný. Když se [[link:nine-1939]]zavíraly vysoké školy a popravovalo devět lidí[[/link]], byl „protektorem“ právě on.\n\nŘekl také, že jeho nástupce dorazil přesně v tu hodinu, kdy on Prahu opouštěl.\n\nTo odpoledne přistálo na letišti ve Kbelích letadlo. Muž, který z něj vystoupil, se těšil pevnému zdraví.",
+      "zh": "1939年3月15日上午九点，德国军队还在往布拉格开，几位柏林来的银行家已经走进了捷克斯洛伐克国家银行。[[b]]他们要找的是黄金。[[/b]]\n\n黄金大多不在布拉格，早就存到了伦敦的英格兰银行。于是在3月18日，两位经理被逼着签字，下令把黄金转给德国。银行悄悄托英国和法国的使馆带话：这道命令是逼出来的，请不要照办。\n\n伦敦还是照办了。[[b]]二十三吨黄金，一千八百四十五块金砖，连地下金库的门都没出，换个账户，就成了德国的。[[/b]]到月底，德国人已经把它们运走或卖掉了。还有将近二十七吨，英国及时冻结了，后来给[[link:london-calling-1940]]伦敦的流亡政府[[/link]]付了军费。\n\n黄金拿走了，接下来是工厂。从1939年6月起，犹太人的公司都要“雅利安化”，说白了就是换成德国人的。利本造电机的[[link:a-language-we-understand-1925]]埃米尔·科尔本[[/link]]，被赶出了自己创办的公司。\n\n[[b]]弗尔绍维采的按扣大王因德日赫·瓦尔德斯，也是犹太人。[[/b]]他把妻子和孩子送去了美国，自己留下来看着工厂。德国人派来一个“托管人”，工厂就不归他管了。[[link:empty-trams-1939]]开战那天[[/link]]，他被捕了，被送进了集中营。放人可以，要他家里拿钱来赎，开口就是一百万美元。\n\n1941年，他终于坐上了去美国的船。船走到哈瓦那，他死在了那里。\n\n最大的一家是斯柯达，它被并进了“赫尔曼·戈林帝国工厂”。戈林就是那个对哈卡说，[[link:five-to-four-1939]]不得不毁掉布拉格，他会非常难过[[/link]]的人。\n\n斯柯达的捷克经理们想了一个办法：[[b]]他们也请来了一位戈林。[[/b]]阿尔贝特·戈林是赫尔曼的亲弟弟，来这里当出口经理。他说过：\n\n[[quote:0]]\n\n兄弟俩在同一座城堡里长大，走的却是两条路。一战时，哥哥当了王牌飞行员，后来跟了希特勒。弟弟在战壕里修通讯线，肚子上中过一枪，回家以后学了机械，去维也纳工作，后来进了电影公司。他不肯加入纳粹党，还特意入了奥地利籍。1938年德国吞并奥地利，他的犹太老板被抓，他把人救了出来。[[b]]纳粹要抓的，都是他认识的人。[[/b]]\n\n他的办公室里不挂希特勒像。别人对他喊“希特勒万岁”，他回一句“您好”。捷克同事被盖世太保抓走了，他就去说情，报上的还是那个姓。\n\n他敢这么做，是因为有哥哥在。两人政治上说不到一块儿，兄弟感情却没有断。阿尔贝特要去斯柯达当经理，赫尔曼看在兄弟的份上，也没拦。据说盖世太保两次要抓阿尔贝特，都被赫尔曼压了下来。[[b]]盖世太保，当初就是赫尔曼建的。[[/b]]\n\n战后，也正是因为这个姓，他被关进了布拉格的监狱。斯柯达的捷克同事来替他作证，他才被放了出来。\n\n利本的工厂造坦克。这种坦克，本来是[[link:the-planes-were-our-own-1936]]捷克斯洛伐克军队[[/link]]订的，一共一百五十辆。德国人来的时候，一辆都还没交货。他们让工厂接着造，只是换了收货人，因为他们自己还没有这么好的轻型坦克。\n\n1940年5月，隆美尔带着九十九辆这样的坦克[[link:bells-for-someone-elses-victory-1940]]冲进了法国[[/link]]。一年以后，它们又[[link:only-an-ox-would-believe-it-1941]]开向了苏联[[/link]]。[[b]]本来要保卫布拉格的坦克，跑遍了半个欧洲，就是没有保卫过布拉格。[[/b]]\n\n有人在暗中数着它们。苏联收到过一份情报，说利本每星期造十五到二十辆，再快就吃力了。原因也写得很清楚：\n\n[[quote:1]]\n\n墙上出现了两个字母：PP。它不是哪家公司的牌子，是Pracuj pomalu，意思是[[b]]“慢慢干”[[/b]]。不用枪，也不用喊口号，手上慢一点就行。1941年，工厂的产量真的往下掉了。\n\n到了9月，报纸也卖不动了。伦敦的电台号召大家，从14日到21日，不买报，不看报，也不借报。盖世太保的报告说，销量掉了七成。[[b]]整整一个星期，捷克人什么也没做，德国人却气坏了。[[/b]]\n\n9月27日，布拉格的电台播了一条消息，说的是德国派来的“保护者”[[link:the-so-called-protectorate-1939]]牛赖特[[/link]]：\n\n[[quote:2]]\n\n几年以后，牛赖特在纽伦堡的法庭上讲起这件事，没有提到生病。他说，希特勒把他叫去，嫌他对捷克人太温和了。[[link:nine-1939]]关掉大学、枪毙九个人[[/link]]的时候，“保护者”就是他。\n\n他还说，他离开布拉格的那个小时，接替他的人正好到了。\n\n那天下午，一架飞机降落在克贝利机场。从飞机上下来的那个人，身体好得很。",
+      "de": "Am 15. März 1939 um neun Uhr morgens rollte die deutsche Armee noch nach Prag hinein, da betraten einige Bankiers aus Berlin schon die Tschechoslowakische Nationalbank. [[b]]Sie kamen wegen des Goldes.[[/b]]\n\nDas meiste davon war gar nicht in Prag. Es lag längst in London, in der Bank of England. Also zwang man am 18. März zwei Direktoren, einen Auftrag zu unterschreiben, der es Deutschland übertrug. Heimlich ließ die Bank über die britische und die französische Gesandtschaft ausrichten: Man hat uns gezwungen, bitte führen Sie den Auftrag nicht aus.\n\nLondon führte ihn aus. [[b]]Dreiundzwanzig Tonnen Gold, 1845 Barren, verließen nicht einmal den Tresor. Sie wechselten das Konto und waren deutsch.[[/b]] Bis zum Ende des Monats hatten die Deutschen sie abtransportiert oder verkauft. Knapp siebenundzwanzig weitere Tonnen froren die Briten rechtzeitig ein, sie bezahlten später die Kriegskosten der [[link:london-calling-1940]]Exilregierung in London[[/link]].\n\nNach dem Gold kamen die Fabriken. Ab Juni 1939 sollten jüdische Firmen „arisiert“ werden, im Klartext: Sie wurden deutsch. [[link:a-language-we-understand-1925]]Emil Kolben[[/link]], der in Libeň elektrische Maschinen baute, wurde aus dem Unternehmen geworfen, das er selbst gegründet hatte.\n\n[[b]]Auch Jindřich Waldes, der Druckknopfkönig von Vršovice, war Jude.[[/b]] Frau und Kinder hatte er nach Amerika geschickt, er selbst blieb, um nach der Fabrik zu sehen. Die Deutschen setzten einen „Treuhänder“ ein, und Waldes hatte dort nichts mehr zu sagen. An [[link:empty-trams-1939]]dem Tag, als der Krieg begann[[/link]], wurde er verhaftet und kam ins Konzentrationslager. Freilassen könne man ihn, aber die Familie müsse zahlen. Verlangt wurde eine Million Dollar.\n\n1941 saß er endlich auf einem Schiff nach Amerika. Es kam bis Havanna, dort starb er.\n\nDie größte von allen war Škoda, und sie fiel an die „Reichswerke Hermann Göring“. Das war jener Göring, der zu Hácha gesagt hatte, es würde ihm [[link:five-to-four-1939]]ungemein leid tun, Prag vernichten zu müssen[[/link]].\n\nDie tschechischen Direktoren von Škoda hatten eine Idee. [[b]]Sie holten sich auch einen Göring.[[/b]] Albert Göring war Hermanns leiblicher Bruder und kam als Exportdirektor zu ihnen. Er hatte einmal gesagt:\n\n[[quote:0]]\n\nDie Brüder wuchsen auf derselben Burg auf und gingen zwei verschiedene Wege. Hermann wurde im Ersten Weltkrieg Fliegerass und folgte später Hitler. Albert flickte in den Schützengräben Fernmeldekabel und bekam einen Bauchschuss. Er kam nach Hause, studierte Maschinenbau, ging zum Arbeiten nach Wien und landete schließlich bei einer Filmgesellschaft. In die NSDAP wollte er nicht eintreten, und er nahm demonstrativ die österreichische Staatsbürgerschaft an. Als Deutschland 1938 Österreich schluckte, wurde sein jüdischer Chef verhaftet, und Albert holte ihn heraus. [[b]]Die Leute, hinter denen die Nazis her waren, waren Leute, die er kannte.[[/b]]\n\nIn seinem Büro hing kein Hitlerbild. Wer ihn mit „Heil Hitler“ grüßte, bekam ein „Grüß Gott“ zurück. Wenn die Gestapo seine tschechischen Kollegen verhaftete, ging er hin und setzte sich für sie ein, und der Name, den er nannte, war immer noch dieser Name.\n\nEr konnte sich das leisten, denn er hatte seinen Bruder. In der Politik waren sie sich nicht einig, Brüder waren sie trotzdem geblieben. Als Albert als Direktor zu Škoda gehen wollte, stellte Hermann sich seinem Bruder zuliebe nicht in den Weg. Zweimal wollte die Gestapo Albert angeblich verhaften, und beide Male verhinderte es Hermann. [[b]]Gegründet hatte die Gestapo Hermann selbst.[[/b]]\n\nNach dem Krieg brachte ihn derselbe Name in Prag ins Gefängnis. Seine tschechischen Kollegen von Škoda sagten für ihn aus, und er kam frei.\n\nDie Fabrik in Libeň baute Panzer. Bestellt hatte sie die [[link:the-planes-were-our-own-1936]]tschechoslowakische Armee[[/link]], hundertfünfzig Stück, und als die Deutschen kamen, war noch kein einziger ausgeliefert. Die Deutschen ließen weiterbauen, nur für einen anderen Abnehmer, denn einen so guten leichten Panzer hatten sie selbst nicht.\n\nIm Mai 1940 [[link:bells-for-someone-elses-victory-1940]]stieß Rommel mit neunundneunzig davon nach Frankreich vor[[/link]]. Ein Jahr später waren sie [[link:only-an-ox-would-believe-it-1941]]auf dem Weg in die Sowjetunion[[/link]]. [[b]]Die Panzer, die Prag verteidigen sollten, kamen durch halb Europa. Nur Prag haben sie nie verteidigt.[[/b]]\n\nJemand zählte sie heimlich. In die Sowjetunion gelangte ein Bericht, wonach man in Libeň fünfzehn bis zwanzig Stück pro Woche baute und es kaum schneller ging. Der Grund stand auch darin:\n\n[[quote:1]]\n\nAn den Mauern tauchten zwei Buchstaben auf: PP. Ein Firmenzeichen war das nicht. Es hieß Pracuj pomalu, [[b]]„Arbeite langsam“[[/b]]. Man brauchte dafür kein Gewehr und keine Parolen, nur etwas langsamere Hände. 1941 begann die Produktion in den Fabriken tatsächlich zu sinken.\n\nIm September ließen sich auch die Zeitungen nicht mehr verkaufen. Der Londoner Rundfunk rief dazu auf, vom 14. bis zum 21. keine Zeitung zu kaufen, zu lesen oder auszuleihen. Laut Gestapo ging der Verkauf um siebzig Prozent zurück. [[b]]Eine ganze Woche lang taten die Tschechen überhaupt nichts, und die Deutschen tobten.[[/b]]\n\nAm 27. September brachte der Prager Rundfunk eine Meldung über [[link:the-so-called-protectorate-1939]]Neurath[[/link]], den von Deutschland geschickten „Protektor“:\n\n[[quote:2]]\n\nEinige Jahre später erzählte Neurath die Geschichte selbst, vor Gericht in Nürnberg. Von einer Krankheit sagte er nichts. Hitler habe ihn zu sich gerufen und ihm erklärt, er sei zu mild mit den Tschechen. Als [[link:nine-1939]]die Hochschulen geschlossen und neun Menschen erschossen wurden[[/link]], hieß der „Protektor“ Neurath.\n\nEr sagte auch, sein Nachfolger sei genau in der Stunde angekommen, in der er selbst Prag verließ.\n\nAn jenem Nachmittag landete auf dem Flugplatz Kbely ein Flugzeug. Der Mann, der ausstieg, war bei bester Gesundheit."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I have a brother in Germany who is getting involved with that bastard Hitler, and he is going to come to a bad end if he continues that way.",
+          "cz": "V Německu mám bratra, který se zapletl s tím grázlem Hitlerem a skončí špatně, bude-li v tom pokračovat.",
+          "zh": "我在德国有个哥哥，跟希特勒那个混蛋混到了一起。他再这么下去，不会有好下场的。",
+          "de": "Ich habe einen Bruder in Deutschland, der sich mit diesem Schuft Hitler eingelassen hat. Wenn er so weitermacht, nimmt es ein schlimmes Ende mit ihm."
+        },
+        "attribution": {
+          "en": "Albert Göring, before the war, as remembered later",
+          "cz": "Albert Göring, před válkou, podle pozdějších vzpomínek",
+          "zh": "阿尔贝特·戈林，战前，据后来的回忆",
+          "de": "Albert Göring, vor dem Krieg, nach späteren Erinnerungen"
+        }
+      },
+      {
+        "text": {
+          "en": "The biggest difficulty is with electrical equipment, supplied by Germany.",
+          "cz": "Největší potíže jsou s elektrickým zařízením, které dodává Německo.",
+          "zh": "最大的困难是电气设备，它是德国供应的。",
+          "de": "Die größten Schwierigkeiten macht die elektrische Ausrüstung. Sie wird von Deutschland geliefert."
+        },
+        "attribution": {
+          "en": "Soviet intelligence report on the tank factory in Libeň, 1941",
+          "cz": "Zpráva sovětské rozvědky o výrobě tanků v Libni, 1941",
+          "zh": "苏联情报，关于利本的坦克生产，1941年",
+          "de": "Bericht des sowjetischen Nachrichtendienstes über den Panzerbau in Libeň, 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Reich Minister Baron von Neurath, Reich Protector of Bohemia and Moravia, has found it necessary to ask the Führer for a long leave in order to restore his impaired health.",
+          "cz": "Říšský ministr svobodný pán von Neurath, říšský protektor v Čechách a na Moravě, považoval za nutné požádat Vůdce o delší dovolenou, aby si upevnil otřesené zdraví.",
+          "zh": "帝国部长、波希米亚和摩拉维亚保护者牛赖特男爵，认为有必要向元首请求一段较长的休假，以恢复他受损的健康。",
+          "de": "Reichsminister Freiherr von Neurath, Reichsprotektor in Böhmen und Mähren, hat es für notwendig gehalten, den Führer um einen längeren Urlaub zur Wiederherstellung seiner angegriffenen Gesundheit zu bitten."
+        },
+        "attribution": {
+          "en": "Radio Prague, 27 September 1941",
+          "cz": "Pražský rozhlas, 27. září 1941",
+          "zh": "布拉格电台，1941年9月27日",
+          "de": "Prager Rundfunk, 27. September 1941"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "czech-national-bank",
+        "relation": {
+          "en": "Today’s seat of the central bank, whose gold went to Berlin by way of London",
+          "cz": "Dnešní sídlo centrální banky, jejíž zlato putovalo přes Londýn do Berlína",
+          "zh": "中央银行今天的总部，它的黄金当年经伦敦去了柏林",
+          "de": "Heutiger Sitz der Zentralbank, deren Gold über London nach Berlin ging"
+        }
+      },
+      {
+        "slug": "kolbenova",
+        "relation": {
+          "en": "Named after Emil Kolben, who was thrown out of his own company",
+          "cz": "Nese jméno Emila Kolbena, vyhozeného z vlastního podniku",
+          "zh": "以埃米尔·科尔本命名，他被赶出了自己的公司",
+          "de": "Benannt nach Emil Kolben, den man aus seinem eigenen Unternehmen warf"
+        }
+      },
+      {
+        "slug": "koh-i-noor",
+        "relation": {
+          "en": "Jindřich Waldes’s factory, taken from him in 1939",
+          "cz": "Továrna Jindřicha Waldese, o kterou v roce 1939 přišel",
+          "zh": "因德日赫·瓦尔德斯的工厂，1939年被夺走",
+          "de": "Die Fabrik von Jindřich Waldes, die man ihm 1939 nahm"
+        }
+      },
+      {
+        "slug": "koda-palace-1782566432982",
+        "relation": {
+          "en": "Built as the Prague headquarters of Škoda",
+          "cz": "Postaven jako pražské sídlo Škodových závodů",
+          "zh": "原是斯柯达工厂的布拉格总部",
+          "de": "Erbaut als Prager Zentrale der Škoda-Werke"
+        }
+      },
+      {
+        "slug": "o2-arena",
+        "relation": {
+          "en": "Stands on the grounds of the ČKD works in Libeň, where the tanks were made",
+          "cz": "Stojí v bývalém areálu ČKD v Libni, kde se vyráběly tanky",
+          "zh": "建在利本的ČKD旧厂区上，当年坦克就在这里制造",
+          "de": "Steht auf dem früheren Gelände der ČKD in Libeň, wo die Panzer gebaut wurden"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "Neurath’s office until September 1941",
+          "cz": "Do září 1941 úřad Konstantina von Neuratha",
+          "zh": "1941年9月以前，牛赖特在这里办公",
+          "de": "Bis September 1941 der Amtssitz Neuraths"
+        }
+      },
+      {
+        "slug": "praha-kbely-airport-1783209394743",
+        "relation": {
+          "en": "A plane landed here on the afternoon of 27 September 1941",
+          "cz": "Odpoledne 27. září 1941 tu přistálo jedno letadlo",
+          "zh": "1941年9月27日下午，一架飞机降落在这里",
+          "de": "Am Nachmittag des 27. September 1941 landete hier ein Flugzeug"
+        }
+      }
+    ],
+    "images": ["/history/work-slowly-1941.webp"],
+    "imageCaptions": [
+      {
+        "en": "1941, the tank factory in Libeň. A German soldier puzzles over the two letters on the wall, while the workers trade glances and drag out the job. The card game is our exaggeration: anyone who really tried it under a guard’s nose would not have lived long.",
+        "cz": "Rok 1941, továrna na tanky v Libni. Německý voják si láme hlavu nad dvěma písmeny na zdi, dělníci si vyměňují pohledy a práci natahují. Ty karty jsou nadsázka: kdo by si je opravdu rozdal vojákům před nosem, dlouho by nežil.",
+        "zh": "1941年，利本的坦克工厂。德国兵盯着墙上的两个字母，怎么也想不明白，工人们互相使着眼色，慢慢磨洋工。打牌是夸张的画法，真敢在德国兵眼皮底下打牌，早就没命了。",
+        "de": "1941, die Panzerfabrik in Libeň. Ein deutscher Soldat rätselt über die zwei Buchstaben an der Wand, die Arbeiter tauschen Blicke und ziehen die Arbeit in die Länge. Das Kartenspiel ist übertrieben: Wer das wirklich vor den Augen der Wachen gewagt hätte, hätte nicht lange gelebt."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_G%C3%B6ring",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The Real Albert Goering (1998)",
+          "description": {
+            "en": "A documentary about the other Göring, in English (YouTube)",
+            "cz": "Dokument o tom druhém Göringovi, anglicky (YouTube)",
+            "zh": "关于另一个戈林的纪录片，英语（YouTube）",
+            "de": "Ein Dokumentarfilm über den anderen Göring, auf Englisch (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=ROkzVa2p170"
+        },
+        {
+          "label": "Panzer 38(t)",
+          "description": {
+            "en": "The tank from Prague, Wikipedia",
+            "cz": "Tank z Prahy, Wikipedie, anglicky",
+            "zh": "布拉格造的坦克，维基百科，英语",
+            "de": "Der Panzer aus Prag, Wikipedia, auf Englisch"
+          },
+          "url": "https://en.wikipedia.org/wiki/Panzer_38(t)"
         }
       ],
       "caption": {

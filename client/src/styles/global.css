@@ -1489,6 +1489,13 @@ html:not([data-lang="zh"]) :is(#root, body) .history-page :is(.history-event__ho
   font-family: var(--hand-font) !important;
 }
 
+/* The captions under the illustrations are Ysabeau Office 600, the same face as
+   the lines under the landmark cards (2026-12-29, user's call; Spectral was tried first). */
+html:not([data-lang="zh"]) :is(#root, body) .history-page :is(figcaption, .history-book__captions > *, .history-book__zoom-caption > *).history-landmark-caption {
+  font-family: var(--ui-font) !important;
+  font-weight: 600;
+}
+
 /* EN/CZ/DE phones: the logo, theme button, language tabs and (guests) the login
    button always share one row, 320px and up, in Ysabeau Office. German's
    "Anmelden" is the longest. Measured at 320-430px; recheck after changing the

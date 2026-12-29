@@ -275,12 +275,13 @@ export const PACKS = [
     // Antonín Engel's planned Dejvice of the 1920s, not the whole quarter (Baba,
     // Hanspaulka and Šárka stay out): Vítězné náměstí, the avenues off it and the
     // technical campus (2026-11-10, user's call). The General Staff building and
-    // the memorial are also the start of the Evropská pack. The square keeps its
+    // the memorial are also the start of the Evropská pack. Engel's Masaryk
+    // Dormitory joined on 2026-12-29. The square keeps its
     // own card.
     members: [
       'vitezne-namesti', 'ministry-of-defense-of-the-czech-republic-bubene-building-1782425858361',
       'pamatnik-ceskoslovenskym-vojakum-2-svetove-valky', 'victoria-palace', 'farmarske-trhy-na-kulataku',
-      'jugoslavskych-partyzanu', 'park-lotysska', 'urad-mestske-casti-praha-6', 'vscht-praha', 'cvut',
+      'jugoslavskych-partyzanu', 'park-lotysska', 'urad-mestske-casti-praha-6', 'vscht-praha', 'cvut', 'masarykova-kolej',
       'narodni-technicka-knihovna', 'pomnik-nikoly-tesly', 'archbishops-seminary-1782602784310',
       'kostel-sv-vojtecha-dejvice', 'praha-dejvice-railway-station-1783290302038',
     ],
@@ -1021,10 +1022,10 @@ export const PACKS = [
     // and renamed `fontana-sjednocena-evropa`), the TV tower, Škroupovo
     // náměstí, the Svatopluk Čech Gardens, the water tower, the Evangelical and
     // Hussite churches, Atrium Flora and the Old Jewish Cemetery under the TV
-    // tower (new card). The pack took over the square's slug,
+    // tower (new card); the Švehla Dormitory joined on 2026-12-29. The pack took over the square's slug,
     // so the History link to it now opens the pack.
     members: [
-      'kostel-nejsvetejsiho-srdce-pane', 'fontana-sjednocena-evropa', 'zizkov-tv-tower', 'skroupovo-namesti',
+      'kostel-nejsvetejsiho-srdce-pane', 'fontana-sjednocena-evropa', 'zizkov-tv-tower', 'skroupovo-namesti', 'svehlova-kolej',
       'sady-svatopluka-cecha', 'vinohradska-vodarna', 'ceskobratrska-cirkev-vinohrady', 'husuv-sbor-vinohrady', 'oc-flora',
       'stary-zidovsky-hrbitov-zizkov',
     ],
@@ -1147,7 +1148,7 @@ export const PACKS = [
     // The villa and embassy quarter, the Prague 6 side of Bubeneč (2026-11-25,
     // user's call): Villa Lanna, Otto Petschek's villa, the Museum of
     // Literature, the Chinese, Russian and Slovak embassies, Puškinovo
-    // náměstí, Freedom Square and Interbrigády Square, plus Lotyšská Park
+    // náměstí, the airmen's memorial on Freedom Square and Interbrigády Square, plus Lotyšská Park
     // (shared with Dejvice) and the Gotthardská gate (shared with Stromovka).
     // Not Stromovka, the Exhibition Grounds (kept for a pack of their own) or
     // Podbaba; the Prague 6 District Office stays in Dejvice only. St Gothard's,

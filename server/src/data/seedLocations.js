@@ -46166,60 +46166,51 @@ Bevor es ein Park wurde, war das Grundstück schon vieles. Es begann als großer
     },
   },
   {
-    // Bubeneč, Praha 6 (2026-11-19, user's coordinates; the user asked for
-    // the airmen's memorial and Hladík's Peace group to be part of this
-    // card). virtualni.praha.eu: Dürichovo náměstí until 1940, Scharnhorstplatz
-    // 1940-45, Dürich again, náměstí Svobody since 1947; Ministry of Defence
-    // building 471/27 of 1925 with four soldier statues from Břetislav Benda's
-    // studio; schools on the east side (ZŠ Emy Destinnové); the Glass House
-    // 728/1 by Richard Ferdinand Podzemný, first tenants 1938; memorial
-    // foundation stone 29 Oct 1993, unveiled 12 May 1995, by František
-    // (Franta) Bělský. turistika.cz (via search): broken wings, marble panels
-    // with the names of all 546 Czechoslovak airmen killed in the war. RAF
-    // Museum: put up by the Association of Czechoslovak Foreign Airmen 1939.
-    // GHMP restoration plan (via search): Peace (children with a dove), stone,
-    // by Karel Hladík, 1960, moved for the memorial in 1995 and set back up
-    // nearby three years later; Hladík died after an accident in his studio
-    // in 1967. virtualni.praha.eu dates Peace to the late 1920s, which can't
-    // be right for a sculptor born in 1912, so the GHMP date is used.
-    name: 'Freedom Square',
+    // Bubeneč, Praha 6 (2026-11-19, user's coordinates). Was a card about the
+    // whole square; since 2026-12-29 only about the airmen's memorial, renamed
+    // and rewritten (user); the slug is kept. valecnehroby.mo.gov.cz (9 July
+    // 2025): six wing sections, Bělský on the Mosquito wing and the emptiness,
+    // 70 interventions, two collections, Havel, 547 names (bubenec.eu and
+    // umenipromesto.eu count 546). Bottle: en.wikipedia.org, Franta Belsky.
+    // Not "broken wings", as the old text had it.
+    name: 'Memorial to the Fallen Czechoslovak Airmen',
     slug: 'namesti-svobody-bubenec',
-    localizedNames: { cz: 'Náměstí Svobody', zh: '自由广场', de: "Freiheitsplatz" },
-    labels: ['square', 'world-wars'],
+    localizedNames: { cz: 'Památník padlým československým letcům', zh: '捷克斯洛伐克阵亡飞行员纪念碑', de: "Denkmal für die gefallenen tschechoslowakischen Flieger" },
+    labels: ['monument', 'world-wars'],
     district: 'Praha 6',
     quarter: 'Bubeneč',
     coordinates: { lat: 50.100982244050805, lng: 14.399998624723535 },
     rarity: 'rare',
     xpReward: 20,
     description: {
-      en: `Freedom Square in Bubeneč is a quiet green square of schools, offices and functionalist flats a few steps from Vítězné náměstí. In the middle stands a memorial to the Czechoslovak airmen who died in the Second World War, and on the lawn nearby two stone children play with a dove.
+      en: `In the middle of a quiet green square in Bubeneč, six pieces of shining metal lean against one another on a block of marble. They look a little like petals. In fact they are slices of an aeroplane wing. Low kerbs run along both sides, and they are covered with names, more than five hundred and forty of them.
 
-The square has been renamed with every change of regime. It was first named after Josef Dürich, a Czech politician of the resistance abroad in the First World War. In 1940 the occupiers renamed it after Gerhard von Scharnhorst, a Prussian general. Dürich came back after the war, and in 1947 the square got its present name, a celebration of the free Czechoslovak state. On its west side stands a large Ministry of Defence building from 1925, with four statues of Czechoslovak soldiers of the time from the studio of Břetislav Benda. On the corner is the Glass House, a functionalist block by Richard Ferdinand Podzemný whose first tenants moved in in 1938. The east side is schools, one of them named after the opera singer Ema Destinnová.
+These are the Czechoslovak airmen who died in the Second World War. Most of them flew with the British Royal Air Force, and most never came home, not even to be buried. The names stand in alphabetical order, without ranks, so a general and a mechanic may be neighbours. The badges of their squadrons are carved on one side of the base. The survivors wanted this memorial badly. It took seventy rounds of letters and meetings and two public collections before President Václav Havel unveiled it on 12 May 1995, with dozens of veterans looking on.
 
-The memorial was put up by the association of Czechoslovak airmen who had served abroad. Its foundation stone was laid on 29 October 1993 and it was unveiled on 12 May 1995. At its centre is a sculpture of broken wings, and marble panels carry the names of all 546 Czechoslovak airmen killed in the war, most of them flying with the RAF. Its sculptor, Franta Bělský, had himself gone to Britain as a young man and served in the Czechoslovak army in exile. He made this memorial for the comrades who never came home at a time when the survivors were finally being honoured instead of punished, as many had been under the communists. Before the memorial, the middle of the square belonged to Karel Hladík's Peace, a stone group of two children with a dove from 1960. It was moved to make room, and three years later set up again on the lawn in front of the schools.
+The sculptor, Franta Bělský, was one of their generation. He grew up in Prague in a family of Jewish origin, escaped to England, joined the Czechoslovak army abroad and fought in France in 1940. When he came back after the war, he learned that twenty-two of his relatives had been murdered. In 1948 he had to flee a second time. In Britain he became famous and modelled four generations of the royal family. For this memorial he took the cross-section of a wing, that of the Mosquito, which Czechoslovak crews had flown too. Everything in it is a symbol, he said, and even the empty space is there to remember the dead.
 
-🎁 Bonus: Hladík also made a Peace for the rose garden at Lidice, the village the Nazis wiped out in 1942, so the two children on this lawn have a counterpart in one of the most solemn places in the country.`,
-      cz: `Náměstí Svobody v Bubenči je klidné zelené náměstí se školami, úřady a funkcionalistickými domy kousek od Vítězného náměstí. Uprostřed stojí památník československým letcům, kteří padli ve druhé světové válce, a na trávníku opodál si dvě kamenné děti hrají s holubicí.
+🎁 Bonus: Bělský liked to hide something inside his sculptures: the front page of a newspaper, a coin of that year and a signed note, all in a Guinness bottle. Whether there is a bottle in this one too, the memorial isn't saying.`,
+      cz: `Uprostřed klidného zeleného náměstí v Bubenči se o sebe na mramorovém kvádru opírá šest kusů lesklého kovu. Trochu připomínají okvětní lístky. Ve skutečnosti jsou to řezy křídlem letadla. Po obou stranách vedou nízké obrubníky a ty jsou plné jmen. Je jich přes pět set čtyřicet.
 
-Náměstí se přejmenovávalo s každou změnou režimu. Nejdřív neslo jméno Josefa Düricha, českého politika zahraničního odboje za první světové války. Roku 1940 ho okupanti pojmenovali po pruském generálovi Gerhardu von Scharnhorstovi. Po válce se Dürich vrátil a roku 1947 dostalo náměstí dnešní jméno na oslavu svobodného československého státu. Na západní straně stojí velká budova ministerstva obrany z roku 1925 se čtyřmi sochami tehdejších československých vojáků z ateliéru Břetislava Bendy. Na rohu je Skleněný dům, funkcionalistický činžák Richarda Ferdinanda Podzemného, do kterého se první nájemníci nastěhovali roku 1938. Východní stranu tvoří školy, jedna z nich nese jméno operní pěvkyně Emy Destinnové.
+Patří československým letcům, kteří zahynuli ve druhé světové válce. Většina z nich létala v britském Královském letectvu a většina se domů nevrátila, ani do hrobu. Jména jsou seřazená podle abecedy a bez hodností, takže vedle sebe může stát generál a mechanik. Na jedné straně podstavce jsou vytesané znaky jejich perutí. Přeživší o tenhle památník hodně stáli. Bylo k němu potřeba sedmdesát intervencí a osobních jednání a dvě celostátní sbírky, než ho 12. května 1995 odhalil prezident Václav Havel. Přihlížely tomu desítky veteránů.
 
-Památník postavilo sdružení československých letců, kteří sloužili v zahraničí. Základní kámen byl položen 29. října 1993 a odhalen byl 12. května 1995. Uprostřed je plastika zlomených křídel a mramorové desky nesou jména všech 546 československých letců, kteří ve válce zahynuli, většina z nich v RAF. Jeho autor Franta Bělský sám jako mladík odešel do Británie a sloužil v československé armádě v zahraničí. Památník kamarádům, kteří se domů nevrátili, vytvořil v době, kdy přeživší konečně dostávali poctu místo trestu, který mnohé z nich za komunistů stihl. Před památníkem patřil střed náměstí sousoší Mír Karla Hladíka z roku 1960, dvě kamenné děti s holubicí. Muselo mu uvolnit místo a o tři roky později bylo znovu postaveno na trávníku před školami.
+Sochař Franta Bělský patřil k jejich generaci. Vyrůstal v Praze v rodině židovského původu, utekl do Anglie, vstoupil do československé zahraniční armády a v roce 1940 bojoval ve Francii. Když se po válce vrátil, dozvěděl se, že dvaadvacet jeho příbuzných bylo zavražděno. V roce 1948 musel uprchnout podruhé. V Británii se proslavil a portrétoval čtyři generace královské rodiny. Pro tenhle památník si vzal průřez křídla letounu Mosquito, na kterém létali i Čechoslováci. Všechno je tu symbolické, řekl, i prázdnota je vzpomínkou na zahynulé.
 
-🎁 Bonus: Hladík vytvořil Mír také pro růžový sad v Lidicích, obci, kterou nacisté roku 1942 vyhladili, takže dvě děti na tomhle trávníku mají protějšek na jednom z nejvážnějších míst v zemi.`,
-      zh: `布贝内奇的自由广场是一片安静的绿地广场，四周是学校、办公楼和功能主义公寓，离胜利广场只有几步路。广场中央立着一座纪念碑，纪念二战中牺牲的捷克斯洛伐克飞行员；旁边的草坪上，两个石头孩子正和一只鸽子玩耍。
+🎁 Bonus: Bělský rád do svých soch něco schovával: titulní stranu novin, minci z toho roku a podepsaný lístek, všechno v láhvi od Guinnessu. Jestli je láhev i v téhle, to památník neprozradí.`,
+      zh: `布贝内奇有一座安静的绿地广场，广场中央的大理石基座上，六片闪亮的金属互相倚靠着。乍一看有点像花瓣，其实是飞机机翼的剖面。两旁是低矮的石沿，上面刻满了名字，一共五百四十多个。
 
-这座广场每换一次政权，就换一次名字。它最早以约瑟夫·迪里赫命名，他是一战时期在海外抗争的捷克政治家。1940年，占领者把它改名为沙恩霍斯特广场，纪念一位普鲁士将军。战后迪里赫的名字回来了，1947年广场才得到今天的名字，用来庆祝重获自由的捷克斯洛伐克。广场西侧是一座1925年建成的国防部大楼，上面有四尊当时捷克斯洛伐克士兵的雕像，出自布热蒂斯拉夫·本达的工作室。转角处是“玻璃楼”，理查德·费迪南德·波德泽姆尼设计的功能主义公寓楼，1938年住进了第一批住户。东侧是几所学校，其中一所以歌剧女高音艾玛·戴斯汀诺娃命名。
+他们是二战中牺牲的捷克斯洛伐克飞行员，大多在英国皇家空军服役。多数人再也没有回家，连遗骨也没有。名字按字母顺序排列，不写军衔，所以将军和机械师也可能挨在一起。基座的一侧刻着各个中队的徽章。幸存的老兵们盼这座纪念碑盼了很久，前后奔走交涉了七十次，办了两次全国募捐。1995年5月12日，瓦茨拉夫·哈维尔总统终于为它揭幕，几十位老兵在旁边看着。
 
-纪念碑由曾在海外服役的捷克斯洛伐克飞行员协会建立，1993年10月29日奠基，1995年5月12日揭幕。中央是一组折断的翅膀，大理石碑板上刻着全部546名在战争中牺牲的捷克斯洛伐克飞行员的名字，他们大多在英国皇家空军中作战。雕塑家弗兰塔·别尔斯基年轻时也去了英国，在流亡的捷克斯洛伐克军队中服役。他为那些没能回家的战友立下这座纪念碑时，幸存的飞行员终于开始得到荣誉，不再像共产党时期许多人那样遭受惩罚。在纪念碑之前，广场中央属于卡雷尔·赫拉迪克的《和平》，一组1960年的石雕，两个孩子和一只鸽子。为了给纪念碑让位，它被挪走，三年后重新立在了学校前的草坪上。
+雕塑家弗兰塔·别尔斯基和他们是同一代人。他在布拉格长大，家里有犹太血统，后来逃到英国，加入了流亡的捷克斯洛伐克军队，1940年在法国打过仗。战后他回到故乡，才知道有二十二位亲人遇害。1948年，他不得不第二次逃亡。他在英国成了名，为王室四代人塑过像。做这座纪念碑时，他选了蚊式飞机机翼的剖面，捷克斯洛伐克机组也飞过这种飞机。他说，这里的一切都是象征，连空白也是对死者的纪念。
 
-🎁 彩蛋：赫拉迪克也为利迪策的玫瑰园做过一件《和平》。利迪策是1942年被纳粹夷平的村庄，所以这片草坪上的两个孩子，在全国最肃穆的地方之一，还有一对遥遥相望的同伴。`,
-      de: `Der Freiheitsplatz in Bubeneč ist ein ruhiger grüner Platz mit Schulen, Ämtern und funktionalistischen Wohnhäusern, ein paar Schritte vom Vítězné náměstí entfernt. In der Mitte steht ein Denkmal für die tschechoslowakischen Flieger, die im Zweiten Weltkrieg fielen, und auf dem Rasen daneben spielen zwei steinerne Kinder mit einer Taube.
+🎁 彩蛋：别尔斯基喜欢在自己的雕塑里藏东西：一张当天报纸的头版、一枚当年的硬币，还有一张签了名的字条，全都塞进一个健力士啤酒瓶。这座纪念碑里有没有酒瓶，它可不会告诉你。`,
+      de: `Mitten auf einem ruhigen grünen Platz in Bubeneč lehnen auf einem Marmorblock sechs glänzende Metallstücke aneinander. Sie erinnern ein wenig an Blütenblätter. In Wirklichkeit sind es Schnitte durch einen Flugzeugflügel. An beiden Seiten verlaufen niedrige Einfassungen, und sie sind voller Namen, mehr als fünfhundertvierzig.
 
-Der Platz wurde mit jedem Regimewechsel umbenannt. Zuerst trug er den Namen von Josef Dürich, einem tschechischen Politiker des Auslandswiderstands im Ersten Weltkrieg. 1940 benannten ihn die Besatzer nach dem preußischen General Gerhard von Scharnhorst um. Nach dem Krieg kehrte Dürich zurück, und 1947 erhielt der Platz seinen heutigen Namen, eine Feier des freien tschechoslowakischen Staates. An seiner Westseite steht ein großes Gebäude des Verteidigungsministeriums von 1925 mit vier Statuen tschechoslowakischer Soldaten jener Zeit aus dem Atelier von Břetislav Benda. An der Ecke steht das Gläserne Haus, ein funktionalistischer Wohnblock von Richard Ferdinand Podzemný, in den 1938 die ersten Mieter einzogen. Die Ostseite bilden Schulen, eine davon nach der Opernsängerin Ema Destinnová benannt.
+Es sind die tschechoslowakischen Flieger, die im Zweiten Weltkrieg ums Leben kamen. Die meisten flogen in der britischen Royal Air Force, und die meisten kehrten nie heim, nicht einmal in ein Grab. Die Namen stehen in alphabetischer Reihenfolge und ohne Dienstgrad, ein General und ein Mechaniker können also Nachbarn sein. Auf einer Seite des Sockels sind die Abzeichen ihrer Staffeln eingemeißelt. Den Überlebenden lag viel an diesem Denkmal. Siebzig Eingaben und Gespräche und zwei landesweite Sammlungen waren nötig, bis Präsident Václav Havel es am 12. Mai 1995 enthüllte. Dutzende Veteranen sahen zu.
 
-Das Denkmal errichtete der Verband der tschechoslowakischen Flieger, die im Ausland gedient hatten. Sein Grundstein wurde am 29. Oktober 1993 gelegt, enthüllt wurde es am 12. Mai 1995. In seiner Mitte steht eine Skulptur gebrochener Flügel, und Marmortafeln tragen die Namen aller 546 tschechoslowakischen Flieger, die im Krieg ums Leben kamen, die meisten davon in der RAF. Sein Bildhauer Franta Bělský war selbst als junger Mann nach Großbritannien gegangen und hatte in der tschechoslowakischen Exilarmee gedient. Er schuf dieses Denkmal für die Kameraden, die nie heimkehrten, zu einer Zeit, als die Überlebenden endlich geehrt statt bestraft wurden, wie es vielen unter den Kommunisten ergangen war. Vor dem Denkmal gehörte die Mitte des Platzes Karel Hladíks „Frieden“, einer Steingruppe aus zwei Kindern mit einer Taube von 1960. Sie musste weichen und wurde drei Jahre später auf dem Rasen vor den Schulen wieder aufgestellt.
+Der Bildhauer Franta Bělský gehörte zu ihrer Generation. Er wuchs in Prag in einer Familie jüdischer Herkunft auf, floh nach England, trat in die tschechoslowakische Auslandsarmee ein und kämpfte 1940 in Frankreich. Als er nach dem Krieg zurückkam, erfuhr er, dass zweiundzwanzig seiner Verwandten ermordet worden waren. 1948 musste er ein zweites Mal fliehen. In Großbritannien wurde er berühmt und porträtierte vier Generationen der Königsfamilie. Für dieses Denkmal wählte er den Querschnitt eines Flügels, den der Mosquito, die auch Tschechoslowaken geflogen hatten. Alles daran sei symbolisch, sagte er, und selbst die Leere erinnere an die Toten.
 
-🎁 Bonus: Hladík schuf einen „Frieden“ auch für den Rosengarten in Lidice, dem Dorf, das die Nationalsozialisten 1942 auslöschten. So haben die beiden Kinder auf diesem Rasen ein Gegenstück an einem der ernstesten Orte des Landes.`,
+🎁 Bonus: Bělský versteckte gern etwas in seinen Skulpturen: die Titelseite einer Zeitung, eine Münze des Jahres und einen signierten Zettel, alles in einer Guinness-Flasche. Ob auch in dieser eine Flasche steckt, verrät das Denkmal nicht.`,
     },
   },
   {
@@ -47931,28 +47922,28 @@ Als der Orden 1773 aufgehoben wurde, übernahm der Staat das Haus und brachte da
 
 Josef Hlávka made his fortune as a builder in Vienna, where he built the Court Opera, and in Prague he designed the maternity hospital U Apolináře. Childless, he spent much of what he earned on Czech science and students: his money founded the Czech Academy of Sciences and Arts in 1890. The college was built in 1902 to 1904 for gifted students who could not pay for a room in Prague, with its own gym, kitchen and bakery, so the residents had fresh bread. The sgraffito on the front shows students, the emblems of the Czech lands and verses by the writer Karel Ladislav Klusáček. The foundation named after Josef, Marie and Zdeňka Hlávka still owns the house, and the Czech Technical University runs it as a dormitory.
 
-Its darkest night came in 1939. The medical student Jan Opletal lived here; he was shot during a demonstration against the occupation on 28 October and died on 11 November. Before dawn on 17 November German police and SS men broke into the college, as into other Prague dormitories, and dragged the students out. That day nine student leaders were executed at the Ruzyně barracks, more than a thousand students were sent to Sachsenhausen, and the Czech universities were closed. A commemoration is held in front of the building every 17 November, a date that since 1989 has two anniversaries.
+Its darkest night came in 1939. The medical student Jan Opletal lived here; he was shot during a demonstration against the occupation on 28 October and died on 11 November. Before dawn on 17 November German police and SS men broke into the college, as into other Prague dormitories, and dragged the students out. That day nine student leaders were executed at the Ruzyně barracks, more than a thousand students were sent to Sachsenhausen, and the Czech universities were closed. A plaque on the wall carries Opletal’s name, and a commemoration is held in front of it every 17 November, a date that since 1989 has two anniversaries.
 
 🎁 Bonus: The story goes that Hlávka would not buy his housekeeper a new pot at home, but fitted the college kitchen with expensive copper pans from Rott, Prague's finest ironmonger. Thrift for himself, the best for the students.`,
       cz: `Na rohu Jenštejnské a Dittrichovy stojí veselý novorenesanční dům s malovanými štíty a svatým Václavem nad arkýřem, takový, jaký by si mohla postavit bohatá rodina pro sebe. Postavil ho ale pro chudé studenty muž, který si mohl dovolit palác, a radši své peníze rozdal.
 
 Josef Hlávka zbohatl jako stavitel ve Vídni, kde postavil dvorní operu, a v Praze navrhl porodnici U Apolináře. Byl bezdětný a velkou část výdělku věnoval české vědě a studentům: z jeho peněz vznikla roku 1890 Česká akademie věd a umění. Kolej se stavěla v letech 1902 až 1904 pro nadané studenty, kteří neměli na pražský podnájem, a měla vlastní tělocvičnu, kuchyni i pekárnu, takže obyvatelé měli čerstvý chléb. Sgrafita na průčelí ukazují studenty, znaky českých zemí a verše spisovatele Karla Ladislava Klusáčka. Dům dodnes patří Nadání Josefa, Marie a Zdeňky Hlávkových a jako kolej ho provozuje ČVUT.
 
-Nejtemnější noc tu přišla roku 1939. Bydlel tu student medicíny Jan Opletal, kterého 28. října postřelili při demonstraci proti okupaci a který 11. listopadu zemřel. Před svítáním 17. listopadu vtrhli němečtí policisté a esesáci do koleje, stejně jako do dalších pražských kolejí, a vyvlekli studenty ven. Téhož dne bylo v ruzyňských kasárnách popraveno devět studentských předáků, přes tisíc studentů bylo odvlečeno do Sachsenhausenu a české vysoké školy byly zavřeny. Před budovou se každý 17. listopad koná vzpomínka; od roku 1989 má to datum dvě výročí.
+Nejtemnější noc tu přišla roku 1939. Bydlel tu student medicíny Jan Opletal, kterého 28. října postřelili při demonstraci proti okupaci a který 11. listopadu zemřel. Před svítáním 17. listopadu vtrhli němečtí policisté a esesáci do koleje, stejně jako do dalších pražských kolejí, a vyvlekli studenty ven. Téhož dne bylo v ruzyňských kasárnách popraveno devět studentských předáků, přes tisíc studentů bylo odvlečeno do Sachsenhausenu a české vysoké školy byly zavřeny. Na zdi má Opletal pamětní desku a každý 17. listopad se před ní koná vzpomínka; od roku 1989 má to datum dvě výročí.
 
 🎁 Bonus: Vypráví se, že Hlávka doma odmítl hospodyni koupit nový hrnec, ale kuchyni koleje vybavil drahým měděným nádobím od Rotta, nejlepšího pražského železářství. Šetřit na sobě, pro studenty to nejlepší.`,
       zh: `在延什泰因斯卡街和迪特里霍娃街的拐角，有一栋喜气洋洋的新文艺复兴式房子，山墙上满是彩绘，凸窗上方站着圣瓦茨拉夫，看上去像是哪户富人给自家盖的宅子。其实它是给穷学生盖的，出钱的人盖得起宫殿，却宁愿把钱送出去。
 
 约瑟夫·赫拉夫卡在维也纳当营造商发了家，维也纳宫廷歌剧院就是他建的；在布拉格，他设计了阿波利纳日产科医院。他没有子女，挣来的钱大多给了捷克的科学和学生：1890年成立的捷克科学与艺术学院，就是用他的钱办起来的。这座学生公寓建于1902年到1904年，专收付不起布拉格房租的优秀学生，有自己的体操房、厨房，甚至面包房，住在这里的学生天天有新鲜面包吃。立面上的五彩刮画画着学生、捷克各地的徽章，还有作家克卢萨切克写的诗句。房子至今归赫拉夫卡家族基金会所有，由捷克理工大学作为宿舍经营。
 
-它最黑暗的一夜在1939年。医学院学生扬·奥普莱塔尔就住在这里，他在10月28日反占领的游行中中枪，11月11日去世。11月17日天亮前，德国警察和党卫军冲进这里和布拉格其他学生宿舍，把学生拖了出去。当天，九名学生领袖在鲁津涅兵营被处决，一千多名学生被送进萨克森豪森集中营，捷克所有高校被关闭。每年11月17日，楼前都会举行纪念活动；1989年之后，这一天有了两个要纪念的日子。
+它最黑暗的一夜在1939年。医学院学生扬·奥普莱塔尔就住在这里，他在10月28日反占领的游行中中枪，11月11日去世。11月17日天亮前，德国警察和党卫军冲进这里和布拉格其他学生宿舍，把学生拖了出去。当天，九名学生领袖在鲁津涅兵营被处决，一千多名学生被送进萨克森豪森集中营，捷克所有高校被关闭。楼的外墙上有一块奥普莱塔尔的纪念牌，每年11月17日，人们在牌子前举行纪念活动；1989年之后，这一天有了两个要纪念的日子。
 
 🎁 彩蛋：据说赫拉夫卡在家里连给女管家买个新锅都不肯，却给学生公寓的厨房配齐了昂贵的铜锅，买的是布拉格最好的五金店罗特家的货。对自己抠门，给学生最好的。`,
       de: `An der Ecke Jenštejnská und Dittrichova steht ein fröhliches Haus im Stil der Neorenaissance mit bemalten Giebeln und dem heiligen Wenzel über dem Erker, ein Haus, wie es sich eine reiche Familie für sich selbst bauen würde. Gebaut wurde es aber für arme Studenten, von einem Mann, der sich einen Palast hätte leisten können und sein Geld lieber verschenkte.
 
 Josef Hlávka kam als Baumeister in Wien zu Vermögen, wo er die Hofoper baute, und in Prag entwarf er die Gebäranstalt U Apolináře. Kinderlos, steckte er einen großen Teil seines Verdienstes in die tschechische Wissenschaft und in Studenten: Mit seinem Geld wurde 1890 die Tschechische Akademie der Wissenschaften und Künste gegründet. Das Kolleg entstand 1902 bis 1904 für begabte Studenten, die sich kein Zimmer in Prag leisten konnten, mit eigener Turnhalle, Küche und Bäckerei, sodass die Bewohner frisches Brot hatten. Die Sgraffiti an der Fassade zeigen Studenten, die Wappen der böhmischen Länder und Verse des Schriftstellers Karel Ladislav Klusáček. Die nach Josef, Marie und Zdeňka Hlávka benannte Stiftung besitzt das Haus bis heute, und die Tschechische Technische Universität betreibt es als Wohnheim.
 
-Seine dunkelste Nacht kam 1939. Hier wohnte der Medizinstudent Jan Opletal; er wurde am 28. Oktober bei einer Demonstration gegen die Besatzung angeschossen und starb am 11. November. Vor Tagesanbruch am 17. November drangen deutsche Polizisten und SS-Männer in das Kolleg ein, wie in andere Prager Wohnheime auch, und zerrten die Studenten heraus. Am selben Tag wurden in der Kaserne in Ruzyně neun Studentenführer hingerichtet, mehr als tausend Studenten wurden nach Sachsenhausen verschleppt, und die tschechischen Hochschulen wurden geschlossen. Jedes Jahr am 17. November findet vor dem Gebäude eine Gedenkfeier statt, an einem Datum, das seit 1989 zwei Jahrestage hat.
+Seine dunkelste Nacht kam 1939. Hier wohnte der Medizinstudent Jan Opletal; er wurde am 28. Oktober bei einer Demonstration gegen die Besatzung angeschossen und starb am 11. November. Vor Tagesanbruch am 17. November drangen deutsche Polizisten und SS-Männer in das Kolleg ein, wie in andere Prager Wohnheime auch, und zerrten die Studenten heraus. Am selben Tag wurden in der Kaserne in Ruzyně neun Studentenführer hingerichtet, mehr als tausend Studenten wurden nach Sachsenhausen verschleppt, und die tschechischen Hochschulen wurden geschlossen. An der Mauer erinnert eine Tafel an Opletal, und jedes Jahr am 17. November findet davor eine Gedenkfeier statt, an einem Datum, das seit 1989 zwei Jahrestage hat.
 
 🎁 Bonus: Man erzählt sich, Hlávka habe seiner Haushälterin daheim keinen neuen Topf kaufen wollen, die Küche des Kollegs aber mit teuren Kupferpfannen von Rott ausgestattet, der feinsten Eisenwarenhandlung Prags. Sparsam für sich selbst, das Beste für die Studenten.`,
     },
@@ -50083,6 +50074,277 @@ Es ist das Denkmal des Abschieds. 1939 fuhren von hier die Züge nach Großbrita
 Eine öffentliche Sammlung brachte drei Millionen Kronen ein, und bei der Enthüllung am 27. Mai 2017 waren etwa zehn der Kinder dabei. Den Entwurf machte Stuart Mason: die genaue Kopie einer Tür der dritten Klasse, wie es sie in jenen Zügen gab. Das Fenster schuf der Glaskünstler Jan Huňát. Im Juni 2019 zerschlug jemand das Glas, der Täter wurde nie gefunden. Huňát fertigte ein neues an, und seit Februar 2020 sind die Hände wieder da.
 
 🎁 Bonus: Die Hände gehören wirklichen Menschen. Huňát formte sie nach den Händen von Zuzana Marešová und Milena Grenfell-Baines, zwei der Mädchen, die 1939 von hier abfuhren, und nach denen der Urenkel einer von ihnen.`,
+    },
+  },
+  {
+    // Sources: encyklopedie.praha2.cz/pametni-deska/276 (inscription, author) and
+    // /osobnost/1207; muzeumusti.cz "Objev fotografie vrací tvář" (the bakery's
+    // memory); reflex.cz 73608 (Martin Krsek). Who fired was never established.
+    slug: 'pamatnik-opletala-a-sedlacka',
+    name: 'Opletal and Sedláček Memorial',
+    localizedNames: { cz: 'Památník Jana Opletala a Václava Sedláčka', zh: '奥普莱塔尔与塞德拉切克纪念碑', de: 'Denkmal für Jan Opletal und Václav Sedláček' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    coordinates: { lat: 50.077206801388066, lng: 14.425618742459944 },
+    district: 'Praha 2',
+    quarter: 'Nové Město',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/V%C3%A1clav_Sedl%C3%A1%C4%8Dek',
+    description: {
+      en: `On Žitná Street, on the garden wall of St. Stephen’s parish, a few blocks of cut stone and a red plaque hold a date and two names. Most people who stop here know the first one, J. Opletal. The second, V. Sedláček, usually needs explaining.
+
+28 October was the birthday of the Czechoslovak republic. In 1939, under German occupation, the holiday was abolished, and tens of thousands of people came into the centre of Prague anyway, wearing ribbons in the national colours. Towards evening the police pushed the crowd off Wenceslas Square and into the streets around it. At about half past six shots were fired in Žitná. Václav Sedláček, a baker’s hand of twenty-two, was hit in the heart and died within minutes. Close by, Jan Opletal, a medical student of twenty-four, was shot in the stomach. He died on 11 November. Who fired has never been established.
+
+Opletal’s funeral grew into another protest, the Nazis closed the Czech universities, and 17 November became International Students’ Day. Sedláček was buried in Braník under the eyes of the Gestapo, and the newspapers were forbidden to report it. He was born in Germany, the son of a Czech miner, and spoke German better than Czech. After the war that did not fit the picture of a Czech hero, and he was forgotten for decades. At the bakery they remembered why he had gone out that day. He knew both languages, and he thought somebody might need a translator.
+
+🎁 Bonus: The last line on the plaque, “Non omnis moriar”, means “I shall not wholly die”. The Roman poet Horace wrote it about his poems. Here it stands for a student and a baker.`,
+      cz: `V Žitné ulici, na zdi farní zahrady u svatého Štěpána, nese několik kusů broušeného kamene a červená deska jedno datum a dvě jména. Kdo se tu zastaví, většinou zná to první, J. Opletal. To druhé, V. Sedláček, je obvykle potřeba vysvětlit.
+
+28. říjen byl dnem narození Československé republiky. V roce 1939, za německé okupace, byl svátek zrušen, a do centra Prahy přesto přišly desetitisíce lidí se stužkami v národních barvách. K večeru policie vytlačila dav z Václavského náměstí do okolních ulic. Kolem půl sedmé se v Žitné střílelo. Václava Sedláčka, dvaadvacetiletého pekařského dělníka, zasáhla kulka do srdce a během několika minut zemřel. Kousek od něj byl střelen do břicha čtyřiadvacetiletý medik Jan Opletal. Zemřel 11. listopadu. Kdo střílel, se nikdy nezjistilo.
+
+Opletalův pohřeb přerostl v další protest, nacisté zavřeli české vysoké školy a 17. listopad se stal Mezinárodním dnem studentstva. Sedláčka pohřbili v Braníku pod dohledem gestapa a noviny o tom nesměly psát. Narodil se v Německu, v rodině českého horníka, a německy mluvil lépe než česky. Do poválečného obrazu českého hrdiny se to nehodilo a na desítky let se na něj zapomnělo. V pekárně si pamatovali, proč ten den šel ven. Uměl oba jazyky a myslel si, že tam možná bude někdo potřebovat překládat.
+
+🎁 Bonus: Poslední řádek na desce, „Non omnis moriar“, znamená „Nezemřu celý“. Římský básník Horatius to napsal o svých básních. Tady to platí o studentovi a pekaři.`,
+      zh: `日特纳街上，圣斯蒂芬教堂堂区花园的围墙上，嵌着几块切割过的石头和一块红色石牌，上面刻着一个日期、两个名字。在这里停下来的人，大多认识第一个：J. Opletal，奥普莱塔尔。第二个名字V. Sedláček，塞德拉切克，往往要解释一下。
+
+10月28日是捷克斯洛伐克共和国的生日。1939年，在德国占领下，这个节日被取消了。可是那天，仍有几万人别着国旗颜色的丝带，来到布拉格市中心。傍晚，警察把人群从瓦茨拉夫广场赶进周围的街道。六点半左右，日特纳街响起了枪声。二十二岁的面包房工人瓦茨拉夫·塞德拉切克心脏中弹，几分钟后就死了。离他不远，二十四岁的医学生扬·奥普莱塔尔腹部中弹，11月11日去世。开枪的是谁，始终没有查清。
+
+奥普莱塔尔的葬礼变成了又一场抗议，纳粹随后关闭了捷克的大学，11月17日后来成了国际学生日。塞德拉切克葬在布拉尼克，盖世太保在一旁盯着，报纸不许报道。他生在德国，父亲是捷克矿工，德语说得比捷克语好。战后，这不太符合人们心目中捷克英雄的样子，他被遗忘了几十年。面包房的人还记得他那天为什么出门：他两种语言都会，觉得那里说不定有人需要翻译。
+
+🎁 彩蛋：石牌的最后一行是“Non omnis moriar”，意思是“我不会完全死去”。古罗马诗人贺拉斯写下这句话，说的是自己的诗。在这里，它说的是一个学生和一个面包工人。`,
+      de: `In der Žitná-Straße, an der Mauer des Pfarrgartens von St. Stephan, tragen ein paar geschnittene Steinblöcke und eine rote Tafel ein Datum und zwei Namen. Wer hier stehen bleibt, kennt meist den ersten, J. Opletal. Den zweiten, V. Sedláček, muss man in der Regel erklären.
+
+Der 28. Oktober war der Geburtstag der Tschechoslowakischen Republik. 1939, unter deutscher Besatzung, wurde der Feiertag abgeschafft, und trotzdem kamen Zehntausende mit Bändern in den Landesfarben ins Zentrum von Prag. Gegen Abend drängte die Polizei die Menge vom Wenzelsplatz in die umliegenden Straßen. Gegen halb sieben fielen in der Žitná Schüsse. Václav Sedláček, ein zweiundzwanzigjähriger Bäckereiarbeiter, wurde ins Herz getroffen und starb nach wenigen Minuten. Ganz in der Nähe traf den vierundzwanzigjährigen Medizinstudenten Jan Opletal ein Schuss in den Bauch. Er starb am 11. November. Wer geschossen hat, wurde nie geklärt.
+
+Opletals Beerdigung wuchs zu einem neuen Protest an, die Nationalsozialisten schlossen die tschechischen Hochschulen, und der 17. November wurde zum Internationalen Studententag. Sedláček wurde in Braník unter den Augen der Gestapo begraben, und die Zeitungen durften nicht darüber berichten. Er war in Deutschland geboren, als Sohn eines tschechischen Bergmanns, und sprach besser Deutsch als Tschechisch. Nach dem Krieg passte das nicht zum Bild eines tschechischen Helden, und er blieb jahrzehntelang vergessen. In der Bäckerei wusste man noch, warum er an jenem Tag hinausgegangen war. Er konnte beide Sprachen und dachte, vielleicht werde dort jemand gebraucht, der übersetzt.
+
+🎁 Bonus: Die letzte Zeile auf der Tafel, „Non omnis moriar“, bedeutet „Ich werde nicht ganz sterben“. Der römische Dichter Horaz schrieb das über seine Gedichte. Hier gilt es einem Studenten und einem Bäcker.`,
+    },
+  },
+  {
+    // Sources: ukforum.cz 6568; seznamzpravy.cz 295902 (Zdeněk Lukeš on the cinema, Stanislav Kaska
+    // for Memory of Nations); plus.rozhlas.cz 8067621 (Vojmír Srdečný); cs.wikipedia.
+    slug: 'svehlova-kolej',
+    name: 'Švehla Dormitory',
+    localizedNames: { cz: 'Švehlova kolej', zh: '什韦赫拉学生公寓', de: 'Švehla-Studentenheim' },
+    labels: ['academy', 'cubism', 'world-wars'],
+    rarity: 'epic',
+    xpReward: 50,
+    coordinates: { lat: 50.08063325590628, lng: 14.446964005366327 },
+    district: 'Praha 3',
+    quarter: 'Žižkov',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/%C5%A0vehlova_kolej',
+    description: {
+      en: `On a Žižkov corner stands a student dormitory dressed for a ball: rows of semicircles and drums across the façade, stone globes on the roof, and the four seasons holding up the balcony over the door. It was named after Antonín Švehla, a farmer and three times prime minister, who never went to university himself.
+
+The architect Jan Chládek, a pupil of Otto Wagner, designed it in Rondocubism, the round-edged Czech version of Art Deco, and František Úprka carved the seasons. Money was short, so there were gifts, a mortgage and a lottery, and parents had to buy a share for 500 crowns. The house opened on 28 October 1925, the birthday of the Republic. It had a gym, baths and a canteen, and in the courtyard a lecture hall that turned into a cinema in the evening. Everyone who lived here had to learn at least one foreign language.
+
+At five in the morning on 17 November 1939 the SS broke in. Stanislav Kaska, a law student from room 71, was hit with a rifle butt and driven downstairs with the others, into their own cinema. From there they were taken to the Ruzyně barracks and on to the concentration camp at Sachsenhausen. Kaska later said that people usually talk about the Hlávka dormitory, but far more students were taken from this one. Students live here again today, and the old cinema is a theatre.
+
+🎁 Bonus: In the 1980s the hall showed films that ordinary cinemas were not allowed to play. In one comedy a censor had scratched the names of banned people out of the credits, so clumsily that you could still read every one. The audience laughed, and now knew exactly who was forbidden.`,
+      cz: `Na žižkovském nároží stojí studentská kolej oblečená jako na ples: po fasádě se táhnou řady obloučků a válců, na střeše sedí kamenné koule a balkon nade dveřmi drží čtyři roční období. Jmenuje se po Antonínu Švehlovi, sedlákovi a trojnásobném předsedovi vlády, který sám na vysoké škole nikdy nestudoval.
+
+Navrhl ji Jan Chládek, žák Otto Wagnera, v rondokubismu, oblé české verzi art deca, a roční období vytesal František Úprka. Peněz bylo málo, a tak pomohly dary, hypotéka i loterie a rodiče si museli koupit podíl za 500 korun. Otevřelo se 28. října 1925, v den narozenin republiky. Dům měl tělocvičnu, lázně i menzu a ve dvoře přednáškový sál, který se večer měnil v kino. Kdo tu bydlel, musel se naučit aspoň jeden cizí jazyk.
+
+17. listopadu 1939 v pět ráno sem vtrhli esesáci. Studenta práv Stanislava Kasku z pokoje číslo 71 udeřili pažbou a s ostatními ho hnali dolů, do jejich vlastního kina. Odtud je odvezli do ruzyňských kasáren a dál do koncentračního tábora Sachsenhausen. Kaska později říkal, že se většinou mluví o Hlávkově koleji, ale odtud že bylo zatčených studentů daleko víc. Dnes tu zase bydlí studenti a ve starém kině je divadlo.
+
+🎁 Bonus: V osmdesátých letech se v sále promítaly filmy, které do běžných kin nesměly. V jedné komedii vyškrábal cenzor ze závěrečných titulků jména zakázaných lidí, jenže tak nepořádně, že se dala všechna přečíst. Publikum se smálo a rovnou vědělo, kdo je zrovna na indexu.`,
+      zh: `日什科夫的一个街角上，有栋学生公寓打扮得像要去参加舞会：立面上排满半圆和圆鼓，屋顶上摆着大石球，门口的阳台由“四季”托着。它的名字来自安东宁·什韦赫拉，一位当过三任总理的农民。他自己从没上过大学。
+
+设计师扬·赫拉代克是奥托·瓦格纳的学生。他用的是圆弧立体主义，也就是捷克版的装饰艺术，棱角都磨圆了；四季雕像出自弗兰季谢克·乌普尔卡之手。钱不够，于是有人捐款，有人去贷款，还办了一次抽奖，学生的父母也得花五百克朗买一份股。1925年10月28日，共和国生日那天，公寓开张。楼里有体操房、浴室和食堂，院子里还有一座讲堂，到了晚上就变成电影院。住在这里的人，至少要学会一门外语。
+
+1939年11月17日凌晨五点，党卫军冲了进来。住71号房的法律系学生斯坦尼斯拉夫·卡斯卡挨了一枪托，和其他人一起被赶下楼，赶进了他们自己的电影院。他们从这里被押往鲁济涅兵营，再送去萨克森豪森集中营。卡斯卡后来说，大家提起那一夜，多半只说赫拉夫卡公寓，其实从这里抓走的学生要多得多。今天，这里又住满了学生，老电影院成了剧场。
+
+🎁 彩蛋：80年代，这个放映厅专放普通影院不许放的片子。有部喜剧的片尾字幕上，审查员刮掉了几个违禁人物的名字，可是活儿干得太马虎，每个名字都还认得出来。观众哈哈大笑，顺便也弄清楚了眼下谁上了黑名单。`,
+      de: `An einer Ecke in Žižkov steht ein Studentenheim, das sich wie für einen Ball angezogen hat: Reihen von Halbkreisen und Trommeln über die ganze Fassade, Steinkugeln auf dem Dach, und den Balkon über der Tür tragen die vier Jahreszeiten. Benannt ist es nach Antonín Švehla, Bauer und dreimal Ministerpräsident, der selbst nie an einer Universität war.
+
+Der Architekt Jan Chládek, ein Schüler Otto Wagners, entwarf es im Rondokubismus, der rundlichen tschechischen Spielart des Art déco, und František Úprka schuf die Jahreszeiten. Das Geld war knapp, also halfen Spenden, eine Hypothek und eine Lotterie, und die Eltern mussten einen Anteil für 500 Kronen kaufen. Eröffnet wurde am 28. Oktober 1925, am Geburtstag der Republik. Das Haus hatte Turnsaal, Bäder und Mensa, und im Hof einen Hörsaal, der abends zum Kino wurde. Wer hier wohnte, musste mindestens eine Fremdsprache lernen.
+
+Am 17. November 1939 um fünf Uhr früh drang die SS ein. Der Jurastudent Stanislav Kaska aus Zimmer 71 bekam einen Schlag mit dem Gewehrkolben und wurde mit den anderen hinuntergetrieben, in ihr eigenes Kino. Von dort brachte man sie in die Kaserne von Ruzyně und weiter ins Konzentrationslager Sachsenhausen. Kaska sagte später, meist sei vom Hlávka-Kolleg die Rede, aber von hier seien weit mehr Studenten verschleppt worden. Heute wohnen wieder Studenten im Haus, und das alte Kino ist ein Theater.
+
+🎁 Bonus: In den 1980er Jahren liefen im Saal Filme, die in gewöhnlichen Kinos nicht gezeigt werden durften. In einer Komödie hatte ein Zensor die Namen verbotener Leute aus dem Abspann gekratzt, aber so schlampig, dass man jeden noch lesen konnte. Das Publikum lachte und wusste nun genau, wer gerade verboten war.`,
+    },
+  },
+  {
+    // Sources: Zdeněk Vospěl, Masarykova kolej (ČVUT 2023: the land register, Raiskup's watercolour,
+    // August 1968); cs.wikipedia (rooms, the II. správa SNB); artsandculture.google.com (Memory of Nations).
+    slug: 'masarykova-kolej',
+    name: 'Masaryk Dormitory',
+    localizedNames: { cz: 'Masarykova kolej', zh: '马萨里克学生公寓', de: 'Masaryk-Studentenheim' },
+    labels: ['academy', 'classicism', 'world-wars', 'communism'],
+    rarity: 'superior',
+    xpReward: 30,
+    coordinates: { lat: 50.10105185373018, lng: 14.387006893637654 },
+    district: 'Praha 6',
+    quarter: 'Dejvice',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Masarykova_kolej',
+    description: {
+      en: `From the outside it could be a ministry: long, solemn and full of columns. It was built for students who could not afford a decent room, with a barber, a doctor, a fencing hall, a photographer’s darkroom and a theatre. For forty years nobody could look inside, because by then the house belonged to the secret police.
+
+After 1918 Prague was full of students and had almost nowhere to put them. A society was founded under the protection of President Masaryk, who also gave it money, and Antonín Engel, the architect who planned the whole of Dejvice, designed a home for about eight hundred. It was meant to open for Masaryk’s birthday in March 1927 and was only a month late. On 17 November 1939 the Germans raided it. Residents over twenty were sent to the concentration camp at Sachsenhausen, and the Gestapo kept the building.
+
+The students came back after the war, but not for long. In the 1950s the house went to the Ministry of the Interior, and State Security’s counter-intelligence moved in. In August 1968 Soviet tanks surrounded it and pointed their guns at the windows, with the secret policemen inside. The Czech Technical University got it back in 1991. The repairs took until 1999, and since then students have lived here again, next door to a hotel and a congress centre.
+
+🎁 Bonus: In the restaurant hangs a watercolour of the house by Josef Raiskup, who studied drawing and lived here until that night in 1939, when he was taken to Sachsenhausen. The land register holds another trace. The Gestapo had the building confiscated with effect from 16 November, the day before the raid.`,
+      cz: `Zvenku by to mohlo být ministerstvo: dlouhé, vážné a samý sloup. Postavili ho ale pro studenty, kteří neměli na slušný pokoj, a byl v něm holič, lékař, šermírna, temná komora i divadelní sál. Čtyřicet let se pak dovnitř nikdo nepodíval, protože dům patřil tajné policii.
+
+Po roce 1918 byla Praha plná studentů a neměla je kam dát. Vznikl spolek pod záštitou prezidenta Masaryka, který na něj také přispěl, a Antonín Engel, architekt celých Dejvic, navrhl domov asi pro osm set lidí. Otevřít se mělo k Masarykovým narozeninám v březnu 1927 a stihlo se to s měsíčním zpožděním. 17. listopadu 1939 kolej přepadli Němci. Obyvatele starší dvaceti let odvlekli do koncentračního tábora Sachsenhausen a budovu si nechalo gestapo.
+
+Po válce se studenti vrátili, ale ne nadlouho. V padesátých letech dům připadl ministerstvu vnitra a nastěhovala se sem kontrarozvědka Státní bezpečnosti. V srpnu 1968 ho obklíčily sovětské tanky a namířily hlavně na okna, za nimiž seděli tajní policisté. České vysoké učení technické ho dostalo zpátky v roce 1991. Opravy trvaly do roku 1999 a od té doby tu zase bydlí studenti, hned vedle hotelu a kongresového centra.
+
+🎁 Bonus: V restauraci visí akvarel koleje od Josefa Raiskupa, který studoval kreslení a bydlel tu až do oné noci v roce 1939, kdy ho odvlekli do Sachsenhausenu. Další stopa je v pozemkové knize. Gestapo si nechalo budovu zabavit s účinností od 16. listopadu, den před přepadením.`,
+      zh: `从外面看，它像个政府部门：又长又严肃，满是柱子。其实它是给租不起像样房间的学生盖的，里面有理发师、医生、击剑厅、冲洗照片的暗房，还有一座剧场。后来有四十年，外人谁也进不去，因为楼归了秘密警察。
+
+1918年以后，布拉格到处是学生，却几乎没有地方给他们住。于是有人成立了一个协会，马萨里克总统做它的保护人，也掏了钱。设计整个德伊维采的建筑师安东宁·恩格尔，为大约八百名学生设计了这个家。原计划赶在1927年3月马萨里克生日那天开张，结果只晚了一个月。1939年11月17日，德国人突袭了这里。满二十岁的住客被送进萨克森豪森集中营，楼则被盖世太保留下自用。
+
+战后学生们回来了，可是没住多久。50年代，楼归了内务部，国家安全局的反间谍部门搬了进来。1968年8月，苏联坦克把它团团围住，炮口对准窗户，窗户里面坐的是秘密警察。1991年，捷克理工大学收回了这栋楼，一直修到1999年。从那以后，学生又住了进来，隔壁是一家酒店和一个会议中心。
+
+🎁 彩蛋：楼里的餐厅挂着一幅水彩，画的就是这栋公寓。作者约瑟夫·赖斯库普当年学绘画，一直住在这里，直到1939年那一夜被抓去萨克森豪森。地产登记簿里还留着另一条线索：盖世太保没收这栋楼，生效日期写的是11月16日，突袭的前一天。`,
+      de: `Von außen könnte es ein Ministerium sein: lang, ernst und voller Säulen. Gebaut wurde es für Studenten, die sich kein ordentliches Zimmer leisten konnten, mit Friseur, Arzt, Fechtsaal, Dunkelkammer und Theatersaal. Später konnte vierzig Jahre lang niemand hineinsehen, denn da gehörte das Haus der Geheimpolizei.
+
+Nach 1918 war Prag voller Studenten und hatte kaum Platz für sie. Es entstand ein Verein unter dem Schutz von Präsident Masaryk, der auch Geld dazugab, und Antonín Engel, der Architekt von ganz Dejvice, entwarf ein Zuhause für etwa achthundert. Zu Masaryks Geburtstag im März 1927 sollte es eröffnet werden, es wurde nur einen Monat später. Am 17. November 1939 überfielen es die Deutschen. Wer über zwanzig war, kam ins Konzentrationslager Sachsenhausen, und das Gebäude behielt die Gestapo.
+
+Nach dem Krieg kehrten die Studenten zurück, aber nicht für lange. In den 1950er Jahren ging das Haus an das Innenministerium, und die Spionageabwehr der Staatssicherheit zog ein. Im August 1968 umstellten es sowjetische Panzer und richteten die Rohre auf die Fenster, hinter denen die Geheimpolizisten saßen. 1991 bekam es die Tschechische Technische Universität zurück. Die Reparaturen dauerten bis 1999, seither wohnen hier wieder Studenten, gleich neben einem Hotel und einem Kongresszentrum.
+
+🎁 Bonus: Im Restaurant hängt ein Aquarell des Hauses von Josef Raiskup, der Zeichnen studierte und hier wohnte, bis er in jener Nacht 1939 nach Sachsenhausen verschleppt wurde. Eine weitere Spur steht im Grundbuch. Die Gestapo ließ das Gebäude mit Wirkung vom 16. November beschlagnahmen, einen Tag vor dem Überfall.`,
+    },
+  },
+  {
+    // Vinohrady, Praha 2 (2026-12-29, user's coordinates, the fountain). Sources:
+    // encyklopedie.praha2.cz (names with years, the weighing house 1924 and its
+    // toilets), virtualni.praha.eu (the traders' one week in the market hall,
+    // 1903), rozhlas.cz (the "Organtinplatz" joke). Cadastral area Vinohrady.
+    name: 'Tyl Square',
+    slug: 'tylovo-namesti',
+    localizedNames: { cz: 'Tylovo náměstí', zh: '蒂尔广场', de: "Tyl-Platz" },
+    labels: ['square', 'restaurants-and-cafes'],
+    district: 'Praha 2',
+    quarter: 'Vinohrady',
+    coordinates: { lat: 50.07472501258304, lng: 14.432301018584756 },
+    rarity: 'common',
+    xpReward: 10,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Tylovo_n%C3%A1m%C4%9Bst%C3%AD_(Praha)',
+    description: {
+      en: `Tyl Square has market stalls, two rows of trees and trams rattling along one side. It lies a few steps from the busy I. P. Pavlova metro station, and people from Vinohrady call it Tylák for short. It looks easy-going. It has never been able to make up its mind about its name, though, and it has swapped the same two back and forth for years.
+
+It began as Vinohrady's market place and was simply called Market Square. In 1903 a new market hall opened a few streets away, and the town councillors ordered all the traders to move in. They stuck it out for one week. Then they came back, because this was where their customers were, and it took a much firmer hand from the town hall to shift them.
+
+In 1895 the square was named after Josef Kajetán Tyl, the playwright who wrote the words of the Czech anthem. In 1938 it was given to Josef Scheiner, who had led the Sokol gymnastics movement. In 1940, under the occupation, Scheiner had to go and Tyl came back. In 1945 it was Scheiner again, and in 1952 Tyl once more. So it was the occupiers who returned the square to the author of “Where Is My Home”. In Czech, tyl also means tulle, and a joke went round Prague at the time that in German the place should be called “Organdy Square”.
+
+🎁 Bonus: At the southern end stands a little house that sells fast food. It was built in the 1920s to hold the town scales, with public toilets underneath. After 1989 it was let out on condition that the toilets would work again. It became a gambling hall instead.`,
+      cz: `Na Tylově náměstí jsou stánky, dvě řady stromů a po jedné straně drnčí tramvaje. Od rušného metra I. P. Pavlova je to pár kroků a na Vinohradech mu říkají krátce Tylák. Vypadá pohodově. Jenom se nikdy neumělo rozhodnout, jak se jmenuje, a léta střídalo pořád ta samá dvě jména.
+
+Začínalo jako vinohradské tržiště a jmenovalo se prostě Tržní náměstí. V roce 1903 otevřeli o pár ulic dál novou tržnici a radní nařídili, že se tam všichni trhovci musí přestěhovat. Vydrželi to týden. Pak se vrátili, protože tady měli své zákazníky, a radnice musela zakročit mnohem důrazněji.
+
+V roce 1895 dostalo náměstí jméno po Josefu Kajetánu Tylovi, dramatikovi, který napsal slova české hymny. V roce 1938 připadlo Josefu Scheinerovi, starostovi Sokola. V roce 1940, za okupace, musel Scheiner pryč a vrátil se Tyl. V roce 1945 to byl zase Scheiner a v roce 1952 znovu Tyl. Náměstí tedy autorovi písně Kde domov můj vrátili okupanti. A protože tyl je také látka, koloval tehdy po Praze vtip, že by se německy mělo jmenovat „Organtinplatz“.
+
+🎁 Bonus: Na jižním konci stojí domek s rychlým občerstvením. Postavili ho ve dvacátých letech pro městskou váhu a pod ním byly veřejné záchodky. Po roce 1989 ho pronajali s podmínkou, že záchodky budou zase fungovat. Místo toho z něj byla herna.`,
+      zh: `蒂尔广场上有小摊，有两排大树，有轨电车从一边叮叮当当地开过去。从热闹的巴甫洛夫广场地铁站走过来，只要几步路。维诺赫拉迪的人喜欢叫它的小名“蒂拉克”。它看上去很随和，只是一直拿不定主意自己该叫什么，多年来就在两个名字之间换来换去。
+
+最早，这里是维诺赫拉迪的菜市场，干脆就叫“市场广场”。1903年，几条街外新盖的室内市场开张了，市政府下令，摊贩全部搬进去。他们只待了一个星期就回来了，因为老主顾都在这里。市政府后来动了真格，才把他们请走。
+
+1895年，广场改名纪念约瑟夫·卡耶坦·蒂尔，这位剧作家写了捷克国歌的歌词。1938年，它归了索科尔体操协会的会长约瑟夫·谢纳。1940年，在德国占领下，谢纳下去了，蒂尔又回来了。1945年又换成谢纳，1952年再换回蒂尔。所以，把广场还给《我的家乡在哪里》作者的，竟然是占领者。“蒂尔”在捷克语里也是薄纱的意思，当时布拉格流传着一个笑话，说这里译成德语，应该叫“薄纱广场”。
+
+🎁 彩蛋：广场南头有一间卖快餐的小房子，是20年代盖的，里面放着市里的大秤，地下是公共厕所。1989年以后，房子租了出去，条件是厕所要重新开放。结果，它变成了一家赌博厅。`,
+      de: `Auf dem Tyl-Platz gibt es Marktstände, zwei Baumreihen und auf einer Seite ratternde Straßenbahnen. Von der belebten Metrostation I. P. Pavlova sind es nur ein paar Schritte, und in Vinohrady nennt man ihn kurz Tylák. Er wirkt ganz gelassen. Nur mit seinem Namen konnte er sich nie entscheiden und wechselte jahrelang zwischen immer denselben zwei.
+
+Angefangen hat er als Markt von Vinohrady und hieß einfach Marktplatz. 1903 wurde ein paar Straßen weiter eine neue Markthalle eröffnet, und die Stadträte ordneten an, dass alle Händler dorthin umziehen. Sie hielten es eine Woche aus. Dann kamen sie zurück, denn hier hatten sie ihre Kunden, und das Rathaus musste deutlich energischer durchgreifen.
+
+1895 wurde der Platz nach Josef Kajetán Tyl benannt, dem Dramatiker, der den Text der tschechischen Hymne schrieb. 1938 bekam ihn Josef Scheiner, der Vorsitzende der Turnbewegung Sokol. 1940, unter der Besatzung, musste Scheiner gehen, und Tyl kam zurück. 1945 war es wieder Scheiner und 1952 noch einmal Tyl. Es waren also die Besatzer, die den Platz dem Autor von „Wo ist mein Heim“ zurückgaben. Und weil tyl auf Tschechisch auch Tüll bedeutet, erzählte man sich damals in Prag, auf Deutsch müsse er „Organtinplatz“ heißen.
+
+🎁 Bonus: Am südlichen Ende steht ein Häuschen mit einem Imbiss. Es wurde in den 1920er Jahren für die Stadtwaage gebaut, und darunter lagen öffentliche Toiletten. Nach 1989 wurde es unter der Bedingung vermietet, dass die Toiletten wieder in Betrieb gehen. Stattdessen wurde eine Spielhalle daraus.`,
+    },
+  },
+  {
+    // Praha 9 / Hrdlořezy (RÚIAN; 2026-12-29, user's coordinates). Sources:
+    // Miroslav Kuranda's book as quoted by blesk.cz (names, Kapr, the inn),
+    // prazsky.denik.cz (Spartak, theatre group), cs.wikipedia (1395; "Kehlen",
+    // citing Velčovský 2017), ehemalige-ostgebiete.de ("Prag-Kehlen").
+    name: 'Hrdlořezy',
+    slug: 'hrdlorezy',
+    localizedNames: { cz: 'Hrdlořezy', zh: '赫尔德洛热齐', de: "Hrdlořezy" },
+    labels: ['village-and-town'],
+    district: 'Praha 9',
+    quarter: 'Hrdlořezy',
+    coordinates: { lat: 50.093095467174365, lng: 14.509174030426346 },
+    rarity: 'common',
+    xpReward: 10,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Hrdlo%C5%99ezy_(Praha)',
+    description: {
+      en: `Hrdlořezy lies in a bend of the Rokytka stream, between two hills on the eastern side of Prague. It has an old belfry on what used to be the village green, a few quiet streets and a name that gives visitors a start. It means “cut-throats”. The people who live here are used to it and as a rule quite friendly.
+
+Where the name came from, nobody knows for sure. The road from Prague to Vienna ran through a narrow place between wooded hills, just right for robbers lying in wait for merchants' wagons. Or perhaps the neighbours simply thought the villagers a rough lot. A third story has a proper murder in it. During the Thirty Years' War an imperial councillor named Kapr, who had grown rich on other people's confiscated estates, was killed at his vineyard here by his wife's lover, whose land he had also taken. It is a fine explanation with two small faults. He was shot, and the village had been called Hrdlořezy since 1395 at the latest.
+
+The village inn did better out of the road than any robber. It stood right on top of it, and the highway ran through its courtyard. In 1780 its guests drank 132 hectolitres of beer. During the German occupation Hrdlořezy needed a German name, and the officials settled on “Kehlen”, which means “throats”. The cutting had been left out.
+
+🎁 Bonus: In the 1920s the local football club, Spartak, was very hard to beat at home. Its pitch lay on a slope, and visiting teams were not used to playing on a hillside. When the money ran out in the Depression, the club started an amateur theatre group, and the actors earned the footballers' keep.`,
+      cz: `Hrdlořezy leží v zákrutu Rokytky mezi dvěma kopci na východě Prahy. Mají starou zvoničku na bývalé návsi, pár tichých ulic a jméno, ze kterého návštěvníka trochu zamrazí. Místní jsou na ně zvyklí a bývají docela přátelští.
+
+Odkud se to jméno vzalo, nikdo přesně neví. Cesta z Prahy do Vídně tu vedla úzkým místem mezi zalesněnými vrchy, jako stvořeným pro lupiče, kteří číhali na kupecké vozy. Anebo si sousedé prostě mysleli, že zdejší lidé jsou rváči. Třetí příběh má i pořádnou vraždu. Za třicetileté války zabil na zdejší vinici císařského radu Kapra, který zbohatl na cizích zkonfiskovaných statcích, milenec jeho ženy. I jemu totiž Kapr sebral majetek. Je to krásné vysvětlení a má jen dvě malé chyby. Kapr byl zastřelen a Hrdlořezy se tak jmenovaly nejpozději od roku 1395.
+
+Víc než kterýkoli lupič vydělala na cestě zdejší hospoda. Stála přímo na ní a silnice vedla jejím dvorem. V roce 1780 tu hosté vypili 132 hektolitrů piva. Za okupace potřebovaly Hrdlořezy německé jméno a úředníci vybrali „Kehlen“, tedy hrdla. Řezání vynechali.
+
+🎁 Bonus: Ve dvacátých letech se místní fotbalový Spartak doma porážel jen těžko. Hřiště měl ve svahu a soupeři nebyli zvyklí hrát do kopce. Když za hospodářské krize došly peníze, založil klub ochotnický soubor a herci vydělávali na fotbalisty.`,
+      zh: `赫尔德洛热齐在布拉格东部，夹在两座小山之间，罗基特卡河在这里拐了个弯。从前的村中绿地上还立着一座老钟亭，旁边是几条安静的小街。只是它的名字会让外地人心里一惊：“割喉咙的人”。住在这里的人早就听惯了，而且通常都挺和气。
+
+这个名字是怎么来的，谁也说不准。从布拉格去维也纳的大路，在这里要穿过两座长满树林的山，正好让强盗埋伏，等着抢商人的马车。也可能只是邻村的人觉得，这里的人爱打架。还有第三种说法，里面真有一桩命案。三十年战争期间，有个叫卡普尔的皇帝顾问，靠着别人被没收的田产发了财，后来在这里的葡萄园被妻子的情人杀了，那个情人的田产也是被他拿走的。这个解释很精彩，只有两个小毛病：他是被枪打死的；而且，这个村子最晚从1395年起，就叫这个名字了。
+
+靠这条路赚钱最多的，其实不是强盗，是村里的客栈。它正好盖在大路上，路就从它的院子里穿过去。光是1780年，客人就喝掉了一万三千多升啤酒。德国占领时期，这里得有个德语名字，官员们定下来的是Kehlen，意思是“喉咙”。“割”字没了。
+
+🎁 彩蛋：20年代，这里的足球队斯巴达克在主场很难输，因为球场在斜坡上，客队不习惯在山坡上踢球。后来赶上大萧条，球队没钱了，就办了一个业余剧团，靠演员卖票来养活球员。`,
+      de: `Hrdlořezy liegt in einer Biegung des Baches Rokytka, zwischen zwei Hügeln im Osten von Prag. Es hat einen alten Glockenturm auf dem früheren Dorfanger, ein paar stille Straßen und einen Namen, bei dem Besucher kurz zusammenzucken. Er bedeutet „Halsabschneider“. Die Leute hier sind daran gewöhnt und in der Regel recht freundlich.
+
+Woher der Name kommt, weiß niemand genau. Die Straße von Prag nach Wien führte hier durch eine enge Stelle zwischen bewaldeten Hügeln, wie geschaffen für Räuber, die Kaufmannswagen auflauerten. Vielleicht hielten die Nachbarn die Dorfbewohner aber auch nur für Raufbolde. In der dritten Geschichte kommt ein richtiger Mord vor. Im Dreißigjährigen Krieg wurde der kaiserliche Rat Kapr, der mit fremden, beschlagnahmten Gütern reich geworden war, in seinem Weinberg hier vom Liebhaber seiner Frau getötet. Auch dem hatte er den Besitz weggenommen. Die Erklärung ist wunderbar und hat nur zwei kleine Fehler. Kapr wurde erschossen, und das Dorf hieß spätestens seit 1395 Hrdlořezy.
+
+Mehr als jeder Räuber verdiente an der Straße das Wirtshaus. Es stand mitten darauf, und die Landstraße führte durch seinen Hof. 1780 tranken die Gäste hier 132 Hektoliter Bier. Unter der Besatzung brauchte Hrdlořezy einen deutschen Namen, und die Beamten entschieden sich für „Kehlen“. Das Schneiden hatten sie weggelassen.
+
+🎁 Bonus: In den 1920er Jahren war der örtliche Fußballverein Spartak zu Hause kaum zu schlagen. Sein Platz lag an einem Hang, und die Gäste waren es nicht gewohnt, bergauf zu spielen. Als in der Wirtschaftskrise das Geld ausging, gründete der Verein eine Laientheatergruppe, und die Schauspieler verdienten den Unterhalt der Fußballer.`,
+    },
+  },
+  {
+    // Praha 9 / Hrdlořezy (RÚIAN; 2026-12-29, user's coordinates), Učňovská 1,
+    // beside the Spojovací tram loop. Sources: prazskypatriot.cz and
+    // freshtime.cz (the headmaster at the 50th anniversary, 2023),
+    // skolajarov.cz (1973, the merger of 1998, 1909). Its botanical garden is
+    // the separate card jiraskova-vila-malesice. Not a History landmark.
+    name: 'Jarov Vocational School',
+    slug: 'stredni-odborna-skola-jarov',
+    localizedNames: { cz: 'Střední odborná škola Jarov', zh: '亚罗夫职业中学', de: "Berufsfachschule Jarov" },
+    labels: ['academy', 'communism'],
+    district: 'Praha 9',
+    quarter: 'Hrdlořezy',
+    coordinates: { lat: 50.09184112558834, lng: 14.500392517950615 },
+    rarity: 'common',
+    xpReward: 10,
+    description: {
+      en: `When the tram reaches the end of the line at Spojovací and turns round its loop, there is a large school beside it that is hard to overlook. If you were ever cast away on a desert island, its pupils would be the ones to have with you. Bricklayers, carpenters, roofers, plumbers and glaziers all learn their trade here. By the end of the week you would have a house, and a florist to see to the table.
+
+Jarov Vocational School opened in 1973, after some six years of planning and building. It took a thousand pupils and was run almost like a small town, with a boarding house, a canteen, a swimming pool, a sauna and a hall where dancing lessons were held. It taught building trades and it was meant for boys. The one exception was painting and varnishing, where girls were admitted as early as the 1970s. Today they can sign up for any trade they like.
+
+In the 1990s everybody suddenly wanted a school-leaving certificate, and some of the classrooms stood almost empty. The chimney sweeps came close to dying out. Then people noticed how hard it was to find a good plumber. By the time the school turned fifty it was full again, and in a single year it had to turn away more than three hundred applicants. In 1998 it had also joined up with a gardening school founded in 1909, so now it can do the garden too.
+
+🎁 Bonus: Among the bricklayers and tilers there is one subject that looks as if it got off at the wrong stop: sports management. It has its reasons. When the school was new, young athletes from Prague's sports clubs studied here and trained together after lessons.`,
+      cz: `Když tramvaj dojede na konečnou Spojovací a otáčí se ve smyčce, stojí vedle ní velká škola, kterou jde těžko přehlédnout. Kdybyste někdy ztroskotali na pustém ostrově, hodili by se vám právě její žáci. Učí se tu zedníci, tesaři, pokrývači, instalatéři i sklenáři. Do konce týdne byste měli dům a k němu floristku, která se postará o stůl.
+
+Střední odborná škola Jarov se otevřela v roce 1973, po zhruba šesti letech příprav a stavby. Vešlo se do ní tisíc žáků a fungovala skoro jako malé město, s internátem, jídelnou, bazénem, saunou a sálem, kde se konaly taneční. Učily se tu stavební obory a byla určená chlapcům. Jedinou výjimkou byli lakýrníci, tam brali dívky už v sedmdesátých letech. Dnes se mohou hlásit na cokoli.
+
+V devadesátých letech chtěli najednou všichni maturitu a některé třídy zůstaly skoro prázdné. Málem tu vymřeli kominíci. Pak si lidé všimli, jak těžko se shání dobrý instalatér. Když škola slavila padesátiny, měla zase plno a za jediný rok musela odmítnout přes tři sta uchazečů. V roce 1998 se navíc spojila se zahradnickou školou založenou roku 1909, takže teď zvládne i zahradu.
+
+🎁 Bonus: Mezi zedníky a obkladači je jeden obor, který vypadá, že vystoupil na špatné zastávce: management ve sportu. Má to své důvody. Když byla škola nová, chodili sem mladí sportovci z pražských klubů a po vyučování spolu trénovali.`,
+      zh: `有轨电车开到终点站Spojovací，绕着环线掉头的时候，旁边有一所很大的学校，想不注意都难。万一哪天你流落荒岛，最好身边带着这里的学生。砌砖的、做木工的、铺屋顶的、修水管的、装玻璃的，全在这里学手艺。不出一个星期，你就有房子住了，还有花艺师帮你布置餐桌。
+
+亚罗夫职业中学1973年开学，从设计到建成，大约花了六年。它能收一千名学生，办得像一座小镇，有宿舍、食堂、游泳池、桑拿房，还有一个可以上舞蹈课的礼堂。学校教的是建筑行业的手艺，只收男生。唯一的例外是油漆专业，70年代就开始收女生了。现在，女生想学哪一行都可以报名。
+
+到了90年代，人人都想参加高中毕业会考，有些教室几乎空了，扫烟囱的专业差点就没了。后来大家才发现，要找一个好的水管工有多难。学校五十岁生日的时候，教室又坐满了，光是一年就不得不拒绝三百多个报名的人。1998年，它还和一所1909年创办的园艺学校合并，所以现在连花园也能包了。
+
+🎁 彩蛋：在砌砖和贴瓷砖的专业中间，有一个专业像是坐错了站：体育管理。这也是有原因的。学校刚办起来的时候，布拉格各个体育俱乐部的年轻运动员在这里上学，放学以后一起训练。`,
+      de: `Wenn die Straßenbahn an der Endstation Spojovací ankommt und in der Schleife wendet, steht daneben eine große Schule, die man kaum übersehen kann. Sollte es Sie einmal auf eine einsame Insel verschlagen, wären ihre Schüler die richtige Gesellschaft. Hier lernen Maurer, Zimmerleute, Dachdecker, Installateure und Glaser. Bis zum Ende der Woche hätten Sie ein Haus und dazu eine Floristin, die sich um den Tisch kümmert.
+
+Die Berufsfachschule Jarov wurde 1973 eröffnet, nach rund sechs Jahren Planung und Bau. Sie bot Platz für tausend Schüler und funktionierte fast wie eine kleine Stadt, mit Wohnheim, Kantine, Schwimmbad, Sauna und einem Saal für Tanzstunden. Unterrichtet wurden Bauberufe, und gedacht war sie für Jungen. Die einzige Ausnahme waren die Lackierer, dort nahm man schon in den 1970er Jahren Mädchen auf. Heute können sie sich für jeden Beruf anmelden.
+
+In den 1990er Jahren wollten plötzlich alle das Abitur, und manche Klassen waren fast leer. Die Schornsteinfeger wären hier beinahe ausgestorben. Dann merkten die Leute, wie schwer ein guter Installateur zu finden ist. Zu ihrem fünfzigsten Geburtstag war die Schule wieder voll und musste in einem einzigen Jahr mehr als dreihundert Bewerber abweisen. 1998 hatte sie sich außerdem mit einer 1909 gegründeten Gartenbauschule zusammengeschlossen, jetzt schafft sie also auch den Garten.
+
+🎁 Bonus: Zwischen Maurern und Fliesenlegern gibt es ein Fach, das aussieht, als wäre es an der falschen Haltestelle ausgestiegen: Sportmanagement. Das hat seinen Grund. Als die Schule neu war, gingen hier junge Sportler aus den Prager Vereinen zum Unterricht und trainierten danach gemeinsam.`,
     },
   },
 ];

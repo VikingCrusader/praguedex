@@ -23,10 +23,15 @@ let areas = null;
 
 // Simplified → Traditional, with the app's own converter; loaded only for zh-tw
 // links. Should it fail, the preview stays Simplified.
+let toTW = null;
 async function traditional(text) {
   try {
-    const module = await import('../src/utils/zhTW/index.js');
-    return (module.toTW ?? module.default.toTW)(text);
+    // Put together here, not taken from zhTW/index.js: Vercel turns the app's .js
+    // files into CommonJS, and that one then asked for a build of opencc-js
+    // that wasn't uploaded with the function.
+    toTW ??= Promise.all([import('opencc-js/cn2t'), import('../src/utils/zhTW/convert.js')]).then(([opencc, ours]) => (
+      (ours.makeToTW ?? ours.default.makeToTW)(opencc.Converter({ from: 'cn', to: 'tw' }))));
+    return (await toTW)(text);
   } catch (err) {
     console.error('Share preview, Traditional:', err.message);
     return text;

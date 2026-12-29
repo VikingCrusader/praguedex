@@ -13,7 +13,12 @@
     "zh": "1区是布拉格的门面，也是全城最奇怪的一个居住区。它下辖老城、小城、城堡区、约瑟夫城和新城的北半部，维诺赫拉迪和霍莱绍维采也各有一小块边角划在区内。总面积五平方公里多，常住居民只有三万左右，白天涌进来的上班族和游客却是这个数字的好多倍。",
     "de": "Prag 1 ist das Schaufenster der Stadt und zugleich ihr seltsamster Wohnort. Dazu gehören die Altstadt, die Kleinseite, Hradčany, Josefov und die nördliche Hälfte der Neustadt, außerdem kleine Ecken von Vinohrady und Hole"
    },
-   "landmarks": []
+   "landmarks": [
+    "old-town-square",
+    "malostranske-namesti",
+    "wenceslas-square",
+    "josefov"
+   ]
   },
   "praha-2": {
    "title": {
@@ -28,7 +33,10 @@
     "zh": "2区是编号城区里最小的，只有四平方公里出头，却挤了五万多人。它由新城的南半部、维谢赫拉德、维诺赫拉迪的西半部和努斯莱的一角拼成。",
     "de": "Prag 2 ist der kleinste der nummerierten Bezirke, gerade mal gut vier Quadratkilometer, und doch drängen sich hier mehr als fünfzigtausend Menschen. Zusammengenäht ist er aus der südlichen Hälfte der Neustadt, Vyšehrad, "
    },
-   "landmarks": []
+   "landmarks": [
+    "vysehrad",
+    "namesti-miru"
+   ]
   },
   "praha-3": {
    "title": {
@@ -43,7 +51,9 @@
     "zh": "3区基本上就是日什科夫，外加维诺赫拉迪的东半部，住着七万多人。它整个趴在一道山脊和几道陡坡上，街道上坡下坡，骑自行车的人提起它都会叹气。",
     "de": "Prag 3 ist im Grunde Žižkov plus die östliche Hälfte von Vinohrady, Heimat von mehr als siebzigtausend Menschen. Der ganze Bezirk zieht sich über einen Bergrücken und mehrere steile Hänge, und Radfahrer seufzen, wenn sie"
    },
-   "landmarks": []
+   "landmarks": [
+    "zizkov-tv-tower"
+   ]
   },
   "praha-4": {
    "title": {
@@ -58,7 +68,12 @@
     "zh": "4区是布拉格人口最多的城区，十三万人左右，几乎是一座中等城市。它下辖努斯莱、布拉尼克、波多利、克尔奇、米赫莱、霍德科维奇基、洛特卡和扎别赫利采的一部分，再加上南边自成一个小镇的昆拉蒂采。",
     "de": "Prag 4 ist der bevölkerungsreichste Bezirk der Stadt, rund 130.000 Menschen, praktisch eine eigene Mittelstadt. Dazu gehören Nusle, Braník, Podolí, Krč, Michle, Hodkovičky, Lhotka und ein Teil von Záběhlice, außerdem im "
    },
-   "landmarks": []
+   "landmarks": [
+    "nusle-bridge",
+    "brank-rock-cliff-1783427336440",
+    "kr-castle-1782864170066",
+    "podolska-vodarna"
+   ]
   },
   "praha-5": {
    "title": {
@@ -73,7 +88,12 @@
     "zh": "5区有两张脸。河边是斯米霍夫：交通枢纽、购物中心、写字楼和啤酒厂，一天到晚人来人往。往西一上坡就是另一个世界：科希热和摩托尔的别墅和山坡，巴兰多夫悬崖顶上的大型住宅区，赫卢博切皮、伊诺尼采和拉德利采的老村子，以及一片石灰岩峡谷。再往西南，斯利韦内茨和霍利涅还带着几分农村的样子。",
     "de": "Prag 5 hat zwei Gesichter. Am Fluss liegt Smíchov: Verkehrsknoten, Einkaufszentren, Bürogebäude und eine Brauerei, von morgens bis abends betriebsam. Steig westwärts den Hügel hinauf, und du bist in einer anderen Welt: d"
    },
-   "landmarks": []
+   "landmarks": [
+    "andel",
+    "old-hluboepy-town-1783210594463",
+    "cibulka-manor-1782666966501",
+    "nemocnice-motol"
+   ]
   },
   "praha-6": {
    "title": {
@@ -88,7 +108,12 @@
     "zh": "6区是编号城区里面积最大的，四十多平方公里，住着十万人左右，传统上也是布拉格公认最体面的一个区。它下辖德伊维采、布贝内奇、布热夫诺夫、什特雷绍维采、利博茨、鲁津、韦莱斯拉温、沃科维采、塞德莱茨，城堡区也有一角在区内，边缘还有苏赫多尔、利索拉耶、内布希采、前科帕尼纳这几个小村子。",
     "de": "Prag 6 ist flächenmäßig der größte der nummerierten Bezirke, über vierzig Quadratkilometer mit etwa hunderttausend Menschen, und gilt traditionell als der respektabelste Bezirk der Stadt. Dazu gehören Dejvice, Bubeneč, B"
    },
-   "landmarks": []
+   "landmarks": [
+    "dejvice",
+    "bevnov-monastery-1782583396582",
+    "hvezda-game-reserve",
+    "vaclav-havel-airport"
+   ]
   },
   "praha-7": {
    "title": {
@@ -103,7 +128,11 @@
     "zh": "7区几乎整个被伏尔塔瓦河的一个大河湾抱着，三面是水，像一座半岛。它下辖霍莱绍维采、布贝内奇的东半部和对岸的特罗亚，利本也有一角在区内，住着四万五千人左右。南边是高高的莱特纳高地，北边是斯特罗莫夫卡公园，河对岸有动物园、植物园和葡萄园。",
     "de": "Prag 7 liegt fast vollständig in einer großen Schleife der Moldau, auf drei Seiten von Wasser umgeben wie eine Halbinsel. Dazu gehören Holešovice, die östliche Hälfte von Bubeneč und Troja auf der anderen Flussseite, auß"
    },
-   "landmarks": []
+   "landmarks": [
+    "letna",
+    "bubenec",
+    "troja"
+   ]
   },
   "praha-8": {
    "title": {
@@ -118,7 +147,12 @@
     "zh": "8区很长，从市中心的边上一路伸到城市的北缘，十万多人住在里面，什么样的布拉格都有一点。南边是卡林，河边的老工业区如今满是写字楼和阁楼公寓；中间是利本，有老街、老桥和老酒馆；北边的高地上是科贝利西、博赫尼采和齐米采的大片住宅区，再往外是达布利采、下哈布里、布热吉涅韦斯几个小村子。",
     "de": "Prag 8 ist lang, es reicht vom Rand des Zentrums bis an den Nordrand der Stadt, und mit über hunderttausend Einwohnern hat es von jeder Art Prag ein bisschen. Im Süden liegt Karlín, ein altes Industrieviertel am Fluss, h"
    },
-   "landmarks": []
+   "landmarks": [
+    "karlin",
+    "libensky-zamek-radnice",
+    "bohnice",
+    "-1782584125681"
+   ]
   },
   "praha-9": {
    "title": {
@@ -133,7 +167,12 @@
     "zh": "9区是布拉格东北边的老工业心脏，住着六万人左右。它下辖维索恰尼、普罗塞克、斯特日日科夫，以及利本、赫罗贝京和赫尔德洛热齐的一部分。",
     "de": "Prag 9 ist das alte industrielle Herz des Prager Nordostens, Heimat von etwa sechzigtausend Menschen. Dazu gehören Vysočany, Prosek, Střížkov und Teile von Libeň, Hloubětín und Hrdlořezy."
    },
-   "landmarks": []
+   "landmarks": [
+    "pragovka-art-district",
+    "kostel-svateho-vaclava-prosek",
+    "prirodni-park-smetanka",
+    "stanice-metra-strizkov"
+   ]
   },
   "praha-10": {
    "title": {
@@ -148,7 +187,12 @@
     "zh": "10区是布拉格人口最多的城区之一，十一万人左右，从维诺赫拉迪的东边一直伸到城市的东南。它下辖弗尔绍维采、斯特拉什尼采、马莱谢采，以及扎别赫利采、米赫莱和维诺赫拉迪的一部分。",
     "de": "Prag 10 ist einer der bevölkerungsreichsten Bezirke der Stadt, rund 110.000 Menschen, und reicht vom Ostrand von Vinohrady bis in den Südosten der Stadt. Dazu gehören Vršovice, Strašnice, Malešice und Teile von Záběhlice"
    },
-   "landmarks": []
+   "landmarks": [
+    "kostel-sv-vaclava-vrsovice",
+    "zabehlicky-zamek",
+    "trmalova-vila",
+    "byty-malesice"
+   ]
   },
   "praha-11": {
    "title": {
@@ -163,7 +207,11 @@
     "zh": "11区几乎就是「南城」，捷克最大的住宅区，八万人左右住在一栋栋高楼里。它下辖霍多夫和哈耶，以及城市边缘的克热斯利采、舍贝罗夫和普鲁霍尼采旁乌耶兹德几个小村子。",
     "de": "Prag 11 ist im Grunde Jižní Město, die „Südstadt“, die größte Plattenbausiedlung Tschechiens, in der etwa achtzigtausend Menschen in Reihen von Hochhäusern leben. Dazu gehören Chodov und Háje sowie die kleinen Dörfer Kře"
    },
-   "landmarks": []
+   "landmarks": [
+    "chodovska-tvrz",
+    "cosmonauts-monument-1783380746060",
+    "kameny-pruhonicky-stonehenge"
+   ]
   },
   "praha-12": {
    "title": {
@@ -178,7 +226,12 @@
     "zh": "12区在布拉格的南边，伏尔塔瓦河的右岸，下辖莫德扎尼、科莫尔扎尼、霍卢皮采、托奇纳和卡米克，再加上利布什和皮斯尼采，六万多人。河边是平坦的老村子和自行车道，高处是莫德扎尼的大型住宅区，再往南就是田野、树林和几个小村子。",
     "de": "Prag 12 liegt im Süden der Stadt am rechten Moldauufer. Dazu gehören Modřany, Komořany, Cholupice, Točná und Kamýk sowie Libuš und Písnice, insgesamt mehr als sechzigtausend Menschen. Am Fluss liegen flache alte Dörfer u"
    },
-   "landmarks": []
+   "landmarks": [
+    "modranska-rokle",
+    "cholupice",
+    "meteorologicka-vez-libus",
+    "komorany"
+   ]
   },
   "praha-13": {
    "title": {
@@ -193,7 +246,12 @@
     "zh": "13区是布拉格西南的「西南城」，以斯托杜尔基为中心，包括卢日尼、新布托维采、大欧赫拉达这些住宅区，再加上特热博尼采和西边的热波里耶、后科帕尼纳，住着六万多人。它是布拉格最后一批大型住宅区之一，1980年代才建成，地铁B线把它和市中心连了起来。",
     "de": "Prag 13 ist die „Südwest-Stadt“, mit Stodůlky und seinen Plattenbausiedlungen Lužiny, Nové Butovice und Velká Ohrada im Zentrum, dazu Třebonice und weiter westlich Řeporyje und Zadní Kopanina, insgesamt mehr als sechzigt"
    },
-   "landmarks": []
+   "landmarks": [
+    "centralni-park-praha",
+    "dalejsky-profil",
+    "trebonice",
+    "zadni-kopanina"
+   ]
   },
   "praha-14": {
    "title": {
@@ -208,7 +266,12 @@
     "zh": "14区在城东北，下辖黑桥、赫罗贝京、基耶、霍斯塔维采，以及外面的下波切尔尼采，四万多人。黑桥是布拉格最年轻的大型住宅区之一，地铁B线的东端就在这里；老的赫罗贝京和基耶还留着村子的教堂和池塘。",
     "de": "Prag 14 liegt im Nordosten der Stadt und umfasst Černý Most, Hloubětín, Kyje, Hostavice und weiter draußen Dolní Počernice, insgesamt mehr als vierzigtausend Menschen. Černý Most ist eine der jüngsten großen Plattenbausi"
    },
-   "landmarks": []
+   "landmarks": [
+    "prazsky-zlom",
+    "rajsk-zahrada-metro-station-1783287225844",
+    "zamek-dolni-pocernice",
+    "kostel-svateho-bartolomeje-kyje"
+   ]
   },
   "praha-15": {
    "title": {
@@ -223,7 +286,12 @@
     "zh": "15区在城东南，下辖霍斯蒂瓦日、上梅霍卢皮、下梅霍卢皮、什捷尔博霍利、彼得罗维采和杜贝奇，五万人左右。这里一半是住宅区，一半是工业区和商场，中间夹着一座水库和一大片森林公园。",
     "de": "Prag 15 liegt im Südosten und umfasst Hostivař, Horní und Dolní Měcholupy, Štěrboholy, Petrovice und Dubeč, etwa fünfzigtausend Menschen. Es ist halb Plattenbausiedlung, halb Industriegebiet und Einkaufszentrum, mit eine"
    },
-   "landmarks": []
+   "landmarks": [
+    "hostiva-reservoir-1783430212752",
+    "dolni-mecholupy",
+    "church-of-st-peter-in-dubeek-1782865438795",
+    "krtkuv-svet"
+   ]
   },
   "praha-16": {
    "title": {
@@ -238,7 +306,12 @@
     "zh": "16区在布拉格的最南端，伏尔塔瓦河和贝龙卡河在这里汇合。它下辖拉多丁、兹布拉斯拉夫、大胡赫莱、小胡赫莱、利彭采、洛赫科夫和拉霍维采，两万多人。这里更像一串河边小镇，而不是城区：兹布拉斯拉夫和拉多丁直到1974年才划进布拉格。",
     "de": "Prag 16 ist der südlichste Teil der Stadt, dort wo Moldau und Beraun zusammenfließen. Dazu gehören Radotín, Zbraslav, Velká und Malá Chuchle, Lipence, Lochkov und Lahovice, mehr als zwanzigtausend Menschen. Es wirkt eher"
    },
-   "landmarks": []
+   "landmarks": [
+    "zbraslavsky-zamek",
+    "radotinske-skaly",
+    "dostihove-zavodiste-velka-chuchle",
+    "marys-spring-1783463381068"
+   ]
   },
   "praha-17": {
    "title": {
@@ -253,7 +326,11 @@
     "zh": "17区在布拉格的西边，下辖热皮和兹利钦（包括索宾），三万多人。热皮是1980年代建的住宅区，紧挨着一片古战场；兹利钦是地铁B线的西端，旁边是购物中心、宜家和大片仓库，再往外就是田野。",
     "de": "Prag 17 liegt im Westen der Stadt und umfasst Řepy und Zličín (mit Sobín), mehr als dreißigtausend Menschen. Řepy ist eine Plattenbausiedlung aus den 1980er-Jahren direkt neben einem alten Schlachtfeld; Zličín ist die we"
    },
-   "landmarks": []
+   "landmarks": [
+    "the-pilgrimage-site-of-our-lady-of-victory-on-white-mountain-1783352113593",
+    "telecek-nejvyssi-bod-prahy",
+    "stary-zlicin"
+   ]
   },
   "praha-18": {
    "title": {
@@ -268,7 +345,11 @@
     "zh": "18区在布拉格的北边，下辖莱特尼和查科维采（包括米什科维采和特热博拉迪采），三万多人。莱特尼是地铁C线的北端，有一座展览中心和一座老机场；查科维采还带着小镇的样子，有城堡、教堂和火车站。",
     "de": "Prag 18 liegt im Norden der Stadt und umfasst Letňany und Čakovice (mit Miškovice und Třeboradice), mehr als dreißigtausend Menschen. Letňany ist die nördliche Endstation der Metrolinie C, mit einem Messegelände und eine"
    },
-   "landmarks": []
+   "landmarks": [
+    "letiste-letnany",
+    "zamek-cakovice",
+    "severni-pol-prahy"
+   ]
   },
   "praha-19": {
    "title": {
@@ -283,7 +364,11 @@
     "zh": "19区在布拉格的东北边，下辖克贝利、萨塔利采和维诺日，一万六千人左右。这里最有名的是克贝利机场，捷克斯洛伐克1918年建国后的第一座机场，至今还是军用机场。",
     "de": "Prag 19 liegt im Nordosten der Stadt und umfasst Kbely, Satalice und Vinoř, etwa sechzehntausend Menschen. Am bekanntesten ist es für den Flughafen Kbely, den ersten Flughafen der Tschechoslowakei nach der Unabhängigkeit"
    },
-   "landmarks": []
+   "landmarks": [
+    "letecke-muzeum-kbely",
+    "bazantnice-v-satalicich",
+    "zamek-vinor"
+   ]
   },
   "praha-20": {
    "title": {
@@ -298,7 +383,9 @@
     "zh": "20区就是上波切尔尼采，在布拉格的东北边缘，一万七千人左右。这是一座带着小镇性格的城区：独栋房、花园、老教堂，还有一座古老的城堡，高速公路从旁边经过。",
     "de": "Prag 20 ist Horní Počernice am nordöstlichen Stadtrand, etwa siebzehntausend Menschen. Ein Bezirk mit dem Charakter einer Kleinstadt: Einfamilienhäuser, Gärten, eine alte Kirche und ein altes Schloss, und nebenan die Aut"
    },
-   "landmarks": []
+   "landmarks": [
+    "chvalsky-zamek"
+   ]
   },
   "praha-21": {
    "title": {
@@ -313,7 +400,12 @@
     "zh": "21区在布拉格的最东边，下辖乌耶兹德、贝霍维采、克拉诺维采和科洛杰耶，近两万人。这里是森林和别墅的世界，大片的克拉诺维采森林把它和城市隔开。",
     "de": "Prag 21 ist der östlichste Teil der Stadt und umfasst Újezd nad Lesy, Běchovice, Klánovice und Koloděje, knapp zwanzigtausend Menschen. Eine Welt aus Wäldern und Villen, von der Stadt abgeschnitten durch den großen Wald "
    },
-   "landmarks": []
+   "landmarks": [
+    "klanovsky-les",
+    "hostinec-na-stare-poste-bechovice",
+    "zamek-kolodeje",
+    "vychodni-pol-prahy"
+   ]
   },
   "praha-22": {
    "title": {
@@ -328,7 +420,12 @@
     "zh": "22区在布拉格的东南边缘，下辖乌赫日涅维斯、科洛夫拉蒂、贝尼采、克拉洛维采、内德维耶齐等地，一万五千人左右。这里是布拉格的乡下：田野、池塘、农场和几个小镇，最近二十年又长出了不少新住宅区。",
     "de": "Prag 22 liegt am südöstlichen Stadtrand und umfasst Uhříněves, Kolovraty, Benice, Královice, Nedvězí und ein paar weitere Orte, etwa fünfzehntausend Menschen. Das ist Prags Land: Felder, Teiche, Bauernhöfe und ein paar K"
    },
-   "landmarks": []
+   "landmarks": [
+    "uhrineves",
+    "hajek-u-uhrinevsi",
+    "kolovraty",
+    "tvrz-kralovice"
+   ]
   }
  },
  "quarter": {

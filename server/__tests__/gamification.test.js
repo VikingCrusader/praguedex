@@ -241,7 +241,7 @@ describe('evaluateAchievements', () => {
   });
 
   test('operation_anthropoid needs all its places', () => {
-    const all = ["kostel-svateho-vaclava-nehvizdy", "pametni-deska-biskupcova-4", "heydrich-assassination-site", "cathedral-cyril-methodius", "petschek-palace-1782567720752", "-1782584125681", "pankrc-prison-1782564726175", "zamek-panenske-brezany"];
+    const all = ["kostel-svateho-vaclava-nehvizdy", "pametni-deska-biskupcova-4", "pametni-deska-biskupcova-7", "heydrich-assassination-site", "cathedral-cyril-methodius", "petschek-palace-1782567720752", "-1782584125681", "pankrc-prison-1782564726175", "zamek-panenske-brezany"];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('operation_anthropoid');
     expect(ids(all.slice(1))).not.toContain('operation_anthropoid');

@@ -15847,22 +15847,22 @@ Schon Anfang des 15. Jahrhunderts stand hier ein befestigter Turm, der dem Klost
 
 It was built between 1705 and 1707 for the abbess of the St. George Convent at Prague Castle, Františka Helena Pieroni de Galiano, at a carefully recorded cost of 3,895 gold pieces and 20 kreuzers. The design is attributed to Jan Blažej Santini-Aichel, the architect of the pilgrimage church of St. John of Nepomuk at Zelená Hora, now a UNESCO World Heritage Site and the masterpiece of Bohemian Baroque Gothic. Here Santini seems to have first tried out the idea he later perfected there: a centralised plan with arms radiating outward, inspired by the geometric games of the Italian architects Borromini and Guarini. The main altar of 1707 was carved by Matěj Václav Jäckel around a painting by Jan Onghers.
 
-🎁 Bonus: The chateau park has a darker layer. During the Nazi occupation the Upper Chateau became the residence of Reinhard Heydrich, the acting Reich Protector, and it was from here that he was driven to Prague on the morning of 27 May 1942, when Czechoslovak paratroopers attacked his car. A Baroque architectural experiment and one of the turning points of the war share the same quiet park.`,
+🎁 Bonus: The chateau park has a darker layer. During the Nazi occupation the Upper Chateau was the residence of Karl Hermann Frank, one of the most powerful Nazis in the country. Reinhard Heydrich, the acting Reich Protector, lived in the Lower Chateau in the same village, and it was from there that he was driven to Prague on the morning of 27 May 1942, when Czechoslovak paratroopers attacked his car. Today the chateau beside this Baroque experiment is a memorial to the resistance.`,
       cz: `Kaple sv. Anny stojí v parku Horního zámku v Panenských Břežanech, kousek na sever od Prahy. Je to malá šestiboká kaple, která vypadá dost skromně, dokud nezjistíte, že může být prvním náčrtem jedné z nejslavnějších staveb české architektury.
 
 Postavena byla v letech 1705 až 1707 pro abatyši kláštera sv. Jiří na Pražském hradě Františku Helenu Pieroni de Galiano za pečlivě zapsaných 3 895 zlatých a 20 krejcarů. Návrh se připisuje Janu Blažeji Santinimu-Aichelovi, architektovi poutního kostela sv. Jana Nepomuckého na Zelené hoře, dnes památky UNESCO a vrcholného díla české barokní gotiky. Tady si Santini zřejmě poprvé vyzkoušel myšlenku, kterou tam později dovedl k dokonalosti: centrální půdorys s rameny paprskovitě vybíhajícími do stran, inspirovaný geometrickými hrami italských architektů Borrominiho a Guariniho. Hlavní oltář z roku 1707 vyřezal Matěj Václav Jäckel kolem obrazu Jana Ongherse.
 
-🎁 Bonus: Zámecký park má i temnější vrstvu. Za nacistické okupace se Horní zámek stal sídlem zastupujícího říšského protektora Reinharda Heydricha a právě odsud ho ráno 27. května 1942 vezli do Prahy, když na jeho vůz zaútočili českoslovenští parašutisté. Barokní architektonický pokus a jeden z obratů války tak sdílejí tentýž tichý park.`,
+🎁 Bonus: Zámecký park má i temnější vrstvu. Za nacistické okupace v Horním zámku bydlel Karl Hermann Frank, jeden z nejmocnějších nacistů v zemi. Zastupující říšský protektor Reinhard Heydrich bydlel v Dolním zámku ve stejné obci a právě odtamtud ho ráno 27. května 1942 vezli do Prahy, když na jeho vůz zaútočili českoslovenští parašutisté. V zámku vedle tohoto barokního pokusu je dnes památník odboje.`,
       zh: `圣安妮小教堂位于布拉格以北不远的帕年斯凯·布热扎尼上城堡公园里。这是一座小小的六边形礼拜堂，看起来相当朴素，直到你得知，它可能是捷克建筑史上最负盛名的建筑之一的初稿。
 
 它建于1705年至1707年，委托人是布拉格城堡圣乔治修女院的院长弗朗蒂什卡·海伦娜·皮耶罗尼·德加利亚诺，造价被一笔一笔记得清清楚楚：3895个金币零20个克罗伊策。设计被归于扬·布拉热伊·桑蒂尼-艾谢尔名下，他就是泽莱纳山圣约翰·内波穆克朝圣教堂的建筑师，那座教堂如今是联合国教科文组织世界遗产，也是波希米亚巴洛克哥特风格的巅峰之作。桑蒂尼似乎正是在这里第一次尝试了他后来在泽莱纳山臻于完美的构思：一个向外放射出几道翼臂的集中式平面，灵感来自意大利建筑师博罗米尼和瓜里尼的几何游戏。1707年的主祭坛由马捷伊·瓦茨拉夫·耶克尔雕刻，中间是扬·翁赫斯的一幅画。
 
-🎁 彩蛋：城堡公园还有更黑暗的一层。纳粹占领期间，上城堡成了代理帝国保护者莱因哈德·海德里希的住所，1942年5月27日早上，他正是从这里坐车前往布拉格，途中遭到捷克斯洛伐克伞兵的袭击。一次巴洛克建筑实验和战争的一个转折点，共处于同一座安静的公园里。`,
+🎁 彩蛋：城堡公园还有更黑暗的一层。纳粹占领期间，上城堡住着卡尔·赫尔曼·弗兰克，他是这个国家最有权势的纳粹之一。代理帝国保护者莱因哈德·海德里希住在同村的下城堡，1942年5月27日早上，他就是从那里坐车前往布拉格，途中遭到捷克斯洛伐克伞兵的袭击。今天，这座巴洛克实验之作旁边的城堡，成了纪念抵抗运动的地方。`,
       de: `Die St.-Anna-Kapelle steht im Park des Oberen Schlosses in Panenské Břežany, ein Stück nördlich von Prag. Sie ist eine kleine sechseckige Kapelle, die recht bescheiden wirkt, bis man erfährt, dass sie womöglich der erste Entwurf eines der gefeiertsten Bauwerke der tschechischen Architektur ist.
 
 Sie wurde zwischen 1705 und 1707 für die Äbtissin des Georgsklosters auf der Prager Burg, Františka Helena Pieroni de Galiano, errichtet, zu sorgfältig verbuchten Kosten von 3.895 Goldstücken und 20 Kreuzern. Der Entwurf wird Jan Blažej Santini-Aichel zugeschrieben, dem Architekten der Wallfahrtskirche des heiligen Johannes von Nepomuk auf dem Zelená Hora, heute UNESCO-Welterbe und Meisterwerk der böhmischen Barockgotik. Hier scheint Santini die Idee zum ersten Mal erprobt zu haben, die er dort später vollendete: einen Zentralbau mit strahlenförmig nach außen greifenden Armen, angeregt von den geometrischen Spielen der italienischen Architekten Borromini und Guarini. Den Hauptaltar von 1707 schnitzte Matěj Václav Jäckel rund um ein Gemälde von Jan Onghers.
 
-🎁 Bonus: Der Schlosspark hat eine dunklere Schicht. Während der nationalsozialistischen Besatzung wurde das Obere Schloss zum Wohnsitz von Reinhard Heydrich, dem stellvertretenden Reichsprotektor, und von hier aus wurde er am Morgen des 27. Mai 1942 nach Prag gefahren, als tschechoslowakische Fallschirmjäger seinen Wagen angriffen. Ein barockes Architekturexperiment und einer der Wendepunkte des Krieges teilen sich denselben stillen Park.`,
+🎁 Bonus: Der Schlosspark hat eine dunklere Schicht. Während der nationalsozialistischen Besatzung wohnte im Oberen Schloss Karl Hermann Frank, einer der mächtigsten Nationalsozialisten im Land. Reinhard Heydrich, der stellvertretende Reichsprotektor, wohnte im Unteren Schloss im selben Dorf, und von dort wurde er am Morgen des 27. Mai 1942 nach Prag gefahren, als tschechoslowakische Fallschirmjäger seinen Wagen angriffen. Das Schloss neben diesem barocken Experiment ist heute eine Gedenkstätte des Widerstands.`,
     },
   },
   {
@@ -50446,6 +50446,52 @@ Um Neujahr 1942 brauchten Jozef Gabčík und Jan Kubiš, die aus England gekomme
 Drei Wochen später wurden sie verraten. Als die Gestapo am 17. Juni die Wohnungstür eintrat, nahm sich Jan Zelenka das Leben. Sein Sohn Milíč erfuhr es in der Schule von Jiří Růta, dem Sohn der Nachbarn. Nach Hause ging er nicht mehr, er starb am selben Tag. Františka Zelenková sowie Václav, Marie und Jiří Růta wurden am 24. Oktober 1942 im Konzentrationslager Mauthausen ermordet.
 
 🎁 Bonus: Dies ist nicht die erste Tafel. Die ursprüngliche aus Bronze wurde Anfang 2012 von der Wand gestohlen, im Herbst desselben Jahres kam die neue. Auch eine kleine Straße um die Ecke ist nach Jan Zelenka benannt. Im Widerstand nannte er sich Hajský, nach dem Ort, aus dem er vertrieben worden war, und auf dem Straßenschild stehen beide Namen.`,
+    },
+  },
+  {
+    // Sources: cs.wikipedia, Marie Moravcová (text of the plaque); zpravy.aktualne.cz (Miroslav);
+    // stoplusjednicka.cz (Marie Špinková's testimony, 1945); ccsh.cz.
+    slug: 'pametni-deska-biskupcova-7',
+    name: 'Memorial Plaque at 7 Biskupcova Street',
+    localizedNames: { cz: 'Pamětní deska v Biskupcově ulici 7', zh: '比斯库普佐瓦街7号纪念牌', de: 'Gedenktafel in der Biskupcova-Straße 7' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 3',
+    quarter: 'Žižkov',
+    coordinates: { lat: 50.08953288003638, lng: 14.46807001211092 },
+    description: {
+      en: `The plaque on this block of flats in Žižkov has four names on it, a mother, a father and their two sons. Marie Moravcová lived here with her family. In 1942 she opened her flat to parachutists who had come from Britain, and they called her “aunt”, or simply “mum”.
+
+Marie had been a volunteer nurse with the Red Cross, and her husband Alois was a railway official. Their elder son Miroslav had left in 1939 to join the Czechoslovak army abroad. From January 1942 she cooked and washed for the parachutists and found them food, and her younger son Vlastimil, known as Aťa, carried their messages. Sometimes five of them met here at once. When Marie was out, a neighbour gave them the key if they knew the password.
+
+After the attack on Reinhard Heydrich she took food to the men hiding in the church on Resslova Street. Then one of the parachutists betrayed the helpers. The Gestapo came early in the morning of 17 June 1942, and Marie took her own life. Vlastimil was not in Prague. A false telegram, saying that his mother was ill, brought him home. He and his father were murdered in the Mauthausen concentration camp on 24 October 1942. Miroslav became a fighter pilot in Britain, and was killed in a crash on 7 June 1944, the day after the landings in Normandy.
+
+🎁 Bonus: In April 1942 the parachutist Josef Valčík stayed here for about ten days, and brought a German shepherd called Moula and a canary. The plaque gives 18 June as the day of Marie's death, but the arrests here were on the 17th. Since 2018 a street in Vysočany has been called Moravcových, after the whole family.`,
+
+      cz: `Na desce na tomhle činžovním domě na Žižkově jsou čtyři jména, matka, otec a jejich dva synové. Bydlela tu Marie Moravcová s rodinou. V roce 1942 otevřela svůj byt parašutistům, kteří přiletěli z Británie, a oni jí říkali „teto“, nebo prostě „mamino“.
+
+Marie bývala dobrovolnou sestrou Červeného kříže, její muž Alois byl úředník u dráhy. Starší syn Miroslav odešel v roce 1939 do československé zahraniční armády. Od ledna 1942 parašutistům vařila, prala a sháněla jídlo a mladší syn Vlastimil, zvaný Aťa, nosil jejich vzkazy. Někdy se jich tu sešlo pět najednou. Když Marie nebyla doma, vydávala jim klíče na heslo sousedka.
+
+Po útoku na Reinharda Heydricha nosila jídlo mužům ukrytým v kostele v Resslově ulici. Potom jeden z parašutistů ty, kdo jim pomáhali, zradil. Gestapo přišlo brzy ráno 17. června 1942 a Marie si vzala život. Vlastimil nebyl v Praze. Domů ho přivolal falešný telegram, že je matka nemocná. Jeho i otce zavraždili 24. října 1942 v koncentračním táboře Mauthausen. Miroslav se v Británii stal stíhacím pilotem a zahynul při havárii 7. června 1944, den po vylodění v Normandii.
+
+🎁 Bonus: V dubnu 1942 tu asi deset dní bydlel parašutista Josef Valčík a přivedl si německého ovčáka Moulu a kanárka. Deska uvádí jako den Mariiny smrti 18. červen, zatýkalo se tu ale už sedmnáctého. Od roku 2018 se jedna ulice ve Vysočanech jmenuje Moravcových, po celé rodině.`,
+
+      zh: `日什科夫这栋公寓楼的纪念牌上有四个名字：母亲、父亲和他们的两个儿子。玛丽·莫拉夫佐娃一家就住在这里。1942年，她为从英国跳伞回来的士兵打开了家门。他们叫她“阿姨”，有时候干脆叫她“妈妈”。
+
+玛丽做过红十字会的志愿护士，丈夫阿洛伊斯是铁路职员。大儿子米罗斯拉夫1939年离开家，投奔了国外的捷克斯洛伐克军队。从1942年1月起，玛丽给伞兵们做饭、洗衣服、找吃的，小儿子弗拉斯季米尔替他们送信，大家叫他阿佳。有时候，这里能同时聚到五个伞兵。玛丽不在家，他们只要说对暗号，邻居就把钥匙交给他们。
+
+海德里希遇袭以后，几名伞兵躲进了雷斯洛瓦街的教堂，玛丽给他们送去吃的。后来，有一名伞兵叛变，出卖了帮助过他们的人。1942年6月17日清晨，盖世太保来了，玛丽结束了自己的生命。弗拉斯季米尔当时不在布拉格。一封假电报说他母亲病了，把他骗回了家。1942年10月24日，他和父亲在毛特豪森集中营被杀害。米罗斯拉夫在英国当上了战斗机飞行员，1944年6月7日坠机牺牲，那是诺曼底登陆的第二天。
+
+🎁 彩蛋：1942年4月，伞兵约瑟夫·瓦尔奇克在这里住了十来天，还带来一条叫莫乌拉的狼狗和一只金丝雀。纪念牌上写着，玛丽死于6月18日，其实盖世太保17日就来抓人了。从2018年起，维索查尼有一条街叫“莫拉夫措维街”，纪念的是他们一家。`,
+
+      de: `Auf der Tafel an diesem Mietshaus in Žižkov stehen vier Namen, Mutter, Vater und ihre beiden Söhne. Hier wohnte Marie Moravcová mit ihrer Familie. 1942 öffnete sie ihre Wohnung Fallschirmspringern, die aus Großbritannien gekommen waren. Sie nannten sie „Tante“ oder einfach „Mama“.
+
+Marie war freiwillige Rotkreuzschwester gewesen, ihr Mann Alois war Beamter bei der Eisenbahn. Der ältere Sohn Miroslav war 1939 fortgegangen und hatte sich der tschechoslowakischen Auslandsarmee angeschlossen. Ab Januar 1942 kochte und wusch sie für die Fallschirmspringer und besorgte Essen, und der jüngere Sohn Vlastimil, genannt Aťa, überbrachte ihre Nachrichten. Manchmal kamen hier fünf von ihnen zusammen. War Marie nicht zu Hause, gab ihnen eine Nachbarin auf die Parole hin den Schlüssel.
+
+Nach dem Angriff auf Reinhard Heydrich brachte sie den Männern, die sich in der Kirche in der Resslova-Straße versteckten, zu essen. Dann verriet einer der Fallschirmspringer die Helfer. Am frühen Morgen des 17. Juni 1942 kam die Gestapo, und Marie nahm sich das Leben. Vlastimil war nicht in Prag. Ein falsches Telegramm, seine Mutter sei krank, holte ihn nach Hause. Er und sein Vater wurden am 24. Oktober 1942 im Konzentrationslager Mauthausen ermordet. Miroslav wurde in Großbritannien Jagdflieger und kam am 7. Juni 1944 bei einem Absturz ums Leben, am Tag nach der Landung in der Normandie.
+
+🎁 Bonus: Im April 1942 wohnte der Fallschirmspringer Josef Valčík etwa zehn Tage hier und brachte einen Schäferhund namens Moula und einen Kanarienvogel mit. Die Tafel nennt den 18. Juni als Maries Todestag, verhaftet wurde hier aber schon am 17. Seit 2018 heißt eine Straße in Vysočany Moravcových, nach der ganzen Familie.`,
     },
   },
 ];

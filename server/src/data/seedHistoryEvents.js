@@ -68551,10 +68551,10 @@ export const historyEvents = [
       {
         "slug": "zamek-panenske-brezany",
         "relation": {
-          "en": "From spring 1942 Heydrich lived here with his family",
-          "cz": "Od jara 1942 tu Heydrich bydlel s rodinou",
-          "zh": "从1942年春天起，海德里希一家就住在这里",
-          "de": "Ab Frühjahr 1942 wohnte Heydrich hier mit seiner Familie"
+          "en": "K. H. Frank lived here. From spring 1942 Heydrich lived in the Lower Castle in the same village. Today there is a memorial here",
+          "cz": "Bydlel tu K. H. Frank. Heydrich od jara 1942 bydlel v Dolním zámku ve stejné obci. Dnes je tu památník",
+          "zh": "弗兰克住在这里。从1942年春天起，海德里希住在同村的下城堡。这里现在是纪念馆",
+          "de": "Hier wohnte K. H. Frank. Heydrich wohnte ab Frühjahr 1942 im Unteren Schloss im selben Dorf. Heute ist hier eine Gedenkstätte"
         }
       }
     ],
@@ -69538,6 +69538,160 @@ export const historyEvents = [
       }
     ],
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Assassination_of_Reinhard_Heydrich",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-families-who-hid-them-1942",
+    "images": [
+      "/history/the-families-who-hid-them-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1942年4月。左边是莫拉夫佐娃家的厨房，库比什和瓦尔奇克在吃早饭，旁边是瓦尔奇克的狼狗和金丝雀。右边是布拉格北边的公路，库比什和加布奇克向海德里希的车脱帽行礼。",
+        "en": "April 1942. Left, the Moravec family’s kitchen: Kubiš and Valčík at breakfast, with Valčík’s German shepherd and canary. Right, the road north of Prague: Kubiš and Gabčík raise their hats to Heydrich’s car.",
+        "cz": "Duben 1942. Vlevo kuchyně u Moravcových: snídají Kubiš a Valčík, s nimi Valčíkův německý ovčák a kanárek. Vpravo silnice na sever od Prahy: Kubiš a Gabčík smekají před Heydrichovým autem.",
+        "de": "April 1942. Links die Küche der Familie Moravec: Kubiš und Valčík beim Frühstück, mit Valčíks Schäferhund und Kanarienvogel. Rechts die Straße nördlich von Prag: Kubiš und Gabčík ziehen vor Heydrichs Wagen den Hut."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.05,
+    "year": {
+      "en": "January – May 1942",
+      "cz": "leden – květen 1942",
+      "zh": "1942年1月—5月",
+      "de": "Januar – Mai 1942"
+    },
+    "title": {
+      "en": "The Families Who Hid Them",
+      "cz": "Rodiny, které je ukrývaly",
+      "zh": "藏人的人家",
+      "de": "Die Familien, die sie versteckten"
+    },
+    "hookLine": {
+      "en": "Say the password, and the neighbour hands you the key to the flat.",
+      "cz": "Stačí říct heslo a sousedka vám vydá klíče od bytu.",
+      "zh": "说对了暗号，邻居就把钥匙交给你。",
+      "de": "Wer die Parole kennt, bekommt von der Nachbarin den Wohnungsschlüssel."
+    },
+    "summary": {
+      "zh": "布拉格，日什科夫，比斯库普佐瓦街。[[link:operation-anthropoid-1941]]教师扬·泽伦卡[[/link]]住在4号，玛丽·莫拉夫佐娃住在街对面的7号。她四十三岁，丈夫在铁路上工作，大儿子在英国的空军里，她自己做过红十字会的志愿护士。\n\n1942年1月，有人来问她，能不能让几个人借住一阵。她答应了。来的是从英国跳伞回来的士兵。她给他们洗衣服，做饭，找吃的，小儿子弗拉斯季米尔替他们送信。邻居玛丽·什平科娃后来说：\n\n[[quote:0]]\n\n约瑟夫·瓦尔奇克和加布奇克、库比什坐的是同一架飞机。4月初，他搬来住了十来天，还带着一条叫莫乌拉的狼狗和一只金丝雀。[[b]]对一个躲藏的人来说，行李有点多。[[/b]]\n\n利贝涅的肉铺和面包房匀出吃的，城外的索科尔朋友也往城里送。有个女邻居包下了洗衣和熨烫。帮忙的人能猜出一些，但两个伞兵不说自己来干什么。从一开始就知道的，只有泽伦卡。\n\n泽伦卡经常不在家。侄女记得，他的太太每周去民族大街的咖啡馆打一次桥牌，心里怀疑丈夫在外面有人。\n\n加布奇克倒真的认识了一个人。在电车上，他向下班回家的安娜·马利诺娃搭话，自称兹德涅克·维斯科奇尔。两人常出去散步，后来他告诉她，自己是伞兵。在她家过夜的时候，他枕头下面总压着一把上了膛的手枪。\n\n泽伦卡还找到一个从前的学生。弗兰蒂谢克·沙法日克在布拉格城堡做工，看得见海德里希几点来，几点走，坐哪辆车。他在小城广场的人行道上，把这些讲给两个伞兵听。后来他改写纸条，走到莱滕斯卡街2号，敲左边第一扇窗。窗户打开，一个女人接过信封，谁也不说话。\n\n复活节以后，海德里希一家搬到了布拉格北边的帕内内斯凯布热扎尼。两个伞兵就去那里的公路边，坐在沟里等，一连等了十二天。海德里希的车开过来，他们就站起来，举起帽子，深深鞠一躬。[[b]]有时候，海德里希还会客气地回礼。[[/b]]\n\n到了5月，抵抗组织里有人猜到了他们的任务。5月9日，在霍莱绍维采没有灯光的街上，抵抗运动的领导人弗拉基米尔·克拉伊纳劝他们放弃。两人不肯承认有这回事。索科尔的一位领导人也反对，泽伦卡对他说：“你不一定要同意。那就别挡路。”\n\n5月12日凌晨，一部秘密电台向伦敦发出一封电报。里面的S.和V.，是两人假名字的首字母：\n\n[[quote:1]]\n\n也是在5月12日，库比什给比尔森的一个姑娘写了封信。她叫玛丽，把地址写在了一本廉价小说里：\n\n[[quote:2]]\n\n他想收到她的回信，却不能告诉她往哪儿寄。[[b]]发电报的人也在等回信。伦敦始终没有给出明确的答复。[[/b]]",
+      "en": "Biskupcova Street, in Žižkov. [[link:operation-anthropoid-1941]]The teacher Jan Zelenka[[/link]] lived at number 4, and Marie Moravcová across the street at number 7. She was forty-three. Her husband worked for the railways, her elder son was in the air force in Britain, and she herself had been a volunteer nurse with the Red Cross.\n\nIn January 1942 someone asked her whether she could put up a few people for a while. She said yes. They were soldiers who had come from Britain by parachute. She washed for them, cooked for them and found them food, and her younger son Vlastimil carried their messages. Her neighbour Marie Špinková said later:\n\n[[quote:0]]\n\nJosef Valčík had come on the same plane as Gabčík and Kubiš. At the beginning of April he moved in for about ten days, and brought a German shepherd called Moula and a canary. [[b]]For a man in hiding, it was rather a lot of luggage.[[/b]]\n\nA butcher and a baker in Libeň found food for them, and Sokol friends outside the city sent more. A woman who lived nearby took over the washing and ironing. The helpers could guess a good deal, but the two parachutists did not say what they had come to do. Only Zelenka had known from the start.\n\nZelenka was very often out. His niece remembered that his wife played bridge once a week at a café on Národní Street, and suspected that he was seeing another woman.\n\nGabčík really had met someone. On a tram he began talking to Anna Malinová, who was on her way home from work, and introduced himself as Zdeněk Vyskočil. They went for walks together, and in time he told her that he was a parachutist. When he slept at her flat, he always had a loaded pistol under his pillow.\n\nZelenka also looked up a former pupil. František Šafařík worked at Prague Castle, and could see when Heydrich came, when he left and in which car. He told the two men all this on the pavement of Malostranské Square. Later he wrote it on slips of paper, walked to 2 Letenská Street and knocked on the first window from the left. The window opened, a woman took the envelope, and nobody said a word.\n\nAfter Easter Heydrich and his family moved to Panenské Břežany, north of Prague. The two parachutists went there and sat in the ditch beside the road, for twelve days. When Heydrich’s car came by, they stood up, raised their hats and made a deep bow. [[b]]Sometimes Heydrich politely returned the greeting.[[/b]]\n\nBy May some people in the resistance had guessed what they were there for. On 9 May, in the unlit streets of Holešovice, one of its leaders, Vladimír Krajina, tried to talk them out of it. They would not admit that there was anything to talk about. A leader of Sokol was against it too. Zelenka told him: “You don’t have to agree. But then get out of the way.”\n\nIn the early hours of 12 May a secret radio sent a telegram to London. S. and V. are the initials of the two men’s false names:\n\n[[quote:1]]\n\nA letter from Kubiš carries the same date, 12 May. It went to a girl in Plzeň called Marie, who had written her address in a cheap novel:\n\n[[quote:2]]\n\nHe wanted her to write back, and could not tell her where to. [[b]]The people who had sent the telegram were waiting for an answer as well. London never gave them a clear one.[[/b]]",
+      "cz": "Biskupcova ulice na Žižkově. [[link:operation-anthropoid-1941]]Učitel Jan Zelenka[[/link]] bydlel v čísle 4, Marie Moravcová přes ulici v čísle 7. Bylo jí třiačtyřicet. Manžel pracoval u dráhy, starší syn byl u letectva v Británii a ona sama bývala dobrovolnou sestrou Červeného kříže.\n\nV lednu 1942 se jí někdo zeptal, jestli by u sebe na čas nenechala pár lidí. Souhlasila. Byli to vojáci, kteří přiletěli z Británie a seskočili padákem. Prala jim, vařila, sháněla jídlo a mladší syn Vlastimil nosil jejich vzkazy. Sousedka Marie Špinková později vypověděla:\n\n[[quote:0]]\n\nJosef Valčík přiletěl stejným letadlem jako Gabčík a Kubiš. Začátkem dubna se nastěhoval asi na deset dní a přivedl si německého ovčáka Moulu a kanárka. [[b]]Na člověka, který se skrývá, to bylo zavazadel docela dost.[[/b]]\n\nŘezník a pekař z Libně pro ně měli jídlo a další posílali sokolští přátelé z venkova. Jedna žena ze sousedství si vzala na starost praní a žehlení. Pomocníci mohli leccos tušit, ale oba parašutisté neříkali, proč přišli. Od samého začátku to věděl jen Zelenka.\n\nZelenka býval velmi často pryč. Jeho neteř vzpomínala, že teta chodila jednou týdně do kavárny na Národní třídě hrát bridge a podezírala ho, že má někde jinou ženu.\n\nGabčík se opravdu s někým seznámil. V tramvaji oslovil Annu Malinovou, která se vracela z práce, a představil se jako Zdeněk Vyskočil. Chodili spolu na procházky a časem se jí svěřil, že je parašutista. Když u ní spal, měl pod polštářem vždycky nabitou pistoli.\n\nZelenka vyhledal i jednoho bývalého žáka. František Šafařík pracoval na Pražském hradě a viděl, kdy Heydrich přijíždí, kdy odjíždí a jakým autem. Na chodníku na Malostranském náměstí to oběma parašutistům všechno pověděl. Později to psal na papírky, došel do Letenské ulice číslo 2 a zaklepal na první okno zleva. Okno se otevřelo, žena si vzala obálku a nikdo neřekl ani slovo.\n\nPo Velikonocích se Heydrich s rodinou přestěhoval do Panenských Břežan na sever od Prahy. Oba parašutisté tam jezdili a sedávali v příkopu u silnice, dvanáct dní. Když Heydrichovo auto projíždělo, vstali, zvedli klobouk a hluboce se uklonili. [[b]]Heydrich jim někdy přátelsky odpověděl.[[/b]]\n\nV květnu už někteří lidé v odboji tušili, jaký mají úkol. 9. května se jim to v neosvětlených holešovických ulicích pokoušel rozmluvit jeden z jeho představitelů, Vladimír Krajina. Nechtěli přiznat, že je vůbec co rozmlouvat. Proti byl i jeden z vedoucích činovníků Sokola. Zelenka mu řekl: „Souhlasit nemusíš. V tom případě se ale kliď z cesty.“\n\nV noci na 12. května odeslala tajná vysílačka do Londýna depeši. S. a V. jsou začáteční písmena jejich falešných příjmení:\n\n[[quote:1]]\n\nStejné datum, 12. května, nese i jeden Kubišův dopis. Psal ho Marii, dívce z Plzně, která mu napsala adresu do levného románu:\n\n[[quote:2]]\n\nChtěl, aby mu odepsala, a nemohl jí říct kam. [[b]]Na odpověď čekali i ti, kdo poslali depeši. Jasnou odpověď z Londýna nikdy nedostali.[[/b]]",
+      "de": "Die Biskupcova-Straße in Žižkov. [[link:operation-anthropoid-1941]]Der Lehrer Jan Zelenka[[/link]] wohnte in Nummer 4, Marie Moravcová gegenüber in Nummer 7. Sie war dreiundvierzig. Ihr Mann arbeitete bei der Eisenbahn, ihr älterer Sohn war bei der Luftwaffe in Großbritannien, und sie selbst war freiwillige Rotkreuzschwester gewesen.\n\nIm Januar 1942 fragte sie jemand, ob sie für eine Weile ein paar Leute aufnehmen könne. Sie sagte ja. Es waren Soldaten, die aus Großbritannien gekommen und mit dem Fallschirm abgesprungen waren. Sie wusch für sie, kochte und besorgte Essen, und ihr jüngerer Sohn Vlastimil überbrachte ihre Nachrichten. Die Nachbarin Marie Špinková sagte später aus:\n\n[[quote:0]]\n\nJosef Valčík war mit demselben Flugzeug gekommen wie Gabčík und Kubiš. Anfang April zog er für etwa zehn Tage ein und brachte einen Schäferhund namens Moula und einen Kanarienvogel mit. [[b]]Für einen Mann, der sich versteckt, war das recht viel Gepäck.[[/b]]\n\nEin Metzger und ein Bäcker aus Libeň hatten Essen für sie übrig, und Sokol-Freunde außerhalb der Stadt schickten mehr. Eine Frau aus der Nachbarschaft übernahm das Waschen und Bügeln. Die Helfer konnten manches ahnen, aber die beiden Fallschirmspringer sagten nicht, wozu sie gekommen waren. Von Anfang an wusste es nur Zelenka.\n\nZelenka war sehr oft nicht zu Hause. Seine Nichte erinnerte sich, dass seine Frau einmal in der Woche in einem Café an der Nationalstraße Bridge spielte und ihn verdächtigte, eine andere zu haben.\n\nGabčík hatte wirklich jemanden kennengelernt. In der Straßenbahn sprach er Anna Malinová an, die von der Arbeit nach Hause fuhr, und stellte sich als Zdeněk Vyskočil vor. Sie gingen zusammen spazieren, und mit der Zeit vertraute er ihr an, dass er Fallschirmspringer war. Wenn er bei ihr schlief, lag unter seinem Kissen immer eine geladene Pistole.\n\nZelenka suchte auch einen früheren Schüler auf. František Šafařík arbeitete auf der Prager Burg und sah, wann Heydrich kam, wann er ging und in welchem Wagen. Auf dem Gehweg des Kleinseitner Rings erzählte er den beiden alles. Später schrieb er es auf Zettel, ging zur Letenská-Straße 2 und klopfte an das erste Fenster von links. Das Fenster ging auf, eine Frau nahm den Umschlag, und niemand sagte ein Wort.\n\nNach Ostern zog Heydrich mit seiner Familie nach Panenské Břežany nördlich von Prag. Die beiden Fallschirmspringer fuhren dorthin und saßen im Graben an der Straße, zwölf Tage lang. Wenn Heydrichs Wagen vorbeikam, standen sie auf, hoben den Hut und verbeugten sich tief. [[b]]Manchmal erwiderte Heydrich freundlich den Gruß.[[/b]]\n\nIm Mai ahnten einige im Widerstand, was ihr Auftrag war. Am 9. Mai versuchte einer seiner führenden Männer, Vladimír Krajina, in den unbeleuchteten Straßen von Holešovice, es ihnen auszureden. Sie wollten nicht zugeben, dass es etwas auszureden gab. Auch ein führender Mann des Sokol war dagegen. Zelenka sagte zu ihm: „Du musst nicht einverstanden sein. Aber dann geh aus dem Weg.“\n\nIn der Nacht zum 12. Mai schickte ein geheimer Sender ein Telegramm nach London. S. und V. sind die Anfangsbuchstaben der falschen Nachnamen der beiden:\n\n[[quote:1]]\n\nDasselbe Datum, der 12. Mai, steht auf einem Brief von Kubiš. Er schrieb an Marie, ein Mädchen in Pilsen, das ihm seine Adresse in einen Groschenroman geschrieben hatte:\n\n[[quote:2]]\n\nEr wollte, dass sie ihm antwortete, und konnte ihr nicht sagen, wohin. [[b]]Auf Antwort warteten auch die, die das Telegramm geschickt hatten. Eine klare Antwort aus London bekamen sie nie.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I know that it was mostly Valčík and Kubiš who lived at Mrs Moravcová’s. Now and then as many as five parachutists met in the flat, and sometimes they all slept there. Mrs Moravcová washed and cooked for them, and I helped her. When she was not at home, I gave them the keys to the flat if they knew the password. They called Mrs Moravcová “mum”.",
+          "cz": "Vím, že u paní Moravcové bydlil ponejvíce Valčík a Kubiš, občas se v bytě sešlo až pět parašutistů, někdy tam i přespávali všichni. Paní Moravcová pro ně prala a vařila, v čemž jsem jí pomáhala. Když nebyla doma, vydávala jsem jim na heslo klíče od bytu. Paní Moravcovou nazývali mamino.",
+          "zh": "我知道，在莫拉夫佐娃太太家住得最多的是瓦尔奇克和库比什。有时候，屋里能聚到五个伞兵，有几次全都在那儿过夜。莫拉夫佐娃太太给他们洗衣服，做饭，我也帮忙。她不在家的时候，他们说出暗号，我就把钥匙交给他们。他们管莫拉夫佐娃太太叫妈妈。",
+          "de": "Ich weiß, dass bei Frau Moravcová meistens Valčík und Kubiš wohnten. Manchmal kamen in der Wohnung bis zu fünf Fallschirmspringer zusammen, und mitunter schliefen sie alle dort. Frau Moravcová wusch und kochte für sie, und ich half ihr dabei. Wenn sie nicht zu Hause war, gab ich ihnen auf die Parole hin die Wohnungsschlüssel. Sie nannten Frau Moravcová Mama."
+        },
+        "attribution": {
+          "en": "Marie Špinková, testimony, September 1945",
+          "cz": "Marie Špinková, výpověď, září 1945",
+          "zh": "玛丽·什平科娃，证词，1945年9月",
+          "de": "Marie Špinková, Aussage, September 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "From the preparations that S. and V. are making we conclude, although they persist in saying nothing, that they are planning to assassinate H. This assassination would probably be of no help to the Allies, and for our nation it would have incalculable consequences. […] it would cost thousands more lives […] We therefore ask you to give the order, through SILVER, that the assassination is not to take place. Delay is dangerous, send the order at once.",
+          "cz": "Z příprav, které konají S. a V., usuzujeme přes jejich trvalé mlčení, že chystají atentát na H. Tento atentát by asi v ničem neprospěl spojencům a pro náš národ by měl nedozírné následky. […] vyžádal by si tisíce dalších životů […] Prosíme proto, abyste přes SILVER dali příkaz, aby atentát nebyl podniknut. Nebezpečí z prodlení, dejte příkaz obratem.",
+          "zh": "S.和V.一直不肯说，但从他们的准备来看，我们断定，他们打算刺杀H.。这次刺杀对盟国大概毫无帮助，对我们民族却会有无法估量的后果……会再夺去几千条生命……因此我们请求你们，通过“白银”小组下令，不要进行这次刺杀。拖延就有危险，请立即下令。",
+          "de": "Aus den Vorbereitungen, die S. und V. treffen, schließen wir trotz ihres beharrlichen Schweigens, dass sie ein Attentat auf H. planen. Dieses Attentat würde den Alliierten wahrscheinlich in nichts nützen und hätte für unser Volk unabsehbare Folgen. […] es würde Tausende weitere Leben kosten […] Wir bitten Sie deshalb, über SILVER den Befehl zu geben, dass das Attentat nicht ausgeführt wird. Gefahr im Verzug, geben Sie den Befehl umgehend."
+        },
+        "attribution": {
+          "en": "Telegram from the resistance at home to London, 12 May 1942",
+          "cz": "Depeše domácího odboje do Londýna, 12. května 1942",
+          "zh": "国内抵抗组织发给伦敦的电报，1942年5月12日",
+          "de": "Telegramm des Widerstands in der Heimat nach London, 12. Mai 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "I thought of you every day, but I could not write to you, because the novel in which you wrote your address for me was borrowed without permission by one of my friends, who took it with him to Moravia. I had to wait until he came back.",
+          "cz": "Myslel jsem na Vás každý den, ale nemohl jsem Vám psát, neboť ten rodokaps, do kterého jste mi napsala Vaší adresu, si vypůjčil bez dovolení jeden z mých kamarádů a odjel s ním na Moravu. Musel jsem čekat, až se vrátí.",
+          "zh": "我每天都想着您，却没法给您写信。您把地址写在那本小说里，可我的一个伙伴没打招呼就把书借走，带到摩拉维亚去了。我只好等他回来。",
+          "de": "Ich habe jeden Tag an Sie gedacht, konnte Ihnen aber nicht schreiben, denn den Roman, in den Sie mir Ihre Adresse geschrieben hatten, hat sich einer meiner Kameraden ohne Erlaubnis ausgeliehen und ist damit nach Mähren gefahren. Ich musste warten, bis er zurückkam."
+        },
+        "attribution": {
+          "en": "Jan Kubiš to Marie Žilanová, 12 May 1942",
+          "cz": "Jan Kubiš Marii Žilanové, 12. května 1942",
+          "zh": "扬·库比什写给玛丽·日拉诺娃，1942年5月12日",
+          "de": "Jan Kubiš an Marie Žilanová, 12. Mai 1942"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pametni-deska-biskupcova-7",
+        "relation": {
+          "en": "Marie Moravcová and her family lived here. A plaque carries their names",
+          "cz": "Bydlela tu Marie Moravcová s rodinou. Jejich jména nese pamětní deska",
+          "zh": "玛丽·莫拉夫佐娃一家住在这里，纪念牌上有他们的名字",
+          "de": "Hier wohnte Marie Moravcová mit ihrer Familie. Eine Tafel trägt ihre Namen"
+        }
+      },
+      {
+        "slug": "pametni-deska-biskupcova-4",
+        "relation": {
+          "en": "Zelenka lived here, across the street from Marie Moravcová",
+          "cz": "Bydlel tu Zelenka, přes ulici od Marie Moravcové",
+          "zh": "泽伦卡住在这里，和莫拉夫佐娃家隔街相望",
+          "de": "Hier wohnte Zelenka, gegenüber von Marie Moravcová"
+        }
+      },
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "František Šafařík worked here and noted when Heydrich came and went",
+          "cz": "Pracoval tu František Šafařík a sledoval, kdy Heydrich přijíždí a odjíždí",
+          "zh": "沙法日克在这里做工，记下海德里希几点来，几点走",
+          "de": "Hier arbeitete František Šafařík und merkte sich, wann Heydrich kam und ging"
+        }
+      },
+      {
+        "slug": "malostranske-namesti",
+        "relation": {
+          "en": "On the pavement here Šafařík told the two parachutists what he had seen",
+          "cz": "Tady na chodníku pověděl Šafařík oběma parašutistům, co viděl",
+          "zh": "沙法日克就在这里的人行道上，把看到的讲给两个伞兵听",
+          "de": "Hier auf dem Gehweg erzählte Šafařík den beiden Fallschirmspringern, was er gesehen hatte"
+        }
+      },
+      {
+        "slug": "zamek-panenske-brezany",
+        "relation": {
+          "en": "Heydrich moved into the Lower Castle in this village. The parachutists watched the road that he took to Prague",
+          "cz": "V této obci se Heydrich nastěhoval do Dolního zámku. Parašutisté sledovali silnici, po které jezdil do Prahy",
+          "zh": "海德里希搬进了同村的下城堡，伞兵守在他去布拉格的公路边",
+          "de": "In diesem Dorf zog Heydrich in das Untere Schloss. Die Fallschirmspringer beobachteten die Straße, auf der er nach Prag fuhr"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Marie_Moravcov%C3%A1",
     "referenceMaps": {
       "links": [
         {

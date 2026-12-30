@@ -43,7 +43,7 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   little_eiffel: ['the-exhibition-without-the-germans-1891'],
   // The resistance at home. Add 28 October and 17 November 1939, and later cards of the era, when they are written.
   into_battle: ['the-list-in-the-briefcase-1939', 'read-it-and-pass-it-on-1939', 'empty-trams-1939', 'work-as-usual-1939', 'dont-look-back-1939', 'nine-1939', 'only-an-ox-would-believe-it-1941', 'work-slowly-1941', 'the-butcher-arrives-1941', 'sugar-and-the-whip-1941', 'a-coat-for-the-front-1941'],
-  operation_anthropoid: ['operation-anthropoid-1941'],
+  operation_anthropoid: ['operation-anthropoid-1941', 'the-families-who-hid-them-1942'],
   // The children's trains (user's call 2026-12-29). Add the deportations of 1941 and after when those events exist.
   never_forget: ['going-on-a-trip-1939', 'princesses-with-a-golden-star-1941', 'the-neighbours-taken-away-1941', 'terezin-1941'],
 };

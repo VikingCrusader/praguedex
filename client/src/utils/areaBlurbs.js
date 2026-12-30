@@ -368,7 +368,7 @@ export const AREA_BLURBS = {
     'Kobylisy': {
       en: 'An ordinary neighbourhood of flats on the heights of Prague 8, and the site of the 1942 executions at the Kobylisy shooting range.',
       cz: 'Obyčejná čtvrť činžáků na výšinách Prahy 8 a místo poprav na kobyliské střelnici v roce 1942.',
-      zh: '8区高地上一片普通的公寓街区，也是1942年科贝利西射击场处决发生的地方。',
+      zh: '8区高地上一片普通的公寓街区，也是1942年科比利西射击场处决发生的地方。',
       de: 'Ein gewöhnliches Wohnviertel auf den Höhen von Prag 8 und der Ort der Hinrichtungen von 1942 am Schießplatz Kobylisy.',
     },
     'Prosek': {

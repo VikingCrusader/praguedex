@@ -241,7 +241,7 @@ describe('evaluateAchievements', () => {
   });
 
   test('operation_anthropoid needs all its places', () => {
-    const all = ["kostel-svateho-vaclava-nehvizdy", "pametni-deska-biskupcova-4", "pametni-deska-biskupcova-7", "heydrich-assassination-site", "cathedral-cyril-methodius", "petschek-palace-1782567720752", "-1782584125681", "pankrc-prison-1782564726175", "zamek-panenske-brezany"];
+    const all = ["kostel-svateho-vaclava-nehvizdy", "pametni-deska-biskupcova-4", "pametni-deska-biskupcova-7", "heydrich-assassination-site", "divka-s-kolem", "cathedral-cyril-methodius", "petschek-palace-1782567720752", "-1782584125681", "pankrc-prison-1782564726175", "zamek-panenske-brezany"];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('operation_anthropoid');
     expect(ids(all.slice(1))).not.toContain('operation_anthropoid');
@@ -311,7 +311,7 @@ describe('evaluateAchievements', () => {
   });
 
   test('eighty_two_children needs all five Lidice places', () => {
-    const all = ['lidice', 'pamatnik-detskych-obeti-valky', 'hromadny-hrob-lidice', 'muzeum-pamatniku-lidice', 'pamatnik-lidickych-zen-zena-s-ruzi'];
+    const all = ['pamatnik-detskych-obeti-valky', 'hromadny-hrob-lidice', 'muzeum-pamatniku-lidice', 'pamatnik-lidickych-zen-zena-s-ruzi', 'lidice'];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('eighty_two_children');
     expect(ids(all.slice(0, -1))).not.toContain('eighty_two_children');

@@ -38,16 +38,24 @@ Einige wenige kamen rechtzeitig heraus. 1939 organisierte Nicholas Winton, ein j
   eighty_two_children: {
     en: `After Reinhard Heydrich was assassinated, the Nazis chose Lidice for revenge on the strength of a false lead. On 10 June 1942 the village's men were shot, its women sent to Ravensbrück, and the village itself burned and levelled.
 
-Of the children, a few judged suitable for "Germanisation" were handed to German families. Eighty-two were taken to Chełmno in Poland and gassed in the back of a truck. The sculptor Marie Uchytilová spent the last two decades of her life modelling them in bronze, one by one.`,
+Of the children, a few judged suitable for "Germanisation" were handed to German families. Eighty-two were taken to Chełmno in Poland and gassed in the back of a truck. The sculptor Marie Uchytilová spent the last two decades of her life modelling them in bronze, one by one.
+
+In many countries children celebrate Children’s Day on 1 June. The children of Lidice are often named as one of the reasons for it.`,
     cz: `Po atentátu na Reinharda Heydricha si nacisté na základě falešné stopy vybrali k odvetě Lidice. Desátého června 1942 byli zdejší muži zastřeleni, ženy odvezeny do Ravensbrücku a obec vypálena a srovnána se zemí.
 
-Několik dětí uznaných za „vhodné k poněmčení“ dostaly německé rodiny. Dvaaosmdesát jich bylo odvezeno do polského Chełmna a zavražděno plynem v nákladním autě. Sochařka Marie Uchytilová je pak dvě poslední desetiletí svého života modelovala do bronzu, jedno po druhém.`,
+Několik dětí uznaných za „vhodné k poněmčení“ dostaly německé rodiny. Dvaaosmdesát jich bylo odvezeno do polského Chełmna a zavražděno plynem v nákladním autě. Sochařka Marie Uchytilová je pak dvě poslední desetiletí svého života modelovala do bronzu, jedno po druhém.
+
+V mnoha zemích slaví děti 1. června Den dětí. Mezi důvody jeho vzniku se často uvádějí právě lidické děti.`,
     zh: `海德里希遇刺后，纳粹凭一条错误的线索选中了利迪策来报复。1942年6月10日，村里的男人被枪杀，女人被送进拉文斯布吕克集中营，村子被烧毁、推平。
 
-孩子里，有几个被认为“适合德意志化”，交给了德国家庭。另外八十二个被送到波兰的海乌姆诺，在卡车车厢里被毒气杀害。雕塑家玛丽·乌希蒂洛娃用生命的最后二十年，把他们一个一个塑成了铜像。`,
+孩子里，有几个被认为“适合德意志化”，交给了德国家庭。另外八十二个被送到波兰的海乌姆诺，在卡车车厢里被毒气杀害。雕塑家玛丽·乌希蒂洛娃用生命的最后二十年，把他们一个一个塑成了铜像。
+
+许多国家的孩子在6月1日过儿童节。说到这个节日的来历，人们常常会提起利迪策的这些孩子。`,
     de: `Nach dem Attentat auf Reinhard Heydrich wählten die Nazis aufgrund einer falschen Spur Lidice für ihre Rache. Am 10. Juni 1942 wurden die Männer des Dorfes erschossen, die Frauen nach Ravensbrück gebracht und das Dorf selbst niedergebrannt und dem Erdboden gleichgemacht.
 
-Von den Kindern wurden einige, die man für „eindeutschungsfähig“ hielt, deutschen Familien übergeben. Zweiundachtzig wurden nach Chełmno in Polen gebracht und im Laderaum eines Lastwagens vergast. Die Bildhauerin Marie Uchytilová verbrachte die letzten zwei Jahrzehnte ihres Lebens damit, sie in Bronze zu modellieren, eines nach dem anderen.`,
+Von den Kindern wurden einige, die man für „eindeutschungsfähig“ hielt, deutschen Familien übergeben. Zweiundachtzig wurden nach Chełmno in Polen gebracht und im Laderaum eines Lastwagens vergast. Die Bildhauerin Marie Uchytilová verbrachte die letzten zwei Jahrzehnte ihres Lebens damit, sie in Bronze zu modellieren, eines nach dem anderen.
+
+In vielen Ländern feiern Kinder am 1. Juni den Kindertag. Als einer der Gründe dafür werden oft die Kinder von Lidice genannt.`,
   },
 
   children_of_prague: {

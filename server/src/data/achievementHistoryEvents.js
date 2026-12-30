@@ -42,8 +42,9 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   children_of_prague: ['we-dont-know-why-1914', 'home-before-the-leaves-fall-1914', 'children-of-prague-1915', 'czechs-on-both-sides-1917', 'the-war-is-over-1918'],
   little_eiffel: ['the-exhibition-without-the-germans-1891'],
   // The resistance at home. Add 28 October and 17 November 1939, and later cards of the era, when they are written.
-  into_battle: ['the-list-in-the-briefcase-1939', 'read-it-and-pass-it-on-1939', 'empty-trams-1939', 'work-as-usual-1939', 'dont-look-back-1939', 'nine-1939', 'only-an-ox-would-believe-it-1941', 'work-slowly-1941', 'the-butcher-arrives-1941', 'sugar-and-the-whip-1941', 'a-coat-for-the-front-1941'],
-  operation_anthropoid: ['operation-anthropoid-1941', 'the-families-who-hid-them-1942'],
+  into_battle: ['the-list-in-the-briefcase-1939', 'read-it-and-pass-it-on-1939', 'empty-trams-1939', 'work-as-usual-1939', 'dont-look-back-1939', 'nine-1939', 'only-an-ox-would-believe-it-1941', 'work-slowly-1941', 'the-butcher-arrives-1941', 'sugar-and-the-whip-1941', 'a-coat-for-the-front-1941', 'a-toast-to-the-weather-1943'],
+  operation_anthropoid: ['operation-anthropoid-1941', 'the-families-who-hid-them-1942', 'the-bend-1942', 'ten-million-crowns-1942', 'the-village-that-vanished-1942', 'when-will-i-be-shot-1942', 'seven-hours-1942', 'i-shall-live-a-little-longer-1942'],
+  eighty_two_children: ['the-village-that-vanished-1942'],
   // The children's trains (user's call 2026-12-29). Add the deportations of 1941 and after when those events exist.
   never_forget: ['going-on-a-trip-1939', 'princesses-with-a-golden-star-1941', 'the-neighbours-taken-away-1941', 'terezin-1941'],
 };

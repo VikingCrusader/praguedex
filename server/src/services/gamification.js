@@ -444,6 +444,7 @@ const ANTHROPOID_SLUGS = [
   "pametni-deska-biskupcova-4",
   "pametni-deska-biskupcova-7",
   "heydrich-assassination-site",
+  "divka-s-kolem",
   "cathedral-cyril-methodius",
   "petschek-palace-1782567720752",
   "-1782584125681",
@@ -534,8 +535,8 @@ const NEVER_FORGET_SLUGS = [
 ];
 // Eighty-Two Children: Lidice, split out of the above on 2026-11-05.
 const LIDICE_SLUGS = [
-  "lidice", "pamatnik-detskych-obeti-valky", "hromadny-hrob-lidice", "muzeum-pamatniku-lidice",
-  "pamatnik-lidickych-zen-zena-s-ruzi",
+  "pamatnik-detskych-obeti-valky", "hromadny-hrob-lidice", "muzeum-pamatniku-lidice",
+  "pamatnik-lidickych-zen-zena-s-ruzi", "lidice",
 ];
 // Charles IV (user's list, 2026-11-02), in the order he founded them:
 // Emmaus and Our Lady of the Snows (1347), the university (1348),
@@ -1794,10 +1795,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Sedm parašutistů, jedna kostelní krypta a příběh, na který se nesmí zapomenout.",
     flavor_zh: "七名伞兵，一座教堂的地下室，和一段不该被遗忘的故事。",
     flavor_de: "Sieben Fallschirmspringer, eine Kirchengruft und eine Geschichte, die nicht vergessen werden darf.",
-    description: "Check in at these 9 places: Church of St Wenceslas in Nehvizdy, where the paratroopers first found help, Memorial Plaque at 4 Biskupcova Street and Memorial Plaque at 7 Biskupcova Street, for three families who took them in, Reinhard Heydrich Assassination Site, Cathedral of Saints Cyril and Methodius, Petschek Palace, Kobylisy Shooting Range, Pankrác Prison and Panenské Břežany Upper Castle, now a memorial, in the village where Heydrich lived.",
-    description_cz: "Přihlaste se na těchto 9 místech: Kostel svatého Václava v Nehvizdech, kde parašutisté našli první pomoc, Pamětní deska v Biskupcově ulici 4 a Pamětní deska v Biskupcově ulici 7 na tři rodiny, které je ukryly, Místo atentátu na Heydricha, Katedrála sv. Cyrila a Metoděje, Petschkův palác, Památník protifašistického odboje Střelnice Kobylisy, Vazební věznice Praha Pankrác a Horní zámek Panenské Břežany, dnes památník, v obci, kde Heydrich bydlel.",
-    description_zh: "打卡以下9个地点：伞兵最早得到帮助的内赫维兹迪圣瓦茨拉夫堂区教堂、纪念三户收留他们的人家的比斯库普佐瓦街4号纪念牌和7号纪念牌、海德里希暗杀地点、圣西里尔与美多德大教堂、佩切克宫(前布拉格盖世太保总部)、科比利西射击场(反法西斯抵抗运动纪念碑)、潘克拉茨监狱和帕内内斯凯布热扎尼上城堡（今天的纪念馆，海德里希当年就住在这个村子里）。",
-    description_de: "Checke an diesen 9 Orten ein: St.-Wenzels-Kirche in Nehvizdy, wo die Fallschirmspringer zuerst Hilfe fanden, Gedenktafel in der Biskupcova-Straße 4 und Gedenktafel in der Biskupcova-Straße 7 für drei Familien, die sie aufnahmen, Ort des Attentats auf Reinhard Heydrich, Kathedrale St. Kyrill und Method, Petschek-Palais, Schießplatz Kobylisy, Gefängnis Pankrác und Oberes Schloss Panenské Břežany, heute Gedenkstätte, in dem Dorf, in dem Heydrich wohnte.",
+    description: "Check in at these 10 places: Church of St Wenceslas in Nehvizdy, where the paratroopers first found help, Memorial Plaque at 4 Biskupcova Street and Memorial Plaque at 7 Biskupcova Street, for three families who took them in, Reinhard Heydrich Assassination Site, Girl with a Bicycle Memorial, for the fourteen-year-old who fetched a parachutist's bicycle, Cathedral of Saints Cyril and Methodius, Petschek Palace, Kobylisy Shooting Range, Pankrác Prison and Panenské Břežany Upper Castle, now a memorial, in the village where Heydrich lived.",
+    description_cz: "Přihlaste se na těchto 10 místech: Kostel svatého Václava v Nehvizdech, kde parašutisté našli první pomoc, Pamětní deska v Biskupcově ulici 4 a Pamětní deska v Biskupcově ulici 7 na tři rodiny, které je ukryly, Místo atentátu na Heydricha, Dívka s kolem, památník čtrnáctileté dívky, která odvedla kolo jednoho z parašutistů, Katedrála sv. Cyrila a Metoděje, Petschkův palác, Památník protifašistického odboje Střelnice Kobylisy, Vazební věznice Praha Pankrác a Horní zámek Panenské Břežany, dnes památník, v obci, kde Heydrich bydlel.",
+    description_zh: "打卡以下10个地点：伞兵最早得到帮助的内赫维兹迪圣瓦茨拉夫堂区教堂、纪念三户收留他们的人家的比斯库普佐瓦街4号纪念牌和7号纪念牌、海德里希暗杀地点、推自行车的女孩纪念碑（纪念替伞兵推走自行车的十四岁女孩）、圣西里尔与美多德大教堂、佩切克宫(前布拉格盖世太保总部)、科比利西射击场(反法西斯抵抗运动纪念碑)、潘克拉茨监狱和帕内内斯凯布热扎尼上城堡（今天的纪念馆，海德里希当年就住在这个村子里）。",
+    description_de: "Checke an diesen 10 Orten ein: St.-Wenzels-Kirche in Nehvizdy, wo die Fallschirmspringer zuerst Hilfe fanden, Gedenktafel in der Biskupcova-Straße 4 und Gedenktafel in der Biskupcova-Straße 7 für drei Familien, die sie aufnahmen, Ort des Attentats auf Reinhard Heydrich, Denkmal Mädchen mit Fahrrad für die Vierzehnjährige, die das Fahrrad eines Fallschirmspringers holte, Kathedrale St. Kyrill und Method, Petschek-Palais, Schießplatz Kobylisy, Gefängnis Pankrác und Oberes Schloss Panenské Břežany, heute Gedenkstätte, in dem Dorf, in dem Heydrich wohnte.",
     difficulty: "hard",
     check: ({ checkedSlugs }) => ANTHROPOID_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({
@@ -1978,10 +1979,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "10. června 1942 zmizela z mapy jedna vesnice. Dvaaosmdesát jejích dětí se už nevrátilo domů.",
     flavor_zh: "1942年6月10日，一座村庄被从地图上抹去。村里八十二个孩子再也没有回家。",
     flavor_de: "Am 10. Juni 1942 wurde ein Dorf von der Landkarte getilgt. Zweiundachtzig seiner Kinder kamen nie nach Hause.",
-    description: "Check in at these 5 places in Lidice, outside Prague: Lidice, Memorial to the Child Victims of War, Mass Grave of the Lidice Men, Lidice Memorial Museum and Memorial to the Lidice Women (Woman with a Rose).",
-    description_cz: "Přihlaste se na těchto 5 místech v Lidicích mimo Prahu: Lidice, Památník dětských obětí války, Hromadný hrob zavražděných lidických mužů, Muzeum Památníku Lidice a Památník lidických žen (socha Žena s růží).",
-    description_zh: "打卡布拉格以外利迪策的以下5个地点：利迪策、二战儿童受难者纪念碑、利迪策遇难男性集体墓、利迪策纪念馆博物馆和利迪策妇女纪念碑（“持玫瑰的女人”雕像）。",
-    description_de: "Checke an diesen 5 Orten in Lidice ein, außerhalb Prags: Lidice, Denkmal für die Kinderopfer des Krieges, Massengrab der Männer von Lidice, Gedenkmuseum Lidice und Denkmal für die Frauen von Lidice (Frau mit Rose).",
+    description: "Check in at these 5 places in Lidice, outside Prague: Memorial to the Child Victims of War, Mass Grave of the Lidice Men, Lidice Memorial Museum, Memorial to the Lidice Women (Woman with a Rose) and Lidice, the village built again after the war.",
+    description_cz: "Přihlaste se na těchto 5 místech v Lidicích mimo Prahu: Památník dětských obětí války, Hromadný hrob zavražděných lidických mužů, Muzeum Památníku Lidice, Památník lidických žen (socha Žena s růží) a Lidice, obec znovu postavená po válce.",
+    description_zh: "打卡布拉格以外利迪策的以下5个地点：二战儿童受难者纪念碑、利迪策遇难男性集体墓、利迪策纪念馆博物馆、利迪策妇女纪念碑（“持玫瑰的女人”雕像）和战后重建的村子利迪策。",
+    description_de: "Checke an diesen 5 Orten in Lidice ein, außerhalb Prags: Denkmal für die Kinderopfer des Krieges, Massengrab der Männer von Lidice, Gedenkmuseum Lidice, Denkmal für die Frauen von Lidice (Frau mit Rose) und Lidice, das nach dem Krieg neu gebaute Dorf.",
     difficulty: "hard",
     check: ({ checkedSlugs }) => LIDICE_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({

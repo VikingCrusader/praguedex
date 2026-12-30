@@ -312,5 +312,13 @@ export const EVENT_ALIASES = split({
   'the-neighbours-taken-away-1941': '大屠杀|犹太人|罗兹|Holocaust|Shoah|Deportations|Holokaust|Šoa|Transporty|Deportationen',
   'operation-anthropoid-1941': '海德里希|加布奇克|库比什|伞兵|跳伞|Heydrich|Gabčík|Kubiš|parachutists|parašutisté|Fallschirmspringer',
   'the-families-who-hid-them-1942': '类人猿行动|海德里希|加布奇克|库比什|莫拉夫佐娃|伞兵|Anthropoid|Heydrich|Gabčík|Kubiš|Moravcová|parachutists|parašutisté|Fallschirmspringer',
+  'a-toast-to-the-weather-1943': '斯大林格勒|戈林|迈耶|鲁尔|埃森|Göring|Meier|Ruhr|Porúří|Essen|保卢斯|总体战|丘吉尔|短波|收音机|索科洛沃|贝奈斯|马萨里克|赫斯|啤酒|Stalingrad|Paulus|totální válka|total war|totaler Krieg|čerčilka|Churchill|Sokolovo|Beneš|Masaryk|Hess|Lucerna',
+  'the-germans-broke-it-first-1942': '慕尼黑协定|作废|贝奈斯|艾登|马萨里克|哈卡|效忠|阿斯特|Munich|Mnichov|München|oduznání|Beneš|Eden|Masaryk|Hácha|Lucerna|Astor|Gallacher',
+  'i-shall-live-a-little-longer-1942': '普拉明科娃|埃利亚什|马欣|三王|巴拉班|莫拉韦克|科比利西|莱扎基|潘克拉茨|Plamínková|Eliáš|Mašín|Morávek|Tři králové|Kobylisy|Ležáky|Honzáková|Three Kings',
+  'seven-hours-1942': '类人猿行动|教堂|墓室|决战|伞兵|加布奇克|库比什|奥帕尔卡|佩特日克|戈拉兹德|因德日什卡|毛特豪森|Anthropoid|Resslova|krypta|crypt|Krypta|Gabčík|Kubiš|Opálka|Bublík|Valčík|Petřek|Gorazd|Mauthausen|Jindřiška Nováková',
+  'when-will-i-be-shot-1942': '类人猿行动|丘尔达|叛徒|告密|莫拉夫佐娃|泽伦卡|阿佳|盖世太保|Anthropoid|Čurda|traitor|zrádce|Verräter|Moravcová|Zelenka|Aťa|gestapo',
+  'the-village-that-vanished-1942': '类人猿行动|海德里希|利迪策|屠杀|集中营|海乌姆诺|赛德尔|Lidice|Heydrich|massacre|Massaker|Kladno|Ravensbrück|Chełmno|Saidl|Štemberka|Šroubková',
+  'ten-million-crowns-1942': '类人猿行动|海德里希|搜捕|悬赏|情书|万楚拉|因德日什卡|heydrichiáda|Heydrich|Vančura|Jindřiška Nováková|Říha|Maruščáková|Alois Honěk',
+  'the-bend-1942': '类人猿行动|海德里希|刺杀|暗杀|加布奇克|库比什|因德日什卡|Anthropoid|Heydrich|assassination|atentát|Attentat|Gabčík|Kubiš|Jindřiška Nováková',
   'terezin-1941': '特莱西恩施塔特|犹太人|隔都|Theresienstadt|Terezin ghetto|Ghetto Terezín',
 });

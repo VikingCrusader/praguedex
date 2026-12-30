@@ -69595,7 +69595,7 @@ export const historyEvents = [
       "de": "Wer die Parole kennt, bekommt von der Nachbarin den Wohnungsschlüssel."
     },
     "summary": {
-      "zh": "布拉格，日什科夫，比斯库普佐瓦街。[[link:operation-anthropoid-1941]]教师扬·泽伦卡[[/link]]住在4号，玛丽·莫拉夫佐娃住在街对面的7号。她四十三岁，丈夫在铁路上工作，大儿子在英国的空军里，她自己做过红十字会的志愿护士。\n\n1942年1月，有人来问她，能不能让几个人借住一阵。她答应了。来的是从英国跳伞回来的士兵。她给他们洗衣服，做饭，找吃的，小儿子弗拉斯季米尔替他们送信。邻居玛丽·什平科娃后来说：\n\n[[quote:0]]\n\n约瑟夫·瓦尔奇克和加布奇克、库比什坐的是同一架飞机。4月初，他搬来住了十来天，还带着一条叫莫乌拉的狼狗和一只金丝雀。[[b]]对一个躲藏的人来说，行李有点多。[[/b]]\n\n利贝涅的肉铺和面包房匀出吃的，城外的索科尔朋友也往城里送。有个女邻居包下了洗衣和熨烫。帮忙的人能猜出一些，但两个伞兵不说自己来干什么。从一开始就知道的，只有泽伦卡。\n\n泽伦卡经常不在家。侄女记得，他的太太每周去民族大街的咖啡馆打一次桥牌，心里怀疑丈夫在外面有人。\n\n加布奇克倒真的认识了一个人。在电车上，他向下班回家的安娜·马利诺娃搭话，自称兹德涅克·维斯科奇尔。两人常出去散步，后来他告诉她，自己是伞兵。在她家过夜的时候，他枕头下面总压着一把上了膛的手枪。\n\n泽伦卡还找到一个从前的学生。弗兰蒂谢克·沙法日克在布拉格城堡做工，看得见海德里希几点来，几点走，坐哪辆车。他在小城广场的人行道上，把这些讲给两个伞兵听。后来他改写纸条，走到莱滕斯卡街2号，敲左边第一扇窗。窗户打开，一个女人接过信封，谁也不说话。\n\n复活节以后，海德里希一家搬到了布拉格北边的帕内内斯凯布热扎尼。两个伞兵就去那里的公路边，坐在沟里等，一连等了十二天。海德里希的车开过来，他们就站起来，举起帽子，深深鞠一躬。[[b]]有时候，海德里希还会客气地回礼。[[/b]]\n\n到了5月，抵抗组织里有人猜到了他们的任务。5月9日，在霍莱绍维采没有灯光的街上，抵抗运动的领导人弗拉基米尔·克拉伊纳劝他们放弃。两人不肯承认有这回事。索科尔的一位领导人也反对，泽伦卡对他说：“你不一定要同意。那就别挡路。”\n\n5月12日凌晨，一部秘密电台向伦敦发出一封电报。里面的S.和V.，是两人假名字的首字母：\n\n[[quote:1]]\n\n也是在5月12日，库比什给比尔森的一个姑娘写了封信。她叫玛丽，把地址写在了一本廉价小说里：\n\n[[quote:2]]\n\n他想收到她的回信，却不能告诉她往哪儿寄。[[b]]发电报的人也在等回信。伦敦始终没有给出明确的答复。[[/b]]",
+      "zh": "布拉格，日什科夫，比斯库普佐瓦街。[[link:operation-anthropoid-1941]]教师扬·泽伦卡[[/link]]住在4号，玛丽·莫拉夫佐娃住在街对面的7号。她四十三岁，丈夫在铁路上工作，大儿子在英国的空军里，她自己做过红十字会的志愿护士。\n\n1942年1月，有人来问她，能不能让几个人借住一阵。她答应了。来的是从英国跳伞回来的士兵。她给他们洗衣服，做饭，找吃的，小儿子弗拉斯季米尔替他们送信。邻居玛丽·什平科娃后来说：\n\n[[quote:0]]\n\n约瑟夫·瓦尔奇克和加布奇克、库比什坐的是同一架飞机。4月初，他搬来住了十来天，还带着一条叫莫乌拉的狼狗和一只金丝雀。[[b]]对一个躲藏的人来说，行李有点多。[[/b]]\n\n利本的肉铺和面包房匀出吃的，城外的索科尔朋友也往城里送。有个女邻居包下了洗衣和熨烫。帮忙的人能猜出一些，但两个伞兵不说自己来干什么。从一开始就知道的，只有泽伦卡。\n\n泽伦卡经常不在家。侄女记得，他的太太每周去民族大街的咖啡馆打一次桥牌，心里怀疑丈夫在外面有人。\n\n加布奇克倒真的认识了一个人。在电车上，他向下班回家的安娜·马利诺娃搭话，自称兹德涅克·维斯科奇尔。两人常出去散步，后来他告诉她，自己是伞兵。在她家过夜的时候，他枕头下面总压着一把上了膛的手枪。\n\n泽伦卡还找到一个从前的学生。弗兰蒂谢克·沙法日克在布拉格城堡做工，看得见海德里希几点来，几点走，坐哪辆车。他在小城广场的人行道上，把这些讲给两个伞兵听。后来他改写纸条，走到莱滕斯卡街2号，敲左边第一扇窗。窗户打开，一个女人接过信封，谁也不说话。\n\n复活节以后，海德里希一家搬到了布拉格北边的帕内内斯凯布热扎尼。两个伞兵就去那里的公路边，坐在沟里等，一连等了十二天。海德里希的车开过来，他们就站起来，举起帽子，深深鞠一躬。[[b]]有时候，海德里希还会客气地回礼。[[/b]]\n\n到了5月，抵抗组织里有人猜到了他们的任务。5月9日，在霍莱绍维采没有灯光的街上，抵抗运动的领导人弗拉基米尔·克拉伊纳劝他们放弃。两人不肯承认有这回事。索科尔的一位领导人也反对，泽伦卡对他说：“你不一定要同意。那就别挡路。”\n\n5月12日凌晨，一部秘密电台向伦敦发出一封电报。里面的S.和V.，是两人假名字的首字母：\n\n[[quote:1]]\n\n也是在5月12日，库比什给比尔森的一个姑娘写了封信。她叫玛丽，把地址写在了一本廉价小说里：\n\n[[quote:2]]\n\n他想收到她的回信，却不能告诉她往哪儿寄。[[b]]发电报的人也在等回信。伦敦始终没有给出明确的答复。[[/b]]",
       "en": "Biskupcova Street, in Žižkov. [[link:operation-anthropoid-1941]]The teacher Jan Zelenka[[/link]] lived at number 4, and Marie Moravcová across the street at number 7. She was forty-three. Her husband worked for the railways, her elder son was in the air force in Britain, and she herself had been a volunteer nurse with the Red Cross.\n\nIn January 1942 someone asked her whether she could put up a few people for a while. She said yes. They were soldiers who had come from Britain by parachute. She washed for them, cooked for them and found them food, and her younger son Vlastimil carried their messages. Her neighbour Marie Špinková said later:\n\n[[quote:0]]\n\nJosef Valčík had come on the same plane as Gabčík and Kubiš. At the beginning of April he moved in for about ten days, and brought a German shepherd called Moula and a canary. [[b]]For a man in hiding, it was rather a lot of luggage.[[/b]]\n\nA butcher and a baker in Libeň found food for them, and Sokol friends outside the city sent more. A woman who lived nearby took over the washing and ironing. The helpers could guess a good deal, but the two parachutists did not say what they had come to do. Only Zelenka had known from the start.\n\nZelenka was very often out. His niece remembered that his wife played bridge once a week at a café on Národní Street, and suspected that he was seeing another woman.\n\nGabčík really had met someone. On a tram he began talking to Anna Malinová, who was on her way home from work, and introduced himself as Zdeněk Vyskočil. They went for walks together, and in time he told her that he was a parachutist. When he slept at her flat, he always had a loaded pistol under his pillow.\n\nZelenka also looked up a former pupil. František Šafařík worked at Prague Castle, and could see when Heydrich came, when he left and in which car. He told the two men all this on the pavement of Malostranské Square. Later he wrote it on slips of paper, walked to 2 Letenská Street and knocked on the first window from the left. The window opened, a woman took the envelope, and nobody said a word.\n\nAfter Easter Heydrich and his family moved to Panenské Břežany, north of Prague. The two parachutists went there and sat in the ditch beside the road, for twelve days. When Heydrich’s car came by, they stood up, raised their hats and made a deep bow. [[b]]Sometimes Heydrich politely returned the greeting.[[/b]]\n\nBy May some people in the resistance had guessed what they were there for. On 9 May, in the unlit streets of Holešovice, one of its leaders, Vladimír Krajina, tried to talk them out of it. They would not admit that there was anything to talk about. A leader of Sokol was against it too. Zelenka told him: “You don’t have to agree. But then get out of the way.”\n\nIn the early hours of 12 May a secret radio sent a telegram to London. S. and V. are the initials of the two men’s false names:\n\n[[quote:1]]\n\nA letter from Kubiš carries the same date, 12 May. It went to a girl in Plzeň called Marie, who had written her address in a cheap novel:\n\n[[quote:2]]\n\nHe wanted her to write back, and could not tell her where to. [[b]]The people who had sent the telegram were waiting for an answer as well. London never gave them a clear one.[[/b]]",
       "cz": "Biskupcova ulice na Žižkově. [[link:operation-anthropoid-1941]]Učitel Jan Zelenka[[/link]] bydlel v čísle 4, Marie Moravcová přes ulici v čísle 7. Bylo jí třiačtyřicet. Manžel pracoval u dráhy, starší syn byl u letectva v Británii a ona sama bývala dobrovolnou sestrou Červeného kříže.\n\nV lednu 1942 se jí někdo zeptal, jestli by u sebe na čas nenechala pár lidí. Souhlasila. Byli to vojáci, kteří přiletěli z Británie a seskočili padákem. Prala jim, vařila, sháněla jídlo a mladší syn Vlastimil nosil jejich vzkazy. Sousedka Marie Špinková později vypověděla:\n\n[[quote:0]]\n\nJosef Valčík přiletěl stejným letadlem jako Gabčík a Kubiš. Začátkem dubna se nastěhoval asi na deset dní a přivedl si německého ovčáka Moulu a kanárka. [[b]]Na člověka, který se skrývá, to bylo zavazadel docela dost.[[/b]]\n\nŘezník a pekař z Libně pro ně měli jídlo a další posílali sokolští přátelé z venkova. Jedna žena ze sousedství si vzala na starost praní a žehlení. Pomocníci mohli leccos tušit, ale oba parašutisté neříkali, proč přišli. Od samého začátku to věděl jen Zelenka.\n\nZelenka býval velmi často pryč. Jeho neteř vzpomínala, že teta chodila jednou týdně do kavárny na Národní třídě hrát bridge a podezírala ho, že má někde jinou ženu.\n\nGabčík se opravdu s někým seznámil. V tramvaji oslovil Annu Malinovou, která se vracela z práce, a představil se jako Zdeněk Vyskočil. Chodili spolu na procházky a časem se jí svěřil, že je parašutista. Když u ní spal, měl pod polštářem vždycky nabitou pistoli.\n\nZelenka vyhledal i jednoho bývalého žáka. František Šafařík pracoval na Pražském hradě a viděl, kdy Heydrich přijíždí, kdy odjíždí a jakým autem. Na chodníku na Malostranském náměstí to oběma parašutistům všechno pověděl. Později to psal na papírky, došel do Letenské ulice číslo 2 a zaklepal na první okno zleva. Okno se otevřelo, žena si vzala obálku a nikdo neřekl ani slovo.\n\nPo Velikonocích se Heydrich s rodinou přestěhoval do Panenských Břežan na sever od Prahy. Oba parašutisté tam jezdili a sedávali v příkopu u silnice, dvanáct dní. Když Heydrichovo auto projíždělo, vstali, zvedli klobouk a hluboce se uklonili. [[b]]Heydrich jim někdy přátelsky odpověděl.[[/b]]\n\nV květnu už někteří lidé v odboji tušili, jaký mají úkol. 9. května se jim to v neosvětlených holešovických ulicích pokoušel rozmluvit jeden z jeho představitelů, Vladimír Krajina. Nechtěli přiznat, že je vůbec co rozmlouvat. Proti byl i jeden z vedoucích činovníků Sokola. Zelenka mu řekl: „Souhlasit nemusíš. V tom případě se ale kliď z cesty.“\n\nV noci na 12. května odeslala tajná vysílačka do Londýna depeši. S. a V. jsou začáteční písmena jejich falešných příjmení:\n\n[[quote:1]]\n\nStejné datum, 12. května, nese i jeden Kubišův dopis. Psal ho Marii, dívce z Plzně, která mu napsala adresu do levného románu:\n\n[[quote:2]]\n\nChtěl, aby mu odepsala, a nemohl jí říct kam. [[b]]Na odpověď čekali i ti, kdo poslali depeši. Jasnou odpověď z Londýna nikdy nedostali.[[/b]]",
       "de": "Die Biskupcova-Straße in Žižkov. [[link:operation-anthropoid-1941]]Der Lehrer Jan Zelenka[[/link]] wohnte in Nummer 4, Marie Moravcová gegenüber in Nummer 7. Sie war dreiundvierzig. Ihr Mann arbeitete bei der Eisenbahn, ihr älterer Sohn war bei der Luftwaffe in Großbritannien, und sie selbst war freiwillige Rotkreuzschwester gewesen.\n\nIm Januar 1942 fragte sie jemand, ob sie für eine Weile ein paar Leute aufnehmen könne. Sie sagte ja. Es waren Soldaten, die aus Großbritannien gekommen und mit dem Fallschirm abgesprungen waren. Sie wusch für sie, kochte und besorgte Essen, und ihr jüngerer Sohn Vlastimil überbrachte ihre Nachrichten. Die Nachbarin Marie Špinková sagte später aus:\n\n[[quote:0]]\n\nJosef Valčík war mit demselben Flugzeug gekommen wie Gabčík und Kubiš. Anfang April zog er für etwa zehn Tage ein und brachte einen Schäferhund namens Moula und einen Kanarienvogel mit. [[b]]Für einen Mann, der sich versteckt, war das recht viel Gepäck.[[/b]]\n\nEin Metzger und ein Bäcker aus Libeň hatten Essen für sie übrig, und Sokol-Freunde außerhalb der Stadt schickten mehr. Eine Frau aus der Nachbarschaft übernahm das Waschen und Bügeln. Die Helfer konnten manches ahnen, aber die beiden Fallschirmspringer sagten nicht, wozu sie gekommen waren. Von Anfang an wusste es nur Zelenka.\n\nZelenka war sehr oft nicht zu Hause. Seine Nichte erinnerte sich, dass seine Frau einmal in der Woche in einem Café an der Nationalstraße Bridge spielte und ihn verdächtigte, eine andere zu haben.\n\nGabčík hatte wirklich jemanden kennengelernt. In der Straßenbahn sprach er Anna Malinová an, die von der Arbeit nach Hause fuhr, und stellte sich als Zdeněk Vyskočil vor. Sie gingen zusammen spazieren, und mit der Zeit vertraute er ihr an, dass er Fallschirmspringer war. Wenn er bei ihr schlief, lag unter seinem Kissen immer eine geladene Pistole.\n\nZelenka suchte auch einen früheren Schüler auf. František Šafařík arbeitete auf der Prager Burg und sah, wann Heydrich kam, wann er ging und in welchem Wagen. Auf dem Gehweg des Kleinseitner Rings erzählte er den beiden alles. Später schrieb er es auf Zettel, ging zur Letenská-Straße 2 und klopfte an das erste Fenster von links. Das Fenster ging auf, eine Frau nahm den Umschlag, und niemand sagte ein Wort.\n\nNach Ostern zog Heydrich mit seiner Familie nach Panenské Břežany nördlich von Prag. Die beiden Fallschirmspringer fuhren dorthin und saßen im Graben an der Straße, zwölf Tage lang. Wenn Heydrichs Wagen vorbeikam, standen sie auf, hoben den Hut und verbeugten sich tief. [[b]]Manchmal erwiderte Heydrich freundlich den Gruß.[[/b]]\n\nIm Mai ahnten einige im Widerstand, was ihr Auftrag war. Am 9. Mai versuchte einer seiner führenden Männer, Vladimír Krajina, in den unbeleuchteten Straßen von Holešovice, es ihnen auszureden. Sie wollten nicht zugeben, dass es etwas auszureden gab. Auch ein führender Mann des Sokol war dagegen. Zelenka sagte zu ihm: „Du musst nicht einverstanden sein. Aber dann geh aus dem Weg.“\n\nIn der Nacht zum 12. Mai schickte ein geheimer Sender ein Telegramm nach London. S. und V. sind die Anfangsbuchstaben der falschen Nachnamen der beiden:\n\n[[quote:1]]\n\nDasselbe Datum, der 12. Mai, steht auf einem Brief von Kubiš. Er schrieb an Marie, ein Mädchen in Pilsen, das ihm seine Adresse in einen Groschenroman geschrieben hatte:\n\n[[quote:2]]\n\nEr wollte, dass sie ihm antwortete, und konnte ihr nicht sagen, wohin. [[b]]Auf Antwort warteten auch die, die das Telegramm geschickt hatten. Eine klare Antwort aus London bekamen sie nie.[[/b]]"
@@ -69703,6 +69703,1382 @@ export const historyEvents = [
             "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
           },
           "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-bend-1942",
+    "images": [
+      "/history/the-bend-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The bend in Libeň, just after half past ten. Gabčík has pulled the trigger and nothing has happened. Beside him Kubiš is already reaching into his briefcase, and Heydrich gets to his feet in the open car.",
+        "cz": "Zatáčka v Libni krátce po půl jedenácté. Gabčík stiskl spoušť a nestalo se nic. Kubiš vedle něj už sahá do aktovky a Heydrich se v otevřeném autě zvedá ze sedadla.",
+        "zh": "利本的弯道，十点半刚过。加布奇克扣下了扳机，什么也没有发生。旁边的库比什已经把手伸进公文包，敞篷车上，海德里希正站起身来。",
+        "de": "Die Kurve in Libeň, kurz nach halb elf. Gabčík hat abgedrückt, und nichts ist geschehen. Neben ihm greift Kubiš schon in seine Aktentasche, und Heydrich erhebt sich im offenen Wagen."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.4,
+    "year": {
+      "en": "27 May 1942",
+      "cz": "27. května 1942",
+      "zh": "1942年5月27日",
+      "de": "27. Mai 1942"
+    },
+    "title": {
+      "en": "The Bend",
+      "cz": "Zatáčka",
+      "zh": "弯道",
+      "de": "Die Kurve"
+    },
+    "hookLine": {
+      "en": "“It’s my father’s bicycle.”",
+      "cz": "„To je tatínkovo kolo.“",
+      "zh": "“这是我爸爸的自行车。”",
+      "de": "„Das ist das Fahrrad von meinem Vater.“"
+    },
+    "summary": {
+      "zh": "5月27日，伦敦没有回答。\n\n那是个星期三，早晨天气晴朗。加布奇克和库比什骑着自行车来到利本，在一个急弯边上等人。他们[[link:the-families-who-hid-them-1942]]看了几个月[[/link]]，选中了这里：海德里希的车每天经过，都得慢下来，几乎要停住。附近没有兵营，也没有警察局，只有电车、行人和一家大医院。\n\n海德里希来晚了。早饭后，他陪家人多待了一会儿。两个人从九点左右等起，等了一个半小时。\n\n十点半过后，敞篷的奔驰车来了，没有护卫，也没有装甲。车一拐弯，加布奇克端起冲锋枪，扣下扳机。枪卡住了。路过的海莱娜·佩哈罗娃看着这一切，没有明白发生了什么：\n\n[[quote:0]]\n\n司机踩下油门，也许就能脱身。[[b]]海德里希喊的是停车。[[/b]]库比什的炸弹在右后轮旁边炸开，碎片打进了车里，也打伤了库比什的脸。\n\n海德里希跳下车，举枪对准库比什，枪里没有弹匣。司机克莱因去追加布奇克，误把自己的弹匣卸了下来。这两件事，是后来办案的盖世太保海因茨·潘维茨讲的。[[b]]照他的说法，那天早上弯道上有三把枪，要用的时候都打不响。[[/b]]\n\n加布奇克还有一把手枪。他在一家肉铺门口打伤了克莱因的腿，跑掉了。库比什朝天开了一枪，围观的人让开路，他骑上车走了。\n\n佩哈罗娃被人拉着跑到街对面，又回头看了一眼：\n\n[[quote:1]]\n\n电车上有个女人叫玛丽·纳瓦罗娃，从前是护士。她看见有人受伤，就过去帮忙。有人拦下一辆送上光蜡的货车，[[link:the-butcher-arrives-1941]]海德里希[[/link]]就和一车上光蜡一起，被送进了旁边的布洛夫卡医院。\n\n后来盖世太保要她描述那两个人，她说得又短又含糊。[[b]]她说自己眼神不好。[[/b]]\n\n库比什满脸是血，把自行车靠在利本的巴塔鞋店门口，走到诺瓦克家。诺瓦克家的小女儿因德日什卡刚放学，她十四岁。车是借来的，上面有血，得有人去推回来。她去了，照商量好的绕了一段路。当天晚上，车就还给了主人。\n\n在鞋店门口，有两个女人问过她，为什么推走这辆车。[[b]]她说，这是爸爸的车，爸爸出了事故。[[/b]]",
+      "en": "27 May. London had not answered.\n\nIt was a Wednesday, and a fine, clear morning. Gabčík and Kubiš came to Libeň on bicycles and waited at a sharp bend in the road. They had chosen it after [[link:the-families-who-hid-them-1942]]months of watching[[/link]]. Heydrich’s car passed here every day, and it had to slow down until it almost stopped. There were no barracks nearby and no police station, only trams, people on foot and a large hospital.\n\nHeydrich was late. After breakfast he had spent a little longer with his family. The two men had been there since about nine, and they waited for an hour and a half.\n\nJust after half past ten the open Mercedes came, without an escort and without armour. As it turned the corner, Gabčík raised his submachine gun and pulled the trigger. The gun had jammed. Helena Pecharová, who was walking past, saw it all and did not understand what she was seeing:\n\n[[quote:0]]\n\nIf the driver had put his foot down, they might have got away. [[b]]Heydrich shouted at him to stop.[[/b]] Kubiš’s bomb went off beside the right rear wheel. Splinters flew into the car, and into Kubiš’s own face.\n\nHeydrich jumped out and aimed his pistol at Kubiš. There was no magazine in it. Klein, the driver, ran after Gabčík and released his own magazine by mistake. We know about these two pistols from Heinz Pannwitz, the Gestapo man who later led the investigation. [[b]]If he was right, there were three guns at the bend that morning that would not fire when they were needed.[[/b]]\n\nGabčík had a pistol as well. At a butcher’s shop he shot Klein in the leg and got away. Kubiš fired once into the air, the crowd let him through, and he rode off on his bicycle.\n\nA stranger had pulled Pecharová across the street. From there she looked back:\n\n[[quote:1]]\n\nOn one of the trams was Marie Navarová, who had once been a nurse. She saw that someone was hurt and went to help. A van delivering polish was stopped, and [[link:the-butcher-arrives-1941]]Heydrich[[/link]] was driven to the Bulovka hospital next door along with a load of polish.\n\nLater the Gestapo asked her to describe the two men. Her answers were short and vague. [[b]]She said that her eyesight was poor.[[/b]]\n\nKubiš’s face was covered in blood. He leaned his bicycle against the front of the Baťa shoe shop in Libeň and walked to the Novák family’s flat. Their youngest daughter, Jindřiška, had just come home from school. She was fourteen. The bicycle was borrowed, there was blood on it, and somebody had to fetch it. She went, taking the long way round, as they had agreed. By that night the bicycle was back with its owner.\n\nOutside the shoe shop, two women had asked her why she was taking it. [[b]]She said that it was her father’s, and that he had had an accident.[[/b]]",
+      "cz": "27. května. Londýn neodpověděl.\n\nByla středa a krásné, jasné ráno. Gabčík a Kubiš přijeli na kolech do Libně a čekali u ostré zatáčky. Vybrali si ji po [[link:the-families-who-hid-them-1942]]měsících pozorování[[/link]]. Heydrichovo auto tudy jezdilo každý den a muselo zpomalit skoro do zastavení. Nablízku nebyla žádná kasárna ani policejní stanice, jen tramvaje, chodci a velká nemocnice.\n\nHeydrich měl zpoždění. Po snídani se o chvíli déle zdržel s rodinou. Oba tu byli asi od devíti a čekali hodinu a půl.\n\nKrátce po půl jedenácté přijel otevřený mercedes, bez doprovodu a bez pancíře. Když zatáčel, Gabčík zvedl samopal a stiskl spoušť. Samopal se zasekl. Helena Pecharová, která šla kolem, to všechno viděla a nerozuměla, co vidí:\n\n[[quote:0]]\n\nKdyby řidič šlápl na plyn, možná by ujeli. [[b]]Heydrich na něj křikl, ať zastaví.[[/b]] Kubišova bomba vybuchla vedle pravého zadního kola. Střepiny vletěly do auta a zranily v obličeji i Kubiše.\n\nHeydrich vyskočil a namířil na Kubiše pistoli. Nebyl v ní zásobník. Řidič Klein se rozběhl za Gabčíkem a svůj zásobník omylem uvolnil. O obou pistolích víme od Heinze Pannwitze, muže z gestapa, který potom vedl vyšetřování. [[b]]Pokud měl pravdu, byly to ráno v zatáčce tři zbraně, které ve chvíli, kdy na nich záleželo, nevystřelily.[[/b]]\n\nGabčík měl ještě pistoli. U řeznictví postřelil Kleina do nohy a utekl. Kubiš jednou vystřelil do vzduchu, lidé mu uhnuli a on odjel na kole.\n\nPecharovou mezitím nějaká neznámá paní odvedla přes ulici. Odtud se ohlédla:\n\n[[quote:1]]\n\nV jedné z tramvají seděla Marie Navarová, bývalá ošetřovatelka. Viděla, že je někdo zraněný, a šla pomoct. Zastavili dodávku, která vezla leštidlo, a [[link:the-butcher-arrives-1941]]Heydricha[[/link]] do nedaleké nemocnice Na Bulovce odvezli i s nákladem leštidla.\n\nGestapo po ní později chtělo, aby oba muže popsala. Odpovídala stručně a neurčitě. [[b]]Řekla, že špatně vidí.[[/b]]\n\nKubiš měl obličej od krve. Kolo opřel v Libni před Baťovou prodejnou a došel k Novákovým. Jejich nejmladší dcera Jindřiška právě přišla ze školy. Bylo jí čtrnáct. Kolo bylo půjčené a od krve a někdo pro ně musel jít. Šla, oklikou, jak se domluvili. Ještě ten večer bylo kolo zpátky u majitele.\n\nPřed prodejnou se jí dvě ženy zeptaly, proč to kolo bere. [[b]]Řekla, že patří tatínkovi a že tatínek měl úraz.[[/b]]",
+      "de": "27. Mai. London hatte nicht geantwortet.\n\nEs war ein Mittwoch und ein schöner, klarer Morgen. Gabčík und Kubiš kamen mit Fahrrädern nach Libeň und warteten an einer scharfen Kurve. Sie hatten sie nach [[link:the-families-who-hid-them-1942]]Monaten des Beobachtens[[/link]] ausgesucht. Heydrichs Wagen fuhr jeden Tag hier vorbei und musste so langsam werden, dass er fast stehen blieb. In der Nähe gab es keine Kaserne und keine Polizeiwache, nur Straßenbahnen, Fußgänger und ein großes Krankenhaus.\n\nHeydrich hatte Verspätung. Nach dem Frühstück war er noch etwas länger bei seiner Familie geblieben. Die beiden waren seit etwa neun Uhr da und warteten anderthalb Stunden.\n\nKurz nach halb elf kam der offene Mercedes, ohne Begleitschutz und ohne Panzerung. Als er in die Kurve bog, hob Gabčík die Maschinenpistole und drückte ab. Die Waffe klemmte. Helena Pecharová, die gerade vorbeiging, sah alles und verstand nicht, was sie sah:\n\n[[quote:0]]\n\nHätte der Fahrer Gas gegeben, wären sie vielleicht entkommen. [[b]]Heydrich rief ihm zu, er solle anhalten.[[/b]] Kubiš’ Bombe explodierte neben dem rechten Hinterrad. Splitter flogen in den Wagen und verletzten auch Kubiš im Gesicht.\n\nHeydrich sprang heraus und zielte mit der Pistole auf Kubiš. Es war kein Magazin darin. Der Fahrer Klein lief Gabčík nach und löste aus Versehen sein eigenes Magazin. Von beiden Pistolen wissen wir durch Heinz Pannwitz, den Gestapo-Mann, der später die Ermittlungen leitete. [[b]]Wenn er recht hatte, gab es an diesem Morgen in der Kurve drei Waffen, die nicht schossen, als es darauf ankam.[[/b]]\n\nGabčík hatte noch eine Pistole. Bei einer Metzgerei schoss er Klein ins Bein und entkam. Kubiš feuerte einmal in die Luft, die Leute machten Platz, und er fuhr auf dem Fahrrad davon.\n\nEine Unbekannte hatte Pecharová auf die andere Straßenseite gezogen. Von dort blickte sie zurück:\n\n[[quote:1]]\n\nIn einer der Straßenbahnen saß Marie Navarová, eine frühere Krankenschwester. Sie sah, dass jemand verletzt war, und ging helfen. Man hielt einen Lieferwagen an, der Politur geladen hatte, und [[link:the-butcher-arrives-1941]]Heydrich[[/link]] wurde samt der Politur ins nahe Krankenhaus Bulovka gefahren.\n\nSpäter verlangte die Gestapo von ihr eine Beschreibung der beiden Männer. Ihre Antworten waren kurz und vage. [[b]]Sie sagte, sie sehe schlecht.[[/b]]\n\nKubiš’ Gesicht war voller Blut. Er lehnte sein Fahrrad in Libeň an die Front des Baťa-Schuhgeschäfts und ging zu Fuß zur Familie Novák. Ihre jüngste Tochter Jindřiška war gerade aus der Schule gekommen. Sie war vierzehn. Das Fahrrad war geliehen, es war Blut daran, und jemand musste es holen. Sie ging, auf einem Umweg, wie sie es verabredet hatten. Noch am selben Abend war das Fahrrad wieder bei seinem Besitzer.\n\nVor dem Schuhgeschäft hatten zwei Frauen sie gefragt, warum sie es mitnehme. [[b]]Sie sagte, es gehöre ihrem Vater, und der habe einen Unfall gehabt.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I caught sight of a man who was leaning over the people in the car, as if he were handing them something. I had the impression that something fell out of the car. The thing looked like a thermos flask and shone a little.",
+          "cz": "Zahlédla jsem muže, který byl skloněn nad sedícími a jakoby jim dával něco do auta. Měla jsem dojem, že jim něco z auta vypadlo. Věc vypadala jako termoska a trochu se leskla.",
+          "zh": "我看见一个男人朝坐着的人俯下身，好像在往车里递什么东西。我觉得有什么东西从他们车里掉了出来。那东西像个保温瓶，有点发亮。",
+          "de": "Ich erblickte einen Mann, der sich über die Sitzenden beugte, als gäbe er ihnen etwas in den Wagen. Ich hatte den Eindruck, dass ihnen etwas aus dem Wagen fiel. Das Ding sah aus wie eine Thermosflasche und glänzte ein wenig."
+        },
+        "attribution": {
+          "en": "Helena Pecharová, testimony after the war",
+          "cz": "Helena Pecharová, výpověď po válce",
+          "zh": "海莱娜·佩哈罗娃，战后的证词",
+          "de": "Helena Pecharová, Aussage nach dem Krieg"
+        }
+      },
+      {
+        "text": {
+          "en": "Then I saw a slim, tall officer of the German armed forces limping towards the place where I had stood during the attack. He was walking with great difficulty. He held one hand to his side, and in the other he had a revolver…",
+          "cz": "…a tu jsem viděla, jak štíhlý vysoký důstojník německé branné moci se belhal tím směrem, co já jsem stála při atentátu. Šel velmi těžce, jednu ruku měl v bok a v druhé držel revolver…",
+          "zh": "这时我看见一个又瘦又高的德国军官，一瘸一拐地朝袭击时我站的地方走来。他走得很吃力，一只手按着腰，另一只手握着左轮手枪……",
+          "de": "Da sah ich, wie ein schlanker, großer Offizier der deutschen Wehrmacht in die Richtung hinkte, wo ich beim Attentat gestanden hatte. Er ging sehr mühsam, die eine Hand hielt er an die Seite, in der anderen hatte er einen Revolver …"
+        },
+        "attribution": {
+          "en": "Helena Pecharová, testimony after the war",
+          "cz": "Helena Pecharová, výpověď po válce",
+          "zh": "海莱娜·佩哈罗娃，战后的证词",
+          "de": "Helena Pecharová, Aussage nach dem Krieg"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "heydrich-assassination-site",
+        "relation": {
+          "en": "The bend. The roads have been rebuilt since, and a memorial stands nearby",
+          "cz": "Ta zatáčka. Silnice se od té doby změnily a nedaleko stojí památník",
+          "zh": "就是这个弯道。道路后来改建过，附近立着纪念碑",
+          "de": "Die Kurve. Die Straßen wurden seither umgebaut, in der Nähe steht ein Denkmal"
+        }
+      },
+      {
+        "slug": "fakultni-nemocnice-bulovka",
+        "relation": {
+          "en": "The big hospital beside the bend. Heydrich was brought here in a van full of polish",
+          "cz": "Velká nemocnice u zatáčky. Heydricha sem přivezli v dodávce s leštidlem",
+          "zh": "弯道旁边的那家大医院，海德里希和一车上光蜡一起被送到这里",
+          "de": "Das große Krankenhaus neben der Kurve. Heydrich wurde in einem Lieferwagen voller Politur hergebracht"
+        }
+      },
+      {
+        "slug": "divka-s-kolem",
+        "relation": {
+          "en": "The memorial to Jindřiška, at the school she went to",
+          "cz": "Památník Jindřišky u školy, do které chodila",
+          "zh": "因德日什卡的纪念碑，就在她上过的学校",
+          "de": "Das Denkmal für Jindřiška an der Schule, in die sie ging"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Assassination_of_Reinhard_Heydrich",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "ten-million-crowns-1942",
+    "images": [
+      "/history/ten-million-crowns-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The shooting range at Kobylisy, an evening in early June 1942. Six ordinary people stand waiting on the grass while the soldiers behind them load their rifles. The engine of the bus is kept running to cover the shots.",
+        "cz": "Střelnice v Kobylisích, jeden večer na začátku června 1942. Šest obyčejných lidí čeká na trávě a vojáci za nimi nabíjejí pušky. Motor autobusu běží, aby výstřely nebylo slyšet.",
+        "zh": "科比利西的靶场，1942年6月初的一个傍晚。六个普通人站在草地上等着，身后的士兵正在上膛。公共汽车的引擎一直开着，好盖住枪声。",
+        "de": "Der Schießplatz in Kobylisy, ein Abend Anfang Juni 1942. Sechs gewöhnliche Menschen warten auf dem Gras, hinter ihnen laden die Soldaten ihre Gewehre. Der Motor des Busses läuft, damit man die Schüsse nicht hört."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.41,
+    "year": {
+      "en": "27 May – 4 June 1942",
+      "cz": "27. května – 4. června 1942",
+      "zh": "1942年5月27日—6月4日",
+      "de": "27. Mai – 4. Juni 1942"
+    },
+    "title": {
+      "en": "Ten Million Crowns",
+      "cz": "Deset milionů korun",
+      "zh": "一千万克朗",
+      "de": "Zehn Millionen Kronen"
+    },
+    "hookLine": {
+      "en": "A whole city was searched. The only lead was a love letter.",
+      "cz": "Prohledali celé město. Jedinou stopou byl milostný dopis.",
+      "zh": "全城搜遍，唯一的线索是一封情书。",
+      "de": "Eine ganze Stadt wurde durchsucht. Die einzige Spur war ein Liebesbrief."
+    },
+    "summary": {
+      "zh": "那天，布洛夫卡医院的几个捷克医生聚在手术室楼下，举起了酒杯。阿洛伊斯·霍涅克也在，他后来回忆说：\n\n[[quote:0]]\n\n霍涅克去了。主刀的是德国医生，可是那台麻醉机，没几个人会用。手术很顺利。回来以后，同事对他说：“你小子，他要是活下来，看我们怎么跟你算账。”\n\n希特勒当天就下令，抓一万个捷克人，全部枪毙。海德里希手下的弗兰克劝他别这么做，怕激起反抗。德国人先试了另一个办法：[[b]]悬赏一千万克朗，买那两个人的下落。[[/b]]保护国政府又添了一千万。告示上还有一句：\n\n[[quote:1]]\n\n从那天夜里起，德国人在布拉格挨家挨户地搜。利本有个六岁的男孩，叫约瑟夫·托马谢克，和哥哥睡在一间屋里。两个冲锋队员走了进来，一个让爸爸带着去看别的房间，另一个留下来看着孩子：\n\n[[quote:2]]\n\n布拉格抓了五百四十一个人，没有一个和这件事有关。\n\n瓦茨拉夫广场的巴塔鞋店里，橱窗换了样。里面摆着加布奇克丢下的自行车、一件大衣、两只公文包，还有一顶白天鹅百货的帽子。德国人等着有人认出来，没有等到。\n\n不过，他们听说了[[link:the-bend-1942]]另一辆自行车[[/link]]。6月3日，大约二百六十个女孩被带到佩切克宫，她们都住在利本那家鞋店附近。在放映厅里，她们一个接一个，推着自行车走过去。问过话的那两个女人，在放映机的小窗后面看着。因德日什卡也走了一遍。她们没有认出她，也可能是不想认出来。\n\n科比利西的靶场上，天天有人被枪决。德国人让汽车发动着引擎，盖住枪声。有些人的罪名，只是赞成刺杀。广播里念他们的名字。6月1日，念到了作家弗拉迪斯拉夫·万楚拉。海德里希遇刺的时候，他已经在牢里关了两个星期。\n\n他的妻子没有听广播。半夜，电话响了，一个陌生的声音说：[[b]]“医生先生被枪毙了。”[[/b]]万楚拉写书以前，是个医生。\n\n第二天，老城广场上开大会，谴责刺杀。官方说，来了六万五千人。\n\n6月4日，海德里希伤重不治，三十八岁。盖世太保还是不知道，那两个人是谁。\n\n他们手里只有一封信。信是6月3日寄到斯拉尼一家电池厂的，收信的女工正好请了病假，厂长就看到了：\n\n[[quote:3]]\n\n写信的人不叫米兰，也没有刺杀过谁。他结了婚，女儿才半岁，想甩掉这个女朋友，就装成一个要去躲起来的英雄。来看信的宪兵说，这不过是一封情书。厂长不信。信还是到了盖世太保手里。\n\n女工被捕后说，他以前托她去一个村子，向一户人家问好，那家的儿子在国外当兵。盖世太保去那个村子查了，什么也没有查到。[[b]]可是，他们记住了村子的名字：利迪策。[[/b]]",
+      "en": "That day a few Czech doctors at the Bulovka hospital met in a flat below the operating theatre and raised their glasses. Alois Honěk was one of them, and he remembered it later:\n\n[[quote:0]]\n\nHoněk went. The surgeons were German, but hardly anybody knew how to work the anaesthetic machine. The operation went well. When he came back, his colleagues told him: “You just wait, boy. If he lives, you’ll answer to us for it.”\n\nThat same day Hitler ordered ten thousand Czechs to be arrested and shot. Frank, who served under Heydrich, talked him out of it, for fear of an uprising. First the Germans tried something else: [[b]]a reward of ten million crowns for the two men.[[/b]] The Protectorate government added another ten million. The notice also said:\n\n[[quote:1]]\n\nFrom that night on, the Germans searched Prague house by house. In Libeň a boy of six, Josef Tomášek, slept in one room with his older brother. Two stormtroopers came in. One had their father show him round the flat, and the other stayed to guard the children:\n\n[[quote:2]]\n\nIn Prague five hundred and forty-one people were arrested. Not one of them had anything to do with it.\n\nAt the Baťa shoe shop on Wenceslas Square there was a new window display: the bicycle that Gabčík had left behind, a coat, two briefcases and a cap from the Bílá labuť department store. The Germans waited for somebody to recognise them. Nobody did.\n\nBut they had heard about [[link:the-bend-1942]]another bicycle[[/link]]. On 3 June about two hundred and sixty girls were brought to Petschek Palace. They all lived near the shoe shop in Libeň. In the cinema room they had to walk past one by one, wheeling a bicycle, while the two women who had asked the question watched through the little window of the projection booth. Jindřiška walked past too. They did not recognise her, or did not want to.\n\nAt the Kobylisy shooting range people were being shot day after day. The Germans kept bus and car engines running to cover the sound. Some of them had only approved of the attack. Their names were read out on the radio. On 1 June one of the names was that of the writer Vladislav Vančura. When Heydrich was attacked, he had already been in prison for two weeks.\n\nHis wife had not been listening. At midnight the telephone rang, and a voice she did not know said: [[b]]“They have shot the doctor.”[[/b]] Before he wrote books, Vančura had been a doctor.\n\nThe next day there was a rally on Old Town Square to condemn the attack. Officially, sixty-five thousand people came.\n\nOn 4 June Heydrich died of his wounds. He was thirty-eight. The Gestapo still did not know who the two men were.\n\nAll they had was a letter. It had come on 3 June to a battery factory in Slaný. The young woman it was meant for was off sick, and so the director saw it:\n\n[[quote:3]]\n\nThe man who wrote it was not called Milan, and he had not attacked anybody. He was married, with a daughter of six months, and he wanted to be rid of his girlfriend, so he played the hero who had to go into hiding. The gendarme who came to look said it was only a love letter. The director did not believe him, and the letter reached the Gestapo.\n\nAfter her arrest the young woman said that he had once asked her to go to a village and give his greetings to a family there, whose son was a soldier abroad. The Gestapo searched the village and found nothing. [[b]]But they remembered its name: Lidice.[[/b]]",
+      "cz": "Toho dne se několik českých lékařů z nemocnice Na Bulovce sešlo v bytě pod operačním sálem a pozvedlo skleničky. Byl mezi nimi i Alois Honěk, který na to později vzpomínal:\n\n[[quote:0]]\n\nHoněk šel. Operovali němečtí lékaři, ale s přístrojem na narkózu uměl zacházet málokdo. Operace se povedla. Když se vrátil, kolegové mu řekli: „Ty kluku jeden, jestli to přežije, tak to máš u nás spočítaný.“\n\nHitler ještě ten den nařídil zatknout a zastřelit deset tisíc Čechů. Frank, Heydrichův podřízený, mu to rozmluvil, protože se bál povstání. Němci nejdřív zkusili něco jiného: [[b]]odměnu deset milionů korun za ty dva muže.[[/b]] Protektorátní vláda přidala dalších deset. Ve vyhlášce stálo i tohle:\n\n[[quote:1]]\n\nOd té noci prohledávali Němci Prahu dům od domu. V Libni spal šestiletý Josef Tomášek v jednom pokoji se starším bratrem. Vešli dva příslušníci SA. Jednoho musel otec provést po bytě, druhý zůstal hlídat děti:\n\n[[quote:2]]\n\nV Praze zatkli pět set čtyřicet jedna lidí. Nikdo z nich s tím neměl nic společného.\n\nV Baťově prodejně na Václavském náměstí se změnila výloha. Stálo v ní kolo, které na místě nechal Gabčík, a vedle něj ležel plášť, dvě aktovky a čepice z obchodního domu Bílá labuť. Němci čekali, že ty věci někdo pozná. Nepoznal je nikdo.\n\nDoslechli se ale o [[link:the-bend-1942]]jiném kole[[/link]]. 3. června přivezli do Petschkova paláce asi dvě stě šedesát dívek. Všechny bydlely blízko té libeňské prodejny. V promítacím sále musely jedna po druhé projít s jízdním kolem a ženy, které se tehdy ptaly, je pozorovaly okénkem pro promítačku. Prošla i Jindřiška. Nepoznaly ji, nebo ji poznat nechtěly.\n\nNa střelnici v Kobylisích se popravovalo den za dnem. Němci nechávali běžet motory autobusů a aut, aby výstřely nebylo slyšet. Někteří se provinili jen tím, že atentát schvalovali. Jejich jména četl rozhlas. 1. června zaznělo jméno spisovatele Vladislava Vančury. Když se stal atentát, seděl už dva týdny ve vězení.\n\nJeho žena rozhlas neposlouchala. O půlnoci zazvonil telefon a neznámý hlas řekl: [[b]]„Pana doktora zastřelili.“[[/b]] Než Vančura začal psát knihy, byl lékařem.\n\nDruhý den se na Staroměstském náměstí konala manifestace proti atentátu. Podle úřadů přišlo pětašedesát tisíc lidí.\n\n4. června Heydrich svým zraněním podlehl. Bylo mu třicet osm let. Gestapo pořád nevědělo, kdo ti dva muži jsou.\n\nMělo jen jeden dopis. Přišel 3. června do továrny na baterie ve Slaném. Dělnice, které byl určený, byla zrovna nemocná, a tak ho uviděl ředitel:\n\n[[quote:3]]\n\nPisatel se nejmenoval Milan a na nikoho atentát nespáchal. Byl ženatý, měl půlroční dceru a chtěl se zbavit milenky, a tak si zahrál na hrdinu, který se musí skrývat. Četník, který se přišel podívat, řekl, že je to obyčejný milostný dopis. Ředitel mu nevěřil a dopis se dostal ke gestapu.\n\nDělnice po zatčení vypověděla, že ji kdysi požádal, aby v jedné vesnici vyřídila pozdrav rodině, jejíž syn byl vojákem v cizině. Gestapo vesnici prohledalo a nenašlo nic. [[b]]Její jméno si ale zapamatovalo: Lidice.[[/b]]",
+      "de": "An jenem Tag trafen sich einige tschechische Ärzte des Krankenhauses Bulovka in einer Wohnung unter dem Operationssaal und hoben die Gläser. Alois Honěk war dabei und erinnerte sich später:\n\n[[quote:0]]\n\nHoněk ging hin. Es operierten deutsche Ärzte, aber mit dem Narkosegerät konnte kaum jemand umgehen. Die Operation verlief gut. Als er zurückkam, sagten die Kollegen zu ihm: „Warte nur, Junge. Wenn der überlebt, rechnen wir mit dir ab.“\n\nNoch am selben Tag befahl Hitler, zehntausend Tschechen zu verhaften und zu erschießen. Frank, der Heydrich unterstand, redete es ihm aus, weil er einen Aufstand fürchtete. Zuerst versuchten die Deutschen etwas anderes: [[b]]eine Belohnung von zehn Millionen Kronen für die beiden Männer.[[/b]] Die Protektoratsregierung legte weitere zehn Millionen dazu. In der Bekanntmachung stand auch:\n\n[[quote:1]]\n\nVon dieser Nacht an durchsuchten die Deutschen Prag Haus für Haus. In Libeň schlief der sechsjährige Josef Tomášek mit seinem älteren Bruder in einem Zimmer. Zwei SA-Männer kamen herein. Dem einen musste der Vater die Wohnung zeigen, der andere blieb und bewachte die Kinder:\n\n[[quote:2]]\n\nIn Prag wurden fünfhunderteinundvierzig Menschen verhaftet. Kein einziger hatte etwas damit zu tun.\n\nIm Baťa-Schuhgeschäft am Wenzelsplatz war das Schaufenster neu dekoriert: mit dem Fahrrad, das Gabčík zurückgelassen hatte, einem Mantel, zwei Aktentaschen und einer Mütze aus dem Kaufhaus Bílá labuť. Die Deutschen warteten darauf, dass jemand die Sachen erkannte. Niemand erkannte sie.\n\nAber sie hatten von [[link:the-bend-1942]]einem anderen Fahrrad[[/link]] gehört. Am 3. Juni wurden etwa zweihundertsechzig Mädchen ins Petschek-Palais gebracht. Sie alle wohnten in der Nähe des Schuhgeschäfts in Libeň. Im Kinosaal mussten sie eine nach der anderen ein Fahrrad vorbeischieben, und die beiden Frauen, die damals gefragt hatten, sahen durch das kleine Fenster des Vorführraums zu. Auch Jindřiška ging vorbei. Sie erkannten sie nicht, oder sie wollten es nicht.\n\nAuf dem Schießplatz in Kobylisy wurde Tag für Tag erschossen. Die Deutschen ließen Bus- und Automotoren laufen, damit man die Schüsse nicht hörte. Manche hatten das Attentat nur gutgeheißen. Ihre Namen wurden im Radio verlesen. Am 1. Juni war der Name des Schriftstellers Vladislav Vančura darunter. Als das Attentat geschah, saß er schon seit zwei Wochen im Gefängnis.\n\nSeine Frau hatte kein Radio gehört. Um Mitternacht klingelte das Telefon, und eine unbekannte Stimme sagte: [[b]]„Sie haben den Herrn Doktor erschossen.“[[/b]] Bevor Vančura Bücher schrieb, war er Arzt gewesen.\n\nAm nächsten Tag gab es auf dem Altstädter Ring eine Kundgebung gegen das Attentat. Offiziell kamen fünfundsechzigtausend Menschen.\n\nAm 4. Juni starb Heydrich an seinen Verletzungen. Er war achtunddreißig. Die Gestapo wusste noch immer nicht, wer die beiden Männer waren.\n\nSie hatte nur einen Brief. Er war am 3. Juni in einer Batteriefabrik in Slaný angekommen. Die Arbeiterin, für die er bestimmt war, war gerade krank, und so sah ihn der Direktor:\n\n[[quote:3]]\n\nDer Schreiber hieß nicht Milan, und er hatte kein Attentat verübt. Er war verheiratet, hatte eine halbjährige Tochter und wollte seine Freundin loswerden. Also spielte er den Helden, der untertauchen muss. Der Gendarm, der sich den Brief ansah, sagte, das sei nur ein Liebesbrief. Der Direktor glaubte ihm nicht, und der Brief kam zur Gestapo.\n\nNach ihrer Verhaftung sagte die Arbeiterin, er habe sie einmal gebeten, in einem Dorf eine Familie zu grüßen, deren Sohn im Ausland Soldat war. Die Gestapo durchsuchte das Dorf und fand nichts. [[b]]Aber sie merkte sich seinen Namen: Lidice.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "We were just drinking to our lord and master’s health in the flat below the theatre. Ironically, of course. We were glad that they had got him, when in came the director of the hospital, Professor Grus. A Czech. I was to go up to the theatre and give Heydrich the anaesthetic.",
+          "cz": "Zrovna jsme v bytě pod sálem popíjeli na zdraví zeměpána. Samozřejmě ironicky. Měli jsme radost, že ho práskli, když tu se objevil ředitel nemocnice, profesor Grus. Čech. Že mám jít na sál dávat narkózu Heydrichovi.",
+          "zh": "我们正在手术室楼下的屋里，为那位大老爷的健康干杯。当然是反话。他挨了一下，我们都很高兴。这时候院长格鲁斯教授来了，他是捷克人。他叫我去手术室，给海德里希做麻醉。",
+          "de": "Wir tranken in der Wohnung unter dem Operationssaal gerade auf das Wohl des Landesherrn. Ironisch natürlich. Wir freuten uns, dass es ihn erwischt hatte, da erschien der Direktor des Krankenhauses, Professor Grus. Ein Tscheche. Ich solle in den Saal gehen und Heydrich die Narkose geben."
+        },
+        "attribution": {
+          "en": "Alois Honěk (1911–2002), recorded memories",
+          "cz": "Alois Honěk (1911–2002), nahrané vzpomínky",
+          "zh": "阿洛伊斯·霍涅克（1911—2002），回忆录音",
+          "de": "Alois Honěk (1911–2002), aufgezeichnete Erinnerungen"
+        }
+      },
+      {
+        "text": {
+          "en": "Anyone who could give the information asked for, but does not tell the police of his own free will, will be shot together with his family, under the decree of 27 May 1942 on the state of emergency.",
+          "cz": "Kdo by mohl podati žádané informace, ale nesdělí je z vlastní vůle policii, bude ve smyslu vyhlášeného nařízení říšského civilního výjimečného stavu ze dne 27. května 1942 se svou rodinou zastřelen.",
+          "zh": "凡能提供上述情况而不主动向警方报告者，将依照1942年5月27日颁布的紧急状态令，连同其家人一起枪决。",
+          "de": "Wer die verlangten Angaben machen könnte, sie aber der Polizei nicht aus eigenem Antrieb mitteilt, wird gemäß der Verordnung über den zivilen Ausnahmezustand vom 27. Mai 1942 mitsamt seiner Familie erschossen."
+        },
+        "attribution": {
+          "en": "Police notice, 28 May 1942",
+          "cz": "Policejní vyhláška, 28. května 1942",
+          "zh": "警方告示，1942年5月28日",
+          "de": "Bekanntmachung der Polizei, 28. Mai 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "I remember that the SA man who was guarding us behaved decently. He pulled faces at us. He had glasses, and he winked at us. That was how he calmed us down.",
+          "cz": "Pamatuji si, že ten SA man, co nás hlídal, se choval slušně. Dělal na nás grimasy, měl brýle, mrkal na nás. Tak nás uklidňoval.",
+          "zh": "我记得，看着我们的那个冲锋队员很和气。他戴着眼镜，冲我们做鬼脸、眨眼睛，好让我们别害怕。",
+          "de": "Ich erinnere mich, dass sich der SA-Mann, der uns bewachte, anständig benahm. Er schnitt uns Grimassen, er hatte eine Brille, er zwinkerte uns zu. So beruhigte er uns."
+        },
+        "attribution": {
+          "en": "Josef Tomášek (born 1936), Memory of Nations",
+          "cz": "Josef Tomášek (narozen 1936), Paměť národa",
+          "zh": "约瑟夫·托马谢克（1936年生），“民族记忆”口述史",
+          "de": "Josef Tomášek (geboren 1936), Memory of Nations"
+        }
+      },
+      {
+        "text": {
+          "en": "Dear Anička, forgive me for writing so late, and perhaps you will understand me, for you know that I have much work and many worries. What I wanted to do, I have done. On that fateful day I slept somewhere at Čabárna. I am well. See you this week, and after that we shall not see each other again. Milan",
+          "cz": "Drahá Aničko, promiň, že Ti píši tak pozdě, a snad mě pochopíš, neb víš, že mám mnoho práce a starostí. Co jsem chtěl udělat, tak jsem udělal. Onoho osudného dne jsem spal někde na Čabárně. Jsem zdráv. Na shledanou tento týden a pak již se neuvidíme. Milan",
+          "zh": "亲爱的安妮奇卡，原谅我这么晚才给你写信，你大概会明白的，你知道我有很多工作和烦心事。我想做的事，已经做了。那个要命的日子，我睡在恰巴尔纳的什么地方。我身体很好。这个星期再见一面，以后我们就不会再见了。米兰",
+          "de": "Liebe Anička, verzeih, dass ich Dir so spät schreibe, und vielleicht verstehst Du mich, denn Du weißt, dass ich viel Arbeit und Sorgen habe. Was ich tun wollte, habe ich getan. An jenem verhängnisvollen Tag schlief ich irgendwo in Čabárna. Ich bin gesund. Auf Wiedersehen diese Woche, und dann sehen wir uns nicht mehr. Milan"
+        },
+        "attribution": {
+          "en": "Letter to Anna Maruščáková, posted 31 May 1942",
+          "cz": "Dopis Anně Maruščákové, odeslaný 31. května 1942",
+          "zh": "写给安娜·马鲁什恰科娃的信，1942年5月31日寄出",
+          "de": "Brief an Anna Maruščáková, aufgegeben am 31. Mai 1942"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "fakultni-nemocnice-bulovka",
+        "relation": {
+          "en": "Heydrich was operated on here, and died here eight days after the attack",
+          "cz": "Tady Heydricha operovali a tady osm dní po atentátu zemřel",
+          "zh": "海德里希在这里做了手术，遇刺八天后死在这里",
+          "de": "Hier wurde Heydrich operiert, und hier starb er acht Tage nach dem Attentat"
+        }
+      },
+      {
+        "slug": "batuv-palac",
+        "relation": {
+          "en": "Gabčík’s bicycle, a coat, two briefcases and a cap were shown in the window here",
+          "cz": "Ve zdejší výloze vystavili Gabčíkovo kolo, plášť, dvě aktovky a čepici",
+          "zh": "加布奇克的自行车、大衣、两只公文包和一顶帽子，就摆在这里的橱窗里",
+          "de": "Im Schaufenster hier wurden Gabčíks Fahrrad, ein Mantel, zwei Aktentaschen und eine Mütze ausgestellt"
+        }
+      },
+      {
+        "slug": "bila-labut",
+        "relation": {
+          "en": "The cap left at the bend had the label of this department store",
+          "cz": "Čepice, která zůstala v zatáčce, měla značku tohoto obchodního domu",
+          "zh": "留在弯道的那顶帽子，标签就是这家百货的",
+          "de": "Die Mütze, die in der Kurve liegen blieb, trug das Etikett dieses Kaufhauses"
+        }
+      },
+      {
+        "slug": "petschek-palace-1782567720752",
+        "relation": {
+          "en": "The girls from Libeň had to wheel a bicycle through the cinema room here",
+          "cz": "V promítacím sále tu musely dívky z Libně projít s jízdním kolem",
+          "zh": "利本的女孩们在这里的放映厅里，推着自行车一个个走过",
+          "de": "Im Kinosaal hier mussten die Mädchen aus Libeň ein Fahrrad vorbeischieben"
+        }
+      },
+      {
+        "slug": "divka-s-kolem",
+        "relation": {
+          "en": "The memorial to Jindřiška, who walked past the two women with the bicycle",
+          "cz": "Památník Jindřišky, která s kolem prošla před oběma ženami",
+          "zh": "因德日什卡的纪念碑，她推着自行车从那两个女人面前走过",
+          "de": "Das Denkmal für Jindřiška, die mit dem Fahrrad an den beiden Frauen vorbeiging"
+        }
+      },
+      {
+        "slug": "-1782584125681",
+        "relation": {
+          "en": "The shooting range where people were executed almost every day, Vladislav Vančura among them",
+          "cz": "Střelnice, kde se popravovalo téměř každý den. Zemřel tu i Vladislav Vančura",
+          "zh": "几乎每天都有人在这个靶场被枪决，万楚拉也死在这里",
+          "de": "Der Schießplatz, auf dem fast täglich Menschen erschossen wurden, auch Vladislav Vančura"
+        }
+      },
+      {
+        "slug": "vila-vladislava-vancury",
+        "relation": {
+          "en": "The home of Vladislav Vančura and his wife",
+          "cz": "Dům Vladislava Vančury a jeho ženy",
+          "zh": "万楚拉夫妇的家",
+          "de": "Das Haus von Vladislav Vančura und seiner Frau"
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "The rally against the attack was held here on 2 June 1942",
+          "cz": "2. června 1942 se tu konala manifestace proti atentátu",
+          "zh": "1942年6月2日，谴责刺杀的大会在这里举行",
+          "de": "Hier fand am 2. Juni 1942 die Kundgebung gegen das Attentat statt"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Heydrichi%C3%A1da",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        },
+        {
+          "label": "Heydrich, Architect of the Holocaust, Dies – War Against Humanity 036",
+          "description": {
+            "en": "The World War Two channel on the first half of June 1942 (15 minutes, in English)",
+            "cz": "Kanál World War Two o první polovině června 1942 (15 minut, anglicky)",
+            "zh": "World War Two频道讲述1942年6月上半月（15分钟，英文）",
+            "de": "Der Kanal World War Two über die erste Junihälfte 1942 (15 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=DY0BNdKa-2k"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-village-that-vanished-1942",
+    "images": [
+      "/history/the-village-that-vanished-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The evening of 23 December 1942. František Saidl has come home from prison to Lidice. One hundred and two houses stood here; what is left is a pear tree, which the Germans had taken for dead.",
+        "cz": "Večer 23. prosince 1942. František Saidl se vrátil z vězení domů do Lidic. Stálo tu sto dva domů, zbyla jen hrušeň, kterou Němci považovali za uschlou.",
+        "zh": "1942年12月23日傍晚，弗朗齐歇克·赛德尔出狱，回到利迪策。这里原来有一百零二栋房子，现在只剩一棵梨树，德国人以为它已经枯死了。",
+        "de": "Der Abend des 23. Dezember 1942. František Saidl ist aus dem Gefängnis heim nach Lidice gekommen. Hier standen hundertzwei Häuser, geblieben ist ein Birnbaum, den die Deutschen für abgestorben hielten."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.44,
+    "year": {
+      "en": "9 June – 23 December 1942",
+      "cz": "9. června – 23. prosince 1942",
+      "zh": "1942年6月9日—12月23日",
+      "de": "9. Juni – 23. Dezember 1942"
+    },
+    "title": {
+      "en": "The Village That Vanished",
+      "cz": "Vesnice, která zmizela",
+      "zh": "消失的村子",
+      "de": "Das verschwundene Dorf"
+    },
+    "hookLine": {
+      "en": "Lidice was wiped off the map. Then the whole world learned its name.",
+      "cz": "Lidice vymazali z mapy. A jejich jméno poznal celý svět.",
+      "zh": "利迪策从地图上被抹去了，全世界却都知道了它的名字。",
+      "de": "Lidice wurde von der Landkarte getilgt. Dann kannte die ganze Welt seinen Namen."
+    },
+    "summary": {
+      "zh": "6月9日，海德里希在柏林下葬。那天晚上七点四十五分，弗兰克从柏林打电话到布拉格，说他和希特勒谈过了。接电话的人记下了他的命令：\n\n[[quote:0]]\n\n这个村子，搜也搜过了，审也审过了，和刺杀没有任何关系。[[b]]可是德国人需要一个例子，让所有的捷克人都害怕。[[/b]]\n\n利迪策在布拉格西边二十公里，一百零二栋房子，四百九十三个人。男人大多在克拉德诺的矿井和钢铁厂上班。村里有三家酒馆、一个读书会、一个业余剧团，还有足球队和冰球队。那天傍晚，村子被包围了，谁也不许出去。\n\n半夜过后，德国人挨家挨户把人叫了出来。妇女和孩子先被带到村里的学校，清早坐上汽车，去了克拉德诺。十五岁以上的男人，留在一个农庄里。\n\n早上七点左右，枪决开始了。谷仓的墙前靠着床垫和草垫，是从附近人家搬来的，用来挡住弹回来的子弹。行刑队来自哈雷，那是海德里希的家乡。起先五个人一组，后来十个人一组。\n\n[[b]]这一天，一百七十三个男人死在农庄的园子里。[[/b]]最大的八十四岁，最小的其实只有十四岁。神父约瑟夫·什特姆贝尔卡七十三岁，在村里住了三十三年。他本来5月就要搬回老家，接替他的人还没准备好，请他多留几天。\n\n那天夜里，有几个人在外面上班，不在村里。他们过了几天也被枪决了，在科比利西。\n\n克拉德诺的学校体育馆里，地上铺了一点稻草。妇女和孩子在那里待了三天，没有人告诉她们村里出了什么事。6月12日，孩子被从母亲身边带走了。\n\n妇女们大多被送进拉文斯布吕克集中营。少数几个孩子被挑出来，要当成德国人养大。其余的孩子去了波兰的罗兹，住在一座旧工厂里。7月1日，他们获准给亲戚写明信片。十五岁的玛丽·什劳布科娃，替自己和八岁的弟弟写了一张：\n\n[[quote:1]]\n\n第二天，他们被汽车送往海乌姆诺。[[b]]利迪策有八十二个孩子，死在那里的毒气车里。[[/b]]明信片盖上邮戳寄出，是7月4日。\n\n村子也没有留下来。房子烧掉，墙炸平，墓地掘开，树砍倒，池塘填上，连小溪都挪了位置。官方公告说，利迪策这个名字“永远消亡”。\n\n别处的屠杀，德国人往往瞒着。这一次，他们自己在广播里说了出来，连村名已经抹去也说了。\n\n于是，全世界都听说了这个名字。美国、墨西哥和巴西，有地方改名叫利迪策，也有刚出生的女孩取名叫利迪策。9月，在英国的斯托克，人们发起募捐，要在战后重建这个村子，矿工们也来出钱。他们的口号是：利迪策将会活着。\n\n12月23日，有个利迪策的男人走出了监狱。他叫弗朗齐歇克·赛德尔，四年前在争吵中杀死了自己的儿子。村子出事的时候，他在牢里。看守没有告诉他。\n\n他往家走，晚上到了。那里什么也没有。他的妻子被带走了，另外两个儿子被枪决了。[[b]]留在国内的利迪策男人，只剩下他一个。[[/b]]\n\n后来，他去了克拉德诺的盖世太保，说自己赞成刺杀海德里希，请他们枪毙他。他们没有答应。",
+      "en": "On 9 June Heydrich was buried in Berlin. At a quarter to eight that evening Frank telephoned Prague from Berlin and said that he had spoken with Hitler. The man who took the call wrote down his orders:\n\n[[quote:0]]\n\nThe village had been searched and its people questioned, and it had nothing to do with the attack. [[b]]But the Germans needed an example that would frighten every Czech.[[/b]]\n\nLidice lay twenty kilometres west of Prague: one hundred and two houses, four hundred and ninety-three people. Most of the men worked in the mines and steelworks of Kladno. The village had three pubs, a reading society, an amateur theatre group, a football team and an ice hockey team. That evening it was surrounded, and nobody was allowed to leave.\n\nAfter midnight the Germans called people out, house by house. The women and children were taken first to the village school and then, early in the morning, by bus to Kladno. Men over fifteen were kept at a farm.\n\nAt about seven in the morning the shooting began. Mattresses and straw sacks from the houses nearby had been stood against the wall of the barn, to stop the bullets bouncing back. The firing squad came from Halle, Heydrich’s home town. At first the men were led out in fives, later in tens.\n\n[[b]]One hundred and seventy-three men died in the farm orchard that day.[[/b]] The oldest was eighty-four, and the youngest was in fact only fourteen. The priest, Josef Štemberka, was seventy-three and had lived in the village for thirty-three years. He was to have moved back to his home town in May, but his successor was not ready and asked him to stay a few days longer.\n\nA few men had been away at work that night. They were shot some days later, at Kobylisy.\n\nIn the school gymnasium in Kladno a little straw had been spread on the floor. The women and children spent three days there, and nobody told them what had happened in the village. On 12 June the children were taken from their mothers.\n\nMost of the women were sent to the Ravensbrück concentration camp. A few children were picked out to be brought up as Germans. The others went to Łódź in Poland, where they were kept in an old factory. On 1 July they were allowed to write postcards to their relatives. Marie Šroubková, who was fifteen, wrote one for herself and her brother, who was eight:\n\n[[quote:1]]\n\nThe next day they were driven to Chełmno. [[b]]Eighty-two children from Lidice died there in gas vans.[[/b]] The postcards were stamped and sent on 4 July.\n\nThe village was not left standing either. The houses were burned and the walls blown up, the graveyard was dug open, the trees were cut down, the pond was filled in, and even the stream was moved. An official notice declared the name of Lidice “extinct for ever”.\n\nThe Germans often kept their massacres elsewhere secret. This one they announced themselves, on the radio, down to the fact that the village’s name had been erased.\n\nAnd so the whole world heard the name. Places in the United States, Mexico and Brazil were renamed Lidice, and newborn girls were called Lidice too. In September people in Stoke-on-Trent, in England, began collecting money to rebuild the village after the war, and the miners gave as well. Their slogan was “Lidice shall live”.\n\nOn 23 December a man from Lidice walked out of prison. His name was František Saidl, and four years earlier he had killed his own son in a quarrel. When the village was destroyed he was in his cell. The guards had not told him.\n\nHe set off for home and arrived in the evening. There was nothing there. His wife had been taken away, and his other two sons had been shot. [[b]]Of the men of Lidice who had stayed in the country, he was the only one left.[[/b]]\n\nLater he went to the Gestapo in Kladno, told them that he approved of the attack on Heydrich, and asked them to shoot him. They refused.",
+      "cz": "9. června pohřbili Heydricha v Berlíně. Ten večer ve tři čtvrtě na osm zavolal Frank z Berlína do Prahy a řekl, že mluvil s Hitlerem. Muž, který hovor přijal, si jeho rozkazy zapsal:\n\n[[quote:0]]\n\nVesnici už prohledali a lidi vyslechli a s atentátem neměla nic společného. [[b]]Němci ale potřebovali příklad, který vyděsí všechny Čechy.[[/b]]\n\nLidice ležely dvacet kilometrů na západ od Prahy: sto dva domů, čtyři sta devadesát tři obyvatel. Muži většinou pracovali v kladenských dolech a železárnách. Ve vsi byly tři hospody, čtenářský spolek, ochotnické divadlo a fotbalový a hokejový klub. Toho večera ji obklíčili a nikdo nesměl ven.\n\nPo půlnoci Němci vyváděli lidi dům od domu. Ženy a děti odvedli nejdřív do místní školy a časně ráno je autobusy odvezli na Kladno. Muži starší patnácti let zůstali v jednom statku.\n\nKolem sedmé hodiny ráno se začalo střílet. O stěnu stodoly byly opřené matrace a slamníky z okolních domů, aby zachytily odražené kulky. Popravčí četa přijela z Halle, Heydrichova rodného města. Zpočátku vyváděli muže po pěti, později po deseti.\n\n[[b]]Na zahradě statku zemřelo toho dne sto sedmdesát tři mužů.[[/b]] Nejstaršímu bylo osmdesát čtyři let, nejmladšímu ve skutečnosti teprve čtrnáct. Faráři Josefu Štemberkovi bylo sedmdesát tři a ve vsi žil třicet tři let. Už v květnu se měl odstěhovat do rodného městečka, ale jeho nástupce ještě nebyl připravený a požádal ho, aby pár dní počkal.\n\nNěkolik mužů bylo té noci v práci mimo vesnici. Zastřelili je o pár dní později v Kobylisích.\n\nNa podlaze školní tělocvičny na Kladně bylo trochu slámy. Ženy a děti tam strávily tři dny a nikdo jim neřekl, co se ve vsi stalo. 12. června vzali matkám děti.\n\nVětšinu žen odvezli do koncentračního tábora Ravensbrück. Několik dětí vybrali, aby z nich vychovali Němce. Ostatní skončily v polské Lodži, ve staré továrně. 1. července směly napsat příbuzným korespondenční lístky. Patnáctiletá Marie Šroubková napsala za sebe a za svého osmiletého bratra:\n\n[[quote:1]]\n\nDruhý den je odvezli do Chełmna. [[b]]V tamních plynových vozech zemřelo osmdesát dva lidických dětí.[[/b]] Lístky dostaly razítko a odešly 4. července.\n\nNezůstala ani vesnice. Domy vypálili, zdi vyhodili do povětří, hřbitov rozkopali, stromy pokáceli, rybník zasypali, a dokonce přeložili i potok. Úřední vyhláška prohlásila název Lidice „za navždy zaniklý“.\n\nJiné masakry Němci často tajili. Tenhle ohlásili sami v rozhlase, i to, že jméno vesnice bylo vymazáno.\n\nA tak to jméno uslyšel celý svět. V USA, Mexiku a Brazílii se po Lidicích přejmenovávala místa a jméno Lidice dostávaly i novorozené holčičky. V září začali lidé v anglickém Stoke-on-Trent vybírat peníze na to, aby se vesnice po válce znovu postavila, a přispívali i horníci. Jejich heslo znělo: Lidice budou žít.\n\n23. prosince vyšel z vězení jeden muž z Lidic. Jmenoval se František Saidl a před čtyřmi lety zabil v hádce vlastního syna. Když vesnici ničili, seděl v cele. Dozorci mu nic neřekli.\n\nVydal se domů a večer dorazil. Nebylo tam nic. Manželku odvezli a jeho další dva syny zastřelili. [[b]]Z lidických mužů, kteří zůstali v zemi, zbyl jediný on.[[/b]]\n\nPozději šel na kladenské gestapo, řekl, že s atentátem na Heydricha souhlasí, a chtěl, aby ho zastřelili. Odmítli.",
+      "de": "Am 9. Juni wurde Heydrich in Berlin begraben. An jenem Abend um Viertel vor acht rief Frank aus Berlin in Prag an und sagte, er habe mit Hitler gesprochen. Der Mann, der den Anruf entgegennahm, schrieb seine Befehle auf:\n\n[[quote:0]]\n\nDas Dorf war durchsucht, seine Bewohner waren verhört worden, und mit dem Attentat hatte es nichts zu tun. [[b]]Aber die Deutschen brauchten ein Beispiel, das allen Tschechen Angst machte.[[/b]]\n\nLidice lag zwanzig Kilometer westlich von Prag: hundertzwei Häuser, vierhundertdreiundneunzig Menschen. Die meisten Männer arbeiteten in den Gruben und Eisenwerken von Kladno. Im Dorf gab es drei Wirtshäuser, einen Leseverein, eine Laienbühne, eine Fußball- und eine Eishockeymannschaft. An jenem Abend wurde es umstellt, und niemand durfte hinaus.\n\nNach Mitternacht holten die Deutschen die Menschen Haus für Haus heraus. Frauen und Kinder kamen zuerst in die Dorfschule und frühmorgens mit Bussen nach Kladno. Die Männer über fünfzehn blieben auf einem Bauernhof.\n\nGegen sieben Uhr früh begannen die Erschießungen. An der Scheunenwand lehnten Matratzen und Strohsäcke aus den umliegenden Häusern, damit die Kugeln nicht zurückprallten. Das Erschießungskommando kam aus Halle, Heydrichs Heimatstadt. Anfangs führte man die Männer zu fünft hinaus, später zu zehnt.\n\n[[b]]Hundertdreiundsiebzig Männer starben an diesem Tag im Garten des Hofes.[[/b]] Der älteste war vierundachtzig, der jüngste in Wirklichkeit erst vierzehn. Der Pfarrer Josef Štemberka war dreiundsiebzig und lebte seit dreiunddreißig Jahren im Dorf. Schon im Mai hatte er in seinen Heimatort ziehen wollen, aber sein Nachfolger war noch nicht so weit und bat ihn, ein paar Tage länger zu bleiben.\n\nEinige Männer waren in jener Nacht auswärts bei der Arbeit. Sie wurden ein paar Tage später in Kobylisy erschossen.\n\nIn der Schulturnhalle in Kladno war etwas Stroh auf dem Boden ausgestreut. Drei Tage verbrachten die Frauen und Kinder dort, und niemand sagte ihnen, was im Dorf geschehen war. Am 12. Juni nahm man den Müttern die Kinder weg.\n\nDie meisten Frauen kamen ins Konzentrationslager Ravensbrück. Einige wenige Kinder wurden ausgesucht, um als Deutsche aufzuwachsen. Die übrigen brachte man nach Łódź in Polen, in eine alte Fabrik. Am 1. Juli durften sie ihren Verwandten Postkarten schreiben. Die fünfzehnjährige Marie Šroubková schrieb eine für sich und ihren achtjährigen Bruder:\n\n[[quote:1]]\n\nAm nächsten Tag fuhr man sie nach Chełmno. [[b]]Zweiundachtzig Kinder aus Lidice starben dort in Gaswagen.[[/b]] Die Postkarten wurden am 4. Juli gestempelt und abgeschickt.\n\nAuch vom Dorf blieb nichts. Die Häuser wurden niedergebrannt, die Mauern gesprengt, der Friedhof aufgegraben, die Bäume gefällt, der Teich zugeschüttet, sogar der Bach wurde verlegt. Eine amtliche Bekanntmachung erklärte den Namen Lidice für „auf immer erloschen“.\n\nAndere Massaker hielten die Deutschen oft geheim. Dieses gaben sie selbst im Rundfunk bekannt, auch dass der Name des Dorfes getilgt sei.\n\nSo hörte die ganze Welt diesen Namen. In den USA, in Mexiko und Brasilien wurden Orte in Lidice umbenannt, und auch neugeborene Mädchen bekamen den Namen Lidice. Im September begannen Menschen im englischen Stoke-on-Trent, Geld zu sammeln, um das Dorf nach dem Krieg wieder aufzubauen, und auch die Bergleute gaben etwas. Ihre Losung hieß: Lidice soll leben.\n\nAm 23. Dezember kam ein Mann aus Lidice aus dem Gefängnis. Er hieß František Saidl und hatte vier Jahre zuvor im Streit den eigenen Sohn getötet. Als das Dorf vernichtet wurde, saß er in seiner Zelle. Die Wärter hatten ihm nichts gesagt.\n\nEr machte sich auf den Heimweg und kam am Abend an. Da war nichts. Seine Frau war verschleppt, seine beiden anderen Söhne waren erschossen worden. [[b]]Von den Männern aus Lidice, die im Land geblieben waren, war nur er übrig.[[/b]]\n\nSpäter ging er in Kladno zur Gestapo, sagte, er heiße das Attentat auf Heydrich gut, und bat, ihn zu erschießen. Man lehnte ab."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Following a discussion with the Führer, the village of Lidice is to be dealt with on this same day as follows: 1. All adult males are to be shot. 2. All women are to be sent to a concentration camp. 3. The children are to be collected and, where they can be made German, given to SS families in the Reich. The rest will be given a different upbringing. 4. The village is to be burned down and levelled to the ground.",
+          "cz": "Na základě porady s vůdcem je třeba s obcí Lidice ještě téhož dne naložit takto: 1. Všichni dospělí muži budou zastřeleni. 2. Všechny ženy budou převezeny do koncentračního tábora. 3. Děti budou shromážděny, a pokud je lze poněmčit, předány rodinám SS v říši. Zbytku se dostane jiné výchovy. 4. Obec bude vypálena a srovnána se zemí.",
+          "zh": "根据与元首的商谈，利迪策村须在当天作如下处理：一、成年男子全部枪毙。二、妇女全部送入集中营。三、孩子集中起来，凡可以德意志化的，交给帝国境内的党卫军家庭。其余的另行教养。四、村子烧毁，夷为平地。",
+          "de": "Aufgrund einer Führerbesprechung ist die Ortschaft Liditz folgendermaßen noch am gleichen Tage zu behandeln: 1. Alle männlichen Erwachsenen sind zu erschießen, 2. alle Frauen sind in ein Konzentrationslager zu überstellen, 3. die Kinder zu sammeln und, soweit eindeutschungsfähig, an SS-Familien ins Reich zu geben. Der Rest wird einer anderen Erziehung zugeführt. 4. Die Ortschaft ist niederzubrennen und dem Erdboden gleichzumachen."
+        },
+        "attribution": {
+          "en": "Frank’s orders by telephone, from the report of Horst Böhme, head of the Security Police, 12 June 1942",
+          "cz": "Frankovy telefonické rozkazy, z hlášení velitele bezpečnostní policie Horsta Böhmeho, 12. června 1942",
+          "zh": "弗兰克的电话命令，见安全警察头目霍斯特·伯梅的报告，1942年6月12日",
+          "de": "Franks telefonische Befehle, aus dem Bericht von Horst Böhme, Befehlshaber der Sicherheitspolizei, 12. Juni 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Dear uncle and auntie, greetings from Poland from Pepoušek and Maruška. There are only children here. Do you know where Daddy is, and where Mummy is? Is she with Anička? What does it look like in Lidice? Are you all well? … All we own is what we have on. … I have just learned that I may write only one letter. So could you give this to Grandpa and Grandma in Chýně to read? I know they will be sad, but I cannot help it.",
+          "cz": "Milý strýčku a tetičko, pozdrav z Polska zasílá Pepoušek a Maruška. Jsme zde samé děti. Nevíte, kde je tatínek, kde maminka? Je s Aničkou? Jak to vypadá v Lidicích? Jste všichni zdrávi? … Náš majetek je to, co máme na sobě. … Teď jsem se dozvěděla, že smím napsat jen jeden dopis. Tak kdybyste to dali přečíst dědečkovi a babičce do Chýně. Vím, bude jim to líto, ale nemohu si pomoci.",
+          "zh": "亲爱的叔叔、婶婶，佩波舍克和玛鲁什卡从波兰问你们好。我们这里全是孩子。你们知道爸爸在哪儿、妈妈在哪儿吗？她和安妮奇卡在一起吗？利迪策现在怎么样了？你们都好吗？……我们的全部家当，就是身上穿的这些。……我刚刚知道，我只能写一封信。请你们拿给希涅的爷爷奶奶也看看。我知道他们会难过，可是我也没有办法。",
+          "de": "Lieber Onkel, liebe Tante, Grüße aus Polen senden Pepoušek und Maruška. Hier sind lauter Kinder. Wisst Ihr, wo Papa ist und wo Mama? Ist sie bei Anička? Wie sieht es in Lidice aus? Seid Ihr alle gesund? … Unser ganzer Besitz ist das, was wir anhaben. … Gerade habe ich erfahren, dass ich nur einen Brief schreiben darf. Gebt ihn doch bitte auch Opa und Oma in Chýně zu lesen. Ich weiß, sie werden traurig sein, aber ich kann es nicht ändern."
+        },
+        "attribution": {
+          "en": "Marie Šroubková (1927–1942), postcard from Łódź, 1 July 1942",
+          "cz": "Marie Šroubková (1927–1942), korespondenční lístek z Lodže, 1. července 1942",
+          "zh": "玛丽·什劳布科娃（1927—1942），寄自罗兹的明信片，1942年7月1日",
+          "de": "Marie Šroubková (1927–1942), Postkarte aus Łódź, 1. Juli 1942"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "hromadny-hrob-lidice",
+        "relation": {
+          "en": "One hundred and seventy-three men and boys lie here",
+          "cz": "Leží tu sto sedmdesát tři mužů a chlapců",
+          "zh": "一百七十三个男人和男孩葬在这里",
+          "de": "Hier liegen hundertdreiundsiebzig Männer und Jungen"
+        }
+      },
+      {
+        "slug": "-1782584125681",
+        "relation": {
+          "en": "Twenty-six more people from Lidice were shot here on 16 June 1942",
+          "cz": "16. června 1942 tu zastřelili dalších dvacet šest lidí z Lidic",
+          "zh": "1942年6月16日，又有二十六个利迪策人在这里被枪决",
+          "de": "Am 16. Juni 1942 wurden hier weitere sechsundzwanzig Menschen aus Lidice erschossen"
+        }
+      },
+      {
+        "slug": "pamatnik-lidickych-zen-zena-s-ruzi",
+        "relation": {
+          "en": "For the women who were taken from their children and sent to the camps",
+          "cz": "Ženám, kterým vzali děti a které odvezli do táborů",
+          "zh": "纪念那些被夺走孩子、送进集中营的妇女",
+          "de": "Für die Frauen, denen man die Kinder nahm und die man in die Lager brachte"
+        }
+      },
+      {
+        "slug": "pamatnik-detskych-obeti-valky",
+        "relation": {
+          "en": "Eighty-two bronze children, one for each child who was killed",
+          "cz": "Osmdesát dva bronzových dětí, jedno za každé zavražděné",
+          "zh": "八十二尊青铜的孩子，每一尊代表一个遇害的孩子",
+          "de": "Zweiundachtzig Kinder aus Bronze, eines für jedes ermordete Kind"
+        }
+      },
+      {
+        "slug": "muzeum-pamatniku-lidice",
+        "relation": {
+          "en": "The museum tells the story of the village and its people",
+          "cz": "Muzeum vypráví příběh vesnice a jejích lidí",
+          "zh": "博物馆讲述这个村子和村里人的故事",
+          "de": "Das Museum erzählt die Geschichte des Dorfes und seiner Menschen"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Vyhlazen%C3%AD_Lidic",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        },
+        {
+          "label": "Testimonies of Lidice witnesses",
+          "description": {
+            "en": "Survivors from Lidice speak, filmed by the Lidice Memorial (17 minutes, in Czech with English subtitles)",
+            "cz": "Mluví lidé, kteří Lidice přežili, natočil Památník Lidice (17 minut)",
+            "zh": "利迪策的幸存者讲述，利迪策纪念馆拍摄（17分钟，捷克语，英文字幕）",
+            "de": "Überlebende aus Lidice erzählen, gefilmt von der Gedenkstätte Lidice (17 Minuten, Tschechisch mit englischen Untertiteln)"
+          },
+          "url": "https://www.youtube.com/watch?v=7ttWK1rJ-1c"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "when-will-i-be-shot-1942",
+    "images": [
+      "/history/when-will-i-be-shot-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Noon on 17 June 1942, 4 Biskupcova Street in Žižkov. The teacher Jan Zelenka has locked himself in the bathroom, the poison in his palm. The Gestapo are beating on the door. On the shelf stand the family’s three toothbrushes.",
+        "cz": "Poledne 17. června 1942, Biskupcova 4 na Žižkově. Učitel Jan Zelenka se zamkl v koupelně, na dlani má jed. Na dveře buší gestapo. Na poličce stojí tři zubní kartáčky celé rodiny.",
+        "zh": "1942年6月17日中午，日什科夫，比斯库普佐瓦街4号。教师扬·泽伦卡把自己锁在浴室里，手心里是那片毒药。盖世太保正在砸门。架子上放着一家三口的牙刷。",
+        "de": "Mittag des 17. Juni 1942, Biskupcova 4 in Žižkov. Der Lehrer Jan Zelenka hat sich im Bad eingeschlossen, das Gift liegt in seiner Hand. Die Gestapo hämmert gegen die Tür. Auf der Ablage stehen die drei Zahnbürsten der Familie."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.455,
+    "year": {
+      "en": "16–18 June 1942",
+      "cz": "16.–18. června 1942",
+      "zh": "1942年6月16日—18日",
+      "de": "16.–18. Juni 1942"
+    },
+    "title": {
+      "en": "The Locked Door",
+      "cz": "Zamčené dveře",
+      "zh": "锁上的门",
+      "de": "Die verschlossene Tür"
+    },
+    "hookLine": {
+      "en": "One man talked. Others chose to die first.",
+      "cz": "Jeden promluvil. Jiní raději zemřeli.",
+      "zh": "一个人开了口，另一些人宁可去死。",
+      "de": "Einer redete. Andere starben lieber."
+    },
+    "summary": {
+      "zh": "巴塔鞋店橱窗里的[[link:ten-million-crowns-1942]]那只公文包[[/link]]，终于有人认了出来。\n\n他叫卡雷尔·丘尔达，三十岁，也是从英国跳伞回来的。1939年，他在波兰认识了加布奇克和库比什，三个人走的是同一条路：波兰，法国，英国。1942年3月，他被空投回国。\n\n刺杀的第二天，丘尔达躲回了南部乡下的母亲家。报纸上天天登着被枪决的人的名字。后来，又有了[[link:the-village-that-vanished-1942]]利迪策[[/link]]。母亲催他想想办法。\n\n6月13日，贝内绍夫的捷克宪兵收到一封匿名信，上面写着刺客的名字：加布奇克和库比什。信多半是丘尔达写的。[[b]]宪兵没有把它交给德国人。[[/b]]\n\n6月16日，他坐火车到布拉格找同伴。在老城的斯瓦托什家，他浑身发抖，一根接一根地抽烟，老往窗外探身。斯瓦托什夫妇什么也没有告诉他。\n\n中午十二点三刻，他走进了盖世太保的大门。接待他的是海因茨·扬图尔：\n\n[[quote:0]]\n\n丘尔达说，那只公文包是加布奇克的，他见到的时候，里面装着刚割下来的青草。[[b]]草的事，德国人从来没有对外说过。[[/b]]他们相信他了。后来，他拿到了五百万克朗。\n\n他不知道同伴藏在哪里，但他知道谁帮过他们。他报出了一个又一个名字和地址，其中就有[[link:the-families-who-hid-them-1942]]比斯库普佐瓦街7号[[/link]]。他自己也在那里住过。\n\n刺杀以后，七名伞兵陆续躲进了新城一座东正教堂的地下墓室。玛丽·莫拉夫佐娃到处替他们找吃的。给她食物的商人爱德华·库切拉记得：\n\n[[quote:1]]\n\n6月17日凌晨四点多，盖世太保冲进了她家。玛丽找到机会走进厕所，服了毒。毒药是她几天前要来的，据说藏在一枚蜘蛛胸针里。她的丈夫被带走了。\n\n中午，他们又来到街对面的4号，抓教师扬·泽伦卡。泽伦卡把自己锁进浴室，也服了毒。附近的医生拉迪斯拉夫·多皮塔被叫了过来。泽伦卡太太趁盖世太保走开，把另一片药塞给他：\n\n[[quote:2]]\n\n泽伦卡的儿子十八岁，那天在学校上课。他从同学那里听说了家里的事，没有回去。晚上十点左右，有人在一片小树林里发现了他。他也服了毒。\n\n玛丽的小儿子弗拉斯季米尔，大家叫他阿佳，正在皮塞克的亲戚家。一封电报说他母亲病重，要他马上回来。[[b]]他母亲那时已经死了。[[/b]]\n\n盖世太保抓住他，用了几个小时的刑。他一直不肯说。据说，他们后来让他看了母亲的遗体。\n\n午夜之前，德国人知道了那座教堂。[[b]]是谁说的，已经没法完全确定，多半是阿佳。他二十一岁。[[/b]]\n\n凌晨两点，弗兰克下令进攻。那天是6月18日。照原来的安排，伞兵们就在这一天离开教堂，转移到别处去。",
+      "en": "Somebody had at last recognised [[link:ten-million-crowns-1942]]the briefcase[[/link]] in the window of the Baťa shoe shop.\n\nHis name was Karel Čurda. He was thirty, and he too had come back from England by parachute. He had met Gabčík and Kubiš in Poland in 1939, and all three had gone the same way: Poland, France, England. In March 1942 he was dropped over his own country.\n\nThe day after the attack Čurda went into hiding at his mother’s house in the south. Every day the newspapers printed the names of people who had been shot. Then came [[link:the-village-that-vanished-1942]]Lidice[[/link]]. His mother urged him to do something.\n\nOn 13 June the Czech gendarmes in Benešov received an anonymous letter with the names of the assassins: Gabčík and Kubiš. It was most probably Čurda who wrote it. [[b]]The gendarmes did not pass it on to the Germans.[[/b]]\n\nOn 16 June he took the train to Prague to look for the others. At the Svatoš family’s flat in the Old Town he shook, smoked one cigarette after another and kept leaning out of the window. The Svatošes told him nothing.\n\nAt a quarter to one he walked into Gestapo headquarters. The man who received him was Heinz Jantur:\n\n[[quote:0]]\n\nČurda said that the briefcase was Gabčík’s, and that when he saw it there had been freshly cut grass inside. [[b]]The Germans had never told anybody about the grass.[[/b]] They believed him. Later he was paid five million crowns.\n\nHe did not know where the others were hiding, but he knew who had helped them. He gave name after name and address after address, and one of them was [[link:the-families-who-hid-them-1942]]7 Biskupcova Street[[/link]]. He had stayed there himself.\n\nAfter the attack seven parachutists had gone one by one into the crypt of an Orthodox church in the New Town. Marie Moravcová went looking for food for them. Eduard Kučera, a tradesman who supplied her, remembered:\n\n[[quote:1]]\n\nSoon after four in the morning on 17 June the Gestapo burst into her flat. Marie found a moment to go into the lavatory, and took poison. She had asked for it a few days before, and is said to have carried it in a brooch shaped like a spider. Her husband was taken away.\n\nAt noon they came back to the same street, to number 4 opposite, for the teacher Jan Zelenka. He locked himself in the bathroom and took poison too. Ladislav Dopita, a doctor who lived nearby, was sent for. When the Gestapo men stepped out, Mrs Zelenková slipped him a second tablet:\n\n[[quote:2]]\n\nThe Zelenkas’ son was eighteen and at school that day. He heard from a classmate what had happened at home, and did not go back. At about ten in the evening he was found in a small wood. He had taken poison as well.\n\nMarie’s younger son Vlastimil, whom everybody called Aťa, was with relatives in Písek. A telegram said that his mother was seriously ill and that he must come at once. [[b]]By then his mother was dead.[[/b]]\n\nThe Gestapo seized him and tortured him for hours. He would not talk. It is said that in the end they showed him his mother’s body.\n\nBefore midnight the Germans knew about the church. [[b]]Who told them can no longer be said for certain. Most probably it was Aťa. He was twenty-one.[[/b]]\n\nAt two in the morning Frank gave the order to attack. It was 18 June. According to the plan, that was the day on which the parachutists were to leave the church for another hiding place.",
+      "cz": "[[link:ten-million-crowns-1942]]Aktovku[[/link]] ve výloze Baťova obchodu nakonec přece jen někdo poznal.\n\nJmenoval se Karel Čurda, bylo mu třicet a také se vrátil z Anglie na padáku. S Gabčíkem a Kubišem se poznal roku 1939 v Polsku a všichni tři šli stejnou cestou: Polsko, Francie, Anglie. V březnu 1942 ho vysadili nad domovem.\n\nDen po atentátu se Čurda ukryl u matky na jihu Čech. Noviny den co den tiskly jména zastřelených. Pak přišly [[link:the-village-that-vanished-1942]]Lidice[[/link]]. Matka na něj naléhala, aby něco udělal.\n\n13. června dostali čeští četníci v Benešově anonymní dopis se jmény atentátníků: Gabčík a Kubiš. Napsal ho nejspíš Čurda. [[b]]Četníci ho Němcům nepředali.[[/b]]\n\n16. června se vypravil vlakem do Prahy hledat ostatní. U Svatošových na Starém Městě se celý třásl, kouřil jednu cigaretu za druhou a pořád se vykláněl z okna. Svatošovi mu neřekli nic.\n\nVe tři čtvrtě na jednu vešel do budovy gestapa. Přijal ho Heinz Jantur:\n\n[[quote:0]]\n\nČurda řekl, že aktovka patří Gabčíkovi a že v ní tehdy viděl čerstvě nasekanou trávu. [[b]]O té trávě Němci nikdy nikomu neřekli.[[/b]] Uvěřili mu. Později dostal pět milionů korun.\n\nNevěděl, kde se ostatní skrývají, ale věděl, kdo jim pomáhal. Udával jedno jméno a jednu adresu za druhou a byla mezi nimi i [[link:the-families-who-hid-them-1942]]Biskupcova 7[[/link]]. Sám tam kdysi bydlel.\n\nPo atentátu se sedm parašutistů postupně ukrylo v kryptě pravoslavného kostela na Novém Městě. Marie Moravcová pro ně sháněla jídlo. Obchodník Eduard Kučera, který jí ho dával, vzpomínal:\n\n[[quote:1]]\n\n17. června po čtvrté hodině ráno vtrhlo gestapo k ní do bytu. Marie využila chvíle, vešla na záchod a vzala si jed. Vyžádala si ho o pár dní dřív a prý ho nosila v broži ve tvaru pavouka. Jejího muže odvedli.\n\nV poledne přijeli do stejné ulice znovu, tentokrát naproti do čísla 4, pro učitele Jana Zelenku. Zamkl se v koupelně a také si vzal jed. Zavolali k němu lékaře Ladislava Dopitu, který bydlel nedaleko. Když gestapáci poodešli, podala mu paní Zelenková druhou tabletu:\n\n[[quote:2]]\n\nSynovi Zelenkových bylo osmnáct a byl ten den ve škole. Od spolužáka se dozvěděl, co se doma stalo, a už se nevrátil. Kolem desáté večer ho našli v lesíku. I on si vzal jed.\n\nMariin mladší syn Vlastimil, kterému všichni říkali Aťa, byl u příbuzných v Písku. V telegramu stálo, že matka těžce onemocněla a že se má hned vrátit. [[b]]Matka už byla mrtvá.[[/b]]\n\nGestapo ho zatklo a celé hodiny ho mučilo. Nechtěl mluvit. Nakonec mu prý ukázali matčino tělo.\n\nPřed půlnocí Němci o kostele věděli. [[b]]Kdo jim to řekl, se už s jistotou říct nedá. Nejspíš Aťa. Bylo mu jednadvacet.[[/b]]\n\nVe dvě hodiny ráno vydal Frank rozkaz k útoku. Bylo 18. června. Podle původního plánu měli parašutisté právě ten den kostel opustit a přesunout se jinam.",
+      "de": "[[link:ten-million-crowns-1942]]Die Aktentasche[[/link]] im Schaufenster des Baťa-Geschäfts hatte am Ende doch jemand erkannt.\n\nEr hieß Karel Čurda, war dreißig und ebenfalls mit dem Fallschirm aus England zurückgekommen. Gabčík und Kubiš hatte er 1939 in Polen kennengelernt, und alle drei waren denselben Weg gegangen: Polen, Frankreich, England. Im März 1942 wurde er über der Heimat abgesetzt.\n\nAm Tag nach dem Attentat versteckte sich Čurda bei seiner Mutter in Südböhmen. Jeden Tag druckten die Zeitungen die Namen der Erschossenen. Dann kam [[link:the-village-that-vanished-1942]]Lidice[[/link]]. Die Mutter drängte ihn, etwas zu tun.\n\nAm 13. Juni erhielten die tschechischen Gendarmen in Benešov einen anonymen Brief mit den Namen der Attentäter: Gabčík und Kubiš. Höchstwahrscheinlich hatte ihn Čurda geschrieben. [[b]]Die Gendarmen gaben ihn nicht an die Deutschen weiter.[[/b]]\n\nAm 16. Juni fuhr er mit dem Zug nach Prag, um die anderen zu suchen. Bei der Familie Svatoš in der Altstadt zitterte er, rauchte eine Zigarette nach der anderen und lehnte sich ständig aus dem Fenster. Die Svatošs sagten ihm nichts.\n\nUm Viertel vor eins betrat er das Haus der Gestapo. Ihn empfing Heinz Jantur:\n\n[[quote:0]]\n\nČurda sagte, die Aktentasche gehöre Gabčík, und als er sie gesehen habe, sei frisch geschnittenes Gras darin gewesen. [[b]]Von dem Gras hatten die Deutschen nie jemandem erzählt.[[/b]] Sie glaubten ihm. Später bekam er fünf Millionen Kronen.\n\nWo sich die anderen versteckten, wusste er nicht, aber er wusste, wer ihnen geholfen hatte. Er nannte Namen um Namen und Adresse um Adresse, darunter auch die [[link:the-families-who-hid-them-1942]]Biskupcova 7[[/link]]. Er hatte selbst einmal dort gewohnt.\n\nNach dem Attentat waren sieben Fallschirmspringer nach und nach in der Krypta einer orthodoxen Kirche in der Neustadt untergetaucht. Marie Moravcová suchte für sie Lebensmittel zusammen. Der Händler Eduard Kučera, der ihr welche gab, erinnerte sich:\n\n[[quote:1]]\n\nAm 17. Juni kurz nach vier Uhr früh drang die Gestapo in ihre Wohnung ein. Marie fand einen Augenblick, um auf die Toilette zu gehen, und nahm Gift. Sie hatte es sich ein paar Tage zuvor erbeten und soll es in einer Brosche in Form einer Spinne getragen haben. Ihr Mann wurde abgeführt.\n\nMittags kamen sie wieder in dieselbe Straße, diesmal gegenüber in die Nummer 4, um den Lehrer Jan Zelenka zu holen. Er schloss sich im Bad ein und nahm ebenfalls Gift. Man rief den Arzt Ladislav Dopita, der in der Nähe wohnte. Als die Gestapo-Leute hinausgingen, steckte ihm Frau Zelenková eine zweite Tablette zu:\n\n[[quote:2]]\n\nDer Sohn der Zelenkas war achtzehn und an diesem Tag in der Schule. Von einem Mitschüler erfuhr er, was zu Hause geschehen war, und ging nicht mehr heim. Gegen zehn Uhr abends fand man ihn in einem Wäldchen. Auch er hatte Gift genommen.\n\nMaries jüngerer Sohn Vlastimil, den alle Aťa nannten, war bei Verwandten in Písek. In einem Telegramm stand, seine Mutter sei schwer erkrankt und er müsse sofort kommen. [[b]]Da war seine Mutter schon tot.[[/b]]\n\nDie Gestapo nahm ihn fest und folterte ihn stundenlang. Er wollte nicht reden. Am Ende soll man ihm die Leiche seiner Mutter gezeigt haben.\n\nVor Mitternacht wussten die Deutschen von der Kirche. [[b]]Wer es ihnen gesagt hat, lässt sich nicht mehr mit Sicherheit sagen. Höchstwahrscheinlich war es Aťa. Er war einundzwanzig.[[/b]]\n\nUm zwei Uhr früh gab Frank den Befehl zum Angriff. Es war der 18. Juni. Nach dem ursprünglichen Plan sollten die Fallschirmspringer genau an diesem Tag die Kirche verlassen und in ein anderes Versteck ziehen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Čurda was very agitated, his whole body was shaking, and he announced that he was a parachutist. He asked what would happen to him, when he would be shot, and what would become of his mother, whether she would be shot too. … I gave him my hand at once and promised that nothing would happen to him or his relatives, on condition that what he told us helped to find the assassins.",
+          "cz": "Čurda byl tehdy velmi rozčilen, třásl se na celém těle a oznámil, že je parašutistou. Ptal se, co s ním bude, kdy bude zastřelen a co se stane s jeho matkou, zda bude též zastřelena. … Ihned jsem mu podal ruku a dal jsem mu slib, že jemu a jeho příbuzným se nic nestane s podmínkou, že jeho údaje přispějí k vypátrání pachatelů atentátu.",
+          "zh": "丘尔达当时非常激动，浑身发抖，说自己是伞兵。他问会怎么处置他，什么时候枪毙他，他母亲会怎么样，是不是也要被枪毙。……我马上向他伸出手，答应他和他的亲属都不会有事，条件是他说的情况要有助于找到刺客。",
+          "de": "Čurda war sehr aufgeregt, zitterte am ganzen Körper und erklärte, er sei Fallschirmspringer. Er fragte, was mit ihm geschehen werde, wann er erschossen werde und was mit seiner Mutter passiere, ob sie auch erschossen werde. … Ich gab ihm sofort die Hand und versprach ihm, dass ihm und seinen Verwandten nichts geschehen werde, unter der Bedingung, dass seine Angaben helfen, die Attentäter zu finden."
+        },
+        "attribution": {
+          "en": "Heinz Jantur, Gestapo official, testimony after the war",
+          "cz": "Heinz Jantur, úředník gestapa, poválečná výpověď",
+          "zh": "海因茨·扬图尔，盖世太保官员，战后的证词",
+          "de": "Heinz Jantur, Gestapo-Beamter, Aussage nach dem Krieg"
+        }
+      },
+      {
+        "text": {
+          "en": "A week later Mrs Moravcová came, quite grey and careworn, and asked me for food again. Tins above all, which she needed for the lads in a shelter that had been found for them somewhere in Prague.",
+          "cz": "Po týdnu přijela paní Moravcová, celá zešedivělá a ustaraná a žádala mě znovu o jídlo. A to hlavně v konzervách, které potřebuje pro mládence do krytu, který pro ně našli někde v Praze.",
+          "zh": "过了一个星期，莫拉夫佐娃太太来了，头发都灰白了，满脸愁容，又向我要吃的。她主要想要罐头，说是给那些小伙子的，有人在布拉格什么地方给他们找了个藏身处。",
+          "de": "Nach einer Woche kam Frau Moravcová, ganz ergraut und voller Sorgen, und bat mich wieder um Essen. Vor allem um Konserven, die sie für die Burschen in einem Unterschlupf brauchte, den man irgendwo in Prag für sie gefunden hatte."
+        },
+        "attribution": {
+          "en": "Eduard Kučera, tradesman, recalled later",
+          "cz": "Eduard Kučera, obchodník, pozdější vzpomínka",
+          "zh": "爱德华·库切拉，商人，后来的回忆",
+          "de": "Eduard Kučera, Händler, spätere Erinnerung"
+        }
+      },
+      {
+        "text": {
+          "en": "She said: “Do something with this, doctor!” … At that moment the Gestapo men came back, took the tablet out of my hand and wanted to know what it was. I said: “I can only tell you what it isn’t.” I touched the tablet with my tongue. In an instant my mouth began to go numb.",
+          "cz": "Řekla: „Udělejte s tím něco, pane doktore!“ … Vtom se vrátili gestapáci, vzali mi tabletu z rukou, chtěli vědět, co to je. Řekl jsem: „Mohu vám jen říci, co to není.“ Zkusil jsem tabletu jazykem. V okamžiku mi začala trnout ústa.",
+          "zh": "她说：“大夫，您想想办法，把它处理掉！”……就在这时，盖世太保回来了，从我手里拿走药片，要知道这是什么。我说：“我只能告诉你们，它不是什么。”我用舌头碰了碰药片，嘴一下子就开始发麻。",
+          "de": "Sie sagte: „Machen Sie etwas damit, Herr Doktor!“ … Da kamen die Gestapo-Leute zurück, nahmen mir die Tablette aus der Hand und wollten wissen, was das sei. Ich sagte: „Ich kann Ihnen nur sagen, was es nicht ist.“ Ich berührte die Tablette mit der Zunge. Im selben Augenblick wurde mir der Mund taub."
+        },
+        "attribution": {
+          "en": "Ladislav Dopita, district doctor in Žižkov, interview, 1988",
+          "cz": "Ladislav Dopita, okresní lékař na Žižkově, rozhovor z roku 1988",
+          "zh": "拉迪斯拉夫·多皮塔，日什科夫的区医生，1988年访谈",
+          "de": "Ladislav Dopita, Bezirksarzt in Žižkov, Gespräch von 1988"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "batuv-palac",
+        "relation": {
+          "en": "Čurda recognised Gabčík’s briefcase, shown in the window here",
+          "cz": "Čurda poznal Gabčíkovu aktovku, vystavenou ve zdejší výloze",
+          "zh": "丘尔达认出了摆在这里橱窗里的公文包，那是加布奇克的",
+          "de": "Čurda erkannte Gabčíks Aktentasche, die hier im Schaufenster lag"
+        }
+      },
+      {
+        "slug": "melantrichova",
+        "relation": {
+          "en": "The Svatoš family lived at number 15, where Čurda came to ask about the others",
+          "cz": "V čísle 15 bydleli Svatošovi, u nichž se Čurda vyptával na ostatní",
+          "zh": "斯瓦托什一家住在15号，丘尔达来这里打听同伴的下落",
+          "de": "In Nummer 15 wohnte die Familie Svatoš, bei der Čurda nach den anderen fragte"
+        }
+      },
+      {
+        "slug": "petschek-palace-1782567720752",
+        "relation": {
+          "en": "The Gestapo headquarters where Čurda gave himself up",
+          "cz": "Sídlo gestapa, kam se Čurda přišel přihlásit",
+          "zh": "丘尔达自首的地方，盖世太保的总部",
+          "de": "Die Gestapo-Zentrale, in der sich Čurda stellte"
+        }
+      },
+      {
+        "slug": "pametni-deska-biskupcova-7",
+        "relation": {
+          "en": "The Moravec family’s home, raided at dawn on 17 June 1942",
+          "cz": "Dům Moravcových, kam gestapo vtrhlo 17. června 1942 za svítání",
+          "zh": "莫拉夫佐娃一家的住处，1942年6月17日凌晨遭到搜捕",
+          "de": "Das Haus der Familie Moravec, am 17. Juni 1942 im Morgengrauen gestürmt"
+        }
+      },
+      {
+        "slug": "pametni-deska-biskupcova-4",
+        "relation": {
+          "en": "The home of the teacher Jan Zelenka",
+          "cz": "Dům, kde bydlel učitel Jan Zelenka",
+          "zh": "教师扬·泽伦卡的住处",
+          "de": "Das Haus, in dem der Lehrer Jan Zelenka wohnte"
+        }
+      },
+      {
+        "slug": "cathedral-cyril-methodius",
+        "relation": {
+          "en": "The church where the seven parachutists were hiding",
+          "cz": "Kostel, kde se sedm parašutistů skrývalo",
+          "zh": "七名伞兵藏身的教堂",
+          "de": "Die Kirche, in der sich die sieben Fallschirmspringer versteckten"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Karel_%C4%8Curda",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "seven-hours-1942",
+    "images": [
+      "/history/seven-hours-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "The morning of 18 June 1942, in the crypt under the church. Gabčík, Valčík, Švarc and Hrubý push the fire hose back towards the street with a ladder. The small window is the only light they have.",
+        "cz": "Ráno 18. června 1942 v kryptě pod kostelem. Gabčík, Valčík, Švarc a Hrubý vystrkují žebříkem hasičskou hadici zpátky na ulici. Světlo k nim proniká jen malým okénkem.",
+        "zh": "1942年6月18日上午，教堂的地下墓室。加布奇克、瓦尔奇克、什瓦尔茨和赫鲁比用梯子把消防水管往街上顶。只有那扇小窗透进光来。",
+        "de": "Der Morgen des 18. Juni 1942 in der Krypta unter der Kirche. Gabčík, Valčík, Švarc und Hrubý drücken den Feuerwehrschlauch mit einer Leiter zurück auf die Straße. Licht fällt nur durch das kleine Fenster."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.46,
+    "year": {
+      "en": "18 June – 24 October 1942",
+      "cz": "18. června – 24. října 1942",
+      "zh": "1942年6月18日—10月24日",
+      "de": "18. Juni – 24. Oktober 1942"
+    },
+    "title": {
+      "en": "“Never!”",
+      "cz": "„Nikdy!“",
+      "zh": "“绝不！”",
+      "de": "„Niemals!“"
+    },
+    "hookLine": {
+      "en": "Seven men in a church, and nearly eight hundred outside.",
+      "cz": "Sedm mužů v kostele a skoro osm set venku.",
+      "zh": "教堂里七个人，外面将近八百人。",
+      "de": "Sieben Männer in einer Kirche und fast achthundert davor."
+    },
+    "summary": {
+      "zh": "六月初，中尉阿道夫·奥帕尔卡离开了藏身的人家。他没说要去哪里，只说那里会很冷。女主人把丈夫的灰毛衣给了他。她的丈夫还关在牢里。\n\n他去的是[[link:when-will-i-be-shot-1942]]新城那座教堂的地下墓室[[/link]]。那里一共藏了七个人，照看他们的是神父弗拉基米尔·佩特日克。\n\n6月17日是阿道夫的命名日。[[b]]大家等着玛丽·莫拉夫佐娃带咖啡和甜面包来，一起庆祝。[[/b]]他们不知道，她那天清晨已经死了。\n\n下午，有人从教堂往她家里打电话，多半是佩特日克。接电话的是盖世太保。他们后来在报告里写道：\n\n[[quote:0]]\n\n没有第二通电话。\n\n6月18日凌晨四点一刻，十五个德国人进了教堂，外面还围着七百多人。他们刚踏上通往楼廊的台阶，上面就开了枪。\n\n楼上是奥帕尔卡、库比什和布勃利克。[[b]]他们只有手枪和几枚炸弹，守了两个小时。[[/b]]奥帕尔卡服了毒，又向自己开了枪，身上还穿着那件灰毛衣。布勃利克也把枪对准了自己。库比什被抬出来时已经昏迷，不久就死了。\n\n这时德国人才发现，地下还有人。他们押着佩特日克去劝降。他对着墓室说：“他们叫我转告你们，你们应该投降。”德国人的报告记下了回答：\n\n[[quote:1]]\n\n守在下面的是加布奇克、瓦尔奇克、什瓦尔茨和赫鲁比。德国人从临街的小窗往里扔催泪弹，又叫来消防队灌水。[[b]]他们用一把梯子把水管一次次顶回街上，直到梯子被拽走。[[/b]]\n\n最后，德国人炸开了祭坛前的石板。墓室里响了四枪。从凌晨算起，一般说是打了七个小时。[[b]]德国人一直想抓活的，却一个人也没能审问。[[/b]]\n\n尸体摆在教堂门前。丘尔达被带来，一个一个地认。阿佳也戴着手铐被押来了。\n\n主教戈拉兹德在一个星期前才知道教堂里藏了人。他写信给当局，说一切由他承担。九月初，他、两位神父和教会的一位长老被枪决。佩特日克不肯求饶，他安慰一起坐牢的人：\n\n[[quote:2]]\n\n帮过伞兵的人，一家一家地被抓走。10月24日，在毛特豪森集中营，二百六十二个人被叫去检查身体，一个一个地进去，靠着墙量身高。[[b]]枪就藏在墙后面。[[/b]]\n\n阿佳和他的父亲在里面，加布奇克爱的姑娘安娜·马利诺娃也在里面。\n\n库比什五月里[[link:the-families-who-hid-them-1942]]写给玛丽·日拉诺娃的那封信[[/link]]留了下来。她把它一直保存到去世。\n\n那天上午十一点十二分，轮到了因德日什卡·诺瓦科娃，就是[[link:the-bend-1942]]替库比什推走自行车的那个女孩[[/link]]。[[b]]她十四岁。[[/b]]",
+      "en": "At the beginning of June Lieutenant Adolf Opálka left the flat where he had been hidden. He did not say where he was going, only that it would be cold there. The woman of the house gave him her husband’s grey sweater. Her husband was still in prison.\n\nHe was going to [[link:when-will-i-be-shot-1942]]the crypt of the church in the New Town[[/link]]. Seven men hid there in all, and the priest Vladimír Petřek looked after them.\n\n17 June is the name day of Adolf. [[b]]The men were waiting for Marie Moravcová to come with coffee and sweet buns, so that they could celebrate.[[/b]] They did not know that she had died early that morning.\n\nIn the afternoon somebody rang her flat from the church, most probably Petřek. The Gestapo answered. Their report said later:\n\n[[quote:0]]\n\nThere was no second call.\n\nAt a quarter past four in the morning on 18 June fifteen Germans entered the church. More than seven hundred others stood around it. They had hardly set foot on the stairs to the gallery when shots came from above.\n\nUp there were Opálka, Kubiš and Bublík. [[b]]They had only pistols and a few bombs, and they held out for two hours.[[/b]] Opálka took poison and shot himself, still wearing the grey sweater. Bublík turned his pistol on himself too. Kubiš was unconscious when he was carried out, and died soon after.\n\nOnly then did the Germans find that there were more men below. They brought Petřek to talk them into giving up. He said into the crypt: “They are telling me to let you know that you should surrender.” The German report recorded the answer:\n\n[[quote:1]]\n\nBelow were Gabčík, Valčík, Švarc and Hrubý. The Germans threw tear gas through the small window on the street, and sent for the fire brigade to flood the crypt. [[b]]With a ladder the four pushed the hoses back out into the street, again and again, until the ladder was pulled away from them.[[/b]]\n\nIn the end the Germans blew open the stone slab in front of the altar. Four shots sounded in the crypt. Counted from the early morning, the fight is usually said to have lasted seven hours. [[b]]The Germans had wanted them alive all along, and did not get to question a single one.[[/b]]\n\nThe bodies were laid out in front of the church. Čurda was brought to name them, one by one. Aťa was brought too, in handcuffs.\n\nBishop Gorazd had learned only a week earlier that men were hidden in the church. He wrote to the authorities that he took everything upon himself. At the beginning of September he was shot, with two priests and an elder of the church. Petřek refused to ask for mercy, and comforted those who were in prison with him:\n\n[[quote:2]]\n\nThose who had helped the parachutists were taken away, family after family. On 24 October, in the Mauthausen concentration camp, two hundred and sixty-two people were called for a medical examination. They went in one at a time and stood against the wall to have their height measured. [[b]]The gun was hidden behind the wall.[[/b]]\n\nAťa and his father were among them, and so was Anna Malinová, the girl whom Gabčík loved.\n\nThe letter that Kubiš [[link:the-families-who-hid-them-1942]]wrote to Marie Žilanová in May[[/link]] survived. She kept it until she died.\n\nAt twelve minutes past eleven that morning it was the turn of Jindřiška Nováková, the girl who [[link:the-bend-1942]]had wheeled away the bicycle for Kubiš[[/link]]. [[b]]She was fourteen.[[/b]]",
+      "cz": "Začátkem června odešel nadporučík Adolf Opálka z bytu, kde ho ukrývali. Neřekl, kam jde, jen že tam bude chladno. Paní domu mu dala šedý svetr svého muže. Ten byl stále ve vězení.\n\nŠel do [[link:when-will-i-be-shot-1942]]krypty kostela na Novém Městě[[/link]]. Skrývalo se tam celkem sedm mužů a staral se o ně kněz Vladimír Petřek.\n\n17. června má svátek Adolf. [[b]]Čekali, až přijde Marie Moravcová s kávou a buchtami a společně to oslaví.[[/b]] Nevěděli, že toho dne časně ráno zemřela.\n\nOdpoledne někdo z kostela zavolal k ní do bytu, nejspíš Petřek. Telefon zvedlo gestapo. Ve své zprávě pak napsalo:\n\n[[quote:0]]\n\nDruhý telefonát nepřišel.\n\n18. června ve čtvrt na pět ráno vstoupilo do kostela patnáct Němců. Dalších víc než sedm set ho obklíčilo. Sotva vkročili na schody ke kůru, shora se ozvala střelba.\n\nNahoře byli Opálka, Kubiš a Bublík. [[b]]Měli jen pistole a pár bomb a drželi se dvě hodiny.[[/b]] Opálka si vzal jed a zastřelil se, na sobě měl pořád ten šedý svetr. Také Bublík obrátil pistoli proti sobě. Kubiše vynesli v bezvědomí a brzy nato zemřel.\n\nTeprve pak Němci zjistili, že dole jsou další. Přivedli Petřka, aby je přemluvil. Řekl do krypty: „Tady mi říkají, že vám mám vyřídit, že se máte vzdát.“ Německá zpráva zaznamenala odpověď:\n\n[[quote:1]]\n\nDole byli Gabčík, Valčík, Švarc a Hrubý. Němci házeli okénkem z ulice slzný plyn a povolali hasiče, aby kryptu zatopili. [[b]]Ti čtyři hadice znovu a znovu vystrkovali žebříkem zpátky na ulici, dokud jim ho nevytrhli.[[/b]]\n\nNakonec Němci odstřelili kamennou desku před oltářem. V kryptě zazněly čtyři výstřely. Od časného rána to podle obvyklého údaje trvalo sedm hodin. [[b]]Němci je celou dobu chtěli dostat živé, a nevyslechli ani jednoho.[[/b]]\n\nTěla položili před kostel. Přivedli Čurdu, aby je jedno po druhém poznal. V poutech přivedli i Aťu.\n\nBiskup Gorazd se teprve před týdnem dozvěděl, že se v kostele někdo skrývá. Napsal úřadům, že všechno bere na sebe. Začátkem září ho zastřelili, spolu se dvěma kněžími a jedním ze starších církevní obce. Petřek odmítl žádat o milost a své spoluvězně utěšoval:\n\n[[quote:2]]\n\nTy, kdo parašutistům pomáhali, odváděli rodinu po rodině. 24. října zavolali v koncentračním táboře Mauthausen dvě stě šedesát dva lidí na lékařskou prohlídku. Vcházeli po jednom a stavěli se ke stěně, aby je změřili. [[b]]Zbraň byla schovaná za stěnou.[[/b]]\n\nByl mezi nimi Aťa s otcem a také Anna Malinová, dívka, kterou měl Gabčík rád.\n\nDopis, který Kubiš v květnu [[link:the-families-who-hid-them-1942]]napsal Marii Žilanové[[/link]], se zachoval. Schovávala si ho až do smrti.\n\nToho dopoledne v jedenáct hodin dvanáct minut přišla na řadu Jindřiška Nováková, dívka, která [[link:the-bend-1942]]odvezla Kubišovo kolo[[/link]]. [[b]]Bylo jí čtrnáct.[[/b]]",
+      "de": "Anfang Juni verließ Oberleutnant Adolf Opálka die Wohnung, in der man ihn versteckt hatte. Er sagte nicht, wohin er ging, nur dass es dort kalt sein werde. Die Frau des Hauses gab ihm den grauen Pullover ihres Mannes. Der saß noch immer im Gefängnis.\n\nEr ging in [[link:when-will-i-be-shot-1942]]die Krypta der Kirche in der Neustadt[[/link]]. Insgesamt versteckten sich dort sieben Männer, um die sich der Priester Vladimír Petřek kümmerte.\n\nAm 17. Juni ist der Namenstag von Adolf. [[b]]Die Männer warteten auf Marie Moravcová, die Kaffee und Buchteln bringen sollte, um mit ihnen zu feiern.[[/b]] Sie wussten nicht, dass sie an diesem Tag frühmorgens gestorben war.\n\nAm Nachmittag rief jemand aus der Kirche in ihrer Wohnung an, höchstwahrscheinlich Petřek. Die Gestapo nahm ab. In ihrem Bericht hieß es später:\n\n[[quote:0]]\n\nEinen zweiten Anruf gab es nicht.\n\nAm 18. Juni um Viertel nach vier Uhr früh betraten fünfzehn Deutsche die Kirche. Mehr als siebenhundert weitere standen rundherum. Kaum hatten sie die Treppe zur Empore betreten, fielen von oben Schüsse.\n\nOben waren Opálka, Kubiš und Bublík. [[b]]Sie hatten nur Pistolen und ein paar Bomben und hielten zwei Stunden stand.[[/b]] Opálka nahm Gift und erschoss sich, den grauen Pullover trug er noch immer. Auch Bublík richtete die Pistole gegen sich selbst. Kubiš war bewusstlos, als man ihn hinaustrug, und starb kurz darauf.\n\nErst dann merkten die Deutschen, dass unten noch mehr Männer waren. Sie holten Petřek, damit er sie zum Aufgeben überredete. Er sagte in die Krypta hinein: „Man sagt mir hier, ich soll euch ausrichten, dass ihr euch ergeben sollt.“ Der deutsche Bericht hielt die Antwort fest:\n\n[[quote:1]]\n\nUnten waren Gabčík, Valčík, Švarc und Hrubý. Die Deutschen warfen durch das kleine Fenster zur Straße Tränengas und riefen die Feuerwehr, um die Krypta zu fluten. [[b]]Mit einer Leiter schoben die vier die Schläuche immer wieder auf die Straße zurück, bis man ihnen die Leiter entriss.[[/b]]\n\nAm Ende sprengten die Deutschen die Steinplatte vor dem Altar auf. In der Krypta fielen vier Schüsse. Vom frühen Morgen an gerechnet soll der Kampf nach der üblichen Angabe sieben Stunden gedauert haben. [[b]]Die Deutschen hatten sie die ganze Zeit lebend haben wollen und konnten keinen einzigen verhören.[[/b]]\n\nDie Leichen wurden vor die Kirche gelegt. Man brachte Čurda, damit er sie erkannte, einen nach dem anderen. Auch Aťa wurde gebracht, in Handschellen.\n\nBischof Gorazd hatte erst eine Woche zuvor erfahren, dass in der Kirche Männer versteckt waren. Er schrieb den Behörden, dass er alles auf sich nehme. Anfang September wurde er erschossen, mit ihm zwei Priester und ein Ältester der Gemeinde. Petřek weigerte sich, um Gnade zu bitten, und tröstete seine Mitgefangenen:\n\n[[quote:2]]\n\nWer den Fallschirmspringern geholfen hatte, wurde abgeholt, Familie für Familie. Am 24. Oktober rief man im Konzentrationslager Mauthausen zweihundertzweiundsechzig Menschen zu einer ärztlichen Untersuchung. Sie gingen einzeln hinein und stellten sich an die Wand, um gemessen zu werden. [[b]]Die Waffe war hinter der Wand versteckt.[[/b]]\n\nUnter ihnen waren Aťa und sein Vater und auch Anna Malinová, das Mädchen, das Gabčík liebte.\n\nDer Brief, den Kubiš im Mai [[link:the-families-who-hid-them-1942]]an Marie Žilanová geschrieben hatte[[/link]], blieb erhalten. Sie bewahrte ihn bis zu ihrem Tod auf.\n\nAn jenem Vormittag um elf Uhr zwölf war Jindřiška Nováková an der Reihe, das Mädchen, das [[link:the-bend-1942]]für Kubiš das Fahrrad weggeschoben hatte[[/link]]. [[b]]Sie war vierzehn.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Thanks to the skilful behaviour of the official who was present in the flat, no suspicion arose. Had the chaplain repeated the call, it would have made him distrustful that he still could not reach Mrs Moravcová. With the extreme caution that the assassins and the clergy observed, the agents would have left their nest …",
+          "cz": "Zásluhou šikovného počínání úředníka, který byl v bytě přítomen, nevzniklo žádné podezření. Pokud by kaplan telefonát zopakoval, vzbudilo by v něm nedůvěru, že by Moravcovou stále nemohl zastihnout. Při převeliké opatrnosti, kterou atentátníci a duchovenstvo zachovávali, by agenti své hnízdo opustili…",
+          "zh": "多亏在场的那位官员应付得巧妙，对方没有起疑。要是神父再打一次，还是找不到莫拉夫佐娃，他就会起疑心。刺客和神职人员都极其小心，那些特工一定会离开他们的窝……",
+          "de": "Dank des geschickten Verhaltens des Beamten, der in der Wohnung anwesend war, entstand kein Verdacht. Hätte der Kaplan den Anruf wiederholt, so hätte es sein Misstrauen geweckt, dass er die Moravcová noch immer nicht erreichen konnte. Bei der übergroßen Vorsicht, die Attentäter und Geistlichkeit walten ließen, hätten die Agenten ihr Nest verlassen …"
+        },
+        "attribution": {
+          "en": "Heinz Pannwitz, head of the Gestapo investigation, report, September 1942",
+          "cz": "Heinz Pannwitz, vedoucí vyšetřování gestapa, zpráva ze září 1942",
+          "zh": "海因茨·潘维茨，盖世太保调查负责人，1942年9月的报告",
+          "de": "Heinz Pannwitz, Leiter der Gestapo-Ermittlungen, Bericht vom September 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Three times the assassins were called on to come out. The first time they answered: “Never!” At the second call: “Never!” And the third time: “Czechs do not surrender!”",
+          "cz": "Třikrát byli atentátníci vyzváni, ať vyjdou ven. Poprvé odpověděli: „Nikdy!“ Při druhé výzvě: „Nikdy!“ A potřetí: „Češi se nevzdávají!“",
+          "zh": "刺客三次被要求出来。第一次，他们回答：“绝不！”第二次：“绝不！”第三次：“捷克人不投降！”",
+          "de": "Dreimal wurden die Attentäter aufgefordert herauszukommen. Beim ersten Mal antworteten sie: „Niemals!“ Bei der zweiten Aufforderung: „Niemals!“ Und beim dritten Mal: „Tschechen ergeben sich nicht!“"
+        },
+        "attribution": {
+          "en": "German report on the storming of the church, 1942",
+          "cz": "Německé hlášení o dobývání kostela, 1942",
+          "zh": "德国人关于攻打教堂的报告，1942年",
+          "de": "Deutscher Bericht über die Erstürmung der Kirche, 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Nothing is in vain. Every deed for one’s country will bear fruit, one way or another.",
+          "cz": "Nic není marné, každý počin pro vlast tak či onak přinese ovoce.",
+          "zh": "没有什么是白费的。为祖国做的每一件事，总会以某种方式结出果实。",
+          "de": "Nichts ist vergeblich, jede Tat für die Heimat wird auf die eine oder andere Weise Früchte tragen."
+        },
+        "attribution": {
+          "en": "Vladimír Petřek, to his fellow prisoners, September 1942",
+          "cz": "Vladimír Petřek svým spoluvězňům, září 1942",
+          "zh": "弗拉基米尔·佩特日克对狱友说的话，1942年9月",
+          "de": "Vladimír Petřek zu seinen Mitgefangenen, September 1942"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "cathedral-cyril-methodius",
+        "relation": {
+          "en": "The church of the last fight. Bullet marks still surround the small window of the crypt",
+          "cz": "Kostel posledního boje. Kolem okénka krypty jsou dodnes stopy po kulkách",
+          "zh": "最后一战就发生在这座教堂，墓室小窗的四周至今留着弹痕",
+          "de": "Die Kirche des letzten Kampfes. Rund um das kleine Fenster der Krypta sind noch heute Einschusslöcher zu sehen"
+        }
+      },
+      {
+        "slug": "pametni-deska-biskupcova-7",
+        "relation": {
+          "en": "The home of Marie Moravcová, where the telephone rang on 17 June 1942",
+          "cz": "Dům Marie Moravcové, kde 17. června 1942 zazvonil telefon",
+          "zh": "玛丽·莫拉夫佐娃的家，1942年6月17日，电话就响在这里",
+          "de": "Das Haus von Marie Moravcová, in dem am 17. Juni 1942 das Telefon klingelte"
+        }
+      },
+      {
+        "slug": "-1782584125681",
+        "relation": {
+          "en": "Bishop Gorazd, the priests Čikl and Petřek and the elder Jan Sonnevend were shot here in September 1942",
+          "cz": "V září 1942 tu zastřelili biskupa Gorazda, kněze Čikla a Petřka a Jana Sonnevenda",
+          "zh": "1942年9月，主教戈拉兹德、神父奇克尔和佩特日克，还有教会长老扬·松内文德，在这里被枪决",
+          "de": "Im September 1942 wurden hier Bischof Gorazd, die Priester Čikl und Petřek und der Älteste Jan Sonnevend erschossen"
+        }
+      },
+      {
+        "slug": "divka-s-kolem",
+        "relation": {
+          "en": "The memorial to Jindřiška Nováková, the girl with the bicycle",
+          "cz": "Památník Jindřišky Novákové, dívky s kolem",
+          "zh": "纪念因德日什卡·诺瓦科娃，那个推自行车的女孩",
+          "de": "Das Denkmal für Jindřiška Nováková, das Mädchen mit dem Fahrrad"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Boj_v_kostele_svat%C3%BDch_Cyrila_a_Metod%C4%9Bje",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
+        },
+        {
+          "label": "The Assassination of Reinhard Heydrich (1942)",
+          "description": {
+            "en": "History Hustle on the whole operation, up to the fight in the church (8 minutes)",
+            "cz": "Kanál History Hustle o celé operaci až po boj v kostele (8 minut, anglicky)",
+            "zh": "History Hustle 频道讲整个行动，一直讲到教堂里的战斗（8分钟，英语）",
+            "de": "Der Kanal History Hustle über die ganze Operation bis zum Kampf in der Kirche (8 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=QuDOXr777kI"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "i-shall-live-a-little-longer-1942",
+    "images": [
+      "/history/i-shall-live-a-little-longer-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Terezín, June 1942. Františka Plamínková, sixty-seven, gives her last message to her fellow prisoner Zdenka Nedvědová, a young doctor. Nedvědová survived the camps, and the message with her.",
+        "cz": "Terezín, červen 1942. Sedmašedesátiletá Františka Plamínková svěřuje svůj poslední vzkaz spoluvězeňkyni, mladé lékařce Zdence Nedvědové. Nedvědová tábory přežila a vzkaz s ní.",
+        "zh": "特雷津，1942年6月。六十七岁的普拉明科娃把最后的话托付给狱友、年轻的医生兹登卡·内德韦多娃。内德韦多娃从集中营活了下来，这番话也跟着她留了下来。",
+        "de": "Theresienstadt, Juni 1942. Die siebenundsechzigjährige Františka Plamínková vertraut ihrer Mitgefangenen, der jungen Ärztin Zdenka Nedvědová, ihre letzte Botschaft an. Nedvědová überlebte die Lager und mit ihr die Botschaft."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.5,
+    "year": {
+      "en": "10–30 June 1942",
+      "cz": "10.–30. června 1942",
+      "zh": "1942年6月10日—30日",
+      "de": "10.–30. Juni 1942"
+    },
+    "title": {
+      "en": "Tell Everyone",
+      "cz": "Vyřiď všem",
+      "zh": "告诉所有人",
+      "de": "Richte es allen aus"
+    },
+    "hookLine": {
+      "en": "The Germans want one sentence. A senator, a general and a lieutenant colonel are shot on the same range.",
+      "cz": "Němci chtějí jedinou větu. Senátorka, generál a podplukovník umírají na téže střelnici.",
+      "zh": "德国人要的只是一句话。一位参议员、一位将军和一位中校，死在同一个靶场上。",
+      "de": "Die Deutschen wollen nur einen Satz. Eine Senatorin, ein General und ein Oberstleutnant sterben auf demselben Schießplatz."
+    },
+    "summary": {
+      "zh": "1942年6月10日，[[link:those-who-left-1939]]弗兰季什卡·普拉明科娃[[/link]]在朋友阿尔宾娜·霍恩扎科娃的别墅里过了一天。别墅在布拉格城外的多布日霍维采，设计它的是一位女建筑师。\n\n普拉明科娃六十七岁了。[[link:one-man-one-vote-1905]]女人的选票[[/link]]，她争到了；女教师不许结婚的规矩，她也废掉了。战争爆发那天她被抓过一次，关了六个星期。放出来以后，她照样领着妇女委员会做事。这年2月，有份报纸骂她“消极抵抗”。\n\n一年多以前，她给霍恩扎科娃写过一封信：\n\n[[quote:0]]\n\n第二天，盖世太保把她带走了。\n\n[[link:the-bend-1942]]刺杀海德里希[[/link]]的事，她没有参与。盖世太保要她保证效忠帝国，据说还要她公开谴责刺杀。她拒绝了，说这不只是为了自己，也是为了所有的女人。[[b]]要的不过是一句话，她没有说。[[/b]]他们把她送进了特雷津的监狱。\n\n那个夏天，德国人还向另一些人要过这句话。他们有的早就关在牢里，根本不可能参与刺杀。\n\n阿洛伊斯·埃利亚什也早就在牢里。去年秋天，他被判了死刑，却一直没有执行，[[link:the-butcher-arrives-1941]]他是人质[[/link]]。1939年当总理之前，他对朋友说过：\n\n[[quote:1]]\n\n6月19日，就在[[link:seven-hours-1942]]教堂里的枪声停下来的第二天[[/link]]，他在科比利西的靶场被枪决，五十一岁。[[b]]德国占领过那么多国家，被处决的总理只有他一个。[[/b]]\n\n潘克拉茨监狱里关着约瑟夫·马欣中校。他和[[link:read-it-and-pass-it-on-1939]]约瑟夫·巴拉班[[/link]]、瓦茨拉夫·莫拉韦克一起搞情报、搞破坏，人称“三王”。巴拉班去年10月被枪决，莫拉韦克今年3月在普拉什尼桥边和盖世太保交火，死在那里。只剩下马欣了。\n\n盖世太保也要他谴责刺杀。他说，他只遗憾一件事：没能亲手杀了海德里希。\n\n他有三个孩子，两个儿子一个十二岁，一个十岁。他把信写好，藏在牢房里：\n\n[[quote:2]]\n\n[[b]]信里还有一件小事，是老家的田：[[/b]]\n\n[[quote:3]]\n\n6月24日，又一个村子没有了。莱扎基只有九户人家，伞兵的电台在那里的磨坊藏过。那天电台并不在村里。大人全部被枪决，十三个孩子被带走，房子烧光了。\n\n在特雷津，普拉明科娃对狱友兹登卡·内德韦多娃说：\n\n[[quote:4]]\n\n她还请内德韦多娃转告同事们，把她们的事业继续做下去。6月28日，她被送回布拉格。\n\n6月30日，科比利西一天枪决了七十一个人。她是其中一个，马欣也是。马欣要求解开手铐，没有人理他。他就铐着双手，立正站好，喊了一声：“捷克斯洛伐克共和国万岁！”\n\n从5月30日到7月3日，三十三天，这个靶场上死了五百三十九个人，其中七十六个是女人。玛丽·马托乌什科娃和丈夫一起被枪决。她对行刑的人喊：“瞄准一点！”\n\n普拉明科娃在信里说，还要再活一阵子。[[b]]从写信那天算起，她又活了十五个月，照她所理解的那种活法。[[/b]]",
+      "en": "On 10 June 1942 [[link:those-who-left-1939]]Františka Plamínková[[/link]] spent the day at the villa of her friend Albína Honzáková. It stood in Dobřichovice, outside Prague, and it had been designed by a woman.\n\nPlamínková was sixty-seven. [[link:one-man-one-vote-1905]]Votes for women[[/link]]: she had won them. The rule that women teachers must not marry: she had got rid of it. On the day the war broke out she had been arrested once already, and held for six weeks. After her release she went on leading the Women's National Council as before. In February a newspaper had attacked her for “passive resistance”.\n\nMore than a year earlier, she had written to Honzáková:\n\n[[quote:0]]\n\nThe next day the Gestapo came for her.\n\nShe had had no part in [[link:the-bend-1942]]the attack on Heydrich[[/link]]. The Gestapo wanted her to pledge loyalty to the Reich and, it is said, to condemn the attack in public. She refused, and said that she did so not only for herself but for all women. [[b]]All they wanted was one sentence, and she did not say it.[[/b]] They sent her to the prison at Terezín.\n\nThat summer the Germans asked others for the same sentence. Some of them had been in prison for so long that they could not possibly have taken part.\n\nAlois Eliáš, too, had been in prison for a long time. He had been sentenced to death the previous autumn, but the sentence had not been carried out: [[link:the-butcher-arrives-1941]]he was a hostage[[/link]]. In 1939, before he became prime minister, he had said to a friend:\n\n[[quote:1]]\n\nOn 19 June, [[link:seven-hours-1942]]the day after the shooting in the church had stopped[[/link]], he was executed at the Kobylisy shooting range. He was fifty-one. [[b]]Of all the countries the Germans occupied, his was the only one whose prime minister they executed.[[/b]]\n\nIn Pankrác Prison sat Lieutenant Colonel Josef Mašín. With [[link:read-it-and-pass-it-on-1939]]Josef Balabán[[/link]] and Václav Morávek he had gathered intelligence and carried out sabotage; people called them the Three Kings. Balabán had been shot the previous October. Morávek had died in March, in a gunfight with the Gestapo by the Powder Bridge. Only Mašín was left.\n\nThe Gestapo wanted him to condemn the attack as well. He said that he regretted only one thing: that he had not been able to kill Heydrich himself.\n\nHe had three children. The two boys were twelve and ten. He wrote them a letter and hid it in his cell:\n\n[[quote:2]]\n\n[[b]]There was one small matter in the letter too, the family farm:[[/b]]\n\n[[quote:3]]\n\nOn 24 June another village disappeared. Ležáky had only nine houses. The parachutists' radio had once been hidden in the mill there. That day it was not even in the village. All the adults were shot, thirteen children were taken away, and the houses were burnt down.\n\nIn Terezín Plamínková said to a fellow prisoner, Zdenka Nedvědová-Nejedlá:\n\n[[quote:4]]\n\nShe also asked her to tell the women she had worked with to carry on. On 28 June she was brought back to Prague.\n\nOn 30 June seventy-one people were shot at Kobylisy in a single day. She was one of them, and so was Mašín. He asked for his handcuffs to be taken off, and was refused. So he stood to attention with his hands chained and called out: “Long live the Czechoslovak Republic!”\n\nFrom 30 May to 3 July, in thirty-three days, five hundred and thirty-nine people died on this shooting range, seventy-six of them women. Marie Matoušková was shot together with her husband. She called to the firing squad: “Shoot straight!”\n\nIn her letter Plamínková had said that she would live a little longer. [[b]]From the day she wrote it she lived for another fifteen months, the way she understood life.[[/b]]",
+      "cz": "10. června 1942 strávila [[link:those-who-left-1939]]Františka Plamínková[[/link]] den ve vile své přítelkyně Albíny Honzákové. Vila stála v Dobřichovicích za Prahou a navrhla ji žena.\n\nPlamínkové bylo šedesát sedm let. [[link:one-man-one-vote-1905]]Volební právo pro ženy[[/link]] vybojovala. Pravidlo, že se učitelky nesmějí vdávat, pomohla zrušit. V den, kdy začala válka, ji zatkli poprvé a drželi šest týdnů. Po propuštění vedla Ženskou národní radu dál. V únoru ji jedny noviny napadly za „pasivní rezistenci“.\n\nO víc než rok dřív napsala Honzákové:\n\n[[quote:0]]\n\nDruhý den si pro ni přišlo gestapo.\n\nS [[link:the-bend-1942]]atentátem na Heydricha[[/link]] neměla nic společného. Gestapo po ní chtělo slib věrnosti Říši a prý i to, aby atentát veřejně odsoudila. Odmítla a řekla, že to dělá nejen za sebe, ale za všechny ženy. [[b]]Chtěli od ní jedinou větu a ona ji neřekla.[[/b]] Poslali ji do věznice v Terezíně.\n\nTu větu chtěli Němci toho léta i po jiných. Někteří byli ve vězení už tak dlouho, že se na atentátu vůbec nemohli podílet.\n\nDávno ve vězení byl i Alois Eliáš. Předchozího podzimu ho odsoudili k smrti, ale rozsudek nevykonali: [[link:the-butcher-arrives-1941]]byl rukojmím[[/link]]. Než se v roce 1939 stal předsedou vlády, řekl příteli:\n\n[[quote:1]]\n\n19. června, [[link:seven-hours-1942]]den poté, co v kostele utichla střelba[[/link]], ho popravili na střelnici v Kobylisích. Bylo mu jedenapadesát. [[b]]Němci obsadili tolik zemí, ale předsedu vlády popravili jen v jedné z nich.[[/b]]\n\nV pankrácké věznici seděl podplukovník Josef Mašín. S [[link:read-it-and-pass-it-on-1939]]Josefem Balabánem[[/link]] a Václavem Morávkem opatřoval zprávy a prováděl sabotáže; říkalo se jim Tři králové. Balabána zastřelili předchozího října. Morávek zahynul v březnu v přestřelce s gestapem u Prašného mostu. Zbýval už jen Mašín.\n\nGestapo chtělo, aby atentát odsoudil i on. Řekl, že lituje jen jednoho: že Heydricha nemohl zabít sám.\n\nMěl tři děti. Chlapcům bylo dvanáct a deset. Napsal jim dopis a schoval ho v cele:\n\n[[quote:2]]\n\n[[b]]V dopise byla i jedna drobnost, rodný statek:[[/b]]\n\n[[quote:3]]\n\n24. června zmizela další vesnice. Ležáky měly jen devět domů. V tamním mlýně se kdysi skrývala vysílačka parašutistů. Ten den ve vsi vůbec nebyla. Všechny dospělé zastřelili, třináct dětí odvezli a domy vypálili.\n\nV Terezíně řekla Plamínková spoluvězeňkyni Zdence Nedvědové-Nejedlé:\n\n[[quote:4]]\n\nPoprosila ji také, ať vyřídí jejím spolupracovnicím, aby na společné věci pracovaly dál. 28. června ji odvezli zpátky do Prahy.\n\n30. června zastřelili v Kobylisích za jediný den sedmdesát jedna lidí. Byla mezi nimi ona i Mašín. Mašín žádal, aby mu sňali pouta, a odmítli to. Postavil se tedy do pozoru se spoutanýma rukama a zvolal: „Ať žije Československá republika!“\n\nOd 30. května do 3. července, za třiatřicet dní, zemřelo na této střelnici pět set třicet devět lidí, z toho sedmdesát šest žen. Marii Matouškovou zastřelili společně s manželem. Na popravčí četu zavolala: „Střílejte dobře!“\n\nPlamínková v dopise psala, že bude ještě trochu žít. [[b]]Od toho dne žila dalších patnáct měsíců, tak jak ona životu rozuměla.[[/b]]",
+      "de": "Den 10. Juni 1942 verbrachte [[link:those-who-left-1939]]Františka Plamínková[[/link]] in der Villa ihrer Freundin Albína Honzáková. Die Villa stand in Dobřichovice vor den Toren Prags, und entworfen hatte sie eine Frau.\n\nPlamínková war siebenundsechzig. [[link:one-man-one-vote-1905]]Das Wahlrecht für Frauen[[/link]] hatte sie erkämpft. Die Regel, dass Lehrerinnen nicht heiraten durften, hatte sie mit zu Fall gebracht. Am Tag, an dem der Krieg begann, war sie schon einmal verhaftet und sechs Wochen festgehalten worden. Danach leitete sie den Nationalen Frauenrat weiter wie zuvor. Im Februar griff eine Zeitung sie wegen „passiven Widerstands“ an.\n\nMehr als ein Jahr zuvor hatte sie Honzáková geschrieben:\n\n[[quote:0]]\n\nAm nächsten Tag holte die Gestapo sie ab.\n\nMit [[link:the-bend-1942]]dem Attentat auf Heydrich[[/link]] hatte sie nichts zu tun. Die Gestapo verlangte von ihr ein Treuegelöbnis auf das Reich und angeblich auch, dass sie das Attentat öffentlich verurteilte. Sie weigerte sich und sagte, sie tue das nicht nur für sich, sondern für alle Frauen. [[b]]Man wollte nur einen Satz von ihr, und sie sagte ihn nicht.[[/b]] Man brachte sie ins Gefängnis von Theresienstadt.\n\nDiesen Satz verlangten die Deutschen in jenem Sommer auch von anderen. Manche saßen schon so lange in Haft, dass sie an dem Attentat gar nicht beteiligt gewesen sein konnten.\n\nAuch Alois Eliáš saß seit Langem in Haft. Im Herbst zuvor war er zum Tode verurteilt worden, doch das Urteil wurde nicht vollstreckt: [[link:the-butcher-arrives-1941]]Er war eine Geisel[[/link]]. Bevor er 1939 Ministerpräsident wurde, hatte er zu einem Freund gesagt:\n\n[[quote:1]]\n\nAm 19. Juni, [[link:seven-hours-1942]]einen Tag nachdem in der Kirche die Schüsse verstummt waren[[/link]], wurde er auf dem Schießplatz in Kobylisy hingerichtet. Er war einundfünfzig. [[b]]So viele Länder die Deutschen auch besetzten, nur in einem richteten sie den Ministerpräsidenten hin.[[/b]]\n\nIm Gefängnis Pankrác saß Oberstleutnant Josef Mašín. Mit [[link:read-it-and-pass-it-on-1939]]Josef Balabán[[/link]] und Václav Morávek hatte er Nachrichten beschafft und Sabotage verübt; man nannte sie die Drei Könige. Balabán war im Oktober zuvor erschossen worden. Morávek starb im März bei einem Feuergefecht mit der Gestapo an der Pulverbrücke. Nur Mašín war noch übrig.\n\nAuch er sollte das Attentat verurteilen. Er sagte, er bedaure nur eines: dass er Heydrich nicht selbst habe töten können.\n\nEr hatte drei Kinder. Die beiden Jungen waren zwölf und zehn. Er schrieb ihnen einen Brief und versteckte ihn in der Zelle:\n\n[[quote:2]]\n\n[[b]]In dem Brief stand auch eine Kleinigkeit, der Hof der Familie:[[/b]]\n\n[[quote:3]]\n\nAm 24. Juni verschwand noch ein Dorf. Ležáky hatte nur neun Häuser. In der Mühle dort war einmal das Funkgerät der Fallschirmspringer versteckt gewesen. An diesem Tag war es gar nicht im Dorf. Alle Erwachsenen wurden erschossen, dreizehn Kinder weggebracht und die Häuser niedergebrannt.\n\nIn Theresienstadt sagte Plamínková zu ihrer Mitgefangenen Zdenka Nedvědová-Nejedlá:\n\n[[quote:4]]\n\nSie bat sie auch, ihren Mitarbeiterinnen auszurichten, dass sie weiterarbeiten sollten. Am 28. Juni brachte man sie zurück nach Prag.\n\nAm 30. Juni wurden in Kobylisy an einem einzigen Tag einundsiebzig Menschen erschossen. Sie war darunter, und auch Mašín. Er verlangte, dass man ihm die Handschellen abnahm, und es wurde ihm verweigert. So nahm er mit gefesselten Händen Haltung an und rief: „Es lebe die Tschechoslowakische Republik!“\n\nVom 30. Mai bis zum 3. Juli, in dreiunddreißig Tagen, starben auf diesem Schießplatz fünfhundertneununddreißig Menschen, sechsundsiebzig davon Frauen. Marie Matoušková wurde zusammen mit ihrem Mann erschossen. Dem Hinrichtungskommando rief sie zu: „Schießt gut!“\n\nIn ihrem Brief hatte Plamínková geschrieben, sie werde noch ein wenig leben. [[b]]Von jenem Tag an lebte sie noch fünfzehn Monate, so wie sie das Leben verstand.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "I shall live a little longer, the way I understand life: working for a better life for women, above all an inner one. So that they may be better because they will be freer, and so grow straighter.",
+          "cz": "Já budu ještě trochu žít, jak já životu rozumím: V práci za lepší život, ale hlavně vnitřní, žen. Aby byly lepší, protože budou svobodnější a tím porostou rovněji.",
+          "zh": "我还要再活一阵子，照我所理解的那种活法：为了让女人过上更好的生活而工作，尤其是内心的生活。让她们因为更自由而变得更好，也就能长得更直。",
+          "de": "Ich werde noch ein wenig leben, so wie ich das Leben verstehe: in der Arbeit für ein besseres Leben der Frauen, vor allem ein inneres. Damit sie besser werden, weil sie freier sein werden und dadurch gerader wachsen."
+        },
+        "attribution": {
+          "en": "Františka Plamínková to Albína Honzáková, 25 March 1941",
+          "cz": "Františka Plamínková Albíně Honzákové, 25. března 1941",
+          "zh": "弗兰季什卡·普拉明科娃致阿尔宾娜·霍恩扎科娃，1941年3月25日",
+          "de": "Františka Plamínková an Albína Honzáková, 25. März 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "If I don’t take it, the scoundrels will get it. If I do, I won’t escape the noose.",
+          "cz": "Nevezmu-li to, dostanou to lumpové, vezmu-li to, oprátka mne nemine.",
+          "zh": "我不接，这位子就落到无赖手里；我接了，绞索就躲不掉。",
+          "de": "Nehme ich es nicht an, bekommen es die Lumpen. Nehme ich es an, entgehe ich dem Strick nicht."
+        },
+        "attribution": {
+          "en": "Alois Eliáš to a friend, 1939",
+          "cz": "Alois Eliáš příteli, 1939",
+          "zh": "阿洛伊斯·埃利亚什对朋友说，1939年",
+          "de": "Alois Eliáš zu einem Freund, 1939"
+        }
+      },
+      {
+        "text": {
+          "en": "I did not want to let you, too, become enslaved one day, but to have you remain free citizens. Remember that defending the freedom of your country and nation is the first duty of every conscious Czech.",
+          "cz": "Nechtěl jsem připustit, abyste jednou i vy byli porobenými otroky, nýbrž abyste zůstali svobodnými a volnými občany. Pamatujte si, že hájit svobodu své vlasti a národa jest první povinností každého uvědomělého Čecha.",
+          "zh": "我不愿让你们有一天也沦为奴隶，我要你们一直做自由的公民。你们要记住，保卫祖国和民族的自由，是每一个有觉悟的捷克人的首要责任。",
+          "de": "Ich wollte nicht zulassen, dass auch ihr eines Tages geknechtete Sklaven werdet, sondern dass ihr freie Bürger bleibt. Merkt euch, dass die Freiheit seiner Heimat und seines Volkes zu verteidigen die erste Pflicht jedes bewussten Tschechen ist."
+        },
+        "attribution": {
+          "en": "Josef Mašín to his children, Pankrác Prison, 1942",
+          "cz": "Josef Mašín svým dětem, věznice Pankrác, 1942",
+          "zh": "约瑟夫·马欣写给孩子们，潘克拉茨监狱，1942年",
+          "de": "Josef Mašín an seine Kinder, Gefängnis Pankrác, 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Boys, I have one more wish. One of you will take over the family farm. Of course, it is not a condition. If you don’t feel like it, you needn’t.",
+          "cz": "Chlapci, mám ještě jedno přání. Jeden z vás se ujme rodného statku. Ovšem, není to žádná podmínka. Nebudete-li mít chuti, nemusíte.",
+          "zh": "孩子们，我还有一个愿望。你们俩有一个来接管老家的农庄。当然，这不是条件。你们要是不愿意，也不必。",
+          "de": "Jungs, ich habe noch einen Wunsch. Einer von euch übernimmt den Hof der Familie. Natürlich ist das keine Bedingung. Wenn ihr keine Lust habt, müsst ihr nicht."
+        },
+        "attribution": {
+          "en": "Josef Mašín to his children, Pankrác Prison, 1942",
+          "cz": "Josef Mašín svým dětem, věznice Pankrác, 1942",
+          "zh": "约瑟夫·马欣写给孩子们，潘克拉茨监狱，1942年",
+          "de": "Josef Mašín an seine Kinder, Gefängnis Pankrác, 1942"
+        }
+      },
+      {
+        "text": {
+          "cz": "Vidíš, jak pospíchají, aby to se mnou skoncovali. Vyřiď všem, že jsem byla popravena bez výslechu a bez soudu.",
+          "en": "You see what a hurry they are in to be done with me. Tell everyone that I was executed without an interrogation and without a trial.",
+          "zh": "你看，他们多着急要了结我。告诉所有人，我没有经过审问，也没有经过审判，就被处决了。",
+          "de": "Du siehst, wie eilig sie es haben, mit mir Schluss zu machen. Richte allen aus, dass ich ohne Verhör und ohne Gericht hingerichtet worden bin."
+        },
+        "attribution": {
+          "en": "Františka Plamínková, as recorded by Zdenka Nedvědová-Nejedlá",
+          "cz": "Františka Plamínková, jak ji zaznamenala Zdenka Nedvědová-Nejedlá",
+          "zh": "弗兰季什卡·普拉明科娃，由兹登卡·内德韦多娃记录",
+          "de": "Františka Plamínková, festgehalten von Zdenka Nedvědová-Nejedlá"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "-1782584125681",
+        "relation": {
+          "en": "Eliáš, Mašín and Plamínková were shot here in June 1942",
+          "cz": "V červnu 1942 zde zastřelili Eliáše, Mašína i Plamínkovou",
+          "zh": "1942年6月，埃利亚什、马欣和普拉明科娃都在这里被枪决",
+          "de": "Hier wurden im Juni 1942 Eliáš, Mašín und Plamínková erschossen"
+        }
+      },
+      {
+        "slug": "koncentracni-tabor-terezin",
+        "relation": {
+          "en": "Plamínková was held in the Gestapo prison here, in the Small Fortress, and gave her last message to a fellow prisoner",
+          "cz": "Plamínkovou tu věznilo gestapo v Malé pevnosti; spoluvězeňkyni zde svěřila svůj poslední vzkaz",
+          "zh": "普拉明科娃被关在这里小要塞的盖世太保监狱，把最后的话托付给了狱友",
+          "de": "Hier, im Gestapo-Gefängnis der Kleinen Festung, saß Plamínková in Haft und vertraute einer Mitgefangenen ihre letzte Botschaft an"
+        }
+      },
+      {
+        "slug": "pankrc-prison-1782564726175",
+        "relation": {
+          "en": "Mašín hid the letter to his children in his cell here",
+          "cz": "Mašín zde v cele ukryl dopis svým dětem",
+          "zh": "马欣把写给孩子们的信藏在这里的牢房中",
+          "de": "Hier versteckte Mašín in seiner Zelle den Brief an seine Kinder"
+        }
+      },
+      {
+        "slug": "prasny-most",
+        "relation": {
+          "en": "Václav Morávek died near here in March 1942",
+          "cz": "Nedaleko odtud zahynul v březnu 1942 Václav Morávek",
+          "zh": "1942年3月，瓦茨拉夫·莫拉韦克死在这附近",
+          "de": "Hier in der Nähe starb im März 1942 Václav Morávek"
+        }
+      },
+      {
+        "slug": "pamatnik-lezaky",
+        "relation": {
+          "en": "The village was destroyed on 24 June 1942; stone outlines mark its houses",
+          "cz": "Osada byla zničena 24. června 1942; její domy připomínají kamenné obrysy",
+          "zh": "1942年6月24日，这个村子被毁掉了，石头轮廓标出原来的房子",
+          "de": "Das Dorf wurde am 24. Juni 1942 zerstört; Umrisse aus Stein markieren seine Häuser"
+        }
+      },
+      {
+        "slug": "zakladni-skola-fr-plaminkove",
+        "relation": {
+          "en": "Plamínková taught mathematics here; the school now bears her name",
+          "cz": "Plamínková zde učila matematiku; škola dnes nese její jméno",
+          "zh": "普拉明科娃在这里教过数学，学校如今以她命名",
+          "de": "Hier unterrichtete Plamínková Mathematik; heute trägt die Schule ihren Namen"
+        }
+      },
+      {
+        "slug": "prazska-mestska-pojistovna",
+        "relation": {
+          "en": "Plamínková lived and worked here from 1914 to 1939; a plaque recalls her",
+          "cz": "Plamínková zde žila a pracovala v letech 1914–1939; připomíná ji pamětní deska",
+          "zh": "1914到1939年，普拉明科娃在这里生活和工作，楼上有纪念她的牌匾",
+          "de": "Hier lebte und arbeitete Plamínková von 1914 bis 1939; eine Tafel erinnert an sie"
+        }
+      },
+      {
+        "slug": "wallenstein-palace",
+        "relation": {
+          "en": "Today’s Senate has a plaque to Senator Plamínková",
+          "cz": "V sídle dnešního Senátu připomíná senátorku Plamínkovou pamětní deska",
+          "zh": "今天的参议院里有一块牌子，纪念参议员普拉明科娃",
+          "de": "Im heutigen Senat erinnert eine Tafel an die Senatorin Plamínková"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Franti%C5%A1ka_Plam%C3%ADnkov%C3%A1",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Františka Plamínková, Rádio Junior",
+          "description": {
+            "en": "Czech Radio tells the story of the woman who stood up to Hitler (6 minutes, in Czech)",
+            "cz": "Český rozhlas vypráví o ženě, která se postavila Hitlerovi (6 minut)",
+            "zh": "捷克广播电台讲述这位敢和希特勒对着干的女人（6分钟，捷克语）",
+            "de": "Der Tschechische Rundfunk erzählt von der Frau, die Hitler die Stirn bot (6 Minuten, auf Tschechisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=_UbawPVL6bg"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-germans-broke-it-first-1942",
+    "images": [
+      "/history/the-germans-broke-it-first-1942.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "London, July 1942: Edvard Beneš, Jan Masaryk (far left) and Anthony Eden (with the pencil) weigh the draft on the Munich Agreement word by word. Paper tape on the windows guards against flying glass in an air raid.",
+        "cz": "Londýn, červenec 1942: Edvard Beneš, Jan Masaryk (úplně vlevo) a Anthony Eden (s tužkou) zvažují návrh o mnichovské dohodě slovo za slovem. Papírové pásky na oknech chrání před střepy při náletu.",
+        "zh": "1942年7月，伦敦：爱德华·贝奈斯、扬·马萨里克（最左）和安东尼·艾登（拿铅笔者）逐字斟酌关于慕尼黑协定的草稿。窗上贴着纸条，防止空袭时玻璃四溅。",
+        "de": "London, Juli 1942: Edvard Beneš, Jan Masaryk (ganz links) und Anthony Eden (mit dem Bleistift) wägen den Entwurf zum Münchner Abkommen Wort für Wort ab. Papierstreifen an den Fenstern schützen bei Luftangriffen vor Glassplittern."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1942.59,
+    "year": {
+      "en": "3 July – 12 August 1942",
+      "cz": "3. července – 12. srpna 1942",
+      "zh": "1942年7月3日—8月12日",
+      "de": "3. Juli – 12. August 1942"
+    },
+    "title": {
+      "en": "The Germans Broke It First",
+      "cz": "Němci ji porušili první",
+      "zh": "德国人先毁的约",
+      "de": "Die Deutschen haben es zuerst gebrochen"
+    },
+    "hookLine": {
+      "en": "Britain drops the Munich Agreement, and takes great care over how to put it.",
+      "cz": "Británie se zříká mnichovské dohody a velmi pečlivě volí slova.",
+      "zh": "英国不认慕尼黑协定了，至于怎么说，它斟酌了很久。",
+      "de": "Großbritannien rückt vom Münchner Abkommen ab und wählt seine Worte sehr sorgfältig."
+    },
+    "summary": {
+      "zh": "1942年7月3日，[[link:ten-million-crowns-1942]]戒严[[/link]]结束了。瓦茨拉夫广场上站满了人，据说有二十万。总统哈卡也来了。大家被叫来宣誓，效忠帝国。最后奏起捷克国歌，人们举着右臂听完。\n\n站在最前面的是各地的市长。据历史学者说，弗兰克事先把他们叫到卢采尔纳宫，讲清楚了：谁不带头敬礼，他的村镇就可能和[[link:the-village-that-vanished-1942]]利迪策[[/link]]一个下场。谁也不敢拿全村人的命去试。\n\n在伦敦，捷克人不用举手。不过，他们的总统也有一件事，怎么也办不成。\n\n爱德华·贝奈斯想让英国收回[[link:peace-for-our-time-1938]]在慕尼黑签下的字[[/link]]，承认共和国从来没有中断过。前一年，他和同事在备忘录里写道：\n\n[[quote:0]]\n\n英国人很同情，也很为难。丘吉尔两年前就[[link:london-calling-1940]]在广播里[[/link]]说过，慕尼黑协定已经被德国人毁了。可是，在广播里说是一回事，写成公文是另一回事。\n\n[[b]]要是承认当初签错了，别人就会问，英国签过的其他字还算不算数。[[/b]]到了1942年春天，谈判停住了。\n\n6月4日，贝奈斯又去见外交大臣安东尼·艾登。海德里希正好死在这一天。这是巧合，没有人计划过。可是没过几天，全世界都知道了利迪策。月底，贝奈斯对着英国新闻片的镜头说：\n\n[[quote:1]]\n\n那个月，莫斯科也对贝奈斯说，慕尼黑的事，它一概不认。谈判又动了起来。\n\n剩下的是措辞。草稿末尾本来有一句客气话：其余的问题，两国以后再友好地商量。英国外交官请他们删掉，[[b]]怕议会里有人问，其余的问题是什么。[[/b]]\n\n8月5日，艾登在下议院宣布了结果：\n\n[[quote:2]]\n\n换句话说，[[b]]约是德国人先毁的，英国只是不必再守了。[[/b]]当初该不该签，他没有说。\n\n一位议员站起来，祝贺政府谴责了慕尼黑协定。艾登并没有谴责它，不过也没有纠正他。\n\n艾登还说，利迪策这样的事，震动了文明世界的良心。当年主张向希特勒让步的人里，有一位是议员阿斯特夫人。共产党议员威廉·加拉赫抓住了机会：\n\n[[quote:3]]\n\n议会记录到这里就结束了。\n\n外交部长扬·马萨里克给艾登回了信。他说，捷克斯洛伐克接受这个“实际的解决办法”，[[b]]但是自己的立场不变。[[/b]]在他们看来，那份协定从来就没有算过数。\n\n一个星期后，布拉格也说话了。保护国政府宣布，贝奈斯是叛徒，没有资格替捷克人说话。[[b]]英国人终于放下了慕尼黑，出来抗议的却是布拉格的政府。[[/b]]伦敦答复说，这些话是在纳粹影响下说的，不必当真。\n\n10月，贝奈斯给家乡的抵抗组织捎去口信：\n\n[[quote:4]]\n\n同一封口信里，还有一件艾登没有对议会讲的事：战后要是让一部分居民迁走，英国一定会同意。英国内阁7月就已经在原则上点了头。[[b]]他说的是德意志人和匈牙利人。[[/b]]\n\n8月5日那天，没有人问起这件事。",
+      "en": "On 3 July 1942 [[link:ten-million-crowns-1942]]martial law[[/link]] came to an end. Wenceslas Square was full of people, two hundred thousand by one count. President Hácha was there too. They had been called together to swear loyalty to the Reich. At the end the Czech anthem was played, and they listened to it with their right arms raised.\n\nIn the front rows stood the mayors. According to one historian, Frank had summoned them to the Lucerna Palace beforehand and made himself clear: if a mayor did not lead the salute, his town might go the way of [[link:the-village-that-vanished-1942]]Lidice[[/link]]. Nobody was going to test that with the lives of a whole village.\n\nIn London the Czechs did not have to raise their arms. But their president, too, had something that he could not get done.\n\nEdvard Beneš wanted Britain to take back [[link:peace-for-our-time-1938]]its signature at Munich[[/link]], and to accept that the republic had never ceased to exist. The year before, he and his colleagues had written in a memorandum:\n\n[[quote:0]]\n\nThe British were sympathetic, and embarrassed. Two years earlier Churchill had said [[link:london-calling-1940]]on the radio[[/link]] that the Germans had destroyed the Munich Agreement. But saying it on the radio was one thing, and putting it in an official letter was another.\n\n[[b]]If Britain admitted that it had been wrong to sign, people would ask what its other signatures were worth.[[/b]] By the spring of 1942 the talks had come to a stop.\n\nOn 4 June Beneš went to see the Foreign Secretary, Anthony Eden, once more. It happened to be the day Heydrich died. That was a coincidence, and nobody had planned it. But within days the whole world knew about Lidice. At the end of the month Beneš said to the camera of a British newsreel:\n\n[[quote:1]]\n\nThat month Moscow, too, told Beneš that it recognised nothing at all of what had been done at Munich. The talks began to move again.\n\nWhat remained was the wording. At the end of the draft there was a courteous sentence: the two countries would discuss the remaining questions later, in a friendly spirit. The British diplomats asked for it to be taken out. [[b]]Somebody in Parliament might ask what the remaining questions were.[[/b]]\n\nOn 5 August Eden told the House of Commons the result:\n\n[[quote:2]]\n\nIn other words, [[b]]the Germans broke it first, and Britain no longer had to keep it.[[/b]] Whether it should have been signed at all, he did not say.\n\nOne member rose to congratulate the government on denouncing the Munich Agreement. Eden had not denounced it. He did not correct him either.\n\nEden also said that acts such as the destruction of Lidice had stirred the conscience of the civilised world. Among those who had once been in favour of giving way to Hitler was a member of the House, Lady Astor. The Communist member William Gallacher saw his chance:\n\n[[quote:3]]\n\nThere the record of the debate ends.\n\nThe Foreign Minister, Jan Masaryk, wrote back to Eden. Czechoslovakia, he said, accepted this as “a practical solution”, [[b]]but its own position had not changed.[[/b]] As the Czechoslovaks saw it, the agreement had never counted.\n\nA week later Prague spoke up as well. The government of the Protectorate declared that Beneš was a traitor and had no right to speak for the Czechs. [[b]]The British had let go of Munich at last, and it was the government in Prague that protested.[[/b]] London replied that this had been said under Nazi influence and need not be taken seriously.\n\nIn October Beneš sent a message to the resistance at home:\n\n[[quote:4]]\n\nThe same message mentioned something that Eden had not told Parliament: if part of the population were to be moved out after the war, Britain would certainly agree. In July the British cabinet had already nodded to it in principle. [[b]]He meant the Germans and the Hungarians.[[/b]]\n\nOn 5 August nobody had asked about it.",
+      "cz": "3. července 1942 skončilo [[link:ten-million-crowns-1942]]stanné právo[[/link]]. Václavské náměstí bylo plné lidí, prý jich bylo dvě stě tisíc. Přijel i prezident Hácha. Svolali je, aby přísahali věrnost Říši. Na závěr zazněla česká hymna a lidé ji vyslechli se zdviženou pravicí.\n\nV prvních řadách stáli starostové. Podle historika si je Frank předem pozval do Lucerny a řekl jim to jasně: kdo nepůjde se zdravením příkladem, toho obec může dopadnout jako [[link:the-village-that-vanished-1942]]Lidice[[/link]]. Nikdo se to neodvážil zkoušet s životy celé vesnice.\n\nV Londýně Češi zdvihat ruce nemuseli. Ale i jejich prezident měl jednu věc, která se mu pořád nedařila.\n\nEdvard Beneš chtěl, aby Británie vzala zpět [[link:peace-for-our-time-1938]]svůj podpis z Mnichova[[/link]] a uznala, že republika nikdy nepřestala existovat. O rok dřív napsal se svými spolupracovníky v memorandu:\n\n[[quote:0]]\n\nBritové měli pochopení a byli v rozpacích. Churchill už před dvěma lety řekl [[link:london-calling-1940]]v rozhlase[[/link]], že mnichovskou dohodu zničili Němci. Jenže říct to v rozhlase je jedna věc a napsat to do úředního dopisu druhá.\n\n[[b]]Kdyby Británie přiznala, že neměla podepisovat, začali by se lidé ptát, co platí její ostatní podpisy.[[/b]] Na jaře 1942 se jednání zastavilo.\n\n4. června šel Beneš znovu za ministrem zahraničí Anthonym Edenem. Shodou okolností toho dne zemřel Heydrich. Nikdo to tak neplánoval. Za pár dní ale celý svět věděl o Lidicích. Koncem měsíce řekl Beneš do kamery britského filmového týdeníku:\n\n[[quote:1]]\n\nToho měsíce také Moskva Benešovi sdělila, že z Mnichova neuznává vůbec nic. Jednání se znovu pohnulo.\n\nZbývala slova. Na konci návrhu stála zdvořilá věta, že ostatní otázky obě země proberou později a v přátelském duchu. Britští diplomaté požádali, aby se vypustila. [[b]]Někdo v parlamentu by se mohl zeptat, jaké ostatní otázky to jsou.[[/b]]\n\n5. srpna oznámil Eden výsledek v Dolní sněmovně:\n\n[[quote:2]]\n\nJinými slovy, [[b]]Němci ji porušili první a Británie ji už dodržovat nemusí.[[/b]] Jestli se vůbec měla podepsat, to neřekl.\n\nJeden poslanec vstal a blahopřál vládě, že mnichovskou dohodu odsoudila. Eden ji neodsoudil. Ale ani ho neopravil.\n\nEden také řekl, že činy, jako je zničení Lidic, pohnuly svědomím civilizovaného světa. K těm, kdo kdysi byli pro ústupky Hitlerovi, patřila i poslankyně lady Astorová. Komunistický poslanec William Gallacher se chopil příležitosti:\n\n[[quote:3]]\n\nTím záznam z jednání končí.\n\nMinistr zahraničí Jan Masaryk Edenovi odpověděl. Československo to podle něj přijímá jako „praktické řešení“, [[b]]ale na svém stanovisku trvá.[[/b]] Podle Čechoslováků ta dohoda neplatila nikdy.\n\nO týden později se ozvala i Praha. Protektorátní vláda prohlásila, že Beneš je vlastizrádce a nemá právo mluvit za Čechy. [[b]]Britové se konečně zřekli Mnichova, a protestovala vláda v Praze.[[/b]] Londýn odpověděl, že to bylo řečeno pod vlivem nacistů a není třeba tomu přikládat váhu.\n\nV říjnu poslal Beneš vzkaz domácímu odboji:\n\n[[quote:4]]\n\nV témž vzkazu byla i věc, o které Eden v parlamentu nemluvil: kdyby se po válce měla část obyvatel vystěhovat, Anglie by s tím určitě souhlasila. Britský kabinet to v zásadě schválil už v červenci. [[b]]Myslel tím Němce a Maďary.[[/b]]\n\n5. srpna se na to nikdo nezeptal.",
+      "de": "Am 3. Juli 1942 endete [[link:ten-million-crowns-1942]]das Standrecht[[/link]]. Der Wenzelsplatz war voller Menschen, zweihunderttausend sollen es gewesen sein. Auch Präsident Hácha war da. Man hatte sie zusammengerufen, damit sie dem Reich die Treue schworen. Zum Schluss erklang die tschechische Hymne, und sie hörten sie mit erhobenem rechten Arm an.\n\nIn den ersten Reihen standen die Bürgermeister. Nach Angaben eines Historikers hatte Frank sie vorher in den Lucerna-Palast bestellt und sich klar ausgedrückt: Wer beim Gruß nicht voranging, dessen Ort konnte es ergehen wie [[link:the-village-that-vanished-1942]]Lidice[[/link]]. Niemand wagte es, das mit dem Leben eines ganzen Dorfes auszuprobieren.\n\nIn London mussten die Tschechen keinen Arm heben. Aber auch ihr Präsident hatte eine Sache, die ihm einfach nicht gelang.\n\nEdvard Beneš wollte, dass Großbritannien [[link:peace-for-our-time-1938]]seine Unterschrift von München[[/link]] zurücknahm und anerkannte, dass die Republik nie aufgehört hatte zu bestehen. Ein Jahr zuvor hatte er mit seinen Mitarbeitern in einem Memorandum geschrieben:\n\n[[quote:0]]\n\nDie Briten hatten Verständnis und waren verlegen. Churchill hatte schon zwei Jahre zuvor [[link:london-calling-1940]]im Rundfunk[[/link]] gesagt, das Münchner Abkommen sei von den Deutschen zerstört worden. Aber es im Rundfunk zu sagen war das eine, es in einen amtlichen Brief zu schreiben das andere.\n\n[[b]]Hätte Großbritannien zugegeben, dass die Unterschrift ein Fehler war, hätte man gefragt, was seine anderen Unterschriften wert sind.[[/b]] Im Frühjahr 1942 kamen die Gespräche zum Stillstand.\n\nAm 4. Juni ging Beneš noch einmal zu Außenminister Anthony Eden. Zufällig starb an diesem Tag Heydrich. Geplant hatte das niemand. Doch wenige Tage später wusste die ganze Welt von Lidice. Ende des Monats sagte Beneš in die Kamera einer britischen Wochenschau:\n\n[[quote:1]]\n\nIn jenem Monat teilte auch Moskau Beneš mit, dass es von München überhaupt nichts anerkenne. Die Gespräche kamen wieder in Gang.\n\nBlieb der Wortlaut. Am Ende des Entwurfs stand ein höflicher Satz: Die übrigen Fragen würden beide Länder später in freundschaftlichem Geist besprechen. Die britischen Diplomaten baten, ihn zu streichen. [[b]]Im Parlament könnte jemand fragen, welche übrigen Fragen das seien.[[/b]]\n\nAm 5. August gab Eden im Unterhaus das Ergebnis bekannt:\n\n[[quote:2]]\n\nMit anderen Worten: [[b]]Die Deutschen haben es zuerst gebrochen, und Großbritannien muss sich nicht mehr daran halten.[[/b]] Ob man es überhaupt hätte unterschreiben sollen, sagte er nicht.\n\nEin Abgeordneter stand auf und beglückwünschte die Regierung dazu, dass sie das Münchner Abkommen verurteilt habe. Eden hatte es nicht verurteilt. Er berichtigte ihn aber auch nicht.\n\nEden sagte außerdem, Taten wie die Zerstörung von Lidice hätten das Gewissen der zivilisierten Welt aufgerüttelt. Zu denen, die einst für Zugeständnisse an Hitler gewesen waren, gehörte die Abgeordnete Lady Astor. Der kommunistische Abgeordnete William Gallacher nutzte die Gelegenheit:\n\n[[quote:3]]\n\nHier endet das Protokoll der Debatte.\n\nAußenminister Jan Masaryk schrieb Eden zurück. Die Tschechoslowakei nehme dies als „praktische Lösung“ an, [[b]]bleibe aber bei ihrem Standpunkt.[[/b]] Aus ihrer Sicht hatte das Abkommen nie gegolten.\n\nEine Woche später meldete sich auch Prag. Die Protektoratsregierung erklärte, Beneš sei ein Verräter und habe kein Recht, für die Tschechen zu sprechen. [[b]]Die Briten hatten München endlich aufgegeben, und es war die Regierung in Prag, die protestierte.[[/b]] London antwortete, das sei unter dem Einfluss der Nationalsozialisten gesagt worden und nicht weiter ernst zu nehmen.\n\nIm Oktober schickte Beneš dem Widerstand in der Heimat eine Botschaft:\n\n[[quote:4]]\n\nIn derselben Botschaft stand auch etwas, wovon Eden im Parlament nichts gesagt hatte: Sollte nach dem Krieg ein Teil der Bevölkerung ausgesiedelt werden, würde England sicher zustimmen. Das britische Kabinett hatte dem schon im Juli grundsätzlich zugestimmt. [[b]]Gemeint waren die Deutschen und die Ungarn.[[/b]]\n\nAm 5. August hatte niemand danach gefragt."
+    },
+    "quotes": [
+      {
+        "text": {
+          "cz": "Je to pro nás otázka práva a spravedlnosti, je to však pro nás také otázka mravní a otázka cti celého národa, v níž československý lid nebude nikdy znát kompromisu.",
+          "en": "For us it is a question of law and justice, but it is also a moral question and a question of the honour of the whole nation, in which the Czechoslovak people will never know any compromise.",
+          "zh": "这对我们是法律和正义的问题，但也是道德问题，是整个民族的荣誉问题。在这件事上，捷克斯洛伐克人民永远不会妥协。",
+          "de": "Für uns ist es eine Frage des Rechts und der Gerechtigkeit, aber auch eine moralische Frage und eine Frage der Ehre des ganzen Volkes, in der das tschechoslowakische Volk niemals einen Kompromiss kennen wird."
+        },
+        "attribution": {
+          "en": "Edvard Beneš and his colleagues, memorandum on peace aims, 3 February 1941",
+          "cz": "Edvard Beneš a jeho spolupracovníci, memorandum o mírových cílech, 3. února 1941",
+          "zh": "爱德华·贝奈斯和同事，关于和平目标的备忘录，1941年2月3日",
+          "de": "Edvard Beneš und seine Mitarbeiter, Memorandum über die Friedensziele, 3. Februar 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "The Nazis may have destroyed every single building in the village of Lidice, and even obliterated the name of Lidice from the records, but [in] our own records, and the records of humanity, the name of Lidice will loom large. Lidice will live for ever.",
+          "cz": "Nacisté možná zničili v Lidicích každý dům a dokonce vymazali jméno Lidic ze záznamů, ale v našich záznamech a v záznamech lidstva bude jméno Lidic stát velkým písmem. Lidice budou žít navždy.",
+          "zh": "纳粹也许毁掉了利迪策的每一栋房子，甚至把利迪策的名字从档案里抹去，可是在我们自己的记载里，在人类的记载里，利迪策的名字会格外醒目。利迪策将永远活着。",
+          "de": "Die Nazis mögen jedes einzelne Haus im Dorf Lidice zerstört und sogar den Namen Lidice aus den Akten getilgt haben, aber in unseren eigenen Aufzeichnungen und in denen der Menschheit wird der Name Lidice groß dastehen. Lidice wird ewig leben."
+        },
+        "attribution": {
+          "en": "Edvard Beneš, British Movietone newsreel, June 1942",
+          "cz": "Edvard Beneš, filmový týdeník British Movietone, červen 1942",
+          "zh": "爱德华·贝奈斯，英国有声新闻片（British Movietone），1942年6月",
+          "de": "Edvard Beneš, Wochenschau British Movietone, Juni 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "As Germany had deliberately destroyed the arrangements concerning Czechoslovakia reached in 1938, His Majesty’s Government regarded themselves as free from any engagements in this respect.",
+          "cz": "Protože Německo úmyslně zničilo ujednání o Československu z roku 1938, považuje se vláda Jeho Veličenstva v tomto směru za zproštěnou všech závazků.",
+          "zh": "由于德国蓄意毁掉了1938年就捷克斯洛伐克达成的安排，国王陛下的政府认为，自己在这方面不再受任何承诺的约束。",
+          "de": "Da Deutschland die 1938 getroffenen Vereinbarungen über die Tschechoslowakei vorsätzlich zerstört habe, betrachte sich die Regierung Seiner Majestät in dieser Hinsicht als frei von allen Verpflichtungen."
+        },
+        "attribution": {
+          "en": "Anthony Eden, House of Commons, 5 August 1942",
+          "cz": "Anthony Eden, Dolní sněmovna, 5. srpna 1942",
+          "zh": "安东尼·艾登，下议院，1942年8月5日",
+          "de": "Anthony Eden, Unterhaus, 5. August 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Can the atrocities referred to possibly stir the conscience of the Noble Lady the Member for the Sutton Division of Plymouth, if she has one?",
+          "cz": "Mohou zmíněná zvěrstva snad pohnout i svědomím vznešené lady, poslankyně za plymouthský obvod Sutton, pokud nějaké má?",
+          "zh": "刚才提到的那些暴行，有没有可能也震动一下普利茅斯萨顿选区那位尊贵的夫人的良心，如果她有的话？",
+          "de": "Können die erwähnten Gräueltaten womöglich auch das Gewissen der edlen Lady, der Abgeordneten für den Wahlkreis Sutton in Plymouth, aufrütteln, falls sie eines hat?"
+        },
+        "attribution": {
+          "en": "William Gallacher, House of Commons, 5 August 1942",
+          "cz": "William Gallacher, Dolní sněmovna, 5. srpna 1942",
+          "zh": "威廉·加拉赫，下议院，1942年8月5日",
+          "de": "William Gallacher, Unterhaus, 5. August 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Since last year we have been working for the revocation of Munich. It was more difficult than it might seem at first sight.",
+          "cz": "Od minulého roku jsme pracovali na odvolání Mnichova. Bylo to obtížnější, nežli by se na první pohled zdálo.",
+          "zh": "从去年起，我们一直在争取撤销慕尼黑协定。这件事比乍看上去要难。",
+          "de": "Seit dem vergangenen Jahr haben wir an der Rücknahme von München gearbeitet. Es war schwieriger, als es auf den ersten Blick scheinen mochte."
+        },
+        "attribution": {
+          "en": "Edvard Beneš, message to the home resistance, 10 October 1942",
+          "cz": "Edvard Beneš, vzkaz domácímu odboji, 10. října 1942",
+          "zh": "爱德华·贝奈斯，给国内抵抗组织的口信，1942年10月10日",
+          "de": "Edvard Beneš, Botschaft an den Widerstand in der Heimat, 10. Oktober 1942"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "The “oath of loyalty” was held here on 3 July 1942",
+          "cz": "3. července 1942 se tu konala „přísaha věrnosti“",
+          "zh": "1942年7月3日，“效忠宣誓”就在这里举行",
+          "de": "Hier fand am 3. Juli 1942 der „Treueschwur“ statt"
+        }
+      },
+      {
+        "slug": "kino-lucerna",
+        "relation": {
+          "en": "Frank is said to have called the mayors here before the oath",
+          "cz": "Sem si prý Frank před přísahou svolal starosty",
+          "zh": "据说宣誓以前，弗兰克把市长们叫到了这里",
+          "de": "Hierher soll Frank vor dem Schwur die Bürgermeister bestellt haben"
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "The statue of Edvard Beneš, president in exile in London",
+          "cz": "Socha Edvarda Beneše, prezidenta v londýnském exilu",
+          "zh": "爱德华·贝奈斯的雕像，他当时是流亡伦敦的总统",
+          "de": "Das Denkmal für Edvard Beneš, den Präsidenten im Londoner Exil"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Mnichovsk%C3%A1_dohoda",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Hansard, 5 August 1942",
+          "description": {
+            "en": "The whole exchange in the House of Commons, word for word",
+            "cz": "Celá výměna v Dolní sněmovně slovo od slova (anglicky)",
+            "zh": "下议院那天的问答全文（英语）",
+            "de": "Der ganze Wortwechsel im Unterhaus im Wortlaut (auf Englisch)"
+          },
+          "url": "https://api.parliament.uk/historic-hansard/commons/1942/aug/05/united-kingdom-and-czechoslovakia"
+        },
+        {
+          "label": "President Beneš on Lidice, 29 June 1942",
+          "description": {
+            "en": "Beneš speaks in English for a British newsreel, three weeks after Lidice (3 minutes)",
+            "cz": "Beneš mluví anglicky pro britský filmový týdeník tři týdny po Lidicích (3 minuty)",
+            "zh": "利迪策被毁三个星期后，贝奈斯用英语对英国新闻片讲话（3分钟）",
+            "de": "Beneš spricht drei Wochen nach Lidice auf Englisch für eine britische Wochenschau (3 Minuten)"
+          },
+          "url": "https://www.youtube.com/watch?v=QFMJYhJNmeQ"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "a-toast-to-the-weather-1943",
+    "images": [
+      "/history/a-toast-to-the-weather-1943.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "A Prague pub, February 1943. The little castle on the map is Prague, and Stalingrad is far over on the right. Two men keep watch at the door, though they are finding it hard to keep a straight face themselves.",
+        "cz": "Pražská hospoda, únor 1943. Hrádek na mapě je Praha, Stalingrad leží až daleko vpravo. Dva muži hlídají u dveří, i když sami mají co dělat, aby se nesmáli.",
+        "zh": "1943年2月，布拉格的一家小酒馆。地图上的小城堡是布拉格，斯大林格勒远在最右边。门口有两个人放哨，只是他们自己也快憋不住笑了。",
+        "de": "Eine Prager Kneipe, Februar 1943. Die kleine Burg auf der Karte ist Prag, Stalingrad liegt weit rechts. Zwei Männer halten an der Tür Wache, können sich aber selbst kaum das Lachen verkneifen."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1943.1,
+    "year": {
+      "en": "January – March 1943",
+      "cz": "leden – březen 1943",
+      "zh": "1943年1月—3月",
+      "de": "Januar – März 1943"
+    },
+    "title": {
+      "en": "A Toast to the Weather",
+      "cz": "Na to nejlepší počasí",
+      "zh": "为好天气干杯",
+      "de": "Auf das gute Wetter"
+    },
+    "hookLine": {
+      "en": "Germany orders three days of mourning, and the Czechs have trouble keeping a straight face.",
+      "cz": "Německo nařídí třídenní smutek a Češi mají co dělat, aby se nesmáli.",
+      "zh": "德国下令哀悼三天，捷克人差点没憋住笑。",
+      "de": "Deutschland ordnet drei Tage Trauer an, und die Tschechen haben Mühe, ernst zu bleiben."
+    },
+    "summary": {
+      "zh": "党卫队保安处每隔一天写一份密报，记下捷克人最近在说什么。特工们写得很认真，[[b]]结果替后人攒下了一大堆捷克人的俏皮话。[[/b]]\n\n1943年1月5日，特工们过完节回来上班，写道，捷克人这个圣诞节过得特别高兴，到处听见有人说：\n\n[[quote:0]]\n\n这话说早了，不过高兴是有道理的。在两千多公里外的伏尔加河边，德国第六集团军[[b]]被围在了斯大林格勒[[/b]]。\n\n德国报纸天天写“英勇抵抗”，就是不提被围。捷克人[[link:london-calling-1940]]听着外国电台[[/link]]，早就知道了。报纸和地图卖得空前地好。1月底，密报写道：\n\n[[quote:1]]\n\n1月30日，希特勒上台满十年。捷克人难得盼着听他演讲。他说过，德国士兵踏上的土地，绝不会再让出去。[[b]]大家想听听，这回他打算怎么圆。[[/b]]他没有露面，稿子是戈培尔代念的。\n\n那天上午，戈林也要在柏林讲话。[[b]]他正要开口，英国飞机来了。[[/b]]讲话推迟了一个小时。当年对哈卡说[[link:five-to-four-1939]]不得不毁掉布拉格[[/link]]的，就是这位空军元帅。战争爆发前，他对记者保证过：\n\n[[quote:2]]\n\n据说他还说过，要是有一架英国飞机飞到柏林，他就改姓迈耶。那是德国最普通的姓。英国报纸立刻旧事重提。戈培尔在日记里写道，这种批评又短视又无聊，[[b]]根本不必当真。[[/b]]\n\n也是这一天，希特勒把第六集团军的司令保卢斯升为元帅。从来没有德国元帅当过俘虏，这个意思，谁都明白。[[b]]第二天，保卢斯元帅就当了俘虏。[[/b]]\n\n2月3日，德国宣布战役结束，全国哀悼三天，不许娱乐。投降的事，广播里一个字也没提。\n\n比尔森火车站，旅客们举起杯子，[[b]]为“最好的天气”干杯。[[/b]]俄国的那个冬天，冷得要命。在皮塞克，成群的捷克人当街哈哈大笑。在宁布尔克，有的德国人上街不再行德国礼，[[b]]还跟邻居讲起了捷克语。[[/b]]\n\n2月26日，约四千人被召集到布拉格的卢采尔纳宫，听哈卡和弗兰克号召大家投入“总体战”。\n\n“卢采尔纳”在捷克语里是灯笼。扬·马萨里克在伦敦听完了弗兰克的演讲，说灯笼里一片漆黑。弗兰克还劝捷克人，别用降落伞把贝奈斯送回来。两年前，希特勒的副手赫斯自己开飞机去了苏格兰，跳伞落地，想跟英国人讲和。马萨里克没有忘：\n\n[[quote:3]]\n\n他还在报上看到，德国要停止酿啤酒了：\n\n[[quote:4]]\n\n3月，当局下令，把收音机里收短波的零件统统拆掉。捷克人自己绕个小线圈，又装了回去，管它叫“čerčilka”，也就是“小丘吉尔”。[[b]]丘吉尔就这样住进了捷克人的收音机。[[/b]]\n\n3月5日夜里，四百多架英国飞机轰炸了埃森，克虏伯的兵工厂就在那里。埃森在鲁尔区。[[b]]迈耶先生打过包票的，正是这个地方。[[/b]]\n\n3月8日，在乌克兰的索科洛沃，一支捷克斯洛伐克部队第一次和红军并肩作战。全营不到一千人，几十个人没有回来。\n\n马萨里克说，慕尼黑已经成了过去。[[link:the-germans-broke-it-first-1942]]贝奈斯[[/link]]想把这句话写进条约。[[b]]在慕尼黑签字的是英国和法国，没有苏联。[[/b]]如今，苏联又让大家看到，德国军队是打得败的。3月19日，他向苏联大使提议结盟。12月，条约在莫斯科签了字。他在广播里对家乡说：\n\n[[quote:5]]\n\n啤酒的事，他没有提。",
+      "en": "Every other day the SS Security Service wrote a secret report on what the Czechs were saying. Its agents took great care over it, [[b]]and so preserved a fine collection of Czech jokes for posterity.[[/b]]\n\nOn 5 January 1943, back at work after the holidays, they wrote that the Czechs had been in a thoroughly festive mood at Christmas. Everywhere people were saying:\n\n[[quote:0]]\n\nThey spoke too soon, but they had their reasons to be cheerful. More than two thousand kilometres away, on the Volga, the German Sixth Army was [[b]]surrounded at Stalingrad.[[/b]]\n\nDay after day the German papers wrote of “heroic resistance”, and never mentioned that the army was surrounded. The Czechs, who [[link:london-calling-1940]]listened to foreign radio[[/link]], had known for a long time. Newspapers and maps sold as never before. In late January the report said:\n\n[[quote:1]]\n\nOn 30 January Hitler had been in power for ten years. For once the Czechs were looking forward to his speech. He had said that where a German soldier set foot, the ground would never be given up again. [[b]]People wanted to hear how he would get out of that one.[[/b]] He did not appear. Goebbels read the speech for him.\n\nThat morning Göring was to speak in Berlin as well. [[b]]He was just about to begin when British aircraft arrived.[[/b]] The speech was put off for an hour. This was the air marshal who had told Hácha that he might [[link:five-to-four-1939]]have to destroy Prague[[/link]]. Shortly before the war he had assured the press:\n\n[[quote:2]]\n\nHe is also said to have declared that if a British aircraft ever appeared over Berlin, his name would be Meier, which is about as ordinary as German names get. The British papers promptly brought it up again. Goebbels wrote in his diary that such criticism was short-sighted and silly, [[b]]and need not be taken seriously.[[/b]]\n\nThat same day Hitler made Paulus, the commander of the Sixth Army, a field marshal. No German field marshal had ever been taken prisoner, and everybody understood the hint. [[b]]The next day Field Marshal Paulus was taken prisoner.[[/b]]\n\nOn 3 February Germany announced that the battle was over. There were to be three days of mourning, and no entertainment. About a surrender the radio said not a word.\n\nAt the station in Plzeň travellers raised their glasses [[b]]and drank to “the best of weather”.[[/b]] The winter in Russia was murderously cold. In Písek whole groups of Czechs stood in the street and laughed out loud. In Nymburk some Germans stopped giving the German salute in the street, [[b]]and began to speak Czech with their neighbours.[[/b]]\n\nOn 26 February some four thousand people were summoned to the Lucerna Palace in Prague, where Hácha and Frank called on them to throw themselves into “total war”.\n\nLucerna is the Czech word for a lantern. Jan Masaryk, who had listened to the whole of Frank’s speech in London, reported that it was pitch dark in there. Frank had also advised the Czechs not to send Beneš back by parachute. Two years earlier Hitler’s deputy, Hess, had flown himself to Scotland and come down by parachute, hoping to make peace with the British. Masaryk had not forgotten:\n\n[[quote:3]]\n\nHe had also read in the papers that Germany was going to stop brewing beer:\n\n[[quote:4]]\n\nIn March came an order to remove the short-wave parts from every radio. The Czechs wound a little coil of their own, put it back in, and called it a “čerčilka”, a little Churchill. [[b]]And so Churchill moved into the radios of the Czechs.[[/b]]\n\nOn the night of 5 March more than four hundred British aircraft bombed Essen, the home of the Krupp arms works. Essen is in the Ruhr. [[b]]It was the very place that Mr Meier had vouched for.[[/b]]\n\nOn 8 March, at Sokolovo in Ukraine, a Czechoslovak unit fought side by side with the Red Army for the first time. The battalion had fewer than a thousand people. Dozens of them did not come back.\n\nMunich, Masaryk had said, was a thing of the past. [[link:the-germans-broke-it-first-1942]]Beneš[[/link]] wanted that put into a treaty. [[b]]Britain and France had signed at Munich. The Soviet Union had not.[[/b]] And now it had shown everyone that the German army could be beaten. On 19 March he proposed an alliance to the Soviet ambassador. In December the treaty was signed in Moscow, and he told his people at home on the radio:\n\n[[quote:5]]\n\nAbout the beer he said nothing.",
+      "cz": "Bezpečnostní služba SS psala každý druhý den tajnou zprávu o tom, co si Češi povídají. Agenti si na ní dávali záležet, [[b]]a tak uchovali pro příští generace pěknou sbírku českých vtípků.[[/b]]\n\n5. ledna 1943, sotva se vrátili ze svátků do práce, napsali, že Češi měli o Vánocích vysloveně sváteční náladu. Všude bylo slyšet:\n\n[[quote:0]]\n\nBylo to řečeno předčasně, ale důvod k radosti měli. Víc než dva tisíce kilometrů odtud, na Volze, byla německá 6. armáda [[b]]obklíčena u Stalingradu.[[/b]]\n\nNěmecké noviny psaly den co den o „hrdinném odporu“ a o obklíčení mlčely. Češi [[link:london-calling-1940]]poslouchali zahraniční rozhlas[[/link]], a tak to dávno věděli. Noviny a mapy šly na odbyt jako nikdy předtím. Koncem ledna stálo ve zprávě:\n\n[[quote:1]]\n\n30. ledna to bylo deset let, co se Hitler dostal k moci. Češi se výjimečně těšili na jeho projev. Prohlásil totiž, že kam vkročí noha německého vojáka, tu půdu už nevydá. [[b]]Všichni byli zvědaví, jak se z toho tentokrát vymluví.[[/b]] Neukázal se. Projev za něj přečetl Goebbels.\n\nToho dopoledne měl v Berlíně mluvit i Göring. [[b]]Právě chtěl začít, když přiletěla britská letadla.[[/b]] Projev se o hodinu odložil. Byl to týž maršál letectva, který řekl Háchovi, že by možná [[link:five-to-four-1939]]musel zničit Prahu[[/link]]. Krátce před válkou ujišťoval novináře:\n\n[[quote:2]]\n\nPrý také prohlásil, že jestli se nad Berlínem někdy objeví britské letadlo, ať mu říkají Meier. Obyčejnější německé jméno se hledá těžko. Britské noviny to hned připomněly. Goebbels si do deníku zapsal, že je to kritika krátkozraká a hloupá [[b]]a že ji není třeba brát vážně.[[/b]]\n\nJeště téhož dne povýšil Hitler velitele 6. armády Pauluse na polního maršála. Žádný německý polní maršál nikdy nepadl do zajetí a každý chápal, co se tím naznačuje. [[b]]Druhý den padl polní maršál Paulus do zajetí.[[/b]]\n\n3. února Německo oznámilo, že bitva skončila. Vyhlásilo třídenní smutek a zakázalo zábavu. O kapitulaci nepadlo v rozhlase ani slovo.\n\nNa nádraží v Plzni zvedli cestující sklenice [[b]]a připili si na „to nejlepší počasí“.[[/b]] V Rusku byla ta zima krutá. V Písku se celé skupiny Čechů na ulici nahlas smály. V Nymburce přestali někteří Němci na ulici zdravit německým pozdravem [[b]]a se sousedy začali mluvit česky.[[/b]]\n\n26. února svolali do pražské Lucerny asi čtyři tisíce lidí. Hácha a Frank je tam vyzývali k „totální válce“.\n\nJan Masaryk si v Londýně poslechl celou Frankovu řeč a oznámil, že v té lucerně byla tma. Frank také Čechům radil, ať neposílají Beneše domů padákem. O dva roky dřív odletěl Hitlerův zástupce Hess sám do Skotska, seskočil padákem a chtěl s Brity vyjednat mír. Masaryk na to nezapomněl:\n\n[[quote:3]]\n\nV novinách se také dočetl, že se v Německu přestane vařit pivo:\n\n[[quote:4]]\n\nV březnu přišlo nařízení odstranit ze všech přijímačů součástky pro krátké vlny. Češi si navinuli malou cívku, vrátili ji dovnitř a říkali jí „čerčilka“. [[b]]A tak se Churchill nastěhoval do českých rádií.[[/b]]\n\nV noci na 6. března bombardovalo přes čtyři sta britských letadel Essen, kde měl zbrojovku Krupp. Essen leží v Porúří. [[b]]Právě za ně dal pan Meier ruku do ohně.[[/b]]\n\n8. března bojovala u Sokolova na Ukrajině československá jednotka poprvé po boku Rudé armády. Prapor neměl ani tisíc lidí. Desítky z nich se nevrátily.\n\nMnichov se stal minulostí, řekl Masaryk. [[link:the-germans-broke-it-first-1942]]Beneš[[/link]] to chtěl mít ve smlouvě. [[b]]V Mnichově podepsala Británie a Francie, Sovětský svaz ne.[[/b]] A teď všem ukázal, že německou armádu je možné porazit. 19. března navrhl Beneš sovětskému velvyslanci spojenectví. V prosinci byla smlouva v Moskvě podepsána a on řekl v rozhlase lidem doma:\n\n[[quote:5]]\n\nO pivu se nezmínil.",
+      "de": "Jeden zweiten Tag schrieb der Sicherheitsdienst der SS einen geheimen Bericht darüber, was die Tschechen so redeten. Die Agenten gaben sich große Mühe [[b]]und bewahrten so eine schöne Sammlung tschechischer Scherze für die Nachwelt.[[/b]]\n\nAm 5. Januar 1943, gerade aus den Feiertagen zurück, schrieben sie, die Tschechen seien zu Weihnachten in ausgesprochen festlicher Stimmung gewesen. Überall höre man:\n\n[[quote:0]]\n\nDas war verfrüht, aber Grund zur Freude gab es. Mehr als zweitausend Kilometer entfernt, an der Wolga, war die deutsche 6. Armee [[b]]bei Stalingrad eingekesselt.[[/b]]\n\nDie deutschen Zeitungen schrieben Tag für Tag vom „heldenhaften Widerstand“ und verschwiegen den Kessel. Die Tschechen [[link:london-calling-1940]]hörten ausländische Sender[[/link]] und wussten längst Bescheid. Zeitungen und Landkarten verkauften sich wie nie zuvor. Ende Januar stand im Bericht:\n\n[[quote:1]]\n\nAm 30. Januar war Hitler seit zehn Jahren an der Macht. Ausnahmsweise freuten sich die Tschechen auf seine Rede. Er hatte nämlich erklärt, wo ein deutscher Soldat den Fuß hinsetze, werde der Boden nie wieder hergegeben. [[b]]Alle waren gespannt, wie er sich diesmal herausreden würde.[[/b]] Er erschien nicht. Goebbels verlas die Rede für ihn.\n\nAn diesem Vormittag sollte auch Göring in Berlin sprechen. [[b]]Er wollte gerade anfangen, da kamen britische Flugzeuge.[[/b]] Die Rede wurde um eine Stunde verschoben. Es war derselbe Luftmarschall, der zu Hácha gesagt hatte, er müsse womöglich [[link:five-to-four-1939]]Prag vernichten[[/link]]. Kurz vor dem Krieg hatte er der Presse versichert:\n\n[[quote:2]]\n\nEr soll auch erklärt haben, wenn je ein britisches Flugzeug über Berlin erscheine, wolle er Meier heißen. Die britischen Zeitungen erinnerten sofort daran. Goebbels schrieb in sein Tagebuch, das sei eine kurzsichtige und alberne Kritik, [[b]]die man nicht ernst zu nehmen brauche.[[/b]]\n\nNoch am selben Tag beförderte Hitler Paulus, den Befehlshaber der 6. Armee, zum Generalfeldmarschall. Noch nie war ein deutscher Generalfeldmarschall in Gefangenschaft geraten, und jeder verstand den Wink. [[b]]Am nächsten Tag geriet Generalfeldmarschall Paulus in Gefangenschaft.[[/b]]\n\nAm 3. Februar gab Deutschland das Ende der Schlacht bekannt. Drei Tage Trauer wurden angeordnet, Vergnügungen waren verboten. Von einer Kapitulation sagte der Rundfunk kein Wort.\n\nAuf dem Bahnhof von Pilsen hoben Reisende die Gläser [[b]]und tranken auf „das beste Wetter“.[[/b]] In Russland war der Winter mörderisch kalt. In Písek standen ganze Gruppen von Tschechen auf der Straße und lachten laut. In Nymburk hörten manche Deutsche auf, auf der Straße mit dem Deutschen Gruß zu grüßen, [[b]]und sprachen mit den Nachbarn auf einmal Tschechisch.[[/b]]\n\nAm 26. Februar wurden rund viertausend Menschen in den Prager Lucerna-Palast bestellt, wo Hácha und Frank sie zum „totalen Krieg“ aufriefen.\n\nLucerna heißt auf Tschechisch Laterne. Jan Masaryk, der sich in London Franks ganze Rede angehört hatte, meldete, in dieser Laterne sei es stockfinster gewesen. Frank hatte den Tschechen außerdem geraten, Beneš nicht mit dem Fallschirm heimzuschicken. Zwei Jahre zuvor war Hitlers Stellvertreter Heß selbst nach Schottland geflogen und mit dem Fallschirm abgesprungen, um mit den Briten Frieden zu schließen. Masaryk hatte das nicht vergessen:\n\n[[quote:3]]\n\nIn der Zeitung hatte er auch gelesen, dass in Deutschland kein Bier mehr gebraut werden sollte:\n\n[[quote:4]]\n\nIm März kam die Anordnung, aus allen Radios die Teile für die Kurzwelle auszubauen. Die Tschechen wickelten sich eine kleine Spule, setzten sie wieder ein und nannten sie „čerčilka“, kleiner Churchill. [[b]]So zog Churchill in die Radios der Tschechen ein.[[/b]]\n\nIn der Nacht zum 6. März bombardierten mehr als vierhundert britische Flugzeuge Essen, die Stadt der Kruppschen Waffenschmiede. Essen liegt im Ruhrgebiet. [[b]]Genau dafür hatte Herr Meier sich verbürgt.[[/b]]\n\nAm 8. März kämpfte bei Sokolowo in der Ukraine zum ersten Mal eine tschechoslowakische Einheit Seite an Seite mit der Roten Armee. Das Bataillon zählte keine tausend Menschen. Dutzende kamen nicht zurück.\n\nMünchen sei Vergangenheit, hatte Masaryk gesagt. [[link:the-germans-broke-it-first-1942]]Beneš[[/link]] wollte das in einem Vertrag stehen haben. [[b]]In München hatten Großbritannien und Frankreich unterschrieben, die Sowjetunion nicht.[[/b]] Und nun hatte sie allen gezeigt, dass die deutsche Armee zu schlagen war. Am 19. März schlug er dem sowjetischen Botschafter ein Bündnis vor. Im Dezember wurde der Vertrag in Moskau unterzeichnet, und er sagte den Menschen daheim im Rundfunk:\n\n[[quote:5]]\n\nVom Bier sagte er nichts."
+    },
+    "quotes": [
+      {
+        "text": {
+          "cz": "To jsou poslední vánoce, které slavíme v Protektorátu.",
+          "en": "This is the last Christmas we shall celebrate in the Protectorate.",
+          "zh": "这是我们在保护国过的最后一个圣诞节。",
+          "de": "Das ist das letzte Weihnachten, das wir im Protektorat feiern."
+        },
+        "attribution": {
+          "en": "Overheard among the Czechs, report of the SS Security Service in Prague, 5 January 1943",
+          "cz": "Zaslechnuto mezi Čechy, zpráva pražské Bezpečnostní služby SS, 5. ledna 1943",
+          "zh": "捷克人说的话，党卫队保安处布拉格分处的密报，1943年1月5日",
+          "de": "Unter Tschechen gehört, Bericht des Sicherheitsdienstes der SS in Prag, 5. Januar 1943"
+        }
+      },
+      {
+        "text": {
+          "cz": "Češi v poslední době často stojí před mapami, které jsou veřejně vyvěšené, a orientují se v úspěších Sovětů, které oznámil zahraniční rozhlas.",
+          "en": "Of late the Czechs often stand in front of the maps on public display and look up the Soviet successes that foreign radio has announced.",
+          "zh": "近来，捷克人常常站在公开张挂的地图前面，查找外国电台报道的苏军战果在什么地方。",
+          "de": "In letzter Zeit stehen die Tschechen oft vor den öffentlich ausgehängten Landkarten und suchen darauf die sowjetischen Erfolge, die der ausländische Rundfunk gemeldet hat."
+        },
+        "attribution": {
+          "en": "Report of the SS Security Service in Prague, 23 January 1943",
+          "cz": "Zpráva pražské Bezpečnostní služby SS, 23. ledna 1943",
+          "zh": "党卫队保安处布拉格分处的密报，1943年1月23日",
+          "de": "Bericht des Sicherheitsdienstes der SS in Prag, 23. Januar 1943"
+        }
+      },
+      {
+        "text": {
+          "de": "Denn das Ruhrgebiet werden wir auch nicht einer einzigen Bombe feindlicher Flieger ausliefern.",
+          "en": "For we shall not expose the Ruhr to a single bomb from enemy aircraft.",
+          "cz": "Porúří totiž nevydáme ani jediné bombě nepřátelských letců.",
+          "zh": "因为我们不会让鲁尔区挨上敌机的一颗炸弹。"
+        },
+        "attribution": {
+          "de": "Hermann Göring vor der Presse, 9. August 1939",
+          "en": "Hermann Göring to the press, 9 August 1939",
+          "cz": "Hermann Göring před novináři, 9. srpna 1939",
+          "zh": "赫尔曼·戈林对记者的谈话，1939年8月9日"
+        }
+      },
+      {
+        "text": {
+          "cz": "Ani nás to nenapadne. Takovou nenadanost jsme přenechali už dávno Němcům. Poslali nám v padáku pana Hesse, o kterého jsme vůbec nestáli. Beneš pojede domů přes poražené Německo, ne dřív.",
+          "en": "It would not even occur to us. We left that sort of ineptitude to the Germans long ago. They sent us Mr Hess by parachute, and we did not want him at all. Beneš will go home through a defeated Germany, and not before.",
+          "zh": "我们想都没想过。这种笨事，我们早就让给德国人去做了。他们用降落伞给我们送来了赫斯先生，我们可一点都不想要。贝奈斯会穿过战败的德国回家，不会更早。",
+          "de": "Das fällt uns gar nicht ein. Solche Unbegabtheit haben wir längst den Deutschen überlassen. Sie haben uns Herrn Heß am Fallschirm geschickt, den wir überhaupt nicht haben wollten. Beneš wird durch ein besiegtes Deutschland heimfahren, nicht früher."
+        },
+        "attribution": {
+          "en": "Jan Masaryk on the BBC, 3 March 1943",
+          "cz": "Jan Masaryk, vysílání BBC, 3. března 1943",
+          "zh": "扬·马萨里克，BBC广播，1943年3月3日",
+          "de": "Jan Masaryk in der BBC, 3. März 1943"
+        }
+      },
+      {
+        "text": {
+          "cz": "Německo bez Nibelungů a piva je groteskní myšlenka a Mnichov bez piva ztratil úplně raison d’être. Stal se minulostí.",
+          "en": "Germany without the Nibelungs and beer is a grotesque idea, and Munich without beer has entirely lost its raison d’être. It has become a thing of the past.",
+          "zh": "德国没有了尼伯龙根和啤酒，简直荒唐；慕尼黑没有了啤酒，就完全失去了存在的理由。它已经成了过去。",
+          "de": "Deutschland ohne Nibelungen und Bier ist ein grotesker Gedanke, und München ohne Bier hat seine Raison d’être völlig verloren. Es ist Vergangenheit geworden."
+        },
+        "attribution": {
+          "en": "Jan Masaryk on the BBC, 3 March 1943",
+          "cz": "Jan Masaryk, vysílání BBC, 3. března 1943",
+          "zh": "扬·马萨里克，BBC广播，1943年3月3日",
+          "de": "Jan Masaryk in der BBC, 3. März 1943"
+        }
+      },
+      {
+        "text": {
+          "cz": "Tato smlouva se vším tím, co se vyvine z této války ve spolupráci Sovětského svazu se západní Evropou, jednou provždy zabrání, aby se mohl opakovat Mnichov.",
+          "en": "This treaty, with all that will grow out of this war in the cooperation of the Soviet Union with Western Europe, will prevent once and for all that Munich could ever be repeated.",
+          "zh": "这份条约，加上苏联和西欧在这场战争中发展出来的合作，将一劳永逸地防止慕尼黑重演。",
+          "de": "Dieser Vertrag wird, mit allem, was aus diesem Krieg an Zusammenarbeit der Sowjetunion mit Westeuropa erwächst, ein für alle Mal verhindern, dass sich München wiederholen kann."
+        },
+        "attribution": {
+          "en": "Edvard Beneš, broadcast from Moscow, 21 December 1943",
+          "cz": "Edvard Beneš, rozhlasový projev z Moskvy, 21. prosince 1943",
+          "zh": "爱德华·贝奈斯，莫斯科广播讲话，1943年12月21日",
+          "de": "Edvard Beneš, Rundfunkrede aus Moskau, 21. Dezember 1943"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kino-lucerna",
+        "relation": {
+          "en": "On 26 February 1943 some four thousand people were summoned here to hear about “total war”",
+          "cz": "26. února 1943 sem svolali asi čtyři tisíce lidí na projevy o „totální válce“",
+          "zh": "1943年2月26日，约四千人被召集到这里，听人宣讲“总体战”",
+          "de": "Am 26. Februar 1943 wurden rund viertausend Menschen hierher bestellt, um vom „totalen Krieg“ zu hören"
+        }
+      },
+      {
+        "slug": "stanice-metra-florenc",
+        "relation": {
+          "en": "The station was once called Sokolovská, and a mosaic here shows the battle of Sokolovo",
+          "cz": "Stanice se dřív jmenovala Sokolovská a mozaika tu připomíná bitvu u Sokolova",
+          "zh": "这一站从前叫索科洛夫斯卡，地下通道的马赛克画的就是索科洛沃战役",
+          "de": "Die Station hieß früher Sokolovská, und ein Mosaik zeigt hier die Schlacht bei Sokolowo"
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "Edvard Beneš proposed an alliance to the Soviet ambassador in March 1943",
+          "cz": "Edvard Beneš navrhl v březnu 1943 sovětskému velvyslanci spojenectví",
+          "zh": "1943年3月，爱德华·贝奈斯向苏联大使提议结盟",
+          "de": "Edvard Beneš schlug dem sowjetischen Botschafter im März 1943 ein Bündnis vor"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Bitva_u_Stalingradu",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Stalingrad Surrenders, 1943",
+          "description": {
+            "en": "The British newsreel of 1943 on the surrender (8 minutes)",
+            "cz": "Britský filmový týdeník z roku 1943 (8 minut, anglicky)",
+            "zh": "1943年的英国新闻片，讲斯大林格勒德军投降（8分钟，英语）",
+            "de": "Die britische Wochenschau von 1943 (8 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=njAjFqd5mp4"
+        },
+        {
+          "label": "Smithsonian Magazine",
+          "description": {
+            "en": "How British Mosquitos spoiled two Nazi speeches in one day, 30 January 1943",
+            "cz": "Jak britské Mosquity v jediný den, 30. ledna 1943, překazily dva nacistické projevy (anglicky)",
+            "zh": "1943年1月30日，英国蚊式飞机一天之内搅了两场纳粹演讲（英语）",
+            "de": "Wie britische Mosquitos am 30. Januar 1943 an einem Tag zwei NS-Reden störten (auf Englisch)"
+          },
+          "url": "https://www.smithsonianmag.com/air-space-magazine/world-war-iis-strangest-bombing-mission-180974470/"
+        },
+        {
+          "label": "Paměť a dějiny 1/2018",
+          "description": {
+            "en": "How the Protectorate took the news from Stalingrad, from the secret reports (in Czech)",
+            "cz": "Jak protektorát přijal zprávy od Stalingradu, podle tajných hlášení",
+            "zh": "保护国的人怎么看斯大林格勒，根据当年的密报写成（捷克语）",
+            "de": "Wie das Protektorat die Nachrichten aus Stalingrad aufnahm, nach den Geheimberichten (auf Tschechisch)"
+          },
+          "url": "https://www.ustrcr.cz/wp-content/uploads/2018/04/PD_1_18_s03-15.pdf"
         }
       ],
       "caption": {

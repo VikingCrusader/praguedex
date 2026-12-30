@@ -1561,7 +1561,7 @@ Za nacistické okupace tu byla zpopelněna těla mnoha popravených odbojářů 
 
 它由建筑师阿洛伊斯·梅泽拉设计，1929年开工，1932年1月23日启用。火葬当时还是一种现代的、世俗的观念，这栋建筑用简洁的几何和宏大的尺度来表达它，而不是传统的宗教符号。它从1988年起是受保护的文物。
 
-纳粹占领期间，许多被处决的抵抗战士以及1942年莱因哈德·海德里希遇刺后那场恐怖中的遇难者，遗体在这里被火化，其中包括作家弗拉迪斯拉夫·万丘拉，为的是不让他们留下坟墓。共产党政权也同样如此使用它：1950年在一场摆样子的审判后被处决的政治家米拉达·霍拉科娃在这里被火化，她的骨灰至今下落不明。2011年，自由捷克斯洛伐克的首任总统瓦茨拉夫·哈维尔也在这里火化。
+纳粹占领期间，许多被处决的抵抗战士以及1942年莱因哈德·海德里希遇刺后那场恐怖中的遇难者，遗体在这里被火化，其中包括作家弗拉迪斯拉夫·万楚拉，为的是不让他们留下坟墓。共产党政权也同样如此使用它：1950年在一场摆样子的审判后被处决的政治家米拉达·霍拉科娃在这里被火化，她的骨灰至今下落不明。2011年，自由捷克斯洛伐克的首任总统瓦茨拉夫·哈维尔也在这里火化。
 
 🎁 彩蛋：同一栋建筑，曾为两个想要抹去受害者、不给人留下任何悼念之处的政权服务。而哈维尔的骨灰，则被安放在附近维诺赫拉迪公墓的家族墓里，那是一座任何人都可以去拜谒的坟墓。`,
       de: `Das Krematorium Strašnice steht neben dem Friedhof Vinohrady im Osten Prags. Es ist ein monumentaler funktionalistischer Bau aus den frühen 1930er Jahren, eines der größten Krematorien Europas, und es ist mit einigen der dunkelsten Kapitel der tschechischen Geschichte verwoben.
@@ -6973,7 +6973,7 @@ Designed by the architects Karel Koutský and Jan Kozel, it was meant to be a so
 Navrhli ji architekti Karel Koutský a Jan Kozel a měla být solidním, důstojným sídlem místní stranické moci. Než byla hotová, režim, pro který vznikla, se zhroutil. Na několik let našla budova mnohem veselejší využití jako základní umělecká škola pro děti, kde se místo stranických funkcionářů učilo kreslit a hrát.
 
 🎁 Bonus: Dnes v Bílém domě sídlí úřad Prahy 8 a schází se tu zvolené zastupitelstvo městské části, místní demokracie při práci v budově navržené pro pravý opak. Sdílí tak osud několika pozdně komunistických staveb v Praze, dokončených ve spěchu pro režim, kterému došel čas, než se do nich stihl nastěhovat.`,
-      zh: `“白宫”是利贝涅的一栋办公楼，因立面上包着的浅色石材而得名。它建于20世纪80年代末，是给共产党区委会用的，结果党还没来得及搬进去，天鹅绒革命就来了。
+      zh: `“白宫”是利本的一栋办公楼，因立面上包着的浅色石材而得名。它建于20世纪80年代末，是给共产党区委会用的，结果党还没来得及搬进去，天鹅绒革命就来了。
 
 它由建筑师卡雷尔·科乌茨基和扬·科泽尔设计，本该是地方党政权力的一座稳重体面的驻地。等到它完工时，为之而建的那个政权已经垮台了。有几年，这栋楼找到了一个快乐得多的用途：成了一所儿童艺术学校，楼里教的是画画和音乐，而不是安置党的干部。
 
@@ -7049,9 +7049,9 @@ It is first recorded in 1530, when the owner of the Libeň estate enlarged an ex
 Poprvé je doložen roku 1530, kdy majitel libeňského panství rozšířil starší mlýn pod libeňskou tvrzí a přidal k němu mlýn na výrobu papíru z hadrů. Panství později připadlo Starému Městu pražskému. Dnešní podobu dostala budova v polovině 18. století a jako mlýn přestala sloužit koncem 19. století, kdy regulace řeky vysušila náhon. Roku 1883 koupil nevyužité budovy Jáchym Löwit a proměnil je v pekárnu, po které mlýn dodnes nese jméno. Město ho na počátku 20. století vykoupilo zpět a za komunismu v něm státní zelinářský podnik skladoval brambory. Povodeň roku 2002 ho těžce poškodila a léta stál prázdný.
 
 🎁 Bonus: Nedávná obnova starý mlýn konečně roku 2023 otevřela veřejnosti jako kavárnu a pobočku Městské knihovny. Budova, která pět století měnila hadry v papír, obilí v mouku a pak už jen skladovala brambory, dnes vaří kávu a půjčuje knihy a vypracovala se v potravním řetězci od papíroviny ke kultuře.`,
-      zh: `勒维特磨坊位于利贝涅的罗基特卡溪边，这座老磨坊当过破布造纸坊、面粉磨坊、面包房和土豆仓库，在几十年的荒废和一场洪水之后，成了一家咖啡馆和公共图书馆。
+      zh: `勒维特磨坊位于利本的罗基特卡溪边，这座老磨坊当过破布造纸坊、面粉磨坊、面包房和土豆仓库，在几十年的荒废和一场洪水之后，成了一家咖啡馆和公共图书馆。
 
-它最早见于1530年的记载，那一年利贝涅庄园的主人扩建了利贝涅要塞下方原有的磨坊，还加了一座用破布造纸的磨坊。庄园后来归了布拉格老城。这栋楼在18世纪中叶有了现在的模样，19世纪末河道整治让引水渠干涸，它作为磨坊的日子也就结束了。1883年，雅希姆·勒维特买下了闲置的房子，改成了面包房，磨坊至今用的就是他的名字。20世纪初市政府又把它买了回去，共产党时代，一家国营蔬菜公司用它来存放土豆。2002年的洪水让它严重受损，此后空置了好多年。
+它最早见于1530年的记载，那一年利本庄园的主人扩建了利本要塞下方原有的磨坊，还加了一座用破布造纸的磨坊。庄园后来归了布拉格老城。这栋楼在18世纪中叶有了现在的模样，19世纪末河道整治让引水渠干涸，它作为磨坊的日子也就结束了。1883年，雅希姆·勒维特买下了闲置的房子，改成了面包房，磨坊至今用的就是他的名字。20世纪初市政府又把它买了回去，共产党时代，一家国营蔬菜公司用它来存放土豆。2002年的洪水让它严重受损，此后空置了好多年。
 
 🎁 彩蛋：最近的一次修复终于让这座老磨坊在2023年重新向公众开放，成了一家咖啡馆和市立图书馆的分馆。一栋花了五百年把破布变成纸、把谷物变成面粉、后来干脆只放土豆的房子，如今煮咖啡、借书，沿着“食物链”从纸浆一路爬到了文化。`,
       de: `Die Löwit-Mühle steht am Bach Rokytka in Libeň, ein altes Mühlengebäude, das schon Papiermühle für Lumpen, Getreidemühle, Bäckerei und Kartoffellager war und nach Jahrzehnten der Vernachlässigung und einem Hochwasser zu einem Café mit öffentlicher Bibliothek geworden ist.
@@ -9826,6 +9826,128 @@ Ein Einkaufszentrum steht hier schon seit der Zeit, als die Siedlung gebaut wurd
     },
   },
   {
+    name: 'Lidice',
+    slug: 'lidice',
+    localizedNames: { cz: 'Lidice', zh: '利迪策', de: 'Lidice' },
+    labels: ['world-wars', 'village-and-town', 'gallery', 'outside'],
+    coordinates: { lat: 50.142897076854126, lng: 14.188602629301627 },
+    rarity: 'expedition',
+    xpReward: 120,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Lidice',
+    description: {
+      en: `The centre of Lidice has a small paved square, an art gallery and a few quiet streets. It looks like any other village. All of it was built after the war. The old Lidice stood not far away, and only an open field is left there.
+
+On 10 June 1942 the Nazis destroyed Lidice, shot its men and took away its women and children. After the war 143 women and 17 children came back. The women wanted the old site to stay empty, so that people would remember, and the new village was built beside it. When the foundation stone was laid on 15 June 1947, a British delegation brought a cheque for 32,000 pounds, raised by the campaign "Lidice Shall Live". Building went more slowly than hoped, and many of the women first had to live in Kladno. At the end of 1949 the first five houses were handed to survivors, and in time there were 150.
+
+An avenue of lime trees runs from the memorial to the gallery in the centre. In 1966 Barnett Stross, the British doctor who had started the campaign, asked artists to give their work to Lidice. He died the next year, but works kept arriving from many countries. For decades the collection had no permanent home, until in 2003 the village's run-down house of culture was rebuilt as a gallery.
+
+🎁 Bonus: The West German painter Gerhard Richter gave "Uncle Rudi". The man in the picture stands smiling in a German army uniform, blurred like a photograph out of focus. He really was Richter's uncle, and he was killed in the war. A German gave this piece of his own family's past to Lidice.`,
+      cz: `Střed Lidic tvoří malé dlážděné náměstí, galerie a několik tichých ulic. Vypadá to tu jako v každé jiné vesnici. Všechno je ale postavené až po válce. Staré Lidice stály nedaleko a zbylo po nich jen prázdné pole.
+
+10. června 1942 nacisté Lidice zničili, muže zastřelili a ženy a děti odvezli. Po válce se vrátilo 143 žen a 17 dětí. Ženy si přály, aby původní místo zůstalo prázdné a lidé nezapomněli, a nová obec proto vznikla vedle něj. Když se 15. června 1947 pokládal základní kámen, přivezla britská delegace šek na 32 tisíc liber, které vybralo hnutí „Lidice budou žít“. Stavba šla pomaleji, než se čekalo, a mnohé ženy musely zatím bydlet na Kladně. Koncem roku 1949 dostali přeživší prvních pět domů a nakonec jich tu stálo 150.
+
+Lipová alej vede od památníku až ke galerii ve středu obce. Britský lékař Barnett Stross, který hnutí založil, vyzval roku 1966 umělce, aby Lidicím darovali svá díla. O rok později zemřel, ale díla z mnoha zemí přicházela dál. Sbírka desítky let neměla stálé místo, až se roku 2003 zchátralý kulturní dům proměnil v galerii.
+
+🎁 Bonus: Západoněmecký malíř Gerhard Richter daroval obraz „Strýček Rudi“. Muž na něm stojí s úsměvem v uniformě německé armády, rozmazaný jako na nezaostřené fotografii. Byl to opravdu Richterův strýc a ve válce padl. Němec tak dal Lidicím kus minulosti vlastní rodiny.`,
+      zh: `利迪策的村中心有一个铺着石砖的小广场、一座美术馆和几条安静的街。看上去，这是个很普通的村子。它是战后重新建起来的。原来的利迪策就在不远处，那里只剩下一片空地。
+
+1942年6月10日，纳粹毁掉了利迪策，枪杀了村里的男人，带走了妇女和孩子。战后，回来的有143个妇女和17个孩子。妇女们希望原来的地方一直空着，让后来的人记住，新村就建在了旁边。1947年6月15日奠基那天，英国代表团送来一张三万二千英镑的支票，这笔钱来自“利迪策将会活着”运动。工程比预想的慢，许多妇女只好先住在克拉德诺。1949年底，头五栋房子交到了幸存者手里，后来一共建了150栋。
+
+一条椴树大道从纪念地一直通到村中心的美术馆。1966年，发起那场运动的英国医生巴尼特·斯特罗斯又请艺术家们为利迪策捐作品。他第二年就去世了，作品却从许多国家不断寄来。几十年里，这些收藏没有固定的家。直到2003年，村里破旧的文化馆改建成了美术馆。
+
+🎁 彩蛋：西德画家格哈德·里希特捐的是《鲁迪舅舅》。画上的人穿着德军制服，微笑着站在那里，画面模糊得像一张没对准焦的照片。那真的是他的舅舅，后来死在了战争里。一个德国人把自己家的这段往事，送给了利迪策。`,
+      de: `Die Ortsmitte von Lidice besteht aus einem kleinen gepflasterten Platz, einer Galerie und ein paar stillen Straßen. Es sieht aus wie in jedem anderen Dorf. Doch alles hier wurde erst nach dem Krieg gebaut. Das alte Lidice lag nicht weit entfernt, und dort ist nur ein leeres Feld geblieben.
+
+Am 10. Juni 1942 zerstörten die Nationalsozialisten Lidice, erschossen die Männer und verschleppten die Frauen und Kinder. Nach dem Krieg kehrten 143 Frauen und 17 Kinder zurück. Die Frauen wünschten sich, dass die alte Stelle leer bleibt, damit man sich erinnert, und so entstand das neue Dorf daneben. Als am 15. Juni 1947 der Grundstein gelegt wurde, brachte eine britische Delegation einen Scheck über 32.000 Pfund mit, gesammelt von der Kampagne „Lidice soll leben“. Der Bau ging langsamer voran als erhofft, und viele Frauen mussten zunächst in Kladno wohnen. Ende 1949 erhielten Überlebende die ersten fünf Häuser, am Ende waren es 150.
+
+Eine Lindenallee führt von der Gedenkstätte bis zur Galerie in der Ortsmitte. 1966 bat Barnett Stross, der britische Arzt, der die Kampagne gegründet hatte, Künstler um Werke für Lidice. Im Jahr darauf starb er, doch aus vielen Ländern kamen weiter Werke an. Jahrzehntelang hatte die Sammlung kein festes Zuhause, bis 2003 das heruntergekommene Kulturhaus zur Galerie umgebaut wurde.
+
+🎁 Bonus: Der westdeutsche Maler Gerhard Richter schenkte „Onkel Rudi“. Der Mann auf dem Bild steht lächelnd in der Uniform der deutschen Wehrmacht, verschwommen wie auf einem unscharfen Foto. Er war wirklich Richters Onkel und fiel im Krieg. Ein Deutscher gab Lidice damit ein Stück Vergangenheit der eigenen Familie.`,
+    },
+  },
+  {
+    name: 'Františka Plamínková Elementary School',
+    slug: 'zakladni-skola-fr-plaminkove',
+    localizedNames: { cz: 'Základní škola Františky Plamínkové', zh: '弗兰季什卡·普拉明科娃小学', de: 'Františka-Plamínková-Grundschule' },
+    labels: ['academy', 'historicism'],
+    coordinates: { lat: 50.0973473140709, lng: 14.430966941200095 },
+    district: 'Praha 7',
+    quarter: 'Holešovice',
+    rarity: 'rare',
+    xpReward: 20,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Franti%C5%A1ka_Plam%C3%ADnkov%C3%A1',
+    description: {
+      en: `This school by Letná Park looks more like a small palace: a red mansard roof, stone obelisks on the balustrade, and on the side wall a coat of arms with an open book. The year 1886 is written up there too, in case anyone is late by more than a century. It is still a school, so admire it from the street.
+
+The city of Prague built it in 1886 as a school for girls. One of its teachers was Františka Plamínková, a shoemaker's daughter, who taught here in the 1890s and again from the beginning of the new century until 1919, above all mathematics. Women teachers at that time were not allowed to marry. Men were. Plamínková broke off her own engagement and spent years campaigning against the rule, and for women's right to vote. The marriage ban fell in July 1919, and in 1925 she became a senator.
+
+In September 1938 she wrote an open letter to Hitler to defend the president he had insulted. During the occupation the girls at her old school had up to eight German lessons a week, had to greet with a raised arm, and had their schoolbags searched, because the teachers feared forbidden things might be going round. Plamínková refused to pledge loyalty to the Reich. She was shot on 30 June 1942, at the age of sixty-seven. Today the school bears her name.
+
+🎁 Bonus: Prague has two schools that people call "Plamínková". The other one is in Nusle, and it simply stands in a street named after her. If you are meeting someone in front of the school, ask which one.`,
+      cz: `Tahle škola u Letenských sadů vypadá spíš jako malý palác: červená mansardová střecha, kamenné obelisky na balustrádě a na boční zdi znak s otevřenou knihou. Je tam i letopočet 1886, kdyby někdo přišel pozdě o víc než sto let. Pořád se tu učí, takže ji obdivujte z ulice.
+
+Postavila ji roku 1886 pražská obec jako školu pro dívky. Učila zde i Františka Plamínková, dcera ševce, a to v 90. letech 19. století a znovu od začátku nového století až do roku 1919, hlavně matematiku. Učitelky se tehdy nesměly vdávat. Učitelé se ženit mohli. Plamínková zrušila vlastní zasnoubení a dlouhá léta bojovala proti tomuto pravidlu i za volební právo žen. Celibát učitelek padl v červenci 1919 a v roce 1925 se stala senátorkou.
+
+V září 1938 napsala Hitlerovi otevřený dopis, ve kterém se zastala prezidenta, jehož urazil. Za okupace měly dívky v její bývalé škole až osm hodin němčiny týdně, musely zdravit zdviženou pravicí a učitelé jim prohlíželi aktovky, protože se báli, aby mezi nimi nekolovaly zakázané věci. Plamínková odmítla slíbit věrnost Říši. Zastřelili ji 30. června 1942, bylo jí šedesát sedm let. Škola dnes nese její jméno.
+
+🎁 Bonus: V Praze jsou dvě školy, kterým se říká „Plamínková“. Ta druhá je v Nuslích a prostě jen stojí v ulici, která se po ní jmenuje. Až si s někým dáte sraz před školou, zeptejte se před kterou.`,
+      zh: `莱特纳公园旁边的这所小学，看上去更像一座小宫殿：红色的折面屋顶，栏杆上立着石头方尖碑，侧墙上还有一枚徽章，中间是一本打开的书。墙上写着1886年，免得有人迟到了一百多年还不知道。这里今天仍然是学校，在街上欣赏就好。
+
+1886年，布拉格市政府建了这所学校，专收女孩。鞋匠的女儿弗兰季什卡·普拉明科娃在这里当过老师，主要教数学：19世纪90年代教过几年，新世纪初又回来，一直教到1919年。那时候，女教师不许结婚，男教师却可以。普拉明科娃解除了自己的婚约，此后许多年，她一直在为废除这条规矩、为女人的选票奔走。1919年7月，禁婚的规矩废除了。1925年，她当上了参议员。
+
+1938年9月，希特勒辱骂了总统，她给希特勒写了一封公开信，替总统说话。占领时期，她教过的这所学校里，女孩们一周最多要上八节德语课，见面要举右臂敬礼。老师们怕有违禁的东西在学生中间流传，还要检查书包。普拉明科娃拒绝宣誓效忠帝国。1942年6月30日，她被枪决，六十七岁。如今，这所学校以她的名字命名。
+
+🎁 彩蛋：布拉格有两所学校都被叫作“普拉明科娃”。另一所在努斯莱，只是因为它所在的那条街以她命名。要是跟人约在校门口见面，记得先问清楚是哪一所。`,
+      de: `Diese Schule am Letná-Park sieht eher aus wie ein kleines Palais: rotes Mansarddach, steinerne Obelisken auf der Balustrade und an der Seitenwand ein Wappen mit einem aufgeschlagenen Buch. Auch die Jahreszahl 1886 steht dort, falls jemand mehr als hundert Jahre zu spät kommt. Hier wird noch immer unterrichtet, bewundern Sie das Haus also von der Straße aus.
+
+Die Stadt Prag baute es 1886 als Schule für Mädchen. Hier unterrichtete auch Františka Plamínková, die Tochter eines Schuhmachers, in den 1890er-Jahren und noch einmal vom Beginn des neuen Jahrhunderts bis 1919, vor allem Mathematik. Lehrerinnen durften damals nicht heiraten. Lehrer durften es. Plamínková löste ihre eigene Verlobung und kämpfte viele Jahre gegen diese Regel und für das Frauenwahlrecht. Im Juli 1919 fiel das Heiratsverbot, und 1925 wurde sie Senatorin.
+
+Im September 1938 schrieb sie Hitler einen offenen Brief und nahm darin den Präsidenten in Schutz, den er beleidigt hatte. Während der Besatzung hatten die Mädchen an ihrer alten Schule bis zu acht Stunden Deutsch in der Woche, mussten mit erhobenem Arm grüßen und ihre Schultaschen durchsuchen lassen, weil die Lehrer fürchteten, dass Verbotenes herumging. Plamínková weigerte sich, dem Reich Treue zu geloben. Am 30. Juni 1942 wurde sie erschossen, mit siebenundsechzig Jahren. Heute trägt die Schule ihren Namen.
+
+🎁 Bonus: In Prag gibt es zwei Schulen, die „Plamínková“ genannt werden. Die andere liegt in Nusle und steht einfach nur in einer Straße, die nach ihr heißt. Wer sich vor der Schule verabredet, sollte fragen, vor welcher.`,
+    },
+  },
+  {
+    name: 'Ležáky National Memorial',
+    slug: 'pamatnik-lezaky',
+    localizedNames: { cz: 'Národní kulturní památník Ležáky', zh: '莱扎基国家纪念地', de: 'Nationale Gedenkstätte Ležáky' },
+    labels: ['monument', 'world-wars', 'outside'],
+    coordinates: { lat: 49.831806087649674, lng: 15.899537901125907 },
+    rarity: 'expedition',
+    xpReward: 180,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Le%C5%BE%C3%A1ky',
+    description: {
+      en: `Ležáky was a tiny settlement of quarrymen: eight cottages by a stream and a mill across the water. Today there are no houses. On the grassy slope, low stone outlines show where each one stood, and beside them are memorials with the names of the families who lived there.
+
+At the end of 1941 three Czechoslovak parachutists sent from Britain made their base in this region. Their radio, called Libuše, sent messages to London from a nearby granite quarry, and later it was hidden at the mill in Ležáky. Most of the people here knew nothing about it. After the assassination of Reinhard Heydrich, the Gestapo followed the trail to the settlement. On the afternoon of 24 June 1942, two weeks after Lidice, armed men surrounded it, took everyone away, looted the houses and set them on fire. That same evening all 33 inhabitants over the age of fifteen were shot in Pardubice. Thirteen children were taken from their families. Eleven of them were murdered. Only two little sisters, Jarmila and Marie Šťulíková, given to German families, came back after the war.
+
+Ležáky was never rebuilt. The architect Ladislav Žák turned the site into a memorial landscape: he left the slope open and marked the ground plans of the houses in stone. A wooden cross put up in 1945 stands on the hill above. For the two sisters, two family houses were built in nearby Včelákov.
+
+🎁 Bonus: The radio operator, Jiří Potůček, was not in Ležáky that day. A few days later he sent his last message to London: "Ležáky, where I was with my station, has been razed to the ground. The people who helped us have been arrested. Only with their help was I able to save the station and myself." Then he added: "I am left alone." On 2 July he was shot too. A replica of his radio belongs to the memorial's museum.`,
+      cz: `Ležáky byly malá osada kameníků: osm domků u potoka a na druhém břehu mlýn. Dnes tu žádný dům nestojí. Na travnatém svahu ukazují nízké kamenné obrysy, kde který byl, a vedle nich stojí pomníky se jmény rodin, které v nich žily.
+
+Koncem roku 1941 se v tomto kraji usadili tři českoslovenští parašutisté vyslaní z Británie. Jejich vysílačka Libuše se ozývala do Londýna z nedalekého žulového lomu a později ji ukrýval ležácký mlýn. Většina místních o ní nevěděla. Po atentátu na Reinharda Heydricha dovedla stopa gestapo až sem. Odpoledne 24. června 1942, dva týdny po Lidicích, osadu obklíčili ozbrojenci, všechny odvezli, domy vyrabovali a zapálili. Ještě ten večer bylo v Pardubicích zastřeleno všech 33 obyvatel starších patnácti let. Třináct dětí vzali rodinám. Jedenáct z nich bylo zavražděno. Po válce se vrátily jen dvě malé sestry, Jarmila a Marie Šťulíkovy, které dostaly německé rodiny.
+
+Ležáky už nikdo neobnovil. Architekt Ladislav Žák z nich vytvořil pietní krajinu: svah nechal volný a půdorysy domů vyznačil kamenem. Na kopci nad nimi stojí dřevěný kříž z roku 1945. Pro obě sestry byly postaveny dva rodinné domy v nedalekém Včelákově.
+
+🎁 Bonus: Radista Jiří Potůček toho dne v Ležákách nebyl. O pár dní později poslal do Londýna svou poslední zprávu: „Ležáky, kde jsem byl se svou stanicí, byly srovnány se zemí. Lidé, kteří nám pomáhali, byli zatčeni. Jen s jejich pomocí jsem mohl zachránit stanici a sebe.“ A dodal: „Zůstal jsem sám.“ 2. července zastřelili i jeho. Replika jeho vysílačky patří do zdejšího muzea.`,
+      zh: `莱扎基原来是石匠们住的一个小村落：溪边八间小屋，对岸一座磨坊。如今这里一栋房子也没有了。长满青草的山坡上，矮矮的石头轮廓标出每栋房子原来的位置，旁边立着纪念碑，刻着当年住在里面的一家人的姓名。
+
+1941年底，三名从英国派来的捷克斯洛伐克伞兵在这一带落脚。他们的电台叫“利布谢”，先在附近的花岗岩采石场里向伦敦发报，后来藏进了莱扎基的磨坊。村里的大多数人并不知道这件事。莱因哈德·海德里希遇刺以后，盖世太保顺着线索查到了这里。1942年6月24日下午，利迪策被毁两个星期后，武装人员包围了村子，把所有人带走，抢空房子，然后放火。当天晚上，十五岁以上的33个村民全部在帕尔杜比采被枪杀。13个孩子被迫和家人分开，其中11个被杀害。战后回来的，只有被送进德国家庭的一对小姐妹，亚尔米拉和玛丽·什图利科娃。
+
+莱扎基没有重建。建筑师拉迪斯拉夫·扎克把这里变成了一片纪念园地：他让山坡空着，只用石头标出房屋的轮廓。山上立着1945年竖起的木十字架。人们还在附近的弗切拉科夫给那两姐妹盖了两栋房子。
+
+🎁 彩蛋：报务员伊日·波图切克那天不在莱扎基。几天后，他向伦敦发出了最后一份电报：“我带着电台待过的莱扎基，已被夷为平地。帮助过我们的人都被捕了。全靠他们，我才保住了电台和自己。”他还写道：“只剩下我一个人了。”7月2日，他也被枪杀了。纪念地的博物馆里，有一台他那部电台的复制品。`,
+      de: `Ležáky war eine winzige Siedlung von Steinmetzen: acht Häuschen an einem Bach und am anderen Ufer eine Mühle. Heute steht hier kein Haus mehr. Auf dem grasbewachsenen Hang zeigen niedrige Umrisse aus Stein, wo jedes von ihnen stand, und daneben erinnern Denkmäler mit Namen an die Familien, die darin lebten.
+
+Ende 1941 fanden in dieser Gegend drei tschechoslowakische Fallschirmspringer aus Großbritannien Unterschlupf. Ihr Funkgerät namens Libuše sendete aus einem nahen Granitsteinbruch nach London, später wurde es in der Mühle von Ležáky versteckt. Die meisten Bewohner wussten nichts davon. Nach dem Attentat auf Reinhard Heydrich führte die Spur die Gestapo hierher. Am Nachmittag des 24. Juni 1942, zwei Wochen nach Lidice, umstellten Bewaffnete die Siedlung, brachten alle Menschen fort, plünderten die Häuser und steckten sie in Brand. Noch am selben Abend wurden alle 33 Bewohner über fünfzehn Jahre in Pardubice erschossen. Dreizehn Kinder riss man aus ihren Familien. Elf von ihnen wurden ermordet. Nach dem Krieg kehrten nur zwei kleine Schwestern zurück, Jarmila und Marie Šťulíková, die man in deutsche Familien gegeben hatte.
+
+Ležáky wurde nie wieder aufgebaut. Der Architekt Ladislav Žák machte daraus eine Gedenklandschaft: Er ließ den Hang frei und zeichnete die Grundrisse der Häuser in Stein nach. Auf dem Hügel darüber steht ein Holzkreuz von 1945. Für die beiden Schwestern baute man im nahen Včelákov zwei Einfamilienhäuser.
+
+🎁 Bonus: Der Funker Jiří Potůček war an jenem Tag nicht in Ležáky. Einige Tage später schickte er seine letzte Meldung nach London: „Ležáky, wo ich mit meiner Station war, ist dem Erdboden gleichgemacht. Die Menschen, die uns geholfen haben, sind verhaftet. Nur mit ihrer Hilfe konnte ich die Station und mich retten.“ Und er fügte hinzu: „Ich bin allein geblieben.“ Am 2. Juli wurde auch er erschossen. Ein Nachbau seines Funkgeräts gehört zum Museum der Gedenkstätte.`,
+    },
+  },
+  {
     name: 'Lidice Memorial Museum',
     slug: 'muzeum-pamatniku-lidice',
     localizedNames: { cz: 'Muzeum Památníku Lidice', zh: '利迪策纪念馆博物馆', de: "Museum der Gedenkstätte Lidice" },
@@ -9837,22 +9959,22 @@ Ein Einkaufszentrum steht hier schon seit der Zeit, als die Siedlung gebaut wurd
     description: {
       en: `The museum of the Lidice Memorial stands beside the memorial area of Lidice, the village west of Prague that the Nazis destroyed on 10 June 1942. Its exhibition tells the story of the village, its people and its fate, and helps visitors understand the empty fields they see outside.
 
-The museum building was first opened in 1962 as part of the memorial complex, with a colonnade overlooking the site of the destroyed village. In the 2000s it was thoroughly rebuilt, and its present multimedia exhibition, titled "And the Innocent Were Guilty...", tells the story of the inhabitants of Lidice: the men shot at the Horák farm, the women deported to the Ravensbrück concentration camp, the children murdered at Chełmno or given to German families, and the few who survived and returned after the war. It also tells of the worldwide response and of the building of the new Lidice. The exhibition has received several awards and was most recently modernised in 2022.
+The museum building was first opened in 1962 as part of the memorial complex, with a colonnade overlooking the site of the destroyed village. In the 2000s it was thoroughly rebuilt, and its present multimedia exhibition, titled "And the Innocent Were Guilty...", tells the story of the inhabitants of Lidice: the men shot at the Horák farm, the women deported to the Ravensbrück concentration camp, the children murdered at Chełmno or given to German families, and the few who survived and returned after the war. It also tells of the worldwide response and of the building of the new Lidice. The new village stands close to the old site, and beside it is the Rose Garden of Peace and Friendship, with tens of thousands of roses sent from many countries. The exhibition has received several awards and was most recently modernised in 2022.
 
 🎁 Bonus: The exhibition's title recalls the false accusation used to justify the massacre: the occupiers claimed that the village was linked to the assassination of Reinhard Heydrich, though no such link was ever found. Its quiet rooms ask visitors to remember each of the people of Lidice by name.`,
       cz: `Muzeum Památníku Lidice stojí vedle pietního území Lidic, obce západně od Prahy, kterou nacisté zničili 10. června 1942. Jeho expozice vypráví příběh obce, jejích lidí a jejich osudu a pomáhá návštěvníkům pochopit prázdná pole, která vidí venku.
 
-Budova muzea byla poprvé otevřena roku 1962 jako součást památníku s kolonádou s výhledem na místo zničené obce. Ve 2000. letech byla důkladně přestavěna a dnešní multimediální expozice s názvem „A nevinní byli vinni...“ vypráví příběh lidických obyvatel: mužů zastřelených na Horákově statku, žen deportovaných do koncentračního tábora Ravensbrück, dětí zavražděných v Chełmnu nebo daných německým rodinám a těch několika, kteří přežili a po válce se vrátili. Vypráví také o celosvětové odezvě a o výstavbě nových Lidic. Expozice získala několik ocenění a naposledy byla modernizována roku 2022.
+Budova muzea byla poprvé otevřena roku 1962 jako součást památníku s kolonádou s výhledem na místo zničené obce. Ve 2000. letech byla důkladně přestavěna a dnešní multimediální expozice s názvem „A nevinní byli vinni...“ vypráví příběh lidických obyvatel: mužů zastřelených na Horákově statku, žen deportovaných do koncentračního tábora Ravensbrück, dětí zavražděných v Chełmnu nebo daných německým rodinám a těch několika, kteří přežili a po válce se vrátili. Vypráví také o celosvětové odezvě a o výstavbě nových Lidic. Nová obec stojí nedaleko původního místa a vedle ní je Růžový sad míru a přátelství s desítkami tisíc růží poslaných z mnoha zemí. Expozice získala několik ocenění a naposledy byla modernizována roku 2022.
 
 🎁 Bonus: Název expozice připomíná falešné obvinění, kterým byl masakr ospravedlňován: okupanti tvrdili, že obec měla souvislost s atentátem na Reinharda Heydricha, žádná taková souvislost se ale nikdy nenašla. Tiché sály vyzývají návštěvníky, aby si každého z lidických obyvatel připomněli jménem.`,
       zh: `利迪策纪念馆博物馆坐落在利迪策纪念地旁边，利迪策是布拉格以西的一个村庄，1942年6月10日被纳粹摧毁。博物馆的展览讲述这个村庄、它的人民和他们的命运，帮助参观者理解自己在外面看到的那片空旷的田野。
 
-博物馆建筑最早在1962年作为纪念建筑群的一部分启用，有一道俯瞰被毁村庄旧址的柱廊。2000年代它经过彻底改建，现在的多媒体展览名为《无辜者被判有罪……》，讲述利迪策居民的故事：在霍拉克农庄被枪杀的男人们，被押往拉文斯布吕克集中营的女人们，在海乌姆诺被杀害或被送给德国家庭的孩子们，以及战后少数幸存归来的人。展览还讲述了世界各地的回应和新利迪策的建设。展览获得过多个奖项，最近一次现代化改造是在2022年。
+博物馆建筑最早在1962年作为纪念建筑群的一部分启用，有一道俯瞰被毁村庄旧址的柱廊。2000年代它经过彻底改建，现在的多媒体展览名为《无辜者被判有罪……》，讲述利迪策居民的故事：在霍拉克农庄被枪杀的男人们，被押往拉文斯布吕克集中营的女人们，在海乌姆诺被杀害或被送给德国家庭的孩子们，以及战后少数幸存归来的人。展览还讲述了世界各地的回应和新利迪策的建设。新的村子就在原址附近，旁边是和平与友谊玫瑰园，种着许多国家送来的数万株玫瑰。展览获得过多个奖项，最近一次现代化改造是在2022年。
 
 🎁 彩蛋：展览的标题让人想起为屠杀开脱的那个莫须有的罪名：占领者声称这个村子与莱因哈德·海德里希遇刺有关，可从来没有找到任何这样的关联。安静的展厅请参观者一个一个地记住利迪策居民的名字。`,
       de: `Das Museum der Gedenkstätte Lidice steht neben dem Gedenkareal von Lidice, dem Dorf westlich von Prag, das die Nationalsozialisten am 10. Juni 1942 zerstörten. Seine Ausstellung erzählt die Geschichte des Dorfes, seiner Menschen und ihres Schicksals und hilft den Besuchern, die leeren Felder zu verstehen, die sie draußen sehen.
 
-Das Museumsgebäude wurde 1962 als Teil der Gedenkstätte eröffnet, mit einer Kolonnade, die auf den Ort des zerstörten Dorfes blickt. In den 2000er-Jahren wurde es grundlegend umgebaut, und die heutige Multimedia-Ausstellung mit dem Titel „Und die Unschuldigen waren schuldig…“ erzählt die Geschichte der Bewohner von Lidice: der Männer, die auf dem Horák-Hof erschossen wurden, der Frauen, die in das Konzentrationslager Ravensbrück verschleppt wurden, der Kinder, die in Chełmno ermordet oder deutschen Familien übergeben wurden, und der wenigen, die überlebten und nach dem Krieg zurückkehrten. Sie erzählt auch vom weltweiten Echo und vom Bau des neuen Lidice. Die Ausstellung wurde mehrfach ausgezeichnet und zuletzt 2022 modernisiert.
+Das Museumsgebäude wurde 1962 als Teil der Gedenkstätte eröffnet, mit einer Kolonnade, die auf den Ort des zerstörten Dorfes blickt. In den 2000er-Jahren wurde es grundlegend umgebaut, und die heutige Multimedia-Ausstellung mit dem Titel „Und die Unschuldigen waren schuldig…“ erzählt die Geschichte der Bewohner von Lidice: der Männer, die auf dem Horák-Hof erschossen wurden, der Frauen, die in das Konzentrationslager Ravensbrück verschleppt wurden, der Kinder, die in Chełmno ermordet oder deutschen Familien übergeben wurden, und der wenigen, die überlebten und nach dem Krieg zurückkehrten. Sie erzählt auch vom weltweiten Echo und vom Bau des neuen Lidice. Das neue Dorf steht nahe der alten Stelle, und daneben liegt der Rosengarten des Friedens und der Freundschaft mit Zehntausenden Rosen aus vielen Ländern. Die Ausstellung wurde mehrfach ausgezeichnet und zuletzt 2022 modernisiert.
 
 🎁 Bonus: Der Titel der Ausstellung erinnert an die falsche Anschuldigung, mit der das Massaker gerechtfertigt wurde: Die Besatzer behaupteten, das Dorf habe mit dem Attentat auf Reinhard Heydrich in Verbindung gestanden, doch eine solche Verbindung wurde nie gefunden. Die stillen Räume bitten die Besucher, an jeden einzelnen Menschen aus Lidice mit seinem Namen zu denken.`,
     },
@@ -11415,7 +11537,7 @@ Der unterirdische Saal hat ein bewegtes Leben hinter sich. Er eröffnete am 18. 
     name: 'Bata Palace',
     slug: 'batuv-palac',
     localizedNames: { cz: 'Baťův palác', zh: '巴塔宫', de: "Palais Baťa" },
-    labels: ['commercial', 'functionalism'],
+    labels: ['commercial', 'functionalism', 'world-wars'],
     district: 'Praha 1',
     quarter: 'Nové Město',
     coordinates: { lat: 50.083585, lng: 14.423758 },
@@ -11427,20 +11549,28 @@ Der unterirdische Saal hat ein bewegtes Leben hinter sich. Er eröffnete am 18. 
 
 The Baťa company from Zlín grew in the 1920s into one of the largest shoe makers in the world, and its founder Tomáš Baťa wanted a modern store in the heart of Prague to replace the cramped shop he had used nearby. The building was designed by the architect Ludvík Kysela together with Baťa's own architects from Zlín, and it opened on 4 December 1929. It drew on American commercial architecture, with a frame of reinforced concrete hung with a light curtain of glass, and inside it had lifts, escalators and conveyors for goods to serve the crowds of customers quickly. The building was nationalised after 1948 and returned to the Baťa family after 1989, and it still sells shoes today.
 
+In the last days of May 1942 the window here held something other than shoes: a woman's bicycle, a coat, two briefcases and a cap. The parachutists who attacked Reinhard Heydrich had left them behind. The Germans offered ten million crowns and threatened to shoot anyone who knew something and kept silent, together with his family. Nobody recognised the things.
+
 🎁 Bonus: Kysela had already designed the Lindt building on the same square, one of the first Functionalist buildings in Prague, and later the Alfa palace. Together with the Baťa store they did much to turn Wenceslas Square from a 19th-century boulevard into the modern shopping street of the First Republic.`,
       cz: `Baťův palác na Václavském náměstí je hlavní obchodní dům obuvnické firmy Baťa, sedmipodlažní skleněná budova otevřená roku 1929. S pásy bílého skla a dlouhými okenními pásy patří k ikonám českého funkcionalismu.
 
 Zlínská firma Baťa vyrostla ve 20. letech v jednoho z největších výrobců obuvi na světě a její zakladatel Tomáš Baťa chtěl v srdci Prahy moderní obchod místo stísněné prodejny, kterou užíval nedaleko. Budovu navrhl architekt Ludvík Kysela spolu s Baťovými vlastními architekty ze Zlína a otevřena byla 4. prosince 1929. Čerpala z americké obchodní architektury, se železobetonovým skeletem zavěšeným lehkou skleněnou stěnou, a uvnitř měla výtahy, eskalátory a dopravníky na zboží, aby rychle obsloužila davy zákazníků. Po roce 1948 byla znárodněna, po roce 1989 vrácena rodině Baťů a dodnes se v ní prodávají boty.
+
+Na konci května 1942 tu ve výloze stálo něco jiného než boty: dámské kolo, plášť, dvě aktovky a čepice. Nechali je na místě parašutisté, kteří zaútočili na Reinharda Heydricha. Němci nabízeli deset milionů korun a hrozili, že každého, kdo něco ví a mlčí, zastřelí i s rodinou. Ty věci nepoznal nikdo.
 
 🎁 Bonus: Kysela předtím navrhl na stejném náměstí Lindtův dům, jednu z prvních funkcionalistických budov v Praze, a později palác Alfa. Spolu s Baťovým obchodním domem udělaly hodně pro to, aby se Václavské náměstí proměnilo z bulváru 19. století v moderní nákupní třídu první republiky.`,
       zh: `瓦茨拉夫广场上的巴塔鞋宫是巴塔制鞋公司的旗舰店，一栋七层的玻璃建筑，1929年开业。白色玻璃带和长长的带形窗，让它成了捷克功能主义建筑的标志之一。
 
 来自兹林的巴塔公司在20年代发展成世界上最大的制鞋企业之一，创始人托马斯·巴塔想在布拉格市中心开一家现代化的商店，取代他在附近使用的那家拥挤的门店。大楼由建筑师卢德维克·基塞拉与巴塔自己在兹林的建筑师们共同设计，1929年12月4日开业。它借鉴了美国的商业建筑，钢筋混凝土框架外挂着一层轻盈的玻璃幕墙，里面有电梯、自动扶梯和货物传送带，好迅速接待成群的顾客。1948年后大楼被收归国有，1989年后归还巴塔家族，至今仍在卖鞋。
 
+1942年5月底，这里的橱窗里摆的不是鞋，是一辆女式自行车、一件大衣、两只公文包和一顶帽子。袭击海德里希的伞兵把它们丢在了现场。德国人悬赏一千万克朗，还威胁说，谁知情不报，就连同家人一起枪毙。没有人认出这些东西。
+
 🎁 彩蛋：基塞拉此前已在同一座广场上设计了林特大楼，那是布拉格最早的功能主义建筑之一，后来又设计了阿尔法宫。它们和巴塔鞋宫一起，在很大程度上把瓦茨拉夫广场从一条19世纪的林荫大道，变成了第一共和国时代的现代购物大街。`,
       de: `Das Palais Baťa am Wenzelsplatz ist das Stammhaus der Schuhfirma Baťa, ein siebengeschossiger Glasbau, eröffnet 1929. Mit seinen Bändern aus weißem Glas und den langen Fensterbändern gehört es zu den Wahrzeichen des tschechischen Funktionalismus.
 
 Die Firma Baťa aus Zlín wuchs in den 1920er Jahren zu einem der größten Schuhhersteller der Welt heran, und ihr Gründer Tomáš Baťa wollte im Herzen Prags ein modernes Geschäft anstelle des engen Ladens, den er in der Nähe betrieben hatte. Entworfen wurde das Gebäude vom Architekten Ludvík Kysela gemeinsam mit Baťas eigenen Architekten aus Zlín, eröffnet wurde es am 4. Dezember 1929. Es orientierte sich an der amerikanischen Geschäftsarchitektur, mit einem Skelett aus Stahlbeton, an dem ein leichter Vorhang aus Glas hängt, und innen gab es Aufzüge, Rolltreppen und Förderbänder für die Waren, um die Kundenmassen schnell zu bedienen. Nach 1948 wurde das Gebäude verstaatlicht, nach 1989 an die Familie Baťa zurückgegeben, und bis heute werden hier Schuhe verkauft.
+
+Ende Mai 1942 lag hier etwas anderes im Schaufenster als Schuhe: ein Damenfahrrad, ein Mantel, zwei Aktentaschen und eine Mütze. Die Fallschirmspringer, die Reinhard Heydrich angegriffen hatten, hatten sie am Tatort zurückgelassen. Die Deutschen boten zehn Millionen Kronen und drohten, jeden, der etwas wusste und schwieg, mitsamt seiner Familie zu erschießen. Niemand erkannte die Sachen.
 
 🎁 Bonus: Kysela hatte am selben Platz bereits das Lindt-Haus entworfen, eines der ersten funktionalistischen Gebäude Prags, und später den Palast Alfa. Zusammen mit dem Baťa-Geschäft trugen sie viel dazu bei, den Wenzelsplatz von einem Boulevard des 19. Jahrhunderts in die moderne Einkaufsstraße der Ersten Republik zu verwandeln.`,
     },
@@ -17192,7 +17322,7 @@ Die wohl im zweiten Viertel des 12. Jahrhunderts gegründete Kirche ging 1298 al
   {
     name: 'Vladislav Vančura Villa',
     slug: 'vila-vladislava-vancury',
-    localizedNames: { cz: 'Vila Vladislava Vančury', zh: '瓦迪斯拉夫·万楚拉别墅', de: "Vladislav-Vančura-Villa" },
+    localizedNames: { cz: 'Vila Vladislava Vančury', zh: '弗拉迪斯拉夫·万楚拉别墅', de: "Vladislav-Vančura-Villa" },
     labels: ['villa', 'functionalism'],
     district: 'Praha 16',
     quarter: 'Zbraslav',
@@ -17211,9 +17341,9 @@ The first design came in 1924 from architect Jaromír Krejcar, a friend of Vanč
 První návrh vytvořil v roce 1924 architekt Jaromír Krejcar, Vančurův přítel z avantgardního sdružení Devětsil; Krejcar svůj radikálně puristický plán v roce 1926 přepracoval, ale ani zjednodušená verze neprošla schválením, a vila tak byla nakonec postavena mezi lety 1927 a 1929; Vančura si na ni musel vzít půjčku. Hotový dvoupatrový dům, postavený kolem točitého schodiště, měl dva samostatné vchody: jeden vedl do lékařské ordinace jeho ženy Ludmily, druhý do rodinného bytu, což Vančurovi umožnilo psát na charakteristických terasách vily, kde vznikla řada jeho nejznámějších děl. Toto uspořádání trvalo až do 12. května 1942, kdy Vančuru ve vile zatklo gestapo; po týdnech věznění a výslechů byl 1. června 1942 zastřelen na Kobyliské střelnici. Jeho potomci ve vile žijí a starají se o ni dodnes a přilehlá ulice nese jeho jméno. Na konci slepé ulice před vstupem do zahrady stojí od roku 1959 na žulovém podstavci jeho busta od Karla Lidického.
 
 🎁 Bonus: Dům postavený na půjčku, navržený přes řadu zamítnutých komisních posudků, nakonec dal vzniknout Markétě Lazarové a několika z nejlepších děl české prózy dvacátého století, důkaz, že byrokracie, která nedokáže schválit stavební plán, nemá žádné slovo v tom, co se pak uvnitř skutečně napíše.`,
-      zh: `欢迎来到瓦迪斯拉夫·万楚拉别墅，一座位于哈夫林山东坡林中、从纯粹主义走向功能主义风格的别墅，为捷克文学史上最具代表性的作家之一而建，自1958年起被列为文物保护单位。
+      zh: `欢迎来到弗拉迪斯拉夫·万楚拉别墅，一座位于哈夫林山东坡林中、从纯粹主义走向功能主义风格的别墅，为捷克文学史上最具代表性的作家之一而建，自1958年起被列为文物保护单位。
 
-最初的设计方案由建筑师亚罗米尔·克雷伊查尔（万楚拉在先锋艺术团体"九力"中的好友）于1924年提出；克雷伊查尔在1926年修改了他那激进的纯粹主义方案，但即便是简化版本也未能获批，别墅最终于1927至1929年间建成，万楚拉不得不为此贷款。建成后的两层住宅围绕一座旋转楼梯而建，设有两个独立入口：一个通向妻子露德米拉的诊所，另一个通向家庭住所，这让万楚拉得以专心在别墅标志性的露台上写作，他多部最著名的作品便在此诞生。这样的安排一直持续到1942年5月12日，盖世太保当天在别墅将万楚拉逮捕；经过数周监禁与审讯后，他于1942年6月1日在科贝利西刑场被枪决。他的后代至今仍居住在这栋别墅中并悉心照料它，别墅外的街道也以他的名字命名。在这条死胡同的尽头、花园门口，1959年起立着一尊他的胸像，出自雕塑家卡雷尔·利季茨基之手，安放在花岗岩底座上。
+最初的设计方案由建筑师亚罗米尔·克雷伊查尔（万楚拉在先锋艺术团体"九力"中的好友）于1924年提出；克雷伊查尔在1926年修改了他那激进的纯粹主义方案，但即便是简化版本也未能获批，别墅最终于1927至1929年间建成，万楚拉不得不为此贷款。建成后的两层住宅围绕一座旋转楼梯而建，设有两个独立入口：一个通向妻子露德米拉的诊所，另一个通向家庭住所，这让万楚拉得以专心在别墅标志性的露台上写作，他多部最著名的作品便在此诞生。这样的安排一直持续到1942年5月12日，盖世太保当天在别墅将万楚拉逮捕；经过数周监禁与审讯后，他于1942年6月1日在科比利西刑场被枪决。他的后代至今仍居住在这栋别墅中并悉心照料它，别墅外的街道也以他的名字命名。在这条死胡同的尽头、花园门口，1959年起立着一尊他的胸像，出自雕塑家卡雷尔·利季茨基之手，安放在花岗岩底座上。
 
 🎁 彩蛋：一栋靠贷款盖起、设计方案一次次被审批委员会驳回的房子，最终却孕育出了《玛尔盖塔·拉扎罗娃》等二十世纪捷克散文中最优秀的一批作品，足以证明，审批不了建筑方案的官僚体系，终究管不了屋里到底会写出什么。`,
       de: `Willkommen in der Vladislav-Vančura-Villa, einer puristischen, später funktionalistischen Villa am bewaldeten Osthang des Havlín, gebaut für eine der prägenden Stimmen der tschechischen Literatur und seit 1958 als Kulturdenkmal geschützt.
@@ -22097,12 +22227,16 @@ After the massacre of 10 June 1942 the men of Lidice were shot and the women sen
 
 Her husband, the sculptor Jiří Václav Hampl, carried on her work and raised money for the casting. The first thirty children were installed in 1995, and the last were unveiled on 10 June 2000, the anniversary of the massacre.
 
+On 1 June children in the Czech Republic, China and many other countries celebrate Children’s Day. The Women’s International Democratic Federation chose the day in Moscow in 1949, and the children of Lidice are often named as one of the reasons for it.
+
 🎁 Bonus: Uchytilová said she wanted to return the children to their native meadow as a warning on behalf of all the children killed in war. People still leave toys, flowers and sweets at the feet of the bronze children.`,
       cz: `Na otevřeném svahu nad místem starých Lidic stojí 82 bronzových dětí v životní velikosti a hledí k místu, kde kdysi stála jejich vesnice. Každé z nich představuje skutečné lidické dítě zavražděné v plynových vozech vyhlazovacího tábora Chełmno v létě 1942.
 
 Po masakru 10. června 1942 byli lidičtí muži zastřeleni a ženy poslány do Ravensbrücku. Děti byly odebrány matkám a kromě několika vybraných na poněmčení jich 82 zahynulo v Chełmnu v okupovaném Polsku. Sochařka Marie Uchytilová začala na památníku pracovat roku 1969 a zhruba dvacet let modelovala děti jedno po druhém, 42 dívek a 40 chlapců, podle fotografií a rozhovorů s přeživšími matkami, aniž by z kteréhokoli udělala přesný portrét. Poslední sádrový model dokončila v roce 1989 a téhož roku zemřela, aniž by viděla jedinou postavu odlitou do bronzu.
 
 Její manžel, sochař Jiří Václav Hampl, v díle pokračoval a sháněl peníze na odlévání. Prvních třicet dětí bylo instalováno roku 1995 a poslední byly odhaleny 10. června 2000, v den výročí masakru.
+
+1. června slaví děti v Česku, v Číně a v mnoha dalších zemích Den dětí. Vyhlásila ho roku 1949 v Moskvě Mezinárodní demokratická federace žen a mezi důvody se často uvádějí právě lidické děti.
 
 🎁 Bonus: Uchytilová říkala, že chce vrátit děti na jejich rodnou louku jako varování za všechny děti zabité ve válkách. Lidé dodnes nechávají u nohou bronzových dětí hračky, květiny a sladkosti.`,
       zh: `在利迪策旧址上方开阔的山坡上，站着82个与真人等大的青铜孩子，望着他们的村庄曾经所在的地方。每一个都代表一个真实的利迪策孩子，他们在1942年夏天被杀害于海乌姆诺灭绝营的毒气车里。
@@ -22111,12 +22245,16 @@ Její manžel, sochař Jiří Václav Hampl, v díle pokračoval a sháněl pen�
 
 她的丈夫、雕塑家伊日·瓦茨拉夫·汉普尔继续完成她的工作，四处筹款铸造。1995年，第一批三十个孩子安放到位，最后一批于2000年6月10日、屠杀纪念日那天揭幕。
 
+每年6月1日，中国、捷克和许多国家的孩子都过儿童节。这个节日是国际民主妇女联合会1949年在莫斯科定下来的，说到它的来历，人们常常会提起利迪策的孩子。
+
 🎁 彩蛋：乌希蒂洛娃说，她想把孩子们送回他们故乡的草地，替所有死于战争的孩子发出警示。直到今天，人们仍会在这些青铜孩子脚边放下玩具、鲜花和糖果。`,
       de: `Auf dem offenen Hang über dem Ort des alten Lidice stehen 82 lebensgroße Kinder aus Bronze und blicken zu der Stelle, an der einst ihr Dorf lag. Jedes von ihnen steht für ein wirkliches Kind aus Lidice, das im Sommer 1942 in den Gaswagen des Vernichtungslagers Chełmno ermordet wurde.
 
 Nach dem Massaker vom 10. Juni 1942 wurden die Männer von Lidice erschossen und die Frauen nach Ravensbrück geschickt. Die Kinder wurden ihren Müttern weggenommen, und bis auf wenige, die zur „Eindeutschung“ ausgewählt wurden, wurden 82 von ihnen in Chełmno im besetzten Polen getötet. Die Bildhauerin Marie Uchytilová begann 1969 mit dem Denkmal und modellierte rund zwanzig Jahre lang die Kinder eines nach dem anderen, 42 Mädchen und 40 Jungen, nach Fotografien und Gesprächen mit überlebenden Müttern, ohne eines von ihnen zum genauen Porträt zu machen. Das letzte Gipsmodell vollendete sie 1989 und starb im selben Jahr, ohne eine einzige Figur in Bronze gegossen gesehen zu haben.
 
 Ihr Mann, der Bildhauer Jiří Václav Hampl, setzte ihr Werk fort und sammelte Geld für den Guss. Die ersten dreißig Kinder wurden 1995 aufgestellt, die letzten am 10. Juni 2000 enthüllt, dem Jahrestag des Massakers.
+
+Am 1. Juni feiern Kinder in Tschechien, China und vielen anderen Ländern den Kindertag. Die Internationale Demokratische Frauenföderation legte ihn 1949 in Moskau fest, und als einer der Gründe werden oft die Kinder von Lidice genannt.
 
 🎁 Bonus: Uchytilová sagte, sie wolle die Kinder auf ihre heimatliche Wiese zurückbringen, als Mahnung im Namen aller im Krieg getöteten Kinder. Bis heute legen Menschen Spielzeug, Blumen und Süßigkeiten zu Füßen der bronzenen Kinder nieder.`,
     },
@@ -22391,28 +22529,28 @@ Er ist das Herzstück eines kleinen geologischen Gartens, der 2014 auf einer rek
 
 The city chose the site before the First World War, but the hospital opened only in stages from the 1920s and 1930s, built as a campus of separate pavilions among gardens, the modern way of keeping infections apart. Older buildings were swallowed up as it grew, among them an 18th-century chateau.
 
-On 27 May 1942 the hospital received its most consequential patient. Reinhard Heydrich, the acting Reich Protector of Bohemia and Moravia, was brought here badly wounded after Jozef Gabčík and Jan Kubiš, Czechoslovak paratroopers sent from London, attacked his car in Libeň. Despite the efforts of the best German surgeons, he died here on 4 June 1942, and his death set off the terror that followed, including the destruction of Lidice and Ležáky.
+On 27 May 1942 the hospital received its most consequential patient. Reinhard Heydrich, the acting Reich Protector of Bohemia and Moravia, was brought here badly wounded after Jozef Gabčík and Jan Kubiš, Czechoslovak paratroopers sent from London, attacked his car in Libeň. He came in a passing delivery van, along with its load of polish. The Czech doctor who was called to give him the anaesthetic, Alois Honěk, had just been drinking ironically to his health with his colleagues. Despite the efforts of the best German surgeons, he died here on 4 June 1942, and his death set off the terror that followed, including the destruction of Lidice and Ležáky.
 
 🎁 Bonus: Bulovka's other famous death was quieter and sadder. In February 1997 the writer Bohumil Hrabal, author of Closely Watched Trains and I Served the King of England, fell from a fifth-floor window of the hospital's orthopaedic clinic while feeding pigeons, aged 82. Whether it was an accident has never been fully settled, an ambiguity his own books, always balanced between comedy and tragedy, would have appreciated.`,
       cz: `Fakultní nemocnice Bulovka je velký pavilonový areál rozložený po svahu v Libni. Jako mnoho nemocnic skrývá spoustu tiché historie a dvakrát ve 20. století se ocitla v centru pozornosti celého národa.
 
 Město vybralo pozemek ještě před první světovou válkou, ale nemocnice se otevírala postupně až ve 20. a 30. letech, postavená jako areál samostatných pavilonů mezi zahradami, tehdy moderní způsob, jak oddělit nákazy. Jak rostla, pohltila starší budovy, mezi nimi zámeček z 18. století.
 
-27. května 1942 přijala nemocnice svého nejosudovějšího pacienta. Sem přivezli těžce zraněného Reinharda Heydricha, zastupujícího říšského protektora v Čechách a na Moravě, poté co na jeho vůz v Libni zaútočili Jozef Gabčík a Jan Kubiš, českoslovenští parašutisté vyslaní z Londýna. Navzdory úsilí nejlepších německých chirurgů tu 4. června 1942 zemřel a jeho smrt rozpoutala teror, který následoval, včetně vyhlazení Lidic a Ležáků.
+27. května 1942 přijala nemocnice svého nejosudovějšího pacienta. Sem přivezli těžce zraněného Reinharda Heydricha, zastupujícího říšského protektora v Čechách a na Moravě, poté co na jeho vůz v Libni zaútočili Jozef Gabčík a Jan Kubiš, českoslovenští parašutisté vyslaní z Londýna. Přivezla ho náhodná dodávka i s nákladem leštidla. Českého lékaře Aloise Hoňka zavolali, aby mu dal narkózu, zrovna když s kolegy ironicky připíjel na jeho zdraví. Navzdory úsilí nejlepších německých chirurgů tu 4. června 1942 zemřel a jeho smrt rozpoutala teror, který následoval, včetně vyhlazení Lidic a Ležáků.
 
 🎁 Bonus: Druhá slavná smrt na Bulovce byla tišší a smutnější. V únoru 1997 vypadl spisovatel Bohumil Hrabal, autor Ostře sledovaných vlaků a Obsluhoval jsem anglického krále, z okna pátého patra ortopedické kliniky, když krmil holuby, ve věku 82 let. Zda šlo o nehodu, se nikdy úplně nevyjasnilo, a tuhle nejednoznačnost by jeho knihy, vždy balancující mezi komedií a tragédií, jistě ocenily.`,
-      zh: `布洛夫卡大学医院是利贝涅一片山坡上由众多楼阁组成的大型医院建筑群。和许多医院一样，它藏着大量不声不响的历史，而在20世纪，它两度成为全国关注的焦点。
+      zh: `布洛夫卡大学医院是利本一片山坡上由众多楼阁组成的大型医院建筑群。和许多医院一样，它藏着大量不声不响的历史，而在20世纪，它两度成为全国关注的焦点。
 
 市政府在一战前就选定了这块地，但医院直到20和30年代才分批开放，建成花园中一座座独立楼阁组成的院区，这是当时隔离传染病的现代做法。随着医院扩张，一些更老的建筑也被纳入其中，包括一座18世纪的小城堡。
 
-1942年5月27日，医院接收了它最重要的一位病人。波希米亚和摩拉维亚代理帝国保护者莱因哈德·海德里希，在利贝涅遭到从伦敦派来的捷克斯洛伐克伞兵约瑟夫·加布奇克和扬·库比什的袭击，重伤后被送到这里。尽管最好的德国外科医生全力抢救，他还是于1942年6月4日死在这里，他的死引发了随后的恐怖统治，包括利迪策和莱扎基两个村庄被毁灭。
+1942年5月27日，医院接收了它最重要的一位病人。波希米亚和摩拉维亚代理帝国保护者莱因哈德·海德里希，在利本遭到从伦敦派来的捷克斯洛伐克伞兵约瑟夫·加布奇克和扬·库比什的袭击，重伤后被送到这里。送他来的是一辆路过的货车，车上还装着上光蜡。被叫去给他做麻醉的，是捷克医生阿洛伊斯·霍涅克，他当时正和同事们说着反话，为海德里希的健康干杯。尽管最好的德国外科医生全力抢救，他还是于1942年6月4日死在这里，他的死引发了随后的恐怖统治，包括利迪策和莱扎基两个村庄被毁灭。
 
 🎁 彩蛋：布洛夫卡另一场著名的死亡则安静而令人心酸。1997年2月，《严密监视的列车》和《我曾侍候过英国国王》的作者、作家博胡米尔·赫拉巴尔在医院骨科病房喂鸽子时，从五楼窗口坠落，终年82岁。这究竟是不是意外，始终没有定论，而他那些总在喜剧和悲剧之间摇摆的书，想必会懂得这种模棱两可。`,
       de: `Das Universitätsklinikum Bulovka ist eine große Krankenhausanlage aus Pavillons, die sich über einen Hang in Libeň verteilt. Wie viele Krankenhäuser birgt es viel stille Geschichte, und zweimal im 20. Jahrhundert stand es im Mittelpunkt der Aufmerksamkeit der ganzen Nation.
 
 Die Stadt wählte das Gelände schon vor dem Ersten Weltkrieg, doch eröffnet wurde das Krankenhaus erst schrittweise in den 1920er- und 1930er-Jahren, angelegt als Campus aus einzelnen Pavillons zwischen Gärten, die moderne Art, Infektionen voneinander fernzuhalten. Beim Wachsen schluckte es ältere Gebäude, darunter ein Schlösschen aus dem 18. Jahrhundert.
 
-Am 27. Mai 1942 nahm das Krankenhaus seinen folgenschwersten Patienten auf. Reinhard Heydrich, der stellvertretende Reichsprotektor in Böhmen und Mähren, wurde schwer verwundet hierhergebracht, nachdem Jozef Gabčík und Jan Kubiš, aus London entsandte tschechoslowakische Fallschirmjäger, in Libeň seinen Wagen angegriffen hatten. Trotz der Bemühungen der besten deutschen Chirurgen starb er hier am 4. Juni 1942, und sein Tod löste den Terror aus, der folgte, einschließlich der Vernichtung von Lidice und Ležáky.
+Am 27. Mai 1942 nahm das Krankenhaus seinen folgenschwersten Patienten auf. Reinhard Heydrich, der stellvertretende Reichsprotektor in Böhmen und Mähren, wurde schwer verwundet hierhergebracht, nachdem Jozef Gabčík und Jan Kubiš, aus London entsandte tschechoslowakische Fallschirmjäger, in Libeň seinen Wagen angegriffen hatten. Gebracht hatte ihn ein zufällig vorbeikommender Lieferwagen, samt seiner Ladung Politur. Der tschechische Arzt Alois Honěk, der ihm die Narkose geben sollte, hatte gerade mit Kollegen ironisch auf seine Gesundheit getrunken. Trotz der Bemühungen der besten deutschen Chirurgen starb er hier am 4. Juni 1942, und sein Tod löste den Terror aus, der folgte, einschließlich der Vernichtung von Lidice und Ležáky.
 
 🎁 Bonus: Der andere berühmte Tod auf der Bulovka war leiser und trauriger. Im Februar 1997 stürzte der Schriftsteller Bohumil Hrabal, Autor von „Scharf beobachtete Züge“ und „Ich habe den englischen König bedient“, beim Füttern der Tauben aus einem Fenster im fünften Stock der orthopädischen Klinik, im Alter von 82 Jahren. Ob es ein Unfall war, wurde nie ganz geklärt, eine Zweideutigkeit, die seine eigenen Bücher, stets in der Schwebe zwischen Komödie und Tragödie, zu schätzen gewusst hätten.`,
     },
@@ -36003,12 +36141,16 @@ In the 1930s Jaroslav Brouk, of the department store chain Brouk a Babka, bought
 
 It opened in March 1939, just days after the German army marched into Prague on 15 March. It went on trading through the occupation, through nationalisation under the communists and through the shopping fever after 1989. A careful reconstruction that began in 2017 restored the glass front, and the building is a protected cultural monument.
 
+In May 1942 a cap with the label of this store turned up in a briefcase at the bend in Libeň where parachutists had attacked Reinhard Heydrich. The Germans put it on show in the window of the Baťa store on Wenceslas Square and waited for somebody to recognise it. Nobody did.
+
 🎁 Bonus: The store has a fictional sister. The TV Nova series "Zlatá labuť" (The Golden Swan) is set in a department store modelled on this one, although it moves the grand opening to the eve of the occupation, presumably because three days after it would have been too gloomy even for television.`,
       cz: `Na Poříčí se na střeše skleněného obchodního domu od roku 1939 otáčí osmimetrová neonová labuť, nejstarší neonová reklama v Praze. Obchoďák se otevřel v asi nejhorší myslitelné chvíli a od té doby prodává za všech režimů.
 
 Ve 30. letech koupil Jaroslav Brouk z obchodní firmy Brouk a Babka zdejší starý hostinec a pivovar U Podušků. Jeho domům se říkalo U Bílé labutě podle sochy labutě na fasádě a jméno přešlo i na nový obchodní dům. Architekti Josef Kittrich a Josef Hrubý ho navrhli jako čistě funkcionalistický blok o jedenácti podlažích, z nichž šest sloužilo prodeji. Průčelí do ulice tvoří jediné obrovské okno ze 180 tabulí stříbrošedého skla, zhruba 33 na 18 metrů, tehdy největší prosklená plocha ve střední Evropě. Měl první eskalátor v Praze a byl největším a nejmodernějším obchodním domem ve střední a východní Evropě.
 
 Otevřel se v březnu 1939, jen pár dní poté, co 15. března vstoupila do Prahy německá armáda. Prodával dál za okupace, po znárodnění za komunistů i v nákupní horečce po roce 1989. Pečlivá rekonstrukce zahájená roku 2017 obnovila skleněné průčelí a budova je chráněnou kulturní památkou.
+
+V květnu 1942 se v aktovce nalezené v libeňské zatáčce, kde parašutisté zaútočili na Reinharda Heydricha, objevila čepice se značkou tohoto obchodního domu. Němci ji vystavili ve výloze Baťova domu na Václavském náměstí a čekali, že ji někdo pozná. Nepoznal ji nikdo.
 
 🎁 Bonus: Obchoďák má smyšlenou sestru. Seriál TV Nova Zlatá labuť se odehrává v obchodním domě podle tohoto vzoru, jen slavnostní otevření přesouvá na předvečer okupace, nejspíš proto, že tři dny po ní by to bylo smutné i na televizi.`,
       zh: `在波日奇街上，一栋玻璃百货大楼的屋顶上，有一只八米长的霓虹天鹅从1939年转到现在，是布拉格最古老的霓虹招牌。这家百货开张的时机差得不能再差，此后却在每一个政权下都照常卖东西。
@@ -36017,12 +36159,16 @@ Otevřel se v březnu 1939, jen pár dní poté, co 15. března vstoupila do Pra
 
 它在1939年3月开业，就在德军3月15日开进布拉格的几天之后。此后它熬过了占领、熬过了共产党时期的国有化，也赶上了1989年后的购物热潮。2017年开始的一次精心修复让玻璃正面恢复了原样，这栋楼也是受保护的文物建筑。
 
+1942年5月，伞兵在利本的弯道上袭击了海德里希，现场留下一只公文包，里面有一顶帽子，标签就是这家百货的。德国人把它摆进瓦茨拉夫广场巴塔鞋宫的橱窗，等着有人来认。没有人认。
+
 🎁 彩蛋：这家百货还有个虚构的姐妹。Nova电视台的剧集《金天鹅》就以一家照着它设计的百货商店为背景，只不过把开业典礼挪到了占领前夜，大概是因为占领三天后才开张，就连电视剧都嫌太丧气。`,
       de: `In der Straße Na Poříčí dreht sich seit 1939 ein acht Meter langer Neonschwan auf dem Dach eines gläsernen Kaufhauses, und damit ist er die älteste Leuchtreklame Prags. Das Kaufhaus öffnete im ungefähr schlechtesten denkbaren Moment und hat seither unter jedem Regime weiterverkauft.
 
 In den 1930er-Jahren kaufte Jaroslav Brouk von der Kaufhauskette Brouk a Babka hier das alte Gasthaus mit Brauerei U Podušků. Seine Gebäude waren nach einer Schwanenfigur an der Fassade als „Weißer Schwan“ bekannt, und der Name ging auf das neue Kaufhaus über. Die Architekten Josef Kittrich und Josef Hrubý entwarfen es als reinen funktionalistischen Block mit elf Geschossen, sechs davon für den Verkauf. Die Straßenfront ist ein einziges riesiges Fenster aus 180 Scheiben silbergrauen Glases, etwa 33 mal 18 Meter, damals die größte verglaste Fläche Mitteleuropas. Es hatte die erste Rolltreppe Prags und war das größte und modernste Kaufhaus in Mittel- und Osteuropa.
 
 Eröffnet wurde es im März 1939, nur wenige Tage nachdem die deutsche Armee am 15. März in Prag einmarschiert war. Es verkaufte weiter während der Besatzung, nach der Verstaatlichung unter den Kommunisten und im Kaufrausch nach 1989. Eine sorgfältige Rekonstruktion ab 2017 stellte die Glasfront wieder her, und das Gebäude ist ein geschütztes Kulturdenkmal.
+
+Im Mai 1942 fand sich in einer Aktentasche an der Kurve in Libeň, wo Fallschirmspringer Reinhard Heydrich angegriffen hatten, eine Mütze mit dem Etikett dieses Kaufhauses. Die Deutschen stellten sie im Schaufenster des Baťa-Hauses am Wenzelsplatz aus und warteten darauf, dass jemand sie erkannte. Niemand erkannte sie.
 
 🎁 Bonus: Das Kaufhaus hat eine fiktive Schwester. Die Serie „Zlatá labuť“ (Der goldene Schwan) des Senders TV Nova spielt in einem Kaufhaus nach diesem Vorbild, verlegt die feierliche Eröffnung aber auf den Vorabend der Besatzung, vermutlich weil drei Tage danach selbst fürs Fernsehen zu trostlos gewesen wäre.`,
     },
@@ -41631,7 +41777,7 @@ Mezi jejími absolventy jsou Jan Janský, který objevil čtyři krevní skupiny
 
 它的谱系可以追溯到1348年，查理四世创立大学时，医学就是四大学院之一。1883年大学分成捷克和德意志两半，医学院也跟着一分为二。1939年11月17日，纳粹关闭了所有捷克高校，捷克医学院也在其中；战争期间，约三十名流亡的毕业生和学生在牛津拿到了医学学位。1953年学院又被拆成三所，设在这里的那所当时叫普通医学院，1990年后改名为第一医学院。
 
-它的毕业生里有发现人类四种血型的扬·扬斯基、儿童神经科医生瓦茨拉夫·沃伊塔，还有布拉格一家医院以其命名的医生约瑟夫·托迈尔。另有两位毕业生，弗拉迪斯拉夫·万丘拉和弗朗齐歇克·朗格尔，后来成了捷克重要的作家。
+它的毕业生里有发现人类四种血型的扬·扬斯基、儿童神经科医生瓦茨拉夫·沃伊塔，还有布拉格一家医院以其命名的医生约瑟夫·托迈尔。另有两位毕业生，弗拉迪斯拉夫·万楚拉和弗朗齐歇克·朗格尔，后来成了捷克重要的作家。
 
 🎁 彩蛋：学院的徽章是一只用自己的血喂养幼鸟的鹈鹕，一个古老的牺牲象征。对一所最出名的发现就是血型的学校来说，这几乎贴切过头了。`,
       de: `Die 1. Medizinische Fakultät der Karlsuniversität hat ihr Dekanat in der Kateřinská-Straße, doch in Wahrheit ist die Fakultät das ganze Viertel: Kliniken, Institute und Hörsäle verstreut zwischen Karlsplatz und Albertov, sodass die Hälfte der Leute, die hier im weißen Kittel unterwegs sind, gerade von einem Teil der Fakultät zum anderen geht.
@@ -50493,6 +50639,51 @@ Nach dem Angriff auf Reinhard Heydrich brachte sie den Männern, die sich in der
 
 🎁 Bonus: Im April 1942 wohnte der Fallschirmspringer Josef Valčík etwa zehn Tage hier und brachte einen Schäferhund namens Moula und einen Kanarienvogel mit. Die Tafel nennt den 18. Juni als Maries Todestag, verhaftet wurde hier aber schon am 17. Seit 2018 heißt eine Straße in Vysočany Moravcových, nach der ganzen Familie.`,
     },
+  },
+  {
+    slug: 'divka-s-kolem',
+    name: 'Girl with a Bicycle Memorial',
+    localizedNames: { cz: 'Dívka s kolem', zh: '推自行车的女孩纪念碑', de: 'Denkmal Mädchen mit Fahrrad' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 8',
+    quarter: 'Libeň',
+    coordinates: { lat: 50.10755851006591, lng: 14.472517349911744 },
+    description: {
+      en: `In the yard of a primary school in Libeň, a great metal ball hangs between the trees. It is made of many hoops, and each hoop is strung with thin wires, like the spokes of a bicycle wheel. On top sits the outline of a girl, with one hand stretched out to the sky. Her name was Jindřiška Nováková, and she was a pupil at this school.
+
+On 27 May 1942 Jindřiška came home from school and found a wounded man in the kitchen, the parachutist Jan Kubiš. He had just attacked Reinhard Heydrich, and had left his bloodstained bicycle outside the Baťa shoe shop nearby. She went and fetched it. When two women asked why she was taking it, she said that it was her father's, and that he had had an accident. She was fourteen.
+
+On 3 June the Gestapo took away about two hundred and sixty girls and made them wheel a bicycle past the two women. Jindřiška was among them, and was not recognised. But later one of the parachutists betrayed the people who had helped them, and on 9 July the Novák family was arrested. On 24 October 1942 Jindřiška and her family were murdered in the Mauthausen concentration camp. She was the youngest of the resistance helpers killed there.
+
+🎁 Bonus: The memorial is by Lukáš Wagner and was unveiled on 4 September 2022. Under the ball there are things for children to play on, with handlebars and saddles built in. A plaque on the school building has been there since 2014. The shoe shop where she fetched the bicycle was in this same street. The house still stands, and later became a drugstore.`,
+
+      cz: `Na dvoře základní školy v Libni visí mezi stromy velká kovová koule. Je složená z mnoha obručí a v každé jsou napnuté tenké dráty jako ve výpletu kola. Nahoře sedí obrys dívky, která natahuje ruku k nebi. Jmenovala se Jindřiška Nováková a do téhle školy chodila.
+
+27. května 1942 přišla Jindřiška ze školy domů a v kuchyni seděl zraněný parašutista Jan Kubiš. Krátce předtím zaútočil na Reinharda Heydricha a zakrvácené kolo nechal nedaleko před Baťovou prodejnou. Došla pro ně. Když se jí dvě ženy zeptaly, proč to kolo bere, řekla, že patří tatínkovi a že tatínek měl úraz. Bylo jí čtrnáct.
+
+3. června odvezlo gestapo asi dvě stě šedesát dívek a každá musela před těmi dvěma ženami projít s jízdním kolem. Jindřiška byla mezi nimi a nepoznaly ji. Později ale jeden z parašutistů zradil ty, kdo jim pomáhali, a 9. července gestapo Novákovy zatklo. 24. října 1942 Jindřišku a její rodinu zavraždili v koncentračním táboře Mauthausen. Ze zavražděných pomocníků odboje byla nejmladší.
+
+🎁 Bonus: Autorem památníku je Lukáš Wagner a odhalen byl 4. září 2022. Pod koulí jsou prvky na hraní, do kterých jsou zabudovaná řídítka a cyklistické sedačky. Pamětní deska na budově školy je tu už od roku 2014. Obchod, odkud Jindřiška kolo odvedla, stál v téže ulici. Dům tu stojí dodnes a později v něm byla drogerie.`,
+
+      zh: `利本一所小学的院子里，几棵树之间悬着一只大铁球，是用许多圆环拼成的。每个环里都拉着细细的钢丝，像自行车的辐条。铁球顶上坐着一个女孩的轮廓，一只手伸向天空。她叫因德日什卡·诺瓦科娃，从前是这所学校的学生。
+
+1942年5月27日，因德日什卡放学回家，看见厨房里坐着受伤的伞兵扬·库比什。他刚刚袭击了海德里希，把沾血的自行车留在了附近的巴塔鞋店门口。她去把车推了回来。有两个女人问她为什么推走这辆车，她说，车是爸爸的，爸爸出了事故。她十四岁。
+
+6月3日，盖世太保把大约二百六十个女孩带走，让她们推着自行车，从那两个女人面前走过。因德日什卡也在里面，没有被认出来。可是后来，一名伞兵出卖了帮助过他们的人，7月9日，诺瓦克一家被捕。1942年10月24日，因德日什卡和家人在毛特豪森集中营被杀害。她是那里遇害的抵抗者中年纪最小的一个。
+
+🎁 彩蛋：纪念碑是卢卡什·瓦格纳的作品，2022年9月4日揭幕。铁球下面是给孩子们玩的器械，上面装着车把和车座。教学楼的墙上还有一块纪念牌，2014年就挂上了。她推走自行车的那家鞋店也在这条街上，楼还在，后来开了一家日用品店。`,
+
+      de: `Im Hof einer Grundschule in Libeň hängt zwischen den Bäumen eine große Metallkugel. Sie besteht aus vielen Reifen, und in jedem sind dünne Drähte gespannt wie die Speichen eines Fahrrads. Obenauf sitzt der Umriss eines Mädchens, das eine Hand zum Himmel streckt. Sie hieß Jindřiška Nováková und ging in diese Schule.
+
+Am 27. Mai 1942 kam Jindřiška aus der Schule nach Hause, und in der Küche saß der verletzte Fallschirmspringer Jan Kubiš. Er hatte kurz zuvor Reinhard Heydrich angegriffen und sein blutiges Fahrrad in der Nähe vor dem Baťa-Schuhgeschäft stehen lassen. Sie holte es. Als zwei Frauen fragten, warum sie es mitnehme, sagte sie, es gehöre ihrem Vater, und der habe einen Unfall gehabt. Sie war vierzehn.
+
+Am 3. Juni holte die Gestapo etwa zweihundertsechzig Mädchen ab, und jede musste vor den beiden Frauen ein Fahrrad vorbeischieben. Jindřiška war dabei und wurde nicht erkannt. Später aber verriet einer der Fallschirmspringer die Menschen, die ihnen geholfen hatten, und am 9. Juli wurde die Familie Novák verhaftet. Am 24. Oktober 1942 wurden Jindřiška und ihre Familie im Konzentrationslager Mauthausen ermordet. Sie war die Jüngste der dort ermordeten Helfer des Widerstands.
+
+🎁 Bonus: Das Denkmal stammt von Lukáš Wagner und wurde am 4. September 2022 enthüllt. Unter der Kugel stehen Spielgeräte mit eingebauten Lenkern und Fahrradsätteln. Die Gedenktafel am Schulgebäude hängt schon seit 2014 dort. Das Schuhgeschäft, von dem sie das Fahrrad holte, lag in derselben Straße. Das Haus steht noch, später war darin eine Drogerie.`,
+    },
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Jind%C5%99i%C5%A1ka_Nov%C3%A1kov%C3%A1',
   },
 ];
 async function run() {

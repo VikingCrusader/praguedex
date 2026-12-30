@@ -859,6 +859,8 @@ export const SECRET_SLUGS = new Set([
   // Statue of the engineer who built the 1845 line, outside Pardubice station;
   // user's call, 2026-12-24.
   'socha-jana-pernera',
+  // The village destroyed two weeks after Lidice (1942); user's call, 2026-12-30.
+  'pamatnik-lezaky',
   // Three more near ones with little weight of their own, each tied to a
   // History event (user's call, 2026-11-16): the 1179 battle village, the spa
   // town and the chateau that named the Lobkowicz family.

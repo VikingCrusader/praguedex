@@ -38,7 +38,7 @@ export const QUARTERS = {
   'Karlín':             { en: 'Karlín',             zh: '卡林', de: 'Karlín' },
   'Kbely':              { en: 'Kbely',              zh: '克贝利', de: 'Kbely' },
   'Klánovice':          { en: 'Klánovice',          zh: '克拉诺维采', de: 'Klánovice' },
-  'Kobylisy':           { en: 'Kobylisy',           zh: '科贝利西', de: 'Kobylisy' },
+  'Kobylisy':           { en: 'Kobylisy',           zh: '科比利西', de: 'Kobylisy' },
   'Koloděje':           { en: 'Koloděje',           zh: '科洛杰耶', de: 'Koloděje' },
   'Kolovraty':          { en: 'Kolovraty',          zh: '科洛夫拉蒂', de: 'Kolovraty' },
   'Komořany':           { en: 'Komořany',           zh: '科莫尔扎尼', de: 'Komořany' },

@@ -22,6 +22,8 @@ const watchPlace = page => page.evaluate(() => {
   new MutationObserver(() => {
     const el = document.querySelector('.card-picture .loc-card__dist');
     if (el) window.place = el.textContent;
+    const mark = document.querySelector('.card-picture .loc-card__watermark');
+    if (mark) window.mark = `${mark.textContent}, ${getComputedStyle(mark).fontFamily}`;
     if (document.querySelector('.card-picture .loc-card__new')) window.badge = true;
   }).observe(document.body, { childList: true, subtree: true });
 });
@@ -40,7 +42,9 @@ for (const [what, c, lang, place] of [
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1080, 1529]);
     expect(png.length).toBeGreaterThan(300_000); // the cover is in it
     expect(await page.evaluate(() => [window.place, window.badge])).toEqual([place, undefined]);
+    expect(await page.evaluate(() => window.mark)).toMatch(/^Praguedex, "?Manufacturing Consent/);
     await expect(page.locator('.card-picture')).toHaveCount(0);
+    await expect(page.locator('.loc-card__watermark')).toHaveCount(0); // only in the picture
   });
 }
 

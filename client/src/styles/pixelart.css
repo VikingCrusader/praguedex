@@ -4742,4 +4742,8 @@ html.pwa .auth-page { flex-direction: column; }
    the showcase's unscaled size. */
 .card-showcase.card-picture { inset: 0 auto auto -2000px; width: 260px; display: block; background: none; animation: none; pointer-events: none; }
 .card-picture .card-showcase__card { transform: none; perspective: none; animation: none; }
+/* The picture's faint wordmark, in the cover's bottom right corner. The negative
+   margin lays it over the cover without positioning the banner, which would lift
+   the cover above the card's effects; the long selector beats the site-wide fonts. */
+:is(html[data-lang], html) :is(#root, body) .loc-card.loc-card .loc-card__banner .loc-card__watermark { flex: none; align-self: flex-end; width: 92px; margin: 0 8px 6px -100px; text-align: right; white-space: nowrap; letter-spacing: 0.02em; font: 400 19px/1 "Manufacturing Consent", serif !important; color: rgba(255, 255, 255, 0.6); text-shadow: 0 0 3px rgba(0, 0, 0, 0.45); }
 .share-manual { display: block; flex-basis: 100%; font-size: 14px; color: var(--text-muted); }

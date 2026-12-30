@@ -31,7 +31,7 @@ const NEW_BADGE_MS = 48 * 60 * 60 * 1000;
 // `previewable`: the hover preview (CardPreview.jsx) replaces the browser tooltip.
 // With location off, the card shows its quarter where the distance would be
 // ("Praguedex" outside Prague). `picture`: the copy SaveCardButton draws, which
-// always does, and has no NEW badge.
+// always does, has no NEW badge, and carries a faint wordmark on its cover.
 function LocationCard({ location, onClick, distance, nearby = false, showcase = false, story = null, holdable = true, previewable = false, picture = false }) {
   const { lang } = useLang();
   const convert = useConvert();
@@ -151,6 +151,7 @@ function LocationCard({ location, onClick, distance, nearby = false, showcase = 
         ) : (
           <span style={{ fontSize: '2.8rem' }}>{art}</span>
         )}
+        {picture && <span className="loc-card__watermark">Praguedex</span>}
         {flipping ? (
           <div className="loc-card__flip-overlay">
             <img className="loc-card__flip-lock" src={lockClosedIcon(rarity)} alt="" />

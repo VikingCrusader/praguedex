@@ -35,8 +35,10 @@ function Crimps() {
 // `uncovered` (the Guide's packs demo; Explore's guest preview used it until
 // 2026-11-14): a sealed pack in full colour with a small corner lock. It is still
 // sealed: no showcase, and its detail shows only the preview.
+// `gifted` (its detail, opened by a collector's link): sealed, but in full colour
+// and without a lock.
 // `torn`: the pack's own detail, see PeekCards.
-function PackCard({ pack, onClick, holdable = true, showcase = false, story = null, artOnly = false, uncovered = false, torn = false, previewable = false }) {
+function PackCard({ pack, onClick, holdable = true, showcase = false, story = null, artOnly = false, uncovered = false, gifted = false, torn = false, previewable = false }) {
   const { lang } = useLang();
   const convert = useConvert();
   const t = useT();
@@ -54,7 +56,7 @@ function PackCard({ pack, onClick, holdable = true, showcase = false, story = nu
   const packet = (
     <div
       ref={ref}
-      className={`loc-card pack-card pack-card--${state === 'sealed' && uncovered ? 'open' : state}${uncovered ? ' pack-card--uncovered' : ''}${artOnly ? ' pack-card--art' : ''}${peek ? ' pack-card--torn' : ''}${gestures ? ' loc-card--holdable' : ''}`}
+      className={`loc-card pack-card pack-card--${state === 'sealed' && (uncovered || gifted) ? 'open' : state}${uncovered ? ' pack-card--uncovered' : ''}${artOnly ? ' pack-card--art' : ''}${peek ? ' pack-card--torn' : ''}${gestures ? ' loc-card--holdable' : ''}`}
       style={foil ? { '--foil': foil } : undefined}
       data-pack={slug}
       role="button"
@@ -86,7 +88,7 @@ function PackCard({ pack, onClick, holdable = true, showcase = false, story = nu
               style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
             />
           ) : <span style={{ fontSize: '2.8rem' }} aria-hidden="true">🏰</span>}
-          {state === 'sealed' && <img className="pack-card__lock" src={lockClosedIcon('common')} alt="" />}
+          {state === 'sealed' && !gifted && <img className="pack-card__lock" src={lockClosedIcon('common')} alt="" />}
         </div>
         {!artOnly && <div className="loc-card__body">
           <div>

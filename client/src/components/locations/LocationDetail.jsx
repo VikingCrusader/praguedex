@@ -12,6 +12,7 @@ import {
 } from "../../utils/pixelArtMap";
 import { getLocalCoverPath, toThumbPath, toCloudThumbUrl } from "../../utils/localCover";
 import { getLocName } from "../../utils/locName";
+import { giftFor } from "../../utils/shareLink";
 import { getCurrentPosition, haversineDistance, formatDistance } from "../../utils/geolocation";
 import { useUserPosition } from "../../hooks/useUserPosition";
 import EditLocationForm from "./EditLocationForm";
@@ -185,10 +186,13 @@ export default function LocationDetail({
   const mapHref = loc
     ? `https://www.google.com/maps/dir/?api=1&destination=${loc.coordinates.lat},${loc.coordinates.lng}`
     : null;
-  // Unlocked cards keep the whole image clickable to Google Maps; locked
-  // cards only navigate via the lock icon (see the `!loc.unlocked` branch
+  // A collector's link shows the picture as a collected card's, in colour and
+  // without the lock, from the first moment (the gift is checked with the story).
+  const open = !!loc && (loc.unlocked || loc.storyGift || (!hasStory && !!giftFor("card", slug)));
+  // Open cards keep the whole image clickable to Google Maps; locked
+  // cards only navigate via the lock icon (see the `!open` branch
   // below), so the wrapper itself must not also be a link there.
-  const ImgWrap = loc?.unlocked ? "a" : "div";
+  const ImgWrap = open ? "a" : "div";
   const distance =
     loc && userPos
       ? haversineDistance(userPos.lat, userPos.lng, loc.coordinates.lat, loc.coordinates.lng)
@@ -233,7 +237,7 @@ export default function LocationDetail({
           <>
             {useLocalCover || useCloudCover ? (
               <ImgWrap
-                {...(loc.unlocked
+                {...(open
                   ? {
                       href: mapHref,
                       target: "_blank",
@@ -243,7 +247,7 @@ export default function LocationDetail({
                   : {})}
                 className="detail-cover"
                 style={{
-                  cursor: loc.unlocked ? "pointer" : undefined,
+                  cursor: open ? "pointer" : undefined,
                 }}
               >
                 <div
@@ -266,7 +270,7 @@ export default function LocationDetail({
                         height: "100%",
                         objectFit: "cover",
                         display: "block",
-                        filter: loc.unlocked ? undefined : "saturate(0.15)",
+                        filter: open ? undefined : "saturate(0.15)",
                       }}
                     />
                   )}
@@ -284,7 +288,7 @@ export default function LocationDetail({
                       height: "100%",
                       objectFit: "cover",
                       display: "block",
-                      filter: loc.unlocked ? undefined : "saturate(0.15)",
+                      filter: open ? undefined : "saturate(0.15)",
                     }}
                   />
                   {flipping ? (
@@ -302,7 +306,7 @@ export default function LocationDetail({
                       <div className="loc-card__flip-shine" />
                     </div>
                   ) : (
-                    !loc.unlocked && (
+                    !open && (
                       <a
                         href={mapHref}
                         target="_blank"
@@ -393,7 +397,7 @@ export default function LocationDetail({
             ) : (
               <div className="px-modal__header" style={{ background: bgColor }}>
                 <ImgWrap
-                  {...(loc.unlocked
+                  {...(open
                     ? {
                         href: mapHref,
                         target: "_blank",
@@ -404,7 +408,7 @@ export default function LocationDetail({
                   style={{
                     flexShrink: 0,
                     display: "block",
-                    cursor: loc.unlocked ? "pointer" : undefined,
+                    cursor: open ? "pointer" : undefined,
                   }}
                 >
                   <div
@@ -418,7 +422,7 @@ export default function LocationDetail({
                       className="detail-art"
                       style={{
                         filter:
-                          !flipping && !loc.unlocked
+                          !flipping && !open
                             ? "saturate(0.15)"
                             : undefined,
                         display: "block",
@@ -441,7 +445,7 @@ export default function LocationDetail({
                         <div className="loc-card__flip-shine" />
                       </div>
                     ) : (
-                      !loc.unlocked && (
+                      !open && (
                         <a
                           href={mapHref}
                           target="_blank"

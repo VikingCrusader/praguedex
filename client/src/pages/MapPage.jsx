@@ -18,6 +18,7 @@ import MapAreaInfo from '../components/map/MapAreaInfo';
 import MapBottomBar from '../components/map/MapBottomBar';
 import PackLinks from '../components/packs/PackLinks';
 import ShareButton from '../components/shared/ShareButton';
+import { giftFor } from '../utils/shareLink';
 import PackCard from '../components/packs/PackCard';
 import { PackPanel } from '../components/packs/PackDetail';
 import { usePacks } from '../hooks/usePacks';
@@ -608,37 +609,39 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
   const useLocalCover = !!localCover && !localFailed;
   const useCloudCover = !useLocalCover && !!loc.coverImage && !cloudFailed;
   const mapHref = `https://www.google.com/maps/dir/?api=1&destination=${loc.coordinates.lat},${loc.coordinates.lng}`;
-  // Unlocked cards keep the whole image clickable to Google Maps; locked
+  // As in LocationDetail: a collector's link shows the picture unlocked.
+  const open = loc.unlocked || loc.storyGift || (loc.description === undefined && !!giftFor('card', slug));
+  // Open cards keep the whole image clickable to Google Maps; locked
   // cards only navigate via the lock icon, so the wrapper must not also be
   // a link there.
-  const ImgWrap = loc.unlocked ? 'a' : 'div';
+  const ImgWrap = open ? 'a' : 'div';
 
   return (
     <>
       <ImgWrap
-        {...(loc.unlocked
+        {...(open
           ? { href: mapHref, target: '_blank', rel: 'noopener noreferrer', title: t('common.googleMaps') }
           : {})}
-        style={{ position: 'relative', width: '100%', aspectRatio: '1', background: 'var(--bg-secondary)', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, cursor: loc.unlocked ? 'pointer' : undefined }}
+        style={{ position: 'relative', width: '100%', aspectRatio: '1', background: 'var(--bg-secondary)', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0, cursor: open ? 'pointer' : undefined }}
       >
         {useLocalCover ? (
           <img
             src={localCover}
             alt={getLocName(loc, lang)}
             onError={() => setLocalFailed(true)}
-            style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block', filter: loc.unlocked ? undefined : 'saturate(0.15)' }}
+            style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block', filter: open ? undefined : 'saturate(0.15)' }}
           />
         ) : useCloudCover ? (
           <img
             src={loc.coverImage}
             alt={getLocName(loc, lang)}
             onError={() => setCloudFailed(true)}
-            style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block', filter: loc.unlocked ? undefined : 'saturate(0.15)' }}
+            style={{ width: '100%', height: '100%', objectFit: 'contain', display: 'block', filter: open ? undefined : 'saturate(0.15)' }}
           />
         ) : (
-          <span style={{ fontSize: '4rem', filter: loc.unlocked ? undefined : 'saturate(0.15)' }}>{art}</span>
+          <span style={{ fontSize: '4rem', filter: open ? undefined : 'saturate(0.15)' }}>{art}</span>
         )}
-        {!loc.unlocked && (
+        {!open && (
           <a
             href={mapHref}
             target="_blank"

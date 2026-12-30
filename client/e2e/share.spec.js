@@ -45,6 +45,12 @@ test('a collector\'s link opens the card with its whole story, still uncollected
   await expect(modal.getByText('sent you this story')).toBeVisible();
   await expect(modal.getByText('The archive seems to be locked')).toHaveCount(0);
   await expect(modal.getByRole('button', { name: 'Log in to collect' })).toBeVisible();
+  // The picture is a collected card's: in colour, no lock.
+  await expect(modal.locator('img[src*="lock"]')).toHaveCount(0);
+  await expect(modal.locator('.detail-cover img, .detail-art').last()).toHaveCSS('filter', 'none');
+  await expect(page.locator('.loc-card--locked')).toHaveCount(1); // not collected in the Dex
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: test.info().outputPath('gift.png') });
   await expect(page).toHaveURL(/\/explore$/);
 });
 
@@ -54,6 +60,7 @@ test('a link without a gift opens the card with only the opening', async ({ page
   const modal = page.locator('.px-modal--detail');
   await expect(modal.getByText('Opening.')).toBeVisible();
   await expect(modal.getByText('The archive seems to be locked')).toBeVisible();
+  await expect(modal.locator('img[src*="lock"]')).toHaveCount(1);
 });
 
 test('a link opens in its language, but keeps the one the reader has picked', async ({ page }) => {
@@ -136,6 +143,9 @@ test('a shared pack opens over the Dex with its whole text, and can be shared', 
   await expect(modal.getByText('The very end.')).toBeVisible();
   await expect(modal.getByText('sent you this story')).toBeVisible();
   await expect(page).toHaveURL(/\/explore$/);
+  await expect(modal.locator('.pack-card__lock')).toHaveCount(0);
+  await page.waitForTimeout(600);
+  await page.screenshot({ path: test.info().outputPath('gift-pack.png') });
   await expect(modal.locator('.pack-detail__hint')).toHaveCount(0); // "collect 3 to read it all"
   await modal.locator('.share-button').scrollIntoViewIfNeeded();
   await page.screenshot({ path: test.info().outputPath('pack.png') });

@@ -340,7 +340,7 @@ export { groupPages };
 // Background cards take no page: each opens in a floating window from a button
 // on the pages it hangs on (utils/historyPages.js), or from an in-text link
 // anywhere.
-export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, returnTo, back, onOpenLandmark, onOpenAchievement, paused }) {
+export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, returnTo, back, onOpenLandmark, onOpenAchievement, onOpenContents, paused }) {
   const t = useT();
   const { lang } = useLang();
   const convert = useConvert();
@@ -662,7 +662,7 @@ export default function HistoryBook({ events, eras, activeSlug, onGo, onMark, re
 
   return (
     <div className="history-book" ref={rootRef}>
-      <HistoryAxis pages={pages} eras={eras} index={index} onJump={(slug) => onGo(slug, { push: true })} />
+      <HistoryAxis pages={pages} eras={eras} index={index} onJump={(slug) => onGo(slug, { push: true })} onOpenContents={onOpenContents} />
 
       <div className="history-book__stage">
         {[turn?.from, event].filter(Boolean).map(page => renderPage(page, page === event))}

@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
-import { useLang, useConvert } from '../../context/LanguageContext';
+import { useLang, useConvert, useT } from '../../context/LanguageContext';
 import { bareYear } from '../../utils/bareYear';
 
 // Width of one event on the axis; the track slides by whole nodes, so the
@@ -124,8 +124,9 @@ function useDragBand(base, total, trackRef, frameRef) {
 
 // The timeline of the desktop History page: a sliding band of the eras, for
 // long jumps, and below it the events themselves on a sliding line.
-export default function HistoryAxis({ pages, eras, index, onJump }) {
+export default function HistoryAxis({ pages, eras, index, onJump, onOpenContents }) {
   const { lang } = useLang();
+  const t = useT();
   const convert = useConvert();
   const loc = (value) => (value ? convert(value[lang] || value.en || '') : '');
 
@@ -171,6 +172,14 @@ export default function HistoryAxis({ pages, eras, index, onJump }) {
     // data-no-swipe: the bands are dragged with pointer events, not scrolled
     // (overflow: clip), so the app-wide swipe-to-turn can't tell on its own.
     <div className="history-axis" data-no-swipe>
+      {/* The contents (HistoryContents), at the left end; it doesn't slide with the bands. */}
+      <button type="button" className="history-axis__contents" onClick={onOpenContents} aria-haspopup="dialog" title={t('history.contents')}>
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+          <path d="M4 6h.01M4 12h.01M4 18h.01M9 6h11M9 12h11M9 18h11" />
+        </svg>
+        <span>{t('history.contents')}</span>
+      </button>
+      <div className="history-axis__bands">
       <div className="history-axis__eras" ref={eraBand.wrapRef} {...eraBand.handlers}>
         <div className="history-axis__eras-track" ref={eraTrackRef} style={{ gap: ERA_GAP }}>
         {segments.map(({ era, start, count }) => {
@@ -226,6 +235,7 @@ export default function HistoryAxis({ pages, eras, index, onJump }) {
           </span>
           <span className="history-axis__now-name">{loc(current.title)}</span>
         </div>
+      </div>
       </div>
     </div>
   );

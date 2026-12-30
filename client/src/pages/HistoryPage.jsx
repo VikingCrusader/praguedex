@@ -11,6 +11,7 @@ import PackDetail from '../components/packs/PackDetail';
 import { usePacks } from '../hooks/usePacks';
 import HistoryBook from '../components/history/HistoryBook';
 import HistoryPaged from '../components/history/HistoryPaged';
+import HistoryContents from '../components/history/HistoryContents';
 import AchievementModal from '../components/achievements/AchievementModal';
 
 // One event per screen with everything in view (HistoryBook) on a 2K screen or
@@ -62,6 +63,7 @@ export default function HistoryPage() {
   // away.
   const [openLandmarkSlug, setOpenLandmarkSlug] = useState(null);
   const [openPackSlug, setOpenPackSlug] = useState(null);
+  const [contentsOpen, setContentsOpen] = useState(false);
   const packs = usePacks();
 
   // Achievements tied to timeline events, and the one opened from a card.
@@ -300,6 +302,20 @@ export default function HistoryPage() {
     };
   }, [user]);
 
+  // C opens the contents, unless something is being typed or a window is open.
+  const windowOpen = !!openLandmarkSlug || !!openPackSlug || !!openAchievement || contentsOpen;
+  useEffect(() => {
+    if (!restored || !data || windowOpen) return undefined;
+    const onKey = (e) => {
+      if (e.key.toLowerCase() !== 'c' || e.altKey || e.ctrlKey || e.metaKey || e.repeat) return;
+      if (e.target.closest?.('input, textarea, select, [contenteditable]') || document.querySelector('.px-overlay')) return;
+      e.preventDefault(); // or the letter lands in the search box
+      setContentsOpen(true);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [restored, data, windowOpen]);
+
   return (
     <div className={`guide-page history-page${isBook ? ' history-page--book' : ''}`}>
       {!data && loadFailed && (
@@ -323,10 +339,20 @@ export default function HistoryPage() {
               back={back}
               onOpenLandmark={openLandmark}
               onOpenAchievement={setOpenAchievement}
-              paused={!!openLandmarkSlug || !!openPackSlug || !!openAchievement}
+              onOpenContents={() => setContentsOpen(true)}
+              paused={windowOpen}
             />
           );
         })()}
+        {contentsOpen && (
+          <HistoryContents
+            events={events}
+            eras={eras}
+            activeSlug={activeSlug}
+            onGo={slug => goToPage(slug, { push: true })}
+            onClose={() => setContentsOpen(false)}
+          />
+        )}
         </LanguageOverride>
       ) : null}
 

@@ -315,7 +315,7 @@ function EventPage({ event, eras, activeSlug, ownBackgrounds, hostOf, onGo, onMa
 // timeline, on a normal page that scrolls as far as it needs to; on narrow
 // screens everything stacks. Pages turn with the buttons, the arrow keys, or on
 // a phone by pulling on past the end of the page.
-export default function HistoryPaged({ events, eras, activeSlug, onGo, onMark, returnTo, back, onOpenLandmark, onOpenAchievement, paused }) {
+export default function HistoryPaged({ events, eras, activeSlug, onGo, onMark, returnTo, back, onOpenLandmark, onOpenAchievement, onOpenContents, paused }) {
   const t = useT();
   const convert = useConvert();
   // A mouse and keyboard: the arrow-key hint shows (not on phones or tablets).
@@ -412,7 +412,7 @@ export default function HistoryPaged({ events, eras, activeSlug, onGo, onMark, r
   return (
     <div className="history-paged" ref={rootRef}>
       {index === 0 && <HistoryHero t={t} convert={convert} />}
-      <HistoryAxis pages={pages} eras={eras} index={index} onJump={(slug) => onGo(slug, { push: true })} />
+      <HistoryAxis pages={pages} eras={eras} index={index} onJump={(slug) => onGo(slug, { push: true })} onOpenContents={onOpenContents} />
       <EventPage
         key={event.slug}
         event={event}

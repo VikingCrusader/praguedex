@@ -89,16 +89,16 @@ Viele von ihnen kamen durch das Palais Petschek und durch Pankratz. Viele kehrte
   },
 
   operation_anthropoid: {
-    en: `On 27 May 1942 two paratroopers sent from London, Jozef Gabčík and Jan Kubiš, waited at a tram bend in Libeň for Reinhard Heydrich's open car. Gabčík's Sten gun jammed; Kubiš's bomb did the job, and Heydrich died of his wounds a week later.
+    en: `At the end of December 1941 two paratroopers sent from London, Jozef Gabčík and Jan Kubiš, landed in the snow near Nehvizdy, east of Prague, where the village priest showed them on a map where they were. On 27 May 1942 they waited at a tram bend in Libeň for Reinhard Heydrich's open car. Gabčík's Sten gun jammed; Kubiš's bomb did the job, and Heydrich died of his wounds a week later.
 
 Seven parachutists then hid in the crypt of the Orthodox cathedral in Resslova Street. Betrayed by one of their own, they were surrounded on 18 June and held out for hours against hundreds of SS men. The bullet holes are still in the wall outside.`,
-    cz: `Dvacátého sedmého května 1942 čekali dva parašutisté vyslaní z Londýna, Jozef Gabčík a Jan Kubiš, v zatáčce v Libni na Heydrichův otevřený vůz. Gabčíkův sten selhal; Kubišova bomba ne a Heydrich na následky zranění o týden později zemřel.
+    cz: `Koncem prosince 1941 seskočili do sněhu u Nehvizd na východ od Prahy dva parašutisté vyslaní z Londýna, Jozef Gabčík a Jan Kubiš. Místní farář jim na mapě ukázal, kde jsou. Dvacátého sedmého května 1942 čekali v zatáčce v Libni na Heydrichův otevřený vůz. Gabčíkův sten selhal; Kubišova bomba ne a Heydrich na následky zranění o týden později zemřel.
 
 Sedm parašutistů se pak ukrylo v kryptě pravoslavného chrámu v Resslově ulici. Zradil je jeden z jejich vlastních; osmnáctého června je obklíčily stovky esesáků a oni se hodiny bránili. Stopy po kulkách jsou na zdi venku dodnes.`,
-    zh: `1942年5月27日，两名从伦敦空降回国的伞兵，约瑟夫·加布奇克和扬·库比什，守在利本的一个电车弯道旁，等海德里希的敞篷车经过。加布奇克的冲锋枪卡了壳，库比什扔出的炸弹却炸中了，一周后海德里希伤重而死。
+    zh: `1941年12月底，两名从伦敦派来的伞兵，约瑟夫·加布奇克和扬·库比什，跳伞落在布拉格东边的内赫维兹迪，雪地里分不清方向，是村里的神父在地图上告诉他们这是哪里。1942年5月27日，两人守在利本的一个电车弯道旁，等海德里希的敞篷车经过。加布奇克的冲锋枪卡了壳，库比什扔出的炸弹却炸中了，一周后海德里希伤重而死。
 
 随后七名伞兵躲进了雷斯洛娃街东正教大教堂的地下室。他们被自己人出卖，6月18日遭几百名党卫军包围，坚守了好几个小时。外墙上的弹孔至今还在。`,
-    de: `Am 27. Mai 1942 warteten zwei aus London entsandte Fallschirmjäger, Jozef Gabčík und Jan Kubiš, an einer Straßenbahnkurve in Libeň auf Reinhard Heydrichs offenen Wagen. Gabčíks Sten-Maschinenpistole hatte Ladehemmung; die Bombe von Kubiš erfüllte ihren Zweck, und Heydrich starb eine Woche später an seinen Verletzungen.
+    de: `Ende Dezember 1941 landeten zwei aus London entsandte Fallschirmjäger, Jozef Gabčík und Jan Kubiš, im Schnee bei Nehvizdy östlich von Prag. Der Dorfpfarrer zeigte ihnen auf der Karte, wo sie waren. Am 27. Mai 1942 warteten sie an einer Straßenbahnkurve in Libeň auf Reinhard Heydrichs offenen Wagen. Gabčíks Sten-Maschinenpistole hatte Ladehemmung; die Bombe von Kubiš erfüllte ihren Zweck, und Heydrich starb eine Woche später an seinen Verletzungen.
 
 Danach versteckten sich sieben Fallschirmjäger in der Krypta der orthodoxen Kathedrale in der Resslova-Straße. Von einem aus den eigenen Reihen verraten, wurden sie am 18. Juni umstellt und hielten stundenlang gegen Hunderte SS-Männer stand. Die Einschusslöcher sind noch heute in der Mauer draußen zu sehen.`,
   },

@@ -19840,7 +19840,7 @@ Das Dorf wird 1309 erstmals erwähnt und entstand wahrscheinlich in der zweiten 
     name: 'Church of St. Wenceslas (Nehvizdy)',
     slug: 'kostel-svateho-vaclava-nehvizdy',
     localizedNames: { cz: 'Farní kostel svatého Václava (Nehvizdy)', zh: '内赫维兹迪圣瓦茨拉夫堂区教堂', de: "St.-Wenzels-Kirche (Nehvizdy)" },
-    labels: ['church', 'gothic', 'outside'],
+    labels: ['church', 'gothic', 'world-wars', 'outside'],
     coordinates: { lat: 50.13088476553646, lng: 14.729729231649973 },
     rarity: 'rare',
     xpReward: 20,
@@ -19850,22 +19850,30 @@ Das Dorf wird 1309 erstmals erwähnt und entstand wahrscheinlich in der zweiten 
 
 The church is older than its first written mention in 1350: a Romanesque capital on a column in the crypt shows that a church stood here earlier. At the end of the 13th century it was rebuilt in Gothic style, and the rib-vaulted chancel from that time is its finest feature, its ribs resting on consoles carved with human and animal figures. In 1546 a Renaissance bell tower was added on the south side, with a shelter on its upper floor linked to the church by its own passage, a defensive feature rarely seen on a village church. The top of the tower was rebuilt in Baroque style in 1773, and the churchyard around it was closed in 1874. The church is a protected cultural monument and still holds regular Sunday services, and a new bell was hung in 2005.
 
-🎁 Bonus: Somewhere in the tower of this quiet village church is a shelter built in 1546, a five-hundred-year-old safe room. With luck, nobody has ever needed to use it.`,
+On the morning of 29 December 1941 a stranger came to see the priest here, František Samek. He said that he had been working in Germany and had lost his way coming home. He was in fact Jan Kubiš. A few hours earlier he and Jozef Gabčík had flown in from England and parachuted onto the edge of the village, a hundred kilometres from Plzeň, near which they should have landed. Samek showed him on a map where he was, and told him who in the village could be trusted. The two men went on to Prague, where their task was to assassinate Reinhard Heydrich. On 29 December 2026 a stained-glass window was unveiled in the church. It shows the jump, Father Samek and the villagers who helped.
+
+🎁 Bonus: Somewhere in the tower of this quiet village church is a shelter built in 1546, a five-hundred-year-old safe room. When someone really did come here for help in 1941, what he needed was not the shelter but a map.`,
       cz: `Kostel sv. Václava v Nehvizdech východně od Prahy je vesnický farní kostel s románskými kořeny, krásným gotickým presbytářem a neobvyklou renesanční zvonicí, postavenou s úkrytem pro vesničany v dobách nebezpečí.
 
 Kostel je starší než jeho první písemná zmínka z roku 1350: románská hlavice na sloupu v kryptě ukazuje, že tu kostel stál už dřív. Koncem 13. století byl gotizován a žebrově klenutý presbytář z té doby je jeho nejkrásnější částí, s žebry dosedajícími na konzoly s vytesanými lidskými a zvířecími postavami. Roku 1546 přibyla na jižní straně renesanční zvonice s úkrytem v horním patře, propojeným s kostelem vlastní chodbou, obranný prvek u vesnického kostela nevídaný. Horní část věže byla roku 1773 barokně přestavěna a hřbitov kolem kostela byl zrušen roku 1874. Kostel je chráněnou kulturní památkou, dodnes se v něm konají pravidelné nedělní bohoslužby a roku 2005 byl zavěšen nový zvon.
 
-🎁 Bonus: Někde ve věži tohoto tichého vesnického kostela je úkryt postavený roku 1546, pět set let stará bezpečná místnost. Snad ji nikdy nikdo nemusel použít.`,
+Ráno 29. prosince 1941 přišel za zdejším farářem Františkem Samkem cizí člověk. Řekl, že se vrací z práce v Německu a že zabloudil. Ve skutečnosti to byl Jan Kubiš. O pár hodin dřív přiletěl s Jozefem Gabčíkem z Anglie a oba seskočili na okraji obce, sto kilometrů od Plzně, u které měli přistát. Samek mu na mapě ukázal, kde je, a poradil mu, komu ve vsi může věřit. Oba pak odjeli do Prahy, kde měli za úkol spáchat atentát na Reinharda Heydricha. 29. prosince 2026 byla v kostele odhalena vitráž. Je na ní seskok, farář Samek a místní lidé, kteří pomohli.
+
+🎁 Bonus: Někde ve věži tohoto tichého vesnického kostela je úkryt postavený roku 1546, pět set let stará bezpečná místnost. Když sem roku 1941 opravdu někdo přišel pro pomoc, nepotřeboval úkryt, ale mapu.`,
       zh: `布拉格以东内赫维兹迪的圣瓦茨拉夫教堂是一座村教堂，有罗马式的根基、精美的哥特式圣坛，还有一座罕见的文艺复兴钟楼，里面建有危险时供村民藏身的避难室。
 
 教堂比它1350年的最早文字记载还要古老：地下墓室一根柱子上的罗马式柱头表明，这里更早就有教堂。13世纪末它被改建为哥特式，那时留下的肋拱圣坛是它最精美的部分，肋拱落在雕着人物和动物的托座上。1546年，南侧添建了一座文艺复兴钟楼，楼上有一间避难室，通过专门的通道与教堂相连，这种防御设施在乡村教堂里十分少见。钟楼上部在1773年改建为巴洛克风格，教堂周围的墓地在1874年被废止。教堂是受保护的文物，至今仍定期举行主日弥撒，2005年还挂上了一口新钟。
 
-🎁 彩蛋：这座安静的乡村教堂的钟楼里，藏着一间1546年建的避难室，一间五百年前的“安全屋”。但愿从来没有人真的需要用上它。`,
+1941年12月29日清晨，一个陌生人来找这里的神父弗兰蒂谢克·萨梅克。他说自己从德国做工回来，迷了路。他其实是扬·库比什，几个小时前刚和约瑟夫·加布奇克一起，从英国飞来，跳伞落在村边。他们本该落在一百公里外的比尔森附近。萨梅克在地图上指给他看这是哪里，又告诉他村里谁靠得住。两人后来去了布拉格，任务是刺杀海德里希。2026年12月29日，教堂里揭幕了一扇彩窗，画的就是那次跳伞、萨梅克神父和帮过忙的村民。
+
+🎁 彩蛋：这座安静的乡村教堂的钟楼里，藏着一间1546年建的避难室，一间五百年前的“安全屋”。1941年真有人来求助的时候，用上的不是避难室，是一张地图。`,
       de: `Die St.-Wenzels-Kirche in Nehvizdy, östlich von Prag, ist eine dörfliche Pfarrkirche mit romanischen Wurzeln, einem schönen gotischen Chor und einem ungewöhnlichen Renaissance-Glockenturm, der mit einem Versteck für die Dorfbewohner in Zeiten der Gefahr gebaut wurde.
 
 Die Kirche ist älter als ihre erste schriftliche Erwähnung von 1350: Ein romanisches Kapitell auf einer Säule in der Krypta zeigt, dass hier schon früher eine Kirche stand. Ende des 13. Jahrhunderts wurde sie gotisch umgebaut, und der rippengewölbte Chor aus dieser Zeit ist ihr schönster Teil; seine Rippen ruhen auf Konsolen mit gemeißelten Menschen- und Tierfiguren. 1546 kam an der Südseite ein Renaissance-Glockenturm hinzu, mit einem Schutzraum im Obergeschoss, der durch einen eigenen Gang mit der Kirche verbunden ist, ein Verteidigungselement, das man an einer Dorfkirche selten sieht. Die Turmspitze wurde 1773 barock umgebaut, und der Friedhof rund um die Kirche wurde 1874 geschlossen. Die Kirche ist ein geschütztes Kulturdenkmal, hier finden noch regelmäßig Sonntagsgottesdienste statt, und 2005 wurde eine neue Glocke aufgehängt.
 
-🎁 Bonus: Irgendwo im Turm dieser stillen Dorfkirche steckt ein Schutzraum von 1546, ein fünfhundert Jahre alter Panikraum. Mit etwas Glück musste ihn nie jemand benutzen.`,
+Am Morgen des 29. Dezember 1941 kam ein Fremder zum Pfarrer František Samek. Er sagte, er habe in Deutschland gearbeitet und sich auf dem Heimweg verlaufen. In Wirklichkeit war es Jan Kubiš. Wenige Stunden zuvor war er mit Jozef Gabčík aus England gekommen und mit dem Fallschirm am Dorfrand gelandet, hundert Kilometer von Pilsen entfernt, in dessen Nähe sie hätten abspringen sollen. Samek zeigte ihm auf der Karte, wo er war, und sagte ihm, wem er im Dorf trauen konnte. Die beiden gingen später nach Prag, wo sie ein Attentat auf Reinhard Heydrich verüben sollten. Am 29. Dezember 2026 wurde in der Kirche ein Buntglasfenster enthüllt. Es zeigt den Absprung, Pfarrer Samek und die Dorfbewohner, die geholfen haben.
+
+🎁 Bonus: Irgendwo im Turm dieser stillen Dorfkirche steckt ein Schutzraum von 1546, ein fünfhundert Jahre alter Panikraum. Als 1941 wirklich jemand Hilfe suchte, brauchte er nicht den Schutzraum, sondern eine Karte.`,
     },
   },
 
@@ -50392,6 +50400,52 @@ Hier standen die Holzhallen des Radiotrh, des „Radiomarkts“, die zum alten M
 Das Relief schuf die Malerin Helga Hošková-Weissová. Als zwölfjähriges Mädchen war sie selbst auf dem Weg nach Theresienstadt hier durchgekommen. Enthüllt wurde die Tafel am 16. Oktober 1991, auf den Tag genau fünfzig Jahre nach der Abfahrt des ersten Zuges. Ehemalige Häftlinge kamen auch aus dem Ausland, und manche hatten bis dahin nicht gewusst, dass die anderen überlebt hatten.
 
 🎁 Bonus: Es war der zweite Versuch. Schon Mitte der 1960er-Jahre hatte der Bildhauer Břetislav Benda eine Tafel für diesen Ort geschaffen, doch das Bezirkskomitee der Kommunistischen Partei ließ sie nicht anbringen. Als Grund nannte es die Politik des Staates Israel gegenüber den Arabern. Im Frühjahr 1989 wurde ein Teil davon stattdessen in die Stadtmauer von Theresienstadt eingesetzt.`,
+    },
+  },
+  {
+    // Sources: Jaroslav Čvančara, Paměť a dějiny 2012/02 (ustrcr.cz, PDF); cs.wikipedia,
+    // Václav Růta; praha3.cz, 3 October 2012 (the stolen plaque and the new one).
+    slug: 'pametni-deska-biskupcova-4',
+    name: 'Memorial Plaque at 4 Biskupcova Street',
+    localizedNames: { cz: 'Pamětní deska v Biskupcově ulici 4', zh: '比斯库普佐瓦街4号纪念牌', de: 'Gedenktafel in der Biskupcova-Straße 4' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 3',
+    quarter: 'Žižkov',
+    coordinates: { lat: 50.08916023765789, lng: 14.467577699995935 },
+    description: {
+      en: `An ordinary block of flats in Žižkov, a few steps from the trams at Ohrada. A plaque on the front carries the names of two families who were neighbours here, the Zelenkas and the Růtas. In 1942 they opened their doors to two soldiers, and all six of them died for it.
+
+Around New Year 1942 Jozef Gabčík and Jan Kubiš, who had parachuted in from England, needed a place to stay in Prague. The post clerk Václav Růta took them in. A few days later they moved to a neighbour in the same building, the teacher Jan Zelenka. He had lost his home in the border town of Háj when the Germans took it in 1938. Now he called on his friends from the Sokol gymnastics movement, who found the two men beds, ration cards and papers. On 27 May the parachutists attacked Reinhard Heydrich.
+
+They were betrayed three weeks later. When the Gestapo broke down the door on 17 June, Jan Zelenka took his own life. His son Milíč heard about it at school from Jiří Růta, the neighbours' son. He never came home, and died the same day. Františka Zelenková and Václav, Marie and Jiří Růta were murdered in the Mauthausen concentration camp on 24 October 1942.
+
+🎁 Bonus: This is not the first plaque. The original bronze one was stolen from the wall at the beginning of 2012, and the new one went up that autumn. A small street round the corner is named after Jan Zelenka too. In the resistance he called himself Hajský, after the town he had been driven out of, and the street sign carries both names.`,
+
+      cz: `Obyčejný činžovní dům na Žižkově, pár kroků od tramvají na Ohradě. Deska na průčelí nese jména dvou rodin, které tu bydlely jako sousedé, Zelenkových a Růtových. V roce 1942 otevřely dveře dvěma vojákům a všech šest lidí za to zaplatilo životem.
+
+Kolem Nového roku 1942 potřebovali Jozef Gabčík a Jan Kubiš, parašutisté vyslaní z Anglie, v Praze někde bydlet. Vzal je k sobě poštovní úředník Václav Růta. Za pár dní se přestěhovali k sousedovi ze stejného domu, učiteli Janu Zelenkovi. Ten přišel o domov v pohraničním Háji u Duchcova, když ho v roce 1938 zabrali Němci. Teď oslovil své přátele ze Sokola a ti oběma sehnali nocleh, potravinové lístky a doklady. 27. května parašutisté zaútočili na Reinharda Heydricha.
+
+O tři týdny později je prozradila zrada. Když gestapo 17. června vyrazilo dveře bytu, vzal si Jan Zelenka život. Jeho syn Milíč se to dozvěděl ve škole od Jiřího Růty, syna sousedů. Domů už nešel a zemřel týž den. Františka Zelenková a Václav, Marie a Jiří Růtovi byli 24. října 1942 zavražděni v koncentračním táboře Mauthausen.
+
+🎁 Bonus: Tohle není první deska. Původní bronzovou někdo na začátku roku 2012 ze zdi ukradl a nová tu visí od podzimu téhož roku. Po Janu Zelenkovi se jmenuje i malá ulice za rohem. V odboji si říkal Hajský, podle obce, ze které musel utéct, a na uliční tabuli jsou obě jména.`,
+
+      zh: `日什科夫一栋普通的公寓楼，离奥赫拉达的电车站只有几步路。楼的正面有一块纪念牌，上面是两家邻居的名字：泽伦卡家和鲁塔家。1942年，他们为两个士兵打开了家门。两家一共六口人，全都为此失去了生命。
+
+1942年新年前后，从英国跳伞回来的约瑟夫·加布奇克和扬·库比什，需要在布拉格找个落脚的地方。邮局职员瓦茨拉夫·鲁塔收留了他们。几天以后，两人搬到了同一栋楼的小学教师扬·泽伦卡家。泽伦卡原来住在边境的小镇哈伊，1938年德国人占了那里，他失去了自己的家。现在，他找来索科尔体操协会的朋友，为两人张罗住处、食品票和证件。5月27日，两名伞兵袭击了海德里希。
+
+三个星期以后，有人叛变了。6月17日，盖世太保踢开了门，扬·泽伦卡结束了自己的生命。他的儿子米利奇在学校里，从邻居家的儿子伊日·鲁塔那里听到了消息。他没有再回家，当天也离开了人世。弗兰蒂什卡·泽伦科娃，还有瓦茨拉夫、玛丽和伊日·鲁塔一家三口，1942年10月24日在毛特豪森集中营被杀害。
+
+🎁 彩蛋：这不是第一块牌子。原来的铜牌在2012年初被人从墙上偷走了，当年秋天又装上了新的。拐角过去有一条小街，也是用扬·泽伦卡的名字命名的。他在抵抗组织里化名“哈伊斯基”，取自那个他被迫离开的小镇。路牌上，两个名字都在。`,
+
+      de: `Ein gewöhnliches Mietshaus in Žižkov, wenige Schritte von den Straßenbahnen an der Ohrada entfernt. Eine Tafel an der Fassade trägt die Namen zweier Familien, die hier Nachbarn waren, der Zelenkas und der Růtas. 1942 öffneten sie zwei Soldaten die Tür, und alle sechs bezahlten dafür mit dem Leben.
+
+Um Neujahr 1942 brauchten Jozef Gabčík und Jan Kubiš, die aus England gekommen und mit dem Fallschirm abgesprungen waren, eine Unterkunft in Prag. Der Postbeamte Václav Růta nahm sie auf. Wenige Tage später zogen sie zu einem Nachbarn im selben Haus, dem Lehrer Jan Zelenka. Er hatte sein Zuhause im Grenzort Háj verloren, als die Deutschen ihn 1938 besetzten. Nun wandte er sich an seine Freunde vom Turnverband Sokol, und die besorgten den beiden Schlafplätze, Lebensmittelkarten und Papiere. Am 27. Mai griffen die Fallschirmspringer Reinhard Heydrich an.
+
+Drei Wochen später wurden sie verraten. Als die Gestapo am 17. Juni die Wohnungstür eintrat, nahm sich Jan Zelenka das Leben. Sein Sohn Milíč erfuhr es in der Schule von Jiří Růta, dem Sohn der Nachbarn. Nach Hause ging er nicht mehr, er starb am selben Tag. Františka Zelenková sowie Václav, Marie und Jiří Růta wurden am 24. Oktober 1942 im Konzentrationslager Mauthausen ermordet.
+
+🎁 Bonus: Dies ist nicht die erste Tafel. Die ursprüngliche aus Bronze wurde Anfang 2012 von der Wand gestohlen, im Herbst desselben Jahres kam die neue. Auch eine kleine Straße um die Ecke ist nach Jan Zelenka benannt. Im Widerstand nannte er sich Hajský, nach dem Ort, aus dem er vertrieben worden war, und auf dem Straßenschild stehen beide Namen.`,
     },
   },
 ];

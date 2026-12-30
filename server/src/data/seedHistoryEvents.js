@@ -68547,6 +68547,15 @@ export const historyEvents = [
           "zh": "市长奥托卡尔·克拉普卡的市政厅",
           "de": "Das Rathaus von Oberbürgermeister Otakar Klapka"
         }
+      },
+      {
+        "slug": "zamek-panenske-brezany",
+        "relation": {
+          "en": "From spring 1942 Heydrich lived here with his family",
+          "cz": "Od jara 1942 tu Heydrich bydlel s rodinou",
+          "zh": "从1942年春天起，海德里希一家就住在这里",
+          "de": "Ab Frühjahr 1942 wohnte Heydrich hier mit seiner Familie"
+        }
       }
     ],
     "images": [
@@ -69409,6 +69418,137 @@ export const historyEvents = [
             "de": "Die Statue vor dem Hauptbahnhof (Wikipedia, auf Englisch)"
           },
           "url": "https://en.wikipedia.org/wiki/Woodrow_Wilson_Monument"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "operation-anthropoid-1941",
+    "images": [
+      "/history/operation-anthropoid-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1941年12月29日早晨，内赫维兹迪的神父家。库比什以为自己在比尔森附近，萨梅克神父指给他看，这里是布拉格的东边。加布奇克脚上有伤，没有来。",
+        "en": "The priest’s house in Nehvizdy, on the morning of 29 December 1941. Kubiš thought that he was near Plzeň. Father Samek shows him that he is east of Prague. Gabčík, with his injured foot, has stayed behind.",
+        "cz": "Fara v Nehvizdech ráno 29. prosince 1941. Kubiš myslel, že je u Plzně. Farář Samek mu ukazuje, že je na východ od Prahy. Gabčík se zraněnou nohou s ním nepřišel.",
+        "de": "Das Pfarrhaus in Nehvizdy am Morgen des 29. Dezember 1941. Kubiš glaubte, er sei bei Pilsen. Pfarrer Samek zeigt ihm, dass er östlich von Prag ist. Gabčík ist mit seinem verletzten Fuß nicht mitgekommen."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.97,
+    "year": {
+      "en": "October 1941 – January 1942",
+      "cz": "říjen 1941 – leden 1942",
+      "zh": "1941年10月—1942年1月",
+      "de": "Oktober 1941 – Januar 1942"
+    },
+    "title": {
+      "en": "Operation Anthropoid",
+      "cz": "Operace Anthropoid",
+      "zh": "类人猿行动",
+      "de": "Operation Anthropoid"
+    },
+    "hookLine": {
+      "en": "Two soldiers jump out of a plane to go home. In the morning they have to ask a priest where they are.",
+      "cz": "Dva vojáci vyskočí z letadla, aby se dostali domů. Ráno se musí zeptat faráře, kde vlastně jsou.",
+      "zh": "两个士兵从飞机上跳下来，回到了祖国。天亮以后，他们得去问神父：这是哪儿？",
+      "de": "Zwei Soldaten springen aus einem Flugzeug, um nach Hause zu kommen. Am Morgen müssen sie einen Pfarrer fragen, wo sie sind."
+    },
+    "summary": {
+      "zh": "[[link:a-coat-for-the-front-1941]]那架飞机[[/link]]上坐着七名捷克斯洛伐克伞兵。其中两个人为什么会在上面，要从将近三个月前说起。\n\n1941年10月3日，伦敦，两名捷克斯洛伐克士兵被叫进了情报机关。[[link:the-butcher-arrives-1941]]海德里希[[/link]]到布拉格还不到一个星期，已经处决了一百多人。情报机关的负责人弗兰蒂谢克·莫拉维茨对他们说：\n\n[[quote:0]]\n\n这次任务叫“类人猿行动”，多半有去无回。两个人都答应了。一个是斯洛伐克人约瑟夫·加布奇克，另一个是捷克人卡雷尔·斯沃博达。日子也挑好了：10月28日，共和国的国庆日。\n\n两天后，斯沃博达练习跳伞时摔伤了。加布奇克马上推荐了自己的朋友，摩拉维亚人扬·库比什。库比什还要训练，国庆日赶不上了。\n\n贝奈斯总统也有顾虑。参与准备的帕莱切克少校在日记里写道：\n\n[[quote:1]]\n\n准备没有停下来。两人练射击，练爆破，各自写好了遗嘱。整个计划，伦敦只有四个人知道。\n\n前两次都没有去成。第三次，12月28日夜里，飞机终于飞到了。地上全是雪，从天上很难认出下面是哪里。他们本该在比尔森附近跳伞，结果落在一百公里外，布拉格东边的内赫维兹迪村。加布奇克伤了左脚。两人把降落伞和装备藏进了园丁的棚屋。[[b]]他们终于回到了祖国，只是不知道在祖国的哪里。[[/b]]\n\n早上，加布奇克脚上有伤，只好歇着，库比什一个人去找村里的神父弗兰蒂谢克·萨梅克。他说自己在德国做工，回来的路上迷路了。后半句是真的。神父在地图上指给他看，又告诉他，村里谁靠得住。\n\n加布奇克的假证件上，写的是“兹德涅克·维斯科奇尔”。这是个常见的捷克姓，意思是“他跳出来了”。对一个伞兵来说，这个名字不算太隐蔽。\n\n他们坐火车去了原定的接头地点，罗基察尼和比尔森。一位退休的铁路工人收留了他们，还请医生给加布奇克的脚打了石膏。熟人托熟人，最后托到了布拉格。\n\n新年前后，日什科夫，比斯库普佐瓦街4号。开门的是瓦茨拉夫·鲁塔，他在火车总站的邮局上班。没过几天，同一栋楼的扬·泽伦卡也知道了。他是小学教师，也是[[link:call-me-brother-1862]]索科尔[[/link]]的干部。\n\n三个月前，海德里希解散了索科尔，抓走了一千多名干部，以为这件事已经办完了。[[b]]协会可以解散，一起练了多年操的朋友，解散不了。[[/b]]\n\n这时候，伦敦有一张请柬等着加布奇克：总统和夫人请他1月15日来喝茶。他去不了，他已经回国了。\n\n泽伦卡让两人住进自己家，又把信得过的朋友一个个找来。有人去弄食品票，有人开病假证明，有人腾出一张床。照顾他们的女人们说起这两个人，不说“伞兵”，只说“新年礼物”。",
+      "en": "There were seven Czechoslovak parachutists on [[link:a-coat-for-the-front-1941]]that plane[[/link]]. To see why two of them were on board, we have to go back almost three months.\n\nOn 3 October 1941, in London, two Czechoslovak soldiers were called in by military intelligence. [[link:the-butcher-arrives-1941]]Heydrich[[/link]] had been in Prague for less than a week, and more than a hundred people had already been executed. The head of intelligence, František Moravec, told them:\n\n[[quote:0]]\n\nThe mission was called Operation Anthropoid, and they would probably not come back from it. Both said yes. One was a Slovak, Jozef Gabčík, the other a Czech, Karel Svoboda. The day had been chosen too: 28 October, the national day of the republic.\n\nTwo days later Svoboda was hurt in a practice jump. Gabčík at once suggested a friend of his, Jan Kubiš from Moravia. Kubiš still had to be trained, and the national day was out of reach.\n\nPresident Beneš had doubts as well. Major Paleček, who was helping to prepare the mission, wrote in his diary:\n\n[[quote:1]]\n\nThe preparations went on. The two men practised shooting and handling explosives, and each of them wrote a will. In all of London, four people knew the whole plan.\n\nTwice they failed to get there. On the third attempt, on the night of 28 December, the plane made it. The ground was covered with snow, and from the air it was hard to tell one place from another. They should have jumped near Plzeň. They came down a hundred kilometres away, by the village of Nehvizdy, east of Prague. Gabčík hurt his left foot. They hid the parachutes and equipment in a gardener’s hut. [[b]]They were back in their own country at last. They just did not know which part of it.[[/b]]\n\nIn the morning Gabčík had to rest his foot, so Kubiš went alone to the village priest, František Samek. He said that he had been working in Germany and had lost his way coming home. The second half was true. The priest showed him the place on a map, and told him who in the village could be trusted.\n\nGabčík’s false papers were in the name of Zdeněk Vyskočil. It is a common Czech surname, and it means “he jumped out”. For a parachutist it was not the most discreet of names.\n\nThey took the train to the addresses they had been given, in Rokycany and Plzeň. A retired railwayman took them in and found a doctor, who put Gabčík’s foot in plaster. One friend passed them on to another, until the chain reached Prague.\n\nAround New Year, at 4 Biskupcova Street in Žižkov, Václav Růta opened the door. He worked at the post office in the main station. Within days Jan Zelenka, who lived in the same building, knew about it too. He was a schoolteacher and an official of [[link:call-me-brother-1862]]Sokol[[/link]].\n\nThree months earlier Heydrich had dissolved Sokol, arrested more than a thousand of its officials, and considered the matter closed. [[b]]A club can be dissolved. Friends who have done gymnastics together for years cannot.[[/b]]\n\nMeanwhile an invitation was waiting for Gabčík in London. The President and his wife were asking him to tea on 15 January. He could not come. He had already gone home.\n\nZelenka took the two men into his own flat, and called in the friends he trusted, one after another. One found ration cards, one wrote sick notes, one had a bed to spare. When the women who looked after them talked about the two, they did not say “parachutists”. They said “the New Year’s Eve present”.",
+      "cz": "V [[link:a-coat-for-the-front-1941]]tom letadle[[/link]] sedělo sedm československých parašutistů. Proč tam byli dva z nich, to začalo skoro o tři měsíce dřív.\n\n3. října 1941 si v Londýně zavolala vojenská rozvědka dva československé vojáky. [[link:the-butcher-arrives-1941]]Heydrich[[/link]] byl v Praze ani ne týden a popravených bylo už přes sto. Šéf rozvědky František Moravec jim řekl:\n\n[[quote:0]]\n\nÚkol se jmenoval operace Anthropoid a nejspíš se z něj nemělo dát vrátit. Oba řekli ano. Jeden byl Slovák, Jozef Gabčík, druhý Čech, Karel Svoboda. Vybraný byl i den: 28. říjen, státní svátek republiky.\n\nO dva dny později se Svoboda zranil při cvičném seskoku. Gabčík hned navrhl svého kamaráda Jana Kubiše z Moravy. Kubiš ale musel ještě projít výcvikem a svátek se už stihnout nedal.\n\nPochybnosti měl i prezident Beneš. Major Paleček, který operaci pomáhal připravovat, si zapsal do deníku:\n\n[[quote:1]]\n\nPřípravy běžely dál. Oba cvičili střelbu a práci s výbušninami a oba sepsali poslední vůli. Celý plán znali v Londýně čtyři lidé.\n\nDvakrát to nevyšlo. Napotřetí, v noci na 29. prosince, letadlo doletělo. Všude ležel sníh a shora se špatně poznávalo, co je dole. Měli seskočit u Plzně. Dopadli o sto kilometrů dál, u Nehvizd na východ od Prahy. Gabčík si poranil levou nohu. Padáky a výstroj schovali v boudě místního zahradníka. [[b]]Konečně byli ve vlasti. Jen nevěděli kde.[[/b]]\n\nRáno musel Gabčík nohu šetřit, a tak zašel za místním farářem Františkem Samkem Kubiš sám. Řekl mu, že se vrací z práce v Německu a že zabloudil. Druhá půlka byla pravda. Farář mu na mapě ukázal, kde je, a poradil mu, komu ve vsi může věřit.\n\nGabčík měl falešné doklady na jméno Zdeněk Vyskočil. Příjmení je to běžné, ale pro parašutistu ne zrovna nenápadné.\n\nVlakem odjeli na adresy, které dostali s sebou, do Rokycan a do Plzně. Železničář v penzi je vzal k sobě a sehnal lékaře, který dal Gabčíkovi nohu do sádry. Jeden známý je posílal k druhému, až se dostali do Prahy.\n\nKolem Nového roku jim v Biskupcově ulici číslo 4 na Žižkově otevřel Václav Růta. Pracoval na poště na hlavním nádraží. Za pár dní o nich věděl i Jan Zelenka ze stejného domu. Byl to učitel a činovník [[link:call-me-brother-1862]]Sokola[[/link]].\n\nTři měsíce předtím dal Heydrich Sokol rozpustit, přes tisíc jeho činovníků zatknout a měl věc za vyřízenou. [[b]]Spolek se rozpustit dá. Kamarádi, kteří spolu cvičí celá léta, ne.[[/b]]\n\nV Londýně mezitím čekala na Gabčíka pozvánka. Prezident s chotí ho zvali na 15. ledna na čaj. Přijít nemohl. Byl už doma.\n\nZelenka vzal oba k sobě do bytu a jednoho po druhém oslovil přátele, kterým věřil. Jeden sehnal potravinové lístky, druhý psal neschopenky, třetí měl volnou postel. Ženy, které se o ně staraly, o nich mezi sebou nemluvily jako o parašutistech. Říkaly jim „silvestrovský dárek“.",
+      "de": "In [[link:a-coat-for-the-front-1941]]diesem Flugzeug[[/link]] saßen sieben tschechoslowakische Fallschirmspringer. Warum zwei von ihnen an Bord waren, das begann fast drei Monate früher.\n\nAm 3. Oktober 1941 bestellte in London der militärische Nachrichtendienst zwei tschechoslowakische Soldaten zu sich. [[link:the-butcher-arrives-1941]]Heydrich[[/link]] war noch keine Woche in Prag, und schon waren über hundert Menschen hingerichtet worden. Der Leiter des Nachrichtendienstes, František Moravec, sagte ihnen:\n\n[[quote:0]]\n\nDer Auftrag hieß Operation Anthropoid, und wahrscheinlich gab es von ihm keine Rückkehr. Beide sagten zu. Der eine war Slowake, Jozef Gabčík, der andere Tscheche, Karel Svoboda. Auch der Tag stand schon fest: der 28. Oktober, der Staatsfeiertag der Republik.\n\nZwei Tage später verletzte sich Svoboda bei einem Übungssprung. Gabčík schlug sofort einen Freund vor, Jan Kubiš aus Mähren. Kubiš musste aber erst ausgebildet werden, und der Feiertag war nicht mehr zu schaffen.\n\nAuch Präsident Beneš hatte Bedenken. Major Paleček, der die Operation mit vorbereitete, schrieb in sein Tagebuch:\n\n[[quote:1]]\n\nDie Vorbereitungen gingen weiter. Die beiden übten Schießen und den Umgang mit Sprengstoff, und jeder schrieb sein Testament. Den ganzen Plan kannten in London vier Menschen.\n\nZweimal klappte es nicht. Beim dritten Versuch, in der Nacht nach dem 28. Dezember, kam das Flugzeug an. Überall lag Schnee, und von oben war kaum zu erkennen, was unten lag. Sie hätten bei Pilsen abspringen sollen. Sie landeten hundert Kilometer entfernt, beim Dorf Nehvizdy östlich von Prag. Gabčík verletzte sich am linken Fuß. Fallschirme und Ausrüstung versteckten sie in der Hütte eines Gärtners. [[b]]Endlich waren sie wieder in ihrer Heimat. Sie wussten nur nicht, wo.[[/b]]\n\nAm Morgen musste Gabčík seinen Fuß schonen, und so ging Kubiš allein zum Dorfpfarrer František Samek. Er sagte, er habe in Deutschland gearbeitet und sich auf dem Heimweg verlaufen. Die zweite Hälfte stimmte. Der Pfarrer zeigte ihm den Ort auf der Karte und sagte ihm, wem er im Dorf trauen konnte.\n\nGabčíks falsche Papiere lauteten auf den Namen Zdeněk Vyskočil. Das ist ein häufiger tschechischer Nachname und bedeutet „er ist herausgesprungen“. Für einen Fallschirmspringer war das nicht gerade unauffällig.\n\nMit dem Zug fuhren sie zu den Adressen, die man ihnen mitgegeben hatte, nach Rokycany und Pilsen. Ein pensionierter Eisenbahner nahm sie auf und fand einen Arzt, der Gabčíks Fuß eingipste. Ein Bekannter schickte sie zum nächsten, bis die Kette Prag erreichte.\n\nUm Neujahr öffnete ihnen in der Biskupcova-Straße 4 in Žižkov Václav Růta die Tür. Er arbeitete beim Postamt am Hauptbahnhof. Wenige Tage später wusste auch Jan Zelenka aus demselben Haus Bescheid. Er war Lehrer und Funktionär des [[link:call-me-brother-1862]]Sokol[[/link]].\n\nDrei Monate zuvor hatte Heydrich den Sokol aufgelöst, über tausend seiner Funktionäre verhaften lassen und die Sache für erledigt gehalten. [[b]]Einen Verein kann man auflösen. Freunde, die seit vielen Jahren zusammen turnen, nicht.[[/b]]\n\nIn London wartete unterdessen eine Einladung auf Gabčík. Der Präsident und seine Frau baten ihn für den 15. Januar zum Tee. Er konnte nicht kommen. Er war schon zu Hause.\n\nZelenka nahm die beiden in seine eigene Wohnung und holte einen Freund nach dem anderen dazu, dem er vertraute. Einer besorgte Lebensmittelkarten, einer schrieb Krankmeldungen, einer hatte ein Bett frei. Wenn die Frauen, die sich um sie kümmerten, von den beiden sprachen, sagten sie nicht „Fallschirmspringer“. Sie sagten „das Silvestergeschenk“."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "There are two main figures in Prague who stand for this extermination. They are K. H. Frank and Heydrich, the newcomer. In our opinion, and in the opinion of our leaders, we must try to make one of them pay for it.",
+          "cz": "Jsou v Praze dvě hlavní osoby, které reprezentují toto vybíjení. Je to K. H. Frank a Heydrich, nově příchozí. Podle našeho názoru, jakož i našich vedoucích osob, je třeba pokusit se o to, aby jeden z nich za to zaplatil.",
+          "zh": "在布拉格，有两个主要人物代表着这场屠杀，一个是卡尔·赫尔曼·弗兰克，一个是新来的海德里希。我们认为，我们的领导人也认为，必须设法让他们当中的一个为此付出代价。",
+          "de": "Es gibt in Prag zwei Hauptpersonen, die für dieses Morden stehen. Das sind K. H. Frank und Heydrich, der Neuankömmling. Nach unserer Ansicht und nach der unserer führenden Männer muss man versuchen, einen von ihnen dafür bezahlen zu lassen."
+        },
+        "attribution": {
+          "en": "František Moravec, record of the meeting, 3 October 1941",
+          "cz": "František Moravec, záznam ze schůzky, 3. října 1941",
+          "zh": "弗兰蒂谢克·莫拉维茨，谈话记录，1941年10月3日",
+          "de": "František Moravec, Protokoll des Treffens, 3. Oktober 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Moravec said that Beneš does not want to do it without an agreement with people at home. If it got out that London was behind it, the Germans could shoot more people and say on the radio that this was the answer to London. Gabčík acts as if nothing were the matter…",
+          "cz": "Moravec pravil, že bez dohody s domovem to nechce Beneš dělat, kdyby to prasklo, že to dělal Londýn, mohli by Němci postřílet více lidí a říci rozhlasem, že to je odpověď Londýnu. Gabčík dělá jakoby nic…",
+          "zh": "莫拉维茨说，没有和国内商量好，贝奈斯不想动手。万一泄露出去，说是伦敦干的，德国人可能会枪杀更多的人，还会在广播里说，这就是给伦敦的回答。加布奇克装作没事人一样……",
+          "de": "Moravec sagte, ohne Absprache mit der Heimat wolle Beneš es nicht tun. Käme heraus, dass London dahintersteckt, könnten die Deutschen mehr Menschen erschießen und im Rundfunk sagen, das sei die Antwort an London. Gabčík tut, als wäre nichts…"
+        },
+        "attribution": {
+          "en": "Diary of Major Karel Paleček, October 1941",
+          "cz": "Deník majora Karla Palečka, říjen 1941",
+          "zh": "卡雷尔·帕莱切克少校的日记，1941年10月",
+          "de": "Tagebuch von Major Karel Paleček, Oktober 1941"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "kostel-svateho-vaclava-nehvizdy",
+        "relation": {
+          "en": "The church of František Samek, the priest who showed them on a map where they had landed",
+          "cz": "Kostel faráře Františka Samka, který jim na mapě ukázal, kde přistáli",
+          "zh": "萨梅克神父的教堂，是他在地图上告诉他们落在了哪里",
+          "de": "Die Kirche des Pfarrers František Samek, der ihnen auf der Karte zeigte, wo sie gelandet waren"
+        }
+      },
+      {
+        "slug": "plzen",
+        "relation": {
+          "en": "They should have landed near here. Days later they came by train, to an address they had been given",
+          "cz": "Měli přistát nedaleko odtud. O pár dní později sem přijeli vlakem na adresu, kterou dostali s sebou",
+          "zh": "他们本该落在这附近，几天后才坐火车来到这里，找事先约好的接头人",
+          "de": "Hier in der Nähe hätten sie landen sollen. Tage später kamen sie mit dem Zug, zu einer Adresse, die man ihnen mitgegeben hatte"
+        }
+      },
+      {
+        "slug": "pametni-deska-biskupcova-4",
+        "relation": {
+          "en": "The house of the Růtas and the Zelenkas, where they first stayed in Prague",
+          "cz": "Dům Růtových a Zelenkových, kde v Praze nejdřív bydleli",
+          "zh": "鲁塔家和泽伦卡家住的楼，他们到布拉格以后最先住在这里",
+          "de": "Das Haus der Růtas und der Zelenkas, wo sie in Prag zuerst wohnten"
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Václav Růta, who took them in, worked at the post office here",
+          "cz": "Na zdejší poště pracoval Václav Růta, který je u sebe ubytoval",
+          "zh": "收留他们的瓦茨拉夫·鲁塔，就在这里的邮局上班",
+          "de": "Im hiesigen Postamt arbeitete Václav Růta, der sie aufnahm"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Assassination_of_Reinhard_Heydrich",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Anthropoid (2016)",
+          "description": {
+            "en": "Sean Ellis’s feature film about the operation, with Cillian Murphy as Gabčík and Jamie Dornan as Kubiš (Apple TV)",
+            "cz": "Hraný film Seana Ellise o celé operaci, Gabčíka hraje Cillian Murphy, Kubiše Jamie Dornan (Apple TV)",
+            "zh": "肖恩·埃利斯导演的故事片，讲的就是这次行动，基利安·墨菲演加布奇克，詹米·多南演库比什（Apple TV）",
+            "de": "Sean Ellis’ Spielfilm über die Operation, mit Cillian Murphy als Gabčík und Jamie Dornan als Kubiš (Apple TV)"
+          },
+          "url": "https://tv.apple.com/cz/movie/anthropoid/umc.cmc.2thf2p7zgw1jakr1aywrj689m"
         }
       ],
       "caption": {

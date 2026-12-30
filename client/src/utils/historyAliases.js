@@ -310,5 +310,6 @@ export const EVENT_ALIASES = split({
   'sugar-and-the-whip-1941': '海德里希|Heydrich',
   'princesses-with-a-golden-star-1941': '黄星|大卫星|犹太人|Yellow star|Star of David|Žlutá hvězda|Judenstern',
   'the-neighbours-taken-away-1941': '大屠杀|犹太人|罗兹|Holocaust|Shoah|Deportations|Holokaust|Šoa|Transporty|Deportationen',
+  'operation-anthropoid-1941': '海德里希|加布奇克|库比什|伞兵|跳伞|Heydrich|Gabčík|Kubiš|parachutists|parašutisté|Fallschirmspringer',
   'terezin-1941': '特莱西恩施塔特|犹太人|隔都|Theresienstadt|Terezin ghetto|Ghetto Terezín',
 });

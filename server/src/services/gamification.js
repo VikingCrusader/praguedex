@@ -438,8 +438,10 @@ const HOME_RESISTANCE_SLUGS = [
   "na-valech-1782498423159",
   "memorial-of-the-second-resistance-movement-1782425088643",
 ];
-// Operation Anthropoid (1942): the attack, the crypt, the Gestapo and the reprisals.
+// Operation Anthropoid (1942): the landing, the people who hid them, the attack, the crypt, the Gestapo and the reprisals.
 const ANTHROPOID_SLUGS = [
+  "kostel-svateho-vaclava-nehvizdy",
+  "pametni-deska-biskupcova-4",
   "heydrich-assassination-site",
   "cathedral-cyril-methodius",
   "petschek-palace-1782567720752",
@@ -1791,10 +1793,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Sedm parašutistů, jedna kostelní krypta a příběh, na který se nesmí zapomenout.",
     flavor_zh: "七名伞兵，一座教堂的地下室，和一段不该被遗忘的故事。",
     flavor_de: "Sieben Fallschirmspringer, eine Kirchengruft und eine Geschichte, die nicht vergessen werden darf.",
-    description: "Check in at these 6 places: Reinhard Heydrich Assassination Site, Cathedral of Saints Cyril and Methodius, Petschek Palace, Kobylisy Shooting Range, Pankrác Prison and Panenské Břežany Upper Castle, Heydrich's home outside Prague.",
-    description_cz: "Přihlaste se na těchto 6 místech: Místo atentátu na Heydricha, Katedrála sv. Cyrila a Metoděje, Petschkův palác, Památník protifašistického odboje Střelnice Kobylisy, Vazební věznice Praha Pankrác a Horní zámek Panenské Břežany, Heydrichovo sídlo za Prahou.",
-    description_zh: "打卡以下6个地点：海德里希暗杀地点、圣西里尔与美多德大教堂、佩切克宫(前布拉格盖世太保总部)、科比利西射击场(反法西斯抵抗运动纪念碑)、潘克拉茨监狱和海德里希在布拉格城外的住所帕内内斯凯布热扎尼上城堡。",
-    description_de: "Checke an diesen 6 Orten ein: Ort des Attentats auf Reinhard Heydrich, Kathedrale St. Kyrill und Method, Petschek-Palais, Schießplatz Kobylisy, Gefängnis Pankrác und Oberes Schloss Panenské Břežany, Heydrichs Wohnsitz vor Prag.",
+    description: "Check in at these 8 places: Church of St Wenceslas in Nehvizdy, where the paratroopers first found help, Memorial Plaque at 4 Biskupcova Street, for two families who took them in, Reinhard Heydrich Assassination Site, Cathedral of Saints Cyril and Methodius, Petschek Palace, Kobylisy Shooting Range, Pankrác Prison and Panenské Břežany Upper Castle, Heydrich's home outside Prague.",
+    description_cz: "Přihlaste se na těchto 8 místech: Kostel svatého Václava v Nehvizdech, kde parašutisté našli první pomoc, Pamětní deska v Biskupcově ulici 4 na dvě rodiny, které je ukryly, Místo atentátu na Heydricha, Katedrála sv. Cyrila a Metoděje, Petschkův palác, Památník protifašistického odboje Střelnice Kobylisy, Vazební věznice Praha Pankrác a Horní zámek Panenské Břežany, Heydrichovo sídlo za Prahou.",
+    description_zh: "打卡以下8个地点：伞兵最早得到帮助的内赫维兹迪圣瓦茨拉夫堂区教堂、纪念两户收留他们的人家的比斯库普佐瓦街4号纪念牌、海德里希暗杀地点、圣西里尔与美多德大教堂、佩切克宫(前布拉格盖世太保总部)、科比利西射击场(反法西斯抵抗运动纪念碑)、潘克拉茨监狱和海德里希在布拉格城外的住所帕内内斯凯布热扎尼上城堡。",
+    description_de: "Checke an diesen 8 Orten ein: St.-Wenzels-Kirche in Nehvizdy, wo die Fallschirmspringer zuerst Hilfe fanden, Gedenktafel in der Biskupcova-Straße 4 für zwei Familien, die sie aufnahmen, Ort des Attentats auf Reinhard Heydrich, Kathedrale St. Kyrill und Method, Petschek-Palais, Schießplatz Kobylisy, Gefängnis Pankrác und Oberes Schloss Panenské Břežany, Heydrichs Wohnsitz vor Prag.",
     difficulty: "hard",
     check: ({ checkedSlugs }) => ANTHROPOID_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({

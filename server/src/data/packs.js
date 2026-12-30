@@ -380,7 +380,7 @@ export const PACKS = [
     // Not in the Holešovice pack, which is the old industrial part only.
     members: [
       'kostel-sv-klimenta-bubny', 'anthony', 'euspa-praha', 'delnicka-urazova-pojistovna', 'wpp-praha-bubenska',
-      'veletrzni-palace', 'mama-shelter-praha', 'policejni-prezidium-cr', 'maly-berlin', 'praha-bubny-station',
+      'veletrzni-palace', 'mama-shelter-praha', 'pametni-deska-zidovskych-transportu', 'policejni-prezidium-cr', 'maly-berlin', 'praha-bubny-station',
       'brana-nenavratna', 'praha-holesovice-nadrazi', 'ulice-nicholase-wintona',
     ],
   }),

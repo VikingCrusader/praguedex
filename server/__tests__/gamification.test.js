@@ -296,8 +296,8 @@ describe('evaluateAchievements', () => {
     expect(ids(all.slice(1))).not.toContain('behind_the_iron_curtain');
   });
 
-  test('never_forget needs all eight places, Terezín included', () => {
-    const all = ['pinkas-synagogue', 'praha-bubny-station', 'ulice-nicholase-wintona', 'hagibor', 'praha-hlavni-nadrazi', 'pamatnik-rozlouceni', 'socha-nicholase-wintona', 'koncentracni-tabor-terezin'];
+  test('never_forget needs all nine places, Terezín included', () => {
+    const all = ['pinkas-synagogue', 'praha-bubny-station', 'pametni-deska-zidovskych-transportu', 'ulice-nicholase-wintona', 'hagibor', 'praha-hlavni-nadrazi', 'pamatnik-rozlouceni', 'socha-nicholase-wintona', 'koncentracni-tabor-terezin'];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('never_forget');
     expect(ids(all.slice(0, -1))).not.toContain('never_forget');

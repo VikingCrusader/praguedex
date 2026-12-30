@@ -62832,7 +62832,7 @@ export const historyEvents = [
     "summary": {
       "en": "Masaryk had preached humanity all his life, and plenty of people took him for a man who would not hit back. Early in 1933 the German writer Emil Ludwig came to Lány to interview him. Halfway through, the old president lost his temper:\n\n[[quote:0]]\n\nThe conversations became a book, which came out in Prague in 1935. The next spring, when [[link:waiting-for-france-1936]]the French did not move[[/link]], [[b]]the country began looking for bricks of its own.[[/b]]\n\nThe biggest brick was the line of bunkers on the border. In April 1936 the government demanded fortifications at once, at every threatened point facing Germany and Hungary. Even the generals were taken aback; they had meant to block only the most dangerous stretches first. The ministers said the bunkers were also there to be seen by the people of the border lands, Czechs and Germans alike: [[b]]the state has not forgotten you, and it will defend the place where you live.[[/b]]\n\nThe first big ones were modelled on the French Maginot Line, and the engineers improved them as they went along. Steel barriers went up on the roads to the border.\n\nIn August work began to the west of Prague as well. A line of hundreds of small bunkers ran across the fields and along the rivers, all the way from Mělník to Slapy, [[b]]to keep enemy guns out of range of the capital.[[/b]] It was called the Prague Line.\n\nThe army drew up a shopping list too: 788 tanks, 232 fighter planes, 100,000 rifles, and guns and lorries besides, 9.3 billion crowns in all. In June the government asked the public for a loan, [[b]]and in five weeks it had almost two and a half billion.[[/b]] Love of country was one reason. Another was that anyone who bought one of the two kinds of bond would hear no more about taxes they had forgotten to pay. One deputy complained that such a pardon had no moral basis whatever.\n\nBut a bunker does not stop an aeroplane, and Prague had to learn to protect itself. At the central slaughterhouse in Holešovice, teams in protective suits practised clearing up poison gas. The government wanted everybody to own a gas mask, but the factories could not make them fast enough. One of these was in an old sugar works in Moravia, and it belonged to Baťa, the shoemakers.\n\nSchools had to learn as well. In February 1937 the radio broadcast a short play for children: the planes came closer, bombs went off, an ambulance wailed. The children and the teacher in the play were frightened. Only the narrator stayed perfectly calm and told everyone what to do.\n\nPrague's own big test had come on 20 November 1936. Two nights before, the radio announced it: aeroplanes would \"attack\" the city in two waves. The traffic would stop, the streets were to be empty, and after dark every light had to be out. The announcer also made quite clear what to do if the practice gas got into your eyes.\n\nThat day the journalists sat in the planes and looked at the city from above. The next morning the paper Venkov called it a success. Only twenty-seven people had been fined for ignoring orders during the alarm; 189 were reported because their windows showed a light. [[b]]And some university students would not do as they were told, and made fun of the policemen.[[/b]]\n\nPictures from the drill were cut into a ten-minute film, whose closing titles called on everyone, and women above all, to defend the country. It was called Attack on Prague. [[b]]In the film, all the planes were their own.[[/b]]",
       "cz": "Masaryk celý život hlásal humanitu a mnozí ho měli za člověka, který ránu nevrátí. Začátkem roku 1933 za ním do Lán přijel na rozhovor německý spisovatel Emil Ludwig. Uprostřed řeči se starý prezident rozzlobil:\n\n[[quote:0]]\n\nZ rozhovorů vznikla kniha, která v Praze vyšla v roce 1935. Příští jaro, když [[link:waiting-for-france-1936]]se Francouzi nepohnuli[[/link]], [[b]]začala země shánět vlastní cihly.[[/b]]\n\nNejvětší cihlou byly bunkry na hranicích. V dubnu 1936 vláda požadovala, aby se okamžitě opevnila všechna ohrožená místa proti Německu a Maďarsku. Překvapilo to i generály, kteří chtěli zatím přehradit jen ty nejnebezpečnější úseky. Ministři říkali, že opevnění mají vidět i lidé v pohraničí, Češi stejně jako Němci: [[b]]stát na vás nezapomněl a bude bránit místo, kde žijete.[[/b]]\n\nPrvní velké sruby se učily od francouzské Maginotovy linie a inženýři je za pochodu vylepšovali. Na silnicích k hranici přibyly ocelové závory.\n\nV srpnu se začalo stavět i na západ od Prahy. Přes pole a podél řek se od Mělníka až ke Slapům táhla linie stovek malých bunkrů, [[b]]aby nepřátelská děla na hlavní město nedostřelila.[[/b]] Říkalo se jí Pražská čára.\n\nArmáda si sepsala i nákupní seznam: 788 tanků, 232 stíhaček, 100 000 pušek a k tomu děla a nákladní auta, dohromady za 9,3 miliardy korun. V červnu si vláda řekla lidem o půjčku [[b]]a za pět týdnů měla skoro dva a půl miliardy.[[/b]] Jedním důvodem byla láska k vlasti. Druhým to, že kdo koupil jeden ze dvou druhů dluhopisů, tomu stát odpustil daně, které kdysi zapomněl přiznat. Jeden poslanec si stěžoval, že taková amnestie nemá vůbec žádný morální podklad.\n\nJenže bunkr letadlo nezastaví a Praha se musela učit chránit sama. V ústředních jatkách v Holešovicích nacvičovaly čety v ochranných oblecích odstraňování bojových plynů. Vláda chtěla, aby měl plynovou masku každý, ale továrny je nestíhaly vyrábět. Jedna z nich stála v bývalém cukrovaru na Moravě a patřila Baťovi, který jinak dělal boty.\n\nUčit se musely i školy. V únoru 1937 vysílal rozhlas pro děti krátkou scénku: letadla se blíží, padají pumy, houká sanitka. Děti i učitel ve hře jsou vyděšení. Jen vypravěč zůstává úplně klidný a říká všem, co mají dělat.\n\nPraha sama skládala velkou zkoušku 20. listopadu 1936. Dva dny předem to v noci ohlásil rozhlas: letadla podniknou ve dvou vlnách „nálet“ na město. Doprava se zastaví, ulice musí být prázdné a po setmění nesmí nikde svítit světlo. Hlasatel také jasně vysvětlil, co dělat, když se někomu dostane cvičný plyn do očí.\n\nNovináři ten den seděli v letadlech a dívali se na město shora. Druhý den napsal Venkov, že se nálet podařil. Pokutu dostalo jen 27 lidí, kteří při poplachu neposlechli stráže. Kvůli špatně zatemněným oknům přišlo 189 oznámení. [[b]]A někteří vysokoškoláci nedbali nařízení a tropili si z policistů žerty.[[/b]]\n\nZe záběrů cvičení vznikl desetiminutový film, jehož závěrečné titulky vyzývaly k obraně vlasti všechny, a hlavně ženy. Jmenoval se Útok na Prahu. [[b]]Všechna letadla v něm byla vlastní.[[/b]]",
-      "zh": "马萨里克一辈子讲人道，不少人就以为，别人打过来，他是不会还手的。1933年初，德国作家埃米尔·路德维希到拉尼城堡采访他。谈到一半，老总统发了脾气：\n\n[[quote:0]]\n\n这些谈话后来印成了书，1935年在布拉格出版。第二年春天，[[link:waiting-for-france-1936]]法国人没有动手[[/link]]，[[b]]国家就自己找起砖头来了。[[/b]]\n\n最大的一块砖头，是边境上的碉堡。1936年4月，政府要求，面对德国和匈牙利的边境，凡是有危险的地方，马上全部修工事。连将军们都吃了一惊，他们本来只打算先堵住最危险的几段。部长们说，这也是修给边境上的人看的，不管他们是捷克人还是德意志人：[[b]]国家没有忘记你们，会守住你们那里。[[/b]]\n\n第一批大碉堡学的是法国的马其诺防线，后来工程师一边修一边改。通往边境的公路上，也装起了钢铁路障。\n\n8月，布拉格的西边也动工了。几百座小碉堡在田野和河边排成一条线，从梅尔尼克一直到斯拉皮，[[b]]要让敌人的大炮打不到首都。[[/b]]人们叫它“布拉格线”。\n\n军队还开出了一张购物单：七百八十八辆坦克，两百三十二架战斗机，十万支步枪，再加上大炮和卡车，总共要九十三亿克朗。6月，政府向老百姓借钱，[[b]]五个星期就借到了将近二十五亿。[[/b]]爱国是一个原因。另一个原因是，买了其中一种债券，以前漏的税就不追究了。有位议员抱怨，这种赦免一点道德根据都没有。\n\n可是碉堡挡不住飞机。布拉格也得学着保护自己。在霍勒绍维采的中央屠宰场，穿着防护服的队伍练习清除毒气。政府希望人人都有一副防毒面具，工厂却赶不出那么多。其中一家开在摩拉维亚的旧糖厂里，老板是做鞋的巴塔公司。\n\n学校也要学。1937年2月，电台给孩子们播了一出短剧：飞机越来越近，炸弹响了，救护车拉着警报。剧里的孩子和老师都慌了，只有讲解员不慌不忙，告诉大家该怎么做。\n\n布拉格自己的大考，是在1936年11月20日。两天前的夜里，电台就预告了：飞机将分两批“空袭”布拉格。到时候车辆停驶，街上不许有人，晚上家家熄灯。万一练习用的毒气进了眼睛，该怎么办，播音员也讲得清清楚楚。\n\n那天，记者们坐在飞机上，从天上看这座城市。第二天，《乡村报》说演习很成功：警报响了还不听指挥的人，只罚了二十七个；晚上没把灯光遮好、被举报的，有一百八十九起。[[b]]还有些大学生不肯听话，专拿警察开玩笑。[[/b]]\n\n演习的画面后来剪成了一部十分钟的短片，片尾的字幕号召大家保卫祖国，特别是妇女。片名叫《袭击布拉格》。[[b]]片子里，飞来的都是自己人的飞机。[[/b]]",
+      "zh": "马萨里克一辈子讲人道，不少人就以为，别人打过来，他是不会还手的。1933年初，德国作家埃米尔·路德维希到拉尼城堡采访他。谈到一半，老总统发了脾气：\n\n[[quote:0]]\n\n这些谈话后来印成了书，1935年在布拉格出版。第二年春天，[[link:waiting-for-france-1936]]法国人没有动手[[/link]]，[[b]]国家就自己找起砖头来了。[[/b]]\n\n最大的一块砖头，是边境上的碉堡。1936年4月，政府要求，面对德国和匈牙利的边境，凡是有危险的地方，马上全部修工事。连将军们都吃了一惊，他们本来只打算先堵住最危险的几段。部长们说，这也是修给边境上的人看的，不管他们是捷克人还是德意志人：[[b]]国家没有忘记你们，会守住你们那里。[[/b]]\n\n第一批大碉堡学的是法国的马其诺防线，后来工程师一边修一边改。通往边境的公路上，也装起了钢铁路障。\n\n8月，布拉格的西边也动工了。几百座小碉堡在田野和河边排成一条线，从梅尔尼克一直到斯拉皮，[[b]]要让敌人的大炮打不到首都。[[/b]]人们叫它“布拉格线”。\n\n军队还开出了一张购物单：七百八十八辆坦克，两百三十二架战斗机，十万支步枪，再加上大炮和卡车，总共要九十三亿克朗。6月，政府向老百姓借钱，[[b]]五个星期就借到了将近二十五亿。[[/b]]爱国是一个原因。另一个原因是，买了其中一种债券，以前漏的税就不追究了。有位议员抱怨，这种赦免一点道德根据都没有。\n\n可是碉堡挡不住飞机。布拉格也得学着保护自己。在霍莱绍维采的中央屠宰场，穿着防护服的队伍练习清除毒气。政府希望人人都有一副防毒面具，工厂却赶不出那么多。其中一家开在摩拉维亚的旧糖厂里，老板是做鞋的巴塔公司。\n\n学校也要学。1937年2月，电台给孩子们播了一出短剧：飞机越来越近，炸弹响了，救护车拉着警报。剧里的孩子和老师都慌了，只有讲解员不慌不忙，告诉大家该怎么做。\n\n布拉格自己的大考，是在1936年11月20日。两天前的夜里，电台就预告了：飞机将分两批“空袭”布拉格。到时候车辆停驶，街上不许有人，晚上家家熄灯。万一练习用的毒气进了眼睛，该怎么办，播音员也讲得清清楚楚。\n\n那天，记者们坐在飞机上，从天上看这座城市。第二天，《乡村报》说演习很成功：警报响了还不听指挥的人，只罚了二十七个；晚上没把灯光遮好、被举报的，有一百八十九起。[[b]]还有些大学生不肯听话，专拿警察开玩笑。[[/b]]\n\n演习的画面后来剪成了一部十分钟的短片，片尾的字幕号召大家保卫祖国，特别是妇女。片名叫《袭击布拉格》。[[b]]片子里，飞来的都是自己人的飞机。[[/b]]",
       "de": "Masaryk hatte sein Leben lang Menschlichkeit gepredigt, und viele hielten ihn für einen, der nicht zurückschlägt. Anfang 1933 kam der deutsche Schriftsteller Emil Ludwig nach Lány, um ihn zu befragen. Mitten im Gespräch verlor der alte Präsident die Geduld:\n\n[[quote:0]]\n\nAus den Gesprächen wurde ein Buch, das 1935 in Prag erschien. Im nächsten Frühjahr, als [[link:waiting-for-france-1936]]die Franzosen sich nicht rührten[[/link]], [[b]]suchte sich das Land seine eigenen Ziegelsteine.[[/b]]\n\nDer größte Stein waren die Bunker an der Grenze. Im April 1936 verlangte die Regierung, sofort alle bedrohten Stellen gegenüber Deutschland und Ungarn zu befestigen. Selbst die Generäle waren überrascht, denn sie hatten vorerst nur die gefährlichsten Abschnitte sperren wollen. Die Minister sagten, die Bunker seien auch für die Augen der Menschen im Grenzland gedacht, für Tschechen wie für Deutsche: [[b]]Der Staat hat euch nicht vergessen, und er wird den Ort verteidigen, an dem ihr lebt.[[/b]]\n\nDie ersten großen Werke hatten die französische Maginot-Linie zum Vorbild, und die Ingenieure verbesserten sie beim Bauen. An den Straßen zur Grenze entstanden stählerne Sperren.\n\nIm August begann der Bau auch westlich von Prag. Eine Linie aus Hunderten kleiner Bunker zog sich über Felder und an Flüssen entlang, von Mělník bis Slapy, [[b]]damit feindliche Geschütze die Hauptstadt nicht erreichten.[[/b]] Man nannte sie die Prager Linie.\n\nAuch eine Einkaufsliste stellte die Armee auf: 788 Panzer, 232 Jagdflugzeuge, 100 000 Gewehre, dazu Geschütze und Lastwagen, zusammen für 9,3 Milliarden Kronen. Im Juni bat die Regierung die Bürger um eine Anleihe, [[b]]und in fünf Wochen hatte sie fast zweieinhalb Milliarden.[[/b]] Vaterlandsliebe war der eine Grund. Der andere: Wer eine der beiden Arten von Anleihen kaufte, hörte nichts mehr von Steuern, die er früher anzugeben vergessen hatte. Ein Abgeordneter beschwerte sich, eine solche Amnestie habe keinerlei moralische Grundlage.\n\nAber ein Bunker hält kein Flugzeug auf, und Prag musste lernen, sich selbst zu schützen. Im Zentralschlachthof in Holešovice übten Trupps in Schutzanzügen, Giftgas zu beseitigen. Die Regierung wollte, dass jeder eine Gasmaske besaß, doch die Fabriken kamen nicht nach. Eine von ihnen stand in einer alten Zuckerfabrik in Mähren und gehörte Baťa, dem Schuhmacher.\n\nAuch die Schulen mussten lernen. Im Februar 1937 sendete der Rundfunk ein kurzes Hörspiel für Kinder: Flugzeuge kommen näher, Bomben schlagen ein, ein Krankenwagen heult. Die Kinder und der Lehrer im Stück sind aufgeregt. Nur der Erzähler bleibt vollkommen ruhig und sagt allen, was zu tun ist.\n\nPrag selbst hatte seine große Prüfung am 20. November 1936 abgelegt. Zwei Nächte zuvor kündigte der Rundfunk sie an: Flugzeuge würden in zwei Wellen einen „Angriff“ auf die Stadt fliegen. Der Verkehr werde stillstehen, die Straßen müssten leer sein, und nach Einbruch der Dunkelheit dürfe nirgends Licht brennen. Der Sprecher erklärte auch ganz genau, was zu tun sei, wenn jemand das Übungsgas in die Augen bekam.\n\nAn diesem Tag saßen die Journalisten in den Flugzeugen und sahen von oben auf die Stadt. Am nächsten Morgen schrieb die Zeitung Venkov, die Übung sei gelungen. Nur siebenundzwanzig Menschen mussten Strafe zahlen, weil sie bei Alarm nicht gehorcht hatten. Wegen schlecht verdunkelter Fenster gab es 189 Anzeigen. [[b]]Und manche Studenten hielten sich an nichts und trieben ihre Späße mit den Polizisten.[[/b]]\n\nAus den Aufnahmen der Übung entstand ein Film von zehn Minuten, dessen Schlusstitel alle zur Verteidigung des Landes aufriefen, vor allem die Frauen. Er hieß Angriff auf Prag. [[b]]Alle Flugzeuge darin waren die eigenen.[[/b]]"
     },
     "quotes": [
@@ -68381,6 +68381,1034 @@ export const historyEvents = [
             "de": "Der Panzer aus Prag, erklärt von einem Militärhistoriker, auf Englisch (YouTube)"
           },
           "url": "https://www.youtube.com/watch?v=JtqIcMZY0pw"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-butcher-arrives-1941",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.74,
+    "year": {
+      "en": "1941",
+      "cz": "1941",
+      "zh": "1941年",
+      "de": "1941"
+    },
+    "title": {
+      "en": "The Butcher Arrives",
+      "cz": "Do Prahy přijel řezník",
+      "zh": "屠夫降临",
+      "de": "Der Schlächter kommt"
+    },
+    "hookLine": {
+      "en": "The prime minister was arrested on the day he arrived. The first shots came the next evening.",
+      "cz": "Ještě v den jeho příjezdu zatkli předsedu vlády. Druhý den večer padly první výstřely.",
+      "zh": "他到布拉格的当天，总理就被抓了。第二天晚上，枪声响了。",
+      "de": "Noch am Tag seiner Ankunft wurde der Ministerpräsident verhaftet. Am nächsten Abend fielen die ersten Schüsse."
+    },
+    "summary": {
+      "zh": "从飞机上下来的人，叫[[b]]莱因哈德·海德里希[[/b]]。他三十七岁，拉得一手好琴，会开飞机，有三个孩子。他是党卫军的将军，[[link:gestapo-and-ss-1939]]盖世太保[[/link]]归他管。\n\n那天晚上，他给上司希姆莱发了一封电报：\n\n[[quote:0]]\n\n阿洛伊斯·埃利亚什是一位将军，当了两年多的保护国总理。他表面上应付德国人，暗地里帮着地下抵抗组织，还和[[link:london-calling-1940]]伦敦的贝奈斯[[/link]]通消息。盖世太保早就知道，七月就写好了起诉书，只差一个肯动手的人。[[b]]现在，电报里已经叫他“前总理”了。[[/b]]\n\n第二天是9月28日，圣瓦茨拉夫节，捷克人纪念自己守护圣人的日子。上午十一点，海德里希在城堡就职。街上贴出了血红色的布告：戒严。军事法庭只有三种判决：释放，交给盖世太保，死刑。不能上诉，判了马上执行。\n\n当天晚上，鲁济涅兵营响起了枪声。[[link:nine-1939]]两年前的那九个人[[/link]]，也死在这座兵营里。\n\n这一次是四个人。瓦茨拉夫·弗兰茨和拉迪斯拉夫·库姆扎克，罪名是私藏武器。胡戈·沃伊塔和约瑟夫·比利是两位将军，都领导过地下军事组织[[link:read-it-and-pass-it-on-1939]]“保卫民族”[[/link]]。\n\n比利将军六十九岁，早就退休了。1939年春天，“保卫民族”就是在他家里成立的。后来他在南方的森林里躲了将近一年，住在守林人的小屋里，还是被人告发了。行刑的时候，他不肯蒙上眼睛。[[b]]开枪的命令，是他自己下的：[[/b]]\n\n[[quote:1]]\n\n9月29日，埃利亚什在牢里满五十一岁。10月1日，柏林的人民法院专程来到布拉格，在盖世太保的佩切克宫里审他。四个小时以后，他被判了死刑。\n\n[[link:winter-in-prague-1938]]哈卡总统[[/link]]和他是朋友，生着病去为他求情。希特勒不肯赦免，只是暂时不执行。[[b]]埃利亚什成了人质。[[/b]]\n\n10月2日，海德里希把德国官员叫到切尔宁宫，关起门来讲话。他把求情的事当笑话讲：\n\n[[quote:2]]\n\n接着说正事。仗还在打，坦克还得有人造，所以捷克人眼下还有用：\n\n[[quote:3]]\n\n他用的那个词，德语里说的是喂牲口。\n\n等仗打完，就要把捷克人一个个分类。血统“好”又听话的，变成德国人。血统“差”又不听话的，赶到东边去。血统“好”却不听话的最危险，改造不了，就枪毙。清查现在就可以悄悄开始，比如借着给学生体检的机会。只有一句话，谁也不许说出去：\n\n[[quote:4]]\n\n布拉格人听不到这些话。他们看到的，是墙上的名字。\n\n10月3日，约瑟夫·巴拉班中校被枪决。[[link:read-it-and-pass-it-on-1939]]德军开进来的前一夜[[/link]]，他就站在总参谋部的大门外。10月4日，轮到了奥托卡尔·克拉普卡。他当过布拉格市长。德国人要拆纪念碑、改街名，他总是说，得按规定一步一步来。\n\n戒严持续到第二年一月。将近五百人被判了死刑，最小的十六岁。无罪释放的，只有三十人左右。\n\n人们后来叫他[[b]]“布拉格屠夫”[[/b]]。克拉普卡死的那天，他到布拉格才一个星期。",
+      "en": "The man who got out of the plane was [[b]]Reinhard Heydrich[[/b]]. He was thirty-seven, played the violin well, flew aeroplanes and had three children. He was a general in the SS, and [[link:gestapo-and-ss-1939]]the Gestapo[[/link]] answered to him.\n\nThat evening he sent a telegram to his superior, Himmler:\n\n[[quote:0]]\n\nAlois Eliáš was a general who had been prime minister of the Protectorate for more than two years. On the surface he got along with the Germans. In secret he helped the underground and kept in touch with [[link:london-calling-1940]]Beneš in London[[/link]]. The Gestapo had known for a long time and had the charges written by July. All it lacked was somebody willing to act. [[b]]In the telegram he was already the “former” prime minister.[[/b]]\n\nThe next day was 28 September, the feast of St Wenceslas, the patron saint of the Czechs. At eleven in the morning Heydrich took office at the Castle. Blood-red posters went up in the streets: martial law. The courts could give only three verdicts: release, handover to the Gestapo, or death. There was no appeal, and sentences were carried out at once.\n\nThat evening shots were heard at the Ruzyně barracks, where [[link:nine-1939]]the nine had died two years before[[/link]].\n\nThis time there were four. Václav Franc and Ladislav Kumžák had been found with weapons. Hugo Vojta and Josef Bílý were generals, and both had led the underground army, Obrana národa, [[link:read-it-and-pass-it-on-1939]]the Defence of the Nation[[/link]].\n\nGeneral Bílý was sixty-nine and had retired long ago. The Defence of the Nation was founded in his flat in the spring of 1939. Later he hid for almost a year in gamekeepers’ cottages in the forests of the south, until somebody informed on him. In front of the firing squad he refused the blindfold. [[b]]The order to fire was his own:[[/b]]\n\n[[quote:1]]\n\nOn 29 September Eliáš turned fifty-one in custody. On 1 October the People’s Court came all the way from Berlin to try him in the Petschek Palace, the headquarters of the Gestapo. Four hours later he was sentenced to death.\n\n[[link:winter-in-prague-1938]]President Hácha[[/link]] was his friend. He was ill, but he went to plead for him. Hitler would not grant a pardon. He only put off the execution. [[b]]Eliáš was now a hostage.[[/b]]\n\nOn 2 October Heydrich called the German officials to the Černín Palace and spoke to them behind closed doors. He told them about the plea as if it were a joke:\n\n[[quote:2]]\n\nThen he turned to business. The war was still on and somebody had to build the tanks, so for the time being the Czechs were useful:\n\n[[quote:3]]\n\nThe word he used is the German word for feeding animals.\n\nAfter the war the Czechs were to be sorted, one by one. Those of “good” blood who obeyed would be made into Germans. Those of “bad” blood who did not would be driven out to the east. The most dangerous were those of “good” blood who did not obey. If they could not be re-educated, they would be shot. The sorting could begin quietly now, for example under cover of medical checks in schools. Only one thing was never to be said aloud:\n\n[[quote:4]]\n\nThe people of Prague did not hear any of this. What they saw were the names on the walls.\n\nOn 3 October Lieutenant Colonel Josef Balabán was shot. [[link:read-it-and-pass-it-on-1939]]On the night before the German army came[[/link]], he had stood outside the gate of the General Staff. On 4 October it was Otakar Klapka, who had been mayor of Prague. Whenever the Germans wanted a monument pulled down or a street renamed, he had insisted that it be done strictly by the rules, one step at a time.\n\nMartial law lasted until January. Nearly five hundred people were sentenced to death. The youngest was sixteen. About thirty were acquitted.\n\nLater people called him [[b]]the Butcher of Prague[[/b]]. On the day Klapka died, he had been in the city for one week.",
+      "cz": "Muž, který vystoupil z letadla, se jmenoval [[b]]Reinhard Heydrich[[/b]]. Bylo mu sedmatřicet, dobře hrál na housle, uměl pilotovat a měl tři děti. Byl generálem SS a [[link:gestapo-and-ss-1939]]gestapo[[/link]] podléhalo jemu.\n\nJeště ten večer poslal svému nadřízenému Himmlerovi dálnopis:\n\n[[quote:0]]\n\nGenerál Alois Eliáš byl předsedou protektorátní vlády přes dva roky. Navenek s Němci vycházel. Potají pomáhal odboji a udržoval spojení s [[link:london-calling-1940]]Benešem v Londýně[[/link]]. Gestapo to dávno vědělo a v červenci už mělo sepsanou obžalobu. Chyběl jen někdo, kdo by zasáhl. [[b]]V dálnopisu už byl Eliáš „bývalý“ předseda vlády.[[/b]]\n\nDruhý den bylo 28. září, svátek svatého Václava, patrona české země. V jedenáct dopoledne se Heydrich na Hradě ujal úřadu. V ulicích se objevily krvavě rudé vyhlášky: stanné právo. Soudy mohly rozhodnout jen trojím způsobem: propustit, předat gestapu, nebo popravit. Odvolání nebylo a rozsudky se vykonávaly hned.\n\nJeště ten večer se střílelo v ruzyňských kasárnách, kde [[link:nine-1939]]před dvěma lety zemřelo devět lidí[[/link]].\n\nTentokrát byli čtyři. U Václava France a Ladislava Kumžáka se našly zbraně. Hugo Vojta a Josef Bílý byli generálové a oba stáli v čele tajné vojenské organizace [[link:read-it-and-pass-it-on-1939]]Obrana národa[[/link]].\n\nGenerálu Bílému bylo devětašedesát a dávno byl ve výslužbě. Obrana národa vznikla na jaře 1939 u něj v bytě. Potom se skoro rok skrýval v jihočeských hájovnách, než ho někdo udal. Před popravčí četou odmítl pásku přes oči. [[b]]Povel k palbě dal sám:[[/b]]\n\n[[quote:1]]\n\n29. září oslavil Eliáš ve vazbě jedenapadesáté narozeniny. 1. října kvůli němu přijel až z Berlína Lidový soud a soudil ho v Petschkově paláci, v sídle gestapa. Za čtyři hodiny byl odsouzen k smrti.\n\n[[link:winter-in-prague-1938]]Prezident Hácha[[/link]] byl jeho přítel. Byl nemocný, a přesto za něj šel prosit. Hitler milost neudělil, popravu jen odložil. [[b]]Z Eliáše se stal rukojmí.[[/b]]\n\n2. října si Heydrich svolal německé úředníky do Černínského paláce a promluvil k nim za zavřenými dveřmi. O Háchově prosbě vyprávěl jako o dobrém vtipu:\n\n[[quote:2]]\n\nPak přešel k věci. Válka trvá, tanky musí někdo vyrábět, a tak se Češi zatím hodí:\n\n[[quote:3]]\n\nPoužil slovo, kterým se německy mluví o krmení zvířat.\n\nPo válce měli být Češi roztříděni, jeden po druhém. Z poslušných lidí s „dobrou“ krví měli být Němci. Neposlušné se „špatnou“ krví čekalo vyhnání na východ. Nejnebezpečnější byli neposlušní s „dobrou“ krví: kdo by se nedal převychovat, měl jít ke zdi. S tříděním se dalo potichu začít hned, třeba pod záminkou lékařských prohlídek ve školách. Jen jedna věc se nikdy neměla vyslovit nahlas:\n\n[[quote:4]]\n\nPražané z toho neslyšeli nic. Viděli jména na zdech.\n\n3. října byl zastřelen podplukovník Josef Balabán. [[link:read-it-and-pass-it-on-1939]]V noci před příchodem německé armády[[/link]] stál před vraty generálního štábu. 4. října přišel na řadu Otakar Klapka, bývalý pražský primátor. Kdykoli chtěli Němci odstranit pomník nebo přejmenovat ulici, trval na tom, že se musí postupovat přesně podle předpisů, krok za krokem.\n\nStanné právo trvalo do ledna. K smrti bylo odsouzeno téměř pět set lidí. Nejmladšímu bylo šestnáct. Osvobozeno jich bylo asi třicet.\n\nPozději se mu začalo říkat [[b]]pražský řezník[[/b]]. V den, kdy zemřel Klapka, byl v Praze teprve týden.",
+      "de": "Der Mann, der aus dem Flugzeug stieg, hieß [[b]]Reinhard Heydrich[[/b]]. Er war siebenunddreißig, spielte gut Geige, konnte fliegen und hatte drei Kinder. Er war General der SS, und [[link:gestapo-and-ss-1939]]die Gestapo[[/link]] unterstand ihm.\n\nNoch am selben Abend schickte er seinem Vorgesetzten Himmler ein Fernschreiben:\n\n[[quote:0]]\n\nAlois Eliáš war General und seit mehr als zwei Jahren Ministerpräsident des Protektorats. Nach außen kam er mit den Deutschen aus. Heimlich half er dem Widerstand und hielt Verbindung zu [[link:london-calling-1940]]Beneš in London[[/link]]. Die Gestapo wusste es längst, die Anklage war schon im Juli geschrieben. Es fehlte nur jemand, der zugriff. [[b]]Im Fernschreiben war er bereits der „ehemalige“ Ministerpräsident.[[/b]]\n\nDer nächste Tag war der 28. September, das Fest des heiligen Wenzel, des Schutzpatrons der Tschechen. Um elf Uhr vormittags trat Heydrich auf der Burg sein Amt an. In den Straßen erschienen blutrote Plakate: Standrecht. Die Gerichte kannten nur drei Urteile: Freilassung, Übergabe an die Gestapo oder Tod. Eine Berufung gab es nicht, vollstreckt wurde sofort.\n\nAm selben Abend fielen Schüsse in der Kaserne von Ruzyně, wo [[link:nine-1939]]zwei Jahre zuvor die neun gestorben waren[[/link]].\n\nDiesmal waren es vier. Bei Václav Franc und Ladislav Kumžák hatte man Waffen gefunden. Hugo Vojta und Josef Bílý waren Generäle, und beide hatten die geheime Militärorganisation [[link:read-it-and-pass-it-on-1939]]Obrana národa[[/link]] geführt, die „Verteidigung der Nation“.\n\nGeneral Bílý war neunundsechzig und längst im Ruhestand. Die Obrana národa war im Frühjahr 1939 in seiner Wohnung gegründet worden. Danach versteckte er sich fast ein Jahr lang in Forsthäusern in Südböhmen, bis ihn jemand verriet. Vor dem Erschießungskommando lehnte er die Augenbinde ab. [[b]]Den Feuerbefehl gab er selbst:[[/b]]\n\n[[quote:1]]\n\nAm 29. September wurde Eliáš in der Haft einundfünfzig. Am 1. Oktober kam der Volksgerichtshof eigens aus Berlin, um ihm im Palais Petschek, dem Sitz der Gestapo, den Prozess zu machen. Vier Stunden später war er zum Tode verurteilt.\n\n[[link:winter-in-prague-1938]]Präsident Hácha[[/link]] war sein Freund. Er war krank und ging trotzdem hin, um für ihn zu bitten. Hitler begnadigte Eliáš nicht, er schob die Hinrichtung nur auf. [[b]]Eliáš war jetzt eine Geisel.[[/b]]\n\nAm 2. Oktober rief Heydrich die deutschen Amtsträger ins Palais Czernin und sprach zu ihnen hinter verschlossenen Türen. Von Háchas Bitte erzählte er wie von einem Witz:\n\n[[quote:2]]\n\nDann kam er zur Sache. Der Krieg ging weiter, jemand musste die Panzer bauen, also waren die Tschechen vorerst noch nützlich:\n\n[[quote:3]]\n\nDas Wort, das er benutzte, sagt man sonst von Tieren.\n\nNach dem Krieg sollten die Tschechen sortiert werden, einer nach dem anderen. Wer „gutes“ Blut hatte und gehorchte, sollte Deutscher werden. Wer „schlechtes“ Blut hatte und nicht gehorchte, sollte in den Osten vertrieben werden. Am gefährlichsten waren die mit „gutem“ Blut, die nicht gehorchten. Ließen sie sich nicht umerziehen, sollten sie an die Wand. Mit dem Sortieren konnte man schon jetzt im Stillen beginnen, zum Beispiel unter dem Vorwand ärztlicher Untersuchungen in den Schulen. Nur eines durfte niemand laut sagen:\n\n[[quote:4]]\n\nDie Prager hörten davon nichts. Was sie sahen, waren die Namen an den Mauern.\n\nAm 3. Oktober wurde Oberstleutnant Josef Balabán erschossen. [[link:read-it-and-pass-it-on-1939]]In der Nacht vor dem Einmarsch der Deutschen[[/link]] hatte er vor dem Tor des Generalstabs gestanden. Am 4. Oktober war Otakar Klapka an der Reihe, der frühere Oberbürgermeister von Prag. Wann immer die Deutschen ein Denkmal abreißen oder eine Straße umbenennen wollten, hatte er darauf bestanden, dass alles streng nach Vorschrift ging, Schritt für Schritt.\n\nDas Standrecht dauerte bis Januar. Fast fünfhundert Menschen wurden zum Tode verurteilt. Der Jüngste war sechzehn. Freigesprochen wurden etwa dreißig.\n\nSpäter nannte man ihn den [[b]]„Schlächter von Prag“[[/b]]. An dem Tag, an dem Klapka starb, war er erst eine Woche in der Stadt."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "At 15:10 the arrest of former Prime Minister Eliáš was carried out, as planned. … At 19:00 Czech radio announced my appointment by the Führer.",
+          "cz": "V 15.10 proběhlo plánované zatčení bývalého ministerského předsedy Eliáše. … V 19 hod. český rozhlas ohlásil Vůdcovo oznámení o mém jmenování.",
+          "zh": "15点10分，按计划逮捕了前总理埃利亚什。……19点，捷克电台播出了元首对我的任命。",
+          "de": "Um 15.10 Uhr wurde planmäßig der ehemalige Ministerpräsident Eliáš verhaftet. … Um 19 Uhr gab der tschechische Rundfunk meine Ernennung durch den Führer bekannt."
+        },
+        "attribution": {
+          "en": "Heydrich to Heinrich Himmler, 27 September 1941",
+          "cz": "Heydrich Heinrichu Himmlerovi, 27. září 1941",
+          "zh": "海德里希致海因里希·希姆莱，1941年9月27日",
+          "de": "Heydrich an Heinrich Himmler, 27. September 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Long live the Czechoslovak Republic! Fire, you dogs!",
+          "cz": "Ať žije Československá republika! Psi, palte!",
+          "zh": "捷克斯洛伐克共和国万岁！狗东西，开枪！",
+          "de": "Es lebe die Tschechoslowakische Republik! Feuer, ihr Hunde!"
+        },
+        "attribution": {
+          "en": "The last words of General Josef Bílý, 28 September 1941",
+          "cz": "Poslední slova generála Josefa Bílého, 28. září 1941",
+          "zh": "约瑟夫·比利将军的最后一句话，1941年9月28日",
+          "de": "Die letzten Worte von General Josef Bílý, 28. September 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "The verdict is hardly out when along comes the sick Mr Hácha … with a tearful voice, trying to stir our pity so that the man might be pardoned.",
+          "cz": "Sotva padl rozsudek, už přichází nemocný pan Hácha … s plačtivým hlasem, a snaží se vzbudit soucit, aby ten člověk dostal milost.",
+          "zh": "判决刚出来，生病的哈卡先生就来了……带着哭腔，想博取同情，好让我们赦免那个人。",
+          "de": "Kaum ist das Urteil heraus, da kommt bereits der kranke Herr Hácha … kommt mit weinender Stimme und versucht Mitleid erregend zu erreichen, dass man den Mann begnadigen müsse."
+        },
+        "attribution": {
+          "en": "Heydrich to German officials, Černín Palace, 2 October 1941",
+          "cz": "Heydrich k německým úředníkům, Černínský palác, 2. října 1941",
+          "zh": "海德里希对德国官员的讲话，切尔宁宫，1941年10月2日",
+          "de": "Heydrich vor deutschen Amtsträgern, Palais Czernin, 2. Oktober 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Of course the Czech workers must be given enough fodder, if I may put it so plainly, to be able to do their work.",
+          "cz": "K tomu samozřejmě patří dát českým dělníkům tolik žrádla, když to smím říct tak jasně, aby mohli dělat svou práci.",
+          "zh": "当然得给捷克工人喂够食，恕我说得这么直白，这样他才干得了活。",
+          "de": "Dazu gehört, dass man den tschechischen Arbeitern natürlich das an Fressen geben muss, wenn ich es so deutlich sagen darf, dass er seine Arbeit erfüllen kann."
+        },
+        "attribution": {
+          "en": "Heydrich to German officials, Černín Palace, 2 October 1941",
+          "cz": "Heydrich k německým úředníkům, Černínský palác, 2. října 1941",
+          "zh": "海德里希对德国官员的讲话，切尔宁宫，1941年10月2日",
+          "de": "Heydrich vor deutschen Amtsträgern, Palais Czernin, 2. Oktober 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "But the basic line behind all we do must remain unspoken: that this land must one day be German, and that in the end the Czech has no business being here any more.",
+          "cz": "Ale základní linie všeho našeho jednání musí zůstat nevyslovena: že tento prostor musí být jednou německý a že Čech tu koneckonců už nemá co pohledávat.",
+          "zh": "可是，我们一切行动背后的根本方针，绝不能说出口：这片土地总有一天要变成德国的，捷克人说到底，已经没有资格待在这里了。",
+          "de": "Aber die Grundlinie muss für all dieses Handeln unausgesprochen bleiben, dass dieser Raum einmal deutsch werden muss, und dass der Tscheche in diesem Raum letzten Endes nichts mehr verloren hat."
+        },
+        "attribution": {
+          "en": "Heydrich to German officials, Černín Palace, 2 October 1941",
+          "cz": "Heydrich k německým úředníkům, Černínský palác, 2. října 1941",
+          "zh": "海德里希对德国官员的讲话，切尔宁宫，1941年10月2日",
+          "de": "Heydrich vor deutschen Amtsträgern, Palais Czernin, 2. Oktober 1941"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "praha-kbely-airport-1783209394743",
+        "relation": {
+          "en": "Heydrich landed here on 27 September 1941",
+          "cz": "27. září 1941 tu přistál Heydrich",
+          "zh": "1941年9月27日，海德里希在这里下了飞机",
+          "de": "Hier landete Heydrich am 27. September 1941"
+        }
+      },
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "He took office here on St Wenceslas’ Day",
+          "cz": "Na svatého Václava se tu ujal úřadu",
+          "zh": "圣瓦茨拉夫节那天，他在这里就职",
+          "de": "Am Wenzelstag trat er hier sein Amt an"
+        }
+      },
+      {
+        "slug": "kasarna-ruzyne",
+        "relation": {
+          "en": "Generals Bílý and Vojta were shot here, and more than two hundred people after them",
+          "cz": "Zastřelili tu generály Bílého a Vojtu a po nich dalších více než dvě stě lidí",
+          "zh": "比利和沃伊塔两位将军在这里被枪杀，后来又有两百多人",
+          "de": "Hier wurden die Generäle Bílý und Vojta erschossen, nach ihnen über zweihundert weitere Menschen"
+        }
+      },
+      {
+        "slug": "petschek-palace-1782567720752",
+        "relation": {
+          "en": "Prime Minister Eliáš was sentenced to death here in four hours",
+          "cz": "Předsedu vlády Eliáše tu za čtyři hodiny odsoudili k smrti",
+          "zh": "总理埃利亚什在这里受审，四个小时就被判了死刑",
+          "de": "Hier wurde Ministerpräsident Eliáš binnen vier Stunden zum Tode verurteilt"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "Heydrich gave his secret speech here on 2 October",
+          "cz": "2. října tu Heydrich pronesl svůj tajný projev",
+          "zh": "10月2日，海德里希在这里发表了秘密讲话",
+          "de": "Hier hielt Heydrich am 2. Oktober seine geheime Rede"
+        }
+      },
+      {
+        "slug": "nova-radnice-marianske-namesti",
+        "relation": {
+          "en": "The city hall of Mayor Otakar Klapka",
+          "cz": "Radnice primátora Otakara Klapky",
+          "zh": "市长奥托卡尔·克拉普卡的市政厅",
+          "de": "Das Rathaus von Oberbürgermeister Otakar Klapka"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-butcher-arrives-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Autumn 1941, the Černín Palace. Heydrich stands with his back to us and looks out over Prague. The red posters on the desk have not gone up yet. Down in the square people go about their day, and nobody looks up.",
+        "cz": "Podzim 1941, Černínský palác. Heydrich stojí zády k nám a dívá se z okna na Prahu. Rudé vyhlášky na stole ještě nikde nevisí. Lidé dole na náměstí jdou po svém a nikdo nezvedne hlavu.",
+        "zh": "1941年秋天，切尔宁宫。海德里希背对着我们，望着窗外的布拉格。桌上那叠红布告还没有贴出去，广场上的人照常走路，谁也没有抬头。",
+        "de": "Herbst 1941, Palais Czernin. Heydrich steht mit dem Rücken zu uns und blickt aus dem Fenster auf Prag. Die roten Plakate auf dem Schreibtisch hängen noch nirgends. Unten auf dem Platz gehen die Leute ihrer Wege, und niemand schaut hinauf."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Reinhard_Heydrich",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Reinhard Heydrich zastupujícím říšským protektorem",
+          "description": {
+            "en": "The newsreel that Prague cinemas showed in October 1941: Heydrich arrives at the Castle. Occupation propaganda, in Czech (YouTube, National Film Archive)",
+            "cz": "Týdeník, který kina promítala v říjnu 1941: Heydrich přichází na Hrad. Okupační propaganda, česky (YouTube, Národní filmový archiv)",
+            "zh": "1941年10月电影院里放的新闻片：海德里希来到城堡。这是占领者的宣传片，捷克语（YouTube，捷克国家电影资料馆）",
+            "de": "Die Wochenschau, die im Oktober 1941 in den Kinos lief: Heydrich kommt auf die Burg. Propaganda der Besatzer, auf Tschechisch (YouTube, Nationales Filmarchiv)"
+          },
+          "url": "https://www.youtube.com/watch?v=qnpEIkvFq7E"
+        },
+        {
+          "label": "Alois Eliáš",
+          "description": {
+            "en": "The general who was prime minister under the occupation (Wikipedia)",
+            "cz": "Generál, který byl za okupace předsedou vlády (Wikipedie)",
+            "zh": "占领时期当总理的那位将军（维基百科，英语）",
+            "de": "Der General, der unter der Besatzung Ministerpräsident war (Wikipedia, auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Alois_Eli%C3%A1%C5%A1"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "sugar-and-the-whip-1941",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.77,
+    "year": {
+      "en": "1941",
+      "cz": "1941",
+      "zh": "1941年",
+      "de": "1941"
+    },
+    "title": {
+      "en": "Sugar and the Whip",
+      "cz": "Cukr a bič",
+      "zh": "胡萝卜加大棒",
+      "de": "Zuckerbrot und Peitsche"
+    },
+    "hookLine": {
+      "en": "The whip was real. Most of the sugar was in the newspapers.",
+      "cz": "Bič byl skutečný. Cukr byl hlavně v novinách.",
+      "zh": "大棒是真的。胡萝卜，大半是画在报纸上的。",
+      "de": "Die Peitsche war echt. Das Zuckerbrot stand vor allem in der Zeitung."
+    },
+    "summary": {
+      "zh": "1941年10月24日，布拉格城堡来了一群少见的客人：工厂里的工人代表。[[b]]海德里希[[/b]]同他们一个个握手，从这张桌子走到那张桌子，问大家厂里有什么难处。\n\n官方没有发公报，也没有让记者拍照，免得看上去像是安排好的。工会的报纸倒是夸个不停：共和国二十年，什么时候在城堡里接待过工人？\n\n三个星期前，在[[link:the-butcher-arrives-1941]]切尔宁宫关起门来[[/link]]，同一个人说的是，得给捷克工人“喂够食”。\n\n这套办法，德语叫“糖面包和鞭子”，也就是胡萝卜加大棒。它不是海德里希想出来的。1940年8月，[[link:nine-1939]]弗兰克[[/link]]就把它写进了一份备忘录，讲的是怎么对付捷克人。\n\n先落下来的是大棒。10月7日夜里，盖世太保在全国敲门，抓[[link:call-me-brother-1862]]索科尔[[/link]]的干部，一共抓了大约一千五百人。这个体操协会教了捷克人八十年怎么站直，它的人也确实在帮地下抵抗组织。协会被解散，财产被没收。[[b]]关进奥斯维辛的索科尔会员，十个里死了将近九个。[[/b]]德国保安部门在报告里写道：\n\n[[quote:0]]\n\n接着轮到卖肉的。店里买不到肉，黑市上买不起。军事法庭判了几十个肉贩、菜贩和酒馆老板死刑，报纸说，大家挨饿全怪他们。有些饿着肚子的人，也觉得判得对。这一招，读过《三国演义》的人都眼熟：军粮不够了，曹操就对粮官王垕说，想借你的头用一用。\n\n海德里希向希特勒汇报：\n\n[[quote:1]]\n\n于是，胡萝卜来了。\n\n工厂食堂每天供应一顿热汤，不收粮票。其实军工厂前一年就提过，8月已经下了命令，他只是换了个日期。\n\n干重活的人能多领一点油脂。那是他的前任在任时就谈好的。\n\n黑市上没收来的肉，要送进工厂食堂，报纸登得很热闹。德国军备部门随后给各家工厂发了一份通知：\n\n[[quote:2]]\n\n还有鞋。他在城堡里答应，送给工人二十万双工作鞋，不要钱。[[b]]报纸先替大家谢过了。[[/b]]\n\n那几个星期，吃的和香烟确实多了一些。到了第二年春天，又不够了。后来有位捷克历史学家说，冷静地查下来，糖没有找到，只看到日子越过越差。\n\n捷克人为什么肯干活，希特勒说得更直白。1942年1月25日，他在午饭桌上说：\n\n[[quote:3]]\n\n海德里希对音乐倒是真大方。10月16日，[[link:now-everyone-is-here-1920]]开过议会的鲁道夫音乐厅[[/link]]重新开张，归德国人使用。乐队奏着贝多芬，他上台大谈德国艺术。同一天，一列火车离开布拉格，开往波兰的罗兹。车上有一千名犹太人。\n\n11月19日，他去圣维特大教堂看王冠。[[link:the-crown-comes-home-1791]]从1791年起[[/link]]，锁着王冠的钥匙就由七个人分管，缺一把也打不开。这一天，七把都在哈卡总统手里。他说：\n\n[[quote:4]]\n\n海德里希收下四把，另外三把，还给了哈卡。\n\n看上去很客气。[[b]]只是从这天起，捷克人想看一眼自己的王冠，得先问过他。[[/b]]",
+      "en": "On 24 October 1941 Prague Castle had unusual visitors: workers from the factories. [[b]]Heydrich[[/b]] shook hands with each of them, went from table to table and asked what was troubling them at work.\n\nThere was no official statement, and no press photographs were taken, so that it would not look arranged. The trade union papers could not praise it enough. In twenty years of the Republic, when had workers ever been received at the Castle?\n\nThree weeks earlier, [[link:the-butcher-arrives-1941]]behind closed doors in the Černín Palace[[/link]], the same man had said that Czech workers must be given enough “fodder”.\n\nThe method had a name: sugar and the whip. Heydrich did not invent it. In August 1940 [[link:nine-1939]]K. H. Frank[[/link]] had already put it in a memorandum on how to deal with the Czechs.\n\nThe whip came first. On the night of 7 October the Gestapo knocked on doors all over the country and arrested the officials of [[link:call-me-brother-1862]]the Sokol[[/link]], about fifteen hundred people. For eighty years this gymnastics society had taught the Czechs to stand up straight, and its people really were helping the resistance. The society was dissolved and its property seized. [[b]]Of the Sokol members held in Auschwitz, almost nine in ten died.[[/b]] The German security service wrote in a report:\n\n[[quote:0]]\n\nThen it was the butchers’ turn. There was no meat in the shops, and nobody could afford it on the black market. The courts martial sentenced dozens of butchers, greengrocers and innkeepers to death, and the papers said it was their fault that people were hungry. Some of the hungry agreed.\n\nHeydrich reported to Hitler:\n\n[[quote:1]]\n\nAnd so came the sugar.\n\nThe factory canteens were to serve a hot soup every day, without ration coupons. The arms works had in fact suggested it the year before, and the order had been given in August. He only changed the date.\n\nThose who did heavy work received a little more fat. That had been negotiated while his predecessor was still in office.\n\nMeat seized on the black market was to go to the factory canteens, and the papers made a great deal of it. The German armaments office then sent the factories a circular:\n\n[[quote:2]]\n\nAnd there were the shoes. At the Castle he promised the workers two hundred thousand pairs of work shoes, free of charge. [[b]]The papers said thank you in advance.[[/b]]\n\nFor some weeks there really was a little more food, and more cigarettes. By the next spring there was too little again. A Czech historian later said that a sober look at the evidence had found no sugar, only a life that kept getting worse.\n\nHitler was blunter about why the Czechs would work. On 25 January 1942 he said over lunch:\n\n[[quote:3]]\n\nWith music Heydrich was truly generous. On 16 October the Rudolfinum, [[link:now-everyone-is-here-1920]]where parliament had once sat[[/link]], reopened as a hall for the Germans. The orchestra played Beethoven, and he gave a speech on German art. On the same day a train left Prague for Łódź in Poland. There were a thousand Jews on board.\n\nOn 19 November he went to St Vitus Cathedral to look at the crown. [[link:the-crown-comes-home-1791]]Since 1791[[/link]] the keys to it had been shared among seven people, and with one missing the door would not open. That day President Hácha had all seven. He said:\n\n[[quote:4]]\n\nHeydrich kept four. The other three he gave back to Hácha.\n\nIt looked very polite. [[b]]But from that day on, if the Czechs wanted to see their own crown, they had to ask him first.[[/b]]",
+      "cz": "24. října 1941 přišli na Pražský hrad neobvyklí hosté: dělníci z továren. [[b]]Heydrich[[/b]] si s každým potřásl rukou, chodil od stolu ke stolu a ptal se, co je v práci trápí.\n\nŽádné úřední prohlášení nevyšlo a pro tisk se nefotografovalo, aby to nevypadalo nastrojeně. Odborářské noviny zato nešetřily chválou. Kdy za dvacet let republiky někdo přijal na Hradě dělníky?\n\nO tři týdny dřív, [[link:the-butcher-arrives-1941]]za zavřenými dveřmi Černínského paláce[[/link]], tentýž muž řekl, že se českým dělníkům musí dát dost „žrádla“.\n\nTa metoda měla jméno: cukr a bič. Heydrich ji nevymyslel. Už v srpnu 1940 ji [[link:nine-1939]]K. H. Frank[[/link]] zapsal do pamětního spisu o tom, jak naložit s Čechy.\n\nNejdřív přišel bič. V noci na 8. října klepalo gestapo na dveře po celé zemi a zatýkalo činovníky [[link:call-me-brother-1862]]Sokola[[/link]], celkem asi patnáct set lidí. Osmdesát let učil tento tělocvičný spolek Čechy stát zpříma a jeho lidé odboji opravdu pomáhali. Spolek byl rozpuštěn a jeho majetek zabaven. [[b]]Ze sokolů vězněných v Osvětimi zemřelo téměř devět z deseti.[[/b]] Německá bezpečnostní služba napsala ve zprávě:\n\n[[quote:0]]\n\nPotom přišli na řadu řezníci. V obchodech maso nebylo a na černém trhu na ně lidé neměli. Stanné soudy poslaly na smrt desítky řezníků, zelinářů a hospodských a noviny psaly, že za hlad můžou oni. Někteří z hladových s tím souhlasili.\n\nHeydrich hlásil Hitlerovi:\n\n[[quote:1]]\n\nA tak přišel cukr.\n\nZávodní kuchyně měly denně vařit teplou polévku bez lístků. Zbrojovky to ve skutečnosti navrhovaly už rok předtím a příkaz padl v srpnu. On jen změnil datum.\n\nKdo těžce pracoval, dostal o něco víc tuku. To se dojednalo ještě za jeho předchůdce.\n\nMaso zabavené na černém trhu mělo jít do závodních kuchyní a noviny o tom psaly ve velkém. Německá zbrojní inspekce pak rozeslala továrnám oběžník:\n\n[[quote:2]]\n\nA pak ty boty. Na Hradě slíbil dělníkům dvě stě tisíc párů pracovní obuvi, zadarmo. [[b]]Noviny poděkovaly předem.[[/b]]\n\nNěkolik týdnů bylo jídla i cigaret opravdu o něco víc. Na jaře už zase chybělo. Jeden český historik později řekl, že střízlivý rozbor žádný cukr nenašel, jen život, který se dál zhoršoval.\n\nHitler to, proč budou Češi pracovat, řekl bez obalu. 25. ledna 1942 řekl u oběda:\n\n[[quote:3]]\n\nNa hudbu byl Heydrich štědrý doopravdy. 16. října se znovu otevřelo Rudolfinum, [[link:now-everyone-is-here-1920]]kde dřív zasedal parlament[[/link]]. Teď mělo sloužit Němcům. Hrál se Beethoven a on řečnil o německém umění. Téhož dne odjel z Prahy vlak do polské Lodže. Vezl tisíc Židů.\n\n19. listopadu se šel do katedrály svatého Víta podívat na korunu. [[link:the-crown-comes-home-1791]]Od roku 1791[[/link]] mělo klíče od ní sedm lidí, každý jeden, a když jediný chyběl, dveře se neotevřely. Toho dne měl všech sedm prezident Hácha. Řekl:\n\n[[quote:4]]\n\nHeydrich si čtyři nechal. Zbylé tři Háchovi vrátil.\n\nVypadalo to velmi zdvořile. [[b]]Jenže od toho dne se Češi museli ptát jeho, když chtěli vidět vlastní korunu.[[/b]]",
+      "de": "Am 24. Oktober 1941 kamen ungewöhnliche Gäste auf die Prager Burg: Arbeiter aus den Fabriken. [[b]]Heydrich[[/b]] gab jedem die Hand, ging von Tisch zu Tisch und fragte, welche Sorgen es in den Betrieben gebe.\n\nEine amtliche Mitteilung gab es nicht, und für die Presse wurde nicht fotografiert, damit es nicht gestellt aussah. Die Gewerkschaftsblätter lobten es dafür umso lauter. Wann waren in zwanzig Jahren Republik je Arbeiter auf der Burg empfangen worden?\n\nDrei Wochen zuvor, [[link:the-butcher-arrives-1941]]hinter verschlossenen Türen im Palais Czernin[[/link]], hatte derselbe Mann gesagt, man müsse den tschechischen Arbeitern genug „Fressen“ geben.\n\nDie Methode hatte einen Namen: Zuckerbrot und Peitsche. Erfunden hatte Heydrich sie nicht. Schon im August 1940 hatte [[link:nine-1939]]K. H. Frank[[/link]] sie in eine Denkschrift über den Umgang mit den Tschechen geschrieben.\n\nZuerst kam die Peitsche. In der Nacht zum 8. Oktober klopfte die Gestapo im ganzen Land an die Türen und verhaftete die Funktionäre des [[link:call-me-brother-1862]]Sokol[[/link]], etwa fünfzehnhundert Menschen. Achtzig Jahre lang hatte dieser Turnverein den Tschechen beigebracht, aufrecht zu stehen, und seine Leute halfen tatsächlich dem Widerstand. Der Verein wurde aufgelöst, sein Vermögen beschlagnahmt. [[b]]Von den Sokol-Mitgliedern, die in Auschwitz gefangen waren, starben fast neun von zehn.[[/b]] Der deutsche Sicherheitsdienst schrieb in einem Bericht:\n\n[[quote:0]]\n\nDann waren die Fleischer an der Reihe. In den Läden gab es kein Fleisch, und auf dem Schwarzmarkt konnte es kaum jemand bezahlen. Die Standgerichte verurteilten Dutzende Fleischer, Gemüsehändler und Gastwirte zum Tode, und die Zeitungen schrieben, sie seien schuld am Hunger. Manche der Hungrigen gaben ihnen recht.\n\nHeydrich berichtete Hitler:\n\n[[quote:1]]\n\nUnd so kam das Zuckerbrot.\n\nDie Werksküchen sollten täglich eine warme Suppe ausgeben, ohne Marken. Vorgeschlagen hatten das die Rüstungsbetriebe schon im Jahr davor, und angeordnet war es seit August. Er änderte nur das Datum.\n\nWer schwer arbeitete, bekam etwas mehr Fett. Ausgehandelt worden war das noch unter seinem Vorgänger.\n\nDas auf dem Schwarzmarkt beschlagnahmte Fleisch sollte in die Werksküchen kommen, und die Zeitungen berichteten groß darüber. Danach schickte die deutsche Rüstungsinspektion den Betrieben ein Rundschreiben:\n\n[[quote:2]]\n\nUnd dann die Schuhe. Auf der Burg versprach er den Arbeitern zweihunderttausend Paar Arbeitsschuhe, umsonst. [[b]]Die Zeitungen bedankten sich schon im Voraus.[[/b]]\n\nEinige Wochen lang gab es wirklich etwas mehr zu essen und mehr Zigaretten. Im nächsten Frühjahr fehlte es wieder. Ein tschechischer Historiker sagte später, die nüchterne Untersuchung habe kein Zuckerbrot gefunden, nur ein Leben, das immer schlechter wurde.\n\nWarum die Tschechen arbeiten würden, sagte Hitler unverblümter. Am 25. Januar 1942 sagte er beim Mittagessen:\n\n[[quote:3]]\n\nBei der Musik war Heydrich wirklich großzügig. Am 16. Oktober wurde das Rudolfinum, [[link:now-everyone-is-here-1920]]in dem einst das Parlament getagt hatte[[/link]], als Haus für die Deutschen wiedereröffnet. Man spielte Beethoven, und er hielt eine Rede über deutsche Kunst. Am selben Tag verließ ein Zug Prag in Richtung Łódź in Polen. Darin saßen tausend Juden.\n\nAm 19. November ging er in den Veitsdom, um sich die Krone anzusehen. [[link:the-crown-comes-home-1791]]Seit 1791[[/link]] waren die Schlüssel auf sieben Menschen verteilt, und fehlte einer, ging die Tür nicht auf. An diesem Tag hatte Präsident Hácha alle sieben. Er sagte:\n\n[[quote:4]]\n\nVier behielt Heydrich. Die anderen drei gab er Hácha zurück.\n\nEs sah sehr höflich aus. [[b]]Nur mussten die Tschechen von diesem Tag an ihn fragen, wenn sie ihre eigene Krone sehen wollten.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The effect of dissolving the Sokol societies and arresting many of their officials shows what an important part the Sokol played in all of Czech life, and how deeply it was rooted in the Czech people.",
+          "cz": "Účinek rozpuštění sokolských spolků a zatčení mnohých funkcionářů ukazuje, jak významnou roli hrál Sokol ve veškerém českém životě a jak hluboko byl zakotven v českém národě.",
+          "zh": "解散索科尔、逮捕许多干部以后的反应说明，索科尔在捷克人的全部生活里有多重要，在捷克民族中扎根有多深。",
+          "de": "Die Wirkung der Auflösung der Sokolvereine und der Verhaftung vieler Funktionäre zeigt, welch bedeutende Rolle der Sokol im gesamten tschechischen Leben spielte und wie tief er im tschechischen Volk verwurzelt war."
+        },
+        "attribution": {
+          "en": "Report of the German security service (SD), November 1941",
+          "cz": "Zpráva německé bezpečnostní služby (SD), listopad 1941",
+          "zh": "德国保安处的报告，1941年11月",
+          "de": "Bericht des Sicherheitsdienstes (SD), November 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "The Czech workers have taken the liquidation of the conspirators quite calmly. What matters most to them is that they have work and bread. The only general complaints are about the small fat ration.",
+          "cz": "Čeští dělníci přijali likvidaci spiklenců celkem klidně. Pro ně je nejdůležitější, že mají práci a chléb. Obecné jsou jen stížnosti o malém přídělu tuků.",
+          "zh": "对于清除密谋分子，捷克工人的反应相当平静。对他们来说，最要紧的是有活干、有面包吃。普遍的抱怨只有一个：油脂配给太少。",
+          "de": "Die tschechischen Arbeiter haben die Liquidierung der Verschwörer ziemlich ruhig aufgenommen. Für sie ist das Wichtigste, dass sie Arbeit und Brot haben. Allgemein klagt man nur über die geringe Fettzuteilung."
+        },
+        "attribution": {
+          "en": "Heydrich to Hitler, early October 1941",
+          "cz": "Heydrich Hitlerovi, začátek října 1941",
+          "zh": "海德里希向希特勒汇报，1941年10月初",
+          "de": "Heydrich an Hitler, Anfang Oktober 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Applications for allocations from the confiscated stocks are not to be made.",
+          "cz": "Od žádostí o příděl ze zabavených zásob je třeba upustit.",
+          "zh": "请勿申请分配没收来的存货。",
+          "de": "Von Anträgen auf Zuteilung aus den beschlagnahmten Beständen ist abzusehen."
+        },
+        "attribution": {
+          "en": "Armaments Inspectorate in Prague, circular to the arms factories",
+          "cz": "Zbrojní inspekce v Praze, oběžník zbrojním podnikům",
+          "zh": "布拉格军备监察处给各军工厂的通知",
+          "de": "Rüstungsinspektion in Prag, Rundschreiben an die Rüstungsbetriebe"
+        }
+      },
+      {
+        "text": {
+          "en": "Of all the Slavs the Czech is the most dangerous, because he is hard-working. … They will work now, because they know that we are merciless and brutal.",
+          "cz": "Čech je ze všech Slovanů nejnebezpečnější, protože je pracovitý. … Teď budou pracovat, protože vědí, že jsme nemilosrdní a brutální.",
+          "zh": "所有斯拉夫人里，捷克人最危险，因为他勤劳。……他们现在会干活的，因为他们知道，我们冷酷无情，心狠手辣。",
+          "de": "Der Tscheche ist von allen Slawen der gefährlichste, weil er fleißig ist. … Sie werden jetzt arbeiten, weil sie wissen, daß wir unbarmherzig und brutal sind."
+        },
+        "attribution": {
+          "en": "Adolf Hitler, 25 January 1942, noted down by Heinrich Heim",
+          "cz": "Adolf Hitler, 25. ledna 1942, zapsal Heinrich Heim",
+          "zh": "阿道夫·希特勒，1942年1月25日，海因里希·海姆记录",
+          "de": "Adolf Hitler, 25. Januar 1942, aufgezeichnet von Heinrich Heim"
+        }
+      },
+      {
+        "text": {
+          "en": "The crown jewels … are symbols of the loyalty of Bohemia and Moravia to the Reich.",
+          "cz": "Korunovační klenoty … jsou symboly věrnosti Čech a Moravy k Říši.",
+          "zh": "王冠珠宝……是波希米亚和摩拉维亚忠于帝国的象征。",
+          "de": "Die Krönungskleinodien … sind Symbole der Treue Böhmens und Mährens zum Reich."
+        },
+        "attribution": {
+          "en": "President Emil Hácha to Heydrich, St Vitus Cathedral, 19 November 1941",
+          "cz": "Prezident Emil Hácha Heydrichovi, katedrála svatého Víta, 19. listopadu 1941",
+          "zh": "总统埃米尔·哈卡对海德里希说，圣维特大教堂，1941年11月19日",
+          "de": "Präsident Emil Hácha zu Heydrich, Veitsdom, 19. November 1941"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "Heydrich received the workers’ delegation here on 24 October 1941",
+          "cz": "24. října 1941 tu Heydrich přijal dělnickou delegaci",
+          "zh": "1941年10月24日，海德里希在这里接见工人代表",
+          "de": "Hier empfing Heydrich am 24. Oktober 1941 die Arbeiterdelegation"
+        }
+      },
+      {
+        "slug": "ernn-palace-1782591056309",
+        "relation": {
+          "en": "Three weeks earlier he had spoken here of “fodder” for the workers",
+          "cz": "O tři týdny dřív tu mluvil o „žrádle“ pro dělníky",
+          "zh": "三个星期前，他在这里说要给工人“喂够食”",
+          "de": "Drei Wochen zuvor sprach er hier vom „Fressen“ für die Arbeiter"
+        }
+      },
+      {
+        "slug": "tyrs-house-1782409888726",
+        "relation": {
+          "en": "The headquarters of the Sokol, seized in October 1941",
+          "cz": "Ústředí Sokola, zabavené v říjnu 1941",
+          "zh": "索科尔的总部，1941年10月被没收",
+          "de": "Die Zentrale des Sokol, im Oktober 1941 beschlagnahmt"
+        }
+      },
+      {
+        "slug": "rudolfinum",
+        "relation": {
+          "en": "Reopened on 16 October 1941 as a concert hall for the Germans",
+          "cz": "16. října 1941 znovu otevřeno jako koncertní síň pro Němce",
+          "zh": "1941年10月16日重新开张，成了德国人的音乐厅",
+          "de": "Am 16. Oktober 1941 als Konzerthaus für die Deutschen wiedereröffnet"
+        }
+      },
+      {
+        "slug": "st-vitus-cathedral",
+        "relation": {
+          "en": "Hácha handed over the keys to the crown jewels here",
+          "cz": "Hácha tu předal klíče od korunovačních klenotů",
+          "zh": "哈卡在这里交出了王冠珠宝的钥匙",
+          "de": "Hier übergab Hácha die Schlüssel zu den Krönungskleinodien"
+        }
+      }
+    ],
+    "images": [
+      "/history/sugar-and-the-whip-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Autumn 1941, a factory canteen in Prague. There is a sweet loaf dusted with sugar in the newspaper, and thin soup in the bowls. Look under the table, and at the poster on the wall outside.",
+        "cz": "Podzim 1941, závodní jídelna v Praze. V novinách je sladká pletenka posypaná cukrem, v talířích řídká polévka. Podívejte se i pod stůl a na vyhlášku venku na zdi.",
+        "zh": "1941年秋天，布拉格一家工厂的食堂。报纸上是撒满糖霜的甜面包，碗里是清汤。再看看桌子底下的鞋，还有窗外墙上的红布告。",
+        "de": "Herbst 1941, eine Werkskantine in Prag. In der Zeitung ein süßer Zopf mit Zucker, in den Schüsseln dünne Suppe. Schauen Sie auch unter den Tisch und auf das Plakat draußen an der Mauer."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bohemian_crown_jewels",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The Crown of St Wenceslas & the Bohemian Crown Jewels",
+          "description": {
+            "en": "The history of the crown behind the seven locks, in English (YouTube, Allan Barton)",
+            "cz": "Historie koruny za sedmi zámky, anglicky (YouTube, Allan Barton)",
+            "zh": "七把锁后面那顶王冠的历史，英语（YouTube，Allan Barton）",
+            "de": "Die Geschichte der Krone hinter den sieben Schlössern, auf Englisch (YouTube, Allan Barton)"
+          },
+          "url": "https://www.youtube.com/watch?v=MVfsVbCZWH8"
+        },
+        {
+          "label": "Akce Sokol",
+          "description": {
+            "en": "The night of 7 October 1941 and the people arrested (Wikipedia, in Czech)",
+            "cz": "Noc ze 7. na 8. října 1941 a zatčení sokolové (Wikipedie)",
+            "zh": "1941年10月7日那一夜和被捕的人（维基百科，捷克语）",
+            "de": "Die Nacht zum 8. Oktober 1941 und die Verhafteten (Wikipedia, auf Tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Akce_Sokol"
+        },
+        {
+          "label": "Heydrichova sociální politika",
+          "description": {
+            "en": "What the workers were promised and what they got (Military History Institute, in Czech)",
+            "cz": "Co dělníkům slíbili a co dostali (Vojenský historický ústav)",
+            "zh": "工人们得到了什么许诺，又拿到了什么（捷克军事历史研究所，捷克语）",
+            "de": "Was man den Arbeitern versprach und was sie bekamen (Militärhistorisches Institut, auf Tschechisch)"
+          },
+          "url": "https://www.vhu.cz/heydrichova-socialni-politika-potrebuji-v-tomto-prostoru-klid/"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "princesses-with-a-golden-star-1941",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.78,
+    "year": {
+      "en": "1941",
+      "cz": "1941",
+      "zh": "1941年",
+      "de": "1941"
+    },
+    "title": {
+      "en": "Princesses with a Golden Star",
+      "cz": "Princezny se zlatou hvězdou",
+      "zh": "戴金星星的公主",
+      "de": "Prinzessinnen mit dem goldenen Stern"
+    },
+    "hookLine": {
+      "en": "September 1941. Two girls on a tram are afraid that somebody will say something. Then a gentleman does.",
+      "cz": "Září 1941. Dvě dívky v tramvaji se bojí, že někdo něco řekne. A jeden pán promluví.",
+      "zh": "1941年9月，电车上的两个女孩，很怕有人开口。一位先生开口了。",
+      "de": "September 1941. Zwei Mädchen in der Straßenbahn fürchten, dass jemand etwas sagt. Dann spricht ein Herr."
+    },
+    "summary": {
+      "zh": "1941年9月，布拉格。两个女孩站在电车车尾，因为犹太人[[link:the-day-will-come-1940]]不准坐到前面去[[/link]]。迪塔十二岁，这是她头一回这样出门：她和朋友的胸前，各缝着一颗巴掌大的黄星，六个角，中间印着一个德语词，Jude，犹太人。她怕车上的人会说什么。\n\n一位先生看了看她们，然后大声说话，好让全车人都听见：\n\n[[quote:0]]\n\n车上的人微笑起来。捷克人都知道这个童话，[[link:the-woman-on-the-five-hundred-1862]]鲍日娜·聂姆佐娃[[/link]]写过它：有一位公主，额上有一颗金星。\n\n这颗星不是金的。签下命令的是[[link:the-butcher-arrives-1941]]海德里希[[/link]]，那是9月1日，他还没来布拉格。从9月19日起，犹太人满了六岁，不戴星就不准上街。\n\n那天早上有雾。十三岁的佩特·金兹去上学，一路数着戴星的人。他在日记里管他们叫“警长”。他数到六十九个，妈妈数到一百多个。\n\n[[link:winter-in-prague-1938]]从扎泰茨逃来的艾娃[[/link]]，这时二十岁了。早上七点半，她戴着星去上班。路上的人有的当作没看见，有的对她笑一笑。车间里的人都很吃惊，原来她是犹太人。她在日记里写道：\n\n[[quote:1]]\n\n摩拉维亚有一家巧克力厂，一些不是犹太人的工人，那天自己也戴着星来上班。\n\n德国人早就防着这个。[[link:nine-1939]]弗兰克[[/link]]两天前下过指示：捷克人里有很多人对犹太人友好，所以这道命令在这里要执行得格外严。\n\n童话里，公主有一件老鼠皮做的斗篷。遇到危险的时候，她披上它，遮住星星，谁也认不出她。\n\n[[b]]在布拉格，不让人看见星星，是要被告发的。[[/b]]\n\n9月底，警察局收到一封信。写信的女士说，她有义务报告，有个叫玛丽·埃克斯坦诺娃的人是犹太人，头发染成了金色，看不出来：\n\n[[quote:2]]\n\n她署了名，又添上一句：“我同时也报告盖世太保。”\n\n10月4日早上，玛丽被抓了。她对警察说，咖啡馆和电影院她都没有去。她的丈夫五月刚去世，她在服丧。\n\n这时候，海德里希已经关闭了所有的犹太会堂。他还下令，捷克人要是公开对犹太人表示友好，也抓起来。\n\n打招呼的人少了。安娜和佩特同岁，从小见到认识的太太，都要问好。现在妈妈告诉她，没戴星的人，别跟他们打招呼，他们不准同你说话。认识妈妈的人，有的照样问好，有的像没看见她，有的走到马路对面去了。[[b]]安娜后来说，那不是恨，是怕。[[/b]]\n\n托曼十二岁。他一直想，我就是个捷克孩子，谁看得出来呢？他照样去看电影。要戴星了，他哭了一场。妈妈带他去看牙，把这件事讲给牙医听。牙医也是犹太人。他对托曼说：\n\n[[quote:3]]",
+      "en": "Prague, September 1941. Two girls were standing at the back of a tram, because Jews were [[link:the-day-will-come-1940]]not allowed to sit further forward[[/link]]. Dita was twelve, and it was the first time she had gone out like this. She and her friend each had a yellow star sewn to the chest, as big as a palm, with six points and a German word in the middle: Jude, Jew. She was afraid of what people would say.\n\nA gentleman looked at them. Then he spoke up, so that the whole tram could hear:\n\n[[quote:0]]\n\nPeople began to smile. Every Czech knows the fairy tale, and [[link:the-woman-on-the-five-hundred-1862]]Božena Němcová[[/link]] wrote it down: there was once a princess with a golden star on her forehead.\n\nThis star was not made of gold. The order had been signed by [[link:the-butcher-arrives-1941]]Heydrich[[/link]] on 1 September, before he ever came to Prague. From 19 September no Jew over the age of six could go out in the street without the star.\n\nThat morning there was fog. Petr Ginz, thirteen, walked to school and counted the people with stars. In his diary he called them “sheriffs”. He got to sixty-nine. His mother counted more than a hundred.\n\n[[link:winter-in-prague-1938]]Eva, who had fled from Žatec[[/link]], was twenty by now. At half past seven she went to work with the star on. Some people in the street acted as if they had not seen it, others smiled at her. In the workshop everyone was surprised that she was Jewish. She wrote in her diary:\n\n[[quote:1]]\n\nAt a chocolate factory in Moravia, some of the workers who were not Jewish came to work that day wearing stars of their own.\n\nThe Germans had been expecting something like this. Two days earlier [[link:nine-1939]]K. H. Frank[[/link]] had given instructions: many Czechs were friendly towards Jews, and so the order had to be enforced here with special strictness.\n\nIn the fairy tale the princess has a cloak made of mouse skins. When she is in danger she puts it on, it covers the star, and nobody knows who she is.\n\n[[b]]In Prague, if your star could not be seen, somebody might report you.[[/b]]\n\nAt the end of September a letter reached the police. The lady who wrote it felt it was her duty to report that a certain Marie Ecksteinová was Jewish. Her hair was dyed blonde, and one could not tell:\n\n[[quote:2]]\n\nShe signed her name, and added: “I am reporting this to the Gestapo at the same time.”\n\nOn the morning of 4 October Marie was arrested. She told the police that she had not been to any café or cinema. Her husband had died in May, and she was in mourning.\n\nBy then Heydrich had closed all the synagogues. He had also ordered that Czechs who showed friendship towards Jews in public were to be locked up.\n\nFewer people said hello. Anna was the same age as Petr, and she had been brought up to greet every lady she knew. Now her mother told her not to greet anyone without a star, because they were not allowed to talk to her. Of the people who knew her mother, some still said hello, some looked through her, and some crossed to the other side of the street. [[b]]It was not hatred, Anna said later. It was fear.[[/b]]\n\nToman was twelve. He had always thought: I am a Czech boy, who could tell? And he went on going to the cinema. When he had to wear the star, he cried. His mother took him to the dentist and told him about it. The dentist was Jewish too. He said to Toman:\n\n[[quote:3]]",
+      "cz": "Praha, září 1941. Vzadu v tramvaji stály dvě dívky, protože [[link:the-day-will-come-1940]]dopředu Židé nesměli[[/link]]. Ditě bylo dvanáct a takhle vyšla ven poprvé: ona i kamarádka měly na prsou přišitou žlutou hvězdu velkou jako dlaň, šesticípou, a uprostřed německé slovo Jude, Žid. Bála se, co na to lidé řeknou.\n\nJeden pán se na ně podíval. A pak promluvil nahlas, aby to slyšela celá tramvaj:\n\n[[quote:0]]\n\nLidé se začali usmívat. Tu pohádku zná každý, napsala ji [[link:the-woman-on-the-five-hundred-1862]]Božena Němcová[[/link]]: byla jednou jedna princezna a ta měla na čele zlatou hvězdu.\n\nTahle hvězda zlatá nebyla. Nařízení podepsal [[link:the-butcher-arrives-1941]]Heydrich[[/link]] 1. září, ještě než přišel do Prahy. Od 19. září nesměl žádný Žid starší šesti let na ulici bez hvězdy.\n\nTo ráno byla mlha. Třináctiletý Petr Ginz šel do školy a cestou počítal lidi s hvězdou. V deníku jim říkal „šerifové“. Napočítal jich šedesát devět, maminka přes sto.\n\n[[link:winter-in-prague-1938]]Evě, která utekla ze Žatce[[/link]], už bylo dvacet. V půl osmé ráno šla s hvězdou do práce. Někteří lidé na ulici dělali, že nic nevidí, jiní se na ni usmáli. V dílně se všichni divili, že je Židovka. Do deníku si napsala:\n\n[[quote:1]]\n\nV jedné čokoládovně na Moravě přišla toho dne část nežidovských dělníků do práce také s hvězdou.\n\nNěmci s něčím takovým počítali. [[link:nine-1939]]K. H. Frank[[/link]] vydal o dva dny dřív pokyn: značná část Čechů se k Židům chová přátelsky, a proto se tu nařízení musí prosazovat zvlášť přísně.\n\nV pohádce má princezna plášť z myších kožíšků. Když jí hrozí nebezpečí, oblékne si ho, zakryje hvězdu a nikdo ji nepozná.\n\n[[b]]V Praze člověka bez viditelné hvězdy mohl někdo udat.[[/b]]\n\nKoncem září přišel na policii dopis. Pisatelka považovala za svou povinnost oznámit, že jistá Marie Ecksteinová je Židovka. Je prý odbarvená blondýna a nevypadá na to:\n\n[[quote:2]]\n\nPodepsala se a připojila ještě větu: „Současně podávám hlášení gestapu.“\n\n4. října ráno Marii zatkli. Policii řekla, že do žádných kaváren ani kin nechodí. V květnu jí zemřel muž a drží smutek.\n\nTou dobou už Heydrich dal zavřít všechny synagogy. Nařídil také zavírat Čechy, kteří dávali přátelství k Židům veřejně najevo.\n\nLidí, kteří zdravili, ubývalo. Anna byla stejně stará jako Petr a odmala ji učili pozdravit každou známou paní. Teď jí maminka řekla, ať nezdraví nikoho, kdo nemá hvězdu, protože se s ní nesmí bavit. Někteří známí maminku zdravili dál, někteří jako by ji neviděli a někteří přešli na druhý chodník. [[b]]Nebyla to nenávist, řekla Anna později. Byl to strach.[[/b]]\n\nTomanovi bylo dvanáct. Vždycky si říkal: jsem český kluk, kdo by to na mně poznal? A chodil dál do biografu. Když si měl vzít hvězdu, rozplakal se. Maminka ho vzala k zubaři a vyprávěla mu o tom. Zubař byl také Žid. Řekl Tomanovi:\n\n[[quote:3]]",
+      "de": "Prag, September 1941. Hinten in einer Straßenbahn standen zwei Mädchen, denn [[link:the-day-will-come-1940]]weiter vorn durften Juden nicht sitzen[[/link]]. Dita war zwölf, und zum ersten Mal ging sie so aus dem Haus: Sie und ihre Freundin trugen auf der Brust einen aufgenähten gelben Stern, groß wie eine Handfläche, mit sechs Zacken und dem Wort Jude in der Mitte. Sie hatte Angst, was die Leute sagen würden.\n\nEin Herr sah die beiden an. Dann sprach er so laut, dass es der ganze Wagen hörte:\n\n[[quote:0]]\n\nDie Leute begannen zu lächeln. Das Märchen kennt in Böhmen jedes Kind, [[link:the-woman-on-the-five-hundred-1862]]Božena Němcová[[/link]] hat es aufgeschrieben: Es war einmal eine Prinzessin, die hatte einen goldenen Stern auf der Stirn.\n\nDieser Stern war nicht aus Gold. Unterschrieben hatte die Verordnung [[link:the-butcher-arrives-1941]]Heydrich[[/link]] am 1. September, noch bevor er nach Prag kam. Vom 19. September an durfte kein Jude über sechs Jahre ohne den Stern auf die Straße.\n\nAn jenem Morgen war es neblig. Der dreizehnjährige Petr Ginz ging zur Schule und zählte unterwegs die Menschen mit Stern. In seinem Tagebuch nannte er sie „Sheriffs“. Er kam auf neunundsechzig, seine Mutter auf mehr als hundert.\n\n[[link:winter-in-prague-1938]]Eva, die aus Saaz geflohen war[[/link]], war inzwischen zwanzig. Um halb acht ging sie mit dem Stern zur Arbeit. Manche Leute auf der Straße taten, als sähen sie nichts, andere lächelten ihr zu. In der Werkstatt wunderten sich alle, dass sie Jüdin war. In ihr Tagebuch schrieb sie:\n\n[[quote:1]]\n\nIn einer Schokoladenfabrik in Mähren kam an diesem Tag ein Teil der nichtjüdischen Arbeiter ebenfalls mit einem Stern zur Arbeit.\n\nDie Deutschen hatten mit so etwas gerechnet. Zwei Tage zuvor hatte [[link:nine-1939]]K. H. Frank[[/link]] angewiesen: Ein großer Teil der Tschechen sei den Juden freundlich gesinnt, deshalb müsse die Verordnung hier besonders streng durchgesetzt werden.\n\nIm Märchen besitzt die Prinzessin einen Mantel aus Mäusefellen. In der Gefahr zieht sie ihn über, er verdeckt den Stern, und niemand erkennt sie.\n\n[[b]]Wessen Stern in Prag nicht zu sehen war, der konnte angezeigt werden.[[/b]]\n\nEnde September traf bei der Polizei ein Brief ein. Die Schreiberin hielt es für ihre Pflicht zu melden, dass eine gewisse Marie Ecksteinová Jüdin sei. Sie habe blond gefärbtes Haar, und man sehe es ihr nicht an:\n\n[[quote:2]]\n\nSie unterschrieb mit ihrem Namen und fügte hinzu: „Gleichzeitig erstatte ich Meldung bei der Gestapo.“\n\nAm Morgen des 4. Oktober wurde Marie verhaftet. Sie sagte der Polizei, sie gehe in keine Cafés und keine Kinos. Ihr Mann war im Mai gestorben, und sie trug Trauer.\n\nZu dieser Zeit hatte Heydrich schon alle Synagogen schließen lassen. Er hatte auch befohlen, Tschechen einzusperren, die öffentlich Freundschaft mit Juden zeigten.\n\nEs grüßten immer weniger. Anna war so alt wie Petr und hatte von klein auf gelernt, jede bekannte Dame zu grüßen. Nun sagte ihr die Mutter, sie solle niemanden grüßen, der keinen Stern trage, denn der dürfe nicht mit ihr sprechen. Von den Bekannten der Mutter grüßten manche weiter, manche sahen durch sie hindurch, und manche wechselten die Straßenseite. [[b]]Hass war das nicht, sagte Anna später. Es war Angst.[[/b]]\n\nToman war zwölf. Er hatte sich immer gedacht: Ich bin ein tschechischer Junge, wer soll es mir ansehen? Und er ging weiter ins Kino. Als er den Stern tragen musste, weinte er. Seine Mutter nahm ihn mit zum Zahnarzt und erzählte davon. Auch der Zahnarzt war Jude. Er sagte zu Toman:\n\n[[quote:3]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Those are two princesses, and they have a golden star.",
+          "cz": "To jsou dvě princezny a mají zlatou hvězdu.",
+          "zh": "这是两位公主，她们有一颗金星星。",
+          "de": "Das sind zwei Prinzessinnen, und sie haben einen goldenen Stern."
+        },
+        "attribution": {
+          "en": "A passenger on a Prague tram, as Dita Krausová remembered him",
+          "cz": "Cestující v pražské tramvaji, jak na něj vzpomínala Dita Krausová",
+          "zh": "布拉格电车上的一位乘客，迪塔·克劳索娃的回忆",
+          "de": "Ein Fahrgast in einer Prager Straßenbahn, nach der Erinnerung von Dita Krausová"
+        }
+      },
+      {
+        "text": {
+          "en": "Many people greet Jews in the street, speak to them, and make the conscious decision to walk side by side with them for a while, which is, of course, an act of provocation against the Germans.",
+          "cz": "Mnoho lidí Židy na ulici zdraví, dává se s nimi do řeči a schválně jde kus cesty vedle nich, což je ovšem provokace vůči Němcům.",
+          "zh": "很多人在街上跟犹太人打招呼，同他们说话，还特意并肩走上一段。这当然是在向德国人挑衅。",
+          "de": "Viele Leute grüßen Juden auf der Straße, sprechen sie an und gehen ganz bewusst ein Stück neben ihnen her, was natürlich eine Provokation gegenüber den Deutschen ist."
+        },
+        "attribution": {
+          "en": "Eva Roubíčková, diary, 19 September 1941",
+          "cz": "Eva Roubíčková, deník, 19. září 1941",
+          "zh": "艾娃·鲁比奇科娃的日记，1941年9月19日",
+          "de": "Eva Roubíčková, Tagebuch, 19. September 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "She does not obey a single one of the Jewish regulations. She goes shopping all day long, she goes to cafés and cinemas … and she does not wear the Jewish badge at all.",
+          "cz": "Nedodržuje ani jedno židovské nařízení. Chodí nakupovat po celý den, chodí do kaváren a biografů … a vůbec nenosí židovský odznak.",
+          "zh": "对犹太人的规定，她一条也不遵守。她整天都去买东西，还上咖啡馆、看电影……犹太人的标记，她根本不戴。",
+          "de": "Sie hält keine einzige der Judenverordnungen ein. Sie geht den ganzen Tag einkaufen, besucht Cafés und Kinos … und trägt das Judenabzeichen überhaupt nicht."
+        },
+        "attribution": {
+          "en": "Letter to the Prague police, September 1941",
+          "cz": "Dopis pražské policii, září 1941",
+          "zh": "写给布拉格警察局的信，1941年9月",
+          "de": "Brief an die Prager Polizei, September 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "My boy, I am afraid you will have more serious reasons to cry.",
+          "cz": "Chlapče, já se obávám, že ještě budeš mít vážnější důvody k pláči.",
+          "zh": "孩子，恐怕以后，你还会有更值得哭的事。",
+          "de": "Junge, ich fürchte, du wirst noch ernstere Gründe zum Weinen haben."
+        },
+        "attribution": {
+          "en": "A Jewish dentist in Prague, as Toman Brod remembered him",
+          "cz": "Židovský zubař v Praze, jak na něj vzpomínal Toman Brod",
+          "zh": "布拉格的一位犹太牙医，托曼·布罗德的回忆",
+          "de": "Ein jüdischer Zahnarzt in Prag, nach der Erinnerung von Toman Brod"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "zidovska-radnice",
+        "relation": {
+          "en": "The Jewish Community, where Marie Ecksteinová had to register in the autumn of 1941",
+          "cz": "Židovská náboženská obec, kde se na podzim 1941 musela přihlásit Marie Ecksteinová",
+          "zh": "犹太社区的所在地。1941年秋天，玛丽·埃克斯坦诺娃被迫到社区登记",
+          "de": "Die Jüdische Gemeinde, bei der sich Marie Ecksteinová im Herbst 1941 melden musste"
+        }
+      },
+      {
+        "slug": "old-new-synagogue-1782601630704",
+        "relation": {
+          "en": "Closed in the autumn of 1941, like all the synagogues",
+          "cz": "Na podzim 1941 zavřená jako všechny synagogy",
+          "zh": "1941年秋天，它和所有的犹太会堂一起被关闭",
+          "de": "Im Herbst 1941 geschlossen wie alle Synagogen"
+        }
+      },
+      {
+        "slug": "jerusalem-synagogue",
+        "relation": {
+          "en": "Closed in the autumn of 1941, like all the synagogues",
+          "cz": "Na podzim 1941 zavřená jako všechny synagogy",
+          "zh": "1941年秋天，它和所有的犹太会堂一起被关闭",
+          "de": "Im Herbst 1941 geschlossen wie alle Synagogen"
+        }
+      }
+    ],
+    "images": [
+      "/history/princesses-with-a-golden-star-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, September 1941. A gentleman takes off his hat to two girls with yellow stars, and the whole tram smiles. Outside it is raining. Soldiers are on patrol, and people walk with their heads down.",
+        "cz": "Praha, září 1941. Starší pán smeká před dvěma dívkami se žlutou hvězdou a celá tramvaj se usmívá. Venku prší, hlídkují vojáci a lidé jdou se sklopenou hlavou.",
+        "zh": "1941年9月，布拉格。一位先生向两个戴黄星的女孩脱帽致意，车里的人都微笑起来。车外下着雨，士兵在巡逻，路上的人低着头走。",
+        "de": "Prag, September 1941. Ein Herr zieht vor zwei Mädchen mit gelbem Stern den Hut, und die ganze Straßenbahn lächelt. Draußen regnet es, Soldaten gehen Streife, und die Leute laufen mit gesenktem Kopf."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yellow_badge",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The yellow star in the Nazi era",
+          "description": {
+            "en": "A short film on the star, in English (YouTube, European Jewish Congress)",
+            "cz": "Krátký film o hvězdě, anglicky (YouTube, Evropský židovský kongres)",
+            "zh": "关于黄星的短片，英语（YouTube，欧洲犹太人大会）",
+            "de": "Kurzer Film über den Stern, auf Englisch (YouTube, Europäischer Jüdischer Kongress)"
+          },
+          "url": "https://www.youtube.com/watch?v=s2-YQ2QnKwQ"
+        },
+        {
+          "label": "O princezně se zlatou hvězdou na čele",
+          "description": {
+            "en": "The fairy tale by Božena Němcová (Wikipedia, in Czech)",
+            "cz": "Pohádka Boženy Němcové (Wikipedie)",
+            "zh": "鲍日娜·聂姆佐娃的童话（维基百科，捷克语）",
+            "de": "Das Märchen von Božena Němcová (Wikipedia, auf Tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/O_princezn%C4%9B_se_zlatou_hv%C4%9Bzdou_na_%C4%8Dele"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-neighbours-taken-away-1941",
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.79,
+    "year": {
+      "en": "1941",
+      "cz": "1941",
+      "zh": "1941年",
+      "de": "1941"
+    },
+    "title": {
+      "en": "The Neighbours Who Were Taken Away",
+      "cz": "Sousedé, které odvezli",
+      "zh": "运走的邻居",
+      "de": "Die Nachbarn, die man fortbrachte"
+    },
+    "hookLine": {
+      "en": "October 1941. A knock at the door in the evening. A few days later a thousand people walk to Bubny station with their luggage.",
+      "cz": "Říjen 1941. Večer někdo zaklepe na dveře. O pár dní později jde tisíc lidí se zavazadly na nádraží Bubny.",
+      "zh": "1941年10月，傍晚有人敲门。几天以后，一千个人带着行李，走向布布尼车站。",
+      "de": "Oktober 1941. Am Abend klopft es an der Tür. Ein paar Tage später gehen tausend Menschen mit ihrem Gepäck zum Bahnhof Bubny."
+    },
+    "summary": {
+      "zh": "1941年10月10日，[[link:princesses-with-a-golden-star-1941]]佩特[[/link]]在日记里记了学校的一件事：隔壁班的埃尔利希要走了，跟着第一批人去波兰，一共五千个犹太人。\n\n同一天，[[link:the-butcher-arrives-1941]]海德里希[[/link]]在布拉格开会，商量的也是这五千人。第二天，他在报告里写道：\n\n[[quote:0]]\n\n从这个月起，犹太人家里一到傍晚，就怕听见敲门声。来的是犹太社区派出的人，送来一张通知：几天后报到，每人可以带五十公斤行李。安娜的姐姐结了婚，这样被叫走的时候，两个人更有希望在一起。\n\n报到的地方在霍莱绍维采，贸易展览宫的对面。那是一片旧的展览木棚，从前展出过收音机，大家叫它“无线电市场”。人们在里面等上几天。长桌后面坐着党卫队的人，钱、首饰和证件都要交到桌上。[[b]]还有家门的钥匙。[[/b]]\n\n10月16日，第一批一千人从那里走到布布尼车站，上了火车。佩特这样写那些离开的人：\n\n[[quote:1]]\n\n到11月3日，这样的火车开了五趟，每趟一千人，都开往被占领的波兰，去罗兹。那里有一个犹太人隔离区，四周是木板和铁丝网，四平方公里里挤着十几万人。一个活下来的人说：\n\n[[quote:2]]\n\n车上有我们认识的名字。\n\n10月21日那趟，有艾丽和她的女儿哈娜。10月31日那趟，有瓦莉和她的丈夫。艾丽和瓦莉，是[[link:the-metamorphosis-1912]]弗朗茨·卡夫卡[[/link]]的妹妹。第二年，姐妹俩都被杀害了。\n\n10月26日那趟，有[[link:under-new-ownership-1939]]长街的皮革商奥斯卡·阿伦德[[/link]]和太太伊尔玛。他们在罗兹熬了两年多，1944年，两个人先后遇害。\n\n[[b]]五千人里，活到战争结束的不到三百。[[/b]]\n\n他们的家，还是走的那天的样子。每个人离开以前，都要把家里的东西填成一张清单，床、椅子、刀叉，连装果酱的玻璃罐也要写上。\n\n一两天后，有人拿着清单上门，一样一样地核对。来的也是犹太人，德国人逼着犹太社区做这件事。东西分好类，运进仓库。长街上有一处，就是今天的Roxy俱乐部，里面放着书、家具、男人的睡袍，还有行李箱。\n\n仓库越开越多，都编了号。10号在长街5号，放的是油画、瓷器、皮大衣、镜子和三角钢琴。\n\n那是奥斯卡·阿伦德的家。",
+      "en": "On 10 October 1941 [[link:princesses-with-a-golden-star-1941]]Petr[[/link]] noted a piece of school news in his diary. Ehrlich from the parallel class was leaving for Poland with the first transport, five thousand Jews in all.\n\nOn the same day [[link:the-butcher-arrives-1941]]Heydrich[[/link]] held a meeting in Prague about the same five thousand people. The next day he wrote in a report:\n\n[[quote:0]]\n\nFrom that month on, Jewish families dreaded a knock at the door in the evening. It was a messenger from the Jewish Community with a summons: report in a few days, fifty kilograms of luggage each. Anna's elder sister got married, so that the two of them would have a better chance of being sent away together.\n\nThe place to report was in Holešovice, across the street from the Trade Fair Palace. It was a group of old wooden exhibition halls where radios had once been shown, and people called it the Radio Market. They waited there for some days. SS men sat behind long tables, and money, jewellery and papers had to be handed over. [[b]]So did the keys to the front door.[[/b]]\n\nOn 16 October the first thousand walked from there to Bubny station and boarded a train. This is how Petr described those who left:\n\n[[quote:1]]\n\nBy 3 November there had been five such trains, with a thousand people on each. They all went to Łódź, in occupied Poland. There was a ghetto there, behind boards and barbed wire, with well over a hundred thousand people crowded into four square kilometres. One man who survived it said:\n\n[[quote:2]]\n\nThere were names on those trains that we know.\n\nOn the train of 21 October were Elli and her daughter Hana. On the train of 31 October were Valli and her husband. Elli and Valli were the sisters of [[link:the-metamorphosis-1912]]Franz Kafka[[/link]]. Both were murdered the following year.\n\nOn the train of 26 October were [[link:under-new-ownership-1939]]Oskar Arend, the leather merchant from Dlouhá Street[[/link]], and his wife Irma. They held out in Łódź for more than two years. In 1944 first she and then he lost their lives in the camps.\n\n[[b]]Of the five thousand, fewer than three hundred lived to see the end of the war.[[/b]]\n\nTheir homes stayed as they had been on the day they left. Before going, everyone had to fill in a list of what was in the flat: beds, chairs, knives and forks, even the jam jars.\n\nA day or two later people came with the list and checked it, item by item. They were Jewish too, because the Germans forced the Jewish Community to do this work. Everything was sorted and taken to storehouses. One of them, in Dlouhá Street, is the Roxy club today. It held books, furniture, men's dressing gowns, and suitcases.\n\nThere were more and more storehouses, and they were given numbers. Number 10 was at 5 Dlouhá Street. It held oil paintings, porcelain, fur coats, mirrors and grand pianos.\n\nIt was Oskar Arend's home.",
+      "cz": "10. října 1941 si [[link:princesses-with-a-golden-star-1941]]Petr[[/link]] zapsal do deníku novinku ze školy: Ehrlich z vedlejší třídy odjíždí s prvním transportem do Polska, celkem pět tisíc Židů.\n\nTýž den se kvůli těm pěti tisícům lidí sešla v Praze porada u [[link:the-butcher-arrives-1941]]Heydricha[[/link]]. Nazítří napsal ve své zprávě:\n\n[[quote:0]]\n\nOd toho měsíce se v židovských rodinách každý večer báli, že někdo zaklepe. Chodil posel z židovské obce a nesl předvolání: za pár dní se dostavit, padesát kilogramů zavazadel na osobu. Annina starší sestra se vdala, aby měli s mužem větší naději, že půjdou do transportu spolu.\n\nHlásit se museli v Holešovicích, naproti Veletržnímu paláci. Stály tam staré dřevěné výstavní pavilony, kde se kdysi předváděla rádia, a říkalo se tomu Radiotrh. Tam se několik dní čekalo. Za dlouhými stoly seděli esesáci a lidé před ně museli položit peníze, šperky a doklady. [[b]]A také klíče od bytu.[[/b]]\n\n16. října odtud první tisícovka došla pěšky na nádraží Bubny a nastoupila do vlaku. O těch, kdo odjížděli, Petr napsal:\n\n[[quote:1]]\n\nDo 3. listopadu vypravili takových vlaků pět, v každém tisíc lidí. Všechny jely do okupovaného Polska, do Lodže. Bylo tam ghetto za prkennou ohradou a ostnatým drátem, na čtyřech čtverečních kilometrech se v něm tísnilo hodně přes sto tisíc lidí. Jeden z těch, kdo přežili, vzpomínal:\n\n[[quote:2]]\n\nV těch vlacích jeli i lidé, které známe jménem.\n\n21. října Elli s dcerou Hanou. 31. října Valli s manželem. Elli a Valli byly sestry [[link:the-metamorphosis-1912]]Franze Kafky[[/link]]. O rok později byly obě zavražděny.\n\n26. října [[link:under-new-ownership-1939]]Oskar Arend, obchodník s kůžemi z Dlouhé[[/link]], a jeho žena Irma. V Lodži vydrželi přes dva roky. V roce 1944 zahynula v táborech nejprve ona a pak i on.\n\n[[b]]Z pěti tisíc lidí se konce války dožilo méně než tři sta.[[/b]]\n\nJejich byty zůstaly tak, jak je ten den opustili. Před odjezdem musel každý sepsat, co v nich je: postele, židle, příbory, i sklenice od zavařenin.\n\nZa den nebo dva přišli lidé se seznamem a kontrolovali kus po kuse. Byli to také Židé, protože Němci k té práci nutili židovskou obec. Věci se roztřídily a odvezly do skladů. V jednom z nich, v Dlouhé ulici, je dnes klub Roxy. Ležely tam knihy, nábytek, pánské župany a kufry.\n\nSkladů přibývalo a dostávaly čísla. Číslo 10 bylo v Dlouhé 5. Byly v něm obrazy, porcelán, kožichy, zrcadla a koncertní křídla.\n\nByl to domov Oskara Arenda.",
+      "de": "Am 10. Oktober 1941 schrieb [[link:princesses-with-a-golden-star-1941]]Petr[[/link]] eine Neuigkeit aus der Schule in sein Tagebuch: Ehrlich aus der Parallelklasse fahre mit dem ersten Transport nach Polen, insgesamt fünftausend Juden.\n\nAm selben Tag hielt [[link:the-butcher-arrives-1941]]Heydrich[[/link]] in Prag eine Besprechung über eben diese fünftausend Menschen ab. Tags darauf schrieb er in einem Bericht:\n\n[[quote:0]]\n\nVon diesem Monat an fürchtete man sich in jüdischen Familien jeden Abend davor, dass es klopfte. Es kam ein Bote der Jüdischen Gemeinde mit der Vorladung: in ein paar Tagen erscheinen, fünfzig Kilogramm Gepäck pro Person. Annas ältere Schwester heiratete, damit sie und ihr Mann eher Aussicht hatten, zusammen fortgeschickt zu werden.\n\nMelden musste man sich in Holešovice, gegenüber dem Messepalast. Dort standen alte Ausstellungshallen aus Holz, in denen man früher Radios gezeigt hatte, und die Leute nannten den Ort Radiomarkt. Da wartete man einige Tage. Hinter langen Tischen saßen SS-Männer, und Geld, Schmuck und Papiere mussten abgegeben werden. [[b]]Und die Schlüssel zur Wohnung.[[/b]]\n\nAm 16. Oktober gingen die ersten Tausend von dort zu Fuß zum Bahnhof Bubny und stiegen in den Zug. Über die, die fortgingen, schrieb Petr:\n\n[[quote:1]]\n\nBis zum 3. November fuhren fünf solche Züge, jeder mit tausend Menschen. Alle fuhren ins besetzte Polen, nach Łódź. Dort gab es ein Ghetto hinter Brettern und Stacheldraht, in dem weit über hunderttausend Menschen auf vier Quadratkilometern zusammengedrängt waren. Einer, der überlebte, erzählte:\n\n[[quote:2]]\n\nIn diesen Zügen saßen auch Menschen, deren Namen wir kennen.\n\nAm 21. Oktober Elli und ihre Tochter Hana. Am 31. Oktober Valli und ihr Mann. Elli und Valli waren die Schwestern von [[link:the-metamorphosis-1912]]Franz Kafka[[/link]]. Beide wurden im folgenden Jahr ermordet.\n\nAm 26. Oktober [[link:under-new-ownership-1939]]Oskar Arend, der Lederhändler aus der Langen Gasse[[/link]], und seine Frau Irma. Mehr als zwei Jahre hielten sie in Łódź durch. 1944 kam in den Lagern zuerst sie und dann er ums Leben.\n\n[[b]]Von den fünftausend erlebten keine dreihundert das Ende des Krieges.[[/b]]\n\nIhre Wohnungen blieben, wie sie am Tag des Abschieds gewesen waren. Vorher hatte jeder aufschreiben müssen, was darin war: Betten, Stühle, Besteck, sogar die Marmeladengläser.\n\nEin oder zwei Tage später kamen Leute mit der Liste und prüften Stück für Stück. Auch sie waren Juden, denn die Deutschen zwangen die Jüdische Gemeinde zu dieser Arbeit. Alles wurde sortiert und in Lager gebracht. Eines davon, in der Langen Gasse, ist heute der Club Roxy. Dort lagen Bücher, Möbel, Herrenschlafröcke und Koffer.\n\nDie Lager wurden immer mehr und bekamen Nummern. Nummer 10 war in der Langen Gasse 5. Dort standen Gemälde, Porzellan, Pelzmäntel, Spiegel und Konzertflügel.\n\nEs war das Zuhause von Oskar Arend."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The first 5,000 Jews will be evacuated to the east after 15 October, by way of Litzmannstadt.",
+          "cz": "Prvních 5000 Židů bude po 15. říjnu evakuováno na východ přes Litzmannstadt.",
+          "zh": "首批5000名犹太人，将在10月15日之后经利茨曼施塔特疏散到东方。",
+          "de": "Die ersten 5000 Juden werden nach dem 15. Oktober über Litzmannstadt nach dem Osten evakuiert."
+        },
+        "attribution": {
+          "en": "Reinhard Heydrich, report of 11 October 1941. Litzmannstadt was the German name for Łódź",
+          "cz": "Reinhard Heydrich, zpráva z 11. října 1941. Litzmannstadt byl německý název Lodže",
+          "zh": "赖因哈德·海德里希的报告，1941年10月11日。利茨曼施塔特是德国人给罗兹起的名字",
+          "de": "Reinhard Heydrich, Bericht vom 11. Oktober 1941. Litzmannstadt hieß Łódź unter der deutschen Besatzung"
+        }
+      },
+      {
+        "text": {
+          "en": "They walked away like galley slaves, with a number on their coats.",
+          "cz": "Odcházeli jako galejníci s číslem na kabátě.",
+          "zh": "他们走的时候像一队苦役犯，大衣上带着号码。",
+          "de": "Sie gingen fort wie Galeerensträflinge, mit einer Nummer am Mantel."
+        },
+        "attribution": {
+          "en": "Petr Ginz, diary, 1941",
+          "cz": "Petr Ginz, deník, 1941",
+          "zh": "佩特·金兹的日记，1941年",
+          "de": "Petr Ginz, Tagebuch, 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "When we had passed through, the gate was closed, for ever, as we were told. … We were lost.",
+          "cz": "Po projití se brána uzavřela, jak nám bylo řečeno, navždy. … Byli jsme ztraceni.",
+          "zh": "我们走进去以后，大门就关上了。他们告诉我们，永远不会再开。……我们完了。",
+          "de": "Als wir hindurchgegangen waren, schloss sich das Tor, für immer, wie man uns sagte. … Wir waren verloren."
+        },
+        "attribution": {
+          "en": "A survivor of the Łódź ghetto, Czech Radio",
+          "cz": "Pamětník z ghetta v Lodži, Český rozhlas",
+          "zh": "罗兹隔离区的一位幸存者，捷克广播电台",
+          "de": "Ein Überlebender des Ghettos Łódź, Tschechischer Rundfunk"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pametni-deska-zidovskych-transportu",
+        "relation": {
+          "en": "It hangs where the wooden halls stood in which people waited for their train",
+          "cz": "Visí v místech, kde stály dřevěné pavilony a lidé tu čekali na vlak",
+          "zh": "它挂的地方，就是当年人们等火车的木棚",
+          "de": "Sie hängt dort, wo die Holzhallen standen, in denen die Menschen auf ihren Zug warteten"
+        }
+      },
+      {
+        "slug": "veletrzni-palace",
+        "relation": {
+          "en": "The wooden halls where people had to report stood across the street",
+          "cz": "Dřevěné pavilony, kam se lidé museli dostavit, stály naproti přes ulici",
+          "zh": "人们报到的木棚，就在它的街对面",
+          "de": "Die Holzhallen, in denen man sich melden musste, standen gegenüber"
+        }
+      },
+      {
+        "slug": "praha-bubny-station",
+        "relation": {
+          "en": "From October to November 1941 five trains left here for Łódź",
+          "cz": "Od října do listopadu 1941 odtud odjelo pět vlaků do Lodže",
+          "zh": "1941年10月到11月，五趟火车从这里开往罗兹",
+          "de": "Von Oktober bis November 1941 fuhren von hier fünf Züge nach Łódź"
+        }
+      },
+      {
+        "slug": "roxy-prague",
+        "relation": {
+          "en": "During the war a storehouse for the belongings of people who had been deported",
+          "cz": "Za války sklad věcí deportovaných lidí",
+          "zh": "战争期间，这里是仓库，存放被运走的人留下的东西",
+          "de": "Im Krieg ein Lager für die Habe der Deportierten"
+        }
+      }
+    ],
+    "images": [
+      "/history/the-neighbours-taken-away-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Bubny station, Prague, October 1941. A long queue waits to board the train under the eyes of soldiers. A father comforts a mother with a newborn baby. A little girl with a teddy bear thinks they are going on a trip.",
+        "cz": "Nádraží Bubny, Praha, říjen 1941. Dlouhá fronta čeká pod dohledem vojáků, až nastoupí do vlaku. Otec utěšuje matku s novorozencem. Holčička s medvídkem si myslí, že jedou na výlet.",
+        "zh": "1941年10月，布拉格布布尼车站。长长的队伍在士兵的看守下等着上车。父亲在安慰抱着新生儿的母亲。抱着玩具熊的小女孩，以为他们要去郊游。",
+        "de": "Bahnhof Bubny, Prag, Oktober 1941. Eine lange Schlange wartet unter den Augen von Soldaten auf das Einsteigen. Ein Vater tröstet eine Mutter mit ihrem Neugeborenen. Ein kleines Mädchen mit Teddybär glaubt, sie machen einen Ausflug."
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/%C5%81%C3%B3d%C5%BA_Ghetto",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "The Lodz Ghetto",
+          "description": {
+            "en": "A short film on the ghetto, in English (YouTube, Yad Vashem)",
+            "cz": "Krátký film o ghettu, anglicky (YouTube, Jad vašem)",
+            "zh": "关于罗兹隔离区的短片，英语（YouTube，以色列犹太大屠杀纪念馆）",
+            "de": "Kurzer Film über das Ghetto, auf Englisch (YouTube, Yad Vashem)"
+          },
+          "url": "https://www.youtube.com/watch?v=WBjfJrmiR7c"
+        },
+        {
+          "label": "Arend Oskar",
+          "description": {
+            "en": "The Arend family and their house in Dlouhá Street (Documentation Centre for Property Transfers)",
+            "cz": "Rodina Arendova a její dům v Dlouhé ulici (Centrum pro dokumentaci majetkových převodů, anglicky)",
+            "zh": "阿伦德一家和他们在长街的房子（捷克战时财产转移文献中心，英语）",
+            "de": "Die Familie Arend und ihr Haus in der Langen Gasse (Dokumentationszentrum für Vermögensübertragungen, auf Englisch)"
+          },
+          "url": "https://www.lootedart.cz/en/arend-oskar/"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "terezin-1941",
+    "images": [
+      "/history/terezin-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1941年12月，特雷津的苏台德军营。奥托·魏斯看着女儿海尔嘉偷偷送来的画：两个孩子和一个雪人。她和妈妈住在另一座军营里，不准见面。",
+        "en": "The Sudeten barracks in Terezín, December 1941. Otto Weiss looks at the picture his daughter Helga has smuggled to him: two children and a snowman. She and her mother are in another barracks, and they are not allowed to meet.",
+        "cz": "Sudetská kasárna v Terezíně, prosinec 1941. Otto Weiss si prohlíží obrázek, který mu tajně poslala dcera Helga: dvě děti a sněhulák. Ona s maminkou bydlí v jiných kasárnách a nesmějí se vídat.",
+        "de": "Die Sudetenkaserne in Theresienstadt, Dezember 1941. Otto Weiss betrachtet das Bild, das ihm seine Tochter Helga heimlich geschickt hat: zwei Kinder und ein Schneemann. Sie und ihre Mutter sind in einer anderen Kaserne, und sie dürfen einander nicht sehen."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.9,
+    "year": {
+      "en": "1941–1942",
+      "cz": "1941–1942",
+      "zh": "1941—1942年",
+      "de": "1941–1942"
+    },
+    "title": {
+      "en": "Terezín",
+      "cz": "Terezín",
+      "zh": "特雷津",
+      "de": "Theresienstadt"
+    },
+    "hookLine": {
+      "en": "November 1941. A fortress town sixty kilometres north of Prague. The first to arrive think they will be home for the weekend.",
+      "cz": "Listopad 1941. Pevnostní město šedesát kilometrů severně od Prahy. První příchozí si myslí, že budou na víkend doma.",
+      "zh": "1941年11月，布拉格以北六十公里的一座要塞小城。第一批到的人，以为周末就能回家。",
+      "de": "November 1941. Eine Festungsstadt sechzig Kilometer nördlich von Prag. Die Ersten, die ankommen, glauben, dass sie am Wochenende wieder zu Hause sind."
+    },
+    "summary": {
+      "zh": "1941年11月24日，清晨五点，342个男人背着背包，来到马萨里克车站。他们大多很年轻，是木匠、电工、泥瓦匠和面包师，都是犹太人。通知上说，这是一趟去干活的车。有人告诉他们，周末可以回家。\n\n火车往北开。下车以后，他们步行走进特雷津，一座十八世纪修的要塞小城。那里有很多空出来的军营。其中一个人后来说：\n\n[[quote:0]]\n\n夜里，他们睡在水泥地上，头枕着背包，天花板往下滴水。[[b]]他们来，是要给后面的人准备住处。[[/b]]\n\n后面的人很快就到了。\n\n海尔嘉·魏索娃刚满十二岁。每人只能带五十公斤，大娃娃放不下，她就挑了一个很小的，放在口袋里。她给娃娃织了毛衣，做了背包，还给了它一个号码：L520，跟她自己的一样。离家那天，她在日记里写道：\n\n[[quote:1]]\n\n他们一家在[[link:the-neighbours-taken-away-1941]]展览宫对面的木棚[[/link]]里等了三天。12月10日一早，一千人冒着雪走去车站。639号是奥托，[[link:those-who-left-1939]]马克斯·布罗德的弟弟[[/link]]。两年前，他们全家的签证没有来得及办。\n\n到了特雷津，男人和女人住进不同的军营，不准见面。海尔嘉画了一张画，孩子们在堆雪人，她想办法送到了爸爸手里。爸爸回了她一句话：\n\n[[quote:2]]\n\n雪人是她在特雷津画的第一张画，也是最后一张真正的孩子的画。从那以后，她画排队领饭的人，画简陋的洗漱间，画躺在担架上的人。\n\n很多人原本以为，来这里还不算最坏。至少没有离开自己的国家，至少不会再被运走。\n\n[[link:princesses-with-a-golden-star-1941]]艾娃[[/link]]也到了特雷津。1942年1月4日，她在日记里写道：\n\n[[quote:3]]\n\n1月9日，第一批一千人从这里被送往里加。[[b]]特雷津不是终点，它是中转站。[[/b]]\n\n第二天，军营的墙边竖起了绞架，九个人被绞死，2月又有七个。有人偷偷给家里写信，说自己一切都好。有人摘下星星，进城买了点东西。有人挨打的时候，抬起胳膊挡住了脸。一些囚犯被叫来看着，好回去讲给别人听。\n\n火车还在一趟一趟地来。到6月底，城里原来的居民都搬走了，整座城成了隔离区。[[b]]到这年年底，保护国的犹太人，每四个里就有三个被送到了这里。[[/b]]\n\n城里没有汽车，给他们用的是旧灵车。死去的人用它拉，行李用它拉，面包也用它拉。有一辆归孩子们用。他们自己拉着车，去运自己吃的面包，车身上写着“青少年关怀”。\n\n海尔嘉照爸爸说的，把它画了下来。",
+      "en": "At five in the morning on 24 November 1941, 342 men with rucksacks came to today's Masaryk Station. Most of them were young. They were carpenters, electricians, bricklayers and bakers, and all of them were Jewish. The summons said that it was a transport of workers. They had been told that they could go home at weekends.\n\nThe train went north. From the station they walked to Terezín, a small fortress town built in the 18th century, full of barracks. One of them said later:\n\n[[quote:0]]\n\nAt night they slept on the concrete floor with their rucksacks under their heads, and water dripped from the ceiling. [[b]]They had come to prepare the place for those who would follow.[[/b]]\n\nThose who followed came soon.\n\nHelga Weissová had just turned twelve. Everyone was allowed fifty kilograms, and her big doll would not fit, so she chose a tiny one that she could carry in her pocket. She knitted it a jumper, made it a rucksack and gave it a number: L520, the same as her own. On the day they left home she wrote in her diary:\n\n[[quote:1]]\n\nThe family waited for three days in [[link:the-neighbours-taken-away-1941]]the wooden halls opposite the Trade Fair Palace[[/link]]. Early on 10 December a thousand people walked to the station in the snow. Number 639 was Otto, [[link:those-who-left-1939]]Max Brod's brother[[/link]]. Two years earlier there had been no time left to get visas for his family.\n\nIn Terezín men and women were put in separate barracks and were not allowed to meet. Helga drew a picture of children building a snowman and found a way to send it to her father. He sent back one sentence:\n\n[[quote:2]]\n\nThe snowman was the first picture she drew in Terezín, and the last one that was truly a child’s. From then on she drew people queuing for food, the bare washroom, people lying on stretchers.\n\nMany people had thought that this place was not the worst that could happen. At least they had not left their own country. At least they would not be sent any further.\n\n[[link:princesses-with-a-golden-star-1941]]Eva[[/link]] was in Terezín now too. On 4 January 1942 she wrote in her diary:\n\n[[quote:3]]\n\nOn 9 January the first thousand people were sent from here to Riga. [[b]]Terezín was not the end of the journey. It was a place to change trains.[[/b]]\n\nThe next day a gallows stood by the barracks wall. Nine men were hanged, and in February seven more. Some had secretly written to their families that they were well. One had taken off his star to buy something in the town. One had raised an arm to protect his face while he was being beaten. Some of the prisoners were made to watch, so that they would tell the others.\n\nThe trains kept coming. By the end of June the townspeople had been moved out, and the whole town was a ghetto. [[b]]By the end of that year three out of every four Jews in the Protectorate had been sent here.[[/b]]\n\nThere were no cars in the town. The prisoners were given old hearses. They carried the dead on them, and luggage, and bread. One was for the children. They pulled it themselves to fetch their own bread, and on its side were the words “Youth Welfare”.\n\nHelga did as her father had told her, and drew it.",
+      "cz": "24. listopadu 1941 v pět hodin ráno se na dnešním Masarykově nádraží sešlo 342 mužů s batohy. Většinou to byli mladí lidé, tesaři, elektrikáři, zedníci a pekaři, a všichni byli Židé. V předvolání stálo, že jde o dělnický transport. Slyšeli, že na víkendy budou moci domů.\n\nVlak jel na sever. Z nádraží šli pěšky do Terezína, malého pevnostního města z 18. století, plného kasáren. Jeden z nich později vyprávěl:\n\n[[quote:0]]\n\nV noci spali na betonové podlaze s batohem pod hlavou a ze stropu kapala voda. [[b]]Přijeli, aby připravili místo pro ty, kdo přijdou po nich.[[/b]]\n\nA ti přišli brzy.\n\nHelze Weissové bylo právě dvanáct. Každý směl mít padesát kilogramů a velká panenka by se nevešla, a tak si vybrala docela malinkou, do kapsy. Upletla jí svetr, udělala jí batoh a dala jí číslo: L520, stejné, jako měla sama. V den, kdy odcházeli z domova, si zapsala do deníku:\n\n[[quote:1]]\n\nRodina čekala tři dny v [[link:the-neighbours-taken-away-1941]]dřevěných pavilonech naproti Veletržnímu paláci[[/link]]. 10. prosince brzy ráno šla tisícovka lidí ve sněhu na nádraží. Číslo 639 měl Otto, [[link:those-who-left-1939]]bratr Maxe Broda[[/link]]. O dva roky dřív už se pro jeho rodinu nestihla vyřídit víza.\n\nV Terezíně dali muže a ženy do různých kasáren a nesměli se vídat. Helga nakreslila děti, jak stavějí sněhuláka, a našla způsob, jak obrázek poslat tatínkovi. Odpověděl jí jedinou větou:\n\n[[quote:2]]\n\nSněhulák byl první obrázek, který v Terezíně nakreslila, a poslední opravdu dětský. Od té doby kreslila lidi ve frontě na jídlo, holou umývárnu, lidi na nosítkách.\n\nMnozí si do té doby mysleli, že Terezín není to nejhorší. Aspoň zůstali ve své zemi. Aspoň je už nikam dál nepošlou.\n\nV Terezíně už byla i [[link:princesses-with-a-golden-star-1941]]Eva[[/link]]. 4. ledna 1942 si napsala do deníku:\n\n[[quote:3]]\n\n9. ledna odtud odjela první tisícovka lidí do Rigy. [[b]]Terezín nebyl konečná. Byla to přestupní stanice.[[/b]]\n\nDruhý den stála u zdi kasáren šibenice. Oběsili devět mužů a v únoru dalších sedm. Někteří tajně napsali domů, že se jim daří dobře. Jeden si sundal hvězdu, aby si mohl ve městě nakoupit. Jeden zvedl paži, aby si při bití chránil obličej. Část vězňů se musela dívat, aby to pak vyprávěli ostatním.\n\nVlaky přijížděly dál. Do konce června se museli původní obyvatelé vystěhovat a z celého města se stalo ghetto. [[b]]Do konce toho roku sem odvezli tři ze čtyř Židů z protektorátu.[[/b]]\n\nAuta ve městě nebyla. Vězni dostali staré pohřební vozy. Vozili na nich mrtvé, zavazadla i chleba. Jeden patřil dětem. Samy ho táhly a vozily si na něm svůj chléb. Na boku měl nápis „Péče o mládež“.\n\nHelga udělala, co jí řekl tatínek, a nakreslila ho.",
+      "de": "Am 24. November 1941 um fünf Uhr früh kamen 342 Männer mit Rucksäcken zum heutigen Masaryk-Bahnhof. Die meisten waren jung, Zimmerleute, Elektriker, Maurer und Bäcker, und alle waren Juden. In der Vorladung stand, es sei ein Arbeitertransport. Man hatte ihnen gesagt, dass sie am Wochenende nach Hause könnten.\n\nDer Zug fuhr nach Norden. Vom Bahnhof gingen sie zu Fuß nach Theresienstadt, einer kleinen Festungsstadt aus dem 18. Jahrhundert voller Kasernen. Einer von ihnen erzählte später:\n\n[[quote:0]]\n\nNachts schliefen sie auf dem Betonboden, den Rucksack unter dem Kopf, und von der Decke tropfte Wasser. [[b]]Sie waren gekommen, um den Ort für die vorzubereiten, die nach ihnen kamen.[[/b]]\n\nUnd die kamen bald.\n\nHelga Weissová war gerade zwölf geworden. Jeder durfte fünfzig Kilogramm mitnehmen, die große Puppe hätte nicht hineingepasst, und so wählte sie eine winzige, die sie in die Tasche stecken konnte. Sie strickte ihr einen Pullover, nähte ihr einen Rucksack und gab ihr eine Nummer: L520, dieselbe, die sie selbst trug. An dem Tag, an dem sie von zu Hause fortgingen, schrieb sie in ihr Tagebuch:\n\n[[quote:1]]\n\nDrei Tage wartete die Familie in [[link:the-neighbours-taken-away-1941]]den Holzhallen gegenüber dem Messepalast[[/link]]. Am frühen Morgen des 10. Dezember gingen tausend Menschen durch den Schnee zum Bahnhof. Die Nummer 639 hatte Otto, [[link:those-who-left-1939]]der Bruder von Max Brod[[/link]]. Zwei Jahre zuvor war für die Visa seiner Familie keine Zeit mehr geblieben.\n\nIn Theresienstadt kamen Männer und Frauen in verschiedene Kasernen und durften einander nicht sehen. Helga zeichnete Kinder, die einen Schneemann bauen, und fand einen Weg, das Bild ihrem Vater zu schicken. Er antwortete ihr mit einem einzigen Satz:\n\n[[quote:2]]\n\nDer Schneemann war das erste Bild, das sie in Theresienstadt zeichnete, und das letzte wirklich kindliche. Von da an zeichnete sie Menschen, die nach Essen anstanden, den kahlen Waschraum, Menschen auf Tragen.\n\nViele hatten bis dahin gedacht, dieser Ort sei nicht das Schlimmste. Wenigstens waren sie im eigenen Land geblieben. Wenigstens würde man sie nicht weiterschicken.\n\nAuch [[link:princesses-with-a-golden-star-1941]]Eva[[/link]] war nun in Theresienstadt. Am 4. Januar 1942 schrieb sie in ihr Tagebuch:\n\n[[quote:3]]\n\nAm 9. Januar wurden die ersten tausend Menschen von hier nach Riga gebracht. [[b]]Theresienstadt war nicht die Endstation. Es war ein Ort zum Umsteigen.[[/b]]\n\nAm nächsten Tag stand an der Kasernenmauer ein Galgen. Neun Männer wurden gehängt und im Februar sieben weitere. Manche hatten heimlich nach Hause geschrieben, dass es ihnen gut gehe. Einer hatte den Stern abgenommen, um in der Stadt etwas zu kaufen. Einer hatte den Arm gehoben, um beim Prügeln sein Gesicht zu schützen. Ein Teil der Häftlinge musste zusehen, damit sie es den anderen erzählten.\n\nDie Züge kamen weiter. Bis Ende Juni mussten die Bewohner der Stadt ausziehen, und der ganze Ort wurde zum Ghetto. [[b]]Bis zum Ende dieses Jahres waren drei von vier Juden aus dem Protektorat hierhergebracht worden.[[/b]]\n\nAutos gab es in der Stadt nicht. Die Häftlinge bekamen alte Leichenwagen. Sie fuhren damit die Toten, das Gepäck und auch das Brot. Einer war für die Kinder. Sie zogen ihn selbst und holten damit ihr eigenes Brot. Auf der Seite stand „Jugendfürsorge“.\n\nHelga tat, was ihr Vater ihr gesagt hatte, und zeichnete ihn."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The gate closed behind us, and only when the gendarmes posted a guard there did we understand that we were prisoners.",
+          "cz": "Zavřela se za námi vrata, a když k nim četníci postavili hlídku, teprve jsme pochopili, že jsme vězni.",
+          "zh": "大门在我们身后关上了。宪兵在门口布了岗，我们这才明白，自己是囚犯。",
+          "de": "Das Tor schloss sich hinter uns, und erst als die Gendarmen dort eine Wache aufstellten, begriffen wir, dass wir Gefangene waren."
+        },
+        "attribution": {
+          "en": "One of the 342 men, Post Bellum",
+          "cz": "Jeden z 342 mužů, Post Bellum",
+          "zh": "342人中的一位，捷克口述历史机构Post Bellum",
+          "de": "Einer der 342 Männer, Post Bellum"
+        }
+      },
+      {
+        "text": {
+          "en": "We sit down to breakfast, the last one. Whatever I do today, I am doing it for the last time. All the time this thought: never again!",
+          "cz": "Zasedáme k snídani – poslední. Všechno, ať dělám cokoliv, je dnes naposledy. Stále ta myšlenka – už nikdy!",
+          "zh": "我们坐下来吃早饭，最后一顿。今天不管做什么，都是最后一次。脑子里总是这个念头：以后再也没有了！",
+          "de": "Wir setzen uns zum Frühstück, dem letzten. Alles, was ich heute tue, tue ich zum letzten Mal. Immer dieser Gedanke: nie wieder!"
+        },
+        "attribution": {
+          "en": "Helga Weissová, diary, 7 December 1941",
+          "cz": "Helga Weissová, deník, 7. prosince 1941",
+          "zh": "海尔嘉·魏索娃的日记，1941年12月7日",
+          "de": "Helga Weissová, Tagebuch, 7. Dezember 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "Draw what you see!",
+          "cz": "Maluj, co vidíš!",
+          "zh": "画你看见的！",
+          "de": "Zeichne, was du siehst!"
+        },
+        "attribution": {
+          "en": "Otto Weiss to his daughter Helga",
+          "cz": "Otto Weiss své dceři Helze",
+          "zh": "奥托·魏斯写给女儿海尔嘉",
+          "de": "Otto Weiss an seine Tochter Helga"
+        }
+      },
+      {
+        "text": {
+          "en": "A transport is leaving from here for Poland. … We thought that here at least we would be safe from that and now we are in the same position as in Prague.",
+          "cz": "Odtud odjíždí transport do Polska. … Mysleli jsme, že aspoň tady před tím budeme v bezpečí, a teď jsme na tom stejně jako v Praze.",
+          "zh": "有一趟车要从这里开往波兰。……我们本来以为，至少在这里不会再遇到这种事，现在又跟在布拉格时一样了。",
+          "de": "Von hier geht ein Transport nach Polen. … Wir dachten, dass wir wenigstens hier davor sicher wären, und nun sind wir in derselben Lage wie in Prag."
+        },
+        "attribution": {
+          "en": "Eva Roubíčková, diary, 4 January 1942",
+          "cz": "Eva Roubíčková, deník, 4. ledna 1942",
+          "zh": "艾娃·鲁比奇科娃的日记，1942年1月4日",
+          "de": "Eva Roubíčková, Tagebuch, 4. Januar 1942"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "koncentracni-tabor-terezin",
+        "relation": {
+          "en": "The town where they were held",
+          "cz": "Město, kde je věznili",
+          "zh": "关押他们的那座城",
+          "de": "Die Stadt, in der sie gefangen gehalten wurden"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "The first 342 men left from here on 24 November 1941",
+          "cz": "Odtud odjelo 24. listopadu 1941 prvních 342 mužů",
+          "zh": "1941年11月24日，第一批342人从这里出发",
+          "de": "Von hier fuhren am 24. November 1941 die ersten 342 Männer ab"
+        }
+      },
+      {
+        "slug": "pametni-deska-zidovskych-transportu",
+        "relation": {
+          "en": "The wooden halls stood here. Helga and her parents waited in them for three days",
+          "cz": "Tady stály dřevěné pavilony. Helga v nich s rodiči čekala tři dny",
+          "zh": "木棚当年就在这里，海尔嘉和爸爸妈妈在里面等了三天",
+          "de": "Hier standen die Holzhallen. Helga wartete darin mit ihren Eltern drei Tage"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Theresienstadt_Ghetto",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Deportation from Prague to Theresienstadt",
+          "description": {
+            "en": "Bianca Brown remembers the journey from Prague in 1942, in English (YouTube, Yad Vashem)",
+            "cz": "Bianca Brownová vzpomíná na cestu z Prahy v roce 1942, anglicky (YouTube, Jad vašem)",
+            "zh": "比安卡·布朗回忆1942年从布拉格出发的那趟车，英语（YouTube，以色列犹太大屠杀纪念馆）",
+            "de": "Bianca Brown erinnert sich an die Fahrt aus Prag 1942, auf Englisch (YouTube, Yad Vashem)"
+          },
+          "url": "https://www.youtube.com/watch?v=fMrM8dEUL2k"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "a-coat-for-the-front-1941",
+    "images": [
+      "/history/a-coat-for-the-front-1941.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "1942年1月，霍莱绍维采的屠宰场，冬衣收集站。一位太太交出自己的皮大衣，手还没有松开。办事员在登记名字，德国军官在一旁看着。",
+        "en": "The winter clothes collection at the slaughterhouse in Holešovice, January 1942. A lady hands over her fur coat but has not let go of it yet. The clerk writes down the names, and a German officer looks on.",
+        "cz": "Sběrna zimního oblečení na jatkách v Holešovicích, leden 1942. Paní odevzdává kožich, ale ještě ho nepustila z rukou. Úředník zapisuje jména a německý důstojník přihlíží.",
+        "de": "Die Sammelstelle für Winterkleidung im Schlachthof von Holešovice, Januar 1942. Eine Frau gibt ihren Pelzmantel ab, hat ihn aber noch nicht losgelassen. Der Beamte schreibt die Namen auf, und ein deutscher Offizier sieht zu."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1941.95,
+    "year": {
+      "en": "December 1941 – January 1942",
+      "cz": "prosinec 1941 – leden 1942",
+      "zh": "1941年12月—1942年1月",
+      "de": "Dezember 1941 – Januar 1942"
+    },
+    "title": {
+      "en": "The Front Is Short of a Coat",
+      "cz": "Frontě chybí kabát",
+      "zh": "前线缺一件大衣",
+      "de": "Der Front fehlt ein Mantel"
+    },
+    "hookLine": {
+      "en": "The newspapers say that everything is going splendidly in the east. Then they ask Prague for its fur coats.",
+      "cz": "Noviny píšou, že na východě jde všechno skvěle. Pak si od Prahy řeknou o kožichy.",
+      "zh": "报纸说，东线一切顺利。接着，它们向布拉格人要起了皮大衣。",
+      "de": "In den Zeitungen steht, im Osten laufe alles bestens. Dann bitten sie Prag um seine Pelzmäntel."
+    },
+    "summary": {
+      "zh": "1941年12月，布拉格来了一队消防员。没有着火，他们是来拆一位美国总统的。\n\n火车总站前面立着威尔逊的铜像，三米多高，钱是美国的捷克侨民凑的。他当总统，是二十多年前的事了。1918年，他支持捷克人和斯洛伐克人独立，[[link:the-professor-comes-home-1918]]车站还用过他的名字[[/link]]。\n\n12月7日，日本偷袭了夏威夷的珍珠港，美国参战了。12月11日，德国站到盟友日本一边，也对美国宣战。现在的美国总统是罗斯福，德国人够不着他。威尔逊就站在车站门口。第二天夜里，占领当局就让人动手拆了。\n\n至于这场新的战争，《正午报》是这么说的：\n\n[[quote:0]]\n\n布拉格人大概有点意外。他们还以为，这场仗已经打了两年多。\n\n报纸接到的任务，是让大家相信美国来了也没有用，德国是打不败的。圣诞夜，总统哈卡在广播里也这么说：\n\n[[quote:1]]\n\n[[b]]这时候，“围墙”正在往后退。[[/b]]12月5日，苏联军队在莫斯科城外开始反攻，德国人第一次被成片地打了回去。他们是夏天出发的，原以为入冬前就能打完，很多人连冬衣都没有。\n\n报上没有写这些，只登了一则启事。12月28日，哈卡号召大家献出皮衣、羊毛和保暖内衣，送给前线。滑雪板也要登记，随时准备上交。有人难免会想：不是一切顺利吗？报纸连忙解释：\n\n[[quote:2]]\n\n霍莱绍维采的屠宰场成了收衣站。记者带着话筒去采访，一位家庭教师说，他有四件冬天的内衣，捐了三件，还劝别人也积极一点。\n\n说是自愿，可是捐了的人会拿到一张收据，没捐的人，也有人记着。[[link:the-butcher-arrives-1941]]海德里希[[/link]]上任才三个月，戒严还没有解除，已经有四百多人被处决。[[b]]很多人不是想捐，是不敢不捐。[[/b]]即便这样，官员们发现，还是有不少人没有来，截止日期只好往后延。\n\n最后，保护国交出了六万九千多件皮大衣，五十多万双袜子。[[b]]报纸没说前线怎么了，袜子说了。[[/b]]\n\n真正的消息，要等天黑以后，关上门，把收音机的声音拧到最小。偷听外国电台可能要坐牢，把听来的话传出去，可能会送命。可是伦敦或者莫斯科刚说完，几分钟后，整栋楼就都知道了。消息沿着街往前走，走到街尾，五百个俘虏已经变成了五万个。\n\n有人还在布拉格到处散布一条“可怕”的消息：\n\n[[quote:3]]\n\n跑是真的在跑，只不过跑在前面的是德国人。\n\n[[b]]伦敦能对布拉格说话，布拉格却没法回答。[[/b]]10月初的一个夜里，盖世太保循着信号，摸到了伊诺尼采的一座旧关税站。抵抗组织的电台“斯巴达一号”就藏在那里。从那以后，伦敦很久没有听到这座城市的声音。\n\n12月28日，就在哈卡向大家要皮大衣的那一天，夜里，一架飞机从英国起飞，朝这边来了。",
+      "en": "In December 1941 a team of Prague firemen was called out. Nothing was burning. They had come to take down an American president.\n\nIn front of the main station stood a bronze Woodrow Wilson, more than three metres tall and paid for by Czechs in America. He had been president more than twenty years earlier. In 1918 he had supported independence for the Czechs and Slovaks, and [[link:the-professor-comes-home-1918]]the station had once carried his name[[/link]].\n\nOn 7 December Japan attacked Pearl Harbor in Hawaii, and America was in the war. On 11 December Germany took the side of its ally Japan and declared war on the United States as well. The president was now Roosevelt, and he was out of reach. Wilson was standing right outside the station. The very next night the occupation authorities had work on the statue begin.\n\nAs for the new war, the newspaper Polední list had this to say:\n\n[[quote:0]]\n\nThis may have come as a surprise in Prague, where people thought that the war had been going on for more than two years.\n\nThe papers had their orders: America would make no difference, and Germany could not be beaten. On Christmas Eve President Hácha said much the same on the radio:\n\n[[quote:1]]\n\n[[b]]At that moment the rampart was moving backwards.[[/b]] On 5 December the Soviet army had struck back outside Moscow, and for the first time the Germans were driven back along a wide front. They had set out in summer and expected to be finished before the winter. Many of them had no winter clothes.\n\nThe papers did not print this. They printed an appeal. On 28 December Hácha called on people to give furs, wool and warm underwear to the front. Skis were to be kept ready to be handed over at any time. Some readers may have wondered, since everything was going so well. The press hurried to explain:\n\n[[quote:2]]\n\nThe slaughterhouse in Holešovice became a collection point. A radio reporter went there with a microphone, and a private teacher told him that he owned four pieces of winter underwear and had given three. He urged the others to try harder.\n\nIt was called voluntary, but those who gave got a receipt, and those who did not were noticed as well. [[link:the-butcher-arrives-1941]]Heydrich[[/link]] had been in office for three months, martial law was still in force, and more than four hundred people had been executed. [[b]]Many did not want to give. They were afraid not to.[[/b]] Even so, officials found that a good many people had not come, and the deadline had to be moved.\n\nIn the end the Protectorate handed over more than 69,000 fur coats and over half a million pairs of socks. [[b]]The newspapers never said what had happened at the front. The socks did.[[/b]]\n\nFor real news people waited until dark, shut the door and turned the radio down as low as it would go. Listening to foreign stations could mean prison, and passing on what you heard could mean death. Yet a few minutes after London or Moscow had spoken, the whole building knew. The news went on down the street, and by the last house five hundred prisoners had become fifty thousand.\n\nSome people also went round Prague spreading “terrible” news:\n\n[[quote:3]]\n\nThere was running, certainly. It was the Germans who were in front.\n\n[[b]]London could speak to Prague, but Prague could not answer.[[/b]] One night at the beginning of October the Gestapo had followed a signal to an old toll house in Jinonice, where the resistance kept its radio, Sparta I. After that London did not hear the city's voice for a long time.\n\nOn 28 December, the day Hácha asked for the fur coats, a plane took off from England in the night and turned this way.",
+      "cz": "V prosinci 1941 vyjeli pražští hasiči. Nikde nehořelo. Přijeli odstranit amerického prezidenta.\n\nPřed hlavním nádražím stál bronzový Woodrow Wilson, přes tři metry vysoký, zaplacený z peněz amerických Čechů. Prezidentem byl před více než dvaceti lety. V roce 1918 podpořil samostatnost Čechů a Slováků a [[link:the-professor-comes-home-1918]]nádraží kdysi neslo jeho jméno[[/link]].\n\n7. prosince přepadlo Japonsko Pearl Harbor na Havaji a Amerika vstoupila do války. 11. prosince se Německo postavilo za svého japonského spojence a vyhlásilo Spojeným státům válku také. Prezidentem byl teď Roosevelt a na toho Němci nedosáhli. Wilson stál hned před nádražím. Už druhou noc ho dali okupanti bourat.\n\nO nové válce napsal Polední list toto:\n\n[[quote:0]]\n\nV Praze to možná někoho překvapilo. Lidé tu měli za to, že válka trvá už přes dva roky.\n\nNoviny měly úkol jasný: Amerika na ničem nic nezmění a Německo se porazit nedá. Na Štědrý večer mluvil v rozhlase podobně i prezident Hácha:\n\n[[quote:1]]\n\n[[b]]Hradba se v tu chvíli posouvala dozadu.[[/b]] 5. prosince zahájila sovětská armáda před Moskvou protiútok a Němci museli poprvé ustoupit na široké frontě. Vyrazili v létě a mysleli si, že do zimy budou hotovi. Mnozí neměli zimní oblečení.\n\nTo se v novinách nepsalo. Zato v nich byla výzva. 28. prosince vyzval Hácha obyvatele, aby odevzdali pro frontu kožešiny, vlnu a teplé prádlo. Lyže měli mít připravené, aby je mohli kdykoli odevzdat. Leckdo se možná podivil, když přece šlo všechno tak dobře. Tisk pospíchal s vysvětlením:\n\n[[quote:2]]\n\nSběrna byla i na jatkách v Holešovicích. Přišel tam rozhlasový reportér s mikrofonem a soukromý učitel mu řekl, že měl čtyři kusy zimního prádla a tři z nich daroval. Ostatní vyzval, ať se víc snaží.\n\nŘíkalo se tomu dobrovolný dar, jenže kdo přispěl, dostal potvrzení, a o tom, kdo nepřispěl, se vědělo také. [[link:the-butcher-arrives-1941]]Heydrich[[/link]] byl v úřadě tři měsíce, výjimečný stav ještě trval a popravených bylo už přes čtyři sta. [[b]]Mnozí dávat nechtěli. Báli se nedat.[[/b]] Úřady přesto zjistily, že dost lidí nepřišlo, a termín se musel prodloužit.\n\nNakonec protektorát odevzdal přes 69 tisíc kožichů a přes půl milionu párů ponožek. [[b]]Noviny nenapsaly, co se na frontě stalo. Prozradily to ponožky.[[/b]]\n\nNa skutečné zprávy se čekalo do tmy, za zavřenými dveřmi a s rádiem ztlumeným, jak nejvíc to šlo. Za poslech cizích stanic hrozilo vězení, za šíření zpráv i smrt. A přece pár minut po tom, co domluvil Londýn nebo Moskva, to věděl celý dům. Zpráva šla ulicí dál a na jejím konci bylo z pěti set zajatců padesát tisíc.\n\nPo Praze se navíc roznášela jedna „hrozná“ zpráva:\n\n[[quote:3]]\n\nUtíkalo se doopravdy. Jenže vpředu byli Němci.\n\n[[b]]Londýn mohl mluvit k Praze, ale Praha nemohla odpovědět.[[/b]] Jedné noci na začátku října přivedl signál gestapo ke starému akcízu v Jinonicích, kde měl odboj vysílačku Sparta I. Londýn pak hlas tohoto města dlouho neslyšel.\n\n28. prosince, v den, kdy Hácha žádal o kožichy, vzlétlo v noci z Anglie letadlo a zamířilo sem.",
+      "de": "Im Dezember 1941 rückte die Prager Feuerwehr aus. Es brannte nirgends. Sie sollte einen amerikanischen Präsidenten abreißen.\n\nVor dem Hauptbahnhof stand Woodrow Wilson in Bronze, über drei Meter hoch und bezahlt von Tschechen in Amerika. Präsident war er vor mehr als zwanzig Jahren gewesen. 1918 hatte er die Unabhängigkeit der Tschechen und Slowaken unterstützt, und [[link:the-professor-comes-home-1918]]der Bahnhof hatte einmal seinen Namen getragen[[/link]].\n\nAm 7. Dezember überfiel Japan Pearl Harbor auf Hawaii, und Amerika trat in den Krieg ein. Am 11. Dezember stellte sich Deutschland an die Seite seines Verbündeten Japan und erklärte den Vereinigten Staaten ebenfalls den Krieg. Präsident war jetzt Roosevelt, und an ihn kamen die Deutschen nicht heran. Wilson stand gleich vor dem Bahnhof. Schon in der folgenden Nacht ließen die Besatzer mit dem Abriss beginnen.\n\nÜber den neuen Krieg schrieb die Zeitung Polední list:\n\n[[quote:0]]\n\nIn Prag war mancher vielleicht überrascht. Man hatte dort gedacht, der Krieg dauere schon über zwei Jahre.\n\nDie Zeitungen hatten ihren Auftrag: Amerika ändere gar nichts, und Deutschland sei nicht zu schlagen. Am Heiligen Abend sprach auch Präsident Hácha im Rundfunk so:\n\n[[quote:1]]\n\n[[b]]In diesem Augenblick bewegte sich der Wall rückwärts.[[/b]] Am 5. Dezember hatte die sowjetische Armee vor Moskau zum Gegenangriff angesetzt, und zum ersten Mal wurden die Deutschen auf breiter Front zurückgedrängt. Sie waren im Sommer aufgebrochen und wollten vor dem Winter fertig sein. Viele hatten keine Winterkleidung.\n\nDavon stand nichts in den Zeitungen. Dafür stand dort ein Aufruf. Am 28. Dezember forderte Hácha die Menschen auf, Pelze, Wolle und warme Unterwäsche für die Front abzugeben. Skier sollten bereitliegen, damit man sie jederzeit abliefern konnte. Mancher wird sich gewundert haben, wo doch alles so gut lief. Die Presse beeilte sich mit einer Erklärung:\n\n[[quote:2]]\n\nAuch der Schlachthof in Holešovice wurde zur Sammelstelle. Ein Rundfunkreporter kam mit dem Mikrofon, und ein Privatlehrer erzählte ihm, er habe vier Stück Winterwäsche besessen und drei davon gespendet. Die anderen rief er auf, sich mehr anzustrengen.\n\nEs hieß, das sei freiwillig, doch wer spendete, bekam eine Bestätigung, und wer es nicht tat, fiel ebenfalls auf. [[link:the-butcher-arrives-1941]]Heydrich[[/link]] war seit drei Monaten im Amt, der Ausnahmezustand galt noch immer, und über vierhundert Menschen waren hingerichtet worden. [[b]]Viele wollten nichts geben. Sie wagten nur nicht, es zu lassen.[[/b]] Trotzdem stellten die Behörden fest, dass etliche nicht gekommen waren, und die Frist musste verlängert werden.\n\nAm Ende gab das Protektorat über 69.000 Pelzmäntel und mehr als eine halbe Million Paar Socken ab. [[b]]Was an der Front geschehen war, schrieben die Zeitungen nicht. Die Socken verrieten es.[[/b]]\n\nAuf echte Nachrichten wartete man, bis es dunkel war, schloss die Tür und drehte das Radio so leise wie möglich. Auf das Hören fremder Sender stand Gefängnis, auf das Weitersagen konnte der Tod stehen. Und doch wusste wenige Minuten nach London oder Moskau das ganze Haus Bescheid. Die Nachricht lief die Straße hinunter, und am letzten Haus waren aus fünfhundert Gefangenen fünfzigtausend geworden.\n\nIn Prag verbreitete mancher außerdem eine „schreckliche“ Nachricht:\n\n[[quote:3]]\n\nGerannt wurde wirklich. Nur liefen die Deutschen vorneweg.\n\n[[b]]London konnte zu Prag sprechen, aber Prag konnte nicht antworten.[[/b]] In einer Nacht Anfang Oktober war die Gestapo einem Signal zu einem alten Zollhaus in Jinonice gefolgt, wo der Widerstand seinen Sender Sparta I hatte. Danach hörte London die Stimme dieser Stadt lange nicht mehr.\n\nAm 28. Dezember, an dem Tag, an dem Hácha um die Pelzmäntel bat, startete nachts in England ein Flugzeug und nahm Kurs hierher."
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "11 December will go down as one of the most important days in the history of the world. It is the day on which the Second World War broke out.",
+          "cz": "Den 11. prosince přejde do dějin jako jeden z nejvýznamnějších dnů světových dějin. Je to den, kdy vypukla druhá světová válka.",
+          "zh": "12月11日将作为世界历史上最重要的日子之一载入史册。这一天，第二次世界大战爆发了。",
+          "de": "Der 11. Dezember wird als einer der bedeutendsten Tage in die Weltgeschichte eingehen. Es ist der Tag, an dem der Zweite Weltkrieg ausbrach."
+        },
+        "attribution": {
+          "en": "Polední list, December 1941",
+          "cz": "Polední list, prosinec 1941",
+          "zh": "《正午报》，1941年12月",
+          "de": "Polední list, Dezember 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "The noise of war reaches us only faintly. Far from our lands rises a protecting rampart, the unbreakable wall of the armed forces of the Reich.",
+          "cz": "K nám doléhá válečná vřava jen tlumeně. Daleko od našich krajin se tyčí ochranný násep, nerozborná hradba branné moci Říše.",
+          "zh": "战争的喧嚣，传到我们这里已经很微弱了。在离我们很远的地方，耸立着一道保护我们的围墙，那就是帝国国防军，牢不可破。",
+          "de": "Zu uns dringt der Kriegslärm nur gedämpft. Fern von unseren Landen erhebt sich ein schützender Wall, die unzerstörbare Mauer der Wehrmacht des Reiches."
+        },
+        "attribution": {
+          "en": "Emil Hácha on the radio, 24 December 1941",
+          "cz": "Emil Hácha v rozhlase, 24. prosince 1941",
+          "zh": "埃米尔·哈卡的广播讲话，1941年12月24日",
+          "de": "Emil Hácha im Rundfunk, 24. Dezember 1941"
+        }
+      },
+      {
+        "text": {
+          "en": "The front is supplied for the winter. The only aim is that it should be supplied even better.",
+          "cz": "Fronta je na zimu zásobena. Jde jen o to, aby byla zásobena ještě lépe.",
+          "zh": "前线的过冬物资是充足的，只不过是想让它更充足一些。",
+          "de": "Die Front ist für den Winter versorgt. Es geht nur darum, dass sie noch besser versorgt wird."
+        },
+        "attribution": {
+          "en": "Protectorate press on the winter collection",
+          "cz": "Protektorátní tisk o zimní sbírce",
+          "zh": "保护国的报纸谈冬衣募捐",
+          "de": "Die Protektoratspresse über die Wintersammlung"
+        }
+      },
+      {
+        "text": {
+          "en": "Russia is falling apart! The people are following Stalin, but the army has run off, after the Germans!",
+          "cz": "V Rusku je rozvrat! Národ ruský jde za Stalinem, ale armáda se rozutekla za Němci!",
+          "zh": "苏联乱套了！老百姓都跟着斯大林走，军队却全跑了，跑去追德国人了！",
+          "de": "In Russland bricht alles zusammen! Das Volk folgt Stalin, aber die Armee ist davongelaufen, den Deutschen hinterher!"
+        },
+        "attribution": {
+          "en": "From a collection of jokes from the occupation, The Protectorate Laughs",
+          "cz": "Ze sbírky vtipů z okupace Protektorát se směje",
+          "zh": "占领时期笑话集《保护国在笑》",
+          "de": "Aus der Witzsammlung der Besatzungszeit Das Protektorat lacht"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "wilsonova-socha-vrchlickeho-sady",
+        "relation": {
+          "en": "The statue pulled down in December 1941. This one is a copy from 2011",
+          "cz": "Socha stržená v prosinci 1941. Dnešní je kopie z roku 2011",
+          "zh": "1941年12月拆掉的就是这座铜像，现在的是2011年的复制品",
+          "de": "Die im Dezember 1941 abgerissene Statue. Die heutige ist eine Kopie von 2011"
+        }
+      },
+      {
+        "slug": "holesovicka-trznice",
+        "relation": {
+          "en": "Then the city slaughterhouse, where the winter clothes were handed in",
+          "cz": "Tehdy městská jatka, kde se odevzdávalo zimní oblečení",
+          "zh": "当年的城市屠宰场，冬衣就交到这里",
+          "de": "Damals der städtische Schlachthof, wo die Winterkleidung abgegeben wurde"
+        }
+      },
+      {
+        "slug": "pomnik-hrdinum-jinonickeho-akcizu",
+        "relation": {
+          "en": "Remembers the people around the radio Sparta I",
+          "cz": "Připomíná lidi kolem vysílačky Sparta I",
+          "zh": "纪念守着“斯巴达一号”电台的人",
+          "de": "Erinnert an die Menschen um den Sender Sparta I"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Battle of Moscow",
+          "description": {
+            "en": "How the German army was stopped outside Moscow, in English (YouTube, The Armchair Historian)",
+            "cz": "Jak byla německá armáda zastavena před Moskvou, anglicky (YouTube, The Armchair Historian)",
+            "zh": "德军是怎样在莫斯科城外被挡住的，英语（YouTube，The Armchair Historian）",
+            "de": "Wie die deutsche Armee vor Moskau aufgehalten wurde, auf Englisch (YouTube, The Armchair Historian)"
+          },
+          "url": "https://www.youtube.com/watch?v=1mY0VmqhVQE"
+        },
+        {
+          "label": "Woodrow Wilson Monument",
+          "description": {
+            "en": "The statue in front of the main station (Wikipedia)",
+            "cz": "Socha před hlavním nádražím (Wikipedie, anglicky)",
+            "zh": "火车总站前的威尔逊像（维基百科，英语）",
+            "de": "Die Statue vor dem Hauptbahnhof (Wikipedia, auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Woodrow_Wilson_Monument"
         }
       ],
       "caption": {

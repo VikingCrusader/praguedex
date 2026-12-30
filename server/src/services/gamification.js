@@ -526,7 +526,7 @@ const IRON_CURTAIN_SLUGS = [
 // "extreme" achievement (user's call, 2026-11-02).
 // Eighty Thousand Names: the Holocaust in Prague (the id is older than the name).
 const NEVER_FORGET_SLUGS = [
-  "pinkas-synagogue", "praha-bubny-station", "ulice-nicholase-wintona", "hagibor", "praha-hlavni-nadrazi",
+  "pinkas-synagogue", "praha-bubny-station", "pametni-deska-zidovskych-transportu", "ulice-nicholase-wintona", "hagibor", "praha-hlavni-nadrazi",
   "pamatnik-rozlouceni", "socha-nicholase-wintona", "koncentracni-tabor-terezin",
 ];
 // Eighty-Two Children: Lidice, split out of the above on 2026-11-05.
@@ -1952,10 +1952,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "Téměř 80 000 jmen na zdech synagogy a malé nádraží, odkud odjížděli. Pamatujte na ně.",
     flavor_zh: "一座会堂墙上近八万个名字，一座他们离开时的小车站。记住他们。",
     flavor_de: "Fast 80.000 Namen an den Wänden einer Synagoge, und der kleine Bahnhof, von dem sie abfuhren. Erinnere dich an sie.",
-    description: "Check in at these 8 places, one of them outside Prague: Pinkas Synagogue, Praha-Bubny Station, Nicholas Winton Street, Hagibor, Prague Main Station, Farewell Memorial, Nicholas Winton Statue and Terezín Concentration Camp.",
-    description_cz: "Přihlaste se na těchto 8 místech, z nichž jedno je mimo Prahu: Pinkasova synagoga, nádraží Praha-Bubny, Ulice Nicholase Wintona, Hagibor, Praha hlavní nádraží, Památník rozloučení, Socha Nicholase Wintona a Koncentrační tábor Terezín.",
-    description_zh: "打卡以下8个地点，其中一处在布拉格以外：平卡斯犹太会堂、布布尼车站、尼古拉斯·温顿街、哈吉博、布拉格主火车站、告别纪念碑、尼古拉斯·温顿雕像和特雷津集中营。",
-    description_de: "Checke an diesen 8 Orten ein, einer davon außerhalb Prags: Pinkas-Synagoge, Bahnhof Praha-Bubny, Nicholas-Winton-Straße, Hagibor, Prager Hauptbahnhof, Denkmal des Abschieds, Nicholas-Winton-Statue und Konzentrationslager Theresienstadt.",
+    description: "Check in at these 9 places, one of them outside Prague: Pinkas Synagogue, Praha-Bubny Station, Memorial to the Jewish Transports, Nicholas Winton Street, Hagibor, Prague Main Station, Farewell Memorial, Nicholas Winton Statue and Terezín Concentration Camp.",
+    description_cz: "Přihlaste se na těchto 9 místech, z nichž jedno je mimo Prahu: Pinkasova synagoga, nádraží Praha-Bubny, Pamětní deska židovských transportů, Ulice Nicholase Wintona, Hagibor, Praha hlavní nádraží, Památník rozloučení, Socha Nicholase Wintona a Koncentrační tábor Terezín.",
+    description_zh: "打卡以下9个地点，其中一处在布拉格以外：平卡斯犹太会堂、布布尼车站、犹太人运送纪念牌、尼古拉斯·温顿街、哈吉博、布拉格主火车站、告别纪念碑、尼古拉斯·温顿雕像和特雷津集中营。",
+    description_de: "Checke an diesen 9 Orten ein, einer davon außerhalb Prags: Pinkas-Synagoge, Bahnhof Praha-Bubny, Gedenktafel für die jüdischen Transporte, Nicholas-Winton-Straße, Hagibor, Prager Hauptbahnhof, Denkmal des Abschieds, Nicholas-Winton-Statue und Konzentrationslager Theresienstadt.",
     difficulty: "extreme",
     check: ({ checkedSlugs }) => NEVER_FORGET_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({
@@ -2546,7 +2546,7 @@ export const ACHIEVEMENTS = [
     flavor_de: "Sieben Bahnhöfe, und keinen einzigen Zug erwischt.",
     description: "Check in at seven Prague railway stations: Prague Main Station, Masaryk Station, Prague-Holešovice, Smíchov, Praha-Bubny, Praha-Libeň and Praha-Podbaba.",
     description_cz: "Přihlaste se na sedmi pražských nádražích: Praha hlavní nádraží, Masarykovo nádraží, Nádraží Praha-Holešovice, Smíchovské nádraží, Nádraží Praha-Bubny, Praha-Libeň (nádraží) a Nádraží Praha-Podbaba.",
-    description_zh: "打卡布拉格的七座火车站：布拉格主火车站、马萨里克火车站、布拉格－霍勒绍维采火车站、斯米霍夫站、布布尼车站、布拉格利本火车站和布拉格-波德巴巴火车站。",
+    description_zh: "打卡布拉格的七座火车站：布拉格主火车站、马萨里克火车站、布拉格－霍莱绍维采火车站、斯米霍夫站、布布尼车站、布拉格利本火车站和布拉格-波德巴巴火车站。",
     description_de: "Checke an sieben Prager Bahnhöfen ein: Prager Hauptbahnhof, Masaryk-Bahnhof, Praha-Holešovice, Smíchov, Praha-Bubny, Praha-Libeň und Praha-Podbaba.",
     difficulty: "medium",
     check: ({ checkedSlugs }) => STATION_SLUGS.every((slug) => checkedSlugs.includes(slug)),

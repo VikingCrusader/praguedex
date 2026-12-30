@@ -875,9 +875,9 @@ The harbour basin was dug in the 1890s and the early 20th century, as Holešovic
 Přístavní bazén byl vyhlouben v 90. letech 19. století a na počátku 20. století, když se Holešovice plnily továrnami, sklady, městskými jatkami a plynárnou. Nábřeží lemovaly jeřáby, sklady a železniční vlečky a přístav patřil k nejrušnějším místům severní Prahy. S úpadkem říční nákladní dopravy ve druhé polovině 20. století přístav ztichl. Dnes se jeho okolí rychle mění: staré sklady se přestavují na kanceláře a byty a nábřeží se postupně stává místem k procházkám, jízdě na kole i bydlení, s novými plány pro celou oblast.
 
 🎁 Bonus: Než nastoupila železnice, plavily se po Vltavě obrovské vory dřeva z lesů jižních Čech, řízené voraři s vlastními tradicemi a hospodami. Jejich patronem byl sv. Jan Nepomucký, svržený do Vltavy z Karlova mostu, o němž se věřilo, že bdí nad všemi, jejichž živobytí záviselo na řece.`,
-      zh: `霍莱绍维采码头是霍勒绍维采伏尔塔瓦河上的一座河港，建于19世纪末，那时这里是一个迅速发展的工业郊区。几十年里，驳船在这里卸下煤炭、木材、沙子和粮食，经水路把布拉格和易北河连在一起，再经易北河通往汉堡和北海。
+      zh: `霍莱绍维采码头是霍莱绍维采伏尔塔瓦河上的一座河港，建于19世纪末，那时这里是一个迅速发展的工业郊区。几十年里，驳船在这里卸下煤炭、木材、沙子和粮食，经水路把布拉格和易北河连在一起，再经易北河通往汉堡和北海。
 
-港池是在19世纪90年代和20世纪初挖成的，那时霍勒绍维采正被工厂、仓库、市屠宰场和煤气厂填满。码头边排满了起重机、仓库和铁路支线，港口是布拉格北部最繁忙的地方之一。20世纪下半叶河运货物衰落，港口也冷清下来。如今它周边正在迅速变化：老仓库正被改成办公楼和公寓，河岸渐渐变成了散步、骑车和居住的地方，整片区域都有了新的规划。
+港池是在19世纪90年代和20世纪初挖成的，那时霍莱绍维采正被工厂、仓库、市屠宰场和煤气厂填满。码头边排满了起重机、仓库和铁路支线，港口是布拉格北部最繁忙的地方之一。20世纪下半叶河运货物衰落，港口也冷清下来。如今它周边正在迅速变化：老仓库正被改成办公楼和公寓，河岸渐渐变成了散步、骑车和居住的地方，整片区域都有了新的规划。
 
 🎁 彩蛋：铁路兴起之前，伏尔塔瓦河上漂着从南波希米亚森林里放下来的巨大木排，由放排工驾驭，他们有自己的传统和酒馆。他们的主保圣人是从查理大桥被扔进伏尔塔瓦河的内波穆克的圣约翰，人们相信他护佑着所有靠这条河谋生的人。`,
       de: `Der Hafen Holleschowitz ist ein Flusshafen an der Moldau in Holešovice, angelegt Ende des 19. Jahrhunderts, als dies ein schnell wachsender Industrievorort war. Jahrzehntelang entluden hier Lastkähne Kohle, Holz, Sand und Getreide und verbanden Prag auf dem Wasserweg mit der Elbe und über die Elbe mit Hamburg und der Nordsee.
@@ -1731,7 +1731,7 @@ The tower was designed by Jindřich Fialka and built for the city in a picturesq
 Věž navrhl Jindřich Fialka a pro město byla postavena v malebném novorománském slohu, vysoká asi 38 metrů, s jehlancovou střechou, malou hodinovou věžičkou a vyhlídkovým ochozem s arkádami. Voda čerpaná z řeky se skladovala v nádrži nahoře a dávala domům pod věží potřebný tlak. Roku 1913, už po pětadvaceti letech, byla vodárna odstavena a budova přestavěna na byty pro zaměstnance vodáren. Od konce 70. let sloužila jako dům dětí a mládeže. Pečlivá obnova dokončená roku 2018 ji vrátila veřejnosti a její ochoz se příležitostně otevírá jako vyhlídka.
 
 🎁 Bonus: Věž postavená, aby tlačila vodu do kopce, strávila mnohem víc času jako byty, klubovna pro mládež a dominanta než jako fungující technické zařízení. Praha jen zřídka vyhodí dobrou budovu jen proto, že skončila její první práce.`,
-      zh: `莱特纳水塔是霍勒绍维采莱特纳平原边上的一座高大砖塔。它建于1888年，为不断发展的霍勒绍维采和布贝内奇供水，可只干了二十五年，此后又开始了好几段别的人生。
+      zh: `莱特纳水塔是霍莱绍维采莱特纳平原边上的一座高大砖塔。它建于1888年，为不断发展的霍莱绍维采和布贝内奇供水，可只干了二十五年，此后又开始了好几段别的人生。
 
 水塔由因德日赫·菲亚尔卡设计，为市政府以如画的新罗马式风格建造，高约38米，有金字塔形屋顶、一座小钟塔和一圈带拱廊的观景回廊。从河里抽上来的水储存在顶上的水箱里，给下面的房子提供合适的水压。1913年，仅仅二十五年后，水厂就停用了，大楼被改成了供水公司职工的公寓。从70年代末起，它成了一个青少年活动中心。2018年完成的一次精心修复让它重新向公众开放，回廊偶尔开放作观景台。
 
@@ -7473,9 +7473,9 @@ It is first recorded in 1234, as the church of the village of Bubny, and its par
 Poprvé je zmíněn roku 1234 jako kostel vsi Bubny a jeho farnost kdysi zahrnovala Bubny, Holešovice a vinice kolem nich. Po požáru roku 1603 ho v letech 1659 až 1677 raně barokně přestavěl hrabě Maxmilián Valentin z Martinic, který zachoval přeživší gotické části. Roku 1898, když roli hlavního farního kostela rostoucí čtvrti převzal větší kostel sv. Antonína, dostal kostel sv. Klimenta malou čtverhrannou věžičku na hřebeni střechy, kterou má dodnes. Od roku 1964 je chráněnou kulturní památkou.
 
 🎁 Bonus: Bubny jako samostatná ves dávno zmizely a jejich jméno dnes žije hlavně v názvu nádraží a rozlehlého bývalého nákladového nádraží. Jejich farní kostel ale přežil ves, továrny i parní vlaky a teď sleduje, jak kolem něj roste úplně nová čtvrť.`,
-      zh: `布布尼的圣克莱门特教堂是教堂街上的一座小教堂，也是霍勒绍维采现存最古老的建筑。工厂、港口、屠宰场，还有如今的玻璃写字楼，都在它周围拔地而起，它却安安静静地守在原地。
+      zh: `布布尼的圣克莱门特教堂是教堂街上的一座小教堂，也是霍莱绍维采现存最古老的建筑。工厂、港口、屠宰场，还有如今的玻璃写字楼，都在它周围拔地而起，它却安安静静地守在原地。
 
-它最早见于1234年的记载，是布布尼村的教堂，它的教区曾覆盖布布尼、霍勒绍维采和周围的葡萄园。1603年遭火灾后，马蒂尼采的马克西米利安·瓦伦丁伯爵在1659年至1677年间把它改建成早期巴洛克风格，保留了幸存的哥特式部分。1898年，更大的圣安东尼教堂接替它成为这个不断扩张的街区的主要教区教堂，圣克莱门特教堂则在屋脊上添了一座至今还在的方形小塔。从1964年起，它是受保护的文物。
+它最早见于1234年的记载，是布布尼村的教堂，它的教区曾覆盖布布尼、霍莱绍维采和周围的葡萄园。1603年遭火灾后，马蒂尼采的马克西米利安·瓦伦丁伯爵在1659年至1677年间把它改建成早期巴洛克风格，保留了幸存的哥特式部分。1898年，更大的圣安东尼教堂接替它成为这个不断扩张的街区的主要教区教堂，圣克莱门特教堂则在屋脊上添了一座至今还在的方形小塔。从1964年起，它是受保护的文物。
 
 🎁 彩蛋：布布尼作为一个独立的村子早就消失了，它的名字如今主要留在一个火车站和一大片旧货运站的名字里。可它的教区教堂却比村子、工厂和蒸汽火车都活得长，现在正看着一个全新的城区在身边长起来。`,
       de: `Die St.-Klemens-Kirche in Bubny ist eine kleine Kirche in der Kostelní-Straße und das älteste erhaltene Gebäude in Holešovice. Fabriken, ein Hafen, ein Schlachthof und inzwischen gläserne Bürotürme sind um sie herum gewachsen, während sie still an ihrem Platz geblieben ist.
@@ -7556,7 +7556,7 @@ Gebaut wurde er zwischen 1937 und 1940 von einer Wohnungsgenossenschaft der Bank
   {
     name: 'Prague-Holešovice Railway Station',
     slug: 'praha-holesovice-nadrazi',
-    localizedNames: { cz: 'Nádraží Praha-Holešovice', zh: '布拉格－霍勒绍维采火车站', de: "Bahnhof Prag-Holešovice" },
+    localizedNames: { cz: 'Nádraží Praha-Holešovice', zh: '布拉格－霍莱绍维采火车站', de: "Bahnhof Prag-Holešovice" },
     labels: ['transport', 'communism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7575,11 +7575,11 @@ Plans for a railway line bypassing the crowded centre of Prague go back to the F
 Plány na železniční trať obcházející přeplněné centrum Prahy sahají do první republiky, ale skutečné práce začaly až koncem 60. let novým tunelem pod Bílou skálou a železničním mostem přes Vltavu, otevřeným roku 1976. Obchvatová trať se začala používat roku 1980 a samotná stanice podle návrhu Magdy Piroutkové a Otakara Trčky a dalších se otevřela v září 1985. Léta byla nejmodernější stanicí v Československu, od prvního dne bezbariérová, s podzemní stanicí metra C přímo pod ní. Doprostřed haly umístili její autoři malou zahradu v japonském duchu.
 
 🎁 Bonus: Mnoho let tu zastavovaly mezinárodní vlaky do Berlína, Vídně a Budapešti, takže Holešovice byly prvním pohledem na Prahu pro nespočet cestujících. Tichá zahrada uprostřed rušného přestupního uzlu je hezký nápad pro budovu, jejímž jediným účelem je udržovat spěchající lidi v pohybu.`,
-      zh: `布拉格－霍勒绍维采站是布拉格北部的一座火车站，1985年启用。它是捷克第一座从一开始就设计成把火车、公交、电车和地铁汇集在一处的车站，这个构想在图纸上躺了几十年才得以建成。
+      zh: `布拉格－霍莱绍维采站是布拉格北部的一座火车站，1985年启用。它是捷克第一座从一开始就设计成把火车、公交、电车和地铁汇集在一处的车站，这个构想在图纸上躺了几十年才得以建成。
 
 修一条绕开拥挤市中心的铁路线，这个计划早在第一共和国时期就有了，但真正动工要到60年代末，先是在比拉斯卡拉岩下挖了一条新隧道，又修了一座横跨伏尔塔瓦河的铁路桥，1976年通车。这条绕行线1980年投入使用，车站本身由玛格达·皮罗乌特科娃、奥塔卡尔·特尔奇卡等人设计，于1985年9月启用。多年来它都是捷克斯洛伐克最现代化的车站，从第一天起就无障碍通行，正下方就是地铁C线的车站。设计者们还在大厅中央布置了一座日式小花园。
 
-🎁 彩蛋：许多年里，开往柏林、维也纳和布达佩斯的国际列车都在这里停靠，所以对无数旅客来说，霍勒绍维采就是他们看到布拉格的第一眼。在一个繁忙的换乘枢纽中央放一座安静的花园，对一栋全部用途就是让匆忙的人们不停流动的建筑来说，是个可爱的点子。`,
+🎁 彩蛋：许多年里，开往柏林、维也纳和布达佩斯的国际列车都在这里停靠，所以对无数旅客来说，霍莱绍维采就是他们看到布拉格的第一眼。在一个繁忙的换乘枢纽中央放一座安静的花园，对一栋全部用途就是让匆忙的人们不停流动的建筑来说，是个可爱的点子。`,
       de: `Prag-Holešovice ist ein Bahnhof im Norden Prags, eröffnet 1985. Er war der erste Bahnhof des Landes, der von Anfang an dafür entworfen wurde, Züge, Busse, Straßenbahnen und Metro an einem Ort zusammenzubringen, eine Idee, die jahrzehntelang auf dem Reißbrett lag, bevor sie gebaut wurde.
 
 Pläne für eine Eisenbahnstrecke, die das überfüllte Zentrum Prags umgeht, reichen bis in die Erste Republik zurück, doch richtig begonnen wurde erst Ende der 1960er-Jahre, mit einem neuen Tunnel unter den Felsen Bílá skála und einer Eisenbahnbrücke über die Moldau, die 1976 eröffnet wurde. Die Umgehungsstrecke ging 1980 in Betrieb, und der Bahnhof selbst, entworfen unter anderem von Magda Piroutková und Otakar Trčka, öffnete im September 1985. Jahrelang war er der modernste Bahnhof der Tschechoslowakei, vom ersten Tag an rollstuhlgerecht und mit einer Station der Metrolinie C direkt darunter. Mitten in die Halle setzten seine Planer einen kleinen Garten im japanischen Stil.
@@ -7846,7 +7846,7 @@ Sie steht zwischen den Straßen des alten Industrieviertels Holešovice, auf ein
   {
     name: 'Holešovice Market Halls',
     slug: 'holesovicka-trznice',
-    localizedNames: { cz: 'Holešovická tržnice (Pražská tržnice)', zh: '霍勒绍维采市场', de: "Markthallen Holleschowitz" },
+    localizedNames: { cz: 'Holešovická tržnice (Pražská tržnice)', zh: '霍莱绍维采市场', de: "Markthallen Holleschowitz" },
     labels: ['cultural', 'historicism'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -7869,7 +7869,7 @@ The market hall in the middle sells fruit and vegetables all year round, while o
 Tržní hala uprostřed prodává ovoce a zeleninu po celý rok, zatímco v dalších halách jsou dnes restaurace, kluby, galerie a divadlo Jatka78, jehož jméno připomíná minulost budovy.
 
 🎁 Bonus: Haly se dodnes označují starými čísly a velká tržní hala uprostřed je hala 22. Areál byl naplánován tak pečlivě, že zvířata, maso i lidé měli každý své vlastní cesty. Dnes tu proudí jen nakupující s rajčaty a lidé mířící na představení.`,
-      zh: `霍勒绍维采市场，又叫布拉格市场，是霍勒绍维采一大片砖砌厂房，当初是作为城市屠宰场建造的。如今这里是市场，旧厂房里有菜摊、商店、餐馆、画廊和一家剧院。
+      zh: `霍莱绍维采市场，又叫布拉格市场，是霍莱绍维采一大片砖砌厂房，当初是作为城市屠宰场建造的。如今这里是市场，旧厂房里有菜摊、商店、餐馆、画廊和一家剧院。
 
 布拉格王家首都中央屠宰场建于1893年至1895年，由建筑师约瑟夫·斯尔丁科设计。它像一座小城那样布局，一栋栋独立的新文艺复兴风格厂房排成整齐的网格，在当时是欧洲最现代化的屠宰场之一。它一直用到1983年，之后改成了市场。1989年后私营商贩纷纷入驻，1993年起整个园区作为文物受到保护。
 
@@ -7907,7 +7907,7 @@ The complex was designed by CMC Architects and built between 2012 and 2014 on fo
 Komplex navrhli CMC Architects a postaven byl v letech 2012 až 2014 na bývalých průmyslových pozemcích. Budova Art v Argentinské ulici s měkkou, zakřivenou fasádou má deset podlaží kanceláří nad obchody, budova Gen v ulici U Garáží je klidnější hranatý blok se sedmi podlažími. Obě sdílejí podzemní garáže a byly navrženy podle vysokých environmentálních standardů. Od začátku měl komplex umění nejen hostit kanceláře, ale i vystavovat, a v jeho prostorách se konaly výstavy českých i zahraničních umělců, módní přehlídky a vernisáže.
 
 🎁 Bonus: Budova pojmenovaná „Art“ kvůli svému zakřivenému tvaru dostála svému jménu dvakrát: jednou architekturou a podruhé tím, že ve svých halách vystavuje skutečné umění. Úředníci na cestě na poradu se tak bez námahy stávají návštěvníky galerie.`,
-      zh: `艺术基因大厦是霍勒绍维采老市场厅附近的一对办公楼，2014年落成。其中那栋圆润的“Art”楼已成为这个街区的视觉地标之一，整个建筑群还兼作艺术展览空间。
+      zh: `艺术基因大厦是霍莱绍维采老市场厅附近的一对办公楼，2014年落成。其中那栋圆润的“Art”楼已成为这个街区的视觉地标之一，整个建筑群还兼作艺术展览空间。
 
 建筑群由CMC建筑事务所设计，2012年至2014年间建在原工业用地上。阿根廷街上的“Art”楼立面柔和弯曲，十层办公空间下面是商铺；“U Garáží”街上的“Gen”楼则是一个更沉稳的长方体，共七层。两栋楼共用地下车库，按很高的环保标准设计。从一开始，这个建筑群就不只是办公楼，还要展示艺术，这里举办过捷克和国际艺术家的展览，还有时装秀和开幕酒会。
 
@@ -7975,9 +7975,9 @@ The complex was built between 2001 and 2004 and consists of a nineteen-storey to
 Komplex byl postaven v letech 2001 až 2004 a tvoří ho devatenáctipodlažní věž a nižší budova vedle ní s asi 21 000 metry čtverečními kanceláří. Z horních pater jsou široké výhledy na Vltavu, Holešovice, Libeň a Karlín. Věže stojí tam, kde kdysi rušný holešovický přístav překládal uhlí, dřevo a obilí, a od jejich dokončení se celé okolní nábřeží postupně zaplnilo novými kancelářemi a byty.
 
 🎁 Bonus: Budova jménem „Maják“ stojí přímo u ústí starého říčního přístavu, kam kdysi čluny potřebovaly navést. Jméno tiše připomíná pracovní minulost místa, i když ho žádná loď už desítky let nepotřebovala.`,
-      zh: `灯塔大厦是霍勒绍维采老港边上、利本大桥引道附近的一组办公建筑。它约80米高的玻璃塔楼，是这片沿河老工业区转型为商务区最早的标志之一。
+      zh: `灯塔大厦是霍莱绍维采老港边上、利本大桥引道附近的一组办公建筑。它约80米高的玻璃塔楼，是这片沿河老工业区转型为商务区最早的标志之一。
 
-建筑群在2001年至2004年间建成，由一座十九层的塔楼和旁边一栋较矮的楼组成，共有约两万一千平方米的办公空间。从高层可以远眺伏尔塔瓦河、霍勒绍维采、利本和卡尔林。大厦所在的地方，从前是繁忙的霍勒绍维采港装卸煤炭、木材和粮食的地方，大厦落成后，周围整片河岸逐渐被新的办公楼和住宅填满。
+建筑群在2001年至2004年间建成，由一座十九层的塔楼和旁边一栋较矮的楼组成，共有约两万一千平方米的办公空间。从高层可以远眺伏尔塔瓦河、霍莱绍维采、利本和卡尔林。大厦所在的地方，从前是繁忙的霍莱绍维采港装卸煤炭、木材和粮食的地方，大厦落成后，周围整片河岸逐渐被新的办公楼和住宅填满。
 
 🎁 彩蛋：一栋名叫“灯塔”的楼，就立在老河港的入口处，那里当年的驳船需要引导才能进港。这个名字悄悄致敬了这个地方的劳作往事，尽管几十年来已经没有哪条船需要它了。`,
       de: `Lighthouse Towers ist ein Bürokomplex am Rand des alten Hafens von Holešovice, nahe der Auffahrt zur Liebener Brücke. Sein gläserner Turm, etwa 80 Meter hoch, war eines der ersten Zeichen dafür, dass sich das alte Industriegebiet am Fluss in ein Geschäftsviertel verwandelt.
@@ -8181,7 +8181,7 @@ The Parkhotel was built in 1967 to designs by the architect Zdeněk Edel with Ji
 Parkhotel byl postaven roku 1967 podle návrhu architekta Zdeňka Edela s Jiřím Lavičkou a interiéry Aleny Šrámkové, nedaleko Veletržního paláce a Výstaviště. Byl určen pro zahraniční obchodníky a návštěvníky a patřil ke státnímu řetězci Interhotel, který nabízel vzácnou ochutnávku pohodlí západního typu. Jeho čistý pozdně modernistický design ukazuje vliv Le Corbusiera. Od roku 2014 prošel pečlivou rekonstrukcí, která mu vrátila původní podobu z roku 1967, a později ho převzal Mama Shelter, který zachoval prvky jako recepční pult a české tapiserie vedle své vlastní výrazné výzdoby.
 
 🎁 Bonus: Hotel postavený, aby zahraniční obchodní delegace ohromil úspěchy socialistického Československa, dnes patří veselé francouzské značce známé neonovými nápisy a svéráznými interiéry. Málokterá budova v Praze tak úplně změnila náladu a přitom si zachovala tvar.`,
-      zh: `妈妈庇护所布拉格酒店位于霍勒绍维采，设在原来的公园饭店里，那是共产主义捷克斯洛伐克最早建成的现代豪华酒店之一。这家法国连锁酒店用自己俏皮多彩的室内设计填满了这栋60年代的建筑，同时保留了一些最出彩的原有元素。
+      zh: `妈妈庇护所布拉格酒店位于霍莱绍维采，设在原来的公园饭店里，那是共产主义捷克斯洛伐克最早建成的现代豪华酒店之一。这家法国连锁酒店用自己俏皮多彩的室内设计填满了这栋60年代的建筑，同时保留了一些最出彩的原有元素。
 
 公园饭店在1967年建成，由建筑师兹德涅克·埃德尔和伊日·拉维奇卡设计，室内由阿莱娜·什拉姆科娃设计，靠近贸易博览宫和展览中心。它面向外国商人和访客，属于国营的国际饭店连锁，提供了一种难得的西式舒适体验。它简洁的晚期现代主义设计看得出勒·柯布西耶的影响。从2014年起，它经过精心翻修，恢复了1967年的原貌，后来由妈妈庇护所接手，在自己大胆的装饰旁边保留了接待台和捷克挂毯等元素。
 
@@ -8249,7 +8249,7 @@ It was designed by the architects Adolf Benš and Josef Kříž and built betwee
 Navrhli ji architekti Adolf Benš a Josef Kříž a postavena byla v letech 1927 až 1935 na místě bývalé továrny na klobouky. Otevřena byla 7. března 1935, v den 85. narozenin prezidenta Masaryka. Budova se skládá z několika do sebe zapadajících bloků, které stoupají k sedmipodlažní střední části, se železobetonovým skeletem obloženým světlými keramickými obkladačkami. Na svou dobu byla velmi moderní, s teplovzdušným vytápěním a větráním, díky němuž patřila k prvním klimatizovaným budovám v zemi. Po pečlivé rekonstrukci ateliéru TaK Architects se roku 2021 znovu otevřela jako kampus WPP s kancelářemi, kavárnami a prostory přístupnými veřejnosti.
 
 🎁 Bonus: Budova má dodnes své páternostery z roku 1935, otevřené kabiny, které se neustále pohybují ve smyčce a do kterých lidé za jízdy nastupují a vystupují. Skoro po sto letech stále každý den vozí úředníky nahoru a dolů.`,
-      zh: `霍勒绍维采、赫拉夫卡大桥脚下的布本斯卡街1号大楼，建于20年代和30年代，是布拉格电力公司的总部。奶白色的瓷砖饰面和长长的带形窗，让它成为捷克功能主义建筑的伟大地标之一，从2021年起这里是广告传播集团WPP的所在地。
+      zh: `霍莱绍维采、赫拉夫卡大桥脚下的布本斯卡街1号大楼，建于20年代和30年代，是布拉格电力公司的总部。奶白色的瓷砖饰面和长长的带形窗，让它成为捷克功能主义建筑的伟大地标之一，从2021年起这里是广告传播集团WPP的所在地。
 
 它由建筑师阿道夫·本什和约瑟夫·克日日设计，1927年至1935年间建在一座旧帽子厂的原址上，1935年3月7日马萨里克总统85岁生日那天启用。大楼由几个相互咬合的体块组成，逐级升高到七层的中央部分，钢筋混凝土框架外面贴着浅色瓷砖。在当时它非常现代，配有热风供暖和通风系统，是全国最早的空调建筑之一。经过TaK建筑事务所的精心改造，它在2021年作为WPP园区重新开放，有办公室、咖啡馆和对公众开放的空间。
 
@@ -8351,11 +8351,11 @@ The building was designed by the studio Jakub Cigler Architekti and stands at th
 Budovu navrhl ateliér Jakub Cigler Architekti a stojí na rohu Plynární a Argentinské ulice v oblasti bývalých průmyslových pozemků v Holešovicích, která se mění v novou městskou čtvrť. Má sedm podlaží s asi 20 000 metry čtverečními kanceláří a obchody v přízemí, k tomu dětskou skupinu a další zázemí pro zaměstnance. Patřila k prvním budovám v České republice, které získaly certifikát WELL pro zdravá pracoviště, vedle nejvyššího hodnocení LEED Platinum za udržitelný design.
 
 🎁 Bonus: Běžecká dráha na střeše byla jednou z prvních svého druhu na kancelářské budově v Evropě. Někde nad Holešovicemi běhají úředníci o polední pauze kolečka přímo nad stoly, ke kterým se pak vrátí.`,
-      zh: `远见大厦是霍勒绍维采火车站地铁站附近的一栋办公楼，2018年落成。它的设计非常注重在里面工作的人的健康与舒适，最出名的是屋顶上有一条跑道。
+      zh: `远见大厦是霍莱绍维采火车站地铁站附近的一栋办公楼，2018年落成。它的设计非常注重在里面工作的人的健康与舒适，最出名的是屋顶上有一条跑道。
 
-大楼由雅库布·齐格勒建筑事务所设计，位于普林纳尔尼街和阿根廷街的拐角，霍勒绍维采这片原工业用地正在转变为一个新城区。大楼共七层，约两万平方米办公空间，底层是商铺，还有托儿所和其他员工设施。它是捷克最早获得WELL健康建筑认证的建筑之一，同时获得了可持续设计的最高等级LEED铂金认证。
+大楼由雅库布·齐格勒建筑事务所设计，位于普林纳尔尼街和阿根廷街的拐角，霍莱绍维采这片原工业用地正在转变为一个新城区。大楼共七层，约两万平方米办公空间，底层是商铺，还有托儿所和其他员工设施。它是捷克最早获得WELL健康建筑认证的建筑之一，同时获得了可持续设计的最高等级LEED铂金认证。
 
-🎁 彩蛋：屋顶跑道是欧洲办公楼里最早的此类设施之一。在霍勒绍维采上空的某处，上班族们利用午休跑圈，脚下正是他们待会儿要回去的办公桌。`,
+🎁 彩蛋：屋顶跑道是欧洲办公楼里最早的此类设施之一。在霍莱绍维采上空的某处，上班族们利用午休跑圈，脚下正是他们待会儿要回去的办公桌。`,
       de: `Visionary ist ein Bürogebäude nahe der Metrostation Nádraží Holešovice, fertiggestellt 2018. Es wurde mit besonderem Augenmerk auf Gesundheit und Wohlbefinden der Menschen entworfen, die darin arbeiten, und ist vor allem für die Laufbahn auf seinem Dach bekannt.
 
 Entworfen hat das Gebäude das Büro Jakub Cigler Architekti; es steht an der Ecke der Straßen Plynární und Argentinská, auf ehemaligem Industriegelände in Holešovice, das zu einem neuen Stadtviertel umgebaut wird. Es hat sieben Geschosse mit rund 20.000 Quadratmetern Büros und Läden im Erdgeschoss, dazu eine Kinderkrippe und weitere Einrichtungen für die Beschäftigten. Es gehörte zu den ersten Gebäuden in Tschechien, die das WELL-Zertifikat für gesunde Arbeitsplätze erhielten, neben der höchsten Stufe LEED Platinum für nachhaltiges Bauen.
@@ -8385,11 +8385,11 @@ The building was put up between 1937 and 1940 to designs by the architects Josef
 Dům byl postaven v letech 1937 až 1940 podle návrhu architektů Josefa Šolce a Jaroslava Stockar-Bernkopfa pro penzijní fond zaměstnanců Národní banky Československé na místě bývalé továrny na prádlo. Jeho kino s víc než sedmi sty místy se otevřelo 30. srpna 1940 Fričovou komedií Kristián. Průčelí spojuje černobílé keramické obklady s prostými omítnutými stěnami. Po mnoha desetiletích se kino zavřelo a roku 2007 se po rekonstrukci znovu otevřelo jako nezávislé kino s kavárnou. Od té doby bylo několikrát modernizováno, naposledy roku 2025, ale zachovalo si uvolněný, neformální charakter.
 
 🎁 Bonus: Než tu stálo kino a byty, sídlila na tomto pozemku továrna na prádlo. Generace Pražanů tak na stejném kousku Holešovic přešly od nákupu spodků ke sledování artových filmů.`,
-      zh: `奥科电影院是霍勒绍维采的一家独立影院，开在一栋30年代末功能主义公寓楼的底层。它是布拉格最受喜爱的艺术影院之一，最出名的一点是观众可以坐在懒人沙发、长沙发和躺椅上看电影。
+      zh: `奥科电影院是霍莱绍维采的一家独立影院，开在一栋30年代末功能主义公寓楼的底层。它是布拉格最受喜爱的艺术影院之一，最出名的一点是观众可以坐在懒人沙发、长沙发和躺椅上看电影。
 
 这栋楼在1937年至1940年间为捷克斯洛伐克国家银行职员养老基金而建，由建筑师约瑟夫·绍尔茨和雅罗斯拉夫·斯托卡尔-伯恩科普夫设计，地址原是一家内衣厂。楼里的电影院有七百多个座位，1940年8月30日以马丁·弗里奇的喜剧《克里斯蒂安》开业。立面把黑白瓷砖和朴素的抹灰墙结合在一起。几十年后影院关门，2007年经过改造重新开张，成了一家带咖啡馆的独立影院。此后它又几经现代化改造，最近一次在2025年，但一直保持着轻松随意的气质。
 
-🎁 彩蛋：在电影院和公寓出现之前，这块地上是一家内衣厂。一代又一代布拉格人，就在霍勒绍维采这同一小块地方，从买秋裤变成了看艺术片。`,
+🎁 彩蛋：在电影院和公寓出现之前，这块地上是一家内衣厂。一代又一代布拉格人，就在霍莱绍维采这同一小块地方，从买秋裤变成了看艺术片。`,
       de: `Das Bio Oko ist ein unabhängiges Kino in Holešovice, untergebracht im Erdgeschoss eines funktionalistischen Wohnblocks aus den späten 1930er Jahren. Es gehört zu den beliebtesten Programmkinos Prags und ist unter anderem dafür bekannt, dass man Filme hier auf Sitzsäcken, Sofas und Liegestühlen ansehen kann.
 
 Das Gebäude entstand zwischen 1937 und 1940 nach Entwürfen der Architekten Josef Šolc und Jaroslav Stockar-Bernkopf für die Pensionskasse der Angestellten der Tschechoslowakischen Nationalbank, auf dem Gelände einer ehemaligen Wäschefabrik. Sein Kino mit mehr als siebenhundert Plätzen öffnete am 30. August 1940 mit Martin Fričs Komödie „Kristián“. Die Fassade verbindet schwarze und weiße Keramikfliesen mit schlichten verputzten Wänden. Nach vielen Jahrzehnten schloss das Kino und öffnete 2007 nach einer Renovierung wieder als unabhängiges Kino mit Café. Seitdem wurde es mehrmals modernisiert, zuletzt 2025, hat aber seinen entspannten, ungezwungenen Charakter bewahrt.
@@ -8544,7 +8544,7 @@ Doch auch diese Brücke ist nicht das letzte Wort. Mit etwa 5,4 Metern ist ihre 
   {
     name: 'Teplárna Holešovice',
     slug: 'teplarna-holesovice',
-    localizedNames: { cz: 'Teplárna Holešovice', zh: '霍勒绍维采热电厂（Teplárna Holešovice）', de: "Heizkraftwerk Holešovice" },
+    localizedNames: { cz: 'Teplárna Holešovice', zh: '霍莱绍维采热电厂（Teplárna Holešovice）', de: "Heizkraftwerk Holešovice" },
     labels: ['factory'],
     district: 'Praha 7',
     quarter: 'Holešovice',
@@ -8563,7 +8563,7 @@ At the end of the 19th century Prague decided it needed one central power statio
 Koncem 19. století se Praha rozhodla, že potřebuje jednu ústřední elektrárnu, která bude zásobovat město a hlavně jeho nové elektrické tramvaje. Elektrárna podle návrhu Františka Schlaffera byla postavena v letech 1898 až 1900 a proud začala vyrábět v dubnu 1900. Komíny vyrůstaly jeden po druhém od roku 1899 do počátku 10. let, až byly čtyři, pohled, jaký v českých zemích neměl obdoby. Od 20. let dodávala také teplo okolním budovám, mezi nimi novému Veletržnímu paláci, jako jedna z prvních soustav dálkového vytápění v zemi, a nakonec přešla z výroby elektřiny na výrobu tepla. Její historické budovy jsou od počátku 21. století chráněnými památkami.
 
 🎁 Bonus: Pražané čtyřem komínům přezdívají „tři fáze a nula“, elektrikářský vtip o tom, jak se rozvádí elektrický proud. Generace místních tak udělaly mírně odbornou slovní hříčku pokaždé, když ukázaly na panorama.`,
-      zh: `霍勒绍维采热电厂位于霍勒绍维采的伏尔塔瓦河岸边，顶着四根高高的砖砌烟囱，一百多年来一直是布拉格北部天际线的一部分。它起初是这座城市的第一座中央发电厂。
+      zh: `霍莱绍维采热电厂位于霍莱绍维采的伏尔塔瓦河岸边，顶着四根高高的砖砌烟囱，一百多年来一直是布拉格北部天际线的一部分。它起初是这座城市的第一座中央发电厂。
 
 19世纪末，布拉格决定需要一座中央发电厂，为全城、尤其是新开通的有轨电车供电。电厂由弗朗蒂谢克·施拉弗设计，1898年至1900年建成，1900年4月开始发电。烟囱从1899年到20世纪10年代初一根接一根地立起来，最后有了四根，在捷克土地上是独一无二的景象。从20年代起，它还为周围的建筑供暖，其中包括新建的博览会宫，是全国最早的区域供热系统之一，后来它干脆从发电改成了供热。它的历史建筑从21世纪初起就是受保护的文物。
 
@@ -8605,13 +8605,13 @@ Socha Kima v zapnutém maoistickém saku a v barvě bronzu vznikla pro multimedi
 Socha je výsměchem režimu. Severní Korea je plná obřích soch Kimova děda a otce, jenže ty vznikly až po jejich smrti a socha žijícího vůdce tam byla skoro nevídaná. Když státní televize v březnu 2026 ukázala první sochu Kim Čong-una, usměvavou polopostavu s rukou v kapse kabátu, odborníci to označili za velmi neobvyklé. Ta holešovická se neusmívá.
 
 🎁 Bonus: Výstava Kimovo stěhování sem oznámila třemi krátkými větami: „Tento muž má miliony fotek. Jeho oběti žádnou. Přidáš mu další?“`,
-      zh: `霍勒绍维采的Cross Club看上去就像一台蒸汽朋克机器吞下了一栋楼。它的里里外外都布满了齿轮、管道、灯具和会动的金属零件，几乎全是废铁做的，是布拉格最有名的另类音乐俱乐部之一。2026年夏天起，它的花园里多了一位意想不到的客人：一尊比真人还高的金正恩，举着手臂敬礼，站在一摊血泊里。
+      zh: `霍莱绍维采的Cross Club看上去就像一台蒸汽朋克机器吞下了一栋楼。它的里里外外都布满了齿轮、管道、灯具和会动的金属零件，几乎全是废铁做的，是布拉格最有名的另类音乐俱乐部之一。2026年夏天起，它的花园里多了一位意想不到的客人：一尊比真人还高的金正恩，举着手臂敬礼，站在一摊血泊里。
 
-俱乐部由弗朗蒂谢克·“萨德拉”·赫梅利克和几个朋友在2002年创办，位于扬科夫佐瓦街和普林纳尔尼街的拐角。它起初只是一个小空间，二十年间扩建成一栋错综复杂的三层场所，其间还靠一次众筹募集了五十多万克朗继续扩建。如今这里有两个室内舞台、好几个酒吧、一家咖啡馆、一个小剧场、排练室，还有带自己舞台的户外花园。节目刻意偏向主流夜生活不太碰的风格，从鼓打贝斯到实验音乐。俱乐部里几乎每件金属物件，最初都是别的东西：旧管子、机器零件、工业霍勒绍维采留下的边角料。
+俱乐部由弗朗蒂谢克·“萨德拉”·赫梅利克和几个朋友在2002年创办，位于扬科夫佐瓦街和普林纳尔尼街的拐角。它起初只是一个小空间，二十年间扩建成一栋错综复杂的三层场所，其间还靠一次众筹募集了五十多万克朗继续扩建。如今这里有两个室内舞台、好几个酒吧、一家咖啡馆、一个小剧场、排练室，还有带自己舞台的户外花园。节目刻意偏向主流夜生活不太碰的风格，从鼓打贝斯到实验音乐。俱乐部里几乎每件金属物件，最初都是别的东西：旧管子、机器零件、工业霍莱绍维采留下的边角料。
 
-这尊穿着扣得严严实实的中山装、通身青铜色的金正恩像，是为韩国学学者妮娜·什皮塔尔尼科娃的多媒体展览《墙后的生活》做的。她2011年和2012年在平壤留过学，写过好几本关于朝鲜的书。展览2026年春天在霍勒绍维采市场的13号馆举办，把这个政权的宣传品和逃离它的人的故事摆在一起。什皮塔尔尼科娃本以为观众会排队跟雕像自拍，结果一个都没有。展览结束后，金正恩搬进了俱乐部的花园，脚下那摊红色也跟着一起来了。
+这尊穿着扣得严严实实的中山装、通身青铜色的金正恩像，是为韩国学学者妮娜·什皮塔尔尼科娃的多媒体展览《墙后的生活》做的。她2011年和2012年在平壤留过学，写过好几本关于朝鲜的书。展览2026年春天在霍莱绍维采市场的13号馆举办，把这个政权的宣传品和逃离它的人的故事摆在一起。什皮塔尔尼科娃本以为观众会排队跟雕像自拍，结果一个都没有。展览结束后，金正恩搬进了俱乐部的花园，脚下那摊红色也跟着一起来了。
 
-这座雕像是在嘲讽这个政权。朝鲜遍地都是金正恩祖父和父亲的巨型雕像，但都是他们死后才立的，给在世的领袖立像，在那里几乎闻所未闻。2026年3月，朝鲜官方电视台播出了第一座金正恩雕像，是一尊面带微笑、一只手插在大衣口袋里的半身像，专家称之为“非常罕见”。霍勒绍维采这一尊，可没在笑。
+这座雕像是在嘲讽这个政权。朝鲜遍地都是金正恩祖父和父亲的巨型雕像，但都是他们死后才立的，给在世的领袖立像，在那里几乎闻所未闻。2026年3月，朝鲜官方电视台播出了第一座金正恩雕像，是一尊面带微笑、一只手插在大衣口袋里的半身像，专家称之为“非常罕见”。霍莱绍维采这一尊，可没在笑。
 
 🎁 彩蛋：展览宣布金正恩搬到这里时，只写了三句话：“这个人有几百万张照片。他的受害者一张也没有。你要再给他添一张吗？”`,
       de: `Der Cross Club in Holešovice sieht aus, als hätte eine Steampunk-Maschine ein Gebäude verschluckt. Seine Wände sind innen wie außen mit Zahnrädern, Rohren, Lampen und beweglichen Metallteilen bedeckt, fast alles aus Schrott, und er ist einer der bekanntesten alternativen Musikclubs Prags. Seit Sommer 2026 hat sein Garten einen unerwarteten Gast: einen überlebensgroßen Kim Jong-un mit zum Gruß erhobenem Arm, der in einer Blutlache steht.
@@ -8647,9 +8647,9 @@ The company was founded in 1909 by a group of millers who wanted a large modern 
 Společnost založila roku 1909 skupina mlynářů, kteří chtěli vlastní velký moderní mlýn. Místo vybrali kvůli blízkosti nového holešovického přístavu na Vltavě. Architektonický návrh pochází od Bohumila Hypšmana, žáka Otto Wagnera ve Vídni, který dal budově mnohem víc elegance, než mlýn nezbytně potřeboval. Mlýn zahájil provoz v září 1910 a dokázal denně semlít asi 160 tun pšenice a 50 tun žita. V 90. letech byla technologie odstraněna a sýpka a některé další budovy zbořeny. Dochovaný mlýn a skladiště mouky byly roku 2003 prohlášeny kulturní památkou a v letech 2006 až 2008 přestavěny na kanceláře.
 
 🎁 Bonus: Tenhle mlýn vděčí za svou existenci obchodnímu sporu: byl postaven, aby chránil českou mouku před levnější uherskou konkurencí uvnitř téže říše. Dnes v budově, která kdysi vedla obilnou válku, sídlí tiché kanceláře typu open space.`,
-      zh: `霍勒绍维采的股份制蒸汽磨坊是老河港旁一座新艺术风格的工业建筑，如今改建成了Classic 7商务园区的办公楼。它当初是为了让捷克磨坊主能与从匈牙利涌来的廉价粮食竞争而建的。
+      zh: `霍莱绍维采的股份制蒸汽磨坊是老河港旁一座新艺术风格的工业建筑，如今改建成了Classic 7商务园区的办公楼。它当初是为了让捷克磨坊主能与从匈牙利涌来的廉价粮食竞争而建的。
 
-1909年，一群磨坊主创办了这家公司，想拥有一座属于自己的大型现代磨坊。他们看中这里，是因为离伏尔塔瓦河上新建的霍勒绍维采港很近。建筑设计出自博胡米尔·希普什曼，他曾在维也纳师从奥托·瓦格纳，给这栋楼赋予了远超一座磨坊所需的优雅。磨坊在1910年9月投产，每天能磨约160吨小麦和50吨黑麦。90年代设备被拆走，粮仓和其他一些建筑被拆除。留存下来的磨坊和面粉库在2003年被定为文物，2006年至2008年改建成了办公楼。
+1909年，一群磨坊主创办了这家公司，想拥有一座属于自己的大型现代磨坊。他们看中这里，是因为离伏尔塔瓦河上新建的霍莱绍维采港很近。建筑设计出自博胡米尔·希普什曼，他曾在维也纳师从奥托·瓦格纳，给这栋楼赋予了远超一座磨坊所需的优雅。磨坊在1910年9月投产，每天能磨约160吨小麦和50吨黑麦。90年代设备被拆走，粮仓和其他一些建筑被拆除。留存下来的磨坊和面粉库在2003年被定为文物，2006年至2008年改建成了办公楼。
 
 🎁 彩蛋：这座磨坊的存在要归功于一场贸易纷争：它是为了在同一个帝国内部保护捷克面粉、抵御更便宜的匈牙利货而建的。如今这栋曾经打过一场“粮食战争”的楼里，是安安静静的开放式办公室。`,
       de: `Die Akciové parní mlýny, die Aktien-Dampfmühlen in Holešovice, sind ein Industriebau im Jugendstil am alten Flusshafen, heute als Classic 7 Business Park zu Büros umgebaut. Errichtet wurden sie, damit tschechische Müller gegen das billige Getreide bestehen konnten, das aus Ungarn hereinströmte.
@@ -8681,9 +8681,9 @@ The idea first appeared in 1999 as part of plans to revive Štvanice island. Con
 Nápad se poprvé objevil roku 1999 jako součást plánů na oživení Štvanice. Stavba konečně začala v lednu 2022 a po otevření lávka nahradila malý přívoz, který tu léta převážel lidi. Navrhli ji Petr Tej, Marek Blank a Jan Mourek a je postavena z ultravysokohodnotného betonu, díky němuž může být pozoruhodně tenká: čtyři pole o rozpětí až 84 metrů, otevřená chodcům i cyklistům. Její bronzové zábradlí zdobí malé zvířecí hlavy od sochaře Aleše Hvízdala: zajíci směrem ke Štvanici, starému honebnímu místu, jehož jméno pochází od štvanic, býci směrem k Holešovicím s bývalými jatkami a koně směrem ke Karlínu.
 
 🎁 Bonus: Většina lidí se zábradlí drží, aniž by se na něj podívala, ale zvířata na něm vyprávějí kus místní historie: kde se štvali zajíci, kam se vodil dobytek a kde kdysi pracovali koně. Lávka, která vám poví, kde jste, pokud se zastavíte a podíváte.`,
-      zh: `HolKa是一座纤细的白色人行桥，经斯特瓦尼采岛尖端横跨伏尔塔瓦河，连接霍勒绍维采和卡尔林。昵称取自两个街区名字的组合，桥在2023年7月通行，此前已经规划了二十多年。
+      zh: `HolKa是一座纤细的白色人行桥，经斯特瓦尼采岛尖端横跨伏尔塔瓦河，连接霍莱绍维采和卡尔林。昵称取自两个街区名字的组合，桥在2023年7月通行，此前已经规划了二十多年。
 
-这个设想最早在1999年出现，是复兴斯特瓦尼采岛计划的一部分。2022年1月终于动工，通行后取代了多年来在这里摆渡的一条小渡船。桥由彼得·泰伊、马雷克·布兰克和扬·莫雷克设计，用超高性能混凝土建成，因此可以做得格外纤薄：四跨，最大跨度84米，行人和骑车人都能通行。青铜扶手上装饰着雕塑家阿莱什·赫维兹达尔做的小动物头像：朝斯特瓦尼采的一头是野兔，那里从前是狩猎场，岛名就来自“围猎”；朝霍勒绍维采的一头是公牛，那里有过屠宰场；朝卡尔林的一头是马。
+这个设想最早在1999年出现，是复兴斯特瓦尼采岛计划的一部分。2022年1月终于动工，通行后取代了多年来在这里摆渡的一条小渡船。桥由彼得·泰伊、马雷克·布兰克和扬·莫雷克设计，用超高性能混凝土建成，因此可以做得格外纤薄：四跨，最大跨度84米，行人和骑车人都能通行。青铜扶手上装饰着雕塑家阿莱什·赫维兹达尔做的小动物头像：朝斯特瓦尼采的一头是野兔，那里从前是狩猎场，岛名就来自“围猎”；朝霍莱绍维采的一头是公牛，那里有过屠宰场；朝卡尔林的一头是马。
 
 🎁 彩蛋：大多数人扶着栏杆却从不看它一眼，可上面的动物讲着一小段本地历史：野兔在哪儿被追猎，牛被赶去了哪儿，马又曾在哪儿干活。只要你停下来看看，这座桥会告诉你身在何处。`,
       de: `HolKa ist der schlanke weiße Steg über die Moldau zwischen Holešovice und Karlín, über die Spitze der Hetzinsel (Štvanice) hinweg. Sein Spitzname verbindet die Namen der beiden Stadtteile, und eröffnet wurde er im Juli 2023 nach mehr als zwanzig Jahren Planung.
@@ -8715,9 +8715,9 @@ The new city slaughterhouse in Holešovice, opened in 1895, needed a better link
 Nová městská jatka v Holešovicích, otevřená roku 1895, potřebovala lepší spojení s centrem. Jižní část mostu přes plavební komoru byla postavena jako železná příhradová konstrukce v letech 1908 až 1910, zatímco část mezi Štvanicí a Holešovicemi vznikla jako betonové oblouky v letech 1910 a 1911 podle návrhu architekta Pavla Janáka a inženýra Františka Mencla. Pojmenován byl po Josefu Hlávkovi (1831–1908), architektovi, staviteli a velkém mecenáši. Sochař Jan Štursa vytvořil na holešovickém konci sousoší Práce a Humanita a Bohumil Kafka a Ladislav Kofránek reliéfy na pilířích. V letech 1958 až 1962 byl most výrazně rozšířen, aby unesl hlavní severojižní silnici města.
 
 🎁 Bonus: Most zdobený vznešenými alegoriemi Práce a Humanity byl postaven hlavně proto, aby se dělníci a dobytek snáz dostali na jatka. Za nejvelkolepějšími pražskými gesty se někdy skrývají ty nejpraktičtější důvody.`,
-      zh: `赫拉夫卡大桥经由斯特瓦尼采岛横跨伏尔塔瓦河，连接新城和霍勒绍维采，是全国最宽的桥梁之一。它建于20世纪初，很大程度上是因为一座屠宰场。
+      zh: `赫拉夫卡大桥经由斯特瓦尼采岛横跨伏尔塔瓦河，连接新城和霍莱绍维采，是全国最宽的桥梁之一。它建于20世纪初，很大程度上是因为一座屠宰场。
 
-1895年启用的霍勒绍维采新市屠宰场，需要一条与市中心更好的连接。大桥南段跨过河上的船闸，在1908年至1910年间建成铁桁架结构；斯特瓦尼采和霍勒绍维采之间的一段则在1910年和1911年建成混凝土拱桥，由建筑师帕维尔·亚纳克和工程师弗朗蒂谢克·门茨尔设计。大桥以约瑟夫·赫拉夫卡（1831–1908）命名，他是建筑师、营造商，也是伟大的慈善家。雕塑家扬·什图尔萨在霍勒绍维采一端创作了“劳动”和“人道”两组雕像，博胡米尔·卡夫卡和拉迪斯拉夫·科弗拉内克为桥墩做了浮雕。1958年至1962年，大桥被大幅拓宽，以承载城市南北向的主干道。
+1895年启用的霍莱绍维采新市屠宰场，需要一条与市中心更好的连接。大桥南段跨过河上的船闸，在1908年至1910年间建成铁桁架结构；斯特瓦尼采和霍莱绍维采之间的一段则在1910年和1911年建成混凝土拱桥，由建筑师帕维尔·亚纳克和工程师弗朗蒂谢克·门茨尔设计。大桥以约瑟夫·赫拉夫卡（1831–1908）命名，他是建筑师、营造商，也是伟大的慈善家。雕塑家扬·什图尔萨在霍莱绍维采一端创作了“劳动”和“人道”两组雕像，博胡米尔·卡夫卡和拉迪斯拉夫·科弗拉内克为桥墩做了浮雕。1958年至1962年，大桥被大幅拓宽，以承载城市南北向的主干道。
 
 🎁 彩蛋：一座装饰着“劳动”和“人道”这样崇高寓意的大桥，建造的主要目的却是让工人和牲口能更方便地去屠宰场。布拉格最宏大的手笔，背后有时是最实际的理由。`,
       de: `Die Hlávka-Brücke überquert die Moldau zwischen der Neustadt und Holešovice über die Insel Štvanice und ist eine der breitesten Brücken des Landes. Gebaut wurde sie Anfang des 20. Jahrhunderts, und zwar großenteils wegen eines Schlachthofs.
@@ -17731,28 +17731,28 @@ Ein seltenerer, scheuerer Nachbar erobert sich den Fluss anderswo in der Stadt e
 
 In November 1941, Nazi authorities established a ghetto in the fortress town of Terezín as a collection and transit camp for Jews deported first from the Protectorate of Bohemia and Moravia, and later from across occupied Europe. Roughly 140,000 Jewish prisoners passed through its gates. More than 87,000 of them were deported onward to extermination sites, chiefly Auschwitz-Birkenau, and fewer than 3,800 of those lived to see liberation. Nearly 35,000 more died within Terezín itself, from starvation, disease epidemics, and the brutality of camp guards.
 
-In June 1944, the Nazis staged an elaborate deception for a visiting delegation of the International Red Cross, temporarily improving conditions and presenting a fabricated cultural program to hide the reality of mass death and deportation from outside observers, a falsification later extended into a propaganda film. The camp's separate Small Fortress operated as a Gestapo political prison throughout the occupation, and a National Cemetery now stands before its walls, holding the remains of victims from both institutions. The site has been preserved and administered as a memorial since 1947.
+In June 1944, the Nazis staged an elaborate deception for a visiting delegation of the International Red Cross, temporarily improving conditions and presenting a fabricated cultural program to hide the reality of mass death and deportation from outside observers, a falsification later extended into a propaganda film. The camp's separate Small Fortress operated as a Gestapo political prison throughout the occupation. The words “Arbeit macht frei” (“Work sets you free”) that visitors see today are above the gate to its first courtyard, not in the ghetto. A National Cemetery now stands before its walls, holding the remains of victims from both institutions. The site has been preserved and administered as a memorial since 1947.
 
 🎁 Bonus: The Red Cross delegation's 1944 report on Terezín was accepted largely at face value. It is a reminder of how easily atrocity can be concealed behind a rehearsed performance, and part of why memorials like this one exist: to hold the fuller record that a single staged visit was designed to hide.`,
       cz: `Vítej u Památníku Terezín, zachovaného na místě nacistického koncentračního a přestupního tábora, kde bylo mezi lety 1941 a 1945 vězněno desetitisíce lidí, místa, které si žádá vzpomínku, nikoli zábavu.
 
 V listopadu 1941 zřídily nacistické úřady v pevnostním městě Terezín ghetto jako sběrný a přestupní tábor pro Židy deportované nejprve z Protektorátu Čechy a Morava a později z celé okupované Evropy. Jeho branami prošlo přibližně 140 000 židovských vězňů. Více než 87 000 z nich bylo transportováno dál do vyhlazovacích táborů, především do Osvětimi-Birkenau, a osvobození se dožilo méně než 3 800 z nich. Přímo v Terezíně zemřelo dalších téměř 35 000 lidí, na následky hladu, epidemií nemocí a brutality dozorců.
 
-V červnu 1944 nacisté zinscenovali propracovaný podvod pro navštěvující delegaci Mezinárodního výboru Červeného kříže: dočasně vylepšili podmínky a předvedli zfalšovaný kulturní program, aby před vnějšími pozorovateli zakryli realitu hromadného umírání a deportací. Tuto lež později rozšířili i do propagandistického filmu. Samostatná Malá pevnost sloužila po celou dobu okupace jako gestapácké politické vězení a před jejími hradbami dnes stojí Národní hřbitov, kde odpočívají oběti obou zařízení. Místo je od roku 1947 zachováváno a spravováno jako památník.
+V červnu 1944 nacisté zinscenovali propracovaný podvod pro navštěvující delegaci Mezinárodního výboru Červeného kříže: dočasně vylepšili podmínky a předvedli zfalšovaný kulturní program, aby před vnějšími pozorovateli zakryli realitu hromadného umírání a deportací. Tuto lež později rozšířili i do propagandistického filmu. Samostatná Malá pevnost sloužila po celou dobu okupace jako gestapácké politické vězení. Nápis „Arbeit macht frei“ („Práce osvobozuje“), který dnes návštěvníci vidí, je nad branou do jejího prvního dvora, ne v ghettu. Před jejími hradbami dnes stojí Národní hřbitov, kde odpočívají oběti obou zařízení. Místo je od roku 1947 zachováváno a spravováno jako památník.
 
 🎁 Bonus: Zpráva delegace Červeného kříže z roku 1944 o Terezíně byla z velké části přijata za bernou minci. Je to připomínka toho, jak snadno lze zvěrstvo skrýt za nacvičeným představením, a jeden z důvodů, proč takové památníky jako tento existují: aby uchovaly úplnější záznam toho, co jedna zinscenovaná návštěva měla za úkol zakrýt.`,
       zh: `欢迎来到特雷津纪念馆，它坐落在一座纳粹集中及转运营的旧址上，1941年至1945年间，数以万计的囚犯曾被关押于此。这是一个需要铭记、而非消遣的地方。
 
 1941年11月，纳粹当局在要塞小镇特雷津建立了一座犹太人隔都，作为集中转运营，用于关押先是从波希米亚和摩拉维亚保护国、后来从整个被占领欧洲各地遣送来的犹太人。约有14万名犹太囚犯曾经经过这里的大门。其中超过8.7万人被继续转运至灭绝营，主要是奥斯维辛-比克瑙集中营，而其中活到解放的人不足3,800人。另有近3.5万人死于特雷津营地本身，死于饥饿、疾病流行以及看守的暴行。
 
-1944年6月，纳粹为来访的国际红十字会代表团精心策划了一场骗局：暂时改善营地条件，并上演了一场伪造的文化节目，以此向外界观察者掩盖大规模死亡与遣送的真相。这场造假后来甚至被扩展拍成了一部宣传影片。营地另设的"小要塞"在整个占领期间被用作盖世太保的政治监狱；如今其城墙前立有一座国家公墓，安葬着来自这两处设施的遇难者遗骸。自1947年起，这处遗址便作为纪念地被保存和管理至今。
+1944年6月，纳粹为来访的国际红十字会代表团精心策划了一场骗局：暂时改善营地条件，并上演了一场伪造的文化节目，以此向外界观察者掩盖大规模死亡与遣送的真相。这场造假后来甚至被扩展拍成了一部宣传影片。营地另设的"小要塞"在整个占领期间被用作盖世太保的政治监狱。参观者今天看到的那句“劳动使人自由”（Arbeit macht frei），就在小要塞第一个院子的门上，而不是在隔都里。如今小要塞的城墙前立有一座国家公墓，安葬着来自这两处设施的遇难者遗骸。自1947年起，这处遗址便作为纪念地被保存和管理至今。
 
 🎁 彩蛋：1944年红十字会代表团关于特雷津的报告，在很大程度上被外界照单全收。这提醒着人们，一场精心排演的表演，足以轻易掩盖暴行；而这也正是为什么这样的纪念馆得以存在：为了保存那份更完整的记录，去弥补一次刻意安排的参观本想掩盖的真相。`,
       de: `Willkommen in der Gedenkstätte Theresienstadt, die auf dem Gelände eines nationalsozialistischen Konzentrations- und Durchgangslagers erhalten ist, in dem zwischen 1941 und 1945 Zehntausende Häftlinge festgehalten wurden: ein Ort, der Erinnerung verlangt, nicht Unterhaltung.
 
 Im November 1941 richteten die NS-Behörden in der Festungsstadt Theresienstadt ein Ghetto ein, als Sammel- und Durchgangslager für Juden, die zunächst aus dem Protektorat Böhmen und Mähren und später aus dem ganzen besetzten Europa deportiert wurden. Rund 140.000 jüdische Häftlinge gingen durch seine Tore. Mehr als 87.000 von ihnen wurden weiter in Vernichtungsstätten deportiert, vor allem nach Auschwitz-Birkenau, und weniger als 3.800 von ihnen erlebten die Befreiung. Fast 35.000 weitere starben in Theresienstadt selbst, an Hunger, an Seuchen und an der Brutalität der Wachmannschaften.
 
-Im Juni 1944 inszenierten die Nationalsozialisten für eine Delegation des Internationalen Roten Kreuzes eine aufwendige Täuschung: Sie verbesserten vorübergehend die Bedingungen und führten ein gefälschtes Kulturprogramm vor, um die Wirklichkeit von Massensterben und Deportation vor Beobachtern von außen zu verbergen. Diese Fälschung wurde später zu einem Propagandafilm ausgeweitet. Die separate Kleine Festung diente während der gesamten Besatzung als politisches Gefängnis der Gestapo, und vor ihren Mauern liegt heute ein Nationalfriedhof mit den sterblichen Überresten von Opfern beider Einrichtungen. Seit 1947 wird der Ort als Gedenkstätte erhalten und verwaltet.
+Im Juni 1944 inszenierten die Nationalsozialisten für eine Delegation des Internationalen Roten Kreuzes eine aufwendige Täuschung: Sie verbesserten vorübergehend die Bedingungen und führten ein gefälschtes Kulturprogramm vor, um die Wirklichkeit von Massensterben und Deportation vor Beobachtern von außen zu verbergen. Diese Fälschung wurde später zu einem Propagandafilm ausgeweitet. Die separate Kleine Festung diente während der gesamten Besatzung als politisches Gefängnis der Gestapo. Die Worte „Arbeit macht frei“, die Besucher heute sehen, stehen über dem Tor zu ihrem ersten Hof, nicht im Ghetto. Vor ihren Mauern liegt heute ein Nationalfriedhof mit den sterblichen Überresten von Opfern beider Einrichtungen. Seit 1947 wird der Ort als Gedenkstätte erhalten und verwaltet.
 
 🎁 Bonus: Der Bericht der Rotkreuz-Delegation von 1944 über Theresienstadt wurde weitgehend für bare Münze genommen. Er erinnert daran, wie leicht sich ein Verbrechen hinter einer einstudierten Vorführung verbergen lässt, und ist ein Grund, warum es Gedenkstätten wie diese gibt: Sie bewahren die vollständigere Überlieferung dessen, was ein einziger inszenierter Besuch verbergen sollte.`,
     },
@@ -50345,6 +50345,53 @@ Die Berufsfachschule Jarov wurde 1973 eröffnet, nach rund sechs Jahren Planung 
 In den 1990er Jahren wollten plötzlich alle das Abitur, und manche Klassen waren fast leer. Die Schornsteinfeger wären hier beinahe ausgestorben. Dann merkten die Leute, wie schwer ein guter Installateur zu finden ist. Zu ihrem fünfzigsten Geburtstag war die Schule wieder voll und musste in einem einzigen Jahr mehr als dreihundert Bewerber abweisen. 1998 hatte sie sich außerdem mit einer 1909 gegründeten Gartenbauschule zusammengeschlossen, jetzt schafft sie also auch den Garten.
 
 🎁 Bonus: Zwischen Maurern und Fliesenlegern gibt es ein Fach, das aussieht, als wäre es an der falschen Haltestelle ausgestiegen: Sportmanagement. Das hat seinen Grund. Als die Schule neu war, gingen hier junge Sportler aus den Prager Vereinen zum Unterricht und trainierten danach gemeinsam.`,
+    },
+  },
+  {
+    // Sources: Helga Hošková-Weissová, speech in the Senate, 27 January 2022 (fzo.cz, PDF);
+    // pametni-desky-v-praze.cz (photograph of the inscription: 80 thousand); on the
+    // Radiotrh: medium.seznam.cz (Jana Benešová) and hlidacipes.org (Anna Hyndráková).
+    slug: 'pametni-deska-zidovskych-transportu',
+    name: 'Memorial to the Jewish Transports',
+    localizedNames: { cz: 'Pamětní deska židovských transportů', zh: '犹太人运送纪念牌', de: 'Gedenktafel für die jüdischen Transporte' },
+    labels: ['monument', 'sculpture', 'world-wars', 'jewish'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 7',
+    quarter: 'Holešovice',
+    coordinates: { lat: 50.10224510958551, lng: 14.431978977781116 },
+    description: {
+      en: `On Veletržní Street in Holešovice, in front of the tall Mama Shelter hotel, a long bronze plaque hangs on a wall. Thin, bent figures walk across it with their luggage, and a small child holds on to a grown-up's hand. Small stones often lie along the top edge, left by visitors as on a Jewish grave.
+
+The wooden halls of the Radiotrh, the "Radio Market", stood here, part of the old trade fair grounds. From October 1941 they were the assembly point for Prague's Jews. People who had received a summons handed in their valuables and the keys to their homes, slept on mattresses on the floor and waited, usually for a few days. Then they walked under guard to Bubny station. The inscription remembers more than 80,000 murdered Czech Jews, and the 45,513 men, women and children who were taken away from this place.
+
+The painter Helga Hošková-Weissová made the relief. She had passed through here herself, as a girl of twelve, on her way to Terezín. The plaque was unveiled on 16 October 1991, fifty years to the day after the first train. Former prisoners came from abroad, and some of them had not known that the others were still alive.
+
+🎁 Bonus: This was the second attempt. The sculptor Břetislav Benda had made a plaque for this spot back in the mid-1960s, but the district committee of the Communist Party would not let it be put up. The reason given was the policy of the State of Israel towards the Arabs. In the spring of 1989 a part of it was set into the town walls of Terezín instead.`,
+
+      cz: `Ve Veletržní ulici v Holešovicích, před vysokým hotelem Mama Shelter, visí na zdi dlouhá bronzová deska. Jdou po ní hubené, sehnuté postavy se zavazadly a malé dítě se drží dospělého za ruku. Na horní hraně často leží kamínky, které tu lidé nechávají jako na židovském hrobě.
+
+Stály tu dřevěné pavilony Radiotrhu, součást starého výstaviště. Od října 1941 sloužily jako shromaždiště pražských Židů. Kdo dostal předvolání, odevzdal tu cennosti a klíče od bytu, spal na matraci na zemi a čekal, většinou několik dní. Potom šli lidé pod dozorem pěšky na nádraží Bubny. Nápis připomíná více než 80 tisíc zavražděných českých Židů a 45 513 mužů, žen a dětí, kteří byli odvlečeni z těchto míst.
+
+Reliéf vytvořila malířka Helga Hošková-Weissová. Sama tudy prošla jako dvanáctiletá dívka cestou do Terezína. Deska byla odhalena 16. října 1991, přesně padesát let po odjezdu prvního vlaku. Přijeli bývalí vězni i ze zahraničí a někteří do té chvíle nevěděli, že ti druzí přežili.
+
+🎁 Bonus: Byl to druhý pokus. Sochař Břetislav Benda vytvořil desku pro toto místo už v polovině šedesátých let, ale obvodní výbor KSČ ji nedovolil osadit. Zdůvodnil to politikou státu Izrael vůči Arabům. Na jaře 1989 byla část desky místo toho zasazena do městských hradeb v Terezíně.`,
+
+      zh: `在霍莱绍维采的展览会街，高高的Mama Shelter酒店前面，墙上挂着一块长长的青铜牌。一群瘦削、弯着腰的人提着行李从上面走过，一个小孩拉着大人的手。牌子的上沿常常放着小石子，是来的人留下的，就像放在犹太人的墓碑上一样。
+
+这里从前是“无线电市场”的木头展棚，属于老展览会场。从1941年10月起，布拉格的犹太人在这里集合。接到通知的人，要交出贵重物品和家门钥匙，睡在地上的床垫上，通常要等好几天，然后在看守下步行去布布尼车站。牌子上的文字，纪念八万多名遇害的捷克犹太人，也纪念从这里被带走的45513名男人、女人和孩子。
+
+浮雕是画家海尔嘉·霍什科娃-魏索娃做的。十二岁那年，她自己也从这里经过，被送往特雷津。牌子在1991年10月16日揭幕，离第一趟火车开走，正好五十年。许多当年的囚犯从国外赶来，有些人直到那一刻才知道，对方还活着。
+
+🎁 彩蛋：这其实是第二次尝试。早在1960年代中期，雕塑家布热季斯拉夫·本达就为这里做过一块牌子，可是共产党的区委员会不准挂，理由是以色列对阿拉伯人的政策。1989年春天，那块牌子的一部分，被嵌进了特雷津的城墙。`,
+
+      de: `In der Veletržní-Straße in Holešovice, vor dem hohen Hotel Mama Shelter, hängt eine lange Bronzetafel an einer Mauer. Magere, gebeugte Gestalten gehen mit ihrem Gepäck darüber hin, und ein kleines Kind hält sich an der Hand eines Erwachsenen fest. Auf der oberen Kante liegen oft kleine Steine, die Besucher hier zurücklassen wie auf einem jüdischen Grab.
+
+Hier standen die Holzhallen des Radiotrh, des „Radiomarkts“, die zum alten Messegelände gehörten. Ab Oktober 1941 waren sie die Sammelstelle für die Prager Juden. Wer eine Vorladung bekommen hatte, gab hier seine Wertsachen und die Wohnungsschlüssel ab, schlief auf einer Matratze am Boden und wartete, meist einige Tage. Dann gingen die Menschen unter Bewachung zu Fuß zum Bahnhof Bubny. Die Inschrift erinnert an mehr als 80.000 ermordete tschechische Juden und an die 45.513 Männer, Frauen und Kinder, die von diesem Ort verschleppt wurden.
+
+Das Relief schuf die Malerin Helga Hošková-Weissová. Als zwölfjähriges Mädchen war sie selbst auf dem Weg nach Theresienstadt hier durchgekommen. Enthüllt wurde die Tafel am 16. Oktober 1991, auf den Tag genau fünfzig Jahre nach der Abfahrt des ersten Zuges. Ehemalige Häftlinge kamen auch aus dem Ausland, und manche hatten bis dahin nicht gewusst, dass die anderen überlebt hatten.
+
+🎁 Bonus: Es war der zweite Versuch. Schon Mitte der 1960er-Jahre hatte der Bildhauer Břetislav Benda eine Tafel für diesen Ort geschaffen, doch das Bezirkskomitee der Kommunistischen Partei ließ sie nicht anbringen. Als Grund nannte es die Politik des Staates Israel gegenüber den Arabern. Im Frühjahr 1989 wurde ein Teil davon stattdessen in die Stadtmauer von Theresienstadt eingesetzt.`,
     },
   },
 ];

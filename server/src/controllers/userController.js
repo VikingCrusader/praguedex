@@ -28,7 +28,7 @@ export async function getProfile(req, res) {
 const RECENT_CARDS = 6;
 // What the profile reads of a check-in (the note is left out).
 const CHECKIN_FIELDS = 'location checkedInAt xpEarned guessAttempt';
-const RECENT_CARD_FIELDS = 'slug name localizedNames labels rarity coverImage pixelArtKey';
+const RECENT_CARD_FIELDS = 'slug name localizedNames labels rarity coverImage pixelArtKey quarter';
 
 // XP each listed user earned since `since`. XP only comes from check-ins
 // (each storing the XP it paid) and achievements (each with its unlock time).

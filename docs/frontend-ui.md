@@ -103,7 +103,16 @@ Spectral and Ysabeau Office are self-hosted (`public/fonts/`). The phone navbar 
 - **`lang`** only counts for a reader who hasn't picked a language (script in `index.html`). Previews of `zh-tw` links are converted with the app's own `utils/zhTW`.
 - **Area previews** come from `utils/areaPreviews.json`: run `npm run generate:areaPreviews` (from `client/`) after editing an area guide (`areaPreviews.test.js` fails if it is out of date).
 
-Covered by `e2e/share.spec.js`, the function included.
+Covered by `e2e/share.spec.js`, the function included. The button's arrow is drawn (SVG): the character ↗ turns into an emoji on iPhones wherever the font lacks it.
+
+## Saving a card as a picture
+
+**Save to Photos (2026-12-30, user's request):** a collected card has a second button beside Share ("Save to Photos" on phones, "Save card" on computers; `SaveCardButton`, in `LocationDetail` and the Map's `SidebarDetail`) that saves the whole card face as a still 1080 x 1529 PNG (user's call: no motion). The place stands where the distance would be: the card's quarter, or "Praguedex" outside Prague. iPhones open the share sheet, where "Save Image" puts it into Photos (a web page can't write there itself; if drawing outlasts the tap, the button asks for one more), Android and computers download the file.
+- `utils/cardImage.js` draws it from a real `LocationCard` laid out off the screen (`.card-picture`), copied with its computed styles, pictures and fonts into an SVG `<foreignObject>`, so card CSS changes need nothing here. Looping effects are stopped at a fixed moment.
+- **Safari traps, all handled there:** nothing may be scaled after layout (shadows land in the wrong place), so every px is written enlarged; a CSS background or mask over about 500 KB unpacked is not drawn (the PNG corners), so it gets smaller copies; copied `stroke-*` properties cancel `-webkit-text-stroke`; the SVG says it is loaded before its insides are, so it is drawn again until it stops changing.
+- **Check changes in WebKit** (`npx playwright install webkit`), and set a Safari `userAgent` on the context: the project's default gives WebKit Chrome's, and the Safari code never runs. Covered by `e2e/saveCard.spec.js` (Chromium only).
+
+**Place instead of distance (2026-12-30, user's call):** with location off (no consent, or the browser refuses; `useLocationOff`), every `LocationCard` on every page shows the same place name (`cardPlace` in `utils/pragueQuarters.js`) where the distance would be. A list sent to a page with cards on it must therefore carry `quarter`.
 
 ## Switching pages
 

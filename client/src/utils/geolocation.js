@@ -30,7 +30,26 @@ export function haversineDistance(lat1, lon1, lat2, lon2) {
 let _cachedPos = null;
 const _subs = new Set();
 
+// The browser itself says no (or has no geolocation), though the player agreed
+// in the app. A position that arrives clears it.
+let _refused = false;
+const _offSubs = new Set();
+export function setLocationRefused(refused) {
+  if (_refused === refused) return;
+  _refused = refused;
+  _offSubs.forEach(cb => cb());
+}
+// No position can come: cards then show their place instead of a distance.
+// Kept, not worked out each time: every card on a page asks.
+let _consent = hasLocationConsent();
+export const isLocationOff = () => !_consent || _refused;
+export function subscribeToLocationOff(cb) {
+  _offSubs.add(cb);
+  return () => _offSubs.delete(cb);
+}
+
 export function setCachedPosition(lat, lng) {
+  setLocationRefused(false);
   _cachedPos = { lat, lng, ts: Date.now() };
   _subs.forEach(cb => cb({ lat, lng }));
 }
@@ -48,7 +67,9 @@ export function clearCachedPosition() {
 }
 
 subscribeToLocationConsent(() => {
-  if (!hasLocationConsent()) clearCachedPosition();
+  _consent = hasLocationConsent();
+  if (!_consent) clearCachedPosition();
+  _offSubs.forEach(cb => cb());
 });
 
 // Asks the browser for the position only once the user has agreed to
@@ -75,6 +96,7 @@ export async function getCurrentPosition() {
       return;
     }
     if (!navigator.geolocation) {
+      setLocationRefused(true);
       reject(geoError('noGeolocation', 'Geolocation is not supported by your browser'));
       return;
     }
@@ -87,6 +109,7 @@ export async function getCurrentPosition() {
       },
       err => {
         if (err.code === err.PERMISSION_DENIED) {
+          setLocationRefused(true);
           reject(geoError('locationDenied', 'Location permission denied'));
         } else {
           reject(geoError('locationUnavailable', 'Could not get your location'));

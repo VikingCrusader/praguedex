@@ -19,6 +19,10 @@ const TWO_LINE_MIN = 6;
 const TWO = 'label-pill-sm--two';
 const watched = new Set();
 const fittedWidth = new WeakMap();
+// A footer's place name → the footer. The name is watched too: Safari doesn't
+// always say when a web font has arrived, but the name's width changes with it.
+// (Fitting changes it once more, and the second fitting comes out the same.)
+const footerOf = new WeakMap();
 let observer = null;
 
 const fits = el => el.scrollWidth <= el.clientWidth && el.scrollHeight <= el.clientHeight;
@@ -112,9 +116,9 @@ function getObserver() {
       const w = entry.contentRect.width;
       if (fittedWidth.get(entry.target) === w) continue;
       fittedWidth.set(entry.target, w);
-      changed.push(entry.target);
+      changed.push(footerOf.get(entry.target) ?? entry.target);
     }
-    fitAll(changed);
+    fitAll([...new Set(changed)]);
   });
   // Measured against a fallback font, a label can overflow once the web font arrives.
   const refit = () => fitAll([...watched]);
@@ -124,18 +128,21 @@ function getObserver() {
 }
 
 // Fit `el` (a label pill or a card footer) now and whenever it changes size;
-// returns the cleanup. Call it again when its text changes.
-export function watchLabelFit(el) {
+// returns the cleanup. Call it again when its text changes. `text`: a part of
+// the footer whose own width is watched as well.
+export function watchLabelFit(el, text = null) {
   watched.add(el);
   const ro = getObserver();
   if (ro) {
     fittedWidth.delete(el);
     ro.observe(el);
+    if (text) { footerOf.set(text, el); ro.observe(text); }
   } else {
     fitAll([el]);
   }
   return () => {
     watched.delete(el);
     ro?.unobserve(el);
+    if (text) ro?.unobserve(text);
   };
 }

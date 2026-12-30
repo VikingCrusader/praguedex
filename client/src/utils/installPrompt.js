@@ -53,6 +53,10 @@ export function isHandheld() {
   return /Android|iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
 }
 
+export function isAppleHandheld() {
+  return isHandheld() && !/Android/i.test(navigator.userAgent);
+}
+
 export function markInstallPromptPending() {
   try {
     if (isHandheld() && !isStandalone()) localStorage.setItem(PENDING_KEY, '1');

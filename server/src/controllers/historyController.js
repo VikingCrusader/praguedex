@@ -35,7 +35,7 @@ const LANGS = ['en', 'cz', 'zh', 'de'];
 
 // Only the fields LocationCard renders; LocationDetail fetches the full doc
 // by slug when a card is opened.
-const LANDMARK_FIELDS = 'slug name localizedNames labels pixelArtKey rarity xpReward coverImage coordinates';
+const LANDMARK_FIELDS = 'slug name localizedNames labels pixelArtKey rarity xpReward coverImage coordinates quarter';
 
 function isLocalized(value) {
   if (!value || typeof value !== 'object' || Array.isArray(value)) return false;

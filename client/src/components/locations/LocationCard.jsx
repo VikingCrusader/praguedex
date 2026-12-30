@@ -9,6 +9,8 @@ import RarityFx from './RarityFx';
 import CardShowcase from './CardShowcase';
 import { playUnlockSound } from '../../utils/sound';
 import { formatDistance } from '../../utils/geolocation';
+import { cardPlace } from '../../utils/pragueQuarters';
+import { useLocationOff } from '../../hooks/useUserPosition';
 import { watchOffscreen } from '../../utils/pauseOffscreen';
 import { useHoldGestures } from '../../hooks/useHoldGestures';
 import { prefetchLocation } from '../../utils/locationCache';
@@ -27,7 +29,10 @@ const NEW_BADGE_MS = 48 * 60 * 60 * 1000;
 // read in the showcase). `story` (showcase only): paragraphs that fill the
 // whole card in a scrolling panel, under the card's name; only the frame stays.
 // `previewable`: the hover preview (CardPreview.jsx) replaces the browser tooltip.
-function LocationCard({ location, onClick, distance, nearby = false, showcase = false, story = null, holdable = true, previewable = false }) {
+// With location off, the card shows its quarter where the distance would be
+// ("Praguedex" outside Prague). `picture`: the copy SaveCardButton draws, which
+// always does, and has no NEW badge.
+function LocationCard({ location, onClick, distance, nearby = false, showcase = false, story = null, holdable = true, previewable = false, picture = false }) {
   const { lang } = useLang();
   const convert = useConvert();
   const t = useT();
@@ -50,7 +55,7 @@ function LocationCard({ location, onClick, distance, nearby = false, showcase = 
   const showLabel = unlocked;
   const checkedInMs = location._checkedInAt ? new Date(location._checkedInAt).getTime() : NaN;
   // Not over the story panel, where the badge would cover the card's name.
-  const isNew = unlocked && !flipping && !story && Date.now() - checkedInMs < NEW_BADGE_MS;
+  const isNew = unlocked && !flipping && !story && !picture && Date.now() - checkedInMs < NEW_BADGE_MS;
 
   // Long press or right click on a collected card opens the showcase.
   const gestures = holdable && unlocked && !flipping && !showcase;
@@ -72,17 +77,20 @@ function LocationCard({ location, onClick, distance, nearby = false, showcase = 
 
   // The rarity and distance row, refitted when the distance text changes too.
   const footerRef = useRef(null);
-  const distText = distance != null ? formatDistance(distance) : '';
+  const locationOff = useLocationOff();
+  const showPlace = picture || (distance == null && locationOff);
+  const place = showPlace ? convert(cardPlace(location, lang) || (picture ? 'Praguedex' : '')) : '';
+  const distText = showPlace ? place : distance != null ? formatDistance(distance) : '';
   useLayoutEffect(() => {
     const el = footerRef.current;
     if (!el) return;
-    if (lang === 'zh') {
-      el.classList.remove('loc-card__footer--tight');
+    if (lang === 'zh' && !place) { // a Chinese place name can be ten characters long
+      el.classList.remove('loc-card__footer--tight', 'loc-card__footer--wrap');
       for (const p of el.querySelectorAll('.loc-card__xp, .loc-card__dist')) p.style.fontSize = '';
       return;
     }
-    return watchLabelFit(el);
-  }, [lang, rarity, distText, unlocked, flipping]);
+    return watchLabelFit(el, place ? el.querySelector('.loc-card__dist') : null);
+  }, [lang, rarity, distText, place, unlocked, flipping]);
 
   return (
     <>
@@ -188,7 +196,7 @@ function LocationCard({ location, onClick, distance, nearby = false, showcase = 
               {convert(RARITY_LABEL[lang]?.[rarity] ?? rarity)}
             </div>
           </div>
-          {distance != null && <div className="loc-card__dist" style={{ color: RARITY_VAR[rarity] }}>{distText}</div>}
+          {distText && <div className="loc-card__dist" style={{ color: RARITY_VAR[rarity] }}>{distText}</div>}
         </div>
       </div>
       </>)}

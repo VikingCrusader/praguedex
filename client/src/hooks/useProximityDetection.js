@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { locationAPI, COLLECTED_EVENT } from '../services/api';
-import { haversineDistance, setCachedPosition } from '../utils/geolocation';
+import { haversineDistance, setCachedPosition, setLocationRefused } from '../utils/geolocation';
 import { getLocName } from '../utils/locName';
 import { loadTW, toTW } from '../context/LanguageContext';
 
@@ -121,7 +121,7 @@ export function useProximityDetection(enabled, { onNearby } = {}) {
         fireNotification(nearest);
       }
     };
-    const onError = err => { if (err.code === err.PERMISSION_DENIED) denied = true; };
+    const onError = err => { if (err.code === err.PERMISSION_DENIED) { denied = true; setLocationRefused(true); } };
 
     const start = () => {
       if (watchId != null) navigator.geolocation.clearWatch(watchId);

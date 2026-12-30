@@ -1366,7 +1366,7 @@ html:not([data-lang="zh"]) :is(#root, body) .loc-card .loc-card__footer--tight :
   letter-spacing: 0;
 }
 /* Still too wide at the smallest size: rarity above, distance below. */
-html:not([data-lang="zh"]) :is(#root, body) .loc-card .loc-card__footer--wrap {
+:is(html[data-lang], html) :is(#root, body) .loc-card .loc-card__footer--wrap {
   flex-direction: column;
   align-items: flex-start;
   gap: 0;

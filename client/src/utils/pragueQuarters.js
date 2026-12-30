@@ -119,6 +119,13 @@ export const QUARTERS = {
   'Žižkov':             { en: 'Žižkov',             zh: '日什科夫', de: 'Žižkov' },
 };
 
+// What a card's face shows where its distance would be: its quarter, or
+// "Praguedex" outside Prague. '' when the card came without a quarter.
+export function cardPlace(loc, lang) {
+  if (loc.labels?.includes('outside')) return 'Praguedex';
+  return loc.quarter ? quarterName(loc.quarter, lang) : '';
+}
+
 export function quarterName(quarter, lang) {
   if (lang === 'cz') return quarter;
   return QUARTERS[quarter]?.[lang] || QUARTERS[quarter]?.en || quarter;

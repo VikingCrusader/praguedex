@@ -4733,8 +4733,13 @@ html.pwa .auth-page { flex-direction: column; }
 
 /* Share (components/shared/ShareButton.jsx): a plain .px-btn beside Edit in a card's
    detail, elsewhere like the links beside it (.detail-wiki). */
-.share-button:not(.px-btn) { padding: 0; background: none; border: 0; color: var(--gold); font-family: var(--ui-font); cursor: pointer; }
-.share-button.detail-wiki { align-self: flex-start; border-bottom: 2px solid var(--gold-dark); line-height: inherit; }
-.share-button.detail-wiki:hover { border-bottom-color: var(--gold); }
-.share-button:disabled { opacity: 0.5; cursor: default; }
+:is(.share-button, .save-card-button):not(.px-btn) { padding: 0; background: none; border: 0; color: var(--gold); font-family: var(--ui-font); cursor: pointer; }
+:is(.share-button, .save-card-button).detail-wiki { align-self: flex-start; border-bottom: 2px solid var(--gold-dark); line-height: inherit; }
+:is(.share-button, .save-card-button).detail-wiki:hover { border-bottom-color: var(--gold); }
+:is(.share-button, .save-card-button):disabled { opacity: 0.5; cursor: default; }
+.share-button__arrow { width: 0.8em; height: 0.8em; margin-inline-end: 0.35em; vertical-align: -0.04em; fill: none; stroke: currentColor; stroke-width: 1.5; }
+/* The card a picture is made from (SaveCardButton): laid out off the screen, at
+   the showcase's unscaled size. */
+.card-showcase.card-picture { inset: 0 auto auto -2000px; width: 260px; display: block; background: none; animation: none; pointer-events: none; }
+.card-picture .card-showcase__card { transform: none; perspective: none; animation: none; }
 .share-manual { display: block; flex-basis: 100%; font-size: 14px; color: var(--text-muted); }

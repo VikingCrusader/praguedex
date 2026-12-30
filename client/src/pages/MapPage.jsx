@@ -18,6 +18,7 @@ import MapAreaInfo from '../components/map/MapAreaInfo';
 import MapBottomBar from '../components/map/MapBottomBar';
 import PackLinks from '../components/packs/PackLinks';
 import ShareButton from '../components/shared/ShareButton';
+import SaveCardButton from '../components/locations/SaveCardButton';
 import { giftFor } from '../utils/shareLink';
 import PackCard from '../components/packs/PackCard';
 import { PackPanel } from '../components/packs/PackDetail';
@@ -746,7 +747,10 @@ function SidebarDetail({ slug, preview = null, onCheckIn, onViewDetail, onAddFil
           >
             {t('common.googleMaps')}
           </a>
-          <ShareButton className="detail-wiki" kind="card" slug={loc.slug} title={convert(getLocName(loc, lang))} gift={loc.shareKey} disabled={!full} />
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 18px' }}>
+            <ShareButton className="detail-wiki" kind="card" slug={loc.slug} title={convert(getLocName(loc, lang))} gift={loc.shareKey} disabled={!full} />
+            {loc.unlocked && <SaveCardButton className="detail-wiki" location={loc} />}
+          </div>
           {loc.createdAt && (
             <div style={{ textAlign: 'right' }}>
               <span style={{ fontSize: 13, color: 'var(--gold)', fontFamily: "var(--ui-font)" }}>

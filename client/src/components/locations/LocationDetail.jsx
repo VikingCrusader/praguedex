@@ -20,6 +20,7 @@ import DistrictLine, { descriptiveLabels } from "./DistrictLine";
 import TagButton from "./TagInfo";
 import PackLinks from "../packs/PackLinks";
 import ShareButton from "../shared/ShareButton";
+import SaveCardButton from "./SaveCardButton";
 import CardAchievements from "./CardAchievements";
 import {
   RARITY_VAR,
@@ -795,6 +796,7 @@ export default function LocationDetail({
                     gift={loc.shareKey}
                     disabled={!full}
                   />
+                  {loc.unlocked && <SaveCardButton className="px-btn px-btn--outline px-btn--sm" location={loc} />}
                 </div>
                   {!checkInResult && loc.createdAt && (
                     <span

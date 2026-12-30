@@ -3,6 +3,16 @@ import { useLang, useT } from '../../context/LanguageContext';
 import { isHandheld } from '../../utils/installPrompt';
 import { copyText, shareUrl } from '../../utils/shareLink';
 
+// Drawn, not the character U+2197: the Latin fonts have no such glyph, and iOS
+// then shows the blue emoji instead.
+function ShareArrow() {
+  return (
+    <svg className="share-button__arrow" viewBox="0 0 16 16" aria-hidden="true">
+      <path d="M3 13 13 3M5.5 3H13v7.5" />
+    </svg>
+  );
+}
+
 // Shares a link to one card, history event, card pack or achievement: the phone's own share sheet, or on
 // a computer (and where there is no sheet) the link is copied. `gift` is the
 // server's key that lets the receiver read the whole story of
@@ -49,7 +59,7 @@ export default function ShareButton({ kind, slug, title, gift, disabled, onShare
         disabled={disabled}
         title={gift ? t(kind === 'pack' ? 'share.packGiftHint' : 'share.giftHint') : undefined}
       >
-        <span aria-live="polite">{copied ? `✓ ${t('share.copied')}` : t('share.button')}</span>
+        <span aria-live="polite">{copied ? `✓ ${t('share.copied')}` : <><ShareArrow />{t('share.button')}</>}</span>
       </button>
       {manual && (
         <label className="share-manual" onClick={e => e.stopPropagation()}>

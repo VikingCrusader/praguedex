@@ -56141,10 +56141,10 @@ export const historyEvents = [
     },
     "imageCaptions": [
       {
-        "en": "Prague, April 1915. An old mother, a young wife and a woman with her little girl look for the names of their own on the casualty lists. Behind them, two passers-by are already whispering.",
-        "cz": "Praha, duben 1915. Stará matka, mladá manželka a žena s holčičkou hledají na seznamech ztrát své blízké. Za nimi si už dva kolemjdoucí něco šeptají.",
-        "zh": "1915年4月的布拉格。老母亲、年轻的妻子，还有带着小女儿的母亲，在伤亡名单上寻找自己的亲人。她们身后，两个路人已经在窃窃私语。",
-        "de": "Prag, April 1915. Eine alte Mutter, eine junge Ehefrau und eine Frau mit ihrer kleinen Tochter suchen auf den Verlustlisten nach ihren Angehörigen. Hinter ihnen tuscheln schon zwei Passanten."
+        "en": "Prague, April 1915. An old mother, a young wife and a woman with her little girl, who is wearing her father’s cap, look for the names of their own on the casualty lists. Behind them, two passers-by are already whispering.",
+        "cz": "Praha, duben 1915. Stará matka, mladá manželka a žena s holčičkou v tatínkově čepici hledají na seznamech ztrát své blízké. Za nimi si už dva kolemjdoucí něco šeptají.",
+        "zh": "1915年4月的布拉格。老母亲、年轻的妻子，还有一位母亲，牵着戴爸爸帽子的小女儿，在伤亡名单上寻找自己的亲人。她们身后，两个路人已经在窃窃私语。",
+        "de": "Prag, April 1915. Eine alte Mutter, eine junge Ehefrau und eine Frau mit ihrer kleinen Tochter, die Vaters Mütze trägt, suchen auf den Verlustlisten nach ihren Angehörigen. Hinter ihnen tuscheln schon zwei Passanten."
       }
     ],
     "images": [
@@ -72793,10 +72793,10 @@ export const historyEvents = [
     ],
     "imageCaptions": [
       {
-        "zh": "5月7日，特罗亚桥南端，德国坦克出现在桥的另一头。左边是杜别克夫妇，玛丽拿着两颗手榴弹；右边，荷兰水手和电车售票员都端起了枪。远处，那列缴来的火车正在开火。",
-        "en": "The south end of the Troja Bridge, 7 May. German tanks have appeared at the far end. On the left are the Doubeks, Marie with her two grenades. On the right, the Dutch sailor and the tram conductor have taken up their rifles. In the distance the captured train is firing.",
-        "cz": "Jižní konec Trojského mostu, 7. května. Na druhém konci se objevily německé tanky. Vlevo manželé Doubkovi, Marie se dvěma granáty. Vpravo se holandský námořník a průvodčí tramvaje chopili pušek. V dálce střílí ukořistěný vlak.",
-        "de": "Das Südende der Trojabrücke, 7. Mai. Am anderen Ende sind deutsche Panzer aufgetaucht. Links das Ehepaar Doubek, Marie mit ihren zwei Granaten. Rechts haben der niederländische Matrose und die Straßenbahnschaffnerin zu den Gewehren gegriffen. In der Ferne feuert der erbeutete Zug."
+        "zh": "5月7日，特罗亚桥南端，德国坦克出现在桥的另一头。左边是杜别克夫妇，玛丽拿着两颗手榴弹；右边，荷兰水手和电车售票员都端起了枪。中间扛着“铁拳”的女人，戴着爸爸的旧帽子。",
+        "en": "The south end of the Troja Bridge, 7 May. German tanks have appeared at the far end. On the left are the Doubeks, Marie with her two grenades. On the right, the Dutch sailor and the tram conductor have taken up their rifles. The woman in the middle, with a Panzerfaust on her shoulder, is wearing her father’s old cap.",
+        "cz": "Jižní konec Trojského mostu, 7. května. Na druhém konci se objevily německé tanky. Vlevo manželé Doubkovi, Marie se dvěma granáty. Vpravo se holandský námořník a průvodčí tramvaje chopili pušek. Žena uprostřed, s pancéřovou pěstí na rameni, má na hlavě starou tatínkovu čepici.",
+        "de": "Das Südende der Trojabrücke, 7. Mai. Am anderen Ende sind deutsche Panzer aufgetaucht. Links das Ehepaar Doubek, Marie mit ihren zwei Granaten. Rechts haben der niederländische Matrose und die Straßenbahnschaffnerin zu den Gewehren gegriffen. Die Frau in der Mitte, mit einer Panzerfaust auf der Schulter, trägt die alte Mütze ihres Vaters."
       }
     ],
     "era": "nazi-nightmare",

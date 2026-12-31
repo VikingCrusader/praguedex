@@ -18114,28 +18114,44 @@ Der unauffälligste Bewohner der Siedlung wurde dabei zu einem der folgenreichst
 
 The estate began in the 18th century as a farmstead with gardens, and its name is said to come from army generals billeted here. In 1826 the Prague burgher Ignác Komm bought it and in 1828 and 1829 had it rebuilt as the villa that stands today, with a landscaped park. The landscape painter August Bedřich Piepenhagen spent his last years here and died in 1868. In 1922 the building became a home for disabled veterans of the First World War.
 
-Its darkest chapter came during the Nazi occupation: after the assassination of Reinhard Heydrich in 1942, Jenerálka became a home for children whose parents had been executed or imprisoned by the occupiers, and in 1944 the children were moved to an internment camp. Under communism the building was used by a research institute of the Tesla company and badly neglected. After 1989 it was restored by the Baptist Church and for many years housed an international theological seminary.
+Its darkest chapter came during the Nazi occupation: after the assassination of Reinhard Heydrich in 1942, Jenerálka became a home for children whose parents had been executed or imprisoned by the occupiers, and in 1944 the children were moved to an internment camp.
+
+Once they had gone, important political prisoners were held here instead. Among them was a German general, Ferdinand Schaal, who had very nearly carried out a coup in Prague on 20 July 1944. As the war was ending, the occupiers gathered a group of Czech politicians here, hoping they would agree to take over the running of the country. They were freed on 7 May 1945, during the Prague Uprising.
+
+Under communism the building was used by a research institute of the Tesla company and badly neglected. After 1989 it was restored by the Baptist Church and for many years housed an international theological seminary. A plaque on the wall now remembers the children.
 
 🎁 Bonus: Few houses have had such a varied life: a painter, war veterans, children of the resistance, vacuum-technology engineers and theology students have all lived and worked behind the same walls, in one of the most peaceful corners of Prague.`,
       cz: `Jenerálka je malý zámeček v Šárce na okraji Dejvic. Za dvě a půl století byla statkem, malířovým domovem, domovem válečných invalidů, válečným dětským domovem, výzkumným ústavem i teologickým seminářem.
 
 Usedlost začínala v 18. století jako statek se zahradami a jméno má prý po armádních generálech, kteří tu bývali ubytováni. Roku 1826 ji koupil pražský měšťan Ignác Komm a v letech 1828 a 1829 ji dal přestavět na vilu, která tu stojí dodnes, s krajinářským parkem. Krajinář August Bedřich Piepenhagen tu strávil poslední léta a roku 1868 zde zemřel. Roku 1922 se budova stala domovem pro válečné invalidy z první světové války.
 
-Nejtemnější kapitola přišla za nacistické okupace: po atentátu na Reinharda Heydricha roku 1942 se Jenerálka stala domovem pro děti, jejichž rodiče okupanti popravili nebo uvěznili, a roku 1944 byly děti převezeny do internačního tábora. Za komunismu budovu užíval výzkumný ústav podniku Tesla a silně ji zanedbal. Po roce 1989 ji obnovila baptistická církev a řadu let v ní sídlil mezinárodní teologický seminář.
+Nejtemnější kapitola přišla za nacistické okupace: po atentátu na Reinharda Heydricha roku 1942 se Jenerálka stala domovem pro děti, jejichž rodiče okupanti popravili nebo uvěznili, a roku 1944 byly děti převezeny do internačního tábora.
+
+Po jejich odchodu tu byli drženi důležití političtí vězni. Patřil k nim i německý generál Ferdinand Schaal, který 20. července 1944 v Praze málem provedl převrat. Ke konci války sem okupanti soustředili skupinu českých politiků a chtěli, aby se ujali správy země. Na svobodu se dostali 7. května 1945, během Pražského povstání.
+
+Za komunismu budovu užíval výzkumný ústav podniku Tesla a silně ji zanedbal. Po roce 1989 ji obnovila baptistická církev a řadu let v ní sídlil mezinárodní teologický seminář. Děti dnes připomíná pamětní deska na zdi.
 
 🎁 Bonus: Málokterý dům měl tak pestrý život: malíř, váleční veteráni, děti odbojářů, inženýři vakuové techniky i studenti teologie žili a pracovali za týmiž zdmi, v jednom z nejpoklidnějších koutů Prahy.`,
       zh: `热内拉尔卡是德伊维采边缘沙尔卡山谷里的一座小城堡。两个半世纪里，它当过农庄、画家的家、伤残退伍军人之家、战时儿童之家、研究所和神学院。
 
 这处庄园始于18世纪，当时是一座带花园的农庄，名字据说来自曾在这里驻扎的军队将领。1826年，布拉格市民伊格纳茨·科姆买下了它，1828年和1829年把它改建成至今仍在的别墅，还配了一座风景园。风景画家奥古斯特·贝德日赫·皮彭哈根在这里度过了晚年，1868年在此去世。1922年，这栋楼成了一战伤残退伍军人之家。
 
-它最黑暗的一章发生在纳粹占领时期：1942年莱因哈德·海德里希遇刺后，热内拉尔卡成了收容父母被占领者处决或关押的孩子们的儿童之家，1944年这些孩子被转移到了一座拘禁营。共产主义时期，这栋楼由特斯拉公司的一家研究所使用，被严重忽视。1989年后浸信会把它修复，多年来这里是一所国际神学院。
+它最黑暗的一章发生在纳粹占领时期：1942年莱因哈德·海德里希遇刺后，热内拉尔卡成了收容父母被占领者处决或关押的孩子们的儿童之家，1944年这些孩子被转移到了一座拘禁营。
+
+孩子们走后，这里改关重要的政治犯。德国将军费迪南德·沙尔也在其中，1944年7月20日，他差点在布拉格发动政变。战争快结束时，占领者把一批捷克政治人物集中到这里，想让他们出面接管国家。1945年5月7日，布拉格起义期间，他们获救了。
+
+共产主义时期，这栋楼由特斯拉公司的一家研究所使用，被严重忽视。1989年后浸信会把它修复，多年来这里是一所国际神学院。今天，墙上有一块牌子，纪念当年的那些孩子。
 
 🎁 彩蛋：很少有房子经历过这么丰富的人生：画家、退伍军人、抵抗者的孩子、真空技术工程师和神学学生，都曾在同一圈墙壁里生活和工作，而这里是布拉格最宁静的角落之一。`,
       de: `Schloss Jenerálka ist ein kleines Schlösschen im Šárka-Tal am Rand von Dejvice. In zweieinhalb Jahrhunderten war es Gutshof, Heim eines Malers, Heim für Kriegsinvaliden, Kinderheim im Krieg, Forschungsinstitut und theologisches Seminar.
 
 Das Anwesen begann im 18. Jahrhundert als Gutshof mit Gärten, und sein Name soll von Armeegenerälen stammen, die hier einquartiert waren. 1826 kaufte es der Prager Bürger Ignác Komm und ließ es 1828 und 1829 zu der Villa umbauen, die heute noch steht, mit einem Landschaftspark. Der Landschaftsmaler August Bedřich Piepenhagen verbrachte hier seine letzten Jahre und starb hier 1868. 1922 wurde das Gebäude zu einem Heim für Invaliden des Ersten Weltkriegs.
 
-Sein dunkelstes Kapitel kam während der nationalsozialistischen Besatzung: Nach dem Attentat auf Reinhard Heydrich 1942 wurde Jenerálka zu einem Heim für Kinder, deren Eltern von den Besatzern hingerichtet oder eingesperrt worden waren, und 1944 wurden die Kinder in ein Internierungslager gebracht. Im Kommunismus nutzte ein Forschungsinstitut des Betriebs Tesla das Gebäude und ließ es stark verfallen. Nach 1989 restaurierte es die Baptistenkirche, und viele Jahre lang hatte hier ein internationales theologisches Seminar seinen Sitz.
+Sein dunkelstes Kapitel kam während der nationalsozialistischen Besatzung: Nach dem Attentat auf Reinhard Heydrich 1942 wurde Jenerálka zu einem Heim für Kinder, deren Eltern von den Besatzern hingerichtet oder eingesperrt worden waren, und 1944 wurden die Kinder in ein Internierungslager gebracht.
+
+Als sie fort waren, hielt man hier wichtige politische Gefangene fest. Zu ihnen gehörte der deutsche General Ferdinand Schaal, der am 20. Juli 1944 in Prag beinahe einen Staatsstreich durchgeführt hätte. Gegen Kriegsende sammelten die Besatzer hier eine Gruppe tschechischer Politiker, die die Verwaltung des Landes übernehmen sollten. Am 7. Mai 1945, während des Prager Aufstands, kamen sie frei.
+
+Im Kommunismus nutzte ein Forschungsinstitut des Betriebs Tesla das Gebäude und ließ es stark verfallen. Nach 1989 restaurierte es die Baptistenkirche, und viele Jahre lang hatte hier ein internationales theologisches Seminar seinen Sitz. An die Kinder erinnert heute eine Gedenktafel an der Mauer.
 
 🎁 Bonus: Kaum ein Haus hatte ein so wechselvolles Leben: Ein Maler, Kriegsveteranen, Kinder des Widerstands, Ingenieure für Vakuumtechnik und Theologiestudenten haben alle hinter denselben Mauern gelebt und gearbeitet, in einer der friedlichsten Ecken Prags.`,
     },

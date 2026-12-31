@@ -71089,6 +71089,724 @@ export const historyEvents = [
       }
     }
   },
+  {
+    "slug": "the-christmas-tortoise-1943",
+    "images": [
+      "/history/the-christmas-tortoise-1943.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Sparta against Slavia. The stand is shouting “Beneš!” and “Freedom!”. The policeman came to stop it, could not think what exactly was forbidden, and is now shouting too. The tortoise on the railing is following the match as well.",
+        "cz": "Sparta proti Slavii. Tribuna skanduje „Beneš!“ a „Svoboda!“. Strážník to přišel zarazit, nepřišel ale na to, co přesně se nesmí, a tak křičí taky. Zápas sleduje i želva na zábradlí.",
+        "zh": "斯巴达对斯拉维亚，看台上喊着“贝奈斯！”和“自由！”。警察本来想管，却想不出哪条不许，只好跟着喊。栏杆上的乌龟也在看球。",
+        "de": "Sparta gegen Slavia. Die Tribüne ruft „Beneš!“ und „Freiheit!“. Der Polizist wollte einschreiten, kam aber nicht darauf, was genau verboten sein sollte, und ruft nun mit. Auch die Schildkröte auf dem Geländer verfolgt das Spiel."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1943.98,
+    "year": {
+      "en": "Autumn 1942 – Christmas 1943",
+      "cz": "podzim 1942 – Vánoce 1943",
+      "zh": "1942年秋—1943年圣诞节",
+      "de": "Herbst 1942 – Weihnachten 1943"
+    },
+    "title": {
+      "en": "A Tortoise with Your Fish",
+      "cz": "K rybě želva",
+      "zh": "买鱼搭乌龟",
+      "de": "Zum Fisch eine Schildkröte"
+    },
+    "hookLine": {
+      "en": "The factories want people, the cinemas are full, and the Christmas fish stall is selling tortoises.",
+      "cz": "Továrny chtějí lidi, kina jsou plná a ve vánočním stánku s rybami prodávají želvy.",
+      "zh": "工厂要人，电影院满座，圣诞节的鱼摊上在卖乌龟。",
+      "de": "Die Fabriken brauchen Menschen, die Kinos sind voll, und am Weihnachtsfischstand gibt es Schildkröten."
+    },
+    "summary": {
+      "zh": "[[link:the-germans-broke-it-first-1942]]戒严结束[[/link]]以后，真正掌权的是弗兰克。他要捷克工厂不停地造军火，所以街上得安静。大规模的报复停了，害怕没有停。大家上班，排队，少说话，[[b]]日子看上去又像日子了。[[/b]]\n\n可是德国缺人干活。男人都上了前线，工厂空了出来。1942年9月，当局下令，给1921年和1922年出生的人造册，准备整批送去德国，后来又添上了别的年份。抢完[[link:the-two-gorings-1939]]金子和工厂[[/link]]后，[[b]]德国人又来抢人了。[[/b]]\n\n拉迪斯拉夫·内兹库西尔生在1921年。他的姓在捷克语里，字面意思是“没试过”。他收到了通知，上面却没写哪天报到。他想，大概是弄错了，就专门跑去问。他在日记里写道：\n\n[[quote:0]]\n\n[[b]]他等于自己跑去领了一个日期。[[/b]]\n\n别人都在想办法躲。体检是一道关，有的医生肯帮忙，开一张假诊断。也有人真的躺上了手术台，[[b]]一根好好的盲肠，就这样替主人尽了忠。[[/b]]\n\n最可靠的办法要等九个月。起初结了婚就能躲，后来不管用了，得有孩子。出生的孩子一年比一年多，到1944年，将近十五万二千个，是占领以来最多的。人口学家说，躲劳役是一个主要原因。[[b]]许多孩子还没出生，就已经救了妈妈一回。[[/b]]\n\n内兹库西尔没有躲掉。母亲给他收拾了行李：\n\n[[quote:1]]\n\n他被送到美因茨，修炸坏的房子，也从瓦砾里往外挖人，有活着的，也有死了的。到1944年3月，从保护国送去德国的人，前后加起来有四十二万。他们住木板房，一天干十二个小时，半夜被臭虫咬醒，[[b]]还要躲空袭。[[/b]]\n\n留在家里的人想找点乐子。舞会[[link:the-day-will-come-1940]]早就禁了[[/link]]，还剩下电影院。1943年，观众差不多是1929年的两倍。统计学家瓦茨拉夫·布罗日后来解释说：\n\n[[quote:2]]\n\n圣诞面包里已经掺了土豆。[[b]]现在，连娱乐也有了代用品。[[/b]]\n\n还有足球。德国人不拦着，他们想让工人礼拜天喊个够，礼拜一好好造军火。布拉格的两支老对手，斯巴达和斯拉维亚一碰面，常有近三万人来看。斯拉维亚的约瑟夫·比灿，一个赛季进了五十七个球。\n\n球员里有姓贝奈斯的，跟伦敦的那位总统同姓。也有姓斯沃博达的，这个词的意思是“自由”。看台上有时候就使劲喊这两个名字。[[b]]给球员加油，总不犯法。[[/b]]\n\n到了圣诞节，捷克人要吃鲤鱼。1940年，布拉格人为它排过六个小时的队，后来排队也没有用了。1943年，报社接到建议，[[b]]不要再给圣诞鲤鱼唱赞歌。[[/b]]作家卢德维克·瓦楚利克那年十七岁，他后来回忆：\n\n[[quote:3]]\n\n战争那几年，鱼一直不用凭票。只是有时候，想买鱼，就得搭着买另一样东西：[[b]]一只进口的乌龟。[[/b]]\n\n乌龟是给人吃的。可是大家看着它，下不了手，也有人嫌它恶心。有的乌龟就在人家家里住了下来，成了宠物。有的被扔了出去，[[b]]在大街上茫然地爬。[[/b]]\n\n1943年12月25日，一部新片上映了，讲的是百货公司里几个女售货员的故事，不少镜头就是在白天鹅百货拍的。那时候，年轻人还在一批一批地被送往德国。[[b]]片名叫《一路平安》。[[/b]]",
+      "en": "After [[link:the-germans-broke-it-first-1942]]martial law ended[[/link]], the man who really held power was Frank. He wanted Czech factories to go on turning out arms, and for that the streets had to be quiet. The mass reprisals stopped. The fear did not. People went to work, stood in queues and watched what they said, [[b]]and the days began to look like ordinary days again.[[/b]]\n\nBut Germany was short of hands. Its men were at the front and its factories stood half empty. In September 1942 the authorities ordered lists of everyone born in 1921 and 1922, to be sent to Germany by whole year groups. Other years were added later. First the Germans had helped themselves to [[link:the-two-gorings-1939]]the gold and the factories[[/link]]. [[b]]Now they had come for the people.[[/b]]\n\nLadislav Nezkusil was born in 1921. His surname, taken literally, is Czech for “he has not tried it”. His summons came, but it did not say on which day he was to report. He thought there must be some mistake, and made a special journey to ask. He wrote in his diary:\n\n[[quote:0]]\n\n[[b]]He had, in effect, gone to collect a date for himself.[[/b]]\n\nOthers were looking for a way out. There was a medical to pass, and some doctors were willing to help with a false diagnosis. Some people really did end up on the operating table, [[b]]where many a healthy appendix laid down its life for its owner.[[/b]]\n\nThe surest way took nine months. At first it was enough to be married. Later that no longer helped, and there had to be a child. Every year more babies were born, and in 1944 there were almost 152,000, the most of the whole occupation. Demographers name the wish to avoid labour service as a main reason. [[b]]Many a child had rescued its mother before it was even born.[[/b]]\n\nNezkusil did not get out of it. His mother packed his things:\n\n[[quote:1]]\n\nHe was sent to Mainz, to repair bombed houses, and to dig people out of the rubble, some alive and some dead. By March 1944 some 420,000 people in all had been sent to Germany from the Protectorate. They lived in wooden huts, worked twelve hours a day, were woken at night by bedbugs, [[b]]and had to run from the air raids.[[/b]]\n\nThose who stayed at home wanted a little fun. Dances [[link:the-day-will-come-1940]]had long been banned[[/link]], but there was still the cinema. In 1943 it drew almost twice as many people as in 1929. The statistician Václav Brož explained it later:\n\n[[quote:2]]\n\nThere were already potatoes in the Christmas bread. [[b]]Now there was a substitute for fun as well.[[/b]]\n\nAnd there was football. The Germans let it go on. They wanted the workers to shout themselves hoarse on Sunday and make weapons on Monday. When the old Prague rivals Sparta and Slavia met, close to thirty thousand people often came to watch. Slavia’s Josef Bican scored fifty-seven goals in a single season.\n\nThere were players called Beneš, like the president in London, and players called Svoboda, which means “freedom”. Now and then the stands would shout those two names with all their might. [[b]]Surely nobody could object to people cheering for a footballer.[[/b]]\n\nAt Christmas Czechs eat carp. In 1940 people in Prague had queued six hours for one. Later even queuing did not help. In 1943 newspapers were advised [[b]]to refrain from singing the praises of the Christmas carp.[[/b]] The writer Ludvík Vaculík was seventeen that year, and remembered it later:\n\n[[quote:3]]\n\nAll through the war fish was never rationed. Only sometimes, if you wanted a fish, you had to buy something else along with it: [[b]]an imported tortoise.[[/b]]\n\nThe tortoise was meant for eating. But people looked at it and had not the heart, and some found it repulsive. Some of the tortoises moved in and became pets. Others were put out of the door, [[b]]and wandered the streets in confusion.[[/b]]\n\nOn 25 December 1943 a new film opened. It was about a few shop girls in a department store, and much of it was shot at the White Swan in Prague. Young people were still being sent off to Germany, one group after another. [[b]]The film was called “Have a Good Journey”.[[/b]]",
+      "cz": "Po [[link:the-germans-broke-it-first-1942]]skončení stanného práva[[/link]] měl skutečnou moc v rukou Frank. Chtěl, aby české továrny dál vyráběly zbraně, a k tomu potřeboval klid v ulicích. Hromadné represálie ustaly. Strach ne. Lidé chodili do práce, stáli fronty a dávali si pozor na jazyk [[b]]a dny zase začaly vypadat jako obyčejné dny.[[/b]]\n\nJenže Německu chyběly ruce. Muži byli na frontě a továrny zely prázdnotou. V září 1942 úřady nařídily sepsat všechny, kdo se narodili v letech 1921 a 1922. Do Německa měly jet celé ročníky a další k nim přibyly později. Nejdřív Němci pobrali [[link:the-two-gorings-1939]]zlato a továrny[[/link]], [[b]]a teď si přišli pro lidi.[[/b]]\n\nLadislav Nezkusil byl ročník 1921. Dostal předvolání, ale nestálo v něm, kdy se má dostavit. Pomyslel si, že jde o omyl, a vypravil se tam zeptat. Pan Nezkusil to tedy zkusil. Do deníku si zapsal:\n\n[[quote:0]]\n\n[[b]]Vlastně si pro to datum došel sám.[[/b]]\n\nOstatní hledali, jak se z toho dostat. Čekala je lékařská prohlídka a někteří doktoři byli ochotni pomoct falešnou diagnózou. Jiní opravdu skončili na operačním stole [[b]]a nejedno zdravé slepé střevo tu padlo za svého majitele.[[/b]]\n\nNejspolehlivější způsob trval devět měsíců. Zpočátku stačilo být ženatý nebo vdaná. Později už to nepomáhalo a muselo být dítě. Dětí se rodilo rok od roku víc, v roce 1944 skoro 152 tisíc, nejvíc za celou okupaci. Demografové uvádějí snahu vyhnout se nasazení jako jednu z hlavních příčin. [[b]]Nejedno dítě zachránilo maminku ještě dřív, než přišlo na svět.[[/b]]\n\nNezkusil se z toho nedostal. Matka mu sbalila věci:\n\n[[quote:1]]\n\nPoslali ho do Mohuče opravovat rozbombardované domy a vyprošťovat z trosek lidi, živé i mrtvé. Do března 1944 odjelo z protektorátu do Německa celkem 420 tisíc lidí. Bydleli v dřevěných barácích, pracovali dvanáct hodin denně, v noci je budily štěnice [[b]]a ještě utíkali před nálety.[[/b]]\n\nKdo zůstal doma, chtěl se trochu pobavit. Tancovačky [[link:the-day-will-come-1940]]byly dávno zakázané[[/link]], ale zbývalo kino. V roce 1943 do něj přišlo skoro dvakrát tolik lidí co v roce 1929. Statistik Václav Brož to později vysvětlil:\n\n[[quote:2]]\n\nDo vánoček už se přidávaly brambory. [[b]]Teď měla náhražku i zábava.[[/b]]\n\nA pak tu byl fotbal. Němci mu nebránili. Chtěli, aby se dělníci v neděli vykřičeli a v pondělí vyráběli zbraně. Když se utkali staří pražští soupeři Sparta a Slavia, chodilo se dívat často bezmála třicet tisíc lidí. Slávista Josef Bican dal za jedinou sezonu padesát sedm gólů.\n\nMezi hráči byli i Benešové, jmenovci prezidenta v Londýně, a Svobodové. Tribuny občas ze všech sil skandovaly právě tahle dvě jména. [[b]]Povzbuzovat fotbalistu přece nikdo zakázat nemůže.[[/b]]\n\nO Vánocích se jí kapr. V roce 1940 se na něj v Praze stálo šest hodin. Později už nepomáhala ani fronta. V roce 1943 dostaly redakce doporučení, [[b]]aby se vyvarovaly chvalozpěvů na vánočního kapra.[[/b]] Spisovateli Ludvíku Vaculíkovi bylo tehdy sedmnáct a později vzpomínal:\n\n[[quote:3]]\n\nRyby nebyly na lístky po celou válku. Jenom se někdy stávalo, že k nim člověk musel koupit ještě něco: [[b]]dovezenou želvu.[[/b]]\n\nŽelva byla určená k jídlu. Jenže lidé se na ni podívali a neměli to srdce. Někomu se zase hnusila. Některé želvy se tak v rodinách zabydlely jako domácí mazlíčci. Jiné skončily za dveřmi [[b]]a zmateně se ploužily po ulicích.[[/b]]\n\n25. prosince 1943 přišel do kin nový film. Vyprávěl o několika prodavačkách z obchodního domu a hodně záběrů vzniklo v pražské Bílé labuti. Do Německa zatím dál odjížděli mladí lidé, jedna skupina za druhou. [[b]]Film se jmenoval Šťastnou cestu.[[/b]]",
+      "de": "Nach dem [[link:the-germans-broke-it-first-1942]]Ende des Standrechts[[/link]] lag die wirkliche Macht bei Frank. Er wollte, dass die tschechischen Fabriken weiter Waffen lieferten, und dafür brauchte er Ruhe auf den Straßen. Die Massenvergeltung hörte auf. Die Angst nicht. Die Leute gingen zur Arbeit, standen Schlange und passten auf, was sie sagten, [[b]]und die Tage sahen allmählich wieder wie gewöhnliche Tage aus.[[/b]]\n\nAber Deutschland fehlten die Arbeitskräfte. Die Männer waren an der Front, in den Fabriken klafften Lücken. Im September 1942 ordneten die Behörden an, alle zu erfassen, die 1921 und 1922 geboren waren. Ganze Jahrgänge sollten nach Deutschland, weitere kamen später dazu. Erst hatten sich die Deutschen [[link:the-two-gorings-1939]]das Gold und die Fabriken[[/link]] geholt, [[b]]jetzt holten sie sich die Menschen.[[/b]]\n\nLadislav Nezkusil war Jahrgang 1921. Sein Nachname heißt auf Tschechisch wörtlich „er hat es nicht versucht“. Er bekam seine Vorladung, doch es stand kein Tag darauf, an dem er sich melden sollte. Er hielt das für ein Versehen und fuhr eigens hin, um nachzufragen. In sein Tagebuch schrieb er:\n\n[[quote:0]]\n\n[[b]]Er hatte sich das Datum gewissermaßen selbst abgeholt.[[/b]]\n\nAndere suchten nach einem Ausweg. Man musste zur ärztlichen Untersuchung, und manche Ärzte halfen mit einer falschen Diagnose. Einige landeten wirklich auf dem Operationstisch, [[b]]wo so mancher gesunde Blinddarm sein Leben für seinen Besitzer ließ.[[/b]]\n\nDer sicherste Weg dauerte neun Monate. Anfangs genügte es, verheiratet zu sein. Später half das nicht mehr, es musste ein Kind da sein. Von Jahr zu Jahr wurden mehr Kinder geboren, 1944 fast 152 000, so viele wie nie während der Besatzung. Demografen nennen den Wunsch, dem Arbeitseinsatz zu entgehen, als einen Hauptgrund. [[b]]So manches Kind hatte seine Mutter gerettet, noch bevor es zur Welt kam.[[/b]]\n\nNezkusil kam nicht davon. Seine Mutter packte ihm die Sachen:\n\n[[quote:1]]\n\nEr kam nach Mainz, um zerbombte Häuser zu reparieren und Menschen aus den Trümmern zu bergen, lebende und tote. Bis März 1944 waren insgesamt rund 420 000 Menschen aus dem Protektorat nach Deutschland geschickt worden. Sie wohnten in Holzbaracken, arbeiteten zwölf Stunden am Tag, wurden nachts von Wanzen geweckt [[b]]und mussten auch noch vor den Luftangriffen fliehen.[[/b]]\n\nWer zu Hause blieb, wollte sich ein wenig vergnügen. Tanzabende [[link:the-day-will-come-1940]]waren längst verboten[[/link]], aber das Kino gab es noch. 1943 kamen fast doppelt so viele Besucher wie 1929. Der Statistiker Václav Brož erklärte es später so:\n\n[[quote:2]]\n\nIm Weihnachtsbrot steckten schon Kartoffeln. [[b]]Nun gab es auch für das Vergnügen einen Ersatz.[[/b]]\n\nUnd es gab Fußball. Die Deutschen ließen ihn zu. Die Arbeiter sollten sich am Sonntag heiser schreien und am Montag Waffen bauen. Wenn die alten Prager Rivalen Sparta und Slavia aufeinandertrafen, kamen oft an die dreißigtausend Zuschauer. Josef Bican von Slavia schoss in einer einzigen Saison siebenundfünfzig Tore.\n\nUnter den Spielern gab es welche, die Beneš hießen, wie der Präsident in London, und welche mit dem Namen Svoboda, das heißt „Freiheit“. Manchmal riefen die Tribünen aus Leibeskräften genau diese beiden Namen. [[b]]Einen Fußballer wird man ja wohl anfeuern dürfen.[[/b]]\n\nZu Weihnachten essen die Tschechen Karpfen. 1940 hatte man in Prag sechs Stunden dafür angestanden. Später half auch das Anstehen nicht mehr. 1943 wurde den Redaktionen empfohlen, [[b]]keine Loblieder auf den Weihnachtskarpfen mehr zu singen.[[/b]] Der Schriftsteller Ludvík Vaculík war damals siebzehn und erinnerte sich später:\n\n[[quote:3]]\n\nFisch gab es den ganzen Krieg über ohne Marken. Nur musste man manchmal, wenn man einen wollte, noch etwas anderes dazukaufen: [[b]]eine importierte Schildkröte.[[/b]]\n\nDie Schildkröte war zum Essen gedacht. Aber die Leute sahen sie an und brachten es nicht übers Herz, und manche ekelten sich vor ihr. So zogen einige Schildkröten als Haustiere ein. Andere wurden vor die Tür gesetzt [[b]]und irrten verwirrt durch die Straßen.[[/b]]\n\nAm 25. Dezember 1943 kam ein neuer Film ins Kino. Er handelte von ein paar Verkäuferinnen in einem Kaufhaus, und vieles davon wurde im Prager Weißen Schwan gedreht. Noch immer wurden junge Leute nach Deutschland geschickt, eine Gruppe nach der anderen. [[b]]Der Film hieß „Gute Reise“.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "cz": "Úředník, kterého jsem se ptal, beze slova napsal datum 16. 10. a předvolání mi s úsměškem vrátil.",
+          "en": "The clerk I asked wrote in the date, 16 October, without a word, and handed the summons back to me with a smirk.",
+          "zh": "我问的那个办事员一句话也没说，写上日期10月16日，冷笑着把通知还给了我。",
+          "de": "Der Beamte, den ich fragte, schrieb wortlos das Datum 16. 10. hin und gab mir die Vorladung mit einem spöttischen Lächeln zurück."
+        },
+        "attribution": {
+          "en": "Ladislav Nezkusil, From the Diary of a Forced Labourer, autumn 1942",
+          "cz": "Ladislav Nezkusil, Z deníku nuceně nasazeného, podzim 1942",
+          "zh": "拉迪斯拉夫·内兹库西尔《一个强制劳工的日记》，1942年秋",
+          "de": "Ladislav Nezkusil, Aus dem Tagebuch eines Zwangsarbeiters, Herbst 1942"
+        }
+      },
+      {
+        "text": {
+          "cz": "15 kapesníků, […] 5 párů ponožek, […] 3 páry rukavic, jednu šálu, chránítka na uši, […] učebnici němčiny a slovník, hodinky, kudlu, kalendář, zápisník, flétnu. K jídlu: chleba, vánočka, perníčky, cukr, sůl, pepř, papriku, lžíci a hrnek na vaření.",
+          "en": "15 handkerchiefs, […] 5 pairs of socks, […] 3 pairs of gloves, one scarf, ear warmers, […] a German textbook and a dictionary, a watch, a pocket knife, a calendar, a notebook, a flute. To eat: bread, Christmas bread, gingerbread, sugar, salt, pepper, paprika, a spoon and a mug to cook in.",
+          "zh": "手帕15条……袜子5双……手套3副，围巾1条，耳罩……德语课本和词典，手表，小刀，日历，笔记本，笛子。吃的：面包，圣诞面包，姜饼，糖，盐，胡椒，红椒粉，一把勺子，还有一个能煮东西的杯子。",
+          "de": "15 Taschentücher, […] 5 Paar Socken, […] 3 Paar Handschuhe, einen Schal, Ohrenschützer, […] ein Deutschlehrbuch und ein Wörterbuch, eine Uhr, ein Taschenmesser, einen Kalender, ein Notizbuch, eine Flöte. Zum Essen: Brot, Weihnachtsstriezel, Lebkuchen, Zucker, Salz, Pfeffer, Paprika, einen Löffel und einen Becher zum Kochen."
+        },
+        "attribution": {
+          "en": "Ladislav Nezkusil, From the Diary of a Forced Labourer, 1942",
+          "cz": "Ladislav Nezkusil, Z deníku nuceně nasazeného, 1942",
+          "zh": "拉迪斯拉夫·内兹库西尔《一个强制劳工的日记》，1942年",
+          "de": "Ladislav Nezkusil, Aus dem Tagebuch eines Zwangsarbeiters, 1942"
+        }
+      },
+      {
+        "text": {
+          "cz": "Kino se stalo náhražkou za všechny ostatní nedostávající se požitky kulturní a společenské.",
+          "en": "The cinema became a substitute for all the other cultural and social pleasures that were lacking.",
+          "zh": "文化和社交上的种种乐趣都没有了，电影院就成了它们的代用品。",
+          "de": "Das Kino wurde zum Ersatz für alle anderen kulturellen und geselligen Genüsse, die fehlten."
+        },
+        "attribution": {
+          "en": "Václav Brož, Statistický zpravodaj, 1947",
+          "cz": "Václav Brož, Statistický zpravodaj, 1947",
+          "zh": "瓦茨拉夫·布罗日，《统计通讯》，1947年",
+          "de": "Václav Brož, Statistický zpravodaj, 1947"
+        }
+      },
+      {
+        "text": {
+          "cz": "Ryby nebyly, ledaže bychom si je sami někde chytli, ale to bylo moc trestné tenkrát!",
+          "en": "There was no fish, unless we caught some ourselves somewhere, but that was a very punishable thing in those days!",
+          "zh": "没有鱼，除非我们自己上哪儿去抓，可那在当时罚得很重！",
+          "de": "Fische gab es keine, es sei denn, wir hätten irgendwo selbst welche gefangen, aber das war damals sehr strafbar!"
+        },
+        "attribution": {
+          "en": "Ludvík Vaculík, writer, on Christmas 1943",
+          "cz": "Ludvík Vaculík, spisovatel, o Vánocích 1943",
+          "zh": "作家卢德维克·瓦楚利克，回忆1943年的圣诞节",
+          "de": "Ludvík Vaculík, Schriftsteller, über Weihnachten 1943"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "epet-arena",
+        "relation": {
+          "en": "Sparta’s home ground on Letná, where football went on throughout these years",
+          "cz": "Domov Sparty na Letné, kde se hrálo i v těchto letech",
+          "zh": "斯巴达在莱特纳的主场，那几年球赛照常踢",
+          "de": "Spartas Heimstadion auf der Letná, wo auch in diesen Jahren gespielt wurde"
+        }
+      },
+      {
+        "slug": "bila-labut",
+        "relation": {
+          "en": "Much of the film “Have a Good Journey” (1943) was shot in this department store",
+          "cz": "V tomto obchodním domě vznikla velká část filmu Šťastnou cestu (1943)",
+          "zh": "1943年的电影《一路平安》，不少镜头是在这家百货拍的",
+          "de": "Ein großer Teil des Films „Gute Reise“ (1943) wurde in diesem Kaufhaus gedreht"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://cs.wikipedia.org/wiki/Tot%C3%A1ln%C3%AD_nasazen%C3%AD",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "History Hustle",
+          "description": {
+            "en": "The Czech lands under German occupation, 1939–1945 (video, 11 minutes)",
+            "cz": "České země pod německou okupací 1939–1945 (video, 11 minut, anglicky)",
+            "zh": "德国占领下的捷克，1939—1945年（视频，11分钟，英语）",
+            "de": "Die böhmischen Länder unter deutscher Besatzung 1939–1945 (Video, 11 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=UiSG9oQBs9A"
+        },
+        {
+          "label": "Paměť národa",
+          "description": {
+            "en": "Ladislav Nezkusil tells his own story (in Czech)",
+            "cz": "Příběh Ladislava Nezkusila, jak ho sám vyprávěl",
+            "zh": "内兹库西尔讲述自己的经历（捷克语）",
+            "de": "Ladislav Nezkusil erzählt seine Geschichte (auf Tschechisch)"
+          },
+          "url": "https://www.pametnaroda.cz/cs/nezkusil-ladislav-1921"
+        },
+        {
+          "label": "Statistika a my",
+          "description": {
+            "en": "What Czech cinemas showed during the war and just after it, in figures (in Czech)",
+            "cz": "Co se hrálo v českých kinech za války a těsně po ní, v číslech",
+            "zh": "战时和战后初期捷克电影院的统计数字（捷克语）",
+            "de": "Was die tschechischen Kinos im Krieg und kurz danach zeigten, in Zahlen (auf Tschechisch)"
+          },
+          "url": "https://statistikaamy.csu.gov.cz/v-roce-1945-u-nas-kralovaly-sovetske-filmy"
+        },
+        {
+          "label": "Bydlet.cz",
+          "description": {
+            "en": "Christmas in the Protectorate, with the carp and the tortoises (in Czech)",
+            "cz": "Vánoce v protektorátu, i s kaprem a želvami",
+            "zh": "保护国的圣诞节，鲤鱼和乌龟都在里面（捷克语）",
+            "de": "Weihnachten im Protektorat, mit Karpfen und Schildkröten (auf Tschechisch)"
+          },
+          "url": "https://www.bydlet.cz/359515-valecne-vanoce-vanocni-svatky-v-protektoratu-v-letech-1939-1944/"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "an-unfinished-beer-1944",
+    "images": [
+      "/history/an-unfinished-beer-1944.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "电报说元首死了，收音机说他没事，沙尔将军只好打电话去问柏林。坐在门边等着的是刚被扣下的吉斯博士。桌上这杯啤酒，也没喝完。",
+        "en": "The telegram says the Führer is dead, the radio says he is unhurt, and General Schaal has to telephone Berlin to ask. Waiting by the door is Dr Gies, who has just been detained. This beer will not be finished either.",
+        "cz": "Telegram tvrdí, že je Vůdce mrtev, rozhlas, že se mu nic nestalo, a generál Schaal se musí zeptat telefonem v Berlíně. U dveří čeká právě zadržený doktor Gies. Ani tohle pivo nikdo nedopije.",
+        "de": "Das Telegramm sagt, der Führer sei tot, der Rundfunk, er sei unverletzt, und General Schaal muss in Berlin nachfragen. An der Tür wartet der eben festgesetzte Dr. Gies. Auch dieses Bier trinkt niemand aus."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "humorous",
+    "startYear": 1944.55,
+    "year": {
+      "en": "6 June – 21 July 1944",
+      "cz": "6. června – 21. července 1944",
+      "zh": "1944年6月6日—7月21日",
+      "de": "6. Juni – 21. Juli 1944"
+    },
+    "title": {
+      "en": "The Unfinished Beer",
+      "cz": "Nedopité pivo",
+      "zh": "没喝完的啤酒",
+      "de": "Das nicht ausgetrunkene Bier"
+    },
+    "hookLine": {
+      "en": "A general puts down his glass and goes off to overthrow the government. He is back to apologise before midnight.",
+      "cz": "Generál odloží sklenici a jde svrhnout vládu. Do půlnoci se stihne omluvit.",
+      "zh": "将军放下酒杯，去搞政变。还没到半夜，他已经道完歉了。",
+      "de": "Ein General stellt sein Glas ab und geht die Regierung stürzen. Noch vor Mitternacht hat er sich entschuldigt."
+    },
+    "summary": {
+      "zh": "捷克人曾经[[link:a-toast-to-the-weather-1943]]为“最好的天气”干过杯[[/link]]。1944年6月，[[b]]帮上忙的是坏天气。[[/b]]\n\n英吉利海峡上刮风下雨，浪很大。德国的气象专家说，这种天气，谁也不会渡海。负责海岸防线的隆美尔元帅放心地回了家。6月6日是他太太的五十岁生日，他从巴黎带了一双灰色麂皮鞋。\n\n盟军的气象员却在坏天气里找到了一个空当。6月6日清早，他们在诺曼底登陆了。[[b]]太太后来说，鞋也不合脚。[[/b]]\n\n希特勒那天睡得晚，没人敢叫醒他。他快到中午才起来，听完消息，还挺高兴，说这下总算能打到他们了。\n\n那天，三十六架捷克斯洛伐克的喷火战斗机在海滩上空掩护。三天以后，一个布拉格小伙子也上了岸。诺伯特·奥尔巴赫是电影制片人的儿子，在[[link:too-smooth-1929]]巴兰多夫[[/link]]的山上长大，1939年离开了家，如今当了美国兵。登陆为什么能成功，他有自己的一套理论：\n\n[[quote:0]]\n\n[[b]]坏天气又立了一功。[[/b]]\n\n一个多月以后，事情闹到了布拉格。\n\n7月20日，党卫队的军官学校在代伊维采开学，白天刚在胜利广场上阅过兵，还请来了德军驻布拉格的司令沙尔将军。大家正喝着啤酒，司令部忽然叫他马上回去。副市长普菲茨纳在日记里写道：\n\n[[quote:1]]\n\n[[b]]啤酒也没喝完。[[/b]]\n\n司令部里等着他的，是柏林来的命令：元首死了，军队接管政权，党卫队和盖世太保的头目都要抓起来。沙尔刚刚还在跟他们喝酒。\n\n七点钟，电台没有播新闻，静了十二分钟，然后说，元首没事。沙尔打电话去柏林问。接电话的是施陶芬贝格上校，[[b]]中午那颗炸弹，就是他亲手放在希特勒脚边的。[[/b]]他说：\n\n[[quote:2]]\n\n其实希特勒只受了轻伤，一张厚橡木桌替他挡了一下。\n\n沙尔相信了上校，动手政变。布拉格最该抓的人是弗兰克。[[b]]沙尔派人去请他，请他过来谈谈。[[/b]]\n\n弗兰克没有来，派来了一个手下，吉斯博士。沙尔就把吉斯博士扣下了。然后他又打电话问柏林：旁边还有捷克人看着，能不能跟弗兰克先订个“君子协定”？\n\n柏林又来电报，说广播在撒谎。接着又来一封，说元首活着。[[b]]那天晚上，希特勒在布拉格死了两回，活了两回。[[/b]]\n\n十点左右，沙尔放了吉斯博士，还道了歉，又亲自跑到党卫队那里，把命令统统取消。同一个晚上，巴黎的德军抓了一千二百个党卫队员和警察。[[b]]布拉格抓了一个。[[/b]]\n\n半夜一点，希特勒自己上了广播，说他讲话，是为了让大家听见他的声音，知道他没事。柏林的施陶芬贝格，这时候已经被枪毙了。沙尔第二天被捕，关到战争快结束，保住了命。\n\n在保护国当官的德国人登勒那天只觉得，不管德国人还是捷克人，都在小心地躲开这个话题。第二天，他写道：\n\n[[quote:3]]\n\n[[b]]布拉格差点政变，布拉格自己是第二天才知道的。[[/b]]",
+      "en": "Czechs had once [[link:a-toast-to-the-weather-1943]]raised their glasses to “the best weather”[[/link]]. In June 1944 [[b]]it was the bad weather that lent a hand.[[/b]]\n\nOver the English Channel it was blowing and raining, and the sea was high. The German weather experts said nobody would cross in that. Field Marshal Rommel, who was in charge of the coastal defences, went home with an easy mind. On 6 June his wife was turning fifty, and he had brought her a pair of grey suede shoes from Paris.\n\nBut the Allied forecasters had found a gap in the bad weather. Early on 6 June they landed in Normandy. [[b]]The shoes, his wife said later, did not fit either.[[/b]]\n\nHitler had gone to bed late, and nobody dared to wake him. He got up towards noon, heard the news and was rather pleased. Now, he said, he could get at them at last.\n\nThirty-six Czechoslovak Spitfires were guarding the sky over the beaches that day. Three days later a young man from Prague came ashore too. Norbert Auerbach was a film producer’s son who had grown up on the hill at [[link:too-smooth-1929]]Barrandov[[/link]]. He had left home in 1939, and now he was an American soldier. He had his own theory of why the landing worked:\n\n[[quote:0]]\n\n[[b]]One more point for the bad weather.[[/b]]\n\nJust over a month later, the trouble reached Prague.\n\nOn 20 July the SS was opening an officers’ school in Dejvice. There had been a parade on Victory Square that day, and General Schaal, the German army commander in Prague, was among the guests. They were all sitting over their beer when word came from his headquarters that he must return at once. The deputy mayor, Pfitzner, wrote in his diary:\n\n[[quote:1]]\n\n[[b]]Nor did he finish his beer.[[/b]]\n\nWaiting at headquarters were orders from Berlin. The Führer was dead, the army was taking power, and the heads of the SS and the Gestapo were to be arrested. Schaal had just been drinking with them.\n\nAt seven the radio did not read the news. It was silent for twelve minutes, and then it said that the Führer was unhurt. Schaal telephoned Berlin to ask. The man who answered was Colonel Stauffenberg, [[b]]who had put the bomb at Hitler’s feet himself that noon.[[/b]] He said:\n\n[[quote:2]]\n\nIn fact Hitler was only slightly hurt. A heavy oak table had taken some of the blast.\n\nSchaal believed the colonel and set about his coup. The first man to arrest in Prague was Frank. [[b]]Schaal sent word to him, asking him to come over for a talk.[[/b]]\n\nFrank did not come. He sent one of his men, a Dr Gies, and so Schaal detained Dr Gies. Then he rang Berlin again. With the Czechs looking on, might he perhaps come to a “gentlemen’s agreement” with Frank?\n\nBerlin wired that the radio was lying. Then came another telegram: the Führer was alive. [[b]]In Prague that evening Hitler died twice and came back to life twice.[[/b]]\n\nAround ten Schaal released Dr Gies, with apologies, and then went to the SS in person to cancel every order he had given. That same night the German army in Paris arrested twelve hundred men of the SS and police. [[b]]In Prague it arrested one.[[/b]]\n\nAt one in the morning Hitler went on the radio himself. He was speaking, he said, so that people could hear his voice and know that he was well. In Berlin, Stauffenberg had already been shot. Schaal was arrested the next day and held until the war was nearly over, but he kept his life.\n\nDennler, a German official in the Protectorate, had noticed only that Germans and Czechs alike were carefully avoiding the subject. The next day he wrote:\n\n[[quote:3]]\n\n[[b]]Prague had very nearly had a coup, and Prague found out the day after.[[/b]]",
+      "cz": "Češi si kdysi [[link:a-toast-to-the-weather-1943]]připíjeli na „nejlepší počasí“[[/link]]. V červnu 1944 [[b]]pomohlo to špatné.[[/b]]\n\nNad kanálem La Manche foukalo a pršelo a moře se vzdouvalo. Němečtí meteorologové tvrdili, že v tomhle se nikdo plavit nebude. Maršál Rommel, který měl na starosti obranu pobřeží, odjel s klidem domů. Jeho žena slavila 6. června padesátiny a on jí vezl z Paříže šedé semišové boty.\n\nSpojenečtí meteorologové ale našli ve špatném počasí skulinu. 6. června časně ráno se spojenci vylodili v Normandii. [[b]]A boty, jak paní Rommelová později řekla, jí stejně nepadly.[[/b]]\n\nHitler šel ten den spát pozdě a nikdo se ho neodvážil vzbudit. Vstal až k poledni, vyslechl zprávu a docela ho potěšila. Teď se na ně konečně dostane, řekl.\n\nPláže toho dne ze vzduchu krylo třicet šest československých spitfirů. O tři dny později se vylodil i jeden mladík z Prahy. Norbert Auerbach byl syn filmového producenta a vyrostl na kopci na [[link:too-smooth-1929]]Barrandově[[/link]]. V roce 1939 odešel z domova a teď byl americkým vojákem. O tom, proč se vylodění povedlo, měl vlastní teorii:\n\n[[quote:0]]\n\n[[b]]Další bod pro špatné počasí.[[/b]]\n\nZa něco víc než měsíc dorazil zmatek i do Prahy.\n\n20. července otevírala SS v Dejvicích důstojnickou školu. Přes den byla na Vítězném náměstí přehlídka a mezi hosty nechyběl ani generál Schaal, velitel německé armády v Praze. Seděli zrovna u piva, když přišel z velitelství vzkaz, ať se okamžitě vrátí. Náměstek primátora Pfitzner si zapsal do deníku:\n\n[[quote:1]]\n\n[[b]]A nedopil ani pivo.[[/b]]\n\nNa velitelství na něj čekal rozkaz z Berlína: Vůdce je mrtev, moc přebírá armáda a velitelé SS a gestapa mají být zatčeni. Schaal s nimi před chvílí popíjel.\n\nV sedm hodin rozhlas nevysílal zprávy. Dvanáct minut mlčel a pak oznámil, že se Vůdci nic nestalo. Schaal zavolal do Berlína, jak to tedy je. Telefon zvedl plukovník Stauffenberg, [[b]]který tu bombu v poledne sám položil Hitlerovi k nohám.[[/b]] Řekl:\n\n[[quote:2]]\n\nHitler byl ve skutečnosti jen lehce zraněn. Část výbuchu za něj schytal těžký dubový stůl.\n\nSchaal plukovníkovi uvěřil a pustil se do převratu. Prvním, koho bylo v Praze třeba zatknout, byl Frank. [[b]]Schaal mu vzkázal, jestli by nepřišel na slovíčko.[[/b]]\n\nFrank nepřišel. Poslal jednoho ze svých lidí, doktora Giese, a tak Schaal zadržel doktora Giese. Potom znovu zavolal do Berlína: když se na to dívají Češi, nemohl by s Frankem uzavřít něco jako „gentlemanskou dohodu“?\n\nBerlín telegrafoval, že rozhlas lže. Pak přišel další telegram: Vůdce žije. [[b]]Hitler toho večera v Praze dvakrát zemřel a dvakrát obživl.[[/b]]\n\nKolem desáté Schaal doktora Giese s omluvou propustil a pak se osobně vypravil k SS, aby všechny rozkazy odvolal. Německá armáda v Paříži tu noc zatkla dvanáct set esesmanů a policistů. [[b]]V Praze jednoho.[[/b]]\n\nV jednu v noci promluvil do rozhlasu sám Hitler. Mluví prý proto, aby lidé slyšeli jeho hlas a věděli, že je v pořádku. Stauffenberg byl tou dobou v Berlíně už zastřelen. Schaala druhý den zatkli a drželi ho skoro až do konce války, život si ale zachránil.\n\nDennler, německý úředník v protektorátu, si toho dne všiml jen toho, že se Němci i Češi tomu tématu pečlivě vyhýbají. Den nato si zapsal:\n\n[[quote:3]]\n\n[[b]]V Praze byl málem převrat a Praha se to dozvěděla až druhý den.[[/b]]",
+      "de": "Die Tschechen hatten einst [[link:a-toast-to-the-weather-1943]]auf „das beste Wetter“ angestoßen[[/link]]. Im Juni 1944 [[b]]half das schlechte.[[/b]]\n\nÜber dem Ärmelkanal stürmte und regnete es, die See ging hoch. Die deutschen Wetterexperten meinten, bei so etwas setze niemand über. Feldmarschall Rommel, zuständig für die Verteidigung der Küste, fuhr beruhigt nach Hause. Am 6. Juni wurde seine Frau fünfzig, und er hatte ihr aus Paris graue Wildlederschuhe mitgebracht.\n\nDie Meteorologen der Alliierten aber hatten im schlechten Wetter eine Lücke gefunden. Am frühen Morgen des 6. Juni landeten die Alliierten in der Normandie. [[b]]Und die Schuhe, sagte Frau Rommel später, passten auch nicht.[[/b]]\n\nHitler war spät zu Bett gegangen, und niemand wagte ihn zu wecken. Er stand erst gegen Mittag auf, hörte die Nachricht und war recht zufrieden. Jetzt, sagte er, könne er sie endlich schlagen.\n\nSechsunddreißig tschechoslowakische Spitfires sicherten an diesem Tag den Himmel über den Stränden. Drei Tage später ging auch ein junger Mann aus Prag an Land. Norbert Auerbach war der Sohn eines Filmproduzenten und auf dem Hügel von [[link:too-smooth-1929]]Barrandov[[/link]] aufgewachsen. 1939 hatte er seine Heimat verlassen, nun war er amerikanischer Soldat. Warum die Landung gelang, dafür hatte er seine eigene Theorie:\n\n[[quote:0]]\n\n[[b]]Noch ein Punkt für das schlechte Wetter.[[/b]]\n\nGut einen Monat später erreichte die Aufregung auch Prag.\n\nAm 20. Juli eröffnete die SS in Dejvice eine Offiziersschule. Tagsüber hatte es auf dem Siegesplatz eine Parade gegeben, und unter den Gästen war auch General Schaal, der Befehlshaber des Heeres in Prag. Man saß gerade beim Bier, als man ihn dringend in seine Dienststelle zurückrief. Der stellvertretende Bürgermeister Pfitzner schrieb in sein Tagebuch:\n\n[[quote:1]]\n\n[[b]]Auch sein Bier trank er nicht aus.[[/b]]\n\nIn der Dienststelle wartete ein Befehl aus Berlin: Der Führer sei tot, das Heer übernehme die Macht, die Chefs von SS und Gestapo seien zu verhaften. Mit denen hatte Schaal eben noch getrunken.\n\nUm sieben brachte der Rundfunk keine Nachrichten. Er schwieg zwölf Minuten und meldete dann, der Führer sei unverletzt. Schaal rief in Berlin an und fragte nach. Am Apparat war Oberst Stauffenberg, [[b]]der Hitler die Bombe am Mittag eigenhändig vor die Füße gestellt hatte.[[/b]] Er sagte:\n\n[[quote:2]]\n\nTatsächlich war Hitler nur leicht verletzt. Ein schwerer Eichentisch hatte einen Teil der Explosion abgefangen.\n\nSchaal glaubte dem Oberst und machte sich an den Staatsstreich. Der Erste, den man in Prag verhaften musste, war Frank. [[b]]Schaal ließ ihn bitten, doch auf ein Gespräch vorbeizukommen.[[/b]]\n\nFrank kam nicht. Er schickte einen seiner Leute, einen Dr. Gies, und so setzte Schaal Dr. Gies fest. Dann rief er noch einmal in Berlin an: Ob er, wo doch die Tschechen zusähen, mit Frank nicht „eine Art Ehrenabkommen“ schließen dürfe?\n\nBerlin telegrafierte, der Rundfunk lüge. Dann kam noch ein Telegramm: Der Führer lebe. [[b]]An diesem Abend starb Hitler in Prag zweimal und wurde zweimal wieder lebendig.[[/b]]\n\nGegen zehn ließ Schaal Dr. Gies mit einer Entschuldigung frei und ging dann persönlich zur SS, um alle Befehle zurückzunehmen. In Paris nahm das deutsche Heer in derselben Nacht zwölfhundert Mann von SS und Polizei fest. [[b]]In Prag einen.[[/b]]\n\nUm ein Uhr nachts sprach Hitler selbst im Rundfunk. Er rede, sagte er, damit man seine Stimme höre und wisse, dass es ihm gut gehe. In Berlin war Stauffenberg da schon erschossen. Schaal wurde am nächsten Tag verhaftet und blieb bis kurz vor Kriegsende in Haft, kam aber mit dem Leben davon.\n\nDennler, ein deutscher Beamter im Protektorat, hatte nur bemerkt, dass Deutsche wie Tschechen dem Thema sorgfältig auswichen. Am nächsten Tag schrieb er:\n\n[[quote:3]]\n\n[[b]]In Prag hätte es beinahe einen Staatsstreich gegeben, und Prag erfuhr es am Tag danach.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "cz": "Přistání se povedlo jen proto, že nejméně padesát procent vojáků […] bylo z moře tak nemocných, že jim bylo úplně jedno, co dělali, a šli na tu pláž a říkali si: „Radši půjdu a umřu, než zůstat na lodi jenom o minutu déle.“ Proto se to vlastně podařilo.",
+          "en": "The landing succeeded only because at least fifty per cent of the soldiers […] were so seasick that they did not care in the least what they were doing, and they went onto that beach telling themselves: “I’d rather go and die than stay on that ship one minute longer.” That is actually why it worked.",
+          "zh": "登陆能成功，只是因为至少一半的士兵……晕船晕得太厉害，干什么都无所谓了，他们冲上海滩的时候心里想：“我宁可去死，也不要在船上多待一分钟。”其实就是这么成功的。",
+          "de": "Die Landung gelang nur, weil mindestens fünfzig Prozent der Soldaten […] so seekrank waren, dass ihnen völlig egal war, was sie taten, und sie gingen auf diesen Strand und sagten sich: „Lieber gehe ich und sterbe, als auch nur eine Minute länger auf dem Schiff zu bleiben.“ Deshalb hat es eigentlich geklappt."
+        },
+        "attribution": {
+          "en": "Norbert Auerbach, recorded for Memory of Nations",
+          "cz": "Norbert Auerbach, z vyprávění pro Paměť národa",
+          "zh": "诺伯特·奥尔巴赫，“民族记忆”口述记录",
+          "de": "Norbert Auerbach, aufgezeichnet für Paměť národa (Gedächtnis der Nation)"
+        }
+      },
+      {
+        "text": {
+          "cz": "Generál Schaal se loučil se slovy: „Nashledanou, pánové.“ Obvyklé „Heil Hitler“ však nevyslovil.",
+          "en": "General Schaal took his leave with the words: “Goodbye, gentlemen.” The usual “Heil Hitler”, however, he did not say.",
+          "zh": "沙尔将军告辞时说：“再见，先生们。”平时那句“希特勒万岁”，他却没有说。",
+          "de": "General Schaal verabschiedete sich mit den Worten: „Auf Wiedersehen, meine Herren.“ Das übliche „Heil Hitler“ sprach er jedoch nicht aus."
+        },
+        "attribution": {
+          "en": "Josef Pfitzner, diary, July 1944",
+          "cz": "Josef Pfitzner, deník, červenec 1944",
+          "zh": "约瑟夫·普菲茨纳日记，1944年7月",
+          "de": "Josef Pfitzner, Tagebuch, Juli 1944"
+        }
+      },
+      {
+        "text": {
+          "cz": "Vůdce je mrtev, sám jsem byl při tom.",
+          "en": "The Führer is dead. I was there myself.",
+          "zh": "元首死了，我当时就在场。",
+          "de": "Der Führer ist tot, ich bin selbst dabei gewesen."
+        },
+        "attribution": {
+          "en": "Claus von Stauffenberg to General Schaal, by telephone, 20 July 1944",
+          "cz": "Claus von Stauffenberg generálu Schaalovi do telefonu, 20. července 1944",
+          "zh": "施陶芬贝格在电话里对沙尔将军说，1944年7月20日",
+          "de": "Claus von Stauffenberg am Telefon zu General Schaal, 20. Juli 1944"
+        }
+      },
+      {
+        "text": {
+          "cz": "Teprve teď slyším, že včerejšek málem i tady v Praze vedl k podobně závažným událostem, jaké se odehrály v Berlíně.",
+          "en": "Only now do I hear that yesterday came within a hair’s breadth of leading, here in Prague too, to events as grave as those in Berlin.",
+          "zh": "我现在才听说，昨天只差一点点，布拉格这里也要出柏林那样的大事了。",
+          "de": "Erst jetzt höre ich, dass der gestrige Tag um ein Haar auch hier in Prag zu ähnlichen schwerwiegenden Ereignissen geführt hätte, wie sie sich in Berlin abgespielt haben."
+        },
+        "attribution": {
+          "en": "Wilhelm Dennler, Bohemian Passion, 21 July 1944",
+          "cz": "Wilhelm Dennler, Böhmische Passion (České pašije), 21. července 1944",
+          "zh": "威廉·登勒《波希米亚受难记》，1944年7月21日",
+          "de": "Wilhelm Dennler, Böhmische Passion, 21. Juli 1944"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-ceskoslovenskym-letcum-raf",
+        "relation": {
+          "en": "For the Czechoslovak airmen of the RAF, who also flew over the beaches of Normandy",
+          "cz": "Československým letcům v RAF, kteří létali i nad plážemi Normandie",
+          "zh": "纪念在英国皇家空军服役的捷克斯洛伐克飞行员，他们也飞过诺曼底的海滩",
+          "de": "Für die tschechoslowakischen Flieger der RAF, die auch über den Stränden der Normandie flogen"
+        }
+      },
+      {
+        "slug": "barrandovska-vilova-ctvrt",
+        "relation": {
+          "en": "Norbert Auerbach grew up in a villa here",
+          "cz": "V jedné ze zdejších vil vyrostl Norbert Auerbach",
+          "zh": "诺伯特·奥尔巴赫在这里的一栋别墅长大",
+          "de": "In einer der Villen hier wuchs Norbert Auerbach auf"
+        }
+      },
+      {
+        "slug": "vscht-praha",
+        "relation": {
+          "en": "The SS officers’ school opened on this campus on 20 July 1944",
+          "cz": "V tomto areálu byla 20. července 1944 otevřena důstojnická škola SS",
+          "zh": "1944年7月20日，党卫队的军官学校就在这片校区开学",
+          "de": "Auf diesem Campus wurde am 20. Juli 1944 die Offiziersschule der SS eröffnet"
+        }
+      },
+      {
+        "slug": "vitezne-namesti",
+        "relation": {
+          "en": "The SS held its parade here on 20 July 1944, hours before the coup",
+          "cz": "20. července 1944 se tu konala přehlídka SS, pár hodin před pokusem o převrat",
+          "zh": "1944年7月20日，党卫队在这里阅兵，几个小时以后就闹起了政变",
+          "de": "Hier hielt die SS am 20. Juli 1944 ihre Parade ab, wenige Stunden vor dem Umsturzversuch"
+        }
+      },
+      {
+        "slug": "jeneralka-zamek",
+        "relation": {
+          "en": "General Schaal was held here after his arrest",
+          "cz": "Sem byl po zatčení internován generál Schaal",
+          "zh": "沙尔将军被捕以后，就关在这里",
+          "de": "Hier wurde General Schaal nach seiner Verhaftung festgehalten"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/20_July_plot",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Chronos",
+          "description": {
+            "en": "The bomb of 20 July 1944 (video, 2 minutes)",
+            "cz": "Atentát 20. července 1944 (video, 2 minuty, anglicky)",
+            "zh": "7月20日的那颗炸弹（视频，2分钟，英语）",
+            "de": "Die Bombe vom 20. Juli 1944 (Video, 2 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=UsHoe6lFu5Y"
+        },
+        {
+          "label": "BBC Archive",
+          "description": {
+            "en": "The weatherman who moved D-Day tells how he did it (video, 7 minutes)",
+            "cz": "Meteorolog, kvůli kterému se odložil den D, vypráví, jak to bylo (video, 7 minut, anglicky)",
+            "zh": "让诺曼底登陆改期的气象员亲口讲经过（视频，7分钟，英语）",
+            "de": "Der Meteorologe, der den D-Day verschob, erzählt (Video, 7 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=RKgivqM2INg"
+        },
+        {
+          "label": "Radio Prague",
+          "description": {
+            "en": "Norbert Auerbach, from Barrandov to Hollywood",
+            "cz": "Norbert Auerbach, z Barrandova do Hollywoodu (anglicky)",
+            "zh": "诺伯特·奥尔巴赫：从巴兰多夫到好莱坞（英语）",
+            "de": "Norbert Auerbach, von Barrandov nach Hollywood (auf Englisch)"
+          },
+          "url": "https://english.radio.cz/norbert-auerbach-barrandov-hollywood-8612450"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "a-warning-example-1944",
+    "images": [
+      "/history/a-warning-example-1944.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Wenceslas Square in Prague, September 1944. The paper uses Warsaw and Slovakia to frighten people, and a woman wraps her pears in it. The young man with the rucksack does not stop. Three soldiers on patrol are coming towards him.",
+        "cz": "Václavské náměstí v Praze, září 1944. Noviny straší lidi Varšavou a Slovenskem a jedna paní si do nich balí hrušky. Mladík s batohem se nezastavuje. Naproti mu jdou tři vojáci na hlídce.",
+        "zh": "1944年9月，布拉格瓦茨拉夫广场。报纸拿华沙和斯洛伐克吓唬人，一位太太买回来包梨。背背包的年轻人没有停下，迎面走来三个巡逻的士兵。",
+        "de": "Der Wenzelsplatz in Prag, September 1944. Die Zeitung will den Leuten mit Warschau und der Slowakei Angst machen, und eine Frau wickelt ihre Birnen darin ein. Der junge Mann mit dem Rucksack bleibt nicht stehen. Drei Soldaten auf Streife kommen ihm entgegen."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1944.7,
+    "year": {
+      "en": "1 August – 27 October 1944",
+      "cz": "1. srpna – 27. října 1944",
+      "zh": "1944年8月1日—10月27日",
+      "de": "1. August – 27. Oktober 1944"
+    },
+    "title": {
+      "en": "A Warning Example",
+      "cz": "Výstražný případ",
+      "zh": "前车之鉴",
+      "de": "Ein warnendes Beispiel"
+    },
+    "hookLine": {
+      "en": "Warsaw rose, and then Slovakia. In Prague the newspapers told people not to try it.",
+      "cz": "Povstala Varšava a po ní Slovensko. V Praze noviny lidem radily, ať to nezkoušejí.",
+      "zh": "华沙起义了，斯洛伐克也起义了。布拉格的报纸劝大家，千万别学。",
+      "de": "Warschau erhob sich, dann die Slowakei. In Prag rieten die Zeitungen den Leuten, es nicht zu versuchen."
+    },
+    "summary": {
+      "zh": "[[link:an-unfinished-beer-1944]]七月的那个晚上[[/link]]，在布拉格，是德国人自己想换掉希特勒。[[b]]在华沙和斯洛伐克，人们要的是把德国人赶走。[[/b]]\n\n8月1日，华沙起义。红军离城已经不远，波兰人想自己解放首都。起义军里有一个斯洛伐克人的排，五十七个人，戴着红白蓝三色的臂章。[[b]]名单上，还有一个捷克人。[[/b]]\n\n8月29日，德国军队开进斯洛伐克，斯洛伐克人也拿起了枪。[[link:five-to-four-1939]]五年前[[/link]]，他们和捷克人分了家。现在，起义的军队又说，自己是捷克斯洛伐克的军队。\n\n那时候，布拉格的报纸在说什么呢？8月，几乎什么也没说。9月初，它们说斯洛伐克忠于德国，一切正常。到了9月9日，瞒不下去了，弗兰克亲自写了文章。两天后，《捷克言论晚报》登出来，标题下面印着：\n\n[[quote:0]]\n\n扬·马萨里克在伦敦的广播里回应：\n\n[[quote:1]]\n\n报纸骂他是“醉醺醺的洪扎”，说捷克人很聪明，不会听他的。捷克人确实没有听。[[b]]他们没听的，是报纸。[[/b]]报上写的种种惨状，很多人都当是编的。\n\n弗兰克心里也清楚。9月8日，他向希姆莱报告，估计有两千个捷克人去了斯洛伐克，要跟斯洛伐克人一起打仗。[[b]]不少人还没走到，就死在了边境上。[[/b]]\n\n9月15日，飞行员弗兰蒂谢克·法伊特尔从东线起飞，去支援起义。他在英国打过仗，离开家已经五年。他后来写道：\n\n[[quote:2]]\n\n他降落的地方是斯洛伐克。[[b]]他说的家，是捷克斯洛伐克。[[/b]]\n\n华沙坚持了六十三天，10月2日投降。死去的平民有十几万，活着的人被赶出城，整座城被炸平烧光。约一万三千个华沙人，在8月和9月被送进了奥斯维辛。\n\n在华沙屠杀过平民的一支党卫队，接着被调去了斯洛伐克。10月27日，起义的中心班斯卡·比斯特里察失守，剩下的人退进了山里。\n\n布拉格没有起义。可是希姆莱写信提醒弗兰克，几个星期之内，捷克也可能出事，要先下手。\n\n[[link:terezin-1941]]特雷津[[/link]]还关着大约三万人，其中有许多年轻人。[[b]]纳粹怕他们也会反抗。[[/b]]历史学家认为，那年秋天特雷津突然开出那么多火车，这是原因之一。",
+      "en": "[[link:an-unfinished-beer-1944]]That evening in July[[/link]], in Prague, it was Germans who had wanted to be rid of Hitler. [[b]]In Warsaw and in Slovakia people wanted to be rid of the Germans.[[/b]]\n\nOn 1 August Warsaw rose. The Red Army was not far away, and the Poles wanted to free their capital themselves. Among the insurgents was a platoon of Slovaks, fifty-seven strong, with armbands in red, white and blue. [[b]]There was one Czech on its list.[[/b]]\n\nOn 29 August German troops marched into Slovakia, and the Slovaks took up arms as well. [[link:five-to-four-1939]]Five years earlier[[/link]] they had parted from the Czechs. Now the army of the uprising called itself a Czechoslovak army again.\n\nAnd what did the newspapers in Prague say? In August, almost nothing. At the beginning of September they said that Slovakia was loyal to Germany and all was well. By 9 September it could no longer be hidden, and Frank wrote an article himself. Two days later the evening paper Večerní České slovo printed it, with this under the headline:\n\n[[quote:0]]\n\nJan Masaryk answered on the radio from London:\n\n[[quote:1]]\n\nThe papers called him “drunken Honza” and said that Czechs were too clever to listen to him. There was indeed someone the Czechs did not listen to. [[b]]It was the papers.[[/b]] Many took the horrors they described for invention.\n\nFrank knew better too. On 8 September he reported to Himmler that, by his estimate, two thousand Czechs had gone to Slovakia to fight beside the Slovaks. [[b]]Many never got there. They died at the border.[[/b]]\n\nOn 15 September the pilot František Fajtl took off from the eastern front to help the uprising. He had fought in Britain and had been away from home for five years. He wrote later:\n\n[[quote:2]]\n\nThe place where he landed was in Slovakia. [[b]]The home he meant was Czechoslovakia.[[/b]]\n\nWarsaw held out for sixty-three days and surrendered on 2 October. Well over a hundred thousand civilians were dead. The living were driven out, and the city was blown up and burned down. In August and September about thirteen thousand people from Warsaw were sent to Auschwitz.\n\nOne of the SS units that had massacred civilians in Warsaw was then moved to Slovakia. On 27 October Banská Bystrica, the centre of the uprising, fell, and those who were left withdrew into the mountains.\n\nPrague had not risen. But Himmler wrote to warn Frank that within weeks there might be trouble in the Czech lands too, and that he should act first.\n\nAbout thirty thousand people were still imprisoned in [[link:terezin-1941]]Terezín[[/link]], many of them young. [[b]]The Nazis were afraid that they too might resist.[[/b]] Historians see this as one of the reasons why so many trains suddenly left Terezín that autumn.",
+      "cz": "[[link:an-unfinished-beer-1944]]Toho červencového večera[[/link]] se v Praze chtěli Hitlera zbavit sami Němci. [[b]]Ve Varšavě a na Slovensku se lidé chtěli zbavit Němců.[[/b]]\n\n1. srpna povstala Varšava. Rudá armáda už nebyla daleko a Poláci si chtěli hlavní město osvobodit sami. Mezi povstalci byla i četa Slováků, padesát sedm mužů s červeno-bílo-modrými páskami na rukávech. [[b]]Na jejím seznamu byl i jeden Čech.[[/b]]\n\n29. srpna vstoupila německá vojska na Slovensko a zbraně se chopili i Slováci. [[link:five-to-four-1939]]Před pěti lety[[/link]] se s Čechy rozešli. Teď se povstalecká armáda znovu hlásila k Československu.\n\nA co psaly pražské noviny? V srpnu skoro nic. Začátkem září tvrdily, že Slovensko je Německu věrné a všechno je v pořádku. 9. září už se to nedalo tajit a Frank napsal článek sám. O dva dny později ho otisklo Večerní České slovo a pod titulkem stálo:\n\n[[quote:0]]\n\nJan Masaryk odpověděl v rozhlase z Londýna:\n\n[[quote:1]]\n\nNoviny mu vynadaly do „opilého Honzy“ a psaly, že Češi jsou příliš chytří, než aby na něj dali. Na někoho Češi opravdu nedali. [[b]]Na noviny.[[/b]] Hrůzy, které líčily, měli mnozí za výmysl.\n\nAni Frank si nic nenamlouval. 8. září hlásil Himmlerovi, že na Slovensko podle jeho odhadu odešly bojovat po boku Slováků dva tisíce Čechů. [[b]]Mnozí tam nedošli a zahynuli už na hranicích.[[/b]]\n\n15. září odstartoval z východní fronty na pomoc povstání pilot František Fajtl. Bojoval v Británii a doma nebyl pět let. Později napsal:\n\n[[quote:2]]\n\nPřistál na Slovensku. [[b]]Domovem myslel Československo.[[/b]]\n\nVaršava vydržela šedesát tři dní a 2. října kapitulovala. Mrtvých civilistů bylo hodně přes sto tisíc. Živé vyhnali a město vyhodili do povětří a vypálili. Kolem třinácti tisíc Varšavanů poslali v srpnu a září do Osvětimi.\n\nJednu z jednotek SS, které ve Varšavě vraždily civilisty, pak převeleli na Slovensko. 27. října padla Banská Bystrica, střed povstání, a kdo zbyl, ustoupil do hor.\n\nPraha nepovstala. Himmler ale Franka písemně varoval, že během několika týdnů může dojít k povstání i v českých zemích a že je třeba zasáhnout předem.\n\nV [[link:terezin-1941]]Terezíně[[/link]] bylo ještě asi třicet tisíc vězňů a mnozí z nich byli mladí. [[b]]Nacisté se báli, že se vzbouří i oni.[[/b]] Historici v tom vidí jeden z důvodů, proč toho podzimu z Terezína najednou odjelo tolik vlaků.",
+      "de": "[[link:an-unfinished-beer-1944]]An jenem Abend im Juli[[/link]] waren es in Prag Deutsche gewesen, die Hitler loswerden wollten. [[b]]In Warschau und in der Slowakei wollten die Menschen die Deutschen loswerden.[[/b]]\n\nAm 1. August erhob sich Warschau. Die Rote Armee war nicht mehr weit, und die Polen wollten ihre Hauptstadt selbst befreien. Unter den Aufständischen war ein Zug von Slowaken, siebenundfünfzig Mann, mit Armbinden in Rot, Weiß und Blau. [[b]]Auf seiner Liste stand auch ein Tscheche.[[/b]]\n\nAm 29. August rückten deutsche Truppen in die Slowakei ein, und auch die Slowaken griffen zu den Waffen. [[link:five-to-four-1939]]Fünf Jahre zuvor[[/link]] hatten sie sich von den Tschechen getrennt. Nun nannte sich die Armee der Aufständischen wieder tschechoslowakisch.\n\nUnd was schrieben die Prager Zeitungen? Im August so gut wie nichts. Anfang September hieß es, die Slowakei stehe treu zu Deutschland und alles sei in Ordnung. Am 9. September ließ es sich nicht mehr verheimlichen, und Frank schrieb selbst einen Artikel. Zwei Tage später druckte ihn das Abendblatt Večerní České slovo, und unter der Überschrift stand:\n\n[[quote:0]]\n\nJan Masaryk antwortete im Rundfunk aus London:\n\n[[quote:1]]\n\nDie Zeitungen beschimpften ihn als „betrunkenen Honza“ und schrieben, die Tschechen seien zu klug, um auf ihn zu hören. Auf jemanden hörten die Tschechen tatsächlich nicht. [[b]]Auf die Zeitungen.[[/b]] Die Gräuel, die dort geschildert wurden, hielten viele für erfunden.\n\nAuch Frank machte sich nichts vor. Am 8. September meldete er Himmler, nach seiner Schätzung seien zweitausend Tschechen in die Slowakei gegangen, um an der Seite der Slowaken zu kämpfen. [[b]]Viele kamen nie an. Sie starben schon an der Grenze.[[/b]]\n\nAm 15. September startete der Pilot František Fajtl von der Ostfront, um dem Aufstand zu helfen. Er hatte in Großbritannien gekämpft und war seit fünf Jahren nicht zu Hause gewesen. Später schrieb er:\n\n[[quote:2]]\n\nEr landete in der Slowakei. [[b]]Mit zu Hause meinte er die Tschechoslowakei.[[/b]]\n\nWarschau hielt dreiundsechzig Tage stand und kapitulierte am 2. Oktober. Weit über hunderttausend Zivilisten waren tot. Die Lebenden wurden vertrieben, die Stadt wurde gesprengt und niedergebrannt. Etwa dreizehntausend Warschauer wurden im August und September nach Auschwitz gebracht.\n\nEine der SS-Einheiten, die in Warschau Zivilisten ermordet hatten, wurde danach in die Slowakei verlegt. Am 27. Oktober fiel Banská Bystrica, das Zentrum des Aufstands, und wer übrig war, zog sich in die Berge zurück.\n\nPrag hatte sich nicht erhoben. Himmler aber warnte Frank in einem Brief, binnen weniger Wochen könne es auch in den böhmischen Ländern zu einem Aufstand kommen, man müsse vorbeugen.\n\nIn [[link:terezin-1941]]Theresienstadt[[/link]] waren noch etwa dreißigtausend Menschen gefangen, viele von ihnen jung. [[b]]Die Nationalsozialisten fürchteten, auch sie könnten sich wehren.[[/b]] Historiker sehen darin einen der Gründe, warum in jenem Herbst plötzlich so viele Züge Theresienstadt verließen."
+    },
+    "quotes": [
+      {
+        "text": {
+          "cz": "Výstražný případ Varšavy a Slovenska. Sebemenší pokus o násilnou změnu nynějších poměrů by přinesl krveprolití.",
+          "en": "The warning example of Warsaw and Slovakia. The slightest attempt to change present conditions by force would bring bloodshed.",
+          "zh": "华沙和斯洛伐克的前车之鉴。谁想用暴力改变现状，哪怕只是一点点，都会招来流血。",
+          "de": "Das warnende Beispiel Warschaus und der Slowakei. Der geringste Versuch, die jetzigen Verhältnisse gewaltsam zu ändern, würde Blutvergießen bringen."
+        },
+        "attribution": {
+          "en": "Večerní České slovo, 11 September 1944",
+          "cz": "Večerní České slovo, 11. září 1944",
+          "zh": "《捷克言论晚报》，1944年9月11日",
+          "de": "Večerní České slovo, 11. September 1944"
+        }
+      },
+      {
+        "text": {
+          "cz": "Ještě jednou vás všechny napomínám, že všelicos ještě vám nastává, než bude Německo zničeno.",
+          "en": "Once more I must warn you all that you still have a good deal ahead of you before Germany is destroyed.",
+          "zh": "我再提醒大家一次，在德国被打垮以前，你们还有不少难关要过。",
+          "de": "Noch einmal ermahne ich euch alle: Es steht euch noch so manches bevor, ehe Deutschland vernichtet ist."
+        },
+        "attribution": {
+          "en": "Jan Masaryk, radio broadcast from London, September 1944",
+          "cz": "Jan Masaryk, rozhlasový projev z Londýna, září 1944",
+          "zh": "扬·马萨里克，伦敦广播讲话，1944年9月",
+          "de": "Jan Masaryk, Rundfunkansprache aus London, September 1944"
+        }
+      },
+      {
+        "text": {
+          "cz": "Jasně jsem si uvědomil, že roluji na start k nejvýznamnějšímu letu svého válečného života, na který jsem čekal netrpělivě plných pět let. Letím domů!",
+          "en": "It was clear to me that I was taxiing out for the most important flight of my war, one I had been waiting for impatiently for five whole years. I am flying home!",
+          "zh": "我清楚地意识到，我正滑向起跑线，这是我打仗以来最重要的一次飞行，我急切地等了整整五年。我在飞回家！",
+          "de": "Mir wurde klar, dass ich zum wichtigsten Flug meines Kriegslebens an den Start rollte, auf den ich volle fünf Jahre ungeduldig gewartet hatte. Ich fliege nach Hause!"
+        },
+        "attribution": {
+          "en": "František Fajtl, on 15 September 1944",
+          "cz": "František Fajtl o 15. září 1944",
+          "zh": "弗兰蒂谢克·法伊特尔，回忆1944年9月15日",
+          "de": "František Fajtl über den 15. September 1944"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pamatnik-ceskoslovenskym-vojakum-2-svetove-valky",
+        "relation": {
+          "en": "For the Czechoslovak soldiers who fell far from home in the Second World War",
+          "cz": "Československým vojákům, kteří za druhé světové války padli daleko od domova",
+          "zh": "纪念二战中在远离家乡的地方牺牲的捷克斯洛伐克军人",
+          "de": "Für die tschechoslowakischen Soldaten, die im Zweiten Weltkrieg fern der Heimat fielen"
+        }
+      },
+      {
+        "slug": "koncentracni-tabor-terezin",
+        "relation": {
+          "en": "In autumn 1944 about thirty thousand people were still imprisoned here",
+          "cz": "Na podzim 1944 tu bylo ještě asi třicet tisíc vězňů",
+          "zh": "1944年秋天，这里还关着大约三万人",
+          "de": "Im Herbst 1944 waren hier noch etwa dreißigtausend Menschen gefangen"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Slovak_National_Uprising",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Extra History",
+          "description": {
+            "en": "The Warsaw Uprising (video, 11 minutes)",
+            "cz": "Varšavské povstání (video, 11 minut, anglicky)",
+            "zh": "华沙起义（视频，11分钟，英语）",
+            "de": "Der Warschauer Aufstand (Video, 11 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=9BjIYKq4CVk"
+        },
+        {
+          "label": "World War Two",
+          "description": {
+            "en": "The Slovak uprising, September 1944 (video, 20 minutes)",
+            "cz": "Slovenské povstání, září 1944 (video, 20 minut, anglicky)",
+            "zh": "斯洛伐克起义，1944年9月（视频，20分钟，英语）",
+            "de": "Der Slowakische Aufstand, September 1944 (Video, 20 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=vZeEEB26RUI"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "every-evening-at-seven-1944",
+    "images": [
+      "/history/every-evening-at-seven-1944.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Left: autumn 1944, a goods train enters the gatehouse of Auschwitz-Birkenau. Right: the wall of the Pinkas Synagogue in Prague, with the names of nearly eighty thousand victims, written by hand.",
+        "cz": "Vlevo: podzim 1944, nákladní vlak vjíždí do brány tábora Osvětim-Březinka. Vpravo: stěna Pinkasovy synagogy v Praze, na níž jsou rukou napsána jména téměř osmdesáti tisíc obětí.",
+        "zh": "左边：1944年秋天，一列货车开进奥斯维辛-比克瑙的门楼。右边：布拉格平卡斯犹太会堂的墙，近八万个遇难者的名字，一笔一笔写在上面。",
+        "de": "Links: Herbst 1944, ein Güterzug fährt in das Torhaus von Auschwitz-Birkenau ein. Rechts: die Wand der Pinkas-Synagoge in Prag mit den Namen von fast achtzigtausend Opfern, von Hand geschrieben."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1944.8,
+    "year": {
+      "en": "28 October 1944",
+      "cz": "28. října 1944",
+      "zh": "1944年10月28日",
+      "de": "28. Oktober 1944"
+    },
+    "title": {
+      "en": "Eighty Thousand Names",
+      "cz": "Osmdesát tisíc jmen",
+      "zh": "八万个名字",
+      "de": "Achtzigtausend Namen"
+    },
+    "hookLine": {
+      "en": "In a table drawn up by the Wannsee, they were a number. These are some of the names.",
+      "cz": "V tabulce z Wannsee byli číslem. Tady jsou některá jména.",
+      "zh": "在万湖的那张表上，他们是一个数字。这里是其中几个人的名字。",
+      "de": "In einer Tabelle vom Wannsee waren sie eine Zahl. Hier sind einige der Namen."
+    },
+    "summary": {
+      "zh": "1942年1月20日，柏林郊外，万湖边的一座别墅。十五个纳粹官员在这里开会，主持会议的是[[link:the-butcher-arrives-1941]]海德里希[[/link]]。\n\n会议记录里有一张表，列着欧洲各国犹太人的人数，加起来超过一千一百万。有一行写的是：波希米亚和摩拉维亚保护国，74,200。\n\n[[quote:0]]\n\n[[b]]先动手的地方，就包括布拉格。[[/b]]\n\n表上只有数字，没有名字。后来，这些数字变成了一趟又一趟的火车。\n\n[[link:a-warning-example-1944]]1944年秋天[[/link]]，从特雷津开往奥斯维辛的火车最多。奥斯维辛和特雷津不一样，[[b]]它是灭绝营[[/b]]，而特雷津的很多人不知道这些。他们听到的是，要去另一个地方干活。从9月28日到10月28日，一个月里开了十一趟，运走了一万八千四百零二个人。大多数人一到，就被杀害了。[[b]]最后一趟车开出的那天，是捷克斯洛伐克的国庆日。[[/b]]\n\n他们每个人都有名字。没能见到解放的，也不只是坐这些火车走的人。\n\n[[link:the-black-crow-1939]]弗兰塔·科措雷克[[/link]]，就是在广播里讲黑乌鸦的那位记者。1941年6月，他在科林演讲时被捕。盖世太保要他合作，他不肯，于是被送去特雷津，后来又送到奥斯维辛。1942年2月底，他写信给妻子：\n\n[[quote:1]]\n\n5月13日，他病死在那里，四十岁。\n\n1943年6月，[[link:under-new-ownership-1939]]埃米尔·科尔本[[/link]]也上了去特雷津的火车。他八十岁，只带了一只黑色的小箱子。半年前，他打开给孙子英德日赫看过，里面是一百八十份股票，都是他自己那家工厂的。\n\n英德日赫在特雷津砍树。大约一个月后，他下工回来，有人叫他去一座军营。[[b]]爷爷躺在一张铁床上，已经死了。[[/b]]\n\n那年秋天，特雷津要送走一千一百九十六个孩子，他们是从波兰的比亚韦斯托克运来的。有人告诉他们，这是要去瑞士。奥特拉·达维多娃自愿照顾他们，陪他们一起走。她是[[link:the-metamorphosis-1912]]卡夫卡[[/link]]最小的妹妹。黄金巷里那间让哥哥安静写作的小屋，就是她租的。\n\n[[b]]10月5日，火车开了。[[/b]]\n\n10月6日，希姆莱在波兹南对纳粹党的高官讲话，请他们听过就好，永远不要说出去：\n\n[[quote:2]]\n\n[[b]]10月7日，火车到了奥斯维辛。[[/b]]孩子们和陪着他们的人，都在毒气室里被杀害。\n\n10月8日下午四点四十四分，布拉格的潘克拉茨监狱，玛丽安娜·戈尔茨被送上断头台。她是维也纳的歌唱家，丈夫是犹太人，已经逃到英国。她手里也有签证，却留了下来，帮别的犹太人逃走。三天前，就在那趟火车开走的日子，她给维也纳的罗西写了最后一封信，那是她的亲姐妹：\n\n[[quote:3]]\n\n这座断头台是1943年4月装好的。判死刑的人太多，来不及再往德累斯顿送。两年里，一千零七十五个人死在这里，其中一百五十五个是女人。[[b]]大约每两分钟，轮到下一个人。[[/b]]\n\n他们把最后的话写在碎纸片上。囚犯卡雷尔·拉梅什在走廊里干活，把纸片夹在手指间带出来，有些还抄了一份，再想办法送出监狱。\n\n1944年秋天的火车上，有[[link:princesses-with-a-golden-star-1941]]佩特·金兹[[/link]]，那个在上学路上数星星的孩子。他十六岁。\n\n最后一趟车上，坐着奥托·布罗德，还有他的妻子和女儿。[[link:those-who-left-1939]]他的哥哥马克斯[[/link]]坐的也是最后一班车，1939年3月，那班车开到了波兰。\n\n海尔嘉的爸爸10月1日上了车。有人向男人们保证，他们的家人会留在特雷津。分别以前，父女俩说好，每天晚上七点，互相想着对方。\n\n两天后，海尔嘉和妈妈也上了名单。一位亲戚把她的日记和画藏进了墙里。她快十五岁了。她后来说：\n\n[[quote:4]]\n\n到了奥斯维辛，她没有见到爸爸。每晚七点，她都想着他。他很可能一下火车就被杀害了，可是没有人告诉她。[[b]]她始终没能知道，那是哪一天。[[/b]]\n\n万湖的那张表上，只有一个数字。\n\n[[b]]布拉格平卡斯犹太会堂的墙上，一笔一笔写着将近八万个名字。[[/b]]",
+      "en": "On 20 January 1942 fifteen Nazi officials met in a villa by the Wannsee, a lake on the edge of Berlin. The man in the chair was [[link:the-butcher-arrives-1941]]Heydrich[[/link]].\n\nThe minutes contain a table with the number of Jews in each country of Europe, more than eleven million in all. One line reads: Protectorate of Bohemia and Moravia, 74,200.\n\n[[quote:0]]\n\n[[b]]The places to be dealt with first included Prague.[[/b]]\n\nThere were only numbers in the table, no names. Then the numbers became trains, one after another.\n\n[[link:a-warning-example-1944]]In the autumn of 1944[[/link]] the trains from Terezín to Auschwitz came thickest. Auschwitz was not like Terezín. [[b]]It was an extermination camp[[/b]], and many in Terezín did not know this. They were told that they were going to work somewhere else. Between 28 September and 28 October eleven trains left, and they took away 18,402 people. Most were murdered as soon as they arrived. [[b]]The day the last train left was Czechoslovakia’s national day.[[/b]]\n\nEvery one of them had a name. And those who missed the liberation were not only the people on these trains.\n\n[[link:the-black-crow-1939]]Franta Kocourek[[/link]] was the reporter who had told his listeners about a black crow. In June 1941 he was arrested at a lecture in Kolín. The Gestapo wanted him to work for them. He refused, and was sent to Terezín and later to Auschwitz. At the end of February 1942 he wrote to his wife:\n\n[[quote:1]]\n\nHe fell ill and died there on 13 May. He was forty.\n\nIn June 1943 [[link:under-new-ownership-1939]]Emil Kolben[[/link]] was put on a train to Terezín as well. He was eighty and took only a small black case. Half a year earlier he had opened it for his grandson Jindřich. Inside were a hundred and eighty shares in his own factory.\n\nIn Terezín Jindřich was set to felling trees. About a month later he came back from work and was told to go to one of the barracks. [[b]]His grandfather was lying on an iron bed. He was dead.[[/b]]\n\nThat autumn 1,196 children were to be sent away from Terezín. They had been brought there from Białystok in Poland, and they were told that they were going to Switzerland. Ottla Davidová had volunteered to look after them, and she went with them. She was the youngest sister of [[link:the-metamorphosis-1912]]Kafka[[/link]]. The little house in Golden Lane where he could write in peace had been rented by her.\n\n[[b]]On 5 October the train left.[[/b]]\n\nOn 6 October Himmler spoke to the leaders of the Nazi party in Posen, today's Poznań. He asked them only to listen and never to talk about it:\n\n[[quote:2]]\n\n[[b]]On 7 October the train reached Auschwitz.[[/b]] The children and those who had come with them were all murdered in the gas chambers.\n\nOn 8 October, at 4.44 in the afternoon, Marianne Golz was guillotined in Pankrác prison in Prague. She was a singer from Vienna. Her husband was Jewish and had escaped to England. She had a visa too, but she had stayed and helped other Jews to get away. Three days earlier, on the day that train left, she had written her last letter to her sister Rosi in Vienna:\n\n[[quote:3]]\n\nThe guillotine had been set up in April 1943. So many people were being sentenced to death that there was no longer time to send them to Dresden. In two years 1,075 people died here, 155 of them women. [[b]]About every two minutes it was the next one’s turn.[[/b]]\n\nThey wrote their last words on scraps of paper. Karel Rameš, a prisoner who worked in the corridors, carried the scraps out between his fingers. He copied some of them and found ways to get them out of the prison.\n\nOn one of the trains of autumn 1944 was [[link:princesses-with-a-golden-star-1941]]Petr Ginz[[/link]], the boy who had counted stars on his way to school. He was sixteen.\n\nOn the last one were Otto Brod, his wife and his daughter. [[link:those-who-left-1939]]His brother Max[[/link]] had caught a last train too. That was in March 1939, and it had gone to Poland.\n\nHelga’s father was put on a train on 1 October. The men had been promised that their families would stay in Terezín. Before they parted, he and Helga agreed to think of each other every evening at seven.\n\nTwo days later Helga and her mother were on the list too. Her uncle hid her diary and her drawings inside a wall. She was almost fifteen. She said later:\n\n[[quote:4]]\n\nIn Auschwitz she did not find him. Every evening at seven she thought of her father. He had probably been murdered as soon as he got off the train, but nobody told her. [[b]]She never learned what day it was.[[/b]]\n\nIn the table from the Wannsee there was only a number.\n\n[[b]]On the walls of the Pinkas Synagogue in Prague, written by hand, are nearly eighty thousand names.[[/b]]",
+      "cz": "20. ledna 1942 se ve vile u jezera Wannsee na okraji Berlína sešlo patnáct nacistických úředníků. Schůzi předsedal [[link:the-butcher-arrives-1941]]Heydrich[[/link]].\n\nV zápisu je tabulka s počty Židů v jednotlivých zemích Evropy, dohromady přes jedenáct milionů. Na jednom řádku stojí: Protektorát Čechy a Morava, 74 200.\n\n[[quote:0]]\n\n[[b]]K místům, kde se mělo začít, patřila i Praha.[[/b]]\n\nV tabulce byla jen čísla, žádná jména. Z čísel se pak staly vlaky, jeden za druhým.\n\n[[link:a-warning-example-1944]]Na podzim 1944[[/link]] jezdily vlaky z Terezína do Osvětimi nejčastěji. Osvětim nebyla jako Terezín. [[b]]Byl to vyhlazovací tábor[[/b]], a mnozí v Terezíně to nevěděli. Slyšeli, že jedou pracovat jinam. Od 28. září do 28. října vyjelo jedenáct vlaků a odvezly 18 402 lidí. Většinu zavraždili hned po příjezdu. [[b]]Den, kdy odjel poslední vlak, byl dnem československého státního svátku.[[/b]]\n\nKaždý z nich měl jméno. A osvobození se nedočkali nejen ti, které odvezly tyto vlaky.\n\n[[link:the-black-crow-1939]]Franta Kocourek[[/link]] byl ten reportér, který posluchačům vyprávěl o černé vráně. V červnu 1941 ho zatkli na přednášce v Kolíně. Gestapo chtělo, aby spolupracoval. Odmítl, a tak ho poslali do Terezína a později do Osvětimi. Na konci února 1942 napsal manželce:\n\n[[quote:1]]\n\n13. května tam zemřel na nemoc. Bylo mu čtyřicet.\n\nV červnu 1943 odvezl vlak do Terezína i [[link:under-new-ownership-1939]]Emila Kolbena[[/link]]. Bylo mu osmdesát a vzal si jen malý černý kufřík. Asi půl roku předtím ho otevřel před vnukem Jindřichem. Bylo v něm sto osmdesát akcií jeho vlastní továrny.\n\nJindřich v Terezíně kácel stromy. Asi za měsíc se vrátil z práce a řekli mu, ať jde do jedněch kasáren. [[b]]Dědeček tam ležel na železné posteli a byl mrtvý.[[/b]]\n\nNa podzim mělo z Terezína odjet 1 196 dětí, které sem přivezli z polského Białystoku. Řekli jim, že pojedou do Švýcarska. Ottla Davidová se dobrovolně přihlásila, že se o ně postará, a jela s nimi. Byla to nejmladší sestra Franze [[link:the-metamorphosis-1912]]Kafky[[/link]]. Domek ve Zlaté uličce, kde mohl bratr v klidu psát, měla pronajatý ona.\n\n[[b]]5. října vlak odjel.[[/b]]\n\n6. října mluvil Himmler v Poznani k pohlavárům nacistické strany. Požádal je, aby jen poslouchali a nikdy o tom nemluvili:\n\n[[quote:2]]\n\n[[b]]7. října vlak dojel do Osvětimi.[[/b]] Děti i všechny, kdo jeli s nimi, zavraždili v plynových komorách.\n\n8. října v 16 hodin 44 minut popravili v pankrácké věznici v Praze gilotinou Marianne Golzovou. Byla to zpěvačka z Vídně. Její muž byl Žid a uprchl do Anglie. Vízum měla i ona, ale zůstala a pomáhala na útěk jiným Židům. O tři dny dřív, v den, kdy odjel ten vlak, napsala poslední dopis sestře Rosi do Vídně:\n\n[[quote:3]]\n\nGilotinu tu postavili v dubnu 1943. Rozsudků smrti bylo tolik, že se odsouzení už nestačili vozit do Drážďan. Za dva roky tu zemřelo 1 075 lidí, z toho 155 žen. [[b]]Asi po dvou minutách přišel na řadu další.[[/b]]\n\nPoslední slova psali na útržky papíru. Vězeň Karel Rameš, který pracoval na chodbách, je vynášel schované mezi prsty. Některé si opsal a hledal cesty, jak je dostat z věznice ven.\n\nV jednom z vlaků na podzim 1944 jel [[link:princesses-with-a-golden-star-1941]]Petr Ginz[[/link]], kluk, který cestou do školy počítal hvězdy. Bylo mu šestnáct.\n\nV posledním jeli Otto Brod, jeho žena a dcera. [[link:those-who-left-1939]]Jeho bratr Max[[/link]] stihl také poslední vlak. Bylo to v březnu 1939 a ten vlak dojel do Polska.\n\nHelžin tatínek odjel 1. října. Mužům slíbili, že jejich rodiny zůstanou v Terezíně. Než se rozloučili, domluvili se s Helgou, že na sebe budou každý večer v sedm hodin myslet.\n\nO dva dny později byly na seznamu i Helga s maminkou. Strýc ukryl její deník a kresby do zdi. Bylo jí skoro patnáct. Později řekla:\n\n[[quote:4]]\n\nV Osvětimi ho nenašla. Každý večer v sedm na tatínka myslela. Nejspíš ho zavraždili hned, jak vystoupil z vlaku, ale nikdo jí to neřekl. [[b]]Nikdy se nedozvěděla, který den to byl.[[/b]]\n\nV tabulce z Wannsee bylo jen číslo.\n\n[[b]]Na stěnách Pinkasovy synagogy v Praze je rukou napsáno téměř osmdesát tisíc jmen.[[/b]]",
+      "de": "Am 20. Januar 1942 trafen sich fünfzehn nationalsozialistische Funktionäre in einer Villa am Wannsee, am Rand von Berlin. Den Vorsitz hatte [[link:the-butcher-arrives-1941]]Heydrich[[/link]].\n\nDas Protokoll enthält eine Tabelle mit der Zahl der Juden in jedem Land Europas, zusammen über elf Millionen. In einer Zeile steht: Protektorat Böhmen und Mähren, 74.200.\n\n[[quote:0]]\n\n[[b]]Zu den Orten, an denen man anfangen wollte, gehörte auch Prag.[[/b]]\n\nIn der Tabelle standen nur Zahlen, keine Namen. Dann wurden aus den Zahlen Züge, einer nach dem anderen.\n\n[[link:a-warning-example-1944]]Im Herbst 1944[[/link]] fuhren die Züge von Theresienstadt nach Auschwitz am häufigsten. Auschwitz war nicht wie Theresienstadt. [[b]]Es war ein Vernichtungslager[[/b]], und viele in Theresienstadt wussten das nicht. Man sagte ihnen, sie kämen zur Arbeit an einen anderen Ort. Vom 28. September bis zum 28. Oktober fuhren elf Züge ab, sie brachten 18.402 Menschen fort. Die meisten wurden gleich nach der Ankunft ermordet. [[b]]Der Tag, an dem der letzte Zug abfuhr, war der Nationalfeiertag der Tschechoslowakei.[[/b]]\n\nJeder von ihnen hatte einen Namen. Und nicht nur die Menschen in diesen Zügen erlebten die Befreiung nicht mehr.\n\n[[link:the-black-crow-1939]]Franta Kocourek[[/link]] war der Reporter, der seinen Hörern von einer schwarzen Krähe erzählt hatte. Im Juni 1941 wurde er bei einem Vortrag in Kolín verhaftet. Die Gestapo wollte, dass er für sie arbeitete. Er weigerte sich und kam nach Theresienstadt und später nach Auschwitz. Ende Februar 1942 schrieb er seiner Frau:\n\n[[quote:1]]\n\nAm 13. Mai starb er dort an einer Krankheit. Er war vierzig.\n\nIm Juni 1943 kam auch [[link:under-new-ownership-1939]]Emil Kolben[[/link]] in den Zug nach Theresienstadt. Er war achtzig und nahm nur einen kleinen schwarzen Koffer mit. Ein halbes Jahr zuvor hatte er ihn vor seinem Enkel Jindřich geöffnet. Darin lagen hundertachtzig Aktien seiner eigenen Fabrik.\n\nJindřich musste in Theresienstadt Bäume fällen. Etwa einen Monat später kam er von der Arbeit und wurde in eine der Kasernen gerufen. [[b]]Sein Großvater lag auf einem eisernen Bett. Er war tot.[[/b]]\n\nIm Herbst sollten 1.196 Kinder aus Theresienstadt fortgebracht werden. Man hatte sie aus Białystok in Polen hierhergeholt, und man sagte ihnen, sie kämen in die Schweiz. Ottla Davidová hatte sich freiwillig gemeldet, um für sie zu sorgen, und fuhr mit ihnen. Sie war die jüngste Schwester von [[link:the-metamorphosis-1912]]Kafka[[/link]]. Das Häuschen im Goldenen Gässchen, in dem er in Ruhe schreiben konnte, hatte sie gemietet.\n\n[[b]]Am 5. Oktober fuhr der Zug ab.[[/b]]\n\nAm 6. Oktober sprach Himmler in Posen vor den Spitzen der NSDAP. Er bat sie, nur zuzuhören und nie darüber zu sprechen:\n\n[[quote:2]]\n\n[[b]]Am 7. Oktober kam der Zug in Auschwitz an.[[/b]] Die Kinder und alle, die sie begleitet hatten, wurden in den Gaskammern ermordet.\n\nAm 8. Oktober um 16.44 Uhr wurde Marianne Golz im Prager Gefängnis Pankrác mit dem Fallbeil hingerichtet. Sie war eine Sängerin aus Wien. Ihr Mann war Jude und nach England geflohen. Auch sie hatte ein Visum, aber sie blieb und half anderen Juden bei der Flucht. Drei Tage zuvor, an dem Tag, an dem jener Zug abfuhr, hatte sie ihrer Schwester Rosi in Wien den letzten Brief geschrieben:\n\n[[quote:3]]\n\nDas Fallbeil war im April 1943 aufgestellt worden. Es gab so viele Todesurteile, dass man die Verurteilten nicht mehr schnell genug nach Dresden bringen konnte. In zwei Jahren starben hier 1.075 Menschen, 155 von ihnen Frauen. [[b]]Etwa alle zwei Minuten war der Nächste an der Reihe.[[/b]]\n\nIhre letzten Worte schrieben sie auf Papierfetzen. Karel Rameš, ein Häftling, der auf den Gängen arbeitete, trug die Zettel zwischen den Fingern hinaus. Manche schrieb er ab und fand Wege, sie aus dem Gefängnis zu bringen.\n\nIn einem der Züge vom Herbst 1944 saß [[link:princesses-with-a-golden-star-1941]]Petr Ginz[[/link]], der Junge, der auf dem Schulweg Sterne gezählt hatte. Er war sechzehn.\n\nIm letzten waren Otto Brod, seine Frau und seine Tochter. Auch [[link:those-who-left-1939]]sein Bruder Max[[/link]] hatte einen letzten Zug genommen. Das war im März 1939, und der Zug war nach Polen gefahren.\n\nHelgas Vater musste am 1. Oktober in den Zug. Den Männern hatte man versprochen, ihre Familien würden in Theresienstadt bleiben. Vor dem Abschied machten er und Helga aus, jeden Abend um sieben aneinander zu denken.\n\nZwei Tage später standen auch Helga und ihre Mutter auf der Liste. Ihr Onkel versteckte ihr Tagebuch und ihre Zeichnungen in einer Wand. Sie war fast fünfzehn. Später sagte sie:\n\n[[quote:4]]\n\nIn Auschwitz fand sie ihn nicht. Jeden Abend um sieben dachte sie an ihren Vater. Wahrscheinlich war er gleich nach der Ankunft ermordet worden, aber niemand sagte es ihr. [[b]]Sie erfuhr nie, an welchem Tag.[[/b]]\n\nIn der Tabelle vom Wannsee stand nur eine Zahl.\n\n[[b]]An den Wänden der Pinkas-Synagoge in Prag stehen, von Hand geschrieben, fast achtzigtausend Namen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "In the course of the practical execution of the Final Solution, Europe will be combed through from west to east. The territory of the Reich, including the Protectorate of Bohemia and Moravia, will have to be dealt with first.",
+          "cz": "Při praktickém provádění konečného řešení bude Evropa pročesána od západu na východ. Území Říše včetně Protektorátu Čechy a Morava bude muset přijít na řadu jako první.",
+          "zh": "在实际执行最终解决的过程中，欧洲将从西到东梳理一遍。帝国领土，包括波希米亚和摩拉维亚保护国，必须先动手。",
+          "de": "Im Zuge der praktischen Durchführung der Endlösung wird Europa vom Westen nach Osten durchgekämmt. Das Reichsgebiet einschließlich Protektorat Böhmen und Mähren wird […] vorweggenommen werden müssen."
+        },
+        "attribution": {
+          "en": "Minutes of the Wannsee Conference, 20 January 1942",
+          "cz": "Protokol z konference ve Wannsee, 20. ledna 1942",
+          "zh": "万湖会议记录，1942年1月20日",
+          "de": "Protokoll der Wannseekonferenz, 20. Januar 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "Tell Mummy that I am happy she gave me life. It was a lovely one, full of events, work, experience and joy.",
+          "cz": "Řekni mamince, že jsem šťasten, že mi dala život. Byl hezký. Plný událostí, práce, zkušeností a radosti.",
+          "zh": "告诉妈妈，她给了我生命，我很幸福。这一生很美，有那么多事情、工作、阅历和欢乐。",
+          "de": "Sag Mama, dass ich glücklich bin, dass sie mir das Leben geschenkt hat. Es war schön. Voller Ereignisse, Arbeit, Erfahrungen und Freude."
+        },
+        "attribution": {
+          "en": "Franta Kocourek, letter to his wife, February 1942",
+          "cz": "Franta Kocourek manželce, únor 1942",
+          "zh": "弗兰塔·科措雷克写给妻子，1942年2月",
+          "de": "Franta Kocourek an seine Frau, Februar 1942"
+        }
+      },
+      {
+        "text": {
+          "en": "We were faced with the question: what about the women and children? I decided to find a perfectly clear solution here as well.",
+          "cz": "Vyvstala před námi otázka: Co se ženami a dětmi? Rozhodl jsem se i zde najít zcela jasné řešení.",
+          "zh": "我们面前有一个问题：妇女和儿童怎么办？我决定，在这件事上也要找到一个十分明确的解决办法。",
+          "de": "Es trat an uns die Frage heran: Wie ist es mit den Frauen und Kindern? – Ich habe mich entschlossen, auch hier eine ganz klare Lösung zu finden."
+        },
+        "attribution": {
+          "en": "Heinrich Himmler, speech in Posen, 6 October 1943",
+          "cz": "Heinrich Himmler, projev v Poznani, 6. října 1943",
+          "zh": "海因里希·希姆莱，波兹南讲话，1943年10月6日",
+          "de": "Heinrich Himmler, Rede in Posen, 6. Oktober 1943"
+        }
+      },
+      {
+        "text": {
+          "en": "Here is my last greeting. […] Do not cry! […] Life was beautiful, except for the last two hours.",
+          "cz": "Tady je můj poslední pozdrav. […] Neplač! […] Život byl krásný, až na poslední dvě hodiny.",
+          "zh": "这是我最后的问候。……不要哭！……除了最后两个小时，生活一直是美好的。",
+          "de": "Hier nun mein letzter Gruß. […] Weine nicht! […] Das Leben war bis auf die letzten zwei Stunden schön."
+        },
+        "attribution": {
+          "en": "Marianne Golz to her sister Rosi, Pankrác, 5 October 1943",
+          "cz": "Marianne Golzová sestře Rosi, Pankrác 5. října 1943",
+          "zh": "玛丽安娜·戈尔茨写给罗西，潘克拉茨监狱，1943年10月5日",
+          "de": "Marianne Golz an ihre Schwester Rosi, Pankrác, 5. Oktober 1943"
+        }
+      },
+      {
+        "text": {
+          "cz": "Svým způsobem jsme se těšily, protože jsme si myslely, že jedeme na stejné místo, kde už je tatínek.",
+          "en": "In a way we were looking forward to it, because we thought we were going to the same place where Daddy already was.",
+          "zh": "从某种意义上说，我们还挺盼着去的，因为我们以为，要去的就是爸爸已经在的那个地方。",
+          "de": "Auf gewisse Weise freuten wir uns, weil wir dachten, wir fahren an denselben Ort, wo Papa schon ist."
+        },
+        "attribution": {
+          "en": "Helga Hošková-Weissová, recorded for Memory of Nations",
+          "cz": "Helga Hošková-Weissová, z vyprávění pro Paměť národa",
+          "zh": "海尔嘉·霍什科娃-魏索娃，“民族记忆”口述记录",
+          "de": "Helga Hošková-Weissová, aufgezeichnet für Paměť národa (Gedächtnis der Nation)"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "koncentracni-tabor-terezin",
+        "relation": {
+          "en": "In autumn 1944 eleven trains left here for Auschwitz with 18,402 people",
+          "cz": "Na podzim 1944 odtud vyjelo do Osvětimi jedenáct vlaků s 18 402 lidmi",
+          "zh": "1944年秋天，十一趟火车从这里开往奥斯维辛，带走了一万八千四百零二个人",
+          "de": "Im Herbst 1944 fuhren von hier elf Züge mit 18 402 Menschen nach Auschwitz"
+        }
+      },
+      {
+        "slug": "kolbenova-vila-vinohrady",
+        "relation": {
+          "en": "Emil Kolben lived here until he was taken to Terezín in June 1943",
+          "cz": "Tady žil Emil Kolben, než ho v červnu 1943 odvezli do Terezína",
+          "zh": "埃米尔·科尔本住在这里，直到1943年6月被送往特雷津",
+          "de": "Hier lebte Emil Kolben, bis er im Juni 1943 nach Theresienstadt gebracht wurde"
+        }
+      },
+      {
+        "slug": "pankrc-prison-1782564726175",
+        "relation": {
+          "en": "1,075 people were guillotined here between April 1943 and April 1945",
+          "cz": "Od dubna 1943 do dubna 1945 tu gilotinou popravili 1 075 lidí",
+          "zh": "1943年4月到1945年4月，一千零七十五个人在这里死在断头台上",
+          "de": "Von April 1943 bis April 1945 wurden hier 1.075 Menschen mit dem Fallbeil hingerichtet"
+        }
+      },
+      {
+        "slug": "brana-nenavratna",
+        "relation": {
+          "en": "A memorial at the station from which the Jews of Prague were taken away",
+          "cz": "Památník u nádraží, ze kterého odváželi pražské Židy",
+          "zh": "立在车站旁的纪念碑，布拉格的犹太人就是从这里被运走的",
+          "de": "Ein Denkmal an dem Bahnhof, von dem die Prager Juden fortgebracht wurden"
+        }
+      },
+      {
+        "slug": "pinkas-synagogue",
+        "relation": {
+          "en": "The names of nearly 80,000 victims are written on its walls",
+          "cz": "Na stěnách jsou napsána jména téměř 80 000 obětí",
+          "zh": "墙上写着近八万名遇难者的名字",
+          "de": "An den Wänden stehen die Namen von fast 80.000 Opfern"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Wannsee_Conference",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Free Documentary – History",
+          "description": {
+            "en": "The Wannsee Conference (video, 46 minutes)",
+            "cz": "Konference ve Wannsee (video, 46 minut, anglicky)",
+            "zh": "万湖会议（视频，46分钟，英语）",
+            "de": "Die Wannseekonferenz (Video, 46 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=PViEh1afbnQ"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "Auschwitz concentration camp",
+            "cz": "Koncentrační tábor Osvětim (anglicky)",
+            "zh": "奥斯维辛集中营（英语）",
+            "de": "Konzentrationslager Auschwitz (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Auschwitz_concentration_camp"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "Ottla, Kafka’s sister",
+            "cz": "Ottla, Kafkova sestra (anglicky)",
+            "zh": "奥特拉，卡夫卡的妹妹（英语）",
+            "de": "Ottla, Kafkas Schwester (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Ottla_Kafka"
+        },
+        {
+          "label": "rgolz.de",
+          "description": {
+            "en": "Marianne Golz: her life and her last letter",
+            "cz": "Marianne Golzová: její život a poslední dopis (anglicky)",
+            "zh": "玛丽安娜·戈尔茨的一生和最后一封信（英语）",
+            "de": "Marianne Golz: ihr Leben und ihr letzter Brief"
+          },
+          "url": "https://rgolz.de/e-marianne.html"
+        },
+        {
+          "label": "Paměť národa",
+          "description": {
+            "en": "Helga Hošková-Weissová tells her story (in Czech)",
+            "cz": "Příběh Helgy Hoškové-Weissové, jak ho sama vyprávěla",
+            "zh": "海尔嘉讲述自己的经历（捷克语）",
+            "de": "Helga Hošková-Weissová erzählt ihre Geschichte (auf Tschechisch)"
+          },
+          "url": "https://www.pametnaroda.cz/cs/hoskova-weissova-helga-20140319-0"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

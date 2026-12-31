@@ -46,5 +46,5 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   operation_anthropoid: ['operation-anthropoid-1941', 'the-families-who-hid-them-1942', 'the-bend-1942', 'ten-million-crowns-1942', 'the-village-that-vanished-1942', 'when-will-i-be-shot-1942', 'seven-hours-1942', 'i-shall-live-a-little-longer-1942'],
   eighty_two_children: ['the-village-that-vanished-1942'],
   // The children's trains (user's call 2026-12-29). Add the deportations of 1941 and after when those events exist.
-  never_forget: ['going-on-a-trip-1939', 'princesses-with-a-golden-star-1941', 'the-neighbours-taken-away-1941', 'terezin-1941', 'every-evening-at-seven-1944'],
+  never_forget: ['going-on-a-trip-1939', 'princesses-with-a-golden-star-1941', 'the-neighbours-taken-away-1941', 'terezin-1941', 'a-town-for-eight-hours-1944', 'every-evening-at-seven-1944'],
 };

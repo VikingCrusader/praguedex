@@ -71261,6 +71261,139 @@ export const historyEvents = [
     }
   },
   {
+    "slug": "a-town-for-eight-hours-1944",
+    "images": [
+      "/history/a-town-for-eight-hours-1944.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Terezín, 23 June 1944. The guests see a pretty street, held up from behind by props and by one man. On the right the children are singing Brundibár, with the sparrow, the cat and the dog.",
+        "cz": "Terezín, 23. června 1944. Hosté vidí hezkou ulici, kterou zezadu drží vzpěry a jeden muž. Vpravo děti zpívají Brundibára, i s vrabcem, kočkou a psem.",
+        "zh": "1944年6月23日，特雷津。客人们看见的是一条漂亮的街，后面靠木棍和一个男人撑着。右边，孩子们正在唱《布伦迪巴》，麻雀、猫和狗都在。",
+        "de": "Theresienstadt, 23. Juni 1944. Die Gäste sehen eine hübsche Straße, die von hinten durch Stützen und einen Mann gehalten wird. Rechts singen die Kinder „Brundibár“, mit Spatz, Katze und Hund."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1944.47,
+    "year": {
+      "en": "23 September 1943 – 23 June 1944",
+      "cz": "23. září 1943 – 23. června 1944",
+      "zh": "1943年9月23日—1944年6月23日",
+      "de": "23. September 1943 – 23. Juni 1944"
+    },
+    "title": {
+      "en": "A Town for Eight Hours",
+      "cz": "Město na osm hodin",
+      "zh": "八小时的小城",
+      "de": "Eine Stadt für acht Stunden"
+    },
+    "hookLine": {
+      "en": "In Terezín the children had an opera with a singing cat. Then visitors were expected, and the whole town had to put on a show.",
+      "cz": "Děti v Terezíně měly operu, ve které zpívá kočka. Pak se čekala návštěva a divadlo muselo hrát celé město.",
+      "zh": "特雷津的孩子们有一部歌剧，里面有一只会唱歌的猫。后来要来客人了，整座城都得跟着演戏。",
+      "de": "Die Kinder in Theresienstadt hatten eine Oper mit einer singenden Katze. Dann wurde Besuch erwartet, und die ganze Stadt musste Theater spielen."
+    },
+    "summary": {
+      "zh": "埃拉·施泰诺娃十三岁，住在[[link:terezin-1941]]特雷津[[/link]]的儿童宿舍里。有一天，她跑去告诉妈妈，自己要演歌剧了，演一只猫。妈妈想了想：\n\n[[quote:0]]\n\n[[b]]这部歌剧里有。[[/b]]\n\n它叫《布伦迪巴》，讲的是一对兄妹，妈妈病了，要喝牛奶，家里没有钱。他们去集市上唱歌挣钱，可是拉手摇风琴的布伦迪巴嫌他们吵，把他们赶走了。一只麻雀、一只猫和一只狗跑来帮忙，叫来了全城的孩子。大家一起唱，声音盖过了风琴。\n\n作曲的汉斯·克拉萨是布拉格人。1938年，他写这部歌剧去参加比赛，后来比赛没了下文。几年以后，布拉格犹太孤儿院的孩子们把它排了出来，有一阵子就在哈吉博尔排练。那时候，犹太人已经不准办演出，他们只能偷偷地演，一共演了两场。[[b]]作曲家没有看到，他已经被送去了特雷津。[[/b]]\n\n1943年夏天，孤儿院的孩子们也来了。院长的儿子鲁道夫带来了钢琴谱。克拉萨照着它，给营里能找到的乐器重新配了乐。孩子们在军营的阁楼上排练，9月23日首演。\n\n台上立着一排木栅栏，画着麻雀、猫和狗，脸的地方挖了洞。轮到谁唱，谁就把头伸出来。\n\n埃拉后来说，只有演出的时候，他们可以不戴[[link:princesses-with-a-golden-star-1941]]那颗星星[[/link]]。布伦迪巴是谁，台上台下的孩子心里都清楚：那是希特勒。所以每次唱到他被赶跑，大家都特别高兴。[[b]]这部戏演了大约五十五场，差不多每个星期一场。[[/b]]\n\n1944年春天，[[b]]全城都忙着搭布景。[[/b]]\n\n国际红十字会要派人来参观，纳粹决定让他们看一座幸福的小城。犯人们被派去刷房子、修路。广场从前不准犹太人进，现在铺了草坪，种上玫瑰，还搭了一座音乐亭。路边装了长椅，立起漂亮的指路牌：银行、邮局、咖啡馆、游泳池。学校也有了，[[b]]只是一堂课也没有上过。[[/b]]\n\n城里人太多，看着不像样。5月，七千五百人被火车送走了，去了奥斯维辛。\n\n参观前一夜，一对姓范登贝赫的荷兰夫妇刚搬进一间粉刷一新的屋子。他们才睡着，就有人敲门，送来一张桌子和几把椅子。一个半小时后，又有人扛着梯子进来，架在太太的床头上，要挂窗帘。快五点，一位女士送来地毯和桌布。五点半，园丁到了，窗台上放一盆花，桌上插一瓶花。[[b]]这下，屋子像有人住了。[[/b]]\n\n6月23日上午十一点，客人到了，一个瑞士医生，两个丹麦官员。走哪条路，看什么，见谁，都是事先排好的。几个姑娘提着装满蔬菜的篮子，唱着歌，“碰巧”从他们面前走过。海尔嘉把这一幕也画了下来，她自己那天不准上街。\n\n走进一座大厅，里面又“碰巧”在演歌剧。\n\n晚上七点，客人走了。瑞士医生莫里斯·罗塞尔二十七岁，他拍了三十六张照片，还写了一份报告：\n\n[[quote:1]]\n\n他还写道，来到这里的人，一般不会再被送去别的地方。\n\n那天给客人看的，大半是布景。孩子们的歌不是。[[b]]在特雷津，这首歌的结尾改过词：谁热爱正义，谁不害怕，谁就可以跟我们一起玩。[[/b]]",
+      "en": "Ela Steinová was thirteen and lived in one of the children’s homes in [[link:terezin-1941]]Terezín[[/link]]. One day she ran to tell her mother that she was going to be in an opera. She would be a cat. Her mother thought about it:\n\n[[quote:0]]\n\n[[b]]This one did.[[/b]]\n\nIt was called Brundibár. A brother and sister have a sick mother who needs milk, and there is no money. They go to the market to sing for some, but the organ grinder Brundibár finds them too noisy and chases them off. A sparrow, a cat and a dog come to help and call all the children in town. They sing together, louder than the organ.\n\nThe composer, Hans Krása, came from Prague. In 1938 he had written the opera for a competition, and nothing more was heard of the competition. A few years later the children of the Jewish orphanage in Prague put it on, and for a time they rehearsed at Hagibor. Jews were no longer allowed to hold performances, so they played it in secret, twice. [[b]]The composer did not see it. He had already been sent to Terezín.[[/b]]\n\nIn the summer of 1943 the children from the orphanage came there too. Rudolf, the director’s son, brought the piano score. Krása used it to arrange the music again, for whatever instruments could be found in the camp. The children rehearsed in the attic of a barracks, and on 23 September they had their first night.\n\nOn the stage stood a wooden fence, painted with a sparrow, a cat and a dog, with holes where the faces should be. Whoever had to sing put their head through.\n\nEla said later that only during the performance were they allowed to go without [[link:princesses-with-a-golden-star-1941]]the star[[/link]]. The children on the stage and in the audience all knew who Brundibár was. He was Hitler. So every time he was chased away, everyone was especially happy. [[b]]They played it about fifty-five times, almost once a week.[[/b]]\n\nIn the spring of 1944 [[b]]the whole town was busy building a set.[[/b]]\n\nThe International Red Cross was going to send visitors, and the Nazis decided to show them a happy little town. Prisoners were sent to paint houses and mend roads. The square, where Jews had not been allowed before, was given a lawn, roses and a music pavilion. There were benches, and pretty signs to the bank, the post office, the café and the swimming pool. There was even a school. [[b]]It had just never had a lesson.[[/b]]\n\nThere were too many people in the town, and it did not look right. In May seven and a half thousand of them were taken away by train, to Auschwitz.\n\nThe night before the visit a Dutch couple named van den Bergh had just been moved into a freshly painted room. They were barely asleep when someone knocked and brought a table and chairs. An hour and a half later a man came in with a ladder and set it up over the wife’s bed, to hang the curtains. Shortly before five a lady brought a carpet and tablecloths. At half past five came the gardener, with a pot of flowers for the window and a vase for the table. [[b]]Now the room looked lived in.[[/b]]\n\nAt eleven in the morning on 23 June the visitors arrived, a Swiss doctor and two Danish officials. The way they went, what they saw and whom they met had all been arranged. Some girls with baskets full of vegetables walked past them, singing, “by chance”. Helga drew that too. She herself was not allowed out on the street that day.\n\nThey went into a hall, and there, again “by chance”, an opera was being played.\n\nAt seven in the evening the visitors left. The Swiss doctor, Maurice Rossel, was twenty-seven. He had taken thirty-six photographs, and he wrote a report:\n\n[[quote:1]]\n\nHe also wrote that people who came here were not normally sent anywhere else.\n\nMost of what the visitors were shown that day was scenery. The children’s song was not. [[b]]In Terezín its ending had been given new words: whoever loves justice and is not afraid may play with us.[[/b]]",
+      "cz": "Ele Steinové bylo třináct a bydlela v jednom z dětských domovů v [[link:terezin-1941]]Terezíně[[/link]]. Jednou přiběhla za maminkou, že bude hrát v opeře. Bude kočka. Maminka se zamyslela:\n\n[[quote:0]]\n\n[[b]]V téhle opeře kočka byla.[[/b]]\n\nJmenovala se Brundibár. Bratr a sestra mají nemocnou maminku, která potřebuje mléko, a doma nejsou peníze. Jdou si na trh něco vyzpívat, jenže flašinetář Brundibár si stěžuje na hluk a vyžene je. Na pomoc jim přijde vrabec, kočka a pes a svolají děti z celého města. Zpívají všichni společně a flašinet přehluší.\n\nSkladatel Hans Krása byl z Prahy. Operu napsal roku 1938 do soutěže, ze které pak sešlo. Za pár let ji nastudovaly děti z pražského židovského sirotčince a nějaký čas zkoušely na Hagiboru. Židé už tehdy nesměli pořádat představení, a tak hrály potají, celkem dvakrát. [[b]]Skladatel to neviděl. To už byl v Terezíně.[[/b]]\n\nV létě 1943 tam přijely i děti ze sirotčince. Ředitelův syn Rudolf přivezl klavírní výtah. Krása podle něj hudbu znovu upravil pro nástroje, které se v táboře daly sehnat. Děti zkoušely na půdě kasáren a 23. září měly premiéru.\n\nNa jevišti stála dřevěná ohrada a na ní namalovaný vrabec, kočka a pes. Místo obličejů měli díry. Kdo měl zpívat, prostrčil hlavu.\n\nEla později říkala, že jen při představení směly být děti bez [[link:princesses-with-a-golden-star-1941]]hvězdy[[/link]]. Kdo je Brundibár, věděly všechny, na jevišti i v hledišti. Byl to Hitler. A tak měli všichni pokaždé velkou radost, když ho vyhnali. [[b]]Hrálo se to asi pětapadesátkrát, skoro každý týden.[[/b]]\n\nNa jaře 1944 [[b]]stavělo kulisy celé město.[[/b]]\n\nMezinárodní Červený kříž chtěl poslat návštěvu a nacisté se rozhodli, že jí ukážou šťastné městečko. Vězni museli natírat domy a opravovat silnice. Na náměstí, kam Židé dřív nesměli, přibyl trávník, růže a hudební pavilon. Objevily se lavičky a hezké ukazatele: banka, pošta, kavárna, plovárna. Dokonce i škola. [[b]]Jen se v ní nikdy neučilo.[[/b]]\n\nLidí bylo ve městě příliš a nevypadalo to dobře. V květnu jich sedm a půl tisíce odvezly vlaky do Osvětimi.\n\nNoc před návštěvou strávili nizozemští manželé van den Berghovi v čerstvě vymalovaném pokoji, kam je právě přestěhovali. Sotva usnuli, někdo zaklepal a přinesl stůl a židle. Za hodinu a půl vešel muž se žebříkem, postavil ho paní nad postel a chtěl věšet záclony. Před pátou přinesla jakási dáma koberec a ubrusy. V půl šesté přišel zahradník, dal do okna květináč a na stůl vázu s květinami. [[b]]Teď pokoj vypadal obydleně.[[/b]]\n\n23. června v jedenáct dopoledne hosté přijeli, švýcarský lékař a dva dánští úředníci. Kudy půjdou, co uvidí a s kým se setkají, bylo připravené předem. Několik dívek s košíky plnými zeleniny prošlo se zpěvem kolem nich, „náhodou“. Helga nakreslila i to. Sama ten den na ulici nesměla.\n\nVešli do sálu a tam se zase „náhodou“ hrála opera.\n\nV sedm večer hosté odjeli. Švýcarskému lékaři Mauricovi Rosselovi bylo sedmadvacet. Pořídil třicet šest fotografií a napsal zprávu:\n\n[[quote:1]]\n\nNapsal také, že kdo sem přijde, toho už obvykle nikam dál neposílají.\n\nVětšina toho, co ten den hostům ukázali, byly kulisy. Dětská píseň ne. [[b]]V Terezíně dostal její konec nová slova: kdo má rád spravedlnost a nebojí se, ten si s námi smí hrát.[[/b]]",
+      "de": "Ela Steinová war dreizehn und wohnte in einem der Kinderheime von [[link:terezin-1941]]Theresienstadt[[/link]]. Eines Tages lief sie zu ihrer Mutter und erzählte, sie werde in einer Oper singen. Als Katze. Die Mutter überlegte:\n\n[[quote:0]]\n\n[[b]]In dieser Oper gab es eine.[[/b]]\n\nSie hieß Brundibár. Ein Bruder und eine Schwester haben eine kranke Mutter, die Milch braucht, und es ist kein Geld da. Sie wollen auf dem Markt mit Singen etwas verdienen, aber dem Leierkastenmann Brundibár sind sie zu laut, und er jagt sie fort. Ein Spatz, eine Katze und ein Hund kommen zu Hilfe und rufen alle Kinder der Stadt zusammen. Sie singen gemeinsam, lauter als der Leierkasten.\n\nDer Komponist Hans Krása stammte aus Prag. 1938 hatte er die Oper für einen Wettbewerb geschrieben, aus dem dann nichts wurde. Ein paar Jahre später studierten die Kinder des jüdischen Waisenhauses in Prag sie ein und probten eine Zeit lang auf dem Hagibor. Juden durften damals keine Aufführungen mehr veranstalten, und so spielten sie heimlich, insgesamt zweimal. [[b]]Der Komponist sah es nicht. Er war schon in Theresienstadt.[[/b]]\n\nIm Sommer 1943 kamen auch die Kinder aus dem Waisenhaus dorthin. Rudolf, der Sohn des Direktors, brachte den Klavierauszug mit. Danach richtete Krása die Musik neu ein, für die Instrumente, die sich im Lager auftreiben ließen. Die Kinder probten auf dem Dachboden einer Kaserne, und am 23. September war Premiere.\n\nAuf der Bühne stand ein Bretterzaun, auf den ein Spatz, eine Katze und ein Hund gemalt waren. Statt der Gesichter hatten sie Löcher. Wer singen musste, steckte den Kopf hindurch.\n\nEla erzählte später, nur während der Aufführung hätten sie ohne [[link:princesses-with-a-golden-star-1941]]den Stern[[/link]] sein dürfen. Wer Brundibár war, wussten alle Kinder, auf der Bühne und im Publikum. Er war Hitler. Deshalb freuten sich alle jedes Mal besonders, wenn er verjagt wurde. [[b]]Etwa fünfundfünfzigmal spielten sie das Stück, fast jede Woche einmal.[[/b]]\n\nIm Frühjahr 1944 [[b]]baute die ganze Stadt an einer Kulisse.[[/b]]\n\nDas Internationale Rote Kreuz wollte Besucher schicken, und die Nazis beschlossen, ihnen ein glückliches Städtchen zu zeigen. Häftlinge mussten Häuser streichen und Straßen ausbessern. Der Platz, den Juden vorher nicht betreten durften, bekam Rasen, Rosen und einen Musikpavillon. Es gab Bänke und hübsche Wegweiser: Bank, Post, Café, Schwimmbad. Sogar eine Schule gab es. [[b]]Nur Unterricht hatte darin nie stattgefunden.[[/b]]\n\nIn der Stadt waren zu viele Menschen, das sah nicht gut aus. Im Mai wurden siebeneinhalbtausend von ihnen mit Zügen weggebracht, nach Auschwitz.\n\nIn der Nacht vor dem Besuch lag das niederländische Ehepaar van den Bergh in einem frisch gestrichenen Zimmer, in das man es gerade umquartiert hatte. Kaum waren sie eingeschlafen, klopfte es, und jemand brachte einen Tisch und Stühle. Anderthalb Stunden später kam ein Mann mit einer Leiter herein und stellte sie über das Bett der Frau, um Vorhänge aufzuhängen. Kurz vor fünf brachte eine Dame Teppich und Tischdecken. Um halb sechs kam der Gärtner mit einem Blumentopf für das Fenster und einer Vase für den Tisch. [[b]]Jetzt sah das Zimmer bewohnt aus.[[/b]]\n\nAm 23. Juni um elf Uhr vormittags kamen die Gäste, ein Schweizer Arzt und zwei dänische Beamte. Welchen Weg sie nahmen, was sie sahen und wen sie trafen, war vorher festgelegt. Einige Mädchen mit Körben voller Gemüse gingen singend an ihnen vorbei, „zufällig“. Helga zeichnete auch das. Sie selbst durfte an diesem Tag nicht auf die Straße.\n\nSie betraten einen Saal, und dort wurde, wieder „zufällig“, gerade eine Oper gespielt.\n\nUm sieben Uhr abends fuhren die Gäste ab. Der Schweizer Arzt Maurice Rossel war siebenundzwanzig. Er hatte sechsunddreißig Fotos gemacht und schrieb einen Bericht:\n\n[[quote:1]]\n\nEr schrieb auch, wer hierherkomme, werde normalerweise nirgendwohin weitergeschickt.\n\nDas meiste, was man den Gästen an diesem Tag zeigte, war Kulisse. Das Lied der Kinder nicht. [[b]]In Theresienstadt hatte sein Schluss neue Worte bekommen: Wer die Gerechtigkeit liebt und sich nicht fürchtet, der darf mit uns spielen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Elinka, Richard Wagner never had a cat in his opera.",
+          "cz": "Elinko, Richard Wagner nikdy neměl v opeře kočku.",
+          "zh": "埃林卡，理查德·瓦格纳的歌剧里可从来没有猫。",
+          "de": "Elinka, Richard Wagner hatte nie eine Katze in seiner Oper."
+        },
+        "attribution": {
+          "en": "Ela’s mother, as Ela Weissberger, née Steinová, remembered it in 2014",
+          "cz": "Elina maminka, jak na to Ela Weissbergerová, rozená Steinová, vzpomínala v roce 2014",
+          "zh": "埃拉的妈妈，据埃拉2014年的回忆",
+          "de": "Elas Mutter, wie sich Ela Weissberger, geborene Steinová, 2014 erinnerte"
+        }
+      },
+      {
+        "text": {
+          "en": "Elegant women wear silk stockings, hats, scarves and modern handbags.",
+          "cz": "Elegantní ženy nosí hedvábné punčochy, klobouky, šátky a moderní kabelky.",
+          "zh": "优雅的女士们穿着丝袜，戴着帽子和围巾，拎着时髦的手提包。",
+          "de": "Elegante Frauen tragen Seidenstrümpfe, Hüte, Schals und moderne Handtaschen."
+        },
+        "attribution": {
+          "en": "Maurice Rossel, report on the visit to Terezín, 1944",
+          "cz": "Maurice Rossel, zpráva o návštěvě Terezína, 1944",
+          "zh": "莫里斯·罗塞尔，特雷津参观报告，1944年",
+          "de": "Maurice Rossel, Bericht über den Besuch in Theresienstadt, 1944"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "koncentracni-tabor-terezin",
+        "relation": {
+          "en": "The town that was painted for eight hours",
+          "cz": "Město, které natřeli kvůli osmi hodinám",
+          "zh": "为了八小时粉刷一新的那座城",
+          "de": "Die Stadt, die für acht Stunden gestrichen wurde"
+        }
+      },
+      {
+        "slug": "hagibor",
+        "relation": {
+          "en": "The children from Prague rehearsed the opera here",
+          "cz": "Tady pražské děti operu zkoušely",
+          "zh": "布拉格的孩子们在这里排练过这部歌剧",
+          "de": "Hier probten die Prager Kinder die Oper"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Brundib%C3%A1r",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Ela Weissberger on Brundibár",
+          "description": {
+            "en": "The girl who sang the cat remembers the opera, in English (YouTube, USC Shoah Foundation)",
+            "cz": "Dívka, která zpívala kočku, vzpomíná na operu, anglicky (YouTube, USC Shoah Foundation)",
+            "zh": "当年演猫的女孩回忆这部歌剧，英语（YouTube，南加州大学大屠杀基金会）",
+            "de": "Das Mädchen, das die Katze sang, erinnert sich an die Oper, auf Englisch (YouTube, USC Shoah Foundation)"
+          },
+          "url": "https://www.youtube.com/watch?v=VnFhVxhmZ28"
+        },
+        {
+          "label": "Hans Krása: Brundibár",
+          "description": {
+            "en": "The whole opera, 34 minutes, sung in Czech (YouTube)",
+            "cz": "Celá opera, 34 minut, česky (YouTube)",
+            "zh": "歌剧全剧，34分钟，捷克语演唱（YouTube）",
+            "de": "Die ganze Oper, 34 Minuten, auf Tschechisch gesungen (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=GUEtTpR9ONc"
+        },
+        {
+          "label": "The makeover of the Theresienstadt ghetto",
+          "description": {
+            "en": "The visit and the report, with the night of the van den Berghs, in English (holocaust.cz)",
+            "cz": "Návštěva a zpráva o ní, i s nocí manželů van den Berghových, anglicky (holocaust.cz)",
+            "zh": "参观的经过和那份报告，也有范登贝赫夫妇的那一夜，英语（holocaust.cz）",
+            "de": "Der Besuch und der Bericht, auch die Nacht der van den Berghs, auf Englisch (holocaust.cz)"
+          },
+          "url": "https://www.holocaust.cz/en/history/events/the-makeover-of-the-theresienstadt-ghetto/"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
     "slug": "an-unfinished-beer-1944",
     "images": [
       "/history/an-unfinished-beer-1944.webp"

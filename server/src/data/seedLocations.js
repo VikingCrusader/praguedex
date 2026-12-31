@@ -17859,12 +17859,16 @@ Ein seltenerer, scheuerer Nachbar erobert sich den Fluss anderswo in der Stadt e
     description: {
       en: `Welcome to the Terezín Memorial, preserved on the site of a Nazi concentration and transit camp where tens of thousands of prisoners were held between 1941 and 1945: a place that asks for remembrance, not entertainment.
 
+The Nazis did not build this town. In the 1780s Emperor Joseph II had a fortress built here against the Prussians and named it after his mother, Maria Theresa. It was laid out on a plan all at once, which is why the streets are so straight, with barracks, a parade ground and star-shaped walls around it. A century and a half later the Nazis drove out the residents and used what was already there.
+
 In November 1941, Nazi authorities established a ghetto in the fortress town of Terezín as a collection and transit camp for Jews deported first from the Protectorate of Bohemia and Moravia, and later from across occupied Europe. Roughly 140,000 Jewish prisoners passed through its gates. More than 87,000 of them were deported onward to extermination sites, chiefly Auschwitz-Birkenau, and fewer than 3,800 of those lived to see liberation. Nearly 35,000 more died within Terezín itself, from starvation, disease epidemics, and the brutality of camp guards.
 
 In June 1944, the Nazis staged an elaborate deception for a visiting delegation of the International Red Cross, temporarily improving conditions and presenting a fabricated cultural program to hide the reality of mass death and deportation from outside observers, a falsification later extended into a propaganda film. The camp's separate Small Fortress operated as a Gestapo political prison throughout the occupation. The words “Arbeit macht frei” (“Work sets you free”) that visitors see today are above the gate to its first courtyard, not in the ghetto. A National Cemetery now stands before its walls, holding the remains of victims from both institutions. The site has been preserved and administered as a memorial since 1947.
 
 🎁 Bonus: The Red Cross delegation's 1944 report on Terezín was accepted largely at face value. It is a reminder of how easily atrocity can be concealed behind a rehearsed performance, and part of why memorials like this one exist: to hold the fuller record that a single staged visit was designed to hide.`,
       cz: `Vítej u Památníku Terezín, zachovaného na místě nacistického koncentračního a přestupního tábora, kde bylo mezi lety 1941 a 1945 vězněno desetitisíce lidí, místa, které si žádá vzpomínku, nikoli zábavu.
+
+Toto město nepostavili nacisté. V 80. letech 18. století tu dal císař Josef II. zbudovat pevnost proti Prusům a pojmenoval ji po své matce Marii Terezii. Vznikla najednou podle plánu, proto má tak rovné ulice, kasárna, cvičiště a kolem dokola hvězdicové hradby. O půldruhého století později nacisté obyvatele vystěhovali a využili, co tu už stálo.
 
 V listopadu 1941 zřídily nacistické úřady v pevnostním městě Terezín ghetto jako sběrný a přestupní tábor pro Židy deportované nejprve z Protektorátu Čechy a Morava a později z celé okupované Evropy. Jeho branami prošlo přibližně 140 000 židovských vězňů. Více než 87 000 z nich bylo transportováno dál do vyhlazovacích táborů, především do Osvětimi-Birkenau, a osvobození se dožilo méně než 3 800 z nich. Přímo v Terezíně zemřelo dalších téměř 35 000 lidí, na následky hladu, epidemií nemocí a brutality dozorců.
 
@@ -17873,12 +17877,16 @@ V červnu 1944 nacisté zinscenovali propracovaný podvod pro navštěvující d
 🎁 Bonus: Zpráva delegace Červeného kříže z roku 1944 o Terezíně byla z velké části přijata za bernou minci. Je to připomínka toho, jak snadno lze zvěrstvo skrýt za nacvičeným představením, a jeden z důvodů, proč takové památníky jako tento existují: aby uchovaly úplnější záznam toho, co jedna zinscenovaná návštěva měla za úkol zakrýt.`,
       zh: `欢迎来到特雷津纪念馆，它坐落在一座纳粹集中及转运营的旧址上，1941年至1945年间，数以万计的囚犯曾被关押于此。这是一个需要铭记、而非消遣的地方。
 
+这座城不是纳粹修的。1780年代，皇帝约瑟夫二世为了防备普鲁士人，在这里建了一座要塞，用母亲玛丽亚·特蕾莎的名字给它命名。整座城照着图纸一次建成，所以街道横平竖直，军营和阅兵广场一应俱全，外面围着星形的城墙。一个半世纪以后，纳粹把居民赶走，直接拿来用了。
+
 1941年11月，纳粹当局在要塞小镇特雷津建立了一座犹太人隔都，作为集中转运营，用于关押先是从波希米亚和摩拉维亚保护国、后来从整个被占领欧洲各地遣送来的犹太人。约有14万名犹太囚犯曾经经过这里的大门。其中超过8.7万人被继续转运至灭绝营，主要是奥斯维辛-比克瑙集中营，而其中活到解放的人不足3,800人。另有近3.5万人死于特雷津营地本身，死于饥饿、疾病流行以及看守的暴行。
 
 1944年6月，纳粹为来访的国际红十字会代表团精心策划了一场骗局：暂时改善营地条件，并上演了一场伪造的文化节目，以此向外界观察者掩盖大规模死亡与遣送的真相。这场造假后来甚至被扩展拍成了一部宣传影片。营地另设的"小要塞"在整个占领期间被用作盖世太保的政治监狱。参观者今天看到的那句“劳动使人自由”（Arbeit macht frei），就在小要塞第一个院子的门上，而不是在隔都里。如今小要塞的城墙前立有一座国家公墓，安葬着来自这两处设施的遇难者遗骸。自1947年起，这处遗址便作为纪念地被保存和管理至今。
 
 🎁 彩蛋：1944年红十字会代表团关于特雷津的报告，在很大程度上被外界照单全收。这提醒着人们，一场精心排演的表演，足以轻易掩盖暴行；而这也正是为什么这样的纪念馆得以存在：为了保存那份更完整的记录，去弥补一次刻意安排的参观本想掩盖的真相。`,
       de: `Willkommen in der Gedenkstätte Theresienstadt, die auf dem Gelände eines nationalsozialistischen Konzentrations- und Durchgangslagers erhalten ist, in dem zwischen 1941 und 1945 Zehntausende Häftlinge festgehalten wurden: ein Ort, der Erinnerung verlangt, nicht Unterhaltung.
+
+Diese Stadt haben nicht die Nationalsozialisten gebaut. In den 1780er Jahren ließ Kaiser Joseph II. hier eine Festung gegen die Preußen errichten und benannte sie nach seiner Mutter Maria Theresia. Sie entstand in einem Zug nach einem Plan, deshalb sind die Straßen so gerade, mit Kasernen, Exerzierplatz und sternförmigen Wällen ringsum. Anderthalb Jahrhunderte später vertrieben die Nationalsozialisten die Bewohner und nutzten, was schon da war.
 
 Im November 1941 richteten die NS-Behörden in der Festungsstadt Theresienstadt ein Ghetto ein, als Sammel- und Durchgangslager für Juden, die zunächst aus dem Protektorat Böhmen und Mähren und später aus dem ganzen besetzten Europa deportiert wurden. Rund 140.000 jüdische Häftlinge gingen durch seine Tore. Mehr als 87.000 von ihnen wurden weiter in Vernichtungsstätten deportiert, vor allem nach Auschwitz-Birkenau, und weniger als 3.800 von ihnen erlebten die Befreiung. Fast 35.000 weitere starben in Theresienstadt selbst, an Hunger, an Seuchen und an der Brutalität der Wachmannschaften.
 

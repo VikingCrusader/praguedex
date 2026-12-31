@@ -553,6 +553,7 @@ export const PACKS = [
       'kostel-sv-vaclava-na-zderaze',
       'dvorakuv-dum-zitna', 'jezuitska-kolej-karlovo-namesti', 'pomnik-vitezslava-halka',
       'pomnik-jana-evangelisty-purkyne', 'park-karlovo-namesti', 'hlavkova-kolej',
+      'pametni-deska-obetem-bombardovani-prahy',
     ],
   }),
   pack({
@@ -990,6 +991,8 @@ export const PACKS = [
     members: [
       'bazilika-sv-ludmily', 'divadlo-na-vinohradech', 'narodni-dum-na-vinohradech', 'vinohradska-radnice',
       'pomnik-bratri-capku', 'metro-station-namesti-miru-1783382951167', 'mestsky-soud-slezska',
+      // The synagogue plaque on Sázavská, a short walk east (2026-12-31, user's call).
+      'pametni-deska-vinohradska-synagoga',
     ],
   }),
   pack({
@@ -1240,6 +1243,26 @@ export const PACKS = [
     members: [
       'husuv-dum-divadlo-kalich', 'koda-palace-1782566432982', 'eurocentrum-jungmannova', 'mozarteum-urbankuv-dum',
       'palac-adria', 'pomnik-josefa-jungmanna', 'mottluv-dum', 'kostel-panny-marie-snezne', 'frantiskanska-zahrada',
+    ],
+  }),
+  pack({
+    slug: 'zizkov',
+    released: '2026-12-31T15:03:11+01:00',
+    name: 'Žižkov',
+    localizedNames: { cz: 'Žižkov', zh: '日什科夫', de: 'Žižkov' },
+    foil: '#7a3b22',
+    labels: ['historicism', 'national-revival', 'communism', 'municipal'],
+    // Žižkov (2026-12-31, user's call, new slug): the old town around
+    // Sladkovského and Havlíčkovo náměstí, from the Churchill monument to
+    // St Anne's, plus the TV tower, the heart of it (user), shared with Jiřího
+    // z Poděbrad. Vítkov hill has its own pack; Olšany, the freight station,
+    // Ohrada and Biskupcova lie too far east.
+    // `this-time-it-was-true-1945` links it.
+    members: [
+      'kostel-sv-prokopa-sladkovskeho', 'prague-3-municipal-district-officeneo-renaissance-1783490378939', 'havlickovo-namesti',
+      'stadion-viktoria-zizkov', 'dum-radost', 'vse-praha', 'winston-churchill-monument-1783353024666',
+      'park-rajska-zahrada-zizkov', 'palac-akropolis', 'zizkov-tv-tower', 'former-city-telephone-exchange-building-1782862104295',
+      'bunkr-bezovka', 'parukarka', 'kostel-sv-anny-zizkov',
     ],
   }),
 ];

@@ -33696,7 +33696,7 @@ Beide Teiche liegen am Kunratický potok, einem etwa 11 Kilometer langen Bach, d
     // centres of fighting, SS from the Benešov training area). Barricade and
     // the 2 lindens + 12 poplars come from the user (local description); the
     // same description's "27 dead" isn't reconciled with the stone's 23, so
-    // the card sticks to the stone. Four surnames appear twice on the list;
+    // the card sticks to the stone (20 names, 3 Red Army men). Dzedzik is there 3x, three others 2x;
     // relationships not verified, so not claimed. Solemn tone per the
     // mass-death rule. Rarity 'common' is my own pick.
     name: 'Memorial to the Victims of the Prague Uprising (Doudlebská)',
@@ -33705,32 +33705,32 @@ Beide Teiche liegen am Kunratický potok, einem etwa 11 Kilometer langen Bach, d
     labels: ['monument', 'world-wars'],
     district: 'Praha 4',
     quarter: 'Nusle',
-    coordinates: { lat: 50.05188638004108, lng: 14.442240985559488 },
+    coordinates: { lat: 50.05188292892278, lng: 14.442225671724723 },
     rarity: 'common',
     xpReward: 10,
     description: {
-      en: `On a patch of lawn off Doudlebská street, between the office blocks of Pankrác, stands a plain stone with a list of names. It marks the place where, in the last days of the Second World War, German SS troops shot twenty-three captured Czech fighters after making them dig their own grave.
+      en: `On a patch of lawn off Doudlebská street, between the office blocks of Pankrác, stands a plain stone with a list of names. It marks the place where, in the last days of the Second World War, German SS troops shot twenty-three captured fighters of the uprising after making them dig their own grave.
 
-When the Prague Uprising broke out on 5 May 1945, Pankrác and Nusle became the scene of its heaviest fighting. The SS battle group Wallenstein was pushing into the city from the south, from the training grounds around Benešov, and local people threw up barricades across the approaches, including one on this spot. A little further north stood Reitknechtka, an old farmstead dating back to the early eighteenth century. On 5 May its defenders were only starting to prepare it for a fight, but over the following days it became one of the key strongpoints of insurgent Pankrác. On 8 May, with the uprising close to its end, SS men captured twenty-three of the farm's defenders and led them here, to Doudlebská. They were forced to dig their own grave and were then killed. The stone reads "In May 1945 these people were murdered on this spot", followed by the names of the dead and, at the end, "three unknown Soviet soldiers". It was one of many killings in those few days. The Prague police later counted 173 people murdered in Krč, Pankrác and Michle alone, 49 of them women.
+When the Prague Uprising broke out on 5 May 1945, Pankrác and Nusle became the scene of its heaviest fighting. The SS battle group Wallenstein was pushing into the city from the south, from the training grounds around Benešov, and local people threw up barricades across the approaches, including one on this spot. A little further north stood Reitknechtka, an old farmstead dating back to the early eighteenth century. On 5 May its defenders were only starting to prepare it for a fight, but over the following days it became one of the key strongpoints of insurgent Pankrác. On 8 May, with the uprising close to its end, SS men captured twenty-three of the farm's defenders and led them here, to Doudlebská. They were forced to dig their own grave and were then killed. The stone reads "In May 1945 these people were murdered on this spot", followed by the names of the dead and, at the end, "three unknown Red Army soldiers". It was one of many killings in those few days. The Prague police later counted 173 people murdered in Krč, Pankrác and Michle alone, 49 of them women.
 
-🎁 Bonus: Two linden trees and twelve poplars were planted near the memorial. Among the names on the stone, four surnames appear twice: Dzedzik, Kronberg, Pražák and Šrajer. The farmstead the men defended still stands, repaired and now used by an automobile club, about ten minutes' walk to the north.`,
+🎁 Bonus: Two linden trees and twelve poplars were planted near the memorial. Among the names on the stone, the surname Dzedzik appears three times, and Kronberg, Pražák and Šrajer twice each. The farmstead the men defended still stands, repaired and now used by an automobile club, about ten minutes' walk to the north.`,
 
-      cz: `Na kousku trávníku u Doudlebské ulice, mezi kancelářskými budovami Pankráce, stojí prostý kámen se seznamem jmen. Označuje místo, kde v posledních dnech druhé světové války jednotky SS zastřelily třiadvacet zajatých českých bojovníků poté, co je donutily vykopat si vlastní hrob.
+      cz: `Na kousku trávníku u Doudlebské ulice, mezi kancelářskými budovami Pankráce, stojí prostý kámen se seznamem jmen. Označuje místo, kde v posledních dnech druhé světové války jednotky SS zastřelily třiadvacet zajatých povstalců poté, co je donutily vykopat si vlastní hrob.
 
-Když 5. května 1945 vypuklo Pražské povstání, staly se Pankrác a Nusle dějištěm jeho nejtěžších bojů. Od jihu, z cvičiště u Benešova, se do města tlačila bojová skupina SS Wallenstein a místní lidé stavěli na přístupových cestách barikády, jednu z nich i na tomhle místě. O kus dál na sever stála Reitknechtka, stará usedlost z počátku 18. století. Pátého května ji obránci teprve začínali připravovat k boji, v dalších dnech se ale stala jedním z klíčových opěrných bodů povstaleckého Pankráce. Osmého května, kdy se povstání chýlilo ke konci, zajali esesáci třiadvacet jejích obránců a odvedli je sem, do Doudlebské. Museli si vykopat vlastní hrob a pak byli zavražděni. Na kameni stojí „V květnu 1945 byli na tomto místě zavražděni“, pod tím jména mrtvých a na konci „tři neznámí sovětští vojáci“. Byla to jedna z mnoha vražd těch několika dnů. Pražské policejní ředitelství později napočítalo jen v Krči, na Pankráci a v Michli 173 zavražděných, z toho 49 žen.
+Když 5. května 1945 vypuklo Pražské povstání, staly se Pankrác a Nusle dějištěm jeho nejtěžších bojů. Od jihu, z cvičiště u Benešova, se do města tlačila bojová skupina SS Wallenstein a místní lidé stavěli na přístupových cestách barikády, jednu z nich i na tomhle místě. O kus dál na sever stála Reitknechtka, stará usedlost z počátku 18. století. Pátého května ji obránci teprve začínali připravovat k boji, v dalších dnech se ale stala jedním z klíčových opěrných bodů povstaleckého Pankráce. Osmého května, kdy se povstání chýlilo ke konci, zajali esesáci třiadvacet jejích obránců a odvedli je sem, do Doudlebské. Museli si vykopat vlastní hrob a pak byli zavražděni. Na kameni stojí „V květnu 1945 byli na tomto místě zavražděni“, pod tím jména mrtvých a na konci „tři neznámí rudoarmějci“. Byla to jedna z mnoha vražd těch několika dnů. Pražské policejní ředitelství později napočítalo jen v Krči, na Pankráci a v Michli 173 zavražděných, z toho 49 žen.
 
-🎁 Bonus: Poblíž pomníku byly vysazeny dvě lípy a dvanáct topolů. Mezi jmény na kameni se čtyři příjmení objevují dvakrát: Dzedzik, Kronberg, Pražák a Šrajer. Usedlost, kterou ti muži bránili, dodnes stojí, opravená, a dnes ji používá autoklub, asi deset minut chůze na sever.`,
+🎁 Bonus: Poblíž pomníku byly vysazeny dvě lípy a dvanáct topolů. Mezi jmény na kameni se příjmení Dzedzik objevuje třikrát a Kronberg, Pražák a Šrajer dvakrát. Usedlost, kterou ti muži bránili, dodnes stojí, opravená, a dnes ji používá autoklub, asi deset minut chůze na sever.`,
 
-      zh: `在潘克拉茨的办公楼之间，杜德莱布斯卡街旁的一小块草坪上，立着一块刻着名单的朴素石碑。它标记的是这样一个地方：二战最后几天，德国党卫军在这里强迫二十三名被俘的捷克战士为自己挖好坟墓，然后杀害了他们。
+      zh: `在潘克拉茨的办公楼之间，杜德莱布斯卡街旁的一小块草坪上，立着一块刻着名单的朴素石碑。它标记的是这样一个地方：二战最后几天，德国党卫军在这里强迫二十三名被俘的起义战士为自己挖好坟墓，然后杀害了他们。
 
-1945年5月5日布拉格起义爆发后，潘克拉茨和努斯莱成了战斗最激烈的地方。党卫军华伦斯坦战斗群从南边贝内绍夫一带的训练场向城里推进，当地居民在各条通道上筑起街垒，这里也有一道。往北不远处，是一座建于18世纪初的老农庄，叫赖特克内赫特卡。5月5日，守卫者们才刚开始把它布置成据点，可在接下来几天里，它成了起义中潘克拉茨最关键的据点之一。5月8日，起义已接近尾声，党卫军俘虏了农庄的二十三名守卫者，把他们押到这里，逼他们挖好自己的坟墓，然后杀害了他们。石碑上刻着“1945年5月，这些人在此地被杀害”，下面是遇难者的名字，最后一行是“三名无名苏联士兵”。这只是那几天里众多杀戮中的一起。布拉格警察总局后来统计，仅在克尔奇、潘克拉茨和米赫莱，就有173人遇害，其中49名是女性。
+1945年5月5日布拉格起义爆发后，潘克拉茨和努斯莱成了战斗最激烈的地方。党卫军华伦斯坦战斗群从南边贝内绍夫一带的训练场向城里推进，当地居民在各条通道上筑起街垒，这里也有一道。往北不远处，是一座建于18世纪初的老农庄，叫赖特克内赫特卡。5月5日，守卫者们才刚开始把它布置成据点，可在接下来几天里，它成了起义中潘克拉茨最关键的据点之一。5月8日，起义已接近尾声，党卫军俘虏了农庄的二十三名守卫者，把他们押到这里，逼他们挖好自己的坟墓，然后杀害了他们。石碑上刻着“1945年5月，这些人在此地被杀害”，下面是遇难者的名字，最后写着“三名无名红军战士”。这只是那几天里众多杀戮中的一起。布拉格警察总局后来统计，仅在克尔奇、潘克拉茨和米赫莱，就有173人遇害，其中49名是女性。
 
-🎁 彩蛋：纪念碑附近种下了两棵椴树和十二棵杨树。石碑上的名字里，有四个姓氏各出现了两次：杰吉克、克龙贝格、普拉扎克和什赖尔。这些人当年守卫的那座农庄至今还在，已经修缮过，现在是一家汽车俱乐部的所在地，往北步行十来分钟就到。`,
-      de: `Auf einem Stück Rasen an der Doudlebská-Straße, zwischen den Bürohäusern von Pankrác, steht ein schlichter Stein mit einer Liste von Namen. Er bezeichnet die Stelle, an der in den letzten Tagen des Zweiten Weltkriegs deutsche SS-Truppen dreiundzwanzig gefangene tschechische Kämpfer erschossen, nachdem sie sie ihr eigenes Grab hatten ausheben lassen.
+🎁 彩蛋：纪念碑附近种下了两棵椴树和十二棵杨树。石碑上的名字里，杰吉克这个姓出现了三次，克龙贝格、普拉扎克和什赖尔各两次。这些人当年守卫的那座农庄至今还在，已经修缮过，现在是一家汽车俱乐部的所在地，往北步行十来分钟就到。`,
+      de: `Auf einem Stück Rasen an der Doudlebská-Straße, zwischen den Bürohäusern von Pankrác, steht ein schlichter Stein mit einer Liste von Namen. Er bezeichnet die Stelle, an der in den letzten Tagen des Zweiten Weltkriegs deutsche SS-Truppen dreiundzwanzig gefangene Aufständische erschossen, nachdem sie sie ihr eigenes Grab hatten ausheben lassen.
 
-Als am 5. Mai 1945 der Prager Aufstand ausbrach, wurden Pankrác und Nusle zum Schauplatz seiner schwersten Kämpfe. Die SS-Kampfgruppe Wallenstein drängte von Süden, von den Truppenübungsplätzen bei Benešov, in die Stadt, und die Einheimischen errichteten Barrikaden auf den Zufahrtswegen, eine davon an dieser Stelle. Ein Stück weiter nördlich stand die Reitknechtka, ein alter Gutshof aus dem frühen 18. Jahrhundert. Am 5. Mai begannen seine Verteidiger gerade erst, ihn für den Kampf vorzubereiten, doch in den folgenden Tagen wurde er zu einem der wichtigsten Stützpunkte des aufständischen Pankrác. Am 8. Mai, als der Aufstand seinem Ende nahe war, nahmen SS-Männer dreiundzwanzig Verteidiger des Hofes gefangen und führten sie hierher, in die Doudlebská. Sie wurden gezwungen, ihr eigenes Grab auszuheben, und dann getötet. Auf dem Stein steht „Im Mai 1945 wurden an dieser Stelle diese Menschen ermordet“, darunter die Namen der Toten und am Ende „drei unbekannte sowjetische Soldaten“. Es war einer von vielen Morden in diesen wenigen Tagen. Die Prager Polizei zählte später allein in Krč, Pankrác und Michle 173 Ermordete, darunter 49 Frauen.
+Als am 5. Mai 1945 der Prager Aufstand ausbrach, wurden Pankrác und Nusle zum Schauplatz seiner schwersten Kämpfe. Die SS-Kampfgruppe Wallenstein drängte von Süden, von den Truppenübungsplätzen bei Benešov, in die Stadt, und die Einheimischen errichteten Barrikaden auf den Zufahrtswegen, eine davon an dieser Stelle. Ein Stück weiter nördlich stand die Reitknechtka, ein alter Gutshof aus dem frühen 18. Jahrhundert. Am 5. Mai begannen seine Verteidiger gerade erst, ihn für den Kampf vorzubereiten, doch in den folgenden Tagen wurde er zu einem der wichtigsten Stützpunkte des aufständischen Pankrác. Am 8. Mai, als der Aufstand seinem Ende nahe war, nahmen SS-Männer dreiundzwanzig Verteidiger des Hofes gefangen und führten sie hierher, in die Doudlebská. Sie wurden gezwungen, ihr eigenes Grab auszuheben, und dann getötet. Auf dem Stein steht „Im Mai 1945 wurden an dieser Stelle diese Menschen ermordet“, darunter die Namen der Toten und am Ende „drei unbekannte Rotarmisten“. Es war einer von vielen Morden in diesen wenigen Tagen. Die Prager Polizei zählte später allein in Krč, Pankrác und Michle 173 Ermordete, darunter 49 Frauen.
 
-🎁 Bonus: Neben dem Denkmal wurden zwei Linden und zwölf Pappeln gepflanzt. Unter den Namen auf dem Stein erscheinen vier Familiennamen zweimal: Dzedzik, Kronberg, Pražák und Šrajer. Der Gutshof, den die Männer verteidigten, steht noch, instand gesetzt und heute von einem Automobilclub genutzt, etwa zehn Gehminuten nördlich.`,
+🎁 Bonus: Neben dem Denkmal wurden zwei Linden und zwölf Pappeln gepflanzt. Unter den Namen auf dem Stein erscheint Dzedzik dreimal, Kronberg, Pražák und Šrajer erscheinen je zweimal. Der Gutshof, den die Männer verteidigten, steht noch, instand gesetzt und heute von einem Automobilclub genutzt, etwa zehn Gehminuten nördlich.`,
     },
   },
   {
@@ -50708,6 +50708,244 @@ Am 3. Juni holte die Gestapo etwa zweihundertsechzig Mädchen ab, und jede musst
 🎁 Bonus: Das Denkmal stammt von Lukáš Wagner und wurde am 4. September 2022 enthüllt. Unter der Kugel stehen Spielgeräte mit eingebauten Lenkern und Fahrradsätteln. Die Gedenktafel am Schulgebäude hängt schon seit 2014 dort. Das Schuhgeschäft, von dem sie das Fahrrad holte, lag in derselben Straße. Das Haus steht noch, später war darin eine Drogerie.`,
     },
     wikipediaUrl: 'https://cs.wikipedia.org/wiki/Jind%C5%99i%C5%A1ka_Nov%C3%A1kov%C3%A1',
+  },
+  {
+    // Sources: encyklopedie.praha2.cz (plaque 1030); pametni-desky-v-praze.cz (text of the plaque);
+    // valecnehroby.mo.gov.cz; cs.wikipedia, Letecký útok na Prahu 14. února 1945.
+    slug: 'pametni-deska-obetem-bombardovani-prahy',
+    name: 'Prague Air Raids Memorial Plaque',
+    localizedNames: { cz: 'Pamětní deska obětem leteckého bombardování Prahy', zh: '布拉格空袭遇难者纪念牌', de: 'Gedenktafel für die Opfer der Luftangriffe auf Prag' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 2',
+    quarter: 'Nové Město',
+    coordinates: { lat: 50.07340781036653, lng: 14.41953123789081 },
+    description: {
+      en: `On the wall of the hospital at the southern end of Charles Square, next to the Faust House, hangs a plaque less than a metre high. Its rough, torn frame was forged from bombs that fell on Prague. On it is a steel plate covered with rows of small crosses. There are 701 of them.
+
+Each cross stands for one person killed on 14 February 1945. Shortly after noon that day, American bombers on their way to Dresden lost their course and dropped their load on Prague. It was over in a few minutes. The bombs fell in a long strip from Radlice across the river to Vinohrady, and Charles Square was in the middle of it. Close to this wall was a public shelter where about 120 people had taken cover, most of them women and children. It took a direct hit, and nobody inside survived.
+
+The sculptor Petr Císařovský made the plaque from real bomb fragments, and it was unveiled on 7 May 2015, seventy years after the end of the war. The crosses count the dead of a single day. After the last one stand the words “… and others …”, and the inscription remembers everyone killed in the air raids on Prague in 1944 and 1945. Every year on 14 February people bring flowers here.
+
+🎁 Bonus: At the top of the steel plate is a line by the painter and writer Josef Čapek: “There are no evil truths, but there are evil facts.” He did not live to see the end of the war either. He died in the Bergen-Belsen concentration camp in the spring of 1945.`,
+
+      cz: `Na zdi nemocnice na jižním konci Karlova náměstí, hned vedle Faustova domu, visí deska, která neměří na výšku ani metr. Její drsný, potrhaný rám je vykovaný z bomb, které spadly na Prahu. Na něm je ocelová deska s řadami malých křížků. Je jich 701.
+
+Každý křížek je za jednoho člověka, který zahynul 14. února 1945. Krátce po poledni toho dne ztratily americké bombardéry cestou na Drážďany kurz a shodily svůj náklad na Prahu. Za pár minut bylo po všem. Bomby dopadaly v dlouhém pásu od Radlic přes řeku až na Vinohrady a Karlovo náměstí leželo uprostřed. Nedaleko této zdi byl veřejný kryt, kam se schovalo asi 120 lidí, většinou žen a dětí. Dostal přímý zásah a nikdo uvnitř nepřežil.
+
+Desku vytvořil sochař Petr Císařovský ze skutečných střepin bomb a odhalena byla 7. května 2015, sedmdesát let po konci války. Křížky počítají mrtvé jediného dne. Za posledním stojí „… a další …“ a nápis připomíná všechny, kdo zahynuli při náletech na Prahu v letech 1944 a 1945. Každý rok 14. února sem lidé nosí květiny.
+
+🎁 Bonus: Nahoře na ocelové desce je věta malíře a spisovatele Josefa Čapka: „Není zlých pravd, ale jsou zlé skutečnosti.“ Ani on se konce války nedočkal. Zemřel na jaře 1945 v koncentračním táboře Bergen-Belsen.`,
+
+      zh: `查理广场的南端，浮士德屋旁边，医院的外墙上挂着一块牌子，还不到一米高。粗糙开裂的边框，是用落在布拉格的炸弹锻成的。上面装着一块钢板，刻满了一排排小十字架，一共701个。
+
+每一个十字架，代表1945年2月14日死去的一个人。那天中午刚过，飞往德累斯顿的美国轰炸机偏离了航线，把炸弹扔在了布拉格。前后不过几分钟。炸弹从拉德利采落起，越过河，一直落到维诺赫拉迪，查理广场正好在中间。离这面墙不远，有一个公共防空洞，里面躲着大约120人，多数是女人和孩子。一颗炸弹正中防空洞，里面没有一个人活下来。
+
+牌子是雕塑家彼得·齐萨洛夫斯基用真正的炸弹碎片做的，2015年5月7日揭幕，那时战争已经结束七十年。十字架只数了一天的死者。最后一个十字架后面写着“……还有其他人……”，牌子纪念的，是1944年和1945年布拉格历次空袭中所有的遇难者。每年2月14日，都有人来这里献花。
+
+🎁 彩蛋：钢板的最上面刻着画家、作家约瑟夫·恰佩克的一句话：“没有恶的真理，只有恶的事实。”他也没能等到战争结束。1945年春天，他死在了贝尔根-贝尔森集中营。`,
+
+      de: `An der Wand des Krankenhauses am südlichen Ende des Karlsplatzes, gleich neben dem Fausthaus, hängt eine Tafel, die nicht einmal einen Meter hoch ist. Ihr rauer, zerrissener Rahmen wurde aus Bomben geschmiedet, die auf Prag fielen. Darauf sitzt eine Stahlplatte mit Reihen kleiner Kreuze. Es sind 701.
+
+Jedes Kreuz steht für einen Menschen, der am 14. Februar 1945 getötet wurde. Kurz nach Mittag kamen an diesem Tag amerikanische Bomber auf dem Weg nach Dresden vom Kurs ab und warfen ihre Last über Prag ab. Nach wenigen Minuten war alles vorbei. Die Bomben fielen in einem langen Streifen von Radlice über den Fluss bis nach Vinohrady, und der Karlsplatz lag mittendrin. Nicht weit von dieser Wand gab es einen öffentlichen Schutzraum, in dem etwa 120 Menschen Zuflucht gesucht hatten, die meisten Frauen und Kinder. Er wurde direkt getroffen, und niemand darin überlebte.
+
+Der Bildhauer Petr Císařovský schuf die Tafel aus echten Bombensplittern. Enthüllt wurde sie am 7. Mai 2015, siebzig Jahre nach Kriegsende. Die Kreuze zählen die Toten eines einzigen Tages. Hinter dem letzten steht „… und weitere …“, und die Inschrift erinnert an alle, die 1944 und 1945 bei den Luftangriffen auf Prag ums Leben kamen. Jedes Jahr am 14. Februar werden hier Blumen niedergelegt.
+
+🎁 Bonus: Ganz oben auf der Stahlplatte steht ein Satz des Malers und Schriftstellers Josef Čapek: „Es gibt keine bösen Wahrheiten, aber es gibt böse Tatsachen.“ Auch er erlebte das Kriegsende nicht. Er starb im Frühjahr 1945 im Konzentrationslager Bergen-Belsen.`,
+    },
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Leteck%C3%BD_%C3%BAtok_na_Prahu_14._%C3%BAnora_1945',
+  },
+  {
+    // Sources: cs.wikipedia, Radlice; prehis.cz (22 victims); vets.cz (names on the stone);
+    // osfarkan.cz, February 2014 (the farm, the chapel, both memorials).
+    slug: 'pomnik-obetem-naletu-radlice',
+    name: 'Radlice Air Raid Memorial',
+    localizedNames: { cz: 'Pomník obětem náletu 14. února 1945 (Radlice)', zh: '拉德利采空袭遇难者纪念碑', de: 'Denkmal für die Opfer des Luftangriffs (Radlice)' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 5',
+    quarter: 'Radlice',
+    coordinates: { lat: 50.05899314110247, lng: 14.388326331020371 },
+    description: {
+      en: `A simple stone stands beside the little Chapel of St John of Nepomuk in Radlice. Around it today are offices, a tram terminus and a metro station. In 1945 this was the green of an old village, and the stone carries the names of the people who died here on one winter day.
+
+On 14 February 1945 American bombers mistook Prague for Dresden. They came in from the south-west, and Radlice lay first in their path. The sirens began only when the first bombs were already falling here, so there was no time to reach a cellar. Five houses were left in ruins and nineteen more were badly damaged. At the farmstead called Malá the farmer was killed. Twenty-two people from Radlice lost their lives.
+
+The stone gives their ages too. Three of the names belong to one family: Marie Černická was 78, Božena 77 and Milada 27. Most of old Radlice was later cleared away, and the baroque chapel of 1722 is one of the few things here that saw that day. It was damaged as well, and has since been restored.
+
+🎁 Bonus: Radlice first appears in writing in 1283, and it begins with a kindness. King Wenceslas II, who was still a boy, gave the village and its income to his old nurse, Eliška.`,
+
+      cz: `Vedle malé kaple svatého Jana Nepomuckého v Radlicích stojí prostý kámen. Dnes jsou kolem kanceláře, konečná tramvají a stanice metra. V roce 1945 tu byla náves staré vesnice a kámen nese jména lidí, kteří tu zahynuli během jediného zimního dne.
+
+14. února 1945 si americké bombardéry spletly Prahu s Drážďany. Přilétaly od jihozápadu a Radlice jim ležely v cestě jako první. Sirény se rozezněly, až když tu dopadaly první bomby, a do sklepa už se nedalo doběhnout. Pět domů zůstalo v troskách a dalších devatenáct bylo těžce poškozeno. V usedlosti Malá zahynul hospodář. O život přišlo dvaadvacet lidí z Radlic.
+
+Na kameni je i jejich věk. Tři jména patří jedné rodině: Marii Černické bylo 78 let, Boženě 77 a Miladě 27. Většina starých Radlic později zmizela a barokní kaple z roku 1722 je jednou z mála věcí, které tu ten den pamatují. I ona byla poškozena a později ji opravili.
+
+🎁 Bonus: První písemná zmínka o Radlicích je z roku 1283 a začíná laskavostí. Král Václav II., tehdy ještě chlapec, daroval vesnici i s výnosy své staré chůvě Elišce.`,
+
+      zh: `拉德利采的圣约翰·内波穆克小礼拜堂旁边，立着一块朴素的石碑。如今四周是办公楼、电车终点站和地铁站。1945年，这里还是一个老村子的中心。石碑上，是在同一个冬日里死去的人的名字。
+
+1945年2月14日，美国轰炸机把布拉格当成了德累斯顿。飞机从西南方向飞来，最先经过的就是拉德利采。等警报响起来，第一批炸弹已经落在了这里，来不及往地下室跑了。五栋房子成了废墟，另外十九栋严重受损。在一座叫“小庄”的农庄里，庄主被炸死了。拉德利采一共死了二十二个人。
+
+石碑上还刻着他们的年龄。其中三个名字是一家人：玛丽·切尔尼茨卡78岁，博热娜77岁，米拉达27岁。老拉德利采后来大部分都拆掉了，这座1722年的巴洛克小礼拜堂，是少数见过那一天的东西。它当时也被炸坏了，后来又修好了。
+
+🎁 彩蛋：拉德利采第一次出现在文字里是1283年，开头是一份心意。国王瓦茨拉夫二世那时还是个孩子，他把这个村子连同它的收入，都送给了照顾过自己的保姆埃利什卡。`,
+
+      de: `Neben der kleinen Kapelle des heiligen Johannes von Nepomuk in Radlice steht ein schlichter Stein. Ringsum sind heute Büros, eine Straßenbahn-Endstation und eine Metrostation. 1945 war dies der Anger eines alten Dorfes, und der Stein trägt die Namen der Menschen, die hier an einem einzigen Wintertag starben.
+
+Am 14. Februar 1945 hielten amerikanische Bomber Prag für Dresden. Sie kamen aus Südwesten, und Radlice lag als Erstes auf ihrem Weg. Die Sirenen heulten erst, als hier schon die ersten Bomben fielen, und für den Weg in den Keller blieb keine Zeit. Fünf Häuser lagen in Trümmern, neunzehn weitere waren schwer beschädigt. Auf dem Gehöft Malá kam der Bauer ums Leben. Zweiundzwanzig Menschen aus Radlice starben.
+
+Auf dem Stein steht auch ihr Alter. Drei der Namen gehören zu einer Familie: Marie Černická war 78, Božena 77 und Milada 27 Jahre alt. Das alte Radlice wurde später größtenteils abgerissen, und die barocke Kapelle von 1722 ist eines der wenigen Dinge, die jenen Tag gesehen haben. Auch sie wurde beschädigt und später wiederhergestellt.
+
+🎁 Bonus: Zum ersten Mal erwähnt wird Radlice 1283, und am Anfang steht eine freundliche Geste. König Wenzel II., damals noch ein Junge, schenkte das Dorf samt seinen Einkünften seiner alten Amme Eliška.`,
+    },
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Radlice_(Praha)',
+  },
+  {
+    // Sources: temata.rozhlas.cz (Arno Pařík); encyklopedie.praha2.cz (building 700);
+    // sudekproject.cz; cs.wikipedia, Vinohradská synagoga.
+    slug: 'pametni-deska-vinohradska-synagoga',
+    name: 'Vinohrady Synagogue Memorial Plaque',
+    localizedNames: { cz: 'Pamětní deska Vinohradská synagoga', zh: '维诺赫拉迪犹太会堂纪念牌', de: 'Gedenktafel der Synagoge Vinohrady' },
+    labels: ['monument', 'jewish', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 2',
+    quarter: 'Vinohrady',
+    coordinates: { lat: 50.07444284937705, lng: 14.440411320687467 },
+    description: {
+      en: `Children run past it on their way to class. On a pillar at the entrance to the school on Sázavská Street there is a metal relief of a building with two tall towers and a crack running through it. The largest synagogue in Prague stood on this spot.
+
+It was opened in September 1896, designed by the Viennese architect Wilhelm Stiassny. It had two thousand seats, an organ, coloured marble and a great rose window with a Star of David. Vinohrady was then home to one of the largest Jewish communities in the country. During the occupation the painter Petr Kien taught Jewish children to draw up in the galleries. In the autumn of 1941 services were banned. The benches were taken out, and the hall was filled with furniture from the homes of Jews who had been deported.
+
+On 14 February 1945 an American bomb set the synagogue on fire. The German authorities let the firemen save only the houses next door, and the inside burned out. The walls, the front and both towers were still standing. After the war the Jewish community wanted to build flats here for survivors, with a small synagogue. After the communists took power in 1948 nothing came of it. On 15 June 1951 the ruin was blown up. The school opened ten years later, and the plaque came in February 1995, fifty years after the fire.
+
+🎁 Bonus: The caretaker of the synagogue was Eduard Wohryzek. In 1919 his daughter Julie became engaged to a writer who worked in an insurance office, Franz Kafka. The wedding never took place.`,
+
+      cz: `Děti kolem ní běhají do školy. Na sloupu u vchodu do školy v Sázavské ulici je kovový reliéf budovy se dvěma vysokými věžemi, kterou prochází trhlina. Na tomto místě stála největší synagoga v Praze.
+
+Otevřena byla v září 1896 a navrhl ji vídeňský architekt Wilhelm Stiassny. Měla dva tisíce míst, varhany, barevný mramor a velké růžicové okno s Davidovou hvězdou. Na Vinohradech tehdy žila jedna z největších židovských obcí v zemi. Za okupace tu na galeriích učil malíř Petr Kien židovské děti kreslit. Na podzim 1941 byly bohoslužby zakázány. Lavice odstranili a sál zaplnil nábytek z bytů deportovaných Židů.
+
+14. února 1945 synagogu zapálila americká bomba. Německé úřady dovolily hasičům zachraňovat jen sousední domy a vnitřek vyhořel. Zdi, průčelí i obě věže ale stály dál. Po válce tu chtěla židovská obec postavit byty pro přeživší a malou synagogu. Když se v roce 1948 chopili moci komunisté, z plánu sešlo. 15. června 1951 byla ruina odstřelena. Škola se otevřela o deset let později a deska přibyla v únoru 1995, padesát let po požáru.
+
+🎁 Bonus: Správcem synagogy byl Eduard Wohryzek. Jeho dcera Julie se v roce 1919 zasnoubila se spisovatelem, který pracoval v pojišťovně, s Franzem Kafkou. Ke svatbě nikdy nedošlo.`,
+
+      zh: `孩子们每天从它旁边跑过，去上课。萨扎夫斯卡街这所小学的门口，柱子上有一块金属浮雕，刻的是一座有两座高塔的建筑，中间裂开了一道缝。布拉格最大的犹太会堂，原来就在这里。
+
+会堂1896年9月落成，设计者是维也纳建筑师威廉·斯蒂亚斯尼。它有两千个座位，有管风琴，有彩色大理石，还有一扇嵌着大卫星的大玫瑰窗。那时候，维诺赫拉迪的犹太社区是全国最大的社区之一。占领时期，画家彼得·基恩在楼上的廊台里教犹太孩子画画。1941年秋天，礼拜被禁止了。长椅搬走了，大厅里堆满了家具，都是从被遣送的犹太人家里搬来的。
+
+1945年2月14日，一颗美国炸弹让会堂着了火。德国人只许消防员救旁边的房子，会堂里面全烧光了。可是外墙、正面和两座塔都还立着。战后，犹太社区想在这里给幸存者盖住房，再建一座小会堂。1948年共产党掌权以后，这件事就没有了下文。1951年6月15日，废墟被炸掉了。十年后，学校开学。1995年2月，大火过去整整五十年，这里才有了这块纪念牌。
+
+🎁 彩蛋：会堂的管理员叫爱德华·沃里泽克。1919年，他的女儿尤莉跟一位在保险机构上班的作家订了婚，那个人是弗朗茨·卡夫卡。婚礼最后没有办成。`,
+
+      de: `Kinder laufen auf dem Weg zum Unterricht an ihr vorbei. An einem Pfeiler am Eingang der Schule in der Sázavská-Straße hängt ein Metallrelief, ein Gebäude mit zwei hohen Türmen, durch das ein Riss geht. An dieser Stelle stand die größte Synagoge Prags.
+
+Eröffnet wurde sie im September 1896, entworfen hatte sie der Wiener Architekt Wilhelm Stiassny. Sie hatte zweitausend Plätze, eine Orgel, farbigen Marmor und eine große Fensterrose mit Davidstern. In Vinohrady lebte damals eine der größten jüdischen Gemeinden des Landes. Während der Besatzung brachte der Maler Petr Kien jüdischen Kindern oben auf den Emporen das Zeichnen bei. Im Herbst 1941 wurden die Gottesdienste verboten. Die Bänke kamen hinaus, und der Saal füllte sich mit Möbeln aus den Wohnungen deportierter Juden.
+
+Am 14. Februar 1945 setzte eine amerikanische Bombe die Synagoge in Brand. Die deutschen Behörden erlaubten der Feuerwehr nur, die Nachbarhäuser zu retten, und das Innere brannte aus. Mauern, Fassade und beide Türme standen noch. Nach dem Krieg wollte die jüdische Gemeinde hier Wohnungen für Überlebende und eine kleine Synagoge bauen. Nachdem 1948 die Kommunisten die Macht übernommen hatten, wurde nichts daraus. Am 15. Juni 1951 wurde die Ruine gesprengt. Zehn Jahre später öffnete die Schule, und die Tafel kam im Februar 1995, fünfzig Jahre nach dem Brand.
+
+🎁 Bonus: Verwalter der Synagoge war Eduard Wohryzek. Seine Tochter Julie verlobte sich 1919 mit einem Schriftsteller, der in einer Versicherungsanstalt arbeitete, Franz Kafka. Zur Hochzeit kam es nie.`,
+    },
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Vinohradsk%C3%A1_synagoga',
+  },
+  {
+    // Sources: denik.cz (police report of 16 June 1945, Padevět); vets.cz (inscriptions);
+    // nasregion.cz (the uncle); cs.wikipedia. The number of dead in the cellar differs:
+    // 34 names on the memorial, 35 (Deník), 37 (Museum of the Prague Uprising).
+    slug: 'obeti-6-kvetna',
+    name: 'Obětí 6. května Street',
+    localizedNames: { cz: 'Ulice Obětí 6. května', zh: '5月6日遇难者街', de: 'Straße der Opfer des 6. Mai' },
+    labels: ['street', 'monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 4',
+    quarter: 'Krč',
+    coordinates: { lat: 50.045709615523684, lng: 14.445546387450856 },
+    description: {
+      en: `A short, quiet street a few minutes from the metro. A few plain blocks of flats stand in rows among trees and lawns, with open galleries running along each floor in place of closed corridors. The street is named after a single day, 6 May. In front of one of the buildings, a memorial explains why.
+
+The houses were built in the years 1935–1937 by the architects František Albert Libra and Jiří Kan, and the street was then called Úsobská, after a village near Humpolec. On 6 May 1945, the second day of the Prague Uprising, there was heavy fighting nearby, and the tenants went down to the cellars to be safe. At about half past eight in the evening SS men from the neighbouring school broke in. In the first cellar they killed about thirty-five people, ten of them children. Then they shouted at them to get up. Fourteen-year-old Věra Hájková, who had not been hit, stood up, and they shot her too.
+
+From the house next door they led twenty-two people out into the garden, made them face the wall and opened fire. Sixteen died. The six who survived had fallen in time and pretended to be dead, or were wounded and found later. Nobody was ever punished. After the war the street was given its present name. The memorial at number 2 lists the dead from the cellar, whole families side by side, and Věra is among them. The names of the sixteen are on a plaque at number 4.
+
+🎁 Bonus: One family is alive because of an uncle who could not bear to sit still in the cellar. He talked everyone into going back up to the flat, and shortly afterwards the soldiers came.`,
+
+      cz: `Krátká tichá ulice pár minut od metra. Mezi stromy a trávníky stojí v řadách několik prostých činžovních domů a místo chodeb mají v každém patře otevřené pavlače. Ulice se jmenuje podle jediného dne, 6. května. Proč, to vysvětluje pomník před jedním z domů.
+
+Domy postavili v letech 1935–1937 architekti František Albert Libra a Jiří Kan a ulice se tehdy jmenovala Úsobská, podle obce u Humpolce. 6. května 1945, druhý den Pražského povstání, se v okolí těžce bojovalo a nájemníci sešli do sklepů, aby byli v bezpečí. Kolem půl deváté večer tam vtrhli esesáci z nedaleké školy. V prvním sklepě zabili asi pětatřicet lidí, z toho deset dětí. Pak na ně křičeli, ať vstanou. Čtrnáctiletá Věra Hájková, kterou nezasáhli, vstala a oni zastřelili i ji.
+
+Z vedlejšího domu vyvedli dvaadvacet lidí na zahradu, postavili je čelem ke zdi a začali střílet. Šestnáct jich zemřelo. Šest přeživších včas padlo k zemi a dělalo mrtvé, nebo byli ranění a našli je až později. Nikdo nebyl nikdy potrestán. Po válce dostala ulice dnešní jméno. Na pomníku u čísla 2 jsou jména mrtvých ze sklepa, celé rodiny vedle sebe, a je mezi nimi i Věra. Jména šestnácti obětí ze zahrady nese deska na čísle 4.
+
+🎁 Bonus: Jedna rodina přežila díky strýci, který nevydržel ve sklepě jen tak sedět. Přemluvil všechny, aby se vrátili nahoru do bytu, a krátce nato přišli vojáci.`,
+
+      zh: `这是一条安静的短街，离地铁站几分钟路。几栋朴素的公寓楼排在树木和草坪中间，每一层都没有封闭的走廊，只有露天的外廊。这条街的名字是一个日子：5月6日。其中一栋楼前立着一块纪念碑，写着为什么。
+
+这些楼建于1935到1937年，设计者是建筑师弗兰季谢克·阿尔伯特·利布拉和伊日·坎。那时候，这里叫乌索布斯卡街，名字来自洪波莱茨附近的一个村子。1945年5月6日，布拉格起义的第二天，附近打得很凶，住户们躲进地下室，以为那里安全。晚上八点半左右，党卫军从旁边的学校过来，闯了进去。他们在第一间地下室里杀害了大约三十五个人，十个是孩子。然后他们喊，叫人站起来。十四岁的薇拉·哈伊科娃没有中弹，她站了起来，也被打死了。
+
+他们又从隔壁带出二十二个人，叫他们在花园里面对墙站好，然后开枪。十六个人死了。活下来的六个人，有的及时倒在地上装死，有的受了伤，后来才被人发现。没有一个凶手受到惩罚。战后，这条街改成了今天的名字。2号的纪念碑上刻着地下室里遇难者的名字，一家人挨着一家人，薇拉也在其中。花园里遇害的十六个人，名字刻在4号的纪念牌上。
+
+🎁 彩蛋：有一家人活了下来，因为家里的叔叔在地下室里坐不住。他劝大家回楼上的家里去。没过多久，士兵就来了。`,
+
+      de: `Eine kurze, stille Straße, ein paar Minuten von der Metro entfernt. Zwischen Bäumen und Rasenflächen stehen einige schlichte Wohnhäuser in Reihen, statt geschlossener Flure haben sie auf jedem Stockwerk offene Laubengänge. Die Straße ist nach einem einzigen Tag benannt, dem 6. Mai. Warum, erklärt ein Denkmal vor einem der Häuser.
+
+Die Häuser bauten 1935–1937 die Architekten František Albert Libra und Jiří Kan, und die Straße hieß damals Úsobská, nach einem Dorf bei Humpolec. Am 6. Mai 1945, dem zweiten Tag des Prager Aufstands, wurde in der Nähe schwer gekämpft, und die Mieter gingen in die Keller, um in Sicherheit zu sein. Gegen halb neun Uhr abends drangen SS-Männer aus der benachbarten Schule ein. Im ersten Keller töteten sie etwa fünfunddreißig Menschen, darunter zehn Kinder. Dann schrien sie, man solle aufstehen. Die vierzehnjährige Věra Hájková, die nicht getroffen worden war, stand auf, und sie erschossen auch sie.
+
+Aus dem Nachbarhaus führten sie zweiundzwanzig Menschen in den Garten, stellten sie mit dem Gesicht zur Wand und schossen. Sechzehn starben. Die sechs Überlebenden hatten sich rechtzeitig fallen lassen und tot gestellt oder waren verwundet und wurden erst später gefunden. Bestraft wurde nie jemand. Nach dem Krieg bekam die Straße ihren heutigen Namen. Auf dem Denkmal bei Nummer 2 stehen die Namen der Toten aus dem Keller, ganze Familien nebeneinander, und auch Věra ist darunter. Die Namen der sechzehn trägt eine Tafel an Nummer 4.
+
+🎁 Bonus: Eine Familie verdankt ihr Leben einem Onkel, der es nicht aushielt, untätig im Keller zu sitzen. Er überredete alle, wieder in die Wohnung hinaufzugehen, und kurz darauf kamen die Soldaten.`,
+    },
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Ob%C4%9Bt%C3%AD_6._kv%C4%9Btna',
+  },
+  {
+    // Sources: the inscription from the user's photo (it reads REHULA, without the
+    // hacek that vets.cz gives); vets.cz (Krystof's plaque at the brewery, with his
+    // story from fronta.cz; graves of Cupita and Tikalsky); Prazsky denik
+    // (Papirnik and the brewery); cs.wikipedia, Pivovar Pragovar. Sculptor and
+    // year of the memorial not found. How the other seven died is not known.
+    slug: 'pomnik-padlym-v-kvetnu-1945-michelska',
+    name: 'Memorial to the Fallen of May 1945 (Michelská)',
+    localizedNames: { cz: 'Pomník padlým v květnu 1945 (Michelská)', zh: '1945年5月阵亡者纪念碑（米赫莱街）', de: 'Denkmal für die Gefallenen vom Mai 1945 (Michelská)' },
+    labels: ['monument', 'world-wars'],
+    rarity: 'superior',
+    xpReward: 30,
+    district: 'Praha 4',
+    quarter: 'Krč',
+    coordinates: { lat: 50.03833959306757, lng: 14.45717840339581 },
+    description: {
+      en: `Cars rush past on the Jižní spojka, and hardly anyone stops here. In the grass beside Michelská Street stands a tall grey stele with a piece of cloth falling over its top in heavy folds. Below it are eight names and one sentence: "In May 1945 they fell in these places."
+
+The stone does not say how each of them died. About one of them, the third on the list, we know more. Eduard Kryštof was thirty-two and lived in Budějovická Street in Michle. During the uprising he took a rifle from an SS man. The next day a German woman informed on him, the SS came to search the house, and they found it. Kryštof knew what would happen to the other tenants. He said that he had brought the rifle and that nobody else had known. They led him away. He was found in a muddy pond with a deep wound in his jaw. The others in the house lived.
+
+The hardest fighting in Krč was over the Pragovar brewery nearby, where the Germans had a strong garrison. A fireman, Alois Papírník, went to talk them into giving up. He was badly wounded, but he got their word. Then policemen from Braník stormed the brewery, and the agreement came to nothing.
+
+🎁 Bonus: The brewery is still there, beside the same road, though no beer is made in it any more. After the First World War it belonged to a company called the Brewery of the Czechoslovak Legions. A plaque there also carried Kryštof's name, with the date 6 May 1945.`,
+
+      cz: `Po Jižní spojce se řítí auta a málokdo se tu zastaví. V trávě u Michelské ulice stojí vysoká šedá stéla, přes jejíž vrchol splývá v těžkých záhybech kus látky. Pod ní je osm jmen a jedna věta: „V květnu 1945 padli v těchto místech.“
+
+Jak kdo z nich zemřel, na kameni nestojí. O jednom z nich, třetím v pořadí, víme víc. Eduardu Kryštofovi bylo dvaatřicet a bydlel v Michli v Budějovické ulici. Za povstání vzal esesákovi pušku. Druhý den ho udala jedna Němka, do domu přišla prohlídka a pušku našli. Kryštof věděl, co čeká ostatní nájemníky. Řekl, že pušku přinesl on a že o ní nikdo jiný nevěděl. Odvedli ho. Našli ho v bahnitém rybníčku s hlubokou ranou v čelisti. Ostatní z domu přežili.
+
+Nejvíc se v Krči bojovalo o nedaleký pivovar Pragovar, kde měli Němci silnou posádku. Hasič Alois Papírník je šel přemluvit, aby se vzdali. Byl vážně zraněn, ale jejich slovo dostal. Potom na pivovar zaútočili policisté z Braníka a z dohody nebylo nic.
+
+🎁 Bonus: Pivovar tu stojí dodnes, u téže silnice, pivo se v něm ale už nevaří. Po první světové válce patřil firmě, která se jmenovala Pivovar československých legií. I tam nesla jedna deska Kryštofovo jméno, s datem 6. května 1945.`,
+
+      zh: `南环路上的车一辆接一辆开过去，很少有人在这里停下。米赫莱街旁的草地上立着一座高高的灰色石碑，一块布从碑顶垂下来，褶皱很沉。下面是八个名字和一句话：“1945年5月，他们在这一带阵亡。”
+
+碑上没有写他们各自是怎么死的。其中一个人的事，我们知道得多一些，他的名字排在第三。爱德华·克里什托夫，三十二岁，住在米赫莱的布杰约维采街。起义的时候，他夺了一个党卫军士兵的步枪。第二天，一个德国女人告发了他，党卫军来搜楼，搜出了那支枪。克里什托夫知道，楼里其他人会是什么下场。他说枪是他拿来的，别人都不知道。他们把他带走了。后来，人们在一个满是淤泥的小池塘里找到了他，下巴上有一道很深的伤口。楼里的其他人活了下来。
+
+在克尔奇，打得最凶的地方是附近的普拉戈瓦尔啤酒厂，里面驻着很多德军。消防员阿洛伊斯·帕皮尔尼克走去劝他们投降。他受了重伤，但还是谈成了。接着，布拉尼克的警察向啤酒厂发起强攻，谈好的事就此作废。
+
+🎁 彩蛋：啤酒厂的房子还在，就在这条路边上，只是早已不酿酒了。一战以后，它属于一家名叫“捷克斯洛伐克军团啤酒厂”的公司。那里也有过一块牌子，写着克里什托夫的名字，日期是1945年5月6日。`,
+
+      de: `Auf der Jižní spojka rauschen die Autos vorbei, und kaum jemand hält hier an. Im Gras neben der Michelská-Straße steht eine hohe graue Stele, über deren Spitze ein Stück Stoff in schweren Falten herabfällt. Darunter stehen acht Namen und ein Satz: „Im Mai 1945 fielen sie an diesen Orten.“
+
+Wie jeder von ihnen starb, steht nicht auf dem Stein. Von einem, dem dritten in der Reihe, wissen wir mehr. Eduard Kryštof war zweiunddreißig und wohnte in der Budějovická-Straße in Michle. Während des Aufstands nahm er einem SS-Mann das Gewehr ab. Am nächsten Tag zeigte ihn eine Deutsche an, das Haus wurde durchsucht und das Gewehr gefunden. Kryštof wusste, was den anderen Mietern drohte. Er sagte, er habe das Gewehr mitgebracht und niemand sonst habe davon gewusst. Sie führten ihn ab. Man fand ihn in einem schlammigen Teich, mit einer tiefen Wunde am Kiefer. Die anderen im Haus blieben am Leben.
+
+Am heftigsten wurde in Krč um die nahe Brauerei Pragovar gekämpft, in der eine starke deutsche Besatzung lag. Der Feuerwehrmann Alois Papírník ging hin, um sie zur Aufgabe zu überreden. Er wurde schwer verwundet, bekam aber ihr Wort. Dann stürmten Polizisten aus Braník die Brauerei, und aus der Vereinbarung wurde nichts.
+
+🎁 Bonus: Die Brauerei steht noch, an derselben Straße, nur Bier wird dort längst nicht mehr gebraut. Nach dem Ersten Weltkrieg gehörte sie einer Firma namens Brauerei der Tschechoslowakischen Legionen. Auch dort trug eine Tafel Kryštofs Namen, mit dem Datum 6. Mai 1945.`,
+    },
   },
 ];
 async function run() {

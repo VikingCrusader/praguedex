@@ -60341,12 +60341,12 @@ export const historyEvents = [
         }
       },
       {
-        "slug": "vitkov",
+        "slug": "zizkov",
         "relation": {
-          "en": "Žižkov: the sixth largest city in the Czech lands, named after the victor of this hill.",
-          "cz": "Žižkov: šesté největší město v českých zemích, pojmenované po vítězi z tohoto kopce.",
-          "zh": "日什科夫：捷克地区第六大城市，名字来自这座山上的胜利者。",
-          "de": "Žižkov: die sechstgrößte Stadt der böhmischen Länder, benannt nach dem Sieger von diesem Berg."
+          "en": "Žižkov: the sixth largest city in the Czech lands, named after Jan Žižka, the victor on Vítkov hill.",
+          "cz": "Žižkov: šesté největší město v českých zemích, pojmenované po Janu Žižkovi, vítězi z Vítkova.",
+          "zh": "日什科夫：捷克地区第六大城市，名字来自维特科夫山上的胜利者扬·杰式卡。",
+          "de": "Žižkov: die sechstgrößte Stadt der böhmischen Länder, benannt nach Jan Žižka, dem Sieger vom Vítkov."
         }
       },
       {
@@ -71930,6 +71930,1041 @@ export const historyEvents = [
             "de": "Helga Hošková-Weissová erzählt ihre Geschichte (auf Tschechisch)"
           },
           "url": "https://www.pametnaroda.cz/cs/hoskova-weissova-helga-20140319-0"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "it-was-windy-that-day-1945",
+    "images": [
+      "/history/it-was-windy-that-day-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "艾玛乌斯修道院着火了，一对情侣拉着手跑向防空洞，防空员在门口催大家快下去。地窖里，一个孩子在妈妈怀里哭。修士们看不到这一幕，纳粹1941年就把他们赶走了。",
+        "en": "Emmaus Monastery is burning. A young couple run for the shelter hand in hand, and a warden hurries people down the stairs. In the cellar a child cries in his mother’s arms. The monks are not there to see it: the Nazis drove them out in 1941.",
+        "cz": "Emauzský klášter hoří. Mladý pár běží ruku v ruce do krytu a muž z protiletecké ochrany posílá lidi po schodech dolů. Ve sklepě pláče dítě mamince v náručí. Mniši to nevidí, nacisté je vyhnali už v roce 1941.",
+        "de": "Das Emmauskloster brennt. Ein junges Paar läuft Hand in Hand zum Schutzraum, ein Luftschutzwart schickt die Leute die Treppe hinunter. Im Keller weint ein Kind in den Armen seiner Mutter. Die Mönche sehen es nicht mehr: Die Nazis hatten sie schon 1941 vertrieben."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.12,
+    "year": {
+      "en": "14 February 1945",
+      "cz": "14. února 1945",
+      "zh": "1945年2月14日",
+      "de": "14. Februar 1945"
+    },
+    "title": {
+      "en": "It Was Windy That Day",
+      "cz": "Ten den foukal vítr",
+      "zh": "那天风很大",
+      "de": "An dem Tag war es windig"
+    },
+    "hookLine": {
+      "en": "The wind took a woman’s hat by the river in Prague. High above the clouds, it was also blowing sixty bombers off course.",
+      "cz": "Vítr vzal v Praze u řeky jedné paní klobouk. Vysoko nad mraky snášel z kurzu šedesát bombardérů.",
+      "zh": "在布拉格的河边，风吹掉了一位妈妈的帽子。在云层上面，风也吹偏了六十架轰炸机。",
+      "de": "In Prag nahm der Wind am Fluss einer Frau den Hut. Hoch über den Wolken trieb er sechzig Bomber vom Kurs ab."
+    },
+    "summary": {
+      "zh": "1944年9月，盟军把几万名伞兵送到荷兰，要一口气抢下九座桥，好跨过莱茵河。最后一座没有抢到。到了第二年2月，他们还在往莱茵河边打。\n\n东边快得多。1月27日，红军走进了[[link:every-evening-at-seven-1944]]奥斯维辛[[/link]]，里面还剩下大约七千个活着的人。1月31日，朱可夫元帅的部队踩着冰走过奥得河，离柏林只剩七十公里。[[b]]德国撑不了多久了，谁都看得出来。[[/b]]\n\n2月初，美国、英国和苏联的首脑在雅尔塔开会，商量战后的欧洲。捷克斯洛伐克没有收到邀请。[[link:peace-for-our-time-1938]]这种会[[/link]]，它不是第一次缺席了。\n\n布拉格在等，日子照过。那年冬天煤不够，学校停了课。维诺赫拉迪有一所中学，从圣诞节起，学生只在星期三上午去一趟，领作业。\n\n防空警报倒是常响，有时一天好几次。飞机每次都从头顶过去，炸的是德国。很多人懒得再下地下室，还有人爬上屋顶去看。飞机撒下亮闪闪的锡纸条，那是用来骗德国雷达的，[[b]]下面有人却以为，飞行员在跟他们打招呼。[[/b]]\n\n2月14日又是星期三，风很大。一位妈妈带着三岁的儿子出门散步，风把她的帽子吹掉了。她走进河边的一栋公寓，那种老房子的门厅里都有镜子。她对着镜子梳好头，戴正帽子，回家了。\n\n[[b]]刚到家，炸弹就落了下来。那栋公寓塌了。[[/b]]\n\n这些炸弹，本来是要扔在德累斯顿的。\n\n前一天夜里，七百多架英国轰炸机分两批飞到德累斯顿，把市中心烧成一片火海。那几天的轰炸，炸死了两万多人。犹太学者维克多·克伦佩雷尔就住在城里，衣服上缝着[[link:princesses-with-a-golden-star-1941]]那颗星星[[/link]]。他后来写道：\n\n[[quote:0]]\n\n布拉格的大部分消防员，也被派去那边救火了。\n\n14日白天，轮到美国人。几百架轰炸机从英国起飞，其中一队被大风越吹越偏，领队的雷达又坏了。领航员从云缝里看见一座城，以为是茨维考，其实是比尔森。从茨维考往前飞九十公里，是德累斯顿。从比尔森往前飞差不多远，是布拉格。[[b]]两座城，中间都有一条河。[[/b]]\n\n也有人发现不对。领航员农齐奥·阿达博算出了位置，报告给领队，没有人理会。\n\n[[quote:1]]\n\n布拉格的警报响得太晚，五分钟后，第一批炸弹就到了。六十二架飞机，一百五十吨炸弹，前后不过几分钟，从拉德利采炸过帕拉茨基大桥，经过查理广场，一直炸到维诺赫拉迪。\n\n查理广场的防空洞里挤满了人，许多是带孩子出来散步的母亲。一颗炸弹正中防空洞，一百多人死在里面。\n\n画家约瑟夫·拉达给好兵帅克画过像。他的女儿埃娃十六岁，刚上完钢琴课，走在回家的路上。三天以后，父亲在圣依纳爵教堂找到了她。教堂的地上，躺满了死去的人。\n\n维诺赫拉迪的犹太会堂也着了火，那是布拉格最大的一座。德国人只许消防员救旁边的房子。\n\n艾玛乌斯修道院烧了好几天。电台记者约瑟夫·钦齐布斯走在街上，对着话筒说：\n\n[[quote:2]]\n\n[[b]]七百零一人死去，一万一千人没有了家。[[/b]]维诺赫拉迪有一间地下室埋着二十三个人，过了二十多年才被挖出来。\n\n六年前，戈林用轰炸布拉格[[link:five-to-four-1939]]吓唬过哈卡[[/link]]。现在炸弹真的来了，扔下它们的，却是大家盼了六年的盟军。报纸马上大骂“恐怖袭击”。占领者办了两场追悼会，捷克死者在圣卢德米拉教堂前，德国死者在鲁道夫音乐厅前。\n\n大多数飞行员回到基地，才知道炸错了城。美军的报纸说，他们那天投的是传单。飞行员比尔·科斯坦佐记得很清楚：\n\n[[quote:3]]\n\n3月25日，美国飞机又来了，这一次是冲着[[link:work-slowly-1941]]造坦克的工厂[[/link]]来的。警报一响，人们马上往地下室跑。\n\n战后，河边那个街角的房子没有了，地一空就是将近半个世纪。艾玛乌斯修道院有了新的弧形尖顶，维诺赫拉迪的犹太会堂却再也没有重建，那里现在是一所小学。从前来这里祈祷的人，十有八九[[link:every-evening-at-seven-1944]]没能从集中营回来[[/link]]。\n\n2000年，那支轰炸机大队的四名老兵来到艾玛乌斯修道院，向布拉格道歉。院长说，不用道歉。然后他眨了眨眼睛，又问了一句：\n\n[[quote:4]]",
+      "en": "In September 1944 the Allies sent tens of thousands of airborne troops to the Netherlands to seize nine bridges in one go and get across the Rhine. They did not get the last one. By February they were still fighting their way towards the river.\n\nIn the east things moved much faster. On 27 January the Red Army walked into [[link:every-evening-at-seven-1944]]Auschwitz[[/link]], where about seven thousand people were still alive. On 31 January Marshal Zhukov’s troops walked over the ice of the Oder, seventy kilometres from Berlin. [[b]]Germany could not last much longer. Anyone could see that.[[/b]]\n\nAt the beginning of February the leaders of the United States, Britain and the Soviet Union met at Yalta to talk about Europe after the war. Czechoslovakia was not invited. It was not the first time it had missed [[link:peace-for-our-time-1938]]a meeting like that[[/link]].\n\nPrague waited, and life went on. There was not enough coal that winter, and the schools were closed. At one grammar school in Vinohrady the pupils had come in only on Wednesday mornings since Christmas, to collect their homework.\n\nThe air-raid sirens, on the other hand, went often, sometimes several times a day. The planes always flew on over the city to bomb Germany. Many people no longer bothered with the cellar, and some climbed on the roof to watch. The planes dropped shiny strips of tinfoil to fool the German radar. [[b]]Some of the people below thought the airmen were saying hello.[[/b]]\n\n14 February was a Wednesday too, and it was windy. A mother was out for a walk with her three-year-old son when the wind took her hat. She went into an apartment house by the river, because those old houses have mirrors in the hall. She combed her hair, put her hat on straight and went home.\n\n[[b]]She had only just got there when the bombs fell. The house with the mirror came down.[[/b]]\n\nThose bombs had been meant for Dresden.\n\nThe night before, more than seven hundred British bombers had flown to Dresden in two waves and turned the centre of the city into a sea of fire. The raids of those days killed more than twenty thousand people. The Jewish scholar Victor Klemperer was living in the city, with [[link:princesses-with-a-golden-star-1941]]the star[[/link]] sewn to his coat. He later wrote:\n\n[[quote:0]]\n\nMost of Prague’s firemen had been sent there too, to help put out the fires.\n\nOn the 14th, by day, it was the Americans’ turn. Hundreds of bombers took off from England. One group of them was blown further and further off course, and then the leader’s radar failed. Through a gap in the clouds the navigator saw a town and took it for Zwickau. It was Plzeň. Ninety kilometres on from Zwickau lies Dresden. About as far on from Plzeň lies Prague. [[b]]Both cities have a river running through them.[[/b]]\n\nSome of the airmen noticed that something was wrong. The navigator Nunzio Addabbo worked out where they were and had it reported to the lead plane. Nothing was done.\n\n[[quote:1]]\n\nIn Prague the sirens went too late, five minutes before the first bombs. Sixty-two planes dropped a hundred and fifty tons in a few minutes, from Radlice across Palacký Bridge and Charles Square all the way to Vinohrady.\n\nThe shelter on Charles Square was packed, many of the people in it mothers who had been out with their children. A bomb hit it directly. More than a hundred people died inside.\n\nThe painter Josef Lada was the man who drew the good soldier Švejk. His daughter Eva was sixteen and on her way home from a piano lesson. Three days later her father found her in the Church of St Ignatius, among the dead who had been laid out on the floor.\n\nThe synagogue in Vinohrady caught fire too, the largest in Prague. The Germans let the firemen save only the houses next door.\n\nEmmaus Monastery burned for days. The radio reporter Josef Cincibus walked through the streets with his microphone:\n\n[[quote:2]]\n\n[[b]]Seven hundred and one people were dead, and eleven thousand had no home.[[/b]] Twenty-three people lay buried in a cellar in Vinohrady and were not found for more than twenty years.\n\nSix years earlier Göring had [[link:five-to-four-1939]]frightened Hácha[[/link]] with the bombing of Prague. Now the bombs had really come, and they had been dropped by the Allies, for whom people had been waiting all those six years. The newspapers at once raged about a “terror raid”. The occupiers held two ceremonies for the dead, one for the Czechs outside St Ludmila’s and one for the Germans outside the Rudolfinum.\n\nMost of the airmen learned only back at base that they had bombed the wrong city. The American forces’ newspaper wrote that they had dropped leaflets that day. The pilot Bill Costanzo remembered it well:\n\n[[quote:3]]\n\nOn 25 March American planes came again, and this time they meant it: they were after [[link:work-slowly-1941]]the factories that built tanks[[/link]]. When the sirens went, people ran straight for the cellars.\n\nAfter the war one corner by the river had lost its house, and the plot stayed empty for almost half a century. Emmaus was given new, curving spires. The synagogue in Vinohrady was never rebuilt, and a primary school stands there now. Most of the people who used to pray there [[link:every-evening-at-seven-1944]]had not come back from the camps[[/link]].\n\nIn 2000 four veterans of that bomb group came to Emmaus Monastery to apologise to Prague. There was no need to apologise, the prior said. Then, with a twinkle in his eye, he asked:\n\n[[quote:4]]",
+      "cz": "V září 1944 poslali Spojenci do Nizozemska desítky tisíc výsadkářů, aby naráz obsadili devět mostů a dostali se přes Rýn. Ten poslední nezískali. V únoru se k řece pořád ještě probíjeli.\n\nNa východě to šlo mnohem rychleji. 27. ledna vstoupila Rudá armáda do [[link:every-evening-at-seven-1944]]Osvětimi[[/link]], kde bylo naživu už jen asi sedm tisíc lidí. 31. ledna přešli vojáci maršála Žukova po ledu Odru a do Berlína jim zbývalo sedmdesát kilometrů. [[b]]Německo už dlouho nevydrží, to viděl každý.[[/b]]\n\nZačátkem února se v Jaltě sešli nejvyšší představitelé Spojených států, Británie a Sovětského svazu, aby se domluvili na poválečné Evropě. Československo nikdo nepozval. Na [[link:peace-for-our-time-1938]]takové schůzce[[/link]] nechybělo poprvé.\n\nPraha čekala a žilo se dál. Uhlí ten rok v zimě nestačilo a ve školách se neučilo. Na jedno vinohradské gymnázium chodili studenti od Vánoc jen ve středu dopoledne, pro úkoly.\n\nZato sirény houkaly často, někdy i několikrát denně. Letadla pokaždé jen přeletěla a bombardovala Německo. Spoustě lidí se už do sklepa nechtělo a někteří si vylezli na střechu, aby lépe viděli. Z letadel padaly lesklé staniolové proužky, které měly zmást německé radary. [[b]]Někdo dole si myslel, že ho letci zdraví.[[/b]]\n\n14. února byla zase středa a foukal silný vítr. Jedna maminka šla s tříletým synem na procházku a vítr jí vzal klobouk. Vešla do činžáku u řeky, protože v takových starých domech bývají v průjezdu zrcadla. Učesala se, nasadila si klobouk a šla domů.\n\n[[b]]Sotva došla, začaly padat bomby. Ten dům se zřítil.[[/b]]\n\nTy bomby byly určené Drážďanům.\n\nPředchozí noc na Drážďany ve dvou vlnách zaútočilo přes sedm set britských bombardérů a střed města se proměnil v moře ohně. Nálety těch dní zabily přes dvacet tisíc lidí. Ve městě žil i židovský učenec Victor Klemperer, na kabátě měl přišitou [[link:princesses-with-a-golden-star-1941]]hvězdu[[/link]]. Později napsal:\n\n[[quote:0]]\n\nHasit tam poslali i většinu pražských hasičů.\n\nČtrnáctého ve dne byli na řadě Američané. Z Anglie vzlétly stovky bombardérů. Jednu skupinu vítr snášel čím dál víc z kurzu a vedoucímu letadlu k tomu vypověděl radar. Navigátor zahlédl mezi mraky město a měl ho za Zwickau. Byla to Plzeň. Devadesát kilometrů za Zwickau leží Drážďany. Zhruba stejně daleko za Plzní leží Praha. [[b]]Oběma městy protéká řeka.[[/b]]\n\nNěkteří letci poznali, že něco nesedí. Navigátor Nunzio Addabbo spočítal, kde jsou, a dal to hlásit vedoucímu letadlu. Nic se nestalo.\n\n[[quote:1]]\n\nV Praze začaly sirény houkat pozdě, pět minut před prvními bombami. Dvaašedesát letadel shodilo za pár minut sto padesát tun pum, od Radlic přes Palackého most a Karlovo náměstí až na Vinohrady.\n\nKryt na Karlově náměstí byl plný lidí, hodně z nich byly matky, které šly s dětmi na procházku. Dostal přímý zásah. Zahynulo v něm přes sto lidí.\n\nMalíř Josef Lada dal podobu dobrému vojáku Švejkovi. Jeho dceři Evě bylo šestnáct a vracela se z hodiny klavíru. Po třech dnech ji otec našel v kostele svatého Ignáce mezi mrtvými, které tam uložili na podlahu.\n\nHořela i vinohradská synagoga, největší v Praze. Němci dovolili hasičům zachraňovat jen sousední domy.\n\nEmauzský klášter hořel několik dní. Rozhlasový reportér Josef Cincibus procházel ulicemi s mikrofonem:\n\n[[quote:2]]\n\n[[b]]Sedm set jedna mrtvých, jedenáct tisíc lidí bez domova.[[/b]] Třiadvacet lidí zůstalo zasypaných ve sklepě na Vinohradech a našli je až po více než dvaceti letech.\n\nPřed šesti lety Göring bombardováním Prahy [[link:five-to-four-1939]]vyděsil Háchu[[/link]]. Teď bomby opravdu přišly a shodili je Spojenci, na které lidé celých těch šest let čekali. Noviny hned spustily o „teroristickém náletu“. Okupanti uspořádali dvě tryzny, za české mrtvé u kostela svaté Ludmily a za německé před Rudolfinem.\n\nVětšina letců se až na základně dozvěděla, že bombardovali jiné město. Noviny americké armády napsaly, že ten den shazovali letáky. Pilot Bill Costanzo si to pamatoval dobře:\n\n[[quote:3]]\n\n25. března přiletěli Američané znovu a tentokrát to byl záměr: šlo jim o [[link:work-slowly-1941]]továrny, kde se vyráběly tanky[[/link]]. Jakmile zahoukaly sirény, lidé běželi rovnou do sklepa.\n\nPo válce chyběl na jednom nároží u řeky dům a místo zůstalo prázdné skoro půl století. Emauzy dostaly nové, prohnuté věže. Vinohradskou synagogu už nikdo nepostavil, na jejím místě je dnes základní škola. Většina lidí, kteří se v ní modlívali, [[link:every-evening-at-seven-1944]]se z táborů nevrátila[[/link]].\n\nV roce 2000 přijeli do Emauzského kláštera čtyři veteráni té bombardovací skupiny, aby se Praze omluvili. Není třeba se omlouvat, řekl jim převor. Pak mu zajiskřilo v očích a zeptal se:\n\n[[quote:4]]",
+      "de": "Im September 1944 schickten die Alliierten Zehntausende Luftlandesoldaten in die Niederlande. Sie sollten auf einen Schlag neun Brücken nehmen und den Weg über den Rhein öffnen. Die letzte bekamen sie nicht. Im Februar kämpften sie sich noch immer an den Fluss heran.\n\nIm Osten ging es viel schneller. Am 27. Januar betrat die Rote Armee [[link:every-evening-at-seven-1944]]Auschwitz[[/link]], wo noch etwa siebentausend Menschen am Leben waren. Am 31. Januar gingen Marschall Schukows Soldaten über das Eis der Oder, siebzig Kilometer vor Berlin. [[b]]Lange hielt Deutschland nicht mehr durch, das sah jeder.[[/b]]\n\nAnfang Februar trafen sich in Jalta die Staats- und Regierungschefs der USA, Großbritanniens und der Sowjetunion, um über Europa nach dem Krieg zu sprechen. Die Tschechoslowakei war nicht eingeladen. Es war nicht das erste Mal, dass sie bei [[link:peace-for-our-time-1938]]so einem Treffen[[/link]] fehlte.\n\nPrag wartete, und das Leben ging weiter. In diesem Winter fehlte es an Kohle, und in den Schulen fiel der Unterricht aus. In ein Gymnasium in Vinohrady kamen die Schüler seit Weihnachten nur noch am Mittwochvormittag, um ihre Aufgaben abzuholen.\n\nDie Sirenen dagegen heulten oft, manchmal mehrmals am Tag. Jedes Mal flogen die Flugzeuge weiter und bombardierten Deutschland. Viele gingen gar nicht mehr in den Keller, manche stiegen aufs Dach, um besser zu sehen. Aus den Flugzeugen fielen glänzende Stanniolstreifen, die das deutsche Radar täuschen sollten. [[b]]Mancher da unten hielt sie für einen Gruß der Flieger.[[/b]]\n\nAuch der 14. Februar war ein Mittwoch, und es war windig. Eine Mutter ging mit ihrem dreijährigen Sohn spazieren, da nahm ihr der Wind den Hut. Sie trat in ein Mietshaus am Fluss, denn in solchen alten Häusern hängen Spiegel im Flur. Sie kämmte sich, setzte den Hut wieder auf und ging nach Hause.\n\n[[b]]Kaum war sie dort, fielen die Bomben. Das Haus mit dem Spiegel stürzte ein.[[/b]]\n\nDiese Bomben waren für Dresden bestimmt.\n\nIn der Nacht zuvor hatten mehr als siebenhundert britische Bomber Dresden in zwei Wellen angegriffen und die Innenstadt in ein Flammenmeer verwandelt. Die Angriffe dieser Tage töteten mehr als zwanzigtausend Menschen. In der Stadt lebte auch der jüdische Gelehrte Victor Klemperer, [[link:princesses-with-a-golden-star-1941]]den Stern[[/link]] am Mantel. Später schrieb er:\n\n[[quote:0]]\n\nAuch die meisten Prager Feuerwehrleute hatte man dorthin zum Löschen geschickt.\n\nAm 14. waren bei Tag die Amerikaner an der Reihe. Hunderte Bomber starteten in England. Eine Gruppe wurde vom Wind immer weiter vom Kurs abgetrieben, und dann fiel beim Führungsflugzeug das Radar aus. Durch eine Wolkenlücke sah der Navigator eine Stadt und hielt sie für Zwickau. Es war Pilsen. Neunzig Kilometer hinter Zwickau liegt Dresden. Etwa ebenso weit hinter Pilsen liegt Prag. [[b]]Durch beide Städte fließt ein Fluss.[[/b]]\n\nEinige merkten, dass etwas nicht stimmte. Der Navigator Nunzio Addabbo berechnete, wo sie waren, und ließ es dem Führungsflugzeug melden. Nichts geschah.\n\n[[quote:1]]\n\nIn Prag heulten die Sirenen zu spät, fünf Minuten vor den ersten Bomben. Zweiundsechzig Flugzeuge warfen in wenigen Minuten hundertfünfzig Tonnen ab, von Radlice über die Palacký-Brücke und den Karlsplatz bis nach Vinohrady.\n\nDer Schutzraum auf dem Karlsplatz war überfüllt, viele darin waren Mütter, die mit ihren Kindern spazieren gegangen waren. Er wurde direkt getroffen. Mehr als hundert Menschen starben darin.\n\nDer Maler Josef Lada hatte dem braven Soldaten Schwejk sein Gesicht gegeben. Seine Tochter Eva war sechzehn und kam gerade von der Klavierstunde. Drei Tage später fand ihr Vater sie in der Kirche St. Ignatius unter den Toten, die man dort auf den Boden gelegt hatte.\n\nAuch die Synagoge in Vinohrady brannte, die größte in Prag. Die Deutschen ließen die Feuerwehr nur die Nachbarhäuser retten.\n\nDas Emmauskloster brannte mehrere Tage lang. Der Rundfunkreporter Josef Cincibus ging mit dem Mikrofon durch die Straßen:\n\n[[quote:2]]\n\n[[b]]Siebenhunderteins Menschen waren tot, elftausend hatten kein Zuhause mehr.[[/b]] Dreiundzwanzig Menschen lagen verschüttet in einem Keller in Vinohrady und wurden erst nach mehr als zwanzig Jahren gefunden.\n\nSechs Jahre zuvor hatte Göring mit der Bombardierung Prags [[link:five-to-four-1939]]Hácha eingeschüchtert[[/link]]. Jetzt waren die Bomben wirklich gekommen, und abgeworfen hatten sie die Alliierten, auf die man all die sechs Jahre gewartet hatte. Die Zeitungen wetterten sofort über einen „Terrorangriff“. Die Besatzer hielten zwei Trauerfeiern ab, für die tschechischen Toten vor der Ludmilakirche, für die deutschen vor dem Rudolfinum.\n\nDie meisten Flieger erfuhren erst auf dem Stützpunkt, dass sie die falsche Stadt bombardiert hatten. Die Zeitung der US-Streitkräfte schrieb, sie hätten an diesem Tag Flugblätter abgeworfen. Der Pilot Bill Costanzo erinnerte sich gut:\n\n[[quote:3]]\n\nAm 25. März kamen die Amerikaner wieder, und diesmal war es Absicht: Sie hatten es auf [[link:work-slowly-1941]]die Panzerfabriken[[/link]] abgesehen. Als die Sirenen heulten, liefen die Leute sofort in den Keller.\n\nNach dem Krieg fehlte an einer Ecke am Fluss das Haus, und das Grundstück blieb fast ein halbes Jahrhundert leer. Das Emmauskloster bekam neue, geschwungene Türme. Die Synagoge in Vinohrady wurde nie wieder aufgebaut, heute steht dort eine Grundschule. Die meisten, die dort gebetet hatten, [[link:every-evening-at-seven-1944]]waren nicht aus den Lagern zurückgekehrt[[/link]].\n\nIm Jahr 2000 kamen vier Veteranen dieser Bombergruppe ins Emmauskloster, um sich bei Prag zu entschuldigen. Sie brauchten sich nicht zu entschuldigen, sagte der Prior. Dann fragte er mit einem Zwinkern:\n\n[[quote:4]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The same firestorm swept Jew and Christian to their deaths; but for those of the seventy or so wearers of the star whom this night spared, it meant salvation, for in the general chaos they could escape the Gestapo.",
+          "cz": "Tatáž ohnivá bouře strhla do smrti žida i křesťana; koho však z asi sedmdesáti nositelů hvězdy tato noc ušetřila, pro toho znamenala záchranu, protože ve všeobecném chaosu mohl uniknout gestapu.",
+          "zh": "同一场火焰风暴，把犹太人和基督徒一起卷进了死亡。可是，那七十来个戴星星的人里，谁熬过了这一夜，谁就得救了，因为在一片混乱里，他可以逃脱盖世太保。",
+          "de": "Derselbe Feuersturm riß Jud und Christ in den Tod; wen aber von den etwa 70 Sternträgern diese Nacht verschonte, dem bedeutete sie Errettung, denn im allgemeinen Chaos konnte er der Gestapo entkommen."
+        },
+        "attribution": {
+          "en": "Victor Klemperer, LTI, 1947",
+          "cz": "Victor Klemperer, LTI, 1947",
+          "zh": "维克多·克伦佩雷尔，《第三帝国的语言》，1947年",
+          "de": "Victor Klemperer, LTI, 1947"
+        }
+      },
+      {
+        "text": {
+          "en": "I also knew we were being blown off course to Dresden. Unfortunately, we were not the lead aircraft that day and had to play “follow the leader”.",
+          "cz": "Věděl jsem také, že nás to na cestě do Drážďan snáší z kurzu. Bohužel jsme ten den nebyli vedoucí letadlo a museli jsme si hrát na „všichni za vedoucím“.",
+          "zh": "我也知道，我们飞往德累斯顿的航线被风吹偏了。可惜那天我们不是领队的飞机，只能玩“跟着队长走”。",
+          "de": "Ich wusste auch, dass wir auf dem Weg nach Dresden vom Kurs abgetrieben wurden. Leider waren wir an diesem Tag nicht das Führungsflugzeug und mussten „dem Anführer nach“ spielen."
+        },
+        "attribution": {
+          "en": "Nunzio Addabbo, navigator, 398th Bomb Group, published 2005",
+          "cz": "Nunzio Addabbo, navigátor 398. bombardovací skupiny, vyšlo 2005",
+          "zh": "农齐奥·阿达博，第398轰炸机大队领航员，2005年刊出",
+          "de": "Nunzio Addabbo, Navigator der 398. Bombergruppe, veröffentlicht 2005"
+        }
+      },
+      {
+        "text": {
+          "en": "I walk through the streets. I look at the bare walls standing up, and through the empty windows I look at the sky. I comfort a man whose child is still under the burning rubble.",
+          "cz": "Jdu ulicemi. Dívám se, jak vzhůru trčí holé zdi, a dívám se prázdnými okny do nebe. Těším člověka, jemuž zůstalo pod hořícími troskami dítě.",
+          "zh": "我走过一条条街。我看着光秃秃的墙竖在那里，透过空空的窗户看见天空。我在安慰一个人，他的孩子还在燃烧的废墟下面。",
+          "de": "Ich gehe durch die Straßen. Ich sehe die kahlen Mauern aufragen, und durch die leeren Fenster sehe ich in den Himmel. Ich tröste einen Menschen, dessen Kind unter den brennenden Trümmern geblieben ist."
+        },
+        "attribution": {
+          "en": "Josef Cincibus, radio report, February 1945",
+          "cz": "Josef Cincibus, rozhlasová reportáž, únor 1945",
+          "zh": "约瑟夫·钦齐布斯，电台报道，1945年2月",
+          "de": "Josef Cincibus, Rundfunkreportage, Februar 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "Those were sure “heavy 500 pound leaflets” to my recollection!",
+          "cz": "Pokud si vzpomínám, byly to tedy pořádně „těžké, pětisetlibrové letáky“!",
+          "zh": "照我的记忆，那可真是“五百磅重的传单”！",
+          "de": "Soweit ich mich erinnere, waren das aber „schwere 500-Pfund-Flugblätter“!"
+        },
+        "attribution": {
+          "en": "Bill Costanzo, pilot, 398th Bomb Group, published 2005",
+          "cz": "Bill Costanzo, pilot 398. bombardovací skupiny, vyšlo 2005",
+          "zh": "比尔·科斯坦佐，第398轰炸机大队飞行员，2005年刊出",
+          "de": "Bill Costanzo, Pilot der 398. Bombergruppe, veröffentlicht 2005"
+        }
+      },
+      {
+        "text": {
+          "en": "But why us?",
+          "cz": "Ale proč zrovna my?",
+          "zh": "可为什么是我们？",
+          "de": "Aber warum wir?"
+        },
+        "attribution": {
+          "en": "The prior of Emmaus Monastery, 2000",
+          "cz": "Převor Emauzského kláštera, 2000",
+          "zh": "艾玛乌斯修道院院长，2000年",
+          "de": "Der Prior des Emmausklosters, 2000"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "emmaus-monastery-1782494564055",
+        "relation": {
+          "en": "It burned for days, and here the veterans came to apologise",
+          "cz": "Hořel několik dní a sem se přijeli veteráni omluvit",
+          "zh": "它烧了好几天，老兵们后来到这里道歉",
+          "de": "Es brannte tagelang, und hierher kamen die Veteranen, um sich zu entschuldigen"
+        }
+      },
+      {
+        "slug": "dancing-house",
+        "relation": {
+          "en": "The house on this corner was bombed, and the plot stayed empty for almost half a century",
+          "cz": "Dům na tomhle nároží zničily bomby a místo zůstalo skoro půl století prázdné",
+          "zh": "这个街角的房子被炸毁，空了将近半个世纪",
+          "de": "Das Haus an dieser Ecke wurde zerbombt, und das Grundstück blieb fast ein halbes Jahrhundert leer"
+        }
+      },
+      {
+        "slug": "pomnik-obetem-naletu-radlice",
+        "relation": {
+          "en": "The first bombs fell here, and 22 people died",
+          "cz": "Tady dopadly první bomby a zahynulo 22 lidí",
+          "zh": "第一批炸弹落在这里，死了二十二个人",
+          "de": "Hier fielen die ersten Bomben, 22 Menschen starben"
+        }
+      },
+      {
+        "slug": "palackeho-most",
+        "relation": {
+          "en": "The bombs damaged the statues on the bridge",
+          "cz": "Bomby poškodily sochy na mostě",
+          "zh": "炸弹炸坏了桥上的雕像",
+          "de": "Die Bomben beschädigten die Statuen auf der Brücke"
+        }
+      },
+      {
+        "slug": "karlovo-namesti",
+        "relation": {
+          "en": "The shelter on the square took a direct hit",
+          "cz": "Kryt na náměstí dostal přímý zásah",
+          "zh": "广场上的防空洞被炸弹直接击中",
+          "de": "Der Schutzraum auf dem Platz wurde direkt getroffen"
+        }
+      },
+      {
+        "slug": "pametni-deska-obetem-bombardovani-prahy",
+        "relation": {
+          "en": "Made from bomb fragments, with a cross for each of the 701 dead",
+          "cz": "Je ze střepin bomb a za každého ze 701 mrtvých má křížek",
+          "zh": "用炸弹碎片做成，701个死者，每人一个十字架",
+          "de": "Aus Bombensplittern, mit einem Kreuz für jeden der 701 Toten"
+        }
+      },
+      {
+        "slug": "kostel-sv-ignace",
+        "relation": {
+          "en": "Josef Lada found his daughter here",
+          "cz": "Tady Josef Lada našel svou dceru",
+          "zh": "约瑟夫·拉达在这里找到了女儿",
+          "de": "Hier fand Josef Lada seine Tochter"
+        }
+      },
+      {
+        "slug": "pametni-deska-vinohradska-synagoga",
+        "relation": {
+          "en": "Prague’s largest synagogue burned here, and the firemen were not allowed to save it",
+          "cz": "Tady hořela největší pražská synagoga a hasiči ji zachraňovat nesměli",
+          "zh": "布拉格最大的犹太会堂在这里起火，消防员却不许去救",
+          "de": "Hier brannte Prags größte Synagoge, und die Feuerwehr durfte sie nicht retten"
+        }
+      },
+      {
+        "slug": "namesti-miru",
+        "relation": {
+          "en": "The Czech victims were mourned here on 18 February",
+          "cz": "18. února se tu konala tryzna za české oběti",
+          "zh": "2月18日，人们在这里悼念捷克遇难者",
+          "de": "Hier wurde am 18. Februar um die tschechischen Opfer getrauert"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bombing_of_Prague",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Real Prague Guides",
+          "description": {
+            "en": "Was Prague bombed during the war? (YouTube, 8 minutes)",
+            "cz": "Byla Praha za války bombardována? (YouTube, 8 minut, anglicky)",
+            "zh": "二战中布拉格挨过轰炸吗？（YouTube，8分钟，英语）",
+            "de": "Wurde Prag im Krieg bombardiert? (YouTube, 8 Minuten, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=GB0rprXZFFc"
+        },
+        {
+          "label": "398th Bomb Group",
+          "description": {
+            "en": "The airmen’s own memories of the mission",
+            "cz": "Vzpomínky samotných letců na ten let (anglicky)",
+            "zh": "机组人员自己的回忆（英语）",
+            "de": "Die Erinnerungen der Flieger selbst (auf Englisch)"
+          },
+          "url": "https://398th.org/FlakNews/Articles/Mission_14Feb1945/14Feb1945_Intro_Ostrom.html"
+        },
+        {
+          "label": "Radio Prague International",
+          "description": {
+            "en": "The raid eighty years on, with the story of the hat",
+            "cz": "Nálet po osmdesáti letech, i s příběhem klobouku (anglicky)",
+            "zh": "八十年后回看这场空袭，帽子的故事也在里面（英语）",
+            "de": "Der Angriff achtzig Jahre danach, mit der Geschichte vom Hut (auf Englisch)"
+          },
+          "url": "https://english.radio.cz/node/8842882"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "The bombing of Dresden",
+            "cz": "Bombardování Drážďan (anglicky)",
+            "zh": "德累斯顿大轰炸（英语）",
+            "de": "Die Luftangriffe auf Dresden (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Bombing_of_Dresden"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "this-time-it-was-true-1945",
+    "images": [
+      "/history/this-time-it-was-true-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "日什科夫的电车站上，孩子们用纸盖住德语的“终点站”，纸上是捷克语的“终点站”。司机回头看着他们笑，售票员低头看自己的指甲。第二天早上，警察局的窗口挂着三面旗。",
+        "en": "At a tram stop in Žižkov, children cover the German word for “last stop” with the Czech one. The driver looks back and smiles, the conductor studies his fingernails. By the next morning three flags hung from the windows of the police station.",
+        "cz": "Na zastávce na Žižkově přelepují děti německé slovo „Endstation“ českým „Konečná“. Řidič se po nich ohlíží a usmívá se, průvodčí si prohlíží nehty. Druhý den ráno visely z oken policejního komisařství tři vlajky.",
+        "de": "An einer Haltestelle in Žižkov überkleben Kinder das Wort „Endstation“ mit dem tschechischen „Konečná“. Der Fahrer schaut sich nach ihnen um und lächelt, der Schaffner betrachtet seine Fingernägel. Am nächsten Morgen hingen drei Fahnen aus den Fenstern der Polizeiwache."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.33,
+    "year": {
+      "en": "1–4 May 1945",
+      "cz": "1.–4. května 1945",
+      "zh": "1945年5月1日至4日",
+      "de": "1.–4. Mai 1945"
+    },
+    "title": {
+      "en": "This Time It Was True",
+      "cz": "Tentokrát to byla pravda",
+      "zh": "这回是真的",
+      "de": "Diesmal stimmte es"
+    },
+    "hookLine": {
+      "en": "Hitler was dead, and the newspapers of Prague printed him in a black frame. Two days later, children with strips of paper were waiting at a tram stop.",
+      "cz": "Hitler byl mrtvý a pražské noviny ho otiskly v černém rámečku. O dva dny později čekaly na zastávce tramvaje děti s papírovými páskami.",
+      "zh": "希特勒死了，布拉格的报纸给他围上了黑框。两天以后，电车站上来了一群拿着纸条的孩子。",
+      "de": "Hitler war tot, und die Prager Zeitungen druckten ihn im schwarzen Rahmen. Zwei Tage später warteten an einer Straßenbahnhaltestelle Kinder mit Papierstreifen."
+    },
+    "summary": {
+      "en": "The radio in Hamburg played Wagner, then Bruckner. Again and again the announcer told listeners to wait for important news. After ten in the evening on 1 May 1945 the music broke off. Three drum rolls followed.\n\n[[quote:0]]\n\n[[b]]Only one thing in it was true: he was dead.[[/b]] He had not fallen in battle, and it had not happened that afternoon. The day before, in a bunker under Berlin, Hitler had shot himself.\n\nOne after another, the devils in the bunker followed him. Joseph Goebbels, the propaganda minister, and his wife killed themselves on the evening of 1 May.\n\nFirst they had their own six children poisoned. The eldest was twelve, the youngest four.\n\nPrague had heard before that the Führer was dead. The previous summer [[link:an-unfinished-beer-1944]]Hitler had died here twice in one evening and come back to life twice[[/link]]. [[b]]This time no second telegram came.[[/b]]\n\nOn 2 May the front page of Národní politika carried a large photograph of him in a black frame, with the headline “The Führer Has Fallen”. The paper Venkov wrote:\n\n[[quote:1]]\n\nIn a sense the paper was right: that day the whole of Berlin really was a battlefield. [[b]]Only the shot that killed him was his own.[[/b]]\n\nEmanuel Moravec, the Czech minister in charge of propaganda, published a long article that day too. [[b]]He did not say a word about Hitler’s death.[[/b]] On the same day Berlin surrendered.\n\nSome people had understood sooner than the newspapers. SS men in Prague were hunting for ordinary army uniforms, or for civilian clothes.\n\nThey were tidying up at Pankrác prison as well. [[link:every-evening-at-seven-1944]]The guillotine[[/link]] had been used for the last time on 26 April, on five people. One night a few days later it was taken apart, driven to Charles Bridge and thrown into the Vltava. The executioner forgot his book in the prison. [[b]]He had ruled the columns ahead, as far as 1946.[[/b]]\n\nThe guillotine was gone, but the killing went on. On the radio Karl Hermann Frank warned that he would drown any uprising in a sea of blood.\n\nOn 1 May about a hundred seriously ill prisoners were let out of the Small Fortress in [[link:terezin-1941]]Terezín[[/link]]. The next day the Gestapo brought a list of seventy names from Prague. Those who were called came out calmly. They thought they were going home too.\n\n[[b]]In two hours fifty-one people were shot.[[/b]] Most were young, from a resistance group called Předvoj, the Vanguard. A man who had informed on them was shot along with them.\n\nBy then the Americans were coming from the west and the Soviets from the east. President Edvard Beneš was back in the country, in Košice in eastern Slovakia. Prague was in the middle, waiting.\n\nOn Friday 4 May an order went round the offices: German was no longer required on documents and signs, and Czechoslovak flags could be flown. The Germans soon denied it, but nobody was listening any more. Shops refused marks. Tram conductors called out the stops only in Czech. The tricolour appeared on people’s lapels.\n\nLate that afternoon Miroslav Čvančara, aged eleven, was waiting for a tram in Žižkov with his mother. He had known for days that the Führer had “fallen”. Only now, he wrote later, did he feel that something was really beginning:\n\n[[quote:2]]\n\nIn the autumn of 1939 [[link:dont-look-back-1939]]people had torn signs like these off the trams and thrown them into the Vltava[[/link]]. The police had chased them through the streets. [[b]]This time nobody came.[[/b]]\n\nBy morning most of the German signs on the small shops of Žižkov were gone. The dairies and bakeries opened as usual. Miroslav went to collect a year of his favourite magazine from the bookbinder.\n\nOn the way he looked up at the police station. Three flags hung from its windows: Czechoslovak, American and British.\n\nIt was Saturday, 5 May. [[b]]Shortly after noon, from one open window after another, came the voice of the radio, calling for help.[[/b]]",
+      "cz": "Hamburský rozhlas hrál Wagnera, pak Brucknera. Hlasatel znovu a znovu vyzýval posluchače, ať vyčkají důležité zprávy. 1. května 1945 po desáté večer hudba zmlkla. Třikrát zavířily bubny.\n\n[[quote:0]]\n\n[[b]]Pravda na tom byla jediná věc: že je mrtvý.[[/b]] Nepadl v boji a nestalo se to toho odpoledne. Den předtím se Hitler v bunkru pod Berlínem zastřelil.\n\nĎáblové z bunkru odcházeli jeden po druhém za ním. Ministr propagandy Joseph Goebbels a jeho žena spáchali sebevraždu 1. května večer.\n\nPředtím dali otrávit svých šest dětí. Nejstarší bylo dvanáct let, nejmladší čtyři.\n\nŽe je vůdce mrtvý, slyšela Praha už jednou. Minulé léto tu [[link:an-unfinished-beer-1944]]Hitler za jediný večer dvakrát zemřel a dvakrát obživl[[/link]]. [[b]]Tentokrát žádný druhý telegram nepřišel.[[/b]]\n\n2. května měla Národní politika na titulní straně jeho velkou fotografii v černém rámečku a titulek „Vůdce padl“. Deník Venkov napsal:\n\n[[quote:1]]\n\nV jistém smyslu měl list pravdu: celý Berlín byl toho dne opravdu bojiště. [[b]]Jen tu ránu, která ho zabila, vypálil on sám.[[/b]]\n\nDlouhý článek vydal ten den i Emanuel Moravec, český ministr, který měl na starosti propagandu. [[b]]O Hitlerově smrti v něm nebylo ani slovo.[[/b]] Téhož dne kapituloval Berlín.\n\nNěkteří to pochopili dřív než noviny. Esesáci v Praze sháněli uniformy obyčejné armády, nebo civilní šaty.\n\nUklízelo se i v pankrácké věznici. [[link:every-evening-at-seven-1944]]Gilotina[[/link]] tu naposledy popravovala 26. dubna, pět lidí. O několik dní později ji v noci rozebrali, odvezli na Karlův most a shodili do Vltavy. Kat ve věznici zapomněl svou knihu. [[b]]Kolonky si v ní nalinkoval dopředu, až do roku 1946.[[/b]]\n\nGilotina byla pryč, zabíjet se nepřestalo. Karl Hermann Frank v rozhlase varoval, že každé povstání utopí v moři krve.\n\n1. května propustili z Malé pevnosti v [[link:terezin-1941]]Terezíně[[/link]] asi stovku těžce nemocných vězňů. Druhý den přivezlo gestapo z Prahy seznam se sedmdesáti jmény. Vyvolaní vycházeli klidně. Mysleli si, že jdou taky domů.\n\n[[b]]Během dvou hodin bylo zastřeleno jednapadesát lidí.[[/b]] Většinou to byli mladí lidé z odbojové skupiny Předvoj. Spolu s nimi zastřelili i muže, který je udával.\n\nOd západu se tehdy blížili Američané, od východu Sověti. Prezident Edvard Beneš už byl zpátky ve vlasti, v Košicích na východě Slovenska. Praha ležela uprostřed a čekala.\n\nV pátek 4. května obletěl úřady pokyn: v písemnostech a na nápisech už nemusí být němčina a smějí se vyvěsit československé vlajky. Němci to brzy popřeli, jenže to už nikdo neposlouchal. Obchody nebraly marky. Průvodčí hlásili stanice jen česky. Na klopách se objevily trikolory.\n\nPozdě odpoledne čekal na Žižkově s maminkou na tramvaj jedenáctiletý Miroslav Čvančara. Už několik dní věděl, že vůdce „padl“. Ale teprve teď, napsal později, si uvědomil, že se opravdu začíná něco dít:\n\n[[quote:2]]\n\nNa podzim 1939 [[link:dont-look-back-1939]]strhávali lidé z tramvají takové tabulky a házeli je do Vltavy[[/link]]. Policie je tehdy honila po ulicích. [[b]]Tentokrát nikdo nepřišel.[[/b]]\n\nDo rána zmizela z žižkovských krámků většina německých nápisů. Mlékárny a pekařství otevřely jako vždycky. Miroslav si šel ke knihaři pro svázaný ročník oblíbeného časopisu.\n\nCestou zvedl hlavu k policejnímu komisařství. Z oken visely tři vlajky: československá, americká a britská.\n\nByla sobota 5. května. [[b]]Krátce po poledni se z otevřených oken ozvalo volání rozhlasu o pomoc.[[/b]]",
+      "zh": "汉堡的电台先放瓦格纳，又放布鲁克纳。播音员一遍遍请听众等着，说有重要消息。1945年5月1日晚上十点多，音乐停了，接着是三通鼓。\n\n[[quote:0]]\n\n[[b]]这里面只有一件事是真的：他死了。[[/b]]他没有倒在战场上，也不是死在那天下午。前一天，在柏林的地堡里，希特勒开枪打死了自己。\n\n地堡里的恶魔，一个接一个跟着他去了。宣传部长戈培尔和太太，也在5月1日晚上自杀。\n\n他们先让人毒死了自己的六个孩子。最大的十二岁，最小的四岁。\n\n元首的死讯，布拉格不是第一次听到。去年夏天，[[link:an-unfinished-beer-1944]]希特勒在这里一个晚上死了两回，又活了两回[[/link]]。[[b]]这一次，没有等来第二封电报。[[/b]]\n\n5月2日，《民族政治报》的头版登了他的大照片，围着黑框，标题是“元首倒下了”。《乡村报》写道：\n\n[[quote:1]]\n\n某种意义上，写得也没错：那天，整个柏林城确实是个战场。[[b]]只不过，打死他的那一枪，是他自己开的。[[/b]]\n\n管宣传的捷克部长埃马努埃尔·莫拉维茨，那天也登了一篇长文章。[[b]]希特勒死了的事，他一个字也没有提。[[/b]]同一天，柏林投降了。\n\n有些人比报纸明白得早。布拉格的党卫军在到处找普通军队的军装，要不就找便服。\n\n潘克拉茨监狱也在收拾东西。[[link:every-evening-at-seven-1944]]那座断头台[[/link]]最后一次用，是4月26日，死了五个人。几天后的一个夜里，它被拆开，运到查理大桥，扔进了伏尔塔瓦河。刽子手把自己的账本忘在了监狱里。[[b]]他提前画好了格子，一直画到1946年。[[/b]]\n\n断头台没有了，杀人却没有停。弗兰克在广播里警告，谁敢起义，他就让谁淹死在血海里。\n\n5月1日，[[link:terezin-1941]]特雷津[[/link]]的小堡垒放走了一百来个重病的囚犯。第二天，盖世太保从布拉格带来一张单子，上面有七十个名字。被叫到的人平静地走了出来，他们以为，自己也要回家了。\n\n[[b]]两个小时里，五十一个人被枪杀。[[/b]]他们多数是年轻人，来自一个叫“先锋”的抵抗组织。跟他们一起被枪杀的，还有一个出卖过他们的人。\n\n这时候，美国人正从西边过来，苏联人正从东边过来。总统贝奈斯已经回到国内，在斯洛伐克东部的科希策。布拉格在中间，等着。\n\n5月4日，星期五，各个机关接到一道通知：公文和招牌不用再写德语，捷克斯洛伐克的国旗也可以挂了。德国人很快说没有这回事，可是已经没有人听了。商店不收马克。电车售票员只用捷克语报站。人们的翻领上，又别上了三色徽。\n\n那天傍晚，十一岁的米罗斯拉夫·奇万恰拉跟妈妈在日什科夫等电车。元首“倒下了”，他几天前就知道了。可是他后来写道，直到这时候，他才觉得真的有什么事要开始了：\n\n[[quote:2]]\n\n1939年秋天，[[link:dont-look-back-1939]]也有人扯下电车上这样的牌子，扔进伏尔塔瓦河[[/link]]。那天，警察追着他们满街跑。[[b]]这一次，没有人来管。[[/b]]\n\n到了早上，日什科夫小店门口的德语招牌，大多不见了。卖牛奶和面包的铺子照常开门。米罗斯拉夫出门去装订铺，取他最喜欢的杂志，整整一年的，订成了一本。\n\n路上，他抬头看了看警察局。窗口挂着三面旗：捷克斯洛伐克的，美国的，英国的。\n\n那是5月5日，星期六。[[b]]中午刚过，一扇扇敞开的窗户里，传出了电台的呼救声。[[/b]]",
+      "de": "Der Hamburger Rundfunk spielte Wagner, dann Bruckner. Immer wieder bat der Sprecher die Hörer, auf eine wichtige Nachricht zu warten. Am 1. Mai 1945, nach zehn Uhr abends, brach die Musik ab. Es folgten drei Trommelwirbel.\n\n[[quote:0]]\n\n[[b]]Wahr war daran nur eines: Er war tot.[[/b]] Er war nicht im Kampf gefallen, und es war auch nicht an diesem Nachmittag geschehen. Am Tag zuvor hatte sich Hitler in einem Bunker unter Berlin erschossen.\n\nEiner nach dem anderen folgten ihm die Teufel im Bunker. Propagandaminister Joseph Goebbels und seine Frau nahmen sich am Abend des 1. Mai das Leben.\n\nZuvor ließen sie ihre sechs Kinder vergiften. Das älteste war zwölf, das jüngste vier.\n\nDass der Führer tot sei, hatte Prag schon einmal gehört. Im Sommer davor war [[link:an-unfinished-beer-1944]]Hitler hier an einem einzigen Abend zweimal gestorben und zweimal wieder lebendig geworden[[/link]]. [[b]]Diesmal kam kein zweites Telegramm.[[/b]]\n\nAm 2. Mai brachte die Zeitung Národní politika auf der Titelseite sein großes Foto im schwarzen Rahmen, darüber die Schlagzeile „Der Führer ist gefallen“. Das Blatt Venkov schrieb:\n\n[[quote:1]]\n\nIn gewissem Sinne stimmte das sogar: Ganz Berlin war an diesem Tag wirklich ein Schlachtfeld. [[b]]Nur den Schuss, der ihn tötete, hat er selbst abgegeben.[[/b]]\n\nAuch Emanuel Moravec, der tschechische Minister, der für die Propaganda zuständig war, veröffentlichte an diesem Tag einen langen Artikel. [[b]]Hitlers Tod erwähnte er mit keinem Wort.[[/b]] Am selben Tag kapitulierte Berlin.\n\nManche hatten schneller begriffen als die Zeitungen. SS-Männer in Prag suchten nach Uniformen der gewöhnlichen Armee oder nach Zivilkleidung.\n\nAuch im Gefängnis Pankrác wurde aufgeräumt. [[link:every-evening-at-seven-1944]]Die Guillotine[[/link]] war am 26. April zum letzten Mal benutzt worden, an fünf Menschen. Ein paar Tage später zerlegte man sie in der Nacht, fuhr sie zur Karlsbrücke und warf sie in die Moldau. Der Henker vergaß sein Buch im Gefängnis. [[b]]Die Spalten darin hatte er im Voraus gezogen, bis ins Jahr 1946.[[/b]]\n\nDie Guillotine war weg, das Töten ging weiter. Karl Hermann Frank drohte im Rundfunk, er werde jeden Aufstand in einem Meer von Blut ertränken.\n\nAm 1. Mai wurden etwa hundert schwerkranke Häftlinge aus der Kleinen Festung in [[link:terezin-1941]]Theresienstadt[[/link]] entlassen. Am nächsten Tag brachte die Gestapo aus Prag eine Liste mit siebzig Namen. Wer aufgerufen wurde, kam ruhig heraus. Sie dachten, auch sie dürften nach Hause.\n\n[[b]]Innerhalb von zwei Stunden wurden einundfünfzig Menschen erschossen.[[/b]] Die meisten waren jung und gehörten zur Widerstandsgruppe Předvoj, der Vorhut. Mit ihnen wurde auch ein Mann erschossen, der sie verraten hatte.\n\nVon Westen kamen inzwischen die Amerikaner, von Osten die Sowjets. Präsident Edvard Beneš war schon wieder im Land, in Košice im Osten der Slowakei. Prag lag in der Mitte und wartete.\n\nAm Freitag, dem 4. Mai, ging eine Anweisung durch die Ämter: Schriftstücke und Schilder mussten nicht mehr auch deutsch sein, und tschechoslowakische Fahnen durften hängen. Die Deutschen dementierten das bald, aber da hörte niemand mehr zu. Die Geschäfte nahmen keine Mark. Die Schaffner riefen die Haltestellen nur noch auf Tschechisch aus. An den Revers erschien die Trikolore.\n\nAm späten Nachmittag wartete der elfjährige Miroslav Čvančara mit seiner Mutter in Žižkov auf die Straßenbahn. Dass der Führer „gefallen“ war, wusste er seit Tagen. Aber erst jetzt, schrieb er später, wurde ihm klar, dass wirklich etwas in Gang kam:\n\n[[quote:2]]\n\nIm Herbst 1939 [[link:dont-look-back-1939]]hatten Leute solche Schilder von den Straßenbahnen gerissen und in die Moldau geworfen[[/link]]. Damals jagte die Polizei sie durch die Straßen. [[b]]Diesmal kam niemand.[[/b]]\n\nBis zum Morgen waren die meisten deutschen Schilder an den kleinen Läden von Žižkov verschwunden. Milchgeschäfte und Bäckereien öffneten wie immer. Miroslav ging zum Buchbinder, um einen gebundenen Jahrgang seiner Lieblingszeitschrift abzuholen.\n\nUnterwegs blickte er zur Polizeiwache hinauf. Aus den Fenstern hingen drei Fahnen: die tschechoslowakische, die amerikanische und die britische.\n\nEs war Samstag, der 5. Mai. [[b]]Kurz nach Mittag drang aus den offenen Fenstern die Stimme des Rundfunks, der um Hilfe rief.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "It is reported from the Führer’s headquarters that our Führer Adolf Hitler, fighting to the last breath against Bolshevism, fell for Germany this afternoon in his operational headquarters in the Reich Chancellery.",
+          "cz": "Z Vůdcova hlavního stanu se oznamuje, že náš Vůdce Adolf Hitler padl dnes odpoledne na svém velitelském stanovišti v říšském kancléřství za Německo, bojuje do posledního dechu proti bolševismu.",
+          "zh": "元首大本营报告：我们的元首阿道夫·希特勒，今天下午在帝国总理府的指挥所里，同布尔什维克主义战斗到最后一口气，为德国倒下了。",
+          "de": "Aus dem Führerhauptquartier wird gemeldet, daß unser Führer Adolf Hitler heute nachmittag in seinem Befehlsstand in der Reichskanzlei, bis zum letzten Atemzuge gegen den Bolschewismus kämpfend, für Deutschland gefallen ist."
+        },
+        "attribution": {
+          "en": "Hamburg radio, 1 May 1945",
+          "cz": "Hamburský rozhlas, 1. května 1945",
+          "zh": "汉堡电台，1945年5月1日",
+          "de": "Reichssender Hamburg, 1. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "He always liked to say of himself that he was a soldier; and like a soldier he ended on the battlefield.",
+          "cz": "S oblibou vždy říkal o sobě, že je voják; a jako voják také skončil na bojišti.",
+          "zh": "他总喜欢说自己是一个士兵。他也像一个士兵那样，死在了战场上。",
+          "de": "Er sagte von sich immer gern, er sei Soldat; und wie ein Soldat endete er auch auf dem Schlachtfeld."
+        },
+        "attribution": {
+          "en": "Venkov, May 1945",
+          "cz": "Venkov, květen 1945",
+          "zh": "《乡村报》，1945年5月",
+          "de": "Venkov, Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "I stood with my mother at the tram stop by Sladkovského Square and watched groups of children my own age pasting strips of paper over the German words on the signs of the trams, while the drivers and conductors quietly let them.",
+          "cz": "Stál jsem s maminkou u zastávky tramvají u Sladkovského náměstí a sledoval, jak skupiny mých vrstevníků za tiché tolerance řidičů a průvodčích zalepují papírovými páskami německé texty na tabulkách vozů elektrické dráhy.",
+          "zh": "我和妈妈站在斯拉德科夫斯凯广场的电车站上，看着一群群跟我一样大的孩子，用纸条糊住电车牌子上的德文。司机和售票员不作声，由着他们。",
+          "de": "Ich stand mit meiner Mutter an der Straßenbahnhaltestelle am Sladkovský-Platz und sah zu, wie Gruppen von Gleichaltrigen die deutschen Texte auf den Tafeln der Wagen mit Papierstreifen überklebten, während Fahrer und Schaffner es stillschweigend duldeten."
+        },
+        "attribution": {
+          "en": "Miroslav Čvančara, memories of May 1945",
+          "cz": "Miroslav Čvančara, vzpomínka na květen 1945",
+          "zh": "米罗斯拉夫·奇万恰拉，回忆1945年5月",
+          "de": "Miroslav Čvančara, Erinnerungen an den Mai 1945"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pankrc-prison-1782564726175",
+        "relation": {
+          "en": "The guillotine stood here for two years, and the executioner left his book behind",
+          "cz": "Dva roky tu stála gilotina a kat tu zapomněl svou knihu",
+          "zh": "断头台在这里立了两年，刽子手把账本忘在了这里",
+          "de": "Hier stand zwei Jahre lang die Guillotine, und der Henker vergaß sein Buch"
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "The guillotine was thrown into the river from here at night",
+          "cz": "Odtud v noci shodili gilotinu do řeky",
+          "zh": "断头台就是夜里从这座桥上扔下去的",
+          "de": "Von hier wurde nachts die Guillotine in den Fluss geworfen"
+        }
+      },
+      {
+        "slug": "koncentracni-tabor-terezin",
+        "relation": {
+          "en": "Fifty-one people were shot in the Small Fortress on 2 May",
+          "cz": "2. května tu v Malé pevnosti zastřelili 51 lidí",
+          "zh": "5月2日，五十一个人在小堡垒被枪杀",
+          "de": "In der Kleinen Festung wurden am 2. Mai 51 Menschen erschossen"
+        }
+      },
+      {
+        "slug": "zizkov",
+        "relation": {
+          "en": "By morning most of the German signs on its small shops were gone",
+          "cz": "Do rána tu z krámků zmizela většina německých nápisů",
+          "zh": "一夜之间，小店门口的德语招牌大多不见了",
+          "de": "Bis zum Morgen waren die meisten deutschen Schilder an den kleinen Läden verschwunden"
+        }
+      },
+      {
+        "slug": "kostel-sv-prokopa-sladkovskeho",
+        "relation": {
+          "en": "The tram stop with the paper strips was by this square",
+          "cz": "U tohoto náměstí byla zastávka s papírovými páskami",
+          "zh": "贴纸条的电车站，就在这个广场旁边",
+          "de": "An diesem Platz lag die Haltestelle mit den Papierstreifen"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Death_of_Adolf_Hitler",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Periscope Film",
+          "description": {
+            "en": "“May 1945”: Prague filmed from the last day of April, German signs coming down (YouTube)",
+            "cz": "„Květen 1945“: Praha natáčená od posledního dubnového dne, strhávání německých nápisů (YouTube)",
+            "zh": "纪录片《1945年5月》：从4月的最后一天拍起，看布拉格人拆下德语招牌（YouTube）",
+            "de": "„Mai 1945“: Prag, gefilmt ab dem letzten Apriltag, deutsche Schilder verschwinden (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=eC9ThMt85pg"
+        },
+        {
+          "label": "abruckner.com",
+          "description": {
+            "en": "How the radio announced Hitler’s death, and the Bruckner that was played",
+            "cz": "Jak rozhlas oznámil Hitlerovu smrt a který Bruckner při tom hrál (anglicky)",
+            "zh": "电台怎样宣布希特勒的死讯，当时放的又是哪一首布鲁克纳（英语）",
+            "de": "Wie der Rundfunk Hitlers Tod meldete und welcher Bruckner dazu lief (auf Englisch)"
+          },
+          "url": "https://www.abruckner.com/editorsnote/features/bruckner_third_reich/the_radio_announce/"
+        },
+        {
+          "label": "ČT24",
+          "description": {
+            "en": "“The Führer Has Fallen”: what the Czech papers printed (in Czech)",
+            "cz": "„Vůdce padl“: co psaly protektorátní noviny",
+            "zh": "《元首倒下了》：当时的捷克报纸是怎么写的（捷克语）",
+            "de": "„Der Führer ist gefallen“: was die tschechischen Zeitungen druckten (auf Tschechisch)"
+          },
+          "url": "https://ct24.ceskatelevize.cz/clanek/domaci/vudce-padl-lkala-pred-80-lety-nacisticka-propaganda-358703"
+        },
+        {
+          "label": "Praha 3",
+          "description": {
+            "en": "Miroslav Čvančara remembers May 1945 in Žižkov (in Czech)",
+            "cz": "Miroslav Čvančara vzpomíná na květen 1945 na Žižkově",
+            "zh": "米罗斯拉夫·奇万恰拉回忆1945年5月的日什科夫（捷克语）",
+            "de": "Miroslav Čvančara erinnert sich an den Mai 1945 in Žižkov (auf Tschechisch)"
+          },
+          "url": "https://www.praha3.cz/aktualne-z-trojky/zpravy/retrospektiva/kveten-1945-na-zizkove-n761253.htm"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "barricades-in-may-1945",
+    "images": [
+      "/history/barricades-in-may-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "5月5日夜里，大雨中的民族大街，人们排成一队，把铺路石一块块传进电车。右边穿雨衣的，是起义的指挥官库特尔瓦什尔将军。左边窗台上，收音机一直开着。",
+        "en": "Národní Street in the pouring rain, the night of 5 May. People stand in a line and pass paving stones into a tram, one by one. On the right, in a raincoat, is General Kutlvašr, the commander of the uprising. In the window on the left the radio stays on.",
+        "cz": "Národní třída v prudkém dešti, noc na 6. května. Lidé stojí v řadě a podávají si dlažební kostky do tramvaje, jednu po druhé. Vpravo v plášti do deště velitel povstání generál Kutlvašr. V okně vlevo zůstává zapnuté rádio.",
+        "de": "Die Nationalstraße im strömenden Regen, in der Nacht zum 6. Mai. Menschen stehen in einer Reihe und reichen Pflastersteine in eine Straßenbahn, einen nach dem anderen. Rechts im Regenmantel General Kutlvašr, der Kommandant des Aufstands. Im Fenster links bleibt das Radio an."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.34,
+    "year": {
+      "en": "5–6 May 1945",
+      "cz": "5.–6. května 1945",
+      "zh": "1945年5月5日至6日",
+      "de": "5.–6. Mai 1945"
+    },
+    "title": {
+      "en": "Barricades in May",
+      "cz": "Květnové barikády",
+      "zh": "五月的街垒",
+      "de": "Barrikaden im Mai"
+    },
+    "hookLine": {
+      "en": "A radio announcer told Prague the time and got one word wrong on purpose. By the next morning the city had 1,600 barricades.",
+      "cz": "Rozhlasový hlasatel ohlásil Praze čas a jedno slovo schválně popletl. Do druhého rána stálo ve městě 1 600 barikád.",
+      "zh": "播音员给布拉格报时，故意说错了一个词。到第二天早上，城里多了一千六百座街垒。",
+      "de": "Ein Rundfunksprecher sagte Prag die Uhrzeit an und machte mit Absicht ein Wort falsch. Am nächsten Morgen standen in der Stadt 1.600 Barrikaden."
+    },
+    "summary": {
+      "en": "On 5 May 1945, at six in the morning, Prague radio announced the time: “Je právě sechs hodin.” It is just six o’clock, in Czech, except that the six was German.\n\nIt sounded like a slip of the tongue. The announcer, Zdeněk Mančal, had done it on purpose. Two hours later the German newsreader was no longer allowed to read, and the radio spoke only Czech and played songs that had been banned for years.\n\nThe SS men guarding the building went to put a stop to it, and could not find the studio. [[b]]The staff had taken down every sign in the corridors.[[/b]]\n\nIn fact, the uprising had been planned for Monday.\n\nThe resistance had been preparing for months. It wanted to let the Allies get a little closer, and to begin on 7 May.\n\nBut Hitler was dead, Berlin had surrendered, the Soviets were coming from the east and the Americans from the west. [[b]]The war was as good as won. Why not simply sit and wait?[[/b]]\n\nBecause waiting was not safe either. East of Prague stood Field Marshal Ferdinand Schörner with several hundred thousand men, and he meant to fight on for at least another two weeks. Nobody knew whether the Germans would destroy the city before they left. Only three days earlier [[link:this-time-it-was-true-1945]]they had shot fifty-one people in Terezín[[/link]].\n\nThere was also an old account to settle. [[link:six-hours-to-leave-1938]]In 1938 more than a million men had gone to defend the country with a spoon and a sewing kit in their bags[[/link]], and were called back without firing a shot. Six years of occupation followed. The officers and soldiers of those days did not want to have their freedom, too, delivered by somebody else.\n\nThe young saw it more simply. Jiří Chadima’s best friend was the son of one of the first officers to be executed. The two of them joined the uprising together. Eighty years later Jiří explained how it had begun:\n\n[[quote:0]]\n\nAccording to the plan, there was no hurry. The German garrison in Prague had 30,000 men. The insurgents could count on the pistols of the police and about 450 rifles. [[b]]Two separate groups were also preparing the uprising, and until 3 May neither knew about the other.[[/b]]\n\nBut Prague did not wait for Monday.\n\nThe day before, [[link:this-time-it-was-true-1945]]word had gone round the offices that Czechoslovak flags could be flown[[/link]]. It was meant to calm people down. What people heard was that the occupation was over. On Saturday morning there were flags in every window, and the streets were full of people with paint pots, painting over signs. Everywhere it was said that the Americans had reached the suburbs.\n\nThe Americans had not come. German soldiers fired at people who were hanging out flags.\n\nAt half past ten the loudspeakers in the streets came on. It was the National Committee, which had only just been formed:\n\n[[quote:1]]\n\nAt 12:33 a different kind of call went out:\n\n[[quote:2]]\n\nPolicemen came, and so did railwaymen, firemen and people who happened to be passing, many of them with no weapon at all. They fought from room to room. In the end the firemen flooded the cellar where the last SS men were hiding, and towards six in the evening the building was in Czech hands.\n\nOutside, the whole city was on the move. The father and uncle of [[link:this-time-it-was-true-1945]]eleven-year-old Miroslav[[/link]] went with the crowd to take the telephone exchange in Žižkov, and took it without bloodshed. [[b]]His father brought home a metal box full of cartridges.[[/b]] The gates of Pankrác prison opened too, and three thousand political prisoners walked out.\n\nAt first Karl Hermann Frank did not think it was serious and left the army in its barracks. After the war he said that the Czech units had seemed to grow out of the ground.\n\nThat evening the radio asked Prague to build barricades. It was dark and pouring with rain. The commander of the uprising, General Karel Kutlvašr, remembered the night like this:\n\n[[quote:3]]\n\n[[b]]By morning there were about 1,600 of them.[[/b]] At six o’clock the radio read out the instructions as well:\n\n[[quote:4]]\n\nFlags hung from the windows. Anyone without a Soviet one unpicked the white circle with the swastika from a Nazi flag. [[b]]What was left was a perfectly good red flag.[[/b]]\n\nOn Sunday 6 May the radio reported American tanks in Plzeň. The boys of Žižkov had work to do at once:\n\n[[quote:5]]",
+      "cz": "5. května 1945 v šest hodin ráno ohlásil pražský rozhlas čas: „Je právě sechs hodin.“ Byla to čeština, jen ta šestka byla německá.\n\nZnělo to jako přeřeknutí. Hlasatel Zdeněk Mančal to ale udělal schválně. O dvě hodiny později už německou hlasatelku ke zprávám nepustili, rozhlas mluvil jen česky a hrál písně, které byly celá léta zakázané.\n\nEsesáci, kteří budovu hlídali, šli udělat pořádek a nemohli najít studio. [[b]]Zaměstnanci sundali na chodbách všechny cedulky.[[/b]]\n\nPovstání bylo přitom naplánované na pondělí.\n\nOdboj se připravoval celé měsíce. Chtěl nechat spojence dojít o kousek blíž a začít 7. května.\n\nJenže Hitler byl mrtvý, Berlín kapituloval, od východu se blížili Sověti a od západu Američané. [[b]]Válka byla skoro vyhraná. Proč prostě nesedět a nečekat?[[/b]]\n\nProtože ani čekat nebylo bezpečné. Na východ od Prahy stál polní maršál Ferdinand Schörner s několika sty tisíci muži a chtěl bojovat ještě nejméně dva týdny. Nikdo nevěděl, jestli Němci město před odchodem nezničí. Teprve před třemi dny [[link:this-time-it-was-true-1945]]zastřelili v Terezíně jednapadesát lidí[[/link]].\n\nA byl tu i starý dluh. [[link:six-hours-to-leave-1938]]V roce 1938 šlo přes milion mužů bránit republiku se lžící a šitím v kufříku[[/link]] a pak je bez jediného výstřelu odvolali. Následovalo šest let okupace. Tehdejší důstojníci a vojáci nechtěli, aby jim i svobodu přinesl někdo jiný.\n\nMladí to viděli jednodušeji. Nejlepší kamarád Jiřího Chadimy byl syn jednoho z prvních popravených důstojníků. Do povstání šli spolu. Po osmdesáti letech Jiří vysvětlil, jak začalo:\n\n[[quote:0]]\n\nPodle plánu se přitom nemělo spěchat. Německá posádka v Praze měla třicet tisíc mužů. Povstalci mohli počítat s pistolemi policistů a asi se 450 puškami. [[b]]Povstání navíc chystaly dvě skupiny a až do 3. května o sobě nevěděly.[[/b]]\n\nJenže Praha na pondělí nepočkala.\n\nDen předtím [[link:this-time-it-was-true-1945]]obletěl úřady pokyn, že se smějí vyvěsit československé vlajky[[/link]]. Mělo to lidi uklidnit. Lidé v tom slyšeli, že okupace skončila. V sobotu ráno byly vlajky ve všech oknech a ulice plné lidí, kteří s plechovkami barvy zatírali nápisy. Všude se povídalo, že Američané jsou už na předměstí.\n\nAmeričané nepřijeli. Němečtí vojáci začali střílet do lidí, kteří věšeli vlajky.\n\nO půl jedenácté se ozval pouliční rozhlas. Mluvil Národní výbor, který právě vznikl:\n\n[[quote:1]]\n\nVe 12.33 se ozvalo jiné hlášení:\n\n[[quote:2]]\n\nPřišli policisté, ale také železničáři, hasiči a lidé, kteří šli zrovna kolem, mnozí úplně beze zbraně. Bojovalo se o každou místnost. Sklep, kde se schovávali poslední esesáci, nakonec hasiči vytopili a k šesté večer byla budova v českých rukou.\n\nVenku se zatím dalo do pohybu celé město. Otec a strýc [[link:this-time-it-was-true-1945]]jedenáctiletého Miroslava[[/link]] šli s davem dobýt telefonní ústřednu na Žižkově a dostali ji bez krveprolití. [[b]]Tatínek přinesl domů plechovou bedničku plnou nábojů.[[/b]] Otevřela se i vrata pankrácké věznice a vyšly z nich tři tisíce politických vězňů.\n\nKarl Hermann Frank to zpočátku nebral vážně a nechal vojsko v kasárnách. Po válce řekl, že české oddíly jako kdyby vyrostly ze země.\n\nVečer vyzval rozhlas Prahu, aby stavěla barikády. Byla tma a lilo jako z konve. Velitel povstání, generál Karel Kutlvašr, na tu noc vzpomínal takhle:\n\n[[quote:3]]\n\n[[b]]Do rána jich stálo asi 1 600.[[/b]] V šest hodin přečetl rozhlas i návod:\n\n[[quote:4]]\n\nZ oken visely vlajky. Kdo neměl sovětskou, odpáral z nacistické bílý kruh s hákovým křížem. [[b]]Zbyl docela pěkný rudý prapor.[[/b]]\n\nV neděli 6. května hlásil rozhlas americké tanky v Plzni. Žižkovští kluci měli hned co dělat:\n\n[[quote:5]]",
+      "zh": "1945年5月5日早上六点，布拉格的电台报时：“现在是sechs点。”整句话都是捷克语，只有那个“六”是德语。\n\n听起来像是口误，其实播音员兹德涅克·曼恰尔是故意的。两个小时以后，德国播音员已经不许念新闻了，电台只说捷克语，还放起了禁了好多年的歌。\n\n守大楼的党卫军要去管一管，却找不到播音室。[[b]]电台的人早就把走廊里的牌子全摘了。[[/b]]\n\n其实，起义原本定在星期一。\n\n抵抗组织已经准备了好几个月，想等盟军再近一点，就在5月7日动手。\n\n可是，希特勒死了，柏林投降了，苏联人从东边来，美国人从西边来。[[b]]仗眼看就要打赢，为什么不干脆坐着等？[[/b]]\n\n因为坐着等，也不安全。布拉格东边还有德国陆军元帅舍尔纳的几十万大军，他打算至少再打两个星期。谁也不知道，德国人走之前会不会毁掉这座城。就在三天前，[[link:this-time-it-was-true-1945]]特雷津还枪毙了五十一个人[[/link]]。\n\n还有一笔旧账。[[link:six-hours-to-leave-1938]]1938年，一百多万人带着汤匙和针线去保卫国家[[/link]]，最后一枪没放，就被叫了回来。接着是六年的占领。那些当年的军官和士兵，不想连自由也等着别人送来。\n\n年轻人想得更简单。吉日·哈迪马的好朋友，爸爸是最早被处决的军官之一。两个人一起去了街垒。八十年后，吉日这样解释起义是怎么来的：\n\n[[quote:0]]\n\n按计划，本来是不该急的。布拉格的德国驻军有三万人。起义者能指望的，是警察的手枪和大约四百五十支步枪。[[b]]准备起义的还有两拨人，直到5月3日，才知道有对方。[[/b]]\n\n可是布拉格没有等到星期一。\n\n头一天，[[link:this-time-it-was-true-1945]]机关里传出通知，说国旗可以挂了[[/link]]。上面本来是想让大家消消气，大家听到的却是：占领结束了。星期六早上，窗口全是旗子，满街都是提着油漆桶涂招牌的人。到处都在传，美国人已经到了郊外。\n\n美国人没有来。德国士兵朝挂旗子的人开了枪。\n\n上午十点半，街上的大喇叭响了，说话的是刚刚成立的民族委员会：\n\n[[quote:1]]\n\n中午十二点三十三分，电台里的声音变了：\n\n[[quote:2]]\n\n警察来了，铁路工人和消防员来了，路过的人也来了，很多人手里什么武器也没有。大家一间屋一间屋地打。最后一批党卫军躲在地下室里，消防员就往里面灌水。傍晚六点左右，大楼到了捷克人手里。\n\n电台外面，全城也动了起来。[[link:this-time-it-was-true-1945]]十一岁的米罗斯拉夫[[/link]]的爸爸和叔叔，跟着人群去占领日什科夫的电话局，没流血就拿了下来。[[b]]爸爸带回家一个铁盒子，里面装满了子弹。[[/b]]潘克拉茨监狱的大门也打开了，三千名政治犯走了出来。\n\n弗兰克起先觉得事情不大，让军队留在兵营里。战后他说，那些捷克部队，就像是从地里长出来的。\n\n晚上，电台请布拉格人筑街垒。天很黑，下着大雨。起义的指挥官卡雷尔·库特尔瓦什尔将军，后来这样回忆那一夜：\n\n[[quote:3]]\n\n[[b]]到了早上，全城有了大约一千六百座街垒。[[/b]]六点钟，电台又把说明书念了一遍：\n\n[[quote:4]]\n\n窗口挂满了旗子。谁家没有苏联旗，就把纳粹旗上那个带卐字的白圆圈拆下来。[[b]]剩下的，正好是一面红旗。[[/b]]\n\n5月6日，星期天，电台说美国人的坦克到了比尔森。日什科夫的男孩们马上忙了起来：\n\n[[quote:5]]",
+      "de": "Am 5. Mai 1945 um sechs Uhr morgens sagte der Prager Rundfunk die Zeit an: „Je právě sechs hodin.“ Es ist gerade sechs Uhr, auf Tschechisch, nur die Sechs war deutsch.\n\nEs klang wie ein Versprecher. Der Sprecher Zdeněk Mančal hatte es mit Absicht getan. Zwei Stunden später durfte die deutsche Sprecherin keine Nachrichten mehr lesen, der Rundfunk sprach nur noch Tschechisch und spielte Lieder, die jahrelang verboten gewesen waren.\n\nDie SS-Männer, die das Gebäude bewachten, wollten dem ein Ende machen und fanden das Studio nicht. [[b]]Die Mitarbeiter hatten in den Gängen alle Schilder abgenommen.[[/b]]\n\nDabei war der Aufstand für Montag geplant.\n\nDer Widerstand bereitete sich seit Monaten vor. Er wollte die Alliierten noch ein Stück näher kommen lassen und am 7. Mai losschlagen.\n\nAber Hitler war tot, Berlin hatte kapituliert, von Osten kamen die Sowjets, von Westen die Amerikaner. [[b]]Der Krieg war so gut wie gewonnen. Warum nicht einfach sitzen bleiben und warten?[[/b]]\n\nWeil auch das Warten nicht sicher war. Östlich von Prag stand Generalfeldmarschall Ferdinand Schörner mit mehreren hunderttausend Mann, und er wollte noch mindestens zwei Wochen weiterkämpfen. Niemand wusste, ob die Deutschen die Stadt vor dem Abzug zerstören würden. Erst drei Tage zuvor [[link:this-time-it-was-true-1945]]hatten sie in Theresienstadt einundfünfzig Menschen erschossen[[/link]].\n\nUnd es gab eine alte Rechnung. [[link:six-hours-to-leave-1938]]1938 waren über eine Million Männer mit Löffel und Nähzeug im Gepäck losgezogen, um das Land zu verteidigen[[/link]], und wurden ohne einen einzigen Schuss zurückgerufen. Es folgten sechs Jahre Besatzung. Die Offiziere und Soldaten von damals wollten sich nicht auch noch die Freiheit von anderen bringen lassen.\n\nDie Jungen sahen es einfacher. Jiří Chadimas bester Freund war der Sohn eines der ersten hingerichteten Offiziere. Sie gingen zusammen in den Aufstand. Achtzig Jahre später erklärte Jiří, wie es angefangen hatte:\n\n[[quote:0]]\n\nNach Plan hätte man sich gar nicht beeilen sollen. Die deutsche Garnison in Prag hatte 30.000 Mann. Die Aufständischen konnten mit den Pistolen der Polizei und rund 450 Gewehren rechnen. [[b]]Außerdem bereiteten zwei Gruppen den Aufstand vor, und bis zum 3. Mai wussten sie nichts voneinander.[[/b]]\n\nAber Prag wartete nicht bis Montag.\n\nAm Tag zuvor war [[link:this-time-it-was-true-1945]]durch die Ämter die Anweisung gegangen, tschechoslowakische Fahnen dürften hängen[[/link]]. Das sollte die Leute beruhigen. Die Leute verstanden: Die Besatzung ist vorbei. Am Samstagmorgen hingen Fahnen aus allen Fenstern, und die Straßen waren voller Menschen, die mit Farbeimern Schilder übermalten. Überall hieß es, die Amerikaner seien schon in den Vororten.\n\nDie Amerikaner kamen nicht. Deutsche Soldaten schossen auf Menschen, die Fahnen aufhängten.\n\nUm halb elf gingen die Lautsprecher in den Straßen an. Es sprach der Nationalausschuss, der sich eben erst gebildet hatte:\n\n[[quote:1]]\n\nUm 12.33 Uhr klang die Ansage anders:\n\n[[quote:2]]\n\nPolizisten kamen, aber auch Eisenbahner, Feuerwehrleute und Menschen, die gerade vorbeigingen, viele ganz ohne Waffe. Gekämpft wurde Raum um Raum. Den Keller, in dem sich die letzten SS-Männer versteckten, setzte die Feuerwehr schließlich unter Wasser, und gegen sechs Uhr abends war das Haus in tschechischer Hand.\n\nDraußen war inzwischen die ganze Stadt in Bewegung. Vater und Onkel [[link:this-time-it-was-true-1945]]des elfjährigen Miroslav[[/link]] zogen mit der Menge los, um das Fernsprechamt in Žižkov zu besetzen, und bekamen es ohne Blutvergießen. [[b]]Der Vater brachte eine Metallkiste voller Patronen mit nach Hause.[[/b]] Auch die Tore des Gefängnisses Pankrác öffneten sich, und dreitausend politische Häftlinge kamen heraus.\n\nKarl Hermann Frank nahm die Sache zunächst nicht ernst und ließ die Truppen in den Kasernen. Nach dem Krieg sagte er, die tschechischen Einheiten seien wie aus dem Boden gewachsen.\n\nAm Abend rief der Rundfunk die Prager auf, Barrikaden zu bauen. Es war dunkel und goss in Strömen. Der Befehlshaber des Aufstands, General Karel Kutlvašr, erinnerte sich so an diese Nacht:\n\n[[quote:3]]\n\n[[b]]Am Morgen standen rund 1.600.[[/b]] Um sechs Uhr verlas der Rundfunk auch die Bauanleitung:\n\n[[quote:4]]\n\nAus den Fenstern hingen Fahnen. Wer keine sowjetische hatte, trennte aus einer nationalsozialistischen den weißen Kreis mit dem Hakenkreuz heraus. [[b]]Übrig blieb eine tadellose rote Fahne.[[/b]]\n\nAm Sonntag, dem 6. Mai, meldete der Rundfunk amerikanische Panzer in Pilsen. Die Jungen von Žižkov hatten sofort zu tun:\n\n[[quote:5]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The uprising was a long time in preparation, but it broke out some days earlier than expected. The way I put it, the man in the street got pissed off and went to settle it with them, no matter what anyone said.",
+          "cz": "Povstání se připravovalo dlouho, ale vypuklo o nějaký den dříve, než se předpokládalo. Já tomu říkám, že muž z ulice se nasral a šel si to s nimi vyřídit bez ohledu na kohokoli.",
+          "zh": "起义准备了很久，可是比预想的早了几天。照我说，就是街上的老百姓火大了，自己去找他们算账，谁的话也不听。",
+          "de": "Der Aufstand wurde lange vorbereitet, brach aber ein paar Tage früher aus als erwartet. Ich sage immer: Der Mann von der Straße hatte die Schnauze voll und ging hin, um es mit ihnen auszumachen, ohne Rücksicht auf irgendwen."
+        },
+        "attribution": {
+          "en": "Jiří Chadima, interview, 2025",
+          "cz": "Jiří Chadima, rozhovor, 2025",
+          "zh": "吉日·哈迪马，采访，2025年",
+          "de": "Jiří Chadima, Interview, 2025"
+        }
+      },
+      {
+        "text": {
+          "en": "Hitler’s Germany is crushed. The Third Reich has ceased to exist! Down with the war! Everyone stop work at once! Nobody is to judge, nobody may punish, neither a Czech nor a German: for that there are the people’s courts.",
+          "cz": "Hitlerovo Německo je rozdrceno. Třetí říše přestala existovat! Pryč s válkou! Všichni ihned zastavte práci! Nikdo nesuďte, nikdo nesmíte trestat, ať Čecha nebo Němce, na to jsou lidové soudy.",
+          "zh": "希特勒的德国已经被打垮。第三帝国不存在了！打倒战争！大家马上停止工作！谁也不要审判别人，谁也不许惩罚别人，不管他是捷克人还是德国人，那是人民法庭的事。",
+          "de": "Hitlers Deutschland ist zerschmettert. Das Dritte Reich hat aufgehört zu bestehen! Nieder mit dem Krieg! Alle sofort die Arbeit einstellen! Niemand soll richten, niemand darf strafen, weder einen Tschechen noch einen Deutschen, dafür gibt es Volksgerichte."
+        },
+        "attribution": {
+          "en": "National Committee of Greater Prague, 5 May 1945",
+          "cz": "Národní výbor Velké Prahy, 5. května 1945",
+          "zh": "大布拉格民族委员会，1945年5月5日",
+          "de": "Nationalausschuss Groß-Prag, 5. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "We are calling the Czech police, the Czech gendarmerie, the government troops, every good Czech to the aid of Czech Radio! The SS want to murder us! Come at once!",
+          "cz": "Voláme českou policii, české četnictvo, vládní vojsko, každého dobrého Čecha na pomoc českému rozhlasu! Esesáci nás chtějí vyvraždit! Přijeďte ihned!",
+          "zh": "我们呼叫捷克警察、捷克宪兵、政府军，呼叫每一个善良的捷克人，来救救捷克电台！党卫军要把我们杀光！马上来！",
+          "de": "Wir rufen die tschechische Polizei, die tschechische Gendarmerie, die Regierungstruppen, jeden guten Tschechen dem Tschechischen Rundfunk zu Hilfe! Die SS will uns ermorden! Kommt sofort!"
+        },
+        "attribution": {
+          "en": "Czech Radio, 5 May 1945",
+          "cz": "Český rozhlas, 5. května 1945",
+          "zh": "捷克广播电台，1945年5月5日",
+          "de": "Tschechischer Rundfunk, 5. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "A quarter of a million people built until they dropped, from whatever was at hand: dustbins, washtubs, paving stones, in places overturned trams, overturned lorries, furniture vans and similar curiosities.",
+          "cz": "Čtvrt milionu lidí stavělo do úmoru z materiálu, který byl po ruce: nádoby na popel, necky, dlažební kostky, někde i obrácené tramvaje, převrácená nákladní auta, stěhovací nábytkové vozy a podobné zvláštnosti.",
+          "zh": "二十五万人一直干到筋疲力尽，手边有什么就用什么：垃圾桶、洗衣盆、铺路石，有的地方还有翻倒的电车、翻倒的卡车、搬家具的车，以及诸如此类的稀奇东西。",
+          "de": "Eine Viertelmillion Menschen baute bis zur Erschöpfung mit allem, was zur Hand war: Mülltonnen, Waschtrögen, Pflastersteinen, mancherorts umgestürzten Straßenbahnen, umgekippten Lastwagen, Möbelwagen und ähnlichen Merkwürdigkeiten."
+        },
+        "attribution": {
+          "en": "Karel Kutlvašr, memoirs",
+          "cz": "Karel Kutlvašr, vzpomínky",
+          "zh": "卡雷尔·库特尔瓦什尔，回忆录",
+          "de": "Karel Kutlvašr, Erinnerungen"
+        }
+      },
+      {
+        "text": {
+          "en": "Fill the tramcars with paving stones, but first release them and place them suitably. Use dustbins too, but do not forget to close them.",
+          "cz": "Vozy elektrické dráhy naplníte dlažebními kostkami, předtím je však uvolníte a vhodně postavíte. Používejte i nádob na popel, nezapomeňte je však uzavřít.",
+          "zh": "电车里装满铺路石，不过要先松开刹车，摆到合适的位置。垃圾桶也可以用，但是别忘了盖上盖子。",
+          "de": "Die Straßenbahnwagen füllt ihr mit Pflastersteinen, vorher aber löst ihr sie und stellt sie passend auf. Verwendet auch Mülltonnen, vergesst aber nicht, sie zu schließen."
+        },
+        "attribution": {
+          "en": "Czech Radio, 6 May 1945",
+          "cz": "Český rozhlas, 6. května 1945",
+          "zh": "捷克广播电台，1945年5月6日",
+          "de": "Tschechischer Rundfunk, 6. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "Believing that in a few hours we would see black soldiers, and soldiers who looked like cowboys, we set about preparing their welcome.",
+          "cz": "V domnění, že už za pár hodin uvidíme černochy a kovbojům se podobající vojáky, jali jsme připravovat jejich uvítání.",
+          "zh": "我们以为，再过几个小时就能看到黑人士兵，还有长得像牛仔的士兵，就动手准备欢迎他们。",
+          "de": "In dem Glauben, in ein paar Stunden schwarze Soldaten zu sehen und Soldaten, die wie Cowboys aussehen, machten wir uns daran, ihren Empfang vorzubereiten."
+        },
+        "attribution": {
+          "en": "Miroslav Čvančara, memories of May 1945",
+          "cz": "Miroslav Čvančara, vzpomínka na květen 1945",
+          "zh": "米罗斯拉夫·奇万恰拉，回忆1945年5月",
+          "de": "Miroslav Čvančara, Erinnerungen an den Mai 1945"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "czech-radio-building-1782668063575",
+        "relation": {
+          "en": "They fought here from room to room, and the SS could not find the studio",
+          "cz": "Tady se bojovalo o každou místnost a esesáci nemohli najít studio",
+          "zh": "这里一间屋一间屋地打，党卫军连播音室都找不到",
+          "de": "Hier wurde Raum um Raum gekämpft, und die SS fand das Studio nicht"
+        }
+      },
+      {
+        "slug": "former-city-telephone-exchange-building-1782862104295",
+        "relation": {
+          "en": "The crowd took it without bloodshed, Miroslav’s father among them",
+          "cz": "Dav ji obsadil bez krveprolití, byl mezi nimi i Miroslavův otec",
+          "zh": "人群没流血就占领了这里，米罗斯拉夫的爸爸也在其中",
+          "de": "Die Menge besetzte es ohne Blutvergießen, auch Miroslavs Vater war dabei"
+        }
+      },
+      {
+        "slug": "pankrc-prison-1782564726175",
+        "relation": {
+          "en": "On 5 May its gates opened and three thousand political prisoners walked out",
+          "cz": "5. května se otevřela vrata a vyšly z nich tři tisíce politických vězňů",
+          "zh": "5月5日，大门打开，三千名政治犯走了出来",
+          "de": "Am 5. Mai öffneten sich die Tore, und dreitausend politische Häftlinge kamen heraus"
+        }
+      },
+      {
+        "slug": "plzen",
+        "relation": {
+          "en": "The American tanks arrived here on 6 May",
+          "cz": "Sem přijely 6. května americké tanky",
+          "zh": "5月6日，美国坦克开到了这里",
+          "de": "Hier trafen am 6. Mai die amerikanischen Panzer ein"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Prague_uprising",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "History Hustle",
+          "description": {
+            "en": "The Prague Uprising, the last big uprising of the war (YouTube)",
+            "cz": "Pražské povstání, poslední velké povstání války (YouTube, anglicky)",
+            "zh": "布拉格起义：战争中最后一次大起义（YouTube，英语）",
+            "de": "Der Prager Aufstand, der letzte große Aufstand des Krieges (YouTube, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=LWjgLVXhHkk"
+        },
+        {
+          "label": "CNN Prima NEWS",
+          "description": {
+            "en": "Jiří Chadima and Marie Dubská remember the uprising (in Czech)",
+            "cz": "Jiří Chadima a Marie Dubská vzpomínají na povstání",
+            "zh": "吉日·哈迪马和玛丽·杜布斯卡回忆起义（捷克语）",
+            "de": "Jiří Chadima und Marie Dubská erinnern sich an den Aufstand (auf Tschechisch)"
+          },
+          "url": "https://cnn.iprima.cz/nebala-jsem-se-a-byla-pripravena-padnout-pametnici-vzpominaji-na-prazske-povstani-474242"
+        },
+        {
+          "label": "Seznam Zprávy",
+          "description": {
+            "en": "The barricades of 1945 and the same streets today (in Czech)",
+            "cz": "Barikády z května 1945 a stejné ulice dnes",
+            "zh": "1945年的街垒，和今天的同一条街（捷克语）",
+            "de": "Die Barrikaden von 1945 und dieselben Straßen heute (auf Tschechisch)"
+          },
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-na-prahu-se-valila-niciva-sila-lide-mesto-pres-noc-promenili-v-pevnost-275336"
+        },
+        {
+          "label": "Battle for Czech Radio",
+          "description": {
+            "en": "The fight for the radio building (Wikipedia)",
+            "cz": "Boj o Český rozhlas (Wikipedie, anglicky)",
+            "zh": "电台大楼争夺战（维基百科，英语）",
+            "de": "Der Kampf um das Rundfunkgebäude (Wikipedia, auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Battle_for_Czech_Radio"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "not-the-americans-1945",
+    "images": [
+      "/history/not-the-americans-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "5月7日，潘克拉茨的圣潘克拉斯教堂前，一辆德国坦克翻倒在弹坑里。戴眼镜的学生还抱着打空的铁拳，扶着他肩膀的是弗拉索夫的士兵，穿德国军服，袖子上写着“POA”。",
+        "en": "Pankrác, 7 May, in front of the Church of St Pancras. A German tank lies tipped over in a crater. A student in glasses still holds the empty Panzerfaust. The hand on his shoulder belongs to one of Vlasov’s soldiers, in a German uniform with “POA” on the sleeve.",
+        "cz": "Pankrác, 7. května, před kostelem svatého Pankráce. Německý tank leží převrácený v kráteru. Student v brýlích ještě drží prázdnou pancéřovou pěst. Ruku na rameni mu drží vlasovec v německé uniformě s nápisem „POA“ na rukávu.",
+        "de": "Pankrác, 7. Mai, vor der St.-Pankratius-Kirche. Ein deutscher Panzer liegt umgekippt in einem Krater. Ein Student mit Brille hält noch die leere Panzerfaust. Die Hand auf seiner Schulter gehört einem Wlassow-Soldaten in deutscher Uniform mit „POA“ am Ärmel."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.345,
+    "year": {
+      "en": "6–8 May 1945",
+      "cz": "6.–8. května 1945",
+      "zh": "1945年5月6日至8日",
+      "de": "6.–8. Mai 1945"
+    },
+    "title": {
+      "en": "Not the Americans",
+      "cz": "Američané to nebyli",
+      "zh": "来的不是美国人",
+      "de": "Es waren nicht die Amerikaner"
+    },
+    "hookLine": {
+      "en": "Prague was waiting for American tanks. German ones came first, and then Russians in German uniforms.",
+      "cz": "Praha čekala americké tanky. Nejdřív přijely německé a po nich Rusové v německých uniformách.",
+      "zh": "布拉格在等美国坦克。先来的是德国人，后来的是穿德国军服的俄国人。",
+      "de": "Prag wartete auf amerikanische Panzer. Zuerst kamen deutsche und dann Russen in deutschen Uniformen."
+    },
+    "summary": {
+      "en": "On the morning of 6 May, [[link:barricades-in-may-1945]]while the radio was still talking about Plzeň[[/link]], tanks reached Prague. [[b]]They were German.[[/b]]\n\nThey belonged to an SS battle group from the training ground near Benešov, south of the city, and the shortest way in led through Pankrác. Behind the barricades stood policemen and young people who had never been trained, led by veterans of the First World War.\n\n“Contrary to expectations, the insurgents are fighting well and without fear,” one German commander complained. [[b]]Before the courthouse, the tanks got stuck.[[/b]]\n\nIn the afternoon a German plane bombed the radio building. The radio moved into a church in Vinohrady and went on broadcasting.\n\nThe SS took their revenge on those who were not fighting. In Úsobská Street the tenants had gone down to the cellar to be safe. At about half past eight in the evening the soldiers came in and opened fire. Then they shouted “Auf!”, get up. Fourteen-year-old Věra Hájková stood up, and they shot her.\n\nThirty-five people died in that cellar, ten of them children. Next door they took sixteen more out into the garden and shot them against the wall. The youngest was three.\n\nOn the cellar door the soldiers wrote in German: “Dead! Do not enter!”\n\nThat same night another army arrived, in the west of the city. The headquarters of the uprising reported:\n\n[[quote:0]]\n\n“POA” is Russian and stands for Russian Liberation Army. Most of its men were Soviet soldiers who had been captured by the Germans. In the prison camps people starved to death every day, and many had put on a German uniform to stay alive. Their general was called Vlasov, and so everyone called them Vlasov’s men.\n\nThey had fought for the Germans, and some of them had helped to crush [[link:a-warning-example-1944]]the uprising in Warsaw[[/link]]. Now Germany was losing, and the Soviets were waiting to settle accounts with them. They wanted to reach the Americans, and they needed something to show for themselves.\n\nAs it happened, the radio in Prague was calling for help in Russian. [[b]]And so Russians in German uniforms came to help the Czechs fight the Germans.[[/b]]\n\nAt four in the morning on 7 May the SS attacked Pankrác again. They broke through two barricades and drove 2,500 people out of their homes as hostages. Vlasov’s men came with tanks. By a quarter to eleven every position had been won back.\n\nIn the streets people were glad. In the meeting rooms they were worried. The Red Army would soon be here, and how would they explain such allies? The Czech National Council announced on the radio that if Vlasov’s units were fighting the Germans, that was their own affair.\n\nTowards evening Vlasov’s men also learned that the Americans were not coming to Prague. The Soviets were. That night they pulled out, leaving about three hundred dead behind. The living took their good deed and headed west, to surrender to the Americans.\n\nHistorians still argue about whether they saved Prague. General Kutlvašr put it like this:\n\n[[quote:1]]\n\nOnce they were gone, the Germans took Pankrác prison again.\n\nOn 8 May a German general was already negotiating the surrender, and in Pankrác they were still fighting. Twenty-three men who had defended the Reitknechtka farm were captured. The SS made them dig their own grave and then shot them. [[b]]In three days 173 people were murdered in Pankrác, Krč and Michle.[[/b]]\n\nToday Úsobská Street is called Obětí 6. května, the Victims of 6 May. In front of one of the houses stands a memorial with the names of those who died in the cellar. [[b]]Věra Hájková is among them.[[/b]]",
+      "cz": "Ráno 6. května, [[link:barricades-in-may-1945]]když rozhlas ještě mluvil o Plzni[[/link]], dorazily k Praze tanky. [[b]]Byly německé.[[/b]]\n\nPatřily bojové skupině SS z cvičiště u Benešova, jižně od města, a nejkratší cesta dovnitř vedla přes Pankrác. Za barikádami stáli policisté a mladí lidé bez výcviku a veleli jim legionáři z první světové války.\n\n„Povstalci bojují proti očekávání dobře a neohroženě,“ postěžoval si jeden německý velitel. [[b]]Před soudem tanky uvázly.[[/b]]\n\nOdpoledne zasáhla budovu rozhlasu bomba z německého letadla. Rozhlas se přestěhoval do kostela na Vinohradech a vysílal dál.\n\nEsesáci se pomstili těm, kdo nebojovali. V Úsobské ulici sešli nájemníci do sklepa, aby byli v bezpečí. Kolem půl deváté večer tam vojáci vtrhli a začali střílet. Pak křikli „Auf!“, vstávat. Čtrnáctiletá Věra Hájková vstala a oni ji zastřelili.\n\nV tom sklepě zemřelo pětatřicet lidí, z toho deset dětí. Z vedlejšího domu vyvedli dalších šestnáct na zahrádku a postříleli je u zdi. Nejmladšímu dítěti byly tři roky.\n\nNa dveře sklepa vojáci německy napsali: „Mrtví! Nevstupovat!“\n\nTéže noci dorazila na západní okraj města jiná armáda. Velitelství povstání hlásilo:\n\n[[quote:0]]\n\n„POA“ je rusky a znamená Ruská osvobozenecká armáda. Většinou to byli sovětští vojáci, které zajali Němci. V zajateckých táborech umírali lidé každý den hladem a mnozí si oblékli německou uniformu, aby přežili. Jejich generál se jmenoval Vlasov, a tak se jim říkalo vlasovci.\n\nBojovali za Němce a někteří z nich pomáhali potlačit [[link:a-warning-example-1944]]povstání ve Varšavě[[/link]]. Teď Německo prohrávalo a Sověti čekali, až si to s nimi vyřídí. Vlasovci se chtěli dostat k Američanům a potřebovali se něčím vykázat.\n\nA pražský rozhlas zrovna volal o pomoc rusky. [[b]]Tak přišli Rusové v německých uniformách pomáhat Čechům proti Němcům.[[/b]]\n\n7. května ve čtyři ráno zaútočili esesáci na Pankrác znovu. Prorazili dvě barikády a z domů vyhnali dva a půl tisíce lidí jako rukojmí. Vlasovci přijeli s tanky. Ve tři čtvrtě na jedenáct bylo všechno dobyto zpátky.\n\nNa ulici se lidé radovali, na schůzích si dělali starosti. Brzy tu bude Rudá armáda, a jak jí takové spojence vysvětlit? Česká národní rada prohlásila v rozhlase, že boj vlasovců proti Němcům je jejich vlastní věc.\n\nK večeru se vlasovci navíc dozvěděli, že Američané do Prahy nepřijedou. Přijdou Sověti. V noci se stáhli a nechali tu asi tři sta mrtvých. Živí se se svou zásluhou vydali na západ, vzdát se Američanům.\n\nJestli Prahu zachránili, o tom se historici přou dodnes. Generál Kutlvašr to řekl takhle:\n\n[[quote:1]]\n\nSotva odešli, obsadili Němci pankráckou věznici znovu.\n\n8. května už německý generál jednal o kapitulaci, a na Pankráci se pořád bojovalo. Třiadvacet mužů, kteří bránili statek Reitknechtka, padlo do zajetí. Esesáci je donutili vykopat si vlastní hrob a pak je zastřelili. [[b]]Za tři dny bylo na Pankráci, v Krči a v Michli zavražděno 173 lidí.[[/b]]\n\nÚsobská ulice se dnes jmenuje Obětí 6. května. Před jedním z domů stojí pomník se jmény těch, kdo zemřeli ve sklepě. [[b]]Je mezi nimi i Věra Hájková.[[/b]]",
+      "zh": "5月6日早上，[[link:barricades-in-may-1945]]比尔森的消息还在电台里[[/link]]，坦克就开到了布拉格。[[b]]是德国人的。[[/b]]\n\n它们属于一支党卫军战斗群，从南边贝内绍夫附近的训练场开来，进城最近的路就是潘克拉茨。守在街垒后面的，有警察，也有从没受过训练的年轻人，带队的是打过第一次世界大战的老兵。\n\n一个德国指挥官抱怨说：“起义的人打得出乎意料地好，而且不怕死。”[[b]]坦克到了法院前面，就过不去了。[[/b]]\n\n下午，一架德国飞机炸中了电台大楼。电台搬进维诺赫拉迪的一座教堂，接着广播。\n\n党卫军把气撒在了没有打仗的人身上。乌索布斯卡街的住户躲进了地下室，以为那里安全。晚上八点半左右，士兵闯进去开枪，然后喊了一声“Auf！”，起来。十四岁的薇拉·哈伊科娃站了起来，他们又开枪打死了她。\n\n那间地下室里死了三十五个人，十个是孩子。隔壁的门洞里，又有十六个人被带到小花园，在墙边被枪杀。最小的三岁。\n\n士兵在地下室的门上用德语写了一行字：“死人！请勿入内！”\n\n就在那天夜里，城西来了另一支军队。起义指挥部报告说：\n\n[[quote:0]]\n\n“POA”是俄文，意思是俄罗斯解放军。他们大多是被德国人俘虏的苏联士兵。战俘营里天天有人饿死，很多人为了活命，穿上了德国军服。领头的将军叫弗拉索夫，大家就叫他们“弗拉索夫的人”。\n\n他们替德国人打过仗，有些人还镇压过[[link:a-warning-example-1944]]华沙的起义[[/link]]。现在德国要输了，苏联人正等着跟他们算账。他们想去投奔美国人，手里得有一件拿得出手的功劳。\n\n正好，布拉格的电台在用俄语求救。[[b]]于是，穿德国军服的俄国人，来帮捷克人打德国人。[[/b]]\n\n5月7日凌晨四点，党卫军又向潘克拉茨进攻，连破两座街垒，还从屋里赶出两千五百人当人质。弗拉索夫的人带着坦克来了。上午十点四十五分，阵地全都夺了回来。\n\n街上的人高兴，开会的人却在发愁：苏联红军就要到了，跟这些人站在一起，以后怎么交代？捷克民族议会在电台里声明，弗拉索夫的部队来打德国人，是他们自己的事。\n\n傍晚，弗拉索夫的部队又听说，美国人不会来布拉格，来的是苏联人。当天夜里，他们撤走了，留下大约三百名死者。活着的人带着这份功劳往西走，去找美国人投降。\n\n他们到底有没有救了布拉格，历史学家至今还在争论。库特尔瓦什尔将军是这样说的：\n\n[[quote:1]]\n\n他们一走，德国人又占了潘克拉茨的监狱。\n\n5月8日，德国将军已经在谈投降了，潘克拉茨还在打。守赖特克内赫特卡农庄的二十三个人被俘，党卫军逼他们挖好自己的坟墓，然后开了枪。[[b]]三天里，潘克拉茨、克尔奇和米赫莱有一百七十三人被杀害。[[/b]]\n\n今天，乌索布斯卡街叫“5月6日遇难者街”。一栋楼前立着一块碑，刻着地下室里遇难者的名字。[[b]]薇拉·哈伊科娃也在其中。[[/b]]",
+      "de": "Am Morgen des 6. Mai, [[link:barricades-in-may-1945]]als der Rundfunk noch von Pilsen sprach[[/link]], erreichten Panzer Prag. [[b]]Es waren deutsche.[[/b]]\n\nSie gehörten zu einer SS-Kampfgruppe vom Übungsplatz bei Benešov, südlich der Stadt, und der kürzeste Weg hinein führte über Pankrác. Hinter den Barrikaden standen Polizisten und junge Leute ohne jede Ausbildung, angeführt von Veteranen des Ersten Weltkriegs.\n\n„Die Aufständischen kämpfen wider Erwarten gut und furchtlos“, klagte ein deutscher Kommandeur. [[b]]Vor dem Gerichtsgebäude blieben die Panzer stecken.[[/b]]\n\nAm Nachmittag bombardierte ein deutsches Flugzeug das Rundfunkgebäude. Der Rundfunk zog in eine Kirche in Vinohrady um und sendete weiter.\n\nDie SS rächte sich an denen, die nicht kämpften. In der Úsobská-Straße waren die Mieter in den Keller gegangen, um in Sicherheit zu sein. Gegen halb neun Uhr abends drangen die Soldaten ein und schossen. Dann riefen sie: „Auf!“ Die vierzehnjährige Věra Hájková stand auf, und sie erschossen sie.\n\nIn diesem Keller starben fünfunddreißig Menschen, zehn davon Kinder. Aus dem Nachbareingang wurden weitere sechzehn in den Garten geführt und an der Wand erschossen. Das jüngste Kind war drei.\n\nAn die Kellertür schrieben die Soldaten: „Tote! Nicht eintreten!“\n\nIn derselben Nacht traf im Westen der Stadt eine andere Armee ein. Das Kommando des Aufstands meldete:\n\n[[quote:0]]\n\n„POA“ ist Russisch und steht für Russische Befreiungsarmee. Die meisten ihrer Männer waren sowjetische Soldaten, die in deutsche Gefangenschaft geraten waren. In den Lagern verhungerten jeden Tag Menschen, und viele hatten eine deutsche Uniform angezogen, um am Leben zu bleiben. Ihr General hieß Wlassow, und so nannte man sie die Wlassow-Leute.\n\nSie hatten für die Deutschen gekämpft, und einige von ihnen hatten geholfen, [[link:a-warning-example-1944]]den Aufstand in Warschau[[/link]] niederzuschlagen. Jetzt verlor Deutschland, und die Sowjets warteten darauf, mit ihnen abzurechnen. Sie wollten zu den Amerikanern, und dafür brauchten sie etwas, das sie vorweisen konnten.\n\nUnd gerade rief der Prager Rundfunk auf Russisch um Hilfe. [[b]]So kamen Russen in deutschen Uniformen, um den Tschechen gegen die Deutschen zu helfen.[[/b]]\n\nAm 7. Mai um vier Uhr früh griff die SS Pankrác erneut an. Sie durchbrach zwei Barrikaden und trieb 2.500 Menschen als Geiseln aus ihren Häusern. Die Wlassow-Leute kamen mit Panzern. Um Viertel vor elf waren alle Stellungen zurückerobert.\n\nAuf der Straße freute man sich, in den Sitzungen machte man sich Sorgen. Bald würde die Rote Armee hier sein, und wie sollte man ihr solche Verbündeten erklären? Der Tschechische Nationalrat ließ im Rundfunk erklären, der Kampf der Wlassow-Truppen gegen die Deutschen sei deren eigene Sache.\n\nGegen Abend erfuhren Wlassows Männer außerdem, dass die Amerikaner nicht nach Prag kommen würden. Kommen würden die Sowjets. In der Nacht zogen sie ab und ließen rund dreihundert Tote zurück. Die Lebenden machten sich mit ihrem Verdienst auf den Weg nach Westen, um sich den Amerikanern zu ergeben.\n\nOb sie Prag gerettet haben, darüber streiten Historiker bis heute. General Kutlvašr sagte es so:\n\n[[quote:1]]\n\nKaum waren sie fort, besetzten die Deutschen das Gefängnis Pankrác erneut.\n\nAm 8. Mai verhandelte ein deutscher General schon über die Kapitulation, und in Pankrác wurde noch immer gekämpft. Dreiundzwanzig Männer, die den Gutshof Reitknechtka verteidigt hatten, gerieten in Gefangenschaft. Die SS zwang sie, ihr eigenes Grab auszuheben, und erschoss sie dann. [[b]]In drei Tagen wurden in Pankrác, Krč und Michle 173 Menschen ermordet.[[/b]]\n\nDie Úsobská-Straße heißt heute Obětí 6. května, Straße der Opfer des 6. Mai. Vor einem der Häuser steht ein Denkmal mit den Namen derer, die im Keller starben. [[b]]Auch Věra Hájková ist darunter.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "Equipment of the Vlasov men: German uniforms, on the left arm the letters “POA”. Their tanks have white circles, and their motor vehicles Czechoslovak flags.",
+          "cz": "Vystrojení Vlasovců: Německé uniformy, na levé paži označení „POA“, tanky mají bílé kruhy a motorová jejich vozidla čs. vlajky.",
+          "zh": "弗拉索夫部队的装束：德国军服，左臂上有“POA”字样，坦克上画着白圈，汽车上挂着捷克斯洛伐克国旗。",
+          "de": "Ausrüstung der Wlassow-Leute: deutsche Uniformen, am linken Arm die Bezeichnung „POA“, die Panzer haben weiße Kreise und ihre Kraftfahrzeuge tschechoslowakische Fahnen."
+        },
+        "attribution": {
+          "en": "Situation report of the “Bartoš” command, 7 May 1945, 3:35 a.m.",
+          "cz": "Situační zpráva velitelství „Bartoš“, 7. května 1945, 3.35 hod.",
+          "zh": "“巴托什”指挥部军情报告，1945年5月7日凌晨3点35分",
+          "de": "Lagebericht des Kommandos „Bartoš“, 7. Mai 1945, 3.35 Uhr"
+        }
+      },
+      {
+        "text": {
+          "en": "The intervention of Vlasov’s units perhaps had more of a moral effect, both on the defenders, whose confidence in the fight against the Germans grew, and on the attacking Germans, whom the reports of the number of Vlasov’s units threw into considerable confusion.",
+          "cz": "Zásah Vlasovových jednotek měl snad více účinek morální, a to jak na obránce, jejichž sebedůvěra v boji proti Němcům byla posílena, tak na útočící Němce, u nichž zprávy o počtu jednotek, které měl generál Vlasov k dispozici, způsobily značný zmatek.",
+          "zh": "弗拉索夫部队参战，也许更多是士气上的作用。守城的人打德国人更有信心了；进攻的德国人听说弗拉索夫手下有那么多部队，乱了阵脚。",
+          "de": "Das Eingreifen der Wlassow-Einheiten hatte vielleicht eher eine moralische Wirkung, sowohl auf die Verteidiger, deren Selbstvertrauen im Kampf gegen die Deutschen wuchs, als auch auf die angreifenden Deutschen, bei denen die Meldungen über die Zahl der Einheiten Wlassows erhebliche Verwirrung stifteten."
+        },
+        "attribution": {
+          "en": "General Karel Kutlvašr, commander of the uprising",
+          "cz": "generál Karel Kutlvašr, velitel povstání",
+          "zh": "卡雷尔·库特尔瓦什尔将军，起义指挥官",
+          "de": "General Karel Kutlvašr, Kommandant des Aufstands"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "pankrac",
+        "relation": {
+          "en": "The shortest way into the city, and three days of fighting",
+          "cz": "Nejkratší cesta do města a tři dny bojů",
+          "zh": "进城最近的路，打了三天",
+          "de": "Der kürzeste Weg in die Stadt und drei Tage Kampf"
+        }
+      },
+      {
+        "slug": "building-of-high-court-in-prague-1782564438624",
+        "relation": {
+          "en": "Before this courthouse the German tanks got stuck",
+          "cz": "Před touto budovou soudu německé tanky uvázly",
+          "zh": "德国坦克到了法院前面，就过不去了",
+          "de": "Vor diesem Gerichtsgebäude blieben die deutschen Panzer stecken"
+        }
+      },
+      {
+        "slug": "husuv-sbor-vinohrady",
+        "relation": {
+          "en": "The bombed radio went on broadcasting from this church",
+          "cz": "Vybombardovaný rozhlas vysílal dál z tohoto kostela",
+          "zh": "电台被炸以后，搬到这座教堂里接着广播",
+          "de": "Aus dieser Kirche sendete der ausgebombte Rundfunk weiter"
+        }
+      },
+      {
+        "slug": "obeti-6-kvetna",
+        "relation": {
+          "en": "The former Úsobská Street, with Věra’s name on the memorial",
+          "cz": "Bývalá Úsobská ulice, na pomníku je i Věřino jméno",
+          "zh": "从前的乌索布斯卡街，碑上有薇拉的名字",
+          "de": "Die frühere Úsobská-Straße, auf dem Denkmal steht auch Věras Name"
+        }
+      },
+      {
+        "slug": "pomnik-ruske-osvobozenecke-armady-reporyje",
+        "relation": {
+          "en": "A small tank for the Russians in German uniforms",
+          "cz": "Malý tank pro Rusy v německých uniformách",
+          "zh": "一辆小坦克，纪念那些穿德国军服的俄国人",
+          "de": "Ein kleiner Panzer für die Russen in deutschen Uniformen"
+        }
+      },
+      {
+        "slug": "pomnik-obetem-prazskeho-povstani-doudlebska",
+        "relation": {
+          "en": "Here the twenty-three men from the farm were shot",
+          "cz": "Tady zastřelili třiadvacet mužů ze statku",
+          "zh": "农庄的二十三个人，就是在这里被枪杀的",
+          "de": "Hier wurden die dreiundzwanzig Männer vom Gutshof erschossen"
+        }
+      },
+      {
+        "slug": "pomnik-padlym-v-kvetnu-1945-michelska",
+        "relation": {
+          "en": "Eight more of the dead, among them a man who saved his neighbours by taking the blame alone",
+          "cz": "Dalších osm mrtvých, mezi nimi muž, který vzal všechno na sebe a zachránil sousedy",
+          "zh": "又有八个人死在这一带，其中一个独自认下一切，救了邻居",
+          "de": "Acht weitere Tote, darunter ein Mann, der alles auf sich nahm und seine Nachbarn rettete"
+        }
+      },
+      {
+        "slug": "stanice-metra-prazskeho-povstani",
+        "relation": {
+          "en": "The metro station named after the uprising, in the middle of the battlefield",
+          "cz": "Stanice metra pojmenovaná po povstání, uprostřed bývalého bojiště",
+          "zh": "以起义命名的地铁站，就在当年的战场中间",
+          "de": "Die nach dem Aufstand benannte U-Bahn-Station, mitten auf dem damaligen Schlachtfeld"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Prague_uprising",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "CombatChronicles",
+          "description": {
+            "en": "Andrey Vlasov, from Soviet general to German collaborator (YouTube)",
+            "cz": "Andrej Vlasov, od sovětského generála k německému kolaborantovi (YouTube, anglicky)",
+            "zh": "弗拉索夫：从苏联将军到替德国人打仗（YouTube，英语）",
+            "de": "Andrei Wlassow, vom sowjetischen General zum deutschen Kollaborateur (YouTube, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=L2XrQ8zOZs8"
+        },
+        {
+          "label": "Russian Liberation Army",
+          "description": {
+            "en": "Vlasov’s army (Wikipedia)",
+            "cz": "Vlasovova armáda (Wikipedie, anglicky)",
+            "zh": "弗拉索夫的军队（维基百科，英语）",
+            "de": "Die Wlassow-Armee (Wikipedia, auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/Russian_Liberation_Army"
+        },
+        {
+          "label": "HlídacíPes",
+          "description": {
+            "en": "The reports of 7 May 1945, hour by hour (in Czech)",
+            "cz": "Hlášení ze 7. května 1945, hodinu po hodině",
+            "zh": "1945年5月7日的军情报告，一小时一小时地看（捷克语）",
+            "de": "Die Meldungen vom 7. Mai 1945, Stunde für Stunde (auf Tschechisch)"
+          },
+          "url": "https://hlidacipes.org/vlasov-postupuje-na-ruzynske-letiste-konec-2-svetove-valky-v-dokumentech-7-kvetna-1945/"
+        },
+        {
+          "label": "Seznam Zprávy",
+          "description": {
+            "en": "The forgotten battle of Pankrác (in Czech)",
+            "cz": "Zapomenutá bitva o Pankrác",
+            "zh": "被遗忘的潘克拉茨之战（捷克语）",
+            "de": "Die vergessene Schlacht um Pankrác (auf Tschechisch)"
+          },
+          "url": "https://www.seznamzpravy.cz/clanek/zapomenuta-barikada-nejkrvavejsi-bitva-prazskeho-povstani-153229"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "the-men-on-the-bridge-1945",
+    "images": [
+      "/history/the-men-on-the-bridge-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "zh": "5月7日，特罗亚桥南端，德国坦克出现在桥的另一头。左边是杜别克夫妇，玛丽拿着两颗手榴弹；右边，荷兰水手和电车售票员都端起了枪。远处，那列缴来的火车正在开火。",
+        "en": "The south end of the Troja Bridge, 7 May. German tanks have appeared at the far end. On the left are the Doubeks, Marie with her two grenades. On the right, the Dutch sailor and the tram conductor have taken up their rifles. In the distance the captured train is firing.",
+        "cz": "Jižní konec Trojského mostu, 7. května. Na druhém konci se objevily německé tanky. Vlevo manželé Doubkovi, Marie se dvěma granáty. Vpravo se holandský námořník a průvodčí tramvaje chopili pušek. V dálce střílí ukořistěný vlak.",
+        "de": "Das Südende der Trojabrücke, 7. Mai. Am anderen Ende sind deutsche Panzer aufgetaucht. Links das Ehepaar Doubek, Marie mit ihren zwei Granaten. Rechts haben der niederländische Matrose und die Straßenbahnschaffnerin zu den Gewehren gegriffen. In der Ferne feuert der erbeutete Zug."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.347,
+    "year": {
+      "en": "7 May 1945",
+      "cz": "7. května 1945",
+      "zh": "1945年5月7日",
+      "de": "7. Mai 1945"
+    },
+    "title": {
+      "en": "The People on the Bridge",
+      "cz": "Lidé na mostě",
+      "zh": "守桥的人",
+      "de": "Die Menschen auf der Brücke"
+    },
+    "hookLine": {
+      "en": "A removal van, a captured train, a Dutch sailor and a married couple. Facing them, tanks.",
+      "cz": "Stěhovací vůz, ukořistěný vlak, holandský námořník a jedni manželé. Proti nim tanky.",
+      "zh": "一辆搬家货车，一列缴来的火车，一个荷兰水手，还有一对夫妻。对面是坦克。",
+      "de": "Ein Möbelwagen, ein erbeuteter Zug, ein niederländischer Matrose und ein Ehepaar. Ihnen gegenüber Panzer."
+    },
+    "summary": {
+      "en": "On 7 May, [[link:not-the-americans-1945]]while Pankrác was fighting[[/link]], tanks came from the other end of the city too.\n\nThese SS men came from the north. [[b]]To reach the centre they first had to cross the Vltava by the Troja Bridge.[[/b]] The summer before, their regiment had killed 642 people in the French village of Oradour.\n\nThere were three barricades on the bridge. Beside the one on the south bank stood a removal van. [[b]]That was the command post.[[/b]] The man inside, Jaromír Hošek, had once been a lieutenant of engineers.\n\nAmong the defenders were an engraver, a foundryman, a driver, an office clerk and a shopkeeper. [[b]]The shopkeeper had the machine gun.[[/b]] Růžena Kotrčová, thirty-one, was a tram conductor whose husband the Nazis had executed. Noorlandt, a Dutch sailor and former prisoner of war, had already fought in another district before he came here.\n\nIn the morning German guns opened fire from the slopes across the river. The men on the bridge had no artillery. [[b]]But they did have a train.[[/b]]\n\nTwo days earlier the crew of a German train with anti-aircraft guns had surrendered in Slaný. The insurgents repaired the guns, put together a crew and brought it in by way of Roztoky. It pulled onto a siding near the bridge and fired at the guns and armour on the far bank.\n\nThen the train was hit too and caught fire. At four in the afternoon the command in the rear gave it a proud name, “Falcon”, and appointed a new commander. [[b]]By then the train was past fighting.[[/b]]\n\nThe SS took about ten civilians from the houses by the bridge and sent them with a white flag to clear the barricade. As soon as shots came from the other side, the SS turned their guns on the civilians, and nearly all of them died. [[b]]The barricade stayed where it was.[[/b]]\n\nSome time after two the defenders took the bridge back. The two sides talked, and each called on the other to surrender. The Germans said they were willing, [[b]]but only to the Americans.[[/b]]\n\nAn hour later the guns started again. Buildings were burning all around, and the defenders could not see through the smoke. At about four the tanks crossed the bridge and made for the Holešovice power station. By evening there were thirty-nine men with rifles left here, and one machine gun. At 6.12 they sent a message to headquarters:\n\n[[quote:0]]\n\n[[b]]They did not know that headquarters had no aircraft at all.[[/b]] It was the few who were left that stopped the tanks at the power station. The fighting went on until midnight.\n\nOn the Hlávka Bridge, not far away, German tanks drove Czechs ahead of them, men, women and children. The other bank sent word: if this went on, German civilians would be tied to the next barricades. [[b]]The tanks stopped and pulled back.[[/b]]\n\nLieutenant Jan Doubek defended the Troja Bridge together with his wife Marie. He was killed. Marie, wounded herself, went through the lines to look for him, and told the command how many Germans there were and where their weapons stood. In his report, one officer spoke to her directly:\n\n[[quote:1]]\n\nThe next day both sides ceased fire. In the evening the SS drove out through the barricades with several dozen tanks, heading west to surrender to the Americans. [[b]]It was a busy road in those days.[[/b]]\n\nIn 1946 the bridge was renamed the Barricade Fighters’ Bridge. The writer Jan Drda put it into his “Silent Barricade”, which was later filmed. In the film the commander is still called Hošek, [[b]]but the lieutenant has gone, and he is now a Communist locksmith.[[/b]] The Dutchman of the story was replaced too, by a Polish girl.\n\nThe memorial by the bridge bears fifty-two names. On the first plaque there was also Růžena, the tram conductor. [[b]]That was a mistake. She had survived.[[/b]]",
+      "cz": "7. května, [[link:not-the-americans-1945]]zatímco se na Pankráci bojovalo[[/link]], přijely tanky i z druhého konce města.\n\nTihle esesáci přicházeli od severu. [[b]]Aby se dostali do centra, museli nejdřív přes Vltavu po Trojském mostě.[[/b]] Minulé léto jejich pluk zavraždil ve francouzské vesnici Oradour 642 lidí.\n\nNa mostě stály tři barikády. U té na jižním břehu parkoval stěhovací vůz. [[b]]To bylo velitelství.[[/b]] Seděl v něm Jaromír Hošek, bývalý poručík ženijního vojska.\n\nMost bránili rytec, slévač, šofér, úředník a jeden obchodník. [[b]]Ten měl na starosti kulomet.[[/b]] Růženě Kotrčové bylo jedenatřicet, jezdila jako průvodčí v tramvaji a manžela jí nacisté popravili. Holandský námořník Noorlandt, bývalý válečný zajatec, bojoval předtím už v jiné čtvrti a pak se přesunul sem.\n\nDopoledne začala z kopců za řekou střílet německá děla. Obránci mostu dělostřelectvo neměli. [[b]]Zato měli vlak.[[/b]]\n\nO dva dny dřív se ve Slaném vzdala osádka německého vlaku s protiletadlovými děly. Povstalci děla opravili, dali dohromady vlastní osádku a přijeli s ním přes Roztoky. Zajel na vlečku kousek od mostu a střílel na děla a obrněná vozidla na druhém břehu.\n\nPak zasáhli i vlak a začal hořet. Ve čtyři odpoledne mu velitelství v týlu dalo hrdé jméno Sokol a jmenovalo nového velitele. [[b]]To už ale vlak bojovat nemohl.[[/b]]\n\nZ domů u mostu vyvlekli esesáci asi deset civilistů a poslali je s bílým praporem odklidit barikádu. Jakmile se z druhé strany ozvala střelba, obrátili esesáci zbraně proti nim a téměř všichni zahynuli. [[b]]Barikáda zůstala stát.[[/b]]\n\nPo druhé hodině odpoledne dobyli obránci most zpátky. Obě strany vyjednávaly a každá žádala, aby se vzdala ta druhá. Němci řekli, že by se vzdali, [[b]]ale jen Američanům.[[/b]]\n\nZa hodinu začala děla znovu střílet. Všude kolem hořelo a obránci přes kouř neviděli. Kolem čtvrté přejely tanky most a zamířily k holešovické elektrárně. K večeru tu zbývalo devětatřicet mužů s puškami a jeden kulomet. V 18.12 poslali na velitelství zprávu:\n\n[[quote:0]]\n\n[[b]]Nevěděli, že velitelství nemá ani jedno letadlo.[[/b]] Tanky u elektrárny zastavila ta hrstka, která zbyla. Bojovalo se do půlnoci.\n\nNa nedalekém Hlávkově mostě hnaly německé tanky před sebou Čechy, muže, ženy i děti. Obránci z druhého břehu vzkázali, že jestli to neskončí, přivážou na další barikády německé civilisty. [[b]]Tanky zastavily a stáhly se.[[/b]]\n\nNadporučík Jan Doubek bránil Trojský most spolu s manželkou Marií. Padl. Marie, sama zraněná, ho šla hledat přes bojové linie a velitelství pak oznámila, kolik je tam Němců a kde mají zbraně. Jeden důstojník se na ni ve své zprávě obrátil přímo:\n\n[[quote:1]]\n\nDruhý den obě strany zastavily palbu. Večer projeli esesáci s několika desítkami tanků mezi barikádami a vydali se na západ, vzdát se Američanům. [[b]]Tou cestou se v těch dnech chodilo hodně.[[/b]]\n\nV roce 1946 se most přejmenoval na most Barikádníků. Spisovatel Jan Drda ho dostal do své Němé barikády a později se podle ní natočil film. Velitel se v něm pořád jmenuje Hošek, [[b]]jenže poručík zmizel a je z něj komunista a zámečník.[[/b]] I Holanďana z povídky vyměnili, za polskou dívku.\n\nNa pomníku u mostu je dvaapadesát jmen. Na první pamětní desce byla i průvodčí Růžena. [[b]]To byl omyl. Přežila.[[/b]]",
+      "zh": "5月7日，[[link:not-the-americans-1945]]潘克拉茨正在打仗的时候[[/link]]，城市的另一头也来了坦克。\n\n这支党卫军从北边来。[[b]]要进市中心，得先过伏尔塔瓦河上的特罗亚桥。[[/b]]前一年夏天，他们的团在法国村庄奥拉杜尔杀了六百四十二个人。\n\n桥上堆了三道街垒。南岸的街垒旁边，停着一辆搬家用的货车。[[b]]那是指挥部。[[/b]]坐在里面的雅罗米尔·霍谢克，从前是工兵中尉。\n\n守桥的有雕刻匠、铸工、司机、坐办公室的，还有一个开店的，[[b]]他管机枪。[[/b]]鲁热娜·科特尔乔娃三十一岁，在电车上卖票，她的丈夫被纳粹处死了。荷兰水手诺兰特当过战俘，在别的街区打完，又赶到了这里。\n\n上午，德国人的大炮从河对岸的山坡上打过来。守桥的人没有大炮。[[b]]但他们有一列火车。[[/b]]\n\n两天前，一列装着高射炮的德国火车在斯拉尼投降。起义的人修好了炮，凑齐了车组，从罗兹托基开了过来，停在桥边的岔道上，朝对岸的大炮和坦克开火。\n\n后来，火车也被打中，烧了起来。下午四点，后方的指挥部给它取了个威风的名字，叫“雄鹰”，还任命了新车长。[[b]]可这时候，车已经打不了仗了。[[/b]]\n\n党卫军从桥头的房子里抓来十来个平民，叫他们举着白旗去拆街垒。对岸枪声一响，党卫军就朝这些平民开了枪，几乎所有人都死了。[[b]]街垒没有拆掉。[[/b]]\n\n下午两点多，守桥的人把桥夺了回来。双方谈判，都叫对方投降。德国人说，投降可以，[[b]]但只向美国人投降。[[/b]]\n\n一个小时以后，大炮又响了。四周的房子在烧，烟太浓，守桥的人看不清。四点左右，坦克过了桥，朝霍莱绍维采的发电厂开去。到了傍晚，这里只剩下三十九个拿步枪的人和一挺机枪。六点十二分，他们给总部发了一份电文：\n\n[[quote:0]]\n\n[[b]]他们不知道，总部一架飞机也没有。[[/b]]就靠剩下的这些人，坦克在发电厂前面被挡住了。仗打到了半夜。\n\n离这里不远的赫拉夫卡桥上，德国坦克赶着捷克人走在前面，有男人，有女人，也有孩子。对岸派人传话：再这样，下一道街垒上绑的就是德国平民。[[b]]坦克停下，退了回去。[[/b]]\n\n扬·杜别克中尉和妻子玛丽一起守特罗亚桥。他阵亡了。玛丽受了伤，还是穿过火线去找他，回来的时候，她向指挥部报告了德国人有多少、武器摆在哪里。一位军官在报告里对她说：\n\n[[quote:1]]\n\n第二天，双方停了火。晚上，党卫军开着几十辆坦克穿过街垒，往西去向美国人投降。[[b]]那几天，走这条路的人很多。[[/b]]\n\n1946年，这座桥改名“街垒战士桥”。作家扬·德尔达把它写进了《沉默的街垒》，后来又拍成电影。电影里，指挥的人还姓霍谢克，[[b]]不过中尉不见了，他成了一个共产党员锁匠。[[/b]]小说里的荷兰人也换成了一个波兰姑娘。\n\n桥头的纪念碑上刻着五十二个名字。最早的一块纪念牌上，还有电车售票员鲁热娜。[[b]]那是刻错了。她活了下来。[[/b]]",
+      "de": "Am 7. Mai, [[link:not-the-americans-1945]]während in Pankrác gekämpft wurde[[/link]], kamen auch vom anderen Ende der Stadt Panzer.\n\nDiese SS-Männer kamen von Norden. [[b]]Um ins Zentrum zu gelangen, mussten sie erst auf der Trojabrücke über die Moldau.[[/b]] Im Sommer davor hatte ihr Regiment im französischen Dorf Oradour 642 Menschen ermordet.\n\nAuf der Brücke standen drei Barrikaden. Neben der am Südufer parkte ein Möbelwagen. [[b]]Das war der Befehlsstand.[[/b]] Darin saß Jaromír Hošek, ein ehemaliger Leutnant der Pioniere.\n\nDie Brücke verteidigten ein Graveur, ein Gießer, ein Fahrer, ein Büroangestellter und ein Ladenbesitzer. [[b]]Der bediente das Maschinengewehr.[[/b]] Růžena Kotrčová, einunddreißig, war Straßenbahnschaffnerin, ihren Mann hatten die Nazis hingerichtet. Der niederländische Matrose Noorlandt, ein ehemaliger Kriegsgefangener, hatte schon in einem anderen Viertel gekämpft, bevor er hierherkam.\n\nAm Vormittag eröffneten deutsche Geschütze von den Hängen jenseits des Flusses das Feuer. Die Verteidiger der Brücke hatten keine Artillerie. [[b]]Aber sie hatten einen Zug.[[/b]]\n\nZwei Tage zuvor hatte sich in Slaný die Mannschaft eines deutschen Zuges mit Flugabwehrkanonen ergeben. Die Aufständischen reparierten die Geschütze, stellten eine eigene Mannschaft zusammen und kamen damit über Roztoky. Der Zug fuhr auf ein Nebengleis nahe der Brücke und schoss auf die Geschütze und Panzerfahrzeuge am anderen Ufer.\n\nDann wurde auch der Zug getroffen und geriet in Brand. Um vier Uhr nachmittags gab ihm das Kommando im Hinterland einen stolzen Namen, „Falke“, und ernannte einen neuen Kommandanten. [[b]]Da konnte der Zug schon nicht mehr kämpfen.[[/b]]\n\nAus den Häusern an der Brücke holte die SS etwa zehn Zivilisten und schickte sie mit einer weißen Fahne los, die Barrikade wegzuräumen. Sobald von der anderen Seite Schüsse fielen, richtete die SS die Waffen auf die Zivilisten, und fast alle starben. [[b]]Die Barrikade blieb stehen.[[/b]]\n\nNach zwei Uhr eroberten die Verteidiger die Brücke zurück. Beide Seiten verhandelten, und jede forderte die andere auf, sich zu ergeben. Die Deutschen sagten, sie seien dazu bereit, [[b]]aber nur gegenüber den Amerikanern.[[/b]]\n\nEine Stunde später begannen die Geschütze von neuem. Ringsum brannte es, und die Verteidiger konnten durch den Rauch nichts sehen. Gegen vier überquerten die Panzer die Brücke und fuhren auf das Kraftwerk Holešovice zu. Am Abend waren hier noch neununddreißig Männer mit Gewehren übrig und ein Maschinengewehr. Um 18.12 Uhr schickten sie eine Meldung an das Hauptquartier:\n\n[[quote:0]]\n\n[[b]]Sie wussten nicht, dass das Hauptquartier kein einziges Flugzeug hatte.[[/b]] Es waren die wenigen Übriggebliebenen, die die Panzer am Kraftwerk aufhielten. Gekämpft wurde bis Mitternacht.\n\nAuf der nahen Hlávka-Brücke trieben deutsche Panzer Tschechen vor sich her, Männer, Frauen und Kinder. Vom anderen Ufer kam die Botschaft: Wenn das nicht aufhöre, würden an die nächsten Barrikaden deutsche Zivilisten gebunden. [[b]]Die Panzer hielten an und zogen sich zurück.[[/b]]\n\nOberleutnant Jan Doubek verteidigte die Trojabrücke zusammen mit seiner Frau Marie. Er fiel. Marie, selbst verwundet, ging durch die Kampflinien, um ihn zu suchen, und meldete dem Kommando, wie viele Deutsche dort waren und wo ihre Waffen standen. Ein Offizier wandte sich in seinem Bericht direkt an sie:\n\n[[quote:1]]\n\nAm nächsten Tag stellten beide Seiten das Feuer ein. Am Abend fuhr die SS mit mehreren Dutzend Panzern zwischen den Barrikaden hindurch nach Westen, um sich den Amerikanern zu ergeben. [[b]]Auf diesem Weg war in jenen Tagen viel Betrieb.[[/b]]\n\n1946 wurde die Brücke in Brücke der Barrikadenkämpfer umbenannt. Der Schriftsteller Jan Drda nahm sie in seine „Stumme Barrikade“ auf, die später verfilmt wurde. Im Film heißt der Kommandant immer noch Hošek, [[b]]nur der Leutnant ist verschwunden, er ist jetzt ein kommunistischer Schlosser.[[/b]] Auch der Niederländer aus der Erzählung wurde ersetzt, durch ein polnisches Mädchen.\n\nAuf dem Denkmal an der Brücke stehen zweiundfünfzig Namen. Auf der ersten Gedenktafel stand auch Růžena, die Schaffnerin. [[b]]Das war ein Irrtum. Sie hatte überlebt.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "zh": "第21警察区请求出动低空攻击机，打击特罗亚桥以北的南坡，那里有四门大炮，已经朝霍莱绍维采打了六个小时。",
+          "en": "Police district 21 requests an attack by low-flying aircraft on the southern slope north of the Troja Bridge, where there are four guns that have been shelling Holešovice for six hours.",
+          "cz": "Policejní revír 21 prosí o zásah hloubkových letců proti jižnímu svahu severně od Trojského mostu, kde jsou umístěna čtyři děla, která po šest hodin ostřelují Holešovice.",
+          "de": "Polizeirevier 21 bittet um einen Angriff von Tieffliegern auf den Südhang nördlich der Trojabrücke, wo vier Geschütze stehen, die seit sechs Stunden Holešovice beschießen."
+        },
+        "attribution": {
+          "zh": "霍莱绍维采指挥所电文，1945年5月7日18点12分",
+          "en": "Message from the Holešovice command, 7 May 1945, 6.12 p.m.",
+          "cz": "fonogram velitelství v Holešovicích, 7. května 1945, 18.12 hod.",
+          "de": "Meldung des Kommandos Holešovice, 7. Mai 1945, 18.12 Uhr"
+        }
+      },
+      {
+        "text": {
+          "en": "We did not give you a rifle. You were given two grenades, and you went. … You came back to us with a wounded hand and without your husband, who will never come again. With people such as he was, such as you are … we could stand up to an enormously superior enemy.",
+          "cz": "Pušku jsme Vám nedali. Dostala jste dva granáty a šla jste. … Vrátila jste se nám se zraněnou rukou a bez manžela, který už nikdy nepřijde. S takovými, jako byl on, jako jste Vy … s takovými lidmi jsme mohli čelit ohromné přesile.",
+          "zh": "枪，我们没有给您。您拿了两颗手榴弹，就去了。……您回到我们这里，手受了伤，丈夫却再也不会回来了。有他这样的人，有您这样的人……我们才能抵挡那么强大的敌人。",
+          "de": "Ein Gewehr haben wir Ihnen nicht gegeben. Sie bekamen zwei Granaten und gingen los. … Sie kamen zu uns zurück mit verwundeter Hand und ohne Ihren Mann, der nie mehr kommen wird. Mit solchen Menschen, wie er einer war, wie Sie einer sind … konnten wir einer gewaltigen Übermacht standhalten."
+        },
+        "attribution": {
+          "en": "Lieutenant Bedřich Černík, in his report, to Marie Doubková",
+          "cz": "nadporučík Bedřich Černík ve své zprávě, Marii Doubkové",
+          "zh": "贝德日赫·切尔尼克中尉的报告，写给玛丽·杜别科娃",
+          "de": "Oberleutnant Bedřich Černík in seinem Bericht, an Marie Doubková"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "most-barikadniku",
+        "relation": {
+          "en": "The old Troja Bridge stood here, the present one is newer",
+          "cz": "Tady stál starý Trojský most, dnešní je novější",
+          "zh": "从前的特罗亚桥就在这里，桥已经重建过",
+          "de": "Hier stand die alte Trojabrücke, die heutige ist jünger"
+        }
+      },
+      {
+        "slug": "roztoky-u-prahy",
+        "relation": {
+          "en": "The train with the anti-aircraft guns came from here",
+          "cz": "Odtud přijel vlak s protiletadlovými děly",
+          "zh": "装着高射炮的火车从这里开来",
+          "de": "Von hier kam der Zug mit den Flugabwehrkanonen"
+        }
+      },
+      {
+        "slug": "teplarna-holesovice",
+        "relation": {
+          "en": "At this power station the tanks were stopped",
+          "cz": "U této elektrárny tanky zastavili",
+          "zh": "坦克开到这座发电厂前，被挡住了",
+          "de": "An diesem Kraftwerk wurden die Panzer aufgehalten"
+        }
+      },
+      {
+        "slug": "hlavkuv-most",
+        "relation": {
+          "en": "On this bridge the German tanks stopped and turned back",
+          "cz": "Na tomto mostě německé tanky zastavily a stáhly se",
+          "zh": "德国坦克在这座桥上停下，退了回去",
+          "de": "Auf dieser Brücke hielten die deutschen Panzer an und zogen sich zurück"
+        }
+      },
+      {
+        "slug": "socha-barikadniku",
+        "relation": {
+          "en": "A woman kneeling beside a fallen fighter",
+          "cz": "Žena klečící u padlého bojovníka",
+          "zh": "一位女人跪在倒下的战士身旁",
+          "de": "Eine Frau, die neben einem gefallenen Kämpfer kniet"
+        }
+      },
+      {
+        "slug": "pomnik-padlych-barikadniku",
+        "relation": {
+          "en": "Jan Doubek’s name is on this memorial",
+          "cz": "Na tomto pomníku je i jméno Jana Doubka",
+          "zh": "碑上有扬·杜别克的名字",
+          "de": "Auf diesem Denkmal steht auch der Name Jan Doubek"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Prague_uprising",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "Timeline - the 1940s",
+          "description": {
+            "en": "The Prague Uprising of 1945 (YouTube)",
+            "cz": "Pražské povstání 1945 (YouTube, anglický název)",
+            "zh": "1945年的布拉格起义（YouTube，英语标题）",
+            "de": "Der Prager Aufstand 1945 (YouTube, englischer Titel)"
+          },
+          "url": "https://www.youtube.com/watch?v=vNg7ZISAerg"
+        },
+        {
+          "label": "Praha 7",
+          "description": {
+            "en": "The fight for the Troja Bridge, hour by hour (in Czech)",
+            "cz": "Boje o Trojský most, hodinu po hodině",
+            "zh": "特罗亚桥之战，一小时一小时地看（捷克语）",
+            "de": "Der Kampf um die Trojabrücke, Stunde für Stunde (auf Tschechisch)"
+          },
+          "url": "https://www.praha7.cz/boje-o-trojsky-most/"
+        },
+        {
+          "label": "Moderní dějiny",
+          "description": {
+            "en": "Ten minutes from the film “Silent Barricade” (in Czech)",
+            "cz": "Desetiminutový sestřih filmu Němá barikáda",
+            "zh": "电影《沉默的街垒》十分钟片段（捷克语）",
+            "de": "Zehn Minuten aus dem Film „Stumme Barrikade“ (auf Tschechisch)"
+          },
+          "url": "https://www.moderni-dejiny.cz/clanek/nema-barikada/"
+        },
+        {
+          "label": "Český rozhlas Dvojka",
+          "description": {
+            "en": "“Silent Barricade”: the film and the facts (in Czech)",
+            "cz": "Němá barikáda v Holešovicích, film vs. skutečnost",
+            "zh": "《沉默的街垒》：电影和真事（捷克语）",
+            "de": "„Stumme Barrikade“: Film und Wirklichkeit (auf Tschechisch)"
+          },
+          "url": "https://dvojka.rozhlas.cz/nema-barikada-v-holesovicich-film-vs-skutecnost-7505267"
+        },
+        {
+          "label": "VHÚ",
+          "description": {
+            "en": "Jaroslav Cabicar, the captain in charge of all Holešovice (in Czech)",
+            "cz": "Jaroslav Cabicar, velitel obrany Holešovic",
+            "zh": "雅罗斯拉夫·察比察尔，管整个霍莱绍维采的上尉（捷克语）",
+            "de": "Jaroslav Cabicar, der Kommandant der Verteidigung von Holešovice (auf Tschechisch)"
+          },
+          "url": "https://www.vhu.cz/jaroslav-cabicar/"
         }
       ],
       "caption": {

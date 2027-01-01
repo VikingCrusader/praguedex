@@ -66,10 +66,10 @@ export const HISTORY_ERA_LINES = [
     line: { en: 'Nazi occupation, the assassination of Heydrich, Lidice, and the Prague Uprising.', cz: 'Nacistická okupace, atentát na Heydricha, Lidice a Pražské povstání.', zh: '纳粹占领、刺杀海德里希、利迪策惨案，以及布拉格起义。', de: "Die nationalsozialistische Besatzung, das Attentat auf Heydrich, Lidice und der Prager Aufstand." } },
   { key: 'third-republic', years: { en: '1945–1948', cz: '1945–1948', zh: '1945年－1948年', de: "1945–1948" },
     title: { en: 'From Liberation to the Iron Curtain', cz: 'Od osvobození k železné oponě', zh: '从解放到铁幕', de: "Von der Befreiung zum Eisernen Vorhang" },
-    line: { en: 'Liberation, the expulsion of the Germans, and the Communist takeover in February 1948.', cz: 'Osvobození, odsun Němců a komunistický převrat v únoru 1948.', zh: '解放、驱逐德意志人，以及1948年2月的共产党夺权。', de: "Die Befreiung, die Vertreibung der Deutschen und die kommunistische Machtübernahme im Februar 1948." } },
+    line: { en: 'Liberation, the expulsion of the Germans, a free election, and a city caught between East and West.', cz: 'Osvobození, odsun Němců, svobodné volby a město mezi Východem a Západem.', zh: '解放、驱逐德意志人、一场自由选举，以及夹在东西方之间的布拉格。', de: "Die Befreiung, die Vertreibung der Deutschen, eine freie Wahl und eine Stadt zwischen Ost und West." } },
   { key: 'cold-war-sorrow', years: { en: '1948–1968', cz: '1948–1968', zh: '1948年－1968年', de: "1948–1968" },
     title: { en: 'From February to Spring', cz: 'Od Února k jaru', zh: '从二月到春天', de: "Vom Februar zum Frühling" },
-    line: { en: 'Communist rule: show trials, the Stalin monument above the river, and the Prague Spring.', cz: 'Vláda komunistů: politické procesy, Stalinův pomník nad řekou a Pražské jaro.', zh: '共产党统治：政治审判、河岸高处的斯大林像，以及布拉格之春。', de: "Kommunistische Herrschaft: Schauprozesse, das Stalin-Denkmal über dem Fluss und der Prager Frühling." } },
+    line: { en: 'The Communist takeover of February 1948, show trials, the Stalin monument above the river, and the Prague Spring.', cz: 'Komunistický převrat v únoru 1948, politické procesy, Stalinův pomník nad řekou a Pražské jaro.', zh: '1948年2月的共产党夺权、政治审判、河岸高处的斯大林像，以及布拉格之春。', de: "Die kommunistische Machtübernahme im Februar 1948, Schauprozesse, das Stalin-Denkmal über dem Fluss und der Prager Frühling." } },
   { key: 'occupation-and-dissent', years: { en: '1968–1989', cz: '1968–1989', zh: '1968年－1989年', de: "1968–1989" },
     title: { en: 'From Tanks to Velvet', cz: 'Od tanků k sametu', zh: '从坦克到丝绒', de: "Von Panzern zu Samt" },
     line: { en: 'The invasion of 1968, Jan Palach, the grey years of normalisation, Charter 77, and the Velvet Revolution.', cz: 'Invaze roku 1968, Jan Palach, šedá léta normalizace, Charta 77 a sametová revoluce.', zh: '1968年的入侵、扬·帕拉赫、灰暗的正常化年代、七七宪章，以及天鹅绒革命。', de: "Die Invasion von 1968, Jan Palach, die grauen Jahre der Normalisierung, die Charta 77 und die Samtene Revolution." } },
@@ -90,4 +90,5 @@ export const WRITTEN_ERAS = new Set([
   'chimneys-and-song',
   'brief-independence',
   'nazi-nightmare',
+  'third-republic',
 ]);

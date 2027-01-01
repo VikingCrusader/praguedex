@@ -73698,6 +73698,227 @@ export const historyEvents = [
       }
     }
   },
+  {
+    "slug": "the-lights-come-on-1945",
+    "images": [
+      "/history/the-lights-come-on-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Old Town Square, 16 May 1945. Edvard Beneš and his wife Hana are back, standing in front of the burnt-out town hall, with flowers and applause all around. In the corner on the right, German prisoners of war and civilians are clearing a barricade, and a man with a stick keeps an eye on them.",
+        "cz": "Staroměstské náměstí, 16. května 1945. Edvard Beneš a jeho žena Hana jsou zpátky a stojí před vyhořelou radnicí, kolem nich květiny a potlesk. V rohu vpravo odklízejí němečtí zajatci a civilisté barikádu a muž s klackem na ně dohlíží.",
+        "zh": "1945年5月16日，老城广场。爱德华·贝奈斯和妻子哈娜回来了，站在烧毁的市政厅前，四周都是鲜花和掌声。右边的角落里，德国俘虏和德意志平民在清理街垒，一个拿棍子的人盯着他们。",
+        "de": "Altstädter Ring, 16. Mai 1945. Edvard Beneš und seine Frau Hana sind zurück und stehen vor dem ausgebrannten Rathaus, ringsum Blumen und Applaus. In der Ecke rechts räumen deutsche Kriegsgefangene und Zivilisten eine Barrikade ab, ein Mann mit einem Stock bewacht sie."
+      }
+    ],
+    "era": "third-republic",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.37,
+    "year": {
+      "en": "15–16 May 1945",
+      "cz": "15.–16. května 1945",
+      "zh": "1945年5月15日至16日",
+      "de": "15.–16. Mai 1945"
+    },
+    "title": {
+      "en": "The Lights Come On",
+      "cz": "Rozsvítilo se",
+      "zh": "灯又亮了",
+      "de": "Die Lichter gehen wieder an"
+    },
+    "hookLine": {
+      "en": "One evening Prague was allowed to open its curtains. The next day the president came home.",
+      "cz": "Jednoho večera směla Praha roztáhnout závěsy. Druhý den se vrátil prezident.",
+      "zh": "这天晚上，布拉格终于可以拉开窗帘了。第二天，总统回来了。",
+      "de": "Eines Abends durfte Prag die Vorhänge wieder öffnen. Am nächsten Tag kam der Präsident heim."
+    },
+    "summary": {
+      "zh": "打仗的那几年，一到晚上，布拉格家家户户都得拉紧窗帘，[[link:london-calling-1940]]躲在后面听伦敦的广播[[/link]]。\n\n1945年5月15日，军事司令部下令：全城取消灯火管制。[[b]]布拉格的窗户又亮了。[[/b]]\n\n同一天，头两条电车线路也开动了，只是跑不远。起义的时候，[[link:barricades-in-may-1945]]电车被推去当了街垒[[/link]]，坏了四百四十七辆。要等到8月底，白天的线路才全部恢复。\n\n街垒也在一天天变矮。搬石头的，主要是德国俘虏，还有被关起来的德意志平民。他们有的是占领时期从德国来的，有的祖祖辈辈就住在布拉格。大多数人没有受过审判，被关只因为是德意志人。\n\n第二天，5月16日，总统回来了。\n\n布尔诺的车站打坏了，专列只好从旁边的小城布兰斯科出发。火车开进威尔逊车站，爱德华·贝奈斯在车上挥手，姑娘们戴着花环等他。街上贴着：“布拉格向建设者总统致敬。”一家商店的橱窗用俄语和捷克语各写了一遍“欢迎”。\n\n打仗的时候，[[link:london-calling-1940]]捷克人有两个总统[[/link]]。另一个，埃米尔·哈卡，三天前刚刚被捕。他病得很重，连话都说不了，却被关进了潘克拉茨监狱的医院。医生请求把他转到疗养院，没有获准。贝奈斯后来说，本来不该这样对他，可自己什么也没有做。6月27日，哈卡死在了那里。\n\n三十四辆汽车穿过市中心。瓦茨拉夫广场两边站满了人，手帕挥成一片。老城广场上，讲台就搭在市政厅前面，[[link:before-they-left-1945]]那座楼八天前刚刚烧掉[[/link]]。国歌响过，贝奈斯开口了：\n\n[[quote:0]]\n\n接着，他讲到怎样建一个新的家：政党要少一些，捷克人和斯洛伐克人的关系要重新安排。还有：\n\n[[quote:1]]\n\n这个国家有大约三百万德意志人，许多人家已经在这里住了几百年。[[b]]更好、更美的人性，和清除德意志人，出现在同一篇讲话里。[[/b]]\n\n车队开过查理大桥，上了城堡。总统到家了。\n\n弗尔绍维采有个七岁的男孩。解放那几天，他一直缠着妈妈，要她带他去看坦克。坦克他看到了，很喜欢。\n\n战后的那些日子，他还看到了别的。一群戴着三色带的人，没有谁任命过他们，把德意志人带到索科尔体育馆门口，用警棍打。他说，那是在折磨人。旁边的公园里有许多尖石头：\n\n[[quote:2]]\n\n仗打完了，窗帘拉开了。[[b]]孩子们什么都看得见。[[/b]]",
+      "en": "All through the war, when evening came, every household in Prague had to draw its curtains tight, [[link:london-calling-1940]]and behind them people listened to London[[/link]].\n\nOn 15 May 1945 the military command gave an order: the blackout was over, in the whole city. [[b]]The windows of Prague lit up again.[[/b]]\n\nThat same day the first two tram lines started running, though they did not get very far. In the uprising [[link:barricades-in-may-1945]]trams had been pushed over to make barricades[[/link]], and 447 cars were damaged. It took until the end of August before all the daytime lines were back.\n\nThe barricades were getting lower day by day. Most of the people carrying the stones were German prisoners of war and interned German civilians. Some had come from Germany during the occupation, others were from families that had lived in Prague for generations. Most had never been tried. They were locked up because they were German.\n\nThe next day, 16 May, the president came back.\n\nThe station in Brno had been wrecked, so his special train left from Blansko, a small town nearby. As it pulled into Wilson Station Edvard Beneš was waving, and girls with flowers in their hair were waiting for him. “Prague greets the president and builder,” said a poster. One shop window said “welcome” twice, once in Russian and once in Czech.\n\nDuring the war [[link:london-calling-1940]]the Czechs had had two presidents[[/link]]. The other one, Emil Hácha, had been arrested three days before. He was so ill that he could no longer speak, yet he was locked up in the hospital of Pankrác prison. A doctor asked for him to be moved to a sanatorium and was refused. Beneš later said that Hácha should not have been treated like this, but he did nothing for him. Hácha died there on 27 June.\n\nThirty-four cars drove through the centre. Wenceslas Square was lined with people, and handkerchiefs were waving everywhere. On Old Town Square the platform stood in front of the town hall, [[link:before-they-left-1945]]burnt out only eight days before[[/link]]. The anthem was played, and Beneš began:\n\n[[quote:0]]\n\nThen he spoke of how to build a new home. There should be fewer political parties, and a new relationship between Czechs and Slovaks. And also:\n\n[[quote:1]]\n\nThere were about three million Germans in the country, and many of their families had lived there for centuries. [[b]]A better, more beautiful humanity and the liquidation of the Germans were in one and the same speech.[[/b]]\n\nThe cars crossed Charles Bridge and went up to the Castle. The president was home.\n\nIn Vršovice there lived a boy of seven. In the days of the liberation he kept begging his mother to take him to see the tanks. He did see them, and he liked them very much.\n\nIn those days after the war he saw something else as well. Men wearing tricolour ribbons, appointed by nobody, took Germans to the door of the Sokol hall and beat them with truncheons. They were tormenting them, he said. In the park nearby there were a lot of sharp stones:\n\n[[quote:2]]\n\nThe war was over and the curtains were open. [[b]]The children could see everything.[[/b]]",
+      "cz": "Za války musela každá pražská domácnost večer pevně zatáhnout závěsy. [[link:london-calling-1940]]Lidé za nimi poslouchali Londýn[[/link]].\n\n15. května 1945 vydalo vojenské velitelství rozkaz: zatemnění se ruší, a to v celé Praze. [[b]]Pražská okna se zase rozsvítila.[[/b]]\n\nTéhož dne vyjely i první dvě tramvajové linky, i když nedojely daleko. Za povstání [[link:barricades-in-may-1945]]posloužily tramvaje jako barikády[[/link]] a 447 vozů bylo poškozeno. Všechny denní linky jezdily znovu až koncem srpna.\n\nBarikády byly den ode dne nižší. Kameny z nich odnášeli hlavně němečtí zajatci a internovaní němečtí civilisté. Někteří přišli z Německa za okupace, jiní pocházeli z rodin, které žily v Praze po generace. Většinu z nich nikdo nesoudil. Zavřeli je jen proto, že byli Němci.\n\nDruhý den, 16. května, se vrátil prezident.\n\nBrněnské nádraží bylo zničené, a tak zvláštní vlak vyjel z nedalekého Blanska. Když přijížděl na Wilsonovo nádraží, Edvard Beneš mával a čekala na něj děvčata s věnečky ve vlasech. „Praha zdraví presidenta budovatele,“ stálo na plakátu. V jedné výloze bylo „vítáme vás“ hned dvakrát, rusky a česky.\n\nZa války [[link:london-calling-1940]]měli Češi prezidenty dva[[/link]]. Toho druhého, Emila Háchu, zatkli o tři dny dřív. Byl tak nemocný, že už nemohl mluvit, a přesto ho zavřeli do vězeňské nemocnice na Pankráci. Lékař žádal, aby ho převezli do sanatoria, ale nedovolili to. Beneš později řekl, že se to stát nemělo, sám pro něj ale nic neudělal. Hácha tam 27. června zemřel.\n\nCentrem projelo třicet čtyři aut. Václavské náměstí lemovaly davy a všude se mávalo kapesníky. Na Staroměstském náměstí stála tribuna před radnicí, [[link:before-they-left-1945]]která vyhořela teprve před osmi dny[[/link]]. Zazněla hymna a Beneš začal:\n\n[[quote:0]]\n\nPotom mluvil o tom, jak postavit nový domov. Politických stran mělo být méně a poměr Čechů a Slováků se měl uspořádat nově. A také:\n\n[[quote:1]]\n\nV zemi žily asi tři miliony Němců a mnohé jejich rodiny tu byly doma celá staletí. [[b]]Lepší a krásnější lidství i likvidace Němců se vešly do jednoho projevu.[[/b]]\n\nKolona přejela Karlův most a vystoupala na Hrad. Prezident byl doma.\n\nVe Vršovicích bydlel sedmiletý kluk. Ve dnech osvobození pořád prosil maminku, aby ho vzala na tanky. Tanky viděl a moc se mu líbily.\n\nV těch dnech po válce viděl i něco jiného. Lidé s trikolorami, které nikdo nejmenoval, vodili Němce ke vchodu do sokolovny a bili je pendreky. Mučili je, řekl. V parku naproti byla spousta špičatých kamenů:\n\n[[quote:2]]\n\nBylo po válce a závěsy byly roztažené. [[b]]Děti viděly všechno.[[/b]]",
+      "de": "Während des Krieges musste in Prag jeden Abend jeder Haushalt die Vorhänge fest zuziehen, [[link:london-calling-1940]]und dahinter hörte man London[[/link]].\n\nAm 15. Mai 1945 gab das Militärkommando einen Befehl heraus: Die Verdunkelung ist aufgehoben, in der ganzen Stadt. [[b]]Prags Fenster leuchteten wieder.[[/b]]\n\nAm selben Tag fuhren auch die ersten beiden Straßenbahnlinien, allerdings nicht sehr weit. Im Aufstand [[link:barricades-in-may-1945]]hatte man aus Straßenbahnen Barrikaden gemacht[[/link]], 447 Wagen waren beschädigt. Erst Ende August waren alle Tageslinien wieder in Betrieb.\n\nDie Barrikaden wurden von Tag zu Tag niedriger. Die Steine trugen vor allem deutsche Kriegsgefangene und internierte deutsche Zivilisten weg. Manche waren während der Besatzung aus Deutschland gekommen, andere stammten aus Familien, die seit Generationen in Prag lebten. Die meisten hatten nie vor Gericht gestanden. Man hatte sie eingesperrt, weil sie Deutsche waren.\n\nAm nächsten Tag, dem 16. Mai, kam der Präsident zurück.\n\nDer Bahnhof in Brünn war zerstört, deshalb fuhr der Sonderzug im nahen Städtchen Blansko ab. Als er in den Wilson-Bahnhof einfuhr, winkte Edvard Beneš, und Mädchen mit Blumenkränzen im Haar warteten auf ihn. „Prag grüßt den Präsidenten und Erbauer“, stand auf einem Plakat. In einem Schaufenster hieß es gleich zweimal „Willkommen“, auf Russisch und auf Tschechisch.\n\nIm Krieg [[link:london-calling-1940]]hatten die Tschechen zwei Präsidenten gehabt[[/link]]. Den anderen, Emil Hácha, hatte man drei Tage zuvor verhaftet. Er war so krank, dass er nicht mehr sprechen konnte, und trotzdem sperrte man ihn ins Krankenhaus des Gefängnisses Pankrác. Ein Arzt bat darum, ihn in ein Sanatorium zu verlegen, doch das wurde nicht erlaubt. Beneš sagte später, so hätte man nicht mit ihm umgehen dürfen, tat selbst aber nichts für ihn. Am 27. Juni starb Hácha dort.\n\nVierunddreißig Autos fuhren durch die Innenstadt. Am Wenzelsplatz standen die Menschen dicht an dicht, überall winkten Taschentücher. Auf dem Altstädter Ring stand die Tribüne vor dem Rathaus, [[link:before-they-left-1945]]das erst acht Tage zuvor ausgebrannt war[[/link]]. Die Hymne erklang, und Beneš begann:\n\n[[quote:0]]\n\nDann sprach er davon, wie das neue Zuhause gebaut werden solle. Es sollte weniger Parteien geben und ein neues Verhältnis zwischen Tschechen und Slowaken. Und außerdem:\n\n[[quote:1]]\n\nIm Land lebten etwa drei Millionen Deutsche, viele ihrer Familien seit Jahrhunderten. [[b]]Eine bessere, schönere Menschlichkeit und die Liquidierung der Deutschen standen in ein und derselben Rede.[[/b]]\n\nDie Kolonne fuhr über die Karlsbrücke und hinauf zur Burg. Der Präsident war zu Hause.\n\nIn Vršovice wohnte ein siebenjähriger Junge. In den Tagen der Befreiung bettelte er seine Mutter an, mit ihm die Panzer anzuschauen. Er bekam sie zu sehen, und sie gefielen ihm sehr.\n\nIn jener Zeit nach dem Krieg sah er noch etwas anderes. Männer mit Trikolorebändern, von niemandem ernannt, führten Deutsche zum Eingang der Sokol-Halle und schlugen sie mit Knüppeln. Sie quälten sie, sagte er. Im Park gegenüber lagen viele spitze Steine:\n\n[[quote:2]]\n\nDer Krieg war vorbei, die Vorhänge waren offen. [[b]]Die Kinder konnten alles sehen.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "We are returning to our homeland, the government and I, after one of the most terrible wars in history. […] In Prague the war began and in Prague it ended. […] Czechs and Slovaks are rising again […] to begin a new, blessed life […] for a new humanity, a better, more perfect, more beautiful humanity, as Masaryk understood and proclaimed it.",
+          "cz": "Vracíme se do vlasti – vláda a já – po jedné z nejstrašnějších válek historie. […] V Praze válka začala a v Praze skončila. […] Češi a Slováci znovu vstávají […], aby […] začali nový požehnaný život […] za nové lidství, lidství lepší, dokonalejší, krásnější, lidství, jak je chápal a hlásal Masaryk.",
+          "zh": "政府和我，在历史上最可怕的战争之一过后，回到了祖国。……战争在布拉格开始，也在布拉格结束。……捷克人和斯洛伐克人重新站起来……开始新的、蒙福的生活……为了一种新的人性，更好、更完善、更美的人性，正如马萨里克所理解、所宣扬的那样。",
+          "de": "Wir kehren in die Heimat zurück, die Regierung und ich, nach einem der schrecklichsten Kriege der Geschichte. […] In Prag hat der Krieg begonnen, und in Prag ist er zu Ende gegangen. […] Tschechen und Slowaken erheben sich wieder […], um ein neues, gesegnetes Leben zu beginnen […] für eine neue Menschlichkeit, eine bessere, vollkommenere, schönere Menschlichkeit, wie Masaryk sie verstand und verkündete."
+        },
+        "attribution": {
+          "en": "Edvard Beneš, Old Town Square, 16 May 1945",
+          "cz": "Edvard Beneš, Staroměstské náměstí, 16. května 1945",
+          "zh": "爱德华·贝奈斯，老城广场，1945年5月16日",
+          "de": "Edvard Beneš, Altstädter Ring, 16. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "It will be necessary […] to liquidate, above all without compromise, the Germans in the Czech lands and the Hungarians in Slovakia, in whatever way this liquidation can be carried out in the interest of a united national state of Czechs and Slovaks. Let our motto be: to de-Germanise our homeland for good, culturally, economically, politically.",
+          "cz": "Bude třeba […] vylikvidovat zejména nekompromisně Němce v zemích českých a Maďary na Slovensku, jak se jen likvidace ta dá v zájmu jednotného národního státu Čechů a Slováků vůbec provést. Heslem naším budiž: definitivně odgermanisovat naši vlast, kulturně, hospodářsky, politicky.",
+          "zh": "必须……尤其要毫不妥协地清除捷克地区的德意志人和斯洛伐克的匈牙利人，为了捷克人和斯洛伐克人统一的民族国家，能做到什么地步，就做到什么地步。我们的口号应当是：在文化上、经济上、政治上，彻底去除我们祖国的德意志成分。",
+          "de": "Es wird nötig sein, […] vor allem kompromisslos die Deutschen in den böhmischen Ländern und die Ungarn in der Slowakei zu liquidieren, soweit sich diese Liquidierung im Interesse eines einheitlichen Nationalstaats der Tschechen und Slowaken überhaupt durchführen lässt. Unsere Losung sei: unsere Heimat endgültig zu entgermanisieren, kulturell, wirtschaftlich, politisch."
+        },
+        "attribution": {
+          "en": "Edvard Beneš, Old Town Square, 16 May 1945",
+          "cz": "Edvard Beneš, Staroměstské náměstí, 16. května 1945",
+          "zh": "爱德华·贝奈斯，老城广场，1945年5月16日",
+          "de": "Edvard Beneš, Altstädter Ring, 16. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "The guards forced the Germans to roll those stones upwards, like up a hill, and beat them while they did it, and then they were covered in blood. And by then I was crying, and by then I wanted to go home.",
+          "cz": "[…] gardisti nutili Němce válet ty kameny do výšky, jako z kopce, a přitom je bili, pak byli od krve. A to už jsem brečel, a už jsem chtěl jít domů.",
+          "zh": "那些卫队的人逼德意志人把石头往高处滚，像滚上山坡那样，一边滚一边打，后来他们身上都是血。那时候我已经哭了，我已经想回家了。",
+          "de": "Die Gardisten zwangen die Deutschen, diese Steine nach oben zu rollen, wie einen Hang hinauf, und schlugen sie dabei, dann waren sie voller Blut. Und da habe ich schon geweint, und da wollte ich schon nach Hause."
+        },
+        "attribution": {
+          "en": "K. P., seven years old in 1945, interviewed in 2017",
+          "cz": "K. P., v roce 1945 sedmiletý, rozhovor z roku 2017",
+          "zh": "K. P.，1945年时七岁，2017年接受采访",
+          "de": "K. P., 1945 sieben Jahre alt, Interview von 2017"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "Wilson Station: the special train arrived here",
+          "cz": "Wilsonovo nádraží: sem přijel zvláštní vlak",
+          "zh": "当年的威尔逊车站，专列开到了这里",
+          "de": "Der Wilson-Bahnhof: Hier kam der Sonderzug an"
+        }
+      },
+      {
+        "slug": "socha-edvarda-benese",
+        "relation": {
+          "en": "The president who came home",
+          "cz": "Prezident, který se vrátil",
+          "zh": "回到祖国的总统",
+          "de": "Der heimgekehrte Präsident"
+        }
+      },
+      {
+        "slug": "pankrac",
+        "relation": {
+          "en": "Emil Hácha lay in the prison hospital here",
+          "cz": "Ve zdejší vězeňské nemocnici ležel Emil Hácha",
+          "zh": "哈卡躺在这里的监狱医院里",
+          "de": "Im Gefängniskrankenhaus lag hier Emil Hácha"
+        }
+      },
+      {
+        "slug": "wenceslas-square",
+        "relation": {
+          "en": "Crowds lined the square as the cars went by",
+          "cz": "Kolem projíždějících aut tu stály davy",
+          "zh": "车队经过，广场两边站满了人",
+          "de": "Hier säumten Menschenmengen den Weg der Autos"
+        }
+      },
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "Beneš spoke in front of its ruins",
+          "cz": "Před jejími troskami Beneš promluvil",
+          "zh": "贝奈斯在它的废墟前讲话",
+          "de": "Vor seinen Trümmern sprach Beneš"
+        }
+      },
+      {
+        "slug": "charles-bridge",
+        "relation": {
+          "en": "The cars crossed it on the way to the Castle",
+          "cz": "Tudy jela kolona na Hrad",
+          "zh": "车队从这里开往城堡",
+          "de": "Über sie fuhr die Kolonne zur Burg"
+        }
+      },
+      {
+        "slug": "prague-castle",
+        "relation": {
+          "en": "The president was home again",
+          "cz": "Prezident byl zase doma",
+          "zh": "总统回到了这里",
+          "de": "Der Präsident war wieder zu Hause"
+        }
+      },
+      {
+        "slug": "heroldovy-sady",
+        "relation": {
+          "en": "The park the boy from Vršovice remembered",
+          "cz": "Park, na který vzpomínal kluk z Vršovic",
+          "zh": "弗尔绍维采的男孩记得的那座公园",
+          "de": "Der Park, an den sich der Junge aus Vršovice erinnerte"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Edvard_Bene%C5%A1",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "British Movietone",
+          "description": {
+            "en": "Dr Beneš Returns to Prague: newsreel from 1945 (YouTube)",
+            "cz": "Návrat dr. Beneše do Prahy: týdeník z roku 1945 (YouTube, anglicky)",
+            "zh": "《贝奈斯博士回到布拉格》：1945年的新闻片（YouTube，英语）",
+            "de": "Dr. Beneš kehrt nach Prag zurück: Wochenschau von 1945 (YouTube, auf Englisch)"
+          },
+          "url": "https://www.youtube.com/watch?v=aSSpmrzJmKc"
+        },
+        {
+          "label": "Národní archiv",
+          "description": {
+            "en": "The train timetable and the programme of 16 May (in Czech)",
+            "cz": "Jízdní řád vlaku a program 16. května",
+            "zh": "专列时刻表和5月16日的日程（捷克语）",
+            "de": "Zugfahrplan und Programm des 16. Mai (auf Tschechisch)"
+          },
+          "url": "https://na.gov.cz/labyrint/1945-rok-zlomu/kveten1945/16-05-1945"
+        },
+        {
+          "label": "Digitální pracovna",
+          "description": {
+            "en": "An excerpt from the speech (in Czech)",
+            "cz": "Část Benešova projevu",
+            "zh": "贝奈斯讲话节选（捷克语）",
+            "de": "Auszug aus der Rede (auf Tschechisch)"
+          },
+          "url": "https://digitalnipracovna.cz/tema/valka-skoncila-a-co-dal-1945-1948/aktivity/projev-prezidenta-benese-16-5-1945"
+        },
+        {
+          "label": "VHÚ",
+          "description": {
+            "en": "How the barricades disappeared (in Czech)",
+            "cz": "Jak mizely barikády",
+            "zh": "街垒是怎样消失的（捷克语）",
+            "de": "Wie die Barrikaden verschwanden (auf Tschechisch)"
+          },
+          "url": "https://www.vhu.cz/prednaska-barikady-v-prazskem-povstani-prilakala-dve-desitky-zajemcu/"
+        },
+        {
+          "label": "Univerzita Karlova",
+          "description": {
+            "en": "Prague childhoods 1945–1948: the thesis with K. P.’s memories (in Czech)",
+            "cz": "Dětství a mládí ve třetí republice: práce se vzpomínkami K. P.",
+            "zh": "1945至1948年的布拉格童年：收录K. P.回忆的论文（捷克语）",
+            "de": "Kindheit in Prag 1945–1948: die Arbeit mit K. P.s Erinnerungen (auf Tschechisch)"
+          },
+          "url": "https://dspace.cuni.cz/handle/20.500.11956/90661"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
 ];
 
 // Era-overview cards live in their own file (see historyOverviews.js).

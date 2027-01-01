@@ -861,7 +861,7 @@ export const HISTORY_ERAS = [
     key: 'third-republic',
     order: 21,
     themeClass: 'era-third-republic',
-    hasContent: false,
+    hasContent: true,
     title: {
       en: 'From Liberation to the Iron Curtain',
       cz: 'Od osvobození k železné oponě',
@@ -875,10 +875,10 @@ export const HISTORY_ERAS = [
       de: "1945–1948",
     },
     tagline: {
-      en: "Liberation comes in May 1945, the Germans of Bohemia are driven out, and a free election puts the communists in first place. Three years later they take everything else, and a foreign minister falls from a window.",
-      cz: "V květnu 1945 přijde osvobození, čeští Němci jsou vyhnáni a svobodné volby vynesou komunisty na první místo. O tři roky později si vezmou i všechno ostatní a ministr zahraničí vypadne z okna.",
-      zh: "1945年5月，解放来了，波希米亚的德意志人被赶走，一场自由选举把共产党推到了第一。三年后，他们拿走了剩下的一切，一位外交部长从窗口坠落。",
-      de: "Im Mai 1945 kommt die Befreiung, die Deutschen Böhmens werden vertrieben, und eine freie Wahl bringt die Kommunisten auf den ersten Platz. Drei Jahre später nehmen sie sich alles andere, und ein Außenminister stürzt aus einem Fenster.",
+      en: "Liberation comes in May 1945. The lights go on again, the trams run again, the Germans are driven out, and an election puts the communists in first place. Prague wants to be a bridge between East and West, but the two ends of the bridge are drifting further and further apart.",
+      cz: "V květnu 1945 přijde osvobození. Znovu se rozsvítí, znovu jezdí tramvaje, Němci jsou vyhnáni a volby vynesou komunisty na první místo. Praha chce být mostem mezi Východem a Západem, jenže oba konce mostu se od sebe stále víc vzdalují.",
+      zh: "1945年5月，解放来了。灯重新亮起，电车重新开动，德意志人被赶走，一场选举把共产党推到了第一。布拉格想做东西方之间的一座桥，可桥的两头，正在越离越远。",
+      de: "Im Mai 1945 kommt die Befreiung. Die Lichter gehen wieder an, die Straßenbahnen fahren wieder, die Deutschen werden vertrieben, und eine Wahl bringt die Kommunisten auf den ersten Platz. Prag möchte eine Brücke zwischen Ost und West sein, doch die beiden Enden der Brücke rücken immer weiter auseinander.",
     },
   },
   {
@@ -899,10 +899,10 @@ export const HISTORY_ERAS = [
       de: "1948–1968",
     },
     tagline: {
-      en: "From February 1948 the party runs everything. Show trials, a giant Stalin on the hill above the river, and then, slowly, a thaw, until in 1968 Prague starts to believe that socialism could have a human face.",
-      cz: "Od února 1948 rozhoduje o všem strana. Politické procesy, obří Stalin na pláni nad řekou a pak pomalé tání, až Praha v roce 1968 uvěří, že socialismus může mít lidskou tvář.",
-      zh: "1948年二月以后，一切都由党说了算。政治审判，河边山坡上巨大的斯大林像，再然后，冰慢慢化了，直到1968年，布拉格开始相信，社会主义也可以有一张人的面孔。",
-      de: "Ab Februar 1948 bestimmt die Partei über alles. Schauprozesse, ein riesiger Stalin auf dem Hügel über dem Fluss und dann, langsam, ein Tauwetter, bis Prag 1968 zu glauben beginnt, der Sozialismus könne ein menschliches Antlitz haben.",
+      en: "In February 1948 the communists take everything, and a foreign minister falls from a window. Show trials, a giant Stalin on the hill above the river, and then, slowly, a thaw, until in 1968 Prague starts to believe that socialism could have a human face.",
+      cz: "V únoru 1948 si komunisté vezmou všechno a ministr zahraničí vypadne z okna. Politické procesy, obří Stalin na pláni nad řekou a pak pomalé tání, až Praha v roce 1968 uvěří, že socialismus může mít lidskou tvář.",
+      zh: "1948年二月，共产党拿走了一切，一位外交部长从窗口坠落。政治审判，河边山坡上巨大的斯大林像，再然后，冰慢慢化了，直到1968年，布拉格开始相信，社会主义也可以有一张人的面孔。",
+      de: "Im Februar 1948 nehmen sich die Kommunisten alles, und ein Außenminister stürzt aus einem Fenster. Schauprozesse, ein riesiger Stalin auf dem Hügel über dem Fluss und dann, langsam, ein Tauwetter, bis Prag 1968 zu glauben beginnt, der Sozialismus könne ein menschliches Antlitz haben.",
     },
   },
   {

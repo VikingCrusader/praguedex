@@ -802,6 +802,7 @@ export const EXPEDITION_XP_OVERRIDES = {
   'kostel-sv-jana-nepomuckeho-tetin':       60,
   'socha-premysla-otakara-ii':              120, // a statue beside the ceske-budejovice card
   'socha-jana-pernera':                     120, // a statue beside the zamek-pardubice card
+  'pamatnik-diky-ameriko':                  120, // a memorial beside the plzen card
   'vlassky-dvur':                           120, // Kutná Hora: five cards in one day
   'kartuziansky-klaster-valdice':           120, // beside the jicin card, seen from outside only (a prison)
   'sousosi-sv-vojtecha-a-radima-libice':    120, // a statue beside hradiste-libice (60 until it became secret, 2026-11-15)
@@ -861,6 +862,8 @@ export const SECRET_SLUGS = new Set([
   'socha-jana-pernera',
   // The village destroyed two weeks after Lidice (1942); user's call, 2026-12-30.
   'pamatnik-lezaky',
+  // Plzeň's thanks to the US Army, beside the `plzen` card; user's call, 2027-01-01.
+  'pamatnik-diky-ameriko',
   // Three more near ones with little weight of their own, each tied to a
   // History event (user's call, 2026-11-16): the 1179 battle village, the spa
   // town and the chateau that named the Lobkowicz family.

@@ -50947,6 +50947,151 @@ Am heftigsten wurde in Krč um die nahe Brauerei Pragovar gekämpft, in der eine
 🎁 Bonus: Die Brauerei steht noch, an derselben Straße, nur Bier wird dort längst nicht mehr gebraut. Nach dem Ersten Weltkrieg gehörte sie einer Firma namens Brauerei der Tschechoslowakischen Legionen. Auch dort trug eine Tafel Kryštofs Namen, mit dem Datum 6. Mai 1945.`,
     },
   },
+  // Secret card (user's call, 2027-01-01), linked from ninety-kilometres-1945;
+  // second Plzeň card beside `plzen`. Sources: ČT24 (1948, 1951, 1968, 1969,
+  // 1990), cs.wikipedia, encyklopedie.plzen.eu, plzen.eu (the 2018 pylons).
+  // Sources differ on the first stone (1946 or 1947), so no year is given.
+  {
+    name: 'Thank You, America! Memorial',
+    slug: 'pamatnik-diky-ameriko',
+    localizedNames: { cz: 'Památník Díky, Ameriko!', zh: '“谢谢你，美国！”纪念碑', de: 'Denkmal „Danke, Amerika!“' },
+    labels: ['monument', 'world-wars', 'outside'],
+    coordinates: { lat: 49.743975163501965, lng: 13.37266013530732 },
+    rarity: 'expedition',
+    xpReward: 120,
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/D%C3%ADky,_Ameriko!',
+    description: {
+      en: `Two granite pillars, each more than six metres tall, stand at a busy crossroads in Plzeň and say the same thing twice, one in English, the other in Czech: thank you, America, for liberating this city on 6 May 1945. Saying thank you usually takes a second. Plzeň needed fifty years.
+
+Soon after the war a foundation stone was laid here for a monument to the American soldiers. Then, in February 1948, the Communists took power, and from now on only the Red Army was supposed to have liberated the country. That May, students came with little paper American flags and covered the stone with flowers. Some seventy to eighty people were arrested. The stone was hidden from view, and people kept coming. In March 1951 city workers dug it up and took it away.
+
+Everyone still knew where it had been. In May 1968 thousands of people in Plzeň sang the American anthem. A year later they came again, and this time truncheons and a water cannon were waiting. For the next twenty years the place was guarded, and still, now and then, somebody left a flower. In 1990 President Václav Havel tapped a new foundation stone into place, with the American ambassador Shirley Temple Black beside him, once the most famous child in Hollywood. The monument was unveiled on 6 May 1995. The bronze disc in the middle of the white star is a map of Europe, showing the way the American armies came.
+
+🎁 Bonus: These are not the first pillars. The Czech granite of the originals cracked, and in 2016 they had to be cut down before they fell on someone. The new ones, twenty-two tonnes each, have stood here since 2018. They come from a quarry in the south of France, so Plzeň now thanks America in English and Czech, on French stone.`,
+
+      cz: `Dva žulové pylony, každý přes šest metrů vysoký, stojí na rušné plzeňské křižovatce a říkají totéž dvakrát, jeden anglicky, druhý česky: díky, Ameriko, za osvobození města 6. května 1945. Poděkovat trvá obvykle vteřinu. Plzni to trvalo padesát let.
+
+Brzy po válce tu položili základní kámen pomníku americkým vojákům. V únoru 1948 se ale moci chopili komunisté a od té chvíle směla republiku osvobodit jen Rudá armáda. V květnu toho roku přišli studenti s papírovými americkými vlaječkami a kámen zasypali květinami. Zatčeno bylo asi sedmdesát až osmdesát lidí. Kámen potom zakryli, a lidé chodili dál. V březnu 1951 ho pracovníci technických služeb vykopali a odvezli.
+
+Kde stál, věděli všichni i tak. V květnu 1968 zpívaly v Plzni tisíce lidí americkou hymnu. Za rok přišli znovu a tentokrát na ně čekaly obušky a vodní dělo. Dalších dvacet let se místo hlídalo, a přece tu čas od času někdo nechal květinu. Roku 1990 poklepal na nový základní kámen prezident Václav Havel a s ním přijela americká velvyslankyně Shirley Temple-Blacková, kdysi nejslavnější dítě Hollywoodu. Pomník byl odhalen 6. května 1995. Bronzová deska uprostřed bílé hvězdy je mapa Evropy a ukazuje, kudy americké armády postupovaly.
+
+🎁 Bonus: Tyhle pylony nejsou první. Česká žula těch původních popraskala a v roce 2016 je museli odříznout, než na někoho spadnou. Nové tu stojí od roku 2018 a každý váží dvaadvacet tun. Pocházejí z lomu na jihu Francie, takže Plzeň dnes děkuje Americe anglicky a česky na francouzském kameni.`,
+
+      zh: `比尔森一个繁忙的路口，立着两根六米多高的花岗岩石柱。一根说英语，一根说捷克语，说的是同一句话：谢谢你，美国，1945年5月6日解放了这座城市。说一声谢谢，通常只要一秒钟。比尔森用了五十年。
+
+战争结束后不久，人们就在这里埋下奠基石，准备给美国士兵立一座纪念碑。1948年2月，共产党掌了权，从此官方只承认，解放这个国家的是红军。那年5月，学生们举着纸做的美国小旗来到这里，用鲜花盖满了奠基石，七八十人被抓。石头后来被遮了起来，还是有人来。1951年3月，市里的工人干脆把它挖出来，运走了。
+
+石头没了，大家还记得地方。1968年5月，几千人在比尔森唱起了美国国歌。第二年他们又来，等着他们的是警棍和水炮。此后二十年，这里一直有人看守，可还是时不时有人悄悄放下一枝花。1990年，总统瓦茨拉夫·哈维尔为新的奠基石敲下一锤，一起来的美国大使叫秀兰·邓波儿，小时候是好莱坞最有名的童星。1995年5月6日，纪念碑终于揭幕。地上那颗白色五角星的中间，嵌着一块铜盘，那是一张欧洲地图，标着美军一路走来的路线。
+
+🎁 彩蛋：这两根石柱是后来换的。原先那两根用的是捷克花岗岩，裂了缝，2016年只好锯掉，免得砸到人。新石柱每根重二十二吨，2018年立在了这里，石料来自法国南部。所以，比尔森如今是用英语和捷克语，在法国石头上向美国道谢。`,
+
+      de: `Zwei Granitpfeiler, jeder über sechs Meter hoch, stehen an einer belebten Kreuzung in Pilsen und sagen zweimal dasselbe, der eine auf Englisch, der andere auf Tschechisch: danke, Amerika, für die Befreiung der Stadt am 6. Mai 1945. Danke zu sagen dauert gewöhnlich eine Sekunde. Pilsen brauchte dafür fünfzig Jahre.
+
+Bald nach dem Krieg wurde hier der Grundstein für ein Denkmal der amerikanischen Soldaten gelegt. Im Februar 1948 übernahmen die Kommunisten die Macht, und von nun an durfte nur noch die Rote Armee das Land befreit haben. Im Mai jenes Jahres kamen Studenten mit kleinen amerikanischen Papierfahnen und bedeckten den Stein mit Blumen. Etwa siebzig bis achtzig Menschen wurden festgenommen. Der Stein wurde verdeckt, und die Leute kamen weiter. Im März 1951 gruben städtische Arbeiter ihn aus und brachten ihn fort.
+
+Wo er gelegen hatte, wussten trotzdem alle. Im Mai 1968 sangen Tausende in Pilsen die amerikanische Hymne. Ein Jahr später kamen sie wieder, und diesmal warteten Schlagstöcke und ein Wasserwerfer. Zwanzig Jahre lang wurde der Ort bewacht, und doch legte hin und wieder jemand eine Blume hin. 1990 klopfte Präsident Václav Havel einen neuen Grundstein fest, und mit ihm kam die amerikanische Botschafterin Shirley Temple Black, einst das berühmteste Kind Hollywoods. Am 6. Mai 1995 wurde das Denkmal enthüllt. Die Bronzescheibe in der Mitte des weißen Sterns ist eine Europakarte und zeigt, welchen Weg die amerikanischen Armeen nahmen.
+
+🎁 Bonus: Es sind nicht die ersten Pfeiler. Der tschechische Granit der alten bekam Risse, und 2016 musste man sie absägen, bevor sie auf jemanden fielen. Die neuen stehen seit 2018 hier und wiegen je zweiundzwanzig Tonnen. Sie stammen aus einem Steinbruch in Südfrankreich. So dankt Pilsen Amerika heute auf Englisch und Tschechisch, auf französischem Stein.`,
+    },
+  },
+  // Two cards from the user's coordinates (2027-01-01): the square with the stone
+  // to the three fallen, and the bust on the town hall. Sources: two stones,
+  // Filandr/Moravec/Sulc at the pin, Dvorak/Padior/Siml up the slope (Commons
+  // photos, vets.cz, which also has the unknown man at Petra Rezka x Taborska); cs.wikipedia (square, town hall, Kutlvasr);
+  // kudyznudy.cz (town hall barricade); Seznam Zpravy (the fighting on 8 May);
+  // Praha 4 press release 2025 (last barricade at Paloucek); CT24 (Toussaint,
+  // chess, pension). How the men died is not known. Sources disagree
+  // whether the square was renamed in 1997 or 1998.
+  {
+    name: 'General Kutlvašr Square',
+    slug: 'namesti-generala-kutlvasra',
+    localizedNames: { cz: 'Náměstí Generála Kutlvašra', zh: '库特尔瓦什尔将军广场', de: 'General-Kutlvašr-Platz' },
+    labels: ['square', 'monument', 'world-wars', 'park'],
+    coordinates: { lat: 50.06212965393353, lng: 14.439063666089801 },
+    rarity: 'rare',
+    xpReward: 20,
+    district: 'Praha 4',
+    quarter: 'Nusle',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/N%C3%A1m%C4%9Bst%C3%AD_Gener%C3%A1la_Kutlva%C5%A1ra',
+    description: {
+      en: `The park in front of Nusle Town Hall is a friendly place, with a playground, a row of plane trees and some twenty magnolias that stop people in their tracks every spring. Under one of the magnolias there is also a low dark stone. Most people walk past without seeing it.
+
+It says: "In May 1945 there fell here Václav Filandr, Milan Moravec, Antonín Šulc. Honour to their memory." Up the slope, under the pines, a second stone names three more: Jan Dvořák, Ladislav Padior and Václav Šiml. How the six men died the stones do not say. What was going on around them is known. From 6 May the SS had been attacking from the south, through Pankrác, and the way to the city centre led down Táborská Street. On 8 May they got past the courthouse once more. At about two in the afternoon a barricade up at Palouček stopped them, a few minutes' walk from here. For three hours the two sides fired at each other, and then news of the surrender came. At that crossroads there is a stone too. It says that an unknown man fell there.
+
+Had the SS broken through, the next barricade was waiting right beside this park. The people of Nusle had built it across the street at the town hall out of paving stones and an overturned tram. The Germans never got past it.
+
+🎁 Bonus: This square has changed its name again and again. It was named after the historian Palacký, under the occupation after St Cyril, then after Palacký again, the Czechoslovak legionaries and the Paris Commune. Since the late 1990s it has belonged to General Karel Kutlvašr, who commanded the Prague Uprising.`,
+
+      cz: `Park před nuselskou radnicí je přívětivé místo: dětské hřiště, řada platanů a asi dvacet magnolií, u kterých se každé jaro zastavují i ti, kdo spěchají. Pod jednou z magnolií stojí také nízký tmavý kámen. Většina lidí ho mine, aniž by si ho všimla.
+
+Stojí na něm: „V květnu 1945 zde padli Václav Filandr, Milan Moravec, Antonín Šulc. Čest jejich památce.“ Nahoře ve svahu pod borovicemi jsou na druhém kameni další tři jména: Jan Dvořák, Ladislav Padior a Václav Šiml. Jak těch šest mužů zemřelo, kameny neříkají. Co se kolem nich dělo, se ví. Od 6. května útočili esesáci od jihu přes Pankrác a cesta do centra vedla dolů Táborskou ulicí. 8. května znovu pronikli za soud. Kolem druhé odpoledne je zastavila barikáda nahoře na Paloučku, pár minut chůze odtud. Tři hodiny po sobě obě strany střílely, a pak přišla zpráva o kapitulaci. I na té křižovatce stojí kámen. Píše se na něm, že tu padl neznámý muž.
+
+Kdyby se esesáci probili, čekala další barikáda hned vedle tohoto parku. Nuselští ji postavili napříč ulicí u radnice z dlažebních kostek a převrácené tramvaje. Přes ni už Němci neprošli.
+
+🎁 Bonus: Tohle náměstí měnilo jméno znovu a znovu. Jmenovalo se po historikovi Palackém, za okupace po svatém Cyrilovi, pak zase po Palackém, po československých legionářích a po Pařížské komuně. Od konce devadesátých let patří generálu Karlu Kutlvašrovi, který velel Pražskému povstání.`,
+
+      zh: `努塞尔市政厅前面的公园很讨人喜欢：有孩子玩的游乐场，有一排悬铃木，还有二十来棵玉兰，每年春天，赶路的人也会停下来看一眼。一棵玉兰树下，还有一块矮矮的深色石头，多数人走过去，都没有注意到它。
+
+石头上刻着：“1945年5月，瓦茨拉夫·菲兰德尔、米兰·莫拉维茨、安东宁·舒尔茨在此阵亡。向他们致敬。”山坡上的松树底下还有第二块碑，又是三个名字：扬·德沃夏克、拉迪斯拉夫·帕迪奥尔、瓦茨拉夫·希姆尔。这六个人是怎么死的，碑上没有写。当时周围发生了什么，我们是知道的。从5月6日起，党卫军从南边进攻潘克拉茨，要去市中心，就得沿着塔博尔斯卡街往下走。5月8日，他们又冲过了法院。下午两点左右，坡上帕洛切克的一座街垒拦住了他们，从这里走过去只要几分钟。双方对射了三个小时，直到传来投降的消息。那个路口也有一块碑，上面写着，一位无名男子在此阵亡。
+
+要是党卫军冲了过来，下一座街垒就在这个公园旁边。努塞尔的居民用铺路石和一辆掀翻的电车，在市政厅门口把整条街堵住了。德国人始终没能越过这里。
+
+🎁 彩蛋：这个广场一再改名。它先是叫历史学家帕拉茨基的名字，占领时期改叫圣西里尔，后来又改回帕拉茨基，再后来是捷克斯洛伐克军团和巴黎公社。从上世纪九十年代末起，它属于卡雷尔·库特尔瓦什尔将军，布拉格起义的指挥官。`,
+
+      de: `Der Park vor dem Rathaus Nusle ist ein freundlicher Ort: ein Spielplatz, eine Reihe Platanen und rund zwanzig Magnolien, vor denen jeden Frühling auch eilige Leute stehen bleiben. Unter einer der Magnolien steht außerdem ein niedriger dunkler Stein. Die meisten gehen vorbei, ohne ihn zu bemerken.
+
+Darauf steht: „Im Mai 1945 fielen hier Václav Filandr, Milan Moravec, Antonín Šulc. Ehre ihrem Andenken.“ Oben am Hang unter den Kiefern nennt ein zweiter Stein drei weitere Namen: Jan Dvořák, Ladislav Padior und Václav Šiml. Wie die sechs Männer starben, sagen die Steine nicht. Was um sie herum geschah, weiß man. Seit dem 6. Mai griff die SS von Süden her über Pankrác an, und der Weg ins Zentrum führte die Táborská-Straße hinunter. Am 8. Mai drang sie noch einmal über das Gerichtsgebäude hinaus vor. Gegen zwei Uhr nachmittags hielt eine Barrikade oben am Palouček sie auf, wenige Gehminuten von hier. Drei Stunden lang beschossen sich beide Seiten, dann kam die Nachricht von der Kapitulation. Auch an dieser Kreuzung steht ein Stein. Darauf steht, dass hier ein unbekannter Mann fiel.
+
+Wäre die SS durchgebrochen, hätte die nächste Barrikade gleich neben diesem Park gewartet. Die Leute von Nusle hatten sie am Rathaus quer über die Straße gebaut, aus Pflastersteinen und einer umgestürzten Straßenbahn. An ihr kamen die Deutschen nicht mehr vorbei.
+
+🎁 Bonus: Dieser Platz hat immer wieder den Namen gewechselt. Er hieß nach dem Historiker Palacký, unter der Besatzung nach dem heiligen Kyrill, dann wieder nach Palacký, nach den tschechoslowakischen Legionären und nach der Pariser Kommune. Seit Ende der neunziger Jahre gehört er General Karel Kutlvašr, der den Prager Aufstand befehligte.`,
+    },
+  },
+  {
+    name: 'Bust of Karel Kutlvašr',
+    slug: 'busta-karla-kutlvasra',
+    localizedNames: { cz: 'Busta Karla Kutlvašra', zh: '卡雷尔·库特尔瓦什尔胸像', de: 'Büste von Karel Kutlvašr' },
+    labels: ['sculpture', 'world-wars', 'communism'],
+    coordinates: { lat: 50.062460280499145, lng: 14.440039582754313 },
+    rarity: 'rare',
+    xpReward: 20,
+    district: 'Praha 4',
+    quarter: 'Nusle',
+    wikipediaUrl: 'https://cs.wikipedia.org/wiki/Karel_Kutlva%C5%A1r',
+    description: {
+      en: `On the side of Nusle Town Hall that faces the square there is a modest bust of a general. He got the whole square as well, though rather late. While he was alive, the state had something else for him: a life sentence, and after that a job as a night watchman a few streets away.
+
+Karel Kutlvašr fought in the Czechoslovak Legions in Russia and was a general at thirty-three. In May 1945 he commanded the Prague Uprising. On 8 May the German general Rudolf Toussaint signed the surrender of his troops in the city, and they were allowed to leave for the west. Kutlvašr had saved many lives. Moscow saw only that the Germans had got away to the Americans, and within weeks the Soviet ambassador was demanding his dismissal.
+
+In December 1948 the Communists arrested him. He was sentenced to life for treason and reduced to the rank of private. In Leopoldov prison he met Toussaint again, who was serving life too. A fellow prisoner recalled that the two respected each other and were said to play chess in their cell with makeshift pieces. Kutlvašr was released in 1960, his health broken. At first he was refused a pension, among other reasons because his wife was able to work. Later he got 230 crowns a month, and he earned a little more by guarding the Nusle brewery at night. He died in October 1961.
+
+🎁 Bonus: Since May 2025 the old brewery has had a monument to its night watchman, in the shape of a flag. It carries his own words: "Nothing gets done without risk!"`,
+
+      cz: `Na straně nuselské radnice, která hledí do náměstí, je skromná busta generála. Dostal i celé náměstí, jen trochu pozdě. Dokud žil, měl pro něj stát něco jiného: doživotí a potom místo nočního hlídače o pár ulic dál.
+
+Karel Kutlvašr bojoval v československých legiích v Rusku a generálem byl ve třiatřiceti. V květnu 1945 velel Pražskému povstání. 8. května podepsal německý generál Rudolf Toussaint kapitulaci svých vojsk ve městě a ta směla odejít na západ. Kutlvašr tím zachránil mnoho životů. Moskva viděla jen to, že Němci unikli k Američanům, a už za pár týdnů žádal sovětský velvyslanec jeho odvolání.
+
+V prosinci 1948 ho komunisté zatkli. Dostal doživotí za velezradu a byl degradován na vojína. Ve věznici v Leopoldově znovu potkal Toussainta, který si tam také odpykával doživotí. Spoluvězeň vzpomínal, že se ti dva navzájem uznávali a na cele prý hrávali šachy s improvizovanými figurkami. V roce 1960 Kutlvašra propustili, s podlomeným zdravím. Důchod mu nejdřív zamítli, mimo jiné proto, že jeho manželka je schopna pracovat. Později dostával 230 korun měsíčně a přivydělával si jako noční hlídač v nuselském pivovaru. Zemřel v říjnu 1961.
+
+🎁 Bonus: Od května 2025 má starý pivovar pomník svého nočního hlídače, ve tvaru praporu. Jsou na něm jeho vlastní slova: „Bez rizika se nic neudělá!“`,
+
+      zh: `努塞尔市政厅朝着广场的那一面，有一尊不起眼的将军胸像。整个广场也是他的，只是来得晚了些。他活着的时候，国家给他的是另外两样东西：先是无期徒刑，然后是几条街以外的一份守夜工作。
+
+卡雷尔·库特尔瓦什尔在俄国的捷克斯洛伐克军团里打过仗，三十三岁就当了将军。1945年5月，他指挥了布拉格起义。5月8日，德国将军鲁道夫·图桑签字，城里的德军投降，获准往西撤走。库特尔瓦什尔救下了很多人的命。莫斯科看到的却只有一件事：德国人跑到美国人那边去了。没过几个星期，苏联大使就要求把他撤职。
+
+1948年12月，共产党逮捕了他，以叛国罪判处无期徒刑，军衔降为列兵。在莱奥波尔多夫监狱，他又遇见了图桑，图桑也在服无期徒刑。一位狱友回忆说，两个人彼此敬重，据说还在牢房里用自己凑的棋子下棋。1960年他获释，身体已经垮了。退休金起初不批，理由之一是他的妻子还能工作。后来每个月给他230克朗，他就去努斯莱啤酒厂守夜，再挣一点。1961年10月，他去世了。
+
+🎁 彩蛋：2025年5月，老啤酒厂给当年的守夜人立了一座纪念碑，样子像一面旗，上面刻着他自己的话：“不冒险，什么也做不成！”`,
+
+      de: `An der Seite des Rathauses Nusle, die zum Platz blickt, ist eine bescheidene Büste eines Generals zu sehen. Er bekam auch den ganzen Platz, nur etwas spät. Solange er lebte, hatte der Staat anderes für ihn: lebenslange Haft und danach eine Stelle als Nachtwächter ein paar Straßen weiter.
+
+Karel Kutlvašr kämpfte in den Tschechoslowakischen Legionen in Russland und war mit dreiunddreißig General. Im Mai 1945 befehligte er den Prager Aufstand. Am 8. Mai unterschrieb der deutsche General Rudolf Toussaint die Kapitulation seiner Truppen in der Stadt, und sie durften nach Westen abziehen. Kutlvašr rettete damit vielen das Leben. Moskau sah nur, dass die Deutschen zu den Amerikanern entkommen waren, und schon wenige Wochen später verlangte der sowjetische Botschafter seine Absetzung.
+
+Im Dezember 1948 verhafteten ihn die Kommunisten. Er wurde wegen Hochverrats zu lebenslanger Haft verurteilt und zum einfachen Soldaten degradiert. Im Gefängnis Leopoldov traf er Toussaint wieder, der ebenfalls lebenslang verbüßte. Ein Mithäftling erinnerte sich, dass die beiden einander achteten und in der Zelle angeblich mit behelfsmäßigen Figuren Schach spielten. 1960 kam Kutlvašr frei, mit zerrütteter Gesundheit. Eine Rente lehnte man zunächst ab, unter anderem, weil seine Frau arbeitsfähig sei. Später bekam er 230 Kronen im Monat und verdiente sich als Nachtwächter in der Brauerei Nusle etwas dazu. Er starb im Oktober 1961.
+
+🎁 Bonus: Seit Mai 2025 hat die alte Brauerei ein Denkmal für ihren Nachtwächter, in Form einer Fahne. Darauf stehen seine eigenen Worte: „Ohne Risiko erreicht man nichts!“`,
+    },
+  },
 ];
 async function run() {
   await connectDB();

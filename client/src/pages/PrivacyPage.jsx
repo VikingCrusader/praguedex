@@ -38,7 +38,7 @@ const POLICY = {
       `You have the right to access your data, to have it corrected or deleted, to restrict or object to its processing, to receive it in a portable format and to withdraw consent at any time. Write to ${CONTROLLER_EMAIL} and I will answer within one month. You can also complain to a data protection authority; in the Czech Republic that is the Office for Personal Data Protection (Úřad pro ochranu osobních údajů, uoou.gov.cz).`,
     ] },
     { h: 'Copyright and content', ps: [
-      'The landmark illustrations are artistic redrawings made with AI tools, based on photos taken on site and on public reference material, under section 33 of the Czech Copyright Act (freedom of panorama) and the rules on the public domain. Some of the history texts were also prepared with the help of AI and checked by a human.',
+      'Praguedex is completely free: it earns no money, shows no ads and has nothing to buy. The landmark illustrations are artistic redrawings made with AI tools, based on photos taken on site and on public reference material, under section 33 of the Czech Copyright Act (freedom of panorama) and the rules on the public domain. Some of the history texts were also prepared with the help of AI and checked by a human.',
       'If you believe that an image or text here infringes your copyright or other rights, or if you find a historical error, write to the same address. Once I have checked it, I will correct or remove the content as soon as possible.',
     ] },
   ],
@@ -65,7 +65,7 @@ const POLICY = {
       `Máš právo na přístup ke svým údajům, na jejich opravu nebo výmaz, na omezení zpracování, vznést námitku, získat údaje v přenositelném formátu a kdykoli odvolat souhlas. Napiš na ${CONTROLLER_EMAIL}, odpovím do jednoho měsíce. Můžeš také podat stížnost u Úřadu pro ochranu osobních údajů (uoou.gov.cz).`,
     ] },
     { h: 'Autorská práva a obsah', ps: [
-      'Ilustrace památek jsou umělecká ztvárnění vytvořená pomocí nástrojů AI podle fotografií pořízených na místě a veřejně dostupných podkladů. Vznikly na základě § 33 českého autorského zákona (svoboda panoramatu) a pravidel pro volná díla. Také některé historické texty byly připraveny s pomocí AI a zkontrolovány člověkem.',
+      'Praguedex je zcela zdarma: nic nevydělává, neobsahuje reklamy ani placené položky. Ilustrace památek jsou umělecká ztvárnění vytvořená pomocí nástrojů AI podle fotografií pořízených na místě a veřejně dostupných podkladů. Vznikly na základě § 33 českého autorského zákona (svoboda panoramatu) a pravidel pro volná díla. Také některé historické texty byly připraveny s pomocí AI a zkontrolovány člověkem.',
       'Pokud se domníváš, že některý obrázek nebo text zasahuje do tvých autorských či jiných práv, nebo najdeš historickou nepřesnost, napiš na stejnou adresu. Po ověření obsah co nejdříve opravím nebo odstraním.',
     ] },
   ],
@@ -92,7 +92,7 @@ const POLICY = {
       `你有权访问自己的数据，要求更正或删除，限制或反对处理，以可携带的格式获取数据，并可随时撤回同意。请写信至 ${CONTROLLER_EMAIL}，我会在一个月内答复。你也可以向数据保护监管机构投诉，在捷克是个人数据保护办公室（uoou.gov.cz）。`,
     ] },
     { h: '版权与内容说明', ps: [
-      '地标插画依据捷克《著作权法》第33条（全景自由）及公有领域规则，参考实地摄影与公开资料，借助 AI 工具进行艺术重绘。部分历史文本也由 AI 辅助整理，并经人工核校。',
+      'Praguedex 完全免费，没有任何收益、广告或付费项目。地标插画依据捷克《著作权法》第33条（全景自由）及公有领域规则，参考实地摄影与公开资料，借助 AI 工具进行艺术重绘。部分历史文本也由 AI 辅助整理，并经人工核校。',
       '如果你认为某张图片或某段文字侵犯了你的著作权或其他合法权益，或发现史料疏漏，也请写信至上述邮箱，我会在核实后第一时间修改或删除。',
     ] },
   ],
@@ -119,7 +119,7 @@ const POLICY = {
       `Du hast das Recht auf Auskunft über deine Daten, auf Berichtigung oder Löschung, auf Einschränkung der Verarbeitung, auf Widerspruch gegen die Verarbeitung, auf Datenübertragbarkeit und auf jederzeitigen Widerruf deiner Einwilligung. Schreib an ${CONTROLLER_EMAIL}, ich antworte innerhalb eines Monats. Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren; in Tschechien ist das das Amt für den Schutz personenbezogener Daten (Úřad pro ochranu osobních údajů, uoou.gov.cz).`,
     ] },
     { h: 'Urheberrecht und Inhalte', ps: [
-      'Die Illustrationen der Sehenswürdigkeiten sind mithilfe von KI-Tools erstellte künstlerische Umsetzungen nach vor Ort aufgenommenen Fotos und öffentlich zugänglichem Referenzmaterial. Grundlage sind § 33 des tschechischen Urheberrechtsgesetzes (Panoramafreiheit) und die Regeln zur Gemeinfreiheit. Auch einige historische Texte wurden mithilfe von KI aufbereitet und von einem Menschen geprüft.',
+      'Praguedex ist völlig kostenlos: Es bringt keine Einnahmen, zeigt keine Werbung und enthält nichts Kostenpflichtiges. Die Illustrationen der Sehenswürdigkeiten sind mithilfe von KI-Tools erstellte künstlerische Umsetzungen nach vor Ort aufgenommenen Fotos und öffentlich zugänglichem Referenzmaterial. Grundlage sind § 33 des tschechischen Urheberrechtsgesetzes (Panoramafreiheit) und die Regeln zur Gemeinfreiheit. Auch einige historische Texte wurden mithilfe von KI aufbereitet und von einem Menschen geprüft.',
       'Wenn du meinst, dass ein Bild oder Text deine Urheberrechte oder andere Rechte verletzt, oder wenn du einen historischen Fehler findest, schreib an dieselbe Adresse. Nach Prüfung korrigiere oder entferne ich den Inhalt so schnell wie möglich.',
     ] },
   ],

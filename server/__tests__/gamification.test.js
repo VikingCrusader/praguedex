@@ -268,8 +268,8 @@ describe('evaluateAchievements', () => {
     expect(ids(all.slice(1))).not.toContain('into_battle');
   });
 
-  test('may_barricades needs all sixteen places', () => {
-    const all = ["czech-radio-building-1782668063575", "busta-karla-kutlvasra", "statni-bezpecnost-bartolomejska", "husuv-sbor-vinohrady", "pankrc-prison-1782564726175", "obeti-6-kvetna", "pomnik-obetem-prazskeho-povstani-doudlebska", "pomnik-padlym-v-kvetnu-1945-michelska", "pomnik-ruske-osvobozenecke-armady-reporyje", "namesti-generala-kutlvasra", "stanice-metra-prazskeho-povstani", "socha-barikadniku", "pomnik-padlych-barikadniku", "most-barikadniku", "old-town-hall", "valecny-hrbitov-olsany"];
+  test('may_barricades needs all seventeen places', () => {
+    const all = ["czech-radio-building-1782668063575", "busta-karla-kutlvasra", "statni-bezpecnost-bartolomejska", "husuv-sbor-vinohrady", "pankrc-prison-1782564726175", "obeti-6-kvetna", "pomnik-obetem-prazskeho-povstani-doudlebska", "pomnik-padlym-v-kvetnu-1945-michelska", "nedvedovo-namesti", "pomnik-ruske-osvobozenecke-armady-reporyje", "namesti-generala-kutlvasra", "stanice-metra-prazskeho-povstani", "socha-barikadniku", "pomnik-padlych-barikadniku", "most-barikadniku", "old-town-hall", "valecny-hrbitov-olsany"];
     const ids = s => evaluateAchievements({ ...baseStats, checkedSlugs: s }, []).map(a => a.id);
     expect(ids(all)).toContain('may_barricades');
     expect(ids(all.slice(1))).not.toContain('may_barricades');

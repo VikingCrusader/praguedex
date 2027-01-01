@@ -66,12 +66,15 @@ export const PACKS = [
     foil: '#3b4a63',
     labels: ['contemporary', 'communism', 'world-wars', 'tower'],
     // The plateau's towers, prison and square; took over the one-point skyline card.
+    // The places of the May 1945 fighting in Krč and Nusle joined on 2027-01-01
+    // (user's call): Obětí 6. května, General Kutlvašr Square and his bust.
     members: [
       'city-empiria-1782389478834', 'city-tower-prague', 'v-tower', 'main-point-pankrc-1783457910577', 'gemini-pankrac',
       'pankrac-house-sixty-house', 'pankrac-prime-office-building', 'budova-enterprise', 'budova-centrotex', 'arkady-pankrac',
       'panorama-hotel', 'cervena-zirafa-pankrac', 'central-park-pankrc-1782864735680', 'pankrc-prison-1782564726175',
       'building-of-high-court-in-prague-1782564438624', 'namesti-hrdinu', 'stanice-metra-prazskeho-povstani',
-      'pomnik-obetem-prazskeho-povstani-doudlebska', 'kostel-sv-pankrace',
+      'pomnik-obetem-prazskeho-povstani-doudlebska', 'obeti-6-kvetna', 'namesti-generala-kutlvasra', 'busta-karla-kutlvasra',
+      'kostel-sv-pankrace',
     ],
   }),
   pack({

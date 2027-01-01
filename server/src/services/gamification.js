@@ -479,7 +479,7 @@ const REVOLUTION_1848_SLUGS = [
   "havlickovo-namesti",
 ];
 // Barricades in May: the Prague Uprising of 5-9 May 1945. The radio and the
-// command, then Pankrac and Nusle, the Troja bridge, the Old Town, the graves.
+// command, then Pankrac, Nusle and Podoli, the Troja bridge, the Old Town, the graves.
 const UPRISING_SLUGS = [
   "czech-radio-building-1782668063575",
   "busta-karla-kutlvasra",
@@ -489,6 +489,7 @@ const UPRISING_SLUGS = [
   "obeti-6-kvetna",
   "pomnik-obetem-prazskeho-povstani-doudlebska",
   "pomnik-padlym-v-kvetnu-1945-michelska",
+  "nedvedovo-namesti",
   "pomnik-ruske-osvobozenecke-armady-reporyje",
   "namesti-generala-kutlvasra",
   "stanice-metra-prazskeho-povstani",
@@ -1873,10 +1874,10 @@ export const ACHIEVEMENTS = [
     flavor_cz: "V květnu 1945 Pražané vytrhali dlažbu a postavili barikády.",
     flavor_zh: "1945年5月，布拉格人撬起路上的石块，筑起了街垒。",
     flavor_de: "Im Mai 1945 rissen die Prager das Kopfsteinpflaster auf und bauten Barrikaden.",
-    description: "Check in at these 16 places: Czech Radio Building, Bust of Karel Kutlvašr, State Security (StB) Headquarters, Hussite Congregation Vinohrady, Pankrác Prison, Obětí 6. května Street, Memorial to the Victims of the Prague Uprising (Doudlebská), Memorial to the Fallen of May 1945 (Michelská), Monument to the Russian Liberation Army, General Kutlvašr Square, Pražského povstání Metro Station, Monument to the Prague Barricade Fighters, Memorial to the Fallen of Barikádníků Bridge, Barikádníků Bridge, Old Town Hall and War Cemetery for the Victims of World War II.",
-    description_cz: "Přihlaste se na těchto 16 místech: Český rozhlas, Busta Karla Kutlvašra, Sídlo Státní bezpečnosti (StB), Husův sbor Vinohrady, Vazební věznice Praha Pankrác, Ulice Obětí 6. května, Pomník obětem Pražského povstání (Doudlebská), Pomník padlým v květnu 1945 (Michelská), Pomník Ruské osvobozenecké armádě, Náměstí Generála Kutlvašra, Stanice metra Pražského povstání, Pomník pražských barikádníků, Pomník padlým v květnu 1945 u mostu Barikádníků, Most Barikádníků, Staroměstská radnice a Válečný hřbitov obětem 2. světové války.",
-    description_zh: "打卡以下16个地点：捷克广播电台总部大楼、卡雷尔·库特尔瓦什尔胸像、国家安全局（StB）总部、维诺赫拉迪胡斯兄弟会、潘克拉茨监狱、5月6日遇难者街、布拉格起义遇难者纪念碑（杜德莱布斯卡街）、1945年5月阵亡者纪念碑（米赫莱街）、俄罗斯解放军纪念碑、库特尔瓦什尔将军广场、布拉格起义地铁站、布拉格街垒战士纪念碑、街垒战士桥阵亡者纪念碑、街垒战士桥、老城市政厅和二战遇难者战争公墓。",
-    description_de: "Checke an diesen 16 Orten ein: Gebäude des Tschechischen Rundfunks, Büste von Karel Kutlvašr, Hauptquartier der Staatssicherheit (StB), Hussitische Gemeinde Vinohrady, Gefängnis Pankratz, Straße der Opfer des 6. Mai, Denkmal für die Opfer des Prager Aufstands (Doudlebská), Denkmal für die Gefallenen vom Mai 1945 (Michelská), Denkmal der Russischen Befreiungsarmee, General-Kutlvašr-Platz, Metrostation Pražského povstání, Denkmal der Prager Barrikadenkämpfer, Denkmal für die Gefallenen an der Barikádníků-Brücke, Barikádníků-Brücke, Altstädter Rathaus und Kriegsfriedhof für die Opfer des Zweiten Weltkriegs.",
+    description: "Check in at these 17 places: Czech Radio Building, Bust of Karel Kutlvašr, State Security (StB) Headquarters, Hussite Congregation Vinohrady, Pankrác Prison, Obětí 6. května Street, Memorial to the Victims of the Prague Uprising (Doudlebská), Memorial to the Fallen of May 1945 (Michelská), Nedvěd Square and Monument to the Fighters in the Prague May Uprising, Monument to the Russian Liberation Army, General Kutlvašr Square, Pražského povstání Metro Station, Monument to the Prague Barricade Fighters, Memorial to the Fallen of Barikádníků Bridge, Barikádníků Bridge, Old Town Hall and War Cemetery for the Victims of World War II.",
+    description_cz: "Přihlaste se na těchto 17 místech: Český rozhlas, Busta Karla Kutlvašra, Sídlo Státní bezpečnosti (StB), Husův sbor Vinohrady, Vazební věznice Praha Pankrác, Ulice Obětí 6. května, Pomník obětem Pražského povstání (Doudlebská), Pomník padlým v květnu 1945 (Michelská), Nedvědovo náměstí a Pomník bojovníkům v pražském květnovém povstání, Pomník Ruské osvobozenecké armádě, Náměstí Generála Kutlvašra, Stanice metra Pražského povstání, Pomník pražských barikádníků, Pomník padlým v květnu 1945 u mostu Barikádníků, Most Barikádníků, Staroměstská radnice a Válečný hřbitov obětem 2. světové války.",
+    description_zh: "打卡以下17个地点：捷克广播电台总部大楼、卡雷尔·库特尔瓦什尔胸像、国家安全局（StB）总部、维诺赫拉迪胡斯兄弟会、潘克拉茨监狱、5月6日遇难者街、布拉格起义遇难者纪念碑（杜德莱布斯卡街）、1945年5月阵亡者纪念碑（米赫莱街）、内德维德广场和布拉格五月起义战士纪念碑、俄罗斯解放军纪念碑、库特尔瓦什尔将军广场、布拉格起义地铁站、布拉格街垒战士纪念碑、街垒战士桥阵亡者纪念碑、街垒战士桥、老城市政厅和二战遇难者战争公墓。",
+    description_de: "Checke an diesen 17 Orten ein: Gebäude des Tschechischen Rundfunks, Büste von Karel Kutlvašr, Hauptquartier der Staatssicherheit (StB), Hussitische Gemeinde Vinohrady, Gefängnis Pankratz, Straße der Opfer des 6. Mai, Denkmal für die Opfer des Prager Aufstands (Doudlebská), Denkmal für die Gefallenen vom Mai 1945 (Michelská), Nedvěd-Platz und Denkmal für die Kämpfer des Prager Maiaufstands, Denkmal der Russischen Befreiungsarmee, General-Kutlvašr-Platz, Metrostation Pražského povstání, Denkmal der Prager Barrikadenkämpfer, Denkmal für die Gefallenen an der Barikádníků-Brücke, Barikádníků-Brücke, Altstädter Rathaus und Kriegsfriedhof für die Opfer des Zweiten Weltkriegs.",
     difficulty: "hard",
     check: ({ checkedSlugs }) => UPRISING_SLUGS.every((slug) => checkedSlugs.includes(slug)),
     progress: ({ checkedSlugs }) => ({

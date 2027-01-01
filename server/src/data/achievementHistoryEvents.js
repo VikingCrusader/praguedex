@@ -44,7 +44,7 @@ export const ACHIEVEMENT_HISTORY_EVENTS = {
   // The resistance at home. Add 28 October and 17 November 1939, and later cards of the era, when they are written.
   into_battle: ['the-list-in-the-briefcase-1939', 'read-it-and-pass-it-on-1939', 'empty-trams-1939', 'work-as-usual-1939', 'dont-look-back-1939', 'nine-1939', 'only-an-ox-would-believe-it-1941', 'work-slowly-1941', 'the-butcher-arrives-1941', 'sugar-and-the-whip-1941', 'a-coat-for-the-front-1941', 'a-toast-to-the-weather-1943', 'a-warning-example-1944'],
   // The Prague Uprising. Add the later cards of May 1945 when they are written.
-  may_barricades: ['barricades-in-may-1945', 'not-the-americans-1945', 'the-men-on-the-bridge-1945', 'ninety-kilometres-1945'],
+  may_barricades: ['barricades-in-may-1945', 'not-the-americans-1945', 'the-men-on-the-bridge-1945', 'ninety-kilometres-1945', 'before-they-left-1945'],
   operation_anthropoid: ['operation-anthropoid-1941', 'the-families-who-hid-them-1942', 'the-bend-1942', 'ten-million-crowns-1942', 'the-village-that-vanished-1942', 'when-will-i-be-shot-1942', 'seven-hours-1942', 'i-shall-live-a-little-longer-1942'],
   eighty_two_children: ['the-village-that-vanished-1942'],
   // The children's trains (user's call 2026-12-29). Add the deportations of 1941 and after when those events exist.

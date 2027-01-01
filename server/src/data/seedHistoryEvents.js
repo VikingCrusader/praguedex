@@ -73038,10 +73038,10 @@ export const historyEvents = [
       "de": "Die Amerikaner waren nur neunzig Kilometer entfernt. Die ganze Stadt wartete auf Panzer, und es kam ein Jeep."
     },
     "summary": {
-      "en": "[[link:the-men-on-the-bridge-1945]]The SS left the city by the west[[/link]], but there were no Americans to be seen. The Americans were in Plzeň, ninety kilometres further down the road.\n\nOnly the SS men who had come from the north had left to surrender. Those from the south had been [[link:not-the-americans-1945]]stopped in Táborská Street[[/link]] and never reached the city centre. A third force had come from the east and fought its way right into the Old Town. The SS commander, Pückler, had meant to destroy the city. On 6 May he had asked the air force to bomb Prague:\n\n[[quote:2]]\n\nPrague was waiting for the Americans too. [[b]]It had been waiting for three days.[[/b]]\n\nOn the second day of the uprising the news went round the whole city: [[link:barricades-in-may-1945]]American tanks had reached Plzeň[[/link]]. The radio called for help in Czech, in Russian, in French. The English voice belonged to a Scottish soldier, William Greig. He had escaped from a prisoner-of-war camp, and a Prague family was hiding him and his friend Tommy Vokes upstairs. He said into the microphone:\n\n[[quote:0]]\n\nDesperate as he was, he did not forget to say good night. In Aberdeen, in Scotland, his mother was listening to the radio. [[b]]She recognised her son’s voice.[[/b]]\n\nGeneral Patton wanted to go to Prague too. His superior, Eisenhower, would not let him. Patton later wrote:\n\n[[quote:1]]\n\nThe Americans and the Soviets had agreed on a line beforehand: from Karlovy Vary through Plzeň to České Budějovice. [[b]]There the American army had to stop.[[/b]]\n\nIt was not that Eisenhower had never thought of going further. In early May he sent a message to Moscow, asking whether his army might go on as far as the Vltava. The historian Vít Smetana thinks it a pity: [[b]]he could simply have told them, and instead he asked.[[/b]]\n\nOn 5 May the Soviets answered: no. The Red Army’s attack on Prague had already begun, they said, and if the two armies ran into each other, they might fire on their own side. [[b]]In fact the attack had not begun.[[/b]]\n\nIn Prague nobody knew about these messages. People only knew that the Americans were close, and that they did not come.\n\nWith no Americans to be had, [[b]]Prague made do with two British soldiers.[[/b]]\n\nIn a school near the radio sat 123 SS men, who shot at anyone going in or out of the building. On 7 May Greig and Vokes put on their uniforms, which the Czechs had washed and ironed for them. They walked over behind a white flag and said they were the vanguard of the British paratroopers. In the name of King George VI, the Germans were to surrender, or the planes would come and bomb them.\n\nAt 11.40 the Germans signed, and handed over a lorry full of weapons. [[b]]There were no paratroopers, and no planes either.[[/b]]\n\nReal Americans came as well. [[b]]There were three of them, in one jeep.[[/b]]\n\nTheir leader, Lieutenant Eugene Fodor, had written a travel guide to Europe before the war. This time he was only supposed to have a look at Karlovy Vary and go back to Plzeň. But they heard Prague calling for help, and changed the route themselves. The Czech partisans along the road had never seen a jeep. They took it for a German car and opened fire. Luckily, nobody was hurt.\n\nThe three still found the headquarters of the uprising, and offered to drive someone to Plzeň to ask the US Army in person. But at headquarters the Communists already carried the most weight. [[b]]They preferred to wait for the Red Army.[[/b]]\n\nThat night, twelve more American vehicles arrived. People ran to meet them, cheering, and thought they were free.\n\nThey were only passing through. Germany had signed the surrender in France, and these men were on their way to tell [[link:barricades-in-may-1945]]Field Marshal Schörner[[/link]] that there was no need to go on fighting. Schörner was in a small spa town more than a hundred kilometres to the east. [[b]]The column crossed Prague and drove on.[[/b]]\n\nA few hours later it was light. The SS tanks from the east rolled into Old Town Square.\n\n[[b]]But hadn’t Germany already signed the surrender?[[/b]]",
-      "cz": "[[link:the-men-on-the-bridge-1945]]Esesáci odešli z města na západ[[/link]], ale Američany nikde neviděli. Ti byli v Plzni, po silnici ještě devadesát kilometrů daleko.\n\nVzdát se odešli jen ti esesáci, kteří přišli od severu. Ty od jihu [[link:not-the-americans-1945]]zastavila barikáda v Táborské ulici[[/link]] a do centra se nedostali. Třetí proud přišel od východu a probojoval se až na Staré Město. Velitel SS Pückler chtěl město zničit. 6. května žádal letectvo, aby Prahu bombardovalo:\n\n[[quote:2]]\n\nNa Američany čekala i Praha. [[b]]Čekala už tři dny.[[/b]]\n\nDruhý den povstání obletěla celé město zpráva, že [[link:barricades-in-may-1945]]americké tanky dorazily do Plzně[[/link]]. Rozhlas volal o pomoc česky, rusky i francouzsky. Anglický hlas patřil skotskému vojákovi Williamu Greigovi. Utekl ze zajateckého tábora a jedna pražská rodina ho i s kamarádem Tommym Vokesem schovávala u sebe v patře. Do mikrofonu řekl:\n\n[[quote:0]]\n\nI v takové tísni nezapomněl popřát dobrou noc. Ve skotském Aberdeenu seděla u rádia jeho matka. [[b]]Poznala synův hlas.[[/b]]\n\nDo Prahy chtěl i generál Patton. Jeho nadřízený Eisenhower mu to nedovolil. Patton později napsal:\n\n[[quote:1]]\n\nAmeričané a Sověti se předem dohodli na čáře: z Karlových Varů přes Plzeň do Českých Budějovic. [[b]]Tam se americká armáda měla zastavit.[[/b]]\n\nNe že by Eisenhowera nikdy nenapadlo jít dál. Začátkem května poslal do Moskvy zprávu a ptal se, jestli by jeho vojska mohla postoupit až k Vltavě. Historik Vít Smetana toho lituje: [[b]]mohl to prostě oznámit, a on se místo toho zeptal.[[/b]]\n\n5. května Sověti odpověděli, že ne. Útok Rudé armády na Prahu prý už začal, a kdyby se obě armády srazily, mohly by střílet do vlastních. [[b]]Ve skutečnosti útok ještě nezačal.[[/b]]\n\nO těchto zprávách v Praze nikdo nevěděl. Lidé věděli jen to, že Američané jsou blízko a že nejdou.\n\nKdyž nebyli Američané, [[b]]vystačila si Praha se dvěma Brity.[[/b]]\n\nVe škole nedaleko rozhlasu sedělo 123 esesáků a střílelo po každém, kdo šel dovnitř nebo ven. 7. května si Greig a Vokes oblékli uniformy, které jim Češi předtím vyprali a vyžehlili. Šli za bílým praporem a prohlásili, že jsou předvoj britských výsadkářů. Jménem krále Jiřího VI. vyzvali Němce, aby se vzdali, jinak přiletí letadla a začnou bombardovat.\n\nV 11.40 Němci podepsali a odevzdali nákladní auto plné zbraní. [[b]]Žádní výsadkáři nebyli a letadla taky ne.[[/b]]\n\nPřijeli i skuteční Američané. [[b]]Byli tři a měli jeden džíp.[[/b]]\n\nVelel jim poručík Eugene Fodor, který před válkou napsal turistického průvodce po Evropě. Tentokrát se měl jen podívat, jak to vypadá v Karlových Varech, a vrátit se do Plzně. Jenže zaslechli, jak Praha volá o pomoc, a trasu si změnili sami. Čeští partyzáni u silnice džíp nikdy neviděli. Mysleli, že je to německé auto, a začali střílet. Naštěstí se nikomu nic nestalo.\n\nVelitelství povstání přesto našli a nabídli, že někoho odvezou do Plzně, aby americkou armádu požádal osobně. Jenže na velitelství už měli největší slovo komunisté. [[b]]Ti chtěli raději počkat na Rudou armádu.[[/b]]\n\nV noci přijelo dalších dvanáct amerických vozů. Lidé jim s jásotem běželi naproti a mysleli, že jsou svobodní.\n\nJenže Američané jen projížděli. Německo podepsalo ve Francii kapitulaci a oni jeli říct [[link:barricades-in-may-1945]]polnímu maršálovi Schörnerovi[[/link]], že už není proč bojovat. Schörner byl v malých lázních přes sto kilometrů na východ. [[b]]Kolona projela Prahou a zmizela.[[/b]]\n\nZa pár hodin se rozednilo. Tanky SS od východu vjely na Staroměstské náměstí.\n\n[[b]]Copak Německo už kapitulaci nepodepsalo?[[/b]]",
-      "zh": "[[link:the-men-on-the-bridge-1945]]党卫军从西边出了城[[/link]]，可是没见到美国人。美国人在比尔森，沿公路还有九十公里。\n\n出城投降的，只是从北边来的那一支。从南边来的党卫军，[[link:not-the-americans-1945]]被挡在了塔博尔斯卡街[[/link]]，没能打进市中心。还有一路从东边来，一直打到了老城。党卫军的司令官皮克勒，本来打算毁了这座城。5月6日，他要求空军来轰炸布拉格：\n\n[[quote:2]]\n\n布拉格人也在等美国人，[[b]]已经等了三天。[[/b]]\n\n起义第二天，[[link:barricades-in-may-1945]]美国坦克到了比尔森[[/link]]，消息传遍全城。电台用捷克语、俄语、法语向外求救。说英语的是一个苏格兰士兵，威廉·格雷格。他从战俘营逃了出来，布拉格的一家人把他和战友汤米·沃克斯藏在楼上。他对着话筒说：\n\n[[quote:0]]\n\n都急成这样了，他还没忘记说晚安。在苏格兰的阿伯丁，他的妈妈正听着收音机。[[b]]她认出了儿子的声音。[[/b]]\n\n巴顿将军也想去布拉格，他的上司艾森豪威尔不让。巴顿后来写道：\n\n[[quote:1]]\n\n美国和苏联事先商量好了一条线：从卡罗维发利，经过比尔森，到捷克布杰约维采。[[b]]美军走到这里，就得停下。[[/b]]\n\n艾森豪威尔不是没有想过再往前走。5月初，他给莫斯科发电报，问美军能不能一直走到伏尔塔瓦河。历史学家维特·斯梅塔纳觉得很可惜：[[b]]他本来可以直接通知对方，却偏偏开口问了。[[/b]]\n\n5月5日，苏联人回答：不行。他们说，红军攻打布拉格的行动已经开始，两支军队撞在一起，会误伤自己人。[[b]]其实，行动还没有开始。[[/b]]\n\n这些电报，布拉格人一点也不知道。他们只知道美国人很近，却怎么也不来。\n\n没有美国人，[[b]]布拉格就先用上了两个英国兵。[[/b]]\n\n电台附近的一所学校里，守着一百二十三个党卫军，谁进出电台，他们就朝谁开枪。5月7日，格雷格和沃克斯穿上军装，捷克人已经替他们洗干净、熨平了。他们跟着白旗走过去，自称是英国伞兵的先头部队，以国王乔治六世的名义，命令德国人投降，不然飞机马上就来轰炸。\n\n十一点四十分，德国人签了字，交出一卡车武器。[[b]]伞兵和飞机，一样也没有。[[/b]]\n\n真的美国人也来了，[[b]]一共三个，坐着一辆吉普车。[[/b]]\n\n带队的尤金·福多尔中尉，战前写过欧洲旅行指南。这一趟，他本来只要去卡罗维发利看看情况，就可以回比尔森。可是他们听见了布拉格的求救，就自己改了路线。路上的捷克游击队从来没见过吉普车，以为是德国人，朝他们开了枪。万幸，人没事。\n\n他们还是找到了起义指挥部，说可以送人去比尔森，当面请美军过来。可是指挥部里，共产党人的分量已经最重。[[b]]他们宁愿等红军。[[/b]]\n\n7日夜里，又来了十二辆美国军车。人们欢呼着迎上去，以为解放了。\n\n他们只是路过。德国已经在法国签了投降书，这队人要去通知[[link:barricades-in-may-1945]]舍尔纳元帅[[/link]]：仗不用打了。舍尔纳在东边一百多公里外的一个温泉小镇。[[b]]车队穿过布拉格，又开走了。[[/b]]\n\n几个小时以后，天亮了。从东边来的党卫军坦克，进了老城广场。\n\n[[b]]可是，德国不是已经签字投降了吗？[[/b]]",
-      "de": "[[link:the-men-on-the-bridge-1945]]Die SS verließ die Stadt in Richtung Westen[[/link]], aber von den Amerikanern war nichts zu sehen. Die standen in Pilsen, auf der Straße noch neunzig Kilometer entfernt.\n\nAbgezogen, um sich zu ergeben, war nur die SS-Einheit aus dem Norden. Die aus dem Süden war [[link:not-the-americans-1945]]in der Táborská-Straße aufgehalten worden[[/link]] und nicht ins Stadtzentrum gelangt. Eine dritte kam aus dem Osten und kämpfte sich bis in die Altstadt vor. Der SS-Befehlshaber Pückler hatte die Stadt zerstören wollen. Am 6. Mai hatte er von der Luftwaffe verlangt, Prag zu bombardieren:\n\n[[quote:2]]\n\nAuch Prag wartete auf die Amerikaner. [[b]]Es wartete schon seit drei Tagen.[[/b]]\n\nAm zweiten Tag des Aufstands ging die Nachricht durch die ganze Stadt: [[link:barricades-in-may-1945]]Amerikanische Panzer hatten Pilsen erreicht[[/link]]. Der Rundfunk rief auf Tschechisch, Russisch und Französisch um Hilfe. Die englische Stimme gehörte einem schottischen Soldaten, William Greig. Er war aus einem Kriegsgefangenenlager geflohen, und eine Prager Familie versteckte ihn und seinen Kameraden Tommy Vokes bei sich im Obergeschoss. Er sagte ins Mikrofon:\n\n[[quote:0]]\n\nSelbst in dieser Not vergaß er nicht, eine gute Nacht zu wünschen. In Aberdeen in Schottland saß seine Mutter am Radio. [[b]]Sie erkannte die Stimme ihres Sohnes.[[/b]]\n\nAuch General Patton wollte nach Prag. Sein Vorgesetzter Eisenhower ließ ihn nicht. Später schrieb Patton:\n\n[[quote:1]]\n\nAmerikaner und Sowjets hatten sich vorher auf eine Linie geeinigt: von Karlsbad über Pilsen nach Budweis. [[b]]Dort musste die amerikanische Armee haltmachen.[[/b]]\n\nEisenhower hatte durchaus daran gedacht, weiter vorzurücken. Anfang Mai fragte er in Moskau an, ob seine Truppen bis zur Moldau vorrücken dürften. Der Historiker Vít Smetana bedauert das: [[b]]Er hätte es einfach mitteilen können, und stattdessen fragte er.[[/b]]\n\nAm 5. Mai antworteten die Sowjets: nein. Der Angriff der Roten Armee auf Prag habe schon begonnen, und wenn die beiden Armeen aufeinanderträfen, könnten sie auf die eigenen Leute schießen. [[b]]In Wirklichkeit hatte der Angriff noch nicht begonnen.[[/b]]\n\nIn Prag wusste niemand von diesen Nachrichten. Die Menschen wussten nur, dass die Amerikaner nah waren und dass sie nicht kamen.\n\nWeil keine Amerikaner da waren, [[b]]behalf sich Prag mit zwei Briten.[[/b]]\n\nIn einer Schule nahe dem Rundfunk saßen 123 SS-Männer und schossen auf jeden, der hinein- oder hinausging. Am 7. Mai zogen Greig und Vokes ihre Uniformen an, die ihnen die Tschechen vorher gewaschen und gebügelt hatten. Sie gingen hinter einer weißen Fahne hinüber und gaben sich als Vorhut britischer Fallschirmjäger aus. Im Namen König Georgs VI. sollten sich die Deutschen ergeben, sonst kämen die Flugzeuge und würden sie bombardieren.\n\nUm 11.40 Uhr unterschrieben die Deutschen und übergaben einen Lastwagen voller Waffen. [[b]]Fallschirmjäger gab es keine, und Flugzeuge auch nicht.[[/b]]\n\nEs kamen auch echte Amerikaner. [[b]]Es waren drei, in einem einzigen Jeep.[[/b]]\n\nIhr Anführer, Leutnant Eugene Fodor, hatte vor dem Krieg einen Reiseführer über Europa geschrieben. Diesmal sollte er sich nur in Karlsbad umsehen und nach Pilsen zurückkehren. Doch sie hörten Prags Hilferufe und änderten die Route auf eigene Faust. Die tschechischen Partisanen an der Straße hatten noch nie einen Jeep gesehen. Sie hielten ihn für ein deutsches Auto und schossen. Zum Glück wurde niemand verletzt.\n\nDie drei fanden trotzdem das Hauptquartier des Aufstands und boten an, jemanden nach Pilsen zu fahren, der die US-Armee persönlich bitten könnte. Doch im Hauptquartier hatten die Kommunisten schon das größte Gewicht. [[b]]Sie wollten lieber auf die Rote Armee warten.[[/b]]\n\nIn der Nacht kamen noch zwölf amerikanische Fahrzeuge. Die Menschen liefen ihnen jubelnd entgegen und glaubten, sie seien frei.\n\nDoch die Amerikaner waren nur auf der Durchfahrt. Deutschland hatte in Frankreich die Kapitulation unterzeichnet, und sie sollten [[link:barricades-in-may-1945]]Feldmarschall Schörner[[/link]] mitteilen, dass es keinen Grund mehr gab, weiterzukämpfen. Schörner saß in einem kleinen Kurort mehr als hundert Kilometer östlich. [[b]]Die Kolonne durchquerte Prag und fuhr weiter.[[/b]]\n\nEin paar Stunden später wurde es hell. Die SS-Panzer aus dem Osten rollten auf den Altstädter Ring.\n\n[[b]]Aber hatte Deutschland die Kapitulation nicht schon unterschrieben?[[/b]]"
+      "en": "[[link:the-men-on-the-bridge-1945]]The SS left the city by the west[[/link]], but there were no Americans to be seen. The Americans were in Plzeň, ninety kilometres further down the road.\n\nOnly the SS men who had come from the north had left to surrender. Those from the south had been [[link:not-the-americans-1945]]stopped in Táborská Street[[/link]] and never reached the city centre. A third force, this one from the Wehrmacht, had come from the east and fought its way right into the Old Town. The SS commander, Pückler, had meant to destroy the city. On 6 May he had asked the air force to bomb Prague:\n\n[[quote:2]]\n\nPrague was waiting for the Americans too. [[b]]It had been waiting for three days.[[/b]]\n\nOn the second day of the uprising the news went round the whole city: [[link:barricades-in-may-1945]]American tanks had reached Plzeň[[/link]]. The radio called for help in Czech, in Russian, in French. The English voice belonged to a Scottish soldier, William Greig. He had escaped from a prisoner-of-war camp, and a Prague family was hiding him and his friend Tommy Vokes upstairs. He said into the microphone:\n\n[[quote:0]]\n\nDesperate as he was, he did not forget to say good night. In Aberdeen, in Scotland, his mother was listening to the radio. [[b]]She recognised her son’s voice.[[/b]]\n\nGeneral Patton wanted to go to Prague too. His superior, Eisenhower, would not let him. Patton later wrote:\n\n[[quote:1]]\n\nThe Americans and the Soviets had agreed on a line beforehand: from Karlovy Vary through Plzeň to České Budějovice. [[b]]There the American army had to stop.[[/b]]\n\nIt was not that Eisenhower had never thought of going further. In early May he sent a message to Moscow, asking whether his army might go on as far as the Vltava. The historian Vít Smetana thinks it a pity: [[b]]he could simply have told them, and instead he asked.[[/b]]\n\nOn 5 May the Soviets answered: no. The Red Army’s attack on Prague had already begun, they said, and if the two armies ran into each other, they might fire on their own side. [[b]]In fact the attack had not begun.[[/b]]\n\nIn Prague nobody knew about these messages. People only knew that the Americans were close, and that they did not come.\n\nWith no Americans to be had, [[b]]Prague made do with two British soldiers.[[/b]]\n\nIn a school near the radio sat 123 SS men, who shot at anyone going in or out of the building. On 7 May Greig and Vokes put on their uniforms, which the Czechs had washed and ironed for them. They walked over behind a white flag and said they were the vanguard of the British paratroopers. In the name of King George VI, the Germans were to surrender, or the planes would come and bomb them.\n\nAt 11.40 the Germans signed, and handed over a lorry full of weapons. [[b]]There were no paratroopers, and no planes either.[[/b]]\n\nReal Americans came as well. [[b]]There were three of them, in one jeep.[[/b]]\n\nTheir leader, Lieutenant Eugene Fodor, had written a travel guide to Europe before the war. This time he was only supposed to have a look at Karlovy Vary and go back to Plzeň. But they heard Prague calling for help, and changed the route themselves. The Czech partisans along the road had never seen a jeep. They took it for a German car and opened fire. Luckily, nobody was hurt.\n\nThe three still found the headquarters of the uprising, and offered to drive someone to Plzeň to ask the US Army in person. But at headquarters the Communists already carried the most weight. [[b]]They preferred to wait for the Red Army.[[/b]]\n\nThat night, twelve more American vehicles arrived. People ran to meet them, cheering, and thought they were free.\n\nThey were only passing through. Germany had signed the surrender in France, and these men were on their way to tell [[link:barricades-in-may-1945]]Field Marshal Schörner[[/link]] that there was no need to go on fighting. Schörner was in a small spa town more than a hundred kilometres to the east. [[b]]The column crossed Prague and drove on.[[/b]]\n\nA few hours later it was light. The Wehrmacht tanks from the east rolled into Old Town Square.\n\n[[b]]But hadn’t Germany already signed the surrender?[[/b]]",
+      "cz": "[[link:the-men-on-the-bridge-1945]]Esesáci odešli z města na západ[[/link]], ale Američany nikde neviděli. Ti byli v Plzni, po silnici ještě devadesát kilometrů daleko.\n\nVzdát se odešli jen ti esesáci, kteří přišli od severu. Ty od jihu [[link:not-the-americans-1945]]zastavila barikáda v Táborské ulici[[/link]] a do centra se nedostali. Třetí proud, tentokrát wehrmacht, přišel od východu a probojoval se až na Staré Město. Velitel SS Pückler chtěl město zničit. 6. května žádal letectvo, aby Prahu bombardovalo:\n\n[[quote:2]]\n\nNa Američany čekala i Praha. [[b]]Čekala už tři dny.[[/b]]\n\nDruhý den povstání obletěla celé město zpráva, že [[link:barricades-in-may-1945]]americké tanky dorazily do Plzně[[/link]]. Rozhlas volal o pomoc česky, rusky i francouzsky. Anglický hlas patřil skotskému vojákovi Williamu Greigovi. Utekl ze zajateckého tábora a jedna pražská rodina ho i s kamarádem Tommym Vokesem schovávala u sebe v patře. Do mikrofonu řekl:\n\n[[quote:0]]\n\nI v takové tísni nezapomněl popřát dobrou noc. Ve skotském Aberdeenu seděla u rádia jeho matka. [[b]]Poznala synův hlas.[[/b]]\n\nDo Prahy chtěl i generál Patton. Jeho nadřízený Eisenhower mu to nedovolil. Patton později napsal:\n\n[[quote:1]]\n\nAmeričané a Sověti se předem dohodli na čáře: z Karlových Varů přes Plzeň do Českých Budějovic. [[b]]Tam se americká armáda měla zastavit.[[/b]]\n\nNe že by Eisenhowera nikdy nenapadlo jít dál. Začátkem května poslal do Moskvy zprávu a ptal se, jestli by jeho vojska mohla postoupit až k Vltavě. Historik Vít Smetana toho lituje: [[b]]mohl to prostě oznámit, a on se místo toho zeptal.[[/b]]\n\n5. května Sověti odpověděli, že ne. Útok Rudé armády na Prahu prý už začal, a kdyby se obě armády srazily, mohly by střílet do vlastních. [[b]]Ve skutečnosti útok ještě nezačal.[[/b]]\n\nO těchto zprávách v Praze nikdo nevěděl. Lidé věděli jen to, že Američané jsou blízko a že nejdou.\n\nKdyž nebyli Američané, [[b]]vystačila si Praha se dvěma Brity.[[/b]]\n\nVe škole nedaleko rozhlasu sedělo 123 esesáků a střílelo po každém, kdo šel dovnitř nebo ven. 7. května si Greig a Vokes oblékli uniformy, které jim Češi předtím vyprali a vyžehlili. Šli za bílým praporem a prohlásili, že jsou předvoj britských výsadkářů. Jménem krále Jiřího VI. vyzvali Němce, aby se vzdali, jinak přiletí letadla a začnou bombardovat.\n\nV 11.40 Němci podepsali a odevzdali nákladní auto plné zbraní. [[b]]Žádní výsadkáři nebyli a letadla taky ne.[[/b]]\n\nPřijeli i skuteční Američané. [[b]]Byli tři a měli jeden džíp.[[/b]]\n\nVelel jim poručík Eugene Fodor, který před válkou napsal turistického průvodce po Evropě. Tentokrát se měl jen podívat, jak to vypadá v Karlových Varech, a vrátit se do Plzně. Jenže zaslechli, jak Praha volá o pomoc, a trasu si změnili sami. Čeští partyzáni u silnice džíp nikdy neviděli. Mysleli, že je to německé auto, a začali střílet. Naštěstí se nikomu nic nestalo.\n\nVelitelství povstání přesto našli a nabídli, že někoho odvezou do Plzně, aby americkou armádu požádal osobně. Jenže na velitelství už měli největší slovo komunisté. [[b]]Ti chtěli raději počkat na Rudou armádu.[[/b]]\n\nV noci přijelo dalších dvanáct amerických vozů. Lidé jim s jásotem běželi naproti a mysleli, že jsou svobodní.\n\nJenže Američané jen projížděli. Německo podepsalo ve Francii kapitulaci a oni jeli říct [[link:barricades-in-may-1945]]polnímu maršálovi Schörnerovi[[/link]], že už není proč bojovat. Schörner byl v malých lázních přes sto kilometrů na východ. [[b]]Kolona projela Prahou a zmizela.[[/b]]\n\nZa pár hodin se rozednilo. Tanky wehrmachtu od východu vjely na Staroměstské náměstí.\n\n[[b]]Copak Německo už kapitulaci nepodepsalo?[[/b]]",
+      "zh": "[[link:the-men-on-the-bridge-1945]]党卫军从西边出了城[[/link]]，可是没见到美国人。美国人在比尔森，沿公路还有九十公里。\n\n出城投降的，只是从北边来的那一支。从南边来的党卫军，[[link:not-the-americans-1945]]被挡在了塔博尔斯卡街[[/link]]，没能打进市中心。还有一路德军从东边来，一直打到了老城。党卫军的司令官皮克勒，本来打算毁了这座城。5月6日，他要求空军来轰炸布拉格：\n\n[[quote:2]]\n\n布拉格人也在等美国人，[[b]]已经等了三天。[[/b]]\n\n起义第二天，[[link:barricades-in-may-1945]]美国坦克到了比尔森[[/link]]，消息传遍全城。电台用捷克语、俄语、法语向外求救。说英语的是一个苏格兰士兵，威廉·格雷格。他从战俘营逃了出来，布拉格的一家人把他和战友汤米·沃克斯藏在楼上。他对着话筒说：\n\n[[quote:0]]\n\n都急成这样了，他还没忘记说晚安。在苏格兰的阿伯丁，他的妈妈正听着收音机。[[b]]她认出了儿子的声音。[[/b]]\n\n巴顿将军也想去布拉格，他的上司艾森豪威尔不让。巴顿后来写道：\n\n[[quote:1]]\n\n美国和苏联事先商量好了一条线：从卡罗维发利，经过比尔森，到捷克布杰约维采。[[b]]美军走到这里，就得停下。[[/b]]\n\n艾森豪威尔不是没有想过再往前走。5月初，他给莫斯科发电报，问美军能不能一直走到伏尔塔瓦河。历史学家维特·斯梅塔纳觉得很可惜：[[b]]他本来可以直接通知对方，却偏偏开口问了。[[/b]]\n\n5月5日，苏联人回答：不行。他们说，红军攻打布拉格的行动已经开始，两支军队撞在一起，会误伤自己人。[[b]]其实，行动还没有开始。[[/b]]\n\n这些电报，布拉格人一点也不知道。他们只知道美国人很近，却怎么也不来。\n\n没有美国人，[[b]]布拉格就先用上了两个英国兵。[[/b]]\n\n电台附近的一所学校里，守着一百二十三个党卫军，谁进出电台，他们就朝谁开枪。5月7日，格雷格和沃克斯穿上军装，捷克人已经替他们洗干净、熨平了。他们跟着白旗走过去，自称是英国伞兵的先头部队，以国王乔治六世的名义，命令德国人投降，不然飞机马上就来轰炸。\n\n十一点四十分，德国人签了字，交出一卡车武器。[[b]]伞兵和飞机，一样也没有。[[/b]]\n\n真的美国人也来了，[[b]]一共三个，坐着一辆吉普车。[[/b]]\n\n带队的尤金·福多尔中尉，战前写过欧洲旅行指南。这一趟，他本来只要去卡罗维发利看看情况，就可以回比尔森。可是他们听见了布拉格的求救，就自己改了路线。路上的捷克游击队从来没见过吉普车，以为是德国人，朝他们开了枪。万幸，人没事。\n\n他们还是找到了起义指挥部，说可以送人去比尔森，当面请美军过来。可是指挥部里，共产党人的分量已经最重。[[b]]他们宁愿等红军。[[/b]]\n\n7日夜里，又来了十二辆美国军车。人们欢呼着迎上去，以为解放了。\n\n他们只是路过。德国已经在法国签了投降书，这队人要去通知[[link:barricades-in-may-1945]]舍尔纳元帅[[/link]]：仗不用打了。舍尔纳在东边一百多公里外的一个温泉小镇。[[b]]车队穿过布拉格，又开走了。[[/b]]\n\n几个小时以后，天亮了。从东边来的德军坦克，进了老城广场。\n\n[[b]]可是，德国不是已经签字投降了吗？[[/b]]",
+      "de": "[[link:the-men-on-the-bridge-1945]]Die SS verließ die Stadt in Richtung Westen[[/link]], aber von den Amerikanern war nichts zu sehen. Die standen in Pilsen, auf der Straße noch neunzig Kilometer entfernt.\n\nAbgezogen, um sich zu ergeben, war nur die SS-Einheit aus dem Norden. Die aus dem Süden war [[link:not-the-americans-1945]]in der Táborská-Straße aufgehalten worden[[/link]] und nicht ins Stadtzentrum gelangt. Eine dritte Einheit, diesmal von der Wehrmacht, kam aus dem Osten und kämpfte sich bis in die Altstadt vor. Der SS-Befehlshaber Pückler hatte die Stadt zerstören wollen. Am 6. Mai hatte er von der Luftwaffe verlangt, Prag zu bombardieren:\n\n[[quote:2]]\n\nAuch Prag wartete auf die Amerikaner. [[b]]Es wartete schon seit drei Tagen.[[/b]]\n\nAm zweiten Tag des Aufstands ging die Nachricht durch die ganze Stadt: [[link:barricades-in-may-1945]]Amerikanische Panzer hatten Pilsen erreicht[[/link]]. Der Rundfunk rief auf Tschechisch, Russisch und Französisch um Hilfe. Die englische Stimme gehörte einem schottischen Soldaten, William Greig. Er war aus einem Kriegsgefangenenlager geflohen, und eine Prager Familie versteckte ihn und seinen Kameraden Tommy Vokes bei sich im Obergeschoss. Er sagte ins Mikrofon:\n\n[[quote:0]]\n\nSelbst in dieser Not vergaß er nicht, eine gute Nacht zu wünschen. In Aberdeen in Schottland saß seine Mutter am Radio. [[b]]Sie erkannte die Stimme ihres Sohnes.[[/b]]\n\nAuch General Patton wollte nach Prag. Sein Vorgesetzter Eisenhower ließ ihn nicht. Später schrieb Patton:\n\n[[quote:1]]\n\nAmerikaner und Sowjets hatten sich vorher auf eine Linie geeinigt: von Karlsbad über Pilsen nach Budweis. [[b]]Dort musste die amerikanische Armee haltmachen.[[/b]]\n\nEisenhower hatte durchaus daran gedacht, weiter vorzurücken. Anfang Mai fragte er in Moskau an, ob seine Truppen bis zur Moldau vorrücken dürften. Der Historiker Vít Smetana bedauert das: [[b]]Er hätte es einfach mitteilen können, und stattdessen fragte er.[[/b]]\n\nAm 5. Mai antworteten die Sowjets: nein. Der Angriff der Roten Armee auf Prag habe schon begonnen, und wenn die beiden Armeen aufeinanderträfen, könnten sie auf die eigenen Leute schießen. [[b]]In Wirklichkeit hatte der Angriff noch nicht begonnen.[[/b]]\n\nIn Prag wusste niemand von diesen Nachrichten. Die Menschen wussten nur, dass die Amerikaner nah waren und dass sie nicht kamen.\n\nWeil keine Amerikaner da waren, [[b]]behalf sich Prag mit zwei Briten.[[/b]]\n\nIn einer Schule nahe dem Rundfunk saßen 123 SS-Männer und schossen auf jeden, der hinein- oder hinausging. Am 7. Mai zogen Greig und Vokes ihre Uniformen an, die ihnen die Tschechen vorher gewaschen und gebügelt hatten. Sie gingen hinter einer weißen Fahne hinüber und gaben sich als Vorhut britischer Fallschirmjäger aus. Im Namen König Georgs VI. sollten sich die Deutschen ergeben, sonst kämen die Flugzeuge und würden sie bombardieren.\n\nUm 11.40 Uhr unterschrieben die Deutschen und übergaben einen Lastwagen voller Waffen. [[b]]Fallschirmjäger gab es keine, und Flugzeuge auch nicht.[[/b]]\n\nEs kamen auch echte Amerikaner. [[b]]Es waren drei, in einem einzigen Jeep.[[/b]]\n\nIhr Anführer, Leutnant Eugene Fodor, hatte vor dem Krieg einen Reiseführer über Europa geschrieben. Diesmal sollte er sich nur in Karlsbad umsehen und nach Pilsen zurückkehren. Doch sie hörten Prags Hilferufe und änderten die Route auf eigene Faust. Die tschechischen Partisanen an der Straße hatten noch nie einen Jeep gesehen. Sie hielten ihn für ein deutsches Auto und schossen. Zum Glück wurde niemand verletzt.\n\nDie drei fanden trotzdem das Hauptquartier des Aufstands und boten an, jemanden nach Pilsen zu fahren, der die US-Armee persönlich bitten könnte. Doch im Hauptquartier hatten die Kommunisten schon das größte Gewicht. [[b]]Sie wollten lieber auf die Rote Armee warten.[[/b]]\n\nIn der Nacht kamen noch zwölf amerikanische Fahrzeuge. Die Menschen liefen ihnen jubelnd entgegen und glaubten, sie seien frei.\n\nDoch die Amerikaner waren nur auf der Durchfahrt. Deutschland hatte in Frankreich die Kapitulation unterzeichnet, und sie sollten [[link:barricades-in-may-1945]]Feldmarschall Schörner[[/link]] mitteilen, dass es keinen Grund mehr gab, weiterzukämpfen. Schörner saß in einem kleinen Kurort mehr als hundert Kilometer östlich. [[b]]Die Kolonne durchquerte Prag und fuhr weiter.[[/b]]\n\nEin paar Stunden später wurde es hell. Die Wehrmachtspanzer aus dem Osten rollten auf den Altstädter Ring.\n\n[[b]]Aber hatte Deutschland die Kapitulation nicht schon unterschrieben?[[/b]]"
     },
     "quotes": [
       {
@@ -73176,6 +73176,509 @@ export const historyEvents = [
             "de": "Wie zwei Briten die SS überlisteten (auf Tschechisch)"
           },
           "url": "https://www.novinky.cz/clanek/historie-esesmani-se-vzdali-diky-lsti-dvou-britu-40359377"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "before-they-left-1945",
+    "images": [
+      "/history/before-they-left-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "8 May 1945, Old Town Square. From the windows of the Kinský Palace on the left, Panzerfausts are aimed at a tank, while the gun beside the Hus Monument fires at the town hall. The banners on the ground are burning. The flag on the barricade still stands.",
+        "cz": "8. května 1945, Staroměstské náměstí. Z oken paláce Kinských vlevo míří pancéřové pěsti na tank, dělo u Husova pomníku pálí na radnici. Prapory na zemi hoří. Vlajka na barikádě pořád stojí.",
+        "zh": "1945年5月8日，老城广场。左边金斯基宫的窗口，几支“铁拳”正瞄着坦克，胡斯像旁边的高射炮在打市政厅。地上的旗子在烧，街垒上的还立着。",
+        "de": "8. Mai 1945, Altstädter Ring. Aus den Fenstern des Palais Kinský links zielen Panzerfäuste auf einen Panzer, das Geschütz neben dem Hus-Denkmal feuert auf das Rathaus. Die Fahnen am Boden brennen. Die Fahne auf der Barrikade steht noch."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.352,
+    "year": {
+      "en": "8 May 1945",
+      "cz": "8. května 1945",
+      "zh": "1945年5月8日",
+      "de": "8. Mai 1945"
+    },
+    "title": {
+      "en": "Before They Left",
+      "cz": "Na rozloučenou",
+      "zh": "临走之前",
+      "de": "Zum Abschied"
+    },
+    "hookLine": {
+      "en": "Germany had already signed the surrender. In Old Town Square the tanks went on firing at the town hall.",
+      "cz": "Německo už kapitulaci podepsalo. Na Staroměstském náměstí tanky dál střílely do radnice.",
+      "zh": "德国已经签了投降书。老城广场上，坦克还在朝市政厅开火。",
+      "de": "Deutschland hatte die Kapitulation schon unterschrieben. Auf dem Altstädter Ring schossen die Panzer weiter auf das Rathaus."
+    },
+    "summary": {
+      "zh": "5月8日早上七点多，德国坦克从东边开进老城广场，和守在法学院的德国人会合。他们朝市政厅开了一整天的火。库特尔瓦什尔将军后来这样写：\n\n[[quote:0]]\n\n报复是真的，可是还有别的原因。\n\n德国在法国签字，是5月7日凌晨。[[b]]停火却要等到8日夜里十一点零一分。[[/b]]\n\n[[link:barricades-in-may-1945]]舍尔纳元帅[[/link]]也不肯向东边投降。他对部下说，西边的仗打完了，但绝不能向苏联人投降。他的几十万人想往西走，去找美国人。[[b]]要过伏尔塔瓦河，就用得着布拉格的桥。[[/b]]\n\n[[link:not-the-americans-1945]]南边的坦克[[/link]]和[[link:the-men-on-the-bridge-1945]]北边的坦克[[/link]]，都没能打到老城。[[b]]只有东边这一路打了进来。[[/b]]\n\n坦克前面走着抓来的捷克人，被逼着去拆街垒。胡斯像旁边架起一门高射炮，往市政厅里打燃烧弹。指挥守军的安东宁·科泽尔中尉在报告里写道：\n\n[[quote:1]]\n\n守军商量过要不要撤。可是地下室里还有大约两百个人，有伤员，也有带着孩子躲进来的居民。别的街区已经有平民被杀。[[b]]他们决定留下。[[/b]]\n\n那天的报复，不只在广场上。坦克被街垒挡住，就朝两边的房子开炮。前一天在卡尔林，党卫军闯进防空洞，把十八岁的斯瓦托博尔·舒尔茨拖到人行道上枪杀。[[b]]警方的报告写着：没有任何理由。[[/b]]\n\n上午十点左右，离广场不远的马萨里克车站也被德军攻下。躲在地下室里的人全被赶了出来，女人站一边，男人站一边。警方后来统计，五十三个男人被枪杀。里面有铁路员工，有从5日起就在等火车的旅客，还有车站餐馆的两个学徒，[[b]]都是十六岁。[[/b]]\n\n隔壁报社的人也被押了过来，诗人雅罗斯拉夫·塞弗尔特就在里面：\n\n[[quote:2]]\n\n德国人说，等眼前这列医疗火车开走，就轮到他们。可是火车开不动，车站又烧了起来。他们被押到一座兵营，又靠墙站着等死。最后，德国人拿他们换回了一批被捷克人拦下的德国女人、孩子和老人。塞弗尔特的表早被一个士兵拿走了。他不知道自己在墙边站了多久，[[b]]只觉得像是永远。[[/b]]\n\n城南的一条街上，党卫军枪杀了十八个被俘的起义者。其中一个人的女儿，米丽娅姆，才六岁。一个穿制服的陌生人把她带进煤窖，往她身上铲了几铲煤，说：“你就待在这儿。”[[b]]她活了下来，一直不知道那个人是谁。[[/b]]\n\n市政厅里，二十三岁的玛丽·杜布斯卡守着电话，把楼下的命令传给窗口的枪手。后来，她那一层也烧了起来：\n\n[[quote:3]]\n\n几个人溜进了广场对面的金斯基宫。其中两个是躲盖世太保的奥地利人，还有一个是逃出来的比利时战俘。奥地利人费斯陶尔用“铁拳”打中了一辆战车。[[b]]守布拉格的，不全是捷克人。[[/b]]\n\n从霍若维采赶来的四个游击队员，也拿着“铁拳”冲了上去。胡斯像旁边的那门炮被打坏了，[[b]]四个人都没能活下来。[[/b]]\n\n下午四点左右，市政厅塔楼的屋顶塌了。布拉格最老的钟，1314年铸的，从塔上掉了下来。天文钟里的木头使徒全烧了。人们手递手地把市档案馆的文件送进旁边的圣尼古拉斯教堂，只救出来一部分。\n\n差不多就在这个时候，布拉格的德军司令图桑将军和捷克民族议会签了协议：德国人可以离开，重武器要在城边交出来。[[b]]可是广场上还没有人知道。[[/b]]\n\n约瑟夫·哈卢普卡没有等到停火。1939年，这个宪兵被德国人判了死刑，他逃了出来，从此用假名活着。起义第一天，他去领了制服和步枪，在市政厅守了四天。最后几个小时，他用“铁拳”打中两辆战车，第三辆朝他开了炮。他没躲开。\n\n下葬的时候，登记的名字是鲁道夫·法尔塔。[[b]]三个月以后，未婚妻玛尔塔从遗物的照片里认出了他。[[/b]]\n\n五点十五分，几个德国军官走到胡斯像前，商量停火。六点左右，枪声停了，消防员终于可以救火。\n\n市政厅的北翼和东翼没有救回来，后来也没有重建，今天那里是一个小公园。仗打完以后，人们用烧焦的房梁，在天文钟的废墟前立了一个十字架。\n\n那天晚上，德国人从还在冒烟的市政厅旁边走过，过了切赫桥，出城去。队伍里有二十七辆坦克，一百多辆汽车，还有大约三千个步行的人，有士兵，也有平民。\n\n第二天早上，苏联红军的坦克开进了城。\n\n[[b]]布拉格解放了，这是欧洲最后一个解放的大城市。[[/b]]",
+      "en": "On 8 May, soon after seven in the morning, German tanks from the east rolled into Old Town Square and joined up with the Germans holding the Law Faculty. They fired at the town hall all day long. General Kutlvašr later wrote:\n\n[[quote:0]]\n\nRevenge it was, but there were other reasons too.\n\nGermany had signed in France in the early hours of 7 May. [[b]]The ceasefire, though, began only at 11.01 on the night of the 8th.[[/b]]\n\n[[link:barricades-in-may-1945]]Field Marshal Schörner[[/link]] would not surrender to the east either. The war in the west was over, he told his men, but there could be no surrender to the Soviets. His hundreds of thousands of soldiers wanted to go west, to the Americans. [[b]]To get across the Vltava, they needed Prague’s bridges.[[/b]]\n\nThe tanks [[link:not-the-americans-1945]]from the south[[/link]] and [[link:the-men-on-the-bridge-1945]]from the north[[/link]] never got as far as the Old Town. [[b]]Only those from the east broke through.[[/b]]\n\nIn front of the tanks walked captured Czechs, forced to take down the barricades. Beside the Hus Monument stood an anti-aircraft gun, firing incendiary shells into the town hall. Lieutenant Antonín Kozel, who commanded the defenders, wrote in his report:\n\n[[quote:1]]\n\nThe defenders talked about pulling out. But there were still about two hundred people in the cellars, the wounded, and neighbours who had taken shelter there with their children. In other parts of the city civilians had already been murdered. [[b]]They decided to stay.[[/b]]\n\nThe revenge that day was not only in the square. When a barricade stopped the tanks, they fired into the houses on either side. In Karlín the day before, the SS had burst into an air-raid shelter, dragged out Svatobor Šulc, who was eighteen, and shot him on the pavement. [[b]]The police report says: for no reason whatsoever.[[/b]]\n\nAt about ten in the morning the Germans also took Masaryk Station, not far from the square. Everyone sheltering in the cellars was driven out, women to one side, men to the other. The police later counted fifty-three men shot. There were railwaymen, passengers who had been waiting for a train since the 5th, and two apprentices from the station restaurant, [[b]]both sixteen.[[/b]]\n\nThe people from the newspaper offices next door were marched in too. Among them was the poet Jaroslav Seifert:\n\n[[quote:2]]\n\nTheir turn would come, they were told, as soon as the hospital train in front of them had left. But the train could not get away, and the station was on fire. They were marched to a barracks and stood against a wall again, waiting to die. In the end the Germans exchanged them for a group of German women, children and old people whom the Czechs had stopped. A soldier had long since taken Seifert’s watch. He had no idea how long he stood at that wall. [[b]]It felt like eternity.[[/b]]\n\nIn a street in the south of the city the SS shot eighteen captured insurgents. One of them had a daughter, Miriam, who was six. A stranger in uniform took her into the coal cellar, threw a few shovelfuls of coal over her and said: “You stay here.” [[b]]She lived, and never found out who he was.[[/b]]\n\nIn the town hall Marie Dubská, twenty-three, sat by the telephone and passed on orders from downstairs to the men shooting from the windows. Then her floor caught fire too:\n\n[[quote:3]]\n\nA few men slipped into the Kinský Palace across the square. Two of them were Austrians hiding from the Gestapo, and one was a Belgian who had escaped as a prisoner of war. One of the Austrians, Feistauer, hit an armoured vehicle with a Panzerfaust. [[b]]Not everyone defending Prague was Czech.[[/b]]\n\nFour partisans who had come from Hořovice ran out with Panzerfausts as well. The gun beside the Hus Monument was damaged. [[b]]None of the four survived.[[/b]]\n\nAt about four in the afternoon the roof of the town hall tower fell in. The oldest bell in Prague, cast in 1314, came down from the tower. The wooden apostles of the Astronomical Clock all burned. People passed the papers of the city archive from hand to hand into the Church of St. Nicholas next door, but saved only some of them.\n\nAt about the same time General Toussaint, the German commander in Prague, signed an agreement with the Czech National Council: the Germans could leave, and would hand over their heavy weapons at the edge of the city. [[b]]In the square nobody knew it yet.[[/b]]\n\nJosef Chaloupka did not live to see the ceasefire. In 1939 the Germans had sentenced this gendarme to death. He escaped, and had lived under false names ever since. On the first day of the uprising he went to collect a uniform and a rifle, and he held out in the town hall for four days. In the last hours he hit two armoured vehicles with a Panzerfaust. The third one fired at him. He did not get out of the way in time.\n\nHe was buried under the name in his papers, Rudolf Falta. [[b]]Three months later his fiancée, Marta, recognised him from a photograph of his belongings.[[/b]]\n\nAt a quarter past five some German officers walked up to the Hus Monument to arrange a ceasefire. By about six the shooting had stopped, and the firemen could at last fight the fire.\n\nThe north and east wings of the town hall could not be saved, and were never rebuilt. Today there is a small park in their place. After the fighting, people made a cross out of charred beams and put it up before the ruined clock.\n\nThat evening the Germans walked past the smoking town hall, over the Čech Bridge and out of the city. There were twenty-seven tanks, more than a hundred cars and lorries, and about three thousand people on foot, soldiers and civilians.\n\nThe next morning the tanks of the Red Army drove into the city.\n\n[[b]]Prague was free, the last big city in Europe to be liberated.[[/b]]",
+      "cz": "8. května krátce po sedmé ráno vjely na Staroměstské náměstí od východu německé tanky a spojily se s Němci, kteří drželi právnickou fakultu. Celý den pak stříleli na radnici. Generál Kutlvašr o tom později napsal:\n\n[[quote:0]]\n\nPomsta to byla, ale byly i jiné důvody.\n\nVe Francii Německo podepsalo 7. května nad ránem. [[b]]Klid zbraní ale začínal platit až 8. května ve 23.01.[[/b]]\n\n[[link:barricades-in-may-1945]]Polní maršál Schörner[[/link]] se navíc odmítal vzdát na východě. Vojákům vzkázal, že na západě boj skončil, ale o kapitulaci před Sověty nemůže být řeč. Jeho statisíce mužů chtěly na západ, k Američanům. [[b]]Aby se dostaly přes Vltavu, potřebovaly pražské mosty.[[/b]]\n\nTanky [[link:not-the-americans-1945]]od jihu[[/link]] ani [[link:the-men-on-the-bridge-1945]]od severu[[/link]] se na Staré Město nedostaly. [[b]]Prorazily jen ty od východu.[[/b]]\n\nPřed tanky šli zajatí Češi a museli rozebírat barikády. U Husova pomníku stálo protiletadlové dělo a pálilo do radnice zápalné granáty. Poručík Antonín Kozel, který obráncům velel, napsal v hlášení:\n\n[[quote:1]]\n\nObránci uvažovali o ústupu. Jenže ve sklepích bylo ještě asi dvě stě lidí, ranění i sousedé, kteří se tam schovali s dětmi. V jiných čtvrtích už Němci vraždili civilisty. [[b]]Rozhodli se zůstat.[[/b]]\n\nPomsta toho dne nezůstala jen na náměstí. Když tanky zastavila barikáda, střílely do domů po obou stranách. Den předtím vtrhli esesáci v Karlíně do krytu, vyvlekli osmnáctiletého Svatobora Šulce a na chodníku ho zastřelili. [[b]]V policejní zprávě stojí: bez jakéhokoliv důvodu.[[/b]]\n\nKolem desáté dopoledne Němci dobyli i nedaleké Masarykovo nádraží. Všechny, kdo se ukrývali v krytech, vyhnali ven, ženy na jednu stranu, muže na druhou. Policie později napočítala třiapadesát zastřelených mužů. Byli mezi nimi železničáři, cestující, kteří čekali na vlak už od pátého května, a dva učni z nádražní restaurace, [[b]]oběma bylo šestnáct.[[/b]]\n\nPřivedli sem i lidi z vedlejší novinové redakce. Byl mezi nimi básník Jaroslav Seifert:\n\n[[quote:2]]\n\nNa řadu měli přijít, až odjede lazaretní vlak, který stál před nimi. Jenže vlak se nedařilo vypravit a nádraží hořelo. Odvedli je ke kasárnám a znovu postavili ke zdi, kde čekali na smrt. Nakonec je Němci vyměnili za skupinu německých žen, dětí a starců, které Češi zadrželi. Hodinky vzal Seifertovi už cestou jeden voják. Neměl tušení, jak dlouho u té zdi stál. [[b]]Zdálo se mu, že to byla věčnost.[[/b]]\n\nV jedné ulici na jihu města zastřelili esesáci osmnáct zajatých povstalců. Jeden z nich měl šestiletou dceru Miriam. Neznámý muž v uniformě ji odvedl do uhelného sklepa, hodil na ni pár lopat uhlí a řekl: „Tady budeš.“ [[b]]Přežila a nikdy se nedozvěděla, kdo to byl.[[/b]]\n\nNa radnici seděla třiadvacetiletá Marie Dubská u telefonu a předávala rozkazy zdola střelcům v oknech. Pak začalo hořet i její patro:\n\n[[quote:3]]\n\nNěkolik mužů proniklo do paláce Kinských na druhé straně náměstí. Dva z nich byli Rakušané, kteří se skrývali před gestapem, další byl uprchlý belgický zajatec. Rakušan Feistauer zasáhl pancéřovou pěstí obrněné vozidlo. [[b]]Prahu nebránili jen Češi.[[/b]]\n\nS pancéřovými pěstmi vyběhli i čtyři partyzáni z Hořovic. Dělo u Husova pomníku poškodili. [[b]]Nepřežil ani jeden z nich.[[/b]]\n\nKolem čtvrté odpoledne se zřítila střecha radniční věže. Z věže spadl nejstarší pražský zvon z roku 1314. Dřevění apoštolové z orloje shořeli všichni. Lidé si z ruky do ruky podávali listiny městského archivu a nosili je do sousedního kostela sv. Mikuláše. Zachránili jen část.\n\nZhruba ve stejnou chvíli podepsal velitel německé posádky v Praze generál Toussaint dohodu s Českou národní radou: Němci smějí odejít a těžké zbraně odevzdají na okraji města. [[b]]Na náměstí o tom ještě nikdo nevěděl.[[/b]]\n\nJosef Chaloupka se klidu zbraní nedočkal. V roce 1939 ho, četnického strážmistra, Němci odsoudili k smrti. Uprchl a od té doby žil pod falešnými jmény. První den povstání si došel pro uniformu a pušku a čtyři dny bránil radnici. V posledních hodinách zasáhl pancéřovou pěstí dvě obrněná vozidla. Třetí vystřelilo na něj. Uhnout už nestihl.\n\nPohřbili ho pod jménem, které měl v dokladech: Rudolf Falta. [[b]]Po třech měsících ho snoubenka Marta poznala podle fotografie jeho věcí.[[/b]]\n\nVe čtvrt na šest přišli k Husovu pomníku němečtí důstojníci domluvit zastavení palby. Kolem šesté střelba utichla a hasiči mohli konečně hasit.\n\nSeverní a východní křídlo radnice se zachránit nepodařilo a nikdy je už nepostavili znovu. Dnes je na jejich místě malý park. Po bojích lidé z ohořelých trámů sbili kříž a postavili ho před zničený orloj.\n\nVečer odcházeli Němci kolem doutnající radnice přes Čechův most z města. Jelo tu dvacet sedm tanků, přes sto osobních a nákladních aut a pěšky šly asi tři tisíce lidí, vojáci i civilisté.\n\nDruhý den ráno vjely do města tanky Rudé armády.\n\n[[b]]Praha byla svobodná. Ze všech velkých měst Evropy se osvobození dočkala jako poslední.[[/b]]",
+      "de": "Am 8. Mai, kurz nach sieben Uhr morgens, rollten deutsche Panzer aus dem Osten auf den Altstädter Ring und vereinigten sich mit den Deutschen, die die Juristische Fakultät hielten. Den ganzen Tag schossen sie auf das Rathaus. General Kutlvašr schrieb später:\n\n[[quote:0]]\n\nRache war es, aber es gab noch andere Gründe.\n\nIn Frankreich hatte Deutschland am frühen Morgen des 7. Mai unterschrieben. [[b]]Die Waffenruhe begann jedoch erst am 8. Mai um 23.01 Uhr.[[/b]]\n\n[[link:barricades-in-may-1945]]Feldmarschall Schörner[[/link]] wollte sich im Osten ohnehin nicht ergeben. Der Kampf im Westen sei vorbei, sagte er seinen Soldaten, aber eine Kapitulation vor den Sowjets komme nicht infrage. Seine Hunderttausende wollten nach Westen, zu den Amerikanern. [[b]]Um über die Moldau zu kommen, brauchten sie die Prager Brücken.[[/b]]\n\nDie Panzer [[link:not-the-americans-1945]]aus dem Süden[[/link]] und [[link:the-men-on-the-bridge-1945]]aus dem Norden[[/link]] kamen nie bis in die Altstadt. [[b]]Nur die aus dem Osten brachen durch.[[/b]]\n\nVor den Panzern gingen gefangene Tschechen, die die Barrikaden abräumen mussten. Neben dem Hus-Denkmal stand ein Flakgeschütz und schoss Brandgranaten ins Rathaus. Leutnant Antonín Kozel, der die Verteidiger befehligte, schrieb in seinem Bericht:\n\n[[quote:1]]\n\nDie Verteidiger überlegten, ob sie sich zurückziehen sollten. Doch in den Kellern waren noch etwa zweihundert Menschen, Verwundete und Nachbarn, die dort mit ihren Kindern Schutz gesucht hatten. In anderen Vierteln waren schon Zivilisten ermordet worden. [[b]]Sie beschlossen zu bleiben.[[/b]]\n\nDie Rache beschränkte sich an diesem Tag nicht auf den Platz. Hielt eine Barrikade die Panzer auf, schossen sie in die Häuser zu beiden Seiten. Am Tag zuvor war die SS in Karlín in einen Luftschutzkeller eingedrungen, hatte den achtzehnjährigen Svatobor Šulc herausgezerrt und auf dem Gehsteig erschossen. [[b]]Im Polizeibericht steht: ohne jeden Grund.[[/b]]\n\nGegen zehn Uhr vormittags nahmen die Deutschen auch den nahen Masaryk-Bahnhof ein. Alle, die in den Schutzräumen saßen, wurden hinausgetrieben, die Frauen auf die eine Seite, die Männer auf die andere. Die Polizei zählte später dreiundfünfzig erschossene Männer. Darunter waren Eisenbahner, Reisende, die seit dem 5. Mai auf einen Zug warteten, und zwei Lehrlinge aus dem Bahnhofsrestaurant, [[b]]beide sechzehn.[[/b]]\n\nAuch die Leute aus der Zeitungsredaktion nebenan wurden hergeführt. Unter ihnen war der Dichter Jaroslav Seifert:\n\n[[quote:2]]\n\nSie sollten an die Reihe kommen, sobald der Lazarettzug vor ihnen abgefahren war. Doch der Zug kam nicht weg, und der Bahnhof brannte. Man führte sie zu einer Kaserne und stellte sie wieder an eine Wand, wo sie auf den Tod warteten. Am Ende tauschten die Deutschen sie gegen eine Gruppe deutscher Frauen, Kinder und alter Menschen, die von den Tschechen aufgehalten worden waren. Seiferts Uhr hatte ihm längst ein Soldat abgenommen. Er wusste nicht, wie lange er an dieser Wand stand. [[b]]Es kam ihm vor wie eine Ewigkeit.[[/b]]\n\nIn einer Straße im Süden der Stadt erschoss die SS achtzehn gefangene Aufständische. Einer von ihnen hatte eine sechsjährige Tochter, Miriam. Ein Unbekannter in Uniform brachte sie in den Kohlenkeller, warf ein paar Schaufeln Kohle über sie und sagte: „Hier bleibst du.“ [[b]]Sie überlebte und erfuhr nie, wer er war.[[/b]]\n\nIm Rathaus saß die dreiundzwanzigjährige Marie Dubská am Telefon und gab die Befehle von unten an die Schützen in den Fenstern weiter. Dann brannte auch ihr Stockwerk:\n\n[[quote:3]]\n\nEinige Männer gelangten in das Palais Kinský auf der anderen Seite des Platzes. Zwei von ihnen waren Österreicher, die sich vor der Gestapo versteckten, ein anderer war ein entflohener belgischer Kriegsgefangener. Der Österreicher Feistauer traf mit einer Panzerfaust ein gepanzertes Fahrzeug. [[b]]Nicht alle, die Prag verteidigten, waren Tschechen.[[/b]]\n\nAuch vier Partisanen aus Hořovice liefen mit Panzerfäusten los. Das Geschütz neben dem Hus-Denkmal wurde beschädigt. [[b]]Keiner der vier überlebte.[[/b]]\n\nGegen vier Uhr nachmittags stürzte das Dach des Rathausturms ein. Die älteste Glocke Prags, 1314 gegossen, fiel vom Turm. Die hölzernen Apostel der Astronomischen Uhr verbrannten alle. Von Hand zu Hand reichten die Menschen die Akten des Stadtarchivs in die Nikolauskirche nebenan. Sie retteten nur einen Teil.\n\nEtwa zur selben Zeit unterschrieb General Toussaint, der deutsche Kommandant in Prag, eine Vereinbarung mit dem Tschechischen Nationalrat: Die Deutschen durften abziehen und sollten die schweren Waffen am Stadtrand abgeben. [[b]]Auf dem Platz wusste das noch niemand.[[/b]]\n\nJosef Chaloupka erlebte die Waffenruhe nicht mehr. 1939 hatten die Deutschen den Gendarmen zum Tode verurteilt. Er entkam und lebte seitdem unter falschen Namen. Am ersten Tag des Aufstands holte er sich Uniform und Gewehr und verteidigte vier Tage lang das Rathaus. In den letzten Stunden traf er mit der Panzerfaust zwei gepanzerte Fahrzeuge. Das dritte schoss auf ihn. Er konnte nicht mehr ausweichen.\n\nBegraben wurde er unter dem Namen in seinen Papieren, Rudolf Falta. [[b]]Drei Monate später erkannte ihn seine Verlobte Marta auf einem Foto seiner Habseligkeiten.[[/b]]\n\nUm Viertel nach fünf kamen deutsche Offiziere zum Hus-Denkmal, um die Feuereinstellung auszuhandeln. Gegen sechs verstummten die Schüsse, und die Feuerwehr konnte endlich löschen.\n\nDer Nord- und der Ostflügel des Rathauses waren nicht zu retten und wurden nie wieder aufgebaut. Heute ist dort ein kleiner Park. Nach den Kämpfen zimmerten die Menschen aus verkohlten Balken ein Kreuz und stellten es vor der zerstörten Uhr auf.\n\nAm Abend zogen die Deutschen am rauchenden Rathaus vorbei über die Čech-Brücke aus der Stadt: siebenundzwanzig Panzer, mehr als hundert Autos und Lastwagen und etwa dreitausend Menschen zu Fuß, Soldaten und Zivilisten.\n\nAm nächsten Morgen fuhren die Panzer der Roten Armee in die Stadt.\n\n[[b]]Prag war frei, als letzte große Stadt Europas.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "All day long they ran riot together in the ancient square and against the town hall. It was only about taking revenge on Prague, and showing her their true face as a farewell.",
+          "cz": "Ti pak spolu po celý den řádili na starobylém náměstí a proti radnici. Šlo jen o to se Praze pomstít a ukázat jí na rozloučenou svou pravou tvář.",
+          "zh": "他们一整天都在这座古老的广场上横行，朝市政厅发泄。他们只是要报复布拉格，临走时让它看看自己的真面目。",
+          "de": "Den ganzen Tag wüteten sie dann gemeinsam auf dem altehrwürdigen Platz und gegen das Rathaus. Es ging nur darum, sich an Prag zu rächen und ihm zum Abschied ihr wahres Gesicht zu zeigen."
+        },
+        "attribution": {
+          "en": "General Karel Kutlvašr, commander of the uprising",
+          "cz": "Generál Karel Kutlvašr, velitel povstání",
+          "zh": "卡雷尔·库特尔瓦什尔将军，起义指挥官",
+          "de": "General Karel Kutlvašr, Befehlshaber des Aufstands"
+        }
+      },
+      {
+        "text": {
+          "en": "The burning town hall could not be put out, because the Germans were shooting even at the ambulance men marked with the red cross, and the smoke from the fire and the guns was so thick that it was hard to make out people moving.",
+          "cz": "Hořící radnici nebylo možno uhasit, protože Němci stříleli i na samaritány označené červeným křížem a kouř z ohně i ze střelby byl tak silný, že bylo nesnadno rozeznat pohybující se osoby.",
+          "zh": "着火的市政厅没有办法救，因为德国人连戴着红十字标志的救护员也打。大火和枪炮的烟太浓，连走动的人都很难看清。",
+          "de": "Das brennende Rathaus war nicht zu löschen, denn die Deutschen schossen sogar auf die Sanitäter mit dem Roten Kreuz, und der Rauch von Feuer und Geschützen war so dicht, dass man sich bewegende Personen kaum erkennen konnte."
+        },
+        "attribution": {
+          "en": "Lieutenant Antonín Kozel, report on the defence of the town hall, 1945",
+          "cz": "Poručík Antonín Kozel, hlášení o obraně radnice, 1945",
+          "zh": "安东宁·科泽尔中尉，关于守卫市政厅的报告，1945年",
+          "de": "Leutnant Antonín Kozel, Bericht über die Verteidigung des Rathauses, 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "The soldiers escorting us assured us with a smile that we would be shot as soon as we got to the station. […] A few steps from us was a heap of dead Czechs who had been shot a little while before.",
+          "cz": "Vojáci, kteří nás provázeli, s úsměvem nás ubezpečili, že na nádraží budeme ihned zastřeleni. […] Pár kroků od nás byla hromada mrtvých českých lidí, kteří byli postříleni před chvílí.",
+          "zh": "押送我们的士兵笑着向我们保证，一到车站，马上就会枪毙我们。……离我们几步远的地方，堆着一堆捷克人的尸体，是刚刚才被枪杀的。",
+          "de": "Die Soldaten, die uns begleiteten, versicherten uns lächelnd, dass man uns am Bahnhof sofort erschießen werde. […] Ein paar Schritte von uns lag ein Haufen toter Tschechen, die kurz zuvor erschossen worden waren."
+        },
+        "attribution": {
+          "en": "Jaroslav Seifert, All the Beauties of the World",
+          "cz": "Jaroslav Seifert, Všecky krásy světa",
+          "zh": "雅罗斯拉夫·塞弗尔特，《世界美如斯》",
+          "de": "Jaroslav Seifert, Alle Schönheit dieser Welt"
+        }
+      },
+      {
+        "text": {
+          "en": "The commander yelled at me: “Girl, get out of the way!” I jumped aside, and everything there came down.",
+          "cz": "Velitel na mě zařval: „Děvče, uhni,“ já jsem odskočila, a tam všechno padlo.",
+          "zh": "指挥官朝我大喊：“姑娘，闪开！”我往旁边一跳，那里就全塌了。",
+          "de": "Der Kommandant brüllte mich an: „Mädchen, weg da!“ Ich sprang zur Seite, und dort stürzte alles ein."
+        },
+        "attribution": {
+          "en": "Marie Dubská, recalling 8 May 1945",
+          "cz": "Marie Dubská, vzpomínka na 8. květen 1945",
+          "zh": "玛丽·杜布斯卡，回忆1945年5月8日",
+          "de": "Marie Dubská, Erinnerung an den 8. Mai 1945"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "old-town-hall",
+        "relation": {
+          "en": "The defenders held out here for four days",
+          "cz": "Obránci tu vydrželi čtyři dny",
+          "zh": "守军在这里坚持了四天",
+          "de": "Hier hielten die Verteidiger vier Tage lang aus"
+        }
+      },
+      {
+        "slug": "old-town-square",
+        "relation": {
+          "en": "German tanks fired across the square all day",
+          "cz": "Německé tanky tu střílely celý den",
+          "zh": "德国坦克在这里打了一整天",
+          "de": "Hier schossen deutsche Panzer den ganzen Tag"
+        }
+      },
+      {
+        "slug": "busta-karla-kutlvasra",
+        "relation": {
+          "en": "The general who led the uprising",
+          "cz": "Generál, který povstání velel",
+          "zh": "指挥起义的将军",
+          "de": "Der General, der den Aufstand führte"
+        }
+      },
+      {
+        "slug": "pamatnik-jana-husa",
+        "relation": {
+          "en": "An anti-aircraft gun stood here, and here the ceasefire was arranged",
+          "cz": "Stálo tu protiletadlové dělo a tady se domluvil klid zbraní",
+          "zh": "旁边架过高射炮，停火也是在这里谈的",
+          "de": "Hier stand ein Flakgeschütz, und hier wurde die Feuereinstellung ausgehandelt"
+        }
+      },
+      {
+        "slug": "masarykovo-nadrazi",
+        "relation": {
+          "en": "Fifty-three men were shot here on 8 May 1945",
+          "cz": "8. května 1945 tu bylo zastřeleno třiapadesát mužů",
+          "zh": "1945年5月8日，五十三个男人在这里被枪杀",
+          "de": "Hier wurden am 8. Mai 1945 dreiundfünfzig Männer erschossen"
+        }
+      },
+      {
+        "slug": "palac-goltz-kinskych",
+        "relation": {
+          "en": "From here an Austrian hit an armoured vehicle",
+          "cz": "Odtud zasáhl Rakušan obrněné vozidlo",
+          "zh": "奥地利人费斯陶尔从这里打中了战车",
+          "de": "Von hier traf ein Österreicher ein gepanzertes Fahrzeug"
+        }
+      },
+      {
+        "slug": "astronomical-clock",
+        "relation": {
+          "en": "Its wooden apostles burned",
+          "cz": "Dřevění apoštolové tu shořeli",
+          "zh": "木头使徒全烧了",
+          "de": "Die hölzernen Apostel verbrannten"
+        }
+      },
+      {
+        "slug": "kostel-sv-mikulase-stare-mesto",
+        "relation": {
+          "en": "Part of the city archive was brought to safety here",
+          "cz": "Sem lidé zachránili část městského archivu",
+          "zh": "一部分市档案送到这里，保住了",
+          "de": "Hierher wurde ein Teil des Stadtarchivs gerettet"
+        }
+      },
+      {
+        "slug": "park-u-staromestskeho-namesti",
+        "relation": {
+          "en": "The burnt wing of the town hall stood here",
+          "cz": "Tady stálo vyhořelé křídlo radnice",
+          "zh": "烧毁的市政厅侧翼，原来就在这里",
+          "de": "Hier stand der ausgebrannte Rathausflügel"
+        }
+      },
+      {
+        "slug": "cechuv-most",
+        "relation": {
+          "en": "The Germans left the Old Town over this bridge",
+          "cz": "Přes tento most Němci odešli ze Starého Města",
+          "zh": "德国人从这座桥离开了老城",
+          "de": "Über diese Brücke verließen die Deutschen die Altstadt"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Old_Town_Hall_(Prague)",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "British Pathé",
+          "description": {
+            "en": "Prague Liberated: newsreel from May 1945, silent (YouTube)",
+            "cz": "Prague Liberated: filmový týdeník z května 1945, němý (YouTube)",
+            "zh": "《解放后的布拉格》：1945年5月的新闻片，无声（YouTube）",
+            "de": "Prague Liberated: Wochenschau vom Mai 1945, stumm (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=vbqLSyzS1lQ"
+        },
+        {
+          "label": "Archiv hl. m. Prahy",
+          "description": {
+            "en": "The fight for the town hall, with photographs (in Czech)",
+            "cz": "Boj o Staroměstskou radnici s fotografiemi",
+            "zh": "市政厅之战，附照片（捷克语）",
+            "de": "Der Kampf um das Rathaus, mit Fotos (auf Tschechisch)"
+          },
+          "url": "https://www.ahmp.cz/povstani45/"
+        },
+        {
+          "label": "Seznam Zprávy",
+          "description": {
+            "en": "The story of Josef Chaloupka (in Czech)",
+            "cz": "Příběh četníka Josefa Chaloupky",
+            "zh": "宪兵约瑟夫·哈卢普卡的故事（捷克语）",
+            "de": "Die Geschichte des Gendarmen Josef Chaloupka (auf Tschechisch)"
+          },
+          "url": "https://www.seznamzpravy.cz/clanek/domaci-neuveritelny-pribeh-cetnika-ktery-palil-na-nemecke-tanky-z-horici-radnice-274956"
+        },
+        {
+          "label": "Pražský deník",
+          "description": {
+            "en": "Marie Dubská remembers (in Czech)",
+            "cz": "Vzpomínky Marie Dubské",
+            "zh": "玛丽·杜布斯卡的回忆（捷克语）",
+            "de": "Erinnerungen von Marie Dubská (auf Tschechisch)"
+          },
+          "url": "https://prazsky.denik.cz/zpravy_region/marie-dubska-branila-staromestskou-radnici-az-do-uplne-kapitulace-nacistu-20200508.html"
+        },
+        {
+          "label": "Dotyk",
+          "description": {
+            "en": "Jaroslav Seifert at Masaryk Station (in Czech)",
+            "cz": "Jaroslav Seifert na Masarykově nádraží",
+            "zh": "塞弗尔特在马萨里克车站（捷克语）",
+            "de": "Jaroslav Seifert am Masaryk-Bahnhof (auf Tschechisch)"
+          },
+          "url": "https://www.dotyk.cz/publicistika/nemci-vzali-rukojmi-na-kulku-do-hlavy-cekal-i-cesky-basnik-jaroslav-seifert.html"
+        },
+        {
+          "label": "Fronta.cz",
+          "description": {
+            "en": "The police report on the murders of 5–8 May 1945 (in Czech; disturbing photographs)",
+            "cz": "Policejní zpráva o vraždách z 5.–8. května 1945 (drastické fotografie)",
+            "zh": "1945年5月5日至8日屠杀的警方报告（捷克语，照片令人不适）",
+            "de": "Der Polizeibericht über die Morde vom 5.–8. Mai 1945 (auf Tschechisch; verstörende Fotos)"
+          },
+          "url": "https://www.fronta.cz/dokument/masakry-civilistu-a-zajatcu-behem-prazskeho-povstani"
+        }
+      ],
+      "caption": {
+        "en": "",
+        "cz": "",
+        "zh": "",
+        "de": ""
+      }
+    }
+  },
+  {
+    "slug": "2247-days-and-nights-1945",
+    "images": [
+      "/history/2247-days-and-nights-1945.webp"
+    ],
+    "imageCaptions": [
+      {
+        "en": "Prague, Wilson Station, May 1945. The train has brought the children back. Little Alena holds on to Naďa’s hand and looks for her family. On the right, exhausted Red Army soldiers greet the children, and behind them a new flag is going up.",
+        "cz": "Praha, Wilsonovo nádraží, květen 1945. Vlak přivezl děti zpátky. Malá Alena se drží Nadiny ruky a hledá své příbuzné. Vpravo zdraví děti unavení rudoarmějci a za nimi se věší nová vlajka.",
+        "zh": "1945年5月，布拉格威尔逊车站。火车把孩子们送回来了。小阿莱娜拉着娜佳的手，在人群里找亲人。右边，累坏了的红军士兵在跟孩子们打招呼，后面有人正换上新的国旗。",
+        "de": "Prag, Wilson-Bahnhof, Mai 1945. Der Zug hat die Kinder zurückgebracht. Die kleine Alena hält Naďas Hand und sucht nach ihren Verwandten. Rechts begrüßen erschöpfte Rotarmisten die Kinder, hinter ihnen wird eine neue Fahne aufgehängt."
+      }
+    ],
+    "era": "nazi-nightmare",
+    "cardType": "event",
+    "tone": "serious",
+    "startYear": 1945.36,
+    "year": {
+      "en": "9–12 May 1945",
+      "cz": "9.–12. května 1945",
+      "zh": "1945年5月9日至12日",
+      "de": "9.–12. Mai 1945"
+    },
+    "title": {
+      "en": "2,247 Days and Nights",
+      "cz": "2247 dní a nocí",
+      "zh": "2247个日夜",
+      "de": "2247 Tage und Nächte"
+    },
+    "hookLine": {
+      "en": "Tanks drove into Prague again, before daybreak. This time people ran out to meet them.",
+      "cz": "Do Prahy zase před rozedněním vjely tanky. Tentokrát jim lidé běželi naproti.",
+      "zh": "天还没亮，又有坦克开进布拉格。这一回，人们跑出来迎接。",
+      "de": "Wieder fuhren vor Tagesanbruch Panzer nach Prag. Diesmal liefen ihnen die Menschen entgegen."
+    },
+    "summary": {
+      "zh": "1939年3月15日，天还没亮，[[link:so-many-people-silent-1939]]德军在大雪里朝布拉格开来[[/link]]。1945年5月9日，天还没亮，又有坦克开进了城。[[b]]中间隔了2247个日夜。[[/b]]\n\n这回来的是苏联红军。早上八点刚过，电台记者阿尔弗雷德·泰赫尼克坐着转播车，跟在坦克后面进城：\n\n[[quote:0]]\n\n住在莱特纳的马捷伊·塞米克七十多岁了，当过兵，画过地图。这几天，他一直在写日记：\n\n[[quote:1]]\n\n[[link:barricades-in-may-1945]]四天前垒起来的街垒[[/link]]，又打开了口子。在潘克拉茨，士兵让大家随便拥抱，还分罐头和巧克力，孩子们爬到了坦克上。\n\n[[link:before-they-left-1945]]在市政厅守电话的玛丽·杜布斯卡[[/link]]，自己的衣服烧掉了，穿着一身军装就跑了出来。士兵让她上了车，带着她在城里走。她望着国旗，[[b]]一边哭，一边笑。[[/b]]\n\n照理说，停火前一天夜里就生效了。可是这天清早，走在最前面的那辆坦克开到马内斯桥附近，被掩护撤退的德国战车打中。车长伊万·冈察连科中尉阵亡。坐在车上带路的捷克人弗朗齐歇克·索切克，刚从集中营逃出来，又失去了一条腿。\n\n南边也还没有停。几万德国人挤在公路上和树林里，想赶到美国人那里去。5月11日傍晚，斯利维采村附近又打了起来，一直打到后半夜。\n\n5月12日凌晨，在一座磨坊里，[[link:ninety-kilometres-1945]]那个要把“整个老窝”都烧掉的皮克勒[[/link]]签了投降书，然后开枪自杀。捷克的土地上，枪声终于停了。[[b]]太平洋上，冲绳岛还在打。[[/b]]\n\n同一天中午，弗拉索夫的师也散了。[[link:not-the-americans-1945]]他们在布拉格帮捷克人打过党卫军[[/link]]，一路往西，去找美国人投降。美国人没有收。师长让两万人各自逃命，大约九千人被苏军抓住。留在布拉格医院里的伤员，有许多被枪杀。弗拉索夫第二年在莫斯科被绞死。[[b]]奥尔萨内公墓的一座合葬墓里，埋着他们一百八十七个人，都没有名字。[[/b]]\n\n还是这一天，一节专门的车厢开进了布拉格的威尔逊车站，里面坐的是孩子。\n\n1942年，有四十六个孩子被关进布拉格郊外的热内拉尔卡城堡，最小的两岁，最大的十六岁。他们的父母[[link:seven-hours-1942]]帮过刺杀海德里希的伞兵[[/link]]。后来，孩子们又被送进营地。战争快结束的时候，村民怕德国人下毒手，把他们藏进了一家乡下旅店。\n\n回到布拉格，他们才慢慢知道，[[b]]爸爸妈妈早就被处决了。[[/b]]\n\n阿莱娜是1939年生的，和占领同岁。姨妈没有赶到车站，一个叫娜佳的大女孩把她领回了自己姨妈家。后来亲戚来接，她抓着门框不肯走，喊着要和娜佳在一起。到了新家，大人拿照片给她看：\n\n[[quote:2]]\n\n还有更多的人，再也没有回来。\n\n布拉格的起义里，至少死了两千九百个捷克人。从布拉格被运走的犹太人有四万四千多，[[link:every-evening-at-seven-1944]]活下来的只有很少几个[[/link]]。整个捷克斯洛伐克，死了三十多万人。整个欧洲，三千五百万到四千万。\n\n8月15日，日本宣布投降。全世界加起来，死了七千万人以上。[[b]]谁也说不出准确的数。[[/b]]\n\n这里面，有阿莱娜的爸爸和妈妈。\n\n5月12日下午，一辆汽车开进了布尔诺。离开祖国六年多的贝奈斯总统，这天早上从布拉迪斯拉发出发，一百五十公里，走了八个小时。每到一个村子，都有人把车拦下来。路边扎着彩门，上面写着：[[link:read-it-and-pass-it-on-1939]]“我们依然忠诚”[[/link]]。\n\n布拉格还在两百公里外。[[b]]他在路上了。[[/b]]",
+      "en": "On 15 March 1939, before daybreak, [[link:so-many-people-silent-1939]]the German army was driving towards Prague through heavy snow[[/link]]. On 9 May 1945, before daybreak, tanks drove into the city again. [[b]]Between the two lay 2,247 days and nights.[[/b]]\n\nThis time it was the Red Army. Just after eight in the morning the radio reporter Alfréd Technik followed the tanks into town in an outside-broadcast van:\n\n[[quote:0]]\n\nMatěj Semík, who lived in Letná, was in his seventies. He had been a soldier and a map-maker, and all through those days he kept a diary:\n\n[[quote:1]]\n\n[[link:barricades-in-may-1945]]The barricades built four days before[[/link]] were opened up again. In Pankrác the soldiers let everyone hug them and handed out tins of food and chocolate, and the children climbed onto a tank.\n\n[[link:before-they-left-1945]]Marie Dubská, who had manned the telephone in the town hall[[/link]], had lost her own clothes in the fire and ran out in a uniform. The soldiers took her into their car and drove her round the city. She looked at the flag, [[b]]crying and laughing at once.[[/b]]\n\nThe ceasefire should have begun the night before. But early that morning the leading tank was hit near the Mánes Bridge by German guns covering the retreat. Its commander, Lieutenant Ivan Honcharenko, was killed. František Souček, a Czech who had escaped from a concentration camp, was riding on the tank to show the way. He lost a leg.\n\nIt was not over in the south either. Tens of thousands of Germans crowded the roads and the woods, trying to reach the Americans. On the evening of 11 May fighting broke out again near the village of Slivice, and it went on far into the night.\n\nIn the early hours of 12 May, in a mill, [[link:ninety-kilometres-1945]]Pückler, who had wanted “the whole nest” to burn[[/link]], signed the surrender and then shot himself. On Czech soil the guns were silent at last. [[b]]In the Pacific, the battle for Okinawa was still going on.[[/b]]\n\nAt noon that same day Vlasov’s division broke up too. [[link:not-the-americans-1945]]In Prague these men had fought the SS on the side of the Czechs[[/link]]; then they had gone west to surrender to the Americans. The Americans did not take them. Their commander told twenty thousand men to save themselves as best they could, and the Soviets caught about nine thousand. Many of the wounded left behind in Prague hospitals were shot. Vlasov was hanged in Moscow the following year. [[b]]In one shared grave at the Olšany Cemeteries lie 187 of his men, none of them with a name.[[/b]]\n\nAnd on that same day a special carriage pulled into Wilson Station in Prague. It was full of children.\n\nIn 1942 forty-six children had been locked up in Jenerálka, a small chateau on the edge of Prague. The youngest was two, the oldest sixteen. Their parents [[link:seven-hours-1942]]had helped the paratroopers who killed Heydrich[[/link]]. Later the children were sent on to camps. Near the end of the war some villagers, afraid of what the Germans might do, hid them in a country inn.\n\nOnly now, back in Prague, did they gradually learn that [[b]]their mothers and fathers had been executed long ago.[[/b]]\n\nAlena was born in 1939, the year the occupation began. Her aunts did not get to the station in time, so an older girl called Naďa took her along to her own aunt’s. When the family came to fetch her, she clung to the door frame and screamed that she wanted to stay with Naďa. In her new home they showed her photographs:\n\n[[quote:2]]\n\nMany more people never came back at all.\n\nAt least 2,900 Czechs died in the Prague Uprising. More than 44,000 Jews were deported from Prague, and [[link:every-evening-at-seven-1944]]very few of them survived[[/link]]. In all of Czechoslovakia more than 300,000 people died. In all of Europe, between 35 and 40 million.\n\nOn 15 August Japan announced its surrender. Across the whole world, more than 70 million people were dead. [[b]]Nobody can give the exact number.[[/b]]\n\nAlena’s mother and father are among them.\n\nOn the afternoon of 12 May a car drove into Brno. President Beneš, more than six years away from home, had set out from Bratislava that morning. The 150 kilometres took him eight hours, because in every village people stopped the car. Over the road they had put up arches with the words: [[link:read-it-and-pass-it-on-1939]]“We Remain Faithful”[[/link]].\n\nPrague was still two hundred kilometres away. [[b]]He was on his way.[[/b]]",
+      "cz": "15. března 1939, ještě před rozedněním, [[link:so-many-people-silent-1939]]jela německá armáda hustým sněžením na Prahu[[/link]]. 9. května 1945, zase před rozedněním, vjely do města tanky znovu. [[b]]Mezi tím bylo 2247 dní a nocí.[[/b]]\n\nTentokrát to byla Rudá armáda. Krátce po osmé ráno jel za tanky do města v přenosovém voze rozhlasový reportér Alfréd Technik:\n\n[[quote:0]]\n\nMatěji Semíkovi z Letné bylo přes sedmdesát. Býval vojákem a kartografem a celé ty dny si psal deník:\n\n[[quote:1]]\n\n[[link:barricades-in-may-1945]]V barikádách, které lidé postavili před čtyřmi dny[[/link]], se zase otevřely průchody. Na Pankráci se vojáci nechali objímat, rozdávali konzervy a čokoládu a děti lezly na tank.\n\n[[link:before-they-left-1945]]Marii Dubské, která na radnici držela službu u telefonu[[/link]], shořely šaty, a tak vyběhla ven v uniformě. Vojáci ji vzali do auta a jeli s ní Prahou. Dívala se na vlajku [[b]]a plakala a smála se zároveň.[[/b]]\n\nKlid zbraní měl platit už od předchozí noci. Jenže brzy ráno zasáhla německá děla, která kryla ústup, u Mánesova mostu první tank. Jeho velitel, poručík Ivan Hončarenko, padl. Na tanku jel jako průvodce František Souček, Čech, který utekl z koncentračního tábora. Přišel o nohu.\n\nAni na jihu ještě nebyl konec. Na silnicích a v lesích se tísnily desetitisíce Němců, kteří se chtěli dostat k Američanům. 11. května navečer se u Slivice znovu začalo bojovat a střelba trvala dlouho do noci.\n\n12. května nad ránem podepsal v jednom mlýně kapitulaci [[link:ninety-kilometres-1945]]Pückler, který chtěl, aby shořelo „celé hnízdo“[[/link]]. Potom se zastřelil. V českých zemích zbraně konečně umlkly. [[b]]V Tichomoří se dál bojovalo o Okinawu.[[/b]]\n\nTýž den v poledne se rozpadla i Vlasovova divize. [[link:not-the-americans-1945]]V Praze její vojáci bojovali po boku Čechů proti SS[[/link]], pak šli na západ vzdát se Američanům. Ti je nepřijali. Velitel řekl dvaceti tisícům mužů, ať se zachrání, jak kdo umí. Asi devět tisíc jich Sověti zajali. Mnoho raněných, kteří zůstali v pražských nemocnicích, bylo zastřeleno. Vlasova příští rok v Moskvě oběsili. [[b]]V jednom společném hrobě na Olšanech leží 187 jeho mužů a žádný z nich nemá jméno.[[/b]]\n\nA ještě téhož dne přijel na Wilsonovo nádraží v Praze zvláštní vagon. Seděly v něm děti.\n\nV roce 1942 zavřeli Němci na zámeček Jenerálka na okraji Prahy čtyřicet šest dětí. Nejmladšímu byly dva roky, nejstaršímu šestnáct. Jejich rodiče [[link:seven-hours-1942]]pomáhali parašutistům, kteří zabili Heydricha[[/link]]. Později děti odvezli do táborů. Ke konci války se vesničané báli, co s nimi Němci udělají, a schovali je v hostinci.\n\nTeprve v Praze se postupně dozvídaly, že [[b]]jejich maminky a tatínkové byli dávno popraveni.[[/b]]\n\nAlena se narodila v roce 1939, tedy v roce, kdy okupace začala. Tety nádraží nestihly, a tak ji starší dívka Naďa vzala s sebou ke své tetě. Když si pro ni příbuzní přijeli, držela se zárubní a křičela, že chce zůstat s Naďou. V novém domově jí ukazovali fotografie:\n\n[[quote:2]]\n\nMnohem víc lidí se nevrátilo vůbec.\n\nV Pražském povstání zahynulo nejméně 2900 Čechů. Z Prahy bylo odvlečeno přes 44 000 Židů a [[link:every-evening-at-seven-1944]]přežilo jich jen velmi málo[[/link]]. V celém Československu zemřelo přes 300 000 lidí. V celé Evropě 35 až 40 milionů.\n\n15. srpna oznámilo kapitulaci Japonsko. Na celém světě zahynulo přes 70 milionů lidí. [[b]]Přesné číslo nezná nikdo.[[/b]]\n\nJe mezi nimi i Alenina maminka a tatínek.\n\n12. května odpoledne vjelo do Brna auto. Prezident Beneš, který byl přes šest let pryč z vlasti, vyjel ráno z Bratislavy. Sto padesát kilometrů mu trvalo osm hodin, protože ho lidé zastavovali v každé vesnici. Nad silnicí stály slavobrány s nápisem [[link:read-it-and-pass-it-on-1939]]„Věrni zůstaneme“[[/link]].\n\nDo Prahy zbývalo ještě dvě stě kilometrů. [[b]]Byl na cestě.[[/b]]",
+      "de": "Am 15. März 1939, noch vor Tagesanbruch, [[link:so-many-people-silent-1939]]fuhr die deutsche Armee durch dichten Schnee auf Prag zu[[/link]]. Am 9. Mai 1945, wieder vor Tagesanbruch, rollten erneut Panzer in die Stadt. [[b]]Dazwischen lagen 2247 Tage und Nächte.[[/b]]\n\nDiesmal war es die Rote Armee. Kurz nach acht Uhr morgens fuhr der Rundfunkreporter Alfréd Technik im Übertragungswagen hinter den Panzern in die Stadt:\n\n[[quote:0]]\n\nMatěj Semík aus dem Viertel Letná war über siebzig. Er war Soldat und Kartograf gewesen und führte in diesen Tagen Tagebuch:\n\n[[quote:1]]\n\n[[link:barricades-in-may-1945]]In den Barrikaden, die man vier Tage zuvor gebaut hatte[[/link]], öffneten sich wieder Durchgänge. In Pankrác ließen sich die Soldaten umarmen und verteilten Konserven und Schokolade, und die Kinder kletterten auf einen Panzer.\n\n[[link:before-they-left-1945]]Marie Dubská, die im Rathaus am Telefon gesessen hatte[[/link]], waren die Kleider verbrannt, also lief sie in Uniform hinaus. Die Soldaten nahmen sie im Auto mit und fuhren mit ihr durch Prag. Sie sah die Fahne an [[b]]und weinte und lachte zugleich.[[/b]]\n\nDie Waffenruhe galt eigentlich schon seit der Nacht zuvor. Doch früh am Morgen trafen deutsche Geschütze, die den Rückzug deckten, nahe der Mánes-Brücke den vordersten Panzer. Sein Kommandant, Leutnant Iwan Hontscharenko, fiel. Auf dem Panzer fuhr als Wegweiser der Tscheche František Souček mit, der aus einem Konzentrationslager geflohen war. Er verlor ein Bein.\n\nAuch im Süden war es noch nicht vorbei. Auf den Straßen und in den Wäldern drängten sich Zehntausende Deutsche, die zu den Amerikanern wollten. Am Abend des 11. Mai wurde beim Dorf Slivice wieder gekämpft, bis tief in die Nacht.\n\nAm frühen Morgen des 12. Mai unterschrieb in einer Mühle [[link:ninety-kilometres-1945]]Pückler, der „das ganze Nest“ hatte brennen sehen wollen[[/link]], die Kapitulation. Dann erschoss er sich. In den böhmischen Ländern schwiegen endlich die Waffen. [[b]]Im Pazifik wurde noch um Okinawa gekämpft.[[/b]]\n\nAm selben Tag um die Mittagszeit löste sich auch Wlassows Division auf. [[link:not-the-americans-1945]]In Prag hatten diese Männer an der Seite der Tschechen gegen die SS gekämpft[[/link]], dann waren sie nach Westen gezogen, um sich den Amerikanern zu ergeben. Die nahmen sie nicht auf. Ihr Kommandeur sagte zwanzigtausend Männern, jeder solle sich retten, so gut er könne. Etwa neuntausend gerieten in sowjetische Gefangenschaft. Viele Verwundete, die in Prager Krankenhäusern geblieben waren, wurden erschossen. Wlassow wurde im Jahr darauf in Moskau gehängt. [[b]]In einem gemeinsamen Grab auf den Olšany-Friedhöfen liegen 187 seiner Männer, keiner von ihnen mit Namen.[[/b]]\n\nUnd noch am selben Tag fuhr ein Sonderwagen in den Prager Wilson-Bahnhof ein. Darin saßen Kinder.\n\n1942 hatte man sechsundvierzig Kinder in Jenerálka eingesperrt, einem kleinen Schloss am Rand von Prag. Das jüngste war zwei Jahre alt, das älteste sechzehn. Ihre Eltern [[link:seven-hours-1942]]hatten den Fallschirmspringern geholfen, die Heydrich töteten[[/link]]. Später kamen die Kinder in Lager. Gegen Kriegsende fürchteten Dorfbewohner, was die Deutschen ihnen antun könnten, und versteckten sie in einem Gasthof.\n\nErst jetzt, in Prag, erfuhren sie nach und nach, dass [[b]]ihre Mütter und Väter längst hingerichtet worden waren.[[/b]]\n\nAlena war 1939 geboren, in dem Jahr, in dem die Besatzung begann. Ihre Tanten schafften es nicht rechtzeitig zum Bahnhof, und so nahm ein älteres Mädchen namens Naďa sie mit zu ihrer eigenen Tante. Als die Verwandten sie abholten, klammerte sie sich an den Türrahmen und schrie, sie wolle bei Naďa bleiben. In ihrem neuen Zuhause zeigte man ihr Fotos:\n\n[[quote:2]]\n\nViel mehr Menschen kamen gar nicht zurück.\n\nIm Prager Aufstand starben mindestens 2900 Tschechen. Aus Prag wurden mehr als 44 000 Juden deportiert, und [[link:every-evening-at-seven-1944]]nur sehr wenige überlebten[[/link]]. In der ganzen Tschechoslowakei starben mehr als 300 000 Menschen. In ganz Europa 35 bis 40 Millionen.\n\nAm 15. August gab Japan seine Kapitulation bekannt. Auf der ganzen Welt waren mehr als 70 Millionen Menschen tot. [[b]]Die genaue Zahl kennt niemand.[[/b]]\n\nAlenas Mutter und Vater sind darunter.\n\nAm Nachmittag des 12. Mai fuhr ein Auto in Brünn ein. Präsident Beneš, der mehr als sechs Jahre fern der Heimat gewesen war, war am Morgen in Pressburg aufgebrochen. Für die 150 Kilometer brauchte er acht Stunden, weil die Menschen ihn in jedem Dorf anhielten. Über der Straße standen Ehrenpforten mit den Worten [[link:read-it-and-pass-it-on-1939]]„Wir bleiben treu“[[/link]].\n\nBis Prag waren es noch zweihundert Kilometer. [[b]]Er war unterwegs.[[/b]]"
+    },
+    "quotes": [
+      {
+        "text": {
+          "en": "The streets are in disarray after the fighting. Paving stones torn up, a tram stop torn up, the corner of a building shot away. But we are driving safely behind the Russian tanks. We are driving to the centre of the city.",
+          "cz": "V ulicích je nepořádek po boji. Vyhozené dláždění, vyhozené nástupiště tramvaje, ustřelený roh budovy. Jedeme však bezpečně za ruskými tanky. Jedeme do středu města.",
+          "zh": "街上还是打过仗的样子。铺路石掀起来了，电车站台掀起来了，一栋楼被打掉了一个角。不过我们跟在俄国坦克后面，很安全。我们正往市中心开。",
+          "de": "In den Straßen herrscht nach dem Kampf Unordnung. Herausgerissenes Pflaster, eine herausgerissene Straßenbahnhaltestelle, eine weggeschossene Hausecke. Doch wir fahren sicher hinter den russischen Panzern her. Wir fahren ins Stadtzentrum."
+        },
+        "attribution": {
+          "en": "Alfréd Technik, Czechoslovak Radio, 9 May 1945",
+          "cz": "Alfréd Technik, Československý rozhlas, 9. května 1945",
+          "zh": "阿尔弗雷德·泰赫尼克，捷克斯洛伐克广播电台，1945年5月9日",
+          "de": "Alfréd Technik, Tschechoslowakischer Rundfunk, 9. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "7.30. […] It is beautiful outside. […] 9 o’clock. The Russians are in Prague – here! […] Get passages ready in the barricades. Welcome them.",
+          "cz": "7.30 […] Venku krásně. […] 9 hod. Rusové jsou v Praze – zde! […] Průchody v barikádách připravit. Přivítat.",
+          "zh": "七点三十分。……外面天气真好。……九点。俄国人在布拉格，就在这里！……把街垒打开，让出通道。欢迎他们。",
+          "de": "7.30 Uhr. […] Draußen ist es herrlich. […] 9 Uhr. Die Russen sind in Prag – hier! […] Durchgänge in den Barrikaden vorbereiten. Willkommen heißen."
+        },
+        "attribution": {
+          "en": "Matěj Semík, diary, 9 May 1945",
+          "cz": "Matěj Semík, deník, 9. května 1945",
+          "zh": "马捷伊·塞米克，日记，1945年5月9日",
+          "de": "Matěj Semík, Tagebuch, 9. Mai 1945"
+        }
+      },
+      {
+        "text": {
+          "en": "I did not recognise my parents in the pictures. But I recognised the dog we used to have. A fox terrier called Doda. So I said: “That’s Doda.” Him I remembered, but not my parents.",
+          "cz": "Já jsem rodiče na obrázcích nepoznala. Poznala jsem ale pejska, kterého jsme měli. Foxteriéra, který se jmenoval Doda. Tak jsem řekla: „To je Doda.“ Toho jsem si pamatovala, ale rodiče ne.",
+          "zh": "照片上的爸爸妈妈，我没有认出来。可是我认出了我们家的小狗，一只猎狐梗，叫多达。我就说：“这是多达。”我记得它，却不记得爸爸妈妈。",
+          "de": "Meine Eltern habe ich auf den Bildern nicht erkannt. Aber ich erkannte den Hund, den wir gehabt hatten. Einen Foxterrier, der Doda hieß. Da sagte ich: „Das ist Doda.“ An ihn konnte ich mich erinnern, an meine Eltern nicht."
+        },
+        "attribution": {
+          "en": "Alena Staňková, Memory of Nations",
+          "cz": "Alena Staňková, Paměť národa",
+          "zh": "阿莱娜·斯坦科娃，“民族记忆”口述档案",
+          "de": "Alena Staňková, Zeitzeugenarchiv Paměť národa"
+        }
+      }
+    ],
+    "relatedLandmarks": [
+      {
+        "slug": "manesuv-most",
+        "relation": {
+          "en": "Near this bridge the first tank was hit",
+          "cz": "U tohoto mostu byl zasažen první tank",
+          "zh": "第一辆坦克在这座桥附近被打中",
+          "de": "Nahe dieser Brücke wurde der erste Panzer getroffen"
+        }
+      },
+      {
+        "slug": "memorial-of-the-second-resistance-movement-1782425088643",
+        "relation": {
+          "en": "For those who fell in the resistance and those who lived to see victory",
+          "cz": "Padlým z odboje i těm, kdo se dočkali vítězství",
+          "zh": "献给抵抗运动中牺牲的人，和等到胜利的人",
+          "de": "Für die Gefallenen des Widerstands und die, die den Sieg erlebten"
+        }
+      },
+      {
+        "slug": "olsanske-hrbitovy",
+        "relation": {
+          "en": "187 of Vlasov’s men lie here without names",
+          "cz": "Leží tu 187 Vlasovových mužů beze jména",
+          "zh": "弗拉索夫的一百八十七个人葬在这里，没有名字",
+          "de": "Hier liegen 187 von Wlassows Männern ohne Namen"
+        }
+      },
+      {
+        "slug": "pomnik-ruske-osvobozenecke-armady-reporyje",
+        "relation": {
+          "en": "A memorial to Vlasov’s soldiers",
+          "cz": "Pomník Vlasovovým vojákům",
+          "zh": "纪念弗拉索夫的士兵",
+          "de": "Ein Denkmal für Wlassows Soldaten"
+        }
+      },
+      {
+        "slug": "praha-hlavni-nadrazi",
+        "relation": {
+          "en": "The children arrived here on 12 May 1945",
+          "cz": "Sem děti přijely 12. května 1945",
+          "zh": "1945年5月12日，孩子们回到了这里",
+          "de": "Hier kamen die Kinder am 12. Mai 1945 an"
+        }
+      },
+      {
+        "slug": "jeneralka-zamek",
+        "relation": {
+          "en": "Forty-six children were held here",
+          "cz": "Tady bylo vězněno čtyřicet šest dětí",
+          "zh": "四十六个孩子曾被关在这里",
+          "de": "Hier wurden sechsundvierzig Kinder festgehalten"
+        }
+      },
+      {
+        "slug": "valecny-hrbitov-olsany",
+        "relation": {
+          "en": "Many who fell in the uprising are buried here",
+          "cz": "Je tu pohřbeno mnoho padlých z povstání",
+          "zh": "许多在起义中牺牲的人葬在这里",
+          "de": "Hier sind viele Gefallene des Aufstands begraben"
+        }
+      },
+      {
+        "slug": "pinkas-synagogue",
+        "relation": {
+          "en": "The names of those who did not come back",
+          "cz": "Jména těch, kdo se nevrátili",
+          "zh": "没有回来的人，名字写在墙上",
+          "de": "Die Namen derer, die nicht zurückkamen"
+        }
+      },
+      {
+        "slug": "brno",
+        "relation": {
+          "en": "Beneš stopped here on his way to Prague",
+          "cz": "Tady se Beneš zastavil cestou do Prahy",
+          "zh": "贝奈斯去布拉格的路上，在这里停留",
+          "de": "Hier machte Beneš auf dem Weg nach Prag halt"
+        }
+      }
+    ],
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Prague_offensive",
+    "referenceMaps": {
+      "links": [
+        {
+          "label": "U.S. National Archives",
+          "description": {
+            "en": "Liberation of Prague: newsreel from 1945 (YouTube)",
+            "cz": "Liberation of Prague: filmový týdeník z roku 1945 (YouTube)",
+            "zh": "《布拉格解放》：1945年的新闻片（YouTube）",
+            "de": "Liberation of Prague: Wochenschau von 1945 (YouTube)"
+          },
+          "url": "https://www.youtube.com/watch?v=Do3d1j1wILw"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "World War II",
+            "cz": "Druhá světová válka (anglicky)",
+            "zh": "第二次世界大战（英语）",
+            "de": "Zweiter Weltkrieg (auf Englisch)"
+          },
+          "url": "https://en.wikipedia.org/wiki/World_War_II"
+        },
+        {
+          "label": "Paměť národa",
+          "description": {
+            "en": "Alena Staňková remembers (in Czech)",
+            "cz": "Vzpomínky Aleny Staňkové",
+            "zh": "阿莱娜·斯坦科娃的回忆（捷克语）",
+            "de": "Erinnerungen von Alena Staňková (auf Tschechisch)"
+          },
+          "url": "https://www.memoryofnations.eu/cs/stankova-alena-20120407-0"
+        },
+        {
+          "label": "Wikipedia",
+          "description": {
+            "en": "The children of Svatobořice (in Czech)",
+            "cz": "Svatobořické děti",
+            "zh": "斯瓦托博日采的孩子们（捷克语）",
+            "de": "Die Kinder von Svatobořice (auf Tschechisch)"
+          },
+          "url": "https://cs.wikipedia.org/wiki/Svatobo%C5%99ick%C3%A9_d%C4%9Bti"
+        },
+        {
+          "label": "Praha 7",
+          "description": {
+            "en": "Matěj Semík’s diary, 5–9 May 1945 (in Czech)",
+            "cz": "Deník Matěje Semíka, 5.–9. května 1945",
+            "zh": "马捷伊·塞米克的日记，1945年5月5日至9日（捷克语）",
+            "de": "Matěj Semíks Tagebuch, 5.–9. Mai 1945 (auf Tschechisch)"
+          },
+          "url": "https://www.praha7.cz/z-osudovych-dnu-5-az-9-kvetna-1945/"
+        },
+        {
+          "label": "Radio Prague International",
+          "description": {
+            "en": "The fighting at Slivice, 11–12 May 1945",
+            "cz": "Boje u Slivice 11.–12. května 1945 (anglicky)",
+            "zh": "1945年5月11日至12日，斯利维采之战（英语）",
+            "de": "Die Kämpfe bei Slivice, 11.–12. Mai 1945 (auf Englisch)"
+          },
+          "url": "https://english.radio.cz/node/8783098"
         }
       ],
       "caption": {

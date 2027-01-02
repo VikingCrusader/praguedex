@@ -732,10 +732,10 @@ export async function getAchievements(req, res, next) {
       })),
       HistoryEvent.find(
         { slug: { $in: Object.values(ACHIEVEMENT_HISTORY_EVENTS).flat() } },
-        'slug title',
+        'slug title year startYear',
       ).lean(),
     ]);
-    const historyBySlug = new Map(historyDocs.map(e => [e.slug, { slug: e.slug, title: e.title }]));
+    const historyBySlug = new Map(historyDocs.map(e => [e.slug, { slug: e.slug, title: e.title, year: e.year, startYear: e.startYear }]));
 
     const all = ACHIEVEMENTS.map(ach => {
       const out = achievementEntry(ach, earned, rates);

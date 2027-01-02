@@ -4,6 +4,7 @@ import { useWindowEntrance } from '../../hooks/useModalEntrance';
 import LocationDetail from '../locations/LocationDetail';
 import PackDetail from '../packs/PackDetail';
 import { useT, useLang, useConvert } from '../../context/LanguageContext';
+import { titleWithYears } from '../../utils/bareYear';
 import { getLocName } from '../../utils/locName';
 import { quarterName } from '../../utils/pragueQuarters';
 import { RARITY_LABEL, RARITY_ICON, RARITY_VAR } from '../../utils/rarity';
@@ -239,7 +240,7 @@ export default function AchievementModal({ achievement: ach, onClose }) {
           <div className="ach-modal__section ach-modal__history">
             {ach.historyEvents.map(event => (
               <Link key={event.slug} to={`/history?event=${event.slug}`} onClick={onClose}>
-                {t('ach.readHistory')}: {convert(event.title[lang] || event.title.en)}
+                {t('ach.readHistory')}: {convert(titleWithYears(event.title[lang] || event.title.en, event, lang))}
               </Link>
             ))}
           </div>
